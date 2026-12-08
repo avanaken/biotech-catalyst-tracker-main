@@ -1,0 +1,178 @@
+{
+ "id": "desmoid-tumors",
+ "drugToBeat": {
+  "drug": "nirogacestat (Ogsiveo)",
+  "company": "SpringWorks Therapeutics (Merck KGaA)",
+  "why": "It is the only FDA and EU approved desmoid tumor drug, backed by the placebo-controlled Phase 3 DeFi (n=142, PFS hazard ratio 0.29, response rate 41%) and the incumbent label, payer coverage and sales base."
+ },
+ "incumbentFlaw": "Tolerability: diarrhea in 84% (grade 3 in 16%), ovarian toxicity in 75% of females of reproductive potential (27 of 36), dose reductions in 42% and permanent discontinuation in 20%. Dosing is twice daily, and median PFS is not reached so durability beyond about 2 years rests on a 76% event-free rate.",
+ "scores": [
+  {
+   "drug": "nirogacestat",
+   "company": "SpringWorks (Merck KGaA)",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "DeFi Phase 3: PFS HR 0.29, ORR 41%; ovarian toxicity 75%, dose reductions 42%, twice-daily dosing."
+  },
+  {
+   "drug": "varegacestat",
+   "company": "Immunome",
+   "tracked": true,
+   "efficacy": 5,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "RINGSIDE Part B (randomized, placebo-controlled, n=156): PFS HR 0.16, ORR 56%, but dose reductions 80% and grade 3 or higher events 57% (company record); cross-trial only, Part B unpublished."
+  },
+  {
+   "drug": "sorafenib",
+   "company": "Bayer (off-label, generic)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "Phase 3 n=87: PFS HR 0.13 (investigator-assessed, widest CI) but ORR only 33% and grade 3 or 4 events 47%; once daily, cheap, no label."
+  },
+  {
+   "drug": "pazopanib",
+   "company": "Novartis (off-label)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 3,
+   "note": "DESMOPAZ randomized Phase 2: 6-month non-progression 83.7% vs 45.0% on methotrexate-vinblastine; grade 3 or 4 hypertension 21%; no placebo control."
+  },
+  {
+   "drug": "zolucatetide",
+   "company": "Parabilis Medicines",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 2,
+   "evidence": 2,
+   "note": "Single-arm Phase 1/2: response 72.2% in 18 patients with week 32 scans, mostly low-grade events, ovarian toxicity not reported; intravenous weekly then every 2 weeks."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "DESMOPAZ (NCT01876082)",
+   "comparison": "Pazopanib 800 mg daily vs methotrexate-vinblastine in progressive desmoid tumors (randomized 2:1, n=72); neither arm is a Notch inhibitor",
+   "status": "Completed (primary completion Mar 2018; Lancet Oncology 2019)",
+   "readout": "2019",
+   "result": "6-month non-progression 83.7% for pazopanib (first 43 assessable patients, per the abstract) vs 45.0% for methotrexate-vinblastine; the registry lists 84.8% (46 evaluable) vs 45.0% (20 evaluable). Designed as non-comparative, so no formal significance test.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT01876082"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "IMNM",
+   "assetId": "varegacestat-desmoid-tumors",
+   "drug": "varegacestat",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Numerically stronger efficacy in a randomized placebo-controlled trial: PFS HR 0.16 vs 0.29 and ORR 56% vs 41%, once-daily dosing, and ovarian toxicity 56% (20 of 36) vs 75%.",
+   "against": "nirogacestat (Ogsiveo)",
+   "proofEvent": "FDA decision on the varegacestat NDA (PDUFA target 28 Apr 2027), with the labeled dose and the unpublished Part B median PFS and duration of response, are the nearest tests; no head-to-head trial is registered.",
+   "proofDate": "2027-04-28",
+   "proofDateLabel": "PDUFA target action date, 28 Apr 2027",
+   "whatWouldDisprove": "A complete response letter, a dose-optimization requirement or a label dose below 1.2 mg driven by the 80% dose-reduction rate, or published median PFS and response durability no better than DeFi. Payer preference for Ogsiveo would also blunt the claim."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "zolucatetide (FOG-001)",
+   "company": "Parabilis Medicines",
+   "why": "First non-Notch (beta-catenin/TCF4) drug with a reported response rate of 72.2% (18 patients with week 32 scans) and no reported ovarian toxicity; Phase 3 PEDESTAL is planned for H1 2027 with topline in 2029, but data are single-arm, short and intravenous."
+  },
+  {
+   "drug": "sorafenib",
+   "company": "Bayer (off-label)",
+   "why": "Placebo-controlled Phase 3 (n=87) gave PFS HR 0.13 and 2-year PFS 81% at low cost with once-daily dosing, and no ovarian toxicity was reported; response rate is only 33% with slow shrinkage and 20% withdrawal for adverse events, and it has no label."
+  },
+  {
+   "drug": "pazopanib",
+   "company": "Novartis (off-label)",
+   "why": "Randomized Phase 2 beat methotrexate-vinblastine on 6-month non-progression (83.7% vs 45.0%, exploratory); oral and cheap, but no placebo control and no filing."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov: desmoid tumor study search (active-comparator screen)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=desmoid&pageSize=50",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: varegacestat studies (no nirogacestat comparator)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=varegacestat&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: nirogacestat studies (no active-comparator desmoid trial)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=nirogacestat&pageSize=40",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT01876082 (DESMOPAZ)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT01876082",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06081400 (cryoablation vs chemotherapy)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06081400",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05919264 (FOG-001, non-randomized)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05919264",
+   "date": "2026-10-07"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05561036 (liposomal doxorubicin vs saline)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05561036",
+   "date": "2022-09-30"
+  },
+  {
+   "name": "PubMed 35150408: systematic review of medical treatments for progressive desmoid tumors",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35150408/",
+   "date": "2023"
+  },
+  {
+   "name": "OGSIVEO prescribing information, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f172e6ff-3190-41b0-b95a-58a7ef9e9e1e",
+   "date": "2026-09-02"
+  },
+  {
+   "name": "Gounder et al., DeFi, N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36884323/",
+   "date": "2023-03-09"
+  },
+  {
+   "name": "Gounder et al., sorafenib, N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30575484/",
+   "date": "2018-12-20"
+  },
+  {
+   "name": "Toulmonde et al., DESMOPAZ, Lancet Oncol",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31331699/",
+   "date": "2019-07-19"
+  },
+  {
+   "name": "Immunome ESMO 2026 release (RINGSIDE Part B)",
+   "url": "https://www.stocktitan.net/news/IMNM/immunome-presents-additional-clinical-data-for-varegacestat-in-zgzqrdpad4mm.html",
+   "date": "2026-10-26"
+  },
+  {
+   "name": "Immunome EMA validation release",
+   "url": "https://www.stocktitan.net/news/IMNM/immunome-announces-ema-validation-of-marketing-authorization-59nvuhiawjom.html",
+   "date": "2026-10-30"
+  }
+ ],
+ "notes": "No randomized head-to-head between two drugs exists in desmoid tumors that involves nirogacestat or varegacestat: ClinicalTrials.gov lists no active-comparator arm naming nirogacestat, varegacestat or sorafenib, and the only randomized active-versus-active drug trial is DESMOPAZ (pazopanib vs methotrexate-vinblastine). NCT06081400 (n=150, primary completion Mar 2027) randomizes cryoablation against chemotherapy, which is a procedure versus drug comparison and is not counted above; NCT05561036 (liposomal doxorubicin vs saline) is placebo-controlled with unknown status; NCT06219733 (vactosertib plus imatinib) was withdrawn. A PubMed search for network meta-analyses or indirect comparisons of desmoid drugs found no relevant publication (three results were a Ewing sarcoma TKI meta-analysis and two descriptive systematic reviews that report no nirogacestat data), so no formal indirect comparison exists and the evidence grade for varegacestat is cross-trial. Cross-trial caveats: RINGSIDE Part B is a Phase 2/3 trial with blinded central review in patients who progressed within 12 months, DeFi used a Phase 3 design with n=142, and sorafenib's HR 0.13 is investigator-assessed with the widest interval, so confidence intervals for all three overlap. Varegacestat dose reductions (80%), grade 3 or higher events (57%) and ovarian toxicity (20 of 36) come from the company record and were not confirmed in the releases opened this session; the ESMO 2026 release did not state median PFS, dose reductions or ovarian toxicity. I scored varegacestat efficacy 5 on the numerically highest response rate and a low hazard ratio, which is a within-class cross-trial judgment, and I scored zolucatetide efficacy 3 because 72.2% rests on 18 patients without controls. A PDUFA decision would establish approval, not superiority over nirogacestat. Not fetched or unverified: nirogacestat label warnings, Ogsiveo 2025 and 2026 sales, zolucatetide's PEDESTAL timing (company guidance in the class record), and ES014 mechanism and data (none disclosed, so no score row).\"",
+ "_challenged": false,
+ "_changes": []
+}

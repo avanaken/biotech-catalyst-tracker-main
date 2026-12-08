@@ -1,0 +1,960 @@
+{
+ "ticker": "TLX",
+ "name": "Telix Pharmaceuticals Limited",
+ "exchange": "Nasdaq (ADS, 1 ADS = 1 ordinary share) and ASX",
+ "hq": "Melbourne, Australia",
+ "website": "https://telixpharma.com",
+ "status": "independent",
+ "statusNote": "Telix is the acquirer, not a target. On 2026-09-21 (Melbourne) it agreed to buy Isotope Technologies Munich (ITM): US$1.65B upfront cash-free and debt-free (about 105.8M new Telix shares at US$11.841 worth about US$1.25B at signing, US$302M net debt assumed) plus up to US$700M of milestones. Shareholders vote on 2026-12-01 at 10:00 Melbourne time; the long-stop date is 2027-01-01 (US Eastern) with an automatic 3-month extension if only regulatory approvals are outstanding. The deal is not in the share count or the asset lines below.",
+ "profile": "commercial_stage",
+ "oneLiner": "Melbourne radiopharmaceutical company that sells PSMA-PET prostate cancer imaging agents (Illuccix, Gozellix) and a glioma imaging agent (Pixclara) and is developing radioligand therapies for prostate, kidney and brain cancer.",
+ "whyOnList": "It looks cheap against the 52-week range (6.28 to 13.11), a 10.09 50-day average and a US$19.66 mean analyst target, but the corrected standalone model value is about US$6.2 a share against US$8.91. The next 18 months hold the 2026-12-01 ITM vote, the Zircaix resubmission and FDA decision, BiPASS pre-biopsy data and NDA, and 2027 guidance with the first Pixclara sales. A second flat Precision Medicine quarter or a delayed ITM close could move the stock 10% or more.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Radiopharmaceuticals",
+  "Diagnostic imaging"
+ ],
+ "market": {
+  "price": 8.91,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 3032.3,
+  "sharesBasicM": 340.33,
+  "sharesDilutedM": 353.3,
+  "sharesNote": "Basic: 340,330,385 ordinary shares on issue at the 2026-10-29 Notice of General Meeting (339,784,294 at 2026-06-30, so only 0.55M of exercises since); 1 ADS = 1 ordinary share, so no ratio adjustment. Diluted adds an estimated 13M net shares from 36.4M options, performance share appreciation rights (PSARs) and share rights outstanding at 2026-06-30 (treasury method at 8.91; known strikes include A$10.86, A$13.43 and US$9.47 per ADS and nil-cost rights; the full mix is not disclosed, so this is an estimate). Cross-check: H1 2026 diluted EPS of 10.74 cents against basic 11.30 cents implies up to about 5% dilution (about 17M shares) at H1 prices. The US$600M convertible (conversion price US$13.85, about 43.3M underlying shares) is out of the money and adds no shares. The 105.8M ITM shares (the meeting asks approval for up to 114.2M) and up to 59.1M milestone shares are not issued and are excluded. No pre-funded warrants found. Cash is the 2026-06-30 balance: no equity was raised since and the at-the-market facility had no prospectus supplement on EDGAR through 2026-10-29.",
+  "cashUSDm": 251.9,
+  "cashDate": "2026-06-30",
+  "debtUSDm": 617,
+  "debtNote": "Face value: US$600M 1.50% convertible notes due April 2031 (conversion price US$13.85, out of the money at 8.91, so kept in debt; investor put at year 3, April 2029) plus about US$5M of 2029 convertible bonds left after the April-May 2026 buyback (about A$8M, derived and unverified) plus US$11.7M of BNP Paribas and IMBC loans (US$9.4M plus US$2.3M). Excludes US$63.5M of lease liabilities, US$14.6M of contingent consideration and an undrawn A$50M HSBC facility. StockAnalysis total debt of 579.9 is carrying value (516.4) plus leases (63.5).",
+  "quarterlyOpexUSDm": 130,
+  "runwayGuidance": "Interim report (2026-08-20): cash on hand and expected commercial cash flows are sufficient to cover projected operating and capital spending for at least 12 months. No quantified runway and no formal going-concern paragraph. Q3 2026 cash, debt and opex were not disclosed; 130 is the H1 2026 average (operating expenses of 260 for the half: R&D 124, selling and marketing 58, manufacturing and distribution 29, general and administration 49; excludes cost of sales).",
+  "ltmRevenueUSDm": 929.8,
+  "consensusPriceTargetUSD": 19.66,
+  "analystRatingSummary": "5 Strong Buy, 0 Hold; mean target 19.66 (range 17.20 to 21.11) per stockanalysis.com, targets last updated 2026-09-30 (before the Q3 print). Finviz shows 6 analysts (4 Buy, 2 Hold) and a 17.42 mean. An earlier RBC downgrade claim could not be confirmed and a TheFly headline listed on StockAnalysis around 2026-09-27 says RBC upgraded to Outperform (A$21 target); unverified."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None valued. Not in the asset lines: Telix Manufacturing Solutions (third-party revenue US$44M in Q3, adjusted EBITDA loss of US$23M in H1, already in the 38% margin drag), the Regeneron collaboration (US$40M received in H1 and already in cash; costs and profits shared 50/50, further milestones undisclosed) and the pending ITM acquisition.",
+ "thesis": {
+  "bull": [
+   "Illuccix and Gozellix keep taking share in a flat US PSMA-PET market (Pylarify sales fell 0.7% y/y in Q3 2026) and Precision Medicine grows more than 25% in 2026, with Pixclara, Japan and China adding volume in 2027.",
+   "BiPASS pre-biopsy data (about Q1 2027, not company-guided) and an NDA (about Q2 2027) could open a market of more than 3M biopsies a year; the FDA granted Fast Track on 2026-09-30.",
+   "Zircaix is approved on resubmission (management expects an FDA decision in 2027) and Pixclara gets a reimbursement code, adding two imaging launches.",
+   "Management targets about US$1.5B of revenue in 2027 including ITM and earnings growth from 2028 (headline-level report of the 2026-11-04 Capital Markets Day), and ITM-11 could launch in 2027 if the CMC issues clear."
+  ],
+  "bear": [
+   "Precision Medicine revenue was flat q/q in Q3 (US$201M against US$202M) with US dose volumes up 1% after +5% in Q1; Illuccix has no regulatory exclusivity, and Lantheus's Pylarify TruVu now has pass-through status and a billing code from 2026-10-01.",
+   "The ITM deal issues about 105.8M shares (+31%, up to 114.2M authorised), adds US$302M net debt and a group that was EBITDA-negative in 2025, and ITM-11 received a CMC complete response letter on 2026-08-07.",
+   "Zircaix has slipped from an H1 2026 resubmission target to 'near term' with third-party manufacturing observations open; Pixclara accuracy is modest (positive percent agreement 66% to 83%, negative 48% to 64%).",
+   "Therapeutics are early and cash hungry (R&D guided US$240M to US$260M in 2026), an at-the-market equity facility is set up, and TLX591 would enter a market where Pluvicto is established."
+  ],
+  "keyDebate": "Can Illuccix and Gozellix keep growing double digits once the US PSMA-PET market stops growing, and will the ITM deal add value or just dilution and debt?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-01",
+   "windowEnd": "2026-12-01",
+   "dateLabel": "1 Dec 2026 (10:00 Melbourne)",
+   "certainty": "fixed",
+   "event": "Telix general meeting votes on issuing shares for the ITM acquisition (three ordinary resolutions on upfront, regulatory-milestone and sales-milestone shares, plus two director elections and two share-right grants).",
+   "assetId": "",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "The share-issue resolutions pass and the deal moves to closing; a rejection of the upfront issue triggers a US$5M failure fee and leaves milestones payable in cash only.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026068291/a20261030tlxnoticeofgene.htm"
+  },
+  {
+   "date": "2026-12-20",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Dec 2026 (guided 'near term', top priority for 2026)",
+   "certainty": "guided",
+   "event": "Zircaix BLA resubmission to the FDA after the corrected complete response letter.",
+   "assetId": "zircaix-renal-mass-imaging",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Resubmission filed with the third-party manufacturing observations closed and a 6-month (class 2) goal date assigned; a further slip into 2027 would be a negative.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026066581/a20261021q32026businessu.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-04-01",
+   "dateLabel": "By end of FY2026; long-stop 1 Jan 2027, auto-extends 3 months",
+   "certainty": "guided",
+   "event": "ITM acquisition closes (conditions: shareholder approval, German and other regulatory clearances, ITM-11 NDA resubmission or agreed FDA path, amended ITM financing agreement).",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Closing on schedule with the ITM debt arrangement amended and about 105.8M ADRs issued into escrow.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026068291/a20261030tlxnoticeofgene.htm"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (estimated; only if ITM closes)",
+   "certainty": "estimated",
+   "event": "ITM-11 (177Lu-edotreotide) NDA resubmission after the 2026-08-07 CMC complete response letter (resubmission or an agreed path is a closing condition; timing not guided).",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Resubmission filed with third-party facility items remediated and a class 2 goal date inside 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026062813/a20260921telixitmpresent.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "estimated",
+   "event": "US reimbursement code for Pixclara (StockAnalysis event list citing a transcript summary; not found in a company filing).",
+   "assetId": "pixclara-glioma-imaging",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Permanent billing code with pass-through payment effective, so scans are reimbursed.",
+   "sourceUrl": "https://stockanalysis.com/stocks/tlx/"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (estimated; may already be done)",
+   "certainty": "estimated",
+   "event": "FDA clears the IND amendment so ProstACT Global Part 2 can enroll in the US (Q3 release: being finalized; a Capital Markets Day summary lists US approval, unconfirmed).",
+   "assetId": "tlx591-mcrpc-radioligand",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Study May Proceed notice for US Part 2 sites.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026066581/a20261021q32026businessu.htm"
+  },
+  {
+   "date": "2027-02-18",
+   "windowEnd": "2027-02-18",
+   "dateLabel": "18 Feb 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "FY2026 results with 2027 guidance and first Pixclara sales (StockAnalysis lists 2027-02-18; FY2025 results came 2026-02-19).",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "2027 guidance consistent with the reported target of about US$1.5B including ITM (roughly US$1.15B to 1.2B for Telix alone, my inference) with Precision Medicine growth back above 15%.",
+   "sourceUrl": "https://stockanalysis.com/stocks/tlx/"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (estimated; not company-guided)",
+   "certainty": "estimated",
+   "event": "BiPASS Phase 3 data (PSMA-PET plus MRI before biopsy; 350 patients per Telix, 338 estimated on ClinicalTrials.gov; registry primary completion January 2027).",
+   "assetId": "illuccix-gozellix-pre-biopsy-prostate",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "PET plus MRI detects clinically significant cancer better than MRI-targeted biopsy alone, with specificity high enough to avoid biopsies in men with negative scans.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07052214"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (Capital Markets Day: 'early next year')",
+   "certainty": "guided",
+   "event": "OPTIMAL-PSMA (TLX597-Tx) Phase 2 data, 120 patients, mCRPC dose intensification; enrollment complete.",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Higher-dose arm shows clearly better PSA response without added marrow toxicity.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026066581/a20261021q32026businessu.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "ITM COMPOSE Phase 3 second interim analysis (aggressive G2/G3 GEP-NETs; enrollment complete); relevant only if the deal closes.",
+   "assetId": "",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Interim progression-free survival crosses the efficacy boundary, supporting the US$100M second regulatory milestone (approval by end of FY2030).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026062813/a20260921telixitmpresent.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (estimated; no company guidance)",
+   "certainty": "estimated",
+   "event": "Japan NDA submission for Illuccix (Phase 3 enrollment complete 2026-07-17; Q3 release says NDA preparation is under way and a conditional approval is under PMDA review).",
+   "assetId": "illuccix-gozellix-prostate-psma-pet",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "NDA filed and accepted by the PMDA with the expedited review the company expects.",
+   "sourceUrl": "https://www.stocktitan.net/news/TLX/telix-reports-third-quarter-2026-financial-pq4083bx6env.html"
+  },
+  {
+   "date": "2027-04-07",
+   "windowEnd": "2027-04-07",
+   "dateLabel": "Early Apr 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2027 business update (Q1 2026 update came in early April 2026): Precision Medicine revenue and first full quarter of Pixclara.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Precision Medicine revenue above US$215M with US dose volumes up more than 3% q/q.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026023982/q1businessupdate.htm"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (estimated; not company-guided)",
+   "certainty": "estimated",
+   "event": "NDA submission for pre-biopsy use of Illuccix/Gozellix (StockAnalysis lists Q2 2027; the company says only that it is planning submission).",
+   "assetId": "illuccix-gozellix-pre-biopsy-prostate",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "NDA filed and accepted, benefiting from Fast Track engagement with the FDA.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026063875/a20260930bipassftvfinala.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid 2027 (class 2 review of a Dec 2026 resubmission; company expects a 2027 decision)",
+   "certainty": "estimated",
+   "event": "FDA decision on the Zircaix BLA resubmission.",
+   "assetId": "zircaix-renal-mass-imaging",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Approval with no new manufacturing deficiencies; launch within a quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026066581/a20261021q32026businessu.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated; no company guidance)",
+   "certainty": "estimated",
+   "event": "China NMPA decision on the Illuccix NDA (accepted per a Telix release dated 2026-01-20; under review).",
+   "assetId": "illuccix-gozellix-prostate-psma-pet",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "NMPA approval and first launch, opening a new market.",
+   "sourceUrl": "https://www.stocktitan.net/news/TLX/telix-2026-half-year-results-strong-commercial-execution-and-0op414bjl1hf.html"
+  },
+  {
+   "date": "2027-07-20",
+   "windowEnd": "2027-07-20",
+   "dateLabel": "Late Jul 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q2 2027 trading update (the Q2 2026 update was filed 2026-07-21).",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Precision Medicine revenue above US$220M and Pixclara reimbursement flowing.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0002007191.json"
+  },
+  {
+   "date": "2027-08-19",
+   "windowEnd": "2027-08-19",
+   "dateLabel": "Mid Aug 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "H1 2027 results (H1 2026 came 2026-08-19/20): first full-half read on Gozellix growth, Pixclara and, if closed, ITM.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Precision Medicine revenue growth above 15% y/y and group operating profit without one-off income.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026058126/announcement.htm"
+  },
+  {
+   "date": "2027-09-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q3-Q4 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "EU decision on Pixlumi (Pixclara) marketing authorisation (application validated 2026-05-01; still under review per the Q3 release).",
+   "assetId": "pixclara-glioma-imaging",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Positive CHMP opinion followed by European Commission approval.",
+   "sourceUrl": "https://www.stocktitan.net/news/TLX/telix-2026-half-year-results-strong-commercial-execution-and-0op414bjl1hf.html"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated; only if ITM closes)",
+   "certainty": "estimated",
+   "event": "FDA decision on the ITM-11 NDA resubmission; approval for G1-G2 GEP-NETs by 2027-12-31 pays the first US$100M milestone, and the company says ITM-11 launch moves into 2027.",
+   "assetId": "",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Approval for G1-G2 GEP-NETs by 2027-12-31 with third-party facility issues cleared.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026062813/a20260921telixitmpresent.htm"
+  },
+  {
+   "date": "2027-10-20",
+   "windowEnd": "2027-10-20",
+   "dateLabel": "Late Oct 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q3 2027 business update.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Quarterly Precision Medicine revenue above US$230M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026066581/a20261021q32026businessu.htm"
+  },
+  {
+   "date": "2028-02-18",
+   "windowEnd": "2028-02-18",
+   "dateLabel": "Mid Feb 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "FY2027 results and 2028 guidance.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Revenue within or above 2027 guidance and positive operating cash flow after ITM integration costs.",
+   "sourceUrl": "https://stockanalysis.com/stocks/tlx/"
+  },
+  {
+   "date": "2028-03-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q1-Q2 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "FDA decision on the pre-biopsy NDA (about 10-month review of a Q2 2027 filing).",
+   "assetId": "illuccix-gozellix-pre-biopsy-prostate",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Approval for pre-biopsy use with a label that supports reimbursement.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026063875/a20260930bipassftvfinala.htm"
+  },
+  {
+   "date": "2028-05-31",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (registry primary completion Dec 2027, estimated; Telix has not guided)",
+   "certainty": "estimated",
+   "event": "ProstACT Global Part 2 radiographic progression-free survival readout (n=490 to 520). Part 2 only began enrolling outside the US in 2026 and US enrollment awaits an IND amendment, so the registry date is likely early.",
+   "assetId": "tlx591-mcrpc-radioligand",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "Statistically significant rPFS gain over standard of care alone with hazard ratio near 0.65 or better and no new safety signal.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06520345"
+  }
+ ],
+ "assets": [
+  {
+   "id": "illuccix-gozellix-prostate-psma-pet",
+   "drug": "gallium Ga 68 gozetotide kits (PSMA-11)",
+   "brand": "Illuccix / Gozellix",
+   "codes": "TLX591-Px (name used in the Q3 2026 release)",
+   "indication": "PSMA-PET imaging of prostate cancer: staging before definitive therapy and suspected recurrence (Gozellix label); Illuccix is also used to select patients for PSMA therapy (not re-verified)",
+   "modality": "radiopharmaceutical",
+   "target": "PSMA (prostate-specific membrane antigen)",
+   "mechanism": "A kit labels a PSMA-binding small molecule with gallium-68 so PET scans show PSMA-positive prostate cancer lesions.",
+   "stage": "Approved",
+   "stageDetail": "Marketed in the US (Gozellix label April 2025) and commercially available in 22 countries; Q3 2026 Precision Medicine revenue US$201M, flat q/q, US dose volumes +1% q/q; China NDA accepted and under NMPA review; Japan Phase 3 enrollment complete (2026-07-17) with an NDA in preparation.",
+   "designations": "Gozellix CMS transitional pass-through status effective 2025-10-01 (Illuccix pass-through expired 2025-06-30).",
+   "rights": "Telix owns both products worldwide. The final US$51.8M contingent payment to the technology developer (ANMI) was paid in July 2025 (FY2025 deck); no ongoing royalty found.",
+   "econType": "owned",
+   "netMarginPct": 38,
+   "econNote": "H1 2026 Precision Medicine adjusted EBITDA was US$132M on US$388M of revenue (34%), after US$54M (14% of revenue) of segment R&D. Steady state keeps about 5% maintenance R&D (+9 points = 43%), less about 5 points for depreciation and unallocated corporate cost = 38%. Whether the segment EBITDA is stated after all allocated overhead is not confirmed. The 55-65 oncology guide is not used because imaging agents carry lower margins than therapeutics.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "2026 run-rate is about US$800M (Q1 186, Q2 202, Q3 201 for Precision Medicine; FY2025 622). The US PSMA-PET market is flat (Pylarify Q3 2026 sales US$238.9M, down 0.7% y/y; nine months down 3.8%), so growth comes from share gain, Gozellix mix, Japan, China and Europe: about +50% over run-rate by 2030. Analyst 2027-2030 estimates sit behind paywalls; management's own chart (US$2.4B to 5.2B by 2031, not guidance) is not used. Pre-biopsy use is a separate line. A peak of US$1.5B would add about US$500M of value.",
+   "currentAnnualSalesUSDm": 804,
+   "launchYear": 2022.2,
+   "yearsToPeak": 8,
+   "loeYear": 2036,
+   "loeBasis": "Unverified. Carried from first-pass notes (kit patents about 2036). No new-chemical-entity exclusivity found, and the PSMA-11 molecule is also available from academic producers, so loss of exclusivity may come earlier. yearsToPeak of 8 places peak near 2030 so the S-curve reproduces today's US$800M run-rate.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed product; no approval risk. Commercial risk (price, share, reimbursement) sits in the peak sales and margin inputs.",
+   "keyTrial": "Label studies (Gozellix label, April 2025): PSMA-PreRP (325 enrolled, 123 evaluable with histopathology) and PSMA-BCR (635 enrolled, 210 evaluable); both used another gozetotide formulation.",
+   "efficacy": "PSMA-PreRP patient-level sensitivity 47% (95% CI 29 to 65) and specificity 90% (84 to 96); PSMA-BCR: 192 of 210 evaluable patients (91%, CI 88 to 95) true positive in one or more regions, and 74% of 635 had at least one PET-positive region.",
+   "safety": "960 patients: nausea, diarrhea and dizziness each in under 1%. Warnings: misinterpretation, cumulative radiation, sulfite hypersensitivity (sodium metabisulfite in the Gozellix kit).",
+   "evidenceGaps": "No head-to-head trial against Pylarify or Locametz; pre-biopsy use is investigational (BiPASS); Precision Medicine revenue stalled q/q in Q3 and US dose volume growth fell from +5% in Q1 to +1% in Q3.",
+   "nextCatalyst": "FY2026 results with 2027 guidance, about 2027-02-18; Japan NDA and China decision in 2027 (not guided).",
+   "competition": "Pylarify (Lantheus, about US$955M annualised, flat to down) leads the US PSMA-PET market and its TruVu version has pass-through status and a billing code from 2026-10-01; Lantheus agreed on 2026-08-03 to be acquired by Curium for up to US$8.0B including contingent value rights (pending; FTC extended the waiting period 2026-10-21). Locametz (Novartis) and Posluma (Blue Earth/Bracco) also compete (not re-verified). Telix grows by share gain and a room-temperature kit.",
+   "categoryName": "PSMA-PET imaging in prostate cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Pylarify (Lantheus), Locametz (Novartis), Posluma (Blue Earth Diagnostics/Bracco), Illuccix and Gozellix (Telix)",
+   "risks": [
+    "US dose volume growth has slowed to 1% q/q and the market is flat.",
+    "No regulatory exclusivity; generic PSMA-11 sources and price cuts could erode margin.",
+    "Gozellix pass-through payment is temporary (effective 2025-10-01), so reimbursement may step down around 2028."
+   ],
+   "sources": [
+    {
+     "name": "Telix Q3 2026 business update (6-K Ex-99.1)",
+     "date": "2026.10.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026066581/a20261021q32026businessu.htm"
+    },
+    {
+     "name": "Telix H1 2026 results presentation (6-K Ex-99.1)",
+     "date": "2026.08.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026058126/presentation.htm"
+    },
+    {
+     "name": "Telix H1 2026 results announcement (22 countries, China NDA)",
+     "date": "2026.08.20",
+     "url": "https://www.stocktitan.net/news/TLX/telix-2026-half-year-results-strong-commercial-execution-and-0op414bjl1hf.html"
+    },
+    {
+     "name": "Telix Q1 2026 business update (Precision Medicine Q1 revenue, dose volumes)",
+     "date": "2026.04.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026023982/q1businessupdate.htm"
+    },
+    {
+     "name": "Telix FY2025 earnings presentation (ANMI payment, pass-through status)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026009887/a202602y25earningspresen.htm"
+    },
+    {
+     "name": "Gozellix label, DailyMed",
+     "date": "2025.04.23",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=abeab169-e38e-433a-b8a9-f1dab31518c8"
+    },
+    {
+     "name": "Lantheus Q3 2026 results (Pylarify sales, Curium deal)",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/LNTH/lantheus-reports-third-quarter-2026-financial-hjonsxwwn6dm.html"
+    }
+   ]
+  },
+  {
+   "id": "zircaix-renal-mass-imaging",
+   "drug": "zirconium Zr 89 girentuximab",
+   "brand": "Zircaix",
+   "codes": "TLX250-CDx (Q3 2026 release uses TLX250-Px)",
+   "indication": "PET imaging to characterize indeterminate renal masses and detect clear cell renal cell carcinoma",
+   "modality": "radiopharmaceutical",
+   "target": "CAIX (carbonic anhydrase IX)",
+   "mechanism": "A radiolabeled antibody binds CAIX on clear cell kidney tumor cells so PET shows which renal masses are cancer.",
+   "stage": "Filed",
+   "stageDetail": "The BLA received a complete response letter and then a corrected letter that extended the resubmission deadline (dates not found in any page opened). The Q1 2026 update targeted an H1 2026 resubmission, which was missed; the Q3 2026 release says the package is being finalized with third-party manufacturing observations still to close, resubmission 'in the near term'; management expects an FDA decision in 2027.",
+   "designations": "None verified this session (a Breakthrough Therapy designation from earlier years is possible; unverified).",
+   "rights": "Telix owns worldwide rights; royalty to licensor not verified.",
+   "econType": "owned",
+   "netMarginPct": 38,
+   "econNote": "Same 38% as the Illuccix line for consistency: a smaller product has less overhead leverage, and Zr-89 antibody supply and logistics cost more than a Ga-68 kit, so the draft's 45% (65% gross margin less 12 selling and 8 general points) is not used.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "Analog estimate: about 100,000 US renal masses a year worked up with CT or MRI; 25% penetration = 25,000 scans x about US$6,000 net per scan, all to Telix, about US$150M (the draft's US$10,000 a scan is above typical PET pricing). No price, label or analyst estimate found. ZIRCON accuracy is modest (sensitivity 85.5%, specificity 87.0%) and imaging needs a 5-day delay after dosing, which limits adoption.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.9,
+   "yearsToPeak": 5,
+   "loeYear": 2039.5,
+   "loeBasis": "12 years of biologic exclusivity from an assumed mid-2027 approval.",
+   "remainingDevCostUSDm": 25,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed-to-approval base rate is 90%. Cut to 70 because the manufacturing comparability issue has stayed open for more than a year, the resubmission has slipped from H1 2026, a corrected CRL has already been issued, and Telix's first Pixclara NDA also needed a resubmission. The clinical package was not questioned in anything opened.",
+   "keyTrial": "ZIRCON, Phase 3, n=300, prospective multicenter, patients with indeterminate renal masses having nephrectomy, histopathology as truth, PET about 5 days after a single dose.",
+   "efficacy": "Sensitivity 85.5% and specificity 87.0% overall; for masses of 4 cm or less, 85% and 89.5% (review article, Expert Rev Anticancer Ther 2025). Confidence intervals not in the abstract opened; primary publication not opened.",
+   "safety": "Not verified this session; imaging dose, no safety signal reported in the sources opened. The review notes radiation exposure from Zr-89 (half-life 78.4 hours).",
+   "evidenceGaps": "Comparability of clinical-trial and commercial-scale material (the FDA Type A meeting topic); no outcome or management-change trial with numbers; reimbursement path unknown.",
+   "nextCatalyst": "BLA resubmission, December 2026 (guided 'near term'); FDA decision mid-2027 (estimated).",
+   "competition": "Contrast CT and MRI are the standard of care and no molecular imaging agent is approved in the US for this use (not re-verified). Zircaix would be first in class, but accuracy of about 85% and 87% leaves a modest gain over current workup.",
+   "categoryName": "Renal mass imaging (clear cell RCC)",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Contrast MRI and CT (standard of care), Tc-99m sestamibi SPECT (investigational use), girentuximab PET (Telix, only CAIX PET)",
+   "risks": [
+    "A further complete response letter from unresolved third-party manufacturing.",
+    "Low adoption because accuracy is moderate, imaging needs a 5-day delay and payers may not cover it.",
+    "Zr-89 supply and shelf-life constraints."
+   ],
+   "sources": [
+    {
+     "name": "Telix Q3 2026 business update (Zircaix status)",
+     "date": "2026.10.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026066581/a20261021q32026businessu.htm"
+    },
+    {
+     "name": "Telix Q1 2026 business update (H1 2026 resubmission target, comparability issue)",
+     "date": "2026.04.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026023982/q1businessupdate.htm"
+    },
+    {
+     "name": "Telix H1 2026 results announcement (corrected CRL, extended deadline)",
+     "date": "2026.08.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026058126/announcement.htm"
+    },
+    {
+     "name": "PubMed 39814588, girentuximab imaging review (ZIRCON n=300)",
+     "date": "2025.01.18",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39814588"
+    },
+    {
+     "name": "MarketBeat via Yahoo Finance, Capital Markets Day summary (FDA decision expected 2027; headline-level)",
+     "date": "2026.11.03",
+     "url": "https://finance.yahoo.com/healthcare/articles/telix-pharmaceuticals-targets-1-5b-081423213.html"
+    }
+   ]
+  },
+  {
+   "id": "pixclara-glioma-imaging",
+   "drug": "floretyrosine F 18 (18F-FET)",
+   "brand": "Pixclara (EU: Pixlumi)",
+   "codes": "TLX101-Px; NDA218592",
+   "indication": "PET imaging to differentiate recurrent or progressive glioma from treatment-related change, adults and children from 1 month",
+   "modality": "radiopharmaceutical",
+   "target": "L-type amino acid transporters LAT1 and LAT2",
+   "mechanism": "An F-18 labeled amino acid is taken up by glioma cells so PET shows active tumor versus post-treatment change.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved; Telix announced it on 2026-09-14 and the label shows a marketing start of 2026-09-11 (the PDUFA date). First US patients were dosed on 2026-10-06 at two sites (IU Health, University Hospitals Cleveland) with PharmaLogic supplying unit doses; EU application (Pixlumi) validated 2026-05-01 and still under review; a Phase 3 in brain metastases was cleared by the FDA (disclosed 2026-08-20).",
+   "designations": "None verified (the label and approval release state none).",
+   "rights": "Telix owns it; PharmaLogic is its US manufacturing and pharmacy distribution partner.",
+   "econType": "owned",
+   "netMarginPct": 38,
+   "econNote": "Same 38% as the Illuccix line: a smaller product with unit doses supplied through a distribution partner has less overhead leverage, so the draft's 45% is not used.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "Estimate: about 60,000 US glioma patients under imaging follow-up x 1.7 scans a year x about 25% penetration (PET is used mainly when MRI is equivocal) x about US$3,500 net per scan = about US$90M, plus a little ex-US, rounded to 100. The draft used 40% penetration (US$150M), which is high for an agent with 48% to 64% negative agreement. No code, price or analyst estimate found. The brain metastases label would add upside and is not included.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2026.8,
+   "yearsToPeak": 4,
+   "loeYear": 2031.7,
+   "loeBasis": "Assumes 5-year new-chemical-entity exclusivity from the 2026-09 approval; the label does not state exclusivity, NCE status is unverified, and no patent found. Orphan status, if it exists, would extend this.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US. EU approval (Pixlumi) is pending and is not needed for this line.",
+   "keyTrial": "Label studies: Study 1 prospective single-center, n=127; Study 2 blinded central read of retrospective multicenter images, n=254 (three readers each).",
+   "efficacy": "Study 1: positive percent agreement 70% to 83% and negative percent agreement 48% to 64% across readers; Study 2: PPA 66% to 72% and NPA 53% to 61%.",
+   "safety": "382 glioma patients: headache in 0.5%, nausea, injection site reaction, fatigue and malaise each under 0.5%. Warnings for misinterpretation (a negative image does not rule out glioma, a positive image does not confirm it) and cumulative radiation. No contraindications.",
+   "evidenceGaps": "Low negative agreement limits clinical use; no reimbursement code yet; no US sales data (first dosing 2026-10-06 at two sites).",
+   "nextCatalyst": "Reimbursement code, expected Q1 2027 (StockAnalysis event list); first sales appear in FY2026 results about 2027-02-18.",
+   "competition": "MRI is standard of care. Telix describes Pixclara as the only FDA-approved radiopharmaceutical imaging drug for glioma; amino acid PET agents such as FDOPA are used off-label (prior knowledge, not re-verified). Accuracy numbers are modest.",
+   "categoryName": "Glioma PET imaging",
+   "categoryArea": "Oncology",
+   "categoryComparators": "MRI (standard), 18F-FDOPA PET (off-label), 11C-methionine PET (not approved), Pixclara (Telix)",
+   "risks": [
+    "Moderate accuracy may limit adoption and reimbursement.",
+    "Exclusivity may end around 2031.",
+    "Small market, with niche centers doing amino acid PET."
+   ],
+   "sources": [
+    {
+     "name": "Pixclara FDA approval release (6-K Ex-99.1)",
+     "date": "2026.09.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026061892/pixclaraapprovalvfinal.htm"
+    },
+    {
+     "name": "Pixclara label, DailyMed",
+     "date": "2026.10.07",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc78b128-3768-4448-b019-61574db05714"
+    },
+    {
+     "name": "First patients dosed with Pixclara",
+     "date": "2026.10.06",
+     "url": "https://www.stocktitan.net/news/TLX/first-patients-dosed-with-telix-s-fda-approved-brain-cancer-imaging-ra7ow4t8njzr.html"
+    }
+   ]
+  },
+  {
+   "id": "illuccix-gozellix-pre-biopsy-prostate",
+   "drug": "gallium Ga 68 gozetotide (Illuccix/Gozellix), pre-biopsy use",
+   "brand": "Illuccix / Gozellix",
+   "codes": "BiPASS; NCT07052214",
+   "indication": "PSMA-PET combined with MRI to decide which men get a prostate biopsy and where to target it",
+   "modality": "radiopharmaceutical",
+   "target": "PSMA (prostate-specific membrane antigen)",
+   "mechanism": "PSMA-PET adds molecular detection to MRI before biopsy to find clinically significant prostate cancer.",
+   "stage": "Phase 3",
+   "stageDetail": "BiPASS started 2025-08-18 and completed enrollment on 2026-09-01/02 (350 patients in the US and Australia per Telix; ClinicalTrials.gov estimates 338); the FDA aligned on an NDA pathway (2026-09-01) and granted Fast Track (2026-09-30); registry primary completion January 2027 (estimated); Telix has not guided data or NDA dates (StockAnalysis lists Q1 2027 data and a Q2 2027 NDA from a transcript summary).",
+   "designations": "Fast Track (2026-09-30).",
+   "rights": "Telix owns worldwide.",
+   "econType": "owned",
+   "netMarginPct": 38,
+   "econNote": "Same product and cost base as the marketed Illuccix line: 38%.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Incremental to the marketed line: about 1M US men a year have MRI or biopsy workup; 10% penetration x US$3,000 net per scan = US$300M. Telix cites 3M+ global biopsies a year with up to 75% negative but gives no revenue estimate. Reimbursement for a screening-like use is the main gate.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.6,
+   "yearsToPeak": 6,
+   "loeYear": 2036,
+   "loeBasis": "Same kit patents as the marketed line (unverified).",
+   "remainingDevCostUSDm": 15,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate is about 55%. A prospective trial on a strongly performing imaging class, with FDA alignment on the NDA route, supports 65% for positive data; approval falls to 45% because the single-arm open-label design, the sensitivity and specificity bar versus MRI-targeted biopsy, and payer acceptance are unproven.",
+   "keyTrial": "BiPASS (NCT07052214), Phase 3, single-arm, open-label, 338 estimated patients (350 per Telix), PSMA-PET plus MRI with histopathology as truth.",
+   "efficacy": "No data yet. Co-primary endpoints on ClinicalTrials.gov: combined PET and MRI-targeted biopsy performance, and PET sensitivity and specificity as an MRI adjunct, at 12 months. Telix's releases do not name formal endpoints or thresholds.",
+   "safety": "Not applicable until data; same label safety as Illuccix.",
+   "evidenceGaps": "No randomized comparator; endpoint thresholds not disclosed; reimbursement unproven.",
+   "nextCatalyst": "BiPASS data about Q1 2027 and NDA about Q2 2027 (both estimated, not company-guided).",
+   "competition": "MRI with targeted biopsy is standard. Other PSMA-PET agents (Pylarify, Locametz, Posluma) have staging and recurrence labels only and could also file for pre-biopsy use, so first-mover benefit is limited.",
+   "categoryName": "Pre-biopsy prostate cancer imaging",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Multiparametric MRI with targeted biopsy (standard), PSMA-PET agents in investigational pre-biopsy use (Pylarify, Locametz, Posluma), PSA and biomarker tests",
+   "risks": [
+    "PET plus MRI may not beat MRI-targeted biopsy enough to change practice.",
+    "Payers may not reimburse a pre-biopsy scan.",
+    "The NDA could be delayed past the 2028 window."
+   ],
+   "sources": [
+    {
+     "name": "BiPASS Fast Track release (6-K Ex-99)",
+     "date": "2026.09.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026063875/a20260930bipassftvfinala.htm"
+    },
+    {
+     "name": "BiPASS enrollment completion release",
+     "date": "2026.09.02",
+     "url": "https://www.stocktitan.net/news/TLX/telix-completes-enrollment-in-phase-3-bi-pass-study-aligns-with-fda-wfgrf1opit1n.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07052214",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07052214"
+    },
+    {
+     "name": "StockAnalysis TLX events (Q1 2027 data, Q2 2027 NDA)",
+     "date": "2026.11.28",
+     "url": "https://stockanalysis.com/stocks/tlx/"
+    }
+   ]
+  },
+  {
+   "id": "tlx591-mcrpc-radioligand",
+   "drug": "lutetium Lu 177 rosopatamab tetraxetan",
+   "brand": "",
+   "codes": "TLX591-Tx; NCT06520345",
+   "indication": "PSMA-positive metastatic castration-resistant prostate cancer after one androgen receptor pathway inhibitor, added to standard of care (abiraterone, enzalutamide or docetaxel)",
+   "modality": "radiopharmaceutical",
+   "target": "PSMA (extracellular domain, via the J591 antibody)",
+   "mechanism": "A PSMA-binding antibody carries lutetium-177 radiation to prostate cancer cells.",
+   "stage": "Phase 3",
+   "stageDetail": "ProstACT Global Phase 3: Part 1 safety and dosimetry lead-in finished (36 patients per the 2026-07-02 release; 30 per the FY2025 deck); the FDA aligned on the Part 2 protocol (announced 2026-07-02); Part 2 (2:1 randomized, about 490 patients per Telix, 520 on ClinicalTrials.gov, primary endpoint rPFS) enrolls in seven non-US countries; the US IND amendment is being finalized (Q3 2026 release); registry primary completion December 2027 (estimated).",
+   "designations": "None verified.",
+   "rights": "Telix wholly owned; academic licensor royalties not verified.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned oncology guide is 55-65. Cut to 50: 60 base less 5 for assumed licensor royalties (unverified) less 5 for the crowded setting and lower pricing power versus an established PSMA radioligand.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Estimate: about 85,000 PSMA-positive mCRPC patients a year in the US, EU and other markets x 10% share x about US$70,000 net per course = about US$600M, rounded to US$700M for later lines. Below a Pluvicto analog because this is an add-on antibody entering after Pluvicto. Not consensus; none found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.4,
+   "yearsToPeak": 6,
+   "loeYear": 2042.4,
+   "loeBasis": "12 years of biologic exclusivity from an assumed approval in mid-2030 (readout in 2028, BLA, then about 12 months of review).",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 40,
+   "posRationale": "Oncology Phase 3 base rate about 40%. Raised by the validated target and the randomized design; cut by no efficacy data from the current design (the earlier ProstACT Phase 3, NCT04876651, was terminated at 16 patients by sponsor choice to run the global study), the need to show benefit on top of modern standard care, and an established approved PSMA radioligand.",
+   "keyTrial": "ProstACT Global (NCT06520345), Phase 3, n=520 estimated (about 490 per Telix), 177Lu-TLX591 given as two doses 14 days apart plus standard of care versus standard of care alone, primary endpoint rPFS by central review.",
+   "efficacy": "No efficacy data in the current design; Part 1 reported safety and dosimetry only.",
+   "safety": "Part 1: no new safety signals reported by Telix; Telix claims no significant kidney toxicity in long-term follow-up and low salivary gland uptake; no numbers verified.",
+   "evidenceGaps": "Efficacy unproven in this regimen; US enrollment not yet open; comparator arms include docetaxel and ARPIs, so patient mix is broad; Part 2 interim analysis (listed as a milestone in the FY2025 deck) is undated.",
+   "nextCatalyst": "US IND clearance about Q1 2027; rPFS readout 2028 (registry primary completion Dec 2027, not guided by Telix).",
+   "competition": "Pluvicto (Novartis) is the approved PSMA radioligand (status and label breadth not re-verified here), and several actinium-225 and lutetium small-molecule programs are in development. Rosopatamab is differentiated by an antibody backbone and combination use, but has no efficacy data.",
+   "categoryName": "PSMA-targeted radioligand therapy for mCRPC",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Pluvicto (Novartis), 177Lu-PSMA-I&T programs (Curium), actinium-225 PSMA programs (several, including Telix TLX592-Tx), Xofigo (Bayer)",
+   "risks": [
+    "Phase 3 fails to show an rPFS gain on top of modern standard of care.",
+    "US enrollment is delayed, pushing readout past mid-2028.",
+    "US$350M of remaining cost is funded with debt or dilution."
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06520345",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06520345"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04876651 (terminated earlier Phase 3)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT04876651"
+    },
+    {
+     "name": "Telix ProstACT FDA alignment release (6-K Ex-99.1)",
+     "date": "2026.07.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026046936/a20260702fdaalignmentpro.htm"
+    },
+    {
+     "name": "Telix Q3 2026 business update",
+     "date": "2026.10.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026066581/a20261021q32026businessu.htm"
+    },
+    {
+     "name": "Telix FY2025 earnings presentation (Part 2 design, n=490)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026009887/a202602y25earningspresen.htm"
+    }
+   ]
+  },
+  {
+   "id": "tlx101-tx-recurrent-gbm",
+   "drug": "iodine I 131 iodofalan (131I-IPA)",
+   "brand": "",
+   "codes": "TLX101-Tx; NCT07100730",
+   "indication": "Recurrent glioblastoma, with lomustine",
+   "modality": "radiopharmaceutical",
+   "target": "L-type amino acid transporter 1 (LAT1)",
+   "mechanism": "A radiolabeled amino acid analog is taken up by glioblastoma cells and delivers iodine-131 radiation locally.",
+   "stage": "Phase 3",
+   "stageDetail": "IPAX BrIGHT Phase 2/3 (registered as Phase 3; started 2025-11-02): Part 1 dose optimization (51 patients estimated) is enrolling; the first cohort is fully enrolled and an IND amendment was filed for Part 1b in the US; Part 1 primary completion July 2028 (estimated); Part 2 (randomized versus standard of care, overall survival endpoint) has not started.",
+   "designations": "Orphan drug designation in the US and EU; EU expanded access program in the Netherlands, Austria and Germany (FY2025 deck).",
+   "rights": "Telix wholly owned.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned oncology guide 55-65; 55 for an orphan product with a low-volume, specialty-center footprint.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Estimate: about 12,000 US plus 15,000 EU recurrent glioblastoma patients x 15% share x about US$90,000 net = about US$370M, rounded to 400. No analyst estimate found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 5,
+   "loeYear": 2039,
+   "loeBasis": "Unverified. US orphan exclusivity is 7 years (the draft's 12 years applies to biologics), so 7 years from an assumed 2032 approval; no patent found. Pushed out one year from the draft because Part 2 has not started.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 25,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 35,
+   "posRationale": "Oncology Phase 3 base about 35-40%, cut sharply because glioblastoma has a near-uniform record of late failures and the Part 2 survival trial has not started; IPAX-2 (Phase 1, newly diagnosed patients: met its primary endpoint on dose and safety, maximum tolerated dose two 5 GBq cycles, no dose-limiting toxicity) is safety data only.",
+   "keyTrial": "IPAX BrIGHT (NCT07100730), Phase 2/3, TLX101-Tx plus lomustine versus lomustine alone in Part 2; Part 1 n=51 estimated for dose optimization.",
+   "efficacy": "No controlled efficacy data. IPAX-2: maximum tolerated dose of two 5 GBq cycles with standard of care and no dose-limiting toxicities (Q3 2026 release).",
+   "safety": "No dose-limiting toxicities in IPAX-2; no other numbers verified.",
+   "evidenceGaps": "No randomized survival data; Part 2 not open; small Part 1 sample.",
+   "nextCatalyst": "Part 1b IND clearance (undated); Part 1 completion July 2028 (estimated), after the catalyst window.",
+   "competition": "Lomustine, bevacizumab and tumor-treating fields are used in recurrent glioblastoma with limited survival benefit; no approved radioligand therapy exists (not re-verified).",
+   "categoryName": "Recurrent glioblastoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Lomustine (generic), bevacizumab (Genentech), Optune tumor-treating fields (Novocure), regorafenib (Bayer, ex-US use), TLX101-Tx (Telix)",
+   "risks": [
+    "Overall survival gain may not materialise, as with most glioblastoma Phase 3 trials.",
+    "Pivotal data fall after 2028.",
+    "Radiation handling limits site access."
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07100730",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07100730"
+    },
+    {
+     "name": "Telix Q3 2026 business update",
+     "date": "2026.10.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026066581/a20261021q32026businessu.htm"
+    },
+    {
+     "name": "Telix FY2025 earnings presentation (designations, Part 2 endpoint)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026009887/a202602y25earningspresen.htm"
+    }
+   ]
+  },
+  {
+   "id": "tlx250-tx-ccrcc",
+   "drug": "lutetium Lu 177 girentuximab",
+   "brand": "",
+   "codes": "TLX250-Tx; NCT07197580 (LUTEON)",
+   "indication": "Advanced or relapsed clear cell renal cell carcinoma",
+   "modality": "radiopharmaceutical",
+   "target": "CAIX (carbonic anhydrase IX)",
+   "mechanism": "A CAIX-binding antibody carries lutetium-177 radiation to clear cell kidney cancer cells.",
+   "stage": "Phase 3",
+   "stageDetail": "LUTEON Phase 2/3 (registered as Phase 3; started 2026-03-25, dosing under way by the H1 report on 2026-08-20; the colleague's first-dose date of 2026-07-21 is unconfirmed): Part 1 dose optimization (n=40 estimated, Phase 2a in the registry text) enrolls ex-US first; registry primary completion 2027-08-31 (estimated); Part 2 compares against investigator's choice of single-agent standard of care, primary endpoint median progression-free survival.",
+   "designations": "None verified.",
+   "rights": "Telix owns worldwide.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned oncology guide 55-65; 55 as a specialty oncology therapy.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Estimate: about 15,000 US plus 25,000 EU/other relapsed ccRCC patients x 8% share x about US$90,000 net = about US$290M. No analyst estimate found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 5,
+   "loeYear": 2044,
+   "loeBasis": "12 years of biologic exclusivity from an assumed 2032 approval; whether a separate reference product clock applies is unverified.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 20,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 35,
+   "posRationale": "Oncology Phase 3 base about 35%. Cut because the pivotal part has not started (Part 1 is a 40-patient dose study), earlier 177Lu-girentuximab studies were small, and ccRCC has strong approved competition.",
+   "keyTrial": "LUTEON (NCT07197580), Phase 2/3, 177Lu-TLX250 in advanced relapsed or recurrent ccRCC; Part 1 dose optimization (two dose schedules), Part 2 PFS versus investigator's choice.",
+   "efficacy": "No efficacy data in this design.",
+   "safety": "No data in this design.",
+   "evidenceGaps": "No efficacy readout for the regimen; Part 2 comparator not specified; depends on antibody supply shared with Zircaix.",
+   "nextCatalyst": "No dated readout in the window (registry primary completion of the registered part August 2027, estimated).",
+   "competition": "Welireg (belzutifan, Merck), cabozantinib, lenvatinib plus pembrolizumab, and nivolumab plus ipilimumab treat relapsed and refractory ccRCC (prior knowledge, not re-verified). A radioligand would be a late-line add-on.",
+   "categoryName": "Relapsed clear cell renal cell carcinoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Welireg (Merck), Cabometyx (Exelixis), Lenvima plus Keytruda (Eisai/Merck), Opdivo plus Yervoy (BMS), TLX250-Tx (Telix)",
+   "risks": [
+    "Early design; efficacy unknown.",
+    "Strong approved competition and sequencing.",
+    "Depends on Zircaix manufacturing for CAIX antibody supply."
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07197580",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07197580"
+    },
+    {
+     "name": "Telix H1 2026 results presentation (dosing started)",
+     "date": "2026.08.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026058126/presentation.htm"
+    },
+    {
+     "name": "Telix Q3 2026 business update",
+     "date": "2026.10.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026066581/a20261021q32026businessu.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Telix Q3 2026 business update, 6-K Ex-99.1 (Telix is a foreign private issuer; no 10-Q)",
+   "date": "2026.10.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026066581/a20261021q32026businessu.htm"
+  },
+  {
+   "name": "Telix H1 2026 interim financial statements (6-K)",
+   "date": "2026.08.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026058126/tlx-20260630_d2.htm"
+  },
+  {
+   "name": "Telix H1 2026 Appendix 4D and interim report (6-K)",
+   "date": "2026.08.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026058126/a20260820telixhy26append.htm"
+  },
+  {
+   "name": "Telix H1 2026 results announcement (6-K)",
+   "date": "2026.08.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026058126/announcement.htm"
+  },
+  {
+   "name": "Telix H1 2026 results presentation (6-K)",
+   "date": "2026.08.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026058126/presentation.htm"
+  },
+  {
+   "name": "Notice of General Meeting, ITM acquisition (6-K)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026068291/a20261030tlxnoticeofgene.htm"
+  },
+  {
+   "name": "Telix and ITM announcement (6-K Ex-99.1)",
+   "date": "2026.09.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026062813/a20260921telixitmasxvfin.htm"
+  },
+  {
+   "name": "Telix and ITM investor presentation (6-K Ex-99.2)",
+   "date": "2026.09.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026062813/a20260921telixitmpresent.htm"
+  },
+  {
+   "name": "Pricing of US$600M convertible notes due 2031 (6-K Ex-99.1)",
+   "date": "2026.04.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007191/000114036126014540/ef20070388_ex99-1.htm"
+  },
+  {
+   "name": "MarketBeat via Yahoo Finance: Capital Markets Day summary (about US$1.5B 2027 revenue incl. ITM; headline-level, approximate date)",
+   "date": "2026.11.03",
+   "url": "https://finance.yahoo.com/healthcare/articles/telix-pharmaceuticals-targets-1-5b-081423213.html"
+  },
+  {
+   "name": "SEC EDGAR filing list for Telix (no 6-K after 2026-10-29; no prospectus supplement)",
+   "date": "2026.11.28",
+   "url": "https://data.sec.gov/submissions/CIK0002007191.json"
+  },
+  {
+   "name": "StockAnalysis TLX statistics",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/tlx/statistics/"
+  },
+  {
+   "name": "StockAnalysis TLX analyst forecast",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/tlx/forecast/"
+  },
+  {
+   "name": "Finviz TLX quote and headlines",
+   "date": "2026.11.28",
+   "url": "https://finviz.com/quote.ashx?t=TLX"
+  }
+ ],
+ "researchNotes": "MODEL CHECK: the harness read-out of the draft inputs was US$6.09 per diluted share (equity US$2,151M on pipeline rNPV US$2,517M, cash 252, debt 617), 32% below US$8.91. The draft's own notes quoted US$7.33 from a separate calculation that did not match the harness, so the harness figure is used. My corrections (Zircaix peak 250 to 150 and margin 45 to 38 and probability 72 to 70; Pixclara peak 150 to 100 and margin 45 to 38; TLX591 launch 2029.9 to 2030.4; TLX101-Tx launch 2031.5 to 2032.0 and loss of exclusivity 2043.5 to 2039; TLX250-Tx launch 2031 to 2032) lower pipeline rNPV by roughly US$250M. Scaling the harness line values by hand (not a rerun), I estimate pipeline rNPV near US$2.27B (Illuccix/Gozellix about 2,073, Zircaix about 140, Pixclara about 75, pre-biopsy about 88, TLX591 about 0, TLX101-Tx about -64, TLX250-Tx about -44), equity near US$1.9B and about US$5.4 per diluted share, roughly 40% below the price and inside the 50% band, so no input was forced. About 90% of value rests on Illuccix/Gozellix; a US$1.5B peak instead of US$1.2B adds about US$500M (US$1.4 a share).\n\nGAP VERSUS ANALYSTS: the mean target of US$19.66 (5 analysts, last updated 2026-09-30) implies about US$6.7B, about 3 times my equity value. I could not close this. Analysts probably assume larger Precision Medicine sales (management's chart shows US$2.4B to 5.2B by 2031, not guidance), higher margins, higher therapeutics probabilities and ITM benefits; 2027-2030 consensus is behind a paywall. The targets pre-date the Q3 print, after which the stock fell about 10%. The market cap of US$3.03B sits between my value and the targets.\n\nNEW SINCE THE DRAFT: a Capital Markets Day on 2026-11-04 (Melbourne) reportedly set a 2027 revenue target of about US$1.5B including ITM, earnings growth from 2028, an FDA decision on Zircaix in 2027, OPTIMAL-PSMA data 'early next year' and ITM-11 launch in 2027. I only saw a MarketBeat summary on Yahoo Finance; no 6-K or slide deck was available (the last EDGAR 6-K is 2026-10-29), so these are unverified at primary level. The same summary says ProstACT has approvals in China, Japan and the US; the Q3 release (primary) says the US IND amendment is still being finalized, so I kept the IND catalyst and flagged it.\n\nCORRECTIONS TO THE DRAFT: (1) BiPASS started 2025-08-18 and completed enrollment 2026-09-01/02; the draft said 'enrolled 2026-09-01' and implied a later start. (2) Illuccix launch countries: 22 per the H1 results and the 2026-11-11 conference release (draft said 17 to 21). (3) Illuccix label numbers fixed: PSMA-BCR 635 enrolled, 210 evaluable, 91% (the draft's 628 and 36%-to-91% PSA breakdown were not in the label opened). (4) Modality set to radiopharmaceutical for all lines. (5) ProstACT Part 1 size is 30 (FY2025 deck) or 36 (2026-07-02 release); Part 2 is 490 (Telix) or 520 (registry). (6) The 12-year orphan exclusivity assumed for TLX101-Tx is wrong for a small molecule (US orphan is 7 years). (7) ITM long-stop date (2027-01-01 plus 3-month extension) and the up-to-114.2M share authorisation added. (8) The unsupported RBC downgrade claim removed. (9) Catalysts added: ITM-11 NDA resubmission and the Q2 2027 update; OPTIMAL-PSMA, China, Japan, Pixlumi and ProstACT readout windows rewritten; Zircaix resubmission probability cut from 85 to 70 given the missed H1 2026 target; China NMPA event type changed to Other. (10) Sources I did not open were removed from the lists.\n\nCONFLICTS: Precision Medicine H1 growth is 27% on one slide and 25% on another (the 306 to 388 revenue base supports 27%). Finviz shows 334.1M shares and a US$17.42 target from 6 analysts; StockAnalysis shows 339.8M and US$19.66 from 5. I used the 2026-10-29 meeting notice (340.33M, more credible) and the StockAnalysis target (with Finviz noted). Pro forma net debt with ITM is about US$337M to 360M on the presentation tables versus US$302M assumed ITM net debt; they differ because the tables include Telix's own borrowings. Pixclara approval is dated 2026-09-14 (release) or 2026-09-11 (label marketing start and PDUFA date).\n\nUNVERIFIED: Illuccix and Gozellix patent expiry (2036 carried from the seed); the Zircaix CRL dates and any Breakthrough designation; Pylarify-adjacent competitor status for Locametz, Posluma, Pluvicto and glioblastoma standards; the option and PSAR mix behind the 13M diluted-share estimate; Pixclara NCE or orphan status; BiPASS data and NDA timing, the Pixclara code timing and the Illuccix China and Japan timing (not company-guided); Q3 2026 cash, debt and opex (not disclosed); the at-the-market facility size (not disclosed; no prospectus supplement on EDGAR through 2026-10-29); the ITM-announcement-day share price drop of about 10% (carried from the draft); the RBC rating.\n\nPROGRAMS LEFT OUT: TLX597-Tx (OPTIMAL-PSMA, 120 patients, data H1 2027), TLX090-Tx, TLX592-Tx (AlphaPRO), TLX102-Tx, TLX252-Tx, TLX400-Tx (joined Thera4Care 2026-11-05), TLX593-Px, the Regeneron collaboration and Telix Manufacturing Solutions.\n\nITM (PENDING): not valued. If it closes, Telix issues about 105.8M shares (+31%; ITM holders 23.7%; up to 114.2M authorised), assumes about US$302M of net debt and gains a Lu-177 supply business (revenue US$273M in 2025, about US$106M annualised manufacturing EBITDA, ITM adjusted EBITDA of -US$45M in 2025 and -US$12M in H1 2026, positive from 2027) and ITM-11, which received a CMC-only complete response letter on 2026-08-07 (the draft's COMPOSE and COMPETE efficacy numbers were not re-checked). At US$8.91 the upfront shares are worth about US$0.94B, not the US$1.25B at signing. Up to 59.1M further shares are possible for milestones. Whether the deal adds or destroys value for current holders I could not determine.",
+ "valueCase": {
+  "whyCheap": "The stock trades at US$8.91, below its 10.09 50-day average and far below the US$19.66 mean target, after falling about 10% following the Q3 print (Precision Medicine flat at US$201M q/q, US dose volumes +1%) and after the ITM deal (31% more shares, US$302M net debt, a loss-making group). Zircaix is still unresolved after a missed H1 2026 resubmission target, and an at-the-market facility, a US$600M convertible and rising R&D (US$240M to US$260M) hang over the cash balance. Net debt of about US$365M against US$252M cash at mid-year and a flat US PSMA-PET market explain much of the discount.",
+  "marketFears": [
+   "Illuccix and Gozellix growth has peaked in the US as the PSMA-PET market stops growing and Pylarify TruVu gains reimbursement parity.",
+   "The ITM deal dilutes holders by 31%, adds debt and a CMC-delayed Lu-177 drug, and distracts management.",
+   "Zircaix and other FDA filings keep slipping because of third-party manufacturing problems, so launches and cash are late.",
+   "R&D of US$240M to US$260M a year plus ITM integration forces equity raises at a low price."
+  ],
+  "closesGap": [
+   {
+    "event": "Shareholder vote on ITM acquisition",
+    "date": "2026-12-01"
+   },
+   {
+    "event": "Zircaix BLA resubmission",
+    "date": "2026-12-20"
+   },
+   {
+    "event": "FY2026 results with 2027 guidance and first Pixclara sales",
+    "date": "2027-02-18"
+   },
+   {
+    "event": "BiPASS pre-biopsy Phase 3 data",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "FDA decision on Zircaix resubmission",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA decision on ITM-11 resubmission (if ITM closes)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "ProstACT Global rPFS readout",
+    "date": "2028-05-31"
+   }
+  ],
+  "trapRisks": [
+   "Illuccix has no regulatory exclusivity, so price cuts, reimbursement steps or generic PSMA-11 would cut margin and peak sales below the modelled US$1.2B at 38%.",
+   "Shareholders may receive less than the modelled value because ITM adds about 105.8M shares and US$302M of debt (plus up to 59.1M milestone shares) for a business that was EBITDA-negative in 2025.",
+   "Equity raised through the at-the-market facility at a low price, and the April 2029 investor put on the US$600M convertible, could absorb free cash flow.",
+   "Cash spent on a growing therapeutics pipeline (TLX591 alone about US$350M) may not return value if Phase 3 trials fail."
+  ],
+  "financing": "Cash of US$252M at 2026-06-30 against about US$617M of debt (nothing due before the April 2029 investor put). H1 2026 operating cash flow was +US$23M and investing -US$34M, and trailing-twelve-month free cash flow was about -US$45M (StockAnalysis), so standalone runway is more than 8 quarters on either pace, but R&D is rising and Q3 cash is not reported. ITM adds US$302M net debt and negative EBITDA until 2027. An at-the-market facility (Morgan Stanley, William Blair; size undisclosed, unused through 2026-10-29) and an F-3ASR shelf are in place; a US$250M raise at US$8.91 would issue about 28M shares (8% dilution), and ITM adds 31% on top.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "My risk-weighted standalone value is about US$2.2B, or about US$6.2 per diluted share (31% below the US$8.91 price), below the US$3.03B market cap, and about 90% of it rests on one product line. The first-pass upside came from a 45% margin, a US$1.2B TLX591 peak and basic shares; correcting those and trimming the imaging lines removes the gap, and the ITM deal adds dilution I did not credit."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "gallium Ga 68 gozetotide kits (Illuccix/Gozellix, PSMA-11)",
+  "reason": "About 90% of the value rests on Illuccix/Gozellix, an approved PSMA-11 kit (about $804M of sales) in a crowded PSMA-PET class (Pylarify, Locametz, Posluma) whose US dose volume growth fell from +5% to +1% and whose Q3 Precision Medicine revenue was flat at US$201M. The 2036 exclusivity date is unverified kit-patent guidance with no regulatory exclusivity, the same PSMA-11 molecule is sold by Novartis and made by academic producers, and the second leg is not proven (Zircaix is delayed with open manufacturing issues, and the therapies are Phase 3 with 12-30% approval odds and no controlled efficacy data).",
+  "exclusivityThrough": "2036",
+  "threats": [
+   "No regulatory exclusivity and no head-to-head data: the PSMA-11 molecule is also sold by Novartis (Locametz) and made by academic producers, so a kit-patent challenge or price competition could end protection before the unverified 2036 date, and a Curium-owned Lantheus with Pylarify's new pass-through status and billing code competes harder for the flat US market.",
+   "US PSMA-PET growth has stalled (Q3 Precision Medicine flat q/q, dose volumes +1%), while about 90% of value sits in one product line; any share loss or reimbursement cut hits the whole franchise.",
+   "The ITM deal adds about 31% more shares and US$302M of net debt to a group that was EBITDA-negative in 2025, ITM-11 has a CMC complete response letter, and a US$600M convertible plus rising R&D leave little room if Zircaix or the Phase 3 therapies (rosopatamab, 131I-IPA, 177Lu-girentuximab) fail to deliver a second leg."
+  ],
+  "checked": true
+ }
+}

@@ -1,0 +1,905 @@
+{
+ "ticker": "RVMD",
+ "name": "Revolution Medicines, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Redwood City, California",
+ "website": "https://www.revmed.com",
+ "status": "independent",
+ "statusNote": "Independent and listed on Nasdaq. EDGAR shows no tender offer, merger proxy or deal 8-K through 25 Nov 2026; filings after the 4 Nov 10-Q are Forms 4, 144 and 13G/A only. BioPharma Dive (26 Aug 2026) cites a Wall Street Journal report that Merck ended talks to buy the company earlier in 2026; price and date are unverified (WSJ not fetchable). The Royalty Pharma term loan requires mandatory prepayment on a change of control.",
+ "profile": "commercial_stage",
+ "oneLiner": "Revolution Medicines sells RASONQUE (daraxonrasib), the first approved RAS(ON) multi-selective inhibitor, for previously treated metastatic pancreatic cancer and has eight Phase 3 trials of three RAS(ON) inhibitors running or starting in pancreatic, lung and colorectal cancer (one run by BeOne).",
+ "whyOnList": "RASONQUE booked $197.6M in its first five weeks after the 26 Aug 2026 approval, and each quarterly print through 2027 resets the launch curve once more than 2,000 expanded-access conversions and stocking wash out (the stock fell 11% on 5 Nov, the day after the Q3 beat). The RASolve 301 Phase 3 readout against docetaxel in previously treated RAS-mutant non-small cell lung cancer (NSCLC), guided for 2027, decides whether daraxonrasib gets a second tumor type. The first-line pancreatic Phase 3 (RASolute 303) could read out near the end of the window, and Erasca's ERAS-0015 moves into Phase 3 in H1 2027.",
+ "therapeuticAreas": [
+  "Oncology",
+  "RAS-mutant solid tumors"
+ ],
+ "market": {
+  "price": 175.67,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 37996.1,
+  "sharesBasicM": 216.292,
+  "sharesDilutedM": 235.4,
+  "sharesNote": "Basic: 216,292,323 common shares outstanding at 30 Oct 2026 (10-Q cover; single class; no pre-funded warrants). Diluted adds, by the treasury method at $175.67: 17.70M options at a $43.13 weighted average exercise price (13.35M net shares), 4.83M unvested RSUs, and 2.17M shares under EQRx warrants at $103.42 per share ($11.50 per 0.1112 share; 0.89M net shares; the 10-Q says the warrants expire in December 2026). The $500M 0.50% convertible notes due 2033 convert at $198.80, above the share price, so their 2.52M shares are excluded and the notes stay in debt. Cash is $3,651.4M at 30 Sep 2026 plus $245M net ($250M less a 2% fee) from the Royalty Pharma term loan tranche funded 8 Oct 2026; that draw added debt, not shares. No equity offering since April 2026 (12.15M shares at $142.00, already in the cover count).",
+  "cashUSDm": 3896.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 1322.3,
+  "debtNote": "$500M face 0.50% convertible senior notes due 1 May 2033 (conversion price $198.80, out of the money, kept in debt) + $250M Royalty Pharma senior secured term loan drawn 8 Oct 2026 (three-month SOFR with a 3.5% floor + 5.75%, interest only, due 8 Oct 2032) + $572.3M carrying value of the liability for future royalties sold to Royalty Pharma ($500M received; 4.55% of annual net sales to $2B, 2.5% on $2-4B, 1.0% on $4-8B, nil above, for 15 years from first sale). Because the royalty is counted here it is not deducted from asset margins. Operating leases ($151.2M) and the uncommenced headquarters leases are excluded.",
+  "quarterlyOpexUSDm": 570.7,
+  "runwayGuidance": "10-Q Note 1: existing resources fund planned operations for at least 12 months after issuance. No longer runway statement in the Q3 2026 release or call. Management reiterated 2026 GAAP operating expense guidance of $2.1B to $2.2B (including $270M to $290M of stock compensation), said full-year 2027 operating expenses will increase, and declined an optional $250M royalty tranche. Up to $1.0B of optional Royalty Pharma capital remains ($500M loan, $500M royalty).",
+  "ltmRevenueUSDm": 197.6,
+  "consensusPriceTargetUSD": 274.68,
+  "analystRatingSummary": "19 Strong Buy, 5 Buy, 1 Hold, 0 Sell (25 analysts); mean target $274.68, median $271.50, range $179 to $350, per stockanalysis.com, Nov 2026. Finviz shows the same mean target with 16 analysts (15 Buy, 1 Hold)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. BeOne milestones and royalties for select Asian markets are undisclosed in amount and sit inside the asset lines. The National Priority Voucher was used on the RASONQUE application and is not a tradable asset.",
+ "thesis": {
+  "bull": [
+   "RASONQUE holds its launch pace after the one-time expanded-access and waiting-patient bolus: Q4 2026 net sales of $426M to $460M (RBC and TD Cowen forecasts) and 2027 sales above the $2.12B consensus.",
+   "RASolve 301 shows a clear progression-free survival win over docetaxel with a supportive survival trend, opening previously treated RAS-mutant NSCLC in 2028.",
+   "RASolute 303 confirms the Phase 1/2 first-line signal (60.7% response rate, 12.8-month median progression-free survival with chemotherapy in 61 patients), moving daraxonrasib to first-line pancreatic cancer and lengthening treatment duration.",
+   "Zoldonrasib (G12D) and elironrasib (G12C) first-line lung combinations showed 82% and 85% response rates in early cohorts, and their Phase 3 programs plus the daraxonrasib and zoldonrasib doublet defend the franchise against mutant-selective rivals.",
+   "Cash of $3.9B and up to $1.0B of optional Royalty Pharma capital fund the Phase 3 program without new equity."
+  ],
+  "bear": [
+   "Q3 sales included stocking and more than 2,000 expanded-access conversions; sicker early patients may stop treatment sooner, and gross-to-net discounts rise from the low end of 20% to 30%, so 2027 prints could fall short of a $38B valuation.",
+   "Erasca's ERAS-0015 showed a 44% confirmed response rate in 25 heavily pretreated pancreatic patients at 32 mg (63% in 8 G12D patients) with no discontinuations for side effects in 54 patients; its first-line pancreatic Phase 3 starts in H1 2027, and FDA review documents showed a smaller RASONQUE response benefit in G12D (24%).",
+   "NSCLC is a harder setting: dermatologic toxicity (86% on the pancreatic label), stomatitis and diarrhea are compared with docetaxel in an open-label trial, and sotorasib and adagrasib beat docetaxel on progression-free survival but not survival.",
+   "Operating expenses of $2.1B to $2.2B in 2026 rise again in 2027; GAAP losses continue and debt and royalty obligations total $1.3B.",
+   "Policy risk: a $39,800 monthly list price draws scrutiny, and Medicare price negotiation can reach small molecules years before the 2042 patent expiry (timing not sourced this session)."
+  ],
+  "keyDebate": "Is daraxonrasib a durable $10B-plus multi-tumor franchise (first-line pancreatic and lung on top of second-line pancreatic), or does the launch settle at $3B to $4B while better-tolerated competitors and mutant-selective drugs take the growth?"
+ },
+ "assets": [
+  {
+   "id": "daraxonrasib-2l-pancreatic",
+   "drug": "daraxonrasib",
+   "brand": "RASONQUE",
+   "codes": "RMC-6236",
+   "indication": "Metastatic pancreatic adenocarcinoma after at least one prior systemic therapy, or in patients not candidates for multiagent systemic therapy (US); monotherapy after at least one prior systemic therapy (EU)",
+   "modality": "small molecule",
+   "target": "RAS(ON), multi-selective (mutant and wild-type KRAS, NRAS, HRAS in the GTP-bound state)",
+   "mechanism": "Oral tri-complex inhibitor that binds cyclophilin A and active GTP-bound RAS, blocking signaling from G12, G13 and Q61 mutant and wild-type RAS.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 26 Aug 2026 under a Commissioner's National Priority Voucher with immediate US launch; European Commission approved 16 Nov 2026 with country-by-country pricing and reimbursement to follow; Japan launch preparation continues with no filing status disclosed.",
+   "designations": "Breakthrough Therapy, Orphan Drug (US), National Priority Voucher, Project Orbis; EU orphan designation and EMA Cancer Medicines Pathfinder phased review",
+   "rights": "Revolution Medicines owns worldwide rights except select Asian markets (Japan and South Korea stay with Revolution) licensed to BeOne Medicines in August 2026 for undisclosed milestones and tiered royalties. Royalty Pharma holds a tiered royalty on worldwide net sales for 15 years from first commercial sale.",
+   "econType": "mixed",
+   "netMarginPct": 60,
+   "econNote": "About 95% of sales in owned territories at a 62% steady-state operating margin (wholly owned oncology) plus about 5% of sales in BeOne's Asian territory at an assumed 15% royalty (rate undisclosed): 0.95 x 62 + 0.05 x 15 = 60. The Royalty Pharma royalty (4.55% falling to 1%) is carried in debt, not deducted here.",
+   "peakSalesUSDm": 4500,
+   "peakSalesBasis": "US: about 22,000 second-line or chemotherapy-ineligible patients a year x 70% share x about 8 months on drug x $29,000 net per month ($39,800 list less about 27% gross-to-net) = $3.6B; ex-US about $0.9B at lower prices. Cross-checks: RBC forecasts about $11.5B peak sales across indications and more than $3B in 2027; stockanalysis.com 2027 revenue consensus is $2.12B. Excludes first-line use, which is in the next line.",
+   "currentAnnualSalesUSDm": 790,
+   "launchYear": 2026.65,
+   "yearsToPeak": 3,
+   "loeYear": 2042.07,
+   "loeBasis": "FDA Orange Book lists patents 12,403,196 (expires 15 Sep 2041) and 12,280,113 (expires 24 Jan 2042); new chemical entity exclusivity runs to 26 Aug 2031. Both patents run more than 14 years past approval, so no patent term extension is assumed.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US and EU on a Phase 3 survival benefit (hazard ratio 0.40). Remaining risk is commercial: treatment duration, gross-to-net and competition.",
+   "keyTrial": "RASolute 302 (NCT06625320): Phase 3, n=500, randomized open-label, daraxonrasib 300 mg once daily (n=248) versus investigator's choice of four chemotherapy regimens (n=252) in previously treated metastatic pancreatic cancer.",
+   "efficacy": "Intent-to-treat median overall survival 13.2 versus 6.7 months (hazard ratio 0.40, 95% confidence interval 0.30-0.53, p<0.0001); median progression-free survival 7.2 versus 3.6 months (hazard ratio 0.49, p<0.0001); response rate 30% versus 11% (label). Exploratory survival hazard ratios: G12V 0.32, G12D 0.49, G12R 0.61 (interval 0.29-1.30); response rates were 50% in G12V and 24% in G12D per BioPharma Dive.",
+   "safety": "Label warnings: dermatologic toxicity (86%, 10% Grade 3), stomatitis (57%), diarrhea (63%), gastrointestinal perforation (0.9%, one fatal), interstitial lung disease (2.4%, one fatal), embryo-fetal toxicity; no boxed warning or contraindication listed. Serious adverse reactions 30%; permanent discontinuation 2.9%. In RASolute 302, Grade 3 or higher treatment-related events were 43.6% versus 57.5% with chemotherapy.",
+   "evidenceGaps": "Real-world treatment duration and discontinuation in sicker commercial patients (not disclosed); benefit in G12R and RAS wild-type subgroups, where intervals cross 1; mature survival beyond 8.5 months median follow-up.",
+   "nextCatalyst": "Q4 and full-year 2026 results with the first full quarter of RASONQUE sales, expected late Feb 2027 (estimated from the 25 Feb 2026 print).",
+   "competition": "RASONQUE beat four chemotherapy regimens in RASolute 302 and NCCN lists it as Category 1 preferred subsequent therapy. Erasca's ERAS-0015 (44% confirmed response rate in 25 mostly third-line patients at 32 mg; no discontinuations for side effects in 54 patients; one earlier fatal pneumonitis at 24 mg) starts a first-line Phase 3 in H1 2027. G12D-selective drugs from Verastem, Astellas and Lilly target the largest mutation subgroup.",
+   "categoryName": "KRAS-mutant pancreatic cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "gemcitabine + nab-paclitaxel (Abraxane, Bristol Myers Squibb), liposomal irinotecan (Onivyde, Ipsen), FOLFIRINOX (generic), ERAS-0015 (Erasca), zoldonrasib (Revolution Medicines), VS-7375 (Verastem/GenFleet), ASP3082 (Astellas), AMG 410 (Amgen), vopimetostat (Tango Therapeutics), Optune Pax (Novocure)",
+   "risks": [
+    "Q3 sales included stocking and expanded-access conversions; steady-state demand is unproven",
+    "Gross-to-net rising from the low end of 20-30%",
+    "ERAS-0015 and G12D-selective competitors",
+    "Price scrutiny and Medicare negotiation before 2042"
+   ],
+   "sources": [
+    {
+     "name": "Revolution Medicines Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+    },
+    {
+     "name": "FDA approval press release for RASONQUE",
+     "date": "2026.08.26",
+     "url": "https://finviz.com/news/385847/us-fda-approves-revolution-medicines-rasonque-daraxonrasib-the-first-broad-ras-targeted-medicine-in-metastatic-pancreatic-cancer"
+    },
+    {
+     "name": "DailyMed RASONQUE label search result",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=daraxonrasib"
+    },
+    {
+     "name": "FDA Orange Book patent and exclusivity, NDA 220910",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220910&Appl_type=N"
+    },
+    {
+     "name": "European Commission approval press release",
+     "date": "2026.11.16",
+     "url": "https://finviz.com/news/423398/european-commission-approves-revolution-medicines-rasonque-daraxonrasib-the-first-broad-ras-targeted-medicine-in-metastatic-pancreatic-cancer"
+    },
+    {
+     "name": "ESMO 2026 subgroup survival press release, RASolute 302",
+     "date": "2026.10.23",
+     "url": "https://finviz.com/news/407179/revolution-medicines-presents-overall-survival-data-for-rasonque-daraxonrasib-across-subgroups-in-previously-treated-metastatic-pancreatic-cancer-at-esmo-2026"
+    },
+    {
+     "name": "ASCO plenary press release, RASolute 302",
+     "date": "2026.05.31",
+     "url": "https://finviz.com/news/358256/revolution-medicines-announces-asco-plenary-presentation-highlighting-unprecedented-results-from-pivotal-phase-3-rasolute-302-clinical-trial-of-daraxonrasib-in-previously-treated-metastatic-pancreatic-cancer"
+    },
+    {
+     "name": "BioPharma Dive: Rasonque off to best cancer drug launch in history",
+     "date": "2026.11.05",
+     "url": "https://finance.yahoo.com/healthcare/articles/revolution-rasonque-off-best-cancer-162100170.html"
+    },
+    {
+     "name": "BioPharma Dive: Revolution drug cleared by FDA (RBC $11.5B peak forecast)",
+     "date": "2026.08.26",
+     "url": "https://finance.yahoo.com/m/96990088-792e-32e9-8827-85118228aff0/revolution-drug-heralded-as-a.html"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript",
+     "date": "2026.11.04",
+     "url": "https://stockanalysis.com/stocks/rvmd/transcripts/725270-q3-2026/"
+    },
+    {
+     "name": "Erasca ERAS-0015 Phase 1 data press release",
+     "date": "2026.11.20",
+     "url": "https://www.stocktitan.net/news/ERAS/erasca-reports-broad-and-robust-phase-1-clinical-efficacy-and-4vn742fctgdk.html"
+    }
+   ]
+  },
+  {
+   "id": "daraxonrasib-1l-pancreatic",
+   "drug": "daraxonrasib",
+   "brand": "RASONQUE",
+   "codes": "RMC-6236",
+   "indication": "First-line metastatic pancreatic adenocarcinoma, as monotherapy or with gemcitabine and nab-paclitaxel",
+   "modality": "small molecule",
+   "target": "RAS(ON), multi-selective",
+   "mechanism": "Oral tri-complex inhibitor of active GTP-bound mutant and wild-type RAS.",
+   "stage": "Phase 3",
+   "stageDetail": "RASolute 303 started 9 Mar 2026; US enrollment is complete and global enrollment is guided to complete in H1 2027; ClinicalTrials.gov lists estimated primary completion in April 2028 and the company has not guided a readout date.",
+   "designations": "Breakthrough Therapy (with gemcitabine and nab-paclitaxel, treatment-naive metastatic disease, announced 14 Sep 2026); NCCN lists it as useful in certain circumstances for treatment-naive disease",
+   "rights": "Same as the approved indication: worldwide except select Asian markets licensed to BeOne; Royalty Pharma royalty applies.",
+   "econType": "mixed",
+   "netMarginPct": 60,
+   "econNote": "Same blend as the approved line: 0.95 x 62 + 0.05 x 15 = 60. Royalty Pharma royalty carried in debt.",
+   "peakSalesUSDm": 5000,
+   "peakSalesBasis": "Incremental to the second-line line. US: about 30,000 first-line treated metastatic patients (my estimate from 67,530 annual pancreatic cancer diagnoses) x 60% share x about 12 months x $29,000 net per month = $6.3B, less about $2.6B of second-line sales displaced = $3.7B; ex-US incremental about $1.3B. Total daraxonrasib across three lines ($11.5B) equals RBC's peak forecast.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.1,
+   "yearsToPeak": 4,
+   "loeYear": 2042.07,
+   "loeBasis": "Same Orange Book patents as the approved indication (latest 24 Jan 2042).",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 78,
+   "posApprovalPct": 73,
+   "posBaseRatePct": 44,
+   "posRationale": "Oncology Phase 3 base rate is about 44%. Raised because the same drug cut the risk of death 60% against chemotherapy in second-line Phase 3, the first-line Phase 1/2 combination showed a 60.7% response rate and 12.8-month median progression-free survival against about 5.5 months historically for chemotherapy, and the FDA granted Breakthrough status. Held below 80 because the first-line data are single-arm (n=61), the combination adds chemotherapy toxicity, and control-arm crossover to commercial RASONQUE can blur the survival endpoint.",
+   "keyTrial": "RASolute 303 (NCT07491445): Phase 3, n=900 (estimated), open-label, three arms: daraxonrasib alone, daraxonrasib plus gemcitabine and nab-paclitaxel, versus gemcitabine and nab-paclitaxel; dual primary endpoints of progression-free survival by blinded review and overall survival for the combination arm versus chemotherapy.",
+   "efficacy": "Phase 1/2 (n=61, daraxonrasib 200 mg plus chemotherapy, cutoff 28 Sep 2026, 18.3 months median follow-up): confirmed response rate 60.7%, complete response 8.2%, disease control 90.2%, median duration of response 11.1 months, median progression-free survival 12.8 months, 12-month survival 76.6%. Monotherapy cohort (about 40 patients, 300 mg, cutoff 1 Dec 2025): response rate 47%, 6-month progression-free survival 71%.",
+   "safety": "Combination, earlier cut (n=40, 1 Dec 2025): Grade 3 or higher treatment-related anemia 33%, neutrophil decrease 20%, fatigue 18%; 5% stopped daraxonrasib and 15% stopped chemotherapy; no Grade 5 treatment-related events. The November 2026 update (n=61) gave no new safety table. Monotherapy: Grade 3 or higher treatment-related events 38%, none Grade 4 or 5.",
+   "evidenceGaps": "No randomized first-line data; the monotherapy arm is a secondary comparison; management expects some control-arm crossover; survival maturity and the readout date depend on event rates.",
+   "nextCatalyst": "RASolute 303 global enrollment completion in H1 2027 (guided); readout estimated around Q2 2028 from the registry (not guided).",
+   "competition": "First-line standards are NALIRIFOX, FOLFIRINOX and gemcitabine plus nab-paclitaxel. Erasca plans a first-line pancreatic Phase 3 of ERAS-0015 in H1 2027, and Tango plans a Phase 3 of vopimetostat plus daraxonrasib in MTAP-deleted disease in H1 2027; Revolution's own zoldonrasib trials (RASolute 305 and 309) target the G12D subset.",
+   "categoryName": "KRAS-mutant pancreatic cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "gemcitabine + nab-paclitaxel (Abraxane, Bristol Myers Squibb), NALIRIFOX (Onivyde, Ipsen), FOLFIRINOX (generic), ERAS-0015 (Erasca), zoldonrasib (Revolution Medicines), vopimetostat (Tango Therapeutics), VS-7375 (Verastem/GenFleet), ASP3082 (Astellas), AMG 410 (Amgen)",
+   "risks": [
+    "Event-driven readout may slip past May 2028",
+    "Added toxicity with chemotherapy",
+    "Open-label design with control-arm crossover",
+    "Off-label first-line use already under way may blunt the label-expansion step-up"
+   ],
+   "sources": [
+    {
+     "name": "ENA 2026 first-line Phase 1/2 update press release",
+     "date": "2026.11.19",
+     "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-presents-updated-phase-1-2-data-for-rasonque-e3r3gax7hr6x.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07491445 (RASolute 303)",
+     "date": "2026.11.16",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07491445"
+    },
+    {
+     "name": "AACR 2026 first-line data press release",
+     "date": "2026.04.21",
+     "url": "https://finviz.com/news/346446/revolution-medicines-to-present-updated-phase-12-clinical-data-for-daraxonrasib-in-first-line-metastatic-pancreatic-cancer-across-monotherapy-and-combination-cohorts-at-the-2026-aacr-annual-meeting"
+    },
+    {
+     "name": "Breakthrough Therapy Designation press release, first-line combination",
+     "date": "2026.09.14",
+     "url": "https://finviz.com/news/391787/revolution-medicines-announces-us-fda-breakthrough-therapy-designation-for-rasonque-daraxonrasib-in-combination-with-chemotherapy-for-first-line-metastatic-pancreatic-cancer"
+    },
+    {
+     "name": "Guggenheim Healthcare Innovation Conference transcript",
+     "date": "2026.11.10",
+     "url": "https://stockanalysis.com/stocks/rvmd/transcripts/786331-3rd-annual-guggenheim-healthcare-innovation-conference/"
+    },
+    {
+     "name": "Revolution Medicines Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+    }
+   ]
+  },
+  {
+   "id": "daraxonrasib-nsclc",
+   "drug": "daraxonrasib",
+   "brand": "RASONQUE",
+   "codes": "RMC-6236",
+   "indication": "Previously treated locally advanced or metastatic RAS-mutant non-small cell lung cancer (after platinum chemotherapy and anti-PD-(L)1 therapy)",
+   "modality": "small molecule",
+   "target": "RAS(ON), multi-selective",
+   "mechanism": "Oral tri-complex inhibitor of active GTP-bound mutant and wild-type RAS.",
+   "stage": "Phase 3",
+   "stageDetail": "RASolve 301 enrollment sites close by the end of November 2026; initial readout guided for 2027; ClinicalTrials.gov lists estimated primary completion on 1 Dec 2027.",
+   "designations": "Breakthrough Therapy (previously treated NSCLC with non-G12C KRAS mutations); NCCN Category 2A for metastatic NSCLC with KRAS G12, G13 or Q61 mutations",
+   "rights": "Worldwide except select Asian markets licensed to BeOne; Royalty Pharma royalty applies.",
+   "econType": "mixed",
+   "netMarginPct": 60,
+   "econNote": "Same blend as the pancreatic lines: 0.95 x 62 + 0.05 x 15 = 60. Royalty Pharma royalty carried in debt.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "US: about 11,000 second-line treated patients a year with non-G12C RAS mutations x 50% share x about 8 months x $29,000 net per month = $1.3B; ex-US $0.7B. No published consensus by indication found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.6,
+   "yearsToPeak": 4,
+   "loeYear": 2042.07,
+   "loeBasis": "Same Orange Book patents as the approved indication (latest 24 Jan 2042).",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 62,
+   "posBaseRatePct": 44,
+   "posRationale": "Oncology Phase 3 base rate is about 44%. Raised because the Phase 1/2 cohort matched to the Phase 3 population showed a 42% response rate and 8.3-month median progression-free survival against roughly 13% and 4 months historically for docetaxel, the mechanism won a Phase 3 survival trial in pancreatic cancer, and sotorasib and adagrasib both beat docetaxel on progression-free survival. Trimmed from the draft because the supporting subgroup is 38 patients from a single-arm study, the trial is open-label, and overall survival is a dual primary endpoint that earlier KRAS drugs missed.",
+   "keyTrial": "RASolve 301 (NCT06881784): Phase 3, n=590 (estimated), randomized 1:1 open-label, daraxonrasib versus docetaxel after one to two prior lines; dual primary endpoints of progression-free survival by blinded review and overall survival in RAS G12X excluding G12C.",
+   "efficacy": "Phase 1/2 (NEJM, 2026; cutoff 21 Jul 2025): 38 docetaxel-naive patients at 160-220 mg had a confirmed response rate of 42% (95% CI 26-59), disease control 89%, median progression-free survival 8.3 months (95% CI 4.0-12.5) and median overall survival 16.0 months.",
+   "safety": "Grade 3 treatment-related events in 25% at 160-220 mg (rash 8%, diarrhea 3%); no Grade 4 or 5 treatment-related events. NSCLC discontinuation rate not reported.",
+   "evidenceGaps": "No randomized lung data; Phase 3 dose and tolerability over longer exposure; survival benefit versus docetaxel with crossover to other RAS drugs.",
+   "nextCatalyst": "RASolve 301 initial Phase 3 readout, guided for 2027 (estimated Q3 to Q4 2027).",
+   "competition": "Docetaxel is the standard for non-G12C RAS mutations, where no targeted drug is approved; sotorasib and adagrasib cover only G12C. Revolution's zoldonrasib (G12D, 52% response rate in 27 patients) and Erasca's ERAS-0015 (58% confirmed response rate in 12 patients at 16-32 mg; potentially registrational second-line trial planned for H1 2027) compete for the same patients.",
+   "categoryName": "KRAS-mutant non-small cell lung cancer (non-G12C)",
+   "categoryArea": "Oncology",
+   "categoryComparators": "docetaxel (generic), zoldonrasib (Revolution Medicines), ERAS-0015 (Erasca), sotorasib (Lumakras, Amgen), adagrasib (Krazati, Bristol Myers Squibb), datopotamab deruxtecan (Datroway, AstraZeneca/Daiichi Sankyo), AMG 410 (Amgen)",
+   "risks": [
+    "Rash and stomatitis burden versus docetaxel in an open-label trial",
+    "Survival endpoint may be immature or confounded at the first readout",
+    "Readout could slip to 2028",
+    "Mutant-selective drugs may take first-line share"
+   ],
+   "sources": [
+    {
+     "name": "NEJM Phase 1/2 NSCLC publication press release",
+     "date": "2026.09.02",
+     "url": "https://finviz.com/news/388411/new-england-journal-of-medicine-publishes-phase-12-clinical-data-on-revolution-medicines-rasonque-daraxonrasib-in-metastatic-non-small-cell-lung-cancer"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06881784 (RASolve 301)",
+     "date": "2026.11.06",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06881784"
+    },
+    {
+     "name": "Revolution Medicines Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+    },
+    {
+     "name": "Erasca ERAS-0015 Phase 1 data press release",
+     "date": "2026.11.20",
+     "url": "https://www.stocktitan.net/news/ERAS/erasca-reports-broad-and-robust-phase-1-clinical-efficacy-and-4vn742fctgdk.html"
+    }
+   ]
+  },
+  {
+   "id": "zoldonrasib-g12d-pancreatic",
+   "drug": "zoldonrasib",
+   "brand": "",
+   "codes": "RMC-9805",
+   "indication": "First-line metastatic RAS G12D pancreatic adenocarcinoma, with chemotherapy or with daraxonrasib",
+   "modality": "small molecule",
+   "target": "RAS(ON) G12D",
+   "mechanism": "Oral covalent tri-complex inhibitor selective for the active GTP-bound RAS G12D mutant.",
+   "stage": "Phase 3",
+   "stageDetail": "RASolute 305 (with chemotherapy) began dosing June 2026 and RASolute 309 (with daraxonrasib) began dosing October 2026; ClinicalTrials.gov estimated primary completion dates are 30 Dec 2028 and March 2029.",
+   "designations": "Orphan Drug (pancreatic cancer, 2026)",
+   "rights": "Worldwide except select Asian markets licensed to BeOne. Royalty Pharma's royalty extends to zoldonrasib if it is approved in the same indication as a daraxonrasib product.",
+   "econType": "mixed",
+   "netMarginPct": 58,
+   "econNote": "About 95% of sales in owned territories at a 60% margin plus about 5% in BeOne territory at an assumed 15% royalty: 0.95 x 60 + 0.05 x 15 = 58. Royalty Pharma royalty carried in debt.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "Incremental to the daraxonrasib lines. US: about 12,000 first-line G12D patients (40% of about 30,000 first-line treated) x 55% share x about 12 months x $25,000 net per month = $2.0B; ex-US $0.8B; less about $0.3B of daraxonrasib displaced by the zoldonrasib plus chemotherapy regimen. Analyst assumption; no consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.9,
+   "yearsToPeak": 4,
+   "loeYear": 2043,
+   "loeBasis": "Estimated: composition patents assumed to run into the early 2040s; exact expiry unverified this session (10-K patent section not opened).",
+   "remainingDevCostUSDm": 450,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 58,
+   "posBaseRatePct": 44,
+   "posRationale": "Oncology Phase 3 base rate is about 44%. Raised for a biomarker-selected population, a RAS(ON) class with a Phase 3 survival win, two independent Phase 3 shots, and first-line response rates of 61% to 82% with chemotherapy and 50% for the doublet in second line. Limited by single-arm data without first-line progression-free survival and Grade 3 or higher rates of 61% to 80% with chemotherapy.",
+   "keyTrial": "RASolute 305 (NCT07621718): Phase 3, n=670, double-blind, zoldonrasib plus investigator's choice of chemotherapy versus placebo plus chemotherapy. RASolute 309 (NCT07805954): Phase 3, n=400, open-label, zoldonrasib plus daraxonrasib versus gemcitabine and nab-paclitaxel. Both have progression-free and overall survival as primary endpoints.",
+   "efficacy": "Phase 1/2 first line with chemotherapy (cutoff 8 Feb 2026): response rate 82% (95% CI 60-95) with modified FOLFIRINOX (41 treated) and 61% (95% CI 42-78) with gemcitabine and nab-paclitaxel (40 treated). Doublet with daraxonrasib in previously treated patients (n=60): response rate 50% second line and 47% later line; median progression-free survival 9.6 and 7.6 months.",
+   "safety": "With chemotherapy: Grade 3 or higher treatment-related events 61% to 80%, mostly neutropenia and anemia; no Grade 5. Doublet: Grade 3 or higher 35% (rash 12%, anemia 10%); 2% stopped zoldonrasib and 5% stopped daraxonrasib.",
+   "evidenceGaps": "No randomized data; no first-line progression-free or overall survival yet; the wide response-rate intervals suggest fewer evaluable patients than treated (count unverified); sequencing against daraxonrasib plus chemotherapy is unclear.",
+   "nextCatalyst": "No readout guided inside the window; RASolute 305 primary completion 30 Dec 2028 per ClinicalTrials.gov.",
+   "competition": "G12D-selective rivals include VS-7375 (Verastem/GenFleet), ASP3082 (Astellas) and Lilly's program; ERAS-0015 reported a 63% confirmed response rate in 8 G12D pancreatic patients. Zoldonrasib can be combined with daraxonrasib inside one company, and Tango reported a 54% response rate for vopimetostat plus zoldonrasib in 35 patients.",
+   "categoryName": "KRAS-mutant pancreatic cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "daraxonrasib (RASONQUE, Revolution Medicines), gemcitabine + nab-paclitaxel (Abraxane, Bristol Myers Squibb), NALIRIFOX (Onivyde, Ipsen), ERAS-0015 (Erasca), VS-7375 (Verastem/GenFleet), ASP3082 (Astellas), AMG 410 (Amgen), vopimetostat (Tango Therapeutics)",
+   "risks": [
+    "Cannibalizes daraxonrasib rather than adding sales",
+    "Readouts fall outside the 18-month window",
+    "Chemotherapy combination toxicity",
+    "Competing G12D drugs reach Phase 3 first"
+   ],
+   "sources": [
+    {
+     "name": "ESMO GI 2026 zoldonrasib combination data press release",
+     "date": "2026.07.02",
+     "url": "https://finviz.com/news/365649/revolution-medicines-presents-phase-12-clinical-data-for-zoldonrasib-combination-regimens-in-patients-with-ras-g12d-metastatic-pancreatic-cancer-at-esmo-gastrointestinal-cancers-congress-2026"
+    },
+    {
+     "name": "ClinicalTrials.gov RASolute 305, RASolute 309 and RASolve 308 records",
+     "date": "2026.11.06",
+     "url": "https://clinicaltrials.gov/api/v2/studies?filter.ids=NCT07805954,NCT07621718,NCT07777822&fields=NCTId,Acronym,OfficialTitle,OverallStatus,EnrollmentCount,DesignMasking,DesignAllocation,PrimaryOutcomeMeasure,PrimaryOutcomeTimeFrame,StartDate,PrimaryCompletionDate,ArmGroupLabel,LastUpdatePostDate"
+    },
+    {
+     "name": "RASolute 309 first patients press release",
+     "date": "2026.10.05",
+     "url": "https://finviz.com/news/398606/revolution-medicines-begins-treating-patients-in-phase-3-rasolute-309-trial-evaluating-rasonque-daraxonrasib-plus-zoldonrasib-as-first-line-treatment-for-metastatic-ras-g12d-pancreatic-cancer"
+    },
+    {
+     "name": "Revolution Medicines Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+    }
+   ]
+  },
+  {
+   "id": "zoldonrasib-g12d-nsclc",
+   "drug": "zoldonrasib",
+   "brand": "",
+   "codes": "RMC-9805",
+   "indication": "RAS G12D non-small cell lung cancer: first-line with pembrolizumab and chemotherapy; previously treated monotherapy",
+   "modality": "small molecule",
+   "target": "RAS(ON) G12D",
+   "mechanism": "Oral covalent tri-complex inhibitor selective for the active GTP-bound RAS G12D mutant.",
+   "stage": "Phase 3",
+   "stageDetail": "RASolve 308 began dosing 20 Oct 2026 with estimated primary completion in October 2029 per ClinicalTrials.gov; the Phase 2 monotherapy expansion cohort in previously treated patients is fully enrolled, with no filing plan disclosed.",
+   "designations": "Breakthrough Therapy for previously treated RAS G12D NSCLC (per the 25 Feb 2026 results release)",
+   "rights": "Worldwide except select Asian markets licensed to BeOne.",
+   "econType": "mixed",
+   "netMarginPct": 58,
+   "econNote": "0.95 x 60 + 0.05 x 15 = 58, same blend as zoldonrasib in pancreatic cancer.",
+   "peakSalesUSDm": 1300,
+   "peakSalesBasis": "US: about 4,500 first-line G12D patients (roughly 4% of NSCLC) x 55% share x 14 months x $25,000 net per month = $0.9B; ex-US $0.4B. Analyst assumption; no consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.9,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "Estimated early-2040s composition patent expiry; unverified this session.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 44,
+   "posRationale": "Oncology Phase 3 base rate is about 44%. Raised modestly for a biomarker-selected population, a double-blind design, monotherapy data in 27 previously treated patients (52% response rate, 11.1-month median progression-free survival, 13% Grade 3 events) and an 82% first-line combination response rate in 28 patients. Held near the base rate because the combination data have 3.4 months of follow-up and include unconfirmed responses, and adding a targeted drug to pembrolizumab and chemotherapy has failed on tolerability for other KRAS drugs.",
+   "keyTrial": "RASolve 308 (NCT07777822): Phase 3, n=430, double-blind, zoldonrasib plus pembrolizumab, pemetrexed and platinum versus placebo plus the same, first-line metastatic non-squamous RAS G12D NSCLC; primary endpoint progression-free survival.",
+   "efficacy": "Monotherapy 1,200 mg in previously treated patients (n=27 evaluable): confirmed response rate 52% (95% CI 32-71), disease control 93%, median progression-free survival 11.1 months, 12-month survival 73%. First line with pembrolizumab and chemotherapy (cutoff 11 May 2026, 28 evaluable, 3.4 months median follow-up): response rate 82% including responses pending confirmation, disease control 100%.",
+   "safety": "Monotherapy (n=40): treatment-related nausea 43%, vomiting 33%, diarrhea 30%, rash 18%; Grade 3 in 13%; 5% discontinued; no Grade 4 or 5 events. First-line combination adverse event rates not published.",
+   "evidenceGaps": "First-line combination durability and liver safety not disclosed in numbers; small samples; no accelerated approval filing plan disclosed for the monotherapy cohort.",
+   "nextCatalyst": "No dated event guided; possible update from the fully enrolled Phase 2 monotherapy cohort in 2027 (estimated, not guided).",
+   "competition": "No G12D drug is approved in lung cancer. Daraxonrasib (RASolve 301), ERAS-0015 (60% confirmed response rate in 5 G12D lung patients) and G12D-selective drugs from Verastem, Astellas and Lilly target the same patients; standard first-line care is pembrolizumab plus chemotherapy.",
+   "categoryName": "KRAS-mutant non-small cell lung cancer (non-G12C)",
+   "categoryArea": "Oncology",
+   "categoryComparators": "pembrolizumab + chemotherapy (Keytruda, Merck), docetaxel (generic), daraxonrasib (RASONQUE, Revolution Medicines), ERAS-0015 (Erasca), VS-7375 (Verastem/GenFleet), ASP3082 (Astellas)",
+   "risks": [
+    "Readout not before late 2029",
+    "Combination tolerability with immunotherapy",
+    "Small patient population",
+    "Overlap with daraxonrasib in the same patients"
+   ],
+   "sources": [
+    {
+     "name": "AACR 2026 zoldonrasib NSCLC data press release",
+     "date": "2026.04.19",
+     "url": "https://finviz.com/news/345614/revolution-medicines-to-present-updated-phase-1-clinical-data-for-zoldonrasib-in-patients-with-previously-treated-kras-g12d-non-small-cell-lung-cancer-at-the-2026-aacr-annual-meeting"
+    },
+    {
+     "name": "Q2 2026 results press release (first-line combination data)",
+     "date": "2026.08.05",
+     "url": "https://finviz.com/news/377808/revolution-medicines-reports-second-quarter-2026-financial-results-and-update-on-corporate-progress"
+    },
+    {
+     "name": "RASolve 308 first patients press release",
+     "date": "2026.10.20",
+     "url": "https://finviz.com/news/404463/revolution-medicines-begins-treating-patients-in-phase-3-rasolve-308-trial-evaluating-zoldonrasib-in-combination-with-pembrolizumab-and-chemotherapy-as-first-line-treatment-for-patients-with-metastatic-ras-g12d-non-squamous-non-small-cell-lung-cancer"
+    },
+    {
+     "name": "Q4 2025 results press release (Breakthrough designation)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526071517/rvmd-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov RASolve 308 record",
+     "date": "2026.11.04",
+     "url": "https://clinicaltrials.gov/api/v2/studies?filter.ids=NCT07805954,NCT07621718,NCT07777822&fields=NCTId,Acronym,OfficialTitle,OverallStatus,EnrollmentCount,DesignMasking,DesignAllocation,PrimaryOutcomeMeasure,PrimaryOutcomeTimeFrame,StartDate,PrimaryCompletionDate,ArmGroupLabel,LastUpdatePostDate"
+    }
+   ]
+  },
+  {
+   "id": "zoldonrasib-g12d-colorectal",
+   "drug": "zoldonrasib",
+   "brand": "",
+   "codes": "RMC-9805",
+   "indication": "First-line metastatic RAS G12D colorectal cancer, with cetuximab and FOLFOX or FOLFIRI",
+   "modality": "small molecule",
+   "target": "RAS(ON) G12D",
+   "mechanism": "Oral covalent tri-complex inhibitor selective for the active GTP-bound RAS G12D mutant.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2 colorectal cohorts are ongoing; the global Phase 3 RASonate 312, funded and run by BeOne Medicines, was described as being initiated on the 4 Nov 2026 call, with a data update and trial design due in H1 2027 (slipped from Q4 2026 guidance). The trial is not yet on ClinicalTrials.gov.",
+   "designations": "None found",
+   "rights": "Revolution keeps rights outside BeOne's select Asian markets; BeOne funds and conducts the Phase 3 on Revolution's behalf.",
+   "econType": "mixed",
+   "netMarginPct": 55,
+   "econNote": "About 90% of sales in owned territories at a 60% margin plus about 10% in BeOne territory at an assumed 15% royalty: 0.90 x 60 + 0.10 x 15 = 55.5, rounded to 55.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "US: about 6,000 first-line G12D patients (roughly 12% of metastatic colorectal cancer) x 40% share x 12 months x $25,000 net per month = $0.7B; ex-US $0.3B. Analyst assumption.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "Estimated early-2040s composition patent expiry; unverified this session.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 22,
+   "posBaseRatePct": 11,
+   "posRationale": "Oncology Phase 2 base rate is about 11%. Doubled for a biomarker-selected program with a partner committing to fund a global Phase 3, but no colorectal efficacy numbers have been published and RAS inhibitors have been less active in colorectal cancer than in pancreatic or lung cancer.",
+   "keyTrial": "RASonate 312: global randomized Phase 3 of zoldonrasib plus cetuximab and FOLFOX or FOLFIRI versus standard of care in treatment-naive metastatic RAS G12D colorectal cancer; size and endpoints not disclosed.",
+   "efficacy": "No colorectal efficacy data published; update guided for H1 2027.",
+   "safety": "Colorectal-specific safety not disclosed; in lung cancer monotherapy Grade 3 treatment-related events were 13%.",
+   "evidenceGaps": "Response rate, durability and tolerability with cetuximab and chemotherapy are all undisclosed.",
+   "nextCatalyst": "Colorectal clinical data update and RASonate 312 design in H1 2027 (guided).",
+   "competition": "No G12D drug is approved in colorectal cancer; G12C drugs with cetuximab or panitumumab are approved for the G12C subset. Alterome's ALTA3263 with cetuximab showed a 31% response rate in KRAS-mutant colorectal cancer, Erasca reported early responses for ERAS-0015 with panitumumab, and Verastem and Astellas have G12D programs.",
+   "categoryName": "KRAS-mutant colorectal cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "FOLFOX or FOLFIRI + bevacizumab (generic/Avastin, Roche), adagrasib + cetuximab (Krazati, Bristol Myers Squibb), sotorasib + panitumumab (Lumakras, Amgen), ALTA3263 (Alterome), ERAS-0015 (Erasca), VS-7375 (Verastem/GenFleet), ASP3082 (Astellas)",
+   "risks": [
+    "No efficacy data disclosed",
+    "Phase 3 not yet posted on the registry",
+    "Partner controls trial execution"
+   ],
+   "sources": [
+    {
+     "name": "Revolution Medicines Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+    },
+    {
+     "name": "BeOne and Revolution Medicines collaboration press release",
+     "date": "2026.08.10",
+     "url": "https://finviz.com/news/379625/beone-medicines-and-revolution-medicines-announce-clinical-development-and-regional-commercialization-collaboration"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript",
+     "date": "2026.11.04",
+     "url": "https://stockanalysis.com/stocks/rvmd/transcripts/725270-q3-2026/"
+    },
+    {
+     "name": "BioPharma Dive: Erasca data add to pressure (Alterome data)",
+     "date": "2026.11.20",
+     "url": "https://finance.yahoo.com/healthcare/articles/erasca-data-add-pressure-facing-171800298.html"
+    }
+   ]
+  },
+  {
+   "id": "elironrasib-g12c-nsclc",
+   "drug": "elironrasib",
+   "brand": "",
+   "codes": "RMC-6291",
+   "indication": "First-line metastatic RAS G12C non-small cell lung cancer, with pembrolizumab and platinum chemotherapy",
+   "modality": "small molecule",
+   "target": "RAS(ON) G12C",
+   "mechanism": "Oral covalent tri-complex inhibitor selective for the active GTP-bound RAS G12C mutant.",
+   "stage": "Phase 3",
+   "stageDetail": "The company initiated RASolve 307 in Q4 2026 per the 4 Nov 2026 release; the trial is not on ClinicalTrials.gov, so size, control arm and completion date are unverified.",
+   "designations": "Breakthrough Therapy (the company counts elironrasib among its three RAS(ON) inhibitors with the designation; the indication was not confirmed this session)",
+   "rights": "Worldwide except select Asian markets licensed to BeOne.",
+   "econType": "mixed",
+   "netMarginPct": 55,
+   "econNote": "About 95% of sales in owned territories at a 57% margin (crowded class, heavier selling cost) plus about 5% in BeOne territory at an assumed 15% royalty: 0.95 x 57 + 0.05 x 15 = 55.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "US: about 12,000 first-line G12C patients x 15% share (fifth entrant behind Amgen, Bristol Myers Squibb, Lilly, Merck and Roche) x 14 months x $22,000 net per month = $0.55B; ex-US $0.35B. Analyst assumption.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.8,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "Estimated early-2040s composition patent expiry; unverified this session.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 52,
+   "posApprovalPct": 46,
+   "posBaseRatePct": 44,
+   "posRationale": "Oncology Phase 3 base rate is about 44%. G12C is a validated target with two approved drugs, and the first-line combination cohort showed an 85% confirmed response rate in 39 patients with a liver safety profile the company calls favorable. Held near the base rate because the data are single-arm with 8.7 months of follow-up, adverse event rates are unpublished, and the Phase 3 design is undisclosed.",
+   "keyTrial": "RASolve 307: global Phase 3 of elironrasib plus pembrolizumab and platinum doublet in treatment-naive metastatic RAS G12C NSCLC; size, control arm and endpoints unverified.",
+   "efficacy": "First line with pembrolizumab and platinum doublet (cutoff 11 May 2026, n=39, 8.7 months median follow-up): confirmed response rate 85%, disease control 97%, 95% progression-free at 6 months, response rates of 50% to 100% across PD-L1 subgroups. Monotherapy data in previously treated patients were not re-verified.",
+   "safety": "The company reports manageable safety and a favorable liver profile for the first-line combination; no adverse event rates were published in the release.",
+   "evidenceGaps": "Adverse event rates, durability beyond 6 months, Phase 3 design details and a registry entry are not available.",
+   "nextCatalyst": "No dated event guided inside the window.",
+   "competition": "Sotorasib and adagrasib are approved in second line; olomorasib (Lilly), calderasib (Merck) and divarasib (Roche) are in Phase 3 ahead of elironrasib. Elironrasib's case rests on activity after prior G12C inhibitors and pairing with daraxonrasib.",
+   "categoryName": "KRAS G12C non-small cell lung cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "sotorasib (Lumakras, Amgen), adagrasib (Krazati, Bristol Myers Squibb), olomorasib (Eli Lilly), calderasib (Merck), divarasib (Roche), pembrolizumab + chemotherapy (Keytruda, Merck)",
+   "risks": [
+    "Late entrant in a crowded class",
+    "Combination liver toxicity seen with other G12C drugs",
+    "Phase 3 design and safety numbers undisclosed"
+   ],
+   "sources": [
+    {
+     "name": "Q2 2026 results press release (first-line combination data)",
+     "date": "2026.08.05",
+     "url": "https://finviz.com/news/377808/revolution-medicines-reports-second-quarter-2026-financial-results-and-update-on-corporate-progress"
+    },
+    {
+     "name": "Revolution Medicines Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+    },
+    {
+     "name": "ClinicalTrials.gov search for RASolve 307, RASonate 312 and elironrasib",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=RASolve%20307%20OR%20RASonate%20312%20OR%20elironrasib&pageSize=20&fields=NCTId,BriefTitle,Acronym,OverallStatus,EnrollmentCount,PrimaryCompletionDate,StartDate,Phase,LeadSponsorName,LastUpdatePostDate,PrimaryOutcomeMeasure"
+    },
+    {
+     "name": "Pharma Voice: Revolution's pancreatic cancer winning streak (competitor list)",
+     "date": "2026.04.29",
+     "url": "https://finance.yahoo.com/m/58142668-35b0-34dc-b1dc-399fde9a5291/revolution%E2%80%99s-on-a-pancreatic.html"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-11-30",
+   "windowEnd": "2026-11-30",
+   "dateLabel": "By end of Nov 2026",
+   "certainty": "guided",
+   "event": "RASolve 301 (daraxonrasib versus docetaxel, previously treated RAS-mutant NSCLC) closes enrollment at all sites",
+   "assetId": "daraxonrasib-nsclc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Company confirms enrollment closed at about 590 patients and keeps the 2027 readout guidance.",
+   "sourceUrl": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "First-in-human trial start for RM-055, a catalytic mutant-targeted RAS(ON) inhibitor",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patient dosed by year end.",
+   "sourceUrl": "https://stockanalysis.com/stocks/rvmd/transcripts/786351-jefferies-global-healthcare-conference/"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "Mid-Jan 2027 (estimated from the 12 Jan 2026 presentation)",
+   "certainty": "estimated",
+   "event": "J.P. Morgan Healthcare Conference presentation: 2027 milestones and a possible preliminary Q4 2026 RASONQUE sales figure (management has not said whether it will pre-announce)",
+   "assetId": "daraxonrasib-2l-pancreatic",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Preliminary Q4 net sales above the roughly $413M implied by the $610.6M 2026 revenue consensus, plus a dated window for the RASolve 301 readout.",
+   "sourceUrl": "https://stockanalysis.com/stocks/rvmd/transcripts/"
+  },
+  {
+   "date": "2027-02-24",
+   "windowEnd": "2027-03-01",
+   "dateLabel": "Late Feb 2027 (estimated from the 25 Feb 2026 print)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results: first full quarter of RASONQUE US sales, first EU sales, 2027 expense guidance",
+   "assetId": "daraxonrasib-2l-pancreatic",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Q4 net sales at or above $445M (RBC forecasts $426M, TD Cowen $460M; consensus implies about $413M), about 10,000 patients on drug, gross-to-net still inside 20% to 30%, and no sign of early discontinuation in the launch cohort.",
+   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/revolution-rasonque-off-best-cancer-162100170.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Zoldonrasib colorectal cancer clinical data update and RASonate 312 Phase 3 design",
+   "assetId": "zoldonrasib-g12d-colorectal",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Response rate above 40% with cetuximab and chemotherapy in first-line G12D colorectal cancer with manageable toxicity, and a Phase 3 design with a progression-free survival primary endpoint.",
+   "sourceUrl": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "RASolute 303 (first-line metastatic pancreatic cancer) completes global enrollment",
+   "assetId": "daraxonrasib-1l-pancreatic",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "All 900 patients enrolled by mid-2027 and the company gives a readout window in the first half of 2028 or earlier.",
+   "sourceUrl": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (Tango guidance)",
+   "certainty": "guided",
+   "event": "Tango Therapeutics starts a registrational Phase 3 of vopimetostat plus daraxonrasib in first-line MTAP-deleted pancreatic cancer",
+   "assetId": "daraxonrasib-1l-pancreatic",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Trial starts on time with daraxonrasib as the backbone; the supporting cohort showed an 82% response rate in 22 patients.",
+   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/tango-therapeutics-stock-falls-despite-120415351.html"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "Early May 2027 (estimated from the 6 May 2026 print)",
+   "certainty": "estimated",
+   "event": "Q1 2027 results and RASONQUE sales",
+   "assetId": "daraxonrasib-2l-pancreatic",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Sequential sales growth after the bolus quarter, tracking to at least the $2.12B 2027 consensus.",
+   "sourceUrl": "https://stockanalysis.com/stocks/rvmd/forecast/"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Initial monotherapy data for RMC-5127, an oral RAS(ON) G12V-selective inhibitor",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Response rate above 40% in G12V pancreatic or lung cancer at the recommended Phase 2 dose with less rash than daraxonrasib.",
+   "sourceUrl": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+  },
+  {
+   "date": "2027-08-04",
+   "windowEnd": "2027-08-11",
+   "dateLabel": "Early Aug 2027 (estimated from the 5 Aug 2026 print)",
+   "certainty": "estimated",
+   "event": "Q2 2027 results and RASONQUE sales",
+   "assetId": "daraxonrasib-2l-pancreatic",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Quarterly sales above $550M with stable treatment duration and growing EU contribution.",
+   "sourceUrl": "https://stockanalysis.com/stocks/rvmd/forecast/"
+  },
+  {
+   "date": "2027-09-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "RASolve 301 Phase 3 initial readout: daraxonrasib versus docetaxel in previously treated RAS-mutant NSCLC",
+   "assetId": "daraxonrasib-nsclc",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Progression-free survival hazard ratio of 0.60 or better in the non-G12C G12 population with a favorable survival trend and discontinuation for side effects below docetaxel.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06881784"
+  },
+  {
+   "date": "2027-11-03",
+   "windowEnd": "2027-11-10",
+   "dateLabel": "Early Nov 2027 (estimated from the 4 Nov 2026 print)",
+   "certainty": "estimated",
+   "event": "Q3 2027 results and RASONQUE sales",
+   "assetId": "daraxonrasib-2l-pancreatic",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Annualized run-rate above $2.5B.",
+   "sourceUrl": "https://stockanalysis.com/stocks/rvmd/forecast/"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Around Q4 2027 to Q1 2028 (estimated, follows the readout)",
+   "certainty": "estimated",
+   "event": "Supplemental NDA submission for daraxonrasib in previously treated RAS-mutant NSCLC",
+   "assetId": "daraxonrasib-nsclc",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 66,
+   "winLooksLike": "Submission within three months of a positive readout with priority review.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06881784"
+  },
+  {
+   "date": "2028-02-23",
+   "windowEnd": "2028-03-01",
+   "dateLabel": "Late Feb 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results: first full calendar year of RASONQUE sales",
+   "assetId": "daraxonrasib-2l-pancreatic",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "2027 sales at or above $2.5B against a $2.12B consensus and a path to operating profit.",
+   "sourceUrl": "https://stockanalysis.com/stocks/rvmd/forecast/"
+  },
+  {
+   "date": "2028-05-03",
+   "windowEnd": "2028-05-10",
+   "dateLabel": "Early May 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2028 results and RASONQUE sales",
+   "assetId": "daraxonrasib-2l-pancreatic",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Continued sequential growth with no share loss to new entrants.",
+   "sourceUrl": "https://stockanalysis.com/stocks/rvmd/forecast/"
+  },
+  {
+   "date": "2028-05-15",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Around Q2 2028 (estimated from the registry primary completion of April 2028; not guided)",
+   "certainty": "estimated",
+   "event": "RASolute 303 Phase 3 readout: daraxonrasib alone and with chemotherapy versus chemotherapy in first-line metastatic pancreatic cancer",
+   "assetId": "daraxonrasib-1l-pancreatic",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 78,
+   "winLooksLike": "Combination arm beats gemcitabine and nab-paclitaxel on progression-free survival (hazard ratio 0.55 or better) with a positive overall survival trend despite crossover, and the monotherapy arm also positive.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07491445"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447253/rvmd-20260930.htm"
+  },
+  {
+   "name": "Q3 2026 financial results press release",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+  },
+  {
+   "name": "Q3 2026 earnings call transcript",
+   "date": "2026.11.04",
+   "url": "https://stockanalysis.com/stocks/rvmd/transcripts/725270-q3-2026/"
+  },
+  {
+   "name": "Jefferies Global Healthcare Conference transcript",
+   "date": "2026.11.16",
+   "url": "https://stockanalysis.com/stocks/rvmd/transcripts/786351-jefferies-global-healthcare-conference/"
+  },
+  {
+   "name": "Form 8-K: Royalty Pharma Tranche A loan funded and Tranche 3 royalty declined",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1628171/000162817126000004/rvmd-20261008.htm"
+  },
+  {
+   "name": "Form 8-K: new headquarters leases",
+   "date": "2026.09.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526377362/rvmd-20260827.htm"
+  },
+  {
+   "name": "Press release: closing of April 2026 common stock and convertible notes offerings",
+   "date": "2026.04.17",
+   "url": "https://finviz.com/news/345559/revolution-medicines-announces-closing-of-concurrent-upsized-public-offerings-with-aggregate-gross-proceeds-of-approximately-22-billion-including-full-exercise-of-underwriters-option-to-purchase-additional-shares"
+  },
+  {
+   "name": "10-Q Note 1: organization and liquidity",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447253/R10.htm"
+  },
+  {
+   "name": "10-Q Note 9: liability related to the sale of future royalties",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447253/R18.htm"
+  },
+  {
+   "name": "10-Q Note 10: term loan facility",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447253/R19.htm"
+  },
+  {
+   "name": "10-Q Note 11: convertible senior notes",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447253/R20.htm"
+  },
+  {
+   "name": "10-Q Note 12: warrant liability",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447253/R21.htm"
+  },
+  {
+   "name": "10-Q Note 14: stock-based compensation",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447253/R23.htm"
+  },
+  {
+   "name": "10-Q Note 15: net loss per share and excluded securities",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447253/R24.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Revolution Medicines",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=RVMD&type=&dateb=&owner=include&count=20"
+  },
+  {
+   "name": "stockanalysis.com analyst forecast and statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/rvmd/forecast/"
+  },
+  {
+   "name": "stockanalysis.com price history",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/rvmd/history/"
+  },
+  {
+   "name": "Finviz quote page and headline list",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=RVMD"
+  },
+  {
+   "name": "Earnings Whispers: RASONQUE launch crushes revenue forecasts",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/news/416358/revolution-medicines-rasonque-launch-crushes-revenue-forecasts-but-the-first-quarter-is-hard-to-extrapolate"
+  },
+  {
+   "name": "BioPharma Dive: Erasca data add to pressure facing Revolution's cancer drug",
+   "date": "2026.11.20",
+   "url": "https://finance.yahoo.com/healthcare/articles/erasca-data-add-pressure-facing-171800298.html"
+  },
+  {
+   "name": "BioPharma Dive: FDA review documents spark Revolution sell-off",
+   "date": "2026.10.09",
+   "url": "https://finance.yahoo.com/healthcare/articles/fda-review-docs-spark-revolution-151800367.html"
+  },
+  {
+   "name": "Pharmaceutical Technology: RevMed CEO on the launch (expanded access above 2,000 patients)",
+   "date": "2026.11.16",
+   "url": "https://finance.yahoo.com/healthcare/articles/revmed-ceo-tackling-complex-launch-171502115.html"
+  }
+ ],
+ "researchNotes": "MODEL CHECK. With the corrected inputs my approximation of the model at 10.5% gives: second-line pancreatic about $14.2B; first-line pancreatic about $7.7B risk-weighted; NSCLC about $2.7B; zoldonrasib pancreatic about $2.4B, NSCLC about $0.8B, colorectal about $0.3B; elironrasib about $0.35B; total about $28.4B. Plus cash $3.9B less debt $1.3B gives about $31B, or about $132 per diluted share, roughly 25% below $175.67 and inside the 50% band. Inputs were not bent toward the price or the $274.68 mean target. Likely reasons for the gap: programs left out (below), off-label first-line and lung use, analyst peak estimates above mine, and takeover interest. Risks the model does not capture: Medicare negotiation before 2042 and the Royalty Pharma royalty, which is in debt at its $572.3M carrying value although I estimate its present value at $0.9B to $1.1B if sales reach my peaks. The second-line line uses a 3-year ramp, shorter than the 4 to 5 year guide, because the 2027 revenue consensus of $2.12B is already 47% of the $4.5B peak. currentAnnualSalesUSDm of $790M is the reported partial quarter ($197.6M, about five weeks including stocking and expanded-access conversions) times four; management said Q3 should not be extrapolated.\n\nLEFT OUT OF ASSET LINES: daraxonrasib adjuvant pancreatic cancer (RASolute 304, n=500, primary completion May 2029); daraxonrasib colorectal and first-line lung combinations; RMC-5127 (G12V, Phase 1, n=574, initial data 2027); RM-055 (first-in-human Q4 2026); combinations with Tango's vopimetostat, Summit's ivonescimab, BeOne's PRMT5 inhibitor and trispecific antibody, and Bristol Myers Squibb's pumitamig (four cohorts agreed October 2026).\n\nCATALYSTS REMOVED OR NOT LISTED: the draft's FDA decision on daraxonrasib in NSCLC was dated 31 May 2028 to fit the window; with a 2027 readout and a filing around Q4 2027 to Q1 2028, my best estimate is mid-2028, outside the window. Competitor events that could move the stock are not listed as catalysts: Erasca plans a first-line pancreatic Phase 3 and a second-line NSCLC registrational trial in H1 2027 and combination data in 2027. On 16 Nov 2026 the CEO said a large set of Phase 3 readouts comes over the next 12 to 24 months without dates. The J.P. Morgan conference date is my inference from the 12 Jan 2026 presentation.\n\nUNVERIFIED: (1) Merck approach: only a BioPharma Dive reference to a WSJ report that Merck ended talks; price and date not confirmed. (2) BeOne deal economics: the press release gives no upfront, milestone or royalty figures and the 10-Q notes opened do not mention BeOne, so milestonesUSDm is 0 and the 15% royalty in margins is my assumption. (3) Japan filing status and timing. (4) RASolve 307 design and RASonate 312 registry entry (neither is on ClinicalTrials.gov). (5) Zoldonrasib and elironrasib patent expiries (2043 is an estimate). (6) The indication of elironrasib's Breakthrough designation. (7) Orphan exclusivity date for RASONQUE (the Orange Book page showed new chemical entity exclusivity to 26 Aug 2031). (8) RASolute 303 readout timing: not guided; April 2028 is the registry's estimated primary completion and the readout could fall outside the window. (9) NSCLC filing date is my inference. (10) Evaluable patient counts behind the zoldonrasib plus chemotherapy response rates. (11) Whether the EU approval is full or conditional. (12) Corporate presentation not opened (ir.revmed.com returned 403); the main 10-Q document did not load in full, so note data came from the XBRL R pages. (13) Medicare negotiation timing was not sourced this session.\n\nCONFLICTS: Response rate in RASolute 302 is 30% in the label, 31.6% in the ASCO release and 32% in BioPharma Dive; the label is used. Discontinuation is 2.9% for adverse reactions in the label, 1.2% for treatment-related events in the ASCO release and \"under 2%\" per the CEO; the label is used. BioPharma Dive presents ERAS-0015's 44% response rate against a 122-patient study, but Erasca's release shows it comes from 25 pancreatic patients at 32 mg; the release is used. Pharmaceutical Technology quotes 12.4 months median survival versus 13.2 in the label. Finviz shows 16 analysts versus 25 on stockanalysis.com (same $274.68 mean target). Q3 revenue expectations were $28.4M per Earnings Whispers and $50M to $100M per BioPharma Dive. Finviz dates the ASCO release 22 May 2026 but the release text is dated 31 May. stockanalysis.com total debt of $1.21B includes leases and excludes the $250M October loan; my $1.32B uses 10-Q notes plus the 8-K.\n\nOTHER POINTS: If drawn, Royalty Pharma tranches 4 and 5 (up to $500M, tied to a net sales milestone before 2029 and a positive first-line pancreatic Phase 3 before 2030) add royalties of 6.30%, 3.75% and 2.00% on the same sales tiers; term loan tranches B and C (up to $500M) need commercial milestones before 1 Jan 2028. EQRx warrants (2.17M shares at $103.42) expire in December 2026 and are in the money. New headquarters leases (672,000 square feet, about $2.7M a month at full commencement from 2027-2028, terms to 2042) are contingent on the landlords closing their purchase and are not in debt; the landlords are majority owned by Farallon funds, a 6.4% shareholder.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "daraxonrasib (RASONQUE)",
+  "reason": "RASONQUE is approved in the US (26 Aug 2026) and EU (16 Nov 2026) on a randomized Phase 3 in previously treated metastatic pancreatic cancer (median survival 13.2 vs 6.7 months, hazard ratio 0.40), is the first broad RAS(ON) inhibitor with a $4.5B second-line peak estimate, has Orange Book patents to Jan 2042, and keeps about 60% of sales (Royalty Pharma's 4.55%-to-1% royalty sits in debt; BeOne holds only select Asian markets). The weakness is that the company is still one drug in one tumor type, because the first-line pancreatic ($5.0B) and lung ($2.0B) Phase 3 trials are open-label with no randomized data yet and the other RAS(ON) drugs rest on single-arm data, while Erasca's ERAS-0015 and G12D-selective drugs are closing in.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "Better-tolerated or mutant-selective RAS drugs (Erasca's ERAS-0015 with a first-line pancreatic Phase 3 in H1 2027, G12D inhibitors from Verastem, Astellas and Lilly) could take first-line pancreatic and lung share, and FDA review documents showed a smaller response benefit in G12D (24%).",
+   "The second legs are unproven: RASolute 303 (first-line pancreatic) and RASolve 301 (lung vs docetaxel) are open-label, and sotorasib and adagrasib beat docetaxel on progression-free survival but not survival; without them the franchise settles near a $3B-$4B second-line base.",
+   "Pricing and policy pressure: a $39,800 monthly list price, gross-to-net rising from the low end of 20% toward 30%, and Medicare negotiation of small molecules before the 2042 patent expiry (timing not sourced in the record); dermatologic toxicity (86%) could also shorten real-world treatment duration."
+  ],
+  "checked": true
+ }
+}

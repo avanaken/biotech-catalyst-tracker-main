@@ -1,0 +1,454 @@
+{
+ "id": "hr-positive-breast-cancer",
+ "drugToBeat": {
+  "drug": "capivasertib (Truqap)",
+  "company": "AstraZeneca",
+  "why": "It is the established post-CDK4/6 AKT inhibitor standard for PIK3CA/AKT1/PTEN-altered disease (CAPItello-291, n=708), has the largest disclosed class sales (about $855 million annualised, all indications) and is the active comparator in Relay's ReDiscover-2 Phase 3 (NCT06982521, registry-verified)."
+ },
+ "incumbentFlaw": "Capivasertib gives only 7.3 vs 3.1 months median PFS (HR 0.50) in altered tumors, with no significant overall survival gain (HR 0.83) and only exploratory benefit in non-altered tumors (HR 0.79). Diarrhea (72%) and cutaneous reactions (58%, Grade 3-4 17%) are frequent, and dosing is twice daily on a 4-days-on, 3-days-off schedule.",
+ "scores": [
+  {
+   "drug": "capivasertib + fulvestrant",
+   "company": "AstraZeneca",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "CAPItello-291 altered subgroup: PFS 7.3 vs 3.1 months, HR 0.50; diarrhea 72%, discontinuation 10%; oral, intermittent twice-daily dosing."
+  },
+  {
+   "drug": "gedatolisib + fulvestrant +/- palbociclib (2L PIK3CA wild-type)",
+   "company": "Celcuity",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 1,
+   "evidence": 4,
+   "note": "VIKTORIA-1 wild-type cohort: PFS 9.3 vs 2.0 months, HR 0.24 against fulvestrant alone (weak control, so efficacy is capped at 4); stomatitis 72%, discontinuation 12%, weekly infusion."
+  },
+  {
+   "drug": "gedatolisib + fulvestrant +/- palbociclib (2L PIK3CA-mutant)",
+   "company": "Celcuity",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 1,
+   "evidence": 4,
+   "note": "VIKTORIA-1 mutant cohort (company release, 2 Jun 2026): 11.1 vs 5.6 months vs alpelisib, HR 0.50; treatment-related discontinuation 2.6% vs 7.1%, Grade 3+ neutropenia 58.8% with the triplet; never tested against capivasertib; FDA decision due 25 Jun 2027."
+  },
+  {
+   "drug": "inavolisib + palbociclib + fulvestrant (1L)",
+   "company": "Roche",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "INAVO120: PFS 15.0 vs 7.3 months, HR 0.43, and the only significant overall survival gain (HR 0.67); glucose rise 85%; first-line mutant disease only."
+  },
+  {
+   "drug": "giredestrant + everolimus (2L ESR1-mutated)",
+   "company": "Roche",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "evERA ESR1-mutated: PFS 10.0 vs 5.5 months, HR 0.38 against an everolimus-containing control; pneumonitis 23%, serious adverse reactions 29%."
+  },
+  {
+   "drug": "imlunestrant monotherapy (2L ESR1-mutated)",
+   "company": "Eli Lilly",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 5,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "EMBER-3 ESR1-mutated: PFS 5.5 vs 3.8 months, HR 0.62; discontinuation 4.6%, Grade 3-4 diarrhea 0.6%; final overall survival due at SABCS Dec 2026."
+  },
+  {
+   "drug": "alpelisib + fulvestrant",
+   "company": "Novartis",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 1,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "SOLAR-1 HR 0.65 but only 5.6 months in the post-CDK4/6 VIKTORIA-1 arm; Grade 3-4 hyperglycemia 39%, discontinuation 21%."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "VIKTORIA-1 PIK3CA-mutant cohort (NCT05501886; company calls it Study 2)",
+   "comparison": "Gedatolisib + palbociclib + fulvestrant (triplet) or gedatolisib + fulvestrant (doublet) vs alpelisib + fulvestrant, PIK3CA-mutant, after CDK4/6 inhibitor plus aromatase inhibitor (open-label, randomized about 3:3:1, about 350 patients)",
+   "status": "Active, not recruiting; registry primary completion 30 Jun 2026 (estimated); no results posted on the registry",
+   "readout": "First reported 2 Jun 2026 (ASCO, company release filed with the SEC); updated at ESMO 24 Oct 2026",
+   "result": "Company release: triplet 11.1 vs 5.6 months, HR 0.50 (95% CI 0.37-0.68), p<0.0001, blinded central review; doublet 11.3 months, HR 0.51 (0.33-0.79), descriptive p=0.0013. Treatment-related discontinuation 2.6% and 3.8% vs 7.1%; ESMO update reports 5% and 4% vs 19% (secondary summary). Overall survival immature. Not peer reviewed; the JCO paper covers the wild-type cohort.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1603454/000149315226026761/ex99-1.htm"
+  },
+  {
+   "trial": "VIKTORIA-2 (NCT06757634)",
+   "comparison": "Gedatolisib + palbociclib + fulvestrant vs ribociclib + fulvestrant (endocrine-resistant); gedatolisib + palbociclib + letrozole vs ribociclib + letrozole (endocrine-sensitive), first line",
+   "status": "Recruiting, 1,180 participants (estimated)",
+   "readout": "Primary completion 31 Mar 2029 (estimated)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06757634"
+  },
+  {
+   "trial": "INAVO121 (NCT05646862)",
+   "comparison": "Inavolisib + fulvestrant vs alpelisib + fulvestrant, PIK3CA-mutant, after CDK4/6 inhibitor",
+   "status": "Recruiting, 420 participants (estimated)",
+   "readout": "Primary completion 20 Oct 2027 (estimated)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05646862"
+  },
+  {
+   "trial": "ReDiscover-2 (NCT06982521)",
+   "comparison": "Zovegalisib + fulvestrant vs capivasertib + fulvestrant, PIK3CA-mutant, after CDK4/6 inhibitor",
+   "status": "Recruiting, 540 participants (estimated)",
+   "readout": "Primary completion 30 Apr 2028 (estimated)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06982521"
+  },
+  {
+   "trial": "EMERALD (NCT03778931)",
+   "comparison": "Elacestrant vs investigator's choice of fulvestrant or an aromatase inhibitor (anastrozole, letrozole, exemestane), after CDK4/6 inhibitor therapy (open-label, n=478)",
+   "status": "Completed",
+   "readout": "Primary completion 24 Aug 2021 (actual); results posted Dec 2023",
+   "result": "ESR1-mutated PFS 3.8 vs 1.9 months, HR 0.55 (95% CI 0.39-0.77); overall survival HR 0.90, not significant (per class record label figures).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03778931"
+  },
+  {
+   "trial": "evERA (NCT05306340)",
+   "comparison": "Giredestrant + everolimus vs exemestane, fulvestrant or tamoxifen + everolimus, after CDK4/6 inhibitor",
+   "status": "Active, not recruiting",
+   "readout": "Reported 2026; FDA approval 16 Nov 2026",
+   "result": "ESR1-mutated PFS 10.0 vs 5.5 months, HR 0.38 (investigator); intention-to-treat HR 0.56 (Roche release, unverified). Both arms contain everolimus, so this tests the endocrine partner only.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=giredestrant&query.cond=breast+cancer&pageSize=30"
+  },
+  {
+   "trial": "EMBER-3 (NCT04975308)",
+   "comparison": "Imlunestrant vs fulvestrant or exemestane vs imlunestrant + abemaciclib, after endocrine therapy with or without CDK4/6 inhibitor",
+   "status": "Active, not recruiting",
+   "readout": "Final overall survival at SABCS 8-11 Dec 2026",
+   "result": "ESR1-mutated PFS 5.5 vs 3.8 months, HR 0.62; combination 11.1 vs 5.5 months, HR 0.53; no significant monotherapy benefit overall.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=imlunestrant&pageSize=30"
+  },
+  {
+   "trial": "VERITAC-2 (NCT05654623)",
+   "comparison": "Vepdegestrant vs fulvestrant, after CDK4/6 inhibitor plus endocrine therapy",
+   "status": "Active, not recruiting",
+   "readout": "Reported; FDA approval 1 May 2026",
+   "result": "ESR1-mutated PFS 5.0 vs 2.1 months, HR 0.57 (central review); not significant overall.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=vepdegestrant&pageSize=20"
+  },
+  {
+   "trial": "VERITAC-3 (NCT05909397)",
+   "comparison": "Vepdegestrant + palbociclib vs letrozole + palbociclib, first line",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion 30 Dec 2026 (estimated)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=vepdegestrant&pageSize=20"
+  },
+  {
+   "trial": "SERENA-6 (NCT04964934)",
+   "comparison": "Camizestrant + CDK4/6 inhibitor vs continued aromatase inhibitor + CDK4/6 inhibitor after ctDNA-detected ESR1 mutation, first line (double-blind, n=315)",
+   "status": "Active, not recruiting (registry)",
+   "readout": "Registry primary completion 30 Jun 2025 (actual per registry listing); FDA accelerated approval 4 Sep 2026 (class record)",
+   "result": "PFS 16.0 vs 9.2 months, HR 0.44 (95% CI 0.31-0.60), investigator; overall survival immature (per class record, not rechecked).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04964934"
+  },
+  {
+   "trial": "SERENA-2 (NCT04214288)",
+   "comparison": "Oral camizestrant vs intramuscular fulvestrant, postmenopausal ER+/HER2- advanced breast cancer (randomized Phase 2, n=240)",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion 30 Aug 2022 (registry)",
+   "result": "Not verified here.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04214288"
+  },
+  {
+   "trial": "SERENA-4 (NCT04711252)",
+   "comparison": "Camizestrant + palbociclib vs anastrozole + palbociclib, first line (n=1,371)",
+   "status": "Active, not recruiting (registry); primary analysis announced 11 Sep 2026",
+   "readout": "Registry primary completion 26 Jun 2026; announced 11 Sep 2026",
+   "result": "Missed primary PFS endpoint with only a numerical gain (OncLive, secondary).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04711252"
+  },
+  {
+   "trial": "persevERA (NCT04546009)",
+   "comparison": "Giredestrant + palbociclib vs letrozole + palbociclib, first line",
+   "status": "Active, not recruiting",
+   "readout": "Reported at ASCO, Jun 2026",
+   "result": "Missed statistical significance; control median PFS 28.2 months (per class record, not rechecked).",
+   "sourceUrl": "https://www.targetedonc.com/view/giredestrant-plus-palbociclib-falls-short-of-statistical-significance-in-phase-3-breast-cancer-trial"
+  },
+  {
+   "trial": "pionERA (NCT06065748)",
+   "comparison": "Giredestrant vs fulvestrant, each with a CDK4/6 inhibitor, first-line endocrine-resistant",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion 20 Apr 2028 (registry)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=giredestrant&query.cond=breast+cancer&pageSize=30"
+  },
+  {
+   "trial": "FOURLIGHT-3 (NCT06760637)",
+   "comparison": "Atirmociclib (CDK4 inhibitor, PF-07220060) + letrozole vs investigator's choice of abemaciclib, palbociclib or ribociclib + letrozole, first line (n=1,037 actual)",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion 2 Jan 2029 (estimated)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06760637"
+  },
+  {
+   "trial": "OPERA-02 (NCT07085767)",
+   "comparison": "Palazestrant + ribociclib vs letrozole + ribociclib, first line (n=1,000)",
+   "status": "Recruiting",
+   "readout": "Primary completion Dec 2028 (registry)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=palazestrant&pageSize=15"
+  },
+  {
+   "trial": "OPERA-01 (NCT06016738)",
+   "comparison": "Palazestrant vs investigator's choice of fulvestrant, anastrozole, letrozole or exemestane, after CDK4/6 inhibitor plus endocrine therapy (n=510)",
+   "status": "Active, not recruiting",
+   "readout": "Registry primary completion 31 Oct 2026; company topline guidance Q1 2027 (unverified)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=palazestrant&pageSize=15"
+  },
+  {
+   "trial": "ELAINE-3 (NCT05696626)",
+   "comparison": "Lasofoxifene + abemaciclib vs fulvestrant + abemaciclib, ESR1-mutated",
+   "status": "Recruiting",
+   "readout": "Primary completion Apr 2027 (estimated)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=lasofoxifene&pageSize=10"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "CELC",
+   "assetId": "gedatolisib-2l-pik3ca-wt",
+   "drug": "gedatolisib (REVTORPYK)",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Only approved PI3K pathway drug for PIK3CA wild-type disease; VIKTORIA-1 wild-type cohort PFS 9.3 months (HR 0.24) vs 2.0 months on fulvestrant, versus capivasertib 7.3 vs 3.1 months (HR 0.50) in altered tumors.",
+   "against": "capivasertib + fulvestrant (practical wild-type alternative: everolimus + exemestane, 7.8 months in BOLERO-2)",
+   "proofEvent": "Overall survival from VIKTORIA-1 (company guidance), after about 60% crossover; SABCS update 8-11 Dec 2026 comes first. No trial compares it with capivasertib or everolimus.",
+   "proofDate": "2027-06-30",
+   "proofDateLabel": "H1 2027 (company guidance, overall survival)",
+   "whatWouldDisprove": "No overall survival benefit after crossover adjustment, or evidence that active second-line combinations match its PFS once the control is equalized. Weak adoption given a weekly infusion, 72% stomatitis and 41% dose reductions would also weaken the claim."
+  },
+  {
+   "ticker": "CELC",
+   "assetId": "gedatolisib-2l-pik3ca-mutant",
+   "drug": "gedatolisib (REVTORPYK)",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Beat alpelisib + fulvestrant in a randomized open-label Phase 3: 11.1 vs 5.6 months, HR 0.50 (0.37-0.68), with treatment-related discontinuation 2.6% vs 7.1% (company release). Against capivasertib the only support is a cross-trial gap (11.1 vs 7.3 months) across different controls and populations.",
+   "against": "capivasertib + fulvestrant",
+   "proofEvent": "FDA decision on the PIK3CA-mutant sNDA (25 Jun 2027), then INAVO121 (inavolisib vs alpelisib, Oct 2027), which tests whether the margin over alpelisib is gedatolisib-specific. ReDiscover-2 will show how capivasertib performs against a newer PI3K drug. Peer-reviewed publication of the mutant cohort and overall survival are also needed.",
+   "proofDate": "2027-06-25",
+   "proofDateLabel": "PDUFA goal date 25 Jun 2027",
+   "whatWouldDisprove": "A complete response letter, or INAVO121 showing inavolisib matches gedatolisib's margin over alpelisib. A matched post-CDK4/6 comparison near the NMA capivasertib vs alpelisib HR 0.77 (0.53-1.12) would also close the gap."
+  },
+  {
+   "ticker": "CELC",
+   "assetId": "gedatolisib-1l-hr-pos-abc",
+   "drug": "gedatolisib (REVTORPYK)",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Single-arm Phase 1b (n=41) reported 48.6 months median PFS with palbociclib + letrozole (company-reported); no randomized first-line data.",
+   "against": "ribociclib + endocrine therapy (Kisqali), the first-line standard with proven survival benefit",
+   "proofEvent": "VIKTORIA-2 primary completion (gedatolisib + palbociclib + fulvestrant vs ribociclib + fulvestrant, and letrozole equivalent).",
+   "proofDate": "2029-03-31",
+   "proofDateLabel": "Primary completion Mar 2029 (registry, estimated)",
+   "whatWouldDisprove": "A PFS result that fails to beat ribociclib, or a gain too small to justify two or more years of weekly infusion against all-oral regimens; persevERA and SERENA-4 show the first-line bar is high."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "inavolisib (Itovebi)",
+   "company": "Roche",
+   "why": "The only PI3K pathway drug with a significant overall survival gain (34 vs 27 months, HR 0.67) and PFS 15.0 vs 7.3 months in first-line PIK3CA-mutant disease; INAVO121 will test it head to head against alpelisib."
+  },
+  {
+   "drug": "giredestrant + everolimus (Wilserdly)",
+   "company": "Roche",
+   "why": "Longest PFS of the oral degraders, 10.0 vs 5.5 months (HR 0.38) in ESR1-mutated second line, approved 16 Nov 2026, although the control also contained everolimus and pneumonitis is 23%."
+  },
+  {
+   "drug": "zovegalisib (RLY-2608)",
+   "company": "Relay Therapeutics",
+   "why": "Mutant-selective oral PI3K-alpha inhibitor in the only Phase 3 testing a PI3K drug directly against capivasertib (ReDiscover-2, primary completion Apr 2028); efficacy and tolerability claims are unverified."
+  },
+  {
+   "drug": "imlunestrant + abemaciclib (Inluriyo)",
+   "company": "Eli Lilly",
+   "why": "EMBER-3 combination reached 11.1 vs 5.5 months (HR 0.53) in ESR1-mutated disease and is on the label; final overall survival is due at SABCS Dec 2026, though diarrhea is 86%."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Celcuity release 2 Jun 2026 (SEC exhibit 99.1): VIKTORIA-1 PIK3CA-mutant cohort results",
+   "date": "2026-06-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1603454/000149315226026761/ex99-1.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov: VIKTORIA-1 (NCT05501886), arms and status, no results posted",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05501886"
+  },
+  {
+   "name": "ClinicalTrials.gov: VIKTORIA-2 (NCT06757634)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06757634"
+  },
+  {
+   "name": "ClinicalTrials.gov: INAVO121 (NCT05646862)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05646862"
+  },
+  {
+   "name": "ClinicalTrials.gov: ReDiscover-2 (NCT06982521), zovegalisib vs capivasertib",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06982521"
+  },
+  {
+   "name": "ClinicalTrials.gov: EMERALD (NCT03778931)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03778931"
+  },
+  {
+   "name": "ClinicalTrials.gov: FOURLIGHT-3 (NCT06760637)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06760637"
+  },
+  {
+   "name": "ClinicalTrials.gov: camizestrant study list (SERENA-2, SERENA-4, SERENA-6)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=camizestrant&query.cond=breast+cancer&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov: palazestrant study list (OPERA-01, OPERA-02)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=palazestrant&pageSize=15"
+  },
+  {
+   "name": "ClinicalTrials.gov: gedatolisib study list (no other Phase 3 in breast cancer)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=gedatolisib&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov: capivasertib study list (only ReDiscover-2 compares it with another active drug)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=capivasertib&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov: giredestrant study list (evERA, persevERA, pionERA)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=giredestrant&query.cond=breast+cancer&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov: imlunestrant study list (EMBER-3)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=imlunestrant&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov: vepdegestrant study list (VERITAC-2, VERITAC-3)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=vepdegestrant&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov: lasofoxifene study list (ELAINE-3)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=lasofoxifene&pageSize=10"
+  },
+  {
+   "name": "PubMed: VIKTORIA-1 JCO 2026 (vol 44, pp. 1108-1119; wild-type cohort) and gedatolisib reviews",
+   "date": "2026",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42888943,42831391,42241670,41802242"
+  },
+  {
+   "name": "PubMed: Current Oncology 2025 network meta-analysis (capivasertib vs alpelisib HR 0.77, 0.53-1.12); EClinicalMedicine 2025 NMA",
+   "date": "2025",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41079023,39851969,39216745"
+  },
+  {
+   "name": "Celcuity news index (sNDA acceptance 9 Nov 2026, target date 25 Jun 2027, ESMO 2026 update 24 Oct 2026)",
+   "date": "2026-11-09",
+   "url": "https://www.stocktitan.net/news/CELC/"
+  },
+  {
+   "name": "REVTORPYK (gedatolisib) prescribing information, DailyMed",
+   "date": "2026-08-19",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=959d73ef-831f-4005-956c-210702270bda"
+  },
+  {
+   "name": "TRUQAP (capivasertib) prescribing information, DailyMed",
+   "date": "2026-09-16",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d698c106-2322-401e-b738-cbd83c843ecf"
+  },
+  {
+   "name": "OncLive: SERENA-4 misses primary PFS endpoint",
+   "date": "2026-09-11",
+   "url": "https://www.onclive.com/view/serena-4-misses-primary-pfs-end-point-with-camizestrant-plus-palbociclib-in-first-line-er-advanced-breast-cancer"
+  },
+  {
+   "name": "Targeted Oncology: persevERA giredestrant plus palbociclib falls short",
+   "date": "2026-06-08",
+   "url": "https://www.targetedonc.com/view/giredestrant-plus-palbociclib-falls-short-of-statistical-significance-in-phase-3-breast-cancer-trial"
+  }
+ ],
+ "notes": "Skeptic review: the only Leading candidate (gedatolisib, PIK3CA-mutant) was downgraded to Possible candidate. Its randomized win is against alpelisib, the weakest post-CDK4/6 PI3K comparator, not against the drug to beat. The bridge to capivasertib is my own back-of-envelope calculation (gedatolisib vs alpelisib HR 0.50, 95% CI 0.37-0.68; capivasertib vs alpelisib HR 0.77, 0.53-1.12 from the Current Oncology 2025 network meta-analysis), giving HR about 0.65 with 95% CI about 0.40 to 1.05, which includes 1. It is not a published analysis, and a PubMed search for gedatolisib network meta-analyses or indirect comparisons returned zero results. The EClinicalMedicine 2025 NMA abstract does not report capivasertib vs alpelisib (it gives capivasertib vs comparator HR 0.62) and does not include gedatolisib, so only one NMA supports the 0.77. All mutant-cohort data are company-reported (June 2026 release, ESMO update); the registry has no results and the JCO paper covers the wild-type cohort only. Release figures: about 350 patients randomized 3:3:1 (a secondary source says 362); treatment-related discontinuation 2.6% triplet, 3.8% doublet, 7.1% alpelisib; Grade 3+ hyperglycemia 2.6%, 0%, 14.5%; Grade 3+ neutropenia 58.8% with the triplet; doublet p-value labelled descriptive. The ESMO update (secondary summary, group mapping inferred) reports triplet 21.5 and doublet 11.5 vs alpelisib 9.1 months without liver metastases, but 9.1, 11.1 vs 4.6 months with liver metastases, so the triplet advantage is not uniform. Discontinuation 5%/4% vs 19% in that update is not reconciled with the 2.6%/3.8% vs 7.1% treatment-related figures. Cross-trial caveats: VIKTORIA-1 wild-type used fulvestrant alone (2.0 months) as control while CAPItello-291 used placebo + fulvestrant (3.1 months), so the HR 0.24 vs 0.50 gap overstates any true difference; the triplet adds palbociclib rechallenge. The JCO publication reports treatment-related discontinuation of 2.3% (triplet) and 3.1% (doublet) in the wild-type cohort, while the label's all-cause discontinuation is 12% and 9%; tables use label figures. Head-to-head list: the VIKTORIA-1 wild-type cohort (gedatolisib added to fulvestrant vs fulvestrant) and CAPItello-291, SOLAR-1, INAVO120 and BOLERO-2 are add-on or placebo-controlled designs and are not listed as head-to-head; EMERALD, SERENA-2, SERENA-6, FOURLIGHT-3 and OPERA-02 were added after registry checks. No randomized trial compares gedatolisib with capivasertib, everolimus + exemestane or any oral degrader. The zovegalisib score row was removed because there is no verified or randomized efficacy or safety data to score. Unverified: NCCN listing, VIKTORIA-2 Phase 1b cohort, giredestrant intention-to-treat HR 0.56, zovegalisib efficacy, persevERA, VERITAC-2, SERENA-6 and SERENA-2 results, OPERA-01 timing, and the SERENA-4 statement beyond the registry. The registry lists VIKTORIA-1 as 701 patients across both cohorts. The Celcuity ESMO release page could not be opened (HTTP 403).",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "gedatolisib (PIK3CA-mutant, assetId gedatolisib-2l-pik3ca-mutant)",
+   "was": "Leading candidate, evidence grade Indirect comparison",
+   "now": "Possible candidate, evidence grade Cross-trial comparison",
+   "reason": "The randomized win is against alpelisib, not the drug to beat. The bridge to capivasertib is an unpublished back-of-envelope estimate (HR about 0.65, CI 0.40-1.05, crosses 1) built from company-reported data and one wide-interval NMA; no published indirect comparison includes gedatolisib (PubMed search returned zero). All mutant-cohort data are company-reported with no registry results or peer-reviewed paper."
+  },
+  {
+   "drug": "gedatolisib (PIK3CA-mutant)",
+   "was": "Edge text said the alpelisib bridge 'puts it ahead of capivasertib' and discontinuation was 5% vs 19% (company-reported)",
+   "now": "Edge restated: vs alpelisib 11.1 vs 5.6 months, HR 0.50 (0.37-0.68), treatment-related discontinuation 2.6% vs 7.1%; vs capivasertib only a cross-trial gap",
+   "reason": "Verified against Celcuity's 2 Jun 2026 release (SEC exhibit). The 5% vs 19% figures come only from a secondary ESMO summary and are not reconciled."
+  },
+  {
+   "drug": "VIKTORIA-1 mutant cohort (head-to-head entry)",
+   "was": "Figures 'not confirmed from a primary source'; readout 'Topline 2026'",
+   "now": "Figures confirmed in the company release (11.1 vs 5.6 months, HR 0.50 (0.37-0.68), p<0.0001; doublet 11.3 months, HR 0.51 (0.33-0.79), descriptive p=0.0013); first reported 2 Jun 2026, ESMO update 24 Oct 2026; no registry results; source switched to the SEC exhibit",
+   "reason": "Primary company document fetched; still company-reported and not peer reviewed."
+  },
+  {
+   "drug": "Network meta-analysis claim (notes)",
+   "was": "Two 2025 NMAs found capivasertib vs alpelisib HR 0.77 (0.53-1.12)",
+   "now": "Only the Current Oncology 2025 NMA reports HR 0.77 (0.53-1.12); the EClinicalMedicine 2025 NMA abstract does not report capivasertib vs alpelisib",
+   "reason": "Abstracts fetched from PubMed."
+  },
+  {
+   "drug": "gedatolisib (PIK3CA wild-type) score",
+   "was": "efficacy 5",
+   "now": "efficacy 4",
+   "reason": "Efficacy 5 means best effect in the class, but the HR 0.24 comes from a fulvestrant-alone control (2.0 months); 9.3 months is comparable to giredestrant (10.0) and below inavolisib (15.0, with an overall survival gain)."
+  },
+  {
+   "drug": "gedatolisib (PIK3CA-mutant) score note",
+   "was": "Discontinuation 5% vs 19% (company-reported), HR 0.50 vs alpelisib",
+   "now": "Treatment-related discontinuation 2.6% vs 7.1%, Grade 3+ neutropenia 58.8%; scores unchanged (efficacy 4, safety 3, convenience 1, evidence 4)",
+   "reason": "Aligned with the verified release figures."
+  },
+  {
+   "drug": "zovegalisib + fulvestrant (scores row)",
+   "was": "efficacy 3, safety 3, convenience 3, evidence 2",
+   "now": "Row removed; zovegalisib kept in otherContenders",
+   "reason": "No verified or randomized efficacy or safety data, so efficacy and safety scores were unsupported."
+  },
+  {
+   "drug": "headToHead list",
+   "was": "13 trials; missing EMERALD, SERENA-6, SERENA-2, FOURLIGHT-3 and OPERA-02; SERENA-4 had no registry id; OPERA-01 had no registry date",
+   "now": "Added EMERALD (NCT03778931), SERENA-6 (NCT04964934), SERENA-2 (NCT04214288), FOURLIGHT-3 (NCT06760637), OPERA-02 (NCT07085767); added SERENA-4 id NCT04711252; OPERA-01 registry primary completion 31 Oct 2026",
+   "reason": "Registry arms checked: each randomizes two active drugs directly. evERA entry now notes both arms contain everolimus."
+  }
+ ]
+}

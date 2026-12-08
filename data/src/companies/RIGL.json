@@ -1,0 +1,691 @@
+{
+ "ticker": "RIGL",
+ "name": "Rigel Pharmaceuticals, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "South San Francisco, California",
+ "website": "https://www.rigel.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. Checked the EDGAR submissions list through 2026-12-04 (latest: four Forms 4 on 4 Dec 2026, 13G filings 10-16 Nov, Q3 10-Q and 8-K 5 Nov 2026) and the stocktitan headline list through 24 Nov 2026. Ticker RIGL on Nasdaq.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Rigel sells four oncology and haematology drugs in the US (Tavalisse for chronic ITP, Rezlidhia for IDH1-mutant AML, Gavreto for RET cancers and, since 13 Aug 2026, the licensed breast cancer drug Veppanu) and has one drug of its own in clinical development, R289 in lower-risk myelodysplastic syndromes.",
+ "whyOnList": "Profitable (nine-month net income $39.1M on revenue of $218.4M; 2026 revenue guided to $290-295M excluding Veppanu), with $99.3M of cash against $8.0M of drawn debt. The model value of $40.92 per diluted share is 8% below the $44.63 price, so it does not screen as cheap on the evidence; the next 18 months turn on the first full-quarter Veppanu sales in early 2027, R289 expansion data at ASH on 12 Dec 2026 and the registrational plan, and whether Tavalisse growth (Q3 +3%) holds.",
+ "therapeuticAreas": [
+  "Hematology",
+  "Oncology"
+ ],
+ "market": {
+  "price": 44.63,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 840.4,
+  "sharesBasicM": 18.83,
+  "sharesDilutedM": 21.29,
+  "sharesNote": "Basic 18,829,972 shares at 2026-11-02 (Q3 10-Q cover); price x basic = 44.63 x 18.83 = $840.4M. No pre-funded warrants or other warrants are mentioned in the Q3 10-Q equity note or the 10-K excerpts I read (not every note was opened; treated as none). Options outstanding 3,214,717 and RSUs 938,372 at 2026-09-30 (10-Q); performance awards of 83,125 options and 79,400 RSUs are shown separately (options excluded as not probable; the RSUs added at target). The 10-Q gives no option exercise price; the weighted average of $24.62 on 3,441,479 options at 2026-03-19 (proxy statement overhang table) is applied to the September count, which is an assumption. Treasury method at $44.63: 3.2147 x (1 - 24.62/44.63) = 1.441M net shares. RSUs 0.938M plus 0.079M performance RSUs = 1.018M. Diluted = 18.830 + 1.441 + 1.018 = 21.29M (Q3 weighted diluted 20.44M at a lower average price). No convertible notes. Market cap on the diluted count = $950M. ESPP: current 24-month period to 2028-06-30, not counted. Unused $100M Jefferies at-the-market programme (10-K: nothing sold at 2025-12-31; later use not checked) and share repurchases are only RSU tax withholding (149,203 shares, $5.3M, nine months). The Q3 10-Q again lists 3,214,717 options and 938,372 RSUs with no warrants and no option exercise price; the $24.62 average is kept as an assumption.",
+  "cashUSDm": 99.3,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 8.0,
+  "debtNote": "MidCap revolving credit facility (signed 2026-05-05, $40M maximum, option to $60M, five years, one-month SOFR with a 2.00% floor plus 4.00%; $8.0M drawn at 7.7%, carried at $7.2M net of issuance costs; secured on substantially all assets; covenants on minimum liquidity and trailing twelve-month product revenue, none breached). It replaced the $52.5M MidCap term loan repaid in full in May 2026. Lease liabilities of $0.6M are excluded; stockanalysis.com shows total debt $7.79M. Cash $99.3M = $46.6M cash and equivalents + $52.7M short-term investments; down from $155.0M at 2025-12-31 after the $70M Veppanu upfront and the term-loan repayment. A $2.5M Veppanu transition payment is payable in Q4 2026 and $5.0M for Gavreto was paid in June 2026. No financing since the balance sheet date found (EDGAR list to 2026-12-04 shows only Forms 4 and 13G). Take-or-pay supply commitment to Pfizer $24.8M (about $13.5M due 2027-2028).",
+  "quarterlyOpexUSDm": 53.0,
+  "runwayGuidance": "10-Q (5 Nov 2026): existing cash, cash equivalents and short-term investments 'are expected to be sufficient for at least the next 12 months'; no going-concern language. The company is profitable (nine-month net income $39.1M, operating cash flow $67.9M) and 'expects positive net income for full-year 2026'. Q3 operating expenses: R&D $18.3M + SG&A $34.7M = $53.0M, plus cost of product sales $10.8M.",
+  "ltmRevenueUSDm": 288.2,
+  "consensusPriceTargetUSD": 64.4,
+  "analystRatingSummary": "stockanalysis.com (4 Dec 2026, coverage as of 24 Nov): 5 analysts, 3 Strong Buy and 2 Hold, mean target $64.40, median $55, range $47-$86; finviz (4 Dec): 8 analysts, 3 Buy and 5 Hold, same $64.40 mean (the two sites disagree on the rating split). Consensus revenue $309.9M for 2026 and $384.8M for 2027 (stockanalysis)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Ocadusertib (RIPK1 inhibitor) returned to Rigel after Lilly terminated the collaboration (CNS program from 30 Nov 2025, whole agreement effective 15 June 2026); no milestones or royalties are expected and no development plan was found, so it has no value in the model. Federal NOLs and a deferred tax asset (a $245.9M tax benefit was booked in 2025 on release of the valuation allowance) mean cash taxes may run below the 26% book rate (nine-month tax $13.5M on $52.7M pretax); the model's flat 21% ignores this (unvalued upside). Accumulated deficit about $1.0B at end 2025. Partner contract revenue (about $35M guided for 2026: Grifols, Kissei, Medison, Knight, Dr. Reddy's) is only partly counted, through the Tavalisse margin.",
+ "thesis": {
+  "bull": [
+   "Veppanu is approved and selling ($6.6M in its first seven weeks with refills reported) in a setting where the ESR1m data (median PFS 5.0 versus 2.1 months) are strong, and the 2027 consensus revenue of about $385M implies a quick ramp.",
+   "The base business earns real money: nine months of product sales of $194.2M less cost of sales and SG&A left $72.3M before R&D, operating cash flow was $67.9M and the 2025 tax asset shields cash taxes.",
+   "R289 has Orphan and Fast Track status and a 33% eight-week transfusion independence rate in transfusion-dependent patients; a clean ASH expansion result on 12 Dec 2026 would support a pivotal trial.",
+   "Balance sheet is adequate: $99.3M of cash, a $40M revolver with only $8.0M drawn, no going-concern language and no equity raise needed to fund the plan.",
+   "Tavalisse generic entry is not until Q2 2032 (Annora settlement), and Rezlidhia grew 25% in nine months."
+  ],
+  "bear": [
+   "Veppanu is licensed, not owned: royalties of mid-teens to mid-twenties percent, up to $320M of milestones, a $40M reimbursement cap and a take-or-pay supply contract cut the profit kept to about 30% of sales, and two oral SERDs (Orserdu, Inluriyo) are already on the market.",
+   "Tavalisse, the profit engine at about $46M a quarter, grew only 3% in Q3 2026 and Gavreto fell 11% (boxed infection warning added Dec 2025).",
+   "Operating income fell to $17.1M in Q3 from $28.4M a year earlier as R&D more than doubled to $18.3M (R289 and vepdegestrant) and SG&A rose 20% to $34.7M with the Veppanu launch.",
+   "R289 is an open-label Phase 1b in 18 evaluable transfusion-dependent patients with no approved drug of its class, and Rigel alone would bear a pivotal trial.",
+   "Guidance excludes Veppanu and contract revenue includes one-time milestones; 2026 growth is flattered by a reserve release and a Kissei milestone."
+  ],
+  "keyDebate": "Can Veppanu reach more than about $150M of sales a year while the Tavalisse business holds near $190M, so that a company paying out a quarter of Veppanu sales in royalties still grows profit?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-09",
+   "windowEnd": "2026-12-11",
+   "dateLabel": "8-11 Dec 2026",
+   "certainty": "fixed",
+   "event": "Five Veppanu (vepdegestrant) posters at SABCS, including final Phase 1b results of vepdegestrant plus palbociclib (headline: ORR 42.9% in 14 ESR1-mutated patients, median PFS 16.5 months).",
+   "assetId": "veppanu-esr1m-breast-cancer",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Data consistent with the 24 Nov headline; no new safety signal.",
+   "sourceUrl": "https://www.stocktitan.net/news/RIGL/"
+  },
+  {
+   "date": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "dateLabel": "12 Dec 2026",
+   "certainty": "fixed",
+   "event": "R289 Phase 1b oral presentation at the 68th ASH Annual Meeting (12-15 Dec 2026): updated escalation data and first dose-expansion efficacy from a mid-November cut in lower-risk MDS.",
+   "assetId": "r289-lower-risk-mds",
+   "type": "Phase 1 data",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "8-week RBC transfusion independence of about 30% or more in transfusion-dependent patients at the chosen dose with a clean safety profile; a result under 25% or a safety problem would end the case.",
+   "sourceUrl": "https://www.stocktitan.net/news/RIGL/"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end 2026",
+   "certainty": "guided",
+   "event": "Completion of R289 expansion enrolment and selection of the recommended Phase 2 dose (guided for 2H 2026 and 'by end of 2026').",
+   "assetId": "r289-lower-risk-mds",
+   "type": "Regulatory meeting",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Dose selected on schedule with a statement on the registrational path.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000062/rigl-20261105xex991q32026r.htm"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Jan to early Mar 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with 2027 guidance (last year: preliminary on 12 Jan 2026, full results 3 Mar 2026). First full-quarter Veppanu sales and first 2027 guidance that includes Veppanu.",
+   "assetId": "veppanu-esr1m-breast-cancer",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Veppanu Q4 sales above about $15M, 2027 revenue guidance at or above the $385M consensus, Tavalisse at or above $46M a quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000005/rigl-20260112xex991q42025p.htm"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-07",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Veppanu quarterly sales growing at least 50% over Q4; Tavalisse seasonally lower but not shrinking year on year.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000061/rigl-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "estimated",
+   "event": "R289 registrational plan: FDA meeting and trial design disclosed (not guided).",
+   "assetId": "r289-lower-risk-mds",
+   "type": "Regulatory meeting",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Pivotal design agreed with the FDA with a cost and timeline Rigel can fund from profits.",
+   "sourceUrl": "https://www.stocktitan.net/news/RIGL/"
+  },
+  {
+   "date": "2027-08-04",
+   "windowEnd": "2027-08-06",
+   "dateLabel": "Early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Veppanu run-rate above $60M and positive net income.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000061/rigl-20260930.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Sept to Dec 2027",
+   "certainty": "fixed",
+   "event": "Gavreto orphan exclusivity ends: NSCLC in Sept 2027, thyroid cancers in Dec 2027 (10-K).",
+   "assetId": "gavreto-ret-cancers",
+   "type": "Loss of exclusivity",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "No generic launch before the 2036 patent expiry.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000015/rigl-20251231.htm"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-06",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Veppanu sales on track toward the model peak; no new financing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000061/rigl-20260930.htm"
+  },
+  {
+   "date": "2027-12-11",
+   "windowEnd": "2027-12-14",
+   "dateLabel": "Dec 2027",
+   "certainty": "estimated",
+   "event": "ASH 2027: R289 pivotal-start or longer-term Phase 1b data; Phase 1b registry primary completion date Dec 2027.",
+   "assetId": "r289-lower-risk-mds",
+   "type": "Phase 1 data",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Durable transfusion independence beyond 24 weeks.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05308264"
+  },
+  {
+   "date": "2028-03-02",
+   "windowEnd": "2028-03-06",
+   "dateLabel": "Early Mar 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results with 2028 guidance.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "2028 guidance showing Veppanu above $150M and total revenue above $450M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000015/rigl-20251231.htm"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-08",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Revenue growth continuing with no new debt.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000061/rigl-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "tavalisse-chronic-itp",
+   "drug": "fostamatinib disodium",
+   "brand": "Tavalisse",
+   "codes": "R788",
+   "indication": "Chronic immune thrombocytopenia (ITP) in adults with insufficient response to a previous treatment",
+   "modality": "small molecule",
+   "target": "SYK (spleen tyrosine kinase), inhibitor",
+   "mechanism": "Oral SYK inhibitor; small molecule.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved April 2018. Net sales Q3 2026 $46.0M (+3% year on year), nine months $130.6M (+15%; volume, price per bottle and lower reserves), Q2 $47.4M, Q1 about $37.2M by difference; FY2025 $158.8M. Q3 growth has slowed to +3% year on year. Ex-US partners: Grifols (Europe and Turkey), Kissei (Japan and Asia; $4.0M MAA milestone in 2026), Knight (Canada and Latin America; Colombia approval Sept 2026, Brazil launch Oct 2026), Medison (Israel). Three ASH 2026 posters (ITP and wAIHA).",
+   "designations": "Orphan indication in the US at approval (not re-checked)",
+   "rights": "Rigel owns worldwide rights and sells in the US; ex-US partners pay royalties and buy drug supply (contract revenue: Grifols $10.5M and Kissei $10.8M in nine months). No royalty to a third party on Tavalisse was found in the 10-K excerpts or the 10-Q.",
+   "econType": "mixed",
+   "netMarginPct": 40,
+   "econNote": "Margin set from the income statement, not the 60-70 guide. Nine months 2026: product sales $194.2M, cost of product sales $23.9M (12%, includes Rezlidhia and Gavreto royalties to Forma and Blueprint and Veppanu amortisation), SG&A $98.0M, so sales less cost of sales less SG&A = $72.3M (37% of product sales) before R&D of $43.9M; contract revenue $24.2M. Steady-state allocation on 2027 US sales of about $190M: cost of sales 6% ($11M, no royalty), selling and marketing $30M (about 30% of a $100M selling budget shared with the oncology and Veppanu teams), general and administrative $23M (share of about $40M by sales), lifecycle R&D $8M = $72M, plus about $15M a year of ex-US royalty and supply profit from partners (Grifols royalties $6.2M in nine months) = $87M, or 45% of $190M. Marketed products together (Tavalisse 45%, Rezlidhia 40%, Gavreto 33% on about $265M) keep about 42%, in line with the 37% earned in 2026 once Veppanu launch spend is taken out. Cut from 45 to 40 after checking against reported earnings: the four marketed products at current sales times their shares kept came to about $121M against product sales less cost of sales less SG&A of about $107M a year at the Q3 pace ($72.3M - $10.8M - $34.7M, x4); at 40/30/35/30 the credit is about $107M.",
+   "peakSalesUSDm": 195,
+   "peakSalesBasis": "Run-rate $184M (Q3 2026 x 4; 2026 about $177M). Growth was 15% in nine months but only 3% in Q3 against Q3 2025, and Q4 2025 was $45.6M against $46.0M in Q3 2026, so volume has levelled at about $46M a quarter and further growth is mainly price. Peak of $195M is about 6% above the run-rate, reached by 2028, and is a US figure plus Rigel-booked partner supply, not partner end-market sales. No consensus peak found.",
+   "currentAnnualSalesUSDm": 184,
+   "launchYear": 2018.3,
+   "yearsToPeak": 2,
+   "loeYear": 2032.3,
+   "loeBasis": "Settlement with Annora (March 2025; 10-K): Annora may sell a generic from Q2 2032, or earlier in certain circumstances (the earlier circumstances are not specified in the text I read). Composition patent 7,449,458 extended by term extension to September 2031; Orange Book patents run 2026-2032 (10-K). First ANDA filing was April 2022; no other filer settlement is disclosed. Used 2032.3.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed since 2018 with growing sales; risk is commercial (competition from TPO receptor agonists and newer ITP drugs, payer terms) and the 2032 entry of Annora's generic.",
+   "keyTrial": "FIT-1 and FIT-2 (Phase 3, placebo-controlled, chronic ITP; registration trials, not re-opened). Real-world sales and prescriptions are the current evidence.",
+   "efficacy": "Marketed; net sales $158.8M in FY2025 (+51.6%) and $130.6M in nine months 2026 (+15%); Q3 2026 +3% year on year.",
+   "safety": "Established label (hypertension, liver enzyme elevation, diarrhoea, neutropenia); no new safety news in the 10-Q.",
+   "evidenceGaps": "Product-level gross-to-net and the Tavalisse royalty burden are not disclosed; actual competing ITP drug sales were not found; the 'earlier circumstances' in the Annora licence are not stated.",
+   "nextCatalyst": "ASH 2026 posters (12-15 Dec 2026); Q4 and full-year 2026 results with 2027 guidance (about Jan to Mar 2027).",
+   "competition": "Chronic ITP after steroids: thrombopoietin receptor agonists (Promacta/eltrombopag from Novartis and its generics, Nplate/romiplostim from Amgen, Doptelet/avatrombopag from Sobi), Mulpleta, rituximab off label, and newer agents such as Sanofi's rilzabrutinib (Wayrilz). I did not open any competitor's reported sales, so the share position is unverified. Tavalisse is a second-line oral option sold on a niche base of about $180M a year.",
+   "categoryName": "Chronic ITP: second-line oral therapies",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Promacta/eltrombopag (Novartis), Nplate/romiplostim (Amgen), Doptelet/avatrombopag (Sobi), Mulpleta/lusutrombopag (Shionogi), Wayrilz/rilzabrutinib (Sanofi), Tavalisse/fostamatinib (Rigel)",
+   "risks": [
+    "Net sales growth slowed to 3% in Q3 2026",
+    "Generic entry from Q2 2032 or earlier",
+    "Competition from TPO-RAs and BTK inhibitors",
+    "Payer and rebate pressure; a deferred-revenue and reserve release flatters 2026"
+   ],
+   "sources": [
+    {
+     "name": "Rigel Form 10-Q, quarter ended 2026-09-30",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000061/rigl-20260930.htm"
+    },
+    {
+     "name": "Rigel Q3 2026 results release (EX-99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000062/rigl-20261105xex991q32026r.htm"
+    },
+    {
+     "name": "Rigel Form 10-K FY2025 (patents, Annora settlement, partners)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000015/rigl-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "veppanu-esr1m-breast-cancer",
+   "drug": "vepdegestrant",
+   "brand": "Veppanu",
+   "codes": "ARV-471, PF-07850327",
+   "indication": "ER+/HER2- ESR1-mutated advanced or metastatic breast cancer after at least one line of endocrine therapy",
+   "modality": "small molecule PROTAC",
+   "target": "Estrogen receptor alpha, protein degrader (PROTAC)",
+   "mechanism": "Oral estrogen receptor PROTAC degrader; small molecule.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved in early May 2026 (the 11 May 2026 licence 8-K says approved; NCCN category 2A on 8 May 2026); Rigel's licence became effective 11 June 2026 and Veppanu went on sale 13 Aug 2026 at $29,400 per 30-day supply. Net sales $6.6M from 13 Aug to 30 Sep 2026 (about 7 weeks); the company shipped to more than 100 patients and clinics in the first six weeks. Guidance for 2026 excludes Veppanu. Five SABCS posters 8-11 Dec 2026 (palbociclib combination Phase 1b: ORR 42.9% in 14 ESR1m patients, median PFS 16.5 months, per the 24 Nov 2026 headline).",
+   "designations": "None found (label: QTc prolongation and embryo-fetal toxicity warnings)",
+   "rights": "Rigel holds worldwide exclusive rights (develop, make, sell) from Arvinas and Pfizer under a licence dated 11 May 2026. Payments: $70.0M upfront paid June 2026; up to $15.0M for transition activities ($2.5M payable Q4 2026, $12.5M contingent); up to $60.0M regulatory and $260.0M net-sales milestones (total up to $320M); tiered royalties of mid-teens to mid-twenties percent of annual net sales; part of sublicence revenue shared; Rigel reimburses Pfizer and Arvinas development costs up to $40M in total through 2029 ($7.3M expensed in nine months). Payments are split evenly between Arvinas and Pfizer (Arvinas release via search summary). Pfizer manufactures under a supply agreement (July 2026) with take-or-pay of $24.8M, about $13.5M due 2027-2028.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "Share of end-market sales kept after the licence: at $300M of sales the blended royalty is about 20% ($60M), cost of goods and Pfizer supply about 10% ($30M, includes straight-line amortisation of about $73M over 15 years = $4.9M a year), expected milestone payments about 7% ($200M of the $260M commercial milestones if thresholds are hit over a decade of sales, present-valued and spread over about $2.5B of cumulative sales, plus the regulatory milestones), selling and marketing about 20% ($60M, an oncology salesforce shared with Rezlidhia and Gavreto), lifecycle R&D and ex-US filings about 5% ($15M); total 62%, leaving about 35% after tax-free pre-tax cost lines, against 55-65 for an unencumbered owned oncology drug. The up-front $70M is sunk and the $12.5M contingent transition plus the remaining reimbursement (about $32.7M of the $40M cap) are in remainingDevCostUSDm ($45M). Cut to 30 from 35 (peak lowered to $250M so fixed selling cost is a larger share; Veppanu loses money in its launch year and carries a share of about $40M of general cost). Earnings cross-check: see Tavalisse.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "Own estimate, no published peak found. Setting: ESR1-mutated second-line ER+/HER2- breast cancer in the US, where oral SERDs already sell (Menarini/Stemline's Orserdu from 2023; Lilly's Inluriyo from Sept 2025, with the abemaciclib combination approved 18 Sept 2026 at 11.1 versus 5.5 months median PFS; AstraZeneca's camizestrant status not checked). Veppanu's own data are a monotherapy median PFS of 5.0 months versus 2.1 for fulvestrant (HR 0.57) and ORR 18.6% in ESR1m patients, and a not significant all-comers result (3.7 versus 3.6 months, HR 0.83). Arithmetic: about 15,000-18,000 US patients a year in this setting x 15-20% share x about $120,000 net revenue per patient-year at $29,400 a month list and 6-7 months of therapy = $270-430M, cut for competing oral SERDs and combinations. Consensus total company revenue (stockanalysis) rises $75M from 2026 to 2027, consistent with a slow start from $6.6M in seven weeks. Test against competitors: Lilly reports Inluriyo (imlunestrant, approved Sept 2025) at $35M, $75M and $73M in the first three quarters of 2026 ($183M for nine months, about $290M a year at the Q3 pace; Q3 2026 Lilly release, sec.gov); Lilly says it holds over 60% of new US oral SERD prescriptions (secondary, not opened) and its abemaciclib combination was approved 18 Sept 2026 with a longer PFS than any monotherapy; Veppanu is limited to ESR1-mutant disease and is the third oral SERD to market, with $6.6M in seven weeks (about $26M annualised, below Inluriyo in a comparable early quarter). Orserdu and camizestrant sales were not found. Peak cut from $300M to $250M: about 15-20% of an ESR1m segment that the leader already runs at about $290M a year.",
+   "currentAnnualSalesUSDm": 26,
+   "launchYear": 2026.6,
+   "yearsToPeak": 5,
+   "loeYear": 2038,
+   "loeBasis": "Composition patents expire 2037 (2038 for one patent with term adjustment) before any extension (Arvinas FY2025 10-K, Rigel 10-Q language via search summary); Rigel has applied for a patent term extension that could reach May 2040 but it is not granted, so 2038 is used (was 2039). New-chemical-entity exclusivity runs to May 2031.",
+   "remainingDevCostUSDm": 45,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and launched; the risk is commercial and sits in peak sales and the margin after royalties, not in approval.",
+   "keyTrial": "VERITAC-2 (Phase 3, vepdegestrant 200 mg daily versus fulvestrant after CDK4/6 inhibitor plus endocrine therapy; 136 versus 134 ESR1-mutant patients in the primary analysis).",
+   "efficacy": "ESR1m: median PFS 5.0 versus 2.1 months, HR 0.57 (95% CI 0.42-0.77, P<0.001, blinded central review); 6-month PFS 45.2% versus 22.7%; ORR 18.6% versus 4.0%. All comers: 3.7 versus 3.6 months, HR 0.83, P=0.07 (not significant). Overall survival immature. Source: Targeted Oncology 31 May 2025 summary of the ASCO 2025 presentation (primary release not opened).",
+   "safety": "Label warnings: QTc prolongation and embryo-fetal toxicity (stocktitan 13 Aug 2026 summary). Other safety data not re-opened.",
+   "evidenceGaps": "No head-to-head against Orserdu or Inluriyo; first full quarter of sales (Q4 2026) not yet reported; split of the $6.6M between stocking and demand not disclosed; royalty tier thresholds not disclosed; patent term extension unconfirmed; Pfizer take-or-pay and development-cost reimbursement timing.",
+   "nextCatalyst": "SABCS posters 8-11 Dec 2026; first full-quarter Veppanu sales with Q4 2026 results (Jan to Mar 2027).",
+   "competition": "Same setting: Orserdu (elacestrant, Menarini/Stemline), Inluriyo (imlunestrant, Lilly; alone and with abemaciclib), fulvestrant-based regimens, capivasertib, alpelisib and inavolisib for PIK3CA-mutated disease, and AstraZeneca's camizestrant. A BioPharma Dive article said the study data did not clearly separate Veppanu from Inluriyo and Orserdu. No sales for these drugs were found in the sources I could open.",
+   "categoryName": "ESR1-mutated ER+/HER2- breast cancer: oral SERDs and degraders",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Orserdu/elacestrant (Menarini, Stemline), Inluriyo/imlunestrant (Eli Lilly), camizestrant (AstraZeneca), Veppanu/vepdegestrant (Rigel), Faslodex/fulvestrant (AstraZeneca)",
+   "risks": [
+    "Narrow ESR1-mutant label and two earlier oral SERDs",
+    "Royalty of mid-teens to mid-twenties percent plus up to $320M of milestones",
+    "Pfizer take-or-pay supply and $40M reimbursement obligation",
+    "Launch of $6.6M in seven weeks may include stocking"
+   ],
+   "sources": [
+    {
+     "name": "Rigel 8-K, Veppanu licence agreement with Arvinas and Pfizer",
+     "date": "2026.05.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000038/rigl-20260511.htm"
+    },
+    {
+     "name": "Rigel Form 10-Q, quarter ended 2026-09-30",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000061/rigl-20260930.htm"
+    },
+    {
+     "name": "Rigel Q3 2026 results release (EX-99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000062/rigl-20261105xex991q32026r.htm"
+    },
+    {
+     "name": "Targeted Oncology: VERITAC-2 ESR1m results",
+     "date": "2025.05.31",
+     "url": "https://www.targetedonc.com/view/veritac-2-vepdegestrant-boosts-pfs-in-pretreated-esr1-mutant-breast-cancer"
+    },
+    {
+     "name": "Rigel news list (stocktitan.net)",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/RIGL/"
+    }
+   ]
+  },
+  {
+   "id": "rezlidhia-idh1-aml",
+   "drug": "olutasidenib",
+   "brand": "Rezlidhia",
+   "codes": "FT-2102",
+   "indication": "Relapsed or refractory acute myeloid leukaemia with an IDH1 mutation",
+   "modality": "small molecule",
+   "target": "Mutant IDH1, inhibitor",
+   "mechanism": "Oral mutant IDH1 inhibitor; small molecule.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 1 Dec 2022. Net sales Q3 2026 $9.9M (+20%), nine months $26.9M (+25%), FY2025 $31.0M. Phase 2 TarGeT-D in paediatric and young adult high-grade glioma began October 2025 (CONNECT). Five-year pivotal data published Nov 2025.",
+   "designations": "Orphan drug market exclusivity (7 years from 1 Dec 2022, to Dec 2029)",
+   "rights": "Licensed from Forma (July 2022): $2.0M upfront; $15.0M post-approval milestones paid; up to $67.5M development and regulatory and $165.5M commercial milestones still possible; tiered royalties low-teens to mid-thirties percent of net sales; share of sublicence revenue from Kissei and Dr. Reddy's.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "Net of the Forma royalty. On $60M of sales: royalty about 20% ($12M, tiered from low-teens to mid-thirties), cost of goods 4% ($2M), selling and marketing about $10M plus general cost share about $5M (oncology team shared with Gavreto and Veppanu), lifecycle R&D $3M = $32M, so profit $28M, about 45%; cut to 40% for future commercial milestones that are only partly modelled. Cut from 40 to 35 with the earnings cross-check described under Tavalisse.",
+   "peakSalesUSDm": 75,
+   "peakSalesBasis": "Run-rate $39.6M (Q3 2026 x 4) growing 20-25% a year; extrapolation to about $75M by 2030 on volume and price. IDH1-mutant relapsed AML is a small niche (about 6-10% of AML) with another approved IDH1 inhibitor (Servier's Tibsovo); competitor sales not opened. No consensus found.",
+   "currentAnnualSalesUSDm": 40,
+   "launchYear": 2023.0,
+   "yearsToPeak": 4,
+   "loeYear": 2035.9,
+   "loeBasis": "Composition patent 9,834,539 expires 2035; a pending term extension would reach December 2036 (10-K). Orange Book patents run 2035-2039. Used 2035.9 without the pending extension.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed; glioma Phase 2 is not valued.",
+   "keyTrial": "Pivotal Phase 1/2 in relapsed or refractory IDH1-mutant AML (registration basis, five-year follow-up published Nov 2025); TarGeT-D Phase 2 in glioma (not valued).",
+   "efficacy": "Marketed: sales up 25% in nine months 2026 on volume and price.",
+   "safety": "Differentiation syndrome and hepatotoxicity warnings on the label (not re-opened).",
+   "evidenceGaps": "Royalty tier thresholds and the dollar royalty to Forma are not disclosed; competitor sales not checked.",
+   "nextCatalyst": "Sales prints each quarter; Q4 2026 results (Jan to Mar 2027).",
+   "competition": "IDH1-mutant AML: Tibsovo/ivosidenib (Servier), plus venetoclax-based and intensive chemotherapy regimens; IDH1 inhibitors are also used in combination in earlier lines. Rezlidhia is a small second-line niche growing 20-25% a year.",
+   "categoryName": "IDH1-mutant AML: IDH1 inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Tibsovo/ivosidenib (Servier), Rezlidhia/olutasidenib (Rigel), Venclexta/venetoclax (AbbVie, Genentech)",
+   "risks": [
+    "Small niche with an incumbent IDH1 inhibitor",
+    "Royalty of low-teens to mid-thirties percent on top-line growth",
+    "Pending patent extension unconfirmed"
+   ],
+   "sources": [
+    {
+     "name": "Rigel Form 10-Q, quarter ended 2026-09-30",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000061/rigl-20260930.htm"
+    },
+    {
+     "name": "Rigel Q3 2026 results release (EX-99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000062/rigl-20261105xex991q32026r.htm"
+    },
+    {
+     "name": "Rigel Form 10-K FY2025 (patents, Annora settlement, partners)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000015/rigl-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "gavreto-ret-cancers",
+   "drug": "pralsetinib",
+   "brand": "Gavreto",
+   "codes": "BLU-667",
+   "indication": "RET fusion-positive non-small cell lung cancer and RET fusion-positive thyroid cancers",
+   "modality": "small molecule",
+   "target": "RET kinase, inhibitor",
+   "mechanism": "Oral selective RET kinase inhibitor; small molecule.",
+   "stage": "Approved",
+   "stageDetail": "Acquired from Blueprint in Feb 2024 and sold by Rigel since June 2024. Net sales Q3 2026 $9.8M (-11%), nine months $30.1M (-6%), FY2025 $42.1M. FDA added a boxed warning for serious infections on 22 Dec 2025. Final ARROW OS 44.3 months overall; TAPISTRY ORR 67% (26 of 39); ESMO 2026 pooled ORR 53%; thyroid ORR 83.7%, median PFS 30.3 months.",
+   "designations": "Orphan exclusivity: NSCLC to Sept 2027; thyroid cancers to Dec 2027 (10-K)",
+   "rights": "Purchased from Blueprint (Roche/Genentech holder, terms per 10-Q): $15.4M consideration paid ($10.0M July 2024, $5.0M June 2026); up to $97.5M commercial and $5.0M regulatory milestones still owed; tiered royalties of 10% to 30% of net sales.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "Net of the Blueprint royalty. On $40M of sales: royalty about 15% ($6M, tiered 10-30%), cost of goods 8% ($3M), selling and general $12M, lifecycle cost $2M = $23M, profit $17M, about 42%; cut to 33% for the milestone exposure (up to $97.5M if sales thresholds are hit) and a falling revenue line. Cut from 33 to 30 (sales fell 11% in Q3) with the earnings cross-check described under Tavalisse.",
+   "peakSalesUSDm": 40,
+   "peakSalesBasis": "Run-rate $39.2M (Q3 x 4) and falling about 6-11% a year against Retevmo (Lilly) in RET lung and thyroid cancer; taken as flat at about $40M at peak (already reached), with erosion after orphan exclusivity ends in 2027. Competitor sales not opened.",
+   "currentAnnualSalesUSDm": 39,
+   "launchYear": 2020.7,
+   "yearsToPeak": 1,
+   "loeYear": 2036.9,
+   "loeBasis": "Composition patent 10,030,005 expires November 2036; related patents 2036-2042 (10-K). Orphan exclusivity ends Sept and Dec 2027 but does not bar a later-entering generic before the patent.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed; commercial decline, not approval, is the risk.",
+   "keyTrial": "ARROW (Phase 1/2) and TAPISTRY (Phase 2) in RET fusion-positive solid tumours; AcceleRET-Lung final report submitted (post-marketing commitment).",
+   "efficacy": "Median OS 44.3 months (ARROW overall) and 62.4 months in US patients; TAPISTRY ORR 67% (26/39); thyroid ORR 83.7% and median PFS 30.3 months; sales down 6% in nine months.",
+   "safety": "Boxed warning for serious infections including opportunistic infections added 22 Dec 2025; monitoring for infections advised.",
+   "evidenceGaps": "Royalty dollars and milestone triggers not disclosed; Retevmo sales not opened.",
+   "nextCatalyst": "Quarterly sales; orphan exclusivity expiry Sept and Dec 2027.",
+   "competition": "RET fusion cancers: Retevmo/selpercatinib (Eli Lilly) is the main alternative with a longer history and no boxed infection warning; Gavreto sales fell 6-11% in 2026.",
+   "categoryName": "RET fusion-positive cancers: RET inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Retevmo/selpercatinib (Eli Lilly), Gavreto/pralsetinib (Rigel)",
+   "risks": [
+    "Sales falling against Retevmo",
+    "Boxed infection warning",
+    "Royalty of 10-30% and milestones to Blueprint",
+    "Orphan exclusivity ends 2027"
+   ],
+   "sources": [
+    {
+     "name": "Rigel Form 10-Q, quarter ended 2026-09-30",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000061/rigl-20260930.htm"
+    },
+    {
+     "name": "Rigel Q3 2026 results release (EX-99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000062/rigl-20261105xex991q32026r.htm"
+    },
+    {
+     "name": "Rigel Form 10-K FY2025 (patents, Annora settlement, partners)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000015/rigl-20251231.htm"
+    },
+    {
+     "name": "Rigel business update and 2026 outlook release (EX-99.1)",
+     "date": "2026.01.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000005/rigl-20260112xex991q42025p.htm"
+    }
+   ]
+  },
+  {
+   "id": "r289-lower-risk-mds",
+   "drug": "R289 (R906289 monosodium)",
+   "brand": "",
+   "codes": "R289, R906289",
+   "indication": "Relapsed, refractory or resistant lower-risk myelodysplastic syndromes with transfusion dependence",
+   "modality": "small molecule",
+   "target": "IRAK1 and IRAK4 kinases, dual inhibitor",
+   "mechanism": "Oral dual IRAK1/IRAK4 kinase inhibitor; small molecule prodrug.",
+   "stage": "Phase 1",
+   "stageDetail": "Open-label Phase 1b (NCT05308264, registry listing Phase 1/2, recruiting since 2022, 86 planned, primary completion Dec 2027, last update 6 Nov 2026). 64 patients enrolled by 16 July 2026 (33 escalation, 31 expansion). Expansion randomises 500 mg once daily versus twice daily; enrolment completion and recommended Phase 2 dose due by end 2026. Updated data incl. first expansion efficacy: ASH oral presentation 12 Dec 2026 (mid-November cut; the meeting runs 12-15 Dec per the 10-Q). Not yet released as of 7 Dec 2026.",
+   "designations": "Orphan Drug (Jan 2025) and Fast Track (Nov 2024) for MDS",
+   "rights": "Wholly owned by Rigel (own discovery); no partner.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned oncology/haematology specialty drug: 60% of sales, no royalty owed. Not tested against actual earnings because it has none. Remaining development cost set at $150M (a registrational study plus regulatory work over about five years; the company has not disclosed a plan or cost); approval probability kept at 10% (Phase 1b, hematology base rate 24% from Phase 1 but no controlled data; rules range 5-15).",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "Own estimate. Lower-risk MDS patients who are transfusion-dependent after erythropoiesis-stimulating agents: a niche served by Reblozyl (BMS) and Rytelo/imetelstat (Geron), neither with sales opened. Arithmetic: about 25,000 US patients with transfusion-dependent lower-risk MDS, about 30% reaching an oral second or later line, 25% share on a 33% 8-week independence rate, about $100,000 net a year = $190-350M; $350M taken as the upper part because a combination with other agents could widen it. Reduce if the ASH data fall below the 33% (6/18) from December 2025.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "US Patent 11,370,787 earliest expiry 2040 before any term extension; related patents and applications 2036-2046 (10-K). An extension would add some years; 2042 assumed, not verified.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 24,
+   "posRationale": "Hematology Phase 1 to approval base rate 24% (oncology 5%). Adjusted down: open-label data in a small, heavily pretreated group (6/18, 33%, with 8-week transfusion independence at 500 mg or more; 40% at 500 mg twice daily, 2/5), one patient reclassified from responder to non-responder after unrecorded transfusions were found, unproven IRAK1/4 mechanism with no approved drug, and a pivotal trial still to be designed. Adjusted up for Orphan and Fast Track and a defined unmet need. The next catalyst (ASH expansion data, dose choice) is read as positive if the 8-week transfusion-independence rate holds at about 30% or more.",
+   "keyTrial": "NCT05308264: open-label Phase 1b, dose escalation across six dose levels (250 mg once daily to 500 mg twice daily) then expansion randomised 1:1 to 500 mg once or twice daily; primary endpoint safety, secondary RBC transfusion independence of 8, 16 or 24 weeks, IWG 2006 response, hematologic improvement.",
+   "efficacy": "ASH 2025 data (Rigel release of 7 Dec 2025, reported in the 12 Jan 2026 release): RBC transfusion independence for 8 weeks or more in 33% (6/18) of evaluable transfusion-dependent patients at 500 mg once daily or more, 40% (2/5) at 500 mg twice daily. ASH 2024: 3 patients with 8-week independence (1/6 at 500 mg, 2/5 at 750 mg), median duration 29 weeks. ASH 2026 expansion data not yet released.",
+   "safety": "Described as generally well tolerated in an elderly, heavily pretreated population (Q3 2026 release); detailed adverse-event rates not opened.",
+   "evidenceGaps": "No ASH 2026 numbers yet; no randomised or controlled data; registrational design, size and cost not disclosed by Rigel (the $150M cost is an estimate); duration of response; no competitor sales opened (Reblozyl, Rytelo).",
+   "nextCatalyst": "ASH oral presentation 12 Dec 2026; enrolment completion and recommended Phase 2 dose by end 2026.",
+   "competition": "Lower-risk MDS with anaemia and transfusion dependence: Reblozyl/luspatercept (Bristol Myers Squibb), Rytelo/imetelstat (Geron), erythropoiesis-stimulating agents, and hypomethylating agents. No other IRAK1/4 inhibitor is approved. Rigel's 33% eight-week transfusion independence is comparable in scale to the rates reported for approved lower-risk MDS drugs but comes from 18 patients.",
+   "categoryName": "Lower-risk MDS: transfusion-dependent anaemia",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Reblozyl/luspatercept (Bristol Myers Squibb), Rytelo/imetelstat (Geron), R289 (Rigel)",
+   "risks": [
+    "Small open-label dataset and one response reclassified",
+    "No approved IRAK1/4 inhibitor to calibrate the regulator",
+    "Pivotal programme costs borne by Rigel alone",
+    "Phase 1b primary completion not until Dec 2027"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT05308264 (R289 Phase 1b)",
+     "date": "2026.11.06",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05308264"
+    },
+    {
+     "name": "Rigel Form 10-Q, quarter ended 2026-09-30",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000061/rigl-20260930.htm"
+    },
+    {
+     "name": "Rigel Q3 2026 results release (EX-99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000062/rigl-20261105xex991q32026r.htm"
+    },
+    {
+     "name": "Rigel business update and 2026 outlook release (EX-99.1)",
+     "date": "2026.01.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000005/rigl-20260112xex991q42025p.htm"
+    },
+    {
+     "name": "Rigel news list (stocktitan.net)",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/RIGL/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rigel Form 10-Q, quarter ended 2026-09-30",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000061/rigl-20260930.htm"
+  },
+  {
+   "name": "Rigel Q3 2026 results release (EX-99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000062/rigl-20261105xex991q32026r.htm"
+  },
+  {
+   "name": "Rigel Form 10-K FY2025 (patents, Annora settlement, partners)",
+   "date": "2026.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000015/rigl-20251231.htm"
+  },
+  {
+   "name": "Rigel 8-K, Veppanu licence agreement with Arvinas and Pfizer",
+   "date": "2026.05.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000038/rigl-20260511.htm"
+  },
+  {
+   "name": "Rigel business update and 2026 outlook release (EX-99.1)",
+   "date": "2026.01.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000005/rigl-20260112xex991q42025p.htm"
+  },
+  {
+   "name": "Rigel proxy statement (option overhang table)",
+   "date": "2026.04.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000023/rigl-20260403.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05308264 (R289 Phase 1b)",
+   "date": "2026.11.06",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05308264"
+  },
+  {
+   "name": "Targeted Oncology: VERITAC-2 ESR1m results",
+   "date": "2025.05.31",
+   "url": "https://www.targetedonc.com/view/veritac-2-vepdegestrant-boosts-pfs-in-pretreated-esr1-mutant-breast-cancer"
+  },
+  {
+   "name": "Rigel news list (stocktitan.net)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/RIGL/"
+  },
+  {
+   "name": "stockanalysis.com RIGL price history (close 25 Nov 2026 $44.63)",
+   "date": "2026.12.04",
+   "url": "https://stockanalysis.com/stocks/rigl/history/"
+  },
+  {
+   "name": "stockanalysis.com RIGL forecast (analyst targets, revenue consensus)",
+   "date": "2026.12.04",
+   "url": "https://stockanalysis.com/stocks/rigl/forecast/"
+  },
+  {
+   "name": "finviz RIGL quote (52-week range, ratings)",
+   "date": "2026.12.04",
+   "url": "https://finviz.com/quote.ashx?t=RIGL"
+  },
+  {
+   "name": "BioPharma Dive: Arvinas and Pfizer license Veppanu to Rigel",
+   "date": "2026.05.12",
+   "url": "https://www.biopharmadive.com/news/arvinas-pfizer-rigel-veppanu-vepdegestrant-braest-cancer-deal/819949/"
+  }
+ ],
+ "researchNotes": "VERIFIED FROM PRIMARY SOURCES (opened 7 Dec 2026): Q3 2026 10-Q (cover shares 18,829,972 at 2 Nov 2026, balance sheet, income statement, MD&A product sales, licence terms for Veppanu, Gavreto and Rezlidhia, Lilly termination, partner revenue, equity awards, MidCap revolver, R289 status); Q3 results release (guidance, product sales by quarter); FY2025 10-K parts (patents, Annora settlement, FY2025 sales and expenses, ATM, tax asset release); 11 May 2026 licence 8-K; 12 Jan 2026 release (R289 ASH 2025 data, 2026 outlook); proxy statement overhang table (option exercise price); ClinicalTrials.gov NCT05308264 record. Price: close on 25 Nov 2026 was $44.63 (stockanalysis.com history, matches the seed); 52-week range $24.95 to $52.60 per finviz as of 4 Dec 2026 (the dates of the high and low were not shown).\n\nSEED CORRECTIONS. (1) Debt: seed set 0; Rigel has an $8.0M drawn MidCap revolver (7.7%), debtUSDm 8.0. (2) Share count: seed 18.8M basic and 20.5M diluted; basic 18.83M kept, diluted raised to 21.29M by the treasury method. (3) Seed said the ASH update was 5 to 8 Dec 2026; the 10-Q and release give the ASH meeting as 12 to 15 Dec 2026 with the R289 oral on 12 Dec, so no R289 expansion data have been released yet. (4) Margins: seed used 65, 50 and 55 percent; the income statement does not support them. Nine-month product sales less cost of sales and SG&A is 37% of product sales before R&D, and the model's steady-state margins are Tavalisse 45, Veppanu 35, Rezlidhia 40, Gavreto 33. (5) Seed combined Rezlidhia and Gavreto and gave no terms; they are now separate with royalties (Forma low-teens to mid-thirties percent, Blueprint 10-30 percent) and milestones (Forma up to $232.5M, Blueprint up to $102.5M, all contingent) shown. (6) Seed Tavalisse LOE 2032 confirmed (Annora Q2 2032). (7) Seed Veppanu LOE 2038 and peak $400M not supported; used 2039 (not verified) and $300M. (8) Seed R289 peak $500M and 10% approval chance: peak cut to $350M, approval chance kept at 10% against a 24% haematology base rate. (9) Veppanu upfront is $70.0M plus up to $15.0M (one source says $75M; the 10-Q and the 8-K say $70M). (10) Part B: R906289/R289 (NCT05308264) is Rigel's own and is its own asset; no other registry drug in part B.\n\nHOW THE MARGINS HANDLE SELLING COST. The model applies each line's steady-state share of end-market sales kept. Rigel's 2026 SG&A is about $140M a year ($34.7M in Q3), cost of sales about 12% of product sales (it includes Forma and Blueprint royalties and Veppanu amortisation). I allocated: general and administrative about $40M spread by sales; selling and marketing about $100M split Tavalisse $30M, Rezlidhia and Gavreto together about $22M, Veppanu about $50M in the launch year falling to a $60M budget at the $300M peak. Marketed products together keep about 42% of sales (Tavalisse 45, Rezlidhia 40, Gavreto 33, on about $265M), against 37% actually earned in nine months of 2026 including launch cost, so the lines are not more generous than the income statement. R&D ($43.9M in nine months; R289, vepdegestrant reimbursement and lifecycle) is carried as R289's remainingDevCostUSDm ($130M) and Veppanu's ($45M), and other R&D inside the margins.\n\nQUESTIONS FROM PART C. Net product sales by product for Q3 2026 and nine months are in the asset lines; 2026 guidance (total revenue $290-295M, product sales ex-Veppanu $255-260M, contract revenue about $35M, positive net income) excludes Veppanu; Q3 income statement: revenue $80.9M, cost of product sales $10.8M, R&D $18.3M, SG&A $34.7M, operating income $17.1M, net income $13.2M; operating cash flow $67.9M for nine months. Veppanu terms are in the asset rights. Tavalisse LOE Q2 2032 (Annora); Rezlidhia 2035-36; Gavreto Nov 2036. Ocadusertib: terminated by Lilly, no value. Ex-US partners for fostamatinib: Grifols, Kissei, Knight, Medison. R289: ASH 2025 numbers above; the ASH 2026 numbers were not released by 7 Dec 2026; the registrational plan and cost were not disclosed (the $130M is my estimate). Options and RSUs: see sharesNote; the 2024 reverse split is already reflected in the share counts.\n\nCOULD NOT VERIFY. (a) Actual sales of competing drugs (Orserdu, Inluriyo, camizestrant, Retevmo, Tibsovo, Reblozyl, Rytelo, TPO receptor agonists) were not found in any page I could open, so Veppanu's and R289's share assumptions are untested. (b) Pre-funded or other warrants (none seen, not every note read), the option exercise price at 30 Sept 2026 (March 2026 average of $24.62 used), the Annora 'earlier circumstances', the vepdegestrant patent term extension and Pfizer/Arvinas payment split (via search summaries). (c) Patent ANDA litigation beyond Annora; 'not presently a party to any material legal proceedings' per the 10-Q. Also not checked: Veppanu VERITAC-3 status and any ex-US sublicence plans; whether the Jefferies at-the-market programme has been used since 31 Dec 2025.\n\nMODEL CHECK: the project build ran clean for RIGL (no errors or warnings). Model value $51.37 per diluted share (21.29M shares, equity $1,094M at a 9.0% discount rate) against the $44.63 price, a gap of +15%; market pays about $749M for the pipeline. rNPV by drug: Tavalisse $329M ($15.47), Veppanu $429M ($20.16), Rezlidhia $155M ($7.28), Gavreto $73M ($3.43), R289 $16M ($0.75); cash $99.3M less debt $8.0M. Value rests 39% on Veppanu and 30% on Tavalisse; the total is within the 0.5x to 2x band of the $840M market cap, and the analyst mean target is $64.40.\n\nSECOND CHECK. Confirmed from pages opened 7 Dec 2026: Q3 2026 10-Q (cover 18,829,972 shares at 2 Nov 2026; income statement, nine-month operating cash flow $67.9M; 3,214,717 options and 938,372 RSUs; no warrants seen; MidCap revolver $8.0M drawn of $40M, no covenant breach; Veppanu licence terms: $70.0M upfront, up to $15.0M transition ($2.5M payable Q4 2026), up to $60.0M regulatory and $260.0M sales milestones, mid-teens to mid-twenties percent tiered royalties, $40M reimbursement cap; no going-concern doubt); Q3 release (product sales by product, guidance); Q4 2025 release (Q4 2025 operating income $23.2M, FY2025 $125.5M); Annora settlement (generic from Q2 2032); 25 Nov close $44.63 (stockanalysis). Margin test: last four quarters operating income $75.7M (nine months $52.6M plus Q4 2025 $23.2M) including $28.6M of contract revenue and R&D of $54.6M; product sales less cost of sales less SG&A was $101.7M on $259.6M of sales, and $107M annualised at the Q3 pace. The draft credited about $121M on current sales (184 x 45% + 26 x 35% + 40 x 40% + 39 x 33%); I lowered the shares kept to Tavalisse 40, Rezlidhia 35, Gavreto 30 and Veppanu 30, which credit about $107M, equal to what is left after cost of sales and SG&A before R&D (R289 R&D is carried separately as development cost). The model charges no separate corporate overhead; general cost of about $40M is allocated inside the margins. Changed: Tavalisse share kept 45 to 40; Rezlidhia 40 to 35; Gavreto 33 to 30; Veppanu 35 to 30; Veppanu peak $300M to $250M (Lilly's Inluriyo sold $35M, $75M and $73M in Q1 to Q3 2026, $183M in nine months, Lilly Q3 2026 release, with a combination label from 18 Sept 2026; Veppanu is ESR1m-only, third to market and sold $6.6M in seven weeks); Veppanu loss of exclusivity 2039 to 2038 (composition patents 2037, 2038 with adjustment; a patent term extension to May 2040 is applied for but not confirmed); R289 remaining cost $130M to $150M (no disclosed plan; $130M had no basis; the 10% approval probability kept, within the 5-15% rule for Phase 1). Royalties and milestones to Arvinas and Pfizer are netted in the Veppanu margin (about 18-20% royalty, 7% milestones) and in the $45M remaining cost. Dated catalysts: ASH is 12-15 Dec 2026, so no R289 expansion data are assumed; none dated before 7 Dec remain. The earlier MODEL CHECK paragraph above is superseded: the final read-out is $40.92 per diluted share, gap -8%, $749M paid for the pipeline, with the build clean. 52-week range 52.61 high (30 Oct 2026, stockanalysis) and 24.95 low (finviz, from the earlier pass). UNVERIFIED: Orserdu and camizestrant sales, Inluriyo's prescription share (Lilly slides, secondary), the vepdegestrant term extension, the option exercise price at 30 Sept 2026 (the $24.62 March 2026 average is used), royalty tier thresholds, Annora's earlier-entry circumstances, the 52-week low and its date, R289 cost and plan.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model: $40.92 a diluted share against a $44.63 close on 25 Nov 2026 (gap -8%), with the market paying $749M above net cash for the pipeline. The price already pays for a profitable base business (nine-month operating income $52.6M, operating cash flow $67.9M) and a launch that is only seven weeks old. The stock fell 13% on the 5 Nov Q3 report because Tavalisse grew only 3%, Gavreto fell 11%, operating income dropped to $17.1M from $28.4M as R&D and selling cost rose for Veppanu, and product guidance (excluding Veppanu) was trimmed to $255-260M.",
+  "marketFears": [
+   "Tavalisse growth has stalled (+3% in Q3) with generic entry from Q2 2032 under the Annora settlement",
+   "Veppanu is the third oral SERD in a segment where Lilly's Inluriyo already sells about $290M a year; Veppanu carries mid-teens to mid-twenties percent royalties and up to $320M of milestones",
+   "Selling and R&D cost are rising faster than sales: Q3 operating income $17.1M against $28.4M a year earlier",
+   "R289 is an open-label Phase 1b with no controlled data and Rigel alone would fund a pivotal trial",
+   "Gavreto is shrinking (-11%) and Rezlidhia/Gavreto carry royalties and milestones to Forma and Blueprint"
+  ],
+  "closesGap": [
+   {
+    "event": "R289 Phase 1b oral presentation at ASH (first dose-expansion efficacy)",
+    "date": "2026-12-12"
+   },
+   {
+    "event": "Veppanu SABCS posters (palbociclib combination Phase 1b); low importance",
+    "date": "2026-12-09"
+   },
+   {
+    "event": "R289 expansion enrolment complete and recommended Phase 2 dose chosen (guided by end 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "Q4 and full-year 2026 results: first full quarter of Veppanu sales and 2027 guidance (date estimated)",
+    "date": "2027-02-26"
+   },
+   {
+    "event": "R289 registrational plan and cost disclosed (not guided; estimated)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Gavreto orphan exclusivity ends (NSCLC Sept, thyroid Dec 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Veppanu peak could be lower than $250M if Inluriyo with abemaciclib keeps most new prescriptions; each $50M of peak is worth about $55M of rNPV (about $2.6 a share) at the model's margin",
+   "The model credits about $107M a year of profit on the four marketed products at current sales, equal to product sales less cost of sales and SG&A at the Q3 pace, but operating income after R&D was $75.7M over the last four quarters including $28.6M of contract revenue; rising R&D would cut that",
+   "Royalty tiers are undisclosed; commercial milestones (up to $260M to Arvinas and Pfizer, up to $97.5M to Blueprint and $232.5M to Forma) could exceed what the margins carry",
+   "A Pfizer take-or-pay supply commitment of $24.8M and up to $40M of development reimbursement are cash calls the margin only partly captures",
+   "Cash is $99.3M with $8.0M drawn on the revolver; an acquisition or a large R289 trial could force a raise (an unused $100M at-the-market programme existed at end 2025)"
+  ],
+  "financing": "Cash, equivalents and short-term investments were $99.3M at 2026-09-30 (down from $155.0M at 2025-12-31 after the $70M Veppanu upfront and repayment of the $52.5M term loan), against $8.0M drawn on a $40M MidCap revolver (7.7%). The company is profitable (nine-month net income $39.1M, operating cash flow $67.9M), the 10-Q says cash is sufficient for at least the next 12 months with no going-concern language, and no raise is needed to fund the plan. Known calls: $2.5M Veppanu transition payment in Q4 2026, up to $12.5M more, up to $40M reimbursement through 2029 and $24.8M of Pfizer take-or-pay (about $13.5M due 2027-2028). A raise at $44.63 of $50M would be 1.1M shares, about 6% of basic.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $40.92 per diluted share (21.29M shares) against the $44.63 price, a gap of -8%; the market pays $749M above net cash for the pipeline and the model's drug values sum to $780M (Tavalisse $293M, Veppanu $275M, Rezlidhia $136M, Gavreto $66M, R289 $10M). Shares of sales kept were cut to 40, 30, 35 and 30 percent so that the four marketed products at current sales credit about $107M a year, the amount actually left after cost of sales and SG&A at the Q3 pace. Veppanu's peak was cut from $300M to $250M against Inluriyo's $290M run-rate. The price already pays for the base business and a successful launch."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Tavalisse (fostamatinib) in chronic ITP",
+  "reason": "Tavalisse, the profit engine at about $46M a quarter, grew only 3% in Q3 2026, sells into a crowded second-line ITP market and faces a generic from Annora from Q2 2032. The newer assets are weaker holdings: Veppanu is licensed with royalties of mid-teens to mid-twenties percent and the model credits only about 30% of its sales as profit, and Gavreto sales fell 11% in Q3 and 6% over nine months.",
+  "exclusivityThrough": "2032",
+  "threats": [
+   "Annora generic entry from Q2 2032 (or earlier in circumstances the record does not specify) would cut the main profit source",
+   "Veppanu is the third oral SERD to market behind Lilly's Inluriyo, which sells about $290M a year at its Q3 pace, and its royalty and milestone burden limits what Rigel keeps",
+   "Gavreto is losing sales to Retevmo and carries a boxed infection warning, and its orphan exclusivity ends in 2027"
+  ],
+  "checked": true
+ },
+ "pipelinePromise": {
+  "date": "2026-12-07",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "r289-lower-risk-mds",
+  "drug": "R289",
+  "indication": "Lower-risk myelodysplastic syndromes with transfusion dependence, after earlier treatment",
+  "evidence": "There is no controlled evidence. The open-label Phase 1b (NCT05308264) showed 8-week red-cell transfusion independence in 33% (6/18) of evaluable transfusion-dependent patients at 500 mg once daily or more, and one patient was reclassified from responder to non-responder after unrecorded transfusions were found.",
+  "vsStandard": "The 33% rate is described as comparable in scale to rates reported for approved lower-risk MDS drugs Reblozyl and Rytelo, but it comes from 18 patients in an open-label study, so no real comparison can be made.",
+  "mechanism": "No approved drug blocks IRAK1/IRAK4 in this disease, and the record cites no human genetics validating it, so the approach is not yet validated.",
+  "path": "R289 holds Orphan Drug and Fast Track status for MDS, but no registrational trial design has been agreed or disclosed, and Rigel alone would bear the cost.",
+  "risk": "The expansion data could show a transfusion-independence rate below the 33% seen earlier, or a safety problem, in a small open-label group.",
+  "provesIt": {
+   "event": "ASH oral presentation of updated escalation and first expansion data; a rate near 30% or more at the chosen dose with clean safety would support a pivotal trial, while under 25% would end the case.",
+   "date": "2026-12-12"
+  },
+  "_checkNote": "Grades kept (Short-lived cannot go lower; Early signal is not Contested). Fixed wording the record does not support: Veppanu '30% of sales kept' is the model's profit credit, Gavreto decline given as -11% Q3 / -6% nine months, Inluriyo $290M is a Q3 run-rate, removed 'later' from the reclassification, and moved the date out of the event text."
+ }
+}

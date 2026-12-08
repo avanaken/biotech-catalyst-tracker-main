@@ -1,0 +1,156 @@
+{
+ "id": "rett-syndrome",
+ "drugToBeat": {
+  "drug": "trofinetide (Daybue)",
+  "company": "Acadia Pharmaceuticals",
+  "why": "It is the only approved Rett drug (US March 2023, EU August 2026), with a placebo-controlled Phase 3 (LAVENDER, n=187) and $391M of 2025 sales."
+ },
+ "incumbentFlaw": "The benefit is modest: RSBQ improved by 3.2 points over placebo at 12 weeks (Cohen's d 0.37), and it only treats symptoms. Diarrhea affected 82% of patients versus 20% on placebo, and 19% stopped because of adverse reactions, with twice-daily dosing for life.",
+ "scores": [
+  {
+   "drug": "trofinetide (Daybue)",
+   "company": "Acadia",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "One 187-patient Phase 3: RSBQ -3.2 versus placebo, diarrhea 82%, 19% discontinued for adverse reactions, chronic twice-daily dosing."
+  },
+  {
+   "drug": "TSHA-102",
+   "company": "Taysha",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "Single-arm Part A (n=12, company-reported): 12 of 12 gained a milestone at 12 months; pivotal n=17 has no readout yet and safety at 1x10^15 vg is open."
+  },
+  {
+   "drug": "NGN-401",
+   "company": "Neurogene",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "Phase 1/2 (n=10, company-reported): 4.7 milestones per patient; needs a brain injection and a 3E15 vg arm was discontinued; pivotal topline 2H 2027."
+  },
+  {
+   "drug": "NA-921 (Bionetide)",
+   "company": "Biomed Industries",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 2,
+   "evidence": 3,
+   "note": "Press-release Phase 2/3 (n>180): RSBQ -5.5 versus under -2 on placebo and diarrhea 14%, but no p-values and no peer review; Phase 3 completes about Sep 2027."
+  },
+  {
+   "drug": "fenfluramine (Fintepla)",
+   "company": "UCB",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 1,
+   "note": "No Rett efficacy data; Phase 3 (n=200) started July 2026, and the approved label carries a boxed warning with echocardiogram monitoring and a REMS."
+  }
+ ],
+ "headToHead": [],
+ "candidates": [
+  {
+   "ticker": "TSHA",
+   "assetId": "tsha-102-rett-syndrome",
+   "drug": "TSHA-102",
+   "status": "Possible candidate",
+   "evidenceGrade": "No comparative data",
+   "edge": "A one-time lumbar intrathecal gene therapy that targets the MECP2 deficit rather than symptoms. In Part A (n=12, company-reported, uncontrolled) 9 of 12 gained a milestone at 3 months and 12 of 12 at 12 months, and the Revised Motor Behavior Assessment fell 10.3 points at 12 months versus about 0.6 in natural history. The endpoints differ from trofinetide's RSBQ, so no numeric comparison is possible.",
+   "against": "trofinetide (Daybue)",
+   "proofEvent": "REVEAL pivotal (Part B, n=17, single-arm) six-month interim topline: needs at least 6 of 17 patients gaining 1 or more of 28 milestones (33% bar versus a 6.7% natural-history null), plus FDA feedback on whether six-month data can support a BLA. The CMC Type B meeting feedback comes in Q1 2027.",
+   "proofDate": "2027-06-30",
+   "proofDateLabel": "1H 2027 (company guidance)",
+   "whatWouldDisprove": "A pivotal result near 6 of 17, a liver or dorsal root ganglion signal at 1x10^15 vg (about eight times the Itvisma dose, whose label has a boxed liver warning), loss of milestones over time, or an FDA demand for 12-month data or a randomized control."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "NGN-401",
+   "company": "Neurogene",
+   "why": "The closest gene-therapy rival, with Breakthrough designation, 25 patients dosed in the registrational Embolden trial (success bar 9 of 25 at 52 weeks) and Phase 1/2 gains of 4.7 milestones per patient (n=10). Topline is 2H 2027, and it needs an intracerebroventricular injection."
+  },
+  {
+   "drug": "NA-921 (Bionetide)",
+   "company": "Biomed Industries",
+   "why": "The only oral rival with randomized efficacy data, though company-reported only: RSBQ -5.5 versus under -2 on placebo and diarrhea 14%. A 210-patient Phase 3 (NCT06840496, placebo-controlled) is due to finish about September 2027, with the start date still an estimate."
+  },
+  {
+   "drug": "fenfluramine (Fintepla)",
+   "company": "UCB",
+   "why": "A large sponsor running a 200-patient placebo-controlled Phase 3 (NCT07503444) in typical Rett, with RSBQ and CGIC co-primaries. No Rett data exist yet, primary completion is February 2029, and the boxed cardiac warning with echocardiogram monitoring is a drawback."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov: Rett syndrome intervention search (checked 26 Nov 2026)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Rett+Syndrome&pageSize=60",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05606614 (TSHA-102 REVEAL pivotal)",
+   "url": "https://clinicaltrials.gov/study/NCT05606614",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05898620 (NGN-401 Embolden)",
+   "url": "https://clinicaltrials.gov/study/NCT05898620",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07503444 (fenfluramine Phase 3 in Rett)",
+   "url": "https://clinicaltrials.gov/study/NCT07503444",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06840496 (NA-921 Phase 3)",
+   "url": "https://clinicaltrials.gov/study/NCT06840496",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03941444 (blarcamesine Phase 3, completed 2021, no results posted)",
+   "url": "https://clinicaltrials.gov/study/NCT03941444",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "PubMed 39020317: trofinetide meta-analysis of randomized trials, BMC Medicine 2024",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39020317/"
+  },
+  {
+   "name": "PubMed 38521908: trofinetide meta-analysis of randomized trials, BMC Pediatrics 2024",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38521908/"
+  },
+  {
+   "name": "PubMed 37291210: LAVENDER Phase 3 of trofinetide, Nature Medicine",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37291210/"
+  },
+  {
+   "name": "DailyMed: Daybue (trofinetide) label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67e6f2d9-21f6-466f-9def-826c6a4b8257",
+   "date": "2026-09-04"
+  },
+  {
+   "name": "Taysha Q3 2026 financial results",
+   "url": "https://www.stocktitan.net/news/TSHA/taysha-gene-therapies-reports-third-quarter-2026-financial-results-1cern3pvtyba.html",
+   "date": "2026-11-12"
+  },
+  {
+   "name": "Neurogene Q3 2026 financial results",
+   "url": "https://www.stocktitan.net/news/NGNE/neurogene-reports-third-quarter-2026-financial-results-and-yvapty2xibny.html",
+   "date": "2026-11-09"
+  }
+ ],
+ "notes": "No head-to-head or active-comparator trial exists in Rett syndrome: a ClinicalTrials.gov sweep of 60 Rett records and targeted checks of the TSHA-102, NGN-401, NA-921 and fenfluramine records found only single-arm or placebo-controlled designs. PubMed has two 2024 meta-analyses of trofinetide against placebo and no network or matching-adjusted comparison with any other drug. TSHA-102 is rated Possible candidate, not Too early to tell, because its single-arm Part A data show a large effect against natural history; the grade of No comparative data reflects that milestone endpoints cannot be compared with trofinetide's RSBQ. Cross-trial caveats: TSHA-102 Part A figures (n=12) are company-reported and were not re-confirmed in the releases read; ages differ (TSHA-102 pivotal 6 to under 22, NGN-401 3 and older, LAVENDER 5 to 20); and milestone, RSBQ and CGI-I scales are not interchangeable. One Grade 2 sensory neuropathy case in the pivotal cohort has conflicting recovery reports. The NGN-401 3E15 vg patient death is unverified: ClinicalTrials.gov marks only that arm discontinued, with no reason given. The NA-921 data are a company press release, and its registry start date of 30 Sep 2026 was an estimate. Blarcamesine (Anavex) Phase 3 NCT03941444 (n=33) and Phase 2/3 NCT04304482 completed with no posted results, and their outcomes are unverified. Scores for fenfluramine reflect the absence of Rett data and the label's safety profile, not Rett results.",
+ "_challenged": false,
+ "_changes": []
+}

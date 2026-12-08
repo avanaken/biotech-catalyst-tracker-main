@@ -1,0 +1,403 @@
+{
+ "id": "depression-ptsd",
+ "drugToBeat": {
+  "drug": "esketamine (Spravato)",
+  "company": "Johnson & Johnson",
+  "why": "It is the only approved depression drug in this record that has beaten a different active drug head to head (ESCAPE-TRD, week 8 remission 27.1% vs 17.6% on quetiapine XR) and it has the largest depression sales in the class (about $2.3B annualised from Q2 2026)."
+ },
+ "incumbentFlaw": "Dosing is clinic-bound: twice weekly in month 1 with at least 2 hours of monitoring per session under a REMS and a boxed warning, with dissociation in 41% vs 9% on placebo. The placebo-adjusted MADRS gain is modest at 4.0 points (95% CI -7.3 to -0.6) with an oral antidepressant, and 4.6% vs 1.4% stopped for adverse reactions.",
+ "scores": [
+  {
+   "drug": "esketamine (Spravato)",
+   "company": "Johnson & Johnson",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 1,
+   "evidence": 5,
+   "note": "Gap 4.0 MADRS points with an oral antidepressant (5.1 to 6.8 as monotherapy), plus a head-to-head win over quetiapine XR; 41% dissociation, boxed warning, REMS and 2-hour monitoring."
+  },
+  {
+   "drug": "psilocybin (COMP360) - TRD",
+   "company": "Compass Pathways plc",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "Two positive Phase 3 trials, but the gap is 3.6 MADRS points vs placebo (COMP005); 17.2% visual hallucination and a boxed warning plus REMS expected; 1 to 2 supervised sessions per course."
+  },
+  {
+   "drug": "DT120 (LSD ODT) - MDD",
+   "company": "Definium Therapeutics, Inc.",
+   "tracked": true,
+   "efficacy": 5,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "8.1-point MADRS gap at week 6 after one dose, but from a single 149-patient company-reported trial in MDD with no stated treatment-resistance requirement; no arm-level adverse event rates; mean 5.8 hours to discharge criteria."
+  },
+  {
+   "drug": "azetukalner",
+   "company": "Xenon Pharmaceuticals Inc.",
+   "tracked": true,
+   "efficacy": 1,
+   "safety": 2,
+   "convenience": 5,
+   "evidence": 3,
+   "note": "Phase 2 MADRS gap of 3.04 points missed its primary endpoint (p=0.14); enrolment paused 17 Sep 2026 over undisclosed neuropsychiatric events; once-daily pill with no monitoring."
+  },
+  {
+   "drug": "dextromethorphan-bupropion (Auvelity)",
+   "company": "Axsome Therapeutics",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "3.9-point MADRS gap at week 6 in GEMINI; discontinuation for adverse reactions 4% vs 0%; oral, no clinic visit; Phase 2 head-to-head beat bupropion alone (17.2 vs 12.1 points)."
+  },
+  {
+   "drug": "lumateperone (Caplyta)",
+   "company": "Johnson & Johnson (via Intra-Cellular)",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "Adjunctive MDD gaps of 4.9 and 4.5 points in two label studies; somnolence 12% vs 2% and dizziness 17% vs 5%; oral once daily, boxed warnings."
+  },
+  {
+   "drug": "HLP003 (deuterated psilocin analog)",
+   "company": "Helus Pharma",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "7.6-point gap in adjunctive MDD (company topline, n=223, 16 Nov 2026) with three treatment-related serious adverse events; second pivotal study due 4Q 2027."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "ESCAPE-TRD (NCT04338321)",
+   "comparison": "Esketamine nasal spray vs quetiapine XR, each with a continuing SSRI/SNRI, TRD, n=676 (J&J-sponsored; open-label with blinded raters, registry masking field 'none')",
+   "status": "Completed (primary completion 20 Jan 2022)",
+   "readout": "Reported",
+   "result": "Week 8 remission (MADRS 10 or less, no earlier discontinuation) 27.1% vs 17.6%, difference 9.44 points (95% CI 3.19 to 15.68, p=0.003). Relapse-free remission at week 32 21.7% vs 14.1% (p-value not read). A 2025 secondary analysis of the 636 patients dosed per US labelling reports week 8 remission 28.3% vs 18.6% and adverse-event discontinuation 4.5% vs 10.1%; the registry participant flow lists 4 vs 10 adverse-event withdrawals, so the discontinuation rate is unverified.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04338321"
+  },
+  {
+   "trial": "Seltorexant vs quetiapine XR (NCT04513912)",
+   "comparison": "Seltorexant 20 mg vs quetiapine XR, adjunctive to SSRI/SNRI, MDD with insomnia symptoms, n=757 (J&J-sponsored)",
+   "status": "Completed (primary completion 3 Oct 2023; results posted 13 Nov 2026)",
+   "readout": "Reported on registry",
+   "result": "Week 26 response (50% MADRS reduction) 57.4% vs 53.4%, difference 4.0 points (95% CI -3.3 to 11.3, p=0.24), not significant; remission 46.9% vs 43.5%; MADRS change -23.0 vs -22.7 (p=0.795); weight +0.5 kg vs +2.1 kg (not formally tested).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04513912"
+  },
+  {
+   "trial": "Psilodep-RCT (NCT03429075)",
+   "comparison": "Psilocybin 2 x 25 mg vs escitalopram 10 to 20 mg daily (with 1 mg psilocybin as placebo), MDD, n=59, Phase 2",
+   "status": "Completed (primary completion 17 Apr 2020)",
+   "readout": "Reported",
+   "result": "QIDS-SR-16 change -8 vs -6 (p=0.17, not significant); the registry notes the imaging primary outcome is flagged as not analysed.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03429075"
+  },
+  {
+   "trial": "AXS-05 vs bupropion Phase 2 (NCT03595579)",
+   "comparison": "Dextromethorphan-bupropion vs bupropion alone, depression, n=97 (Axsome-sponsored, tests the added dextromethorphan, not a rival drug)",
+   "status": "Completed (primary completion 7 Jan 2019)",
+   "readout": "Reported",
+   "result": "MADRS change at week 6 17.2 vs 12.1 (p=0.013); primary endpoint averaged over weeks 1 to 6 13.7 vs 8.8 (p<0.001).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03595579"
+  },
+  {
+   "trial": "STRIDE-1 (NCT02741791)",
+   "comparison": "Dextromethorphan-bupropion vs bupropion, TRD, n=312, Phase 3 (Axsome; tests the added dextromethorphan, not a rival drug)",
+   "status": "Completed (2020-03-20)",
+   "readout": "Completed",
+   "result": "No results posted on the registry; company-reported outcome unverified.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT02741791"
+  },
+  {
+   "trial": "PCORI esketamine vs ketamine (NCT06713616)",
+   "comparison": "Spravato vs IV racemic ketamine, depression, n=400 planned (Yale)",
+   "status": "Recruiting",
+   "readout": "Primary completion Dec 2030 (estimate)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06713616"
+  },
+  {
+   "trial": "Esketamine vs racemic ketamine, Phase 4 (NCT06278779)",
+   "comparison": "Esketamine vs racemic ketamine, TRD",
+   "status": "Recruiting",
+   "readout": "Primary completion Apr 2027 (estimate)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06278779"
+  },
+  {
+   "trial": "CESAR (NCT07153406)",
+   "comparison": "Esketamine vs aripiprazole, each with an SSRI/SNRI, elderly TRD, n=220 planned, Phase 3 (Spanish public foundation)",
+   "status": "Not yet recruiting (status verified Aug 2025; estimated primary completion 15 Sep 2026 has passed)",
+   "readout": "Unverified",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07153406"
+  },
+  {
+   "trial": "PSIKET_001 (NCT05383313)",
+   "comparison": "Psilocybin 25 mg vs oral ketamine vs midazolam, TRD, n=60 planned, Phase 2 (Czech NIMH)",
+   "status": "Unknown (last verified Sep 2021)",
+   "readout": "Estimated primary completion Apr 2025, no results posted",
+   "result": "Not reported; primary endpoint MADRS at 24 hours.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05383313"
+  },
+  {
+   "trial": "Psilo101 (NCT03380442)",
+   "comparison": "Psilocybin 25 mg vs intranasal ketamine 125 mg vs no treatment, depression, n=60 planned, Phase 2 (University of Helsinki)",
+   "status": "Unknown (last verified Dec 2017)",
+   "readout": "Estimated primary completion Jan 2020, no results posted",
+   "result": "Not reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03380442"
+  },
+  {
+   "trial": "AXS-05 vs bupropion relapse prevention (NCT06223880)",
+   "comparison": "Dextromethorphan-bupropion vs bupropion, depression relapse prevention, Phase 4 (tests the added dextromethorphan)",
+   "status": "Recruiting",
+   "readout": "Primary completion Jun 2028 (estimate)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06223880"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "CMPS",
+   "assetId": "comp360-treatment-resistant-depression",
+   "drug": "psilocybin (COMP360) - TRD",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "One or two supervised sessions per course vs Spravato's twice-weekly first month and up to 52 clinic visits a year, at a similar effect: 3.6 MADRS points vs placebo (COMP005) and 3.8 vs 1 mg (COMP006) against Spravato's 4.0.",
+   "against": "esketamine (Spravato)",
+   "proofEvent": "FDA decision with final label, boxed warning and REMS terms on the NDA completed 9 Nov 2026 under a 1 to 2 month voucher review, then COMP006 52-week data and launch uptake in H1 2027.",
+   "proofDate": "2027-01-31",
+   "proofDateLabel": "Dec 2026 to Q1 2027 (estimate; no acceptance or action date reported)",
+   "whatWouldDisprove": "A label with a boxed warning and REMS as heavy as Spravato's, or 52-week data showing most patients need retreatment, would leave only a modest session-count edge at no efficacy advantage. No head-to-head with Spravato is registered."
+  },
+  {
+   "ticker": "CMPS",
+   "assetId": "comp360-ptsd",
+   "drug": "psilocybin (COMP360) - PTSD",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Open-label Phase 2 (n=22) showed a 29.9-point CAPS-5 fall at week 4 and 54.5% remission at week 12 from one 25 mg dose, but there is no control arm.",
+   "against": "sertraline and paroxetine (the only approved PTSD drugs); MDMA-assisted therapy if approved",
+   "proofEvent": "Redefine (NCT07570654) topline: 25 mg vs 1 mg on CAPS-5 at week 8, n=300 planned.",
+   "proofDate": "2028-11-30",
+   "proofDateLabel": "Nov 2028 primary completion (outside the tracker window)",
+   "whatWouldDisprove": "Redefine failing to separate 25 mg from 1 mg on CAPS-5, or a CAPS-5 gap well below MDMA's roughly 9 points in MAPP2."
+  },
+  {
+   "ticker": "XENE",
+   "assetId": "azetukalner-mdd",
+   "drug": "azetukalner",
+   "status": "Not a candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Once-daily oral pill with no monitoring and a new mechanism, but the Phase 2 MADRS gap of 3.04 points (p=0.14) is below Spravato's 4.0 and the primary endpoint was missed.",
+   "against": "esketamine (Spravato)",
+   "proofEvent": "X-NOVA2 (NCT06775379) topline, HAM-D17 change at week 6, plus adverse-event rates after the 17 Sep 2026 enrolment pause over neuropsychiatric events.",
+   "proofDate": "2026-12-15",
+   "proofDateLabel": "Dec 2026 (company guidance)",
+   "whatWouldDisprove": "A miss on HAM-D17 or a high rate of confusion, ataxia or psychosis would end the depression program; a clean win with Auvelity-like tolerability would move it only to Possible candidate."
+  },
+  {
+   "ticker": "DFTX",
+   "assetId": "dt120-mdd",
+   "drug": "DT120 (LSD, orally disintegrating tablet) - MDD",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "8.1-point placebo-adjusted MADRS gap at week 6 after a single 100 ug dose (p<0.0001; remission 24% vs 3%), about double Spravato's 4.0, but from one 149-patient company-reported trial in MDD with no stated treatment-resistance requirement, while Spravato monotherapy gaps in TRD were 5.1 to 6.8. The headline claims no serious adverse events but the release body and arm-level rates do not show them.",
+   "against": "esketamine (Spravato)",
+   "proofEvent": "Ascend (NCT07592689, about 165 patients, 100 ug and 50 ug arms vs placebo, 2:1:2) topline replicating the effect, then the NDA guided for 1H 2027 (before Ascend completes) and the FDA's REMS terms.",
+   "proofDate": "2027-09-30",
+   "proofDateLabel": "2027 (registry primary completion Sep 2027)",
+   "whatWouldDisprove": "Ascend showing a gap near the 3 to 5 points of approved drugs, or arm-level adverse event rates and functional unblinding that erase the effect. The week 12 gap already narrowed to 7.3 points, and Emerge was one trial in MDD, not TRD. It would move up to Leading candidate only if Ascend replicates a gap near 8 points with published safety data."
+  },
+  {
+   "ticker": "DFTX",
+   "assetId": "dt120-ptsd",
+   "drug": "DT120 (LSD, orally disintegrating tablet) - PTSD",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "No PTSD data and no Phase 2; the MDD effect does not transfer.",
+   "against": "sertraline and paroxetine (the only approved PTSD drugs); MDMA-assisted therapy if approved",
+   "proofEvent": "Haven Phase 3 (planned, about 200 patients, CAPS-5 at week 8) has not started; start is guided for 2027.",
+   "proofDate": "",
+   "proofDateLabel": "Start 2027; readout 2028 or later (unverified)",
+   "whatWouldDisprove": "Haven failing on CAPS-5 vs placebo, or slipping its 2027 start."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "HLP003 (deuterated psilocin analog)",
+   "company": "Helus Pharma",
+   "why": "7.6-point MADRS gap in adjunctive MDD at week 6 (company topline, n=223, 16 Nov 2026), near DT120's 8.1 and about double approved drugs; three treatment-related serious events and the second pivotal study not due until 4Q 2027."
+  },
+  {
+   "drug": "midomafetamine (MDMA-assisted therapy)",
+   "company": "Resilient Pharmaceuticals",
+   "why": "The largest controlled PTSD effect on file (CAPS-5 gap 8.9 points in MAPP2, 10.5 in MAPP1 completers), but rejected in Aug 2024 and the reported resubmission is unconfirmed; severe events 9.4% vs 3.9%."
+  },
+  {
+   "drug": "methylone (TSND-201)",
+   "company": "Otsuka Pharmaceutical",
+   "why": "Once-weekly capsule for 4 weeks with no extended therapy session and a priority voucher; EMPOWER-1 (n=300, CAPS-5) completes Dec 2027, but there is no efficacy data yet."
+  },
+  {
+   "drug": "GH001 (inhaled mebufotenin, 5-MeO-DMT)",
+   "company": "GH Research",
+   "why": "Phase 2b TRD gap of 15.5 MADRS points at day 8 (company), with a minutes-long session, but timepoint is day 8, pivotal start is not set, and end-of-Phase 2 meeting is Q1 2027."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov ESCAPE-TRD (esketamine vs quetiapine XR)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04338321"
+  },
+  {
+   "name": "ClinicalTrials.gov seltorexant vs quetiapine XR",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04513912"
+  },
+  {
+   "name": "ClinicalTrials.gov Psilodep-RCT (psilocybin vs escitalopram)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03429075"
+  },
+  {
+   "name": "ClinicalTrials.gov AXS-05 vs bupropion Phase 2",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03595579"
+  },
+  {
+   "name": "ClinicalTrials.gov STRIDE-1 (AXS-05 vs bupropion, TRD)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT02741791"
+  },
+  {
+   "name": "ClinicalTrials.gov PCORI esketamine vs ketamine",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06713616"
+  },
+  {
+   "name": "ClinicalTrials.gov CESAR esketamine vs aripiprazole",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07153406"
+  },
+  {
+   "name": "ClinicalTrials.gov PSIKET_001 psilocybin vs ketamine",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05383313"
+  },
+  {
+   "name": "ClinicalTrials.gov Psilo101 psilocybin vs ketamine",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03380442"
+  },
+  {
+   "name": "ClinicalTrials.gov COMP360 study list",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=COMP360&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov DT120 Emerge record (NCT06941844; no results posted, no treatment-resistance criterion)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06941844"
+  },
+  {
+   "name": "ClinicalTrials.gov DT120/LSD study list (Ascend NCT07592689)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=DT120&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov seltorexant study list (NCT06559306 primary completion Dec 2026)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=seltorexant&pageSize=20"
+  },
+  {
+   "name": "PubMed ESCAPE-TRD secondary publications (safety, BJPsych sensitivity analyses)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38070477,38954874,39618237"
+  },
+  {
+   "name": "PubMed ESCAPE-TRD US-dosed secondary analysis, CNS Spectrums 2025 (remission 28.3% vs 18.6%, AE discontinuation 4.5% vs 10.1%)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39923271,39898892,39819527"
+  },
+  {
+   "name": "PubMed network meta-analysis of eight therapies in TRD, Psychiatry Research 2024 (PMID 38924903; ECT, ketamine, esketamine, psilocybin, brexpiprazole, quetiapine; no LSD)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38924903"
+  },
+  {
+   "name": "SPRAVATO prescribing information, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed",
+   "date": "2026-09-22"
+  },
+  {
+   "name": "Definium: positive topline Phase 3 Emerge study of DT120 in MDD",
+   "url": "https://ir.definiumtx.com/news-events/press-releases/detail/232",
+   "date": "2026-06-22"
+  },
+  {
+   "name": "Compass Pathways press release index",
+   "url": "https://www.stocktitan.net/news/CMPS/",
+   "date": "2026-11-19"
+  },
+  {
+   "name": "Xenon Pharmaceuticals press release index",
+   "url": "https://www.stocktitan.net/news/XENE/",
+   "date": "2026-11-24"
+  },
+  {
+   "name": "Helus Pharma press release index (HLP003 APPROACH)",
+   "url": "https://www.stocktitan.net/news/HELP/",
+   "date": "2026-11-24"
+  }
+ ],
+ "notes": "No randomized head-to-head trial exists between a tracked drug and Spravato or any other drug; registry searches (COMP360, psilocybin, DT120/LSD, esketamine, AXS-05, seltorexant) found none, so every tracked-versus-incumbent comparison is cross-trial. ESCAPE-TRD is the only completed head-to-head that beat a different active drug on its primary endpoint (27.1% vs 17.6%, p=0.003, confirmed on the registry); it was open-label with blinded raters, which weakens it somewhat. Seltorexant failed to beat quetiapine XR on week 26 response. The AXS-05 vs bupropion trials test the added dextromethorphan, not a rival product. DT120 was downgraded from Leading candidate to Possible candidate on skeptic review: Emerge (NCT06941844) is one 149-patient company-reported trial, the registry and release state no treatment-resistance requirement or antidepressant history (so it is not like-for-like with Spravato's TRD studies, where monotherapy gaps were 5.1 to 6.8), no results are posted, no peer-reviewed paper exists, arm-level adverse event rates are unpublished, and the release does not discuss functional unblinding in Emerge. The 8.1-point gap is the largest in the class, but HLP003 reports a near-identical 7.6 and the week 12 gap fell to 7.3. Indirect evidence: one network meta-analysis in TRD (Psychiatry Research 2024, 72 RCTs, 12,105 participants) ranks ECT, ketamine, esketamine and psilocybin as preferred options; it does not include LSD, and no effect sizes were read. No network meta-analysis covering psilocybin, LSD, esketamine and Auvelity together was found. Cross-trial caveats: MADRS gaps mix TRD, MDD, monotherapy and adjunctive designs and day 28 vs week 6 timepoints; DT120 and HLP003 are company toplines; psychedelic trials risk functional unblinding; COMP006 used a 1 mg active control so its 3.8-point gap is not a placebo gap. Registry searches covered the first page of results only, so the head-to-head list may be incomplete; status of PSIKET_001, Psilo101 and CESAR is stale (last verified 2017, 2021 and Aug 2025). A psilocybin-vs-ketamine palliative care trial (NCT05403086, n=100, primary completion Dec 2026) appeared in search but its indication was not confirmed, so it is not listed. The ESCAPE-TRD adverse-event discontinuation rate differs between the secondary paper (4.5% vs 10.1%) and the registry participant flow (4 vs 10 participants), so it is unverified. STRIDE-1 has no posted results. For PTSD there is no drug to beat among tracked assets: sertraline and paroxetine are the only approved drugs, and PTSD candidates are graded against them and MDMA, not Spravato. Usona's reported NDA acceptance and the MDMA resubmission remain unconfirmed.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "DT120 (LSD ODT) - MDD",
+   "was": "Leading candidate",
+   "now": "Possible candidate",
+   "reason": "Evidence is one 149-patient company-reported Phase 3 with no posted results or peer-reviewed paper. The registry and release give no treatment-resistance requirement, so the 8.1-point gap is not like-for-like with Spravato's TRD studies (monotherapy gaps 5.1 to 6.8). HLP003 reports a near-identical 7.6, the week 12 gap fell to 7.3, there are no arm-level safety rates, and functional unblinding is not addressed in Emerge. Definition for Leading candidate (controlled data with a large like-for-like gap) is not met."
+  },
+  {
+   "drug": "DT120 (LSD ODT) - MDD",
+   "was": "edge: 'no serious adverse events reported'",
+   "now": "edge notes the claim appears only in the release headline, not in its body or arm-level data",
+   "reason": "The primary page does not state serious adverse events in its text, only discontinuation 'low and comparable' with no figures."
+  },
+  {
+   "drug": "DT120 (LSD ODT) - MDD",
+   "was": "scores note: single 149-patient trial",
+   "now": "adds that the trial has no stated treatment-resistance requirement",
+   "reason": "Registry eligibility and release show only DSM-5 MDD, MADRS 26 or more, with no prior-treatment criterion."
+  },
+  {
+   "drug": "esketamine (Spravato)",
+   "was": "drugToBeat.why: 'the only branded depression drug that has beaten an active comparator head to head'",
+   "now": "'the only approved depression drug in this record that has beaten a different active drug head to head'",
+   "reason": "The record's own AXS-05 trial beat bupropion alone on an active-comparator design, so 'only' was overstated; ESCAPE-TRD is the only win over a different drug."
+  },
+  {
+   "drug": "esketamine (Spravato) - ESCAPE-TRD head-to-head row",
+   "was": "adverse-event discontinuation about 4% vs 11% from a safety paper; week 8 remission 27.1% vs 17.6%",
+   "now": "27.1% vs 17.6% confirmed (p=0.003); added 2025 US-dosed secondary analysis (28.3% vs 18.6%; AE discontinuation 4.5% vs 10.1%) and the registry's 4 vs 10 withdrawals as an unresolved discrepancy; design noted as open-label with registry masking 'none'",
+   "reason": "Checked against the registry and PubMed abstract."
+  },
+  {
+   "drug": "seltorexant vs quetiapine XR head-to-head row",
+   "was": "Week 26 response 57.4% vs 53.4% only",
+   "now": "Added remission 46.9% vs 43.5%, MADRS change -23.0 vs -22.7 (p=0.795), results posted 13 Nov 2026",
+   "reason": "Fuller result read from the registry; the failure to beat quetiapine on all main measures is clearer."
+  },
+  {
+   "drug": "STRIDE-1 and AXS-05 relapse prevention head-to-head rows",
+   "was": "described as dextromethorphan-bupropion vs bupropion without noting the design",
+   "now": "labelled as testing the added dextromethorphan, not a rival drug",
+   "reason": "Not a head-to-head between competing products."
+  },
+  {
+   "drug": "class notes and sources",
+   "was": "No network meta-analysis found in PubMed; none covering the drugs",
+   "now": "One TRD network meta-analysis found (Psychiatry Research 2024, PMID 38924903, 72 RCTs); it covers ECT, ketamine, esketamine, psilocybin, brexpiprazole and quetiapine but not LSD; added to sources with the Emerge registry record and the ESCAPE-TRD secondary analysis",
+   "reason": "The indirect-comparison search found one eligible analysis that does not include DT120, so DT120's grade stays at cross-trial."
+  }
+ ]
+}

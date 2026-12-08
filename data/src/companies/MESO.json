@@ -1,0 +1,707 @@
+{
+ "ticker": "MESO",
+ "name": "Mesoblast Limited",
+ "exchange": "Nasdaq (ADS, MESO) and ASX (ordinary shares, MSB)",
+ "hq": "Melbourne, Australia",
+ "website": "https://www.mesoblast.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR 6-K list through 2026-11-25 shows only routine items: Appendix 3X new director notice (2026-11-16), Deloitte award (2026-11-23) and Appendix 3H lapse of securities (2026-11-25). The draft's 'substantial holder notice dated 2026-11-22' does not appear in the EDGAR list and is unverified.",
+ "profile": "commercial_stage",
+ "oneLiner": "Melbourne-based cell therapy company that sells Ryoncil, the first FDA-approved mesenchymal stromal cell therapy, for pediatric steroid-refractory acute graft-versus-host disease, and is running a Phase 3 in chronic low back pain.",
+ "whyOnList": "The stock is 46% below its US$21.50 52-week high and the analyst targets (US$30.21 finviz, US$37 stockanalysis) sit far above the US$11.61 price. The next 18 months hold quarterly Ryoncil sales prints, a back pain Phase 3 topline (H2 2027) and an adult graft-versus-host disease interim analysis (Q4 2027), but on checked inputs the model value is about the same as the price.",
+ "therapeuticAreas": [
+  "Hematology",
+  "Chronic pain (musculoskeletal)",
+  "Cardiovascular"
+ ],
+ "market": {
+  "price": 11.61,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1510.5,
+  "sharesBasicM": 130.11,
+  "sharesDilutedM": 133.1,
+  "sharesNote": "ADS ratio: 1 ADS = 10 ordinary shares (20-F cover). Basic = about 1,301.1M ordinary shares = 130.11M ADS equivalents (finviz and stockanalysis, 2026-11-27; 20-F cover 1,296.86M at 2026-06-30 and 1,300.85M at 2026-08-27). 11.61 x 130.11 = 1,510.5. The count after 2026-08-27 is not confirmed from a filing (Appendix 2A of 2026-10-14 is image-only). Diluted adds about 2.9M ADS equivalents: the annual report lists 87.27M ordinary options (2026-10-13); at US$11.61 per ADS, i.e. about A$1.74 per ordinary share at AUD/USD 0.6661 (RBA, 2026-11-27), about 56M are in the money (strikes below A$1.74) and the treasury method gives about 29.5M net ordinary shares. Out of the money and excluded: Oaktree warrants 884,838 ADS at US$14.36; credit-line warrants over 3,225,756 ordinary shares at A$3.20 (shareholders approved the grant to Dr George on 2026-11-10); September 2025 note-facility warrants over 1.6M ordinary at A$2.52 plus 400,000 ADS warrants at US$16.25. Not counted for lack of strike or size (unverified): the rest of Dr Gregory George's 10.43M warrants and RSUs under the plan approved on 2026-11-10. No convertible notes outstanding. Cash is the 2026-09-30 balance; no financing since, so no extra shares.",
+  "cashUSDm": 98.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 125,
+  "debtNote": "US$125M five-year credit line, fully drawn (US$75M 2025-12-30, US$50M 2026-06-25), lent by Dr Gregory George, an existing shareholder and director. Fixed 8.00%, interest-only to Dec 2030, secured solely on the TEMCELL royalty. Book value was US$119.2M net of costs at 2026-06-30; stockanalysis shows 127.3 because it adds US$8.1M of leases. The 20-F (Note 5(e)(ii)) states a US$25M minimum unrestricted cash covenant plus covenants on further secured debt and a minimum liquidity amount; the company reports compliance. Contingent consideration owed to Osiris (US$7.4M at 2026-06-30) and the US$8.9M warrant liability are not included.",
+  "quarterlyOpexUSDm": 38.2,
+  "runwayGuidance": "Appendix 4C (2026-10-29): 46.3 quarters of funding at the current rate, calculated on net operating cash use of US$2.1M only. 20-F going-concern note: existing cash plus Ryoncil cash flow is expected to fund forecast operating cash use for the next twelve months; additional capital is needed beyond that.",
+  "ltmRevenueUSDm": 129,
+  "consensusPriceTargetUSD": 37,
+  "analystRatingSummary": "3 analysts: 1 Strong Buy, 2 Buy, 0 Hold; mean and median target US$37 (range US$35 to US$39), last updated 2026-09-25, per stockanalysis.com (S&P Global), Nov 2026. finviz shows a US$30.21 average target."
+ },
+ "otherAssetsUSDm": 30,
+ "otherAssetsNote": "Royalty stream: US$5.1M of royalty revenue in FY2026, all from JCR's TEMCELL in Japan at escalating double-digit rates in the twenties (20-F); Takeda's Alofisel royalty status is unverified. Valued at about 8 years of after-tax royalties (5.1 x 0.79 x 8 = about 32, rounded to 30). The TEMCELL royalty is pledged to the director loan, which is deducted in full as debt. The roughly 50% JCR profit share in the Second JCR Field, the Tasly China milestone (US$25M on approval) and Grünenthal sales milestones beyond the line inputs are not counted.",
+ "thesis": {
+  "bull": [
+   "Ryoncil sales recover from the US$28M September quarter toward the US$41M a quarter average that S&P consensus FY2027 revenue (US$169M) implies, as more of the 54 onboarded sites and earlier-line use feed in.",
+   "The 350-patient MSB-DR004 back pain trial, built on the shorter-pain-duration subgroup of the earlier trial, shows a clear 12-month benefit over sham; a US launch in a 7M-patient market (company figure) would dwarf Ryoncil.",
+   "Cash burn has fallen sharply: US$2.1M net operating cash use in the September quarter, US$98.5M of cash and a fixed 8% US$125M loan with interest-only payments to Dec 2030.",
+   "The adult Ryoncil trial (interim analysis Q4 2027) and the LVAD BLA add two further paths on an approved product and an RMAT-designated product."
+  ],
+  "bear": [
+   "Ryoncil net sales have not grown for four quarters (US$30.3M, US$36M, US$28M in the last three); S&P consensus needs about US$41M a quarter on average for FY2027, and the pediatric pool is small (about 350 steroid-refractory US children a year by company figures).",
+   "The earlier 404-patient back pain Phase 3 missed its primary composite responder endpoint in all comers; DR004 relies on a subgroup finding in a sham-controlled pain setting where failures are common, and the company moved its readout guidance from mid-2027 to H2 2027.",
+   "The LVAD BLA rests on a randomized trial that missed its primary endpoint (weaning 61% vs 58%, p=0.55); the GI-bleeding benefit is not in the published abstract.",
+   "The only prior randomized SR-aGvHD Phase 3 (n=260, ages 6 months to 70) failed (durable complete response 35% vs 30%, p=0.42); the adult trial adds Ryoncil to ruxolitinib in the hardest-to-treat patients.",
+   "The September quarter cash burn was flattered by collection of June-quarter sales; the lender is a sitting director, the loan carries a US$25M minimum cash covenant, and a back pain launch would need far more cash than the company holds."
+  ],
+  "keyDebate": "Does the back pain Phase 3 repeat the benefit seen in the shorter-pain-duration subgroup of the earlier trial? The back pain line carries about a third of the model value and is what separates a US$11.61 stock from the US$30 to US$37 analyst targets."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "December 2026",
+   "certainty": "guided",
+   "event": "Formal FDA meeting minutes on the LVAD GI-bleeding BLA pathway (company said 'shortly' in the Appendix 4C of 2026-10-29)",
+   "assetId": "rexlemestrocel-l-lvad-gi-bleeding",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Minutes confirm FDA accepts the existing LVAD trial plus supportive data as the basis for a BLA for life-threatening GI bleeding, with a defined CMC and clinical module plan.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000093/exhibit991activitystatem.htm"
+  },
+  {
+   "date": "2027-01-11",
+   "windowEnd": "2027-01-16",
+   "dateLabel": "Early to mid Jan 2027",
+   "certainty": "estimated",
+   "event": "Ryoncil net revenue for the December 2026 quarter (preliminary release; prior releases came 2026-01-08, 2026-04-06, 2026-07-09 and 2026-10-15; Appendix 4C follows in late January)",
+   "assetId": "ryoncil-pediatric-sr-agvhd",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Net revenue of US$34M or more (above the US$30.3M, US$36M and US$28M of the last three quarters on average, and the US$28M of September 2026) with operating cash use still under US$10M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000091/exhibit991ryoncilsalesup.htm"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Late Feb 2027 (date unverified)",
+   "certainty": "estimated",
+   "event": "Half-year results to 31 Dec 2026 and corporate update (date inferred from the usual reporting cycle; not confirmed from a filing)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Net loss at or below the US$17.3M of the second half of FY2026, stable cash, and clearer timelines for the LVAD BLA and the adult trial.",
+   "sourceUrl": "https://www.stocktitan.net/news/MESO/mesoblast-reports-substantial-revenue-growth-to-us-5jd9dsfelf6g.html"
+  },
+  {
+   "date": "2027-04-07",
+   "windowEnd": "2027-04-14",
+   "dateLabel": "Early Apr 2027",
+   "certainty": "estimated",
+   "event": "Ryoncil net revenue for the March 2027 quarter (prior-year release 2026-04-06)",
+   "assetId": "ryoncil-pediatric-sr-agvhd",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Net revenue of US$38M or more, a new high above the June 2026 quarter's US$36M.",
+   "sourceUrl": "https://www.stocktitan.net/news/MESO/ryoncil-continues-successful-first-year-launch-with-net-sales-of-us-aqfuvmf8z05b.html"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (no company guidance)",
+   "certainty": "estimated",
+   "event": "Completion of the modular BLA submission for rexlemestrocel-L in LVAD patients with GI bleeding",
+   "assetId": "rexlemestrocel-l-lvad-gi-bleeding",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Final BLA module submitted and FDA grants filing with priority review under RMAT.",
+   "sourceUrl": "https://www.stocktitan.net/news/MESO/mesoblast-receives-bla-filing-number-and-requests-modular-review-for-dj9h61m0szz4.html"
+  },
+  {
+   "date": "2027-07-09",
+   "windowEnd": "2027-07-15",
+   "dateLabel": "Early Jul 2027",
+   "certainty": "estimated",
+   "event": "Ryoncil net revenue for the June 2027 quarter and FY2027 total (prior-year release 2026-07-09)",
+   "assetId": "ryoncil-pediatric-sr-agvhd",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "FY2027 net revenue near or above the US$150M low end of the S&P consensus range (average US$169M); after the US$28M first quarter this needs about US$41M a quarter for the rest of the year.",
+   "sourceUrl": "https://www.stocktitan.net/news/MESO/ryoncil-delivers-net-revenue-of-us-36m-for-the-fourth-quarter-ended-3odggrc27mc6.html"
+  },
+  {
+   "date": "2027-08-26",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Late Aug 2027",
+   "certainty": "estimated",
+   "event": "FY2027 annual results (prior year 2026-08-26)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Net loss narrowing below FY2026's US$57.5M and cash above US$80M.",
+   "sourceUrl": "https://www.stocktitan.net/news/MESO/mesoblast-reports-substantial-revenue-growth-to-us-5jd9dsfelf6g.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (company: H2 CY2027 on 2026-11-15; mid-CY2027 on 2026-08-16)",
+   "certainty": "guided",
+   "event": "Topline 12-month results of the MSB-DR004 Phase 3 of rexlemestrocel-L in chronic low back pain (last patient treated by 2026-08-16, so the 12-month visit is mid-Aug 2027)",
+   "assetId": "rexlemestrocel-l-chronic-low-back-pain",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 38,
+   "winLooksLike": "Statistically significant reduction in 12-month VAS pain versus sham (p<0.05) of about 10 mm or more, with supportive function and opioid-use data.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000101/exhibit992asxinvestorday.htm"
+  },
+  {
+   "date": "2027-10-14",
+   "windowEnd": "2027-11-29",
+   "dateLabel": "Q3 to Q4 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the LVAD GI-bleeding BLA (60 days after the submission is complete)",
+   "assetId": "rexlemestrocel-l-lvad-gi-bleeding",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "BLA accepted for filing with priority review and a PDUFA date in H1 2028.",
+   "sourceUrl": "https://www.stocktitan.net/news/MESO/mesoblast-receives-bla-filing-number-and-requests-modular-review-for-dj9h61m0szz4.html"
+  },
+  {
+   "date": "2027-10-14",
+   "windowEnd": "2027-10-20",
+   "dateLabel": "Mid-Oct 2027",
+   "certainty": "estimated",
+   "event": "Ryoncil net revenue for the September 2027 quarter (prior-year release 2026-10-15)",
+   "assetId": "ryoncil-pediatric-sr-agvhd",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Net revenue above US$40M, clearly above the US$28M of the September 2026 quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000091/exhibit991ryoncilsalesup.htm"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 CY2027 (company guidance)",
+   "certainty": "guided",
+   "event": "Interim analysis for early success of the adult SR-aGvHD registration trial (Ryoncil plus ruxolitinib vs placebo plus ruxolitinib), planned when the first 102 of 180 patients reach Day 28",
+   "assetId": "ryoncil-adult-sr-agvhd",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 20,
+   "winLooksLike": "Trial stops early for efficacy, or the interim shows a clear day-28 overall response gain over placebo plus ruxolitinib; most likely outcome is that the trial continues to its final analysis.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000101/exhibit992asxinvestorday.htm"
+  },
+  {
+   "date": "2028-01-11",
+   "windowEnd": "2028-01-16",
+   "dateLabel": "Early to mid Jan 2028",
+   "certainty": "estimated",
+   "event": "Ryoncil net revenue for the December 2027 quarter",
+   "assetId": "ryoncil-pediatric-sr-agvhd",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Net revenue above US$45M and a run-rate that supports the US$300M peak case.",
+   "sourceUrl": "https://www.stocktitan.net/news/MESO/ryoncil-sales-increase-60-in-december-quarter-to-us-35-3dir7diga1b7.html"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "H1 2028 (estimated; company guides BLA filing after the readout and potential approval in CY2028)",
+   "certainty": "estimated",
+   "event": "BLA submission for rexlemestrocel-L in chronic low back pain (RMAT eligible for priority review), if DR004 is positive",
+   "assetId": "rexlemestrocel-l-chronic-low-back-pain",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "BLA submitted with 12-month pain data from DR003 and DR004 and a partner or launch financing plan.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000101/exhibit992asxinvestorday.htm"
+  },
+  {
+   "date": "2028-04-07",
+   "windowEnd": "2028-04-14",
+   "dateLabel": "Early Apr 2028",
+   "certainty": "estimated",
+   "event": "Ryoncil net revenue for the March 2028 quarter",
+   "assetId": "ryoncil-pediatric-sr-agvhd",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Net revenue above US$50M, in line with a path to US$200M a year.",
+   "sourceUrl": "https://www.stocktitan.net/news/MESO/ryoncil-continues-successful-first-year-launch-with-net-sales-of-us-aqfuvmf8z05b.html"
+  },
+  {
+   "date": "2028-04-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Feb to May 2028 (estimated; depends on the BLA being completed by Q3 2027)",
+   "certainty": "estimated",
+   "event": "FDA action on the LVAD GI-bleeding BLA if filed with priority review (about 8 months after the submission is complete); slips out of the window if the BLA is completed after Sept 2027",
+   "assetId": "rexlemestrocel-l-lvad-gi-bleeding",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "Approval for prevention of life-threatening GI bleeding in LVAD patients on the existing randomized trial plus supportive data, without a new randomized trial.",
+   "sourceUrl": "https://www.stocktitan.net/news/MESO/mesoblast-receives-bla-filing-number-and-requests-modular-review-for-dj9h61m0szz4.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ryoncil-pediatric-sr-agvhd",
+   "drug": "remestemcel-L-rknd",
+   "brand": "Ryoncil",
+   "codes": "remestemcel-L; MSB-GVHD001 (pivotal trial)",
+   "indication": "Steroid-refractory acute graft-versus-host disease (SR-aGvHD), pediatric patients 2 months and older",
+   "modality": "cell therapy",
+   "target": "No single target; immune modulation by allogeneic bone-marrow mesenchymal stromal cells",
+   "mechanism": "Allogeneic bone-marrow mesenchymal stromal cells infused twice weekly that dampen T-cell activation and inflammatory signalling in the gut, skin and liver.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved Dec 2024 and launched Mar 2025; FY2026 net sales US$115.2M, September 2026 quarter US$28M (preliminary, 2026-10-16), 54 sites onboarded; FDA approved a new potency assay on 2026-09-24.",
+   "designations": "Orphan drug (FDA; seven-year orphan exclusivity from Dec 2024 approval); EMA orphan status unverified",
+   "rights": "Mesoblast owns and sells it in the US; JCR holds Japan rights (TEMCELL); Lonza manufactures under a fee-for-service agreement that expires 2032-01-31 with two optional two-year extensions.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "FY2026 cost of revenue was about 14% of net sales (US$16.7M on US$120.3M) and gross profit excluding amortization was 91% of total revenue. 91% less about 15 to 20 points of commercial, medical and IP costs less a low-single-digit Osiris earn-out (to about 2035, or until a competing product is sold) gives about 65 before corporate G&A and platform R&D, which the model does not otherwise charge. Set at 50, the top of the cell therapy range, to carry about 15 points of that shared cost.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Company figures: about 10,000 US allogeneic transplants a year, 1,500 in children, about 50% develop acute GvHD, almost half do not respond to steroids: about 350 steroid-refractory children a year. US$300M is about 230 courses at about US$1.3M net per course (price not disclosed; assumption), about two thirds of that pool, so it is the top of the plausible range unless off-label adult use is large. S&P consensus FY2027 revenue (US$150M to US$190M, average US$169M) implies about US$41M a quarter against US$28M last quarter. Adult trial use sits in its own line.",
+   "currentAnnualSalesUSDm": 112,
+   "launchYear": 2025.2,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Orphan exclusivity to Dec 2031 and 12-year biologic exclusivity to Dec 2036 (20-F). Company says US composition, manufacturing and indication patents give a barrier 'through 2044' (and 2045 in major markets), not verified; 2040 sits between regulatory exclusivity and the patent claim because follow-on cell products are hard to make.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved for this indication. The next catalyst is a sales print, not a regulatory binary.",
+   "keyTrial": "MSB-GVHD001 (NCT02336230), Phase 3, single-arm, n=55 enrolled (54 treated), children with grade B-D SR-aGvHD, prespecified control response rate 45%.",
+   "efficacy": "Day 28 overall response 70% (38/54; 95% CI 56.4-82.0; p=0.0003 vs the 45% control rate): complete response 30%, partial 41%; median response duration 54 days. Overall survival 74% at day 100 and 68.5% at day 180.",
+   "safety": "Serious adverse reactions in 65%; viral infections 56%, bacterial 44%, fever 35%, hemorrhage 28%; grade 3+ GGT rise 32%, low platelets 28%. Warnings: hypersensitivity (DMSO, porcine and bovine proteins), infectious agent transmission, ectopic tissue. No boxed warning (label rev. Sep 2025). Discontinuation and death counts in the draft (eight stopped, three died) could not be confirmed and are dropped.",
+   "evidenceGaps": "Approval rests on one single-arm trial of 54 children. The only randomized SR-aGvHD trial (NCT00366145, n=260, ages 6 months to 70) missed its primary endpoint. Real-world survival data come from the company.",
+   "nextCatalyst": "Ryoncil net revenue for the December 2026 quarter, preliminary release expected 2027-01-08 to 2027-01-16.",
+   "competition": "Ruxolitinib (Jakafi, Incyte; Novartis ex-US) is the other approved SR-aGvHD drug but only for patients 12 and older (label rev. Jul 2026), so Ryoncil is the only approved option for children under 12. Mesoblast cites an ASH 2025 meta-analysis favoring remestemcel-L over ruxolitinib; it is a poster summarized in a company release, so treat it as weak.",
+   "categoryName": "Steroid-refractory acute GvHD",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Jakafi/ruxolitinib (Incyte, Novartis ex-US); itolizumab (Equillium; no aGvHD news in Equillium's Nov 2026 headlines, status unverified)",
+   "risks": [
+    "Net sales flat at about US$30M a quarter for four quarters, with the September 2026 quarter 22% below the June quarter.",
+    "Small pediatric population (about 350 steroid-refractory children a year) caps the label unless adult use is won.",
+    "Single-arm approval data; payers or FDA could ask for more evidence in later-line use."
+   ],
+   "sources": [
+    {
+     "name": "Ryoncil prescribing information (DailyMed, rev. Sep 2025)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4e0918f-7444-4694-adeb-d38d98345659",
+     "date": "2025.09.11"
+    },
+    {
+     "name": "Biol Blood Marrow Transplant: pediatric Phase 3 of remestemcel-L (PubMed 32018062)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32018062/",
+     "date": "2020.05"
+    },
+    {
+     "name": "Mesoblast Appendix 4C, quarter ended 2026-09-30 (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000093/exhibit991activitystatem.htm",
+     "date": "2026.10.29"
+    },
+    {
+     "name": "Q1 FY2027 Ryoncil sales release (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000091/exhibit991ryoncilsalesup.htm",
+     "date": "2026.10.16"
+    },
+    {
+     "name": "Mesoblast FY2026 results release",
+     "url": "https://www.stocktitan.net/news/MESO/mesoblast-reports-substantial-revenue-growth-to-us-5jd9dsfelf6g.html",
+     "date": "2026.08.26"
+    },
+    {
+     "name": "stockanalysis.com forecast (FY2027 revenue consensus)",
+     "url": "https://stockanalysis.com/stocks/meso/forecast/",
+     "date": "2026.11.20"
+    }
+   ]
+  },
+  {
+   "id": "ryoncil-adult-sr-agvhd",
+   "drug": "remestemcel-L-rknd",
+   "brand": "Ryoncil",
+   "codes": "remestemcel-L; NCT07568535",
+   "indication": "Steroid-refractory acute GvHD, grade III-IV, adults (added to ruxolitinib)",
+   "modality": "cell therapy",
+   "target": "No single target; immune modulation by allogeneic mesenchymal stromal cells",
+   "mechanism": "Same allogeneic bone-marrow mesenchymal stromal cells, given on top of ruxolitinib to improve response in adults who have failed steroids.",
+   "stage": "Phase 3",
+   "stageDetail": "Mesoblast says the registration trial with the BMT CTN network is enrolling, with up to 40 US sites active in 2026 (2026-10-29); an interim analysis for early success is planned when the first 102 of 180 patients reach Day 28, expected Q4 CY2027 (investor day, 2026-11-16). ClinicalTrials.gov (last updated 2026-05-05) still shows not yet recruiting, start 2026-08-31, primary completion 2028-02-28. In Nov 2025 the company had targeted enrollment from Q1 2026.",
+   "designations": "Orphan drug (FDA, aGvHD; adult-use designation scope unverified)",
+   "rights": "Wholly owned by Mesoblast in the US.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Same cost structure and call as the pediatric line: about 65 before shared corporate cost, set at 50.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "Company (investor day, 2026-11-16): more than 2,000 US adults a year develop SR-aGvHD, about 50% grade III-IV, so about 1,000 candidates; management calls the adult market 3 to 4 times the pediatric one. 1,000 x 30% uptake x about US$1.3M net per course (price not disclosed; assumption) is about US$390M, cut to US$350M for add-on use with ruxolitinib. Not an analyst figure.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Label extension of the same BLA, so exclusivity is the pediatric product's: biologic exclusivity to Dec 2036, patents claimed to 2044; 2040 as in the pediatric line.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 32,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base about 55%. Cut because the only prior randomized SR-aGvHD Phase 3 failed (35% vs 30% durable complete response, p=0.42), the new trial adds Ryoncil to a now-approved ruxolitinib backbone, and the population is the hardest grade III-IV group. Offsets: the post hoc signal in grade C-D disease (day-28 response 58% vs 37%), double-blind placebo control, and a cooperative-group design. The 35% covers the final analysis; the Q4 2027 interim stops early only on a large effect, so about 20%.",
+   "keyTrial": "NCT07568535, Phase 3, randomized, quadruple-masked, n=180 (estimated), Ryoncil plus ruxolitinib vs placebo plus ruxolitinib, adults with grade III-IV SR-aGvHD; primary endpoint day-28 overall response; planned interim analysis at 102 patients.",
+   "efficacy": "No data yet for this regimen. Prior randomized trial (NCT00366145, n=260, ages 6 months to 70): durable complete response 35% vs 30% on placebo, p=0.42; post hoc high-risk (grade C-D) day-28 overall response 58% vs 37% (p=0.03). Company Expanded Access poster: 76% day-100 survival in patients 12 and older who failed ruxolitinib (uncontrolled).",
+   "safety": "Expected to match the pediatric label (infections, hemorrhage, infusion reactions); the earlier randomized trial reported adverse event rates similar to placebo.",
+   "evidenceGaps": "No randomized evidence of benefit on a ruxolitinib backbone; secondary outcomes not listed on the trial record; enrollment pace unknown (start slipped from the Q1 2026 target); whether NIH funds the trial itself is not stated (BMT CTN is NIH-funded); the 2028-02 primary completion date was set before the trial opened and the company quotes 18 to 24 months of duration.",
+   "nextCatalyst": "Interim analysis for early success, guided Q4 CY2027; primary completion estimated Feb 2028 on ClinicalTrials.gov (final topline may fall after May 2028).",
+   "competition": "Ruxolitinib is the approved standard for patients 12 and older and is the backbone in this trial. Mesoblast cites 44-58% non-response to ruxolitinib at day 28 in grade III-IV adults and survival after failure of 20-30% at day 100.",
+   "categoryName": "Steroid-refractory acute GvHD: adults",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Jakafi/ruxolitinib (Incyte, Novartis ex-US); itolizumab (Equillium; status unverified)",
+   "risks": [
+    "Prior randomized SR-aGvHD Phase 3 failed on its primary endpoint.",
+    "Add-on design needs a response gain over a drug that already works in about half of patients.",
+    "Slow enrollment would push the readout past 2028."
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07568535",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07568535",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "Biol Blood Marrow Transplant: randomized Phase 3 in SR-aGvHD (PubMed 31505228)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31505228/",
+     "date": "2020.05"
+    },
+    {
+     "name": "ASX Investor Day presentation (6-K exhibit 99.2)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000101/exhibit992asxinvestorday.htm",
+     "date": "2026.11.16"
+    },
+    {
+     "name": "Mesoblast and BMT CTN pivotal adult trial release",
+     "url": "https://www.stocktitan.net/news/MESO/mesoblast-and-bmt-ctn-to-initiate-pivotal-trial-of-ryoncil-as-part-0exmp0zit7hf.html",
+     "date": "2025.11.20"
+    },
+    {
+     "name": "Appendix 4C, quarter ended 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000093/exhibit991activitystatem.htm",
+     "date": "2026.10.29"
+    }
+   ]
+  },
+  {
+   "id": "rexlemestrocel-l-chronic-low-back-pain",
+   "drug": "rexlemestrocel-L",
+   "brand": "",
+   "codes": "MPC-06-ID; MSB-DR004; NCT06325566",
+   "indication": "Chronic low back pain from inflammatory degenerative disc disease (pain 6 months to under 5 years)",
+   "modality": "cell therapy",
+   "target": "No single target; inflammation in the degenerating disc",
+   "mechanism": "Allogeneic mesenchymal precursor cells with hyaluronic acid injected once into the painful disc to reduce disc inflammation and pain.",
+   "stage": "Phase 3",
+   "stageDetail": "MSB-DR004 completed treatment of 350 patients (planned 300) by 2026-08-16; 12-month topline guided H2 CY2027 (investor day, 2026-11-16; mid-CY2027 in the 2026-08-16 release); company shows potential approval in CY2028; BLA not filed.",
+   "designations": "RMAT (chronic low back pain due to degenerative disc disease)",
+   "rights": "Mesoblast owns US rights. Grünenthal has exclusive Europe and Latin America rights (up to US$112.5M upfront and milestones before launch, US$17.5M received; tiered double-digit royalties; cumulative milestones could exceed US$1.0B per the 20-F).",
+   "econType": "mixed",
+   "netMarginPct": 36,
+   "econNote": "Assume 80% of end-market sales in the US where Mesoblast sells it: 42% (cell therapy range 35-50, lower for a large procedure-based indication needing a bigger field force). 20% ex-US through Grünenthal: royalty about 12%. Blend 0.8 x 42 + 0.2 x 12 = 36. Low-single-digit Osiris earn-out applies to remestemcel-L, not to this product.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Own build: about 50,000 US injections a year at US$25,000 net is US$1.25B, plus about US$250M ex-US. Company claims over US$10B at single-digit penetration of over 7M US patients; not accepted. No analyst peak figure found. The injection price is an assumption.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.3,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "12 years of biologic exclusivity from an approval assumed about early 2029 (company shows potential approval in CY2028; I assume a one to two quarter slip).",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 95,
+   "posNextCatalystPct": 38,
+   "posApprovalPct": 33,
+   "posBaseRatePct": 50,
+   "posRationale": "Phase 3 to approval about 50%. Cut because the previous 404-patient Phase 3 missed its primary composite endpoint in all comers, the new population is chosen from a subgroup of that trial, and sham-controlled pain trials fail often. Offsets: FDA agreed the design and a clinically meaningful 12-month pain reduction as support for efficacy, MPC+HA lowered mean pain vs control at 12 and 24 months in the prior trial, and the trial is larger (350). 33 = 38 x about 87% for approval after a positive readout.",
+   "keyTrial": "MSB-DR004 (NCT06325566), Phase 3, randomized, double-blind, sham-controlled (saline adjacent to disc), n=350 treated (ClinicalTrials.gov still lists 300), single intradiscal injection of about 6M cells with hyaluronic acid; primary endpoint change in daily low back pain VAS (0-100 mm) at 12 months, with adverse events to month 24.",
+   "efficacy": "No DR004 data yet. Prior MSB-DR003 (n=404): primary composite responder endpoint (at least 50% VAS drop, at least 15-point ODI drop, no intervention, at 12 and 24 months) not met for MPC or MPC+HA in all subjects and no secondary endpoint differed; MPC+HA lowered mean pain vs control at 12 and 24 months; in patients with pain shorter than the 68-month median, MPC+HA won on pain at all time points; at 36 months 27.8% of baseline opioid users on MPC+HA were off opioids vs 7.8% of controls (Spine J 2025).",
+   "safety": "No meaningful difference in treatment-emergent adverse events and no treatment-related serious adverse events in DR003. Disc procedure risks (infection, pain flare) apply. DR004 tracks adverse events to month 24.",
+   "evidenceGaps": "The pain-duration subgroup is the basis for DR004 enrichment; the Spine J abstract describes it as prespecified while the draft treated it as post hoc (unverified which is right). FDA's January 2026 comment (company release) says effects 'appear to favor' the active arm, short of confirming efficacy. Company calls the DR003 12-month pain endpoint 'met'; the peer-reviewed paper reports a missed primary composite. Readout guidance moved from mid-2027 to H2 2027.",
+   "nextCatalyst": "DR004 12-month topline, guided H2 CY2027; best estimate Oct 2027.",
+   "competition": "No approved disease-modifying disc injection. DiscGenics IDCT is in Phase 3 (NCT07254806, n=162, primary completion 2027-11-24); Spine BioPharma SB-01 Phase 3 (NCT05516992, n=417) finished 2025-03-21 and I found no result; Vivex VIA Disc NP has a 325-patient trial (primary completion Oct 2027). Standard care is NSAIDs, opioids, steroid injections, ablation and spinal cord stimulators (not verified in this session).",
+   "categoryName": "Chronic low back pain: discogenic (intradiscal biologics)",
+   "categoryArea": "Other",
+   "categoryComparators": "IDCT (DiscGenics); SB-01 (Spine BioPharma); VIA Disc NP (Vivex Biologics); opioid and NSAID standard of care; basivertebral nerve ablation and spinal cord stimulators (device makers, unverified)",
+   "risks": [
+    "Phase 3 fails to repeat the subgroup benefit against a strong sham response.",
+    "Even with a positive trial, payers and physicians may be slow to adopt an intradiscal cell injection.",
+    "A launch needs US$100M or more of commercial spend that Mesoblast does not hold."
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06325566",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06325566",
+     "date": "2026.06.17"
+    },
+    {
+     "name": "Mesoblast: patient treatment complete in pivotal Phase 3 (MSB-DR004)",
+     "url": "https://www.stocktitan.net/news/MESO/mesoblast-achieves-major-milestone-completing-patient-treatment-in-tg46hx5j0m3r.html",
+     "date": "2026.08.16"
+    },
+    {
+     "name": "ASX Investor Day presentation (6-K exhibit 99.2)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000101/exhibit992asxinvestorday.htm",
+     "date": "2026.11.16"
+    },
+    {
+     "name": "Spine J 2025: 36-month randomized study of MPC with and without HA, n=404 (PubMed 40174800)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40174800/",
+     "date": "2025"
+    },
+    {
+     "name": "FDA feedback on pain intensity (company release)",
+     "url": "https://www.stocktitan.net/news/MESO/fda-acknowledges-effects-on-pain-intensity-favor-rexlemestrocel-l-gilra9bk5al2.html",
+     "date": "2026.01.18"
+    },
+    {
+     "name": "FY2026 annual report (Grünenthal and partner terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000087/exhibit991annualreportag.htm",
+     "date": "2026.10.13"
+    }
+   ]
+  },
+  {
+   "id": "rexlemestrocel-l-lvad-gi-bleeding",
+   "drug": "rexlemestrocel-L",
+   "brand": "",
+   "codes": "MPC-150-IM; BLA filing number assigned",
+   "indication": "Prevention of life-threatening GI bleeding in end-stage heart failure patients with an LVAD and right ventricular dysfunction",
+   "modality": "cell therapy",
+   "target": "No single target; anti-inflammatory and vascular effects of mesenchymal precursor cells",
+   "mechanism": "Allogeneic mesenchymal precursor cells injected into the heart muscle that are meant to reduce inflammation and the GI bleeding seen with continuous-flow LVADs.",
+   "stage": "Phase 3",
+   "stageDetail": "Not filed; stage shown as Phase 3 because the supporting randomized trial was pivotal-sized. FDA issued a BLA filing number (2026-06-30) and Mesoblast requested modular (rolling) review; after an FDA meeting the company said the BLA may proceed for life-threatening major GI bleeding, with formal minutes pending (late Oct 2026). No submission date given.",
+   "designations": "RMAT (LVAD population); Orphan drug (prevention of life-threatening major mucosal bleeding in LVAD patients; also hypoplastic left heart syndrome per the 20-F)",
+   "rights": "Wholly owned except China (Tasly holds Revascor rights for China: US$20M received, US$25M on China approval, double-digit escalating royalties).",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned niche hospital product, cell therapy range 35-50; small orphan market, so 45.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "Own build: more than 2,500 US LVAD implants a year (company, 2026-06-30), about 700 with life-threatening GI bleeding and right ventricular dysfunction (my estimate, unverified) at US$200,000 net each is about US$140M; rounded to US$150M. Seed figure of US$800M is not supported by an addressable patient count.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 4,
+   "loeYear": 2040.3,
+   "loeBasis": "12 years of biologic exclusivity from an approval assumed about early to mid 2028.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 50,
+   "posRationale": "Base rate shown is Phase 3 to approval (about 50%); the draft's 30 had no stated source. Cut to 20 because the BLA is unsubmitted, the supporting randomized trial missed its primary endpoint (weaning 61% vs 58%, p=0.55; 9 of 10 secondary endpoints not significant) and the bleeding claim rests on analyses I could not verify. Offsets: FDA said the BLA may proceed for life-threatening GI bleeding, and the product holds RMAT and orphan designations. 55 is the chance the BLA is accepted for filing with priority review.",
+   "keyTrial": "Randomized, sham-controlled Phase 2 in LVAD patients (JAMA 2019), n=159 (106 cell, 53 sham); primary endpoint successful temporary weaning from LVAD support at 6 months. Also DREAM-HF (NCT02032004), Phase 3, n=565, chronic HFrEF.",
+   "efficacy": "LVAD trial: weaning 61% vs 58%, RR 1.08 (95% CI 0.83-1.41), p=0.55 (missed; Bayesian posterior probability 69% vs 80% threshold); 1-year mortality 14.2% vs 15.1%; 9 of 10 secondary endpoints not significant. GI bleeding results are not in the published abstract and the company has not released numbers in the documents I read. DREAM-HF post hoc (Eur J Heart Fail 2025): in ischemic HFrEF with inflammation, 3-point MACE down 52% (p=0.018) and 2-point MACE down 88% (p=0.005); DREAM-HF primary endpoint result not checked here.",
+   "safety": "LVAD trial: no patient met the primary safety endpoint (myocarditis, rupture, neoplasm, hypersensitivity, immune sensitization); serious adverse events 70.9 vs 78.7 per 100 patient-months (p=0.63).",
+   "evidenceGaps": "No confirmatory trial for the bleeding claim and no published bleeding data; benefit in DREAM-HF is from post hoc cuts; FDA minutes on what it will accept are not yet in hand; the filing date is unguided.",
+   "nextCatalyst": "FDA formal meeting minutes, expected Dec 2026; BLA completion estimated mid to Q3 2027.",
+   "competition": "Mesoblast describes no approved therapy aimed at LVAD-related GI bleeding (company claim, not verified). Care is managed through LVAD and anticoagulation adjustment, endoscopic treatment and octreotide-type drugs (not verified).",
+   "categoryName": "LVAD-associated GI bleeding in advanced heart failure",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "No approved targeted drug found; LVAD makers Abbott (HeartMate 3) and others (unverified)",
+   "risks": [
+    "FDA may require a new randomized trial for the bleeding endpoint.",
+    "Peak market is small (about US$150M) even on approval.",
+    "Modular submission timeline has no company date."
+   ],
+   "sources": [
+    {
+     "name": "Mesoblast BLA filing number and modular review request",
+     "url": "https://www.stocktitan.net/news/MESO/mesoblast-receives-bla-filing-number-and-requests-modular-review-for-dj9h61m0szz4.html",
+     "date": "2026.06.30"
+    },
+    {
+     "name": "JAMA 2019: MPC injection and LVAD weaning, n=159 (PubMed 30912838)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30912838/",
+     "date": "2019.03.26"
+    },
+    {
+     "name": "Eur J Heart Fail 2025: DREAM-HF post hoc analysis (PubMed 39593178)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39593178/",
+     "date": "2025"
+    },
+    {
+     "name": "Appendix 4C, quarter ended 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000093/exhibit991activitystatem.htm",
+     "date": "2026.10.29"
+    },
+    {
+     "name": "ASX Investor Day presentation (6-K exhibit 99.2)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000101/exhibit992asxinvestorday.htm",
+     "date": "2026.11.16"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 20-F for the year ended 2026-06-30 (Mesoblast files 20-F and 6-K, not 10-Q)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000081/meso-20260630.htm",
+   "date": "2026.08.27"
+  },
+  {
+   "name": "Appendix 4C, quarter ended 2026-09-30 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000093/exhibit991activitystatem.htm",
+   "date": "2026.10.29"
+  },
+  {
+   "name": "Q1 FY2027 Ryoncil sales release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000091/exhibit991ryoncilsalesup.htm",
+   "date": "2026.10.16"
+  },
+  {
+   "name": "FY2026 annual report (6-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000087/exhibit991annualreportag.htm",
+   "date": "2026.10.13"
+  },
+  {
+   "name": "FY2026 results press release",
+   "url": "https://www.stocktitan.net/news/MESO/mesoblast-reports-substantial-revenue-growth-to-us-5jd9dsfelf6g.html",
+   "date": "2026.08.26"
+  },
+  {
+   "name": "ASX Investor Day presentation (6-K exhibit 99.2, filed 2026-11-17)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000101/exhibit992asxinvestorday.htm",
+   "date": "2026.11.16"
+  },
+  {
+   "name": "ASX Investor Day release",
+   "url": "https://www.stocktitan.net/news/MESO/mesoblast-showcased-at-asx-premier-investor-day-2elqksh3oazt.html",
+   "date": "2026.11.15"
+  },
+  {
+   "name": "AGM results (6-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000097/exhibit9912026agmappendi.htm",
+   "date": "2026.11.10"
+  },
+  {
+   "name": "stockanalysis.com forecast (analyst targets)",
+   "url": "https://stockanalysis.com/stocks/meso/forecast/",
+   "date": "2026.11.20"
+  },
+  {
+   "name": "stockanalysis.com price history (closes)",
+   "url": "https://stockanalysis.com/stocks/meso/history/",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "finviz quote (shares, targets, headlines)",
+   "url": "https://finviz.com/quote.ashx?t=MESO",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "SEC EDGAR 6-K filing list (through 2026-11-25)",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1345099&type=6-K&dateb=&owner=include&count=40",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "RBA exchange rates (AUD/USD 0.6661)",
+   "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
+   "date": "2026.11.27"
+  }
+ ],
+ "researchNotes": "CORRECTIONS TO THE DRAFT. (1) Status note cited a 2026-11-22 substantial-holder notice that is not in the EDGAR 6-K list; removed as unverified. (2) Catalysts: added the adult SR-aGvHD interim analysis (Q4 CY2027, investor day slide 8) and replaced the ClinicalTrials.gov primary-completion row; moved the back pain topline to H2 2027 (the 2026-11-15 investor day moved it from the 'mid-CY2027' of 2026-08-16; the stock fell 6.2% on 2026-11-16); added an estimated FDA action on the LVAD BLA (Feb to May 2028, depends on BLA completion by Q3 2027); re-dated quarterly sales prints to the prior-year release dates (2026-01-08, 04-06, 07-09, 10-15); cut the FY2027 sales row to 35% because the US$150M low end needs about US$41M a quarter. (3) The earlier randomized GvHD trial (NCT00366145, n=260) enrolled ages 6 months to 70, not only adults. (4) Pediatric and adult margin arithmetic was wrong (91% gross margin less 25% is 66, not 50-55); the Osiris earn-out is low single digit up to 10% only above US$750M of sales, not zero below that. Margin kept at 50 and explained as carrying shared corporate cost. (5) Adult peak arithmetic did not reach 350 from 500-700 patients; the company says more than 2,000 SR adults, about half grade III-IV. Peak kept at 350. (6) LVAD base rate 30 had no source; set to 50 (Phase 3 to approval). RMAT 'since 2017' and EMA orphan claims removed as unverified. (7) Pediatric safety counts (eight stopped, three died) not found in the label; dropped. (8) Runway: the 46.3 quarters is the company's operating-cash figure only. The September quarter had receipts of US$35.4M against net revenue of US$28M because June-quarter sales (US$36M) were collected; interest paid was US$2.7M and investing outflow US$1.8M. (9) Price path: close US$15.67 on 2026-10-29 (draft said about US$15.9), US$11.61 on 2026-11-25, a 26% fall (draft said 27%).\n\nMODEL CHECK. Inputs that feed the valuation are unchanged except the LVAD base rate (display only), so the draft read-out stands: pipeline rNPV about US$1.57B, plus cash 98.5, minus debt 125, plus other assets 30, about US$1.58B, or US$11.84 per diluted share against US$11.61 (ratio 1.02) and a US$30 to US$37 analyst target. The gap to the target is mainly back pain (analysts appear to use a far larger market and higher odds than my US$1.5B and 33%). Not deducted: corporate G&A and unallocated R&D (FY2026 R&D US$97.5M, SG&A US$57.3M, finance costs US$23.8M); the 50% margin cap on the Ryoncil lines carries about 15 points of it, so true value could be lower. Sensitivities: pediatric peak (US$250M instead of US$300M cuts about US$1 per share), back pain probability (10 points is about US$170M), LOE year for Ryoncil (regulatory exclusivity ends Dec 2036; 2040 is a judgment on unverified patent claims to 2044).\n\nSOURCE CONFLICTS. (a) Back pain readout: company release mid-CY2027 (2026-08-16), investor day H2 CY2027 (2026-11-16), same deck says trial completion mid-CY2027, ClinicalTrials.gov primary completion July 2027; 12 months from mid-Aug 2026 is mid-Aug 2027, so I use 2027-10-01 to 2027-12-31 and trust the later company guidance. (b) September-quarter operating cash use US$2.3M (2026-10-16 release) vs US$2.1M (Appendix 4C); I used the 4C. (c) DR003 primary endpoint: company says met, Spine J abstract says the composite was not met; I trust the paper. (d) Analyst target US$37 (stockanalysis, 3 analysts, Sep 2026) vs US$30.21 (finviz); thin coverage. (e) Price: close was US$11.84 on 2026-11-27; the fixed US$11.61 (2026-11-25) is used. (f) Quarterly opex field uses the Appendix 4C cash operating payments (US$38.1M, excludes interest); accounting opex including cost of revenue ran about US$46M a quarter in H2 FY2026 (stockanalysis derived).\n\nUNVERIFIED. Ryoncil price per course and patient counts beyond the company's transplant figures; GI-bleeding results in the LVAD trial; patents to 2044; competitors other than ruxolitinib; Alofisel royalty status; terms of the rest of Dr George's warrants and the new RSU plan; share count after 2026-08-27 (Appendix 2A is image-only); date of the H1 FY2027 results; ClinicalTrials.gov shows the adult trial as not yet recruiting while the company says enrolling; the cause of the fall from US$15.67 to US$11.61 (no new data in company releases; candidates are the 2026-11-01 board retirements, the 2026-11-10 AGM remuneration report with 27.9% against, and the later back pain guidance).\n\nLEFT OUT. Duchenne muscular dystrophy (IND cleared for a registrational trial in ambulatory boys 5-9, no dates), CAR-MSC and other platform programs, inflammatory bowel disease, Revascor in China (Tasly, US$25M on approval), hypoplastic left heart syndrome, pulmonary hypertension due to left heart disease, a broader chronic HFrEF-with-inflammation program. Up to US$20M of Osiris milestones remain payable.",
+ "valueCase": {
+  "whyCheap": "The stock is down 46% from its US$21.50 high because Ryoncil sales have not grown for four quarters (US$30.3M, US$36M, US$28M in the last three) and because the value case leans on 2027 binary events after a history of missed primary endpoints (earlier back pain Phase 3, DREAM-HF, the LVAD weaning trial, the 2006 to 2008 adult GvHD trial). The 17% jump on 2026-10-29 (to US$15.67) on the cash-burn improvement has been fully reversed, with the largest single-day drop (6.2%) after the 2026-11-15 investor day moved the back pain readout to H2 2027 and added no data. The 20-F going-concern note and the covenant-bound related-party loan add a financing overhang.",
+  "marketFears": [
+   "Ryoncil is a pediatric niche that has plateaued near US$30M a quarter, well short of the US$41M a quarter implied by FY2027 consensus.",
+   "The back pain Phase 3 repeats the earlier miss on its primary endpoint, and the readout slips again.",
+   "FDA will not accept the weak LVAD data as the basis for approval.",
+   "A back pain launch or adult trial forces dilutive financing from a company with a US$25M minimum cash covenant and a related-party lender."
+  ],
+  "closesGap": [
+   {
+    "event": "FDA formal minutes on the LVAD BLA path",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "Ryoncil December-quarter net revenue (preliminary release)",
+    "date": "2027-01-11"
+   },
+   {
+    "event": "Ryoncil FY2027 net revenue (June-quarter release)",
+    "date": "2027-07-09"
+   },
+   {
+    "event": "MSB-DR004 back pain Phase 3 topline",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "LVAD BLA filing decision by FDA",
+    "date": "2027-10-14"
+   },
+   {
+    "event": "Adult SR-aGvHD interim analysis for early success",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "Back pain BLA submission (if positive)",
+    "date": "2028-02-15"
+   },
+   {
+    "event": "FDA action on the LVAD BLA (if filed with priority review)",
+    "date": "2028-04-15"
+   }
+  ],
+  "trapRisks": [
+   "A positive back pain trial still needs US$100M or more for launch; the only partner deal is Grünenthal (Europe and Latin America), so US launch funding would likely be equity.",
+   "The pediatric peak could settle near US$150M to US$250M, not US$300M, cutting US$400M or more of present value.",
+   "The lender and the royalty securing the loan belong to a sitting director, so related-party terms could matter if the company needs more money; the loan carries a US$25M minimum unrestricted cash covenant.",
+   "Cash could be spent on new platforms (CAR-MSC, DMD) before any of the late-stage assets pay back; corporate costs not charged to the lines are about US$150M a year of R&D and SG&A."
+  ],
+  "financing": "The company's 46 quarters of runway counts only the US$2.1M net operating cash use of the September quarter, which was flattered by collection of June-quarter sales (receipts US$35.4M vs US$28M of revenue). If receipts follow US$28M, operating burn is closer to US$8M to US$10M a quarter; adding about US$2.7M of interest and US$1M to US$2M of investing and lease payments gives about US$12M to US$14M a quarter (my estimate), or about 7 to 8 quarters on US$98.5M, and about 5 to 6 quarters before cash reaches the US$25M covenant floor. The next financing need is likely 2028, ahead of any back pain launch; a US$150M raise at US$11.61 is about 12.9M ADS, roughly 10% of basic shares. Only existing securities are in the diluted count.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "On checked inputs the risk-adjusted value is about US$1.58B or US$11.84 per diluted share against a US$11.61 price, so the stock is priced about at model value; the US$30 to US$37 analyst targets rest on back pain peak sales and odds that the evidence does not support. Real financing and execution risks sit on top, since corporate costs are not fully charged to the lines."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Ryoncil (remestemcel-L-rknd)",
+  "reason": "Ryoncil is approved, the only approved drug for steroid-refractory acute GvHD in children under 12 (ruxolitinib is labelled only for age 12 and older), and has exclusivity to 2040 with about 91% gross margin, so it is a real long-lived asset. Its weaknesses are a small market (about 350 US children a year, $300M modelled peak, sales flat for four quarters at US$30.3M, US$36M, US$28M, company keeps about 50% pre-tax) and second legs (adult GvHD, back pain, LVAD) that rest on Phase 3 trials after earlier missed primary endpoints, which rules out Franchise but not Solid, because the approved asset still carries roughly half of the modelled value and is neither shrinking, near expiry, a me-too nor partner-owned.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "Ryoncil net sales stay flat at about US$28M to US$36M a quarter because the pediatric pool is small, leaving the only approved asset unable to carry about $38M of quarterly operating expenses or repay the $125M debt.",
+   "The chronic low back pain Phase 3 (about a third of model value) fails to repeat the shorter-pain-duration subgroup benefit after the earlier 404-patient trial missed in all comers, or DiscGenics, Spine BioPharma or Vivex reach the market first.",
+   "Adult GvHD and LVAD GI-bleeding expansions fail, given a prior failed randomized GvHD Phase 3 (p=0.42) and an LVAD trial that missed its primary endpoint (p=0.55), leaving no second revenue leg while ruxolitinib holds the standard of care in patients 12 and older."
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 58,
+  "annualBasis": "Record opex is $38.2M a quarter ($153M a year, Appendix 4C cash payments); FY2026 R&D was $97.5M and SG&A $57.3M, with G&A not split from selling, so I assumed Ryoncil's commercial cost sits in SG&A. Less $56M of Ryoncil cost that the 50% margin already covers (the record says 15 points of it carries shared corporate cost) and less $48.4M of listed-drug development the model charges, that leaves $48.6M on the cash basis and $67M on the accounting basis ($154.8M plus $16.7M cost of revenue). I keep about $58M, between the two, because the non-cash part is partly real cost; the $100M launch build is left to the raise.",
+  "untilYear": 2031.3,
+  "untilBasis": "The back pain launch is modelled at 2029.3 plus two years; Ryoncil's flat $28-36M quarterly sales do not cover about $38M of quarterly opex plus interest, and the record expects the next financing in 2028, ahead of any launch.",
+  "raiseUSDm": 245,
+  "raiseBasis": "Burn is about $13M a quarter ($52M a year: $8-10M operating, $2.7M interest, $1-2M investing, the record's own estimate) from the 30 Sep 2026 cash date to 2029.5 (2.75 years) = $143M; about $4M a year for the 1.8 years to 2031.3 = $7M; add $100M back pain launch spend and the whole $125M credit line, which is interest-only to Dec 2030 and so falls due before 2031.3. Less $98.5M cash and about $31M of risk-weighted Gruenenthal milestones (33% of the $95M still to come) gives about $245M, which is about 21M ADS, 16% of basic shares. That is far above the company's 46-quarter figure, which counts only $2.1M of operating cash use, and the record itself expects a financing in 2028.",
+  "_checkNote": "The raise was too low: the record says the whole $125M credit line is interest-only to Dec 2030, so all of it falls due before 2031.3, not $75M. I dropped the $25M covenant floor, which ends with the debt, and counted burn from the 30 Sep cash date, so the raise goes from $215M to about $245M. The annual cost (about $58M, between the $49M cash and $67M accounting bases) and the end year stand."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "rexlemestrocel-l-chronic-low-back-pain",
+  "drug": "rexlemestrocel-L",
+  "indication": "Chronic low back pain from inflammatory degenerative disc disease (pain 6 months to under 5 years)",
+  "evidence": "The best controlled evidence is MSB-DR003 (n=404), a randomized Phase 3 that missed its primary composite responder endpoint (at least 50% VAS drop, at least 15-point ODI drop, no intervention, at 12 and 24 months) for MPC and MPC+HA in all subjects, with no secondary endpoint differing; MPC+HA lowered mean pain versus control at 12 and 24 months, and in patients with pain shorter than the 68-month median it won on pain at all time points. The company calls the 12-month pain endpoint 'met' while the peer-reviewed paper reports a missed composite (the record trusts the paper). MSB-DR004 (NCT06325566; randomized, double-blind, sham-controlled; 350 treated; primary endpoint change in 12-month daily low back pain VAS, 0-100 mm) has no data yet.",
+  "vsStandard": "No approved disease-modifying disc injection exists, and standard care is NSAIDs, opioids, steroid injections, ablation and spinal cord stimulators (unverified in the record); the record's only comparative number is that 27.8% of baseline opioid users on MPC+HA were off opioids at 36 months versus 7.8% of controls. The record sets the win bar at about 10 mm or more of VAS reduction versus sham; DiscGenics IDCT (Phase 3, n=162, primary completion 2027-11-24), Spine BioPharma SB-01 (n=417, finished 2025-03-21, no result found) and Vivex VIA Disc NP (n=325, primary completion Oct 2027) are the nearest competitors.",
+  "mechanism": "Not validated: no approved drug or human genetics supports the mechanism, which has no single target and rests on injected allogeneic mesenchymal precursor cells with hyaluronic acid reducing disc inflammation.",
+  "path": "RMAT designation is held and the FDA agreed the DR004 design and a clinically meaningful 12-month pain reduction as support for efficacy, but its January 2026 comment only says effects 'appear to favor' the active arm, short of confirming efficacy; no BLA is filed, and a filing is estimated for H1 2028 (2028-02-15) if DR004 is positive.",
+  "risk": "DR004 fails to repeat the benefit seen in the shorter-pain-duration subgroup of DR003 (the record cannot say whether that subgroup was prespecified) against a strong sham response, after DR003 missed its primary endpoint in all comers.",
+  "provesIt": {
+   "event": "MSB-DR004 12-month topline Phase 3 readout (company guidance H2 CY2027, moved from mid-CY2027); a clear win on the VAS endpoint with the FDA agreeing a filing would lift the grade to Proven or Strong signal, while a miss would leave it Contested.",
+   "date": "2027-10-01"
+  },
+  "_checkNote": "Downgraded from Early signal to Contested because the record shows a prior randomized 404-patient Phase 3 (DR003) that missed its primary endpoint with no secondary endpoint differing, the company and the paper disagree on that result, and the FDA only says effects 'appear to favor' the drug; DR004 has no data and the mechanism is not validated. Evidence text reordered to lead with DR003, and the provesIt wording fixed so a miss no longer reads as a downgrade from a grade that is already Contested."
+ }
+}

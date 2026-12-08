@@ -1,0 +1,324 @@
+{
+ "id": "generalized-anxiety-disorder",
+ "drugToBeat": {
+  "drug": "escitalopram (Lexapro, generic)",
+  "company": "AbbVie (Allergan) / Lundbeck; generic",
+  "why": "It is the most widely used FDA-approved first-line GAD drug and the best tolerated of the first-line agents, so any new entrant is judged against it on effect, side effects and cost."
+ },
+ "incumbentFlaw": "The effect is small: network meta-analysis puts the placebo-adjusted HAM-A gain at 2.45 points (95% credible interval 1.63 to 3.27), the lowest of the four main first-line drugs, and in the Bose 2008 trial it missed significance on the primary analysis (-1.52, p=0.09). In GAD label trials 8% stopped for adverse events vs 4% on placebo, ejaculation disorder in men was 14% vs 2%, and there is a boxed warning for suicidal thoughts in young people.",
+ "scores": [
+  {
+   "drug": "escitalopram",
+   "company": "AbbVie / Lundbeck; generic",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "NMA placebo-adjusted HAM-A -2.45 points; 8% AE discontinuation vs 4% placebo (7% vs 13% for venlafaxine XR in Bose 2008); once-daily generic pill."
+  },
+  {
+   "drug": "duloxetine",
+   "company": "Eli Lilly; generic",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "NMA -3.13 points, the largest of the first-line drugs, but 13.8% stopped for adverse events vs 5.3% on placebo."
+  },
+  {
+   "drug": "venlafaxine XR",
+   "company": "Viatris; generic",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "NMA -2.69 points; 13% stopped for adverse events in Bose 2008 and sustained hypertension in 0.5% of GAD patients, so blood pressure needs checking."
+  },
+  {
+   "drug": "pregabalin",
+   "company": "Viatris (Pfizer originator)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "NMA -2.79 points, no sexual side effects, but dizziness and somnolence in more than 1 in 10 patients, 2 to 3 daily doses, and EU-only GAD approval."
+  },
+  {
+   "drug": "alprazolam",
+   "company": "Viatris / Pfizer; generic",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 1,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "Fast onset, but boxed warning for opioid co-use, abuse and dependence, three daily doses and a slow taper; no HAM-A figure verified, so the efficacy score is provisional."
+  },
+  {
+   "drug": "quetiapine XR (off-label)",
+   "company": "Generic (AstraZeneca originator)",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 1,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "NMA -3.60 points, the largest in the class, and an 854-patient Phase 3 vs escitalopram and placebo; poorly tolerated (discontinuation odds ratio 1.44 vs placebo) and not approved for GAD."
+  },
+  {
+   "drug": "lysergide (DT120)",
+   "company": "Definium Therapeutics",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "Two Phase 3 trials gave -5.4 and -5.1 points vs placebo at week 12, but placebo arms improved only -6.2 and -4.7 (vs -10.7 in the quetiapine XR/escitalopram trial), the week 1 gap was already 5.3 to 7.7, and dosing needs a 5 to 8 hour monitored session under Schedule I."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "NCT00481325 (pexacerfont, Bristol-Myers Squibb; Coric et al. 2010, PMID 20455246)",
+   "comparison": "Pexacerfont 100 mg vs escitalopram 20 mg vs placebo, adults with GAD, 8 weeks, double-blind, randomized 2:2:1, n=260",
+   "status": "Completed (March 2008)",
+   "readout": "Published May 2010",
+   "result": "Pexacerfont did not separate from placebo; escitalopram separated from placebo at weeks 1, 2, 3, 6 and 8 (p<0.02); response 42% pexacerfont, 42% placebo, 53% escitalopram. This is a failed challenger against escitalopram; no HAM-A means in the abstract.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/20455246/"
+  },
+  {
+   "trial": "NCT00329446 (quetiapine XR, AstraZeneca; Merideth et al. 2012, PMID 22045039)",
+   "comparison": "Quetiapine XR 150 mg vs quetiapine XR 300 mg vs escitalopram 10 mg vs placebo, adults with GAD, 8 weeks, double-blind, n=854",
+   "status": "Completed (September 2007)",
+   "readout": "Published 2012; no results posted on the registry",
+   "result": "HAM-A change at week 8: quetiapine XR 150 mg -13.9 (p<0.001), 300 mg -12.3 (p<0.05), escitalopram -12.3 (p<0.05), placebo -10.7, so placebo-adjusted gains were 3.2, 1.6 and 1.6 points. The abstract reports no direct test of quetiapine vs escitalopram.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22045039/"
+  },
+  {
+   "trial": "NCT00417118 (saredutant, Sanofi)",
+   "comparison": "Saredutant 100 mg vs escitalopram 10 mg vs placebo, adults with GAD, 8 weeks, double-blind, n=365",
+   "status": "Completed (April 2008)",
+   "readout": "Completed April 2008",
+   "result": "No results posted on the registry and no publication retrieved, so the outcome is unverified. Saredutant was not approved for any indication.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT00417118"
+  },
+  {
+   "trial": "Bose et al. 2008 (escitalopram vs venlafaxine XR; PMID 18050245; registry id not retrieved)",
+   "comparison": "Escitalopram 10 to 20 mg (n=127) vs venlafaxine XR 75 to 225 mg (n=129) vs placebo (n=136), adults with GAD, 8 weeks, double-blind",
+   "status": "Completed and published (Depression and Anxiety, 2008)",
+   "readout": "Published 2008",
+   "result": "Placebo-adjusted HAM-A change (LOCF): escitalopram -1.52 (p=0.09), venlafaxine XR -2.27 (p=0.01); discontinuation for adverse events 7% escitalopram vs 13% venlafaxine XR vs 5% placebo. Not powered to compare the two drugs directly.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18050245/"
+  },
+  {
+   "trial": "Duloxetine vs venlafaxine XR non-inferiority analysis (Nicolini et al. 2008, PMID 18635722; two pooled Lilly trials, registry ids not retrieved)",
+   "comparison": "Duloxetine 60 to 120 mg (n=320) vs venlafaxine XR 75 to 225 mg (n=333) vs placebo (n=331), adults with GAD, 10 weeks, double-blind",
+   "status": "Completed and published (J Psychopharmacol, 2008)",
+   "readout": "Published 2008",
+   "result": "Mean HAM-A reduction -15.4 duloxetine, -15.2 venlafaxine XR, -11.6 placebo; response 56%, 58% and 40%; duloxetine met non-inferiority to venlafaxine XR; discontinuation for adverse events 13.4%, 11.4% and 5.4%.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18635722/"
+  },
+  {
+   "trial": "NCT06243614 (buagafuran Phase 3, Beijing Union Pharmaceutical Factory)",
+   "comparison": "Buagafuran 60 to 120 mg/day vs buspirone 10 to 20 mg/day vs placebo, 2:2:1, double-dummy, adults with GAD, 8 weeks, n=410 planned",
+   "status": "Listed as recruiting; the record was last verified in January 2024 and may be out of date (not re-fetched in this review)",
+   "readout": "Primary completion was estimated 2026-06-30, a date now past; no readout found",
+   "result": "Not yet reported. Primary endpoint is HAM-A change at week 8. China-based study of a drug with no US program.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06243614"
+  },
+  {
+   "trial": "NCT07330648 (crisugabalin Phase 2, Anhui Medical University)",
+   "comparison": "Crisugabalin 20 mg twice daily vs venlafaxine XR 75 mg (dosing text conflicts: once vs twice daily) vs placebo, 1:1:1, double-dummy, 8 weeks, n=216 planned",
+   "status": "Recruiting (started 2025-10-10)",
+   "readout": "Primary completion estimated 2027-01-31",
+   "result": "Not yet reported. Primary endpoint is HAM-A change at week 8; single-country Phase 2.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07330648"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "DFTX",
+   "assetId": "dt120-gad",
+   "drug": "lysergide (DT120)",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Placebo-adjusted HAM-A gain of 5.4 (Voyage, n=214) and 5.1 (Panorama, n=245) at week 12 vs 2.45 for escitalopram and 3.13 for duloxetine in network meta-analysis, with response 32% to 43% vs 14% to 16% on placebo. Part of the gap comes from weak placebo arms (-6.2 and -4.7, vs -10.7 in the quetiapine XR/escitalopram trial), and DT120's absolute change (-9.8 to -11.6) is no larger than escitalopram's -12.3 there, though baselines differ.",
+   "against": "escitalopram (Lexapro, generic)",
+   "proofEvent": "NDA submission (guided H1 2027, after a Q4 2026 pre-NDA meeting whose outcome is undisclosed) and the FDA decision, which would show whether regulators accept a 5 point gap despite likely functional unblinding. No head-to-head against escitalopram or any other active drug is registered, so the efficacy edge rests on cross-trial comparison.",
+   "proofDate": "2027-06-30",
+   "proofDateLabel": "NDA filing H1 2027 (company guidance); FDA decision not dated, 2028 more likely than 2027 (our estimate)",
+   "whatWouldDisprove": "An FDA request for another trial or a CRL, 52-week or blinded retention data showing the benefit waning or heavy retreatment, or an active-comparator or unblinding-adjusted analysis putting the true gap near the 2.5 point clinically meaningful threshold; also no workable DEA rescheduling or session-reimbursement path."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "duloxetine (Cymbalta, generic)",
+   "company": "Eli Lilly; generic",
+   "why": "Largest meta-analytic effect of the approved first-line drugs (-3.13 HAM-A points vs escitalopram -2.45) and non-inferior to venlafaxine XR in a pooled 984-patient trial, though credible intervals overlap heavily and 13.8% stopped for adverse events."
+  },
+  {
+   "drug": "quetiapine XR (off-label)",
+   "company": "Generic (AstraZeneca originator)",
+   "why": "Largest effect in the Lancet 2019 network meta-analysis (-3.60 points, 95% credible interval 2.39 to 4.83); in its own 854-patient trial 150 mg beat placebo by 3.2 points vs 1.6 for escitalopram, but it is poorly tolerated (discontinuation odds ratio 1.44) and not approved for GAD."
+  },
+  {
+   "drug": "ITI-1284 (JNJ-99245354)",
+   "company": "Johnson & Johnson (Intra-Cellular Therapies)",
+   "why": "Best-funded non-psychedelic novel agent, already in Phase 3 as an add-on (NCT07856420), with Phase 2 add-on and monotherapy data due 2027; no efficacy data yet."
+  },
+  {
+   "drug": "crisugabalin",
+   "company": "Anhui Medical University / Haisco (sponsor of the registered trial)",
+   "why": "Only novel drug with a registered randomized trial against an established GAD drug in progress (venlafaxine XR, NCT07330648), but it is a single-country Phase 2 with primary completion in January 2027."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lancet 2019 network meta-analysis of pharmacological treatments for GAD (PubMed 30712879; abstract read via E-utilities)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30712879/",
+   "date": "2019-04"
+  },
+  {
+   "name": "Phase 2b MM120 (lysergide) in GAD, JAMA 2025 (PubMed 40906494)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40906494/",
+   "date": "2025-09"
+  },
+  {
+   "name": "Definium Panorama topline release",
+   "url": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-announces-positive-topline-results-from-phase-nj36j48dsdc3.html",
+   "date": "2026-09-14"
+  },
+  {
+   "name": "Psychiatric Times coverage of Voyage topline",
+   "url": "https://www.psychiatrictimes.com/view/dt120-lysergide-shows-rapid-lasting-relief-for-generalized-anxiety-in-phase-3-trial",
+   "date": "2026-08-12"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06741228 (Voyage)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06741228"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06809595 (Panorama)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06809595"
+  },
+  {
+   "name": "Coric et al. 2010, pexacerfont vs escitalopram (PubMed 20455246)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20455246/",
+   "date": "2010-05"
+  },
+  {
+   "name": "Quetiapine XR vs escitalopram vs placebo in GAD (PubMed 22045039)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22045039/",
+   "date": "2012"
+  },
+  {
+   "name": "Bose et al. 2008, escitalopram vs venlafaxine XR (PubMed 18050245)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18050245/",
+   "date": "2008"
+  },
+  {
+   "name": "Nicolini et al. 2008, duloxetine vs venlafaxine XR (PubMed 18635722)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18635722/",
+   "date": "2008"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT00329446 (quetiapine XR vs escitalopram)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT00329446"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT00417118 (saredutant vs escitalopram)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT00417118"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT00481325 (pexacerfont vs escitalopram)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT00481325"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06243614 (buagafuran vs buspirone)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06243614"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07330648 (crisugabalin vs venlafaxine XR)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07330648"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07856420 (ITI-1284 Phase 3 add-on)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07856420"
+  },
+  {
+   "name": "Lexapro label, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13bb8267-1cab-43e5-acae-55a4d957630a"
+  }
+ ],
+ "notes": "Skeptic review: DT120 was downgraded from Leading candidate to Possible candidate. No randomized trial includes DT120 and an active drug, so the edge is cross-trial only. The placebo-adjusted gap of 5.1 to 5.4 is not like-for-like with network meta-analysis means of 2.45 to 3.13: DT120 placebo arms improved only -4.7 and -6.2 HAM-A points, versus -10.7 (8-week quetiapine XR/escitalopram trial) and -11.6 (10-week duloxetine/venlafaxine trials), and DT120's absolute change (-9.8 and -11.6) is not larger than escitalopram's -12.3 or duloxetine's -15.4 (baselines differ and were not compared). The effect is also front-loaded: the DT120 vs placebo gap was 5.3 at week 1 in Panorama and 7.7 at week 1 in Voyage, larger than at week 12 in Voyage, which fits expectancy or functional unblinding (adverse events 94.8% vs 62.9%; the unpowered 50 µg arm beat placebo by 3.6 points). Voyage figures were confirmed against Psychiatric Times coverage and Panorama against the company release, but Voyage adverse-event and discontinuation rates are unpublished; the JAMA 2025 Phase 2b abstract gives week 4 only (100 µg -5.0), and the earlier week 12 figure of 7.7 is not confirmed. Active-comparator head-to-head record: five randomized GAD trials of two active drugs now have published or registered results (pexacerfont and quetiapine XR vs escitalopram, escitalopram vs venlafaxine XR, duloxetine vs venlafaxine XR), plus saredutant vs escitalopram (no results found) and two ongoing Chinese trials; none is powered to show a difference between approved drugs, and no trial has beaten escitalopram head to head on the primary endpoint. NCT03522844 (mindfulness-based stress reduction vs escitalopram) is drug vs non-drug and was excluded; older pregabalin vs venlafaxine or alprazolam trials exist but were not retrieved (unverified). Escitalopram was kept as the drug to beat for share and tolerability; duloxetine has a larger point estimate with overlapping intervals. Escitalopram, duloxetine and venlafaxine 2008 trial figures come from PubMed abstracts only. FDA approval years remain unverified. Sources read: ClinicalTrials.gov, PubMed, company and trade-press releases.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "lysergide (DT120)",
+   "was": "Leading candidate",
+   "now": "Possible candidate",
+   "reason": "The edge is cross-trial only and not like-for-like: DT120 placebo arms improved just -4.7 and -6.2 HAM-A points vs -10.7 to -11.6 in comparator-era trials, absolute DT120 change (-9.8 to -11.6) is not larger than escitalopram's -12.3, the week 1 gap (5.3 to 7.7) signals functional unblinding, and there is no active-comparator data."
+  },
+  {
+   "drug": "lysergide (DT120)",
+   "was": "edge text: about twice escitalopram's 2.45 and duloxetine's 3.13; one dose instead of daily pills; discontinuations matching placebo",
+   "now": "edge text states the placebo-response caveat and absolute-change comparison; the dosing advantage claim removed",
+   "reason": "Single dose requires a 5 to 8 hour monitored Schedule I session, so it is not a clear dosing advantage; discontinuation parity is Panorama only and cause is unspecified."
+  },
+  {
+   "drug": "lysergide (DT120)",
+   "was": "efficacy 5",
+   "now": "efficacy 4",
+   "reason": "The largest placebo-adjusted gap partly reflects low placebo response and likely unblinding; absolute change is not better than active drugs in other trials."
+  },
+  {
+   "drug": "headToHead",
+   "was": "3 trials (pexacerfont, buagafuran, crisugabalin); pexacerfont result 'unverified'",
+   "now": "7 trials: added NCT00329446 (quetiapine XR vs escitalopram vs placebo, n=854), NCT00417118 (saredutant vs escitalopram), Bose 2008 (escitalopram vs venlafaxine XR), Nicolini 2008 (duloxetine vs venlafaxine XR)",
+   "reason": "These randomized active-drug GAD trials were missing; the record wrongly implied only three exist."
+  },
+  {
+   "drug": "pexacerfont vs escitalopram (NCT00481325)",
+   "was": "result not retrieved, outcome unverified",
+   "now": "Pexacerfont did not separate from placebo; escitalopram 20 mg did (p<0.02 at weeks 1, 2, 3, 6, 8); response 42%, 42%, 53%",
+   "reason": "Result is in the 2010 Coric et al. abstract (PMID 20455246), now read."
+  },
+  {
+   "drug": "buagafuran vs buspirone (NCT06243614)",
+   "was": "primary completion estimated 2026-06-30 without comment",
+   "now": "flagged as a past date with no readout found and the record not re-fetched",
+   "reason": "The estimated completion date has passed as of 2026-11-26, so the status is likely stale."
+  },
+  {
+   "drug": "escitalopram",
+   "was": "safety 3",
+   "now": "safety 4",
+   "reason": "Lowest adverse-event discontinuation among first-line drugs (8% vs 4% placebo; 7% vs 13% for venlafaxine XR in Bose 2008) and the record itself calls it the best tolerated; score 3 equalled DT120 and was not supported."
+  },
+  {
+   "drug": "quetiapine XR (off-label)",
+   "was": "not scored (only listed under otherContenders)",
+   "now": "added score row: efficacy 4, safety 1, convenience 4, evidence 4, untracked",
+   "reason": "It is a main challenger with the largest NMA effect (-3.60) and an 854-patient Phase 3 vs escitalopram, so it belongs in the scores."
+  },
+  {
+   "drug": "escitalopram (incumbentFlaw)",
+   "was": "NMA effect, 8% vs 4% discontinuation, sexual and nausea rates, boxed warning",
+   "now": "added that escitalopram missed significance on the primary analysis in Bose 2008 (-1.52, p=0.09); shortened",
+   "reason": "Concrete trial-level evidence of weak effect; text kept to two sentences."
+  },
+  {
+   "drug": "quetiapine (otherContenders)",
+   "was": "quetiapine (off-label), NMA -3.60 only",
+   "now": "quetiapine XR with its own trial numbers (3.2 vs 1.6 point placebo-adjusted gains at 150 mg vs escitalopram)",
+   "reason": "Adds head-to-head-trial context for a main challenger."
+  },
+  {
+   "drug": "notes",
+   "was": "Voyage verified only via trade-press summaries; no h2h beyond 3 trials",
+   "now": "Voyage confirmed against Psychiatric Times; h2h list expanded; skeptic caveats added",
+   "reason": "Primary pages were fetched and the record updated accordingly."
+  }
+ ]
+}

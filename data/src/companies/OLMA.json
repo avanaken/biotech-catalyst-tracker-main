@@ -1,0 +1,720 @@
+{
+ "ticker": "OLMA",
+ "name": "Olema Oncology Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Francisco, California",
+ "website": "https://olema.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR filing list (checked 2026-12-01) shows only the Q3 results 8-K and 10-Q (2026-11-10), the name-change 8-K (2026-11-12), an 8-K of 2026-10-15 and ownership schedules; the StockTitan/Finviz headline lists run to 2026-11-18. The company renamed itself from Olema Pharmaceuticals to Olema Oncology on 2026-11-12; the SEC filer is unchanged. A 2024 Novartis agreement gives Novartis a right of first negotiation on any sale or licence of palazestrant and a pro-rata repayment of up to about $275M of ribociclib supply if Olema is sold or palazestrant is licensed to another party before 120 days after an NDA filing for the ribociclib combination (10-Q Note 10).",
+ "profile": "clinical_stage",
+ "oneLiner": "Olema develops palazestrant, an oral complete estrogen-receptor antagonist and degrader, in a second- and third-line Phase 3 (OPERA-01, topline guided Q1 2027) and a first-line Phase 3 with Novartis's ribociclib (OPERA-02), plus an early KAT6 inhibitor, OP-3136.",
+ "whyOnList": "At $8.20 the stock is down 77% from its 52-week high of $36.26 and the $718M market cap on basic shares ($830M with 13.6M pre-funded warrants counted) is 1.7x to 2.0x cash of $414M, so it looks cheap against cash. The model values the pipeline at about $75M against the $307M the market pays for it, so it does not screen as cheap on the evidence; the next test is OPERA-01 topline in Q1 2027.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Breast cancer",
+  "Endocrine therapy"
+ ],
+ "market": {
+  "price": 8.2,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 718.4,
+  "sharesBasicM": 87.606,
+  "sharesDilutedM": 104.9,
+  "sharesNote": "Basic = 87,606,263 common shares (10-Q cover, as of 2026-11-05); price x basic shares = 8.20 x 87.606 = $718.4M. The cover adds 13,594,149 pre-funded warrant shares (exercise price $0.0001, no expiry, immediately exercisable subject to 9.99% to 19.99% beneficial-ownership caps: 4,104,149 from the 2024 private placement, 3,420,000 and 6,070,000 from the Nov 2024 and Jan 2025 exchanges), counted as shares. Options: 18,298,841 outstanding at a weighted average $12.50 (roll-forward in the 10-Q: 14,429,539 at $8.89 at 2025-12-31, plus 5,538,239 granted in 2026 at $20.47, less 890,265 exercised at $5.35 and 778,672 forfeited at $10.50). Neither the 10-Q nor the 10-K gives a table by strike range, so the in-the-money count cannot be read directly. The 10-Q gives aggregate intrinsic value of $30.99M at the 2026-09-30 close of $8.64 (vested $20.95M). Treasury-method net shares at price P equal aggregate intrinsic value at P divided by P, and intrinsic value at $8.20 is $30.99M less $0.44 per in-the-money option, so for 4M to 12.8M in-the-money options the net count is 3.1M to 3.5M; I use 3.3M (the 2026 grants at about $20 and the 668,750 market-based options with price hurdles are out of the money). RSUs 367,515 added in full = 0.37M. 33,081 contingent ESPP shares excluded. No other warrants or convertible notes in the 10-Q. Diluted = 87.606 + 13.594 + 3.3 + 0.37 = 104.9M. With pre-funded warrants counted the market cap is 101.2M x $8.20 = $829.8M. No shares were sold after quarter end that the filings show: the count rose only from 87,537,824 (2026-09-30) to 87,606,263 (2026-11-05), in line with option exercises; the $200M ATM (TD Cowen) is still in place, with 1,712,739 shares sold in 9M 2026 at $24.92 for $41.9M net.",
+  "cashUSDm": 413.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 3.0,
+  "debtNote": "Face value: $3.0M drawn under the Silicon Valley Bank senior secured credit facility (10-Q Note 11; floating at the greater of 6.0% or prime; matures 2029-01-01, extendable to 2029-07-01 on OPERA-01 milestones or financing; final-payment and prepayment fees apply; secured by substantially all assets). The facility totals up to $100M: Term Loan A $25M, Term Loan B $25M (the first-line trial milestone was met) and Term Loan C $50M (at the bank's discretion); draw periods end 2027-01-31 (extendable to 2027-07-31). Undrawn amounts are not counted as cash. The $3.4M on stockanalysis.com includes leases. No convertible notes. The contingent Novartis repayment of up to about $275M (ribociclib supply, pro rata) arises only on a sale or licence of palazestrant to a third party and is not counted as debt.",
+  "quarterlyOpexUSDm": 77.5,
+  "runwayGuidance": "10-Q: \"We expect our cash, cash equivalents, and marketable securities as of September 30, 2026, as well as the available balance under the Credit Facility, will enable us to fund our current operating plan through mid-2028.\" The Q3 release gives no runway wording. The 10-Q says the financial statements assume a going concern, that conditions raise substantial doubt about going concern over the long term, and that management believes resources cover at least 12 months. Without the credit facility, $413.8M against Q3 operating expenses of $77.5M (R&D $67.6M including $7.7M stock compensation; G&A $9.9M) is about 5.3 quarters, or about 6 quarters on cash burn net of non-cash expense and interest income.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 35.5,
+  "analystRatingSummary": "12 analysts (S&P Global via stockanalysis.com, page checked 2026-12-01): 9 Strong Buy, 2 Buy, 1 Hold, 0 Sell; mean and median target $35.50, range $13 to $59. Recent actions: Goldman Sachs Buy cut from $18 to $13 (2026-11-11); Citi Buy $59 (2026-11-11); Guggenheim initiated Buy at $35 (2026-11-05); H.C. Wainwright Buy $36 (2026-09-21); LifeSci Capital Buy $16 (2026-09-19). The mean is stale against an $8.20 stock."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No royalty interests, equity stakes or priority review vouchers. Novartis, Pfizer and Bayer supply drugs for combination trials and pay Olema nothing. The 2020 Novartis agreement reimbursed a majority of outside costs of the Phase 1b/2 ribociclib study, already fully incurred. Undrawn credit facility amounts and preclinical KAT6A degraders are not valued.",
+ "thesis": {
+  "bull": [
+   "Palazestrant has a full pivotal program, wholly owned with no royalty: OPERA-01 (second and third line, n=510 planned, enrolment complete, topline guided Q1 2027) and OPERA-02 (first line with ribociclib, 1,000 patients, double-blind, recruiting).",
+   "Class precedent in ESR1-mutant disease is strong: every randomized trial of the five approved oral estrogen-receptor drugs was positive in that group, and the single-agent Phase 2 gave median progression-free survival of 5.6 months in ESR1-mutant patients (7.3 months in an n=49 second- and third-line subset).",
+   "The ribociclib combination Phase 1b/2 gave median progression-free survival of 15.5 months in the 120 mg cohort (n=56, mixed lines) and 12.2 months after a prior CDK4/6 inhibitor, with no new safety signals; Novartis supplies ribociclib for OPERA-02 (supply worth about $275M).",
+   "Management guides an NDA in 2027 and approval and launch in 2028 if OPERA-01 is positive; $413.8M of cash plus an undrawn credit facility is said to fund the plan through mid-2028.",
+   "An OPERA-01 win in ESR1 wild-type patients would be a first for the class (no oral estrogen-receptor drug has a label beyond ESR1-mutant disease) and would roughly triple the second-line population."
+  ],
+  "bear": [
+   "Palazestrant is likely the sixth oral estrogen-receptor drug for ESR1-mutant disease (elacestrant, imlunestrant, vepdegestrant, camizestrant, giredestrant are approved); Lilly's Inluriyo, the leader, booked $73M in Q3 2026 and Etcamah and Veppanu only $7M and $6.6M, so a sixth entrant launching in 2028 is a small drug.",
+   "Elacestrant, imlunestrant and vepdegestrant each failed to show a significant benefit in ESR1 wild-type or all-comer groups, and the palazestrant Phase 2 wild-type result was modest (3.5 months in the full cohort, 5.5 months in the second- and third-line subset), so a wild-type label is unlikely.",
+   "Two first-line trials of oral estrogen-receptor drugs with a CDK4/6 inhibitor (persevERA, SERENA-4) missed in 2026, which lowers the odds for OPERA-02; it reads out after the window (primary completion Dec 2028 per the registry, likely later).",
+   "OPERA-01 is open-label against investigator's choice of fulvestrant or an aromatase inhibitor, and the ESR1-mutant cohort size is undisclosed.",
+   "Quarterly operating expenses rose to $77.5M in Q3 (from $45.9M a year ago); cash covers about 6 quarters, a launch and OPERA-02 need another raise, and the ATM sold shares at $24.92 earlier in 2026, so any raise now is far more dilutive; palazestrant's composition patent expires in 2036 before any term extension."
+  ],
+  "keyDebate": "Does OPERA-01 show a benefit over fulvestrant or an aromatase inhibitor large enough to win a sixth-in-class ESR1-mutant label worth more than the roughly $75M the model gives the pipeline, or a wild-type result that escapes that crowded niche, when the stock already pays $307M for the pipeline?"
+ },
+ "assets": [
+  {
+   "id": "palazestrant-2l-esr1-mutant",
+   "drug": "palazestrant",
+   "brand": "none (not approved)",
+   "codes": "OP-1250",
+   "indication": "ER+/HER2- advanced breast cancer, ESR1-mutant subpopulation, second and third line after a CDK4/6 inhibitor plus endocrine therapy (OPERA-01 mutant population)",
+   "modality": "small molecule",
+   "target": "Estrogen receptor (ER)",
+   "mechanism": "An oral complete estrogen-receptor antagonist and selective estrogen-receptor degrader that blocks ER signalling in both wild-type and ESR1-mutant tumors and crosses into the brain in preclinical models.",
+   "stage": "Phase 3",
+   "stageDetail": "OPERA-01 enrolment complete (10-Q; ClinicalTrials.gov status active, not recruiting); topline guided for Q1 2027 (Q3 release, 2026-11-10); NDA expected in 2027 and, if successful, FDA approval and launch in 2028 (10-Q).",
+   "designations": "None found in the sources opened (Fast Track not verified).",
+   "rights": "Olema owns palazestrant worldwide; no licensor or royalty is owed (10-K, 10-Q). Novartis supplies ribociclib and alpelisib for combination studies; Pfizer supplies atirmociclib at no cost. Under the 2024 Novartis agreement Novartis holds a right of first negotiation on any licence or sale of palazestrant, and Olema must repay a pro-rata share of up to about $275M of ribociclib supply if palazestrant is licensed or Olema is sold to a third party, until 120 days after an NDA filing for the ribociclib combination.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned oncology benchmark 55-65, set at 50 because a sixth entrant selling about $200M at peak must carry a dedicated oncology sales force and market access and has no scale to spread it over (the first approved line carries the launch infrastructure; the wild-type and first-line lines add sales to it). No royalty owed. Corporate G&A (about $40M a year) is not in any asset line.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "Own estimate; no consensus available. Patients x share x price: about 30,000 US patients a year reach second line after a CDK4/6 inhibitor (assumption, not sourced) and about 35% carry an ESR1 mutation (the tracker class file cites about 20% in second line; Menarini says up to 40%) = about 10,000; about 70% treated with an oral estrogen-receptor drug = about 7,000; a 12% share as the sixth entrant (about 850 patients, close to a fair one-sixth share) x about $90,000 net per patient (about 4-5 months at a roughly $20,000 monthly price, assumption) = about $75M in the US, plus about 50% ex-US and market growth to 2033 = about $200M. Scale checks: Lilly's Inluriyo, the leading oral estrogen-receptor drug after one year, booked $73M in Q3 2026 and $183M year to date (Lilly Q3 2026 results, 2026-10-29, read via an earnings summary; Lilly's own page returned 403); Etcamah $7M in Q3 and Veppanu $6.6M in Q3 (tracker class file); Truqap about $855M a year and Piqray plus Vijoice about $435M, both with larger label populations.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.8,
+   "yearsToPeak": 5,
+   "loeYear": 2040.5,
+   "loeBasis": "10-K (filed 2026-03-16): granted patents covering the palazestrant compound and compositions have a 20-year term expiring in 2036; pending applications (dosing, formulations, combinations including ribociclib) would expire 2040 to 2046 if granted. Patent term extension of up to 5 years (capped at 14 years after approval) is uncertain per the 10-K; assumed about 4.5 years from the 2036 expiry = about 2040.5 (estimate, unverified). New-chemical-entity exclusivity ends about 2033.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 58,
+   "posBaseRatePct": 50,
+   "posRationale": "Base 50 (Phase 3 to approval). Up: every randomized trial of an oral estrogen-receptor drug in ESR1-mutant second-line disease in the tracker file is positive (hazard ratios 0.38 to 0.62) and five drugs are approved on that population; palazestrant's Phase 2 gave 5.6 months in ESR1-mutant patients overall and 7.3 months in the second- and third-line subset (n=49); OPERA-01 uses the same comparator type as EMERALD and EMBER-3 and has a separate primary endpoint in the ESR1-mutant group. Down: the trial is open-label, allows third-line patients, the size of the ESR1-mutant cohort is undisclosed, and a sixth-in-class label needs a hazard ratio close to its peers. Net 65 for a positive ESR1-mutant read and 58 for approval (about 90% from filing).",
+   "keyTrial": "OPERA-01 (NCT06016738), Phase 3, randomized, open-label, parallel, n=510 planned (ClinicalTrials.gov, estimated; enrolment complete per the 10-Q), started 2023-11-16; palazestrant once daily (dose-selection part tested 120 mg and 90 mg) vs investigator's choice of fulvestrant, anastrozole, letrozole or exemestane; adults with ER+/HER2- advanced breast cancer after a CDK4/6 inhibitor plus endocrine therapy in the advanced setting (one further endocrine monotherapy allowed; no chemotherapy in the advanced setting). Primary endpoint: progression-free survival by blinded independent central review, assessed separately in ESR1-mutation-detected and not-detected patients; the dose-selection part also has primary safety outcomes (adverse events, dose reductions, discontinuations over 16 weeks). Key secondary endpoint: overall survival, assessed separately by ESR1 status. Patient split between ESR1-mutant and wild-type: not disclosed in any source opened. ClinicalTrials.gov still lists primary completion as 2026-10-31 and completion as 2028-02-29.",
+   "efficacy": "Single-agent Phase 2 (120 mg once daily, n=86, data cut 2023-07-07, company release 2023-10-22 at ESMO 2023): median progression-free survival 4.6 months overall, 5.6 months in ESR1-mutant and 3.5 months in ESR1 wild-type patients (75 patients had ctDNA results, 48% of them ESR1-mutant); clinical benefit rate 40%, 52% and 32%; 6-month progression-free survival 38%, 46% and 35%. In a subset of 49 second and third-line patients (EMERALD-like criteria): 7.2 months overall (clinical benefit rate 48%), 7.3 months ESR1-mutant (59%), 5.5 months wild-type (38%). 97% had a prior CDK4/6 inhibitor and 42% were fourth line or later. The release reports no formal objective response rate (it cites 40% of patients with target-lesion shrinkage). Median PFS for the control arm is not available (single arm); cross-trial comparison is unreliable. Ribociclib combination (Phase 1b/2, ESMO 2025 poster 502P, data cut 2025-07-08): 72 patients (56 at 120 mg, 16 at 90 mg); 120 mg median progression-free survival 15.5 months overall, 12.2 months after a prior CDK4/6 inhibitor (9.2 months ESR1 wild-type, 13.8 months ESR1-mutant); 90 mg not reached at 10.8 months follow-up; 63% had a prior CDK4/6 inhibitor.",
+   "safety": "Phase 2 release: well tolerated, no dose-limiting toxicities, maximum tolerated dose not reached, most treatment-emergent events grade 1 or 2. Grade 4 neutropenia in 6 patients about 4 to 6 weeks into therapy, all with prior CDK4/6 inhibitor exposure: 3 interrupted, recovered and resumed at a lower dose (two at 90 mg, one at 60 mg) without recurrence; 3 discontinued and recovered. QT findings: not reported in the sources opened. Overall adverse event rates, nausea and discontinuation rates: not reported in the release.",
+   "evidenceGaps": "No randomized palazestrant data yet. Patient numbers in each ESR1 stratum and the planned hazard ratio are not disclosed. The Phase 2 headline (n=86) mixes lines (42% fourth line or later); the second and third-line subset has only 49 patients. QT, overall adverse event rates and dose-reduction rates are not reported in the release. I could not open the ESMO 2023 abstract or the ASCO 2024 trial-in-progress poster text (the poster PDF is image-encoded).",
+   "nextCatalyst": "OPERA-01 topline (Q1 2027, guided): progression-free survival by blinded central review in ESR1-mutant patients.",
+   "competition": "Five approved oral estrogen-receptor drugs already serve ESR1-mutant advanced disease, so palazestrant would be sixth: elacestrant/Orserdu (Menarini Stemline, 2023), imlunestrant/Inluriyo (Lilly, Sep 2025; with abemaciclib Sep 2026), vepdegestrant/Veppanu (Rigel, 1 May 2026), camizestrant/Etcamah (AstraZeneca, accelerated approval 4 Sep 2026) and giredestrant/Wilserdly (Roche, 16 Nov 2026 with everolimus). Reported sales: Inluriyo $73M in Q3 2026, Etcamah $7M, Veppanu $6.6M; Orserdu and Itovebi are not disclosed. persevERA and SERENA-4 missed in first line. The PI3K/AKT drugs Truqap (about $855M annualised) and Piqray plus Vijoice (about $435M annualised) are the larger breast-cancer comparators.",
+   "categoryId": "hr-positive-breast-cancer",
+   "categoryName": "HR-positive, HER2-negative advanced breast cancer after CDK4/6 inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Elacestrant/Orserdu (Menarini Stemline); imlunestrant/Inluriyo (Eli Lilly); vepdegestrant/Veppanu (Rigel, from Arvinas and Pfizer); camizestrant/Etcamah (AstraZeneca); giredestrant/Wilserdly (Roche); capivasertib/Truqap (AstraZeneca); alpelisib/Piqray (Novartis); inavolisib/Itovebi (Roche); gedatolisib (Celcuity); atirmociclib (Pfizer, Phase 3)",
+   "risks": [
+    "OPERA-01 misses in the ESR1-mutant group or shows a hazard ratio too small to support a sixth-in-class launch",
+    "Open-label design and investigator's-choice comparator invite questions about the blinded review",
+    "Crowded market: five approved rivals, generic fulvestrant and aromatase inhibitors, and PI3K/AKT combinations",
+    "Financing before a 2028 launch at a low share price"
+   ],
+   "sources": [
+    {
+     "name": "Olema Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/OLMA/olema-oncology-reports-third-quarter-2026-financial-and-operating-zm1qf7n73kps.html",
+     "date": "2026.11.10"
+    },
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-20260930.htm",
+     "date": "2026.11.09"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06016738 (OPERA-01)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06016738",
+     "date": "2026.08.13"
+    },
+    {
+     "name": "Olema Phase 2 monotherapy results (ESMO 2023), reprint",
+     "url": "https://www.tipranks.com/news/press-releases/olema-oncology-announces-positive-phase-2-monotherapy-clinical-study-results-for-palazestrant",
+     "date": "2023.10.22"
+    },
+    {
+     "name": "Tracker class file, HR-positive breast cancer (second-checked)",
+     "url": "P/data/src/categories/hr-positive-breast-cancer.json",
+     "date": "2026.11.26"
+    },
+    {
+     "name": "Olema ESMO 2025 palazestrant plus ribociclib release",
+     "url": "https://finviz.com/news/196667/olema-oncology-announces-new-data-from-the-phase-1b2-trial-of-palazestrant-plus-ribociclib-in-erher2-metastatic-breast-cancer-at-esmo-2025",
+     "date": "2025.10.18"
+    },
+    {
+     "name": "Form 10-K for 2025 (patents, Novartis and Aurigene terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526107169/olma-20251231.htm",
+     "date": "2026.03.16"
+    },
+    {
+     "name": "Lilly Q3 2026 results (Inluriyo $73M), via earnings summary",
+     "url": "https://www.earningswhispers.com/article/LLY/2610294126",
+     "date": "2026.10.29"
+    }
+   ]
+  },
+  {
+   "id": "palazestrant-2l-esr1-wild-type",
+   "drug": "palazestrant",
+   "brand": "none (not approved)",
+   "codes": "OP-1250",
+   "indication": "ER+/HER2- advanced breast cancer, ESR1 wild-type patients, second and third line after a CDK4/6 inhibitor (incremental label beyond ESR1-mutant disease, OPERA-01 wild-type population)",
+   "modality": "small molecule",
+   "target": "Estrogen receptor (ER)",
+   "mechanism": "An oral complete estrogen-receptor antagonist and selective estrogen-receptor degrader that blocks ER signalling regardless of ESR1 mutation status.",
+   "stage": "Phase 3",
+   "stageDetail": "Same trial as the ESR1-mutant line: OPERA-01 has a separate primary progression-free survival endpoint in ESR1 mutation-not-detected patients (ClinicalTrials.gov); topline guided for Q1 2027. No oral estrogen-receptor drug has an approved label in wild-type disease.",
+   "designations": "None found.",
+   "rights": "Olema owns palazestrant worldwide; no royalty owed (10-Q).",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned oncology 55-65; set at 55 because the sales force, medical affairs and access are paid for by the ESR1-mutant line and the wild-type line adds sales to the same call points. No royalty owed.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "Own estimate of the INCREMENTAL sales from a wild-type label (the ESR1-mutant line is not counted again). About 30,000 US second-line patients, about 65% wild-type = about 19,500; a 10% share (about 1,950 patients, taking share from fulvestrant, everolimus and PI3K/AKT combinations) x about $80,000 net per patient (3.5 to 5.5 months in Phase 2) = about $155M in the US, plus about 50% ex-US = about $235M, rounded to $250M. Patient counts and prices are assumptions, not sourced.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.8,
+   "yearsToPeak": 5,
+   "loeYear": 2040.5,
+   "loeBasis": "10-K (filed 2026-03-16): granted patents covering the palazestrant compound and compositions have a 20-year term expiring in 2036; pending applications (dosing, formulations, combinations including ribociclib) would expire 2040 to 2046 if granted. Patent term extension of up to 5 years (capped at 14 years after approval) is uncertain per the 10-K; assumed about 4.5 years from the 2036 expiry = about 2040.5 (estimate, unverified). New-chemical-entity exclusivity ends about 2033.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 12,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 50,
+   "posRationale": "Base 50 for a Phase 3 asset, cut hard. Down: elacestrant (EMERALD wild-type hazard ratio 0.86, exploratory), imlunestrant (no significant monotherapy benefit in the overall population) and vepdegestrant (not significant overall) all failed in wild-type or all-comer groups; the palazestrant Phase 2 wild-type result was weak (3.5 months, clinical benefit rate 32%; 5.5 months in the n=49 subset vs 7.3 in ESR1-mutant); in the ribociclib combination wild-type patients did worse than mutant (9.2 vs 13.8 months after a prior CDK4/6 inhibitor); the size of the wild-type cohort is undisclosed. Up: complete-antagonist pharmacology and a separately powered primary endpoint. Net 12 for a positive wild-type read (not independent of the ESR1-mutant result), 10 for approval.",
+   "keyTrial": "OPERA-01 (NCT06016738), Phase 3, randomized, open-label, parallel, n=510 planned (ClinicalTrials.gov, estimated; enrolment complete per the 10-Q), started 2023-11-16; palazestrant once daily (dose-selection part tested 120 mg and 90 mg) vs investigator's choice of fulvestrant, anastrozole, letrozole or exemestane; adults with ER+/HER2- advanced breast cancer after a CDK4/6 inhibitor plus endocrine therapy in the advanced setting (one further endocrine monotherapy allowed; no chemotherapy in the advanced setting). Primary endpoint: progression-free survival by blinded independent central review, assessed separately in ESR1-mutation-detected and not-detected patients; the dose-selection part also has primary safety outcomes (adverse events, dose reductions, discontinuations over 16 weeks). Key secondary endpoint: overall survival, assessed separately by ESR1 status. Patient split between ESR1-mutant and wild-type: not disclosed in any source opened. ClinicalTrials.gov still lists primary completion as 2026-10-31 and completion as 2028-02-29.",
+   "efficacy": "No randomized data. Single-agent Phase 2 (120 mg once daily, n=86, data cut 2023-07-07, company release 2023-10-22 at ESMO 2023): median progression-free survival 4.6 months overall, 5.6 months in ESR1-mutant and 3.5 months in ESR1 wild-type patients; clinical benefit rate 40%, 52% and 32%; 6-month progression-free survival 38%, 46% and 35%. In a subset of 49 second and third-line patients (EMERALD-like criteria): 7.2 months overall (clinical benefit rate 48%), 7.3 months ESR1-mutant (59%), 5.5 months wild-type (38%). 97% had a prior CDK4/6 inhibitor and 42% were fourth line or later. The release reports no formal objective response rate (it cites 40% of patients with target-lesion shrinkage). Median PFS for the control arm is not available (single arm); cross-trial comparison is unreliable. In the combination with ribociclib (ESMO 2025), prior-CDK4/6 ESR1 wild-type patients had a median progression-free survival of 9.2 months vs 13.8 months for ESR1-mutant patients (ESR1-mutant n=14 to 15 of 45).",
+   "safety": "Phase 2 release: well tolerated, no dose-limiting toxicities, maximum tolerated dose not reached, most treatment-emergent events grade 1 or 2. Grade 4 neutropenia in 6 patients about 4 to 6 weeks into therapy, all with prior CDK4/6 inhibitor exposure: 3 interrupted, recovered and resumed at a lower dose (two at 90 mg, one at 60 mg) without recurrence; 3 discontinued and recovered. QT findings: not reported in the sources opened. Overall adverse event rates, nausea and discontinuation rates: not reported in the release.",
+   "evidenceGaps": "Number of wild-type patients in OPERA-01 and the hazard ratio assumption are undisclosed. Wild-type results of the rival drugs were not re-opened this session; the tracker class file lists them as not confirmed. Phase 2 wild-type groups are small and single-arm.",
+   "nextCatalyst": "OPERA-01 topline (Q1 2027, guided): progression-free survival by blinded central review in ESR1 wild-type patients.",
+   "competition": "All five approved oral estrogen-receptor drugs are labelled only for ESR1-mutant disease, so wild-type second-line patients are treated with fulvestrant or an aromatase inhibitor plus everolimus, capivasertib or alpelisib (PIK3CA-altered), or gedatolisib (approved 2026-07-14 for PIK3CA wild-type disease, tracker file). A positive palazestrant wild-type result would be a first for the class, but the first-line failures show how hard it is for these drugs to beat standard endocrine therapy.",
+   "categoryId": "hr-positive-breast-cancer",
+   "categoryName": "HR-positive, HER2-negative advanced breast cancer after CDK4/6 inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Fulvestrant (generic); everolimus plus exemestane (generic everolimus); gedatolisib (Celcuity, PIK3CA wild-type); capivasertib/Truqap (AstraZeneca); atirmociclib (Pfizer, FOURLIGHT); the five approved oral estrogen-receptor drugs, which are limited to ESR1-mutant disease",
+   "risks": [
+    "OPERA-01 is negative in ESR1 wild-type patients, as is typical for the class",
+    "A modest wild-type benefit may not support a broad label",
+    "Wild-type success is correlated with the ESR1-mutant result, so this line adds little diversification"
+   ],
+   "sources": [
+    {
+     "name": "Olema Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/OLMA/olema-oncology-reports-third-quarter-2026-financial-and-operating-zm1qf7n73kps.html",
+     "date": "2026.11.10"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06016738 (OPERA-01)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06016738",
+     "date": "2026.08.13"
+    },
+    {
+     "name": "Olema Phase 1b/2 ribociclib data, ESMO 2025",
+     "url": "https://finviz.com/news/196667/olema-oncology-announces-new-data-from-the-phase-1b2-trial-of-palazestrant-plus-ribociclib-in-erher2-metastatic-breast-cancer-at-esmo-2025",
+     "date": "2025.10.18"
+    },
+    {
+     "name": "Olema Phase 2 monotherapy results (ESMO 2023), reprint",
+     "url": "https://www.tipranks.com/news/press-releases/olema-oncology-announces-positive-phase-2-monotherapy-clinical-study-results-for-palazestrant",
+     "date": "2023.10.22"
+    },
+    {
+     "name": "Form 10-K for 2025 (patents, Novartis and Aurigene terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526107169/olma-20251231.htm",
+     "date": "2026.03.16"
+    }
+   ]
+  },
+  {
+   "id": "palazestrant-1l-ribociclib",
+   "drug": "palazestrant plus ribociclib",
+   "brand": "none (not approved)",
+   "codes": "OP-1250; ribociclib is Kisqali (Novartis)",
+   "indication": "First-line ER+/HER2- advanced breast cancer, in combination with ribociclib (OPERA-02)",
+   "modality": "small molecule",
+   "target": "Estrogen receptor (ER) plus CDK4/6",
+   "mechanism": "Palazestrant replaces letrozole as the endocrine partner of the CDK4/6 inhibitor ribociclib.",
+   "stage": "Phase 3",
+   "stageDetail": "OPERA-02 (NCT07085767; double-blind, 1:1, palazestrant 90 mg + ribociclib vs letrozole + ribociclib, n=1,000 planned, primary endpoint investigator-assessed progression-free survival) started 2025-11-03 and is recruiting (Q3 release: enrolment accelerating); ClinicalTrials.gov lists primary completion December 2028 and completion January 2032. No data timing is guided; a readout before 2029 is unlikely.",
+   "designations": "None found.",
+   "rights": "Olema owns palazestrant worldwide; no licensor or royalty is owed (10-K, 10-Q). Novartis supplies ribociclib and alpelisib for combination studies; Pfizer supplies atirmociclib at no cost. Under the 2024 Novartis agreement Novartis holds a right of first negotiation on any licence or sale of palazestrant, and Olema must repay a pro-rata share of up to about $275M of ribociclib supply if palazestrant is licensed or Olema is sold to a third party, until 120 days after an NDA filing for the ribociclib combination. The 2024 agreement also provides royalty-free cross-licences for the trial only; Novartis owns ribociclib and there is no commercial agreement.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned oncology 55-65. 55 because the first-line label is a combination in which ribociclib's owner books its own sales and palazestrant must win market access on its own; no royalty owed to a licensor or to Novartis.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "Own estimate of palazestrant's own sales if OPERA-02 succeeds. About 30,000 US patients a year start first-line CDK4/6 therapy (assumption); the label would be a combination with ribociclib, so an uptake of about 18% of all starts (about 5,400 patients on treatment, close to half of ribociclib's own patients) x about $150,000 net a year of palazestrant = about $0.8B in the US, plus about 50% ex-US = about $1.2B. For scale, Kisqali alone earned $5.0B in the first nine months of 2026 (tracker class file). Only a clearly positive trial would shift practice after the persevERA and SERENA-4 misses.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.0,
+   "yearsToPeak": 6,
+   "loeYear": 2040.5,
+   "loeBasis": "Same as the second-line lines: composition patent expires 2036 (10-K); with an assumed extension about 2040.5 (unverified); a 2031 launch leaves about 9.5 years of exclusivity unless pending combination patents (expiring 2040 to 2046 if granted) issue.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 14,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 50,
+   "posRationale": "Base 50 for a Phase 3 asset, cut to 12. Down: the two comparable first-line trials missed in 2026 (persevERA and SERENA-4, camizestrant/giredestrant plus palbociclib vs endocrine therapy plus palbociclib); the control (letrozole + ribociclib, median progression-free survival above 2 years) is strong; the ribociclib Phase 1b/2 median of 15.5 months (n=56, 120 mg) is single-arm in a mixed population (63% had a prior CDK4/6 inhibitor) and OPERA-02 uses 90 mg. Up: double-blind placebo-controlled design, complete-antagonist pharmacology, and a combination that was well tolerated. Net 14 for a positive primary result and 12 for approval. Remaining cost of $200M: Novartis supplies ribociclib (supply valued at about $275M), the registry primary completion is Dec 2028 and the line is charged only to first approval (estimate, not disclosed).",
+   "keyTrial": "OPERA-02 (NCT07085767), Phase 3, randomized, triple-masked (participant, care provider, investigator), n=1,000 planned (estimated), started 2025-11-03; palazestrant 90 mg once daily plus ribociclib 600 mg (days 1 to 21 of 28) plus letrozole-matching placebo vs letrozole 2.5 mg plus ribociclib plus palazestrant-matching placebo; adults with ER+/HER2- advanced disease, no prior systemic therapy for advanced disease, de novo or recurrence at least 12 months after adjuvant endocrine therapy; primary endpoint progression-free survival by local investigator assessment; secondary endpoints include overall survival, blinded-review progression-free survival, response rate, duration of response and clinical benefit rate.",
+   "efficacy": "No randomized data. Phase 1b/2 palazestrant plus ribociclib (ESMO 2025 poster 502P, company release 2025-10-18; 72 patients enrolled to 2025-07-08, ribociclib 600 mg): 120 mg cohort n=56, median follow-up over 19 months, median progression-free survival 15.5 months (all patients); 12.2 months after prior CDK4/6 inhibitor (n=45 across cohorts had prior CDK4/6 inhibitor in the advanced setting), 13.8 months ESR1-mutant and 9.2 months wild-type in that subgroup. The 90 mg cohort (n=16, median follow-up 10.8 months) has not reached median progression-free survival. Response rate and clinical benefit rate not reported. The 15.5 months mixes lines and cannot be read against first-line benchmarks.",
+   "safety": "ESMO 2025 release: well tolerated, no new safety signals or increase in toxicity, no drug-drug interaction, most treatment-emergent events grade 1 or 2, profile consistent with ribociclib plus endocrine therapy. Grade 3 or 4 neutropenia, discontinuation and QT rates were not reported in the release. Ribociclib carries its own label warnings for QT prolongation, neutropenia and liver toxicity (not re-opened).",
+   "evidenceGaps": "No first-line-only palazestrant data; the Phase 1b/2 first-line cohort size and its median progression-free survival are not reported. Grade 3 or 4 neutropenia and QT rates with ribociclib are not disclosed. The rival first-line failures (persevERA and SERENA-4) come from the tracker's class comparison and were not re-opened here. The OPERA-02 statistical design (hazard ratio, events, interim analyses) is not in the registry.",
+   "nextCatalyst": "No readout in the window. OPERA-02 enrolment progress; primary completion December 2028 (ClinicalTrials.gov; event-driven, likely later).",
+   "competition": "Standard first-line therapy is a CDK4/6 inhibitor plus an aromatase inhibitor (Kisqali, Ibrance, Verzenio), with inavolisib for PIK3CA-mutant endocrine-resistant disease. Giredestrant and camizestrant first-line trials (persevERA, SERENA-4) missed in 2026; other first-line tests are still running (pionERA with giredestrant, primary completion Apr 2028; FOURLIGHT-3 with atirmociclib plus letrozole, primary completion Jan 2029; CAPItello-292 with capivasertib, primary completion Nov 2027).",
+   "categoryId": "hr-positive-breast-cancer",
+   "categoryName": "HR-positive, HER2-negative advanced breast cancer after CDK4/6 inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Ribociclib/Kisqali (Novartis), palbociclib/Ibrance (Pfizer), abemaciclib/Verzenio (Eli Lilly) with letrozole; giredestrant (Roche, pionERA); camizestrant (AstraZeneca); atirmociclib (Pfizer, FOURLIGHT-3); inavolisib/Itovebi (Roche); capivasertib/Truqap (AstraZeneca, CAPItello-292)",
+   "risks": [
+    "OPERA-02 fails as the two other first-line trials of this class did",
+    "Readout falls after the cash runway (mid-2028), so completion needs further equity",
+    "Letrozole plus ribociclib is a strong control, making a clinically meaningful hazard ratio hard",
+    "Dependence on Novartis supply of ribociclib for a trial of its own competitor product"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07085767 (OPERA-02)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07085767",
+     "date": "2026.11.20"
+    },
+    {
+     "name": "Olema ESMO 2025 palazestrant plus ribociclib data release",
+     "url": "https://finviz.com/news/196667/olema-oncology-announces-new-data-from-the-phase-1b2-trial-of-palazestrant-plus-ribociclib-in-erher2-metastatic-breast-cancer-at-esmo-2025",
+     "date": "2025.10.18"
+    },
+    {
+     "name": "Form 10-Q, Note 10 (Novartis agreements)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-20260930.htm",
+     "date": "2026.11.09"
+    },
+    {
+     "name": "Olema Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/OLMA/olema-oncology-reports-third-quarter-2026-financial-and-operating-zm1qf7n73kps.html",
+     "date": "2026.11.10"
+    },
+    {
+     "name": "Tracker class file, HR-positive breast cancer (second-checked)",
+     "url": "P/data/src/categories/hr-positive-breast-cancer.json",
+     "date": "2026.11.26"
+    },
+    {
+     "name": "Form 10-K for 2025 (patents, Novartis terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526107169/olma-20251231.htm",
+     "date": "2026.03.16"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07085767 OPERA-02",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07085767",
+     "date": "2026.11.20"
+    }
+   ]
+  },
+  {
+   "id": "op-3136-kat6-er-positive-breast-cancer",
+   "drug": "OP-3136",
+   "brand": "none (not approved)",
+   "codes": "OP-3136",
+   "indication": "ER+/HER2- advanced breast cancer, with fulvestrant or palazestrant (also tested in metastatic castration-resistant prostate cancer with darolutamide)",
+   "modality": "small molecule",
+   "target": "KAT6A/KAT6B (histone acetyltransferase)",
+   "mechanism": "An oral selective inhibitor of the epigenetic enzymes KAT6A and KAT6B that lowers estrogen-receptor signalling and cell-cycle drive in ER+ breast cancer models.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 (NCT06784193; registry title 'Phase 1 first-in-human', company calls it Phase 1b/2; n=180 planned, recruiting, primary completion 2027-05-30, completion 2027-08-30): Part 1A monotherapy data at ASCO 2026 (well tolerated, no dose-limiting toxicities); first fulvestrant-combination data at SABCS on 2026-12-09 (abstract 3363); more combination data guided for mid-2027; a darolutamide arm in about 36 prostate cancer patients is expected to start in Q4 2026.",
+   "designations": "None found.",
+   "rights": "Olema holds an exclusive global licence under the June 2022 Aurigene agreement and co-owns a patent family with Aurigene. Olema paid $8.0M upfront and owes up to $60.0M in clinical and regulatory milestones and up to $370.0M in commercial milestones, plus royalties on sales from mid-single digits to low double digits; Olema funds Aurigene's discovery work during the research term and leads development. Bayer (May 2026) only supplies Nubeqa (darolutamide) for the prostate study; Olema sponsors it; data on the combination are jointly owned. No Pfizer agreement covers OP-3136: Pfizer supplies atirmociclib for the palazestrant combination study, and Pfizer's own KAT6 inhibitor PF-07248144 is a competitor.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned oncology 55-65, less the Aurigene royalty (mid-single to low-double digits; about 8% assumed) = about 50. Aurigene milestones (up to $60M development and regulatory, up to $370M commercial; $8M upfront and a $10M milestone already paid) are payable by Olema, so they are not entered as milestones receivable and are not otherwise modelled.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Own estimate. A KAT6 inhibitor given with fulvestrant or an estrogen-receptor drug after CDK4/6 inhibitors: about 30,000 US second-line patients, 10% share (about 3,000) x about $80,000 net = about $240M in the US, plus about 50% ex-US = about $360M, plus a possible first-line or prostate expansion that carries little probability = about $500M. Pfizer's KAT6 inhibitor is ahead (Phase 3, n=400, primary completion July 2027, tracker class file) and Olema has no efficacy numbers yet.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2046.0,
+   "loeBasis": "10-K: the OP-3136 patent family, including a granted US patent, has a 20-year term expiring in 2044. Patent term extension (up to 5 years, capped at 14 years after approval) is uncertain; about 2046 assumed (estimate, unverified).",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 7,
+   "posBaseRatePct": 8,
+   "posRationale": "Base 8 for Phase 1 oncology (BIO oncology figure about 5%; ER+ breast cancer is better served by a validated class). Up: a class competitor (Pfizer) is in Phase 3, clean tolerability at ASCO 2026. Down: no efficacy numbers in the sources opened, a second-in-class position, a need for a randomized Phase 3 that Olema would fund. Net 7 for approval; 60 for the next event (SABCS combination data showing a tolerable, active combination). Remaining cost of $300M (Phase 1b/2 to finish, one Phase 3 of about 400 patients like Pfizer's, filing and manufacturing; estimate).",
+   "keyTrial": "Phase 1b/2 (NCT06784193), n=180 planned: Part 1A monotherapy dose escalation in solid tumors; combinations with fulvestrant and with palazestrant in ER+/HER2- breast cancer; a darolutamide arm in prostate cancer (about 36 patients) planned from Q4 2026.",
+   "efficacy": "ASCO 2026 monotherapy data (Part 1A, per the 10-Q and Q2 release): evidence of anti-tumor activity across multiple tumor types at multiple dose levels; no numbers were in the text I opened. Combination data due at SABCS on 2026-12-09.",
+   "safety": "10-Q: no dose-limiting toxicities and no discontinuations due to treatment-related adverse events in Part 1A. Class-related taste change, neutropenia and weight effects seen with other KAT6 inhibitors were not checked.",
+   "evidenceGaps": "No efficacy numbers or patient counts verified. Aurigene royalty rate beyond the disclosed range, and patent term, are unknown. Pfizer KAT6 Phase 3 results are not available.",
+   "nextCatalyst": "SABCS 2026-12-09 (abstract 3363, poster P1-4-16): OP-3136 plus fulvestrant Phase 1b/2 data.",
+   "competition": "Pfizer's PF-07248144 (Phase 3 with fulvestrant, n=400, primary completion 2027-07-22 per the tracker file) is the lead KAT6 inhibitor; other KAT6 programs are earlier. Standard post-CDK4/6 options are listed under the palazestrant lines.",
+   "categoryId": "hr-positive-breast-cancer",
+   "categoryName": "HR-positive, HER2-negative advanced breast cancer after CDK4/6 inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "PF-07248144 (Pfizer, Phase 3); capivasertib/Truqap (AstraZeneca); gedatolisib (Celcuity); atirmociclib (Pfizer); the approved oral estrogen-receptor drugs",
+   "risks": [
+    "Early combination data fail to show added benefit over fulvestrant",
+    "Pfizer reads out first and sets the class bar",
+    "Olema cannot fund a Phase 3 without partnering or raising equity",
+    "Aurigene royalties and milestones reduce margin"
+   ],
+   "sources": [
+    {
+     "name": "Form 10-Q, Notes on Aurigene and Bayer agreements",
+     "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-20260930.htm",
+     "date": "2026.11.09"
+    },
+    {
+     "name": "Olema SABCS 2026 presentations release",
+     "url": "https://www.stocktitan.net/news/OLMA/olema-oncology-to-present-combination-data-from-the-palazestrant-and-mx0pl9qngall.html",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06784193 (OP-3136)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06784193",
+     "date": "2026.11.01"
+    },
+    {
+     "name": "Olema Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/OLMA/olema-oncology-reports-third-quarter-2026-financial-and-operating-zm1qf7n73kps.html",
+     "date": "2026.11.10"
+    },
+    {
+     "name": "Form 10-K for 2025 (OP-3136 patent term, Aurigene terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526107169/olma-20251231.htm",
+     "date": "2026.03.16"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-12-09",
+   "windowEnd": "2026-12-09",
+   "dateLabel": "9 Dec 2026 (SABCS)",
+   "certainty": "fixed",
+   "event": "SABCS poster P1-4-16, abstract 3363: first OP-3136 plus fulvestrant Phase 1b/2 data in ER+/HER2- breast cancer",
+   "assetId": "op-3136-kat6-er-positive-breast-cancer",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Tolerable combination with fulvestrant and early responses or progression-free survival signs that support starting a Phase 3 plan.",
+   "sourceUrl": "https://www.stocktitan.net/news/OLMA/olema-oncology-to-present-combination-data-from-the-palazestrant-and-mx0pl9qngall.html"
+  },
+  {
+   "date": "2026-12-10",
+   "windowEnd": "2026-12-10",
+   "dateLabel": "10 Dec 2026 (SABCS)",
+   "certainty": "fixed",
+   "event": "SABCS poster P4-13-28, abstract 813: first palazestrant plus everolimus Phase 1b/2 data",
+   "assetId": "palazestrant-2l-esr1-mutant",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Manageable tolerability of the everolimus combination (stomatitis, dose reductions) and response or progression-free survival signs in a post-CDK4/6 population.",
+   "sourceUrl": "https://www.stocktitan.net/news/OLMA/olema-oncology-to-present-combination-data-from-the-palazestrant-and-mx0pl9qngall.html"
+  },
+  {
+   "date": "2026-12-11",
+   "windowEnd": "2026-12-11",
+   "dateLabel": "11 Dec 2026 (SABCS)",
+   "certainty": "fixed",
+   "event": "SABCS poster PS10-11, abstract 811: first palazestrant plus Pfizer's atirmociclib Phase 1b data (enrolment complete)",
+   "assetId": "palazestrant-1l-ribociclib",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Acceptable safety (neutropenia) and early progression-free survival signs that make a second CDK-inhibitor partner credible for first line.",
+   "sourceUrl": "https://www.stocktitan.net/news/OLMA/olema-oncology-to-present-combination-data-from-the-palazestrant-and-mx0pl9qngall.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Q4 2026 (guided)",
+   "certainty": "guided",
+   "event": "Start of the OP-3136 plus darolutamide (Bayer) Phase 1b/2 arm in metastatic castration-resistant prostate cancer (about 36 patients)",
+   "assetId": "op-3136-kat6-er-positive-breast-cancer",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patient dosed in the prostate cancer arm.",
+   "sourceUrl": "https://www.stocktitan.net/news/OLMA/olema-oncology-reports-third-quarter-2026-financial-and-operating-zm1qf7n73kps.html"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "31 Jan 2027 (contractual)",
+   "certainty": "fixed",
+   "event": "Draw periods for the undrawn credit facility (Term Loans A, B and C, up to $97M undrawn) end unless extended to 31 Jul 2027 on OPERA-01 milestones or a capital raise",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Draw period extended to July 2027 or a financing completed, which keeps the credit facility inside the mid-2028 runway.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-20260930.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "OPERA-01 Phase 3 topline: progression-free survival vs investigator's choice of fulvestrant or an aromatase inhibitor, by blinded central review, in ESR1-mutant and ESR1 wild-type patients",
+   "assetId": "palazestrant-2l-esr1-mutant",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "A statistically significant progression-free survival benefit in ESR1-mutant patients with a hazard ratio near 0.6 or better, and ideally a benefit in the wild-type group.",
+   "sourceUrl": "https://www.stocktitan.net/news/OLMA/olema-oncology-reports-third-quarter-2026-financial-and-operating-zm1qf7n73kps.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "Same OPERA-01 topline, wild-type stratum: separate analysis of progression-free survival in ESR1 wild-type patients, the result that decides whether palazestrant can reach beyond ESR1-mutant disease",
+   "assetId": "palazestrant-2l-esr1-wild-type",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 12,
+   "winLooksLike": "A significant wild-type hazard ratio of about 0.75 or better; a miss would confirm a sixth-in-class ESR1-mutant label only.",
+   "sourceUrl": "https://www.stocktitan.net/news/OLMA/olema-oncology-reports-third-quarter-2026-financial-and-operating-zm1qf7n73kps.html"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q1-Q2 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Equity raise after the OPERA-01 readout; cash of $413.8M (before the Q4 burn) is guided only through mid-2028 and OPERA-02 runs to 2029",
+   "assetId": "",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "At least $250M raised at or above about $8 a share after positive data, with dilution under 25%; after a miss, the company cuts costs and raises less.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-20260930.htm"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "ASCO, late May to early Jun 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Likely full OPERA-01 presentation at a major meeting (ASCO 2027; ESMO in Oct 2027 is the alternative); no meeting has been announced",
+   "assetId": "palazestrant-2l-esr1-mutant",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Hazard ratios and median progression-free survival in each ESR1 group, overall survival trend and neutropenia and QT rates at a level close to the approved drugs.",
+   "sourceUrl": "https://www.stocktitan.net/news/OLMA/olema-oncology-reports-third-quarter-2026-financial-and-operating-zm1qf7n73kps.html"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "Additional OP-3136 combination data (10-Q: mid-2027); Pfizer's KAT6 inhibitor Phase 3 primary completion is listed for 2027-07-22 as the class benchmark",
+   "assetId": "op-3136-kat6-er-positive-breast-cancer",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Combination activity with fulvestrant or palazestrant that supports a Phase 3 and is not clearly behind Pfizer's class data.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-20260930.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided)",
+   "certainty": "guided",
+   "event": "NDA submission for palazestrant in second and third line (10-Q: NDA expected in 2027 if OPERA-01 is positive)",
+   "assetId": "palazestrant-2l-esr1-mutant",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "NDA submitted by about Q3 2027 with the ESR1-mutant population and any wild-type claim defined and no request for more data.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-20260930.htm"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2028-02-28",
+   "dateLabel": "Q4 2027 to Q1 2028 (est.)",
+   "certainty": "estimated",
+   "event": "FDA filing decision (day 60) and review designation for the palazestrant NDA",
+   "assetId": "palazestrant-2l-esr1-mutant",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 88,
+   "winLooksLike": "NDA accepted without a refuse-to-file; priority review would put the action date in H1 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-20260930.htm"
+  },
+  {
+   "date": "2028-04-20",
+   "windowEnd": "2028-04-30",
+   "dateLabel": "Apr 2028 (registry primary completion)",
+   "certainty": "estimated",
+   "event": "Roche's pionERA (giredestrant plus CDK4/6 inhibitor vs fulvestrant plus CDK4/6 inhibitor, first-line endocrine-resistant, n=1,050) primary completion, the next test of an oral estrogen-receptor drug in first line after persevERA missed",
+   "assetId": "palazestrant-1l-ribociclib",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "A positive pionERA would raise the odds for OPERA-02; a miss would lower them further.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=giredestrant&pageSize=20"
+  },
+  {
+   "date": "2028-05-31",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Mid-2028 (est.; 2028 launch guided)",
+   "certainty": "estimated",
+   "event": "FDA action on the palazestrant NDA (company: approval and launch in 2028; a standard review from a mid-2027 submission points to mid-2028, priority review to about Q1-Q2 2028)",
+   "assetId": "palazestrant-2l-esr1-mutant",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 58,
+   "winLooksLike": "Approval for ESR1-mutant advanced breast cancer after endocrine therapy plus a CDK4/6 inhibitor, with a wild-type claim only if OPERA-01 supports it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-20260930.htm"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, notes 10-12, MD&A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-20260930.htm",
+   "date": "2026.11.09"
+  },
+  {
+   "name": "Olema Q3 2026 financial and operating results press release",
+   "url": "https://www.stocktitan.net/news/OLMA/olema-oncology-reports-third-quarter-2026-financial-and-operating-zm1qf7n73kps.html",
+   "date": "2026.11.10"
+  },
+  {
+   "name": "Olema Q2 2026 financial and operating results press release",
+   "url": "https://finviz.com/news/380051/olema-oncology-reports-second-quarter-2026-financial-and-operating-results",
+   "date": "2026.08.10"
+  },
+  {
+   "name": "Olema SABCS 2026 presentations press release",
+   "url": "https://www.stocktitan.net/news/OLMA/olema-oncology-to-present-combination-data-from-the-palazestrant-and-mx0pl9qngall.html",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "Olema ESMO 2025 palazestrant plus ribociclib Phase 1b/2 release",
+   "url": "https://finviz.com/news/196667/olema-oncology-announces-new-data-from-the-phase-1b2-trial-of-palazestrant-plus-ribociclib-in-erher2-metastatic-breast-cancer-at-esmo-2025",
+   "date": "2025.10.18"
+  },
+  {
+   "name": "Olema Phase 2 monotherapy results release (ESMO 2023), tipranks reprint",
+   "url": "https://www.tipranks.com/news/press-releases/olema-oncology-announces-positive-phase-2-monotherapy-clinical-study-results-for-palazestrant",
+   "date": "2023.10.22"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06016738 OPERA-01",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06016738",
+   "date": "2026.08.13"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07085767 OPERA-02",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07085767",
+   "date": "2026.11.20"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06784193 OP-3136 Phase 1",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06784193",
+   "date": "2026.11.01"
+  },
+  {
+   "name": "StockAnalysis OLMA price history (close 2026-11-25 $8.20)",
+   "url": "https://stockanalysis.com/stocks/olma/history/",
+   "date": "2026.12.01"
+  },
+  {
+   "name": "Finviz OLMA quote (52-week high $36.26, low $6.24)",
+   "url": "https://finviz.com/quote.ashx?t=OLMA",
+   "date": "2026.12.01"
+  },
+  {
+   "name": "StockAnalysis OLMA analyst forecast (12 analysts, mean $35.50)",
+   "url": "https://stockanalysis.com/stocks/olma/forecast/",
+   "date": "2026.12.01"
+  },
+  {
+   "name": "StockTitan OLMA news headline list",
+   "url": "https://www.stocktitan.net/news/OLMA/",
+   "date": "2026.11.18"
+  },
+  {
+   "name": "Tracker class file, HR-positive breast cancer (second-checked 2026-11-26)",
+   "url": "P/data/src/categories/hr-positive-breast-cancer.json",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "Form 10-K for 2025 (patent terms, Novartis and Aurigene agreements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526107169/olma-20251231.htm",
+   "date": "2026.03.16"
+  },
+  {
+   "name": "Q3 2026 results 8-K and press release (Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454403/olma-ex99_1.htm",
+   "date": "2026.11.10"
+  },
+  {
+   "name": "Lilly Q3 2026 results (Inluriyo revenue), via earnings summary",
+   "url": "https://www.earningswhispers.com/article/LLY/2610294126",
+   "date": "2026.10.29"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION: 10-Q for 2026-09-30 (cover share count and pre-funded warrants, balance sheet, income statement, option, RSU and market-based option tables, pre-funded warrant table, ATM note, credit facility note, Aurigene, Novartis, Pfizer and Bayer notes, MD&A overview and liquidity wording); Q3 2026 release (2026-11-10) and Q2 2026 release (2026-08-10); SABCS release (2026-11-04); ESMO 2025 combination release (2025-10-18); ESMO 2023 Phase 2 monotherapy release via a reprint (2023-10-22); ClinicalTrials.gov entries for OPERA-01, OPERA-02, OP-3136 and the palazestrant list; stockanalysis.com price history (25 Nov 2026 close $8.20; 30 Sep close $8.64) and forecast page; Finviz (52-week high $36.26, low $6.24; short float 25.5%). Share price confirmed at $8.20 for 25 Nov 2026, so the seed price held.\nNOT VERIFIED: patent expiry for palazestrant and OP-3136 (not in the 10-Q parts opened; LOE years 2042 and 2044 are assumptions); the strike distribution of options (in-the-money count of about 9.5M at an average $5.40 is my estimate from the 10-Q aggregate intrinsic value of $30.99M at $8.64); the ESR1-mutant and wild-type patient split in OPERA-01 and its statistical design (not disclosed); the ESMO 2023 and ASCO 2024 abstracts themselves (company release reprint used; the ASCO poster PDF is image-encoded); QT findings (not reported in any source opened); the 14 Sep 2026 share price fall after SERENA-4 and the rival first-line trial results (taken from the brief and the tracker class file, not re-opened); rival sales other than those in the tracker file (Orserdu, Inluriyo, Itovebi not disclosed; one search found nothing); market sizes (US second-line patients about 30,000, ESR1 share about 35%, first-line about 30,000, prices) are my assumptions, not sourced; the EDGAR 8-K index and the Nov 2025 prospectus supplement were not opened (the 10-Q gives the terms: 11.5M shares at $19.00, net $204.8M, completed 2025-11-19); stocktitan.net and ir.olema.com block direct fetches, so some releases were read through reprints.\nWHERE THE SEED WAS WRONG OR INCOMPLETE: (1) The seed's 87.6M shares left out 13,594,149 pre-funded warrant shares (exercise price $0.0001, treated as shares here); with them the count is 101.2M and the market cap at $8.20 is $829.8M, not $718.4M. Diluted shares used: 104.8M. (2) Debt: the seed's $3.4M is stockanalysis.com total debt including leases; the credit facility drawn is $3.0M. (3) Peak sales of $1,500M for palazestrant in one line and 45% approval were too generous: the first-line trials of two rivals missed, so I split the drug into ESR1-mutant second line ($350M, 62%), ESR1 wild-type second line ($300M incremental, 20%) and first line with ribociclib ($1,500M, 12%). (4) OP-3136 peak $800M cut to $600M and stage kept at Phase 1; ASCO 2026 data were presented (10-Q), SABCS poster is 9 Dec 2026, and the Bayer deal is a supply and collaboration agreement for a prostate arm (no payments). (5) The seed's Pfizer link: Pfizer supplies atirmociclib free for a combination study; OP-3136 has no Pfizer agreement and Pfizer's KAT6 inhibitor competes. (6) The ATM average price: the seed's about $24.50 is $24.92 per the 10-Q (1,712,739 shares, $41.9M net). (7) Remaining development cost of $500M for palazestrant was replaced by $60M (finish OPERA-01 and NDA) plus $400M (OPERA-02) as separate lines. (8) The seed's quarterly burn of $70M compares with Q3 operating expenses of $77.5M (R&D $67.6M, G&A $9.9M); net loss $73.6M after $4.1M interest income. (9) The seed's SERENA-4 date and the \"-15% to $8.68\" move were not re-checked.\nCONFLICTS: ClinicalTrials.gov still lists OPERA-01 primary completion as 2026-10-31 (estimated, last verified 2025-08) while the company guides topline for Q1 2027; company wording is more credible. Analyst mean $35.50 (12 analysts, stockanalysis.com) sits well above recent targets such as Goldman $13; the mean includes stale targets. Shares outstanding: 87.54M (Finviz) vs 87.61M (10-Q cover, 2026-11-05); the 10-Q figure is used. Phase 2 monotherapy numbers: 4.6 months (n=86) vs 7.2 months (n=49 second and third-line subset); both are in the 2023 release and describe different populations.\nPROGRAMS AND ITEMS LEFT OUT: palazestrant plus alpelisib, palbociclib and everolimus Phase 1b/2 studies (no value; everolimus and atirmociclib data come at SABCS in December 2026); preclinical selective KAT6A degraders (presented Nov 2026); other nonclinical work. Not in catalysts: quarterly results, OPERA-02 enrolment completion (not guided), the Dec 2026 EMBER-3 overall survival from Lilly (competitor, 8 Dec 2026). Credit facility draw periods end 31 Jan 2027 (extendable to 31 Jul 2027); Term Loan A and B are $25M each, but they are not counted as cash. Corporate overhead beyond the asset development costs (G&A about $40M a year, a commercial build of perhaps $100M before a 2028 launch) is not in the asset lines and would lower the model value per share by roughly $1 to $1.5 if included.\nRUNWAY: the company says cash plus the available credit facility funds the current operating plan through mid-2028; 10-Q going-concern wording is \"substantial doubt about our ability to continue as a going concern over the long term\". Q3 operating expenses rose 69% year on year ($45.9M to $77.5M), so a burn near $75M a quarter leaves about 5.5 quarters of cash and a raise is likely in 2027 (OPERA-01 data are the natural trigger). A $250M raise at $8.20 would add about 30M shares (about 29% on 104.8M).\nGAP VS MARKET: model equity value is below the market cap on basic shares and below the market cap with pre-funded warrants counted ($830M); the first-line option the market may be paying for carries a 12% probability in my inputs. I did not tilt inputs toward the price or the analyst target of $35.50.\nMODEL CHECK (first pass, superseded by the SECOND CHECK below): $5.90 per diluted share, -28% gap.\nSECOND CHECK. Confirmed against pages opened 2026-12-01: 25 Nov 2026 close $8.20 (stockanalysis.com history); 52-week high $36.26 and low $6.24 (Finviz); 87,606,263 basic shares and 13,594,149 pre-funded warrant shares at $0.0001 (10-Q cover); cash $413.8M at 2026-09-30, debt $3.0M, Q3 operating expenses $77.5M (Q3 release 8-K Exhibit 99.1); mid-2028 runway wording (10-Q); OPERA-01 design, enrolment 510, primary endpoint by ESR1 status, dose arms 120 mg and 90 mg, comparator, topline Q1 2027 (ClinicalTrials.gov, Q3 release, 10-Q); OPERA-02 design, n=1,000, double-blind, primary completion Dec 2028 (ClinicalTrials.gov); OP-3136 registry entry; Phase 2 monotherapy and ribociclib combination numbers (company releases); analyst targets (stockanalysis.com); no deal or acquisition on the EDGAR filing list. Changed: diluted shares 104.8M to 104.9M (option net shares 3.3M, bounded 3.1M to 3.5M from the intrinsic-value arithmetic since no strike table exists in the 10-K or 10-Q); palazestrant composition patent expiry 2042 to 2040.5 (10-K says the 20-year term expires in 2036; extension assumed) for all three palazestrant lines; ESR1-mutant second line: peak $350M to $200M (sixth entrant, fair share about one-sixth, Inluriyo $73M a quarter, Etcamah and Veppanu under $10M), margin 45 to 50, launch 2028.5 to 2028.8, remaining cost $60M to $80M, odds 68/62 to 65/58; wild-type second line: peak $300M to $250M, odds 25/20 to 12/10 (elacestrant, imlunestrant and vepdegestrant all missed in wild-type or all-comer groups; wild-type did worse than mutant in the ribociclib combination); first line: peak $1,500M to $1,200M, launch 2030.5 to 2031.0, remaining cost $400M to $200M (Novartis supplies ribociclib worth about $275M; spend to approval only), odds unchanged at 14/12; OP-3136: peak $600M to $500M, remaining cost $350M to $300M, LOE 2044 to 2046 (extension), odds unchanged at 7; added the Novartis right of first negotiation and repayment of up to about $275M, the Aurigene $10M milestone already paid, a credit facility draw-period catalyst, and moved the NDA window to the end of 2027 and the FDA filing decision to Q4 2027 to Q1 2028. Model read-out: the draft inputs gave $5.90 per diluted share (-28% gap); the corrected inputs give $4.66 (-43%), with $307M paid by the market for the pipeline against about $78M in the model. Negative values: first line with ribociclib and OP-3136 are negative because 12% and 7% approval odds multiply a distant, discounted payoff while Phase 3 spend is counted in full and Phase 1 spend at 30%; the same rules give negative values to other companies' low-odds lines (for example XENE, SNDX, TARS and TLX Phase 3 lines and MDGL, IMTX, KURA and GENB Phase 1 lines). The draft's -$114M for first line was partly harsh input (a $400M cost with ribociclib free, a $1.5B peak and a 2030.5 launch); at $200M cost and a $1.2B peak it is -$23M, which is what the rules produce for a 12% line. Remains unverified: patent term extension and the 2040.5 and 2046 expiry years; the ESR1-mutant and wild-type split and statistical design of OPERA-01; patient counts, prices and shares behind every peak sales figure; remaining development costs (estimates, not disclosed); Inluriyo's $73M Q3 sales (read through an earnings summary because Lilly's page returned 403); Orserdu sales (a search found none); the strike distribution of options; the SERENA-4 and persevERA results (taken from the tracker class file, not reopened); any pionERA 2027 readout; whether the FDA would grant priority review.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model: the stock is down 77% from its 52-week high of $36.26 to $8.20 after two first-line misses by rival oral estrogen-receptor drugs in 2026 (persevERA and SERENA-4), a crowded ESR1-mutant market (palazestrant would be the sixth drug) and a Goldman Sachs target cut from $18 to $13 on 2026-11-11, but cash of $413.8M is only part of a $718M market cap. The market pays $307M for the pipeline above cash less debt, against about $78M from the model, and that gap is paying for an OPERA-01 win that reaches ESR1 wild-type patients or an OPERA-02 first-line win, neither of which the evidence makes likely.",
+  "marketFears": [
+   "Palazestrant is the sixth oral estrogen-receptor drug for ESR1-mutant disease and sales of the newest rivals are small (Etcamah $7M and Veppanu $6.6M in Q3 2026)",
+   "OPERA-01 is open-label against fulvestrant or an aromatase inhibitor and may show a hazard ratio no better than its peers (0.55 to 0.62), or nothing in wild-type patients",
+   "OPERA-02 repeats the first-line design that failed for persevERA and SERENA-4, and reads out in 2029 or later",
+   "Cash covers about 6 quarters at the Q3 burn, so a raise is needed before a 2028 launch, probably at a low price",
+   "A sale or licence of palazestrant triggers a Novartis right of first negotiation and a repayment of up to about $275M of ribociclib supply"
+  ],
+  "closesGap": [
+   {
+    "event": "SABCS poster: first OP-3136 plus fulvestrant Phase 1b/2 data (abstract 3363)",
+    "date": "2026-12-09"
+   },
+   {
+    "event": "SABCS posters: palazestrant plus everolimus (10 Dec) and plus atirmociclib (11 Dec)",
+    "date": "2026-12-10"
+   },
+   {
+    "event": "OPERA-01 Phase 3 topline in ESR1-mutant and ESR1 wild-type patients (guided Q1 2027)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "Equity raise after the OPERA-01 readout (estimate)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "NDA submission for palazestrant if OPERA-01 is positive (guided 2027)",
+    "date": "2027-07-01"
+   },
+   {
+    "event": "Roche's pionERA first-line primary completion, the next test of an oral estrogen-receptor drug in first line",
+    "date": "2028-04-20"
+   }
+  ],
+  "trapRisks": [
+   "OPERA-01 wins only in ESR1-mutant patients with a hazard ratio near 0.6, giving a sixth-in-class drug the model values at about $94M, or $0.89 per share",
+   "A raise of $250M at $8.20 would add about 30M shares, about 29% on 104.9M diluted shares, and a miss would force a smaller raise at a lower price",
+   "OPERA-02 spend of about $200M more to approval (plus G&A of about $40M a year and a commercial build, not in the asset values) is committed while the first-line win has a 12% chance in the model",
+   "The 2036 composition patent leaves under 8 years of exclusivity from a 2028 launch unless term extension or later patents add to it",
+   "A takeout is complicated by the Novartis right of first negotiation and the pro-rata repayment of up to about $275M of ribociclib supply"
+  ],
+  "financing": "Cash, equivalents and marketable securities were $413.8M at 2026-09-30 against debt of $3.0M; Q3 operating expenses were $77.5M (R&D $67.6M, G&A $9.9M), about $65M a quarter after roughly $12M of stock compensation, which is about 6 quarters of cash. The 10-Q says cash plus the available credit facility (up to $97M undrawn, draw periods to 2027-01-31, extendable to 2027-07-31) funds the plan through mid-2028 and gives going-concern wording over the long term. The next raise is likely in 2027 after OPERA-01: $250M at $8.20 would be about 30M shares, about 29% of 104.9M diluted shares. A $200M ATM is in place; it sold 1.7M shares at $24.92 in 2026.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $489M, or $4.66 per diluted share (104.9M shares), against an $8.20 price, a gap of -43% (price above value). The market pays $307M for the pipeline above cash less debt; the model's drug values are ESR1-mutant second line $94M, ESR1 wild-type second line $39M, first line with ribociclib -$23M and OP-3136 -$32M. Value above $4.66 needs OPERA-01 to work in wild-type patients or OPERA-02 to win: a first-line hit alone adds $7.96 per share but carries a 14% chance in the model."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "palazestrant (OP-1250)",
+  "reason": "The value rests on palazestrant, which has only single-arm Phase 2 data (median progression-free survival 5.6 months in ESR1-mutant patients, n=86 overall) and a Phase 3, OPERA-01, that reads out in Q1 2027. It would be the sixth oral estrogen-receptor drug for ESR1-mutant disease, the second asset OP-3136 is Phase 1, and the research record's own estimate of peak sales for the ESR1-mutant line is about $200M.",
+  "exclusivityThrough": "2036",
+  "threats": [
+   "OPERA-01 misses or shows a hazard ratio too small to support a sixth-in-class label",
+   "Five approved rivals (Lilly's Inluriyo booked $73M in Q3 2026; the two newest, Etcamah and Veppanu, $7M and $6.6M) leave little room for a late entrant",
+   "Financing before a 2028 launch at a low share price: cash of $413.8M covers about six quarters, and the composition patent expires in 2036 before any extension"
+  ],
+  "checked": true
+ },
+ "pipelinePromise": {
+  "date": "2026-12-01",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "palazestrant-2l-esr1-mutant",
+  "drug": "palazestrant",
+  "indication": "ER-positive, HER2-negative advanced breast cancer after a CDK4/6 inhibitor, as a single agent (OPERA-01)",
+  "evidence": "There is no randomized data yet: the best evidence is a single-arm Phase 2 (n=86, 120 mg) with median progression-free survival of 4.6 months overall, 5.6 months ESR1-mutant and 7.3 months in a 49-patient second and third-line ESR1-mutant subset. A ribociclib combination Phase 1b/2 (120 mg cohort) gave 12.2 months after a prior CDK4/6 inhibitor.",
+  "vsStandard": "Cross-trial comparison with fulvestrant or an aromatase inhibitor is unreliable because the Phase 2 was single arm; randomized trials of the approved oral estrogen-receptor drugs in ESR1-mutant disease were positive (hazard ratios 0.38 to 0.62), but palazestrant's wild-type benefit in Phase 2 was modest (3.5 months).",
+  "mechanism": "Validated in ESR1-mutant disease by five approved oral estrogen-receptor drugs (elacestrant, imlunestrant, vepdegestrant, camizestrant, giredestrant), but no such drug has a wild-type label.",
+  "path": "OPERA-01 (n=510 planned, open-label, versus investigator's choice of fulvestrant or an aromatase inhibitor, primary endpoint blinded-review progression-free survival) is fully enrolled; the company guides an NDA in 2027 and approval in 2028 if it is positive.",
+  "risk": "OPERA-01 misses in ESR1-mutant patients or the hazard ratio is too small to support a sixth-in-class launch; the open-label design and undisclosed mutant cohort size add uncertainty.",
+  "provesIt": {
+   "event": "OPERA-01 Phase 3 topline (progression-free survival by blinded central review, ESR1-mutant and wild-type), guided for Q1 2027",
+   "date": "2027-03-31"
+  },
+  "_checkNote": "Corrected the peak-sales attribution (the $200M is the record's own estimate, not company guidance), replaced the unsupported 'others $7M or less' with the two reported figures, softened the claim that all five rivals won randomized trials, and noted n=510 is planned and the combination figure is the 120 mg cohort. Both grades unchanged."
+ }
+}

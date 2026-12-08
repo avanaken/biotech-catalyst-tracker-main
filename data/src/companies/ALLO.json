@@ -1,0 +1,611 @@
+{
+ "ticker": "ALLO",
+ "name": "Allogene Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "South San Francisco, California",
+ "website": "https://www.allogene.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found: the EDGAR filing list to 2026-12-07 shows only the Q3 results 8-K and 10-Q (2026-11-05/06), the CFO-retirement 8-K (2026-09-02), the CEO-succession 8-K (2026-05-28), the S-3 and ATM supplement, ownership schedules and routine forms; StockTitan headlines run to 2026-12-03. No Nasdaq deficiency notice (Item 3.01 8-K) has been filed. The Overland regional licence was terminated on 2026-05-12 (8-K).",
+ "profile": "clinical_stage",
+ "oneLiner": "Allogene develops off-the-shelf (allogeneic) CAR T cell therapies: cema-cel (CD19) in the pivotal ALPHA3 trial for first-line consolidation of MRD-positive large B-cell lymphoma, ALLO-329 (CD19/CD70) in Phase 1 for scleroderma, myositis and lupus, and ALLO-316 (CD70) for kidney cancer.",
+ "whyOnList": "At $0.66 the $228.7M market cap is 59% of $388.9M cash and investments (the market pays -$160M for the pipeline), after a 78% fall from the 13 April close of $3.06 and a 66% fall since 4 September that cell-therapy peers largely shared. The model values the three programs at -$174M and the equity at $0.59 per diluted share, 10% below the price, so the stock is cheap against cash but not against the model; the next tests are a likely Nasdaq bid-price notice about 23 December 2026 and the ALPHA3 interim EFS update guided for mid-2027.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Lymphoma",
+  "Cell therapy",
+  "Autoimmune disease"
+ ],
+ "market": {
+  "price": 0.66,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 228.7,
+  "sharesBasicM": 346.467,
+  "sharesDilutedM": 363.2,
+  "sharesNote": "Basic = 346,467,307 common shares (10-Q cover, as of 2026-11-03); price x basic = 0.66 x 346.467 = $228.7M. No pre-funded warrants and no other warrants of Allogene exist (10-Q searched; the only warrants are Allogene's holdings in Antion); no convertible notes. Options: 37,872,299 outstanding at a weighted average $5.43 (10-Q, 2026-09-30); aggregate intrinsic value was $0.38M at the 2026-09-30 close of about $1.60 and is zero at $0.66, so the treasury method adds 0 shares. RSUs: 16,707,459 outstanding (aggregate intrinsic value $26.7M at $1.60), of which 4,689,631 are performance RSUs the company does not yet consider probable; all counted in full = 16.7M (12.0M without the performance RSUs). 1.46M expected ESPP shares excluded. Diluted = 346.467 + 0 + 16.707 = 363.2M (358.5M without the performance RSUs). With RSUs counted the market cap would be 363.2 x 0.66 = $239.7M. 2026 equity financings (10-Q, 8-Ks of 2026-04-14 and 2026-06-22): public offering priced 2026-04-14 at $2.00 (87.5M shares plus the underwriters' partial option for 12.7M = 100,200,000 shares; gross $200.4M, net $187.9M; no warrants); at-the-market sales of 12,476,533 shares in the nine months for net $20.7M (about $1.66 a share), none under the June 2026 $135M prospectus supplement through 2026-09-30; ESPP and option exercises about 1.1M shares. The count went from 229,413,523 (2025-12-31) to 346,279,825 (2026-09-30), up 116.9M or 51%, and then to 346,467,307 on 2026-11-03, so no ATM sales are visible after quarter end. Authorized shares were raised from 400M to 800M on 2026-06-18 (annual meeting proposal 4). A $500M mixed shelf (S-3) was filed 2026-08-12 and went effective 2026-08-20; $135M of the ATM remains available. Nasdaq: the shares trade on the Nasdaq Global Select Market; the close first fell below $1.00 on 2026-11-10 ($0.93) and has stayed below since (19 trading days to 2026-12-07); the 30th consecutive business day is 2026-12-22. Neither the 10-Q nor EDGAR to 2026-12-07 shows a deficiency notice, and the 2026 annual meeting (five proposals: directors, pay, pay frequency, authorized shares, auditor) had no reverse-split proposal.",
+  "cashUSDm": 388.9,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings or convertible notes in the 10-Q. Operating lease liabilities of $76.9M (noncurrent $68.0M plus about $8.9M current inside accrued liabilities; weighted remaining term 6.5 years at 6.52%; cash paid $9.8M in the nine months, already inside operating expenses) are left out of debt. Interest expense of $0.4M a quarter is on the CIRM award, which is recorded inside other long-term liabilities ($12.2M): the award (up to $9.2M after the 2025 amendment) may have to be repaid or converted to a loan at the company's election at 80-100% plus interest, and carries a low-single-digit royalty on ALLO-316 net sales; not counted as debt because the repayment amount is contingent. A solar power agreement carries a termination payment of about $4.3M. Restricted cash of $10.3M is excluded from cash. Cash $388.9M = cash and equivalents $29.3M + short-term investments $263.7M + long-term investments $95.9M (10-Q balance sheet); it was $423.6M at 2026-06-30 and $258.3M at 2025-12-31. No financing after 2026-09-30 through the 10-Q cover date and EDGAR to 2026-12-07. The 10-Q says cash covers operations for at least 12 months from the filing date; no substantial-doubt (going-concern) language.",
+  "quarterlyOpexUSDm": 54.8,
+  "runwayGuidance": "Company words, Q3 release (2026-11-05): \"the Company continues to project its cash runway into 2029\"; 10-Q: \"We expect our cash runway to fund operations into the first quarter of 2029.\" 2026 guidance: \"operating expense\" of approximately $165M and GAAP operating expenses of approximately $225M including about $35M of stock compensation; these exclude any business development. RECONCILIATION: quarterly operating expenses were $46.1M, $51.6M and $54.8M (nine months $152.4M, of which stock compensation $27.7M and depreciation $8.1M), so $165M is consistent with a cash-type figure (nine months excluding stock compensation and depreciation is about $117M, leaving about $48M for Q4). The GAAP $225M is not: it implies about $73M in Q4 against $54.8M in Q3, and $165M plus $35M plus about $11M of depreciation is about $211M; the $14M to $25M difference is not explained in the release. Cash fell $34.7M in Q3 ($423.6M to $388.9M); nine-month operating cash use of $81.0M includes a $23.5M escrow return, so the underlying figure is about $105M, or about $35M a quarter. At $165M of cash-type spending less about $19M of interest income, net use is about $146M a year, or about $37M a quarter: $388.9M / $37M = about 10.5 quarters, which gives the guided first quarter of 2029. The guide therefore holds only if spending stays at the 2026 level; the 10-Q says expenses will keep rising (hiring, manufacturing restart, BLA readiness, commercial preparation) and the guide excludes the EUR 60M Servier and $30-60M Pfizer regulatory milestones that fall due around filing and approval (2028-29). It ends about six months after the mid-2028 primary analysis and before a launch, so it is credible for ALPHA3 but not for the launch.",
+  "ltmRevenueUSDm": 4.6,
+  "consensusPriceTargetUSD": 9.0,
+  "analystRatingSummary": "12 analysts, consensus Strong Buy; mean target $9.00 (stockanalysis.com, checked 2026-12-07; a search snippet cited a $8.30 mean, not opened); the target is about 13 times the $0.66 price and stale; individual analyst actions not opened."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. About 3% of Overland Therapeutics (after the 2026-05-12 termination of the regional licence) and the Antion equity are carried at zero (10-Q); royalty rights from Overland ended with the licence; Roche (Notch) may owe up to $30M of capped sharing and low single-digit royalties only if it out-licenses released targets; not valued. Obligations NOT in the asset lines: corporate G&A of about $13M a quarter ($4.2M of it stock compensation), the Natera MRD assay commitment (about $37.3M in total), the MD Anderson commitment ($6.0M left), and Servier sales milestones (EUR 80M) and Pfizer sales milestones ($325M per target), whose thresholds are not disclosed.",
+ "thesis": {
+  "bull": [
+   "ALPHA3 is a randomized pivotal trial with RMAT and Fast Track, and the first 24 patients showed Day-45 MRD negativity of 58.3% versus 16.7% with no CRS, ICANS or graft-versus-host disease; a positive EFS result would make cema-cel the first off-the-shelf CAR T and the first consolidation therapy in MRD-positive LBCL.",
+   "Cash of $388.9M exceeds the $228.7M market cap, so the market pays less than zero for the enterprise (market cap minus cash is about -$160M) and the company guides runway into the first quarter of 2029, past the mid-2027 interim and the mid-2028 primary EFS analyses.",
+   "ALLO-329 produced skin-score improvement in 8 of 10 scleroderma patients with no dose-limiting toxicities, including with no chemotherapy, and has Fast Track in three indications; ALLO-316 and the preclinical DLL3/CD70 and BCMA/CD70 CARs add optionality.",
+   "Outpatient delivery (10 of 12 patients, one-third of infusions at community centres) addresses the main barrier to autologous CAR T use."
+  ],
+  "bear": [
+   "The mid-2027 'interim EFS analysis' may stay blinded or return only a continue recommendation, and the primary EFS analysis (mid-2028) falls outside the 31 May 2028 window; the evidence so far is a 24-patient MRD surrogate that the company itself says regulators do not accept as a surrogate for LBCL.",
+   "Autologous LBCL CAR T sales are shrinking (Yescarta $294M in Q3 2026, down 16%; Gilead cell therapy down 18%) and bispecific antibodies are spreading, so a first-line consolidation product with a required MRD companion test faces a hard commercial case even if EFS is positive.",
+   "Cash use is about $146M a year net of interest and the guided runway ends in the first quarter of 2029, before a launch; the share price is below $1 with a $135M ATM and a $500M shelf, so any raise is heavily dilutive (2026 already added 116.9M shares, 51% of the year-start count, and the April offering at $2.00 is 3 times the current price).",
+   "Allogene owes Servier royalties (low tens to mid-teen percent in the US, 10% ex-US) and Pfizer a single-digit royalty on cema-cel, and depends on Cellectis for a raw material and on Cellectis's own TALEN licences (an arbitration with the licensor LTC/Thermo Fisher is open); leadership turnover (CEO change 2026-06-30, CFO retired 2026-11-06, CMO interim)."
+  ],
+  "keyDebate": "Will ALPHA3 show an EFS benefit large enough to make an allogeneic CAR T a standard first-line consolidation, and can Allogene hold its $389M cash through to the answer when the market values the whole company below its cash and the guided runway ends in early 2029?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "dateLabel": "12 Dec 2026 (ASH)",
+   "certainty": "fixed",
+   "event": "Natera-hosted ALPHA3 trial showcase at ASH, New Orleans (design and rationale only, no efficacy data)",
+   "assetId": "cema-cel-1l-mrd-positive-lbcl-consolidation",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "No data expected; enrolment and site-activation commentary only",
+   "sourceUrl": "https://www.stocktitan.net/news/ALLO/allogene-therapeutics-to-host-events-at-american-society-of-33l30su0onws.html"
+  },
+  {
+   "date": "2026-12-13",
+   "windowEnd": "2026-12-13",
+   "dateLabel": "13 Dec 2026 (ASH)",
+   "certainty": "fixed",
+   "event": "Allogene investor and physician event 'CAR T for Real Life' at ASH plus a 152-physician survey abstract in Blood",
+   "assetId": "cema-cel-1l-mrd-positive-lbcl-consolidation",
+   "type": "Company event",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "Physician willingness to use MRD-guided consolidation in community settings; no clinical results are announced",
+   "sourceUrl": "https://www.stocktitan.net/news/ALLO/allogene-therapeutics-to-host-events-at-american-society-of-33l30su0onws.html"
+  },
+  {
+   "date": "2026-12-22",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "about 22-23 Dec 2026",
+   "certainty": "estimated",
+   "event": "Nasdaq minimum-bid deficiency notice expected if closes stay below $1.00: first close below $1 was 2026-11-10 and the 30th consecutive business day is 2026-12-22 (Nasdaq counts the closing bid); the notice would give 180 calendar days, to about 2027-06-21",
+   "assetId": "",
+   "type": "Listing",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Price back above $1.00 for 10 consecutive business days, or a reverse-split plan; a notice by itself is expected and carries no delisting",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm"
+  },
+  {
+   "date": "2027-03-11",
+   "windowEnd": "2027-03-25",
+   "dateLabel": "Mar 2027",
+   "certainty": "estimated",
+   "event": "FY2026 results and 10-K with 2027 spending guidance and runway update (prior year 10-K filed 2026-03-12)",
+   "assetId": "",
+   "type": "Earnings",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Runway reaffirmed into 2029 with 2027 operating expense guided at or below about $165M",
+   "sourceUrl": "https://www.stocktitan.net/news/ALLO/allogene-therapeutics-reports-third-quarter-2026-financial-results-r5nxnwir5ar4.html"
+  },
+  {
+   "date": "2027-05-06",
+   "windowEnd": "2027-05-14",
+   "dateLabel": "May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results and 10-Q (prior year 2026-05-13): burn against the guided $165M cash-type spending and any financing",
+   "assetId": "",
+   "type": "Earnings",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "Quarterly cash use at or below about $37M and no new equity sale",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026034585/allo-20260331.htm"
+  },
+  {
+   "date": "2027-06-21",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "about 21 Jun 2027",
+   "certainty": "estimated",
+   "event": "End of the first 180-day Nasdaq bid-price cure period if a notice arrives about 2026-12-23; a reverse split needs a stockholder vote (the 2026 meeting was 2026-06-18, so a 2027 proxy would carry it) or a transfer to the Capital Market for a second period",
+   "assetId": "",
+   "type": "Listing",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Compliance regained, or a reverse split or second period granted, without a distressed equity raise",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "mid-2027",
+   "certainty": "guided",
+   "event": "ALPHA3 interim EFS analysis / next clinical update (DSMB-overseen; company may stay blinded and disclosure may be limited)",
+   "assetId": "cema-cel-1l-mrd-positive-lbcl-consolidation",
+   "type": "Phase 3 interim",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Interim EFS analysis crosses its efficacy boundary, or the company reports a clear EFS signal with MRD clearance holding; a plain 'continue' recommendation is neutral and the company may stay blinded",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Next ALLO-329 RESOLUTION data update (more scleroderma patients, myositis, lupus; Phase 2 regimen selection)",
+   "assetId": "allo-329-autoimmune-disease",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Skin-score or disease-activity improvement reproduced in 20 or more patients with durability beyond 12 months and no new serious safety signal; first lupus or myositis responses",
+   "sourceUrl": "https://www.stocktitan.net/news/ALLO/allogene-therapeutics-reports-first-clinical-data-from-phase-1-b4hlej4fy6sb.html"
+  },
+  {
+   "date": "2027-07-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "estimated",
+   "event": "Equity raise from the $135M ATM or the $500M shelf (estimate: likely around or after the mid-2027 ALPHA3 update; cash would be about $280M by mid-2027 at the current burn)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "A raise priced above $1.00 after a positive interim update; a raise at the current price would add about 1 share for every 3 outstanding per $230M",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "end of 2027",
+   "certainty": "guided",
+   "event": "ALPHA3 enrolment of the randomized MRD-positive portion complete (about 220 patients)",
+   "assetId": "cema-cel-1l-mrd-positive-lbcl-consolidation",
+   "type": "Enrollment",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Enrolment completed on schedule, which keeps the primary EFS analysis in mid-2028",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "undated",
+   "certainty": "estimated",
+   "event": "ALLO-316 partnership or start of a funded registration trial (company 'actively exploring' partnerships; no date given)",
+   "assetId": "allo-316-clear-cell-renal-cell-carcinoma",
+   "type": "Partnering",
+   "importance": "low",
+   "posPct": 25,
+   "winLooksLike": "A partner pays upfront cash and funds the registration trial",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "cema-cel-1l-mrd-positive-lbcl-consolidation",
+   "drug": "cemacabtagene ansegedleucel (cema-cel)",
+   "brand": "none (not approved)",
+   "codes": "ALLO-501A",
+   "indication": "First-line consolidation for MRD-positive large B-cell lymphoma in remission after first-line chemoimmunotherapy (ALPHA3)",
+   "modality": "cell or gene therapy",
+   "target": "CD19",
+   "mechanism": "CD19-directed allogeneic CAR T cell therapy",
+   "stage": "Phase 3",
+   "stageDetail": "ALPHA3 (NCT06500273) is a randomized, open-label pivotal Phase 2 trial of about 220 MRD-positive patients, cema-cel after fludarabine-cyclophosphamide versus observation; futility analysis (first 24 patients) reported 2026-04-13; RMAT and Fast Track granted July 2026; company guides the next clinical update (interim EFS analysis, DSMB-overseen) to mid-2027, enrolment of the randomized portion complete by end of 2027 and the primary EFS analysis in mid-2028 (Q3 release and 10-Q, 2026-11-05/06); FDA discussions on eligibility, MRD assays and protocol amendments continue.",
+   "designations": "RMAT and Fast Track (July 2026) for ALPHA3 first-line consolidation (10-Q). An MRD companion diagnostic (Natera CLARITY, formerly Foresight) is expected to be required.",
+   "rights": "Allogene holds cema-cel (CD19) rights in the US, EU and UK under the Servier licence, which sublicenses Cellectis TALEN technology; no partner funds or shares the programme. Royalties owed: Servier tiered US royalties from the low tens to the mid-teen percent and 10% ex-US; Pfizer single-digit percent royalties on products covered by the 2018 asset contribution agreement (for 12 years from first sale in a country or the last patent claim). The Cellectis royalty on cema-cel is paid by Servier under the Servier-Cellectis agreement, not by Allogene, unless Servier's rights are assigned to Allogene (then Servier's US tiers fall by 10% and its ex-US royalty ends, and Allogene assumes the Cellectis royalty). Milestones owed: Servier EUR 60M for the first indication (EUR 20M was held in escrow and returned 2026-02-13), EUR 50M for a second indication and up to EUR 80M of sales milestones; Pfizer regulatory milestones of $30M or $60M by target (US and EU) and $325M per target on sales. China and Japan are not licensed (Servier option). The Overland regional licence ended 2026-05-12. Risk: Thermo Fisher's LTC unit claims to have terminated its TALEN licences to Cellectis (arbitration open; Allogene is not a party).",
+   "econType": "owned",
+   "netMarginPct": 28,
+   "econNote": "Wholly owned cell therapy, benchmark 35-50 before royalties, taken at 45 (an off-the-shelf product removes patient-specific manufacturing delay but still needs a hospital-based centre-by-centre launch, an MRD companion test and a first-of-kind label). Royalties: Servier about 13% in the US and 10% ex-US, about 12% blended on a roughly 75/25 US/ex-US split; Pfizer single-digit, taken at about 5%; total about 17% of sales. The Cellectis royalty is not applied (Servier bears it). 45 - 12 - 5 = 28. Corporate G&A (about $35M a year of cash) is not in any asset line. Remaining development cost of $280M = about $245M of cema-cel research and development to a late-2029 approval (Q3 2026 external cost $14.0M plus an assumed 60% of internal research and development, less non-cash items, about $85M a year for about 2.9 years) plus about $35M of probability-weighted milestones (Servier EUR 60M and Pfizer $30-60M, paid only on success, at 30%). Remaining development cost of $280M = about $245M of cema-cel research and development to a late-2029 approval (Q3 2026 external cost $14.0M plus an assumed 60% of internal research and development, less non-cash items, about $85M a year for about 2.9 years) plus about $35M of probability-weighted milestones (Servier EUR 60M and Pfizer $30-60M, paid only on success, at 30%).",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Own estimate, patients x penetration x net price; no analyst peak-sales figure found (an aggregator cites total revenue of $618M in 2030 and $1,485M in 2032, not opened or verified). Assumptions (not sourced unless stated): about 30% of treated first-line LBCL patients relapse (10-K); about 25,000 US patients a year receive first-line therapy, about 70% reach remission and about 17% of those are MRD-positive = about 3,000 US eligible; 30% treated x about $380,000 net = about $340M; EU and UK about 3,500 eligible x 15% x about $200,000 = about $105M; plus modest later growth (transformed follicular and marginal-zone subtypes were added to ALPHA3) = about $500M. Scale check from company reports: Yescarta, the largest LBCL CAR T, sold $294M in Q3 2026 (down 16%; $973M in nine months, down 14%) and Breyanzi $526M in Q3 2026 (up 46%, all indications, BMS 8-K); one new consolidation indication needing an MRD test is unlikely to out-sell either, so $500M (about 45% of Yescarta's annual run-rate) is the ceiling case, not the base.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.0,
+   "yearsToPeak": 6,
+   "loeYear": 2041.9,
+   "loeBasis": "Biologic: 12 years of US regulatory exclusivity from a first approval assumed at about late 2029 (primary EFS analysis mid-2028, BLA about the end of 2028, priority review under RMAT, companion diagnostic approved together) = about 2041.9. Patent expiry dates for cema-cel were not found in the filings opened.",
+   "remainingDevCostUSDm": 280,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 50,
+   "posRationale": "Base 50 (Phase 3 to approval; oncology Phase 1 base 5% is not the relevant stage). Up: randomized design against observation; Day-45 MRD negativity 58.3% (7/12) versus 16.7% (2/12) with a 97.7% median ctDNA fall versus a 26.6% rise (company release 2026-04-13), above the company's 25-30 point benchmark; no CRS, ICANS or graft-versus-host disease; RMAT and Fast Track in July 2026. Down: the 24-patient interim measured MRD clearance, not event-free survival, and the cema-cel arm had more adverse baseline features by chance, so the true effect is uncertain either way; the trial's statistical assumptions (hazard ratio, events) are not disclosed; open-label; a first-of-kind consolidation setting with no precedent label; FDA is still engaged on eligibility and MRD assay questions and requires a companion diagnostic; a Grade 5 adenovirus death occurred earlier with ALLO-647 lymphodepletion (that arm was dropped); the mid-2027 update may be limited by the DSMB and may not unblind EFS. Net 30 to approval. posNext 40 is the chance that the mid-2027 interim EFS analysis is disclosed as meeting its efficacy boundary or giving a clearly positive signal; the company says it may stay blinded and any update may be limited.",
+   "keyTrial": "ALPHA3 (NCT06500273), pivotal randomized Phase 2 (company) / Phase 2 (registry), open-label, n about 220 MRD-positive randomized patients (registry lists 250; plus about 140 MRD-negative observational patients added by amendment), cema-cel after fludarabine-cyclophosphamide versus observation, primary endpoint event-free survival; registry primary completion 2027-12.",
+   "efficacy": "Interim futility analysis (first 24 randomized patients, 12 per arm, cutoff when the 24th completed Day 45): MRD negativity at Day 45 58.3% (7/12) with cema-cel versus 16.7% (2/12) with observation (difference 41.6 points); median ctDNA change -97.7% versus +26.6%. EFS, PFS and OS remain blinded. Earlier single-arm ALPHA2 R/R LBCL data (10-K 2025): complete response rate 100% (6/6) with tumour burden below 1000 mm2 and 82% (9/11) with normal LDH.",
+   "safety": "Interim (n=12 per arm): no CRS, ICANS or graft-versus-host disease; no treatment-related serious adverse events; infections 2 (16.7%) in each arm, all low grade; other neurologic events 6 (50%) versus 1 (8%), all low grade; 10 of 12 cema-cel patients managed as outpatients; one-third of infusions at community centres. Earlier lymphodepletion with ALLO-647 produced a Grade 5 event (disseminated adenovirus with hepatic failure, Day 54, judged unrelated to cema-cel); the ALLO-647 arm was terminated and none of the open trials use it.",
+   "evidenceGaps": "No EFS data; hazard ratio, event counts and alpha are not disclosed; the 24-patient MRD readout is a surrogate whose link to EFS in this setting is unproven; MRD-positive prevalence and the natural history of untreated MRD-positive patients are not shown; durability of allogeneic cell persistence; cost and price of an allogeneic product not set; the registry (n=250) and the 10-Q (about 220) differ.",
+   "nextCatalyst": "Interim EFS analysis / next ALPHA3 clinical update, guided mid-2027 (scope depends on DSMB and FDA); enrolment complete by end of 2027; primary EFS analysis mid-2028 (after the 31 May 2028 window).",
+   "competition": "Cema-cel would be the first consolidation therapy for MRD-positive patients, so it competes less with approved CAR T drugs than with watchful waiting, and later with Yescarta, Breyanzi and Kymriah at relapse and with bispecific antibodies (epcoritamab, glofitamab) in relapsed disease, which are cheaper and ready off the shelf. Actual autologous LBCL CAR T sales are flat to falling (Yescarta $294M in Q3 2026, down 16%; Gilead total cell therapy down 18%), and Breyanzi growth ($526M in Q3 2026, +46%) comes from several indications, which limits peak sales for a single new consolidation indication to well under $1B.",
+   "categoryId": "",
+   "categoryName": "Large B-cell lymphoma: first-line consolidation and CAR T",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Yescarta/axicabtagene ciloleucel (Gilead/Kite; Q3 2026 sales $294M, down from $349M); Breyanzi/lisocabtagene maraleucel (Bristol Myers Squibb; Q3 2026 sales $526M, up 46%, all indications, per BMS 8-K); Kymriah/tisagenlecleucel (Novartis); Columvi/glofitamab and Epkinly/epcoritamab (bispecific antibodies, later lines); Polivy plus R-CHP (Roche, first-line standard of care); cema-cel (Allogene, first-line MRD-positive consolidation, only drug in this setting)",
+   "risks": [
+    "EFS benefit smaller than the 50% reduction the trial is powered for, or no EFS benefit despite MRD clearance",
+    "FDA requires longer follow-up or a different MRD assay or companion diagnostic, delaying BLA",
+    "Cash of $389M funds ALPHA3 to the primary analysis but not a launch; a financing at a $0.66 share price would be heavily dilutive",
+    "Supply and rights dependence on Cellectis (strategic shift announced September 2026) and Servier"
+   ],
+   "sources": [
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm",
+     "date": "2026-11-06"
+    },
+    {
+     "name": "Allogene ALPHA3 interim futility analysis release (via Finviz)",
+     "url": "https://finviz.com/news/343988/allogene-therapeutics-reports-interim-futility-analysis-from-pivotal-alpha3-trial-showing-583-mrd-clearance-with-cemacabtagene-ansegedleucel-cema-cel-vs-167-in-observation-arm-in-first-line-consolidation-lbcl",
+     "date": "2026-04-13"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06500273 (ALPHA3)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06500273",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Form 10-K for 2025 (licence terms, ALPHA3 design)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/allo-20251231.htm",
+     "date": "2026-03-12"
+    },
+    {
+     "name": "Gilead Q3 2026 results (Yescarta, Tecartus)",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results",
+     "date": "2026-10-29"
+    },
+    {
+     "name": "Bristol Myers Squibb Q3 2026 results 8-K (Breyanzi $526M)",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/a2026q3ex991-filing.htm",
+     "date": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "id": "allo-329-autoimmune-disease",
+   "drug": "ALLO-329",
+   "brand": "none (not approved)",
+   "codes": "ALLO-329",
+   "indication": "Autoimmune disease: systemic sclerosis (scleroderma), idiopathic inflammatory myopathy (myositis) and systemic lupus erythematosus including lupus nephritis",
+   "modality": "cell or gene therapy",
+   "target": "CD19 and CD70",
+   "mechanism": "Dual CD19/CD70 allogeneic CAR T cell therapy",
+   "stage": "Phase 1",
+   "stageDetail": "RESOLUTION (NCT07085104) Phase 1 dose escalation recruiting since 2025-11-13; first data 2026-11-09 (data cutoff 2026-09-21): 18 patients through the 28-day DLT period, 10 with skin-predominant scleroderma analysed for efficacy; next readout guided for 2027.",
+   "designations": "FDA Fast Track for lupus, myositis and scleroderma (April 2025).",
+   "rights": "Wholly owned worldwide; no partner. The Cellectis agreement covers oncologic uses and CD70 is a listed Allogene Target, and the Servier and Pfizer agreements bear on CD19 products; whether any royalty applies in autoimmune use was not confirmed. ALLO-329 is made with CRISPR editing.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "Wholly owned cell therapy, benchmark 35-50 before royalties, taken at 45 for an off-the-shelf product, less assumed combined licensor royalties of about 10% (Cellectis high-single-digit and Pfizer single-digit rates are disclosed; whether they bind in autoimmune use is unconfirmed) = 35.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "Own estimate, no consensus found: scleroderma, myositis and lupus are large prevalent populations (10-K: about 100,000 systemic sclerosis, 70,000 myositis and 330,000 lupus cases in the US) but a one-time cell therapy would be used only in severe, refractory disease; assumed about 3,000 treated patients a year at peak, US and ex-US combined, x about $150,000 net = about $450M. Autoimmune CAR T has no approved product and no pivotal precedent in scleroderma, so the figure is a ceiling case.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 6,
+   "loeYear": 2045.5,
+   "loeBasis": "Biologic: 12 years from an assumed first approval at about 2033 (Phase 1 dose escalation to 2028, then Phase 2 and a pivotal trial); patent expiry not found.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 11,
+   "posRationale": "Base 11 (autoimmune, Phase 1 to approval). Up: 8 of 10 skin-predominant scleroderma patients had a 5-point or greater fall in modified Rodnan skin score (mRSS) by Day 14 onward, including with no lymphodepletion; 9 of 10 off background immunosuppression; no dose-limiting toxicities, no Grade 3 or higher CRS, no ICANS; Fast Track in all three indications; CAR T in autoimmune disease has strong class precedent in early reports. Down: 10 evaluable patients, no control arm, no complete responses reported, follow-up short (longest off-treatment interval over 8 months); mRSS can fluctuate; allogeneic persistence unproven; none of the other indications has efficacy data yet; the company needs cash for a Phase 2 and pivotal programme. Net 6 (cut from 7 because the 10-patient, uncontrolled dataset also arrives in a class with a fatal-event safety signal: Novartis paused eight autoimmune CAR T trials in August 2026 after IEC-HS cases, per a 2026-09-02 trade report). posNext 45 is the chance the 2027 update confirms durable benefit across more patients and indications.",
+   "keyTrial": "RESOLUTION (NCT07085104), Phase 1, non-randomized 3+3 dose escalation, n=66 planned, three lymphodepletion arms (none, cyclophosphamide, fludarabine plus cyclophosphamide), single dose 20-320 million cells; primary endpoint dose-limiting toxicity; registry primary completion 2028-02.",
+   "efficacy": "ACR Convergence release 2026-11-09, 10 skin-predominant scleroderma patients: 8 of 10 with mRSS improvement of at least 5 points maintained, several with falls of 10 or more; improvement from Day 14 at all three dose levels and all lymphodepletion approaches; 4 patients with total mRSS below 10; 9 of 10 off immunosuppression. No complete responses reported. Other patients treated: 4 myositis, 2 lupus, 2 non-skin-predominant scleroderma, results not yet shown.",
+   "safety": "N=18: any-grade adverse events 100%, Grade 3 or higher 3 (16.7%, all in the cyclophosphamide arm); serious events 6 (33.3%); CRS 4 (22.2%: three Grade 1, one Grade 2); no ICANS, no IEC-HS, no graft-versus-host disease, no dose-limiting toxicities; infections 3 (16.7%, none Grade 3 or higher); prolonged Grade 3 or higher cytopenia 1 (5.6%).",
+   "evidenceGaps": "Small, uncontrolled, short follow-up; B-cell depletion values not given; no data in lupus or myositis yet; dose and conditioning regimen for Phase 2 not chosen; durability beyond about 8 months unknown.",
+   "nextCatalyst": "Next RESOLUTION data update guided for 2027 (meeting not named); Phase 2 regimen selection from the dose-escalation data.",
+   "competition": "Autologous CD19 CAR T cell therapies (academic and company programmes), T-cell engagers and in vivo CAR T approaches are all in early autoimmune development; approved scleroderma treatments are limited to immunosuppressants and ILD-directed agents. ALLO-329 differs by being off-the-shelf with an option to avoid chemotherapy lymphodepletion, but no head-to-head data exist. Novartis (rap-cel) paused eight autoimmune trials from 2026-08-24 after three IEC-HS cases with fatal complications and Bristol Myers paused enrolment in its zola-cel autoimmune trials (trade report 2026-09-02); ALLO-329's 18 patients had no IEC-HS.",
+   "categoryId": "",
+   "categoryName": "Autoimmune disease: CAR T cell therapy (scleroderma, myositis, lupus)",
+   "categoryArea": "Autoimmune",
+   "categoryComparators": "Autologous CD19 CAR T programmes (Kyverna KYV-101, Cabaletta rese-cel, BMS CD19 NEX-T), other allogeneic CD19 CAR T programmes (Fate, Caribou, Sana), CD19 T-cell engagers; approved comparators in lupus (Benlysta, Saphnelo, Gazyva) and scleroderma (nintedanib, tocilizumab) - names from general knowledge, not opened this session",
+   "risks": [
+    "Responses fade or are not reproduced in more patients, lupus or myositis",
+    "Lymphodepletion-free regimen proves less effective than chemotherapy conditioning",
+    "Phase 2 and pivotal funding is not covered by cash while ALPHA3 absorbs it",
+    "Class safety signals (infections, cytopenia, IEC-HS) as dose and patient numbers rise",
+    "Autoimmune CAR T class safety events (IEC-HS) could slow regulators or enrolment"
+   ],
+   "sources": [
+    {
+     "name": "Allogene ALLO-329 first clinical data release (ACR Convergence)",
+     "url": "https://www.stocktitan.net/news/ALLO/allogene-therapeutics-reports-first-clinical-data-from-phase-1-b4hlej4fy6sb.html",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07085104 (RESOLUTION)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07085104",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm",
+     "date": "2026-11-06"
+    },
+    {
+     "name": "Pharma Executive: Novartis, Bristol Myers pause autoimmune CAR-T trials",
+     "url": "https://www.pharmexec.com/view/novartis-bristol-myers-pause-autoimmune-cart-trials-safety-concerns",
+     "date": "2026-09-02"
+    }
+   ]
+  },
+  {
+   "id": "allo-316-clear-cell-renal-cell-carcinoma",
+   "drug": "ALLO-316",
+   "brand": "none (not approved)",
+   "codes": "ALLO-316",
+   "indication": "Advanced or metastatic clear cell renal cell carcinoma, after prior immunotherapy and targeted therapy",
+   "modality": "cell or gene therapy",
+   "target": "CD70",
+   "mechanism": "CD70-directed allogeneic CAR T cell therapy",
+   "stage": "Phase 1",
+   "stageDetail": "TRAVERSE (NCT04696731) Phase 1b expansion fully enrolled (20 treated at 80 million cells); registry status active, not recruiting; JCO publication 2026-07-14 (cutoff 2025-11-03); company reports alignment with FDA on a registration trial design (RMAT meeting July 2025) but has not started it and is exploring partnerships.",
+   "designations": "RMAT (October 2024).",
+   "rights": "Wholly owned; licensed technology from Cellectis (CD70 is a listed Allogene Target: high-single-digit royalties and milestones under the Cellectis agreement, up to $2.8B aggregate across targets). The CIRM award (up to $9.2M for the Phase 1b study) carries a low-single-digit royalty on net sales capped at nine times the award, and may require repayment or conversion to a loan at the company's election. No partner at present.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "Wholly owned oncology cell therapy: benchmark 35-50 before royalties, taken at 45, less Cellectis high-single-digit royalties (CD70 is a listed Allogene Target; about 8%) and the CIRM low-single-digit royalty (about 2%, capped at nine times the award, about $83M) = 35. Pfizer and other licensor royalties are not applied because Servier and Pfizer terms bear on CD19 products.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "Own estimate: about 80,000 new US kidney cancer cases a year (10-K, 2023 ACS figure), about 70% clear cell and about 25% of those reaching a post-immunotherapy, post-TKI line = about 3,500 candidates a year in the US; CD70 high expression (TPS 50% or more) in 80% of the Phase 1b subset (16 of 20) = about 2,800; assumed 8% share x about $350,000 = about $80M US, plus ex-US and growth = about $200M at best. A confirmed ORR of 25% with IEC-HS in 36% of patients is low for a one-time cell therapy against approved options, which caps the share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034.0,
+   "yearsToPeak": 6,
+   "loeYear": 2046.0,
+   "loeBasis": "Biologic: 12 years from an assumed first approval at about 2033 (registration trial not started, no partner); patent expiry not found.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 25,
+   "posApprovalPct": 3,
+   "posBaseRatePct": 5,
+   "posRationale": "Base 5 (oncology, Phase 1 to approval). Up: RMAT and reported FDA alignment on a registration design; durable responders (no progression among responders after at least 8 months). Down: confirmed ORR 25.0% (5 of 20) in Phase 1b, 31.3% (5 of 16) in CD70-high, none in CD70-low; IEC-HS in 8 of 22 (36.4%) with 2 at Grade 3 or higher; CRS 68.2%; no registrational trial started; no partner; funding is directed to cema-cel and ALLO-329. Net 3. posNext 25 is the chance that a partnership or a funded registration trial is announced in the window.",
+   "keyTrial": "TRAVERSE (NCT04696731), Phase 1/1b, single arm, n=120 planned on the registry (20 treated in the Phase 1b expansion), ALLO-316 80 million cells after fludarabine-cyclophosphamide; registry primary completion 2030-01.",
+   "efficacy": "Phase 1b (JCO 2026-07-14; cutoff 2025-11-03): confirmed ORR 25.0% (5 of 20; 95% CI 8.7-49.1%); 31.3% (5 of 16; CI 11.0-58.7%) in CD70 TPS 50% or higher; 7 of 20 (35%) with more than 30% target-lesion shrinkage; no responses in 4 patients with CD70 TPS below 50%; median duration of response not estimable (CI 6.9 months to not estimable); median overall survival 15.2 months overall.",
+   "safety": "Phase 1b safety population (n=22): IEC-HS 8 (36.4%), Grade 3 or higher 2 (9.1%), no Grade 5; CRS 68.2%, none Grade 3 or higher; ICANS 18.2%, none Grade 3 or higher; no graft-versus-host disease; no Grade 5 treatment-related events. A diagnostic and treatment algorithm reportedly controlled IEC-HS in the last 20 patients.",
+   "evidenceGaps": "Single arm, n=20; low ORR; no comparator to approved immunotherapy and targeted agents; the SITC 2026-11-05 presentation numbers were not in the release opened; no registrational trial is running and its timing and funding are not stated.",
+   "nextCatalyst": "Partnership or start of a registration trial: undated; the company says it is 'actively exploring strategic opportunities, including potential partnerships' (10-Q).",
+   "competition": "Second- and later-line clear cell kidney cancer already has approved checkpoint inhibitor combinations, VEGF-receptor inhibitors, belzutifan and cabozantinib; other CD70-directed CAR T and antibody programmes exist (for example Cellectis-origin and academic CD70 CAR T). A 25% response rate with severe inflammatory events would not displace these on current data.",
+   "categoryId": "",
+   "categoryName": "Clear cell renal cell carcinoma: later-line cell therapy",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Belzutifan/Welireg (Merck); cabozantinib/Cabometyx (Exelixis); axitinib/Inlyta (Pfizer); lenvatinib/Lenvima (Eisai); nivolumab/Opdivo and ipilimumab/Yervoy (Bristol Myers Squibb); pembrolizumab/Keytruda (Merck) - names from general knowledge, not opened this session",
+   "risks": [
+    "No registration trial or partner; the programme may stay unfunded",
+    "Low response rate and IEC-HS rate versus approved options",
+    "Cellectis royalty and supply dependency"
+   ],
+   "sources": [
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm",
+     "date": "2026-11-06"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04696731 (TRAVERSE)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT04696731",
+     "date": "2026-11-24"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm",
+   "date": "2026-11-06"
+  },
+  {
+   "name": "Allogene Q3 2026 results press release",
+   "url": "https://www.stocktitan.net/news/ALLO/allogene-therapeutics-reports-third-quarter-2026-financial-results-r5nxnwir5ar4.html",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "Form 10-K for 2025 (licence terms, ALPHA3 design)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/allo-20251231.htm",
+   "date": "2026-03-12"
+  },
+  {
+   "name": "Allogene ALPHA3 interim futility analysis release (via Finviz)",
+   "url": "https://finviz.com/news/343988/allogene-therapeutics-reports-interim-futility-analysis-from-pivotal-alpha3-trial-showing-583-mrd-clearance-with-cemacabtagene-ansegedleucel-cema-cel-vs-167-in-observation-arm-in-first-line-consolidation-lbcl",
+   "date": "2026-04-13"
+  },
+  {
+   "name": "Allogene ALLO-329 first clinical data release (ACR Convergence)",
+   "url": "https://www.stocktitan.net/news/ALLO/allogene-therapeutics-reports-first-clinical-data-from-phase-1-b4hlej4fy6sb.html",
+   "date": "2026-11-09"
+  },
+  {
+   "name": "Allogene ASH 2026 events release",
+   "url": "https://www.stocktitan.net/news/ALLO/allogene-therapeutics-to-host-events-at-american-society-of-33l30su0onws.html",
+   "date": "2026-11-20"
+  },
+  {
+   "name": "Form 8-K, Overland licence termination and Q1 results",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026034583/allo-20260512.htm",
+   "date": "2026-05-13"
+  },
+  {
+   "name": "Form 8-K, annual meeting results and ATM prospectus supplement ($135M)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026044618/allo-20260618.htm",
+   "date": "2026-06-22"
+  },
+  {
+   "name": "Form S-3 shelf registration ($500M)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026056232/s-3xallogene.htm",
+   "date": "2026-08-12"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06500273 (ALPHA3)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06500273",
+   "date": "2026-12-07"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04696731 (TRAVERSE)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04696731",
+   "date": "2026-11-24"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07085104 (RESOLUTION)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07085104",
+   "date": "2026-11-30"
+  },
+  {
+   "name": "Gilead Q3 2026 results (Yescarta, Tecartus)",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results",
+   "date": "2026-10-29"
+  },
+  {
+   "name": "Yahoo Finance daily price history for ALLO (closes, 52-week range)",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/ALLO",
+   "date": "2026-12-07"
+  },
+  {
+   "name": "stockanalysis.com ALLO price history and overview",
+   "url": "https://stockanalysis.com/stocks/allo/history/",
+   "date": "2026-12-07"
+  },
+  {
+   "name": "SEC EDGAR filing index for CIK 1737287",
+   "url": "https://data.sec.gov/submissions/CIK0001737287.json",
+   "date": "2026-12-07"
+  },
+  {
+   "name": "Form 10-Q for the quarter ended 2026-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026056213/allo-20260630.htm",
+   "date": "2026-08-12"
+  },
+  {
+   "name": "Form 8-K, offering priced 2026-04-14 (87.5M shares at $2.00, 100.2M after option)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737287/000119312526157140/d283634d8k.htm",
+   "date": "2026-04-15"
+  },
+  {
+   "name": "Form 8-K, CEO succession",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737287/000119312526245484/d65280d8k.htm",
+   "date": "2026-05-28"
+  },
+  {
+   "name": "Form 8-K, CFO retirement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737287/000119312526379423/d522964d8k.htm",
+   "date": "2026-09-02"
+  },
+  {
+   "name": "Schedule 13D/A (TPG sale of 18,716,306 shares at $1.55 on 2026-09-28)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737287/000199937126021654/primary_doc.xml",
+   "date": "2026-09-30"
+  },
+  {
+   "name": "Pharma Executive: Novartis, Bristol Myers pause autoimmune CAR-T trials",
+   "url": "https://www.pharmexec.com/view/novartis-bristol-myers-pause-autoimmune-cart-trials-safety-concerns",
+   "date": "2026-09-02"
+  },
+  {
+   "name": "Bristol Myers Squibb Q3 2026 results 8-K (Breyanzi $526M)",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/a2026q3ex991-filing.htm",
+   "date": "2026-10-29"
+  },
+  {
+   "name": "StockTitan ALLO news list to 2026-12-03",
+   "url": "https://www.stocktitan.net/news/ALLO/",
+   "date": "2026-12-07"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION (pages opened 2026-12-07): Form 10-Q for 2026-09-30 (cover share count, balance sheet, income statement, equity roll-forward, cash flow, option and RSU tables, financing notes, MD&A pipeline and licence sections, risk factors on ALPHA3 interim EFS disclosure); Form 10-K for 2025 (licence terms, ALPHA3 design, market sizes); Q3 2026 release (via StockTitan); 8-Ks of 2026-05-13 (Overland termination) and 2026-06-22 (annual meeting, $135M ATM); S-3 of 2026-08-12 ($500M); ALPHA3 futility release of 2026-04-13 (via Finviz); ALLO-329 data release of 2026-11-09; ASH events release of 2026-11-20; ClinicalTrials.gov records for NCT06500273, NCT04696731, NCT07085104 (and a sponsor search listing all Allogene studies); Gilead Q3 2026 release for Yescarta and Tecartus sales; Yahoo daily price history and stockanalysis.com for prices. PRICE: 25 Nov 2026 close $0.66 (low $0.61, high $0.67), confirmed on two quote pages. 52-week range $0.61 (intraday, 2026-11-25) to $4.46 (intraday, 2026-04-13; close that day $3.06). Seed price held. WHY THE PRICE FELL (seed question): there is no single negative event in the filings. The seed's '$4.3 to $0.66' compares the April 13 intraday spike ($4.46, on the ALPHA3 futility release; close $3.06) with November; the stock had been about $2.4-2.9 before the news. On 14 April the company sold 100.2M shares at $2.00 (the stock closed $2.28, then $2.17), and the price then drifted down: about $2.0 in June, $1.98 on 3 Sep, $1.3 mid-October, $1.09 on 5 Nov (Q3 results), $0.93 on 10 Nov (down 12% the day after the ALLO-329 data) and $0.66 on 25 Nov. From the 14 April close the fall is 71%, not 85%. No trial failure, FDA letter, going-concern language, partner termination (other than the low-value Overland licence on 2026-05-12) or Nasdaq notice appears in the filings; the cause of the slide is therefore NOT established. Contributing factors on the record, none proven: dilution already taken (112.7M new shares in 2026) and an overhang of $135M ATM and $500M shelf; CEO change (2026-06-30) and CFO retirement (announced 2026-09-02, effective 2026-11-06); Cellectis strategic shift (September 2026); heavy volume (15-23M shares a day in November). SEED ERRORS: (1) Cash $293M was wrong: cash, short-term and long-term investments total $388.9M at 2026-09-30, so market cap $228.7M is 59% of cash and the enterprise value is about -$160M, not +$199M. (2) 'Debt $77M' is lease liability, debt is 0. (3) Burn of $28M a quarter was net cash used in operations after a $23.7M escrow return; operating expense was $54.8M in Q3 and about $150M a year of cash use is the right figure. (4) The seed's peak sales $1,200M and 35% approval for cema-cel were too high on peak (set 700) and the approval figure is reduced to 30. (5) The seed's 'interim EFS mid-2027' is right per the 10-Q and release, but the 10-Q warns disclosure may be limited; the reviewers' note that interim EFS 'contradicts' a 2028 primary analysis is not a contradiction (interim mid-2027, primary mid-2028). (6) ALLO-329 'peak sales $800M' cut to $600M and approval 10% cut to 7% on 10 patients' efficacy. (7) The $500M shelf is a mixed shelf (S-3, 2026-08-12), not a new ATM; the ATM prospectus supplement of 2026-06-22 covers $135M. OTHER FACTS: Overland (China/Korea/Singapore regional licence for BCMA, CD70, FLT3, DLL3) was terminated on 2026-05-12 with no payment; Allogene keeps about 3% of Overland equity carried at zero; the $40M up-front and $79M non-cash consideration were earlier receipts; $4.6M collaboration revenue in 2026 is the only revenue (LTM $4.6M). Antion equity carried at zero. Servier: EUR 20M escrow returned 2026-02-13 ($23.7M); EUR 60M remains for cema-cel's first indication (included in remainingDevCostUSDm at about $70M at 1.16 USD per EUR, assumed rate) and EUR 50M for a second indication, EUR 80M of sales milestones not modelled. Cellectis arbitration: ALLO-501 licence lost but irrelevant (cema-cel rights affirmed; Cellectis waived reacquisition in September 2026). Registry rows from the seed: ALLO-329 (NCT07085104) and ALLO-316 (NCT04696731) are both Allogene's own and are modelled as assets; ALPHA3 (NCT06500273) is not on the seed's novelty list but is the main asset. Programs left out: ALLO-605 and ALLO-715 (BCMA, terminated or completed, no value), ALLO-501/501A R/R LBCL (ALPHA2, deprioritised), preclinical BCMA/CD70 and DLL3/CD70 CARs, iPSC work with Roche (Notch): none carries separate value. No status change: no merger, tender or acquisition 8-K appears in the EDGAR list to 2026-12-07. NOT VERIFIED: (a) patent expiry dates for cema-cel, ALLO-329 and ALLO-316 (LOE years follow the 12-year biologic rule); (b) the Cellectis royalty obligation on cema-cel (the 10-K lists high-single-digit royalties on Cellectis-licensed targets; whether the CD19 product also pays it was not read; Servier is assumed to cover CD19) and whether any licensor royalty applies to autoimmune use; (c) market sizes and prices behind peak sales (MRD-positive share of treated patients, number of eligible patients, price) are my assumptions; the aggregator's consensus revenue of $618M (2030) and $1,485M (2032) was not opened; Breyanzi $526M in Q3 2026 is from a secondary summary; (d) the cause of the price slide and whether a Nasdaq deficiency notice has been or will be issued (my date of about 2026-12-22 is an inference from 30 business days below $1 since 2026-11-10; the 10-Q mentions no notice; EDGAR showed none to 2026-12-07); (e) the 2026 GAAP operating expense guidance of about $225M does not reconcile with $165M plus $35M stock compensation; (f) ALLO-316 SITC 2026-11-05 data and Natera ASH content were not opened; (g) the registry lists ALPHA3 enrolment as 250 and primary completion as 2027-12, while the company says about 220 and primary EFS in mid-2028. GAP BETWEEN MODEL AND MARKET: the three drugs sum to a combined risk-adjusted value of about -$19M (cema-cel +$20M, ALLO-329 -$25M, ALLO-316 -$14M; the negatives are risk-weighted development cost at low approval odds), so equity value is cash of $388.9M less that, about $370M, against a $228.7M market cap. The gap comes from cash, not drug value: the market appears to discount cash burn of about $150M a year, a likely dilutive raise at a sub-$1 price, and wasted spending on ALPHA3 and ALLO-329; the model treats cash as fully owned and charges no corporate G&A to any drug. MODEL CHECK: model value $1.02 per diluted share (equity $370M on 363.2M shares, 12% discount rate) against the $0.66 close, a gap of +54%; cema-cel rNPV $20M ($0.05 a share), ALLO-329 -$25M (-$0.07), ALLO-316 -$14M (-$0.04); the market pays -$160M for the pipeline.\n\nSECOND CHECK. CONFIRMED from pages opened 2026-12-07: 346,467,307 basic shares (10-Q cover, 2026-11-03), no pre-funded or other warrants, options 37,872,299 at $5.43 and RSUs 16,707,459 (4,689,631 performance), cash $388.9M (29.3 + 263.7 + 95.9), no borrowings, no going-concern language, Q3 operating expenses $54.8M, runway wording (Q3 release and 10-Q), the April 2026 offering of 100.2M shares at $2.00 (net $187.9M), ATM sales of 12,476,533 shares (net $20.7M), the $500M shelf, the ALPHA3 futility numbers (7/12 = 58.3% versus 2/12 = 16.7% MRD negativity at Day 45; ctDNA -97.7% versus +26.6%; no CRS, ICANS or GvHD; 8-K 2026-04-13), ALPHA3 timing (interim mid-2027, enrolment end 2027, primary mid-2028; registry shows Phase 2, 250 estimated, primary completion 2027-12), ALLO-329 data (8 of 10 skin responders; 18 patients, no DLT), ALLO-316 JCO numbers, Yescarta ($294M Q3, -16%; $973M nine months, -14%; Gilead release), Breyanzi $526M Q3 (BMS 8-K, read through a search summary), the 25 Nov close of $0.66, the 52-week high $4.46 (2026-04-13 intraday) and low $0.61 (2026-11-25 intraday), and the ASH dates (Natera 12 Dec, Allogene panel 13 Dec). WHY THE PRICE FELL (checked daily closes, every 8-K and 10-Q to 2026-12-07, EDGAR ownership filings, and sector prices): the 14 April offering at $2.00 reset the price (stock $3.06 to $2.28 the next day; volume 42M and 74M shares); the stock then held $1.7 to $2.3 to 4 September; from 4 September to 25 November it fell 66% while XBI fell 4% and Fate, Cabaletta, Sana and CRISPR fell 60%, 69%, 50% and 24% (Yahoo closes), after Novartis and Bristol Myers paused autoimmune CAR T trials (Pharma Executive, 2026-09-02, which lists Allogene among falling stocks); TPG's Schedule 13D/A shows its funds sold 18,716,306 shares at $1.55 on 2026-09-28 and now hold none; the largest daily falls were 2026-11-10 (-12.3% after the ALLO-329 data), 2026-11-05 (-8.4%), 2026-10-13 (-7.9%), 2026-11-17 (-8.6%), 2026-11-12 (-7.8%) and 2026-11-02 (-7.6%). No 8-K reports a trial failure, hold, guidance cut, partner exit (beyond the Overland licence, no payment) or Nasdaq notice. The 14 May to 15 May fall (-8.2%, -6.5%) followed the Overland termination and Q1 results; the CEO succession was announced 2026-05-28 (effective 2026-06-30, not announced on 06-30 as the first record implied). CHANGED (old to new): whyCheap cause 'not established' to the account above; cema-cel peak sales $700M to $500M (arithmetic cut to 3,000 US patients x 30% x $380K plus EU/UK, and Yescarta/Breyanzi scale check); cema-cel margin 33% to 28% (45% before royalties, not 50%; Servier about 12% blended and Pfizer about 5%; the Cellectis royalty on CD19 is borne by Servier); cema-cel remaining development cost $200M to $280M (about $85M a year of cema-cel research and development for 2.9 years plus probability-weighted Servier and Pfizer milestones); cema-cel launch 2029.8 to 2030.0 and loeYear 2041.8 to 2041.9 (BLA about end of 2028, approval late 2029); cema-cel posNextCatalystPct 45 to 40 (posApprovalPct 30 unchanged); ALLO-329 peak $600M to $450M, launch 2032.5 to 2033.5, loeYear 2044.5 to 2045.5, approval 7% to 6%; ALLO-316 peak $400M to $200M, margin 38% to 35% (CIRM royalty), launch 2033 to 2034, loeYear 2045 to 2046; 2026 share growth 112.7M (49%) to 116.9M (51%, includes option, RSU and ESPP issues); interest expense of $0.4M a quarter is on the CIRM award, not leases; the claim that ALPHA3 is powered for a 50% cut in EFS events was removed (not found in any filing); 'target' and 'mechanism' shortened to one label line; Nasdaq 30-business-day date 2026-12-21 to 2026-12-22 (Thanksgiving closure) and notice about 2026-12-23; catalysts added for Q1 2027 results and an H2 2027 financing; the interim posPct 45 to 40; model value $1.02 per diluted share (+54%) to $0.59 (-10%), market pays -$160M for the pipeline (unchanged) against a model pipeline value of -$174M (was -$19M); verdict set to Not cheap on closer look. The earlier MODEL CHECK paragraph above is superseded by these numbers. RECONCILIATIONS: guidance of $165M operating expense is cash-type (nine-month operating expenses of $152.4M less $27.7M stock compensation and $8.1M depreciation leaves about $117M, so about $48M in Q4); the GAAP figure of $225M implies about $73M in Q4 and does not reconcile (165 + 35 + about 11 = about 211) and is unexplained in the release. Net cash use about $146M a year gives about 10.5 quarters from $388.9M, matching the Q1 2029 runway. Royalties: Servier US low-tens to mid-teen percent and 10% ex-US; Pfizer single-digit percent (rate not disclosed) for 12 years from first sale; Cellectis high-single-digit royalties apply to Allogene Targets (CD70 including ALLO-316) and, for CD19 products such as cema-cel, are paid by Servier; CIRM low-single-digit royalty on ALLO-316, capped at nine times the award. Nasdaq: no notice as of 2026-12-07; no reverse-split proposal at the 2026 annual meeting (authorized shares were raised to 800M). NOT VERIFIED: patent expiry for any asset (LOE follows the 12-year biologic rule); every market input behind peak sales (eligible patients, MRD-positive share, price, share); the aggregator consensus revenue of $618M (2030) and $1,485M (2032); whether Servier, Pfizer or Cellectis royalties apply to ALLO-329 in autoimmune use; the Pfizer royalty rate and the sales-milestone thresholds; the cause of the 17 and 20 November falls (no company news); whether the TPG sale or the autoimmune CAR T sell-off drove the price (inferred from timing and peer prices, not stated by any source); a search-engine snippet that mentioned an 'ALPHA3 update on 18 November' (no 8-K or release supports it, so ignored); whether Nasdaq will issue a notice (it counts the closing bid, which was not seen); analyst consensus (stockanalysis.com not reopened); the ALLO-316 SITC 2026-11-05 numbers and the Natera ASH content.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model, and the low price has identifiable causes rather than one event. The April offering sold 100.2M shares at $2.00 on 14 April, 26% below the $2.72 close before the ALPHA3 futility news (the stock spiked to $4.46 intraday on 13 April, closed $3.06, then fell 25.5% to $2.28), and the shares held about $1.7 to $2.3 until early September. From 4 September to 25 November the price fell 66% (from $1.97 to $0.66) with no company event: over the same days the biotech index fell 4% while Fate fell 60%, Cabaletta 69%, Sana 50% and CRISPR 24%, a cell-therapy sell-off that began as Novartis and Bristol Myers paused autoimmune CAR T trials after fatal immune-syndrome cases (trade report, 2 September) and ALLO-329 is an autoimmune CAR T. Allogene-specific supply added to it: TPG sold its whole 18.7M-share stake at $1.55 on 28 September, the April buyers at $2.00 are under water, a $135M ATM and a $500M shelf (filed 12 August) are available, the CEO was replaced (announced 28 May) and the CFO retired on 6 November; the largest down days were 10 November (-12.3%, the day after the first ALLO-329 data of 10 evaluable patients) and 5 to 6 November (Q3 results, -8.4% and -4.6%). No trial failure, clinical hold, safety event, guidance cut, going-concern wording or Nasdaq notice appears in the filings or releases to 7 December, so the decline reads as a sector derating plus financing overhang; the sub-$1 price since 10 November now adds listing risk. The $228.7M market cap is 59% of cash only because that cash is being spent at about $146M a year on a trial the model gives a 30% chance.",
+  "marketFears": [
+   "Cash use of about $146M a year against a guided runway that ends in the first quarter of 2029, before any launch, so another raise at a sub-$1 price after 116.9M shares were added in 2026",
+   "The mid-2027 ALPHA3 update may stay blinded, and the 24-patient MRD result (58.3% versus 16.7%) may not become an EFS benefit; the company says MRD clearance is not an accepted surrogate in LBCL",
+   "Autoimmune CAR T safety (fatal immune-syndrome cases in a Novartis programme) and ALLO-329's 10-patient uncontrolled data",
+   "A shrinking LBCL CAR T market (Yescarta down 16% in Q3 2026) and bispecific antibodies, plus a required MRD companion test, limiting a first-line consolidation product",
+   "Management turnover (CEO, CFO, interim CMO) and Cellectis supply and licence uncertainty (TALEN arbitration involving its licensor)"
+  ],
+  "closesGap": [
+   {
+    "event": "30th consecutive business day below $1.00 (2026-12-22); Nasdaq bid-price deficiency notice and 180-day cure period expected about 2026-12-23",
+    "date": "2026-12-22"
+   },
+   {
+    "event": "FY2026 results and 10-K: 2027 spending guidance and runway update (the $225M GAAP versus $165M guidance gap is explained or not)",
+    "date": "2027-03-11"
+   },
+   {
+    "event": "End of the first 180-day Nasdaq cure period: reverse split vote, second period or compliance",
+    "date": "2027-06-21"
+   },
+   {
+    "event": "ALPHA3 interim EFS analysis and next clinical update, guided mid-2027 (may be limited by the DSMB)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Next ALLO-329 RESOLUTION data update (guided 2027)",
+    "date": "2027-07-01"
+   },
+   {
+    "event": "Equity raise from the ATM or shelf (estimate)",
+    "date": "2027-07-15"
+   },
+   {
+    "event": "ALPHA3 randomized MRD-positive enrolment complete (guided end of 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "ALPHA3 primary EFS analysis (guided mid-2028)",
+    "date": "2028-06-30"
+   }
+  ],
+  "trapRisks": [
+   "A raise of $150M at $0.66 would add about 227M shares, 66% of the 346.5M basic shares, so holders would own far less of the $215M the model calls equity value",
+   "At about $37M of net cash use a quarter, cash is about $280M by mid-2027 and about $130M by mid-2028, so the next raise is likely to be forced by the calendar rather than by data",
+   "Corporate G&A (about $35M a year of cash), the MRD companion test commitment (about $37.3M, Natera) and any commercial build are not charged to the asset lines, so the $0.59 is a ceiling",
+   "A Nasdaq notice is likely about 23 December; a reverse split or second cure period is needed by about 21 June 2027, before the interim update, and can pressure the price",
+   "Peak sales of $500M may still be too high if a first-line, MRD-guided consolidation product sells like a niche indication inside a shrinking market; Servier and Pfizer royalties (about 17% of sales) and EUR 60M plus $30-60M of milestones come ahead of Allogene's margin"
+  ],
+  "financing": "Cash, cash equivalents and investments were $388.9M at 2026-09-30 against no debt (lease liabilities of $76.9M excluded); Q3 operating expenses were $54.8M (R&D $41.9M, G&A $12.9M, $7.0M of stock compensation) and cash fell $34.7M in the quarter. Guided cash-type spending of about $165M for 2026 less about $19M of interest income is about $146M a year, or about $37M a quarter, which is about 10.5 quarters and matches the guided runway 'into the first quarter of 2029'; that guide holds only if spending stays at the 2026 level, ends about six months after the mid-2028 primary analysis and covers no launch. The next raise is likely around the mid-2027 interim update or the 2028 primary analysis: $135M of the ATM is available and the $500M shelf has been effective since 2026-08-20, and at $0.66 each $100M raised adds about 152M shares (44% of basic). A Nasdaq bid-price notice is expected about 2026-12-23 with a cure period to about 2027-06-21; no reverse-split proposal exists.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model values the three programs at -$174M (cema-cel -$125M, ALLO-329 -$31M, ALLO-316 -$18M) because their risk-weighted development cost exceeds the payoff at 30%, 6% and 3% approval odds, so equity is $215M, or $0.59 per diluted share against $0.66, a gap of -10%, even though the stock trades at 59% of cash and the market pays -$160M for the pipeline. A positive ALPHA3 interim would add about $0.45 a share in the model and a miss would remove about $0.30. The discount to cash reflects cash being spent at about $146M a year on a 30%-probability trial, not a mispricing."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "cema-cel (cemacabtagene ansegedleucel)",
+  "reason": "The value rests on cema-cel, whose only randomized evidence is a 24-patient interim showing Day-45 MRD negativity of 58.3% versus 16.7% with observation; event-free survival is still blinded and the primary analysis is not due until mid-2028. The second leg, ALLO-329 in autoimmune disease, is Phase 1 with skin-score improvement in 8 of 10 scleroderma patients, and ALLO-316 is a single-arm Phase 1b with a 25% confirmed response rate and no registration trial started.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "Event-free survival may show little or no benefit despite MRD clearance, and the company says regulators do not accept MRD negativity as a surrogate in this disease.",
+   "Autologous CAR T sales in large B-cell lymphoma are shrinking (Yescarta $294M in Q3 2026, down 16%) while bispecific antibodies spread, and a companion MRD test expected to be required adds friction to a first-of-kind consolidation label.",
+   "Cash of $388.9M is guided to last into the first quarter of 2029, before any launch, and the $0.66 share price makes new equity heavily dilutive; royalties to Servier and Pfizer (an estimated 17% of sales) and dependence on Cellectis for supply and licences also trim the economics."
+  ],
+  "checked": true
+ },
+ "pipelinePromise": {
+  "date": "2026-12-07",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "cema-cel-1l-mrd-positive-lbcl-consolidation",
+  "drug": "cema-cel (cemacabtagene ansegedleucel)",
+  "indication": "First-line consolidation in large B-cell lymphoma with residual disease after chemotherapy (ALPHA3 trial)",
+  "evidence": "ALPHA3 (NCT06500273) is a randomized, open-label pivotal trial of about 220 MRD-positive patients, cema-cel versus observation, with event-free survival as the primary endpoint. In the first 24 patients (12 per arm), Day-45 MRD negativity was 58.3% (7/12) versus 16.7% (2/12); event-free survival data are blinded, so there is no controlled efficacy result on the primary endpoint yet.",
+  "vsStandard": "The standard for MRD-positive patients in remission is observation, which is the control arm here (16.7% MRD negativity, median ctDNA change +26.6% versus -97.7% with cema-cel). The record describes cema-cel as the only drug in this setting and gives no head-to-head comparison with other agents.",
+  "mechanism": "Approved CD19 CAR T drugs have shown benefit in relapsed large B-cell lymphoma, but no approved drug or human genetics has validated the approach as first-line consolidation in MRD-positive disease.",
+  "path": "RMAT and Fast Track were granted in July 2026, but FDA discussions on eligibility, MRD assays and protocol amendments continue and a companion MRD test is expected to be required. Enrolment completes by end of 2027, with the primary analysis in mid-2028.",
+  "risk": "The 24-patient readout measured MRD clearance, a surrogate the company says regulators do not accept, so event-free survival could be small or absent.",
+  "provesIt": {
+   "event": "ALPHA3 interim event-free survival analysis, guided for mid-2027, though the company may stay blinded and disclosure may be limited; the guided window starts 2027-06-30.",
+   "date": "2027-06-30"
+  },
+  "_checkNote": "Grades kept. Corrected text: ALLO-316 is a single-arm Phase 1b, not 'earlier still'; removed the unsupported 'powered for' claim; MRD companion test is 'expected' to be required; mechanism reduced to validation status."
+ }
+}

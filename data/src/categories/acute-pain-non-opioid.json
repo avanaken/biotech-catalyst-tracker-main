@@ -1,0 +1,381 @@
+{
+ "id": "acute-pain-non-opioid",
+ "name": "Acute pain: non-opioid sodium channel blockers",
+ "area": "Neurology",
+ "definition": "Moderate to severe acute pain in adults, mainly after surgery (for example abdominoplasty, bunionectomy, joint replacement), where a non-opioid that blocks sodium channels (NaV1.8 or NaV1.7) on pain-sensing nerves could replace or reduce opioids.",
+ "epidemiology": "US: Vertex's Journavx was filled more than 750,000 times in Q3 2026 across hospital and retail settings, against the tens of millions of opioid-containing acute pain prescriptions written each year (Vertex has cited about 80 million US acute pain patients a year; unverified, from memory). Ex-US: no non-opioid sodium channel blocker is approved, and I found no comparable treated-patient figures for Europe or Japan.",
+ "standardOfCare": "Patients receive acetaminophen and NSAIDs first, with short courses of generic opioids (hydrocodone/acetaminophen, oxycodone, tramadol) for moderate to severe pain after surgery. Surgeons add local anesthetic infiltration or nerve blocks (liposomal bupivacaine, Exparel). Journavx (suzetrigine), approved January 2025, is the first new-mechanism oral option and is used in place of or alongside opioids.",
+ "standardOfCareShort": "Generic opioids, NSAIDs, Exparel, Journavx",
+ "marketSize": "Journavx (suzetrigine) sold $58.3M in Q3 2026 (up from $19.6M in Q3 2025) and $136.9M in the first nine months of 2026, about $233M annualised. Exparel, the leading local anesthetic, sold $147.8M in Q2 2026 (about $590M annualised, my arithmetic). Generic opioid sales in this indication are not tracked.",
+ "unmetNeed": "Opioids relieve pain well but carry misuse, dependence and respiratory risk, while Journavx is non-addictive but showed no superiority over hydrocodone/acetaminophen and was numerically weaker in bunionectomy. A non-opioid that matches or beats opioid efficacy, and a once-daily or longer-acting option, would fill the gap.",
+ "drugs": [
+  {
+   "drug": "suzetrigine",
+   "brand": "Journavx",
+   "company": "Vertex Pharmaceuticals",
+   "ticker": "VRTX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective NaV1.8 sodium channel inhibitor in peripheral pain-sensing neurons",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved 30 Jan 2025 for moderate to severe acute pain in adults; Phase 3 in diabetic peripheral neuropathy reads out mid-2027",
+   "dosing": "Oral: 100 mg start dose on an empty stomach, then 50 mg every 12 hours; not studied beyond 14 days",
+   "keyTrial": "Two Phase 3 trials: abdominoplasty (n=1,118) and bunionectomy (n=1,073), each versus placebo and hydrocodone/acetaminophen (5 mg/325 mg every 6 hours)",
+   "efficacy": "Primary endpoint, SPID48 (time-weighted sum of pain intensity difference over 48 hours) versus placebo: 48.4 points after abdominoplasty (95% CI 33.6 to 63.1) and 29.3 after bunionectomy (14.0 to 44.6). Versus hydrocodone/acetaminophen: +6.6 (not significant) after abdominoplasty and -20.2 (CI -32.7 to -7.7) after bunionectomy, so no superiority and numerically worse in bunionectomy.",
+   "safety": "Pooled adverse events: pruritus 2.1% (placebo 1.6%), muscle spasm 1.3% (0.5%), blood CPK increase 1.1% (0.5%), rash 1.1% (0.5%). Discontinuation for adverse events 0.6% versus 0.2% placebo. No boxed warning; contraindicated with strong CYP3A inhibitors; avoid grapefruit; avoid in severe hepatic impairment.",
+   "differentiation": "First approved non-opioid in this class, with placebo-like tolerability and no abuse liability, but efficacy sits at or below an opioid combination.",
+   "annualSalesUSDm": 233,
+   "salesYear": "Q3 2026 annualised ($58.3M quarter; $136.9M for 9M 2026)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0976da4-1d20-4517-945c-b60ed2f41c12"
+  },
+  {
+   "drug": "XEN1701",
+   "brand": "",
+   "company": "Xenon Pharmaceuticals",
+   "ticker": "XENE",
+   "tracked": true,
+   "trackedTicker": "XENE",
+   "mechanism": "Selective NaV1.7 sodium channel inhibitor",
+   "modality": "Small molecule, oral",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1 healthy-volunteer data presented 29 Oct 2026; Phase 2 proof-of-concept in acute pain to start H1 2027, topline H2 2027 to H1 2028 (company estimate)",
+   "dosing": "Oral, planned twice daily in Phase 2",
+   "keyTrial": "Phase 1 in healthy volunteers: 76 on XEN1701, 22 on placebo (single dose, multiple dose, food effect, cerebrospinal fluid cohorts)",
+   "efficacy": "No patient efficacy data. Modeling predicts more than 75% NaV1.7 occupancy in peripheral and central compartments at planned Phase 2 doses.",
+   "safety": "No treatment-related serious or dose-limiting events and no discontinuations. Events with possible autonomic cardiovascular effects 6.6% versus 4.2% placebo; one severe syncope judged unlikely related appears only in a third-party call summary (unverified).",
+   "differentiation": "Second-mechanism bet on NaV1.7, a human-genetics-validated target, aimed at opioid-like efficacy where NaV1.8 blockade has fallen short.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/XENE/"
+  },
+  {
+   "drug": "XEN1120",
+   "brand": "",
+   "company": "Xenon Pharmaceuticals",
+   "ticker": "XENE",
+   "tracked": true,
+   "trackedTicker": "XENE",
+   "mechanism": "Kv7 potassium channel opener that dampens firing of pain-sensing neurons",
+   "modality": "Small molecule, oral",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1 healthy-volunteer data presented 29 Oct 2026; Phase 2 proof-of-concept in acute pain to start H1 2027, topline H2 2027 to H1 2028 (company estimate)",
+   "dosing": "Oral; Phase 2 regimen not disclosed",
+   "keyTrial": "Phase 1 in healthy volunteers: 54 on XEN1120, 18 on placebo (single dose, multiple dose, food effect cohorts)",
+   "efficacy": "No patient efficacy data. Exposures exceeded levels predicted effective in rodent and primate models.",
+   "safety": "No serious or severe treatment-related events and no discontinuations. Multiple-dose cohorts: tachycardia 33.2% versus 12.5% placebo, dizziness 29.2% versus 0%, somnolence 25% versus 0%.",
+   "differentiation": "New mechanism in pain (Kv7, not a sodium channel), but a heavier central nervous system and heart-rate adverse event load than suzetrigine at the exposures tested.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/XENE/"
+  },
+  {
+   "drug": "onzotrigine",
+   "brand": "",
+   "company": "Latigo Biotherapeutics",
+   "ticker": "LTGO",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "NaV1.8 sodium channel inhibitor (also called LTG-001)",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 bunionectomy trial (about 480 patients, versus placebo and oxycodone/acetaminophen) started 23 Nov 2026; first results 2H 2027",
+   "dosing": "Oral twice daily; Phase 2b high dose was 450 mg load then 300 mg every 12 hours; Phase 3 dose not disclosed",
+   "keyTrial": "Phase 2b abdominoplasty, NEJM 2026 (n=343): low dose, high dose, hydrocodone/acetaminophen 5 mg/325 mg every 6 hours, placebo",
+   "efficacy": "SPID48 versus placebo: 62.08 points at high dose (P<0.001) and 37.82 at low dose (P=0.003); hydrocodone/acetaminophen 40.86. No opioid rescue in 52% on high dose versus 22% on placebo. The first NaV1.8 data to beat an opioid comparator numerically, in one surgery only.",
+   "safety": "High dose: pyrexia 7% versus 2% placebo, presyncope 6% versus 1%. Discontinuation rates not reported in the abstract.",
+   "differentiation": "Higher-exposure NaV1.8 inhibitor that numerically beat both suzetrigine-class efficacy and an opioid combination in abdominoplasty, but with no bunionectomy data yet.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42526026"
+  },
+  {
+   "drug": "cebranopadol",
+   "brand": "",
+   "company": "Adneuris Therapeutics (Tris Pharma subsidiary)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Dual nociceptin (NOP) and mu-opioid receptor agonist (not a sodium channel blocker; an opioid-receptor competitor)",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "Both pivotal Phase 3 trials complete; company guided to an NDA submission in 2026, not confirmed filed as of 25 Nov 2026; open-label Phase 3 safety study started Sept 2026, primary completion Jan 2027",
+   "dosing": "Oral 400 mcg once daily, up to 14 days in the open-label study",
+   "keyTrial": "ALLEVIATE-1 abdominoplasty (n=279; 400 mcg, 400 then 200 mcg, or placebo) and ALLEVIATE-2 bunionectomy (n=240; versus oxycodone IR 10 mg four times daily and placebo)",
+   "efficacy": "Pain NRS area-under-curve difference versus placebo: 59.2 (AUC 4 to 48 h, P<.001) after abdominoplasty and 56.1 (AUC 2 to 48 h, P<.001) after bunionectomy. In bunionectomy 57.7% needed no rescue versus 28.4% on placebo; oxycodone gave a smaller effect (27.0 to 29.1 points depending on source).",
+   "safety": "No drug-related serious adverse events reported by the company; nausea most common; euphoria-like events at low rates. Rates, discontinuations and respiratory events not disclosed (unverified). Opioid-receptor activity implies abuse-liability review and likely scheduling.",
+   "differentiation": "Only non-sodium-channel late-stage rival; company data show opioid-beating efficacy once daily, with the open question being its misuse and respiratory profile.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://practicalneurology.com/news/new-cebranopadol-treatment-data-highlight-dual-receptor-approach-to-acute-pain-treatment/2488462/"
+  },
+  {
+   "drug": "VX-993",
+   "brand": "",
+   "company": "Vertex Pharmaceuticals",
+   "ticker": "VRTX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective NaV1.8 sodium channel inhibitor",
+   "modality": "Small molecule, oral",
+   "status": "Discontinued",
+   "statusDetail": "Acute pain: Phase 2 bunionectomy (n=367) missed its primary endpoint on 4 Aug 2025 and Vertex stopped monotherapy development; Phase 2 in diabetic neuropathy continues, results mid-2027",
+   "dosing": "Oral tablets, multiple dose levels tested; regimen not disclosed",
+   "keyTrial": "Phase 2 bunionectomy (n=367) versus placebo and hydrocodone/acetaminophen, primary endpoint SPID48",
+   "efficacy": "Did not beat placebo on SPID48; Vertex concluded it was not expected to be superior to suzetrigine. Per-arm numbers not retrieved (unverified).",
+   "safety": "Adverse event incidence similar to placebo; no serious adverse events related to VX-993.",
+   "differentiation": "Read-across: a second selective NaV1.8 blocker with a clean safety profile did not add efficacy, which tempers expectations for NaV1.8 as a route to opioid-level analgesia.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://secure.businesswire.com/news/home/20250804247622/en/Vertex-Announces-Results-from-Phase-2-Study-of-VX-993-for-the-Treatment-of-Acute-Pain"
+  },
+  {
+   "drug": "bupivacaine liposome",
+   "brand": "Exparel",
+   "company": "Pacira (acquired by Viatris, closed 17 Nov 2026)",
+   "ticker": "VTRS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Amide local anesthetic that blocks voltage-gated sodium channels, in a slow-release liposome",
+   "modality": "Small molecule, injectable (infiltration or nerve block)",
+   "status": "Approved",
+   "statusDetail": "Approved 2011 for postsurgical local analgesia (year from memory, unverified); label now covers infiltration and three nerve blocks",
+   "dosing": "Single intraoperative administration: up to 266 mg infiltration; 133 mg for nerve blocks",
+   "keyTrial": "Placebo-controlled bunionectomy (infiltration, 106 mg) and hemorrhoidectomy (266 mg) studies; Phase 3 pain-intensity results not retrieved (unverified)",
+   "efficacy": "Label trials showed lower pain intensity than placebo over 24 to 72 hours; numbers not retrieved (unverified).",
+   "safety": "Infiltration: nausea 40.2% versus 37.5% placebo, vomiting 27.8% versus 17.7% (bunionectomy). Nerve block: pyrexia 21 to 23% versus 18% placebo. No boxed warning shown in the label text read.",
+   "differentiation": "Procedure-based non-opioid sodium channel blocker given once by the surgeon, so it competes for the same surgical opioid-sparing budget as oral agents.",
+   "annualSalesUSDm": 591,
+   "salesYear": "Q2 2026 annualised ($147.8M quarter, my arithmetic)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66"
+  },
+  {
+   "drug": "hydrocodone/acetaminophen",
+   "brand": "Norco and generics",
+   "company": "Multiple generic manufacturers",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Mu-opioid receptor agonist plus acetaminophen",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "Generic for decades; Schedule II controlled substance",
+   "dosing": "Oral, 5 mg/325 mg every 4 to 6 hours as needed (trial comparator dose: every 6 hours)",
+   "keyTrial": "Active comparator arm in the two suzetrigine Phase 3 trials (abdominoplasty n=448, bunionectomy n=431) and in the onzotrigine Phase 2b",
+   "efficacy": "SPID48 versus placebo about 41.8 points in abdominoplasty and 49.5 in bunionectomy (derived from the suzetrigine label differences); 40.86 in the onzotrigine Phase 2b abdominoplasty trial.",
+   "safety": "Pooled pruritus 3.4%, muscle spasm 0.7%, CPK increase 0.8%, rash 0.7%; discontinuation for adverse events 0.6% in the short suzetrigine trials. Class carries a boxed warning for addiction, respiratory depression and overdose.",
+   "differentiation": "The efficacy yardstick every new non-opioid is judged against, cheap but with misuse and overdose risk.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Generic; sales not tracked",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f505b2a-45a2-4d34-96f6-dedb574cb508"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "SPID48 difference versus placebo after abdominoplasty (48 hours, 0 to 480 point scale)",
+   "unit": "points",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial comparison: suzetrigine is Phase 3 (n=1,118) and onzotrigine is Phase 2b (n=343), with different NaV1.8 doses and sites. The hydrocodone/acetaminophen value is derived from the suzetrigine label (48.4 minus 6.6); the onzotrigine trial measured 40.86 for the same regimen. Cebranopadol reported a similar pain-score area-under-curve difference of 59.2 (4 to 48 hours), but on a different window and endpoint, so it is left out of the chart. No head-to-head trial exists.",
+   "values": [
+    {
+     "drug": "suzetrigine",
+     "value": 48.4,
+     "note": "Phase 3 abdominoplasty, SPID48, 95% CI 33.6 to 63.1"
+    },
+    {
+     "drug": "onzotrigine",
+     "value": 62.08,
+     "note": "Phase 2b abdominoplasty, high dose (450 mg load, 300 mg every 12 h), NEJM 2026"
+    },
+    {
+     "drug": "hydrocodone/acetaminophen",
+     "value": 41.8,
+     "note": "Derived from suzetrigine Phase 3 label (48.4 minus 6.6); 40.86 in the onzotrigine Phase 2b"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "XENE",
+   "assetId": "xen1701-acute-pain",
+   "drug": "XEN1701",
+   "verdict": "Too early to call",
+   "summary": "XEN1701 has only healthy-volunteer data, so it has no efficacy to compare. The Phase 1 profile is clean, but the NaV1.8 field has shown that a clean sodium channel blocker can still fall short of opioid efficacy (VX-993 failed; suzetrigine only matches hydrocodone/acetaminophen).",
+   "efficacyVs": "No analgesic data. Suzetrigine delivers SPID48 of 48.4 (abdominoplasty) and 29.3 (bunionectomy) versus placebo, and Latigo's onzotrigine reached 62.08 at high dose, so XEN1701 must show at least that range in Phase 2; modeled over 75% NaV1.7 occupancy is a prediction, not a result.",
+   "safetyVs": "Clean so far: no treatment-related serious events or discontinuations, and autonomic-type cardiovascular events at 6.6% versus 4.2% placebo. Suzetrigine's adverse events are near placebo (0.6% discontinuation), and onzotrigine showed presyncope 6% versus 1%, so the autonomic signal needs watching in patients.",
+   "convenienceVs": "Planned twice-daily oral dosing matches suzetrigine (every 12 hours) and onzotrigine; cebranopadol is once daily and Exparel is a single injection.",
+   "timingAndCommercial": "Phase 2 starts H1 2027 with topline H2 2027 to H1 2028, so any launch is at least 2030. By then Journavx (about $233M annualised, 750,000 quarterly prescriptions), possibly onzotrigine (Phase 3 data 2H 2027) and cebranopadol (NDA guided for 2026) will be on the market; Xenon owns worldwide rights and holds $1.15B cash into 2029.",
+   "whatWouldChangeView": "Phase 2 data showing SPID48 above about 50 points after surgery versus placebo with an opioid arm matched or beaten, plus no autonomic adverse events, would move it to Differentiated. A result at or below suzetrigine would move it to Behind."
+  },
+  {
+   "ticker": "XENE",
+   "assetId": "xen1120-acute-pain",
+   "drug": "XEN1120",
+   "verdict": "Too early to call",
+   "summary": "XEN1120 is a Kv7 opener with no patient efficacy data and a heavier tolerability burden than the sodium channel blockers. The new mechanism is its only claimed differentiation, and the multiple-dose side effect rates are high for a short-course acute pain drug.",
+   "efficacyVs": "No analgesic data; exposures exceeded animal-model effective levels only. It must beat suzetrigine (48.4 SPID48 versus placebo in abdominoplasty) and ideally hydrocodone/acetaminophen (about 42 to 50) to justify entry.",
+   "safetyVs": "Worse than suzetrigine and XEN1701 on current data: tachycardia 33.2% versus 12.5% placebo, dizziness 29.2% versus 0%, somnolence 25% versus 0% in multiple-dose cohorts, versus suzetrigine adverse events within 1 to 2 points of placebo. No serious events or discontinuations, but tolerability at effective exposure is unknown.",
+   "convenienceVs": "Oral; regimen not disclosed. Somnolence and dizziness could limit use in outpatient surgery patients compared with suzetrigine.",
+   "timingAndCommercial": "Same timeline as XEN1701: Phase 2 start H1 2027, topline H2 2027 to H1 2028. Entry would follow Journavx and likely onzotrigine and cebranopadol, so it needs clear efficacy superiority to offset the central nervous system side effects.",
+   "whatWouldChangeView": "A Phase 2 efficacy result clearly above opioid comparators at doses where dizziness and somnolence are mild would upgrade it. If side effects persist at effective doses, or efficacy matches suzetrigine, it moves to Behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-31",
+   "dateLabel": "By end 2026 (company guidance; may slip to Q1 2027)",
+   "company": "Adneuris Therapeutics (Tris Pharma)",
+   "drug": "cebranopadol",
+   "event": "NDA submission for moderate to severe acute pain; not confirmed filed as of 25 Nov 2026",
+   "whyItMatters": "Starts the clock on a once-daily opioid-receptor competitor that reported larger pain reductions than oxycodone and could launch before any Xenon asset reaches Phase 3."
+  },
+  {
+   "date": "2027-01-31",
+   "dateLabel": "Jan 2027",
+   "company": "Adneuris Therapeutics (Tris Pharma)",
+   "drug": "cebranopadol",
+   "event": "Primary completion of open-label Phase 3 safety study (n=160, up to 14 days, NCT07845071)",
+   "whyItMatters": "Supplies the exposure and safety dataset for the NDA, including euphoria-like and respiratory event rates the company has not yet disclosed."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "Mid-2027",
+   "company": "Vertex Pharmaceuticals",
+   "drug": "suzetrigine and VX-993",
+   "event": "Phase 3 suzetrigine and Phase 2 VX-993 diabetic peripheral neuropathy results",
+   "whyItMatters": "A positive result would extend Journavx beyond 14-day acute use and show how far NaV1.8 blockade reaches in nerve pain; a failure would weaken the class read-across."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "company": "Latigo Biotherapeutics",
+   "drug": "onzotrigine",
+   "event": "First results from Phase 3 bunionectomy trial (about 480 patients versus placebo and oxycodone/acetaminophen)",
+   "whyItMatters": "Bunionectomy is where suzetrigine was numerically weaker than hydrocodone/acetaminophen; a win here would set a new NaV1.8 efficacy bar that XEN1701 would have to meet."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "Q4 2027 to Q1 2028 (my estimate)",
+   "company": "Adneuris Therapeutics (Tris Pharma)",
+   "drug": "cebranopadol",
+   "event": "Possible FDA decision if the NDA is filed around year-end 2026 (standard review about 12 months; estimate, no PDUFA date announced)",
+   "whyItMatters": "First approval of a new-mechanism opioid-receptor agent in this setting would raise the efficacy bar and may carry scheduling or opioid-class labeling that shapes where non-opioids compete."
+  },
+  {
+   "date": "2028-03-31",
+   "dateLabel": "Q1 2028 (my estimate)",
+   "company": "Latigo Biotherapeutics",
+   "drug": "onzotrigine",
+   "event": "Possible NDA submission after Phase 3 data (estimate; no company guidance found)",
+   "whyItMatters": "Puts a second NaV1.8 inhibitor on a path to launch around 2029, ahead of any Xenon Phase 3 readout."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "2027 (no date given)",
+   "company": "Vertex Pharmaceuticals",
+   "drug": "NaV1.7 programs (preclinical)",
+   "event": "Vertex says it is advancing preclinical NaV1.7 inhibitors, alone or with a NaV1.8 inhibitor, toward clinical trials; no timeline disclosed",
+   "whyItMatters": "Would put the market leader into direct competition with XEN1701's target and a combination approach Xenon does not have."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Journavx (suzetrigine) prescribing information, DailyMed (revised 1/2026)",
+   "date": "2026.10.09",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0976da4-1d20-4517-945c-b60ed2f41c12"
+  },
+  {
+   "name": "Vertex third quarter 2026 financial results (StockTitan copy)",
+   "date": "2026.11.02",
+   "url": "https://www.stocktitan.net/news/VRTX/vertex-reports-third-quarter-2026-financial-tr6cum559bql.html"
+  },
+  {
+   "name": "Suzetrigine Phase 3 trials, Anesthesiology 2025;142(6):1085-1099 (PMID 40117446)",
+   "date": "2025.06.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40117446"
+  },
+  {
+   "name": "FDA approval announcement for Journavx",
+   "date": "2025.01.30",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-non-opioid-treatment-moderate-severe-acute-pain"
+  },
+  {
+   "name": "Phase 2b trial of LTG-001 (onzotrigine), N Engl J Med 2026;395:454-464 (PMID 42526026)",
+   "date": "2026.01.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42526026"
+  },
+  {
+   "name": "Latigo Biotherapeutics press releases (Phase 3 start 23 Nov 2026, Q3 results)",
+   "date": "2026.11.23",
+   "url": "https://www.stocktitan.net/news/LTGO/?q=onzotrigine"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07102459 (LTG-001 abdominoplasty Phase 2)",
+   "date": "2026.04.29",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07102459"
+  },
+  {
+   "name": "Vertex announces Phase 2 VX-993 acute pain results (via search result)",
+   "date": "2025.08.04",
+   "url": "https://secure.businesswire.com/news/home/20250804247622/en/Vertex-Announces-Results-from-Phase-2-Study-of-VX-993-for-the-Treatment-of-Acute-Pain"
+  },
+  {
+   "name": "ClinicalTrials.gov VX-993 studies (NCT06619847 bunionectomy; NCT06619860 DPN)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VX-993&pageSize=10"
+  },
+  {
+   "name": "ClinicalTrials.gov suzetrigine studies (DPN Phase 3 NCT06628908, NCT07231419)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=suzetrigine&pageSize=30"
+  },
+  {
+   "name": "Practical Neurology: cebranopadol ALLEVIATE-1 and -2 data",
+   "date": "2026.09.10",
+   "url": "https://practicalneurology.com/news/new-cebranopadol-treatment-data-highlight-dual-receptor-approach-to-acute-pain-treatment/2488462/"
+  },
+  {
+   "name": "Patient Care Online: cebranopadol ALLEVIATE-2 results and NDA plan",
+   "date": "2025.03.13",
+   "url": "https://www.patientcareonline.com/view/fda-submission-planned-for-nonopioid-cebranopadol-following-positive-phase-3-results-tris-pharma-update"
+  },
+  {
+   "name": "Tris Pharma launches Adneuris Therapeutics",
+   "date": "2026.07.09",
+   "url": "https://www.biospace.com/press-releases/tris-pharma-launches-adneuris-therapeutics-to-advance-a-new-era-in-pain-medicine"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07845071 (cebranopadol open-label Phase 3)",
+   "date": "2026.10.23",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07845071"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06545097 and NCT06423703 (ALLEVIATE-1 and -2)",
+   "date": "2026.01.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06423703"
+  },
+  {
+   "name": "Xenon press releases (XEN1701 and XEN1120 Phase 1 at IASP, Q3 2026 results)",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/XENE/"
+  },
+  {
+   "name": "Exparel prescribing information, DailyMed",
+   "date": "2026.11.09",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66"
+  },
+  {
+   "name": "Pacira news (Q2 2026 Exparel sales; Viatris acquisition closed 17 Nov 2026)",
+   "date": "2026.11.17",
+   "url": "https://www.stocktitan.net/news/PCRX/"
+  },
+  {
+   "name": "Hydrocodone bitartrate and acetaminophen tablets label, DailyMed",
+   "date": "2026.11.25",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f505b2a-45a2-4d34-96f6-dedb574cb508"
+  }
+ ],
+ "researchNotes": "Tracked-drug figures (XEN1701, XEN1120) are taken from the 25 Nov 2026 company record; I confirmed the 29 Oct 2026 data release, the H1 2027 Phase 2 start and the Phase 2 design status on the Xenon release index but could not open the full press release (HTTP 410), so safety rates were not re-checked. No contradiction found. Unverified items: the single syncope case (third-party only), Exparel's 2011 approval year and section 14 efficacy numbers (label text cut off before section 14), Exparel annualised sales (Q2 2026 x4), the 80 million US acute pain patient figure and cebranopadol safety rates, sample sizes per arm and respiratory events (Tris and Adneuris disclose none; two sources disagree on oxycodone versus placebo in ALLEVIATE-2: -27.0, P=.054 and -29.1, P=.031). Cebranopadol also has an exclusive China license (Conba, July 2026) and Japan/Korea license (Maruishi, Aug 2026); the NDA was not confirmed filed. The company record names LTGO-33 (Latigo); I found Latigo's lead NaV1.8 inhibitor listed as onzotrigine (LTG-001) and used it, assuming it is the same program (unverified). The VX-993 company-record entry is outdated: its acute pain Phase 2 failed in Aug 2025, so I list it as Discontinued in this indication; per-arm VX-993 numbers were not retrieved. Journavx sales are Q3 2026 x4; full-year 2025 sales were not fetched. The hydrocodone/acetaminophen SPID48 values are derived by subtracting label differences, not reported directly. Cross-trial comparisons are limited by different surgeries, doses and endpoints (SPID48 versus pain NRS area under curve); I left a second metric out because no like-for-like tolerability number exists for three drugs. Left out: other NSAIDs and IV acetaminophen (generic), Heron's Zynrelef, oliceridine and Chinese NaV1.8 candidates (KR25102 is only in Phase 1) for lack of verified late-stage data.",
+ "_verified": false
+}

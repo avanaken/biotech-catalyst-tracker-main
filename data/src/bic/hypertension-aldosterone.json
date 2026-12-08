@@ -1,0 +1,231 @@
+{
+ "id": "hypertension-aldosterone",
+ "drugToBeat": {
+  "drug": "spironolactone",
+  "company": "Generic (Pfizer holds the Aldactone brand)",
+  "why": "It is the guideline fourth-line add-on in resistant hypertension, the only drug here that has beaten placebo, doxazosin and bisoprolol in a randomized active-comparator trial (PATHWAY-2), and it is generic, so every branded entrant must beat it on efficacy, safety or convenience to justify a premium price."
+ },
+ "incumbentFlaw": "Its main weaknesses are endocrine side effects (gynecomastia and breast tenderness in men, menstrual irregularity) and hyperkalemia, with serum potassium above 6.0 mmol/L on at least one occasion in 2.1% (6 of 285) in PATHWAY-2; the class record notes low use in practice. These are tolerability gaps, not efficacy gaps: network meta-analyses put spironolactone at or near the top for office systolic BP (-10.8 to -12.4 mmHg vs placebo), so a challenger has to win on tolerability or convenience, not on BP lowering.",
+ "scores": [
+  {
+   "drug": "spironolactone",
+   "company": "Generic",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "PATHWAY-2 (n=335 crossover) home systolic BP 8.7 mmHg below placebo and 4.0 to 4.5 below doxazosin and bisoprolol; network meta-analyses show -10.8 to -12.4 mmHg office systolic vs placebo."
+  },
+  {
+   "drug": "baxdrostat (Baxfendy)",
+   "company": "AstraZeneca",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "Label: -9.8 mmHg placebo-adjusted at week 12 (BaxHTN) and -14.0 mmHg 24-hour (Bax24); hyperkalemia 10.2% vs 2.5% placebo, potassium and sodium checks required."
+  },
+  {
+   "drug": "lorundrostat",
+   "company": "Mineralys Therapeutics",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "Launch-HTN week 6 difference -9.1 mmHg and potassium above 6.0 in 1.1%, but Advance-HTN 24-hour effect was only -7.9 mmHg with potassium above 6.0 in 5.3%; not yet approved."
+  },
+  {
+   "drug": "aprocitentan (Tryvio)",
+   "company": "Idorsia",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "PRECISION week 4 office systolic -3.8 mmHg vs placebo; edema 9.1% vs 2.1% and a boxed embryo-fetal toxicity warning."
+  },
+  {
+   "drug": "zilebesiran",
+   "company": "Alnylam with Roche",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 3,
+   "note": "KARDIA-3 Phase 2 month 3 office systolic -5.0 mmHg (not significant after multiplicity adjustment); one subcutaneous dose every 6 months."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "PATHWAY-2 (registry id unverified)",
+   "comparison": "Spironolactone vs doxazosin vs bisoprolol vs placebo, resistant hypertension, n=335 crossover",
+   "status": "Completed",
+   "readout": "Published 2015 (Lancet)",
+   "result": "Home systolic BP 8.70 mmHg lower than placebo, 4.03 lower than doxazosin and 4.48 lower than bisoprolol (all P<0.0001). Not an aldosterone synthase inhibitor trial.",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=26414968"
+  },
+  {
+   "trial": "NCT00817635 (Novartis, Phase 2)",
+   "comparison": "LCI699 (osilodrostat, an early aldosterone synthase inhibitor, not lorundrostat or baxdrostat) vs eplerenone 50 mg twice daily vs placebo, resistant hypertension, n=155",
+   "status": "Completed (October 2009)",
+   "readout": "Results posted 2 June 2021",
+   "result": "Week 8 sitting systolic BP change: eplerenone -18.7, LCI699 -11.4 to -13.1, placebo -8.8 mmHg; 24-hour systolic eplerenone -15.7 vs -4.4 to -6.3 on LCI699. Eplerenone won.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT00817635"
+  },
+  {
+   "trial": "NCT00758524 (Novartis, Phase 2)",
+   "comparison": "LCI699 vs eplerenone 50 mg twice daily vs placebo, essential hypertension",
+   "status": "Completed (July 2009)",
+   "readout": "Primary completion 2 July 2009",
+   "result": "Not reviewed (unverified); same compound as above, an old program, not a current competitor.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT00758524"
+  },
+  {
+   "trial": "NCT02603809 (Idorsia, Phase 2)",
+   "comparison": "Aprocitentan 5 to 50 mg vs lisinopril 20 mg vs placebo, essential hypertension",
+   "status": "Completed (February 2017)",
+   "readout": "Primary completion 28 February 2017",
+   "result": "Not reviewed (unverified); a dose-finding study with an active reference arm.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT02603809"
+  },
+  {
+   "trial": "COMPARE-VS, NCT07304817 (UMC Groningen with Boehringer Ingelheim, Phase 2)",
+   "comparison": "Vicadrostat 10 mg plus empagliflozin vs spironolactone 25 to 50 mg plus empagliflozin, CKD with cardiovascular disease or heart failure, n=100",
+   "status": "Recruiting (started 12 May 2026)",
+   "readout": "Primary completion February 2028 (estimated)",
+   "result": "Not yet reported. Primary endpoint is eGFR change at 4 and 26 weeks; blood pressure is not an outcome, so it will not settle a BP comparison.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07304817"
+  },
+  {
+   "trial": "NCT07857772 (Baim Institute, Phase 2)",
+   "comparison": "Vicadrostat plus empagliflozin vs spironolactone plus empagliflozin, heart failure with preserved ejection fraction, about 200 patients",
+   "status": "Not yet recruiting (start March 2027)",
+   "readout": "Primary completion May 2028 (estimated)",
+   "result": "Not yet reported. Primary endpoint is change in about 5,400 plasma proteins; blood pressure is only a safety measure.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07857772"
+  },
+  {
+   "trial": "NCT05593055 (Phase 4)",
+   "comparison": "Eplerenone vs chlorthalidone plus potassium, hypertension, coronary microvascular function and cardiac efficiency",
+   "status": "Recruiting",
+   "readout": "Primary completion 1 April 2027",
+   "result": "Not yet reported; a mechanistic MRA-versus-diuretic study, not a BP superiority trial.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=eplerenone&query.cond=hypertension&pageSize=30"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "MLYS",
+   "assetId": "lorundrostat-hypertension",
+   "drug": "lorundrostat",
+   "status": "Possible candidate",
+   "evidenceGrade": "Indirect comparison",
+   "edge": "Lower reported hyperkalemia in Launch-HTN: potassium above 6.0 mmol/L in 1.1% on 50 mg (0.6% confirmed) vs 3.0% for baxdrostat 2 mg and 2.1% for spironolactone in PATHWAY-2; company-reported week 12 BP difference of -11.6 mmHg (unverified).",
+   "against": "Spironolactone (drug to beat); baxdrostat (Baxfendy) is the nearer rival.",
+   "proofEvent": "FDA decision on the NDA (label terms on potassium and sodium monitoring and eGFR); this tests approval and label differentiation, not superiority, and no head-to-head trial against spironolactone or baxdrostat is registered.",
+   "proofDate": "2026-12-22",
+   "proofDateLabel": "FDA PDUFA target date 22 Dec 2026",
+   "whatWouldDisprove": "A label with the same potassium and sodium monitoring as Baxfendy and no safety differentiation, a complete response letter, or any controlled comparison showing less BP lowering than baxdrostat or spironolactone. The edge is already weak: the October 2026 Bucher indirect comparison found baxdrostat 2 mg numerically better on systolic BP (not significant overall, P=0.163) with no hyperkalemia difference, and Advance-HTN showed potassium above 6.0 in 5.3%."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "baxdrostat (Baxfendy)",
+   "company": "AstraZeneca",
+   "why": "The strongest challenger to spironolactone: FDA approved 15 May 2026, -9.8 mmHg placebo-adjusted at week 12 and -14.0 mmHg 24-hour in Bax24, ranks first on 24-hour systolic BP in a 2026 network meta-analysis (-15.8 mmHg), and has CKD, primary aldosteronism and heart failure programs; hyperkalemia 10.2% on the label is the cost."
+  },
+  {
+   "drug": "vicadrostat with empagliflozin",
+   "company": "Boehringer Ingelheim",
+   "why": "Phase 3 outcome trials (EASi-KIDNEY primary completion 31 Dec 2026, EASi-HF Preserved May 2028, EASi-PROTKT in type 2 diabetes with hypertension Dec 2029) and two Phase 2 trials directly against spironolactone, but no stand-alone hypertension BP data and BP is not an endpoint in those head-to-heads."
+  },
+  {
+   "drug": "zilebesiran",
+   "company": "Alnylam with Roche",
+   "why": "Twice-yearly injection removes daily-adherence risk and ZENITH (n=11,000) is an outcomes trial reading out about September 2030, but KARDIA-3 effect was small (-5.0 mmHg office systolic at month 3, not significant after multiplicity adjustment)."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Class record: hypertension-aldosterone (fact-checked)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1fc1ee7-facc-4099-b3db-a4c1daeaa4be",
+   "date": "2026-08-07"
+  },
+  {
+   "name": "ClinicalTrials.gov lorundrostat studies (no active comparator arms)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=lorundrostat&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov baxdrostat studies (no ASI or spironolactone comparator arms)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=baxdrostat&pageSize=40",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov vicadrostat studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=vicadrostat&pageSize=20",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov COMPARE-VS NCT07304817",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07304817",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07857772",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07857772",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT00817635 LCI699 vs eplerenone",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT00817635",
+   "date": "2021-06-02"
+  },
+  {
+   "name": "ClinicalTrials.gov hypertension active comparator search (eplerenone, aprocitentan, zilebesiran)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=dexfadrostat+OR+BI+690517+OR+zilebesiran+OR+aprocitentan+OR+eplerenone&query.cond=hypertension&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "PubMed 43017662: lorundrostat vs baxdrostat Bucher indirect comparison (Ann Med Surg)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=43017662",
+   "date": "2026-10-13"
+  },
+  {
+   "name": "PubMed 43069415: network meta-analysis of resistant hypertension treatments (JAHA)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=43069415",
+   "date": "2026-11-22"
+  },
+  {
+   "name": "PubMed 42757615: drug-level network meta-analysis of aldosterone-pathway therapies (J Clin Hypertens)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42757615",
+   "date": "2026-09-18"
+  },
+  {
+   "name": "PubMed 42832922: network meta-analysis of resistant or uncontrolled hypertension (JACC Advances)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42832922",
+   "date": "2026-10-05"
+  },
+  {
+   "name": "PATHWAY-2 spironolactone, Lancet 2015 (PubMed 26414968)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=26414968",
+   "date": "2015-09-21"
+  },
+  {
+   "name": "Mineralys press release index (Transform-HTN 8 Nov 2026, PDUFA 22 Dec 2026)",
+   "url": "https://www.stocktitan.net/news/MLYS/",
+   "date": "2026-11-08"
+  },
+  {
+   "name": "ICER assessment page, hypertension 2026 (final report due 30 Nov 2026)",
+   "url": "https://icer.org/assessment/hypertension-2026/",
+   "date": "2026-10-29"
+  }
+ ],
+ "notes": "No randomized head-to-head trial compares lorundrostat with baxdrostat or spironolactone, and none is registered; no baxdrostat trial has an ASI or spironolactone comparator arm (the only active comparator is dapagliflozin, NCT06268873, an add-on design in CKD). The only direct ASI-versus-MRA BP trial is the 2009 LCI699 versus eplerenone study, where eplerenone won, which is a different compound and not evidence about current drugs. The only head-to-head trials of a current ASI against spironolactone are two vicadrostat Phase 2 mechanistic studies reading out in 2028, with no BP endpoint. Drug to beat is spironolactone because the class record names it the standard of care; baxdrostat is the nearer commercial rival. Indirect evidence (abstracts only, effect sizes as reported there): a Bucher comparison (PMID 43017662) gave baxdrostat 2 mg -10.22 vs lorundrostat 50 mg -7.87 and 100 mg -6.66 mmHg, with baxdrostat 2 mg ahead of lorundrostat 100 mg by 3.56 mmHg (P=0.043) but the pooled difference not significant (P=0.163) and no significant hyperkalemia difference. Network meta-analyses place spironolactone (-10.8 to -12.4 mmHg office) ahead of baxdrostat (-9.1) and lorundrostat (-6.8) (PMID 42757615), and one found no significant head-to-head differences among add-on treatments (PMID 42832922); these pool different timepoints, BP methods and populations. The Launch-HTN, BaxHTN and PATHWAY-2 BP figures use different methods (automated office, seated clinic, home BP crossover) and potassium definitions differ, so cross-trial gaps are directional only. Unverified: the lorundrostat week 12 value of -11.6 mmHg and 46% below 130 mmHg (company data), Baxfendy Q3 sales of $9M, about 12,000 patient starts and the $10,950 list price (from the Mineralys company record), the ICER 'promising but inconclusive' rating (the ICER page shows no rating), the registry id of PATHWAY-2, and results of NCT00758524 and NCT02603809. The company's 'nine months later' statement conflicts with the 15 May to 22 Dec 2026 interval (about seven months), which this record uses. The records for eplerenone, osilodrostat and aliskiren studies are older and were not examined beyond registry listings.",
+ "_challenged": false,
+ "_changes": []
+}

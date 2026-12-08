@@ -1,0 +1,423 @@
+{
+ "id": "gist",
+ "name": "Gastrointestinal stromal tumor after imatinib",
+ "area": "Oncology",
+ "definition": "Gastrointestinal stromal tumor (GIST) is a sarcoma of the digestive tract, driven in most cases by activating mutations in the KIT or PDGFRA genes. This class covers adults with advanced or metastatic GIST whose disease progressed on, or who could not tolerate, first-line imatinib, plus the later lines that follow.",
+ "epidemiology": "The US sees roughly 5,000 to 6,000 new GIST cases a year, and about 80 percent carry KIT mutations (unverified, from memory). Most advanced patients progress on imatinib after a median of about two years, so the post-imatinib pool is a few thousand US patients at any time (unverified estimate); no primary source with US or European second-line patient counts was found.",
+ "standardOfCare": "Imatinib is first line. Until 24 Nov 2026, second line was sunitinib alone (approved 2006), followed by regorafenib in third line and ripretinib after three or more kinase inhibitors. Avapritinib is limited to PDGFRA exon 18 mutations, and bezuclastinib plus sunitinib is now the first new second-line regimen in over 20 years.",
+ "standardOfCareShort": "Sunitinib, regorafenib, ripretinib, bezuclastinib plus sunitinib",
+ "marketSize": "No class total was found in a primary source. Blueprint reported Ayvakit global net sales of $479.0 million in 2024, but that total includes systemic mastocytosis and most of it is not GIST; sales of Sutent, Stivarga and Qinlock are approximate and unverified. Ekitna launched at a list price just over $49,000 a month (company record, not in the release fetched), about $1.1 million per course at the 23.3-month estimated mean duration.",
+ "unmetNeed": "Median progression-free survival on second-line sunitinib is still only 8 to 9 months in the two Phase 3 control arms, and no approved drug is active across all KIT resistance mutations as a single agent. Overall survival benefit is unproven in second line, and sunitinib and the new combination both carry hepatotoxicity boxed warnings.",
+ "drugs": [
+  {
+   "drug": "bezuclastinib",
+   "brand": "Ekitna",
+   "company": "Cogent Biosciences",
+   "ticker": "COGT",
+   "tracked": true,
+   "trackedTicker": "COGT",
+   "mechanism": "Selective type I KIT inhibitor covering exon 11, 17 and 18 mutations; paired with sunitinib, which covers exon 13 and 14 mutations.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA approved and launched 24 Nov 2026 (FDA novel approvals page), six days before the 30 Nov PDUFA date; European filing planned for 2027 (company record, not confirmed in pages fetched).",
+   "dosing": "Oral: bezuclastinib 600 mg once daily (company record) with sunitinib 37.5 mg once daily (confirmed in ClinicalTrials.gov); liver tests every four-week cycle (company record).",
+   "keyTrial": "PEAK Part 2 (NCT05208047): Phase 3, open-label, 1:1 randomized, imatinib-resistant or intolerant GIST; bezuclastinib plus sunitinib versus sunitinib 37.5 mg alone. The company record gives n=413 (204 versus 209) and 61% control crossover; ClinicalTrials.gov lists 388 planned for Part 2, and neither figure appears in the releases fetched (unverified).",
+   "efficacy": "Median progression-free survival by blinded central review 16.5 versus 9.2 months, hazard ratio 0.50 (95% CI 0.39-0.65), p<0.0001; objective response rate 46% versus 26%. Time to second progression hazard ratio 0.57 (median not reached versus 21 months); overall survival immature.",
+   "safety": "Boxed warning for hepatotoxicity; label ALT/AST increase 43% (8% grade 3) and bilirubin increase 13% (0.5% grade 3); most common reactions are diarrhea, transaminase rise, hypertension, dysgeusia and nausea. In PEAK, grade 3 or higher ALT/AST was 10.8% versus 1.4% on sunitinib alone, hypertension 29.4% versus 27.4%, treatment-related discontinuation 7.4% versus 3.8%, and 1.5% (3 patients) stopped bezuclastinib for ALT/AST.",
+   "differentiation": "Only approved regimen to beat sunitinib in a randomized second-line Phase 3, with a median progression-free survival gain of about 7 months.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026 (launched 24 Nov 2026)",
+   "sourceUrl": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-approval-and-launch-of-ekitnatm-rn5ctmy1xyo6.html"
+  },
+  {
+   "drug": "sunitinib",
+   "brand": "Sutent",
+   "company": "Pfizer (generics from other makers)",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Multi-targeted tyrosine kinase inhibitor (KIT exon 13 and 14 resistance mutations, VEGFR, PDGFR).",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA approved January 2006 for GIST after imatinib; US generics since about 2021 (unverified); Sutent label last updated 20 Feb 2026.",
+   "dosing": "Oral: 50 mg once daily, 4 weeks on and 2 weeks off (label); dose reductions in steps; 37.5 mg continuous was the control dose in PEAK.",
+   "keyTrial": "Demetri 2006: Phase 3, n=312 interim ITT (207 versus 105), imatinib-failed GIST, sunitinib versus placebo 2:1, unblinded early. Sunitinib is also the control arm in PEAK and INTRIGUE (n=227).",
+   "efficacy": "Label: median time to progression 27.3 versus 6.4 weeks, hazard ratio 0.33, p<0.0001; progression-free survival 24.1 versus 6.0 weeks; objective response rate 6.8% versus 0%; final overall survival hazard ratio 0.876, not significant. As a control arm, median progression-free survival was 9.2 months in PEAK and 8.3 months in INTRIGUE.",
+   "safety": "Boxed warning for hepatotoxicity (may be severe and fatal). In the label's placebo-controlled GIST study, grade 3-4 adverse reactions were 56% versus 51%, and hypertension 15% (4% grade 3-4); the draft's serious adverse event figure of 20% versus 5% could not be confirmed (unverified). In control arms, grade 3 or higher hypertension was 27.4% (PEAK, 37.5 mg) and 26.7% (INTRIGUE, 50 mg 4/2), and grade 3/4 adverse events 65.6% in INTRIGUE.",
+   "differentiation": "Entrenched, low-cost second-line standard that every new entrant must beat or be added to.",
+   "annualSalesUSDm": 200,
+   "salesYear": "approx. 2023, all indications (unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c"
+  },
+  {
+   "drug": "regorafenib",
+   "brand": "Stivarga",
+   "company": "Bayer",
+   "ticker": "BAYRY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Multi-kinase inhibitor (KIT, PDGFR, VEGFR, RAF) with broad activity against secondary KIT mutations.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA approved February 2013 for GIST after imatinib and sunitinib (third line).",
+   "dosing": "Oral: 160 mg once daily for 21 days of each 28-day cycle, after a low-fat meal.",
+   "keyTrial": "GRID: Phase 3, n=199, imatinib- and sunitinib-failed GIST, regorafenib (n=133) versus placebo (n=66); 85% of placebo patients crossed over.",
+   "efficacy": "Median progression-free survival 4.8 versus 0.9 months, hazard ratio 0.27 (95% CI 0.19-0.39), p<0.0001; median overall survival 17.4 months in both arms after crossover (label); objective response rate about 4.5% (unverified).",
+   "safety": "Boxed warning for hepatotoxicity. Publication: grade 3 or higher treatment-related hypertension 23%, hand-foot skin reaction 20%, diarrhea 5%; 98% had a drug-related adverse event. The label reports 2.3% stopping for adverse events, but the table was read from a flattened page (unverified).",
+   "differentiation": "Standard third-line option; beat avapritinib head to head in VOYAGER (5.6 versus 4.2 months).",
+   "annualSalesUSDm": 300,
+   "salesYear": "approx. 2023, all indications, mostly colorectal and liver cancer (unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7"
+  },
+  {
+   "drug": "ripretinib",
+   "brand": "Qinlock",
+   "company": "Deciphera Pharmaceuticals (Ono Pharmaceutical)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Switch-control KIT and PDGFRA inhibitor with broad activity across primary and secondary mutations, strongest against exon 17 and 18.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA approved May 2020 for GIST after three or more kinase inhibitors including imatinib; second-line INTRIGUE missed its primary endpoint; INSIGHT subgroup trial primary completion Dec 2027. Ono filed in Japan in Mar 2026 (Ono notice).",
+   "dosing": "Oral: 150 mg once daily, continuous.",
+   "keyTrial": "INTRIGUE: Phase 3, n=453, open-label, second line after imatinib, ripretinib (n=226) versus sunitinib 50 mg 4/2 (n=227). INVICTUS: Phase 3, n=129, fourth line, versus placebo (85 versus 44).",
+   "efficacy": "INTRIGUE: median progression-free survival 8.0 versus 8.3 months overall (hazard ratio 1.05, not superior; objective response rate 21.7% versus 17.6%); in the KIT exon 11 group 8.3 versus 7.0 months and response rate 23.9% versus 14.6%. INVICTUS (label): 6.3 versus 1.0 months, hazard ratio 0.15, response rate 9% versus 0%.",
+   "safety": "INTRIGUE: grade 3/4 treatment-emergent events 41.3% versus 65.6% for sunitinib, hypertension 8.5% versus 26.7%, discontinuation for adverse events 3.6% versus 7.7%, dose reductions 20.2% versus 48.0%. INVICTUS label: alopecia 52%, grade 3-4 hypertension 7%, discontinuation 8%, cutaneous squamous cell carcinoma 4.7%.",
+   "differentiation": "Better tolerated than sunitinib but not more effective overall; benefit is concentrated in exon 17 and 18 mutations.",
+   "annualSalesUSDm": 163,
+   "salesYear": "2023 (unverified, as reported by Deciphera before the Ono acquisition closed June 2024)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f18e462-03dd-4296-a02a-a0577e3ee78d"
+  },
+  {
+   "drug": "avapritinib",
+   "brand": "Ayvakit",
+   "company": "Blueprint Medicines (Sanofi)",
+   "ticker": "SNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Type I KIT and PDGFRA inhibitor active against activation-loop mutations, including PDGFRA D842V.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA approved January 2020 for PDGFRA exon 18 mutant GIST only; failed third-line VOYAGER versus regorafenib.",
+   "dosing": "Oral: 300 mg once daily (PDGFRA exon 18 GIST label).",
+   "keyTrial": "VOYAGER: Phase 3, n=476, third line or later, avapritinib (n=240) versus regorafenib (n=236). NAVIGATOR: Phase 1, GIST label cohorts of 43 (exon 18) and 38 (D842V).",
+   "efficacy": "VOYAGER: median progression-free survival 4.2 versus 5.6 months, hazard ratio 1.25 (95% CI 0.99-1.57), primary endpoint missed; objective response rate 17.1% versus 7.2%. NAVIGATOR label: response rate 84% in PDGFRA exon 18 and 89% in D842V.",
+   "safety": "VOYAGER grade 3 or higher treatment-related events 55.2% versus 57.7% for regorafenib. NAVIGATOR label (n=204): edema 72%, cognitive impairment 48%, permanent discontinuation 16%; intracranial hemorrhage 2.9% across GIST and advanced mastocytosis.",
+   "differentiation": "Defines the PDGFRA exon 18 niche; does not compete in KIT-mutant second line.",
+   "annualSalesUSDm": 479,
+   "salesYear": "2024, total across GIST and systemic mastocytosis (Blueprint FY2024 release)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=645c887c-8cd4-4623-8da9-ac223d71a8b9"
+  },
+  {
+   "drug": "velzatinib (IDRX-42)",
+   "brand": "",
+   "company": "GSK (acquired IDRx in 2025)",
+   "ticker": "GSK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective KIT inhibitor designed to cover primary and secondary KIT mutations across exons 9, 11, 13, 14, 17 and 18 as a single agent.",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "StrateGIST 3 (second line) started 3 Dec 2025, primary completion 30 May 2028; first-line StrateGIST Frontline Phase 3 (n=800, NCT07585266) recruiting with primary completion Aug 2032.",
+   "dosing": "Oral: once or twice daily in 28-day cycles (ClinicalTrials.gov); recommended Phase 1b dose 400 mg once daily (unverified).",
+   "keyTrial": "StrateGIST 3 (NCT07218926): Phase 3, n=450, open-label, imatinib-failed GIST, velzatinib versus sunitinib, primary endpoint progression-free survival. Phase 1/1b StrateGIST 1 (NCT05489237), n=276, includes a cohort after prior bezuclastinib plus sunitinib.",
+   "efficacy": "Company-reported StrateGIST 1 data (CTOS 2024; the Business Wire page returned an error, so unverified): objective response rate 26% (10 of 38) at the recommended dose; median progression-free survival 12.9 months third line and 11.0 months fourth line or later without prior ripretinib. No controlled efficacy data.",
+   "safety": "Company-reported (unverified): mostly grade 1 gastrointestinal events and fatigue, 8% dose reduction and no treatment-related discontinuation at the recommended dose in 2024. No controlled safety data.",
+   "differentiation": "Single-agent, broad KIT coverage with a clean early safety record; the main long-term threat to a two-drug regimen.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07218926"
+  },
+  {
+   "drug": "NB003",
+   "brand": "",
+   "company": "Ningbo Newbay Technology Development",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral KIT-directed tyrosine kinase inhibitor for advanced GIST (the registry record does not describe the mechanism).",
+   "modality": "Small molecule",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2/3 GISTAR-1 (NCT07379047) started 11 May 2026; primary completion Aug 2028; China-led development.",
+   "dosing": "Oral: 15 mg twice daily, continuous 28-day cycles.",
+   "keyTrial": "GISTAR-1: Phase 2/3, n=255, open-label; Part 1 randomized versus regorafenib (primary endpoint progression-free survival); Part 2 single-arm (primary endpoint response rate).",
+   "efficacy": "No efficacy data published in the sources reviewed.",
+   "safety": "No safety data published in the sources reviewed.",
+   "differentiation": "Early China-based challenger in the regorafenib setting; no clinical data yet.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07379047"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Median progression-free survival in second-line randomized trials versus sunitinib (months)",
+   "unit": "months",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial comparison of two open-label Phase 3 trials in imatinib-resistant GIST: PEAK used sunitinib 37.5 mg continuous and INTRIGUE used 50 mg 4/2 with no mutation selection. Regorafenib and avapritinib are excluded because their trials were third line or later against placebo or regorafenib.",
+   "values": [
+    {
+     "drug": "bezuclastinib",
+     "value": 16.5,
+     "note": "PEAK Phase 3, with sunitinib, versus sunitinib alone 9.2 months (HR 0.50)"
+    },
+    {
+     "drug": "sunitinib",
+     "value": 9.2,
+     "note": "PEAK control arm; INTRIGUE control arm was 8.3 months"
+    },
+    {
+     "drug": "ripretinib",
+     "value": 8,
+     "note": "INTRIGUE Phase 3, overall population, versus sunitinib 8.3 months (HR 1.05, not superior)"
+    }
+   ]
+  },
+  {
+   "name": "Grade 3 or higher hypertension, treatment-emergent, second-line trials (percent of patients)",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Different trials and sunitinib schedules (PEAK 37.5 mg continuous; INTRIGUE 50 mg 4/2, where sunitinib was 26.7%). Hypertension is a VEGFR effect that tracks the sunitinib backbone, so it does not capture bezuclastinib's liver risk (grade 3 or higher ALT/AST 10.8% versus 1.4%).",
+   "values": [
+    {
+     "drug": "bezuclastinib",
+     "value": 29.4,
+     "note": "PEAK, combination with sunitinib"
+    },
+    {
+     "drug": "sunitinib",
+     "value": 27.4,
+     "note": "PEAK control arm"
+    },
+    {
+     "drug": "ripretinib",
+     "value": 8.5,
+     "note": "INTRIGUE, grade 3/4 treatment-emergent"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "COGT",
+   "assetId": "bezuclastinib-gist-2l",
+   "drug": "bezuclastinib",
+   "verdict": "Differentiated",
+   "summary": "Bezuclastinib plus sunitinib is the only regimen to beat sunitinib in a randomized second-line Phase 3 (progression-free survival hazard ratio 0.50) and was approved 24 Nov 2026. The efficacy gain comes with added liver toxicity on top of a hepatotoxicity boxed warning, an open-label design, immature overall survival and a two-drug regimen at a high list price. GSK's velzatinib is the main asset that could displace it, but its Phase 3 does not complete until May 2028.",
+   "efficacyVs": "Median progression-free survival 16.5 versus 9.2 months for sunitinib alone, against ripretinib's 8.0 versus 8.3 in INTRIGUE; response rate 46% versus 26%. Overall survival is immature and likely blurred by crossover (company record says 61%, unverified).",
+   "safetyVs": "Grade 3 or higher ALT/AST rises 10.8% versus 1.4% and treatment-related discontinuation 7.4% versus 3.8%, with 1.5% stopping bezuclastinib for liver events. Ripretinib is better tolerated (grade 3/4 events 41.3% versus 65.6% for sunitinib) but did not extend progression-free survival; velzatinib has no controlled safety data.",
+   "convenienceVs": "All oral and once daily, with sunitinib given as 37.5 mg continuous and liver tests each four-week cycle. Needs eight 75 mg bezuclastinib tablets (company record) plus sunitinib, versus one 150 mg ripretinib tablet or sunitinib's 4-on, 2-off schedule.",
+   "timingAndCommercial": "First new second-line regimen since 2006, about 18 months ahead of the first competing Phase 3 completion (velzatinib, May 2028) before any filing. List price just over $49,000 a month (company record) implies about $1.1 million per course at the 23.3-month estimate, against low-cost generic sunitinib, so payer step edits and shorter real-world duration are the main risks. Cogent sells alone in the US, holds worldwide rights per the company record, and reported $791.1 million cash at 30 Sep 2026, which it says funds operations into late 2028.",
+   "whatWouldChangeView": "Upgrade to Best-in-class potential if overall survival or a PEAK exon-subgroup analysis shows a survival benefit and real-world liver events stay near trial rates. Downgrade to Comparable if liver discontinuations run well above trial, payers restrict use to a narrow subgroup, or velzatinib matches sunitinib-beating progression-free survival with no liver signal."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-03-10",
+   "dateLabel": "Mar 2027 (estimated primary completion)",
+   "company": "GSK",
+   "drug": "velzatinib (IDRX-42)",
+   "event": "Phase 1/1b StrateGIST 1 (n=276) reaches estimated primary completion; updated data may follow at 2027 sarcoma or oncology meetings (timing of presentation not announced).",
+   "whyItMatters": "Larger post-imatinib response and duration data, including patients previously treated with bezuclastinib plus sunitinib, would test whether the single-agent profile can approach 16.5 months."
+  },
+  {
+   "date": "2027-10-31",
+   "dateLabel": "Oct 2027 (estimated primary completion)",
+   "company": "Kumquat Biosciences",
+   "drug": "KQB198 with imatinib",
+   "event": "Phase 2 SynerGIST-1st Line (n=46) reaches primary completion in first-line GIST.",
+   "whyItMatters": "A first-line combination that delays imatinib resistance would shrink the later second-line pool for Ekitna."
+  },
+  {
+   "date": "2027-11-29",
+   "dateLabel": "Nov 2027 (estimated primary completion)",
+   "company": "GSK",
+   "drug": "velzatinib",
+   "event": "Phase 2 study in GIST after prior kinase inhibitors (n=24, NCT07689201) reaches primary completion.",
+   "whyItMatters": "Small data set that adds to the response and safety record GSK needs before the Phase 3 reads out."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "Dec 2027 (estimated primary completion)",
+   "company": "Deciphera (Ono)",
+   "drug": "ripretinib",
+   "event": "INSIGHT Phase 3 (n=54) of ripretinib versus sunitinib in KIT exon 11 plus 17/18 mutant GIST reaches primary completion.",
+   "whyItMatters": "A win in this exon 17/18 subgroup would let ripretinib compete for the mutation group that bezuclastinib targets; the exploratory INTRIGUE ctDNA subgroup (14.2 versus 1.5 months, n=52) makes it plausible but small."
+  },
+  {
+   "date": "2028-05-30",
+   "dateLabel": "30 May 2028 (estimated primary completion)",
+   "company": "GSK",
+   "drug": "velzatinib (IDRX-42)",
+   "event": "StrateGIST 3 Phase 3 versus sunitinib (n=450) reaches primary completion; progression-free survival is the primary endpoint.",
+   "whyItMatters": "The key threat to bezuclastinib plus sunitinib: a single oral drug that beats sunitinib would face a similar efficacy bar and could be filed after the readout."
+  },
+  {
+   "date": "2028-05-31",
+   "dateLabel": "May 2028 (estimated primary completion)",
+   "company": "Deciphera (Ono)",
+   "drug": "DCC-3009",
+   "event": "Phase 1/2 master protocol in GIST (n=155) reaches estimated primary completion.",
+   "whyItMatters": "A next-generation pan-KIT inhibitor from the ripretinib maker could become a later-line or combination option."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Cogent Biosciences, FDA approval and launch of Ekitna (via Stock Titan)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-approval-and-launch-of-ekitnatm-rn5ctmy1xyo6.html"
+  },
+  {
+   "name": "Cogent Biosciences, detailed PEAK Phase 3 data at ASCO (via Stock Titan)",
+   "date": "2026.05.30",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-detailed-clinical-data-from-peak-phase-78y6ybjvrvx6.html"
+  },
+  {
+   "name": "Cogent Biosciences, Q3 2026 business highlights (via Stock Titan)",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-reports-recent-business-highlights-and-third-gt1esw1geo5o.html"
+  },
+  {
+   "name": "FDA, Novel Drug Approvals for 2026 (Ekitna listed 11/24/2026)",
+   "date": "2026.11.24",
+   "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+  },
+  {
+   "name": "ClinicalTrials.gov, PEAK bezuclastinib plus sunitinib (NCT05208047)",
+   "date": "2026.11.19",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05208047"
+  },
+  {
+   "name": "ClinicalTrials.gov, StrateGIST 3 velzatinib versus sunitinib (NCT07218926)",
+   "date": "2026.10.05",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07218926"
+  },
+  {
+   "name": "ClinicalTrials.gov, StrateGIST 1 IDRX-42 Phase 1/1b (NCT05489237)",
+   "date": "2026.10.05",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05489237"
+  },
+  {
+   "name": "ClinicalTrials.gov, NB003 GISTAR-1 Phase 2/3 (NCT07379047)",
+   "date": "2026.11.12",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07379047"
+  },
+  {
+   "name": "ClinicalTrials.gov, INSIGHT ripretinib versus sunitinib (NCT05734105)",
+   "date": "2025.12.17",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05734105"
+  },
+  {
+   "name": "ClinicalTrials.gov, recruiting and active GIST studies listing",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=gastrointestinal+stromal+tumor&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&pageSize=60"
+  },
+  {
+   "name": "Heinrich et al., INTRIGUE ripretinib versus sunitinib, J Clin Oncol 2022 (abstract and PMC full text)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35947817/"
+  },
+  {
+   "name": "Heinrich et al., INTRIGUE ctDNA analysis, Nature Medicine 2024",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38182785/"
+  },
+  {
+   "name": "Blay et al., INVICTUS ripretinib versus placebo, Lancet Oncol 2020",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32511981/"
+  },
+  {
+   "name": "Demetri et al., GRID regorafenib versus placebo, Lancet 2013",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23177515/"
+  },
+  {
+   "name": "Demetri et al., sunitinib versus placebo after imatinib, Lancet 2006",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17046465/"
+  },
+  {
+   "name": "Heinrich et al., VOYAGER avapritinib versus regorafenib, J Clin Oncol 2021",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34343033/"
+  },
+  {
+   "name": "DailyMed, Sutent (sunitinib) label, updated 20 Feb 2026",
+   "date": "2026.02.20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c"
+  },
+  {
+   "name": "DailyMed, Stivarga (regorafenib) label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7"
+  },
+  {
+   "name": "DailyMed, Qinlock (ripretinib) label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f18e462-03dd-4296-a02a-a0577e3ee78d"
+  },
+  {
+   "name": "DailyMed, Ayvakit (avapritinib) label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=645c887c-8cd4-4623-8da9-ac223d71a8b9"
+  },
+  {
+   "name": "Blueprint Medicines, Q4 and full-year 2024 results (via Stock Titan)",
+   "url": "https://www.stocktitan.net/news/BPMC/blueprint-medicines-reports-fourth-quarter-and-full-year-2024-7cftjcljx51n.html"
+  },
+  {
+   "name": "IDRx, updated Phase 1 StrateGIST 1 data at CTOS 2024 (Business Wire; page returned HTTP 403 and was not opened, so velzatinib efficacy figures are unverified)",
+   "date": "2024.11.13",
+   "url": "https://www.businesswire.com/news/home/20241113773722/en/IDRx-Announces-Updated-Phase-1-Data-from-Ongoing-Phase-11b-StrateGIST-1-Trial-of-IDRX-42-in-Advanced-Gastrointestinal-Stromal-Tumors-GIST-at-CTOS-2024"
+  }
+ ],
+ "researchNotes": "Confirmed from pages fetched in this session: Ekitna approval on 24 Nov 2026 (FDA novel approvals page, Cogent release); PEAK progression-free survival, hazard ratio, response rate, time to second progression, grade 3+ events and discontinuations (ASCO release); label ALT/AST 43% (8% grade 3), bilirubin 13% (0.5% grade 3) and 23.3-month mean duration (approval release; the ASCO release says 21.4 months at an earlier cutoff); $791.1 million cash and PDUFA dates (Q3 release); sunitinib 37.5 mg in both PEAK arms (ClinicalTrials.gov); INTRIGUE, INVICTUS, GRID, VOYAGER and 2006 sunitinib figures (PubMed, PMC, DailyMed labels); trial designs and dates for velzatinib, NB003, INSIGHT and DCC-3009 (ClinicalTrials.gov). Not confirmed in any fetched page: PEAK n=413 and 61% crossover (registry lists 388 planned for Part 2), the 600 mg bezuclastinib dose, the $49,000 monthly price, label figures for 387 patients, serious and fatal reactions and dose interruptions, the European 2027 filing plan, and Plexxikon licence terms; these come from the company record. Unverified: all brand sales except Ayvakit 2024 (Sutent, Stivarga and Qinlock figures not found in Pfizer, Bayer or Ono pages), Stivarga response rate and discontinuation, sunitinib serious adverse events 20% versus 5% and generic entry year, US incidence, and all velzatinib company-reported data. Cross-trial caveats: PEAK and INTRIGUE differ in sunitinib dose and mutation selection, and later-line trials used placebo or regorafenib controls. Left out: imatinib (first line only), pimitespib (approved in Japan, US Phase 1 with imatinib, not verified further), KQB198 and DCC-3009 (early stage, catalyst list only), THE-630 (discontinued before this window), SDH-deficient GIST work (different subtype), and NB003's Aug 2028 primary completion, which falls after the catalyst window. Ono filed ripretinib in Japan in Mar 2026 (Ono news list), which does not affect the US. Cogent's other PDUFA dates (30 Dec 2026 and 29 Jun 2027 for systemic mastocytosis) concern its own pipeline.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": false,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "ponatinib (30 mg, POETIG)",
+    "company": "Academic sponsor (multicenter)",
+    "stage": "Phase 2, published Clin Cancer Res Oct 2025 (PMID 40729398)",
+    "why": "Median PFS 2.1 months in post-imatinib cohorts A+B (n=19), but not randomized vs sunitinib, PFS definition and number of prior lines not stated, primary endpoint (16-week clinical benefit rate) missed; no hypertension rate given"
+   },
+   {
+    "drug": "lenvatinib",
+    "company": "Academic sponsor",
+    "stage": "Phase 2 randomized vs placebo (NCT04193553), n=77, completed Jan 2024",
+    "why": "Third line or later after imatinib and sunitinib; no results posted on the registry and no publication found"
+   },
+   {
+    "drug": "avelumab + axitinib (AXAGIST)",
+    "company": "Academic sponsor",
+    "stage": "Phase 2 single-arm (NCT04258956), n=58, published Eur J Cancer 2025 (PMID 40499273)",
+    "why": "Mostly third line or later; median PFS 4.6 months but different line and design; grade 3+ hypertension not reported"
+   },
+   {
+    "drug": "rogaratinib",
+    "company": "Bayer (NCI-sponsored study)",
+    "stage": "Phase 2 (NCT04595747), n=24, Nat Med May 2026 (PMID 42191879)",
+    "why": "SDH-deficient GIST only (different subtype); PFS 31.0 months not comparable to the second-line KIT-mutant metric"
+   },
+   {
+    "drug": "olverembatinib (HQP1351)",
+    "company": "Ascentage Pharma",
+    "stage": "Phase 1/1b published Signal Transduct Target Ther Nov 2025 (PMID 41184234); Phase 3 in SDH-deficient GIST recruiting",
+    "why": "SDH-deficient subtype and TKI-failed population, not randomized vs sunitinib; no hypertension rate given"
+   },
+   {
+    "drug": "pimitespib",
+    "company": "Taiho",
+    "stage": "Approved in Japan; Phase 3 CHAPTER-GIST-301 (fourth line, versus placebo)",
+    "why": "Fourth-line placebo-controlled trial; no median PFS or hypertension figures found on matching measures; approved in Japan"
+   },
+   {
+    "drug": "imatinib + binimetinib",
+    "company": "Academic sponsor",
+    "stage": "Phase 2 (ctDNA analysis, Clin Cancer Res Oct 2025, PMID 40694085)",
+    "why": "First-line population; no median PFS or hypertension rate reported"
+   }
+  ],
+  "dropped": [],
+  "notes": "I used no web searches; I read the ClinicalTrials.gov GIST listing (60 Phase 1-3 studies) and PubMed abstracts for 2025-2026 GIST Phase 1b/2 publications. No unapproved Phase 2 drug had a number on the same measure as either metric (median PFS in second-line randomized trials versus sunitinib, or grade 3+ hypertension in second-line trials): the only randomized second-line Phase 2 (NCT04633122) is ripretinib, already approved and in the table, and the other Phase 2 results are later-line, single-arm, placebo-controlled or SDH-deficient. Gaps: the Stock Titan GSK pages I opened did not show velzatinib news, so no verified velzatinib or NB003 efficacy was found for valuesForExisting, and lenvatinib Phase 2 (NCT04193553) has no posted or located results."
+ }
+}

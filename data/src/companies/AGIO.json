@@ -1,0 +1,898 @@
+{
+ "ticker": "AGIO",
+ "name": "Agios Pharmaceuticals, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Cambridge, Massachusetts",
+ "website": "https://www.agios.com",
+ "status": "independent",
+ "statusNote": "No merger, tender offer or share offering appears in the EDGAR filing list through 16 Nov 2026 (latest items are Schedule 13G amendments) or in company headlines through 25 Nov 2026. The latest 8-K (5 Nov 2026) covers Q3 results only.",
+ "profile": "commercial_stage",
+ "oneLiner": "Agios is a rare-hematology company that sells mitapivat, an oral pyruvate kinase activator, as AQVESME for thalassemia and PYRUKYND for pyruvate kinase (PK) deficiency, and has a US filing pending in sickle cell disease.",
+ "whyOnList": "The FDA decides on mitapivat for sickle cell disease on 1 Feb 2027, an accelerated-approval filing that would add about 75,000 diagnosed US patients aged 16 and older to a thalassemia launch aimed at about 4,000 of 6,000 diagnosed US adults. At $31.50 the market cap is $1.88B with $907M of cash and no debt, so enterprise value is about $1.0B against a product run-rate of $222M a year. The label and safety-program terms, the first sickle cell sales in 2027, the FDA review of Novo Nordisk's rival etavopivat (filed 13 Nov 2026) and progress toward the 2028 non-GAAP profitability target can each move the stock.",
+ "therapeuticAreas": [
+  "Rare hematology",
+  "Rare genetic disease"
+ ],
+ "market": {
+  "price": 31.5,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1884,
+  "sharesBasicM": 59.81,
+  "sharesDilutedM": 62.4,
+  "sharesNote": "59,809,651 common shares outstanding on 30 Oct 2026 (10-Q cover); one share class. Diluted adds 2,230,678 unvested restricted stock units in full, the 166,412 performance units judged probable (of 249,912 outstanding), and about 0.17M net shares from options by the treasury method. The 131,500 market-based units are left out because their price hurdles are unlikely to be met at $31.50. Options: 6,410,883 at a weighted-average exercise price of $38.34 (4,682,168 exercisable at $40.88, which implies about 1.7M unvested at roughly $31.45); I assume about 1.5M are in the money at about $28 (estimate, strike distribution not disclosed). No warrants or convertibles. No financing since 30 Sep 2026; an S-3ASR shelf was filed 12 Feb 2026.",
+  "cashUSDm": 907,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No convertible notes, term loans or royalty-financing liabilities on the 30 Sep 2026 balance sheet. Operating lease liabilities of $26.5M are excluded. The 2024 sale of the vorasidenib royalty to Royalty Pharma was a sale, not a liability.",
+  "quarterlyOpexUSDm": 132.5,
+  "runwayGuidance": "10-Q: cash, cash equivalents and marketable securities of $907.0M are expected to fund current operations for at least the next twelve months. Q3 release: cash plus product revenue and interest income fund the AQVESME launch, sickle cell launch preparation and the pipeline; the goal is non-GAAP profitability in 2028. 2026 operating expense is guided roughly flat on 2025 excluding the $25M Oscotec upfront and a Q4 restructuring charge of about $11M.",
+  "ltmRevenueUSDm": 140.8,
+  "consensusPriceTargetUSD": 45.44,
+  "analystRatingSummary": "10 analysts: 7 Strong Buy, 3 Hold, 0 Sell; mean target $45.44, median $43, range $30 to $74 (stockanalysis.com, data as of 23 Nov 2026). Recent cuts: J.P. Morgan to $30 (20 Nov), Citi to $50 (23 Nov). Finviz shows the same mean from 12 analysts."
+ },
+ "otherAssetsUSDm": 150,
+ "otherAssetsNote": "Retained earn-out on vorasidenib (Servier's Voranigo): Agios keeps 3% of US net sales above $1.0B in each calendar year after selling the rest of the 15% royalty to Royalty Pharma in 2024. Agios booked its first $3.0M in Q3 2026, which implies US sales of about $1.1B in the first nine months of 2026; Royalty Pharma reported Voranigo receipts of $55M in Q3 2026, up 65% year on year. My estimate assumes receipts of about $16M for 2026 rising to $35M to $45M a year by 2029 and holding into the mid-2030s, discounted at 10.5% and cut by about one third because Servier does not publish US sales and the threshold resets every January. Management said on the Q3 call it is pursuing ways to monetize this asset and AG-181. No priority review voucher or listed equity stakes found.",
+ "thesis": {
+  "bull": [
+   "The FDA approves mitapivat in sickle cell disease on or before 1 Feb 2027 with a safety program limited to education or none, and a label covering patients aged 16 and older without subgroup limits.",
+   "AQVESME thalassemia revenue keeps compounding because six-month persistence holds near 75% and new starts settle near 170 to 180 a quarter; Europe adds reimbursed sales through Avanzanite in 2027.",
+   "The R&D headcount cut of more than 35% lowers 2027 operating expense, and revenue growth takes the company to non-GAAP profitability in 2028 without an equity raise.",
+   "Enterprise value of about $1.0B is about 1.6 times my thalassemia peak sales estimate of $600M, so the market pays little for sickle cell and the pipeline.",
+   "AG-236 targets TMPRSS6, the same target as divesiran, whose owner Silence Therapeutics agreed in Oct 2026 to a $1.3B takeover by Merck KGaA; dosing every six months would set AG-236 apart in polycythemia vera."
+  ],
+  "bear": [
+   "RISE UP missed its pain-crisis co-primary endpoint (2.62 versus 3.05 annualized events, p=0.1213), so payers, with a heavier Medicaid mix than thalassemia, may restrict a drug priced like AQVESME (list about $425,000 a year).",
+   "The FDA imposes an AQVESME-style safety program with certification and liver tests every four weeks in sickle cell disease, slowing starts in a population with poor access to care, or issues a complete response.",
+   "Novo Nordisk filed etavopivat, a once-daily drug in the same class, with the FDA and the European regulator on 13 Nov 2026 after a 27% cut in pain crises in the Phase 3 HIBISCUS trial; decisions are expected in 2027 and it could take most of the class.",
+   "AQVESME completed start forms fell from 242 in Q1 to 200 in Q2 and 177 in Q3 2026, about 25% of patients stop within six months, and management will stop reporting the metric.",
+   "The pipeline has thinned: tebapivat was dropped in myelodysplastic syndromes and sickle cell disease in 2026, cevidoplenib missed its Phase 2 primary endpoint and will not start Phase 3 until 2028, and AG-236 is at best third to market."
+  ],
+  "keyDebate": "Can a sickle cell label built on hemoglobin response without a proven pain-crisis benefit, probably with a liver-safety program, support a launch large enough to carry Agios to profitability in 2028 before etavopivat arrives with pain-crisis data?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-13",
+   "windowEnd": "2026-12-13",
+   "dateLabel": "13 Dec 2026",
+   "certainty": "fixed",
+   "event": "AG-236 full six-month Phase 1 healthy-volunteer data at the American Society of Hematology (ASH) meeting, poster 3772",
+   "assetId": "ag-236-polycythemia-vera",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Higher hepcidin with lower serum iron and hematocrit sustained to Month 6 after one dose of 3 to 9 mg/kg, no serious adverse events, supporting dosing every six months.",
+   "sourceUrl": "https://www.stocktitan.net/news/AGIO/agios-to-highlight-strength-and-differentiation-of-rare-hematology-1fr3emdowyyh.html"
+  },
+  {
+   "date": "2026-12-14",
+   "windowEnd": "2026-12-15",
+   "dateLabel": "12-15 Dec 2026",
+   "certainty": "fixed",
+   "event": "ASH 2026: RISE UP open-label extension oral on 12 Dec (hemoglobin response to 115 weeks), post hoc kidney and cardiac analyses, REIGNITE design; virtual investor event 14 Dec",
+   "assetId": "mitapivat-sickle-cell",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Hemoglobin response stays near the 62.7% (74 of 118) in the abstract with no new liver-injury cases in the extension, and management gives detail on the label and safety-program talks.",
+   "sourceUrl": "https://www.stocktitan.net/news/AGIO/agios-to-highlight-strength-and-differentiation-of-rare-hematology-1fr3emdowyyh.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "AG-181 Phase 1b proof-of-mechanism data in phenylketonuria patients",
+   "assetId": "ag-181-phenylketonuria",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Dose-dependent blood phenylalanine reduction of 30% or more with clean safety, enough to attract a partner or buyer. The registry lists primary completion in Jan 2028, so a slip into 2027 is possible.",
+   "sourceUrl": "https://www.tradingkey.com/news/transcripts/262283438-"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "Start of the PreVail Phase 2/3 trial of AG-236 in polycythemia vera (NCT07859423)",
+   "assetId": "ag-236-polycythemia-vera",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Registry status moves to recruiting and the first patient is dosed before year end; the registry showed not yet recruiting with an estimated November 2026 start on 13 Oct 2026.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07859423"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "Mid-Jan 2027 (estimated; 2026 priorities were issued 12 Jan 2026)",
+   "certainty": "estimated",
+   "event": "2027 strategic priorities and milestone guidance around the J.P. Morgan Healthcare Conference",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A 2027 plan that reaffirms 2028 profitability, gives timing for the AG-236 dose-selection readout and reports a deal for AG-181 or the vorasidenib earn-out.",
+   "sourceUrl": "https://finviz.com/news/273237/agios-outlines-2026-strategic-priorities-and-key-milestones-to-accelerate-rare-disease-portfolio-growth"
+  },
+  {
+   "date": "2027-02-01",
+   "windowEnd": "2027-02-01",
+   "dateLabel": "1 Feb 2027",
+   "certainty": "fixed",
+   "event": "FDA decision (Prescription Drug User Fee Act goal date) on the mitapivat supplemental application for sickle cell disease, accelerated approval pathway",
+   "assetId": "mitapivat-sickle-cell",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Approval for patients aged 16 and older with no genotype or baseline-hemoglobin restriction, and either no Risk Evaluation and Mitigation Strategy (REMS) or one limited to education instead of certification and mandatory liver tests.",
+   "sourceUrl": "https://www.stocktitan.net/news/AGIO/agios-announces-new-pdufa-goal-date-of-february-1-2027-for-mitapivat-b8gxlfed3y4l.html"
+  },
+  {
+   "date": "2027-02-11",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Mid-Feb 2027 (estimated; FY2025 was reported 12 Feb 2026)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results, first 2027 guidance and sickle cell launch plan",
+   "assetId": "mitapivat-thalassemia",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Q4 2026 product revenue at or above the roughly $64M implied by the $185M full-year consensus, 2027 operating expense guided below 2026, and a 2027 revenue outlook at or above the $343M consensus.",
+   "sourceUrl": "https://stockanalysis.com/stocks/agio/forecast/"
+  },
+  {
+   "date": "2027-03-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027 (if approved)",
+   "certainty": "guided",
+   "event": "US launch of mitapivat in sickle cell disease",
+   "assetId": "mitapivat-sickle-cell",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Product available within four to six weeks of approval (AQVESME took about five weeks while its REMS was set up), priced in line with AQVESME, with state Medicaid criteria that follow the label.",
+   "sourceUrl": "https://www.tradingkey.com/news/transcripts/262283438-"
+  },
+  {
+   "date": "2027-04-29",
+   "windowEnd": "2027-05-07",
+   "dateLabel": "Late Apr 2027 (estimated; Q1 2026 was reported 29 Apr 2026)",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: first sickle cell sales print and early launch metrics",
+   "assetId": "mitapivat-sickle-cell",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Several hundred sickle cell prescriptions in the first weeks, US revenue above $60M and thalassemia still growing sequentially.",
+   "sourceUrl": "https://www.stocktitan.net/news/AGIO/agios-reports-third-quarter-2026-financial-results-and-provides-6j5w0mj67903.html"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Saudi Food and Drug Authority decision on mitapivat for sickle cell disease (filed Q2 2026)",
+   "assetId": "mitapivat-sickle-cell",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Approval in Saudi Arabia, the largest Gulf market; Agios estimates about 150,000 sickle cell patients across the Gulf states.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000131/agio-20260930.htm"
+  },
+  {
+   "date": "2027-07-29",
+   "windowEnd": "2027-08-06",
+   "dateLabel": "Late Jul 2027 (estimated; Q2 2026 was reported 30 Jul 2026)",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: first full quarter of sickle cell sales",
+   "assetId": "mitapivat-sickle-cell",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Sickle cell revenue of $10M or more in the quarter with persistence at least as good as thalassemia (75% at six months).",
+   "sourceUrl": "https://www.stocktitan.net/news/AGIO/agios-reports-third-quarter-2026-financial-results-and-provides-6j5w0mj67903.html"
+  },
+  {
+   "date": "2027-09-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (Novo Nordisk guidance; no goal date published)",
+   "certainty": "guided",
+   "event": "Competitor event: FDA action on Novo Nordisk's etavopivat in sickle cell disease (application submitted 13 Nov 2026 for ages 12 and older; filing acceptance and review class due by about mid-Jan 2027)",
+   "assetId": "mitapivat-sickle-cell",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 15,
+   "winLooksLike": "For Agios, a good outcome is a delay, a complete response or a liver-safety restriction on etavopivat; posPct is the probability of that outcome and I put etavopivat approval at about 85%. A standard review points to about Nov 2027 and a priority review to about Jul 2027 (my inference). Agios fell about 25% on the HIBISCUS data on 20 Apr 2026.",
+   "sourceUrl": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=920485"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-12",
+   "dateLabel": "Early Nov 2027 (estimated; Q3 2026 was reported 5 Nov 2026)",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: sickle cell and thalassemia trajectory",
+   "assetId": "mitapivat-sickle-cell",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Total product revenue run-rate above $400M a year and an operating loss narrowing toward breakeven.",
+   "sourceUrl": "https://www.stocktitan.net/news/AGIO/agios-reports-third-quarter-2026-financial-results-and-provides-6j5w0mj67903.html"
+  },
+  {
+   "date": "2028-02-10",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "Mid-Feb 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Full-year 2027 results and 2028 guidance against the non-GAAP profitability goal",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "2027 revenue at or above the $343M consensus and 2028 guidance that confirms non-GAAP profitability for the year.",
+   "sourceUrl": "https://www.stocktitan.net/news/AGIO/agios-reports-third-quarter-2026-financial-results-and-provides-6j5w0mj67903.html"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028",
+   "certainty": "guided",
+   "event": "Start of Phase 3 trial of cevidoplenib in immune thrombocytopenia",
+   "assetId": "cevidoplenib-itp",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Manufacturing work finished on time and a Phase 3 design agreed with the FDA using a durable platelet response endpoint.",
+   "sourceUrl": "https://finviz.com/news/358313/agios-enters-exclusive-global-license-agreement-with-oscotec-to-develop-and-commercialize-next-generation-syk-inhibitor-cevidoplenib"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-12",
+   "dateLabel": "Early May 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2028 results: first quarter of the targeted profitability year",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Quarterly product revenue above $110M and a non-GAAP operating result at or near breakeven.",
+   "sourceUrl": "https://www.stocktitan.net/news/AGIO/agios-reports-third-quarter-2026-financial-results-and-provides-6j5w0mj67903.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "mitapivat-thalassemia",
+   "drug": "mitapivat",
+   "brand": "AQVESME (US); PYRUKYND (ex-US)",
+   "codes": "AG-348",
+   "indication": "Anemia in adults with alpha- or beta-thalassemia, transfusion-dependent and non-transfusion-dependent",
+   "modality": "small molecule",
+   "target": "Red blood cell pyruvate kinase (PKR)",
+   "mechanism": "Oral allosteric activator of wild-type and mutant pyruvate kinase that raises ATP in red blood cells and extends their survival.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 23 Dec 2025 and launched late Jan 2026 under a Risk Evaluation and Mitigation Strategy (REMS); also approved in Saudi Arabia (Aug 2025), the UAE (Mar 2026), the EU (22 May 2026) and Oman. Pediatric Phase 3 trials ENERGIZE-Kids and ENERGIZE-Kids-T are recruiting with primary completion in Mar and Jun 2029.",
+   "designations": "FDA orphan drug exclusivity for thalassemia to 23 Dec 2032 (Orange Book)",
+   "rights": "Agios owns worldwide rights. Avanzanite commercializes in the European Economic Area, Switzerland and the UK; NewBridge (acquired by DKSH in Oct 2026) commercializes in the Gulf states. Partner economics are not disclosed.",
+   "econType": "owned",
+   "netMarginPct": 56,
+   "econNote": "US about $430M of peak at a 65% rare-disease margin; ex-US about $170M of end-market sales through distributors at about 35% to Agios after the distributor's share (terms not disclosed, my assumption). (430 x 65 + 170 x 35) / 600 = 56. No royalties owed.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "US adults: about 1,100 on therapy by 2031 (27% of the 4,000-patient launch target, 18% of 6,000 diagnosed adults; built from 619 completed start forms to 30 Sep 2026, quarterly starts falling from 177, 85% fill, 75% six-month persistence, 12% annual attrition) at about $365K net = $400M. List price is about $425K a year (CFO, Dec 2025) and gross-to-net is guided at 10% to 20% per a third-party preview. Add $30M for a pediatric label after 2029 (about 2,000 US children) and $170M ex-US (Europe and Gulf). Truist put the thalassemia peak increment at $320M in Dec 2025; the company says thalassemia plus PK deficiency can exceed $1B globally.",
+   "currentAnnualSalesUSDm": 171,
+   "launchYear": 2026.1,
+   "yearsToPeak": 5,
+   "loeYear": 2038.9,
+   "loeBasis": "Orange Book for AQVESME: compound patent RE49582 expires 11 Apr 2035; crystalline-form patent 11254652 (drug substance and product) expires 21 Nov 2038; thalassemia use patents expire in 2032 and a drug-interaction use patent on 31 Jul 2041. Orphan exclusivity ends 23 Dec 2032. I use the 2038 form patent; a generic that designs around it could enter from Apr 2035.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US, EU and Gulf markets. Remaining risk is commercial: completed start forms fell from 242 to 200 to 177 across the first three quarters, about 25% of patients stop within six months, and Q2 revenue included about $5M of one-time stocking.",
+   "keyTrial": "ENERGIZE (Phase 3, n=194, non-transfusion-dependent, 2:1 mitapivat 100 mg twice daily versus placebo, 24 weeks) and ENERGIZE-T (Phase 3, n=258, transfusion-dependent, 2:1 versus placebo, 48 weeks).",
+   "efficacy": "ENERGIZE: hemoglobin response (mean rise of 1.0 g/dL or more, weeks 12 to 24) in 42.3% versus 1.6%, p<0.0001. ENERGIZE-T: transfusion reduction response (50% or greater cut in units over any 12 weeks) in 30.4% versus 12.6%, p=0.0003.",
+   "safety": "Boxed warning for hepatocellular injury: 5 cases across the two trials (2 of 301 in the double-blind periods, 3 after crossover), 2 hospitalized, all within six months and improved after stopping. Available only through the AQVESME REMS (prescriber, patient and pharmacy enrollment) with liver tests every 4 weeks for 24 weeks. Headache 24.9% versus 10.8% and insomnia 24.3% versus 8.8%; ENERGIZE-T discontinuations for adverse events 6% versus 1%.",
+   "evidenceGaps": "No persistence data beyond six months of commercial use. Long-term effect on iron overload and organ damage rests on open-label extension data. The transfusion-dependent benefit is modest (18-point difference). Pediatric data are not due until 2029.",
+   "nextCatalyst": "Q4 2026 results and 2027 guidance, estimated mid-Feb 2027",
+   "competition": "AQVESME is the only oral drug approved for both transfusion-dependent and non-transfusion-dependent alpha- and beta-thalassemia. Reblozyl (luspatercept) is an injection approved for transfusion-dependent beta-thalassemia, and the gene therapies Casgevy and Zynteglo serve a small transfusion-dependent subset. I found no other pyruvate kinase activator in late-stage thalassemia trials.",
+   "categoryName": "Thalassemia: anemia therapies",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Reblozyl / luspatercept (Bristol Myers Squibb, Merck), Casgevy / exagamglogene autotemcel (Vertex, CRISPR Therapeutics), Zynteglo / betibeglogene autotemcel (Genetix, formerly bluebird bio), deferasirox iron chelation (Novartis and generics), etavopivat (Novo Nordisk, earlier-stage in thalassemia)",
+   "risks": [
+    "New starts keep falling below 177 a quarter and the launch plateaus early",
+    "REMS burden and a 10 to 12 week time to treatment limit community uptake",
+    "Higher Medicaid mix and European pricing pull net price down",
+    "Generic challenge to the 2038 crystalline-form patent, leaving the Apr 2035 compound patent"
+   ],
+   "sources": [
+    {
+     "name": "Agios Q3 2026 results press release",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/AGIO/agios-reports-third-quarter-2026-financial-results-and-provides-6j5w0mj67903.html"
+    },
+    {
+     "name": "AQVESME prescribing information (DailyMed, revised 8/2026)",
+     "date": "2026.08.31",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d4e2654-1636-0d01-e063-6394a90af303"
+    },
+    {
+     "name": "FDA Orange Book patent and exclusivity listing, NDA 216196 product 004 (accessed date)",
+     "date": "2026.11.26",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=004&Appl_No=216196&Appl_type=N"
+    },
+    {
+     "name": "ENERGIZE-T (Lancet 2026;408:1010-1018) and ENERGIZE (Lancet 2025;406:33-42) abstracts, PubMed",
+     "date": "2026.09.12",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42721980,40544857"
+    },
+    {
+     "name": "Reuters via WHBL: AQVESME priced at about $425,000 a year; 4,000 of 6,000 US adults addressable at launch",
+     "date": "2025.12.24",
+     "url": "https://whbl.com/2025/12/24/agios-pharma-shares-jump-as-us-fda-expands-approval-for-blood-disorder-drug/"
+    },
+    {
+     "name": "Agios Q3 2026 earnings call transcript (TradingKey)",
+     "date": "2026.11.05",
+     "url": "https://www.tradingkey.com/news/transcripts/262283438-"
+    },
+    {
+     "name": "Earnings Whispers preview on Finviz (gross-to-net, time to treatment, Q2 stocking)",
+     "date": "2026.10.28",
+     "url": "https://finviz.com/news/410309/agios-faces-first-clean-test-of-akvesme-launch-days-after-sickle-cell-decision"
+    }
+   ]
+  },
+  {
+   "id": "mitapivat-sickle-cell",
+   "drug": "mitapivat",
+   "brand": "Brand for sickle cell disease not announced",
+   "codes": "AG-348",
+   "indication": "Sickle cell disease in patients aged 16 and older",
+   "modality": "small molecule",
+   "target": "Red blood cell pyruvate kinase (PKR)",
+   "mechanism": "Activates pyruvate kinase to raise ATP and lower 2,3-diphosphoglycerate, which reduces hemoglobin S polymerization, sickling and hemolysis.",
+   "stage": "Filed",
+   "stageDetail": "Supplemental New Drug Application for accelerated approval announced 12 May 2026 and accepted with Priority Review on 7 Jul 2026. The FDA asked on 9 Oct for information on whether a REMS is needed, classed Agios' 19 Oct response as a major amendment on 28 Oct, and moved the goal date from 1 Nov 2026 to 1 Feb 2027. Labeling talks, including elements of a potential REMS, continue; a filing was also made in Saudi Arabia in Q2 2026.",
+   "designations": "FDA Priority Review; accelerated approval pathway; EMA orphan designation (10-K). FDA orphan designation for sickle cell disease not re-verified this session.",
+   "rights": "Agios owns worldwide rights; Gulf commercialization through NewBridge (DKSH).",
+   "econType": "owned",
+   "netMarginPct": 57,
+   "econNote": "US about $330M of peak at 62% (a Medicaid-heavy mix lowers net price, not the margin on net sales, but patient-support costs are higher); ex-US about $70M through distributors at about 35%. (330 x 62 + 70 x 35) / 400 = 57. No royalties owed.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "US: about 1,100 patients on therapy at about $300K net (list price near AQVESME's $425K less gross-to-net and a 23.1% Medicaid rebate on more than half of volume) = $330M, about 4% of the 25,000 patients management calls the initial focus. Ex-US $70M, mainly Gulf states. I assume etavopivat, filed 13 Nov 2026, takes the majority of class use from 2028. Published consensus by indication not found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.2,
+   "yearsToPeak": 5,
+   "loeYear": 2038.9,
+   "loeBasis": "Same mitapivat patents as AQVESME: compound patent to Apr 2035, crystalline-form patent to Nov 2038. Seven years of orphan exclusivity from approval would run to early 2034 if the designation applies.",
+   "remainingDevCostUSDm": 70,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed applications succeed about 90% of the time. I cut to 75% because the dataset is contested (pain-crisis co-primary missed, p=0.1213; fatigue endpoint missed), approval rests on hemoglobin response as a surrogate, the FDA raised a liver-safety REMS question three weeks before the original goal date, and the agency rejected another accelerated-approval filing in rare hematology in Feb 2026 (bitopertin). I stay above the 40% to 70% range for contested filings because Agios and the FDA agreed the confirmatory trial before submission, REIGNITE has been dosing since July 2026, the review has Priority status and labeling talks are active.",
+   "keyTrial": "RISE UP Phase 3 (NCT05031780): n=207, randomized 2:1 to mitapivat 100 mg twice daily (138) or placebo (69) for 52 weeks, double-blind, patients aged 16 and older. Confirmatory REIGNITE Phase 3 (NCT07656415, n=159, ages 12 and older, primary endpoint transfusion-free from week 4 to 52) started 21 Jul 2026, primary completion Aug 2029.",
+   "efficacy": "Hemoglobin response (rise of 1.0 g/dL or more, weeks 24 to 52): 40.6% versus 2.9%, p<0.0001. Annualized pain-crisis rate 2.62 versus 3.05, p=0.1213 (co-primary missed). Indirect bilirubin improved (p<0.0001); fatigue score did not (p=0.7112). Post hoc: 23.9% versus 40.6% of patients transfused. Open-label extension: 62.7% (74 of 118) of continuing patients had a hemoglobin response at up to 115 weeks.",
+   "safety": "Serious adverse events 20.3% versus 29.0%; discontinuation for adverse events 4.3% versus 2.9%; deaths 3 (2.2%) versus 2 (2.9%), none judged related. Agios reports no hepatocellular injury cases with the pattern and severity seen in thalassemia, in the trial or in about nine more months of extension data to 9 Oct 2026, but the FDA is still weighing a REMS.",
+   "evidenceGaps": "No proven reduction in pain crises or hospitalizations; kidney and cardiac findings are post hoc; the transfusion benefit that REIGNITE must confirm will not read out until 2029; no data under age 16.",
+   "nextCatalyst": "FDA decision on 1 Feb 2027",
+   "competition": "Novo Nordisk's etavopivat, a once-daily drug in the same class, met both co-primary endpoints in the 385-patient Phase 3 HIBISCUS trial (27% fewer pain crises; hemoglobin response 48.7% versus 7.2%) and was submitted to the FDA and the European regulator on 13 Nov 2026 for ages 12 and older, with decisions expected in 2027. Hydroxyurea remains first line; Adakveo and the gene therapies Casgevy and Lyfgenia are approved. Mitapivat would reach the market first, by months, with weaker outcome data, twice-daily dosing and a narrower age range.",
+   "categoryName": "Sickle cell disease: pyruvate kinase activators and hemoglobin-raising agents",
+   "categoryArea": "Hematology",
+   "categoryComparators": "etavopivat (Novo Nordisk), hydroxyurea (generic), Adakveo / crizanlizumab (Novartis), Endari / L-glutamine (Emmaus), Casgevy (Vertex, CRISPR Therapeutics), Lyfgenia (Genetix, formerly bluebird bio), osivelotor (Pfizer), pociredir (Fulcrum Therapeutics)",
+   "risks": [
+    "Complete response or a restrictive REMS on 1 Feb 2027",
+    "Payer restrictions because the pain-crisis endpoint was missed",
+    "Etavopivat approval in 2027 with pain-crisis data, once-daily dosing and a label from age 12",
+    "Accelerated approval could be withdrawn if REIGNITE fails in 2029"
+   ],
+   "sources": [
+    {
+     "name": "Agios press release: new PDUFA goal date of 1 Feb 2027",
+     "date": "2026.10.30",
+     "url": "https://www.stocktitan.net/news/AGIO/agios-announces-new-pdufa-goal-date-of-february-1-2027-for-mitapivat-b8gxlfed3y4l.html"
+    },
+    {
+     "name": "Agios press release: RISE UP Phase 3 topline results",
+     "date": "2025.11.19",
+     "url": "https://finviz.com/news/233600/agios-announces-topline-results-from-rise-up-phase-3-trial-of-mitapivat-in-sickle-cell-disease"
+    },
+    {
+     "name": "Agios Form 10-K for 2025 (RISE UP results, populations)",
+     "date": "2026.02.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000025/agio-20251231.htm"
+    },
+    {
+     "name": "Agios press release: RISE UP at EHA 2026 plenary (transfusion analyses)",
+     "date": "2026.06.13",
+     "url": "https://www.stocktitan.net/news/AGIO/agios-showcases-rise-up-phase-3-results-at-eha-2026-plenary-session-xprwslsthvbs.html"
+    },
+    {
+     "name": "Agios press release: pre-sNDA meeting outcome",
+     "date": "2026.03.31",
+     "url": "https://finviz.com/news/341109/agios-advances-mitapivat-toward-potential-us-accelerated-approval-in-sickle-cell-disease-following-pre-snda-meeting-with-fda"
+    },
+    {
+     "name": "Agios press release: sNDA submitted after agreement with FDA on confirmatory trial",
+     "date": "2026.05.12",
+     "url": "https://finviz.com/news/353464/agios-submits-snda-to-fda-for-us-accelerated-approval-of-mitapivat-in-sickle-cell-disease"
+    },
+    {
+     "name": "Agios press release: ASH 2026 data preview (open-label extension)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/AGIO/agios-to-highlight-strength-and-differentiation-of-rare-hematology-1fr3emdowyyh.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07656415 (REIGNITE)",
+     "date": "2026.10.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07656415"
+    },
+    {
+     "name": "Novo Nordisk release: etavopivat submitted to FDA and EMA",
+     "date": "2026.11.13",
+     "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=920485"
+    },
+    {
+     "name": "HCPLive: etavopivat submitted to FDA after HIBISCUS",
+     "date": "2026.11.13",
+     "url": "https://www.hcplive.com/view/etavopivat-submitted-to-fda-after-27-voc-reduction-in-phase-3-scd-trial"
+    },
+    {
+     "name": "HCPLive: Phase 3 HIBISCUS etavopivat topline",
+     "date": "2026.04.20",
+     "url": "https://www.hcplive.com/view/phase-3-hibiscus-etavopivat-cuts-voc-events-improves-hemoglobin-in-scd"
+    }
+   ]
+  },
+  {
+   "id": "mitapivat-pk-deficiency",
+   "drug": "mitapivat",
+   "brand": "PYRUKYND",
+   "codes": "AG-348",
+   "indication": "Hemolytic anemia in adults with pyruvate kinase (PK) deficiency",
+   "modality": "small molecule",
+   "target": "Red blood cell pyruvate kinase (PKR)",
+   "mechanism": "Activates mutant pyruvate kinase to restore glycolysis and ATP production in red blood cells, reducing hemolysis.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 17 Feb 2022; also approved in the EU and Great Britain. Pediatric Phase 3 trials have read out (ACTIVATE-Kids met its primary endpoint in Feb 2025, 31.6% versus 0%; ACTIVATE-KidsT did not in Aug 2024); the 10-K says Agios is evaluating a pediatric path and discloses no filing.",
+   "designations": "FDA and EMA orphan drug designation (not re-verified this session)",
+   "rights": "Agios owns worldwide rights; Avanzanite commercializes in Europe.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "Wholly owned rare-disease drug, mostly US sales, no royalties owed: 62% at steady state, near the low end of the 60% to 70% range because a small ex-US share goes through a distributor.",
+   "peakSalesUSDm": 80,
+   "peakSalesBasis": "US PK deficiency revenue was $12.3M in Q3 2025, before the thalassemia launch, about $49M a year; a third-party preview cites management guidance of $45M to $50M a year. I add modest growth from Europe and a possible pediatric label. Prevalence is 3,000 to 8,000 in the US and five largest EU countries.",
+   "currentAnnualSalesUSDm": 50,
+   "launchYear": 2022.2,
+   "yearsToPeak": 5,
+   "loeYear": 2038.9,
+   "loeBasis": "Same mitapivat patent estate: compound patent to Apr 2035, crystalline-form patent to Nov 2038. New chemical entity exclusivity ends 17 Feb 2027, so generic filers have been able to submit challenges since Feb 2026; none disclosed in the 10-Q sections I read.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved since 2022 with stable revenue. The company no longer breaks out PK deficiency sales, so the current figure is an estimate.",
+   "keyTrial": "ACTIVATE (Phase 3, n=80, 1:1 mitapivat versus placebo, not regularly transfused) and ACTIVATE-T (Phase 3, single arm, n=27, regularly transfused).",
+   "efficacy": "ACTIVATE: hemoglobin response (sustained rise of 1.5 g/dL or more) in 40% versus 0%, p<0.0001. ACTIVATE-T: 33% (9 of 27) had a transfusion reduction of 33% or more and 22% (6 of 27) became transfusion-free.",
+   "safety": "Warnings for acute hemolysis on abrupt interruption and for hepatocellular injury seen at higher doses in another condition (liver tests monthly for six months). No boxed warning or REMS for this indication. Common events: back pain 15%, arthralgia 10%.",
+   "evidenceGaps": "The pediatric transfused trial missed its primary endpoint; no patient count or revenue for this indication has been disclosed since 2025.",
+   "nextCatalyst": "Q4 2026 results, estimated mid-Feb 2027",
+   "competition": "PYRUKYND is the only approved drug for PK deficiency; the alternatives are transfusion and splenectomy. Gene therapy candidates are early.",
+   "categoryName": "Pyruvate kinase deficiency",
+   "categoryArea": "Hematology",
+   "categoryComparators": "PYRUKYND / mitapivat (Agios), red cell transfusion and splenectomy (standard of care), RP-L301 gene therapy (Rocket Pharmaceuticals, early clinical, unverified this session), etavopivat (Novo Nordisk, no active PK deficiency program confirmed)",
+   "risks": [
+    "Small diagnosed population caps growth",
+    "Paragraph IV patent challenges permitted since Feb 2026",
+    "Revenue no longer disclosed separately"
+   ],
+   "sources": [
+    {
+     "name": "PYRUKYND prescribing information (DailyMed)",
+     "date": "2026.06.30",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ccee896-e313-4c6c-9674-b4746ada0a90"
+    },
+    {
+     "name": "Agios Form 10-K for 2025 (pediatric trials, prevalence)",
+     "date": "2026.02.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000025/agio-20251231.htm"
+    },
+    {
+     "name": "Earnings Whispers preview on Finviz citing PK deficiency revenue guidance",
+     "date": "2026.10.28",
+     "url": "https://finviz.com/news/410309/agios-faces-first-clean-test-of-akvesme-launch-days-after-sickle-cell-decision"
+    }
+   ]
+  },
+  {
+   "id": "ag-236-polycythemia-vera",
+   "drug": "AG-236",
+   "brand": "",
+   "codes": "AG-236",
+   "indication": "Polycythemia vera",
+   "modality": "siRNA",
+   "target": "TMPRSS6 (transmembrane serine protease 6)",
+   "mechanism": "Subcutaneous small interfering RNA that silences liver TMPRSS6, raising hepcidin and restricting iron supply to red cell production so hematocrit falls without phlebotomy.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 single-ascending-dose study in 24 healthy volunteers is complete; first data came by mid-2026 and full six-month data are due at ASH on 13 Dec 2026. The PreVail Phase 2/3 trial (NCT07859423, n=245) was listed as not yet recruiting on 13 Oct 2026 and Agios guides to initiation by end of 2026; registry primary completion is Aug 2030.",
+   "designations": "None found",
+   "rights": "Worldwide rights licensed from Alnylam (July 2023). Agios owes up to $130M in development and regulatory milestones ($10M paid in 2025), sales milestones and tiered royalties at undisclosed rates.",
+   "econType": "owned",
+   "netMarginPct": 53,
+   "econNote": "Wholly owned specialty hematology drug at 63%, less an assumed 10% average royalty to Alnylam (tiers not disclosed) = 53%.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "About 100,000 US patients (company figure), roughly a third phlebotomy-dependent despite therapy (my assumption). Assume 4,000 US patients at about $90K net plus $140M ex-US for a third-to-market agent dosed every three to six months. No published consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.1,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "Licensed Alnylam patents have statutory expiry of at least 2032 to 2042 before any extension (10-K). Regulated as a drug, so five years of new chemical entity exclusivity, not twelve.",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 24,
+   "posRationale": "Hematology programs reach approval from Phase 1 about 24% of the time, and adjusted Phase 1 estimates usually sit at 5% to 15%. I use 20% because the target is validated in patients by another TMPRSS6 siRNA (divesiran: 88% versus 19% response in Phase 2) and by the approved hepcidin mimetic rusfertide, and AG-236 moved hepcidin, iron and hematocrit for six months in volunteers. I do not go higher because there are no patient or repeat-dose data, one seamless trial must both pick the dose and register it, and registration data are four years away.",
+   "keyTrial": "PreVail Phase 2/3 (NCT07859423): n=245; the Phase 2 part randomizes 1:1:1:1:1 to four AG-236 regimens or placebo for 26 weeks; the Phase 3 part randomizes 2:1 versus placebo; primary endpoint is no phlebotomy and no phlebotomy eligibility from week 13 to 26.",
+   "efficacy": "Phase 1 single ascending dose (1, 3, 9 mg/kg) in 24 healthy volunteers: hepcidin rose (by up to 24 micrograms/L at day 29 per management), and serum iron, transferrin saturation, hemoglobin and hematocrit fell through Month 6. No patient efficacy data.",
+   "safety": "No serious adverse events or dose-limiting toxicities in the volunteer study.",
+   "evidenceGaps": "No data in polycythemia vera patients, no repeat-dose data, dose and interval not selected.",
+   "nextCatalyst": "Full Phase 1 data at ASH on 13 Dec 2026; PreVail initiation by end of 2026",
+   "competition": "Takeda and Protagonist's MIMRYLO (rusfertide), a weekly hepcidin mimetic, won FDA approval in Aug 2026. Divesiran, the lead TMPRSS6 siRNA, is ahead of AG-236 and its owner Silence agreed on 19 Oct 2026 to be bought by Merck KGaA for about $1.3B. AG-236 would be third or fourth to market and needs the six-month interval to stand out.",
+   "categoryName": "Polycythemia vera: hepcidin pathway agents",
+   "categoryArea": "Hematology",
+   "categoryComparators": "MIMRYLO / rusfertide (Takeda, Protagonist), divesiran (Silence Therapeutics, Merck KGaA pending), sapablursen (Ionis, Ono), Besremi / ropeginterferon alfa-2b (PharmaEssentia), Jakafi / ruxolitinib (Incyte), hydroxyurea (generic)",
+   "risks": [
+    "Late entry behind rusfertide and divesiran",
+    "Seamless Phase 2/3 design with no prior patient data",
+    "Milestones and royalties owed to Alnylam",
+    "Registration data not before late 2030"
+   ],
+   "sources": [
+    {
+     "name": "Agios press release: ASH 2026 data preview including AG-236 Phase 1",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/AGIO/agios-to-highlight-strength-and-differentiation-of-rare-hematology-1fr3emdowyyh.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07859423 (PreVail)",
+     "date": "2026.10.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07859423"
+    },
+    {
+     "name": "Agios Form 10-K for 2025 (Alnylam license terms, patents)",
+     "date": "2026.02.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000025/agio-20251231.htm"
+    },
+    {
+     "name": "Third-party market commentary on StockTitan: divesiran Phase 2, Silence takeover, MIMRYLO approval",
+     "date": "2026.10.20",
+     "url": "https://www.stocktitan.net/news/SLN/a-phase-3-win-and-a-130-takeover-premium-lit-up-rare-blood-disease-7waclyumx13w.html"
+    },
+    {
+     "name": "StockTitan Protagonist news index: MIMRYLO FDA approval release dated 28 Aug 2026",
+     "date": "2026.08.28",
+     "url": "https://www.stocktitan.net/news/PTGX/"
+    }
+   ]
+  },
+  {
+   "id": "cevidoplenib-itp",
+   "drug": "cevidoplenib",
+   "brand": "",
+   "codes": "SKI-O-703",
+   "indication": "Persistent or chronic immune thrombocytopenia (ITP) in adults",
+   "modality": "small molecule",
+   "target": "Spleen tyrosine kinase (SYK)",
+   "mechanism": "Oral selective SYK inhibitor that blocks Fc-receptor signaling in macrophages, reducing antibody-driven platelet destruction.",
+   "stage": "Phase 2",
+   "stageDetail": "Licensed from Oscotec on 1 Jun 2026 after a completed Phase 2 (61 randomized, 60 dosed) that missed its primary endpoint; Agios plans to start Phase 3 in H1 2028 after further manufacturing work.",
+   "designations": "FDA orphan drug designation for ITP",
+   "rights": "Agios holds worldwide rights; Oscotec can opt in for South Korea after Phase 3 results. Agios paid $25M upfront and owes up to $140M in development and regulatory milestones across up to three indications in the US and Europe, plus sales milestones and royalties from high single digits to mid-teens.",
+   "econType": "owned",
+   "netMarginPct": 51,
+   "econNote": "Wholly owned specialty drug at 62%, less an average royalty of about 11% to Oscotec (midpoint of high single digits to mid-teens) = 51%.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "About 24,000 US adults need second-line or later therapy (company figure). Assume 8% share at about $100K net = $190M US plus $60M ex-US. Agios cites up to $1B US peak, which I do not adopt because the market will hold several oral and injectable options by 2031.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.7,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Unverified: patent expiry for cevidoplenib is not disclosed in the filings I opened. Assumed 2040 from a 2031 approval with patent term extension; seven years of orphan exclusivity would run to 2038.",
+   "remainingDevCostUSDm": 180,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 15,
+   "posRationale": "Phase 2 assets reach approval about 15% of the time. SYK inhibition is validated in ITP (fostamatinib is approved) and the 400 mg arm showed a signal on durable response (two consecutive counts of 30,000 or more: 50% versus 8%), which lifts the odds. Against that, the primary endpoint missed in a small trial (64% and 46% versus 33% on placebo), Phase 3 cannot start before 2028 because of manufacturing work, and Agios is cutting R&D headcount by more than 35%.",
+   "keyTrial": "Phase 2 (NCT04056195, Oscotec): 61 randomized and 60 dosed, 1:2:2 to placebo (12), 200 mg (26) or 400 mg (22) twice daily for 12 weeks, double-blind, relapsed or refractory patients with platelets below 30,000 per microliter.",
+   "efficacy": "Primary platelet response by week 12: 46% (12 of 26) at 200 mg and 64% (14 of 22) at 400 mg versus 33% (4 of 12) on placebo, not statistically significant. Two consecutive counts of 30,000 or more: 38%, 50% and 8%; of 50,000 or more: 19%, 41% and 8% (ClinicalTrials.gov posted results).",
+   "safety": "Described as well tolerated; most common related events were transient liver enzyme rises and gastrointestinal events. Serious adverse events: 0 of 26, 2 of 22 and 3 of 12 on placebo.",
+   "evidenceGaps": "No statistically positive controlled trial, small arms (12 placebo patients), commercial-scale manufacturing not ready.",
+   "nextCatalyst": "Phase 3 start guided for H1 2028",
+   "competition": "Second-line ITP is crowded: thrombopoietin agonists (Nplate, Promacta, Doptelet), the SYK inhibitor Tavalisse and the BTK inhibitor Wayrilz. Cevidoplenib would arrive after 2031 and must show better durable response or tolerability than Tavalisse.",
+   "categoryName": "Immune thrombocytopenia: oral kinase inhibitors and second-line agents",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Tavalisse / fostamatinib (Rigel), Wayrilz / rilzabrutinib (Sanofi), Nplate / romiplostim (Amgen), Promacta / eltrombopag (Novartis), Doptelet / avatrombopag (Sobi), efgartigimod (argenx), ianalumab (Novartis), sovleplenib (Hutchmed)",
+   "risks": [
+    "Phase 2 primary endpoint missed",
+    "Phase 3 not starting until 2028",
+    "Crowded second-line market by launch",
+    "Royalties and milestones owed to Oscotec"
+   ],
+   "sources": [
+    {
+     "name": "Agios press release: license agreement with Oscotec",
+     "date": "2026.06.01",
+     "url": "https://finviz.com/news/358313/agios-enters-exclusive-global-license-agreement-with-oscotec-to-develop-and-commercialize-next-generation-syk-inhibitor-cevidoplenib"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04056195 (SKI-O-703 Phase 2, posted results)",
+     "date": "2024.07.10",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT04056195"
+    },
+    {
+     "name": "Agios Form 10-Q for Q3 2026 (license accounting)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000131/agio-20260930.htm"
+    }
+   ]
+  },
+  {
+   "id": "ag-181-phenylketonuria",
+   "drug": "AG-181",
+   "brand": "",
+   "codes": "AG-181",
+   "indication": "Phenylketonuria (PKU)",
+   "modality": "small molecule",
+   "target": "Phenylalanine hydroxylase (PAH)",
+   "mechanism": "Oral stabilizer of the phenylalanine hydroxylase enzyme intended to restore its activity and lower blood phenylalanine.",
+   "stage": "Phase 1",
+   "stageDetail": "Healthy-volunteer Phase 1 (n=88) is complete; a 20-patient Phase 1b in PKU (NCT07241234) started 17 Apr 2026 and is recruiting, with proof-of-mechanism data guided for before the end of 2026. Management lists AG-181 among non-core assets it may monetize.",
+   "designations": "None found",
+   "rights": "Agios owns worldwide rights; management says it is pursuing ways to unlock value from AG-181 and may also keep it.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "A wholly owned rare-disease drug would earn 60% to 65%; I use 50% because a partnering or sale outcome, which management has flagged, would leave Agios with part of the economics.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "35,000 to 40,000 patients in the US and five largest EU countries (company estimate). Assume 2,500 treated patients at about $100K net for a later oral entrant behind sepiapterin. No consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 5,
+   "loeYear": 2044,
+   "loeBasis": "Patents have statutory expiry of at least 2043 to 2044 (10-K), before any extension.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 15,
+   "posRationale": "Metabolic programs reach approval from Phase 1 about 15% of the time. I cut this to 8% because there are no patient data yet, enzyme stabilization is unproven clinically, and the sponsor calls the program non-core and may not fund it past Phase 1b.",
+   "keyTrial": "Phase 1b (NCT07241234): n=20 PKU patients, safety, pharmacokinetics and blood phenylalanine; registry primary completion Jan 2028.",
+   "efficacy": "No patient data yet.",
+   "safety": "Phase 1 single and multiple ascending dose study in 88 volunteers completed; no safety issue disclosed.",
+   "evidenceGaps": "No human efficacy data; responder genotypes unknown; registry completion date (Jan 2028) is later than the guided data date.",
+   "nextCatalyst": "Phase 1b proof-of-mechanism data by end of 2026",
+   "competition": "Sapropterin generics, BioMarin's Palynziq and PTC's Sephience (sepiapterin) set the standard, and Otsuka has an oral candidate in development. AG-181 is years behind.",
+   "categoryName": "Phenylketonuria: oral phenylalanine-lowering agents",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Sephience / sepiapterin (PTC Therapeutics), Kuvan / sapropterin (BioMarin and generics), Palynziq / pegvaliase (BioMarin), JNT-517 (Otsuka, Jnana), NGGT002 gene therapy (NGGT, unverified this session)",
+   "risks": [
+    "No patient data yet",
+    "Non-core program that may be sold or shelved",
+    "Entrenched competitors"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov search: AG-181 studies (NCT07241234 last updated 28 Oct 2026)",
+     "date": "2026.10.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AG-181&fields=NCTId,BriefTitle,Phase,OverallStatus,PrimaryCompletionDate,EnrollmentCount,LeadSponsorName,StartDate,LastUpdatePostDate&pageSize=10"
+    },
+    {
+     "name": "Agios Q3 2026 earnings call transcript (TradingKey)",
+     "date": "2026.11.05",
+     "url": "https://www.tradingkey.com/news/transcripts/262283438-"
+    },
+    {
+     "name": "Agios Form 10-K for 2025 (program history, patents, PKU prevalence)",
+     "date": "2026.02.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000025/agio-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Agios Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000131/agio-20260930.htm"
+  },
+  {
+   "name": "Agios Q3 2026 results press release (StockTitan copy)",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/AGIO/agios-reports-third-quarter-2026-financial-results-and-provides-6j5w0mj67903.html"
+  },
+  {
+   "name": "Agios Q3 2026 results press release (Finviz copy)",
+   "date": "2026.11.05",
+   "url": "https://finviz.com/news/416599/agios-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "Agios Form 10-K for 2025",
+   "date": "2026.02.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000025/agio-20251231.htm"
+  },
+  {
+   "name": "Agios 2026 strategic priorities press release (stands in for the corporate deck, which could not be opened)",
+   "date": "2026.01.12",
+   "url": "https://finviz.com/news/273237/agios-outlines-2026-strategic-priorities-and-key-milestones-to-accelerate-rare-disease-portfolio-growth"
+  },
+  {
+   "name": "Agios Q3 2026 earnings call transcript (TradingKey)",
+   "date": "2026.11.05",
+   "url": "https://www.tradingkey.com/news/transcripts/262283438-"
+  },
+  {
+   "name": "Agios press release: new PDUFA goal date of 1 Feb 2027",
+   "date": "2026.10.30",
+   "url": "https://www.stocktitan.net/news/AGIO/agios-announces-new-pdufa-goal-date-of-february-1-2027-for-mitapivat-b8gxlfed3y4l.html"
+  },
+  {
+   "name": "Agios Q2 2026 results press release",
+   "date": "2026.07.30",
+   "url": "https://www.stocktitan.net/news/AGIO/agios-reports-second-quarter-2026-financial-results-and-provides-647w2im24lro.html"
+  },
+  {
+   "name": "Agios Q1 2026 results press release",
+   "date": "2026.04.29",
+   "url": "https://finviz.com/news/348589/agios-reports-first-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "Agios press release: tebapivat Phase 2 sickle cell update",
+   "date": "2026.07.21",
+   "url": "https://www.stocktitan.net/news/AGIO/agios-provides-update-on-phase-2-trial-of-tebapivat-in-sickle-cell-tjrs8p5oibz3.html"
+  },
+  {
+   "name": "Earnings Whispers Q3 2026 review on Finviz (restructuring charge, stocking, start forms)",
+   "date": "2026.11.05",
+   "url": "https://finviz.com/news/417159/agios-beats-on-record-mitapivat-sales-but-a-sickle-cell-delay-and-slowing-script-adds-complicate-the-story"
+  },
+  {
+   "name": "Novo Nordisk release: etavopivat submitted to FDA and EMA",
+   "date": "2026.11.13",
+   "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=920485"
+  },
+  {
+   "name": "Royalty Pharma Q3 2026 results (Voranigo royalty receipts)",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/RPRX/royalty-pharma-reports-third-quarter-2026-yv3eq0r2vm2u.html"
+  },
+  {
+   "name": "stockanalysis.com AGIO statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/agio/statistics/"
+  },
+  {
+   "name": "stockanalysis.com AGIO analyst forecast",
+   "date": "2026.11.23",
+   "url": "https://stockanalysis.com/stocks/agio/forecast/"
+  },
+  {
+   "name": "Finviz AGIO quote page and headline list",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=AGIO"
+  },
+  {
+   "name": "SEC EDGAR filing list for Agios (CIK 1439222), latest filing 16 Nov 2026",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001439222&type=&dateb=&owner=exclude&count=40"
+  },
+  {
+   "name": "StockTitan Agios news list (day moves: -17.94% on 30 Oct, -9.91% on 5 Nov; nothing after 5 Nov, no financing release)",
+   "date": "2026-11-28",
+   "url": "https://www.stocktitan.net/news/AGIO/"
+  },
+  {
+   "name": "FDA Orange Book, NDA 216196 product 004 (patents RE49582 to 11 Apr 2035 and 11254652 to 21 Nov 2038; NCE to 17 Feb 2027; orphan exclusivity to 23 Dec 2032)",
+   "date": "2026-11-28",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=004&Appl_No=216196&Appl_type=N"
+  },
+  {
+   "name": "Agios ASH 2026 preview release (StockTitan: New Orleans, 12-15 Dec; RISE UP oral 12 Dec, AG-236 poster 13 Dec, investor event 14 Dec)",
+   "date": "2026-11-04",
+   "url": "https://www.stocktitan.net/news/AGIO/agios-to-highlight-strength-and-differentiation-of-rare-hematology-1fr3emdowyyh.html"
+  }
+ ],
+ "researchNotes": "VALUATION GAP. Scaling the draft read-out to my inputs (not a rerun of the model) gives risk-adjusted asset values of about $2.3B: thalassemia about $1.5B, sickle cell about $0.57B, PK deficiency about $0.28B, pipeline about zero net of development cost. Adding $907M cash and $150M for the vorasidenib earn-out gives equity of about $3.3B, roughly $53 a diluted share, about 70% above $31.50 and above the $45.44 mean target (range $30 to $74). The draft showed $59. I cut the thalassemia peak from $700M to $600M, sickle cell approval odds from 83% to 75% and AG-236 from 28% to 20% on evidence, not on the share price. Three things explain most of what remains. (1) The model credits steady-state margins from the first dollar, while Agios lost $77M from operations in Q3 2026, consensus is a loss of $3.09 a share for 2027, and profitability is a 2028 goal; I estimate the model overstates cash flow from Q4 2026 to 2028 by $500M to $700M, or $8 to $11 a share. (2) I use the Nov 2038 crystalline-form patent for loss of exclusivity; the Apr 2035 compound patent would cut the mitapivat lines by about a fifth, roughly $7 a share. (3) The market is discounting the launch after start forms fell from 242 to 200 to 177, management said it will stop reporting them, and Novo filed etavopivat on 13 Nov 2026. Adjusting for (1) and (2) alone gives roughly $35 to $38 a share.\n\nCORRECTIONS TO THE DRAFT. Etavopivat was filed with the FDA and EMA on 12 to 13 Nov 2026 (the draft said unconfirmed). The 31 Mar 2026 release does not say the FDA recommended the accelerated pathway; it says the FDA recommended submitting a confirmatory-trial proposal, and the May release says the submission followed agreement on that trial. The thalassemia launch target is about 4,000 of 6,000 diagnosed US adults. AQVESME list price is about $425,000 a year (CFO per Reuters, 24 Dec 2025). The cevidoplenib code SKI-O-703 and Phase 2 response rates are confirmed on ClinicalTrials.gov. Performance units total 249,912 (166,412 probable) and there are 131,500 market-based units. The cevidoplenib Phase 3 timing comes from the Oscotec release, the Q2 release and the Q3 call; I did not find it in the 10-Q text I read.\n\nUNVERIFIED OR ESTIMATED. (a) Revenue split between AQVESME and PYRUKYND is not disclosed; I allocate about $50M a year to PK deficiency and the rest of the $221.5M Q3 run-rate to thalassemia. (b) Net price near $365K is list less an assumed 14% gross-to-net; the 10% to 20% guidance, the 10 to 12 week time to treatment and the $5M Q2 stocking come from third-party Earnings Whispers articles. (c) Etavopivat filing acceptance, review class and goal date are not public; Novo says FDA action in 2027. (d) Voranigo US sales are not published; the earn-out value rests on Agios' $3.0M Q3 income and Royalty Pharma's $55M Q3 receipts. (e) Cevidoplenib patent life is not disclosed. (f) Distributor economics with Avanzanite and NewBridge are not disclosed; the 35% ex-US margin is my assumption. (g) The roughly $11M Q4 restructuring charge and the plan to monetize non-core assets come from the call transcript and a third-party article, not the 10-Q. (h) FDA orphan designation for mitapivat in sickle cell disease and PK deficiency, the Oxbryta 2024 withdrawal, osivelotor and pociredir status, Tavalisse, Wayrilz and Sephience approvals, and RP-L301 and NGGT002 are from prior knowledge, not re-verified. (i) The bitopertin complete response in Feb 2026 and the MIMRYLO approval details come from third-party commentary plus a Protagonist headline. (j) Earnings and conference dates in 2027 and 2028 are estimated from the 2026 calendar. (k) The 2025 thalassemia review delays are from the headline list only.\n\nSOURCE CONFLICTS. US sickle cell population: 75,000 diagnosed aged 16 and older (Q3 call prepared remarks) versus about 100,000 total (press releases and Q&A); both can hold and I use 75,000 for the label population. Novo's release carries a 12 Nov dateline and 13 Nov metadata. Analyst count is 10 on stockanalysis.com and 12 on Finviz with the same $45.44 mean; I use stockanalysis.com. Finviz shows 59.78M shares; the 10-Q cover (59,809,651 at 30 Oct 2026) is authoritative. The transcript spells the drug \"sevidoplenib\"; filings use cevidoplenib. Third-party headlines misspell AQVESME as Akvesme.\n\nACCESS. investor.agios.com returned 403, so no corporate deck was opened. The 10-K is 483,000 characters and I read the business section only; the 10-Q fetch truncated part of the MD&A.\n\nPROGRAMS LEFT OUT. Tebapivat: dropped in lower-risk myelodysplastic syndromes (29 May 2026) and in sickle cell disease (21 Jul 2026; hemoglobin response 29% to 47% across doses versus 33% placebo, n=59). Pediatric thalassemia (ENERGIZE-Kids and ENERGIZE-Kids-T, primary completion 2029, about 2,000 US children per management) is folded into the thalassemia peak. Pediatric sickle cell and preclinical programs carry no value. European reimbursement launches through Avanzanite in 2027 and the AG-236 Phase 2 dose-selection readout (my estimate: H2 2028, outside the window) have no guided dates and are not listed as catalysts. A law-firm solicitation appeared on 1 Apr 2026; the 10-Q text I read discloses no filed case.",
+ "_verified": true,
+ "valueCase": {
+  "whyCheap": "At $32.09 (27 Nov) the market cap is about $1.92B, so enterprise value is about $1.0B after $907M of cash and no debt, and the discount comes from real operating news rather than neglect. On 30 Oct the FDA moved the sickle cell goal date to 1 Feb 2027 after asking whether a REMS is needed (shares -17.9% that day); the stock fell 9.9% on the 5 Nov results as completed AQVESME start forms slid 242, 200, 177 (management will stop reporting them) and Q3 operating loss was $77M; and Novo Nordisk filed once-daily etavopivat on 12-13 Nov after pain-crisis data that mitapivat lacks. Financing is not the cause: the 10-Q has no going-concern language and no debt, and EDGAR shows no 424B prospectus supplement under the Feb 2026 S-3ASR through 16 Nov.",
+  "marketFears": [
+   "A restrictive sickle cell REMS (certification, liver tests) or a complete response on 1 Feb 2027, after the pain-crisis co-primary missed (p=0.1213) and approval rests on a hemoglobin surrogate",
+   "Etavopivat (once daily, 27% fewer pain crises, filed for ages 12 and older, FDA action expected in 2027) takes most of the sickle cell class within months of mitapivat's launch",
+   "The thalassemia launch plateaus: completed start forms 242, 200, 177, about 25% of patients stop within six months, a Medicaid-heavy sickle cell mix pressures net price, and the start-form disclosure ends",
+   "Losses last longer than the 2028 non-GAAP profitability goal (Q3 operating loss $77M, consensus 2027 loss of $3.09 a share), forcing an equity raise at a weak price"
+  ],
+  "closesGap": [
+   {
+    "event": "ASH 2026 in New Orleans: RISE UP open-label extension oral on 12 Dec (hemoglobin response to 115 weeks, any new liver cases), AG-236 six-month Phase 1 poster on 13 Dec, virtual investor event on 14 Dec with label and REMS commentary",
+    "date": "2026-12-14"
+   },
+   {
+    "event": "AG-181 Phase 1b proof-of-mechanism data in PKU (guided by end of 2026); a partner or sale would test management's plan to monetize non-core assets",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "2027 priorities around the J.P. Morgan conference: 2027 opex guidance (none given on the Q3 call), any deal for the vorasidenib earn-out or AG-181 (estimated date)",
+    "date": "2027-01-12"
+   },
+   {
+    "event": "FDA filing acceptance and review class for Novo's etavopivat, about 60 days after the 12 Nov submission (my inference; Novo has not published a goal date)",
+    "date": "2027-01-11"
+   },
+   {
+    "event": "FDA decision on mitapivat in sickle cell disease (PDUFA goal date): approval, label age and genotype scope, and REMS design",
+    "date": "2027-02-01"
+   },
+   {
+    "event": "Q4 and FY2026 results with first 2027 guidance (Q4 revenue near $64M implied by the $185M 2026 consensus; 2027 opex below 2026) (estimated date)",
+    "date": "2027-02-11"
+   },
+   {
+    "event": "New chemical entity exclusivity for the AQVESME listing ends (Orange Book); any Paragraph IV notice or ANDA news would test the 2038 versus 2035 patent assumption",
+    "date": "2027-02-17"
+   },
+   {
+    "event": "Q1 2027 results: first sickle cell sales and thalassemia sequential growth now that start-form disclosure has ended (estimated date)",
+    "date": "2027-04-29"
+   },
+   {
+    "event": "Q2 2027 results: first full quarter of sickle cell sales and persistence (estimated date)",
+    "date": "2027-07-29"
+   },
+   {
+    "event": "Q3 2027 results: revenue run-rate toward $400M a year and operating loss narrowing (estimated date)",
+    "date": "2027-11-04"
+   },
+   {
+    "event": "FDA action on Novo's etavopivat (Novo says 2027, no goal date published; about 12 months from the 12 Nov filing under standard review is my inference, earlier if priority)",
+    "date": "2027-11-12"
+   },
+   {
+    "event": "FY2027 results and 2028 guidance confirming or abandoning non-GAAP profitability (estimated date)",
+    "date": "2028-02-10"
+   },
+   {
+    "event": "Q1 2028 results: first quarter of the targeted profitability year (estimated date)",
+    "date": "2028-05-04"
+   },
+   {
+    "event": "Any equity offering off the S-3ASR shelf (none filed as of 16 Nov 2026; most likely after sickle cell approval, or after a complete response if cash is needed)",
+    "date": ""
+   }
+  ],
+  "trapRisks": [
+   "Cash cost the model omits: it credits steady-state margins from the first dollar (the record puts the ramp-year overstatement at $500M to $700M, $8 to $11 a share) and charges no corporate overhead or early research, which I estimate at $30M to $40M a quarter (R&D compensation was $28.7M in Q3, plus corporate G&A) or $270M to $360M through 2028, $4 to $6 a share; some overlap with the ramp item is possible, and overhead does not stop in 2028",
+   "Loss of exclusivity is modelled on the Nov 2038 crystalline-form patent; the Orange Book lists the compound patent RE49582 to 11 Apr 2035 and thalassemia orphan exclusivity to 23 Dec 2032, and the record puts the 2035 case at about $7 a share",
+   "Sickle cell peak of $400M assumes 75% approval odds; a REMS-restricted label plus etavopivat taking the class could leave that asset near zero, and accelerated approval can be withdrawn if REIGNITE fails (primary completion Aug 2029)",
+   "Dilution at a low price: after a complete response or a weak launch, a $250M raise at about $20 would add about 12.5M shares (20%), against about 7.8M (12.5%) at $32",
+   "Cash spent on new projects rather than retained: $25M upfront and up to $140M of milestones for cevidoplenib after a missed Phase 2, with Phase 3 not before 2028; and a sale of the vorasidenib earn-out or AG-181 at a low price"
+  ],
+  "financing": "Cash and securities were $907.0M at 30 Sep 2026 with no debt, down from $1,164.4M at 31 Dec 2025; operating cash use was $235.5M in nine months (about $78M a quarter, including the $25M Oscotec payment) and cash fell $57.8M in Q3 alone, so runway is about 12 quarters at the nine-month rate (to about Q3 2029) and longer at Q3's pace. The 10-Q says cash funds operations for at least 12 months, has no going-concern language, and says only that the company 'may pursue opportunistic debt offerings, and equity or equity-linked offerings'; the S-3ASR shelf dates from 12 Feb 2026 with no 424B filed through 16 Nov. On consensus (2027 loss of about $3.09 a share, roughly $185M) cash would be near $600M to $650M at end-2027, so no raise is needed if the 2028 profitability goal holds; the likely raise is opportunistic after sickle cell approval, perhaps $250M, which at about $32 is 7.8M shares (12.5% of 62.4M diluted), and about 20% at $20 after a complete response. The vorasidenib earn-out and AG-181 are possible non-dilutive sources.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The record's own ramp-year (-$8 to -$11) and 2035-patent (-$7) adjustments cut the model's $53.8 to $35 to $38, and my estimate of $4 to $6 a share for corporate overhead and early research through 2028 brings it to roughly $29 to $34, centred near the 27 Nov close of $32.09. Dilution costs under $1 a share when a raise is near fair value, and the low price has specific causes (REMS risk, etavopivat, slowing starts), so I see no clear mispricing."
+ },
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Mitapivat (AQVESME/PYRUKYND) in thalassemia",
+  "reason": "Mitapivat is approved with two positive Phase 3 trials (ENERGIZE hemoglobin response 42.3% vs 1.6%; ENERGIZE-T 30.4% vs 12.6%), is the only oral drug across alpha- and beta-thalassemia, and Agios owns it worldwide with no royalties, with the Orange Book listing the compound patent to Apr 2035 and a crystalline-form patent to Nov 2038. The weakness is concentration: every revenue line and the sickle cell filing rest on one molecule, the second leg (sickle cell) is contested and unapproved, thalassemia addresses only about 6,000 diagnosed US adults, and the pipeline behind it is thin (tebapivat dropped, cevidoplenib missed Phase 2, AG-236 and AG-181 early), so I hold it at Solid and do not grant Franchise.",
+  "exclusivityThrough": "2035",
+  "threats": [
+   "One molecule carries thalassemia, PK deficiency and sickle cell, so a liver-safety event or REMS tightening would hit every line, and the boxed warning already limits community uptake",
+   "Etavopivat (Novo Nordisk, once daily, filed Nov 2026) has pain-crisis data that mitapivat lacks and could take most of sickle cell and later contest thalassemia",
+   "Orphan exclusivity ends Dec 2032 and the compound patent Apr 2035; a generic that designs around the Nov 2038 crystalline-form patent could enter in 2035"
+  ],
+  "checked": true
+ },
+ "_valueCaseDate": "2026-11-28"
+}

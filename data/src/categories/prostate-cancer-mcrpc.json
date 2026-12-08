@@ -1,0 +1,674 @@
+{
+ "id": "prostate-cancer-mcrpc",
+ "name": "Metastatic castration-resistant prostate cancer",
+ "area": "Oncology",
+ "definition": "Prostate cancer that has spread beyond the prostate and keeps progressing despite testosterone-lowering androgen deprivation therapy (ADT). Most patients in this setting have already received an androgen receptor pathway inhibitor (ARPI) such as abiraterone, enzalutamide or darolutamide. US labels now call it metastatic androgen pathway modulation-resistant (mAPMR) prostate cancer.",
+ "epidemiology": "The US sees roughly 310,000 new prostate cancer cases and 35,000 deaths a year (American Cancer Society, 2025 estimate, unverified). A minority of metastatic patients, on the order of 50,000 to 80,000 men in the US at any time, have mCRPC (unverified estimate); comparable numbers are treated in Europe and Japan combined. Only a fraction reach third-line therapy, and about 20% of mCRPC tumors carry homologous recombination repair (HRR) gene mutations (unverified).",
+ "standardOfCare": "First-line mCRPC treatment is an ARPI (abiraterone or enzalutamide) in patients not already exposed in the hormone-sensitive setting, or docetaxel chemotherapy. After an ARPI, patients with HRR or BRCA mutations get a PARP inhibitor (olaparib, talazoparib plus enzalutamide, or niraparib plus abiraterone), and PSMA-positive patients get lutetium-177 vipivotide tetraxetan (Pluvicto), now approved before taxane chemotherapy. Docetaxel, cabazitaxel and a switch to a second ARPI remain the options for everyone else, and most patients now reach mCRPC already exposed to an ARPI.",
+ "standardOfCareShort": "Pluvicto, PARP inhibitors, ARPIs, docetaxel, cabazitaxel",
+ "marketSize": "Pluvicto, the fastest-growing product, booked USD 1,967m in the first nine months of 2026 (+42%), about USD 2.6bn annualised, across all PSMA-positive metastatic stages (Novartis Q3 2026 report). Pfizer reported about USD 1.19bn of Xtandi alliance revenue in 2023 (Pfizer's share only; global sales are several times larger, not retrieved). Lynparza, Zytiga and Nubeqa also sell in the billions across prostate and other indications, but split-out mCRPC sales were not retrieved; the class is well above USD 5bn a year (unverified).",
+ "unmetNeed": "Median survival after an ARPI is still about two years or less, and the control arm of PSMAfore (an ARPI switch) progressed in 5.6 months. Patients without HRR mutations or PSMA-positive disease have only chemotherapy or a second ARPI, so a tolerable oral or IV targeted combination with a progression-free survival gain of several months would fill a large gap.",
+ "drugs": [
+  {
+   "drug": "gedatolisib",
+   "brand": "REVTORPYK",
+   "company": "Celcuity Inc.",
+   "ticker": "CELC",
+   "tracked": true,
+   "trackedTicker": "CELC",
+   "mechanism": "Pan-Class I PI3K and mTORC1/mTORC2 inhibitor combined with darolutamide to restore androgen receptor sensitivity",
+   "modality": "Small molecule, intravenous",
+   "status": "Phase 2",
+   "statusDetail": "Randomized Phase 2 to pick the Phase 3 dose expected to start H1 2027; Phase 1b/2 data from 45 patients reported at ESMO on 23 Oct 2026 (cutoff 14 Aug 2026)",
+   "dosing": "IV weekly for 3 weeks of each 28-day cycle (120, 180 or 240 mg) plus oral darolutamide 600 mg twice daily",
+   "keyTrial": "CELC-G-201 (NCT06190899), open-label Phase 1b/2, n=45 reported (54 planned), mCRPC after an ARPI, no control arm",
+   "efficacy": "Median radiographic progression-free survival (rPFS) 15.7 months after prior abiraterone (n=22; 82% progression-free at 6 months) and 9.1 months after prior enzalutamide (n=18; 63%); PSA50 response 36%, 47% and 67% at 120, 180 and 240 mg.",
+   "safety": "Grade 3 treatment-related events in 20% (9 of 45), mainly rash (4) and pruritus (2); one dose-limiting Grade 3 rash, no Grade 4 or 5 treatment-related events and no treatment-related discontinuations; all patients received stomatitis prophylaxis.",
+   "differentiation": "Pan-PI3K plus mTOR blockade rather than a single AKT or PI3K isoform, aimed at PTEN-agnostic patients with a lower rash and hyperglycemia burden than seen with AKT inhibitor combinations so far.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06190899"
+  },
+  {
+   "drug": "lutetium Lu 177 vipivotide tetraxetan",
+   "brand": "Pluvicto",
+   "company": "Novartis",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PSMA-targeted beta-emitting radioligand",
+   "modality": "Radioligand therapy, intravenous",
+   "status": "Approved",
+   "statusDetail": "US approval March 2022 (post-ARPI and taxane); March 2025 (post-ARPI, taxane delayed); July 2026 with an ARPI in PSMA-positive hormone-sensitive disease",
+   "dosing": "7.4 GBq IV every 6 weeks for up to 6 doses, with PSMA PET selection and concurrent ADT",
+   "keyTrial": "PSMAfore (n=468, post-ARPI, taxane-naive, vs ARPI change); VISION (n=831, post-ARPI and taxane, vs best standard of care)",
+   "efficacy": "PSMAfore: median rPFS 9.3 vs 5.6 months, hazard ratio (HR) 0.41; overall survival (OS) 24.5 vs 23.1 months, HR 0.91 (not significant, with crossover). VISION: OS 15.3 vs 11.3 months, HR 0.62.",
+   "safety": "PSMAfore: dry mouth 61%, nausea 32%, fatigue 53% (same as control), Grade 3-4 lymphopenia 27%, Grade 3-4 anemia 7%; 6% stopped treatment for adverse reactions; serious adverse reactions 20%. Warnings for myelosuppression, renal toxicity and radiation exposure.",
+   "differentiation": "Only approved radioligand, with proven OS gain post-taxane, a fixed six-cycle course and now approved across every PSMA-positive metastatic stage.",
+   "annualSalesUSDm": 2623,
+   "salesYear": "2026 annualised from 9M sales of USD 1,967m",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14908037-2892-4d98-a053-253ce35afb1a"
+  },
+  {
+   "drug": "talazoparib",
+   "brand": "Talzenna (with Xtandi)",
+   "company": "Pfizer",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PARP inhibitor combined with enzalutamide",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "US approval June 2023 for HRR gene-mutated mCRPC; expanded October 2026 to HRR-mutated hormone-sensitive disease on TALAPRO-3",
+   "dosing": "Talazoparib 0.5 mg orally once daily plus enzalutamide 160 mg once daily, with ADT",
+   "keyTrial": "TALAPRO-2 (n=805 all-comers; n=399 HRR-deficient), first-line mCRPC, vs placebo plus enzalutamide",
+   "efficacy": "HRR-deficient: median rPFS 30.7 vs 12.3 months (HR 0.47), OS 45.1 vs 31.1 months (HR 0.62). All-comers: rPFS 33.1 vs 19.5 months (HR 0.67), OS 45.8 vs 37.0 months (HR 0.80).",
+   "safety": "Grade 3 or higher anemia 49% vs 4% in all-comers and 43% in the HRR-deficient cohort; neutropenia 19%; label reports 10% permanent discontinuation of talazoparib for adverse reactions and warnings for myelodysplastic syndrome or acute myeloid leukemia.",
+   "differentiation": "Only PARP combination with an OS benefit in a biomarker-defined group and now approved earlier in hormone-sensitive disease.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Marketed; Talzenna sales not retrieved",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c6fd147f-a77e-4a0b-9280-e82ecc41b4be"
+  },
+  {
+   "drug": "olaparib",
+   "brand": "Lynparza",
+   "company": "AstraZeneca / Merck",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PARP inhibitor",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "US monotherapy for HRR-mutated mCRPC after an ARPI (2020); with abiraterone for BRCA-mutated mCRPC (2023)",
+   "dosing": "300 mg orally twice daily, with or without abiraterone 1,000 mg daily plus prednisone",
+   "keyTrial": "PROfound (n=387, HRR-mutated, post-ARPI, vs abiraterone or enzalutamide); PROpel (n=796, first-line mCRPC, vs placebo plus abiraterone)",
+   "efficacy": "PROfound cohort A: rPFS 7.4 vs 3.6 months (HR 0.34), OS 19.1 vs 14.7 months (HR 0.69). PROpel BRCA-mutated subgroup (n=85): rPFS HR 0.24, OS HR 0.30; all-comers rPFS HR about 0.66 and OS HR about 0.81 (unverified, from memory).",
+   "safety": "PROpel: anemia 48% (16% Grade 3-4), nausea 30%, fatigue 38%, venous thromboembolism 8%; 16% permanently discontinued olaparib for adverse reactions (anemia 4.3%, pneumonia 1.5%).",
+   "differentiation": "Broadest evidence base in HRR-mutated mCRPC, including monotherapy after an ARPI, but US combination use is restricted to BRCA mutations.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Marketed; mCRPC-specific sales not retrieved",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=741ff3e3-dc1a-45a6-84e5-2481b27131aa"
+  },
+  {
+   "drug": "niraparib/abiraterone",
+   "brand": "Akeega",
+   "company": "Johnson & Johnson (Janssen)",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PARP inhibitor plus CYP17 inhibitor, fixed-dose",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "US approval for BRCA-mutated mCRPC (2023); label updated December 2025 to add BRCA2-mutated hormone-sensitive disease",
+   "dosing": "One tablet (niraparib 200 mg plus abiraterone 1,000 mg) orally once daily with prednisone 10 mg daily",
+   "keyTrial": "MAGNITUDE cohort 1 (n=225, BRCA-mutated mCRPC, first-line, vs placebo plus abiraterone)",
+   "efficacy": "Median rPFS 16.6 vs 10.9 months (HR 0.53); exploratory final OS 30.4 vs 28.6 months (HR 0.79, 0.55 to 1.12).",
+   "safety": "Grade 3-4 anemia 28%; hypertension 33% (14% Grade 3-4); 15% permanently discontinued a component for adverse reactions; pulmonary embolism and deep vein thrombosis 2.7% each.",
+   "differentiation": "Single once-daily pill for BRCA-mutated disease, but no OS benefit shown and a narrow BRCA-only label.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Marketed; not reported separately",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8245a990-3268-4613-b5c5-9537858a1eb9"
+  },
+  {
+   "drug": "enzalutamide",
+   "brand": "Xtandi",
+   "company": "Astellas / Pfizer",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Androgen receptor inhibitor (ARPI)",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "US approval for mCRPC August 2012; label now spans non-metastatic and hormone-sensitive disease",
+   "dosing": "160 mg orally once daily with ADT",
+   "keyTrial": "PREVAIL (n=1,717, chemotherapy-naive mCRPC, vs placebo); AFFIRM (n=1,199, post-docetaxel, vs placebo)",
+   "efficacy": "PREVAIL: rPFS HR 0.17 (median not reached vs 3.7 months), updated OS 35.3 vs 31.3 months (HR 0.77). AFFIRM: OS 18.4 vs 13.6 months (HR 0.63).",
+   "safety": "Hypertension 14% vs 7% on placebo in pooled trials; seizure about 1%; falls and fatigue are the main tolerability issues (discontinuation rates not retrieved).",
+   "differentiation": "The backbone ARPI for nearly all mCRPC combinations, with an ARPI-naive evidence base that predates today's ARPI-pretreated population; generic entry is expected later this decade.",
+   "annualSalesUSDm": 1191,
+   "salesYear": "2023, Pfizer alliance revenue only (Astellas books global sales; not retrieved)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf"
+  },
+  {
+   "drug": "cabazitaxel",
+   "brand": "Jevtana",
+   "company": "Sanofi",
+   "ticker": "SNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Microtubule-stabilizing taxane chemotherapy",
+   "modality": "Small molecule, intravenous",
+   "status": "Approved",
+   "statusDetail": "US approval June 2010 after docetaxel; generics available (unverified)",
+   "dosing": "20 mg/m2 IV every 3 weeks (25 mg/m2 in selected patients) with prednisone 10 mg daily and G-CSF prophylaxis in high-risk patients",
+   "keyTrial": "CARD (n=255, post-docetaxel and one ARPI, vs abiraterone or enzalutamide); TROPIC (n=755, vs mitoxantrone)",
+   "efficacy": "CARD: median rPFS 8.0 vs 3.7 months (HR 0.54), OS 13.6 vs 11.0 months (HR 0.64). TROPIC: OS 15.1 vs 12.7 months (HR 0.70).",
+   "safety": "Boxed warning for neutropenic deaths and hypersensitivity; CARD Grade 3-4 neutropenia 45% (with G-CSF), diarrhea 4.8%, 20% discontinued for adverse reactions; TROPIC Grade 3-4 neutropenia 82%.",
+   "differentiation": "The standard third-line chemotherapy and the strongest evidence for beating an ARPI switch after docetaxel, at a clear toxicity cost.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Marketed; sales not retrieved",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de3d9c26-572b-4ea4-9b2d-dd58a2b3e8fa"
+  },
+  {
+   "drug": "docetaxel",
+   "brand": "Taxotere (generic)",
+   "company": "Sanofi and generics",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Microtubule-stabilizing taxane chemotherapy",
+   "modality": "Small molecule, intravenous",
+   "status": "Approved",
+   "statusDetail": "US approval for mCRPC 2004; generic",
+   "dosing": "75 mg/m2 IV every 3 weeks with prednisone 5 mg twice daily",
+   "keyTrial": "TAX327 (n=1,006, mCRPC, vs mitoxantrone)",
+   "efficacy": "Median OS about 19.2 vs 16.3 months, HR about 0.76 (unverified, from memory).",
+   "safety": "Grade 3-4 neutropenia about 32%, febrile neutropenia about 3%, plus fluid retention, neuropathy and alopecia (unverified, from memory).",
+   "differentiation": "Cheapest and most widely used chemotherapy, and the comparator in capivasertib's Phase 3 combination trial.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Generic; not tracked",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=TAX327+docetaxel+prostate"
+  },
+  {
+   "drug": "capivasertib",
+   "brand": "Truqap",
+   "company": "AstraZeneca",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Pan-AKT inhibitor",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "Not approved in mCRPC; CAPItello-280 (with docetaxel, primary completion listed as March 2026) shows no posted results; approved in the US with abiraterone for PTEN-deficient hormone-sensitive disease (label September 2026)",
+   "dosing": "Oral, twice daily on an intermittent schedule with abiraterone plus prednisone (hormone-sensitive label); with docetaxel in CAPItello-280",
+   "keyTrial": "CAPItello-280 (NCT05348577, n=1,035, mCRPC, capivasertib plus docetaxel vs placebo plus docetaxel); RE-AKT Phase 2 (n=100, post-docetaxel and abiraterone, with enzalutamide)",
+   "efficacy": "No Phase 3 mCRPC result found. RE-AKT composite response 19.1% vs 18.8%, negative. In CAPItello-281 (PTEN-deficient hormone-sensitive disease, n=1,012) median rPFS was 33.2 vs 25.7 months (HR 0.81).",
+   "safety": "CAPItello-281: diarrhea 53% (6% Grade 3-4), rash 53% (17% Grade 3-4), fasting glucose increase Grade 3-4 14%; 20% discontinued for adverse reactions and fatal adverse reactions 8%.",
+   "differentiation": "The closest pathway-matched competitor to gedatolisib, with a modest rPFS gain in PTEN-deficient disease and a heavy skin, gut and glucose toxicity load.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Marketed in breast cancer and hormone-sensitive prostate cancer; prostate sales not split",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d698c106-2322-401e-b738-cbd83c843ecf"
+  },
+  {
+   "drug": "opevesostat",
+   "brand": "",
+   "company": "Merck",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "CYP11A1 inhibitor that blocks steroid hormone synthesis upstream of the androgen receptor",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "OMAHA-004 (after one ARPI) primary completion estimated 10 May 2028; OMAHA-003 (after ARPI and taxane) estimated 30 Nov 2028",
+   "dosing": "5 mg orally twice daily plus dexamethasone 1.5 mg and fludrocortisone 0.1 mg daily, hydrocortisone rescue",
+   "keyTrial": "MK-5684-004 (NCT06136650, n about 1,314, post one ARPI, vs abiraterone or enzalutamide); MK-5684-003 (NCT06136624, n about 1,310)",
+   "efficacy": "No controlled data yet; the primary endpoint is overall survival, with separate analyses by androgen receptor ligand-binding-domain mutation status.",
+   "safety": "No Phase 3 safety data available; the regimen requires lifelong glucocorticoid and mineralocorticoid replacement, which adds monitoring burden.",
+   "differentiation": "New hormonal mechanism that treats the ARPI-resistant androgen axis directly, running head-to-head against ARPI switch in the same post-ARPI population as gedatolisib.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06136650"
+  },
+  {
+   "drug": "lutetium Lu 177 PNT2002",
+   "brand": "",
+   "company": "Eli Lilly (POINT Biopharma)",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PSMA-targeted beta-emitting radioligand (PSMA-I&T class)",
+   "modality": "Radioligand therapy, intravenous",
+   "status": "Phase 3",
+   "statusDetail": "SPLASH Phase 3 completed with results posted January 2026; no US filing found",
+   "dosing": "IV every 6 weeks for up to 6 cycles",
+   "keyTrial": "SPLASH (NCT04647526, n=455, PSMA-positive mCRPC after one ARPI, vs abiraterone or enzalutamide)",
+   "efficacy": "Median rPFS 9.5 vs 6.0 months (HR 0.71, 0.55 to 0.92); OS not retrieved.",
+   "safety": "Safety figures were not retrieved from the registry record.",
+   "differentiation": "Second PSMA radioligand with a smaller rPFS effect than Pluvicto's PSMAfore, so it is a follower rather than a threat to Pluvicto.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04647526"
+  },
+  {
+   "drug": "mevrometostat plus enzalutamide",
+   "company": "Pfizer",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "An oral inhibitor of EZH2 (the catalytic subunit of PRC2) intended to restore sensitivity to AR-pathway inhibition when combined with enzalutamide.",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "MEVPRO-1 (NCT06551324, n=609 actual, vs enzalutamide or docetaxel after abiraterone) is active, not recruiting, primary completion estimated 28 Feb 2027, no results posted (registry updated 30 Oct 2026). MEVPRO-2 (NCT06629779, n=900 estimated, vs placebo plus enzalutamide) is active, not recruiting, primary completion estimated 30 Sep 2027 (updated 18 Nov 2026). The only controlled efficacy data are from the randomized dose-expansion part of the Phase 1 study NCT03460977 (ASCO GU, Feb 2025, data cutoff 2 Sep 2024); 875 mg with-food cohorts (n=29, no control arm) were added at ASCO GU 2026.",
+   "dosing": "Phase 1 randomized expansion: mevrometostat 1250 mg twice daily on an empty stomach plus enzalutamide 160 mg daily with ADT. Phase 3 (MEVPRO-1 and MEVPRO-2): mevrometostat 875 mg twice daily with food plus enzalutamide 160 mg daily.",
+   "keyTrial": "NCT03460977 randomized (1:1) dose expansion (registered as Phase 1), n=81 (41 combination, 40 enzalutamide alone), mCRPC after prior abiraterone, at most 1 prior chemotherapy; MEVPRO-1 (Phase 3, n=609, primary endpoint rPFS by BICR)",
+   "efficacy": "Median investigator-assessed rPFS 14.3 months (95% CI 7.5 to not estimable) with the combination versus 6.2 months (4.1 to 13.9) with enzalutamide alone, HR 0.51 (90% CI 0.28 to 0.95); median follow-up only 9.6 months. Confirmed PSA50 34.1% versus 15.4%. In the 875 mg with-food cohort 2A (n=15) median rPFS was 14.3 months (90% CI 2.0 to not estimable) with 6 events; cohort 2C (n=14) had not reached a median.",
+   "safety": "Phase 1 expansion: grade 3 or higher adverse events 53.7% (combination) versus 42.5% (enzalutamide), most commonly diarrhea, neutropenia and sepsis; diarrhea 78%; no treatment-related deaths. OncLive reports adverse events leading to study discontinuation of 2.4% versus 5.0%, which is a study-level definition and not filed as a value. At 875 mg with food (2A plus 2C, n=29) grade 3 or higher events were 41.3% with no treatment-related deaths.",
+   "differentiation": "The only drug in the group with a randomized controlled rPFS signal over enzalutamide (HR 0.51), now in two Phase 3 trials with MEVPRO-1 fully enrolled. The signal is from an 81-patient Phase 1 expansion with immature follow-up and investigator-assessed rPFS, and the Phase 3 dose (875 mg twice daily with food) differs from the dose that produced it (1250 mg twice daily fasting).",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://doi.org/10.1200/jco.2025.43.5_suppl.lba138",
+   "_phase2Sweep": true
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Median radiographic progression-free survival in the investigational arm, post-ARPI or first-line mCRPC",
+   "unit": "months",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial comparison across different populations: gedatolisib is single-arm (n=40 evaluable); Pluvicto, PNT2002 and cabazitaxel are post-ARPI against active controls; olaparib is HRR-mutated monotherapy after an ARPI; talazoparib and niraparib/abiraterone are first-line mCRPC in biomarker-selected patients, so their values are not like-for-like with the post-ARPI group. Gedatolisib value is the post-enzalutamide cohort; post-abiraterone median was 15.7 months. Mevrometostat plus enzalutamide, added by the Phase 2 sweep, is the randomized part of a Phase 1 trial after abiraterone (41 patients, investigator-assessed).",
+   "values": [
+    {
+     "drug": "gedatolisib",
+     "value": 9.1,
+     "note": "CELC-G-201 post-enzalutamide cohort (n=18); 15.7 months post-abiraterone (n=22); single-arm"
+    },
+    {
+     "drug": "lutetium Lu 177 vipivotide tetraxetan",
+     "value": 9.3,
+     "note": "PSMAfore, post-ARPI, taxane-naive; control ARPI change 5.6 months"
+    },
+    {
+     "drug": "lutetium Lu 177 PNT2002",
+     "value": 9.5,
+     "note": "SPLASH, PSMA-positive after one ARPI; control 6.0 months"
+    },
+    {
+     "drug": "cabazitaxel",
+     "value": 8,
+     "note": "CARD, post-docetaxel and one ARPI; control 3.7 months"
+    },
+    {
+     "drug": "olaparib",
+     "value": 7.4,
+     "note": "PROfound cohort A, HRR-mutated, post-ARPI; control 3.6 months"
+    },
+    {
+     "drug": "niraparib/abiraterone",
+     "value": 16.6,
+     "note": "MAGNITUDE BRCA-mutated, first-line mCRPC; control 10.9 months"
+    },
+    {
+     "drug": "talazoparib",
+     "value": 30.7,
+     "note": "TALAPRO-2 HRR-deficient cohort, first-line mCRPC; control 12.3 months"
+    },
+    {
+     "drug": "mevrometostat plus enzalutamide",
+     "value": 14.3,
+     "note": "Randomized part of a Phase 1 trial, n=41 vs 40 on enzalutamide alone (6.2 months), investigator-assessed, 9.6 months of follow-up",
+     "_phase2Sweep": true
+    }
+   ]
+  },
+  {
+   "name": "Permanent discontinuation due to adverse events",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Rates come from different labels and trials, use different definitions (whole regimen vs one component) and span different lines of therapy; gedatolisib reports treatment-related discontinuations only, from 45 patients, and capivasertib's figure comes from the hormone-sensitive trial CAPItello-281.",
+   "values": [
+    {
+     "drug": "gedatolisib",
+     "value": 0,
+     "note": "CELC-G-201, no treatment-related discontinuations (n=45); all-cause rate not reported"
+    },
+    {
+     "drug": "lutetium Lu 177 vipivotide tetraxetan",
+     "value": 6,
+     "note": "PSMAfore label, adverse reactions"
+    },
+    {
+     "drug": "talazoparib",
+     "value": 10,
+     "note": "TALAPRO-2 label, talazoparib discontinued for adverse reactions"
+    },
+    {
+     "drug": "niraparib/abiraterone",
+     "value": 15,
+     "note": "MAGNITUDE label, any component"
+    },
+    {
+     "drug": "olaparib",
+     "value": 16,
+     "note": "PROpel label, olaparib discontinued for adverse reactions"
+    },
+    {
+     "drug": "cabazitaxel",
+     "value": 20,
+     "note": "CARD label, with G-CSF prophylaxis"
+    },
+    {
+     "drug": "capivasertib",
+     "value": 20,
+     "note": "CAPItello-281 label (hormone-sensitive, with abiraterone)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "CELC",
+   "assetId": "gedatolisib-mcrpc",
+   "drug": "gedatolisib",
+   "verdict": "Too early to call",
+   "summary": "Gedatolisib plus darolutamide has only single-arm Phase 1b/2 data in 45 patients, so no controlled efficacy comparison exists. The signal is encouraging next to the 5.6-month rPFS of the ARPI-switch control arm in PSMAfore, but the cohorts are small and unselected for the benchmark's patient mix. A randomized Phase 2 is not due to start until H1 2027, so a Phase 3 readout is unlikely before 2029 (analyst estimate).",
+   "efficacyVs": "Post-enzalutamide median rPFS of 9.1 months (n=18) matches Pluvicto's 9.3 months in PSMAfore, and post-abiraterone 15.7 months (n=22) is higher; both are cross-trial, single-arm figures. The PSMAfore control arm (ARPI change) reached 5.6 months, and management's bar is a 3 to 4 month gain over standard of care or Pluvicto-like results.",
+   "safetyVs": "Grade 3 treatment-related events in 20% with no treatment-related discontinuations, against 53% rash and 20% discontinuation for capivasertib plus abiraterone in hormone-sensitive disease. Rash and pruritus are the main events and stomatitis prophylaxis was mandatory, so tolerability beyond 45 patients and at 240 mg (n=7) is untested.",
+   "convenienceVs": "Weekly IV infusions three weeks in four plus oral darolutamide twice daily is heavier than Pluvicto's six infusions or an oral PARP combination, and it continues until progression.",
+   "timingAndCommercial": "Pluvicto is entrenched pre-taxane since March 2025 (USD 2.6bn annualised sales) and PARP combinations hold the biomarker niches, so gedatolisib must target the PSMA-negative or non-HRR group, which is large but unselected. Opevesostat's Phase 3 readouts in the same post-ARPI population (primary completion May 2028, estimated) will reset the benchmark before any gedatolisib Phase 3 reads out. Celcuity holds worldwide rights under the Pfizer license, and darolutamide is a Bayer product with no partnership.",
+   "whatWouldChangeView": "Randomized Phase 2 data showing a rPFS gain over an active control of 3 months or more at a chosen dose, or a rash and stomatitis profile that stays under 25% Grade 3 in 100 or more patients, would move the verdict up. Positive opevesostat Phase 3 results, or a tolerability problem at 240 mg, would move it down."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-09-30",
+   "dateLabel": "Q3 2027 (estimated primary completion)",
+   "company": "AstraZeneca",
+   "drug": "saruparib",
+   "event": "EvoPAR-Prostate01 Phase 3 of saruparib plus ARPI in metastatic hormone-sensitive disease reaches primary completion (NCT06120491).",
+   "whyItMatters": "A positive result would move PARP-based treatment into the hormone-sensitive setting, changing which patients arrive in mCRPC and how many are PARP-exposed."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "December 2027 (estimated primary completion)",
+   "company": "Telix Pharmaceuticals",
+   "drug": "177Lu-TLX591",
+   "event": "ProstACT Global Phase 3 in PSMA-positive mCRPC reaches primary completion (NCT06520345).",
+   "whyItMatters": "A third PSMA radioligand with a different antibody-based design would add competition in the post-ARPI setting that gedatolisib targets."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "2027 (unverified)",
+   "company": "Astellas / Pfizer",
+   "drug": "enzalutamide",
+   "event": "US generic entry for Xtandi expected around 2027 per company disclosures (date not confirmed in this review).",
+   "whyItMatters": "Generic enzalutamide cuts the cost of the backbone ARPI, strengthening the ARPI-switch comparator and pressuring pricing of branded combinations."
+  },
+  {
+   "date": "2028-05-10",
+   "dateLabel": "May 2028 (estimated primary completion)",
+   "company": "Merck",
+   "drug": "opevesostat",
+   "event": "OMAHA-004 Phase 3 of opevesostat vs abiraterone or enzalutamide after one ARPI reaches primary completion on overall survival (NCT06136650); OMAHA-003 follows in November 2028.",
+   "whyItMatters": "It tests a new hormonal mechanism in the same post-ARPI population as gedatolisib plus darolutamide and could set a new rPFS and survival benchmark."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "Undated (AstraZeneca has not published a readout date)",
+   "company": "AstraZeneca",
+   "drug": "capivasertib",
+   "event": "CAPItello-280 Phase 3 of capivasertib plus docetaxel in mCRPC (n=1,035): registry shows primary completion March 2026 with no results posted and the trial is absent from AstraZeneca's October 2026 pipeline view.",
+   "whyItMatters": "A result, positive or negative, is the first Phase 3 test of PI3K/AKT pathway inhibition in mCRPC and would read across directly to gedatolisib."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Pluvicto prescribing information (DailyMed), PSMAfore and VISION",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14908037-2892-4d98-a053-253ce35afb1a",
+   "date": "2026.08.12"
+  },
+  {
+   "name": "Talzenna prescribing information (DailyMed), TALAPRO-2",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c6fd147f-a77e-4a0b-9280-e82ecc41b4be",
+   "date": "2026.10.28"
+  },
+  {
+   "name": "Pfizer press release, Talzenna plus Xtandi FDA approval in hormone-sensitive disease (Stock Titan)",
+   "url": "https://www.stocktitan.net/news/PFE/pfizer-s-talzenna-plus-xtandi-fda-approved-for-an-earlier-metastatic-7kmh3ozgfd3s.html",
+   "date": "2026.10.26"
+  },
+  {
+   "name": "TALAPRO-2 final overall survival, all-comers, Lancet (PMID 40683290)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40683290/",
+   "date": "2025.07.01"
+  },
+  {
+   "name": "TALAPRO-2 final overall survival, HRR-deficient cohort, Lancet (PMID 40683287)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40683287/",
+   "date": "2025.07.01"
+  },
+  {
+   "name": "Lynparza prescribing information (DailyMed), PROfound and PROpel",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=741ff3e3-dc1a-45a6-84e5-2481b27131aa",
+   "date": "2025.07.10"
+  },
+  {
+   "name": "Akeega prescribing information (DailyMed), MAGNITUDE",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8245a990-3268-4613-b5c5-9537858a1eb9",
+   "date": "2025.12.18"
+  },
+  {
+   "name": "Xtandi prescribing information (DailyMed), PREVAIL and AFFIRM",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf"
+  },
+  {
+   "name": "Jevtana prescribing information (DailyMed), CARD and TROPIC",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de3d9c26-572b-4ea4-9b2d-dd58a2b3e8fa"
+  },
+  {
+   "name": "Truqap prescribing information (DailyMed), CAPItello-281",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d698c106-2322-401e-b738-cbd83c843ecf",
+   "date": "2026.09.16"
+  },
+  {
+   "name": "Novartis Q3 2026 media release (Pluvicto sales)",
+   "url": "https://www.novartis.com/sites/novartis_com/files/q3-2026-media-release-en.pdf",
+   "date": "2026.10.27"
+  },
+  {
+   "name": "Novartis Q3 2026 interim financial report",
+   "url": "https://www.novartis.com/sites/novartis_com/files/q3-2026-interim-financial-report-en.pdf",
+   "date": "2026.10.27"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06136650, opevesostat MK-5684-004",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06136650",
+   "date": "2026.10.20"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06136624, opevesostat MK-5684-003",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06136624",
+   "date": "2026.11.13"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04647526, SPLASH 177Lu-PNT2002",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04647526",
+   "date": "2026.01.13"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05348577, CAPItello-280",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05348577",
+   "date": "2025.01.27"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05204927, ECLIPSE 177Lu-PSMA-I&T",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05204927",
+   "date": "2026.09.04"
+  },
+  {
+   "name": "CAPItello-281 updated survival analysis, Annals of Oncology",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CAPItello-281",
+   "date": "2026.10.23"
+  },
+  {
+   "name": "PSMAfore quality-of-life and skeletal events, Lancet Oncology",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41979224/",
+   "date": "2025.07.01"
+  },
+  {
+   "name": "RE-AKT Phase 2, capivasertib plus enzalutamide, Eur J Cancer (PMID 38729054)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38729054/",
+   "date": "2024.05.01"
+  },
+  {
+   "name": "AstraZeneca pipeline page (capivasertib and saruparib status)",
+   "url": "https://www.astrazeneca.com/our-therapy-areas/pipeline.html",
+   "date": "2026.10.30"
+  },
+  {
+   "name": "Wikipedia, Enzalutamide (2023 Xtandi revenue, approval dates)",
+   "url": "https://en.wikipedia.org/wiki/Enzalutamide"
+  },
+  {
+   "name": "Primary abstract LBA138, mevrometostat plus enzalutamide randomized dose expansion, ASCO GU 2025 (JCO 43 suppl 5, via Crossref)",
+   "date": "2025.02.10",
+   "url": "https://doi.org/10.1200/jco.2025.43.5_suppl.lba138"
+  },
+  {
+   "name": "Abstract 195, mevrometostat 875 mg with food cohorts 2A and 2C, ASCO GU 2026 (JCO 44 suppl 7, via Crossref)",
+   "date": "2026.03.01",
+   "url": "https://doi.org/10.1200/JCO.2026.44.7_suppl.195"
+  },
+  {
+   "name": "OncLive, EZH2 inhibition with mevrometostat in mCRPC",
+   "date": "2026.04.14",
+   "url": "https://www.onclive.com/view/ezh2-inhibition-with-mevrometostat-could-enhance-arpi-response-in-mcrpc"
+  },
+  {
+   "name": "PubMed 42108644, MEVPRO-1 and MEVPRO-2 trial protocols, Future Oncol",
+   "date": "2026.05.10",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42108644/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06551324, MEVPRO-1",
+   "date": "2026.10.30",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06551324"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06629779, MEVPRO-2",
+   "date": "2026.11.18",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06629779"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03460977, mevrometostat Phase 1",
+   "date": "2026.11.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03460977"
+  },
+  {
+   "name": "PubMed 42919672, TheraPb Phase 1b 212Pb-ADVC001, J Nucl Med",
+   "date": "2026.10.23",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42919672/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05720130, TheraPb Phase Ib/IIa",
+   "date": "2026.02.20",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05720130"
+  },
+  {
+   "name": "Lantheus pipeline page (131I-LNTH-1095 not listed), updated October 2026",
+   "date": "2026.10",
+   "url": "https://www.lantheus.com/pipeline/"
+  },
+  {
+   "name": "PubMed 41779000, ARROW Phase II, Clin Cancer Res 2026 (used for the dropped 131I-LNTH-1095 entry)",
+   "date": "2026.05.15",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41779000/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03939689, ARROW (posted results; dropped entry)",
+   "date": "2025.10.14",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03939689"
+  },
+  {
+   "name": "PubMed 42854175, bavdegalutamide Phase I/II, J Clin Oncol",
+   "date": "2026.10.09",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42854175/"
+  },
+  {
+   "name": "PubMed 42096662, COMRADE olaparib plus radium-223 Phase II",
+   "date": "2026.06.20",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42096662/"
+  },
+  {
+   "name": "PubMed 42219553, PLANETTE ceralasertib Phase IIa",
+   "date": "2026.07.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42219553/"
+  },
+  {
+   "name": "PubMed 42732593, Lu-PRIME Phase 2",
+   "date": "2026.09.13",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42732593/"
+  },
+  {
+   "name": "PubMed 41881502, olaparib plus durvalumab Phase II",
+   "date": "2026.03.25",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41881502/"
+  },
+  {
+   "name": "PubMed 42098105, CheckMate 650 randomized portion",
+   "date": "2026.05.08",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42098105/"
+  }
+ ],
+ "researchNotes": "Gedatolisib figures are taken from the 25 Nov 2026 company record and were not contradicted. Unverified items: US incidence and mCRPC prevalence; docetaxel TAX327 numbers and safety; PROpel all-comers rPFS (HR about 0.66) and OS (HR about 0.81); Xtandi US generic entry timing (the catalyst date is a placeholder year-end); the date of the CAPItello-280 catalyst, which is a placeholder for an undated readout. Sales: only Pluvicto (9M 2026 USD 1,967m, annualised to 2,623) and Pfizer's Xtandi alliance revenue (USD 1,191m, 2023) were confirmed; Lynparza, Akeega, Jevtana, Talzenna and Zytiga sales were not retrieved and are shown as 0 with a note, so 0 here does not mean not marketed. CAPItello-280 status could not be resolved: the registry says active with no results and AstraZeneca's pipeline omits it, so a quiet discontinuation is possible but unconfirmed. Cross-trial caveats: the rPFS metric mixes post-ARPI, first-line and biomarker-selected populations, and gedatolisib is single-arm; PSMAfore OS was confounded by crossover. Left out: darolutamide (not approved in mCRPC; partner drug only), abiraterone (generic), ipatasertib (Phase 3 failure, not re-checked in 2026), 177Lu-PSMA-I&T from Curium (ECLIPSE met its rPFS endpoint in 2024 but no results are posted and no US filing was found), actinium-225 PSMA-617 and 177Lu-TLX591 (no controlled data), and Lynparza and Talzenna hormone-sensitive indications other than as context. Label changes in 2026: Pluvicto (July) and Talzenna plus Xtandi (October) expanded to hormone-sensitive disease; Truqap approved with abiraterone in PTEN-deficient hormone-sensitive disease.",
+ "_verified": false,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [
+   "mevrometostat plus enzalutamide"
+  ],
+  "valuesAdded": [
+   {
+    "drug": "mevrometostat plus enzalutamide",
+    "metric": "Median radiographic progression-free survival in the investigational arm, post-ARPI or first-line mCRPC",
+    "value": 14.3,
+    "detail": "Randomized dose-expansion part of the Phase 1 study NCT03460977 (registered Phase 1), combination arm n=41, mevrometostat 1250 mg twice daily (empty stomach) plus enzalutamide 160 mg daily with ADT, mCRPC after prior abiraterone (about 44% had prior taxane). Absolute median for the investigational arm, investigator-assessed rPFS (a co-primary endpoint), 95% CI 7.5 to not estimable, median follow-up 9.6 months (cutoff 2 Sep 2024). Control (enzalutamide alone, n=40) 6.2 months, HR 0.51. Dose differs from the Phase 3 dose (875 mg twice daily with food). Source is the primary ASCO GU 2025 abstract LBA138 (JCO 43 suppl 5), cross-checked against OncLive, 14 Apr 2026. Third check, 27 Nov 2026: confirmed from two reports of the abstract. The 95% interval's lower end (7.5 months) is below Pluvicto's 9.3; the Phase 3 trials MEVPRO-1 and MEVPRO-2 have not reported.",
+    "sourceUrl": "https://doi.org/10.1200/jco.2025.43.5_suppl.lba138"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "bavdegalutamide (ARV-110)",
+    "company": "Arvinas",
+    "stage": "Phase I/II (J Clin Oncol, online 9 Oct 2026)",
+    "why": "Median rPFS is reported only by subgroup: 11.1 months (AR T878/H875-mutated, n=20), 4.2 (wild-type or other AR alterations, n=46), 5.1 (AR L702H or AR-V7, n=32) and 11.1 (less-pretreated, one prior ARPI and no chemotherapy, n=42); the abstract gives no overall median, and the biomarker-selected and subgroup medians are not a single like-for-like value. Treatment-related adverse events led to discontinuation in 11.1% (n=144), above Pluvicto's 6%. Current development status was not verified from a page opened within the last year, so no value is filed."
+   },
+   {
+    "drug": "olaparib plus radium-223 (COMRADE)",
+    "company": "Academic (olaparib is approved from AstraZeneca / Merck)",
+    "stage": "Randomized Phase 2 (J Clin Oncol, 2026)",
+    "why": "Median rPFS 8.9 versus 4.7 months for radium-223 alone (n=120, mCRPC with 2 or more bone metastases, 96% prior ARPI), within 15% of Pluvicto's 9.3, but olaparib is already approved and in the class table, so it is not added as a new drug; AE discontinuation is not reported in the abstract."
+   },
+   {
+    "drug": "ceralasertib (PLANETTE)",
+    "company": "AstraZeneca",
+    "stage": "Phase IIa, ATM-altered mCRPC cohort B (n=15)",
+    "why": "Reports median PFS of 3.7 months (not radiographic PFS) and a primary endpoint of composite response; the result is far below the benchmark."
+   },
+   {
+    "drug": "177Lu-PSMA-617 with enzalutamide priming (Lu-PRIME)",
+    "company": "Academic",
+    "stage": "Single-arm Phase 2, n=20",
+    "why": "Median rPFS 4.0 months (95% CI 4.0 to 7.5), well below the benchmark, and the radioligand is the approved drug to beat."
+   },
+   {
+    "drug": "olaparib plus durvalumab",
+    "company": "Academic (NCI)",
+    "stage": "Single-arm Phase II, n=61 enrolled (60 evaluable)",
+    "why": "Median rPFS 5.0 months, below the benchmark, and olaparib is approved."
+   },
+   {
+    "drug": "nivolumab plus ipilimumab (CheckMate 650 randomized portion)",
+    "company": "Bristol-Myers Squibb",
+    "stage": "Phase 2, n=73 and 74 in the two combination arms",
+    "why": "Median rPFS 3.9 and 4.2 months (cabazitaxel arm 7.9), far below the benchmark."
+   },
+   {
+    "drug": "212Pb-ADVC001",
+    "company": "AdvanCell",
+    "stage": "Phase 2",
+    "why": "Phase 1b: median radiographic progression-free survival of 11.2 months in 15 patients at the two recommended doses, with a 95% interval from 2.0 months to not estimable. A median from so few patients is too unstable to set beside Pluvicto's randomized 9.3 months."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "131I-LNTH-1095 (I-131-1095) plus enzalutamide (ARROW, NCT03939689)",
+    "why": "The ARROW numbers verified (median rPFS 14.0 vs 11.5 months in the registry and the Clin Cancer Res 2026 abstract), but current program status cannot be confirmed: the Phase 2 is completed, the registry was last updated 14 Oct 2025 (more than a year ago), the paper (May 2026) states no further development, and the Lantheus pipeline page updated October 2026 (https://www.lantheus.com/pipeline/) lists no iodine-131 or 1095 program. Treated as a likely deprioritized program; dropped under the when-in-doubt rule and can be reinstated if Lantheus confirms active development."
+   }
+  ],
+  "notes": "Benchmark is Pluvicto (rPFS 9.3 months, AE discontinuation 6%), so the 15% band is about 7.9 months or more on rPFS and 6.9% or less on discontinuation; no new metric was needed and no AE-discontinuation value could be filed for either remaining addition (mevrometostat's figure is study-level, TheraPb's is not reported). Corrections to the draft: (1) the mevrometostat randomized data (14.3 vs 6.2 months, HR 0.51) were presented at ASCO GU 2025 (primary abstract LBA138, cutoff 2 Sep 2024, median follow-up 9.6 months), not ASCO GU 2026 as the draft stated; ASCO GU 2026 reported separate single-arm 875 mg cohorts. The value now cites the primary abstract. (2) The TheraPb rPFS of 11.2 months applies to the 15 participants at the 160 and 200 MBq recommended-dose levels, not to all 22 enrolled. (3) 131I-LNTH-1095 (ARROW) was dropped: its numbers verified (14.0 vs 11.5 months, registry n=76 vs 39, paper n=80 vs 40, 3.7 GBq x 4 plus enzalutamide 160 mg), but the study is completed, the registry was last updated 14 Oct 2025 (over a year old), and the Lantheus pipeline page updated October 2026 lists no 131I program, so current development cannot be confirmed. Its paper-reported AE discontinuation of 10.5% (either agent) would also exceed the band. The mevrometostat value comes from a Phase 1 randomized expansion and the drug itself is in Phase 3, so it sits outside a strict Phase 2 scope; it is kept because the class table already tracks Phase 3 drugs and the number is confirmed from the primary abstract. The draft's OncLive 17 Jun 2026 source was not opened and was removed. Sources used: ClinicalTrials.gov API, PubMed efetch, Crossref abstract metadata, OncLive and the Lantheus pipeline page; no web search was used; Stock Titan returned 403."
+ }
+}

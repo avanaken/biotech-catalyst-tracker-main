@@ -1,0 +1,511 @@
+{
+ "ticker": "PGEN",
+ "name": "Precigen, Inc.",
+ "exchange": "Nasdaq Global Select",
+ "hq": "Germantown, Maryland",
+ "website": "https://precigen.com",
+ "status": "independent",
+ "statusNote": "No merger, tender offer or acquisition agreement. The EDGAR 8-K list (checked 2026-11-28) shows no 8-K after 2026-11-05, and the company news feed shows nothing after the 2026-11-23 conference notice.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Precigen sells PAPZIMEOS (zopapogene imadenovec-drba), the first FDA-approved treatment for adults with recurrent respiratory papillomatosis (RRP), and runs an early HPV-cancer pipeline on its AdenoVerse gene-delivery platform.",
+ "whyOnList": "The stock screens as cheap against the $13.67 mean analyst target (6 analysts) after falling from $8.98 to $4.69 when Inovio won FDA accelerated approval for a rival RRP drug (VOCERYQ) on 2026-10-30 and Q3 sales growth slowed to 37% sequentially. It is not cheap on the model once the 52.7M warrants struck at $0.75 are counted. The next 18 months test Q4 2026 PAPZIMEOS sales against Citizens' $88M, share loss once VOCERYQ launches in Q1 2027, collection of $96.5M of receivables, and a European opinion.",
+ "therapeuticAreas": [
+  "Rare disease (RRP)",
+  "Oncology (HPV cancers)",
+  "Gene therapy platform"
+ ],
+ "market": {
+  "price": 4.69,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1681.6,
+  "sharesBasicM": 358.55,
+  "sharesDilutedM": 416.8,
+  "sharesNote": "Basic: 358,549,980 common shares at 2026-10-30 per the Q3 2026 10-Q cover; price x basic = $1,681.6M. Diluted adds about 44.2M from 52.67M warrants struck at $0.75 (treasury method at $4.69; the 10-Q gives only the Q3 weighted-average dilutive count of 46.6M, which fits all 52.67M still being outstanding), about 11.5M net from 31.6M options (weighted-average strike $4.23; 22.2M exercisable at $4.81, so this ITM estimate is uncertain and could be 9M to 12M) and 2.5M from the 3.2M RSUs and PSUs. No pre-funded warrants or convertible notes. Cash is the 2026-09-30 balance; no financing closed after that date.",
+  "cashUSDm": 51,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 100,
+  "debtNote": "Face value of the senior secured term loan from funds managed by Pharmakon Advisors; $100.0M drawn, carrying value $94.3M, interest at term SOFR (3.75% floor) plus 6.50%, maturity September 2030. A further $25M delayed-draw tranche is undrawn and available to 2027-06-29 per the 10-Q (the 2025-09-03 press release said 2027-03-31). Exit fee and prepayment premium are excluded. Lease liabilities of about $4.4M are also excluded.",
+  "quarterlyOpexUSDm": 35.5,
+  "runwayGuidance": "Management reported positive operating cash flow of $11.9M in Q3 2026, a quarter ahead of its year-end 2026 break-even guidance. The 10-Q says liquid assets plus PAPZIMEOS sales fund operations for at least a year from issuance, with no substantial-doubt language, and that the company may need to raise additional capital.",
+  "ltmRevenueUSDm": 156.9,
+  "consensusPriceTargetUSD": 13.67,
+  "analystRatingSummary": "5 Buy, 1 Hold, 0 Sell; mean target $13.67 per finviz.com (6 analysts), 2026-11-27. stockanalysis.com shows 3 analysts, mean $15, range $12 to $18. Citizens: Market Outperform, $12."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. Trade receivables of $96.5M and inventory of $22.9M are working capital and are not added, because the model already treats future sales as cash.",
+ "thesis": {
+  "bull": [
+   "PAPZIMEOS is the only fully approved RRP drug (no confirmatory trial required), with a 51% complete response rate and 15 of 18 responders still in remission at 36 months or more. Management points to the first-mover and full-approval advantage over VOCERYQ.",
+   "Sales rose from $3.4M in Q4 2025 to $72.9M in Q3 2026, with a permanent J-code (J3404) and over 315M covered lives. Citizens models $88M for Q4 2026 and $429M for 2027.",
+   "The business funds itself: Q3 net income $35.8M, operating cash flow +$11.9M, about 91% gross margin (revenue less cost of products and services). The $96.5M receivable should convert to cash over the next two quarters.",
+   "A positive European opinion and the redosing study (partial responders retreated) could add Europe and a second course for non-responders.",
+   "Orphan exclusivity runs to 2032-08-14 and biologic exclusivity to about 2037, so the cash flow has a long runway."
+  ],
+  "bear": [
+   "The prevalent pool of about 27,000 US adults (company estimate) drains. Sales growth already slowed from about 146% to 37% sequentially, and once the backlog is treated sales fall to an incidence-driven level.",
+   "VOCERYQ ships from about late December 2026, with full launch in Q1 2027. Its 27% response rate is lower and its approval is accelerated, but it needs only a device and surgical debulking, and Inovio had about $140M of pro forma cash after raising $80.5M net in November and $10.9M from warrants.",
+   "Cash conversion risk: $96.5M of receivables (99% from one wholesaler on 127-day terms) is almost twice the $51.0M of cash, and nine-month operating cash flow was -$49.8M against $47.9M of net income.",
+   "Dilution: 52.7M warrants at $0.75 and 31.6M options add about 16% to the share count, and the $100M Pharmakon loan carries a 10.25% minimum rate plus minimum liquidity and net sales covenants.",
+   "Evidence is a single-arm, single-centre trial of 35 patients; real-world response and durability could disappoint."
+  ],
+  "keyDebate": "How many of the roughly 27,000 prevalent adult RRP patients take PAPZIMEOS before the pool drains, and does it hold share against VOCERYQ once that launches?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-11-30",
+   "windowEnd": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "certainty": "fixed",
+   "event": "CEO fireside chat at the 9th Annual Evercore Healthcare Conference, Miami (2:35 pm ET); first management commentary since VOCERYQ approval and Q3 results",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Management quantifies Q4 patient starts and collections, and says PAPZIMEOS pricing is holding against VOCERYQ.",
+   "sourceUrl": "https://www.stocktitan.net/news/PGEN/precigen-to-participate-in-a-fireside-chat-at-the-9th-annual-tfpl6dnpo8b4.html"
+  },
+  {
+   "date": "2026-12-29",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "Late Dec 2026",
+   "certainty": "guided",
+   "event": "Inovio VOCERYQ becomes available to order and ship (about 60 days after the 2026-10-30 approval)",
+   "assetId": "papzimeos-adult-rrp",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "No visible PAPZIMEOS price concessions or patient-start slowdown as the first VOCERYQ orders ship.",
+   "sourceUrl": "https://www.stocktitan.net/news/INO/inovio-reports-third-quarter-2026-financial-results-and-recent-qlafwhltbdl7.html"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Dec 2026 to Q1 2027",
+   "certainty": "estimated",
+   "event": "R&D Day with new PRGN-2009 Phase 2 data in HPV-associated oropharyngeal cancer (no date disclosed; the Q1 and Q2 2026 releases said a pipeline update by year-end 2026, the Q3 release says 'forthcoming')",
+   "assetId": "prgn-2009-hpv-cancers",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Response clearly above historical neoadjuvant rates in the 26-patient NCI study, with a stated Phase 3 plan and funding route.",
+   "sourceUrl": "https://www.stocktitan.net/news/PGEN/precigen-reports-third-quarter-2026-results-highlighted-by-strong-1ppauj1xqod0.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Inovio VOCERYQ full commercial launch and field deployment in Q1 2027; first VOCERYQ sales appear in Inovio's Q1 2027 report",
+   "assetId": "papzimeos-adult-rrp",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "PAPZIMEOS new patient starts hold at or above Q3 2026 levels with no visible price concessions after VOCERYQ reaches physicians.",
+   "sourceUrl": "https://www.stocktitan.net/news/INO/inovio-announces-fda-accelerated-approval-of-voceryqtm-an-6o64cas5rrns.html"
+  },
+  {
+   "date": "2027-03-24",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mar 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results (FY2025 was reported 2026-03-25); first print after VOCERYQ approval",
+   "assetId": "papzimeos-adult-rrp",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "PAPZIMEOS Q4 net revenue of about $85M or more (Citizens $88M, versus $72.9M in Q3), receivables flat or lower, cash above $60M.",
+   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/citizens-raises-papzimeos-sales-forecast-115535418.html"
+  },
+  {
+   "date": "2027-05-12",
+   "windowEnd": "2027-05-31",
+   "dateLabel": "May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results (Q1 2026 was reported 2026-05-13)",
+   "assetId": "papzimeos-adult-rrp",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "PAPZIMEOS net revenue above Q4 2026 and operating cash flow positive for a third straight quarter.",
+   "sourceUrl": "https://www.stocktitan.net/news/PGEN/precigen-reports-first-quarter-2026-financial-results-and-business-4429i716hdgb.html"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q1 to Q3 2027",
+   "certainty": "estimated",
+   "event": "EMA CHMP opinion on the marketing authorization application for zopapogene imadenovec (submitted 2025-11, validated by 2026-01-12, under review; the company gives no decision date, so the window is my estimate from a typical 12 to 14 month review)",
+   "assetId": "papzimeos-adult-rrp",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Positive CHMP opinion for full (not conditional) authorization in adults with RRP, followed by a European Commission decision about 67 days later.",
+   "sourceUrl": "https://www.stocktitan.net/news/PGEN/precigen-reports-third-quarter-2026-results-highlighted-by-strong-1ppauj1xqod0.html"
+  },
+  {
+   "date": "2027-08-04",
+   "windowEnd": "2027-08-14",
+   "dateLabel": "Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results (Q2 2026 was reported 2026-08-04); shows two quarters of VOCERYQ competition",
+   "assetId": "papzimeos-adult-rrp",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Run-rate near the $430M to $470M analysts model for 2027 and receivables falling toward 90 days of sales.",
+   "sourceUrl": "https://www.stocktitan.net/news/PGEN/precigen-reports-second-quarter-2026-financial-results-highlighted-dszw7t9e0qhq.html"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-14",
+   "dateLabel": "Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results; the PAPZIMEOS retreatment study (NCT06538480) primary completion follows on 2027-12-02",
+   "assetId": "papzimeos-adult-rrp",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Sequential growth continues without a plateau, showing the prevalent pool is not yet draining.",
+   "sourceUrl": "https://www.stocktitan.net/news/PGEN/precigen-reports-third-quarter-2026-results-highlighted-by-strong-1ppauj1xqod0.html"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q1 to Q2 2028",
+   "certainty": "estimated",
+   "event": "PAPZIMEOS retreatment data (NCT06538480, Phase 4, n=30 estimated; primary completion 2027-12-02, study completion 2028-12-02): complete response after retreatment in partial responders (cohort 2) plus vector shedding (cohort 1); timing of disclosure is my estimate",
+   "assetId": "papzimeos-adult-rrp",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "A meaningful share of partial responders convert to complete response on retreatment, supporting a label expansion.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06538480"
+  }
+ ],
+ "assets": [
+  {
+   "id": "papzimeos-adult-rrp",
+   "drug": "zopapogene imadenovec-drba (PRGN-2012)",
+   "brand": "PAPZIMEOS",
+   "codes": "PRGN-2012; AdenoVerse HPV6/11 immunotherapy",
+   "indication": "Recurrent respiratory papillomatosis (RRP) in adults",
+   "modality": "gene therapy",
+   "target": "HPV 6 and HPV 11 antigens",
+   "mechanism": "A non-replicating gorilla adenovirus vector, given by subcutaneous injection, trains T cells to attack HPV 6 and 11 infected airway cells.",
+   "stage": "Approved",
+   "stageDetail": "FDA full approval 2025-08-14 (announced 2025-08-15) without a confirmatory trial; first sales in Q4 2025 (Q3 2025 PAPZIMEOS revenue was nil); Q3 2026 net product revenue $72.9M. The EMA marketing authorization application (submitted 2025-11, validated) is under review.",
+   "designations": "FDA priority review for the BLA (granted 2025-02-25); US orphan drug exclusivity to 2032-08-14; European Commission orphan designation; FDA platform technology designation for AdenoVerse (2026-09-21). Breakthrough and fast track status not confirmed in any source opened.",
+   "rights": "Precigen owns worldwide rights and sells in the US through its own sales force and one wholesaler. No partner or licensor royalty appears in the 10-Q text or press releases read (the 10-Q read was truncated, so this is not a full negative).",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "About 91% gross margin (Q3 2026 revenue less cost of products and services) minus SG&A about 16% of $600M sales (Q3 SG&A was $22.4M, about $90M a year, plus room to grow), minus about 7% lifecycle R&D (retreatment, pediatric), minus about 8% for Europe, medical affairs and other costs = about 60%. No licensor royalty is deducted because none was found. Q3 2026 actual operating margin was 52% (operating income $38.7M on $74.1M revenue) with R&D at 9% of revenue.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Plateau average, not the peak year, because the model holds sales flat to loss of exclusivity. About 27,000 US adult prevalent patients (company estimate from claims data, 2026-01-12), roughly 15,000 treatable, 55% penetration and about $350,000 net per course give $2.9B of US prevalent-pool sales over about five years, then incident cases (about 1,500 a year, my estimate) and retreatment. That path peaks near $700M in 2029-30 and settles near $400M, averaging about $550M; add about $50M for Europe if approved. Net price is not disclosed: $151M launch-to-date revenue over about 500 starts implies $300,000 per start, but over about 300 completed courses it implies up to $500,000. Consensus is higher: stockanalysis.com 2027E $467M, Citizens 2027E $429M; seed 2030E $914M is unverified.",
+   "currentAnnualSalesUSDm": 292,
+   "launchYear": 2025.85,
+   "yearsToPeak": 4,
+   "loeYear": 2037.6,
+   "loeBasis": "Biologic: 12 years of reference-product exclusivity from the 2025-08-14 approval. Orphan exclusivity ends 2032-08-14. Patent expiries were not found in the sources opened.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Already approved and selling in the US. The next decisive event is the EMA opinion (70%): the trial is single-arm with 35 patients, but there is no approved EU therapy, durability is 36 months or more and an orphan designation exists.",
+   "keyTrial": "PRGN-2012-201 (NCT04724980), Phase 1/2, n=38 adults needing 3 or more interventions in the prior year, open-label single-arm at one centre; 4 doses at days 1, 15, 43, 85; 35 patients at the 5x10^11 particle-unit dose were evaluated; no comparator.",
+   "efficacy": "Complete response (no surgery for 12 months): 18/35 (51%; 95% CI 34-69%); the 3 patients on the low dose had none. 15 of 18 responders were still in complete response at 24 months (43% of all 35; 95% CI 26-61%) and for at least 36 months (median follow-up 36 months, range 36-51; cutoff 2026-04-30); 5 responders are past 4 years. Median duration of response not reached.",
+   "safety": "All 38 patients had grade 1-2 events only: injection-site reaction 97%, fatigue 74%, chills 66%, fever 63%, myalgia 29%, nausea 26%. No boxed warning; label warnings (version effective 2025-08-12) are injection-site reactions and thrombotic events. No new safety events in long-term follow-up; discontinuation rate not reported. A 2026-03-18 label version is listed on DailyMed and was not read.",
+   "evidenceGaps": "Single-arm, open-label, single-centre trial of 35 treated patients; no randomized comparison with bevacizumab or surgery alone; real-world response rate unknown; no pediatric data; retreatment benefit unproven until NCT06538480 reports; net price not disclosed.",
+   "nextCatalyst": "Q4 2026 results, about 2027-03-24; EMA CHMP opinion estimated Q1 to Q3 2027.",
+   "competition": "Inovio's VOCERYQ (INO-3107, plasmid DNA plus electroporation device) won FDA accelerated approval on 2026-10-30 with a 27% complete response rate (7/26) and a full launch in Q1 2027; Inovio filed a conditional EU application on 2026-11-18. Off-label systemic bevacizumab gives about 44% complete remission in adult-onset RRP (meta-analysis of 35 studies, J Voice 2026) but needs repeat dosing and causes hypertension (40%) and proteinuria (26%). PAPZIMEOS has the higher response rate, full approval and device-free dosing.",
+   "categoryName": "Recurrent respiratory papillomatosis (adults)",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "VOCERYQ/INO-3107 (Inovio), bevacizumab off-label (Roche and biosimilars), surgical debulking with laser or microdebrider, intralesional cidofovir off-label, PD-1 inhibitors off-label (pembrolizumab/Merck, nivolumab/BMS)",
+   "risks": [
+    "Prevalent pool drains and sales peak below consensus.",
+    "VOCERYQ launches in Q1 2027 and takes share or forces price concessions.",
+    "Receivables of $96.5M (99% from one wholesaler, 127-day terms) convert slowly.",
+    "EMA rejects or delays a single-arm dataset."
+   ],
+   "sources": [
+    {
+     "name": "Precigen Q3 2026 10-Q",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1356090/000135609026000040/pgen-20260930.htm"
+    },
+    {
+     "name": "Precigen Q3 2026 results press release (8-K Ex. 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1356090/000095010326016970/dp256359_ex9901.htm"
+    },
+    {
+     "name": "Precigen announces full FDA approval of PAPZIMEOS",
+     "date": "2025.08.15",
+     "url": "https://www.stocktitan.net/news/PGEN/precigen-announces-full-fda-approval-of-papzimeos-zopapogene-cjr5ww5aiai9.html"
+    },
+    {
+     "name": "Precigen headline list incl. FDA priority review for the BLA (2025-02-25)",
+     "date": "2025.02.25",
+     "url": "https://www.stocktitan.net/news/PGEN/page-3.html"
+    },
+    {
+     "name": "PAPZIMEOS prescribing information, DailyMed (version effective 2025-08-12)",
+     "date": "2025.08.12",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103db7f1-8540-4bea-935e-217d69e7aa01"
+    },
+    {
+     "name": "Precigen orphan drug exclusivity press release",
+     "date": "2026.05.27",
+     "url": "https://www.stocktitan.net/news/PGEN/precigen-receives-orphan-drug-exclusivity-for-papzimeos-zopapogene-vi22234vvvzl.html"
+    },
+    {
+     "name": "Precigen long-term durability data press release (ASCO 2026)",
+     "date": "2026.05.30",
+     "url": "https://www.stocktitan.net/news/PGEN/precigen-presents-new-long-term-durability-data-for-papzimeos-4tk5o3644ln7.html"
+    },
+    {
+     "name": "Precigen J.P. Morgan commercialization update (27,000 patient estimate; EMA validated)",
+     "date": "2026.01.12",
+     "url": "https://www.stocktitan.net/news/PGEN/precigen-showcases-rapid-commercialization-momentum-and-growing-x0fqdx7ng5vq.html"
+    },
+    {
+     "name": "PRGN-2012 pivotal Phase 1/2 trial, Lancet Respiratory Medicine (PubMed 39855244)",
+     "date": "2025.01.21",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39855244"
+    },
+    {
+     "name": "Inovio VOCERYQ FDA accelerated approval press release",
+     "date": "2026.10.30",
+     "url": "https://www.stocktitan.net/news/INO/inovio-announces-fda-accelerated-approval-of-voceryqtm-an-6o64cas5rrns.html"
+    },
+    {
+     "name": "Inovio Q3 2026 results and VOCERYQ launch plan",
+     "date": "2026.11.10",
+     "url": "https://www.stocktitan.net/news/INO/inovio-reports-third-quarter-2026-financial-results-and-recent-qlafwhltbdl7.html"
+    },
+    {
+     "name": "Citizens raises PAPZIMEOS forecast (Yahoo Finance)",
+     "date": "2026.11.05",
+     "url": "https://finance.yahoo.com/healthcare/articles/citizens-raises-papzimeos-sales-forecast-115535418.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06538480 retreatment study (record last updated 2025-12-15)",
+     "date": "2025.12.15",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06538480"
+    },
+    {
+     "name": "RRP systemic treatment meta-analysis, J Voice (PubMed 42103572)",
+     "date": "2026.05.07",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42103572"
+    }
+   ]
+  },
+  {
+   "id": "prgn-2009-hpv-cancers",
+   "drug": "PRGN-2009",
+   "brand": "",
+   "codes": "PRGN-2009; AdenoVerse HPV16/18 immunotherapy",
+   "indication": "HPV-associated cancers (newly diagnosed oropharyngeal cancer; recurrent or metastatic cervical cancer)",
+   "modality": "gene therapy",
+   "target": "HPV 16 and 18 antigens",
+   "mechanism": "A gorilla adenovirus vector encoding HPV16/18 antigens that trains T cells to attack HPV-driven tumour cells, given with a PD-1 inhibitor.",
+   "stage": "Phase 2",
+   "stageDetail": "Three Phase 2 trials: oropharyngeal with pembrolizumab at the NCI (NCT05996523, n=26 actual, active not recruiting, primary completion 2025-05-22), recurrent cervical with pembrolizumab (NCT06157151, n=24 estimated, recruiting, primary completion 2026-11-11 estimated), and a randomized neoadjuvant chemotherapy study (NCT06223568, n=70, primary completion 2028-01-10 estimated).",
+   "designations": "None verified in this session.",
+   "rights": "Precigen wholly owned; the oropharyngeal work runs with the NCI under a cooperative research agreement (CRADA).",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned oncology: guide range 55-65, set at 55 because of small markets and an expected combination-drug cost burden. No licensor royalties found.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Rough estimate with no company guidance: about 6,000 US and EU patients a year in HPV-positive oropharyngeal and cervical settings at about $65,000 a course. Seed notes used $500M; cut because only single-arm Phase 2 data exist.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2044.3,
+   "loeBasis": "Biologic: 12 years from an assumed mid-2032 approval (Phase 3 start 2027 to 2028, about three years to data, then filing).",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 7,
+   "posBaseRatePct": 8,
+   "posRationale": "Oncology Phase 2 base rate is about 8%. Human proof of concept exists only with an added checkpoint drug (Phase 1: monotherapy 0 responses in 6 patients, combination 20% response rate), the Phase 2 studies are small and single-arm, and a Phase 3 is not funded or scheduled.",
+   "keyTrial": "NCT05996523, Phase 2, n=26 actual, PRGN-2009 plus pembrolizumab before standard treatment in newly diagnosed HPV-associated oropharyngeal cancer, single-arm, NCI-sponsored; NCT06223568 is the randomized n=70 study.",
+   "efficacy": "Phase 1 (NCT04432597, n=17, Cancer Immunol Immunother 2025): PRGN-2009 alone, 0 responses in 6 patients, median survival 7.4 months; with bintrafusp alfa 20% response rate in 11 patients, median survival 24.6 months; HPV-specific T-cell responses in 80%. Phase 2 efficacy not yet public.",
+   "safety": "Phase 1: no dose-limiting toxicity or grade 3/4 related events with monotherapy; grade 3/4 related events 27% with bintrafusp alfa.",
+   "evidenceGaps": "No Phase 2 efficacy data published; single-arm designs; benefit of PRGN-2009 over pembrolizumab alone is unknown.",
+   "nextCatalyst": "R&D Day with oropharyngeal Phase 2 data, date not disclosed (estimated Dec 2026 to Q1 2027).",
+   "competition": "HPV-positive oropharyngeal cancer is treated with chemoradiation, surgery and PD-1 inhibitors. Several HPV therapeutic vaccines are in development, including BioNTech's BNT113, Merck and Moderna combinations, and Inovio's VGX-3100 for cervical precancer (competitor pipeline status not re-verified).",
+   "categoryName": "HPV-associated cancers: therapeutic vaccines",
+   "categoryArea": "Oncology",
+   "categoryComparators": "BNT113 (BioNTech), pembrolizumab/Keytruda (Merck), nivolumab/Opdivo (Bristol Myers Squibb), cemiplimab/Libtayo (Regeneron), VGX-3100 (Inovio)",
+   "risks": [
+    "Phase 2 data fail to show a benefit over pembrolizumab alone.",
+    "Precigen must fund a roughly $120M Phase 3 alone.",
+    "Small market limits peak sales."
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov PRGN-2009 study list (NCT05996523, NCT06157151, NCT06223568, NCT04432597)",
+     "date": "2026.11.16",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=PRGN-2009&pageSize=20"
+    },
+    {
+     "name": "PRGN-2009 and bintrafusp alfa Phase 1, Cancer Immunol Immunother (PubMed 40116923)",
+     "date": "2025.03.21",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40116923"
+    },
+    {
+     "name": "Precigen Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/PGEN/precigen-reports-third-quarter-2026-results-highlighted-by-strong-1ppauj1xqod0.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Precigen Q3 2026 Form 10-Q",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356090/000135609026000040/pgen-20260930.htm"
+  },
+  {
+   "name": "Precigen Q3 2026 results press release (8-K Ex. 99.1)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356090/000095010326016970/dp256359_ex9901.htm"
+  },
+  {
+   "name": "Precigen Q2 2026 results press release",
+   "date": "2026.08.04",
+   "url": "https://www.stocktitan.net/news/PGEN/precigen-reports-second-quarter-2026-financial-results-highlighted-dszw7t9e0qhq.html"
+  },
+  {
+   "name": "Precigen Q1 2026 results press release",
+   "date": "2026.05.13",
+   "url": "https://www.stocktitan.net/news/PGEN/precigen-reports-first-quarter-2026-financial-results-and-business-4429i716hdgb.html"
+  },
+  {
+   "name": "Precigen full-year 2025 results press release",
+   "date": "2026.03.25",
+   "url": "https://www.stocktitan.net/news/PGEN/precigen-reports-full-year-2025-financial-results-and-business-x9t25nwtk187.html"
+  },
+  {
+   "name": "Precigen up to $125M non-dilutive financing (Pharmakon)",
+   "date": "2025.09.03",
+   "url": "https://www.stocktitan.net/news/PGEN/precigen-announces-up-to-125-million-non-dilutive-77y11kvh5dt2.html"
+  },
+  {
+   "name": "Precigen Evercore conference announcement",
+   "date": "2026.11.23",
+   "url": "https://www.stocktitan.net/news/PGEN/precigen-to-participate-in-a-fireside-chat-at-the-9th-annual-tfpl6dnpo8b4.html"
+  },
+  {
+   "name": "Precigen SEC filings list (10-Q filed 2026-11-04; Form 4s through 2026-11-24)",
+   "date": "2026.11.28",
+   "url": "https://www.stocktitan.net/sec-filings/PGEN/"
+  },
+  {
+   "name": "stockanalysis.com PGEN statistics",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/pgen/statistics/"
+  },
+  {
+   "name": "stockanalysis.com PGEN forecast",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/pgen/forecast/"
+  },
+  {
+   "name": "stockanalysis.com PGEN quarterly balance sheet",
+   "date": "2026.09.30",
+   "url": "https://stockanalysis.com/stocks/pgen/financials/balance-sheet/?p=quarterly"
+  },
+  {
+   "name": "finviz PGEN quote and key statistics",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=PGEN"
+  },
+  {
+   "name": "Earnings Whispers Q3 2026 summary (via finviz)",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/news/416368/precigen-narrowly-misses-as-papzimeos-growth-slows-and-a-competitor-looms-even-as-cash-flow-turns-positive-early"
+  },
+  {
+   "name": "Inovio Q3 2026 results and VOCERYQ launch plan",
+   "date": "2026.11.10",
+   "url": "https://www.stocktitan.net/news/INO/inovio-reports-third-quarter-2026-financial-results-and-recent-qlafwhltbdl7.html"
+  },
+  {
+   "name": "Inovio EMA conditional marketing authorization filing",
+   "date": "2026.11.18",
+   "url": "https://www.stocktitan.net/news/INO/inovio-submits-conditional-marketing-authorization-application-to-1hykkhrmew7y.html"
+  },
+  {
+   "name": "PGEN stock falls 27% after Inovio approval (Yahoo Finance)",
+   "date": "2026.10.30",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/pgen-stock-craters-27-hours-222420610.html"
+  },
+  {
+   "name": "SEC EDGAR 8-K list for Precigen",
+   "date": "2026.11.28",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PGEN&type=8-K&dateb=&owner=include&count=10"
+  }
+ ],
+ "researchNotes": "UNVERIFIED OR ESTIMATED: (1) The 10-Q text available to me stops after Note 12 (the fetch tool cuts it at about 101,000 characters), so I did not read MD&A, subsequent events or any royalty note. 'No financing since 2026-09-30' rests on the EDGAR 8-K list (latest 2026-11-05) and the company news feed (latest 2026-11-23). (2) The outstanding warrant count at 2026-09-30 is not stated; I assume all 52.67M (issued Dec 2024, $0.75 strike) remain, which fits the Q3 dilutive count of 46.6M at an implied average price of about $6.55. (3) The ITM options (about 11.5M net at $4.69) are an estimate; 22.2M options are exercisable at an average $4.81, so the true figure could be 9M to 12M. (4) PAPZIMEOS list and net price are not disclosed in any source opened; $300,000 to $500,000 per course is implied by revenue and patient counts. (5) Patent numbers and expiry not found; loeYear rests on 12-year biologic exclusivity. (6) Consensus: only 2026E ($241.8M) and 2027E ($466.8M) are visible on stockanalysis.com; seed figures of $600M for 2028, $914M for 2030 and $1,183M for 2032 are unverified. Citizens models Q4 2026 at $88M and 2027 at $429M. Analyst count conflicts: finviz shows 6 analysts, mean $13.67; stockanalysis.com shows 3, mean $15. I used finviz because it has more analysts. (7) No licensor royalty was found, but the 10-Q read was incomplete; if a royalty exists, the 60% margin falls. (8) The EMA decision date and R&D Day date are not disclosed; both are my estimates. (9) Ownership conflicts: finviz shows a 164.5M-share float and 54% insider ownership, while stocktitan shows a 313M float; the holders are unverified. Short interest of 47.7M shares is 29% of the finviz float but 13% of shares outstanding. (10) Delayed-draw expiry: the 10-Q says 2027-06-29, the 2025-09-03 press release said 2027-03-31; I used the 10-Q. (11) The DailyMed label read is the version effective 2025-08-12; a 2026-03-18 version exists and was not read.\n\nCORRECTIONS TO THE DRAFT: launchYear moved from 2025.7 to 2025.85 because the first sales came in Q4 2025. Net margin raised from 55% to 60% because the draft subtracted 10 points for patient support, cold chain and unverified royalties, which sit in cost of goods or were not found. 'Systemic allergic reactions' removed from label warnings (it appears only in patient counseling). Inovio's fresh capital is $91.4M after 2026-09-30 ($80.5M net offering plus $10.9M warrant exercises), not $130M; pro forma cash is about $140M. FDA priority review (2025-02-25) added to designations. R&D Day, CHMP and retreatment catalyst dates reset to window midpoints. PRGN-2009 launch moved from 2031.5 to 2032.5 because no Phase 3 has started. Seed notes: the seed said an EMA submission was 'possible'; it was submitted in 2025-11 and validated. Seed debt of $98.6M is carrying value plus leases; face value is $100.0M. The seed missed VOCERYQ, the 52.7M $0.75 warrants and 31.6M options (diluted shares about 417M, not 358.6M), and used a 15% probability and $500M peak for PRGN-2009. A finviz headline dated 2026-03-05 about an 'early approval' conflicts with the 2025-08-14 FDA approval; I treated it as an aggregator error.\n\nPROGRAMS LEFT OUT: PRGN-2012 plus bevacizumab Phase 2 (NCT07756840, NCI-sponsored, not yet recruiting, n=50, start 2026-12-01 estimated, primary completion 2029-07); UltraCAR-T programs not mentioned in recent releases, status unverified; pediatric RRP development (no timeline); the randomized PRGN-2009 study NCT06223568 (primary completion 2028-01-10, data after the window); the $25M delayed-draw tranche is not a catalyst. Loan amortization of $12.5M a quarter starts 2028-12-31, outside the window.\n\nMODEL CHECK: with the corrected inputs (60% margin, launch 2025.85), PAPZIMEOS is worth about $2.1B if approved, which is already approved, so equity value is about $2.0B ($2.1B + PRGN-2009 about $0 net + $51M cash - $100M debt), or about $4.9 a share on 416.8M diluted shares, within about 5% of the $4.69 price (approximate scaling from the draft run, not a rerun of the model). The model does not reach the $12 to $18 analyst targets because those assume peak sales well above $900M and basic share counts. The model holds sales flat at the input to 2037, while a prevalence-driven product usually peaks and then falls, so the $600M input is a plateau average. The draft's first-pass $6.45 per share used basic shares and missed the warrants.",
+ "valueCase": {
+  "whyCheap": "The stock fell about 48% from the $8.98 high to $4.69 after rival Inovio won FDA accelerated approval for VOCERYQ on 2026-10-30 (PGEN dropped 27% after hours) and fell again on 2026-11-05 (about 16.5%) when Q3 revenue growth slowed to 37% sequentially from about 146% and EPS ($0.08) missed the $0.09 consensus. Investors also see thin cash ($51.0M against $100M of Pharmakon debt) and $96.5M of receivables, 99% owed by one wholesaler on 127-day terms. Short interest is 47.7M shares (13% of shares outstanding; 29% of the float finviz reports).",
+  "marketFears": [
+   "The prevalent adult RRP pool of about 27,000 drains and sales plateau well below the $900M-plus consensus for 2030.",
+   "VOCERYQ launches from Q1 2027 and takes share or forces price concessions.",
+   "Receivables of $96.5M do not convert to cash and the company has to raise capital or draw the $25M loan tranche.",
+   "52.7M warrants at $0.75 and 31.6M options dilute holders by about 16%."
+  ],
+  "closesGap": [
+   {
+    "event": "Inovio VOCERYQ orders and shipments begin (about 60 days after approval)",
+    "date": "2026-12-29"
+   },
+   {
+    "event": "R&D Day with PRGN-2009 Phase 2 oropharyngeal data (date not disclosed)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "Q4 and full-year 2026 results: PAPZIMEOS revenue vs Citizens $88M, receivables and cash",
+    "date": "2027-03-24"
+   },
+   {
+    "event": "Q1 2027 results: first quarter with VOCERYQ fully launched",
+    "date": "2027-05-12"
+   },
+   {
+    "event": "EMA CHMP opinion on zopapogene imadenovec (estimated window Q1 to Q3 2027)",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "Q2 2027 results: run-rate vs $430M-$470M 2027 consensus",
+    "date": "2027-08-04"
+   }
+  ],
+  "trapRisks": [
+   "Sales saturate: after the prevalent pool is treated, incident cases support only about $350M to $400M a year, and VOCERYQ could cut that further.",
+   "Receivables convert slowly and the company must raise equity or use the $25M tranche at a low price, with covenants on minimum liquidity and net sales.",
+   "Warrants and options bring diluted shares to about 417M (16% above basic), so value per share is lower than the headline market cap implies.",
+   "Cash is spent on a roughly $120M PRGN-2009 Phase 3 that has a 7% approval chance.",
+   "Insiders may hold about half the shares (finviz: 54%, unverified; stocktitan float of 313M conflicts), which would leave minorities exposed to a take-under."
+  ],
+  "financing": "Operating cash flow was +$11.9M in Q3 2026, so the company is not burning cash today, though nine-month operating cash flow was -$49.8M. In a stress case with no collections, $51.0M would cover about 1.3 quarters of operating costs ($35.5M a quarter) plus about $3M of interest. No raise is scheduled; a $25M delayed-draw loan tranche is available to 2027-06-29, loan amortization of $12.5M a quarter starts 2028-12-31, and a $100M equity raise at $4.69 would issue about 21M shares (6% of basic). Exercise of the 52.7M $0.75 warrants would add about $39.5M of cash and 15% more shares.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The corrected inputs give about $2.0B of equity value, or about $4.9 a share on 417M diluted shares, within about 5% of the $4.69 price; the first-pass $6.45 used basic shares and missed the 52.7M warrants. The drop reflects a real competitor and slowing growth, not an overlooked asset."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "PAPZIMEOS (zopapogene imadenovec-drba, PRGN-2012)",
+  "reason": "PAPZIMEOS is approved and sells about $292M against a $600M peak estimate, with exclusivity to about 2037 and about 60% of sales kept, but its proof is a single-arm 35-patient trial with no controlled data, and it is the only product. The second leg fails, since PRGN-2009 is a small single-arm Phase 2 with a 7% approval chance and no funded Phase 3, and the long-lived condition is not clearly met because the roughly 27,000-patient prevalent pool drains while VOCERYQ launches in Q1 2027.",
+  "exclusivityThrough": "2037",
+  "threats": [
+   "Inovio's VOCERYQ (FDA accelerated approval 2026-10-30, full launch Q1 2027, conditional EU filing 2026-11-18) takes share despite a lower 27% response rate, because it needs only a device and surgical debulking, and Inovio has about $140M pro forma cash.",
+   "The prevalent adult RRP pool of about 27,000 drains: sequential sales growth already slowed from about 146% to 37%, and sales should fall toward an incidence-driven level once the backlog is treated.",
+   "Thin balance sheet and weak evidence base: $51M cash against $100M Pharmakon debt, $96.5M of receivables (99% from one wholesaler on 127-day terms) and nine-month operating cash flow of -$49.8M, while the single-arm 35-patient trial weakens the EU case and any payer defense."
+  ],
+  "checked": true
+ }
+}

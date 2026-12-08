@@ -1,0 +1,799 @@
+{
+ "id": "hr-positive-breast-cancer",
+ "name": "HR+/HER2- advanced breast cancer: PI3K/AKT/mTOR pathway and endocrine partners",
+ "area": "Oncology",
+ "definition": "Hormone receptor-positive, HER2-negative locally advanced or metastatic breast cancer that has progressed on or after endocrine therapy, usually after a CDK4/6 inhibitor, plus first-line disease where PI3K pathway drugs or oral estrogen receptor degraders are being added to CDK4/6 inhibitors. Treatment is increasingly chosen by tumor biomarker (PIK3CA, AKT1, PTEN, ESR1).",
+ "epidemiology": "The American Cancer Society projects about 321,910 new invasive breast cancers in US women in 2026 and 42,140 deaths. Roughly 70% are HR+/HER2- and about 170,000 US women live with metastatic disease (both unverified, from memory). About 35-40% of HR+/HER2- tumors carry a PIK3CA mutation and ESR1 mutations appear in roughly 20-40% of patients after aromatase inhibitor therapy (unverified); Celcuity cites about 20% in second line.",
+ "standardOfCare": "First line is a CDK4/6 inhibitor (ribociclib, abemaciclib or palbociclib) plus endocrine therapy, with inavolisib added for PIK3CA-mutant disease that is endocrine resistant. After progression, choice follows biomarkers: capivasertib plus fulvestrant for PIK3CA, AKT1 or PTEN alterations, alpelisib plus fulvestrant for PIK3CA mutations; an oral estrogen receptor degrader (elacestrant, imlunestrant, vepdegestrant, or giredestrant with everolimus) for ESR1 mutations; camizestrant for ESR1 mutations that emerge on first-line therapy; and everolimus plus exemestane or, since July 2026, gedatolisib plus fulvestrant for tumors without a PIK3CA mutation. Chemotherapy and antibody-drug conjugates follow.",
+ "standardOfCareShort": "CDK4/6 inhibitors, capivasertib, alpelisib, oral SERDs",
+ "marketSize": "Disclosed 2026 sales for the class annualise to roughly $1.3 billion or more: Truqap (capivasertib, mostly breast) $641 million in the first nine months of 2026 (about $855 million annualised) and Piqray plus Vijoice $326 million (about $435 million annualised). Newer launches are small: Etcamah $10 million in nine months, Veppanu $6.6 million in Q3 2026; Itovebi, Orserdu and Inluriyo sales are not disclosed. For scale, the CDK4/6 inhibitor Kisqali alone earned $5.0 billion in the first nine months of 2026.",
+ "unmetNeed": "Progression-free survival after a CDK4/6 inhibitor is still short, about 2 to 3 months with fulvestrant alone, and no oral PI3K or AKT inhibitor has shown a survival benefit in second line. Hyperglycemia, rash, diarrhea and stomatitis limit PI3K pathway drugs, and tumors without a PIK3CA or ESR1 mutation had no biomarker-matched option until gedatolisib.",
+ "drugs": [
+  {
+   "drug": "gedatolisib",
+   "brand": "REVTORPYK",
+   "company": "Celcuity",
+   "ticker": "CELC",
+   "tracked": true,
+   "trackedTicker": "CELC",
+   "mechanism": "Pan-class I PI3K (alpha, beta, gamma, delta) and mTORC1/mTORC2 kinase inhibitor.",
+   "modality": "Small molecule, intravenous",
+   "status": "Approved",
+   "statusDetail": "FDA approved 14 Jul 2026 for tumors without a PIK3CA mutation; US shipments began 30 Sep 2026. The sNDA for PIK3CA-mutant disease has a PDUFA goal date of 25 Jun 2027; first-line VIKTORIA-2 is recruiting (primary completion Mar 2029).",
+   "dosing": "180 mg IV over 30 minutes on Days 1, 8 and 15 of a 28-day cycle, with fulvestrant, with or without palbociclib; steroid mouthwash is required.",
+   "keyTrial": "VIKTORIA-1 Study 1 (NCT05501886), Phase 3, open-label, n=392 PIK3CA wild-type after a CDK4/6 inhibitor plus aromatase inhibitor: gedatolisib + palbociclib + fulvestrant (131), gedatolisib + fulvestrant (130), fulvestrant alone (131). Study 2 (PIK3CA-mutant) compares the triplet with alpelisib + fulvestrant.",
+   "efficacy": "Wild-type cohort, blinded central review: median progression-free survival 9.3 months (triplet) and 7.4 months (doublet) versus 2.0 months with fulvestrant, hazard ratios 0.24 and 0.33 (both p<0.0001); response rate 32% and 28% versus 1%. PIK3CA-mutant cohort (company-reported): triplet 11.1 months versus 5.6 months with alpelisib + fulvestrant, hazard ratio 0.50. Overall survival is immature (25% deaths) and about 60% of control patients crossed over.",
+   "safety": "Stomatitis 72% (Grade 3-4 22%) with the triplet and 58% (12%) with the doublet; rash 30% and 40%; raised fasting glucose 46% and 57% (Grade 3-4 under 2%); Grade 3-4 neutrophil decrease 65% with palbociclib. Permanent discontinuation 12% and 9%, dose reductions 41% and 22%, serious adverse reactions 25% and 19%, fatal 2.3% in each arm. No boxed warning.",
+   "differentiation": "Only approved PI3K pathway drug for tumors without a PIK3CA mutation, with the largest hazard-ratio reduction reported after a CDK4/6 inhibitor against a weak fulvestrant-alone control, but it is a weekly infusion.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026 (first sales Q4)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=959d73ef-831f-4005-956c-210702270bda"
+  },
+  {
+   "drug": "alpelisib",
+   "brand": "Piqray",
+   "company": "Novartis",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PI3K-alpha selective inhibitor.",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved 2019 with fulvestrant for PIK3CA-mutant disease after progression on endocrine therapy. EPIK-B5 (placebo-controlled, after CDK4/6 inhibitor) has primary completion in Jan 2027.",
+   "dosing": "300 mg orally once daily with food, plus fulvestrant 500 mg (Days 1, 15, 29, then monthly).",
+   "keyTrial": "SOLAR-1, Phase 3, double-blind, n=572 (341 PIK3CA-mutant): alpelisib + fulvestrant vs placebo + fulvestrant; only 6% had a prior CDK4/6 inhibitor.",
+   "efficacy": "PIK3CA-mutant cohort median progression-free survival 11.0 vs 5.7 months, hazard ratio 0.65 (95% CI 0.50-0.85); response rate 35.7% vs 16.2%; overall survival hazard ratio 0.86, not significant. In VIKTORIA-1 Study 2 (post-CDK4/6) the alpelisib arm reached 5.6 months.",
+   "safety": "Increased glucose 79% (Grade 3-4 39%), rash 52% (Grade 3-4 20%), diarrhea 58% (Grade 3-4 7%). 21% stopped alpelisib for adverse reactions, dose reductions 55%, serious adverse reactions 35%.",
+   "differentiation": "First PI3K inhibitor approved in breast cancer; the hyperglycemia and rash burden and weak post-CDK4/6 efficacy have limited use.",
+   "annualSalesUSDm": 435,
+   "salesYear": "9M 2026 annualised (Piqray plus Vijoice; Q3 $122m)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b"
+  },
+  {
+   "drug": "capivasertib",
+   "brand": "Truqap",
+   "company": "AstraZeneca",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Pan-AKT (AKT1/2/3) inhibitor.",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved Nov 2023 with fulvestrant for PIK3CA/AKT1/PTEN-altered disease after endocrine therapy; a PTEN-deficient prostate cancer indication was added in 2026. AstraZeneca reports peak US share in biomarker-altered second line; first-line CAPItello-292 has primary completion Nov 2027.",
+   "dosing": "400 mg orally twice daily, 4 days on and 3 days off, with fulvestrant.",
+   "keyTrial": "CAPItello-291, Phase 3, double-blind, n=708 (289 with PIK3CA/AKT1/PTEN alterations): capivasertib + fulvestrant vs placebo + fulvestrant; 71% of the altered subgroup had a prior CDK4/6 inhibitor.",
+   "efficacy": "Altered-pathway subgroup median progression-free survival 7.3 vs 3.1 months, hazard ratio 0.50 (95% CI 0.38-0.65); response rate 26% vs 8%; overall survival hazard ratio 0.83, not significant. Non-altered subgroup hazard ratio 0.79 (exploratory).",
+   "safety": "Safety population (n=355): diarrhea 72% (Grade 3-4 9%), cutaneous reactions 58% (Grade 3-4 17%), raised random glucose 57%. Discontinuation 10%, dose reductions 21%, serious adverse reactions 18%, fatal 1.3%.",
+   "differentiation": "Current post-CDK4/6 standard for biomarker-altered disease and the comparator in Relay's Phase 3; benefit is confined to altered tumors and diarrhea and rash are frequent.",
+   "annualSalesUSDm": 855,
+   "salesYear": "9M 2026 annualised (all indications; Q3 $210m, US down 10% on destocking)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d698c106-2322-401e-b738-cbd83c843ecf"
+  },
+  {
+   "drug": "inavolisib",
+   "brand": "Itovebi",
+   "company": "Roche (Genentech)",
+   "ticker": "RHHBY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PI3K-alpha selective inhibitor that also degrades mutant p110-alpha.",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved Oct 2024 with palbociclib + fulvestrant for endocrine-resistant PIK3CA-mutant first-line disease; INAVO121 head-to-head vs alpelisib has primary completion 20 Oct 2027.",
+   "dosing": "9 mg orally once daily with palbociclib and fulvestrant.",
+   "keyTrial": "INAVO120, Phase 3, double-blind, n=325 PIK3CA-mutant, endocrine-resistant, first line: inavolisib + palbociclib + fulvestrant vs placebo + palbociclib + fulvestrant.",
+   "efficacy": "Median progression-free survival 15.0 vs 7.3 months, hazard ratio 0.43 (95% CI 0.32-0.59); overall survival 34 vs 27 months, hazard ratio 0.67 (95% CI 0.48-0.94), p=0.019, which crossed the prespecified 0.0469 boundary; response rate 58% vs 25%.",
+   "safety": "Increased fasting glucose 85% (Grade 3-4 12%), stomatitis 51% (Grade 3-4 6%), diarrhea 48% (Grade 3-4 3.7%), rash 26%. Discontinuation 6%, dose reduction 14%, serious adverse reactions 24%, fatal 3.7%.",
+   "differentiation": "Only PI3K pathway drug with a statistically significant overall survival gain on its label, but limited to first-line endocrine-resistant PIK3CA-mutant disease.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not disclosed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5de59f5b-e5db-410f-b692-658686ef4107"
+  },
+  {
+   "drug": "everolimus",
+   "brand": "Afinitor",
+   "company": "Novartis (generics available)",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "mTORC1 inhibitor.",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved 2012 with exemestane after failure of letrozole or anastrozole; generic everolimus is widely available and it is the partner drug in the giredestrant combination.",
+   "dosing": "10 mg orally once daily with exemestane 25 mg.",
+   "keyTrial": "BOLERO-2, Phase 3, double-blind, n=724 postmenopausal women: everolimus + exemestane vs placebo + exemestane; the label does not mention CDK4/6 inhibitors and most patients were CDK4/6-inhibitor naive.",
+   "efficacy": "Median progression-free survival 7.8 vs 3.2 months by investigator (hazard ratio 0.45) and 11.0 vs 4.1 months by central review (hazard ratio 0.38); response rate 12.6% vs 1.7%; overall survival hazard ratio 0.89, not significant.",
+   "safety": "Stomatitis 67% (Grade 3-4 8%), non-infectious pneumonitis 19% (Grade 3-4 4%), hyperglycemia laboratory abnormality 69% (Grade 3-4 9%). Discontinuation 24%, dose interruption or reduction 63%, fatal 2%.",
+   "differentiation": "Low-cost oral mTOR option for tumors without a matched biomarker, now being displaced by newer combinations.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not broken out",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2150f73a-179b-4afc-b8ce-67c85cc72f04"
+  },
+  {
+   "drug": "elacestrant",
+   "brand": "Orserdu",
+   "company": "Menarini Stemline",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral selective estrogen receptor degrader.",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved Jan 2023 for ESR1-mutated disease after at least one endocrine therapy.",
+   "dosing": "345 mg orally once daily with food.",
+   "keyTrial": "EMERALD, Phase 3, open-label, n=478 (228 ESR1-mutated): elacestrant vs fulvestrant or aromatase inhibitor.",
+   "efficacy": "ESR1-mutated median progression-free survival 3.8 vs 1.9 months, hazard ratio 0.55 (95% CI 0.39-0.77), p=0.0005; overall survival hazard ratio 0.90, not significant. No benefit in ESR1 wild-type (hazard ratio 0.86, exploratory, unverified).",
+   "safety": "Nausea 35% (Grade 3-4 2.5%); serious adverse reactions 12%, discontinuation 6%, dose reduction 3%. No boxed warning.",
+   "differentiation": "First oral degrader approved; modest benefit confined to ESR1-mutated tumors.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not disclosed (private company)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa66ae5c-2bd2-4444-8178-b55651e054ef"
+  },
+  {
+   "drug": "imlunestrant",
+   "brand": "Inluriyo",
+   "company": "Eli Lilly",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral selective estrogen receptor degrader.",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved Sep 2025 for ESR1-mutated disease; combination with abemaciclib added Sep 2026. EMBER-3 final overall survival is due at SABCS (8-11 Dec 2026).",
+   "dosing": "400 mg orally once daily on an empty stomach, alone or with abemaciclib.",
+   "keyTrial": "EMBER-3, Phase 3, open-label, n=874 after an aromatase inhibitor with or without CDK4/6 inhibitor: imlunestrant vs fulvestrant or exemestane vs imlunestrant + abemaciclib.",
+   "efficacy": "ESR1-mutated median progression-free survival 5.5 vs 3.8 months, hazard ratio 0.62 (95% CI 0.46-0.82), p=0.0008; response rate 14% vs 8%. Combination vs monotherapy in ESR1-mutated: 11.1 vs 5.5 months, hazard ratio 0.53 (0.35-0.80). No significant monotherapy benefit in the overall population.",
+   "safety": "Monotherapy: discontinuation 4.6%, dose reduction 2.4%, serious adverse reactions 10%, Grade 3-4 diarrhea 0.6%. With abemaciclib: diarrhea 86% (Grade 3-4 9%), neutrophil decrease 86% (Grade 3-4 21%), dose reduction 18%, serious adverse reactions 21%, discontinuation 1%.",
+   "differentiation": "Well-tolerated oral degrader as monotherapy, with a label that already includes a CDK4/6 inhibitor combination.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not disclosed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bc172e4-e8a2-441a-be52-279a7f890196"
+  },
+  {
+   "drug": "camizestrant",
+   "brand": "Etcamah",
+   "company": "AstraZeneca",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral selective estrogen receptor degrader.",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA accelerated approval 4 Sep 2026 for ESR1 mutation detected on first-line aromatase inhibitor + CDK4/6 inhibitor; EU approval reported for Jul 2026 (trade press). First-line SERENA-4 missed its primary endpoint (announced 11 Sep 2026).",
+   "dosing": "75 mg orally once daily with a CDK4/6 inhibitor.",
+   "keyTrial": "SERENA-6, Phase 3, double-blind, n=315, circulating tumor DNA-guided switch at ESR1 mutation emergence: camizestrant + CDK4/6 inhibitor (157) vs continued aromatase inhibitor + CDK4/6 inhibitor (158).",
+   "efficacy": "Median progression-free survival 16.0 vs 9.2 months by investigator, hazard ratio 0.44 (95% CI 0.31-0.60); overall survival immature (12% maturity). SERENA-4 (n=1,371, camizestrant + palbociclib vs anastrozole + palbociclib) missed its primary endpoint with only a numerical gain.",
+   "safety": "Boxed warning for arrhythmia risk with ribociclib or other QTc-prolonging drugs; ECG monitoring required. Visual disturbances 34% vs 16%, bradycardia 8%. Discontinuation 1.3%, serious adverse reactions 10%, fatal 1.3%.",
+   "differentiation": "Only drug approved for switching before radiographic progression, but limited to patients with a surveillance ctDNA program.",
+   "annualSalesUSDm": 28,
+   "salesYear": "Q3 2026 annualised ($7 million in Q3; $10 million in 9M)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c54223d3-f3c7-4186-afa0-429d84805826"
+  },
+  {
+   "drug": "vepdegestrant",
+   "brand": "Veppanu",
+   "company": "Rigel Pharmaceuticals (licensed from Arvinas and Pfizer)",
+   "ticker": "RIGL",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral PROTAC estrogen receptor degrader.",
+   "modality": "Small molecule, oral protein degrader",
+   "status": "Approved",
+   "statusDetail": "FDA approved 1 May 2026 for ESR1-mutated disease after endocrine therapy; Rigel launched 13 Aug 2026 at a list price of $29,400 per 30 days.",
+   "dosing": "200 mg orally once daily with food; dose reduction to 100 mg.",
+   "keyTrial": "VERITAC-2, Phase 3, open-label, n=624 (270 ESR1-mutated) after CDK4/6 inhibitor plus endocrine therapy: vepdegestrant vs fulvestrant.",
+   "efficacy": "ESR1-mutated median progression-free survival 5.0 vs 2.1 months by central review, hazard ratio 0.57 (95% CI 0.42-0.77); response rate 19% vs 4%. Not significant in the overall population.",
+   "safety": "Musculoskeletal pain 30%, fatigue 29%, nausea 14%, QT prolongation 10% (Grade 3 1.6%). Discontinuation 2.9%, dose reduction 1.9%, serious adverse reactions 9%, fatal 1.0%; no boxed warning.",
+   "differentiation": "Mild tolerability profile, but the progression-free survival gain is limited to ESR1-mutated tumors and the launch is small.",
+   "annualSalesUSDm": 26,
+   "salesYear": "Q3 2026 annualised ($6.6 million in Q3)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=751e18d5-1d41-4b67-b1f3-10272ca5312d"
+  },
+  {
+   "drug": "giredestrant",
+   "brand": "Wilserdly",
+   "company": "Roche (Genentech)",
+   "ticker": "RHHBY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral selective estrogen receptor degrader.",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved 16 Nov 2026 with everolimus for ESR1-mutated advanced disease, and 23 Nov 2026 as adjuvant therapy. First-line persevERA missed (reported at ASCO, Jun 2026); first-line pionERA has registry primary completion in Apr 2028.",
+   "dosing": "30 mg orally once daily with everolimus 10 mg daily; no dose reduction recommended.",
+   "keyTrial": "evERA, Phase 3, open-label, n=373 (207 ESR1-mutated) after a CDK4/6 inhibitor: giredestrant + everolimus vs exemestane, fulvestrant or tamoxifen + everolimus.",
+   "efficacy": "ESR1-mutated median progression-free survival 10.0 vs 5.5 months by investigator, hazard ratio 0.38 (95% CI 0.27-0.54); response rate 27% vs 14%. Intention-to-treat hazard ratio 0.56 comes from a Roche release (unverified). Overall survival immature (32% deaths).",
+   "safety": "Stomatitis 52% vs 54% (Grade 3-4 2.7% vs 3.2%); pneumonitis 23% vs 16% (Grade 3-4 3.8% vs 2.7%). Serious adverse reactions 29%, discontinuation 8%, dose interruption 37%, fatal 2.7%; bradycardia warning, no boxed warning.",
+   "differentiation": "Longest median progression-free survival among oral degraders in ESR1-mutated second line, but it is given with everolimus against an everolimus-containing control.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed before Nov 2026",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ff7bdd3-dd8b-43e5-b249-15b5483e4658"
+  },
+  {
+   "drug": "zovegalisib",
+   "brand": "",
+   "company": "Relay Therapeutics",
+   "ticker": "RLAY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Mutant-selective allosteric PI3K-alpha inhibitor (RLY-2608).",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "ReDiscover-2 enrollment completes mid-2027 (company guidance); primary completion 30 Apr 2028 (registry). A first-line Phase 3 is planned for early 2027.",
+   "dosing": "Oral, daily (schedule not confirmed), with fulvestrant.",
+   "keyTrial": "ReDiscover-2 (NCT06982521), Phase 3, open-label, n=540 PIK3CA-mutant, post-CDK4/6: zovegalisib + fulvestrant vs capivasertib + fulvestrant; primary endpoint progression-free survival by blinded central review.",
+   "efficacy": "No randomized data. Company-reported Phase 1/2 median progression-free survival of about 11 months with fulvestrant in second-line PIK3CA-mutant disease (unverified); a 44% response rate in a triplet with atirmociclib is also unverified.",
+   "safety": "Company reports low rates of severe hyperglycemia and rash versus alpelisib (rates unverified).",
+   "differentiation": "Mutant-selective design aims to avoid wild-type PI3K-alpha toxicity and is the only Phase 3 testing a PI3K inhibitor head to head against capivasertib.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06982521"
+  },
+  {
+   "drug": "palazestrant",
+   "brand": "",
+   "company": "Olema Oncology",
+   "ticker": "OLMA",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral complete estrogen receptor antagonist and degrader (OP-1250).",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "OPERA-01 topline expected Q1 2027 (company guidance); first-line OPERA-02 (with ribociclib, n=1,000) is enrolling, primary completion Dec 2028.",
+   "dosing": "Oral, once daily.",
+   "keyTrial": "OPERA-01 (NCT06016738), Phase 3, open-label, n=510, after CDK4/6 inhibitor plus endocrine therapy: palazestrant vs standard-of-care endocrine therapy.",
+   "efficacy": "No randomized data yet; Phase 1/2 monotherapy and combination activity reported but not verified here.",
+   "safety": "No controlled safety data (Phase 1/2 profile not verified).",
+   "differentiation": "Unlike other degraders, it is tested both as monotherapy regardless of ESR1 status and with ribociclib in first line.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=palazestrant&pageSize=10&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate"
+  },
+  {
+   "drug": "atirmociclib",
+   "company": "Pfizer",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Oral CDK4-selective inhibitor with much greater selectivity for CDK4 over CDK6, intended to spare CDK6-driven neutropenia.",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 is first-line or earlier only. FOURLIGHT-3 (NCT06760637, first-line advanced disease, atirmociclib + letrozole vs CDK4/6 inhibitor + letrozole, n=1,037, active not recruiting, primary completion 2 Jan 2029 est., registry updated 19 Nov 2026). NCT07890597 is a Phase 3 with giredestrant in early-stage ER+/HER2- breast cancer (n=3,800 est., not yet recruiting), not advanced disease. The post-CDK4/6 data come from the Phase 2 FOURLIGHT-1 (NCT06105632, active not recruiting, 333 enrolled per registry, primary completion 12 Jan 2026). A ClinicalTrials.gov search on 27 Nov 2026 found no post-CDK4/6 Phase 3 of atirmociclib.",
+   "dosing": "300 mg orally twice daily, continuous, plus intramuscular fulvestrant (the fulvestrant dose and schedule are not stated in the abstract or registry record opened).",
+   "keyTrial": "FOURLIGHT-1 (NCT06105632), Phase 2, open-label, randomized 1:1, 263 patients analysed at the 12 Jan 2026 cut-off (126 atirmociclib + fulvestrant vs 137 investigator's choice: fulvestrant alone or everolimus + exemestane), HR+/HER2- advanced breast cancer that progressed on a prior CDK4/6 inhibitor (adjuvant or first line per the abstract; up to two prior advanced lines per OncLive); no biomarker selection; primary endpoint investigator-assessed PFS.",
+   "efficacy": "Median PFS 9.4 vs 6.6 months, stratified HR 0.60 (95% CI 0.440-0.825, one-sided P=0.0007); ORR 19.3% vs 11.3% in measurable disease (nominal two-sided P=0.0901); CBR 61.9% vs 46.0%.",
+   "safety": "Most common any-grade TEAEs were neutropenia 47.2%, leukopenia 33.6% and diarrhea 28.0%; 6.4% of atirmociclib-arm patients discontinued atirmociclib because of TEAEs.",
+   "differentiation": "Randomized Phase 2 post-CDK4/6 data for a CDK4-selective oral inhibitor, with benefit reported across most subgroups including ESR1-altered and PIK3CA/AKT1/PTEN-altered, and no biomarker selection; the control mixes fulvestrant alone (58%) with everolimus + exemestane (42%).",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42926110/",
+   "_phase2Sweep": true
+  },
+  {
+   "drug": "lasofoxifene",
+   "company": "LeonaBio (exclusive licensee from Sermonix Pharmaceuticals, Dec 2025; excludes Asia and certain Middle East countries)",
+   "ticker": "LONA",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Oral third-generation selective estrogen receptor modulator that holds wild-type and ESR1-mutant estrogen receptor in an antagonist conformation.",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "ELAINE-3 (NCT05696626), Phase 3 of lasofoxifene + abemaciclib vs fulvestrant + abemaciclib in ESR1-mutated disease progressed on an aromatase inhibitor + palbociclib or ribociclib, recruiting, n=600 (estimated), sponsor LeonaBio, primary completion Apr 2027 (estimated, registry updated 13 Nov 2026); company release (May 2026) guided enrollment completion in Q4 2026 and topline data in H2 2027. Results so far are Phase 2 only (ELAINE-1, NCT03781063, completed).",
+   "dosing": "5 mg orally once daily in ELAINE-1 (monotherapy); the ELAINE-3 lasofoxifene dose is not stated in the registry record opened.",
+   "keyTrial": "ELAINE-1 (NCT03781063), Phase 2, open-label, randomized, 103 patients treated (52 lasofoxifene 5 mg vs 51 fulvestrant 500 mg), ESR1-mutated ER+/HER2- metastatic breast cancer progressed on an aromatase inhibitor plus CDK4/6 inhibitor; primary endpoint PFS (radiographic progression or death).",
+   "efficacy": "Median PFS 24.2 vs 16.2 weeks (about 5.6 vs 3.7 months), HR 0.699 (95% CI 0.434-1.125), P=0.138, not statistically significant; clinical benefit rate 36.5% vs 21.6%; ORR 13.2% vs 2.9%; 12-month PFS 30.7% vs 14.1%.",
+   "safety": "Most common treatment-emergent events with lasofoxifene were nausea, fatigue, arthralgia and hot flushes; one death in the fulvestrant arm; the abstract gives no discontinuation rate, so no value is filed for discontinuation.",
+   "differentiation": "Oral agent tested against fulvestrant specifically in ESR1-mutated, post-CDK4/6 disease, now in a Phase 3 combination with abemaciclib; the monotherapy Phase 2 missed statistical significance.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38072514/",
+   "_phase2Sweep": true
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Progression-free survival hazard ratio vs control, second line after a CDK4/6 inhibitor (biomarker-defined primary population)",
+   "unit": "ratio",
+   "higherIsBetter": false,
+   "caveat": "Cross-trial: biomarker populations differ (PIK3CA wild-type, PIK3CA/AKT1/PTEN-altered, ESR1-mutated), controls differ (fulvestrant alone, placebo + fulvestrant, fulvestrant or aromatase inhibitor, everolimus-containing) and assessors differ (central review vs investigator). A weak control inflates the ratio, as in VIKTORIA-1 where fulvestrant alone gave 2.0 months. First-line and CDK4/6-naive trials (INAVO120, SERENA-6, BOLERO-2, SOLAR-1) are excluded. Atirmociclib (all-comers after a CDK4/6 inhibitor, mixed control) and lasofoxifene (ESR1-mutated, not significant) were added by the Phase 2 sweep from randomized Phase 2 trials.",
+   "values": [
+    {
+     "drug": "gedatolisib",
+     "value": 0.24,
+     "note": "VIKTORIA-1 Study 1 wild-type, triplet vs fulvestrant, central review; median 9.3 vs 2.0 months (doublet 0.33)"
+    },
+    {
+     "drug": "giredestrant",
+     "value": 0.38,
+     "note": "evERA ESR1-mutated, + everolimus vs endocrine therapy + everolimus; median 10.0 vs 5.5 months, investigator"
+    },
+    {
+     "drug": "capivasertib",
+     "value": 0.5,
+     "note": "CAPItello-291 altered subgroup, + fulvestrant vs placebo + fulvestrant; median 7.3 vs 3.1 months, investigator; 71% prior CDK4/6 inhibitor"
+    },
+    {
+     "drug": "elacestrant",
+     "value": 0.55,
+     "note": "EMERALD ESR1-mutated vs fulvestrant or aromatase inhibitor; median 3.8 vs 1.9 months"
+    },
+    {
+     "drug": "vepdegestrant",
+     "value": 0.57,
+     "note": "VERITAC-2 ESR1-mutated vs fulvestrant; median 5.0 vs 2.1 months, central review"
+    },
+    {
+     "drug": "imlunestrant",
+     "value": 0.62,
+     "note": "EMBER-3 ESR1-mutated vs fulvestrant or exemestane; median 5.5 vs 3.8 months; not all patients had a prior CDK4/6 inhibitor"
+    },
+    {
+     "drug": "atirmociclib",
+     "value": 0.6,
+     "note": "FOURLIGHT-1 Phase 2, with fulvestrant, 126 vs 137 patients, all-comers after a CDK4/6 inhibitor (not biomarker-defined), mixed control",
+     "_phase2Sweep": true
+    },
+    {
+     "drug": "lasofoxifene",
+     "value": 0.699,
+     "note": "ELAINE-1 Phase 2, 5 mg daily vs fulvestrant, 52 vs 51 patients, ESR1-mutated; not significant (P=0.138)",
+     "_phase2Sweep": true
+    }
+   ]
+  },
+  {
+   "name": "Permanent discontinuation due to adverse events in the experimental arm",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Rates come from different regimens (monotherapy, doublet, triplet with a CDK4/6 inhibitor or everolimus), different lines of therapy and different treatment durations; combination regimens carry the partner drug's toxicity. Label figures used throughout.",
+   "values": [
+    {
+     "drug": "camizestrant",
+     "value": 1.3,
+     "note": "SERENA-6 label, + CDK4/6 inhibitor"
+    },
+    {
+     "drug": "vepdegestrant",
+     "value": 2.9,
+     "note": "VERITAC-2 label, monotherapy"
+    },
+    {
+     "drug": "imlunestrant",
+     "value": 4.6,
+     "note": "EMBER-3 label, monotherapy"
+    },
+    {
+     "drug": "inavolisib",
+     "value": 6,
+     "note": "INAVO120 label, + palbociclib + fulvestrant"
+    },
+    {
+     "drug": "elacestrant",
+     "value": 6,
+     "note": "EMERALD label, monotherapy"
+    },
+    {
+     "drug": "giredestrant",
+     "value": 8,
+     "note": "evERA label, + everolimus"
+    },
+    {
+     "drug": "capivasertib",
+     "value": 10,
+     "note": "CAPItello-291 label, + fulvestrant"
+    },
+    {
+     "drug": "gedatolisib",
+     "value": 12,
+     "note": "VIKTORIA-1 Study 1 label, triplet (doublet 9%; company reports 5% in Study 2)"
+    },
+    {
+     "drug": "alpelisib",
+     "value": 21,
+     "note": "SOLAR-1 label, alpelisib alone discontinued, + fulvestrant"
+    },
+    {
+     "drug": "everolimus",
+     "value": 24,
+     "note": "BOLERO-2 label, + exemestane"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "CELC",
+   "assetId": "gedatolisib-2l-pik3ca-wt",
+   "drug": "gedatolisib",
+   "verdict": "Differentiated",
+   "summary": "Gedatolisib is the only approved PI3K pathway drug for PIK3CA wild-type disease and posted a hazard ratio of 0.24 against fulvestrant, the largest reported after a CDK4/6 inhibitor. The intravenous weekly schedule, 72% stomatitis and a weak fulvestrant-alone control keep it short of best-in-class.",
+   "efficacyVs": "Median progression-free survival 9.3 months (triplet) and 7.4 months (doublet) vs 2.0 months with fulvestrant; everolimus + exemestane reached 7.8 months in BOLERO-2 and degraders reach 3.8-10.0 months in ESR1-mutated subsets, but no trial compares them directly and overall survival is immature.",
+   "safetyVs": "Stomatitis 72% (Grade 3-4 22%) and discontinuation 12% with the triplet are about half the everolimus discontinuation rate (24%) at similar stomatitis (67%), and well above oral degraders (1.3-8% discontinuation). Hyperglycemia is mild (Grade 3-4 under 2%) versus alpelisib and inavolisib.",
+   "convenienceVs": "Weekly 30-minute infusion (3 weeks on, 1 off) with required steroid mouthwash, against once-daily oral rivals; the infusion visit also adds chair-time cost.",
+   "timingAndCommercial": "Approved 14 Jul 2026 with an NCCN preferred Category 1 listing (company-reported); first sales are in Q4 2026, with no partner and no ex-US plan. It faces generic everolimus on price and a crowded ESR1-mutated segment (about 20% of second line) where oral degraders compete.",
+   "whatWouldChangeView": "A positive overall survival read in H1 2027 or a SABCS update showing durable benefit would support best-in-class; weak Q4 2026 sales or a survival detriment after crossover adjustment would move it to comparable."
+  },
+  {
+   "ticker": "CELC",
+   "assetId": "gedatolisib-2l-pik3ca-mutant",
+   "drug": "gedatolisib",
+   "verdict": "Differentiated",
+   "summary": "Gedatolisib beat alpelisib plus fulvestrant head to head in VIKTORIA-1 Study 2 (11.1 vs 5.6 months, hazard ratio 0.50, company-reported) with about a quarter of the discontinuations. The FDA decision is due 25 Jun 2027, but capivasertib is the entrenched post-CDK4/6 standard and inavolisib owns first-line resistance.",
+   "efficacyVs": "Triplet 11.1 months and doublet 11.3 months vs 5.6 months with alpelisib in a post-CDK4/6 population; capivasertib reached 7.3 months in altered tumors and inavolisib 15.0 months first line, but the populations differ and gedatolisib was never tested against capivasertib. Alpelisib is the weakest of the three comparators after a CDK4/6 inhibitor.",
+   "safetyVs": "Discontinuation 5% (triplet) and 4% (doublet) vs 19% with alpelisib, Grade 3 or higher hyperglycemia 3% vs 15%; Grade 3 or higher neutropenia 59% with the palbociclib triplet and stomatitis 16% (company-reported). Capivasertib has 10% discontinuation but 72% diarrhea.",
+   "convenienceVs": "Intravenous weekly against oral alpelisib, capivasertib (4-on/3-off twice daily) and inavolisib; no glucose-management program is needed but mouthwash prophylaxis is.",
+   "timingAndCommercial": "Filed, standard review, PDUFA 25 Jun 2027, so it arrives after capivasertib (2023) and inavolisib (2024). Relay's ReDiscover-2 (primary completion Apr 2028) is the nearer oral mutant-selective challenger; Lilly's tersolisib Phase 3 runs to 2029. Expansion would let one drug cover all PIK3CA statuses.",
+   "whatWouldChangeView": "INAVO121 (inavolisib vs alpelisib, primary completion Oct 2027) matching gedatolisib's margin, or activity data after first-line inavolisib, would erode the niche; a peer-reviewed publication and an overall survival gain would strengthen it."
+  },
+  {
+   "ticker": "CELC",
+   "assetId": "gedatolisib-1l-hr-pos-abc",
+   "drug": "gedatolisib",
+   "verdict": "Too early to call",
+   "summary": "VIKTORIA-2 (about 1,180 patients) has no controlled data; the only efficacy evidence is an uncontrolled Phase 1b cohort of 41 patients with a 48.6-month median progression-free survival (company-reported). The 2026 first-line misses of SERENA-4 and persevERA show how hard it is to beat a CDK4/6 inhibitor plus endocrine backbone, though both tested a degrader swap, not a PI3K add-on.",
+   "efficacyVs": "No randomized comparison yet; the control is ribociclib + endocrine therapy (about 25 months historically with letrozole), versus inavolisib's 15.0 months in the resistant PIK3CA-mutant subgroup. In persevERA the palbociclib + letrozole control reached 28.2 months, which shows how high the first-line bar is.",
+   "safetyVs": "Expected to match the label (stomatitis 72%, dose reduction 41%); two or more years of weekly infusion raises the bar, and persevERA showed bradycardia of 11.7% with giredestrant, a reminder that combinations can add toxicity without clear gain.",
+   "convenienceVs": "A weekly infusion for two years or more against all-oral ribociclib, abemaciclib and palbociclib regimens; a subcutaneous formulation is in development (company-reported).",
+   "timingAndCommercial": "Primary completion Mar 2029, outside the 18-month window, so first-line revenue is unlikely before 2030. Capivasertib (CAPItello-292, primary completion Nov 2027) reads out first among PI3K pathway first-line trials; inavolisib (INAVO123, 2032), tersolisib (PIKALO-2, 2029) and zovegalisib are later.",
+   "whatWouldChangeView": "A VIKTORIA-2 Study 1 readout earlier than 2029, or a positive CAPItello-292 result that sets a first-line PI3K pathway benchmark, would sharpen the view; a subcutaneous formulation with similar efficacy would improve it."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-08",
+   "dateLabel": "8-11 Dec 2026 (SABCS)",
+   "company": "Eli Lilly",
+   "drug": "imlunestrant",
+   "event": "EMBER-3 final overall survival for imlunestrant alone, updated imlunestrant + abemaciclib efficacy, and updated Phase 1/2 PIKALO-1 data for tersolisib (Lilly release, 23 Nov 2026).",
+   "whyItMatters": "A survival benefit would set the oral degrader bar in ESR1-mutated second line, the segment where gedatolisib's wild-type label overlaps."
+  },
+  {
+   "date": "2027-01-28",
+   "dateLabel": "Jan 2027 (primary completion)",
+   "company": "Novartis",
+   "drug": "alpelisib",
+   "event": "EPIK-B5 primary completion (n=210, placebo-controlled): alpelisib + fulvestrant after a CDK4/6 inhibitor plus aromatase inhibitor.",
+   "whyItMatters": "Would give controlled post-CDK4/6 data for the comparator arm in VIKTORIA-1 Study 2 and for INAVO121."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027 (company guidance)",
+   "company": "Olema Oncology",
+   "drug": "palazestrant",
+   "event": "OPERA-01 Phase 3 topline (n=510, post-CDK4/6, vs standard endocrine therapy).",
+   "whyItMatters": "Would add another oral degrader across all ESR1 status, widening the non-PI3K options after CDK4/6."
+  },
+  {
+   "date": "2027-07-22",
+   "dateLabel": "Jul 2027 (primary completion)",
+   "company": "Pfizer",
+   "drug": "PF-07248144 (KAT6 inhibitor)",
+   "event": "Phase 3 primary completion (n=400): PF-07248144 + fulvestrant vs investigator's choice of therapy.",
+   "whyItMatters": "A non-PI3K, non-degrader option after CDK4/6 inhibitors; the registry title does not state biomarker selection, so overlap with the wild-type label is unclear."
+  },
+  {
+   "date": "2027-10-20",
+   "dateLabel": "Oct 2027 (primary completion)",
+   "company": "Roche",
+   "drug": "inavolisib",
+   "event": "INAVO121 (n=420) primary completion: inavolisib + fulvestrant vs alpelisib + fulvestrant after CDK4/6 plus endocrine therapy.",
+   "whyItMatters": "Same comparator as VIKTORIA-1 Study 2; a large inavolisib margin would undercut gedatolisib's PIK3CA-mutant claim."
+  },
+  {
+   "date": "2027-11-01",
+   "dateLabel": "Nov 2027 (primary completion)",
+   "company": "AstraZeneca",
+   "drug": "capivasertib",
+   "event": "CAPItello-292 (n=893) primary completion: capivasertib + CDK4/6 inhibitor + fulvestrant vs placebo + CDK4/6 inhibitor + fulvestrant in first line.",
+   "whyItMatters": "First first-line test of adding a PI3K pathway drug to a CDK4/6 inhibitor in a setting close to VIKTORIA-2 Study 1."
+  },
+  {
+   "date": "2028-04-20",
+   "dateLabel": "Apr 2028 (registry primary completion)",
+   "company": "Roche",
+   "drug": "giredestrant",
+   "event": "pionERA (n=1,050) primary completion: giredestrant vs fulvestrant, each with a CDK4/6 inhibitor, in first-line endocrine-resistant disease. A 2027 readout is reported by a secondary source (unverified).",
+   "whyItMatters": "Same first-line endocrine-resistant population as VIKTORIA-2 Study 1 and the next test of a degrader in first line after persevERA missed."
+  },
+  {
+   "date": "2028-04-30",
+   "dateLabel": "Apr 2028 (primary completion)",
+   "company": "Relay Therapeutics",
+   "drug": "zovegalisib",
+   "event": "ReDiscover-2 primary completion (zovegalisib + fulvestrant vs capivasertib + fulvestrant, PIK3CA-mutant).",
+   "whyItMatters": "First randomized read on whether a mutant-selective oral PI3K-alpha inhibitor beats the AKT inhibitor standard, the benchmark gedatolisib must also face."
+  }
+ ],
+ "sources": [
+  {
+   "name": "REVTORPYK (gedatolisib) US prescribing information, DailyMed",
+   "date": "2026.08.19",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=959d73ef-831f-4005-956c-210702270bda"
+  },
+  {
+   "name": "Celcuity press release index (approval, Q3 2026, sNDA acceptance)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/CELC/"
+  },
+  {
+   "name": "Oncodaily: VIKTORIA-1 PIK3CA-mutant update at ESMO 2026 (subgroup data, response, discontinuation)",
+   "date": "2026.10.24",
+   "url": "https://oncodaily.com/breast-oncology/viktoria-1-esmo26"
+  },
+  {
+   "name": "TRUQAP (capivasertib) prescribing information, DailyMed",
+   "date": "2026.09.16",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d698c106-2322-401e-b738-cbd83c843ecf"
+  },
+  {
+   "name": "ITOVEBI (inavolisib) prescribing information, DailyMed",
+   "date": "2026.04.21",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5de59f5b-e5db-410f-b692-658686ef4107"
+  },
+  {
+   "name": "PIQRAY (alpelisib) prescribing information, DailyMed",
+   "date": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b"
+  },
+  {
+   "name": "AFINITOR (everolimus) prescribing information, DailyMed",
+   "date": "2026.06.01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2150f73a-179b-4afc-b8ce-67c85cc72f04"
+  },
+  {
+   "name": "ORSERDU (elacestrant) prescribing information, DailyMed",
+   "date": "2026.11.11",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa66ae5c-2bd2-4444-8178-b55651e054ef"
+  },
+  {
+   "name": "INLURIYO (imlunestrant) prescribing information, DailyMed",
+   "date": "2026.09.18",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bc172e4-e8a2-441a-be52-279a7f890196"
+  },
+  {
+   "name": "ETCAMAH (camizestrant) prescribing information, DailyMed",
+   "date": "2026.09.04",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c54223d3-f3c7-4186-afa0-429d84805826"
+  },
+  {
+   "name": "VEPPANU (vepdegestrant) prescribing information, DailyMed",
+   "date": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=751e18d5-1d41-4b67-b1f3-10272ca5312d"
+  },
+  {
+   "name": "WILSERDLY (giredestrant) prescribing information, DailyMed",
+   "date": "2026.11.19",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ff7bdd3-dd8b-43e5-b249-15b5483e4658"
+  },
+  {
+   "name": "FDA novel drug approvals for 2026 (Veppanu 1 May, Revtorpyk 14 Jul, Etcamah 4 Sep, Wilserdly 16 Nov)",
+   "date": "2026.11.16",
+   "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+  },
+  {
+   "name": "AstraZeneca 9M and Q3 2026 results announcement (Truqap, Etcamah sales; SERENA-4)",
+   "date": "2026.10.30",
+   "url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-announcement.pdf"
+  },
+  {
+   "name": "Novartis Q3 2026 media release (Piqray/Vijoice, Kisqali sales)",
+   "date": "2026.10",
+   "url": "https://www.novartis.com/sites/novartis_com/files/q3-2026-media-release-en.pdf"
+  },
+  {
+   "name": "Rigel Pharmaceuticals news index (Veppanu launch, Q3 sales, price)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/RIGL/"
+  },
+  {
+   "name": "Roche news index (Wilserdly approvals 16 and 23 Nov 2026)",
+   "date": "2026.11.23",
+   "url": "https://www.stocktitan.net/news/RHHBY/"
+  },
+  {
+   "name": "Relay Therapeutics news index (Q3 2026, ReDiscover-2 timing)",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/RLAY/"
+  },
+  {
+   "name": "Olema Oncology news index (Q3 2026, OPERA-01 timing)",
+   "date": "2026.11.10",
+   "url": "https://www.stocktitan.net/news/OLMA/"
+  },
+  {
+   "name": "Eli Lilly news index (SABCS 2026 plans, PIKALO-2)",
+   "date": "2026.11.23",
+   "url": "https://www.stocktitan.net/news/LLY/"
+  },
+  {
+   "name": "OncLive: SERENA-4 misses primary PFS endpoint",
+   "date": "2026.09.11",
+   "url": "https://www.onclive.com/view/serena-4-misses-primary-pfs-end-point-with-camizestrant-plus-palbociclib-in-first-line-er-advanced-breast-cancer"
+  },
+  {
+   "name": "Targeted Oncology: persevERA giredestrant plus palbociclib falls short",
+   "date": "2026.06.08",
+   "url": "https://www.targetedonc.com/view/giredestrant-plus-palbociclib-falls-short-of-statistical-significance-in-phase-3-breast-cancer-trial"
+  },
+  {
+   "name": "ClinicalTrials.gov: ReDiscover-2 (NCT06982521)",
+   "date": "",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06982521"
+  },
+  {
+   "name": "ClinicalTrials.gov: INAVO121 (NCT05646862)",
+   "date": "",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05646862"
+  },
+  {
+   "name": "ClinicalTrials.gov: INAVO121, INAVO123, pionERA, persevERA query",
+   "date": "",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=INAVO121+OR+INAVO123+OR+pionERA+OR+persevERA&pageSize=10"
+  },
+  {
+   "name": "ClinicalTrials.gov: HR+/HER2- advanced breast cancer Phase 3 trials (CAPItello-292, EPIK-B5, FOURLIGHT-3, PF-07248144)",
+   "date": "",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=NCT06760637+OR+NCT07062965+OR+NCT04862663+OR+NCT05038735&pageSize=10"
+  },
+  {
+   "name": "ClinicalTrials.gov: VIKTORIA-1 (NCT05501886) and VIKTORIA-2 (NCT06757634)",
+   "date": "",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06757634"
+  },
+  {
+   "name": "ClinicalTrials.gov: tersolisib studies (PIKALO-2 NCT07174336)",
+   "date": "",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=tersolisib&pageSize=10"
+  },
+  {
+   "name": "ClinicalTrials.gov: palazestrant studies",
+   "date": "",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=palazestrant&pageSize=10"
+  },
+  {
+   "name": "American Cancer Society: how common is breast cancer",
+   "date": "2026.01",
+   "url": "https://www.cancer.org/cancer/types/breast-cancer/about/how-common-is-breast-cancer.html"
+  },
+  {
+   "name": "PubMed: Atirmociclib + fulvestrant, FourLight-1 (Ann Oncol)",
+   "date": "2026.10.24",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42926110/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06105632 (FOURLIGHT-1)",
+   "date": "2026.08.20",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06105632"
+  },
+  {
+   "name": "OncLive: atirmociclib plus fulvestrant improves PFS",
+   "date": "2026.10.24",
+   "url": "https://www.onclive.com/view/atirmociclib-plus-fulvestrant-improves-pfs-hr-her2-advanced-breast-cancer"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06760637 (FOURLIGHT-3)",
+   "date": "2026.11.19",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06760637"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07890597 (atirmociclib + giredestrant, early-stage)",
+   "date": "2026.11.10",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07890597"
+  },
+  {
+   "name": "ClinicalTrials.gov atirmociclib / PF-07220060 drug search (no post-CDK4/6 Phase 3)",
+   "date": "2026.11.27",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=atirmociclib+OR+PF-07220060"
+  },
+  {
+   "name": "PubMed: ELAINE 1 lasofoxifene vs fulvestrant (Ann Oncol)",
+   "date": "2023.12",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38072514/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03781063 (ELAINE-1)",
+   "date": "2026.01.28",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03781063"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05696626 (ELAINE-3)",
+   "date": "2026.11.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05696626"
+  },
+  {
+   "name": "LeonaBio (formerly Athira) Q1 2026 release: lasofoxifene license from Sermonix, ELAINE-3 timing, ticker LONA",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001620463/000119312526211867/lona-ex99_1.htm"
+  },
+  {
+   "name": "Carrick Therapeutics SABCS 2025 poster PS1-08-06 (SUMIT-BC)",
+   "date": "2025.12.10",
+   "url": "https://d1io3yog0oux5.cloudfront.net/_d4fcdc3f1eef88e32cfe969a2cfa8e3c/carricktherapeutics/db/2991/27290/poster/Samuraciclib+Poster_SABCS+2025.pdf"
+  },
+  {
+   "name": "Carrick Therapeutics press release, SUMIT-BC results",
+   "date": "2025.12.10",
+   "url": "https://d1io3yog0oux5.cloudfront.net/_d4fcdc3f1eef88e32cfe969a2cfa8e3c/carricktherapeutics/news/2025-12-10_Carrick_Therapeutics_Announces_Positive_Results_27.pdf"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05963984 (SUMIT-BC)",
+   "date": "2025.12.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05963984"
+  },
+  {
+   "name": "Breast Cancer Res: palazestrant Phase 1/2 (NCT04505826)",
+   "date": "2025.07.01",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210654/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04505826 (palazestrant Phase 1/2)",
+   "date": "2026.11.27",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04505826"
+  }
+ ],
+ "researchNotes": "Every approved-drug label figure was rechecked against DailyMed this session; the draft's labeled numbers largely held, with the corrections logged. Not confirmed by a primary source: the VIKTORIA-1 Study 2 headline figures (11.1 vs 5.6 months, hazard ratio 0.50, 59% neutropenia), the VIKTORIA-2 Phase 1b cohort and NCCN listing (company records), epidemiology shares (70% HR+/HER2-, 170,000 metastatic, PIK3CA and ESR1 prevalence), giredestrant intention-to-treat hazard ratio 0.56, zovegalisib Phase 1/2 results, palazestrant efficacy, EMERALD wild-type hazard ratio, the EU camizestrant approval (OncLive only) and any 2027 pionERA readout. Camizestrant label Section 6 cites 155 per arm while Section 14 lists 157 and 158; the Truqap and Piqray safety tables cover the 155 and 284 patients in the labeled efficacy-table arms or safety set as noted. Cross-trial caveat: all hazard ratios and discontinuation rates compare different populations, controls and regimens. Left out: trastuzumab deruxtecan, datopotamab deruxtecan and sacituzumab govitecan (post-chemotherapy or HER2-low niches, not same-line comparators), lasofoxifene (ELAINE-3 with abemaciclib, primary completion Apr 2027, private company), atirmociclib (Pfizer CDK4 inhibitor; FOURLIGHT-3 first-line Phase 3 with letrozole, n=1,037, primary completion Jan 2029), tersolisib (PIKALO-2 first-line, primary completion May 2029) and the Pfizer KAT6 inhibitor PF-07248144 (listed only as a catalyst), all outside the drug-table cap of 12 or the window.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [
+   "atirmociclib",
+   "lasofoxifene"
+  ],
+  "valuesAdded": [
+   {
+    "drug": "atirmociclib",
+    "metric": "Progression-free survival hazard ratio vs control, second line after a CDK4/6 inhibitor (biomarker-defined primary population)",
+    "value": 0.6,
+    "detail": "FOURLIGHT-1 (NCT06105632), randomized open-label Phase 2, atirmociclib 300 mg BID + fulvestrant vs investigator's choice (fulvestrant alone 58% or everolimus + exemestane 42%, per OncLive 24 Oct 2026); 126 vs 137 patients; investigator-assessed PFS (no blinded central review), stratified HR 0.60 (95% CI 0.440-0.825); median 9.4 vs 6.6 months. Differences from the metric: the population is NOT biomarker-defined (all-comers after a CDK4/6 inhibitor, up to two prior advanced lines), the control is mixed, and the trial is a mid-sized Phase 2.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42926110/"
+   },
+   {
+    "drug": "lasofoxifene",
+    "metric": "Progression-free survival hazard ratio vs control, second line after a CDK4/6 inhibitor (biomarker-defined primary population)",
+    "value": 0.699,
+    "detail": "ELAINE-1 (NCT03781063), randomized open-label Phase 2, lasofoxifene 5 mg daily vs fulvestrant 500 mg, 52 vs 51 patients, ESR1-mutated after AI + CDK4/6 inhibitor; HR 0.699 (95% CI 0.434-1.125), P=0.138 (not significant); median 24.2 vs 16.2 weeks. Differences: small Phase 2, control is fulvestrant alone, PFS assessor not stated in the abstract, Ann Oncol Dec 2023 publication (most current analysis cited there).",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38072514/"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "palazestrant",
+    "company": "Olema Oncology",
+    "stage": "Phase 3 (OPERA-01, NCT06016738, active not recruiting, n=510, registry primary completion 31 Oct 2026 estimated)",
+    "why": "For progression-free survival only a single-arm Phase 1/2 number exists (median 4.8 months at 120 mg, 5.6 months in ESR1-mutated), with no control arm and so no hazard ratio."
+   },
+   {
+    "drug": "zovegalisib",
+    "company": "Relay Therapeutics",
+    "stage": "Phase 3 (ReDiscover-2, NCT06982521, recruiting, n=540 estimated)",
+    "why": "Only single-arm Phase 1/2 data; no hazard ratio or discontinuation figure could be confirmed from a source opened (company releases were not opened)."
+   },
+   {
+    "drug": "samuraciclib",
+    "company": "Carrick Therapeutics",
+    "stage": "Phase 2",
+    "why": "Only a tolerability or dosing number was found, with no efficacy result on the same measure as the drug to beat."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "atirmociclib",
+    "why": "Removed unverifiable claims: 'only CDK4-selective inhibitor with randomized post-CDK4/6 data', the fulvestrant day 1/15 schedule (not in the abstract or registry), and the description of NCT07890597 as first-line advanced (it is early-stage). The two filed values (HR 0.60, 6.4%) were kept."
+   },
+   {
+    "drug": "samuraciclib",
+    "why": "Removed the unverifiable 'only CDK7 inhibitor with randomized post-CDK4/6 data' claim and the 'no neutropenia signal' statement (poster shows 20% treatment-related neutropenia at 360 mg). No hazard ratio exists, so no PFS HR value is filed; the 2.6% discontinuation value was kept."
+   },
+   {
+    "drug": "lasofoxifene",
+    "why": "No discontinuation value filed: the abstract gives no rate and the full text was not opened. The company field 'Sermonix Pharmaceuticals' with no ticker was replaced because the Phase 3 sponsor is now LeonaBio (LONA)."
+   }
+  ],
+  "notes": "Benchmarks already exist in the class record (capivasertib HR 0.50 and 10% AE discontinuation), so no newMetric was needed. All five filed values were re-confirmed against the abstracts, poster, PMC article and registry opened today; no value changed. Corrections were to descriptive fields: NCT07890597 is an early-stage Phase 3, not an advanced first-line study; lasofoxifene's company is now LeonaBio (ticker LONA), licensee from Sermonix; samuraciclib's safety line wrongly implied no neutropenia (20% treatment-related, none grade 3); palazestrant was 95.7% post-CDK4/6 inhibitor, not a mixed population; unverified 'only' claims and the fulvestrant day-1/day-15 schedule were removed. Caveats: atirmociclib's HR comes from an all-comers (not biomarker-defined) population with a mixed control, so it is a population mismatch to the metric name, disclosed in the note; samuraciclib has no hazard ratio and its discontinuation figure is a non-peer-reviewed poster; lasofoxifene's discontinuation rate and zovegalisib, tersolisib and Chinese Phase 2 programs were not confirmed."
+ }
+}

@@ -1,0 +1,350 @@
+{
+ "ticker": "BNTC",
+ "name": "Benitec Biopharma Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Hayward, California",
+ "website": "https://www.benitec.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. EDGAR filing list checked 2026-12-07 (latest: 8-K for the 2026-12-03 annual meeting, proxy supplements 2026-11-23 and 2026-12-02, 10-Q 2026-11-13, 8-K 2026-11-13 changing the fiscal year end to 31 December). Montanova Capital (formerly Suvretta) holds a 43.5% beneficial stake with warrants (49.9% cap) and has two board seats (Kishen Mehta, David Friedman). Auditor change: 8-Ks of 2026-09-24 and 2026-09-30 carry Item 4.01 (auditor change; not read in detail); Baker Tilly signed the FY2026 audit and was ratified at the 2026 meeting.",
+ "profile": "clinical_stage",
+ "oneLiner": "Benitec develops BB-301, a one-time AAV9 gene therapy injected into throat muscles for the swallowing difficulty of oculopharyngeal muscular dystrophy (OPMD), now in a Phase 1b/2a study ahead of a planned pivotal study.",
+ "whyOnList": "At $8.81 the market cap is $318M on 36.1M basic shares against $176.4M of cash, so the market pays $142M for BB-301 (the model gives it about -$22M). The next catalysts are FDA confirmation of the pivotal design (Q1 2027, guided) and the pivotal start (mid-2027); pivotal data come after the 18-month window.",
+ "therapeuticAreas": [
+  "Rare disease",
+  "Neuromuscular",
+  "Gene therapy"
+ ],
+ "market": {
+  "price": 8.81,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 318.2,
+  "sharesBasicM": 36.119,
+  "sharesDilutedM": 52.7,
+  "sharesNote": "Basic = 36,119,043 common shares (10-Q cover, as of 2026-11-09); price x basic shares = 8.81 x 36.119 = $318.2M (the tracker's convention). Pre-funded warrants (exercise price $0.0001, no expiry, subject to beneficial-ownership caps; Montanova may go up to 49.9%): 14,604,643 outstanding at 2026-09-30 and 2026-10-13 (10-Q, proxy; 588,236 from Sep 2022, 11,713,847 Aug 2023, 2,002,560 Apr 2024, 300,000 Mar 2025). Shares rose from 34,889,313 (Sep 30 and Oct 13) to 36,119,043 on Nov 9, +1,229,730, which I attribute to pre-funded warrant exercises (not stated in the filings opened), so about 13.375M remain; shares plus pre-funded warrants = 49.494M, equal to the 10-Q weighted-average count of 49,487,369. Counting them the market cap is 49.494M x 8.81 = $436.0M, the figure the earlier warehouse figure of $436M used. Other warrants: 4,909,221 Common Warrants (weighted exercise about $3.86, backed out from the 10-Q average of $0.9731 over 19,551,609 warrants; expiry not found) and 37,745 Series 2 Warrants (about $1.93); treasury method at $8.81: 4.909 x (1 - 3.86/8.81) = 2.76M and 0.037 x (1 - 1.93/8.81) = 0.03M. Options 7,028,910 at a weighted $11.81 (2,868,729 exercisable at $11.08); aggregate intrinsic value $5.75M at 2026-09-30; in-the-money count and strikes not given, so I estimate about 0.4M net shares at $8.81. No RSUs or convertibles. Diluted = 36.119 + 13.375 + 2.76 + 0.03 + 0.4 = 52.7M. No shares sold under the $75M at-the-market (Leerink, Oct 2024) as of Sep 30, 2026; 8.0M shares reserved for it. Exercise cash from the Common Warrants (about $19M if all exercised) is not added to cash. The 10-Q intrinsic value of $5.75M was struck at the 2026-09-30 close of $10.00, so at $8.81 the in-the-money options net to about 0.4M shares by the treasury method (estimate, strikes not disclosed). Diluted total: 36.119 + 13.375 + 2.758 + 0.029 + 0.4 = 52.68, shown as 52.7M. If the 1.23M share rise since 13 Oct was not pre-funded warrant exercises, diluted shares would be up to about 1.2M higher (2%).",
+  "cashUSDm": 176.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings or credit facilities (10-Q liquidity section). Operating lease liabilities of $0.64M (Hayward to Dec 2027, Los Angeles to Jan 2028) are not counted as debt; the $0.6M of debt shown on data sites is this lease. Restricted cash of $0.1M is excluded from cash. No financing after the balance sheet date found.",
+  "quarterlyOpexUSDm": 14.5,
+  "runwayGuidance": "10-Q: \"We estimate that our cash and cash equivalents will be sufficient to fund the Company's operations for at least the next twelve months from the date of this report.\" The Q1 release calls the company \"well-capitalized\" with about $176M and gives no runway period. The 10-Q presents the accounts on a going-concern basis with the standard dependence-on-financing wording but no statement of substantial doubt. Arithmetic: Q1 opex $14.5M (R&D $8.6M, G&A $5.9M; stock compensation $5.5M) so cash opex is about $9M a quarter; reported operating cash outflow was only $3.6M because payables rose $3.7M (accrued clinical costs $6.0M). Higher spend with pivotal start and manufacturing: $176.4M covers more than 8 quarters at the reported $14.5M and more than 12 quarters at about $9M cash.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 23.75,
+  "analystRatingSummary": "8 analysts: 6 Strong Buy, 2 Buy, 0 Hold; mean target $23.75, median $24, range $17 to $32 (stockanalysis.com, targets updated 2026-11-16, checked 2026-11-30).",
+  "cashNote": "Balance sheet cash and equivalents $176.4M at 2026-09-30 (10-Q; the release rounds to $176.5M); no financing since."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No royalty interests, equity stakes or vouchers. Benitec seeks licensing partners for ddRNAi in disease areas it does not pursue (10-Q); nothing signed. Common Warrant exercise cash (about $19M if exercised at about $3.86) is not counted.",
+ "thesis": {
+  "bull": [
+   "A gene therapy for a disease with no approved drug: 9 of 9 patients meet the company's responder criteria on objective videofluoroscopy and questionnaire measures, with no serious adverse events, and low-dose responses described as durable to 12 and 24 months.",
+   "The higher dose looks stronger at month 3: throat-emptying response 3 of 3 vs 4 of 6, drinking-test response 2 of 3 vs 1 of 6, and one patient with a 44% improvement in total pharyngeal residue.",
+   "FDA Fast Track and orphan designations, an FDA discussion of an open-label single-arm pivotal design, and a Q1 2027 confirmation and mid-2027 start; no controlled comparator needed would make the pivotal study short and cheap.",
+   "Cash of $176.4M with no debt and a $318M basic market cap; $14.5M of quarterly opex is funded for more than 8 quarters; two heavy holders (Montanova 43.5%, plus Franklin, Janus, Adage, RA) are long-term."
+  ],
+  "bear": [
+   "Only 9 open-label patients with company-defined responder criteria; the functional drinking-test response was 1 of 6 at low dose and 2 of 3 at high dose at 3 months, and the first low-dose patient had a 6% worse total pharyngeal residue at 3 months.",
+   "FDA asked for more data (natural history) after the Type C meeting and has not yet accepted the pivotal design or endpoints; any requirement for a randomized or sham-controlled study would add years and cost.",
+   "The market is small: about 10,000 patients, a fraction with moderate to severe dysphagia willing to have open surgery under general anaesthesia, so peak sales of about $175M, and the model gives BB-301 a risk-adjusted value of about -$22M after $125M of remaining development spend.",
+   "Large share overhang: 13.4M pre-funded warrants and 4.9M Common Warrants at $3.86 are not in the basic count; a 43.5% holder controls the register; a future raise before approval would be dilutive; no long-term commercial manufacturing agreement."
+  ],
+  "keyDebate": "Does the FDA accept a small single-arm pivotal study on swallowing endpoints (Q1 2027), and is a rare disease of about 10,000 patients worth the $142M the market pays above cash?"
+ },
+ "assets": [
+  {
+   "id": "bb-301-opmd-dysphagia",
+   "drug": "BB-301",
+   "brand": "",
+   "codes": "BB-301; AAV9PL silence-and-replace construct",
+   "indication": "Swallowing difficulty (dysphagia) in oculopharyngeal muscular dystrophy (OPMD), moderate to severe, adults",
+   "modality": "gene therapy",
+   "target": "PABPN1 (silence mutant and normal copies, add back a codon-optimized copy)",
+   "mechanism": "AAV9 gene therapy (silence and replace), one-time injection into throat muscles",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1b/2a open-label dose escalation (NCT06185673) recruiting; 6 patients treated at low dose (all with 12-month follow-up) and 3 at high dose (Cohort 2 fully treated per the 10-K, 2026-09-14). Type C meeting held Q3 2026; FDA asked for natural-history data and the company expects to confirm the pivotal design in Q1 2027 and start the pivotal study in mid-2027 (release 2026-10-05, 10-Q 2026-11-13).",
+   "designations": "US Orphan Drug and Fast Track; EU Orphan Drug (10-Q). No Rare Pediatric, RMAT or breakthrough designation found.",
+   "rights": "Benitec owns BB-301 worldwide; no licensor royalty or partner found in the 10-K or 10-Q (patent families 1 and 2 arose with Royal Holloway, which assigned its interest to Benitec). A former licensee (Axovant) filed a family later abandoned. Company intends to use partners for sales where useful; none signed.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Wholly owned cell or gene therapy benchmark 35-50; set 40 because volume is small (about 150 treatments a year) so commercial infrastructure, custom needle devices and an AAV supply chain are spread over few patients. No royalty to a licensor found in the 10-K or 10-Q. Corporate G&A (about $23M a year) is not in the line.",
+   "peakSalesUSDm": 175,
+   "peakSalesBasis": "Own estimate; no consensus peak found. Prevalence: the company cites nearly 15,000 patients in North America, Europe and Israel (releases of 2026-10-05 and 2026-10-28); a population count from literature (about 1 in 100,000 in Europe, higher in French Canadians and Bukhara Jews; US unknown) gives about 9,000, so 10,000 is used. Dysphagia affects 97% (company); moderate to severe (trial entry needs total pharyngeal residue above 2.7%) assumed 40%; fit and willing for open surgery under general anaesthesia and reachable by a treatment centre assumed 60%; 40% of that pool treated over the first 6 years: 10,000 x 0.97 x 0.40 x 0.60 x 0.40 = about 930 patients, about 155 a year at the ramp. A one-time therapy depletes the prevalent pool, so after year 6 only new patients (about 70 a year) remain; averaged over the 12 years of exclusivity the run rate is about 130 to 155 treatments a year. Price (assumption, no company figure): US $1.5M for 40% of patients (below Zolgensma-class $2M+ because the benefit is local and partial), ex-US $0.9M net for 60%: blended about $1.14M x 155 = about $175M. With the company's 15,000 patients the figure is about $260M; with a 1 in 300,000 European prevalence about $95M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.8,
+   "yearsToPeak": 5,
+   "loeYear": 2042.6,
+   "loeBasis": "Patent families 2 and 4 entered national phase 2019 and 2022 (expiry roughly 2039 to 2042 before extension); family 5 (needle and delivery, national phase Dec 2025) would run to about 2044 (10-K; expiry dates not stated). Biologic exclusivity 12 years from approval (approval assumed about mid-2030, launch late 2030) gives about 2042.6; orphan exclusivity 7 years. Patent term extension not assumed.",
+   "remainingDevCostUSDm": 125,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 25,
+   "posRationale": "Base 25 (Phase 2 to approval, rare-disease and biomarker-selected programs about twice the 15% average; neurology and gene-therapy history is weaker). Up: objective videofluoroscopy endpoints; 9 of 9 patients meet the company's responder criteria; local administration; Fast Track and orphan designations; no approved therapy and only surgery as an option; no serious adverse events in 9 patients. Down: 9 patients, open-label, no control; responder criteria are company-defined; only 1 of 6 low-dose patients and 2 of 3 high-dose patients met the functional drinking-test response at 3 months; throat-closing response only 67% in both cohorts; the first high-dose patient had 44% improvement in throat emptying but cross-patient numbers are tiny; FDA has not yet accepted a single-arm pivotal design or endpoint and asked for natural-history data; AAV9 liver and immune risks at a higher dose; own manufacturing scale-up with no long-term manufacturing agreement. Net 65 for FDA confirming a workable pivotal design in Q1 2027 (the company's own words are that discussions on a single-arm design are ongoing) and 25 for approval, lowered from 28 because only 1 of 6 low-dose patients met the drinking-test response at 3 months and the FDA has asked for more data.",
+   "keyTrial": "BB-301 Phase 1b/2a (NCT06185673): single-group open-label, dose escalation (up to 18 patients in up to 3 cohorts) then dose expansion (up to 12); 30 planned; started 2023-11; low dose 1.2e13 vg per subject (Cohort 1, n=6), high dose 1.8e13 vg (Cohort 2, n=3); open surgical injection into the middle and inferior pharyngeal constrictor muscles under general anaesthesia; adults 50 to 65 at natural-history entry with genetic OPMD and moderate dysphagia, all rolled over from the natural history study BNTC-OPMD-NH-001. Primary outcomes: dose-limiting toxicity, adverse events to 360 days, and videofluoroscopy residue and PhAMPC measures. Registry primary completion 2030-11, completion 2040-11. Pivotal plans: the FDA asked for natural-history data and the company says it will confirm the design in Q1 2027; endpoint and size not disclosed. The pivotal study (design not final; FDA discussing an open-label single-arm design) is planned to start mid-2027.",
+   "efficacy": "ESGCT poster 2026-10-28 (interim, open-label, 9 patients, company-defined statistical response criteria): all 9 formal responders. At month 3, throat emptying response (videofluoroscopy) 4 of 6 (67%) low dose vs 3 of 3 (100%) high dose; cold-water timed drinking test response 1 of 6 (17%) vs 2 of 3 (67%); total Sydney Swallow Questionnaire response 100% in both; throat closing response 67% in both (4 of 6 and 2 of 3). Cohort 1: all 6 have 12 months of follow-up; Cohort 2: first patient 9 months, two patients 3 months. MDA March 2026 release (patient level, 3 months): low-dose Patient A SSQ about 7% better, throat closing about 8% better, total pharyngeal residue about 6% worse, vallecular emptying about 3% better; high-dose Patient B SSQ about 68% better, throat closing about 19% better, total pharyngeal residue about 44% better, vallecular emptying about 57% better; low dose described as durable at 12 and 24 months with no figures; one low-dose patient PhAMPC improved 27% at 12 months (trade press).",
+   "safety": "No serious adverse events in any of the 9 treated patients and no treatment-related serious events in the first high-dose patient (company releases 2026-03-09 and 2026-10-28). Details of non-serious events, immune response and liver tests were not in the releases or filings I opened. Long-term follow-up of 15 years is planned (registry). Procedure needs open surgery under general anaesthesia in patients typically over 50.",
+   "evidenceGaps": "No control arm; natural-history comparison not yet shared with the FDA decision; patient-level data for the 9 patients beyond Patients A and B not in the sources opened; the responder definition and thresholds are company-defined; pivotal size, primary endpoint, control (single-arm vs sham) and timing of the filing are not disclosed; manufacturing at commercial scale and comparability for the pivotal batches are not described; the 15,000 prevalence is a company figure; US prevalence is unknown in the literature. I could not open the ESGCT poster or the 10-K clinical tables beyond the text.",
+   "nextCatalyst": "FDA feedback confirming the pivotal study design (Q1 2027, guided); pivotal study start mid-2027.",
+   "competition": "No approved drug for OPMD and no other gene therapy or gene silencing approach found (10-K says the company knows of none). Standard care is cricopharyngeal myotomy or botulinum toxin, with swallowing exercise trials (a 20-patient Calgary sham-controlled expiratory muscle training study); these treat symptoms and are cheap, which will anchor payer expectations. Rare-disease gene therapy price comparators are far larger markets (Zolgensma about $2.1M, Elevidys about $3.2M list); no sales figures for them were opened for this record. BB-301 would be the first disease-modifying option; the main competition is surgery, patient reluctance to undergo an open procedure under general anaesthesia and a small, hard-to-find patient pool.",
+   "categoryId": "",
+   "categoryName": "Oculopharyngeal muscular dystrophy dysphagia",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Cricopharyngeal myotomy (surgery, no company); botulinum toxin injection (off-label); expiratory muscle strength training (Calgary academic study); no approved or late-stage drug found",
+   "risks": [
+    "FDA does not accept a single-arm pivotal design or the swallowing endpoints, forcing a larger or controlled study",
+    "Nine-patient open-label responder data do not hold up in the pivotal cohort",
+    "Small patient pool and surgical delivery limit uptake and price",
+    "Financing before approval and manufacturing scale-up with no long-term supply agreement"
+   ],
+   "sources": [
+    {
+     "name": "Q1 fiscal 2027 results",
+     "url": "https://www.stocktitan.net/news/BNTC/benitec-biopharma-releases-first-quarter-2027-fiscal-year-financial-od3opmu8mjnv.html",
+     "date": "2026.11.13"
+    },
+    {
+     "name": "ESGCT release",
+     "url": "https://www.stocktitan.net/news/BNTC/benitec-biopharma-announces-positive-interim-phase-1b-2a-results-for-q40bjvxuhdrx.html",
+     "date": "2026.10.28"
+    },
+    {
+     "name": "Type C update",
+     "url": "https://www.stocktitan.net/news/BNTC/benitec-biopharma-announces-regulatory-update-following-type-c-zm2t53hqvyyd.html",
+     "date": "2026.10.05"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06185673",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06185673",
+     "date": "2025.12.31"
+    },
+    {
+     "name": "10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1808898/000119312526390570/bntc-20260630.htm",
+     "date": "2026.09.14"
+    },
+    {
+     "name": "stockanalysis.com BNTC overview (52-week range 7.72 to 14.39)",
+     "url": "https://stockanalysis.com/stocks/bntc/",
+     "date": "2026.12.07"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "FDA review of natural-history and other data completes and Benitec confirms the final BB-301 pivotal study design (open-label single-arm under discussion)",
+   "assetId": "bb-301-opmd-dysphagia",
+   "type": "Regulatory feedback",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "A named, FDA-aligned single-arm design with a defined swallowing endpoint, size and no requirement for a randomized control.",
+   "sourceUrl": "https://www.stocktitan.net/news/BNTC/benitec-biopharma-releases-first-quarter-2027-fiscal-year-financial-od3opmu8mjnv.html"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "by 31 Mar 2027",
+   "certainty": "estimated",
+   "event": "Transition-period Form 10-K for 1 Jul to 31 Dec 2026 (new December year end); first cash and runway disclosure after the Q1 report",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Cash near $170M with explicit runway language that reaches the pivotal readout.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1808898/000119312526459383/bntc-20260930.htm"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027",
+   "certainty": "estimated",
+   "event": "MDA Clinical and Scientific Conference (2026 meeting was in March): possible further BB-301 cohort update",
+   "assetId": "bb-301-opmd-dysphagia",
+   "type": "Data update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Longer follow-up in Cohort 2 that keeps the swallowing gains seen at month 3.",
+   "sourceUrl": "https://www.stocktitan.net/news/BNTC/benitec-biopharma-announces-positive-interim-phase-1b-2a-results-for-0olowncz4z7j.html"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "First patient dosed or enrolment begins in the BB-301 pivotal study",
+   "assetId": "bb-301-opmd-dysphagia",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Pivotal study starts on the guided timeline with manufacturing release and sites open.",
+   "sourceUrl": "https://www.stocktitan.net/news/BNTC/benitec-biopharma-releases-first-quarter-2027-fiscal-year-financial-od3opmu8mjnv.html"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "estimated",
+   "event": "Longer follow-up in Cohort 2 (all three patients near 12 months) at a medical meeting such as ESGCT",
+   "assetId": "bb-301-opmd-dysphagia",
+   "type": "Data update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "High-dose responses persist at 12 months in all three patients with no serious adverse events.",
+   "sourceUrl": "https://www.stocktitan.net/news/BNTC/benitec-biopharma-announces-positive-interim-phase-1b-2a-results-for-q40bjvxuhdrx.html"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, liquidity, warrants, options)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1808898/000119312526459383/bntc-20260930.htm",
+   "date": "2026.11.13"
+  },
+  {
+   "name": "Form 10-K for the year ended 2026-06-30 (business, patents, warrants, risk factors)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1808898/000119312526390570/bntc-20260630.htm",
+   "date": "2026.09.14"
+  },
+  {
+   "name": "Q1 fiscal 2027 results press release",
+   "url": "https://www.stocktitan.net/news/BNTC/benitec-biopharma-releases-first-quarter-2027-fiscal-year-financial-od3opmu8mjnv.html",
+   "date": "2026.11.13"
+  },
+  {
+   "name": "8-K: fiscal year-end change to 31 December (Item 5.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1808898/000119312526459339/bntc-20261112.htm",
+   "date": "2026.11.13"
+  },
+  {
+   "name": "DEF 14A proxy statement (record-date shares, 14,604,643 pre-funded warrants, holders)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1808898/000119312526426733/bntc-20261020.htm",
+   "date": "2026.10.20"
+  },
+  {
+   "name": "8-K: annual meeting results (Item 5.07)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1808898/000119312526488450/bntc-20261203.htm",
+   "date": "2026.12.04"
+  },
+  {
+   "name": "ESGCT interim Phase 1b/2a results release",
+   "url": "https://www.stocktitan.net/news/BNTC/benitec-biopharma-announces-positive-interim-phase-1b-2a-results-for-q40bjvxuhdrx.html",
+   "date": "2026.10.28"
+  },
+  {
+   "name": "Type C meeting regulatory update release",
+   "url": "https://www.stocktitan.net/news/BNTC/benitec-biopharma-announces-regulatory-update-following-type-c-zm2t53hqvyyd.html",
+   "date": "2026.10.05"
+  },
+  {
+   "name": "MDA 2026 interim results release (Patient A and Patient B)",
+   "url": "https://www.stocktitan.net/news/BNTC/benitec-biopharma-announces-positive-interim-phase-1b-2a-results-for-0olowncz4z7j.html",
+   "date": "2026.03.09"
+  },
+  {
+   "name": "Full-year fiscal 2026 results release",
+   "url": "https://www.stocktitan.net/news/BNTC/benitec-biopharma-releases-full-year-2026-financial-results-and-1hiuhylnz7di.html",
+   "date": "2026.09.14"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06185673",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06185673",
+   "date": "2025.12.31"
+  },
+  {
+   "name": "BioPharm International coverage of ESGCT data (counts per cohort, about 15,000 patients)",
+   "url": "https://www.biopharminternational.com/view/benitec-bb-301-phase-1b-2a-dose-data-opmd-dysphagia",
+   "date": "2026.10.28"
+  },
+  {
+   "name": "stockanalysis.com BNTC price history (25 Nov 2026 close 8.81)",
+   "url": "https://stockanalysis.com/stocks/bntc/history/",
+   "date": "2026.12.04"
+  },
+  {
+   "name": "stockanalysis.com BNTC analyst forecast",
+   "url": "https://stockanalysis.com/stocks/bntc/forecast/",
+   "date": "2026.11.30"
+  },
+  {
+   "name": "stockanalysis.com BNTC overview (52-week range 7.72 to 14.39; 25 Nov 2026 close 8.81 on the history page)",
+   "url": "https://stockanalysis.com/stocks/bntc/",
+   "date": "2026.12.07"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION: 10-Q for 2026-09-30 (cover shares, balance sheet, operations, cash flow, liquidity note, warrant and option tables); 10-K for FY ended 2026-06-30 (business, patents, manufacturing, ownership risk factor, auditor); proxy of 2026-10-20 (record-date shares, 14,604,643 pre-funded warrants, 5% holders); 8-Ks of 2026-11-13 (fiscal year change) and 2026-12-04; Q1 FY2027, FY2026, ESGCT, MDA and Type C releases via StockTitan; ClinicalTrials.gov record NCT06185673 (doses 1.2e13 and 1.8e13 vg, design, 30 planned, primary completion 2030-11); stockanalysis.com history (25 Nov 2026 close 8.81, equals the seed price) and forecast; Fool quote page (52-week range 7.72 to 14.39, from a search snippet). Price confirmed at $8.81. WHERE THE SEED WAS WRONG: (1) quarterly opex is $14.5M, not $8M (the seed's burn was cash outflow $3.6M, which was helped by a $3.7M rise in payables); (2) basic shares 36.1M are right but 13.4M pre-funded warrants (49.5M with them) and 4.9M $3.86 Common Warrants sit outside the basic count, so the warehouse market cap of $436M is the pre-funded-inclusive figure, not an error; (3) next catalyst is not fiscal Q2 results on 2027-02-13: the fiscal year end was changed to 31 December on 2026-11-12, so the next report is a transition-period 10-K for 1 Jul to 31 Dec 2026, due about 2027-03-31; (4) $500M peak was too large: this record uses $225M; (5) posApproval 25 in the seed is close to the 28 used. NOT VERIFIED: US OPMD prevalence (no source); the 15,000-patient figure (company number via trade press only); responder definition and patient-level data beyond Patients A and B; expiry of the Common Warrants; in-the-money option count (treasury estimate); whether the 1.23M share rise since Oct 13 is all pre-funded warrant exercises; cause of the 2026-09 auditor change (Item 4.01 8-Ks not read); pivotal design, size and endpoint (undisclosed); manufacturer identity and any supply obligations (10-K: no long-term agreement; contract manufacturers used); price benchmarks beyond list prices from memory. PART B registry drugs: only BB-301 (given its own asset). Other programs: legacy ddRNAi work and the old head-and-neck cancer trial NCT03433027 (BB-401, completed) carry no value. Ownership: Montanova 17.95M shares incl. warrants (43.5%), Franklin 10.3%, Janus 10.0%, Adage 10.0%, RA 5.3% (proxy, based on older 13D/G filings). Financings: Nov 2025 $13.50 offering of 5.93M shares plus 1.481M direct to Montanova (about $100M gross, $104.5M with the option); 2025 March and 2024 private placements created the pre-funded warrants; no ATM sales. MODEL CHECK: value $3.41 per diluted share (52.7M shares; equity $180M = cash $176.4M + BB-301 rNPV $4M, 12% discount rate) vs price $8.81, a gap of -61%; BB-301 rNPV $4M ($0.07 per share) at peak $225M, 28% approval, launch 2030.5, LOE 2042.5, 40% margin, so the market pays $142M for a pipeline the model values near $4M; the gap does not close on these inputs because launch is 2030 at a 12% discount rate with $110M of development still to fund. SECOND CHECK. CONFIRMED against pages opened on 2026-12-07: 36,119,043 basic shares (10-Q cover, 2026-11-09); 14,604,643 pre-funded warrants at $0.0001 at 2026-09-30 (588,236 + 11,713,847 + 2,002,560 + 300,000, 10-Q table); 4,909,221 Common Warrants and 37,745 Series 2 Warrants; 7,028,910 options at a weighted $11.81 with $5.75M intrinsic value at the 2026-09-30 close of $10.00; cash $176.4M and no borrowings; Q1 opex $14.5M (R&D $8.6M, G&A $5.9M); runway wording of at least 12 months; 25 Nov 2026 close $8.81 (stockanalysis.com history); 52-week range 7.72 to 14.39 now stated on two pages (stockanalysis.com overview and financialcontent via search), so no longer a single snippet (the 7.72 low is the 20 Nov 2026 low; the date of the 14.39 high was not seen); trial design from the ClinicalTrials.gov record (single group, open label, 30 estimated, 1.2e13 and 1.8e13 vg); patient counts per cohort and per-endpoint response rates from the 2026-10-28 release; Type C wording from the 2026-10-05 release (single-arm discussions 'ongoing'; FDA asked for natural-history data; design to be confirmed 1Q 2027); about 15,000 patients is the company's own figure; the EDGAR filing list shows no financing since the balance sheet date; the 10-K reports no auditor disagreements. CHANGED: BB-301 peakSalesUSDm 225 to 175 (a one-time therapy depletes the prevalent pool, so the 6-year peak rate is not sustained to loss of exclusivity; penetration 50% to 40%); launchYear 2030.5 to 2030.8 (pivotal start mid-2027, about 12 months of enrolment, 12-month endpoint, filing about end 2029, priority review); loeYear 2042.5 to 2042.6; remainingDevCostUSDm 110 to 125 (about 14 quarters of R&D at $9M cash plus commercial-scale manufacturing); posApprovalPct 28 to 25 and posNextCatalystPct 70 to 65 (FDA has not accepted a single-arm design); target and mechanism shortened to label lines; Fool snippet source replaced; valueCase added. Model: $2.92 per diluted share vs $8.81 (-67%), BB-301 rNPV -$22M; before the changes it was $3.41 (-61%). UNVERIFIED: the 14.39 high date; whether the 1.23M share rise since 13 Oct is all pre-funded exercises (if not, diluted shares up to 1.2M higher); the in-the-money option count and strikes; Common Warrant expiry; US prevalence and the share with moderate to severe dysphagia; the US price; the Item 4.01 auditor-change 8-Ks of 2026-09-24 and 2026-09-30 (not opened); pivotal size and endpoint; the MDA 2027 date; commercial manufacturing arrangements.",
+ "_verified": true,
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The stock is down about 39% from its 52-week high of $14.39 to $8.81, but the market cap of $318M is still $142M above $176.4M of cash and the model values BB-301 at about -$22M, giving $2.92 per diluted share (52.7M shares including 13.4M pre-funded warrants), a gap of -67%. The price is paying for a single-arm pivotal study that the FDA has not yet accepted (its design is to be confirmed in Q1 2027) and for a one-time gene therapy for a disease of about 10,000 patients, where the model's peak is $175M, launch is 2030.8 and $125M of development is still to fund.",
+  "marketFears": [
+   "The FDA asked for natural-history data and has not accepted a single-arm design, so a controlled or larger pivotal study could add years and cost",
+   "Nine open-label patients with company-defined responder criteria; the drinking-test response was 1 of 6 at low dose and 2 of 3 at high dose at 3 months",
+   "About 10,000 patients, open surgery under general anaesthesia and a one-time treatment that depletes the pool limit sales",
+   "Share overhang: 13.4M pre-funded warrants, 4.9M Common Warrants at $3.86 and a 43.5% holder",
+   "A raise before approval and a commercial manufacturing supply that is not yet contracted"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA feedback and Benitec confirmation of the BB-301 pivotal study design, size and endpoint (guided Q1 2027)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "MDA conference: possible longer follow-up in the high-dose cohort (estimated, date not announced)",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "Transition-period Form 10-K for 1 Jul to 31 Dec 2026: cash, runway wording and pivotal cost (estimated; due about 90 days after period end)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "First patient dosed or enrolment begins in the pivotal study (guided mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "12-month Cohort 2 follow-up at a medical meeting (estimated H2 2027)",
+    "date": "2027-09-30"
+   }
+  ],
+  "trapRisks": [
+   "The FDA requires a randomized or sham-controlled study, pushing launch beyond 2031 and raising development cost above the $125M modelled",
+   "Responses seen in 9 open-label patients do not hold in the pivotal cohort, so the 25% approval probability is too high",
+   "Peak sales fall toward $95M if European prevalence is nearer 1 in 300,000, or if few patients accept open surgery",
+   "A raise of $75M at $8.81 would add about 8.5M shares (16% of diluted shares), and pre-funded and Common Warrant exercises add about 16M more shares",
+   "Montanova, with 43.5% and two board seats, controls votes and any sale or partnership"
+  ],
+  "financing": "Cash $176.4M, no debt (10-Q, 2026-09-30). Q1 fiscal 2027 operating expenses $14.5M (R&D $8.6M, G&A $5.9M, stock compensation $5.5M), so about $9M a quarter in cash terms; reported operating cash outflow was only $3.6M because payables rose $3.7M. That is more than 8 quarters of runway at the reported $14.5M and about 12 quarters at $9M, before the step-up for the pivotal study and manufacturing. Management says cash is sufficient for at least 12 months from the filing date and gives no longer period; the accounts carry going-concern wording but no statement of substantial doubt. Next raise: none announced; a $75M at-the-market program (Leerink) is unused with 8.0M shares reserved. Total need to approval is about $125M of development plus corporate G&A, so a raise is likely before launch (about 2030) but not before the pivotal study starts. At $8.81, $75M would be about 8.5M shares, about 16% of 52.7M diluted shares. Common Warrants (4.9M at about $3.86) would add about $19M if exercised.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model values the equity at $154M, or $2.92 per diluted share, against $8.81, a gap of -67%; $176.4M of cash is more than the model's whole equity value because BB-301 carries a risk-adjusted value of about -$22M (peak $175M, 25% approval, launch 2030.8, $125M of development to fund, 12% discount rate). The market pays $142M for a pipeline the model does not value above zero."
+ },
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "BB-301 (one-time AAV9 gene therapy for swallowing difficulty in oculopharyngeal muscular dystrophy)",
+  "reason": "All of the company's value rests on BB-301, which has only open-label data in 9 patients with company-defined responder criteria and no controlled trial, and the FDA has not yet accepted a single-arm pivotal design. Benitec owns it outright with no partner or royalty, but the market is about 10,000 patients and the model puts peak sales near $175M.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "The FDA requires a randomized or sham-controlled pivotal study, pushing launch beyond 2031 and raising the $125M development cost",
+   "Open-label responses in 9 patients fail to hold in the pivotal cohort",
+   "A small patient pool, open surgery under general anaesthesia and a one-time dose that depletes the prevalent pool cap sales and pricing"
+  ],
+  "checked": true
+ },
+ "pipelinePromise": {
+  "date": "2026-12-07",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "bb-301-opmd-dysphagia",
+  "drug": "BB-301",
+  "indication": "Swallowing difficulty in oculopharyngeal muscular dystrophy (OPMD)",
+  "evidence": "There is no controlled evidence. The Phase 1b/2a study (NCT06185673) is single-arm and open-label; at month 3 in 9 patients, throat-emptying response was 4 of 6 at low dose and 3 of 3 at high dose, and cold-water drinking-test response was 1 of 6 and 2 of 3.",
+  "vsStandard": "There is no approved drug for this disease; standard care is cricopharyngeal myotomy surgery or botulinum toxin, which treat symptoms and are cheap. No natural-history comparison with numbers has been shared yet.",
+  "mechanism": "No approved drug has validated this approach in oculopharyngeal muscular dystrophy, and the record cites no human genetics validation.",
+  "path": "US Orphan Drug and Fast Track designations; after a Type C meeting in Q3 2026 the FDA asked for natural-history data and has not accepted the single-arm pivotal design or endpoints.",
+  "risk": "The FDA refuses a small single-arm pivotal study and demands a larger randomized or sham-controlled one, adding years and cost.",
+  "provesIt": {
+   "event": "FDA feedback and Benitec's confirmation of the final pivotal design, size and endpoint (guided for Q1 2027); pivotal start follows in mid-2027.",
+   "date": "2027-02-15"
+  },
+  "_checkNote": "Trimmed threats from four to three; removed the unsupported head-to-head wording and the first-disease-modifying claim from the mechanism field; moved the guided timing into the provesIt event. Grades unchanged."
+ }
+}

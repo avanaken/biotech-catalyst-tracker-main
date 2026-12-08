@@ -1,0 +1,380 @@
+{
+ "id": "essential-tremor",
+ "name": "Essential tremor",
+ "area": "Neurology",
+ "definition": "Essential tremor is a chronic neurological disorder that causes involuntary, rhythmic shaking of the hands and arms during movement and posture, sometimes also the head and voice, with no other neurological cause. The class covers adults whose tremor impairs daily activities such as eating, writing and drinking.",
+ "epidemiology": "Praxis estimates about 9 million people with essential tremor in the US (Nov 2026 Investor Day release; its Oct 2025 release said about 7 million), of whom about 2 million are thought to seek treatment, and says up to 50% receive no treatment (company figures, not independently checked). Wikipedia puts global prevalence at up to 5% (about 24.9 million people in 2020), rising to about 2.9% over age 80; no primary-source figures for the EU or Japan were found.",
+ "standardOfCare": "First-line treatment is the beta-blocker propranolol, the only drug with a US label for essential tremor (40 mg twice daily to start, usual benefit near 120 mg a day, occasionally 240 to 320 mg). Patients who cannot take it or do not respond get off-label primidone (an anticonvulsant) or topiramate, and severe drug-refractory cases go to MRI-guided focused ultrasound thalamotomy or deep brain stimulation. A 2026 Movement Disorder Society evidence review (31 placebo-controlled trials of 16 treatments, 5 to 117 patients each) rated the evidence for every medical treatment as insufficient.",
+ "standardOfCareShort": "Propranolol, primidone, topiramate; focused ultrasound, DBS",
+ "marketSize": "No reliable class sales figure was found. All drug therapy used for essential tremor is generic (propranolol tablets, primidone, topiramate), so branded drug sales for this indication are about zero; Inderal LA is a marketed brand but is not labelled for essential tremor. Device and procedure revenue (Insightec, Cala Health, Medtronic, Abbott, Boston Scientific) is not split out for this indication.",
+ "unmetNeed": "Praxis says about half of patients cannot take or do not respond to propranolol (company figure), and the older drugs have modest, poorly documented efficacy and frequent side effects. No new drug has reached the US market for essential tremor in decades; since 2021 the GABA-A modulators SAGE-324 and PRAX-114, the T-type blockers suvecaltamide and NBI-827104, and incobotulinumtoxinA have failed or been withdrawn, and AbbVie's Botox Phase 2 has no posted results.",
+ "drugs": [
+  {
+   "drug": "ulixacaltamide",
+   "brand": "",
+   "company": "Praxis Precision Medicines",
+   "ticker": "PRAX",
+   "tracked": true,
+   "trackedTicker": "PRAX",
+   "mechanism": "Selective inhibitor of T-type calcium channels (Cav3) that dampens burst firing in the cerebello-thalamo-cortical tremor circuit.",
+   "modality": "Small molecule, oral",
+   "status": "Filed",
+   "statusDetail": "NDA acceptance announced 14 Apr 2026; FDA target action date 29 Jan 2027 (review type not stated; the roughly 12-month clock implies standard). Mid-cycle review found no major concerns, no advisory committee planned, no Form 483; Breakthrough Therapy designation Dec 2025; Praxis will give no regulatory updates before the target date.",
+   "dosing": "Oral, once daily; titrated 20, 40 then 60 mg over 14 days.",
+   "keyTrial": "Essential3 (NCT06087276), Phase 3, US decentralized: Study 1 n=473 vs placebo for 12 weeks; Study 2 n=238 open-label for 8 weeks, then 80 responders randomized 1:1 to drug or placebo for 4 weeks.",
+   "efficacy": "Study 1: change in the 11-item modified activities of daily living score (mADL11) at Day 56 was -4.3 vs -1.7 on placebo (placebo-adjusted -2.6; p<0.0001; n=199 vs 233); at Day 84 -3.4 vs -1.9 (p=0.0049). Study 2: 55% vs 33% maintained response after withdrawal (p=0.037, 40 per arm). No peer-reviewed paper or posted trial results yet.",
+   "safety": "Study 1: any adverse event 94.9% vs 75.6% on placebo; drug-related events led to discontinuation in 27.0% vs 1.7% (28.1% in Study 2), mostly dizziness and brain fog; overall study dropout 35.6% vs 5.6%. Events in 10% or more: constipation, dizziness, euphoric mood, brain fog, headache, paraesthesia, insomnia; no deaths and no drug-related serious events.",
+   "differentiation": "The only investigational essential tremor drug with a positive Phase 3 program and the first new mechanism in decades, but with a high tolerability cost.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026 (not marketed)",
+   "sourceUrl": "https://www.biospace.com/press-releases/praxis-precision-medicines-announces-positive-topline-results-from-two-pivotal-phase-3-studies-of-ulixacaltamide-hcl-in-the-essential3-program-for-essential-tremor"
+  },
+  {
+   "drug": "propranolol",
+   "brand": "Generic tablets (multiple manufacturers); Inderal LA is not labelled for essential tremor",
+   "company": "Generic (multiple manufacturers)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Non-selective beta-adrenergic blocker that reduces peripheral tremor amplitude.",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "Only drug with a US label for familial or hereditary essential tremor (propranolol tablets); generic.",
+   "dosing": "Oral tablets twice daily: 40 mg twice daily to start, usual benefit near 120 mg a day, occasionally 240 to 320 mg a day.",
+   "keyTrial": "No modern pivotal trial; the label rests on older small controlled studies (not reviewed in this session).",
+   "efficacy": "Label states it reduces tremor amplitude but not frequency. Wikipedia cites 50 to 70% efficacy with more than 50% response (secondary source, unverified against the original trials).",
+   "safety": "The label gives no rates; reactions include bradycardia, hypotension, fatigue, lightheadedness, depression and bronchospasm. Contraindicated in asthma, sinus bradycardia or heart block beyond first degree, and cardiogenic shock; no boxed warning on the labels reviewed.",
+   "differentiation": "Cheap, familiar first-line standard that sets the efficacy bar, but unusable in patients with asthma, bradycardia or heart block.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a (generic; essential tremor sales not split)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=64dfffe9-af35-48b8-89d9-67ee67d2db4f"
+  },
+  {
+   "drug": "primidone",
+   "brand": "Mysoline (generic widely available)",
+   "company": "Generic (Bausch Health holds Mysoline)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anticonvulsant metabolized to phenobarbital and phenylethylmalonamide; GABA-related central action.",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "Used off label in essential tremor; the FDA label (Rev. 07/2026) covers seizures only. Shown as Approved because the status field has no off-label value.",
+   "dosing": "Oral, titrated slowly; essential tremor doses are commonly 25 to 250 mg or more daily (Wikipedia gives conflicting maxima of 250 and 750 mg a day; the seizure label caps total daily dose at 2 g).",
+   "keyTrial": "No modern pivotal trial; the 2026 Movement Disorder Society review found improvement in more than one placebo-controlled trial but rated the evidence insufficient.",
+   "efficacy": "Wikipedia cites 50 to 70% efficacy with 30 to 50% response (secondary source, unverified); the MDS review abstract gives no effect sizes.",
+   "safety": "Most frequent early reactions are ataxia and vertigo, plus nausea, fatigue, drowsiness and diplopia. The label warns of suicidal ideation with antiepileptics, blood dyscrasias and birth defects; no boxed warning on the label reviewed; rates not given.",
+   "differentiation": "Second-line standard for patients who cannot take a beta-blocker, but sedating and poorly tolerated at start.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a (generic; essential tremor sales not split)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af593171-dabb-4ea3-b44c-89ed457b2c46"
+  },
+  {
+   "drug": "topiramate",
+   "brand": "Topamax (generic widely available)",
+   "company": "Generic",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anticonvulsant with multiple actions (sodium channel block, GABA-A enhancement, AMPA/kainate antagonism).",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "Used off label in essential tremor; not labelled for it. Shown as Approved because the status field has no off-label value.",
+   "dosing": "Oral, twice daily, titrated slowly; Wikipedia cites a maximum of 200 to 400 mg a day.",
+   "keyTrial": "A Johnson & Johnson Phase 3 (NCT00236496, n=223) compared topiramate with placebo in tremor of unknown cause; results not reviewed here.",
+   "efficacy": "Wikipedia cites 20 to 37% efficacy and a 30 to 40% response rate; the MDS review found improvement in more than one trial but rated the evidence insufficient (secondary source, unverified).",
+   "safety": "Wikipedia cites about 30% discontinuation, mainly for paraesthesia, poor concentration and somnolence (unverified; may be all-cause). Weight loss, cognitive impairment and kidney stones are also noted (unverified).",
+   "differentiation": "Option when propranolol and primidone fail or are not tolerated, but cognitive side effects limit use in older patients.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a (generic; essential tremor sales not split)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Essential_tremor"
+  },
+  {
+   "drug": "gemibotulinumtoxinA (AGN-151607-DP)",
+   "brand": "",
+   "company": "AbbVie",
+   "ticker": "ABBV",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Botulinum neurotoxin that weakens the forearm muscles driving tremor.",
+   "modality": "Biologic (neurotoxin), intramuscular injection",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2b (NCT07673107) started 23 Jun 2026; estimated primary completion Nov 2028, so no data before the ulixacaltamide decision.",
+   "dosing": "Intramuscular injection into the upper limb; dose and schedule not listed on ClinicalTrials.gov.",
+   "keyTrial": "NCT07673107, Phase 2, about 94 adults with upper-limb essential tremor, placebo-controlled, primary endpoints at 72 weeks (TETRAS change and adverse events).",
+   "efficacy": "No results yet. AbbVie's Botox Phase 2 (NCT05216250, n=174, Week 24 primary) completed in Feb 2025 with no results posted as of Jan 2026; Merz's incobotulinumtoxinA Phase 2 (n=78, Week 6 wrist tremor amplitude) missed its primary endpoint (difference 0.21, p=0.28).",
+   "safety": "No data for this product; botulinum toxins carry a boxed warning for distant spread of toxin effect and risk muscle weakness in the injected limb.",
+   "differentiation": "Treats the upper limb only, locally, so it targets a hand-function niche rather than whole-body tremor.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026 (not marketed)",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07673107"
+  },
+  {
+   "drug": "BP1.4979",
+   "brand": "",
+   "company": "Bioprojet",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective dopamine D3 receptor partial agonist, per the ClinicalTrials.gov record.",
+   "modality": "Small molecule, oral",
+   "status": "Phase 2",
+   "statusDetail": "Proof-of-concept Phase 2 (NCT07074002), started 17 Sep 2025, primary completion estimated Dec 2026.",
+   "dosing": "Oral tablet twice daily for 4 weeks (20 mg per the detailed description).",
+   "keyTrial": "NCT07074002, Phase 2, about 50 adults with essential tremor, placebo-controlled; primary endpoint is change in the TETRAS performance subscale at Week 4.",
+   "efficacy": "No results yet.",
+   "safety": "No results yet.",
+   "differentiation": "Dopaminergic mechanism unlike the calcium channel and GABA approaches; early and small.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026 (not marketed)",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07074002"
+  },
+  {
+   "drug": "suvecaltamide",
+   "brand": "",
+   "company": "Jazz Pharmaceuticals",
+   "ticker": "JAZZ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "T-type calcium channel blocker (same target as ulixacaltamide).",
+   "modality": "Small molecule, oral",
+   "status": "Discontinued",
+   "statusDetail": "Phase 2b EveresT missed its primary endpoint (topline mid-2024; paper published May 2026) and no further essential tremor trial is registered. Jazz's decision to stop was not confirmed in a primary source; a Sept 2026 review lists the drug as a failure and it is absent from Jazz's pipeline page.",
+   "dosing": "Oral, once daily; titrated to 10, 20 or 30 mg.",
+   "keyTrial": "EveresT (NCT05122650), Phase 2b, n=420, 12 weeks, placebo-controlled (104 placebo; 105, 104 and 107 on 10, 20 and 30 mg).",
+   "efficacy": "Primary endpoint (change in TETRAS composite at Week 12) not met: 30 mg vs placebo difference -0.91 (95% CI -2.88 to 1.06; p=0.36); least-squares mean changes on the registry were -7.5 at 30 mg vs -6.3 on placebo. Share with a 1-point or greater CGI-S improvement 62.8% vs 50.0% (nominal p=0.077).",
+   "safety": "At 30 mg the most common events were dizziness (11.4%) and paraesthesia (8.6%); discontinuation due to adverse events per the registry participant flow was 12 of 107 at 30 mg vs 4 of 104 on placebo (11.2% vs 3.8%).",
+   "differentiation": "Same target as ulixacaltamide, so its failure shows a positive result was not guaranteed for the mechanism; the trial used fixed doses up to 30 mg and a composite endpoint, so the two programs are not directly comparable.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a (not marketed)",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42167194/"
+  },
+  {
+   "drug": "SAGE-324 (BIIB124)",
+   "brand": "",
+   "company": "Biogen (licensed from Sage Therapeutics)",
+   "ticker": "BIIB",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "GABA-A receptor positive allosteric modulator (neurosteroid).",
+   "modality": "Small molecule, oral",
+   "status": "Discontinued",
+   "statusDetail": "Phase 2 KINETIC 2 missed its primary endpoint; the long-term extension (NCT05366751) was terminated, primary completion Sep 2024. A Sept 2026 review lists the drug as withdrawn; the reason for termination was not confirmed.",
+   "dosing": "Oral, once daily in the evening; 15, 30 or 60 mg (60 mg titrated over 6 weeks).",
+   "keyTrial": "KINETIC 2 (NCT05173012), Phase 2, n=146 treated, 90 days, placebo-controlled (monotherapy cohort primary: 31 placebo, 32, 32 and 33 on 15, 30 and 60 mg).",
+   "efficacy": "Primary endpoint (TETRAS upper-limb item 4 at Day 91) not met: placebo -2.53; difference vs placebo +0.39 (15 mg), -0.28 (30 mg) and +1.02 (60 mg), all p>0.14. The earlier 28-day Phase 2 (n=69, 60 mg) had been positive (-2.31 vs -1.24, p=0.049).",
+   "safety": "At 60 mg monotherapy, somnolence 8/33 vs 1/31 on placebo, dizziness 6/33 vs 0/31; 28 of 146 patients stopped for adverse events, including 13 of 33 on 60 mg monotherapy.",
+   "differentiation": "Shows that a small positive 28-day trial can fail in a longer, larger trial when a sedating mechanism is used at high dose.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a (not marketed)",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05173012"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Discontinuation due to adverse events at the highest studied dose (12 to 13 weeks)",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Definitions differ: ulixacaltamide counts only drug-related events leading to discontinuation (a subset of all adverse events); SAGE-324 and suvecaltamide count all adverse-event discontinuations from posted participant flow. Trial length (12 vs 13 weeks), titration and patient mix also differ, and no placebo-adjustment is applied. Topiramate was dropped because its 30% figure comes from a secondary source and may be all-cause.",
+   "values": [
+    {
+     "drug": "ulixacaltamide",
+     "value": 27,
+     "note": "Essential3 Study 1, 60 mg, drug-related events, 63/233 vs 1.7% on placebo, 12 weeks (28.1% in Study 2)"
+    },
+    {
+     "drug": "SAGE-324 (BIIB124)",
+     "value": 39.4,
+     "note": "KINETIC 2, 60 mg monotherapy, 13 of 33, 90 days (calculated from posted flow; placebo 2 of 31)"
+    },
+    {
+     "drug": "suvecaltamide",
+     "value": 11.2,
+     "note": "EveresT, 30 mg, 12 of 107, 12 weeks (calculated from posted flow; placebo 4 of 104)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "PRAX",
+   "assetId": "ulixacaltamide-essential-tremor",
+   "drug": "ulixacaltamide",
+   "verdict": "Differentiated",
+   "summary": "Ulixacaltamide is the only new essential tremor drug with positive Phase 3 data, and it faces an FDA decision on 29 Jan 2027 with no concerns raised at mid-cycle. The benefit is modest (-2.6 points placebo-adjusted on mADL11 at Day 56, shrinking to -1.5 at Day 84) and comes with high dropout from dizziness and brain fog, so its lead rests on having no approved new rival rather than on a large effect.",
+   "efficacyVs": "Placebo-adjusted -2.6 mADL11 points at Day 56 (-1.5 at Day 84) and 55% vs 33% maintained response in the withdrawal study; the two same-target or related-mechanism rivals (suvecaltamide, SAGE-324) missed their primary endpoints. No head-to-head or like-for-like data against propranolol exist, and the tipping-point analysis loses significance at a 5.0-point shift (p=0.07).",
+   "safetyVs": "Drug-related discontinuation of 27.0% vs 1.7% on placebo, and 35.6% overall study dropout, is worse than a beta-blocker profile and suvecaltamide (11.2% at 30 mg) but lower than SAGE-324 at 60 mg (39.4%); euphoric mood leaves an open question on controlled-substance scheduling. No drug-related serious events or deaths were reported.",
+   "convenienceVs": "One oral dose daily after a 14-day titration, versus twice-daily propranolol tablets; it has no beta-blocker contraindications, but no data show use in patients who failed or cannot take propranolol (inference), and no monitoring requirement is known pending the label.",
+   "timingAndCommercial": "First mover: no other drug is within two years of approval (AbbVie's botulinum toxin Phase 2b completes about Nov 2028; Bioprojet's Phase 2 about Dec 2026). The incumbents are cheap generics, so payers will probably require prior failure of propranolol or primidone; Praxis reports about $1.3 billion in cash (funding into 2028) and about 300 field staff to be hired by year-end covering about 19,000 target prescribers, while the Remagine transdermal patch is not expected in the clinic before 2027.",
+   "whatWouldChangeView": "Approval without scheduling and with a label reflecting the 12-week mADL11 benefit, plus evidence in beta-blocker failures, would strengthen the niche case; a Complete Response Letter, Schedule IV or similar designation, a restrictive label, or real-world dropout near 27% would move the view toward Comparable or Behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Dec 2026 (est. primary completion)",
+   "company": "Bioprojet",
+   "drug": "BP1.4979",
+   "event": "Phase 2 proof-of-concept (NCT07074002, n about 50, France) reaches primary completion; topline could follow in 2027.",
+   "whyItMatters": "A positive result would give the first dopaminergic, non-calcium-channel mechanism in essential tremor, though the trial is small and only 4 weeks long."
+  },
+  {
+   "date": "2027-07-31",
+   "dateLabel": "Jul 2027 (est. primary completion)",
+   "company": "Insightec",
+   "drug": "Exablate Neuro (EMBRACE Tremor BiFUS, NCT06974916)",
+   "event": "Staged bilateral focused ultrasound thalamotomy vs continued standard medical treatment (n about 100, 6-month upper-limb CRST endpoint) reaches estimated primary completion.",
+   "whyItMatters": "Positive bilateral data would widen the procedural option for severe, drug-refractory patients who might otherwise be candidates for ulixacaltamide."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Praxis Q3 2026 results and corporate update (via Stock Titan)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-corporate-update-and-reports-3ii9bw6am0kw.html"
+  },
+  {
+   "name": "Praxis Q2 2026 results (mid-cycle review, PDUFA date)",
+   "date": "2026.08.06",
+   "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-corporate-update-and-reports-kiy45xtm2d7s.html"
+  },
+  {
+   "name": "Praxis Investor Day launch readiness release (via Stock Titan)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-details-launch-readiness-for-relutrigine-5qbe1edx2bvf.html"
+  },
+  {
+   "name": "Praxis Essential3 positive topline results (BioSpace)",
+   "date": "2025.10.16",
+   "url": "https://www.biospace.com/press-releases/praxis-precision-medicines-announces-positive-topline-results-from-two-pivotal-phase-3-studies-of-ulixacaltamide-hcl-in-the-essential3-program-for-essential-tremor"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06087276 Essential3",
+   "date": "2026.10.06",
+   "url": "https://clinicaltrials.gov/study/NCT06087276"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05021991 Essential1 (PRAX-944 Phase 2)",
+   "date": "2024.03.13",
+   "url": "https://clinicaltrials.gov/study/NCT05021991"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05173012 SAGE-324 KINETIC 2 results",
+   "date": "2025.05.16",
+   "url": "https://clinicaltrials.gov/study/NCT05173012"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05122650 suvecaltamide EveresT results",
+   "date": "2025.07.24",
+   "url": "https://clinicaltrials.gov/study/NCT05122650"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07673107 AbbVie AGN-151607-DP Phase 2b",
+   "date": "2026.11.19",
+   "url": "https://clinicaltrials.gov/study/NCT07673107"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05216250 AbbVie Botox Phase 2",
+   "date": "2026.01.20",
+   "url": "https://clinicaltrials.gov/study/NCT05216250"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07074002 Bioprojet BP1.4979 Phase 2",
+   "date": "2025.12.16",
+   "url": "https://clinicaltrials.gov/study/NCT07074002"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06974916 Insightec EMBRACE Tremor BiFUS",
+   "date": "2026.11.13",
+   "url": "https://clinicaltrials.gov/study/NCT06974916"
+  },
+  {
+   "name": "Suvecaltamide EveresT Phase 2b, Parkinsonism & Related Disorders (PMID 42167194)",
+   "date": "2026.05.07",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42167194/"
+  },
+  {
+   "name": "SAGE-324 KINETIC Phase 2, Movement Disorders (PMID 38357797)",
+   "date": "2024.02.15",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38357797/"
+  },
+  {
+   "name": "IncobotulinumtoxinA upper limb essential tremor Phase 2, Toxins (PMID 42931526)",
+   "date": "2026.10.09",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42931526/"
+  },
+  {
+   "name": "MDS evidence-based medicine review of medical treatments for essential tremor (PMID 41556478)",
+   "date": "2026.01.20",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41556478/"
+  },
+  {
+   "name": "Narrative review of non-surgical essential tremor treatments (PMID 42744684)",
+   "date": "2026.09.03",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42744684/"
+  },
+  {
+   "name": "DailyMed propranolol hydrochloride tablets label",
+   "date": "2026.11.19",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=64dfffe9-af35-48b8-89d9-67ee67d2db4f"
+  },
+  {
+   "name": "DailyMed Inderal LA label (no essential tremor indication)",
+   "date": "2026.08.24",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=35d28979-36b1-4630-b85e-a44e0a443734"
+  },
+  {
+   "name": "DailyMed Mysoline (primidone) label",
+   "date": "2026.09.10",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af593171-dabb-4ea3-b44c-89ed457b2c46"
+  },
+  {
+   "name": "Wikipedia: Essential tremor (epidemiology, off-label drug ranges, devices)",
+   "date": "2026.11.26",
+   "url": "https://en.wikipedia.org/wiki/Essential_tremor"
+  }
+ ],
+ "researchNotes": "Tracked-drug figures were re-checked against the Oct 2025 Essential3 topline release, the Praxis Q2, Q3 and Investor Day 2026 releases and ClinicalTrials.gov, and matched the company record; the PDUFA date appears in three company releases but none states the review type, and no approval, Complete Response Letter or extension had been announced by 25 Nov 2026. Unverified: propranolol, primidone and topiramate efficacy and discontinuation ranges come from Wikipedia and were not checked against original trials. Suvecaltamide's discontinuation by Jazz is inferred from the Sept 2026 review, its absence from Jazz's pipeline page and no active registered trial; Jazz attributed the 2024 miss to a high placebo response (search snippet, not opened). No like-for-like efficacy metric exists (Essential3 uses mADL11 at Day 56, KINETIC 2 TETRAS item 4 at Day 91, EveresT TETRAS composite at Week 12), so only the tolerability metric is charted. Essential1 (PRAX-944 Phase 2, n=133) has no posted results and was not assessed. Left out: NBI-827104 (Phase 2, n=31, completed 2022), PRAX-114 (Phase 2 withdrawn, 0 enrolled), Acadia ACP-711 (no registered trial found; described as in development in the Sept 2026 review), Merz incobotulinumtoxinA (noted under AbbVie), and devices (Exablate, DBS, Cala kIQ), which are context only. The ClinicalTrials.gov condition search returned a first page only for Phase 2 and 3 studies, so a small unlisted drug trial cannot be excluded. Class sales and non-US epidemiology were not found in a primary source.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "incobotulinumtoxinA (NT 201, Xeomin)",
+    "company": "Merz Pharmaceuticals",
+    "stage": "Phase 2 completed (NCT04766723, n=78 randomized, 77 treated; study completion Nov 2023); registry record updated 13 Nov 2026; no current development status confirmed in essential tremor",
+    "why": "The primary endpoint (week 6 change in wrist tremor amplitude, injected limb) was missed: -0.25 vs -0.46, difference 0.21 (95% CI -0.18 to 0.61). The posted placebo-controlled secondary is TETRAS performance, dominant upper limb only (-2.3, n=50 vs -0.9, n=26). The TETRAS performance subscale (-5.6, n=64) comes only from the open-label bilateral period with no placebo arm, so no matching value."
+   },
+   {
+    "drug": "CAD-1883",
+    "company": "Cadent Therapeutics (Novartis)",
+    "stage": "Phase 2a open-label, single-arm (NCT03688685, n=25, 14 days); completed Sep 2019",
+    "why": "Only adverse event results are posted; TETRAS Performance Subscale is listed as an efficacy measure but no efficacy numbers are posted. Last update Aug 2021."
+   },
+   {
+    "drug": "BOTOX (onabotulinumtoxinA) upper-limb essential tremor",
+    "company": "AbbVie",
+    "stage": "Phase 2 completed Feb 2025 (NCT05216250, n=174)",
+    "why": "No results posted as of the Jan 2026 record update. The primary endpoint is TREDS-R (Tremor Disability Scale-Revised) total at Week 24, not TETRAS PS."
+   },
+   {
+    "drug": "ES-481",
+    "company": "ES Therapeutics Australia",
+    "stage": "Phase 2A pilot (NCT05234762, n=24 estimated)",
+    "why": "Registry status is unknown (last known recruiting; record last updated Mar 2023) and no results are posted. The primary endpoint is TETRAS-P but there is no number to report."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "propranolol (drug-to-beat benchmark on newMetric: TETRAS Performance Subscale change from baseline, -4.4)",
+    "why": "The source (Mov Disord 2026, PMID 41261874, opened) is a 60-patient trial in spinocerebellar ataxia type 12, not essential tremor, so population and disease do not match the class. The abstract states the propranolol-arm change (LSM -4.4, SE 0.3 at week 4; -4.42, SE 0.4 at week 8) but not whether any placebo comparison applies to TETRAS PS. The MDS 2026 review (opened) says essential tremor propranolol trials used ad hoc, non-validated scales and gives no TETRAS data. No drug has a TETRAS PS value in the table, so the metric has nothing to compare and is dropped; the draft's own caveat said it should not be used to flag any drug."
+   }
+  ],
+  "notes": "No value is reported. The draft's TETRAS Performance Subscale benchmark was dropped because the only propranolol number (-4.4) comes from a spinocerebellar ataxia type 12 trial (PMID 41261874), not essential tremor, and the MDS 2026 review (opened) says essential tremor propranolol trials used ad hoc, non-validated scales and provides no TETRAS data for propranolol. No drug in the table has a TETRAS PS value, so the existing adverse-event discontinuation metric stands unchanged and no valuesForExisting are supplied. The four notComparable entries were re-verified against the registry records opened on 27 Nov 2026 (the Merz wording was tightened: primary wrist-amplitude endpoint missed, TETRAS PS -5.6 is open-label only; the Merz 'program status' remains unconfirmed). Not reverified in this pass: the draft's statements about NBI-827104, BP1.4979, ulixacaltamide Essential1, zuranolone and Acadia ACP-711 (the Acadia Q3 release was not opened), and the draft's belief that suvecaltamide is the same molecule as CX-8998; none of these affects the output, and no drugs were added."
+ }
+}

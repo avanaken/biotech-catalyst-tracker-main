@@ -1,0 +1,533 @@
+{
+ "id": "colorectal-cancer-first-line",
+ "name": "Metastatic colorectal cancer: first-line therapy",
+ "area": "Oncology",
+ "definition": "Unresectable metastatic colorectal cancer (mCRC) in adults who have not received systemic therapy for metastatic disease. Treatment is chosen by tumor genotype (RAS, BRAF V600E, mismatch repair or MSI status), primary tumor side (left or right) and fitness for intensive chemotherapy.",
+ "epidemiology": "The American Cancer Society projected about 154,000 new US colorectal cancer cases and about 53,000 deaths in 2025 (from memory, unverified); roughly 20% of patients present with metastases and about half eventually develop them. Globally, GLOBOCAN counted about 1.9 million new cases in 2022 (unverified). Molecular subsets in mCRC: RAS mutant about 40-50%, KRAS G12D about 10-12%, KRAS G12C about 3-4%, BRAF V600E about 8-10%, MSI-high/dMMR about 4-5% (all approximate; literature reviews fetched give G12C at 2-4%).",
+ "standardOfCare": "Most patients receive doublet chemotherapy (FOLFOX, FOLFIRI or CAPOX) with bevacizumab; RAS wild-type, left-sided patients get cetuximab or panitumumab instead of bevacizumab (PARADIGM favored panitumumab on survival). Biomarker-defined groups have their own first-line standards: pembrolizumab or nivolumab plus ipilimumab for MSI-high/dMMR, and encorafenib plus cetuximab plus FOLFOX for BRAF V600E (full FDA approval February 2026). KRAS G12C and G12D tumors have no first-line targeted option yet; G12C inhibitors with an anti-EGFR antibody are approved only after prior therapy.",
+ "standardOfCareShort": "FOLFOX/FOLFIRI + bevacizumab or anti-EGFR; PD-1 if MSI-high",
+ "marketSize": "No class total is published. Brand-level worldwide sales across all indications: Vectibix about $1.34 billion (Q3 2026 annualised), Erbitux EUR 1,176 million (2025), Avastin CHF 973 million in 2025 and falling on biosimilars, Braftovi/Mektovi about $716 million (2025, third-party figure, unverified); Keytruda is a $29.5 billion franchise (2024) of which MSI-high colorectal is a small part.",
+ "unmetNeed": "Median survival for RAS-mutant, MSS (microsatellite-stable), non-BRAF disease, the large majority of patients, remains about 2 years with chemotherapy plus bevacizumab, and immunotherapy does not work in MSS tumors. A first-line option for KRAS G12D (about one in ten patients) and a better VEGF backbone are the main open gaps.",
+ "drugs": [
+  {
+   "drug": "zoldonrasib",
+   "brand": "",
+   "company": "Revolution Medicines",
+   "ticker": "RVMD",
+   "tracked": true,
+   "trackedTicker": "RVMD",
+   "mechanism": "Oral covalent tri-complex inhibitor of active (GTP-bound) RAS G12D.",
+   "modality": "Small molecule / RAS(ON) G12D",
+   "status": "Phase 2",
+   "statusDetail": "Phase 1/2 colorectal cohorts ongoing; global Phase 3 RASonate 312 (funded and run by BeOne) not yet on ClinicalTrials.gov; colorectal data update and trial design guided for H1 2027.",
+   "dosing": "Oral (daily schedule not verified) plus IV cetuximab and FOLFOX or FOLFIRI.",
+   "keyTrial": "RASonate 312: planned global randomized Phase 3 of zoldonrasib + cetuximab + FOLFOX/FOLFIRI vs standard of care in treatment-naive RAS G12D mCRC; size and endpoints not disclosed.",
+   "efficacy": "No colorectal efficacy numbers published; the company cites encouraging response and disease control rates without figures.",
+   "safety": "Colorectal safety not disclosed (described only as acceptable and consistent with cetuximab and FOLFOX); in lung monotherapy Grade 3 treatment-related events were 13%.",
+   "differentiation": "Only RAS(ON) G12D inhibitor with a funded Phase 3 plan in first-line colorectal cancer, from the company whose daraxonrasib won US approval in pancreatic cancer in August 2026.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/RVMD/revolution-medicines-reports-third-quarter-2026-financial-results-i7oe494slqyu.html"
+  },
+  {
+   "drug": "ivonescimab",
+   "brand": "",
+   "company": "Summit Therapeutics (Akeso licensor)",
+   "ticker": "SMMT",
+   "tracked": true,
+   "trackedTicker": "SMMT",
+   "mechanism": "Tetravalent bispecific antibody blocking PD-1 and VEGF-A.",
+   "modality": "Bispecific antibody",
+   "status": "Phase 3",
+   "statusDetail": "HARMONi-GI3 enrolling since Nov 2025; enrollment completion expected Q3 2027; ClinicalTrials.gov primary completion 31 May 2028.",
+   "dosing": "Intravenous with mFOLFOX6; Phase 2 tested 10 and 20 mg/kg (Phase 3 interval not verified).",
+   "keyTrial": "HARMONi-GI3 (NCT07228832): about 900 patients, double-blind 1:1, ivonescimab + mFOLFOX6 vs bevacizumab + mFOLFOX6, first-line unresectable mCRC excluding MSI-high and BRAF V600E; primary endpoint PFS by independent review, OS key secondary.",
+   "efficacy": "Phase 2 AK112-206 extension (n=49, single arm): response rate 70.8%, disease control 100%, 9-month PFS rate 76.1% at 20 mg/kg with under 10 months median follow-up. No randomized data.",
+   "safety": "Serious treatment-related adverse events 20.4%, no ivonescimab-related deaths, one ivonescimab-related discontinuation; common events were low neutrophil and white cell counts and anemia; Grade 3+ rates not reported.",
+   "differentiation": "Adds PD-1 blockade to VEGF blockade in one molecule in a MSS setting where PD-1 alone has not worked; first of three PD-1/VEGF bispecifics to start a colorectal Phase 3.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07228832"
+  },
+  {
+   "drug": "bevacizumab",
+   "brand": "Avastin (plus biosimilars)",
+   "company": "Roche",
+   "ticker": "RHHBY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-VEGF-A monoclonal antibody.",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "Approved in the US for first-line mCRC with IV 5-fluorouracil-based chemotherapy in 2004; biosimilars widely marketed.",
+   "dosing": "IV 5 mg/kg every 2 weeks (or 7.5 mg/kg every 3 weeks with CAPOX) with chemotherapy.",
+   "keyTrial": "AVF2107g (n=813): irinotecan/5-FU/leucovorin (IFL) with or without bevacizumab, first-line mCRC.",
+   "efficacy": "Median PFS 10.6 vs 6.2 months and median OS 20.3 vs 15.6 months, HR 0.66 for OS (unverified, from memory).",
+   "safety": "Hypertension, bleeding, GI perforation (about 2%), impaired wound healing and arterial thromboembolism; no boxed warning in the current label (unverified).",
+   "differentiation": "The universal chemotherapy partner for any RAS or sidedness subgroup, now generic-priced, and the direct comparator in all three PD-1/VEGF bispecific Phase 3 trials.",
+   "annualSalesUSDm": 1170,
+   "salesYear": "2025",
+   "sourceUrl": "https://www.roche.com/media/releases/med-cor-2026-01-29"
+  },
+  {
+   "drug": "cetuximab",
+   "brand": "Erbitux",
+   "company": "Eli Lilly (US) / Merck KGaA (ex-US)",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-EGFR monoclonal antibody (IgG1).",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "US approval 2004 (later lines); first-line with FOLFIRI for KRAS wild-type 2012; label limited to RAS wild-type (unverified dates).",
+   "dosing": "IV 400 mg/m2 loading then 250 mg/m2 weekly, or 500 mg/m2 every 2 weeks.",
+   "keyTrial": "CRYSTAL (n=1,198): FOLFIRI with or without cetuximab, first-line; RAS wild-type subset about 367 per the later analysis (unverified).",
+   "efficacy": "RAS wild-type: median PFS 11.4 vs 8.4 months (HR 0.56) and median OS 28.4 vs 20.2 months (HR 0.69) (unverified, from memory).",
+   "safety": "Acneiform rash is near universal (Grade 3+ about 15-20%), plus diarrhea, hypomagnesemia and infusion reactions; confirm current boxed warning on infusion reactions and cardiopulmonary arrest (unverified).",
+   "differentiation": "Anti-EGFR backbone that is the comparator for amivantamab and petosemtamab Phase 3 trials and the combination partner for every G12C and G12D program.",
+   "annualSalesUSDm": 1330,
+   "salesYear": "2025",
+   "sourceUrl": "https://reports.emdgroup.com/en/annualreport/2025/management-report/report-on-economic-position/course-of-business-and-economic-position/healthcare.html"
+  },
+  {
+   "drug": "panitumumab",
+   "brand": "Vectibix",
+   "company": "Amgen",
+   "ticker": "AMGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Fully human anti-EGFR monoclonal antibody (IgG2).",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "Approved 2006 (later lines); first-line with FOLFOX for RAS wild-type mCRC 2014 (unverified dates).",
+   "dosing": "IV 6 mg/kg every 2 weeks.",
+   "keyTrial": "PARADIGM (n=823): panitumumab vs bevacizumab, each with mFOLFOX6, first-line RAS wild-type left-sided mCRC (802 left-sided per the ctDNA analysis).",
+   "efficacy": "PARADIGM median OS 37.9 vs 34.3 months, HR 0.82 (unverified, from memory); the ctDNA-negative subset had median OS 40.7 vs 34.4 months (HR 0.76). PRIME RAS wild-type: PFS 10.1 vs 7.9 months (unverified).",
+   "safety": "Boxed warning for dermatologic toxicity (Grade 3-4 skin toxicity about 35% in PRIME, unverified); hypomagnesemia and diarrhea; infusion reactions are rarer than with cetuximab.",
+   "differentiation": "Best randomized survival result against bevacizumab in left-sided RAS wild-type disease, and Amgen's partner antibody for sotorasib and for Genentech's G12D inhibitor trial.",
+   "annualSalesUSDm": 1340,
+   "salesYear": "Q3 2026 annualised",
+   "sourceUrl": "https://www.stocktitan.net/news/AMGN/amgen-reports-third-quarter-2026-financial-fa0bllbsq9fh.html"
+  },
+  {
+   "drug": "pembrolizumab",
+   "brand": "Keytruda",
+   "company": "Merck & Co.",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PD-1 inhibitor.",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "Approved June 2020 for first-line MSI-high/dMMR mCRC.",
+   "dosing": "IV 200 mg every 3 weeks or 400 mg every 6 weeks.",
+   "keyTrial": "KEYNOTE-177 (n=307, 1:1): pembrolizumab vs chemotherapy with or without bevacizumab or cetuximab, first-line MSI-high/dMMR.",
+   "efficacy": "Median PFS 16.5 vs 8.2 months (HR 0.59-0.60); ORR 43.8% vs 33.1%; final OS median not reached vs 36.7 months, HR 0.74 (95% CI 0.53-1.03), not significant, with chemotherapy crossover.",
+   "safety": "Grade 3+ treatment-related adverse events 22% vs 66% for chemotherapy; immune-mediated events; no pembrolizumab-attributed deaths.",
+   "differentiation": "Established MSI-high standard with a much milder profile than chemotherapy, now challenged by the nivolumab plus ipilimumab survival data.",
+   "annualSalesUSDm": 29500,
+   "salesYear": "2024 (all indications)",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=36369901"
+  },
+  {
+   "drug": "nivolumab + ipilimumab",
+   "brand": "Opdivo + Yervoy",
+   "company": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PD-1 inhibitor plus CTLA-4 inhibitor.",
+   "modality": "Monoclonal antibodies",
+   "status": "Approved",
+   "statusDetail": "FDA approved April 2025 for MSI-high/dMMR mCRC (first-line per CheckMate 8HW).",
+   "dosing": "IV nivolumab 240 mg with ipilimumab 1 mg/kg every 3 weeks for 4 doses, then nivolumab 480 mg every 4 weeks.",
+   "keyTrial": "CheckMate 8HW (n=839 across lines, 2:2:1): nivolumab + ipilimumab vs nivolumab vs chemotherapy, MSI-high/dMMR; median follow-up 68 months.",
+   "efficacy": "First-line vs chemotherapy: PFS HR 0.21 and OS HR 0.37 (95% CI 0.24-0.57); first-line vs nivolumab: PFS HR 0.68 and OS HR 0.66 (95% CI 0.44-0.99), which missed the prespecified P<0.006 threshold.",
+   "safety": "Grade 3-4 treatment-related adverse events 22% with the combination vs 14% with nivolumab (all lines); no new safety signals or treatment-related deaths since the prior analysis.",
+   "differentiation": "Longest-follow-up survival benefit over both chemotherapy and single-agent PD-1 in MSI-high disease; the immunotherapy standard that excludes this subgroup from the tracked trials.",
+   "annualSalesUSDm": 9300,
+   "salesYear": "2024 Opdivo, all indications (unverified)",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42926106"
+  },
+  {
+   "drug": "encorafenib",
+   "brand": "Braftovi",
+   "company": "Pfizer",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "BRAF V600E kinase inhibitor, given with cetuximab (EGFR) and chemotherapy.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Accelerated approval 20 Dec 2024 on response rate; full approval February 2026 on PFS and OS.",
+   "dosing": "Oral 300 mg once daily with IV cetuximab and mFOLFOX6 or FOLFIRI.",
+   "keyTrial": "BREAKWATER (NCT04607421): encorafenib + cetuximab + mFOLFOX6 vs standard of care, first-line BRAF V600E mCRC (n=489 in the survival analysis).",
+   "efficacy": "mFOLFOX6 arm: median PFS 12.8 vs 7.1 months (HR 0.53) and median OS 30.3 vs 15.1 months (HR 0.49); ORR 60.9% vs 40.0% (FOLFIRI cohort 64% vs 39%).",
+   "safety": "Serious adverse reactions 46% (mFOLFOX6) vs 39% (FOLFIRI); Braftovi discontinuation 14% and 9%; fatal GI perforation and obstruction under 1.5%; second malignancies, hemorrhage, uveitis and QT warnings.",
+   "differentiation": "Only targeted combination with proven first-line survival gain, in a subgroup (BRAF V600E) that is excluded from HARMONi-GI3.",
+   "annualSalesUSDm": 716,
+   "salesYear": "2025 Braftovi/Mektovi combined (third-party figure, unverified)",
+   "sourceUrl": "https://pfizer.com/news/press-release/press-release-detail/us-fda-grants-full-approval-pfizers-braftovi-combination"
+  },
+  {
+   "drug": "sotorasib",
+   "brand": "Lumakras",
+   "company": "Amgen",
+   "ticker": "AMGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "KRAS G12C inhibitor, given with panitumumab and FOLFIRI in the first-line trial.",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "Approved with panitumumab for previously treated KRAS G12C mCRC (January 2025, unverified date); first-line Phase 3 CodeBreaK 301 primary completion 25 Sep 2028.",
+   "dosing": "Oral once daily with IV panitumumab and FOLFIRI every 2 weeks.",
+   "keyTrial": "CodeBreaK 301 (NCT06252649): sotorasib + panitumumab + FOLFIRI vs FOLFIRI with or without bevacizumab, treatment-naive KRAS G12C mCRC, n=450, primary endpoint PFS.",
+   "efficacy": "No first-line randomized data; Phase 1b (CodeBreaK 101, previously treated, n=46): ORR 56.5%, median PFS 8.3 months, median OS 17.9 months.",
+   "safety": "In CodeBreAK 101, Grade 3+ treatment-related events 50% with the triplet; anti-EGFR rash and diarrhea expected.",
+   "differentiation": "The G12C analogue of the zoldonrasib strategy (RAS inhibitor plus anti-EGFR plus chemotherapy) and the first to reach a randomized first-line trial.",
+   "annualSalesUSDm": 408,
+   "salesYear": "Q3 2026 annualised, all indications",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06252649"
+  },
+  {
+   "drug": "pumitamig",
+   "brand": "",
+   "company": "BioNTech / Bristol Myers Squibb",
+   "ticker": "BNTX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Bispecific antibody blocking PD-L1 and VEGF-A (formerly BNT327/PM8002).",
+   "modality": "Bispecific antibody",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 (NCT07221357) started 31 Dec 2025; primary completion 2 Feb 2030.",
+   "dosing": "Intravenous with chemotherapy (schedule not verified).",
+   "keyTrial": "Pumitamig + chemotherapy vs bevacizumab + chemotherapy in previously untreated unresectable or metastatic CRC, n=990 (estimated).",
+   "efficacy": "No colorectal efficacy data found; a 100-patient China study with chemotherapy (NCT07133750) is recruiting.",
+   "safety": "No colorectal safety data found.",
+   "differentiation": "Same PD-(L)1/VEGF concept as ivonescimab, backed by Bristol Myers Squibb, but about 18 months behind on completion timing.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=pumitamig+OR+BNT327&query.cond=colorectal&pageSize=10"
+  },
+  {
+   "drug": "PF-08634404",
+   "brand": "",
+   "company": "Pfizer (licensed from 3SBio)",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Bispecific antibody blocking PD-1 and VEGF.",
+   "modality": "Bispecific antibody",
+   "status": "Phase 3",
+   "statusDetail": "Symbiotic-GI-03 (NCT07222800) started 11 Dec 2025; primary completion 23 Feb 2030.",
+   "dosing": "Intravenous with chemotherapy (schedule not verified).",
+   "keyTrial": "Symbiotic-GI-03: PF-08634404 + chemotherapy in metastatic CRC, n=800 (estimated); comparator listed in the company record as bevacizumab regimens.",
+   "efficacy": "No colorectal efficacy data found.",
+   "safety": "No colorectal safety data found.",
+   "differentiation": "Third PD-1/VEGF bispecific in a colorectal Phase 3, from a company that also owns the approved BRAF regimen.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=PF-08634404&pageSize=15"
+  },
+  {
+   "drug": "amivantamab",
+   "brand": "Rybrevant",
+   "company": "Johnson & Johnson",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Bispecific antibody against EGFR and MET.",
+   "modality": "Bispecific antibody",
+   "status": "Phase 3",
+   "statusDetail": "OrigAMI-2 (NCT06662786) recruiting since Oct 2024; primary completion 15 Dec 2028.",
+   "dosing": "Intravenous with mFOLFOX6 or FOLFIRI in 28-day cycles.",
+   "keyTrial": "OrigAMI-2: amivantamab vs cetuximab, each with mFOLFOX6 or FOLFIRI, first-line KRAS/NRAS/BRAF wild-type left-sided mCRC, n=1,000, primary endpoint PFS by blinded review.",
+   "efficacy": "No first-line randomized data; no numbers confirmed in this review.",
+   "safety": "No colorectal safety data confirmed; interstitial lung disease is an exclusion criterion.",
+   "differentiation": "Direct challenger to cetuximab and panitumumab in the anti-EGFR segment, a niche that overlaps the cetuximab used with zoldonrasib.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06662786"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Median progression-free survival in first-line mCRC pivotal randomized trials",
+   "unit": "months",
+   "higherIsBetter": true,
+   "caveat": "Different molecular populations (all-comers, RAS wild-type, BRAF V600E, MSI-high), control arms, eras and imaging schedules; none of these is a head-to-head comparison and the tracked drugs have no randomized data yet. Values for bevacizumab, cetuximab and panitumumab are from memory (unverified).",
+   "values": [
+    {
+     "drug": "bevacizumab",
+     "value": 10.6,
+     "note": "AVF2107g, IFL + bevacizumab, all-comers (unverified)"
+    },
+    {
+     "drug": "cetuximab",
+     "value": 11.4,
+     "note": "CRYSTAL, FOLFIRI + cetuximab, RAS wild-type (unverified)"
+    },
+    {
+     "drug": "panitumumab",
+     "value": 10.1,
+     "note": "PRIME, FOLFOX4 + panitumumab, RAS wild-type (unverified)"
+    },
+    {
+     "drug": "encorafenib",
+     "value": 12.8,
+     "note": "BREAKWATER, + cetuximab + mFOLFOX6, BRAF V600E; control 7.1"
+    },
+    {
+     "drug": "pembrolizumab",
+     "value": 16.5,
+     "note": "KEYNOTE-177, MSI-high/dMMR; control 8.2"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "RVMD",
+   "assetId": "zoldonrasib-g12d-colorectal",
+   "drug": "zoldonrasib",
+   "verdict": "Too early to call",
+   "summary": "Zoldonrasib has no published colorectal efficacy or safety data, so it cannot be ranked against anything. It targets the largest unserved first-line subset, KRAS G12D (about one in ten mCRC patients), and the company has funded a global Phase 3 (RASonate 312) via BeOne, which is the main point in its favor.",
+   "efficacyVs": "No data to compare. The relevant benchmarks are Alterome's ALTA3263 with cetuximab (31% response rate in KRAS-mutant CRC) and the first-line BREAKWATER regimen (60.9% response rate, 12.8 months PFS in BRAF disease, a different population).",
+   "safetyVs": "Colorectal safety is undisclosed; lung monotherapy showed 13% Grade 3 treatment-related events, and the cetuximab plus chemotherapy backbone adds rash, diarrhea and neutropenia that any competitor in the same triplet will share.",
+   "convenienceVs": "Oral inhibitor plus the same IV cetuximab and FOLFOX or FOLFIRI used by the G12C triplets, so no convenience advantage or penalty versus sotorasib plus panitumumab plus FOLFIRI.",
+   "timingAndCommercial": "Trial design and first colorectal data slipped to H1 2027, while sotorasib's first-line Phase 3 (CodeBreaK 301) already enrolls and Genentech, Verastem, Incyte and Bayer have G12D colorectal programs at Phase 1 or 2. Revolution holds rights outside select Asian markets and funded Phase 3 execution by BeOne reduces its cash burden; the company holds $3.7 billion in cash and its daraxonrasib launch ($197.6 million in Q3 2026) shows execution.",
+   "whatWouldChangeView": "Colorectal response rate above about 50% with a Grade 3+ profile no worse than cetuximab plus chemotherapy alone would move it to Differentiated; a response rate near 30% or heavy added toxicity would move it to Comparable or Behind."
+  },
+  {
+   "ticker": "SMMT",
+   "assetId": "ivonescimab-1l-colorectal",
+   "drug": "ivonescimab",
+   "verdict": "Too early to call",
+   "summary": "Ivonescimab has only single-arm Phase 2 data (70.8% response rate, 76.1% 9-month PFS rate, n=49), which look good but cannot be separated from patient selection or chemotherapy alone. HARMONi-GI3 is the first randomized test against bevacizumab, and the FDA's 15 Nov 2026 complete response letter in lung cancer over a missing overall survival benefit raises the bar on endpoint acceptance.",
+   "efficacyVs": "Response rate of 70.8% compares with 60.9% for encorafenib plus chemotherapy in BRAF disease and PARADIGM's panitumumab regimen (about 80% in left-sided RAS wild-type, unverified), so it is not clearly ahead; median PFS for bevacizumab plus chemotherapy is about 9 to 11 months and ivonescimab's has not been reached.",
+   "safetyVs": "Serious treatment-related events of 20.4% with one ivonescimab-related discontinuation look manageable, but Grade 3+ rates are missing and bevacizumab's known bleeding and perforation risks may be shared through the VEGF arm.",
+   "convenienceVs": "Intravenous with mFOLFOX6, the same infusion setting as bevacizumab, so no convenience gain; it avoids adding a separate PD-1 antibody.",
+   "timingAndCommercial": "Ahead of Bristol Myers Squibb/BioNTech's pumitamig (n=990) and Pfizer's PF-08634404 (n=800), which both complete in February 2030, but HARMONi-GI3 reads PFS no earlier than mid-2028 and Akeso's China trial (n=560, with FOLFOXIRI) may report in 2027. Bevacizumab is now biosimilar-priced, so payers will want an overall survival gain; Summit holds US, EU and Japan rights and received a $2 billion equity investment from AstraZeneca.",
+   "whatWouldChangeView": "A statistically significant PFS and OS benefit in HARMONi-GI3 or a clearly positive China Phase 3 would move it to Best-in-class potential; an FDA statement that PFS alone is insufficient for colorectal approval, or a null Akeso result, would move it to Comparable."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-01-13",
+   "dateLabel": "Q1 2027 (primary completion)",
+   "company": "Akeso",
+   "drug": "ivonescimab (AK112) + chemotherapy",
+   "event": "Primary completion of China Phase 3 in first-line mCRC with FOLFOXIRI (NCT06951503, n=560); readout could follow within months.",
+   "whyItMatters": "First randomized colorectal data for a PD-1/VEGF bispecific, a direct read-through for HARMONi-GI3 and for the Pfizer and BMS bispecifics."
+  },
+  {
+   "date": "2027-01-01",
+   "dateLabel": "Q1 2027 (primary completion)",
+   "company": "Incyte",
+   "drug": "INCB161734 (KRAS G12D inhibitor)",
+   "event": "Phase 1 primary completion (NCT06179160) including cetuximab with FOLFOX or FOLFIRI cohorts in G12D solid tumors.",
+   "whyItMatters": "May give the first competing G12D plus cetuximab plus chemotherapy response rates to benchmark zoldonrasib."
+  },
+  {
+   "date": "2027-03-03",
+   "dateLabel": "3 Mar 2027 (PDUFA, extended from 3 Dec 2026)",
+   "company": "Exelixis",
+   "drug": "zanzalintinib + atezolizumab",
+   "event": "FDA action date for previously treated mCRC based on STELLAR-303 (OS in non-liver-metastases subgroup HR 0.83, 15.9 vs 12.7 months, not significant).",
+   "whyItMatters": "First MSS colorectal immunotherapy combination approval would reset later-line sequencing and signal how the FDA treats a modest survival benefit."
+  },
+  {
+   "date": "2027-05-12",
+   "dateLabel": "May 2027 (primary completion)",
+   "company": "RemeGen",
+   "drug": "RC148 + capecitabine and oxaliplatin",
+   "event": "Primary completion of first-line mCRC study (NCT07462143, n=80).",
+   "whyItMatters": "Small early read on another PD-1/VEGF format combined with chemotherapy."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "Mid-2027 (estimate)",
+   "company": "Pfizer",
+   "drug": "encorafenib + cetuximab + FOLFIRI",
+   "event": "Detailed PFS from BREAKWATER Cohort 3 (FOLFIRI), noted as pending presentation (date is an estimate).",
+   "whyItMatters": "Completes the BRAF V600E dataset; not in the tracked populations, but sets the bar for targeted-plus-chemotherapy first-line benefit."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "Jun 2027 (primary completion)",
+   "company": "Verastem / GenFleet",
+   "drug": "VS-7375 (GFH375)",
+   "event": "Phase 2 in KRAS G12D colorectal cancer (NCT07659795, n=150) with cetuximab, panitumumab and cetuximab + mFOLFOX6 completes primary data collection.",
+   "whyItMatters": "Most direct oral G12D competitor, with an explicit first-line chemotherapy cohort that overlaps zoldonrasib's Phase 3 design."
+  },
+  {
+   "date": "2027-12-15",
+   "dateLabel": "Dec 2027 (primary completion)",
+   "company": "Johnson & Johnson",
+   "drug": "amivantamab + FOLFIRI (OrigAMI-1)",
+   "event": "Primary completion of second-line Phase 3 vs cetuximab/bevacizumab + FOLFIRI (NCT06750094, n=700).",
+   "whyItMatters": "Earliest randomized test of amivantamab against the anti-EGFR backbone used with zoldonrasib; first-line OrigAMI-2 completes Dec 2028."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Pfizer: FDA full approval of Braftovi combination in first-line BRAF V600E mCRC (BREAKWATER)",
+   "date": "2026.02.24",
+   "url": "https://pfizer.com/news/press-release/press-release-detail/us-fda-grants-full-approval-pfizers-braftovi-combination"
+  },
+  {
+   "name": "Encorafenib, Cetuximab, and mFOLFOX6 in BRAF-Mutated Colorectal Cancer, N Engl J Med 392:2425",
+   "date": "2025.05.30",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40444708"
+  },
+  {
+   "name": "CheckMate 8HW final results, Ann Oncol (PMID 42926106)",
+   "date": "2026.10.24",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42926106"
+  },
+  {
+   "name": "KEYNOTE-177 final analysis, Lancet Oncol (PMID 35427471) and NEJM (PMID 33264544)",
+   "date": "2022.04.12",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=36369901,35427471,33264544"
+  },
+  {
+   "name": "PARADIGM ctDNA biomarker analysis, Nat Med (PMID 38347302)",
+   "date": "2024.02.12",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40080361,38347302,33539032"
+  },
+  {
+   "name": "CodeBreaK 101 sotorasib + panitumumab + FOLFIRI, ESMO Open (PMID 42617424)",
+   "date": "2026.08.19",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42987844,42617424,42611092,42428178"
+  },
+  {
+   "name": "ClinicalTrials.gov: CodeBreaK 301 (NCT06252649)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06252649"
+  },
+  {
+   "name": "ClinicalTrials.gov: OrigAMI-2 amivantamab first-line (NCT06662786)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06662786"
+  },
+  {
+   "name": "ClinicalTrials.gov: petosemtamab LiGeR-CRC1 (NCT07702032)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07702032"
+  },
+  {
+   "name": "ClinicalTrials.gov: first-line mCRC Phase 3 landscape query",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=colorectal+cancer&query.term=first-line+metastatic&filter.advanced=AREA[Phase]PHASE3&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov: PF-08634404 trials",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=PF-08634404&pageSize=15"
+  },
+  {
+   "name": "ClinicalTrials.gov: pumitamig colorectal trials",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=pumitamig+OR+BNT327&query.cond=colorectal&pageSize=10"
+  },
+  {
+   "name": "ClinicalTrials.gov: zoldonrasib trials",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=zoldonrasib&pageSize=10"
+  },
+  {
+   "name": "ClinicalTrials.gov: KRAS G12D colorectal trials",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=colorectal&query.term=G12D&pageSize=20"
+  },
+  {
+   "name": "Revolution Medicines Q3 2026 results",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-reports-third-quarter-2026-financial-results-i7oe494slqyu.html"
+  },
+  {
+   "name": "Summit Therapeutics: update on ivonescimab BLA (complete response letter)",
+   "date": "2026.11.15",
+   "url": "https://www.stocktitan.net/news/SMMT/summit-therapeutics-provides-update-regarding-ivonescimab-biologics-js92aruwk5qr.html"
+  },
+  {
+   "name": "Exelixis: STELLAR-303 update and NDA acceptance",
+   "date": "2026.06.22",
+   "url": "https://www.stocktitan.net/news/EXEL/exelixis-provides-update-on-the-phase-3-stellar-303-trial-evaluating-xsy6a8aosqa2.html"
+  },
+  {
+   "name": "Exelixis Q3 2026 results (PDUFA extended to 3 Mar 2027)",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/EXEL/exelixis-announces-third-quarter-2026-financial-results-and-provides-2ezm43mcuqof.html"
+  },
+  {
+   "name": "Amgen Q3 2026 results (Vectibix, Lumakras sales)",
+   "date": "2026.11.03",
+   "url": "https://www.stocktitan.net/news/AMGN/amgen-reports-third-quarter-2026-financial-fa0bllbsq9fh.html"
+  },
+  {
+   "name": "Roche full-year 2025 results (Avastin CHF 973m)",
+   "date": "2026.01.29",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-01-29"
+  },
+  {
+   "name": "Merck KGaA 2025 annual report, Healthcare (Erbitux EUR 1,176m)",
+   "date": "2026.03.05",
+   "url": "https://reports.emdgroup.com/en/annualreport/2025/management-report/report-on-economic-position/course-of-business-and-economic-position/healthcare.html"
+  },
+  {
+   "name": "Wikipedia: pembrolizumab (Keytruda 2024 sales, June 2020 approval)",
+   "date": "",
+   "url": "https://en.wikipedia.org/wiki/Pembrolizumab"
+  },
+  {
+   "name": "Wikipedia: nivolumab (April 2025 colorectal approval)",
+   "date": "",
+   "url": "https://en.wikipedia.org/wiki/Nivolumab"
+  }
+ ],
+ "researchNotes": "Tracked-drug figures follow the 25 Nov 2026 company record; nothing found contradicted them. Not verified from primary sources (written from memory): bevacizumab AVF2107g, cetuximab CRYSTAL, panitumumab PRIME and PARADIGM headline numbers and boxed-warning status; cetuximab and panitumumab approval dates; sotorasib January 2025 approval date; CheckMate 8HW first-line median PFS and ORR (only hazard ratios confirmed); Opdivo 2024 sales (about $9.3 billion); US and global incidence and mutation frequencies. Sales conversions are approximate: Avastin CHF 973m at about 1.2 USD per CHF, Erbitux EUR 1,176m at about 1.13 USD per EUR; Braftovi/Mektovi $716 million is a third-party figure that could not be matched to a Pfizer table; Vectibix and Lumakras are Q3 2026 annualised and cover all indications. I could not confirm the Opdivo and Keytruda colorectal sales split, which are small. No metric 2 (tolerability) is given because adverse-event definitions differ too much across trials. Competitors left out of the table: zanzalintinib (Exelixis; STELLAR-303 is previously treated, FDA decision 3 Mar 2027, so not first line); adagrasib + cetuximab (accelerated approval, KRYSTAL-10 reported no PFS or OS benefit over chemotherapy per a 2026 review); calderasib (Merck, KANDLELIT-012 first-line G12C Phase 3, n=477, completion Mar 2029); petosemtamab (Genmab, LiGeR-CRC1, started Aug 2026, completion Jul 2029); INCA33890 (Incyte, n=700, Dec 2028); Alterome ALTA3263, Erasca ERAS-0015, Astellas ASP3082 and Genentech GDC-7035 (Phase 1 or 2, no comparable data). Chinese programs not listed individually include cadonilimab and QL1706. Note: ClinicalTrials.gov lists a Phase 1/2 study of RAS(ON) inhibitors with ivonescimab (NCT07397338) including colorectal cancer, which would be a potential combination across the two tracked assets. This record covers 12 drugs from 11 companies and lists the rest above.",
+ "_verified": false,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": false,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "onvansertib (PLK1 inhibitor) + FOLFIRI/bevacizumab",
+    "company": "Cardiff Oncology",
+    "stage": "Phase 2 randomized (CRDF-004, NCT06106308, n=110, 6 arms, first-line KRAS/NRAS-mutant mCRC; Fast Track 16 Nov 2026; Phase 3 planned)",
+    "why": "Median PFS 'not reached' in the 30 mg arm, so there is no number to file; control arms reported only as a combined 'approximately 11 months' (not a drug value). Available figures: ORR 72.2% vs 42.1%, PFS HR 0.55 by blinded review vs FOLFIRI/bev."
+   },
+   {
+    "drug": "INCA33890 (TGFbR2xPD-1 bispecific) + FOLFOX/bevacizumab",
+    "company": "Incyte",
+    "stage": "Phase 1 (INCA33890-101, NCT05836324) first-line MSS cohort, n=42 efficacy-evaluable; Phase 3 NEXERA-303 planned",
+    "why": "Median PFS not reported; only the 6-month PFS rate (81.4%, 5.6 months median follow-up) and ORR 71.4% are given, a different endpoint."
+   },
+   {
+    "drug": "ivonescimab + mFOLFOX6 (already in class table)",
+    "company": "Summit Therapeutics / Akeso",
+    "stage": "Phase 2 AK112-206 extension (n=49) now in Phase 3 HARMONi-GI3",
+    "why": "Only the 9-month PFS rate (76.1%) is public in the class record; no median PFS found in pages opened, so no value filed."
+   },
+   {
+    "drug": "amivantamab monotherapy (already in class table)",
+    "company": "Johnson & Johnson",
+    "stage": "Phase 1b/2 OrigAMI-1, n=94",
+    "why": "Median PFS 3.7-5.7 months but in chemorefractory disease, not first-line; different population, so not filed under a first-line metric."
+   },
+   {
+    "drug": "SSGJ-707 (PF-08634404, already in class table) + XELOX/mFOLFOX6",
+    "company": "Sunshine Guojian / Pfizer",
+    "stage": "Phase 2 (NCT06493760, n=130 planned, recruiting)",
+    "why": "No results posted; primary endpoint ORR; no median PFS reported."
+   }
+  ],
+  "dropped": [],
+  "notes": "The class record already has a benchmark (median PFS in months, absolute; bevacizumab 10.6), so no newMetric was set; the 15% threshold would be about 9.0 months. I searched PubMed, ClinicalTrials.gov, Stock Titan and one web search for unapproved Phase 2 first-line mCRC drugs with a reported median PFS. None qualified: the best randomized candidate, onvansertib (CRDF-004), reports median PFS as 'not reached' in its 30 mg arm, and the other candidates (INCA33890, ivonescimab, SSGJ-707) report PFS rates, ORR or nothing. First-line Phase 2 papers that did give a median PFS (RECAST ramucirumab 10.5-11.5 months; NIVACOR nivolumab 10.1 months) involve approved drugs and were excluded; 2026 CRDF-004 numbers beyond ORR and hazard ratios, and ivonescimab's median PFS, would need the full ASCO 2026 abstract or poster, which I did not open (secondary news summaries only)."
+ }
+}

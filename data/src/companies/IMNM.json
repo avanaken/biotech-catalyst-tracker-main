@@ -1,0 +1,716 @@
+{
+ "ticker": "IMNM",
+ "name": "Immunome, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Bothell, Washington",
+ "website": "https://immunome.com",
+ "status": "independent",
+ "statusNote": "Independent and listed on Nasdaq as IMNM. EDGAR filings through 16 Nov 2026 and press releases through 18 Nov 2026 show no merger, acquisition or tender offer. The only recent material agreement is the 2 Oct 2026 Bristol Myers Squibb license amendment that ended all varegacestat royalties and milestones.",
+ "profile": "clinical_stage",
+ "oneLiner": "Immunome is a clinical-stage oncology company with varegacestat, an oral once-daily gamma secretase inhibitor for desmoid tumors under FDA review, plus a Phase 1 pipeline of three antibody-drug conjugates (ADCs) and one radioligand, led by former Seagen chief executive Clay Siegall.",
+ "whyOnList": "The FDA decision on varegacestat is due 28 Apr 2027 after a Phase 3 trial that cut the risk of progression or death by 84% (hazard ratio 0.16), so approval and the first two to three quarters of launch against Ogsiveo fall inside the window. Updated first-in-human data for the ROR1 ADC IM-1021 come at the American Society of Hematology (ASH) meeting on 14 Dec 2026 and test the HC74 payload used in three clinical ADCs. The stock trades at $18.39, 39% below its 52-week high of $30.06, with about $442M of cash and a likely equity raise around approval.",
+ "therapeuticAreas": [
+  "Oncology: desmoid tumors",
+  "Antibody-drug conjugates",
+  "Radioligand therapy"
+ ],
+ "market": {
+  "price": 18.39,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 2171.4,
+  "sharesBasicM": 118.073,
+  "sharesDilutedM": 126.1,
+  "sharesNote": "Basic: 118,072,943 common shares outstanding at 4 Nov 2026 (Q3 2026 10-Q cover), which is the 113,647,456 shares at 30 Sep 2026 plus 4,425,487 shares issued to Bristol Myers Squibb on 2 Oct 2026 (registered for resale on 9 Nov 2026). Diluted adds about 7.0M shares for options by the treasury method (19,360,956 options at a $12.88 average strike; the 4.3M granted in 2026 at $22.11 are out of the money and the other 15.0M average about $10.23) and 1,074,200 unvested restricted stock units. No pre-funded warrants, warrants or convertibles. Cash is the $461.6M reported at 30 Sep 2026 less the $20.0M paid to Bristol Myers Squibb on 2 Oct 2026. No financing has closed since quarter end; no shares were sold in 2026 under the at-the-market facility, which has $134.1M of capacity left (new prospectus filed 9 Nov 2026). Finviz shows 113.65M shares, which predates the October issuance.",
+  "cashUSDm": 441.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No convertible notes, term loans or royalty financings. Operating lease liabilities of about $11.4M are excluded.",
+  "quarterlyOpexUSDm": 90.4,
+  "runwayGuidance": "Management expects its current cash position to fund operations into 2028 (Q3 2026 release, 9 Nov 2026). The 10-Q says cash is sufficient for at least 12 months and that additional financing will be needed for operations and the varegacestat launch.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 35.13,
+  "analystRatingSummary": "17 analysts: 13 Strong Buy, 3 Buy, 1 Hold; mean target $35.13, median $36, range $23 to $40 per stockanalysis.com, 25 Nov 2026 (Finviz shows $35.50)"
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. Immunome holds no royalty interests, listed equity stakes or priority review vouchers. The AbbVie discovery collaboration produces no further revenue (FY2025 10-K).",
+ "thesis": {
+  "bull": [
+   "The FDA approves varegacestat on or before 28 Apr 2027 with a label comparable to Ogsiveo and no boxed warning.",
+   "Once-daily dosing, a 56% response rate and pain relief by week 4 let varegacestat take more than half of new gamma secretase inhibitor starts and expand a class that reaches only about 10% of the roughly 11,000 actively managed US patients.",
+   "The October 2026 buyout of Bristol Myers Squibb royalties (previously high single digit to low teens) leaves the drug royalty-free, lifting long-run margins.",
+   "IM-1021 holds a response rate above 50% with durable complete responses at ASH, supporting the HC74 payload used in three clinical ADCs.",
+   "Management that built Seagen executes a first launch well and attracts partner or acquirer interest in the ADC platform."
+  ],
+  "bear": [
+   "Uptake is slow: Ogsiveo has a head start of more than three years, 80% of RINGSIDE patients needed dose reductions, 20% discontinued for adverse events, and ovarian toxicity hit 56% of premenopausal women.",
+   "The desmoid market is small; Ogsiveo sold $172M in 2024 and a two-player market may cap varegacestat well under $500M.",
+   "Cash of about $442M against a quarterly net loss of $86M and a launch build means an equity raise in 2027, probably near approval; 4.4M Bristol Myers Squibb shares are also registered for resale.",
+   "IM-1021 enters a crowded lymphoma field behind Merck's zilovertamab vedotin, and Grade 3 or higher neutropenia of 44% may limit dose and combinations.",
+   "The FDA issues a complete response letter over manufacturing, inspections or dose justification, delaying launch by a year."
+  ],
+  "keyDebate": "Can a second gamma secretase inhibitor with better cross-trial efficacy but heavy dose reductions grow the desmoid tumor market enough to support a $2.2B valuation, or does the stock depend on unproven Phase 1 ADCs?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-14",
+   "windowEnd": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "certainty": "fixed",
+   "event": "IM-1021 first-in-human Phase 1 data in B-cell lymphoma, ASH poster 5457 (6:00 to 8:00 pm), with a dataset updated beyond the 26 Jun 2026 abstract cutoff",
+   "assetId": "im-1021-b-cell-lymphoma",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Response rate stays at or above 50% in more than 25 evaluable lymphoma patients, complete responses persist beyond 6 months, neutropenia is manageable without febrile events or treatment deaths, and a recommended dose range is clear.",
+   "sourceUrl": "https://www.stocktitan.net/news/IMNM/immunome-to-present-initial-first-in-human-clinical-data-for-im-1021-cf2y2h3k7itd.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year-end 2026",
+   "certainty": "guided",
+   "event": "IM-1340 Phase 1 initiation (first patient dosed), the company's fifth program in clinical development and third clinical ADC",
+   "assetId": "im-1340-solid-tumors",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patient dosed by 31 Dec 2026; ClinicalTrials.gov already lists NCT07890246 as recruiting.",
+   "sourceUrl": "https://investors.immunome.com/immunome-reports-third-quarter-2026-financial-results-and-provides-business-update/"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Late 2026",
+   "certainty": "guided",
+   "event": "Investigational new drug (IND) submission for IM-1335, a preclinical solid tumor ADC",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "IND filed by year-end and cleared within 30 days.",
+   "sourceUrl": "https://investors.immunome.com/immunome-reports-third-quarter-2026-financial-results-and-provides-business-update/"
+  },
+  {
+   "date": "2027-03-05",
+   "windowEnd": "2027-03-20",
+   "dateLabel": "Early to mid Mar 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results with 2027 spending outlook, launch readiness and financing signals",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Runway guidance holds into 2028, no FDA review issues disclosed, and launch infrastructure confirmed complete.",
+   "sourceUrl": "https://investors.immunome.com/immunome-reports-third-quarter-2026-financial-results-and-provides-business-update/"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Start of varegacestat clinical trial in Japan",
+   "assetId": "varegacestat-desmoid-tumors",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Japan study starts on schedule, supporting a filing there later in the decade.",
+   "sourceUrl": "https://investors.immunome.com/wp-content/uploads/2026/11/Immunome-Investor-Presentation-November-2026.pdf"
+  },
+  {
+   "date": "2027-04-28",
+   "windowEnd": "2027-04-28",
+   "dateLabel": "28 Apr 2027",
+   "certainty": "fixed",
+   "event": "FDA decision (Prescription Drug User Fee Act, PDUFA, target action date) on the varegacestat new drug application for adults with desmoid tumors",
+   "assetId": "varegacestat-desmoid-tumors",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "Approval on time for adults with progressing desmoid tumors, once-daily dosing, no boxed warning, and ovarian toxicity language no worse than the Ogsiveo label.",
+   "sourceUrl": "https://investors.immunome.com/immunome-announces-u-s-fda-acceptance-of-new-drug-application-for-varegacestat-for-the-treatment-of-adults-with-desmoid-tumors/"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "Q2 to Q3 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "US commercial launch of varegacestat, with price disclosure",
+   "assetId": "varegacestat-desmoid-tumors",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Product available within 6 weeks of approval, list price at or near Ogsiveo, and early payer coverage without step edits through Ogsiveo.",
+   "sourceUrl": "https://investors.immunome.com/wp-content/uploads/2026/11/Immunome-Investor-Presentation-November-2026.pdf"
+  },
+  {
+   "date": "2027-08-10",
+   "windowEnd": "2027-08-15",
+   "dateLabel": "Aug 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: first partial-quarter varegacestat sales and early launch metrics",
+   "assetId": "varegacestat-desmoid-tumors",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Initial stocking sales plus disclosure of patient starts and prescriber breadth across the roughly 85 sarcoma centers.",
+   "sourceUrl": "https://investors.immunome.com/wp-content/uploads/2026/11/Immunome-Investor-Presentation-November-2026.pdf"
+  },
+  {
+   "date": "2027-11-09",
+   "windowEnd": "2027-11-15",
+   "dateLabel": "Nov 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: first full quarter of varegacestat sales",
+   "assetId": "varegacestat-desmoid-tumors",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Net sales above $20M for the quarter, consistent with the roughly $50M 2027 revenue consensus, with a majority of starts from patients new to gamma secretase inhibitors.",
+   "sourceUrl": "https://stockanalysis.com/stocks/imnm/forecast/"
+  },
+  {
+   "date": "2027-12-11",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "IM-1021 expansion-cohort data, recommended dose and registration plan (no company guidance; inferred from the trial design and a May 2028 primary completion date)",
+   "assetId": "im-1021-b-cell-lymphoma",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Randomized dose-expansion data in diffuse large B-cell lymphoma showing a complete response rate above 30% with median duration beyond 6 months, and FDA alignment on a pivotal design.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06823167"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027 to Q1 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "European Medicines Agency committee (CHMP) opinion on the varegacestat marketing application validated in October 2026",
+   "assetId": "varegacestat-desmoid-tumors",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Positive opinion for adults with progressing desmoid tumors, plus clarity on whether Immunome sells directly or partners in Europe.",
+   "sourceUrl": "https://www.stocktitan.net/news/IMNM/immunome-announces-ema-validation-of-marketing-authorization-59nvuhiawjom.html"
+  },
+  {
+   "date": "2028-03-02",
+   "windowEnd": "2028-03-15",
+   "dateLabel": "Early Mar 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Full-year 2027 results: Q4 2027 varegacestat sales and first 2028 outlook",
+   "assetId": "varegacestat-desmoid-tumors",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Sequential sales growth above 40% and evidence that the gamma secretase inhibitor class is growing, not just splitting Ogsiveo's base.",
+   "sourceUrl": "https://investors.immunome.com/immunome-reports-third-quarter-2026-financial-results-and-provides-business-update/"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q1 to Q2 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "European Commission decision on varegacestat, about two months after a positive CHMP opinion",
+   "assetId": "varegacestat-desmoid-tumors",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "EU marketing authorization granted with orphan exclusivity maintained.",
+   "sourceUrl": "https://www.stocktitan.net/news/IMNM/immunome-announces-ema-validation-of-marketing-authorization-59nvuhiawjom.html"
+  },
+  {
+   "date": "2028-04-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "First Phase 1 data for IM-1617 in solid tumors (no company guidance; inferred from first dosing in June 2026 and the 21-month gap seen with IM-1021)",
+   "assetId": "im-1617-solid-tumors",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "Confirmed responses in at least one of colorectal, lung or breast cancer at tolerable doses, with no interstitial lung disease signal.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.spons=Immunome&pageSize=20"
+  },
+  {
+   "date": "2028-05-11",
+   "windowEnd": "2028-05-15",
+   "dateLabel": "May 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2028 results: third full quarter of varegacestat sales",
+   "assetId": "varegacestat-desmoid-tumors",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Annualized run-rate above $150M and persistence data showing patients stay on therapy after dose reductions.",
+   "sourceUrl": "https://investors.immunome.com/immunome-reports-third-quarter-2026-financial-results-and-provides-business-update/"
+  }
+ ],
+ "assets": [
+  {
+   "id": "varegacestat-desmoid-tumors",
+   "drug": "varegacestat",
+   "brand": "",
+   "codes": "AL102 (earlier Bristol Myers Squibb code BMS-986115, unverified this session)",
+   "indication": "Adults with progressing desmoid tumors",
+   "modality": "small molecule",
+   "target": "Gamma secretase (Notch pathway)",
+   "mechanism": "Oral once-daily inhibitor of gamma secretase, which blocks Notch signaling that drives desmoid tumor growth.",
+   "stage": "Filed",
+   "stageDetail": "New drug application (NDA) submitted 29 Apr 2026 and accepted 8 Jul 2026 with a PDUFA target action date of 28 Apr 2027; the 12-month clock implies standard review. European marketing application submitted and validated in October 2026; Japan trial planned to start in H1 2027.",
+   "designations": "Orphan Drug (FDA November 2023; European Medicines Agency July 2025); FDA Fast Track for progressing desmoid tumors (FY2025 10-K)",
+   "rights": "Immunome owns worldwide rights, acquired from Ayala Pharmaceuticals in March 2024. On 2 Oct 2026 Bristol Myers Squibb assigned the patents and waived all royalties and milestones for $20.0M cash plus 4,425,487 shares. Up to $27.5M in regulatory and commercial milestones remain payable to Ayala.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "Wholly owned rare oncology drug, guide range 55-70. No royalties owed after the Bristol Myers Squibb buyout; Ayala is owed milestones only. 65% on US sales (about 75% of the total) and about 52% on ex-US sales through distributors or a partner (about 25%): 0.75 x 65 + 0.25 x 52 = 62.",
+   "peakSalesUSDm": 650,
+   "peakSalesBasis": "No published consensus peak found (stockanalysis.com shows only 2027 revenue consensus of $50.6M). Bottom-up: about 11,000 actively managed US patients (company deck), share on a gamma secretase inhibitor rising from about 10% today to about 30% (3,300 patients), varegacestat share 55% (about 1,800 patients) at about $270K net per year gives about $490M US; ex-US adds about $160M at lower prices. Cross-check: Ogsiveo sold $172.0M in 2024, its first full year ($61.5M in Q4 2024); tripling class penetration is an assumption, so $500M to $800M is the plausible range.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.5,
+   "yearsToPeak": 5,
+   "loeYear": 2038,
+   "loeBasis": "US composition-of-matter patent expires in 2038 including 5 years of expected patent term extension (FY2025 10-K). Orphan exclusivity would run 7 years from approval to 2034.",
+   "remainingDevCostUSDm": 25,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 90,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed-stage base rate is about 90%. RINGSIDE hit the primary endpoint and all alpha-controlled secondary endpoints at p<0.0001 using the 1.2 mg once-daily dose selected in the published Phase 2 part, and the same class won approval for Ogsiveo in 2023 on one placebo-controlled trial. Held at 90, not higher, because 80% of patients needed dose reductions, the 12-month clock implies standard review, Immunome has no prior approvals, and the company has not said whether an advisory committee is planned.",
+   "keyTrial": "RINGSIDE Part B (NCT04871282): Phase 3, n=156, randomized 1:1, double-blind, varegacestat 1.2 mg once daily (n=79) versus placebo (n=77) in desmoid tumors that progressed within 12 months; primary endpoint progression-free survival by blinded independent central review.",
+   "efficacy": "Progression-free survival hazard ratio 0.16 (95% CI 0.071 to 0.375; p<0.0001). Confirmed objective response rate 56% versus 9% (p<0.0001), median time to response 8.2 months; worst pain at week 12 improved by 2.42 points versus placebo (p<0.0001), with a difference above 2 points from week 4. Median best tumor volume change was -83% versus +11% (exploratory).",
+   "safety": "Grade 3 or higher adverse events 57% versus 17%; diarrhea 82% (Grade 3 or higher 10%), fatigue 44%, rash 43%, nausea 35%, hypophosphatemia 34%. Dose reductions 80% versus 9% and discontinuation for adverse events 20% versus 7%, over median exposure of 20.3 versus 11.1 months. Ovarian toxicity in 20 of 36 premenopausal women (56%), resolved in 11 of 20 at the ASCO cutoff, with no discontinuations for it; no deaths on study and no clinical hold disclosed.",
+   "evidenceGaps": "No head-to-head data against nirogacestat. Median progression-free survival, duration of response and complete response rate are not disclosed, and the Phase 3 paper is not yet published (the Phase 2 dose-finding part appeared in the Journal of Clinical Oncology in October 2026). The 80% dose-reduction rate raises the question of the labeled dose, and a relative bioavailability and bioequivalence study of three test formulations (NCT07610005) runs to May 2027 for an undisclosed purpose.",
+   "nextCatalyst": "FDA decision on 28 Apr 2027 (PDUFA target action date).",
+   "competition": "Ogsiveo (nirogacestat, Merck KGaA after its July 2025 purchase of SpringWorks) has been approved in the US since November 2023 and in the EU since 18 Aug 2025, dosed twice daily; its label shows a hazard ratio of 0.29, a 41% response rate, 42% dose reductions, 20% discontinuations and ovarian toxicity in 75% of women of reproductive potential. Varegacestat looks better on cross-trial efficacy and convenience but had more dose reductions (80%). Earlier-stage rivals are Parabilis's zolucatetide (Phase 1/2 that lists desmoid tumors; a Phase 3 plan is unverified) and Elpiscience's ES014 (Phase 2, 50 patients, primary completion January 2028).",
+   "categoryName": "Desmoid tumors: gamma secretase inhibitors and systemic therapy",
+   "categoryArea": "Oncology",
+   "categoryComparators": "nirogacestat/Ogsiveo (Merck KGaA, SpringWorks), zolucatetide/FOG-001 (Parabilis Medicines), ES014 (Elpiscience), tegavivint (Iterion; Children's Oncology Group trial), sorafenib (Bayer, off-label), pazopanib (Novartis, off-label), pegylated liposomal doxorubicin (off-label)",
+   "risks": [
+    "Slow uptake against Ogsiveo's head start of more than three years in a market of about 11,000 US patients",
+    "Label: ovarian toxicity warnings and dose-modification language after 80% dose reductions",
+    "Complete response letter for manufacturing or inspection reasons",
+    "Treatment breaks after 1.5 to 2 years limit patients on drug at any time"
+   ],
+   "sources": [
+    {
+     "name": "Immunome Q3 2026 Form 10-Q",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526453597/imnm-20260930.htm"
+    },
+    {
+     "name": "Immunome press release: detailed Phase 3 RINGSIDE data at ASCO 2026",
+     "date": "2026.05.30",
+     "url": "https://investors.immunome.com/immunome-announces-detailed-phase-3-ringside-data-for-varegacestat-in-adults-with-progressing-desmoid-tumors-at-the-2026-asco-annual-meeting/"
+    },
+    {
+     "name": "Immunome press release: FDA acceptance of varegacestat NDA",
+     "date": "2026.07.08",
+     "url": "https://investors.immunome.com/immunome-announces-u-s-fda-acceptance-of-new-drug-application-for-varegacestat-for-the-treatment-of-adults-with-desmoid-tumors/"
+    },
+    {
+     "name": "Immunome press release: EMA validation of varegacestat MAA",
+     "date": "2026.10.30",
+     "url": "https://www.stocktitan.net/news/IMNM/immunome-announces-ema-validation-of-marketing-authorization-59nvuhiawjom.html"
+    },
+    {
+     "name": "Immunome press release: additional varegacestat data at ESMO 2026",
+     "date": "2026.10.26",
+     "url": "https://www.stocktitan.net/news/IMNM/immunome-presents-additional-clinical-data-for-varegacestat-in-zgzqrdpad4mm.html"
+    },
+    {
+     "name": "Immunome Form 8-K: Amendment No. 4 to BMS license and stock issuance",
+     "date": "2026.10.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526413217/d114908d8k.htm"
+    },
+    {
+     "name": "Immunome corporate presentation, November 2026 (day not stated)",
+     "date": "2026.11.01",
+     "url": "https://investors.immunome.com/wp-content/uploads/2026/11/Immunome-Investor-Presentation-November-2026.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04871282 (RINGSIDE)",
+     "date": "2026.11.24",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT04871282"
+    },
+    {
+     "name": "PubMed 42848980: RINGSIDE Phase II dose-finding trial of varegacestat, J Clin Oncol",
+     "date": "2026.10.08",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=42848980"
+    },
+    {
+     "name": "DailyMed: Ogsiveo (nirogacestat) prescribing information",
+     "date": "2026.09.02",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ogsiveo"
+    },
+    {
+     "name": "Immunome FY2025 Form 10-K (patent expiry, designations, Ayala and BMS terms)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526088172/imnm-20251231.htm"
+    },
+    {
+     "name": "SpringWorks Q4 and full-year 2024 results (Ogsiveo sales)",
+     "date": "2025.02.20",
+     "url": "https://www.stocktitan.net/news/SWTX/spring-works-therapeutics-reports-fourth-quarter-and-full-year-2024-v5shhrvp7pt2.html"
+    },
+    {
+     "name": "ClinicalTrials.gov: active desmoid tumor studies (retrieved 25 Nov 2026)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=desmoid&filter.overallStatus=RECRUITING,NOT_YET_RECRUITING,ACTIVE_NOT_RECRUITING&pageSize=40&fields=NCTId,BriefTitle,OverallStatus,Phase,LeadSponsorName,InterventionName,PrimaryCompletionDate,EnrollmentCount,StartDate"
+    }
+   ]
+  },
+  {
+   "id": "im-1021-b-cell-lymphoma",
+   "drug": "IM-1021",
+   "brand": "",
+   "codes": "IM-1021",
+   "indication": "Relapsed or refractory B-cell non-Hodgkin lymphoma (diffuse large B-cell, mantle cell, follicular)",
+   "modality": "antibody-drug conjugate",
+   "target": "ROR1",
+   "mechanism": "Antibody against ROR1 linked to HC74, Immunome's proprietary topoisomerase 1 inhibitor payload designed to resist drug efflux pumps and kill neighboring tumor cells.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 dose escalation and optimization ongoing since February 2025 (NCT06823167; 190 planned, 25 sites in 5 countries, primary completion May 2028). As of 26 Jun 2026, 35 patients were treated, 25 with B-cell lymphoma; updated data are due at ASH on 14 Dec 2026.",
+   "designations": "None disclosed",
+   "rights": "Immunome owns worldwide rights after buying the ROR1 ADC assets from Zentalis on 25 Oct 2024, which ended all milestone and royalty obligations.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "Wholly owned oncology biologic, guide range 55-65; 58 reflects ADC manufacturing cost and a hematology sales force. No royalties owed after the Zentalis asset purchase.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "Analyst estimate, no consensus found. The company deck cites about 49,000 treated US diffuse large B-cell lymphoma patients across all lines, roughly a third (about 16,000) in second line or later; a 12% share at about $200K per course gives about $390M US, and mantle cell, follicular and ex-US sales add about $360M. Assumes it follows Merck's zilovertamab vedotin to market.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 5,
+   "loeYear": 2043.5,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed 2031 approval; patents or applications, if issued, expire in 2045 (FY2025 10-K).",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 8,
+   "posRationale": "Oncology Phase 1 base rate is about 5-8%. Raised to 15 because ROR1 is clinically validated in lymphoma by Merck's zilovertamab vedotin (now in Phase 3) and IM-1021 showed a 64% response rate in 11 heavily pretreated diffuse large B-cell patients, against 28% (29 of 103) for zilovertamab vedotin alone at 2.5 mg/kg in Merck's Phase 2. Held down by small numbers, no durability data, 44% Grade 3 or higher neutropenia and a field crowded with bispecifics and cell therapy.",
+   "keyTrial": "IM-1021-101 (NCT06823167): Phase 1, open-label, n=190 planned, dose escalation in B-cell lymphoma and solid tumors followed by up to three indication-specific expansion cohorts randomized 1:1 between two dose regimens; no comparator.",
+   "efficacy": "Abstract cutoff 26 Jun 2026: objective response rate 53% (10 of 19 evaluable B-cell lymphoma patients; 5 complete, 5 partial) and 64% in diffuse large B-cell lymphoma (7 of 11; 3 complete, 4 partial), after a median of four prior lines. Responses occurred at all three dose levels tested.",
+   "safety": "Among 25 lymphoma patients, 92% had treatment-emergent adverse events and 52% had Grade 3 or higher events, most commonly neutropenia (44%); no Grade 5 events. Interstitial lung disease, febrile neutropenia and discontinuation rates are not disclosed.",
+   "evidenceGaps": "No duration of response, no dose-response detail, no solid tumor data and no recommended dose. Fewer than 20 evaluable patients, and no clinical comparison with zilovertamab vedotin beyond cross-trial response rates.",
+   "nextCatalyst": "Updated Phase 1 lymphoma data at ASH, 14 Dec 2026.",
+   "competition": "Merck's zilovertamab vedotin targets ROR1 with a vedotin payload and is in a Phase 2/3 trial in relapsed diffuse large B-cell lymphoma (primary completion September 2027) and a 1,046-patient first-line Phase 3 (primary completion July 2029); CStone's CS5001 has Phase 1 lymphoma data. Approved later-line options include Polivy, Zynlonta, the bispecifics Columvi and Epkinly, and CAR-T. IM-1021 needs a higher complete response rate or better tolerability than zilovertamab vedotin to matter.",
+   "categoryName": "Relapsed or refractory B-cell lymphoma: antibody-drug conjugates",
+   "categoryArea": "Oncology",
+   "categoryComparators": "zilovertamab vedotin (Merck), CS5001 (CStone), polatuzumab vedotin/Polivy (Roche), loncastuximab tesirine/Zynlonta (ADC Therapeutics), brentuximab vedotin/Adcetris (Pfizer), glofitamab/Columvi (Roche), epcoritamab/Epkinly (AbbVie, Genmab), tafasitamab/Monjuvi (Incyte)",
+   "risks": [
+    "Responses prove short-lived once follow-up matures",
+    "Neutropenia limits dose intensity and combination use",
+    "Zilovertamab vedotin reaches market three to four years earlier on the same target",
+    "Solid tumor activity never appears, shrinking the opportunity"
+   ],
+   "sources": [
+    {
+     "name": "Immunome press release: IM-1021 initial data to be presented at ASH 2026",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/IMNM/immunome-to-present-initial-first-in-human-clinical-data-for-im-1021-cf2y2h3k7itd.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06823167 (IM-1021-101)",
+     "date": "2026.11.23",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06823167"
+    },
+    {
+     "name": "ClinicalTrials.gov: zilovertamab vedotin studies (retrieved 25 Nov 2026)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=zilovertamab%20vedotin&pageSize=20"
+    },
+    {
+     "name": "Immunome corporate presentation, November 2026 (day not stated)",
+     "date": "2026.11.01",
+     "url": "https://investors.immunome.com/wp-content/uploads/2026/11/Immunome-Investor-Presentation-November-2026.pdf"
+    },
+    {
+     "name": "Immunome FY2025 Form 10-K (zilovertamab vedotin Phase 2 results, CS5001, patents)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526088172/imnm-20251231.htm"
+    },
+    {
+     "name": "Immunome Q3 2026 Form 10-Q (Zentalis purchase, IM-1021 data)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526453597/imnm-20260930.htm"
+    }
+   ]
+  },
+  {
+   "id": "im-1617-solid-tumors",
+   "drug": "IM-1617",
+   "brand": "",
+   "codes": "IM-1617",
+   "indication": "Advanced solid tumors (colorectal, non-small cell lung, breast; the trial also lists esophageal and gastric cancer)",
+   "modality": "antibody-drug conjugate",
+   "target": "Undisclosed receptor tyrosine kinase",
+   "mechanism": "ADC against an undisclosed receptor tyrosine kinase that promotes tumor survival and immune exclusion, carrying the HC74 topoisomerase 1 inhibitor payload.",
+   "stage": "Phase 1",
+   "stageDetail": "First patient dosed June 2026 in a 200-patient Phase 1 (NCT07578571, primary completion January 2029); no clinical data yet.",
+   "designations": "None disclosed",
+   "rights": "Immunome owns worldwide rights and describes the antibody as proprietary. No program-specific license or royalty is itemized in filings.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "Wholly owned oncology biologic, guide range 55-65; 58 assumed. No program-specific royalty disclosed.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Analyst estimate, unsupported by clinical data: the target shows moderate to high expression in more than 70% of tumors in major indications (company deck), so one later-line approval in colorectal or lung cancer with follow-on indications could reach about $1.5B, in line with second-tier solid tumor ADCs.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044.5,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed 2032 approval; patent applications expire in 2045 absent extensions (FY2025 10-K).",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 5,
+   "posRationale": "Oncology Phase 1 base rate is about 5%. A first-in-class target with no human data earns no uplift; one point added because the HC74 payload has shown responses in the clinic through IM-1021.",
+   "keyTrial": "NCT07578571: Phase 1, open-label, n=200 planned, dose escalation and expansion in advanced solid tumors; no comparator.",
+   "efficacy": "No clinical data. In a triple-negative breast cancer xenograft a single 2.5 mg/kg dose outperformed several benchmark ADCs, and the drug was active in a lung model with primary resistance to datopotamab deruxtecan (company deck).",
+   "safety": "No clinical safety data disclosed. The highest non-severely toxic dose in monkeys was 40 mg/kg (FY2025 10-K).",
+   "evidenceGaps": "Target identity is undisclosed, and there is no human pharmacology, efficacy or safety data.",
+   "nextCatalyst": "First Phase 1 data, estimated H1 2028 (no company guidance).",
+   "competition": "Topoisomerase 1 ADCs against TROP2, HER2, HER3, B7-H3 and c-Met from AstraZeneca, Daiichi Sankyo, Merck, Gilead, AbbVie and Bristol Myers Squibb dominate these tumor types. IM-1617's case rests on a novel target and a payload that resists efflux pumps, both unproven in patients.",
+   "categoryName": "Solid tumors: novel-target topoisomerase 1 ADCs",
+   "categoryArea": "Oncology",
+   "categoryComparators": "datopotamab deruxtecan/Datroway (AstraZeneca, Daiichi Sankyo), sacituzumab govitecan/Trodelvy (Gilead), sacituzumab tirumotecan (Merck, Kelun), telisotuzumab adizutecan/ABBV-400 (AbbVie), izalontamab brengitecan (Bristol Myers Squibb, SystImmune), trastuzumab deruxtecan/Enhertu (AstraZeneca, Daiichi Sankyo)",
+   "risks": [
+    "Novel target fails to deliver responses in patients",
+    "Class toxicities such as neutropenia or lung inflammation at active doses",
+    "Funding competes with the varegacestat launch"
+   ],
+   "sources": [
+    {
+     "name": "Immunome Q3 2026 results press release",
+     "date": "2026.11.09",
+     "url": "https://investors.immunome.com/immunome-reports-third-quarter-2026-financial-results-and-provides-business-update/"
+    },
+    {
+     "name": "ClinicalTrials.gov: Immunome-sponsored studies (NCT07578571, updated 3 Nov 2026)",
+     "date": "2026.11.03",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Immunome&pageSize=20"
+    },
+    {
+     "name": "Immunome corporate presentation, November 2026 (day not stated)",
+     "date": "2026.11.01",
+     "url": "https://investors.immunome.com/wp-content/uploads/2026/11/Immunome-Investor-Presentation-November-2026.pdf"
+    },
+    {
+     "name": "Immunome FY2025 Form 10-K (program description, patents)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526088172/imnm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "im-3050-fap-solid-tumors",
+   "drug": "177Lu-IM-3050",
+   "brand": "",
+   "codes": "IM-3050",
+   "indication": "FAP-expressing advanced solid tumors",
+   "modality": "radiopharmaceutical",
+   "target": "Fibroblast activation protein (FAP)",
+   "mechanism": "Small-molecule FAP ligand with an albumin-binding domain that delivers lutetium-177 to cancer-associated fibroblasts in the tumor stroma.",
+   "stage": "Phase 1",
+   "stageDetail": "First patient dosed July 2026 in a 105-patient Phase 1 dose escalation and expansion (NCT07505771, primary completion December 2029); no clinical data yet.",
+   "designations": "None disclosed",
+   "rights": "Immunome holds worldwide rights under an exclusive license from Purdue Research Foundation, assumed through the 2023 Morphimmune merger. Purdue is owed a low single-digit royalty on gross receipts and up to $3.75M in milestones.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Radioligand margins run below other oncology drugs because of isotope supply and just-in-time logistics: 45 assumed, less about 3 points for the low single-digit Purdue royalty (FY2025 10-K) = 42.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Analyst estimate, unsupported by clinical data: FAP is expressed in about 75% of solid tumors (company deck), but no FAP radioligand has shown durable responses; $800M assumes one or two tumor types, about half of Lutathera's scale.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "Patent applications covering IM-3050, if issued, expire in 2045 absent extensions (FY2025 10-K); new chemical entity exclusivity of 5 years would lapse earlier.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 5,
+   "posRationale": "Oncology Phase 1 base rate is about 5%. Radioligands are validated by Lutathera and Pluvicto, but earlier FAP agents washed out of tumors quickly and produced few responses; the albumin binder is meant to fix retention and may add marrow or kidney dose. No adjustment from base.",
+   "keyTrial": "NCT07505771: Phase 1, open-label, n=105 planned, dose escalation and expansion with dosimetry in FAP-expressing advanced solid tumors; no comparator.",
+   "efficacy": "No clinical data. Single doses produced tumor regression in the U87MG mouse model (company deck).",
+   "safety": "No clinical safety data disclosed.",
+   "evidenceGaps": "No human dosimetry, tumor retention, efficacy or safety data. The FY2025 10-K flags third-party FAP ligand patent portfolios (3B Pharmaceuticals, Cornell, Johns Hopkins and others) as a freedom-to-operate risk.",
+   "nextCatalyst": "First dosimetry and safety data, not guided; likely 2028.",
+   "competition": "Clinical-stage FAP radioligands include Novartis's 177Lu-FAP-2286 (Phase 1/2, 222 patients, primary completion December 2027), Eli Lilly's LY4337713 (Phase 1, 340 patients), Philogen's 177Lu-OncoFAP-23 (Phase 1) and Ratio Therapeutics' actinium-225 RTX-2358 (Phase 1); the FY2025 10-K also names Perspective Therapeutics and Sinotau. None has pivotal data, so the class is open but unproven.",
+   "categoryName": "FAP-targeted radioligand therapy",
+   "categoryArea": "Oncology",
+   "categoryComparators": "177Lu-FAP-2286 (Novartis), LY4337713 (Eli Lilly), 177Lu-OncoFAP-23 (Philogen), 225Ac-RTX-2358 (Ratio Therapeutics), 177Lu-ACT319 (Actithera), Pluvicto (Novartis), Lutathera (Novartis)",
+   "risks": [
+    "Short tumor retention, the failure mode of earlier FAP agents",
+    "Marrow and kidney radiation dose from the albumin binder",
+    "Isotope and diagnostic tracer supply",
+    "Third-party FAP patent claims"
+   ],
+   "sources": [
+    {
+     "name": "Immunome Q3 2026 results press release",
+     "date": "2026.11.09",
+     "url": "https://investors.immunome.com/immunome-reports-third-quarter-2026-financial-results-and-provides-business-update/"
+    },
+    {
+     "name": "ClinicalTrials.gov: Immunome-sponsored studies (NCT07505771, updated 7 Oct 2026)",
+     "date": "2026.10.07",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Immunome&pageSize=20"
+    },
+    {
+     "name": "Immunome FY2025 Form 10-K (Purdue license, patent expiry, FAP competitors and patents)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526088172/imnm-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov: active FAP radioligand studies (retrieved 25 Nov 2026)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=FAP%20AND%20(lutetium%20OR%20177Lu%20OR%20225Ac%20OR%20radioligand)&filter.overallStatus=RECRUITING,NOT_YET_RECRUITING,ACTIVE_NOT_RECRUITING&pageSize=40&fields=NCTId,BriefTitle,OverallStatus,Phase,LeadSponsorName,InterventionName,PrimaryCompletionDate,EnrollmentCount"
+    },
+    {
+     "name": "Immunome corporate presentation, November 2026 (day not stated)",
+     "date": "2026.11.01",
+     "url": "https://investors.immunome.com/wp-content/uploads/2026/11/Immunome-Investor-Presentation-November-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "im-1340-solid-tumors",
+   "drug": "IM-1340",
+   "brand": "",
+   "codes": "IM-1340",
+   "indication": "Advanced solid tumors (neuroendocrine neoplasms, small cell and non-small cell lung, colorectal)",
+   "modality": "antibody-drug conjugate",
+   "target": "Undisclosed transport receptor",
+   "mechanism": "ADC against an undisclosed transport receptor expressed in neuroendocrine tumors and other carcinomas, carrying the HC74 topoisomerase 1 inhibitor payload.",
+   "stage": "Phase 1",
+   "stageDetail": "IND cleared September 2026; Phase 1 (NCT07890246, 200 planned, primary completion September 2030) listed as recruiting from November 2026, with first dosing guided by year-end 2026.",
+   "designations": "None disclosed",
+   "rights": "Immunome owns worldwide rights and describes the antibody as proprietary. No program-specific license or royalty is itemized in filings.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "Wholly owned oncology biologic, guide range 55-65; 58 assumed. No program-specific royalty disclosed.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Analyst estimate, unsupported by clinical data: neuroendocrine and small cell lung cancer are mid-sized markets where B7-H3 and DLL3 agents target $1B or more; $1.0B assumes approval in one neuroendocrine setting plus a lung indication.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed 2033 approval; patent applications also expire in 2045 absent extensions (FY2025 10-K).",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 5,
+   "posRationale": "Oncology Phase 1 base rate is about 5%. The company says it knows of no other therapy in development against this target, so there is no class precedent and no human data; no adjustment from base.",
+   "keyTrial": "NCT07890246: Phase 1, open-label, n=200 planned, dose escalation and expansion in advanced solid tumors; no comparator.",
+   "efficacy": "No clinical data. Preclinically, a single 1 mg/kg dose produced regressions in models of neuroendocrine tumors and lung, pancreatic and prostate cancer (FY2025 10-K).",
+   "safety": "No clinical safety data disclosed. The highest non-severely toxic dose in monkeys was 40 mg/kg (FY2025 10-K).",
+   "evidenceGaps": "Target identity is undisclosed, and there is no human data of any kind.",
+   "nextCatalyst": "First patient dosed by year-end 2026; first data not guided, likely 2028 or later.",
+   "competition": "In neuroendocrine and small cell lung cancer the main rivals are DLL3 T-cell engagers such as Amgen's Imdelltra and B7-H3 ADCs such as ifinatamab deruxtecan from Daiichi Sankyo and Merck. IM-1340 has no known same-target competitor, per the company.",
+   "categoryName": "Solid tumors: novel-target topoisomerase 1 ADCs",
+   "categoryArea": "Oncology",
+   "categoryComparators": "ifinatamab deruxtecan (Daiichi Sankyo, Merck), tarlatamab/Imdelltra (Amgen), telisotuzumab adizutecan/ABBV-400 (AbbVie), datopotamab deruxtecan/Datroway (AstraZeneca, Daiichi Sankyo), sacituzumab govitecan/Trodelvy (Gilead)",
+   "risks": [
+    "Unprecedented target with no clinical validation",
+    "On-target toxicity in normal tissue",
+    "Four Phase 1 programs stretch a balance sheet that must also fund a launch"
+   ],
+   "sources": [
+    {
+     "name": "Immunome press release: IND clearance for IM-1340",
+     "date": "2026.09.30",
+     "url": "https://www.stocktitan.net/news/IMNM/immunome-announces-ind-clearance-for-im-1340-a-potential-first-in-x7mijszqh9tx.html"
+    },
+    {
+     "name": "Immunome Q3 2026 results press release",
+     "date": "2026.11.09",
+     "url": "https://investors.immunome.com/immunome-reports-third-quarter-2026-financial-results-and-provides-business-update/"
+    },
+    {
+     "name": "ClinicalTrials.gov: Immunome-sponsored studies (NCT07890246, updated 24 Nov 2026)",
+     "date": "2026.11.24",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Immunome&pageSize=20"
+    },
+    {
+     "name": "Immunome FY2025 Form 10-K (program description, preclinical data, patents)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526088172/imnm-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Immunome Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526453597/imnm-20260930.htm"
+  },
+  {
+   "name": "Immunome Q3 2026 financial results and business update (press release)",
+   "date": "2026.11.09",
+   "url": "https://investors.immunome.com/immunome-reports-third-quarter-2026-financial-results-and-provides-business-update/"
+  },
+  {
+   "name": "Immunome corporate presentation, November 2026 (day not stated)",
+   "date": "2026.11.01",
+   "url": "https://investors.immunome.com/wp-content/uploads/2026/11/Immunome-Investor-Presentation-November-2026.pdf"
+  },
+  {
+   "name": "Immunome Form 8-K: BMS license Amendment No. 4 and stock issuance",
+   "date": "2026.10.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526413217/d114908d8k.htm"
+  },
+  {
+   "name": "Immunome Form S-3ASR: shelf and $134.1M at-the-market prospectus",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526453803/d137036ds3asr.htm"
+  },
+  {
+   "name": "Immunome Form S-3ASR: resale of 4,425,487 shares by Bristol Myers Squibb",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526453780/d190058ds3asr.htm"
+  },
+  {
+   "name": "Immunome FY2025 Form 10-K",
+   "date": "2026.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526088172/imnm-20251231.htm"
+  },
+  {
+   "name": "SEC EDGAR: Immunome filing list (retrieved 25 Nov 2026; latest filing 16 Nov 2026)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001472012&type=&dateb=&owner=exclude&count=40"
+  },
+  {
+   "name": "Immunome press release: upcoming investor conferences (1 and 2 Dec 2026)",
+   "date": "2026.11.18",
+   "url": "https://www.stocktitan.net/news/IMNM/immunome-to-present-at-upcoming-investor-19bosxon4bqp.html"
+  },
+  {
+   "name": "StockAnalysis: IMNM analyst forecast and statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/imnm/forecast/"
+  },
+  {
+   "name": "Finviz: IMNM quote, statistics and headlines",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=IMNM"
+  }
+ ],
+ "researchNotes": "Model check: the inputs give varegacestat a risk-adjusted value of about $1.08B, the four Phase 1 lines about $0.1B net of risk-weighted development cost, and cash $442M, for equity value of about $1.62B or roughly $12.9 per diluted share. That is 30% below the $18.39 price, inside the 50% band, and far below the $35.13 mean analyst target. My corrections (IM-3050 exclusivity to 2045) change the total by under $10M. The gap is what the market pays for the HC74 ADC platform and management record, or a varegacestat peak nearer the $1B opportunity the company cites; I found no evidence that supports raising inputs, so they stand.\n\nUnverified or estimated: (1) Current Ogsiveo sales. Merck KGaA pages could not be opened (HTTP 403); the only verified figures are SpringWorks' $172.0M for 2024 and $61.5M for Q4 2024, so the 10% class penetration figure rests on Immunome's deck. (2) No consensus peak sales estimate found; stockanalysis.com shows only 2027 revenue consensus of $50.6M. (3) Review type and advisory committee: the company states neither; the 12-month clock from the 29 Apr 2026 submission implies standard review. (4) European timing is my estimate (12 to 16 months from validation; Ogsiveo took two months from CHMP opinion on 20 Jun 2025 to approval on 18 Aug 2025). (5) US launch timing, sales-print dates, the 2027 IM-1021 update and IM-1617 first data are estimates; the company guides only the PDUFA date, the ASH poster, IM-1340 dosing by year-end 2026, the IM-1335 IND in late 2026 and a Japan trial start in H1 2027. (6) A Phase 3 plan for Parabilis's zolucatetide in desmoid tumors could not be confirmed; ClinicalTrials.gov lists only a Phase 1/2 study. (7) The split of lymphoma patients by line of therapy is read from a deck chart and is approximate. (8) Comparator lists for the ADC lines and the BMS-986115 code draw partly on background knowledge. (9) The accounting charge for the Bristol Myers Squibb buyout ($20.0M cash plus 4.43M shares) lands in Q4 2026 and is not yet reported.\n\nConflicts: Finviz lists 113.65M shares, the 30 Sep 2026 count; the 10-Q cover figure of 118.07M at 4 Nov 2026 is authoritative. On IM-1021 neutropenia, the 4 Nov and 9 Nov releases give 44% as the Grade 3 or higher rate, while the 10-Q calls 44% the rate of the most common adverse event without a grade; I use the releases. The 26 Oct 2026 ESMO release still said the European application was planned by year-end, while the 30 Oct release and the 10-Q confirm submission and validation in October. On ovarian toxicity, the ASCO release reports resolution in 11 of 20 cases and the November deck cites resolution in all 8 patients who stopped treatment and had follow-up; both can be true, and 11 of 20 is the more conservative.\n\nCash note: cashUSDm of $441.6M is the reported $461.6M less the $20.0M paid to Bristol Myers Squibb on 2 Oct 2026, because the shares issued in that deal are in the share count. Cash fell $58M in Q3 2026 and Q3 operating expenses were $90.4M, so an equity raise in 2027 is likely; $134.1M remains under the at-the-market facility. Up to $27.5M of Ayala milestones remain; about $15M of it plus $10M of regulatory cost sits in remaining development cost because the split is undisclosed.\n\nLeft out: IM-1335 (preclinical ADC, IND due late 2026), undisclosed ADCs with INDs from 2027, AL101 (acquired with varegacestat, not in development) and IM-1021 in solid tumors (no data). Not listed as catalysts: investor conferences on 1 and 2 Dec 2026, a possible January 2027 healthcare conference update, and Merck's Phase 2/3 trial of zilovertamab vedotin in relapsed lymphoma (September 2027 primary completion), a read-through event outside Immunome's control. Method note: the 10-Q and 10-K were read in full; the corporate deck text was extracted from the PDF.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "varegacestat",
+  "reason": "Varegacestat is filed on a positive randomized Phase 3 (RINGSIDE, PFS hazard ratio 0.16, response rate 56% vs 9%, PDUFA 28 Apr 2027, 90% approval probability) and is wholly owned with no royalties after the Bristol Myers Squibb buyout (about 62% net margin), with US patent exclusivity to 2038 including expected term extension (orphan exclusivity only to 2034); it carries most of the company's risk-adjusted value. The clear weakness is a single product that is second to market behind Ogsiveo in a small niche (about 11,000 US patients, bottom-up peak about $650M, 80% dose reductions), with the only other assets four Phase 1 programs at 5-15% approval odds, so no real second leg exists yet.",
+  "exclusivityThrough": "2038",
+  "threats": [
+   "Ogsiveo (Merck KGaA) has a head start of more than three years and a twice-daily label with fewer dose reductions (42% vs 80%), so varegacestat may only split a small two-player market; Parabilis zolucatetide and Elpiscience ES014 are earlier-stage entrants",
+   "Label language on ovarian toxicity (56% of premenopausal women) and dose modification after 80% dose reductions could limit uptake, and the 2038 date depends on about 5 years of expected patent term extension, since orphan exclusivity lapses in 2034",
+   "The second leg rests on Phase 1 ADCs and a radioligand sharing the unproven HC74 payload (44% Grade 3+ neutropenia in IM-1021), crowded against larger-company topoisomerase 1 ADCs and Merck's zilovertamab vedotin on the same ROR1 target, while cash of about $442M against about $90M quarterly opex points to 2027 equity dilution"
+  ],
+  "checked": true
+ }
+}

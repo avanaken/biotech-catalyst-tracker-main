@@ -1,0 +1,528 @@
+{
+ "id": "cidp",
+ "name": "Chronic inflammatory demyelinating polyneuropathy",
+ "area": "Neurology",
+ "definition": "CIDP is a rare, acquired, immune-mediated disease of the peripheral nerves that causes progressive or relapsing weakness, numbness and loss of reflexes over at least 8 weeks. The covered population is adults with typical CIDP or its variants, treated first with immunoglobulin, steroids or plasma exchange.",
+ "epidemiology": "Published prevalence estimates run from roughly 1 to 9 per 100,000 (unverified); Wikipedia lists 0.005% (about 5 per 100,000), which implies roughly 17,000 patients in the US and a similar number in the EU (derived, unverified). Diagnosis is often delayed because symptoms overlap with other neuropathies, and the number of patients on active drug therapy is not disclosed by any company in the sources checked.",
+ "standardOfCare": "First-line treatment is intravenous immunoglobulin (IVIG), corticosteroids or plasma exchange, with IVIG the most used in the US. Subcutaneous immunoglobulin (Hizentra, HyQvia) is approved for maintenance in adults who are stable on IVIG, and Vyvgart Hytrulo (efgartigimod, subcutaneous FcRn blocker) became the first non-immunoglobulin targeted therapy approved for CIDP in the US in 2024 (approval year from memory, indication confirmed on the current label). Patients who fail these options receive off-label immunosuppressants such as rituximab, tacrolimus or mycophenolate.",
+ "standardOfCareShort": "IVIG, SCIG, steroids, Vyvgart Hytrulo",
+ "marketSize": "CIDP-specific sales are not disclosed by any company. Vyvgart (all indications, mostly generalized myasthenia gravis) had net sales of $1,721 million in Q3 2026 and $4,534 million in the first nine months of 2026. CSL's immunoglobulin franchise (all indications) was about $6.2 billion in fiscal 2026 per a secondary source (Market Index); CIDP is one of several immunoglobulin uses.",
+ "unmetNeed": "Immunoglobulin carries a thrombosis boxed warning, needs infusions every 2 to 4 weeks, depends on plasma supply and leaves a share of patients with wearing-off or non-response. A weekly subcutaneous FcRn blocker covers part of this need, but complement and other mechanisms are still needed for patients who do not respond to either option.",
+ "drugs": [
+  {
+   "drug": "efgartigimod alfa and hyaluronidase-qvfc",
+   "brand": "Vyvgart Hytrulo",
+   "company": "argenx",
+   "ticker": "ARGX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Blocks the neonatal Fc receptor (FcRn), lowering circulating IgG including pathogenic autoantibodies.",
+   "modality": "Antibody Fc fragment with hyaluronidase",
+   "status": "Approved",
+   "statusDetail": "US approval for CIDP in 2024 (year from memory; the current DailyMed label revised 5/2026 lists CIDP). Autoinjector launch guided for 2H 2027.",
+   "dosing": "Subcutaneous 1,000 mg (prefilled syringe) or 1,008 mg (vial) once weekly, over about 20 to 90 seconds.",
+   "keyTrial": "ADHERE (NCT04281472): n=322 in open-label Stage A, 221 responders randomized 1:1 to efgartigimod or placebo for up to 48 weeks.",
+   "efficacy": "66% (214 of 322) responded in Stage A. In Stage B relapse occurred in 27.9% on efgartigimod vs 53.6% on placebo, hazard ratio 0.39 (95% CI 0.25 to 0.61); the label hazard ratio for clinical deterioration is 0.394.",
+   "safety": "Injection-site reactions 15% vs 6% on placebo, mostly mild to moderate. Stage B adverse events 64% vs 56% and serious events 5% in each arm; three deaths in the trial, none clearly drug related. No boxed warning on the label.",
+   "differentiation": "Only approved non-immunoglobulin CIDP drug with a placebo-controlled randomized-withdrawal result and a weekly self-injectable route.",
+   "annualSalesUSDm": 6045,
+   "salesYear": "2026 (9-month net sales of $4,534m annualised; all indications, CIDP not split)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7104d9e5-9910-47f5-9a93-741ac50f43b6"
+  },
+  {
+   "drug": "immune globulin intravenous (human) 10%",
+   "brand": "Gamunex-C",
+   "company": "Grifols",
+   "ticker": "GRFS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Pooled human IgG that modulates the immune attack on peripheral nerves through several mechanisms.",
+   "modality": "Plasma-derived immunoglobulin",
+   "status": "Approved",
+   "statusDetail": "Approved for CIDP in the US (year approx. 2008, unverified); long-standing first-line standard.",
+   "dosing": "Intravenous loading dose 2 g/kg over 2 to 4 days, then 1 g/kg every 3 weeks.",
+   "keyTrial": "ICE: n=117 in the efficacy period (59 IVIG, 58 placebo) with a randomized-withdrawal extension.",
+   "efficacy": "Responders 47.5% on IVIG vs 22.4% on placebo (p=0.006). In randomized withdrawal, relapse probability was 13% vs 45% on placebo (hazard ratio 0.19).",
+   "safety": "Headache 31.0% vs 7.4%, fever 13.3%, hypertension 8.8%; discontinuation for adverse events 2.7% vs 2.1%. Boxed warning for thrombosis, renal dysfunction and acute renal failure.",
+   "differentiation": "Decades of use and the broadest clinical experience, but needs infusions every 3 weeks and carries a thrombosis and renal boxed warning.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed (0 means not split out, not unmarketed)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4fe97dac-d952-40f5-9c6a-67cda048ad8f"
+  },
+  {
+   "drug": "immune globulin intravenous (human) 10%",
+   "brand": "Panzyga",
+   "company": "Octapharma",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Pooled human IgG that modulates the immune attack on peripheral nerves.",
+   "modality": "Plasma-derived immunoglobulin",
+   "status": "Approved",
+   "statusDetail": "Approved for adult CIDP in the US (year approx. 2021, unverified). Pediatric dosing trial recruiting, primary completion Dec 2028.",
+   "dosing": "Intravenous loading dose 2 g/kg, then 1 to 2 g/kg every 3 weeks.",
+   "keyTrial": "ProCID: n=142 adults randomized 1:2:1 to 0.5, 1.0 or 2.0 g/kg maintenance for 24 weeks, no placebo arm.",
+   "efficacy": "Week 24 adjusted INCAT responders 79.7% at 1.0 g/kg (n=69) and 91.7% at 2.0 g/kg (n=36); the label gives no relapse data.",
+   "safety": "Headache 14.8%, fever 14.1%, dermatitis 9.9%, increased blood pressure 7.7%; two serious reactions in one subject. Boxed warning for thrombosis and renal dysfunction.",
+   "differentiation": "Only IVIG with a dose-ranging CIDP trial, and a US cost model funded in part by Octapharma ranks it below Vyvgart Hytrulo on cost per year.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed (0 means not split out)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68a5ee5f-0352-b3ae-3321-c0a22947a31d"
+  },
+  {
+   "drug": "immune globulin subcutaneous (human) 20%",
+   "brand": "Hizentra",
+   "company": "CSL Behring",
+   "ticker": "CSL.AX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Pooled human IgG given under the skin as maintenance after IVIG stabilisation.",
+   "modality": "Plasma-derived immunoglobulin",
+   "status": "Approved",
+   "statusDetail": "Approved for CIDP maintenance in adults (US year approx. 2018, unverified). CSL pHeNIx registry study ongoing.",
+   "dosing": "Subcutaneous 0.2 g/kg once weekly, started 1 week after the last IVIG dose; 0.4 g/kg weekly if symptoms worsen.",
+   "keyTrial": "PATH: n=172 adults on prior IVIG randomized to 0.4 g/kg, 0.2 g/kg or placebo weekly for up to 24 weeks.",
+   "efficacy": "CIDP relapse 19.0% at 0.4 g/kg, 33.3% at 0.2 g/kg and 56.1% on placebo.",
+   "safety": "Local infusion-site reactions 19.3% (0.2 g/kg) and 29.3% (0.4 g/kg) vs 7.0% on placebo, none leading to withdrawal; one serious allergic dermatitis. Boxed warning for thrombosis.",
+   "differentiation": "First subcutaneous immunoglobulin for CIDP, with a dose-response and home administration.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed; CSL says Privigen and Hizentra grew in FY26 (0 means not split out)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7b58f5ff-0316-49a3-b585-1f6003ddb953"
+  },
+  {
+   "drug": "immune globulin infusion 10% with recombinant human hyaluronidase",
+   "brand": "HyQvia",
+   "company": "Takeda",
+   "ticker": "TAK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Pooled human IgG given under the skin with hyaluronidase, which allows large volumes at monthly intervals.",
+   "modality": "Plasma-derived immunoglobulin with enzyme",
+   "status": "Approved",
+   "statusDetail": "US approval for CIDP maintenance announced 16 Jan 2024. Takeda's next-generation TAK-881 is in a Phase 3 head-to-head CIDP trial, primary completion June 2028.",
+   "dosing": "Subcutaneous every 2, 3 or 4 weeks, matching the prior IVIG dose; ramp-up up to 9 weeks.",
+   "keyTrial": "ADVANCE-CIDP 1: n=132 treated (122 in efficacy population: 57 HyQvia, 65 placebo), 6 months, patients stable on IVIG.",
+   "efficacy": "Relapse 14.0% on HyQvia vs 32.3% on placebo (p=0.0314), a difference of -18.3 points (95% CI -32.1 to -3.1).",
+   "safety": "Systemic adverse reactions 29.0% vs 10.0% and local reactions 27.4% vs 7.1%; blood pressure elevation 6.5%. High-binding anti-hyaluronidase antibodies in 14.4%. Boxed warning for thrombosis.",
+   "differentiation": "Subcutaneous immunoglobulin with the longest dosing interval (up to monthly).",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed (0 means not split out)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ca2c26f-4be2-48cd-be5b-486e350654ba"
+  },
+  {
+   "drug": "riliprubart",
+   "brand": "",
+   "company": "Sanofi",
+   "ticker": "SNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Inhibits activated C1s in the classical complement pathway.",
+   "modality": "IgG4 humanized monoclonal antibody",
+   "status": "Phase 3",
+   "statusDetail": "MOBILIZE (IVIG-refractory) stopped on 10 Jun 2026 after an interim analysis found it unlikely to show sufficient efficacy. VITALIZE (vs IVIG) continues but is under review; primary completion 9 Jul 2027.",
+   "dosing": "Intravenous; schedule not stated in the registry record (unverified).",
+   "keyTrial": "VITALIZE (NCT06290141): n=160 planned, riliprubart vs IVIG, double-dummy, 24-week primary endpoint of at least 1 point adjusted INCAT improvement.",
+   "efficacy": "No efficacy data released. The MOBILIZE interim analysis led to the stop; no numbers were disclosed.",
+   "safety": "Sanofi reported no riliprubart-related safety signals at the MOBILIZE interim analysis; no rates released.",
+   "differentiation": "First complement inhibitor with a CIDP Phase 3 stop, which weakens the read-across for the whole complement class.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-06-10-05-00-00-3309444"
+  },
+  {
+   "drug": "empasiprubart",
+   "brand": "",
+   "company": "argenx",
+   "ticker": "ARGX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Blocks complement component C2, stopping the classical and lectin pathways.",
+   "modality": "Humanized monoclonal antibody",
+   "status": "Phase 3",
+   "statusDetail": "Two Phase 3 trials (EMVIGORATE vs IVIG, EMNERGIZE vs placebo) with topline guided for 2H 2027; primary completion Sep and Oct 2027.",
+   "dosing": "Intravenous; dose and schedule not stated in registry records.",
+   "keyTrial": "EMVIGORATE (NCT06920004): n=218 vs IVIG, double-dummy, 24 weeks. EMNERGIZE (NCT07091630): n=160 vs placebo, 24 weeks.",
+   "efficacy": "No CIDP efficacy data released. Primary endpoint in both trials is at least 1 point adjusted INCAT improvement at Week 24.",
+   "safety": "No CIDP safety data released.",
+   "differentiation": "Complement agent run by the company with the approved CIDP FcRn drug, and the only one tested head to head against IVIG in a Phase 3 now running.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06920004"
+  },
+  {
+   "drug": "nipocalimab",
+   "brand": "Imaavy",
+   "company": "Johnson & Johnson",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Blocks FcRn, lowering circulating IgG.",
+   "modality": "Monoclonal antibody",
+   "status": "Phase 3",
+   "statusDetail": "ARISE Phase 2/3 primary completion estimated 15 Dec 2026; no results released. Imaavy is approved for generalized myasthenia gravis and warm autoimmune hemolytic anemia, not CIDP.",
+   "dosing": "Intravenous every 2 weeks in ARISE (dose not stated in the registry record; the gMG label dose is 15 mg/kg after a 30 mg/kg load).",
+   "keyTrial": "ARISE (NCT05327114): n=168, open-label Stage A through Week 12, then responders randomized to nipocalimab or placebo for up to 52 weeks; primary endpoint time to first relapse.",
+   "efficacy": "No CIDP data released.",
+   "safety": "No CIDP data released. In gMG, infections 71% (serious 7%), hypersensitivity 16%, infusion reactions 11%; no boxed warning.",
+   "differentiation": "Same withdrawal design as ADHERE, so a direct read-across to Vyvgart Hytrulo, but intravenous dosing.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed in CIDP",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05327114"
+  },
+  {
+   "drug": "claseprubart (DNTH103)",
+   "brand": "",
+   "company": "Dianthus Therapeutics",
+   "ticker": "DNTH",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Inhibits activated C1s in the classical complement pathway.",
+   "modality": "Monoclonal antibody",
+   "status": "Phase 3",
+   "statusDetail": "CAPTIVATE Part A results guided for year-end 2027 and Part B for year-end 2028; primary completion Dec 2028.",
+   "dosing": "Intravenous loading dose on Day 1, then subcutaneous every 2 weeks (dose not stated).",
+   "keyTrial": "CAPTIVATE (NCT06858579): n=256 planned, open-label Part A up to 13 weeks, then responders randomized to claseprubart or placebo for up to 52 weeks; primary endpoint time to relapse.",
+   "efficacy": "Interim open-label Part A: 75% response in the first 40 patients (response definition not disclosed in the sources checked).",
+   "safety": "No safety rates disclosed in the interim release.",
+   "differentiation": "Subcutaneous every-2-week complement agent with about $1.2 billion cash, but it shares its target with riliprubart, whose Phase 3 was stopped.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/DNTH/dianthus-therapeutics-highlights-claseprubart-data-presentations-xqci8wkrah5p.html"
+  },
+  {
+   "drug": "imeroprubart (IMVT-1402)",
+   "brand": "",
+   "company": "Immunovant",
+   "ticker": "IMVT",
+   "tracked": true,
+   "trackedTicker": "IMVT",
+   "mechanism": "Blocks FcRn, lowering pathogenic IgG.",
+   "modality": "Monoclonal antibody",
+   "status": "Phase 3",
+   "statusDetail": "Potentially registrational Phase 2b (NCT07032662) recruiting; topline guided for 2028, primary completion August 2028.",
+   "dosing": "Subcutaneous once weekly (the trial is reported as 600 mg weekly).",
+   "keyTrial": "NCT07032662: Phase 2b, n=162, placebo-controlled for 24 weeks then a 52-week open-label extension; primary endpoint share of patients relapse-free at Week 24.",
+   "efficacy": "No IMVT-1402 CIDP data. Parent molecule batoclimab (since discontinued): open-label run-in Week 12, adjusted INCAT improved 1.8 points and 84% with IgG reduction of 70% or more responded vs 44% with less.",
+   "safety": "No CIDP safety data. In rheumatoid arthritis, no serious events, Grade 3 or higher events or adverse-event discontinuations in the randomized period; Phase 1 showed minimal albumin and LDL effects.",
+   "differentiation": "Subcutaneous weekly FcRn blocker with an intended lipid and albumin advantage over batoclimab, but it enters about 2 years behind efgartigimod's data.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07032662"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Relapse rate on active drug in randomized withdrawal or maintenance trials (placebo-controlled)",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Different designs: ICE and ADHERE enroll responders after drug induction, while PATH and ADVANCE-CIDP 1 enroll patients stable on IVIG and run 24 weeks; ADHERE runs up to 48 weeks. Relapse definitions and placebo relapse rates differ (45%, 53.6%, 56.1%, 32.3%), so treat as indicative only.",
+   "values": [
+    {
+     "drug": "immune globulin intravenous (human) 10%",
+     "value": 13,
+     "note": "Gamunex-C, ICE randomized withdrawal, relapse probability vs 45% on placebo"
+    },
+    {
+     "drug": "immune globulin infusion 10% with recombinant human hyaluronidase",
+     "value": 14,
+     "note": "HyQvia, ADVANCE-CIDP 1, 6 months, vs 32.3% on placebo"
+    },
+    {
+     "drug": "immune globulin subcutaneous (human) 20%",
+     "value": 33.3,
+     "note": "Hizentra 0.2 g/kg weekly (labelled dose), PATH, vs 56.1% on placebo; 0.4 g/kg gave 19.0%"
+    },
+    {
+     "drug": "efgartigimod alfa and hyaluronidase-qvfc",
+     "value": 27.9,
+     "note": "Vyvgart Hytrulo, ADHERE Stage B up to 48 weeks, vs 53.6% on placebo"
+    }
+   ]
+  },
+  {
+   "name": "Local or injection-site reaction rate on active drug in the CIDP pivotal trial",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Definitions differ (injection-site reactions vs local adverse reactions vs infusion-site reactions), and the Hizentra figure is for the 0.2 g/kg arm. IV products are excluded because they have no injection site; they carry headache (up to 31%) and thrombosis risk instead.",
+   "values": [
+    {
+     "drug": "efgartigimod alfa and hyaluronidase-qvfc",
+     "value": 15,
+     "note": "Vyvgart Hytrulo, ADHERE Stage B, vs 6% on placebo"
+    },
+    {
+     "drug": "immune globulin subcutaneous (human) 20%",
+     "value": 19.3,
+     "note": "Hizentra 0.2 g/kg, PATH, vs 7.0% on placebo"
+    },
+    {
+     "drug": "immune globulin infusion 10% with recombinant human hyaluronidase",
+     "value": 27.4,
+     "note": "HyQvia, ADVANCE-CIDP 1 local adverse reactions, vs 7.1% on placebo"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "IMVT",
+   "assetId": "imvt-1402-cidp",
+   "drug": "imeroprubart (IMVT-1402)",
+   "verdict": "Too early to call",
+   "summary": "Imeroprubart has no controlled CIDP efficacy data and will not report until 2028, so the tracker cannot place it against the approved options. It enters a class where Vyvgart Hytrulo already has a randomized-withdrawal result and nipocalimab reads out first with the same FcRn mechanism.",
+   "efficacyVs": "Only indirect evidence exists: parent molecule batoclimab, an open-label run-in with 1.8 point adjusted INCAT gain and 84% response at high IgG reduction, versus ADHERE's 66% stage A response and 27.9% vs 53.6% relapse. Batoclimab has since been discontinued, and no placebo-controlled FcRn-class result beyond efgartigimod exists in CIDP yet.",
+   "safetyVs": "No CIDP data. Immunovant's rheumatoid arthritis data show no serious or Grade 3 events and minimal lipid and albumin changes, against efgartigimod's 15% injection-site reactions and IVIG's thrombosis boxed warning; this is not comparable across indications.",
+   "convenienceVs": "Subcutaneous weekly matches Vyvgart Hytrulo and beats IVIG every 3 weeks and clinic-based HyQvia; no known edge over efgartigimod, whose autoinjector is guided for 2H 2027.",
+   "timingAndCommercial": "Topline is guided for 2028 (primary completion August 2028), after the 31 May 2028 tracker horizon, so launch would follow efgartigimod by about 5 years and nipocalimab and the complement agents by 1 to 2 years. Immunovant had $722.3 million cash at 30 Sep 2026, guided to last until a Graves' disease launch, and CIDP is a secondary priority behind Graves' disease and myasthenia gravis.",
+   "whatWouldChangeView": "Positive ARISE results for nipocalimab in 2027 would validate the FcRn class in a randomized withdrawal; an imeroprubart trial in 2028 with a relapse-free rate clearly above the placebo arm and no lipid effects would support Differentiated. A placebo-adjusted result below efgartigimod's would move the view to Behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-15",
+   "dateLabel": "Dec 2026",
+   "company": "argenx",
+   "drug": "empasiprubart",
+   "event": "Phase 3 EMPASSION topline in multifocal motor neuropathy (guided December 2026).",
+   "whyItMatters": "A neuropathy readout for the C2 complement mechanism before its CIDP Phase 3 trials report in 2H 2027."
+  },
+  {
+   "date": "2026-12-15",
+   "dateLabel": "Dec 2026",
+   "company": "Dianthus Therapeutics",
+   "drug": "claseprubart",
+   "event": "Phase 2 MoMeNtum topline in multifocal motor neuropathy.",
+   "whyItMatters": "Tests the C1s mechanism in neuropathy after the riliprubart CIDP Phase 3 stop."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "1H 2027 (estimate)",
+   "company": "Johnson & Johnson",
+   "drug": "nipocalimab",
+   "event": "ARISE Phase 2/3 CIDP topline after primary completion on 15 Dec 2026 (timing is an estimate; none guided in the sources checked).",
+   "whyItMatters": "First second FcRn randomized-withdrawal result in CIDP, a direct read-across to imeroprubart's FcRn mechanism."
+  },
+  {
+   "date": "2027-07-09",
+   "dateLabel": "Jul 2027",
+   "company": "Sanofi",
+   "drug": "riliprubart",
+   "event": "VITALIZE primary completion vs IVIG; Sanofi is reviewing whether to continue after stopping MOBILIZE.",
+   "whyItMatters": "A stop would further weaken the C1s complement class, while a win against IVIG would be the first head-to-head."
+  },
+  {
+   "date": "2027-10-01",
+   "dateLabel": "2H 2027",
+   "company": "argenx",
+   "drug": "Vyvgart Hytrulo",
+   "event": "Autoinjector launch for all approved indications including CIDP.",
+   "whyItMatters": "Strengthens the convenience position of the incumbent weekly subcutaneous FcRn drug."
+  },
+  {
+   "date": "2027-11-30",
+   "dateLabel": "2H 2027",
+   "company": "argenx",
+   "drug": "empasiprubart",
+   "event": "Phase 3 EMVIGORATE (vs IVIG, n=218) and EMNERGIZE (vs placebo, n=160) toplines in CIDP.",
+   "whyItMatters": "First complement and first head-to-head versus IVIG result in CIDP; sets the bar for any new mechanism."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "Year-end 2027",
+   "company": "Dianthus Therapeutics",
+   "drug": "claseprubart",
+   "event": "CAPTIVATE Part A results in CIDP (Part B guided for year-end 2028).",
+   "whyItMatters": "Complete open-label response rate from a second C1s antibody after the 75% interim figure in 40 patients."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "FY2026 (by Mar 2027)",
+   "company": "Takeda",
+   "drug": "TAK-881",
+   "event": "US, EU and Japan filings for subcutaneous TAK-881 in primary immunodeficiency; a CIDP Phase 3 vs HyQvia has primary completion on 25 Jun 2028.",
+   "whyItMatters": "Signals a lower-volume subcutaneous immunoglobulin entering the CIDP maintenance market after the horizon."
+  }
+ ],
+ "sources": [
+  {
+   "name": "VYVGART HYTRULO label (DailyMed, revised 5/2026)",
+   "date": "2026.11.17",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7104d9e5-9910-47f5-9a93-741ac50f43b6"
+  },
+  {
+   "name": "ADHERE trial publication (PubMed 39304241)",
+   "date": "2024.09.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39304241"
+  },
+  {
+   "name": "Gamunex-C label (DailyMed)",
+   "date": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4fe97dac-d952-40f5-9c6a-67cda048ad8f"
+  },
+  {
+   "name": "Panzyga label (DailyMed)",
+   "date": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68a5ee5f-0352-b3ae-3321-c0a22947a31d"
+  },
+  {
+   "name": "Hizentra label (DailyMed)",
+   "date": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7b58f5ff-0316-49a3-b585-1f6003ddb953"
+  },
+  {
+   "name": "HyQvia label (DailyMed, revised 6/2026)",
+   "date": "2026.06.01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ca2c26f-4be2-48cd-be5b-486e350654ba"
+  },
+  {
+   "name": "Takeda: FDA approves HyQvia for CIDP",
+   "date": "2024.01.16",
+   "url": "https://www.takeda.com/en-us/newsroom/news-releases/2024/US-FDA-Approves-Takedas-HYQVIA-as-Maintenance-Therapy-in-Adults-with-Chronic-Inflammatory-Demyelinating-Polyneuropathy-CIDP"
+  },
+  {
+   "name": "Imaavy label (DailyMed)",
+   "date": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=imaavy"
+  },
+  {
+   "name": "Sanofi: update on MOBILIZE Phase 3 of riliprubart",
+   "date": "2026.06.10",
+   "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-06-10-05-00-00-3309444"
+  },
+  {
+   "name": "argenx Q3 2026 results",
+   "date": "2026.10.22",
+   "url": "https://www.stocktitan.net/news/ARGX/argenx-reports-third-quarter-2026-financial-results-and-provides-ywgpdhnqi5ef.html"
+  },
+  {
+   "name": "argenx AANEM data (Phase 4 IVIg switch, long-term ADHERE+)",
+   "date": "2026.09.29",
+   "url": "https://www.stocktitan.net/news/ARGX/argenx-presents-new-data-at-aanem-and-mgfa-scientific-session-o5m7xjmdovhm.html"
+  },
+  {
+   "name": "Dianthus AANEM claseprubart release (75% interim CAPTIVATE)",
+   "date": "2026.09.29",
+   "url": "https://www.stocktitan.net/news/DNTH/dianthus-therapeutics-highlights-claseprubart-data-presentations-xqci8wkrah5p.html"
+  },
+  {
+   "name": "Immunovant fiscal Q2 2026 results",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-kmh12vpb7km1.html"
+  },
+  {
+   "name": "Immunovant press release index (batoclimab discontinuation, May 2026)",
+   "date": "2026.05.20",
+   "url": "https://www.stocktitan.net/news/IMVT/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06290128 (MOBILIZE)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06290128"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06290141 (VITALIZE)",
+   "date": "2026.11.17",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06290141"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05327114 (ARISE, nipocalimab)",
+   "date": "2026.11.23",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05327114"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06858579 (CAPTIVATE)",
+   "date": "2026.10.28",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06858579"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06920004 (EMVIGORATE)",
+   "date": "2026.11.16",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06920004"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07091630 (EMNERGIZE)",
+   "date": "2026.11.16",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07091630"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07032662 (imeroprubart CIDP)",
+   "date": "2026.11.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07032662"
+  },
+  {
+   "name": "ClinicalTrials.gov CIDP study listing (Phase 2/3 landscape)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=CIDP&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&pageSize=40"
+  },
+  {
+   "name": "Takeda TAK-881 ESID 2026 release",
+   "date": "2026.10.14",
+   "url": "https://www.stocktitan.net/news/TAK/takeda-presents-phase-2-3-ig-gnite-study-results-of-investigational-h89exp08ef1w.html"
+  },
+  {
+   "name": "CSL FY26 results coverage (Market Index)",
+   "date": "2026.08.18",
+   "url": "https://www.marketindex.com.au/news/csl-is-back-in-form-as-fy27-guidance-tops-market-expectations"
+  },
+  {
+   "name": "CSL Annual Report 2026",
+   "date": "2026.08.18",
+   "url": "https://investors.csl.com/annualreport/2026/14/"
+  },
+  {
+   "name": "Wikipedia: CIDP",
+   "date": "",
+   "url": "https://en.wikipedia.org/wiki/Chronic_inflammatory_demyelinating_polyneuropathy"
+  }
+ ],
+ "researchNotes": "Tracked-drug figures were taken from the company record as given; no primary source contradicted them. Batoclimab's Phase 2b run-in numbers were not re-verified, and a press summary says Immunovant discontinued batoclimab development in May 2026 after thyroid eye disease failures. Unverified items: CIDP US approval years for Gamunex-C, Hizentra, Panzyga and Vyvgart Hytrulo (from memory), epidemiology ranges, riliprubart dose, and the nipocalimab ARISE topline date (my estimate). Sales: argenx Vyvgart is all indications annualised from nine months; immunoglobulin brand sales and Imaavy are 0 because no CIDP or brand split was found, and CSL's 6.2 billion dollar immunoglobulin figure is from a secondary source. Cross-trial caveats: ADHERE, ICE, PATH and ADVANCE-CIDP 1 differ in population, withdrawal design, length and relapse definition, so metrics are indicative only. Left out: Privigen (CSL, Phase 3 PRIMA numbers not checked), corticosteroids and plasma exchange (off-label, no registrational trial fetched), ripertamab (China-only Phase 3, n=175, primary completion June 2027), rituximab and CAR-T cell therapies (early, no controlled data), and failed batoclimab and rozanolixizumab CIDP programs (not sourced this session). Several stocktitan pages could not be opened (HTTP 410).",
+ "_verified": false,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": false,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "riliprubart (SAR445088)",
+    "company": "Sanofi",
+    "stage": "Phase 2 (NCT04658472, n=98, completed; results posted 18 Nov 2026); now Phase 3",
+    "why": "Open-label, non-randomized, no placebo arm. Relapse after standard-of-care withdrawal on riliprubart was 16.7% (n=48, high dose) and 14.3% (n=7, low dose), but this is not the placebo-controlled randomized-withdrawal relapse measure, so no value is filed."
+   },
+   {
+    "drug": "rozanolixizumab",
+    "company": "UCB",
+    "stage": "Phase 2 (NCT03861481, n=34, randomized, placebo-controlled, results posted)",
+    "why": "Primary endpoint was change in iRODS at Week 13 (0.181 vs 0.234 placebo, logits), a different measure. The trial was a 12-week treatment-versus-placebo design, with no relapse-rate withdrawal endpoint."
+   },
+   {
+    "drug": "rituximab (refractory CIDP)",
+    "company": "Nagoya University",
+    "stage": "Phase 2 (NCT03864185, n=25, randomized, placebo-controlled, no results posted)",
+    "why": "Primary endpoint is the rate of adjusted-INCAT improvement, not relapse on randomized withdrawal; no results on the registry."
+   },
+   {
+    "drug": "batoclimab",
+    "company": "Immunovant",
+    "stage": "Phase 2 (NCT05581199, n=94, terminated), extension NCT07188844 terminated",
+    "why": "Terminated by sponsor decision with no posted results, and the program was discontinued. No relapse number on a randomized-withdrawal basis could be verified."
+   },
+   {
+    "drug": "NVG-2089",
+    "company": "Nuvig Therapeutics",
+    "stage": "Phase 2 (NCT07027111, n=14, terminated for business reasons)",
+    "why": "Open-label, single-arm safety study with no efficacy results posted."
+   },
+   {
+    "drug": "TAK-411",
+    "company": "Takeda",
+    "stage": "Phase 2 (NCT06798012, n=36, recruiting)",
+    "why": "Single-group trial still recruiting, with no results."
+   }
+  ],
+  "dropped": [],
+  "notes": "Only the relapse-rate metric carries a drug-to-beat value (Gamunex-C 13%); the injection-site metric has no IV value, so I did not source values for it and no new metric was needed. I screened every Phase 1/2 interventional CIDP record on ClinicalTrials.gov, then opened the posted results for the riliprubart and rozanolixizumab trials, checked the IMVT press index and PubMed, and ran one web search. No Phase 2 drug reported a relapse rate from a placebo-controlled randomized-withdrawal design (the only trial of that design that I found is ADHERE, the approved drug already in the table). The Phase 3 drugs nipocalimab (ARISE) and claseprubart (CAPTIVATE) and imeroprubart's Phase 2b have no results, and the only claseprubart number, a 75% open-label response in 40 patients, is a different endpoint."
+ }
+}

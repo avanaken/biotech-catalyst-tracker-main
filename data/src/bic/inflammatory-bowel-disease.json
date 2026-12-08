@@ -1,0 +1,291 @@
+{
+ "id": "inflammatory-bowel-disease",
+ "drugToBeat": {
+  "drug": "upadacitinib (Rinvoq)",
+  "company": "AbbVie",
+  "why": "It ranked first for clinical remission (risk ratio 6.90, P score 0.95, high confidence) and endoscopic improvement in an October 2026 network meta-analysis of 33 UC induction trials, and its labelled UC induction gap (22 to 29 points) and 52-week gap (31 to 39 points) are the highest of any approved oral drug."
+ },
+ "incumbentFlaw": "Rinvoq carries a boxed warning (serious infections, mortality, malignancy, major cardiovascular events, thrombosis) and is labelled only after TNF blocker failure or when TNF blockers are clinically inadvisable. In UC induction, acne 6%, neutropenia 5% and creatine phosphokinase rise 5% occur, and herpes zoster hit 5 to 6% in maintenance versus 0% on placebo; AbbVie itself says IL-23 antibodies take most new first-line patients.",
+ "scores": [
+  {
+   "drug": "upadacitinib",
+   "company": "AbbVie",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 1,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "Network meta-analysis rank 1 for UC induction; boxed warning; oral once daily but needs laboratory monitoring."
+  },
+  {
+   "drug": "risankizumab",
+   "company": "AbbVie",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 3,
+   "evidence": 5,
+   "note": "Beat ustekinumab head-to-head in Crohn's (SEQUENCE: endoscopic remission 31.8% vs 16.2% at week 48); UC induction gap only 16 points; IV induction then SC every 8 weeks."
+  },
+  {
+   "drug": "obefazimod (UC)",
+   "company": "Abivax SA",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "Induction gap 16.4 points (50 mg, week 8) is mid-pack, but the 44-week gap is 41 points; 50 mg non-skin malignancy rate 0.91 per 100 patient-years on small counts; oral once daily, no boxed warning."
+  },
+  {
+   "drug": "obefazimod (Crohn's)",
+   "company": "Abivax SA",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 1,
+   "note": "No human efficacy data in Crohn's; efficacy and safety are neutral placeholders until the ENHANCE-CD Phase 2b reads out in mid-2027."
+  },
+  {
+   "drug": "tulisokibart",
+   "company": "Merck",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "ATLAS-UC Study 2 met its week 12 remission endpoint in June 2026 with no numbers released; Phase 2 gap was 25 points in 135 patients."
+  },
+  {
+   "drug": "icotrokinra",
+   "company": "Johnson & Johnson",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 3,
+   "note": "Oral IL-23 receptor peptide; Phase 2b week 12 remission 30% vs 11% at 400 mg (n=252); UC Phase 3 completes Jan 2028."
+  },
+  {
+   "drug": "vedolizumab",
+   "company": "Takeda",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 5,
+   "convenience": 3,
+   "evidence": 5,
+   "note": "Beat adalimumab head-to-head in UC (VARSITY: remission 31.3% vs 22.5% at week 52) but week 6 UC remission gap is only 12 points and onset is slow."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "VARSITY (registry id not verified in this session)",
+   "comparison": "Vedolizumab versus adalimumab, moderate to severe UC",
+   "status": "Completed, published",
+   "readout": "NEJM, 26 Sep 2019",
+   "result": "Clinical remission at week 52 31.3% vs 22.5% (P=0.006); endoscopic improvement 39.7% vs 27.7% (P<0.001). Vedolizumab superior.",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=31553834"
+  },
+  {
+   "trial": "SEQUENCE (NCT04524611)",
+   "comparison": "Risankizumab versus ustekinumab, moderate to severe Crohn's disease with prior anti-TNF failure",
+   "status": "Primary results published (NEJM 18 Jul 2024); registry shows active, not recruiting for the long-term part, primary completion listed Feb 2028",
+   "readout": "NEJM Jul 2024",
+   "result": "Clinical remission at week 24 58.6% vs 39.5% (non-inferiority met); endoscopic remission at week 48 31.8% vs 16.2% (adjusted difference 15.6 points, P<0.001). Risankizumab superior on endoscopy.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04524611"
+  },
+  {
+   "trial": "VIVID-1 (NCT03926130)",
+   "comparison": "Mirikizumab versus placebo with an ustekinumab reference arm, Crohn's disease",
+   "status": "Completed, published",
+   "readout": "Lancet, 14 Dec 2024",
+   "result": "Co-primary endpoints were against placebo (week 52 endoscopic response-composite 38.0% vs 9.0%; CDAI remission-composite 45.4% vs 19.6%). Ustekinumab arm was a reference; a later analysis reports week 52 histologic response higher with mirikizumab than ustekinumab (P=0.008). The primary head-to-head numbers were not visible in the text read.",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39581202"
+  },
+  {
+   "trial": "REVAMP (NCT06880744)",
+   "comparison": "Risankizumab versus vedolizumab, biologic-naive moderate to severe UC (open-label, 573 patients)",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion Aug 2027 (estimate)",
+   "result": "Not yet reported. Primary endpoint is week 48 endoscopic improvement.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06880744"
+  },
+  {
+   "trial": "DUET ENCORE-UC (NCT07577856)",
+   "comparison": "JNJ-78934804 versus guselkumab, UC (the record does not state the mechanism; the class file lists guselkumab plus golimumab programmes)",
+   "status": "Recruiting (n=644 estimated)",
+   "readout": "Primary completion 11 Aug 2028 (estimate)",
+   "result": "Not yet reported. Primary endpoint is week 48 clinical remission.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07577856"
+  },
+  {
+   "trial": "Guselkumab, golimumab and combination Phase 2b in UC (NCT05242484)",
+   "comparison": "Guselkumab versus golimumab versus combination versus placebo, UC",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion listed 15 May 2025",
+   "result": "Not checked in this session.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05242484"
+  },
+  {
+   "trial": "NCT03558152",
+   "comparison": "UTTR1147A (three doses) versus vedolizumab versus placebo, moderate to severe UC (Phase 2)",
+   "status": "Completed",
+   "readout": "Primary completion 15 Dec 2021",
+   "result": "Not checked in this session; UTTR1147A is not a marketed or tracked drug.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03558152"
+  },
+  {
+   "trial": "NCT06257875",
+   "comparison": "Lutikizumab maintenance versus adalimumab maintenance, UC (Phase 2)",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion Sep 2027 (estimate)",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06257875"
+  },
+  {
+   "trial": "NCT06660693 and UPRISE (NCT07550673)",
+   "comparison": "Upadacitinib versus infliximab, steroid-refractory acute severe UC (inpatient setting)",
+   "status": "Recruiting (both)",
+   "readout": "Primary completion May 2027 and 1 Apr 2028 (estimates)",
+   "result": "Not yet reported. Acute severe UC is a different population from the obefazimod trials.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07550673"
+  },
+  {
+   "trial": "NCT07149467",
+   "comparison": "Ustekinumab versus upadacitinib, refractory Crohn's disease (randomized)",
+   "status": "Not yet recruiting",
+   "readout": "Primary completion listed 31 Dec 2026",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07149467"
+  },
+  {
+   "trial": "NCT07235904",
+   "comparison": "Mirikizumab versus azathioprine, newly diagnosed moderate to severe UC, top-down strategy",
+   "status": "Recruiting",
+   "readout": "Primary completion Mar 2028 (estimate)",
+   "result": "Not yet reported. Azathioprine is a conventional immunosuppressant, not an advanced therapy.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07235904"
+  },
+  {
+   "trial": "NCT07697456",
+   "comparison": "Multi-arm AbbVie platform: risankizumab versus trosunilimab versus ABBV-701 monotherapy and combination arms, UC and Crohn's",
+   "status": "Recruiting",
+   "readout": "Primary completion Oct 2031 (estimate)",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07697456"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "ABVX",
+   "assetId": "obefazimod-ulcerative-colitis",
+   "drug": "obefazimod",
+   "status": "Possible candidate",
+   "evidenceGrade": "Indirect comparison",
+   "edge": "Once-daily oral with no boxed warning; week 44 remission 51.3% vs 10.4% placebo (about 41 points, cross-trial) against upadacitinib 31 to 39 points at week 52. An October 2026 network meta-analysis put obefazimod and upadacitinib highest in patients new to advanced therapy, but the abstract gave no numbers for obefazimod.",
+   "against": "upadacitinib (Rinvoq); also risankizumab (Skyrizi) for first-line share",
+   "proofEvent": "FDA decision on the UC NDA (submission guided by year-end 2026, not announced as of 25 Nov 2026), showing the approved doses, whether any malignancy or photosafety warning appears, and whether use is limited to after biologics.",
+   "proofDate": "2027-12-31",
+   "proofDateLabel": "Late 2027 (my estimate: Dec 2026 submission plus standard review)",
+   "whatWouldDisprove": "A label with a boxed or malignancy warning or 25 mg only, a long-term data signal confirming the 50 mg cancer imbalance (0.91 vs 0.00 per 100 patient-years), or full ATLAS-UC data (est. H1 2027) showing tulisokibart induction above about 20 points placebo-adjusted with durable maintenance."
+  },
+  {
+   "ticker": "ABVX",
+   "assetId": "obefazimod-crohns-disease",
+   "drug": "obefazimod",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "None shown yet. The only argument is an oral once-daily agent without a boxed warning in a disease where Rinvoq is the only approved oral advanced therapy.",
+   "against": "upadacitinib (Rinvoq); label week 12 clinical remission 36 to 46% vs 18 to 23%",
+   "proofEvent": "ENHANCE-CD Phase 2b week 12 topline (NCT06456593, 212 planned, 12.5, 25 and 50 mg vs placebo; primary endpoint change in CDAI), delayed from Q4 2026.",
+   "proofDate": "2027-06-30",
+   "proofDateLabel": "Mid-2027 (company guidance)",
+   "whatWouldDisprove": "A CDAI and endoscopic response not clearly separated from placebo, or efficacy only at the 50 mg dose that carries the UC cancer imbalance."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "risankizumab (Skyrizi)",
+   "company": "AbbVie",
+   "why": "Largest IBD share (AbbVie reports 75% capture among first-line IL-23 drugs) and the only IL-23 antibody with a randomized win over an active drug in Crohn's (SEQUENCE vs ustekinumab); REVAMP vs vedolizumab in UC reads out Aug 2027."
+  },
+  {
+   "drug": "tulisokibart",
+   "company": "Merck",
+   "why": "First positive Phase 3 in UC for a TL1A antibody (ATLAS-UC Study 2, 22 Jun 2026); Phase 2 remission gap was 25 points; Study 1 with 52-week maintenance still unreported."
+  },
+  {
+   "drug": "icotrokinra",
+   "company": "Johnson & Johnson",
+   "why": "Oral IL-23 receptor blocker with antibody-class pathway and a Phase 2b remission rate of 30% vs 11% at 400 mg; the UC Phase 3 completes Jan 2028, making it the main future oral rival."
+  },
+  {
+   "drug": "duvakitug",
+   "company": "Sanofi / Teva",
+   "why": "Phase 2b UC week 14 remission 48% vs 20% at 900 mg (26 points, credible interval 8 to 44) and positive Crohn's data; Phase 3 UC induction completes May 2028."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Network meta-analysis of advanced therapies as UC induction, Clin Gastroenterol Hepatol (PMID 42838315)",
+   "date": "2026-10-06",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42838315"
+  },
+  {
+   "name": "VARSITY: vedolizumab versus adalimumab, NEJM (PMID 31553834)",
+   "date": "2019-09-26",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=31553834"
+  },
+  {
+   "name": "SEQUENCE: risankizumab versus ustekinumab, NEJM (PMID 39018531)",
+   "date": "2024-07-18",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39018531"
+  },
+  {
+   "name": "VIVID-1 mirikizumab, Lancet (PMID 39581202)",
+   "date": "2024-12-14",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39581202"
+  },
+  {
+   "name": "VIVID-1 histologic outcomes, J Crohns Colitis (PMID 42309525)",
+   "date": "2026-06-07",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42309525"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06880744 (REVAMP)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06880744"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04524611 (SEQUENCE)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04524611"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07577856 (DUET ENCORE-UC)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07577856"
+  },
+  {
+   "name": "ClinicalTrials.gov obefazimod study list (no active-comparator arm)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=obefazimod&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov UC active-comparator search",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=ulcerative+colitis&pageSize=60"
+  },
+  {
+   "name": "ClinicalTrials.gov Crohn's active-comparator search",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=crohn+disease&pageSize=60"
+  },
+  {
+   "name": "ClinicalTrials.gov upadacitinib head-to-head search",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=upadacitinib&pageSize=40"
+  },
+  {
+   "name": "Class record and company record (labels, company releases, Merck, Abivax, Teva)",
+   "url": "https://www.rxabbvie.com/pdf/rinvoq_pi.pdf"
+  }
+ ],
+ "notes": "No randomized head-to-head trial includes obefazimod: its ClinicalTrials.gov records show only placebo-controlled arms. Every efficacy comparison between obefazimod and other drugs is cross-trial or from the October 2026 network meta-analysis (abstract only, no obefazimod numbers). Cross-trial caveats: obefazimod week 8 vs others at week 10 to 12; its 44-week placebo remission rate (10%) is the lowest in the group, which widens the placebo-adjusted gap versus risankizumab (26%) and mirikizumab (27%); its remission figures are company-reported. I chose upadacitinib as the drug to beat on efficacy evidence; risankizumab leads on share and head-to-head wins, and a reader who prefers that choice would put obefazimod's induction gap (16.4 vs 16 points) level with it. VIVID-1 Lancet figures (45.4% vs 19.6% composite) differ from the label figures in the class record (53% vs 36%) because of endpoint definitions. SEQUENCE is listed as active because of its long-term part; results are from the 2024 paper. Trials listed with 'not checked' were identified from registry arm structure only. VARSITY registry id and the upadacitinib versus risankizumab study NCT07073079 (described as real-world, design not verified) were not confirmed and are omitted or flagged. NCT06446219 (upadacitinib vs vedolizumab in Crohn's) is a retrospective cohort, not randomized, and is excluded. Scores are my judgement within this class. Merck ATLAS-UC numbers, Roche afimkibart topline and the NDA filing remain unannounced as of 25 Nov 2026 per the class record.",
+ "_challenged": false,
+ "_changes": []
+}

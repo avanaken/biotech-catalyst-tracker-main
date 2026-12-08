@@ -1,0 +1,851 @@
+{
+ "id": "inflammatory-bowel-disease",
+ "name": "Ulcerative colitis and Crohn's disease: advanced therapies",
+ "area": "Gastroenterology and hepatology",
+ "definition": "Ulcerative colitis (UC) is a chronic inflammation of the colon and rectum, and Crohn's disease (CD) is a chronic, patchy inflammation that can affect any part of the gut wall. This class covers adults with moderately to severely active disease who need advanced (biologic or targeted oral) therapy.",
+ "epidemiology": "About 2.4 to 3 million US adults have inflammatory bowel disease, roughly half with UC and half with CD, and a similar number live in Europe (approximate, from memory, unverified). Roughly a third to half of patients have moderate to severe disease and are candidates for advanced therapy (unverified).",
+ "standardOfCare": "Mild UC is treated with mesalamine (5-aminosalicylates). Moderate to severe disease usually starts on an advanced therapy: an anti-tumor necrosis factor (anti-TNF) antibody such as infliximab or adalimumab, vedolizumab, ustekinumab, or an interleukin-23 (IL-23) antibody (risankizumab, mirikizumab, guselkumab); AbbVie reports that IL-23 antibodies take most new first-line patients. Janus kinase (JAK) inhibitors (upadacitinib, tofacitinib) carry a boxed warning and are labeled for use after TNF blocker failure or when TNF blockers are clinically inadvisable, and sphingosine-1-phosphate (S1P) modulators (ozanimod, etrasimod) are approved for UC only.",
+ "standardOfCareShort": "Anti-TNFs, Entyvio, Skyrizi, Tremfya, Omvoh, Rinvoq",
+ "marketSize": "Sales are not reported by indication. Worldwide 2025 sales of the leading brands across all their indications were Skyrizi $17.6bn, Rinvoq $8.3bn, Entyvio about $6.4bn (JPY 958.0bn for the year to March 2026, of which the US was JPY 623.7bn), Tremfya about $5.2bn (press-reported) and Zeposia $0.58bn; for the first nine months of 2026 Skyrizi was $15.8bn and Rinvoq $7.35bn. AbbVie, J&J and Takeda lead the class.",
+ "unmetNeed": "Only about a third to a half of patients reach clinical remission on any one advanced therapy, and the most effective oral options (JAK inhibitors) carry a boxed warning. Patients and payers want an oral agent with injectable-class efficacy and a clean safety label, and a higher remission ceiling in patients who fail first-line biologics.",
+ "drugs": [
+  {
+   "drug": "obefazimod",
+   "brand": "",
+   "company": "Abivax SA",
+   "ticker": "ABVX",
+   "tracked": true,
+   "trackedTicker": "ABVX",
+   "mechanism": "Raises expression of microRNA-124 (miR-124), which dampens several inflammatory cytokine pathways.",
+   "modality": "Oral small molecule",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 complete; FDA pre-NDA alignment 30 Jul 2026; NDA submission guided by year-end 2026 and not announced as of 25 Nov 2026. Crohn's Phase 2b (ENHANCE-CD) topline mid-2027.",
+   "dosing": "Oral, once daily (25 mg or 50 mg studied; NDA dose undisclosed)",
+   "keyTrial": "ABTECT-1 (n=636) and ABTECT-2 (n=636): 8-week induction, placebo-controlled, 2:1:1 to 50 mg, 25 mg or placebo. ABTECT maintenance: 580 induction responders re-randomised to 25 mg, 50 mg or placebo for 44 weeks.",
+   "efficacy": "Week 8 clinical remission: ABTECT-1 21.7% (50 mg) and 23.8% (25 mg) vs 2.5% placebo; ABTECT-2 19.8% (50 mg) and 11.3% (25 mg, missed) vs 6.3%; pooled 50 mg placebo-adjusted 16.4%. Week 44 clinical remission 51.3% (50 mg) and 50.8% (25 mg) vs 10.4% placebo; endoscopic remission 47.7% and 41.5% vs 9.9%.",
+   "safety": "Induction headache 24.1% (50 mg) and 16% (25 mg) vs 6% placebo; nausea 7.2% and 5.0% vs 1.3%. Maintenance discontinuation for adverse events 4.6% (50 mg), 2.6% (25 mg), 6.8% placebo; non-skin malignancy 0.91 per 100 patient-years at 50 mg vs 0.00 at 25 mg and placebo (small counts), and more skin cancers at 50 mg. No boxed warning proposed or hold disclosed.",
+   "differentiation": "Once-daily oral agent with a new mechanism (not JAK, S1P or an antibody) and a 44-week remission gap of about 41 points over placebo in re-randomised responders.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/ABVX/"
+  },
+  {
+   "drug": "upadacitinib",
+   "brand": "Rinvoq",
+   "company": "AbbVie",
+   "ticker": "ABBV",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective Janus kinase 1 (JAK1) inhibitor.",
+   "modality": "Oral small molecule",
+   "status": "Approved",
+   "statusDetail": "US approval UC March 2022 and CD May 2023 (from memory), after TNF blocker failure or when TNF blockers are clinically inadvisable; label revised Nov 2026.",
+   "dosing": "Oral, once daily: UC 45 mg for 8 weeks then 15 mg (30 mg for refractory, severe or extensive disease); CD 45 mg for 12 weeks then 15 mg (30 mg in the same patients)",
+   "keyTrial": "UC-1 and UC-2 induction (U-ACHIEVE and U-ACCOMPLISH; n=473 and 515) and UC-3 maintenance (n=451 responders); CD induction (CD-1, CD-2; n=857 analysed) and 52-week maintenance (CD-3), all vs placebo.",
+   "efficacy": "UC clinical remission week 8: 26% vs 5% and 33% vs 4% (adjusted difference 22 and 29 points); week 52: 42% (15 mg) and 52% (30 mg) vs 12% placebo. CD clinical remission week 12: 36% vs 18% and 46% vs 23%; week 52: 42% (15 mg) and 55% (30 mg) vs 14%.",
+   "safety": "Boxed warning: serious infections, mortality, malignancy, major adverse cardiovascular events and thrombosis. UC induction: acne 6% vs 1%, neutropenia 5% vs <1%, creatine phosphokinase rise 5% vs 1%; UC maintenance herpes zoster 5% (15 mg) and 6% (30 mg) vs 0%. The label does not give a discontinuation rate for adverse events (unverified from other sources).",
+   "differentiation": "Highest placebo-adjusted induction and 52-week remission among oral agents and the fastest onset (as early as week 2), at the cost of a boxed warning and second-line labeling.",
+   "annualSalesUSDm": 8304,
+   "salesYear": "2025 (all indications)",
+   "sourceUrl": "https://www.rxabbvie.com/pdf/rinvoq_pi.pdf"
+  },
+  {
+   "drug": "risankizumab",
+   "brand": "Skyrizi",
+   "company": "AbbVie",
+   "ticker": "ABBV",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Interleukin-23 (IL-23) p19 antibody.",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "US approval CD June 2022 and UC June 2024 (from memory); subcutaneous induction for CD approved Oct 2026 (label revised 10/2026).",
+   "dosing": "UC: 1,200 mg IV at weeks 0, 4, 8, then 180 or 360 mg SC at week 12 and every 8 weeks. CD: 600 mg IV (weeks 0, 4, 8) or 720 mg SC (weeks 0, 2, 4, 8), then 180 or 360 mg SC every 8 weeks.",
+   "keyTrial": "UC: INSPIRE induction (n=966) and COMMAND maintenance (n=547 responders), placebo-controlled. CD: ADVANCE (n=850) and MOTIVATE (n=569) IV induction, FORTIFY maintenance (n=382) and AFFIRM SC induction (n=274), placebo-controlled.",
+   "efficacy": "UC clinical remission: week 12 24% vs 8% (adjusted difference 16 points); week 52 45% (180 mg) and 41% (360 mg) vs 26% placebo. CD at week 12 (600 mg IV): clinical remission 45% vs 25% and 42% vs 20%; endoscopic response 40% vs 12% and 29% vs 11%; SC induction clinical remission 56% vs 30%.",
+   "safety": "No boxed warning; liver enzymes and bilirubin checked before IBD treatment. UC maintenance arthralgia 5.3% (180 mg) and 9.6% (360 mg) vs 4.6%; CD maintenance serious infections 2.6% (180 mg) and 5.6% (360 mg) vs 2.1%. Discontinuation rates not extracted (unverified).",
+   "differentiation": "AbbVie reports a 75% capture rate among IL-23 drugs in first-line IBD, and the label adds SC induction in CD; a head-to-head vs vedolizumab (REVAMP) in UC reads out in 2027.",
+   "annualSalesUSDm": 17562,
+   "salesYear": "2025 (all indications)",
+   "sourceUrl": "https://www.rxabbvie.com/pdf/skyrizi_pi.pdf"
+  },
+  {
+   "drug": "guselkumab",
+   "brand": "Tremfya",
+   "company": "Johnson & Johnson",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Interleukin-23 (IL-23) p19 antibody that also binds CD64.",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "US approval UC September 2024; CD March 2025 (from memory); subcutaneous induction for UC and CD approved September 2025; label revised 05/2026.",
+   "dosing": "Induction 200 mg IV or 400 mg SC at weeks 0, 4, 8; maintenance 100 mg SC every 8 weeks or 200 mg SC every 4 weeks",
+   "keyTrial": "UC: QUASAR induction (UC1, n=701) and maintenance (UC2, n=568 responders), plus ASTRO SC induction (UC4, n=395). CD: GALAXI (Phase 2/3, with ustekinumab reference) and GRAVITI (SC induction), placebo-controlled.",
+   "efficacy": "UC clinical remission: week 12 23% vs 8% (15 points, IV); SC induction 26% vs 7% (19 points); week 44 45% (100 mg) and 50% (200 mg) vs 19% placebo. CD clinical remission week 12 about 47% (IV) and 56% (SC) vs about 15 to 22% placebo (partly garbled label table, unverified).",
+   "safety": "No boxed warning; liver enzymes and bilirubin checked before UC and CD treatment. UC maintenance injection site reactions 8.9% (200 mg) vs 1%, arthralgia 7.9% vs 6.8%; serious infections 0.8% vs 0% through week 44.",
+   "differentiation": "Only IL-23 antibody labeled with both IV and SC induction in UC and CD, and AbbVie says it mostly takes second-line IBD share.",
+   "annualSalesUSDm": 5200,
+   "salesYear": "2025 (all indications; press-reported)",
+   "sourceUrl": "https://www.jnjlabels.com/package-insert/product-monograph/prescribing-information/TREMFYA-pi.pdf"
+  },
+  {
+   "drug": "mirikizumab",
+   "brand": "Omvoh",
+   "company": "Eli Lilly",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Interleukin-23 (IL-23) p19 antibody.",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "US approval UC October 2023 (memory); CD January 2025 (label updated 1/2025; current label 11/2025).",
+   "dosing": "UC: 300 mg IV at weeks 0, 4, 8, then 200 mg SC every 4 weeks from week 12. CD: 900 mg IV at weeks 0, 4, 8, then 300 mg SC every 4 weeks.",
+   "keyTrial": "UC: LUCENT-1 induction (n=1,279) and LUCENT-2 maintenance. CD: VIVID-1 (n=1,150 enrolled in the Phase 3 programme, with ustekinumab reference arm), 52 weeks.",
+   "efficacy": "UC clinical remission: week 12 24% vs 15% (10 points, label); week 40 51% vs 27% in week-12 responders. CD at week 52: clinical remission 53% vs 36%; endoscopic response 46% vs 23%.",
+   "safety": "No boxed warning; liver tests monitored. UC maintenance: injection site reactions 9% vs 4%, arthralgia 7% vs 4%, headache 4% vs 2%, rash 4% vs 1%. CD 52-week: upper respiratory infections 28% vs 22%, injection site reactions 10% vs 4%, elevated liver tests 5% vs 4%.",
+   "differentiation": "Early IL-23 entrant with a 52-week CD endoscopic response of 46%, but a smaller placebo gap than Skyrizi or Rinvoq in UC induction.",
+   "annualSalesUSDm": 352,
+   "salesYear": "Q4 2025 annualised from a third-party report of $88m (unverified; Lilly's full-year row not located)",
+   "sourceUrl": "https://uspl.lilly.com/omvoh/omvoh.html"
+  },
+  {
+   "drug": "vedolizumab",
+   "brand": "Entyvio",
+   "company": "Takeda",
+   "ticker": "TAK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Gut-selective alpha4beta7 integrin antibody that blocks lymphocyte homing to the intestine.",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "US approval 2014 for UC and CD; SC pen available; label updated Feb 2026.",
+   "dosing": "300 mg IV at weeks 0, 2, 6 then every 8 weeks, or switch to 108 mg SC every 2 weeks after two IV doses",
+   "keyTrial": "GEMINI 1 (UC; induction n=374 randomised, maintenance n=248 responders) and GEMINI 2/3 (CD), placebo-controlled; VISIBLE trials for SC.",
+   "efficacy": "UC clinical remission (complete Mayo score): week 6 17% vs 5% (12 points); week 52 42% (every 8 weeks) vs 16% placebo. CD clinical remission week 6 15% vs 7% in GEMINI 2 and 15% vs 12% (not significant) in GEMINI 3.",
+   "safety": "No boxed warning; most common adverse events (3% or more, IV pooled UC and CD) nasopharyngitis 13% vs 7%, headache 12% vs 11%, arthralgia 12% vs 10%, nausea 9% vs 8%. Gut selectivity gives a low systemic infection signal (long-standing class view).",
+   "differentiation": "Safest advanced therapy for older or infection-prone patients, with slow onset and lower remission than IL-23 antibodies or JAKs.",
+   "annualSalesUSDm": 6400,
+   "salesYear": "Takeda FY2025 (year to Mar 2026): JPY 958.0bn, about $6.4bn at JPY 150 per USD (my conversion)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=6e94621c-1a95-4af9-98d1-52b9e6f1949c&type=pdf"
+  },
+  {
+   "drug": "ozanimod",
+   "brand": "Zeposia",
+   "company": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Sphingosine-1-phosphate (S1P) receptor 1 and 5 modulator that traps lymphocytes in lymph nodes.",
+   "modality": "Oral small molecule",
+   "status": "Approved",
+   "statusDetail": "US approval for UC 2021 (memory); no Crohn's indication (Crohn's Phase 3 did not support a filing, from memory, unverified).",
+   "dosing": "Oral, once daily after a 7-day titration (0.23 mg, 0.46 mg, then 0.92 mg)",
+   "keyTrial": "TRUE NORTH: induction (n=645 in the 0.92 mg and placebo arms, 10 weeks) and 52-week maintenance, placebo-controlled.",
+   "efficacy": "UC clinical remission: week 10 18% vs 6% (12 points); week 52 37% vs 19% in week-10 responders (19 points).",
+   "safety": "No boxed warning. The medication guide lists upper respiratory infection, orthostatic hypotension, back pain and headache as common, with liver test increases; rates not extracted (unverified). Requires titration, baseline electrocardiogram, liver, eye and blood pressure checks, and 5 weeks of infection monitoring after stopping (S1P class).",
+   "differentiation": "First oral S1P approved in UC, now overshadowed by etrasimod's no-titration label and by JAK and IL-23 efficacy.",
+   "annualSalesUSDm": 577,
+   "salesYear": "2025 (UC plus multiple sclerosis)",
+   "sourceUrl": "https://packageinserts.bms.com/pi/pi_zeposia.pdf"
+  },
+  {
+   "drug": "etrasimod",
+   "brand": "Velsipity",
+   "company": "Pfizer",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective sphingosine-1-phosphate (S1P) receptor 1, 4 and 5 modulator.",
+   "modality": "Oral small molecule",
+   "status": "Approved",
+   "statusDetail": "US approval for UC in October 2023 (label initial US approval 2023; label revised 8/2025); UC only.",
+   "dosing": "Oral 2 mg once daily, no titration",
+   "keyTrial": "ELEVATE UC 52 (n=433, 52 weeks) and ELEVATE UC 12 (n=354), placebo-controlled.",
+   "efficacy": "UC clinical remission: week 12 27% vs 7% (20 points) in the 52-week study and 26% vs 15% (11 points) in the 12-week study; week 52 32% vs 7% (treat-through design).",
+   "safety": "No boxed warning. 52-week trial: headache 9% vs 5%, elevated liver tests 6% vs 5%, dizziness 5% vs 2%, arthralgia 4% vs 2%, hypertension 3% vs 1%. Needs baseline cardiac, eye, liver and blood count assessment and infection monitoring for 5 weeks after stopping.",
+   "differentiation": "Oral S1P without dose titration and with a treat-through 52-week result, but a smaller induction effect than upadacitinib.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Marketed; Pfizer's Velsipity revenue not located in sources opened (0 is a placeholder, unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=65171e4a-d136-4abc-b08c-c40c1b486ff6&type=pdf"
+  },
+  {
+   "drug": "icotrokinra",
+   "brand": "Icotyde (psoriasis)",
+   "company": "Johnson & Johnson",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Targeted oral peptide that blocks the interleukin-23 (IL-23) receptor.",
+   "modality": "Oral peptide",
+   "status": "Phase 3",
+   "statusDetail": "UC Phase 3 (NCT07196748, 896 enrolled) primary completion 14 Jan 2028 (estimated); CD Phase 2/3 (NCT07196722, n=1,092) primary completion Sep 2028. Approved for psoriasis in March 2026.",
+   "dosing": "Oral tablet, once daily",
+   "keyTrial": "ANTHEM-UC Phase 2b (n=252; 400, 200, 100 mg or placebo, 12 weeks), published in NEJM Oct 2026.",
+   "efficacy": "Week 12 clinical remission 30% (400 mg) vs 11% placebo (P=0.006); 24% at 200 mg (P=0.054); endoscopic improvement 37% vs 14% at 400 mg; clinical response 55 to 63% vs 27%.",
+   "safety": "Adverse events 60% (400 mg), 66% (200 mg), 66% (100 mg) vs 62% placebo through week 28; serious events 2%, 5%, 0% vs 10%.",
+   "differentiation": "Targets the proven IL-23 pathway in a pill, so it could pair antibody-class safety with oral convenience.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Launched in psoriasis March 2026; not marketed in IBD",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07196748"
+  },
+  {
+   "drug": "tulisokibart",
+   "brand": "",
+   "company": "Merck",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Antibody against tumor necrosis factor-like ligand 1A (TL1A), acting on inflammation and fibrosis pathways.",
+   "modality": "Monoclonal antibody",
+   "status": "Phase 3",
+   "statusDetail": "ATLAS-UC Study 2 (induction only) met its primary endpoint 22 Jun 2026; Study 1 (induction plus 52-week maintenance, primary completion 12 Aug 2026) data not announced as of 25 Nov 2026. CD Phase 3 (ARES-CD, NCT06430801) primary completion Oct 2028.",
+   "dosing": "IV induction, then SC maintenance (Phase 3 high and low dose arms)",
+   "keyTrial": "ATLAS-UC Phase 3 (NCT06052059, n=1,109 in two placebo-controlled studies); Phase 2 ARTEMIS-UC (NEJM 2024, 135 in cohort 1).",
+   "efficacy": "Phase 2 week 12 clinical remission 26% vs 1% placebo (25 points) in cohort 1. Phase 3 Study 2 met the week 12 remission primary endpoint and key secondaries; Merck released no numbers.",
+   "safety": "Merck reports no safety concerns in Phase 3 consistent with Phase 2, where adverse events were similar to placebo. Phase 2 CD single-arm: any adverse event 78%, serious 15% (none drug-related; unverified).",
+   "differentiation": "Leading TL1A antibody with the first positive Phase 3 UC result in the class and a possible biomarker (genetic response test) to select patients.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.merck.com/news/mercks-tulisokibart-met-primary-and-key-secondary-endpoints-in-the-phase-3-atlas-uc-induction-only-study-in-patients-with-moderately-to-severely-active-ulcerative-colitis-uc/"
+  },
+  {
+   "drug": "duvakitug",
+   "brand": "",
+   "company": "Sanofi / Teva",
+   "ticker": "SNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Antibody against tumor necrosis factor-like ligand 1A (TL1A).",
+   "modality": "Monoclonal antibody",
+   "status": "Phase 3",
+   "statusDetail": "UC Phase 3 induction (NCT07184996, n=980) primary completion 9 May 2028 and maintenance (NCT07185009) 21 Sep 2028 (estimated); CD Phase 3 induction primary completion May 2029.",
+   "dosing": "SC; Phase 2b used a 2,250 mg load then 450 or 900 mg every 2 weeks",
+   "keyTrial": "RELIEVE UCCD Phase 2b (UC n=137, CD n=139; 450 mg, 900 mg or placebo; week 14), Lancet Gastroenterology and Hepatology 2026.",
+   "efficacy": "UC week 14 clinical remission 36% (450 mg) and 48% (900 mg) vs 20% placebo (900 mg difference 26 points, credible interval 8 to 44). CD week 14 endoscopic response 26% and 48% vs 13% (900 mg difference 33 points). 44-week extension UC remission 47% and 58% (descriptive, 130 responders).",
+   "safety": "UC any adverse event 49% (450 mg), 43% (900 mg), 52% placebo; one serious event at 900 mg. CD serious events 13% (450 mg), 2% (900 mg), 11% placebo. No new safety concerns in the extension.",
+   "differentiation": "Only TL1A antibody with Phase 2b data in both UC and CD and an SC-only regimen, with a high 900 mg effect.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42726749,42660189,42462750,42462749,42166713"
+  },
+  {
+   "drug": "afimkibart",
+   "brand": "",
+   "company": "Roche",
+   "ticker": "RHHBY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Antibody against tumor necrosis factor-like ligand 1A (TL1A).",
+   "modality": "Monoclonal antibody",
+   "status": "Phase 3",
+   "statusDetail": "UC induction study AMETRINE-1 (NCT06588855, n=375) primary completion 26 Oct 2026 (actual); topline not announced as of 25 Nov 2026. UC induction plus maintenance study (NCT06589986, n=400) primary completion 30 Jan 2027 (estimated); SC induction study (NCT07846683, n=350) May 2028.",
+   "dosing": "IV induction then SC in the main UC studies (doses not listed on ClinicalTrials.gov); separate SC induction study",
+   "keyTrial": "AMETRINE-1 Phase 3 UC induction (n=375, placebo-controlled, week 12 clinical remission by modified Mayo score).",
+   "efficacy": "No Phase 3 results located; Phase 2b (TUSCANY-2) numbers not verified in this session.",
+   "safety": "No Phase 3 safety data located.",
+   "differentiation": "Third TL1A antibody in Phase 3 and the second to finish a UC induction study; Roche acquired it with Telavant (from memory, unverified).",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06588855"
+  },
+  {
+   "drug": "emvistegrast",
+   "company": "Gilead Sciences",
+   "ticker": "GILD",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Oral selective alpha4beta7 integrin inhibitor (GS-1427) that blocks lymphocyte homing to the gut.",
+   "modality": "Oral small molecule",
+   "status": "Phase 2",
+   "statusDetail": "SWIFT Phase 2 (NCT06290934; registry: active, not recruiting, updated 9 Apr 2026). Gilead announced 12-week induction results on 19 Oct 2026 at UEG Week; blinded maintenance to week 52 and extension to week 116 are ongoing. Gilead says it plans to start a Phase 3 monotherapy study in 2027; a ClinicalTrials.gov search for emvistegrast or GS-1427 on 27 Nov 2026 returned only SWIFT.",
+   "dosing": "Oral once daily; 25, 75 and 200 mg studied (efficacy figures released for 200 mg only)",
+   "keyTrial": "SWIFT (NCT06290934): randomized, double-blind, placebo-controlled, dose-ranging Phase 2 in adults with moderately to severely active UC (modified Mayo 5 to 9, endoscopic subscore 2 or more); 238 participants in the safety set (178 on drug across 25, 75 and 200 mg, 60 placebo); 12-week induction, then blinded maintenance.",
+   "efficacy": "Week 12 clinical response (modified Mayo, primary endpoint) 66% at 200 mg vs 37% placebo (nominal P<0.001). Clinical remission (secondary endpoint) 31% (18/59) vs 8% (5/60), nominal P<0.05. Endoscopic improvement 39% (23/59) vs 12% (7/60); mucosal healing 24% vs 10%. All p-values nominal; 25 mg and 75 mg efficacy not released.",
+   "safety": "Adverse events 36% (64/178) on drug vs 37% (22/60) placebo, largely grade 2 or lower; 4 serious events (2%) on drug and none on placebo, all judged unrelated; 3 of 238 (1%) stopped for adverse events. About 78% of participants were advanced-therapy naive or had not failed an advanced therapy and 22% had failed one or two; prior vedolizumab or other integrin antagonist exposure was excluded.",
+   "differentiation": "Oral gut-selective integrin blocker (the vedolizumab mechanism in a pill) with a 23-point induction remission gap at 200 mg in a mostly advanced-therapy-naive population; maintenance and durability data are still pending.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.gilead.com/company/company-statements/2026/phase-2-swift-study-of-emvistegrast-a-potential-differentiated-once-daily-oral-treatment-meets-primary-endpoint-in-ulcerative-colitis",
+   "_phase2Sweep": true
+  },
+  {
+   "drug": "tamuzimod",
+   "company": "Ventyx Biosciences (Eli Lilly agreed to acquire it, announced Jan 2026; closing not confirmed from a primary release)",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Selective sphingosine 1-phosphate receptor 1 (S1P1) modulator that traps lymphocytes in lymph nodes.",
+   "modality": "Oral small molecule",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 induction trial (NCT05156125, also VTX002) published in Lancet Gastroenterol Hepatol, Jan 2025 online. Registry (verified Apr 2026, last update 30 Apr 2026) shows TERMINATED because the sponsor ended the open-label extension after induction and long-term extension were completed, not for safety. A ClinicalTrials.gov search for tamuzimod or VTX002 on 27 Nov 2026 found no other UC trial, so there is no active UC study; the program's future is unconfirmed.",
+   "dosing": "Oral once daily; 30 mg and 60 mg studied",
+   "keyTrial": "NCT05156125: randomized, double-blind, placebo-controlled Phase 2 induction, 213 randomized (60 mg n=70, 30 mg n=73, placebo n=70), 13 weeks, adults with inadequate response, loss of response or intolerance to one or more approved UC therapies; efficacy analysis restricted to baseline modified Mayo 5 to 9 (4 patients excluded).",
+   "efficacy": "Week 13 clinical remission 28% (19/68) at 60 mg and 24% (17/71) at 30 mg vs 11% (8/70) placebo; risk difference 16.5 points (95% CI 3.2 to 29.4, p=0.018) at 60 mg and 12.5 points (-0.2 to 24.9, p=0.041) at 30 mg.",
+   "safety": "Treatment-emergent adverse events 47% at both doses vs 34% placebo, mostly mild or moderate; no AV block, bradycardia, macular oedema, severe or opportunistic infections, malignancies or deaths in the induction trial.",
+   "differentiation": "S1P1-selective agent aiming to avoid S1P3-related cardiac effects; induction gap sits below the Rinvoq benchmark and no active UC follow-on trial was found.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39793589",
+   "_phase2Sweep": true
+  },
+  {
+   "drug": "MORF-057 (LY4268989)",
+   "company": "Eli Lilly (from Morphic Therapeutic)",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Selective oral inhibitor of alpha4beta7 integrin that blocks T-cell homing to the gut.",
+   "modality": "Oral small molecule",
+   "status": "Phase 2",
+   "statusDetail": "EMERALD-1 Phase 2 (NCT05611671) completed (primary completion Nov 2024; registry updated 15 Oct 2026) with results posted. Lilly runs further Phase 2 trials as LY4268989, both recruiting: a UC study (NCT07415044, n=1,431 estimated, primary completion Jun 2030) and a combination with mirikizumab (NCT07186101, n=252 estimated, May 2027).",
+   "dosing": "Oral; 200 mg twice daily, 100 mg twice daily and 100 mg once daily (morning) studied",
+   "keyTrial": "EMERALD-1 (NCT05611671): randomized, double-blind, placebo-controlled Phase 2, 280 adults with moderately to severely active UC (69 at 200 mg twice daily, 71 at 100 mg twice daily, 70 at 100 mg once daily, 70 placebo), 12 weeks.",
+   "efficacy": "Week 12 clinical remission by modified Mayo 31.9% at 200 mg twice daily, 23.9% at 100 mg twice daily and 17.1% at 100 mg once daily vs 24.3% placebo (registry-posted); registry risk differences 6.7 points (95% CI -7.8 to 21.2), -0.4 and -6.9, none separating from placebo. Clinical response 62.3%, 53.5% and 57.1% vs 54.3%. The placebo remission rate was high.",
+   "safety": "Registry adverse event table to week 12: serious events 1 of 70 (200 mg twice daily), 3 of 71 (100 mg twice daily), 0 of 70 (100 mg once daily) and 1 of 69 placebo; no deaths.",
+   "differentiation": "Oral gut-selective integrin inhibitor now being tested alone and combined with mirikizumab; induction signal did not separate from placebo in Phase 2.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05611671",
+   "_phase2Sweep": true
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted clinical remission at the end of UC induction (percentage points; modified Mayo score, week 8 to 12)",
+   "unit": "points",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial. The approved and late-stage drugs are shown on Phase 3 or label data. The Phase 2 results of tulisokibart, duvakitug, icotrokinra, emvistegrast, tamuzimod and MORF-057 were first left out for their small samples and wide confidence intervals; the Phase 2 sweep added them for the best-in-class watch, so read them as early signals, not as matches for Phase 3 figures. Timepoints run from week 8 (upadacitinib, obefazimod) to week 12, and to week 13 or 14 for tamuzimod and duvakitug; stool-frequency rules differ by programme, and prior-biologic mix differs. Vedolizumab is left out because its week 6 result uses the complete Mayo score.",
+   "values": [
+    {
+     "drug": "upadacitinib",
+     "value": 25.5,
+     "note": "U-ACHIEVE 22 and U-ACCOMPLISH 29 points at week 8 (45 mg, label); mean of the two"
+    },
+    {
+     "drug": "etrasimod",
+     "value": 20,
+     "note": "ELEVATE UC 52, week 12: 27% vs 7% (label)"
+    },
+    {
+     "drug": "obefazimod",
+     "value": 16.4,
+     "note": "ABTECT-1/-2 pooled, 50 mg, week 8 (company data)"
+    },
+    {
+     "drug": "risankizumab",
+     "value": 16,
+     "note": "INSPIRE, 1,200 mg IV, week 12, label: 24% vs 8%"
+    },
+    {
+     "drug": "guselkumab",
+     "value": 15,
+     "note": "QUASAR induction, 200 mg IV, week 12, label: 23% vs 8%"
+    },
+    {
+     "drug": "ozanimod",
+     "value": 12,
+     "note": "TRUE NORTH, 0.92 mg, week 10, label: 18% vs 6%"
+    },
+    {
+     "drug": "mirikizumab",
+     "value": 10,
+     "note": "LUCENT-1, week 12, label: 24% vs 15%"
+    },
+    {
+     "drug": "emvistegrast",
+     "value": 22.2,
+     "note": "SWIFT Phase 2, 200 mg once daily, week 12, 18/59 vs 5/60 placebo; secondary endpoint, company release, other doses not reported",
+     "_phase2Sweep": true
+    },
+    {
+     "drug": "tamuzimod",
+     "value": 16.5,
+     "note": "Phase 2 NCT05156125, 60 mg once daily, week 13, 68 vs 70 placebo (28% vs 11%); primary endpoint",
+     "_phase2Sweep": true
+    },
+    {
+     "drug": "MORF-057 (LY4268989)",
+     "value": 6.7,
+     "note": "EMERALD-1 Phase 2, 200 mg twice daily, week 12, 69 vs 70 placebo; not significant, high placebo rate",
+     "_phase2Sweep": true
+    },
+    {
+     "drug": "tulisokibart",
+     "value": 25,
+     "note": "Phase 2, week 12, 18/68 vs 1/67 placebo (an unusually low placebo rate), 95% CI 14 to 37; Phase 3 positive, figures not released",
+     "_phase2Sweep": true
+    },
+    {
+     "drug": "duvakitug",
+     "value": 26,
+     "note": "Phase 2b, 900 mg every 2 weeks, week 14, 46 vs 44 placebo; Bayesian estimate (credible interval 8 to 44); the 450 mg arm gave 15",
+     "_phase2Sweep": true
+    },
+    {
+     "drug": "icotrokinra",
+     "value": 19,
+     "note": "ANTHEM-UC Phase 2b, 400 mg once daily, week 12, 63 vs 63 placebo (30% vs 11%); secondary endpoint, best dose",
+     "_phase2Sweep": true
+    }
+   ]
+  },
+  {
+   "name": "Placebo-adjusted clinical remission at week 40 to 52 in induction responders re-randomised to drug or placebo (percentage points)",
+   "unit": "points",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial. All use a responder-withdrawal design (week 40 to 52), but induction regimens, response definitions and placebo remission rates differ (obefazimod 10%, upadacitinib 12%, vedolizumab 16%, guselkumab and ozanimod 19%, risankizumab 26%, mirikizumab 27%). Obefazimod is company data at week 44 in 580 responders; etrasimod is left out because its 52-week study was treat-through. Tolerability is not charted because no comparable rate exists across labels.",
+   "values": [
+    {
+     "drug": "obefazimod",
+     "value": 40.9,
+     "note": "ABTECT maintenance, 50 mg, week 44: 51.3% vs 10.4% (25 mg: 40.4)"
+    },
+    {
+     "drug": "upadacitinib",
+     "value": 31,
+     "note": "UC-3, 15 mg, week 52, label: 42% vs 12% (30 mg: 39)"
+    },
+    {
+     "drug": "vedolizumab",
+     "value": 26,
+     "note": "GEMINI 1, every 8 weeks, week 52, label: 42% vs 16%"
+    },
+    {
+     "drug": "guselkumab",
+     "value": 25,
+     "note": "QUASAR maintenance, 100 mg every 8 weeks, week 44, label: 45% vs 19% (200 mg: 30)"
+    },
+    {
+     "drug": "mirikizumab",
+     "value": 22,
+     "note": "LUCENT-2, week 40, label: 51% vs 27%"
+    },
+    {
+     "drug": "risankizumab",
+     "value": 20,
+     "note": "COMMAND, 180 mg, week 52, label: 45% vs 26% (360 mg: 16)"
+    },
+    {
+     "drug": "ozanimod",
+     "value": 19,
+     "note": "TRUE NORTH maintenance, week 52, label: 37% vs 19%"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "ABVX",
+   "assetId": "obefazimod-ulcerative-colitis",
+   "drug": "obefazimod",
+   "verdict": "Differentiated",
+   "summary": "Obefazimod has a complete Phase 3 package in UC with a large 44-week remission gap and an oral once-daily profile without a boxed warning, but its induction effect is mid-pack and the 50 mg dose carries an unresolved malignancy imbalance. The NDA is due by year-end 2026, which would put it on the market ahead of icotrokinra and the TL1A antibodies.",
+   "efficacyVs": "Induction: pooled 16.4 points placebo-adjusted at week 8 (50 mg), level with risankizumab (16) and guselkumab (15) at week 12 on label figures, below upadacitinib (22 to 29) and etrasimod (20), and above ozanimod (12) and mirikizumab (10). Maintenance: 44-week remission 51% vs 10% (about 41 points) in 580 re-randomised responders, against upadacitinib 31 to 39 points at 52 weeks, vedolizumab 26, guselkumab 25 to 30, mirikizumab 22, risankizumab 16 to 20 and ozanimod 19; the comparison is cross-trial and obefazimod's placebo rate (10%) is the lowest of the group.",
+   "safetyVs": "No boxed warning and no clinical hold, which beats the JAK class. Headache (24% at 50 mg vs 6%) and a non-skin malignancy rate of 0.91 per 100 patient-years at 50 mg vs 0.00 at 25 mg (counts of one to three) are the issues, and 25 mg had no non-skin malignancy but missed significance in ABTECT-2 induction.",
+   "convenienceVs": "Once-daily oral with no disclosed titration or first-dose cardiac monitoring (unlike ozanimod and etrasimod), against infusions or injections for biologics; versus Rinvoq it avoids JAK laboratory monitoring if the label is clean.",
+   "timingAndCommercial": "NDA submission by year-end 2026 implies an FDA decision around late 2027 on a standard review (my estimate). Abivax plans to launch alone in the US, with runway into Q4 2029 after the July 2026 offering of about $920m; incumbents (Skyrizi, Rinvoq, Tremfya) and payer step edits through biologics are the main barriers, and a short seller report (20 Nov 2026) questions photosafety and site quality.",
+   "whatWouldChangeView": "Upgrade on a filing accepted with two doses, no boxed or malignancy warning, and 25 mg efficacy confirmed in long-term data. Downgrade if FDA asks for more exposure at 50 mg or restricts use after biologics, or if a TL1A Phase 3 shows induction remission above 20 points placebo-adjusted."
+  },
+  {
+   "ticker": "ABVX",
+   "assetId": "obefazimod-crohns-disease",
+   "drug": "obefazimod",
+   "verdict": "Too early to call",
+   "summary": "There is no human efficacy data in Crohn's disease yet. The ENHANCE-CD Phase 2b (212 planned) reads out in mid-2027 after a delay from Q4 2026.",
+   "efficacyVs": "No data. The bar is set by Rinvoq (week 12 clinical remission 36 to 46% vs 18 to 23%) and Skyrizi (42 to 45% vs 20 to 25%) on label figures, and by TL1A and icotrokinra programmes that are already in Phase 3 or Phase 2/3.",
+   "safetyVs": "No Crohn's safety data. The UC malignancy imbalance at 50 mg will shape dose selection.",
+   "convenienceVs": "Oral once daily would be unusual in CD, where only Rinvoq is an approved oral advanced therapy.",
+   "timingAndCommercial": "Phase 3 could not start before the mid-2027 readout, so approval would likely be after 2030, against IL-23 antibodies and TL1A drugs whose CD Phase 3 studies complete between 2028 and 2029.",
+   "whatWouldChangeView": "A week 12 Crohn's Disease Activity Index and endoscopic response clearly above placebo with a dose that avoids the UC cancer signal would move it to Comparable or Differentiated."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-01-30",
+   "dateLabel": "Jan 2027 (ClinicalTrials.gov estimate)",
+   "company": "Roche",
+   "drug": "afimkibart",
+   "event": "Primary completion of the Phase 3 UC induction plus maintenance study (NCT06589986, n=400)",
+   "whyItMatters": "First TL1A maintenance data in UC; it tests whether TL1A can match obefazimod's 44-week remission gap."
+  },
+  {
+   "date": "2027-01-31",
+   "dateLabel": "Q1 2027 (best estimate; not announced)",
+   "company": "Roche",
+   "drug": "afimkibart",
+   "event": "Topline from AMETRINE-1 Phase 3 UC induction (primary completion 26 Oct 2026, n=375)",
+   "whyItMatters": "Second TL1A Phase 3 UC induction readout after tulisokibart; a remission gap above 20 points would match the best approved drugs."
+  },
+  {
+   "date": "2027-02-28",
+   "dateLabel": "H1 2027 (best estimate; congress not announced)",
+   "company": "Merck",
+   "drug": "tulisokibart",
+   "event": "Full ATLAS-UC data: Study 1 (induction plus 52-week maintenance) with the Study 2 numbers, at a scientific congress",
+   "whyItMatters": "First Phase 3 TL1A remission rates and maintenance durability to compare with obefazimod's 44-week 41-point gap."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "2027 (best estimate)",
+   "company": "Merck",
+   "drug": "tulisokibart",
+   "event": "Regulatory submission for UC (timing not announced)",
+   "whyItMatters": "An FDA decision in 2028 would make tulisokibart the second novel-mechanism UC drug to market after obefazimod."
+  },
+  {
+   "date": "2027-08-31",
+   "dateLabel": "Aug 2027",
+   "company": "AbbVie",
+   "drug": "risankizumab",
+   "event": "Primary completion of REVAMP, the open-label head-to-head vs vedolizumab in biologic-naive UC (NCT06880744, n=573, week 48 endoscopic improvement)",
+   "whyItMatters": "A win would reinforce IL-23 antibody use in first line and add pressure on Entyvio share."
+  },
+  {
+   "date": "2028-01-14",
+   "dateLabel": "Jan 2028",
+   "company": "Johnson & Johnson",
+   "drug": "icotrokinra",
+   "event": "UC Phase 3 primary completion (n=896)",
+   "whyItMatters": "An oral IL-23 receptor blocker is the most direct oral competitor to obefazimod and could take its first-line oral position."
+  },
+  {
+   "date": "2028-05-09",
+   "dateLabel": "May 2028",
+   "company": "Sanofi / Teva",
+   "drug": "duvakitug",
+   "event": "UC Phase 3 induction primary completion (n=980; maintenance study completes Sep 2028)",
+   "whyItMatters": "The Phase 2b 900 mg effect (26 points) suggests the highest potential TL1A induction effect."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Abivax news index (NDA status, cash, short seller statement), StockTitan",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/ABVX/"
+  },
+  {
+   "name": "Skyrizi US prescribing information (label revision 10/2026)",
+   "date": "2026.10.01",
+   "url": "https://www.rxabbvie.com/pdf/skyrizi_pi.pdf"
+  },
+  {
+   "name": "Rinvoq prescribing information PDF (AbbVie, revised 11/2026)",
+   "date": "2026.11.01",
+   "url": "https://www.rxabbvie.com/pdf/rinvoq_pi.pdf"
+  },
+  {
+   "name": "Tremfya prescribing information (revised 05/2026)",
+   "date": "2026.05.01",
+   "url": "https://www.jnjlabels.com/package-insert/product-monograph/prescribing-information/TREMFYA-pi.pdf"
+  },
+  {
+   "name": "Omvoh prescribing information (Lilly, revised 11/2025)",
+   "date": "2025.11.01",
+   "url": "https://uspl.lilly.com/omvoh/omvoh.html"
+  },
+  {
+   "name": "Entyvio prescribing information, DailyMed (revision 2/2026)",
+   "date": "2026.02.01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=6e94621c-1a95-4af9-98d1-52b9e6f1949c&type=pdf"
+  },
+  {
+   "name": "Velsipity prescribing information, DailyMed (revised 8/2025)",
+   "date": "2025.08.01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=65171e4a-d136-4abc-b08c-c40c1b486ff6&type=pdf"
+  },
+  {
+   "name": "Zeposia prescribing information (BMS)",
+   "url": "https://packageinserts.bms.com/pi/pi_zeposia.pdf"
+  },
+  {
+   "name": "Icotrokinra ANTHEM-UC Phase 2b, NEJM 2026 (PubMed abstract set)",
+   "date": "2026.10.15",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42968944,42874103,42779386"
+  },
+  {
+   "name": "Duvakitug Phase 2b UC and CD, Lancet Gastroenterology and Hepatology 2026 (PubMed abstract set)",
+   "date": "2026.07.16",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42726749,42660189,42462750,42462749,42166713"
+  },
+  {
+   "name": "Tulisokibart ARTEMIS-UC, NEJM 2024 (PubMed abstract)",
+   "date": "2024.09.20",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39321363,40065559"
+  },
+  {
+   "name": "Merck: tulisokibart met primary endpoint in ATLAS-UC Study 2",
+   "date": "2026.06.22",
+   "url": "https://www.merck.com/news/mercks-tulisokibart-met-primary-and-key-secondary-endpoints-in-the-phase-3-atlas-uc-induction-only-study-in-patients-with-moderately-to-severely-active-ulcerative-colitis-uc/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06052059 (tulisokibart ATLAS-UC)",
+   "date": "2026.09.28",
+   "url": "https://clinicaltrials.gov/study/NCT06052059"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07196748 (icotrokinra UC Phase 3)",
+   "url": "https://clinicaltrials.gov/study/NCT07196748"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06588855 (afimkibart AMETRINE-1)",
+   "date": "2026.11.23",
+   "url": "https://clinicaltrials.gov/study/NCT06588855"
+  },
+  {
+   "name": "ClinicalTrials.gov API: afimkibart studies (AMETRINE-2 NCT06589986, AMETRINE-SC NCT07846683)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=afimkibart&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06880744 (REVAMP, risankizumab vs vedolizumab in UC)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06880744"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07185009 (duvakitug UC maintenance)",
+   "url": "https://clinicaltrials.gov/study/NCT07185009"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06430801 (tulisokibart CD Phase 3)",
+   "url": "https://clinicaltrials.gov/study/NCT06430801"
+  },
+  {
+   "name": "Teva news index: duvakitug Phase 2b extension at UEG Week",
+   "date": "2026.10.20",
+   "url": "https://www.stocktitan.net/news/TEVA/"
+  },
+  {
+   "name": "AbbVie third-quarter 2026 results (Skyrizi, Rinvoq sales; Skyrizi SC induction in CD)",
+   "date": "2026.10.30",
+   "url": "https://www.stocktitan.net/news/ABBV/abb-vie-reports-third-quarter-2026-financial-skpozn8jekev.html"
+  },
+  {
+   "name": "AbbVie full-year 2025 results (Skyrizi $17.562bn, Rinvoq $8.304bn)",
+   "date": "2026.02.04",
+   "url": "https://news.abbvie.com/2026-02-04-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2025-Financial-Results"
+  },
+  {
+   "name": "Takeda FY2025 Q4 earnings report (Entyvio JPY 958.0bn; US JPY 623.7bn)",
+   "date": "2026.06.05",
+   "url": "https://assets-dam.takeda.com/image/upload/v1780625950/Global/Investor/Financial-Results/FY2025/Q4_0605/qr2025_q4_er_en_20260605.pdf"
+  },
+  {
+   "name": "BMS Q4 2025 earnings exhibit (Zeposia $577m)",
+   "date": "2026.02.05",
+   "url": "https://www.boardroomalpha.com/sec/bmy-8-k-2026-02-05-0000014272-26-000002/a2025q4ex991.htm"
+  },
+  {
+   "name": "Fierce Pharma: Skyrizi gains, Tremfya $5.2bn 2025",
+   "date": "2026.02.04",
+   "url": "https://www.fiercepharma.com/pharma/abbvie-hitting-record-sales-high-skyrizi-gains-holds-its-own-growing-ibd-arena-despite-jj"
+  },
+  {
+   "name": "Fierce Pharma: Icotyde launch in psoriasis",
+   "date": "2026.04.14",
+   "url": "https://www.fiercepharma.com/pharma/jj-chasing-100b-year-shapes-immunology-dual-powerhouse-tremfya-and-newly-launched-icotyde"
+  },
+  {
+   "name": "ClinicalTrials.gov API: ulcerative colitis and Crohn's Phase 3 landscape (recruiting and active)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=ulcerative+colitis&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&pageSize=80"
+  },
+  {
+   "name": "Gilead: Phase 2 SWIFT study of emvistegrast meets primary endpoint in UC (company release)",
+   "date": "2026.10.19",
+   "url": "https://www.gilead.com/company/company-statements/2026/phase-2-swift-study-of-emvistegrast-a-potential-differentiated-once-daily-oral-treatment-meets-primary-endpoint-in-ulcerative-colitis"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06290934 (SWIFT, remission definition)",
+   "date": "2026.04.09",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06290934"
+  },
+  {
+   "name": "STAT News: Gilead emvistegrast Phase 2 (23% placebo-adjusted remission; paywalled, teaser read)",
+   "date": "2026.10.19",
+   "url": "https://statnews.com/2026/10/19/gilead-ibs-drug-succeeds-phase-2-trial"
+  },
+  {
+   "name": "Pharmacally: emvistegrast Phase 2 results summary (secondary)",
+   "date": "2026.10.20",
+   "url": "https://pharmacally.com/?p=26394"
+  },
+  {
+   "name": "Tamuzimod Phase 2, Lancet Gastroenterol Hepatol (PMID 39793589)",
+   "date": "2025.03.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39793589"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05156125 (tamuzimod, terminated OLE)",
+   "date": "2026.04.30",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05156125"
+  },
+  {
+   "name": "ClinicalTrials.gov tamuzimod / VTX002 search (no other UC trial)",
+   "date": "2026.11.27",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=tamuzimod+OR+VTX002&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05611671 (MORF-057 EMERALD-1 results)",
+   "date": "2026.10.15",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05611671"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07415044 (LY4268989 UC Phase 2)",
+   "date": "2026.11.24",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07415044"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07186101 (LY4268989 plus mirikizumab)",
+   "date": "2026.11.04",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07186101"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05291689 (MORF-057 Phase 2a)",
+   "date": "2026.03.11",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05291689"
+  },
+  {
+   "name": "Tulisokibart ARTEMIS-UC, NEJM (PMID 39321363)",
+   "date": "2024.09.26",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39321363"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04996797 (ARTEMIS-UC, remission definition)",
+   "date": "2026.09.01",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04996797"
+  },
+  {
+   "name": "Afimkibart TUSCANY-2, Lancet Gastroenterol Hepatol (PMID 40706613)",
+   "date": "2025.07.21",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40706613"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04090411 (TUSCANY-2 results, FDA remission definitions)",
+   "date": "2026.07.17",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04090411"
+  },
+  {
+   "name": "Duvakitug RELIEVE UCCD, Lancet Gastroenterol Hepatol (PMID 42462750)",
+   "date": "2026.07.16",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42462750"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05499130 (RELIEVE UCCD, remission definition)",
+   "date": "2026.03.27",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05499130"
+  },
+  {
+   "name": "Icotrokinra ANTHEM-UC, NEJM (PMID 42874103)",
+   "date": "2026.10.15",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42874103"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06049017 (ANTHEM-UC, remission definition)",
+   "date": "2026.04.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06049017"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05570006 (ABBV-668)",
+   "date": "2025.12.23",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05570006"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03341962 (vidofludimus calcium, IMU-838)",
+   "date": "2024.03.05",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03341962"
+  },
+  {
+   "name": "Vidofludimus calcium Phase 2 UC, Clin Transl Gastroenterol (PMID 39791563)",
+   "date": "2025.03.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39791563"
+  }
+ ],
+ "researchNotes": "Tracked-drug figures for obefazimod were taken as given from the company record; the only independent check (StockTitan, 24 Nov 2026) confirmed the NDA had not been submitted and the year-end 2026 guidance. Labels were converted from PDF to text and read directly for Skyrizi, Rinvoq, Tremfya, Entyvio, Zeposia, Velsipity and Omvoh. Not verified: epidemiology (from memory); US approval dates for Rinvoq, Skyrizi, Tremfya CD and Zeposia UC (from memory); Omvoh sales (Q4 2025 $88m comes from a third-party summary, full-year row not found); Velsipity sales (not located); Tremfya's $5.2bn is press-reported; Entyvio USD figure is my yen conversion; the Tremfya CD induction rates and Skyrizi/Tremfya discontinuation rates (label tables partly garbled or absent); ozanimod's failed Crohn's Phase 3; afimkibart Phase 2 numbers and Phase 3 topline; Merck's ATLAS-UC Study 1 data, filing date and congress (my estimates, no release found in the Merck feed pages checked). Phase 2 results (tulisokibart 25 points, duvakitug 26, icotrokinra 19 at induction) were dropped from the charts because they are not comparable with Phase 3 data. A like-for-like tolerability chart is not possible from labels, so none is shown. Left out to keep the table to 12 drugs: anti-TNFs (infliximab, adalimumab, golimumab), ustekinumab and its biosimilars, tofacitinib, filgotinib, ponesimod (Vanda UC Phase 3, primary completion 2029) and combination programmes (guselkumab plus golimumab, mirikizumab plus tirzepatide, primary completions 2028). All cross-trial comparisons are indirect and differ in endpoint definitions, timepoints and prior-biologic mix.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [
+   "emvistegrast",
+   "tamuzimod",
+   "MORF-057 (LY4268989)"
+  ],
+  "valuesAdded": [
+   {
+    "drug": "emvistegrast",
+    "metric": "Placebo-adjusted clinical remission at the end of UC induction (percentage points; modified Mayo score, week 8 to 12)",
+    "value": 22.2,
+    "detail": "SWIFT Phase 2 (NCT06290934), emvistegrast 200 mg once daily, week 12, 59 on drug vs 60 placebo: clinical remission 31% (18/59) vs 8% (5/60), a secondary endpoint (primary was clinical response). 23 is the difference of the two rounded published rates (STAT also reports 23 points placebo-adjusted); the raw counts give 22.2. Registry definition of remission matches the metric: modified Mayo of 2 or less with stool frequency 1 or less and not above baseline, rectal bleeding 0, endoscopy 1 or less excluding friability. Company release (nominal P<0.05, no confidence interval); 200 mg is the only dose reported; 78% advanced-therapy naive; week 12 vs week 8 for upadacitinib; Phase 2. Third check, 27 Nov 2026: the value is now the 22.2 points the counts give, not the 23 from the rounded rates. Only the 200 mg arm was reported; the 75 mg and 25 mg arms were not.",
+    "sourceUrl": "https://www.gilead.com/company/company-statements/2026/phase-2-swift-study-of-emvistegrast-a-potential-differentiated-once-daily-oral-treatment-meets-primary-endpoint-in-ulcerative-colitis"
+   },
+   {
+    "drug": "tamuzimod",
+    "metric": "Placebo-adjusted clinical remission at the end of UC induction (percentage points; modified Mayo score, week 8 to 12)",
+    "value": 16.5,
+    "detail": "Phase 2 induction trial NCT05156125, tamuzimod 60 mg once daily, week 13 (one week later than the metric window), 68 on drug vs 70 placebo (213 randomized). Published risk difference 16.5 points (95% CI 3.2 to 29.4); rates 28% (19/68) vs 11% (8/70). Remission = stool frequency 1 or less, rectal bleeding 0, endoscopy 1 or less excluding friability (matches the metric). Efficacy set restricted to baseline modified Mayo 5 to 9; 30 mg gave 12.5 (CI -0.2 to 24.9). Registered as primary endpoint.",
+    "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39793589"
+   },
+   {
+    "drug": "MORF-057 (LY4268989)",
+    "metric": "Placebo-adjusted clinical remission at the end of UC induction (percentage points; modified Mayo score, week 8 to 12)",
+    "value": 6.7,
+    "detail": "EMERALD-1 Phase 2 (NCT05611671), MORF-057 200 mg twice daily, week 12, 69 on drug vs 70 placebo (280 randomized). Registry-posted risk difference 6.71 points (95% CI -7.76 to 21.18; not significant); the raw posted rates 31.9% vs 24.3% differ by 7.6. Remission = rectal bleeding 0, stool frequency 1 or less, endoscopy 1 or less without friability (matches the metric). Primary endpoint; high placebo rate; other doses at or below placebo.",
+    "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05611671"
+   },
+   {
+    "drug": "tulisokibart",
+    "metric": "Placebo-adjusted clinical remission at the end of UC induction (percentage points; modified Mayo score, week 8 to 12)",
+    "value": 25,
+    "detail": "ARTEMIS-UC Phase 2 (NCT04996797), cohort 1 (regardless of genetic test status), IV 1000 mg day 1 then 500 mg at weeks 2, 6 and 10, week 12, 135 randomized: 26% vs 1%, published difference 25 points (95% CI 14 to 37, P<0.001). Registry remission definition matches the metric (endoscopy 0 or 1, rectal bleeding 0, stool frequency 0 or 1 and not above baseline). Primary endpoint; in the test-positive subgroup (75 patients) the difference was 21 points (CI 2 to 38). Phase 2. Third check, 27 Nov 2026: confirmed (NEJM and registry: 18/68 against 1/67). The placebo rate was unusually low. Phase 3 ATLAS-UC Study 2 met its endpoint on 22 Jun 2026 with no figures released.",
+    "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39321363"
+   },
+   {
+    "drug": "duvakitug",
+    "metric": "Placebo-adjusted clinical remission at the end of UC induction (percentage points; modified Mayo score, week 8 to 12)",
+    "value": 26,
+    "detail": "RELIEVE UCCD Phase 2b UC cohort (NCT05499130), 900 mg SC every 2 weeks after a 2250 mg load, week 14, 46 on drug vs 44 placebo (137 randomized): remission 48% vs 20% (22/46 vs 9/44). 26 is the published Bayesian posterior mean difference (95% credible interval 8 to 44), not the raw 28-point gap; 450 mg gave 15 (CrI -3 to 33). Primary endpoint, clinical remission by modified Mayo (registry: modified Mayo 2 or less with stool frequency 0 or 1, rectal bleeding 0, central endoscopy score). Best-dose figure; week 14 vs week 8-12; Phase 2b. Third check, 27 Nov 2026: confirmed (Lancet Gastroenterol Hepatol); the counts give 27.4 points, and placebo remission was 20%.",
+    "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42462750"
+   },
+   {
+    "drug": "icotrokinra",
+    "metric": "Placebo-adjusted clinical remission at the end of UC induction (percentage points; modified Mayo score, week 8 to 12)",
+    "value": 19,
+    "detail": "ANTHEM-UC Phase 2b (NCT06049017), 400 mg oral once daily, week 12, 63 on drug vs 63 placebo (252 randomized): clinical remission 30% vs 11% (P=0.006), a secondary endpoint (primary was clinical response, 63% vs 27%); 19 is the difference of the two rounded published rates, so it may be off by 1. Registry definition: stool frequency 0 or 1 and not above baseline, rectal bleeding 0, endoscopy 0 or 1, with no friability exclusion, so slightly more lenient than friability-excluded definitions. 200 mg gave 24% (P=0.054). Best-dose figure; Phase 2b.",
+    "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42874103"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "ABBV-668",
+    "company": "AbbVie",
+    "stage": "Phase 2, open-label single arm (NCT05570006, n=30, completed Dec 2025)",
+    "why": "No placebo arm; primary endpoint was week 8 endoscopic improvement (16.7%) and week 8 clinical remission by adapted Mayo score was 6.7%, both absolute rates that cannot be placebo-adjusted"
+   },
+   {
+    "drug": "vidofludimus calcium",
+    "company": "Immunic",
+    "stage": "Phase 2 dose-finding UC trial (NCT03341962, n=263, registry status terminated, last update Mar 2024)",
+    "why": "Primary endpoint at week 10 was a composite of symptomatic remission plus endoscopic healing (14% on 30 or 45 mg vs 14% placebo), not clinical remission by modified Mayo, so it is a different endpoint; no value filed"
+   },
+   {
+    "drug": "MORF-057 (open-label Phase 2a)",
+    "company": "Eli Lilly (Morphic)",
+    "stage": "Phase 2a single arm (NCT05291689, 39 enrolled, 35 in the main cohort)",
+    "why": "Primary endpoint was change in the Robarts Histopathology Index (-6.4), with no placebo; the randomized EMERALD-1 value is filed instead"
+   },
+   {
+    "drug": "afimkibart",
+    "company": "Roche",
+    "stage": "Phase 3",
+    "why": "TUSCANY-2 Phase 2b missed its primary endpoint. On the modified Mayo definition the 150 mg arm was 23.4 points better than placebo at week 14, but the 450 mg arm was 20.2 and the 50 mg arm 18.2, with no dose-response, so no single figure stands for the drug. The Phase 3 induction study finished in October 2026 and has not reported."
+   }
+  ],
+  "dropped": [],
+  "notes": "Both class metrics carry an upadacitinib value, so no new metric was added; every value is on the induction metric, and no Phase 2 re-randomized-withdrawal maintenance value on the matching definition was found (afimkibart is treat-through, SWIFT maintenance is blinded and unreported). All values are Phase 2 or Phase 2b and mostly best-dose figures; the class record's metric caveat says Phase 2 TL1A and icotrokinra results are left out of the chart because of small samples and wide intervals, so they should be displayed as clearly labelled Phase 2 points or kept out of the chart. Against upadacitinib 25.5: duvakitug 26 and tulisokibart 25 are level, afimkibart 23.4 and emvistegrast 23 are within about 2 points, icotrokinra 19 is lower, tamuzimod 16.5 is mid-pack with a wide interval, and MORF-057 6.7 is not separable from placebo. Differences from the draft: MORF-057 value changed from 7.6 (raw rates) to the registry's posted risk difference 6.7; emvistegrast now rests on Gilead's own release (18/59 vs 5/60 confirmed) and its population description was corrected (22% had failed advanced therapy); ABBV-668 and vidofludimus entries were corrected to the registry's endpoints; MORF-057 Phase 2a is 39 enrolled; the unverified Phase 2a safety statement and several unopened sources were removed. Not verified: the Lilly acquisition of Ventyx (announcement seen only in the one permitted web search; ventyxbio.com now redirects to lilly.com, and the IR and StockTitan pages were blocked), so the company and ticker for tamuzimod need confirming. Drugs the draft said it could not find results for (rosnilimab, picankibart, zasocitinib, eltrekibart, brivekimig, SAR443122, D-2570, Spyre SKYLINE-UC, PN-943) were not assessed in this review."
+ }
+}

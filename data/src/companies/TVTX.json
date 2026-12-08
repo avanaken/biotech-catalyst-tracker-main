@@ -1,0 +1,734 @@
+{
+ "ticker": "TVTX",
+ "name": "Travere Therapeutics Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Diego, California",
+ "website": "https://www.travere.com",
+ "status": "independent",
+ "statusNote": "No takeover bid, merger or tender offer found in the 8-K list to 24 Nov 2026 (EDGAR), the stocktitan and finviz headline lists, or the 10-Q. Travere in-licensed civorebrutinib from Everest Medicines (signed 1 Jun 2026, effective Jul 2026). Eric Dube hands over as CEO to Bradley Campbell on 1 Dec 2026.",
+ "profile": "commercial_stage",
+ "oneLiner": "Rare kidney and metabolic drug company that sells FILSPARI (sparsentan) for IgA nephropathy and FSGS in the US, with a Phase 3 enzyme therapy for classical homocystinuria and a newly in-licensed BTK inhibitor.",
+ "whyOnList": "Screens cheap against the $73.43 mean analyst target (37% above the $53.48 price) after FILSPARI sales rose 120% year on year to $200.2M in Q3 2026. The next 18 months hold the first sales print after the Q3 stocking build (Q4 results, late Feb 2027), two competitor FDA decisions in IgA nephropathy (IgAN), and the HARMONY Phase 3 topline for pegtibatinase (2H 2027), the one event that could move the stock 20% or more. On the tracker model the shares are not cheap, because the sell-side targets rest on assumptions the filings do not confirm.",
+ "therapeuticAreas": [
+  "Nephrology",
+  "Rare genetic disease",
+  "Metabolic"
+ ],
+ "market": {
+  "price": 53.48,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 5133.7,
+  "sharesBasicM": 95.992,
+  "sharesDilutedM": 108.243,
+  "sharesNote": "Basic = 95,992,155 common shares at 28 Oct 2026 (10-Q cover); 53.48 x 95.992 = $5,133.7M. Diluted adds 3.80M net shares from 6,575,251 options (weighted exercise price $22.56, treasury method at $53.48), 5.47M unvested restricted stock units and performance units (5,252,641 + 219,834, counted in full as a conservative choice) and 2.98M shares from the in-the-money 2029 convertible notes ($94.875M x 31.374 per $1,000; conversion price $31.87). The 2032 notes (conversion rate 15.4078 per $1,000, price $64.90, 8.09M shares) are out of the money and excluded. No pre-funded warrants in the 10-Q. Options exercised after 30 Sep may be counted twice (about 0.3M shares). Cash is the 30 Sep 2026 balance; no financing has been completed since (8-K list to 24 Nov 2026; the $100M at-the-market program was unused at 30 Sep).",
+  "cashUSDm": 471.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 525,
+  "debtNote": "Face value of the 0.50% convertible senior notes due 15 May 2032 ($525.0M; issued 11 May 2026; conversion price $64.90, out of the money). The 2.25% notes due 1 Mar 2029 ($94.875M face after a $221.4M repurchase in May 2026) are in the money and their 2.98M shares are in sharesDilutedM, so they are left out of debt. Total convertible face is $619.9M; carrying value $603.5M (stockanalysis shows $616.2M total debt including leases). No term loan, no royalty-financing liability, no financial covenants.",
+  "quarterlyOpexUSDm": 292.7,
+  "runwayGuidance": "10-Q: available cash and short-term investments, together with anticipated cash generated from operations, will be sufficient to fund anticipated operations beyond the next 12 months; later years may need debt or equity capital or refinancing of the 2029 and 2032 notes. No going-concern language. Q3 total operating expenses of $292.7M include a one-time $113.1M in-process R&D charge for civorebrutinib; excluding it, operating expenses were $179.6M against $224.6M revenue (GAAP operating income $45.0M).",
+  "ltmRevenueUSDm": 651,
+  "consensusPriceTargetUSD": 73.43,
+  "analystRatingSummary": "12 Strong Buy, 2 Buy, 1 Hold, 0 Sell (15 analysts); mean target $73.43, median $73.50, high $86, low $62 per stockanalysis.com (S&P Global data, page updated 19 Nov 2026). finviz shows the same mean with 11 Buy, 2 Hold."
+ },
+ "otherAssetsUSDm": 100,
+ "otherAssetsNote": "$10M Mirum Pharmaceuticals sales milestone recognised in Q3 2026 and held in accounts receivable, with payment expected in Q2 2027 (10-Q, verified), plus an analyst estimate of about $90M for the present value of ex-US FILSPARI royalties and remaining milestones from CSL Vifor (tiered double-digit royalties of up to 40%; $77.5M of regulatory and access milestones still open; Europe, Australia, New Zealand and added countries) and Chugai (double-digit to mid-20% royalties, Japan, South Korea, Taiwan). The $90M is an estimate: partner sales are not disclosed (license and collaboration revenue was $4.4M in Q3 2026). Not counted: up to $200M of further Mirum milestones (tiered on Chenodal and Cholbam annual sales of $125M to $500M), $655M of CSL Vifor sales milestones and up to $120M of Chugai milestones.",
+ "thesis": {
+  "bull": [
+   "FILSPARI net sales rose from $105.2M in Q1 2026 to $200.2M in Q3 2026 (Q4 2025 about $103M), and GAAP operating income was $45.0M in Q3 before the $113.1M Everest charge, so the launch is paying for itself on a reported basis.",
+   "FSGS has no other approved drug, with more than 30,000 US patients without nephrotic syndrome and management targeting $3B or more of US FILSPARI sales by 2033; a large share of FSGS prescribers already prescribe FILSPARI in IgAN (company overlap figure not verified).",
+   "HARMONY Phase 3 repeats the Phase 1/2 homocysteine endpoint (67.1% mean reduction at 2.5 mg/kg, n=4 on drug); approval would be worth about $1.0B on the model ($0.5B probability-weighted).",
+   "The USPTO issued a final determination in Sep 2026 granting a patent term extension on the '461 patent to 17 Jan 2033, and a method-of-use patent running to October 2037 was granted in Aug 2026, which could extend exclusivity past 2033 if upheld.",
+   "A new CEO and the civorebrutinib in-license add a second leg for the kidney franchise, and the sell-side mean target is $73.43."
+  ],
+  "bear": [
+   "IgAN is crowding: Vera's atacicept (TRUTAKNA) was approved 7 Jul 2026 and took about 700 start forms in its first quarter, Vertex's povetacicept decision is due by 28 Feb 2027, and Novartis and Otsuka already sell competing agents.",
+   "Q3 new patient start forms fell to 1,932 from more than 2,000 in Q2, about $8M of Q3 sales was specialty-pharmacy stocking that reverses in Q4, and gross-to-net deductions are heading higher (mid-20% range for 2026).",
+   "Reported profit flatters cash economics: $37.4M of Ligand royalties were capitalised in Q3 and only $4.8M of amortisation hit royalty expense, and 9-month operating cash flow of $92.4M excludes $72.0M of intangible purchases.",
+   "The FSGS label is narrow (proteinuria only, no nephrotic syndrome, boxed warning) after DUPLEX missed its eGFR primary endpoint, and about two-thirds of FSGS prescribers have treated one patient so far.",
+   "Capital structure is stretched for a $5B company: stockholders' equity is $22.6M, $620M of convertibles are outstanding, Everest could receive up to $1.03B of milestones, and generic filers can submit patent-challenge applications from Feb 2027."
+  ],
+  "keyDebate": "Can FILSPARI reach $2B or more of US sales (consensus and management say more) before IgAN competition and a 2033 loss of exclusivity cap it, or does the $5.1B market cap already pay for that outcome?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-01",
+   "windowEnd": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "certainty": "fixed",
+   "event": "Bradley Campbell becomes CEO and joins the board; Eric Dube stays as executive advisor to 15 Feb 2027. Chief Research Officer William Rote retires 17 Feb 2027.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 100,
+   "winLooksLike": "Orderly handover with unchanged FILSPARI targets and pipeline timelines.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001438533/000143853326000074/a2026q3_8-kxex991.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year-end 2026",
+   "certainty": "guided",
+   "event": "US IND submission for civorebrutinib (primary membranous nephropathy, immune-mediated FSGS, minimal change disease)",
+   "assetId": "civorebrutinib-immune-mediated-kidney-disease",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "IND filed by year-end and cleared after the standard 30-day FDA review, with no clinical hold.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001438533/000143853326000074/a2026q3_8-kxex991.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year-end 2026",
+   "certainty": "guided",
+   "event": "First patient in SPARLIGHT, Phase 4 open-label study of FILSPARI in high-risk adult and pediatric FSGS",
+   "assetId": "filspari-fsgs",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patient enrolled by year-end, supporting evidence in the harder-to-treat FSGS group.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001438533/000143853326000074/a2026q3_8-kxex991.htm"
+  },
+  {
+   "date": "2027-02-23",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results: first print after the Q3 inventory build reverses and with higher gross-to-net; new patient start form trend",
+   "assetId": "filspari-igan",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "FILSPARI net sales of about $215M or more (the $765M FY2026 revenue consensus implies about $220M after Thiola of about $20M and about $4M of collaboration revenue) despite the roughly $8M stocking reversal, and start forms back above 2,000. Date inferred from 2026 pattern (10-K filed 19 Feb 2026).",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001438533.json"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "By 28 Feb 2027",
+   "certainty": "guided",
+   "event": "FDA decision on Vertex's povetacicept (APRIL/BAFF inhibitor) for IgAN, extended from 30 Nov 2026 after a major amendment. A competitor event: approval adds another B-cell/APRIL agent to IgAN.",
+   "assetId": "filspari-igan",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "For TVTX, a delay or narrow label is the better outcome; approval is the base case (posPct is the chance povetacicept is approved by the deadline).",
+   "sourceUrl": "https://www.stocktitan.net/news/VRTX/"
+  },
+  {
+   "date": "2027-05-04",
+   "windowEnd": "2027-05-07",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: FILSPARI sales and start forms in the first full quarter of FSGS plus atacicept competition",
+   "assetId": "filspari-igan",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "FILSPARI net sales of about $235M or more (path to roughly $1.0B for FY2027 implied by the $1.14B next-year revenue consensus on stockanalysis) with IgAN start forms stable against atacicept's launch.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001438533.json"
+  },
+  {
+   "date": "2027-05-26",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "From 17 Feb 2027",
+   "certainty": "estimated",
+   "event": "Possible first Paragraph IV patent-challenge notice from a generic filer on FILSPARI. Generic applications with a challenge can be filed from 17 Feb 2027 (four years after the Feb 2023 approval of a new chemical entity); a notice would start a 30-month stay and a patent suit. Analyst inference, not company guidance.",
+   "assetId": "filspari-igan",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "No challenge notice disclosed by mid-2027; if one arrives, the '461 extension to Jan 2033 and the 2037 method patents hold up in the suit.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000077/tvtx-20260930.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "certainty": "guided",
+   "event": "Receipt of the $10M Mirum sales milestone (recognised in Q3 2026)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Payment received on schedule.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000077/tvtx-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "SPARX data: sparsentan in post-transplant recurrent IgAN or FSGS (Phase 4, n=20, enrollment complete, registry primary completion Mar 2027)",
+   "assetId": "filspari-igan",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Proteinuria reductions in most patients without graft-function or safety problems.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=sparsentan&pageSize=20&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentInfo,PrimaryCompletionDate,Condition,LeadSponsorName"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "Possible FDA full approval of Vera's TRUTAKNA (atacicept) in IgAN (full-approval application submitted 3 Nov 2026 per Vera's 5 Nov release). A competitor event.",
+   "assetId": "filspari-igan",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "For TVTX, the better outcome is a slow label conversion; full approval would harden atacicept's first-line position (posPct is the chance of approval).",
+   "sourceUrl": "https://www.stocktitan.net/news/VERA/"
+  },
+  {
+   "date": "2027-08-03",
+   "windowEnd": "2027-08-06",
+   "dateLabel": "Early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results",
+   "assetId": "filspari-igan",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "FILSPARI net sales of about $255M or more and a second straight quarter of operating profit before one-offs.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001438533.json"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "HARMONY Phase 3 topline for pegtibatinase in classical homocystinuria (primary endpoint: change in plasma total homocysteine, average of weeks 6 to 12, vs placebo; n=about 70, still enrolling). ClinicalTrials.gov lists primary completion Aug 2027 (estimated).",
+   "assetId": "pegtibatinase-classical-homocystinuria",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 68,
+   "winLooksLike": "Statistically significant tHcy reduction vs placebo of roughly 50% or more, sustained to week 24, with no new safety signal.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06247085"
+  },
+  {
+   "date": "2027-11-02",
+   "windowEnd": "2027-11-05",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results",
+   "assetId": "filspari-igan",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "FILSPARI net sales of about $270M or more with FSGS prescriber breadth widening.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001438533.json"
+  },
+  {
+   "date": "2028-02-22",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "Late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results",
+   "assetId": "filspari-igan",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "FY2027 FILSPARI net sales of about $1.0B, in line with the $1.14B FY2027 total-revenue consensus; 2028 consensus not verified.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001438533.json"
+  },
+  {
+   "date": "2028-03-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "1H 2028",
+   "certainty": "estimated",
+   "event": "Pegtibatinase BLA submission (not guided; inferred from an Oct-Dec 2027 topline and Breakthrough Therapy status)",
+   "assetId": "pegtibatinase-classical-homocystinuria",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "BLA filed within about six months of a positive topline, with the FDA accepting a tHcy-based package.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000077/tvtx-20260930.htm"
+  },
+  {
+   "date": "2028-05-02",
+   "windowEnd": "2028-05-05",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results",
+   "assetId": "filspari-igan",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Continued sequential FILSPARI growth and no sign of IgAN share loss.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001438533.json"
+  }
+ ],
+ "assets": [
+  {
+   "id": "filspari-igan",
+   "drug": "sparsentan",
+   "brand": "FILSPARI",
+   "codes": "RE-021",
+   "indication": "IgA nephropathy (IgAN)",
+   "modality": "small molecule",
+   "target": "Endothelin type A receptor and angiotensin II type 1 receptor",
+   "mechanism": "Oral once-daily dual endothelin-angiotensin receptor antagonist that lowers proteinuria and slows glomerular injury without suppressing the immune system.",
+   "stage": "Approved",
+   "stageDetail": "Full FDA approval 5 Sep 2024 (accelerated approval Feb 2023). EU standard marketing authorisation (Apr 2025) and UK standard approval via CSL Vifor; Swiss temporary authorisation. Q3 2026 US FILSPARI sales were $200.2M (IgAN plus FSGS, split not disclosed).",
+   "designations": "Orphan drug (US, EU); boxed warning for hepatotoxicity and embryo-fetal toxicity; liver-monitoring REMS (every 3 months since Aug 2025)",
+   "rights": "Travere owns US and rest-of-world rights. CSL Vifor holds Europe, Australia, New Zealand and additional countries added in Jun 2025 (list not disclosed in the 10-Q), with first negotiation right on Canada and Mexico; Chugai holds Japan, South Korea and Taiwan. Travere pays Ligand and Bristol-Myers Squibb an escalating 15% to 17% royalty on net sales.",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "Wholly owned US specialty/rare-disease margin of 65%, less the 17% top of the 15-17% Ligand/BMS royalty (steady state at peak sales) = 48%. Ex-US partner royalties are valued in otherAssetsUSDm, not here.",
+   "peakSalesUSDm": 1300,
+   "peakSalesBasis": "Analyst estimate: about 12,000 treated US patients (of more than 70,000 addressable per company) at about $110K net per year. Set below management's $3B or more US FILSPARI target by 2033 (IgAN plus FSGS) and sell-side revenue consensus (FY2026 $765M, FY2027 about $1.14B per stockanalysis; the $2.6B 2032 figure in the seed notes is unverified) because several B-cell/APRIL agents are approved or under review.",
+   "currentAnnualSalesUSDm": 500,
+   "launchYear": 2023.1,
+   "yearsToPeak": 8,
+   "loeYear": 2033.05,
+   "loeBasis": "Core patent '461 (IgAN and FSGS use) expires Mar 2030 but the USPTO issued a final determination in Sep 2026 granting a 1,025-day extension to 17 Jan 2033 (certificate still to issue); orphan exclusivity runs to Feb 2030 and Sep 2031; method-of-use patents to Oct 2037 are untested and their Orange Book listing is not confirmed. Pediatric exclusivity could add six months but is not granted. Modelled loss of exclusivity is the extended-patent date.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed. The next catalyst is a commercial print, not a binary event; 50% is the chance Q4 2026 FILSPARI sales reach about $215M, the level the FY2026 consensus implies, after the stocking reversal.",
+   "keyTrial": "PROTECT, Phase 3, n=404 adults with IgAN and persistent proteinuria, double-blind, sparsentan 400 mg vs irbesartan 300 mg, 110 weeks (open-label extension ongoing).",
+   "efficacy": "Week 36 interim (n=281): proteinuria (UPCR) fell 45% vs 15%, a 35% relative reduction (p<0.0001). Week 110 eGFR slope (modified intention to treat): -3.0 vs -4.2 mL/min/1.73 m2 per year, difference 1.2 (95% CI 0.2 to 2.1; p=0.0168); absolute eGFR 3.8 mL/min/1.73 m2 higher at week 110; proteinuria benefit durable to two years. Week-110 biomarker results (sCD163, BAFF, C5b-9, IL-6) were nominal.",
+   "safety": "Label rates sparsentan vs irbesartan: hyperkalemia 17% vs 13%, hypotension 16% vs 6%, peripheral edema 16% vs 14%, dizziness 16% vs 7%, anemia 8% vs 4%, acute kidney injury 6% vs 2%, ALT or AST at least 3x ULN 3.5% vs 4.0%. Boxed warning (liver injury, embryo-fetal toxicity) and restricted-distribution REMS; Aug 2025 REMS update cut liver testing to every 3 months and removed embryo-fetal monitoring from the REMS. The label gives no overall discontinuation rate.",
+   "evidenceGaps": "No head-to-head data against APRIL, BAFF, complement or newer endothelin agents; eGFR slope benefit is modest (1.2 mL/min/1.73 m2 per year) against irbesartan; real-world durability and sequencing with B-cell therapy are open; biomarker and SPARTAN (small, open-label) results are exploratory.",
+   "nextCatalyst": "Q4 and full-year 2026 results, late Feb 2027 (estimated 2027-02-23)",
+   "competition": "IgAN now has Novartis's Vanrafia (atrasentan) and Fabhalta (iptacopan), Otsuka's Voyxact (sibeprenlimab), Calliditas's Tarpeyo and Vera's TRUTAKNA (atacicept, accelerated approval 7 Jul 2026, $10.3M first-quarter sales, about 700 start forms); Vertex's povetacicept is under FDA review (decision by 28 Feb 2027) and Vor Bio, Novartis, Roche/Ionis and others are in late-stage development. FILSPARI is the only oral non-immunosuppressive option hitting two pathways, but APRIL agents show larger proteinuria falls and management says IgAN starts will vary as B-cell agents compete.",
+   "categoryName": "IgA nephropathy: targeted therapies",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "Vanrafia atrasentan (Novartis), Fabhalta iptacopan (Novartis), Voyxact sibeprenlimab (Otsuka), TRUTAKNA atacicept (Vera), povetacicept (Vertex), Tarpeyo budesonide (Calliditas), telitacicept (Vor Bio), sefaxersen (Roche/Ionis), zigakibart (Novartis)",
+   "risks": [
+    "Share loss to APRIL and B-cell agents as atacicept and povetacicept launch",
+    "Gross-to-net deductions rising from about 20% to the mid-20% range",
+    "Generic patent challenges from Feb 2027, or failure of the 2037 method patents",
+    "Hepatotoxicity REMS burden slows starts"
+   ],
+   "sources": [
+    {
+     "name": "Travere Q3 2026 results (8-K Exhibit 99.1)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001438533/000143853326000074/a2026q3_8-kxex991.htm"
+    },
+    {
+     "name": "Travere 10-Q for quarter ended 30 Sep 2026 (SEC HTML)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000077/tvtx-20260930.htm"
+    },
+    {
+     "name": "FILSPARI prescribing information (DailyMed)",
+     "date": "2026.04.09",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7354af1-f304-f4d9-e053-2995a90ab219"
+    },
+    {
+     "name": "Travere FY2025 10-K (patents, exclusivity, competitors)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000014/tvtx-20251231.htm"
+    },
+    {
+     "name": "Vera Therapeutics news index (atacicept approval and launch)",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/VERA/"
+    },
+    {
+     "name": "Vertex news index (povetacicept PDUFA extension)",
+     "date": "2026.11.25",
+     "url": "https://www.stocktitan.net/news/VRTX/"
+    },
+    {
+     "name": "Earnings Whispers Q3 recap (start forms, stocking, gross-to-net)",
+     "date": "2026.11.02",
+     "url": "https://finviz.com/news/413809/traveres-filspari-tops-200-million-as-revenue-beats-but-a-deal-charge-drives-an-eps-miss-and-softer-new-patient-starts-cloud-the-ramp"
+    }
+   ]
+  },
+  {
+   "id": "filspari-fsgs",
+   "drug": "sparsentan",
+   "brand": "FILSPARI",
+   "codes": "RE-021",
+   "indication": "Focal segmental glomerulosclerosis (FSGS) without nephrotic syndrome",
+   "modality": "small molecule",
+   "target": "Endothelin type A receptor and angiotensin II type 1 receptor",
+   "mechanism": "Oral dual endothelin-angiotensin receptor antagonist that lowers proteinuria in FSGS.",
+   "stage": "Approved",
+   "stageDetail": "FDA full (traditional) approval 13 Apr 2026 for proteinuria reduction in patients aged 8 and older without nephrotic syndrome; first and only approved FSGS drug; launched Q2 2026.",
+   "designations": "Orphan drug (US, EEA); boxed warning and REMS as for IgAN",
+   "rights": "Travere owns US rights; CSL Vifor and Chugai hold ex-US rights but the regulatory path in Europe and Japan is still being evaluated. Same 15-17% Ligand/BMS royalty applies.",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "Wholly owned US rare-disease margin of 65%, less the 17% top-of-range Ligand/BMS royalty = 48%.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Analyst estimate: about 6,000 treated patients (of more than 30,000 addressable without nephrotic syndrome) at about $115K net per year; held below management's combined $3B US ambition because the label is proteinuria-only, DUPLEX missed its eGFR endpoint and prescriber breadth is thin.",
+   "currentAnnualSalesUSDm": 300,
+   "launchYear": 2026.3,
+   "yearsToPeak": 4,
+   "loeYear": 2033.3,
+   "loeBasis": "Seven-year orphan exclusivity from 13 Apr 2026 ends Apr 2033; the '461 patent (covers FSGS use) is extended to 17 Jan 2033 per the Sep 2026 USPTO determination; the '312 patent (FSGS use) expires 2030; an allowed FSGS method patent application (Sep 2026) would run to Oct 2037 once issued and listed.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed. 50% is the chance the Q4 2026 and Q1 2027 prints show FSGS adding sales as prescriber breadth widens.",
+   "keyTrial": "DUPLEX, Phase 3, n=371 patients aged 8 to 75 with biopsy-proven or genetic FSGS, double-blind, sparsentan up to 800 mg vs irbesartan up to 300 mg, 108 weeks.",
+   "efficacy": "Primary endpoint (eGFR change to week 108) was not statistically significant: -14.3 vs -13.3 mL/min/1.73 m2, difference -1.0 (95% CI -4.9 to 2.8). Proteinuria (UPCR) fell 46% vs 30% overall (nominal p=0.0299) and 48% vs 27% without nephrotic syndrome (nominal p=0.0075; n=129 vs 125); in that group eGFR change was -11.3 vs -12.4, a 1.1 difference. With nephrotic syndrome there was no UPCR benefit. The label covers only the no-nephrotic-syndrome group. Post hoc complete-remission and kidney-failure figures quoted in the first draft (20% vs 6%, 2% vs 8%) were not found in the sources opened: unverified.",
+   "safety": "Label rates sparsentan vs irbesartan: hypotension 21% vs 13%, hyperkalemia 20% vs 11%, anemia 13% vs 5%, dizziness 14% vs 11%, ALT or AST at least 3x ULN 4% vs 3%, peripheral edema 23% vs 24%, acute kidney injury 4% vs 7%. Boxed warning and REMS as in IgAN; the company calls the profile comparable to irbesartan.",
+   "evidenceGaps": "No proven eGFR or kidney-failure benefit on the primary analysis; approval rests on proteinuria with nominal p-values; the nephrotic-syndrome group got no benefit; SPARLIGHT Phase 4 (open-label, single-arm) is starting.",
+   "nextCatalyst": "Q4 and full-year 2026 results, late Feb 2027 (estimated 2027-02-23)",
+   "competition": "No approved FSGS drug competes (a Kaneka apheresis device is approved as an adjunct); off-label ACE inhibitors and ARBs, steroids and immunosuppressants help a subset. In development: Dimerix DMX-200 (Phase 3), Boehringer Ingelheim BI 764198 (Phase 3 planned), Vertex's APOL1-mediated kidney disease program, Apellis, and Sanofi programs including rilzabrutinib (per the FY2025 10-K). About two-thirds of FSGS prescribers have treated only one patient (Earnings Whispers recap of the Q3 call).",
+   "categoryName": "FSGS without nephrotic syndrome",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "Off-label irbesartan or other ARBs, corticosteroids, calcineurin inhibitors, mycophenolate, SGLT2 inhibitors (AstraZeneca Farxiga, Boehringer/Lilly Jardiance, off label), Kerendia finerenone (Bayer, off label), DMX-200 (Dimerix), BI 764198 (Boehringer Ingelheim), Liposorber LA-15 apheresis (Kaneka, device)",
+   "risks": [
+    "Slow prescriber breadth beyond first-patient trials",
+    "Medicare-heavy mix lifts gross-to-net",
+    "Narrow label and missed eGFR endpoint invite payer limits",
+    "Early demand may include pent-up patients"
+   ],
+   "sources": [
+    {
+     "name": "Travere 8-K announcing FSGS approval",
+     "date": "2026.04.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000032/tvtx-20260413.htm"
+    },
+    {
+     "name": "FILSPARI prescribing information (DailyMed)",
+     "date": "2026.04.09",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7354af1-f304-f4d9-e053-2995a90ab219"
+    },
+    {
+     "name": "Travere 10-Q for quarter ended 30 Sep 2026 (SEC HTML)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000077/tvtx-20260930.htm"
+    },
+    {
+     "name": "Travere FY2025 10-K (competition)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000014/tvtx-20251231.htm"
+    },
+    {
+     "name": "Earnings Whispers Q3 2026 recap (FSGS prescribers)",
+     "date": "2026.11.02",
+     "url": "https://finviz.com/news/413809/traveres-filspari-tops-200-million-as-revenue-beats-but-a-deal-charge-drives-an-eps-miss-and-softer-new-patient-starts-cloud-the-ramp"
+    }
+   ]
+  },
+  {
+   "id": "pegtibatinase-classical-homocystinuria",
+   "drug": "pegtibatinase",
+   "brand": "",
+   "codes": "TVT-058, OT-58",
+   "indication": "Classical homocystinuria (HCU)",
+   "modality": "protein or enzyme",
+   "target": "Plasma homocysteine (replaces cystathionine beta-synthase activity)",
+   "mechanism": "PEGylated recombinant enzyme given by subcutaneous injection twice weekly that lowers plasma total homocysteine in patients lacking cystathionine beta-synthase.",
+   "stage": "Phase 3",
+   "stageDetail": "Pivotal Phase 3 HARMONY started Dec 2023; enrollment paused Sep 2024 for a manufacturing scale-up fix and restarted Q1 2026 (first new patient dosed Apr 2026); still recruiting; topline guided to 2H 2027.",
+   "designations": "Breakthrough Therapy, Fast Track, Rare Pediatric Disease (FDA); orphan drug (US, EU)",
+   "rights": "Wholly owned by Travere (acquired with Orphan Technologies, Nov 2020). Owes up to $427.0M of contingent milestones ($65.2M paid), tiered mid-single-digit royalties on US and European sales, and a payment if a rare pediatric disease voucher is granted.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned ultra-rare biologic margin of 65%, less about 5% mid-single-digit royalty to the Orphan sellers = 60%. Contingent milestone payments are in remainingDevCostUSDm.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Analyst estimate: 7,000 to 10,000 addressable patients worldwide (company), about 30% penetration of 8,000 = 2,400 patients at about $250K net per year. No published consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.3,
+   "yearsToPeak": 5,
+   "loeYear": 2041.3,
+   "loeBasis": "Twelve years of biologic exclusivity from an assumed approval in early 2029 (10-K: may be eligible for 12 years, plus 6 months with pediatric exclusivity); patent expiry dates not disclosed in the filings read.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 68,
+   "posApprovalPct": 58,
+   "posBaseRatePct": 55,
+   "posRationale": "Starts from the Phase 3 base rate of about 55% for rare disease. Raised by a biomarker endpoint with controlled Phase 1/2 data (67.1% mean tHcy reduction at 2.5 mg/kg, n=4 on drug vs 1 placebo) and Breakthrough status; lowered by tiny early cohorts, a 2024 manufacturing process failure that needs comparability proof, and PEG-enzyme immunogenicity risk. Approval odds assume the FDA accepts tHcy as the basis.",
+   "keyTrial": "HARMONY (NCT06247085), Phase 3, n=about 70 patients aged 12 to 65 with tHcy of 80 uM or higher (up to 18 at 50 to 80 uM), randomized, double-blind, pegtibatinase vs placebo twice weekly added to stable standard care.",
+   "efficacy": "Phase 1/2 COMPOSE: 55.1% mean tHcy reduction at 1.5 mg/kg twice weekly through 12 weeks; 67.1% at 2.5 mg/kg lyophilized (n=4 drug, 1 placebo) with mean tHcy kept under 100 uM over weeks 6 to 12; methionine fell and cystathionine rose. HARMONY primary endpoint is tHcy change averaged over weeks 6 to 12, with week 24 durability as a key secondary.",
+   "safety": "Generally well tolerated in COMPOSE, with no discontinuations due to treatment-related adverse events in the 2.5 mg/kg cohort; the sample is very small. Immunogenicity and PEG hypersensitivity are not characterised at scale (HARMONY excludes prior PEG reactions). The Sep 2024 enrollment pause was for drug-substance quality in scale-up, not a safety hold.",
+   "evidenceGaps": "Tiny controlled cohorts; no clinical-outcome data (thrombosis, eye, bone); post-pause material must match earlier drug supply; durability beyond 24 weeks rests on the extension study.",
+   "nextCatalyst": "HARMONY Phase 3 topline, 2H 2027 (2027-10-01)",
+   "competition": "Standard care is a methionine-restricted diet, vitamin B6 in responders and betaine (Cystadane), which leave many patients above target tHcy. The FY2025 10-K names no approved competitor and only preclinical programs (Syntis Bio, Innorna IN022). Pegtarviliase appears in HARMONY's exclusion criteria; its status was not verified.",
+   "categoryName": "Classical homocystinuria",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Cystadane betaine (Recordati), vitamin B6 (pyridoxine), pegtarviliase (status unverified), IN022 (Innorna, preclinical), Syntis Bio microbiome programs (preclinical)",
+   "risks": [
+    "HARMONY misses on tHcy or shows lower effect than the n=4 cohort",
+    "Manufacturing comparability after the 2024 scale-up fix",
+    "Immunogenicity of a PEGylated enzyme",
+    "FDA wants clinical outcomes beyond tHcy"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06247085 (HARMONY)",
+     "date": "2026.11.09",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06247085"
+    },
+    {
+     "name": "Travere 10-Q for quarter ended 30 Sep 2026 (SEC HTML)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000077/tvtx-20260930.htm"
+    },
+    {
+     "name": "Travere Q3 2026 results (8-K Exhibit 99.1)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001438533/000143853326000074/a2026q3_8-kxex991.htm"
+    },
+    {
+     "name": "Travere FY2025 10-K (patents, competition)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000014/tvtx-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "civorebrutinib-immune-mediated-kidney-disease",
+   "drug": "civorebrutinib",
+   "brand": "",
+   "codes": "EVER001",
+   "indication": "Primary membranous nephropathy and other immune-mediated kidney diseases (minimal change disease, immune-mediated FSGS)",
+   "modality": "small molecule",
+   "target": "Bruton's tyrosine kinase (BTK)",
+   "mechanism": "Oral, covalent reversible BTK inhibitor intended to cut B-cell-driven autoantibody damage in glomerular disease.",
+   "stage": "Phase 2",
+   "stageDetail": "Everest's Phase 1/2 in primary membranous nephropathy (n=31, China) is complete and a Phase 2 basket (n=45; minimal change disease, IgAN, FSGS) is recruiting in China; Travere plans a US IND by year-end 2026. In-licensed Jun 2026, effective Jul 2026.",
+   "designations": "None disclosed",
+   "rights": "Travere holds exclusive rights outside Greater China and certain East and Southeast Asian countries; Everest keeps its own territory; global trial costs are shared; each side is barred from competing BTK products in the field for 10 years.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned rare/specialty margin of 65%, less about 12% blended royalty owed to Everest (high single digit to double digit tiers), less about 3 points for milestones (up to about $1.0B across up to five indications) = 50%.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Analyst estimate for the Travere territory across three indications; no published consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "Assumed from the royalty term (later of patent expiry, exclusivity expiry or 10 years after first sale); patent expiry not checked: unverified.",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 15,
+   "posRationale": "Phase 2 base rate is about 15%. The company reports Phase 1/2 proof of concept in primary membranous nephropathy (anti-PLA2R antibody and proteinuria reductions, no numbers disclosed), but the data are uncontrolled and from China, BTK inhibition is unproven in glomerular disease, and the US IND is not yet filed. posNextCatalystPct covers the Phase 2 basket result (primary completion Dec 2028, outside the window).",
+   "keyTrial": "Phase 2 basket NCT07614477 (Everest, China), n=45 estimated, proteinuric glomerular diseases (MCD, IgAN, FSGS), recruiting; primary completion 2028-12-31. Completed Phase 1/2 NCT05800873 in primary membranous nephropathy, n=31.",
+   "efficacy": "Per the 10-Q, the Phase 1/2 PMN trial showed rapid and sustained reductions in anti-PLA2R autoantibodies and proteinuria, with high rates of immunologic and clinical remission and stable kidney function through 52 weeks; no numbers were disclosed in the filings read, so effect size is unverified.",
+   "safety": "The 10-Q says the drug has been generally well tolerated to date; no rates disclosed. BTK inhibitors as a class carry bleeding, infection and liver risks.",
+   "evidenceGaps": "No controlled efficacy data, no disclosed effect sizes, no US clinical program yet and no pivotal design agreed with the FDA.",
+   "nextCatalyst": "US IND submission by year-end 2026 (2026-12-15)",
+   "competition": "Primary membranous nephropathy is treated with rituximab and other B-cell depleters; obinutuzumab and felzartamab (Biogen) are in development (PMN-specific status unverified). Sanofi's rilzabrutinib, another BTK inhibitor, is in Phase 2/3 programs in glomerular disease (FY2025 10-K). Civorebrutinib's oral route is the pitch, with no head-to-head data.",
+   "categoryName": "Primary membranous nephropathy and immune-mediated glomerular disease",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "rituximab (Roche/Genentech), obinutuzumab Gazyva (Roche), felzartamab (Biogen), mezagitamab (Takeda), rilzabrutinib (Sanofi), Voyxact sibeprenlimab (Otsuka, IgAN)",
+   "risks": [
+    "Basket Phase 2 may not show clear efficacy",
+    "Shared global trial costs and milestones raise cash use",
+    "BTK class safety signals",
+    "Crowded B-cell field"
+   ],
+   "sources": [
+    {
+     "name": "Travere 8-K on Everest licensing agreement",
+     "date": "2026.06.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1438533/000119312526252474/d107618d8k.htm"
+    },
+    {
+     "name": "Travere 10-Q (Everest agreement, accounting, program description)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000077/tvtx-20260930.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov EVER001 studies",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=EVER001&pageSize=10&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentInfo,PrimaryCompletionDate,Condition,LeadSponsorName,StartDate"
+    },
+    {
+     "name": "Travere FY2025 10-K (competition)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000014/tvtx-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "thiola-cystinuria",
+   "drug": "tiopronin",
+   "brand": "Thiola and Thiola EC",
+   "codes": "",
+   "indication": "Cystinuria (kidney stone prevention)",
+   "modality": "small molecule",
+   "target": "Cystine (thiol-disulfide exchange)",
+   "mechanism": "Thiol drug that binds cystine to form a more soluble compound and cut stone formation.",
+   "stage": "Approved",
+   "stageDetail": "Marketed in the US; Q3 2026 sales $20.0M (down from $22.3M); generic competition since May 2021 for the original formulation and on Thiola EC.",
+   "designations": "None; no patent or regulatory exclusivity on the original product",
+   "rights": "Travere licenses US and Canada rights from Mission Pharmacal and pays the greater of $2.1M or 20% of Thiola net sales worldwide each year; the license runs through May 2029.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Mature product with generics: 65% rare-disease margin less the 20% Mission royalty = 45%.",
+   "peakSalesUSDm": 80,
+   "peakSalesBasis": "Held at the current annualised run-rate ($20.0M x 4); the line is declining with generic erosion.",
+   "currentAnnualSalesUSDm": 80,
+   "launchYear": 2013,
+   "yearsToPeak": 3,
+   "loeYear": 2026,
+   "loeBasis": "Generics already marketed (first 2021); the 10-K states Thiola has no regulatory exclusivity in the US.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed; the risk is further generic erosion and the May 2029 end of the Mission license term, not approval.",
+   "keyTrial": "Not applicable (established product).",
+   "efficacy": "Not applicable.",
+   "safety": "Not assessed in this record (established product).",
+   "evidenceGaps": "No sales-trend detail beyond quarterly totals: nine-month sales were $59.6M vs $65.2M a year earlier.",
+   "nextCatalyst": "Q4 2026 results, late Feb 2027 (2027-02-23)",
+   "competition": "Immediate generic and compounded competition on both formulations.",
+   "categoryName": "Cystinuria",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "Generic tiopronin tablets (multiple makers), Thiola EC generics, potassium citrate (supportive)",
+   "risks": [
+    "Continued generic price erosion",
+    "Mission license term ends May 2029",
+    "Small contribution to value"
+   ],
+   "sources": [
+    {
+     "name": "Travere 10-Q for quarter ended 30 Sep 2026 (SEC HTML)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000077/tvtx-20260930.htm"
+    },
+    {
+     "name": "Travere Q3 2026 results (8-K Exhibit 99.1)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001438533/000143853326000074/a2026q3_8-kxex991.htm"
+    },
+    {
+     "name": "Travere FY2025 10-K (Thiola exclusivity, generics)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000014/tvtx-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q, quarter ended 30 Sep 2026 (SEC HTML; cover: 95,992,155 shares at 28 Oct 2026)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000077/tvtx-20260930.htm"
+  },
+  {
+   "name": "Form 10-Q, quarter ended 30 Sep 2026 (PDF copy)",
+   "date": "2026.11.02",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001438533/c1f7fb98-6963-4b19-babe-113fb11936e7.pdf"
+  },
+  {
+   "name": "Q3 2026 results press release (8-K Exhibit 99.1)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001438533/000143853326000074/a2026q3_8-kxex991.htm"
+  },
+  {
+   "name": "Investor fact sheet, Nov 2026 (opened by first analyst only; PDF not readable in the second pass)",
+   "date": "2026.11.02",
+   "url": "https://s205.q4cdn.com/270034868/files/content_files/TVTX_Fact-Sheet_3Q26-FINAL_11_02_2026.pdf"
+  },
+  {
+   "name": "SEC EDGAR submissions index (8-K, 10-K and 10-Q dates)",
+   "date": "2026.11.28",
+   "url": "https://data.sec.gov/submissions/CIK0001438533.json"
+  },
+  {
+   "name": "stockanalysis.com statistics (cash, debt, shares, short interest)",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/tvtx/statistics/"
+  },
+  {
+   "name": "stockanalysis.com forecast (analyst targets, 2026E revenue)",
+   "date": "2026.11.19",
+   "url": "https://stockanalysis.com/stocks/tvtx/forecast/"
+  },
+  {
+   "name": "stockanalysis.com quarterly financials (LTM revenue check)",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/tvtx/financials/?p=quarterly"
+  },
+  {
+   "name": "Form 8-K on Chief Research Officer transition",
+   "date": "2026.11.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000081/tvtx-20261123.htm"
+  },
+  {
+   "name": "stocktitan TVTX press-release index",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/TVTX/"
+  },
+  {
+   "name": "finviz TVTX quote page (headline list, 52-week range)",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=TVTX"
+  }
+ ],
+ "researchNotes": "VALUATION CHECK. The tracker model on the draft inputs gave $31.50 per diluted share (108.243M shares) against $53.48 (-41%). My edits (Ligand royalty at 17%, civorebrutinib launch pushed to 2032 and approval odds 12%, IgAN exclusivity 2033.05) move that by under $1, to about $31 (scaled from the draft read-out, not re-run). The gap to the price is inside the 50% band but real. The first analyst's own approximation gave about $40, and showed the gap comes mainly from exclusivity after 2033 (loss of exclusivity in 2037 lifts value to about $49) and from peak US FILSPARI sales above $2B (seed-note peaks of $1.8B and $1.0B with 2036 exclusivity give about $65, near the $73.43 target); those sensitivities are the first analyst's, not re-run. I kept peaks at $1.3B (IgAN) and $0.7B (FSGS), $2.0B combined, below management's $3B or more US target by 2033 and below sell-side consensus. FY2026 revenue consensus is $765M and next-year $1.14B (stockanalysis, 19 Nov 2026); the 2028, 2030 and 2032 figures in the seed notes ($1.49B, $2.10B, $2.64B) could not be verified because stockanalysis hides them behind a paid plan. I did not raise peaks to close the gap.\n\nCORRECTIONS MADE. (1) The 10-Q has a $100M at-the-market program with Jefferies on an S-3 shelf (none sold at 30 Sep); the draft said there was none. (2) The USPTO issued a final determination in Sep 2026 granting the '461 patent a 1,025-day extension to 17 Jan 2033 (certificate to issue); the draft said it was only applied for. IgAN loeYear is now 2033.05. (3) The draft said cash covers 'more than 4 quarters' at Q3 total operating expense; $471.8M is 1.6 quarters of $292.7M, so the claim was wrong. The reassurance comes from near break-even cash flow, not cash cover. (4) Operating cash flow of $92.4M for nine months is before $72.0M of intangible purchases, which hold capitalised Ligand royalties ($37.4M in Q3 alone against $4.8M amortised through royalty expense), so reported operating income of $45.0M overstates cash profit; the draft's 'ramp is funding itself' was too strong. (5) Ligand/BMS royalty is escalating 15% to 17%; I used 17% (margin 48%, was 49%). (6) Civorebrutinib: the 10-Q reports Phase 1/2 proof of concept in primary membranous nephropathy with remissions through 52 weeks; the draft said no efficacy data existed. Effect sizes are not disclosed. Registry shows the PMN trial as Phase 1 (NCT05800873) and the basket as Phase 2. econType changed from mixed to owned because Travere pays the royalty. (7) 'Orange Book listed' for the Aug 2026 IgAN method patent was not supported by the 10-Q and was removed. (8) CSL Vifor territory 'Gulf/Latin American countries' was not supported; the 10-Q says Europe, Australia, New Zealand and unspecified added countries. (9) Mirum $10M milestone verified in the 10-Q (payment expected Q2 2027). (10) Catalyst fixes: SPARX is Phase 4, not a Phase 2 readout; Vera full approval date moved to mid-2027 (was Aug-Sep); Q4 2026 bar raised from $205M to about $215M to match consensus; a possible Feb 2027 Paragraph IV filing window was added (analyst inference); catalysts reordered by date. (11) The draft's whyCheap cited a stock price of about $49 in late October and a 52-week high date of 11 Sep 2026; neither could be confirmed (finviz shows the $68.73 high without a date), so both were dropped. (12) Draft quoted prescriber overlap of both 70% and 80%; neither could be verified.\n\nUNVERIFIED. (a) IgAN versus FSGS sales split ($500M and $300M annualised are estimates from Q1 $105.2M, Q2 $141.1M and Q3 $200.2M); Q3 includes about $8M of stocking and under $2M of one-time gross-to-net benefit per Earnings Whispers, a third-party summary. (b) The $90M ex-US royalty value. (c) Pegtarviliase status. (d) Whether Fabhalta and Voyxact have since converted to full approval (the 10-K of Feb 2026 lists accelerated approval). (e) Orange Book listing and challenge risk for the 2037 method patents. (f) Pegtibatinase and civorebrutinib patent expiry. (g) Post hoc DUPLEX remission numbers from the first draft. (h) Quarterly results dates are inferred from the 2026 pattern (8-Ks on 19 Feb, 4 May, 4 Aug, 2 Nov). (i) Ligand royalty term: the 10-Q says up to 20 years from the effective date; the start date is not stated. (j) The investor fact sheet and Q3 press-release PDF could not be read in the second pass.\n\nSOURCE CONFLICTS. stockanalysis says 95.99M shares and finviz 95.67M; the 10-Q cover (95,992,155 at 28 Oct) is used, and 95,673,465 is the 30 Sep balance. stockanalysis lists the 27 Nov close at $54.95; the tracker price of $53.48 (25 Nov) is used. The 10-Q says Everest milestones are up to $1.0B; the Jun 2026 8-K says about $1.03B. Vera's Sep release said it would file in Q4 2026; its 5 Nov release says it filed 3 Nov (the later one is used). finviz shows analyst ratings as 11 Buy, 2 Hold and stockanalysis as 12 Strong Buy, 2 Buy, 1 Hold; stockanalysis is used.\n\nPROGRAMS LEFT OUT. SPARX, the pediatric Phase 2 (NCT05003986, primary completion Mar 2027), Chugai's Japan Phase 3 programs in FSGS and Alport syndrome, and preclinical work carry no value. A rare pediatric disease voucher for pegtibatinase is possible and not counted. Expected milestones from Chugai for a Japan IgAN filing are not dated and not modelled.\n\nGAP NOT CLOSED. The $73.43 target needs about $3B of US FILSPARI sales or exclusivity to 2037; I could not confirm either and did not assume them.",
+ "valueCase": {
+  "whyCheap": "The stock is not cheap on the model. It trades about 22% below its $68.73 52-week high (and is up about 51% over 52 weeks) after Q3 new patient start forms fell to 1,932 from more than 2,000, management warned of variable IgAN starts as B-cell and APRIL drugs launch, and the CEO and chief research officer announced departures. It screens cheap only against sell-side targets (mean $73.43) built on about $3B of US FILSPARI sales by 2033, which management targets but the filings do not confirm. Short interest is 10.7% of shares.",
+  "marketFears": [
+   "IgAN share loss to atacicept (approved 7 Jul 2026) and povetacicept (decision by 28 Feb 2027)",
+   "FILSPARI exclusivity ends 2030 to 2033, with the 2037 method patents untested and generic challenges possible from Feb 2027",
+   "FSGS demand is shallow: about two-thirds of FSGS prescribers have treated one patient and the label is proteinuria-only",
+   "Management turnover plus a $112.5M upfront payment for an early BTK program"
+  ],
+  "closesGap": [
+   {
+    "event": "Q4 and FY2026 results: FILSPARI sales after the stocking reversal and start-form trend",
+    "date": "2027-02-23"
+   },
+   {
+    "event": "FDA decision on Vertex povetacicept in IgAN",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "Q1 2027 results: first clean quarter with both indications and atacicept competition",
+    "date": "2027-05-04"
+   },
+   {
+    "event": "Possible Paragraph IV challenge notice from a generic filer (estimated window opens 17 Feb 2027)",
+    "date": "2027-05-26"
+   },
+   {
+    "event": "FDA full-approval decision on Vera atacicept (mid-2027)",
+    "date": "2027-07-01"
+   },
+   {
+    "event": "HARMONY Phase 3 topline for pegtibatinase",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "Pegtibatinase BLA submission (estimated)",
+    "date": "2028-03-15"
+   }
+  ],
+  "trapRisks": [
+   "IgAN sales stall below about $1B as APRIL agents take first-line patients, leaving FILSPARI as a second-line drug",
+   "Loss of exclusivity in 2030 to 2033 if the extension certificate is not issued or the 2037 patents are invalidated or not listed",
+   "Cash goes into civorebrutinib (up to about $1.0B of milestones, shared global trials) and further in-licensing instead of reaching shareholders",
+   "Dilution: the $100M at-the-market program is unused but open, and the 2032 notes add 8.09M shares (8%) if the stock rises above $64.90",
+   "HARMONY fails, removing the only near-term upside event"
+  ],
+  "financing": "No near-term raise is needed: the 10-Q says cash, short-term investments and operating cash flow fund operations beyond 12 months, with no going-concern language. Cash of $471.8M equals only 1.6 quarters of Q3 total operating expense ($292.7M), but the company is close to cash break-even excluding the one-off $113.1M Everest payment (nine-month operating cash flow $92.4M, less $72.0M of intangible purchases that include royalty payments). A $100M at-the-market program with Jefferies is in place and unused; selling it at $53.48 would add about 1.9M shares (1.9%). Refinancing risks are the 2029 notes ($94.9M, in the money, due 1 Mar 2029) and the 2032 notes ($525M, due 15 May 2032).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The tracker model gives about $31 per diluted share against $53.48, 42% below the price. Closing the gap needs US FILSPARI sales near management's $3B target or exclusivity into 2037, and the filings confirm neither."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "sparsentan (FILSPARI)",
+  "reason": "FILSPARI is an approved, wholly owned drug in IgAN and now FSGS, with about $500M of current IgAN sales and a pre-tax margin of about 48% after the 17% Ligand/BMS royalty. The weakness is that it is a single product in a crowding IgAN class (Novartis, Otsuka, Vera's atacicept, Vertex's pending povetacicept), loses exclusivity in 2033, and the only other assets are a Phase 3 enzyme therapy (58% chance of approval) and an uncontrolled Phase 2 BTK inhibitor.",
+  "exclusivityThrough": "2033",
+  "threats": [
+   "IgAN competition from Novartis's Vanrafia and Fabhalta, Otsuka's Voyxact, Vera's TRUTAKNA and Vertex's povetacicept (decision due 28 Feb 2027) could cap FILSPARI new patient starts, which already slipped to 1,932 in Q3 from more than 2,000 in Q2",
+   "Loss of exclusivity in 2033 leaves FILSPARI, the company's only large revenue asset, with about seven years of protection and no deep late-stage pipeline behind it",
+   "Pegtibatinase (Phase 3, 58% chance of approval, past manufacturing process failure) and the in-licensed civorebrutinib (uncontrolled Phase 2, 12% chance) may not replace FILSPARI revenue, while $525M of debt and rising gross-to-net deductions squeeze cash economics"
+  ],
+  "checked": true
+ }
+}

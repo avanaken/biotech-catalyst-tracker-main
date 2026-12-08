@@ -1,0 +1,181 @@
+{
+ "id": "essential-tremor",
+ "drugToBeat": {
+  "drug": "propranolol",
+  "company": "Generic (multiple manufacturers)",
+  "why": "It is the only drug with a US label for essential tremor and the first-line standard, so any new entrant is judged against it, although its evidence base is old and small."
+ },
+ "incumbentFlaw": "The label says propranolol reduces tremor amplitude but not frequency, and it is contraindicated in asthma, sinus bradycardia, heart block beyond first degree and cardiogenic shock. Praxis says about half of patients cannot take it or do not respond (company figure, not independently checked), and the 2026 Movement Disorder Society review of 31 placebo-controlled trials (5 to 117 patients each) rated the evidence for it as insufficient.",
+ "scores": [
+  {
+   "drug": "propranolol",
+   "company": "Generic",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "Label rests on old small trials (for example a 14-patient crossover); the MDS 2026 review found benefit in more than one RCT but rated evidence insufficient; twice-daily tablets, contraindicated in asthma and heart block."
+  },
+  {
+   "drug": "ulixacaltamide",
+   "company": "Praxis Precision Medicines",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "Essential3 Study 1 (n=473): mADL11 -4.3 vs -1.7 at Day 56 (placebo-adjusted -2.6), -3.4 vs -1.9 at Day 84; drug-related discontinuation 27.0% vs 1.7%; once daily oral after 14-day titration."
+  },
+  {
+   "drug": "primidone",
+   "company": "Generic (off label)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 3,
+   "note": "No significant difference from propranolol in a 14-patient crossover (Gorman 1986); 6 of 22 patients had an acute toxic reaction after a 62.5 mg first dose in Findley 1985; slow titration needed."
+  },
+  {
+   "drug": "topiramate",
+   "company": "Generic (off label)",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 3,
+   "note": "Efficacy 20 to 37% and about 30% discontinuation come from Wikipedia (unverified); a J&J Phase 3 (NCT00236496, n=223) results were not reviewed; slow twice-daily titration."
+  },
+  {
+   "drug": "suvecaltamide",
+   "company": "Jazz Pharmaceuticals",
+   "tracked": false,
+   "efficacy": 1,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "Phase 2b EveresT (n=420) missed its primary endpoint (30 mg vs placebo -0.91 TETRAS points, p=0.36); discontinuation for adverse events 11.2% vs 3.8%; development appears stopped."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "Gorman et al. 1986 (J Neurol Neurosurg Psychiatry, PMID 3514797); no registry id",
+   "comparison": "Primidone versus propranolol versus placebo, essential tremor, double-blind randomized crossover, 14 patients",
+   "status": "Completed and published",
+   "readout": "1986",
+   "result": "Both drugs improved tremor versus placebo (p<0.01 each); no significant difference between primidone and propranolol. Too small to show equivalence.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/3514797/"
+  },
+  {
+   "trial": "Gunal et al. 2000 (Neurol Sci, PMID 11286044); no registry id",
+   "comparison": "Alprazolam and acetazolamide versus primidone versus placebo, essential tremor, double-blind crossover, 22 patients, 4 weeks per treatment",
+   "status": "Completed and published",
+   "readout": "2000",
+   "result": "Alprazolam beat placebo and was equipotent to primidone (mean alprazolam dose 0.75 mg a day); acetazolamide was not different from placebo.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11286044/"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "PRAX",
+   "assetId": "ulixacaltamide-essential-tremor",
+   "drug": "ulixacaltamide",
+   "status": "Possible candidate",
+   "evidenceGrade": "No comparative data",
+   "edge": "The only investigational drug with positive Phase 3 data in essential tremor (Essential3 Study 1, n=473: mADL11 -4.3 vs -1.7 on placebo at Day 56, p<0.0001; 55% vs 33% kept response after withdrawal in Study 2), a new mechanism, once-daily oral dosing and no beta-blocker contraindications.",
+   "against": "propranolol",
+   "proofEvent": "FDA decision on the NDA (target action date 29 Jan 2027) shows only that it is approvable. Being best in class would need a randomized comparison with propranolol or primidone, or launch data on persistence, and none is registered.",
+   "proofDate": "2027-01-29",
+   "proofDateLabel": "FDA target action date (Jan 2027)",
+   "whatWouldDisprove": "A Complete Response Letter, a controlled-substance schedule or restrictive label because of euphoric mood, or real-world discontinuation near the 27% seen in Study 1 would end the claim. A head-to-head that shows no advantage over propranolol would end it too."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "primidone",
+   "company": "Generic (Bausch Health holds Mysoline)",
+   "why": "Matched propranolol in a 14-patient randomized crossover (Gorman 1986) and is the usual second-line drug, but it is off label, sedating at start, and the 2026 MDS review rated its evidence insufficient."
+  },
+  {
+   "drug": "gemibotulinumtoxinA (AGN-151607-DP)",
+   "company": "AbbVie",
+   "why": "Local upper-limb injection with a Phase 2b (NCT07673107, n about 94, 72-week endpoints) completing about Nov 2028; botulinum toxin A meta-analyses show clinician-rated benefit (Hedges g -0.66, 3 trials, 231 patients) but more hand weakness, so it is a hand-function niche."
+  },
+  {
+   "drug": "BP1.4979",
+   "company": "Bioprojet",
+   "why": "Oral dopamine D3 partial agonist with a new mechanism; the Phase 2 (NCT07074002, n about 50, 4 weeks) completes about Dec 2026, so it is early and small."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Praxis Essential3 positive topline results (BioSpace)",
+   "date": "2025-10-16",
+   "url": "https://www.biospace.com/press-releases/praxis-precision-medicines-announces-positive-topline-results-from-two-pivotal-phase-3-studies-of-ulixacaltamide-hcl-in-the-essential3-program-for-essential-tremor"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06087276 Essential3 (placebo comparator only, no active comparator arm)",
+   "date": "2026-10-06",
+   "url": "https://clinicaltrials.gov/study/NCT06087276"
+  },
+  {
+   "name": "Praxis Investor Day launch readiness release (PDUFA 29 Jan 2027, no comparator named)",
+   "date": "2026-11-12",
+   "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-details-launch-readiness-for-relutrigine-5qbe1edx2bvf.html"
+  },
+  {
+   "name": "Gorman 1986: primidone vs propranolol vs placebo (PMID 3514797)",
+   "date": "1986",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3514797/"
+  },
+  {
+   "name": "Gunal 2000: alprazolam and acetazolamide vs primidone (PMID 11286044)",
+   "date": "2000",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11286044/"
+  },
+  {
+   "name": "MDS evidence-based medicine review of medical treatments for essential tremor (PMID 41556478)",
+   "date": "2026-01-20",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41556478/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04692844 propranolol vs primidone (observational, Ljubljana)",
+   "date": "2022-12-31",
+   "url": "https://clinicaltrials.gov/study/NCT04692844"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07673107 AbbVie AGN-151607-DP Phase 2b",
+   "date": "2026-11-19",
+   "url": "https://clinicaltrials.gov/study/NCT07673107"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07074002 Bioprojet BP1.4979 Phase 2",
+   "date": "2025-12-16",
+   "url": "https://clinicaltrials.gov/study/NCT07074002"
+  },
+  {
+   "name": "Suvecaltamide EveresT Phase 2b (PMID 42167194)",
+   "date": "2026-05-07",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42167194/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05173012 SAGE-324 KINETIC 2",
+   "date": "2025-05-16",
+   "url": "https://clinicaltrials.gov/study/NCT05173012"
+  },
+  {
+   "name": "DailyMed propranolol hydrochloride tablets label",
+   "date": "2026-11-19",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=64dfffe9-af35-48b8-89d9-67ee67d2db4f"
+  },
+  {
+   "name": "Botulinum toxin type A for upper-limb essential tremor, meta-analysis (Frontiers in Neurology 2026; PMID not captured)",
+   "date": "2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=botulinum+toxin+type+A+upper-limb+essential+tremor+meta-analysis+randomized+placebo-controlled"
+  }
+ ],
+ "notes": "No head-to-head trial of a new drug against propranolol exists or is registered: Essential3 uses placebo only, and ClinicalTrials.gov searches (essential tremor, randomized, recruiting or not yet recruiting) found no active-comparator drug trial. No drug network meta-analysis or matching-adjusted comparison was found on PubMed; the one network meta-analysis returned covers acupuncture, and the botulinum toxin meta-analyses are placebo-controlled only. The two published active-comparator trials are tiny crossovers from 1986 and 2000. NCT04692844 (propranolol vs primidone, n=61, Ljubljana) is observational and not randomized; NCT02111369 (propranolol then botulinum toxin for vocal tremor, n=18) is single-arm. Cross-trial caveats: Essential3 uses mADL11 at Day 56 or 84, KINETIC 2 used TETRAS item 4 and EveresT the TETRAS composite, so no like-for-like efficacy comparison with propranolol, primidone or topiramate is possible, and I scored efficacy as roughly typical for both propranolol and ulixacaltamide for that reason. Efficacy and tolerability figures for propranolol, primidone and topiramate come from Wikipedia or abstracts and are unverified against the original trials. Ulixacaltamide has no peer-reviewed paper or posted registry results; the Day 56 placebo-adjusted gap shrinks to -1.5 at Day 84, drug-related discontinuation was 27.0% vs 1.7%, and the tipping-point analysis loses significance at a 5.0-point shift (p=0.07). Approval would not by itself make it best in class; a restrictive label or step-therapy after propranolol is plausible. The last source entry is a PubMed search link because the article's PMID was not captured; treat it as unverified.",
+ "_challenged": false,
+ "_changes": []
+}

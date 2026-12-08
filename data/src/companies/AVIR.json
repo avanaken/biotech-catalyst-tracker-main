@@ -1,0 +1,384 @@
+{
+ "ticker": "AVIR",
+ "name": "Atea Pharmaceuticals, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Boston, Massachusetts",
+ "website": "https://ateapharma.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR filing list to 2026-11-25 shows only Forms 4, 144 and 13G, the 2026-11-09 8-Ks (Hercules loan, Q3 results), the 2026-11-09 10-Q and a 2026-11-25 8-K for a new Boston office lease (9,524 sq ft, 65 months from 2027-01-01). The 10-Q says Atea remains open to strategic transactions. Insiders sold small blocks after option exercises in Nov 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Atea is a clinical-stage antiviral company whose once-daily bemnifosbuvir/ruzasvir hepatitis C pill has one positive Phase 3 (C-BEYOND) and a second (C-FORWARD) reading out in early 2027.",
+ "whyOnList": "Screens cheap against cash only: at $3.88 the $312M market cap is about 1.6x the $191M of cash and securities held at 30 Sep, before a $65M loan draw. On the model it is not cheap: the next 18 months turn on C-FORWARD (Q1 2027), the Q2 2027 NDA and how Atea funds a launch against Gilead and AbbVie, and the model puts the drug at $0.50 per diluted share.",
+ "therapeuticAreas": [
+  "Infectious disease",
+  "Hepatitis C",
+  "Antivirals"
+ ],
+ "market": {
+  "price": 3.88,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 311.6,
+  "sharesBasicM": 80.304,
+  "sharesDilutedM": 85.4,
+  "sharesNote": "Basic = 80,304,145 shares (10-Q cover, as of 2026-11-06). Market cap = $3.88 x 80.304M = $311.6M. No pre-funded warrants, and no warrants of any kind, appear in the 10-Q (the word 'warrant' occurs only in legal boilerplate) or in the Hercules loan agreement (no lender warrant; exhibit read in full, economic terms partly redacted). Options at 2026-09-30: 21,787,692, weighted-average strike $6.37, aggregate intrinsic value $24.2M at the 30 Sep close of $5.21; 17,036,921 exercisable at $7.08. The strike table is not given. Treasury method at $3.88: only options struck below $3.88 count. If the in-the-money options sit near $1.3 (insiders exercised at $1.24 in Nov), $24.2M of intrinsic value at $5.21 means about 6.2M options and a net 4.1M shares at $3.88 (6.2M x (1 - 1.3/3.88)); if they sit near $2.50, about 8.9M options and a net 3.2M. I use 3.5M net. Unvested RSUs 1,552,537 (counted in full). Performance RSUs (2024 grant of 1,057,900, partly earned; outcome undisclosed) are not counted. Diluted = 80.304M + 3.5M + 1.55M = 85.4M (estimate). No shares sold under the $200M Jefferies at-the-market program through 2026-09-30; sales after that date not checked. Buyback: 7,673,792 shares for $25.5M, completed in 2025; none in 2026.",
+  "cashUSDm": 255.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 65,
+  "debtNote": "Hercules Capital senior secured term loan (agreement 2026-11-06; 8-K and 10-Q note 15 opened on sec.gov): $65.0M drawn at closing of a facility of up to $200M. Remaining $135M: Tranche 2 up to $35M (needs completion of the Phase 3 trial before a date in H2 2027), Tranches 3 and 4 (together $70M, tied to a financing milestone and development and commercial milestones by set dates), Tranche 5 $30M at the lenders' sole discretion. Floating rate, the greater of WSJ prime plus 2.35% or 9.35% (about $6.1M a year on $65M); interest-only 48 months, extendable to maturity on a commercial milestone; matures 2031-11-01 (amortisation from 2030-11-01 if the commercial milestone is missed). Fees: $650,000 upfront, 1.00% on each later advance, end-of-term charge of 3% of advances (about $1.95M on $65M, not in debt), prepayment fees. Secured on substantially all assets including IP. Covenants: minimum cash, tested from 2027-10-01, of at least 40% of outstanding obligations (about $26M on $65M; the percentage can change and it is not tested on days when a redacted market-capitalisation level is met); a performance covenant tested from the end of the sixth month after FDA approval (minimum BEM/RZR revenue, or cash of at least 85% of obligations, or 50% plus a market-cap test). No warrants issued to the lender. No other debt; operating lease liabilities about $0.2M current, plus the new Boston lease from 2027 (about $0.8M a year of base rent).",
+  "quarterlyOpexUSDm": 34.0,
+  "runwayGuidance": "'We anticipate that these current resources will fund planned operations into mid-2028' (Q3 2026 release, 2026-11-09; the 10-Q says the same 'including the $65.0 million that we have drawn'). The Q3 financial-statement note says $191.2M of cash and securities is sufficient for at least twelve months from issuance; neither the release nor the 10-Q contains going-concern or 'substantial doubt' wording. Further borrowings of up to $135M 'could extend Atea's cash runway potentially to profitability' if BEM/RZR launches in the US.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 9.0,
+  "analystRatingSummary": "3 analysts (S&P Global via stockanalysis.com, Nov 2026): 2 Strong Buy, 1 Hold; mean target $9.00, high $10 (Evercore ISI), low $8 (Morgan Stanley, Hold), last updated 2026-11-16. Finviz (Dec 2026) shows 5 analysts, 2 Buy, 2 Hold, 1 Sell, mean target $8.00."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. AT-587 (hepatitis E; Phase 1 in healthy volunteers, single-dose part done, multiple-dose part running; proof-of-concept study planned H1 2027) carries no value in the model. No royalty interests, vouchers or equity stakes found. Cash of $255.5M is pro forma: $191.2M of cash and securities at 2026-09-30 plus $65.0M drawn on 2026-11-06 less the $0.65M upfront fee (other loan costs not disclosed); the loan is counted in debt at $65M.",
+ "thesis": {
+  "bull": [
+   "C-BEYOND (n=905) showed cure at Week 24 of 93.91% versus 94.75% for Epclusa, inside the 5% non-inferiority margin, with an 8-week course for the 80-90% of US patients without cirrhosis and no drug-related serious events.",
+   "The regimen has a low interaction profile (no interaction with methadone or Suboxone in a Phase 1 study; no food effect; low risk with acid reducers), which matters when about 80% of patients take other drugs.",
+   "C-FORWARD mirrors C-BEYOND with a broader range of genotypes and reads out in Q1 2027; a clean result clears the main filing risk for a Q2 2027 NDA.",
+   "Cash of $191M plus the $65M loan draw funds operations into mid-2028, with up to $135M more available on milestones; the market pays $122M for the pipeline above cash less debt.",
+   "AT-587 (hepatitis E) is a low-cost option; Phase 1 is under way and a proof-of-concept study is planned for H1 2027."
+  ],
+  "bear": [
+   "The US hepatitis C market is small and shrinking: US courses fell from 185,677 in 2015 to 68,523 in 2025 (JAMA, via CIDRAP); Epclusa US sales fell 15% in nine months and Mavyret US sales fell 21% in Q3; Epclusa and Mavyret together sell about $1.0B a year in the US.",
+   "Atea has never launched a drug, has no sales force and no announced partner; Medicaid pays for about half of US courses and buys on contract, and Gilead and AbbVie hold those contracts.",
+   "Atea only matches the standard of care on cure (93.91% vs 94.75%) and Mavyret already offers 8 weeks; the edge is fewer interactions and no food effect, which carries little pricing power.",
+   "Merck takes tiered royalties of high single digits to mid-teens percent on ruzasvir sales, plus a $10M milestone at NDA acceptance and up to $120M more of development and regulatory milestones and up to $300M of sales milestones.",
+   "The runway to mid-2028 coincides with approval; the loan covenants and a launch likely mean another raise at or below the current price."
+  ],
+  "keyDebate": "Is a pill that matches Epclusa on cure worth more than its launch cost in a shrinking, contract-driven US market of about $1.0B a year, and can Atea fund the launch without heavy dilution?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (early 2027)",
+   "certainty": "guided",
+   "event": "C-FORWARD Phase 3 topline (BEM/RZR vs Epclusa, more than 880 patients outside North America; 10-Q: early in Q1 2027)",
+   "assetId": "bem-rzr-chronic-hepatitis-c",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "Non-inferior cure rate versus Epclusa at Week 24 (around 94%) in the mITT population across broader genotypes, with no new safety signal; NDA timing reaffirmed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1593899/0001193125-26-453807.txt"
+  },
+  {
+   "date": "2027-03-12",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mar 2027 (est.)",
+   "certainty": "estimated",
+   "event": "FY2026 results and 10-K: first look at launch plan, NDA timing and cash use",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 0,
+   "winLooksLike": "NDA still guided for mid-2027 and runway still into mid-2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1593899/0001193125-26-453636.txt"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "AT-587 hepatitis E proof-of-concept study start (H1 2027); Phase 1 multiple-dose data not dated by the company",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 0,
+   "winLooksLike": "Study starts on schedule after clean Phase 1 safety.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1593899/0001193125-26-453636.txt"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Hercules Tranche 2 ($35M) becomes available only if the Phase 3 trial is completed before a date in H2 2027 (after C-FORWARD data)",
+   "assetId": "bem-rzr-chronic-hepatitis-c",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Atea meets the milestone and can draw $35M without equity.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1593899/0001193125-26-452659.txt"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Q2 to mid-2027",
+   "certainty": "guided",
+   "event": "US NDA submission for BEM/RZR (Q2 2027 in the 10-Q; mid-2027 in the Q3 release; conditional on C-FORWARD)",
+   "assetId": "bem-rzr-chronic-hepatitis-c",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "NDA submitted by the end of Q3 2027 with no request for another trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1593899/0001193125-26-453807.txt"
+  },
+  {
+   "date": "2027-09-01",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "Q3-Q4 2027 (est.)",
+   "certainty": "estimated",
+   "event": "FDA acceptance of the NDA for filing and review-clock decision (a $10.0M Merck milestone is payable on acceptance)",
+   "assetId": "bem-rzr-chronic-hepatitis-c",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "NDA accepted at day 60 with a standard or priority review date inside H1 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1593899/0001193125-26-453807.txt"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-10-01",
+   "dateLabel": "1 Oct 2027",
+   "certainty": "fixed",
+   "event": "Hercules minimum-cash covenant starts to be tested (at least 40% of outstanding obligations, unless a market-capitalisation level is met)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 0,
+   "winLooksLike": "Cash stays well above the covenant floor or a larger raise is done first.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1593899/0001193125-26-452659.txt"
+  }
+ ],
+ "assets": [
+  {
+   "id": "bem-rzr-chronic-hepatitis-c",
+   "drug": "bemnifosbuvir plus ruzasvir (fixed-dose combination)",
+   "brand": "none (not approved)",
+   "codes": "BEM/RZR; AT-527 (bemnifosbuvir); ruzasvir (RZR, licensed from Merck)",
+   "indication": "Chronic hepatitis C virus infection, treatment-naive adults, all genotypes (8 weeks without cirrhosis, 12 weeks with compensated cirrhosis)",
+   "modality": "small molecule",
+   "target": "HCV NS5B polymerase (bemnifosbuvir, nucleotide prodrug) plus HCV NS5A (ruzasvir)",
+   "mechanism": "A once-daily two-drug pill that blocks the hepatitis C virus RNA polymerase and the NS5A replication complex to cure infection.",
+   "stage": "Phase 3",
+   "stageDetail": "C-BEYOND (US and Canada) met its primary and secondary endpoints (announced 2026-07-28). C-FORWARD (outside North America, more than 880 patients, 17 countries) is fully enrolled (2026-06-25); topline is expected 'early in the first quarter of 2027' (10-Q, 2026-11-09; 'early 2027' in the Q3 release; ClinicalTrials.gov estimates primary completion 2026-12). US NDA targeted for Q2 2027 in the 10-Q ('mid-2027' in the release), conditional on C-FORWARD. Not filed.",
+   "designations": "None found in the sources opened. FDA agreed the mITT analysis of HCV RNA below the lower limit of quantitation at Week 24 as the primary endpoint (Q2 release 2026-08-12).",
+   "rights": "Atea owns bemnifosbuvir and holds an exclusive, sublicensable worldwide licence to ruzasvir from MSD International GmbH (Merck): $25M upfront paid; up to $135M of development and regulatory milestones (first $5.0M paid in April 2025 at the first Phase 3 patient; next $10.0M on FDA acceptance of the NDA) and up to $300M of sales milestones (thresholds not disclosed); tiered royalties on annual net sales from high single digits to mid-teens percent, lasting to the later of the last valid licensed Merck patent claim and a set number of years after first sale in each country (10-Q note 11; FY2024 10-K). A consultant also holds a success fee of a percentage of certain product sales, capped at $5M. Ex-US, Atea says it expects to 'selectively partner'; no partner announced. The Roche licence ended 2022-02-10 and Atea regained all rights.",
+   "econType": "owned",
+   "netMarginPct": 38,
+   "econNote": "Pre-tax operating margin on worldwide end-market sales, blended by region at a $250M peak. US (about $175M), wholly owned: about 100% less 5% cost of goods, about 30% sales, marketing and medical (a specialist and addiction-medicine force of modest size costs about $50M to $60M a year, a large share of sales this small) and 5% for post-approval studies, gives about 60%, less about 10% Merck royalty (tiered high single to mid-teens, so about 10% at this volume) = 50%. Ex-US (about $75M): Atea expects to partner, so assume it keeps about 20% of end-market sales, less the same 10% Merck royalty = 10%. Blend (175 x 50% + 75 x 10%) / 250 = 38%. This is below the 40-55 band for wholly owned primary-care drugs because the volumes are small against fixed launch costs, and it is net of Merck royalties. Merck sales milestones (up to $300M, thresholds not disclosed) are assumed not to be reached at a $250M peak. Hercules interest is financing, not operating, and is not deducted. Corporate overhead (G&A about $28M a year) is not in the asset value.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "Own estimate from actual competitor sales and patient counts. Q3 2026: Epclusa (with authorized generic) $274M worldwide, $139M US; Mavyret $265M worldwide, $115M US (US down 21%); Harvoni, Sovaldi and other liver products $39M US in the quarter (Gilead and AbbVie Q3 releases). US Epclusa plus Mavyret annualise to about $1.0B and are falling 15-21% a year on lower volume. US DAA courses were 68,523 in 2025, down from 185,677 in 2015; Medicaid pays for 48.7% and specialists wrote only 28% of courses (JAMA research letter via CIDRAP). That implies about $15,000 net per course ($1.0B / 68,500; derived, no price source found). Assume Atea reaches about 18-20% of a US market that stays at $0.9B to $1.0B by year 5 (about 12,000 courses at $15,000 = $175M): an 8-week all-genotype pill with fewer interactions, but no cure advantage, Mavyret already 8 weeks, and a first-time launcher without payer contracts. Add about $75M ex-US, mostly through partners (C-FORWARD supports filings; no partner announced) = $250M. A first-pass figure of $350M assumed 25% share of the US market and $80M ex-US; a single-analyst consensus of $360M total revenue for 2032 and Atea's own claim of a $2.5B global branded market (Epclusa and Mavyret, 2025, about half in the US) are not used because a 25% share of a falling market against entrenched contracts is not supported by any sales data opened.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.7,
+   "yearsToPeak": 5,
+   "loeYear": 2040.0,
+   "loeBasis": "10-Q (2026-11-09) patent section: the bemnifosbuvir-plus-ruzasvir method-of-treatment patent (US 12,458,656, issued 2025-11-04) expires in 2042 and the morphic-form patent (US 12,686,697, issued 2026-07-21) on 2043-03-31, before any term adjustment; an application for the fixed-dose combination, allowed and expected to issue Q4 2026, would run to 2046. The FY2024 10-K put bemnifosbuvir composition-of-matter patents at 2036 to 2038. New-chemical-entity exclusivity would add to about 2033 only. The model uses 2040.0: after the 2036-2038 composition patents, with some credit for term extension and the later patents, but no credit for the 2042-2046 patents, whose strength against generic challenge is untested.",
+   "remainingDevCostUSDm": 175,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 88,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 13,
+   "posRationale": "Base 13 from Phase 1 for infectious disease and about 58 from Phase 3 (all indications, BIO/Informa). Up to 75: the class is validated (NS5B plus NS5A cures above 90%); the randomised pivotal C-BEYOND (n=905) met non-inferiority to Epclusa on the FDA-agreed endpoint (93.91% vs 94.75%, confidence interval inside the 5% margin) with no drug-related serious events; the endpoint is the standard cure measure. C-FORWARD is the same design with broader genotypes, so the next catalyst is 88: success 88% times filing and approval about 90% gives 79, shaded to 75 for a first NDA from a company with no approved drug (manufacturing and inspection risk). Held below the 80-90 band of a filed, clean dataset because the trial is open-label with a blinded assessor, the 8-week arm is compared with a 12-week comparator in non-cirrhotics, the cure rate is numerically below Epclusa, C-FORWARD is unread, and subgroup data (genotype, prior treatment, resistance) are unpublished.",
+   "keyTrial": "C-BEYOND (NCT06868264), Phase 3, n=905 mITT (ClinicalTrials.gov lists 940 enrolled), randomised, open-label with a blinded outcomes assessor, US and Canada; BEM/RZR once daily for 8 weeks (no cirrhosis) or 12 weeks (compensated cirrhosis) versus sofosbuvir/velpatasvir for 12 weeks; primary endpoint HCV RNA below the lower limit of quantitation at Week 24, mITT, non-inferiority margin 5%. C-FORWARD (NCT07037277), same design outside North America, about 120 sites in 17 countries, 880 patients, primary completion estimated 2026-12 and study completion 2027-03 on ClinicalTrials.gov.",
+   "efficacy": "C-BEYOND, Week 24 SVR in mITT: 93.91% BEM/RZR vs 94.75% Epclusa (non-inferior; the 95% confidence interval for the difference is inside the prespecified 5% margin, bounds not published). No cirrhosis (n=721): 93.5% (8 weeks) vs 94.6% (12 weeks). Compensated cirrhosis (n=184): 95.4% in both arms. Non-inferiority also met in the per-protocol and other secondary analyses; virologic failure low and similar. Sources: 10-Q and Q3 release 2026-11-09. A Phase 1 study found no interaction with methadone or Suboxone.",
+   "safety": "Company states no drug-related serious adverse events and no drug-related early discontinuations in C-BEYOND, with safety comparable to Epclusa. No food effect. No clinical hold or boxed warning found. Full adverse-event rates and the genotype breakdown have not been published.",
+   "evidenceGaps": "Genotype-specific and prior-treatment results, resistance data and adverse-event tables are not published. C-FORWARD (broader genotypes, including genotype 3) is unread. No real-world drug-interaction or switching data. Net price per course and Atea's launch and partnering plan were not found in any primary source (the 10-Q says only that ex-US sales would be 'selectively' partnered). Whether the FDA will accept the NDA on the mITT endpoint alone is untested.",
+   "nextCatalyst": "C-FORWARD Phase 3 topline, early in Q1 2027 (guided; slipped from year-end 2026); US NDA submission Q2 to mid-2027.",
+   "competition": "Entrenched once-daily cures: Gilead's Epclusa (sofosbuvir/velpatasvir, 12 weeks; $274M worldwide and $139M US in Q3 2026, plus an authorized generic) and AbbVie's Mavyret (glecaprevir/pibrentasvir, 8 weeks; $265M worldwide and $115M US). Both are falling (Epclusa US nine-month sales down 15%, Mavyret US down 21% in Q3), and Medicaid, which pays for about half of US courses, buys under contract. BEM/RZR matched Epclusa on cure but not better; Mavyret already offers 8 weeks, so Atea's edge rests on fewer drug interactions and no food or acid-reducer restrictions, which carries little pricing power.",
+   "categoryName": "Chronic hepatitis C: pan-genotypic direct-acting antiviral regimens",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Epclusa/sofosbuvir-velpatasvir and Harvoni (Gilead, plus authorized generics); Mavyret/glecaprevir-pibrentasvir (AbbVie); Vosevi (Gilead, salvage); BEM/RZR (Atea)",
+   "risks": [
+    "C-FORWARD misses or shows genotype or resistance gaps, delaying or complicating the NDA (topline already slipped from year-end 2026)",
+    "Launch economics: a shrinking, contract-driven market with generic Epclusa, a first-time launcher without payer contracts, and a commercial build funded only by cash and the loan",
+    "First NDA from a company with no approved product: manufacturing, inspection or review slippage into H2 2028",
+    "Merck royalty (high single to mid-teens percent) and milestones reduce margin; the Hercules covenants require cash or BEM/RZR revenue after approval"
+   ],
+   "sources": [
+    {
+     "name": "Atea Form 10-Q for quarter ended 2026-09-30 (full filing text)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1593899/0001193125-26-453807.txt",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Atea Q3 2026 results release (8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1593899/0001193125-26-453636.txt",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Atea C-BEYOND topline press release",
+     "url": "https://www.stocktitan.net/news/AVIR/atea-pharmaceuticals-meets-both-its-primary-and-secondary-endpoints-h3rtcfpkuvuz.html",
+     "date": "2026-07-28"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07037277 (C-FORWARD)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07037277",
+     "date": "2026-06-29"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06868264 (C-BEYOND)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06868264",
+     "date": "2026-10-29"
+    },
+    {
+     "name": "Gilead Q3 2026 results (Epclusa, liver disease)",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results",
+     "date": "2026-10-29"
+    },
+    {
+     "name": "AbbVie Q3 2026 results (Mavyret)",
+     "url": "https://news.abbvie.com/2026-10-30-AbbVie-Reports-Third-Quarter-2026-Financial-Results",
+     "date": "2026-10-30"
+    },
+    {
+     "name": "CIDRAP summary of JAMA research letter on US DAA courses 2015-2025",
+     "url": "https://www.cidrap.umn.edu/hepatitis/hepatitis-c-curable-yet-only-1-3-patients-receive-antiviral-drugs-study-estimates",
+     "date": "2026-12-06"
+    },
+    {
+     "name": "Atea FY2024 10-K (Merck licence terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1593899/000095017025034808/avir-20241231.htm",
+     "date": "2025-03-06"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for quarter ended 2026-09-30 (full submission text, sec.gov)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1593899/0001193125-26-453807.txt",
+   "date": "2026-11-09"
+  },
+  {
+   "name": "Form 8-K Hercules loan agreement and exhibit 10.1 (sec.gov)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1593899/0001193125-26-452659.txt",
+   "date": "2026-11-09"
+  },
+  {
+   "name": "Form 8-K Boston lease (sec.gov)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1593899/0001193125-26-478520.txt",
+   "date": "2026-11-25"
+  },
+  {
+   "name": "Atea Q3 2026 financial results press release",
+   "url": "https://www.stocktitan.net/news/AVIR/atea-pharmaceuticals-reports-third-quarter-2026-financial-results-d1uj6325c2me.html",
+   "date": "2026-11-09"
+  },
+  {
+   "name": "Atea Hercules credit facility press release",
+   "url": "https://www.stocktitan.net/news/AVIR/atea-pharmaceuticals-secures-credit-facility-for-up-to-200-million-kip5d85t79mq.html",
+   "date": "2026-11-09"
+  },
+  {
+   "name": "Atea Q2 2026 results press release",
+   "url": "https://www.stocktitan.net/news/AVIR/atea-pharmaceuticals-reports-second-quarter-2026-financial-results-fl5hng62fey3.html",
+   "date": "2026-08-12"
+  },
+  {
+   "name": "Atea C-BEYOND topline press release",
+   "url": "https://www.stocktitan.net/news/AVIR/atea-pharmaceuticals-meets-both-its-primary-and-secondary-endpoints-h3rtcfpkuvuz.html",
+   "date": "2026-07-28"
+  },
+  {
+   "name": "StockAnalysis price history (25 Nov close $3.88)",
+   "url": "https://stockanalysis.com/stocks/avir/history/",
+   "date": "2026-12-06"
+  },
+  {
+   "name": "StockAnalysis forecast page",
+   "url": "https://stockanalysis.com/stocks/avir/forecast/",
+   "date": "2026-11-30"
+  },
+  {
+   "name": "Finviz quote (52-week range)",
+   "url": "https://finviz.com/quote.ashx?t=AVIR",
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Gilead Q3 2026 results",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results",
+   "date": "2026-10-29"
+  },
+  {
+   "name": "AbbVie Q3 2026 results",
+   "url": "https://news.abbvie.com/2026-10-30-AbbVie-Reports-Third-Quarter-2026-Financial-Results",
+   "date": "2026-10-30"
+  },
+  {
+   "name": "Atea FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1593899/000095017025034808/avir-20241231.htm",
+   "date": "2025-03-06"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION: share count, cash, securities, opex and options from SEC XBRL company facts (10-Q for 2026-09-30); Q3 2026, Q2 2026 and C-BEYOND releases (via StockTitan); Hercules terms from the release and a StockTitan summary of the 8-K and 10-Q; ClinicalTrials.gov entries for C-BEYOND, C-FORWARD and AT-587; Gilead and AbbVie Q3 2026 sales tables; Merck licence and patent dates from the FY2024 10-K (first 100,000 characters); 25 Nov 2026 close of $3.88 from stockanalysis.com history; 52-week high $6.45 and low $3.03 from Finviz as of 4 Dec 2026 (not the 25 Nov range; the 25 Nov range could differ slightly). NOT VERIFIED: (1) the 2026 SEC documents (10-Q, 8-Ks, 10-K) returned 404 from sec.gov archive paths, so notes on warrants, pre-funded warrants, RSUs, option strikes, the Hercules cash covenant amount, loan warrants, going concern and the Merck royalty tier table are unread; the diluted share count is an estimate from aggregate option intrinsic value; (2) price per cure, US patients treated a year and Atea's commercial plan or partnering intent (no partner announced; the company cites a $2.5B US opportunity and 75,000 untreated a year, which I did not use); (3) C-BEYOND confidence intervals, genotype data and safety tables, the ruzasvir and combination patent dates, and the 10-Q buyback authorization remaining. CONFLICTS AND CORRECTIONS TO THE SEED: price $3.88 and market cap $311.6M confirmed; the seed cash of $191M is the 30 Sep balance and the $65M Hercules draw (6 Nov) is debt, not an extra offset, so I show pro forma cash $255.5M and debt $65M (the seed showed debt $0); NDA timing was Q2 2027 in the August release and mid-2027 in November; C-FORWARD topline was early Q1 2027 in August and early 2027 in November; the seed peak of $500M is cut to $350M because total US Epclusa plus Mavyret sales are about $1.1B a year and falling; the seed ignored the Merck royalty on ruzasvir (high single to mid-teens percent) and milestones; the 9 Nov Hercules summary said tranche 2 is $35M, and the 25 Nov 8-K is a lease, not a financing. C-BEYOND 93.9% vs 94.8% confirmed in the company release. Programs left out: AT-587 hepatitis E (Phase 1, n=62, NCT07728487), no value assigned. Model value against the market: see MODEL CHECK.\n\nSECOND CHECK. CONFIRMED from primary pages opened this session: the 10-Q (2026-09-30) and the two 8-Ks of 2026-11-09 and the 2026-11-25 lease 8-K, read in full through the sec.gov complete-submission text files (the document paths the first check tried return 404; the filing index and the accession .txt files work); basic shares 80,304,145 (10-Q cover); cash and securities $191.2M; Q3 opex $34.0M; options 21.79M at $6.37 and $24.2M intrinsic value; RSUs 1.55M; Hercules terms, tranches, covenants and no lender warrants; Merck royalty range and the $10M NDA-acceptance milestone; Merck $135M and $300M milestone totals (FY2024 10-K); no going-concern wording; no pre-funded warrants or other warrants; C-BEYOND numbers (93.91% vs 94.75%, n=905, CI inside 5% margin); C-FORWARD timing (10-Q: early Q1 2027; NDA Q2 2027; the release says mid-2027); ClinicalTrials.gov entries; Epclusa and Mavyret Q3 sales (Gilead and AbbVie releases); 25 Nov 2026 close $3.88 (stockanalysis.com: open 3.99, high 4.03, low 3.78); 52-week high $6.45 and low $3.03 (Finviz, as of the 4 Dec 2026 close, not the 25 Nov range). CHANGED: peak sales $350M to $250M (a 25% US share of a market that fell 15-21% in the year is not supported; US courses 68,523 in 2025 vs 185,677 in 2015, Medicaid 49%, specialists 28%; Atea has no sales force or partner); net margin 42% to 38% (small-volume US launch with fixed costs, ex-US via a partner at about 20% less Merck's royalty; arithmetic in econNote); approval probability 80% to 75% and next-catalyst probability 90% to 88% (first NDA by a company with no approved drug, open-label design, numerically lower cure rate); remaining development cost $140M to $175M (adds a pre-launch commercial build, the $10M Merck NDA milestone and an assumed approval milestone); loss-of-exclusivity year 2038.0 to 2040.0 (10-Q patents to 2042-2046, composition patents 2036-2038, no credit for the later patents); diluted shares 85.8M to 85.4M (treasury method at $3.88 gives about 3.5M net option shares, not 5.5M, plus 1.55M RSUs, which the first check had left out); NDA date label to Q2 to mid-2027 and C-FORWARD to Q1 2027 per the 10-Q; AT-587 catalyst changed from data to the dated proof-of-concept start; a covenant-test catalyst added (2027-10-01); text on the 25 Nov 8-K left as a lease. Cash stays at $255.5M pro forma (30 Sep balance plus the net $65M draw) with the $65M loan in debt: the draw is financing, so the equity bridge is cash less debt, and the share count does not change. Model read-out (validated with the project build): equity $233M, $2.73 per diluted share, gap -30% to the $3.88 price; bemnifosbuvir plus ruzasvir rNPV $43M; market pays $122M for the pipeline (basic shares). The gap to the price is not closed: the price needs about $141M of pipeline value against the model's $43M, and I did not raise inputs to meet it. Corporate G&A of about $28M a year is not carried in the asset value. NOT VERIFIED: the strike distribution of options (net option shares of 3.5M is an estimate in a 3.2M to 4.1M range); 2024 performance RSUs (not counted); redacted loan terms (market-cap test level, minimum-cash percentage steps, end-of-term percentage after the first period); Merck's royalty tier table and the timing and size of its approval milestones (approval milestone of about $20M is an assumption); net price per HCV course (the $15,000 is derived from sales divided by courses); patent term extension and the strength of the 2042-2046 patents; the cause of the share-price slide from $5.21 (30 Sep) to $3.88; when within the year the 52-week high of $6.45 was set; the analyst consensus beyond the first check's stockanalysis and Finviz figures (not reopened); sales after 30 Sep under the at-the-market program; the genotype and resistance data from C-BEYOND.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $3.88 the market cap is $312M and the market pays $122M for the pipeline above cash less debt, against $43M ($0.50 per share) for bemnifosbuvir plus ruzasvir in the model, whose equity value is $233M or $2.73 per diluted share, a gap of -30% (price above value). The stock slid from $5.21 on 30 Sep to $3.88 on 25 Nov, with no single news event found; what the price pays for is a C-FORWARD win followed by a launch much larger than a first-time seller can expect in a hepatitis C market of about $1.0B a year in the US that is shrinking 15% to 21% a year.",
+  "marketFears": [
+   "The US hepatitis C market is small and shrinking: Epclusa US sales are down 15% in nine months and Mavyret US sales down 21% in Q3",
+   "A pill that only matches Epclusa on cure (93.91% vs 94.75%) has little pricing power against Gilead and AbbVie contracts and Medicaid buying",
+   "Atea has no sales force or partner and must fund a first launch, with C-FORWARD already slipped from year-end 2026",
+   "Another equity raise near or below $3.88 around approval, with the Hercules covenants tightening from October 2027"
+  ],
+  "closesGap": [
+   {
+    "event": "C-FORWARD Phase 3 topline outside North America (early Q1 2027)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "FY2026 results and 10-K: NDA timing, launch plan and cash use (estimated)",
+    "date": "2027-03-12"
+   },
+   {
+    "event": "US NDA submission for BEM/RZR (Q2 to mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA acceptance of the NDA (triggers a $10M Merck milestone) and review clock",
+    "date": "2027-09-01"
+   },
+   {
+    "event": "Hercules minimum-cash covenant starts to be tested",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "Estimated FDA decision on a standard 12-month review from a mid-2027 filing, then launch and first sales prints",
+    "date": "2028-06-30"
+   }
+  ],
+  "trapRisks": [
+   "Peak sales below $250M if Atea wins only a small share of a falling market, or if Medicaid and payer contracts keep Epclusa and Mavyret preferred",
+   "Equity raised near $3.88 before approval: $100M would be about 25.8M shares, 32% of basic shares",
+   "Cash spent on a commercial build and on hepatitis E before approval is not in the drug value; corporate G&A of about $28M a year is also outside it",
+   "Merck royalty of about 10% and up to $300M of sales milestones, plus Hercules secured claims on all assets including IP, rank ahead of shareholders",
+   "A C-FORWARD miss or a first-NDA manufacturing or inspection problem pushes approval past mid-2028; the model values a miss at -$2.35 per share"
+  ],
+  "financing": "Cash and securities were $191.2M at 30 Sep 2026 and pro forma cash is $255.5M after the $65M Hercules draw on 6 Nov (net of the $0.65M fee), against $65M of debt at 9.35% or higher. Q3 operating expenses were $34.0M (R&D $27.1M, G&A $6.9M, including $5.2M of stock compensation); cash used in operations was $112.3M in nine months, about $37M a quarter, so pro forma cash covers about 7 quarters, matching management's 'into mid-2028'; without the loan, about 5 quarters. No going-concern wording in the 10-Q. Up to $135M more is available ($35M after the Phase 3 trial completes before a date in H2 2027, $70M on financing and commercial milestones, $30M at the lenders' discretion), and a $200M Jefferies at-the-market program was unused at 30 Sep. Covenants: minimum cash of about 40% of obligations (about $26M) from 1 Oct 2027 unless a market-cap test is met; no warrants to the lender. The next equity raise is likely around the NDA or approval in 2027 to 2028: $100M at $3.88 would be about 25.8M shares, 32% of the 80.3M basic shares.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $233M, or $2.73 per diluted share (85.4M shares), against a $3.88 price, a gap of -30% (price above value). The market pays $122M for the pipeline above cash less debt; the model values bemnifosbuvir plus ruzasvir at $43M ($0.50 per share) on a $250M peak, 38% margin after Merck royalties and a 75% chance of approval. The price needs the drug to be worth about $141M, roughly three times the model, which would need peak sales and a share of the hepatitis C market that no sales data support; a C-FORWARD win adds about $0.32 per share and a miss takes off about $2.35."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Bemnifosbuvir plus ruzasvir (BEM/RZR), once-daily hepatitis C pill",
+  "reason": "The only asset is a single, unapproved pill that matched Epclusa on cure (93.91% vs 94.75%) in a crowded class where Mavyret already offers 8 weeks, and the US market is shrinking (courses down from 185,677 in 2015 to 68,523 in 2025; Epclusa US sales down 15% in nine months, Mavyret US down 21% in Q3). Atea owns the drug apart from a Merck royalty (high single digits to mid-teens percent on ruzasvir) and method patents run to 2042-2043 (a 2046 patent is allowed but not yet issued), but our estimate puts peak sales at only $250M and the hepatitis E program is still in Phase 1.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "Shrinking, contract-driven US market where Medicaid buys through Gilead and AbbVie contracts, with an authorized generic of Epclusa pressuring price",
+   "No clinical edge over Epclusa or Mavyret beyond fewer drug interactions and no food effect, so little pricing power and a small share for a first-time launcher with no sales force or partner",
+   "Merck royalty and milestones plus Hercules secured claims on all assets, and a likely equity raise near or below $3.88, erode what shareholders keep; later patents (2042-2046) are untested against generic challenge"
+  ],
+  "checked": true
+ },
+ "pipelinePromise": {
+  "date": "2026-12-06",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "bem-rzr-chronic-hepatitis-c",
+  "drug": "bemnifosbuvir plus ruzasvir",
+  "indication": "Chronic hepatitis C",
+  "evidence": "C-BEYOND (n=905, randomized, open-label with blinded assessor, US and Canada) met its primary non-inferiority endpoint: Week 24 cure 93.91% for BEM/RZR vs 94.75% for Epclusa, inside the 5% margin. The NDA is not filed, and the company plans it only after the second Phase 3, C-FORWARD, reads out.",
+  "vsStandard": "Cure rate matches Epclusa (93.91% vs 94.75%) but is not better; without cirrhosis, 8 weeks of BEM/RZR gave 93.5% against 94.6% for 12 weeks of Epclusa. Mavyret already offers 8 weeks, so the edge is fewer drug interactions and no food effect.",
+  "mechanism": "Validated: approved NS5B plus NS5A regimens such as Epclusa (sofosbuvir/velpatasvir) already cure above 90% of patients, and bemnifosbuvir and ruzasvir hit those same two targets.",
+  "path": "Not yet filed; FDA agreed the Week 24 HCV RNA below the lower limit of quantitation endpoint (mITT), and a US NDA is planned for Q2 to mid-2027, conditional on C-FORWARD.",
+  "risk": "A C-FORWARD miss or genotype or resistance gaps (genotype, prior-treatment and resistance data are unpublished) would complicate or delay the NDA, and it is untested whether the FDA will accept the filing on this endpoint alone.",
+  "provesIt": {
+   "event": "C-FORWARD Phase 3 topline (BEM/RZR vs Epclusa, more than 880 patients outside North America), expected early Q1 2027",
+   "date": "2027-02-15"
+  },
+  "_checkNote": "Promise downgraded from Proven in a controlled trial to Strong signal because the NDA is unfiled and conditional on C-FORWARD, so no decision yet rests on C-BEYOND; Long-term assets kept Short-lived. Corrected patent wording (2046 not yet issued), added the Merck royalty and Mavyret/Epclusa timeframes, and clarified the 8- vs 12-week comparison."
+ }
+}

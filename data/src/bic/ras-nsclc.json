@@ -1,0 +1,331 @@
+{
+ "id": "ras-nsclc",
+ "drugToBeat": {
+  "drug": "sotorasib (Lumakras)",
+  "company": "Amgen",
+  "why": "It is the approved KRAS G12C standard with the largest sales (about $408 million annualised in Q3 2026, includes colorectal) and the cleanest tolerability of the two approved G12C drugs; adagrasib has the similar PFS gain and divarasib has now beaten both in a randomized trial but is not yet approved."
+ },
+ "incumbentFlaw": "Efficacy is modest: median PFS 5.6 versus 4.5 months for docetaxel (HR 0.66) in CodeBreaK 200, and the label still carries accelerated-approval wording. In Krascendo 1 the sotorasib or adagrasib control arm reached only 5.7 months PFS and 12.0 months OS with 35% severe treatment-related events, versus 9.8 and 17.7 months and 25% for divarasib; the label also lists hepatotoxicity in 25% (12% Grade 3-4) and diarrhea in 42%. It covers G12C only, so non-G12C RAS patients (roughly 60% to 70% of KRAS-mutant NSCLC, estimate) still get docetaxel.",
+ "scores": [
+  {
+   "drug": "sotorasib",
+   "company": "Amgen",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "CodeBreaK 200 (n=345): PFS 5.6 vs 4.5 months, HR 0.66; once daily oral, label hepatotoxicity 25% (12% Grade 3-4)."
+  },
+  {
+   "drug": "adagrasib",
+   "company": "Bristol Myers Squibb",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "KRYSTAL-12 (n=453): PFS 5.5 vs 3.8 months, HR 0.58; twice daily, Grade 3+ treatment-related 47%, QT prolongation 20%, ECG monitoring required."
+  },
+  {
+   "drug": "divarasib",
+   "company": "Roche",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "Krascendo 1 (n=338) head-to-head win over sotorasib or adagrasib: PFS 9.8 vs 5.7 months, OS 17.7 vs 12.0 months, severe events 25% vs 35%; not yet approved."
+  },
+  {
+   "drug": "daraxonrasib",
+   "company": "Revolution Medicines",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "Single-arm Phase 1/2 (n=38 at 160-220 mg): PFS 8.3 months, response rate 42%; all-cause Grade 3+ events 54% in 136 patients with four Grade 5 events; oral once daily; randomized RASolve 301 pending."
+  },
+  {
+   "drug": "zoldonrasib",
+   "company": "Revolution Medicines",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "Single-arm G12D monotherapy (n=27 evaluable): response rate 52%, PFS 11.1 months, Grade 3 treatment-related 13% with no Grade 4 or 5; no randomized data."
+  },
+  {
+   "drug": "elironrasib",
+   "company": "Revolution Medicines",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "First-line G12C combination (n=39, 8.7 months follow-up): response rate 85%, 95% progression-free at 6 months, no median PFS or adverse event rates published; safety score is a neutral placeholder."
+  },
+  {
+   "drug": "calderasib",
+   "company": "Merck",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "Phase 1 first line with pembrolizumab (PD-L1 1% or higher, n=122): median PFS 28.8 months, Grade 3 in 25% and Grade 4 in 4%; randomized KANDLELIT-004 completes Jan 2028 (est.)."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "Krascendo 1 (NCT06497556)",
+   "comparison": "Divarasib versus investigator's choice of sotorasib or adagrasib, previously treated KRAS G12C NSCLC, n=338, open-label",
+   "status": "Primary completion 19 May 2026 (actual); active, not recruiting",
+   "readout": "Topline July 2026; ESMO October 2026 (LBA5) and NEJM",
+   "result": "Divarasib won: median PFS 9.8 vs 5.7 months (42% lower risk of progression), OS 17.7 vs 12.0 months (44% lower risk of death), response rate 58.4% vs 32.3%, severe treatment-related events 25% vs 35%; hazard ratios and CIs not stated in the source I could open.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06497556"
+  },
+  {
+   "trial": "CodeBreaK 200 (NCT04303780)",
+   "comparison": "Sotorasib versus docetaxel, previously treated KRAS G12C NSCLC, n=345",
+   "status": "Completed (primary completion 2 Aug 2022)",
+   "readout": "Lancet 2023",
+   "result": "Median PFS 5.6 vs 4.5 months, HR 0.66 (0.51-0.86); Grade 3+ events 33% vs 40%. OS is reported as 10.6 vs 11.3 months in the class record but unverified, and one 2026 review abstract says OS improved, so the OS result is unresolved here.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT04303780"
+  },
+  {
+   "trial": "KRYSTAL-12 (registry id not confirmed this session; NCT04685135 from memory, unverified)",
+   "comparison": "Adagrasib versus docetaxel, previously treated KRAS G12C NSCLC, n=453",
+   "status": "Completed",
+   "readout": "Published (class record cites Lancet 2025; a 2026 review cites JCO 2024, publication venue unresolved)",
+   "result": "Median PFS 5.5 vs 3.8 months, HR 0.58 (0.45-0.76); Grade 3+ treatment-related events 47% vs 46%.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/40783289/"
+  },
+  {
+   "trial": "RASolve 301 (NCT06881784)",
+   "comparison": "Daraxonrasib versus docetaxel, previously treated RAS G12X (excluding G12C) NSCLC, n=590 (est.), open-label 1:1",
+   "status": "Recruiting; sites close enrollment by end of November 2026",
+   "readout": "Company guides initial readout in 2027; registry primary completion 1 Dec 2027 (est.)",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06881784"
+  },
+  {
+   "trial": "Setidegrasib Phase 3 (NCT07566052)",
+   "comparison": "Setidegrasib (intravenous degrader) versus docetaxel, previously treated KRAS G12D NSCLC, n=356 (est.), open-label",
+   "status": "Recruiting; started 19 Aug 2026",
+   "readout": "Primary completion 30 Jun 2030 (est.)",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07566052"
+  },
+  {
+   "trial": "JMKX001899 Phase 3 (NCT07242274)",
+   "comparison": "JMKX001899 versus docetaxel, previously treated KRAS G12C NSCLC, n=472 (est.)",
+   "status": "Not yet recruiting (record last updated Nov 2025, per class record; not re-opened this session)",
+   "readout": "Primary completion 31 Dec 2027 (est.)",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07242274"
+  },
+  {
+   "trial": "HRS-7058 Phase 3 (NCT07601048)",
+   "comparison": "HRS-7058 versus investigator's choice of fulzerasib, garsorasib or glecirasib, previously treated KRAS G12C NSCLC, n=450 (est.), China-run",
+   "status": "Not yet recruiting (per class record, not re-opened this session)",
+   "readout": "Primary completion May 2028 (est.)",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07601048"
+  },
+  {
+   "trial": "CodeBreaK 202 (NCT05920356)",
+   "comparison": "Sotorasib plus carboplatin and pemetrexed versus pembrolizumab plus the same chemotherapy, first-line KRAS G12C, PD-L1-negative non-squamous NSCLC, n=750 (est.)",
+   "status": "Recruiting (started 16 Nov 2023)",
+   "readout": "Primary completion 30 Jun 2027 (est.); dual primary endpoints PFS and OS",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05920356"
+  },
+  {
+   "trial": "Krascendo 2 (NCT06793215)",
+   "comparison": "Divarasib plus pembrolizumab versus pembrolizumab plus platinum and pemetrexed, first-line KRAS G12C non-squamous NSCLC, n=600",
+   "status": "Recruiting",
+   "readout": "Primary completion 30 Nov 2028 (est.)",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06793215"
+  },
+  {
+   "trial": "KRYSTAL-7 Phase 3 cohort (NCT04613596)",
+   "comparison": "Adagrasib plus pembrolizumab versus pembrolizumab alone, first-line KRAS G12C NSCLC, n=626 (est., Phase 2 and 3 combined)",
+   "status": "Recruiting",
+   "readout": "Primary completion 31 Oct 2028 (est.)",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT04613596"
+  },
+  {
+   "trial": "KANDLELIT-004 (NCT06345729)",
+   "comparison": "Calderasib plus pembrolizumab versus placebo plus pembrolizumab, first-line KRAS G12C NSCLC with PD-L1 50% or higher, n=348 (est.), double-blind",
+   "status": "Recruiting",
+   "readout": "Primary completion 24 Jan 2028 (est.)",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06345729"
+  },
+  {
+   "trial": "SUNRAY-01 (NCT06119581)",
+   "comparison": "Olomorasib plus pembrolizumab (Part A) or plus pembrolizumab, pemetrexed and platinum (Part B) versus placebo plus the same, first-line KRAS G12C NSCLC, n=1,264 (est.)",
+   "status": "Recruiting (per class record; not re-opened this session)",
+   "readout": "Primary completion Nov 2027 (registry est.); Lilly guidance of H1 2027 not verified",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06119581"
+  },
+  {
+   "trial": "RASolve 308 (NCT07777822)",
+   "comparison": "Zoldonrasib plus pembrolizumab, pemetrexed and platinum versus placebo plus the same, first-line RAS G12D non-squamous NSCLC, n=430 (est.), double-blind",
+   "status": "Recruiting; first patients dosed 20 Oct 2026",
+   "readout": "Primary completion October 2029 (est.)",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07777822"
+  },
+  {
+   "trial": "HS-10370 Phase 3 (NCT07822542)",
+   "comparison": "HS-10370 plus adebrelimab and platinum-pemetrexed versus tislelizumab plus the same chemotherapy, first-line KRAS G12C non-squamous NSCLC, n=448 (est.), China-run",
+   "status": "Not yet recruiting (per class record, not re-opened this session)",
+   "readout": "Primary completion 31 May 2030 (est.)",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07822542"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "RVMD",
+   "assetId": "daraxonrasib-nsclc",
+   "drug": "daraxonrasib",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Single-arm Phase 1/2 median PFS 8.3 months (n=38, 160-220 mg) versus 3.8 to 4.5 months for docetaxel in KRYSTAL-12 and CodeBreaK 200, and it targets non-G12C RAS patients with no approved targeted drug.",
+   "against": "Docetaxel in RAS G12X excluding G12C (RASolve 301); in G12C the bar is divarasib's randomized 9.8 months PFS, and the class drug to beat is sotorasib.",
+   "proofEvent": "RASolve 301 randomized readout (PFS and OS versus docetaxel, n=590 est.); no randomized lung data exist yet.",
+   "proofDate": "2027-12-01",
+   "proofDateLabel": "Registry primary completion 1 Dec 2027 (est.); company guides initial readout in 2027",
+   "whatWouldDisprove": "A PFS or OS hazard ratio near 1 versus docetaxel (as sotorasib showed on OS) or excess Grade 3+ toxicity in the randomized arm (all-cause Grade 3+ was 54% with four Grade 5 events in 136 phase 1/2 patients)."
+  },
+  {
+   "ticker": "RVMD",
+   "assetId": "zoldonrasib-g12d-nsclc",
+   "drug": "zoldonrasib",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Previously treated G12D monotherapy: response rate 52%, median PFS 11.1 months and Grade 3 treatment-related events 13% with no Grade 4 or 5, but only 27 evaluable patients, so the numbers sit above docetaxel and divarasib on a cross-variant basis only.",
+   "against": "Docetaxel for G12D after chemo-immunotherapy, and pembrolizumab plus chemotherapy first line (RASolve 308); no approved G12D lung drug exists.",
+   "proofEvent": "RASolve 308 PFS readout (zoldonrasib plus pembrolizumab and chemotherapy versus placebo plus the same, n=430 est.); an earlier second-line filing from the Phase 2 cohort has not been guided.",
+   "proofDate": "2029-10-31",
+   "proofDateLabel": "Registry primary completion October 2029 (est.)",
+   "whatWouldDisprove": "A first-line PFS hazard ratio near 1, a response rate below 40% with longer follow-up, or liver and GI toxicity in the combination; a rival G12D drug (setidegrasib Phase 3 vs docetaxel, Jun 2030 est.) winning a controlled second-line trial first would also weaken it."
+  },
+  {
+   "ticker": "RVMD",
+   "assetId": "elironrasib-g12c-nsclc",
+   "drug": "elironrasib",
+   "status": "Too early to tell",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "First-line G12C with pembrolizumab and platinum doublet: response rate 85% and 95% progression-free at 6 months (n=39, 8.7 months follow-up, single-arm), numerically above calderasib (71%) and olomorasib (62%) but with far shorter follow-up and no median PFS.",
+   "against": "Pembrolizumab plus chemotherapy first line (RASolve 307 control arm unverified); in the class, divarasib (Krascendo 2), calderasib (KANDLELIT-004) and olomorasib (SUNRAY-01) are ahead in randomized first-line testing.",
+   "proofEvent": "RASolve 307 randomized readout; the trial is not on ClinicalTrials.gov (checked again this session; only the Phase 1/2 studies NCT06128551 and NCT07397338 appear), so size, control arm and timing are unverified.",
+   "proofDate": "",
+   "proofDateLabel": "Not dated; RASolve 307 not on the registry",
+   "whatWouldDisprove": "A registered design with no clear edge over the other G12C-plus-pembrolizumab trials, durable PFS well below calderasib's 28.8 months, or adverse event rates worse than the Grade 3 25% and Grade 4 4% seen with calderasib plus pembrolizumab."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "divarasib",
+   "company": "Roche (Genentech)",
+   "why": "The only drug in the class with a randomized head-to-head win over the approved G12C drugs (PFS 9.8 vs 5.7 months, OS 17.7 vs 12.0 months, severe events 25% vs 35%); filing expected but not dated, and first-line Krascendo 2 completes Nov 2028 (est.)."
+  },
+  {
+   "drug": "calderasib",
+   "company": "Merck",
+   "why": "Longest first-line durability signal in the class (Phase 1 with pembrolizumab: median PFS 28.8 months, 34.4 months at PD-L1 50% or higher), with Merck owning pembrolizumab; KANDLELIT-004 randomized readout around Jan 2028 (est.)."
+  },
+  {
+   "drug": "olomorasib",
+   "company": "Eli Lilly",
+   "why": "Runs the largest randomized first-line G12C trial (SUNRAY-01, n=1,264 est.) with first data guided for 2027, though the single-arm figures (median PFS 11.6 months with chemotherapy-pembrolizumab) were not verified this session."
+  },
+  {
+   "drug": "ERAS-0015",
+   "company": "Erasca",
+   "why": "Pan-G12X RAS(ON) glue with a 60% confirmed response rate in 5 second- or third-line NSCLC patients at 32 mg, aimed at the same non-G12C patients as daraxonrasib and zoldonrasib; Phase 1 only, a registrational trial is planned for H1 2027, and one fatal pneumonitis occurred at 24 mg."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov: Krascendo 1 (NCT06497556), record updated 16 Sep 2026",
+   "date": "2026-09-16",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06497556"
+  },
+  {
+   "name": "ASCO Post: Divarasib in previously treated KRAS G12C NSCLC (ESMO 2026, NEJM)",
+   "date": "2026-10-25",
+   "url": "https://ascopost.com/news/october-2026/divarasib-in-previously-treated-advanced-kras-g12c-mutated-nsclc/"
+  },
+  {
+   "name": "ClinicalTrials.gov search: daraxonrasib studies (RASolve 301, NCT06881784)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=daraxonrasib&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov search: elironrasib studies (no RASolve 307 record)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=elironrasib&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov search: zoldonrasib studies (RASolve 308, NCT07777822)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=zoldonrasib&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov: CodeBreaK 202 (NCT05920356), updated 13 Nov 2026",
+   "date": "2026-11-13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05920356"
+  },
+  {
+   "name": "ClinicalTrials.gov: setidegrasib versus docetaxel (NCT07566052)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07566052"
+  },
+  {
+   "name": "ClinicalTrials.gov: KANDLELIT-004 (NCT06345729)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06345729"
+  },
+  {
+   "name": "ClinicalTrials.gov search: divarasib studies (Krascendo 2, NCT06793215)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=divarasib&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov search: adagrasib first-line (KRYSTAL-7, NCT04613596)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=KRYSTAL-7+adagrasib+pembrolizumab+first+line&pageSize=10"
+  },
+  {
+   "name": "ClinicalTrials.gov search: sotorasib lung studies (CodeBreaK 200, NCT04303780)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=sotorasib&query.cond=lung&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov search: olomorasib studies (SUNRAY-02, NCT06890598)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=olomorasib&pageSize=30"
+  },
+  {
+   "name": "Revolution Medicines Q3 2026 results (RASolve 307, 301 and NCCN listing)",
+   "date": "2026-11-04",
+   "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-reports-third-quarter-2026-financial-results-i7oe494slqyu.html"
+  },
+  {
+   "name": "PubMed 41544598: KRAS-mutant NSCLC network meta-analysis and real-world evidence, Lung Cancer 2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41544598/"
+  },
+  {
+   "name": "PubMed 42511798: review of KRAS G12C-targeted therapy in NSCLC, Int J Mol Sci 2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42511798/"
+  },
+  {
+   "name": "Class record: ras-nsclc.json (fact-checked drug data, DailyMed labels, trial figures)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c80a362c-7ac3-4894-a076-0691e68ef8c1"
+  }
+ ],
+ "notes": "No randomized trial compares a tracked Revolution Medicines drug with another targeted RAS drug. The only direct targeted-versus-targeted results are Krascendo 1 (divarasib beat sotorasib or adagrasib) and the planned HRS-7058 China trial; all other randomized trials use docetaxel, pembrolizumab-based therapy or placebo-plus-pembrolizumab controls, and the placebo add-on designs are listed because the control is an active regimen. The only network meta-analysis found (PMID 41544598, Lung Cancer 2026) groups drugs by class, reports no hazard ratios in its abstract and does not rank individual RAS drugs, so no usable indirect comparison exists for the tracked drugs. Cross-trial caveats: tracked-drug figures are single-arm and small (27 to 39 patients in the key subsets), in different RAS variants (daraxonrasib mixed G12X, zoldonrasib G12D, elironrasib G12C first line), with different follow-up, so comparisons with the randomized G12C trials are indicative only. Unverified or unresolved: Krascendo 1 hazard ratios and CIs (sources give only risk reductions), CodeBreaK 200 OS (the class record says no OS benefit from memory, while a 2026 review abstract says OS improved), KRYSTAL-12 registry id (NCT04685135 is from memory) and journal, RASolve 307 design and timing (not on the registry), olomorasib 2026 data and Lilly's H1 2027 guidance, and the status of the China-run trials (taken from the class record, not re-opened). The registry search outputs were truncated for large result sets, so other active-comparator records could exist beyond what was read; B-FAST (NCT03178552, Phase 2/3) lists a divarasib or docetaxel cohort but its design was not examined. Setidegrasib (Astellas, intravenous G12D degrader, Phase 3 versus docetaxel, no efficacy data retrieved) is a further G12D competitor not listed among the four other contenders.",
+ "_challenged": false,
+ "_changes": []
+}

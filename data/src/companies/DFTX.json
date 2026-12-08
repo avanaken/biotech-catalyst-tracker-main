@@ -1,0 +1,603 @@
+{
+ "ticker": "DFTX",
+ "name": "Definium Therapeutics, Inc. (formerly Mind Medicine (MindMed) Inc.)",
+ "exchange": "NASDAQ",
+ "hq": "New York, NY, USA (incorporated in British Columbia, Canada)",
+ "website": "https://www.definiumtx.com",
+ "status": "independent",
+ "statusNote": "Independent. No merger, tender offer or acquisition appears in SEC filings (latest 8-K 9 Nov 2026; only Schedule 13G filings since), the company press-release list or headline feeds through 25 Nov 2026. Renamed from Mind Medicine (MindMed) Inc. on 9 Jan 2026 (8-K filed 12 Jan 2026); ticker changed from MNMD to DFTX.",
+ "profile": "clinical_stage",
+ "oneLiner": "Definium is a late-stage psychiatry company developing DT120 ODT, a single-dose lysergide (LSD) orally disintegrating tablet, for generalized anxiety disorder (GAD), major depressive disorder (MDD) and post-traumatic stress disorder (PTSD).",
+ "whyOnList": "DT120 won all three of its 2026 Phase 3 trials (Voyage and Panorama in GAD, Emerge in MDD), yet the stock trades at $31.09, 37% below its 7 Aug 2026 high of $49.70. The next 18 months set the regulatory path: the pre-NDA meeting (Q4 2026, outcome not yet disclosed), the New Drug Application (NDA) filing (H1 2027), the second MDD trial Ascend (2027) and a possible FDA decision in H1 2028. The FDA decision on Compass Pathways' psilocybin, which could come within months under a National Priority Voucher, will show how the FDA and the Drug Enforcement Administration (DEA) treat the class.",
+ "therapeuticAreas": [
+  "Psychiatry",
+  "Psychedelic medicines",
+  "Neurodevelopmental disorders"
+ ],
+ "market": {
+  "price": 31.09,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 4256.2,
+  "sharesBasicM": 136.9,
+  "sharesDilutedM": 149.4,
+  "sharesNote": "Basic: 136,899,935 common shares on the Q3 2026 10-Q cover as of 2 Nov 2026 (31.09 x 136.90M = $4,256M). Diluted adds 0.4M pre-funded warrants (deck, as of 2 Nov 2026), 7.17M options at a $14.41 average strike (3.85M net by treasury method), 7.54M restricted and performance share units (full count), 0.63M 2022 warrants at $4.25 (0.54M net) and 0.17M shares from the $1.5M K2 loan tranche convertible at $9.00. No financing since 30 Sep 2026; the June 2026 offering (23.68M shares at $34.00, $805M gross, $757.9M net, closed 25 Jun 2026) is already in cash and the share count. No sales under the $150M at-the-market program. Inducement grants made after 30 Sep 2026 are not counted (small).",
+  "cashUSDm": 1046.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 35,
+  "debtNote": "K2 HealthVentures term loan: $36.5M principal outstanding at 30 Sep 2026, interest at the greater of 10.25% or prime plus 2.75%, matures 1 Apr 2029, extendable to 1 Oct 2029 ($23.9M due 2028, $12.6M due 2029). The remaining $1.5M convertible at $9.00 is in the money and sits in diluted shares, so debt shows $35.0M. The 2022 warrant liability ($21.3M) is excluded because the warrants are in the diluted count.",
+  "quarterlyOpexUSDm": 72.3,
+  "runwayGuidance": "Cash, cash equivalents and investments of about $1.05B as of 30 Sep 2026 \"will be sufficient to fund the Company's operations into 2030\" (Q3 2026 release; deck adds: based on the current operating plan and anticipated milestones).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 72.83,
+  "analystRatingSummary": "19 analysts: 14 Strong Buy, 5 Buy, 0 Hold, 0 Sell; mean target $72.83, median $71, range $55 to $91 (stockanalysis.com, updated 24 Nov 2026)"
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No royalty interests, listed equity stakes or priority review vouchers found.",
+ "thesis": {
+  "bull": [
+   "The FDA accepts the GAD package at the pre-NDA meeting (two Phase 3 wins at p<0.0001 plus a dose-ranging Phase 2b published in JAMA) and the NDA goes in during H1 2027 with priority review under Breakthrough Therapy designation.",
+   "Ascend repeats Emerge (8.1-point MADRS gain, Cohen's d 0.83) in 2027 and adds MDD to the label.",
+   "Compass's psilocybin wins approval and DEA rescheduling by H1 2027, setting a workable template for supervised dosing, risk management and scheduling.",
+   "Sessions average about 6 hours with 97% cleared by hour 8, so DT120 fits existing interventional psychiatry clinics (the company targets about 4,000, roughly half of Spravato's certified sites) and payers accept a Spravato-like annual cost ($30,000 to $75,000 per management).",
+   "$1.05B of cash funds operations into 2030, through approval and launch, without new equity."
+  ],
+  "bear": [
+   "The FDA questions functional unblinding (illusion in 68% of 100 µg patients; the 50 µg control arm kept about 70% of the 100 µg benefit at week 12) as it did with MDMA in 2024, and asks for more data or convenes a negative advisory committee.",
+   "Placebo-adjusted benefit in Voyage fades from 7.7 points at week 1 to 5.4 at week 12, remission is only 14% to 15%, and about three quarters of extension patients took at least one open-label retreatment by week 28, which weakens the single-dose story and raises cost per patient.",
+   "A 5 to 8 hour monitored session limits clinic throughput, reimbursement codes are not set, and Spravato needed about five years to pass $1B in sales.",
+   "DEA rescheduling of a Schedule I drug, state-level scheduling and a restrictive risk program could push first sales into late 2028 or 2029.",
+   "Rivals reach depression first: Compass COMP360 (NDA complete, launch guided for H1 2027), Helus HLP003 (positive Phase 3 on 16 Nov 2026) and Lilly's BPL-003."
+  ],
+  "keyDebate": "Will the FDA approve DT120 for GAD on the existing two-trial package without asking for more work on unblinding and durability, and can a 6-hour supervised LSD session scale commercially beyond what Spravato achieved?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-01",
+   "windowEnd": "2026-12-02",
+   "dateLabel": "1 to 2 Dec 2026",
+   "certainty": "fixed",
+   "event": "Fireside chats at the Evercore Healthcare Conference (1 Dec, 3:50 pm ET) and Piper Sandler Healthcare Conference (2 Dec, 4:00 pm ET); first scheduled public remarks before the Q4 pre-NDA window closes.",
+   "assetId": "dt120-gad",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Management confirms the pre-NDA meeting is held or on schedule, keeps the H1 2027 filing target and says whether MDD goes into the first NDA.",
+   "sourceUrl": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-to-participate-at-upcoming-investor-fqwzksz7hjk9.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Pre-NDA meeting with the FDA on DT120 ODT; filing strategy for GAD and MDD to be settled. Outcome not disclosed as of 25 Nov 2026; disclosure may wait for FDA minutes and come in January or with full-year results.",
+   "assetId": "dt120-gad",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "FDA agrees the Voyage, Panorama and Phase 2b package supports a GAD filing in H1 2027 with no new efficacy trial, and gives a clear route for MDD (in the first NDA or a supplement after Ascend).",
+   "sourceUrl": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-announces-positive-topline-results-from-phase-nj36j48dsdc3.html"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Dec 2026 to H1 2027 (estimate; no decision date disclosed)",
+   "certainty": "estimated",
+   "event": "Class read-through: FDA decision and DEA rescheduling for Compass Pathways' COMP360 psilocybin in treatment-resistant depression. Compass completed its NDA on 9 Nov 2026, says its National Priority Voucher could cut review to 1 to 2 months, and guides to an H1 2027 launch.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "First psychedelic approval with a manageable risk program, no advisory committee setback and prompt DEA rescheduling.",
+   "sourceUrl": "https://www.stocktitan.net/news/CMPS/compass-pathways-announces-third-quarter-2026-financial-results-and-qbrrurw8csji.html"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimate; 2025 results came on 26 Feb 2026)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results and 2027 outlook; likely venue for the pre-NDA outcome and NDA scope if not disclosed earlier.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "H1 2027 filing reaffirmed with FDA agreement on the package, runway into 2030 intact.",
+   "sourceUrl": "https://finviz.com/quote.ashx?t=DFTX"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "NDA submission for DT120 ODT (GAD; MDD scope to be confirmed after the pre-NDA meeting).",
+   "assetId": "dt120-gad",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Submission by 30 Jun 2027, ideally covering GAD and MDD, with a priority review request.",
+   "sourceUrl": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-reports-third-quarter-2026-financial-results-pwtjq1u1upyw.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "First Commercial Day: pricing, site-of-care model, reimbursement coding and launch footprint for DT120.",
+   "assetId": "dt120-gad",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Concrete plan for price per session, retreatment frequency, payer coverage and the number of launch-ready clinics.",
+   "sourceUrl": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-reports-third-quarter-2026-financial-results-pwtjq1u1upyw.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Phase 3 Haven study start: DT120 ODT 100 µg versus placebo in PTSD (about 200 patients, primary endpoint CAPS-5 at week 8).",
+   "assetId": "dt120-ptsd",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patient dosed in 2027 with an FDA-agreed design.",
+   "sourceUrl": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-reports-third-quarter-2026-financial-results-pwtjq1u1upyw.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "DT402 (R(-)-MDMA) multiple-dose Phase 2 study start in autism spectrum disorder.",
+   "assetId": "dt402-asd",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Controlled multi-dose study underway with a defined primary endpoint.",
+   "sourceUrl": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-reports-third-quarter-2026-financial-results-pwtjq1u1upyw.html"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027 (estimate: about 60 to 74 days after submission)",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the DT120 NDA: acceptance, review class (priority or standard), target action date and any advisory committee plan.",
+   "assetId": "dt120-gad",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "NDA accepted for filing with priority review and a target action date in Q1 2028.",
+   "sourceUrl": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-reports-third-quarter-2026-financial-results-pwtjq1u1upyw.html"
+  },
+  {
+   "date": "2027-09-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (estimate; extension parts complete Feb to May 2027 per ClinicalTrials.gov)",
+   "certainty": "estimated",
+   "event": "52-week open-label extension (Part B) data from Emerge, Voyage and Panorama: durability, retreatment frequency and long-term safety.",
+   "assetId": "dt120-gad",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Benefit maintained with about 2 to 3 doses a year and no new safety signal beyond the one treatment-related serious adverse event already reported in Voyage Part B.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.spons=Definium&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentInfo,StartDate,PrimaryCompletionDate,CompletionDate,Condition,InterventionName,LastUpdatePostDate,Acronym"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (company); Q4 2027 estimate from ClinicalTrials.gov primary completion Sep 2027",
+   "certainty": "guided",
+   "event": "Ascend Phase 3 topline (Part A): DT120 ODT 100 µg versus placebo in MDD, with a 50 µg control arm (about 165 patients).",
+   "assetId": "dt120-mdd",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Placebo-adjusted MADRS improvement of at least 5 points at week 6 with p<0.01, the 50 µg arm clearly weaker than 100 µg, and no new safety signal.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07592689"
+  },
+  {
+   "date": "2028-02-28",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Q1 to Q2 2028 (estimate; no action date until the NDA is accepted)",
+   "certainty": "estimated",
+   "event": "FDA decision on DT120 ODT in GAD (about 8 months after a mid-2027 submission under priority review, about 12 months under standard review).",
+   "assetId": "dt120-gad",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 77,
+   "winLooksLike": "First-cycle approval for GAD with a risk program similar to Spravato's (certified sites, monitored session) and no boxed warning that limits use.",
+   "sourceUrl": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-reports-third-quarter-2026-financial-results-pwtjq1u1upyw.html"
+  },
+  {
+   "date": "2028-07-01",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "Mid to late 2028 (estimate; company shows launch after the NDA and Ascend readout but gives no visible date)",
+   "certainty": "estimated",
+   "event": "DEA rescheduling (interim final rule due within 90 days of approval) and US commercial launch of DT120 ODT. Best estimate falls just after the 31 May 2028 tracker window.",
+   "assetId": "dt120-gad",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "DEA reschedules within 90 days of approval and first sessions are reimbursed in mid-2028.",
+   "sourceUrl": "https://d1io3yog0oux5.cloudfront.net/_f699d2ed1a828d8a327119a4fbe15ae4/mindmed/db/2394/23570/pdf/Definium_Corporate_Presentation_%28November_2026%29.pdf"
+  }
+ ],
+ "assets": [
+  {
+   "id": "dt120-gad",
+   "drug": "lysergide tartrate (LSD) orally disintegrating tablet",
+   "brand": "",
+   "codes": "DT120 ODT (formerly MM120)",
+   "indication": "Generalized anxiety disorder (GAD) in adults",
+   "modality": "small molecule",
+   "target": "Serotonin 5-HT2A receptor (agonist)",
+   "mechanism": "A single 100 µg dose of lysergide, a classic psychedelic that activates the serotonin 5-HT2A receptor, given under monitoring in a Catalent Zydis fast-dissolving tablet.",
+   "stage": "Phase 3",
+   "stageDetail": "Both pivotal trials are positive (Voyage, 12 Aug 2026; Panorama, 14 Sep 2026). The pre-NDA meeting is scheduled for Q4 2026 with no outcome disclosed by 25 Nov 2026; NDA filing is guided for H1 2027.",
+   "designations": "FDA Breakthrough Therapy designation for GAD (March 2024)",
+   "rights": "Definium owns worldwide rights. It holds an exclusive licence to Catalent's Zydis ODT technology for lysergide and an April 2020 licence from University Hospital Basel (Liechti lab), which may receive milestones and royalties at undisclosed rates.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned psychiatry drug with a specialty salesforce and site-of-care support: 50% steady-state operating margin, less an assumed 5 points for royalties to University Hospital Basel and Catalent (rates undisclosed, unverified) = 45%.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "Company funnel: 4.2M US adults with GAD or MDD failed by 2+ prescriptions. Assume about 2M primary GAD x 3% peak penetration = 60,000 patients x about $30,000 net per patient-year (about 2.5 to 3 sessions) = $1.8B US plus $0.2B ex-US. Jefferies assumes $1.5B+ per indication; the company frames $5B gross at 100,000 patients across GAD and MDD (4,000 clinics x 24 patients a year at the midpoint of Spravato-like pricing).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 7,
+   "loeYear": 2041,
+   "loeBasis": "10-K: patents and applications (formulation, composition, methods of treatment and manufacture) expire 2041 to 2044 before any extension; 5-year new chemical entity exclusivity would end about 2033. Used the earliest patent year; formulation and method patents are open to generic challenge.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 77,
+   "posApprovalPct": 77,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 to approval base rate is 50% to 58%. Raised to 77% because two Phase 3 trials and a dose-ranging Phase 2b all hit on the Hamilton Anxiety scale (Phase 3 p<0.0001), the drug is tested without a psychotherapy protocol, and it holds Breakthrough Therapy designation. Held below filed-drug levels because the NDA is not submitted, the pre-NDA outcome is undisclosed, the FDA rejected MDMA in 2024 over unblinding and durability, the 50 µg control kept about 70% of the benefit, and a risk program and DEA rescheduling are still to come.",
+   "keyTrial": "Voyage (Phase 3, n=214, 1:1 single 100 µg dose vs placebo) and Panorama (Phase 3, n=245, 2:1:2 100 µg : 50 µg control : placebo); both 12-week double-blind with a 40-week open-label extension; primary endpoint Hamilton Anxiety Rating Scale (HAM-A) change at week 12.",
+   "efficacy": "Voyage: HAM-A -11.6 vs -6.2, difference -5.4 at week 12 (p<0.0001, Cohen's d 0.81); response 43% vs 16%, remission 14% vs 4%. Panorama: -9.8 vs -4.7, difference -5.1 (p<0.0001, d 0.64); response 32% vs 14%, remission 15% vs 4%; the unpowered 50 µg control arm was 3.6 points better than placebo. Phase 2b (n=198, JAMA 2025): 100 µg beat placebo by 5.0 points at week 4 and 7.7 at week 12.",
+   "safety": "Panorama adverse events: 94.8% (100 µg), 96.1% (50 µg), 62.9% (placebo), mostly on dosing day; at 100 µg illusion 68%, nausea 37%, headache 24%; discontinuations 10.4% vs 10.3%. No drug-related serious adverse events in the double-blind parts and no suicidality signal; one treatment-related serious adverse event in Voyage's open-label extension (14 participants with any serious event across DT120 studies, about 1.45%, as of 14 Sep 2026). No clinical hold found; lysergide is Schedule I and needs DEA rescheduling before launch.",
+   "evidenceGaps": "No blinded data past week 12. About three quarters of DT120-arm extension patients had at least one open-label retreatment by week 28 (read from deck pie charts; interim cuts, no published percentages). Functional unblinding is not quantified publicly, and the 50 µg control result can be read as dose response or as expectancy. Voyage adverse-event rates and 52-week safety are not yet published.",
+   "nextCatalyst": "Pre-NDA meeting outcome, Q4 2026; NDA submission H1 2027.",
+   "competition": "No new mechanism has reached GAD in decades; standard care is generic SSRIs and SNRIs (effect size about 0.36 to 0.38 per the company's cross-trial comparison), buspirone and benzodiazepines. DT120's effect size of 0.64 to 0.81 is larger, but it needs a 5 to 8 hour monitored session. Helus Pharma plans a Phase 2 monotherapy study of HLP004 in GAD in Q1 2027.",
+   "categoryName": "Generalized anxiety disorder",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "escitalopram (generic; Lexapro, AbbVie/Lundbeck), duloxetine (generic; Cymbalta, Lilly), venlafaxine XR (generic; Effexor XR, Pfizer), paroxetine (generic), buspirone (generic), alprazolam and other benzodiazepines (generic), pregabalin (Pfizer/Viatris; approved for GAD in Europe), HLP004 (Helus Pharma, Phase 2)",
+   "risks": [
+    "FDA challenges functional unblinding or asks for longer controlled durability data",
+    "DEA and state rescheduling plus a restrictive risk program delay or narrow the launch",
+    "6-hour monitored sessions cap clinic capacity; reimbursement codes not yet set",
+    "Retreatment in about three quarters of patients by week 28 raises cost per patient and payer pushback"
+   ],
+   "sources": [
+    {
+     "name": "Definium press release: Positive topline results from Phase 3 Panorama study",
+     "date": "2026.09.14",
+     "url": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-announces-positive-topline-results-from-phase-nj36j48dsdc3.html"
+    },
+    {
+     "name": "Definium press release: Positive topline results from Phase 3 Voyage study (Finviz copy)",
+     "date": "2026.08.12",
+     "url": "https://finviz.com/news/381042/definium-therapeutics-announces-positive-topline-results-from-phase-3-voyage-study-of-dt120-odt-in-generalized-anxiety-disorder"
+    },
+    {
+     "name": "Definium corporate presentation, November 2026",
+     "date": "2026.11.09",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_f699d2ed1a828d8a327119a4fbe15ae4/mindmed/db/2394/23570/pdf/Definium_Corporate_Presentation_%28November_2026%29.pdf"
+    },
+    {
+     "name": "JAMA: Single Treatment With MM120 (Lysergide) in Generalized Anxiety Disorder (PMID 40906494)",
+     "date": "2025.09.04",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40906494"
+    },
+    {
+     "name": "Definium 10-K for 2025 (patents, licences, DEA scheduling, exclusivity)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526076742/dftx-20251231.htm"
+    },
+    {
+     "name": "Pharmaceutical Technology via Yahoo: Definium tees up regulatory submission (Jefferies peak sales view)",
+     "date": "2026.09.15",
+     "url": "https://finance.yahoo.com/healthcare/articles/definium-tees-regulatory-submission-psychedelic-110401609.html"
+    },
+    {
+     "name": "Investing.com via Yahoo: Jefferies highlights three biotech stocks ($1.5B+ per indication, possible joint filing)",
+     "date": "2026.09.30",
+     "url": "https://finance.yahoo.com/healthcare/articles/jefferies-highlights-three-biotech-stocks-193206515.html"
+    },
+    {
+     "name": "Earnings Whispers via Finviz: Q3 2026 results review (pricing corridor, pre-NDA outcome not disclosed)",
+     "date": "2026.11.09",
+     "url": "https://finviz.com/news/419663/definium-beats-on-a-warrant-aided-loss-as-two-more-phase-3-wins-de-risk-dt120-but-the-stock-still-sits-near-its-quarter-lows"
+    }
+   ]
+  },
+  {
+   "id": "dt120-mdd",
+   "drug": "lysergide tartrate (LSD) orally disintegrating tablet",
+   "brand": "",
+   "codes": "DT120 ODT (formerly MM120)",
+   "indication": "Major depressive disorder (MDD) in adults",
+   "modality": "small molecule",
+   "target": "Serotonin 5-HT2A receptor (agonist)",
+   "mechanism": "A single 100 µg dose of lysergide, a serotonin 5-HT2A receptor agonist psychedelic, given under monitoring.",
+   "stage": "Phase 3",
+   "stageDetail": "First pivotal trial Emerge was positive on 22 Jun 2026. Second pivotal trial Ascend dosed its first patient in May 2026 and is recruiting about 165 patients at 26 US sites, with topline guided for 2027 (ClinicalTrials.gov primary completion September 2027).",
+   "designations": "FDA Breakthrough Therapy designation for MDD (8 Sep 2026)",
+   "rights": "Definium owns worldwide rights; same Catalent and University Hospital Basel licences as GAD.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Same product and commercial infrastructure as GAD: 50% operating margin less an assumed 5 points of licensor royalties (rates undisclosed) = 45%.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "About 50,000 US patients at peak (roughly 2% to 3% of the MDD share of 4.2M adults failed by 2+ prescriptions) x about $28,000 net per patient-year = $1.4B US plus $0.1B ex-US. In line with Jefferies' $1.5B+ per indication. Lower share than GAD because esketamine, psilocybin and DMT-class rivals compete here.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.1,
+   "yearsToPeak": 7,
+   "loeYear": 2041,
+   "loeBasis": "Same lysergide patents as GAD: 2041 to 2044 before extension (10-K).",
+   "remainingDevCostUSDm": 70,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 68,
+   "posBaseRatePct": 55,
+   "posRationale": "Ascend repeats Emerge on the same endpoint (MADRS at week 6) with about 66 patients in each of the 100 µg and placebo arms; Emerge's effect (8.1 points, d 0.83) leaves more than 80% power even if the true effect is a third smaller, so 85% for a positive readout. Approval is 68%: the GAD approval odds (77%) times about 90% that the MDD evidence (Ascend, or Emerge plus the GAD trials) satisfies the FDA.",
+   "keyTrial": "Emerge (Phase 3, n=149, 1:1 single 100 µg dose vs placebo, 20 US sites) and Ascend (Phase 3, about 165 patients, 2:1:2 100 µg : 50 µg control : placebo, 26 US sites); primary endpoint Montgomery-Asberg Depression Rating Scale (MADRS) change at week 6.",
+   "efficacy": "Emerge: MADRS -13.3 vs -5.2, difference -8.1 at week 6 (p<0.0001, Cohen's d 0.83); -14.2 at week 1 and -7.3 at week 12 (both p<0.0001). Response 35% vs 7% (p<0.001); remission (MADRS 12 or less) 24% vs 3% (p<0.01).",
+   "safety": "No serious adverse events and no suicidality signal in Emerge Part A; 99% of adverse events mild to moderate and mostly on dosing day; discontinuations described as low and similar between arms (no numbers given). Mean session time 5.8 hours, all patients cleared by hour 8.",
+   "evidenceGaps": "Only one controlled MDD trial so far (n=149). Arm-level adverse event rates not published. Open-label extension data are interim (cut 21 May 2026) and about three quarters of DT120-arm patients were retreated by week 28 (read from deck charts). Whether MDD goes into the first NDA or a later supplement is undecided.",
+   "nextCatalyst": "Ascend Phase 3 topline, 2027 (ClinicalTrials.gov primary completion September 2027).",
+   "competition": "Spravato (esketamine, Johnson & Johnson) leads interventional depression. Compass completed its COMP360 psilocybin NDA for treatment-resistant depression on 9 Nov 2026 and guides to an H1 2027 launch; Helus Pharma's adjunctive HLP003 added 7.6 MADRS points over placebo in Phase 3 on 16 Nov 2026 (effect size 0.65, three treatment-related serious adverse events); Lilly agreed in July 2026 to buy AtaiBeckley (BPL-003) for up to $3.8B. DT120's 8.1-point effect is the largest of these on a cross-trial basis; session-length comparisons are unverified.",
+   "categoryName": "Major depressive disorder: interventional and psychedelic therapies",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Spravato esketamine (Johnson & Johnson), COMP360 psilocybin (Compass Pathways), HLP003 deuterated psilocin (Helus Pharma, formerly Cybin), BPL-003 intranasal 5-MeO-DMT (Eli Lilly/AtaiBeckley), GH001 inhaled mebufotenin (GH Research), psilocybin (Usona Institute), Auvelity dextromethorphan-bupropion (Axsome)",
+   "risks": [
+    "Ascend misses or shows a smaller effect than Emerge",
+    "FDA requires Ascend before any MDD label, pushing MDD launch to 2029",
+    "COMP360, BPL-003 and HLP003 take interventional clinic capacity first",
+    "Same scheduling and risk-program hurdles as GAD"
+   ],
+   "sources": [
+    {
+     "name": "Definium press release: Positive topline results from Phase 3 Emerge study",
+     "date": "2026.06.22",
+     "url": "https://ir.definiumtx.com/news-events/press-releases/detail/232/definium-therapeutics-announces-positive-topline-results-from-phase-3-emerge-study-of-dt120-orally-disintegrating-tablet-odt-in-major-depressive-disorder"
+    },
+    {
+     "name": "Definium press release: Breakthrough Therapy designation for DT120 ODT in MDD",
+     "date": "2026.09.08",
+     "url": "https://ir.definiumtx.com/news-events/press-releases/detail/247/definium-therapeutics-receives-breakthrough-therapy-designation-for-dt120-lysergide-orally-disintegrating-tablet-odt-in-major-depressive-disorder-mdd-following-positive-phase-3-results"
+    },
+    {
+     "name": "Definium Q2 2026 results press release (Emerge Cohen's d 0.83; Finviz copy)",
+     "date": "2026.08.06",
+     "url": "https://finviz.com/news/378958/definium-therapeutics-reports-second-quarter-2026-financial-results-and-recent-highlights"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07592689 (Ascend)",
+     "date": "2026.11.09",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07592689"
+    },
+    {
+     "name": "Compass Pathways press release: COMP360 NDA completed",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/CMPS/compass-pathways-completes-comp360-psilocybin-new-drug-application-08jxd0bkfquw.html"
+    },
+    {
+     "name": "Helus Pharma press release: positive Phase 3 APPROACH topline for HLP003",
+     "date": "2026.11.16",
+     "url": "https://www.stocktitan.net/news/HELP/helus-pharma-announces-positive-topline-results-from-phase-3-ktie3mc12e58.html"
+    },
+    {
+     "name": "PR Newswire via Finviz: Lilly to acquire AtaiBeckley for up to $3.8B (sponsored release)",
+     "date": "2026.07.17",
+     "url": "https://finviz.com/news/369543/big-pharma-just-paid-up-to-38-billion-for-psychedelic-medicine-and-the-rest-of-the-sector-is-being-repriced-in-real-time"
+    }
+   ]
+  },
+  {
+   "id": "dt120-ptsd",
+   "drug": "lysergide tartrate (LSD) orally disintegrating tablet",
+   "brand": "",
+   "codes": "DT120 ODT (formerly MM120)",
+   "indication": "Post-traumatic stress disorder (PTSD) in adults",
+   "modality": "small molecule",
+   "target": "Serotonin 5-HT2A receptor (agonist)",
+   "mechanism": "A single 100 µg dose of lysergide, a serotonin 5-HT2A receptor agonist psychedelic, given under monitoring.",
+   "stage": "Phase 3",
+   "stageDetail": "Planned, not started: Phase 3 Haven (about 200 patients, 1:1 vs placebo, primary endpoint CAPS-5 at week 8) is guided to begin in 2027; no patients dosed and no ClinicalTrials.gov record under the sponsor as of 25 Nov 2026.",
+   "designations": "None for PTSD",
+   "rights": "Definium owns worldwide rights.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Same product and infrastructure as GAD and MDD: 50% less an assumed 5 points of licensor royalties = 45%.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Own estimate, no published consensus found: about 20,000 US patients at peak (a small share of treated PTSD patients who fail SSRIs) x about $28,000 net per patient-year, plus a small ex-US amount.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Same lysergide patents as GAD: 2041 to 2044 before extension (10-K).",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 55,
+   "posRationale": "DT120 has no clinical data in PTSD and goes straight to Phase 3. Four positive trials in GAD and MDD support a 55% chance that Haven hits, but a PTSD label also needs the base DT120 approval (77%) and FDA acceptance of a single PTSD trial (about 70%), giving roughly 30%, below the 55% Phase 3 base rate.",
+   "keyTrial": "Haven (Phase 3, planned, about 200 patients, 1:1 DT120 ODT 100 µg vs placebo, 12-week double-blind plus 40-week extension, primary endpoint Clinician-Administered PTSD Scale (CAPS-5) at week 8).",
+   "efficacy": "No PTSD efficacy data yet.",
+   "safety": "No PTSD-specific safety data; tolerability in GAD and MDD trials as described for those lines.",
+   "evidenceGaps": "No Phase 2 in PTSD, no dose confirmation in this population, and one planned trial may not be enough for a label.",
+   "nextCatalyst": "Haven Phase 3 initiation, 2027; topline likely after the tracker window (late 2028 or later).",
+   "competition": "Only sertraline and paroxetine are FDA-approved for PTSD. The FDA rejected MDMA-assisted therapy (Lykos) in 2024, and Compass has a registration-enabling Phase 2b/3 COMP360 trial in PTSD underway.",
+   "categoryName": "Post-traumatic stress disorder",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "sertraline (generic; Zoloft, Pfizer/Viatris), paroxetine (generic; Paxil, GSK), midomafetamine MDMA (Lykos Therapeutics), COMP360 psilocybin (Compass Pathways), brexpiprazole plus sertraline (Otsuka/Lundbeck)",
+   "risks": [
+    "No proof of concept in PTSD",
+    "Trial has not started; readout falls outside the 18-month window",
+    "PTSD trials carry high placebo response and trauma-related safety scrutiny"
+   ],
+   "sources": [
+    {
+     "name": "Definium Q3 2026 results press release",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-reports-third-quarter-2026-financial-results-pwtjq1u1upyw.html"
+    },
+    {
+     "name": "ClinicalTrials.gov sponsor listing for Definium (Haven not registered; accessed 25 Nov 2026)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Definium&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentInfo,StartDate,PrimaryCompletionDate,CompletionDate,Condition,InterventionName,LastUpdatePostDate,Acronym"
+    },
+    {
+     "name": "Compass Pathways Q3 2026 results press release (COMP360 PTSD Phase 2b/3)",
+     "date": "2026.11.03",
+     "url": "https://www.stocktitan.net/news/CMPS/compass-pathways-announces-third-quarter-2026-financial-results-and-qbrrurw8csji.html"
+    }
+   ]
+  },
+  {
+   "id": "dt402-asd",
+   "drug": "R(-)-MDMA (R-enantiomer of 3,4-methylenedioxymethamphetamine)",
+   "brand": "",
+   "codes": "DT402 (formerly MM402)",
+   "indication": "Core social and communication symptoms of autism spectrum disorder (ASD) in adults",
+   "modality": "small molecule",
+   "target": "Serotonin release and 5-HT2A receptor (empathogen)",
+   "mechanism": "The R-enantiomer of MDMA, intended to increase social engagement and empathy with less stimulant activity than racemic MDMA.",
+   "stage": "Phase 2",
+   "stageDetail": "Open-label Phase 2a (NCT07303907, single 200 mg dose) completed 16 Sep 2026 after 5 of up to 20 adults were dosed; a multiple-dose study is planned to start in 2027.",
+   "designations": "None found",
+   "rights": "Definium owns worldwide rights; the University Hospital Basel licence covers related MDMA data and patents.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned specialty psychiatry drug: 55% operating margin less an assumed 5 points of licensor royalties (rates undisclosed) = 50%.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Own estimate, no published consensus found: no drug is approved for core ASD symptoms; about 30,000 treated US adults at about $25,000 net a year, plus ex-US. Low confidence given five-patient open-label data.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "Unverified. The 10-K lists pending R(-)-MDMA applications (compound, prodrugs, methods) within the company's general 2041 to 2044 expiry range; none has issued.",
+   "remainingDevCostUSDm": 180,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 13,
+   "posRationale": "Phase 2 to approval runs about 15% across indications and a little lower in psychiatry. The only efficacy data are exploratory signals in five open-label adults, MDMA is Schedule I, and core-symptom ASD endpoints have no regulatory precedent, so the program sits below the base rate at 8%.",
+   "keyTrial": "Phase 2a (NCT07303907, open-label, single arm, single 200 mg dose, n=5 dosed of up to 20 planned, adults with ASD).",
+   "efficacy": "Exploratory, unpowered: reduced rigidity and fixation, more social engagement, more empathy and closeness, less anxiety and irritability; the company stopped enrollment after 5 participants citing sufficient signal.",
+   "safety": "Well tolerated in 5 adults; most common adverse events were euphoria, fatigue and enhanced relaxation.",
+   "evidenceGaps": "No control arm, five patients, single dose, no validated primary endpoint and no dosing regimen yet.",
+   "nextCatalyst": "Multiple-dose Phase 2 study start, 2027.",
+   "competition": "No drug is approved for the core symptoms of ASD; risperidone and aripiprazole are approved only for irritability. Earlier core-symptom programs such as Roche's balovaptan failed in late-stage trials.",
+   "categoryName": "Autism spectrum disorder: core symptoms",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "risperidone (generic; Risperdal, Johnson & Johnson), aripiprazole (generic; Abilify, Otsuka), balovaptan (Roche, discontinued), ML-004 (MapLight Therapeutics)",
+   "risks": [
+    "Signal rests on five open-label patients",
+    "No accepted regulatory endpoint for core ASD symptoms",
+    "Schedule I parent compound and repeat-dosing safety unknown"
+   ],
+   "sources": [
+    {
+     "name": "Definium Q3 2026 results press release (DT402 plans)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-reports-third-quarter-2026-financial-results-pwtjq1u1upyw.html"
+    },
+    {
+     "name": "ClinicalTrials.gov sponsor listing (NCT07303907 completed, n=5)",
+     "date": "2026.11.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Definium&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentInfo,StartDate,PrimaryCompletionDate,CompletionDate,Condition,InterventionName,LastUpdatePostDate,Acronym"
+    },
+    {
+     "name": "Definium corporate presentation, November 2026 (DT402 Phase 2a results)",
+     "date": "2026.11.09",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_f699d2ed1a828d8a327119a4fbe15ae4/mindmed/db/2394/23570/pdf/Definium_Corporate_Presentation_%28November_2026%29.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Definium Form 10-Q for the quarter ended 30 Sep 2026 (cover share count, balance sheet)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526453626/dftx-20260930.htm"
+  },
+  {
+   "name": "10-Q note: credit facility (K2 loan terms, conversion, repayment schedule)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526453626/R19.htm"
+  },
+  {
+   "name": "10-Q note: stock-based compensation (options, restricted and performance share units)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526453626/R17.htm"
+  },
+  {
+   "name": "10-Q notes: shareholders' equity (June 2026 offering, at-the-market program) and 2022 warrants",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526453626/R15.htm"
+  },
+  {
+   "name": "Definium press release: Third Quarter 2026 Financial Results and Recent Highlights",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-reports-third-quarter-2026-financial-results-pwtjq1u1upyw.html"
+  },
+  {
+   "name": "Definium corporate presentation, November 2026",
+   "date": "2026.11.09",
+   "url": "https://d1io3yog0oux5.cloudfront.net/_f699d2ed1a828d8a327119a4fbe15ae4/mindmed/db/2394/23570/pdf/Definium_Corporate_Presentation_%28November_2026%29.pdf"
+  },
+  {
+   "name": "Definium Form 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526076742/dftx-20251231.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Definium (no 8-K after 9 Nov 2026; accessed 25 Nov 2026)",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1813814&type=&dateb=&owner=exclude&count=40"
+  },
+  {
+   "name": "stockanalysis.com DFTX analyst forecast page",
+   "date": "2026.11.24",
+   "url": "https://stockanalysis.com/stocks/dftx/forecast/"
+  },
+  {
+   "name": "stockanalysis.com DFTX statistics page",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/dftx/statistics/"
+  },
+  {
+   "name": "Finviz DFTX quote page (headline list, 52-week range)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=DFTX"
+  },
+  {
+   "name": "Earnings Whispers via Finviz: Q3 2026 results review",
+   "date": "2026.11.09",
+   "url": "https://finviz.com/news/419663/definium-beats-on-a-warrant-aided-loss-as-two-more-phase-3-wins-de-risk-dt120-but-the-stock-still-sits-near-its-quarter-lows"
+  },
+  {
+   "name": "Definium investor relations calendar",
+   "date": "2026.11.25",
+   "url": "https://ir.definiumtx.com/news-events/ir-calendar"
+  },
+  {
+   "name": "Definium investor relations press-release list (latest item 23 Nov 2026)",
+   "date": "2026.11.23",
+   "url": "https://ir.definiumtx.com/news-events/press-releases"
+  }
+ ],
+ "researchNotes": "Valuation check: the draft inputs gave $27.31 per diluted share. With my probability changes (GAD 80% to 77%, MDD 72% to 68%, PTSD 40% to 30%) I estimate roughly $1.77B risk-adjusted for GAD, $1.02B for MDD, $0.10B for PTSD and about zero for DT402, plus $1.01B net cash: about $3.9B, or about $26 per diluted share, 16% below the $31.09 price. The gap is within tolerance and I did not move inputs toward the price. The 19-analyst mean target of $72.83 implies peak sales well above my $3.5B for GAD plus MDD; the only published figure I found is Jefferies' \"$1.5B+ per indication\", which it calls conservative.\nUnverified or estimated: (1) Pre-NDA meeting: scheduled for Q4 2026; no outcome in the Q3 release, the 10-Q, any 8-K or press release through 25 Nov 2026. Whether the first NDA covers GAD only or GAD plus MDD is open. (2) No target action date exists. Acceptance, decision and launch dates are my estimates (priority review assumed under Breakthrough designation; DEA interim final rule within 90 days of approval per the 10-K). The deck timeline slide shows commercial launch for GAD and MDD after the NDA and Ascend readout, but its year labels are not visible in the rendered slide, so the 2028 launch year is an inference, not visible guidance. (3) Royalty and milestone rates owed to University Hospital Basel and Catalent are undisclosed; I assumed 5 points of margin. (4) Retreatment share (about three quarters by week 28) is read from unlabelled pie charts in the deck, interim cuts. (5) The $30,000 to $75,000 payer corridor comes from a third-party summary of the Q3 call; the deck only says its $5B framing uses the midpoint of Spravato-like pricing. (6) No advisory committee is announced; I did not list one, but it is a material risk given the 2024 MDMA panel. (7) Compass decision timing is my estimate from its voucher (1 to 2 month review) and H1 2027 launch guidance. (8) From background knowledge, not fetched pages: Helus Pharma being the former Cybin, Spravato's sales history, the 2024 MDMA rejection details, session lengths of rival drugs, brexpiprazole's PTSD status, Usona's filing status (one third-party article says it is filing with a priority review voucher), and the PTSD and DT402 peak sales and comparator lists. (9) Lilly's AtaiBeckley purchase was announced 16 Jul 2026 with closing expected in Q3 2026; I found no closing notice.\nSource conflicts: the Emerge release defines remission as MADRS 12 or less (24% vs 3%), while a deck footnote cites a cutoff of 10 with the same rates; I used the release. Finviz shows 17 Buy ratings while stockanalysis.com shows 19 analysts; I used stockanalysis.com. R&D is $46.1M in the press release and 10-Q and $46.2M on the deck; I used the 10-Q.\nLeft out: low-dose MM120 for ADHD (Phase 2 completed 2023, not advanced), 18-MC (Phase 1, 2021), digital programs, and ex-US filings (none guided).",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "DT120 ODT (lysergide, LSD orally disintegrating tablet)",
+  "reason": "DT120 has two positive double-blind Phase 3 trials in generalized anxiety disorder (Voyage and Panorama, both p<0.0001, Breakthrough designation) and one in MDD (Emerge, with the second trial Ascend due in 2027), in a GAD market where no new mechanism has arrived in decades, and it is wholly owned (about 45% net margin after assumed licensor royalties) with peak sales of $2.0B in GAD, $1.5B in MDD and a $0.6B PTSD option whose Phase 3 has not started. It stays below Franchise because all value sits in one unapproved product (NDA not filed until H1 2027), 2041 is only the earliest of patents running to 2044 that are open to challenge while 5-year new-chemical-entity exclusivity would end about 2033, MDD is a crowded psychedelic field with one pivotal trial, and functional unblinding (illusion in 68%; the 50 µg control kept about 70% of the benefit) could draw FDA doubts as MDMA did in 2024.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "FDA questions functional unblinding or asks for longer controlled durability data, as with MDMA in 2024; about three quarters of extension patients had an open-label retreatment by week 28 (read from deck charts), which weakens the single-dose story and raises cost per patient",
+   "DEA rescheduling of a Schedule I drug, state scheduling and a restrictive risk program with 5 to 8 hour monitored sessions that cap clinic capacity, with reimbursement codes unset, could delay or narrow the launch to late 2028 or 2029",
+   "In depression, Compass COMP360 (NDA complete), Helus HLP003 (positive Phase 3), Lilly/AtaiBeckley BPL-003 and J&J Spravato reach clinics first, and the formulation and method patents (2041 to 2044) are open to generic challenge with new-chemical-entity exclusivity ending only about 2033"
+  ],
+  "checked": true
+ }
+}

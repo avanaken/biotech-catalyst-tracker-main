@@ -1,0 +1,647 @@
+{
+ "id": "pulmonary-arterial-hypertension",
+ "name": "Pulmonary arterial hypertension and PH-ILD",
+ "area": "Respiratory",
+ "definition": "Pulmonary arterial hypertension (PAH, World Health Organization Group 1) is a progressive disease of the small pulmonary arteries that raises pulmonary pressure and leads to right heart failure. Pulmonary hypertension associated with interstitial lung disease (PH-ILD, Group 3) is a separate setting in which scarring lung disease drives the pressure rise.",
+ "epidemiology": "PAH is rare: the National Organization for Rare Disorders (NORD) cites 1 to 2 new US diagnoses per million people a year, or roughly 500 to 1,000 patients. Commonly quoted prevalence of about 25 to 50 per million adults, or roughly 30,000 to 40,000 diagnosed US patients, and PH-ILD prevalence of 15% to 40% of ILD patients are not confirmed by a source read this session (unverified). Treated-population signals: Merck reported about 1,600 US new Winrevair patient starts in Q3 2026 (down from more than 1,800), and Liquidia reported 1,300 Yutrepia prescribers through October 2026.",
+ "standardOfCare": "Newly diagnosed PAH patients usually start dual oral therapy (an endothelin receptor antagonist plus a PDE5 inhibitor, or the single-pill macitentan-tadalafil combination Opsynvi) and add a prostacyclin-pathway drug (selexipag, or inhaled, oral or parenteral treprostinil) or sotatercept (Winrevair) when risk stays elevated. High-risk patients receive parenteral prostacyclins (Remodulin, epoprostenol). In PH-ILD the only approved drug class is inhaled treprostinil (Tyvaso and Tyvaso DPI); Yutrepia is dropping that indication under its October 2026 settlement.",
+ "standardOfCareShort": "Dual oral therapy, treprostinil, Uptravi, Winrevair",
+ "marketSize": "Roughly $9B to $11B annualised across the main PAH brands, built from mixed reported quarters multiplied by four (approximate). Leaders: Winrevair $694M in Q3 2026 (about $2.8B annualised, includes about $50M of purchase timing), Tyvaso franchise $503.8M in Q3 2026 (about $2.0B), Yutrepia $222.7M in Q3 2026 (about $0.9B), Uptravi about $2.0B and the Opsumit/Opsynvi franchise about $2.6B on Q4 2025 secondary figures (unverified, and US Opsumit sales fell 53% in Q3 2026 after generic entry).",
+ "unmetNeed": "Many patients still progress on combination therapy, and no drug restores normal pulmonary vessels. PH-ILD has one approved drug class, inhaled treprostinil, which needs four sessions a day and commonly causes cough.",
+ "drugs": [
+  {
+   "drug": "treprostinil (inhaled)",
+   "brand": "Tyvaso, Tyvaso DPI",
+   "company": "United Therapeutics Corporation",
+   "ticker": "UTHR",
+   "tracked": true,
+   "trackedTicker": "UTHR",
+   "mechanism": "Prostacyclin (IP) receptor agonist; inhaled prostacyclin analogue that dilates pulmonary arteries and inhibits platelet aggregation",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Nebulized Tyvaso approved 2009 (PAH) and 2021 (PH-ILD); Tyvaso DPI (dry powder inhaler) approved May 2022. Next milestone: Q4 2026 results, late Feb 2027 (estimated), the first full quarter after Yutrepia's PH-ILD removal.",
+   "dosing": "Inhaled, four sessions a day: nebulizer, or Tyvaso DPI cartridges (target 48 to 64 mcg per session)",
+   "keyTrial": "TRIUMPH I (n=235, PAH, 12 weeks, placebo, on background bosentan or sildenafil); INCREASE (n=326, PH-ILD, 16 weeks, placebo)",
+   "efficacy": "TRIUMPH I per label: placebo-corrected median peak 6-minute walk distance (6MWD) +20 m at week 12 (p<0.001), trough +14 m. INCREASE per label: placebo-corrected median peak 6MWD +21 m at week 16 (p=0.004), clinical worsening 22.7% vs 33.1% (hazard ratio 0.61, 95% CI 0.40 to 0.92); the New England Journal of Medicine primary analysis reports about 31 m (least-squares mean, unverified this session).",
+   "safety": "TRIUMPH I: cough 54% vs 29%, headache 41% vs 23%, throat irritation 25% vs 14%, nausea 19% vs 11%, flushing 15% vs under 1%, syncope 6% vs under 1%. No boxed warning; warnings for symptomatic hypotension, bleeding risk and bronchospasm. Discontinuation rate not stated in the label text read.",
+   "differentiation": "The only inhaled treprostinil with its own placebo-controlled PH-ILD trial; Yutrepia's PH-ILD label rests on Tyvaso data and is being removed, and the dry powder inhaler is the current growth driver (Q3 2026 DPI $378.5M, up 13%).",
+   "annualSalesUSDm": 2015,
+   "salesYear": "Q3 2026 annualised ($503.8M quarter: DPI $378.5M plus nebulized $125.3M)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ddc3d400-bcb3-4b09-aae2-0768b10a5b0f"
+  },
+  {
+   "drug": "ralinepag",
+   "brand": "Genraldi (anticipated name, per management)",
+   "company": "United Therapeutics Corporation",
+   "ticker": "UTHR",
+   "tracked": true,
+   "trackedTicker": "UTHR",
+   "mechanism": "Selective prostacyclin (IP) receptor agonist",
+   "modality": "Small molecule",
+   "status": "Filed",
+   "statusDetail": "New drug application (NDA) submitted June 2026 and acceptance announced 24 Aug 2026; FDA decision date (PDUFA) 24 Jun 2027. The active ingredient supplier received FDA Official Action Indicated status and a second supplier is being evaluated (company record; the Q3 2026 coverage flags it as a timeline risk).",
+   "dosing": "Oral, once daily (start 50 mcg, titrated weekly to highest tolerated dose)",
+   "keyTrial": "ADVANCE OUTCOMES (n=687 analyzed of 728 randomized, PAH, event-driven, placebo, added to background therapy; 80% on dual therapy; 41 patients from Chinese sites excluded for regulatory and data-integrity concerns)",
+   "efficacy": "Time to first clinical worsening: hazard ratio 0.45 (95% CI 0.33 to 0.62; p<0.0001), events 18% vs 36%; the composite includes prostacyclin initiation and unsatisfactory long-term response, and the largest differences were in those components and disease progression. Key secondary endpoints at week 28: 6MWD +20.4 m (p=0.0033), NT-proBNP 24.3% lower than placebo (p=0.0013), odds of clinical improvement 47% higher (p=0.015).",
+   "safety": "Discontinuation for adverse events 19% vs 3%; serious adverse events 28% vs 31%; fatal adverse events 4% in each arm. Common events: headache, diarrhea, nausea, myalgia.",
+   "differentiation": "Would be the first once-daily oral prostacyclin-pathway drug, with a clinical worsening benefit shown on top of mostly dual background therapy.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42520828"
+  },
+  {
+   "drug": "treprostinil (oral, extended release)",
+   "brand": "Orenitram",
+   "company": "United Therapeutics Corporation",
+   "ticker": "UTHR",
+   "tracked": true,
+   "trackedTicker": "UTHR",
+   "mechanism": "Prostacyclin (IP) receptor agonist; oral extended-release prostacyclin analogue",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved December 2013. Generic entry settled for June 2027 (Actavis) and December 2027 (ANI) per company record (not independently verified).",
+   "dosing": "Oral tablet, two or three times daily with food; slow titration to a maximum of 120 mg per day",
+   "keyTrial": "FREEDOM-EV (label Study 4; n=690, event-driven, placebo, added to one oral background therapy)",
+   "efficacy": "Study 4: time to clinical worsening 26% vs 36%, hazard ratio 0.75 (95% CI 0.57 to 0.99; p=0.039), driven by disease progression (5.5% vs 14.5%); hospitalization 10% vs 10% and mortality 4.3% vs 4.1% did not differ. The 16-week studies on background therapy (Studies 2 and 3) showed no 6MWD benefit.",
+   "safety": "Study 4: headache 75% vs 35%, diarrhea 69% vs 29%, nausea 40% vs 23%; discontinuation for adverse events 19% vs 4%. No boxed warning; warnings for abrupt discontinuation and tablet lodging in diverticula.",
+   "differentiation": "Oral prostacyclin with a modest event-driven benefit, driven by disease progression alone, and no once-daily option; the smallest effect among the three oral prostacyclin-pathway outcome trials (cross-trial).",
+   "annualSalesUSDm": 580,
+   "salesYear": "Q3 2026 annualised ($145.0M quarter, up 11%)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ed2003a-c801-411e-831e-d06079bb0d7c"
+  },
+  {
+   "drug": "treprostinil (injection)",
+   "brand": "Remodulin",
+   "company": "United Therapeutics Corporation",
+   "ticker": "UTHR",
+   "tracked": true,
+   "trackedTicker": "UTHR",
+   "mechanism": "Prostacyclin (IP) receptor agonist; continuously infused prostacyclin analogue",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved 2002; generic treprostinil injection sold in the US since March 2019 (per company record; DailyMed lists generic labels from Teva, Dr. Reddy's and Alembic). Next milestone: Q4 2026 results, late Feb 2027 (estimated).",
+   "dosing": "Continuous subcutaneous infusion (preferred) or intravenous infusion by pump",
+   "keyTrial": "Two 12-week placebo-controlled studies (n=470 pooled), subcutaneous infusion",
+   "efficacy": "Median 6MWD change from a baseline of about 345 m was +10 m vs 0 m on placebo, which the label summary describes as not conventionally significant; it remains the parenteral standard for advanced disease.",
+   "safety": "Infusion site pain 85% vs 27% and reaction 83% vs 27%; headache 27% vs 23%, diarrhea 25% vs 16%, jaw pain 13% vs 5%. Intravenous use carries bloodstream infection risk; abrupt cessation must be avoided. No boxed warning.",
+   "differentiation": "Parenteral option for high-risk patients that sits above oral and inhaled agents, with a generic price floor.",
+   "annualSalesUSDm": 488,
+   "salesYear": "Q3 2026 annualised ($122.0M quarter, down 3%)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6c80bb38-e8db-4138-9f0d-dbbf9c673185"
+  },
+  {
+   "drug": "treprostinil (inhaled, Yutrepia)",
+   "brand": "Yutrepia",
+   "company": "Liquidia Corporation",
+   "ticker": "LQDA",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Prostacyclin (IP) receptor agonist; inhaled dry-powder treprostinil",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved May 2025 (marketing start 23 May 2025) for PAH and PH-ILD. After a 30 Sep 2026 court ruling and the 13 Oct 2026 settlement with United Therapeutics, Liquidia filed a Prior Approval Supplement to remove PH-ILD and stopped promoting it; the DailyMed label read still lists PH-ILD (version of Sep 2025).",
+   "dosing": "Inhaled capsule device, four times daily (target 79.5 to 106 mcg per dose)",
+   "keyTrial": "INSPIRE (open-label, n=121 PAH patients: 55 switched from Tyvaso, 66 add-on); efficacy claims rest on Tyvaso TRIUMPH I and INCREASE data",
+   "efficacy": "No placebo-controlled efficacy trial of its own; the label cites Tyvaso data (TRIUMPH I 6MWD +20 m at week 12). Launch metric: Q3 2026 net sales $222.7M, up 31% from Q2 and from $51.7M in Q3 2025.",
+   "safety": "INSPIRE (transition vs add-on): cough 27% and 55%, headache 25% and 27%, throat irritation 9% and 21%, dizziness 11% in both. Discontinuation rate not in the label text read.",
+   "differentiation": "Dry-powder device with lower cough in the switch group than the TRIUMPH I nebulizer rate (27% vs 54%, cross-trial and open-label), now limited to PAH promotion.",
+   "annualSalesUSDm": 891,
+   "salesYear": "Q3 2026 annualised ($222.7M quarter)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8f6d534-115c-440e-bdbb-b443a29bb468"
+  },
+  {
+   "drug": "sotatercept",
+   "brand": "Winrevair",
+   "company": "Merck & Co",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Activin signaling inhibitor (activin receptor type IIA-Fc fusion protein)",
+   "modality": "Fusion protein",
+   "status": "Approved",
+   "statusDetail": "US approval March 2024; the label now includes outcome data from ZENITH and HYPERION (DailyMed version published 8 Oct 2026).",
+   "dosing": "Subcutaneous injection every 3 weeks (0.3 mg/kg start, 0.7 mg/kg target); hemoglobin and platelet checks before each of the first 5 doses",
+   "keyTrial": "STELLAR (n=323, WHO functional class II/III, 24 weeks, placebo, on background therapy); ZENITH (n=172, high-risk, placebo); HYPERION (n=320, newly diagnosed, placebo)",
+   "efficacy": "STELLAR: placebo-adjusted median 6MWD +41 m at week 24 (95% CI 28 to 54), death or clinical worsening 5.5% vs 26.3% (hazard ratio 0.16). ZENITH: death, transplant or PAH hospitalization hazard ratio 0.24 (events 17.4% vs 54.7%). HYPERION: time to clinical worsening hazard ratio 0.24 (10.6% vs 36.9%). Both outcome trials stopped early.",
+   "safety": "STELLAR: epistaxis 22.1% vs 1.9%, telangiectasia 16.6% vs 4.4%, rash 20.2% vs 8.1%; above-normal hemoglobin 53% vs 14%; discontinuation 4% vs 7%. ZENITH: GI bleeding 11.6% vs 0%, severe platelet drop 6%. Serious bleeding 4% vs 1% (STELLAR), 7% vs 5% (ZENITH), 4% vs 2% (HYPERION). Discontinuation 1% vs 5% (ZENITH), 3% vs 0% (HYPERION).",
+   "differentiation": "Largest placebo-controlled effects in the class on walk distance and clinical worsening (cross-trial), at the cost of an injection every 3 weeks and blood monitoring.",
+   "annualSalesUSDm": 2776,
+   "salesYear": "Q3 2026 annualised ($694M quarter, nearly double the prior year; includes about $50M of US purchase timing that reverses in Q4)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21693ee2-cd23-4137-ac67-066bb3a4a9b7"
+  },
+  {
+   "drug": "selexipag",
+   "brand": "Uptravi",
+   "company": "Johnson & Johnson (Actelion)",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Prostacyclin (IP) receptor agonist; oral selective agonist",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved December 2015; Zydus generic selexipag labels were posted on DailyMed on 3 and 4 Nov 2026, so US generic entry is at hand (launch date unconfirmed).",
+   "dosing": "Oral tablet twice daily, titrated weekly from 200 mcg to a maximum of 1,600 mcg; intravenous form also available",
+   "keyTrial": "GRIPHON (n=1,156, PAH, event-driven, placebo, majority on background therapy)",
+   "efficacy": "Morbidity or mortality event 27.0% vs 41.6% (hazard ratio 0.60, 99% CI 0.46 to 0.78; p<0.0001), driven by hospitalization and disease progression; death 4.9% vs 3.1%. 6MWD (secondary) +12 m placebo-corrected median at week 26 (99% CI 1 to 24).",
+   "safety": "Headache 65% vs 32%, diarrhea 42% vs 18%, nausea 33% vs 18%, jaw pain 26% vs 6%. Discontinuation for adverse events about 14% vs 7% (from memory, unverified). No boxed warning.",
+   "differentiation": "Established oral prostacyclin-pathway drug with the largest outcome trial among the oral prostacyclins, about to face generics.",
+   "annualSalesUSDm": 1964,
+   "salesYear": "Q4 2025 annualised ($491M quarter, from a secondary summary, unverified); Q3 2025 was reported at about $484M",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7a23b87-f892-4e2c-8e2e-ebf841220f90"
+  },
+  {
+   "drug": "macitentan-tadalafil",
+   "brand": "Opsynvi",
+   "company": "Johnson & Johnson (Actelion)",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Endothelin receptor antagonist plus PDE5 inhibitor in one tablet",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved March 2024; 14 generic macitentan (Opsumit) labels appeared on DailyMed between 20 Apr and 9 Oct 2026, and US Opsumit sales fell 53% in Q3 2026.",
+   "dosing": "Oral tablet once daily (10 mg/40 mg maintenance)",
+   "keyTrial": "A DUE (n=187, PAH, 16 weeks, double-blind, active-controlled vs macitentan and tadalafil monotherapy)",
+   "efficacy": "Pulmonary vascular resistance fell 29% more than macitentan alone and 28% more than tadalafil alone (both p<0.0001). The label reports no walk-distance or clinical worsening result for A DUE.",
+   "safety": "Boxed warning for embryo-fetal toxicity. Edema 21%, anemia 19%, headache 18%; discontinuation for adverse events 8%.",
+   "differentiation": "Single-pill initial dual therapy with once-daily dosing, which simplifies the base layer that other drugs are added to; no generic combination tablet appears on DailyMed.",
+   "annualSalesUSDm": 2572,
+   "salesYear": "Q4 2025 annualised for the Opsumit/Opsynvi franchise ($643M quarter, not split, secondary summary, unverified; pre-generic and now overstated)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6945b183-18d3-40de-afd1-c88e33cc1a63"
+  },
+  {
+   "drug": "seralutinib",
+   "brand": "",
+   "company": "Gossamer Bio",
+   "ticker": "GOSS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Inhaled kinase inhibitor targeting PDGFR, CSF1R and c-KIT (anti-proliferative)",
+   "modality": "Small molecule",
+   "status": "Filed",
+   "statusDetail": "NDA submitted 23 Sep 2026 after the Phase 3 missed its primary endpoint; the FDA has not yet decided whether to accept it for filing (company expects a decision in 2026). If accepted, the company says a decision could come in Q3 2027. Gossamer reacquired worldwide rights from Chiesi in Jul 2026 and held $51.2M cash at 30 Sep 2026.",
+   "dosing": "Inhaled dry powder, 90 mg twice daily",
+   "keyTrial": "PROSERA (n=390, WHO functional class II/III PAH, 24 weeks, placebo, 90 mg twice daily)",
+   "efficacy": "Missed primary endpoint: placebo-adjusted 6MWD +13.3 m at week 24 (p=0.0320 vs a 0.025 threshold). Exploratory subgroups: intermediate- and high-risk (n=234) +20.0 m; connective-tissue-disease PAH (n=87) +37.0 m. Three of four key secondary endpoints reached p<0.0125 per trade press.",
+   "safety": "Reported as generally well tolerated; the earlier open-label extension (n=74) had 27.0% discontinuing for adverse events (cough 12.2%). Phase 3 figures of transaminase elevation 3 times the upper limit or more in 13% vs 1%, cough 37.0% and serious adverse events 16.0% vs 18.9% came from a press-release summary (unverified).",
+   "differentiation": "The only anti-proliferative inhaled agent seeking approval, filed on one trial that missed its statistical threshold narrowly.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://finviz.com/news/420483/gossamer-bio-announces-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "drug": "treprostinil palmitil inhalation powder (TPIP)",
+   "brand": "",
+   "company": "Insmed Incorporated (to be acquired by Sanofi)",
+   "ticker": "INSM",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Prostacyclin (IP) receptor agonist; inhaled lipid prodrug of treprostinil with sustained lung release",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "PALM-PAH (NCT07481981, started Jul 2026) and PALM-ILD (NCT07179380) recruiting; primary completion listed as Dec 2028 for both. Sanofi agreed on 24 Nov 2026 to acquire Insmed for $175 per share (about $41.0B), closing expected in H1 2027.",
+   "dosing": "Inhaled dry powder, once daily (Phase 2b: 80 mcg titrated to 640 mcg; Phase 3 allows up to 1,280 mcg)",
+   "keyTrial": "Phase 2b (n=102, PAH, 16 weeks, 2:1 vs placebo, assessed about 24 hours after dosing); Phase 3 PALM-PAH (n=344 planned, 24 weeks) uses 6MWD at week 24",
+   "efficacy": "Phase 2b: pulmonary vascular resistance 35% lower than placebo (p<0.001); 6MWD +35.5 m (95% CI 11.2 to 60.7; p=0.003); NT-proBNP 60% lower. Open-label extension at 12 months: 6MWD +55.7 m (continued) and +54.1 m (placebo crossed over), uncontrolled.",
+   "safety": "Phase 2b: cough 40.6% vs 21.2%, headache 31.9% vs 15.2%; serious adverse events 7.2% vs 3.0%; discontinuation for adverse events 5.8% vs 0%; no deaths. Open-label extension to 12 months: discontinuation 7.7%, four deaths judged unrelated.",
+   "differentiation": "The only once-daily inhaled prostacyclin in Phase 3, with a Phase 2b walk-distance gain of 35.5 m from a small, 16-week study.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://investor.insmed.com/2025-06-10-Insmed-Announces-Positive-Topline-Results-from-Phase-2b-Study-of-Treprostinil-Palmitil-Inhalation-Powder-TPIP-as-Once-Daily-Therapy-in-Patients-with-Pulmonary-Arterial-Hypertension"
+  },
+  {
+   "drug": "L606 (liposomal treprostinil)",
+   "brand": "",
+   "company": "Liquidia Corporation (with Pharmosa)",
+   "ticker": "LQDA",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Prostacyclin (IP) receptor agonist; liposomal inhaled treprostinil",
+   "modality": "Small molecule (liposomal formulation)",
+   "status": "Phase 3",
+   "statusDetail": "Re-Spire (PH-ILD) recruiting since Apr 2026, enrollment complete expected 2028 and primary completion Jul 2029; AMPLIFY-PAH to start enrolling 2027; PH-COPD pivotal study to start H2 2027.",
+   "dosing": "Inhaled via nebulizer; dose and frequency not specified in the trial record",
+   "keyTrial": "Re-Spire (Phase 3, PH-ILD, n=344 planned, 16 weeks, placebo-controlled; NCT07285655)",
+   "efficacy": "No controlled efficacy data yet; the earlier open-label Phase 3 safety study (NCT04691154) is complete.",
+   "safety": "No controlled safety data read.",
+   "differentiation": "Liposomal nebulized treprostinil aimed at PH-ILD, the setting Yutrepia is leaving.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07285655"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted change in 6-minute walk distance at the primary or key secondary timepoint (weeks 12 to 28)",
+   "unit": "m",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial: timepoints range from 12 to 28 weeks; TRIUMPH I predates modern combination therapy while STELLAR, GRIPHON and ADVANCE OUTCOMES were on background therapy; Tyvaso and sotatercept are medians (Tyvaso at peak), selexipag and ralinepag are secondary endpoints; TPIP is a 102-patient Phase 2b measured about 24 hours after dosing. Remodulin is excluded because its label gives an unadjusted median change that was not significant.",
+   "values": [
+    {
+     "drug": "sotatercept",
+     "value": 41,
+     "note": "STELLAR, week 24, n=323, on background therapy, median"
+    },
+    {
+     "drug": "treprostinil palmitil inhalation powder (TPIP)",
+     "value": 35.5,
+     "note": "Phase 2b, week 16, n=102, about 24 hours post dose"
+    },
+    {
+     "drug": "treprostinil (inhaled)",
+     "value": 20,
+     "note": "TRIUMPH I, week 12, n=235, median peak"
+    },
+    {
+     "drug": "ralinepag",
+     "value": 20.4,
+     "note": "ADVANCE OUTCOMES, week 28, n=687, key secondary"
+    },
+    {
+     "drug": "seralutinib",
+     "value": 13.3,
+     "note": "PROSERA, week 24, n=390, missed primary (p=0.032 vs 0.025)"
+    },
+    {
+     "drug": "selexipag",
+     "value": 12,
+     "note": "GRIPHON, week 26, n=1,156, secondary, median"
+    }
+   ]
+  },
+  {
+   "name": "Discontinuation due to adverse events in the active arm, event-driven placebo-controlled outcome trials",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Only the four event-driven, placebo-controlled trials on background therapy are compared; follow-up differs (ADVANCE OUTCOMES median 85 weeks; HYPERION was stopped early) and the selexipag figure is from memory (unverified). Short efficacy trials (Opsynvi, TPIP, STELLAR) are excluded because exposure is not comparable.",
+   "values": [
+    {
+     "drug": "ralinepag",
+     "value": 19,
+     "note": "ADVANCE OUTCOMES, vs 3% placebo, median follow-up 85 weeks"
+    },
+    {
+     "drug": "treprostinil (oral, extended release)",
+     "value": 19,
+     "note": "FREEDOM-EV (label Study 4), vs 4% placebo"
+    },
+    {
+     "drug": "selexipag",
+     "value": 14,
+     "note": "GRIPHON, vs 7% placebo (unverified)"
+    },
+    {
+     "drug": "sotatercept",
+     "value": 3,
+     "note": "HYPERION, vs 0% placebo (ZENITH 1% vs 5%)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "UTHR",
+   "assetId": "tyvaso-pah-ph-ild",
+   "drug": "treprostinil (inhaled)",
+   "verdict": "Differentiated",
+   "summary": "Tyvaso is the only inhaled treprostinil with its own placebo-controlled PH-ILD trial, and Yutrepia is removing that indication from its label after the settlement. In PAH it is a mature product that grows through the dry powder inhaler, while the efficacy ceiling is set by newer drugs.",
+   "efficacyVs": "TRIUMPH I walk distance (+20 m at week 12) is similar to ralinepag (+20.4 m at week 28) and below Winrevair (+41 m at week 24), with no outcome trial in PAH. In PH-ILD it has the only controlled data (clinical worsening hazard ratio 0.61).",
+   "safetyVs": "Cough (54% vs 29%), headache and throat irritation are the main costs; Yutrepia showed lower cough in switch patients (27%) in an open-label study, a cross-trial comparison.",
+   "convenienceVs": "Four daily inhalation sessions, no blood monitoring; Winrevair is an injection every 3 weeks, and ralinepag and Orenitram are oral tablets.",
+   "timingAndCommercial": "Q3 2026 sales were a record $503.8M (DPI $378.5M, up 13%; nebulized $125.3M, down 12%). Yutrepia took PAH share (Q3 sales $222.7M) but must drop PH-ILD promotion, and management expects only moderate switching back.",
+   "whatWouldChangeView": "TPIP or L606 showing a better placebo-controlled PH-ILD result, Yutrepia's PAH share gains accelerating after the PH-ILD loss, or evidence that Winrevair-first regimens shrink inhaled prostacyclin use."
+  },
+  {
+   "ticker": "UTHR",
+   "assetId": "ralinepag-pah",
+   "drug": "ralinepag",
+   "verdict": "Differentiated",
+   "summary": "Ralinepag cut clinical worsening by 55% (hazard ratio 0.45) on top of mostly dual therapy and would be the first once-daily oral prostacyclin. The cost is a 19% adverse-event discontinuation rate, an FDA decision that depends on resolving a supplier inspection finding, and pricing pressure from generic selexipag.",
+   "efficacyVs": "Hazard ratio 0.45 versus 0.60 for selexipag (GRIPHON) and 0.75 for Orenitram (FREEDOM-EV), but the trials differ in background therapy and in event definitions (ADVANCE counts prostacyclin initiation); Winrevair's hazard ratios of 0.16 to 0.24 are lower.",
+   "safetyVs": "Discontinuation for adverse events of 19% vs 3% is high for the class (selexipag about 14%, unverified); serious and fatal events were balanced with placebo.",
+   "convenienceVs": "Once-daily oral tablet versus twice-daily Uptravi and two or three times daily Orenitram; no injection or blood tests, unlike Winrevair.",
+   "timingAndCommercial": "FDA decision 24 Jun 2027, entering behind Winrevair and as generic selexipag launches. The company bought out the royalty for $525M in Nov 2026; the supplier Official Action Indicated status is a review risk.",
+   "whatWouldChangeView": "A complete response letter tied to manufacturing, full-text mortality and hospitalization data that favor or hurt ralinepag against placebo, or label language that limits use to a narrow patient group."
+  },
+  {
+   "ticker": "UTHR",
+   "assetId": "orenitram-pah",
+   "drug": "treprostinil (oral, extended release)",
+   "verdict": "Behind",
+   "summary": "Orenitram is still growing (Q3 2026 $145.0M, up 11%), but it has the smallest outcome effect of the three oral prostacyclin-pathway drugs (cross-trial) and faces generic oral treprostinil from June 2027. Ralinepag from the same company could take new patients if approved.",
+   "efficacyVs": "FREEDOM-EV hazard ratio 0.75 (benefit driven by disease progression, with no change in hospitalization or mortality) versus 0.60 for selexipag and 0.45 for ralinepag, cross-trial.",
+   "safetyVs": "Headache 75% and diarrhea 69%, with 19% adverse-event discontinuation in the label study versus 4% on placebo; titration is slow.",
+   "convenienceVs": "Two or three doses a day with food, versus twice daily for selexipag and once daily for ralinepag.",
+   "timingAndCommercial": "Generic entry is settled for June 2027 (Actavis) and December 2027 (ANI) per company record; the ralinepag decision comes 24 Jun 2027, so the franchise could face internal and generic erosion in the same year.",
+   "whatWouldChangeView": "Delayed generic launches, or a ralinepag complete response letter that leaves Orenitram as the only United Therapeutics oral prostacyclin."
+  },
+  {
+   "ticker": "UTHR",
+   "assetId": "remodulin-pah",
+   "drug": "treprostinil (injection)",
+   "verdict": "Comparable",
+   "summary": "Remodulin remains the parenteral option for advanced PAH, with generics since 2019 and Q3 2026 sales of $122.0M, down 3%. Its registration data are old and show a small, non-significant walk-distance effect, so it competes on clinical habit rather than new evidence.",
+   "efficacyVs": "Registration median 6MWD +10 m vs 0 on placebo (not conventionally significant), well below Winrevair's +41 m; ZENITH shows Winrevair reducing death, transplant or hospitalization in WHO class III/IV high-risk patients, the group where Remodulin is used.",
+   "safetyVs": "Infusion site pain affects 85% of patients and intravenous use carries bloodstream infection risk, unlike the oral, inhaled or every-3-weeks injectable alternatives.",
+   "convenienceVs": "Continuous pump infusion is the most burdensome route in the class; Winrevair is a 3-weekly injection and oral prostacyclins need no pump.",
+   "timingAndCommercial": "Generic treprostinil injection (Teva, Dr. Reddy's, Alembic on DailyMed; Sandoz per company record) has caused limited erosion so far; earlier Winrevair use may delay the move to parenteral therapy.",
+   "whatWouldChangeView": "Real-world data that Winrevair-first regimens reduce the number of patients escalating to parenteral therapy, or an accelerating generic price decline."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-07",
+   "dateLabel": "Early Dec 2026 (estimated)",
+   "company": "Gossamer Bio",
+   "drug": "seralutinib",
+   "event": "FDA decision on whether to accept the PAH NDA for filing (submitted 23 Sep 2026; no acceptance announced as of the 10 Nov 2026 results; the FDA's day-74 communication would fall about 6 Dec).",
+   "whyItMatters": "Acceptance would put a second inhaled add-on option under review for 2027 and tests how the FDA treats a trial that narrowly missed its statistical threshold."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Late 2026 to early 2027 (unconfirmed)",
+   "company": "Zydus and other generic makers",
+   "drug": "selexipag (generic)",
+   "event": "US launch of generic selexipag; Zydus labels were posted on DailyMed on 3 and 4 Nov 2026.",
+   "whyItMatters": "Sets a low price benchmark for oral prostacyclin-pathway therapy just before the ralinepag decision and pressures Orenitram."
+  },
+  {
+   "date": "2027-02-03",
+   "dateLabel": "Early Feb 2027 (estimated)",
+   "company": "Merck & Co",
+   "drug": "sotatercept (Winrevair)",
+   "event": "Q4 2026 results, including Winrevair sales (Q3 was $694M, with about $50M of timing that reverses in Q4) and new patient starts (about 1,600 in Q3 2026).",
+   "whyItMatters": "Shows whether Winrevair uptake in earlier-line patients is slowing or taking share from inhaled and parenteral prostacyclins."
+  },
+  {
+   "date": "2027-02-26",
+   "dateLabel": "Late Feb 2027 (estimated)",
+   "company": "Liquidia Corporation",
+   "drug": "treprostinil (inhaled, Yutrepia)",
+   "event": "Q4 2026 results: first full quarter after PH-ILD promotion stopped and the label supplement was filed.",
+   "whyItMatters": "Tells whether Yutrepia's PAH share gains continue, and how much PH-ILD volume returns to Tyvaso."
+  },
+  {
+   "date": "2027-06-01",
+   "dateLabel": "Jun 2027 (per company record)",
+   "company": "Actavis (Teva)",
+   "drug": "treprostinil (oral, extended release) (generic)",
+   "event": "Earliest settled generic entry for Orenitram (ANI follows in Dec 2027).",
+   "whyItMatters": "Price erosion for Orenitram in the same month as the ralinepag FDA decision."
+  },
+  {
+   "date": "2027-06-24",
+   "dateLabel": "24 Jun 2027 (estimated close window H1 2027)",
+   "company": "Sanofi and Insmed",
+   "drug": "treprostinil palmitil inhalation powder (TPIP)",
+   "event": "Expected close of Sanofi's $41.0B acquisition of Insmed (announced 24 Nov 2026, close expected in H1 2027), which funds the PALM-PAH and PALM-ILD Phase 3 trials.",
+   "whyItMatters": "A large owner makes once-daily inhaled treprostinil a credible long-term rival to Tyvaso in PAH and PH-ILD, though Phase 3 readouts are not before late 2028."
+  },
+  {
+   "date": "2027-09-30",
+   "dateLabel": "Q3 2027 (company target, if accepted)",
+   "company": "Gossamer Bio",
+   "drug": "seralutinib",
+   "event": "Targeted FDA decision on the PAH NDA.",
+   "whyItMatters": "Approval would add a twice-daily inhaled anti-proliferative option; rejection would end the first attempt at a new inhaled mechanism in PAH since Winrevair."
+  },
+  {
+   "date": "2027-12-01",
+   "dateLabel": "Dec 2027 (per company record)",
+   "company": "ANI Pharmaceuticals",
+   "drug": "treprostinil (oral, extended release) (generic)",
+   "event": "Second settled generic entry for Orenitram.",
+   "whyItMatters": "Completes the loss of oral treprostinil exclusivity, six months after the ralinepag decision."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Tyvaso DPI prescribing information (DailyMed)",
+   "date": "2025.11.20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ddc3d400-bcb3-4b09-aae2-0768b10a5b0f"
+  },
+  {
+   "name": "Tyvaso inhalation solution prescribing information (DailyMed)",
+   "date": "2026.04.14",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbc31ab1-a80f-4b50-a3b1-39910b0fb609"
+  },
+  {
+   "name": "Orenitram prescribing information (DailyMed)",
+   "date": "2024.11.20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ed2003a-c801-411e-831e-d06079bb0d7c"
+  },
+  {
+   "name": "Remodulin prescribing information (DailyMed)",
+   "date": "2026.07.20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6c80bb38-e8db-4138-9f0d-dbbf9c673185"
+  },
+  {
+   "name": "Yutrepia prescribing information (DailyMed)",
+   "date": "2025.09.10",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8f6d534-115c-440e-bdbb-b443a29bb468"
+  },
+  {
+   "name": "Winrevair prescribing information (DailyMed)",
+   "date": "2026.10.08",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21693ee2-cd23-4137-ac67-066bb3a4a9b7"
+  },
+  {
+   "name": "Uptravi prescribing information (DailyMed)",
+   "date": "2026.06.01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7a23b87-f892-4e2c-8e2e-ebf841220f90"
+  },
+  {
+   "name": "Opsynvi prescribing information (DailyMed)",
+   "date": "2025.04.14",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6945b183-18d3-40de-afd1-c88e33cc1a63"
+  },
+  {
+   "name": "DailyMed listing for generic selexipag (Zydus)",
+   "date": "2026.11.04",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?drug_name=selexipag"
+  },
+  {
+   "name": "DailyMed listing for generic macitentan (14 generic labels)",
+   "date": "2026.10.09",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?drug_name=macitentan"
+  },
+  {
+   "name": "DailyMed listing for treprostinil products",
+   "date": "2026.07.20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?drug_name=treprostinil"
+  },
+  {
+   "name": "Ralinepag ADVANCE OUTCOMES, The Lancet (PubMed abstract)",
+   "date": "2026.07.28",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42520828"
+  },
+  {
+   "name": "United Therapeutics: ADVANCE OUTCOMES published in The Lancet (press release)",
+   "date": "2026.07.29",
+   "url": "https://finviz.com/news/373905/united-therapeutics-corporation-announces-advance-outcomes-study-of-ralinepag-published-in-the-lancet"
+  },
+  {
+   "name": "United Therapeutics: ralinepag NDA accepted, PDUFA 24 Jun 2027 (press release)",
+   "date": "2026.08.24",
+   "url": "https://finviz.com/news/384895/united-therapeutics-ralinepag-nda-accepted-by-fda-with-june-2027-decision-date"
+  },
+  {
+   "name": "United Therapeutics Q3 2026 results coverage",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/news/416021/united-therapeutics-misses-on-eps-as-thymmune-charge-obscures-record-revenue-and-a-tyvaso-reacceleration"
+  },
+  {
+   "name": "United Therapeutics press release index (StockTitan)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/UTHR/"
+  },
+  {
+   "name": "Liquidia press release index (StockTitan)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/LQDA/"
+  },
+  {
+   "name": "Liquidia Q3 2026 results",
+   "date": "2026.11.10",
+   "url": "https://finviz.com/news/419793/liquidia-corporation-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Merck Q3 2026 results coverage (Winrevair $694M)",
+   "date": "2026.10.29",
+   "url": "https://finviz.com/news/411862/merck-beats-and-raises-on-a-flattered-quarter-as-pipeline-wins-collide-with-a-muted-2027-outlook"
+  },
+  {
+   "name": "Gossamer Bio Q3 2026 results and seralutinib NDA status",
+   "date": "2026.11.10",
+   "url": "https://finviz.com/news/420483/gossamer-bio-announces-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "Gossamer Bio FDA regulatory update and Chiesi rights reacquisition",
+   "date": "2026.07.27",
+   "url": "https://finviz.com/news/372628/gossamer-bio-announces-fda-regulatory-update-and-reacquisition-of-worldwide-rights-related-to-seralutinib-and-provides-a-business-update"
+  },
+  {
+   "name": "Gossamer Bio press release index (StockTitan)",
+   "date": "2026.11.10",
+   "url": "https://www.stocktitan.net/news/GOSS/?page=2"
+  },
+  {
+   "name": "Benzinga: Gossamer PROSERA narrow miss (trade press)",
+   "date": "2026.02.23",
+   "url": "https://finviz.com/news/318658/gossamer-bio-plans-fda-talks-after-narrow-miss-in-key-pivotal-study-stock-sinks"
+  },
+  {
+   "name": "PROSERA record on ClinicalTrials.gov (NCT05934526)",
+   "date": "2026.05.19",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05934526"
+  },
+  {
+   "name": "Seralutinib TORREY open-label extension, Advances in Therapy (PubMed)",
+   "date": "2025.08.11",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40788460"
+  },
+  {
+   "name": "Insmed Phase 2b topline results for TPIP in PAH",
+   "date": "2025.06.10",
+   "url": "https://investor.insmed.com/2025-06-10-Insmed-Announces-Positive-Topline-Results-from-Phase-2b-Study-of-Treprostinil-Palmitil-Inhalation-Powder-TPIP-as-Once-Daily-Therapy-in-Patients-with-Pulmonary-Arterial-Hypertension"
+  },
+  {
+   "name": "Insmed TPIP 12-month open-label extension data",
+   "date": "2026.07.16",
+   "url": "https://finviz.com/news/368925/insmed-announces-positive-12-month-data-from-the-ongoing-open-label-extension-study-of-treprostinil-palmitil-inhalation-powder-tpip-in-patients-with-pulmonary-arterial-hypertension"
+  },
+  {
+   "name": "Sanofi to acquire Insmed",
+   "date": "2026.11.24",
+   "url": "https://finviz.com/news/426559/sanofi-to-acquire-insmed-in-strategic-step-that-strengthens-long-term-future"
+  },
+  {
+   "name": "Insmed press release index (StockTitan)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/INSM/"
+  },
+  {
+   "name": "ClinicalTrials.gov Phase 3 PAH and PH-ILD trial listing (API query)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=pulmonary+arterial+hypertension&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&query.term=AREA[Phase]PHASE3&pageSize=40"
+  },
+  {
+   "name": "UNISUS macitentan 75 mg record on ClinicalTrials.gov (NCT04273945)",
+   "date": "2026.11.03",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04273945"
+  },
+  {
+   "name": "FDA novel drug approvals 2026",
+   "date": "2026.11.25",
+   "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+  },
+  {
+   "name": "NORD: pulmonary arterial hypertension",
+   "date": "2026.11.25",
+   "url": "https://rarediseases.org/rare-diseases/pulmonary-arterial-hypertension/"
+  }
+ ],
+ "researchNotes": "Verified this session against DailyMed labels (Tyvaso, Tyvaso DPI, Yutrepia, Orenitram, Remodulin, Winrevair, Uptravi, Opsynvi), the Lancet abstract for ADVANCE OUTCOMES, Insmed and Sanofi releases, Gossamer and Liquidia releases, UTHR/LQDA/GOSS/INSM press indexes and ClinicalTrials.gov. Unverified and marked: epidemiology prevalence figures (NORD gives only incidence, 1 to 2 per million a year); INCREASE 31 m least-squares mean (NEJM, not fetched); selexipag GRIPHON discontinuation (about 14% vs 7%; not in the label text returned); Uptravi and Opsumit/Opsynvi sales (secondary summaries, Q3 2025 about $484M and $578M, Q4 2025 $491M and $643M; J&J's Q3 2026 product table was not reachable, so the Opsumit/Opsynvi figure is pre-generic and overstated); PROSERA safety figures (transaminase, cough, serious adverse events) and the 197/193 arm split, which came from a press-release summary and were not re-read (the Business Wire page returned 403; the efficacy numbers were confirmed in trade press); Orenitram generic dates and the Remodulin 2019 generic date (company record); ralinepag supplier status, paused triple-combination study and royalty terms (company record, partly echoed by Q3 coverage). Cross-trial caveats: STELLAR, ADVANCE OUTCOMES, GRIPHON and FREEDOM-EV differ in background therapy, endpoint definitions and follow-up; TRIUMPH I and Remodulin data predate combination therapy; Winrevair's Q3 2026 sales include about $50M of purchase timing that reverses in Q4. Removed from catalysts: macitentan 75 mg outcome study (UNISUS, NCT04273945), whose primary completion was 7 Oct 2025 with no results or guidance found. No 2026 FDA novel approval in PAH or PH-ILD was found. Left out: riociguat (Bayer), ambrisentan, bosentan, sildenafil, epoprostenol (older generics, no new data); Pulmovant mosliciguat (Phase 3 in PH-ILD, primary completion Jan 2029), Inhibikase IKT-001 (Phase 3, 2029 to 2030), VIVUS tacrolimus (Phase 3, not yet recruiting) and Merck's Winrevair studies MK-7962-038 and CpcPH-HFpEF (2028 to 2030) as too late for the window. United Therapeutics's Tyvaso application in idiopathic pulmonary fibrosis is outside this class and was not verified.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "frespaciguat (MK-5475, inhaled sGC stimulator)",
+    "company": "Merck & Co",
+    "stage": "Phase 2/3 INSIGNIA-PAH (NCT04732221), completed; the Phase 3 cohort analysed 0 patients",
+    "why": "Registry reports only unadjusted mean 6MWD change at week 12 in the Phase 2 cohort (placebo +24.6 m; 32, 100 and 380 ug: +27.4, +10.8, +11.3 m); no placebo-adjusted 6MWD; the Phase 2 primary endpoint was PVR (-22.0% vs placebo at 100 ug)."
+   },
+   {
+    "drug": "famotidine (H2 antagonist, repurposed)",
+    "company": "Academic (REHAB-PH, NCT03554291)",
+    "stage": "Phase 2, 24 weeks, n=80",
+    "why": "Registry gives absolute changes by arm (+4.7 m placebo vs -17.0 m famotidine), not a placebo-adjusted figure, and the arm shows no benefit."
+   },
+   {
+    "drug": "dapagliflozin (repurposed SGLT2 inhibitor)",
+    "company": "Academic (DAPAH, NCT05179356)",
+    "stage": "Phase 2 randomized trial, 12 weeks, n=52 (PAH and CTEPH)",
+    "why": "6MWD reported only as not significant (p=0.22) with no number in the abstract; primary endpoint was peak VO2."
+   },
+   {
+    "drug": "RT234 (inhaled vardenafil, as-needed)",
+    "company": "Respira Therapeutics",
+    "stage": "Phase 2b PRN study (NCT04266197), n=42, completed",
+    "why": "Single-dose acute 6MWD change about 30 minutes after dosing (29.1, -0.6, 12.6 m by dose cohort) with no concurrent placebo-adjusted comparison; primary endpoint peak VO2."
+   },
+   {
+    "drug": "TX000045 (anti-PH, Tectonic) and other Phase 2 PH programs without results",
+    "company": "Tectonic Therapeutic, Regeneron (REGN13335), GSK/35Pharma (HS235), NS Pharma (NS-863), Apollo (APL-9796), AllRock (ROC-101), Cereno (CS1), ImmuneCare (IMC-003)",
+    "stage": "Phase 1b/2 or Phase 2, recruiting or not yet reported",
+    "why": "No efficacy results on 6MWD were confirmed from a source opened in this check (status not re-verified)."
+   },
+   {
+    "drug": "mosliciguat",
+    "company": "Pulmovant (Roivant)",
+    "stage": "Phase 3",
+    "why": "PHocus Phase 2 (n=135) reported +35.2 m in six-minute walk distance against placebo at week 16, but in pulmonary hypertension with interstitial lung disease, a different disease from the PAH trials behind the drug to beat's figure."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "inhaled imatinib (AV-101) source",
+    "why": "The PubMed record was never opened in full, so it cannot support any statement; removed from the sources list."
+   },
+   {
+    "drug": "PF-07868489, KER-012, LTP001 (left-out programs)",
+    "why": "Not additions; KER-012 (pericardial effusions) and LTP001 (sponsor decision) were confirmed terminated on ClinicalTrials.gov, and PF-07868489 was not re-verified, so no claim about it is kept."
+   },
+   {
+    "drug": "Other Phase 2 programs listed under notComparable (Tectonic, Regeneron, GSK/35Pharma, NS Pharma, Apollo, AllRock, Cereno, ImmuneCare)",
+    "why": "Draft said no results were posted or published, but this check did not open pages for them; kept only as not-comparable with no value, and the claim is softened to 'not confirmed'."
+   }
+  ],
+  "notes": "Re-checked against ClinicalTrials.gov (PHocus, PHrontier, NCT07333183, INSIGNIA-PAH, RT234, REHAB-PH, KER-012, LTP001), the Roivant release via page fetch, Healio, and PubMed (DAPAH, REHAB-PH, mosliciguat search). The class's only numeric benchmark is placebo-adjusted 6MWD (sotatercept +41 m), so no new metric is needed. Only mosliciguat gave a comparable placebo-adjusted 6MWD from a Phase 2 trial (+35.2 m, about 86% of sotatercept), but it is in PH-ILD rather than PAH, 6MWD is a secondary endpoint, the figure is a least-squares mean (sotatercept is a median), results are company-reported without a peer-reviewed paper, the dose is undisclosed, and the drug is now in Phase 3 (the class record had earlier left it out as too late for the window). Discontinued programs left out: KER-012 (terminated after pericardial effusions), LTP001 (terminated, sponsor decision). TPIP, seralutinib and ralinepag already carry values in the class table, so valuesForExisting is empty. The unopened inhaled imatinib paper source was removed."
+ }
+}

@@ -1,0 +1,558 @@
+{
+ "id": "sjogrens-disease",
+ "name": "Sjogren's disease",
+ "area": "Immunology and inflammation",
+ "definition": "Sjogren's disease is a chronic autoimmune disease in which B-cell and T-cell attack on the salivary and tear glands causes severe dryness, fatigue and pain. A subset of patients develops systemic disease (joints, skin, lung, kidney, nerves, lymphoma risk), and the late-stage trials enroll these adults with an EULAR Sjogren's Syndrome Disease Activity Index (ESSDAI) score of 5 or higher.",
+ "epidemiology": "Prevalence estimates vary widely: roughly 0.5 to 1 million diagnosed US adults on registry-based estimates, and up to about 4 million by the Sjogren's Foundation estimate (unverified); about 9 in 10 patients are women (unverified). Diagnosis takes about 5 to 6 years from symptom onset (2026 review, Cureus). Only a minority has systemic disease active enough to qualify for the Phase 3 trials (ESSDAI 5 or higher); the share is not verified.",
+ "standardOfCare": "No drug is approved by the FDA to change the course of the disease, and no targeted therapy is approved in the US or EU. Patients get symptom treatment (artificial tears, saliva stimulants such as cevimeline and pilocarpine) and, for systemic disease, off-label hydroxychloroquine, glucocorticoids, methotrexate and rituximab. China approved telitacicept as the first targeted therapy on 8 June 2026.",
+ "standardOfCareShort": "Cevimeline, pilocarpine, hydroxychloroquine, steroids, rituximab (off-label)",
+ "marketSize": "Class sales are small today because no targeted drug is approved in the US: the marketed products are generic saliva stimulants (cevimeline, pilocarpine), with no reliable sales figure found for 2025. Telitacicept's China sales in Sjogren's are not disclosed. The market opens when the first targeted drug launches in the US, likely ianalumab or dazodalibep in 2027 to 2028.",
+ "unmetNeed": "Patients with systemic disease have no approved drug that lowers disease activity, and no drug has shown a clear gain on dryness or fatigue, the symptoms patients rank highest. Phase 3 effects so far are small against a large placebo response (placebo-adjusted ESSDAI of 1 to 2 points in the US-style trials).",
+ "drugs": [
+  {
+   "drug": "telitacicept",
+   "brand": "Tai'ai (China, RemeGen); none in the US",
+   "company": "Vor Biopharma (ex-Greater China rights); RemeGen (Greater China)",
+   "ticker": "VOR",
+   "tracked": true,
+   "trackedTicker": "VOR",
+   "mechanism": "Dual inhibitor of BAFF (BLyS) and APRIL that lowers B-cell and plasma-cell survival and autoantibody production",
+   "modality": "TACI-Fc fusion protein",
+   "status": "Phase 3",
+   "statusDetail": "Approved in China 8 Jun 2026 (NMPA, adults with Sjogren's disease). US: global Phase 3 UPSTREAM SjD (NCT07404865) is recruiting 250 patients; primary completion December 2028, so topline is outside the 2028 window.",
+   "dosing": "Subcutaneous, weekly (China Phase 3: 80 mg or 160 mg); global trial dose not disclosed",
+   "keyTrial": "China Phase 3 (RemeGen): n=381, 48 weeks, adults, 80 mg and 160 mg weekly vs placebo. Global UPSTREAM SjD: n=250 planned, anti-SSA positive, ESSDAI 5 or higher, vs placebo.",
+   "efficacy": "China Phase 3 ESSDAI change at week 24: -4.4 (160 mg) and -3.0 (80 mg) vs -0.6 placebo; at week 48: -4.6 and -3.2 vs -0.4. ESSDAI response (3 points or more) at week 24: 71.8% vs 19.3%; ESSPRI change -1.88 vs -0.36. Phase 2 (n=42, week 24): 160 mg beat placebo by 4.3 points (p=0.002); 240 mg did not (p=0.056).",
+   "safety": "China Phase 3 safety is described as comparable to placebo with mostly mild to moderate events; rates and discontinuations were not disclosed. Phase 2 had no serious adverse events on drug. Class effects in other telitacicept trials include lower immunoglobulins and injection-site reactions (56.0% vs 18.9% in IgA nephropathy).",
+   "differentiation": "Largest placebo-adjusted ESSDAI effect reported in the class and the only approved targeted drug, but all data come from China and the weekly injection is the most frequent in the class.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2025",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1817229/000119312526261661/vor-ex99_2.htm"
+  },
+  {
+   "drug": "ianalumab",
+   "brand": "",
+   "company": "Novartis",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "B-cell depletion (antibody-dependent cell killing) plus BAFF receptor blockade",
+   "modality": "Monoclonal antibody (human IgG1)",
+   "status": "Phase 3",
+   "statusDetail": "Both Phase 3 trials met the primary endpoint (Aug 2025); FDA Breakthrough designation 16 Jan 2026; Novartis planned global submissions from early 2026. I could not confirm FDA acceptance or a decision date, and DailyMed shows no label as of 26 Nov 2026.",
+   "dosing": "Subcutaneous, 300 mg every 4 weeks (a 300 mg every 12 weeks arm was also tested)",
+   "keyTrial": "NEPTUNUS-1 (NCT05350072): n=275, 52 weeks, monthly dose vs placebo. NEPTUNUS-2 (NCT05349214): n=504, monthly, every-3-month or placebo. Adults with active disease and systemic involvement.",
+   "efficacy": "ESSDAI change at week 48 vs placebo: -1.3 points (95% CI -2.6 to 0.0; p=0.0496) in NEPTUNUS-1 and -1.0 point (95% CI -2.0 to 0.0; p=0.04) in NEPTUNUS-2 for monthly dosing. No significant gain in ESSDAI response, ESSPRI or symptom diary scores (NEJM 2026).",
+   "safety": "Serious adverse events were similar to placebo; injection-site and systemic injection-related reactions were more common on drug (rates not in the abstract). In Phase 2b, 3 patients had grade 3 low neutrophil counts during follow-up, none with infection. B-cell depletion carries an infection risk (unverified).",
+   "differentiation": "First targeted drug likely to reach the US market, with Breakthrough status and monthly subcutaneous dosing, but with a small placebo-adjusted effect.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2025",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42906087/"
+  },
+  {
+   "drug": "dazodalibep",
+   "brand": "",
+   "company": "Amgen",
+   "ticker": "AMGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "CD40 ligand (CD40L) antagonist that blocks T-cell help to B cells and glandular cells",
+   "modality": "Fusion protein (Fc-free domain antibody construct)",
+   "status": "Phase 3",
+   "statusDetail": "OASIZ-301 reported positive on 11 Nov 2026; full data at ACR Convergence 2026 (late-breaker LB22). OASIZ-303 (symptom-dominant disease) primary completion was 22 Oct 2026. No filing timing disclosed.",
+   "dosing": "Intravenous infusion: 1,500 mg every 4 weeks or 3,000 mg every 12 weeks",
+   "keyTrial": "OASIZ-301 (NCT06104124): n=648, 48 weeks, moderate-to-severe systemic disease (ESSDAI 5 or higher, mean baseline 10.2), two dose regimens vs placebo",
+   "efficacy": "ESSDAI change at week 48: -5.6 (1,500 mg every 4 weeks, p<0.001) and -5.2 (3,000 mg every 12 weeks, p=0.010) vs -3.8 placebo, a placebo-adjusted -1.8 and -1.4. Dryness (ESSPRI) improved by 1.17 points vs placebo on the 4-week regimen only (p<0.001).",
+   "safety": "Events 5% or more and above placebo: nasopharyngitis, urinary tract infection, hypertension, infusion-related reactions, mostly mild to moderate. Serious adverse events and discontinuations for adverse events were balanced across arms (no rates released); no imbalance in thromboembolic events or opportunistic infections.",
+   "differentiation": "The only agent with Phase 3 gains in both disease activity and patient-reported dryness, and a 12-week dosing option, but it is given by infusion.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2025",
+   "sourceUrl": "https://www.stocktitan.net/news/AMGN/amgen-announces-positive-phase-3-results-for-dazodalibep-in-sjogren-jcs4zxik4yna.html"
+  },
+  {
+   "drug": "nipocalimab",
+   "brand": "Imaavy (approved in myasthenia gravis, not Sjogren's)",
+   "company": "Johnson & Johnson",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Neonatal Fc receptor (FcRn) blocker that lowers circulating IgG and autoantibodies",
+   "modality": "Monoclonal antibody (human IgG1)",
+   "status": "Phase 3",
+   "statusDetail": "DAFFODIL Phase 3 (NCT06741969) is fully enrolled; primary completion 4 Feb 2027. FDA Breakthrough and Fast Track designations.",
+   "dosing": "Phase 2: intravenous 15 mg/kg every 2 weeks. Phase 3 is subcutaneous; dose and schedule are not disclosed.",
+   "keyTrial": "DAFFODIL: two identical studies, 655 patients in total, 48 weeks, subcutaneous nipocalimab vs placebo, primary endpoint ClinESSDAI at week 48. Phase 2 DAHLIAS (NCT04968912): n=163, anti-Ro positive, 5 or 15 mg/kg vs placebo.",
+   "efficacy": "DAHLIAS clinESSDAI change at week 24: -6.7 (15 mg/kg) vs -3.3 placebo, a difference of -2.65 (p=0.002); 5 mg/kg did not differ (p=0.681). ESSPRI -2.3 vs -1.8 and 4-point clinESSDAI response 51.9% vs 33.9% (p=0.138, not significant); stimulated saliva flow rose 50% or more in 33% vs 16%.",
+   "safety": "DAHLIAS serious adverse events: 4 of 54 (15 mg/kg), 4 of 53 (5 mg/kg), 3 of 56 (placebo); adverse-event discontinuations 3, 3 and 2 patients. FcRn blockade lowers IgG, so infection monitoring applies (unverified for this indication).",
+   "differentiation": "Only FcRn blocker with a positive controlled Sjogren's study, though the sibling FcRn drug efgartigimod just failed in Phase 3.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2025",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04968912?fields=ResultsSection"
+  },
+  {
+   "drug": "deucravacitinib",
+   "brand": "Sotyktu (approved in psoriasis, not Sjogren's)",
+   "company": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective allosteric inhibitor of tyrosine kinase 2 (TYK2), which blocks interferon and interleukin signaling",
+   "modality": "Small molecule (oral)",
+   "status": "Phase 3",
+   "statusDetail": "POETYK SjS-1 (NCT05946941) primary completion 18 Nov 2026; topline not yet announced as of 26 Nov 2026.",
+   "dosing": "Oral, once daily; Sjogren's doses not disclosed on the registry (two dose arms)",
+   "keyTrial": "POETYK SjS-1: n=774, active Sjogren's, two doses vs placebo, primary endpoint ESSDAI change at week 52",
+   "efficacy": "No Phase 3 results yet. Key secondaries include ESSPRI, ESSDAI response, salivary flow and fatigue at week 52.",
+   "safety": "No Sjogren's data yet. In psoriasis labeling the common events are upper respiratory infections, herpes and acne-like rash (from memory, unverified).",
+   "differentiation": "Only oral agent in Phase 3 and the largest trial in the class, with a lupus result mixed on 25 Nov 2026 (POETYK SLE-1 met its primary endpoint, SLE-2 missed).",
+   "annualSalesUSDm": 0,
+   "salesYear": "2025",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05946941?fields=BriefTitle,ArmsInterventionsModule,OutcomesModule,StatusModule,EnrollmentInfo"
+  },
+  {
+   "drug": "efgartigimod",
+   "brand": "Vyvgart",
+   "company": "argenx",
+   "ticker": "ARGX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "FcRn blocker that lowers circulating IgG",
+   "modality": "Fc fragment (antibody fragment)",
+   "status": "Discontinued",
+   "statusDetail": "Phase 3 UNITY stopped for futility on 8 Oct 2026 after an interim analysis; argenx will run a full data analysis after database lock.",
+   "dosing": "Subcutaneous, weekly",
+   "keyTrial": "UNITY: moderate-to-severe Sjogren's disease, 1:1 weekly efgartigimod SC vs placebo, primary endpoint clinESSDAI at week 48 (sample size not confirmed)",
+   "efficacy": "The independent monitoring committee concluded the study could not meet its primary endpoint; no efficacy numbers released.",
+   "safety": "Consistent with the known efgartigimod profile; no new signals reported.",
+   "differentiation": "Its failure is the main read-across risk for the other FcRn programs (nipocalimab, IMVT-1402).",
+   "annualSalesUSDm": 0,
+   "salesYear": "2025",
+   "sourceUrl": "https://www.stocktitan.net/news/ARGX/"
+  },
+  {
+   "drug": "iscalimab",
+   "brand": "",
+   "company": "Novartis",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Blocks CD40 on B cells and antigen-presenting cells, cutting T-cell help",
+   "modality": "Monoclonal antibody (human, non-depleting)",
+   "status": "Phase 2",
+   "statusDetail": "Two Phase 2 studies completed (NCT03905525, NCT04541589); no Phase 3 appears on ClinicalTrials.gov and Novartis's plans are not confirmed.",
+   "dosing": "Subcutaneous, 150, 300 or 600 mg (schedule not confirmed, unverified)",
+   "keyTrial": "NCT03905525: n=273, two cohorts; Cohort 1 (systemic disease) doses 150, 300, 600 mg vs placebo; Cohort 2 (symptom-dominant) 600 mg vs placebo",
+   "efficacy": "Cohort 1 ESSDAI change at week 24 vs placebo: -3.0 (150 mg, p=0.0025), -1.4 (300 mg, p=0.16), -2.9 (600 mg, p=0.0037). Cohort 2 ESSPRI: -0.57 for 600 mg vs placebo (p=0.12, not significant).",
+   "safety": "Cohort 1 serious adverse events to week 24: 1 (placebo), 1 (150 mg), 3 (300 mg), 4 (600 mg); adverse-event discontinuations 1, 1, 1 and 5 patients.",
+   "differentiation": "Active in systemic disease and inactive on symptoms; Novartis appears to prioritise ianalumab.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2025",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03905525?fields=ResultsSection"
+  },
+  {
+   "drug": "cevimeline",
+   "brand": "Evoxac (generics from Sun, Hikma, Lupin and others)",
+   "company": "Cosette (Evoxac, unverified); many generic makers",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Muscarinic M3 receptor agonist that stimulates saliva",
+   "modality": "Small molecule (oral)",
+   "status": "Approved",
+   "statusDetail": "Approved for dry mouth in Sjogren's syndrome (about 2000, unverified); generic. It does not treat systemic disease.",
+   "dosing": "Oral capsule, 30 mg three times daily",
+   "keyTrial": "Three US placebo-controlled trials in Sjogren's dry mouth (n=75 at 6 weeks, n=197 and n=212 at 12 weeks)",
+   "efficacy": "Global improvement in dry mouth 76% vs 35% on placebo (6-week trial, p=0.0043); one 12-week trial was positive and the other missed on global rating because of high placebo response, but salivary flow rose in both.",
+   "safety": "Excessive sweating 18.7% vs 2.4%, nausea 13.8% vs 7.9%, rhinitis 11.2% vs 5.4%; 14.6% stopped for adverse events. Caution in angina, asthma and chronic obstructive lung disease; contraindicated in uncontrolled asthma and narrow-angle glaucoma.",
+   "differentiation": "The only approved Sjogren's-specific drug in the US, for symptoms only; the benchmark that new drugs must add to.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2025",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=773a19e8-4c3e-4414-99a6-aea98c9790ee"
+  },
+  {
+   "drug": "IMVT-1402",
+   "brand": "",
+   "company": "Immunovant",
+   "ticker": "IMVT",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "FcRn blocker that lowers circulating IgG",
+   "modality": "Monoclonal antibody (human IgG1)",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 (NCT06979531) is active, not recruiting; n=180 estimated; registry primary completion July 2028.",
+   "dosing": "Subcutaneous; dose and schedule not confirmed",
+   "keyTrial": "NCT06979531: primary Sjogren's disease with moderate-to-severe systemic activity, IMVT-1402 vs placebo, n=180 planned",
+   "efficacy": "No data released.",
+   "safety": "No Sjogren's data released.",
+   "differentiation": "A second-generation FcRn blocker whose Sjogren's case now depends on the nipocalimab Phase 3 result after the efgartigimod futility stop.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2025",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.cond=Sjogren&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,ENROLLING_BY_INVITATION,NOT_YET_RECRUITING&filter.advanced=AREA[Phase](PHASE2 OR PHASE3)&pageSize=60"
+  },
+  {
+   "drug": "leflunomide plus hydroxychloroquine",
+   "company": "University Medical Center Utrecht (investigator-initiated; generic drugs; funded by ZonMW and ReumaNederland)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Leflunomide inhibits dihydroorotate dehydrogenase to curb lymphocyte proliferation, while hydroxychloroquine dampens endosomal Toll-like receptor and interferon signaling.",
+   "modality": "Small molecule combination (oral, generic)",
+   "status": "Phase 2",
+   "statusDetail": "RepurpSS-II Phase 2b completed (patients recruited 12 Oct 2021 to 5 Jul 2024) and published in Lancet Rheumatology (2026 Jul;8(7):e528-e538, epub 20 May 2026); the authors say it supports the earlier RepurpSS-I. Academic, publicly funded; no Phase 3 or industry sponsor is mentioned in the abstract (not checked beyond the abstract). Both components are approved generics in other indications (rheumatoid arthritis, lupus/malaria) but the combination is not approved for Sjogren's, so it is an off-label regimen rather than a pipeline drug; the tracker may prefer to exclude it.",
+   "dosing": "Leflunomide 20 mg plus hydroxychloroquine 400 mg, orally once daily, for 24 weeks",
+   "keyTrial": "RepurpSS-II (EudraCT 2020-001933-11): single-center (Utrecht), randomized 1:1, double-blind, placebo-controlled Phase 2b, 46 adults aged 18-75 with ESSDAI 5 or higher (21 active, 25 placebo); primary endpoint between-group difference in ESSDAI change from baseline to week 24, intention-to-treat, mixed-effects model adjusted for baseline ESSDAI.",
+   "efficacy": "Mean ESSDAI difference between active and placebo at week 24 was -4.135 (95% CI -6.558 to -1.709; p=0.0012). No symptom (ESSPRI) result in the abstract.",
+   "safety": "One serious adverse event on active treatment (hospital admission for myocardial infarction, judged probably unrelated); adverse events broadly similar between groups; gastrointestinal discomfort 6 of 21 (29%) vs 4 of 25 (16%) on placebo; no deaths.",
+   "differentiation": "Cheap, widely available oral regimen with a placebo-adjusted ESSDAI difference at week 24 (-4.1) larger than ianalumab's Phase 3 results (-1.0 to -1.3 at week 48) and similar to telitacicept's Phase 2 (-4.3), but it rests on a 46-patient single-center trial, was read from the abstract only, has no commercial sponsor and no symptom result.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42161318&rettype=abstract&retmode=text",
+   "_phase2Sweep": true
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted change in ESSDAI (or clinESSDAI) at the primary timepoint",
+   "unit": "points",
+   "higherIsBetter": false,
+   "caveat": "Cross-trial comparison only. Timepoints differ (week 24 for iscalimab, nipocalimab and leflunomide plus hydroxychloroquine, week 48 for the rest); nipocalimab uses clinESSDAI; iscalimab and nipocalimab are Phase 2 with 40 to 50 patients per arm; the telitacicept value is derived from the China Phase 3 (-4.6 vs -0.4) where placebo barely moved, versus -3.8 placebo change in the dazodalibep trial. Negative is better. Leflunomide plus hydroxychloroquine, added by the Phase 2 sweep, is an academic single-centre trial of 46 patients on off-patent drugs.",
+   "values": [
+    {
+     "drug": "telitacicept",
+     "value": -4.2,
+     "note": "China Phase 3, 160 mg weekly, week 48 (-4.6 vs -0.4); derived by subtraction"
+    },
+    {
+     "drug": "iscalimab",
+     "value": -3,
+     "note": "Phase 2b Cohort 1, 150 mg, week 24"
+    },
+    {
+     "drug": "nipocalimab",
+     "value": -2.65,
+     "note": "Phase 2 DAHLIAS, 15 mg/kg IV every 2 weeks, clinESSDAI, week 24"
+    },
+    {
+     "drug": "dazodalibep",
+     "value": -1.8,
+     "note": "Phase 3 OASIZ-301, 1,500 mg IV every 4 weeks, week 48"
+    },
+    {
+     "drug": "ianalumab",
+     "value": -1.3,
+     "note": "Phase 3 NEPTUNUS-1, 300 mg monthly, week 48 (NEPTUNUS-2: -1.0)"
+    },
+    {
+     "drug": "leflunomide plus hydroxychloroquine",
+     "value": -4.135,
+     "note": "RepurpSS-II Phase 2b, academic, off-patent drugs, single centre, n=21 vs 25, week 24 (ianalumab: week 48); no clear gain in dryness, fatigue or pain",
+     "_phase2Sweep": true
+    }
+   ]
+  },
+  {
+   "name": "Discontinuation due to adverse events on the active arm, up to the primary timepoint",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Different drug types and trial lengths: cevimeline is an oral cholinergic from 1990s trials of 6 to 12 weeks; the other two are 24-week Phase 2 studies with small arms (denominators 54 and 44). Ianalumab, dazodalibep and telitacicept released no comparable rate. Iscalimab counts are internally inconsistent in the registry (4 vs 5 patients).",
+   "values": [
+    {
+     "drug": "nipocalimab",
+     "value": 5.6,
+     "note": "DAHLIAS Phase 2, 15 mg/kg, 3 of 54, to week 24 (placebo 2 of 56, 3.6%)"
+    },
+    {
+     "drug": "iscalimab",
+     "value": 11.4,
+     "note": "Phase 2b Cohort 1, 600 mg, 5 of 44, to week 24 (placebo 1 of 43, 2.3%)"
+    },
+    {
+     "drug": "cevimeline",
+     "value": 14.6,
+     "note": "US placebo-controlled Sjogren's trials, 30 mg three times daily, 6 to 12 weeks"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "VOR",
+   "assetId": "telitacicept-sjogrens-disease",
+   "drug": "telitacicept",
+   "verdict": "Differentiated",
+   "summary": "Telitacicept has the largest effect on disease activity in the class on paper and is already approved in China, but the data come only from Chinese patients and a US launch is unlikely before 2030. The case rests on whether the global UPSTREAM SjD trial reproduces a 3 to 4 point placebo-adjusted ESSDAI gain, which would beat the 1 to 2 points seen with ianalumab and dazodalibep.",
+   "efficacyVs": "China Phase 3 placebo-adjusted ESSDAI of about -3.8 (week 24) and -4.2 (week 48) at 160 mg, against -1.0 to -1.3 for ianalumab (week 48) and -1.8 for dazodalibep (week 48); 71.8% ESSDAI responders vs 19.3% placebo, while ianalumab showed no response-rate gain. The placebo arm moved only -0.4 to -0.6, so some of the gap reflects the population; there is no full publication of the trial and no non-Chinese data.",
+   "safetyVs": "Described as placebo-like with no new signals, but event rates and discontinuations are not disclosed, so safety cannot be ranked against competitors. Lower immunoglobulins and injection-site reactions (56.0% vs 18.9% in IgA nephropathy) are known class effects.",
+   "convenienceVs": "Weekly subcutaneous injection is more frequent than ianalumab (every 4 weeks subcutaneous) and dazodalibep (infusion every 4 or 12 weeks), and less convenient than oral deucravacitinib if that drug succeeds.",
+   "timingAndCommercial": "Global Phase 3 started in early 2026, recruits 250 patients and has primary completion in December 2028, so a US filing is likely 2029 and launch 2030 or later. Ianalumab could be on the US market in 2027 and dazodalibep around 2028, giving both two to four years of head start; whether FDA accepts one global trial plus the China Phase 3 is unresolved. Vor holds ex-Greater China rights and had $481.6 million of cash at 30 Sep 2026.",
+   "whatWouldChangeView": "Better: a full publication with placebo-adjusted effects and adverse-event rates, FDA agreement that UPSTREAM SjD alone supports filing, or a US interim read. Worse: a placebo response in the global trial similar to dazodalibep's (-3.8), which would erase the efficacy lead."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-02-28",
+   "dateLabel": "Q1 2027 (estimate)",
+   "company": "Bristol Myers Squibb",
+   "drug": "deucravacitinib",
+   "event": "POETYK SjS-1 topline (n=774, ESSDAI at week 52); primary completion was 18 Nov 2026 and no date has been guided",
+   "whyItMatters": "A positive result would give the class its first oral drug and a competitor for the same systemic patients; a miss would suggest TYK2 and interferon blockade do not work and leave the biologics alone."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "1H 2027 (estimate)",
+   "company": "Novartis",
+   "drug": "ianalumab",
+   "event": "FDA decision on the first targeted Sjogren's therapy; Novartis planned submissions from early 2026 but acceptance and action date are not confirmed",
+   "whyItMatters": "Approval sets the US price and label benchmark and starts a 2 to 4 year lead over telitacicept; a narrow label or refusal because of the small ESSDAI effect would reset expectations for the whole class."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027 (estimate)",
+   "company": "Amgen",
+   "drug": "dazodalibep",
+   "event": "OASIZ-303 topline in symptom-dominant, low systemic activity disease (n=434; primary completion 22 Oct 2026)",
+   "whyItMatters": "The first Phase 3 test of dryness, fatigue and pain in the large symptom-dominant group where iscalimab missed; a win would broaden dazodalibep beyond systemic disease."
+  },
+  {
+   "date": "2027-04-30",
+   "dateLabel": "Q2 2027 (estimate)",
+   "company": "Johnson & Johnson",
+   "drug": "nipocalimab",
+   "event": "DAFFODIL Phase 3 topline (n=655, subcutaneous, clinESSDAI at week 48); primary completion 4 Feb 2027",
+   "whyItMatters": "Tests whether FcRn blockade works after efgartigimod's futility stop; a positive result adds a fourth biologic mechanism, a miss would also hurt IMVT-1402."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "1H 2027 (estimate)",
+   "company": "Amgen",
+   "drug": "dazodalibep",
+   "event": "BLA submission after OASIZ-301; Amgen has given no filing timing",
+   "whyItMatters": "A mid-2027 filing implies a US decision around mid-2028, putting dazodalibep roughly one year behind ianalumab and well ahead of telitacicept."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "mid-2027 (estimate)",
+   "company": "Otsuka",
+   "drug": "sibeprenlimab",
+   "event": "Phase 2 in Sjogren's (NCT06928142, n=83) completes 13 Mar 2027",
+   "whyItMatters": "An APRIL-only antibody; a positive result would add a direct mechanism comparator to telitacicept's dual BAFF and APRIL blockade."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "2H 2027 (estimate)",
+   "company": "Innovent",
+   "drug": "IBI355",
+   "event": "Phase 2 in moderate-to-severe Sjogren's (NCT07836660, n=198) not yet recruiting; registry primary completion Nov 2027",
+   "whyItMatters": "A China-based rival biologic that could compete with telitacicept in its home market, but the date is likely to slip."
+  }
+ ],
+ "sources": [
+  {
+   "name": "NEJM 2026: Ianalumab for Sjogren's Disease (NEPTUNUS-1 and -2), PubMed record",
+   "date": "2026.10.22",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42906087/"
+  },
+  {
+   "name": "Novartis: ianalumab Breakthrough Therapy designation",
+   "date": "2026.01.16",
+   "url": "https://www.novartis.com/news/media-releases/novartis-ianalumab-receives-fda-breakthrough-therapy-designation-sjogrens-disease"
+  },
+  {
+   "name": "Novartis: both ianalumab Phase III trials met primary endpoint",
+   "date": "2025.08.11",
+   "url": "https://www.novartis.com/news/media-releases/novartis-announces-both-ianalumab-phase-iii-clinical-trials-met-primary-endpoint-patients-sjogrens-disease"
+  },
+  {
+   "name": "Ianalumab Phase 2b dose-ranging study, Arthritis & Rheumatology",
+   "date": "2025.01.05",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39557617/"
+  },
+  {
+   "name": "Amgen: positive Phase 3 OASIZ-301 for dazodalibep (StockTitan copy)",
+   "date": "2026.11.11",
+   "url": "https://www.stocktitan.net/news/AMGN/amgen-announces-positive-phase-3-results-for-dazodalibep-in-sjogren-jcs4zxik4yna.html"
+  },
+  {
+   "name": "Johnson & Johnson: new Phase 2 nipocalimab DAHLIAS data (StockTitan copy)",
+   "date": "2026.11.07",
+   "url": "https://www.stocktitan.net/news/JNJ/johnson-johnson-announces-new-phase-2-nipocalimab-study-data-in-goetdufy174b.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04968912 results (nipocalimab DAHLIAS Phase 2)",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04968912?fields=ResultsSection"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06741969 (nipocalimab DAFFODIL Phase 3)",
+   "date": "2026.11.12",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06741969?fields=BriefTitle,DesignModule,ArmsInterventionsModule,OutcomesModule,StatusModule,EnrollmentInfo"
+  },
+  {
+   "name": "argenx: update on Phase 3 UNITY of efgartigimod SC in Sjogren's (StockTitan index)",
+   "date": "2026.10.08",
+   "url": "https://www.stocktitan.net/news/ARGX/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05946941 (deucravacitinib POETYK SjS-1)",
+   "date": "2026.04.01",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05946941?fields=BriefTitle,ArmsInterventionsModule,OutcomesModule,StatusModule,EnrollmentInfo"
+  },
+  {
+   "name": "Vor Bio 8-K exhibit: NMPA approval of telitacicept in Sjogren's disease",
+   "date": "2026.06.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817229/000119312526261661/vor-ex99_2.htm"
+  },
+  {
+   "name": "Vor Bio 8-K exhibit: NMPA approval of telitacicept in IgA nephropathy",
+   "date": "2026.06.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817229/000119312526261661/vor-ex99_1.htm"
+  },
+  {
+   "name": "Vor Bio press release index (Q3 2026 results, TELIGAN data)",
+   "date": "2026.10.30",
+   "url": "https://www.stocktitan.net/news/VOR/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07404865 (telitacicept global Phase 3 UPSTREAM SjD)",
+   "date": "2026.10.01",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07404865?fields=BriefTitle,ArmsInterventionsModule,OutcomesModule,StatusModule,EnrollmentInfo,SponsorCollaboratorsModule"
+  },
+  {
+   "name": "Telitacicept Phase 2 in primary Sjogren's, Rheumatology 2024",
+   "date": "2023.07.03",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37399108/"
+  },
+  {
+   "name": "Network meta-analysis of biologics in Sjogren's, Autoimmunity Reviews",
+   "date": "2026.11.23",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43072470/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03905525 results (iscalimab Phase 2b)",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03905525?fields=ResultsSection"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06104124 (dazodalibep OASIZ-301)",
+   "date": "2026.10.29",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06104124?fields=BriefTitle,ArmsInterventionsModule,OutcomesModule,StatusModule,EnrollmentInfo"
+  },
+  {
+   "name": "ClinicalTrials.gov Sjogren's Phase 2 and 3 listing (IMVT-1402, sibeprenlimab, others)",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Sjogren&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,ENROLLING_BY_INVITATION,NOT_YET_RECRUITING&filter.advanced=AREA[Phase](PHASE2 OR PHASE3)&pageSize=60"
+  },
+  {
+   "name": "ClinicalTrials.gov IBI355 studies",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=IBI355&pageSize=10"
+  },
+  {
+   "name": "DailyMed: cevimeline capsule label (Sun Pharmaceutical)",
+   "date": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=773a19e8-4c3e-4414-99a6-aea98c9790ee"
+  },
+  {
+   "name": "DailyMed search: ianalumab (no label found)",
+   "date": "2026.11.26",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ianalumab"
+  },
+  {
+   "name": "PubMed abstract: RepurpSS-II leflunomide plus hydroxychloroquine, Lancet Rheumatol 2026",
+   "date": "2026.05.20",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42161318&rettype=abstract&retmode=text"
+  },
+  {
+   "name": "PubMed: low-dose IL-2 for primary Sjogren, JAMA Netw Open",
+   "date": "2022.11.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36355371/"
+  },
+  {
+   "name": "Europe PMC full text of the low-dose IL-2 trial (PMC9650609)",
+   "date": "2022.11.01",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9650609/fullTextXML"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT02464319 (low-dose IL-2 Phase 2)",
+   "date": "2018.03.15",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT02464319"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05605665 (low-dose IL-2 plus rapamycin, Phase 1/2)",
+   "date": "2024.07.09",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05605665"
+  },
+  {
+   "name": "PubMed: SA001 Phase 2a in primary Sjogren's",
+   "date": "2026.01.22",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41599786/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04186871 results (branebrutinib)",
+   "date": "2024.01.16",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04186871?fields=ResultsSection"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03627065 (parsaclisib)",
+   "date": "2021.08.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03627065"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04035668 (remibrutinib LOUiSSe, terminated; basis for the drop)",
+   "date": "2023.01.30",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04035668"
+  }
+ ],
+ "researchNotes": "Tracked-drug figures from the company record (China Phase 3 n=381, ESSDAI -4.4/-3.0 vs -0.6, 71.8% vs 19.3% responders, Phase 2) were not contradicted, but I could not find them in a primary source: Vor's 8 Jun 2026 8-K gives no numbers, and PubMed shows no full China Phase 3 paper. The telitacicept placebo-adjusted values in the metric are my subtraction. The company record says the global trial dosed its first patient in March 2026; ClinicalTrials.gov lists a start date of 26 Feb 2026. NMPA approval date of 8 Jun 2026 for Sjogren's is confirmed (the same day Vor also announced IgA nephropathy approval; a Vor release that mentions only 'conditional approval for proteinuria' refers to the IgA nephropathy approval, not Sjogren's). Ianalumab: I found no evidence of an FDA filing acceptance or PDUFA date, so I listed it as Phase 3, not Filed; the catalyst date is my estimate. The NEJM abstract shows the primary endpoint barely met (upper confidence bounds at 0.0) with no gain on response or symptoms, which is weaker than Novartis's 'clinically meaningful' wording; Novartis's numbers for efficacy are from the abstract only and adverse-event rates were not available. Dazodalibep: Amgen's release gives n=648 (registry: 651); dosing is IV; no adverse-event rates; ACR Convergence 2026 date not verified and not used as a catalyst. Nipocalimab Phase 3 dose is not disclosed; Phase 2 numbers come from the registry results table, and the 4-point response gain was not statistically significant. Deucravacitinib has no Sjogren's data; psoriasis sales and label safety details are not verified (listed as 0 and from memory). Sales are set to 0 for every drug because none has marketed sales in Sjogren's, except that telitacicept's China sales and generic cevimeline sales are not disclosed. Epidemiology figures are from memory and unverified except the diagnostic delay. The metric 1 comparison mixes phases, timepoints and endpoint types (ESSDAI vs clinESSDAI). Left out: remibrutinib (Phase 2 terminated 2021, n=73), tofacitinib (NIDCR Phase 2 safety study), CAR-T and cell therapy studies (Phase 1/2, China), ESG206 (Phase 2 not yet recruiting), rituximab and other off-label drugs. Unable to open: Novartis Q3 2026 release, Amgen newsroom, Vor investor site (HTTP 403).",
+ "_verified": false,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [
+   "leflunomide plus hydroxychloroquine"
+  ],
+  "valuesAdded": [
+   {
+    "drug": "leflunomide plus hydroxychloroquine",
+    "metric": "Placebo-adjusted change in ESSDAI (or clinESSDAI) at the primary timepoint",
+    "value": -4.135,
+    "detail": "RepurpSS-II Phase 2b, EudraCT 2020-001933-11, leflunomide 20 mg plus hydroxychloroquine 400 mg daily (n=21) vs placebo (n=25), ESSDAI (not clinESSDAI) between-group difference in change from baseline at week 24 (the primary endpoint and timepoint), mixed-effects model adjusted for baseline, 95% CI -6.558 to -1.709, p=0.0012. Single center, 46 patients; read from the PubMed abstract only; timepoint 24 weeks vs 48 for ianalumab (same as iscalimab and nipocalimab in the class). Third check, 27 Nov 2026: confirmed from the abstract. Dryness, fatigue and pain did not clearly improve (UMC Utrecht release, 3 Jun 2026), and a 300-patient French trial of the same pair (NECESSITY) has not reported.",
+    "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42161318&rettype=abstract&retmode=text"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "SA001 (rebamipide mofetil prodrug)",
+    "company": "Samjin Pharmaceutical",
+    "stage": "Phase 2a, 28 women, 8 weeks (Pharmaceuticals 2026;19(1):189, published 22 Jan 2026)",
+    "why": "Only dryness endpoints (ocular, salivary) and anti-SSA; ESSDAI not reported; no significant benefit over placebo"
+   },
+   {
+    "drug": "branebrutinib",
+    "company": "Bristol Myers Squibb",
+    "stage": "Phase 2 (NCT04186871, completed), pSS cohort 10 on 9 mg QD vs 4 on placebo",
+    "why": "Primary endpoint was a composite response rate at week 24 (10% vs 25%, p=0.593), not ESSDAI change; no ESSDAI value posted"
+   },
+   {
+    "drug": "parsaclisib (INCB050465)",
+    "company": "Incyte",
+    "stage": "Phase 2 (NCT03627065, completed), 10 patients, open-label single-arm",
+    "why": "Primary endpoint was salivary gland ultrasound score change; no placebo and no ESSDAI result"
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "remibrutinib",
+    "why": "Sjogren's program discontinued: the LOUiSSe registry record NCT04035668 (opened today) shows status TERMINATED, why stopped 'Sponsor's decision', primary completion 23 Nov 2021, last update 30 Jan 2023, and a registry search for remibrutinib in Sjogren's returns only this one study (no Phase 3 or follow-on). No page dated within the last year shows active Sjogren's development, and Rhapsido's approval is in other indications. The numbers themselves were confirmed (ESSDAI week 24: any remibrutinib -4.20 vs placebo -1.34, difference -2.86, 95% CI -4.71 to -1.01, one-sided p=0.002; paper p=0.003; ESSPRI +0.17, p=0.663), though the analysis n was 48 not 49. Dropped under the discontinued-program rule."
+   },
+   {
+    "drug": "low-dose recombinant human interleukin-2 (LD-IL-2)",
+    "why": "Left out on review: A dormant academic programme: one 60-patient single-centre trial run in 2015 to 2017, with no confirmatory trial or sponsor since."
+   }
+  ],
+  "notes": "Benchmark is the first metric only (placebo-adjusted ESSDAI change; ianalumab -1.3 at week 48), so no new metric was added. Both retained additions are week-24 ESSDAI differences vs placebo from small single-center Phase 2 trials, so they are comparable in definition to iscalimab and nipocalimab but not in timepoint to the week-48 Phase 3 values. LD-IL-2 meets the registry's primary outcome (ESSDAI change at 24 weeks) but the paper's primary endpoint was the 3-point responder rate. Leflunomide plus hydroxychloroquine is two approved generics used off-label; drop it if the tracker excludes repurposed approved drugs. Remibrutinib was dropped because the Sjogren's program is registered as terminated by sponsor decision with no later Sjogren's trial found. I removed the unopened sources and the claims about frexalimab, S95011, filgotinib, tirabrutinib, lanraplenib, RO5459072, GLPG3970, RSLV-132 and the active Phase 2 programs from the draft notes because I did not open those pages. The draft's mention of two web searches was wrong; none were used here. The PMC page itself was blocked (reCAPTCHA), so the IL-2 full text was read from Europe PMC. Status for IL-2 and the leflunomide trial rests on the registry and papers; no sponsor page from the last year was found for either."
+ }
+}

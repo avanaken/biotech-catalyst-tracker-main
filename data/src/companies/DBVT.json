@@ -1,0 +1,521 @@
+{
+ "ticker": "DBVT",
+ "name": "DBV Technologies S.A.",
+ "exchange": "Nasdaq (ADS); Euronext Paris (ordinary shares, ticker DBV)",
+ "hq": "Chatillon, France (US operations in Warren, New Jersey)",
+ "website": "https://www.dbv-technologies.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR filing list to 2026-12-02 shows only 8-Ks on the BLA, a performance-share plan, a code of ethics (2026-12-02, exhibit 14.1) and routine 13G/A and Form 4 filings. A 13D/A series from Jan 2026 and 13G filings exist (holders not read). A French tax audit for 2022-2025 is ongoing but the 10-Q says all matters raised so far were resolved. Not checked: a Euronext-side notice.",
+ "profile": "clinical_stage",
+ "oneLiner": "DBV is a French late-stage biotech whose one product, the Viaskin Peanut skin patch for peanut allergy, has a US BLA under standard FDA review for ages 4 to 7 (action date 29 Sep 2027) and a toddler (1 to 3) filing planned for 2027.",
+ "whyOnList": "It is not cheap on the model: the $10.09 ADS price gives a $634M market cap on basic ADS ($922M with the 28.5M ADS of pre-funded warrants counted), against a model value of $3.82 per diluted ADS. The next 18 months decide whether the price is right: the FDA Day 74 letter (about 12 Dec 2026), the Fareva Amboise mock inspection (deadline 1 Feb 2027), the 29 Sep 2027 FDA decision, the toddler BLA, and a financing that must come before the decision because cash lasts only into Q3 2027.",
+ "therapeuticAreas": [
+  "Allergy / immunology",
+  "Food allergy (peanut)",
+  "Pediatrics"
+ ],
+ "market": {
+  "price": 10.09,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 634.4,
+  "sharesBasicM": 62.878,
+  "sharesDilutedM": 93.93,
+  "sharesNote": "BASIS: everything is per American depositary share (ADS); 1 ADS = 5 ordinary shares (10-Q cover and Note 8). Price $10.09 is the Nasdaq ADS close on 2026-11-25 (Yahoo daily data). BASIC: 314,388,807 ordinary shares outstanding including treasury shares (10-Q cover, 2026-10-26; equals the 2026-09-30 share capital in Note 8) / 5 = 62.878M ADS. Price x basic = 10.09 x 62.878 = $634.4M. PRE-FUNDED WARRANTS (10-Q Note 16, 2026-09-30): 100,962,751 warrants exercisable into 142,647,271 ordinary shares = 28.529M ADS: PFW 2022 13,116,331 shares (remaining exercise price EUR 0.10 per share, 10-K), PFW1 32,267,060 shares and PFW2 55,579,360 warrants x 1.75 = 97,263,880 shares from the March/April 2025 PIPE (units at EUR 1.1136 of which EUR 1.1036 was pre-funded, so about EUR 0.01 remains; the 2025 exercise price is not stated in the 10-Q and is inferred). Cash on exercise would be about $3M at EUR 0.01 on the 2025 warrants (about $16M if the remaining price were the EUR 0.10 par value), so they are counted as shares; DBV counts them in its own weighted share count (433.5M for nine months) for the same reason. Market cap with them counted: 457.036M ordinary = 91.407M ADS x 10.09 = $922.3M. NO PRICED WARRANTS REMAIN: the ABSA and BS warrants of the March 2025 PIPE (34.09M new shares at par EUR 0.10 and 1.75-share BS warrants) were all exercised, the last proceeds ($94.7M) received on 2026-01-16 (10-Q Note 2); the 10-Q instrument table shows both at zero at 2026-09-30 against 15.6M and 35.3M warrants at 2025-12-31. OTHER INSTRUMENTS (10-Q Note 16): 15,029,103 stock options (weighted average strike EUR 4.64 at 2025-12-31; 2024 grants at about EUR 0.86 are in the money at EUR 1.77 per ordinary share = $10.09 / 5 / 1.14, later grants and older options are not; the in-the-money count of about 3.5M is an estimate), 9,952,395 RSUs (includes 5.8M special CEO performance RSUs tied to FDA milestones), 87,008 non-employee warrants (strikes EUR 37 to 70, out of the money) and 860,000 performance share units granted 2026-11-20 (8-K). DILUTED (ordinary shares): 314.389M basic + 142.647M pre-funded warrants + about 1.8M net from in-the-money options (3.5M x (1 - 0.86/1.77)) + 9.952M RSUs + 0.86M PSUs = about 469.65M = 93.93M ADS (all RSUs and PSUs counted although they vest on FDA milestones, so this is a ceiling). NOT COUNTED: about $100M of the $150M ATM prospectus supplement of 2026-07-27 is unsold; at $10.09 that is about 9.9M ADS, 16% of basic ADS.",
+  "cashUSDm": 165.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings: long-term financial debt $0.2M; operating lease liabilities $7.3M excluded. Trade payables $42.0M and other current liabilities $15.3M at 2026-09-30. Purchase commitments of $132.9M (CRO $71.1M, CMO $61.7M; $29.8M in Q4 2026, $50.5M in 2027, $39.1M in 2028) are off balance sheet. CASH AND THE $50M ATM SALE: the $165.7M (all cash and cash equivalents, no marketable securities) already includes the $50.0M ATM sale. The 10-Q's going-concern risk factor says DBV raised about $50M 'subsequent to September 30', but Notes 1 and 2 and the liquidity section place the sale in Q3: 3,657,644 ADS (18,288,220 ordinary shares) to RA Capital at $13.67 on 2026-08-03. Cash fell from $174.9M at 30 Jun to $165.7M at 30 Sep despite that $50M (implied outflow about $58M); the 26 Oct share count equals the 30 Sep count; the EDGAR list shows no 8-K for a financing after 30 Sep. No financing after the balance sheet is added.",
+  "quarterlyOpexUSDm": 66.3,
+  "runwayGuidance": "10-Q and Q3 release (2026-10-28): 'Based on its current operations, plans and assumptions, the Company estimates that its existing cash and cash equivalents will be sufficient to fund operations into the third quarter of 2027.' Management concluded cash is not sufficient for 12 months from issuance and 'substantial doubt exists about the Company's ability to continue as a going concern'. The runway excludes spend on programs other than Viaskin Peanut and any in-licensing; 'milestone-based spending assumptions' time some spend to regulatory events. Financing options named: further ATM sales, equity, warrant exercises, other. Cash into Q3 2027 means roughly to the 29 Sep 2027 FDA action date with no margin, before any launch spending; nine-month operating plus investing cash use was $159.4M (about $53M a quarter), so $165.7M is about 3 quarters at that rate and the guidance relies on milestone-timed spending.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 36.78,
+  "analystRatingSummary": "7 analysts (S&P Global via stockanalysis.com, page dated 2026-12-05, reopened): 5 Strong Buy, 1 Buy, 0 Hold, 1 Strong Sell; mean target $36.78, median $44.52, high $47.74, low $5.16. Recent targets: Cantor $48 (2026-11-30), H.C. Wainwright $46 (2026-12-02), Citizens JMP $47 (2026-10-29), Guggenheim $46 (2026-10-30), LifeSci $40 (2026-12-05); individual targets not reopened."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No royalty interests, listed stakes or priority review voucher. The only operating income is the French research tax credit ($1.6M in Q3 2026, $3.1M for nine months), which is not product revenue and is not valued separately.",
+ "thesis": {
+  "bull": [
+   "VITESSE (n=654) met its primary endpoint with a 31.8-point responder gap (46.6% vs 14.8%, lower CI bound 24.5 against a 15-point bar), supported by a positive toddler Phase 3 (EPITOPE: 67.0% vs 33.5%) and the earlier PEPITES trial; a clean controlled dataset for a filed BLA.",
+   "Palforzia, the only FDA-approved peanut immunotherapy, is being withdrawn (Stallergenes Greer ended commercialization on 2026-07-31 citing limited adoption), so a daily patch with no needle, no in-office dose escalation and low systemic exposure would be the only approved peanut immunotherapy for ages 4 to 7 (DBV press release).",
+   "FDA agreed (Oct and Dec 2024, per the 10-K) an Accelerated Approval pathway for toddlers 1 to 3 on EPITOPE plus the COMFORT Toddlers safety study (last patient randomized Aug 2026), and has said one review team will handle both BLAs, so toddlers could follow the 4 to 7 approval by roughly a year.",
+   "Analyst targets of $40 to $48 per ADS (mean $36.78, 7 analysts, 2026-12-05) sit far above the $10.09 price; a clean mock inspection (due 1 Feb 2027) and an approval on 29 Sep 2027 would remove the two largest risks, although the model values the whole pipeline at $3.82 per diluted ADS."
+  ],
+  "bear": [
+   "The only patch manufacturer, Fareva Amboise, holds an FDA warning letter (2026-04-10: aseptic processing, data integrity, cleaning) which says FDA may withhold approval of applications listing the firm; DBV has no second source. The 2020 CRL was also about CMC, and the BLA already slipped from H1 to Q3 2026.",
+   "Cash of $165.7M funds operations only into Q3 2027, right at the 29 Sep 2027 action date, with a going-concern warning; GAAP opex was $66.3M in Q3 2026 (up 79% on a year earlier). A large raise is needed before approval at a price near $10, with about $100M of ATM capacity and 142.6M pre-funded warrant shares already outstanding.",
+   "FDA gave Standard Review, not the Priority Review DBV requested, so approval is no earlier than 29 Sep 2027 (the 10-month goal from the 60-day filing date, 12 months from submission); cash and launch preparation must be stretched a further six months.",
+   "Commercial precedent is weak: Palforzia, the only approved peanut immunotherapy, was bought for $2.6B, written down by CHF 1.9B in 2022 for slow adoption and withdrawn in July 2026; Xolair, an injection for several foods in patients aged 1 and over, had 'strong uptake in food allergy' in Q1 2026 per Roche; a first launch by a company with no commercial history needs a 50 to 70 person sales force.",
+   "One pivotal trial, an effect smaller than in the toddler trial, a patch that shows local skin reactions in many children, and a sole-source API supply from Sanofi."
+  ],
+  "keyDebate": "Can Fareva Amboise clear FDA cGMP inspection in time for a 29 Sep 2027 approval, and can DBV fund the gap to launch without a heavy discount, given cash only into Q3 2027?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "dateLabel": "Dec 2026 (Day 74 letter, about 12 Dec)",
+   "certainty": "estimated",
+   "event": "FDA Day 74 filing-communication letter for the 4-7 BLA (review issues, whether an advisory committee is planned, inspection plans); DBV says it is the next step in the review",
+   "assetId": "viaskin-peanut-ages-4-7",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Letter lists no major review issues, no advisory committee and confirms the pre-approval inspection timing; company confirms the 29 Sep 2027 date holds.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/d149498dex991.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "Definitive commercial outsourcing and distribution agreement with Integrated Commercialization Solutions expected (letter of intent signed 2026-06-05)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Signed agreement with launch-ready distribution, specialty pharmacy and patient services at disclosed or modest fixed cost.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026067930/dbvt-20260930.htm"
+  },
+  {
+   "date": "2027-02-01",
+   "windowEnd": "2027-02-01",
+   "dateLabel": "1 Feb 2027 (mock inspection deadline)",
+   "certainty": "guided",
+   "event": "Independent mock pre-approval inspection of Fareva Amboise: payment of DBV's $1.1M upfront for the site project depends on no critical findings or repeat observations and all findings remediated by 2027-02-01 (10-Q Note 2)",
+   "assetId": "viaskin-peanut-ages-4-7",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Mock inspection with no critical findings, remediation complete and Fareva updating FDA monthly; a signal that the formal FDA inspection can follow without a new 483 or CRL risk.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026067930/dbvt-20260930.htm"
+  },
+  {
+   "date": "2027-03-26",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late Mar 2027 (FY2026 results, estimate)",
+   "certainty": "estimated",
+   "event": "FY2026 10-K and results: going-concern language, cash at 2026-12-31 and any ATM use or new financing; last year's 10-K was filed 2026-03-26",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Cash and ATM sales that extend runway past the 29 Sep 2027 decision, or a raise at or above the current price.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026021504/dbvt-20251231.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (estimate)",
+   "certainty": "estimated",
+   "event": "COMFORT Toddlers 6-month double-blind safety data (ClinicalTrials.gov: 480 estimated, primary completion shown as 2026-11, study end 2028-05; last patient randomized Aug 2026, so the 6-month period ends about Feb 2027)",
+   "assetId": "viaskin-peanut-ages-1-3",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Safety profile in line with EPITOPE (no treatment-related anaphylaxis imbalance, discontinuation for adverse events under about 5%) and a safety database of about 600 toddlers on active drug, as FDA asked.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07003919"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-28",
+   "dateLabel": "Before the 29 Sep 2027 decision (estimate)",
+   "certainty": "estimated",
+   "event": "Equity financing (ATM sales, registered offering or warrant-style deal): cash of $165.7M at 2026-09-30 lasts only into Q3 2027 and the 10-Q has a going-concern paragraph; about $100M of ATM capacity remains",
+   "assetId": "",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "A raise of $150M or more at or above $10 that funds launch through 2028 without a going-concern paragraph.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026067930/dbvt-20260930.htm"
+  },
+  {
+   "date": "2027-07-15",
+   "windowEnd": "2027-09-15",
+   "dateLabel": "Mid 2027 (estimate)",
+   "certainty": "estimated",
+   "event": "FDA pre-approval inspection of the Fareva Amboise patch facility: DBV says the BLA includes a target date, not disclosed, that falls after the date by which Fareva expects to complete remediation (Q3 2026 release); the 10-Q lists the warning-letter remediation as an unresolved risk",
+   "assetId": "viaskin-peanut-ages-4-7",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Inspection closes with no Form 483 observations that block approval and the warning letter is resolved or considered adequately addressed for this application.",
+   "sourceUrl": "https://www.stocktitan.net/news/DBVT/dbv-technologies-reports-third-quarter-2026-financial-results-and-xam7h2frus58.html"
+  },
+  {
+   "date": "2027-09-29",
+   "windowEnd": "2027-09-29",
+   "dateLabel": "29 Sep 2027",
+   "certainty": "fixed",
+   "event": "FDA PDUFA target action date for the Viaskin Peanut BLA, ages 4 through 7 (Standard Review)",
+   "assetId": "viaskin-peanut-ages-4-7",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Approval on or before 29 Sep 2027 with a label for ages 4 to 7, no REMS and no extra post-marketing efficacy trial before launch.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/d149498dex991.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided)",
+   "certainty": "guided",
+   "event": "DBV expects to submit the toddler (1-3) BLA in 2027, possibly as a rolling submission, once FDA agrees form, content and timing; the confirmatory effectiveness study must start when the BLA is submitted (10-K)",
+   "assetId": "viaskin-peanut-ages-1-3",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Complete toddler BLA submitted by year-end 2027 with the confirmatory study started and Accelerated Approval route confirmed by FDA.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026067930/dbvt-20260930.htm"
+  },
+  {
+   "date": "2028-01-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028 (estimate)",
+   "certainty": "estimated",
+   "event": "US commercial launch of the Viaskin Peanut patch for ages 4-7 if approved on 29 Sep 2027 (launch about one quarter after approval); first sales appear in the Q1 2028 10-Q around May 2028",
+   "assetId": "viaskin-peanut-ages-4-7",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Launch within one quarter of approval with allergist prescriptions, payer coverage and first-quarter sales above about $5M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026021504/dbvt-20251231.htm"
+  },
+  {
+   "date": "2028-02-01",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027 to Q1 2028 (estimate)",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the toddler BLA (60 days after submission) and PDUFA date; plus a likely equity financing before or around launch if not done earlier",
+   "assetId": "viaskin-peanut-ages-1-3",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "BLA accepted for filing under Accelerated Approval with a PDUFA date no later than late 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026067930/dbvt-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "viaskin-peanut-ages-4-7",
+   "drug": "Viaskin Peanut patch (epicutaneous peanut protein, modified circular patch, 250 mcg)",
+   "brand": "none (not approved); EU marketing application under the name Abylqis was withdrawn Dec 2021",
+   "codes": "DBV712 250 mcg; VP250; mVP",
+   "indication": "Peanut allergy in children aged 4 through 7 years",
+   "modality": "biologic (allergen immunotherapy delivered through the skin; BLA, combination product)",
+   "target": "Allergen immunotherapy to Langerhans cells in the skin (peanut protein)",
+   "mechanism": "A daily patch applies micrograms of peanut protein to intact skin so that antigen-presenting cells carry it to lymph nodes and gradually desensitize the immune system without much entering the bloodstream.",
+   "stage": "Filed",
+   "stageDetail": "BLA submitted 2026-09-29; FDA accepted it for review and on 2026-11-30 assigned Standard Review (DBV had requested Priority Review) with a PDUFA date of 2027-09-29; the next step is the Day 74 letter (about 2026-12-12).",
+   "designations": "Breakthrough Therapy designation (stated in DBV's 2026-09-29 BLA-submission release: 'The FDA previously granted Breakthrough Therapy Designation'). Fast Track not confirmed in 2026 filings. Priority Review was requested and not granted (Standard Review).",
+   "rights": "DBV owns all rights worldwide; no commercial partner. Patents co-owned with AP-HP and Universite Paris Cite (DBV has exclusive commercial rights); DBV owes them a royalty in the low single digits of net sales, with the longest shared patent expiring about 2031 absent extension (10-K). Supply: Sanofi makes the peanut API; Fareva (Amboise for the patch, La Valle for peanut source material and drug substance) manufactures; Integrated Commercialization Solutions is the LOI distribution and commercial-services partner.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Benchmark for a wholly owned specialty drug 60-70; the model margin is pre-tax operating profit as a share of end-market sales. Built up: royalty to AP-HP and Universite Paris Cite about 3.5 (10-K: low single digits); cost of goods about 15 to 18 (a daily patch, 365 a year, made at one contract site on dedicated lines, plus peanut API from Sanofi and drug substance from Fareva La Vallee); selling, patient support and allergist and pediatrician promotion about 22 to 25 (a first launch with a 50 to 70 person force, outsourced distribution); medical affairs, pharmacovigilance and post-marketing about 5; corporate G&A at steady state about 6 to 8 (G&A runs $56M a year now). 100 - 3.5 - 16 - 24 - 5 - 7 = about 45. No profit share or other licensor found. Peak-margin steady state only: the company loses $66M a quarter today and earns nothing on the product.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "Own estimate; no published consensus peak found (analyst targets of $40 to $48 per ADS imply much larger sales; not reconciled). The 10-K says about 670,000 US children aged 1 to 7 have peanut allergy; ages 4 to 7 taken as 4/7 = about 383,000 (even age split assumed). About 60% are seen by allergists (10-K citing market research) and about 80% are eligible (eliciting dose 100 mg or less) = about 184,000. Peak share 16% = about 29,000 patients x $8,500 net a year (Palforzia list price about $10,680 a year per launch coverage, not opened, less about 20%; DBV has announced no price) = about $250M US, plus about $40M ex-US (the EU application was withdrawn in 2021 and must be resubmitted) plus about $60M from children who start at 4 to 7 and stay on treatment past age 7 = about $350M. Cross-checks: Palforzia, approved for ages 1 to 17 with a $2.6B purchase price (Nestle, 2020) and hoped-for $1B sales, was written down by CHF 1.9B in 2022 for slower-than-expected adoption, sold to Stallergenes Greer in 2023 and withdrawn on 2026-07-31 (actual Palforzia sales not confirmed). Xolair is a strong comparator for demand (US sales $708M in Q1 2026, +26%, 'strong uptake in food allergy' per Roche, from a search summary: Fierce's page returned 403) but it treats several foods by injection and its food-allergy sales are not reported. A patch with no dose escalation should beat Palforzia's uptake, not Xolair's reach across foods.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.0,
+   "yearsToPeak": 6,
+   "loeYear": 2039.7,
+   "loeBasis": "12-year US biologic exclusivity from an assumed first licensure at 2027-09-29, so to about 2039.7 (the 10-K says DBV believes its products should qualify for the 12 years). Shared patents expire about 2031 and electrospray manufacturing patents about 2029, before the regulatory date, so exclusivity rests on the 12 years plus any extension and know-how. Not verified: whether FDA treats the toddler patch as separate first licensure.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 90,
+   "posRationale": "Base 90 for a filed application. Down about 25: (1) the only patch manufacturer, Fareva Amboise, holds an FDA warning letter (2026-04-10; inspection 2025-09-08 to 16; aseptic processing, equipment cleaning, data integrity; issued mainly by the veterinary centre, product names redacted, no DBV product named). It says FDA 'may withhold approval of new applications or supplements listing your firm'. DBV has no second source. (2) A pre-approval inspection is part of FDA's approval process for a BLA (10-K) and DBV says the BLA includes a target date for it, which falls after the date by which Fareva expects to finish remediation; that date is not public and no inspection has happened, so the main CMC risk is unresolved at the time of the 29 Sep 2027 action date. (3) The August 2020 CRL was CMC-based, and the BLA slipped from H1 to Q3 2026 after FDA input on CMC and statistics data organization (8-K 2026-06-29; FDA asked for no new data). (4) Standard Review and a single pivotal trial. Up: randomized, double-blind VITESSE with a 24.5-point lower bound against a 15-point bar, no treatment-related serious events, no efficacy or safety question raised by FDA, Breakthrough designation, a mock inspection with a financial incentive due 2027-02-01, and the only approved peanut immunotherapy leaving the market. Net 65. posNextCatalystPct equals approval because the action date is the next decisive event.",
+   "keyTrial": "VITESSE (NCT05741476), Phase 3, n=654 (ClinicalTrials.gov lists 600 estimated), 2:1 Viaskin Peanut 250 mcg vs placebo patch, double-blind, 12 months, ages 4 to 7 with entry eliciting dose 100 mg or less; primary endpoint responders at month 12 on a double-blind placebo-controlled food challenge (baseline ED 30 mg or less reaching 300 mg or more, or baseline ED 100 mg reaching 600 mg or more); success bar: lower 95% CI bound of the difference at least 15 points. Open-label extension to 3 years of treatment ongoing. Earlier support: PEPITES (ages 4-11, n=356) responders 35.3% vs 13.6% (difference 21.7).",
+   "efficacy": "Primary: 46.6% vs 14.8% responders, difference 31.8 points (95% CI 24.5 to 39.0), p<0.001 (topline 2025-12-16, 10-K). Release 2026-11-12: maximum symptom severity at the month-12 challenge lower on patch (p=0.004); severe reactions 8.4% vs 12.5%; no or mild symptoms 12.5% vs 1.5%; at or below baseline eliciting dose, no symptoms 52.7% vs 19.2% and moderate or severe reactions 14.0% vs 50.0%; skin-prick wheal ratio 0.74 (95% CI 0.69 to 0.79; p<0.0001); peanut IgE and Ara h 2 IgE lower (p=0.001); IgG4 up from month 3. Compliance 96.1% vs 96.5%.",
+   "safety": "10-K (topline): discontinuation for treatment-emergent adverse events 3.2% on patch vs 0.5% on placebo; no treatment-related serious adverse events; treatment-related anaphylaxis 0.5% (n=2), both children continued; most common events were mild to moderate application-site skin reactions. The November 2026 release carried no safety table; the full adverse-event table, adhesion data and the ACAAI presentation were not opened. Patch removal easy or very easy for 83.4% vs 84.8%.",
+   "evidenceGaps": "Single pivotal trial for this age group; benefit is desensitization after 12 months (not proof of lasting remission) and the label will still say to avoid peanut. Full safety and adhesion detail not opened (the 2020 CRL history makes adhesion and CMC the sensitive points). The pre-approval inspection date and Fareva's remediation status are not public. Price, reimbursement and label (any REMS) unknown.",
+   "nextCatalyst": "FDA Day 74 letter (about 2026-12-12); Fareva Amboise mock inspection deadline 2027-02-01; FDA pre-approval inspection (date not public); PDUFA 2027-09-29.",
+   "competition": "Palforzia (peanut oral immunotherapy, ages 1-17, daily dosing with in-office escalation and REMS) is the only approved peanut-specific immunotherapy; Nestle bought Aimmune in 2020, divested Palforzia to Stallergenes Greer in Sep 2023, and Greer ended commercialization on 2026-07-31, citing 'complex administrative and dosing requirements' that limited adoption (Healio, 2026-04-28). Xolair (omalizumab, Roche/Genentech and Novartis), approved Feb 2024 to reduce reactions after accidental exposure to foods in patients aged 1 and over, is an injection every 2 to 4 weeks that covers several foods; Roche reported US Xolair sales of $708M in Q1 2026, up 26%, crediting food-allergy uptake (search summary; food-allergy sales not reported), and a Xolair biosimilar is expected in H2 2026. Both labels still require allergen avoidance, as the patch's would; the patch would be a needle-free daily option for ages 4 to 7 first.",
+   "categoryName": "Peanut allergy: allergen immunotherapy and anti-IgE",
+   "categoryArea": "Allergy / immunology",
+   "categoryComparators": "Palforzia (peanut allergen powder; Stallergenes Greer, withdrawn 2026-07-31); Xolair/omalizumab (Roche, Genentech, Novartis; approved Feb 2024 for food allergy); Viaskin Peanut (DBV; BLA under review); other oral and sublingual immunotherapy and antibody programs not opened",
+   "risks": [
+    "Fareva Amboise warning letter, sole-source patch manufacturer and an undated pre-approval inspection: a failed inspection or CMC-based CRL (as in 2020) delays approval by a year or more",
+    "Cash into Q3 2027 and a going-concern warning mean a large raise before the 29 Sep 2027 decision, with about $100M ATM capacity and 142.6M pre-funded warrant shares overhanging the price",
+    "Weak first-launch economics: Palforzia failed commercially, Xolair already covers food allergy by injection, DBV has no launch record and no partner",
+    "A single pivotal trial with a 31.8-point gap and 3.2% discontinuation for adverse events on the patch"
+   ],
+   "sources": [
+    {
+     "name": "DBV press release FDA acceptance, Standard Review, PDUFA 2027-09-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/d149498dex991.htm",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "DBV 10-K FY2025 (VITESSE topline, regulatory history, patents, competition)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026021504/dbvt-20251231.htm",
+     "date": "2026-03-26"
+    },
+    {
+     "name": "DBV VITESSE new-data release",
+     "url": "https://www.stocktitan.net/news/DBVT/dbv-technologies-highlights-new-data-from-the-vitesse-phase-3-study-u7ci7n1w887u.html",
+     "date": "2026-11-12"
+    },
+    {
+     "name": "FDA warning letter Fareva Amboise",
+     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fareva-amboise-723502-04102026",
+     "date": "2026-04-10"
+    },
+    {
+     "name": "10-Q 2026-09-30 (Notes 1 and 2, risk factors)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026067930/dbvt-20260930.htm",
+     "date": "2026-10-28"
+    },
+    {
+     "name": "Healio Q&A on Palforzia discontinuation",
+     "url": "https://www.healio.com/news/allergy-asthma/20260428/qa-palforzias-discontinuation-disappointing-but-new-options-may-be-forthcoming",
+     "date": "2026-04-28"
+    },
+    {
+     "name": "DBV 8-K: BLA submission update (FDA input on CMC and statistics data organization)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1613780/000119312526288533/d108693dex991.htm",
+     "date": "2026-06-29"
+    },
+    {
+     "name": "DBV 8-K: BLA submission release (Breakthrough designation, Priority Review requested)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1613780/000119312526408052/d118963dex991.htm",
+     "date": "2026-09-29"
+    },
+    {
+     "name": "Roche Q1 2026 Xolair coverage (Fierce Pharma; page returned 403, read through a search summary only)",
+     "url": "https://www.fiercepharma.com/pharma/roche-q1-earnings-suffer-blood-bath-currency-headwinds-arent-only-culprit",
+     "date": "2026-04-23"
+    }
+   ]
+  },
+  {
+   "id": "viaskin-peanut-ages-1-3",
+   "drug": "Viaskin Peanut patch (original square patch, 250 mcg)",
+   "brand": "none (not approved)",
+   "codes": "DBV712 250 mcg; cVP",
+   "indication": "Peanut allergy in children aged 1 through 3 years",
+   "modality": "biologic (allergen immunotherapy delivered through the skin; BLA, combination product)",
+   "target": "Allergen immunotherapy to Langerhans cells in the skin (peanut protein)",
+   "mechanism": "Same daily peanut-protein skin patch as the 4-7 product, studied in toddlers, to desensitize the immune system without systemic allergen exposure.",
+   "stage": "Phase 3",
+   "stageDetail": "Pivotal EPITOPE Phase 3 positive (2022); supplemental safety study COMFORT Toddlers (NCT07003919) last patient randomized Aug 2026 with 6-month double-blind period; BLA not yet filed, expected 2027, possibly as a rolling submission after the 4-7 review is under way; FDA and DBV aligned in Dec 2024 on an Accelerated Approval route (EPITOPE plus COMFORT safety data, confirmatory efficacy study to start at submission). Not yet formally confirmed after 2026 discussions (the 10-Q lists the pathway as an expectation). ClinicalTrials.gov (updated 2026-07-22) shows COMFORT Toddlers at 480 estimated, 3:1 patch to placebo, 26-week double-blind period, primary completion Nov 2026 (estimated), study end May 2028..",
+   "designations": "Accelerated Approval pathway agreed in principle (10-K, Oct and Dec 2024). Fast Track or Breakthrough status for toddlers not verified.",
+   "rights": "DBV owns all rights worldwide; same AP-HP and Universite Paris Cite royalty (low single digits) and the same Sanofi and Fareva supply chain; no partner.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Same build-up as the 4-7 line (royalty 3.5, cost of goods 16, selling 24, medical 5, G&A 7 = about 45). Marginal selling cost is lower because the same force serves both ages, but the Accelerated Approval label, a confirmatory trial and a different (original square) patch keep it at 45.",
+   "peakSalesUSDm": 140,
+   "peakSalesBasis": "Own estimate, incremental to the 4-7 line. Ages 1 to 3 = 3/7 of the 10-K's 670,000 (even age split assumed) = about 287,000; x 60% seen by allergists x 80% eligible = about 138,000; peak share 10% (below the 4-7 line: Accelerated Approval label, later launch, diagnosis by food challenge in toddlers, Xolair approved from age 1) = about 13,800 x $8,500 = about $117M US, plus about $23M ex-US = about $140M. Children treated from age 1 to 3 who age into 4 to 7 are not counted twice.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.25,
+   "yearsToPeak": 6,
+   "loeYear": 2039.7,
+   "loeBasis": "Assumed to share the 12-year biologic exclusivity of the first licensed Viaskin Peanut BLA (about 2039.7); a separate first-licensure period for the different square patch is possible but not verified. Same patent dates as the 4-7 line.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 55,
+   "posRationale": "Base 55 for a Phase 3 asset (allergy 10% from Phase 1; filed to approval about 90, so Phase 3 about 55). Up: EPITOPE was a randomized, double-blind Phase 3 that met its endpoint (67.0% vs 33.5%, lower CI bound 22.4 vs 15) and FDA agreed in 2024 an Accelerated Approval route on EPITOPE plus COMFORT Toddlers safety (10-K). Down: approval is chained to the 4-7 BLA and the same Fareva site (65% x about 55% conditional = about 36); the intermediate endpoint was agreed only in informal discussions (10-K); no precedent for Accelerated Approval in food allergy; the confirmatory study must start at submission; EPITOPE showed serious adverse events 8.6% vs 2.5%, treatment-related anaphylaxis 1.6% and severe application-site reactions 22.5%; COMFORT has not read out and the toddler BLA is not filed. Net 35. posNextCatalystPct 70 is for a complete toddler BLA being submitted and accepted in the planned window with no new study demanded.",
+   "keyTrial": "EPITOPE (NCT03211247), Phase 3, n=362 treated (244 active, 118 placebo; 414 enrolled per ClinicalTrials.gov), ages 1 to 3, 12 months, responder endpoint on a food challenge. COMFORT Toddlers (NCT07003919), Phase 3 supplemental safety study, planned about 480 randomized, 6-month double-blind placebo-controlled period then 18-month open-label extension, to bring the active-treatment safety database to about 600 toddlers. EPOPEX open-label extension completed (24-month data in the 10-K).",
+   "efficacy": "EPITOPE primary: 67.0% vs 33.5% responders, difference 33.4 points (lower 95% CI bound 22.4), p<0.001; eliciting dose 1,000 mg or more in 64.2% vs 29.6% (p<0.001); published in NEJM, May 2023 (per 10-K). EPOPEX: 244 children had a month-24 challenge (10-K; detailed results not read).",
+   "safety": "EPITOPE (10-K): serious adverse events 21 (8.6%) vs 3 (2.5%), one treatment-related (mild periorbital edema); severe application-site reactions 22.5% vs 8.5%; treatment-related or possibly related anaphylaxis 4 (1.6%), all mild to moderate (three resolved with one epinephrine dose); discontinuation for adverse events 3.3% on patch; completion rate 84.8%; compliance above 95%. COMFORT Toddlers results not yet reported.",
+   "evidenceGaps": "COMFORT Toddlers has not read out; FDA has not confirmed in writing after 2026 meetings the exact content or timing of a rolling toddler BLA (10-Q: 'will continue the regulatory dialogue over the next few months'). Whether the Accelerated Approval intermediate endpoint is accepted and what confirmatory-study design FDA wants for the commercial patch is only summarized in the 10-K. EU path (1-7 years with the modified patch) needs a new toddler safety study not yet started.",
+   "nextCatalyst": "COMFORT Toddlers 6-month safety data (Q2 2027, estimate) and toddler BLA submission (2027, guided).",
+   "competition": "Palforzia was approved from age 1 and was withdrawn on 2026-07-31; Xolair is approved from age 1 for food allergy by injection. There is no approved needle-free option for toddlers, and toddlers are the group in which early treatment is most attractive, but diagnosis by oral food challenge and parental reluctance limit uptake, and Xolair's label covers multiple foods.",
+   "categoryName": "Peanut allergy: allergen immunotherapy and anti-IgE",
+   "categoryArea": "Allergy / immunology",
+   "categoryComparators": "Palforzia (peanut allergen powder; Stallergenes Greer, withdrawn 2026-07-31); Xolair/omalizumab (Roche, Genentech, Novartis; approved Feb 2024 for food allergy); Viaskin Peanut (DBV; BLA under review); other oral and sublingual immunotherapy and antibody programs not opened",
+   "risks": [
+    "Dependent on the 4-7 BLA and the same Fareva site; a CRL there carries over",
+    "Accelerated Approval needs a confirmatory effectiveness study to start at submission (cost and cash not in the runway)",
+    "Toddler anaphylaxis (1.6%) and severe skin reactions (22.5%) in EPITOPE; COMFORT safety data are unread"
+   ],
+   "sources": [
+    {
+     "name": "DBV 10-K FY2025 (EPITOPE results, FDA Accelerated Approval alignment)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026021504/dbvt-20251231.htm",
+     "date": "2026-03-26"
+    },
+    {
+     "name": "10-Q 2026-09-30 (toddler plans, rolling submission, COMFORT enrollment)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026067930/dbvt-20260930.htm",
+     "date": "2026-10-28"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07003919 (COMFORT Toddlers)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07003919",
+     "date": "2026-07-22"
+    },
+    {
+     "name": "DBV Q3 2026 release",
+     "url": "https://www.stocktitan.net/news/DBVT/dbv-technologies-reports-third-quarter-2026-financial-results-and-xam7h2frus58.html",
+     "date": "2026-10-28"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "DBV Form 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, Notes 1, 2, 8, 10, 16, MD&A, risk factors)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026067930/dbvt-20260930.htm",
+   "date": "2026-10-28"
+  },
+  {
+   "name": "DBV Form 10-K for FY2025 (business, patents, regulatory history, EPITOPE, VITESSE, competition, PIPE terms)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026021504/dbvt-20251231.htm",
+   "date": "2026-03-26"
+  },
+  {
+   "name": "DBV Q3 2026 results and business update (press release)",
+   "url": "https://www.stocktitan.net/news/DBVT/dbv-technologies-reports-third-quarter-2026-financial-results-and-xam7h2frus58.html",
+   "date": "2026-10-28"
+  },
+  {
+   "name": "DBV press release: FDA acceptance of BLA, Standard Review, PDUFA 2027-09-29 (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/d149498dex991.htm",
+   "date": "2026-11-30"
+  },
+  {
+   "name": "DBV press release: new VITESSE Phase 3 data (StockTitan)",
+   "url": "https://www.stocktitan.net/news/DBVT/dbv-technologies-highlights-new-data-from-the-vitesse-phase-3-study-u7ci7n1w887u.html",
+   "date": "2026-11-12"
+  },
+  {
+   "name": "DBV 8-K: November 2026 performance share unit plan for CFO, CMO, CCO",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613780/000119312526475609/0001193125-26-475609.txt",
+   "date": "2026-11-24"
+  },
+  {
+   "name": "FDA warning letter to Fareva Amboise (CMS 723502), site that makes Viaskin patches",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fareva-amboise-723502-04102026",
+   "date": "2026-04-10"
+  },
+  {
+   "name": "FDA warning letter to Excelvision-Fareva, Annonay (320-26-98), separate Fareva site",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/excelvision-726714-fareva",
+   "date": "2026-06-25"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07003919 COMFORT Toddlers; NCT05741476 VITESSE; NCT03211247 EPITOPE",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07003919",
+   "date": "2026-11-30"
+  },
+  {
+   "name": "Yahoo Finance daily price history DBVT (1-year chart API): 25 Nov 2026 close, 52-week range",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/DBVT?range=1y&interval=1d",
+   "date": "2026-12-06"
+  },
+  {
+   "name": "stockanalysis.com DBVT price history (daily closes Nov to Dec 2026)",
+   "url": "https://stockanalysis.com/stocks/dbvt/history/",
+   "date": "2026-12-05"
+  },
+  {
+   "name": "stockanalysis.com DBVT analyst forecast page (S&P Global data)",
+   "url": "https://stockanalysis.com/stocks/dbvt/forecast/",
+   "date": "2026-12-05"
+  },
+  {
+   "name": "SEC EDGAR filing list for DBV (CIK 1613780)",
+   "url": "https://data.sec.gov/submissions/CIK0001613780.json",
+   "date": "2026-12-06"
+  },
+  {
+   "name": "DBV 8-K: BLA submission update, FDA input on CMC and statistics data organization",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613780/000119312526288533/d108693dex991.htm",
+   "date": "2026-06-29"
+  },
+  {
+   "name": "DBV Q2 2026 results release (cash $174.9M at 2026-06-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613780/000119312526306222/d156695dex991.htm",
+   "date": "2026-07-16"
+  },
+  {
+   "name": "stockanalysis.com analyst forecast page (7 analysts, mean $36.78)",
+   "url": "https://stockanalysis.com/stocks/dbvt/forecast/",
+   "date": "2026-12-05"
+  }
+ ],
+ "researchNotes": "VERIFIED (opened 2026-12-06): 10-Q for Q3 2026 (cover, balance sheet, Notes 1, 2, 8, 10, 14, 16, 17, 18, MD&A, risk factors); FY2025 10-K (business, PIPE terms, patents, regulatory history, EPITOPE and VITESSE results); 8-Ks of 2026-11-24 and 2026-11-30; DBV releases of 2026-10-28 and 2026-11-12 (StockTitan); both FDA warning-letter pages; ClinicalTrials.gov for NCT07003919, NCT05741476, NCT03211247; price history from Yahoo's chart API and stockanalysis.com. PRICE: the 25 Nov 2026 ADS close of $10.09 is confirmed by both (Yahoo: high 10.16, low 9.54). 52-week range through 25 Nov from Yahoo daily data: high $26.19 (intraday, 2025-12-17, the day after VITESSE topline), low $8.63 (intraday, 2026-10-16). After the snapshot the ADS closed $10.42 (27 Nov), $9.12 (30 Nov, after Standard Review) and $9.12 (4 Dec); Euronext-based press reports of a 23% fall on 30 Nov do not match the 12.5% US fall in the same-day data (timing of the US holiday); not reconciled.\nWHERE THE SEED WAS WRONG OR INCOMPLETE. (1) Share counts: seed 62.9M ADS basic is right (314.39M ordinary / 5) but it ignored 142.6M pre-funded warrant shares (28.5M ADS) that DBV itself counts in its share count; market cap on a fully-paid basis is $922M, not $634M. The 'warrants from the 2025 financing' were all exercised in Dec 2025 to Jan 2026 ($195.4M); no priced warrants remain. (2) Burn: seed's $47M a quarter is R&D only; Q3 2026 total GAAP operating expenses were $66.3M (R&D 47.0, S&M 5.3, G&A 14.0) and net loss $64.5M; nine-month operating plus investing cash use was $159.4M (about $53M a quarter). (3) Debt: seed said $7.5M likely leases; the 10-Q shows $0.2M financial debt and $7.3M of lease liabilities; debt set to 0. (4) Competition: Palforzia was not just divested; Stallergenes Greer ended commercialization on 2026-07-31. (5) The 2020 CRL was a CMC request (additional chemistry, manufacturing and controls data), with no safety concern; the adhesion issue arose in the later modified-patch work. (6) Seed 'Fareva Warning Letter April 2026': confirmed, FDA letter dated 2026-04-10 to Fareva Amboise (inspection 2025-09-08 to 16); a separate Fareva (Excelvision Annonay) letter dated 2026-06-25 is a different site. (7) Seed peaks ($500M and $600M with toddlers larger) were unsupported; I use $400M and $200M. (8) Seed treated 4-7 at 78% and toddlers at 60%; I use 70% and 40%.\nCONFLICT IN THE 10-Q: the going-concern risk factor says the company 'raised additional proceeds of approximately $50 million' after 30 Sep through the ATM, but Note 2 and the share table show that sale was 2026-08-03 (3,657,644 ADS at $13.67) and the 30 Sep share count equals the 26 Oct count; I treat the $50M as already inside the $165.7M cash and counted no post-quarter raise. No financing after 30 Sep was found in the EDGAR list to 2026-12-02. Cash reported is cash and equivalents only (no marketable securities).\nPARTNERS: no pharma partner, no milestones or royalties received. Suppliers and service partners: Sanofi (peanut API, sole source), Fareva Amboise (patch manufacturer, sole source, under FDA warning letter; $5.5M site project, DBV's $1.1M share now depends on a clean mock pre-approval inspection and remediation by 2027-02-01; definitive supply agreement still being negotiated), Fareva La Vallee (peanut source material 8-year supply agreement from 2026-03-17; drug-substance line services agreement 2026-07-08, facility due by 2027-09-30), Integrated Commercialization Solutions (commercial-services LOI 2026-06-05, definitive deal expected by end 2026), ICON and Syneos (CROs), AP-HP and Universite Paris Cite (patent co-owners, low single-digit royalty). RA Capital bought $50M of ADS under the ATM.\nCOULD NOT VERIFY: (a) the formal FDA pre-approval inspection date, the exact remediation status of Fareva Amboise and whether FDA will treat the warning letter as closed for this BLA; (b) the full VITESSE safety table, the adhesion data, any FDA advisory committee plan and the Day 74 letter content (due about 2026-12-12); (c) price and net-price assumptions (Palforzia launch list price $10,680 a year and $165M 2022 net sales are from search-result summaries of secondary pages, not company filings), the Euro/dollar rate and option strikes (the options in-the-money count of about 3.5M at EUR 0.86 and the 2025 pre-funded strike of about EUR 0.01 are inferred), and Xolair's food-allergy-only sales (not reported). Also not verified: Breakthrough or Fast Track designation in 2026 filings, EU resubmission timing, Viaskin Milk and eosinophilic esophagitis programs (preclinical or on hold; no value assigned), and the THRIVE infant Phase 2 (single-arm, 8 patients enrolled; no value).\nVALUATION AND GAP: the model value is about $5.69 per diluted ADS, below the $10.09 price (-44%); the market pays about $468M for the pipeline on the tracker's basic-share cap and about $757M (922 - 166) with pre-funded warrants counted. The model has no deduction yet for corporate G&A, launch spending and the financing needed to reach approval (the second analyst adds spending), so the true gap to the price is wider, not narrower. I did not tilt inputs: lifting peak sales to the seed's $500M and $600M peaks, approval odds of 78% and 60% (with margins at 55%) would raise the value to about $12.6 per ADS (+25%; tested), still far below the analyst targets of $40 to $48, which must assume much higher peaks, earlier launch or no financing dilution. On my inputs the stock is not cheap once warrants are counted; the discount to analyst targets reflects the manufacturing inspection, standard rather than priority review, and a financing overhang. MODEL CHECK on the first-pass inputs: equity value $535M = $5.69 per diluted ADS, gap -44%; 4-7 rNPV $343M, toddlers $26M.\nSECOND CHECK. CONFIRMED against pages opened 2026-12-06: price $10.09 close on 2026-11-25, 52-week high $26.19 (intraday 2025-12-17) and low $8.63 (intraday 2026-10-16) from Yahoo daily data; basic shares 314,388,807 ordinary (62.878M ADS, 1 ADS = 5 ordinary) and market cap $634.4M; 142,647,271 pre-funded warrant shares (28.529M ADS) and the 2022 pre-funded exercise price of EUR 0.10; the ABSA and BS warrants of the 2025 PIPE fully exercised (last cash 2026-01-16), so no priced warrants remain; cash $165.7M, debt $0.2M; Q3 opex $66.3M; runway 'into the third quarter of 2027' and the going-concern statement; Standard Review and PDUFA 2027-09-29 (30 Nov release); VITESSE and EPITOPE numbers as quoted in the 10-K; Fareva Amboise letter of 2026-04-10 (inspection 2025-09-08 to 16; no DBV product named; issued by the veterinary centre with CDER secondary; FDA 'may withhold approval of new applications or supplements listing your firm'); analyst targets (page of 2026-12-05); the 25 Nov to 4 Dec price path.\nCHANGED: (1) 10-Q $50M conflict settled: the $50M ATM sale to RA Capital (3,657,644 ADS at $13.67, 2026-08-03) is inside the $165.7M; cash was $174.9M at 30 Jun, the 26 Oct share count equals 30 Sep, no 8-K reports a later financing, and Note 18 lists no subsequent events; the risk factor's 'subsequent to September 30' wording is wrong or stale. (2) Peak sales 4-7 $400M to $350M (US $250M + ex-US $40M + carry-over $60M; patients x 16% share x $8,500) and toddlers $200M to $140M (10% share), because Palforzia was written down by CHF 1.9B and withdrawn, and the $165M Palforzia 2022 sales figure in the first-pass notes could not be re-verified. (3) netMarginPct 50 to 45 for both lines with a build-up (royalty 3.5, cost of goods 16, selling 24, medical 5, G&A 7): the company has no product income and a 79% rise in spending. (4) posApprovalPct 4-7 70 to 65 and toddlers 40 to 35: the warning letter is unresolved, the pre-approval inspection is required, targeted in the BLA after Fareva's expected remediation date and not public, and the 2020 CRL was also CMC-based; toddlers are chained to it (65% x about 55%). (5) remainingDevCostUSDm 4-7 $100M to $120M and toddlers $90M to $80M (about four quarters of R&D and regulatory spend to approval at roughly $30M a quarter above commercial prep; confirmatory toddler study and BLA). (6) toddler launchYear 2029.0 to 2029.25 (BLA in H2 2027, 12-month standard clock). (7) Designations: Breakthrough Therapy is confirmed by the 2026-09-29 release (earlier text said unconfirmed). (8) Catalyst dates: toddler BLA date 2027-06-30 to 2027-09-30 (midpoint of the 2027 window), toddler filing decision 2027-12-15 to 2028-02-01, PDUFA and launch posPct 70 to 65 and 65 to 60, and a company-level financing catalyst before the decision added. (9) Text: the Palforzia and Xolair comparisons now state what was verified (purchase price, write-down, withdrawal, Xolair Q1 2026 sales and growth from a search summary) and drop unverified sales. (10) Valuation: model value fell from $5.69 to $3.82 per diluted ADS (-62% gap); valueCase added with verdict Not cheap on closer look.\nPRE-APPROVAL INSPECTION: required (10-K says FDA will conduct one before approving a BLA); the Q3 release says a target PAI date is in the BLA and falls after Fareva's expected remediation completion; neither the date nor the remediation status is public, so no inspection is scheduled in public documents. The 10-Q refers to warning letters (plural) to Fareva; only the Amboise letter (patch site) and the separate Annonay letter (2026-06-25) were found; whether Annonay matters to DBV is not stated.\nPRICE: the ADS moved from about $21 in April to $16 at end-June and $9.05 on 16 Oct; the 10 Apr letter date shows no price reaction ($20.59 vs $21.40 the day before; $22.14 on 13 Apr), so no single event explains the fall. Euronext press reports of a 23% fall on 30 Nov do not match the 12.5% US fall ($10.42 on 27 Nov to $9.12); not reconciled.\nUNVERIFIED: the 2025 pre-funded exercise price (about EUR 0.01 inferred; EUR 0.10 would add about $13M of cash and no shares); option strike mix (3.5M in the money at about EUR 0.86 is an estimate); Palforzia actual sales and launch price; Xolair's US sales and food-allergy share (Fierce page returned 403; Zacks gave CHF, Fierce gave US dollars); individual analyst targets; the formal PAI date and Fareva remediation status; Day 74 letter content (due about 12 Dec 2026); whether FDA treats the toddler square patch as a separate first licensure for exclusivity; Fast Track status; the EU resubmission timing; euro-dollar rate used (1.14 from the 10-Q).",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model, and the price already pays for a lot. The ADS has fallen from a $26.19 intraday high on 17 Dec 2025 (the day after the VITESSE topline; $24.54 close on 23 Jan 2026) to $10.09 on 25 Nov 2026, near the $8.63 low of 16 Oct 2026, in a steady slide rather than on one event: the BLA slipped from H1 to Q3 2026 after FDA input on CMC and statistics data (29 Jun), a $50M ATM sale to RA Capital at $13.67 (3 Aug), a 79% rise in quarterly operating expenses to $66.3M, a going-concern warning (28 Oct) and, on 30 Nov, Standard instead of Priority Review (the ADS fell 12.5% that day to $9.12). Even so, the market pays $468M for the pipeline above cash on basic ADS ($922M market cap with pre-funded warrants counted, so about $757M above cash), against a model value of $3.82 per diluted ADS (-62%): the price assumes sales and approval odds well above the model's $350M and $140M peaks and 65% and 35% odds, as the analyst targets of $40 to $48 do.",
+  "marketFears": [
+   "Fareva Amboise, the only patch maker, holds an FDA warning letter (10 Apr 2026) and the pre-approval inspection falls after its remediation, so a CMC-based complete response letter, as in 2020, is possible",
+   "Cash of $165.7M lasts only into Q3 2027 with a going-concern paragraph, so a large raise comes before the 29 Sep 2027 decision",
+   "Standard Review delays approval by six months against the Priority Review DBV requested",
+   "Palforzia was withdrawn for poor uptake and Xolair already treats food allergy by injection, so sales may fall short of the peaks assumed",
+   "142.6M pre-funded warrant shares (28.5M ADS) are not in the $634M market cap"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA Day 74 letter on the 4-7 BLA: review issues, advisory committee, inspection plans",
+    "date": "2026-12-12"
+   },
+   {
+    "event": "Independent mock pre-approval inspection of Fareva Amboise: no critical findings and all findings remediated (deadline for DBV's $1.1M payment)",
+    "date": "2027-02-01"
+   },
+   {
+    "event": "FY2026 10-K: cash at year end, going-concern wording and ATM use",
+    "date": "2027-03-26"
+   },
+   {
+    "event": "COMFORT Toddlers 6-month double-blind safety data (estimate)",
+    "date": "2027-04-30"
+   },
+   {
+    "event": "FDA decision on Viaskin Peanut for ages 4 to 7 (Standard Review)",
+    "date": "2027-09-29"
+   },
+   {
+    "event": "Toddler BLA submission, guided for 2027 (estimate)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "First US launch quarter if approved (first sales appear in the Q1 2028 10-Q)",
+    "date": "2028-01-15"
+   }
+  ],
+  "trapRisks": [
+   "A raise of $200M at $10.09 would add about 19.8M ADS, 21% of 93.9M diluted ADS, and a failed mock inspection or weak Day 74 letter would force a smaller raise at a lower price",
+   "A CRL for facility reasons would push approval out by a year or more while cash runs out in Q3 2027, leaving shareholders with a recapitalization",
+   "Peak sales and margin are unproven: the patch must beat Palforzia's uptake, which led to a CHF 1.9B write-down, while competing with Xolair, so the $350M peak could be too high",
+   "The model has no deduction for the corporate and launch spending to approval beyond $120M of development cost on the 4-7 line; G&A alone runs about $56M a year",
+   "Toddler value depends on the 4-7 approval, the same Fareva site and an Accelerated Approval path with no food-allergy precedent; the model gives it -$14M"
+  ],
+  "financing": "Cash was $165.7M (cash and cash equivalents only, no investments) at 2026-09-30 against financial debt of $0.2M and $7.3M of leases. Q3 operating expenses were $66.3M (R&D $47.0M, sales and marketing $5.3M, G&A $14.0M), net loss $64.5M, and nine-month operating plus investing cash use was $159.4M, about $53M a quarter, so cash covers about 3 quarters at that rate. Management guides funding 'into the third quarter of 2027' on milestone-timed spending and states substantial doubt about going concern; that runway ends about when the FDA decides on 29 Sep 2027 and leaves nothing for launch. Off-balance-sheet purchase commitments are $132.9M. The $50M ATM sale (3 Aug 2026, 3.66M ADS at $13.67) is already in the $165.7M. About $100M of the $150M ATM supplement is unsold. The next raise is likely before the decision: $200M at $10.09 is about 19.8M ADS, 21% of diluted ADS and 32% of basic ADS.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $359M, or $3.82 per diluted ADS (93.93M ADS), against a $10.09 price, a gap of -62%; the Viaskin Peanut 4-7 line is worth $207M ($2.20 per ADS) and the toddler line -$14M (-$0.14), on top of $165.7M cash and no debt. The market pays $468M for the pipeline on basic ADS, about $757M with pre-funded warrants counted, so the price needs far larger sales or earlier, surer approval than $350M and $140M peaks at 65% and 35% odds. A raise before the 29 Sep 2027 decision adds dilution to a stock already priced above the model."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Viaskin Peanut patch (250 mcg) for peanut allergy in children aged 4 to 7",
+  "reason": "The patch has a positive randomized Phase 3 (VITESSE, 46.6% vs 14.8% responders), is filed with the FDA, is wholly owned, and would have about 12 years of US biologic exclusivity (to about 2039) if first licensed on the 2027-09-29 action date, an assumption the record does not verify. The clear weakness is that the company rests on one product with a modest estimated peak (about $350M for ages 4 to 7, an own estimate), with a toddler indication as the only second leg and the only approved peanut immunotherapy, Palforzia, having been withdrawn on 2026-07-31 for limited adoption.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "Sole-source patch maker Fareva Amboise holds an FDA warning letter (2026-04-10) that says FDA may withhold approval of applications listing the firm, so a manufacturing-based rejection, as in 2020, could delay approval by a year or more.",
+   "Weak commercial uptake: Palforzia was written down by CHF 1.9B in 2022 and withdrawn, and Xolair already treats food allergy by injection, so sales may fall short of the peak estimates.",
+   "Shared patents expire about 2031 and manufacturing patents about 2029, so protection rests on the 12-year regulatory period; cash of $165.7M lasts only into Q3 2027 and carries a going-concern warning, forcing dilutive financing."
+  ],
+  "checked": true
+ },
+ "pipelinePromise": {
+  "date": "2026-12-06",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "viaskin-peanut-ages-4-7",
+  "drug": "Viaskin Peanut",
+  "indication": "Peanut allergy in children aged 4 to 7",
+  "evidence": "VITESSE, a randomized double-blind Phase 3 in 654 children aged 4 to 7, met its primary endpoint: 46.6% on the patch vs 14.8% on placebo were responders on the month-12 food challenge, a 31.8-point gap (95% CI 24.5 to 39.0) against a bar of a 15-point lower bound.",
+  "vsStandard": "Palforzia, the only approved peanut immunotherapy, had its commercialization ended on 2026-07-31 for limited adoption because of dosing complexity; Xolair is an injection every 2 to 4 weeks. The patch is daily, needle-free and has no in-office dose escalation, though the earlier PEPITES trial (ages 4 to 11) showed a smaller gap (35.3% vs 13.6%).",
+  "mechanism": "Peanut allergen immunotherapy is validated in this disease by Palforzia's FDA approval, although the skin-delivery route is validated only by DBV's own trials.",
+  "path": "The BLA was submitted 2026-09-29 and accepted; the FDA assigned Standard Review (not the Priority Review requested) with a decision date of 2027-09-29, and DBV states that the FDA previously granted Breakthrough Therapy designation.",
+  "risk": "Manufacturing: the only patch maker, Fareva Amboise, is under an FDA warning letter and the pre-approval inspection has not yet happened, so a facility-based complete response letter, as in 2020, is the main way this fails.",
+  "provesIt": {
+   "event": "FDA action on the Viaskin Peanut BLA for ages 4 to 7 (approval would confirm the grade; a manufacturing-based rejection would move it to Contested)",
+   "date": "2027-09-29"
+  },
+  "_checkNote": "Kept both grades. Corrected text: Palforzia was withdrawn by its seller (ended 2026-07-31), exclusivity is an assumption, the peak is an own estimate, a rejection delays 'a year or more', and the failure mode is 'the main' risk, not 'the most likely'."
+ }
+}

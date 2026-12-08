@@ -1,0 +1,502 @@
+{
+ "id": "hypertrophic-cardiomyopathy",
+ "name": "Hypertrophic cardiomyopathy: cardiac myosin inhibitors",
+ "area": "Cardiovascular",
+ "definition": "Hypertrophic cardiomyopathy (HCM) is an inherited heart muscle disease with a thickened, hypercontractile left ventricle. It is obstructive (oHCM) when the thickened septum blocks blood leaving the heart, and non-obstructive (nHCM) when it does not; this record covers symptomatic adults, plus adolescents weighing 30 kg or more for mavacamten.",
+ "epidemiology": "HCM affects up to 1 in 500 people, and about 70% have outflow obstruction (Wikipedia; other sources give a lower share). The US patient count was not confirmed in this review (unverified). Myqorzo had been dispensed to more than 2,800 US patients by 30 Sep 2026.",
+ "standardOfCare": "Symptomatic oHCM patients start on generic beta-blockers, or verapamil or diltiazem if beta-blockers are not tolerated, with disopyramide as an add-on. Cardiac myosin inhibitors (Camzyos since April 2022, Myqorzo since Dec 2025) are used when symptoms persist, and septal myectomy or alcohol septal ablation is reserved for refractory cases. No drug is approved for nHCM, where patients receive the same generics off-label.",
+ "standardOfCareShort": "Beta-blockers, Camzyos, Myqorzo, disopyramide, septal reduction",
+ "marketSize": "Camzyos (Bristol Myers Squibb) sold $420M worldwide in Q3 2026, up 42%, about $1.7B annualised; the figure comes from secondary coverage and the US split of $299M is unverified. Myqorzo sold $44.5M in Q3 2026 ($74.6M over nine months), about $180M annualised, so the class runs near $1.9B a year.",
+ "unmetNeed": "nHCM, roughly 30% of patients or more, has no approved drug, and the only positive Phase 3 (aficamten ACACIA-HCM) shows a small benefit with more ejection fraction drops. In oHCM, both myosin inhibitors carry a heart failure boxed warning, echocardiogram monitoring and a REMS (Risk Evaluation and Mitigation Strategy), and neither has outcome data on mortality or hospitalisation.",
+ "drugs": [
+  {
+   "drug": "aficamten (oHCM)",
+   "brand": "Myqorzo",
+   "company": "Cytokinetics",
+   "ticker": "CYTK",
+   "tracked": true,
+   "trackedTicker": "CYTK",
+   "mechanism": "Selective allosteric cardiac myosin inhibitor that reduces active actin-myosin cross-bridges, lowering hypercontractility and the outflow tract gradient.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA approval announced 19 Dec 2025 for adults with symptomatic oHCM; US launch 27 Jan 2026; label expanded 16 Nov 2026 with MAPLE-HCM data. Also approved in the EU (Feb 2026), China, the UK and Canada (Oct 2026); EU, China and UK dates come from the company record.",
+   "dosing": "Oral tablet once daily; start 5 mg, increase by 5 mg every 2 to 8 weeks to a 20 mg maximum; echocardiogram 2 to 8 weeks after each dose change, then every 6 months (every 3 months if LVEF 50 to <55%).",
+   "keyTrial": "SEQUOIA-HCM: Phase 3, n=282, symptomatic oHCM, placebo-controlled, 24 weeks. MAPLE-HCM: Phase 3, n=175, oHCM, double-dummy versus metoprolol monotherapy, 24 weeks.",
+   "efficacy": "SEQUOIA-HCM: pVO2 (peak oxygen uptake) +1.7 mL/kg/min versus placebo (95% CI 1.0 to 2.4); KCCQ-CSS (Kansas City Cardiomyopathy Questionnaire clinical summary score) +7.3 points; Valsalva gradient -48.8 mmHg; NYHA (New York Heart Association) class improved in 58.5% versus 24.3%. MAPLE-HCM versus metoprolol: pVO2 +2.3 mL/kg/min (95% CI 1.5 to 3.1; p<0.001), NYHA improved in 51% versus 26%, KCCQ-CSS +6.3 points.",
+   "safety": "Boxed warning for heart failure from systolic dysfunction; REMS program; do not start if LVEF below 55%. LVEF below 50% in 4% versus 1% (SEQUOIA-HCM), none with clinical heart failure; hypertension 8% versus 2% (15% versus 3% against metoprolol). Contraindicated with rifampin; dose cuts with fluconazole, voriconazole and fluvoxamine; the label gives no adverse-event discontinuation rate.",
+   "differentiation": "Faster titration, one contraindication (rifampin), and the only myosin inhibitor label that includes head-to-head data against a beta-blocker, though the label calls the clinical meaning of the pVO2 result unclear.",
+   "annualSalesUSDm": 178,
+   "salesYear": "Q3 2026 annualised ($44.5M x 4; $74.6M over nine months)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd778507-1274-4d1a-a659-5431d55c543a"
+  },
+  {
+   "drug": "aficamten (nHCM)",
+   "brand": "Myqorzo",
+   "company": "Cytokinetics",
+   "ticker": "CYTK",
+   "tracked": true,
+   "trackedTicker": "CYTK",
+   "mechanism": "Selective allosteric cardiac myosin inhibitor that reduces hypercontractility and improves diastolic relaxation.",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "ACACIA-HCM met both primary endpoints (topline 5 May 2026; NEJM 28 Aug 2026). The company guides to an sNDA (supplemental New Drug Application) in Q4 2026, reiterated on 9 Nov 2026, but no filing was announced through 24 Nov 2026; EU Type II variation early 2027; FDA decision estimated H2 2027.",
+   "dosing": "Oral tablet once daily, same titration and echocardiogram schedule as the oHCM label.",
+   "keyTrial": "ACACIA-HCM: Phase 3, n=517 randomised and treated outside Japan (258 aficamten, 259 placebo), symptomatic nHCM, 1:1, double-blind, primary analysis at 36 weeks.",
+   "efficacy": "KCCQ-CSS +11.4 versus +8.4 points (difference 3.0; 95% CI 0.5 to 5.5; p=0.02); pVO2 +0.67 mL/kg/min versus placebo (95% CI 0.22 to 1.11; p=0.003). NT-proBNP fell 57% relative to placebo and NYHA improved in 41.9% versus 27.8% (company figures, not in the NEJM abstract); benefit faded within four weeks of withdrawal (company).",
+   "safety": "LVEF below 50% in 10.5% versus 0.8% (reversible); serious adverse events 20.2% versus 14.7%. Heart failure serious adverse events 12 versus 3 (all before week 12) and discontinuation for adverse events 7.0% versus 1.9% are company figures not in the NEJM abstract.",
+   "differentiation": "The only myosin inhibitor with a positive controlled Phase 3 in nHCM, though the effect size is small.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed in nHCM",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42663312/"
+  },
+  {
+   "drug": "mavacamten (oHCM)",
+   "brand": "Camzyos",
+   "company": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "First-in-class selective allosteric cardiac myosin inhibitor.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA approved April 2022; label extended in Sep 2026 to adolescents weighing 30 kg or more (SCOUT-HCM, n=44, ages 12 to <18). Label last updated 30 Sep 2026.",
+   "dosing": "Oral capsule once daily; start 5 mg, steps of 2.5, 5, 10 or 15 mg to a 15 mg maximum; LVEF and Valsalva gradient guide titration; dose cuts with CYP2C19 or CYP3A4 inhibitors.",
+   "keyTrial": "EXPLORER-HCM: Phase 3, n=251, symptomatic oHCM (NYHA II/III, LVEF 55% or higher), placebo-controlled, 30 weeks. VALOR-HCM: n=112, 16 weeks, patients referred for septal reduction.",
+   "efficacy": "EXPLORER-HCM: composite responder 37% versus 17% (p=0.0005); pVO2 +1.4 versus -0.1 mL/kg/min (difference 1.4; 95% CI 0.6 to 2.1); post-exercise gradient -47 versus -10 mmHg; KCCQ-CSS +14 versus +4 points (difference 9); NYHA improved in 65% versus 31%. VALOR-HCM: about 18% versus 77% met septal reduction criteria or had the procedure at 16 weeks (unverified, from memory).",
+   "safety": "Boxed warning for heart failure; REMS program; starting with LVEF below 55% not recommended. LVEF below 50% in 6% versus 2%, all reversible; dizziness 27% versus 18%; syncope 6% versus 2%; syncope was the only reaction leading to discontinuation (0.8%). Contraindicated with strong CYP2C19 inhibitors and moderate to strong CYP2C19 or CYP3A4 inducers.",
+   "differentiation": "A head start of about 3.7 years, the leading share and the only label that includes adolescents.",
+   "annualSalesUSDm": 1680,
+   "salesYear": "Q3 2026 annualised ($420M x 4, up 42% year on year; secondary source)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=669c936b-3ee6-4e36-8a22-79dd11b1255b"
+  },
+  {
+   "drug": "mavacamten (nHCM)",
+   "brand": "Camzyos",
+   "company": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Cardiac myosin inhibitor (as above).",
+   "modality": "Small molecule",
+   "status": "Discontinued",
+   "statusDetail": "ODYSSEY-HCM missed both primary endpoints (NEJM 2025) and was terminated for lack of efficacy; a new Phase 3, SOLSTICE-HCM (n=500, pVO2 and KCCQ-CSS at week 48), is not yet recruiting with an estimated start of 29 Dec 2026 and primary completion Jul 2029.",
+   "dosing": "Oral once daily, 5 mg titrated to a 15 mg maximum by LVEF.",
+   "keyTrial": "ODYSSEY-HCM: Phase 3, n=580 (289 mavacamten, 291 placebo), symptomatic nHCM, 48 weeks.",
+   "efficacy": "pVO2 +0.47 mL/kg/min versus placebo (95% CI -0.03 to 0.98; p=0.07); KCCQ-CSS +2.7 points (95% CI -0.1 to 5.6; p=0.06). In an echocardiography substudy, wall thickness fell 2.1 mm and E/e' (a diastolic filling measure) fell 1.3 versus placebo.",
+   "safety": "LVEF below 50% in 21.5% versus 1.7% (substudy), recovering after interruption; the registry lists 12 versus 5 adverse-event discontinuations in the treatment period.",
+   "differentiation": "The failed nHCM Phase 3 sets the read-across: a similar effect size to ACACIA-HCM, but just short of significance.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed in nHCM",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/40888717/"
+  },
+  {
+   "drug": "EDG-7500",
+   "brand": "",
+   "company": "Edgewise Therapeutics",
+   "ticker": "EWTX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral cardiac sarcomere modulator acting through the regulatory light chain, intended to cut hypercontractility and improve relaxation without echocardiogram-guided dosing.",
+   "modality": "Small molecule",
+   "status": "Phase 2",
+   "statusDetail": "End-of-Phase 2 FDA meeting reported 5 Nov 2026; Phase 3 STRATUS-HCM (about 600 patients) expected to start Q4 2026.",
+   "dosing": "Oral, daily; Phase 3 starts at 50 mg and escalates to 100 mg then 150 mg at 4-week steps, with no echocardiogram-guided titration.",
+   "keyTrial": "CIRRUS-HCM Part D: Phase 2, open-label, 12 weeks, n=53 (20 oHCM, 33 nHCM), no placebo arm.",
+   "efficacy": "oHCM: KCCQ-OSS (overall summary score) +24 points, 70% improved by at least one NYHA class, 74% reached NT-proBNP normalisation or a 50% fall. nHCM: KCCQ-OSS +13 points, NT-proBNP about -65%, 64% improved by at least one NYHA class (company release of 16 Jun 2026; no mean gradient number given).",
+   "safety": "No LVEF below 50% reported; mostly mild to moderate adverse events; 2 new atrial fibrillation cases (3.8%), judged unrelated by investigators; discontinuations not reported.",
+   "differentiation": "Potential myosin-class competitor with no echocardiogram-guided titration, but only open-label Phase 2 data.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/EWTX/edgewise-therapeutics-announces-productive-end-of-phase-2-meeting-kmv09c21frhk.html"
+  },
+  {
+   "drug": "BHB-1893 (HRS-1893)",
+   "brand": "",
+   "company": "Braveheart Bio (licensed from Shandong Suncadia)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Cardiac myosin inhibitor.",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "LIONHEART-HCM (oHCM) started 2 Sep 2026, primary completion Oct 2028; NOBLEHEART-HCM (nHCM, n=600) not yet recruiting, estimated start Dec 2026, primary completion Dec 2029. A separate China-only Phase 3 (n=228, Shandong Suncadia) has passed primary completion.",
+   "dosing": "Oral tablet twice daily in the Phase 3 designs (ClinicalTrials.gov); doses not listed.",
+   "keyTrial": "LIONHEART-HCM: Phase 3, n=210, symptomatic oHCM, double-blind versus metoprolol, 24-week pVO2 primary endpoint.",
+   "efficacy": "No efficacy data retrieved in this review (unverified).",
+   "safety": "No safety data retrieved in this review (unverified).",
+   "differentiation": "Copies the MAPLE-HCM design against metoprolol but enters at least three years behind Myqorzo and dosed twice daily.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07755904"
+  },
+  {
+   "drug": "sotagliflozin",
+   "brand": "Inpefa",
+   "company": "Lexicon Pharmaceuticals",
+   "ticker": "LXRX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Dual SGLT1 and SGLT2 inhibitor; not a myosin inhibitor.",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "SONATA-HCM enrolled 542 patients; topline expected Q1 2027. Approved for heart failure, not HCM.",
+   "dosing": "Oral 400 mg once daily (two 200 mg tablets) in SONATA-HCM.",
+   "keyTrial": "SONATA-HCM: Phase 3, n=542 (440 nHCM, 102 oHCM), double-blind, placebo-controlled, primary endpoint KCCQ-CSS change at week 26.",
+   "efficacy": "No HCM efficacy data yet.",
+   "safety": "No HCM safety data yet; no LVEF reduction expected from the mechanism (inference).",
+   "differentiation": "The largest non-myosin Phase 3 in HCM, covering both oHCM and nHCM; an empagliflozin Phase 3 (n=250, Warsaw) also exists.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed in HCM (Lexicon total Q3 2026 revenue $11.25M)",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06481891"
+  },
+  {
+   "drug": "ninerafaxstat",
+   "brand": "",
+   "company": "Imbria Pharmaceuticals",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Cardiac metabolic modulator, not a myosin inhibitor.",
+   "modality": "Small molecule",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 in symptomatic nHCM (n=165, recruiting); primary completion estimated Dec 2026.",
+   "dosing": "Oral 200 mg modified-release tablet twice daily.",
+   "keyTrial": "NCT07023614: Phase 2, n=165, symptomatic nHCM, placebo-controlled, primary endpoint KCCQ-CSS change at week 12.",
+   "efficacy": "No data retrieved in this review (unverified).",
+   "safety": "No data retrieved in this review (unverified).",
+   "differentiation": "A non-myosin approach to nHCM that avoids the ejection fraction risk, if it works.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07023614"
+  },
+  {
+   "drug": "metoprolol",
+   "brand": "Lopressor, Toprol-XL (generic)",
+   "company": "Generic",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Beta-1 adrenergic blocker that slows heart rate and reduces the dynamic gradient.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Generic; used off-label as guideline first-line therapy for oHCM (no HCM-specific label).",
+   "dosing": "Oral once daily; 50 mg start, 50 mg steps to 200 mg in MAPLE-HCM.",
+   "keyTrial": "MAPLE-HCM comparator arm: n=87, 24 weeks, oHCM.",
+   "efficacy": "MAPLE-HCM: pVO2 -1.2 mL/kg/min (95% CI -1.7 to -0.8); Valsalva gradient -5 mmHg; KCCQ-CSS +8.9 points; NYHA improved in 26%.",
+   "safety": "No boxed warning for HCM; the MAPLE-HCM abstract calls adverse events similar between arms and gives no counts; dizziness as the most common event is unverified.",
+   "differentiation": "Cheap and familiar, but pVO2 fell 1.2 mL/kg/min on it in MAPLE-HCM, and the label notes it blunts heart rate response on exercise testing.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not split by indication",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/40888697/"
+  },
+  {
+   "drug": "disopyramide",
+   "brand": "Norpace (generic)",
+   "company": "Generic",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Class IA antiarrhythmic with negative inotropy, used to lower the outflow gradient.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Generic; used off-label as an add-on in oHCM when beta-blockers or calcium channel blockers are not enough (Wikipedia).",
+   "dosing": "Oral, two to four times daily by formulation (unverified).",
+   "keyTrial": "No randomised Phase 3 retrieved; evidence is from observational series (unverified).",
+   "efficacy": "Gradient reduction in observational series; no controlled pVO2 or KCCQ data retrieved (unverified).",
+   "safety": "Anticholinergic effects (dry mouth, urinary retention) and QT prolongation, so ECG monitoring is used (unverified).",
+   "differentiation": "Low-cost fallback when beta-blockers fail, used before or alongside myosin inhibitors.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not split by indication",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hypertrophic_cardiomyopathy"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted change in peak oxygen uptake (pVO2) at the primary endpoint",
+   "unit": "mL/kg/min",
+   "higherIsBetter": true,
+   "caveat": "Different populations (oHCM versus nHCM) and follow-up (24 to 48 weeks), so the oHCM and nHCM pairs are not directly comparable. MAPLE-HCM (aficamten +2.3 versus metoprolol) is left out because its comparator is active.",
+   "values": [
+    {
+     "drug": "aficamten (oHCM)",
+     "value": 1.7,
+     "note": "SEQUOIA-HCM, 24 weeks, versus placebo, p<0.0001"
+    },
+    {
+     "drug": "mavacamten (oHCM)",
+     "value": 1.4,
+     "note": "EXPLORER-HCM, 30 weeks, +1.4 versus -0.1 (label), versus placebo"
+    },
+    {
+     "drug": "aficamten (nHCM)",
+     "value": 0.67,
+     "note": "ACACIA-HCM, 36 weeks, versus placebo, p=0.003"
+    },
+    {
+     "drug": "mavacamten (nHCM)",
+     "value": 0.47,
+     "note": "ODYSSEY-HCM, 48 weeks, versus placebo, p=0.07 (missed)"
+    }
+   ]
+  },
+  {
+   "name": "Patients with LVEF below 50% on treatment",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Different follow-up lengths (24 to 48 weeks), titration rules and echocardiogram schedules; rates are on-drug percentages, with placebo rates of 0.8% to 2% in each trial. Open-label EDG-7500 data are left out because they have no control arm.",
+   "values": [
+    {
+     "drug": "aficamten (oHCM)",
+     "value": 4,
+     "note": "SEQUOIA-HCM label, 24 weeks (placebo 1%)"
+    },
+    {
+     "drug": "mavacamten (oHCM)",
+     "value": 6,
+     "note": "EXPLORER-HCM label, 30 weeks (placebo 2%)"
+    },
+    {
+     "drug": "aficamten (nHCM)",
+     "value": 10.5,
+     "note": "ACACIA-HCM, 36 weeks (placebo 0.8%)"
+    },
+    {
+     "drug": "mavacamten (nHCM)",
+     "value": 21.5,
+     "note": "ODYSSEY-HCM echocardiography substudy, 48 weeks (placebo 1.7%)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "CYTK",
+   "assetId": "aficamten-ohcm",
+   "drug": "aficamten",
+   "verdict": "Differentiated",
+   "summary": "Myqorzo looks similar to Camzyos on cross-trial efficacy and has a titration, interaction and comparator-data edge, but it is a distant second in sales ($44.5M versus $420M in Q3 2026). Its label is the only one with head-to-head data against a beta-blocker, though the label itself flags the interpretation limit.",
+   "efficacyVs": "SEQUOIA-HCM pVO2 +1.7 versus EXPLORER-HCM +1.4 mL/kg/min, but Camzyos shows a larger KCCQ gain (9 versus 7.3 points); gradient measures differ (Valsalva versus post-exercise), so they are not compared. MAPLE-HCM beat metoprolol on pVO2 by 2.3 mL/kg/min, though the label calls the clinical meaning unclear because metoprolol blunts heart rate; there is no head-to-head against Camzyos.",
+   "safetyVs": "LVEF below 50% in 4% versus 6% for Camzyos, with no clinical heart failure in SEQUOIA-HCM; both carry a heart failure boxed warning and REMS. Hypertension (8% versus 2%) is the main extra signal.",
+   "convenienceVs": "Titration steps every 2 to 8 weeks to 20 mg, rifampin as the only contraindication, and echocardiograms every 6 months once stable; Camzyos has CYP2C19 and CYP3A4 contraindications and a 15 mg ceiling.",
+   "timingAndCommercial": "Launched 27 Jan 2026, about 3.7 years after Camzyos; nearly 1,100 prescribers and over 2,800 patients dispensed by 30 Sep 2026. The company says it holds about 45% of new-to-brand prescriptions (company claim from the company record, not in the Q3 release). Camzyos gained an adolescent label in Sep 2026; Bayer (Japan) and Sanofi (China) are partners.",
+   "whatWouldChangeView": "A fourth-quarter 2026 sales step-up beyond $44.5M or CEDAR-HCM adolescent data in early 2027 would strengthen it; a REMS or label restriction, or a head-to-head loss to Camzyos, would weaken it."
+  },
+  {
+   "ticker": "CYTK",
+   "assetId": "aficamten-nhcm",
+   "drug": "aficamten",
+   "verdict": "Differentiated",
+   "summary": "ACACIA-HCM is the first Phase 3 to meet both primary endpoints in nHCM, which gives Myqorzo a defined niche with no approved competitor. The benefit is small and the ejection fraction and heart failure cost is higher than in oHCM, so the filing outcome is uncertain.",
+   "efficacyVs": "KCCQ-CSS +3.0 points and pVO2 +0.67 mL/kg/min versus placebo, against mavacamten's +2.7 (p=0.06) and +0.47 (p=0.07) in ODYSSEY-HCM; the results are close in size and differ mainly in statistical significance, and the 3-point KCCQ gap is below the 5-point change often cited as meaningful. EDG-7500's open-label KCCQ gains of +13 to +24 points are not comparable without placebo.",
+   "safetyVs": "LVEF below 50% in 10.5% (mavacamten 21.5% in ODYSSEY-HCM), heart failure serious adverse events 12 versus 3 and 7.0% versus 1.9% stopping for adverse events (company figures). The FDA's view of the early heart failure imbalance is unknown.",
+   "convenienceVs": "Same once-daily oral dosing and echocardiogram schedule as oHCM; EDG-7500 aims to drop echocardiogram-guided titration in Phase 3.",
+   "timingAndCommercial": "sNDA guided for Q4 2026 (not confirmed by 24 Nov 2026), FDA decision estimated H2 2027. Mavacamten's SOLSTICE-HCM completes Jul 2029 and BHB-1893's nHCM trial Dec 2029, so a class lead is likely; EDG-7500 (Phase 3 start Q4 2026) and sotagliflozin (topline Q1 2027) are the nearer threats.",
+   "whatWouldChangeView": "Confirmation of the sNDA and an FDA review without an advisory committee would lift the view; a complete response citing the heart failure imbalance, positive SONATA-HCM, or a strong EDG-7500 controlled readout would cut it."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-29",
+   "dateLabel": "Dec 2026 (estimated trial start)",
+   "company": "Bristol Myers Squibb",
+   "drug": "mavacamten (nHCM)",
+   "event": "Estimated start of SOLSTICE-HCM Phase 3 (n=500; pVO2 and KCCQ-CSS at week 48) in nHCM; primary completion Jul 2029.",
+   "whyItMatters": "Shows whether Bristol retries nHCM; a 2029 readout leaves aficamten uncontested in nHCM for about two years."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Dec 2026 (estimated trial start)",
+   "company": "Braveheart Bio",
+   "drug": "BHB-1893 (HRS-1893)",
+   "event": "Estimated start of NOBLEHEART-HCM Phase 3 in nHCM (n=600, KCCQ-CSS and pVO2 at week 36); primary completion Dec 2029.",
+   "whyItMatters": "Confirms a third myosin inhibitor competing in nHCM from 2030 at the earliest."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Q4 2026 (company guidance)",
+   "company": "Edgewise Therapeutics",
+   "drug": "EDG-7500",
+   "event": "Initiation of the STRATUS-HCM Phase 3 programme (about 600 patients, 2:1 versus placebo, pVO2 primary at 24 weeks).",
+   "whyItMatters": "Starts the clock on a competitor with no echocardiogram-guided titration; interim data could expand the trial."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Dec 2026 (primary completion)",
+   "company": "Imbria Pharmaceuticals",
+   "drug": "ninerafaxstat",
+   "event": "Estimated primary completion of the Phase 2 trial in symptomatic nHCM (n=165; KCCQ-CSS at week 12); the company has not guided to a topline date.",
+   "whyItMatters": "A positive non-myosin result would offer nHCM patients an option without the ejection fraction risk."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Dec 2026 (primary completion)",
+   "company": "Oregon Health and Science University",
+   "drug": "aficamten (oHCM)",
+   "event": "Estimated primary completion of the Phase 4 study of switching patients from mavacamten to aficamten (n=40).",
+   "whyItMatters": "Early evidence on switch behaviour between the two myosin inhibitors, relevant to Myqorzo share gains."
+  },
+  {
+   "date": "2027-02-04",
+   "dateLabel": "Early Feb 2027 (estimated)",
+   "company": "Bristol Myers Squibb",
+   "drug": "mavacamten (oHCM)",
+   "event": "Fourth-quarter and full-year 2026 results with Camzyos sales (Q3 2026 was $420M, up 42%, below the Zacks consensus of $444M).",
+   "whyItMatters": "Shows how much growth Camzyos holds as Myqorzo scales; the date is an estimate."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027 (company guidance)",
+   "company": "Lexicon Pharmaceuticals",
+   "drug": "sotagliflozin",
+   "event": "SONATA-HCM Phase 3 topline (n=542; 440 nHCM, 102 oHCM; KCCQ-CSS at week 26).",
+   "whyItMatters": "A win would give nHCM an oral non-myosin option before any myosin competitor besides aficamten files; a miss removes one threat."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CAMZYOS prescribing information (DailyMed)",
+   "date": "2026.09.30",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=669c936b-3ee6-4e36-8a22-79dd11b1255b"
+  },
+  {
+   "name": "MYQORZO prescribing information (DailyMed)",
+   "date": "2026.11.23",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd778507-1274-4d1a-a659-5431d55c543a"
+  },
+  {
+   "name": "Aficamten for Symptomatic Nonobstructive HCM, ACACIA-HCM (NEJM, PubMed)",
+   "date": "2026.08.28",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42663312/"
+  },
+  {
+   "name": "Aficamten or Metoprolol Monotherapy for oHCM, MAPLE-HCM (NEJM, PubMed)",
+   "date": "2025.08.30",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40888697/"
+  },
+  {
+   "name": "Mavacamten in Symptomatic Nonobstructive HCM, ODYSSEY-HCM (NEJM, PubMed)",
+   "date": "2025.08.30",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40888717/"
+  },
+  {
+   "name": "ODYSSEY-HCM echocardiography substudy, LVEF below 50% rates (JACC, PubMed)",
+   "date": "2025.10.20",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40864019/"
+  },
+  {
+   "name": "Mavacamten for symptomatic obstructive HCM, EXPLORER-HCM (Lancet, PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32871100/"
+  },
+  {
+   "name": "ClinicalTrials.gov: ODYSSEY-HCM (NCT05582395), terminated, results posted 2026.08.20",
+   "date": "2026.08.20",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05582395"
+  },
+  {
+   "name": "Cytokinetics press release index (Q3 results, label update, sNDA guidance)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/CYTK/"
+  },
+  {
+   "name": "Cytokinetics Q3 2026 results",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/CYTK/cytokinetics-reports-third-quarter-2026-financial-results-and-jbjx3g79pjxa.html"
+  },
+  {
+   "name": "Edgewise: end-of-Phase 2 meeting for EDG-7500",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/EWTX/edgewise-therapeutics-announces-productive-end-of-phase-2-meeting-kmv09c21frhk.html"
+  },
+  {
+   "name": "Edgewise: positive top-line CIRRUS-HCM 12-week data",
+   "date": "2026.06.16",
+   "url": "https://www.biospace.com/press-releases/edgewise-therapeutics-announces-positive-top-line-data-from-12-week-phase-2-cirrus-hcm-trial-with-edg-7500-in-obstructive-and-nonobstructive-hypertrophic-cardiomyopathy-hcm"
+  },
+  {
+   "name": "Lexicon news index (Q3 2026 results and SONATA-HCM update)",
+   "date": "2026.11.23",
+   "url": "https://www.stocktitan.net/news/LXRX/"
+  },
+  {
+   "name": "Bristol Myers Squibb news index (SCOUT-HCM 56-week data; Q3 2026 results headline)",
+   "date": "2026.11.06",
+   "url": "https://www.stocktitan.net/news/BMY/"
+  },
+  {
+   "name": "Bristol Myers Squibb Q3 2026 earnings summary (Zacks; Camzyos $420M seen only in a search-result summary, page not opened)",
+   "date": "2026.10.29",
+   "url": "https://www.zacks.com/stock/news/3018802/bmy-q3-earnings-tops-estimates-higher-charges-weigh-on-outlook"
+  },
+  {
+   "name": "ClinicalTrials.gov: BHB-1893 versus metoprolol (LIONHEART-HCM, NCT07755904)",
+   "date": "2026.11.10",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07755904"
+  },
+  {
+   "name": "ClinicalTrials.gov: BHB-1893 versus placebo in nHCM (NOBLEHEART-HCM, NCT07946107)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07946107"
+  },
+  {
+   "name": "ClinicalTrials.gov: SOLSTICE-HCM (NCT07940777)",
+   "date": "2026.11.17",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07940777"
+  },
+  {
+   "name": "ClinicalTrials.gov: SONATA-HCM (NCT06481891)",
+   "date": "2026.08.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06481891"
+  },
+  {
+   "name": "ClinicalTrials.gov: ninerafaxstat in nHCM (NCT07023614)",
+   "date": "2026.10.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07023614"
+  },
+  {
+   "name": "ClinicalTrials.gov: HRS-1893 China Phase 3 (NCT07021976)",
+   "date": "2026.08.24",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07021976"
+  },
+  {
+   "name": "ClinicalTrials.gov: mavacamten to aficamten transition, Phase 4 (NCT07600177)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07600177"
+  },
+  {
+   "name": "Wikipedia: Mavacamten",
+   "url": "https://en.wikipedia.org/wiki/Mavacamten"
+  },
+  {
+   "name": "Wikipedia: Aficamten",
+   "url": "https://en.wikipedia.org/wiki/Aficamten"
+  },
+  {
+   "name": "Wikipedia: Hypertrophic cardiomyopathy",
+   "url": "https://en.wikipedia.org/wiki/Hypertrophic_cardiomyopathy"
+  }
+ ],
+ "researchNotes": "Verified this session: Myqorzo and Camzyos label figures (boxed warnings, dosing, contraindications, SEQUOIA-HCM, MAPLE-HCM and EXPLORER-HCM safety and efficacy), the ACACIA-HCM, MAPLE-HCM, ODYSSEY-HCM and EXPLORER-HCM abstracts, ODYSSEY LVEF below 50% rates (substudy abstract), Myqorzo Q3 sales and patient counts, and all trial dates from ClinicalTrials.gov. Not confirmed: Camzyos Q3 2026 sales of $420M (up 42%) rests on a search-result summary of Zacks because the BMS release text and Zacks page could not be opened, and the $299M US split (from the company record) and Camzyos full-year 2025 sales were not found. ACACIA-HCM NT-proBNP, NYHA, heart failure events and discontinuation rates, the 45% new-to-brand share, and the EU, China and UK approval dates come from the company record or company releases, not from primary pages opened here. VALOR-HCM rates, disopyramide details, the US HCM patient count and the efficacy and safety of BHB-1893 and ninerafaxstat are unverified. Cross-trial comparisons are caveated: trials differ in duration (24 to 48 weeks), titration and endpoints, and MAPLE-HCM's comparator is metoprolol. Left out: gene therapies (TN-201, RP-A501, LX2006), the empagliflozin Phase 3 (Warsaw, n=250), RASopathy trametinib studies, the China-only HRS-1893 Phase 3 outcome (not reported), and septal reduction (context only).",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": false,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "ninerafaxstat",
+    "company": "Imbria Pharmaceuticals",
+    "stage": "Phase 2 (IMPROVE-HCM, NCT04826185, completed; nHCM follow-on NCT07023614 still recruiting)",
+    "why": "Randomized placebo-controlled (n=67, 12 weeks) but peak VO2 reported only as no significant difference (p=0.9), no placebo-adjusted mL/kg/min value; no LVEF<50% rate given"
+   },
+   {
+    "drug": "EDG-7500",
+    "company": "Edgewise Therapeutics",
+    "stage": "Phase 2 (CIRRUS-HCM, NCT06347159), Phase 3 STRATUS-HCM due Q4 2026",
+    "why": "Open-label, no placebo arm, so no placebo-adjusted pVO2; ESC 2026 top-line figures were not on any page opened, and the pages state only that there were no clinically meaningful LVEF declines"
+   }
+  ],
+  "dropped": [],
+  "notes": "I listed all HCM Phase 2 records on ClinicalTrials.gov (first 40 of more than one page), checked PubMed for 2026 HCM Phase 2 reports, opened Edgewise press pages, and used one web search. No unapproved Phase 2 drug has a reported placebo-adjusted pVO2 in mL/kg/min or an on-treatment LVEF<50% rate on a page I opened, so additions and valuesForExisting are empty and no newMetric is needed because the class metrics already carry drug-to-beat values (mavacamten 1.4 and 6%). HRS-1893 (Shandong Suncadia/Braveheart, already in the table) has completed randomized placebo-controlled nHCM Phase 2 (NCT06816251, n=84, primary endpoints AEs and LVEF<50%, pVO2 secondary) and a single-arm oHCM Phase 2 (NCT06516068, n=42), but neither has posted results or a publication, so no values can be filed. Edgewise ESC 2026 CIRRUS-HCM numbers and full-text Chinese or conference data were not reachable; MYK-224 (terminated) was excluded as discontinued."
+ }
+}

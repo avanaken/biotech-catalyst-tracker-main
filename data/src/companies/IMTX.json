@@ -1,0 +1,555 @@
+{
+ "ticker": "IMTX",
+ "name": "Immatics N.V.",
+ "exchange": "Nasdaq",
+ "hq": "Tübingen, Germany (US site near Houston, Texas)",
+ "website": "https://www.immatics.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The Q3 2026 release (2026-11-10), the EDGAR submissions index (latest filing 2026-11-20: Form 4, Form 144 on 11-19, Schedule 13G and 13G/A filings 11-13 to 11-16, 6-Ks on 10-23, 10-26 and 11-10) and the Finviz headline list show no deal. A Barron's headline of 2026-09-04 groups Immatics with stocks seeing activist investor action; Barron's could not be fetched and the 13D/A of 2026-08-27 was not opened, so the activist claim is unverified.",
+ "profile": "clinical_stage",
+ "oneLiner": "German-American clinical-stage biotech developing PRAME-directed T-cell receptor cell therapies and bispecifics for solid tumors, led by anzu-cel in a Phase 3 melanoma trial.",
+ "whyOnList": "Screens cheap on headline measures: cash of $536M is about half the $1.06bn market cap and the $16 mean sell-side target is 2.3x the $6.96 price, though our model value is below the price. The stock turns on the SUPRAME Phase 3 progression-free survival (PFS) topline guided for 1H 2027, then a Biologics License Application (BLA) in 2027. A win would de-risk a mid-2028 launch; a miss would leave little beyond cash.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Cell therapy",
+  "Solid tumors"
+ ],
+ "market": {
+  "price": 6.96,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1059.8,
+  "sharesBasicM": 152.27,
+  "sharesDilutedM": 159.1,
+  "sharesNote": "Basic 152.27M ordinary shares (stockanalysis.com and Finviz, Nov 2026). Cross-checks: 136,689,977 shares at 2026-06-30 plus 15,535,100 issued on 2026-08-26 (12,945,916 base plus 2,589,184 underwriter option, exercised in full) gives 152.23M; Q3 share capital of EUR 1,523k at EUR 0.01 par implies 152.3M. Ordinary shares, not ADSs; Immatics files 6-Ks and a 20-F, not a 10-Q. Diluted adds 4.315M pre-funded warrants ($0.001 strike, issued 2026-08-26), about 1.1M net shares from in-the-money options (estimate: 15.2M service options at a weighted average strike of $9.39; strike mix not disclosed, so I assumed about 4M options near $5) and 1.37M restricted share units. Performance share units (3.58M, $10.04 weighted average strike) are excluded as out of the money.",
+  "cashUSDm": 536.3,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings. Lease liabilities of EUR 13.95M (about $15.8M) are excluded from debt (stockanalysis.com shows them as total debt). Warrant liabilities of EUR 33.4M are the pre-funded warrants, counted in diluted shares instead of debt. Cash figure is cash and equivalents (EUR 276.6M) plus other financial assets (EUR 195.7M) = EUR 472.3M, or $536.3M as reported at 1 EUR = 1.1355 USD. It already includes the Aug 2026 offering (net $161.1M) and ATM sales (about $25M gross in 9M 2026), and no financing since 30 Sep 2026 was found, so nothing is added.",
+  "quarterlyOpexUSDm": 97.7,
+  "runwayGuidance": "\"cash reach now projected into Q4 2028\" (Q3 2026 release, 2026-11-10)",
+  "ltmRevenueUSDm": 49.3,
+  "consensusPriceTargetUSD": 16.03,
+  "analystRatingSummary": "9 Strong Buy, 0 Hold, 0 Sell; mean target $16.03 (median $15, range $12.20 to $21.00) per stockanalysis.com, 27 Nov 2026. Finviz counts 12 Buy and a mean of $16.18. Recent cuts: Mizuho $25 to $21 (Oct 29), BofA $17 to $14 (Nov 13)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "No royalty interests, listed stakes or vouchers. The Moderna collaboration (mRNA-encoded TCER, database programs) paid small milestones (EUR 4.3M in Dec 2025, EUR 0.5M in Jun 2026, EUR 1.1M in Jul 2026) and no royalties yet; remaining milestone and royalty terms were not retrievable, so no value is added. Deferred revenue of EUR 22.0M is not a cash asset.",
+ "thesis": {
+  "bull": [
+   "SUPRAME beats investigator's choice on blinded-review PFS, repeating the Phase 1b signal (cutaneous subset: 50% confirmed response rate, n=14; all melanoma: 56% confirmed response, 14.6-month median duration of response), which would support a mid-2028 launch with RMAT and orphan status.",
+   "Cash of $536M (about $3.4 per diluted share) covers the pivotal readout, BLA and first launch phase into Q4 2028 on management's guidance.",
+   "A positive Phase 3 would validate PRAME as a target across IMA203CD8 (55% confirmed response in gynecologic cancers, n=20) and IMA402 (32% in PRAME-high tumors), opening a multi-tumor franchise.",
+   "Post-PD-1 melanoma is a proven cell therapy market: Amtagvi sold about $102M in the US in Q3 2026 alone, and a randomized TIL trial against ipilimumab has already read out positive on PFS."
+  ],
+  "bear": [
+   "Aggregate PFS events are accruing more slowly than modeled, so the company replaced the interim and final analyses with one final PFS analysis on fewer events, and the BLA guidance moved from 1H 2027 to 'in 2027' with no launch date.",
+   "The control arm allows lifileucel (Amtagvi) and nivolumab plus relatlimab, so the Phase 3 hazard ratio may be smaller than single-arm Phase 1b data imply (cutaneous subset is only 14 patients).",
+   "Anzu-cel is restricted to HLA-A*02:01 patients and needs lymphodepletion and individual manufacturing, limiting the eligible pool and launch margin; RP1 (Tudriqev) was approved in Aug 2026 and competes for the same post-PD-1 patients.",
+   "Operating expenses are rising (Q3 $97.7M versus $68.0M a year earlier), and a raise of $200M or more is likely after the readout, diluting holders at today's price."
+  ],
+  "keyDebate": "Will SUPRAME show a clear PFS win over a control arm that can include Amtagvi and Opdualag, and is slow aggregate event accrual a sign of a smaller effect or of a better-performing treatment arm?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Year-end 2026",
+   "certainty": "guided",
+   "event": "SUPRAME required randomizations complete for the final PFS analysis (total enrollment about 450, including about 90 added for overall survival power)",
+   "assetId": "anzu-cel-cutaneous-melanoma",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Company confirms required randomizations complete by year-end with the PFS topline still guided to 1H 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_2.htm"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-01-14",
+   "dateLabel": "11-14 Jan 2027",
+   "certainty": "fixed",
+   "event": "J.P. Morgan Healthcare Conference (San Francisco, 11-14 Jan 2027, listed in the Q3 release; Immatics presentation date not confirmed); 2027 guidance update",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Reiterates topline in 1H 2027 and gives a firmer BLA month.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_2.htm"
+  },
+  {
+   "date": "2027-03-10",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mar 2027",
+   "certainty": "estimated",
+   "event": "FY2026 results (FY2025 results came on 2026-03-05); cash runway and BLA timing update",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Runway still guided to Q4 2028 or later and BLA still in 2027.",
+   "sourceUrl": "https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Start of pediatric Phase 1/2 investigator-initiated trial of IMA203CD8 in PRAME-positive cancers",
+   "assetId": "ima203cd8-gynecologic-cancers",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patient dosed in 1H 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_2.htm"
+  },
+  {
+   "date": "2027-05-12",
+   "windowEnd": "2027-05-31",
+   "dateLabel": "May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results (Q1 2026 came on 2026-05-12); runway and topline timing update",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Topline still guided to 1H 2027 and runway unchanged.",
+   "sourceUrl": "https://www.stocktitan.net/news/IMTX/immatics-announces-first-quarter-2026-financial-results-and-business-rs8vbrthdkfm.html"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "SUPRAME final PFS topline (blinded independent review): anzu-cel vs investigator's choice. Company guides 1H 2027; mid-May is my estimate within that window",
+   "assetId": "anzu-cel-cutaneous-melanoma",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 58,
+   "winLooksLike": "Statistically significant PFS win with hazard ratio near or below 0.6 and no adverse overall survival trend.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_2.htm"
+  },
+  {
+   "date": "2027-07-02",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "First data from IMA402 plus IMA401 combination in squamous NSCLC (guided 'in 2027'); IMA402 combination data with checkpoint inhibitors",
+   "assetId": "ima402-prame-solid-tumors",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "Confirmed response rate above 30% in PRAME-high or squamous NSCLC with low-grade cytokine release only.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_2.htm"
+  },
+  {
+   "date": "2027-08-12",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results (Q2 2026 came on 2026-08-18); cash and BLA preparation update, possible financing after topline",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "BLA on track for 2027 and runway into Q4 2028 or beyond.",
+   "sourceUrl": "https://finviz.com/news/383108/immatics-announces-second-quarter-2026-financial-results-and-business-update"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Anzu-cel BLA submission (guided 'in 2027'; previously 1H 2027). Early Q4 is my estimate, after an assumed mid-2027 topline",
+   "assetId": "anzu-cel-cutaneous-melanoma",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 56,
+   "winLooksLike": "BLA filed by year-end 2027 with a complete manufacturing section, supporting priority review.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_2.htm"
+  },
+  {
+   "date": "2027-11-10",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results (Q3 2026 came on 2026-11-10); BLA status and launch readiness",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "BLA submitted or on track, runway into Q4 2028 or beyond.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_2.htm"
+  },
+  {
+   "date": "2027-12-01",
+   "windowEnd": "2028-01-31",
+   "dateLabel": "Q4 2027 (est.)",
+   "certainty": "estimated",
+   "event": "FDA acceptance and priority review decision on the anzu-cel BLA (my estimate: 60 days after an early Q4 2027 submission)",
+   "assetId": "anzu-cel-cutaneous-melanoma",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 54,
+   "winLooksLike": "BLA accepted with priority review and a PDUFA date within 8 months of submission, no advisory committee.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_2.htm"
+  },
+  {
+   "date": "2028-03-08",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Mar 2028",
+   "certainty": "estimated",
+   "event": "FY2027 results (estimated from prior-year timing); launch readiness and runway update",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Launch readiness confirmed and cash runway intact into Q4 2028 or extended by a financing.",
+   "sourceUrl": "https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update"
+  },
+  {
+   "date": "2028-05-30",
+   "windowEnd": "2028-08-31",
+   "dateLabel": "Mid 2028 (est.)",
+   "certainty": "estimated",
+   "event": "FDA decision on anzu-cel BLA (my estimate: 8 months after an early Q4 2027 submission under priority review; a slip or a standard 12-month review would push it past 31 May 2028)",
+   "assetId": "anzu-cel-cutaneous-melanoma",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Approval for post-PD-1 cutaneous melanoma in HLA-A*02:01 patients with a label not limited to a narrow subset.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_2.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "anzu-cel-cutaneous-melanoma",
+   "drug": "anzutresgene autoleucel (anzu-cel)",
+   "brand": "none",
+   "codes": "IMA203; SUPRAME (NCT06743126)",
+   "indication": "Previously treated unresectable or metastatic cutaneous melanoma (after PD-1 inhibitor), HLA-A*02:01 positive",
+   "modality": "cell therapy",
+   "target": "PRAME (peptide presented on HLA-A*02:01)",
+   "mechanism": "Autologous T cells engineered with a T-cell receptor that recognizes a PRAME peptide on HLA-A*02:01, given once after lymphodepletion with low-dose interleukin-2.",
+   "stage": "Phase 3",
+   "stageDetail": "SUPRAME started 2025-01-14 and is recruiting at 71 sites; required randomizations are on track to finish by year-end 2026, with one final PFS analysis (interim analysis dropped after FDA feedback), topline guided to 1H 2027 and BLA in 2027.",
+   "designations": "FDA Orphan Drug, Regenerative Medicine Advanced Therapy (RMAT)",
+   "rights": "Wholly owned by Immatics worldwide; no partner listed on the pipeline page. Moderna's mRNA-4203 is used in a separate Phase 1 combination; cost-sharing terms were not retrieved (unverified).",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned cell therapy: guide range 35-50, taken at 45 for individual manufacturing and lymphodepletion hospital logistics. 45% of worldwide end-market sales as pre-tax operating profit, no partner share. Licensor royalties not found in the filings opened, so none deducted (unverified).",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Company says about 10,000 2L+ advanced melanoma patients per year in 2028 who are PRAME-positive and HLA-A*02:01-positive in the US and EU5 (Q3 2026 release footnote), so no further HLA or PRAME filter applies (the draft applied both again). My build: assume a 50/50 US/EU5 split (unverified), 60% fit for lymphodepletion. US 5,000 x 60% x 30% share = 900 patients x $500k = $450M; EU5 5,000 x 60% x 20% share = 600 x $250k = $150M; add about $200M for uveal label expansion, other markets and earlier lines = about $0.8bn. Cross-check: Amtagvi ran at about $410M annualized US sales (Q3 2026 $102M), about 2.6 years after launch. No consensus peak found (sell-side revenue forecasts beyond 2027 are paywalled).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.7,
+   "yearsToPeak": 6,
+   "loeYear": 2040.5,
+   "loeBasis": "12 years of biologic exclusivity from assumed approval around mid-2028; patent expiry not checked (unverified).",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 58,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 45,
+   "posRationale": "Oncology Phase 3 to approval is about 45-50% (BIO base rate for oncology from Phase 1 is only 5%). Up: strong Phase 1b response and durability, RMAT, FDA feedback on the protocol amendment, validated TIL and TCR-T class (randomized TIL trial beat ipilimumab on PFS). Down: open-label design, cutaneous Phase 1b is 14 patients, the control arm can include lifileucel and nivolumab plus relatlimab, PFS events accrue slowly, and a first BLA carries manufacturing risk. About 58% for a positive PFS topline, about 90% from topline to approval after CMC risk.",
+   "keyTrial": "SUPRAME, Phase 3, open-label, randomized, n about 450 (raised by about 90 in Aug 2026 for OS power), anzu-cel vs investigator's choice (nivolumab plus relatlimab, lifileucel, nivolumab, pembrolizumab, ipilimumab or chemotherapy). Primary: blinded-review PFS. Key secondary: overall survival.",
+   "efficacy": "No Phase 3 data. Phase 1b (n=33 melanoma incl. 16 uveal, cutoff 2025-09-24): confirmed response rate 56% (18/32), median duration of response 14.6 months, median PFS 6.1 months, median OS 16.2 months. Cutaneous subset (n=14): confirmed response 50%, median PFS 6.0 months, median OS 13.9 months.",
+   "safety": "Mostly cytopenias from lymphodepletion; cytokine release syndrome mostly Grade 1-2; immune effector cell neurotoxicity infrequent and mostly Grade 1-2. Grade 3+ rates, discontinuations and treatment-related deaths were not reported in the ASCO 2026 release text. No clinical hold found.",
+   "evidenceGaps": "Cutaneous efficacy rests on 14 single-arm patients; no randomized data; Grade 3+ safety undisclosed; the control arm effect and the reason for slow event accrual are unknown; ClinicalTrials.gov lists primary completion Jan 2028, later than the company's 1H 2027 topline.",
+   "nextCatalyst": "SUPRAME final PFS topline, 1H 2027 (estimated 2027-05-15).",
+   "competition": "Post-PD-1 melanoma now has Amtagvi (lifileucel, Iovance; $102M US sales in Q3 2026), RP1 (Tudriqev, Replimune; accelerated approval 2026-08-06, 24.2% response rate, 14.1-month median duration of response) and Opdualag (nivolumab plus relatlimab). Immunocore's tebentafusp reads out overall survival in previously treated cutaneous melanoma (TEBE-AM, 540 patients) in Q2 2027. Anzu-cel's Phase 1b response rate is higher than RP1's but cross-trial and HLA-restricted.",
+   "categoryName": "Post-PD-1 advanced cutaneous melanoma: cell therapy and oncolytic virus",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Amtagvi lifileucel (Iovance), Tudriqev vusolimogene oderparepvec (Replimune), Opdualag nivolumab plus relatlimab (Bristol Myers Squibb), tebentafusp (Immunocore, Phase 3 TEBE-AM), brenetafusp (Immunocore, Phase 3 first line)",
+   "risks": [
+    "PFS hazard ratio too small against a control arm that includes lifileucel and Opdualag",
+    "BLA slips beyond 2027 or manufacturing section draws FDA questions",
+    "HLA-A*02:01 restriction and cell-therapy logistics cap uptake and margin",
+    "Raise needed before launch dilutes at a low price"
+   ],
+   "sources": [
+    {
+     "name": "Immatics Q3 2026 results and business update (6-K Exhibit 99.2)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_2.htm"
+    },
+    {
+     "name": "Immatics Q3 2026 results (StockTitan copy, with 10,000-patient footnote)",
+     "date": "2026.11.10",
+     "url": "https://www.stocktitan.net/news/IMTX/immatics-announces-third-quarter-2026-financial-results-and-business-bsnok29nfvpz.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06743126 (SUPRAME)",
+     "date": "2026.10.30",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06743126"
+    },
+    {
+     "name": "Immatics Q2 2026 results (SUPRAME amendment, Finviz copy of GlobeNewswire)",
+     "date": "2026.08.18",
+     "url": "https://finviz.com/news/383108/immatics-announces-second-quarter-2026-financial-results-and-business-update"
+    },
+    {
+     "name": "Immatics anzu-cel Phase 1b data at ASCO 2026",
+     "date": "2026.06.01",
+     "url": "https://www.stocktitan.net/news/IMTX/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-otgi2gf31cq2.html"
+    },
+    {
+     "name": "Iovance Q3 2026 results (Amtagvi sales)",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/IOVA/iovance-biotherapeutics-reports-record-third-quarter-2026-revenue-of-jbnkoph7isi0.html"
+    },
+    {
+     "name": "Replimune news list (Tudriqev approval and launch)",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/REPL/"
+    },
+    {
+     "name": "Immunocore Q3 2026 results (TEBE-AM, PRISM-MEL-301)",
+     "date": "2026.11.06",
+     "url": "https://www.stocktitan.net/news/IMCR/immunocore-reports-third-quarter-financial-results-and-provides-a-dggkbtuumiyj.html"
+    }
+   ]
+  },
+  {
+   "id": "ima402-prame-solid-tumors",
+   "drug": "IMA402",
+   "brand": "none",
+   "codes": "IMA402; TCER (NCT05958121)",
+   "indication": "PRAME-positive solid tumors, led by PRAME-high advanced melanoma and gynecologic cancers",
+   "modality": "bispecific antibody",
+   "target": "PRAME peptide on HLA-A*02:01 and CD3",
+   "mechanism": "Off-the-shelf T-cell engaging receptor (TCER) bispecific that binds a PRAME peptide on tumor cells and CD3 on T cells.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1b updated at ESMO 2026 (2026-10-24, cutoff 2026-06-01); combinations with checkpoint inhibitors and with IMA401 in squamous NSCLC planned, first combination data in 2027; no registrational trial announced.",
+   "designations": "None found",
+   "rights": "Appears wholly owned by Immatics; the pipeline page lists no partner for IMA402 and names Moderna only on an undisclosed next-generation bispecific. Ownership not stated explicitly (unverified).",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned oncology biologic, guide 55-65, taken at 55 for a new bispecific class; no partner share or royalty found.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "Speculative: about 100,000 US and EU patients with PRAME-high disease in later lines x about 10% share x about $100k net price = $1.0bn, cut 25% to $750M because anzu-cel and IMA203CD8 target the same PRAME-high melanoma and gynecologic patients. No consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043.5,
+   "loeBasis": "12 years of biologic exclusivity from assumed approval in 2031.",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 5,
+   "posRationale": "Phase 1 oncology base rate is 5%. Up to 8% because the data show a 32% confirmed response rate in PRAME-high tumors with 12.5-month median duration of response in melanoma and low-grade cytokine release, and PRAME is a validated target. Still no randomized data and no registrational design.",
+   "keyTrial": "Phase 1b dose-expansion (NCT05958121), n=126 treated; efficacy set n=40 at the 10-45 mg recommended Phase 2 dose range, mostly monotherapy.",
+   "efficacy": "Confirmed response rate 25% (10/40) overall and 32% (10/31) in PRAME-high tumors; 32% (7/22) in PRAME-high melanoma with one complete response; median duration of response 12.5 months (median follow-up 16.8 months); one-year survival 91% in PRAME-high melanoma versus 60% below the recommended dose.",
+   "safety": "Transient lymphopenia and low-grade cytokine release syndrome; no neurotoxicity reported, no IMA402-related Grade 5 events, no added toxicity with a checkpoint inhibitor. Discontinuation rate not reported. No clinical hold found.",
+   "evidenceGaps": "Small single-arm sets, no randomized comparison, median overall survival not reached at 8.8 months follow-up, no registrational path or regulatory feedback disclosed.",
+   "nextCatalyst": "First IMA402 plus IMA401 combination data and IMA402 checkpoint combinations, 2027 (estimated 2027-07-02, midpoint of the year).",
+   "competition": "Immunocore's brenetafusp (PRAME, Phase 3 first-line melanoma with nivolumab, PRISM-MEL-301, still enrolling) is the closest PRAME competitor and uses a similar TCR bispecific approach. Tebentafusp is approved in uveal melanoma only. Anzu-cel is Immatics' own cell-therapy alternative against the same antigen.",
+   "categoryName": "PRAME-directed T-cell engagers",
+   "categoryArea": "Oncology",
+   "categoryComparators": "brenetafusp (Immunocore), tebentafusp Kimmtrak (Immunocore), anzu-cel (Immatics), IMA203CD8 (Immatics), Amtagvi lifileucel (Iovance)",
+   "risks": [
+    "Phase 1 response data may not hold in randomized trials",
+    "PRAME-high selection needs a new diagnostic or liquid-biopsy test",
+    "Competitor brenetafusp is ahead in Phase 3",
+    "Funding competes with the anzu-cel launch"
+   ],
+   "sources": [
+    {
+     "name": "Immatics ESMO 2026 IMA402 and IMA203CD8 data",
+     "date": "2026.10.24",
+     "url": "https://www.stocktitan.net/news/IMTX/immatics-presents-clinical-activity-of-ima402-prame-bispecific-and-vwm9jrnouqrk.html"
+    },
+    {
+     "name": "Immatics Q3 2026 results and business update",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_2.htm"
+    },
+    {
+     "name": "Immatics pipeline page",
+     "date": "2026.11.28",
+     "url": "https://immatics.com/pipeline"
+    },
+    {
+     "name": "Immunocore Q3 2026 results (PRISM-MEL-301)",
+     "date": "2026.11.06",
+     "url": "https://www.stocktitan.net/news/IMCR/immunocore-reports-third-quarter-financial-results-and-provides-a-dggkbtuumiyj.html"
+    }
+   ]
+  },
+  {
+   "id": "ima203cd8-gynecologic-cancers",
+   "drug": "IMA203CD8",
+   "brand": "none",
+   "codes": "IMA203CD8 (NCT03686124)",
+   "indication": "PRAME-positive gynecologic cancers (ovarian, uterine) and other solid tumors",
+   "modality": "cell therapy",
+   "target": "PRAME (peptide presented on HLA-A*02:01)",
+   "mechanism": "Autologous T cells with the anzu-cel PRAME receptor plus a CD8 co-receptor to improve recognition and persistence.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1a dose escalation complete (maximum tolerated dose not reached up to 12.5 x 10^9 cells); uterine cancer enrollment at clinically relevant doses ongoing; pediatric investigator-initiated trial planned for 1H 2027.",
+   "designations": "None found",
+   "rights": "Wholly owned by Immatics; the pipeline page lists no partner (unverified beyond that).",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned cell therapy, guide 35-50, taken at 45, same as anzu-cel.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Speculative: HLA-A*02:01 PRAME-positive ovarian and uterine cancer after chemotherapy, about 1,000 treated patients x about $400k net price (in line with the anzu-cel price rather than the draft's $250k) = $400M, with the patient count held down for overlap with IMA402 in the same tumors. No consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "12 years of biologic exclusivity from assumed approval in 2031-2032.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 5,
+   "posRationale": "Phase 1 oncology base rate 5%. Slightly higher because gynecologic cancers at clinically relevant doses show a 55% confirmed response rate (n=20), but median duration of response is only 8.4 months with 6 months follow-up and no randomized data.",
+   "keyTrial": "Phase 1/2 dose escalation and expansion (NCT03686124), n=98 enrolled, 90 evaluable across gynecologic, melanoma, synovial sarcoma and other tumors; gynecologic subset at doses of DL4c and above n=20.",
+   "efficacy": "All doses and tumor types: ORR 51% (46/90), confirmed 41% (36/87). Gynecologic at clinically relevant doses: ORR 60%, confirmed 55% (11/20), median duration of response 8.4 months, median PFS 5.8 months (data cutoff 2026-08-07).",
+   "safety": "Transient cytopenias from lymphodepletion, low-grade cytokine release syndrome, infrequent neurotoxicity, no IMA203CD8-related Grade 5 events. Discontinuation rate not reported. No clinical hold found.",
+   "evidenceGaps": "Short follow-up in the gynecologic cohort; no controlled data; tumor-agnostic filing path unclear; depends on the anzu-cel BLA and manufacturing platform.",
+   "nextCatalyst": "Pediatric investigator-initiated trial start, 1H 2027 (estimated 2027-04-01).",
+   "competition": "Gynecologic cancers have limited cell-therapy competition; Iovance's Amtagvi is being studied in other solid tumors, and bispecifics such as IMA402 target the same antigen. Standard options are chemotherapy and antibody-drug conjugates.",
+   "categoryName": "PRAME-directed TCR cell therapy: gynecologic cancers",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Amtagvi lifileucel (Iovance), IMA402 (Immatics), brenetafusp (Immunocore), anzu-cel (Immatics)",
+   "risks": [
+    "Short duration of response",
+    "HLA restriction limits eligible patients",
+    "Needs dedicated registrational trial and funding",
+    "Manufacturing cost and capacity"
+   ],
+   "sources": [
+    {
+     "name": "Immatics ESMO 2026 IMA402 and IMA203CD8 data",
+     "date": "2026.10.24",
+     "url": "https://www.stocktitan.net/news/IMTX/immatics-presents-clinical-activity-of-ima402-prame-bispecific-and-vwm9jrnouqrk.html"
+    },
+    {
+     "name": "Immatics Q3 2026 results and business update",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_2.htm"
+    },
+    {
+     "name": "Immatics pipeline page",
+     "date": "2026.11.28",
+     "url": "https://immatics.com/pipeline"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Immatics Q3 2026 results and business update (press release, 6-K Exhibit 99.2)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_2.htm"
+  },
+  {
+   "name": "Immatics Q3 2026 interim report (6-K Exhibit 99.1; balance sheet, equity awards, Moderna and BMS notes)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526454401/imtx-ex99_1.htm"
+  },
+  {
+   "name": "Immatics $150M offering prospectus supplement (424B2: share counts, options, RSUs, ATM)",
+   "date": "2026.08.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526365394/d149127d424b2.htm"
+  },
+  {
+   "name": "Immatics offering closing 6-K (15.5M shares, 4.3M pre-funded warrants, net $161.1M)",
+   "date": "2026.08.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1809196/000119312526368946/d153472d6k.htm"
+  },
+  {
+   "name": "Immatics Q2 2026 results (SUPRAME amendment)",
+   "date": "2026.08.18",
+   "url": "https://finviz.com/news/383108/immatics-announces-second-quarter-2026-financial-results-and-business-update"
+  },
+  {
+   "name": "Immatics Q1 2026 results (BLA 1H 2027 and launch 2H 2027 guidance, ATM)",
+   "date": "2026.05.12",
+   "url": "https://www.stocktitan.net/news/IMTX/immatics-announces-first-quarter-2026-financial-results-and-business-rs8vbrthdkfm.html"
+  },
+  {
+   "name": "Immatics full year 2025 results (Dec 2025 $125M offering, Moderna, BMS)",
+   "date": "2026.03.05",
+   "url": "https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update"
+  },
+  {
+   "name": "stockanalysis.com IMTX statistics (shares, TTM revenue, debt)",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/imtx/statistics/"
+  },
+  {
+   "name": "stockanalysis.com IMTX forecast (analyst targets)",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/imtx/forecast/"
+  },
+  {
+   "name": "Finviz IMTX quote and headline list",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=IMTX"
+  },
+  {
+   "name": "EDGAR submissions index for Immatics (CIK 1809196)",
+   "date": "2026.11.28",
+   "url": "https://data.sec.gov/submissions/CIK0001809196.json"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS PASS (opened): Q3 2026 release and interim report (cash EUR 472.3M = $536.3M, opex EUR 86.1M = $97.7M, warrants, options, RSUs, PSUs, BMS and Moderna notes, guidance wording), 424B2 and closing 6-K (share count 152.23M), Q1, Q2 and FY2025 releases, ClinicalTrials.gov SUPRAME, ASCO and ESMO 2026 releases, stockanalysis.com statistics and forecast, Finviz, EDGAR index, Iovance, Replimune and Immunocore pages. Immatics is a foreign private issuer (6-K and 20-F), so there is no 10-Q; the interim report in the Q3 6-K was used instead.\n\nUNVERIFIED: (1) Barron's 2026-09-04 activist headline (site blocked); the 13D/A of 2026-08-27, 13G filings of Nov 2026, Form 144 of 2026-11-19 and the 6-Ks of 2026-10-23 and 10-26 were not opened. (2) Seed consensus revenue (about $110M 2028, $518M 2030, $1,071M 2032): not found; stockanalysis.com locks 2027+ forecasts behind Pro. (3) Option strike mix (ITM options estimated at about 4M near $5, so diluted shares could be off by about 1M). (4) Moderna terms beyond milestones, licensor royalties, anzu-cel patent expiry, and the US versus EU5 split of the 10,000-patient pool. (5) ATM remaining capacity: the $150M Leerink program was registered with the Aug 2026 prospectus supplement and about $25M gross was sold in 9M 2026; whether it was refreshed is not disclosed. (6) Whether Immatics presents at J.P. Morgan on a specific day.\n\nCONFLICTS: BLA timing: Q1 2026 release said BLA 1H 2027 and launch 2H 2027; Q2 and Q3 releases say only 'in 2027' with no launch date; I assume priority review and approval around mid-2028. ClinicalTrials.gov lists primary completion Jan 2028, later than the company's 1H 2027 topline; I trust the company on timing because the final PFS analysis is event-driven. BMS: the FY2025 release says BMS terminated its IMA401 and ACTallo collaborations in 2024, whereas the Q3 interim report says a BMS agreement ended in Aug 2026; I read it as a residual BMS arrangement and it carries no future value. Finviz counts 12 Buy ratings and a $16.18 mean target, stockanalysis.com 9 and $16.03; I use stockanalysis.com. FY2025 year-end cash is $551.4M in the FY2025 release (EUR 469.3M at 1.175) and $532.9M in the Q3 release (same euros at 1.1355); this is an FX translation difference only.\n\nCHANGES FROM THE DRAFT: the 90-patient SUPRAME enlargement was attributed to slow event accrual; the Q2 release says it is to strengthen overall survival power and does not change PFS timing, while the slow accrual drove the switch to one final PFS analysis. Anzu-cel peak cut from $1.0bn to $0.8bn because the 10,000-patient pool is already PRAME-positive and HLA-A*02:01-positive in the US and EU5, and the draft applied those filters twice. IMA402 peak cut to $750M and IMA203CD8 to $400M for overlap and a price consistent with anzu-cel. FDA decision date moved to 2028-05-30 so it follows from the BLA date and an 8-month priority review. Quarterly results dates added.\n\nPROGRAMS LEFT OUT: IMA401 (MAGEA4/8 bispecific; Phase 1, unpartnered; combination with IMA402 in squamous NSCLC planned for 2027 data), anzu-cel uveal melanoma Phase 2 cohort (about 30 patients, folded into the anzu-cel peak as label expansion), Moderna-partnered mRNA-encoded TCER and anzu-cel plus mRNA-4203, preclinical work. Competitor events not listed as catalysts: Immunocore TEBE-AM overall survival in Q2 2027.\n\nMODEL CHECK: scaling the harness read-out to the revised inputs gives rNPV of about $310M for anzu-cel, about -$22M for IMA402 and about -$47M for IMA203CD8, a pipeline sum of about $240M. Adding cash of $536M gives about $0.78bn, or about $4.9 per diluted share versus $6.96 (about 30% below the price) and versus the $16 mean target. The gap to the target needs a larger peak, earlier launch and credit for the early programs; I did not bend inputs to close it. posPct on catalysts is unconditional from today (readout 58, filing 56, acceptance 54, decision 50).",
+ "valueCase": {
+  "whyCheap": "The stock is down about 44% from its 52-week high of $12.41 (range $5.72 to $12.41). The main hit is the SUPRAME amendment of 2026-08-18: aggregate progression and death events are accruing more slowly than modeled, so the company dropped the interim analysis for one final PFS analysis and the BLA guidance went from 1H 2027 (launch 2H 2027) to 'in 2027' with no launch date. Equity raises of $125M in Dec 2025 and $172.5M gross at $8.69 in Aug 2026, operating expenses up 44% year on year and target cuts in Oct and Nov added pressure. Cash is about half the market cap, so the market gives limited credit to the pipeline.",
+  "marketFears": [
+   "Slow aggregate PFS event accrual signals a small treatment effect or a strong control arm (lifileucel, Opdualag)",
+   "Another equity raise of $200M or more after the readout at a low price",
+   "BLA and launch slipping further into 2028",
+   "HLA-A*02:01 restriction and cell-therapy logistics limiting peak sales versus Amtagvi and RP1"
+  ],
+  "closesGap": [
+   {
+    "event": "SUPRAME required randomizations complete",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "FY2026 results with runway and BLA timing update",
+    "date": "2027-03-10"
+   },
+   {
+    "event": "SUPRAME final PFS topline",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "Anzu-cel BLA submission",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "FDA acceptance and priority review decision on BLA",
+    "date": "2027-12-01"
+   },
+   {
+    "event": "FDA decision on anzu-cel BLA (estimated)",
+    "date": "2028-05-30"
+   }
+  ],
+  "trapRisks": [
+   "A PFS miss or a narrow win with a poor OS trend leaves roughly cash only (about $3.4 per diluted share) and burn continues",
+   "Dilution: a $250M raise at $7 adds about 36M shares (about 24% of basic) before launch",
+   "Control arm lifileucel use or crossover blunts the Phase 3 hazard ratio, and HLA restriction caps sales below $1bn",
+   "Cash spread across IMA402, IMA203CD8, IMA401 and commercial build instead of conserved for anzu-cel"
+  ],
+  "financing": "Cash of $536M against 9M 2026 operating cash use of about $62M a quarter gives 8-9 quarters (management: into Q4 2028), but Q3 operating expenses were $97.7M, which is about 5-6 quarters of cover if cash burn follows expenses. The next raise is likely after the 1H 2027 topline, $200-300M, or 29-43M shares at $6.96 (19-28% of basic shares). A Leerink ATM program registered at up to $150M is also available (about $25M gross sold in 9M 2026; remaining capacity not disclosed).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "My model value is about $0.74bn ($4.65 per diluted share) versus a $1.06bn market cap ($6.96 per share): cash adds $3.4 per share, anzu-cel about $1.8, and the early pipeline is net negative after development cost. The price already pays for a better-than-50% chance of anzu-cel approval at a $0.8bn peak, and the $16 sell-side target needs a larger peak and credit for the early programs."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "anzutresgene autoleucel (anzu-cel)",
+  "reason": "Anzu-cel is in the Phase 3 SUPRAME trial, but its evidence so far is single-arm Phase 1b data (the cutaneous melanoma subset is only 14 patients) and the record puts approval odds at 50%. The other two assets, IMA402 and IMA203CD8, are Phase 1 with no randomized data (8% and 6% approval odds), and Immatics has no approved or pivotal-positive drug.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "SUPRAME may show a smaller PFS benefit than the single-arm data imply, because the control arm can include Amtagvi and Opdualag. Event accrual is slower than modeled, which led to a single final analysis on fewer events and a BLA guided only to 'in 2027'.",
+   "Competition for post-PD-1 melanoma: Amtagvi, newly approved RP1 (Tudriqev) and Opdualag, plus Immunocore's PRAME bispecific brenetafusp in Phase 3, which targets the same antigen as anzu-cel and IMA402.",
+   "The addressable market is limited by HLA-A*02:01 restriction, lymphodepletion and individual manufacturing, which cap the eligible patients and the launch margin (about 45% pre-tax). Rising operating expenses and repeated equity raises (about $125M in Dec 2025 and $172.5M in Aug 2026) dilute holders."
+  ],
+  "checked": true
+ }
+}

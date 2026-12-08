@@ -1,0 +1,377 @@
+{
+ "id": "desmoid-tumors",
+ "name": "Desmoid tumors: gamma secretase inhibitors",
+ "area": "Oncology",
+ "definition": "Desmoid tumors (aggressive fibromatosis) are rare, non-metastasizing soft-tissue tumors driven by Wnt/beta-catenin signalling that grow locally and cause pain, loss of function and sometimes life-threatening invasion. The class covers adults with progressing disease who need systemic treatment.",
+ "epidemiology": "Incidence is about 2 to 4 per million people per year, which implies roughly 1,000 to 1,600 new US cases a year, with similar rates in Europe and a peak in people aged 20 to 40 (unverified; from memory, not re-checked this session). Only a subset of diagnosed patients progresses and needs systemic therapy, since active surveillance is the first step.",
+ "standardOfCare": "Newly diagnosed patients are usually watched with serial imaging, and local therapy (surgery, cryoablation) is used selectively. For progressing disease, nirogacestat (Ogsiveo, FDA approved November 2023) is the only approved drug; off-label sorafenib, pazopanib, methotrexate with vinblastine, and pegylated liposomal doxorubicin are used when it is unavailable or not tolerated.",
+ "standardOfCareShort": "Nirogacestat; off-label sorafenib, pazopanib, chemotherapy",
+ "marketSize": "Ogsiveo is the only branded desmoid product. SpringWorks reported US net product revenue of $172.0M for 2024; Merck KGaA, which bought SpringWorks in 2025, reported about EUR 134M of Ogsiveo sales for the post-closing part of 2025 (from a search summary of its annual report, not opened as text) and 24.5% organic Ogsiveo growth in Q3 2026 (euro value not stated).",
+ "unmetNeed": "Gamma secretase inhibitors shrink tumors but cause diarrhea, rash and ovarian toxicity in most premenopausal women, and most patients need dose reductions. Patients want deeper and faster responses, better tolerability, a fertility-safe option and a non-Notch option after progression.",
+ "drugs": [
+  {
+   "drug": "varegacestat",
+   "brand": "",
+   "company": "Immunome, Inc.",
+   "ticker": "IMNM",
+   "tracked": true,
+   "trackedTicker": "IMNM",
+   "mechanism": "Gamma secretase inhibitor that blocks Notch signalling in desmoid tumor cells.",
+   "modality": "Small molecule, oral",
+   "status": "Filed",
+   "statusDetail": "NDA submitted 29 Apr 2026 and accepted July 2026; FDA target action date 28 Apr 2027. EU application validated 30 Oct 2026.",
+   "dosing": "Oral, 1.2 mg once daily until progression.",
+   "keyTrial": "RINGSIDE Part B (NCT04871282, Phase 2/3 trial): n=156, adults with desmoid tumors that progressed within 12 months, varegacestat 1.2 mg daily (n=79) vs placebo (n=77), double-blind.",
+   "efficacy": "Progression-free survival (PFS) hazard ratio 0.16 (95% CI 0.071 to 0.375; p<0.0001) by blinded central review. Confirmed objective response rate 56% vs 9%; median best tumor volume change -83% vs +11% (exploratory); worst pain at week 12 improved 2.42 points vs placebo (value from company record; the release says only p<0.0001).",
+   "safety": "Diarrhea 82%, fatigue 44%, rash 43%, nausea 35%, cough 34%; 95% of events grade 1 or 2 per the release. Grade 3 or higher events 57% vs 17%, dose reductions 80% vs 9%, discontinuation for adverse events 20% vs 7%, and ovarian toxicity in 20 of 36 premenopausal women (56%) come from the company record (not in the releases opened).",
+   "differentiation": "Once-daily dosing and the highest cross-trial response rate among the Notch-pathway agents, but the highest dose-reduction rate.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026 (not marketed)",
+   "sourceUrl": "https://www.stocktitan.net/news/IMNM/immunome-announces-ema-validation-of-marketing-authorization-59nvuhiawjom.html"
+  },
+  {
+   "drug": "nirogacestat",
+   "brand": "Ogsiveo",
+   "company": "SpringWorks Therapeutics (Merck KGaA, Darmstadt)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Gamma secretase inhibitor that blocks Notch signalling.",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved November 2023; European Commission approved 18 Aug 2025; US label last revised August 2026.",
+   "dosing": "Oral, 150 mg twice daily with or without food; 100 mg twice daily after a dose reduction.",
+   "keyTrial": "DeFi (NCT03785964): Phase 3, n=142, adults with progressing desmoid tumors, nirogacestat 150 mg twice daily (n=70) vs placebo (n=72), double-blind.",
+   "efficacy": "PFS hazard ratio 0.29 (95% CI 0.15 to 0.55; p<0.001); median PFS not reached vs 15.1 months. Objective response rate 41% vs 8%, complete response 7% vs 0%; 2-year event-free rate 76% vs 44% (NEJM publication).",
+   "safety": "Diarrhea 84% (grade 3 in 16%), rash 68%, fatigue 54%; ovarian toxicity in 75% of females of reproductive potential (27 of 36). Dose reductions 42% and permanent discontinuation for adverse reactions 20%; no boxed warning (label warnings list not re-read: unverified).",
+   "differentiation": "The only approved desmoid tumor drug, with a 2023 head start, label, payer coverage and 2-year PFS data.",
+   "annualSalesUSDm": 172,
+   "salesYear": "2024 (US net product revenue; 2025 and 2026 grew, full-year value not confirmed)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f172e6ff-3190-41b0-b95a-58a7ef9e9e1e"
+  },
+  {
+   "drug": "sorafenib",
+   "brand": "Nexavar",
+   "company": "Bayer",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Multi-kinase inhibitor (VEGFR, PDGFR, RAF).",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 published in 2018; no FDA desmoid filing. Used off-label and listed in treatment guidelines (stage shown only because the status field requires one).",
+   "dosing": "Oral, 400 mg once daily.",
+   "keyTrial": "Alliance A091105 (NCT02066181): Phase 3, n=87, progressive or symptomatic desmoid tumors, sorafenib (n=49) vs placebo (n=35 evaluated for dose reductions) with crossover.",
+   "efficacy": "PFS hazard ratio 0.13 (95% CI 0.05 to 0.31; p<0.001), investigator-assessed; 2-year PFS 81% vs 36%. Objective response rate 33% vs 20% before crossover; median time to response 9.6 months.",
+   "safety": "Grade 1 to 2 rash 73%, fatigue 67%, hypertension 55%, diarrhea 51%. Grade 3 or 4 adverse events 47% vs 25%, dose reductions 31% vs 11%, and withdrawal for adverse events 20% vs none (from the full text).",
+   "differentiation": "Cheap, once-daily, with controlled Phase 3 evidence, but no label and slow, modest tumor shrinkage; ovarian toxicity is not reported in the paper.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a (off-label in this indication)",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/30575484/"
+  },
+  {
+   "drug": "pazopanib",
+   "brand": "Votrient",
+   "company": "Novartis",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Multi-kinase inhibitor (VEGFR, PDGFR, KIT).",
+   "modality": "Small molecule, oral",
+   "status": "Phase 2",
+   "statusDetail": "Randomized Phase 2 published in 2019; off-label, no filing.",
+   "dosing": "Oral, 800 mg once daily for up to 1 year in DESMOPAZ.",
+   "keyTrial": "DESMOPAZ (NCT01876082): non-comparative randomized Phase 2, n=72 randomized 2:1, progressive desmoid tumors, pazopanib (n=48) vs methotrexate-vinblastine (n=24).",
+   "efficacy": "6-month non-progression 83.7% (95% CI 69.3 to 93.2) in the first 43 assessable pazopanib patients vs 45.0% (95% CI 23.1 to 68.5) on methotrexate-vinblastine (exploratory). Response rate and median PFS are not in the abstract.",
+   "safety": "Grade 3 or 4 hypertension 21% and diarrhea 15%; serious treatment-related events 23% vs 27% on chemotherapy.",
+   "differentiation": "Oral off-label option with Phase 2 activity above the chemotherapy arm, but no placebo control or formal comparison.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a (off-label in this indication)",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/31331699/"
+  },
+  {
+   "drug": "zolucatetide",
+   "brand": "",
+   "company": "Parabilis Medicines",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "First-in-class direct inhibitor of the beta-catenin and TCF4 interaction in the Wnt pathway, a different target from Notch.",
+   "modality": "Peptide-class drug, intravenous (modality detail from memory: unverified; one secondary summary calls it oral, OncLive reports intravenous cycles)",
+   "status": "Phase 2",
+   "statusDetail": "Phase 1/2 ongoing (NCT05919264, primary completion Apr 2027); Phase 3 PEDESTAL planned to start H1 2027 with topline in 2029. FDA Fast Track (Nov 2025) and Orphan designations.",
+   "dosing": "Intravenous, 450 mg weekly for four induction cycles, then 300 mg every two weeks (per ESMO 2026 summary).",
+   "keyTrial": "NCT05919264: Phase 1/2, single-arm, 76 desmoid patients treated across doses; 48 started at 450 mg or more, 46 response-evaluable.",
+   "efficacy": "Response rate 72.2% (13 of 18 patients with week 32 scans) by RECIST 1.1 and disease control 100% in 46 evaluable patients, as of a 22 Jun 2026 cutoff; no confidence intervals, durations or controls, and the two figures use different populations.",
+   "safety": "Mostly low-grade events (fatigue, alopecia, nausea) and no discontinuations for adverse events; median treatment 4.7 months and rates not disclosed. In the earlier ESMO 2025 cohort (n=12), grade 3 or higher events were 16.7%; ovarian toxicity is not reported in the summaries opened (unverified).",
+   "differentiation": "Non-Notch mechanism with a placebo-controlled Phase 3 planned, but intravenous dosing, short follow-up and no controlled data.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a (not marketed)",
+   "sourceUrl": "https://pharmacally.com/?p=26794"
+  },
+  {
+   "drug": "ES014",
+   "brand": "",
+   "company": "Elpiscience (Suzhou) Biopharma",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "The registry summary does not state a mechanism; its keywords list CD39xTGF-beta, suggesting a bifunctional antibody (unverified).",
+   "modality": "Biologic, intravenous infusion",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 (NCT07541430) started 24 Apr 2026; primary completion Jan 2028 (estimated).",
+   "dosing": "Intravenous infusion every 14 days at 700 mg or 1400 mg.",
+   "keyTrial": "NCT07541430: open-label Phase 2, n=50 planned, adults with desmoid tumors, single arm, primary endpoint objective response rate by independent review.",
+   "efficacy": "No efficacy data disclosed.",
+   "safety": "No safety data disclosed.",
+   "differentiation": "Non-gamma-secretase approach; too early to judge.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a (not marketed)",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07541430"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Progression-free survival hazard ratio vs placebo (primary endpoint)",
+   "unit": "ratio",
+   "higherIsBetter": false,
+   "caveat": "Cross-trial comparison with overlapping confidence intervals. Varegacestat used blinded central review in patients who progressed within 12 months; sorafenib used investigator assessment in a smaller trial (n=87) with crossover and the widest interval; nirogacestat used n=142. Sorafenib's numerically lowest ratio does not show it is the most effective.",
+   "values": [
+    {
+     "drug": "varegacestat",
+     "value": 0.16,
+     "note": "RINGSIDE Part B, 95% CI 0.071 to 0.375, n=156"
+    },
+    {
+     "drug": "nirogacestat",
+     "value": 0.29,
+     "note": "DeFi, 95% CI 0.15 to 0.55, n=142"
+    },
+    {
+     "drug": "sorafenib",
+     "value": 0.13,
+     "note": "Alliance A091105, 95% CI 0.05 to 0.31, n=87, investigator-assessed"
+    }
+   ]
+  },
+  {
+   "name": "Discontinuation due to adverse events on active drug",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Different follow-up, populations and definitions: the nirogacestat figure is permanent discontinuation from the label, the sorafenib figure is withdrawal from the trial for adverse events (paper text), and the varegacestat figure comes from the company record. Dose reductions differ widely (80%, 42%, 31%), so equal discontinuation rates understate the tolerability gap.",
+   "values": [
+    {
+     "drug": "varegacestat",
+     "value": 20,
+     "note": "RINGSIDE Part B vs 7% placebo; dose reductions 80% (company record)"
+    },
+    {
+     "drug": "nirogacestat",
+     "value": 20,
+     "note": "DeFi label; dose reductions 42%"
+    },
+    {
+     "drug": "sorafenib",
+     "value": 20,
+     "note": "Alliance A091105 vs none on placebo; dose reductions 31%"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "IMNM",
+   "assetId": "varegacestat-desmoid-tumors",
+   "drug": "varegacestat",
+   "verdict": "Comparable",
+   "summary": "Varegacestat is the first challenger to nirogacestat with controlled Phase 3 data and a once-daily tablet. Its numerically stronger hazard ratio and response rate are cross-trial, with overlapping intervals and a population enriched for recent progression, and its dose-reduction rate is about double, so it competes as a second Notch-pathway entrant rather than a proven leader.",
+   "efficacyVs": "PFS hazard ratio 0.16 vs 0.29 for nirogacestat (0.13 for sorafenib) and response rate 56% vs 41%, but confidence intervals overlap, populations differ (progression within 12 months required) and median PFS, response duration and complete response rate are not disclosed.",
+   "safetyVs": "Discontinuation for adverse events matches nirogacestat at 20%, and ovarian toxicity is 56% (20 of 36) vs 75%, though denominators and follow-up differ. Dose reductions are 80% vs 42% and grade 3 or higher events are 57%, which raises doubt about the 1.2 mg dose (these figures are from the company record).",
+   "convenienceVs": "One daily tablet vs twice-daily nirogacestat; both need diarrhea, electrolyte and liver monitoring, and neither carries a boxed warning (nirogacestat label).",
+   "timingAndCommercial": "FDA decision due 28 Apr 2027, about 3.4 years after Ogsiveo, which already holds the label, payer coverage and EU approval (Aug 2025). Immunome had $461.6M cash at 30 Sep 2026, funding into 2028; the 2 Oct 2026 BMS royalty buyout and up to $27.5M of Ayala milestones are from the company record, not a release I opened.",
+   "whatWouldChangeView": "A label dose below 1.2 mg daily with less toxicity, or median PFS and duration of response clearly ahead of nirogacestat, would move it toward best-in-class. A complete response letter, a dose-optimization requirement, or a payer preference for Ogsiveo would move it toward behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-03-05",
+   "dateLabel": "Early Mar 2027 (estimate)",
+   "company": "Merck KGaA",
+   "drug": "nirogacestat (Ogsiveo)",
+   "event": "Full-year 2026 results with Ogsiveo sales; the 2025 equivalent was reported 5 Mar 2026.",
+   "whyItMatters": "Shows the incumbent's growth and base before varegacestat's FDA decision."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Mar 2027 (estimated primary completion)",
+   "company": "University Hospital Strasbourg",
+   "drug": "cryoablation vs medical therapy (NCT06081400)",
+   "event": "Primary completion of a 150-patient randomized trial of cryoablation vs medical therapy in desmoid tumors progressing after watchful waiting.",
+   "whyItMatters": "Positive data would give a non-drug alternative that competes for early-line patients."
+  },
+  {
+   "date": "2027-04-01",
+   "dateLabel": "Apr 2027 (estimated primary completion)",
+   "company": "Parabilis Medicines",
+   "drug": "zolucatetide (FOG-001)",
+   "event": "Primary completion of the Phase 1/2 trial NCT05919264, which includes several desmoid cohorts.",
+   "whyItMatters": "Updated response, durability and safety data from a non-Notch drug, including whether ovarian toxicity stays absent."
+  },
+  {
+   "date": "2027-05-28",
+   "dateLabel": "May 2027 (estimated primary completion)",
+   "company": "Merck KGaA (SpringWorks)",
+   "drug": "nirogacestat (Ogsiveo)",
+   "event": "Primary completion of the Japan Phase 2 study NCT07170644 (n=20), supporting a Japanese filing.",
+   "whyItMatters": "Gives Ogsiveo a path to Japan ahead of varegacestat, whose Japan trial is planned for H1 2027 (company record)."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "H1 2027 (company guidance)",
+   "company": "Parabilis Medicines",
+   "drug": "zolucatetide (FOG-001)",
+   "event": "Planned start of the randomized, placebo-controlled Phase 3 PEDESTAL trial with PFS as the primary endpoint; topline expected in 2029.",
+   "whyItMatters": "First Phase 3 for a Wnt-pathway competitor; any approval would follow the 2029 topline, after the April 2027 varegacestat decision."
+  },
+  {
+   "date": "2028-01-31",
+   "dateLabel": "Jan 2028 (estimated primary completion)",
+   "company": "Elpiscience",
+   "drug": "ES014",
+   "event": "Primary completion of the single-arm Phase 2 (NCT07541430, n=50) with objective response rate as the primary endpoint.",
+   "whyItMatters": "First efficacy readout for an intravenous non-gamma-secretase agent; a single-arm study, so it cannot show superiority."
+  }
+ ],
+ "sources": [
+  {
+   "name": "OGSIVEO (nirogacestat) prescribing information, DailyMed (revised 8/2026)",
+   "date": "2026.09.02",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f172e6ff-3190-41b0-b95a-58a7ef9e9e1e"
+  },
+  {
+   "name": "Gounder et al., Nirogacestat for desmoid tumors (DeFi), N Engl J Med, PubMed 36884323",
+   "date": "2023.03.09",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36884323/"
+  },
+  {
+   "name": "Gounder et al., Sorafenib for advanced and refractory desmoid tumors, N Engl J Med, PubMed 30575484 (full text PMC6447029)",
+   "date": "2018.12.20",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30575484/"
+  },
+  {
+   "name": "Toulmonde et al., DESMOPAZ, Lancet Oncol, PubMed 31331699",
+   "date": "2019.07.19",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31331699/"
+  },
+  {
+   "name": "RINGSIDE phase II study of varegacestat (Part A), J Clin Oncol 44(32):3151-3162, PubMed 42848980",
+   "date": "2026.10.08",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42848980/"
+  },
+  {
+   "name": "Immunome press release: EMA validation of varegacestat MAA",
+   "date": "2026.10.30",
+   "url": "https://www.stocktitan.net/news/IMNM/immunome-announces-ema-validation-of-marketing-authorization-59nvuhiawjom.html"
+  },
+  {
+   "name": "Immunome press release: additional RINGSIDE data at ESMO 2026",
+   "date": "2026.10.26",
+   "url": "https://www.stocktitan.net/news/IMNM/immunome-presents-additional-clinical-data-for-varegacestat-in-zgzqrdpad4mm.html"
+  },
+  {
+   "name": "Immunome Q3 2026 financial results",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/IMNM/immunome-reports-third-quarter-2026-financial-results-and-provides-gp0ojlyj63h9.html"
+  },
+  {
+   "name": "Finviz IMNM news index (NDA submission 29 Apr 2026, acceptance 8 Jul 2026 headlines)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=IMNM"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04871282 (RINGSIDE)",
+   "date": "2026.11.24",
+   "url": "https://clinicaltrials.gov/study/NCT04871282"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05919264 (FOG-001 / zolucatetide)",
+   "date": "2026.10.07",
+   "url": "https://clinicaltrials.gov/study/NCT05919264"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07541430 (ES014 Phase 2)",
+   "date": "2026.10.21",
+   "url": "https://clinicaltrials.gov/study/NCT07541430"
+  },
+  {
+   "name": "Parabilis zolucatetide ESMO 2026 data summary (secondary report of the 24 Oct 2026 company release)",
+   "date": "2026.10.26",
+   "url": "https://pharmacally.com/?p=26794"
+  },
+  {
+   "name": "OncLive: FOG-001 safety and activity in desmoid tumors (ESMO 2025)",
+   "date": "2025.12.17",
+   "url": "https://www.onclive.com/view/fog-001-is-safety-yields-antitumor-activity-in-desmoid-tumors"
+  },
+  {
+   "name": "SpringWorks press releases (FY2024 Ogsiveo revenue, EU approval 18 Aug 2025)",
+   "date": "2025.02.20",
+   "url": "https://www.stocktitan.net/news/SWTX/"
+  },
+  {
+   "name": "Merck KGaA Q3 2026 results coverage (Ogsiveo +24.5% organic)",
+   "date": "2026.11.13",
+   "url": "https://www.chemeurope.com/en/news/1190328/merck-delivers-solid-q3-2026-results-and-advances-strategic-priorities-across-the-business.html"
+  },
+  {
+   "name": "Merck KGaA 2025 annual report, Healthcare section (EUR 134M figure from search summary; PDF text not readable)",
+   "date": "2026.03.05",
+   "url": "https://reports.emdgroup.com/en/annualreport/2025/_assets/downloads/hlc-healthcare-emd-ar25.pdf"
+  }
+ ],
+ "researchNotes": "Confirmed this session: nirogacestat label (efficacy, adverse reactions, dose reductions, discontinuation), DeFi, sorafenib and DESMOPAZ publications, RINGSIDE registry record, varegacestat FDA date and EMA validation, Immunome cash, ES014, tegavivint and zolucatetide registry records. Not confirmed because the ASCO 2026 release and Immunome investor site were unreachable: varegacestat 80% dose reductions, grade 3 or higher 57%, hypophosphatemia 34%, ovarian toxicity 20 of 36, the 2.42-point pain change, the BMS royalty buyout and Ayala milestones (all from the company record). RINGSIDE Part B is unpublished; the JCO paper covers Part A only (n=42; open-label extension response rate 57.1% in 29 patients at 1.2 mg). Ogsiveo sales: 2024 US $172.0M is the last full-year figure confirmed; EUR 134M for post-closing 2025 comes from a search summary of Merck KGaA's annual report. Epidemiology figures, zolucatetide's modality and the nirogacestat label warnings list are from memory (unverified). Zolucatetide's 72.2% rests on 18 patients with week 32 scans and is not comparable to randomized data, so it is excluded from the charts. Left out: methotrexate with vinblastine and pegylated liposomal doxorubicin (older chemotherapy, no controlled data), tegavivint (Children's Oncology Group Phase 1/2 in patients up to age 30, no desmoid data, primary completion Jun 2028), NCI nivolumab/ipilimumab and other sarcoma trials, and FAP-related assets (ST316, REC-4881, E7386). Sorafenib and pazopanib carry Phase 3 and Phase 2 only because the status field requires a stage; both are off-label and unfiled.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "vactosertib + imatinib",
+    "company": "Investigator-initiated at Yonsei University / Severance Hospital (registry lead sponsor Hyo Song Kim); vactosertib is MedPacto's, and MedPacto's own Phase 2 (NCT06219733) is WITHDRAWN (strategy change)",
+    "stage": "Phase 1b/2, open-label, multicenter, single arm (NCT03802084), registry status COMPLETED; the registry page was last updated May 2024, so current status is not confirmed from a page dated within the last year",
+    "why": "Single-arm trial with no placebo arm, so no PFS hazard ratio. The Clin Cancer Res 2024 abstract reports confirmed partial response in 7 of 27 evaluated patients (25.9%) and progression-free rate 96.3% at 16 weeks and 81.0% at 1 year. These are different endpoints from a placebo-controlled hazard ratio. The abstract gives no AE-discontinuation figure. No value is given."
+   },
+   {
+    "drug": "tegavivint (BC2059)",
+    "company": "Children's Oncology Group (registry lead sponsor); Iterion Therapeutics not confirmed",
+    "stage": "Phase 1/2 (NCT04851119), recruiting, registry page updated 25 Aug 2026; multi-tumor-type basket trial, n=147 estimated, primary completion Jun 2028 (estimated)",
+    "why": "No desmoid results posted or published in the pages opened (hasResults false); desmoid is only one of many tumor cohorts. Nothing is available to compare on either metric. No value is given."
+   },
+   {
+    "drug": "ES014",
+    "company": "Elpiscience (Suzhou) Biopharma",
+    "stage": "Phase 2 (NCT07541430), recruiting, registry updated 21 Oct 2026; single-arm, n=50 estimated, primary completion Jan 2028 (estimated)",
+    "why": "Already in the class table. No efficacy or safety data have been disclosed, so no value can be filed. No value is given."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "pazopanib",
+    "why": "Value 2.1% (1 of 48) for 'Discontinuation due to adverse events on active drug'. This was computed by the colleague from the ClinicalTrials.gov participant-flow 'Adverse Event' withdrawal reason, where 'completed' means contributing data to the 6-month non-progression analysis. It is not a reported treatment-discontinuation rate, so it is a different measure from the other entries, and the abstract and registry do not report one. It cannot be confirmed from a source opened."
+   },
+   {
+    "drug": "pegylated liposomal doxorubicin (PLD): whole addition, both values (PFS HR 0.05; AE discontinuation 0)",
+    "why": "The numbers match the Clin Cancer Res 2026 paper and the registry. However, NCT05561036 is a completed Phase 3, outside the Phase 2 scope of this sweep, and trial phase is not an allowed difference under the comparability rules. PLD is also a generic, off-label drug with no sponsor or development program that the class record already lists in standard of care. Dropped under the when-in-doubt rule."
+   },
+   {
+    "drug": "vactosertib + imatinib, tegavivint and ES014 (as listings with values)",
+    "why": "Kept only as notComparable with no values, with sponsor, status and stage corrected. The draft's 'sponsor not confirmed' for vactosertib, its 'Iterion Therapeutics' sponsor and 'only preclinical and Phase 1 entries' for tegavivint, and its 'ongoing' wording were wrong or unsupported against the registry. No values were retained."
+   }
+  ],
+  "notes": "No values survive review, so the draft adds nothing to the class record. I opened the DESMOPAZ registry results and abstract, the PLD paper and registry record, and the registry records and abstract for vactosertib, tegavivint and ES014. The colleague's pazopanib 2.1% AE-discontinuation figure was computed from the registry participant-flow table, not reported. That table's 'completed' milestone means contributing data to the 6-month non-progression primary analysis, so its 'Adverse Event' withdrawal reason (1 of 48) is not a treatment-discontinuation rate. The abstract does not report discontinuation either, and 20 of 48 pazopanib patients had serious adverse events (registry), so the value was dropped. The PLD Phase 3 (NCT05561036) figures matched the paper (PFS HR 0.05, 95% CI 0.01 to 0.17, investigator-assessed RECIST 1.1, n=73 randomized 2:1 at a single center, 50 mg/m2 q4 weeks x6, crossover allowed; no AE discontinuation among 47 treated). It was removed because the sweep covers Phase 2 drugs and a Phase 3 is not an allowed difference, and because PLD is a generic, sponsor-less, off-label standard-of-care option the class record already lists, rather than a pipeline challenger. The registry record is stale (status Unknown, last updated Sep 2022), and the paper's HR and zero-discontinuation figure are single-center and investigator-assessed. If the tracker owner wants completed Phase 3 placebo-controlled data, PLD can be added in a separate pass with those caveats. The draft also stated that PLD is a 'double-blind' trial; the paper says double-blind, but the registry lists single masking (care provider). Not found: any Phase 2 desmoid drug with a placebo-controlled PFS hazard ratio or an AE-discontinuation rate beyond what the class record already holds. Zolucatetide, tegavivint and ES014 have no usable data on either metric. Company press pages were not queried, and no web search was used."
+ }
+}

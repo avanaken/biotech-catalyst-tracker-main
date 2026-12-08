@@ -1,0 +1,656 @@
+{
+ "id": "retinal-vascular-disease",
+ "name": "Retinal vascular disease: wet AMD, diabetic macular edema, vein occlusion and diabetic retinopathy",
+ "area": "Ophthalmology",
+ "definition": "Vascular eye diseases in which VEGF-driven leakage or new vessel growth damages the retina: neovascular (wet) age-related macular degeneration (AMD), diabetic macular edema (DME), diabetic retinopathy (DR) and macular edema after retinal vein occlusion (RVO). Patients are mostly adults over 50 (wet AMD, RVO) or people with long-standing diabetes (DME, DR).",
+ "epidemiology": "Roughly 1.5 to 2 million Americans have wet AMD or late AMD with neovascularization, about 9 million US adults have diabetic retinopathy, and several hundred thousand have DME (all rounded from memory, unverified). RVO is the second most common retinal vascular disease after DR (prevalence figure unverified). Most diagnosed wet AMD, DME and RVO patients receive injections, but only a minority of DR patients do (unverified).",
+ "standardOfCare": "First-line care is an intravitreal anti-VEGF injection: aflibercept 2 mg (Eylea) or its biosimilars, faricimab (Vabysmo), aflibercept 8 mg (Eylea HD) and ranibizumab, with off-label bevacizumab widely used as a payer-mandated first step; an ophthalmic bevacizumab (Lytenava, monthly) was approved for wet AMD in July 2026 and launches before the end of 2026. Patients get monthly loading doses, then injections every 8 to 16 weeks (every 20 weeks may be considered after one year with Eylea HD), tracked by optical coherence tomography. Susvimo, a refillable ranibizumab implant, is reserved for patients who already responded to at least two injections; steroid implants and laser are used in DME, RVO and DR when anti-VEGF response is poor.",
+ "standardOfCareShort": "Eylea, Eylea HD, Vabysmo, biosimilars, bevacizumab",
+ "marketSize": "The four leading brands (Eylea, Eylea HD, Vabysmo, Pavblu) sell about $13B a year worldwide on 2026 annualised figures: Eylea HD $3.8B and Eylea 2 mg $3.0B (nine-month worldwide sales of $2,846M and $2,240M), Vabysmo about CHF 4.3B (nine-month CHF 3,196M), and Pavblu about $1.2B (Q3 2026 sales of $300M times four). In the US in Q3 2026 Eylea HD grew 62% to $699M while Eylea 2 mg fell 41% to $400M, so combined US Eylea sales were $1.10B, down 1%.",
+ "unmetNeed": "Patients and clinics want fewer injections without losing vision, since monthly to every-3-month visits drive under-treatment and vision loss in real-world use. In DR, anti-VEGF improves severity scores but has not shown a clear vision gain, so most patients go untreated until macular edema develops.",
+ "drugs": [
+  {
+   "drug": "tarcocimab tedromer",
+   "brand": "Zenkuda",
+   "company": "Kodiak Sciences",
+   "ticker": "KOD",
+   "tracked": true,
+   "trackedTicker": "KOD",
+   "mechanism": "Anti-VEGF-A antibody conjugated to a phosphorylcholine biopolymer to extend ocular half-life",
+   "modality": "Antibody biopolymer conjugate",
+   "status": "Phase 3",
+   "statusDetail": "DAYBREAK met non-inferiority in wet AMD on 28 Sep 2026; one BLA for wet AMD, DR and RVO planned for Q4 2026 (not announced as submitted as of 25 Nov 2026); FDA decision estimated Dec 2027",
+   "dosing": "Intravitreal 5 mg; four monthly loads then individualized dosing every 4 to 24 weeks (DR: baseline, weeks 4, 8, 20 and 44)",
+   "keyTrial": "DAYBREAK (NCT06556368), Phase 3, n=667 randomized 1:1:1, treatment-naive wet AMD, versus aflibercept 2 mg every 8 weeks; also GLOW1/GLOW2 (DR, n=253/255, sham) and BEACON (RVO, n=568, aflibercept)",
+   "efficacy": "Wet AMD: +7.2 letters versus +7.6 for aflibercept at week 48 (non-inferiority p=0.0007; margin not disclosed); 54% on six-month dosing. DR (GLOW2): 62.5% versus 3.3% with 2-step DRSS improvement at week 48. RVO (BEACON, older formulation): +13.0 versus +15.5 letters at week 24.",
+   "safety": "DAYBREAK: 0% intraocular inflammation, cataract 0.5% versus 0.9%. Older formulation: inflammation 3.3% versus 0.4% in DAYLIGHT; serious adverse events 12.7% versus 8.1% in BEACON; failed DME trials showed cataract 19% versus 9%.",
+   "differentiation": "Longest maximum dosing interval (24 weeks) with controlled Phase 3 data in wet AMD and the lightest regimen in DR, but a late entrant from a company with no commercial infrastructure.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/KOD/"
+  },
+  {
+   "drug": "tabirafusp tedromer",
+   "brand": "KSI-501",
+   "company": "Kodiak Sciences",
+   "ticker": "KOD",
+   "tracked": true,
+   "trackedTicker": "KOD",
+   "mechanism": "Bispecific anti-IL-6 antibody fused to a VEGF trap on Kodiak's biopolymer",
+   "modality": "Bispecific antibody biopolymer conjugate",
+   "status": "Phase 3",
+   "statusDetail": "ALTO Phase 3 in DME (n=910) started 3 Aug 2026 and is recruiting; estimated primary completion 31 Aug 2028, so topline falls after the tracker window. Wet AMD arm of DAYBREAK met non-inferiority on 28 Sep 2026",
+   "dosing": "Intravitreal 5 mg; six monthly loads then every 8 weeks or individualized every 4 to 24 weeks (ALTO)",
+   "keyTrial": "ALTO (NCT07734844), Phase 3, n=910 randomized 5:3:5, DME, versus aflibercept 2 mg every 8 weeks after five loads; primary endpoint BCVA change at week 52",
+   "efficacy": "No DME data. DAYBREAK wet AMD: +6.3 letters versus +7.6 for aflibercept (non-inferiority p=0.0036), anatomical key secondary endpoint p<0.0001.",
+   "safety": "DAYBREAK: intraocular inflammation 0.4% (one case), no vasculitis, endophthalmitis or cataract events (aflibercept cataract 0.9%).",
+   "differentiation": "Only IL-6 plus VEGF bispecific in late-stage retina; the bet is that IL-6 blockade adds benefit in inflammatory DME.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07734844"
+  },
+  {
+   "drug": "aflibercept 2 mg",
+   "brand": "Eylea",
+   "company": "Regeneron (ex-US: Bayer)",
+   "ticker": "REGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "VEGF-A, VEGF-B and PlGF trap",
+   "modality": "Fusion protein",
+   "status": "Approved",
+   "statusDetail": "US approval 2011; label covers wet AMD, RVO, DME, DR and retinopathy of prematurity; biosimilars on market since Oct 2024",
+   "dosing": "Intravitreal 2 mg every 4 weeks for 3 months (wet AMD), then every 8 weeks; DME and DR five monthly doses then every 8 weeks; RVO every 4 weeks",
+   "keyTrial": "VIEW1/VIEW2 (wet AMD, about 1,200 patients each vs ranibizumab); VIVID/VISTA (DME, vs laser); COPERNICUS/GALILEO/VIBRANT (RVO)",
+   "efficacy": "Wet AMD week 52 (every 8 weeks): +7.9 letters (VIEW1) and +8.9 (VIEW2) versus +8.1 and +9.4 for ranibizumab. DME week 52 (every 8 weeks): +10.7 letters in both VIVID and VISTA versus +1.2 and +0.2 for laser.",
+   "safety": "Wet AMD: conjunctival hemorrhage 25%, eye pain 9%, cataract 7%, vitreous detachment 6%, floaters 6%, raised eye pressure 5%. No boxed warning.",
+   "differentiation": "The reference standard and the comparator in nearly every new trial, now losing share to its own 8 mg version and to biosimilars.",
+   "annualSalesUSDm": 2987,
+   "salesYear": "9M 2026 annualised, worldwide (9M $2,240M; US Q3 2026 $400M, down 41%)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f96cfd69-da34-41ee-90a9-610a4655cd1c"
+  },
+  {
+   "drug": "aflibercept 8 mg",
+   "brand": "Eylea HD",
+   "company": "Regeneron (ex-US: Bayer)",
+   "ticker": "REGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "High-dose VEGF-A, VEGF-B and PlGF trap",
+   "modality": "Fusion protein",
+   "status": "Approved",
+   "statusDetail": "US approval 2023; label covers wet AMD, DME, DR and RVO (RVO added Nov 2025; dosing sections revised Apr 2026)",
+   "dosing": "Intravitreal 8 mg every 4 weeks for three doses, then every 8 to 16 weeks (every 20 weeks may be considered after one year of response); DR every 8 to 12 weeks; RVO every 8 weeks after 3 to 5 monthly doses",
+   "keyTrial": "PULSAR (wet AMD, n=1,009), PHOTON (DME/DR, n=658), QUASAR (RVO, n=892), each versus aflibercept 2 mg",
+   "efficacy": "Wet AMD week 48 (PULSAR): +6.1 letters (every 12 weeks) and +5.9 (every 16 weeks) versus +7.0 for 2 mg every 8 weeks, non-inferior on a 4-letter margin. RVO week 36 (QUASAR): +17.0 and +17.9 versus +17.1 for 2 mg every 4 weeks. At week 96, 86.6% (every 12 weeks) and 78.4% (every 16 weeks) kept or extended their interval (post hoc analysis).",
+   "safety": "PULSAR: cataract 10% (same as 2 mg), raised eye pressure 4 to 5% versus 3%, intraocular inflammation 1 to 2%, conjunctival hemorrhage 3%. No boxed warning.",
+   "differentiation": "The incumbent durable option, with a label covering all four indications and an existing retina salesforce.",
+   "annualSalesUSDm": 3795,
+   "salesYear": "9M 2026 annualised, worldwide (9M $2,846M; US Q3 2026 $699M, +62%)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86d8848b-111b-4da9-8957-7cccef1b8f66"
+  },
+  {
+   "drug": "faricimab",
+   "brand": "Vabysmo",
+   "company": "Roche (Genentech)",
+   "ticker": "ROG (SIX); RHHBY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Bispecific antibody blocking VEGF-A and angiopoietin-2",
+   "modality": "Bispecific antibody",
+   "status": "Approved",
+   "statusDetail": "US approval January 2022 for wet AMD and DME; RVO added later; label covers wet AMD, DME and RVO (no DR); revised April 2026",
+   "dosing": "Intravitreal 6 mg; four monthly loads then up to every 16 weeks (wet AMD); DME every 4 weeks for 6 doses then every 8 weeks, or variable interval; RVO every 4 weeks",
+   "keyTrial": "TENAYA/LUCERNE (wet AMD, about 670 each), YOSEMITE/RHINE (DME, about 940 each), BALATON/COMINO (RVO), all versus aflibercept 2 mg",
+   "efficacy": "Wet AMD (average of weeks 40, 44, 48): +5.8 (TENAYA) and +6.6 (LUCERNE) letters versus +5.1 and +6.6; 45% on every 16 weeks at week 48. DME year 1: +10.7 to +11.8 letters versus +10.3 to +10.9 (from the pivotal publications, unverified on the label). RVO week 24: +16.9 versus +17.3 to +17.5.",
+   "safety": "Wet AMD: conjunctival hemorrhage 7%, cataract 3%, raised eye pressure 3%, intraocular inflammation 2% (aflibercept 1%), retinal pigment epithelial tear 3%. DME: cataract 15% versus 12%. No boxed warning.",
+   "differentiation": "First bispecific in the class and the main durable rival to Eylea HD, with strong DME uptake.",
+   "annualSalesUSDm": 5300,
+   "salesYear": "9M 2026 annualised, worldwide (CHF 3,196M for 9M, +10% at constant exchange rates; US CHF 2,060M, +2%); USD conversion at about 1.25 per CHF (unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04cc9ef7-c02a-4e92-a655-0062674e8487"
+  },
+  {
+   "drug": "ranibizumab",
+   "brand": "Lucentis; Susvimo (port delivery)",
+   "company": "Roche (Genentech); Novartis ex-US for Lucentis",
+   "ticker": "ROG (SIX); RHHBY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "VEGF-A binding antibody fragment",
+   "modality": "Antibody fragment; Susvimo is a refillable ocular implant",
+   "status": "Approved",
+   "statusDetail": "Lucentis US approval 2006 with biosimilars (Byooviz, Cimerli) on market; Susvimo approved for wet AMD, DME and DR (label revised Sep 2025)",
+   "dosing": "Lucentis 0.5 mg intravitreal monthly; Susvimo refill-exchange every 24 weeks (wet AMD, DME) or every 36 weeks (DR) in patients who already responded to at least two injections",
+   "keyTrial": "Archway (wet AMD, n=415), Pagoda (DME, n=634), Pavilion (DR, n=174), each versus monthly ranibizumab or observation",
+   "efficacy": "Archway (average of weeks 36 and 40): +0.2 versus +0.5 letters, difference -0.3 (95% CI -1.7 to 1.1), equivalent within 4.5 letters. Pagoda: +9.6 versus +9.4. Pavilion: 80% versus 9% with 2-step DRSS improvement versus observation at week 52.",
+   "safety": "Susvimo boxed warning for endophthalmitis, up to 3 times the monthly-injection rate: 1.7% versus 0.5% in Archway (2% including extensions), 0% versus 0.3% in Pagoda. Vitreous hemorrhage and conjunctival erosion rates are not confirmed (unverified).",
+   "differentiation": "Susvimo is the only approved implant offering six-month dosing, at the price of surgery and a boxed endophthalmitis warning.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not reported separately by Roche (0 is a placeholder, not zero sales)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c6d9e2a-9a77-4d11-b692-de87cfde3444"
+  },
+  {
+   "drug": "aflibercept-ayyh",
+   "brand": "Pavblu",
+   "company": "Amgen",
+   "ticker": "AMGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Aflibercept 2 mg biosimilar (VEGF trap)",
+   "modality": "Fusion protein (biosimilar)",
+   "status": "Approved",
+   "statusDetail": "US approval 2024, launched Oct 2024; label covers wet AMD, RVO, DME and DR. Biocon's interchangeable Yesafili launched 3 Aug 2026 as the second US aflibercept biosimilar; Sandoz (Q4 2026), Celltrion (31 Dec 2026) and Samsung Bioepis (Jan 2027) may follow under settlements",
+   "dosing": "Intravitreal 2 mg every 4 weeks for 12 weeks (wet AMD), then every 8 weeks (every 12 weeks possible after one year)",
+   "keyTrial": "Biosimilarity programme versus Eylea 2 mg (trial details not reviewed)",
+   "efficacy": "Approved on biosimilarity to Eylea 2 mg; efficacy follows the Eylea label. Amgen is also running ABP 938, an 8 mg biosimilar candidate, versus Eylea HD in wet AMD (NCT07614776, n=304, primary completion Jul 2027).",
+   "safety": "Same class profile as Eylea 2 mg; no boxed warning; label does not claim interchangeability.",
+   "differentiation": "Lowers the price floor for 2 mg aflibercept: Q3 2026 sales $300M, up 41%, on 71% more volume and 18% lower net price.",
+   "annualSalesUSDm": 1200,
+   "salesYear": "Q3 2026 annualised",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06"
+  },
+  {
+   "drug": "axitinib intravitreal implant",
+   "brand": "Axpaxli (OTX-TKI)",
+   "company": "Ocular Therapeutix",
+   "ticker": "OCUL",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Sustained-release tyrosine kinase inhibitor (axitinib) in a bioresorbable hydrogel implant blocking all VEGF receptors",
+   "modality": "Small-molecule implant",
+   "status": "Phase 3",
+   "statusDetail": "SOL-1 met its primary endpoint Feb 2026; FDA pre-NDA meeting positive (15 Sep 2026); 505(b)(2) NDA planned Q4 2026 (not yet submitted), with a possible 2027 launch; SOL-R (n=640) topline Q1 2028",
+   "dosing": "Single intravitreal implant 0.45 mg, re-dosed about every 6 months",
+   "keyTrial": "SOL-1 (NCT06223958), Phase 3 superiority trial under special protocol assessment, n=344, treatment-naive wet AMD, one implant versus one aflibercept 2 mg dose after two aflibercept loads",
+   "efficacy": "Primary endpoint, vision maintained (loss under 15 letters) at week 36: 74.1% versus 55.8% (p=0.0006); week 52: 65.9% versus 44.2%; rescue-free at week 52: 68.8% versus 47.7%. Mean letter gain not disclosed.",
+   "safety": "No treatment-related ocular or systemic serious adverse events, and no endophthalmitis, vasculitis, retinal detachment or implant migration in the implant arm through week 52; floaters from hydrogel resorption reported (unverified).",
+   "differentiation": "The first TKI depot with a positive Phase 3, but its win is against a single aflibercept dose on a lenient endpoint, not a standard regimen, and the NDA is not yet filed.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.biospace.com/press-releases/ocular-therapeutix-reports-positive-results-from-landmark-sol-1-phase-3-superiority-trial-in-wet-amd"
+  },
+  {
+   "drug": "vorolanib intravitreal insert",
+   "brand": "Duravyu (EYP-1901)",
+   "company": "EyePoint Pharmaceuticals",
+   "ticker": "EYPT",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Sustained-release tyrosine kinase inhibitor (vorolanib) in a bioerodible insert",
+   "modality": "Small-molecule insert",
+   "status": "Phase 3",
+   "statusDetail": "Wet AMD: did not establish non-inferiority in either Phase 3 trial (LUGANO 17 Aug 2026, LUCIA 19 Oct 2026); EyePoint cut about 53% of staff on 19 Oct 2026 and plans to end the wet AMD trials early. DME Phase 3 COMO and CAPRI (over 550 patients) topline early Q4 2027",
+   "dosing": "Intravitreal 2.7 mg insert every 24 weeks with supplemental aflibercept as needed",
+   "keyTrial": "LUGANO (n=432) and LUCIA (n=475), wet AMD, versus aflibercept 2 mg every 8 weeks; primary endpoint BCVA change averaged at weeks 52 and 56",
+   "efficacy": "Primary endpoint missed in both trials (letter values not disclosed); LUGANO passed only in an ad hoc analysis excluding 9 of 211 Duravyu patients (nominal p=0.0096). Treatment burden down 42% (LUGANO) and 38% (LUCIA); 52 to 54% supplement-free to week 56.",
+   "safety": "Company reports no difference from aflibercept in cataract, eye pressure or inflammation and no insert migration or vasculitis (no rates disclosed); 9 of 211 Duravyu patients lost 15 or more letters for non-wet AMD reasons in LUGANO, none on aflibercept.",
+   "differentiation": "The read-across: a TKI depot delivered fewer injections but failed to match aflibercept vision, so Axpaxli's SOL-R matters.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/EYPT/eye-point-announces-topline-results-from-lucia-the-second-pivotal-pya6z125y3nc.html"
+  },
+  {
+   "drug": "surabgene lomparvovec",
+   "brand": "ABBV-RGX-314 (sura-vec)",
+   "company": "AbbVie / REGENXBIO",
+   "ticker": "ABBV; RGNX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAV8 vector delivering an anti-VEGF Fab gene",
+   "modality": "Gene therapy (subretinal surgery in wet AMD; suprachoroidal in DR)",
+   "status": "Phase 3",
+   "statusDetail": "Pivotal ATMOSPHERE and ASCENT topline expected Q4 2026 (ASCENT primary completion 20 Oct 2026; ATMOSPHERE Dec 2026 estimated); global filings in wet AMD expected 2027",
+   "dosing": "One-time subretinal injection (wet AMD)",
+   "keyTrial": "ATMOSPHERE (NCT04704921, Phase 2b/3, n=671) versus monthly ranibizumab; ASCENT (NCT05407636, n=735) versus aflibercept 2 mg every 8 weeks; primary endpoint BCVA change at week 54",
+   "efficacy": "No pivotal data yet; ASCENT tests non-inferiority to aflibercept on BCVA at week 54.",
+   "safety": "Pivotal safety not disclosed; requires subretinal surgery and immunosuppression-related monitoring (earlier-phase profile not re-verified, unverified).",
+   "differentiation": "A one-time treatment that could remove the injection schedule entirely, with a suprachoroidal Phase 2b/3 in DR (NAAVIGATE) also enrolling after a $100M AbbVie milestone in July 2026.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+  },
+  {
+   "drug": "4D-150",
+   "brand": "4D-150",
+   "company": "4D Molecular Therapeutics (partner Otsuka ex-US)",
+   "ticker": "FDMT",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAV intravitreal gene therapy expressing aflibercept and a VEGF-C inhibitor",
+   "modality": "Gene therapy (single intravitreal injection)",
+   "status": "Phase 3",
+   "statusDetail": "4FRONT-1 (n=523 randomized) topline Q2 2027; 4FRONT-2 (n=531) topline H2 2027; 4SIGHT in DME (n=514) initiated, primary completion estimated Jan 2029",
+   "dosing": "Single intravitreal injection 3E10 vg/eye",
+   "keyTrial": "4FRONT-1 and 4FRONT-2 (wet AMD), versus aflibercept 2 mg; primary endpoint BCVA at week 52",
+   "efficacy": "No Phase 3 data. Phase 2 two-year PRISM data (July 2026) reported maintained vision and less treatment burden with no numbers disclosed.",
+   "safety": "Company reports a favorable, predictable safety profile at two years; no rates disclosed.",
+   "differentiation": "Office-based intravitreal gene therapy, avoiding surgery, with both wet AMD pivotals fully randomized and cash of $375M into at least H2 2028.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/FDMT/4dmt-reports-third-quarter-2026-financial-results-operational-wo0u7n7u4afu.html"
+  },
+  {
+   "drug": "ixoberogene soroparvovec",
+   "brand": "Ixo-vec",
+   "company": "Eli Lilly (acquired Adverum, completed Dec 2025)",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAV.7m8 vector delivering aflibercept",
+   "modality": "Gene therapy (single intravitreal injection)",
+   "status": "Phase 3",
+   "statusDetail": "ARTEMIS (n=311) fully enrolled, primary completion 22 Dec 2026 (estimated); topline last guided Q1 2027 by Adverum before the acquisition; AQUARIUS (n=534) recruiting, primary completion Nov 2027",
+   "dosing": "Single intravitreal injection 6E10 vg/eye after three aflibercept loads",
+   "keyTrial": "ARTEMIS (NCT06856577), Phase 3, wet AMD, versus aflibercept 2 mg every 8 weeks; primary endpoint BCVA averaged at weeks 52 and 56",
+   "efficacy": "No Phase 3 data. Phase 2 LUNA reported large injection reductions (about 80%, unverified) with vision maintained.",
+   "safety": "Earlier-phase profile showed mild to moderate ocular inflammation controlled with steroid drops (rates not re-verified).",
+   "differentiation": "Backed by Lilly, whose resources and trial pace could make it the first intravitreal gene therapy filing.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06856577"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Wet AMD: mean change in BCVA from baseline at about week 48, treatment-naive patients (letters)",
+   "unit": "letters",
+   "higherIsBetter": true,
+   "caveat": "Different trials, different timepoints (week 48 point estimate versus average of weeks 40, 44 and 48) and different loading and comparator regimens; each drug was tested for non-inferiority to aflibercept 2 mg, so differences of 1 to 2 letters are within noise. The aflibercept 2 mg bar is the DAYBREAK comparator; the same drug scored +7.0 in PULSAR and +5.1 and +6.6 in TENAYA and LUCERNE.",
+   "values": [
+    {
+     "drug": "tarcocimab tedromer",
+     "value": 7.2,
+     "note": "DAYBREAK, week 48, individualized dosing every 4 to 24 weeks"
+    },
+    {
+     "drug": "tabirafusp tedromer",
+     "value": 6.3,
+     "note": "DAYBREAK, average of weeks 40, 44 and 48 (per company record)"
+    },
+    {
+     "drug": "aflibercept 2 mg",
+     "value": 7.6,
+     "note": "DAYBREAK comparator, every 8 weeks (VIEW1 +7.9, VIEW2 +8.9 at week 52)"
+    },
+    {
+     "drug": "aflibercept 8 mg",
+     "value": 6.1,
+     "note": "PULSAR, every 12 weeks, week 48 (every 16 weeks +5.9; 2 mg +7.0)"
+    },
+    {
+     "drug": "faricimab",
+     "value": 6.2,
+     "note": "Simple average of TENAYA +5.8 and LUCERNE +6.6 (similar sizes), average of weeks 40, 44, 48 (aflibercept +5.1 and +6.6)"
+    }
+   ]
+  },
+  {
+   "name": "Wet AMD: intraocular inflammation rate through year 1 (% of patients)",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Rates come from different trials with different adverse event definitions and reporting windows. DAYBREAK arms had about 220 patients each, so 0% and 0.4% cannot be separated from 1 to 2%, and the older tarcocimab formulation had 3.3% inflammation in DAYLIGHT.",
+   "values": [
+    {
+     "drug": "tarcocimab tedromer",
+     "value": 0,
+     "note": "DAYBREAK, year 1, commercial formulation"
+    },
+    {
+     "drug": "tabirafusp tedromer",
+     "value": 0.4,
+     "note": "DAYBREAK, year 1 (one case)"
+    },
+    {
+     "drug": "aflibercept 2 mg",
+     "value": 1,
+     "note": "Comparator arm in TENAYA/LUCERNE per Vabysmo label (2% in the PULSAR 2 mg arm)"
+    },
+    {
+     "drug": "aflibercept 8 mg",
+     "value": 2,
+     "note": "PULSAR, every 12 weeks, to week 48 (every 16 weeks 1%)"
+    },
+    {
+     "drug": "faricimab",
+     "value": 2,
+     "note": "TENAYA/LUCERNE pooled, per Vabysmo label"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "KOD",
+   "assetId": "zenkuda-wet-amd",
+   "drug": "tarcocimab tedromer (Zenkuda), wet AMD",
+   "verdict": "Comparable",
+   "summary": "DAYBREAK met non-inferiority to aflibercept 2 mg (+7.2 versus +7.6 letters) with 54% of patients on six-month dosing and no intraocular inflammation. Vision and safety match the class, and the durability edge is unproven until the margin, mean injection count and year-2 data are disclosed. It would arrive about four years after Eylea HD and almost six after Vabysmo from a company with no salesforce.",
+   "efficacyVs": "+7.2 letters versus +7.6 for aflibercept 2 mg (p=0.0007 for non-inferiority, margin undisclosed); Eylea HD (+6.1 at week 48) and Vabysmo (+5.8 to +6.6) show similar gains in separate trials, and none shows superior vision.",
+   "safetyVs": "0% intraocular inflammation and 0.5% cataract in DAYBREAK versus 2% inflammation for Vabysmo and Eylea HD (cataract 3% and 10%); with about 220 patients per arm and a 3.3% rate on the older formulation, one trial is the only clean data set.",
+   "convenienceVs": "54% on six-month dosing at one year compares with 45% on every 16 weeks for Vabysmo at week 48 (label) and an Eylea HD label that allows every 20 weeks only after one year. Dosing is individualized under strict retreatment criteria, mean injection counts are unpublished and the comparison is cross-trial.",
+   "timingAndCommercial": "BLA planned for Q4 2026 with an FDA decision around Dec 2027, after Axpaxli (NDA Q4 2026), Lytenava (launching before end 2026) and several aflibercept biosimilars. Eylea HD US sales were $699M in Q3 2026 (+62%); Kodiak held $88.7M cash at 30 Sep 2026 plus $69M net raised after quarter end and guides to runway into 2027, so a launch needs new capital or a partner; Baker Bros. takes a 4.5% royalty capped at $450M.",
+   "whatWouldChangeView": "Disclosure of the non-inferiority margin, confidence interval, mean injection count and year-2 durability showing clearly fewer injections than Eylea HD or Vabysmo would move the verdict to Differentiated. A funded or partnered launch plan and an accepted BLA would help; an FDA request for more data would hurt."
+  },
+  {
+   "ticker": "KOD",
+   "assetId": "zenkuda-diabetic-retinopathy",
+   "drug": "tarcocimab tedromer (Zenkuda), diabetic retinopathy",
+   "verdict": "Differentiated",
+   "summary": "Two sham-controlled Phase 3 trials (GLOW1 and GLOW2) met their endpoints, and GLOW2 showed 62.5% of patients with 2-step severity improvement and 85% fewer sight-threatening complications. The limits are that no vision benefit has been shown and DR is rarely treated before macular edema.",
+   "efficacyVs": "62.5% versus 3.3% on 2-step DRSS improvement at week 48 (sham-controlled) is close to aflibercept 2 mg every 16 weeks in PANORAMA (65.2% versus 15.0% for sham at week 52, severe NPDR population) and below the every 8 weeks arm (79.9%). A November 2026 meta-analysis found anti-VEGF improves severity without a clear vision gain.",
+   "safetyVs": "GLOW2 showed no inflammation and cataract 2.3% versus 1.6% for sham; GLOW1 safety was not re-verified, and the older formulation drove inflammation signals in other trials.",
+   "convenienceVs": "Five injections in year 1 (baseline, weeks 4, 8, 20 and 44) then six-month dosing is lighter than Eylea HD every 8 to 12 weeks, and avoids the implant surgery and boxed endophthalmitis warning of Susvimo (every 36 weeks). Axpaxli's HELIOS-3 (about 620 patients) aims at one injection a year.",
+   "timingAndCommercial": "Part of the single BLA planned for Q4 2026, with FDA decision estimated Dec 2027. Eylea, Eylea HD, Lucentis and Susvimo already carry DR labels, but uptake is small, so revenue depends on payers and retina specialists treating earlier.",
+   "whatWouldChangeView": "Visual outcome or two-year data showing fewer progression events, payer coverage for early DR treatment, or HELIOS-3 results showing an annual TKI implant matches Zenkuda's severity benefit."
+  },
+  {
+   "ticker": "KOD",
+   "assetId": "ksi-501-dme",
+   "drug": "tabirafusp tedromer (KSI-501), DME",
+   "verdict": "Too early to call",
+   "summary": "No DME efficacy data exist; ALTO began in Aug 2026 with primary completion estimated 31 Aug 2028. In wet AMD, KSI-501 met non-inferiority but gave fewer letters than aflibercept (+6.3 versus +7.6) without a vision advantage, so IL-6 blockade has not yet shown added benefit.",
+   "efficacyVs": "DAYBREAK wet AMD: +6.3 versus +7.6 for aflibercept (p=0.0036 for non-inferiority); against faricimab and Eylea HD in DME (about +10 to +12 letters at year 1 in the pivotal trials) there is no like-for-like number.",
+   "safetyVs": "Intraocular inflammation 0.4% with no vasculitis or cataract events in DAYBREAK, compared with 1% inflammation and 15% cataract (aflibercept 12%) for Vabysmo in pooled DME trials per its label; different disease and duration.",
+   "convenienceVs": "Individualized dosing every 4 to 24 weeks after six monthly loads, but ALTO's comparator is aflibercept 2 mg, not Eylea HD or Vabysmo.",
+   "timingAndCommercial": "Topline falls after the tracker window, well behind Duravyu's COMO and CAPRI (early Q4 2027), Merck's remigromig DME Phase 3 program and 4D-150's 4SIGHT; a DME launch would be around 2029 or later.",
+   "whatWouldChangeView": "ALTO showing superiority on vision or retinopathy severity over aflibercept, or an IL-6 signal in DME Phase 2 data; failure of the planned post-hoc wet AMD subgroup analyses to show a benefit would push the verdict toward Behind."
+  },
+  {
+   "ticker": "KOD",
+   "assetId": "zenkuda-rvo",
+   "drug": "tarcocimab tedromer (Zenkuda), retinal vein occlusion",
+   "verdict": "Behind",
+   "summary": "BEACON, run on the older formulation, passed its non-inferiority margin but gave fewer letters than aflibercept (+13.0 versus +15.5) and carried a higher serious adverse event rate. RVO is already covered by Eylea, Eylea HD (RVO added Nov 2025), Vabysmo and Lucentis, with biosimilars and bevacizumab behind them.",
+   "efficacyVs": "Week 24 difference of -2.5 letters (95% CI -4.24 to -0.71) is statistically worse than monthly aflibercept; Vabysmo (BALATON/COMINO, -0.6 and -0.4) and Eylea HD (QUASAR week 36, -0.1 and +0.8) showed smaller gaps or none.",
+   "safetyVs": "Serious adverse events 12.7% versus 8.1% for aflibercept in BEACON, including one serious vitritis case; ocular inflammation and cataract rates were not reviewed.",
+   "convenienceVs": "Nearly half of patients needed no treatment in the second six months and 78% got five or fewer doses in the year, an advantage over monthly competitors in year 1 only.",
+   "timingAndCommercial": "Third indication in the Q4 2026 BLA with a Dec 2027 estimated decision, entering a class where Eylea HD and Vabysmo already hold RVO labels and where RVO is the smallest of the four indications.",
+   "whatWouldChangeView": "A repeat RVO study on the commercial formulation showing letters equal to aflibercept; dropping RVO from the BLA would reduce risk to the other two indications."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "company": "AbbVie / REGENXBIO",
+   "drug": "surabgene lomparvovec (ABBV-RGX-314)",
+   "event": "Topline from ATMOSPHERE (n=671) and ASCENT (n=735) pivotal trials in wet AMD; global filings expected in 2027",
+   "whyItMatters": "The first pivotal readout for a one-time wet AMD gene therapy; a positive result challenges every injectable on durability, including Zenkuda."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Q4 2026 to Jan 2027",
+   "company": "Sandoz, Celltrion, Samsung Bioepis",
+   "drug": "aflibercept biosimilars (Enzeevu, Eydenzelt, Opuviz)",
+   "event": "Settlements allow Sandoz to launch in Q4 2026, Celltrion on 31 Dec 2026 and Samsung Bioepis in Jan 2027, joining Pavblu and Yesafili (launched 3 Aug 2026)",
+   "whyItMatters": "More aflibercept 2 mg competitors will lower the price benchmark that Zenkuda's launch (about Dec 2027) and its non-inferior-to-aflibercept data are priced against."
+  },
+  {
+   "date": "2026-12-15",
+   "dateLabel": "Q4 2026 (submission); decision likely late 2027",
+   "company": "Ocular Therapeutix",
+   "drug": "Axpaxli (axitinib implant)",
+   "event": "NDA submission for wet AMD based on SOL-1 under 505(b)(2) after a positive pre-NDA meeting; company references a 2027 launch",
+   "whyItMatters": "A TKI depot could reach market before Zenkuda's estimated Dec 2027 decision, with SOL-R topline (Q1 2028) as the confirmatory test."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027 (estimated)",
+   "company": "Eli Lilly (Adverum)",
+   "drug": "ixo-vec",
+   "event": "ARTEMIS Phase 3 topline in wet AMD; Adverum guided Q1 2027 before the acquisition, primary completion 22 Dec 2026",
+   "whyItMatters": "Another one-time gene therapy against aflibercept, adding to the durability competition."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "H1 2027 (estimate from registry dates)",
+   "company": "Merck (EyeBiotech)",
+   "drug": "remigromig (EYE103)",
+   "event": "Phase 3 DME topline versus ranibizumab: first trial (n=984) reached primary completion 14 Jul 2026, second (n=1,054) is due 11 Jan 2027; no topline seen as of 25 Nov 2026",
+   "whyItMatters": "The first large DME Phase 3 readout from a new mechanism, ahead of KSI-501's ALTO trial."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "company": "4D Molecular Therapeutics",
+   "drug": "4D-150",
+   "event": "4FRONT-1 topline (n=523) in wet AMD versus aflibercept 2 mg; 4FRONT-2 (n=531, global) follows in H2 2027",
+   "whyItMatters": "First Phase 3 data for an office-injected gene therapy; success would pressure six-month injectables."
+  },
+  {
+   "date": "2027-10-15",
+   "dateLabel": "Early Q4 2027",
+   "company": "EyePoint Pharmaceuticals",
+   "drug": "Duravyu (vorolanib insert)",
+   "event": "COMO and CAPRI Phase 3 topline in DME versus aflibercept (over 550 patients)",
+   "whyItMatters": "Tests whether the TKI depot works in DME after the wet AMD failures, ahead of KSI-501's ALTO trial."
+  },
+  {
+   "date": "2028-03-31",
+   "dateLabel": "Q1 2028",
+   "company": "Ocular Therapeutix",
+   "drug": "Axpaxli (axitinib implant)",
+   "event": "SOL-R topline (n=640; non-inferiority versus aflibercept 2 mg; primary endpoint moved from week 56 to week 40)",
+   "whyItMatters": "Confirmatory regimen-matched data that decides whether Axpaxli competes with Zenkuda on equal footing."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Kodiak Sciences press release index (DAYBREAK, Q3 2026)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/KOD/"
+  },
+  {
+   "name": "ClinicalTrials.gov: DAYBREAK (NCT06556368)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06556368"
+  },
+  {
+   "name": "ClinicalTrials.gov: ALTO (NCT07734844)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07734844"
+  },
+  {
+   "name": "Ocular Therapeutix: SOL-1 Phase 3 topline results",
+   "date": "2026.02.17",
+   "url": "https://www.biospace.com/press-releases/ocular-therapeutix-reports-positive-results-from-landmark-sol-1-phase-3-superiority-trial-in-wet-amd"
+  },
+  {
+   "name": "Ocular Therapeutix press release index (pre-NDA meeting, Q3 2026)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/OCUL/"
+  },
+  {
+   "name": "Ocular Therapeutix Q3 2026 results (SOL-R, NDA timing)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-reports-third-quarter-2026-financial-results-c991p0sx5ftv.html"
+  },
+  {
+   "name": "EyePoint LUGANO topline release",
+   "date": "2026.08.17",
+   "url": "https://www.stocktitan.net/news/EYPT/eye-point-announces-topline-data-from-lugano-the-first-of-two-dpho60a976em.html"
+  },
+  {
+   "name": "EyePoint LUCIA topline release",
+   "date": "2026.10.19",
+   "url": "https://www.stocktitan.net/news/EYPT/eye-point-announces-topline-results-from-lucia-the-second-pivotal-pya6z125y3nc.html"
+  },
+  {
+   "name": "EyePoint press release index (Q3 2026, strategic prioritization)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/EYPT/"
+  },
+  {
+   "name": "Regeneron Q3 2026 results (SEC 8-K exhibit 99.1)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000032/exhibit991q32026.htm"
+  },
+  {
+   "name": "EYLEA HD prescribing information (DailyMed)",
+   "date": "2026.04.10",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86d8848b-111b-4da9-8957-7cccef1b8f66"
+  },
+  {
+   "name": "EYLEA prescribing information (DailyMed)",
+   "date": "2026.07.07",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f96cfd69-da34-41ee-90a9-610a4655cd1c"
+  },
+  {
+   "name": "VABYSMO prescribing information (DailyMed)",
+   "date": "2026.04.22",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04cc9ef7-c02a-4e92-a655-0062674e8487"
+  },
+  {
+   "name": "SUSVIMO prescribing information (DailyMed)",
+   "date": "2025.11.21",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c6d9e2a-9a77-4d11-b692-de87cfde3444"
+  },
+  {
+   "name": "PAVBLU prescribing information (DailyMed)",
+   "date": "2026.11.04",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06"
+  },
+  {
+   "name": "LYTENAVA prescribing information (DailyMed)",
+   "date": "2026.11.02",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f9a3014-b3d4-4943-a83a-92a77d8f947c"
+  },
+  {
+   "name": "Roche nine-month 2026 investor update (Vabysmo sales)",
+   "date": "2026.10.22",
+   "url": "https://www.roche.com/investors/updates/inv-update-2026-10-22"
+  },
+  {
+   "name": "Amgen Q3 2026 results (Pavblu sales)",
+   "date": "2026.11.03",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Outlook Therapeutics news index (Lytenava approval and launch plans)",
+   "date": "2026.10.09",
+   "url": "https://www.stocktitan.net/news/OTLK/"
+  },
+  {
+   "name": "REGENXBIO Q3 2026 results (sura-vec timing)",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+  },
+  {
+   "name": "4DMT Q3 2026 results (4FRONT, 4SIGHT)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/FDMT/4dmt-reports-third-quarter-2026-financial-results-operational-wo0u7n7u4afu.html"
+  },
+  {
+   "name": "Adverum press release index (Lilly acquisition, ixo-vec guidance)",
+   "date": "2025.12.09",
+   "url": "https://www.stocktitan.net/news/ADVM/"
+  },
+  {
+   "name": "ClinicalTrials.gov: ARTEMIS ixo-vec (NCT06856577)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06856577"
+  },
+  {
+   "name": "ClinicalTrials.gov: ATMOSPHERE ABBV-RGX-314 (NCT04704921)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04704921"
+  },
+  {
+   "name": "ClinicalTrials.gov: ASCENT ABBV-RGX-314 (NCT05407636)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05407636"
+  },
+  {
+   "name": "ClinicalTrials.gov: 4FRONT-2 4D-150 (NCT07064759)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07064759"
+  },
+  {
+   "name": "ClinicalTrials.gov: remigromig (EYE103) DME Phase 3 (NCT06571045)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06571045"
+  },
+  {
+   "name": "Fierce Pharma: Regeneron settles Eylea patent dispute with Celltrion",
+   "date": "2025.10.22",
+   "url": "https://www.fiercepharma.com/pharma/regeneron-settles-eylea-patent-dispute-celltrion-allowing-another-biosimilar-launch-2026"
+  },
+  {
+   "name": "Goodwin: Biocon launches aflibercept biosimilar in the United States",
+   "date": "2026.08.03",
+   "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/08/biocon-launches-aflibercept-biosimilar-in-the-united-states"
+  },
+  {
+   "name": "Healio: Samsung Bioepis and Regeneron reach settlement (Opuviz January 2027; seen as a search result, page not opened)",
+   "date": "2026.03.20",
+   "url": "https://www.healio.com/news/ophthalmology/20260320/samsung-bioepis-regeneron-reach-settlement-on-aflibercept-biosimilar"
+  },
+  {
+   "name": "PubMed: PANORAMA aflibercept in severe NPDR",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34351414/"
+  },
+  {
+   "name": "PubMed: PULSAR 96-week post hoc analysis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42398914/"
+  }
+ ],
+ "researchNotes": "Verified this session against pages fetched: Eylea, Eylea HD, Vabysmo, Susvimo, Pavblu and Lytenava labels (adverse event rates, pivotal letter changes, dosing, boxed warning); Regeneron Q3 2026 sales; Roche nine-month Vabysmo sales (regions sum to CHF 3,196M); Amgen Pavblu Q3 sales; EyePoint, Ocular, REGENXBIO and 4DMT company pages; ClinicalTrials.gov records for DAYBREAK, ALTO, ARTEMIS, AQUARIUS, ATMOSPHERE, ASCENT and remigromig. Tracked-drug efficacy and safety figures come from the company record and Kodiak's press-release index (p-values, 54%, 0% and 0.4%, cash); the DAYBREAK letter values (+7.2, +6.3, +7.6), margin, injection counts and averaging windows could not be opened in a primary release (403 on Kodiak's IR site). Kodiak's BLA had not been announced as submitted. Unverified: epidemiology figures; Vabysmo DME letter ranges and TENAYA/LUCERNE 16-week share (the 45% is on the label); Vabysmo USD conversion; Susvimo vitreous hemorrhage and conjunctival erosion rates; Axpaxli floaters; ixo-vec LUNA and sura-vec and 4D-150 earlier-phase safety; Eylea HD year-2 interval shares (the draft's 71% and 46.8% were removed). Cross-trial caveats: DAYBREAK, PULSAR and TENAYA/LUCERNE differ in loading, intervals, baseline vision and timepoints; faricimab 6.2 is a simple average of two trials; SOL-1 used a lenient 15-letter vision-maintenance endpoint against a single aflibercept dose; PANORAMA enrolled moderately severe to severe NPDR, so the GLOW comparison is indicative only. Dates: SOL-R topline is Q1 2028 per Ocular's Q3 release although ClinicalTrials.gov shows primary completion Jan 2027 and the Feb 2026 release said Q1 2027. Sandoz Enzeevu and Celltrion Eydenzelt launch status is from settlement reports (Sandoz Q4 2026 window may already be open; no launch announcement found); Opuviz January 2027 comes from a search result. The remigromig readout date is an estimate from registry dates with no Merck statement found. Competitors left out to stay at 12 rows: Lytenava (bevacizumab-vikg, Outlook; approved 24 Jul 2026, monthly 1.25 mg, NORSE TWO 41.7% versus 23.1% on 15-letter gain at month 11 against ranibizumab, NORSE EIGHT missed its non-inferiority margin at week 8 at +4.2 versus +6.3 letters; launch before end 2026); Beovu (brolucizumab, not re-checked); Merck remigromig (EYE103) and MK-8748 (EYE201) Phase 3 programs in DME and wet AMD (primary completion mid to late 2028 for MK-8748); Innovent IBI302 (China-led Phase 3); Innostellar LX102; aflibercept 8 mg and Eylea HD biosimilar candidates (Amgen ABP 938, Alvotech AVT29); Roche port delivery refill studies; steroid implants and off-label bevacizumab. Duravyu is the one failed read-across; no second was added.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "CLS-AX (axitinib suprachoroidal)",
+    "company": "Clearside Biomedical",
+    "stage": "Phase 2b ODYSSEY (NCT05891548, n=60, completed Aug 2024)",
+    "why": "Company release (17 Jul 2025) calls results positive but gives no BCVA letter values; the registry has no posted results; the company announced a strategic review in Jul 2025 and a headline dated 24 Nov 2025 refers to a voluntary Chapter 11 sale process (headline only, details not opened)"
+   },
+   {
+    "drug": "KHK4951 (tivozanib eye drops)",
+    "company": "Kyowa Kirin",
+    "stage": "Phase 2 (NCT06116890, n=170, primary completion Jun 2026, completed Jul 2026)",
+    "why": "Primary endpoint is the share of patients losing 15 or more letters, not mean BCVA change; no results posted or found"
+   },
+   {
+    "drug": "zifibancimig (port delivery of a TKI)",
+    "company": "Roche",
+    "stage": "Phase 1/2 (NCT04567303, n=177, completed Aug 2026)",
+    "why": "Primary outcomes are adverse events; week 48 BCVA change is not a primary endpoint and no results are posted or found"
+   },
+   {
+    "drug": "UBX1325 (foselutoclax)",
+    "company": "Unity Biotechnology",
+    "stage": "Phase 2 ENVISION (NCT05275205, n=51, completed 2023)",
+    "why": "Registry primary endpoint is safety through week 24; no mean BCVA value retrieved; treatment-experienced patients"
+   },
+   {
+    "drug": "LX102 (subretinal gene therapy)",
+    "company": "Innostellar",
+    "stage": "Phase 1 published (Cell Rep Med 2026, n=12); Phase 2 VENUS (NCT06196840, n=50 est.) active, not recruiting",
+    "why": "Phase 1 reports stable visual acuity without a mean letter change; VENUS has a 36-week mean BCVA primary endpoint but no results posted or found"
+   },
+   {
+    "drug": "efdamrofusp alfa (IBI302)",
+    "company": "Innovent Biologics",
+    "stage": "Phase 3",
+    "why": "Phase 3 STAR reported a gain of 10.37 letters at week 52, but the aflibercept 2 mg arm of the same trial gained 10.11, so the figure shows parity with the older drug in a population that gains more, not a lead over the drug to beat; only 65% of patients were treatment-naive."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "vorolanib intravitreal insert (valuesForExisting, wet AMD BCVA +0.87)",
+    "why": "DAVIO 2 (NCT05381948) result is real but measures a different population and construct: anti-VEGF-responsive, previously treated patients (baseline about 74 letters) who got aflibercept on day 1 and week 4, 3090 mcg dose (not the 2.7 mg Phase 3 dose), averaged over weeks 28 and 32. It is not a treatment-naive week-48 gain, and the draft itself said it was not comparable in level; when in doubt, dropped."
+   },
+   {
+    "drug": "efdamrofusp alfa (IBI302): Phase 2 BCVA value 9.2 as the filed value, and treatment-naive subgroup figures",
+    "why": "Replaced by the later Phase 3 STAR value of 10.37 (Phase 2 +9.2 kept in the note); subgroup comparison removed because the aflibercept subgroup figure (+9.7, n=24) was the overall mean and not a naive-subgroup result."
+   }
+  ],
+  "notes": "Second-analyst check. Efdamrofusp alfa: the draft said Phase 2 was the only efficacy data, which is out of date; the Phase 3 STAR trial read out on 23 Mar 2026 (+10.37 versus +10.11 letters at week 52, 65% treatment-naive), so the filed BCVA value was changed from the Phase 2 +9.2 (week 40, 55% naive) to the Phase 3 figure, with the Phase 2 value kept in the note. The Phase 3 number rests on the company release (three syndicated copies agree), not a peer-reviewed paper or registry results; the registry record (updated Mar 2025) is stale and the registry and release differ on whether the primary timepoint is weeks 44/48/52 or week 52. Corrections to the draft: removed the unsupported treatment-naive subgroup comparison (aflibercept +9.7 with n=24 was the overall LS mean, and the paper's naive aflibercept n is 27 at baseline; the paper reports naive subgroup values only for the IBI302 arms, mean not LS); removed the claim that it is the only bispecific that blocks complement; replaced the stale registry-only status with the March 2026 readout; noted the paper's endophthalmitis text conflicts with its treatment-related table; the Ophthalmology Science erratum of 15 Jan 2026 is a multi-article correction notice whose content could not be read. The 2.2% inflammation value is one event in 45 patients. Vorolanib DAVIO 2 value (+0.87) was dropped: the number is confirmed in registry results (LS mean, 3090 mcg, n=52, weeks 28 and 32) but the population is aflibercept-responsive, previously treated patients who received aflibercept on day 1 and week 4, so it does not measure treatment-naive gain and the draft itself called it not comparable in level; vorolanib's Phase 3 status stays as in the class record. Not examined: IBI302 single-arm Phase 2 NCT07275840 (n=800 est., primary endpoint share losing under 15 letters, different endpoint) and numeric Phase 2 BCVA for 4D-150 and ixo-vec (no numbers in pages opened). The one web search returned the STAR release; all other checks were direct fetches."
+ }
+}

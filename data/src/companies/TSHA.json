@@ -1,0 +1,401 @@
+{
+ "ticker": "TSHA",
+ "name": "Taysha Gene Therapies, Inc.",
+ "exchange": "NASDAQ",
+ "hq": "Dallas, Texas",
+ "website": "https://www.tayshagtx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer appears in SEC filings through 25 Nov 2026 (latest: 10-Q and 8-K on 12 Nov, a Schedule 13G/A on 16 Nov). Astellas's option on TSHA-102 expired unexercised in October 2025 and its change-of-control rights lapsed with it, so Taysha holds unencumbered worldwide rights.",
+ "profile": "clinical_stage",
+ "oneLiner": "Single-asset clinical-stage gene therapy company developing TSHA-102, a one-time intrathecal AAV9 miniMECP2 gene therapy for Rett syndrome.",
+ "whyOnList": "One event in the first half of 2027 decides the stock: topline data from the six-month interim analysis of the 17-patient REVEAL pivotal trial, reported together with FDA feedback on whether that dataset can support a Biologics License Application (BLA). All 12 Part A patients gained at least one developmental milestone by 12 months against a natural-history rate of 6.7%, and the pivotal bar is 33% (6 of 17), so the debate is FDA acceptance of a small single-arm six-month dataset and intrathecal AAV9 safety after one treatment-related neuropathy event. Short interest is 16% of shares outstanding (24% of float) and the shares have fallen from the $6.00 June 2026 offering price to $4.03.",
+ "therapeuticAreas": [
+  "Rare genetic disease",
+  "Neurology",
+  "Gene therapy"
+ ],
+ "market": {
+  "price": 4.03,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1314,
+  "sharesBasicM": 326.05,
+  "sharesDilutedM": 435.3,
+  "sharesNote": "Basic = 326,045,530 common shares on the 10-Q cover as of 12 Nov 2026. Diluted adds: 80.30M pre-funded warrants ($0.001 exercise price; 79,466,785 outstanding at 31 Mar 2026 per the June 2026 prospectus plus 833,333 issued in June 2026, consistent with Q3 weighted-average shares of 406.1M); 11.82M unvested restricted stock units and 6.29M unvested performance-based restricted stock units, both counted in full; and about 10.8M net shares from options by the treasury method. The option figure is my estimate: 25.89M time-based options at a $3.17 average strike carried $62.0M of intrinsic value at the 30 Sep close of $4.87, which falls to about $43.5M at $4.03; a further 1.31M performance options are not included because strikes were not disclosed in the pages opened. No convertible debt. No financing since 30 Sep 2026: the June 2026 offering (37.5M shares including the full option plus 0.83M pre-funded warrants at $6.00, net $215.6M) is already in cash and the share count, and the at-the-market facility (up to $212.0M, about $50M gross used in Q4 2025) shows no 2026 sales. Including pre-funded warrants the economic market value is about $1.64B.",
+  "cashUSDm": 422.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 50,
+  "debtNote": "Trinity Capital 2025 term loan, $50.0M principal outstanding (carried at $47.3M fair value). Interest is the greater of prime plus 4.00% or 11.50%; interest-only for 48 months from August 2025; matures 1 Aug 2030; 5% end-of-term fee ($2.5M) and success fees (fair value $1.7M) not included. Two further $25M tranches unlock on BLA submission (available to 31 Mar 2028) and BLA approval (to 31 Mar 2029). No financial covenants and no conversion feature. Operating lease liabilities excluded.",
+  "quarterlyOpexUSDm": 41.9,
+  "runwayGuidance": "Current cash resources are expected to support planned operating expenses and capital requirements into the second half of 2028 (Q3 2026 release, 12 Nov 2026). The Q2 2026 release added that this runs through potential BLA approval of TSHA-102.",
+  "ltmRevenueUSDm": 5.5,
+  "consensusPriceTargetUSD": 13,
+  "analystRatingSummary": "13 analysts: 10 Strong Buy, 3 Buy, 0 Hold, 0 Sell; mean target $13.00, median $12, range $9 to $19, per stockanalysis.com (updated 20 Nov 2026). Finviz counts 19 analysts (16 Buy, 3 Hold) with the same $13 mean. Latest actions: Piper Sandler $12 (20 Nov); BMO $14, Wells Fargo $11 and Canaccord $17 (13 Nov)."
+ },
+ "otherAssetsUSDm": 74,
+ "otherAssetsNote": "Rare pediatric disease priority review voucher, which TSHA-102 would earn on approval (it holds the designation; the FDA page says no vouchers can be awarded after 30 Sep 2029). Value = assumed $150M sale price x 60% approval probability x 0.82 discount to Q3 2028 = about $74M. The $150M sale price is an assumption from 2024-2025 voucher sales and is unverified this session.",
+ "thesis": {
+  "bull": [
+   "The six-month interim clears the 33% response bar (6 of 17) by a wide margin: Part A showed 83% response at six months and 100% (12 of 12) by 12 months against a natural-history null of 6.7%.",
+   "The FDA confirms in 1H 2027 that the six-month interim plus pooled Part A data can support a BLA, which allows a submission around year-end 2027 and puts Taysha one to two quarters ahead of Neurogene.",
+   "Manufacturing is off the critical path: the process performance qualification campaign is complete, met comparability criteria, and Catalent is contracted for commercial supply.",
+   "Daybue (trofinetide) is guided to $505M to $520M of 2026 sales as a chronic symptomatic drug, which shows a diagnosed, engaged Rett population and payer willingness to pay.",
+   "Cash of $422.8M funds the company into 2H 2028, and BLA submission and approval would each unlock $25M of debt capacity plus a priority review voucher on approval."
+  ],
+  "bear": [
+   "The registrational dataset is 17 open-label patients judged against natural history with six months of follow-up; the FDA could ask for 12-month data (about a two-quarter delay) or more patients. The CEO reportedly called six-month acceptance precedent-breaking.",
+   "Intrathecal AAV9 at 1x10^15 vector genomes carries dorsal root ganglion risk: one pivotal patient had a Grade 2 treatment-related serious adverse event of peripheral sensory neuropathy, and a second or more severe case could change the benefit-risk view or the label.",
+   "Milestone gains average about 2.6 per patient in Part A and may be modest in functional terms; durability beyond 30 months is unknown and payers may resist a multi-million-dollar price.",
+   "Neurogene's NGN-401 reports registrational data in 2H 2027 after showing 4.7 milestones per Phase 1/2 patient, and could split a one-time-treatment market where the prevalent pool depletes.",
+   "The share count is heavier than it looks: 80M pre-funded warrants and about 45M options and stock units sit on top of 326M shares, and a commercial launch will likely need more capital in 2028."
+  ],
+  "keyDebate": "Will the FDA accept a 17-patient, single-arm, six-month interim dataset with a developmental-milestone endpoint measured against natural history as sufficient for approval, and will intrathecal AAV9 safety stay clean enough to support it?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Type B chemistry, manufacturing and controls (CMC) meeting with the FDA to review process performance qualification and comparability data; not yet held as of 12 Nov 2026 and no disclosure expected until written feedback in Q1 2027",
+   "assetId": "tsha-102-rett-syndrome",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Meeting held on schedule with no new CMC requests that would delay the BLA.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001806310/000119312526456974/d497108dex991.htm"
+  },
+  {
+   "date": "2027-02-14",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "FDA feedback from the CMC Type B meeting on commercial process comparability and inclusion of REVEAL Part A data in the BLA",
+   "assetId": "tsha-102-rett-syndrome",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "FDA accepts that commercial and clinical material are comparable, Part A data can be pooled into the BLA and no additional manufacturing runs are needed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001806310/000119312526456974/d497108dex991.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Topline data from the six-month interim analysis of the REVEAL pivotal trial (n=17) together with FDA feedback on the BLA submission pathway",
+   "assetId": "tsha-102-rett-syndrome",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "At least 6 of 17 patients gain or regain a milestone (ideally above 60%, in line with Part A's 83% at six months), no new treatment-related serious adverse events, and the FDA confirms a BLA path on the existing trials. Best case, the six-month interim plus Part A data suffice without waiting for 12-month data.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001806310/000119312526456974/d497108dex991.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Nomination of a second gene therapy development candidate for a central nervous system disorder and start of preclinical work",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "A named candidate in a monogenic CNS disease with a clear endpoint and a path to the clinic within about two years, without a large step-up in spending.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001806310/000119312526456974/d497108dex991.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (estimated; not guided)",
+   "certainty": "estimated",
+   "event": "REVEAL pivotal Week 52 primary analysis (last patient dosed by June 2026 reaches 12 months around June 2027); becomes the registrational dataset if the FDA does not accept the six-month interim",
+   "assetId": "tsha-102-rett-syndrome",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Response rate holds or rises from the interim with more milestones per patient, as in Part A where milestones rose 69% between 6 and 12 months, and no late safety findings.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05606614"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027 to Q1 2028 (estimated; not guided)",
+   "certainty": "estimated",
+   "event": "BLA submission for TSHA-102 in Rett syndrome (Q4 2027 if the FDA accepts the six-month interim, Q1 2028 if it requires 12-month data; the Trinity loan's second tranche requires submission by 31 Mar 2028)",
+   "assetId": "tsha-102-rett-syndrome",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Complete BLA submitted by 31 Mar 2028 on the pivotal data, pooled Part A data and at least three months of ASPIRE safety data, seeking a label for patients aged 2 and older.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526456949/R17.htm"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q1 to Q2 2028 (estimated; not guided)",
+   "certainty": "estimated",
+   "event": "FDA acceptance of the TSHA-102 BLA with priority review and a target action date; disclosure of whether an advisory committee is planned",
+   "assetId": "tsha-102-rett-syndrome",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "BLA accepted with priority review, a target action date in Q3 2028 and no advisory committee planned.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526456949/R17.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "tsha-102-rett-syndrome",
+   "drug": "TSHA-102",
+   "brand": "",
+   "codes": "TSHA-102",
+   "indication": "Rett syndrome caused by MECP2 loss-of-function mutations (target label: patients aged 2 and older)",
+   "modality": "gene therapy",
+   "target": "MECP2",
+   "mechanism": "Self-complementary AAV9 vector delivering a miniMECP2 transgene under the miRARE regulatory element, which is designed to limit MeCP2 over-expression cell by cell, given as a single lumbar intrathecal dose.",
+   "stage": "Phase 3",
+   "stageDetail": "REVEAL pivotal (Part B) dosing finished in June 2026 with 17 patients and ASPIRE (ages 2 to under 4, n=4) dosing finished by August 2026. The BLA-enabling process performance qualification campaign was complete by 12 Nov 2026; six-month interim topline and FDA feedback on the BLA pathway are guided for 1H 2027, with no BLA date guided.",
+   "designations": "FDA Breakthrough Therapy, Regenerative Medicine Advanced Therapy (RMAT), Fast Track, Orphan Drug and Rare Pediatric Disease; European Commission Orphan Drug; UK MHRA Innovative Licensing and Access Pathway",
+   "rights": "Taysha holds worldwide rights with no partner. Astellas's option expired unexercised in October 2025. Licensed from Abeona (up to $26.5M regulatory milestones, of which $7.5M paid, up to $30.0M sales milestones and high single-digit royalties) and UT Southwestern (royalty-free, no milestones).",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Wholly owned worldwide. 50% pre-royalty operating margin (top of the 35-50 gene therapy guide: one outpatient intrathecal dose, a few dozen treating centers, assumed price above $2.5M) less about 8% Abeona royalty (high single digit) = 42%. Abeona sales milestones of up to $30.0M and Trinity success fees are not deducted.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "Patients x price, my estimate; no published consensus peak figure found. Taysha cites 15,000 to 20,000 patients across the US, EU and UK; I assign about 7,000 to the US. US: 35% of the prevalent pool treated with a gene therapy over 10 years at a 60% Taysha share (about 150 a year) plus about 80 of roughly 190 new cases a year = 230 patients x $2.7M net = $620M. Ex-US: about 180 patients a year x $1.55M = $280M. Set as a sustainable level because the model holds peak flat to loss of exclusivity while a one-time therapy depletes its prevalent pool; price and penetration are assumptions.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.8,
+   "yearsToPeak": 5,
+   "loeYear": 2040.6,
+   "loeBasis": "12 years of US biologics reference product exclusivity from an estimated Q3 2028 approval. Patent expiry for the miniMECP2 and miRARE estate is unverified.",
+   "remainingDevCostUSDm": 180,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 55,
+   "posRationale": "Base rate from Phase 3 is 50-58%. Upward: Part A showed 83% response at six months and 100% by 12 months against a 6.7% null, the pivotal repeats the dose and endpoint with a 33% bar, and the FDA granted Breakthrough status and aligned in writing on the protocol, statistical plan and comparability strategy. Downward: 17 open-label patients with six months of follow-up, one treatment-related neuropathy serious adverse event, and no FDA confirmation yet that six-month data are enough. I put about 85% on clearing the bar with acceptable safety, 70% on that plus a workable BLA path on the existing trials (55-60% for six-month acceptance specifically), and 60% on eventual approval.",
+   "keyTrial": "REVEAL pivotal (Part B of NCT05606614), registrational, n=17 females aged 6 to under 22 in the developmental plateau stage, single-arm open-label, one intrathecal dose of 1x10^15 vector genomes, each patient as her own control with no concurrent comparator. Primary endpoint: share of patients gaining or regaining at least 1 of 28 developmental milestones, scored from video by blinded central raters, tested against a natural-history null of 6.7% with a 33% success threshold (6 of 17). Six-month interim analysis; primary analysis at Week 52.",
+   "efficacy": "No pivotal data yet. REVEAL Part A (n=12, ages 6 to 21, 8 high dose and 4 low dose, May 2026 cutoff): response of 75% (9/12) at 3 months, 83% (10/12) at 6 months and 100% (12/12) at 12 months; 31 milestones in total at 12 months or later, about 2.6 per patient. Revised Motor Behavior Assessment mean change was -11.0 at 6 months (p=0.0011) and -10.3 at 12 months (p=0.0002) versus about -0.8 and -0.6 in natural history; at 18 months or later it was -15.7 at high dose versus -7.8 at low dose. Longest follow-up is 30 months.",
+   "safety": "33 patients dosed across three trials; the company reports no severe treatment-related serious adverse events or dose-limiting toxicities at the November 2026 cutoff. One pivotal patient had a Grade 2 treatment-related serious adverse event of peripheral sensory neuropathy about six weeks after dosing (overnight admission); call summaries conflict on whether she has fully recovered. Part A related events were mild to moderate: elevated liver enzymes 33%, raised cerebrospinal fluid protein 25%, fever 25%. No clinical hold reported. Class context: the label for Itvisma, an approved intrathecal AAV9 therapy at about one-eighth the dose, carries a boxed liver warning and warnings for peripheral sensory neuropathy and theoretical tumorigenicity.",
+   "evidenceGaps": "No concurrent control; pivotal data are not public; follow-up at filing could be six months for 17 patients; durability beyond 30 months and long-term AAV9 safety (dorsal root ganglia, liver, vector integration) are unknown; efficacy under age 6 would be extrapolated; the blinding of Part A raters is not stated; the functional weight of individual milestones for payers is untested.",
+   "nextCatalyst": "FDA feedback from the CMC Type B meeting in Q1 2027, then six-month interim topline from REVEAL pivotal plus FDA feedback on the BLA pathway in 1H 2027.",
+   "competition": "Acadia's trofinetide (Daybue) is the only approved Rett drug, a chronic oral symptomatic therapy with Q3 2026 sales of $140M, 2026 guidance of $505M to $520M and EU approval in August 2026; it can be used alongside gene therapy. Neurogene's NGN-401 (AAV9 full-length MECP2, intracerebroventricular) has dosed 25 patients in its registrational Embolden trial (success bar 9 of 25 at 52 weeks) with topline due 2H 2027; its Phase 1/2 showed 4.7 milestones per patient (n=10) and it dropped a higher dose after a patient death. Taysha's lumbar intrathecal route is less invasive and a six-month filing could put it one to two quarters ahead, a lead that disappears if the FDA requires 12-month data.",
+   "categoryName": "Rett syndrome: MECP2 gene therapy",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "trofinetide (Daybue, Acadia), NGN-401 (Neurogene), TSHA-102 (Taysha), fenfluramine (Fintepla, UCB; Phase 3 in Rett), NA-921 Bionetide (Biomed Industries; Phase 3), NTI164 (Fenix Innovation Group; Phase 2/3)",
+   "risks": [
+    "FDA may not accept a 17-patient single-arm six-month interim as the basis for approval, pushing the filing by two quarters or more",
+    "Intrathecal AAV9 safety: a second neuropathy case, liver toxicity or class concerns about vector integration could narrow the label or delay review",
+    "Durability and payer acceptance of a one-time price above $2.5M for milestone gains",
+    "Neurogene's NGN-401 could show stronger data in 2H 2027 and split the prevalent patient pool"
+   ],
+   "sources": [
+    {
+     "name": "Taysha Q3 2026 results press release (8-K Exhibit 99.1)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001806310/000119312526456974/d497108dex991.htm"
+    },
+    {
+     "name": "Taysha press release: completion of dosing in REVEAL pivotal and longer-term Part A data (8-K Exhibit 99.1)",
+     "date": "2026.06.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526276738/d20817dex991.htm"
+    },
+    {
+     "name": "Taysha corporate presentation (8-K Exhibit 99.2): Part A response rates, R-MBA p-values, FDA alignment wording, patient numbers",
+     "date": "2026.06.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526276738/d20817dex992.htm"
+    },
+    {
+     "name": "Taysha prospectus supplement 424B5 (program summary, pre-funded warrant balance, capitalization)",
+     "date": "2026.06.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526282846/d95601d424b5.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05606614 REVEAL Pivotal Study",
+     "date": "2026.07.07",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05606614"
+    },
+    {
+     "name": "ClinicalTrials.gov TSHA-102 studies (ASPIRE NCT07480564, REVEAL Pediatric NCT06152237)",
+     "date": "2026.08.19",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=TSHA-102&pageSize=20"
+    },
+    {
+     "name": "Taysha Q2 2026 results press release",
+     "date": "2026.08.11",
+     "url": "https://www.stocktitan.net/news/TSHA/taysha-gene-therapies-reports-second-quarter-2026-financial-results-v57b1hz164lu.html"
+    },
+    {
+     "name": "Taysha press release: FDA Breakthrough Therapy designation and regulatory update",
+     "date": "2025.10.02",
+     "url": "https://finviz.com/news/182129/taysha-gene-therapies-announces-fda-breakthrough-therapy-designation-and-provides-positive-regulatory-update-on-tsha-102-in-rett-syndrome"
+    },
+    {
+     "name": "Taysha press release: regains full rights to TSHA-102 (Astellas option expired)",
+     "date": "2025.10.16",
+     "url": "https://finviz.com/news/195347/taysha-gene-therapies-regains-full-rights-to-lead-tsha-102-program-in-clinical-evaluation-for-the-treatment-of-rett-syndrome"
+    },
+    {
+     "name": "Taysha press release: progress across TSHA-102 pivotal program (ASPIRE alignment)",
+     "date": "2026.01.06",
+     "url": "https://finviz.com/news/268044/taysha-gene-therapies-announces-progress-across-tsha-102-pivotal-gene-therapy-program-in-rett-syndrome"
+    },
+    {
+     "name": "Taysha 10-Q Q3 2026, license agreements note (Abeona, UT Southwestern)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526456949/R18.htm"
+    },
+    {
+     "name": "GuruFocus via Yahoo Finance: Taysha Q2 2026 earnings call highlights (neuropathy serious adverse event)",
+     "date": "2026.08.12",
+     "url": "https://finance.yahoo.com/healthcare/articles/taysha-gene-therapies-inc-tsha-050217398.html"
+    },
+    {
+     "name": "Earnings Whispers via Finviz: Taysha Q3 2026 analysis (secondary summary of the call)",
+     "date": "2026.11.12",
+     "url": "https://finviz.com/news/421915/taysha-beats-on-a-narrower-than-expected-loss-as-ppq-completion-de-risks-tsha-102-but-the-investment-case-now-rests-on-one-binary-1h-2027-event"
+    },
+    {
+     "name": "Earnings Whispers via Finviz: Taysha Q3 2026 preview (neuropathy event, recovery wording)",
+     "date": "2026.11.06",
+     "url": "https://finviz.com/news/418665/taysha-heads-into-q3-with-pivotal-dosing-done-a-fat-cash-cushion-and-a-stock-down-a-third"
+    },
+    {
+     "name": "DailyMed: Itvisma (onasemnogene abeparvovec-brve) intrathecal label",
+     "date": "2026.06.16",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab2e1c6c-4f95-4243-9296-1734e0a30591"
+    },
+    {
+     "name": "Neurogene Q3 2026 results press release (NGN-401 Embolden status)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/NGNE/neurogene-reports-third-quarter-2026-financial-results-and-yvapty2xibny.html"
+    },
+    {
+     "name": "Neurogene Q2 2026 results press release (Phase 1/2 milestones per patient)",
+     "date": "2026.08.11",
+     "url": "https://www.stocktitan.net/news/NGNE/neurogene-reports-second-quarter-2026-financial-results-and-xlbbfdns2sb9.html"
+    },
+    {
+     "name": "BioSpace: Neurogene, Taysha near finish line in two-horse race for first Rett gene therapy",
+     "date": "2026.10.26",
+     "url": "https://www.biospace.com/drug-development/neurogene-taysha-near-finish-line-in-two-horse-race-for-first-rett-syndrome-gene-therapy"
+    },
+    {
+     "name": "Acadia Q3 2026 results press release (Daybue sales, EU approval)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/ACAD/acadia-pharmaceuticals-reports-third-quarter-2026-financial-kd34jh7bompu.html"
+    },
+    {
+     "name": "ClinicalTrials.gov: active Rett syndrome interventional trials (comparators)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Rett%20Syndrome&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION&pageSize=50&fields=NCTId,BriefTitle,OverallStatus,Phase,LeadSponsorName,InterventionName,EnrollmentCount,PrimaryCompletionDate"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Taysha Form 10-Q for the quarter ended 30 Sep 2026 (cover and balance sheet)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526456949/tsha-20260930.htm"
+  },
+  {
+   "name": "Taysha Q3 2026 financial results and corporate update (8-K Exhibit 99.1)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001806310/000119312526456974/d497108dex991.htm"
+  },
+  {
+   "name": "Taysha corporate presentation (8-K Exhibit 99.2; latest deck found)",
+   "date": "2026.06.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526276738/d20817dex992.htm"
+  },
+  {
+   "name": "Taysha 424B5 prospectus supplement, June 2026 offering",
+   "date": "2026.06.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526282846/d95601d424b5.htm"
+  },
+  {
+   "name": "Taysha 10-Q Q3 2026, stock-based compensation note (options, RSUs, PSUs)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526456949/R19.htm"
+  },
+  {
+   "name": "Taysha 10-Q Q3 2026, warrants note (pre-funded warrants)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526456949/R20.htm"
+  },
+  {
+   "name": "Taysha 10-Q Q3 2026, net loss per share note (anti-dilutive securities)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526456949/R21.htm"
+  },
+  {
+   "name": "Taysha 10-Q Q3 2026, term loans note (Trinity)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526456949/R17.htm"
+  },
+  {
+   "name": "Taysha 10-Q Q3 2026, organization and liquidity note (June 2026 offering, at-the-market facility)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526456949/R11.htm"
+  },
+  {
+   "name": "Taysha 10-Q Q3 2026, Astellas agreements note (option expiry, 2025 revenue)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526456949/R16.htm"
+  },
+  {
+   "name": "SEC EDGAR filing index for Taysha (no deal filings through 25 Nov 2026)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001806310&type=&dateb=&owner=exclude&count=40"
+  },
+  {
+   "name": "Taysha Q2 2026 financial results and corporate update",
+   "date": "2026.08.11",
+   "url": "https://www.stocktitan.net/news/TSHA/taysha-gene-therapies-reports-second-quarter-2026-financial-results-v57b1hz164lu.html"
+  },
+  {
+   "name": "Taysha full-year 2025 results press release (8-K Exhibit 99.1)",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526115177/d46409dex991.htm"
+  },
+  {
+   "name": "stockanalysis.com TSHA analyst forecast",
+   "date": "2026.11.20",
+   "url": "https://stockanalysis.com/stocks/tsha/forecast/"
+  },
+  {
+   "name": "stockanalysis.com TSHA statistics (price, short interest)",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/tsha/statistics/"
+  },
+  {
+   "name": "stockanalysis.com TSHA price history",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/tsha/history/"
+  },
+  {
+   "name": "Finviz TSHA quote page (headlines, analyst counts)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=TSHA"
+  },
+  {
+   "name": "FDA: Rare Pediatric Disease Designation and Priority Review Voucher Programs",
+   "date": "2026.04.29",
+   "url": "https://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/rare-pediatric-disease-designation-and-priority-review-voucher-programs"
+  }
+ ],
+ "researchNotes": "Valuation gap. With these inputs my reconstruction of the model gives about $1,090M value if approved (42% margin, launch 2028.8, exclusivity to 2040.6), rNPV about $590M after risk-weighted development cost, and equity of about $1,035M after $423M cash, $50M debt and $74M voucher value: about $2.38 per diluted share, 41% below $4.03. The market price needs peak sales near $1.9B at my other inputs; the $13 mean target implies more. I kept my inputs. The gap reflects higher street market-size assumptions (no published consensus peak figure found; stockanalysis shows only $19M of 2027 revenue), a flat-to-expiry sales shape that undervalues an early prevalent-patient bolus, and zero value for the second candidate.\n\nFDA alignment wording conflicts. The June 2026 deck claims written FDA alignment on the 'potential to submit' a BLA on the six-month interim; the prospectus and the Q2 and Q3 releases say the interim 'may' serve as the basis and that FDA feedback on the pathway comes in 1H 2027. I treat alignment as conditional; the filings are the more credible source. A 12 Nov secondary summary says the CEO called six-month acceptance precedent-breaking and that a 12-month requirement would delay submission by about two quarters.\n\nSafety. Company wording changed from 'no treatment-related serious adverse events' (June 2026) to 'no severe treatment-related serious adverse events' (August and November 2026). The Grade 2 peripheral sensory neuropathy event appears only in secondary call summaries; I found no company document that names it. They conflict on outcome: the Q2 call summary reports substantial recovery within 24 hours of discharge and a 6 Nov preview says the patient recovered, while the 12 Nov summary says she has not fully returned to baseline. The same 12 Nov summary is the only source for a planned quiet period from January 2027, the slip from an earlier end-2026 expectation, analyst questions about Zolgensma tumor reports, and competitor preclinical work questioning miRARE; all unverified against a transcript. The Zolgensma label (June 2026) does state that tumors were reported after approval with causality not established. Neurogene's Oct 2026 ESGCT release describes a head-to-head preclinical comparison of two miRNA-regulated constructs without naming miRARE.\n\nTiming not guided by the company and estimated by me: Week 52 analysis (2H 2027), BLA submission (Q4 2027 to Q1 2028), acceptance (Q1 to Q2 2028), FDA decision (about Q3 2028) and launch (2028.8). I removed the draft's FDA decision catalyst because my best estimate falls after the 31 May 2028 window. Outer bounds come from the Trinity tranches (submission by 31 Mar 2028, approval by 31 Mar 2029) and runway guidance. Whether the Q4 2026 CMC meeting has been held is not disclosed.\n\nShare data. The main 10-Q document loaded only its cover and statements, so the XBRL note pages were used. The option treasury-method figure and full inclusion of 6.29M performance stock units (vesting conditions not found) are my estimates. Finviz lists 325.88M shares (30 Sep) versus 326.05M on the cover (12 Nov); I used the cover. Analyst counts differ between stockanalysis.com (13, no Holds) and Finviz (19, 3 Holds). Revenue of $5.5M is non-cash Astellas option revenue recognized in Q4 2025; 2026 revenue is zero.\n\nUnverified: US Rett prevalence (the 6,000 to 9,000 figure in the draft is not a Taysha number and was not found in any page opened; I split Taysha's 15,000 to 20,000 by population); the $2.7M price; patent expiry; the $150M voucher price; any 2026 FDA precedent on single-arm gene therapy filings; the cause of the 12-14 Oct 2026 drop, when TSHA fell from $4.49 to $3.51 and Neurogene fell about 18% over two sessions. The company investor site returned an access error, so press releases were read from SEC exhibits, StockTitan and Finviz.\n\nLeft out of the asset lines: the second CNS candidate to be nominated in 1H 2027 (preclinical, undisclosed); TSHA-120 for giant axonal neuropathy (Astellas declined its option in September 2023); the REVEAL pediatric Phase 1/2 trial (NCT06152237, n=6), which is part of the Part A dataset. Neurogene's Embolden topline in 2H 2027 could move TSHA but is not listed because it is not Taysha's event. Blarcamesine was dropped from comparators because no active Rett trial appeared in the registry query.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "TSHA-102",
+  "reason": "TSHA-102 (one-time intrathecal AAV9 gene therapy for Rett syndrome) is in a 17-patient, single-arm, open-label pivotal trial (REVEAL) judged against a 6.7% natural-history null with no concurrent control, so the proof is Part A (12 patients, 100% response at 12 months) plus an unreleased six-month interim, FDA acceptance of that interim is unconfirmed, and one Grade 2 treatment-related sensory neuropathy event has been reported (60% approval probability). Taysha keeps worldwide rights (about 42% net margin after the Abeona royalty) and the record estimates about $900M peak sales with exclusivity to about 2040.6 (12-year US biologics exclusivity from an estimated Q3 2028 approval, patent expiry unverified), but it is a single-asset company whose second leg is only a CNS candidate not yet nominated (1H 2027 target) and still preclinical.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "FDA may reject the 17-patient, six-month single-arm interim as a basis for approval, forcing 12-month data or more patients and delaying filing by two quarters or more.",
+   "Intrathecal AAV9 safety at 1x10^15 vector genomes: a second or more severe sensory neuropathy, liver toxicity or vector-integration concerns could narrow the label or stall review, and one-time dosing depletes the prevalent patient pool.",
+   "Neurogene's NGN-401 (25-patient registrational trial, topline 2H 2027, 4.7 milestones per patient in Phase 1/2) could show stronger data and split the Rett market alongside chronic oral Daybue, while payers may resist a price above $2.5M for modest milestone gains."
+  ],
+  "checked": true
+ }
+}

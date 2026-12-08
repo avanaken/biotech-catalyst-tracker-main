@@ -1,0 +1,716 @@
+{
+ "ticker": "ADRX",
+ "name": "ADARx Pharmaceuticals, Inc.",
+ "exchange": "Nasdaq Global Select Market",
+ "hq": "San Diego, California",
+ "website": "https://www.adarx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found in the 8-K list (latest 8-K 12 Nov 2026) or the headline list through 28 Nov 2026. AbbVie holds about 4.7% (5,255,542 shares bought at the $17 IPO price in a concurrent private placement) and has a discovery-stage option collaboration signed May 2025. IPO priced 24 Sep 2026 at $17; trading began 25 Sep 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "San Diego RNA-interference (siRNA) company with a Phase 3 hereditary angioedema drug, three other clinical-stage siRNA programs and an AbbVie discovery collaboration.",
+ "whyOnList": "Screens as cheap on cash: $963M of cash and IPO option proceeds equals 63% of the $1.53B market cap, and the stock trades 19% below its $17 IPO price. Model value is close to the price once uncharged corporate costs are counted. The next 18 months hold agazisiran Phase 2 data (mid and 2H 2027) and the STOP-HAE Phase 3 topline (guided by year-end 2027).",
+ "therapeuticAreas": [
+  "Rare disease (hereditary angioedema)",
+  "Nephrology and complement disease",
+  "Cardiovascular (Factor XI)"
+ ],
+ "market": {
+  "price": 13.77,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1531.1,
+  "sharesBasicM": 111.19,
+  "sharesDilutedM": 119.4,
+  "sharesNote": "Basic: 111,193,446 common shares at 6 Nov 2026 per the 10-Q cover; this includes the 3,937,500 underwriter-option shares sold 1 Oct 2026 and the 5,255,542 AbbVie placement shares (the 30 Sep balance sheet showed 107,255,963). Diluted adds about 8.2M from about 13.3M options (weighted average strike $5.82) by the treasury method at $13.77, estimated by tranche from prospectus disclosure: about 10.4M at roughly $3.2 and 0.9M at $8.69 are in the money; about 2.15M IPO-date grants at $17 are out of the money and add nothing. The draft's 7.7M applied the blended $5.82 strike to all options and understated dilution. No warrants, convertible notes or RSUs found in the text I read; all preferred converted at the IPO (the 10-Q was only partly readable). No ADS structure.",
+  "cashUSDm": 963.3,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings on the balance sheet. Operating lease liabilities of $6.5M excluded (stockanalysis.com shows this as $6.46M total debt). Deferred revenue of $326M (AbbVie upfront, $305.5M non-current) is a non-cash liability and is not treated as debt.",
+  "quarterlyOpexUSDm": 34.4,
+  "runwayGuidance": "Management: existing cash, equivalents and short-term investments plus the October IPO option proceeds fund projected operating expenses and capital expenditures \"into 2030\".",
+  "ltmRevenueUSDm": 6.8,
+  "consensusPriceTargetUSD": 33.75,
+  "analystRatingSummary": "3 Strong Buy, 2 Buy, 0 Hold, 0 Sell; mean target $33.75 (range $32 to $36; JPMorgan cut to $36 from $38 after Q3) per stockanalysis.com, Nov 2026. Finviz shows 4 Buy."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. The AbbVie collaboration (discovery-stage extrahepatic programs; $335M upfront already received and in cash) carries up to $385M of option extension and exercise payments ($150M and $235M), up to $7.45B of milestones and tiered royalties from the high single digits to mid-teens. No program, target or timeline is disclosed, so it is not valued.",
+ "thesis": {
+  "bull": [
+   "STOP-HAE repeats the early signal (all three Phase 2a patients attack-free for 3 months after one dose) and shows a placebo-adjusted attack reduction above 80% on the primary dose arm, with twice-yearly (Q6M) or quarterly (Q3M) dosing that no approved HAE prophylactic matches.",
+   "The NDA goes in during 2028 on a 90-patient trial with Fast Track and orphan status; approval and launch in 2029 into a market Evaluate Pharma projects at $6.8B (acute plus prophylaxis) by 2032.",
+   "Agazisiran Phase 2 data in IgAN (mid-2027) and C3G and PNH (2H 2027) show proteinuria and hemoglobin effects comparable to iptacopan, which supports Phase 3 funding for the factor B target.",
+   "$963M of cash funds all programs into 2030 without a raise; AbbVie's equity stake and option deal show a large partner has looked at the platform.",
+   "Enterprise value of about $570M leaves little priced for the pipeline beyond HAE."
+  ],
+  "bear": [
+   "HAE is crowded by 2029: six approved prophylactics, a one-time gene-editing therapy (lonvo-z, decision 10 Mar 2027), oral deucrictibant (on-demand decision 23 Apr 2027, prophylaxis NDA planned 1H 2027) and navenibart (Q3M/Q6M injection, Phase 3 topline Q3 2027) arrive first.",
+   "Human efficacy evidence is thin: three Phase 2a patients, no placebo-controlled attack data, and a 90-patient Phase 3 with two doses. A miss on dose level 1, or a safety signal tied to the preclinical rat off-target findings, would remove most of the modelled value.",
+   "No pivotal data for 12 months and a lock-up expiry near March 2027 put about 66M shares in play while the stock is below the IPO price.",
+   "Early programs face established rivals: IgAN has Fabhalta, Voyxact, Filspari, Vanrafia, Tarpeyo and, since July 2026, Vera's Trutakna (atacicept); PNH has oral and injectable complement inhibitors; Factor XI stroke prevention now has an approved oral drug, Sunharbo (asundexian)."
+  ],
+  "keyDebate": "Will a twice-yearly or quarterly siRNA that reaches the HAE market in 2029 win enough share against gene editing, oral and long-acting antibody rivals to justify about $570M of enterprise value?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-10",
+   "windowEnd": "2027-03-10",
+   "dateLabel": "10 Mar 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on Intellia's lonvo-z (one-time CRISPR therapy) for HAE, priority review, no advisory committee planned, launch planned Q1 2027; competitor read-across for onvuzosiran",
+   "assetId": "onvuzosiran-hae",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Approval on the 10 Mar 2027 date confirms a durable one-time rival launching in 2027 (negative read for ADRX); a delay or rejection helps ADRX.",
+   "sourceUrl": "https://www.stocktitan.net/news/NTLA/intellia-therapeutics-announces-third-quarter-2026-financial-results-0lw7d0llcqp3.html"
+  },
+  {
+   "date": "2027-03-23",
+   "windowEnd": "2027-03-23",
+   "dateLabel": "About 23 Mar 2027",
+   "certainty": "estimated",
+   "event": "IPO lock-up expiry (180 days from the 24 Sep 2026 pricing assumed; lock-up length and release terms not found in the prospectus text I could read, unverified), releasing roughly 66M locked shares (111.2M outstanding less 45.5M float per Finviz)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Shares hold above $13.77 through expiry without a block-sale discount; heavy selling would test the $12.50 low."
+  },
+  {
+   "date": "2027-04-23",
+   "windowEnd": "2027-04-23",
+   "dateLabel": "23 Apr 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on Pharvaris deucrictibant immediate-release capsule (oral on-demand HAE treatment); prophylaxis NDA planned 1H 2027 after CHAPTER-3 (83% attack reduction versus placebo); competitor read-across",
+   "assetId": "onvuzosiran-hae",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Approval sets up an oral prophylactic filing for the same patients in 2027 and an approval around 2028.",
+   "sourceUrl": "https://www.stocktitan.net/news/PHVS/pharvaris-reports-third-quarter-2026-financial-results-and-provides-kys1vznacslm.html"
+  },
+  {
+   "date": "2027-07-15",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "Agazisiran Phase 2 IgAN data including 9-month UPCR (urine protein-creatinine ratio) reduction",
+   "assetId": "agazisiran-complement-renal",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "UPCR reduction of about 35% or more at 9 months versus baseline with no safety signal (analyst benchmark set by approved complement and APRIL/BAFF agents, not company-stated).",
+   "sourceUrl": "https://www.stocktitan.net/news/ADRX/ada-rx-reports-third-quarter-2026-financial-results-and-provides-axcwb91exwvz.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Start of ADX-626 Phase 2a/b trial in secondary stroke prevention (exploratory AFib stroke prevention study also planned); higher doses above 400 mg to be tested in Phase 2",
+   "assetId": "adx-626-secondary-stroke",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "First patient dosed on schedule at doses above 400 mg.",
+   "sourceUrl": "https://www.stocktitan.net/news/ADRX/ada-rx-reports-third-quarter-2026-financial-results-and-provides-axcwb91exwvz.html"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027",
+   "certainty": "guided",
+   "event": "Navenibart (BioCryst, acquired Astria on 23 Jan 2026) Phase 3 ALPHA-ORBIT topline at six- and twelve-month endpoints in HAE; direct Q3M/Q6M competitor read-across",
+   "assetId": "onvuzosiran-hae",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "A weak navenibart result helps ADRX's dosing differentiation; a strong one makes Q3M/Q6M dosing a shared claim before STOP-HAE reads out.",
+   "sourceUrl": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-third-quarter-2026-financial-sn10jlhx8zxh.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "Agazisiran Phase 2 IgAN one-year eGFR stabilization data and C3G (C3 glomerulopathy) data",
+   "assetId": "agazisiran-complement-renal",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Annualized eGFR slope near flat versus the decline seen in IgAN controls, plus proteinuria reduction in C3G with stable eGFR, supporting a Phase 3 decision (Phase 3 plans are not yet set).",
+   "sourceUrl": "https://www.stocktitan.net/news/ADRX/ada-rx-reports-third-quarter-2026-financial-results-and-provides-axcwb91exwvz.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "Agazisiran Phase 2 PNH (paroxysmal nocturnal hemoglobinuria) data in patients with residual anemia on C5 inhibitors",
+   "assetId": "agazisiran-pnh",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Hemoglobin rise and transfusion independence in most patients at a dosing interval of 3 months or longer, on top of eculizumab or ravulizumab.",
+   "sourceUrl": "https://www.stocktitan.net/news/ADRX/ada-rx-reports-third-quarter-2026-financial-results-and-provides-axcwb91exwvz.html"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "By year-end 2027",
+   "certainty": "guided",
+   "event": "Onvuzosiran Phase 3 STOP-HAE topline (primary endpoint: investigator-confirmed attacks per month, Day 22 to Week 25, dose level 1 versus placebo; ClinicalTrials.gov primary completion 30 Nov 2027, so slippage into Q1 2028 is a real risk)",
+   "assetId": "onvuzosiran-hae",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "At least 80% reduction in monthly attacks versus placebo (p<0.001) on the primary dose arm, with about half or more of patients attack-free and no treatment-related serious adverse events.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06960213"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "By year-end 2027",
+   "certainty": "guided",
+   "event": "ADX-626 Phase 2a 3-month pharmacodynamic data (Factor XI reduction at doses above 400 mg)",
+   "assetId": "adx-626-secondary-stroke",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Factor XI activity reduction of 90% or more sustained for 3 months, supporting a quarterly or longer dosing interval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526403094/d903461d424b4.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "By year-end 2027 or early 2028",
+   "certainty": "guided",
+   "event": "ADX-199 (APP-targeting siRNA, neurodegeneration) Phase 1 start",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Trial starts on schedule; AbbVie option news on any program would be additive.",
+   "sourceUrl": "https://www.stocktitan.net/news/ADRX/ada-rx-reports-third-quarter-2026-financial-results-and-provides-axcwb91exwvz.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "ADX-077 (obesity, adipose-targeted siRNA) Phase 1 start",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Trial starts in 2027 without pulling cash from the HAE and complement programs.",
+   "sourceUrl": "https://www.stocktitan.net/news/ADRX/ada-rx-reports-third-quarter-2026-financial-results-and-provides-axcwb91exwvz.html"
+  },
+  {
+   "date": "2028-05-15",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "2028 (potential)",
+   "certainty": "estimated",
+   "event": "Onvuzosiran NDA submission (company says potential 2028 submission only if STOP-HAE is positive); FDA filing acceptance follows about 60 days later",
+   "assetId": "onvuzosiran-hae",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 68,
+   "winLooksLike": "NDA submitted by mid-2028, with Fast Track rolling submission or priority review requested.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526403094/d903461d424b4.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "onvuzosiran-hae",
+   "drug": "onvuzosiran",
+   "brand": "",
+   "codes": "ADX-324",
+   "indication": "Hereditary angioedema (HAE) attack prevention, Type I and II",
+   "modality": "siRNA",
+   "target": "Plasma prekallikrein (PKK)",
+   "mechanism": "Liver-targeted siRNA that silences prekallikrein, cutting kallikrein and bradykinin production to prevent HAE attacks with dosing every 3 or 6 months.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 STOP-HAE (NCT06960213) started 28 Aug 2025 and is recruiting; ClinicalTrials.gov primary completion 30 Nov 2027 (estimated); topline guided by year-end 2027; NDA potentially 2028 if data are positive.",
+   "designations": "FDA Fast Track (Aug 2026, prevention of HAE attacks); FDA orphan drug designation (date not found)",
+   "rights": "Wholly owned per the prospectus pipeline; no partner. The AbbVie agreement covers discovery-stage extrahepatic programs only.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned rare-disease specialty drug: guide is 60-70, set at 60 because launch is into a crowded market. No licensor royalties found in the sources read (unverified). Peak: $700M x 60% = $420M pre-tax operating profit.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "About 10% share of a global HAE market (acute plus prophylaxis) that Evaluate Pharma projects at $6.83B in 2032 ($3.12B in 2024), cited in the prospectus. Reference points: Orladeyo 2026 guidance $625-645M, Dawnzera 2026 guidance $110-120M. No analyst peak estimate found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 5,
+   "loeYear": 2042.5,
+   "loeBasis": "Unverified. Patent expiry not found in the prospectus text I could read. Assumes composition patents filed around 2021-22 with partial term extension. Orphan (7 years) and new-chemical-entity (5 years) exclusivity would end earlier, about 2034-37.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 58,
+   "posRationale": "Phase 3 base rate about 55-58%. Raised because the pathway is validated (lanadelumab and donidalorsen hit it) and PKK knockdown reached 94% at nadir. Held below 70% because the only patient data are three open-label Phase 2a patients, the trial is small (n=90) with two untested dose intervals, and the prospectus flags unresolved rat off-target findings. The draft's 68% was trimmed to 65%.",
+   "keyTrial": "STOP-HAE (NCT06960213), Phase 3, n=90 adults with Type I or II HAE, randomized, double-blind; two dose levels (300 mg every 6 months and 240 mg every 3 months per the prospectus; which is dose level 1 is not disclosed) versus saline placebo; primary endpoint time-normalized investigator-confirmed attacks per month, Day 22 to Week 25, dose level 1 versus placebo (dose level 2 is a key secondary).",
+   "efficacy": "Phase 1 (49 healthy volunteers, 38 on drug): at 6 mg/kg (n=4) mean PKK reduction 94% at nadir and 84% at 6 months. Phase 2a (open label, 3 patients, 122.5 mg or 245 mg every 6 months, below Phase 3 doses): all attack-free for 3 months after the first dose; one patient attack-free for 18 months on Q6M dosing except one mild attack on Day 153 (cutoff 19 Aug 2026). No placebo-controlled attack-rate data yet.",
+   "safety": "No serious adverse events or withdrawals in Phase 1; no treatment-related serious adverse events in Phase 1 or Phase 2a (cutoff 5 Aug 2026). Common events were injection-site reactions, headache and transient CK and liver enzyme changes. The prospectus warns that its judgment that rat is not an appropriate species for long-term safety may be wrong and that rat off-target effects may prove relevant. A 36-month Phase 3 extension (NCT07428499, n=90) is recruiting.",
+   "evidenceGaps": "Three-patient Phase 2a with no placebo control; which dose is dose level 1 is not disclosed; long-term safety rests on the extension; no head-to-head or indirect comparison against Dawnzera, Andembry or lonvo-z.",
+   "nextCatalyst": "STOP-HAE topline by year-end 2027 (best estimate 15 Dec 2027)",
+   "competition": "Six prophylactics are approved (Cinryze, Haegarda, Takhzyro, Orladeyo, Andembry, Dawnzera). Dawnzera, the closest PKK-pathway rival (antisense, dosed every 4 or 8 weeks), reached $37M in Q3 2026 sales and 35-53% attack-free rates in Phase 3. Lonvo-z (one-time gene editing, decision 10 Mar 2027), oral deucrictibant (on-demand decision 23 Apr 2027; prophylaxis NDA 1H 2027) and Q3M/Q6M navenibart (Phase 3 topline Q3 2027) arrive around or before onvuzosiran, so its edge is twice-yearly dosing with no gene-editing risk.",
+   "categoryName": "Hereditary angioedema: long-term prophylaxis",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Takhzyro (lanadelumab, Takeda), Andembry (garadacimab, CSL Behring), Dawnzera (donidalorsen, Ionis), Orladeyo (berotralstat, BioCryst), Cinryze and Haegarda (C1 inhibitors), lonvo-z (Intellia), deucrictibant (Pharvaris), navenibart (BioCryst)",
+   "risks": [
+    "Phase 3 misses the primary endpoint or shows a dose that is not clearly better than approved options",
+    "Crowded launch window: gene editing and oral therapy reach the market first",
+    "Rat off-target findings could turn into a clinical safety signal or FDA data request",
+    "STOP-HAE topline slips into 2028 (primary completion is 30 Nov 2027, leaving one month)"
+   ],
+   "sources": [
+    {
+     "name": "ADARx 424B4 prospectus",
+     "date": "2026.09.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526403094/d903461d424b4.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06960213 (STOP-HAE)",
+     "date": "2026.09.10",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06960213"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05691361 (ADX-324 Phase 1/2)",
+     "date": "2026.06.16",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05691361"
+    },
+    {
+     "name": "ADARx Q3 2026 results",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/ADRX/ada-rx-reports-third-quarter-2026-financial-results-and-provides-axcwb91exwvz.html"
+    },
+    {
+     "name": "Ionis Q3 2026 results (Dawnzera sales)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+    },
+    {
+     "name": "Intellia Q3 2026 results (lonvo-z PDUFA)",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/NTLA/intellia-therapeutics-announces-third-quarter-2026-financial-results-0lw7d0llcqp3.html"
+    },
+    {
+     "name": "Pharvaris Q3 2026 results (deucrictibant)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/PHVS/pharvaris-reports-third-quarter-2026-financial-results-and-provides-kys1vznacslm.html"
+    },
+    {
+     "name": "BioCryst Q3 2026 results (Orladeyo, navenibart)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-third-quarter-2026-financial-sn10jlhx8zxh.html"
+    }
+   ]
+  },
+  {
+   "id": "agazisiran-complement-renal",
+   "drug": "agazisiran",
+   "brand": "",
+   "codes": "ADX-038",
+   "indication": "Complement-mediated kidney disease: IgA nephropathy (IgAN), C3 glomerulopathy (C3G), immune complex membranoproliferative glomerulonephritis (IC-MPGN)",
+   "modality": "siRNA",
+   "target": "Complement factor B (CFB)",
+   "mechanism": "Liver-targeted siRNA that silences complement factor B to shut down the alternative complement pathway with infrequent subcutaneous dosing.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 ADX-038-201 (NCT06989359, 85 patients planned) recruiting since 28 Aug 2025; IgAN 9-month UPCR mid-2027, IgAN 1-year eGFR and C3G data 2H 2027; separate open-label China Phase 2 (NCT07522099, about 30 patients, started 21 May 2026, with and without telitacicept).",
+   "designations": "None disclosed",
+   "rights": "Wholly owned per the prospectus pipeline; no partner.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned specialty nephrology drug with a larger IgAN population than HAE: 55 within the 40-70 guide band. Peak: $900M x 55% = $495M pre-tax operating profit. No licensor royalties found (unverified).",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "IgAN about $600M (about 5% of a $12.2B 2032 IgAN market per Evaluate via the prospectus, in a crowded field) plus C3G and IC-MPGN about $300M. No analyst estimate found. The seed note's $1,500M combined for all complement indications was cut and split across lines.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Unverified. Assumes composition patents filed around 2022-23 with partial extension; no patent schedule found.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 22,
+   "posBaseRatePct": 15,
+   "posRationale": "Phase 2 to approval base rate is about 15%. Raised because iptacopan validates factor B inhibition in IgAN and C3G and Phase 1 showed 98% alternative pathway inhibition at 6 months. Kept low because there are no patient efficacy data, Phase 3 plans are not set, and IgAN has several effective options, now including an approved APRIL/BAFF drug from Vera.",
+   "keyTrial": "ADX-038-201 (NCT06989359), Phase 2, about 85 patients with IgAN, C3G or IC-MPGN; non-randomized, participant-masked, five experimental arms across dose levels 1-3; primary endpoint treatment-emergent adverse events to Month 24; key secondary change in UPCR at Month 12; primary completion 30 Apr 2030 (estimated).",
+   "efficacy": "No patient efficacy data published. Phase 1 (single 6 mg/kg dose): mean alternative pathway inhibition 99.9% at nadir and 98.3% at 6 months; no effect on the classical pathway.",
+   "safety": "No drug-related serious adverse events in Phase 1 (prospectus). Complement inhibition raises encapsulated-bacteria infection risk, which will need vaccination guidance.",
+   "evidenceGaps": "No proteinuria or eGFR data in patients; dose and interval not chosen; Phase 3 design and FDA feedback on accelerated approval on UPCR not disclosed.",
+   "nextCatalyst": "IgAN Phase 2 9-month UPCR data, mid-2027 (best estimate 15 Jul 2027)",
+   "competition": "IgAN has Fabhalta (iptacopan), Voyxact (sibeprenlimab), Filspari, Vanrafia, Tarpeyo and Trutakna (atacicept, Vera, accelerated approval July 2026) approved. C3G has Fabhalta and Empaveli. A subcutaneous siRNA would compete on dosing interval against oral iptacopan.",
+   "categoryName": "Complement-mediated kidney disease (IgAN, C3G)",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "Fabhalta (iptacopan, Novartis), Voyxact (sibeprenlimab, Otsuka), Filspari (sparsentan, Travere), Vanrafia (atrasentan, Novartis), Tarpeyo (budesonide, Calliditas), Trutakna (atacicept, Vera), Empaveli (pegcetacoplan, Apellis)",
+   "risks": [
+    "Phase 2 proteinuria effect below iptacopan",
+    "Crowded IgAN market limits share even with good data",
+    "Phase 3 cost (about $250M) lands before any partner"
+   ],
+   "sources": [
+    {
+     "name": "ADARx 424B4 prospectus",
+     "date": "2026.09.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526403094/d903461d424b4.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06989359",
+     "date": "2026.11.18",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06989359"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07522099",
+     "date": "2026.09.03",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07522099"
+    },
+    {
+     "name": "ADARx Q3 2026 results",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/ADRX/ada-rx-reports-third-quarter-2026-financial-results-and-provides-axcwb91exwvz.html"
+    },
+    {
+     "name": "Vera Therapeutics headlines (Trutakna approval)",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/VERA/"
+    }
+   ]
+  },
+  {
+   "id": "agazisiran-pnh",
+   "drug": "agazisiran",
+   "brand": "",
+   "codes": "ADX-038",
+   "indication": "Paroxysmal nocturnal hemoglobinuria (PNH) with residual anemia on C5 inhibitors",
+   "modality": "siRNA",
+   "target": "Complement factor B (CFB)",
+   "mechanism": "Silences complement factor B to block alternative pathway hemolysis in PNH.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2a ADX-038-101 (NCT05876312, 50 patients planned) with an open-label Phase 2a part in PNH patients with residual anemia on ravulizumab or eculizumab; data guided for 2H 2027; ClinicalTrials.gov primary completion 31 Mar 2028.",
+   "designations": "None disclosed",
+   "rights": "Wholly owned per the prospectus pipeline; no partner.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned rare hematology drug: 60 within the 60-70 guide. Peak: $200M x 60% = $120M pre-tax operating profit.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "About 3.5% of a PNH market Evaluate projects at $5.57B in 2032 (via prospectus; Fabhalta alone $1.29B). Cut from the draft's $250M because the Phase 2a tests an add-on to C5 inhibitors in residual anemia, a narrower population; patients x price not modelled. No analyst estimate found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 5,
+   "loeYear": 2043.5,
+   "loeBasis": "Unverified. Same patent family assumption as the renal line.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 18,
+   "posBaseRatePct": 20,
+   "posRationale": "Hematology carries a higher base rate (24% from Phase 1) and the target is validated by iptacopan. Reduced because data are open-label in a small add-on group, a pivotal trial is still needed against entrenched rivals, and the company has not guided to a PNH Phase 3 design.",
+   "keyTrial": "ADX-038-101 (NCT05876312), Phase 1/2a, about 50 participants; Phase 1 in healthy volunteers versus placebo (3:1), open-label Phase 2a in PNH patients with residual anemia on ravulizumab or eculizumab; primary endpoint safety over 365 days.",
+   "efficacy": "No PNH patient data published.",
+   "safety": "No drug-related serious adverse events in Phase 1 (prospectus). Infection risk from complement blockade applies.",
+   "evidenceGaps": "No hemoglobin, LDH or transfusion data in PNH patients; no dose interval; no comparison with iptacopan or C5 inhibitors.",
+   "nextCatalyst": "Phase 2 PNH data, 2H 2027 (best estimate 1 Oct 2027, midpoint of the guided half)",
+   "competition": "PNH is served by Fabhalta (oral factor B inhibitor, the closest mechanism), Empaveli, Voydeya (add-on to C5 inhibitors) and the C5 inhibitors eculizumab and ravulizumab. A less frequent subcutaneous siRNA is the only angle.",
+   "categoryName": "Paroxysmal nocturnal hemoglobinuria",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Fabhalta (iptacopan, Novartis), Empaveli (pegcetacoplan, Apellis), Soliris and Ultomiris (Alexion), Voydeya (danicopan, Alexion), Piasky (crovalimab, Roche)",
+   "risks": [
+    "Open-label Phase 2a may not show clear superiority",
+    "Little commercial room against oral iptacopan",
+    "Company may deprioritize PNH for renal indications"
+   ],
+   "sources": [
+    {
+     "name": "ADARx 424B4 prospectus",
+     "date": "2026.09.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526403094/d903461d424b4.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05876312",
+     "date": "2026.06.16",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05876312"
+    },
+    {
+     "name": "ADARx Q3 2026 results",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/ADRX/ada-rx-reports-third-quarter-2026-financial-results-and-provides-axcwb91exwvz.html"
+    }
+   ]
+  },
+  {
+   "id": "agazisiran-geographic-atrophy",
+   "drug": "agazisiran",
+   "brand": "",
+   "codes": "ADX-038",
+   "indication": "Geographic atrophy (GA) secondary to age-related macular degeneration",
+   "modality": "siRNA",
+   "target": "Complement factor B (CFB)",
+   "mechanism": "Systemic CFB silencing aims to slow retinal lesion growth, a route the prospectus describes as unproven for GA.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 ADX-038-202 (NCT06990269, 240 patients planned) recruiting since 10 Nov 2025; ClinicalTrials.gov primary completion 28 Feb 2030 (estimated).",
+   "designations": "None disclosed",
+   "rights": "Wholly owned per the prospectus pipeline; no partner.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned large-population specialty drug: 50, between the specialty and primary-care guides. Peak: $600M x 50% = $300M pre-tax operating profit.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Share of a GA market the prospectus puts at about $10B total addressable, with dry AMD drugs projected at $4.7B in 2032 (Evaluate via prospectus). Heavily haircut because systemic CFB inhibition is unproven in GA.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "Unverified. Same patent family assumption.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 12,
+   "posRationale": "Ophthalmology Phase 1 to approval is 12%. Set lower than a typical Phase 2 because systemic CFB inhibition has no GA precedent, the Phase 2 endpoint reads at 12 months with completion in 2030, and Phase 3 would need two large trials.",
+   "keyTrial": "ADX-038-202 (NCT06990269), Phase 2, 240 patients, randomized, quadruple-masked, placebo-controlled; primary endpoint rate of change in total ellipsoid zone loss area from baseline to Month 12.",
+   "efficacy": "No data published.",
+   "safety": "No GA-specific safety data. Intravitreal complement drugs carry choroidal neovascularization risk; systemic dosing profile unknown.",
+   "evidenceGaps": "No efficacy data; whether systemic siRNA reaches the retina at effective levels is unproven.",
+   "nextCatalyst": "No dated catalyst in the 18-month window; Phase 2 primary completion Feb 2030 (ClinicalTrials.gov)",
+   "competition": "Approved intravitreal complement inhibitors Syfovre and Izervay are established; a subcutaneous systemic option would be a convenience play only if efficacy is similar.",
+   "categoryName": "Geographic atrophy",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Syfovre (pegcetacoplan, Apellis), Izervay (avacincaptad pegol, Astellas)",
+   "risks": [
+    "Systemic CFB inhibition may not slow GA",
+    "Long 12-month endpoint and 2030 completion delay value",
+    "High Phase 3 cost without a partner"
+   ],
+   "sources": [
+    {
+     "name": "ADARx 424B4 prospectus",
+     "date": "2026.09.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526403094/d903461d424b4.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06990269",
+     "date": "2026.11.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06990269"
+    }
+   ]
+  },
+  {
+   "id": "adx-626-secondary-stroke",
+   "drug": "ADX-626",
+   "brand": "",
+   "codes": "ADX-626",
+   "indication": "Secondary stroke prevention (Factor XI); exploratory stroke prevention in atrial fibrillation",
+   "modality": "siRNA",
+   "target": "Coagulation Factor XI (FXI)",
+   "mechanism": "Liver-targeted siRNA that lowers Factor XI to prevent clots with less bleeding risk than broad anticoagulants.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 healthy-volunteer study (NCT07081503, 44 planned, primary completion 22 Jan 2027) will not go above the third cohort (400 mg); higher doses move into a Phase 2a/b in secondary stroke prevention starting in 2027.",
+   "designations": "None disclosed",
+   "rights": "Wholly owned per the prospectus pipeline. The prospectus describes no partnering plan for ADX-626.",
+   "econType": "mixed",
+   "netMarginPct": 35,
+   "econNote": "A wholly owned primary-care-scale cardiovascular drug would earn about 45; cut to 35 on an analyst assumption (not company guidance) that a partner funds the large outcomes trial (50/50 split plus royalty blend). Peak: $800M x 35% = $280M.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Patients x penetration x price: roughly 100,000 treated patients at a net $8,000 a year is $800M, using a Sunharbo list price of about $9,000 a year ($748.50 per 30 days, unverified; not shown on the Bayer release I opened). A heavy haircut to the seed note's $1,500M given an approved oral rival.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034,
+   "yearsToPeak": 7,
+   "loeYear": 2046,
+   "loeBasis": "Unverified. Assumes composition patents filed around 2023-24 with partial extension.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 7,
+   "posBaseRatePct": 5,
+   "posRationale": "Cardiovascular Phase 1 base rate is 5%. Raised to 7 because asundexian's FDA approval (9 Nov 2026) shows Factor XI inhibition works in non-cardioembolic stroke and ADX-626 shows 95% Factor XI activity knockdown at 400 mg. Held low because it needs a large outcomes trial the company cannot fund alone and has no patient data.",
+   "keyTrial": "ADX-626 Phase 1 (NCT07081503), randomized, blinded, placebo-controlled single ascending dose in 44 healthy participants; primary endpoint safety to Day 365.",
+   "efficacy": "400 mg cohort (n=6): mean nadir reduction of 97.4% in Factor XI protein and 95.4% in activity; 4 of 6 participants below the assay limit for activity. No clinical outcomes data.",
+   "safety": "Generally well tolerated in healthy volunteers; no clinical-event or bleeding data.",
+   "evidenceGaps": "No patient data, no bleeding or stroke outcomes, no durability beyond early cohorts, and no dose chosen for Phase 2.",
+   "nextCatalyst": "Phase 2a/b start in 2027; 3-month PD data by year-end 2027 (best estimate 15 Dec 2027)",
+   "competition": "Bayer's asundexian (Sunharbo, oral 50 mg daily) won FDA approval on 9 Nov 2026 to reduce stroke risk after non-cardioembolic ischemic stroke or high-risk TIA: in OCEANIC-STROKE (n=12,327) ischemic stroke fell 26% (6.2% versus 8.4%; HR 0.74, p<0.0001) with more GI bleeding. Milvexian and abelacimab are further Factor XI rivals (status not re-verified); ADX-626's angle is dosing every few months.",
+   "categoryName": "Factor XI inhibitors: secondary stroke prevention",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Sunharbo (asundexian, Bayer), milvexian (BMS/J&J), abelacimab (Anthos/Novartis)",
+   "risks": [
+    "Needs an expensive outcomes trial and a partner",
+    "Approved oral rival already on market",
+    "No patient data yet"
+   ],
+   "sources": [
+    {
+     "name": "Bayer Sunharbo FDA approval",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/BAYRY/bayer-s-sunharbo-asundexian-50-mg-tablets-the-first-and-only-factor-onpa40n72aki.html"
+    },
+    {
+     "name": "ADARx 424B4 prospectus",
+     "date": "2026.09.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526403094/d903461d424b4.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07081503",
+     "date": "2026.11.24",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07081503"
+    },
+    {
+     "name": "ADARx Q3 2026 results",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/ADRX/ada-rx-reports-third-quarter-2026-financial-results-and-provides-axcwb91exwvz.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "ADARx Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526458444/adrx-20260930.htm"
+  },
+  {
+   "name": "ADARx Q3 2026 results press release",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/ADRX/ada-rx-reports-third-quarter-2026-financial-results-and-provides-axcwb91exwvz.html"
+  },
+  {
+   "name": "ADARx 424B4 IPO prospectus",
+   "date": "2026.09.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526403094/d903461d424b4.htm"
+  },
+  {
+   "name": "ADARx underwriters' option exercise press release",
+   "date": "2026.10.01",
+   "url": "https://www.stocktitan.net/news/ADRX/ada-rx-pharmaceuticals-announces-the-closing-of-full-exercise-of-8s6u0twswvw1.html"
+  },
+  {
+   "name": "ADARx IPO pricing press release",
+   "date": "2026.09.24",
+   "url": "https://www.stocktitan.net/news/ADRX/ada-rx-pharmaceuticals-announces-pricing-of-upsized-446-3-million-2bone0ft3o4z.html"
+  },
+  {
+   "name": "ADARx UBS conference announcement",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/ADRX/ada-rx-pharmaceuticals-to-present-at-the-ubs-global-biopharma-sdr7eoni680z.html"
+  },
+  {
+   "name": "SEC EDGAR filing list for ADARx (CIK 1802369)",
+   "date": "2026.11.28",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1802369&type=&dateb=&owner=include&count=20"
+  },
+  {
+   "name": "ADARx pipeline page (company site)",
+   "url": "https://www.adarx.com/pipeline/"
+  },
+  {
+   "name": "stockanalysis.com ADRX statistics",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/adrx/statistics/"
+  },
+  {
+   "name": "stockanalysis.com ADRX forecast",
+   "date": "2026.11.19",
+   "url": "https://stockanalysis.com/stocks/adrx/forecast/"
+  },
+  {
+   "name": "Finviz ADRX quote (float, ratings)",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=ADRX"
+  },
+  {
+   "name": "RTTNews on ADARx programs",
+   "url": "https://www.rttnews.com/3714657/adarx-advances-agazisiran-onvuzosiran-programs-key-clinical-readouts-set-for-2027.aspx"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION: 10-Q cover share count (111,193,446 at 6 Nov 2026) and Q3 balance sheet (cash $570.6M plus short-term investments $330.4M = $901.0M, excluding about $62.3M net option proceeds received 1 Oct; 3,937,500 shares x $17 = $66.9M gross); Q3 opex $34.4M (R&D $26.7M, G&A $7.7M); no debt; no acquisition or new financing in the filing list through 28 Nov 2026; trial designs and dates (ClinicalTrials.gov); guided readouts (Q3 release, 424B4); Evaluate market figures (424B4); competitor facts (Ionis, Intellia, Pharvaris, BioCryst, Bayer, Vera pages). Cash used = 901.0 + 62.3 = 963.3.\n\nCORRECTIONS TO THE DRAFT: (1) Phase 2a onvuzosiran had 3 patients, not an undisclosed cohort. (2) Navenibart topline is Q3 2027 per BioCryst's 4 Nov 2026 release, not early 2027. (3) Deucrictibant's 23 Apr 2027 date is the immediate-release (on-demand) NDA; the prophylaxis NDA is planned 1H 2027. (4) The draft's 'Phase 3 start in 2028' for agazisiran is unsupported; the prospectus says Phase 3 plans are not set. (5) The renal Phase 2 is non-randomized and participant-masked, not 'open dose-ranging'; the PNH Phase 2a is an add-on in patients with residual anemia on C5 inhibitors, so PNH peak sales were cut to $200M. (6) Atacicept (Vera) was approved in July 2026 as Trutakna; IgAN is more crowded than the draft stated. (7) Diluted shares raised to 119.4M (tranche-level treasury method). (8) Free float is 45.5M (41%) per Finviz, so about 66M shares are locked up. (9) The orphan designation date and the ADX-626 partner expectation were not supported by any source and were removed. (10) 2H 2027 guided items are now dated at the midpoint of the half, and the HAE and ADX-626 'by year-end' items keep 15 Dec 2027. (11) Renal and PNH launch years moved from 2031.5 and 2031 to 2032 because Phase 3 plans are not set; onvuzosiran approval probability trimmed from 68% to 65%.\n\nMODEL READ-OUT: the draft inputs gave $15.65 per diluted share (+14% versus $13.77). With my changes the same model gives roughly $15 (pipeline rNPV about $840M, plus $963M cash, over 119.4M shares), inside the 50% band, so no input was forced. It is a pre-overhead figure: about $26M a year of G&A plus discovery R&D (ADX-077, ADX-199, platform) is charged to no line and would take roughly $2-3 per share off, putting value at about $12-14. The colleague's own calibrated approximation gave $11.3. The AbbVie option, milestone and royalty stream is unvalued and would add. The $33.75 analyst mean target is about 2.2x the model; analysts likely use higher HAE peak sales, higher success probabilities and lower discount rates, but no analyst model was available, so this is unverified. The seed's first-pass numbers (higher peaks, $901M cash against a share count that included the option shares) were too generous.\n\nUNVERIFIED: IPO lock-up length and release terms (180 days assumed; the prospectus sections I could read did not state it); patent expiry and any royalty or milestone obligations ADARx owes to licensors (not found in the prospectus text read); which STOP-HAE dose level is dose level 1; whether the 10-Q lists warrants or RSUs (only part of the 10-Q was readable; option counts rest on 10-Q aggregates and prospectus tranches); orphan designation date; Sunharbo list price; milvexian and abelacimab status; names and status of Voyxact, Vanrafia, Voydeya and Piasky (general knowledge, not fetched); analyst peak-sales estimates.\n\nSOURCE CONFLICTS: Finviz shows 107.26M shares (stale, pre-option); the 10-Q cover and stockanalysis.com show 111.19M, which is used. Finviz shows 4 Buy ratings; stockanalysis.com shows 3 Strong Buy and 2 Buy, which is used. The prospectus gave AbbVie about 4.9% at the offering; after the option it is 4.7%. stockanalysis.com and Finviz price ADRX at $14.00 on 27 Nov 2026; the record keeps the fixed $13.77 (25 Nov).\n\nPROGRAMS LEFT OUT: ADX-077 (obesity, Phase 1 start 2027), ADX-199 (APP siRNA, Phase 1 start by year-end 2027 or early 2028), the AbbVie discovery collaboration (neuroscience, immunology, oncology), and ADX-850, a hypertension siRNA with a completed 28-patient Phase 1 (primary completion 6 Oct 2026, NCT06205628) that is not on the company pipeline page, status unknown.",
+ "valueCase": {
+  "whyCheap": "The stock trades 19% below its $17 IPO price (52-week range $12.50 to $23.21), with only about 45.5M of 111.2M shares free to trade and a lock-up expiry that is probably near March 2027. The one pivotal asset enters an HAE market with six approved prophylactics and three faster entrants (gene editing, oral, long-acting antibody), and no efficacy data beyond three open-label patients arrive until mid-2027 at the earliest.",
+  "marketFears": [
+   "HAE share: lonvo-z, deucrictibant and navenibart launch before or alongside onvuzosiran, squeezing a 2029 entrant",
+   "STOP-HAE is a 90-patient trial with two untested dose intervals, three open-label Phase 2a patients behind it and open preclinical rat questions",
+   "Overhang from locked-up venture holders selling after the lock-up expires (about March 2027, unverified)",
+   "Early programs (complement, Factor XI) are late to crowded fields and could consume cash without a partner"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA decision on lonvo-z in HAE (competitor)",
+    "date": "2027-03-10"
+   },
+   {
+    "event": "IPO lock-up expiry (estimated)",
+    "date": "2027-03-23"
+   },
+   {
+    "event": "Agazisiran IgAN Phase 2 9-month UPCR data",
+    "date": "2027-07-15"
+   },
+   {
+    "event": "Navenibart Phase 3 topline (competitor)",
+    "date": "2027-08-15"
+   },
+   {
+    "event": "Agazisiran IgAN 1-year eGFR, C3G and PNH Phase 2 data",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "STOP-HAE Phase 3 topline",
+    "date": "2027-12-15"
+   },
+   {
+    "event": "Onvuzosiran NDA submission",
+    "date": "2028-05-15"
+   }
+  ],
+  "trapRisks": [
+   "STOP-HAE disappoints and onvuzosiran is worth far less than the modelled rNPV of about $730M, leaving a cash shell burning about $140M a year",
+   "Cash is spent on new programs (obesity, Alzheimer's, Phase 3s in IgAN and GA) rather than concentrated on HAE",
+   "A secondary offering after good data, or a take-under, transfers value to buyers",
+   "Unvalued dependence on AbbVie options that the company does not control"
+  ],
+  "financing": "Cash of about $963M against $34M quarterly opex lasts about 28 quarters at today's burn; management guides runway into 2030 (about 13 to 14 quarters) as Phase 3 and Phase 2 spending rises. No financing is needed before 2030. A $300M raise at $13.77 would add about 22M shares (roughly 20% of basic shares).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives about $15 per diluted share before roughly $2-3 of uncharged corporate and discovery costs, so value is about equal to the $13.77 price rather than far above it; it screens cheap mainly because cash is 63% of market cap. The 19% drop below the IPO price reflects thin efficacy evidence and a crowded HAE launch window, not a mispricing the evidence clearly contradicts."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "onvuzosiran",
+  "reason": "The value rests on onvuzosiran, a Phase 3 HAE siRNA whose only human efficacy evidence is three open-label Phase 2a patients, with a 90-patient two-dose pivotal trial and no pivotal data for about 12 months; P(approval) is 65% with $700M peak sales. The other assets (agazisiran in IgAN, PNH and GA, and ADX-626 in Phase 1) have no controlled patient proof, and the HAE market will have six approved prophylactics plus gene-editing, oral and long-acting antibody rivals arriving first.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "A miss on dose level 1, or a safety signal tied to the preclinical rat off-target findings, would remove most of the modelled value",
+   "Crowded HAE market by 2029: the one-time gene-editing therapy lonvo-z, oral deucrictibant, navenibart (Q3M/Q6M) and the antisense Dawnzera all arrive first or compete directly",
+   "Pipeline programs lack patient efficacy data and face entrenched rivals (Fabhalta, Voyxact and others in IgAN/PNH, Syfovre and Izervay in GA, asundexian in Factor XI), with ADX-626 needing a large outcomes trial the company cannot fund alone"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 65,
+  "annualBasis": "G&A is $7.7M in Q3 2026, about $31M a year (research notes, 10-Q). Q3 R&D of $26.7M ($107M a year) is below the $149M a year the model already charges for the listed drugs, so the record does not show how much belongs to none of them; I assumed about $19M a year for ADX-077, ADX-199, ADX-850 and the platform, and about $15M a year for pre-launch selling build (assumed, roughly $60-70M over the 1.5 years before the 2029.5 launch, spread over 4.6 years; the record has no figure). No income is added back: the AbbVie $335M upfront is already in cash and the option payments are not guaranteed.",
+  "untilYear": 2031.5,
+  "untilBasis": "Modelled onvuzosiran launch 2029.5 plus two years; no partner pays for the cost and sales then cover only part of it (at the model's 5-year ramp and 40/60/80% margin step, about $135M of profit a year at 2031.5 against $200M or more of cost), and the record gives no reason to go later.",
+  "raiseUSDm": 310,
+  "raiseBasis": "Runway 'into 2030' on $963M is 13 to 14 quarters, about $71M a quarter ($285M a year), so cash runs out about 2030.1; costs are rising, so I charge the guided $285M a year for the remaining 1.4 years to 2031.5 ($399M, no debt falling due), less about $86M of onvuzosiran profit in that window (about $255M of sales on the model's stepped 24% then 36% margins, not the full 60%), leaving about $313M, or about 23M shares at $13.77; the company itself says no raise is needed before 2030.",
+  "_checkNote": "The estimate was too low: it left out the pre-launch build, its $50M a year sat under the record's own $2-3 a share of uncharged cost, and the raise used the full 60% margin on early sales when the model steps it 40/60/80%, which overstated the offset by about $67M and the raise came out $40M too low; the 2031.5 year and the G&A figure were sound."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "onvuzosiran-hae",
+  "drug": "onvuzosiran",
+  "indication": "Hereditary angioedema (HAE) attack prevention, Type I and II",
+  "evidence": "No controlled efficacy data yet: the only patient data are an open-label Phase 2a of 3 patients (all attack-free for 3 months after the first dose; one attack-free for 18 months on Q6M dosing except one mild attack) and Phase 1 PKK knockdown of 94% at nadir in 4 volunteers on 6 mg/kg. The pivotal STOP-HAE (NCT06960213, n=90, randomized, double-blind, two dose levels vs saline placebo, primary endpoint time-normalized investigator-confirmed attacks per month, Day 22 to Week 25) is recruiting.",
+  "vsStandard": "No head-to-head or indirect comparison exists; the nearest rival Dawnzera (antisense on the same target, every 4 or 8 weeks) showed 35-53% attack-free rates in Phase 3, while onvuzosiran's three open-label patients (given doses below the Phase 3 doses) were attack-free for 3 months after the first dose, too few to compare. Lonvo-z (FDA decision 2027-03-10), oral deucrictibant (on-demand decision 2027-04-23) and Q3M/Q6M navenibart (Phase 3 topline Q3 2027) arrive around or before onvuzosiran.",
+  "mechanism": "Validated: prekallikrein-pathway drugs lanadelumab and donidalorsen (Dawnzera, antisense on the same target) are approved for HAE prevention, though no human genetics is cited and onvuzosiran itself is unproven.",
+  "path": "Phase 3 has Fast Track (Aug 2026) and an orphan designation, with an NDA possible in 2028 only if STOP-HAE is positive; the record does not say the FDA agreed the pivotal design or the filing package.",
+  "risk": "STOP-HAE misses its primary endpoint (dose level 1 versus placebo, with dose level 1 not disclosed) or shows no clear edge over approved options, on only three open-label patients' worth of efficacy data to date.",
+  "provesIt": {
+   "event": "STOP-HAE Phase 3 topline (guided by year-end 2027; primary completion 30 Nov 2027, so slippage into 2028 is a risk)",
+   "date": "2027-12-15"
+  },
+  "_checkNote": "The grade holds at Early signal: the record has no randomized controlled efficacy data (3 open-label Phase 2a patients; STOP-HAE n=90 still recruiting), no regulator agreement on the design, and the mechanism is validated only by other drugs, so no higher grade is met. I corrected wording the record does not support: the claim that rivals 'reach the market first' (the record gives only decision and topline dates), 'attack-free at twice-yearly dosing' (it was 3 months after the first dose), and a risk field that listed two things."
+ }
+}

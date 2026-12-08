@@ -1,0 +1,12 @@
+{
+  "name": "biotech-catalyst-tracker",
+  "private": true,
+  "description": "Biotech catalyst tracker: static app, data build and standalone server. The terminal's own package.json is an ES module project; this file keeps the plain scripts in js/ loadable by the data build. `npm run build` assembles the standalone site in public/ (see vercel.json).",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node scripts/build-site.mjs",
+    "build:data": "node scripts/build-data.mjs",
+    "prices": "node scripts/fetch-prices.mjs"
+  }
+}

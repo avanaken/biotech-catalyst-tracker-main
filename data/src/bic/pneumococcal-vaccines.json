@@ -1,0 +1,377 @@
+{
+ "id": "pneumococcal-vaccines",
+ "drugToBeat": {
+  "drug": "Prevnar 20",
+  "company": "Pfizer",
+  "why": "It is the only approved conjugate vaccine with both adult and infant labels and the largest share, with the Prevnar family (including Prevnar 13) at $6,494M in 2025, and it is the comparator in nearly every new-entrant trial; Capvaxive is the tougher adult bar because it beat Prevnar 20 head-to-head on 10 of 11 unique serotypes."
+ },
+ "incumbentFlaw": "Prevnar 20 covers only 20 serotypes: in STRIDE-3, Capvaxive beat it on 10 of 11 unique serotypes (ratios 3.30 to 38.71) and had a higher serotype 3 response (ratio 1.55, non-inferiority only, superiority not tested), and injection-site pain was 51.7% versus 39.4% in adults 50+. In infants 6 of 20 serotypes missed the percent-at-threshold IgG criterion after dose 3, adult serotype 8 missed non-inferiority versus PPSV23 (ratio 0.55, lower bound 0.49), and Prevnar family sales fell 10% operationally in Q3 2026.",
+ "scores": [
+  {
+   "drug": "Prevnar 20",
+   "company": "Pfizer",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "20 serotypes; adult SAE 1.5% (67 of 4,552) but injection-site pain 51.7% in STRIDE-3 and infant SAE 4.5% versus 3.7% with Prevnar 13; adult and infant Phase 3 plus years of real-world use."
+  },
+  {
+   "drug": "Capvaxive",
+   "company": "Merck",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "Randomized win over Prevnar 20 in STRIDE-3 (n=2,663): non-inferior on 10 of 10 shared serotypes, superior on 10 of 11 unique ones, pain 39.4% versus 51.7% in adults 50+; adult-focused, not an infant vaccine."
+  },
+  {
+   "drug": "VAX-31 (adult)",
+   "company": "Vaxcyte",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "OPUS-1 (n=4,049) met all 32 co-primary comparisons against Prevnar 20 and Capvaxive, but it showed no superiority on shared serotypes, serotypes 3 and 12F missed the 0.667 bound against Capvaxive, and reactogenicity rates are unpublished."
+  },
+  {
+   "drug": "VAX-31 (infant)",
+   "company": "Vaxcyte",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "No VAX-31 infant data yet; the VAX-24 read-across (n=803) met non-inferiority on 20 of 24 serotypes after dose 3 and 18 to 19 of 24 after the booster."
+  },
+  {
+   "drug": "PF-07872412 (25-valent)",
+   "company": "Pfizer",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "Infant Phase 2 (n=605) showed responses to all 25 serotypes, serotype 3 IgG 8.8-fold higher after dose 3, no margins released; infant Phase 3 (3,230 and 2,400) completes Dec 2028 to Jun 2029."
+  },
+  {
+   "drug": "Vaxneuvance",
+   "company": "Merck",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "15 serotypes, no pneumonia indication; infant SAE 9.6% versus 8.9% with Prevnar 13, adult injection-site pain 66.8% versus 52.2%, 2025 sales $825M and falling."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "OPUS-1 (NCT07284654)",
+   "comparison": "VAX-31 versus Prevnar 20 versus Capvaxive, adults 50+ (1:1:1); VAX-31 versus Prevnar 20, adults 18 to 49 (3:1, immunobridging)",
+   "status": "Completed (primary completion 2026-09-17); no results posted on the registry",
+   "readout": "Topline 5 Oct 2026 (company release)",
+   "result": "All 32 co-primary comparisons met in adults 50+: non-inferior on all 28 shared serotypes (lower bound above 0.667), superior (lower bound above 2.0) on 3 unique serotypes plus 20B; 20 of 20 non-inferior to Prevnar 20 and 17 of 19 to Capvaxive (serotypes 3 and 12F cleared 0.5 but not 0.667); no related serious events and no discontinuations for adverse events; serious event rates and per-serotype ratios are not in the releases (a briefing figure of 1.2% versus 1.1% is unverified).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07284654"
+  },
+  {
+   "trial": "STRIDE-3 / V116-003 (NCT05425732)",
+   "comparison": "Capvaxive (V116) versus Prevnar 20, vaccine-naive adults 50+ (1,181 randomized per arm) and 18 to 49 (201 versus 100)",
+   "status": "Completed (2023-05-18); results posted 2024-06-10",
+   "readout": "Reported 2024",
+   "result": "Non-inferior on all 10 shared serotypes (ratios 0.76 for 19A to 1.55 for serotype 3; superiority on shared serotypes not tested) and superior on 10 of 11 unique serotypes (9N ratio 4.55; 15C ratio 2.03, lower bound 1.77, missed the 2.0 bar); injection-site pain 39.4% versus 51.7% and fatigue 20.1% versus 19.6% in adults 50+, no vaccine-related SAEs.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05425732"
+  },
+  {
+   "trial": "OPUS-3 / VAX31-105 (NCT07425392)",
+   "comparison": "VAX-31 versus Prevnar 20 in adults 50+ with prior pneumococcal vaccination (prior PPSV23, prior PCV20, other), n=752",
+   "status": "Completed (primary completion 2026-10-25)",
+   "readout": "Topline H1 2027",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07425392"
+  },
+  {
+   "trial": "VAX-31 adult Phase 1/2 (NCT06151288)",
+   "comparison": "VAX-31 (three arms) versus a 20-valent PCV (Prevnar 20 per the class record; the registry lists one 20-valent PCV arm), adults, n=1,015",
+   "status": "Completed (2024-07-17)",
+   "readout": "Reported 2024",
+   "result": "Not re-verified here; the class record carries a company figure of 83% solicited events at the high dose versus 71% with Prevnar 20 (unverified).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06151288"
+  },
+  {
+   "trial": "VAX-31 infant Phase 2 (NCT06720038)",
+   "comparison": "VAX-31 low, mid, high and high-PFS doses versus Prevnar 20 (PCV20), infants, 4-dose series, n=900",
+   "status": "Active, not recruiting (registry primary completion 2027-12)",
+   "readout": "Company guides topline by end of H1 2027",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06720038"
+  },
+  {
+   "trial": "VAX-24 infant Phase 2 (NCT05844423)",
+   "comparison": "VAX-24 Low, Mid and Mixed doses versus Prevnar 20, infants, registry n=802 (company says 803)",
+   "status": "Completed (registry primary completion 2025-08-25; final data Nov 2025); no results posted on the registry",
+   "readout": "Nov 2025",
+   "result": "Non-inferior on seroconversion for 20 of 24 serotypes after dose 3 (Low and Mid; Mixed 19) and 18 to 19 of 24 on IgG ratio after the booster; the 4 unique serotypes met all criteria; no related serious adverse events (company release, not re-read).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05844423"
+  },
+  {
+   "trial": "VAX-24 adult Phase 1/2 (NCT05266456) and older-adult Phase 2 (NCT05297578)",
+   "comparison": "VAX-24 Low, Mid and Mixed doses versus PCV20, adults (n=835) and older adults (n=207)",
+   "status": "Completed (primary completions 2023-01-10 and 2023-02-15); results posted for NCT05266456",
+   "readout": "Reported 2023 to 2024",
+   "result": "Unverified: results not read here; VAX-24 is a superseded Vaxcyte candidate and shows the serotype-miss risk.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05266456"
+  },
+  {
+   "trial": "Pfizer PG4 adult three-lot Phase 3 (NCT07794748)",
+   "comparison": "PF-07872412 (PG4, 3 lots) versus Prevnar 20, adults 18 to 49 per the class record, n=4,701, randomized 2:2:2:1",
+   "status": "Active, not recruiting (started 2026-09-08)",
+   "readout": "Primary completion 2027-04-26",
+   "result": "Not yet reported; primary endpoints are safety and lot-to-lot OPA ratios, not superiority over Prevnar 20.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07794748"
+  },
+  {
+   "trial": "Pfizer PG4 infant Phase 3 (NCT07629440; second trial NCT07573462, n=2,400, not re-fetched)",
+   "comparison": "PF-07872412 versus Prevnar 20, infants at 2, 4, 6 and 12 to 15 months, n=3,230",
+   "status": "Recruiting (started 2026-05-29)",
+   "readout": "Primary completion 2029-06-05 (NCT07573462: Dec 2028 per class record)",
+   "result": "Not yet reported; endpoints are reactogenicity, IgG percent-at-threshold after dose 3 and IgG GMC after dose 4.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07629440"
+  },
+  {
+   "trial": "Pfizer infant Phase 2 (NCT06524414)",
+   "comparison": "PF-07872412 versus Prevnar 20 (and a PCV15 group), infants, n=605",
+   "status": "Completed; presented at IDWeek Oct 2026",
+   "readout": "Oct 2026",
+   "result": "Responses to all 25 serotypes, described as equivalent to Prevnar 20 on shared serotypes; serotype 3 IgG 8.8-fold higher after dose 3 and about 15-fold after dose 4; no margins released.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06524414"
+  },
+  {
+   "trial": "Sanofi/SK PCV21 infant Phase 3 (NCT06736041)",
+   "comparison": "SP0202 (PCV21) versus Prevnar 20, infants, 4-dose series, n=1,714",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion 2027-05-17",
+   "result": "Not yet reported; endpoints are IgG seroresponse (0.35 mcg/mL) and GMC after dose 3 and GMC after dose 4.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06736041"
+  },
+  {
+   "trial": "Sanofi/SK PCV21 infant safety Phase 3 (NCT06824194)",
+   "comparison": "PCV21 versus Prevnar 20, infants, n=2,360",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion 2027-10-22",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06824194"
+  },
+  {
+   "trial": "Sanofi/SK PCV21 versus Vaxneuvance (NCT06975878)",
+   "comparison": "PCV21 versus Vaxneuvance with routine pediatric vaccines, infants, n=1,092",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion 2027-08-25",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06975878"
+  },
+  {
+   "trial": "Sanofi/SK PCV21 other Phase 3 (NCT07348692 lot consistency n=2,195; NCT06838000 catch-up n=1,268; NCT06824181 mixed schedules with Prevnar 20 n=580; NCT07247188 sickle cell n=100)",
+   "comparison": "PCV21 versus a 20-valent PCV (Prevnar 20 where named; 'unnamed 20vPCV' on three records), infants, children and adolescents",
+   "status": "Active or recruiting",
+   "readout": "Primary completions 2026-12-01 (NCT06838000), 2027-01-07 (NCT07247188), 2027-06-07 (NCT07348692), 2027-09-10 (NCT06824181)",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06838000"
+  },
+  {
+   "trial": "Merck V132-001 (NCT07712575)",
+   "comparison": "V132 (3 formulations, serotype count not stated) versus Prevnar 20 and Capvaxive, healthy older adults, Phase 1, n=280",
+   "status": "Recruiting (started 2026-08-12)",
+   "readout": "Primary completion 2028-05-05",
+   "result": "Not yet reported; primary endpoints are all safety.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07712575"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "PCVX",
+   "assetId": "vax-31-adult",
+   "drug": "VAX-31 (adult)",
+   "status": "Leading candidate",
+   "evidenceGrade": "Head-to-head trial",
+   "edge": "In OPUS-1 (n=4,049) it was non-inferior on all 28 shared serotypes and superior on its 3 unique serotypes plus 20B, covering 31 serotypes versus 20 and 21, with company-estimated coverage of about 95% of US adult 50+ IPD; no related serious events, but event rates are unpublished.",
+   "against": "Prevnar 20 and Capvaxive",
+   "proofEvent": "OPUS-3 (prior-vaccinated adults versus Prevnar 20) and OPUS-2 (flu co-administration) toplines, then FDA feedback on the Capvaxive comparison (the company expects it to be a focus of review); approval needs the BLA guided for H1 2028 and rests on antibody function, not clinical efficacy.",
+   "proofDate": "2027-06-30",
+   "proofDateLabel": "H1 2027 (OPUS-2 and OPUS-3 toplines)",
+   "whatWouldDisprove": "A failed OPUS-3 or OPUS-2 comparison, published reactogenicity clearly above Prevnar 20 or Capvaxive, FDA demanding the 0.667 bound or clinical data on serotypes 3 and 12F, or a Pfizer 25-valent or 35-valent adult filing that matches its breadth sooner."
+  },
+  {
+   "ticker": "PCVX",
+   "assetId": "vax-31-infant",
+   "drug": "VAX-31 (infant)",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Designed to cover about 91% of US IPD in children under 5 (company estimate) versus about 84% for Pfizer's 25-valent candidate, but there is no VAX-31 infant immunogenicity or safety data at any dose.",
+   "against": "Prevnar 20 (and Pfizer's PF-07872412 as the next challenger)",
+   "proofEvent": "Topline of the randomized Phase 2 NCT06720038 (n=900) versus Prevnar 20, then a Phase 3 decision (VAX-31 or VAX-24) and FDA agreement on design.",
+   "proofDate": "2027-06-30",
+   "proofDateLabel": "By end of H1 2027 (company guidance; registry primary completion is Dec 2027)",
+   "whatWouldDisprove": "The Optimized Dose missing non-inferiority on more than a few of 31 serotypes after dose 3 or the booster, as VAX-24 did on 4 to 6 of 24, or higher reactogenicity than Prevnar 20."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "Capvaxive (V116)",
+   "company": "Merck",
+   "why": "Already approved and the only challenger with a randomized win over Prevnar 20 (10 of 11 unique serotypes superior, injection-site pain 39.4% versus 51.7% in adults 50+), and it is now the adult bar VAX-31 must clear; sales reached $588M in nine months of 2026."
+  },
+  {
+   "drug": "PF-07872412 (25-valent, PG4)",
+   "company": "Pfizer",
+   "why": "Furthest along of the fourth-generation infant candidates (two Phase 3 trials versus Prevnar 20, 5,630 infants) with a serotype 3 IgG gain of 8.8-fold after dose 3, and the adult Phase 3 reads out Apr 2027, though in ages 18 to 49 only."
+  },
+  {
+   "drug": "SP0202 / GBP410 (PCV21)",
+   "company": "Sanofi and SK bioscience",
+   "why": "Eight registered pediatric Phase 3 trials against Prevnar 20 or Vaxneuvance with primary completions from Dec 2026 to Oct 2027, ahead of any VAX-31 infant Phase 3; no efficacy results yet and no adult program found."
+  },
+  {
+   "drug": "V132",
+   "company": "Merck",
+   "why": "Phase 1 (n=280, started Aug 2026) versus Prevnar 20 and Capvaxive in older adults, serotype count not disclosed; it shows Merck's follow-on to Capvaxive but is far from a claim to best in class."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov API: NCT07284654 (OPUS-1)",
+   "url": "https://clinicaltrials.gov/study/NCT07284654",
+   "date": "2026-10"
+  },
+  {
+   "name": "ClinicalTrials.gov API: NCT05425732 (STRIDE-3, Capvaxive versus Prevnar 20, results posted)",
+   "url": "https://clinicaltrials.gov/study/NCT05425732",
+   "date": "2024-06-10"
+  },
+  {
+   "name": "ClinicalTrials.gov API: NCT07425392 (VAX-31 prior-vaccinated adults)",
+   "url": "https://clinicaltrials.gov/study/NCT07425392",
+   "date": "2026-10-25"
+  },
+  {
+   "name": "ClinicalTrials.gov API: NCT06720038 (VAX-31 infant Phase 2)",
+   "url": "https://clinicaltrials.gov/study/NCT06720038",
+   "date": "2026"
+  },
+  {
+   "name": "ClinicalTrials.gov API: NCT05844423 (VAX-24 infant Phase 2) and NCT05266456 (VAX-24 adult Phase 1/2)",
+   "url": "https://clinicaltrials.gov/study/NCT05844423",
+   "date": "2025-08-25"
+  },
+  {
+   "name": "ClinicalTrials.gov API: NCT06736041 (Sanofi PCV21 infant Phase 3)",
+   "url": "https://clinicaltrials.gov/study/NCT06736041",
+   "date": "2026-04"
+  },
+  {
+   "name": "ClinicalTrials.gov API: NCT07794748 (Pfizer PG4 adult Phase 3)",
+   "url": "https://clinicaltrials.gov/study/NCT07794748",
+   "date": "2026-09"
+  },
+  {
+   "name": "ClinicalTrials.gov API: NCT07629440 (Pfizer PG4 infant Phase 3)",
+   "url": "https://clinicaltrials.gov/study/NCT07629440",
+   "date": "2026-11-18"
+  },
+  {
+   "name": "ClinicalTrials.gov API: NCT07712575 (Merck V132-001)",
+   "url": "https://clinicaltrials.gov/study/NCT07712575",
+   "date": "2026"
+  },
+  {
+   "name": "ClinicalTrials.gov API: Sanofi PCV21 study list (NCT06975878, NCT06824181, NCT06838000, NCT07348692, NCT07247188)",
+   "url": "https://clinicaltrials.gov/study/NCT06975878",
+   "date": "2026"
+  },
+  {
+   "name": "Vaxcyte Q3 2026 results (OPUS-2/3 timing, FDA feedback, cash)",
+   "url": "https://www.stocktitan.net/news/PCVX/vaxcyte-reports-third-quarter-2026-financial-results-and-provides-cbqda9nvur0i.html",
+   "date": "2026-11-04"
+  },
+  {
+   "name": "Vaxcyte OPUS-1 topline results",
+   "url": "https://www.stocktitan.net/news/PCVX/vaxcyte-reports-positive-topline-data-from-opus-1-the-pivotal-adult-g3angvbrwo3q.html",
+   "date": "2026-10-05"
+  },
+  {
+   "name": "Vaxcyte Q3 2025 results with final VAX-24 infant Phase 2 data",
+   "url": "https://www.stocktitan.net/news/PCVX/vaxcyte-reports-third-quarter-2025-financial-results-and-provides-wjre0n3z0oni.html",
+   "date": "2025-11-04"
+  },
+  {
+   "name": "PubMed 42477963: PCV20 versus PCV15 immunogenicity network meta-analysis in adults (Hum Vaccin Immunother 2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42477963/",
+   "date": "2026"
+  },
+  {
+   "name": "DailyMed: Capvaxive label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a264c2f-d2f8-4ab5-bc5e-fbed0001ede6",
+   "date": "2026-06-17"
+  },
+  {
+   "name": "DailyMed: Prevnar 20 label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4e2cf51-e6a8-4103-bb1d-6120c6474ff8",
+   "date": "2026-07-24"
+  }
+ ],
+ "notes": "Skeptic pass: VAX-31 (adult) stays at Leading candidate, not Best in class (proven). OPUS-1 is a randomized head-to-head against both Prevnar 20 and Capvaxive with non-inferiority on all 28 shared serotypes and superiority on 4 serotypes the comparators lack, but it showed no superiority on shared serotypes, missed the 0.667 bound on serotypes 3 and 12F against Capvaxive, shows no clinical-efficacy or confirmed safety advantage, and Capvaxive already holds the same style of win over Prevnar 20; its edge is coverage, so the efficacy score was lowered from 5 to 4. Both completed head-to-head trials (STRIDE-3, OPUS-1) use OPA immunogenicity as the main endpoint, so no pneumococcal conjugate vaccine has shown superior clinical efficacy over another and no approval rests on one. OPUS-1 serious event rates (1.2% versus 1.1%) appear in neither the October topline nor the Q3 2026 release and remain unverified. Discrepancies: the OPUS-1 topline release gives 321 immunobridging comparisons met while the Q3 2026 release says 324; the registry lists OPUS-1 at 4,049 participants versus 4,047 dosed; the registry gives the infant Phase 2 primary completion as Dec 2027 while the company guides topline by end of H1 2027; the registry lists OPUS-2 (NCT07365826, VAX-31 with flu vaccine versus placebo, not an active comparison) and OPUS-3 as completed with toplines still guided for H1 2027. STRIDE-3 pain rates (39.4% versus 51.7%) are in both the registry cohort 1 and the label table; the label narrative's 41.2% for Capvaxive adults 50+ differs. Serotype 3 in STRIDE-3 was tested for non-inferiority only. PubMed found one adult network meta-analysis (PCV20 versus PCV15, 2026, abstract read), which found PCV20 comparable or lower than PCV15 on most shared serotypes and called for direct comparative and real-world studies; no network or matching-adjusted comparison including Capvaxive or VAX-31 was found. Not re-checked: the second Pfizer infant Phase 3 (NCT07573462), the Pfizer adult age range (18 to 49, from the class record), VAX-24 adult trial results, and the Pfizer PG4 registry search by PF-07872412 returned no studies (found by NCT id). Older pivotal trials versus Prevnar 13, PPSV23 or PCV15 (including STRIDE-6, -7 and V116-008 versus PCV15, and Vaxneuvance versus Prevnar 13 trials) are omitted because the comparators are superseded or the populations are narrow. Coverage percentages are company estimates, and serotype-level margins differ across trials (0.5 versus 0.667), so no cross-trial efficacy ranking is made.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "VAX-31 (adult)",
+   "was": "Leading candidate; efficacy score 5",
+   "now": "Leading candidate kept; efficacy score 4",
+   "reason": "OPUS-1 shows non-inferiority on shared serotypes and superiority only on 4 unique serotypes, missed the 0.667 bound on serotypes 3 and 12F against Capvaxive, and Capvaxive scored 4 with a comparable win over Prevnar 20; a 5 (best effect in the class) is not supported."
+  },
+  {
+   "drug": "VAX-31 (adult)",
+   "was": "Edge and head-to-head result cite serious events 1.2% versus 1.1% (briefing)",
+   "now": "Edge says no related serious events and rates unpublished; the 1.2% versus 1.1% figure kept only as unverified",
+   "reason": "Neither the OPUS-1 topline nor the Q3 2026 release contains serious event rates, so the numbers could not be confirmed."
+  },
+  {
+   "drug": "Prevnar 20 (incumbent flaw)",
+   "was": "Capvaxive 'beat it ... on serotype 3 (1.55)'",
+   "now": "Serotype 3 ratio 1.55 described as non-inferiority only, superiority not tested",
+   "reason": "The Capvaxive label states serotype 3 is shared with Prevnar 20 and was assessed for non-inferiority, so 'beat' overstated it."
+  },
+  {
+   "drug": "Prevnar 20 (incumbent flaw)",
+   "was": "Injection-site pain 51.7% versus 39.4% (unqualified)",
+   "now": "Qualified as adults 50+",
+   "reason": "Label table gives 39.4% versus 51.7% for adults 50+ and 71.5% versus 74.0% for ages 18 to 49."
+  },
+  {
+   "drug": "Head-to-head list: VAX-24 trials",
+   "was": "VAX-24 infant Phase 2 listed with 'registry id not checked' and a stocktitan source; adult VAX-24 versus PCV20 trials missing",
+   "now": "VAX-24 infant Phase 2 identified as NCT05844423 (n=802, primary completion 2025-08-25); VAX-24 adult trials NCT05266456 (n=835) and NCT05297578 (n=207) added as randomized comparisons versus PCV20",
+   "reason": "Registry search found randomized active-comparator trials against PCV20 that the list omitted; results for the adult trials were not read and are marked unverified."
+  },
+  {
+   "drug": "Head-to-head list: OPUS-1 and STRIDE-3 wording",
+   "was": "OPUS-1 result carried the unverified safety figure as if part of the result; STRIDE-3 listed serotype 3 within the 'non-inferior' ratios without caveat",
+   "now": "OPUS-1 result states what the releases support (no related SAEs, no discontinuations); STRIDE-3 notes superiority on shared serotypes was not tested and 15C lower bound was 1.77",
+   "reason": "Matched to the topline release, registry and Capvaxive label."
+  },
+  {
+   "drug": "VAX-31 infant Phase 2 (NCT06720038) arms",
+   "was": "Mid, High and Optimized Dose arms",
+   "now": "Low, mid, high and high-PFS dose arms per the registry",
+   "reason": "Registry arm labels list a low dose and a high-PFS dose; the 'Optimized' label is company wording."
+  },
+  {
+   "drug": "Notes",
+   "was": "Only the PubMed record, not the full text, was read; STRIDE-3 pain described as not matching the label",
+   "now": "PubMed abstract read; pain figures match the label table, with the narrative text giving 41.2%",
+   "reason": "Rechecked against the registry and DailyMed."
+  }
+ ]
+}

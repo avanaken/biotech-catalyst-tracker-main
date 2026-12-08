@@ -1,0 +1,501 @@
+{
+ "ticker": "KNSA",
+ "name": "Kiniksa Pharmaceuticals International plc",
+ "exchange": "Nasdaq",
+ "hq": "London, United Kingdom (principal executive office per 10-Q); US operations in Lexington, Massachusetts",
+ "website": "https://www.kiniksa.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The Stock Titan press-release list runs to 25 Nov 2026 and the EDGAR 8-K list ends with the 27 Oct 2026 Q3 results 8-K; the other 2026 8-Ks are an executive appointment (22 Oct), Q2 results (28 Jul), the annual meeting vote (29 May), a Baker Bros. conversion-waiver deed (26 May) and Q1 results (28 Apr). Class A1 and B1 shares (28.84M, 36.7% of shares) are convertible, and Baker Bros. waived conversions that would take its votes above 49.9% (8-K, 26 May 2026).",
+ "profile": "profitable_commercial",
+ "oneLiner": "Kiniksa sells Arcalyst (rilonacept), the only FDA-approved therapy for recurrent pericarditis, in the US under a 50/50 profit split with Regeneron, and is developing a monthly follow-on antibody, KPL-387.",
+ "whyOnList": "Kiniksa screens cheap only against the $111.57 mean analyst target, which sits 10.5% above the 25 Nov price; on corrected inputs the model value is below the price. The next 18 months hold the first 2027 Arcalyst guidance (expected about 12 Jan 2027, at the J.P. Morgan conference as in 2026), quarterly sales prints, and PASTORALE Phase 3 topline for KPL-387 in H2 2027. Guidance below the $1.35B consensus or a PASTORALE miss could move the stock 20% or more.",
+ "therapeuticAreas": [
+  "Cardiovascular",
+  "Autoinflammatory disease",
+  "Rare disease"
+ ],
+ "market": {
+  "price": 100.985,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 7934.56,
+  "sharesBasicM": 78.571705,
+  "sharesDilutedM": 87.67,
+  "sharesNote": "Basic: 78,571,705 ordinary shares (Class A 48,836,965; B 895,158; A1 12,781,964; B1 16,057,618) per the Q3 2026 10-Q cover, as of 23 Oct 2026; no ADRs. Diluted: basic plus 9.10M from awards outstanding at 30 Sep 2026 (10-Q): 8,737,521 options at a $24.99 average strike (6.58M net by treasury method at $100.985), 289,186 performance options at $31.05 (0.20M net), 1,746,845 RSUs and 580,415 PSUs counted in full (2.33M). No unrecognized-compensation offset is taken, so this is a conservative count; the GAAP Q3 weighted diluted count was 84.92M against 78.19M basic. No warrants, convertible notes, ATM or shelf found in the 10-Q text. Cash is the 30 Sep 2026 balance; no financing since.",
+  "cashUSDm": 568.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, convertible notes or royalty financing (10-Q balance sheet has no debt line). Operating lease liabilities of $7.9M (stockanalysis.com shows this as total debt) are excluded. Other long-term liabilities of $45.5M (up from $18.5M) are not itemised in the text read and are not treated as debt.",
+  "quarterlyOpexUSDm": 231.7,
+  "runwayGuidance": "Company expects its current operating plan to remain cash flow positive on an annual basis; existing cash, equivalents and short-term investments are expected to fund operating expenses and capital expenditures for at least the next 12 months (Q3 2026 10-Q). Operating cash flow was +$144.9M in the first nine months of 2026.",
+  "ltmRevenueUSDm": 945.96,
+  "consensusPriceTargetUSD": 111.57,
+  "analystRatingSummary": "6 Strong Buy, 1 Buy, 0 Hold, 0 Sell (7 analysts); mean target $111.57, median $110, range $98 to $134 per stockanalysis.com (S&P Global data), updated 17 Nov 2026"
+ },
+ "otherAssetsUSDm": 10,
+ "otherAssetsNote": "Vixarelimab (OSMR-beta antibody) licensed to Genentech: about $570M of contingent milestones remain plus low-double-digit to mid-teen royalties (10-Q). ClinicalTrials.gov shows no active Genentech study: the Phase 2 prurigo nodularis trial finished in 2022, Phase 2 studies in ulcerative colitis and in IPF/systemic sclerosis lung disease were terminated (Feb 2026), and a Phase 1 in ulcerative colitis completed in Jul 2026. $10M is a judgment value. Excludes $198M of deferred tax assets, which would trim cash taxes but are not modelled.",
+ "thesis": {
+  "bull": [
+   "Arcalyst reaches 40-50% of the 14,000 multiple-recurrence US patients (23% at end of Q3 2026) and peaks at $2.0B or more, with 2027 sales near the $1.35B consensus.",
+   "PASTORALE repeats the randomized-withdrawal design that RHAPSODY used for Arcalyst (recurrence 7% vs 74%), so KPL-387 is approved around 2029 and converts patients to monthly dosing.",
+   "KPL-387 is wholly owned, so converted patients earn Kiniksa about 60% of sales instead of the roughly 35% it keeps on Arcalyst after the Regeneron split.",
+   "Self-funded: cash of $569M, no debt, positive operating cash flow, and operating leverage as sales outgrow selling, general and administrative (SG&A) costs."
+  ],
+  "bear": [
+   "Arcalyst has no composition patent or biologic exclusivity left; US orphan exclusivity ends about March 2028 and protection then rests on method-of-use patents to 2038 that have not been tested.",
+   "Half of Arcalyst profit goes to Regeneron, which also supplies the drug, so margin on incremental sales is capped near 35%.",
+   "Growth slows: average therapy lasts about 3 years, so growth depends on new starts, and 2027 guidance below the $1.35B consensus would hit a stock up about 140% in a year.",
+   "KPL-387 has only uncontrolled Phase 2 interim data; a miss or weak durability in PASTORALE leaves Kiniksa with a weekly injection, a 50% profit share and a patent cliff in 2028, while oral or less frequent regimens from rivals advance."
+  ],
+  "keyDebate": "Does Arcalyst keep growing toward $2B or more, and does KPL-387 lift Kiniksa's margin on the franchise, enough to justify a $8.9B diluted market value against a model value near $5.8B?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-01",
+   "windowEnd": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "certainty": "fixed",
+   "event": "Fireside chat at Citi's 2026 Global Healthcare Conference (10:20 a.m. ET)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Management reiterates 2026 guidance and the H2 2027 PASTORALE timing, with no new competitive or exclusivity concerns.",
+   "sourceUrl": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-to-present-at-citi-s-2026-global-healthcare-jpbjawf8tl54.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "Start of the Phase 1 first-in-human trial of KPL-1161 (quarterly dosing, Fc-modified IL-1R1 antibody)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First participant dosed by 31 Dec 2026, announced in the Q4 release or the January update.",
+   "sourceUrl": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-third-quarter-2026-financial-results-aokhs7h4k8d1.html"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "Mid-Jan 2027",
+   "certainty": "estimated",
+   "event": "Corporate update with preliminary 2026 Arcalyst net revenue and first 2027 Arcalyst guidance, expected at J.P. Morgan Healthcare Conference week (2026 guidance was issued on 12 Jan 2026; 2027 date not yet announced)",
+   "assetId": "arcalyst-recurrent-pericarditis",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "2026 Arcalyst sales at or above the $1.045-1.050B guide and 2027 guidance at or above about $1.35B (consensus per stockanalysis.com).",
+   "sourceUrl": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-provides-corporate-5o0odldkp482.html"
+  },
+  {
+   "date": "2027-02-23",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results and 2025-style 10-K (date unannounced; the Q4 2025 results and 10-K were 24 Feb 2026)",
+   "assetId": "arcalyst-recurrent-pericarditis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Results match the January preliminary figures, 2027 guidance is reiterated or raised, and the penetration metric is above 25% of the 14,000 patients.",
+   "sourceUrl": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-aewlum2kr25t.html"
+  },
+  {
+   "date": "2027-04-27",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "Late Apr 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results and Arcalyst sales (Q1 2026 was reported 28 Apr 2026)",
+   "assetId": "arcalyst-recurrent-pericarditis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Net revenue above about $300M (the implied Q4 2026 guide is $301-306M) with a guidance raise.",
+   "sourceUrl": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-first-quarter-2026-financial-results-1ugdg2n39odt.html"
+  },
+  {
+   "date": "2027-07-27",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "Late Jul 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results and Arcalyst sales (Q2 2026 was reported 28 Jul 2026)",
+   "assetId": "arcalyst-recurrent-pericarditis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Year-on-year growth still above 30% and the share of the 14,000 multiple-recurrence patients on therapy above 25%.",
+   "sourceUrl": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-second-quarter-2026-financial-xtugzmz3bhgw.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "Topline data from the PASTORALE pivotal Phase 3 randomized-withdrawal trial of KPL-387 in recurrent pericarditis (event-driven; ClinicalTrials.gov primary completion estimate 31 Dec 2027)",
+   "assetId": "kpl-387-recurrent-pericarditis",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Statistically significant delay in time to first adjudicated recurrence versus placebo, with recurrence on KPL-387 near RHAPSODY's 7% and no new safety signal.",
+   "sourceUrl": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-third-quarter-2026-financial-results-aokhs7h4k8d1.html"
+  },
+  {
+   "date": "2027-10-26",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "Late Oct 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results and Arcalyst sales (Q3 2026 was reported 27 Oct 2026)",
+   "assetId": "arcalyst-recurrent-pericarditis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Net revenue near or above $350M and the patient penetration metric above 30%.",
+   "sourceUrl": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-third-quarter-2026-financial-results-aokhs7h4k8d1.html"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Dec 2027",
+   "certainty": "estimated",
+   "event": "Primary completion of the open-label Phase 2 transition-to-monotherapy study of KPL-387 (NCT07288216, 120 patients; ClinicalTrials.gov estimate)",
+   "assetId": "kpl-387-recurrent-pericarditis",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "A high share of patients move from NSAIDs, colchicine, steroids or IL-1 inhibitors to KPL-387 alone and stay free of recurrence at Week 16.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07288216"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028",
+   "certainty": "estimated",
+   "event": "Submission of the KPL-387 Biologics License Application, inferred from H2 2027 data and the company's 2028/2029 patient-access target",
+   "assetId": "kpl-387-recurrent-pericarditis",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "BLA submitted by end of Q1 2028, leading to approval around early 2029 on standard review.",
+   "sourceUrl": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-third-quarter-2026-financial-results-aokhs7h4k8d1.html"
+  },
+  {
+   "date": "2028-02-22",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "Late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results and 2028 Arcalyst guidance",
+   "assetId": "arcalyst-recurrent-pericarditis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "2027 Arcalyst sales at or above about $1.35B and 2028 guidance showing continued double-digit growth.",
+   "sourceUrl": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-aewlum2kr25t.html"
+  },
+  {
+   "date": "2028-03-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Mar 2028",
+   "certainty": "estimated",
+   "event": "Expiry of Arcalyst's seven-year US orphan drug exclusivity for pericarditis (granted at the March 2021 approval; exact day not stated in the filings)",
+   "assetId": "arcalyst-recurrent-pericarditis",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "No biosimilar or rilonacept competitor files or challenges the method-of-use patents (expire 2038, before any extension) after exclusivity ends.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730430/000110465926019168/knsa-20251231x10k.htm"
+  },
+  {
+   "date": "2028-04-25",
+   "windowEnd": "2028-04-30",
+   "dateLabel": "Late Apr 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results, Arcalyst sales and KPL-387 BLA acceptance update",
+   "assetId": "arcalyst-recurrent-pericarditis",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Arcalyst growth above 15% year on year and FDA acceptance of the KPL-387 BLA.",
+   "sourceUrl": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-first-quarter-2026-financial-results-1ugdg2n39odt.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "arcalyst-recurrent-pericarditis",
+   "drug": "rilonacept",
+   "brand": "Arcalyst",
+   "codes": "IL-1 Trap; discovered by Regeneron",
+   "indication": "Recurrent pericarditis",
+   "modality": "protein or enzyme",
+   "target": "IL-1alpha and IL-1beta (soluble IL-1 trap)",
+   "mechanism": "A fusion protein that binds IL-1alpha and IL-1beta so they cannot activate the IL-1 receptor, which drives the inflammation in recurrent pericarditis.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved for recurrent pericarditis in March 2021; Q3 2026 net product revenue was $286.0M (up 58%) and 2026 guidance was raised to $1.045-1.050B on 27 Oct 2026, the third raise of 2026 (from $900-920M to $930-945M, $980-995M, then $1.045-1.050B).",
+   "designations": "Breakthrough Therapy (2019), US Orphan Drug designation for pericarditis (2020), seven-year US orphan exclusivity from the March 2021 approval, EU orphan designation for idiopathic pericarditis (2021)",
+   "rights": "Kiniksa holds an exclusive worldwide license (excluding the Middle East and North Africa; excluding oncology and local eye or ear use) and books US sales; all product revenue is US. Regeneron receives 50% of profit after cost of goods and specified commercialization costs, and supplies the drug. Huadong has rights in China and other Asia Pacific countries and pays low-to-mid-teens royalties, which Kiniksa splits 50/50 with Regeneron.",
+   "econType": "profit_share",
+   "netMarginPct": 35,
+   "econNote": "Regeneron's profit share was 37% of sales in Q3 2026 ($105.8M on $286.0M; nine months $269.5M on $743.8M). Q3 cost of goods was 9.7% and SG&A 22.9% of sales; income from operations before R&D was $87.0M (54.2 + 32.8), or 30% of sales. At about $2.0B of sales, cost of goods is about 10% and SG&A about 19-20% (leverage on 2026 guidance of $270-280M), so profit before the split is about 70% and Regeneron's half is about 35%, leaving Kiniksa about 35% before costs that the profit calculation does not deduct (general and administrative).",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "Q3 2026 run-rate $1.14B; 23% of about 14,000 multiple-recurrence US patients on therapy (Q3 release), implying about $355K net per patient per year. Reaching about 40-45% penetration at $355-400K net gives about $2.0B before any cannibalization by KPL-387, which is handled in the KPL-387 line. Consensus 2026 revenue is $1.05B and 2027 is $1.35B (stockanalysis.com); 2028 and later consensus was not available. yearsToPeak is set to 10.5 so the S-curve matches today's sales (57% of peak) and the $1.35B 2027 consensus; the 5-6 year specialty guide would put the peak in 2027.",
+   "currentAnnualSalesUSDm": 1144,
+   "launchYear": 2021.3,
+   "yearsToPeak": 10.5,
+   "loeYear": 2038,
+   "loeBasis": "Composition-of-matter patent expired in 2020 and the original 2008 biologic exclusivity ran out. Five US method-of-use patents for recurrent pericarditis expire in 2038 (before any term adjustment); seven-year orphan exclusivity ends about March 2028 (10-K). A biosimilar could seek approval for the pericarditis use after March 2028, so 2038 relies on untested patents.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Already approved and marketed. The next event is the January 2027 preliminary revenue and 2027 guidance; 65% is the chance guidance meets or beats the $1.35B consensus, given three guidance raises in 2026 but also a decelerating growth rate (58% in Q3 2026).",
+   "keyTrial": "RHAPSODY (NCT03737110), Phase 3, n=86 enrolled and 61 randomized, double-blind randomized withdrawal after a 12-week run-in; weekly rilonacept versus placebo",
+   "efficacy": "Recurrence in 2 of 30 patients (7%) on rilonacept versus 23 of 31 (74%) on placebo; hazard ratio 0.04 (95% CI 0.01 to 0.18), p<0.001 (log-rank). Median time to first recurrence on placebo was 8.6 weeks and not calculable on rilonacept. During run-in, median time to pain resolution was 5 days and to CRP normalization 7 days.",
+   "safety": "Most common adverse events were injection-site reactions and upper respiratory tract infections; 4 patients stopped during the run-in for adverse events. Label warnings (DailyMed, updated 16 Nov 2026): serious infections (do not start with active or chronic infection; avoid with TNF inhibitors; screen for tuberculosis), hypersensitivity reactions, avoidance of live vaccines, non-fasting lipid increases, and unknown effect on malignancy risk. I did not see a boxed warning in the sections read.",
+   "evidenceGaps": "Real-world durability beyond about 3 years of therapy and the pool of patients who can stop therapy are not disclosed; no head-to-head data against off-label anakinra or canakinumab.",
+   "nextCatalyst": "Preliminary 2026 revenue and 2027 guidance, mid-Jan 2027 (estimated)",
+   "competition": "Arcalyst is the only FDA-approved recurrent pericarditis therapy; standard care is colchicine, NSAIDs, steroids and off-label anakinra or canakinumab. Pipeline rivals: Cardiol's oral CardiolRx (Phase 3 MAvERIC, aimed at patients stopping IL-1 blockers; enrollment raised to up to 150 and topline moved to mid-2027), Lilly's oral VTX2735 from the Ventyx acquisition (open-label Phase 2, n=50), R-Pharm's goflikicept (approved in Russia; US Phase 2/3 suspended). Monte Rosa's MRT-8102 is only being evaluated for pericarditis (10-K). Kiniksa's own KPL-387 would replace weekly Arcalyst with a monthly injection.",
+   "categoryName": "Recurrent pericarditis",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Arcalyst/rilonacept (Kiniksa), KPL-387 (Kiniksa), Kineret/anakinra (Sobi, off-label), Ilaris/canakinumab (Novartis, off-label), goflikicept (R-Pharm, Russia only), CardiolRx (Cardiol Therapeutics), VTX2735 (Lilly, via Ventyx)",
+   "risks": [
+    "Exclusivity cliff: orphan protection ends about March 2028 and method-of-use patents (2038) are untested",
+    "Growth slows as the pool of about 14,000 patients fills and therapy lasts about 3 years",
+    "Dependence on Regeneron for supply and a 50% profit share",
+    "US drug-pricing reform (April 2025 executive order, removal of the Medicaid rebate cap) could raise rebates"
+   ],
+   "sources": [
+    {
+     "name": "Kiniksa Q3 2026 results press release",
+     "date": "2026.10.27",
+     "url": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-third-quarter-2026-financial-results-aokhs7h4k8d1.html"
+    },
+    {
+     "name": "Kiniksa Form 10-K for 2025 (patents, Regeneron and Huadong terms, market size, competitors)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730430/000110465926019168/knsa-20251231x10k.htm"
+    },
+    {
+     "name": "Kiniksa Form 10-Q for Q3 2026 (revenue, collaboration expense, Regeneron terms)",
+     "date": "2026.10.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730430/000110465926119186/knsa-20260930x10q.htm"
+    },
+    {
+     "name": "Kiniksa corporate update (2026 guidance issued with J.P. Morgan presentation)",
+     "date": "2026.01.12",
+     "url": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-provides-corporate-5o0odldkp482.html"
+    },
+    {
+     "name": "Arcalyst label, DailyMed (warnings and adverse reactions)",
+     "date": "2026.11.16",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=arcalyst"
+    },
+    {
+     "name": "Phase 3 Trial of Interleukin-1 Trap Rilonacept in Recurrent Pericarditis (RHAPSODY), NEJM, PubMed 33200890",
+     "date": "2021.01.07",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=33200890"
+    }
+   ]
+  },
+  {
+   "id": "kpl-387-recurrent-pericarditis",
+   "drug": "KPL-387",
+   "brand": "",
+   "codes": "KPL-387",
+   "indication": "Recurrent pericarditis (monthly dosing)",
+   "modality": "antibody",
+   "target": "IL-1 receptor type 1 (IL-1R1)",
+   "mechanism": "A fully human IgG2 antibody that blocks IL-1R1 and so inhibits both IL-1alpha and IL-1beta signalling, designed for once-monthly self-injection of a liquid formulation.",
+   "stage": "Phase 3",
+   "stageDetail": "The Phase 2 dose-focusing part of PASTORALE reported interim data on 28 Jul 2026; the pivotal Phase 3 randomized-withdrawal part is enrolling and dosing, with topline guided for H2 2027 (ClinicalTrials.gov primary completion estimate 31 Dec 2027) and patient access targeted for 2028/2029.",
+   "designations": "FDA Orphan Drug designation for pericarditis (October 2025)",
+   "rights": "Wholly owned and independently developed by Kiniksa; no Regeneron profit share. The 10-K says composition-of-matter patents are not available for the KPL-387 sequences; one US formulation patent has issued (expires 2045) and applications on formulations, manufacturing and methods of use are pending (method-of-use, if issued, to 2046).",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned specialty biologic: 65% guide, cut to 60% for a self-injected product sold through the existing specialty salesforce; no royalty owed. Converted Arcalyst patients move from about 35% to about 60%; the line is modelled as net incremental franchise sales at 60%, so the Arcalyst cannibalisation is not deducted separately.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Modelling convention, not gross end-market sales: net incremental franchise sales on top of Arcalyst's $2.0B, giving a franchise of about $2.8B at peak. The seed notes cited a $2.84B 2032 company revenue consensus; I could not verify it (stockanalysis.com shows estimates only to 2027). Gross KPL-387 sales would be higher if many Arcalyst patients convert.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.2,
+   "yearsToPeak": 5,
+   "loeYear": 2045,
+   "loeBasis": "One issued US formulation patent expires in 2045; 12-year biologic exclusivity from an approval around early 2029 ends about 2041; a method-of-use application, if issued, would run to 2046 (10-K). Formulation patents are narrower than composition patents, so effective protection beyond 2041 is uncertain.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 69,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate is about 55%. Raised because the mechanism is proven by Arcalyst and anakinra, and the design (randomized withdrawal, time to first recurrence) is the one RHAPSODY used with a hazard ratio of 0.04. Held at 75% rather than higher because the Phase 2 data are uncontrolled and report only time to response (4 days, CI 3 to 6), with no recurrence or safety numbers; it is a new molecule with monthly dosing untested in a controlled withdrawal; and no FDA agreement on the Phase 3 design is stated. Approval is 92% of Phase 3 success, allowing for BLA and manufacturing risk.",
+   "keyTrial": "PASTORALE (NCT07010159), Phase 2/3, up to about 85 patients in the Phase 3 part (ClinicalTrials.gov lists 325 across Phase 2 arms, Phase 3 and extension); single-blind KPL-387 run-in, then 1:1 randomization of responders to 300 mg monthly or placebo",
+   "efficacy": "Phase 2 interim, 300 mg monthly: median time to treatment response 4.0 days (95% CI 3.0 to 6.0), to pain response 4.0 days (3.0 to 6.0), to CRP normalization 8.0 days (7.0 to 9.0); efficacy described as durable across the monthly interval. Phase 3 primary endpoint is time to first adjudicated recurrence; no Phase 3 data yet.",
+   "safety": "Described as generally well tolerated and consistent with IL-1 pathway blockade; no adverse event rates, discontinuation rates or Phase 2 patient count were disclosed in the releases read.",
+   "evidenceGaps": "Phase 2 sample size, recurrence data and safety tables not disclosed; no head-to-head against Arcalyst; the releases do not state that the FDA agreed the Phase 3 design or endpoint; the transition study (NCT07288216) is open-label, single-group, n=120, with recurrence-free proportion at Week 16 as the primary endpoint and no data yet.",
+   "nextCatalyst": "PASTORALE Phase 3 topline, H2 2027 (guided)",
+   "competition": "No other approved recurrent pericarditis drug, so KPL-387 competes mainly with Kiniksa's own Arcalyst and with off-label anakinra and canakinumab. Kiniksa's quarterly KPL-1161 is preclinical; oral agents (VTX2735, CardiolRx) and any quarterly-dosed rival are the threats to a monthly injection.",
+   "categoryName": "Recurrent pericarditis",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Arcalyst/rilonacept (Kiniksa), Kineret/anakinra (Sobi, off-label), Ilaris/canakinumab (Novartis, off-label), goflikicept (R-Pharm, Russia only), CardiolRx (Cardiol Therapeutics), VTX2735 (Lilly, via Ventyx)",
+   "risks": [
+    "Phase 3 is a small, event-driven randomized withdrawal; a few events decide the result",
+    "Cannibalises Arcalyst sales if approved, so the franchise gain is smaller than a gross sales figure suggests",
+    "Formulation-only patent protection after the 2041 biologic exclusivity",
+    "Antibody-class competition from a quarterly dosing rival or oral agent before 2029"
+   ],
+   "sources": [
+    {
+     "name": "Kiniksa Q2 2026 results press release (KPL-387 Phase 2 interim data, PASTORALE design)",
+     "date": "2026.07.28",
+     "url": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-second-quarter-2026-financial-xtugzmz3bhgw.html"
+    },
+    {
+     "name": "Kiniksa Q3 2026 results press release (PASTORALE timing, 2028/2029 access)",
+     "date": "2026.10.27",
+     "url": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-third-quarter-2026-financial-results-aokhs7h4k8d1.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07010159 (PASTORALE)",
+     "date": "2026.10.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07010159"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07288216 (KPL-387 transition study)",
+     "date": "2026.10.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07288216"
+    },
+    {
+     "name": "Kiniksa Form 10-K for 2025 (KPL-387 patents and exclusivity)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730430/000110465926019168/knsa-20251231x10k.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Kiniksa Form 10-Q for the quarter ended 30 Sep 2026 (cover share count, balance sheet, equity awards)",
+   "date": "2026.10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730430/000110465926119186/knsa-20260930x10q.htm"
+  },
+  {
+   "name": "Kiniksa Q3 2026 financial results press release",
+   "date": "2026.10.27",
+   "url": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-third-quarter-2026-financial-results-aokhs7h4k8d1.html"
+  },
+  {
+   "name": "Kiniksa Form 10-K for 2025",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730430/000110465926019168/knsa-20251231x10k.htm"
+  },
+  {
+   "name": "Kiniksa Q2 2026 financial results press release",
+   "date": "2026.07.28",
+   "url": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-second-quarter-2026-financial-xtugzmz3bhgw.html"
+  },
+  {
+   "name": "Kiniksa Q1 2026 financial results press release",
+   "date": "2026.04.28",
+   "url": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-first-quarter-2026-financial-results-1ugdg2n39odt.html"
+  },
+  {
+   "name": "Kiniksa Q4 and full-year 2025 results press release",
+   "date": "2026.02.24",
+   "url": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-aewlum2kr25t.html"
+  },
+  {
+   "name": "Kiniksa corporate update (preliminary 2025 revenue, 2026 guidance)",
+   "date": "2026.01.12",
+   "url": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-provides-corporate-5o0odldkp482.html"
+  },
+  {
+   "name": "Kiniksa press release: Citi conference presentation 1 Dec 2026",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/KNSA/kiniksa-pharmaceuticals-to-present-at-citi-s-2026-global-healthcare-jpbjawf8tl54.html"
+  },
+  {
+   "name": "Kiniksa Form 8-K (President and COO appointment)",
+   "date": "2026.10.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730430/000173043026000034/knsa-20261017x8k.htm"
+  },
+  {
+   "name": "Kiniksa Form 8-K (Baker Bros. deed of waiver on conversion)",
+   "date": "2026.05.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730430/000173043026000025/knsa-20260521x8k.htm"
+  },
+  {
+   "name": "StockAnalysis.com KNSA statistics",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/knsa/statistics/"
+  },
+  {
+   "name": "StockAnalysis.com KNSA analyst forecast",
+   "date": "2026.11.17",
+   "url": "https://stockanalysis.com/stocks/knsa/forecast/"
+  },
+  {
+   "name": "StockAnalysis.com KNSA quarterly balance sheet",
+   "date": "2026.09.30",
+   "url": "https://stockanalysis.com/stocks/knsa/financials/balance-sheet/?p=quarterly"
+  },
+  {
+   "name": "ClinicalTrials.gov recurrent pericarditis study list (competitor trials)",
+   "date": "2026.11.28",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=recurrent+pericarditis&pageSize=40"
+  }
+ ],
+ "researchNotes": "MODEL CHECK AFTER REVIEW (9% discount rate, 21% tax). Arcalyst at $2.0B peak, 35% margin, launch 2021.3, 10.5 years to peak, LOE 2038 gives about $3.93B. KPL-387 at $0.8B peak, 60% margin, launch 2029.2 is worth about $1.91B if approved; at 69% approval probability less risk-weighted development cost (about $55M) that is about $1.27B (hand estimate, was $1.40B at 76%). Adding cash $569M and other assets $10M gives about $5.77B, or about $66 per diluted share (87.67M) and about $73 per basic share, against $100.985. That is 35% below the diluted price, inside the 50% band. I did not tilt inputs toward the price or the $111.57 target.\n\nGAP NOT CLOSED: the market and the mean target imply either an Arcalyst peak well above $2.0B (about $2.6B or more), a higher margin, or full credit for KPL-387 converting most Arcalyst patients to wholly owned economics. The analysts' models behind the target are not visible; stockanalysis.com shows revenue consensus only to 2027 ($1.35B). The seed's 2028-2032 consensus ($1,575M, $2,112M, $2,838M) is unverified and was not relied on.\n\nERRORS FOUND IN THE DRAFT AND FIXED: (1) 2027 guidance timing: 2026 guidance was issued on 12 Jan 2026 at the J.P. Morgan conference (confirmed in the Q4 2025 release, which repeated the same range), so the first 2027 guidance is expected about mid-Jan 2027, not late Feb; a mid-Jan catalyst was added and the Feb event downgraded to medium. (2) Diluted shares: the draft's 7.5M dilution was an estimate; the 10-Q equity table (8.74M options at $24.99, 0.29M performance options at $31.05, 1.75M RSUs, 0.58M PSUs) gives 9.10M, so diluted shares are 87.67M, not 86.1M. (3) KPL-387 patents: the draft said pending composition-related applications; the 10-K says composition-of-matter patents are not obtainable and only formulation (one issued, 2045), manufacturing and method-of-use (2046 if issued) filings exist. (4) Guidance raised 'four times' in 2026 is three (Apr, Jul, Oct). (5) Monte Rosa's MRT-8102 was listed as a late-stage rival; the 10-K says it is only evaluating pericarditis, so it was dropped from the comparator list. (6) The 'Medicare negotiation if the orphan exclusion narrows' risk had the direction wrong: the 10-K says legislation expanded the orphan exclusion. (7) Vixarelimab: the draft cited a Phase 1c UC study as active; ClinicalTrials.gov shows two terminated Genentech Phase 2 studies and a completed Phase 1, so the judgment value was cut from $30M to $10M. (8) KPL-387 probabilities cut from 82/76 to 75/69: the Phase 2 data are uncontrolled interim time-to-response figures only. The BLA-submission catalyst probability was 76 (the approval figure); it is now 70, the chance of positive data and an on-time filing. (9) The trapRisks line said shares rise 8-9% a year; the 10-Q shows 2.18M net new shares in nine months (76.29M to 78.48M, 2.9%, about 4% annualized). Stockanalysis.com reports +8.67% year on year; I could not reconcile that and used the filings. (10) The draft's '52-week high of $103.37' is unverified and removed; stockanalysis.com shows $103.23 at the 27 Nov close and +142.65% over 52 weeks, so the rise is stated as about 140%. (11) The HQ was given as Lexington; the 10-Q cover lists the principal executive office in London, with US operations in Lexington. (12) Missing sourceUrls on the Feb 2027 catalyst and the transition-study link were fixed.\n\nCONFIRMED: ticker KNSA on Nasdaq Global Select; independent; share count by class; cash $568.8M with no debt and no financing since 30 Sep; Q3 revenue $286.0M, opex $231.7M, 9-month operating cash flow $144.9M; 50/50 Regeneron profit share; orphan exclusivity seven years from March 2021; method-of-use patents to 2038; RHAPSODY numbers; PASTORALE design and H2 2027 timing; KPL-1161 Phase 1 start guided by end 2026; no going-concern, ATM, shelf or convertible language in the full 10-Q text.\n\nUNVERIFIED: the exact orphan exclusivity expiry day (March 2028 used); date of the 2027 J.P. Morgan update and all 2027-2028 earnings dates (inferred from 2026 dates); the investor site (investors.kiniksa.com) was not opened, so the latest corporate deck was not read; Arcalyst peak and 2028+ consensus; Phase 2 sample size and safety for KPL-387; whether the FDA agreed the PASTORALE endpoint; BLA timing (inference); composition of $45.5M other long-term liabilities (up from $18.5M); the Ventyx acquisition by Lilly is shown as completed on Stock Titan's VTYX page without a closing date.\n\nSOURCE CONFLICTS: ClinicalTrials.gov lists PASTORALE enrollment as 325 (all parts) while the company says up to about 85 in the Phase 3 part; the company guides topline to H2 2027 and ClinicalTrials.gov estimates primary completion on 31 Dec 2027, so the readout could fall at the end of the window. The 10-K described Huadong's territory two ways (China plus other Asian countries versus Asia Pacific); the 10-Q list is used. Stockanalysis.com's 52-week and share-growth figures differ from filing-based calculations; filings preferred.\n\nCOMPETITOR EVENT NOT LISTED AS A CATALYST: Cardiol's CardiolRx Phase 3 MAvERIC topline moved to mid-2027 (from Q1 2027; enrollment raised to up to 150, 23 Sep 2026); it targets patients stopping IL-1 blockers, so it is more complementary than competing. VTX2735 Phase 2 primary completion is estimated Oct 2027.\n\nPROGRAMS LEFT OUT: KPL-1161 (quarterly Fc-modified IL-1R1 antibody, preclinical, Phase 1 start guided by end 2026; direct R&D $3.3M in nine months); abiprubart (anti-CD40, Sjogren's development stopped Feb 2025, strategic alternatives, Q3 2026 direct R&D $0.08M); mavrilimumab (Huadong agreement terminated April 2025); vixarelimab (Genentech, in other assets at $10M). Ex-US Arcalyst royalties from Huadong are small and shared 50/50 with Regeneron; not modelled. Deferred tax assets of $198M are excluded from value.",
+ "valueCase": {
+  "whyCheap": "It does not screen cheap on the evidence. The stock is up about 140% in 52 weeks as Arcalyst sales grew 56-58% and guidance was raised three times in 2026, and it sits 9.5% below the $111.57 mean target. The model value is below the price because the 50/50 Regeneron split caps Arcalyst margin near 35%, and the first-pass flag came from the target gap.",
+  "marketFears": [
+   "Arcalyst loses US orphan exclusivity around March 2028 and relies on method-of-use patents to 2038 that have not been tested",
+   "Growth fades as penetration passes 25-30% of the 14,000 patients and therapy lasts only about 3 years",
+   "KPL-387 data in H2 2027 miss or show weaker durability, leaving Kiniksa with a weekly injection and a 50% profit share"
+  ],
+  "closesGap": [
+   {
+    "event": "Preliminary 2026 Arcalyst revenue and first 2027 guidance versus the $1.35B consensus",
+    "date": "2027-01-12"
+   },
+   {
+    "event": "Q4 2026 results and penetration update",
+    "date": "2027-02-23"
+   },
+   {
+    "event": "Q1 2027 Arcalyst sales",
+    "date": "2027-04-27"
+   },
+   {
+    "event": "PASTORALE Phase 3 topline for KPL-387",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "KPL-387 BLA submission",
+    "date": "2028-02-15"
+   },
+   {
+    "event": "Arcalyst US orphan exclusivity expires",
+    "date": "2028-03-15"
+   }
+  ],
+  "trapRisks": [
+   "Arcalyst peak below $2B if penetration stalls or a monthly or quarterly-dosed rival launches before 2029",
+   "Method-of-use patents challenged after orphan exclusivity ends, with biosimilar entry before 2038",
+   "Share count rises about 4% a year from option exercises and employee awards (2.18M net new shares in the first nine months of 2026), and cash may go to acquisitions instead of returns"
+  ],
+  "financing": "No financing need: cash $568.8M, no debt, operating cash flow +$144.9M in nine months, so runway is not a constraint and the company is profitable. Dilution is limited to employee awards (about 4% a year; 7.2M shares remain available under the 2018 Plan), and no ATM, shelf, convertible or going-concern language was found in the 10-Q text.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The corrected inputs give about $5.8B equity value, or about $66 per diluted share against $100.985, because the 50/50 Regeneron profit split caps Arcalyst margin near 35% and the stock has already re-rated. Upside needs an Arcalyst peak near $2.6B or KPL-387 converting most patients to wholly owned economics."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Arcalyst (rilonacept)",
+  "reason": "Arcalyst is the only FDA-approved recurrent pericarditis therapy, with $1,144M of sales growing 56-58%, a $2B peak estimate and a record loss-of-exclusivity year of 2038, but it is a single product on which Regeneron takes about 37% of sales as profit share (Kiniksa keeps about 35%) and which Regeneron supplies. It fails Franchise because composition and biologic exclusivity are gone, orphan exclusivity ends around March 2028 and the 2038 protection rests on untested method-of-use patents, and the second leg, KPL-387, has only uncontrolled Phase 2 data ahead of a Phase 3.",
+  "exclusivityThrough": "2038",
+  "threats": [
+   "Orphan exclusivity ends about March 2028 and the 2038 method-of-use patents are untested, so generic or biosimilar rilonacept could arrive earlier than the record assumes",
+   "The 50/50 profit split and supply dependence on Regeneron cap margin near 35%, and average therapy lasts about 3 years so growth depends on new patient starts, which are already decelerating (58% in Q3 2026)",
+   "KPL-387 rests on uncontrolled Phase 2 interim data, and a PASTORALE miss, or oral or less frequent rivals (CardiolRx, VTX2735), would leave Kiniksa with a single shared-profit product past 2028"
+  ],
+  "checked": true
+ }
+}

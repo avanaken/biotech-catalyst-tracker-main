@@ -1,0 +1,584 @@
+{
+ "ticker": "WVE",
+ "name": "Wave Life Sciences Inc.",
+ "exchange": "Nasdaq Global Market",
+ "hq": "Cambridge, Massachusetts",
+ "website": "https://www.wavelifesciences.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR 8-K list runs to 2026-11-18 (that filing is annual meeting results and a plan increase) and the Stock Titan headline list runs to 2026-11-25 (conference notices). The parent moved from Singapore to Delaware after the 2026-08-07 market close (one-for-one share exchange; 8-K12B filed 2026-08-07; 10-Q Note 6); the 10-Q cover lists Wave Life Sciences, Inc., Delaware, NASDAQ: WVE.",
+ "profile": "clinical_stage",
+ "oneLiner": "RNA medicines company with an obesity siRNA (WVE-007), an RNA-editing drug for alpha-1 antitrypsin deficiency (WVE-006) and an siRNA collaboration with GSK.",
+ "whyOnList": "The stock is down about 82% year to date at $3.04 (52-week range $2.55 to $21.73; $19.00 equity raise in December 2025) and trades at about $169M of enterprise value (market cap $600M less $431M cash). Next 18 months: WVE-006 600 mg monthly multidose data (Q4 2026), the WVE-006 registrational trial start (mid 2027) and WVE-007 six-month Phase 2a data in BMI 35-50 patients (2027), which decides whether the obesity program has a path. On my inputs the screen gap is small (about +22% versus the price) and disappears once unmodelled general and administrative spend is counted.",
+ "therapeuticAreas": [
+  "Obesity",
+  "Alpha-1 antitrypsin deficiency",
+  "Duchenne muscular dystrophy"
+ ],
+ "market": {
+  "price": 3.04,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 599.6,
+  "sharesBasicM": 197.229,
+  "sharesDilutedM": 208.4,
+  "sharesNote": "Basic: 197,228,968 common shares at 2026-10-21 (10-Q cover; single class, no ADRs). Diluted adds 7.09M vested pre-funded warrants ($0.0001 strike; 7,093,656 at 2026-09-30, 10-Q Note 8), 3.03M RSUs (3,030,432, 10-Q Note 6) and an estimated 1.0M net shares from in-the-money options (24,367,464 options outstanding; the option strike table was not available in the 10-Q text I could open, so the in-the-money count is an estimate; the colleague's $7.02 weighted-average strike at 2025-12-31 could not be confirmed). No financing since 2026-09-30: the share count rose 15,385 shares from 2026-09-30 to 2026-10-21 and the only 424B5 filings since 2024 are the December 2025 offering. The $12M GSK milestone due Q4 2026 is not in cash and is counted in otherAssetsUSDm.",
+  "cashUSDm": 431,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings on the balance sheet. Operating lease liabilities of $43.3M ($4.4M current, $38.9M non-current, up from $17.8M at 2025-12-31) are excluded; this is the $43.27M that StockAnalysis labels debt.",
+  "quarterlyOpexUSDm": 79.2,
+  "runwayGuidance": "Cash, cash equivalents and marketable securities expected to fund operations into the third quarter of 2028, excluding potential future GSK milestone and other payments (Q3 2026 release, 2026-10-27).",
+  "ltmRevenueUSDm": 70.9,
+  "consensusPriceTargetUSD": 16.56,
+  "analystRatingSummary": "20 analysts: 16 Strong Buy, 2 Buy, 2 Hold, 0 Sell; mean target $16.56, median $14, range $10 to $44 per stockanalysis.com (data as of 2026-11-17; several targets were cut in November, for example Citi to $15 from $19). Finviz shows $18.17 mean from 16 analysts."
+ },
+ "otherAssetsUSDm": 72,
+ "otherAssetsNote": "$12M GSK milestone for the September 2026 hepatology candidate selection, due Q4 2026 and not in cash at 2026-09-30, plus about $60M (my estimate) for the GSK siRNA collaboration: one candidate has moved to GSK and three more programs are advancing toward candidate selection, each eligible for up to $330-375M of milestones plus tiered royalties (low-teens per the 10-K). All are early, so I apply about 5-8% approval odds and heavy discounting. WVE-008, WVE-003 and the platform get no credit.",
+ "thesis": {
+  "bull": [
+   "The 600 mg monthly WVE-006 data (Q4 2026) match or beat the 400 mg monthly cohort (Z-AAT reduction 67.7%, total AAT 13.6 uM, M-AAT 58.7% of total) with no liver signal, and Wave starts the FDA-aligned two-year registrational trial in 2027 with a one-year biomarker interim for accelerated approval.",
+   "Phase 2a WVE-007 data in BMI 35-50 patients (2027) show fat loss and weight loss well above the Phase 1 240 mg result (placebo-adjusted total fat -5.3%, weight -0.9% at six months) while preserving lean mass, which would make the drug a credible maintenance or incretin add-on.",
+   "Once- or twice-yearly dosing and a clean safety record (no discontinuations or serious adverse events through 600 mg) differentiate WVE-007 if efficacy holds in the placebo-controlled combination trial with tirzepatide.",
+   "GSK keeps selecting siRNA candidates (a $12M milestone in September 2026, three more programs advancing) and Wave may receive up to $330-375M per program, which funds part of the platform without equity.",
+   "At about $169M of enterprise value, any positive pipeline event re-rates the stock from a low base; the analyst mean target is $16.56 (median $14)."
+  ],
+  "bear": [
+   "WVE-007 efficacy is weak so far: Activin E fell 82-88% yet the 240 mg cohort lost only 0.9% of body weight (placebo-adjusted) at six months, and total fat was relatively unchanged at 600 mg.",
+   "BEAM-302 (DNA base editing) is about a year ahead in AATD: a pivotal cohort has been dosing since July 2026, 60 mg gave total AAT of 13.5-14.4 uM and 84% Z-AAT reduction after one dose, and Beam guides to finish pivotal dosing in 1H 2027. WVE-006 would be the second or third entrant.",
+   "Spending is rising (Q3 operating expenses $79.2M, up 24% year over year) while GSK revenue is lumpy and deferred revenue is down to $21.4M; cash of $431M funds operations only into Q3 2028, before any approval.",
+   "A financing is likely in 2027; at $3 to $4 a share a $200M raise would add roughly 25-33% to the share count.",
+   "WVE-N531 has stalled: the NDA planned for 2026 (Q1 release) became a partnering search (Q2 release) and the program is absent from the Q3 release."
+  ],
+  "keyDebate": "Can WVE-007 show clinically meaningful fat and weight loss in higher-BMI patients in 2027 before Wave has to raise money at a depressed price?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "WVE-006 RestorAATion-2 600 mg monthly multidose cohort data (open-label, n=8)",
+   "assetId": "wve-006-aatd",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Mean maximum Z-AAT reduction of about 70% or more, total AAT at or above 13 uM with M-AAT above 60% of total, and no liver enzyme signal; clearly better than the 400 mg monthly cohort (67.7% Z-AAT reduction, 58.7% M-AAT) to narrow the gap to BEAM-302.",
+   "sourceUrl": "https://www.stocktitan.net/news/WVE/wave-life-sciences-reports-third-quarter-2026-financial-results-and-yqurgzh1yp5x.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "WVE-008 (PNPLA3 I148M, RNA editing) clinical trial application filing",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "CTA filed on schedule in Q4 2026.",
+   "sourceUrl": "https://www.stocktitan.net/news/WVE/wave-life-sciences-reports-third-quarter-2026-financial-results-and-yqurgzh1yp5x.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "$12M GSK milestone payment for the September 2026 candidate selection, payable in Q4",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "$12M received in Q4 2026 and added to cash.",
+   "sourceUrl": "https://www.stocktitan.net/news/WVE/wave-life-sciences-announces-gsk-s-selection-of-si-rna-program-to-dmcp9u54z7ze.html"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Jan 2027",
+   "certainty": "estimated",
+   "event": "January 2027 corporate update (J.P. Morgan week; estimated from the 2026-01-12 8-K, items 2.02 and 7.01) with 2027 priorities and preliminary cash",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Runway guidance held at Q3 2028 or longer and no new delay to WVE-006 or WVE-007 timelines.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001631574&type=8-K&dateb=&owner=include&count=40"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with 2027 guidance (estimated from the 2026-02-26 precedent)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Runway guidance held at Q3 2028 or longer and 2027 spend growth below 10%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526073437/d103046dex991.htm"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "WVE-006 registrational trial start (two-year design with one-year interim for accelerated approval); no start date guided",
+   "assetId": "wve-006-aatd",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "First patient dosed by Q3 2027 with the FDA-supported LC-MS assay and a funded protocol, putting the one-year interim in 2029.",
+   "sourceUrl": "https://www.stocktitan.net/news/WVE/wave-life-sciences-announces-fda-feedback-supports-registrational-ocmna101u479.html"
+  },
+  {
+   "date": "2027-07-02",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "WVE-007 INLIGHT Phase 2a monotherapy six-month data (BMI 35-50, with and without type 2 diabetes, 240 and 400 mg, placebo-controlled 3:1; body composition by MRI and DEXA, liver fat)",
+   "assetId": "wve-007-obesity",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 30,
+   "winLooksLike": "Placebo-adjusted total fat loss of 8-10% or more and body weight loss of at least 3-5% at six months with lean mass preserved, clearly above the Phase 1 240 mg result (total fat -5.3%, weight -0.9%).",
+   "sourceUrl": "https://www.stocktitan.net/news/WVE/wave-life-sciences-highlights-wve-007-inhbe-si-rna-progress-at-m14y77ibpxq3.html"
+  },
+  {
+   "date": "2027-07-02",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated)",
+   "certainty": "estimated",
+   "event": "WVE-N531 partnering or regulatory-path decision (Q2 2026 release: exploring partnerships before any NDA; no timeline given; Q3 release silent)",
+   "assetId": "wve-n531-duchenne-exon53",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 35,
+   "winLooksLike": "A partner takes development and commercial costs, or the FDA confirms that dystrophin of about 8% supports an accelerated-approval filing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526324917/d177737dex991.htm"
+  },
+  {
+   "date": "2028-03-16",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "H1 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "WVE-007 first data from the Phase 2a combination trial with weekly tirzepatide (started 2026-09-23; no data date guided) and 12-month Phase 2a monotherapy follow-up (study primary completion December 2027 on ClinicalTrials.gov)",
+   "assetId": "wve-007-obesity",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "Added fat loss and lean-mass retention on top of tirzepatide versus tirzepatide alone, and a durable 12-month effect with twice-yearly or less frequent dosing.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=WVE-007&pageSize=10&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentInfo,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate"
+  }
+ ],
+ "assets": [
+  {
+   "id": "wve-007-obesity",
+   "drug": "WVE-007",
+   "brand": "",
+   "codes": "WVE-007; INLIGHT (NCT06842186)",
+   "indication": "Obesity (monotherapy, incretin add-on and post-incretin maintenance)",
+   "modality": "siRNA",
+   "target": "INHBE (Activin E)",
+   "mechanism": "GalNAc-conjugated SpiNA siRNA that silences INHBE in the liver to lower circulating Activin E, which genetic data link to less visceral fat and healthier body composition.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2a multidose monotherapy dosing (BMI 35-50, 12 months, 3:1 placebo) is underway per the Q3 release; the placebo-controlled Phase 2a combination with weekly tirzepatide started 2026-09-23; on 2026-11-13 Wave reported 600 mg six-month and 240 mg one-year Phase 1 data and said it will fold the post-incretin maintenance trial into the combination study.",
+   "designations": "None disclosed.",
+   "rights": "Wave owns worldwide rights; no partner disclosed.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned obesity drug at primary-care scale: guide 40-55; I use 45 for a large salesforce and pricing pressure. No licensor royalties disclosed, so none subtracted.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "My estimate for a niche franchise (maintenance after incretins, add-on for visceral-fat-heavy patients, twice-yearly dosing) at about 1-2% of a $100B+ market. Consensus revenue forecasts in the seed notes (2032 $894M) could not be verified; StockAnalysis shows only 2026 ($64.0M) and 2027 ($33.8M) totals for the whole company. The first-pass $2.5B was cut to $2.0B because monotherapy weight loss is small so far.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.3,
+   "yearsToPeak": 7,
+   "loeYear": 2043,
+   "loeBasis": "Estimate: composition-of-matter filings around 2022-24 expire about 2042-44. The FY2025 10-K only says Wave's synthetic methodology families expire between 2029 and at least 2045; WVE-007-specific dates are unverified.",
+   "remainingDevCostUSDm": 600,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate 15% from Phase 2 (metabolic Phase 1 to approval is 15%). I cut it because Activin E falls 82-88% yet placebo-adjusted weight moved only -0.9% at six months (240 mg) and total fat was relatively unchanged at 600 mg; the genetic rationale, higher effect at higher BMI and clean safety stop it from going lower. About 30% to clear the 2027 Phase 2a bar times roughly 45-50% Phase 3 success times about 90% filing success gives 12-13%, trimmed to 10% for the high bar set by incretins.",
+   "keyTrial": "INLIGHT Phase 1/2a (NCT06842186), about 400 planned; Phase 1 single dose in healthy overweight adults (240 mg n=32, 3:1 vs placebo; 400 mg n=24), Phase 2a multidose 240 and 400 mg in BMI 35-50, placebo-controlled 3:1 over 12 months; primary completion December 2027.",
+   "efficacy": "240 mg at 6 months, placebo-adjusted: visceral fat -14.3% (p<0.05), total fat -5.3%, lean mass +2.4%, waist -3.3%, body weight -0.9%; placebo-adjusted reductions in visceral fat, total fat and waist with lean mass preserved continued at one year (no figures given, 2026-11-13). 400 mg at 3 months: visceral fat -5.0%, total fat -0.7%, lean mass -0.2% (post hoc, baseline visceral fat above 500 g: visceral fat -7.8%, p<0.05). 600 mg at 6 months: similar to 400 mg, with visceral fat and waist down, lean mass preserved and total fat relatively unchanged (no figures given). Mean maximum Activin E reduction 82% (240 mg), 84% (400 mg), 88% (600 mg).",
+   "safety": "Through 600 mg: no discontinuations, no severe or serious treatment-emergent adverse events, all treatment-related events mild, no clinically meaningful change in lipids or liver tests.",
+   "evidenceGaps": "No placebo-controlled data in BMI 35-50 patients yet; no combination data; no per-cohort n or p-values for 400 and 600 mg and no numbers for the 240 mg one-year result; weight loss is a fraction of incretin levels; the dosing interval and durability beyond 12 months are unproven.",
+   "nextCatalyst": "INLIGHT Phase 2a monotherapy six-month data, 2027 (guided).",
+   "competition": "Incretins (tirzepatide, semaglutide) deliver double-digit weight loss, so WVE-007 must win on body composition, maintenance or add-on use. Other INHBE and ALK7 silencers (Arrowhead, Alnylam) and muscle-sparing antibodies are in the clinic; I did not verify their current data in this session.",
+   "categoryName": "Obesity: INHBE and ALK7 adipose-targeting siRNA",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Arrowhead ARO-INHBE and ARO-ALK7, Alnylam ALN-4324, Eli Lilly tirzepatide (combination partner), Novo Nordisk semaglutide, Regeneron trevogrumab (status of Arrowhead, Alnylam and Regeneron programs unverified)",
+   "risks": [
+    "Phase 2a in higher-BMI patients fails to show meaningful weight or fat loss.",
+    "Phase 3 obesity trials cost about $600M with no partner, forcing dilutive financing.",
+    "Incretin competition leaves a narrow maintenance niche.",
+    "The 400 mg and 600 mg Phase 1 cohorts showed little or no total fat loss, so higher doses have not improved efficacy."
+   ],
+   "sources": [
+    {
+     "name": "Wave press release: WVE-007 progress at ObesityWeek 2026",
+     "date": "2026.11.13",
+     "url": "https://www.stocktitan.net/news/WVE/wave-life-sciences-highlights-wve-007-inhbe-si-rna-progress-at-m14y77ibpxq3.html"
+    },
+    {
+     "name": "Wave 8-K Exhibit 99.1: WVE-007 Phase 1 interim data",
+     "date": "2026.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526125092/d17239dex991.htm"
+    },
+    {
+     "name": "Wave press release: Phase 2a combination trial with tirzepatide",
+     "date": "2026.09.23",
+     "url": "https://www.stocktitan.net/news/WVE/wave-life-sciences-initiates-phase-2a-combination-trial-of-wve-007-cbfzhgv310h8.html"
+    },
+    {
+     "name": "Wave Q3 2026 results press release (WVE-007 timing)",
+     "date": "2026.10.27",
+     "url": "https://www.stocktitan.net/news/WVE/wave-life-sciences-reports-third-quarter-2026-financial-results-and-yqurgzh1yp5x.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06842186",
+     "date": "2026.10.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=WVE-007&pageSize=10&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentInfo,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate"
+    }
+   ]
+  },
+  {
+   "id": "wve-006-aatd",
+   "drug": "WVE-006",
+   "brand": "",
+   "codes": "WVE-006; RestorAATion-2 (NCT06405633)",
+   "indication": "Alpha-1 antitrypsin deficiency (Pi*ZZ)",
+   "modality": "other",
+   "target": "SERPINA1 transcript (Z-AAT mutation) via ADAR-mediated A-to-I RNA editing",
+   "mechanism": "GalNAc-conjugated AIMer oligonucleotide recruits the liver's ADAR enzyme to correct the Z mutation in SERPINA1 RNA, cutting mutant Z-AAT and raising functional wild-type M-AAT.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1b/2a open-label RestorAATion-2 dosing is complete through the 600 mg cohorts; FDA feedback (2026-10-01) supports a single two-year registrational trial with a one-year biomarker interim for accelerated approval and supports Wave's LC-MS assay; trial start date not disclosed; 600 mg monthly multidose data guided for Q4 2026.",
+   "designations": "None disclosed.",
+   "rights": "Wave owns worldwide rights; regained from GSK on 2026-02-02 under an agreement whose financial terms were not disclosed (whether GSK keeps any milestones or royalties is unknown).",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned rare-disease specialty drug: guide 60-70; I use 60 because the GSK rights-return terms (possible residual payments) are undisclosed.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "About 200,000 Pi*ZZ people in the US and Europe (company figure, 2026-10-01 release), low diagnosis rates, current augmentation therapy a market of roughly $1.5B+ (colleague estimate, not verified); I assume Wave takes a large share of a shared editing market at premium pricing, with BEAM-302 and others competing. No published forecast found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.3,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "Estimate from AIMer filings around 2021-22 (about 2041-43); patent dates unverified.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 15,
+   "posRationale": "Base 15% from Phase 2, roughly doubled for a biomarker-defined rare disease, then cut because RNA editing has no approved precedent, data are open-label (n=8 per cohort) and BEAM-302 is ahead; raised by FDA alignment on a biomarker-based accelerated path and assay (serum AAT level has been the approval basis for augmentation therapy). Next catalyst (600 mg monthly multidose) repeats known pharmacology; the 600 mg single dose gave 59.1% Z-AAT reduction versus 49.7% at 400 mg.",
+   "keyTrial": "RestorAATion-2 Phase 1b/2a (NCT06405633), open-label, 48 planned, three dose cohorts of n=8 (200, 400, 600 mg), single and multidose, Pi*ZZ patients; primary completion 2027-09 on ClinicalTrials.gov; registrational two-year trial planned, design undisclosed.",
+   "efficacy": "Mean maximum Z-AAT reduction and total AAT: 200 mg single 47.3% / 12.9 uM; 400 mg single 49.7% / 14.0 uM; 600 mg single 59.1% / 13.0 uM; 200 mg biweekly 70.5% / 11.9 uM; 400 mg monthly 67.7% / 13.6 uM (M-AAT 58.7% of total; heterozygous MZ individuals run 57-71%). Editing lasted at least 3 months after the last dose (200 and 400 mg multidose). 600 mg monthly data due Q4 2026.",
+   "safety": "All adverse events mild to moderate, no serious adverse events, no clinically meaningful liver enzyme elevations (2026-05-18); company reiterated no liver toxicities on 2026-10-01 and 2026-10-27.",
+   "evidenceGaps": "No placebo control, n=8 per cohort, no clinical endpoints (lung function, imaging), long-term liver safety unknown, liver Z-AAT polymer burden untested, registrational design, start date and funding undisclosed.",
+   "nextCatalyst": "600 mg monthly multidose cohort data, Q4 2026 (guided).",
+   "competition": "BEAM-302 (LNP base editing, IV) showed total AAT of 14.4 uM (lung cohort) and 13.5 uM (liver cohort) with 84% Z-AAT reduction after a single 60 mg dose; infusion reactions occurred in 41% of patients and one patient had a transient Grade 3 ALT/AST rise. Its pivotal cohort (about 50 patients, 12-month AAT biomarkers, US accelerated approval planned) began dosing in July 2026 and Beam guides to complete pivotal dosing in 1H 2027. Korro Bio's KRRO-111 and Sanofi's efdoralprin alfa were not checked in this session; plasma augmentation (Prolastin, Zemaira, Glassia) is the incumbent.",
+   "categoryName": "Alpha-1 antitrypsin deficiency: gene and RNA editing",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Beam Therapeutics BEAM-302, Korro Bio KRRO-111, Grifols Prolastin-C, CSL Zemaira, Takeda Glassia, Sanofi efdoralprin alfa (augmentation; status of Korro and Sanofi unverified)",
+   "risks": [
+    "BEAM-302 reaches approval a year or more earlier with stronger biomarker data.",
+    "Two-year registrational trial costs more than the $250M assumed or needs financing at a low price.",
+    "Long-term liver safety signal with repeat dosing.",
+    "FDA does not accept AAT biomarkers as a surrogate for an RNA-editing drug."
+   ],
+   "sources": [
+    {
+     "name": "Wave press release: FDA feedback supports WVE-006 registrational pathway",
+     "date": "2026.10.01",
+     "url": "https://www.stocktitan.net/news/WVE/wave-life-sciences-announces-fda-feedback-supports-registrational-ocmna101u479.html"
+    },
+    {
+     "name": "Wave 8-K Exhibit 99.1: RestorAATion-2 update",
+     "date": "2026.05.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526229076/d154261dex991.htm"
+    },
+    {
+     "name": "Wave 8-K Exhibit 99.1: regained full rights to WVE-006 from GSK",
+     "date": "2026.02.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526032698/d78838dex991.htm"
+    },
+    {
+     "name": "Beam press release: updated BEAM-302 data at ERS 2026 and pivotal cohort",
+     "date": "2026.09.08",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-presents-updated-clinical-data-from-the-phase-1-2-64cnwyq13rpm.html"
+    },
+    {
+     "name": "Beam Q3 2026 results (pivotal dosing completion 1H 2027)",
+     "date": "2026.11.03",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-reports-third-quarter-2026-financial-results-and-n1je59lvrxir.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06405633",
+     "date": "2026.11.16",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=WVE-006&pageSize=10&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentInfo,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate"
+    }
+   ]
+  },
+  {
+   "id": "wve-n531-duchenne-exon53",
+   "drug": "WVE-N531",
+   "brand": "",
+   "codes": "WVE-N531; FORWARD-53 (NCT04906460); extension NCT07209332",
+   "indication": "Duchenne muscular dystrophy, exon 53 skipping",
+   "modality": "antisense oligonucleotide",
+   "target": "DMD pre-mRNA exon 53",
+   "mechanism": "Stereopure phosphorothioate-chemistry exon 53 skipping oligonucleotide that restores a truncated dystrophin protein.",
+   "stage": "Phase 2",
+   "stageDetail": "FORWARD-53 Phase 1/2 is active, not recruiting (primary completion 2026-10, study completion 2027-04-24); a 175-patient Phase 2 open-label extension is enrolling by invitation; the Q1 release (2026-04-28) said an NDA would be filed in 2026, the Q2 release (2026-07-30) said Wave is exploring partnerships and evaluating the regulatory landscape before filing, and the Q3 release does not mention the program.",
+   "designations": "Rare Pediatric Disease and Orphan Drug designations (Q3 2024).",
+   "rights": "Wave owns worldwide rights; partnering discussions ongoing.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned rare-disease drug: guide 60-70; I use 60 for a small, contested market. No licensor royalties disclosed.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Exon 53 is about 8% of Duchenne patients; the incumbent exon 53 drug (Vyondys 53) sits in a Sarepta exon-skipper franchise that booked about $240M of combined net product revenue in Q3 2026 across three drugs; my estimate, no published forecast. Peak of $300M assumes Wave takes a large share of the exon 53 market.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.7,
+   "yearsToPeak": 4,
+   "loeYear": 2040,
+   "loeBasis": "Estimate from filings around 2019-20 plus orphan exclusivity; patent dates unverified (University of Tokyo co-owned filings expire in 2031 per the 10-K).",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 15,
+   "posRationale": "Base 15% from Phase 2. Cut because the filing plan slipped to a partnering search, dystrophin of 7.8% is small and accelerated approval on dystrophin alone is contested; orphan status and the approved exon-skipping class (accelerated approvals on dystrophin) keep it above 10%.",
+   "keyTrial": "FORWARD-53 Phase 1/2 (NCT04906460), open-label, 25 enrolled per ClinicalTrials.gov; 10-K dystrophin data come from Part B (11 boys; biopsies from 8 boys at 24 and 48 weeks). Dose regimen details not verified.",
+   "efficacy": "Mean dystrophin 7.8% at 48 weeks, with 88% of boys above 5%; expression stabilized between 24 and 48 weeks; Time-to-Rise improved 3.8 seconds versus natural history; tissue half-life of 61 days supports monthly dosing (FY2025 10-K; the half-life figure carried over from the draft and was not re-verified).",
+   "safety": "Generally safe and well tolerated with no serious adverse events reported (FY2025 10-K); full adverse event data not reviewed.",
+   "evidenceGaps": "Tiny biopsy set (8 boys), natural-history comparator, no placebo-controlled functional data, FDA position on accelerated approval undisclosed, no partner.",
+   "nextCatalyst": "Partnering or filing decision, no date guided (my estimate 2027).",
+   "competition": "Sarepta's Vyondys 53 (golodirsen, accelerated approval, anaphylaxis warning) already treats exon 53; Sarepta's confirmatory ESSENCE results were presented 2026-09-30 but I did not open the outcome. NS Pharma's Viltepso also targets exon 53 (current status unverified). Elevidys gene therapy carries a boxed liver warning. Dyne's DYNE-251 (exon 51) and Avidity's del-zota (exon 44) address other exons. WVE-N531 offers monthly dosing but similar low dystrophin levels.",
+   "categoryName": "Duchenne muscular dystrophy: exon 53 skipping",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Sarepta Vyondys 53 (golodirsen), NS Pharma Viltepso (viltolarsen; status unverified), Sarepta Elevidys (gene therapy, all exons), Dyne DYNE-251 (exon 51) and Avidity del-zota (exon 44) as class comparators",
+   "risks": [
+    "No partner found and Wave will not fund an NDA alone.",
+    "FDA declines accelerated approval on 7.8% dystrophin.",
+    "Cash diverted from obesity and AATD programs."
+   ],
+   "sources": [
+    {
+     "name": "Wave 10-K for fiscal year 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm"
+    },
+    {
+     "name": "Wave Q1 2026 release (8-K Exhibit 99.1): NDA planned for 2026",
+     "date": "2026.04.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526183563/d135689dex991.htm"
+    },
+    {
+     "name": "Wave Q2 2026 release (8-K Exhibit 99.1): partnership search",
+     "date": "2026.07.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526324917/d177737dex991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov FORWARD-53 NCT04906460 and extension NCT07209332",
+     "date": "2026.10.19",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=WVE-N531&pageSize=10&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentInfo,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate"
+    },
+    {
+     "name": "Sarepta Q3 2026 results (PMO franchise revenue, Vyondys 53 label points)",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/SRPT/sarepta-therapeutics-announces-third-quarter-2026-financial-results-3sehontfe4lj.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wave 10-Q for quarter ended 2026-09-30 (cover R1, Notes 6, 7, 8 via R14-R16; filing date inferred from the results release)",
+   "date": "2026.10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm"
+  },
+  {
+   "name": "Wave Q3 2026 results press release",
+   "date": "2026.10.27",
+   "url": "https://www.stocktitan.net/news/WVE/wave-life-sciences-reports-third-quarter-2026-financial-results-and-yqurgzh1yp5x.html"
+  },
+  {
+   "name": "10-Q Note 8: net loss per share (pre-funded warrants, options, RSUs)",
+   "date": "2026.10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/R16.htm"
+  },
+  {
+   "name": "10-Q Note 6: stock-based compensation, redomiciliation",
+   "date": "2026.10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/R14.htm"
+  },
+  {
+   "name": "Wave 8-K: annual meeting results, plan increase of 11.0M shares",
+   "date": "2026.11.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526467263/d428728d8k.htm"
+  },
+  {
+   "name": "EDGAR 8-K filing list",
+   "date": "2026.11.28",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001631574&type=8-K&dateb=&owner=include&count=40"
+  },
+  {
+   "name": "Wave FY2025 results press release (2026 guidance)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526073437/d103046dex991.htm"
+  },
+  {
+   "name": "Wave FY2025 10-K",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm"
+  },
+  {
+   "name": "Wave Q1 2026 results press release",
+   "date": "2026.04.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526183563/d135689dex991.htm"
+  },
+  {
+   "name": "Wave Q2 2026 results press release",
+   "date": "2026.07.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526324917/d177737dex991.htm"
+  },
+  {
+   "name": "Prospectus supplement: December 2025 offering at $19.00",
+   "date": "2025.12.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312525314747/d16654d424b5.htm"
+  },
+  {
+   "name": "Wave press release: GSK candidate selection and $12M milestone",
+   "date": "2026.09.30",
+   "url": "https://www.stocktitan.net/news/WVE/wave-life-sciences-announces-gsk-s-selection-of-si-rna-program-to-dmcp9u54z7ze.html"
+  },
+  {
+   "name": "Wave press release: conference appearances (Evercore 2026-12-02, Citi 2026-12-03)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/WVE/wave-life-sciences-to-present-at-upcoming-investor-e75g8qe0twoi.html"
+  },
+  {
+   "name": "Wave press release: Research Day announcement (event held 2026-11-04)",
+   "date": "2026.10.19",
+   "url": "https://www.stocktitan.net/news/WVE/wave-life-sciences-to-host-virtual-research-day-on-wednesday-73vgec98192h.html"
+  },
+  {
+   "name": "StockAnalysis analyst forecast page",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/wve/forecast/"
+  },
+  {
+   "name": "StockAnalysis statistics page",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/wve/statistics/"
+  },
+  {
+   "name": "StockAnalysis quarterly balance sheet",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/wve/financials/balance-sheet/?p=quarterly"
+  },
+  {
+   "name": "StockAnalysis price history",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/wve/history/"
+  },
+  {
+   "name": "Finviz WVE quote and headlines",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=WVE"
+  },
+  {
+   "name": "Stock Titan WVE headline list",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/WVE/"
+  },
+  {
+   "name": "Latest corporate presentation (investor site returned 403; not opened)",
+   "date": "unverified",
+   "url": "https://ir.wavelifesciences.com/"
+  }
+ ],
+ "researchNotes": "UNVERIFIED OR NOT OPENED: (1) The investor site returns 403, so I did not open the corporate deck or the 2026-11-04 Research Day slides. The Research Day content (platform, WVE-008, bifunctional programs) is unknown to me; the stock fell 11.05% the next day (2026-11-05, $3.62 to $3.22) and the cause is unverified. (2) In-the-money option count at $3.04 (about 1.0M net shares) is an estimate: 24,367,464 options are outstanding, 5,776,284 were granted in 2026, but I could not read a strike table, and the colleague's $7.02 weighted-average strike is unconfirmed. (3) Patent expiry dates for all three drugs are estimates. (4) Competitor status for Arrowhead and Alnylam INHBE or ALK7 programs, Korro, Sanofi's AAT-Fc, NS Pharma Viltepso and the Sarepta ESSENCE outcome was not confirmed; Beam and Sarepta Q3 data were fetched. (5) The date and size of the stock fall around the 2026-03-26 WVE-007 data could not be checked (price history pages show only 2026-09-18 onward); finviz shows -81.82% YTD, implying about $17 at end 2025, and the December 2025 offering priced at $19.00 against a $21.31 close. The 2026-11-13 ObesityWeek release itself moved the stock little (-0.79%). (6) WVE-003 (Huntington's, partnering per Q2 release, absent from Q1 and Q3) and WVE-008 (PNPLA3, CTA Q4 2026), plus preclinical bifunctional programs, are left out and get no value. (7) At-the-market program: the 10-K XBRL tags reference one but I could not read its size; no ATM prospectus supplement or 2026 offering appears in the 424B5 list (latest 2025-12-11), and cash fell by $57.5M, $54.0M and $59.6M in Q1, Q2 and Q3, which leaves no room for ATM proceeds. Shelf capacity is unknown. (8) Basic shares rose about 3.9M between 2026-06-30 (193.28M per StockAnalysis) and 2026-09-30 (197.21M) with no financing visible; cause not identified. (9) Lease and Lexington manufacturing details in the draft were not confirmed and were removed. (10) The 10-Q filing date is inferred from the 2026-10-27 results release.\nCONFLICTS AND CORRECTIONS: StockAnalysis debt of $43.27M equals operating lease liabilities, so debt is 0. The net cash decline of $59.6M in Q3 ($490.6M to $431.0M) differs from operating expenses of $79.2M; GSK revenue (deferred revenue $21.4M left; Q3 revenue $13.2M includes the $12M-type milestone recognition, not verified) is lumpy. The seed lists the WVE-007 600 mg data as upcoming in Q4 2026, but it was reported 2026-11-13, so no catalyst is listed. The Q3 release said a post-incretin maintenance trial would start in Q4 2026; the 2026-11-13 release says Wave will fold it into the combination trial with no date, so I list no start event. The draft's 'WVE-007 12-month follow-up for 400 and 600 mg' catalyst had no guidance and was removed. BEAM-302 pivotal dosing began in July 2026 (draft said August). Analyst target: stockanalysis $16.56 (20 analysts, as of 2026-11-17) versus finviz $18.17 (16 analysts); I use stockanalysis, and the median is $14.\nMODEL CHECK: the harness read-out on the draft inputs was pipeline rNPV $289M (WVE-007 -$58M, WVE-006 $329M, WVE-N531 $18M), plus cash $431M and other assets $72M, equity value $792M, $3.80 per diluted share versus $3.04 (+25%). The colleague's own model check (pipeline rNPV about $85M, total about $590M) did not match it and is discarded. My edits (WVE-006 launch 2030.0 to 2030.3 because a mid-2027 trial start plus a one-year interim implies a 2029 filing; WVE-007 and WVE-006 catalyst probabilities lowered to 30% and 70%) cut WVE-006 value by roughly $15M, so I estimate about $3.7 per share (+22%), inside the 50% band. The model does not charge unallocated platform research and general and administrative cost (Q3 G&A $25.4M, about $100M a year); two years of it is about $200M or $1 per share, which brings value to or below the price. The gap to the analyst mean target of $16.56 cannot be closed on my inputs: it needs WVE-007 to succeed, which the data so far do not support. The seed's first-pass inputs (15/20/20% probabilities, $2.5B obesity peak, $150M of other value) were more generous than I can support.",
+ "valueCase": {
+  "whyCheap": "The stock fell about 82% in 2026 (from about $17 at year end; the December 2025 raise priced at $19.00) after Phase 1 WVE-007 data (reported 2026-03-26; exact price reaction unverified) showed small total fat and weight changes (240 mg: -5.3% fat, -0.9% weight at six months; 600 mg total fat relatively unchanged) despite 82-88% Activin E reduction. BEAM-302 is ahead in AATD, N531 has no partner or filing, and operating spend is $79M a quarter with lumpy GSK revenue. November 2026 brought further price-target cuts (Citi, B. Riley, BofA, Leerink) and new lows near $2.55.",
+  "marketFears": [
+   "WVE-007 cannot deliver clinically meaningful fat or weight loss, so the obesity thesis fails.",
+   "WVE-006 is a second or third entrant behind BEAM-302 in AATD.",
+   "A dilutive financing in 2027 at a low price, with spending rising and runway only into Q3 2028.",
+   "N531 and WVE-003 are stranded without partners."
+  ],
+  "closesGap": [
+   {
+    "event": "WVE-006 600 mg monthly multidose data",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "Q4 2026 results and 2027 guidance (runway and spend)",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "WVE-007 Phase 2a monotherapy six-month data",
+    "date": "2027-07-02"
+   },
+   {
+    "event": "WVE-006 registrational trial start",
+    "date": "2027-08-15"
+   },
+   {
+    "event": "WVE-007 combination with tirzepatide and 12-month data",
+    "date": "2028-03-16"
+   }
+  ],
+  "trapRisks": [
+   "Cash is spent on programs that fail: Q3 net cash burn was $59.6M and the model does not charge platform and G&A costs (about $100M a year).",
+   "A 2027 raise of about $200M at $3-4 per share would add roughly 25-33% to the share count and transfer value to new holders.",
+   "WVE-007 Phase 3 costs (about $600M) force a partner deal that takes most of the economics.",
+   "Stockholders approved 11.0M more shares for the equity plan on 2026-11-12 and Wave appointed a Chief Business Officer in September 2026, so cash could go to new deals."
+  ],
+  "financing": "Cash of $431.0M at 2026-09-30 against a Q3 net cash burn of $59.6M is about 7 quarters, consistent with management's runway into Q3 2028 (excluding the $12M GSK payment). Burn should rise as GSK deferred revenue ($21.4M) runs out and the registrational and Phase 2a trials scale, so I expect a raise of about $200M in 2027. At $3-4 a share that is 50-67M shares, 25-34% dilution. Pre-funded warrants (7.09M), RSUs (3.03M) and in-the-money options are already in the diluted count; options (24.4M, mostly out of the money) and the equity plan increase are not further counted.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives about $3.7 per diluted share versus $3.04 (+22%), mostly from WVE-006 (rNPV about $315M) with WVE-007 slightly negative, and it omits about $100M a year of G&A and platform spend; after about two years of that cost the value is at or below the price. Enterprise value of about $169M is close to what the pipeline is worth after risk and funding needs, and the analyst target of $16.56 requires WVE-007 to succeed, which current data do not support."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "WVE-007",
+  "reason": "WVE-007, a wholly owned obesity siRNA in Phase 2, has no controlled efficacy proof: Activin E fell 82-88%, yet the 240 mg cohort lost only 0.9% of body weight (placebo-adjusted) at six months and total fat was relatively unchanged at 600 mg. The second and third assets are also uncontrolled (WVE-006 has open-label n=8 cohorts and WVE-N531 reached only 7.8% dystrophin with no partner or filing), and the record puts approval odds at 10%, 30% and 12%.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "Incretins (tirzepatide, semaglutide) already deliver double-digit weight loss, and other INHBE/ALK7 silencers (Arrowhead, Alnylam) are in the clinic, so WVE-007 may never find a clear niche in body composition, maintenance or add-on use.",
+   "BEAM-302 (DNA base editing) is about a year ahead in alpha-1 antitrypsin deficiency, with a pivotal cohort dosing since July 2026, so WVE-006 would be a second or third entrant with an RNA-editing approach that has no approved precedent.",
+   "Cash of $431M funds operations only into Q3 2028, before any approval, while quarterly operating expenses are $79.2M (up 24% year over year) and GSK revenue is lumpy, so a dilutive raise at a depressed price is likely."
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 150,
+  "annualBasis": "Q3 2026 G&A of $25.4M is about $102M a year, and opex of $79.2M less G&A leaves R&D of about $215M a year (research notes). The record gives no split of platform research, so I assumed about $50M a year (roughly 23% of R&D) belongs to none of the modelled drugs: WVE-003, WVE-008 (CTA due Q4 2026), the bifunctional programs, the GSK siRNA work and platform, none of which get value (the research notes item 6, otherAssetsNote). No income is netted off, because GSK deferred revenue is only $21.4M and is not recurring, and no selling cost is added because no launch is being built yet.",
+  "untilYear": 2032.3,
+  "untilBasis": "WVE-006 is modelled to launch in 2030.3, plus two years, and no sales or partner money covers the cost sooner (GSK revenue is lumpy and deferred revenue is down to $21.4M).",
+  "raiseUSDm": 950,
+  "raiseBasis": "Guidance has cash of $431M (net burn about $215M a year) lasting into Q3 2028, so the need is from 2028.75 to 2032.3 (3.55 years): the model's drug development of about $542M, plus G&A and platform of $152M x 3.55 = about $540M, is about $1,080M; less the $12M GSK milestone and about $130M of stepped WVE-006 launch margin (2030.3 to 2032.3) leaves about $940M, rounded to $950M. There is no debt falling due (the $43M is operating leases). Charging the full model schedule from today instead would give about $1.25B, but that overshoots the guided burn, so I used the guidance-based figure.",
+  "_checkNote": "The colleague's estimate was too low on the annual cost: it assumed all $215M of R&D is the three modelled drugs, but WVE-003, WVE-008, the bifunctional programs and platform research get no value in the model, and the drugs' modelled spend is back-loaded (WVE-N531 is stalled), so I added about $50M a year. The 2032.3 date holds, and the raise stays about $950M, now built from guidance with the platform spend included, because the colleague's gross total ignored the revenue that offsets part of the guided burn."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "wve-006-aatd",
+  "drug": "WVE-006",
+  "indication": "Alpha-1 antitrypsin deficiency (Pi*ZZ)",
+  "evidence": "There is no controlled evidence. RestorAATion-2 (NCT06405633) is an open-label Phase 1b/2a (48 planned) with three dose cohorts of n=8 (200, 400, 600 mg) in Pi*ZZ patients, and the record reports biomarkers only and does not state a formal primary endpoint. The 400 mg monthly cohort gave 67.7% mean maximum Z-AAT reduction, total AAT 13.6 uM, and M-AAT 58.7% of total.",
+  "vsStandard": "BEAM-302, a single 60 mg IV dose, gave 84% Z-AAT reduction and total AAT of 13.5-14.4 uM, versus 67.7% and 13.6 uM for WVE-006 at 400 mg monthly (cross-trial, different dosing). Plasma augmentation (Prolastin, Zemaira, Glassia) is the incumbent, and the record has no head-to-head, placebo-controlled or clinical-endpoint data.",
+  "mechanism": "No RNA-editing drug is approved, so no approved drug validates this mechanism. Serum AAT level has been the approval basis for augmentation therapy, which supports raising functional AAT as a biomarker, and the Z mutation in SERPINA1 is the genetic cause of the disease, but neither shows that editing improves clinical outcomes.",
+  "path": "FDA feedback on 2026-10-01 supports a single two-year registrational trial with a one-year biomarker interim for accelerated approval, and supports Wave's LC-MS assay, but this is feedback and not a filing. The trial design details and start date are undisclosed, there are no designations, and nothing is filed.",
+  "risk": "BEAM-302 has a pivotal cohort (about 50 patients, 12-month AAT biomarkers) dosing since July 2026 and could reach approval a year or more earlier with stronger biomarker data. FDA acceptance of AAT as a surrogate for an RNA-editing drug is also unconfirmed.",
+  "provesIt": {
+   "event": "WVE-006 RestorAATion-2 600 mg monthly multidose cohort data (open-label, n=8); the record's win is Z-AAT reduction of about 70% or more, total AAT of 13 uM or more with M-AAT above 60% of total, and no liver signal. It would not by itself raise the grade, which needs the registrational trial start (estimated 2027-08-15) with an agreed design and funding.",
+   "date": "2026-12-15"
+  },
+  "_checkNote": "The grade stands: every higher grade needs a randomized controlled trial, and the record shows only open-label, n=8 per cohort biomarker data with no agreed pivotal design, so Early signal is already the right level and Contested does not apply (no pivotal miss or regulator refusal). I corrected the text only: the record does not state the trial's primary endpoint, the BEAM-302 comparison is cross-trial, and genetics and augmentation validate the biomarker, not clinical benefit."
+ }
+}

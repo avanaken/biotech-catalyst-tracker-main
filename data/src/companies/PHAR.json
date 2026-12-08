@@ -1,0 +1,828 @@
+{
+ "ticker": "PHAR",
+ "name": "Pharming Group N.V.",
+ "exchange": "Nasdaq (ADS: PHAR; 1 ADS = 10 ordinary shares); Euronext Amsterdam (PHARM)",
+ "hq": "Leiden, the Netherlands",
+ "website": "https://www.pharming.com",
+ "status": "independent",
+ "statusNote": "No takeover offer, tender or merger appears in the SEC 6-K list (latest filing 2026-11-25) or the company press releases. CEO Fabrice Chouraqui left on 2026-09-29 because he and the board were 'not sufficiently aligned' on strategy; Leverne Marsh and Kenneth Lynard are interim co-CEOs and the board has started a search.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Pharming sells Ruconest (recombinant C1 esterase inhibitor for acute hereditary angioedema attacks) and Joenja (leniolisib, the only approved targeted therapy for activated PI3K delta syndrome), and is testing leniolisib in common variable immunodeficiency (CVID) and napazimone in mitochondrial disease.",
+ "whyOnList": "Pharming paused Ruconest production (80% of revenue) on 25 Nov after a failed media fill at its third-party fill-finish site; the stock fell 24% to $10.05 and the market cap is $711M. US stock lasts to mid-December with no restart date, so the next two months show whether this is a short outage or the loss of the cash engine, alongside the leniolisib CVID Phase 2 topline (guided for November, unreported on 26 Nov) and a Joenja pediatric FDA decision on 2027-01-30. It screens cheap because my approximate model value is about $13 per ADS against $10.05, but that value does not yet deduct the cost of the outage.",
+ "therapeuticAreas": [
+  "Rare immunology (APDS, CVID)",
+  "Hereditary angioedema",
+  "Mitochondrial disease"
+ ],
+ "market": {
+  "price": 10.05,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 711.3,
+  "sharesBasicM": 70.78,
+  "sharesDilutedM": 75.06,
+  "sharesNote": "ADS-equivalent units, 10 ordinary shares per ADS. Basic = 707,781,240 ordinary shares at 2026-06-30 (H1 2026 release) divided by 10; Pharming files 6-K and 20-F rather than 10-Q and the Q3 release gives no count, but Q3 share capital rose only $5k ($8,081k to $8,086k), so the 30 Sep count is about 708 million. Diluted adds 42.8M ordinary shares (4.28M ADS) for 5.66M options, 20.17M LTIP shares and 16.94M RSUs outstanding at 30 Jun, counted in full because option strikes are not disclosed (small overstatement). The EUR 100M 4.5% convertible due 2029 (81.5M underlying shares, conversion price EUR 1.2271) is out of the money: $10.05 per ADS is about EUR 0.92 per ordinary share at 1.0935, so it stays in debt. stockanalysis.com shows 684.0M ordinary shares, which conflicts with the company figure and is not used. No financing since 30 Sep was found.",
+  "cashUSDm": 190.9,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 109.4,
+  "debtNote": "EUR 100.0M face of 4.50% senior unsecured convertible bonds due 25 April 2029 (conversion price EUR 1.2271, out of the money) at the ECB rate of 1.0935 on 2026-11-25. Carrying value was $99.9M at 30 Sep 2026 ($94.3M non-current, $5.6M current). No bank loans or royalty financing; lease liabilities of $14.6M ($11.1M non-current plus $3.5M current) are excluded.",
+  "quarterlyOpexUSDm": 74.6,
+  "runwayGuidance": "No runway guidance. Management says any financing would draw on the balance sheet and capital market access. The 2026 outlook is revenue of $380M to $390M and operating expenses (excluding cost of sales) of $310M to $315M, which implies Q4 operating expenses of about $89M to $94M against $74.6M in Q3. The 2026-11-25 release gives no financial impact or guidance change. Q3 operating cash flow was +$32.4M and 9M was +$24.7M.",
+  "ltmRevenueUSDm": 386.7,
+  "consensusPriceTargetUSD": 33.2,
+  "analystRatingSummary": "4 Buy, 0 Hold; mean target $33.20 (high $39, low $25.80) per stockanalysis.com, 25 Nov 2026. finviz shows $28.03 from 2 analysts. Most targets predate the Ruconest news; H.C. Wainwright reiterated Buy at $37 on 2026-11-25."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Pharming is eligible for low to mid single digit royalties on rhC1INH sales in China (licensee CSIPI); the amount is not disclosed and is immaterial.",
+ "thesis": {
+  "bull": [
+   "Ruconest supply restarts within about two quarters after the fill-finish line is requalified, and the active patient base (above 90% of year-ago levels in Q3) returns to roughly $300M a year of sales.",
+   "Joenja keeps compounding: Q3 revenue rose 58% to $23.8M, 136 US patients are on paid therapy against 304 diagnosed, and the pediatric label, Germany, Japan and the UK widen the pool.",
+   "CVID Phase 2 data (27 patients, due by 30 Nov) could build on the positive genetic PID study (13 patients) and support a single registrational Phase 3 in a population about 26 times larger than APDS by prevalence (39 versus 1.5 per million).",
+   "Cost discipline: operating expense guidance was cut twice in 2026 (from $330M-$335M to $310M-$315M) and 9M 2026 operating profit was $26.3M, so the balance sheet can absorb a short outage."
+  ],
+  "bear": [
+   "Ruconest is about 80% of revenue and two specialty pharmacies were 77% of 2025 revenue; a restart that slips past mid-2027 lets patients switch to oral on-demand and prophylactic HAE drugs.",
+   "Ruconest patent protection ended on 2026-10-07 and US biologic exclusivity ended on 2026-07-16, so the product has no remaining legal moat.",
+   "The CVID and genetic PID data are open-label, single-arm and small, with safety as the primary endpoint; the Phase 3 is not yet designed, dated or funded.",
+   "With the CEO gone, interim co-CEOs in place and Ruconest sales at risk, a total stop would burn roughly $55M to $70M a quarter and could force an equity raise at a low price."
+  ],
+  "keyDebate": "Does Ruconest supply resume within months and hold roughly $300M of sales, or does the outage plus oral HAE competition end it as the cash engine that funds Joenja and the pipeline?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-11-30",
+   "windowEnd": "2026-11-30",
+   "dateLabel": "November 2026 (guided; not reported as of 26 Nov)",
+   "certainty": "guided",
+   "event": "Leniolisib CVID with immune dysregulation Phase 2 topline (NCT06897358, n=27, open-label, 24 weeks).",
+   "assetId": "leniolisib-cvid-immune-dysregulation",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Spleen and lymph node reductions of about 25% or more in most of the 27 patients, benefit on lung or cytopenia measures, a clean safety profile, and a stated path to a single Phase 3.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mid-Dec 2026 (US stock runs out) to Q1 2027 (restart, estimated)",
+   "certainty": "guided",
+   "event": "Ruconest US supply: company says current supply lasts through mid-December and will update once the investigation ends; production restarts only after root cause is fixed and the process is requalified.",
+   "assetId": "ruconest-hae-acute",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Fill-finish line requalified and production restarted by Q1 2027 with no sustained US stock-out.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000053/pharmingtemporarilypausesr.htm"
+  },
+  {
+   "date": "2027-01-30",
+   "windowEnd": "2027-01-30",
+   "dateLabel": "30 Jan 2027",
+   "certainty": "fixed",
+   "event": "FDA PDUFA action date for the Joenja sNDA for APDS children aged 4 and older weighing 13 kg to under 27 kg (Priority Review).",
+   "assetId": "joenja-apds",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Approval of lower-dose labeling for 13 kg to under 27 kg, completing label coverage from age 4.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000041/pharmingannouncesusfdaacce.htm"
+  },
+  {
+   "date": "2027-02-03",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Early Feb 2027 (estimated; 2026 guidance came on 3 Feb 2026)",
+   "certainty": "estimated",
+   "event": "2027 financial guidance and first sizing of the Ruconest outage cost.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A 2027 outlook that sizes the supply gap and gives a restart date, with revenue not far below the FY2026 range of $380M to $390M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000006/pharminggroupannounces2026.htm"
+  },
+  {
+   "date": "2027-03-12",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mid-March 2027 (estimated; FY2025 results came on 12 Mar 2026)",
+   "certainty": "estimated",
+   "event": "FY2026 results and 2027 guidance.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Joenja FY2026 revenue above $80M, 2027 guidance that includes a quantified Ruconest recovery, and cash above $170M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000008/a2025q4pressrelease.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "FALCON (napazimone, KL1333) enrollment of about 180 patients completes; topline follows about one year later.",
+   "assetId": "napazimone-primary-mitochondrial-disease",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Enrollment completed by 30 June 2027 with no change to the 48-week design or the two primary endpoints.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Permanent CEO named to replace Fabrice Chouraqui (left 2026-09-29); no timeline given by the company.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "An experienced rare-disease commercial or R&D leader is named who keeps the Joenja expansion and CVID plan intact.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000043/pharmingannouncesceotransi.htm"
+  },
+  {
+   "date": "2027-05-07",
+   "windowEnd": "2027-05-14",
+   "dateLabel": "Early May 2027 (estimated; Q1 2026 results came 7 May)",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: first full quarter showing Ruconest sales under the supply interruption and Joenja growth.",
+   "assetId": "ruconest-hae-acute",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Ruconest Q1 revenue above $60M despite constrained supply, Joenja above $25M, and cash above $150M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000008/a2025q4pressrelease.htm"
+  },
+  {
+   "date": "2027-07-30",
+   "windowEnd": "2027-08-06",
+   "dateLabel": "Late July 2027 (estimated; Q2 2026 results came 30 Jul)",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: Ruconest recovery after restart and Joenja ramp.",
+   "assetId": "ruconest-hae-acute",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Ruconest back to at least $70M a quarter and active patient base stable.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000033/a2026hy1pressrelease.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (estimated; company gives no start date)",
+   "certainty": "estimated",
+   "event": "First patient dosed in the single registrational Phase 3 of leniolisib in CVID with immune dysregulation, after FDA alignment on design.",
+   "assetId": "leniolisib-cvid-immune-dysregulation",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "FDA agrees a single Phase 3 with an objective endpoint such as lymphoproliferation or lung score, and dosing starts by year-end 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm"
+  },
+  {
+   "date": "2027-10-27",
+   "windowEnd": "2027-11-05",
+   "dateLabel": "Late Oct 2027 (estimated; Q3 2026 results came 27 Oct)",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: Ruconest post-restart run-rate and Joenja growth.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Total quarterly revenue back above $85M with Joenja above $28M and positive operating cash flow.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm"
+  },
+  {
+   "date": "2028-02-03",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "Early Feb 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "2028 financial guidance.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Guidance showing revenue growth and positive operating profit.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000006/pharminggroupannounces2026.htm"
+  },
+  {
+   "date": "2028-03-09",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Mid-March 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "FY2027 results.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Total FY2027 revenue above $300M with Joenja above $105M and positive operating cash flow.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000008/a2025q4pressrelease.htm"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-12",
+   "dateLabel": "Early May 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2028 results.",
+   "assetId": "joenja-apds",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Joenja quarterly revenue above $32M, consistent with a path to the $230M peak.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000008/a2025q4pressrelease.htm"
+  },
+  {
+   "date": "2028-05-31",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "About one year after enrollment completes (mid-2028, estimated)",
+   "certainty": "estimated",
+   "event": "FALCON (napazimone) topline: 48-week randomized placebo-controlled trial, co-primary endpoints PROMIS Fatigue PMD t-score and 30-second sit-to-stand.",
+   "assetId": "napazimone-primary-mitochondrial-disease",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "Both co-primary endpoints, or at least the fatigue endpoint, statistically significant versus placebo with a clean safety profile.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "joenja-apds",
+   "drug": "leniolisib",
+   "brand": "Joenja",
+   "codes": "CDZ173",
+   "indication": "Activated PI3K delta syndrome (APDS), age 4 and older",
+   "modality": "small molecule",
+   "target": "PI3K delta",
+   "mechanism": "Oral selective inhibitor of PI3K delta that normalizes the overactive PI3K delta signalling caused by APDS gene variants, reducing lymphadenopathy and raising naive B cells.",
+   "stage": "Approved",
+   "stageDetail": "FDA-approved March 2023 for age 12 and older; FDA approved 40/50 mg twice daily for ages 4 to 11 weighing at least 27 kg (announced 2026-09-11); the sNDA for 13 kg to under 27 kg, submitted 2026-07-30, has a PDUFA date of 2027-01-30 under Priority Review. EC approval 2026-05-22 (age 12 and older), Germany launch 2026-07-01, Health Canada 2026-07-08, Japan approved 2026-03-23 and launched 2026-08-13, UK pediatric (4 to 11) approval 2026-11-06.",
+   "designations": "Orphan drug (FDA, EMA, Japan MHLW); Priority Review on the 13-27 kg sNDA.",
+   "rights": "Pharming holds global rights under an exclusive license from Novartis (157 granted patents licensed); OrphanPacific handles supply and distribution in Japan; Sanofi and BioConnection are named downstream manufacturing partners.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned rare-disease guide of 65 minus the Novartis royalty of about 10% of sales (2025: $5.8M on $58.2M = 10.0%; H1 2026: $3.4M on $31.9M = 10.7%): 65 - 10 = 55. Further Novartis sales milestones are not disclosed (the first, $5.0M, was paid in 2025).",
+   "peakSalesUSDm": 230,
+   "peakSalesBasis": "Own estimate, no consensus found and the company gives no peak guidance. About 280 US paid patients at roughly $470K a year (Q3 US sales of $15.9M across 136 paid patients) is about $130M; about 300 ex-US paid patients at roughly $210K adds about $63M; ages 1 to 6 and low-weight pediatric add about $35M. The draft's 300 US paid patients exceeded the 304 diagnosed US patients, so I trimmed the peak from $250M. Diagnosed: 1,056 worldwide, 304 US, 390 in core markets outside the US.",
+   "currentAnnualSalesUSDm": 95,
+   "launchYear": 2023.3,
+   "yearsToPeak": 8,
+   "loeYear": 2037,
+   "loeBasis": "Novartis composition-of-matter family supports protection through July 2036, or January 2037 if a six-month pediatric extension is granted (2025 Form 20-F). US orphan exclusivity runs to about March 2030 and EU orphan exclusivity (10 years) starts at the May 2026 authorization, so the patent sets the date.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Already approved and selling. The next decision (13-27 kg sNDA, 2027-01-30) follows a complete response letter received 2026-01-30 on underexposure in lower-weight children and a batch-testing method; the 40/50 mg half was approved on resubmission and the new filing adds pharmacology data and has Priority Review, but the supporting pediatric study is small and open-label, so approval odds are high but not certain.",
+   "keyTrial": "NCT02435173 Phase 2/3: 37 enrolled, 31 randomized 2:1 to leniolisib 70 mg twice daily or placebo for 12 weeks, double-blind, ages 12 and older (Blood 2023). Open-label single-arm pediatric Phase 3 studies in ages 4 to 11 (NCT05438407, about 15 patients) and 1 to 6 (NCT05693129, primary completion 2028-07).",
+   "efficacy": "Randomized trial: log10 lymph node index lesion size, adjusted mean difference -0.25 (95% CI -0.38 to -0.12; P=.0006; n=26 evaluable); naive B cells +37.3 percentage points (95% CI 24.1 to 50.5; P=.0002; n=13); spleen volume -186 cm3 (P=.0020). In children, lymphadenopathy fell and naive B cells rose over 12 weeks; the releases give no numbers.",
+   "safety": "Label warnings: embryo-fetal harm, reduced live-vaccine response, hypersensitivity including anaphylaxis, not recommended in moderate to severe hepatic impairment, and interaction limits with strong CYP3A4 inhibitors, CYP3A4 inducers and BCRP/OATP1B1/OATP1B3 substrates. Adults and adolescents: headache, sinusitis, atopic dermatitis and weight gain above 10%; treatment-related adverse events 23.8% versus 30.0% on placebo. Ages 4 to 11 (27 kg or more): abdominal pain, cough and respiratory infection; neutrophils fell to 500-1,500 per microliter in 5 of 8 children, none below 500, no linked infections; no drug-related serious events.",
+   "evidenceGaps": "Randomized data cover 31 patients over 12 weeks; long-term outcomes (infections, malignancy, survival) rest on open-label extensions. No dose exists for children under 27 kg until the sNDA is decided. No company peak-sales guidance and no consensus found.",
+   "nextCatalyst": "FDA decision on 13 kg to under 27 kg pediatric sNDA, 2027-01-30.",
+   "competition": "No other targeted therapy is approved for APDS. Patients otherwise get immunoglobulin replacement, off-label sirolimus or rituximab, or stem cell transplant. The main limit on sales is diagnosis (about 7-year median delay, unverified this session), not competition.",
+   "categoryName": "APDS (activated PI3K delta syndrome)",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Joenja leniolisib (Pharming, only approved targeted therapy), sirolimus (off-label, generic), immunoglobulin replacement (Takeda, CSL Behring, Grifols), rituximab (off-label), hematopoietic stem cell transplant",
+   "risks": [
+    "Slow diagnosis keeps the patient pool near current levels (136 US patients on paid therapy of 304 diagnosed)",
+    "Q3 international sales included a temporary ordering benefit, so the run-rate may be below $95M",
+    "Single-product concentration in an ultra-rare disease with long-term safety data still maturing",
+    "Novartis royalty and milestones plus dependence on Sanofi and BioConnection for manufacturing"
+   ],
+   "sources": [
+    {
+     "name": "Pharming Q3 2026 results (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm",
+     "date": "2026.10.27"
+    },
+    {
+     "name": "Pharming H1 2026 results (6-K; EC, Health Canada, Germany, royalty)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000033/a2026hy1pressrelease.htm",
+     "date": "2026.07.30"
+    },
+    {
+     "name": "FDA approves Joenja for children (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000037/fdaapprovespharmingsjoenja.htm",
+     "date": "2026.09.11"
+    },
+    {
+     "name": "FDA accepts sNDA with Priority Review, PDUFA 30 Jan 2027 (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000041/pharmingannouncesusfdaacce.htm",
+     "date": "2026.09.25"
+    },
+    {
+     "name": "FDA complete response letter, pediatric sNDA (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000004/pharminggroupreceivescompl.htm",
+     "date": "2026.02.01"
+    },
+    {
+     "name": "Pharming FY2025 results (6-K; royalty, milestone, 2025 sales)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000008/a2025q4pressrelease.htm",
+     "date": "2026.03.12"
+    },
+    {
+     "name": "2025 Annual Report on Form 20-F (patents, Novartis license, Japan approval)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/pharm-20251231.htm",
+     "date": "2026.04.02"
+    },
+    {
+     "name": "Blood 2023: randomized phase 3 trial of leniolisib (PubMed 36399712)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=36399712",
+     "date": "2023.03.02"
+    },
+    {
+     "name": "Clin Immunol 2025: Phase III adolescent and adult subgroup analysis (PubMed 39561927)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39561927",
+     "date": "2024.11.17"
+    },
+    {
+     "name": "ClinicalTrials.gov leniolisib studies",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=leniolisib&pageSize=20",
+     "date": "2026.11.26"
+    },
+    {
+     "name": "Stock Titan PHAR headlines (UK MHRA pediatric approval 6 Nov 2026)",
+     "url": "https://www.stocktitan.net/news/PHAR/",
+     "date": "2026.11.25"
+    }
+   ]
+  },
+  {
+   "id": "ruconest-hae-acute",
+   "drug": "conestat alfa (recombinant human C1 esterase inhibitor)",
+   "brand": "Ruconest",
+   "codes": "rhC1INH; BLA 125495",
+   "indication": "Acute attacks of hereditary angioedema (HAE) in adults and adolescents",
+   "modality": "protein or enzyme",
+   "target": "Plasma kallikrein-kinin pathway via C1 esterase inhibitor replacement",
+   "mechanism": "Recombinant C1 esterase inhibitor made in transgenic rabbits replaces the deficient protein and blocks bradykinin-driven swelling during an attack.",
+   "stage": "Approved",
+   "stageDetail": "Marketed in the US (FDA approval July 2014). Manufacturing paused on 2026-11-25 at the third-party fill-finish site after a failed media fill; FDA notified, current US supply lasts through mid-December 2026, no restart date. Non-US withdrawal is complete.",
+   "designations": "FDA orphan designation for acute HAE attacks.",
+   "rights": "Pharming owns Ruconest and sells it directly in the US through its own commercial organization; China is licensed to CSIPI for low to mid single digit royalties; non-US markets were withdrawn in 2026.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Own build, below the 60-70 rare-disease guide, because 9M 2026 cost of sales was 13% of revenue (mostly Ruconest) and the product carries a dedicated HAE salesforce: 100 - cost of sales about 13 - marketing and sales about 24 - allocated G&A about 12 - medical and lifecycle about 4 = about 47, rounded down to 45. Allocations are my estimates.",
+   "peakSalesUSDm": 318,
+   "peakSalesBasis": "FY2025 actual revenue of $317.9M (US $311.7M), the highest the product has reached; 9M 2026 annualizes to $299M. The model then erodes sales after the exclusivity date, and it does not deduct the cost of the 2026-11-25 supply pause.",
+   "currentAnnualSalesUSDm": 299,
+   "launchYear": 2010,
+   "yearsToPeak": 5,
+   "loeYear": 2026.8,
+   "loeBasis": "Patent protection in the US and EU runs until 2026-10-07 and US biologics reference product exclusivity ended 2026-07-16 (2025 Form 20-F); more patents lapse in 2026. No rhC1INH biosimilar is known; real erosion comes from oral and prophylactic HAE drugs, not generics.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, so approval is 100. The next catalyst is the supply restart; failed media fills usually need root cause work and requalification that takes months (my judgment, no source), so I put 40% on restart by end of Q1 2027.",
+   "keyTrial": "Study 1: randomized 3:2, double-blind, placebo-controlled, n=75 (Ruconest 50 U/kg n=44, placebo n=31) in acute HAE attacks, plus two smaller placebo-controlled studies (North American n=38, European n=32) and open-label extensions (FDA label, April 2020).",
+   "efficacy": "Study 1 median time to beginning of symptom relief was 90 minutes versus 152 minutes on placebo (log-rank p=0.031). Commercial evidence: Q3 2026 sales were $93.8M (up 14% year on year, up 30% on Q2, including an early seasonal inventory build at one US specialty pharmacy); 9M sales were $224.5M, down 3%; the active patient base was above 90% of year-ago levels in Q3.",
+   "safety": "Label: hypersensitivity including anaphylaxis, contraindicated in rabbit allergy, thromboembolic events reported with plasma-derived C1 inhibitors; common reactions are headache (9%), nausea and diarrhea (2% each); no boxed warning in the text opened. The 2026-11-25 pause is a manufacturing event, not a safety event; product already with patients and pharmacies is unaffected.",
+   "evidenceGaps": "No restart date or cost estimate from the company; the fill-finish manufacturer is not named (Sanofi and BioConnection are named as downstream manufacturing partners in the 20-F, but the company did not say which site failed); no biosimilar or exclusivity guidance beyond the 20-F.",
+   "nextCatalyst": "Supply update and restart timing, mid-December 2026 to Q1 2027.",
+   "competition": "Oral on-demand sebetralstat (Ekterly, launched July 2025, $49M of 2025 sales, now owned by Chiesi after the deal closed 2026-06-11; NICE final draft guidance 2026-11-25) is pressuring share. Plasma C1 inhibitor (Berinert), icatibant and ecallantide compete on demand, and prophylactic drugs (lanadelumab, berotralstat, garadacimab, donidalorsen) reduce the number of attacks to treat; the prophylactic names are background knowledge, not re-verified. Ruconest's edge is fast on-demand reliability for high-attack patients.",
+   "categoryName": "Hereditary angioedema: acute on-demand treatment",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Ekterly sebetralstat (Chiesi/KalVista), Firazyr icatibant and generics (Takeda), Berinert (CSL Behring), Kalbitor ecallantide (Takeda), Takhzyro lanadelumab (Takeda), Orladeyo berotralstat (BioCryst), Andembry garadacimab (CSL Behring), Dawnzera donidalorsen (Ionis)",
+   "risks": [
+    "Prolonged outage lets patients switch permanently to oral or prophylactic drugs",
+    "Patent and biologic exclusivity both ended in 2026",
+    "Two specialty pharmacies account for 77% of revenue",
+    "Q3 sales included a channel inventory build, so the true run-rate is nearer $300M than $375M"
+   ],
+   "sources": [
+    {
+     "name": "Pharming pauses Ruconest manufacturing (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000053/pharmingtemporarilypausesr.htm",
+     "date": "2026.11.25"
+    },
+    {
+     "name": "Pharming Q3 2026 results (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm",
+     "date": "2026.10.27"
+    },
+    {
+     "name": "Pharming Q3 2026 revenue announcement (6-K; Q2 comparison, inventory build)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000047/q3announcementpr.htm",
+     "date": "2026.10.22"
+    },
+    {
+     "name": "Pharming H1 2026 results (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000033/a2026hy1pressrelease.htm",
+     "date": "2026.07.30"
+    },
+    {
+     "name": "Pharming FY2025 results (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000008/a2025q4pressrelease.htm",
+     "date": "2026.03.12"
+    },
+    {
+     "name": "2025 Annual Report on Form 20-F (patent expiry 7 Oct 2026, exclusivity to 16 Jul 2026, 77% concentration)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/pharm-20251231.htm",
+     "date": "2026.04.02"
+    },
+    {
+     "name": "DailyMed Ruconest label (trials, safety)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=66d3fecb-32a4-7781-e053-2a91aa0a83ca",
+     "date": "2020.06.05"
+    },
+    {
+     "name": "Stock Titan KalVista headlines (Ekterly sales, Chiesi deal, NICE)",
+     "url": "https://www.stocktitan.net/news/KALV/",
+     "date": "2026.11.25"
+    },
+    {
+     "name": "FDA Ruconest product page (BLA 125495)",
+     "url": "https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/ruconest",
+     "date": "2018.03.08"
+    }
+   ]
+  },
+  {
+   "id": "leniolisib-cvid-immune-dysregulation",
+   "drug": "leniolisib",
+   "brand": "Joenja",
+   "codes": "CDZ173",
+   "indication": "Immune dysregulation in common variable immunodeficiency (CVID) and genetically defined primary immunodeficiencies linked to PI3K signalling",
+   "modality": "small molecule",
+   "target": "PI3K delta",
+   "mechanism": "Oral PI3K delta inhibitor that reduces lymphoproliferation, splenomegaly and lung disease driven by overactive PI3K delta signalling outside APDS.",
+   "stage": "Phase 2",
+   "stageDetail": "CVID Phase 2 (NCT06897358, n=27) finished dosing 2026-08-12 with topline guided for November 2026 and unreported as of 26 Nov; genetic PID Phase 2 (NCT06549114, n=13) reported positive topline at ESID on 2026-10-14. The company is working toward a single registrational Phase 3 in broader CVID, with no start date.",
+   "designations": "None announced (none verified).",
+   "rights": "Pharming, global, same Novartis license and royalty as the APDS line.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned specialty drug guide of 60 minus the Novartis royalty of about 10%: 60 - 10 = 50.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "Own estimate: CVID with immune dysregulation prevalence of about 39 per million (company; includes 7.5 per million genetic PIDs) across the US, EU, UK and Japan (about 900M people) is about 35,000 patients; 15% treated at peak is about 5,000 patients at about $90K net a year. Management calls it a significant opportunity; I do not use a larger figure.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2037,
+   "loeBasis": "Same composition-of-matter family as APDS, protected to July 2036 or January 2037 with a pediatric extension; any new-indication orphan exclusivity would need an orphan designation, which none of these indications has.",
+   "remainingDevCostUSDm": 90,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate for Phase 2 to approval is about 15% (immunology 11% from Phase 1). Adjusted up for a validated mechanism in APDS and a positive genetic PID signal, but held at 20% because both Phase 2 studies are open-label single-arm with a safety primary endpoint and the CVID population is heterogeneous. 65% for a topline that supports a Phase 3.",
+   "keyTrial": "NCT06897358, Phase 2, n=27 (age 12 to 75), open-label single arm, leniolisib 10 mg then 30 mg then 70 mg twice daily over 24 weeks, no comparator; primary endpoint safety, secondary lymph node and spleen size, blood counts, CT lung scores, lung function.",
+   "efficacy": "CVID topline not reported. Genetic PID study (n=13; 9 also had CVID): mean spleen volume down 26.4% (n=11, 10 of 11 reduced), index lymph node lesions down 33.7% (n=4), DLCO up a mean 8.0% in 7 with impaired gas exchange, CT lung scores improved in 4 of 5; 12 of 12 completers entered a three-year extension (NCT06990529).",
+   "safety": "Genetic PID study: infections were the most common adverse event, all treatment-related events were Grade 1, two serious events were judged unrelated, and one patient with portal hypertension history stopped early for acute hepatitis. No new signals versus the APDS label.",
+   "evidenceGaps": "No randomized data; no CVID efficacy results yet; no FDA-agreed registrational endpoint; durability beyond 20 to 24 weeks unknown; effect on infections not tested.",
+   "nextCatalyst": "CVID Phase 2 topline, guided for November 2026 and still pending on 26 Nov.",
+   "competition": "No targeted therapy is approved for CVID immune dysregulation. Patients are on immunoglobulin replacement plus off-label rituximab, sirolimus or abatacept (CTLA4 deficiency); the off-label list is background knowledge. Leniolisib would be an add-on to immunoglobulin, not a replacement.",
+   "categoryName": "CVID and PID immune dysregulation (lymphoproliferation, ILD, cytopenias)",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Immunoglobulin replacement (Takeda, CSL Behring, Grifols), rituximab (off-label), sirolimus (off-label), abatacept (Bristol Myers Squibb, off-label in CTLA4 deficiency), none approved for immune dysregulation",
+   "risks": [
+    "Open-label data may not replicate in a controlled Phase 3",
+    "Heterogeneous CVID population makes endpoint choice and FDA agreement uncertain",
+    "Phase 3 cost and timing: launch not before about 2031",
+    "Funding depends on cash surviving the Ruconest outage"
+   ],
+   "sources": [
+    {
+     "name": "Phase II topline for genetic PIDs at ESID 2026 (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000045/pharmingpresentspositiveph.htm",
+     "date": "2026.10.14"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06897358",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06897358",
+     "date": "2026.09.18"
+    },
+    {
+     "name": "Pharming Q3 2026 revenue announcement (6-K; CVID timing, single Phase 3 plan)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000047/q3announcementpr.htm",
+     "date": "2026.10.22"
+    },
+    {
+     "name": "Pharming Q3 2026 results (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm",
+     "date": "2026.10.27"
+    },
+    {
+     "name": "ClinicalTrials.gov leniolisib studies",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=leniolisib&pageSize=20",
+     "date": "2026.11.26"
+    }
+   ]
+  },
+  {
+   "id": "napazimone-primary-mitochondrial-disease",
+   "drug": "napazimone",
+   "brand": "",
+   "codes": "KL1333",
+   "indication": "Adults with mtDNA-driven primary mitochondrial disease with chronic fatigue and myopathy",
+   "modality": "small molecule",
+   "target": "NAD+/NADH balance (NAD+ modulator)",
+   "mechanism": "Oral NAD+ modulator intended to restore cellular energy metabolism in patients with mitochondrial DNA defects.",
+   "stage": "Phase 3",
+   "stageDetail": "Pivotal randomized Phase 2 FALCON (NCT05650229, n=180) is enrolling: about 145 of 180 expected by year-end 2026, completion guided to H1 2027, topline about one year later (mid-2028); it passed a futility analysis on both primary endpoints. Open-label extension (NCT07514338) started June 2026.",
+   "designations": "US Fast Track for primary mitochondrial disease; Orphan Drug Designation in the US and EU (2025 Form 20-F).",
+   "rights": "Wholly owned by Pharming through the March 2025 acquisition of Abliva AB; Abliva holds an exclusive license from Yungjin Pharm to 34 granted patents (royalty terms not disclosed).",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned rare-disease guide of 60-70, set at 55 because the adult mitochondrial market needs a specialist-center salesforce and the drug is a chronic oral at modest price; Yungjin royalty terms are not disclosed and not deducted (unverified), so the margin could be lower.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Own estimate, no consensus found: about 40,000 eligible adults with mtDNA-driven disease and chronic fatigue in the US, EU5 and Japan (my assumption) x 15% treated x about $65K net a year is about $390M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 5,
+   "loeYear": 2038,
+   "loeBasis": "Unverified. The 20-F gives 50 owned and 34 licensed granted patents but no expiry dates; 2038 is my assumption, roughly 2030 launch plus 7-year US orphan exclusivity and a patent term extension.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 24,
+   "posBaseRatePct": 50,
+   "posRationale": "Base rate for Phase 3 to approval is about 50%. Set at 35% for the FALCON readout: the Phase 1b data were exploratory and small, both primary endpoints are patient-reported or performance based (PROMIS fatigue, 30-second sit-to-stand), mitochondrial disease trials fail often, but the interim futility analysis was passed and the program has Fast Track. Approval of 24% assumes about 70% approval after a positive pivotal result.",
+   "keyTrial": "FALCON (NCT05650229), randomized, parallel-group, quadruple-masked, placebo-controlled Phase 2, n=180 planned, 48 weeks; primary endpoints PROMIS Fatigue PMD t-score and change in 30-second sit-to-stand count. Allocation ratio and dosing schedule beyond twice daily were not verified.",
+   "efficacy": "No pivotal data. The Phase 1a/1b randomized study (Brain, Jan 2025) reported improvements in fatigue and in strength and endurance; the abstract gives no sample size or p-values.",
+   "safety": "Phase 1a/1b: well tolerated with dose-dependent gastrointestinal side effects. No clinical hold known.",
+   "evidenceGaps": "No controlled efficacy data; two co-primary endpoints; mtDNA subtype mix may blur the effect; FDA view on the fatigue endpoint not disclosed; ClinicalTrials.gov still shows an estimated primary completion of October 2027, which predates the slower enrollment.",
+   "nextCatalyst": "FALCON enrollment complete, H1 2027; topline about mid-2028 (at the end of the 18-month window).",
+   "competition": "No approved drug for primary mitochondrial disease broadly. Elamipretide (Stealth) is approved only for Barth syndrome, sonlicromanol (Khondrion) is in late-stage work in MELAS, and omaveloxolone and vatiquinone target Friedreich ataxia. Patients use supplements such as CoQ10 and idebenone. Competitor status comes from background knowledge and was not re-verified.",
+   "categoryName": "Primary mitochondrial disease (mtDNA-driven)",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Elamipretide (Stealth BioTherapeutics, Barth syndrome), sonlicromanol (Khondrion, MELAS), vatiquinone (PTC Therapeutics), omaveloxolone (Biogen, Friedreich ataxia), idebenone (off-label), CoQ10 (supplement)",
+   "risks": [
+    "Mitochondrial disease trials often miss on subjective endpoints",
+    "Topline lands about mid-2028, at the end of the 18-month window, and enrollment has already slipped",
+    "Heterogeneous mtDNA genotypes may dilute the effect",
+    "Requires about $100M more spend while Ruconest cash flow is in doubt"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT05650229 (FALCON)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05650229",
+     "date": "2026.06.26"
+    },
+    {
+     "name": "Brain 2025: Phase 1a/1b KL1333 (PubMed 39657714)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39657714",
+     "date": "2025.01.07"
+    },
+    {
+     "name": "Pharming Q3 2026 results (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm",
+     "date": "2026.10.27"
+    },
+    {
+     "name": "Pharming Q3 2026 revenue announcement (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000047/q3announcementpr.htm",
+     "date": "2026.10.22"
+    },
+    {
+     "name": "Pharming FY2025 results (6-K; original FALCON readout guidance late 2027)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000008/a2025q4pressrelease.htm",
+     "date": "2026.03.12"
+    },
+    {
+     "name": "2025 Annual Report on Form 20-F (designations, patents, Abliva, futility analysis)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/pharm-20251231.htm",
+     "date": "2026.04.02"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Pharming Q3 and 9M 2026 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm",
+   "date": "2026.10.27"
+  },
+  {
+   "name": "Pharming pauses Ruconest manufacturing (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000053/pharmingtemporarilypausesr.htm",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "Pharming Q3 2026 revenue above expectations (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000047/q3announcementpr.htm",
+   "date": "2026.10.22"
+  },
+  {
+   "name": "Pharming H1 2026 results (6-K; share count, options, LTIP, RSUs, convertible bond, FX)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000033/a2026hy1pressrelease.htm",
+   "date": "2026.07.30"
+  },
+  {
+   "name": "Pharming FY2025 results (6-K; financial calendar)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000008/a2025q4pressrelease.htm",
+   "date": "2026.03.12"
+  },
+  {
+   "name": "Pharming 2026 guidance and Investor Day (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000006/pharminggroupannounces2026.htm",
+   "date": "2026.02.03"
+  },
+  {
+   "name": "Pharming CEO transition (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000043/pharmingannouncesceotransi.htm",
+   "date": "2026.09.29"
+  },
+  {
+   "name": "2025 Annual Report on Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/pharm-20251231.htm",
+   "date": "2026.04.02"
+  },
+  {
+   "name": "Pharming corporate overview presentation, November 2026 (PDF; text could not be extracted)",
+   "url": "https://www.pharming.com/files/pharming-corporate-overview-november-2026-website.pdf",
+   "date": "2026.11.03"
+  },
+  {
+   "name": "SEC EDGAR 6-K filing list (latest 2026-11-25)",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1828316&type=6-K&dateb=&owner=include&count=20",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "stockanalysis.com PHAR statistics",
+   "url": "https://stockanalysis.com/stocks/phar/statistics/",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "stockanalysis.com PHAR forecast",
+   "url": "https://stockanalysis.com/stocks/phar/forecast/",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "finviz PHAR quote and news",
+   "url": "https://finviz.com/quote.ashx?t=PHAR",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "Stock Titan PHAR headlines",
+   "url": "https://www.stocktitan.net/news/PHAR/",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "ECB euro reference rate, USD (1.0935 on 25 Nov 2026)",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "Convertible bond terms (EUR 100M 4.5% due 2029)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831624000016/pharmingconvertiblebondref.htm",
+   "date": "2024.04.18"
+  }
+ ],
+ "researchNotes": "MODEL READ-OUT. My approximate replication of the model (not the harness run) puts pipeline rNPV at about $0.9B after my input changes (Joenja about $580M, Ruconest about $260M, CVID about $20M, napazimone about $35M), or about $980M of equity value and about $13 per diluted ADS, 30% above $10.05. The draft's $14.41 fell for three reasons: a slower Joenja ramp (8 years to peak instead of 6, because the S-curve put Joenja at about $180M of sales today against an actual $95M run-rate), a lower Joenja peak, and a later CVID launch. The share price was $13.22 before the 25 Nov news, so the model value is close to the pre-news price. The model has no term for the outage: each lost quarter of US Ruconest sales is about $70M to $90M of revenue and $30M to $40M of pre-tax profit, so a two-quarter outage costs roughly $1 per ADS after tax before any permanent patient loss. The analyst mean of $33.20 (4 analysts, mostly pre-news) is not used.\n\nCONFLICTS. Shares: stockanalysis.com shows 684.0M ordinary shares and a $811M market cap that does not reconcile with its own $10.05 price; the company's 707.8M at 30 Jun (10-Q equivalent not filed, 6-K/20-F filer) is used. Analyst targets: stockanalysis.com $33.20 (4 analysts) versus finviz $28.03 (2); stockanalysis.com used. LTM operating profit is $32.5M from company filings (FY2025 $25.8M less 9M 2025 $19.6M plus 9M 2026 $26.3M) versus $49.4M on stockanalysis.com; the company figure is more credible and still supports the profitable_commercial label, though the outage could erase profit. EUR/USD 1.0935 (25 Nov) used for the bond; 30 Sep was 1.1355.\n\nUNVERIFIED. FY2026 and later results dates (the company site lists no financial calendar; May 7 and July 30 dates come from the 2026 calendar in the FY2025 release); whether a preliminary revenue release was issued in January 2026 (not found; the 3 Feb 2026 release was guidance); Yungjin royalty terms and napazimone patent expiry (loeYear 2038 is an assumption); FALCON allocation ratio; the fill-finish manufacturer; the exact 30 Sep share count (about 708M inferred from share capital); option strikes; Ekterly competitors beyond Chiesi/KalVista and the mitochondrial competitor list (background knowledge). The November 2026 corporate presentation PDF could not be text-extracted, so any long-term Joenja or pipeline targets in it are not captured.\n\nDRAFT ERRORS FIXED. CRL was received 2026-01-30, not February; the draft's 'fiscal year preliminary release on 8 Jan' had no support; Q3 share capital rose $5k not $9k; diluted shares used 4.0M ADS when options, LTIP and RSUs total 4.28M; the burn if Ruconest stops is $55M to $70M a quarter (implied Q4 operating expenses are about $90M), not $45M to $50M; 'down 39% for the year' had no source and was dropped (52-week range is $9.11 to $21.34); the 84 new Ruconest enrollments figure was not in the sources and was removed; 'Phase 2 data support a Phase 3' overstated the CVID position because the CVID data are unreported; the verdict 'Mispriced on the evidence' relied on an unsourced claim that such outages usually resolve in months.\n\nLEFT OUT. Joenja ages 1 to 6 Phase 3 (folded into the APDS peak), the Joenja EU pediatric filing, Japan and Canada pediatric steps. FALCON topline (about mid-2028) is included as an estimated catalyst at the edge of the window; the program slipped from a late-2027 readout (February 2026 guidance) to about mid-2028. No financing found since 30 Sep 2026.",
+ "valueCase": {
+  "whyCheap": "The stock fell 24% on 2026-11-25, from $13.22 to $10.05, when Pharming paused Ruconest manufacturing after a failed media fill at its third-party fill-finish site; Ruconest is 80% of revenue, US supply lasts only to mid-December, and there is no restart date. Earlier pressure came from a $30M cut to 2026 revenue guidance in July, a February complete response letter on the pediatric label, the CEO's exit on 2026-09-29, oral HAE competition and the end of Ruconest patent and biologic exclusivity in 2026. The 52-week range is $9.11 to $21.34.",
+  "marketFears": [
+   "The Ruconest outage runs past mid-2027 and patients switch permanently to oral on-demand or prophylactic HAE drugs.",
+   "Lost Ruconest cash flow forces an equity raise at a low price; with no Ruconest sales the company would burn about $55M to $70M a quarter before cost cuts.",
+   "Leadership gap: interim co-CEOs handling a supply crisis, with no permanent CEO named.",
+   "Ruconest has no remaining patent or biologic exclusivity, and two specialty pharmacies were 77% of 2025 revenue."
+  ],
+  "closesGap": [
+   {
+    "event": "Leniolisib CVID Phase 2 topline (guided for November)",
+    "date": "2026-11-30"
+   },
+   {
+    "event": "Ruconest supply update: mid-December stock-out or announced restart",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "FDA decision on Joenja 13-27 kg pediatric sNDA",
+    "date": "2027-01-30"
+   },
+   {
+    "event": "2027 guidance sizing the outage",
+    "date": "2027-02-03"
+   },
+   {
+    "event": "FY2026 results",
+    "date": "2027-03-12"
+   },
+   {
+    "event": "Q1 2027 results: first full quarter under constrained Ruconest supply",
+    "date": "2027-05-07"
+   }
+  ],
+  "trapRisks": [
+   "The outage lasts long enough to shrink Ruconest below $200M a year, so the roughly $260M model value falls toward zero.",
+   "A forced equity raise of $75M to $100M at about $10 an ADS would issue 7.5M to 10M ADS (11% to 14% of basic shares).",
+   "Joenja ramps slower than modeled: the $230M peak needs about 2.4 times today's run-rate, and Q3 had a temporary international ordering benefit.",
+   "CVID Phase 3 and napazimone spend about $190M of cash on programs with a 20% to 24% chance of approval while the core cash engine is impaired.",
+   "The EUR 100M 2029 convertible needs repayment or refinancing if the share price stays below EUR 1.2271 (about $1.34 per ordinary share)."
+  ],
+  "financing": "Cash was $190.9M at 30 Sep 2026 and 9M operating cash flow was +$24.7M, so a short outage is covered. If Ruconest sales stopped entirely, I estimate a burn of $55M to $70M a quarter (Joenja revenue near $25M against implied Q4 operating expenses of about $90M, plus cost of sales and bond interest), about three quarters of cash before cost cuts. There are no loans, a EUR 100M 4.5% convertible due April 2029 and no announced raise; a $75M to $100M raise at $10.05 would add 7.5M to 10M ADS, 11% to 14% dilution.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "The price fell because Ruconest, 80% of revenue, has no restart date, and my roughly $13 per ADS model value (30% above the price) does not yet deduct the outage, which could cost about $1 per ADS or more. The model value matches the pre-news price of $13.22, so the discount is the market pricing a real supply problem."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Joenja (leniolisib) in APDS",
+  "reason": "Joenja is approved (FDA March 2023) on a randomized, double-blind trial (31 patients, lymph node index P=.0006) and is the only targeted therapy for APDS, with Pharming holding global rights and keeping about 55% of sales after a roughly 10% Novartis royalty; composition-of-matter protection runs to July 2036, or January 2037 with a pediatric extension. The weakness is size and concentration: peak sales are only about $230M (run-rate about $95M) in an ultra-rare disease, the second leg (CVID) is open-label single-arm Phase 2 with about 20% approval odds and no controlled proof, and the Ruconest cash engine (80% of revenue) lost patent and biologic exclusivity in 2026 and is now in a production pause with no restart date.",
+  "exclusivityThrough": "2037",
+  "threats": [
+   "Ruconest, 80% of revenue and the funder of Joenja and the pipeline, has no remaining patent or biologic exclusivity, a production pause with no restart date, and oral and prophylactic HAE drugs that can take patients permanently.",
+   "Joenja is a single ultra-rare-disease product whose growth is limited by slow diagnosis (136 US paid patients of 304 diagnosed); the $230M peak needs about 2.4 times today's run-rate and depends on a Novartis license, a roughly 10% royalty and third-party manufacturing.",
+   "The second leg rests on open-label single-arm data (CVID, genetic PID) that may not replicate in a controlled Phase 3 (launch not before about 2031), and funding that Phase 3 is at risk if the Ruconest outage forces dilution."
+  ],
+  "checked": true
+ },
+ "gapCase": {
+  "date": "2026-11-29",
+  "rank": 9,
+  "of": 12,
+  "ranks": {
+   "payoff": 12,
+   "timing": 3,
+   "regret": 9
+  },
+  "reasons": {
+   "payoff": "The Ruconest restart at 30% good ($5.4) versus 70% bad ($3.3) gives an expected $3.93, -61% on $10.05 (-67% on the $11.75 27 Nov close), as about $6.9 a share of uncharged overhead leaves even the good case far below the price.",
+   "timing": "The Ruconest restart question is answered soonest (by about 31 Mar 2027, settles most of the cause, no financing needed with $190.9M cash), but the date is the end of an estimated window, the good outcome is only 30% likely and the $6.9 of uncharged cost leaves even a good outcome at $5.4 against a $10.05 price.",
+   "regret": "If the Ruconest restart slips past mid-2027 (about 70% likely) the value is about $3.3 against $10.05 (about -67%), and even a timely restart gives only about $5.4 because about $6.9 a share of overhead goes uncharged."
+  },
+  "cause": "Pharming paused US Ruconest manufacturing (about 80% of revenue) after a failed media fill at a third-party fill-finish site, with US stock lasting only to mid-December and no restart date, so the cash engine behind Joenja and the pipeline may stay shut long enough for patients to move to oral HAE drugs.",
+  "causeType": "launch execution",
+  "structuralPart": "About $6.9 per diluted share, several times the gap that remains, and no dated event removes it (an adjustment for one-off impairments puts it nearer $5.8, and the true figure could be off by about $2 either way). The model charges drug-level margins (Ruconest 45%, Joenja 55%, about $187M a year on current sales) but not the rest of the cost base: only $32.5M of operating profit is left in the last twelve months. Of the roughly $155M difference, about $47M a year is development the model already charges, leaving about $107M a year of overhead and research that it does not charge. Actual R&D runs well above the modelled development charge, so much of this is discretionary spending that only a cut would remove. The Novartis royalty is already in the 55% margin and the EUR 100M convertible is already in net cash. Separately, the model has no term for the outage itself, about $0.5 per share per lost quarter.",
+  "valueAfterCosts": 6,
+  "valueAfterCostsBasis": "$12.89 - $6.90 = $5.99: uncharged overhead and research of about $107.5M a year ($187M margin contribution - $32.5M operating profit - $47M a year modelled development) x 0.75 after tax x 6.42 (ten-year annuity at 9%) = $518M, divided by 75.06M diluted shares; no deduction for dilution because a raise at $10 or more is above this value, and the Ruconest outage (expected cost roughly $2.1 on the odds in the events list, which would take it to about $3.9) is priced in the events, not here.",
+  "events": [
+   {
+    "event": "Leniolisib CVID with immune dysregulation Phase 2 topline (n=27, open-label, 24 weeks), guided for November 2026 and not reported as of 29 Nov",
+    "date": "2026-11-30",
+    "dateBasis": "company guidance",
+    "goodOutcome": "Spleen and lymph node reductions of about 25% or more in most of the 27 patients, benefit on lung or cytopenia measures, a clean safety profile, and a stated path to a single Phase 3. About a 30% chance it slips into December. Values are the model's swings of +$0.29 and -$0.54 applied to the $5.99 base.",
+    "probGoodPct": 60,
+    "valueIfGood": 6.3,
+    "valueIfBad": 5.4,
+    "settles": "little of it"
+   },
+   {
+    "event": "Ruconest US supply: fill-finish line requalified, production restarted and finished product released (first read is the mid-December supply update, which will most likely announce the stock-out, not a restart)",
+    "date": "2027-03-31",
+    "dateBasis": "estimate",
+    "goodOutcome": "Line requalified, production restarted and product released by 2027-03-31, so the US stock-out lasts under about 3.5 months from mid-December. The company gives no restart date, so 31 March is the end of the record's window, not a company date. Good value is the base less about $0.6 (1.2 lost quarters at about $0.5). Bad value is the base less 80% of the $3.37 Ruconest value if the restart slips past mid-2027 and patients switch.",
+    "probGoodPct": 30,
+    "valueIfGood": 5.4,
+    "valueIfBad": 3.3,
+    "settles": "most of it"
+   },
+   {
+    "event": "Q1 2027 results: first full quarter under constrained Ruconest supply",
+    "date": "2027-05-10",
+    "dateBasis": "estimate",
+    "goodOutcome": "Ruconest Q1 revenue above $60M, Joenja above $25M and cash above $150M together, showing patients stayed through the stock-out. This needs a restart by about early February plus fast release, and Joenja above $25M against $23.8M in Q3 (which had a temporary international ordering benefit), so the joint chance is about 20%. Good is the base less $0.4; bad (Ruconest under about $40M) is the base less about 65% of the Ruconest value.",
+    "probGoodPct": 20,
+    "valueIfGood": 5.6,
+    "valueIfBad": 3.8,
+    "settles": "part of it"
+   }
+  ],
+  "decisiveEvent": 1,
+  "financingBefore": "None needed before the restart answer (mid-December 2026 to 31 March 2027). Cash was $190.9M at 30 Sep 2026 and nine-month operating cash flow was +$24.7M. If Ruconest sales stopped entirely for about 3.5 months, the record's burn of $55M to $70M a quarter would use about $64M to $81M, leaving roughly $110M to $127M. There are no bank loans, the EUR 100M 4.5% convertible falls due April 2029, and no raise has been announced; management says any financing would come from the balance sheet and capital markets. A $75M to $100M raise becomes likely only if the restart slips past about Q2 2027, which at $11.75 would be 6.4M to 8.5M ADS (9% to 12% of basic shares), more at a lower price.",
+  "dilutionPct": 0,
+  "resolved12Pct": 35,
+  "resolved24Pct": 50,
+  "newsSince": "No company release since the 25 Nov 2026 Ruconest pause (the news page and the EDGAR 6-K list show it as newest); no restart date, financing, CEO appointment or CVID topline has been issued. Market news: on 27 Nov the stock rose 16.9% to $11.75 with no company news, which cuts the gap to the $12.89 model value from $2.84 to $1.14 (the price is now 8.8% below the model value, a 10% gap), and Canaccord cut its target to $31 from $41 that day (three-analyst average $35.67). Event dates are unchanged.",
+  "objection": "The model leaves about $107M a year of overhead and research uncharged (about $6.9 per share), which is several times the $1.14 gap left at $11.75, so even a restart by 31 March (only about 30% likely) lifts after-cost value to about $5.4 and cannot close it. The stock has also rebounded 17% on no news, and the good outcome is already assumed by sell-side targets of $31 or more.",
+  "sources": [
+   {
+    "name": "Pharming pauses Ruconest manufacturing (6-K, 2026-11-25)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000053/pharmingtemporarilypausesr.htm"
+   },
+   {
+    "name": "Pharming news page (newest release 2026-11-25)",
+    "url": "https://www.pharming.com/our-news"
+   },
+   {
+    "name": "Pharming Q3 2026 financial results (CVID timing, financing wording, revenue and cash)",
+    "url": "https://www.pharming.com/our-news/pharming-reports-third-quarter-2026-financial-results"
+   },
+   {
+    "name": "Pharming Q3 and 9M 2026 results 6-K (R&D, SG&A, tax, outlook)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm"
+   },
+   {
+    "name": "SEC EDGAR 6-K filing list for Pharming (latest filing 2026-11-25)",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1828316&type=6-K&dateb=&owner=include&count=20"
+   },
+   {
+    "name": "stockanalysis.com PHAR quote (27 Nov close $11.75)",
+    "url": "https://stockanalysis.com/stocks/phar/"
+   },
+   {
+    "name": "Finviz PHAR quote (27 Nov close $11.75, no clear catalyst)",
+    "url": "https://finviz.com/quote.ashx?t=PHAR"
+   },
+   {
+    "name": "TipRanks PHAR forecast (Canaccord target cut to $31 on 27 Nov)",
+    "url": "https://www.tipranks.com/stocks/phar/forecast"
+   }
+  ],
+  "_editorNote": "Fixed the analyst's overhead arithmetic ($154.5M less $47M is $107.5M, not $105M), which lowers value after costs from $6.2 to $6.0 and the event values with it. Took the more cautious odds (CVID 60%, restart 30%, Q1 2027 20%, resolved 35% and 50%), set the restart date to the 31 March window end, dropped the guidance event as a duplicate of the restart answer, and added the 27 Nov price rebound to $11.75 and the Canaccord target cut."
+ }
+}

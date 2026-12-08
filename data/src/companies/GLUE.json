@@ -1,0 +1,689 @@
+{
+ "ticker": "GLUE",
+ "name": "Monte Rosa Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Boston, Massachusetts",
+ "website": "https://www.monterosatx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR filing list (data.sec.gov submissions, checked 2026-12-07) shows, after the Q3 10-Q and results 8-K of 2026-11-05, only Schedule 13G/A filings (2026-11-16) and, on 2026-11-25, an 8-K and a 424B5 that replace the Jefferies at-the-market program with a new program of up to $100M through TD Cowen. StockTitan headlines run to 2026-12-07 (GEMINI-1 first patients enrolled). Novartis holds exclusive licences to MRT-6160 (2024) and to one preclinical immunology program plus options on two more (2025); Roche holds exclusive rights to targets chosen under a 2023 discovery agreement. No change-of-control terms were read in the 10-Q parts opened.",
+ "profile": "clinical_stage",
+ "oneLiner": "Monte Rosa develops molecular glue degraders: MRT-6160 (VAV1, licensed to Novartis, two Phase 2 trials running), MRT-8102 (NEK7, wholly owned, Phase 2 in gout started Dec 2026) and MRT-2359 (GSPT1, wholly owned, Phase 2 in prostate cancer), plus two Novartis and one Roche discovery collaborations.",
+ "whyOnList": "At $9.34 the $798M market cap on basic shares sits against $577.7M of cash at 30 Sep 2026 plus $87.5M of Novartis milestones earned and not yet confirmed received. Next 18 months: GEMINI-1 gout data (H2 2027), more Novartis Phase 2 starts that each can pay a milestone, and a 2027 MRT-2359 update; none of the three drugs has controlled efficacy data before mid-2028, so catalysts are trial starts and small signals.",
+ "therapeuticAreas": [
+  "Immunology",
+  "Inflammation and cardiovascular",
+  "Oncology"
+ ],
+ "market": {
+  "price": 9.34,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 798.1,
+  "sharesBasicM": 85.45,
+  "sharesDilutedM": 106.0,
+  "sharesNote": "Basic = 85,450,119 common shares (10-Q cover, as of 2026-10-30; 85,431,211 at 2026-09-30); price x basic = 9.34 x 85.450 = $798.1M. Pre-funded warrants: 16,372,266 outstanding at 2026-09-30 (10-Q Note 9; exercise price $0.0001, immediately exercisable, 5,641,658 exercised in 9M 2026), counted as shares; with them the count is 101.82M and the market cap at $9.34 would be $951.0M. Options: 15,867,747 outstanding at 2026-09-30 with a weighted-average strike of $9.22 and intrinsic value of $62.7M at the $11.93 close (10-Q option table; the prospectus supplement's $9.22 agrees). The $8.12 in the 10-Q is the average for the 9,780,979 exercisable options only ($45.9M intrinsic), not for all options. The 2,939,045 options granted in 2026 at $15.73 are out of the money; the other 12.93M options average about $7.74 (15.868 x 9.22 = 146.3 less 2.939 x 15.73 = 46.2, leaves 100.1 over 12.93M). Treasury method at $9.34: 12.93M x (1 - 7.74/9.34) = 2.2M net shares if all were in the money at one strike; the $62.7M intrinsic value at $11.93 implies an average strike nearer $7.1 for those options, which gives 3.1M; I use 3.0M (the strike spread is not disclosed). RSUs 1,171,416 (424B5), counted in full = 1.17M. Reserved but ungranted plan shares and ESPP shares excluded. No convertible notes or other warrants. Diluted = 85.450 + 16.372 + 3.0 + 1.17 = 106.0M. Financing since the quarter end: none completed. On 2026-11-25 the company ended its Jefferies at-the-market program and signed a new one with TD Cowen for up to $100M (8-K and 424B5; 3.0% commission; 10,548,523 shares at an assumed $9.48); no sales under it are disclosed, so no shares or cash are counted. A full $100M sold at $9.34 would add about 10.7M shares, about 10% of 106.0M. The January 2026 offering sold 13,000,000 shares at $24.00 plus pre-funded warrants for 1,375,000 shares, $345.0M gross.",
+  "cashUSDm": 577.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No debt. The balance sheet at 2026-09-30 shows no loan or note; the only borrowing-like liability is operating leases of $36.3M (Boston to 2032, Basel to 2027), which is not counted as debt. CASH: $577.7M = cash and equivalents $45.2M + marketable securities $532.5M (10-Q balance sheet); restricted cash of $4.9M is excluded (company total $582.6M). The two Novartis milestones are NOT in this figure: $50.0M for the Sjogren's Phase 2 start is on the balance sheet as a collaboration receivable (10-Q) and $37.5M for the psoriatic arthritis start is a subsequent event (10-Q Note 16). Neither the 10-Q, the 5 Nov results release, the 28 Oct milestone release (it says the company 'will receive' the $37.5M) nor any later filing or release (checked to 7 Dec 2026) confirms receipt, so both are carried in otherAssetsUSDm ($87.5M) as earned but unpaid and are not in cash or in the asset's milestonesUSDm.",
+  "quarterlyOpexUSDm": 56.3,
+  "runwayGuidance": "Q3 release and 10-Q: cash, cash equivalents and marketable securities 'support our cash runway into 2029'. 10-Q Note 1 says no substantial doubt (cash sufficient for at least 12 months). Q3 operating expenses were $56.3M (R&D $45.4M, G&A $10.9M), 9M 2026 $168.6M; Q3 revenue $54.4M (collaboration, incl. the $50M milestone). Cash fell $43.4M in Q3 before the milestones. On $577.7M and about $50M a quarter of cash use (after about $6M of stock compensation, before about $5M of interest income), cash covers about 11 quarters without milestones, or about 13 with the $87.5M, consistent with 'into 2029'.",
+  "ltmRevenueUSDm": 70.3,
+  "consensusPriceTargetUSD": 25.38,
+  "analystRatingSummary": "10 analysts (stockanalysis.com forecast page, updated 2026-12-02): 8 Strong Buy, 2 Buy, 0 Hold, 0 Sell; mean $25.38, median $26, range $15 to $37. Recent: Piper Sandler Buy $37 (2026-12-02), Wedbush Buy $27 and H.C. Wainwright Buy $25 (2026-12-01), Guggenheim Buy $28 and UBS Buy $19 (2026-11-30). Finviz (2026-12-07) shows 4 Buy, 3 Hold, 0 Sell on the same $25.38 mean; the two aggregators disagree on the rating split."
+ },
+ "otherAssetsUSDm": 117.5,
+ "otherAssetsNote": "(a) $87.5M of Novartis MRT-6160 milestones earned but not confirmed received: $50.0M (Sjogren's Phase 2 start, 10-Q receivable at 2026-09-30) plus $37.5M (psoriatic arthritis Phase 2 start, October 2026); carried at face value, Novartis being the payer; not in cash and not in the MRT-6160 milestonesUSDm. If a later filing shows receipt, move them to cash and set this line to $30M. (b) $30M for the two discovery agreements, my estimate: under the 2025 Novartis agreement the company is entitled to up to $60M of option-maintenance payments (10-Q Note 4), valued at about 50% likely to be paid (Novartis can let options lapse) and discounted, about $27M, rounded to $30M. The $120M upfront is already in cash; deferred revenue of $123.4M is not a cash liability and the research Monte Rosa performs under both deals is assumed covered by those upfronts. Preclinical milestones (up to $180M Novartis, up to $172M Roche), clinical and sales milestones (up to $5.4B Novartis, more than $2B Roche) and royalties are not valued (no program has reached the clinic). The 2023 Roche agreement ($50M upfront received; research to October 2028) has no payment due that I value. The earlier figure of $40M had no disclosed basis. Not valued: CDK2/CCNE1 and second NEK7 degrader (INDs guided for 2027).",
+ "thesis": {
+  "bull": [
+   "Two Novartis Phase 2 trials of MRT-6160 are already running and each first-patient visit paid a milestone ($50.0M Sjogren's, Aug 2026; $37.5M psoriatic arthritis, Oct 2026); a rheumatoid arthritis Phase 2 (NCT07951086) is registered to start 2027-01-26, so more initiation milestones are likely before any efficacy data, out of up to $2.1B in total milestones plus tiered royalties and a 30% US profit share.",
+   "Cash of $577.7M plus $87.5M of Novartis milestones earned and not yet confirmed received, against a $798M market cap (basic shares), no debt and runway guided into 2029, funds MRT-8102 and MRT-2359 Phase 2 data without a raise.",
+   "MRT-8102 Phase 1 (GFORCE-1, 108 subjects) cut median hsCRP by 85% with no serious adverse events (treatment-emergent events 33% vs 30% on placebo); Phase 2 in gout (GEMINI-1) enrolled its first patients on 2026-12-07 with initial data in H2 2027.",
+   "MRT-2359 plus enzalutamide gave a median radiographic progression-free survival of 8.5 months and PSA response in 5 of 6 heavily pretreated patients with androgen-receptor mutations; the company owns it worldwide and a Phase 2 with apalutamide (up to 25 patients) reads out in 2027.",
+   "Shares trade with a 37% short float (Finviz) after a fall from $25.77 to the $9 range; a Phase 2 start or a data update can move the stock quickly (it rose 11% on 2026-12-07 premarket after the GEMINI-1 news)."
+  ],
+  "bear": [
+   "None of the three drugs has controlled efficacy data in patients: MRT-6160 has Phase 1 degradation data only and its Phase 2 trials finish in 2028 to 2029, so value rests on Phase 2 odds; the first-in-class VAV1 mechanism is unproven for efficacy.",
+   "MRT-8102's cardiovascular case weakened on 2026-07-31 and 2026-11-07 when Novo Nordisk's IL-6 inhibitor ziltivekimab cut inflammation markers but not cardiovascular events (ZEUS, n=6,376, hazard ratio 0.99); biomarker reductions like the 85% hsCRP fall have not been shown to translate into outcomes. GEMINI-1 has no placebo or active control (two dose regimens, up to 60 patients).",
+   "Novartis economics on MRT-6160 are modest per dollar of sales: the US share is 30% of profit and loss with Phase 3 co-funding (or an opt-out into milestones and royalties) and ex-US is a royalty at an undisclosed rate; a launch is not before about 2033.",
+   "The company put a new $100M at-the-market program in place on the snapshot date, a sign it will sell stock into strength; 85.5M basic plus 16.4M pre-funded warrant shares can grow further, and the registry shows MRT-2359 efficacy rests on six patients.",
+   "Stock-sale and short-interest overhang: the 52-week range is $8.44 to $25.77 and the stock sits near the bottom of it."
+  ],
+  "keyDebate": "Is the roughly $130M that the market pays above cash and booked milestones for three Phase 2-stage programs and two discovery deals (MRT-6160 royalty and profit share, MRT-8102 in gout, hidradenitis and heart disease, MRT-2359 in prostate cancer) more or less than their probability-weighted value, given that none reads out efficacy before the second half of 2027 (GEMINI-1) and the Novartis trials finish in 2028 to 2029?"
+ },
+ "assets": [
+  {
+   "id": "mrt-6160-novartis-immunology",
+   "drug": "MRT-6160",
+   "brand": "none (not approved)",
+   "codes": "DDY391 (Novartis code)",
+   "indication": "Immune-mediated diseases: Sjogren's disease (Phase 2a/b NCT07737743), psoriatic arthritis (Phase 2a/b NCT07801495), rheumatoid arthritis (Phase 2 NCT07951086, not yet recruiting)",
+   "modality": "small molecule",
+   "target": "VAV1 degrader",
+   "mechanism": "Oral molecular glue degrader (small molecule)",
+   "stage": "Phase 2",
+   "stageDetail": "Novartis started the Sjogren's Phase 2a/b on 2026-08-24 (first patient visit triggered a $50M milestone, announced 2026-09-08) and the psoriatic arthritis Phase 2a/b on 2026-10-19 ($37.5M milestone, announced 2026-10-28); a rheumatoid arthritis Phase 2 is registered to start 2027-01-26 and a psoriatic arthritis extension study 2027-02-10 (ClinicalTrials.gov, 2026-12).",
+   "designations": "None found.",
+   "rights": "Novartis holds an exclusive worldwide licence (2024 agreement) and runs and pays for Phase 2. Monte Rosa received $150M upfront (Dec 2024) and has earned $87.5M of milestones so far ($50.0M and $37.5M, receipt not confirmed); it is eligible for up to $2.1B in development, regulatory and sales milestones in total (more than $1.5B of development and regulatory if multiple indications win approval in multiple territories; sales milestones on ex-US sales only) and tiered royalties on ex-US sales (rates not disclosed). In the US, Monte Rosa co-funds global development from Phase 3 and shares 30% of profits and losses, with defined rights to opt out before Phase 3 and take milestones and royalties on US sales instead (10-Q Note 4).",
+   "econType": "mixed",
+   "netMarginPct": 12,
+   "econNote": "From the 2024 Novartis terms (10-Q Note 4): (1) US: Monte Rosa shares 30% of US profits and losses and co-funds global development from Phase 3 (it may opt out before Phase 3 and take milestones and royalties on US sales instead); (2) outside the US: tiered royalties, rates not disclosed, plus sales milestones on ex-US sales only. Arithmetic, with two undisclosed inputs assumed: US 55% of worldwide sales x 45% Novartis product margin (large-pharma immunology) x 30% share = 7.4 points of worldwide sales; ex-US 45% x 12% blended royalty (the 2025 Novartis deal is 'high-single to low double-digit'; Roche 2023 is high single to low teens) = 5.4 points; total 12.8, set at 12 because the US share is a loss during launch and the royalty tiers may sit below 12% at lower sales. Replaces an earlier 12 that rested on a different rationale. Phase 3 co-funding and milestones are modelled in remainingDevCostUSDm and milestonesUSDm, not in the margin. Estimates: the royalty rates, the US margin and the sales split. MILESTONES: Remaining from the terms: headline up to $2.1B less $87.5M earned = about $2.0B, of which more than $1.5B development and regulatory only if several indications are approved in several territories, and sales milestones on ex-US sales only. Modelled $400M (estimate): about $250M of approval-linked milestones for the lead indications in the US, EU and Japan plus about $150M of first sales-threshold milestones at a $1.1B worldwide peak; the model pays half at launch and half at peak and weights them by approval odds. DEV COST: Phase 3 co-funding by Monte Rosa, share not disclosed (assumed to match the 30% US profit share): about 30% of an estimated $600M global cost for three Phase 3 programs = $180M (estimate; Novartis pays Phase 2). The opt-out before Phase 3 would remove this cost and the US share.",
+   "peakSalesUSDm": 1100,
+   "peakSalesBasis": "Own estimate; Novartis gives no guidance and no consensus was found. Worldwide end-market sales across three indications for a first-in-class oral drug launching after 2033: Sjogren's about $400M (ianalumab from Novartis and dazodalibep from Amgen reach the market first and no Sjogren's drug has sales yet to benchmark), psoriatic arthritis about $400M (the IL-17/23 class is large: Cosentyx sold $1,857M in Q3 2026 across all indications, and UCB's Bimzelx psoriatic arthritis and axial sales run about EUR 670M a year, so a 2033 oral entrant with no efficacy data at about 5% of a $8B or larger class), rheumatoid arthritis about $300M (a market of biosimilar adalimumab and generic JAK drugs, and Phase 2 there reads out only in 2028). First-analyst figure of $2.0B (about $700M, $800M and $500M) cut because each indication assumed a 2 to 3 times larger share than the closest oral first-in-class precedent supports. Other indications, which the 2024 agreement allows, are not counted. Cosentyx and Bimzelx figures are from the company releases and tracker class records, not re-opened; the share assumptions are mine.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.0,
+   "yearsToPeak": 6,
+   "loeYear": 2045.0,
+   "loeBasis": "10-K (filed 2026-03-17): earliest scheduled expiry of patents for the VAV1 program is 2042 before any patent term extension; I assume about 3 years of extension for a 2033 launch (unverified). Biologic-style exclusivity does not apply (small molecule).",
+   "remainingDevCostUSDm": 180,
+   "milestonesUSDm": 400,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 15,
+   "posRationale": "Base 15 (Phase 2 to approval; autoimmune Phase 1 to approval 11%). Up: Novartis chose to run two parallel Phase 2a/b trials plus a third and an extension, which signals commitment; Phase 1 gave sustained VAV1 degradation of more than 90% in T cells with no serious adverse effects. Down: no efficacy data in patients; VAV1 degradation is a new mechanism; Sjogren's and psoriatic arthritis Phase 2 results do not arrive before 2028 to 2029. Net: 12 for approval in at least one of the indications; next event (the first efficacy readout, after the window) 35.",
+   "keyTrial": "Sjogren's: NCT07737743, Phase 2a/b, randomized, double-blind, placebo-controlled, n=344 planned, up to 52 weeks of treatment, started 2026-08-24, primary completion 2029-02-19 (ClinicalTrials.gov). Psoriatic arthritis: NCT07801495, Phase 2a/b, randomized, double-blind, placebo-controlled, dose-ranging, n=220 planned, started 2026-10-19, primary completion 2028-12-13. Rheumatoid arthritis: NCT07951086, n=96, start 2027-01-26, primary completion 2028-05-18.",
+   "efficacy": "No efficacy data. Phase 1 (NCT06597799, healthy volunteers, n=108, completed 2025): sustained, dose-dependent VAV1 degradation of more than 90% in peripheral blood T cells after single and multiple doses, with suppression of inflammatory biomarkers (Novartis milestone release, 2026-10-28).",
+   "safety": "Phase 1: generally well tolerated, no serious adverse effects reported (company release); no patient safety data beyond that.",
+   "evidenceGaps": "No efficacy readout; primary endpoints, dose levels and the royalty tiers are not disclosed; whether Monte Rosa will opt out of the 30% US share before Phase 3 is not stated; patent term extension unverified. Phase 3 co-funding share and budgets, the royalty tiers and the sales split are not disclosed.",
+   "nextCatalyst": "Further Novartis Phase 2 starts (rheumatoid arthritis, registered start 2027-01-26); first efficacy readouts come after the window (rheumatoid arthritis primary completion 2028-05-18, psoriatic arthritis 2028-12-13, Sjogren's 2029-02-19).",
+   "competition": "In Sjogren's the first approvals are expected from ianalumab (Novartis, Phase 3 met its primary endpoint in 2025) and dazodalibep (Amgen), with telitacicept, nipocalimab and others behind. In psoriatic arthritis and rheumatoid arthritis the drug must displace IL-17, IL-23 and JAK drugs that already sell billions a year (Cosentyx $1,857M in Q3 2026). A once-daily pill with a new mechanism has convenience but no efficacy claim yet.",
+   "categoryId": null,
+   "categoryName": "Sjogren's disease and inflammatory arthritis: oral immunology",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Ianalumab (Novartis); dazodalibep (Amgen); telitacicept (RemeGen); nipocalimab (J&J); deucravacitinib (Bristol Myers Squibb); secukinumab/Cosentyx (Novartis); guselkumab/Tremfya (J&J); upadacitinib/Rinvoq (AbbVie)",
+   "risks": [
+    "Phase 2 efficacy in Sjogren's or psoriatic arthritis disappoints",
+    "Novartis deprioritises the drug or slows enrolment",
+    "A 30% US profit share and Phase 3 co-funding cost Monte Rosa cash before any profit"
+   ],
+   "sources": [
+    {
+     "name": "Monte Rosa Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-third-quarter-2026-financial-5xirqrlx2ncd.html",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526448568/glue-20260930.htm",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "Novartis MRT-6160 psoriatic arthritis milestone release",
+     "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-milestone-achievement-associated-rfxvwevmxjkb.html",
+     "date": "2026.10.28"
+    },
+    {
+     "name": "ClinicalTrials.gov DDY391 studies (NCT07737743, NCT07801495, NCT07951086, NCT07923773)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=DDY391",
+     "date": "2026.12.07"
+    },
+    {
+     "name": "Form 10-K for 2025 (patent terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526109360/glue-20251231.htm",
+     "date": "2026.03.17"
+    }
+   ]
+  },
+  {
+   "id": "mrt-8102-gout",
+   "drug": "MRT-8102",
+   "brand": "none (not approved)",
+   "codes": "MRT-8102",
+   "indication": "Gout: prevention of recurrent flares (GEMINI-1, Phase 2)",
+   "modality": "small molecule",
+   "target": "NEK7 degrader",
+   "mechanism": "Oral molecular glue degrader (small molecule)",
+   "stage": "Phase 2",
+   "stageDetail": "GEMINI-1 enrolled its first patients on 2026-12-07 (company release); initial data guided for H2 2027. GFORCE-1 Phase 1 (NCT07119125) completed with topline on 2026-10-01.",
+   "designations": "None found.",
+   "rights": "Monte Rosa owns MRT-8102 worldwide; no partner and no licensor royalty found in the 10-Q or 10-K parts opened.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned specialty and primary-care benchmark 40-55; set at 45 because a gout flare-prevention drug sold to rheumatologists and primary-care prescribers needs a large salesforce or a partner (a partner deal would cut the share kept but remove the cost). No royalty owed. Corporate G&A is not in the asset line.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Own estimate, no consensus. Flare prevention in recurrent gout is served by generic colchicine, NSAIDs and prednisone at a few hundred dollars a year, and no branded flare-prevention drug has meaningful sales (Ilaris carries a gout label but sells mainly in periodic-fever syndromes). The only high-priced gout drug, Krystexxa, sold $419M in Q3 2026 (Amgen, via aggregator; refractory gout, an infusion). Payers would require failure or intolerance of colchicine, so: about 1.5M US patients with recurrent flares on urate-lowering therapy (assumption) x 5% x about $4,000 = $300M, plus about a third ex-US = about $400M. Earlier $700M assumed 8% at $4,500; cut because colchicine is generic and a 60-patient, uncontrolled Phase 2 gives no efficacy edge to price against it.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2046.0,
+   "loeBasis": "10-K (filed 2026-03-17): earliest scheduled expiry of NEK7 program patents is 2044 before patent term adjustment or extension; I assume about 2 years of extension (unverified).",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 15,
+   "posRationale": "Base 15 (Phase 2 to approval across indications; autoimmune Phase 1 to approval 11%). Up: strong Phase 1 target engagement (NEK7 down 80-90%, hsCRP down 85% in 108 subjects) and clean short-term safety; gout flares are a concrete, countable endpoint. Down: no gout patient data; GEMINI-1 has no placebo or active comparator and up to 60 patients; a flare-prevention label would be judged against cheap generics and IL-1 blockers; the new mechanism has no approved precedent for NEK7. Net 8 for approval and 40 for a GEMINI-1 result that supports a Phase 3.",
+   "keyTrial": "GEMINI-1 (Phase 2): up to 60 patients with recurrent gout flares (including chronic kidney insufficiency) who start treatment during a qualifying acute flare; randomized to two regimens (40 mg loading for 7 days then 20 mg for 11 weeks, or 20 mg then 10 mg); endpoints are safety, pain on a visual analog scale at 72 hours and day 7, and new flares through week 12; no named comparator (company release 2026-12-07; no NCT number in the release and none found on ClinicalTrials.gov on 2026-12-07).",
+   "efficacy": "No gout patient data. GFORCE-1 Phase 1 (NCT07119125; 108 obese subjects with elevated cardiovascular risk; 5, 20 or 40 mg or placebo once daily for 4 weeks): median NEK7 reduced about 80-90% at all doses; hsCRP down 85%; IL-6 down 54%; calprotectin down 56%; SAA down 51%; fibrinogen down 28%; lipoprotein(a) down 24%; LDL cholesterol and triglycerides did not rise (company release 2026-10-01). Rabbit gout model: reduced joint swelling (no numbers).",
+   "safety": "GFORCE-1: no serious adverse events; treatment-emergent adverse events in 33% on MRT-8102 vs 30% on placebo; no signal of more infections over 4 weeks of dosing. Long-term toxicology studies are still in progress (10-Q and release).",
+   "evidenceGaps": "No data in gout patients, no placebo arm in GEMINI-1, no data beyond 4 weeks in humans; the NCT number, Phase 3 design and FDA feedback are not public; dose for Phase 3 not set.",
+   "nextCatalyst": "GEMINI-1 initial data, H2 2027 (company guidance).",
+   "competition": "Generic colchicine, NSAIDs and prednisone treat and prevent flares at very low cost; canakinumab (Ilaris, Novartis) blocks IL-1 beta by injection; other NLRP3 inhibitors from other companies are in development (no gout competitor named in company releases). Krystexxa ($419M in Q3 2026) serves refractory disease. MRT-8102 would be a daily pill aimed at recurrent-flare patients, so sales depend on beating cheap generics on flare rate and tolerability.",
+   "categoryId": null,
+   "categoryName": "Gout: flare prevention and NLRP3 inflammasome pathway",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Colchicine (generic); canakinumab/Ilaris (Novartis); pegloticase/Krystexxa (Amgen); allopurinol and febuxostat (generic); other NLRP3 inhibitors (various)",
+   "risks": [
+    "GEMINI-1 shows no clear drop in flares or cannot be read without a placebo arm",
+    "Long-term toxicology or safety findings delay later trials",
+    "Cheap generics cap price"
+   ],
+   "sources": [
+    {
+     "name": "Monte Rosa Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-third-quarter-2026-financial-5xirqrlx2ncd.html",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526448568/glue-20260930.htm",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "MRT-8102 GFORCE-1 Phase 1 results release",
+     "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-positive-results-for-mrt-8102-in-cwssxqilpsp8.html",
+     "date": "2026.10.01"
+    },
+    {
+     "name": "GEMINI-1 first patients enrolled release",
+     "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-first-patients-enrolled-in-gemini-6o23khwoppx3.html",
+     "date": "2026.12.07"
+    },
+    {
+     "name": "MRT-8102 ACR Convergence 2026 preclinical release",
+     "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-presents-preclinical-data-at-acr-convergence-c2fx9esu70ae.html",
+     "date": "2026.11.09"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07119125 (GFORCE-1)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07119125",
+     "date": "2026.12.07"
+    }
+   ]
+  },
+  {
+   "id": "mrt-8102-coronary-artery-disease",
+   "drug": "MRT-8102",
+   "brand": "none (not approved)",
+   "codes": "MRT-8102",
+   "indication": "Stable coronary artery disease with residual inflammation (GFORCE-2, Phase 2b, not started)",
+   "modality": "small molecule",
+   "target": "NEK7 degrader",
+   "mechanism": "Oral molecular glue degrader (small molecule)",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 GFORCE-1 complete (2026-10-01); GFORCE-2 Phase 2b (six-month dosing) guided to start H1 2027, design pending regulatory feedback and long-term toxicology.",
+   "designations": "None found.",
+   "rights": "Monte Rosa owns MRT-8102 worldwide; no partner or royalty found.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "Primary-care cardiovascular benchmark 40-55 for a wholly owned drug; set at 35 because a cardiovascular outcomes program of this size would almost certainly need a partner, and a partnered or co-promoted drug keeps well under a wholly owned share. No royalty owed.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Own estimate, no consensus. A label would need a cardiovascular outcomes trial. Low-dose colchicine (Lodoco, generic active ingredient) already holds a US cardiovascular-risk label at a low price and ziltivekimab (ZEUS, hazard ratio 0.99, n=6,376) failed on events in 2026. Assumed 2% of about 3M US patients with residual inflammation at about $5,000 a year = $300M, plus ex-US and growth = about $1,000M if outcomes were proven. Earlier $1,500M cut for the ZEUS result and the cheap colchicine alternative; at 3% approval odds the line is worth little either way.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2036.0,
+   "yearsToPeak": 7,
+   "loeYear": 2046.0,
+   "loeBasis": "10-K (filed 2026-03-17): earliest NEK7 patent expiry 2044 before extension; extension to 2046 assumed (unverified). With a 2036 launch only about 10 years of sales remain.",
+   "remainingDevCostUSDm": 600,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 3,
+   "posBaseRatePct": 5,
+   "posRationale": "Base 5 (cardiovascular Phase 1 to approval). Down: no coronary patient data; an outcomes trial of several thousand patients is needed; the nearest precedent (ziltivekimab, ZEUS) failed on cardiovascular events in 2026 despite cutting inflammation markers; the Phase 2b has not started and its design awaits FDA feedback. Up: a strong 85% hsCRP fall and reductions in other drivers of cardiovascular risk in 108 subjects. Net 3 for approval, 30 for a Phase 2b that justifies an outcomes trial.",
+   "keyTrial": "GFORCE-1 (NCT07119125), Phase 1, randomized, placebo-controlled, n=108 obese subjects with elevated cardiovascular risk, 5/20/40 mg once daily for 4 weeks. GFORCE-2 (Phase 2b, stable coronary artery disease with residual inflammation, six-month dosing) is not registered and not started.",
+   "efficacy": "GFORCE-1 medians: hsCRP -85%, IL-6 -54%, calprotectin -56%, S100A12 -46%, SAA -51%, fibrinogen -28%, lipoprotein(a) -24%; 94% of participants reached hsCRP below 2 mg/L at four weeks (424B5, citing the January 2026 interim data); these are biomarkers, not clinical outcomes.",
+   "safety": "No serious adverse events; treatment-emergent events 33% vs 30% on placebo over 4 weeks; long-term toxicology still running.",
+   "evidenceGaps": "No outcome data; GFORCE-2 design, size and endpoint are undisclosed; the cardiovascular outcomes trial, its cost and partner are undefined.",
+   "nextCatalyst": "GFORCE-2 Phase 2b start (H1 2027, guided); no efficacy readout inside the window.",
+   "competition": "Colchicine (Lodoco) is approved for cardiovascular risk reduction in the US; IL-6 programs from Novo Nordisk (ziltivekimab) failed in ZEUS and continue in heart failure and post-heart-attack trials reading in 1H 2027; statins, PCSK9 drugs and obicetrapib attack LDL cholesterol. A new inflammation drug must show event reduction on top of all of these.",
+   "categoryId": null,
+   "categoryName": "Atherosclerotic cardiovascular disease: anti-inflammatory therapies",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Colchicine/Lodoco (Agepha); ziltivekimab (Novo Nordisk); canakinumab/Ilaris (Novartis); clazakizumab (CSL Vifor); other NLRP3 inhibitors (various)",
+   "risks": [
+    "Outcomes trial too large or costly to fund without a partner",
+    "IL-6 and IL-1 precedents show biomarker falls may not lower events",
+    "Long-term toxicology limits dose or duration"
+   ],
+   "sources": [
+    {
+     "name": "Monte Rosa Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-third-quarter-2026-financial-5xirqrlx2ncd.html",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526448568/glue-20260930.htm",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "MRT-8102 GFORCE-1 Phase 1 results release",
+     "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-positive-results-for-mrt-8102-in-cwssxqilpsp8.html",
+     "date": "2026.10.01"
+    },
+    {
+     "name": "Monte Rosa 424B5 prospectus supplement (ATM)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526478478/d80522d424b5.htm",
+     "date": "2026.11.25"
+    },
+    {
+     "name": "HCPLive: ziltivekimab ZEUS full results",
+     "url": "https://www.hcplive.com/view/ziltivekimab-fails-to-reduce-cardiovascular-events-in-ascvd-and-ckd-zeus",
+     "date": "2026.11.07"
+    }
+   ]
+  },
+  {
+   "id": "mrt-8102-hidradenitis-suppurativa",
+   "drug": "MRT-8102",
+   "brand": "none (not approved)",
+   "codes": "MRT-8102",
+   "indication": "Moderate to severe hidradenitis suppurativa (GALAXY-1, Phase 2, not started)",
+   "modality": "small molecule",
+   "target": "NEK7 degrader",
+   "mechanism": "Oral molecular glue degrader (small molecule)",
+   "stage": "Phase 1",
+   "stageDetail": "No patient has been dosed in hidradenitis; GALAXY-1 Phase 2 guided to start H1 2027 (Q3 10-Q and release).",
+   "designations": "None found.",
+   "rights": "Monte Rosa owns MRT-8102 worldwide; no partner or royalty found.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Wholly owned specialty immunology benchmark 40-55; set at 40 because the salesforce would be shared with gout but dermatology access would need its own build. No royalty owed.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Own estimate, no consensus. Bimzelx alone earned about EUR 504M in hidradenitis in H1 2026 (UCB, via tracker class record); Humira and Cosentyx are approved and an oral JAK (povorcitinib) won EU approval on 16 Nov 2026. A 2033 oral NLRP3-pathway entrant with no patient data at about 1.5% of about 450,000 US patients at about $25,000 a year = about $170M US, about $300M worldwide. Earlier $600M assumed 2% and a larger ex-US multiple; the patient and price figures are assumptions.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.0,
+   "yearsToPeak": 6,
+   "loeYear": 2046.0,
+   "loeBasis": "10-K (filed 2026-03-17): earliest NEK7 patent expiry 2044 before extension; 2046 assumed (unverified).",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 25,
+   "posApprovalPct": 4,
+   "posBaseRatePct": 11,
+   "posRationale": "Base 11 (autoimmune Phase 1 to approval). Down: no patient data in hidradenitis, Phase 2 not started, no placebo-controlled efficacy for NEK7 degradation in any disease. Up: IL-1 pathway biology and the 85% hsCRP fall, and this line shares the Phase 1 safety package. Net 4 for approval and 25 for the Phase 2 reading positive (readout after the window).",
+   "keyTrial": "GALAXY-1, Phase 2 in moderate to severe hidradenitis suppurativa; design, size and endpoints not disclosed; not registered on ClinicalTrials.gov as of 2026-12-07.",
+   "efficacy": "No data in hidradenitis. See the gout and cardiovascular lines for Phase 1 biomarker data.",
+   "safety": "No serious adverse events in GFORCE-1 (4 weeks of dosing, 108 subjects); no longer-term data.",
+   "evidenceGaps": "Everything about the trial is undisclosed; no clinical efficacy in any inflammatory skin disease.",
+   "nextCatalyst": "GALAXY-1 Phase 2 start (H1 2027, guided).",
+   "competition": "Adalimumab, secukinumab/Cosentyx and bimekizumab are approved; several oral and injected programs are in Phase 2 and 3. MRT-8102 would have to show efficacy near these biologics to win use.",
+   "categoryId": null,
+   "categoryName": "Hidradenitis suppurativa",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Adalimumab/Humira (AbbVie); secukinumab/Cosentyx (Novartis); bimekizumab/Bimzelx (UCB); other oral programs (various)",
+   "risks": [
+    "Phase 2 not started and could slip",
+    "Efficacy bar set by approved biologics",
+    "NEK7 mechanism untested in hidradenitis"
+   ],
+   "sources": [
+    {
+     "name": "Monte Rosa Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-third-quarter-2026-financial-5xirqrlx2ncd.html",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526448568/glue-20260930.htm",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "MRT-8102 GFORCE-1 Phase 1 results release",
+     "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-positive-results-for-mrt-8102-in-cwssxqilpsp8.html",
+     "date": "2026.10.01"
+    }
+   ]
+  },
+  {
+   "id": "mrt-2359-ar-mutant-mcrpc",
+   "drug": "MRT-2359",
+   "brand": "none (not approved)",
+   "codes": "MRT-2359",
+   "indication": "Metastatic castration-resistant prostate cancer with androgen-receptor mutations, with enzalutamide (Phase 1/2 expansion) and with apalutamide (MODeFIRe-1, Phase 2)",
+   "modality": "small molecule",
+   "target": "GSPT1 degrader",
+   "mechanism": "Oral molecular glue degrader (small molecule)",
+   "stage": "Phase 2",
+   "stageDetail": "MODeFIRe-1 (NCT07745361) dosed its first patient in August 2026 (registry start 2026-08-18); the enzalutamide expansion (6 androgen-receptor-mutant patients, NCT05546268) is enrolled and was updated on 2026-11-30 (data cut 2026-11-16); the parent Phase 1/2 has registry primary completion 2026-12.",
+   "designations": "None found.",
+   "rights": "Monte Rosa holds worldwide rights; no partner (company release 2026-11-30). The company says the Phase 2 could support advancing toward registrational development, subject to regulatory discussions; funding or partnering plans beyond that are not stated.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned oncology benchmark 55-65; set at 55 because the prostate cancer salesforce is a small, concentrated urology and oncology group. No royalty owed.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "Own estimate, no consensus. The American Cancer Society estimates about 36,320 US prostate cancer deaths in 2026 (cancer.org key statistics), so metastatic castration-resistant disease reaches roughly 40,000 new US patients a year, not the 100,000 earlier assumed (my inference). About 15% with androgen-receptor ligand-binding-domain mutations (assumption, unsourced) = about 6,000; 30% share = 1,800 patients x about $80,000 for about 8 months at about $120,000 a year = about $145M US, about $250M worldwide. Pluvicto, Xtandi and Erleada are far larger but treat all mCRPC patients. Earlier $500M cut for the patient count.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 5,
+   "loeYear": 2043.0,
+   "loeBasis": "10-K (filed 2026-03-17): earliest scheduled expiry of GSPT1 program patents is 2040 before extension; I assume about 3 years of extension (unverified).",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 5,
+   "posRationale": "Base 5 (oncology Phase 1 to approval; about 10 for oncology Phase 2). Up: biomarker-selected subgroup, a response in 5 of 6 on PSA and in all 4 who had Pluvicto, no discontinuations for adverse events. Down: only 6 patients with measurable disease in the efficacy set, no randomized data, the control is another androgen-receptor drug that may itself explain the effect, a registrational study of several hundred patients is still needed, and the MODeFIRe-1 Phase 2 has up to 25 patients. Net 6 for approval and 35 for the 2027 MODeFIRe-1 update confirming the signal.",
+   "keyTrial": "MODeFIRe-1 (NCT07745361): Phase 2, single-arm signal-confirming study of MRT-2359 0.5 mg (21 days on, 7 off) with apalutamide, up to 25 patients with androgen-receptor-mutant mCRPC; endpoints PSA response, RECIST response, duration of response, rPFS, PSA progression-free survival, safety; primary completion 2027-10 (registry); may extend to patients without prior second-generation androgen-receptor inhibitor. Parent trial NCT05546268: Phase 1/2, n=174 planned across several tumor types, active not recruiting, primary completion 2026-12.",
+   "efficacy": "Enzalutamide combination, 6 patients with androgen-receptor mutations and measurable disease (data cut 2026-11-16; 0.5 mg or 0.75 mg, 21 days on and 7 off): median radiographic progression-free survival 8.5 months; disease control 6 of 6; 2 partial responses (1 confirmed); target lesions shrank 20% to 62%; PSA response in 5 of 6 (2 PSA90, 3 PSA50), including all 4 who had received Pluvicto. All had prior abiraterone; 4 of 6 prior second-generation androgen-receptor inhibitor; 5 of 6 prior taxane.",
+   "safety": "Most common drug-related events were fatigue, diarrhea, nausea and decreased appetite, all mild or moderate; no discontinuation for adverse events (company release 2026-11-30).",
+   "evidenceGaps": "Six patients, single-arm, no control for the added effect of MRT-2359 over the androgen-receptor drug; biomarker prevalence; durability beyond 8.5 months; registrational path undefined; whether the company funds Phase 3 or partners is not stated.",
+   "nextCatalyst": "MODeFIRe-1 data update, 2027 (company guidance; registry primary completion 2027-10).",
+   "competition": "Metastatic castration-resistant prostate cancer is treated with androgen-receptor inhibitors (enzalutamide, apalutamide), docetaxel and cabazitaxel, PARP inhibitors, Pluvicto and, in late development, capivasertib, opevesostat and mevrometostat plus enzalutamide. MRT-2359 targets a mutation subgroup after those drugs; efficacy would have to hold in a randomized trial to win a niche label.",
+   "categoryId": null,
+   "categoryName": "Metastatic castration-resistant prostate cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Enzalutamide/Xtandi (Astellas, Pfizer); apalutamide/Erleada (J&J); lutetium Lu 177 vipivotide tetraxetan/Pluvicto (Novartis); capivasertib (AstraZeneca); opevesostat (Merck); mevrometostat plus enzalutamide (Pfizer); olaparib/Lynparza (AstraZeneca); cabazitaxel/Jevtana (Sanofi)",
+   "risks": [
+    "The 6-patient signal does not hold in the 25-patient Phase 2",
+    "No partner and no funding plan for a registrational trial",
+    "Mutation-selected population limits sales"
+   ],
+   "sources": [
+    {
+     "name": "Monte Rosa Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-third-quarter-2026-financial-5xirqrlx2ncd.html",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526448568/glue-20260930.htm",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "MRT-2359 updated Phase 1/2 data release",
+     "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-updated-phase-1-2-data-showing-weinkpob80mw.html",
+     "date": "2026.11.30"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07745361 (MODeFIRe-1)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07745361",
+     "date": "2026.12.07"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05546268 (Phase 1/2)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05546268",
+     "date": "2026.12.07"
+    },
+    {
+     "name": "Form 10-K for 2025 (patent terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526109360/glue-20251231.htm",
+     "date": "2026.03.17"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-01-26",
+   "windowEnd": "2027-01-26",
+   "dateLabel": "26 Jan 2027 (registry start date)",
+   "certainty": "estimated",
+   "event": "Novartis starts the MRT-6160 (DDY391) rheumatoid arthritis Phase 2 (NCT07951086, n=96); a first-patient visit may trigger another initiation milestone (amount not disclosed; the company says more Phase 2 start milestones are possible)",
+   "assetId": "mrt-6160-novartis-immunology",
+   "type": "Partner milestone",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Trial starts on schedule and Monte Rosa announces a further milestone payment, adding to the $87.5M already earned.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07951086"
+  },
+  {
+   "date": "2027-03-16",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mar 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "FY2026 10-K and Q4 results: shows whether the $87.5M of Novartis milestones was collected and cash at 31 Dec 2026; any sales under the new $100M at-the-market program",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Cash and securities near $540M to $560M at year end with the milestones collected and no stock sold under the program.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1826457&type=10-K"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "GFORCE-2 Phase 2b of MRT-8102 in stable coronary artery disease with residual inflammation starts (design pending regulatory feedback)",
+   "assetId": "mrt-8102-coronary-artery-disease",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Start on time with a placebo-controlled design and a biomarker or event-based endpoint that a partner would accept.",
+   "sourceUrl": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-third-quarter-2026-financial-5xirqrlx2ncd.html"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "GALAXY-1 Phase 2 of MRT-8102 in moderate to severe hidradenitis suppurativa starts",
+   "assetId": "mrt-8102-hidradenitis-suppurativa",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "First patients dosed with a placebo-controlled design.",
+   "sourceUrl": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-third-quarter-2026-financial-5xirqrlx2ncd.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "CDK2 and CCNE1 molecular glue degrader IND submissions, and the second-generation NEK7 degrader IND (moved from 2026 to 2027 to prioritise MRT-8102 Phase 2 starts)",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "IND filings made in 2027 as guided, adding wholly owned preclinical-to-clinical programs.",
+   "sourceUrl": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-third-quarter-2026-financial-5xirqrlx2ncd.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "GEMINI-1 initial data: MRT-8102 in recurrent gout (up to 60 patients, two dose regimens, pain at 72 hours and day 7, flares through week 12)",
+   "assetId": "mrt-8102-gout",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "A clear fall in flare rate and pain at both doses with clean safety, enough for a Phase 2b or Phase 3 plan; with no placebo arm, an internal comparison to historical flare rates is the likely bar.",
+   "sourceUrl": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-first-patients-enrolled-in-gemini-6o23khwoppx3.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "MODeFIRe-1 data update: MRT-2359 plus apalutamide in androgen-receptor-mutant mCRPC (up to 25 patients; registry primary completion 2027-10)",
+   "assetId": "mrt-2359-ar-mutant-mcrpc",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "PSA response and rPFS in the 25-patient group at least as good as the 6-patient enzalutamide expansion (PSA response 5 of 6, rPFS 8.5 months), with a registrational plan or a partner announced.",
+   "sourceUrl": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-updated-phase-1-2-data-showing-weinkpob80mw.html"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526448568/glue-20260930.htm",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Monte Rosa Q3 2026 results press release",
+   "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-third-quarter-2026-financial-5xirqrlx2ncd.html",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "8-K: end of Jefferies at-the-market program, new TD Cowen sales agreement (up to $100M)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526478493/d69962d8k.htm",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "424B5 prospectus supplement (TD Cowen ATM; pre-funded warrants, options, RSUs, pipeline summary)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526478478/d80522d424b5.htm",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "Form 10-K for 2025 (patent terms, Roche and Novartis agreements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526109360/glue-20251231.htm",
+   "date": "2026.03.17"
+  },
+  {
+   "name": "EDGAR submissions index for CIK 1826457 (filing list)",
+   "url": "https://data.sec.gov/submissions/CIK0001826457.json",
+   "date": "2026.12.07"
+  },
+  {
+   "name": "MRT-8102 GFORCE-1 Phase 1 results release",
+   "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-positive-results-for-mrt-8102-in-cwssxqilpsp8.html",
+   "date": "2026.10.01"
+  },
+  {
+   "name": "GEMINI-1 first patients enrolled release",
+   "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-first-patients-enrolled-in-gemini-6o23khwoppx3.html",
+   "date": "2026.12.07"
+  },
+  {
+   "name": "MRT-8102 ACR Convergence 2026 preclinical release",
+   "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-presents-preclinical-data-at-acr-convergence-c2fx9esu70ae.html",
+   "date": "2026.11.09"
+  },
+  {
+   "name": "MRT-2359 updated Phase 1/2 data release",
+   "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-updated-phase-1-2-data-showing-weinkpob80mw.html",
+   "date": "2026.11.30"
+  },
+  {
+   "name": "MRT-6160 second Phase 2 milestone release",
+   "url": "https://www.stocktitan.net/news/GLUE/monte-rosa-therapeutics-announces-milestone-achievement-associated-rfxvwevmxjkb.html",
+   "date": "2026.10.28"
+  },
+  {
+   "name": "StockTitan GLUE headline list",
+   "url": "https://www.stocktitan.net/news/GLUE/",
+   "date": "2026.12.07"
+  },
+  {
+   "name": "StockAnalysis GLUE price history (close 2026-11-25 $9.34; 2026-09-30 $11.93)",
+   "url": "https://stockanalysis.com/stocks/glue/history/",
+   "date": "2026.12.04"
+  },
+  {
+   "name": "Finviz GLUE quote (52-week range $8.44 to $25.77, short float 37.2%)",
+   "url": "https://finviz.com/quote.ashx?t=GLUE",
+   "date": "2026.12.07"
+  },
+  {
+   "name": "StockAnalysis GLUE analyst forecast (10 analysts, mean $25.38)",
+   "url": "https://stockanalysis.com/stocks/glue/forecast/",
+   "date": "2026.12.02"
+  },
+  {
+   "name": "ClinicalTrials.gov DDY391 (MRT-6160) studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=DDY391",
+   "date": "2026.12.07"
+  },
+  {
+   "name": "ClinicalTrials.gov MRT-2359 studies (NCT07745361, NCT05546268)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=MRT-2359",
+   "date": "2026.12.07"
+  },
+  {
+   "name": "ClinicalTrials.gov MRT-8102 study (NCT07119125)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07119125",
+   "date": "2026.12.07"
+  },
+  {
+   "name": "Amgen Q3 2026 results (Krystexxa $419M), via StreetInsider",
+   "url": "https://www.streetinsider.com/PRNewswire/AMGEN+REPORTS+THIRD+QUARTER+2026+FINANCIAL+RESULTS/27281452.html",
+   "date": "2026.11"
+  },
+  {
+   "name": "HCPLive: ziltivekimab ZEUS full results",
+   "url": "https://www.hcplive.com/view/ziltivekimab-fails-to-reduce-cardiovascular-events-in-ascvd-and-ckd-zeus",
+   "date": "2026.11.07"
+  },
+  {
+   "name": "Novartis Q3 2026 results (Cosentyx $1,857M), via Indian Pharma Post",
+   "url": "https://www.indianpharmapost.com/news/novartis-raises-2026-profit-outlook-as-q3-sales-rise-4-22263",
+   "date": "2026.10"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION (pages opened 2026-12-07): 10-Q for 2026-09-30 (filed 2026-11-05; cover share count, balance sheet, income statement, Notes 1, 4, 9, 11 and 16, MD&A overview and liquidity, Novartis and Roche terms) read from the EDGAR primary document; 10-K for 2025 (patent expiry years by program, leases); 8-K and 424B5 of 2026-11-25 (new TD Cowen at-the-market program, pre-funded warrant, option and RSU counts); Q3 release; MRT-8102 GFORCE-1 release (2026-10-01), GEMINI-1 release (2026-12-07), ACR release (2026-11-09), MRT-2359 release (2026-11-30), MRT-6160 psoriatic arthritis milestone release (2026-10-28); ClinicalTrials.gov records for DDY391, MRT-2359, MRT-8102 and MRT-6160 Phase 1; StockAnalysis price history (25 Nov 2026 close $9.34, equal to the seed price) and forecast page; Finviz (52-week range $8.44 to $25.77, short float 37.2%, price $11.80 premarket 2026-12-07). Competitor figures: Krystexxa Q3 2026 $419M (Amgen, via a search-result excerpt of the release), Cosentyx Q3 2026 $1,857M (Novartis, via a news summary), ZEUS (HCPLive and Healio, 2026-11-07). Three web searches were used.\n\nNOT VERIFIED: (1) the royalty rates on MRT-6160 (the 2024 agreement says only 'tiered royalties' on ex-US sales) and the size of Monte Rosa's Phase 3 co-funding share; my 12% net margin, $150M development cost and $600M of milestones are estimates from the disclosed terms (up to $2.1B in total, of which $87.5M is earned). (2) Option strike distribution and the in-the-money count (net 2.2M shares is an estimate; 10-Q weighted-average strike $8.12 vs $9.22 in the 424B5 conflict; the 10-Q is used). (3) Whether the $50M and $37.5M milestones have been received in cash (the 10-Q shows the $50M as a receivable at 2026-09-30; both are counted in cash here). Also unverified: patent term extension years (all LOE years); market sizes and prices behind every peak sales figure (patients, share and price are my assumptions); competitor sales other than Krystexxa and Cosentyx; the 52-week low (Finviz $8.44 is the 2026-11-27 intraday low, after the snapshot date, so the low to 25 Nov may be about $8.48); post-25-Nov share sales under the new at-the-market program (none disclosed); NCT number for GEMINI-1 (not registered when checked); WebSearch was limited to 3 queries and no Ilaris gout sales or NLRP3 competitor list was found.\n\nWHERE THE SEED WAS WRONG OR INCOMPLETE: (1) Debt: the seed's $36M is the operating lease liability ($36.3M), not debt; debt is zero. (2) Cash: $578M at 2026-09-30 is right ($577.7M excluding restricted cash), but the seed omitted the two Novartis milestones that follow ($50M receivable at quarter end and $37.5M in October); I add both ($665.2M). The seed said the $50M milestone arrived in Q4 2026; it was earned in Q3 (Sjogren's Phase 2 start, Sept 2026) and the October milestone is $37.5M for the psoriatic arthritis trial. (3) Shares: 85.45M basic (10-Q cover 2026-10-30) is right, but 16,372,266 pre-funded warrants (exercise price $0.0001) were left out; with them the market cap at $9.34 is $951M, not $798M; diluted 105.2M. (4) MRT-6160 economics: not low-double-digit royalties only; the 2024 agreement gives Monte Rosa a 30% share of US profits and losses (with Phase 3 co-funding and a right to opt out before Phase 3) plus tiered ex-US royalties and ex-US sales milestones; milestones total up to $2.1B, not $250M; the seed's 2030 launch is too early because the Sjogren's, psoriatic arthritis and rheumatoid arthritis Phase 2 trials complete between 2028-05 and 2029-02 and a Phase 3 would follow (launch about 2033); peak cut from $3B to $2B and approval odds set at 15% (seed 20%). (5) MRT-8102: the seed's single $1.5B line split into gout (peak $700M, 10%), coronary artery disease (peak $1.5B, 3%) and hidradenitis (peak $600M, 4%); the seed launch of 2031 and 18% approval were too generous given no gout data, an uncontrolled Phase 2 (GEMINI-1, up to 60 patients, two doses, no placebo) and the ZEUS failure of an IL-6 drug in cardiovascular outcomes (2026-07-31 topline; NEJM and AHA 2026-11-07). GEMINI-1 has already begun (first patients 2026-12-07), earlier than the seed's Q4 2026 to Q1 2027 window implies. (6) MRT-2359 was missing from the seed's asset list; it is added as its own line (registry-listed in part B). (7) The seed's quarterly burn of $41M is below Q3 operating expenses of $56.3M (R&D $45.4M, G&A $10.9M); Q3 net income of $3.1M came from $54.4M of milestone revenue. (8) The seed's IND dates: CDK2, CCNE1 and the second NEK7 degrader INDs are now guided for 2027, not 2026. (9) The seed said Roche was not valued; it is valued only in otherAssetsUSDm ($40M with Novartis options).\n\nCONFLICTS: Analyst ratings: stockanalysis.com shows 8 Strong Buy and 2 Buy of 10; Finviz shows 4 Buy and 3 Hold; both show a $25.38 mean target. Average option strike: $8.12 (10-Q) vs $9.22 (424B5). Registry primary completion for the parent MRT-2359 Phase 1/2 (NCT05546268) is 2026-12 while the company reports the enzalutamide expansion complete and updated 2026-11-30; the company wording is used. StockTitan labels the 2026-11-25 424B5 'debt securities' on one page; the filing is an at-the-market common stock program.\n\nPROGRAMS AND ITEMS LEFT OUT: MRT-2359 in other tumours (small-cell lung, neuroendocrine, lymphoma; Phase 1/2 NCT05546268 is active, not recruiting, no value assigned); CDK2 and CCNE1 degraders (preclinical, INDs guided 2027); the second-generation NEK7 degrader; the first licensed 2025 Novartis program and two options (preclinical; valued only in otherAssetsUSDm); Roche targets (preclinical, research to October 2028); MRT-6160 US profit-share opt-out decision (before Phase 3, after the window). Not in catalysts: quarterly results, Novartis option decisions (undated), the MRT-6160 psoriatic arthritis extension study start (2027-02-10), primary completions of the Novartis trials (rheumatoid arthritis 2028-05-18, psoriatic arthritis 2028-12-13, Sjogren's 2029-02-19; data after 31 May 2028). Already happened and therefore not listed: GEMINI-1 first patients (2026-12-07), MRT-2359 enzalutamide expansion update (2026-11-30; guided 'by year-end 2026'), MRT-6160 milestone for psoriatic arthritis (2026-10-28).\n\nRUNWAY AND FINANCING: guidance 'into 2029'; cash $577.7M at quarter end, $665.2M with the two milestones; about 10 to 12 quarters at current spending. The company ended its Jefferies at-the-market program and opened a $100M TD Cowen program on 2026-11-25; it did not use the Jefferies program in 2026 (10-Q). A $100M sale at $9.34 would add about 10.7M shares (about 10% on 105.2M diluted). No going-concern language. Net tangible book value per share $5.81 (424B5).\n\nGAP VS MARKET: see MODEL CHECK. I did not tilt inputs toward the price or the $25.38 analyst target; the analyst target is far above model value because analysts appear to put higher odds and sales on MRT-6160 and MRT-8102 and more milestones; seed reviewers' view that EV is about $220M compares with about $286M here once pre-funded warrants are counted ($951M less $665M).\n\nMODEL CHECK (try_record run 2026-12-07, price $9.34, 52-week $25.77 / $8.44, build exit 0, no GLUE warnings): equity value $544M = $5.18 per diluted share (105.2M) against $9.34, a gap of -45%; discount rate 12%; the market pays $93M for the pipeline on basic shares (about $286M with pre-funded warrants counted) against about -$161M of summed line values plus $40M other assets in the model. Line values: MRT-6160 +$28M ($0.27/share), MRT-8102 gout -$60M, MRT-8102 coronary artery disease -$62M, MRT-8102 hidradenitis -$25M, MRT-2359 -$42M. The low-odds lines are negative because 3% to 10% approval odds multiply a distant, discounted payoff while Phase 3 development spend is weighted more heavily, the same rule that gives negative values to other companies' low-odds lines. Value is therefore close to cash ($665M, $6.32 per diluted share) plus a small positive from MRT-6160 and other assets, less the cost of advancing the wholly owned programs; the market price implies about $3.20 per share more than that. Corporate overhead beyond asset development cost is not in the lines.\n\nSECOND CHECK. CONFIRMED (pages opened 2026-12-07): basic 85,450,119 (10-Q cover, 30 Oct); pre-funded warrants 16,372,266 at $0.0001; RSUs 1,171,416; options 15,867,747; no debt (leases $36.3M); cash $45.2M + securities $532.5M = $577.7M; Q3 opex $56.3M; runway 'into 2029'; Novartis 2024 terms ($150M upfront, up to $2.1B milestones, tiered ex-US royalties, 30% US P&L share, Phase 3 co-funding, opt-out before Phase 3) and 2025 terms ($120M upfront, $60M option maintenance, $180M preclinical/option, $5.4B clinical-regulatory-sales, royalties high-single to low-double-digit); the 25 Nov $100M TD Cowen at-the-market program; close $9.34 on 25 Nov and 52-week range $8.44 to $25.77 (stockanalysis, Finviz). CHANGED: cashUSDm 665.2 to 577.7 (the $50M receivable and $37.5M October milestone are not cash; no release or filing to 7 Dec confirms receipt; the 28 Oct release says the company 'will receive' the $37.5M); otherAssetsUSDm 40 to 117.5 ($87.5M earned-unpaid milestones at face plus $30M for the Novartis option-maintenance payments, down from an unsupported $40M that included Roche milestones); they are not in MRT-6160 milestonesUSDm. sharesDilutedM 105.2 to 106.0: the first analyst read the 10-Q's $8.12 as the average strike of all options and called the 10-Q and prospectus in conflict; they agree at $9.22 for all 15.87M, and $8.12 is for the 9.78M exercisable options; treasury method now 3.0M net option shares (was 2.2M). MRT-6160: peak 2,000 to 1,100 (Sjogren's 400, psoriatic arthritis 400, rheumatoid arthritis 300; Sotyktu-type oral precedents and Bimzelx PsA about EUR 670M a year do not support larger shares); remainingDevCost 150 to 180 (30% of an estimated $600M global Phase 3 cost); milestonesUSDm 600 to 400 (about $2.0B remaining headline, but multi-indication, multi-territory and ex-US sales thresholds; estimate); netMargin kept at 12 with new arithmetic (7.4 US + 5.4 ex-US = 12.8); approval 15 to 12, next event 38 to 35. MRT-8102 gout peak 700 to 400, approval 10 to 8; coronary peak 1,500 to 1,000; hidradenitis 600 to 300. MRT-2359 peak 500 to 250 (about 40,000 new mCRPC patients a year, not 100,000; ACS: 36,320 prostate cancer deaths in 2026), approval 8 to 6. target and mechanism shortened to label lines. Added a March 2027 10-K catalyst. Model read-out moved from the draft inputs (not recomputed here) to $3.91 per diluted share, gap -58%, with $103M paid by the market for the pipeline; all five asset lines are negative because of low odds, late launches and full development cost (the same effect as in other low-odds records). REMAINS UNVERIFIED: whether Novartis has paid the $50M and $37.5M; the ex-US royalty rates, Monte Rosa's Phase 3 co-funding share and budget, and the sales-milestone thresholds; Novartis US margin and sales split; every patient count, price and share behind the peak sales figures; Cosentyx $1,857M and Bimzelx figures (from the first analyst and tracker records, not reopened); Krystexxa $419M (Amgen page returned 403); patent term extensions and loe years (2042 to 2044 expiries from the 10-K, extensions assumed); the strike distribution of options (3.0M net shares is an estimate); the 2,955,082 shares sold under the old Jefferies program; consensus rating split (aggregators disagree); the NCT number of GEMINI-1; the 8-K text of the 25 Nov filing was not re-read in full.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The stock fell from a 52-week high of $25.77 to $9.34 on 25 Nov 2026 (low $8.44) because none of the three drugs has controlled efficacy data in patients, the next readouts are 2027 single-arm or uncontrolled Phase 2 data (GEMINI-1 gout, MRT-2359) and Novartis trials that finish in 2028 to 2029, MRT-8102's heart-disease case was weakened by Novo Nordisk's ziltivekimab ZEUS miss, and a new $100M at-the-market program was signed on 25 Nov. Cash of $577.7M plus $87.5M of Novartis milestones booked and not yet confirmed received is $665.2M of a $798M market cap, so the market pays only $103M for the pipeline; the model's drug values are all negative because small approval odds are applied to distant, modest sales while Phase 3 spend is counted in full.",
+  "marketFears": [
+   "MRT-6160 has no efficacy data and Novartis keeps only 30% US profit and ex-US royalties for Monte Rosa, which co-funds Phase 3 or must give up the US share",
+   "GEMINI-1 has up to 60 patients, two doses and no placebo, so a good flare count may not persuade a Phase 3 sponsor against generic colchicine",
+   "Inflammation-lowering drugs have not shown fewer heart events (ZEUS, hazard ratio 0.99), which undercuts MRT-8102's largest market",
+   "MRT-2359 rests on 6 patients in one combination and a niche of mutation-positive prostate cancer",
+   "A $100M at-the-market program, 16.4M pre-funded warrants and 37% short float point to selling pressure"
+  ],
+  "closesGap": [
+   {
+    "event": "Novartis starts the MRT-6160 rheumatoid arthritis Phase 2 (registry start 26 Jan 2027); may pay another milestone",
+    "date": "2027-01-26"
+   },
+   {
+    "event": "GFORCE-2 (coronary disease) and GALAXY-1 (hidradenitis) Phase 2 starts (guided H1 2027)",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "FY2026 10-K: confirms collection of the $87.5M and year-end cash",
+    "date": "2027-03-16"
+   },
+   {
+    "event": "GEMINI-1 gout initial data (guided H2 2027)",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "MODeFIRe-1 data update, MRT-2359 plus apalutamide (guided 2027; registry completion Oct 2027)",
+    "date": "2027-10-01"
+   }
+  ],
+  "trapRisks": [
+   "A full $100M sale at $9.34 would add about 10.7M shares, about 10% of 106.0M diluted shares, and a miss on GEMINI-1 would force a raise at a lower price",
+   "Cash is spent on Phase 2b and Phase 2 starts, two INDs in 2027 and the Phase 3 co-funding of MRT-6160 before any partner pays for it",
+   "MRT-6160 peak sales of $1.1B and the 12% blended share rest on undisclosed royalty rates and a 2033 launch; Novartis may slow or drop the program",
+   "The $87.5M of milestones is counted as earned but not confirmed received; if it was not paid or is disputed, other assets fall by that amount",
+   "Value above cash needs MRT-8102 to beat cheap generics and MRT-2359 to hold up in more than 6 patients"
+  ],
+  "financing": "Cash, equivalents and marketable securities were $577.7M at 30 Sep 2026 with no debt (leases of $36.3M excluded); a further $87.5M of Novartis milestones was earned but receipt is not confirmed. Q3 operating expenses were $56.3M (about $50M of cash use a quarter after stock compensation), which is about 11 quarters of cash, 13 with the milestones; management guides runway into 2029. No going-concern language. The next raise is not needed before 2028 data, but the new TD Cowen at-the-market program allows up to $100M (about 10.7M shares at $9.34, about 10% of diluted shares); none is reported sold. There are 16.37M pre-funded warrants outstanding.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $415M, or $3.91 per diluted share (106M shares), against a $9.34 price, a gap of -58% (price above value). The market pays $103M for the pipeline above cash and booked milestones (basic-share market cap $798M); the model values every drug below zero (MRT-6160 -$24M, MRT-8102 gout -$91M, MRT-2359 -$65M, coronary disease -$67M, hidradenitis -$33M) because of 3% to 12% approval odds, 2031 to 2036 launches and full Phase 2 and 3 spend. The stock is a bet on cash plus Novartis milestones, with about $6.56 per diluted share of cash and booked milestones against $9.34."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "MRT-6160 (VAV1 degrader, licensed to Novartis)",
+  "reason": "No drug in the pipeline has controlled efficacy data in patients: MRT-6160 has only healthy-volunteer Phase 1 data, MRT-8102 has Phase 1 biomarker data with an uncontrolled Phase 2 in gout, and MRT-2359 rests on six patients. Novartis holds MRT-6160 and Monte Rosa keeps about a 30% US profit share plus ex-US royalties, with patents running to 2042 before any extension (about 2045 assumed, unverified).",
+  "exclusivityThrough": "2045",
+  "threats": [
+   "Phase 2 efficacy in Sjogren's or psoriatic arthritis disappoints, or Novartis deprioritises the drug, when results arrive in 2028 to 2029",
+   "Biomarker gains for MRT-8102 may not turn into clinical benefit, as ziltivekimab's 2026 failure on cardiovascular events showed, and cheap generics such as colchicine cap gout pricing",
+   "Ianalumab and dazodalibep reach Sjogren's first, and IL-17, IL-23 and JAK drugs already dominate psoriatic and rheumatoid arthritis; Phase 3 co-funding and new share sales dilute value"
+  ],
+  "checked": true
+ },
+ "pipelinePromise": {
+  "date": "2026-12-07",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "mrt-6160-novartis-immunology",
+  "drug": "MRT-6160",
+  "indication": "Immune-mediated diseases, starting with Sjogren's disease (partnered with Novartis)",
+  "evidence": "There is no controlled efficacy evidence in patients. The only human data are a Phase 1 in 108 healthy volunteers showing more than 90% VAV1 degradation in T cells with no serious adverse effects; the Sjogren's Phase 2a/b (NCT07737743, randomized, placebo-controlled, 344 planned) began on 2026-08-24.",
+  "vsStandard": "No head-to-head or efficacy comparison is possible yet. Ianalumab (Novartis, Phase 3 met its primary endpoint in 2025) and dazodalibep (Amgen) are expected to reach Sjogren's patients first; MRT-6160 would offer an oral once-daily pill.",
+  "mechanism": "Neither an approved drug nor human genetics in the record validates this approach in Sjogren's disease, so it is not yet validated there.",
+  "path": "Phase 2a/b is running under Novartis, with primary completion estimated 2029-02-19; no regulatory designations, no pivotal design and no agreement with a regulator are on record.",
+  "risk": "Phase 2 shows no clear effect in Sjogren's or psoriatic arthritis, or Novartis slows or drops the programme.",
+  "provesIt": {
+   "event": "Primary completion of the Sjogren's Phase 2a/b (NCT07737743), the first controlled efficacy readout in the lead indication; a rheumatoid arthritis Phase 2 (primary completion 2028-05-18) reads out earlier.",
+   "date": "2029-02-19"
+  },
+  "_checkNote": "Grades kept (Unproven; Early signal). Reworded the mechanism field to a plain validation statement, marked the 2045 exclusivity as an unverified assumption, and set provesIt to the Sjogren's primary completion (2029-02-19) as an object."
+ }
+}

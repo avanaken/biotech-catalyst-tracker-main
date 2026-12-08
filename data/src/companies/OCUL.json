@@ -1,0 +1,769 @@
+{
+ "ticker": "OCUL",
+ "name": "Ocular Therapeutix Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Bedford, Massachusetts",
+ "website": "https://ocutx.com",
+ "status": "independent",
+ "statusNote": "No announced deal. Press reports on 15 Jan 2026 (La Lettre, relayed by Benzinga) said Sanofi offered $16 per share in Sept 2025, which the board rejected, and was preparing a higher bid. Neither company confirmed the reports in the coverage opened, and I found no mention in the Q3 2026 10-Q or the 8-K list through 9 Nov 2026. The stock trades on Nasdaq.",
+ "profile": "commercial_stage",
+ "oneLiner": "Ocular Therapeutix is a Bedford, Massachusetts retina company that sells the DEXTENZA steroid eye insert and plans to file AXPAXLI, a six-month axitinib implant, for wet age-related macular degeneration in Q4 2026.",
+ "whyOnList": "The catalyst case is the AXPAXLI new drug application (NDA) due in Q4 2026, FDA acceptance in Q1 2027, a decision we estimate for Q4 2027, and the SOL-R non-inferiority readout in 1Q 2028. It screens cheap because shares fell 52% in a year: SOL-1 beat aflibercept by less than investors wanted, SOL-R topline was pushed a year to 1Q 2028 (announced 17 Jun 2026), and Kodiak's positive Phase 3 DAYBREAK result on 28 Sep 2026 cut the stock 22%. At $6.10 the market implies roughly a 47% chance of approval for AXPAXLI in wet AMD, against our 72%.",
+ "therapeuticAreas": [
+  "Ophthalmology",
+  "Retina"
+ ],
+ "market": {
+  "price": 6.1,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1342.1,
+  "sharesBasicM": 220.02,
+  "sharesDilutedM": 233.2,
+  "sharesNote": "Basic is 220,022,840 common shares at 6 Nov 2026 (10-Q cover); 6.1 x 220.02 = 1,342.1. Diluted adds 5.82M pre-funded warrants (5,818,592 at 30 Sep 2026, exercise $0.001, verified in the 10-Q), an estimated 4.77M restricted stock units (RSUs) and an estimated 2.6M net shares from in-the-money options. The option and RSU totals and the average strike are not in the 10-Q text I could read, so they are unverified estimates carried from the draft (treasury method; 2026 grants were struck at $9.50-$11.12 and are out of the money at $6.10). The 1.5M performance stock units and 2.75M performance options with $15-$30 price hurdles are excluded. No convertible notes. No financing is listed in company releases from 30 Sep to 24 Nov 2026, so cash is the quarter-end balance.",
+  "cashUSDm": 530.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 82.5,
+  "debtNote": "Barings term loan, principal $82.474M (carrying $73.5M), due 2029, interest SOFR (1.50% floor) plus 6.75%, minimum liquidity covenant $20M. Not included: the $9.5M derivative liability for the 3.5% Barings royalty fee on DEXTENZA net sales (its cost is netted in the DEXTENZA margin). There are no convertible notes, so nothing is in the diluted count for notes. No going-concern language in the 10-Q.",
+  "quarterlyOpexUSDm": 110.7,
+  "runwayGuidance": "Cash funds planned operating expenses, debt service and capital expenditure into 2028, but excludes the full cost of scaling manufacturing if AXPAXLI is approved (Q3 2026 release, 9 Nov 2026).",
+  "ltmRevenueUSDm": 50.4,
+  "consensusPriceTargetUSD": 25.73,
+  "analystRatingSummary": "12 analysts: 8 Strong Buy, 4 Buy, 0 Hold; mean target $25.73, median $28, range $14-$34 per stockanalysis.com, Nov 2026 (finviz shows 13 Buy, 1 Hold, mean $26.38)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None valued. OTX-TIC (travoprost intracameral implant for glaucoma) finished a Phase 2 trial and the company is evaluating next steps. The AffaMed license (Oct 2020) covers DEXTENZA and OTX-TIC in China, Taiwan, Hong Kong, Macau, South Korea and ASEAN, with up to $91M in aggregate milestone and support payments (about $4M received through 2023) and tiered royalties from the low teens to the low twenties percent (FY2025 10-K). The remaining payments depend on AffaMed events and are not valued here.",
+ "thesis": {
+  "bull": [
+   "FDA agreed in a May 2026 Type C meeting, and the company says a Sept 2026 pre-NDA meeting confirmed, that it will review the NDA on SOL-1 (a Special Protocol Assessment trial that beat aflibercept 74.1% vs 55.8% at Week 36, p=0.0006) plus interim SOL-R safety, without SOL-R efficacy.",
+   "A 505(b)(2) filing for an already-approved molecule (axitinib) could cut review by up to 60 days per the company, so approval in Q4 2027 is feasible; management guides a potential 2027 launch, and we assume early 2028.",
+   "Competitors are stumbling: EyePoint's Duravyu missed non-inferiority in both Phase 3 trials (Aug and Oct 2026) and EyePoint is ending those trials early, leaving AXPAXLI as the only tyrosine kinase inhibitor (TKI) near approval in wet AMD.",
+   "Net cash of about $448M is 33% of the market cap, and at $6.10 the market implies roughly a 47% approval chance for the main asset against our 72%.",
+   "A takeover bid is possible: Sanofi reportedly offered $16 per share in Sept 2025 (unconfirmed press report), well above the current price."
+  ],
+  "bear": [
+   "The SOL-1 effect was smaller than investors hoped: the control arm did better than expected, vitreous floaters ran 12.4% vs 1.2% and cataract 7.1% vs 2.9%, and about 28% of AXPAXLI patients had early persistent fluid (post-hoc).",
+   "FDA may want more than one pivotal trial or more safety exposure: SOL-1 has only 170 AXPAXLI patients against an FDA requirement of at least 300, and the plan relies on an unmasked interim SOL-R safety look. The company flags that FDA may not accept a single pivotal trial or the 505(b)(2) route.",
+   "SOL-R topline slipped from 1Q 2027 to 1Q 2028 (announced 17 Jun 2026) and on 9 Nov 2026 the primary endpoint moved from Week 56 to Week 40; the head-to-head non-inferiority data physicians want arrive after launch.",
+   "Kodiak plans to file Zenkuda in Q4 2026 for wet AMD, diabetic retinopathy and retinal vein occlusion, with 54% of wet AMD patients at a six-month interval and 0% intraocular inflammation; Eylea HD (US sales $699M in Q3 2026) and Vabysmo are entrenched.",
+   "Cash of $530.6M burns about $68M a quarter and rising; manufacturing is a single site that must be converted to commercial scale; a large equity raise around approval is likely, at a price that may be near today's."
+  ],
+  "keyDebate": "Will the FDA approve AXPAXLI on one 170-patient pivotal trial plus interim safety, and will retina specialists use a six-month implant with a visible floater rate once SOL-R reports in 1Q 2028?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-04",
+   "windowEnd": "2026-12-06",
+   "dateLabel": "3-6 Dec 2026",
+   "certainty": "fixed",
+   "event": "Company presentations at Eyenovate (3 Dec) and FLORetina (3-6 Dec), Florence: SOL-1 early fluid control and durability, SOL-1 insights, and a HELIOS diabetic retinopathy program update. The release lists titles only, not new data.",
+   "assetId": "axpaxli-wet-amd",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "No new safety signal and consistent Week 52 durability; floater and inflammation rates in line with the 12.4% floater rate already reported.",
+   "sourceUrl": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-to-participate-in-december-scientific-r8wj5umpofgy.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "AXPAXLI NDA submission in wet AMD under the 505(b)(2) pathway (reported on track on 9 Nov 2026; not announced as of 28 Nov 2026)",
+   "assetId": "axpaxli-wet-amd",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Submission announced by 31 Dec 2026 on SOL-1 Week 52 plus interim SOL-R safety, with a repeat-dosing claim; slippage into 2027 would hurt.",
+   "sourceUrl": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-reports-third-quarter-2026-financial-results-c991p0sx5ftv.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "SOL-R interim Week 52 safety analysis, to bring total AXPAXLI exposure above 300 patients for the NDA",
+   "assetId": "axpaxli-wet-amd",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "No excess intraocular inflammation, retinal vasculitis or vascular events across the combined safety set; the company may disclose the result only inside the NDA announcement.",
+   "sourceUrl": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-reports-third-quarter-2026-financial-results-c991p0sx5ftv.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Competitor: Kodiak Sciences plans to submit a Zenkuda application for wet AMD, diabetic retinopathy and retinal vein occlusion",
+   "assetId": "axpaxli-wet-amd",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "For OCUL, a Kodiak filing on schedule confirms a rival six-month option on a similar timeline; a delay would help OCUL.",
+   "sourceUrl": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-10",
+   "dateLabel": "Feb-Mar 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results: NDA status, DEXTENZA run-rate, cash and 2027 spend",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "NDA confirmed submitted, DEXTENZA revenue steady at or above $13M a quarter, and cash burn near $70-80M a quarter. Last year's report came on 5 Feb 2026; the date is an inference.",
+   "sourceUrl": "https://finviz.com/news/301002/ocular-therapeutix-reports-fourth-quarter-and-full-year-2025-financial-results-and-business-highlights"
+  },
+  {
+   "date": "2027-02-20",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Feb-Mar 2027",
+   "certainty": "estimated",
+   "event": "FDA accepts AXPAXLI NDA for filing and sets the review goal date (about 60-74 days after submission)",
+   "assetId": "axpaxli-wet-amd",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "Acceptance without a refuse-to-file letter, a standard review goal date in 2027, and no advisory committee planned.",
+   "sourceUrl": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-announces-positive-pre-nda-meeting-with-u-s-wa67c5nmlksi.html"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "certainty": "guided",
+   "event": "Competitor: 4D Molecular Therapeutics 4FRONT-1 Phase 3 topline for 4D-150 gene therapy in wet AMD",
+   "assetId": "axpaxli-wet-amd",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "For OCUL, a 4D-150 miss or a weak reduction in injection burden helps; a clean non-inferiority win for a one-time therapy is a new long-term threat. posPct is our estimate that 4D-150 meets its primary endpoint.",
+   "sourceUrl": "https://www.stocktitan.net/news/FDMT/"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "Competitor: 4D Molecular Therapeutics 4FRONT-2 Phase 3 topline for 4D-150 in wet AMD",
+   "assetId": "axpaxli-wet-amd",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Same read-across as 4FRONT-1; posPct is our estimate that 4D-150 meets its primary endpoint.",
+   "sourceUrl": "https://www.stocktitan.net/news/FDMT/"
+  },
+  {
+   "date": "2027-10-25",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 2027 (est.)",
+   "certainty": "estimated",
+   "event": "FDA decision on AXPAXLI in wet AMD (our estimate: 10-month standard review of a non-new-molecular-entity NDA submitted in Dec 2026; no goal date announced)",
+   "assetId": "axpaxli-wet-amd",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 72,
+   "winLooksLike": "Approval with a label covering repeat dosing and no boxed warning or narrow restriction to aflibercept-responsive patients.",
+   "sourceUrl": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-announces-positive-pre-nda-meeting-with-u-s-wa67c5nmlksi.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027-Q1 2028 (est.)",
+   "certainty": "estimated",
+   "event": "Equity raise to fund launch and commercial-scale manufacturing (cash runs into 2028 only before these costs)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A raise after approval, priced at or above $9 and sized under $400M; a raise before approval near $6 would be dilutive by about 25-30%.",
+   "sourceUrl": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-reports-third-quarter-2026-financial-results-c991p0sx5ftv.html"
+  },
+  {
+   "date": "2028-01-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028 (est.)",
+   "certainty": "estimated",
+   "event": "US commercial launch of AXPAXLI in wet AMD, if approved in Q4 2027 (management still describes a potential 2027 launch)",
+   "assetId": "axpaxli-wet-amd",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 72,
+   "winLooksLike": "Product available within a quarter of approval, with an early J-code or reimbursement path clear and buy-and-bill pricing at or above two aflibercept doses a year.",
+   "sourceUrl": "https://finviz.com/news/375833/ocular-therapeutix-reports-second-quarter-2026-financial-results-and-business-highlights"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "1Q 2028",
+   "certainty": "guided",
+   "event": "SOL-R topline (640 patients randomised 2:2:1 to AXPAXLI, aflibercept 2 mg every 8 weeks, or aflibercept 8 mg; primary endpoint non-inferiority on BCVA at Week 40, key secondaries at Weeks 56 and 96; masked through Week 96)",
+   "assetId": "axpaxli-wet-amd",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "Non-inferior vision (BCVA) to aflibercept 2 mg within the -4.5 letter margin, low rescue-injection use and no inflammation or vascular safety signal; superiority to aflibercept 8 mg at Week 96 is a key secondary in the same topline.",
+   "sourceUrl": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-reports-third-quarter-2026-financial-results-c991p0sx5ftv.html"
+  },
+  {
+   "date": "2028-05-05",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "May 2028 (est.)",
+   "certainty": "estimated",
+   "event": "Q1 2028 results: first AXPAXLI sales print, if launched",
+   "assetId": "axpaxli-wet-amd",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Meaningful first-quarter AXPAXLI revenue (above $10M) with payer coverage confirmed; Q1 2026 results came on 5 May, so the date is an inference.",
+   "sourceUrl": "https://finviz.com/news/350572/ocular-therapeutix-reports-first-quarter-2026-financial-results-and-business-highlights"
+  }
+ ],
+ "assets": [
+  {
+   "id": "axpaxli-wet-amd",
+   "drug": "axitinib intravitreal implant",
+   "brand": "AXPAXLI",
+   "codes": "OTX-TKI",
+   "indication": "Neovascular (wet) age-related macular degeneration",
+   "modality": "small molecule",
+   "target": "VEGF receptors 1-3 (tyrosine kinase inhibitor)",
+   "mechanism": "A bioresorbable hydrogel implant injected into the vitreous that releases axitinib, a VEGF receptor TKI, for about six months, replacing repeated anti-VEGF injections.",
+   "stage": "Phase 3",
+   "stageDetail": "SOL-1 met its Week 36 primary endpoint on 17 Feb 2026; FDA minutes from a May 2026 Type C meeting support an NDA on SOL-1 plus interim SOL-R safety, and the company says a 15 Sep 2026 pre-NDA meeting confirmed this. The 505(b)(2) NDA is due in Q4 2026 and had not been announced as of 28 Nov 2026.",
+   "designations": "Special Protocol Assessment for SOL-1; no Breakthrough, Fast Track or Priority Review designation in the releases opened.",
+   "rights": "Company owns AXPAXLI worldwide; the AffaMed license (Oct 2020) covers only DEXTENZA and OTX-TIC in Asia. A licence from Incept, LLC covers much of the DEXTENZA hydrogel and may reach other hydrogel candidates; the 10-K excerpt does not name AXPAXLI (unverified).",
+   "econType": "mixed",
+   "netMarginPct": 50,
+   "econNote": "US about 75% of sales at 60% pre-tax margin (wholly owned specialty drug, concentrated retina call point, launch spend) = 45 points; ex-US about 25% of sales partnered or royalty-like at about 20% = 5 points; total 50. No licensor royalty on AXPAXLI appears in the FY2025 10-K sections opened; a possible Incept royalty (mid-single-digit on some fields) is unverified and would cut the margin by 1-3 points.",
+   "peakSalesUSDm": 1300,
+   "peakSalesBasis": "Our estimate: US about $1.0bn (about 12% of an assumed $8bn US wet AMD anti-VEGF market, market size unverified; 1.7M US patients per the company) plus ex-US about $0.3bn. Analogs: Eylea HD US sales were $699M in Q3 2026 and the Eylea franchise $1.1bn a quarter. Stockanalysis shows 2027 total revenue consensus of $90.8M, which implies analysts expect a 2027 launch; outer-year consensus is behind a paywall, and a seed figure of $1.97bn for 2032 is unverified. We sit below that figure because of Kodiak's six-month Zenkuda and the SOL-1 floater rate.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "The FY2025 10-K lists other issued US patents covering AXPAXLI that expire in 2041 and one owned US patent that covers it expiring in 2044; claim scope is not disclosed. We use the 2041 family as the core because axitinib itself is off-patent; 3-year new-clinical-investigation exclusivity would end around 2030. Using 2044 would add only a few percent to value.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 72,
+   "posApprovalPct": 72,
+   "posBaseRatePct": 55,
+   "posRationale": "Base rate for a Phase 3 asset is about 55% (ophthalmology Phase 1 to approval is 12%). We add for a pivotal superiority trial under a Special Protocol Assessment (p=0.0006 at Week 36, p<0.0001 at Week 52), written FDA alignment on the NDA basis, and a known molecule. We subtract for a single trial with 170 AXPAXLI patients against a 300-patient exposure requirement, 12.4% floaters, a randomisation limited to patients who responded to aflibercept loading, and manufacturing (CMC) review of a single-site hydrogel facility that must be scaled. Roughly 92% filing acceptance times about 78% approval after filing gives 72%.",
+   "keyTrial": "SOL-1 (NCT06223958), Phase 3, n=344 treatment-naive wet AMD at more than 100 sites in the US and Argentina, double-masked 1:1 superiority under a Special Protocol Assessment; all patients got aflibercept 2 mg at Weeks -8 and -4, and those meeting a vision and fluid criterion at Day 1 were randomised to one AXPAXLI dose or one aflibercept 2 mg dose; both arms re-dosed at Weeks 52 and 76, with safety follow-up to Week 104.",
+   "efficacy": "Primary (Week 36, share losing fewer than 15 letters of vision): 74.1% vs 55.8%, risk difference 17.5%, p=0.0006. Week 52 (key secondary): 65.9% vs 44.2%, risk difference 21.1%, p<0.0001. Rescue-free at Week 52: 68.8% vs 47.7% (exploratory). Fluid control (central subfield thickness within 30 microns of baseline) at Week 52 was not significant: 44.1% vs 34.9%, nominal p=0.11.",
+   "safety": "No treatment-related serious ocular or systemic adverse events, no endophthalmitis, retinal vasculitis, retinal detachment or implant migration at the Week 52 lock (company release). Vitreous floaters 12.4% vs 1.2% with aflibercept and cataract 7.1% vs 2.9% (Investing.com report of SOL-1 figures; not in the release text); the company says drug particles stop being visible after a mean of 20 weeks in floater cases. Discontinuation rate not found.",
+   "evidenceGaps": "Only 170 AXPAXLI patients in SOL-1; SOL-R efficacy will not be in the NDA; roughly 20% of otherwise eligible SOL-R patients were excluded for early persistent fluid; control arm outperformed expectations; no comparison against Eylea HD or Vabysmo; Year 2 SOL-1 safety arrives only as the 120-day safety update.",
+   "nextCatalyst": "NDA submission in Q4 2026 (3-6 Dec 2026 conference presentations first); FDA decision estimated Q4 2027; SOL-R topline 1Q 2028.",
+   "competition": "Wet AMD is dominated by Eylea, Eylea HD (US sales $699M in Q3 2026, up 62%) and Roche's Vabysmo, plus off-label Avastin. Kodiak's Zenkuda met Phase 3 DAYBREAK on 28 Sep 2026 (p=0.0007 for non-inferiority, 54% at a six-month interval, 0% intraocular inflammation) and is to be filed in Q4 2026; 4D Molecular Therapeutics' one-time gene therapy 4D-150 has two Phase 3 trials reading out in Q2 2027 and H2 2027. EyePoint's Duravyu, the other TKI insert, missed non-inferiority in both Phase 3 trials and its wet AMD program is being ended.",
+   "categoryName": "Wet AMD: long-acting anti-VEGF therapies",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Eylea HD (Regeneron), Eylea (Regeneron), Vabysmo (Roche/Genentech), Susvimo (Roche/Genentech, status not re-checked), Zenkuda (Kodiak Sciences), tabirafusp-ted (Kodiak Sciences), 4D-150 (4D Molecular Therapeutics), Duravyu (EyePoint, Phase 3 missed)",
+   "risks": [
+    "FDA asks for SOL-R efficacy, more exposure or a second trial, delaying approval beyond 2027",
+    "Floater and cataract rates, or a late inflammation or vascular signal in interim SOL-R safety, limit the label or uptake",
+    "Kodiak's Zenkuda, filed Q4 2026, reaches market on a similar timeline with six-month dosing and no inflammation",
+    "Single-site hydrogel manufacturing scale-up and inspection issues; a financing at about $6 dilutes holders"
+   ],
+   "sources": [
+    {
+     "name": "Ocular Therapeutix SOL-1 topline press release",
+     "date": "2026.02.17",
+     "url": "https://finviz.com/news/312380/ocular-therapeutix-reports-positive-results-from-landmark-sol-1-phase-3-superiority-trial-in-wet-amd"
+    },
+    {
+     "name": "Ocular Therapeutix additional Week 52 SOL-1 data press release",
+     "date": "2026.04.13",
+     "url": "https://finviz.com/news/343968/ocular-therapeutix-announces-additional-positive-week-52-data-from-landmark-sol-1-phase-3-trial-of-axpaxli-in-wet-amd"
+    },
+    {
+     "name": "Ocular Therapeutix Q1 2026 results press release (SOL-R topline then guided to 1Q 2027)",
+     "date": "2026.05.05",
+     "url": "https://finviz.com/news/350572/ocular-therapeutix-reports-first-quarter-2026-financial-results-and-business-highlights"
+    },
+    {
+     "name": "Ocular Therapeutix Investor Day press release (FDA alignment, 300-patient safety requirement, SOL-R moved to 1Q 2028)",
+     "date": "2026.06.17",
+     "url": "https://finviz.com/news/362355/ocular-therapeutix-investor-day-to-highlight-us-fda-alignment-on-axpaxli-nda-with-submission-planned-for-fourth-quarter-2026"
+    },
+    {
+     "name": "Ocular Therapeutix Q2 2026 results press release (SOL-R 1Q 2028, potential 2027 launch)",
+     "date": "2026.08.03",
+     "url": "https://finviz.com/news/375833/ocular-therapeutix-reports-second-quarter-2026-financial-results-and-business-highlights"
+    },
+    {
+     "name": "Ocular Therapeutix positive pre-NDA meeting press release",
+     "date": "2026.09.15",
+     "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-announces-positive-pre-nda-meeting-with-u-s-wa67c5nmlksi.html"
+    },
+    {
+     "name": "Ocular Therapeutix Q3 2026 results press release (SOL-R Week 40 primary endpoint, three-arm design)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-reports-third-quarter-2026-financial-results-c991p0sx5ftv.html"
+    },
+    {
+     "name": "Ocular Therapeutix December 2026 conferences press release",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-to-participate-in-december-scientific-r8wj5umpofgy.html"
+    },
+    {
+     "name": "Investing.com via Yahoo Finance: why OCUL fell 25% on positive SOL-1 data (floater and cataract rates, analyst comments)",
+     "date": "2026.02.17",
+     "url": "https://finance.yahoo.com/news/ocular-therapeutix-stock-news-why-133034174.html"
+    },
+    {
+     "name": "Ocular Therapeutix FY2025 Form 10-K (patents, Incept license, manufacturing)",
+     "date": "2026.02.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926010664/ocul-20251231x10k.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06223958 / NCT06495918 (SOL-1 / SOL-R registry records, stale)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06495918"
+    },
+    {
+     "name": "Kodiak Sciences DAYBREAK topline press release",
+     "date": "2026.09.28",
+     "url": "https://www.stocktitan.net/news/KOD/zenkuda-and-tabirafusp-ted-meet-primary-endpoints-in-pivotal-c66jozvn169u.html"
+    },
+    {
+     "name": "EyePoint news index (LUGANO 17 Aug and LUCIA 19 Oct Phase 3 misses)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/EYPT/"
+    },
+    {
+     "name": "4D Molecular Therapeutics news index (4FRONT-1 Q2 2027, 4FRONT-2 H2 2027)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/FDMT/"
+    },
+    {
+     "name": "Regeneron Q3 2026 results press release (Eylea HD US sales)",
+     "date": "2026.10.30",
+     "url": "https://www.stocktitan.net/news/REGN/regeneron-reports-third-quarter-2026-financial-and-operating-bp0y0cpwqk56.html"
+    }
+   ]
+  },
+  {
+   "id": "axpaxli-npdr",
+   "drug": "axitinib intravitreal implant",
+   "brand": "AXPAXLI",
+   "codes": "OTX-TKI",
+   "indication": "Moderately severe to severe non-proliferative diabetic retinopathy (NPDR)",
+   "modality": "small molecule",
+   "target": "VEGF receptors 1-3 (tyrosine kinase inhibitor)",
+   "mechanism": "The same axitinib hydrogel implant, dosed about once a year, to slow progression of diabetic retinal disease.",
+   "stage": "Phase 3",
+   "stageDetail": "HELIOS-3 first patient was randomised in Nov 2025 and the trial is enrolling toward about 620 patients; the company calls it a potential single registrational trial.",
+   "designations": "None found.",
+   "rights": "Company owns worldwide rights.",
+   "econType": "mixed",
+   "netMarginPct": 50,
+   "econNote": "Same blend as wet AMD: US about 75% at 60% = 45 points plus ex-US about 25% at about 20% = 5 points; total 50.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Our estimate: fewer than 1% of 6.4M US NPDR patients are treated today (company); we assume about 60,000 US patients treated at about $6,000 a year net (about $360M) plus about $40M ex-US. No consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Same implant patents as wet AMD (2041, one owned patent to 2044); no patent term extension assumed.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate about 55%. We cut it because the only human data are a 22-patient Phase 1 with no posted results, the program depends on a single registrational study, and a delay or rejection of the wet AMD NDA would carry over. Anti-VEGF has precedent in NPDR (a two-step DRSS endpoint), which keeps it from going lower; approval is 50% for a positive readout times about 80% for the filing.",
+   "keyTrial": "HELIOS-3, Phase 3, about 620 patients per company (registry lists 930 and Week 52), moderately severe to severe NPDR without center-involved DME, randomised 1:1 to AXPAXLI (dosed Day 1 and re-dosed at Week 48) or sham; primary endpoint is a two-step or greater DRSS improvement at Week 56.",
+   "efficacy": "No Phase 3 data. HELIOS-1 (NCT05695417, Phase 1, n=22, 2:1 OTX-TKI 0.6 mg vs sham, primary endpoint adverse events at Week 52) is complete with no results posted on the registry; efficacy is unverified.",
+   "safety": "No Phase 3 safety data; the wet AMD safety profile applies (floaters, cataract).",
+   "evidenceGaps": "No controlled efficacy data in DR; payer coverage for prophylactic treatment of NPDR without vision loss is unproven; the registry (930 patients, Week 52, Q52W and Q24W arms, updated Mar 2026) conflicts with the company's description (about 620, Week 56).",
+   "nextCatalyst": "HELIOS program update at FLORetina on 4 Dec 2026; enrollment completion and topline are not guided, and we estimate topline in 2028 or later.",
+   "competition": "Eylea is approved for diabetic retinopathy. Kodiak plans to include diabetic retinopathy in its Q4 2026 Zenkuda filing after a positive Phase 3 (GLOW2, May 2026). 4D-150 started the Phase 3 4SIGHT trial in diabetic macular edema in late Sept 2026. Fewer than 1% of NPDR patients are treated now, so the market is largely untapped.",
+   "categoryName": "Non-proliferative diabetic retinopathy: intravitreal therapies",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Eylea (Regeneron), Lucentis (Genentech/Roche), Zenkuda (Kodiak Sciences, DR in Q4 2026 filing), Vabysmo (Roche, DME), 4D-150 (4D Molecular Therapeutics, DME Phase 3)",
+   "risks": [
+    "Single-trial plan; the FDA may require a second DR study",
+    "Payers may not reimburse treating NPDR before vision loss",
+    "Wet AMD NDA delay or rejection would carry over",
+    "Competing Kodiak filing, gene therapy and longer-acting biologics"
+   ],
+   "sources": [
+    {
+     "name": "Ocular Therapeutix Investor Day press release (DR program streamlined to HELIOS-3)",
+     "date": "2026.06.17",
+     "url": "https://finviz.com/news/362355/ocular-therapeutix-investor-day-to-highlight-us-fda-alignment-on-axpaxli-nda-with-submission-planned-for-fourth-quarter-2026"
+    },
+    {
+     "name": "Ocular Therapeutix Q3 2026 results press release",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-reports-third-quarter-2026-financial-results-c991p0sx5ftv.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07235085 (HELIOS-3 registry record, stale)",
+     "date": "2026.03.16",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07235085"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05695417 (HELIOS-1 Phase 1 registry record)",
+     "date": "2026.11.19",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05695417"
+    },
+    {
+     "name": "Ocular Therapeutix December 2026 conferences press release (HELIOS update 4 Dec)",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-to-participate-in-december-scientific-r8wj5umpofgy.html"
+    },
+    {
+     "name": "Kodiak Sciences DAYBREAK topline press release (Zenkuda filing in wet AMD, DR, RVO)",
+     "date": "2026.09.28",
+     "url": "https://www.stocktitan.net/news/KOD/zenkuda-and-tabirafusp-ted-meet-primary-endpoints-in-pivotal-c66jozvn169u.html"
+    }
+   ]
+  },
+  {
+   "id": "dextenza-ocular-inflammation",
+   "drug": "dexamethasone intracanalicular insert 0.4 mg",
+   "brand": "DEXTENZA",
+   "codes": "OTX-DP",
+   "indication": "Post-surgical ocular inflammation and pain; itching from allergic conjunctivitis",
+   "modality": "small molecule",
+   "target": "Glucocorticoid receptor",
+   "mechanism": "A resorbable punctum insert that releases the corticosteroid dexamethasone for up to 30 days, replacing patient-applied steroid drops.",
+   "stage": "Approved",
+   "stageDetail": "Marketed in the US since 2019; Q3 2026 product revenue was $12.9M, down 11% from $14.5M a year earlier.",
+   "designations": "None.",
+   "rights": "Company owns and sells DEXTENZA in the US; AffaMed holds China, Taiwan, Hong Kong, Macau, South Korea and ASEAN rights; Barings receives a 3.5% royalty fee on DEXTENZA net sales; the company pays Incept, LLC a low single-digit percentage royalty on ophthalmic net sales (FY2025 10-K).",
+   "econType": "owned",
+   "netMarginPct": 43,
+   "econNote": "Gross margin 88.7% (cost of product revenue $1.455M on $12.874M in Q3 2026) less the 3.5% Barings royalty fee less about 2 points for the Incept royalty (low single digit, our assumption) less about 40 points of allocated selling and overhead = about 43. Our estimate; the company does not report DEXTENZA profit, and selling and marketing was $15.7M in Q3 2026, mostly shared with AXPAXLI preparation.",
+   "peakSalesUSDm": 52,
+   "peakSalesBasis": "Q3 2026 annualised ($51.5M). Revenue fell about 18% in 2025 (about $51.8M vs $63.5M) on tougher reimbursement and is down again in 2026 despite record unit volume, so we assume no growth.",
+   "currentAnnualSalesUSDm": 51.5,
+   "launchYear": 2019.5,
+   "yearsToPeak": 1,
+   "loeYear": 2036,
+   "loeBasis": "Two owned US patents expire in 2036 and 2037; licensed patents expire in 2030 (FY2025 10-K). We use 2036 because the active ingredient is generic and the device patents are the only barrier.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed; risk is commercial (reimbursement and pricing), not regulatory.",
+   "keyTrial": "Three randomised, double-masked, vehicle-controlled studies per indication, summarised in the label (the label does not call them Phase 3).",
+   "efficacy": "Post-surgical inflammation, absence of anterior chamber cells at Day 14, DEXTENZA vs vehicle: 33% vs 14%, 39% vs 31% (not significant), 52% vs 31%. Absence of pain at Day 8: 80% vs 43%, 77% vs 59%, 80% vs 61%. Commercial: nearly 750,000 eyes treated since launch (10-K); revenue $37.1M for nine months 2026 vs about $38.6M in 2025.",
+   "safety": "Label warnings: increased intraocular pressure, masking or worsening of bacterial, viral and fungal infection, delayed healing. Most common reactions after surgery: anterior chamber inflammation 10%, increased intraocular pressure 6%, reduced visual acuity 2%. The 10-K cites reported adverse events in about 2 of every 10,000 patients, a spontaneous-report figure that is not comparable to trial rates.",
+   "evidenceGaps": "Product-level gross-to-net is not disclosed; the 10-Q does not split product revenue by product, so the DEXTENZA run-rate assumes all product revenue is DEXTENZA; one customer was 48% of Q3 2026 revenue (43% for nine months).",
+   "nextCatalyst": "Q4 and full-year 2026 results, about Feb 2027.",
+   "competition": "Generic topical steroid drops are the main substitute and are far cheaper; reimbursement changes since 2022 have squeezed DEXTENZA's net price. Other injectable and intracameral steroid products compete in cataract surgery.",
+   "categoryName": "Post-surgical ocular inflammation and pain",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Topical dexamethasone and prednisolone drops (generic), Dexycu (dexamethasone intraocular suspension), DEXTENZA (Ocular Therapeutix)",
+   "risks": [
+    "Customer concentration (one customer 48% of Q3 2026 revenue) and reimbursement erosion",
+    "Revenue declined 11% year on year in Q3 2026",
+    "Patent protection thin after 2036"
+   ],
+   "sources": [
+    {
+     "name": "Ocular Therapeutix Q3 2026 Form 10-Q (revenue, Barings royalty, customer concentration)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926124155/ocul-20260930x10q.htm"
+    },
+    {
+     "name": "Ocular Therapeutix Q4 and FY2025 results press release (FY2025 revenue about $51.8M, Q4 about $13.25M)",
+     "date": "2026.02.05",
+     "url": "https://finviz.com/news/301002/ocular-therapeutix-reports-fourth-quarter-and-full-year-2025-financial-results-and-business-highlights"
+    },
+    {
+     "name": "Ocular Therapeutix FY2025 Form 10-K (patents, units treated, Incept and AffaMed licenses)",
+     "date": "2026.02.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926010664/ocul-20251231x10k.htm"
+    },
+    {
+     "name": "DailyMed DEXTENZA label (label text revised 4/2025; listing shows a 9 Mar 2026 version)",
+     "date": "2026.03.09",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7514e6b8-c33f-4fbf-8810-ef520e1eb4bd"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Ocular Therapeutix Form 10-Q for quarter ended 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926124155/ocul-20260930x10q.htm"
+  },
+  {
+   "name": "Ocular Therapeutix Q3 2026 financial results press release",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-reports-third-quarter-2026-financial-results-c991p0sx5ftv.html"
+  },
+  {
+   "name": "Ocular Therapeutix FY2025 Form 10-K",
+   "date": "2026.02.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926010664/ocul-20251231x10k.htm"
+  },
+  {
+   "name": "Ocular Therapeutix Q2 2026 financial results press release",
+   "date": "2026.08.03",
+   "url": "https://finviz.com/news/375833/ocular-therapeutix-reports-second-quarter-2026-financial-results-and-business-highlights"
+  },
+  {
+   "name": "Ocular Therapeutix Investor Day press release (June 2026)",
+   "date": "2026.06.17",
+   "url": "https://finviz.com/news/362355/ocular-therapeutix-investor-day-to-highlight-us-fda-alignment-on-axpaxli-nda-with-submission-planned-for-fourth-quarter-2026"
+  },
+  {
+   "name": "Ocular Therapeutix pre-NDA meeting press release",
+   "date": "2026.09.15",
+   "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-announces-positive-pre-nda-meeting-with-u-s-wa67c5nmlksi.html"
+  },
+  {
+   "name": "Ocular Therapeutix December 2026 conferences press release",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-to-participate-in-december-scientific-r8wj5umpofgy.html"
+  },
+  {
+   "name": "Ocular Therapeutix 8-K, Chief Strategy Officer resignation",
+   "date": "2026.10.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926116617/tm2627709d1_8k.htm"
+  },
+  {
+   "name": "stockanalysis.com OCUL statistics",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/ocul/statistics/"
+  },
+  {
+   "name": "stockanalysis.com OCUL forecast",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/ocul/forecast/"
+  },
+  {
+   "name": "finviz OCUL quote and headline list",
+   "date": "2026.11.28",
+   "url": "https://finviz.com/quote.ashx?t=OCUL"
+  },
+  {
+   "name": "Stocktitan OCUL press release index (latest item 24 Nov 2026)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/OCUL/"
+  },
+  {
+   "name": "Yahoo Finance: OCUL falls 22% as Kodiak and 4DMT report wet AMD data",
+   "date": "2026.09.28",
+   "url": "https://finance.yahoo.com/healthcare/articles/ocul-stock-suffers-sharpest-drop-171538055.html"
+  },
+  {
+   "name": "finviz analysis of Q3 2026: SOL-R timeline redrawn",
+   "date": "2026.11.09",
+   "url": "https://finviz.com/news/419255/ocular-therapeutix-misses-as-spending-climbs-but-the-axpaxli-nda-filing-and-a-redrawn-sol-r-timeline-define-the-quarter"
+  },
+  {
+   "name": "EyePoint lawsuit against Ocular (Reuters via Yahoo Finance)",
+   "date": "2026.03.20",
+   "url": "https://finance.yahoo.com/news/eyepoint-sues-rival-ocular-therapeutix-212601717.html"
+  },
+  {
+   "name": "Reports of Sanofi bid (Benzinga via finviz)",
+   "date": "2026.01.15",
+   "url": "https://finviz.com/news/277591/ocular-therapeutix-shares-surge-following-reports-of-stronger-sanofi-bid"
+  }
+ ],
+ "researchNotes": "MODEL CHECK: with the final inputs the model values wet AMD at $1,266M rNPV, NPDR at $69M and DEXTENZA at about $111M (the draft's $116M scaled for the 43% margin), a pipeline of about $1,446M. Adding cash $530.6M and subtracting debt $82.5M gives about $1,894M, or $8.1 per diluted share (233.2M), 33% above $6.10 and inside the 50% band. The draft's own notes said $9.4 per share and a 30% implied approval chance; those came from a hand calculation that does not match the model, and are replaced. At $6.10 the model implies about a 47% chance of wet AMD approval (about 54% if $140M of pre-launch selling and G&A, which the steady-state margin omits, is charged); each 10 points of approval probability is worth about $0.8 per share. A $350M raise at $6.10 (57M shares) would take value to about $7.7 per share before the pre-launch costs and about $7.2 after them. The gap versus the $25.73 analyst mean is not closed and we do not try to close it: our peak sales ($1.3bn), 50% blended margin and 72% approval are below what a $25 target needs. SEED CORRECTIONS (carried from the draft, partly verified): the seed peak of $1.8bn for wet AMD and 65% approval were reset to $1.3bn and 72% (seed figures not seen by me); the seed's claim of positive Q3 EPS is wrong (loss of $0.42 per share vs $0.36 expected, net loss $94.8M; verified); there is no HELIOS-2 trial (the DR program was cut to HELIOS-3, verified in the Investor Day release); the 22% fall was on 28 Sep 2026 on Kodiak's DAYBREAK result (verified). CORRECTIONS THIS PASS: the draft said SOL-R topline moved out on 9 Nov 2026; the move to 1Q 2028 was announced on 17 Jun 2026 (Investor Day and Q2 release; the Q1 release on 5 May still said 1Q 2027), and 9 Nov only moved the primary endpoint from Week 56 to Week 40. The SOL-R readout includes the Week 56 and 96 key secondaries, so the Week 96 superiority test against aflibercept 8 mg is not a later event. The AffaMed license carries up to $91M of milestone and support payments, not 'no disclosed value'. DEXTENZA pays Incept a low single-digit royalty, which the draft omitted. SOURCE CONFLICTS: Investor Day and Q2 releases keep the SOL-R primary endpoint at Week 56; the Q3 release moves it to Week 40, and the later Q3 release is more credible. ClinicalTrials.gov is stale: SOL-R shows 825 patients, Week 48 and primary completion Jan 2027 (last update Jun 2025), and HELIOS-3 shows 930 patients, Week 52 and March 2027 (updated Mar 2026), whereas the company says 640 randomised in SOL-R and about 620 in HELIOS-3 with Week 56; we used the company. Analyst counts differ (stockanalysis 12 analysts, mean $25.73; finviz 14 analysts, mean $26.38); stockanalysis used. Nine-month 2025 revenue reads $38.6M (draft) or $38.7M (Q3 release summary). UNVERIFIED: option and RSU totals and average strike (the 10-Q text I could read stops before the outstanding-award table); the FDA review goal date (our estimate; NDA not yet submitted); the 2028 and 2032 consensus revenue (paywalled; only 2026 $50.9M and 2027 $90.8M visible); US wet AMD market size ($8bn assumed); the RBC peak-sales comment cited in the draft (not found in the pages opened, dropped); whether Incept royalties apply to AXPAXLI; HELIOS-1 efficacy; Susvimo's current status; whether an effective shelf registration exists (the $100M at-the-market prospectus was terminated Sep 2025); floater and cataract rates (from an Investing.com report, not the company release). LITIGATION: EyePoint sued Ocular in Middlesex County Superior Court on 20 Mar 2026 alleging defamation, commercial disparagement, consumer protection violations and interference with business relationships; Ocular says it is confident in its statements; no ruling found, and EyePoint's later trial failures weaken its position. Management changes: Chief Strategy Officer Sanjay Nayak left on 16 Oct 2026 to become CEO of a private company; Riad Sherif joined the board and Seung Suh Hong leaves at year-end. LEFT OUT: OTX-TIC (glaucoma, Phase 2 complete, next steps undecided), the SOL-X extension study (36 months, first patient Apr 2026, dosing now every 48 weeks) and AXPAXLI ex-US partnering. Price range and close: 52-week range $5.54-$16.44 and $5.87 close on 27 Nov 2026 (finviz, stockanalysis); the tracker price of $6.10 is used.",
+ "valueCase": {
+  "whyCheap": "Shares are down 52% over 12 months (range $5.54-$16.44). SOL-1 beat aflibercept by less than investors wanted (stock fell 25% on 17 Feb 2026), SOL-R topline was pushed out a year to 1Q 2028 (announced 17 Jun 2026), and Kodiak's Phase 3 DAYBREAK result on 28 Sep 2026 made a rival six-month drug look credible (stock fell 22%). A financing overhang adds to it: $530.6M of cash burning $68M a quarter, no raise yet, and short interest of 13-16% of the float; Q3 results on 9 Nov 2026 also missed estimates (loss of $0.42 vs $0.36 per share).",
+  "marketFears": [
+   "The FDA wants more than one 170-patient pivotal trial, delaying approval past 2027",
+   "Floaters (12.4%) and cataract (7.1%) plus any inflammation signal in the interim SOL-R safety look weaken the label and uptake",
+   "Kodiak's Zenkuda, with six-month dosing and no inflammation, takes the long-acting share before AXPAXLI proves non-inferiority in 1Q 2028",
+   "A large equity raise around approval at a price near today's"
+  ],
+  "closesGap": [
+   {
+    "event": "NDA submission and interim SOL-R safety analysis (Q4 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "FDA acceptance of the NDA and review goal date",
+    "date": "2027-02-20"
+   },
+   {
+    "event": "4D-150 4FRONT-1 wet AMD topline (competitor read-across)",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "FDA decision on AXPAXLI in wet AMD (estimated)",
+    "date": "2027-10-25"
+   },
+   {
+    "event": "SOL-R topline vs aflibercept 2 mg and 8 mg",
+    "date": "2028-02-15"
+   },
+   {
+    "event": "First AXPAXLI sales in Q1 2028 results",
+    "date": "2028-05-05"
+   }
+  ],
+  "trapRisks": [
+   "Approval on a narrow label or after a Complete Response Letter on safety exposure or single-site manufacturing, cutting peak sales below $1bn",
+   "A $300-400M raise before approval at about $6 per share, adding 25-30% to the share count",
+   "Pre-launch commercial and manufacturing spend (not in the model margin, about $140M a year of selling and G&A) uses cash faster than the $68M quarterly burn suggests",
+   "SOL-R fails or shows a vision deficit versus aflibercept, hurting uptake after launch"
+  ],
+  "financing": "Cash of $530.6M less the $20M covenant floor gives about 7.5 quarters at the Q3 burn of $68M, or 6 quarters at $85M as launch spend rises, matching guidance of runway into 2028 before scaling manufacturing. A raise of $300-400M is likely between the FDA decision and early 2028; at $6.10 that is 49-66M new shares, or 22-30% dilution. No at-the-market sales in 2026; the $100M at-the-market prospectus was terminated in Sep 2025, and shelf status is unverified. No going-concern language in the 10-Q.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "The model gives $8.1 per share, 33% above $6.10, and that shrinks to about $7.2 (+19%) after about $140M of pre-launch costs the margin omits and a likely $350M raise near today's price. The price implies about a 47-54% approval chance against our 72%, so the single-trial FDA risk, the competing Kodiak filing and the financing overhang explain most of a modest gap."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "AXPAXLI (axitinib intravitreal implant)",
+  "reason": "AXPAXLI has controlled pivotal proof, not just early data: SOL-1 is a randomized Phase 3 under a Special Protocol Assessment that beat aflibercept (p=0.0006 at Week 36, p<0.0001 at Week 52), and exclusivity runs to 2041 in a large wet AMD market (about $1.3B peak sales estimated, 72% approval probability). It falls short of Franchise because it is not first or best in a market held by Eylea HD and Vabysmo, the company keeps only about 50% of economics, and the second leg is thin (diabetic retinopathy rests on a 22-patient Phase 1 at 40% approval probability, and DEXTENZA is about $51M of sales to 2036), so the single unfiled anchor with a small 170-patient safety base is the clear weakness.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "FDA may not accept a single pivotal trial plus interim SOL-R safety on the 505(b)(2) route, or may demand more exposure than SOL-1's 170 AXPAXLI patients (against at least 300), delaying or blocking the 2028 launch.",
+   "Kodiak's Zenkuda, a rival six-month drug with a positive Phase 3 (DAYBREAK) and a Q4 2026 filing that includes diabetic retinopathy, plus entrenched Eylea HD and Vabysmo, could cap uptake of an implant with a 12.4% vs 1.2% floater rate and 7.1% vs 2.9% cataract rate.",
+   "$530.6M of cash against about $110M of quarterly operating expenses and $82.5M of debt, with the head-to-head SOL-R readout pushed to 1Q 2028 and its endpoint moved to Week 40, forces dilutive financing and leaves the asset exposed to a weak SOL-R result."
+  ],
+  "checked": true
+ },
+ "gapCase": {
+  "date": "2026-11-29",
+  "rank": 3,
+  "of": 12,
+  "ranks": {
+   "payoff": 2,
+   "timing": 1,
+   "regret": 12
+  },
+  "reasons": {
+   "payoff": "The FDA decision at 65% good ($9.4) versus 35% bad ($0.6), both after a $350M raise, gives an expected $6.32, +3.6% on $6.10 and +7.7% on the $5.87 27 Nov close, but it sits below IMCR because the bad case loses about 90%.",
+   "timing": "The only case where one binary event settles most of the cause inside the window: the AXPAXLI FDA decision (estimated 26 Nov 2027, 65% good, $9.4 vs $0.6) is funded by $530.6M of cash, marked down because the goal date is not yet set and could slip past 30 Nov 2027.",
+   "regret": "A complete response on AXPAXLI leaves about $0.6 against $6.10 (about -90%), the largest loss in the set, with 92% of value unapproved and a forced raise at a weak moment once the runway shortens."
+  },
+  "cause": "The market is discounting FDA approval of AXPAXLI on one 170-patient pivotal trial plus interim SOL-R safety, while uptake against Kodiak's six-month drug stays unproven until SOL-R in 1Q 2028; after costs the price implies roughly a 63-65% approval chance against the model's 72%.",
+  "causeType": "regulatory or filing delay",
+  "structuralPart": "About $1.4 per share ($8.12 model value less $6.73 after costs) of the $2.02 gap is structural and no dated event removes it. The charges are: about $140M of pre-launch selling and G&A ($133M discounted, about $0.57 a share), about $117M of launch-ramp corporate overhead in 2028-30 (the Q3 G&A run-rate of $75M a year, weighted at 72% and discounted, about $0.50), about $20M of interest on the $82.5M loan that the model ignores (about $0.09, rate assumed), and dilution from a likely $350M raise (57.4M shares at $6.10, about 25%). R&D is not an extra charge because the model already carries each drug's development cost; the debt principal, the Incept royalty on DEXTENZA and the 50% profit share are already in the drug values. A possible Incept royalty on AXPAXLI is unverified and could cost up to about $0.2.",
+  "valueAfterCosts": 6.7,
+  "valueAfterCostsBasis": "($1,894M model equity - $133M pre-launch selling and G&A - $117M ramp-year overhead - $20M interest = $1,624M, or $6.96 on 233.2M diluted shares; add a $350M raise net of a 5% fee ($332.5M) and 57.4M new shares at $6.10: $1,956.5M / 290.6M = $6.73, about 10% above $6.10 and 15% above the $5.87 close of 27 Nov; a raise after approval at about $10 would make it somewhat higher).",
+  "events": [
+   {
+    "event": "AXPAXLI NDA submission in wet AMD (505(b)(2)) with the interim SOL-R Week 52 safety analysis (guided for Q4 2026, not yet announced)",
+    "date": "2026-12-23",
+    "dateBasis": "estimate",
+    "goodOutcome": "Submission announced by 31 Dec 2026 on SOL-1 Week 52 plus interim SOL-R safety, with a repeat-dosing claim and no excess inflammation, vasculitis or vascular events. The record's 300-patient exposure figure is an inference, not company guidance. The record gives 90% for the filing and 85% for the safety read (76.5% combined); I use 72% because a quiet filing may not disclose the safety result, so the 85% is not settled by this event. Slippage into 2027 or a safety flag would hurt. Values are my estimates, set so the chance-weighted average is about $6.7.",
+    "probGoodPct": 72,
+    "valueIfGood": 7.2,
+    "valueIfBad": 5.4,
+    "settles": "little of it"
+   },
+   {
+    "event": "FDA accepts the AXPAXLI NDA for filing and sets the review goal date",
+    "date": "2027-03-03",
+    "dateBasis": "estimate",
+    "goodOutcome": "Acceptance with no refuse-to-file letter, a standard review goal date in 2027 (late Oct to Dec) and no advisory committee planned. The record gives 92%; I use 90% because it depends on a timely filing. Values are my estimates: acceptance raises the approval chance by about 6 points (about $0.8 a share per 10 points), while a refuse-to-file letter would cost a year; the weighted average is about $7.2.",
+    "probGoodPct": 90,
+    "valueIfGood": 7.5,
+    "valueIfBad": 4.5,
+    "settles": "part of it"
+   },
+   {
+    "event": "FDA decision on AXPAXLI in wet AMD (the record's estimate: a 10-month standard review of a non-NME NDA filed in Dec 2026, so a goal date near 25 Oct 2027; no goal date announced; the window runs to 31 Dec 2027 to allow for a late filing or a three-month extension)",
+    "date": "2027-11-26",
+    "dateBasis": "estimate",
+    "goodOutcome": "Approval with a label covering repeat dosing and no boxed warning or restriction to aflibercept-responsive patients, so the 2028 launch holds. The model's chance is 72%; I use 65%, from about 95% for no refuse-to-file, about 75% for first-cycle approval on a 170-patient base plus interim safety and single-site manufacturing, and about 93% for a clean label. This is my estimate. The date risk sits in the chance that the case resolves within 12 months: a decision after 30 Nov 2027 falls outside the 12-month window. The model swings are +$2.66 / -$6.85 per diluted share from $8.12.",
+    "probGoodPct": 65,
+    "valueIfGood": 9.4,
+    "valueIfBad": 0.6,
+    "settles": "most of it"
+   },
+   {
+    "event": "SOL-R topline against aflibercept 2 mg and 8 mg (640 patients; primary endpoint non-inferiority on BCVA at Week 40; guided for 1Q 2028, window 15 Feb to 31 Mar 2028; not part of the NDA)",
+    "date": "2028-03-08",
+    "dateBasis": "estimate",
+    "goodOutcome": "Non-inferior vision to aflibercept 2 mg within the -4.5 letter margin, low rescue use and no safety signal. The record's chance is 80%. It addresses uptake and the SOL-R timing has already slipped once (1Q 2027 to 1Q 2028), but it cannot decide the FDA question. The model gives no swing for it, so both values are my estimates, assume approval in Q4 2027 and a $350M raise near $10, and treat a miss as halving peak sales (about $3.3 a share after dilution).",
+    "probGoodPct": 80,
+    "valueIfGood": 9.9,
+    "valueIfBad": 6.1,
+    "settles": "part of it"
+   }
+  ],
+  "decisiveEvent": 2,
+  "financingBefore": "Not strictly required before the FDA decision, but with little margin. Cash was $530.6M at 30 Sep 2026 against a $20M covenant floor and $82.5M of debt. At the $68M-$85M quarterly burn, about 4.6 quarters to late Nov 2027 uses $315M-$395M, leaving about $120M-$195M above the floor. Guidance is runway into 2028 and excludes the cost of scaling manufacturing if AXPAXLI is approved. A review extension, late filing or complete response letter would push past about Q1 2028 and force a raise at a weak moment. The record expects a $300-400M raise between the FDA decision and early 2028 (50% chance); a pre-approval raise near $6 would add 25-30%. The value after costs includes a $350M raise at $6.10 (57.4M shares); no financing has been announced.",
+  "dilutionPct": 25,
+  "resolved12Pct": 38,
+  "resolved24Pct": 50,
+  "newsSince": "No company news since 25 Nov 2026: the last press release is dated 24 Nov (December conferences), the NDA submission is not announced and the Q4 2026 guidance stands. The stock kept falling without news and closed at $5.87 on 27 Nov 2026 (-3.77% that day), near the 52-week low of $5.54, so the model's $8.12 is 38% above the price rather than 33%. Analysts reiterated Buy on 10 and 17 Nov (targets $14-34, mean $25.73).",
+  "objection": "Most of the discount is not a pending FDA event: about $1.4 of the $2.02 gap is launch overhead and a raise that approval itself triggers, and the stock fell on two good events (the SOL-1 win and a rival's success), so a clean approval may leave much of the gap open. The decision may also land after 30 Nov 2027 if there is an extension or a late filing, and the residual uptake risk against Kodiak, Eylea HD and the floater rate is only addressed by SOL-R in 1Q 2028 and launch sales.",
+  "sources": [
+   {
+    "name": "Ocular Therapeutix Q3 2026 results release, 9 Nov 2026 (NDA on track for Q4 2026, SOL-R 1Q 2028, Week 40 endpoint, runway into 2028, R&D $74.8M, selling $15.7M, G&A $18.8M)",
+    "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-reports-third-quarter-2026-financial-results-c991p0sx5ftv.htm"
+   },
+   {
+    "name": "Ocular Therapeutix pre-NDA meeting release, 15 Sep 2026 (505(b)(2), package contents, Q4 2026)",
+    "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-announces-positive-pre-nda-meeting-with-u-s-wa67c5nmlksi.html"
+   },
+   {
+    "name": "Ocular Therapeutix 10-Q for the quarter ended 30 Sep 2026 (cash $530.6M, $20M covenant, $82.5M debt, no going-concern language)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926124155/ocul-20260930x10q.htm"
+   },
+   {
+    "name": "stockanalysis.com OCUL forecast (close $5.87 on 27 Nov 2026, analyst targets, 2027 revenue consensus)",
+    "url": "https://stockanalysis.com/stocks/ocul/forecast/"
+   },
+   {
+    "name": "Stocktitan OCUL press release index (latest item 24 Nov 2026)",
+    "url": "https://www.stocktitan.net/news/OCUL/"
+   },
+   {
+    "name": "SEC EDGAR filing list for Ocular Therapeutix (latest filings are Form 4s dated 25 Nov 2026)",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1393434&type=&dateb=&owner=include&count=10"
+   }
+  ],
+  "_editorNote": "I cut the value after costs from $7.24 to $6.7 by charging ramp-year overhead and interest and the raise fee, and raised the structural part from $0.9 to $1.4 a share; I set dilution to 25% to match the raise in the value, relabelled the day-level dates as estimates, moved the decisive decision date to 26 Nov 2027 (window starts 25 Oct), and lowered the odds (NDA event 72%, approval 65%) and the resolved chances (38%/50%). I recomputed the decisive-event values ($9.4/$0.6) and the other event values, corrected the runway margin to $120M-$195M, and added the 27 Nov close of $5.87.",
+  "pipeline": {
+   "rank": 2,
+   "of": 7,
+   "ranks": {
+    "payoff": 2,
+    "timing": 2,
+    "regret": 7
+   },
+   "reasons": {
+    "payoff": "The FDA decision is worth 0.65 x $9.4 + 0.35 x $0.6 = $6.32 against $6.10 (+3.6%, about +1% at $6.15 once the 80%/20% SOL-R readout is netted in) with the 25% raise already inside those values, so it is slightly positive but a 35% chance of losing about 90% keeps it below CELC.",
+    "timing": "A single FDA decision that settles most of the cause sits inside the window (about 26 Nov 2027, 65% odds, $9.4 good vs $0.6 bad) and cash of $530.6M reaches it, but the date is an estimate on an NDA not yet filed that could slip past 30 Nov 2027, and about $1.4 of the $2.02 gap is structural.",
+    "regret": "A non-approval of AXPAXLI leaves only about $0.6 against $6.10 (about 10% retained), the thinnest floor of the seven, with a 25% raise likely forced at a weak moment and about $1.4 of the $2.02 gap structural."
+   }
+  }
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 120,
+  "annualBasis": "Q3 2026 release (9 Nov 2026): G&A $18.8M and selling $15.7M a quarter = $75.2M + $62.8M = $138M a year, less about $21M (40 points x $51.5M) that the DEXTENZA margin already covers as allocated selling and overhead = about $117M; the record's own pre-launch figure is about $140M gross, so $120M is consistent. R&D ($74.8M a quarter, $299M a year) is not added because the record names no unlisted R&D beyond the unvalued OTX-TIC. The model's $366M a year is charged only to 2028 ($500M in total to 2030), so any post-launch R&D above about $48M a year is an uncounted risk, left unquantified because the record gives no figure. No interest or AffaMed income is netted off, since the record does not say it will continue.",
+  "untilYear": 2030,
+  "untilBasis": "Modelled AXPAXLI launch 2028 plus two years; the record gives no later self-funding date, DEXTENZA ($51.5M) covers little, and the model's margin steps reach 80% only in 2030.",
+  "raiseUSDm": 495,
+  "raiseBasis": "Net burn Q4 2026 to end 2029: about $75M (Q4 2026) + $340M (2027, $85M a quarter as launch spend rises) + $310M (2028) + $200M (2029) = $925M, plus the $82.5M Barings loan due 2029, less $511M usable cash ($530.6M less the $20M covenant floor) = about $497M, rounded to $495M. Checks against guidance: $511M less $75M leaves $436M, about 5 quarters at $85M, so cash lasts to about Q1 2028, matching runway into 2028; the 2028-29 revenue ramp (about $92M and $200M, DEXTENZA plus a slow AXPAXLI launch) is an estimate, no AffaMed or other partner payment is counted, and manufacturing scale-up capex, which guidance excludes, and any raise fee are not included, so the figure is more likely too low than too high; at $6.10 it is about 81M shares (37% of basic), above the record's $300-400M (22-30%) because it runs to 2030, not early 2028.",
+  "_checkNote": "The $120M annual cost, the 2030 date and the no-extra-R&D conclusion hold against the record. The colleague's R&D reasoning compared run-rate to the wrong number, and the raise recomputes to about $497M (not $490M), so I set it to $495M. I also noted that manufacturing scale-up cost is missing from the raise."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "axpaxli-wet-amd",
+  "drug": "axitinib intravitreal implant",
+  "indication": "Neovascular (wet) age-related macular degeneration",
+  "evidence": "SOL-1 (NCT06223958) was a Phase 3, double-masked, randomised 1:1 superiority trial under a Special Protocol Assessment in 344 treatment-naive wet AMD patients (170 on AXPAXLI) after aflibercept loading, and it met its Week 36 primary endpoint (share losing fewer than 15 letters): 74.1% vs 55.8%, risk difference 17.5%, p=0.0006. At Week 52 (key secondary) it was 65.9% vs 44.2%, risk difference 21.1%, p<0.0001.",
+  "vsStandard": "The control was a single aflibercept 2 mg dose after loading (re-dosed only at Weeks 52 and 76), not repeat dosing, so the win is not a test against the standard regimen. Fluid control was not significant (44.1% vs 34.9%, nominal p=0.11), floaters ran 12.4% vs 1.2% and cataract 7.1% vs 2.9% (Investing.com report, not the release), and there is no comparison against Eylea HD or Vabysmo until SOL-R in 1Q 2028.",
+  "mechanism": "Blocking VEGF is validated in wet AMD by approved drugs (Eylea, Eylea HD, Vabysmo), but the record shows no approved VEGF receptor TKI in this disease, and the only other TKI insert, EyePoint's Duravyu, missed non-inferiority in both Phase 3 trials (Aug and Oct 2026).",
+  "path": "Not yet filed. FDA minutes from a May 2026 Type C meeting support a 505(b)(2) NDA on SOL-1 plus interim SOL-R safety, and the company (not FDA) says a 15 Sep 2026 pre-NDA meeting confirmed it; the NDA is guided for Q4 2026 and was not announced as of 28 Nov 2026. SOL-1 has a Special Protocol Assessment, and the releases opened show no Breakthrough, Fast Track or Priority designation.",
+  "risk": "FDA may not accept one 170-patient AXPAXLI trial plus interim safety (the reported requirement is 300 patients exposed; the record also calls that figure an inference) and may ask for SOL-R efficacy, more exposure or a second trial, delaying approval beyond 2027.",
+  "provesIt": {
+   "event": "AXPAXLI NDA submission announced (guided Q4 2026; window to 2026-12-31), then FDA acceptance for filing with a review goal date (estimated 2027-02-20); acceptance on this package would support Proven, a refuse-to-file or a request for more data would lower the grade",
+   "date": "2026-12-15"
+  },
+  "_checkNote": "Downgraded from Proven to Strong signal: the trial met its primary endpoint, but the control was a single aflibercept dose rather than standard repeat dosing, fluid control missed, no head-to-head against current standard drugs exists until 2028, and FDA acceptance of a 170-patient package rests partly on company statements and is not yet filed. I also corrected the text that called the comparator the standard of care, the unsupported claim of no approved TKI, and the unhedged 300-patient and no-designation statements."
+ }
+}

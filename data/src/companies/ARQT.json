@@ -1,0 +1,590 @@
+{
+ "ticker": "ARQT",
+ "name": "Arcutis Biotherapeutics Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Westlake Village, California",
+ "website": "https://www.arcutis.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR 8-K list ends 2026-11-04 (results) and 2026-10-28 (board change), and the StockTitan and Finviz headline lists run through 2026-11-13 with nothing on a deal. Listed on Nasdaq as ARQT; 126.455M shares outstanding at 2026-10-30.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Arcutis sells ZORYVE (topical roflumilast), a once-daily non-steroidal PDE4 inhibitor cream and foam for plaque psoriasis, seborrheic dermatitis and atopic dermatitis, at an annualised US sales rate of about $576M.",
+ "whyOnList": "The stock fell 20.7% on 5 Nov 2026 (close $34.05 to $27.00) after Q3 earnings missed on a 60% jump in selling spending, and has recovered to $29.59, still 27% below the $40.38 mean analyst target. On corrected inputs the model value is close to the price, so it does not screen as cheap on the model. The next 18 months turn on 2027 sales and margin guidance (Q4 results, expected about 24 Feb 2027), whether the new primary-care and pediatric sales team re-accelerates growth from 45%, and the vitiligo and hidradenitis suppurativa Phase 2 decisions.",
+ "therapeuticAreas": [
+  "Dermatology",
+  "Psoriasis",
+  "Atopic dermatitis"
+ ],
+ "market": {
+  "price": 29.59,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 3741.8,
+  "sharesBasicM": 126.455,
+  "sharesDilutedM": 141.6,
+  "sharesNote": "Basic: 126,455,033 common shares at 2026-10-30 per the Q3 2026 10-Q cover (single class); 126.455 x 29.59 = 3,741.8. Diluted adds 5.215M pre-funded warrants ($0.0001 strike, outstanding at 2026-09-30), 3.82M from 6.957M options (weighted-average strike $13.35, treasury method at $29.59) and 6.09M unvested RSUs (counted in full, conservative), giving 141.6M. Performance-based RSUs are not quantified and are excluded. No convertible notes. The up-to-$200M at-the-market (ATM) program with TD Cowen, amended in November 2026, had sold no shares by the 10-Q filing, so no new shares are included.",
+  "cashUSDm": 259.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 119.3,
+  "debtNote": "SLR Investment term loan: $100.0M principal at 2026-09-30, due 2029-08-01, floating rate 9.69% at quarter end, plus $10.1M accrued final fees (contractual final fees total $13.9M: $6.95M due 2027-01-04 and the rest at maturity), plus $9.2M non-interest-bearing Ducentis promissory notes due about April 2027 and callable by holders from about November 2026. Total $119.3M. Leases ($5.2M long-term) are excluded; stockanalysis.com shows $123.8M total debt including leases. No convertible notes.",
+  "quarterlyOpexUSDm": 134.5,
+  "runwayGuidance": "10-Q: management believes existing resources are sufficient for at least 12 months from the filing, with no going-concern doubt, and says it may need more capital if that proves wrong. Q4 2025 release: management expects positive operating cash flow each quarter. Operating cash flow was +$18.9M in Q3 2026 and +$33.8M for nine months.",
+  "ltmRevenueUSDm": 508.7,
+  "consensusPriceTargetUSD": 40.38,
+  "analystRatingSummary": "7 Buy (5 Strong Buy, 2 Buy), 1 Hold, 0 Sell; mean target $40.38, median $40, range $34 to $48 (8 analysts; S&P Global via stockanalysis.com, Nov 2026). Finviz shows 9 Buy and 1 Hold from 10 analysts."
+ },
+ "otherAssetsUSDm": 40,
+ "otherAssetsNote": "My estimate of the present value of ex-US royalties: Sato (Japan, low double-digit to mid-teen royalties) and Huadong (Greater China and Southeast Asia, tiered royalties). No revenue from either partner was recorded in 2026. Partner milestones (up to $95.3M) sit in the franchise line, not here. No priority review vouchers or listed equity stakes.",
+ "thesis": {
+  "bull": [
+   "ZORYVE grows about 25 to 30% a year in 2027 and 2028 (consensus $703M in 2027 and $854M in 2028, versus $542M in 2026), driven by the new primary-care and pediatric sales team, cream label expansion to age 2 and stable gross-to-net.",
+   "Selling spending levels off near the Q3 2026 run-rate of about $100M a quarter (company guides Q4 near Q3) and operating margin rises from 7% in Q3 2026 toward 50% or more, so earnings catch up with revenue.",
+   "Consensus models sales still rising to about $1.7B by 2035; if that holds the franchise is worth more than the $1.5B peak used here.",
+   "INTEGUMENT-3 succeeds in moderate-to-severe atopic dermatitis and opens a larger patient pool above the current mild-to-moderate label.",
+   "Cream patents run to at least mid-2037 and foam patents to 2041-2042, so cream generics are 10 years away."
+  ],
+  "bear": [
+   "Revenue growth slowed from 65% (Q1) to 59% (Q2) to 45% (Q3 2026), and sequential growth fell from 23% to 11%; guidance of $535M to $545M implies only 8% to 15% sequential growth in Q4.",
+   "Payer pressure: sales depend on Medicare, Medicaid and PBM formularies, and the 2025 budget law cuts Medicaid funding.",
+   "Competition from Vtama (Organon), Opzelura (Incyte, $255M in Q3 2026, up 36%), generic steroids and calcineurin inhibitors, and Dupixent limits pricing and share.",
+   "The market cap is about 6.5x annualised sales and the stock already trades near model value, so a growth miss has little valuation cushion.",
+   "A $200M ATM program was renewed in November 2026 and short interest is 15% of float, so the stock can fall further on a growth miss and dilute if the company chooses to sell."
+  ],
+  "keyDebate": "Can ZORYVE keep growing 25% or more a year to about $1.5B while selling spending falls from 69% of sales to under 30%, or does growth fade toward $900M to $1.0B under payer discounting?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "Topline results and advance-or-stop decision from the company-run ZORYVE foam 0.3% Phase 2 proof-of-concept study in vitiligo (enrollment complete).",
+   "assetId": "roflumilast-foam-vitiligo",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 35,
+   "winLooksLike": "Clear repigmentation signal (facial F-VASI improvement versus baseline in a meaningful share of patients) and a decision to start Phase 3.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARQT/arcutis-announces-third-quarter-2026-financial-results-and-provides-ie3m5iag2p97.html"
+  },
+  {
+   "date": "2027-02-14",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Results and advance-or-stop decision from the ZORYVE foam 0.3% Phase 2 proof-of-concept study in hidradenitis suppurativa. The registered studies are small investigator-led trials (NCT07077902, 10 patients, open label, completed 2026-09-28, Tulane with Arcutis as collaborator); the company-run study is not identifiable on ClinicalTrials.gov.",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 30,
+   "winLooksLike": "Lesion count or HiSCR (hidradenitis suppurativa clinical response) improvement large enough to justify a controlled study; Incyte reads out Phase 3 ruxolitinib cream (TRuE-HS1 and HS2) in Q4 2026.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARQT/arcutis-announces-third-quarter-2026-financial-results-and-provides-ie3m5iag2p97.html"
+  },
+  {
+   "date": "2027-02-23",
+   "windowEnd": "2027-02-23",
+   "dateLabel": "23 Feb 2027",
+   "certainty": "fixed",
+   "event": "FDA target action date for the supplemental NDA (sNDA) for ZORYVE cream 0.05% in infants aged 3 to 24 months with mild-to-moderate atopic dermatitis (submitted 27 Apr 2026, accepted 8 Jul 2026).",
+   "assetId": "zoryve-marketed-franchise",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 92,
+   "winLooksLike": "Approval for infants down to 3 months with no new safety warning; adds a small pediatric segment and supports the pediatric sales team.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARQT/arcutis-announces-third-quarter-2026-financial-results-and-provides-ie3m5iag2p97.html"
+  },
+  {
+   "date": "2027-02-24",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with first 2027 sales guidance (prior years reported 25 Feb 2025 and 25 Feb 2026; date not yet announced).",
+   "assetId": "zoryve-marketed-franchise",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "2027 net product sales guidance midpoint at or above about $700M (consensus $703M, about 30% growth on $542M), Q4 2026 sales of $156M to $166M (implied by the $535M to $545M 2026 guidance), and a path to higher operating margin.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARQT/arcutis-announces-fourth-quarter-and-full-year-2025-financial-yewu9uchljny.html"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results (Q1 2026 reported 6 May 2026). First quarter is seasonally weakest because of insurance resets: Q1 2026 net product sales of $105.4M fell 17% from Q4 2025.",
+   "assetId": "zoryve-marketed-franchise",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Net product sales of about $135M or more (about 28% growth on $105.4M) and SG&A flat to down from the Q3 2026 level of $99.6M.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARQT/arcutis-announces-first-quarter-2026-financial-results-and-provides-3bhqg25itt4c.html"
+  },
+  {
+   "date": "2027-08-04",
+   "windowEnd": "2027-08-11",
+   "dateLabel": "Early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results (Q2 2026 reported 5 Aug 2026): first read on whether the primary-care and pediatric sales team is lifting prescriptions.",
+   "assetId": "zoryve-marketed-franchise",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Sequential growth of 10% or more, positive operating income and no further gross-to-net erosion.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARQT/arcutis-announces-second-quarter-2026-financial-results-and-provides-flazewm13cj3.html"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027",
+   "certainty": "estimated",
+   "event": "Topline from Huadong's Phase 3 of ZORYVE foam 0.3% in seborrheic dermatitis in China (n=309, start 12 Nov 2026, primary completion 30 Jun 2027 per ClinicalTrials.gov). Huadong sponsors; Arcutis is a collaborator and is eligible for up to $15.0M development and regulatory milestones. Huadong may not announce results publicly.",
+   "assetId": "zoryve-marketed-franchise",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "IGA (Investigator Global Assessment) success at week 8 clearly above vehicle, similar to the US STRATUM trial (79.5% versus 58.0%).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07683806"
+  },
+  {
+   "date": "2027-11-03",
+   "windowEnd": "2027-11-10",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results (Q3 2026 reported 4 Nov 2026): test of margin leverage after the 2026 SG&A build; management put the point where profit grows faster than sales at late 2027 or 2028.",
+   "assetId": "zoryve-marketed-franchise",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Operating margin above 15% (versus 7% in Q3 2026) with sales growth still above 25%.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARQT/arcutis-announces-third-quarter-2026-financial-results-and-provides-ie3m5iag2p97.html"
+  },
+  {
+   "date": "2028-02-23",
+   "windowEnd": "2028-03-02",
+   "dateLabel": "Late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results with 2028 guidance.",
+   "assetId": "zoryve-marketed-franchise",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "2027 sales near or above $700M and 2028 guidance implying about $850M (consensus $854M, 8 analysts, S&P Global snapshot 5 Nov 2026).",
+   "sourceUrl": "https://www.stocktitan.net/news/ARQT/arcutis-announces-fourth-quarter-and-full-year-2025-financial-yewu9uchljny.html"
+  },
+  {
+   "date": "2028-05-03",
+   "windowEnd": "2028-05-10",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results.",
+   "assetId": "zoryve-marketed-franchise",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Year-on-year growth above 20% and a visible rise in operating margin.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARQT/arcutis-announces-first-quarter-2026-financial-results-and-provides-3bhqg25itt4c.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "zoryve-marketed-franchise",
+   "drug": "roflumilast (topical)",
+   "brand": "ZORYVE",
+   "codes": "ARQ-151 (cream), ARQ-154 (foam)",
+   "indication": "Plaque psoriasis (cream 0.3% from age 2, foam 0.3% scalp and body from age 12), seborrheic dermatitis (foam 0.3% from age 9), mild-to-moderate atopic dermatitis (cream 0.15% from age 6, cream 0.05% ages 2 to 5)",
+   "modality": "small molecule",
+   "target": "PDE4 (phosphodiesterase 4)",
+   "mechanism": "Once-daily topical PDE4 inhibitor that lowers inflammatory signalling in skin without a steroid.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026 net sales were $143.9M, up 45% year on year and 11% from Q2 (foam $75.1M, cream 0.3% $37.8M, cream 0.15% $27.3M, cream 0.05% $3.7M); 2026 sales guidance $535M to $545M. Cream 0.3% label extended to age 2 on 29 Jun 2026; an infant (3 to 24 months) sNDA has a target action date of 23 Feb 2027.",
+   "designations": "None found; no orphan or breakthrough designation relevant to the marketed indications.",
+   "rights": "Arcutis owns US and rest-of-world rights under a July 2018 AstraZeneca license (low to high single-digit royalty on net sales, paid until the later of patent expiry and 10 years from first sale in each country; $5.0M and $10.0M sales milestones already paid, any remaining milestones unverified). Sato holds Japan and Huadong holds Greater China and Southeast Asia. The Kowa US promotion deal ended 23 Jan 2026 with no further payments owed.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Steady state at about $1.5B sales: cost of sales about 11% (Q3 2026 was 8.7%, and it already includes the AstraZeneca royalty of 3.0% of sales and 0.4% amortization; I assume royalty tiers lift this), R&D about 6% (about $90M, flat on the Q3 run-rate), SG&A about 28% (about $420M, close to the current $400M run-rate; Q3 2026 SG&A was 69% of sales) = 100 - 11 - 6 - 28 = 55. The draft subtracted the royalty twice. Consensus EBITDA implies about 66% in 2035, so 55 is conservative. Each 5 points of margin moves value by about $350M, or about $2.5 per diluted share.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Consensus total revenue (S&P Global via the Artemis estimates table, snapshot 5 Nov 2026, 8 analysts): $542M 2026, $703M 2027, $854M 2028, $1,134M 2030, $1,394M 2032, $1,732M 2035 (7 analysts, range $1.25B to $2.72B), then falling after cream generics from 2037. I use $1.5B for the approved indications, about 13% below the 2035 mean, for payer pressure and share loss, and keep the moderate-to-severe atopic dermatitis line separate at $200M. Cross-check: $1.5B at an assumed $5,000 net per patient-year is about 300,000 patients, or 1.8% of the 17.0M US patients on topicals for the three diseases (10-K); the $5,000 is my assumption.",
+   "currentAnnualSalesUSDm": 576,
+   "launchYear": 2022.7,
+   "yearsToPeak": 11,
+   "loeYear": 2039,
+   "loeBasis": "10-K: cream and foam patents expire not earlier than June 2037 (exclusivity 'through 2037' for cream); foam seborrheic dermatitis method patent 2041; 0.3% foam composition patent 2042. The AstraZeneca compound patent expired 27 Jan 2020 and oral roflumilast data exclusivity ended 23 Jan 2021. Cream is about half of sales, so I use a blend (2037.5 for cream, 2041 to 2042 for foam). Consensus revenue falls only to about $1.4B by 2040, consistent with foam holding. The 10-K says the company knows of a potential generic cream. Launch year is approximate: 2022 approval is confirmed, the first-sale date is not.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 95.3,
+   "posNextCatalystPct": 92,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "All lines are approved, so approval probability is 100. The next regulatory event, the infant cream 0.05% sNDA (23 Feb 2027), rests on an open-label Phase 2 in 101 infants with no serious adverse events and an approved sibling label for ages 2 to 5, so I put it at 92%. Milestones of $95.3M are Sato up to $10.0M regulatory and $30.0M sales, Huadong up to $15.0M development and regulatory and $40.3M sales.",
+   "keyTrial": "DERMIS-1/2 (Phase 3, plaque psoriasis, cream 0.3% vs vehicle, 8 weeks, ages 6+, n=576 vs 305); INTEGUMENT-1/2 (Phase 3, atopic dermatitis, cream 0.15% vs vehicle, 4 weeks, ages 6+, n=884 vs 453); STRATUM (Phase 3, seborrheic dermatitis, foam, n=304 vs 153); ARRECTOR (Phase 3, scalp and body psoriasis, foam, n=281 vs 151).",
+   "efficacy": "Psoriasis IGA success at week 8: 41.5% vs 5.8% (DERMIS-1) and 36.7% vs 7.1% (DERMIS-2). Scalp and body psoriasis S-IGA success (ARRECTOR): 66.4% vs 27.8%. Seborrheic dermatitis IGA success (STRATUM): 79.5% vs 58.0% (difference 20.6%, 95% CI 11.2 to 30.0). Atopic dermatitis vIGA-AD success at week 4: 32.0% vs 15.2% (INTEGUMENT-1) and 28.9% vs 12.0% (INTEGUMENT-2); ages 2 to 5: 25.4% vs 10.7% (difference 14.9%). Infants 3 to 24 months (open label, n=101, 96 evaluated at week 4): vIGA-AD success 34.4%, EASI-75 58.3%.",
+   "safety": "No boxed warning. Most common adverse reactions in the label: diarrhea 3.1%, headache 2.4%, insomnia 1.4%, nausea 1.2% (psoriasis cream); headache 2.9%, nausea 1.9% (atopic dermatitis cream); discontinuation for adverse reactions 1.0% (psoriasis, vehicle 1.3%) and 1.6% (atopic dermatitis, vehicle 1.1%). Foam propellants are flammable. Contraindicated in moderate-to-severe hepatic impairment (Child-Pugh B or C). No safety holds found. The extracted label text did not show a Warnings and Precautions section, so I could not confirm there are none.",
+   "evidenceGaps": "Atopic dermatitis effect size (about 17 points over vehicle) is modest next to oral and injectable options; no head-to-head data versus Opzelura or Vtama; no vehicle-controlled data in infants; real-world durability and gross-to-net trend are not disclosed by indication.",
+   "nextCatalyst": "FDA target action date 23 Feb 2027 for infant atopic dermatitis; Q4 2026 results and 2027 guidance expected about 24 Feb 2027.",
+   "competition": "Topical rivals are Vtama (tapinarof, Organon), Opzelura (ruxolitinib cream, Incyte; $255M in Q3 2026, up 36%), Eucrisa (Pfizer), calcineurin inhibitors and generic steroids and vitamin D analogs; oral Otezla (Amgen) and Dupixent (Sanofi, Regeneron) sit above. ZORYVE is steroid-free with no boxed warning and the broadest age and site label, but its atopic dermatitis effect size is below Opzelura's JAK data. Vtama, Eucrisa and Otezla details were not re-checked this session.",
+   "categoryName": "Non-steroidal topicals for psoriasis, seborrheic dermatitis and atopic dermatitis",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Vtama (tapinarof, Organon), Opzelura (ruxolitinib cream, Incyte), Eucrisa (crisaborole, Pfizer), Protopic and Elidel (calcineurin inhibitors, generics), Otezla (apremilast, Amgen), Dupixent (Sanofi and Regeneron)",
+   "risks": [
+    "Payer and PBM (pharmacy benefit manager) pressure on gross-to-net, plus Medicaid funding cuts under the 2025 budget law",
+    "Growth deceleration (65%, 59%, 45% year on year in Q1 to Q3 2026) as gross-to-net gains end",
+    "Generic cream entry from mid-2037 (cream is about half of sales)",
+    "Selling spend that does not convert into prescriptions"
+   ],
+   "sources": [
+    {
+     "name": "Arcutis Q3 2026 results press release (StockTitan)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/ARQT/arcutis-announces-third-quarter-2026-financial-results-and-provides-ie3m5iag2p97.html"
+    },
+    {
+     "name": "Arcutis 10-Q for the period ended 2026-09-30 (SEC)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1787306/000178730626000057/arqt-20260930.htm"
+    },
+    {
+     "name": "Arcutis 10-K for 2025 (SEC): patents, partners, market size",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1787306/000178730626000018/arqt-20251231.htm"
+    },
+    {
+     "name": "ZORYVE cream label (DailyMed)",
+     "date": "2026.07.20",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ec1bb0d1-f38a-4080-831a-68791d1d1fdb"
+    },
+    {
+     "name": "ZORYVE foam label (DailyMed)",
+     "date": "2026.10.07",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f9e0b4a9-a227-4947-b00c-41fb18d16589"
+    },
+    {
+     "name": "Arcutis Phase 2 infant atopic dermatitis results (StockTitan)",
+     "date": "2026.03.28",
+     "url": "https://www.stocktitan.net/news/ARQT/arcutis-presents-new-phase-2-results-in-infants-with-atopic-trz3g3si19b0.html"
+    },
+    {
+     "name": "Incyte Q3 2026 results, Opzelura sales (StockTitan)",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/INCY/incyte-reports-third-quarter-2026-financial-results-and-provides-yp60duvg1y6x.html"
+    },
+    {
+     "name": "Analyst forecasts and price targets (stockanalysis.com)",
+     "date": "2026.11.28",
+     "url": "https://stockanalysis.com/stocks/arqt/forecast/"
+    }
+   ]
+  },
+  {
+   "id": "roflumilast-cream-0-3-moderate-severe-ad",
+   "drug": "roflumilast cream 0.3%",
+   "brand": "ZORYVE",
+   "codes": "ARQ-151-323 (INTEGUMENT-3), NCT07916480",
+   "indication": "Moderate-to-severe atopic dermatitis, ages 6 and older (incremental to the approved mild-to-moderate label)",
+   "modality": "small molecule",
+   "target": "PDE4",
+   "mechanism": "Higher-strength topical PDE4 inhibitor aimed at patients with more severe atopic dermatitis than the 0.15% cream treats.",
+   "stage": "Phase 3",
+   "stageDetail": "INTEGUMENT-3 started 30 Oct 2026 and the first participant was enrolled by 5 Nov 2026; ClinicalTrials.gov lists primary completion 27 Apr 2028 and study completion 28 Mar 2029. The company gave no readout date.",
+   "designations": "None found.",
+   "rights": "Wholly owned by Arcutis (same AstraZeneca royalty as the marketed franchise).",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Same economics as the marketed franchise: cost of sales about 11% (includes the AstraZeneca royalty), R&D 6%, SG&A 28% at scale = 55. It sells through the existing sales force, so incremental margin is probably higher, but I keep 55 for consistency.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate: about 3% of roughly 1.3M US moderate-to-severe atopic dermatitis patients on topicals at about $5,000 net per patient-year = about $195M. The 1.3M figure and the $5,000 are my assumptions, not sourced. Consensus carries a separate US atopic dermatitis line ($218M in 2028, $436M in 2032) for the approved mild-to-moderate label; some overlap is possible, so I keep this line small. No published analyst estimate for this indication.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.8,
+   "yearsToPeak": 4,
+   "loeYear": 2037.5,
+   "loeBasis": "10-K: cream patents expire not earlier than June 2037; no patent term extension disclosed.",
+   "remainingDevCostUSDm": 45,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 63,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate is about 55%. I add for a validated mechanism and two prior atopic dermatitis Phase 3s at the lower 0.15% strength that beat vehicle on the same week-4 vIGA-AD endpoint, and for a clean 0.3% safety record in psoriasis; I subtract because 0.3% has no atopic dermatitis efficacy data and moderate-to-severe patients (vIGA-AD 3 or 4, EASI 5 or more, 3 to 30% body surface area) respond less to topicals.",
+   "keyTrial": "INTEGUMENT-3 (Phase 3, n=415, randomized 2:1 to cream 0.3% vs vehicle, 4-week double-blind then 48-week open-label extension, ages 6+).",
+   "efficacy": "No data yet. Primary endpoint is vIGA-AD success (clear or almost clear with at least 2-grade gain) at week 4; secondary endpoints are EASI-75 (Eczema Area and Severity Index) and itch response at week 4, and long-term safety to 52 weeks. For reference, the 0.15% cream reached 32.0% and 28.9% vs 15.2% and 12.0% in mild-to-moderate disease.",
+   "safety": "No data in this indication; the 0.3% strength has a clean profile in psoriasis (adverse-event discontinuation 1.0%, no boxed warning).",
+   "evidenceGaps": "No prior efficacy data for 0.3% in atopic dermatitis; unclear whether a vehicle-controlled 4-week win translates into payer coverage or use above the existing 0.15% label.",
+   "nextCatalyst": "INTEGUMENT-3 topline, not guided; ClinicalTrials.gov primary completion 27 Apr 2028 implies topline about mid-2028, after the 31 May 2028 catalyst cutoff.",
+   "competition": "Moderate-to-severe patients are mainly treated with Dupixent and other systemic agents; topicals are add-ons. Opzelura is the closest topical comparator ($255M sales in Q3 2026 across atopic dermatitis and vitiligo).",
+   "categoryName": "Moderate-to-severe atopic dermatitis: topical add-on therapies",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Opzelura (ruxolitinib cream, Incyte), Vtama (tapinarof, Organon), Dupixent (Sanofi and Regeneron), Eucrisa (crisaborole, Pfizer), Protopic (tacrolimus, generics)",
+   "risks": [
+    "No 0.3% efficacy data in atopic dermatitis",
+    "Payers may not pay a premium for the higher strength",
+    "Readout will probably fall after mid-2028, delaying launch"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07916480 (INTEGUMENT-3)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07916480"
+    },
+    {
+     "name": "Arcutis begins Phase 3 INTEGUMENT-3 enrollment (StockTitan)",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/ARQT/arcutis-begins-enrolling-phase-3-study-evaluating-zoryve-roflumilast-lz6h8hocvto7.html"
+    },
+    {
+     "name": "ZORYVE cream label (DailyMed)",
+     "date": "2026.07.20",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ec1bb0d1-f38a-4080-831a-68791d1d1fdb"
+    }
+   ]
+  },
+  {
+   "id": "arq-234-atopic-dermatitis",
+   "drug": "ARQ-234",
+   "brand": "",
+   "codes": "ARQ-234; ARQ-234-131; NCT07453602",
+   "indication": "Moderate-to-severe atopic dermatitis (adults)",
+   "modality": "protein or enzyme",
+   "target": "CD200 receptor (CD200R)",
+   "mechanism": "Injected fusion-protein agonist of the CD200R immune checkpoint, intended to damp overactive immune responses in atopic dermatitis.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1a/1b first-in-human study (n about 125) started 2 Mar 2026; the Q3 2026 release says it has moved into the multiple ascending dose part. Part A single-dose cohorts include adults with atopic dermatitis; ClinicalTrials.gov primary completion Apr 2028.",
+   "designations": "None.",
+   "rights": "Wholly owned through the 2022 Ducentis acquisition; $386.0M of contingent payments remain (development, regulatory and commercial milestones, plus a mid-single-digit percentage of annual net sales of certain products above $1.5B) and $9.2M of promissory notes are due about April 2027. Composition patent expected to expire 14 Jul 2038 before any term extension.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "Wholly owned primary-care-scale biologic, 40 to 45% operating margin, minus about 5 points for the Ducentis contingent payments spread over sales = 35.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "My estimate for a differentiated injectable in a market where Dupixent is the standard: about 4% of roughly 1.2M US moderate-to-severe biologic-eligible patients at about $25,000 net per year = $1.2B. The patient count and price are my assumptions. No analyst estimate found in the warehouse snapshot.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034,
+   "yearsToPeak": 6,
+   "loeYear": 2045.5,
+   "loeBasis": "Biologic: 12 years of exclusivity from an assumed mid-2033 approval, later than the 2038 patent date.",
+   "remainingDevCostUSDm": 280,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 11,
+   "posRationale": "Autoimmune Phase 1 to approval base rate is about 11%. I cut it because ARQ-234 has no human efficacy data, it is a first-in-human study, and the company reports only its own preclinical comparisons. The company says CD200R is clinically validated in atopic dermatitis by a similar molecule from another company; I could not verify that.",
+   "keyTrial": "ARQ-234-131 (Phase 1a/1b, n about 125, randomized, double-blind, placebo-controlled, sequential single and multiple ascending doses plus a proof-of-concept expansion; ages 18 to 65). Primary outcomes: adverse events and percent change in EASI at week 16.",
+   "efficacy": "No human data. Company reports preclinical potency, efficacy and pharmacokinetics (longer half-life) favourable to a clinically validated CD200R antibody; unverified by me.",
+   "safety": "No human data.",
+   "evidenceGaps": "No clinical efficacy, safety, dosing interval or immunogenicity data; no guided date for first data.",
+   "nextCatalyst": "No guided date; Part A is assessed at 16 weeks and Parts B and C at 30 weeks, and ClinicalTrials.gov primary completion is Apr 2028.",
+   "competition": "Atopic dermatitis is crowded with injectables and orals: Dupixent, Ebglyss, Adbry, Nemluvio, JAK inhibitors, and OX40-pathway antibodies in late development. Competitor names and development status are from prior knowledge and were not re-verified this session. ARQ-234 would need clearly less frequent dosing or a better safety profile to compete.",
+   "categoryName": "Atopic dermatitis: systemic biologics and novel immune checkpoint agents",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Dupixent (Sanofi and Regeneron), Ebglyss (lebrikizumab, Lilly), Adbry (tralokinumab, LEO Pharma), Nemluvio (nemolizumab, Galderma), Rinvoq (upadacitinib, AbbVie), amlitelimab (Sanofi), rocatinlimab (Amgen and Kyowa Kirin)",
+   "risks": [
+    "No human proof of concept",
+    "Crowded, high-bar market",
+    "$280M of remaining development cost with no partner, plus Ducentis contingent payments"
+   ],
+   "sources": [
+    {
+     "name": "Arcutis begins Phase 1a/1b study of ARQ-234 (StockTitan)",
+     "date": "2026.03.03",
+     "url": "https://www.stocktitan.net/news/ARQT/arcutis-begins-enrolling-phase-1a-1b-study-evaluating-arq-234-a-v00d5j867djs.html"
+    },
+    {
+     "name": "Arcutis 10-Q for the period ended 2026-09-30 (SEC)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1787306/000178730626000057/arqt-20260930.htm"
+    },
+    {
+     "name": "Arcutis 10-K for 2025 (SEC): ARQ-234 patent",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1787306/000178730626000018/arqt-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07453602",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07453602"
+    }
+   ]
+  },
+  {
+   "id": "roflumilast-foam-vitiligo",
+   "drug": "roflumilast foam 0.3%",
+   "brand": "ZORYVE",
+   "codes": "",
+   "indication": "Non-segmental vitiligo",
+   "modality": "small molecule",
+   "target": "PDE4",
+   "mechanism": "Topical PDE4 inhibition to reduce skin inflammation that drives melanocyte loss in vitiligo.",
+   "stage": "Phase 2",
+   "stageDetail": "Company-run Phase 2 proof-of-concept study fully enrolled (Q2 2026 release); topline and advance decision guided for Q4 2026. A separate 20-patient open-label pediatric study (Derm Texas, NCT07105254) has primary completion 1 Jul 2027.",
+   "designations": "None.",
+   "rights": "Wholly owned by Arcutis (AstraZeneca royalty applies).",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Same cost structure as the marketed franchise: cost of sales about 11% (includes royalty), R&D 6%, SG&A 28% = 55.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate: Opzelura is the only approved topical in vitiligo; Incyte does not split its sales by indication (2026 guidance $1.10B to $1.12B including a one-time $246M Medicaid benefit, about $0.86B without it). I assume a topical vitiligo segment of about $0.6B and a ZORYVE foam share of about 25%. The segment size and share are assumptions. The draft's $1.3B vitiligo segment had no source and exceeded all of Opzelura's sales.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "Foam method and composition patents expire 2041 to 2042 (10-K).",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 15,
+   "posRationale": "Phase 2 to approval base rate is about 15%. PDE4 inhibition is less proven in vitiligo than JAK inhibition, there is no human proof of concept, and the company's earlier JAK-class vitiligo study ARQ-252 (NCT04811131) was terminated in 2021, so I stay below base.",
+   "keyTrial": "Company-run Phase 2 proof-of-concept study, enrollment complete (design and size not disclosed and no registry entry found; the only registered vitiligo study is NCT07105254, a 20-patient open-label pediatric trial run by Derm Texas).",
+   "efficacy": "No data yet.",
+   "safety": "No vitiligo-specific data; foam safety in psoriasis and seborrheic dermatitis is clean (nasopharyngitis 1.5%, nausea 1.3% in seborrheic dermatitis; flammable propellant warning).",
+   "evidenceGaps": "No efficacy data, no controlled study, trial size and endpoint unknown to me.",
+   "nextCatalyst": "Phase 2 topline and advance decision by end of 2026.",
+   "competition": "Opzelura (Incyte) is approved in vitiligo and sales are growing 36% a year across indications; oral JAK inhibitors are in development (not re-verified). A PDE4 foam would need to match repigmentation to compete.",
+   "categoryName": "Vitiligo: topical repigmentation therapies",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Opzelura (ruxolitinib cream, Incyte), topical corticosteroids and calcineurin inhibitors (generics), narrowband UVB phototherapy (device standard of care)",
+   "risks": [
+    "PDE4 mechanism unproven in vitiligo",
+    "Low proof-of-concept odds",
+    "Phase 3 funding competes with launch spend"
+   ],
+   "sources": [
+    {
+     "name": "Arcutis Q3 2026 results press release (StockTitan)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/ARQT/arcutis-announces-third-quarter-2026-financial-results-and-provides-ie3m5iag2p97.html"
+    },
+    {
+     "name": "Arcutis Q2 2026 results press release (StockTitan)",
+     "date": "2026.08.05",
+     "url": "https://www.stocktitan.net/news/ARQT/arcutis-announces-second-quarter-2026-financial-results-and-provides-flazewm13cj3.html"
+    },
+    {
+     "name": "ClinicalTrials.gov vitiligo and roflumilast search (NCT07105254)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=vitiligo&query.intr=roflumilast&pageSize=20&fields=NCTId,BriefTitle,Phase,OverallStatus,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName,StartDate"
+    },
+    {
+     "name": "Incyte Q3 2026 results, Opzelura sales (StockTitan)",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/INCY/incyte-reports-third-quarter-2026-financial-results-and-provides-yp60duvg1y6x.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Arcutis 10-Q for the quarter ended 2026-09-30 (SEC EDGAR)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787306/000178730626000057/arqt-20260930.htm"
+  },
+  {
+   "name": "Arcutis Q3 2026 financial results press release (StockTitan)",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/ARQT/arcutis-announces-third-quarter-2026-financial-results-and-provides-ie3m5iag2p97.html"
+  },
+  {
+   "name": "Arcutis Q2 2026 financial results press release (StockTitan)",
+   "date": "2026.08.05",
+   "url": "https://www.stocktitan.net/news/ARQT/arcutis-announces-second-quarter-2026-financial-results-and-provides-flazewm13cj3.html"
+  },
+  {
+   "name": "Arcutis Q1 2026 financial results press release (StockTitan)",
+   "date": "2026.05.06",
+   "url": "https://www.stocktitan.net/news/ARQT/arcutis-announces-first-quarter-2026-financial-results-and-provides-3bhqg25itt4c.html"
+  },
+  {
+   "name": "Arcutis Q4 and full-year 2025 results press release (StockTitan)",
+   "date": "2026.02.25",
+   "url": "https://www.stocktitan.net/news/ARQT/arcutis-announces-fourth-quarter-and-full-year-2025-financial-yewu9uchljny.html"
+  },
+  {
+   "name": "Arcutis 10-K for 2025 (SEC EDGAR)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787306/000178730626000018/arqt-20251231.htm"
+  },
+  {
+   "name": "Analyst forecasts and price targets (stockanalysis.com)",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/arqt/forecast/"
+  },
+  {
+   "name": "Daily price history (stockanalysis.com)",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/arqt/history/"
+  },
+  {
+   "name": "Key statistics and news list (Finviz)",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=ARQT"
+  },
+  {
+   "name": "Q3 2026 earnings reaction article (Earnings Whispers via Finviz)",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/news/416322/arcutis-misses-badly-on-earnings-as-a-spending-surge-overshadows-a-zoryve-revenue-beat-and-higher-guidance"
+  },
+  {
+   "name": "Balance sheet, quarterly (stockanalysis.com)",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/arqt/financials/balance-sheet/?p=quarterly"
+  }
+ ],
+ "researchNotes": "VALUATION CHECK. The draft readout was $22.21 per diluted share. I could not run the exact model, so I replicated it roughly (S-curve, 21% tax, erosion after loss of exclusivity); my replication overstated early-stage lines but matched the marketed franchise within about 2%, so treat the figures below as approximate. With corrected inputs (franchise peak $1.5B, margin 55%, 11 years to peak; moderate-to-severe line margin 55%; vitiligo peak $150M; debt $119.3M) the franchise is worth about $3.8B to $3.9B at the 10.5% rate, and equity value is about $4.1B, or about $29 per diluted share, versus $29.59. The company is GAAP-profitable on the last twelve months (net income about $29.9M: $17.4M in Q4 2025 plus $12.5M in the nine months of 2026), so by the record definition it is profitable_commercial and the model uses 9%. At 9% the franchise is about $4.2B, equity value about $4.5B, or about $32 per diluted share (about 8% above the price). The analyst mean target of $40.38 corresponds to consensus 2035 revenue of $1.73B with a roughly 65% margin (consensus EBITDA is about $1.14B in 2035); I use a $1.5B peak and 55% margin and did not adopt consensus. The draft's valuation was low because of three input errors: the AstraZeneca royalty was subtracted twice (cost of sales already includes it), peak sales of $1.2B sat below consensus of $1.39B in 2032, and the peak-sales cross-check was wrong (7% of 17.0M patients at $5,000 is $5.9B, not $1.2B).\n\nWHY THE PRICE FELL. The draft said the stock closed $32.00 before Q3 results and called the Finviz -20.7% on 5 Nov an unreconciled data error. Price history shows the 4 Nov close was $34.05 (52-week high intraday $34.80), results came after the close, the 5 Nov close was $27.00 (-20.7%, volume 7.6M versus about 1.7M normal), and the low close was $25.55 on 6 Nov. The Finviz figure is correct. The stock is down 13% from 4 Nov.\n\nCORRECTIONS TO THE DRAFT. (1) Q4 2026 implied sales are $156M to $166M from the $535M to $545M guidance, not about $150M. (2) Cost of sales includes the AstraZeneca royalty, so the draft margin double counted it. (3) 2027 consensus is $703M, not $701M; 2028 consensus $854M is now verified. (4) The vitiligo market size of $1.3B had no source. (5) The AD line peak basis (4% of 1.3M at $5,000 = $260M) did not match the $200M used. (6) INTEGUMENT-3 readout is outside the catalyst window (primary completion 27 Apr 2028, topline likely mid-2028) and was removed from the catalyst list and closesGap; the draft dated it 2028-05-31 as a placeholder. (7) The completed 10-patient HS study NCT07077902 is investigator-led (Tulane, Arcutis collaborator, open label); the draft implied it was the company study. (8) Removed unverified claims: analysts asked about a mid-year prescription slowdown; one in three Medicare patients had non-preferred access; Nasdaq Global Select tier; 'up to $5.0M regulatory milestones still payable' to AstraZeneca; 'diarrhea 3.1% vs 0%'; a quote of 10-Q liquidity wording I saw only in paraphrase. (9) Added the foam flammable-propellant warning. (10) Debt now includes the $9.2M Ducentis notes. (11) INTEGUMENT-1/2 sample is 884 vs 453 for efficacy (885 is the safety pool).\n\nUNVERIFIED OR CONFLICTING. (1) Remaining AstraZeneca milestones beyond the $5.0M and $10.0M already paid, and the royalty tier schedule, were not found; the steady-state royalty of about 6% of sales is my assumption. (2) Consensus 2028 to 2036 revenue comes from the Artemis estimates table (S&P Global, snapshot 5 Nov 2026), which has no public URL; stockanalysis.com shows only 2026 openly. Consensus after 2035 has only 3 to 4 analysts. (3) Finviz shows 9 Buy, 1 Hold of 10; stockanalysis.com shows 7 Buy, 1 Hold of 8; I use stockanalysis.com. (4) Short interest: 15.0% of float (Finviz) versus 17.5% of float and 13.1% of shares (stockanalysis). (5) First-sale date of ZORYVE cream 0.3% (2022) not found; 2022.7 is an estimate. (6) Company IR pages and the corporate deck were not read. (7) Company-run vitiligo and hidradenitis Phase 2 studies could not be found on ClinicalTrials.gov, so size, design and endpoints are unknown. (8) ARQ-234 competitor list, Vtama and Eucrisa figures, and oral JAK vitiligo programs come from prior knowledge. (9) Price per patient ($5,000), moderate-to-severe patient count (1.3M), ARQ-234 market inputs, ex-US royalty value ($40M) and the $150M, $200M and $1.2B peaks of the three smaller lines are my estimates. (10) Whether any pre-funded warrants were exercised after 30 Sep 2026 is unknown; the 126.455M cover count is consistent with none.\n\nPROGRAMS LEFT OUT OR FOLDED. Hidradenitis suppurativa foam Phase 2 (decision Q1 2027) is a catalyst with no value line. Foam in checkpoint-inhibitor skin adverse events (Phase 2 being prepared, no date), the Phase 4 itch study INTEGUMENT-ITCH (NCT07560618, n=40) and infant atopic dermatitis (folded into the franchise) have no separate value. The foam pediatric MUSE trial (ages 2 to 11, enrollment complete) could support a future sNDA with no date. ARQ-255 (topical JAK, alopecia) appears in consensus estimates at under $40M a year by 2035 and is not valued. Ex-US: Huadong runs a China Phase 3 of foam in seborrheic dermatitis (NCT07683806). ARQ-234 data are not guided, so no catalyst is listed; primary completion is April 2028.\n\nGAP NOT CLOSED. At 10.5% the model sits within about 2% of the price and at 9% about 8% above it, so no gap needs explaining. The main open input is whether selling spending falls from 69% of sales to about 28% by the early 2030s; management has given no long-term margin target in the documents I read.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on corrected numbers: $29.59 is about 6.5x annualised sales and close to my model value of about $28 to $30 per diluted share. The shares fell 20.7% on 5 Nov 2026 (close $34.05 to $27.00) after Q3 EPS of $0.06 missed the $0.17 consensus, SG&A rose 60% to $99.6M, sales growth slowed to 45% from 59%, and management pushed operating leverage to late 2027 or 2028. A renewed $200M ATM program and 15% short interest add pressure.",
+  "marketFears": [
+   "Growth is fading (65%, 59%, 45% year on year in Q1 to Q3 2026; sequential growth 23% then 11%) while gross-to-net gains are used up.",
+   "Heavy SG&A spend on the Simone Biles campaign, a larger dermatology force and a new primary-care and pediatric team will not produce prescriptions.",
+   "Payer and PBM (pharmacy benefit manager) discounting and Medicaid funding cuts cap pricing.",
+   "A $200M ATM and low-priced equity sales if growth disappoints."
+  ],
+  "closesGap": [
+   {
+    "event": "Vitiligo Phase 2 topline and advance decision",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "Hidradenitis suppurativa Phase 2 results and decision",
+    "date": "2027-02-14"
+   },
+   {
+    "event": "FDA action on infant cream 0.05% atopic dermatitis sNDA",
+    "date": "2027-02-23"
+   },
+   {
+    "event": "Q4 2026 results and first 2027 sales and spend guidance (est.)",
+    "date": "2027-02-24"
+   },
+   {
+    "event": "Q1 2027 results: first test of seasonality and margin after SG&A build (est.)",
+    "date": "2027-05-05"
+   },
+   {
+    "event": "Q2 2027 results: effect of primary-care and pediatric team (est.)",
+    "date": "2027-08-04"
+   },
+   {
+    "event": "Q3 2027 results: operating margin versus 7% in Q3 2026 (est.)",
+    "date": "2027-11-03"
+   },
+   {
+    "event": "Q4 2027 results and 2028 guidance (est.)",
+    "date": "2028-02-23"
+   }
+  ],
+  "trapRisks": [
+   "Margin stays near 15 to 25% because SG&A keeps rising with sales; at a 45% steady-state margin the franchise is worth about $3.2B instead of about $4.0B.",
+   "Peak sales stop near $900M under payer pressure and share loss to Opzelura, Vtama and generics, which would cut franchise value to about $2.5B (approximate, scaled from the model).",
+   "Management sells stock under the $200M ATM at a low price, or spends cash on ARQ-234 ($280M remaining cost, $386M contingent payments to Ducentis holders) with a 5% chance of approval.",
+   "Mid-2037 cream generics erode about half of sales earlier than modelled; the 10-K notes a potential generic cream."
+  ],
+  "financing": "Operating cash flow is positive ($18.9M in Q3 2026, $33.8M for nine months), so there is no burn and runway is not limited by operations: cash is $259.8M against about $119M of debt and notes. The 10-Q says resources cover at least 12 months. Near-term cash calls are $6.95M (4 Jan 2027) and $9.2M of Ducentis notes (about April 2027). The $200M ATM (TD Cowen, amended November 2026) is the only visible financing tool; selling all of it at $29.59 would add about 6.8M shares, or 5.3% of basic shares. Term loan matures 1 Aug 2029.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "My model value is about $30 per diluted share at the 9% rate used here and about $28 at 10.5%, against a $29.59 price, so there is no meaningful discount. The $40.38 analyst mean needs consensus peak revenue of about $1.7B with a roughly 65% margin, above the $1.5B and 55% used here."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "ZORYVE (topical roflumilast)",
+  "reason": "ZORYVE is approved, wholly owned (about 3% AstraZeneca royalty only), carries exclusivity to 2039 and is growing 45% year on year at about $576M annualised sales across psoriasis, seborrheic dermatitis and, in 2026, atopic dermatitis, but the 55% pre-tax profit share is a steady-state figure at about $1.5B of sales, not today's economics, since selling spend is still 69% of sales. The clear weakness is that it is effectively a single product in a crowded topical class (Vtama, Opzelura, steroids, Dupixent above), with growth slowing from 65% to 45% and payer pressure, and the second leg is only label expansion (the atopic dermatitis 0.3% Phase 3 at 63% odds) plus unproven ARQ-234 (Phase 1) and vitiligo (Phase 2), so Franchise is not met.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "Payer, PBM and Medicaid pressure (2025 budget law cuts) could hold ZORYVE near $900M to $1.0B instead of $1.5B, with growth already decelerating from 65% to 45% and operating leverage pushed to late 2027 or 2028",
+   "Crowded topical class: Opzelura (Incyte, $255M in Q3 2026, up 36%), Vtama, generic steroids and calcineurin inhibitors, plus Dupixent and other systemics, cap pricing and share, especially in atopic dermatitis",
+   "No real second leg: ARQ-234 is Phase 1 at 5% approval odds, vitiligo is Phase 2 at 12%, and a failed atopic dermatitis 0.3% Phase 3 would leave a single-product company reliant on the $200M ATM and its dilution"
+  ],
+  "checked": true
+ }
+}

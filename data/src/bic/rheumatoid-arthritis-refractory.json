@@ -1,0 +1,212 @@
+{
+ "id": "rheumatoid-arthritis-refractory",
+ "drugToBeat": {
+  "drug": "upadacitinib (Rinvoq)",
+  "company": "AbbVie",
+  "why": "It is the only advanced therapy that beat another active drug in a randomized trial in biologic-inadequate responders (SELECT-CHOICE versus abatacept) and has the largest sales in the class ($8.3B in 2025, all indications)."
+ },
+ "incumbentFlaw": "Upadacitinib carries a boxed warning for serious infections, mortality, malignancy, MACE and thrombosis, with serious infections of 4.6 versus 2.3 per 100 patient-years on placebo, and its label is restricted to patients who failed a TNF blocker. Even at its best, only 30.0% of biologic-inadequate responders reached DAS28-CRP remission at Week 12 in SELECT-CHOICE, so about 70% do not, and none of its trials enrolled patients who failed two or more mechanisms.",
+ "scores": [
+  {
+   "drug": "upadacitinib",
+   "company": "AbbVie",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "SELECT-BEYOND Week 12 ACR20 65% vs 28% placebo, and superior to abatacept in SELECT-CHOICE (DAS28-CRP -2.52 vs -2.00); boxed warning."
+  },
+  {
+   "drug": "tocilizumab",
+   "company": "Roche (Genentech)",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "RADIATE 8 mg/kg Week 24 ACR20 50% vs 10% placebo (40 points) and the highest ACR50 odds ratio (10.03) in the 2026 Cochrane network meta-analysis; boxed warning for infections only, neutropenia and LDL rises."
+  },
+  {
+   "drug": "abatacept",
+   "company": "Bristol Myers Squibb",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 5,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "ATTAIN Month 6 ACR20 50% vs 20% placebo, the only advanced drug here with no boxed warning; lost to upadacitinib on DAS28-CRP in SELECT-CHOICE."
+  },
+  {
+   "drug": "rituximab",
+   "company": "Roche (Genentech)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "REFLEX Week 24 ACR20 51% vs 18% placebo with two IV infusions every 6 months or longer; boxed warning for infusion reactions, HBV reactivation and PML."
+  },
+  {
+   "drug": "sarilumab",
+   "company": "Sanofi",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "TARGET Week 12 ACR20 62.5% vs 37.6% (25.3 points, label text), neutropenia 10% and adverse-event discontinuation 8% vs 3% placebo."
+  },
+  {
+   "drug": "tofacitinib",
+   "company": "Pfizer",
+   "tracked": false,
+   "efficacy": 1,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "ORAL Step Month 3 ACR20 41% vs 24% placebo (17 points), the smallest placebo-adjusted effect of the approved options; boxed warning."
+  },
+  {
+   "drug": "imeroprubart",
+   "company": "Immunovant",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "Randomized-withdrawal Phase 2b kept ACR20 in 92.5% on 600 mg vs 75.6% on placebo (p=0.0139), about 40 patients per arm for 12 weeks; weekly subcutaneous injection, no serious adverse events, efficacy not comparable to induction trials."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "SELECT-CHOICE, NCT03086343",
+   "comparison": "Upadacitinib 15 mg daily versus abatacept IV, biologic-DMARD inadequate responders with RA (n=657, double-blind, 24 weeks)",
+   "status": "Completed (AbbVie)",
+   "readout": "Primary completion June 2019",
+   "result": "Week 12 DAS28-CRP change -2.52 vs -2.00 (difference -0.52, 95% CI -0.69 to -0.35, p<0.001, superior); remission 30.0% vs 13.3%.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03086343"
+  },
+  {
+   "trial": "ROC (Gottenberg), NCT01000441",
+   "comparison": "Non-TNF biologic (rituximab, abatacept or tocilizumab, clinician's choice) versus a second anti-TNF drug, adults with inadequate response to a first anti-TNF (n=300, open-label, pragmatic)",
+   "status": "Completed, published JAMA 2016",
+   "readout": "Published 20 Sep 2016",
+   "result": "EULAR good or moderate response at Week 24: 69% vs 52% (OR 2.06, 95% CI 1.27 to 3.37, p=0.004); low disease activity at Week 52: 41% vs 23%. Class-level comparison, not drug against drug.",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=27654603"
+  },
+  {
+   "trial": "TLL-018 versus tofacitinib, NCT06020144",
+   "comparison": "TLL-018 (mechanism not stated in the registry record) versus tofacitinib monotherapy, adults with inadequate response or intolerance to at least one biologic DMARD (n=459, Phase 3, double-blind)",
+   "status": "Completed (Hangzhou Highlightll), no results posted",
+   "readout": "Primary completion 15 Jan 2026 (actual); primary endpoint ACR50 at Week 24",
+   "result": "Not yet reported in the registry.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06020144"
+  },
+  {
+   "trial": "Tofacitinib + MTX versus upadacitinib + MTX, NCT07008846",
+   "comparison": "Tofacitinib versus upadacitinib, each with methotrexate (n=96, Phase 3); randomization and population not confirmed from the record I read",
+   "status": "Active, not recruiting",
+   "readout": "Not retrieved",
+   "result": "Not yet reported; details unverified.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07008846"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "IMVT",
+   "assetId": "imvt-1402-d2t-ra",
+   "drug": "imeroprubart (IMVT-1402)",
+   "status": "Possible candidate",
+   "evidenceGrade": "No comparative data",
+   "edge": "First FcRn blocker with a positive randomized primary endpoint in ACPA-positive D2T RA (Week 28 ACR20 maintained 92.5% vs 75.6% placebo, p=0.0139), with no serious or Grade 3 or higher adverse events and no boxed warning so far, against upadacitinib's boxed warning.",
+   "against": "Upadacitinib (Rinvoq), with abatacept and rituximab as the non-JAK options",
+   "proofEvent": "FDA End-of-Phase 2 feedback on whether the withdrawal-design trial can support registration, followed by a funded, placebo-controlled induction trial in D2T RA; no such trial has started and RA expansion sits outside the current operating plan.",
+   "proofDate": "2027-02-15",
+   "proofDateLabel": "Feb 2027, estimated (FDA discussions guided for late 2026, likely disclosed with fiscal Q3 results); a registrational readout is not dated and approval is not plausible before 2029 (analyst estimate)",
+   "whatWouldDisprove": "FDA rejecting the withdrawal design and requiring a new trial that the company does not fund, a controlled induction trial showing a placebo-adjusted effect below the 30 to 40 points of rituximab, abatacept and tocilizumab, safety events emerging in the undisclosed open-label data, or deep B-cell depleting therapy (CLN-978, CAR-T) producing drug-free remission in the same patients."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "tocilizumab (Actemra)",
+   "company": "Roche (Genentech)",
+   "why": "Largest placebo-adjusted ACR20 in TNF-failure trials (40 points at Week 24) and the highest ACR50 odds ratio (10.03) in the 2026 Cochrane network meta-analysis, without MACE or thrombosis boxed warnings; but pairwise differences were not significant and biosimilars are on the market."
+  },
+  {
+   "drug": "abatacept (Orencia)",
+   "company": "Bristol Myers Squibb",
+   "why": "The only approved option here with no boxed warning and $3.7B in 2025 sales; it lost to upadacitinib on DAS28-CRP in SELECT-CHOICE but is the safety bar for any new entrant."
+  },
+  {
+   "drug": "CLN-978",
+   "company": "Cullinan Therapeutics",
+   "why": "Subcutaneous CD19 x CD3 T-cell engager in a 37-patient Phase 1 in RA after two or more failed mechanisms (NCT06994143); company guidance is first data in December 2026, but no efficacy data exist and the primary endpoint is 48-week safety."
+  },
+  {
+   "drug": "TLL-018",
+   "company": "Hangzhou Highlightll",
+   "why": "Completed 459-patient Phase 3 head-to-head against tofacitinib in biologic-inadequate responders (NCT06020144); results are not posted and its mechanism is not stated in the record, so the claim is unverified."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov NCT06754462, IMVT-1402 in D2T RA (subcutaneous, 120 enrollment listed, updated Apr 2026)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06754462",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "Immunovant corporate update and D2T RA results (StockTitan)",
+   "url": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-kmh12vpb7km1.html",
+   "date": "2026-11-09"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03086343, SELECT-CHOICE",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03086343",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ROC trial, JAMA 2016 (PubMed 27654603)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=27654603",
+   "date": "2016-09-20"
+  },
+  {
+   "name": "Cochrane living network meta-analysis, bDMARD/tsDMARD-IR RA (PubMed 42440279)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42440279",
+   "date": "2026"
+  },
+  {
+   "name": "Sung and Lee network meta-analysis, TNF-IR RA (PubMed 33600008)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=33600008",
+   "date": "2021"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06020144, TLL-018 versus tofacitinib",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06020144",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06994143, CLN-978 in RA",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06994143",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT01021735, ORBIT (biologic-naive, excluded from head-to-head list)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT01021735",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "Rinvoq prescribing information (DailyMed, revised June 2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095",
+   "date": "2026-06-30"
+  },
+  {
+   "name": "IRIS-RA nipocalimab Phase 2a (PubMed 38942592)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38942592",
+   "date": "2024-07-01"
+  }
+ ],
+ "notes": "No randomized trial compares imeroprubart or any other FcRn blocker with an active drug, and no trial of any drug has enrolled patients who failed two or more mechanisms against an active comparator. The 2026 Cochrane network meta-analysis (bDMARD-IR RA, 19 trials) found no significant pairwise differences and low certainty for head-to-head comparisons; its point estimates favour tocilizumab 8 mg/kg (ACR50 OR 10.03) over upadacitinib (3.93), so upadacitinib is chosen as drug to beat on the strength of its randomized head-to-head win and sales, not on the network ranking. All efficacy numbers for approved drugs come from placebo-controlled induction trials in TNF-inhibitor failure with different timepoints (12 to 24 weeks), while imeroprubart's 92.5% is a maintenance rate in patients who already responded open-label, so no cross-trial gap can be drawn. Imeroprubart limits: the 300 mg arm failed, CDAI and SDAI secondaries were not significant, no IgG or ACPA data and no open-label safety numbers were disclosed. The registry says subcutaneous dosing; the company release does not state a route. The registry still lists 120 patients versus 117 analysed. The company record says an End-of-Phase 2 meeting is planned by end of 2026, but the 9 Nov 2026 release only says FDA discussions are planned for later this year; the Feb 2027 proof date is an estimate. ROC is a pragmatic open-label class-level comparison with clinician-chosen agents; ORBIT (NCT01021735, rituximab versus TNF, n=302) enrolled biologic-naive patients and is excluded. NCT07008846 randomization and population were not confirmed. Search snippets mention a negative branebrutinib Phase 2a and zemprocitinib long-term data; both are unverified here. Registry-only pipeline items (CAR-T, cizutamig, ADI-001, UTAA91) have no efficacy data. Sales for Olumiant, Actemra, Kevzara and rituximab remain unverified estimates from the class record.",
+ "_challenged": false,
+ "_changes": []
+}

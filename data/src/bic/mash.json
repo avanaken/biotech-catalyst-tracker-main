@@ -1,0 +1,298 @@
+{
+ "id": "mash",
+ "drugToBeat": {
+  "drug": "resmetirom (Rezdiffra)",
+  "company": "Madrigal Pharmaceuticals",
+  "why": "It is the first approved MASH drug (March 2024), holds the largest MASH share ($431.3M net sales in Q3 2026, more than 55,850 patients) and is the only approved drug with outcomes trials running in both F2-F3 and compensated cirrhosis; Wegovy (August 2025) has a larger placebo-adjusted histology effect but is an add-on indication to an obesity franchise."
+ },
+ "incumbentFlaw": "Its histology effect is the smallest among the drugs with data: at week 52 fibrosis improvement was 24.2% (80 mg) and 25.9% (100 mg) vs 14.2% on placebo (+10 to +12 points) and MASH resolution 25.9-29.9% vs 9.7% (+16 to +20), against +14.4 and +28.6 for semaglutide at week 72 and +31 fibrosis for efruxifermin at week 96 (cross-trial). Approval is still accelerated with no outcomes benefit shown, diarrhea is 26-33% vs 18% on placebo, and the label carries hepatotoxicity, gallbladder and statin-dose warnings.",
+ "scores": [
+  {
+   "drug": "resmetirom",
+   "company": "Madrigal Pharmaceuticals",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "MAESTRO-NASH (n=966 at week 52) showed +10 to +12 points fibrosis and +16 to +20 points MASH resolution over placebo; oral once daily, no boxed warning; no controlled data yet in cirrhosis."
+  },
+  {
+   "drug": "semaglutide (Wegovy)",
+   "company": "Novo Nordisk",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "ESSENCE week 72 interim: MASH resolution 62.9% vs 34.3% (+28.6) and fibrosis improvement 36.8% vs 22.4% (+14.4); weekly injection, boxed thyroid C-cell warning, MASH-specific GI rates unverified."
+  },
+  {
+   "drug": "efruxifermin",
+   "company": "Novo Nordisk (Akero)",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "HARMONY Phase 2b week 96, 50 mg: fibrosis improvement 49% vs 19% (+31); 28 mg was not significant; Phase 3 SYNCHRONY Histology reads out in 1H 2027 (guided by Akero)."
+  },
+  {
+   "drug": "pegozafermin",
+   "company": "Roche (89bio)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "ENLIVEN week 24 fibrosis improvement 22-27% vs 7% (+15 to +20) and ranked first in a 2025 network meta-analysis; only 24 weeks of data and tolerability rates unverified."
+  },
+  {
+   "drug": "VK2809",
+   "company": "Viking Therapeutics",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 3,
+   "note": "VOYAGE Phase 2b (n=248, company-reported): week 52 MASH resolution 69% vs 29% (+40) and fibrosis improvement 51% vs 34% (+17, p=0.03); oral, tolerability reported as clean but event rates unpublished; no Phase 3 or partner."
+  },
+  {
+   "drug": "ervogastat",
+   "company": "Madrigal Pharmaceuticals",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "MIRNA Phase 2b (n=255): monotherapy composite response 45-52% vs 38% placebo with every interval crossing zero; only the clesacostat combinations (63-66%) separated; twice-daily oral; no data with resmetirom."
+  },
+  {
+   "drug": "MGL-2086",
+   "company": "Madrigal Pharmaceuticals",
+   "tracked": true,
+   "efficacy": 1,
+   "safety": 1,
+   "convenience": 4,
+   "evidence": 1,
+   "note": "Phase 1 in healthy volunteers with no human data disclosed; efficacy and safety are scored at the floor because nothing is known, and the oral route is the only basis for the convenience score."
+  },
+  {
+   "drug": "MGL-0795",
+   "company": "Madrigal Pharmaceuticals",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 1,
+   "note": "Single-dose Phase 1 (US n=55): liver fat down up to 46% at week 12 in PNPLA3 I148M homozygotes, no effect in heterozygotes, no histology; requires genotyping and covers a genotype subgroup only."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "MK-6024-001 (NCT04944992)",
+   "comparison": "efinopegdutide 10 mg vs semaglutide 1.0 mg, adults with NAFLD defined by MRI-PDFF liver fat of 10% or more (no biopsy requirement stated), n=145, open-label",
+   "status": "Completed (Phase 2a; Merck)",
+   "readout": "Primary completion 2022-10-19; results posted 2023-11-15",
+   "result": "Week 24 relative liver fat reduction 72.7% vs 42.3% (difference 30.4 points, p<0.0001); weight change -8.5% vs -7.1% (not significant); adverse events 88.9% vs 72.6%; discontinuation for adverse events 5.6% vs 0%. Liver fat only, no histology, semaglutide at 1.0 mg rather than 2.4 mg.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04944992"
+  },
+  {
+   "trial": "GLORY-3 (NCT06884293)",
+   "comparison": "mazdutide (IBI362, up to 9 mg) vs semaglutide (up to 2.5 mg), Chinese adults with overweight or obesity and MAFLD, n=479",
+   "status": "Active, not recruiting (Phase 3; Innovent)",
+   "readout": "Primary completion estimated 2026-12-31",
+   "result": "Not yet reported. Primary endpoints at week 48 are body weight change and MRI-PDFF liver fat change; no biopsy endpoint.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06884293"
+  },
+  {
+   "trial": "NCT07713992",
+   "comparison": "mazdutide vs semaglutide 1 mg, type 2 diabetes with moderate to severe NAFLD",
+   "status": "Not yet recruiting (phase not listed)",
+   "readout": "Primary completion estimated 2027-12-31",
+   "result": "Not yet reported. Endpoints and randomization were not confirmed beyond the arm list (unverified).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07713992"
+  },
+  {
+   "trial": "NCT05877547",
+   "comparison": "efinopegdutide (three arms) vs placebo, with a semaglutide arm, precirrhotic NASH (Phase 2; Merck)",
+   "status": "Completed",
+   "readout": "Primary completion 2025-12-29",
+   "result": "Not yet reported in the sources opened. Whether semaglutide is a randomized comparator or a reference arm was not confirmed (unverified).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05877547"
+  },
+  {
+   "trial": "NCT07701005",
+   "comparison": "semaglutide vs tirzepatide, non-invasive hepatic and metabolic indices in overweight or obesity",
+   "status": "Completed (phase not listed)",
+   "readout": "Primary completion 2026-03-30",
+   "result": "Not seen. The registry record did not confirm randomization or a fatty liver population (unverified); it is not a MASH histology trial.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07701005"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "VKTX",
+   "assetId": "vk2809-mash",
+   "drug": "VK2809",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Oral thyroid receptor beta agonist with week 52 placebo-adjusted MASH resolution of +40 points (69% vs 29%) and fibrosis improvement of +17 points (51% vs 34%, p=0.03), against +16 to +20 and +10 to +12 for resmetirom; company-reported tolerability similar to placebo.",
+   "against": "resmetirom (Rezdiffra), the same-mechanism approved drug",
+   "proofEvent": "Signed partner that funds a Phase 3 or a Phase 2b/3 in compensated cirrhosis; no registrational trial exists, so a head-to-head or Phase 3 histology result is years away.",
+   "proofDate": "",
+   "proofDateLabel": "Undated (partnering talks ongoing per November 2026 deck)",
+   "whatWouldDisprove": "No partner and no Phase 3 start, or a negative MAESTRO-NASH OUTCOMES read in late 2027 that casts doubt on the thyroid receptor beta class; a Phase 3 fibrosis effect near resmetirom's +10 to +12 points would remove the numerical gap."
+  },
+  {
+   "ticker": "MDGL",
+   "assetId": "resmetirom-mash-f2-f3",
+   "drug": "resmetirom",
+   "status": "Possible candidate",
+   "evidenceGrade": "Indirect comparison",
+   "edge": "Only oral once-daily MASH drug with a Phase 3 safety base, no boxed warning, 55,850 patients and an ongoing outcomes trial; network meta-analyses place it behind tirzepatide, survodutide and pegozafermin on histology (MASH resolution risk ratio 2.56 to 3.07 vs placebo, against 6.00 for tirzepatide 15 mg), so its claim rests on convenience, tolerability and outcomes, not efficacy.",
+   "against": "Wegovy (semaglutide) and the FGF21 analogs (efruxifermin, pegozafermin); no randomized head-to-head versus resmetirom exists",
+   "proofEvent": "Phase 3 FGF21 histology readouts (SYNCHRONY Histology for efruxifermin, ENLIGHTEN-Fibrosis for pegozafermin) in 1H 2027, then MAESTRO-NASH 54-month outcomes (guided 2028).",
+   "proofDate": "2027-06-30",
+   "proofDateLabel": "1H 2027 (prior owners' guidance, unconfirmed by Novo and Roche)",
+   "whatWouldDisprove": "A Phase 3 FGF21 trial reproducing a fibrosis response near 49% with acceptable tolerability, a positive lanifibranor NATiV3 (Q4 2026), or a miss in the MAESTRO-NASH outcomes phase."
+  },
+  {
+   "ticker": "MDGL",
+   "assetId": "resmetirom-mash-cirrhosis-f4c",
+   "drug": "resmetirom",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Leads on timing in compensated cirrhosis: competitors' cirrhosis trials complete from June 2028 (pegozafermin) to 2033; open-label data (n=180) cut the share at high risk of clinically significant portal hypertension from 75% to 54.5% at year 2, which is uncontrolled.",
+   "against": "efruxifermin, whose SYMMETRY Phase 2b is the only controlled cirrhosis signal (week 96 fibrosis improvement 29% vs 11%, +16 points; the week 36 primary endpoint missed)",
+   "proofEvent": "MAESTRO-NASH OUTCOMES topline (n=845, event-driven, 80 mg vs placebo 3:1).",
+   "proofDate": "2027-12-31",
+   "proofDateLabel": "Late 2027 (guided; could move either way with event accrual)",
+   "whatWouldDisprove": "A miss on the composite of death, transplant and decompensation events, or a further delay; earlier pegozafermin cirrhosis histology data (89bio guided 2028) would also shrink the lead."
+  },
+  {
+   "ticker": "MDGL",
+   "assetId": "ervogastat-resmetirom-combination",
+   "drug": "ervogastat",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Possible all-oral add-on to resmetirom through a separate pathway (DGAT-2), but there are no data with resmetirom; alone it gave a 45-52% composite response vs 38% on placebo with every interval crossing zero.",
+   "against": "resmetirom alone, and GLP-1 or FGF21 add-ons",
+   "proofEvent": "Phase 1 interaction study with resmetirom (started October 2026), then the Phase 2 combination trial that starts in 2027; no readout date is guided.",
+   "proofDate": "",
+   "proofDateLabel": "Phase 2 start 2027; readout undated",
+   "whatWouldDisprove": "A Phase 2 combination that does not clearly exceed resmetirom alone (+10 to +12 points fibrosis), a lipid or tolerability cost, or a problematic interaction study."
+  },
+  {
+   "ticker": "MDGL",
+   "assetId": "mgl-2086-resmetirom-combination",
+   "drug": "MGL-2086",
+   "status": "Too early to tell",
+   "evidenceGrade": "Mechanism only",
+   "edge": "Single-pill combination of an oral GLP-1 agonist with resmetirom for the roughly 25% of Rezdiffra patients already on a GLP-1 drug; no human data are disclosed.",
+   "against": "resmetirom alone, Wegovy and separate oral GLP-1 tablets (Wegovy pill, orforglipron)",
+   "proofEvent": "Phase 1 pharmacokinetic and weight-loss data, then the Phase 2 combination histology trial planned for 2027.",
+   "proofDate": "",
+   "proofDateLabel": "Phase 2 start 2027; readout undated",
+   "whatWouldDisprove": "Phase 1 weight loss below orforglipron-class drugs, a liver enzyme signal, or evidence that separate GLP-1 plus Rezdiffra performs as well as the fixed-dose pill."
+  },
+  {
+   "ticker": "MDGL",
+   "assetId": "mgl-0795-pnpla3-sirna",
+   "drug": "MGL-0795",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Genotype-targeted add-on: liver fat down up to 46% at week 12 after one dose in PNPLA3 I148M homozygotes (company-reported, n=55 US Phase 1); no histology and no effect in heterozygotes.",
+   "against": "resmetirom and incretin or FGF21 drugs that treat all genotypes; PNPLA3 rivals AZD2693, ALN-PNP and LY3849891",
+   "proofEvent": "Phase 2 combination histology in homozygotes (trial planned for 2027); read-through from AstraZeneca AZD2693 Phase 2 data and Regeneron ALN-PNP (primary completion August 2027).",
+   "proofDate": "",
+   "proofDateLabel": "Phase 2 start 2027; readout undated (ALN-PNP read-through Aug 2027)",
+   "whatWouldDisprove": "No fibrosis improvement in homozygotes on top of resmetirom, or negative AZD2693 histology showing PNPLA3 silencing does not move fibrosis."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "efruxifermin",
+   "company": "Novo Nordisk (Akero)",
+   "why": "Largest fibrosis effect in the class: HARMONY week 96 improvement 49% vs 19% (+31 points) at 50 mg, and the only controlled cirrhosis signal (+16 points at week 96); SYNCHRONY Histology (n=1,650) reads out in 1H 2027, though the 28 mg dose and the SYMMETRY week 36 endpoint missed."
+  },
+  {
+   "drug": "semaglutide (Wegovy)",
+   "company": "Novo Nordisk",
+   "why": "Approved for F2-F3 MASH since August 2025 with a Phase 3 result of +28.6 points MASH resolution and +14.4 points fibrosis at week 72 plus 10.5% weight loss; held back by weekly injection, a boxed thyroid warning and a modest fibrosis effect."
+  },
+  {
+   "drug": "tirzepatide",
+   "company": "Eli Lilly",
+   "why": "SYNERGY-NASH Phase 2 week 52 MASH resolution 44-62% vs 10% and fibrosis improvement 51-55% vs 30% (imputed biopsies); ranks near the top of 2025 and 2026 network meta-analyses, but Phase 3 is an outcomes master protocol finishing August 2030."
+  },
+  {
+   "drug": "pegozafermin",
+   "company": "Roche (89bio)",
+   "why": "Ranked first on fibrosis (SUCRA 79.9) and MASH resolution (91.8) in a 2025 network meta-analysis of 29 trials, with a every-two-weeks dosing option; the data are 24-week Phase 2b only and Phase 3 timing under Roche is unconfirmed."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov MK-6024-001, efinopegdutide vs semaglutide (NCT04944992)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04944992"
+  },
+  {
+   "name": "ClinicalTrials.gov GLORY-3, IBI362 vs semaglutide (NCT06884293)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06884293"
+  },
+  {
+   "name": "ClinicalTrials.gov SYNERGY-Outcomes master protocol (NCT07165028)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07165028"
+  },
+  {
+   "name": "ClinicalTrials.gov NATiV3 lanifibranor (NCT04849728)",
+   "url": "https://clinicaltrials.gov/study/NCT04849728"
+  },
+  {
+   "name": "ClinicalTrials.gov MAESTRO-NASH OUTCOMES (NCT05500222)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05500222"
+  },
+  {
+   "name": "Network meta-analysis of pharmacological therapies for fibrosis regression and MASH resolution, Hepatology (PubMed 39903735)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39903735",
+   "date": "2025-02-04"
+  },
+  {
+   "name": "Network meta-analysis of pharmacotherapies for MASLD fibrosis F1-F3, J Transl Med (PubMed 42192439)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42192439",
+   "date": "2026"
+  },
+  {
+   "name": "Resmetirom vs efruxifermin comparative analysis (PubMed 41947319)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41947319",
+   "date": "2026"
+  },
+  {
+   "name": "Madrigal Q3 2026 results press release (SEC 8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069093/exhibit991-93026earningspr.htm",
+   "date": "2026-11-03"
+  },
+  {
+   "name": "Harrison et al., resmetirom MAESTRO-NASH, NEJM (PubMed 38324483)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38324483",
+   "date": "2024-02-08"
+  },
+  {
+   "name": "Sanyal et al., semaglutide ESSENCE, NEJM (PubMed 40305708)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40305708",
+   "date": "2025-04-30"
+  },
+  {
+   "name": "Viking Therapeutics VK2809 pipeline page (VOYAGE results)",
+   "url": "https://www.vikingtherapeutics.com/pipeline/vk2809/"
+  },
+  {
+   "name": "Efruxifermin HARMONY 96-week results, Lancet (PubMed 40818852)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40818852"
+  }
+ ],
+ "notes": "No randomized head-to-head trial exists between any two MASH drugs on a biopsy endpoint, and none involves a tracked drug; the only active-comparator trials found are semaglutide against efinopegdutide (liver fat, completed), mazdutide (liver fat, ongoing) and unconfirmed registry entries, all in fatty liver populations without histology. SYNERGY-Outcomes (NCT07165028) runs tirzepatide and retatrutide each against its own placebo, so it is not a head-to-head. All efficacy comparisons are cross-trial or network meta-analysis: timepoints run from 24 to 96 weeks, populations differ (F1-F3 vs F2-F3), only resmetirom and semaglutide have Phase 3 histology, and VK2809 figures are company-reported. Network meta-analysis abstracts reported SUCRA or risk ratios but not full effect sizes for every drug, VK2809 was in none of them, and survodutide ranked highest in the 2026 F1-F3 analysis (SUCRA 92.0) despite nausea of 66% vs 23% in Phase 2. Resmetirom is classed as a possible candidate rather than proven best because no challenger has been tested against it and indirect data place it behind the incretins and FGF21 analogs on histology; it is the drug to beat on share, outcomes program and convenience. NATiV3 (lanifibranor) had not reported as of 26 November 2026 (the registry lists a September 2026 primary completion), so it is a pending proof event for the class. MAESTRO-NASH OUTCOMES primary completion on ClinicalTrials.gov (December 2026) predates company guidance of late 2027. Unverified: NCT05877547 and NCT07701005 comparator roles and randomization, NCT07713992 endpoints, pegozafermin Phase 3 doses, Wegovy MASH-specific adverse event rates, and SYNCHRONY and ENLIGHTEN timing under Novo and Roche.",
+ "_challenged": false,
+ "_changes": []
+}

@@ -1,0 +1,410 @@
+{
+ "id": "pneumococcal-vaccines",
+ "name": "Pneumococcal conjugate vaccines (adult and infant)",
+ "area": "Infectious disease and vaccines",
+ "definition": "Vaccines that link Streptococcus pneumoniae capsular polysaccharides to a carrier protein to prevent invasive pneumococcal disease (IPD, such as bloodstream infection and meningitis), pneumonia and, in children, otitis media. Covered patients are infants and children (a 4-dose series at 2, 4, 6 and 12 to 15 months) and adults, now routinely from age 50 in the US.",
+ "epidemiology": "Pneumococcus causes roughly 30,000 IPD cases and more than 3,000 IPD deaths a year in the US, plus far more non-bacteremic pneumonia (CDC estimates, unverified). The adult target population is every US adult aged 50 and over, since the CDC extended its recommendation to ages 50 to 64 (Pfizer's Q4 2025 release cites it as a driver of adult uptake). Pediatric use is universal in the US and most high-income markets, and global childhood deaths from pneumococcus number in the hundreds of thousands a year (unverified).",
+ "standardOfCare": "Adults receive one dose of a conjugate vaccine, either Pfizer's Prevnar 20 (20 serotypes) or Merck's Capvaxive (21 serotypes, adult-focused), with Merck's Vaxneuvance (15 serotypes) used less often. Infants receive four doses of Prevnar 20 or Vaxneuvance, and Prevnar 13 is still sold. Capvaxive's June 2026 label also covers children aged 2 to 17 at increased risk, and the pneumonia indications of Prevnar 20 (7 serotypes) and Capvaxive are accelerated approvals based on antibody function, not clinical benefit.",
+ "standardOfCareShort": "Prevnar 20, Capvaxive, Vaxneuvance",
+ "marketSize": "The three leaders sold about $8.1B in 2025: Pfizer's Prevnar family $6,494M (US $4,151M, international $2,342M), Merck's Vaxneuvance $825M and Capvaxive $759M (sum calculated here). In 2026 the class is shifting: Prevnar family sales fell $180M (10% operationally) in Q3 2026 on lower US vaccination rates and adult share loss, Capvaxive grew to $588M in the first nine months (from $480M), and Vaxneuvance fell to $545M (from $685M).",
+ "unmetNeed": "Current vaccines leave a large share of circulating adult and child IPD serotypes uncovered, and the serotypes that cause disease keep shifting after each vaccine launch. Serotype 3 responses to older conjugates are weaker than for other serotypes, and US adult vaccination rates and net prices are falling.",
+ "drugs": [
+  {
+   "drug": "VAX-31 (adult)",
+   "brand": "",
+   "company": "Vaxcyte, Inc.",
+   "ticker": "PCVX",
+   "tracked": true,
+   "trackedTicker": "PCVX",
+   "mechanism": "31-valent pneumococcal conjugate vaccine that links each capsular polysaccharide to a carrier protein at defined sites using cell-free protein synthesis, which limits carrier load and allows more serotypes per dose.",
+   "modality": "Vaccine, 31-valent capsular polysaccharide conjugate",
+   "status": "Phase 3",
+   "statusDetail": "OPUS-1 met all co-primary endpoints on 5 Oct 2026; OPUS-2 and OPUS-3 report in H1 2027; a manufacturing consistency study is the last Phase 3 study before the BLA, guided for H1 2028.",
+   "dosing": "Single intramuscular dose (Phase 3 per-serotype dose not confirmed, unverified)",
+   "keyTrial": "OPUS-1 (NCT07284654), Phase 3, n=4,047 dosed, randomized, double-blind; adults 50+ 1:1:1 to VAX-31, Prevnar 20 or Capvaxive (3,572 adults); 475 adults 18 to 49 randomized 3:1 to VAX-31 or Prevnar 20 for immunobridging.",
+   "efficacy": "All 32 co-primary comparisons met in adults 50+: OPA geometric mean ratio non-inferiority (lower 95% bound above 0.667) for all 28 shared serotypes and superiority (lower bound above 2.0) for the 3 unique serotypes plus cross-reactive 20B. Single-comparator analyses: 20 of 20 non-inferior to Prevnar 20 and 17 of 19 to Capvaxive; serotypes 3 and 12F missed 0.667 against Capvaxive but cleared the historical 0.5 bound. Immunobridging from ages 18 to 49 to 50 to 64 met 321 of 321 comparisons.",
+   "safety": "The release states no serious adverse event was related to vaccine and no participant stopped for an adverse event; reactions were mostly mild to moderate and mostly resolved within 48 hours, with no rates given. Company briefing figures not found in the release text (unverified): serious adverse events 1.2% versus 1.1% with Prevnar 20 and 1.1% with Capvaxive; unsolicited events 6.3% versus 8.3% and 8.1%; Phase 1/2 solicited events 83% at the high dose versus 71% with Prevnar 20.",
+   "differentiation": "Broadest announced serotype coverage in adults (about 95% of US adult 50+ IPD, company estimate, 13 to 36 points more than current vaccines) with a safety profile described as similar to both comparators.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://www.stocktitan.net/news/PCVX/vaxcyte-reports-positive-topline-data-from-opus-1-the-pivotal-adult-g3angvbrwo3q.html"
+  },
+  {
+   "drug": "VAX-31 (infant)",
+   "brand": "",
+   "company": "Vaxcyte, Inc.",
+   "ticker": "PCVX",
+   "tracked": true,
+   "trackedTicker": "PCVX",
+   "mechanism": "The same 31-valent site-specific conjugate vaccine given as a four-dose infant series.",
+   "modality": "Vaccine, 31-valent capsular polysaccharide conjugate",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 dose-finding study is fully enrolled (about 900 infants); topline primary series and booster data by end of H1 2027; Phase 3 with VAX-31 or VAX-24 planned afterward but not yet agreed.",
+   "dosing": "Four intramuscular doses at 2, 4, 6 and 12 to 15 months",
+   "keyTrial": "NCT06720038, Phase 2, n=900 (905 in a Jan 2026 release), randomized, double-blind dose-finding versus Prevnar 20 in three stages; Mid, High and Optimized Dose arms continue (Low Dose closed to enrollment in Sep 2025).",
+   "efficacy": "No VAX-31 infant data yet. Read-across from VAX-24 infants (n=803): Low and Mid doses met seroconversion non-inferiority for 20 of 24 serotypes after dose 3, and 18 to 19 of 24 met the IgG ratio target after the booster.",
+   "safety": "No VAX-31 infant safety data released. VAX-24 in infants had tolerability similar to Prevnar 20 with no related serious adverse events through six months.",
+   "differentiation": "Designed to cover about 91% of US IPD in children under 5 (company estimate), versus about 84% for Pfizer's 25-valent candidate, but it trails Pfizer's infant Phase 3 by roughly two years.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://www.stocktitan.net/news/PCVX/vaxcyte-advances-adult-and-infant-programs-for-vax-31-a-potential-yc809s3puo6d.html"
+  },
+  {
+   "drug": "Prevnar 20 (pneumococcal 20-valent conjugate vaccine)",
+   "brand": "Prevnar 20 (Prevenar 20 / Apexxnar ex-US)",
+   "company": "Pfizer",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "20-valent CRM197-conjugated pneumococcal polysaccharide vaccine (PCV13 serotypes plus 8, 10A, 11A, 12F, 15B, 22F, 33F).",
+   "modality": "Vaccine, 20-valent conjugate",
+   "status": "Approved",
+   "statusDetail": "US adults June 2021 (month unverified); infants and children 6 weeks to 17 years April 2023 (label revision date). Adult pneumonia on 7 serotypes is under accelerated approval.",
+   "dosing": "Adults: single intramuscular dose. Infants: four doses at 2, 4, 6 and 12 to 15 months, with catch-up schedules.",
+   "keyTrial": "Adult Study 1, Phase 3, adults 60+, Prevnar 20 versus Prevnar 13 and PPSV23 (n unverified); infant Studies 8 to 10 versus Prevnar 13 (2,232 Prevnar 20 recipients in the 6-month serious adverse event pool).",
+   "efficacy": "Adults 60+: OPA ratios versus Prevnar 13 of 0.76 (serotype 6A) to 1.00 (serotype 14) for 13 shared serotypes, all non-inferior (lower bound above 0.5); 6 of 7 added serotypes non-inferior versus PPSV23, with serotype 8 missing (ratio 0.55, lower bound 0.49). Infants (Study 8): 14 of 20 serotypes met the percent-at-threshold IgG criterion after dose 3; serotypes 1, 3, 4, 9V, 12F and 23F missed, though IgG concentration and OPA data supported all six.",
+   "safety": "Adult serious adverse events within 6 months 1.5% (67 of 4,552) versus 1.8% with Prevnar 13 or other controls; in adults 60+ injection-site pain over 50%, muscle pain and fatigue over 30%; no boxed warning. Infant serious adverse events 4.5% (101 of 2,232) versus 3.7% with Prevnar 13, and two febrile seizures after dose 4 were judged possibly related.",
+   "differentiation": "Incumbent with both adult and infant labels, the broadest real-world use base and an otitis media indication.",
+   "annualSalesUSDm": 6494,
+   "salesYear": "2025 (Prevnar family incl. Prevnar 13)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4e2cf51-e6a8-4103-bb1d-6120c6474ff8"
+  },
+  {
+   "drug": "Capvaxive (pneumococcal 21-valent conjugate vaccine, V116)",
+   "brand": "Capvaxive",
+   "company": "Merck & Co.",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Adult-focused 21-valent CRM197 conjugate vaccine chosen for serotypes causing adult disease; 10 serotypes shared with Prevnar 20 plus 11 unique ones.",
+   "modality": "Vaccine, 21-valent conjugate",
+   "status": "Approved",
+   "statusDetail": "US adults 18+ June 2024; label revised June 2026 to add children 2 to 17 at increased risk. Pneumonia indication is under accelerated approval.",
+   "dosing": "Single 0.5 mL intramuscular dose",
+   "keyTrial": "Study 1 (NCT05425732), Phase 3, 2,362 pneumococcal-naive adults 50+ randomized to Capvaxive or Prevnar 20; pediatric Study 7, n=882 aged 2 to 17 at increased risk, randomized 3:2 to Capvaxive or Pneumovax 23.",
+   "efficacy": "Non-inferior to Prevnar 20 on all 10 shared serotypes (OPA ratios 0.76 for 19A to 1.55 for serotype 3) and superior on 10 of 11 unique serotypes (ratios 3.30 for 15A to 38.71 for 24F); serotype 15C (ratio 2.03) did not reach statistical superiority.",
+   "safety": "Adults 50+: injection-site pain 41.2%, fatigue 19.7%, headache 11.0% (ages 18 to 49: 73.1%, 36.0%, 27.5%); serious adverse events within 6 months in adults 18+ (Studies 1 to 4) 1.4% versus 2.0% with comparators; in ages 2 to 17, 5.5% versus 7.2% with Pneumovax 23; no boxed warning.",
+   "differentiation": "First adult-focused pneumococcal conjugate vaccine, with the broadest approved adult serotype coverage and growing ex-US uptake, though US sales fell on lower adult vaccination rates and net pricing.",
+   "annualSalesUSDm": 759,
+   "salesYear": "2025",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a264c2f-d2f8-4ab5-bc5e-fbed0001ede6"
+  },
+  {
+   "drug": "Vaxneuvance (pneumococcal 15-valent conjugate vaccine, V114)",
+   "brand": "Vaxneuvance",
+   "company": "Merck & Co.",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "15-valent CRM197 conjugate vaccine: Prevnar 13 serotypes plus 22F and 33F.",
+   "modality": "Vaccine, 15-valent conjugate",
+   "status": "Approved",
+   "statusDetail": "US adults July 2021; infants and children 6 weeks and older 2022 (month unverified). Invasive disease indication only; label revised June 2026.",
+   "dosing": "Adults: single intramuscular dose. Infants: four doses at 2, 4, 6 and 12 to 15 months.",
+   "keyTrial": "Infant Study 8 (860 Vaxneuvance, 860 Prevnar 13) and Studies 9 to 11; adult Study 1 (adults 50+) versus Prevnar 13.",
+   "efficacy": "Adults 50+: non-inferior to Prevnar 13 on all 13 shared serotypes (OPA ratios 0.68 for serotype 4 to 1.25 for 6B), higher for serotype 3 (1.62), 22F (32.52) and 33F (7.19). Infants: non-inferior on all 13 shared serotypes after dose 4 (lowest lower bound 0.54, serotype 6A) but serotype 6A narrowly missed after dose 3 (lower bound 0.48).",
+   "safety": "Infants: irritability 57.3% to 63.4%, fever per dose 15.2% to 19.2% (versus 12.6% to 18.3% with Prevnar 13), serious adverse events 9.6% versus 8.9%. Adults 50+ (Study 2): injection-site pain 66.8% versus 52.2% with Prevnar 13; no boxed warning.",
+   "differentiation": "Infant alternative to Prevnar 20 with similar tolerability, but narrower coverage, no pneumonia indication and shrinking sales.",
+   "annualSalesUSDm": 825,
+   "salesYear": "2025",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1158fa93-ef41-4a29-8252-9251f94c53c8"
+  },
+  {
+   "drug": "PF-07872412 (25-valent PCV, 25vPnC)",
+   "brand": "",
+   "company": "Pfizer",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Fourth-generation 25-valent conjugate vaccine adding five serotypes to Prevnar 20 (names 15A, 23A, 23B, 24F and 35B, unverified) with an improved serotype 3 response.",
+   "modality": "Vaccine, 25-valent conjugate",
+   "status": "Phase 3",
+   "statusDetail": "Infant Phase 3 trials began May 2026 (primary completion Dec 2028 and Jun 2029); adult three-lot Phase 3 in ages 18 to 49 reads out around Apr 2027; 35-valent adult candidate to start clinical development by end of 2026.",
+   "dosing": "Infants: four intramuscular doses (Phase 2 schedule matched Prevnar 20); adults: single dose",
+   "keyTrial": "Infant Phase 2 NCT06524414 (n=605, versus Prevnar 20 and a PCV15 group); infant Phase 3 NCT07629440 (n=3,230) and NCT07573462 (n=2,400); adult NCT07794748 (n=4,701, ages 18 to 49, three lots versus Prevnar 20, started Sep 2026).",
+   "efficacy": "Infant Phase 2: responses to all 25 serotypes, described by Pfizer as equivalent to Prevnar 20 on shared serotypes; serotype 3 IgG concentration 8.8-fold higher after dose 3 and about 15-fold after dose 4. No statistical margins released.",
+   "safety": "Local reactions, systemic events and adverse events balanced with Prevnar 20 in infants; no related serious adverse events.",
+   "differentiation": "Furthest along of the fourth-generation candidates in infants, with a serotype 3 improvement; covers about 84% of US IPD in children under 5 (company estimate).",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/PFE/pfizer-s-25-valent-pediatric-pneumococcal-conjugate-vaccine-tg9lszht7zof.html"
+  },
+  {
+   "drug": "SP0202 / GBP410 (21-valent PCV)",
+   "brand": "",
+   "company": "Sanofi and SK bioscience",
+   "ticker": "SNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "21-valent pneumococcal conjugate vaccine developed by SK bioscience with Sanofi, studied first in infants.",
+   "modality": "Vaccine, 21-valent conjugate",
+   "status": "Phase 3",
+   "statusDetail": "Four registered pediatric Phase 3 trials verified (the company record counts six), with primary completions from 2026-12-01 to 2027-10-22; the catch-up study completes Dec 2026.",
+   "dosing": "Infants: four intramuscular doses at about 2, 4, 6 and 12 to 15 months",
+   "keyTrial": "NCT06736041, Phase 3, n=1,714 infants, PCV21 versus Prevnar 20, primary endpoints IgG seroresponse (0.35 mcg/mL) and GMC after dose 3 and GMC after dose 4; NCT06824194 safety study n=2,360; NCT07348692 lot consistency n=2,195.",
+   "efficacy": "No Phase 3 results public as of 25 Nov 2026.",
+   "safety": "No Phase 3 safety data public.",
+   "differentiation": "Large-company infant PCV with a head-to-head design against Prevnar 20; no adult program found in the registries searched.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06736041"
+  },
+  {
+   "drug": "VAX-24",
+   "brand": "",
+   "company": "Vaxcyte, Inc.",
+   "ticker": "PCVX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "24-valent site-specific conjugate vaccine (Prevnar 20 serotypes plus four additional serotypes).",
+   "modality": "Vaccine, 24-valent conjugate",
+   "status": "Phase 2",
+   "statusDetail": "Final infant Phase 2 data Nov 2025; no Phase 3 start announced, VAX-31 is prioritized and VAX-24 is kept as an alternative infant Phase 3 candidate.",
+   "dosing": "Infants: four intramuscular doses at 2, 4, 6 and 12 to 15 months",
+   "keyTrial": "Infant Phase 2 dose-finding, n=803, observer-blind, Low, Mid and Mixed dose versus Prevnar 20.",
+   "efficacy": "After dose 3, Low and Mid doses met seroconversion non-inferiority for 20 of 24 serotypes and Mixed for 19; after the booster, Mixed met the IgG ratio target (above 0.6) for 19 of 24 and Mid for 18 of 24; the four unique serotypes met all criteria at all doses.",
+   "safety": "Similar to Prevnar 20 at all doses with no related serious adverse events through six months.",
+   "differentiation": "Shows the serotype-miss risk that higher VAX-31 infant doses must fix.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/PCVX/vaxcyte-reports-third-quarter-2025-financial-results-and-provides-wjre0n3z0oni.html"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Serious adverse events within 6 months after a single adult dose (all-cause)",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Prevnar 20 (Studies 1 to 6) and Capvaxive (Studies 1 to 4) figures are pooled across label studies of adults 18+ against different comparators; VAX-31 is one trial of adults 50+ and its figure comes from a company briefing not found in the release text. Rates are mostly unrelated events and not tested for differences, so the three are indistinguishable.",
+   "values": [
+    {
+     "drug": "Prevnar 20 (pneumococcal 20-valent conjugate vaccine)",
+     "value": 1.5,
+     "note": "67 of 4,552 Prevnar 20 recipients, pooled adult Studies 1 to 6, 6 months (controls 1.8%)"
+    },
+    {
+     "drug": "Capvaxive (pneumococcal 21-valent conjugate vaccine, V116)",
+     "value": 1.4,
+     "note": "56 recipients, pooled adult Studies 1 to 4, 6 months (comparators 2.0%)"
+    },
+    {
+     "drug": "VAX-31 (adult)",
+     "value": 1.2,
+     "note": "OPUS-1, adults 50+, 6 months (Prevnar 20 and Capvaxive 1.1% each), company briefing, unverified"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "PCVX",
+   "assetId": "vax-31-adult",
+   "drug": "VAX-31 (adult)",
+   "verdict": "Differentiated",
+   "summary": "VAX-31 met all 32 co-primary comparisons in OPUS-1, matching Prevnar 20 and Capvaxive on shared serotypes and beating them on its unique ones, with a safety profile the company calls similar. It has the broadest announced coverage in the class, but approval rests on antibody function rather than clinical efficacy and the BLA is not due until H1 2028, so launch is likely late 2028 or 2029 (my estimate).",
+   "efficacyVs": "Against Prevnar 20, 20 of 20 serotypes were non-inferior; against Capvaxive, 17 of 19, with serotypes 3 and 12F clearing only the historical 0.5 bound (Capvaxive's own serotype 3 ratio versus Prevnar 20 was 1.55). Per-serotype ratios are not public, so the size of any serotype 3 gap is unknown, and cross-trial comparisons use different margins.",
+   "safetyVs": "The release reports no related serious adverse events and no discontinuations; briefing figures put serious events at 1.2% versus 1.1% for both comparators (unverified), against 1.5% and 1.4% in pooled Prevnar 20 and Capvaxive labels. Solicited reaction rates are unpublished and Phase 1/2 showed 83% solicited events at the high dose versus 71% with Prevnar 20 (unverified), so those rates are the main item to check.",
+   "convenienceVs": "Single intramuscular dose, the same as Prevnar 20 and Capvaxive, so there is no dosing advantage; OPUS-2 (flu co-administration, 1,390 dosed) reads out in H1 2027.",
+   "timingAndCommercial": "Pfizer's Prevnar family earned $6.5B in 2025 but fell 10% in Q3 2026 on lower US vaccination and adult share loss, while Capvaxive grew to $588M in nine months, though Merck reports lower US adult vaccination rates and net pricing; the US adult market is shrinking in volume and price. Pfizer's registered adult 25-valent Phase 3 enrolls ages 18 to 49 only and a 35-valent candidate starts by end of 2026, and Vaxcyte expects FDA to focus on the Capvaxive comparison; it holds about $3.4B pro forma cash and owes Sutro a 4% royalty (company briefing).",
+   "whatWouldChangeView": "Per-serotype ratios for serotypes 3 and 12F, FDA written feedback on the Capvaxive comparison and accelerated-approval terms, clean OPUS-2 and OPUS-3 results in H1 2027, or a Pfizer or Merck adult filing ahead of Vaxcyte would move the view in either direction."
+  },
+  {
+   "ticker": "PCVX",
+   "assetId": "vax-31-infant",
+   "drug": "VAX-31 (infant)",
+   "verdict": "Too early to call",
+   "summary": "There is no VAX-31 infant immunogenicity or safety data, so the program cannot be compared with Prevnar 20, Vaxneuvance or Pfizer's 25-valent candidate. The VAX-24 read-across is mixed, with 20 of 24 serotypes non-inferior after dose 3 and 18 to 19 of 24 after the booster, and Pfizer is about two years ahead.",
+   "efficacyVs": "VAX-24 infant data (n=803) missed non-inferiority on 4 of 24 serotypes after dose 3 and 5 to 6 after the booster; whether higher VAX-31 doses fix that is the open question. Pfizer's 25-valent candidate reported responses to all 25 serotypes with a 15-fold serotype 3 gain after dose 4, though without margins.",
+   "safetyVs": "No VAX-31 infant safety data; VAX-24 showed Prevnar 20-like tolerability with no related serious adverse events through six months. The Prevnar 20 label notes infant serious adverse events of 4.5% and two possibly related febrile seizures, so a higher valency must be shown not to raise reactogenicity.",
+   "convenienceVs": "Four-dose intramuscular series at 2, 4, 6 and 12 to 15 months, identical to Prevnar 20, Vaxneuvance and Pfizer's candidate; no schedule advantage.",
+   "timingAndCommercial": "Phase 3 is not yet agreed, while Pfizer's two infant Phase 3 trials (3,230 and 2,400 infants) complete in Jun 2029 and Dec 2028 and Sanofi and SK bioscience's registered Phase 3 trials complete between Dec 2026 and Oct 2027. Prevnar 20 dominates infant use; ACIP and payer adoption would be needed in a market where Pfizer sells about $6.5B a year.",
+   "whatWouldChangeView": "Topline infant Phase 2 data by end of H1 2027 showing non-inferiority on nearly all serotypes at the Optimized Dose, a decision on VAX-31 versus VAX-24 for Phase 3, and FDA agreement on the Phase 3 design."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-01",
+   "dateLabel": "Dec 2026",
+   "company": "Sanofi and SK bioscience",
+   "drug": "SP0202 / GBP410 (21-valent PCV)",
+   "event": "Primary completion of the catch-up Phase 3 study NCT06838000 (1,268 participants aged 7 months to 17 years, versus Prevnar 20); earliest of the registered Phase 3 completions.",
+   "whyItMatters": "First Phase 3 completion for a third infant PCV player, ahead of any VAX-31 infant data; results timing is the sponsors' choice."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "company": "Pfizer",
+   "drug": "35vPnC (35-valent adult candidate)",
+   "event": "Planned start of clinical development of a fifth-generation 35-valent adult vaccine, pending regulatory alignment.",
+   "whyItMatters": "Would put Pfizer on a path to match or exceed VAX-31's 31-valent adult breadth."
+  },
+  {
+   "date": "2027-02-03",
+   "dateLabel": "Early Feb 2027 (est.)",
+   "company": "Pfizer and Merck",
+   "drug": "Prevnar family, Capvaxive, Vaxneuvance",
+   "event": "Full-year 2026 sales for Prevnar (2025: $6,494M), Capvaxive (2025: $759M) and Vaxneuvance (2025: $825M); both companies reported on 3 Feb in 2026.",
+   "whyItMatters": "Shows the pace of adult share shift from Prevnar 20 to Capvaxive and the price and uptake backdrop for a 2028 to 2029 VAX-31 launch."
+  },
+  {
+   "date": "2027-04-26",
+   "dateLabel": "Apr 2027",
+   "company": "Pfizer",
+   "drug": "PF-07872412 (25vPnC)",
+   "event": "Primary completion of the three-lot adult Phase 3 NCT07794748 (n=4,701, ages 18 to 49, versus Prevnar 20).",
+   "whyItMatters": "First Phase 3 adult data for Pfizer's fourth-generation vaccine, but in ages 18 to 49 only, so it does not yet support a 50+ filing."
+  },
+  {
+   "date": "2027-05-17",
+   "dateLabel": "May 2027",
+   "company": "Sanofi and SK bioscience",
+   "drug": "SP0202 / GBP410 (21-valent PCV)",
+   "event": "Primary completion of the 4-dose infant Phase 3 NCT06736041 (n=1,714) versus Prevnar 20.",
+   "whyItMatters": "Pivotal infant immunogenicity for a competing new-valency PCV, ahead of VAX-31's infant Phase 3."
+  },
+  {
+   "date": "2027-06-07",
+   "dateLabel": "Jun 2027",
+   "company": "Sanofi and SK bioscience",
+   "drug": "SP0202 / GBP410 (21-valent PCV)",
+   "event": "Primary completion of the infant lot-to-lot consistency Phase 3 NCT07348692 (n=2,195).",
+   "whyItMatters": "Lot consistency is typically the last piece of a pediatric package, so this signals filing readiness."
+  },
+  {
+   "date": "2027-07-06",
+   "dateLabel": "Jul 2027",
+   "company": "Merck",
+   "drug": "V118E (next-generation PCV)",
+   "event": "Primary completion of the Phase 1 study NCT07168915 (n=126, ages 18 to 49, two-dose regimen versus Prevnar 20).",
+   "whyItMatters": "Only visible Merck next-generation pneumococcal program; it is Phase 1, so it does not threaten a 2028 VAX-31 filing but shows Merck's response to Capvaxive's share loss."
+  },
+  {
+   "date": "2027-10-22",
+   "dateLabel": "Oct 2027",
+   "company": "Sanofi and SK bioscience",
+   "drug": "SP0202 / GBP410 (21-valent PCV)",
+   "event": "Primary completion of the pediatric safety Phase 3 NCT06824194 (n=2,360) versus Prevnar 20.",
+   "whyItMatters": "Completes the pediatric safety package, setting up a possible pediatric filing before VAX-31's infant Phase 3 would finish."
+  }
+ ],
+ "sources": [
+  {
+   "name": "DailyMed: Prevnar 20 label (indications, section 6, section 14)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4e2cf51-e6a8-4103-bb1d-6120c6474ff8",
+   "date": "2026.07.24"
+  },
+  {
+   "name": "DailyMed: Capvaxive label (revised June 2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a264c2f-d2f8-4ab5-bc5e-fbed0001ede6",
+   "date": "2026.06.17"
+  },
+  {
+   "name": "DailyMed: Vaxneuvance label (revised June 2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1158fa93-ef41-4a29-8252-9251f94c53c8",
+   "date": "2026.06.17"
+  },
+  {
+   "name": "Vaxcyte: OPUS-1 topline results for VAX-31",
+   "url": "https://www.stocktitan.net/news/PCVX/vaxcyte-reports-positive-topline-data-from-opus-1-the-pivotal-adult-g3angvbrwo3q.html",
+   "date": "2026.10.05"
+  },
+  {
+   "name": "Vaxcyte: Q3 2026 results and business update",
+   "url": "https://www.stocktitan.net/news/PCVX/vaxcyte-reports-third-quarter-2026-financial-results-and-provides-cbqda9nvur0i.html",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "Vaxcyte: Q2 2026 results and business update",
+   "url": "https://www.stocktitan.net/news/PCVX/vaxcyte-reports-second-quarter-2026-financial-results-and-provides-dgb8klnfr81t.html",
+   "date": "2026.08.05"
+  },
+  {
+   "name": "Vaxcyte: Q3 2025 results with final VAX-24 infant Phase 2 data",
+   "url": "https://www.stocktitan.net/news/PCVX/vaxcyte-reports-third-quarter-2025-financial-results-and-provides-wjre0n3z0oni.html",
+   "date": "2025.11.04"
+  },
+  {
+   "name": "Vaxcyte: Advances adult and infant programs for VAX-31",
+   "url": "https://www.stocktitan.net/news/PCVX/vaxcyte-advances-adult-and-infant-programs-for-vax-31-a-potential-yc809s3puo6d.html",
+   "date": "2026.01.22"
+  },
+  {
+   "name": "Pfizer: 25-valent pediatric PCV Phase 2 data at IDWeek 2026",
+   "url": "https://www.stocktitan.net/news/PFE/pfizer-s-25-valent-pediatric-pneumococcal-conjugate-vaccine-tg9lszht7zof.html",
+   "date": "2026.10.24"
+  },
+  {
+   "name": "Pfizer: Q3 2026 results",
+   "url": "https://www.stocktitan.net/news/PFE/pfizer-reports-strong-third-quarter-2026-results-and-raises-2026-btucxs2u3y10.html",
+   "date": "2026.11.03"
+  },
+  {
+   "name": "Pfizer: Q4 and full-year 2025 earnings release (Prevnar family table)",
+   "url": "https://s206.q4cdn.com/795948973/files/doc_financials/2025/q4/Q4-2025-PFE-Earnings-Release.pdf",
+   "date": "2026.02.03"
+  },
+  {
+   "name": "Merck: Q3 2026 financial results (Capvaxive and Vaxneuvance sales)",
+   "url": "https://www.stocktitan.net/news/MRK/merck-co-inc-rahway-n-j-usa-announces-third-quarter-2026-financial-2tyxslb0lrp9.html",
+   "date": "2026.10.29"
+  },
+  {
+   "name": "Merck: Q1 2026 financial results (full-year 2025 Capvaxive and Vaxneuvance sales)",
+   "url": "https://www.stocktitan.net/news/MRK/merck-co-inc-rahway-n-j-usa-announces-first-quarter-2026-financial-rp4tsutvg4yf.html",
+   "date": "2026.04.30"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT07794748 (Pfizer adult three-lot Phase 3)",
+   "url": "https://clinicaltrials.gov/study/NCT07794748"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT07629440 and NCT07573462 (Pfizer infant Phase 3)",
+   "url": "https://clinicaltrials.gov/study/NCT07629440"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT06524414 (Pfizer infant Phase 2)",
+   "url": "https://clinicaltrials.gov/study/NCT06524414"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT06736041 (Sanofi PCV21 infant Phase 3)",
+   "url": "https://clinicaltrials.gov/study/NCT06736041"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT06824194, NCT06838000, NCT07348692 (Sanofi PCV21 Phase 3)",
+   "url": "https://clinicaltrials.gov/study/NCT06824194"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT07168915 (Merck V118E Phase 1)",
+   "url": "https://clinicaltrials.gov/study/NCT07168915"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT07284654 (OPUS-1) and NCT06720038 (VAX-31 infant Phase 2)",
+   "url": "https://clinicaltrials.gov/study/NCT07284654"
+  }
+ ],
+ "researchNotes": "Verified this session against primary pages: DailyMed labels for Prevnar 20, Capvaxive and Vaxneuvance, the Vaxcyte, Pfizer and Merck releases, ClinicalTrials.gov records, and the Prevnar family table in Pfizer's Q4 2025 PDF (decoded locally: 2025 $6,494M, 2024 $6,411M, US $4,151M). Not found in the OPUS-1 release text (kept from the company briefing, marked unverified): the 1.2% and 1.1% serious adverse event rates, 6.3%, 8.3% and 8.1% unsolicited events, deaths, Phase 1/2 solicited event rates, and the Sutro royalty. Removed as unverifiable: Breakthrough Therapy designation for VAX-31 and the per-serotype Phase 3 dose. Unverified: CDC and global epidemiology, Prevnar 20 adult pivotal n, Prevnar 20 June 2021 and Vaxneuvance 2022 pediatric approval months, Pfizer's five added serotype names, SP0202 naming and the two Sanofi Phase 3 trials beyond the four checked. A single search result summary (not opened) reported that a March 2026 court ruling removed the new ACIP members, which would delay recommendations for new indications; this is unconfirmed and not used in the record. Capvaxive's 2 to 17 approval was confirmed by the June 2026 label and search headlines dated 17 to 19 June 2026. Dropped metric: share of serotypes meeting non-inferiority, because comparators (Prevnar 13, PPSV23, Prevnar 20, Capvaxive), margins (0.5 versus 0.667) and denominators differ and nearly every value is 100%. Competitors left out: Prevnar 13 (inside Prevnar family sales), Pneumovax 23, GSK Pn-MAPS30plus (Phase 1 only, adults 50 to 64 and infants, primary completions Nov 2026 to Oct 2028), Merck V118 (Phase 1, kept as a catalyst), Inventprise IVT PCV-25 (Phase 2, 421 infants, no results seen), CanSino (Phase 3 PCV13i; PCV24 Phase 1/2), Reinovax PCV24 (Phase 3 vs PPSV23) and Sinovac PCV24 (Phase 2), the last three registered for China-area markets and not US competitors. Coverage percentages are company estimates. All immunogenicity margins and assays differ across trials, so no cross-trial efficacy ranking is made. Five further sponsors were found and are not in the table.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "IVT PCV-25",
+    "company": "Inventprise Inc.",
+    "stage": "Phase 2",
+    "why": "Only a tolerability or dosing number was found, with no efficacy result on the same measure as the drug to beat."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "ASP3772 (24-valent MAPS pneumococcal vaccine)",
+    "why": "Current status could not be confirmed from a page dated within the last year: the adult Phase 1/2 record (NCT03803202) was last updated 2023-12-21, GSK's Q1 2026 pipeline appendix lists only the 30-plus-valent MAPS candidate at Phase I and no ASP3772 or AFX3772 asset, and the AFX3772 infant Phase 2 (NCT05412030) was placed on partial FDA clinical hold on 2024-10-31 and completed with no further dosing. The program appears superseded or paused, the study is Phase 1/2 versus Prevnar 13 rather than Prevnar 20, and its 3.41% SAE value covers only the 65 to 85 stage (10 of 293), so the drug and its value are dropped."
+   }
+  ],
+  "notes": "Checked against the registry records opened on 2026-11-27. The only metric with a Prevnar 20 value is 6-month all-cause serious adverse events after a single adult dose (1.5%, pooled adults 18+), so no newMetric is proposed. The arithmetic in the draft for IVT PCV-25 (1/180 = 0.56%) and VAX-24 (6/575 = 1.04%) matches the registry counts. Corrections made: the draft said 20 serotypes are shared with Prevnar 20, but the registry results table lists 19 (11A absent), and it listed 6C as a unique serotype although Prevnar 20 recipients also responded on 6C (74% 4-fold rise); the Prevnar 20 IgG range was widened to about 69 to 97%; the 4:3:2:2 randomization ratio was matched to arm sizes (C 80, B 60, A 40, control 40); the VAX-24 note now states the 18 to 64 totals, the 65+ cohort and the one death. ASP3772 (24-valent MAPS, Phase 1/2 NCT03803202) was dropped: its registry record dates from 2023, the draft itself could not confirm it is still developed, GSK's Q1 2026 pipeline appendix lists only the 30-plus-valent MAPS candidate (Phase I) and no ASP3772 or AFX3772 asset, and the registry shows the AFX3772 infant Phase 2 (NCT05412030) was placed on partial FDA clinical hold on 2024-10-31 with enrollment paused and no further doses given, then completed 2025-09-18. Its comparator was also Prevnar 13, not Prevnar 20, and its 3.41% (10 of 293, adults 65 to 85 only) was a single-stage pool; the infant SAE counts are a different measure and are not filed. The VAX-24 adult figures are Phase 1/2 and Phase 2 data from 2022 to 2023 with registry updates in 2024; VAX-24 status (Phase 2, not discontinued) rests on the 2026-11-04 Vaxcyte release. All SAE rates are low-count and mostly unrelated events, and populations differ from the pooled adult 18+ label figures, so they do not separate the drugs. Inventprise's Phase 3 plans and any newer IVT PCV-25 data were not found."
+ }
+}

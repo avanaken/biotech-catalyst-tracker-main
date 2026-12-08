@@ -1,0 +1,675 @@
+{
+ "ticker": "RGNX",
+ "name": "REGENXBIO Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Rockville, Maryland",
+ "website": "https://www.regenxbio.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found in the EDGAR filing list through 2026-11-10 or the Finviz and StockTitan headline lists through 2026-11-25. The two Schedule 13G filings (2026-10-13, 2026-11-10) are routine. The 8-K of 2026-10-16 reports a board change only: director Kenneth Mills resigned and George Migausky became Chairman.",
+ "profile": "clinical_stage",
+ "oneLiner": "Gene therapy company that owns the NAV AAV vector platform (royalties from Novartis's Zolgensma and Itvisma), co-develops sura-vec for wet AMD and diabetic retinopathy with AbbVie, and wholly owns RGX-202 for Duchenne muscular dystrophy.",
+ "whyOnList": "Screens cheap on my model ($13 a share before corporate costs, about $9.7 after, against $8.16), but most of the gap is a December wet AMD binary and a funding need, and the 10-Q carries going-concern language. Sura-vec pivotal topline (Q4 2026) and the RGX-202 Duchenne BLA (Q1 2027, approval guided to 2H 2027) decide whether the stock re-rates toward the $21.40 mean target.",
+ "therapeuticAreas": [
+  "Gene therapy",
+  "Ophthalmology",
+  "Neuromuscular"
+ ],
+ "market": {
+  "price": 8.16,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 539.56,
+  "sharesBasicM": 66.1226,
+  "sharesDilutedM": 71.4,
+  "sharesNote": "Basic = 66,122,600 common shares on the 10-Q cover at 2026-10-30 (single class); it includes the July 2026 offering (11,671,139 shares at $9.00) and 2,318,735 ATM shares sold in Q2 2026. Diluted adds 1,980,714 pre-funded warrants ($0.0001 exercise), 2.884M unvested RSUs and 0.306M unvested PSUs (10-Q tables), plus about 0.1M net shares from in-the-money options (estimate: 10.558M options at a $21.62 average strike had only $233K of intrinsic value at 2026-09-30). The 268,096 HCR warrants at $14.92 are out of the money. No convertible notes. Cash of $289.0M = $251.0M at 2026-09-30 (cash $95.8M plus marketable securities $155.2M) plus $38.0M net Sarepta settlement cash ($39.0M gross received in October 2026, net of licensor amounts); this is a settlement, not a financing. No financing has closed since the July 2026 offering. The ATM program ($150M) has about $130M of capacity left (about $19.5M gross sold; shelf status unverified).",
+  "cashUSDm": 289,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 192.8,
+  "debtNote": "2025 Royalty Bond with Healthcare Royalty (HCR): carrying value $176.3M at 2026-09-30 plus $7.1M unamortised discount (10-Q note) gives face of about $183.4M; the bond was $150M at closing in May 2025 and unpaid interest accrues to principal ($17.8M in 2026). A 5% exit payment on principal (about $9M) is extra and excluded. Plus $9.4M carrying value on the 2020 Royalty Purchase Agreement (HCR owns a capped share of Zolgensma and Itvisma royalties; no repayment duty if the $300M cap is never reached). Bond terms: 9.75% plus 3-month SOFR with a 14.0% floor (effective 15.0%), limited recourse, secured on the Royalty Interest (Nippon Shinyaku RGX-121/RGX-111 payments and NAV licences to Rocket and Ultragenyx; Novartis royalties join only after HCR's second cap is repaid), matures May 2035. Two further $50M tranches are unfunded and unlikely (one needs product sales above a threshold before 2026-12-31, the other needs a mutual option in 2027). No financial covenant found in the 10-Q text. StockAnalysis shows $252.2M total debt, which appears to include leases (unverified); leases are excluded here.",
+  "quarterlyOpexUSDm": 82.7,
+  "runwayGuidance": "Cash of $251.0M at 2026-09-30 plus the $39.0M Sarepta payment received in October 2026 are 'sufficient to fund operations into the late fourth quarter of 2027', excluding any future financing or material partner milestones (10-Q, 2026-11-05). The same 10-Q states these conditions raise substantial doubt about the ability to continue as a going concern within 12 months of issuance.",
+  "ltmRevenueUSDm": 153.9,
+  "consensusPriceTargetUSD": 21.4,
+  "analystRatingSummary": "11 analysts: 7 Strong Buy, 3 Buy, 1 Hold, 0 Sell; mean target $21.40, median $19, range $12 to $42 (stockanalysis.com, Nov 2026). Finviz shows 14 analysts (11 Buy, 3 Hold) and a $22.36 mean target."
+ },
+ "otherAssetsUSDm": 110,
+ "otherAssetsNote": "Royalty interest in Novartis's Zolgensma (ex-US, about 20 countries) and Itvisma (royalties on certain sales to 2037), plus NAV platform licence income. Q3 2026 royalties were $5.2M ($2.4M Zolgensma, $2.8M Itvisma), about $21M annualised; nine-month royalties were $8.9M Zolgensma and $5.2M Itvisma. Own estimate: Itvisma royalties roughly double to $25M a year by 2028, Zolgensma fades, about 22% owed to licensors (Q3 cost of license and royalty revenues was $1.1M, 22% of royalty revenue), discounted at 9% to 2037, giving about $110M. The growth assumption is unverified. HCR collects Novartis royalties until its $300M cap is repaid; the 2020 liability fell from $29.7M to $9.4M in 2026 after $25.2M of payments to HCR, which suggests the cap is close (inference, cumulative payments not disclosed). The royalties then back the bond that is deducted as debt, so the value is not free cash. No priority review voucher is held; an RGX-121 voucher is retained only on approval and management no longer cites a voucher sale as funding.",
+ "thesis": {
+  "bull": [
+   "Sura-vec meets non-inferiority on mean BCVA at week 54 in both ATMOSPHERE (n=671) and ASCENT (n=735) with a large cut in injections, opening wet AMD with AbbVie leading the launch and funding most development; $462.5M of development milestones (AMD plus diabetic retinopathy) and $820M of sales milestones remain.",
+   "RGX-202 reached 93% of patients above 10% microdystrophin at week 12 (p<0.0001, n=30). FDA agreed expression can serve as a surrogate if it correlates with function, so a Q1 2027 BLA could give a 2H 2027 accelerated approval for a wholly owned product.",
+   "AbbVie paid $100M in July 2026 for the diabetic retinopathy program, so the second pivotal-stage line adds value with little REGENXBIO spend.",
+   "A clean wet AMD readout would let the company raise $150-200M well above $8.16, cutting dilution, while the Sarepta settlement and Itvisma royalties already fund operations into late Q4 2027, past the first two catalysts."
+  ],
+  "bear": [
+   "A miss on either wet AMD trial removes the second-largest value line and leaves RGX-202 and shrinking royalties against about $60M of quarterly cash burn. EyePoint missed non-inferiority in both wet AMD Phase 3 trials in 2026, showing how hard the bar is.",
+   "Duchenne gene therapy faces FDA safety scrutiny (Elevidys now carries a boxed warning for acute liver injury and failure). RGX-202 had two drug-related serious events (myocarditis, liver injury), functional evidence is 9 patients against an external control, and FDA recommended a randomised trial; shares fell 37.8% on the topline day.",
+   "Zolgensma US patents expired in January 2026 and quarterly royalties fell from $23.6M to $2.4M. HCR collects royalties up to a $300M cap and the royalty bond accrues at a 14% minimum into principal.",
+   "The 10-Q states substantial doubt about going concern; runway ends late Q4 2027 before any wet AMD launch, so equity or a royalty sale is needed, and the July 2026 raise was priced at $9.",
+   "RGX-121 has a complete response letter, a second clinical hold (August 2026) and a sister program (RGX-111) with a CNS tumor linked to vector integration, which raises class safety questions for CNS gene therapy."
+  ],
+  "keyDebate": "Does sura-vec show non-inferior vision with a real cut in injections in both pivotal trials by year-end 2026, and can RGX-202 reach accelerated approval, before the cash runs out in late 2027?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Sura-vec (ABBV-RGX-314) wet AMD pivotal topline from ATMOSPHERE (n=671, vs ranibizumab) and ASCENT (n=735, vs aflibercept), announced with AbbVie",
+   "assetId": "sura-vec-wet-amd",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Both trials non-inferior on mean BCVA change at week 54 (margin reported by management as 4.5 letters, unverified) with a large injection reduction (management bar about 50% or more) and no new inflammation or surgical safety signal. ATMOSPHERE primary completion is estimated December 2026 on ClinicalTrials.gov, so a slip into Q1 2027 is possible.",
+   "sourceUrl": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "RGX-202 pre-BLA meeting with the FDA (outcome may surface only with Q4 results)",
+   "assetId": "rgx-202-duchenne",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "FDA accepts microdystrophin expression plus the 9-patient functional correlation as a basis for accelerated approval without requiring the randomised study before filing, and agrees the CMC package timing.",
+   "sourceUrl": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+  },
+  {
+   "date": "2027-03-05",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "early Mar 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with 2027 guidance and runway update (date inferred from the 2026-03-05 report of the prior year)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Runway guidance holds or extends, RGX-202 BLA still on track for Q1, Itvisma royalties above $3M a quarter.",
+   "sourceUrl": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "RGX-202 BLA submission under the accelerated approval pathway (single full submission replaced the earlier rolling plan that was due to start in Q3 2026)",
+   "assetId": "rgx-202-duchenne",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "BLA submitted by 31 March 2027 with the CMC module complete (the stated critical path); a slip past Q1 would put the 2H 2027 approval at risk. The timeline already slipped once, from Q3 2026.",
+   "sourceUrl": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "AFFINITY RISE (ex-US, randomised, placebo-controlled RGX-202 study) initiation",
+   "assetId": "rgx-202-duchenne",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "First patient dosed in the randomised study that could support the FDA confirmatory requirement.",
+   "sourceUrl": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+  },
+  {
+   "date": "2027-05-01",
+   "windowEnd": "2027-06-01",
+   "dateLabel": "Q2 2027",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance of the RGX-202 BLA (60 days after submission) and any priority review designation",
+   "assetId": "rgx-202-duchenne",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "BLA accepted with priority review and no advisory committee planned, implying an 8-month clock to a late-2027 action date.",
+   "sourceUrl": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Sura-vec global regulatory submissions for wet AMD (AbbVie leads), conditional on positive topline",
+   "assetId": "sura-vec-wet-amd",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "US BLA submitted in 2027 and accepted; acceptance could trigger regulatory milestones to REGENXBIO (part of the $462.5M remaining development milestones). A standard 12-month review puts the FDA action in the second half of 2028, after this window.",
+   "sourceUrl": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+  },
+  {
+   "date": "2027-11-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "FDA decision on RGX-202 accelerated approval in Duchenne (company guides potential approval in 2H 2027; an 8-month priority clock from a Q1 submission lands October to November 2027, a standard clock lands in Q1 2028)",
+   "assetId": "rgx-202-duchenne",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Approval for ambulatory boys aged 1 and older on microdystrophin expression with a confirmatory study (AFFINITY RISE), and a label without a boxed liver warning that blocks uptake.",
+   "sourceUrl": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "late Q4 2027",
+   "certainty": "guided",
+   "event": "End of guided cash runway; financing (equity, royalty monetisation or partner milestone) needed before this date, and probably sooner given the going-concern language",
+   "assetId": "",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Funding secured from partner milestones, the RGX-202 approval or a royalty deal rather than an equity raise at or below $8; here posPct is the chance of non-dilutive or above-$8 funding.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "rgx-202-duchenne",
+   "drug": "RGX-202",
+   "brand": "",
+   "codes": "RGX-202",
+   "indication": "Duchenne muscular dystrophy (ambulatory boys aged 1 year and older)",
+   "modality": "gene therapy",
+   "target": "Dystrophin (microdystrophin transgene)",
+   "mechanism": "One-time IV AAV8 (NAV) vector delivering a novel microdystrophin gene with a muscle-specific promoter (Spc5-12).",
+   "stage": "Phase 3",
+   "stageDetail": "Pivotal AFFINITY DUCHENNE portion read out 2026-05-14 (primary endpoint met); dosing of the confirmatory cohort finished June 2026; pre-BLA FDA meeting expected Q4 2026, BLA planned Q1 2027 under accelerated approval, approval guided to 2H 2027.",
+   "designations": "FDA orphan drug, Fast Track and rare pediatric disease designations (10-K FY2025); no RMAT listed.",
+   "rights": "Wholly owned worldwide; manufactured in-house in Rockville. The Sarepta settlement (Sept 2026) covers AAVrh74-based Sarepta products only and does not touch RGX-202.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Wholly owned gene therapy: 45% pre-tax operating margin (guide 35-50, in-house manufacturing) less about 5 points for licensor royalties on net sales (Penn and GSK royalties are low- to mid-single digit per the 10-K; combined rate unverified) = 40.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Own estimate, no published analyst peak found: about 4,000 treatable US ambulatory boys treated over five years at 12-15% share (about 100-120 a year) plus about 300 incident cases a year at 30% (about 90 a year), at about $3M one-time, plus modest ex-US, gives about $700M. Cut from $1.0B because Sarepta's Elevidys booked only $83.5M in Q3 2026 (about $334M annualised) under a boxed liver warning, and FDA recommended a randomised trial. Elevidys 2024 sales (about $0.8-0.9B from memory) are unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.1,
+   "yearsToPeak": 5,
+   "loeYear": 2039.9,
+   "loeBasis": "12 years of biologic exclusivity from an assumed late-2027 US approval; RGX-202 patent filings expire 2040 or later (10-K), so regulatory exclusivity binds.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate about 55%, but this is an open-label single-arm pivotal with an external control, which puts it in the 35-50% band, lifted by rare-disease status. FDA agreed microdystrophin can be a surrogate and said external controls may suffice if the effect is large, but also recommended a randomised trial; functional support is 9 patients; two drug-related serious events occurred; the FDA rejected the RGX-121 surrogate and external control in February 2026. posNextCatalystPct is the chance the BLA is filed and accepted on time.",
+   "keyTrial": "AFFINITY DUCHENNE (NCT05693142) Phase 1/2/3 (registered as Phase 2/3), open-label, n=65 estimated; pivotal portion n=31 ambulatory boys at 2x10^14 GC/kg (n=30 with week-12 biopsy); primary endpoint microdystrophin above 10% of normal at week 12; no randomised comparator (external controls).",
+   "efficacy": "93% of evaluable participants above 10% microdystrophin at week 12 (p<0.0001, n=30); 80% above 40%; mean expression 71.1% overall but 41.6% in boys older than 8 (May 2026 release). Week-12 expression correlated with one-year NSAA change (p=0.0002) and with NSAA change versus the cTAP model (p=0.0005), n=9 aged about 5-12. Earlier Phase 1/2 cohort (n=7): NSAA 3.69 points above external controls (95% CI 2.68 to 4.69).",
+   "safety": "Two drug-related serious adverse events in 31 pivotal patients, both resolved: subacute myocarditis (age 8; later cardiac MRI showed no fibrosis or ejection fraction change) and asymptomatic liver injury (age 10; peak GGT 123 U/L). Common events: vomiting (n=19), fatigue (n=11), nausea (n=10). Liver markers stayed within normal limits at one year in 9 patients. Thrombotic microangiopathy data and the immunosuppression regimen are not detailed. No clinical hold.",
+   "evidenceGaps": "Functional data is 9 patients against an external control; FDA recommended a randomised trial and AFFINITY RISE (ex-US, randomised) has not started; lower expression in older boys; thrombotic microangiopathy data not disclosed; CMC module is the filing critical path.",
+   "nextCatalyst": "Pre-BLA FDA meeting in Q4 2026, then BLA submission in Q1 2027 (best estimate 2027-02-15).",
+   "competition": "Sarepta's Elevidys is approved with a boxed warning for acute liver injury and failure and booked $83.5M in Q3 2026. Solid Biosciences' SGT-003 is in Phase 3 (IMPACT DUCHENNE) with an FDA meeting on accelerated approval planned for late Q4 2026; Genethon's GNT0004 is earlier. Chronic options (givinostat, vamorolone, corticosteroids, exon skippers) remain. RGX-202's expression numbers look competitive, but the controlled functional evidence is thinner.",
+   "categoryName": "Duchenne muscular dystrophy: microdystrophin gene therapy",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Elevidys (Sarepta), SGT-003 (Solid Biosciences), GNT0004 (Genethon), Duvyzat/givinostat (Italfarmaco), Agamree/vamorolone (Santhera, Catalyst), Emflaza/deflazacort",
+   "risks": [
+    "FDA rejects expression as a surrogate or demands a randomised functional study before approval",
+    "Serious liver, cardiac or immune events in more patients, or an Elevidys-type boxed warning",
+    "CMC module delay pushes the BLA past Q1 2027 (it already slipped from Q3 2026)",
+    "Uptake limited by payers and competition from Elevidys and SGT-003"
+   ],
+   "sources": [
+    {
+     "name": "REGENXBIO Q3 2026 results press release",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+    },
+    {
+     "name": "REGENXBIO positive topline results from pivotal Phase III AFFINITY DUCHENNE (StockTitan copy)",
+     "date": "2026.05.14",
+     "url": "https://www.stocktitan.net/news/RGNX/regenxbio-announces-positive-topline-results-from-pivotal-phase-iii-phwzyw164yox.html"
+    },
+    {
+     "name": "NeurologyLive: RGX-202 meets primary endpoint (Child Neurology Society data)",
+     "date": "2026.10.16",
+     "url": "https://www.neurologylive.com/view/rgx-202-meets-primary-end-point-phase-3-duchenne-trial"
+    },
+    {
+     "name": "Form 10-K FY2025 (designations, patents, royalties owed)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526094013/rgnx-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05693142",
+     "date": "2026.07.21",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05693142"
+    },
+    {
+     "name": "Sarepta Q3 2026 results and Elevidys status (StockTitan list)",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/SRPT/"
+    },
+    {
+     "name": "Solid Biosciences Q3 2026 update (StockTitan list)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/SLDB/"
+    },
+    {
+     "name": "REGENXBIO 8-K Sarepta settlement",
+     "date": "2026.09.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526399377/rgnx-20260923.htm"
+    }
+   ]
+  },
+  {
+   "id": "sura-vec-wet-amd",
+   "drug": "surabgene lomparvovec (sura-vec)",
+   "brand": "",
+   "codes": "ABBV-RGX-314, RGX-314",
+   "indication": "Neovascular (wet) age-related macular degeneration, subretinal delivery",
+   "modality": "gene therapy",
+   "target": "VEGF",
+   "mechanism": "One-time subretinal AAV8 (NAV) vector that makes cells in the eye express an anti-VEGF antibody fragment, replacing repeated anti-VEGF injections.",
+   "stage": "Phase 3",
+   "stageDetail": "Pivotal ATMOSPHERE (n=671, vs ranibizumab) and ASCENT (n=735, vs aflibercept) fully enrolled in October 2025; ASCENT primary completion was 2026-10-20 (actual) and ATMOSPHERE is estimated December 2026; topline guided for Q4 2026 and global submissions for 2027.",
+   "designations": "None disclosed for wet AMD (the FY2025 10-K lists FDA designations only for RGX-202, RGX-121 and RGX-111).",
+   "rights": "AbbVie holds a co-exclusive US licence and an exclusive ex-US licence, leads global commercialisation and bears ex-US commercial cost; REGENXBIO co-develops in the US, leads clinical and US commercial manufacturing and shares US net profit equally.",
+   "econType": "mixed",
+   "netMarginPct": 19,
+   "econNote": "US (about 65% of sales): net profit about 50% of sales x 50% equal share = 25%. Ex-US (about 35%): tiered royalty, mid-teens to low-twenties percent per the 10-Q, midpoint 18%. Blend 0.65x25 + 0.35x18 = 22.5; less about 3.5 points for licensor payments (rate unverified; cost of royalty revenue ran 22% of royalty revenue in Q3) = 19. Excludes $820M of sales milestones (thresholds not disclosed; upside).",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "Own estimate, no published analyst peak found: about 9-12% of a $10-13B wet AMD market (management cites up to $10B), held down by subretinal surgery capacity, payer coverage, a need for a J-code, and longer-acting competitors (Eylea HD, Vabysmo, Axpaxli filing in Q4 2026). Cut from $1.5B on that competitive read; Goldman Sachs cut its sura-vec peak sales view for the same reason in Feb 2025 (no dollar figure).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.9,
+   "yearsToPeak": 6,
+   "loeYear": 2040.7,
+   "loeBasis": "12 years of biologic exclusivity from an assumed late-2028 US approval (submission in 2H 2027 plus a standard 12-month BLA review). Sura-vec patents: one issued US patent to 2037 and national-stage filings to 2037-2043 (10-K), so regulatory exclusivity is the binding date.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 250,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate about 55% (ophthalmology Phase 1 to approval 12%). Both trials must hit non-inferiority, and recent wet AMD non-inferiority trials have failed (EyePoint Duravyu missed in LUGANO and LUCIA in 2026). Supporting: Phase 1/2a with mean BCVA +12 letters at 4 years in Cohort 3 but -5 letters at 3 years in Cohort 4, and a Phase 2 study at the pivotal doses with stable vision and most patients injection-free at one year. A one-time surgical gene therapy also needs a clean inflammation record; approval given a positive readout is about 82%.",
+   "keyTrial": "ATMOSPHERE (NCT04704921) Phase 2/3, n=671, two sura-vec doses vs ranibizumab 0.5 mg; ASCENT (NCT05407636) Phase 3, n=735, two doses vs aflibercept 2 mg; primary endpoint mean BCVA change from baseline at week 54, non-inferiority. The margin (management reportedly 4.5 letters) was not found in any document opened and is unverified.",
+   "efficacy": "No pivotal data yet. Phase 1/2a (n=37): mean BCVA +12 letters from baseline at four years (Cohort 3) and -5 letters at three years (Cohort 4); five-year follow-up described as stable to improved with reduced anti-VEGF burden, no numbers released in July 2026. Phase 2 fellow-eye sub-study: 93% reduction in anti-VEGF burden at 12 months.",
+   "safety": "Phase 1/2a: nine serious adverse events in four of 37 patients, none related to sura-vec; no intraocular inflammation in completers without prophylactic steroids; one refractory polypoidal choroidal vasculopathy case did not do well. No drug-related serious events in the Phase 2 study at pivotal doses. Subretinal surgery carries delivery risk. No hold.",
+   "evidenceGaps": "No randomised efficacy numbers; injection-free rate, durability beyond 54 weeks, subretinal surgery adverse events, manufacturing scale and the non-inferiority margin are not public.",
+   "nextCatalyst": "Pivotal topline from ATMOSPHERE and ASCENT, Q4 2026 (best estimate 2026-12-15).",
+   "competition": "Entrenched anti-VEGF injections (Eylea and Eylea HD, Vabysmo, Lucentis and biosimilars). Late-stage rivals: 4D Molecular 4D-150 (4FRONT-1 topline Q2 2027, 4FRONT-2 2H 2027, Otsuka partner), Ocular Therapeutix Axpaxli (SOL-1 met its primary endpoint; NDA planned Q4 2026), Lilly's ixo-vec (acquired from Adverum, ARTEMIS Phase 3), and EyePoint Duravyu, which missed both Phase 3 trials and is being wound down in wet AMD. Sura-vec offers a one-time dose but needs surgery and has no efficacy edge over injections.",
+   "categoryName": "Wet AMD: gene therapy and long-acting anti-VEGF",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Eylea HD (Regeneron), Vabysmo (Roche), Lucentis and biosimilars (Roche, Novartis), ixo-vec (Lilly, ex-Adverum), 4D-150 (4D Molecular Therapeutics), Axpaxli/OTX-TKI (Ocular Therapeutix), Duravyu/EYP-1901 (EyePoint)",
+   "risks": [
+    "Either pivotal trial misses non-inferiority or shows a weak injection reduction",
+    "Subretinal surgery uptake, payer coverage and capacity limit sales",
+    "Retinal inflammation or other delayed safety signals",
+    "AbbVie controls timing and launch decisions"
+   ],
+   "sources": [
+    {
+     "name": "REGENXBIO Q3 2026 results press release",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04704921 (ATMOSPHERE)",
+     "date": "2026.04.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT04704921"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05407636 (ASCENT)",
+     "date": "2026.11.23",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05407636"
+    },
+    {
+     "name": "10-Q AbbVie collaboration note (R19)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/R19.htm"
+    },
+    {
+     "name": "Form 10-K FY2025 (Phase 1/2a data, patents)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526094013/rgnx-20251231.htm"
+    },
+    {
+     "name": "REGENXBIO ASRS long-term data release (StockTitan copy)",
+     "date": "2026.07.18",
+     "url": "https://www.stocktitan.net/news/RGNX/regenxbio-presents-positive-long-term-data-for-surabgene-lomparvovec-l8tja71qww7k.html"
+    },
+    {
+     "name": "EyePoint LUGANO and LUCIA results (StockTitan list)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/EYPT/"
+    },
+    {
+     "name": "Ocular Therapeutix Axpaxli status (StockTitan list)",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/OCUL/"
+    },
+    {
+     "name": "4D Molecular Therapeutics 4FRONT status (StockTitan list)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/FDMT/"
+    },
+    {
+     "name": "Adverum acquisition by Lilly (StockTitan list)",
+     "date": "2025.12.09",
+     "url": "https://www.stocktitan.net/news/ADVM/"
+    }
+   ]
+  },
+  {
+   "id": "sura-vec-diabetic-retinopathy",
+   "drug": "surabgene lomparvovec (sura-vec)",
+   "brand": "",
+   "codes": "ABBV-RGX-314, RGX-314",
+   "indication": "Non-proliferative diabetic retinopathy without centre-involved DME, suprachoroidal delivery",
+   "modality": "gene therapy",
+   "target": "VEGF",
+   "mechanism": "One-time in-office suprachoroidal injection of the NAV AAV8 vector encoding an anti-VEGF antibody fragment.",
+   "stage": "Phase 3",
+   "stageDetail": "NAAVIGATE Phase 2b/3 (n=576 estimated, sham-controlled) started 2026-06-01; first patient dosed in June 2026 triggered a $100M AbbVie milestone paid July 2026; primary completion estimated June 2028.",
+   "designations": "None disclosed (the FY2025 10-K and the September 2026 release list no FDA designation for sura-vec).",
+   "rights": "AbbVie co-exclusive US and exclusive ex-US licence; AbbVie bears most global development cost; REGENXBIO runs NAAVIGATE and shares the later Phase 3 cost.",
+   "econType": "mixed",
+   "netMarginPct": 19,
+   "econNote": "Same blend as wet AMD: US 50/50 profit share (about 25% of US sales), ex-US mid-teens to low-twenties royalty (about 18%), less licensor payments = 19.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Own estimate: about 5M US non-proliferative DR patients, only a small share treated with anti-VEGF today; assumes a few percent treated at about $60-100k each plus ex-US. Incremental to wet AMD; no analyst figure found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 6,
+   "loeYear": 2042.5,
+   "loeBasis": "12 years of biologic exclusivity from an assumed mid-2030 US approval.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 212.5,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 20,
+   "posRationale": "Phase 2 base rate about 15-20% for ophthalmology. Phase 2 ALTITUDE shows durable DRSS gains at the chosen dose, but in 10 patients with three-year visits and no concurrent control; the sham-controlled readout (primary completion June 2028) falls after the catalyst window.",
+   "keyTrial": "NAAVIGATE (NCT07592273) Phase 2b/3, sham-controlled, n=576 estimated; primary endpoint share with 2-step or greater DRSS improvement at week 52.",
+   "efficacy": "ALTITUDE Phase 2, dose level 3 (1.0x10^12 GC/eye): 6 of 10 participants with three-year visits (60%) improved by more than 2 DRSS steps without extra DR treatment; 3 of 4 with a one-step gain at year 1 reached more than 2 steps by year 3; the six responders had no vision-threatening events.",
+   "safety": "No intraocular inflammation through three years (n=17) with short-course topical steroids; no new sura-vec safety signals. One responder lost to follow-up after supplemental anti-VEGF for fellow-eye DME.",
+   "evidenceGaps": "Tiny uncontrolled Phase 2 cohort; sham-controlled efficacy not reported; payer value of treating non-proliferative DR with a gene therapy is unproven.",
+   "nextCatalyst": "NAAVIGATE completion estimated June 2028 (after the catalyst window); second $100M DR milestone on first patient dosed in the following Phase III (date not guided).",
+   "competition": "Current care is observation, laser and intravitreal anti-VEGF (Eylea and Lucentis carry DR labels), and there is no approved gene therapy. Sura-vec would be a one-time treatment for patients who cannot adhere to injections, but evidence is Phase 2 only.",
+   "categoryName": "Diabetic retinopathy (non-proliferative): anti-VEGF and gene therapy",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Eylea (Regeneron), Lucentis (Roche, Novartis), Vabysmo (Roche), panretinal laser, fenofibrate",
+   "risks": [
+    "NAAVIGATE fails to confirm the Phase 2 response rate",
+    "Payers decline to cover treatment of early NPDR",
+    "Suprachoroidal delivery inflammation emerges in larger numbers",
+    "AbbVie reprioritises the DR program"
+   ],
+   "sources": [
+    {
+     "name": "REGENXBIO three-year ALTITUDE durability data release",
+     "date": "2026.09.24",
+     "url": "https://www.stocktitan.net/news/RGNX/regenxbio-presents-positive-three-year-durability-data-for-surabgene-3f361as1r5sf.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07592273 (NAAVIGATE)",
+     "date": "2026.10.29",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07592273"
+    },
+    {
+     "name": "10-Q AbbVie collaboration note (R19)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/R19.htm"
+    },
+    {
+     "name": "REGENXBIO Q3 2026 results press release",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+    }
+   ]
+  },
+  {
+   "id": "rgx-121-mps-ii",
+   "drug": "clemidsogene lanparvovec (RGX-121)",
+   "brand": "NAVSUNLI",
+   "codes": "RGX-121",
+   "indication": "Mucopolysaccharidosis type II (Hunter syndrome), neuronopathic",
+   "modality": "gene therapy",
+   "target": "Iduronate-2-sulfatase (IDS) enzyme",
+   "mechanism": "One-time AAV9 vector delivered into the brain fluid that makes cells secrete the missing IDS enzyme, lowering CSF heparan sulfate.",
+   "stage": "Phase 3",
+   "stageDetail": "BLA received a complete response letter dated 2026-02-07 after a January 2026 clinical hold (partial hold lifted by May); on 2026-06-22 FDA said existing data could be considered for accelerated approval and a July Type A meeting said no new study was needed, but on 2026-08-24 FDA placed a new clinical hold after spine MRI nodules or cysts in 5 patients, and the company does not expect to resubmit in the near term. No BLA is currently under review, so the stage stays Phase 3.",
+   "designations": "FDA orphan drug, rare pediatric disease, Fast Track and RMAT; EMA orphan and ATMP classification (10-K FY2025, Aug 2026 release).",
+   "rights": "Nippon Shinyaku (NS Pharma) holds exclusive US and certain Asian rights and commercialises at its own cost, paying double-digit royalties; REGENXBIO develops in the US, manufactures supply and retains any priority review voucher issued on approval (10-Q).",
+   "econType": "royalty",
+   "netMarginPct": 12,
+   "econNote": "Royalty-only: NS Pharma pays double-digit royalties on net sales (rate not disclosed; assumed 12-14%), less about 1-2 points of licensor payments = 12. Excludes up to $660M of sales milestones.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "Own estimate: about 500-600 US and Japan neuronopathic patients at $2-3M one-time price, 20-30% treated over time, plus other Asia; ultra-rare. Cut from $250M because Denali's brain-penetrant enzyme Avlayah (tividenofusp alfa) won accelerated approval in March 2026 and reached $17.8M of Q3 2026 sales.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 4,
+   "loeYear": 2041,
+   "loeBasis": "12 years of biologic exclusivity from an assumed late-2028 approval; RGX-121 US patents run to 2034-2042 (10-K).",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 40,
+   "posNextCatalystPct": 25,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 50,
+   "posRationale": "The filed-stage base rate (about 90%) does not apply after a complete response letter that questioned the surrogate endpoint (CSF HS D2S6), the external control and the eligibility criteria, followed by a clinical hold for unexplained spinal masses; Baird said the findings make approval unlikely. The January 2026 RGX-111 tumor with vector integration adds class risk. The base rate shown is the Phase 3 rate. FDA's June alignment on an accelerated pathway keeps a remote route open (hold lift, resubmission, accelerated approval).",
+   "keyTrial": "CAMPSIITE Phase 1/2/3 (pivotal portion), open-label, single-arm with natural-history external control; primary biomarker CSF heparan sulfate D2S6.",
+   "efficacy": "FDA CRL (Feb 2026) judged the data did not show substantial evidence of effectiveness (CSF HS D2S6 validity, external control comparability, eligibility). Company reports stable to improved neurocognitive and neurobehavioral assessments in the five MRI-affected patients.",
+   "safety": "Clinical hold 2026-08-24: asymptomatic spine MRI nodules or small cystic masses in five participants dosed 3 to 6 years earlier; investigators judged them non-serious and radiologists think they are likely benign, but cause is unknown. In January 2026 FDA held RGX-111 and RGX-121 after an RGX-111 participant (age 5) developed an intraventricular CNS tumor four years after dosing, with an AAV integration event linked to PLAG1 overexpression (causality not established; no neoplasm in the 32 RGX-121 participants then).",
+   "evidenceGaps": "Nature and prevalence of the spinal masses, whether FDA will lift the hold, and whether biomarker data can meet the efficacy standard; the full hold letter was not received as of the August release.",
+   "nextCatalyst": "Full hold letter and FDA feedback on imaging and follow-up; no resubmission date (not guided).",
+   "competition": "Takeda's Elaprase (IV enzyme replacement) is standard care but does not reach the brain. Denali's Avlayah (tividenofusp alfa) won accelerated approval in March 2026 for neurologic manifestations, launched, and sold $17.8M in Q3 2026 (guide $30-32M for Q4). JCR's pabinafusp alfa status is unverified. RGX-121 would be a one-time option but is delayed and on hold.",
+   "categoryName": "MPS II (Hunter syndrome): neuronopathic treatments",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Elaprase (Takeda), Avlayah/tividenofusp alfa (Denali), pabinafusp alfa (JCR Pharmaceuticals), Hunterase (GC Biopharma)",
+   "risks": [
+    "Clinical hold persists and the spinal findings prove tumor-like",
+    "FDA requires a new controlled study",
+    "NS Pharma cuts or exits the partnership",
+    "Cost of further imaging and follow-up falls on REGENXBIO"
+   ],
+   "sources": [
+    {
+     "name": "REGENXBIO regulatory update on RGX-121 (clinical hold)",
+     "date": "2026.08.24",
+     "url": "https://www.stocktitan.net/news/RGNX/regenxbio-announces-regulatory-update-on-rgx-121-for-mps-20ls8h720qo8.html"
+    },
+    {
+     "name": "REGENXBIO regulatory update on RGX-121 BLA (complete response letter)",
+     "date": "2026.02.09",
+     "url": "https://www.stocktitan.net/news/RGNX/regenxbio-announces-regulatory-update-on-rgx-121-bla-for-mps-jg4yrs3nw7ul.html"
+    },
+    {
+     "name": "REGENXBIO alignment with FDA on NAVSUNLI BLA resubmission",
+     "date": "2026.06.22",
+     "url": "https://www.stocktitan.net/news/RGNX/regenxbio-announces-alignment-with-fda-on-path-forward-for-4dyl2e06qlzu.html"
+    },
+    {
+     "name": "REGENXBIO regulatory update on ultra rare MPS programs (January hold)",
+     "date": "2026.01.28",
+     "url": "https://www.stocktitan.net/news/RGNX/regenxbio-announces-regulatory-update-on-ultra-rare-mps-7dcpe4htqein.html"
+    },
+    {
+     "name": "BioPharma Dive via Yahoo Finance: RGX-121 setback, Baird and Clear Street targets",
+     "date": "2026.08.24",
+     "url": "https://finance.yahoo.com/healthcare/articles/regenxbio-rgx-121-setback-carries-105051464.html"
+    },
+    {
+     "name": "10-Q Nippon Shinyaku collaboration note (R19)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/R19.htm"
+    },
+    {
+     "name": "Denali Q3 2026 results and Avlayah status (StockTitan list)",
+     "date": "2026.11.03",
+     "url": "https://www.stocktitan.net/news/DNLI/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "REGENXBIO Q3 2026 results press release (StockTitan copy)",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html"
+  },
+  {
+   "name": "Form 10-Q for period ended 2026-09-30 (SEC EDGAR)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-20260930.htm"
+  },
+  {
+   "name": "10-Q royalty monetization liabilities note (R16)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/R16.htm"
+  },
+  {
+   "name": "10-Q capitalization note, pre-funded warrants (R51)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/R51.htm"
+  },
+  {
+   "name": "Form 10-K FY2025",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526094013/rgnx-20251231.htm"
+  },
+  {
+   "name": "Q2 2026 results press release",
+   "date": "2026.08.06",
+   "url": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-second-quarter-2026-financial-results-and-uy52ujg7vqot.html"
+  },
+  {
+   "name": "Q1 2026 results press release",
+   "date": "2026.05.14",
+   "url": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-first-quarter-2026-financial-results-and-xk7jx0dp1jsf.html"
+  },
+  {
+   "name": "Public offering pricing release (July 2026)",
+   "date": "2026.07.17",
+   "url": "https://www.stocktitan.net/news/RGNX/regenxbio-announces-pricing-of-public-offering-of-common-stock-and-cy9ot2ihb5dz.html"
+  },
+  {
+   "name": "8-K Sarepta settlement agreement (Item 1.01)",
+   "date": "2026.09.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526399377/rgnx-20260923.htm"
+  },
+  {
+   "name": "8-K board changes (Item 5.02)",
+   "date": "2026.10.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526423376/rgnx-20261014.htm"
+  },
+  {
+   "name": "Investor event notice (sura-vec wet AMD, 20 Oct)",
+   "date": "2026.10.12",
+   "url": "https://www.stocktitan.net/news/RGNX/regenxbio-to-host-investor-event-highlighting-surabgene-lomparvovec-o6lx8rv40yiy.html"
+  },
+  {
+   "name": "StockAnalysis RGNX statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/rgnx/statistics/"
+  },
+  {
+   "name": "StockAnalysis RGNX forecast",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/rgnx/forecast/"
+  },
+  {
+   "name": "Finviz RGNX quote and headline list",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=RGNX"
+  },
+  {
+   "name": "SEC EDGAR submissions list (CIK 1590877)",
+   "date": "2026.11.26",
+   "url": "https://data.sec.gov/submissions/CIK0001590877.json"
+  }
+ ],
+ "researchNotes": "CHANGES AND CHECKS. (1) The 10-Q (Note 1 and MD&A liquidity) states current conditions raise substantial doubt about going concern within 12 months of issuance, although guided runway reaches late Q4 2027; the draft reported no such language. (2) Debt rises from $190M to $192.8M: bond face about $183.4M (carrying $176.3M plus $7.1M unamortised discount) plus $9.4M on the 2020 agreement; the 5% exit payment (about $9M) is excluded. (3) PSUs are 306K, not 0.18M; diluted stays 71.4M. (4) Peak sales cuts: sura-vec wet AMD $1.5B to $1.2B (longer-acting competitors, EyePoint's two Phase 3 misses against aflibercept, Axpaxli NDA due Q4 2026; no dollar consensus found); RGX-202 $1.0B to $0.7B (Elevidys Q3 2026 sales $83.5M under a boxed warning, FDA recommended a randomised trial); RGX-121 $250M to $200M (Denali's Avlayah approved March 2026). Launch for wet AMD moves to 2028.9 because a 2H 2027 submission with a standard review lands in late 2028. (5) Probabilities: wet AMD readout 70% to 55% and approval 55% to 45%; RGX-202 approval 55% to 50%; DR 22% to 20%; RGX-121 12% to 10%. (6) Model read-out: the draft showed $19.56 a diluted share. Scaling the draft's per-line values to my inputs (not a full re-run) gives roughly $320M wet AMD, $395M RGX-202, $25M DR and -$5M RGX-121, so about $735M pipeline and about $940M equity value, or about $13 a share (+60% vs $8.16), before corporate costs. Unallocated G&A (about $82M annualised at the Q3 rate, part offset by AbbVie reimbursement) is about $250M of present value on my estimate, bringing value to about $9.7 a share (+18%). I did not tilt inputs toward the price or the $21.40 target; the residual gap is the price of a December binary, a going-concern paragraph and a likely equity raise. UNVERIFIED: sura-vec non-inferiority margin (4.5 letters is a management figure not found in any document opened) and the 50% injection-reduction bar (from an Earnings Whispers summary); all peak sales (no consensus found, StockAnalysis 2027-28 detail is paywalled); licensor payment rates on AbbVie income; Itvisma royalty growth in other assets; HCR cumulative royalties; the split of AbbVie's $462.5M remaining development milestones between AMD ($250M) and DR ($212.5M); JCR pabinafusp alfa status; Elevidys 2024 sales; ixo-vec status after Lilly's December 2025 tender (closing not confirmed in the page opened); no 10-Q subsequent-events note or bond covenant found in the text; no November 2026 corporate presentation was opened (the investor site returned 403 or did not resolve). CONFLICTS: Sarepta payment is $39.0M in the 8-K and 10-Q versus $49M in an Earnings Whispers call summary; I use $39.0M. Analyst coverage is 11 analysts and $21.40 on StockAnalysis versus 14 analysts and $22.36 on Finviz; I use StockAnalysis. Short interest is 15.95% (Finviz) versus 17.98% (StockAnalysis). The pre-BLA meeting sentence appears in the Q3 release text but not in an Earnings Whispers summary; I follow the release. The RGX-202 BLA moved from a rolling start in Q3 2026 to a single Q1 2027 filing with no reason found; management kept 2H 2027 approval. PROGRAMS LEFT OUT: RGX-111 (MPS I, clinical hold since January 2026), AAVIATE suprachoroidal wet AMD Phase 2, RGX-124 and preclinical neuromuscular work, NAV licensee programs (Rocket, Ultragenyx and others) and any royalty from them. Sura-vec wet AMD FDA action falls after 31 May 2028 and is not listed. Other: board changes in August and October 2026 (new chairman), no CEO change.",
+ "valueCase": {
+  "whyCheap": "The stock is down about 33% over 52 weeks after four shocks: a clinical hold on RGX-111 and RGX-121 (28 Jan, shares down 17.9%), the RGX-121 complete response letter (7 Feb), the RGX-202 pivotal topline day on 14 May (shares down 37.8%, with FDA recommending a randomised trial), and a second RGX-121 hold on 24 Aug (down 24.9%). Zolgensma royalties fell from $23.6M to $2.4M a quarter after the January US patent expiry, and the 10-Q now carries going-concern language with about $289M of cash against about $193M of royalty-secured debt. Short interest is 16-18% of float.",
+  "marketFears": [
+   "Sura-vec misses non-inferiority or shows a weak injection reduction in ATMOSPHERE or ASCENT (EyePoint's two Phase 3 misses are the read-across), removing the second-largest value line and the AbbVie milestones",
+   "FDA safety and evidence scrutiny of Duchenne gene therapy (Elevidys boxed warning, two serious events in RGX-202, FDA request for a randomised trial) blocks or narrows RGX-202 accelerated approval",
+   "A forced raise before late Q4 2027 priced near $8, adding 18-25M shares on top of about 14M issued in 2026",
+   "HCR's royalty cap and the bond take most Zolgensma and Itvisma cash for years, and CNS gene therapy class risk after the RGX-111 tumor"
+  ],
+  "closesGap": [
+   {
+    "event": "Sura-vec wet AMD pivotal topline (ATMOSPHERE and ASCENT)",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "RGX-202 pre-BLA meeting outcome, Q4 results and 2027 guidance",
+    "date": "2027-03-05"
+   },
+   {
+    "event": "RGX-202 BLA submission (single full filing, CMC module on critical path)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "RGX-202 BLA acceptance and review clock",
+    "date": "2027-05-01"
+   },
+   {
+    "event": "Sura-vec global regulatory submissions (AbbVie)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "RGX-202 FDA accelerated approval decision",
+    "date": "2027-11-01"
+   },
+   {
+    "event": "Funding event ahead of guided runway end",
+    "date": "2027-12-15"
+   }
+  ],
+  "trapRisks": [
+   "Binary AMD readout: a miss leaves roughly $0.6B of value (RGX-202, DR option, net cash and royalties) against a $540M market cap and about $250M of present-value overhead",
+   "Dilution: a $150-200M raise at $8-10 would issue 15-25M shares (21-34% of the diluted count) and shift value to new holders",
+   "The royalty-secured debt accrues at 14% or more into principal and HCR collects Novartis royalties first, so royalty value mostly services the debt",
+   "Uncharged corporate costs (G&A about $82M a year) and cash spent on new programs erode the modelled value",
+   "AbbVie controls sura-vec timing and launch; REGENXBIO's economics are a 50% US profit share and a royalty, not a full product"
+  ],
+  "financing": "About 4.7 quarters of runway on a Q3 burn of about $62M (pro forma $313M at 30 June to $251M at 30 September) with $289M of cash; guidance is late Q4 2027 and excludes partner milestones, and the 10-Q cites substantial doubt about going concern. A raise of $150-200M before any launch is likely, probably right after the wet AMD readout: at $8.16 that is 18-25M new shares (26-34% of the 71.4M diluted count); at $14 it is 11-14M shares. The ATM program has about $130M of capacity left. Non-dilutive options: up to $462.5M of AbbVie development milestones (needs filing acceptance or a Phase 3 start), royalty monetisation; an RGX-121 voucher is now unlikely.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "After about $250M of uncharged corporate costs my model value is about $9.7 a share against $8.16, and the 10-Q carries going-concern language with runway to late Q4 2027. The discount reflects a December binary, a funding need and a collapsed royalty base, not an overlooked asset."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "RGX-202 (Duchenne microdystrophin gene therapy), with sura-vec (wet AMD, AbbVie) as second leg",
+  "reason": "The value rests on RGX-202, an open-label single-arm pivotal with an external control (93% above 10% microdystrophin at week 12, functional data in only 9 patients, FDA recommended a randomised trial, 50% approval odds), and on sura-vec wet AMD, which has no randomised efficacy data yet (readout due Q4 2026, 45% approval odds) and where REGENXBIO keeps only about 19% of sales alongside AbbVie. Exclusivity would run to about 2040 and the Duchenne market is real (peak sales about $700M estimated), but the Zolgensma royalty base has collapsed, RGX-121 is on clinical hold after a complete response letter, and the 10-Q carries going-concern language.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "FDA rejects microdystrophin expression as a surrogate or requires a randomised functional study, or adds an Elevidys-type boxed liver warning, because RGX-202 rests on single-arm data and two drug-related serious events",
+   "Sura-vec misses non-inferiority in either wet AMD pivotal trial, or subretinal surgery, payer coverage and longer-acting rivals (Eylea HD, Vabysmo, Axpaxli, 4D-150, Lilly ixo-vec) cap sales, with AbbVie controlling timing and keeping about half or more of the economics",
+   "Funding and royalty erosion: runway ends late Q4 2027, so dilutive raises or royalty sales are likely, while Zolgensma royalties have collapsed and a 14%+ royalty bond secured on royalties takes cash first, and CNS gene therapy class safety risk (RGX-111 tumor, RGX-121 hold) lingers"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 160,
+  "annualBasis": "G&A is about $82M a year at the Q3 rate (research notes, the record's account of the price; the record gives no G&A/R&D split, and this equals the $250M present-value overhead the record itself charges). Opex is $331M a year less the $148M of listed-drug development the model charges, less $82M G&A, less about $4M royalty cost, leaving about $97M of research on none of the modelled drugs (RGX-111 on hold, AAVIATE, RGX-124, preclinical); I charge $70M of it because AbbVie covers part of the cost, plus about $8M a year for RGX-202 pre-launch selling (an assumption of about $25M in 2027, since the record gives no figure, spread over the period).",
+  "untilYear": 2030.4,
+  "untilBasis": "RGX-202 launches 2028.1 in the model plus two years is 2030.1, but with margins stepped 40/60/80% the success-case contribution from RGX-202, sura-vec profit share and royalties is only about $138M a year at 2030.1 and reaches the roughly $160M cost near 2030.4, so self-funding comes slightly later.",
+  "raiseUSDm": 290,
+  "raiseBasis": "Cash runs out about 2027.9 (289/62 = 4.7 quarters, matching guidance to late Q4 2027). Net burn is $248M a year (record) to launch, about $335M to 2028.1 plus $25M pre-launch selling, then about $175M a year (uncharged cost net of royalties, plus half the modelled development charge persisting for confirmatory and lifecycle work) for 2.3 years, about $400M; total about $760M to 2030.4. Less $289M cash, less about $60M risk-weighted RGX-202 and sura-vec contribution (about $113M if both succeed), less about $125M risk-weighted AbbVie milestones (55% wet AMD readout against $462.5M remaining) gives about $286M. No debt falls due before the HCR bond matures in May 2035, and interest accrues to principal. Flat burn would give about $450M and a falling burn about $175M, so this sits between them and above the record's $150-200M first raise.",
+  "_checkNote": "The G&A figure and residual-research arithmetic hold ($82M and $97M), but I added about $8M a year for RGX-202 pre-launch selling and moved the self-funding year to 2030.4, because the stepped launch margins put contribution below the roughly $160M cost until then. The raise is about $290M after counting pre-launch selling, risk-weighting the launch contribution and milestones, and letting burn fall only partly after launch."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "rgx-202-duchenne",
+  "drug": "RGX-202",
+  "indication": "Duchenne muscular dystrophy (ambulatory boys aged 1 year and older)",
+  "evidence": "No randomised controlled data. The pivotal AFFINITY DUCHENNE portion (NCT05693142, open-label, single-arm, external controls, n=31 dosed, n=30 with week-12 biopsy) met a biomarker primary endpoint: 93% above 10% microdystrophin at week 12 (p<0.0001), 80% above 40%, mean 71.1% overall but 41.6% in boys older than 8. Function rests on 9 patients (week-12 expression correlated with one-year NSAA change, p=0.0002) plus 3.69 NSAA points above external controls in the 7-patient Phase 1/2 (95% CI 2.68 to 4.69).",
+  "vsStandard": "No head-to-head and no randomised comparison. The record calls the expression numbers competitive with Elevidys (approved, boxed warning for acute liver injury and failure, $83.5M of Q3 2026 sales) but gives no Elevidys expression figure to compare, and says RGX-202's controlled functional evidence is thinner. RGX-202 had two drug-related serious events (myocarditis, liver injury) in 31 patients, both resolved.",
+  "mechanism": "Only partly validated. Elevidys, an approved microdystrophin gene therapy in Duchenne, is the precedent, but the record gives no randomised functional proof for this vector. FDA agreed expression can serve as a surrogate if it correlates with function, and the support for that correlation is 9 patients.",
+  "path": "Orphan, Fast Track and rare pediatric disease designations; no RMAT. Pre-BLA FDA meeting in Q4 2026, then a single BLA in Q1 2027 under accelerated approval, with approval guided to 2H 2027. FDA said external controls may suffice if the effect is large but also recommended a randomised trial, so the package is not agreed; the randomised ex-US confirmatory study AFFINITY RISE has not started (guided 1H 2027).",
+  "risk": "FDA does not accept expression plus 9 patients of external-control function as enough for accelerated approval and requires a randomised functional study first; it rejected the RGX-121 surrogate and external control in February 2026, and shares fell 37.8% on the RGX-202 topline day when FDA recommended a randomised trial.",
+  "provesIt": {
+   "event": "RGX-202 pre-BLA meeting with the FDA, showing whether it accepts expression as a basis for accelerated approval without a prior randomised study (outcome may surface only with Q4 results)",
+   "date": "2026-12-15"
+  },
+  "_checkNote": "Early signal stands: the trial is open-label and single-arm with a biomarker endpoint, FDA has not agreed the package, so Strong signal fails, and FDA has neither refused nor held RGX-202 (it agreed expression can be a surrogate and no clinical hold), so Contested is not met. I only tightened wording: added the biomarker nature of the endpoint, removed an unsupported \"only if\" and the claim that no Elevidys numbers exist for comparison, trimmed the risk to one item and described the mechanism as partly validated by Elevidys."
+ }
+}

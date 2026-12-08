@@ -1,0 +1,444 @@
+{
+ "id": "polycythemia-vera",
+ "name": "Polycythemia vera",
+ "area": "Hematology",
+ "definition": "Polycythemia vera (PV) is a chronic blood cancer, driven by JAK2 mutations in more than 95% of cases, in which the bone marrow overproduces red cells and raises the risk of blood clots. The class covers adults with PV, from phlebotomy-dependent patients to those who fail or cannot tolerate cytoreductive drugs.",
+ "epidemiology": "Incidence is roughly 1 to 3 per 100,000 people a year, and US prevalence is on the order of 100,000 to 160,000 patients, with a similar order in Europe (unverified, from memory; not confirmed in this session). Only a subset stays phlebotomy-dependent or fails hydroxyurea, which is the population the newer drugs are tested in.",
+ "standardOfCare": "Low-risk patients get therapeutic phlebotomy to keep hematocrit below 45% plus low-dose aspirin. High-risk patients (age 60 or older, or prior thrombosis) add a cytoreductive drug: generic hydroxyurea (off-label in PV, per guidelines; unverified) or ropeginterferon alfa-2b (Besremi, approved 2021), and ruxolitinib (Jakafi) is the label option after hydroxyurea failure or intolerance. Takeda's rusfertide (Mimrylo, FDA approved August 2026) is a new add-on that treats erythrocytosis in adults with PV, tested in phlebotomy-dependent patients.",
+ "standardOfCareShort": "Phlebotomy, hydroxyurea, Besremi, Jakafi, Mimrylo",
+ "marketSize": "No PV-only sales figure was found. Jakafi (Incyte, all indications, PV a minority) guides to $3.22B to $3.27B net sales for 2026 after $2.40B in the first nine months. PharmaEssentia, whose revenue is mostly Besremi, booked NT$19.73B in the first nine months of 2026, about US$600M, or roughly US$800M annualised (derived, includes ET and ex-US). Mimrylo launched in the US in August 2026 and has no reported sales yet.",
+ "unmetNeed": "Hematocrit control without repeated phlebotomy, and with fewer symptoms and less myelosuppression, remains the gap, and no drug has shown that it lowers thrombosis or disease progression in a randomized trial. The hepcidin-axis drugs aim to replace phlebotomy with a few injections a year, so dosing interval is the main competitive lever.",
+ "drugs": [
+  {
+   "drug": "hydroxyurea",
+   "brand": "Hydrea / Droxia (generic)",
+   "company": "Generic (multiple)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Ribonucleotide reductase inhibitor; antimetabolite cytoreduction",
+   "modality": "Small molecule (oral)",
+   "status": "Approved",
+   "statusDetail": "Generic and first-line cytoreduction for high-risk PV in guidelines; used off-label in PV, no PV label (unverified)",
+   "dosing": "Oral capsule, daily or twice daily (the givinostat trial uses 500 mg twice daily)",
+   "keyTrial": "PROUD-PV, n=257 randomized 1:1 versus ropeginterferon, previously untreated or early-treated PV",
+   "efficacy": "Complete hematologic response with normal spleen 28% at 12 months and 38% at 36 months in PROUD-PV and CONTINUATION-PV.",
+   "safety": "Grade 3-4 leukopenia 5% and thrombocytopenia 4% in PROUD-PV; skin ulcers, GI effects and long-term malignancy concern are known class issues (unverified); needs blood count monitoring.",
+   "differentiation": "Cheap, oral, decades of use, and the comparator that every newer PV drug is measured against.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Generic, not tracked",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=32014125"
+  },
+  {
+   "drug": "ruxolitinib",
+   "brand": "Jakafi / Jakafi XR",
+   "company": "Incyte (Novartis outside US as Jakavi)",
+   "ticker": "INCY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "JAK1/JAK2 inhibitor",
+   "modality": "Small molecule (oral)",
+   "status": "Approved",
+   "statusDetail": "Approved 2014 (US) for PV after hydroxyurea inadequate response or intolerance (approval year from memory, unverified); Jakafi XR once-daily launched Q2 2026",
+   "dosing": "Oral 10 mg twice daily start (up to 25 mg twice daily), or Jakafi XR 22 mg once daily",
+   "keyTrial": "RESPONSE n=222 (phlebotomy-dependent, splenomegaly, HU-failure) and RESPONSE-2 n=149 (no splenomegaly), both open-label versus best available therapy",
+   "efficacy": "RESPONSE composite (hematocrit control plus at least 35% spleen shrinkage, week 32) 21% vs 1%; RESPONSE-2 hematocrit control at week 28 62% vs 19%.",
+   "safety": "Label PV data to week 32: anemia 72% vs 58%, hypercholesterolemia 35%, herpes zoster 6%; discontinuation for adverse events 4%; warnings for infection, non-melanoma skin cancer and thrombocytopenia.",
+   "differentiation": "Only approved PV drug with controlled hematocrit, spleen and symptom data in hydroxyurea-failure patients, and it is oral.",
+   "annualSalesUSDm": 3245,
+   "salesYear": "2026 guidance midpoint ($3.22B-$3.27B), all indications, PV not split",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b"
+  },
+  {
+   "drug": "ropeginterferon alfa-2b",
+   "brand": "Besremi",
+   "company": "PharmaEssentia",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Long-acting mono-pegylated interferon alfa-2b; suppresses the JAK2-mutant clone",
+   "modality": "Pegylated protein (subcutaneous)",
+   "status": "Approved",
+   "statusDetail": "Approved 2021 (US) for adults with PV; prefilled pen launched July 2026; ET indication approved August 2026",
+   "dosing": "Subcutaneous every 2 weeks, titrated to 500 mcg; every 4 weeks possible after 1 year of stable control",
+   "keyTrial": "PROUD-PV n=257 randomized 1:1 versus hydroxyurea, open-label; CONTINUATION-PV extension",
+   "efficacy": "Complete hematologic response with normal spleen at 12 months 21% vs 28% for hydroxyurea (non-inferiority not shown); at 36 months 53% vs 38% (p=0.044).",
+   "safety": "Boxed warning for neuropsychiatric, autoimmune, ischemic and infectious disorders. Label single-arm study: flu-like illness 59%, arthralgia 47%, fatigue 47%; serious reactions 16%; discontinuation for depression 8%.",
+   "differentiation": "Only disease-modifying option with molecular response and event-free survival data, at the cost of interferon tolerability.",
+   "annualSalesUSDm": 800,
+   "salesYear": "2026 annualised, company revenue (mostly Besremi, includes ET and ex-US), derived from nine-month NT$19.73B",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9583405d-53a0-49dc-88eb-5e6384ebabcb"
+  },
+  {
+   "drug": "rusfertide",
+   "brand": "Mimrylo",
+   "company": "Takeda (discovered by Protagonist Therapeutics)",
+   "ticker": "TAK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Hepcidin mimetic peptide; blocks ferroportin so iron supply to red cell production falls",
+   "modality": "Peptide (subcutaneous)",
+   "status": "Approved",
+   "statusDetail": "FDA approved August 2026 (marketing start 28 Aug 2026) for erythrocytosis in adults with PV; US launch August 2026",
+   "dosing": "Subcutaneous once weekly, 19 mg start, titrated to hematocrit below 45%, maximum 108 mg weekly",
+   "keyTrial": "VERIFY Phase 3, n=293 phlebotomy-dependent adults, 1:1 versus placebo, 32 weeks, on top of standard of care",
+   "efficacy": "Response (no phlebotomy eligibility, weeks 20-32) 76.9% vs 32.9%; phlebotomies 0.53 vs 1.82 per patient; hematocrit below 45% maintained 62.6% vs 14.4%.",
+   "safety": "Injection-site reactions 56% vs 33%, anemia 16% vs 4%, thrombocytosis 8% vs 1%; dose reduction 11%; permanent discontinuation about 2% (0.7% injection site, 0.7% thrombocytosis, 0.4% anemia); no boxed warning; CBC every 2-4 weeks.",
+   "differentiation": "First hepcidin-axis drug approved in PV and the first to show placebo-controlled phlebotomy reduction, but it needs weekly injections.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Launched Aug 2026; no sales reported",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=101aff01-31ed-4841-a8b6-0a5a8503189b"
+  },
+  {
+   "drug": "divesiran",
+   "brand": "",
+   "company": "Silence Therapeutics (being acquired by Merck KGaA)",
+   "ticker": "SLN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "GalNAc-conjugated siRNA silencing liver TMPRSS6, raising hepcidin",
+   "modality": "siRNA (subcutaneous)",
+   "status": "Phase 2",
+   "statusDetail": "Phase 3 (divesiran every 12 weeks vs placebo) expected to start 1H 2027; SANRECO oral presentation at ASH on 14 Dec 2026; Merck KGaA deal expected to close Q1 2027",
+   "dosing": "Subcutaneous 6 mg/kg every 6 weeks or every 12 weeks",
+   "keyTrial": "SANRECO Phase 2, n=48 phlebotomy-dependent PV patients, double-blind versus placebo, 36 weeks",
+   "efficacy": "Response (no phlebotomy and hematocrit below 45%, weeks 18-36) 88% vs 19% (93.8% every 6 weeks, 81.3% every 12 weeks); phlebotomies 0.2 vs 2.1 per patient.",
+   "safety": "Described as well tolerated; injection-site reactions infrequent and self-limiting; two grade 1 anemia events; overall adverse event, discontinuation and thrombocytosis rates not disclosed.",
+   "differentiation": "Best efficacy to date among hepcidin-axis drugs in a small controlled trial, dosed every 3 months.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/SLN/silence-therapeutics-announces-positive-topline-results-from-phase-2-ov4bnfoky1s6.html"
+  },
+  {
+   "drug": "sapablursen",
+   "brand": "",
+   "company": "Ono Pharmaceutical (licensed from Ionis; Deciphera collaborator)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Antisense oligonucleotide against TMPRSS6, raising hepcidin",
+   "modality": "Antisense oligonucleotide (subcutaneous)",
+   "status": "Phase 3",
+   "statusDetail": "INTREPID Phase 3 started 25 May 2026; primary completion estimated Sept 2028",
+   "dosing": "Subcutaneous 80 mg every 4 weeks in Phase 3",
+   "keyTrial": "INTREPID Phase 3, n=250 phlebotomy-dependent PV, double-blind versus placebo, 32-week primary period",
+   "efficacy": "Phase 2 IMPRSSION (open-label, n=49): median phlebotomies in the 20-week window fell from 5.0 to 0 (higher dose) and 1.5 (lower dose); MPN symptom score -6.2 points at the higher dose; no response rate disclosed.",
+   "safety": "Pooled n=49: any adverse event 92%, anemia 37%, serious events 18%, discontinuation for adverse events 8%; one death (AML transformation, judged unrelated); 120 mg dose cut to 80 mg for hemoglobin decline.",
+   "differentiation": "Furthest-along TMPRSS6 drug in a placebo-controlled trial, monthly dosing.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07429266"
+  },
+  {
+   "drug": "AG-236",
+   "brand": "",
+   "company": "Agios Pharmaceuticals",
+   "ticker": "AGIO",
+   "tracked": true,
+   "trackedTicker": "AGIO",
+   "mechanism": "siRNA silencing liver TMPRSS6, raising hepcidin so iron supply to red cell production falls",
+   "modality": "siRNA (subcutaneous)",
+   "status": "Phase 1",
+   "statusDetail": "PreVail Phase 2/3 (NCT07859423) not yet recruiting as of 13 Oct 2026, first patient guided by end of 2026; Phase 1 healthy-volunteer poster at ASH on 13 Dec 2026",
+   "dosing": "Subcutaneous; company targets every 6 months (dose and interval not selected)",
+   "keyTrial": "PreVail Phase 2/3, n=245; Phase 2 part 1:1:1:1:1 across four regimens or placebo for 26 weeks, Phase 3 part 2:1 versus placebo",
+   "efficacy": "No PV patient data. In 24 healthy volunteers (1, 3, 9 mg/kg single dose) hepcidin rose and serum iron, transferrin saturation, hemoglobin and hematocrit fell through month 6.",
+   "safety": "No serious adverse events or dose-limiting toxicities in 24 healthy volunteers; all events grade 1-2.",
+   "differentiation": "Potential every-6-month dosing, which would be the longest interval in the class, but unproven in patients.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/AGIO/agios-to-highlight-strength-and-differentiation-of-rare-hematology-1fr3emdowyyh.html"
+  },
+  {
+   "drug": "DISC-3405",
+   "brand": "",
+   "company": "Disc Medicine",
+   "ticker": "DISC",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-TMPRSS6 monoclonal antibody, raising hepcidin",
+   "modality": "Monoclonal antibody (subcutaneous, per company programme; unverified)",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 open-label study (NCT06985147, n=60) started Aug 2025; primary completion estimated July 2027",
+   "dosing": "Within-patient dose escalation across up to two dose levels; interval not found",
+   "keyTrial": "NCT06985147 Phase 2, open-label, n=60 PV, no comparator",
+   "efficacy": "No PV efficacy data found.",
+   "safety": "No PV safety data found.",
+   "differentiation": "The only antibody in the TMPRSS6 group; data are not yet public.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=DISC-3405&pageSize=5"
+  },
+  {
+   "drug": "givinostat",
+   "brand": "",
+   "company": "Italfarmaco",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Histone deacetylase inhibitor",
+   "modality": "Small molecule (oral)",
+   "status": "Phase 3",
+   "statusDetail": "GIV-IN-PV Phase 3 (NCT06093672) registry primary completion July 2026; no result found as of 25 Nov 2026",
+   "dosing": "Oral 50 mg twice daily",
+   "keyTrial": "GIV-IN-PV Phase 3, n=220 high-risk JAK2-positive PV, open-label versus hydroxyurea, 48 weeks",
+   "efficacy": "No result found.",
+   "safety": "No result found.",
+   "differentiation": "Oral alternative to hydroxyurea in first-line cytoreduction, a different setting from the hepcidin drugs.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06093672"
+  },
+  {
+   "drug": "bomedemstat",
+   "brand": "",
+   "company": "Merck & Co",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "LSD1 inhibitor",
+   "modality": "Small molecule (oral)",
+   "status": "Phase 3",
+   "statusDetail": "Phase 2/3 (MK-3543-025, NCT07722611) started 29 Oct 2026; primary completion estimated June 2032",
+   "dosing": "Oral capsule, daily",
+   "keyTrial": "MK-3543-025 Phase 2/3, n=380 PV with inadequate response or intolerance to hydroxyurea, open-label versus ropeginterferon or ruxolitinib, 52 weeks",
+   "efficacy": "No PV result yet.",
+   "safety": "No PV result yet.",
+   "differentiation": "Targets the hydroxyurea-failure setting where Jakafi and Besremi sit, with a readout well after 2028.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07722611"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Response rate on the active arm minus the control arm (percentage points), primary hematocrit-control endpoint",
+   "unit": "percentage points",
+   "higherIsBetter": true,
+   "caveat": "Endpoints differ: rusfertide and divesiran use absence of phlebotomy eligibility in phlebotomy-dependent patients versus placebo (weeks 20-32 and 18-36), while ruxolitinib is hematocrit control at week 28 versus best available therapy in an open-label trial of hydroxyurea-failure patients. Divesiran has only 48 patients.",
+   "values": [
+    {
+     "drug": "divesiran",
+     "value": 69,
+     "note": "SANRECO Phase 2, 88% vs 19% placebo, weeks 18-36, n=48"
+    },
+    {
+     "drug": "rusfertide",
+     "value": 43.8,
+     "note": "VERIFY Phase 3, 76.9% vs 32.9% placebo, weeks 20-32, n=293"
+    },
+    {
+     "drug": "ruxolitinib",
+     "value": 43,
+     "note": "RESPONSE-2, hematocrit control 62% vs 19% best available therapy, week 28, n=149, open-label"
+    }
+   ]
+  },
+  {
+   "name": "Permanent discontinuation due to adverse events, treated arm",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Different follow-up (rusfertide 32 weeks, ruxolitinib to week 32, sapablursen up to about 37 weeks), different designs (placebo-controlled, open-label, single-arm). The rusfertide figure sums the label's three listed reasons (0.7 + 0.7 + 0.4) and may overlap. Divesiran and AG-236 rates are not disclosed.",
+   "values": [
+    {
+     "drug": "rusfertide",
+     "value": 1.8,
+     "note": "VERIFY label, weeks 0-32, sum of injection site, thrombocytosis and anemia reasons"
+    },
+    {
+     "drug": "ruxolitinib",
+     "value": 4,
+     "note": "Jakafi label PV study, up to week 32"
+    },
+    {
+     "drug": "sapablursen",
+     "value": 8,
+     "note": "IMPRSSION Phase 2, pooled n=49, open-label"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "AGIO",
+   "assetId": "ag-236-polycythemia-vera",
+   "drug": "AG-236",
+   "verdict": "Too early to call",
+   "summary": "AG-236 has no data in PV patients, only single-dose safety and pharmacodynamics in 24 healthy volunteers. Rusfertide is approved, divesiran has a positive Phase 2, and sapablursen is in Phase 3, so AG-236 would enter fourth at best and needs the every-6-month interval to differentiate.",
+   "efficacyVs": "Not comparable yet. Divesiran showed 88% vs 19% placebo response and rusfertide 76.9% vs 32.9% in PV patients; AG-236 has only hematocrit and iron-marker falls in healthy volunteers with no responder rate.",
+   "safetyVs": "No serious adverse events or dose-limiting toxicities in 24 healthy volunteers, all grade 1-2, but there is no repeat-dose or patient safety data. Rusfertide shows injection-site reactions in 56%, anemia in 16% and thrombocytosis in 8%, and sapablursen needed a dose cut for hemoglobin decline, so anemia is the class risk to watch.",
+   "convenienceVs": "Agios targets an injection every 6 months, versus weekly rusfertide, every 4 weeks sapablursen and every 12 weeks divesiran. That interval is the only clear edge on paper and is not yet tested in patients.",
+   "timingAndCommercial": "PreVail first patient is guided by end of 2026 with primary completion in Aug 2030, while divesiran Phase 3 starts 1H 2027 under Merck KGaA and sapablursen's INTREPID completes about Sept 2028. Rusfertide is already launched through Takeda, and Besremi and Jakafi hold the cytoreduction incumbent position. Agios has $907M cash and owes Alnylam milestones of up to $130M plus royalties.",
+   "whatWouldChangeView": "Phase 2 data from PreVail showing a response rate near divesiran's 88% with every-6-month dosing and anemia under control would move the call to differentiated. A response well below 70% at any interval, or hemoglobin falls that force dose cuts as seen with sapablursen, would move it to behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-14",
+   "dateLabel": "ASH, 14 Dec 2026",
+   "company": "Silence Therapeutics",
+   "drug": "divesiran",
+   "event": "Oral presentation of full SANRECO Phase 2 data in New Orleans.",
+   "whyItMatters": "First look at hematocrit, iron, safety and discontinuation detail for the TMPRSS6 benchmark that AG-236 must match or beat."
+  },
+  {
+   "date": "2027-01-29",
+   "dateLabel": "About late Jan 2027 (estimate)",
+   "company": "Takeda",
+   "drug": "rusfertide (Mimrylo)",
+   "event": "Takeda third-quarter FY2026 results, likely first sales figure for the August 2026 launch.",
+   "whyItMatters": "Early uptake and payer access for weekly rusfertide set the revenue ceiling for later, less frequent hepcidin-axis drugs."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "company": "Merck KGaA",
+   "drug": "divesiran",
+   "event": "Expected close of the roughly $1.3B acquisition of Silence Therapeutics.",
+   "whyItMatters": "A large buyer funds a divesiran Phase 3 faster and with stronger commercial reach than Agios has in PV."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "1H 2027 (estimate)",
+   "company": "Italfarmaco",
+   "drug": "givinostat",
+   "event": "Possible GIV-IN-PV Phase 3 readout versus hydroxyurea; registry primary completion was July 2026 and no result had been reported by 25 Nov 2026.",
+   "whyItMatters": "A win would add an oral first-line cytoreduction option, a different niche from the hepcidin drugs."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "company": "Silence Therapeutics / Merck KGaA",
+   "drug": "divesiran",
+   "event": "Planned start of Phase 3 with every-12-week dosing versus placebo.",
+   "whyItMatters": "Gives divesiran a Phase 3 interval of 3 months, ahead of AG-236's 6-month ambition by timing."
+  },
+  {
+   "date": "2027-07-31",
+   "dateLabel": "Jul 2027 (registry primary completion)",
+   "company": "Disc Medicine",
+   "drug": "DISC-3405",
+   "event": "Primary completion of the Phase 2 open-label PV study (n=60); data could follow at a later congress.",
+   "whyItMatters": "A second TMPRSS6-targeting modality, an antibody, with potentially different dosing."
+  }
+ ],
+ "sources": [
+  {
+   "name": "MIMRYLO (rusfertide) FDA label, DailyMed",
+   "date": "2026.08.28",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=101aff01-31ed-4841-a8b6-0a5a8503189b"
+  },
+  {
+   "name": "Protagonist release: FDA approval of MIMRYLO",
+   "date": "2026.08.28",
+   "url": "https://www.stocktitan.net/news/PTGX/protagonist-therapeutics-announces-u-s-fda-approval-of-hepcidin-j1k526s84acc.html"
+  },
+  {
+   "name": "VERIFY Phase 3 publication, J Clin Oncol (PubMed 42958870)",
+   "date": "2026.10.13",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42958870"
+  },
+  {
+   "name": "Protagonist Q3 2026 results",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/PTGX/protagonist-reports-third-quarter-2026-financial-results-and-sxqu5ieq8kr4.html"
+  },
+  {
+   "name": "Silence Therapeutics SANRECO Phase 2 topline release",
+   "date": "2026.08.10",
+   "url": "https://www.stocktitan.net/news/SLN/silence-therapeutics-announces-positive-topline-results-from-phase-2-ov4bnfoky1s6.html"
+  },
+  {
+   "name": "Merck KGaA to acquire Silence Therapeutics",
+   "date": "2026.10.19",
+   "url": "https://www.stocktitan.net/news/SLN/merck-k-ga-a-darmstadt-germany-to-acquire-silence-therapeutics-3ip4799eflkq.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07429266 INTREPID sapablursen Phase 3",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07429266"
+  },
+  {
+   "name": "OncLive: INTREPID trial and IMPRSSION Phase 2 data",
+   "date": "2026.08.25",
+   "url": "https://www.onclive.com/view/intrepid-trial-aims-to-advance-sapablursen-for-phlebotomy-dependent-polycythemia-vera"
+  },
+  {
+   "name": "Ionis Q3 2026 results (sapablursen Phase 3 initiation)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+  },
+  {
+   "name": "Agios ASH 2026 release: AG-236 healthy-volunteer data",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/AGIO/agios-to-highlight-strength-and-differentiation-of-rare-hematology-1fr3emdowyyh.html"
+  },
+  {
+   "name": "Agios Q3 2026 results",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/AGIO/agios-reports-third-quarter-2026-financial-results-and-provides-6j5w0mj67903.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07859423 and PV trial listing",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=polycythemia+vera&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&pageSize=40"
+  },
+  {
+   "name": "Jakafi / Jakafi XR FDA label, DailyMed",
+   "date": "2026.11.25",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b"
+  },
+  {
+   "name": "Incyte Q3 2026 results (Jakafi sales)",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/INCY/incyte-reports-third-quarter-2026-financial-results-and-provides-yp60duvg1y6x.html"
+  },
+  {
+   "name": "RESPONSE, N Engl J Med 2015 (PubMed 25629741)",
+   "date": "2015.01.29",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=25629741"
+  },
+  {
+   "name": "RESPONSE-2, Lancet Oncol 2017 (PubMed 27916398)",
+   "date": "2017.01.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=27916398"
+  },
+  {
+   "name": "Besremi FDA label, DailyMed",
+   "date": "2026.08.25",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9583405d-53a0-49dc-88eb-5e6384ebabcb"
+  },
+  {
+   "name": "PROUD-PV and CONTINUATION-PV, Lancet Haematol 2020 (PubMed 32014125)",
+   "date": "2020.03.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=32014125"
+  },
+  {
+   "name": "PharmaEssentia Q3 2026 results (GeneOnline)",
+   "date": "2026.11.11",
+   "url": "https://geneonline.news/pharmaessentia-ropeg-2026-q3-financial-results/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07722611 bomedemstat PV",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07722611"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06093672 givinostat versus hydroxyurea",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06093672"
+  },
+  {
+   "name": "ClinicalTrials.gov DISC-3405 studies",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=DISC-3405&pageSize=5"
+  },
+  {
+   "name": "Takeda news page (MIMRYLO US launch August 2026)",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/TAK/"
+  }
+ ],
+ "researchNotes": "Tracked asset AG-236 figures were taken as given and match the 4 Nov 2026 Agios release and ClinicalTrials.gov; the ASH poster is on 13 Dec 2026 and the release says Phase 2 start is expected in 2H 2026. The company record's view that AG-236 is third or fourth to market holds on timing only if divesiran's Phase 3 (1H 2027) is counted; sapablursen's Phase 3 is already enrolling and reads out about Sept 2028. Unverified or derived: PV epidemiology and hydroxyurea off-label status (from memory); Jakafi US PV approval year of 2014; Besremi sales of US$800M is company-level NT$ revenue annualised from nine months at about NT$32.9 per US$ (rate implied by the Oct 2026 report) and includes ET and non-US sales; Jakafi sales are all indications and PV is not split. The rusfertide label shows n=147 in section 14 versus 145 in section 6, and the discontinuation figure of 1.8% sums three listed reasons that may overlap. Cross-trial caveats: VERIFY and SANRECO are placebo-controlled phlebotomy-dependent studies, RESPONSE-2 is open-label versus best available therapy, and IMPRSSION is open-label, so no head-to-head ranking is possible. Divesiran safety disclosure is thin (no overall adverse event or discontinuation rates). DISC-3405 modality and dosing route and any PV data were not found. Left out: epetraborole, flonoltinib (China Phase 2a), JBI-802 and other early-stage PV entrants; Jakafi US loss-of-exclusivity timing and Mimrylo price were not found in this session. The 15 Oct 2026 PubMed efficacy numbers for VERIFY (77% vs 33%, 0.5 vs 1.8 phlebotomies, 63% vs 14% hematocrit control) match the label.",
+ "_verified": false
+}

@@ -1,0 +1,505 @@
+{
+ "ticker": "PCVX",
+ "name": "Vaxcyte, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Carlos, California",
+ "website": "https://www.vaxcyte.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer. The EDGAR filing list from 1 Oct to 25 Nov 2026 shows only 8-Ks, the 10-Q, offering prospectuses and passive Schedule 13G filings (latest 16 Nov 2026), and press-release indexes show nothing after the 4 Nov 2026 results. Vaxcyte raised $1.15B gross on its own in October 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Vaxcyte is a clinical-stage vaccine company whose lead program, VAX-31, is a 31-valent pneumococcal conjugate vaccine (PCV) built on a cell-free protein synthesis platform licensed from Sutro Biopharma.",
+ "whyOnList": "VAX-31 met all 32 co-primary comparisons in the pivotal adult Phase 3 OPUS-1 trial on 5 Oct 2026, so the adult path now runs through two supportive Phase 3 readouts (OPUS-2 and OPUS-3, H1 2027), a lot-consistency study and a Biologics License Application (BLA) guided for H1 2028. The infant Phase 2 dose-finding readout, due by the end of H1 2027, is the largest swing factor because infants are the bigger pneumococcal market and the earlier 24-valent infant data missed on 4 of 24 serotypes after dose 3. Pfizer's 25-valent rival is already in adult and infant Phase 3.",
+ "therapeuticAreas": [
+  "Vaccines",
+  "Pneumococcal disease",
+  "Infectious disease"
+ ],
+ "market": {
+  "price": 63.57,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 10063,
+  "sharesBasicM": 158.3,
+  "sharesDilutedM": 166.4,
+  "sharesNote": "Basic: 158,299,981 common shares outstanding at 2 Nov 2026 (10-Q cover). That is 149,299,027 at 30 Sep 2026 plus the 8,584,375 shares sold at $64.00 on 9 Oct 2026 plus 416,579 other shares issued in October (source not broken out). Diluted adds 1.92M pre-funded warrants (1,517,699 at 30 Sep 2026 plus 400,000 sold in October; assumes none exercised since), 3.07M net shares from 11.70M options at a $46.90 average strike by the treasury method, and 3.11M unvested restricted and performance stock units. Excluded: 0.61M performance options struck at $102.70 and 6.42M shares under the $575M convertible notes (conversion price about $89.60, out of the money). Cash is $2,264.4M at 30 Sep 2026 plus $1,103.0M of October net proceeds ($544.3M equity and $558.7M notes per the 9 Oct 2026 8-K).",
+  "cashUSDm": 3367,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 575,
+  "debtNote": "$575M of 1.50% convertible senior notes due 15 Oct 2032, issued 9 Oct 2026; initial conversion rate 11.1607 shares per $1,000 (about $89.60, roughly 40% above the $64.00 offering price), so they are out of the money at $63.57 and carried at face value as debt. No capped call. Not included: finance lease liabilities of $107.8M and operating lease liabilities of $114.1M at 30 Sep 2026, and $524.4M of non-cancelable manufacturing purchase commitments.",
+  "quarterlyOpexUSDm": 308.3,
+  "runwayGuidance": "No dated runway. The Q3 2026 release says the October offerings were completed to \"further strengthen our balance sheet and extend our cash runway\" and that the company is \"well positioned to support the potential U.S. commercial launch of VAX-31 for adults\"; the 10-Q says cash is sufficient for at least 12 months from filing.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 116.4,
+  "analystRatingSummary": "11 analysts: 9 Strong Buy, 1 Buy, 1 Hold, 0 Sell; mean target $116.40, median $121, range $75 to $163, per stockanalysis.com (updated 5 Nov 2026). Finviz shows 9 analysts and the same $116.40 mean."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. Vaxcyte holds no royalty interests, listed equity stakes or priority review vouchers.",
+ "thesis": {
+  "bull": [
+   "FDA accepts the OPUS-1 package as designed: VAX-31 met all 32 prespecified co-primary comparisons, and the two misses against Capvaxive (serotypes 3 and 12F) still cleared the historical 0.5 lower-bound threshold.",
+   "OPUS-2 (flu co-administration) and OPUS-3 (previously vaccinated adults) read out cleanly in H1 2027 and the lot-consistency study keeps the BLA on track for H1 2028.",
+   "The infant Phase 2 shows a dose that holds immune responses across 31 serotypes after dose 3 and the booster, which opens the larger pediatric market with about 91% coverage of invasive disease in US children under 5, 27 to 47 points more than current infant PCVs.",
+   "Broadest coverage (about 95% of invasive pneumococcal disease in US adults 50+) wins the majority of new adult doses, and OPUS-3 supports revaccination of people given older vaccines.",
+   "About $3.4B of pro forma cash funds the adult launch without another equity raise, and a large-pharma acquirer pays for a vaccine franchise that faces no biosimilar erosion."
+  ],
+  "bear": [
+   "FDA focuses on the Capvaxive comparison and asks for more data on serotypes 3 and 12F; FDA leadership said in late 2025 it will not approve new vaccines without evidence of clinical benefit.",
+   "The infant readout repeats the VAX-24 pattern, where only 20 of 24 serotypes met non-inferiority on seroconversion after dose 3, and the pediatric opportunity slips or shrinks.",
+   "Pfizer's 25-valent PCV is in adult and infant Phase 3; its 4,701-adult three-lot study has primary completion in April 2027, so Pfizer could file in adults before Vaxcyte's H1 2028 BLA.",
+   "The US market is contracting in 2026: Prevnar US sales fell 11% in the first nine months on lower adult and pediatric vaccination rates and adult share loss, and Merck reports lower US Capvaxive sales on lower vaccination rates and net price.",
+   "Approval and the Advisory Committee on Immunization Practices (ACIP) recommendation both fall outside the 18-month window, and at a $10.1B market cap the stock already assumes peak sales well above my estimates."
+  ],
+  "keyDebate": "Will the infant Phase 2 data, due by mid-2027, show that a 31-valent vaccine can match Prevnar 20 on shared serotypes in infants well enough to enter Phase 3 and justify the pediatric value already in a $10B market cap?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "OPUS-2 Phase 3 topline: VAX-31 given with or one month after seasonal flu vaccine in 1,390 adults aged 50+ (study completed 21 Oct 2026 per ClinicalTrials.gov)",
+   "assetId": "vax-31-adult",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "Opsonophagocytic activity (OPA) responses to the 31 serotypes and flu antibody responses are similar with concomitant and sequential dosing, with no new safety signal.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001649094/000164909426000051/pcvx-20261104xexx991.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "OPUS-3 Phase 3 topline: VAX-31 versus Prevnar 20 in 752 adults aged 50+ previously given pneumococcal vaccines (study completed 25 Oct 2026 per ClinicalTrials.gov)",
+   "assetId": "vax-31-adult",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "Month 1 OPA responses in people previously given PPSV23, PCV20 or other vaccines are in line with OPUS-1 and tolerability matches Prevnar 20, which supports a revaccination label.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001649094/000164909426000051/pcvx-20261104xexx991.htm"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By end of H1 2027",
+   "certainty": "guided",
+   "event": "VAX-31 infant Phase 2 dose-finding topline (three-dose primary series and booster, 900 infants, versus Prevnar 20); data may come sequentially or together",
+   "assetId": "vax-31-infant",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "At the selected dose, at least about 27 of 31 serotypes meet the standard infant IgG criteria after dose 3, booster responses hold for the highest-circulating serotypes, safety matches Prevnar 20, and the company commits to a Phase 3 start.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001649094/000164909426000051/pcvx-20261104xexx991.htm"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "VAX-A1 (Group A Streptococcus vaccine) Phase 1 topline safety and immunogenicity in about 80 adults aged 18 to 40 in Australia",
+   "assetId": "vax-a1-group-a-strep",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Acceptable safety at all dose levels including the High Dose, no cases of rheumatic fever, carditis or glomerulonephritis, and dose-dependent antibody responses to each of the four antigens.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001649094/000164909426000051/pcvx-20261104xexx991.htm"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Late 2027 to H1 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Infant Phase 3 decision and start: candidate and dose selection (VAX-31 or VAX-24) after the Phase 2 readout and FDA end-of-Phase 2 feedback",
+   "assetId": "vax-31-infant",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Vaxcyte starts a VAX-31 infant Phase 3 program with an FDA-agreed immunogenicity design and no requirement for a field efficacy study.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1649094/000164909426000054/pcvx-20260930.htm"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Early 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "VAX-31 adult manufacturing consistency (lot-to-lot) Phase 3 study result, the last study needed for the BLA; the study follows OPUS-2 and OPUS-3 and is not yet registered",
+   "assetId": "vax-31-adult",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "Three commercial-scale lots give equivalent OPA responses across serotypes, clearing the BLA to go in during H1 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526413168/d21202dex992.htm"
+  },
+  {
+   "date": "2028-04-01",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028",
+   "certainty": "guided",
+   "event": "BLA submission for VAX-31 in adults (guided window runs one month past the tracker horizon)",
+   "assetId": "vax-31-adult",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "BLA submitted on time for invasive pneumococcal disease and pneumonia in adults, with no added study requested on serotypes 3 and 12F and a priority review request under Breakthrough Therapy designation.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001649094/000164909426000051/pcvx-20261104xexx991.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "vax-31-adult",
+   "drug": "VAX-31",
+   "brand": "",
+   "codes": "VAX-31",
+   "indication": "Prevention of invasive pneumococcal disease (IPD) and pneumococcal pneumonia in adults",
+   "modality": "vaccine",
+   "target": "Streptococcus pneumoniae capsular polysaccharides (31 serotypes)",
+   "mechanism": "A 31-valent pneumococcal conjugate vaccine that links each capsular polysaccharide to a carrier protein at defined sites using cell-free protein synthesis, which limits carrier load and allows more serotypes per dose.",
+   "stage": "Phase 3",
+   "stageDetail": "Pivotal OPUS-1 met all co-primary endpoints on 5 Oct 2026; OPUS-2 and OPUS-3 completed in October 2026 per ClinicalTrials.gov and report in H1 2027; a lot-consistency study follows and the BLA is guided for H1 2028.",
+   "designations": "FDA Breakthrough Therapy designation for prevention of IPD in adults (November 2024), expanded in May 2025 to include pneumococcal pneumonia (announced August 2025)",
+   "rights": "Vaxcyte owns worldwide rights. It owes Sutro Biopharma a 4% royalty on worldwide net sales (subject to reductions) and up to $60M of regulatory milestones.",
+   "econType": "owned",
+   "netMarginPct": 46,
+   "econNote": "Wholly owned primary-care vaccine sold through pharmacies and health systems: 50% steady-state pre-tax operating margin (contract manufacturing at Lonza, large contracting footprint) minus the 4% Sutro royalty = 46%.",
+   "peakSalesUSDm": 2800,
+   "peakSalesBasis": "Adult pneumococcal market of about $5B at peak times a 55% to 60% share. Today's worldwide adult market is roughly $2.5B by my estimate: Vaxcyte's 10-K puts US adult sales above $1.5B in 2025, and Capvaxive sold $759M in 2025 and $588M in the first nine months of 2026. Jefferies sizes the adult market at $3B to more than $6B and expects VAX-31 to take most of it; the company projects total pneumococcal sales rising from $8.5B in 2025 to about $12B by 2030. US sales are falling in 2026, so I use the middle of the Jefferies range. No published peak sales consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.4,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Pending Vaxcyte patent applications would expire between 2037 and 2043 if issued, before extensions (FY2025 10-K; four US patents issued, none tied to VAX-31 by name). Twelve-year biologic exclusivity from an early-2029 approval runs to about 2041. I use 2043, the later of the two; no biosimilar conjugate vaccine has been approved in the US.",
+   "remainingDevCostUSDm": 900,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 78,
+   "posBaseRatePct": 58,
+   "posRationale": "Starts at the 58% Phase 3 base rate and moves up because the pivotal trial met all 32 co-primary comparisons and both comparators were approved on the same OPA immunobridging endpoints. Remaining steps: supportive OPUS-2 and OPUS-3 (about 92%), lot consistency and a first manufacturing review (about 95%) and FDA review (about 90%, trimmed for the serotype 3 and 12F misses against Capvaxive and for FDA leadership statements in late 2025 that new vaccines need evidence of clinical benefit). The product is about 78%.",
+   "keyTrial": "OPUS-1 (NCT07284654), Phase 3, n=4,047 dosed, randomized, double-blind, active-controlled; adults 50+ randomized 1:1:1 to VAX-31 (n=1,194), Prevnar 20 (n=1,195) or Capvaxive (n=1,183); 475 adults aged 18 to 49 randomized 3:1 to VAX-31 or Prevnar 20 for immunobridging.",
+   "efficacy": "All 32 co-primary comparisons met in adults 50+: non-inferiority on OPA geometric mean ratio (lower 95% confidence bound above 0.667) for all 28 serotypes shared with Prevnar 20 or Capvaxive, and superiority (lower bound above 2.0) for the 3 unique serotypes plus cross-reactive 20B. In prespecified single-comparator analyses, 20 of 20 serotypes were non-inferior to Prevnar 20 and 17 of 19 to Capvaxive; serotypes 3 and 12F missed 0.667 against Capvaxive but cleared the historical 0.5 bound. Immunobridging from ages 18 to 49 to ages 50 to 64 was met; no p-values or per-serotype ratios were released in text.",
+   "safety": "Adults 50+: serious adverse events 1.2% with VAX-31 versus 1.1% with Prevnar 20 and 1.1% with Capvaxive, none related; 2 unrelated deaths on VAX-31, 0 on Prevnar 20 and 2 on Capvaxive; no discontinuations for adverse events; unsolicited adverse events 6.3% versus 8.3% and 8.1%. Solicited reactions were mostly mild to moderate and resolved within 48 hours (rates shown only in charts). In Phase 1/2, solicited events occurred in 83% at the high dose versus 71% on Prevnar 20. No clinical holds.",
+   "evidenceGaps": "Per-serotype OPA ratios and confidence bounds, including serotypes 3 and 12F, are not public in text. No clinical efficacy data: approval rests on immunobridging, and FDA feedback on the Capvaxive comparison is not disclosed. Co-administration, revaccination and lot-consistency data are still to come.",
+   "nextCatalyst": "OPUS-2 and OPUS-3 Phase 3 toplines, H1 2027",
+   "competition": "Pfizer's Prevnar 20 and Merck's Capvaxive (21-valent, adult-specific) hold the adult market; VAX-31 is designed to cover about 95% of IPD in US adults 50+, 13 to 36 points more than either. Pfizer's 25-valent candidate (PF-07872412, listed as PG4) has a 4,701-adult Phase 3 three-lot study against Prevnar 20 with primary completion in April 2027, so Pfizer could file in adults before Vaxcyte's H1 2028 BLA. GSK ended its adult 24-valent program in October 2024 and began Phase 1 of a 30-plus valent candidate in October 2025.",
+   "categoryName": "Pneumococcal conjugate vaccines: adults",
+   "categoryArea": "Infectious disease and vaccines",
+   "categoryComparators": "Prevnar 20 (Pfizer), Capvaxive (Merck), Vaxneuvance (Merck), Pneumovax 23 (Merck), PF-07872412 25-valent PCV (Pfizer, Phase 3), 30-plus valent PCV (GSK, Phase 1)",
+   "risks": [
+    "FDA scrutiny of serotypes 3 and 12F against Capvaxive, or a new demand for outcome data",
+    "Pfizer 25-valent PCV reaches the adult market first with incumbent contracts",
+    "US adult vaccination rates and net prices are falling in 2026",
+    "ACIP recommendation timing and wording after approval"
+   ],
+   "sources": [
+    {
+     "name": "Vaxcyte press release: positive topline data from OPUS-1",
+     "date": "2026.10.05",
+     "url": "https://www.stocktitan.net/news/PCVX/vaxcyte-reports-positive-topline-data-from-opus-1-the-pivotal-adult-g3angvbrwo3q.html"
+    },
+    {
+     "name": "Vaxcyte 8-K Exhibit 99.2: OPUS-1 topline slide presentation",
+     "date": "2026.10.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526413168/d21202dex992.htm"
+    },
+    {
+     "name": "Vaxcyte Q3 2026 results press release (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001649094/000164909426000051/pcvx-20261104xexx991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov API: Vaxcyte-sponsored studies (OPUS-1, OPUS-2, OPUS-3 status)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Vaxcyte&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,StartDate,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate"
+    },
+    {
+     "name": "Wassil et al., VAX-31 Phase 1/2 in adults 50+, Lancet Infectious Diseases (PubMed 41864214)",
+     "date": "2026.03.18",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41864214"
+    },
+    {
+     "name": "Merck Q3 2026 results 8-K Exhibit 99.1 (Capvaxive and Vaxneuvance sales)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm"
+    },
+    {
+     "name": "Pfizer Q3 2026 results 8-K Exhibit 99 (Prevnar sales, 25-valent PCV)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov API: Pfizer pneumococcal studies started since 2025 (PG4 adult three-lot Phase 3 NCT07794748)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=pneumococcal&query.spons=Pfizer&filter.advanced=AREA%5BStartDate%5DRANGE%5B2025-01-01,MAX%5D&pageSize=40&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,StartDate,PrimaryCompletionDate,LeadSponsorName,InterventionName"
+    },
+    {
+     "name": "Vaxcyte Form 10-K for 2025 (US adult market size, competition, patents, Sutro terms)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649094/000164909426000007/pcvx-20251231.htm"
+    },
+    {
+     "name": "CDC pneumococcal vaccine recommendations",
+     "date": "2026.02.25",
+     "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html"
+    },
+    {
+     "name": "Stocktwits via Yahoo Finance: analyst reactions to OPUS-1 (Jefferies, Mizuho, Guggenheim)",
+     "date": "2026.10.05",
+     "url": "https://finance.yahoo.com/healthcare/articles/pcvx-stock-hits-fresh-52-183725784.html"
+    },
+    {
+     "name": "Zacks via Finviz: vaccine stocks fall after FDA plans stricter vaccine rules",
+     "date": "2025.12.02",
+     "url": "https://finviz.com/news/243367/vaccine-stocks-fall-after-fda-plans-to-impose-stricter-vaccine-rules"
+    }
+   ]
+  },
+  {
+   "id": "vax-31-infant",
+   "drug": "VAX-31",
+   "brand": "",
+   "codes": "VAX-31 (fallback: VAX-24)",
+   "indication": "Prevention of invasive pneumococcal disease and acute otitis media in infants and children",
+   "modality": "vaccine",
+   "target": "Streptococcus pneumoniae capsular polysaccharides (31 serotypes)",
+   "mechanism": "The same 31-valent site-specific conjugate vaccine given as a four-dose infant series at 2, 4, 6 and 12 to 15 months.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 dose-finding study (NCT06720038) finished enrollment in January 2026 with 900 infants across three stages; topline primary-series and booster data are guided by the end of H1 2027, and a Phase 3 program with VAX-31 or VAX-24 is planned after that.",
+   "designations": "None found for the infant indication",
+   "rights": "Vaxcyte owns worldwide rights. It owes Sutro Biopharma a 4% royalty on worldwide net sales (subject to reductions).",
+   "econType": "owned",
+   "netMarginPct": 46,
+   "econNote": "Wholly owned pediatric vaccine added to an existing adult commercial base: 50% steady-state pre-tax operating margin (a large share of US infant doses sell at discounted federal contract prices, offset by shared infrastructure) minus the 4% Sutro royalty = 46%.",
+   "peakSalesUSDm": 2300,
+   "peakSalesBasis": "Pediatric pneumococcal market of about $5.5B to $6B at peak times about 40% share gives $2.2B to $2.4B; I use $2.3B. Pediatric use is the larger part of the $8.5B 2025 pneumococcal market (Prevnar family $6.49B in 2025; Vaxneuvance $545M in the first nine months of 2026, down 20%). Share is capped by Pfizer's incumbency and by the Pfizer 25-valent and Sanofi and SK bioscience 21-valent Phase 3 programs, both likely to launch first; Pfizer also cites lower US pediatric vaccination rates in 2026. No published consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.8,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Pending Vaxcyte patent applications would expire between 2037 and 2043 if issued (FY2025 10-K). Twelve-year biologic exclusivity runs from first licensure of VAX-31 (about 2041 if adults are approved in early 2029), and an infant supplement would not restart it.",
+   "remainingDevCostUSDm": 1100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 38,
+   "posBaseRatePct": 15,
+   "posRationale": "Above the 15% Phase 2 base rate because infant PCVs are approved on IgG immunobridging, every prior generation reached approval, and Prevnar 20 was approved in infants despite missing some serotype criteria. Held back because VAX-24 met non-inferiority on seroconversion for only 20 of 24 serotypes after dose 3, VAX-31 adds 7 more serotypes, and no VAX-31 infant data exist. I put 60% on a Phase 3-enabling readout, 75% on Phase 3 success and 85% on approval.",
+   "keyTrial": "NCT06720038, Phase 2, n=900 (10-Q and ClinicalTrials.gov; a January 2026 release said 905), randomized, double-blind dose-finding versus Prevnar 20 in three stages (Stage 2 about 352, Stage 3 about 500); Mid, High and Optimized Dose arms continue (Low Dose stopped enrolling in September 2025); doses at 2, 4, 6 and 12 to 15 months.",
+   "efficacy": "No VAX-31 infant data yet. Read-across from the VAX-24 infant Phase 2 (n=803, final data November 2025): Low and Mid doses met non-inferiority on seroconversion for 20 of 24 serotypes after dose 3, and 18 to 19 of 24 serotypes met the IgG ratio target after the booster (Mid 18, Mixed 19); the four serotypes beyond Prevnar 20 met all criteria.",
+   "safety": "No VAX-31 infant safety data released. VAX-24 in infants had a safety profile similar to Prevnar 20 at all doses with no related serious adverse events through six months.",
+   "evidenceGaps": "No immunogenicity data for VAX-31 in infants at any dose. It is unknown whether higher doses fix the serotype misses seen with VAX-24, and the Phase 3 design, comparator and timing are not agreed or disclosed. The company still names VAX-24 as an alternative Phase 3 candidate.",
+   "nextCatalyst": "Infant Phase 2 topline (primary series and booster), by end of H1 2027",
+   "competition": "Prevnar 20 dominates infant use and Merck's Vaxneuvance (15-valent) is the alternative. Pfizer's 25-valent candidate reported positive infant Phase 2 data in October 2026 and is in two infant Phase 3 trials (3,230 and 2,400 infants, primary completion June 2029 and December 2028); Sanofi and SK bioscience's 21-valent candidate has six pediatric Phase 3 trials with primary completion between December 2026 and October 2027. VAX-31 is designed to cover about 91% of IPD in US children under 5, 27 to 47 points more than current infant PCVs, but it trails Pfizer's program by roughly two years.",
+   "categoryName": "Pneumococcal conjugate vaccines: infants",
+   "categoryArea": "Infectious disease and vaccines",
+   "categoryComparators": "Prevnar 20 (Pfizer), Vaxneuvance (Merck), Prevnar 13 (Pfizer), PF-07872412 25-valent PCV (Pfizer, Phase 3), 21-valent PCV (Sanofi and SK bioscience, Phase 3), Capvaxive in at-risk children (Merck)",
+   "risks": [
+    "Serotype misses after dose 3 or the booster, as seen with VAX-24",
+    "Pfizer and Sanofi reach the infant market two or more years earlier",
+    "Changes to the US childhood schedule or ACIP process, and falling pediatric vaccination rates",
+    "Phase 3 cost near $1B and launch not before late 2031"
+   ],
+   "sources": [
+    {
+     "name": "Vaxcyte Form 10-Q for the quarter ended 30 Sep 2026 (infant study stages and plans)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649094/000164909426000054/pcvx-20260930.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov API: NCT06720038 (VAX-31 infant Phase 2)",
+     "date": "2026.05.15",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06720038"
+    },
+    {
+     "name": "Vaxcyte Q3 2025 results release with final VAX-24 infant Phase 2 data",
+     "date": "2025.11.04",
+     "url": "https://finviz.com/news/217508/vaxcyte-reports-third-quarter-2025-financial-results-and-provides-business-update-including-final-data-from-positive-vax-24-infant-phase-2-dose-finding-study"
+    },
+    {
+     "name": "Vaxcyte press release: advances adult and infant programs for VAX-31",
+     "date": "2026.01.22",
+     "url": "https://finviz.com/news/284618/vaxcyte-advances-adult-and-infant-programs-for-vax-31-a-potential-best-in-class-next-generation-pneumococcal-conjugate-vaccine"
+    },
+    {
+     "name": "Vaxcyte press release: OPUS-1 topline (pediatric coverage estimates)",
+     "date": "2026.10.05",
+     "url": "https://www.stocktitan.net/news/PCVX/vaxcyte-reports-positive-topline-data-from-opus-1-the-pivotal-adult-g3angvbrwo3q.html"
+    },
+    {
+     "name": "ClinicalTrials.gov API: Pfizer PG4 pneumococcal studies",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=PG4%20pneumococcal&pageSize=20&fields=NCTId,BriefTitle,OfficialTitle,OverallStatus,Phase,EnrollmentCount,StartDate,PrimaryCompletionDate,LeadSponsorName,InterventionName"
+    },
+    {
+     "name": "ClinicalTrials.gov API: Phase 2 and 3 pneumococcal vaccine studies started since June 2024 (Sanofi 21-valent program)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=pneumococcal&filter.advanced=AREA%5BPhase%5D(PHASE3%20OR%20PHASE2)%20AND%20AREA%5BStartDate%5DRANGE%5B2024-06-01,MAX%5D&pageSize=60&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,StartDate,PrimaryCompletionDate,LeadSponsorName,InterventionName"
+    },
+    {
+     "name": "Pfizer Q3 2026 results 8-K Exhibit 99 (25-valent infant Phase 2 result, Prevnar sales)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm"
+    },
+    {
+     "name": "Merck Q3 2026 results 8-K Exhibit 99.1 (Vaxneuvance sales)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm"
+    },
+    {
+     "name": "Vaxcyte Form 10-K for 2025 (competition, patents, Sutro terms)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649094/000164909426000007/pcvx-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "vax-a1-group-a-strep",
+   "drug": "VAX-A1",
+   "brand": "",
+   "codes": "VAX-A1",
+   "indication": "Prevention of disease caused by Group A Streptococcus",
+   "modality": "vaccine",
+   "target": "Group A Streptococcus conserved antigens: Group A carbohydrate (polyrhamnose), SpyAD, streptolysin O and C5a peptidase",
+   "mechanism": "A conjugate vaccine made with the cell-free platform that pairs a conserved polyrhamnose polysaccharide linked to a Group A Strep carrier protein with two conserved surface proteins, streptolysin O and C5a peptidase.",
+   "stage": "Phase 1",
+   "stageDetail": "First-in-human Phase 1 (NCT07616934) started in June 2026 in about 80 adults aged 18 to 40 in Australia; it is advancing to Stage 2 (Low and Mid Dose, third dose added) after a safety board review of Stage 1, with High Dose moved to a new Stage 3 and topline data guided for H2 2027.",
+   "designations": "None found",
+   "rights": "Vaxcyte owns worldwide rights. It owes Sutro Biopharma a 4% royalty on worldwide net sales (subject to reductions).",
+   "econType": "owned",
+   "netMarginPct": 46,
+   "econNote": "Wholly owned vaccine: 50% steady-state pre-tax operating margin minus the 4% Sutro royalty = 46%.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Vaxcyte's 10-K sizes a Group A Strep vaccine market at about $3B to $4B a year globally; I assume a first vaccine takes a little under half. No analyst estimates found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034,
+   "yearsToPeak": 7,
+   "loeYear": 2046,
+   "loeBasis": "Twelve-year US biologic exclusivity from an assumed 2034 approval; pending patent applications would expire 2037 to 2043 if issued.",
+   "remainingDevCostUSDm": 500,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 7,
+   "posBaseRatePct": 13,
+   "posRationale": "Below the 13% infectious disease Phase 1 base rate because no Group A Strep vaccine has ever been approved, there is no accepted immune correlate, and approval would need a field efficacy trial in children. The Phase 1 itself has a better than even chance of showing acceptable safety and antibody responses.",
+   "keyTrial": "NCT07616934, Phase 1, n=about 80, randomized, observer-blind, saline placebo-controlled dose escalation in healthy adults aged 18 to 40 in Australia; three doses at Low and Mid Dose (Day 1, Month 2, Month 6) and two at High Dose.",
+   "efficacy": "No human immunogenicity data released.",
+   "safety": "An independent Data Safety Monitoring Board cleared Stage 1 to proceed to Stage 2; High Dose enrollment was moved to a new Stage 3 pending further safety review. No safety numbers released. The trial tracks acute rheumatic fever, carditis and glomerulonephritis as events of special interest.",
+   "evidenceGaps": "No human data, no validated correlate of protection and no defined registration path.",
+   "nextCatalyst": "Phase 1 topline, H2 2027",
+   "competition": "No Group A Streptococcus vaccine is approved. Vaxcyte's 10-K lists Moderna (Phase 1), Griffith University (Phase 1/2 in healthy adults) and GSK (preclinical) as other developers.",
+   "categoryName": "Group A Streptococcus vaccines",
+   "categoryArea": "Infectious disease and vaccines",
+   "categoryComparators": "No approved vaccine; Group A Strep candidates from Moderna (Phase 1), Griffith University (Phase 1/2), GSK (preclinical), VaxForm (early stage)",
+   "risks": [
+    "No approved precedent or immune correlate",
+    "Historic safety concern over autoimmune reactions with Strep A vaccines",
+    "Efficacy trial needed, so launch is unlikely before 2034",
+    "Phase 1 primary completion is listed as December 2027, so the H2 2027 topline could slip"
+   ],
+   "sources": [
+    {
+     "name": "Vaxcyte Q3 2026 results press release (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001649094/000164909426000051/pcvx-20261104xexx991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov API: NCT07616934 (VAX-A1 Phase 1)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07616934"
+    },
+    {
+     "name": "Vaxcyte Form 10-K for 2025 (VAX-A1 composition, Group A Strep market size and competitors)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649094/000164909426000007/pcvx-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Vaxcyte Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649094/000164909426000054/pcvx-20260930.htm"
+  },
+  {
+   "name": "Vaxcyte 10-Q cover page data (shares outstanding at 2 Nov 2026)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649094/000164909426000054/R1.htm"
+  },
+  {
+   "name": "Vaxcyte Q3 2026 results press release (8-K Exhibit 99.1)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001649094/000164909426000051/pcvx-20261104xexx991.htm"
+  },
+  {
+   "name": "Vaxcyte OPUS-1 topline slide presentation (8-K Exhibit 99.2), the latest company deck found",
+   "date": "2026.10.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526413168/d21202dex992.htm"
+  },
+  {
+   "name": "Vaxcyte 8-K on closing of the October 2026 offerings (note terms, net proceeds)",
+   "date": "2026.10.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526419174/d150490d8k.htm"
+  },
+  {
+   "name": "Vaxcyte press release: closing of $1.15B offerings",
+   "date": "2026.10.09",
+   "url": "https://www.stocktitan.net/news/PCVX/vaxcyte-announces-closing-of-1-15-billion-public-offerings-of-common-tpch70uux0jm.html"
+  },
+  {
+   "name": "SEC EDGAR filing list for Vaxcyte (all forms, latest 16 Nov 2026)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001649094&type=&dateb=&owner=exclude&count=40"
+  },
+  {
+   "name": "StockTitan PCVX press-release index",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/PCVX/"
+  },
+  {
+   "name": "Vaxcyte pipeline page (guidance as of 4 Nov 2026)",
+   "date": "2026.11.04",
+   "url": "https://www.vaxcyte.com/pipeline/"
+  },
+  {
+   "name": "Vaxcyte Form 10-K for 2025",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649094/000164909426000007/pcvx-20251231.htm"
+  },
+  {
+   "name": "stockanalysis.com PCVX analyst forecast page",
+   "date": "2026.11.05",
+   "url": "https://stockanalysis.com/stocks/pcvx/forecast/"
+  },
+  {
+   "name": "stockanalysis.com PCVX statistics page",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/pcvx/statistics/"
+  },
+  {
+   "name": "Finviz PCVX quote page (headline index and key statistics)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=PCVX"
+  },
+  {
+   "name": "BioPharma Dive via Yahoo Finance: Vaxcyte skyrockets on near best-case pneumococcal vaccine data",
+   "date": "2026.10.05",
+   "url": "https://finance.yahoo.com/healthcare/articles/vaxcyte-skyrockets-near-best-case-135200398.html"
+  },
+  {
+   "name": "TIKR via Yahoo Finance: Vaxcyte announces $1 billion raise (BofA target $146)",
+   "date": "2026.10.06",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/expected-vaxcyte-announces-1-billion-153149908.html"
+  }
+ ],
+ "researchNotes": "Valuation gap: with these inputs the model gives roughly $5.0B of equity value (pipeline rNPV about $2.2B plus $3,367M cash less $575M debt), about $30 per diluted share, roughly 52% below the $63.57 price and far below the $116.40 mean target. I rechecked shares, cash, debt, margins, launch timing and double counting; my two input changes (adult launch 2029.2 to 2029.4, infant peak $2.5B to $2.3B) lower the value slightly. I found no input error that closes the gap. It comes from: (1) Street peak sales that appear well above mine (targets $75 to $163; Jefferies sizes the adult market at $3B to more than $6B, Mizuho the total market at about $8B and growing) while 2026 actuals show a shrinking US market (Prevnar US down 11% for nine months; Merck cites lower US adult vaccination rates and net price for Capvaxive); (2) the 12% clinical-stage discount rate and erosion after 2043, which undervalue a vaccine franchise with no practical biosimilar pathway (at 9% the same inputs give roughly $37 per share by my rough replica); (3) value the model does not capture: adult revaccination, a possible two-dose adult schedule, VAX-XL and takeover interest. To match the price at 12%, unrisked peak sales for the two VAX-31 lines would need to be about three times my combined $5.1B. No published peak sales consensus was found; stockanalysis.com locks revenue forecasts.\n\nUnverified: per-serotype OPA ratios and confidence bounds for serotypes 3 and 12F (slide images only); priority review for the BLA (my assumption from Breakthrough designation); launch years (BLA H1 2028 plus an 8 to 12 month review and an ACIP vote); the lot-consistency study is not registered on ClinicalTrials.gov, so its early-2028 result date is my estimate; pre-funded warrants after the offering (assumed 1,917,699); the source of 416,579 extra shares issued in October; Capvaxive's US percentage decline (the draft's 13% is not in Merck's release, which gives only worldwide sales of $263M, up 8%); Vaxneuvance full-year 2025 sales; Pfizer's 25-valent serotype list and filing plan (that the 4,701-adult three-lot study is the adult pivotal is my inference); GSK and Merck pipeline status (taken from Vaxcyte's February 2026 10-K); whether FDA will ask for pneumonia outcome data (the only source opened is a 2 Dec 2025 Zacks report that FDA leadership will not approve new vaccines without evidence of clinical benefit; Vaxcyte's deck plans a post-licensure real-world effectiveness study). Development cost inputs ($900M adult, $1,100M infant, $500M VAX-A1) are my estimates scaled to $270M of quarterly R&D and $524M of purchase commitments; the company gives no program split.\n\nSource conflicts: ClinicalTrials.gov lists 4,049 enrolled in OPUS-1 versus 4,047 dosed in company releases (company figure used). Infant enrollment is 905 in the January 2026 release and 900 in the 10-Q and ClinicalTrials.gov (900 used); ClinicalTrials.gov lists arms as Low, Mid, High and High-PFS and does not name the Optimized Dose arm described in company releases. Pediatric IPD coverage is 91% in the October 2026 release, 92% in the 10-K and 94% on the website (91% used). The Breakthrough expansion is dated May 2025 in the OPUS-1 release and announced August 2025 per the 10-K. stockanalysis.com shows 11 analysts and Finviz 9, both with a $116.40 mean; stockanalysis.com shows cash of $1.29B and debt of $222M because it excludes long-term investments and counts leases, so the 10-Q is used. investors.vaxcyte.com returned 403, so SEC exhibits, StockTitan copies and vaxcyte.com/pipeline stand in. ClinicalTrials.gov shows the infant study primary completion as December 2027, later than the mid-2027 topline guidance, which likely reflects safety follow-up.\n\nCompetitor events worth tracking but not listed as catalysts: Pfizer 25-valent adult three-lot Phase 3 (primary completion 26 Apr 2027) and Sanofi and SK bioscience 21-valent infant Phase 3 trials (primary completion December 2026 to October 2027). Policy context: the CDC page updated 25 Feb 2026 still recommends PCV15, PCV20 or PCV21 for adults 50+ and a four-dose infant series of PCV15 or PCV20; a January 2026 report says CDC schedule changes did not touch pneumococcal vaccines. Programs left out of asset lines: VAX-24 (Phase 2 complete; alternative infant Phase 3 candidate, folded into the infant line), VAX-XL (preclinical third-generation PCV), VAX-GI for Shigella (preclinical, paused August 2025) and VAX-PG (not on the pipeline page).",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "VAX-31 (adult)",
+  "reason": "VAX-31 is a wholly owned 31-valent pneumococcal vaccine whose pivotal Phase 3 OPUS-1 (n=4,047, randomized, double-blind, active-controlled) met all 32 co-primary immunogenicity comparisons against Prevnar 20 and Capvaxive, but approval rests on immunobridging with no clinical efficacy data (78% approval probability, BLA guided for H1 2028), in an adult market of about $2.5B today and about $5B at peak (peak sales $2.8B), with a 46% net margin after the 4% Sutro royalty. The record's loeYear is 2043 (pending patents, with 12-year biologic exclusivity only to about 2041), and nearly all value rests on this one vaccine class against Pfizer and Merck incumbents, because the infant leg is only Phase 2 (38% approval probability, with the earlier VAX-24 meeting 20 of 24 serotypes) and VAX-A1 is Phase 1, so no proven second leg exists.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "Pfizer's 25-valent PCV is already in adult and infant Phase 3 and could file in adults before Vaxcyte's H1 2028 BLA, and it is about two years ahead in infants (Sanofi/SK bioscience 21-valent also ahead), so incumbents with entrenched contracts could cap VAX-31 share.",
+   "FDA and ACIP risk: scrutiny of serotypes 3 and 12F against Capvaxive, FDA leadership statements that new vaccines need evidence of clinical benefit, and uncertain ACIP recommendation timing and wording, while US adult and pediatric vaccination rates and net prices are falling.",
+   "Patent protection is thin: four issued US patents, none tied to VAX-31 by name, and pending applications expiring 2037 to 2043 if issued, so only the 12-year biologic exclusivity to about 2041 is assured and 2043 is not secured; the infant program could repeat the VAX-24 serotype misses and leave a single-market, single-product business."
+  ],
+  "checked": true
+ }
+}

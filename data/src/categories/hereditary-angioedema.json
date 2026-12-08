@@ -1,0 +1,581 @@
+{
+ "id": "hereditary-angioedema",
+ "name": "Hereditary angioedema: prophylaxis and on-demand treatment",
+ "area": "Immunology and inflammation",
+ "definition": "Hereditary angioedema (HAE) is a rare genetic disease, usually from C1 inhibitor deficiency or dysfunction (Types 1 and 2), that causes unpredictable attacks of skin, gut and airway swelling driven by excess bradykinin. The class covers long-term prophylaxis to prevent attacks, on-demand treatment of attacks already under way, and the related acquired angioedema (AAE-C1INH).",
+ "epidemiology": "HAE affects about 1 in 50,000 people, which implies roughly 6,500 to 7,000 patients in the US and about 150,000 worldwide (implied from the rate, not a counted figure; unverified). Diagnosis is often delayed for years, and laryngeal attacks can be fatal. Acquired angioedema is far rarer and has no approved therapy.",
+ "standardOfCare": "Prophylaxis is led by Takeda's Takhzyro (lanadelumab, a plasma kallikrein antibody, every 2 to 4 weeks), the C1 inhibitor concentrates (CSL's Haegarda, Takeda's Cinryze) and, since 2025, CSL's Andembry (monthly factor XIIa antibody) and Ionis' Dawnzera (every 4 or 8 weeks antisense). BioCryst's once-daily oral Orladeyo is the only approved oral preventive but cuts attacks by about 44% versus placebo. On-demand care is generic icatibant injection, C1 inhibitors (Berinert, Ruconest) and, since July 2025, the first oral option, Ekterly (sebetralstat).",
+ "standardOfCareShort": "Takhzyro, Andembry, Orladeyo; icatibant, Ekterly",
+ "marketSize": "Reported HAE sales add up to roughly $3.5 billion a year, excluding Cinryze and generic icatibant. Takhzyro made 223.9 billion yen (about $1.5 billion) in Takeda's fiscal 2025 (year to March 2026); CSL's HAE segment made $884 million in its June 2026 fiscal year (read from the results deck via a search summary), of which Andembry was $240 million; Orladeyo is guided to $625 million to $645 million for 2026; Ruconest made $224.5 million in the first nine months of 2026; Dawnzera is guided to $110 million to $120 million for 2026; Ekterly made $49.1 million from May to December 2025.",
+ "unmetNeed": "Injectable prophylaxis cuts attacks by 80% to 90% but needs lifelong dosing every 2 to 8 weeks, and the only oral preventive removes under half of attacks. Patients want an oral or one-time option with injectable-level control, and a faster, needle-free rescue treatment with fewer drug interaction limits.",
+ "drugs": [
+  {
+   "drug": "lonvoguran ziclumeran",
+   "brand": "",
+   "company": "Intellia Therapeutics",
+   "ticker": "NTLA",
+   "tracked": true,
+   "trackedTicker": "NTLA",
+   "mechanism": "CRISPR/Cas9 knockout of the KLKB1 gene in the liver, permanently lowering plasma kallikrein and bradykinin",
+   "modality": "In vivo gene editing (lipid nanoparticle, one-time intravenous infusion)",
+   "status": "Filed",
+   "statusDetail": "BLA accepted with Priority Review (Intellia announced in September 2026); FDA decision (PDUFA) 2027-03-10; no advisory committee planned; Q1 2027 US launch planned",
+   "dosing": "Single 50 mg intravenous infusion over about 4 hours, with steroid and antihistamine premedication",
+   "keyTrial": "HAELO (NCT06634420), Phase 3, n=80 (52 lonvo-z, 28 placebo), ages 16 and older, Type I or II HAE, randomized 2:1 versus placebo; 71% on prophylaxis at entry",
+   "efficacy": "Monthly attack rate 0.26 versus 2.10 on placebo over weeks 5 to 28, an 87% reduction (95% CI 78% to 93%, P<0.001; New England Journal of Medicine). The company reports 62% versus 11% attack-free and therapy-free (not reconfirmed in the sources opened); in 35 patients on prior prophylaxis, mean attacks fell 81% versus their own prior rate.",
+   "safety": "No serious or grade 3 or higher adverse events in the lonvo-z arm; any adverse event 92% versus 86% on placebo. Infusion reactions, headache, fatigue, back pain and upper respiratory infection occurred in more than 10% of lonvo-z patients; the company record gives 55% infusion reactions, 19% headache and 18% fatigue across 93 patients (rates not reconfirmed), plus two serious events (pulmonary embolism, perforated appendicitis) judged unrelated or confounded.",
+   "differentiation": "The only one-time HAE therapy, matching the best injectable attack reduction, but the edit is irreversible and follow-up is short (median 7.5 months in HAELO).",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42294842"
+  },
+  {
+   "drug": "deucrictibant XR (prophylaxis)",
+   "brand": "",
+   "company": "Pharvaris",
+   "ticker": "PHVS",
+   "tracked": true,
+   "trackedTicker": "PHVS",
+   "mechanism": "Competitive antagonist of the bradykinin B2 receptor",
+   "modality": "Small molecule, oral extended-release tablet",
+   "status": "Phase 3",
+   "statusDetail": "CHAPTER-3 positive topline 2026-09-08; US NDA submission guided for H1 2027; FDA decision estimated H1 2028",
+   "dosing": "40 mg orally once daily",
+   "keyTrial": "CHAPTER-3 (NCT06669754), Phase 3, n=85 randomized 2:1 (55 deucrictibant, 30 placebo), ages 12 and older, HAE Types 1 and 2 and normal C1 inhibitor, 24 weeks versus placebo, 21 countries",
+   "efficacy": "Monthly attack rate down 83% versus placebo (p<0.0001); 87% in the 80 Type 1/2 patients (post hoc, not multiplicity adjusted). 45% were attack-free for 24 weeks and moderate-to-severe attacks fell 77%; the 95% CI of 72% to 90% comes from the company record and was not in the releases opened.",
+   "safety": "One discontinuation for an adverse event in each arm and no treatment-related serious adverse events reported. The company record gives any adverse event 76.4% versus 56.7% on placebo, drug-related 20.0% versus 10.0%, and grade 3 in 3 patients and grade 4 in 1 on drug (these figures were not in the releases opened); no QTc or cardiovascular signal across more than 740 exposed participants.",
+   "differentiation": "The only oral prophylactic with efficacy close to injectables, roughly double Orladeyo's attack reduction in separate trials.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/PHVS/pharvaris-announces-positive-topline-data-from-chapter-3-pivotal-ptov42j06p7l.html"
+  },
+  {
+   "drug": "deucrictibant IR (on-demand)",
+   "brand": "",
+   "company": "Pharvaris",
+   "ticker": "PHVS",
+   "tracked": true,
+   "trackedTicker": "PHVS",
+   "mechanism": "Competitive antagonist of the bradykinin B2 receptor (same target as icatibant)",
+   "modality": "Small molecule, oral immediate-release capsule",
+   "status": "Filed",
+   "statusDetail": "NDA under FDA review (accepted 2026-07-06 per company record); FDA action date 2027-04-23; EU application under centralized review",
+   "dosing": "One 20 mg capsule orally per attack",
+   "keyTrial": "RAPIDe-3 (NCT06343779), Phase 3, n=134 randomized (88 with paired attacks in the primary analysis; 10 adolescents), ages 12 and older, double-blind two-period crossover versus placebo, 59 sites in 24 countries",
+   "efficacy": "Median time to onset of symptom relief 1.28 hours (95% CI 1.05 to 1.52) versus more than 12 hours on placebo (p<0.0001; Lancet). The company record adds 83.0% of attacks needing one capsule, 93.2% needing no rescue medication and complete resolution at 11.95 hours versus more than 24 hours.",
+   "safety": "No treatment-related adverse event was severe or serious and none led to discontinuation; fatigue (two participants) was the only event reported more than once within 3 days of dosing.",
+   "differentiation": "A single small capsule with a fast onset of relief and a clean early safety record; the same target as icatibant without an injection.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42849489"
+  },
+  {
+   "drug": "deucrictibant (acquired angioedema)",
+   "brand": "",
+   "company": "Pharvaris",
+   "ticker": "PHVS",
+   "tracked": true,
+   "trackedTicker": "PHVS",
+   "mechanism": "Oral bradykinin B2 receptor antagonist",
+   "modality": "Small molecule, oral (XR tablet for prophylaxis, IR capsule on demand)",
+   "status": "Phase 3",
+   "statusDetail": "CREAATE part 1 (prophylaxis) topline guided for Q1 2027; ClinicalTrials.gov primary completion June 2027",
+   "dosing": "XR 40 mg once daily for prophylaxis; IR 20 mg per attack",
+   "keyTrial": "CREAATE (NCT07266805), Phase 3, planned n=48 adults with AAE-C1INH; part 1 XR versus placebo 1:1 for 12 weeks (about 24 patients), part 2 IR versus placebo crossover, part 3 open-label extension",
+   "efficacy": "No company-sponsored controlled data yet. Investigator studies: a placebo-controlled crossover in 3 patients showed monthly attack rates of 0.0 on drug versus 2.0, 0.6 and 1.0 on placebo; an open-label study in 4 patients showed 0.01 versus 1.35 at baseline (both from the company record).",
+   "safety": "Seven patients in investigator studies, with one self-limiting abdominal pain event; the wider HAE program shows no treatment-related serious adverse events in Phase 3.",
+   "differentiation": "No therapy is approved for acquired angioedema, so success would give the first labeled option.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.cond=hereditary+angioedema&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&pageSize=60&fields=NCTId,BriefTitle,Phase,LeadSponsorName,InterventionName,PrimaryCompletionDate,OverallStatus"
+  },
+  {
+   "drug": "lanadelumab",
+   "brand": "Takhzyro",
+   "company": "Takeda",
+   "ticker": "TAK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Monoclonal antibody inhibiting plasma kallikrein",
+   "modality": "Monoclonal antibody, subcutaneous",
+   "status": "Approved",
+   "statusDetail": "US approval 2018; label covers ages 2 and older (extended in 2023, from memory); label revised 8/2026",
+   "dosing": "300 mg subcutaneously every 2 weeks (every 4 weeks may be considered if well controlled for more than 6 months); 150 mg every 2 weeks for ages 6 to under 12; 150 mg every 4 weeks for ages 2 to under 6",
+   "keyTrial": "HELP (NCT02586805; labeled Trial 1), Phase 3, n=125, ages 12 and older, Type I or II HAE, 26 weeks versus placebo (300 mg every 2 weeks arm n=27, placebo n=41)",
+   "efficacy": "Monthly attack rate 0.26 versus 1.97 on placebo, an 87% reduction (95% CI 76% to 93%); 44% attack-free over 26 weeks versus 2%.",
+   "safety": "Injection site reactions 56% versus 34% on placebo, upper respiratory infection 44% versus 32%, headache 33% versus 22%, myalgia 11% versus 0%. 1.2% of Takhzyro-treated patients stopped for adverse events versus 4.9% on placebo.",
+   "differentiation": "The incumbent injectable standard with the longest record (since 2018) and a pediatric label from age 2.",
+   "annualSalesUSDm": 1490,
+   "salesYear": "Takeda fiscal 2025 (year to Mar 2026): 223.9 billion yen, converted at an assumed 150 yen per dollar",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=15f99d8c-efe7-4f7d-aa20-0d0f1e30c6e8"
+  },
+  {
+   "drug": "garadacimab",
+   "brand": "Andembry",
+   "company": "CSL",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Monoclonal antibody inhibiting activated factor XII (FXIIa)",
+   "modality": "Monoclonal antibody, subcutaneous autoinjector",
+   "status": "Approved",
+   "statusDetail": "US approval June 2025; pediatric (ages 2 to 11) Phase 3 (NCT05819775, n=22) completed November 2025, filing timing not disclosed in sources opened",
+   "dosing": "400 mg loading dose (two 200 mg injections), then 200 mg subcutaneously once monthly",
+   "keyTrial": "VANGUARD (NCT04656418), Phase 3, n=64 (39 garadacimab, 25 placebo), ages 12 and older, Type I or II HAE, 6 months versus placebo",
+   "efficacy": "Monthly attack rate 0.22 versus 2.07 on placebo, an 89.2% reduction (95% CI 75.6% to 95.2%); 62% versus 0% attack-free; 74% had a 90% or greater reduction versus 8%.",
+   "safety": "Nasopharyngitis 21% versus 12%, abdominal pain 8% versus 0%, prolonged aPTT lab assay 8% versus 0% with no bleeding events; injection site reactions 14% across all treated patients. No warnings and precautions on the label.",
+   "differentiation": "Monthly dosing with the highest placebo-controlled attack reduction in the injectable class, from a different target (FXIIa).",
+   "annualSalesUSDm": 240,
+   "salesYear": "CSL fiscal 2026 (year to Jun 2026), first full year; reported by Fierce Pharma and Biotech Dispatch",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07b0b671-db81-49f0-a402-0c0219db7fa2"
+  },
+  {
+   "drug": "donidalorsen",
+   "brand": "Dawnzera",
+   "company": "Ionis Pharmaceuticals",
+   "ticker": "IONS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Antisense oligonucleotide that reduces prekallikrein (KLKB1) mRNA",
+   "modality": "Antisense oligonucleotide, subcutaneous autoinjector",
+   "status": "Approved",
+   "statusDetail": "US approval August 2025; pediatric Phase 3 (NCT07298447) recruiting",
+   "dosing": "80 mg subcutaneously every 4 weeks; every 8 weeks may be considered",
+   "keyTrial": "OASIS-HAE, Phase 3, n=90 (45 every 4 weeks, 23 every 8 weeks, 22 placebo), ages 12 and older, 24 weeks versus placebo",
+   "efficacy": "Monthly attack rate 0.44 (every 4 weeks) versus 2.26 on placebo, an 81% reduction (p<0.001); every 8 weeks 1.02, a 55% reduction. 53% attack-free in weeks 4 to 24 on the every-4-weeks dose versus 9%.",
+   "safety": "Injection site reactions 24% versus 4% on placebo; hypersensitivity including anaphylaxis is a labeled warning; mean platelet count fell 9.6% with no patient below 50,000/mm3; liver enzyme rises were generally below 3 times the upper limit.",
+   "differentiation": "Antisense knockdown of the same target as lonvo-z, giving an every-4-to-8-week autoinjector with 81% attack reduction.",
+   "annualSalesUSDm": 115,
+   "salesYear": "2026 guidance midpoint ($110M to $120M); Q3 2026 US sales $37M, nine months $79M",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ff501e0-f75f-07da-e063-6294a90a0cb7"
+  },
+  {
+   "drug": "berotralstat",
+   "brand": "Orladeyo",
+   "company": "BioCryst Pharmaceuticals",
+   "ticker": "BCRX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral inhibitor of plasma kallikrein",
+   "modality": "Small molecule, oral capsule or pellets",
+   "status": "Approved",
+   "statusDetail": "US approval December 2020; pediatric pellets (ages 2 to under 12) marketed from December 2025; 150 mg pellets for ages 12 and older approved October 2026",
+   "dosing": "150 mg orally once daily with food",
+   "keyTrial": "APeX-2 (NCT03485911; labeled Trial 1 Part 1), Phase 3, 120 patients in the label analysis across 110 mg, 150 mg and placebo, ages 12 and older, 24 weeks versus placebo",
+   "efficacy": "Monthly attack rate 1.31 versus 2.35 on placebo, a 44.2% reduction (95% CI 23.0% to 59.5%, p<0.001); attack-free rate is not on the label.",
+   "safety": "Abdominal pain 23% versus 10%, vomiting 15% versus 3%, diarrhea 15% versus 0%; discontinuation for adverse reactions 3% on both 150 mg and placebo. QTc prolongation occurs above the recommended dose (mean QTcF rise 15.9 ms at three times the dose).",
+   "differentiation": "The only approved oral preventive, with a once-daily capsule and a pediatric pellet, but a lower attack reduction than injectables.",
+   "annualSalesUSDm": 635,
+   "salesYear": "2026 guidance midpoint ($625M to $645M); Q3 2026 sales $174.8M",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3527ece1-e7e0-40b1-b0c5-6baeb0deabeb"
+  },
+  {
+   "drug": "human C1 esterase inhibitor, subcutaneous",
+   "brand": "Haegarda",
+   "company": "CSL",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Replaces deficient or dysfunctional C1 inhibitor, which restrains kallikrein and factor XIIa",
+   "modality": "Plasma-derived protein, subcutaneous",
+   "status": "Approved",
+   "statusDetail": "US approval 2017; Takeda's intravenous Cinryze and CSL's Berinert are also marketed and are not tabulated here",
+   "dosing": "60 IU/kg subcutaneously twice weekly, self-administered",
+   "keyTrial": "Placebo-controlled crossover (COMPACT in publications; name from memory), n=90 randomized (86 dosed), ages 6 and older at approval, two 16-week periods",
+   "efficacy": "Time-normalized attack rate 0.52 versus 4.03 per month on placebo at 60 IU/kg (about 87% by mean, computed here); median reduction 95%; 40% attack-free.",
+   "safety": "Injection site reactions 35%, nasopharyngitis 19%, hypersensitivity 7% (the label table columns were unclear in the copy opened, treat as approximate). The label states thromboembolic events have not been shown to be causal at the subcutaneous dose.",
+   "differentiation": "Plasma-derived replacement therapy with a long safety record and approval from age 6, but twice-weekly injections.",
+   "annualSalesUSDm": 644,
+   "salesYear": "CSL fiscal 2026: HAE segment $884M less Andembry $240M, so it also includes Berinert (derived, not reported by CSL)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e270ad38-adc4-4ed5-88e3-943b93d20a57"
+  },
+  {
+   "drug": "sebetralstat",
+   "brand": "Ekterly",
+   "company": "KalVista (a Chiesi Group company)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral inhibitor of plasma kallikrein",
+   "modality": "Small molecule, oral tablet",
+   "status": "Approved",
+   "statusDetail": "US approval July 2025 (first oral on-demand HAE drug); Chiesi completed the acquisition 2026-06-11; pediatric (ages 2 to 11) NDA planned for Q3 2026, submission not confirmed; NICE recommended use 2026-11-25",
+   "dosing": "600 mg (two tablets) at attack onset; a second dose after at least 3 hours; maximum 1,200 mg in 24 hours",
+   "keyTrial": "KONFIDENT (NCT05259917), Phase 3 crossover, 110 patients randomized, ages 12 and older, versus placebo",
+   "efficacy": "On the label, median time to beginning of symptom relief 2.0 hours at 600 mg (95% CI 1.5 to 2.8); 76% versus 49% reached relief within 12 hours and 49% versus 27% reached resolution within 24 hours.",
+   "safety": "Headache 3.2% versus 1.2%. Strong CYP3A4 inhibitors and moderate or strong inducers should be avoided, a lower dose applies in moderate hepatic impairment, and QTc rose 10.4 ms at 2.5 times the maximum dose.",
+   "differentiation": "The only approved oral on-demand therapy, with about a 21-month lead over deucrictibant IR and a Chiesi sales force behind it.",
+   "annualSalesUSDm": 49,
+   "salesYear": "May to Dec 2025 (eight-month transition period, since the July 2025 launch): $49.1M; not annualised",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d145e2f-8e7e-2e90-e063-6294a90a4449"
+  },
+  {
+   "drug": "icatibant",
+   "brand": "Firazyr and generics (Sajazir)",
+   "company": "Takeda and generic makers",
+   "ticker": "TAK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Peptide antagonist of the bradykinin B2 receptor",
+   "modality": "Peptide, subcutaneous injection",
+   "status": "Approved",
+   "statusDetail": "US approval 2011; multiple US generics",
+   "dosing": "30 mg subcutaneously at attack onset, repeat at 6-hour intervals up to 3 doses in 24 hours; self-administered",
+   "keyTrial": "FAST-3 (labeled Trial 1), Phase 3, n=98 randomized versus placebo, adults",
+   "efficacy": "Median time to 50% symptom reduction 2.0 hours versus 19.8 hours on placebo (p<0.001) for cutaneous or abdominal attacks; rescue medication 7% versus 40%.",
+   "safety": "Injection site reactions 97% versus 33% on placebo; also fever and transaminase increases (4% each), dizziness 3%.",
+   "differentiation": "The low-cost generic standard for on-demand care, the same target as deucrictibant but injected.",
+   "annualSalesUSDm": 107,
+   "salesYear": "Takeda fiscal 2025 (year to Mar 2026): Firazyr brand 16 billion yen at an assumed 150 yen per dollar; generic sales not disclosed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540"
+  },
+  {
+   "drug": "navenibart",
+   "brand": "",
+   "company": "BioCryst Pharmaceuticals (acquired Astria Therapeutics, closed 2026-01-23)",
+   "ticker": "BCRX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Long-acting (YTE-modified) monoclonal antibody inhibiting plasma kallikrein",
+   "modality": "Monoclonal antibody, subcutaneous",
+   "status": "Phase 3",
+   "statusDetail": "ALPHA-ORBIT pivotal topline (6- and 12-month endpoints) guided for Q3 2027; ClinicalTrials.gov lists primary completion December 2026 (estimated)",
+   "dosing": "600 mg every 3 months, 600 mg then 300 mg every 3 months, or 600 mg every 6 months (subcutaneous)",
+   "keyTrial": "ALPHA-ORBIT (NCT06842823), Phase 3, n=157 enrolled, Type I or II HAE, adults randomized across three regimens versus placebo plus an adolescent arm; primary endpoint time-normalized attacks over 6 months",
+   "efficacy": "No controlled data yet. Open-label Phase 1b/2 ALPHA-SOLAR was reported earlier to show roughly 90% to 95% attack reduction (unverified; the ACAAI 2026 release opened gives no numbers).",
+   "safety": "No controlled safety data yet; ALPHA-SOLAR interim long-term safety and efficacy were presented at ACAAI on 2026-11-15 (poster not opened).",
+   "differentiation": "Dosing every 3 or 6 months would make it the least frequent injectable if the pivotal trial succeeds.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06842823"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Reduction in mean monthly HAE attack rate versus placebo, prophylaxis, 24 to 28 weeks",
+   "unit": "%",
+   "higherIsBetter": true,
+   "caveat": "Separate placebo-controlled parallel-group trials with different baseline attack rates, run-in rules and attack definitions; no head-to-head data. Lonvo-z counts weeks 5 to 28 after one dose and 71% of its patients were already on prophylaxis; deucrictibant includes patients with normal C1 inhibitor (87% in Type 1/2 only); Dawnzera is the every-4-weeks dose. Haegarda is left out because its crossover design and computed figure are not like-for-like.",
+   "values": [
+    {
+     "drug": "garadacimab",
+     "value": 89.2,
+     "note": "VANGUARD, n=64, 6 months, label"
+    },
+    {
+     "drug": "lanadelumab",
+     "value": 87,
+     "note": "HELP, 300 mg every 2 weeks, 26 weeks, label"
+    },
+    {
+     "drug": "lonvoguran ziclumeran",
+     "value": 87,
+     "note": "HAELO, n=80, weeks 5 to 28, single dose, NEJM"
+    },
+    {
+     "drug": "deucrictibant XR (prophylaxis)",
+     "value": 83,
+     "note": "CHAPTER-3, n=85, 24 weeks, all HAE types, company release"
+    },
+    {
+     "drug": "donidalorsen",
+     "value": 81,
+     "note": "OASIS-HAE, 80 mg every 4 weeks, 24 weeks, label"
+    },
+    {
+     "drug": "berotralstat",
+     "value": 44.2,
+     "note": "APeX-2, 150 mg daily, 24 weeks, label"
+    }
+   ]
+  },
+  {
+   "name": "Discontinuation due to adverse events in the placebo-controlled prophylaxis trial",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Each figure rests on one to three patients, so differences are within noise; trial durations differ (24 to 26 weeks). The Takhzyro figure is the label's rate across lanadelumab-treated patients in the placebo-controlled trial (placebo 4.9%); the deucrictibant figure is computed from 1 of 55 on drug (placebo 1 of 30); the Orladeyo figure is the 150 mg arm (placebo 3%). Not reported on the label or in sources opened for lonvo-z, Andembry or Dawnzera.",
+   "values": [
+    {
+     "drug": "lanadelumab",
+     "value": 1.2,
+     "note": "HELP and label, lanadelumab-treated patients (placebo 4.9%)"
+    },
+    {
+     "drug": "deucrictibant XR (prophylaxis)",
+     "value": 1.8,
+     "note": "CHAPTER-3, 1 of 55 on drug (placebo 1 of 30), computed"
+    },
+    {
+     "drug": "berotralstat",
+     "value": 3,
+     "note": "APeX-2, 150 mg, label (placebo 3%)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "NTLA",
+   "assetId": "lonvo-z-hae",
+   "drug": "lonvoguran ziclumeran",
+   "verdict": "Differentiated",
+   "summary": "Lonvo-z matches the best injectable attack reduction (87%) with a single infusion, and its FDA decision is due 10 Mar 2027, ahead of every other new HAE prophylactic. Its edge is convenience, not efficacy; the permanent edit, infusion-center logistics and thin long-term data keep it from being a clear overall leader.",
+   "efficacyVs": "87% reduction versus placebo equals Takhzyro (87%) and sits just under Andembry (89%). The company's 62% attack-free and therapy-free rate is not the same endpoint as Andembry's 62% attack-free over 6 months. All comparisons are cross-trial, and 71% of HAELO patients were already on prophylaxis.",
+   "safetyVs": "No serious or grade 3 or higher events in the 52-patient lonvo-z arm, but infusion reactions were common (55% across 93 patients per the company record) and liver enzyme and late-risk data are not public. Injectables carry reversible, well-characterized safety records.",
+   "convenienceVs": "One 4-hour infusion with steroid and antihistamine premedication replaces lifelong dosing every 2 weeks to 6 months (and daily pills), but the edit cannot be undone and needs an infusion center.",
+   "timingAndCommercial": "First of the new modalities to market (Q1 2027 launch if approved), entering a crowded field where Takhzyro (about $1.5 billion) and CSL's HAE segment ($884 million) hold the base. Intellia owns it worldwide, has $614.8 million cash plus up to $400 million of loan capacity, and has completed its field force deployment.",
+   "whatWouldChangeView": "Multi-year durability and liver safety data, the label's boxed warnings and REMS terms, and payer coverage at a one-time price would push it to Best-in-class potential; a late safety signal or restrictive label would drop it."
+  },
+  {
+   "ticker": "PHVS",
+   "assetId": "deucrictibant-xr-hae-prophylaxis",
+   "drug": "deucrictibant XR (prophylaxis)",
+   "verdict": "Differentiated",
+   "summary": "An 83% attack reduction in a once-daily pill is nearly double Orladeyo's 44% and approaches the injectables (81% to 89%), which makes it the leading oral candidate. It will be filed no earlier than H1 2027 with a decision around H1 2028, after lonvo-z.",
+   "efficacyVs": "83% (87% in Type 1/2) versus Takhzyro 87%, Andembry 89%, Dawnzera 81% and Orladeyo 44%; 45% attack-free over 24 weeks. Cross-trial, and CHAPTER-3 includes normal C1 inhibitor patients.",
+   "safetyVs": "The company record lists grade 3 events in 3 patients and a grade 4 in 1, with drug-related events 20% versus 10%, and details are unpublished; Orladeyo has GI effects and a QT limit, injectables have injection site reactions. No QTc signal in over 740 participants, but long-term data rest on a small extension.",
+   "convenienceVs": "A once-daily oral tablet equals Orladeyo and beats every injectable on route, but requires daily adherence while injectables dose every 2 weeks to 6 months.",
+   "timingAndCommercial": "Enters a crowded prophylaxis market with Takhzyro, Andembry, Dawnzera, C1 inhibitors and Orladeyo (the incumbent oral), and likely lonvo-z first. Pharvaris has no partner and EUR 283 million cash at 30 Sep 2026, and plans to build a sales force for the 2027 on-demand launch first.",
+   "whatWouldChangeView": "Published absolute attack rates and grade 3 and 4 event details, CHAPTER-4 long-term safety, and the lonvo-z outcome; a clean label with no liver or lab warnings would lift it, a safety finding would drop it."
+  },
+  {
+   "ticker": "PHVS",
+   "assetId": "deucrictibant-ir-hae-on-demand",
+   "drug": "deucrictibant IR (on-demand)",
+   "verdict": "Comparable",
+   "summary": "RAPIDe-3 shows a 1.28-hour median to symptom relief, in the same range as sebetralstat (2.0 hours on the label) and icatibant (2.0 hours to 50% symptom reduction), with a single 20 mg capsule. The FDA date is 23 Apr 2027, about 21 months after Ekterly's launch, so it competes on execution unless the label shows clear advantages.",
+   "efficacyVs": "1.28 hours versus placebo above 12 hours; Ekterly's label shows 2.0 hours at 600 mg, and its published 300 mg figure of about 1.6 hours is unverified; icatibant reaches 50% symptom reduction at 2.0 hours, a different endpoint. Cross-trial only.",
+   "safetyVs": "No treatment-related severe or serious events and no discontinuations; Ekterly has CYP3A4 interaction limits, hepatic dose cuts and a QTc rise at high dose, and icatibant causes injection site reactions in 97%. Only 10 adolescents were randomized and laryngeal attacks were limited to non-severe ones.",
+   "convenienceVs": "One capsule versus Ekterly's two tablets and icatibant's injection; Ekterly carries drug interaction rules that deucrictibant's label may avoid (not yet known).",
+   "timingAndCommercial": "Second oral on-demand entrant behind Ekterly ($49.1 million from May to December 2025, now owned by Chiesi, NICE-recommended in England) and generic icatibant at low price. Pharvaris must build its own US launch.",
+   "whatWouldChangeView": "A label with no CYP3A4 or QT limits, and early launch uptake versus Ekterly, would make it Differentiated; a delay or Complete Response Letter, or Ekterly gaining pediatric and payer lock-in, would push it to Behind."
+  },
+  {
+   "ticker": "PHVS",
+   "assetId": "deucrictibant-aae-c1inh",
+   "drug": "deucrictibant (acquired angioedema)",
+   "verdict": "Too early to call",
+   "summary": "There is no controlled company data in acquired angioedema, only 7 patients in investigator studies, and no approved therapy exists. CREAATE part 1 (about 24 patients) reads out in Q1 2027.",
+   "efficacyVs": "Investigator results (0.0 versus 2.0, 0.6 and 1.0 attacks per month in 3 crossover patients) cannot be compared with off-label icatibant, C1 inhibitors, Takhzyro or rituximab, which have no controlled labeled data either.",
+   "safetyVs": "One self-limiting abdominal pain event in 7 patients; the HAE program shows no treatment-related serious events, and oral dosing avoids the immunosuppression of rituximab.",
+   "convenienceVs": "Oral dosing for both prevention and attacks beats off-label injections and infusions, if it works.",
+   "timingAndCommercial": "Phase 3 primary completion is June 2027. The patient pool is very small, but a first-labeled position could carry pricing power and add modestly to the HAE launch.",
+   "whatWouldChangeView": "CREAATE part 1 topline in Q1 2027: a clear attack reduction in about 24 patients would make it Differentiated; a miss on this small sample would add little to the overall thesis."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-15",
+   "dateLabel": "Mid-December 2026",
+   "company": "Pharming",
+   "drug": "Ruconest (recombinant C1 inhibitor)",
+   "event": "US supply expected to run out after mid-December 2026; Pharming paused manufacturing on 2026-11-25 after a failed media fill at its fill-finish manufacturer, with no restart date set.",
+   "whyItMatters": "A shortage of a C1 inhibitor used for on-demand care could send patients to Ekterly, icatibant and, later, deucrictibant IR."
+  },
+  {
+   "date": "2027-03-10",
+   "dateLabel": "10 Mar 2027",
+   "company": "Intellia",
+   "drug": "lonvoguran ziclumeran",
+   "event": "FDA decision on the BLA (Priority Review) for the first one-time HAE therapy.",
+   "whyItMatters": "Approval resets the prophylaxis benchmark and is the main competitive threat to deucrictibant XR, Dawnzera and monthly injectables."
+  },
+  {
+   "date": "2027-04-23",
+   "dateLabel": "23 Apr 2027",
+   "company": "Pharvaris",
+   "drug": "deucrictibant IR",
+   "event": "FDA action date for the on-demand NDA; the EU application is also under review.",
+   "whyItMatters": "A label without CYP3A4 or QT limits would put pressure on Ekterly and generic icatibant."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "H1 2027 (company guidance)",
+   "company": "Pharvaris",
+   "drug": "deucrictibant XR (prophylaxis)",
+   "event": "US NDA submission for prophylaxis, based on CHAPTER-3, CHAPTER-4 and CREAATE part 1.",
+   "whyItMatters": "Starts the clock on an oral prophylactic decision around H1 2028 that would compete with lonvo-z's one-time option and Orladeyo."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "2027 (estimate)",
+   "company": "Chiesi (KalVista)",
+   "drug": "Ekterly (sebetralstat)",
+   "event": "Estimated FDA decision on the pediatric (ages 2 to 11) NDA; the company planned to file in Q3 2026 and anticipated a 2027 launch, but a submission was not confirmed in the sources opened.",
+   "whyItMatters": "A pediatric label would strengthen Ekterly's lead over deucrictibant IR, which has only 10 adolescents studied."
+  },
+  {
+   "date": "2027-09-30",
+   "dateLabel": "Q3 2027",
+   "company": "BioCryst",
+   "drug": "navenibart",
+   "event": "Topline results from pivotal ALPHA-ORBIT (n=157) at 6 and 12 months for dosing every 3 or 6 months.",
+   "whyItMatters": "Positive data would create a rival with the least frequent injections to lonvo-z and a long-acting threat to Takhzyro, Andembry and Dawnzera."
+  },
+  {
+   "date": "2027-11-30",
+   "dateLabel": "Nov 2027 (primary completion)",
+   "company": "ADARx Pharmaceuticals",
+   "drug": "ADX-324",
+   "event": "Primary completion of Phase 3 STOP-HAE (estimated n=90, siRNA targeting prekallikrein); readout likely early 2028.",
+   "whyItMatters": "A long-acting RNA-interfering injection would compete with lonvo-z for patients wanting infrequent dosing."
+  }
+ ],
+ "sources": [
+  {
+   "name": "DailyMed: TAKHZYRO (lanadelumab-flyo) label",
+   "date": "2026.09.18",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=15f99d8c-efe7-4f7d-aa20-0d0f1e30c6e8"
+  },
+  {
+   "name": "DailyMed: ANDEMBRY (garadacimab-gxii) label",
+   "date": "2025.07.10",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07b0b671-db81-49f0-a402-0c0219db7fa2"
+  },
+  {
+   "name": "DailyMed: DAWNZERA (donidalorsen) label",
+   "date": "2026.10.12",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ff501e0-f75f-07da-e063-6294a90a0cb7"
+  },
+  {
+   "name": "DailyMed: ORLADEYO (berotralstat) label",
+   "date": "2026.10.28",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3527ece1-e7e0-40b1-b0c5-6baeb0deabeb"
+  },
+  {
+   "name": "DailyMed: EKTERLY (sebetralstat) label",
+   "date": "2026.05.28",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d145e2f-8e7e-2e90-e063-6294a90a4449"
+  },
+  {
+   "name": "DailyMed: HAEGARDA label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e270ad38-adc4-4ed5-88e3-943b93d20a57"
+  },
+  {
+   "name": "DailyMed: FIRAZYR (icatibant) label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540"
+  },
+  {
+   "name": "NEJM 2026;395:1471: Lonvoguran ziclumeran in HAE (HAELO; PubMed 42294842)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42294842"
+  },
+  {
+   "name": "Lancet 2026: RAPIDe-3 oral deucrictibant for on-demand treatment (PubMed 42849489)",
+   "date": "2026.10.08",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42849489"
+  },
+  {
+   "name": "Pharvaris: CHAPTER-3 topline release",
+   "date": "2026.09.08",
+   "url": "https://www.stocktitan.net/news/PHVS/pharvaris-announces-positive-topline-data-from-chapter-3-pivotal-ptov42j06p7l.html"
+  },
+  {
+   "name": "Pharvaris: Q3 2026 results (IR action date, CREAATE timing, cash)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/PHVS/pharvaris-reports-third-quarter-2026-financial-results-and-provides-kys1vznacslm.html"
+  },
+  {
+   "name": "Pharvaris: ACAAI 2026 data release",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/PHVS/pharvaris-presents-clinical-and-real-world-data-at-the-acaai-2026-3irav8dn2y19.html"
+  },
+  {
+   "name": "Intellia Q3 2026 results: BLA priority review, PDUFA 10 Mar 2027",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/NTLA/intellia-therapeutics-announces-third-quarter-2026-financial-results-0lw7d0llcqp3.html"
+  },
+  {
+   "name": "Intellia: additional HAELO data at ACAAI 2026",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/NTLA/intellia-therapeutics-presents-additional-positive-clinical-and-tl6wwcvzni5o.html"
+  },
+  {
+   "name": "BioCryst Q3 2026 results: Orladeyo sales, Astria close, navenibart timing",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-third-quarter-2026-financial-sn10jlhx8zxh.html"
+  },
+  {
+   "name": "BioCryst: ACAAI 2026 abstracts including navenibart ALPHA-SOLAR",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-to-present-new-data-for-orladeyo-berotralstat-and-01536jng3qqb.html"
+  },
+  {
+   "name": "Ionis Q3 2026 results: Dawnzera sales and guidance",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+  },
+  {
+   "name": "KalVista: eight-month 2025 results, Ekterly revenue and pediatric NDA plan",
+   "date": "2026.03.25",
+   "url": "https://www.stocktitan.net/news/KALV/kal-vista-pharmaceuticals-reports-eight-months-fiscal-year-2025-nqc8jtyxpcfw.html"
+  },
+  {
+   "name": "KalVista press release index: Chiesi completion (2026-06-11), NICE (2026-11-25)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/KALV/"
+  },
+  {
+   "name": "Pharming: Ruconest manufacturing pause",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/PHAR/pharming-temporarily-pauses-ruconest-manufacturing-and-notifies-fda-louegfafrgal.html"
+  },
+  {
+   "name": "Pharming: Q3 2026 results (Ruconest $93.8M, nine months $224.5M)",
+   "date": "2026.10.27",
+   "url": "https://www.stocktitan.net/news/PHAR/pharming-group-reports-third-quarter-2026-financial-results-strong-xlfeowed8ot5.html"
+  },
+  {
+   "name": "Takeda FY2025 Q4 product tables (Takhzyro 223.9 billion yen, Firazyr 16 billion yen)",
+   "date": "2026.06.05",
+   "url": "https://assets-dam.takeda.com/raw/upload/v1780626006/Global/Investor/Financial-Results/FY2025/Q4_0605/qr2025_q4_ex_en_20260605.xlsx"
+  },
+  {
+   "name": "Fierce Pharma: CSL FY26 (Andembry $240M)",
+   "date": "2026.08.18",
+   "url": "https://www.fiercepharma.com/pharma/csl-shares-15-it-points-signs-recovery"
+  },
+  {
+   "name": "CSL FY2026 results presentation (HAE segment $884M; primary PDF not machine-readable here)",
+   "date": "2026.08.18",
+   "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vps0nphgdnj.pdf"
+  },
+  {
+   "name": "ClinicalTrials.gov: ALPHA-ORBIT navenibart (NCT06842823)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06842823"
+  },
+  {
+   "name": "ClinicalTrials.gov: STOP-HAE ADX-324 (NCT06960213)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06960213"
+  },
+  {
+   "name": "ClinicalTrials.gov: HAE studies in Phase 2 and 3 (recruiting, active, not yet recruiting)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=hereditary+angioedema&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&pageSize=60&fields=NCTId,BriefTitle,Phase,LeadSponsorName,InterventionName,PrimaryCompletionDate,OverallStatus"
+  }
+ ],
+ "researchNotes": "Verified this session: all seven marketed-drug labels (Takhzyro, Andembry, Dawnzera, Orladeyo, Ekterly, Haegarda, Firazyr) for efficacy, safety, dosing and approval years; HAELO primary result (NEJM abstract); RAPIDe-3 (Lancet abstract); company release indexes for Intellia, Pharvaris, BioCryst, Ionis, KalVista and Pharming; Takeda sales tables. Not reconfirmed and taken from the 25 Nov 2026 company record: HAELO 62% versus 11% attack-free and therapy-free and the 55%/19%/18% adverse event rates; CHAPTER-3 confidence interval, adverse event rates and grade 3/4 counts; RAPIDe-3 one-capsule and rescue-free rates; IR NDA acceptance date (6 Jul 2026); the investigator-study data in AAE. Unverified: US population of about 6,500 to 7,000 (implied from 1 in 50,000); Takhzyro age 2 label extension year (2023, from memory); COMPACT trial name for Haegarda; Haegarda safety table alignment; navenibart ALPHA-SOLAR 90% to 95% reduction and safety; whether the Ekterly pediatric NDA was submitted; Andembry pediatric filing timing (study NCT05819775 completed Nov 2025, n=22, results not opened). Sales caveats: yen converted at an assumed 150 per dollar; CSL's HAE segment $884M comes from a search summary of the results deck (PDF unreadable), Andembry $240M is confirmed by two trade-press reports, and Haegarda $644M is derived and includes Berinert; Dawnzera and Orladeyo rows use 2026 guidance midpoints; Firazyr brand sales exclude generics; Ruconest Q3 2026 included a seasonal inventory build at one specialty pharmacy. Cross-trial caveats: prophylaxis trials differ in run-in, baseline attack rates and attack definitions, and on-demand trials differ in symptom-relief endpoints. Left out of the drug table to stay within 12 entries: Cinryze, Berinert and Ruconest (C1 inhibitors), Kalbitor (ecallantide, minor), ADX-324 (Phase 3, in catalysts), BW-20805 (Argo, Phase 2 completed June 2026), BMN 331 gene therapy (Phase 1/2) and Octapharma's OCTA-C1-INH (Phase 3, primary completion December 2026). Removed the Andembry pediatric filing catalyst because no filing guidance was found.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": false,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "BW-20805",
+    "company": "Shanghai Argo Biopharmaceutical",
+    "stage": "Phase 2 (NCT06846398, open-label, 3 dose cohorts, 18 dosed of 25 planned; FDA Fast Track Mar 2026)",
+    "why": "Open-label, no placebo arm; reports 93% to 99% reduction vs own baseline at 24 weeks, not placebo-adjusted; discontinuation rate not from a placebo-controlled trial"
+   },
+   {
+    "drug": "onvuzosiran (ADX-324)",
+    "company": "ADARx Pharmaceuticals",
+    "stage": "Phase 1/2a (NCT05691361, 3 HAE patients), now Phase 3 STOP-HAE (NCT06960213)",
+    "why": "Only kallikrein suppression and anecdotal no-attack statement in 3 open-label patients; no attack-rate reduction or placebo-controlled number reported"
+   }
+  ],
+  "dropped": [],
+  "notes": "The existing metrics already carry Takhzyro values (87% placebo-adjusted attack reduction; 1.2% AE discontinuation in the placebo-controlled trial), so no new metric was needed. I reviewed all Phase 1/2 and Phase 2 HAE registry records and the ADX-324/BW-20805 company data (2 web searches used); the only unapproved Phase 2-stage drugs outside the table with reported efficacy (BW-20805, onvuzosiran) report open-label changes from baseline or kallikrein suppression, which is not the placebo-adjusted measure, so no values were filed. BMN 331 (gene therapy) and the Phase 2 deucrictibant/navenibart programs already in the table were not added; BMN 331 has no posted or reported results opened, and navenibart's Phase 1b/2 ALPHA-SOLAR is open-label (baseline-based, not placebo-adjusted); the Argo EAACI poster and ADARx full dataset were not opened directly."
+ }
+}

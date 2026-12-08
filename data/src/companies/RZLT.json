@@ -1,0 +1,461 @@
+{
+ "ticker": "RZLT",
+ "name": "Rezolute, Inc.",
+ "exchange": "Nasdaq Capital Market",
+ "hq": "Redwood City, California",
+ "website": "https://www.rezolute.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer in the EDGAR filing list through 2026-11-24 (latest 8-K: 24 Nov 2026 corporate deck). A consulting agreement dated 1 Oct 2026 carries a $1.0M success fee payable on approval (if no extra clinical study is required) or on a change of control signed before approval; this is an advisory fee and not evidence of a deal.",
+ "profile": "clinical_stage",
+ "oneLiner": "Rezolute is a clinical-stage company with one drug, ersodetug, an antibody that blocks the insulin receptor to treat hypoglycemia caused by excess insulin in tumor and congenital hyperinsulinism.",
+ "whyOnList": "The stock fell from about 11.2 to a low of 1.07 after the December 2025 sunRIZE miss in congenital hyperinsulinism, yet the tumor hyperinsulinism pivotal study (upLIFT) showed 13 responders of 16 on 5 Nov 2026 against a bar of 9. Enterprise value is about $360M (market cap $543.9M less about $183.5M pro forma cash) against a modelled tumor line worth roughly $475M risk-adjusted. The next 18 months hold the full upLIFT analysis (by mid-Dec 2026), FDA discussions (Q1 2027), the pre-BLA meeting for congenital HI, tumor BLA filing (mid-2027) and a possible tumor FDA decision (about mid-2028).",
+ "therapeuticAreas": [
+  "Hyperinsulinism",
+  "Endocrinology",
+  "Rare disease"
+ ],
+ "market": {
+  "price": 4.58,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 543.9,
+  "sharesBasicM": 118.763,
+  "sharesDilutedM": 135,
+  "sharesNote": "Basic = 96,722,333 common shares at 30 Sep 2026 (10-Q cover: 96,728,913 at 2 Nov 2026) plus 22,040,976 shares sold in the 13 Nov 2026 offering at $3.87 = 118,763,309 per the prospectus supplement; 118.763M x 4.58 = $543.9M. Diluted adds 8,174,438 existing pre-funded warrants, 3,800,000 pre-funded warrants from the offering, 2,026,580 RSUs, and about 2.2M net option shares (treasury method; 12.46M options at a $4.74 average strike, 9.48M exercisable at $4.42; strike distribution not disclosed, so about 6M in-the-money options at about $2.90 are assumed; estimate). 849,782 legacy warrants at $19.86 are out of the money. Cash = $90.0M at 30 Sep 2026 ($8.15M cash plus $81.85M marketable securities) plus about $93.5M net offering proceeds ($100.0M gross: $85.3M common plus $14.7M pre-funded warrants, less $6.0M discount and expenses per prospectus). The 8-K and a 424B5 were filed 16 Nov (expected closing date); the 24 Nov deck states about $180M cash, which only works if the offering closed, so closing is treated as done. Pro forma cash is before the burn since 30 Sep (about $19M a quarter).",
+  "cashUSDm": 183.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No funded debt or convertible notes; the 2021 loan agreement was terminated 30 Jun 2022. Excluded: $0.75M operating lease liabilities and a $0.49M embedded derivative liability.",
+  "quarterlyOpexUSDm": 19.4,
+  "runwayGuidance": "Prospectus supplement (13 Nov 2026): net proceeds plus existing cash fund operating expenses and capital expenditures for the next 24 months. Corporate deck (24 Nov 2026): 'about $180 million in cash with runway through 2028'. The 10-Q (5 Nov 2026) says only that resources are adequate for 12 months and that long-term needs require additional equity or debt financing. No going-concern language.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 10.8,
+  "analystRatingSummary": "11 analysts: 9 Strong Buy, 2 Buy, 0 Hold, 0 Sell; mean target $10.80, median $10, range $6 to $15 per stockanalysis.com, Nov 2026."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Congenital HI holds a Rare Pediatric Disease Designation that could earn a priority review voucher on approval, but none is awarded and the voucher program's current authorization was not verified. Left at 0.",
+ "thesis": {
+  "bull": [
+   "upLIFT already clears its statistical bar: 13 of 16 responders against a bar of 9 (12 of the 13 off IV glucose), in a design the FDA agreed to on 19 Aug 2025. The full statistical analysis is guided by mid-Dec 2026.",
+   "The FDA asked for the sunRIZE CGM data and then recommended filing a BLA for congenital HI after a pre-BLA meeting, so the franchise is not dead, although the FDA did not opine on approvability.",
+   "Pro forma cash of about $183.5M funds operations through 2028 per management, past a mid-2027 tumor BLA and a decision around mid-2028.",
+   "Tumor HI patients depend on continuous IV glucose or parenteral nutrition and no approved therapy targets the insulin receptor, which supports ultra-rare pricing and a J-code buy-and-bill route.",
+   "Enterprise value is about $360M for a wholly owned biologic with about 12 years of exclusivity from approval."
+  ],
+  "bear": [
+   "sunRIZE missed its primary endpoint and the key CGM secondary (time in hypoglycemia -32% at 10 mg/kg, p=0.30), and the FDA may still demand a new randomized trial for congenital HI.",
+   "upLIFT is open-label, single-arm and has 16 patients; the FDA could question durability, the surrogate endpoint, the small safety database or manufacturing (the 10-K says no commercial raw-material supply agreements and no commercial-scale manufacturing experience).",
+   "The company raised about $100M at $3.87 in Nov 2026 and will likely need more capital around launch; runway ends around end 2028.",
+   "Many tumor HI patients die of the underlying cancer, which shortens treatment duration and caps sales; the company's $4B to $5B tumor market claim is not supported by pricing and uptake math.",
+   "Royalties to Ligand (rate undisclosed), a $25M approval milestone and up to $185M of sales milestones reduce shareholder profit."
+  ],
+  "keyDebate": "Will the FDA approve ersodetug in tumor hyperinsulinism on a 16-patient open-label study, and does congenital HI survive the failed sunRIZE trial?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-14",
+   "windowEnd": "2026-12-18",
+   "dateLabel": "By mid-Dec 2026",
+   "certainty": "guided",
+   "event": "upLIFT completed-study topline with statistical analysis of the primary endpoint (13 of 16 responders reported on the 5 Nov data cut)",
+   "assetId": "ersodetug-tumor-hyperinsulinism",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 96,
+   "winLooksLike": "At least 9 of 16 responders, with the lower 95% confidence bound above 30%, and no drug-related serious safety findings.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926126502/tm2627558d10_ex99-1.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "FDA discussions after upLIFT (company guidance: 'discussions with FDA in the first quarter of 2027'), covering the tumor HI BLA package: single-arm design, safety database, manufacturing",
+   "assetId": "ersodetug-tumor-hyperinsulinism",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "FDA confirms the upLIFT data and existing safety exposure suffice for a BLA, with no new study.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926126502/tm2627558d10_ex99-1.htm"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q1 to 1H 2027",
+   "certainty": "guided",
+   "event": "Type B pre-BLA meeting for congenital HI (no date given; the 10-Q lists it among priorities for the remainder of 2026 and 1H 2027): whether sunRIZE plus CGM and open-label extension data can support a BLA without a new randomized trial",
+   "assetId": "ersodetug-congenital-hyperinsulinism",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "FDA agrees a BLA can be filed on the current dataset; a requirement for a new randomized trial would be a loss.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926123364/rzlt-20260930x10q.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "Regulatory discussions on hypoglycemia after bariatric or other GI surgery (no clinical data yet; Amylyx plans an avexitide filing by end 2026 after Phase 3 LUCIDITY showed a 55% cut in event rate)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "FDA outlines a feasible registrational path that the company can fund without straining cash.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926131220/tm2630524d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-07-15",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "BLA submission for ersodetug in tumor HI (10-Q: one or both programs in mid-2027; press releases say 2027)",
+   "assetId": "ersodetug-tumor-hyperinsulinism",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "BLA submitted on time and complete, with a priority review request.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926123364/rzlt-20260930x10q.htm"
+  },
+  {
+   "date": "2027-09-15",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "Q3 to Q4 2027",
+   "certainty": "estimated",
+   "event": "FDA filing decision (day 60) on the tumor HI BLA, including priority review status",
+   "assetId": "ersodetug-tumor-hyperinsulinism",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "BLA accepted for filing with priority review and a PDUFA date in H1 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926123364/rzlt-20260930x10q.htm"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "estimated",
+   "event": "BLA submission for ersodetug in congenital HI, if the FDA agrees at the pre-BLA meeting (company guides only '2027')",
+   "assetId": "ersodetug-congenital-hyperinsulinism",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "BLA submitted on the sunRIZE, CGM and open-label extension package.",
+   "sourceUrl": "https://www.stocktitan.net/news/RZLT/rezolute-announces-fda-recommendation-to-hold-a-pre-bla-meeting-as-a-o3irouc0qqoa.html"
+  },
+  {
+   "date": "2028-01-15",
+   "windowEnd": "2028-03-15",
+   "dateLabel": "Q1 2028 (estimate)",
+   "certainty": "estimated",
+   "event": "FDA filing decision (day 60) on the congenital HI BLA: acceptance for review versus refusal to file on a trial that missed its primary endpoint",
+   "assetId": "ersodetug-congenital-hyperinsulinism",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "BLA accepted for review (ideally with priority review given Breakthrough designation).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926123364/rzlt-20260930x10q.htm"
+  },
+  {
+   "date": "2028-05-23",
+   "windowEnd": "2028-07-31",
+   "dateLabel": "Q2 to mid-2028 (estimate)",
+   "certainty": "estimated",
+   "event": "FDA decision on ersodetug in tumor HI (analyst estimate: priority review of a mid-July 2027 BLA gives about mid-March 2028; standard review gives about mid-July 2028)",
+   "assetId": "ersodetug-tumor-hyperinsulinism",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Approval for tumor HI covering insulinoma and non-islet cell tumors, without a requirement for a new randomized study before approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926123364/rzlt-20260930x10q.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ersodetug-tumor-hyperinsulinism",
+   "drug": "ersodetug",
+   "brand": "none",
+   "codes": "RZ358, X358",
+   "indication": "Tumor hyperinsulinism (insulinoma and non-islet cell tumor hypoglycemia)",
+   "modality": "antibody",
+   "target": "Insulin receptor (allosteric inhibitor)",
+   "mechanism": "A monoclonal antibody that binds the insulin receptor and blocks insulin signalling regardless of how much insulin or IGF the tumor secretes.",
+   "stage": "Phase 3",
+   "stageDetail": "Pivotal single-arm Phase 3 upLIFT (n=16) fully enrolled 14 Oct 2026; 13 responders on the 5 Nov 2026 data cut (announced 13 Nov); statistical topline guided by mid-Dec 2026; FDA discussions Q1 2027; BLA guided mid-2027.",
+   "designations": "FDA Orphan Drug Designation for tumor HI per the 24 Nov 2026 corporate deck (not stated in the 10-K, 10-Q or press releases, and not confirmed in the FDA database in this session: unverified). No Breakthrough, Fast Track or Rare Pediatric designation for this indication. Expanded access program NCT07262970 is available.",
+   "rights": "Rezolute owns worldwide rights under a 2017 XOMA license (XOMA acquired by Ligand on 14 Jul 2026) and owes Ligand royalties on net sales (rate undisclosed), a $25.0M approval milestone and up to $185.0M of sales milestones (annual sales targets $100M to $1.0B). Handok holds Korea rights (20 years from first sale; Handok pays 70% of net selling price as transfer price and a $0.5M approval milestone). The 2% ActiveSite royalty covers the PKI Portfolio (plasma kallikrein, RZ402), not ersodetug.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "Wholly owned specialty biologic 65 less an assumed 7 for the Ligand royalty (rate undisclosed; unverified) = 58. The ActiveSite 2% royalty applies to the PKI Portfolio and is not deducted. The $25M approval milestone and up to $185M of sales milestones to Ligand are not in the margin.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "US addressable patients are 3,000 per year (10-K) to 4,000 (deck: 2,500 insulinoma, 1,500 non-islet). Assume 20% treated at peak (short survival, diazoxide step-through, surgery for resectable insulinoma), about 700 patients at roughly $0.45M net per patient-year (117 vials a year at 80 kg; vial price not disclosed, so price is an assumption) gives about $315M US, plus about 25% for ex-US. The draft's 25% share and $0.5M price gave $500M; trimmed because treatment duration is short. The company's $4B to $5B tumor market claim is not used. Consensus sales could not be verified (stockanalysis shows only FY2027E revenue of $2.09M without a subscription).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.7,
+   "yearsToPeak": 5,
+   "loeYear": 2040.5,
+   "loeBasis": "12 years of biologic exclusivity from an assumed first approval in about mid-2028; patents run 2030 to 2036 (38 issued worldwide, 4 US) and give no longer cover.",
+   "remainingDevCostUSDm": 90,
+   "milestonesUSDm": 0.5,
+   "posNextCatalystPct": 96,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 to approval base rate is 50 to 58. Raised because 13 of 16 responders clears the 9-responder bar, the FDA agreed the single-arm design on 19 Aug 2025, the endpoint (50% cut in glucose infusion rate) is objective, and the disease is life-threatening with no approved therapy. Held at 75 because the study is open-label with 16 patients, the BLA is not filed, there is no Breakthrough designation, and the 10-K reports no commercial raw-material supply agreements. Remaining dev cost includes about $30M for pre-launch commercial build not captured in margin.",
+   "keyTrial": "upLIFT (NCT06881992): Phase 3, n=16 (12 islet cell tumor/insulinoma, 4 non-islet cell tumor), single-arm open-label, ersodetug 9 mg/kg weekly for 8 weeks added to standard of care, then extension; no comparator.",
+   "efficacy": "Preliminary (5 Nov 2026 cut): 13 of 16 met the primary endpoint of at least a 50% cut in glucose infusion rate; 12 of those stopped IV glucose completely. Success needs at least 9 of 16 (lower 95% bound above 30%). Three patients remain in the pivotal period (two not yet responders). One patient who left for hospice and died of cancer progression counts as a non-responder. No confidence interval or p-value yet. Expanded access: 75% of 9 initial patients stopped IV dextrose or parenteral nutrition (company-reported).",
+   "safety": "Described as well tolerated with no drug-related safety findings to date; no clinical hold or boxed warning disclosed. Across the program the company reports over 100 patient-years of exposure, about 2% systemic hypersensitivity reactions (sunRIZE) and mild hypertrichosis.",
+   "evidenceGaps": "No controlled comparison, only 8 weeks of pivotal dosing, no confidence interval or p-value yet, small tumor-type subgroups (4 non-islet), company-reported expanded access data, and no commercial manufacturing track record. The ClinicalTrials.gov record still shows upLIFT as recruiting with primary completion in 2027-09.",
+   "nextCatalyst": "Full upLIFT topline and statistical analysis by mid-Dec 2026; FDA discussions Q1 2027.",
+   "competition": "No approved therapy targets the insulin receptor. Standard care is IV dextrose or parenteral nutrition, diazoxide, somatostatin analogues, glucagon, corticosteroids, everolimus, surgery and tumor-directed therapy. Payers are expected to require a diazoxide step in insulinoma.",
+   "categoryName": "Tumor-induced hypoglycemia (insulinoma and non-islet cell tumors)",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "diazoxide (Proglycem and generics), octreotide and lanreotide (somatostatin analogues; Novartis, Ipsen), everolimus (Afinitor, Novartis), glucagon, IV dextrose and parenteral nutrition",
+   "risks": [
+    "FDA may judge 16 open-label patients insufficient or ask for durability data",
+    "Manufacturing readiness: no commercial raw-material agreements disclosed",
+    "Short survival of many patients limits treatment duration and sales",
+    "Pricing and diazoxide step-through restrict uptake"
+   ],
+   "sources": [
+    {
+     "name": "Rezolute press release: positive Phase 3 upLIFT results (SEC 8-K Ex. 99.1)",
+     "date": "2026.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926126502/tm2627558d10_ex99-1.htm"
+    },
+    {
+     "name": "Rezolute Form 10-Q, quarter ended 30 Sep 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926123364/rzlt-20260930x10q.htm"
+    },
+    {
+     "name": "Rezolute Form 10-K, fiscal year ended 30 Jun 2026",
+     "date": "2026.09.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926110420/rzlt-20260630x10k.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov API: upLIFT NCT06881992",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06881992"
+    },
+    {
+     "name": "Rezolute corporate presentation (8-K Ex. 99.1)",
+     "date": "2026.11.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926131220/tm2630524d1_ex99-1.htm"
+    }
+   ]
+  },
+  {
+   "id": "ersodetug-congenital-hyperinsulinism",
+   "drug": "ersodetug",
+   "brand": "none",
+   "codes": "RZ358, X358",
+   "indication": "Congenital hyperinsulinism (CHI)",
+   "modality": "antibody",
+   "target": "Insulin receptor (allosteric inhibitor)",
+   "mechanism": "A monoclonal antibody that binds the insulin receptor and blocks insulin signalling, regardless of the genetic cause of excess insulin secretion.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 sunRIZE missed its primary and key secondary endpoints (Dec 2025); after reviewing CGM data the FDA on 5 Oct 2026 encouraged a Type B pre-BLA meeting (no date given) before a BLA, without opining on approvability; open-label extension ongoing; BLA in 2027 only if the FDA agrees.",
+   "designations": "Breakthrough Therapy (FDA), Orphan Drug (US and EU), Rare Pediatric Disease (US), PRIME (EMA), UK Innovation Passport (ILAP).",
+   "rights": "Rezolute owns worldwide rights under a 2017 XOMA license (now Ligand), with royalties on net sales (rate undisclosed), a $25.0M approval milestone and up to $185.0M of sales milestones; Handok holds Korea rights. No ActiveSite royalty applies to ersodetug.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "Wholly owned rare-disease biologic 65 less an assumed 7 for the Ligand royalty (rate undisclosed; unverified) = 58. The ActiveSite 2% royalty covers the PKI Portfolio, not ersodetug. Milestones to Ligand are not in the margin.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "About 1,500 to 2,000 US addressable patients (10-K: more than 1,500; deck: about 2,000; company TAM $750M to $1B). Assume 35% penetration of about 1,750 patients (about 600) at roughly $0.35M net per patient-year (39 vials a year at 24 kg; vial price not disclosed) gives about $215M US, plus about 40% for ex-US (EMA PRIME) = about $300M. Lower than the draft's $350M because efficacy is contested and diazoxide, glucagon analogues and surgery compete. Not additive to the tumor line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.9,
+   "yearsToPeak": 5,
+   "loeYear": 2040.5,
+   "loeBasis": "Same molecule as the tumor line, so biologic exclusivity of 12 years runs from first licensure of ersodetug (assumed about mid-2028); patents expire 2030 to 2036.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0.5,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate is 50 to 58, but the randomized pivotal trial missed its primary and key secondary endpoints, which puts this in the contested-dataset range (40 to 70 once filed). The FDA has not opined on approvability and may require a new randomized trial. I put 50 on the pre-BLA meeting ending with agreement to file on the current dataset (the FDA already recommended filing a BLA after that meeting) and 50 on approval once filed, giving 25. Breakthrough status and the FDA's request for CGM data lift it above a plain failed Phase 3.",
+   "keyTrial": "sunRIZE (NCT06208215): Phase 3, double-blind, placebo-controlled, n=63 randomized per the company (ClinicalTrials.gov shows 56 estimated), ages 3 months to 45 years, 5 or 10 mg/kg vs placebo added to standard of care, 6-month controlled period.",
+   "efficacy": "Primary endpoint (weekly hypoglycemia events by finger-stick) not statistically significant vs placebo; key secondary (CGM time in hypoglycemia, week 24) not significant: -32% at 10 mg/kg, p=0.30; -55%, p=0.18 in the per-protocol set. The company reports reductions of 50% or more in other CGM analyses, mostly post-hoc, and attributes the placebo effect to functional unblinding.",
+   "safety": "About 2% systemic hypersensitivity reactions and mild hypertrichosis; over 100 patient-years of exposure; all patients rolled into the open-label extension. No clinical hold disclosed.",
+   "evidenceGaps": "No statistically significant controlled benefit on any pre-specified primary or key secondary endpoint; open-label extension data are uncontrolled; many supportive analyses are post-hoc.",
+   "nextCatalyst": "Type B pre-BLA meeting, guided within Q1 to 1H 2027.",
+   "competition": "Diazoxide is first-line; somatostatin analogues, glucagon and pancreatectomy are used otherwise. The 10-K names Zealand (dasiglucagon) and Hanmi (efpegerglucagon, Phase 2 active per ClinicalTrials.gov) as competitors; neither has a verified congenital HI approval in this session.",
+   "categoryName": "Congenital hyperinsulinism",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "diazoxide (Proglycem and generics), octreotide and lanreotide (off-label), glucagon, dasiglucagon (Zealand), efpegerglucagon (Hanmi), subtotal pancreatectomy",
+   "risks": [
+    "FDA requires a new randomized trial, delaying approval by 2 to 3 years",
+    "Placebo response and functional unblinding make any new trial hard to win",
+    "Refusal to file or a narrow or conditional label"
+   ],
+   "sources": [
+    {
+     "name": "Rezolute press release: FDA recommends pre-BLA meeting for congenital HI",
+     "date": "2026.10.05",
+     "url": "https://www.stocktitan.net/news/RZLT/rezolute-announces-fda-recommendation-to-hold-a-pre-bla-meeting-as-a-o3irouc0qqoa.html"
+    },
+    {
+     "name": "Rezolute press release: update on FDA review of sunRIZE",
+     "date": "2026.09.09",
+     "url": "https://www.stocktitan.net/news/RZLT/rezolute-provides-update-on-fda-review-of-its-phase-3-sun-rize-study-9bfil1upkb1l.html"
+    },
+    {
+     "name": "Rezolute corporate presentation (8-K Ex. 99.1)",
+     "date": "2026.11.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926131220/tm2630524d1_ex99-1.htm"
+    },
+    {
+     "name": "Rezolute Form 10-K, fiscal year ended 30 Jun 2026",
+     "date": "2026.09.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926110420/rzlt-20260630x10k.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov API: sunRIZE NCT06208215",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06208215"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rezolute Form 10-Q, quarter ended 30 Sep 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926123364/rzlt-20260930x10q.htm"
+  },
+  {
+   "name": "Rezolute prospectus supplement (424B5) for $100M offering",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926127458/tm2627558-7_424b5.htm"
+  },
+  {
+   "name": "Rezolute 8-K: underwriting agreement (filed 16 Nov 2026)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926127490/tm2627558d9_8k.htm"
+  },
+  {
+   "name": "Rezolute offering pricing press release (stocktitan mirror of company release)",
+   "date": "2026.11.13",
+   "url": "https://www.stocktitan.net/news/RZLT/rezolute-announces-pricing-of-approximately-100-million-underwritten-shsy5jk78ehj.html"
+  },
+  {
+   "name": "Rezolute Q1 fiscal 2027 results press release (stocktitan mirror)",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/RZLT/rezolute-reports-first-quarter-fiscal-2027-financial-results-and-lw48gstw3t97.html"
+  },
+  {
+   "name": "Rezolute Q4 and fiscal 2026 results press release (stocktitan mirror)",
+   "date": "2026.09.24",
+   "url": "https://www.stocktitan.net/news/RZLT/rezolute-reports-fourth-quarter-and-full-year-fiscal-2026-financial-5opg3xakvbzs.html"
+  },
+  {
+   "name": "Rezolute corporate presentation (8-K Ex. 99.1)",
+   "date": "2026.11.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926131220/tm2630524d1_ex99-1.htm"
+  },
+  {
+   "name": "stockanalysis.com forecast and statistics pages",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/rzlt/forecast/"
+  },
+  {
+   "name": "finviz quote page (52-week range, short float, analyst actions)",
+   "date": "2026.11.28",
+   "url": "https://finviz.com/quote.ashx?t=RZLT"
+  },
+  {
+   "name": "Ligand Q3 2026 results (XOMA acquisition completed 14 Jul 2026)",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/LGND/ligand-reports-third-quarter-2026-financial-e191wa7g2p7o.html"
+  },
+  {
+   "name": "Amylyx press release list (avexitide LUCIDITY, stocktitan)",
+   "date": "2026.11.14",
+   "url": "https://www.stocktitan.net/news/AMLX/"
+  }
+ ],
+ "researchNotes": "Valuation read-out: scaling the harness read-out for my input changes (tumor peak 400, congenital peak 300, margin 58, tumor launch 2028.7) gives roughly $475M for tumor HI and $80M for congenital HI risk-adjusted, about $555M in total, plus $183.5M cash = about $740M, or about $5.5 per diluted share against $4.58 (+19%), inside the 50% band (the harness will recompute exactly). About 85% of value is tumor HI. The draft's $6.45 came from a peak of $500M and a margin that deducted an ActiveSite royalty that does not apply; the first-pass peak sales assumed 25% treated share for a short-survival population and were too generous. Pre-launch G&A beyond the $30M in tumor dev cost is only partly captured.\n\nErrors fixed: (1) ActiveSite 2% royalty applies to the PKI Portfolio (plasma kallikrein, RZ402), not ersodetug (10-Q licence note), so it is removed from both margins. (2) Tumor HI designations: the deck lists FDA Orphan Drug Designation; the draft said none. The 10-K does not confirm it and the FDA database search returned no result, so it is marked unverified. (3) FDA wording: the Nov 2026 releases say the FDA recommended filing a BLA for congenital HI after a pre-BLA meeting, but did not opine on approvability. (4) The draft's consensus revenue figures ($472M in 2030, $837M in 2032) could not be verified; stockanalysis shows only FY2027E revenue of $2.09M without a subscription, so peak sales rest on patients x penetration x price. (5) Catalyst timing: the 10-Q puts the congenital pre-BLA meeting inside 1H 2027, not strictly Q1; the Q1 2027 'discussions with FDA' sentence is in the 13 Nov release; mid-Dec topline window narrowed to 18 Dec; congenital BLA acceptance added; tumor FDA decision re-centred at 23 May 2028 (window to 31 Jul 2028). (6) Dilution from the Nov offering is about 25% of the pre-deal basic plus pre-funded count (104.9M), not 21%.\n\nUnverified or conflicting: (1) Ligand royalty rate is not disclosed in the 10-Q or 10-K; 7% is an assumption (each 1 point of royalty moves margin 1 point). (2) No closing release was read; closing is inferred from the 16 Nov 8-K and 424B5 and the deck's 'about $180 million in cash'. The 3.8M pre-funded warrants are assumed issued in full; no underwriter option was found in the 8-K. (3) Net proceeds of $93.5M are the prospectus estimate. (4) Option strike distribution is not disclosed; 2.2M net option shares is an estimate. (5) The press release says 13 of 16 responders; deck slide 24 says 13 of 14 participants; the release is the more credible, and the deck may exclude non-evaluable patients. (6) US tumor HI patients: 3,000 per year (10-K) vs 4,000 (deck); congenital: more than 1,500 (10-K) vs about 2,000 (deck). (7) sunRIZE n=63 (company) vs 56 estimated on ClinicalTrials.gov, which also still lists upLIFT as recruiting with primary completion 2027-09. (8) Priority review voucher program authorization not verified; excluded. (9) Zealand dasiglucagon and Hanmi efpegerglucagon regulatory status in congenital HI not verified (ClinicalTrials.gov shows dasiglucagon Phase 3 studies completed and Hanmi Phase 2 active, not recruiting). (10) The company's TAM claims differ by scope ($5B+ global vs over $5B US); not used. (11) Whether the FDA will grant priority review for tumor HI is not known; standard review would put the decision near July 2028. (12) ir.rezolute.com failed in the colleague's session; press releases were read through SEC exhibits and stocktitan mirrors. (13) stockanalysis shows $4.68 on 27 Nov; the fixed price of $4.58 on 25 Nov is used. (14) The 52-week high is 11.16 per finviz.\n\nPrograms left out: post-bariatric and other GI-surgery hypoglycemia (no clinical data; FDA discussions guided for 1H 2027). Amylyx reported a 55% reduction in event rate for avexitide in a Phase 3 in post-bariatric hypoglycemia and plans a filing by end 2026 with a possible 2027 launch, so Rezolute would trail; no value assigned. RZ402 (oral plasma kallikrein inhibitor, diabetic macular edema) is paused. A congenital HI FDA decision would fall after 31 May 2028 (likely 2H 2028), and first tumor sales fall after approval, so neither is listed as a dated catalyst.\n\nOther points: headcount was cut on 15 Dec 2025 (21 R&D and 8 G&A employees, 10-K); the 10-Q shows 45 R&D and 18 G&A staff at Q1 FY2027. Short interest is 22.6% of float per finviz (28.5% on stockanalysis's smaller float). Opex of $19.4M and a net loss of $18.5M in the Sep quarter give about 9.5 quarters of runway on pro forma cash, consistent with the 'through 2028' claim once launch spending rises.",
+ "valueCase": {
+  "whyCheap": "The December 2025 sunRIZE miss removed the larger, better-understood indication and the stock fell to 1.07 before recovering to about 4.6. The FDA has not said it will approve congenital HI, the tumor HI evidence is a 16-patient open-label study, and the company sold about $100M of stock at $3.87 on 13 Nov, which anchors the price near the offering. Short interest is 22.6% of float.",
+  "marketFears": [
+   "The FDA requires a new randomized congenital HI trial, leaving tumor HI as the only near-term asset.",
+   "A 16-patient single-arm study is not enough for approval or a premium price, or the full analysis (mid-Dec) disappoints.",
+   "Further equity raises before or during launch, since runway ends around end 2028.",
+   "Treatment duration in tumor patients is short, limiting peak sales."
+  ],
+  "closesGap": [
+   {
+    "event": "upLIFT full topline and statistical analysis",
+    "date": "2026-12-14"
+   },
+   {
+    "event": "FDA discussions on the tumor HI package (company guides Q1 2027)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "Congenital HI pre-BLA meeting outcome (guided to 1H 2027)",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "Tumor HI BLA submission",
+    "date": "2027-07-15"
+   },
+   {
+    "event": "Tumor HI BLA acceptance and priority review decision",
+    "date": "2027-09-15"
+   },
+   {
+    "event": "FDA decision on ersodetug in tumor HI (estimate)",
+    "date": "2028-05-23"
+   }
+  ],
+  "trapRisks": [
+   "The FDA asks for a controlled or longer tumor HI study, or manufacturing is not ready, pushing launch beyond 2029 and consuming the cash runway.",
+   "Another raise of $100M to $150M near launch at or below today's price would add about 16 to 24% to the diluted share count.",
+   "Ligand royalties (rate undisclosed), a $25M approval milestone and up to $185M of sales milestones cut shareholder profit.",
+   "Management spends on a congenital HI trial or GI-surgery program with weak odds."
+  ],
+  "financing": "Pro forma cash of about $183.5M against opex of $19.4M a quarter gives about 9 to 9.5 quarters of runway from 30 Sep 2026, to about end 2028 with rising launch spend; management guides to 24 months (prospectus) and 'through 2028' (deck). The next raise is likely around the 2028 launch at $100M to $150M, about 16 to 24% dilution at 4.58 on 135M diluted shares. The 13 Nov offering added 22.0M shares and 3.8M pre-funded warrants, about 25% of the 104.9M basic plus pre-funded count before the deal.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "The model puts value at about $5.5 per diluted share against $4.58 (+19%), a gap within estimation error. The discount reflects real FDA approvability risk on a 16-patient open-label study, a failed congenital trial, an unresolved manufacturing and royalty picture, and a likely further raise near launch."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ersodetug (tumor hyperinsulinism)",
+  "reason": "The only drug, ersodetug, rests on a 16-patient open-label single-arm upLIFT study in tumor hyperinsulinism (13 of 16 responders, FDA-agreed design, peak sales estimate $400M), while the larger congenital HI indication ($300M peak) failed the primary and key secondary endpoints in the randomized sunRIZE trial and carries only a 25% approval probability. With no controlled proof for the lead indication, no approval, no manufacturing track record, and about $183.5M cash against a runway ending near end 2028, the value depends on contested and uncontrolled evidence.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "FDA may reject or delay approval of tumor HI on single-arm data, question surrogate endpoint durability or small safety database, and may require a new randomized trial for congenital HI",
+   "Small tumor HI population with short treatment duration because many patients die of the underlying cancer, plus payer step-edits through diazoxide, cap sales",
+   "Single-asset company with no commercial manufacturing experience or supply agreements, and further dilutive financing needed around launch (runway to about end 2028)"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 18,
+  "annualBasis": "The record gives total opex of $19.4M a quarter ($77.6M a year) with no G&A/R&D split, so I assumed G&A at about 23% of opex, about $18M a year: the 10-Q shows 18 G&A of 63 staff (29%, up from 8 G&A after the Dec 2025 cut), discounted because R&D carries the outsourced trial and manufacturing cost. The model's $120M of drug development (about $63M a year over 1.9 years) roughly equals the remaining R&D (about $60M), and the $30M commercial build is already in the tumor dev charge, so only G&A is uncharged; RZ402 is paused and no other research program is costed.",
+  "untilYear": 2030.7,
+  "untilBasis": "Tumor launch 2028.7 plus two years; no sales or partner payments cover the cost sooner (stepped margins reach only 40% to 60% in those years) and the record gives no reason to go later.",
+  "raiseUSDm": 100,
+  "raiseBasis": "Pro forma cash $183.5M (at 30 Sep) against about $181M to the 2028.7 launch ($77.6M x 1.95 years plus the $30M commercial build) leaves roughly nothing, matching 'through 2028' guidance. The 2028.7 to 2030.7 years need about $225M (opex about $100M a year plus the $25M Ligand approval milestone) against about $110M to $125M of probability-weighted ramp sales net of cost of goods, so the shortfall is about $100M to $110M; debt falling due is $0. This sits at the low end of the record's own $100M to $150M raise near launch.",
+  "_checkNote": "The G&A run-rate was slightly low (about 21% of opex against 29% of headcount and G&A headcount that has more than doubled since the Dec 2025 cut), so I raised it to $18M. The launch-plus-two-years date and the $100M raise recompute within the record's guidance and its $100M to $150M expectation, so those stay."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "ersodetug-tumor-hyperinsulinism",
+  "drug": "ersodetug",
+  "indication": "Tumor hyperinsulinism (insulinoma and non-islet cell tumor hypoglycemia)",
+  "evidence": "upLIFT (NCT06881992) is a Phase 3, single-arm, open-label study with no comparator, 16 patients (12 insulinoma, 4 non-islet cell tumor), ersodetug 9 mg/kg weekly for 8 weeks on top of standard of care. At the 5 Nov 2026 cut, 13 of 16 met the primary endpoint of at least a 50% cut in glucose infusion rate (12 of the 13 stopped IV glucose), against a success bar of 9 of 16; three patients were still in the pivotal period, and there is no confidence interval or p-value yet and no randomized controlled evidence in tumor hyperinsulinism.",
+  "vsStandard": "Standard care (IV dextrose or parenteral nutrition, diazoxide, somatostatin analogues, glucagon, everolimus, surgery) has no head-to-head comparison; 12 of 16 patients coming off IV glucose entirely is a large effect, but the company-reported expanded access (75% of 9 patients off IV dextrose or parenteral nutrition) and the single-arm design leave it uncontrolled.",
+  "mechanism": "Not validated in this disease by an approved drug: no approved therapy targets the insulin receptor, and the record cites no human genetics for tumor hyperinsulinism; the same antibody failed its randomized Phase 3 (sunRIZE) in congenital hyperinsulinism (primary and CGM key secondary missed, -32% at 10 mg/kg, p=0.30), so the rationale rests on open-label data.",
+  "path": "The FDA agreed the single-arm design on 19 Aug 2025, but there is no Breakthrough or Fast Track designation (Orphan is listed in the company deck but unverified); the FDA has not yet confirmed the package, with discussions guided for Q1 2027 and a BLA for mid-2027, so the design is agreed but the approvability of 16 open-label patients is unresolved.",
+  "risk": "The FDA judges 16 open-label patients with 8 weeks of pivotal dosing insufficient or asks for durability data, compounded by no disclosed commercial raw-material supply agreements.",
+  "provesIt": {
+   "event": "Full upLIFT topline with statistical analysis (lower 95% bound above 30%, no drug-related serious safety findings); the Q1 2027 FDA discussions on the BLA package would then either remove the approvability doubt or, if the FDA asks for a new study, move the grade to Contested. A single-arm study cannot reach Proven in a controlled trial.",
+   "date": "2026-12-14"
+  },
+  "_checkNote": "The grade stays Early signal: upLIFT is single-arm and open-label, no approved drug or human genetics validates the insulin-receptor mechanism, and the FDA has not confirmed approvability, so Strong signal is not met and nothing is Contested yet. I corrected text only: removed the unsupported 'controlled study' FDA ask, noted the record cites no human genetics, added that three patients are still in the pivotal period, and fixed provesIt, since a single-arm study cannot lead to Proven in a controlled trial."
+ }
+}

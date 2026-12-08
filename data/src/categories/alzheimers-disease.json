@@ -1,0 +1,589 @@
+{
+ "id": "alzheimers-disease",
+ "name": "Alzheimer's disease: disease-modifying and preventive therapies",
+ "area": "Neurology",
+ "definition": "Alzheimer's disease is a progressive neurodegenerative disorder defined by amyloid plaques and tau tangles. This class covers drugs that aim to slow the disease (anti-amyloid antibodies, tau-lowering agents) or delay its onset in biomarker-positive people who have no symptoms yet.",
+ "epidemiology": "About 7.2 million Americans aged 65 and over have Alzheimer's dementia (Alzheimer's Association 2025 estimate; the 2026 figure was not checked), and the World Health Organization estimates about 57 million people live with dementia worldwide (Alzheimer's disease is the most common cause). Only a minority of early-stage patients are diagnosed and biomarker-confirmed, and the number on an anti-amyloid antibody was not found in a fetched source (unverified).",
+ "standardOfCare": "Approved disease-modifying treatment is limited to two anti-amyloid antibodies, lecanemab (Leqembi, since 2023) and donanemab (Kisunla, since 2024), for patients with mild cognitive impairment or mild dementia who are amyloid positive. Both need a baseline and serial brain MRI to watch for amyloid-related imaging abnormalities (ARIA), carry a boxed warning for ARIA, and recommend ApoE4 genotyping. Cholinesterase inhibitors and memantine treat symptoms only, and no drug is approved to prevent Alzheimer's disease in people without symptoms.",
+ "standardOfCareShort": "Leqembi, Kisunla; donepezil and memantine for symptoms",
+ "marketSize": "Class sales are about $1.6 billion annualised from Q3 2026: Leqembi global in-market sales were about $202 million in Q3 2026 (up 67%) and Kisunla revenue was $193 million (up 175%; $484 million for the first nine months). Annualising Q3 gives roughly $0.8 billion for Leqembi and $0.77 billion for Kisunla.",
+ "unmetNeed": "The approved antibodies slow decline by roughly 27% to 29% on CDR-SB (Clinical Dementia Rating Sum of Boxes) over 18 months, and they carry ARIA risk, MRI monitoring and IV or frequent dosing burdens. There is no approved tau-directed therapy, no approved oral disease-modifying drug and no approved preventive therapy.",
+ "drugs": [
+  {
+   "drug": "lecanemab",
+   "brand": "Leqembi / Leqembi Iqlik",
+   "company": "Eisai (partner Biogen)",
+   "ticker": "BIIB",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Humanized IgG1 antibody that binds soluble amyloid-beta protofibrils and clears plaque",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "US traditional approval 2023 (accelerated Jan 2023); subcutaneous maintenance approved Aug 2025; subcutaneous initiation approved Jul 2026",
+   "dosing": "IV 10 mg/kg every 2 weeks for 18 months, then every 4 weeks; or subcutaneous autoinjector 500 mg weekly to start and 360 mg weekly for maintenance",
+   "keyTrial": "Clarity AD (NCT03887455): n=1,795, early Alzheimer's (MCI or mild dementia, amyloid positive), IV lecanemab vs placebo, 18 months",
+   "efficacy": "CDR-SB change 1.21 vs 1.66 on placebo, a difference of -0.45 (27% slowing, p<0.0001); ADAS-Cog14 difference -1.44 (26% slowing). Open-label extension data at 5 years (351 continuous patients) show a CDR-SB difference of -2.05 vs the ADNI external cohort; this is not randomized.",
+   "safety": "ARIA-E 13% vs 2% and ARIA-H 14% vs 8% on the label; infusion-related reactions 26% vs 7%; discontinuation for adverse events 7% vs 3%. ApoE4 homozygotes had any ARIA in 45% vs 22% on placebo; boxed warning for ARIA, including fatal bleeds; MRI at baseline and at 1, 2, 3 and 6 months.",
+   "differentiation": "First approved antibody with the only home-use subcutaneous option, and the longest follow-up (5 years) of the class.",
+   "annualSalesUSDm": 808,
+   "salesYear": "Q3 2026 global in-market sales of about $202 million, annualised (reported by Reuters; not a reported full-year figure)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975"
+  },
+  {
+   "drug": "donanemab",
+   "brand": "Kisunla",
+   "company": "Eli Lilly and Company",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Humanized IgG1 antibody against a modified, pyroglutamate form of amyloid-beta that is deposited in plaque",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "US approval July 2024; label revised Dec 2025 to recommend a slower titration",
+   "dosing": "IV infusion every 4 weeks: 350 mg, 700 mg, 1,050 mg, then 1,400 mg; stopping can be considered when plaque is minimal on amyloid PET",
+   "keyTrial": "TRAILBLAZER-ALZ 2: n=1,736 (860 donanemab, 876 placebo), early symptomatic Alzheimer's, 76 weeks",
+   "efficacy": "iADRS (integrated Alzheimer's Disease Rating Scale) difference 3.25 in the low/medium tau population and 2.92 in the combined population (both p<0.0001); CDR-SB change 1.72 vs 2.42, a difference of -0.70 (29% slowing).",
+   "safety": "ARIA-E 24% vs 2% (symptomatic 6%), ARIA-H microhemorrhage 25% vs 11%; the recommended slower titration cut ARIA-E to 16.2% in TRAILBLAZER-ALZ 6 (n=212, 52 weeks). Discontinuation for adverse reactions 13% vs 4%; infusion reactions 9%; boxed warning; ApoE4 homozygotes had any ARIA in 55% vs 22%.",
+   "differentiation": "Finite dosing (stop once plaque is cleared) and the largest CDR-SB effect of the two approved drugs, at a higher ARIA rate.",
+   "annualSalesUSDm": 772,
+   "salesYear": "Q3 2026 revenue of $193 million, annualised (Lilly release as returned by search; $484 million for 9M 2026); not a reported full-year figure",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa"
+  },
+  {
+   "drug": "trontinemab",
+   "brand": "",
+   "company": "Roche",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-amyloid antibody fused to a transferrin-receptor shuttle for higher brain penetration, derived from gantenerumab",
+   "modality": "Monoclonal antibody (Brainshuttle)",
+   "status": "Phase 3",
+   "statusDetail": "TRONTIER 1 and 2 (NCT07169578, NCT07170150) primary completion 2028-02-16; preclinical-stage PrevenTRON (NCT07717411) started enrolling Oct 2026",
+   "dosing": "IV 3.6 mg/kg every 4 weeks for 24 weeks, then every 12 weeks in TRONTIER (per Wikipedia summary of the trial design)",
+   "keyTrial": "TRONTIER 1 and 2: Phase 3, n=1,101 and 1,060, early symptomatic Alzheimer's, vs placebo, primary endpoint CDR-SB at Week 72",
+   "efficacy": "No controlled clinical data. In the Phase 1b/2 Brainshuttle AD study the 3.6 mg/kg dose cut amyloid by 107 centiloids at week 28 (about 91% below the positivity threshold); Roche reported 92% below 24 centiloids at CTAD 2025.",
+   "safety": "ARIA-E and ARIA-H together 4.1% at the highest dose, and Roche reports ARIA-E under 5% at AAIC 2026; mild anemia (13% in Part 1, 8% in Part 2) and infusion reactions seen. One fatal brain bleed at 1.8 mg/kg in a patient with superficial siderosis led to an exclusion for that finding.",
+   "differentiation": "Fastest and deepest amyloid clearance reported so far with a low ARIA rate in a small open-label dataset, which could reset the class if clinical benefit follows.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=trontinemab&pageSize=10"
+  },
+  {
+   "drug": "remternetug",
+   "brand": "",
+   "company": "Eli Lilly and Company",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-amyloid antibody against the same pyroglutamate amyloid-beta epitope as donanemab, with a longer half-life",
+   "modality": "Monoclonal antibody (subcutaneous or IV)",
+   "status": "Phase 3",
+   "statusDetail": "TRAILRUNNER-ALZ 1 (NCT05463731) completed; TRAILRUNNER-ALZ 3 in early Alzheimer's has primary completion Apr 2029",
+   "dosing": "Subcutaneous or IV in trials; a subcutaneous autoinjector formulation was compared with a prefilled syringe in a Phase 1 study",
+   "keyTrial": "TRAILRUNNER-ALZ 3 (NCT06653153): n=1,400, time to clinical decline in early Alzheimer's vs placebo",
+   "efficacy": "TRAILRUNNER-ALZ 1 amyloid-clearance results were not retrieved in this session (unverified); no clinical efficacy data.",
+   "safety": "Not retrieved for this session (unverified); expected to carry class ARIA risk.",
+   "differentiation": "Aims to offer donanemab-like clearance with subcutaneous dosing, but a clinical-outcome readout is not due until 2029.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=remternetug&pageSize=10"
+  },
+  {
+   "drug": "diranersen (BIIB080)",
+   "brand": "",
+   "company": "Biogen / Ionis",
+   "ticker": "BIIB",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Antisense oligonucleotide that lowers tau (MAPT) mRNA in the central nervous system",
+   "modality": "Antisense oligonucleotide",
+   "status": "Phase 2",
+   "statusDetail": "CELIA Phase 2 (NCT05399888) primary completion Mar 2026; two-year open-label data reported 17 Nov 2026; Biogen says data support Phase 3, no design or date given; Fast Track 2025",
+   "dosing": "Intrathecal injection; CELIA doses 60 mg or 115 mg every 6 months, or 115 mg every 3 months",
+   "keyTrial": "CELIA: Phase 2, n=416, MCI due to Alzheimer's or mild dementia, 3 doses vs placebo over 18 months, primary endpoint dose response on CDR-SB at Week 76",
+   "efficacy": "60 mg every 6 months (n=60) vs placebo-originated (n=115): CDR-SB slowing 26% at Week 76 and 38% at Week 96 (1.09 points), but the Week 96 figure comes from the open-label extension where placebo patients received zero or one dose. Tau PET, CSF p-tau181 and plasma p-tau217 fell with treatment (no numbers given).",
+   "safety": "Described as generally well tolerated through two years with no new safety signals; no event rates were released.",
+   "differentiation": "Only tau-lowering drug with a clinical signal in patients, which makes it the mechanism leader, but it needs spinal injections.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/BIIB/biogen-s-diranersen-demonstrates-increasing-clinical-benefit-at-two-7sagtfmvvchn.html"
+  },
+  {
+   "drug": "ARO-MAPT",
+   "brand": "",
+   "company": "Arrowhead Pharmaceuticals, Inc.",
+   "ticker": "ARWR",
+   "tracked": true,
+   "trackedTicker": "ARWR",
+   "mechanism": "Silences MAPT (tau) expression in the central nervous system after subcutaneous dosing",
+   "modality": "siRNA",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1/2a (NCT07221344) interim healthy-volunteer data reported 14 Oct 2026; early Alzheimer's cohorts enrolling; data update guided for 2027",
+   "dosing": "Subcutaneous; healthy-volunteer cohorts received 2 to 3 doses on Days 1, 8 and 15 (or Days 1 and 15), and Day 105 data support dosing every three months or less often",
+   "keyTrial": "AROMAPT-SC-1001 (NCT07221344): placebo-controlled dose escalation, about 64 healthy volunteers and up to 48 early Alzheimer's patients planned",
+   "efficacy": "Healthy volunteers at Day 105: mean CSF total tau down 40% at 2.1 mg/kg, 69% at 6.4 mg/kg and 73% at 12.8 mg/kg (maximum 85%). No patient, tau PET or clinical data.",
+   "safety": "Mostly mild events; no serious events, deaths or discontinuations; no persistent anemia or neurobehavioral events. Most common were injection-site reactions, bruising, upper respiratory infection, back pain and headache (rates not disclosed).",
+   "differentiation": "The only subcutaneous tau-lowering drug in the clinic, against an intrathecal competitor.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-announces-aro-mapt-interim-phase-1-2a-eeg8ojadhkz6.html"
+  },
+  {
+   "drug": "obicetrapib",
+   "brand": "Ubeslo / Evlarco (LDL-C indication, EU)",
+   "company": "NewAmsterdam Pharma Company N.V.",
+   "ticker": "NAMS",
+   "tracked": true,
+   "trackedTicker": "NAMS",
+   "mechanism": "Inhibits cholesteryl ester transfer protein (CETP); proposed to improve brain cholesterol handling in ApoE4 carriers and lower tau pathology",
+   "modality": "Small molecule (oral)",
+   "status": "Phase 2",
+   "statusDetail": "SPINOZA Phase 2b first participant dosed 29 Sep 2026; primary completion Sep 2028, after the tracker window. Approved in the EU for LDL cholesterol on 21 Sep 2026 (not for Alzheimer's)",
+   "dosing": "Oral 10 mg once daily",
+   "keyTrial": "SPINOZA (NCT07794670): Phase 2b, n about 400, biomarker-positive cognitively unimpaired adults, obicetrapib vs placebo for 52 weeks, primary endpoint plasma p-tau217",
+   "efficacy": "BROADWAY pre-specified sub-analysis at 12 months (n=1,535): plasma p-tau217 rose 2.09% on obicetrapib vs 4.94% on placebo (p=0.025); ApoE4 carriers (n=367) had a 5.74-point benefit; homozygotes (n=29) had a 20.5-point benefit. No cognitive or imaging data.",
+   "safety": "No safety analysis in the Alzheimer's biomarker subset; overall BROADWAY tolerability was comparable to placebo.",
+   "differentiation": "Oral, already approved in the EU for lipids with a large safety database, but with a biomarker-only signal in Alzheimer's.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/NAMS/new-amsterdam-pharma-doses-first-participant-in-phase-2b-spinoza-wb0ju64nyqw2.html"
+  },
+  {
+   "drug": "valiltramiprosate (ALZ-801)",
+   "brand": "",
+   "company": "Alzheon",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral prodrug of tramiprosate that blocks formation of toxic amyloid-beta oligomers",
+   "modality": "Small molecule (oral)",
+   "status": "Phase 3",
+   "statusDetail": "APOLLOE4 Phase 3 missed its primary endpoint; no NDA found as of Nov 2026; confirmatory Phase 3 in ApoE4/4 MCI planned (start date not found)",
+   "dosing": "Oral 265 mg twice daily",
+   "keyTrial": "APOLLOE4 (NCT04770220): Phase 3, n=325, ApoE4/4 homozygotes with early Alzheimer's, 78 weeks, placebo-controlled",
+   "efficacy": "Missed the primary ADAS-Cog13 endpoint in the overall population; the prespecified MCI subgroup (about 39% of patients) showed a benefit, and plasma p-tau217 fell 53% vs placebo at week 78 in that subgroup (n=125).",
+   "safety": "Rates of ARIA and discontinuation were not retrieved this session (unverified); not approved anywhere.",
+   "differentiation": "Oral option aimed at the highest-risk ApoE4 homozygotes, who do worst on antibodies, but the pivotal trial failed overall.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.neurologylive.com/view/phase-3-biomarker-data-shows-valiltramiprosate-reduces-plasma-p-tau217-apoe4-4-carriers"
+  },
+  {
+   "drug": "etalanetug (E2814)",
+   "brand": "",
+   "company": "Eisai",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Antibody against the microtubule-binding region of tau to block tau seeding and spread",
+   "modality": "Monoclonal antibody (IV)",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 add-on to lecanemab (NCT06602258) primary completion 2026-12-03; DIAN-TU arm primary completion Apr 2028",
+   "dosing": "IV (schedule not retrieved)",
+   "keyTrial": "NCT06602258: Phase 2, n=105, early Alzheimer's, E2814 plus lecanemab vs lecanemab plus placebo",
+   "efficacy": "No efficacy data retrieved in this session.",
+   "safety": "No safety data retrieved in this session.",
+   "differentiation": "Tests whether adding a tau antibody to lecanemab adds benefit; it is the first approved-amyloid-plus-tau combination in a controlled trial.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=E2814&pageSize=10"
+  },
+  {
+   "drug": "mivelsiran (ALN-APP)",
+   "brand": "",
+   "company": "Alnylam / Regeneron",
+   "ticker": "ALNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "siRNA that lowers amyloid precursor protein (APP) production in the central nervous system",
+   "modality": "siRNA",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 in cerebral amyloid angiopathy (NCT06393712) primary completion Aug 2027; Phase 2 in Down syndrome-associated Alzheimer's (NCT07636811) primary completion May 2030",
+   "dosing": "Intrathecal (schedule not retrieved)",
+   "keyTrial": "NCT07636811: Phase 2, n=58, early-stage Down syndrome-associated Alzheimer's, vs placebo",
+   "efficacy": "No efficacy data retrieved in this session.",
+   "safety": "No safety data retrieved in this session.",
+   "differentiation": "Siloing the amyloid source with RNA interference is a second RNA approach to the disease, aimed at genetic and amyloid-driven populations.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=mivelsiran&pageSize=10"
+  },
+  {
+   "drug": "PRI-002",
+   "company": "Priavoid GmbH (trial sponsor PRInnovation GmbH; SPRIN-D listed as collaborator)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Oral all-D-peptide that aims to break up neurotoxic amyloid-beta oligomers.",
+   "modality": "Peptide (oral, all-D-peptide)",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 PRImus-AD (NCT06182085) completed (registry primary completion 15 Apr 2026, study completion 2 Jul 2026; no registry results posted). Company topline presented 17 Nov 2026 at CTAD: the primary efficacy endpoint (CDR-SB at Week 48) was not met. Further analyses are under way, full data are expected at 2027 meetings, and no Phase 3 or regulatory plan has been announced (a follow-on study is possible).",
+   "dosing": "Oral 300 mg or 600 mg daily per the company (press describes once daily; the registry describes 3 capsules morning and evening) for 48 to 96 weeks",
+   "keyTrial": "PRImus-AD (NCT06182085): randomized, double-blind, placebo-controlled Phase 2, n=304, ages 55 to 80 with MCI or mild dementia due to Alzheimer's, 38 sites in six European countries, 1:1:1 to 300 mg, 600 mg or placebo (per-arm n not published)",
+   "efficacy": "Primary endpoint (CDR-SB change at Week 48) not met; no Week 48 CDR-SB figure was given. Exploratory Week 72 slowing of decline vs placebo: CDR-SB 12% mITT (p=0.459) and 18.8% per protocol (p=0.266); ADAS-Cog13 26.7% mITT (p=0.102) and 35.9% per protocol (p=0.022, the only nominally significant result). Efficacy analyses pooled the two dose arms. Company topline, not peer reviewed.",
+   "safety": "Primary safety endpoint met. ARIA-E 2% (300 mg), 0% (600 mg) and 1% (placebo); ARIA-H 8%, 11.7% and 5%, reported as investigator adverse events (per-arm denominators not given). An unblinded DSMB recommended stopping close central MRI ARIA monitoring after the first 90 patients and 24 weeks. Most common events were headache, nausea and dizziness.",
+   "differentiation": "Oral and with low reported ARIA-E, but the primary endpoint was missed, the CDR-SB signal is exploratory and non-significant and numerically well below the approved antibodies, and ARIA-H was higher on drug than placebo; full MRI and biomarker analyses are pending.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.priavoid.com/2026/11/17/priavoid-announces-topline-phase-2-data-for-oral-all-d-peptide-pri-002-in-alzheimers-disease-at-ctad-2026/",
+   "_phase2Sweep": true
+  }
+ ],
+ "metrics": [
+  {
+   "name": "CDR-SB slowing vs placebo at the primary analysis (about 18 months)",
+   "unit": "%",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial comparison of a Phase 3 antibody trial each (1,736 to 1,795 patients) with a Phase 2 intrathecal study; populations, tau selection and timepoints differ (76 to 78 weeks). The diranersen figure is from one 60 mg arm (n=60), is not powered, and rose to 38% only in an open-label extension. PRI-002, added by the Phase 2 sweep, is an exploratory week 72 figure from a Phase 2 trial that missed its primary endpoint.",
+   "values": [
+    {
+     "drug": "lecanemab",
+     "value": 27,
+     "note": "Clarity AD, 18 months, -0.45 points on CDR-SB"
+    },
+    {
+     "drug": "donanemab",
+     "value": 29,
+     "note": "TRAILBLAZER-ALZ 2, 76 weeks, -0.70 points; Study 1 regimen"
+    },
+    {
+     "drug": "diranersen (BIIB080)",
+     "value": 26,
+     "note": "CELIA Phase 2, Week 76, 60 mg every 6 months, placebo-controlled period"
+    },
+    {
+     "drug": "PRI-002",
+     "value": 12,
+     "note": "PRImus-AD Phase 2, n=304, exploratory week 72 result (primary week 48 endpoint missed), p=0.459, company topline",
+     "_phase2Sweep": true
+    }
+   ]
+  },
+  {
+   "name": "ARIA-E (edema or effusion) incidence on drug",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Antibody trials differ in dosing regimen, MRI schedule and ApoE4 mix; trontinemab is a small open-label Phase 1b/2 study and the figure combines ARIA-E and ARIA-H; donanemab's recommended titration cut ARIA-E to 16.2% in a smaller study.",
+   "values": [
+    {
+     "drug": "lecanemab",
+     "value": 12.6,
+     "note": "Clarity AD, 18 months (label: 13%)"
+    },
+    {
+     "drug": "donanemab",
+     "value": 24,
+     "note": "TRAILBLAZER-ALZ 2, 76 weeks, original dosing regimen"
+    },
+    {
+     "drug": "trontinemab",
+     "value": 4.1,
+     "note": "Brainshuttle AD Phase 1b/2, 3.6 mg/kg, ARIA-E and ARIA-H combined; open label, small n"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "ARWR",
+   "assetId": "aro-mapt-alzheimers-tauopathies",
+   "drug": "ARO-MAPT",
+   "verdict": "Too early to call",
+   "summary": "ARO-MAPT cuts CSF tau by up to 73% in healthy volunteers with subcutaneous dosing, which shows target engagement but nothing about benefit in patients. Diranersen already has two-year patient data, so ARO-MAPT is at least two years behind on evidence.",
+   "efficacyVs": "No patient, tau PET or clinical data exist. Diranersen showed 26% CDR-SB slowing at Week 76 in a randomized Phase 2 (38% at Week 96 in an open-label extension), and the approved antibodies show 27% to 29% slowing.",
+   "safetyVs": "No serious events in healthy volunteers, but chronic tau lowering is untested; diranersen reports no new safety signals through two years and the antibodies carry ARIA boxed warnings.",
+   "convenienceVs": "Subcutaneous dosing every three months or less would beat intrathecal diranersen (every 3 to 6 months) and IV antibodies every 2 to 4 weeks, and needs no MRI monitoring for ARIA.",
+   "timingAndCommercial": "Phase 1/2a data update with patient cohorts is guided for 2027 and primary completion is Jun 2027; a Phase 3 is years away. Rights are wholly owned, so launch economics are not shared, but Biogen/Ionis lead on tau, and Leqembi and Kisunla (about $1.6 billion annualised) set the commercial base.",
+   "whatWouldChangeView": "A dose-dependent fall in tau PET or CSF p-tau in early Alzheimer's patients with clean safety would move it to Differentiated; any anemia, neurobehavioral signal or weak patient knockdown would move it to Behind."
+  },
+  {
+   "ticker": "NAMS",
+   "assetId": "obicetrapib-preclinical-alzheimers",
+   "drug": "obicetrapib",
+   "verdict": "Too early to call",
+   "summary": "The only evidence is a pre-specified blood p-tau217 sub-analysis in a cardiovascular trial: a 2.9-point smaller rise than placebo, concentrated in ApoE4 carriers. SPINOZA (n about 400, 52 weeks) is the first dedicated test and does not complete until Sep 2028.",
+   "efficacyVs": "There are no cognitive, amyloid or tau imaging data; lecanemab and donanemab slow CDR-SB by 27% to 29% in symptomatic patients, and both are in preclinical prevention trials (donanemab TRAILBLAZER-ALZ 3 primary completion Nov 2027, lecanemab AHEAD 3-45 Dec 2028).",
+   "safetyVs": "Obicetrapib has a large lipid safety database with tolerability similar to placebo, versus ARIA boxed warnings on the antibodies; no safety analysis was done in the Alzheimer's subset.",
+   "convenienceVs": "A once-daily oral tablet with no MRI monitoring is far easier than IV antibodies, and valiltramiprosate is the only other oral agent in the field.",
+   "timingAndCommercial": "The drug was approved in the EU for LDL cholesterol on 21 Sep 2026, so the Alzheimer's use would be a label expansion; Alzheimer's readout falls after the tracker window and Menarini's European rights over this use are unverified. The Alzheimer's opportunity depends on a biomarker surrogate that regulators have not accepted for prevention.",
+   "whatWouldChangeView": "A SPINOZA p-tau217 drop that holds up in ApoE4 carriers with a favorable PACC5 trend would lift it to Differentiated; a null p-tau217 result would remove the Alzheimer's thesis."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-03",
+   "dateLabel": "Dec 2026 (registry primary completion)",
+   "company": "Eisai",
+   "drug": "etalanetug (E2814) plus lecanemab",
+   "event": "Phase 2 add-on trial (NCT06602258, n=105) reaches primary completion; data likely follow in 2027",
+   "whyItMatters": "First controlled test of a tau antibody on top of an anti-amyloid drug, which would set the bar for tau-directed combinations that ARO-MAPT would join."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "H1 2027 (estimate, no company guidance)",
+   "company": "Biogen / Ionis",
+   "drug": "diranersen (BIIB080)",
+   "event": "Phase 3 design and start expected after the Nov 2026 CELIA two-year data; no date was given",
+   "whyItMatters": "A Phase 3 start would confirm the tau-lowering mechanism and set the efficacy and dosing benchmark that ARO-MAPT must beat."
+  },
+  {
+   "date": "2027-07-31",
+   "dateLabel": "Jul 2027 (registry primary completion)",
+   "company": "Roche",
+   "drug": "trontinemab",
+   "event": "Brainshuttle AD Phase 1b/2 (NCT04639050) primary completion per ClinicalTrials.gov; another source listed June 2030, so the date is uncertain",
+   "whyItMatters": "Larger safety and amyloid-clearance dataset for the antibody most likely to reset the amyloid benchmark."
+  },
+  {
+   "date": "2027-08-09",
+   "dateLabel": "Aug 2027 (registry primary completion)",
+   "company": "Alnylam / Regeneron",
+   "drug": "mivelsiran",
+   "event": "Phase 2 in cerebral amyloid angiopathy (NCT06393712, n=210) reaches primary completion",
+   "whyItMatters": "First placebo-controlled signal for an RNA-interference drug against amyloid in the brain, relevant read-across for ARO-MAPT's siRNA delivery."
+  },
+  {
+   "date": "2027-11-30",
+   "dateLabel": "Nov 2027 (registry primary completion)",
+   "company": "Eli Lilly",
+   "drug": "donanemab (TRAILBLAZER-ALZ 3)",
+   "event": "Preclinical Alzheimer's prevention trial (NCT05026866, n=2,996) reaches primary completion",
+   "whyItMatters": "First amyloid-antibody prevention readout; a positive result would set the standard that obicetrapib's SPINOZA would be judged against."
+  },
+  {
+   "date": "2028-02-16",
+   "dateLabel": "Feb 2028 (registry primary completion)",
+   "company": "Roche",
+   "drug": "trontinemab (TRONTIER 1 and 2)",
+   "event": "Both Phase 3 trials (n=1,101 and 1,060, CDR-SB at Week 72) reach primary completion; topline likely follows after this date",
+   "whyItMatters": "A better efficacy or ARIA profile than Leqembi and Kisunla would reset the antibody benchmark and shift payer and prescriber attention from tau drugs."
+  },
+  {
+   "date": "2028-04-30",
+   "dateLabel": "Apr 2028 (registry primary completion)",
+   "company": "Washington University (DIAN-TU) with Eisai",
+   "drug": "E2814 and lecanemab",
+   "event": "DIAN-TU trials in dominantly inherited Alzheimer's (NCT05269394, n=197; NCT01760005, n=490) reach primary completion",
+   "whyItMatters": "Controlled data on anti-tau and anti-amyloid treatment in the earliest, genetically defined disease."
+  },
+  {
+   "date": "2028-05-31",
+   "dateLabel": "May 2028 (registry primary completion)",
+   "company": "Eli Lilly",
+   "drug": "donanemab (TRAILBLAZER-ALZ 5)",
+   "event": "Early symptomatic Alzheimer's trial (NCT05508789, n=1,500) reaches primary completion",
+   "whyItMatters": "Adds Asia-weighted efficacy and safety data that could widen Kisunla's label and uptake."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Arrowhead press release: interim Phase 1/2a ARO-MAPT data (via Stock Titan)",
+   "date": "2026.10.14",
+   "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-announces-aro-mapt-interim-phase-1-2a-eeg8ojadhkz6.html"
+  },
+  {
+   "name": "NewAmsterdam Pharma: first participant dosed in SPINOZA (via Stock Titan)",
+   "date": "2026.09.29",
+   "url": "https://www.stocktitan.net/news/NAMS/new-amsterdam-pharma-doses-first-participant-in-phase-2b-spinoza-wb0ju64nyqw2.html"
+  },
+  {
+   "name": "NewAmsterdam Pharma and Menarini: European Commission approval of obicetrapib (via Stock Titan)",
+   "date": "2026.09.21",
+   "url": "https://www.stocktitan.net/news/NAMS/new-amsterdam-pharma-and-menarini-group-receive-european-commission-ryoxb7p4b26o.html"
+  },
+  {
+   "name": "Biogen: diranersen two-year CELIA results (via Stock Titan)",
+   "date": "2026.11.17",
+   "url": "https://www.stocktitan.net/news/BIIB/biogen-s-diranersen-demonstrates-increasing-clinical-benefit-at-two-7sagtfmvvchn.html"
+  },
+  {
+   "name": "Eisai/Biogen: five-year lecanemab Clarity AD extension data (via Stock Titan)",
+   "date": "2026.11.16",
+   "url": "https://www.stocktitan.net/news/BIIB/new-five-year-lecanemab-data-from-clarity-ad-study-long-term-oxft2j0u92jq.html"
+  },
+  {
+   "name": "Eisai/Biogen: three-year real-world LEADER data (via Stock Titan)",
+   "date": "2026.11.18",
+   "url": "https://www.stocktitan.net/news/BIIB/new-three-year-real-world-leqembi-data-presented-at-ctad-l03c7ja4rm5j.html"
+  },
+  {
+   "name": "Leqembi / Leqembi Iqlik prescribing information (DailyMed)",
+   "date": "2026.07.21",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975"
+  },
+  {
+   "name": "Kisunla prescribing information (DailyMed)",
+   "date": "2026.01.02",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa"
+  },
+  {
+   "name": "van Dyck et al., Lecanemab in Early Alzheimer's Disease, NEJM (Clarity AD)",
+   "date": "2023.01.05",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36449413/"
+  },
+  {
+   "name": "Sims et al., Donanemab in Early Symptomatic Alzheimer Disease, JAMA (TRAILBLAZER-ALZ 2)",
+   "date": "2023.07.17",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37459141/"
+  },
+  {
+   "name": "Reuters via KFGO: Biogen Q3 2026 results, Leqembi global sales about $202 million",
+   "date": "2026.10.28",
+   "url": "https://kfgo.com/?p=1368799"
+  },
+  {
+   "name": "Lilly Q3 2026 financial results (Kisunla revenue as returned by search; direct page returned 403)",
+   "date": "2026.10.29",
+   "url": "https://investor.lilly.com/node/55191"
+  },
+  {
+   "name": "ClinicalTrials.gov API: trontinemab studies",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=trontinemab&pageSize=10"
+  },
+  {
+   "name": "ClinicalTrials.gov API: remternetug studies",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=remternetug&pageSize=10"
+  },
+  {
+   "name": "ClinicalTrials.gov API: Phase 3 Alzheimer's studies recruiting or active",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Alzheimer+Disease&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov API: tau and APP RNA and antibody studies (BIIB080, E2814, mivelsiran)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=BIIB080+OR+diranersen+OR+E2814+OR+etalanetug+OR+mivelsiran&pageSize=15"
+  },
+  {
+   "name": "Wikipedia: Trontinemab (revision of 9 Sep 2026)",
+   "date": "2026.09.09",
+   "url": "https://en.wikipedia.org/wiki/Trontinemab"
+  },
+  {
+   "name": "Roche media release: CTAD 2026 trontinemab presentations",
+   "date": "2026.11.10",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-11-10"
+  },
+  {
+   "name": "NeurologyLive: valiltramiprosate Phase 3 plasma p-tau217 data",
+   "date": "2026.07.13",
+   "url": "https://www.neurologylive.com/view/phase-3-biomarker-data-shows-valiltramiprosate-reduces-plasma-p-tau217-apoe4-4-carriers"
+  },
+  {
+   "name": "Cummings et al., oral semaglutide in early Alzheimer's (EVOKE and EVOKE+), Lancet",
+   "date": "2026.01.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41865758/"
+  },
+  {
+   "name": "Cochrane review: anti-amyloid antibodies in MCI or mild dementia due to Alzheimer's",
+   "date": "2026.04.16",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41985900/"
+  },
+  {
+   "name": "Priavoid press release: PRI-002 topline Phase 2 data at CTAD 2026",
+   "date": "2026.11.17",
+   "url": "https://www.priavoid.com/2026/11/17/priavoid-announces-topline-phase-2-data-for-oral-all-d-peptide-pri-002-in-alzheimers-disease-at-ctad-2026/"
+  },
+  {
+   "name": "MedPath: Priavoid PRI-002 misses Phase 2 endpoint",
+   "date": "2026.11.17",
+   "url": "https://trial.medpath.com/news/priavoid-s-pri-002-misses-phase-2-endpoint-in-alzheimer-s-study"
+  },
+  {
+   "name": "MedicalDaily: PRI-002 Phase 2 results",
+   "date": "2026.11.19",
+   "url": "https://www.medicaldaily.com/pri-002-alzheimers-phase-2-trial-results-481412"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06182085 (PRImus-AD)",
+   "date": "2026.07.10",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06182085"
+  },
+  {
+   "name": "PubMed: bepranemab Phase 2 (Lancet Neurol)",
+   "date": "2026.11.10",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43008775&rettype=abstract&retmode=text"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04867616 (bepranemab)",
+   "date": "2026.07.24",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04867616"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05318976 (XPro1595 MINDFuL results)",
+   "date": "2026.06.29",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05318976"
+  },
+  {
+   "name": "Stock Titan: Acumen ALTITUDE-AD topline (sabirnetug)",
+   "date": "2026.10.30",
+   "url": "https://www.stocktitan.net/news/ABOS/acumen-pharmaceuticals-announces-topline-results-from-phase-2-gvebufkl5zh4.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06335173 (ALTITUDE-AD)",
+   "date": "2026.11.12",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06335173"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05463731 (remternetug TRAILRUNNER-ALZ 1)",
+   "date": "2026.05.22",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05463731"
+  }
+ ],
+ "researchNotes": "No tracked-drug figure was contradicted by a primary source. Sales are annualised from Q3 2026 (Leqembi about $202 million from Reuters, Kisunla $193 million from a search snippet of Lilly's release because the page returned 403), not full-year figures; Leqembi is in-market sales booked by Eisai. Not verified: US prevalence for 2026, remternetug TRAILRUNNER-ALZ 1 results and safety, valiltramiprosate safety, etalanetug and mivelsiran data and dosing, the trontinemab TRONTIER dosing (taken from a Wikipedia summary), and the Biogen Phase 3 timing (estimate only). The Brainshuttle AD primary completion conflicts between ClinicalTrials.gov (Jul 2027) and a search snippet (Jun 2030). The 38% diranersen slowing is an open-label comparison against placebo-originated patients who got zero or one dose, and the cross-trial CDR-SB comparisons in the metrics are not like-for-like. Left out: oral semaglutide (EVOKE and EVOKE+ showed no clinical benefit in the 2026 Lancet paper; marketed for diabetes so sales are not split), blarcamesine, buntanetap, AR1001 (Phase 3, primary completion Jun 2026, results not found), gantenerumab (discontinued; parent of trontinemab), KarXT and other symptom drugs. AHEAD 3-45 (lecanemab prevention, Dec 2028) falls outside the catalyst window. The trackedAssessments verdicts reflect cross-trial reading only.",
+ "standardOfCare_unused": "",
+ "_verified": false,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [
+   "PRI-002"
+  ],
+  "valuesAdded": [
+   {
+    "drug": "PRI-002",
+    "metric": "CDR-SB slowing vs placebo at the primary analysis (about 18 months)",
+    "value": 12,
+    "detail": "PRImus-AD (NCT06182085), Phase 2, n=304 (300 mg, 600 mg, placebo; dose arms pooled). Not the primary analysis: the primary Week 48 CDR-SB endpoint was missed and no Week 48 percentage was reported, so this is the exploratory Week 72 (about 16.6 months) mITT result, percent slowing of decline vs placebo, p=0.459 (not significant); the per-protocol figure was 18.8% (p=0.266). Timepoint, dose (pooled 300 mg and 600 mg), population and trial size differ from the Phase 3 antibody trials. Company topline, not peer reviewed; confirmed in the Priavoid press release of 17 Nov 2026 and in MedPath and MedicalDaily coverage.",
+    "sourceUrl": "https://www.priavoid.com/2026/11/17/priavoid-announces-topline-phase-2-data-for-oral-all-d-peptide-pri-002-in-alzheimers-disease-at-ctad-2026/"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "bepranemab (UCB0107)",
+    "company": "UCB",
+    "stage": "Phase 2 completed (NCT04867616, n=466)",
+    "why": "Lancet Neurology online 10 Nov 2026: primary endpoint (CDR-SB change at Week 80) not met; LS mean change 2.15 at 90 mg/kg, 1.85 at 45 mg/kg and 1.81 on placebo (differences 0.34, p=0.12, and 0.04, p=0.87, both numerically worse than placebo). Only raw CDR-SB differences were reported, no percent slowing and no benefit to file; ARIA rates not reported in the abstract."
+   },
+   {
+    "drug": "XPro1595 (pegipanermin)",
+    "company": "INmune Bio",
+    "stage": "Phase 2 completed (MINDFuL, NCT05318976, n=207)",
+    "why": "Registry-posted results show only 24-week CDR-SB LS mean change 0.21 on XPro1595 1.0 mg/kg weekly subcutaneous vs 0.33 on placebo; CDR-SB was a secondary endpoint, the timepoint is short, and no percent slowing was reported (not converted). The primary EMACC endpoint showed no meaningful difference (0.05 vs 0.07 z-score). No ARIA data."
+   },
+   {
+    "drug": "remternetug",
+    "company": "Eli Lilly",
+    "stage": "Phase 3 TRAILRUNNER-ALZ 1 (NCT05463731, n=1,667) completed",
+    "why": "ClinicalTrials.gov has no posted results; the primary endpoint is amyloid plaque clearance at Week 52, and no CDR-SB or ARIA-E number was found."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "sabirnetug (ACU193)",
+    "why": "Program discontinued: Acumen announced on 30 Oct 2026 that ALTITUDE-AD (Phase 2, NCT06335173, n=542) missed its primary endpoint and it plans to cease development. The draft also misstated the endpoint: the primary was iADRS at 18 months, with CDR-SB a non-significant key secondary, so there is no usable CDR-SB slowing figure."
+   },
+   {
+    "drug": "PRI-002",
+    "why": "Left out on review (ARIA-E (edema or effusion) incidence on drug): Close MRI monitoring was stopped after the first 90 patients, so the ARIA rate is not like-for-like with the antibody trials, which scan on a schedule."
+   }
+  ],
+  "notes": "Second-analyst check, 27 Nov 2026, no web searches used. PRI-002 values were re-confirmed against the Priavoid press release (primary source), MedPath, MedicalDaily and the registry record: 12% CDR-SB slowing (mITT, Week 72, exploratory, p=0.459) and ARIA-E 2% (300 mg arm). The CDR-SB value is NOT the primary analysis (Week 48 was missed) and is not statistically significant; Week 72 is about 16.6 months vs lecanemab's 18 months, and the dose arms are pooled. The 12% is well below the 15% band around lecanemab's 27% and would not be flagged. The ARIA-E value is an investigator-reported adverse event rate after central MRI monitoring was stopped early, so it likely under-counts versus the antibody trials. Removed from the draft because not confirmed in any opened source: the claims that PRI-002 'breaks oligomers into non-toxic monomers' and 'avoids immune-mediated ARIA', 'funded by SPRIND' (registry lists SPRIN-D as collaborator), an earlier blinded interim 2.2% ARIA-E, and a ClinicalTrials Arena cross-check; bepranemab's Genentech partnership was not verifiable and the registry lists UCB alone. Sabirnetug was moved to dropped: the ALTITUDE-AD primary endpoint was iADRS, not CDR-SB, and Acumen is ceasing development. No newMetric was proposed. Not covered: ARIA-E for diranersen, etalanetug and mivelsiran (none reported), and other Phase 2 programs not re-screened."
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "id": "alzheimers-disease",
+ "drugToBeat": {
+  "drug": "lecanemab (Leqembi)",
+  "company": "Eisai / Biogen",
+  "why": "Largest in-market sales of the two approved antibodies (about $202 million in Q3 2026), the only home-use subcutaneous option and the longest follow-up (5-year open-label extension), with a lower ARIA rate than donanemab."
+ },
+ "incumbentFlaw": "Lecanemab slows CDR-SB decline by only 27% (-0.45 points over 18 months), and it carries a boxed ARIA warning (ARIA-E 13%, ARIA-H 14%) with MRI at baseline and at months 1, 2, 3 and 6. ApoE4 homozygotes had any ARIA in 45% vs 22% on placebo, and dosing is IV every 2 weeks or a weekly injection.",
+ "scores": [
+  {
+   "drug": "lecanemab",
+   "company": "Eisai / Biogen",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "Clarity AD (n=1,795): CDR-SB -0.45 (27% slowing), ARIA-E 13%; subcutaneous home dosing approved but weekly, with MRI monitoring."
+  },
+  {
+   "drug": "donanemab",
+   "company": "Eli Lilly",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "TRAILBLAZER-ALZ 2 (n=1,736): CDR-SB -0.70 (29% slowing), ARIA-E 24% on the original regimen (16.2% with slower titration in a smaller study); IV every 4 weeks and can stop once plaque clears."
+  },
+  {
+   "drug": "trontinemab",
+   "company": "Roche",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "Open-label Phase 1b/2 shows 107 centiloid fall and ARIA-E plus ARIA-H of 4.1%; efficacy score reflects amyloid clearance only, since Phase 3 (TRONTIER 1 and 2) has no clinical data yet."
+  },
+  {
+   "drug": "diranersen (BIIB080)",
+   "company": "Biogen / Ionis",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 3,
+   "note": "Randomized Phase 2 CELIA (n=416): 26% CDR-SB slowing at Week 76 on 60 mg every 6 months (38% at Week 96, open-label); intrathecal dosing; no ARIA mechanism but no event rates released."
+  },
+  {
+   "drug": "ARO-MAPT",
+   "company": "Arrowhead",
+   "tracked": true,
+   "efficacy": 1,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 1,
+   "note": "Healthy-volunteer Phase 1/2a only: CSF total tau down 40% to 73% at Day 105; no serious events, subcutaneous dosing every 3 months or less; no patient data."
+  },
+  {
+   "drug": "obicetrapib",
+   "company": "NewAmsterdam Pharma",
+   "tracked": true,
+   "efficacy": 1,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 2,
+   "note": "Only a pre-specified blood p-tau217 sub-analysis in a cardiovascular trial (n=1,535; 2.09% vs 4.94% rise); oral once daily with a large lipid safety database, but no Alzheimer's safety or clinical data."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "TRAILBLAZER-ALZ 4 (NCT05108922)",
+   "comparison": "Donanemab vs aducanumab, early symptomatic Alzheimer's, randomized open-label, n=148",
+   "status": "Completed",
+   "readout": "Primary completion 2022-09-09; results posted 2023-11-02",
+   "result": "Complete amyloid clearance on PET at 6 months: 37.9% on donanemab vs 1.6% on aducanumab (odds ratio 29.26, 95% CI 5.30 to 100.0, p<0.001). Amyloid-clearance endpoint only; no clinical endpoint, and ARIA rates were not retrieved (unverified).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05108922"
+  },
+  {
+   "trial": "NCT06996730 (Lilly, PSEN1 E280A carriers)",
+   "comparison": "Donanemab vs RG6289 (oral daily tablet, class not described in the record) vs the combination, autosomal-dominant Alzheimer's, n=240 planned",
+   "status": "Recruiting (started 2026-07-08)",
+   "readout": "Primary completion estimated 2030-06-01",
+   "result": "Not yet reported. Primary endpoint is amyloid centiloid on PET, not a clinical endpoint, so it will not settle best in class.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06996730"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "ARWR",
+   "assetId": "aro-mapt-alzheimers-tauopathies",
+   "drug": "ARO-MAPT",
+   "status": "Too early to tell",
+   "evidenceGrade": "Mechanism only",
+   "edge": "Subcutaneous dosing every 3 months or less with no ARIA or MRI monitoring, against intrathecal diranersen (every 3 to 6 months) and IV antibodies; CSF total tau fell 40% to 73% at Day 105 in healthy volunteers.",
+   "against": "lecanemab (drug to beat); in the tau-lowering niche, diranersen",
+   "proofEvent": "Phase 1/2a (NCT07221344) update with early Alzheimer's patient cohorts showing dose-dependent CSF tau, p-tau or tau PET falls with clean safety; any clinical benefit would need a later Phase 3.",
+   "proofDate": "2027-06-30",
+   "proofDateLabel": "2027 (company-guided update; registry primary completion Jun 2027)",
+   "whatWouldDisprove": "Weak tau knockdown in patients, anemia or neurobehavioral events, or tau PET showing no change, or a diranersen Phase 3 that fails on CDR-SB."
+  },
+  {
+   "ticker": "NAMS",
+   "assetId": "obicetrapib-preclinical-alzheimers",
+   "drug": "obicetrapib",
+   "status": "Too early to tell",
+   "evidenceGrade": "Mechanism only",
+   "edge": "Oral 10 mg once daily with a large safety database and no MRI monitoring; BROADWAY blood p-tau217 rose 2.09% vs 4.94% on placebo (p=0.025), with a 5.74-point benefit in ApoE4 carriers (n=367).",
+   "against": "lecanemab and donanemab, which are also in preclinical prevention trials (no prevention result yet)",
+   "proofEvent": "SPINOZA Phase 2b (NCT07794670, n about 400, 52 weeks): change in plasma p-tau217, with PACC5 cognition secondary.",
+   "proofDate": "2028-09-30",
+   "proofDateLabel": "Sep 2028 (registry primary completion)",
+   "whatWouldDisprove": "No p-tau217 difference vs placebo at Week 52, or an effect confined to a handful of ApoE4 homozygotes with no cognitive trend."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "donanemab (Kisunla)",
+   "company": "Eli Lilly",
+   "why": "Largest CDR-SB effect of the approved drugs (-0.70, 29% slowing), finite dosing and a 37.9% vs 1.6% amyloid-clearance win over aducanumab, but ARIA-E of 24% on the original regimen and an ARIA NMA ranking it highest."
+  },
+  {
+   "drug": "trontinemab",
+   "company": "Roche",
+   "why": "Brain-shuttle antibody with ARIA-E plus ARIA-H of 4.1% and a 107 centiloid fall in a small open-label study; TRONTIER 1 and 2 (n=1,101 and 1,060, CDR-SB at Week 72) complete Feb 2028 and could reset the class."
+  },
+  {
+   "drug": "diranersen (BIIB080)",
+   "company": "Biogen / Ionis",
+   "why": "Only tau-lowering drug with randomized patient data: 26% CDR-SB slowing at Week 76 (n=60 on the 60 mg arm), 38% at Week 96 open-label; intrathecal, and no Phase 3 is registered yet."
+  },
+  {
+   "drug": "remternetug",
+   "company": "Eli Lilly",
+   "why": "Donanemab-like antibody with subcutaneous or IV dosing; TRAILRUNNER-ALZ 3 (n=1,400) completes Apr 2029, and TRAILRUNNER-ALZ 1 results were not retrieved (unverified)."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov: TRAILBLAZER-ALZ 4, donanemab vs aducanumab (NCT05108922)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05108922"
+  },
+  {
+   "name": "ClinicalTrials.gov: donanemab, RG6289 or combination in PSEN1 E280A carriers (NCT06996730)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06996730"
+  },
+  {
+   "name": "ClinicalTrials.gov: trontinemab studies (placebo-controlled, no active comparator)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=trontinemab&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov: remternetug studies (no active comparator naming another antibody)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=remternetug&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov: ARO-MAPT and obicetrapib Alzheimer's studies (placebo only)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=BIIB080+OR+diranersen+OR+ARO-MAPT+OR+obicetrapib&query.cond=Alzheimer&pageSize=30"
+  },
+  {
+   "name": "Network meta-analysis of immunotherapies in Alzheimer's, Clin Med 2025 (PMID 40473116)",
+   "date": "2025",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40473116/"
+  },
+  {
+   "name": "Network meta-analysis of ARIA with anti-amyloid antibodies, 2026 (PMID 42434897)",
+   "date": "2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42434897/"
+  },
+  {
+   "name": "Network meta-analysis of symptomatic and disease-modifying therapy, 2025 (PMID 41322352)",
+   "date": "2025",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41322352/"
+  },
+  {
+   "name": "Biogen: diranersen two-year CELIA results (via Stock Titan)",
+   "date": "2026-11-17",
+   "url": "https://www.stocktitan.net/news/BIIB/biogen-s-diranersen-demonstrates-increasing-clinical-benefit-at-two-7sagtfmvvchn.html"
+  },
+  {
+   "name": "Arrowhead: ARO-MAPT interim Phase 1/2a data (via Stock Titan)",
+   "date": "2026-10-14",
+   "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-announces-aro-mapt-interim-phase-1-2a-eeg8ojadhkz6.html"
+  },
+  {
+   "name": "NewAmsterdam Pharma: SPINOZA first participant dosed (via Stock Titan)",
+   "date": "2026-09-29",
+   "url": "https://www.stocktitan.net/news/NAMS/new-amsterdam-pharma-doses-first-participant-in-phase-2b-spinoza-wb0ju64nyqw2.html"
+  },
+  {
+   "name": "Leqembi prescribing information (DailyMed)",
+   "date": "2026-07-21",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975"
+  },
+  {
+   "name": "Kisunla prescribing information (DailyMed)",
+   "date": "2026-01-02",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa"
+  }
+ ],
+ "notes": "No head-to-head trial of lecanemab vs donanemab exists on the registry (checked via ClinicalTrials.gov, 2026-11-26); the only completed active-comparator trial in the class is TRAILBLAZER-ALZ 4 (donanemab vs aducanumab, amyloid clearance only). Lecanemab is named drug to beat on sales share, follow-up length and ARIA rate; donanemab has the larger cross-trial CDR-SB effect, so this choice is a judgment call. Cross-trial CDR-SB comparisons (27% vs 29%) use different populations and timepoints (18 months vs 76 weeks, tau selection in donanemab). Network meta-analyses disagree: the Clin Med 2025 NMA gave donanemab a CDR-SB P-score of 0.88 vs 0.77 for lecanemab, while another 2025 NMA called donanemab less effective than lecanemab (abstract-level only, no effect sizes retrieved); a 2026 ARIA NMA ranked donanemab highest for ARIA-E. Lecanemab-plus-E2814 (NCT06602258) is an add-on test, not a head-to-head. Neither tracked drug has a patient-level efficacy result, so both are scored too early to tell. Score of 1 on ARO-MAPT and obicetrapib efficacy means no clinical data, not proven weak. Trontinemab efficacy score of 3 reflects amyloid clearance only. Not verified: ARIA rates in TRAILBLAZER-ALZ 4, RG6289 mechanism, remternetug TRAILRUNNER-ALZ 1 results, and the diranersen Phase 3 design or date.",
+ "_challenged": false,
+ "_changes": []
+}

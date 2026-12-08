@@ -1,0 +1,869 @@
+{
+ "ticker": "HCM",
+ "name": "HUTCHMED (China) Limited",
+ "exchange": "Nasdaq (ADS, 5 ordinary shares each); also listed on HKEX (13) and AIM (HCM) per the 2026-11-27 press release boilerplate",
+ "hq": "Hong Kong and Shanghai, China (Cayman Islands holding company)",
+ "website": "https://www.hutch-med.com",
+ "status": "independent",
+ "statusNote": "No takeover bid, merger or tender offer in the SEC EDGAR 6-K list through 2026-11-27 or the stocktitan and finviz headline lists. CK Hutchison is the ultimate parent of the largest shareholder (20-F); the colleague's 38.1% stake figure was not found in the parts of the 20-F I could open and is unverified. Management says partnership talks are under way for pipeline assets, none named.",
+ "profile": "commercial_stage",
+ "oneLiner": "China-based oncology and immunology company that earns royalties and supply revenue on fruquintinib (Takeda ex-China, Eli Lilly in China) and savolitinib (AstraZeneca), sells surufatinib and newly approved drugs in China, and holds about $1.5bn of cash and investments.",
+ "whyOnList": "Cash less debt is about $1.39bn, 59% of the $2.35bn market cap, so the market pays about $0.96bn for $549m of last-twelve-month revenue and six marketed or newly approved drugs. Next 18 months: FDA acceptance and decision on savolitinib plus osimertinib (SAFFRON), China first-line approval (SANOVO), first Syvik (sovleplenib) and Atled sales, Japan and EU decisions, and a capital allocation signal at the 8 Dec 2026 Corporate Day. Screens cheap on net cash, but corrected model value is only about 8% above the price.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Immunology",
+  "Hematology"
+ ],
+ "market": {
+  "price": 13.49,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 2353.6,
+  "sharesBasicM": 174.47,
+  "sharesDilutedM": 175.9,
+  "sharesNote": "ADS equivalents (1 ADS = 5 ordinary shares). 872,335,120 ordinary shares issued at 2026-06-30 (H1 2026 6-K balance sheet) / 5 = 174.47M ADS; finviz shows 174.47M. The count includes roughly 6.5M ordinary shares (about 1.3M ADS) held in trust (weighted basic was 865.8M ordinary shares). HUTCHMED is a foreign private issuer and files 6-K and 20-F, not 10-Q. Diluted adds 1.42M ADS (7.1M ordinary), the gap between H1 2026 weighted diluted (872.9M) and basic (865.8M) ordinary shares; this may overlap slightly with trust shares. No convertibles or pre-funded warrants. Cash is the 2026-06-30 balance of $1,374.8M (cash $106.6M plus short-term investments $1,268.3M) plus the $110M GSK upfront (license closed per 6-K of 2026-10-21; the release says payment is expected shortly, receipt not confirmed). H2 2026 operating cash flow, Chinese withholding tax and any cash held in the 51%-owned distribution joint venture are not adjusted.",
+  "cashUSDm": 1484.8,
+  "cashDate": "2026-06-30",
+  "debtUSDm": 94.5,
+  "debtNote": "Bank borrowings at 2026-06-30: $94.5M ($22.4M due within one year). No convertible notes. $43.0M of bank facilities unutilised. Separate contingent item: profit guarantee on the Shanghai Hutchison Pharmaceuticals sale, payments capped at about $95M (20-F), not counted as debt.",
+  "quarterlyOpexUSDm": 138.7,
+  "runwayGuidance": "No runway figure given. H1 2026 release: plans to use 'strong cash resources' to accelerate antibody-targeted therapy conjugate (ATTC) development and explore investment opportunities; operating cash flow was +$12.2M in H1 2026. Quarterly opex is H1 2026 total operating expenses ($277.5M: cost of revenue $152.2M, R&D $78.8M, selling and administrative $46.5M) divided by 2; R&D plus selling and administrative alone was $62.7M a quarter.",
+  "ltmRevenueUSDm": 549.1,
+  "consensusPriceTargetUSD": 21.14,
+  "analystRatingSummary": "12 analysts: 10 Strong Buy, 1 Buy, 1 Hold, 0 Sell; mean target $21.14, median $19.50, range $13.60 to $33.27 (stockanalysis.com forecast page, updated 2026-10-26, viewed Nov 2026; finviz shows $21.12)"
+ },
+ "otherAssetsUSDm": 108,
+ "otherAssetsNote": "About $68M for the retained 5% of Shanghai Hutchison Pharmaceuticals (45% sold for about $608.5M in April 2025, so 5% is about $68M at the deal price), plus about $40M for HMPL-A830 milestones and royalties from GSK (up to $1.185bn of milestones, tiered royalties, Phase 1 not yet started; about 6% chance of reaching the milestones, discounted for timing; analyst estimate cut from the draft's $70M). The $110M upfront is in cash, not here. Not valued: the 50.9%-owned distribution business ($263.0M Other Ventures revenue in FY2025; profit not disclosed separately), stakes in ImageneBio (about 2% fully diluted) and Miragene (about 9%), and up to $730M of Takeda milestones (some already received; remainder undisclosed).",
+ "thesis": {
+  "bull": [
+   "Cash less debt of about $1.39bn ($7.9 per ADS) is 59% of the price, and operating cash flow was positive in H1 2026 (+$12.2M).",
+   "SAFFRON (PFS hazard ratio 0.55, OS hazard ratio 0.68 versus chemotherapy, NEJM) supports FDA, EU and Japan approval of savolitinib plus osimertinib from 2027, with AstraZeneca carrying launch cost; first-line SANOVO adds a China filing (PFS 24.9 vs 13.8 months, OS hazard ratio 0.48).",
+   "Sovleplenib (Syvik) was approved in China for ITP and wAIHA on 2026-11-19 with full global rights and two US orphan designations, which could draw an ex-China partner.",
+   "GSK paid $110M upfront for HMPL-A830 before first human dosing, validating the ATTC platform, with up to $1.185bn of milestones.",
+   "Fruzaqla in-market sales grew 14% in H1 2026 to $185.4M ($371M annualised), and China reimbursement widens on 2027-01-01 for Elunate (renal cell cancer) and Orpathys (post-TKI)."
+  ],
+  "bear": [
+   "Most value sits in partner-run streams where HUTCHMED earns a royalty and supply revenue (about 23% of Fruzaqla in-market sales; savolitinib royalty undisclosed), so partner approvals add limited profit.",
+   "Revenue fell 13% in 2025 ($548.5M vs $630.2M) and was flat in H1 2026; trailing-twelve-month operating income is about -$35M and net income depends on interest income and other income.",
+   "Tazverik was withdrawn by Ipsen in March 2026 and SAMETA (savolitinib plus durvalumab, papillary renal cancer) missed its primary endpoint in March 2026.",
+   "CEO and Chief Scientific Officer Dr Weiguo Su remains on an unexplained leave of absence (still stated in the 2026-11-19 and 2026-11-27 releases) and CFO Johnny Cheng is acting CEO.",
+   "Management plans to use cash for ATTC development and 'investment opportunities'; no dividend or buyback is announced, and about $100M a year of early-pipeline R&D sits outside the asset lines."
+  ],
+  "keyDebate": "Will HUTCHMED turn $1.5bn of cash and partner royalties into shareholder value, or spend the cash on a long ATTC build while the China business stays near break-even?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-08",
+   "windowEnd": "2026-12-08",
+   "dateLabel": "8 Dec 2026",
+   "certainty": "fixed",
+   "event": "HUTCHMED Corporate Day (Shanghai session and English webcast): Syvik launch and commercial strategy, pipeline priorities, ATTC strategy, HMPL-A830 preclinical data",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Syvik pricing and launch targets, a credible 2027 revenue path, and a capital allocation plan that does not commit large cash to acquisitions.",
+   "sourceUrl": "https://www.stocktitan.net/news/HCM/save-the-date-hutchmed-to-host-corporate-day-on-december-8-e6i47o1jgui8.html"
+  },
+  {
+   "date": "2026-12-11",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "Dec 2026 to mid Jan 2027",
+   "certainty": "estimated",
+   "event": "FDA acceptance of the savolitinib plus osimertinib NDA (AstraZeneca submitted in September 2026; day-60 filing date about 2026-11-27, day-74 letter about 2026-12-11; disclosure may lag; not disclosed as of 2026-11-27)",
+   "assetId": "savolitinib-egfrm-nsclc-post-tki",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 93,
+   "winLooksLike": "Acceptance with no refuse-to-file; priority review (action date about May 2027) would be an upside surprise.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000064/hcm-ex99d1.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "H2 2026",
+   "certainty": "guided",
+   "event": "HMPL-A830 (KRAS-EGFR antibody-targeted therapy conjugate) global Phase I start run by HUTCHMED for GSK (guided for H2 2026; NCT07718581)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "First patient dosed in H2 2026 on the GSK-licensed program; no data expected yet.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000057/hcm-20260903xex99d1.htm"
+  },
+  {
+   "date": "2026-12-20",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "H2 2026",
+   "certainty": "guided",
+   "event": "Additional sovleplenib ITP data (guided for H2 2026 in the H1 results)",
+   "assetId": "sovleplenib-itp-waiha-china",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Durable platelet response consistent with ESLIM-01 (48.4% versus 0%) in longer follow-up.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926088458/hcm-20260730xex99d1.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-01-01",
+   "dateLabel": "1 Jan 2027",
+   "certainty": "fixed",
+   "event": "China National Reimbursement Drug List update takes effect: Elunate plus sintilimab (renal cell cancer) and Orpathys plus osimertinib (MET-amplified, post-EGFR-TKI) newly covered",
+   "assetId": "savolitinib-egfrm-nsclc-post-tki",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Coverage starts on schedule and Q1 2027 volumes rise for Orpathys and Elunate.",
+   "sourceUrl": "https://www.stocktitan.net/news/HCM/hutchmed-announces-expanded-coverage-on-national-reimbursement-drug-cit5189qmnqz.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "estimated",
+   "event": "Syvik commercial launch in China for ITP and wAIHA (approval announced 2026-11-19; the release gives no launch date, price or reimbursement status)",
+   "assetId": "sovleplenib-itp-waiha-china",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Launch inside Q1 2027 with hospital listings across major provinces and a price in line with existing oral ITP drugs.",
+   "sourceUrl": "https://www.stocktitan.net/news/HCM/hutchmed-announces-china-nmpa-approval-of-syvik-sovleplenib-for-the-28uygkp377j2.html"
+  },
+  {
+   "date": "2027-03-04",
+   "windowEnd": "2027-03-10",
+   "dateLabel": "Early Mar 2027",
+   "certainty": "estimated",
+   "event": "FY2026 results and 2027 guidance (FY2025 results came 2026-03-05; 2026 Oncology/Immunology consolidated revenue guidance is $330M to $450M)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "2026 Oncology/Immunology revenue at or above the $390M midpoint, 2027 guidance above $450M, and a stated use of cash.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926023831/tm2525075d2_ex99-1.htm"
+  },
+  {
+   "date": "2027-07-30",
+   "windowEnd": "2027-08-15",
+   "dateLabel": "Late Jul to mid Aug 2027",
+   "certainty": "estimated",
+   "event": "H1 2027 results: first Syvik and Atled (fanregratinib) revenue, Fruzaqla trend (H1 2026 results came 2026-07-30)",
+   "assetId": "sovleplenib-itp-waiha-china",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "First Syvik and Atled revenue reported, Fruzaqla in-market growth of 10% or more, and operating profit before interest.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926088458/hcm-20260730xex99d1.htm"
+  },
+  {
+   "date": "2027-09-28",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027 (standard-review goal about 28 Sep 2027; priority review would be about 28 May 2027)",
+   "certainty": "estimated",
+   "event": "FDA decision on savolitinib plus osimertinib after EGFR-TKI progression with MET overexpression or amplification (12 months from a September 2026 submission for a new molecular entity under standard review)",
+   "assetId": "savolitinib-egfrm-nsclc-post-tki",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 82,
+   "winLooksLike": "Approval for the SAFFRON high-MET population (IHC 3+ in at least 90% of cells and/or FISH 10 or more copies) with a companion diagnostic and no advisory committee.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000064/hcm-ex99d1.htm"
+  },
+  {
+   "date": "2027-09-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "estimated",
+   "event": "China NMPA decision on Orpathys plus osimertinib in first-line EGFR-mutated NSCLC with MET overexpression (NDA acceptance announced 2026-11-26; SANOVO)",
+   "assetId": "savolitinib-egfrm-nsclc-1l-china",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Approval for the IHC 2+/3+ population on SANOVO data (PFS 24.9 versus 13.8 months, OS hazard ratio 0.48).",
+   "sourceUrl": "https://www.stocktitan.net/news/HCM/hutchmed-announces-nda-acceptance-in-china-for-orpathys-plus-la4nr7clhxdz.html"
+  },
+  {
+   "date": "2027-09-20",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "estimated",
+   "event": "Japan MHLW decision on savolitinib plus osimertinib (AstraZeneca filing accepted, announced 2026-11-02; standard review about 12 months, estimate)",
+   "assetId": "savolitinib-egfrm-nsclc-post-tki",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Approval in the SAFFRON population.",
+   "sourceUrl": "https://www.stocktitan.net/news/HCM/hutchmed-announces-regulatory-filings-accepted-for-review-for-n1coiu8qg6ju.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "Q4 2027 to Q1 2028",
+   "certainty": "estimated",
+   "event": "EMA CHMP opinion and European Commission decision on savolitinib plus osimertinib (MAA validated, announced 2026-11-02; timing is an estimate)",
+   "assetId": "savolitinib-egfrm-nsclc-post-tki",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Positive CHMP opinion for the high-MET post-osimertinib population.",
+   "sourceUrl": "https://www.stocktitan.net/news/HCM/hutchmed-announces-regulatory-filings-accepted-for-review-for-n1coiu8qg6ju.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 2027",
+   "certainty": "guided",
+   "event": "ImageneBio IMG-007 Phase IIb atopic dermatitis topline (partner program; HUTCHMED holds about 2% of ImageneBio fully diluted)",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "Clear dose-response and placebo-adjusted EASI improvement that supports a Phase 3 start.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926088458/hcm-20260730xex99d1.htm"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-15",
+   "dateLabel": "Mid Nov to mid Dec 2027",
+   "certainty": "estimated",
+   "event": "2027 China National Reimbursement Drug List outcome for Syvik and Atled (this year's outcome was announced 2026-11-15; effective 2028-01-01). First-line Orpathys likely misses this cycle if approved after the mid-year cut-off (unverified)",
+   "assetId": "sovleplenib-itp-waiha-china",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Syvik and Atled listed with price cuts that keep Syvik above the $150M peak case.",
+   "sourceUrl": "https://www.stocktitan.net/news/HCM/hutchmed-announces-expanded-coverage-on-national-reimbursement-drug-cit5189qmnqz.html"
+  },
+  {
+   "date": "2028-03-04",
+   "windowEnd": "2028-03-10",
+   "dateLabel": "Early Mar 2028",
+   "certainty": "estimated",
+   "event": "FY2027 results: first full year with Syvik and Atled, and first US savolitinib launch royalties if approved",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Total revenue above the $701M 2027 consensus and group operating profit before interest.",
+   "sourceUrl": "https://stockanalysis.com/stocks/hcm/forecast/"
+  }
+ ],
+ "assets": [
+  {
+   "id": "savolitinib-egfrm-nsclc-post-tki",
+   "drug": "savolitinib plus osimertinib",
+   "brand": "Orpathys (China); osimertinib is AstraZeneca's Tagrisso",
+   "codes": "HMPL-504, AZD6094, volitinib",
+   "indication": "EGFR-mutated non-small cell lung cancer (NSCLC) with high MET overexpression or amplification after progression on osimertinib or other EGFR tyrosine kinase inhibitor (TKI)",
+   "modality": "small molecule",
+   "target": "MET",
+   "mechanism": "Oral MET kinase inhibitor that blocks MET-driven bypass resistance when added to osimertinib.",
+   "stage": "Filed",
+   "stageDetail": "AstraZeneca submitted the US NDA in September 2026 (announced 2026.09.29); FDA acceptance and review class not yet disclosed. EMA validated and Japan accepted (announced 2026.11.02). Approved in China post-TKI in 2025 (SACHI; AstraZeneca paid HUTCHMED an $11.0M milestone) with NRDL coverage from 2027-01-01, and temporary authorization in Switzerland (SAVANNAH).",
+   "designations": "None disclosed in the sources opened (FDA Fast Track and priority review status unverified).",
+   "rights": "Jointly developed with AstraZeneca. AstraZeneca commercializes worldwide; HUTCHMED manufactures and receives royalties and milestones (rates undisclosed).",
+   "econType": "royalty",
+   "netMarginPct": 15,
+   "econNote": "Unverified: royalty tiers are not disclosed in the 20-F excerpts, FY2025 or H1 2026 releases, or 6-Ks opened. Assumed about 13% blended ex-China royalty on 73% of sales plus about 30% China royalty on 27% (0.73 x 13 + 0.27 x 30 = 17.6%), less about 2.6 points of supply and overhead = 15%.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Analyst estimate, no consensus found: US $250M, Europe and Japan $220M, China all indications $230M (China Orpathys in-market sales were $28.9M in 2025, -36%, and $31.4M annualised in H1 2026, so China is the weakest part). Cut from the draft's $750M. Eligible pool is narrow: about 34% of post-osimertinib tumours meet the high-MET cut-off (SAVANNAH analysis) and 338 of 1,746 screened patients (19%) were randomized in SAFFRON.",
+   "currentAnnualSalesUSDm": 31.4,
+   "launchYear": 2027.8,
+   "yearsToPeak": 5,
+   "loeYear": 2034,
+   "loeBasis": "Unverified estimate, cut from the draft's 2037: a compound patent filed around 2008 plus up to 5 years of extension implies about 2034; US new-chemical-entity exclusivity would run to about 2032. No patent text found.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 82,
+   "posApprovalPct": 82,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed base rate is 90%. Cut to 82% because SAFFRON is open-label versus chemotherapy, the population is biomarker-selected and needs a companion diagnostic, and FDA acceptance is not yet disclosed. Offsets: significant OS gain (hazard ratio 0.68, p=0.010), consistent PFS across subgroups, and chemotherapy is an accepted post-osimertinib comparator.",
+   "keyTrial": "SAFFRON (NCT05261399), Phase 3, n=338 randomized (171 vs 167) from 1,746 screened, open-label, osimertinib plus savolitinib vs platinum-pemetrexed, after osimertinib progression, high MET (IHC 3+ in at least 90% of cells and/or FISH 10 or more copies).",
+   "efficacy": "Median PFS 7.6 vs 5.4 months (blinded independent review), hazard ratio 0.55 (95% CI 0.42-0.72), p<0.001; 12-month PFS 36% vs 10%. Median OS 17.8 vs 12.9 months, hazard ratio 0.68 (0.50-0.91), p=0.010 (final analysis; data cut-off 2026-07-06); 12-month OS 70% vs 53%. Objective response rate not reported.",
+   "safety": "Grade 3 or higher adverse events 64% vs 63%; most common events peripheral edema 49%, anemia 26%, diarrhea 26%. Median exposure 8.5 vs 3.5 months. Discontinuation and interstitial lung disease rates not reported in the releases or NEJM abstract.",
+   "evidenceGaps": "Open-label design; no objective response rate, discontinuation or interstitial lung disease data disclosed; contribution of osimertinib versus savolitinib not isolated; companion diagnostic approval still needed; crossover not described.",
+   "nextCatalyst": "FDA filing acceptance, estimated mid-Dec 2026; FDA decision about 2027-09-28 under standard review.",
+   "competition": "Amivantamab regimens (Johnson & Johnson) and datopotamab deruxtecan (AstraZeneca/Daiichi Sankyo) treat post-osimertinib EGFR-mutated NSCLC regardless of MET status, and MET antibody-drug conjugates are in development. Savolitinib is an all-oral option for a high-MET subset, and AstraZeneca controls both drugs in the combination.",
+   "categoryName": "EGFR-mutant NSCLC after osimertinib: MET-driven resistance",
+   "categoryArea": "Oncology",
+   "categoryComparators": "amivantamab plus chemotherapy (Johnson & Johnson), amivantamab plus lazertinib (Johnson & Johnson), datopotamab deruxtecan (AstraZeneca/Daiichi Sankyo), patritumab deruxtecan (Merck/Daiichi Sankyo), telisotuzumab vedotin (AbbVie; EGFR wild-type only), platinum-pemetrexed chemotherapy",
+   "risks": [
+    "FDA could restrict the label to the high-MET cut-off or delay for the companion diagnostic",
+    "HUTCHMED earns only a royalty plus supply revenue, so US approval adds modest profit",
+    "Royalty tiers unverified",
+    "Amivantamab and antibody-drug conjugates move earlier in therapy and shrink the post-osimertinib pool"
+   ],
+   "sources": [
+    {
+     "name": "HUTCHMED 6-K: AstraZeneca submits US NDA for Orpathys plus Tagrisso",
+     "date": "2026.09.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000064/hcm-ex99d1.htm"
+    },
+    {
+     "name": "HUTCHMED: EU and Japan filings accepted (SAFFRON data)",
+     "date": "2026.11.01",
+     "url": "https://www.stocktitan.net/news/HCM/hutchmed-announces-regulatory-filings-accepted-for-review-for-n1coiu8qg6ju.html"
+    },
+    {
+     "name": "HUTCHMED 6-K: SAFFRON and SANOVO ESMO 2026 data",
+     "date": "2026.10.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000068/hcm-ex99d1.htm"
+    },
+    {
+     "name": "NEJM via PubMed: Osimertinib-Savolitinib after EGFR-TKI progression (SAFFRON)",
+     "date": "2026.10.25",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42929693,42752799"
+    },
+    {
+     "name": "HUTCHMED FY2025 results (AstraZeneca $11.0M China milestone)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926023831/tm2525075d2_ex99-1.htm"
+    }
+   ]
+  },
+  {
+   "id": "savolitinib-egfrm-nsclc-1l-china",
+   "drug": "savolitinib plus osimertinib",
+   "brand": "Orpathys plus Tagrisso (China)",
+   "codes": "HMPL-504",
+   "indication": "First-line EGFR-mutated NSCLC with MET overexpression (IHC 2+ or 3+), China",
+   "modality": "small molecule",
+   "target": "MET",
+   "mechanism": "Adds MET inhibition to osimertinib up front to delay MET-driven resistance.",
+   "stage": "Filed",
+   "stageDetail": "China NMPA accepted the NDA (announced 2026.11.26) based on SANOVO; no filing ex-China.",
+   "designations": "None disclosed.",
+   "rights": "Jointly developed with AstraZeneca; AstraZeneca commercializes in China; HUTCHMED manufactures and receives royalties.",
+   "econType": "royalty",
+   "netMarginPct": 20,
+   "econNote": "Unverified: assumes about 30% China royalty on AstraZeneca sales less about 10 points for supply, China trial cost share and overhead (0.30 - 0.10 = 20%). Royalty rate not found in the filings opened.",
+   "peakSalesUSDm": 140,
+   "peakSalesBasis": "Analyst estimate: about 170,000 first-line osimertinib patients a year in China x about 40% with MET overexpression x about 20% uptake x about $10,000 a year of savolitinib after reimbursement = about $136M. The draft's $250M did not follow from its own arithmetic ($119M). Excludes post-TKI sales in the first line item; no ex-China first-line filing assumed.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 5,
+   "loeYear": 2034,
+   "loeBasis": "Unverified estimate, same patent family as the post-TKI line.",
+   "remainingDevCostUSDm": 5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 90,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed base rate 90%. Double-blind placebo-controlled design, PFS hazard ratio 0.56 and OS hazard ratio 0.48 support the base rate; the investigator-assessed primary endpoint and an upper OS confidence bound that is not estimable offset it.",
+   "keyTrial": "SANOVO (NCT05009836), Phase 3, n=326 randomized (162 vs 164; the registry still lists 412 estimated), double-blind, osimertinib plus savolitinib vs osimertinib plus placebo, treatment-naive EGFR-mutated NSCLC with MET overexpression, China.",
+   "efficacy": "Median PFS 24.9 vs 13.8 months (investigator), hazard ratio 0.56 (0.43-0.74), p<0.0001; high MET (IHC 3+ in over 90%, n=98 per arm) 24.8 vs 11.1 months, hazard ratio 0.45. Median OS 44.5 vs 34.9 months, hazard ratio 0.48 (0.33-0.68); 3-year survival 67.4% vs 47.4%.",
+   "safety": "Discontinuation for adverse events 14.8% on the combination (control not reported); fatal adverse events 4.3% vs 4.8%. Company reports no new safety concerns; grade 3 or higher and interstitial lung disease rates not given.",
+   "evidenceGaps": "China-only population; investigator-assessed PFS (independent review is secondary and not reported); OS immature; grade 3+ and interstitial lung disease rates not in the release; no global first-line trial.",
+   "nextCatalyst": "NMPA approval decision, estimated H2 2027.",
+   "competition": "First-line EGFR-mutated NSCLC in China has osimertinib, aumolertinib, furmonertinib and amivantamab plus lazertinib. Savolitinib targets a MET-overexpressing subset with a large PFS and OS gain versus osimertinib alone.",
+   "categoryName": "First-line EGFR-mutant NSCLC (China): MET-overexpressed subset",
+   "categoryArea": "Oncology",
+   "categoryComparators": "osimertinib (AstraZeneca), aumolertinib (Hansoh), furmonertinib (Allist/ArriVent), amivantamab plus lazertinib (Johnson & Johnson), osimertinib plus chemotherapy (AstraZeneca)",
+   "risks": [
+    "Reimbursement price cut at the first NRDL review, and approval after the mid-year cut-off could delay listing to 2029 (unverified)",
+    "Royalty rate unverified",
+    "Uptake limited by MET IHC testing"
+   ],
+   "sources": [
+    {
+     "name": "HUTCHMED: China NDA acceptance for Orpathys plus osimertinib, first-line",
+     "date": "2026.11.26",
+     "url": "https://www.stocktitan.net/news/HCM/hutchmed-announces-nda-acceptance-in-china-for-orpathys-plus-la4nr7clhxdz.html"
+    },
+    {
+     "name": "HUTCHMED 6-K: SANOVO ESMO 2026 data",
+     "date": "2026.10.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000068/hcm-ex99d2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05009836 (SANOVO)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05009836?fields=NCTId,BriefTitle,Phase,OverallStatus,EnrollmentInfo,PrimaryCompletionDateStruct"
+    }
+   ]
+  },
+  {
+   "id": "fruquintinib-crc-ex-china",
+   "drug": "fruquintinib",
+   "brand": "Fruzaqla",
+   "codes": "HMPL-013",
+   "indication": "Previously treated metastatic colorectal cancer, ex-China (US, EU, Japan and others)",
+   "modality": "small molecule",
+   "target": "VEGFR 1, 2 and 3",
+   "mechanism": "Selective oral inhibitor of VEGF receptors that cuts tumour blood supply.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved (NDA217564, marketing start 2023-11-08); approved or launched in 41 markets per the H1 2026 release; Takeda in-market sales $185.4M in H1 2026 (+14%), ex-US $68.9M (+70%).",
+   "designations": "FDA Fast Track (announced 2020.06.18, before approval).",
+   "rights": "Takeda holds exclusive ex-China rights (agreement 2023-01-23: $400M upfront, up to $730M of milestones, tiered royalties on net sales); HUTCHMED receives royalties, commercial milestones, supply revenue and R&D service fees.",
+   "econType": "royalty",
+   "netMarginPct": 19,
+   "econNote": "HUTCHMED Fruzaqla revenue was $43.1M in H1 2026 and $89.4M in 2025 vs in-market sales of $185.4M and $366.2M, or 23% and 24%. The FY2025 release footnote describes this revenue as royalties and commercial milestones, which would make 23% the royalty yield, while the falling ratio (31% in 2024 excluding a $20M milestone) suggests supply revenue is also in it. Rate tiers undisclosed (unverified). Set at 19% as the midpoint between 23% less supply and overhead (17%) and 23% pure royalty; draft used 17%.",
+   "peakSalesUSDm": 520,
+   "peakSalesBasis": "Run-rate $371M (H1 2026 x 2) with growth slowing from +26% in 2025 to +14% in H1 2026; about +12% a year to about $520M by 2029, then flat. No consensus found.",
+   "currentAnnualSalesUSDm": 370.8,
+   "launchYear": 2023.9,
+   "yearsToPeak": 5,
+   "loeYear": 2032,
+   "loeBasis": "Unverified estimate: US new-chemical-entity exclusivity runs to about 2028-11 (5 years from 2023-11-08); compound patent plus term extension assumed to about 2032; no patent text found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed in the US, EU and Japan.",
+   "keyTrial": "FRESCO-2 (NCT04322539), Phase 3, n=691 randomized 2:1 (461 vs 230), double-blind, fruquintinib plus best supportive care vs placebo plus best supportive care, refractory metastatic colorectal cancer.",
+   "efficacy": "Median OS 7.4 vs 4.8 months, hazard ratio 0.66 (0.55-0.80), p<0.001; median PFS 3.7 vs 1.8 months, hazard ratio 0.32 (0.27-0.39), p<0.001 (FDA label).",
+   "safety": "No boxed warning. Serious adverse reactions 38% and fatal 3.1% in FRESCO-2; discontinuation 20%. Warnings: hypertension, hemorrhagic events, infections, gastrointestinal perforation, hepatotoxicity, proteinuria, palmar-plantar erythrodysesthesia, posterior reversible encephalopathy syndrome, impaired wound healing, arterial thromboembolic events, embryo-fetal toxicity.",
+   "evidenceGaps": "Placebo comparator, not an active drug; no head-to-head data versus trifluridine/tipiracil plus bevacizumab.",
+   "nextCatalyst": "Takeda sales updates and HUTCHMED FY2026 results (about 2027-03-04) and H1 2027 results (about 2027-07-30).",
+   "competition": "Third-line colorectal cancer has trifluridine/tipiracil with or without bevacizumab and regorafenib, plus targeted options for KRAS G12C, BRAF V600E and HER2 subsets. Fruzaqla has no biomarker restriction.",
+   "categoryName": "Refractory metastatic colorectal cancer (3L+)",
+   "categoryArea": "Oncology",
+   "categoryComparators": "trifluridine/tipiracil plus bevacizumab (Taiho/Servier), regorafenib (Bayer), sotorasib plus panitumumab (Amgen), adagrasib plus cetuximab (Bristol Myers Squibb), encorafenib plus cetuximab (Pfizer), tucatinib plus trastuzumab (Pfizer)",
+   "risks": [
+    "Growth slowing as the launch matures",
+    "Royalty tiers and remaining milestones unverified",
+    "Takeda can terminate on notice (unverified term)",
+    "Earlier-line competition from targeted combinations"
+   ],
+   "sources": [
+    {
+     "name": "HUTCHMED 2026 interim results (6-K EX-99.1)",
+     "date": "2026.07.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926088458/hcm-20260730xex99d1.htm"
+    },
+    {
+     "name": "FDA label, DailyMed Fruzaqla",
+     "date": "2026.07.31",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=186d786e-dc8a-45f2-b5e1-01ac0201879f"
+    },
+    {
+     "name": "HUTCHMED FY2025 results (6-K EX-99.1)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926023831/tm2525075d2_ex99-1.htm"
+    },
+    {
+     "name": "HUTCHMED 6-K: Takeda fruquintinib license",
+     "date": "2023.01.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000164825723000008/hcm-20230123xex99d1.htm"
+    }
+   ]
+  },
+  {
+   "id": "fruquintinib-china",
+   "drug": "fruquintinib",
+   "brand": "Elunate",
+   "codes": "HMPL-013",
+   "indication": "Colorectal, gastric and (with sintilimab) renal cell cancers, China",
+   "modality": "small molecule",
+   "target": "VEGFR 1, 2 and 3",
+   "mechanism": "Selective oral inhibitor of VEGF receptors that cuts tumour blood supply.",
+   "stage": "Approved",
+   "stageDetail": "Marketed in China since 2018 on the national reimbursement list; second-line renal cell carcinoma with sintilimab approved in May 2026 (exact day not given) and added to reimbursement from 2027-01-01; H1 2026 in-market sales $60.8M (+41%). Value is China only; FDA approval of colorectal use is covered in the ex-China line.",
+   "designations": "None.",
+   "rights": "Eli Lilly holds exclusive China commercialization rights and consolidates Elunate sales. HUTCHMED manufactures and, since 2020-10-01, handles medical detailing, promotion and local marketing, and receives royalties, manufacturing and service payments (2020 amendment).",
+   "econType": "mixed",
+   "netMarginPct": 35,
+   "econNote": "Lilly pays HUTCHMED an estimated 70% to 80% of Elunate sales covering royalties, manufacturing cost and service payments (2020 amendment, subject to sales targets); H1 2026 revenue $47.1M vs in-market $60.8M = 77%. HUTCHMED bears manufacturing cost and the promotion team (over 320 oncology staff in 2020). Assumed 35% pre-tax operating margin on end-market sales after those costs; segment profit not disclosed (unverified). Draft wrongly said HUTCHMED books the sales.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "Run-rate $122M (H1 2026 x 2), +41% after -13% in 2025 ($100.1M); new renal cell cancer indication and wider coverage; about $200M at peak with price pressure at each reimbursement renewal. No consensus found.",
+   "currentAnnualSalesUSDm": 121.6,
+   "launchYear": 2018.9,
+   "yearsToPeak": 12,
+   "loeYear": 2032,
+   "loeBasis": "Unverified estimate; China generics could arrive earlier. yearsToPeak is 12 because the line is already 8 years old and still at about 60% of peak.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and reimbursed in China.",
+   "keyTrial": "FRESCO (NCT02314819, China, Phase 3, n=416, placebo-controlled) supports colorectal use; FRUSICA-2 (fruquintinib plus sintilimab, renal cell cancer) supports the May 2026 approval.",
+   "efficacy": "FRUSICA-2 median PFS 22.2 months, hazard ratio 0.37 (H1 2026 release; comparator arm and p-value not stated there). FRESCO colorectal numbers not re-verified; see the ex-China line for FRESCO-2 (OS hazard ratio 0.66).",
+   "safety": "Class VEGFR effects (hypertension, hand-foot syndrome, proteinuria); see the Fruzaqla label.",
+   "evidenceGaps": "China segment profit and Lilly terms undisclosed; FRESCO and FRUSICA-2 detail not re-verified.",
+   "nextCatalyst": "China reimbursement for renal cell indication from 2027-01-01; H1 2027 results.",
+   "competition": "China third-line colorectal cancer has regorafenib, trifluridine/tipiracil and domestic VEGFR agents; renal cell cancer has many tyrosine kinase inhibitors and PD-1 combinations.",
+   "categoryName": "Refractory metastatic colorectal cancer, China",
+   "categoryArea": "Oncology",
+   "categoryComparators": "regorafenib (Bayer), trifluridine/tipiracil (Taiho/Servier), anlotinib (Chia Tai Tianqing), apatinib (Hengrui), tucidinostat (Chipscreen)",
+   "risks": [
+    "Price cut at reimbursement renewal",
+    "Margin estimate unverified",
+    "Domestic competitors"
+   ],
+   "sources": [
+    {
+     "name": "HUTCHMED 2026 interim results (6-K EX-99.1)",
+     "date": "2026.07.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926088458/hcm-20260730xex99d1.htm"
+    },
+    {
+     "name": "HUTCHMED: expanded NRDL coverage for Elunate and Orpathys",
+     "date": "2026.11.15",
+     "url": "https://www.stocktitan.net/news/HCM/hutchmed-announces-expanded-coverage-on-national-reimbursement-drug-cit5189qmnqz.html"
+    },
+    {
+     "name": "Chi-Med and Lilly: Elunate China commercialization amendment",
+     "date": "2020.07.28",
+     "url": "https://www.stocktitan.net/news/HCM/chi-med-and-lilly-to-collaborate-in-commercializing-elunate-r-in-t6n9bfp0f7a9.html"
+    },
+    {
+     "name": "HUTCHMED FY2025 results (Elunate in-market 2025)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926023831/tm2525075d2_ex99-1.htm"
+    }
+   ]
+  },
+  {
+   "id": "sovleplenib-itp-waiha-china",
+   "drug": "sovleplenib",
+   "brand": "Syvik",
+   "codes": "HMPL-523",
+   "indication": "Chronic primary immune thrombocytopenia (ITP) and warm antibody autoimmune hemolytic anemia (wAIHA), China",
+   "modality": "small molecule",
+   "target": "Spleen tyrosine kinase (Syk)",
+   "mechanism": "Oral Syk inhibitor that blocks antibody-mediated platelet and red cell destruction by macrophages.",
+   "stage": "Approved",
+   "stageDetail": "NMPA approved both indications (announced 2026.11.19); not FDA-approved and no US or EU filing; US orphan designations announced 2026.10.29 (ITP) and 2026.11.05 (AIHA). Line values China only and carries 100% approval probability for that market. Launch date, price and reimbursement not disclosed.",
+   "designations": "US FDA orphan drug designation (primary ITP, AIHA); China Breakthrough Therapy Designation and priority review.",
+   "rights": "HUTCHMED owns worldwide rights; evaluating strategic pathways and ex-China partners.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Analyst estimate: below the 60-70 guide for wholly owned specialty drugs because HUTCHMED builds a China hematology sales force and carries about 20% of sales in cost of goods and distribution; 40% pre-tax.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "Analyst estimate, no consensus found: China second-line ITP, about 9,000 treated patients x about $15,000 a year after reimbursement = about $135M, plus wAIHA; no ex-China sales assumed. The first-pass $350M was too high for a late entrant against several thrombopoietin agents.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.1,
+   "yearsToPeak": 5,
+   "loeYear": 2036,
+   "loeBasis": "Unverified estimate; patent term not found in the sources opened.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved by NMPA in China; no FDA or EMA filing exists. Any ex-China value is excluded here and would need a new Phase 3.",
+   "keyTrial": "ESLIM-01 (Phase 3, ITP, n=188 per company release; ClinicalTrials.gov NCT05029635 lists 272 actual enrollment), double-blind, placebo-controlled; ESLIM-02 (NCT05535933, Phase 2/3, wAIHA, n=111 enrolled), double-blind, placebo-controlled.",
+   "efficacy": "ITP durable platelet response 48.4% vs 0% placebo (p<0.0001); overall response weeks 0-24 70.6% vs 16.1%. wAIHA durable response weeks 5-24 66% vs 15% (p<0.0001); overall response 70% vs 22%.",
+   "safety": "Company describes ITP safety as tolerable (no rates given); no treatment-related deaths or discontinuations in the wAIHA sovleplenib arm.",
+   "evidenceGaps": "No head-to-head versus thrombopoietin agents; durability beyond 24 weeks limited; no US pivotal data; ITP enrollment count differs between company release (188) and registry (272); ITP safety rates not disclosed.",
+   "nextCatalyst": "Corporate Day on 2026-12-08 (launch strategy); China launch Q1 2027 (estimate).",
+   "competition": "China ITP has thrombopoietin receptor agonists (eltrombopag, avatrombopag, hetrombopag, romiplostim); fostamatinib is an approved Syk inhibitor abroad. wAIHA has no approved targeted therapy in China.",
+   "categoryName": "Immune thrombocytopenia (ITP)",
+   "categoryArea": "Hematology",
+   "categoryComparators": "eltrombopag (Novartis), avatrombopag (Sobi), romiplostim (Amgen), hetrombopag (Hengrui), fostamatinib (Rigel), rilzabrutinib (Sanofi)",
+   "risks": [
+    "Slow uptake against established thrombopoietin agents",
+    "Reimbursement price cut at first listing",
+    "No partner for ex-China rights"
+   ],
+   "sources": [
+    {
+     "name": "HUTCHMED: China NMPA approval of Syvik",
+     "date": "2026.11.19",
+     "url": "https://www.stocktitan.net/news/HCM/hutchmed-announces-china-nmpa-approval-of-syvik-sovleplenib-for-the-28uygkp377j2.html"
+    },
+    {
+     "name": "HUTCHMED 2026 interim results (6-K EX-99.1)",
+     "date": "2026.07.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926088458/hcm-20260730xex99d1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov sovleplenib studies",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=sovleplenib&pageSize=20&fields=NCTId,BriefTitle,Phase,OverallStatus,EnrollmentInfo,PrimaryCompletionDateStruct,Condition"
+    },
+    {
+     "name": "HUTCHMED 6-K: sovleplenib FDA orphan designation (AIHA)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000076/hcm-ex99d1.htm"
+    }
+   ]
+  },
+  {
+   "id": "fanregratinib-icc-china",
+   "drug": "fanregratinib",
+   "brand": "Atled",
+   "codes": "HMPL-453",
+   "indication": "Previously treated FGFR2 fusion or rearrangement intrahepatic cholangiocarcinoma, China",
+   "modality": "small molecule",
+   "target": "FGFR 1, 2 and 3",
+   "mechanism": "Selective oral FGFR inhibitor for tumours driven by FGFR2 fusion.",
+   "stage": "Approved",
+   "stageDetail": "NMPA conditional approval announced 2026.08.28; confirmatory Phase IIIb cohort enrolling since Jan 2026 (NCT04353375, 235 estimated, primary completion 2028-06 estimated); not FDA-approved. Line values China only. No launch date given.",
+   "designations": "China priority review and conditional approval.",
+   "rights": "HUTCHMED retains all rights worldwide.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Analyst estimate: wholly owned oncology sold through the existing China sales force; 45% pre-tax after cost of goods and selling cost (below the 55-65 guide because volumes are small).",
+   "peakSalesUSDm": 50,
+   "peakSalesBasis": "Analyst estimate: about 3,000 treated China FGFR2-fusion ICC patients x about 40% share x about $40,000 a year = $48M. The draft stated $60M, which its own arithmetic did not support.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2026.9,
+   "yearsToPeak": 4,
+   "loeYear": 2036,
+   "loeBasis": "Unverified estimate.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved (conditionally) in China; conversion to full approval depends on the confirmatory cohort, which is not modelled as a loss.",
+   "keyTrial": "NCT04353375, Phase II/IIIb; single-arm registration cohort in FGFR2-fusion ICC after systemic therapy (n not given in the release), Phase IIIb confirmatory portion since Jan 2026.",
+   "efficacy": "Objective response rate 42.5% (95% CI 30.0-53.6%), median time to response 1.4 months, median duration of response 6.9 months, disease control rate 83.9%, median PFS 6.9 months, median OS 16.6 months.",
+   "safety": "Not detailed in the release opened.",
+   "evidenceGaps": "Single-arm data with sample size undisclosed; conditional approval depends on the confirmatory cohort; no safety data in the release.",
+   "nextCatalyst": "H1 2027 results (first Atled sales).",
+   "competition": "Pemigatinib and futibatinib are approved FGFR2 inhibitors abroad; in China the line has few targeted options.",
+   "categoryName": "FGFR2-fusion cholangiocarcinoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "pemigatinib (Incyte), futibatinib (Taiho), lirafugratinib (Relay Therapeutics), tinengotinib (TransThera)",
+   "risks": [
+    "Confirmatory cohort fails",
+    "Small market",
+    "Price cut at reimbursement"
+   ],
+   "sources": [
+    {
+     "name": "HUTCHMED 6-K: NMPA approval of Atled (fanregratinib)",
+     "date": "2026.08.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000053/hcm-20260828xex99d1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov HMPL-453 studies",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=HMPL-453&pageSize=20&fields=NCTId,BriefTitle,Phase,OverallStatus,EnrollmentInfo,PrimaryCompletionDateStruct,Condition"
+    }
+   ]
+  },
+  {
+   "id": "surufatinib-net-china",
+   "drug": "surufatinib",
+   "brand": "Sulanda",
+   "codes": "HMPL-012",
+   "indication": "Neuroendocrine tumours, China",
+   "modality": "small molecule",
+   "target": "VEGFR, FGFR1, CSF-1R",
+   "mechanism": "Oral inhibitor of tumour angiogenesis and macrophage-driven immune suppression.",
+   "stage": "Approved",
+   "stageDetail": "Marketed in China (approved December 2020 per the 20-F; H1 2026 in-market sales $18.4M, +45%; 2025 $27.0M, -45%); not FDA-approved; Phase 2/3 in first-line pancreatic cancer with camrelizumab (NCT06361888, n=400 target, overall survival primary) dosed first patient December 2025. Line values China NET only.",
+   "designations": "None.",
+   "rights": "HUTCHMED owns worldwide rights.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "Analyst estimate: small volume, shared China sales force, 35% pre-tax on end-market sales.",
+   "peakSalesUSDm": 60,
+   "peakSalesBasis": "Run-rate $36.8M (H1 2026 x 2), growing +45% after a 2025 decline; about $60M at peak. Pancreatic cancer upside excluded.",
+   "currentAnnualSalesUSDm": 36.8,
+   "launchYear": 2021,
+   "yearsToPeak": 8,
+   "loeYear": 2032,
+   "loeBasis": "Unverified estimate; launch year from memory (China approval December 2020) is consistent with the 20-F but first sales date not re-verified.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and reimbursed in China.",
+   "keyTrial": "SANET-ep and SANET-p (China Phase 3, placebo-controlled); not re-verified in this pass.",
+   "efficacy": "Not re-verified in this pass.",
+   "safety": "Not re-verified in this pass.",
+   "evidenceGaps": "Pancreatic cancer Phase 2/3 has no readout date; US route closed.",
+   "nextCatalyst": "H1 2027 results.",
+   "competition": "China NET treatment includes sunitinib, everolimus, somatostatin analogues and peptide receptor radionuclide therapy.",
+   "categoryName": "Neuroendocrine tumours: targeted therapy",
+   "categoryArea": "Oncology",
+   "categoryComparators": "sunitinib (Pfizer), everolimus (Novartis), lanreotide (Ipsen), cabozantinib (Exelixis), lutetium Lu 177 dotatate (Novartis)",
+   "risks": [
+    "Small market",
+    "Price pressure",
+    "Pancreatic Phase 2/3 may fail"
+   ],
+   "sources": [
+    {
+     "name": "HUTCHMED 2026 interim results (6-K EX-99.1)",
+     "date": "2026.07.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926088458/hcm-20260730xex99d1.htm"
+    },
+    {
+     "name": "HUTCHMED FY2025 results (6-K EX-99.1)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926023831/tm2525075d2_ex99-1.htm"
+    }
+   ]
+  },
+  {
+   "id": "ranosidenib-idh-aml",
+   "drug": "ranosidenib",
+   "brand": "",
+   "codes": "HMPL-306",
+   "indication": "Relapsed or refractory IDH1 or IDH2-mutated acute myeloid leukemia (AML); IDH-mutated grade 2 glioma Phase 3 started Nov 2026",
+   "modality": "small molecule",
+   "target": "IDH1 and IDH2 (dual mutant)",
+   "mechanism": "Oral dual inhibitor of mutant IDH1 and IDH2 that lowers the oncometabolite 2-hydroxyglutarate.",
+   "stage": "Phase 3",
+   "stageDetail": "RAPHAEL Phase 3 in IDH-mutant AML (NCT06387069, 316 estimated, overall survival endpoint) has run since May 2024 with registry primary completion 2031-09-30 (estimated); RANOVA Phase 3 in grade 2 IDH-mutated glioma in China dosed its first patient 2026-11-20 (NCT07912398, about 210 patients, PFS primary, primary completion 2032-03 estimated).",
+   "designations": "None.",
+   "rights": "HUTCHMED owns worldwide rights.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Analyst estimate: China hematology and neuro-oncology specialty sales at 40% pre-tax; no ex-China partner assumed.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "Analyst estimate: China only, about 6,000 IDH-mutant AML patients plus glioma, about 25% share at about $25,000 a year. Ex-China upside excluded. No consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2038,
+   "loeBasis": "Unverified estimate.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 45,
+   "posRationale": "Oncology Phase 3 base rate about 45%. Validated mechanism (ivosidenib, enasidenib, vorasidenib) helps; overall survival endpoint in relapsed AML and no controlled Phase 2 data reviewed hurt, giving 35%. An interim analysis could bring timing forward, but none is guided.",
+   "keyTrial": "RAPHAEL (NCT06387069), Phase 3, 316 estimated patients, second-line IDH1 or IDH2-mutant AML, overall survival primary; RANOVA (NCT07912398), Phase 3, about 210 patients, double-blind placebo-controlled, grade 2 IDH-mutant glioma, PFS primary.",
+   "efficacy": "No Phase 3 data; Phase 2 data not reviewed.",
+   "safety": "Not reviewed. Two Phase 1 studies (NCT04764474, NCT04762602) are registered as terminated in early 2025 with 46 and 42 patients.",
+   "evidenceGaps": "No randomized data; no readout guided and registry dates imply 2031 or later; comparator in RAPHAEL not confirmed.",
+   "nextCatalyst": "None dated before 2031 per the registry; RAPHAEL readout not guided.",
+   "competition": "Ivosidenib, enasidenib and olutasidenib are approved IDH inhibitors in AML; vorasidenib in glioma.",
+   "categoryName": "IDH-mutant AML and glioma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "ivosidenib (Servier), enasidenib (Bristol Myers Squibb), olutasidenib (Rigel), vorasidenib (Servier)",
+   "risks": [
+    "Overall survival endpoint may not be met",
+    "Competition from approved IDH inhibitors",
+    "Small China market and a launch that registry dates place after 2031"
+   ],
+   "sources": [
+    {
+     "name": "HUTCHMED 2026 interim results (6-K EX-99.1)",
+     "date": "2026.07.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926088458/hcm-20260730xex99d1.htm"
+    },
+    {
+     "name": "HUTCHMED 6-K: RANOVA Phase III start",
+     "date": "2026.11.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000082/hcm-ex99d1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov HMPL-306 studies",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=HMPL-306&pageSize=20&fields=NCTId,BriefTitle,Phase,OverallStatus,EnrollmentInfo,PrimaryCompletionDateStruct,CompletionDateStruct,Condition"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "HUTCHMED 2026 interim results, 6-K EX-99.1 (balance sheet 2026-06-30)",
+   "date": "2026.07.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926088458/hcm-20260730xex99d1.htm"
+  },
+  {
+   "name": "HUTCHMED FY2025 results, 6-K EX-99.1",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926023831/tm2525075d2_ex99-1.htm"
+  },
+  {
+   "name": "HUTCHMED 2025 annual report, Form 20-F (risk factors only readable)",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926023822/hcm-20251231x20f.htm"
+  },
+  {
+   "name": "GSK license for HMPL-A830, 6-K EX-99.1",
+   "date": "2026.09.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000057/hcm-20260903xex99d1.htm"
+  },
+  {
+   "name": "GSK license closing, 6-K EX-99.1",
+   "date": "2026.10.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000066/hcm-ex99d1.htm"
+  },
+  {
+   "name": "Corporate Day announcement",
+   "date": "2026.11.27",
+   "url": "https://www.stocktitan.net/news/HCM/save-the-date-hutchmed-to-host-corporate-day-on-december-8-e6i47o1jgui8.html"
+  },
+  {
+   "name": "stockanalysis.com statistics (shares, market cap, TTM)",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/hcm/statistics/"
+  },
+  {
+   "name": "stockanalysis.com forecast (analyst targets)",
+   "date": "2026.10.26",
+   "url": "https://stockanalysis.com/stocks/hcm/forecast/"
+  },
+  {
+   "name": "finviz HCM quote and headline list",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=HCM"
+  },
+  {
+   "name": "SEC EDGAR 6-K list, CIK 0001648257",
+   "date": "2026.11.27",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001648257&type=6-K&dateb=&owner=include&count=20"
+  }
+ ],
+ "researchNotes": "UNVERIFIED: (1) Royalty tiers and remaining milestones for Takeda (fruquintinib; up to $730M of milestones in total, some already received), AstraZeneca (savolitinib) and Lilly (Elunate) are not in the releases or 6-Ks I opened; the 20-F text available to me ended in risk factors. Margins of 19% (Fruzaqla), 15% and 20% (savolitinib) and 35% (Elunate) are estimates. No milestones are counted, which understates value. (2) Patent expiry years are estimates; no patent text found. (3) The $110M GSK upfront is in cash on the company's 'expects to receive shortly' wording; receipt not confirmed. (4) The reason for CEO Weiguo Su's leave is not disclosed; he was still on leave in the 2026-10-27 and 2026-11-19 releases. (5) The FDA acceptance and decision dates are my inference from a September 2026 submission (the 6-K gives no day; finviz dates the announcement 2026-09-28). (6) CK Hutchison's 38.1% stake not re-verified. CONFLICTS: stockanalysis lists 869.07M ordinary shares (trust shares excluded) vs 872.34M issued in the 6-K; I used issued, matching finviz's 174.47M ADS. finviz and stockanalysis show a $14.37 close on 2026-11-27 (+6.5%); the tracker price of $13.49 (2026-11-25) is used unchanged, and at $14.37 the model gap would be about 2% instead of 8%. The FY2025 release describes Fruzaqla revenue as royalties plus commercial milestones, but the revenue-to-sales ratio fell from 31% to 23% since 2024, which suggests supply revenue is included; I used 19%. ClinicalTrials.gov lists SANOVO at 412 patients and ESLIM-01 at 272, against 326 and 188 in company releases; I used company numbers. Profile: commercial_stage because trailing operating income is -$34.8M and trailing net income of about $18M rests on interest and other income; at 9% value would be about 5% higher. DRAFT ERRORS FIXED: Elunate is commercialized and consolidated by Lilly, not booked by HUTCHMED; first-line savolitinib peak did not follow from its stated arithmetic ($119M, not $250M); Atled peak ($48M) did not follow from $60M; Atled launch 2026.7 predated the 2026-08-28 announcement; sovleplenib orphan designation dates were announcement dates one day earlier than the 6-Ks; the 1L China event was typed as an FDA decision; Elunate RCC approval date of 2026-05-21 is not in the sources (H1 release says May 2026); ranosidenib launch of 2029.5 conflicts with registry primary completion 2031-09 and 2032-03; Fruzaqla designations omitted FDA Fast Track and its safety list omitted six label warnings; HMPL-A830 option value cut from $70M to $40M; savolitinib exclusivity cut from 2037 to 2034. MODEL CHECK: my corrected pipeline rNPVs, estimated by hand from the draft read-out (the model was not re-run), are about $1.07bn (savolitinib post-TKI about $185M, 1L China about $55M, Fruzaqla about $320M, Elunate $205M, Syvik $183M, Atled about $80M, Sulanda $67M, ranosidenib about -$25M) at 10.5%. Adding cash $1,485M, less debt $94.5M, plus other assets $108M gives about $2.57bn, or about $14.6 per diluted ADS, 8% above $13.49 and 31% below the $21.14 target. That ignores about $100M a year of unallocated early-pipeline R&D and corporate cost (ATTC platform, HMPL-760, surufatinib pancreatic Phase 3); capitalised at about $400M it gives about $2.17bn or $12.3 per ADS, below the price. I did not try to close the gap to the analyst target. Programs left out: HMPL-760 (BTK, Phase 3 DLBCL, NCT07409428, 240 patients, registry primary completion 2028-04, Phase 1 ORR 73.1% in CLL/NHL only), HMPL-A580 and HMPL-A251 ATTCs (first patient dosed March 2026 and December 2025), surufatinib pancreatic Phase 2/3, savolitinib gastric (conditionally approved in China June 2026) and MET exon 14 (China), IMG-007 (ImageneBio) and MAG-007 (Miragene) equity stakes, tazemetostat (withdrawn by Ipsen March 2026), SAMETA papillary renal cancer (missed primary endpoint March 2026), fruquintinib plus trifluridine/tipiracil Phase 3 in gastric cancer (NCT07270991, not HUTCHMED-run per registry title; not verified). No corporate presentation or Q3 results exist; HUTCHMED reports half-yearly as a foreign private issuer.",
+ "valueCase": {
+  "whyCheap": "The market values HUTCHMED as a China-based, partner-dependent royalty business with flat revenue (down 13% in 2025, flat in H1 2026), an operating loss, a CEO on unexplained leave and a stated plan to spend cash on antibody conjugate development and 'investment opportunities'. 2026 setbacks (Tazverik withdrawn, SAMETA failed) offset the SAFFRON win and the Syvik approval, and the stock fell 3.9% on the day of the Syvik approval. Net cash is 59% of market cap, so the operating business is priced at about $0.96bn.",
+  "marketFears": [
+   "Cash is spent on antibody-conjugate R&D or acquisitions rather than returned, with no dividend or buyback",
+   "Savolitinib and Fruzaqla pay HUTCHMED royalties and supply revenue only, and Fruzaqla growth is slowing (+14% in H1 2026 vs +26% in 2025)",
+   "China reimbursement price cuts, US-China political risk and the ADS structure",
+   "Leadership gap: CEO on leave, CFO acting CEO"
+  ],
+  "closesGap": [
+   {
+    "event": "Corporate Day: Syvik launch plan and cash use",
+    "date": "2026-12-08"
+   },
+   {
+    "event": "FDA acceptance of savolitinib plus osimertinib NDA",
+    "date": "2026-12-11"
+   },
+   {
+    "event": "FY2026 results and 2027 guidance",
+    "date": "2027-03-04"
+   },
+   {
+    "event": "H1 2027 results: first Syvik and Atled sales, Fruzaqla trend",
+    "date": "2027-07-30"
+   },
+   {
+    "event": "FDA decision on savolitinib plus osimertinib (standard review)",
+    "date": "2027-09-28"
+   },
+   {
+    "event": "2027 China reimbursement list outcomes for Syvik and Atled",
+    "date": "2027-11-15"
+   }
+  ],
+  "trapRisks": [
+   "Cash deployed into long-dated ATTC programs or acquisitions that do not earn back at 10.5%",
+   "Royalty tiers on savolitinib and Fruzaqla are lower than the 15-19% margins assumed (unverified)",
+   "Syvik sells below the $150M peak because of thrombopoietin competition and reimbursement cuts",
+   "About $100M a year of unallocated early-pipeline R&D and corporate cost is outside the asset rNPVs",
+   "Profit-guarantee payment of up to about $95M on the Shanghai Hutchison Pharmaceuticals sale",
+   "CK Hutchison's stake and the CEO leave leave governance and capital allocation uncertain"
+  ],
+  "financing": "No equity raise is needed: pro forma cash $1,485M against $94.5M of bank debt and H1 2026 operating cash flow of +$12.2M. Cash covers about 10.7 quarters of the $138.7M quarterly cost base even with zero revenue. Dilution from existing options and awards is about 0.8% of ADS.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "After correcting inputs, asset rNPVs of about $1.02bn plus cash less debt and other assets give about $14.6 per ADS, only 8% above $13.49, and below the price once about $100M a year of unallocated R&D is capitalised. The discount is mostly net cash that management may spend, not mispriced assets."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "fruquintinib",
+  "reason": "The anchor, fruquintinib, is approved but is a third-line colorectal drug in a crowded class, and HUTCHMED keeps only about 19% of ex-China sales (Fruzaqla revenue $43.1M against $185.4M in-market in H1 2026, about 23%), so the asset mostly belongs to Takeda, and it loses exclusivity in 2032 along with surufatinib. Group revenue is shrinking (down 13% in 2025, flat in H1 2026) and operating income is about -$35M, while the second leg, savolitinib plus osimertinib, carries only an assumed 13% to 15% undisclosed royalty and the pipeline is mostly China-only (sovleplenib, fanregratinib, and ranosidenib with no controlled data), so the 'Unproven' label does not fit because the weakness is partner-owned, ageing economics, not missing proof.",
+  "exclusivityThrough": "2032",
+  "threats": [
+   "Partner-controlled economics: HUTCHMED receives only about 19% to 23% of Fruzaqla in-market sales and an undisclosed savolitinib royalty (assumed about 13%), so Takeda and AstraZeneca decide launch effort, pricing and how much profit reaches HUTCHMED.",
+   "Loss of exclusivity in 2032 for fruquintinib and surufatinib, with fruquintinib already competing against trifluridine/tipiracil, regorafenib and biomarker-targeted options in third-line colorectal cancer, leaving revenue flat to falling before newer drugs scale.",
+   "Savolitinib plus osimertinib (2034 exclusivity) faces amivantamab regimens and datopotamab deruxtecan regardless of MET status, plus MET antibody-drug conjugates in development; the SAMETA miss, the Tazverik withdrawal and the CEO's unexplained leave add execution and governance risk to a China-centred pipeline."
+  ],
+  "checked": true
+ }
+}

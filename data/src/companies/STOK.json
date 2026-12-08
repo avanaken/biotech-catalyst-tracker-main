@@ -1,0 +1,436 @@
+{
+ "ticker": "STOK",
+ "name": "Stoke Therapeutics, Inc.",
+ "exchange": "NASDAQ",
+ "hq": "Bedford, Massachusetts",
+ "website": "https://www.stoketherapeutics.com",
+ "status": "independent",
+ "statusNote": "Independent and listed on Nasdaq as STOK; no acquisition, merger or tender offer appears in SEC filings or press releases through 25 Nov 2026. Biogen holds ex-North America rights to zorevunersen under the February 2025 collaboration. The stock rose 7.8% on 25 Nov 2026 with biotech peers after Sanofi's announced Insmed acquisition, not on Stoke-specific deal news.",
+ "profile": "clinical_stage",
+ "oneLiner": "Stoke develops antisense oligonucleotides (ASOs) that raise protein output from the healthy gene copy in haploinsufficiency diseases, led by zorevunersen for Dravet syndrome in a fully enrolled Phase 3 trial.",
+ "whyOnList": "The sham-controlled Phase 3 EMPEROR trial of zorevunersen (162 patients in the primary population) reads out in Q3 2027 and decides most of the company's value; it is the first controlled test of a drug that showed 59-91% median convulsive seizure reductions in open-label studies. A win leads to a New Drug Application (NDA) completed in H2 2027 and a possible US approval and launch in 2028. Cash of $358.8M lasts only into early 2028, so a financing is likely around the readout.",
+ "therapeuticAreas": [
+  "Neurology",
+  "Rare genetic disease",
+  "Ophthalmology"
+ ],
+ "market": {
+  "price": 35.41,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 2316,
+  "sharesBasicM": 65.41,
+  "sharesDilutedM": 77,
+  "sharesNote": "Basic = 65,406,268 common shares outstanding on 30 Oct 2026 (10-Q cover); 64,813,537 at 30 Sep 2026. Diluted adds 3,703,730 pre-funded warrants (exercise price $0.0001 per the 3 Aug 2026 prospectus supplement), 2,002,214 restricted stock units, and about 5.9M net shares from 11,561,874 options by the treasury method at $35.41. Option weighted-average exercise price was $16.72 at 30 Jun 2026 (prospectus supplement); rolling Q3 grants (531,869 near $30) and exercises (264,109 at $13.35) forward gives about $17.34 at 30 Sep 2026: 11.56M x (1 - 17.34/35.41) = 5.90M. Total 77.0M. Cash is the 30 Sep 2026 balance with no adjustment: 2026 at-the-market (ATM) sales (2,567,014 shares for $80.7M in Q1 and 2,050,000 shares for $65.7M in Q3, $146.4M net) are already in it. Shares rose by 592,731 between 30 Sep and 30 Oct 2026; the cause is not disclosed and no financing filing followed, so no proceeds were added. $200M remained unused under the August 2026 ATM prospectus at 30 Sep 2026.",
+  "cashUSDm": 358.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No convertible notes, term loans or royalty financing; total liabilities were $54.1M, mostly accruals and deferred revenue. Operating lease liabilities of $1.9M are excluded. The new Waltham headquarters lease (about $86.6M aggregate base rent through March 2038) had not commenced at 30 Sep 2026.",
+  "quarterlyOpexUSDm": 88.6,
+  "runwayGuidance": "Cash, cash equivalents and marketable securities of $358.8M at 30 Sep 2026 are 'expected to fund operations into early 2028' (Q3 2026 release). Earlier wording: 'into 2028' (January and May 2026) and through potential US commercialization in early 2028 (August 2026, on $420M pro forma).",
+  "ltmRevenueUSDm": 28.2,
+  "consensusPriceTargetUSD": 46.38,
+  "analystRatingSummary": "14 analysts: 12 Strong Buy, 2 Buy, 0 Hold, 0 Sell; mean target $46.38, median $43, range $35-$60 per stockanalysis.com, Nov 2026 (finviz shows 11 Buy, 2 Hold and the same mean target)"
+ },
+ "otherAssetsUSDm": 65,
+ "otherAssetsNote": "Risk-weighted value of a rare pediatric disease priority review voucher (PRV). Zorevunersen has held FDA rare pediatric disease designation since October 2022, and the 2025 10-K states a product must be approved before 30 Sep 2029 to receive a voucher. Arithmetic: assumed $150M sale value (not verified this session) x 54% approval probability x 0.8 timing discount = about $65M. Whether Biogen shares in a voucher is not disclosed. Up to $385M of Biogen milestones sits in the zorevunersen asset line, not here.",
+ "thesis": {
+  "bull": [
+   "EMPEROR hits its Week 28 seizure endpoint with a placebo-adjusted reduction of 40% or more; the trial enrolled 162 patients against a 150 target, has no discontinuations against a 15% planning assumption, and uses the seizure-count endpoint the FDA accepts for Dravet drugs.",
+   "The four-subdomain Vineland-3 composite at Week 52 is positive, supporting cognition and behavior data in the label and pricing above seizure-only drugs.",
+   "The FDA reviews the NDA on a priority timeline without an advisory committee (management does not expect one), allowing a 2028 US launch into about 16,000 US patients concentrated at specialist centers.",
+   "Biogen funds 30% of development, owns ex-North America commercialization, and owes up to $385M in milestones plus low-double-digit to high-teens royalties.",
+   "STK-002 shows visual-function signals in H1 2027, giving the platform a second clinical program."
+  ],
+  "bear": [
+   "All efficacy to date is open-label; sham-controlled data could show a much smaller seizure effect once placebo response and regression to the mean are removed, and management says the trial is powered for a 46-53% reduction.",
+   "Three of four Vineland-3 subdomains missed significance individually in the 12-month Phase 1/2 analysis; the composite was agreed with the FDA only in October 2026 and Europe will not use it.",
+   "Elevated cerebrospinal fluid (CSF) protein occurred in about 94% of long-term patients; no clinical consequences are reported, but labeling, monitoring or a longer review are possible.",
+   "Cash covers operations only into early 2028 with quarterly operating expenses of $88.6M and rising, so dilution is likely before or right after the readout; the diluted share count is already about 77M.",
+   "Timelines slipped in 2026 (readout from mid-2027 to Q3 2027; rolling NDA start in Q1 2027 became data submissions through H1 2027), and standard priority-review timing after an H2 2027 NDA points to approval around Q2 2028, later than the early-2028 guidance."
+  ],
+  "keyDebate": "Will the large open-label seizure reductions and cognition gains hold up against a sham control in EMPEROR, and will the Vineland-3 composite be strong enough to support cognition and behavior claims in the label?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-07",
+   "windowEnd": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "certainty": "fixed",
+   "event": "American Epilepsy Society 2026 posters: zorevunersen open-label extension results through 4 years of treatment and seizure-burden outcomes",
+   "assetId": "zorevunersen-dravet-syndrome",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Seizure reductions and Vineland-3 gains hold through year 4 with no new safety findings beyond known CSF protein elevations and no hydrocephalus.",
+   "sourceUrl": "https://www.stocktitan.net/news/BIIB/stoke-therapeutics-and-biogen-announce-presentations-of-long-term-znq2jfq1z6by.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Pre-readout data submissions to the FDA for the zorevunersen NDA (company guides data submitted throughout H1 2027)",
+   "assetId": "zorevunersen-dravet-syndrome",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Company confirms the FDA is accepting sections ahead of the Phase 3 data and that submissions are on schedule, keeping NDA completion in H2 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001623526/000119312526437775/stok-ex99_1.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "STK-002 Phase 1 OSPREY initial safety and efficacy data in autosomal dominant optic atrophy (cohorts 3 and 4)",
+   "assetId": "stk-002-adoa",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "No serious ocular inflammation or dose-limiting events, plus an early signal on visual function or a mitochondrial or structural biomarker at the higher doses that supports a registrational plan.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001623526/000119312526437775/stok-ex99_1.htm"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027",
+   "certainty": "guided",
+   "event": "Phase 3 EMPEROR topline readout for zorevunersen in Dravet syndrome (162-patient primary analysis population, all data analyzed at Week 52)",
+   "assetId": "zorevunersen-dravet-syndrome",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Statistically significant reduction in major motor seizure frequency versus sham at Week 28 with a placebo-adjusted effect of 40% or more, durability at Week 52, a positive four-subdomain Vineland-3 composite, and no clinical consequences from CSF protein elevations.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001623526/000119312526437775/stok-ex99_1.htm"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "Completion of the US NDA submission for zorevunersen",
+   "assetId": "zorevunersen-dravet-syndrome",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "NDA completed within about two months of the readout with a priority review request under Breakthrough Therapy Designation.",
+   "sourceUrl": "https://www.stocktitan.net/news/BIIB/stoke-therapeutics-announces-completion-of-successful-meeting-with-frb85sptrbpj.html"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "about 60 days after NDA completion (estimate)",
+   "certainty": "estimated",
+   "event": "FDA acceptance of the zorevunersen NDA, priority review decision and PDUFA goal date",
+   "assetId": "zorevunersen-dravet-syndrome",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 54,
+   "winLooksLike": "NDA accepted with priority review, no advisory committee planned, and a goal date in H1 2028.",
+   "sourceUrl": "https://www.stocktitan.net/news/BIIB/stoke-therapeutics-announces-completion-of-successful-meeting-with-frb85sptrbpj.html"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "early 2028 (company guidance); Q2 2028 on standard priority-review timing",
+   "certainty": "guided",
+   "event": "Potential FDA approval decision for zorevunersen in Dravet syndrome",
+   "assetId": "zorevunersen-dravet-syndrome",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 51,
+   "winLooksLike": "First-cycle approval for patients aged 2 and older with SCN1A loss-of-function Dravet syndrome, a label that includes cognition and behavior data, no boxed warning, and a rare pediatric disease priority review voucher.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001623526/000119312526437775/stok-ex99_1.htm"
+  },
+  {
+   "date": "2028-05-31",
+   "windowEnd": "2028-07-31",
+   "dateLabel": "early 2028 (company guidance); mid-2028 (estimate)",
+   "certainty": "guided",
+   "event": "Potential US commercial launch of zorevunersen",
+   "assetId": "zorevunersen-dravet-syndrome",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 48,
+   "winLooksLike": "Drug available within weeks of approval, annual net price in the $300,000-plus range, and early payer coverage at the top Dravet treatment centers.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001623526/000119312526437775/stok-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "zorevunersen-dravet-syndrome",
+   "drug": "zorevunersen",
+   "brand": "",
+   "codes": "STK-001",
+   "indication": "Dravet syndrome with a confirmed SCN1A variant not associated with gain-of-function, ages 2 to under 18 in the pivotal trial",
+   "modality": "antisense oligonucleotide",
+   "target": "SCN1A pre-mRNA (non-productive splicing event); raises NaV1.1 protein",
+   "mechanism": "Intrathecal antisense oligonucleotide that blocks a non-productive splice event in SCN1A pre-mRNA so the healthy gene copy makes more functional NaV1.1 sodium channel protein.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 EMPEROR completed enrollment of its 162-patient US, UK and Japan primary population in June 2026 (plus 34 in Europe in August and 5 in China in October 2026); as of 29 Oct 2026 about 110 patients were through Week 28 and about 20 through Week 52 with no discontinuations, and topline data are guided for Q3 2027.",
+   "designations": "FDA Breakthrough Therapy Designation (December 2024), FDA rare pediatric disease designation (October 2022), FDA and EMA orphan drug designation, China Breakthrough Therapy Designation",
+   "rights": "Stoke holds exclusive rights in the US, Canada and Mexico. Biogen holds exclusive rights in the rest of the world (February 2025 deal: $165M upfront, up to about $50M development and $335M commercial milestones, none earned yet, tiered royalties from low double digits to high teens; development costs split 70% Stoke, 30% Biogen). Platform patents are licensed from the University of Southampton.",
+   "econType": "mixed",
+   "netMarginPct": 46,
+   "econNote": "North America (owned): 65% operating margin less an assumed 3% royalty to the University of Southampton (rate not disclosed) = 62%. Ex-North America: Biogen royalty averaging about 15%, less the mid-single-digit share of sublicense revenue owed to Southampton = about 14%. Expected sales split 67% North America, 33% rest of world: 0.67 x 62 + 0.33 x 14 = 46%.",
+   "peakSalesUSDm": 1800,
+   "peakSalesBasis": "Own build. US: about 16,000 patients (company estimate 15,700) x 21% penetration = about 3,400 treated x $350,000 net annual price (three maintenance doses a year, priced near other intrathecal ASOs) = $1.2B. Ex-US: about 22,000 patients in the UK, EU-4 and Japan x 15% x $180,000 = $0.6B. The only published estimate found is Jefferies (July 2025): $1.0-1.5B peak with upside to $4B; $1.8B sits above that base range.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "Company-owned zorevunersen patents expire 2038-2046 and licensed platform patents 2035-2036, before extensions (2025 10-K). Assumes the earliest owned patent (2038) gains about three years of patent term extension, within the 14-years-from-approval cap. Regulatory exclusivity (7-year orphan plus 6-month pediatric) would end about 2035-2036, earlier than the patents.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 385,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 54,
+   "posBaseRatePct": 50,
+   "posRationale": "Base rate for Phase 3 to approval is about 50%. Raised for a genetically validated target, 59-91% median convulsive seizure reductions on top of standard drugs in open-label studies, a seizure-count endpoint the FDA accepts, Breakthrough Therapy Designation, FDA alignment on the NDA in October 2026 and zero dropouts against a 15% assumption. Held at 60% for the readout because no controlled data exist (Phase 3 after an open-label Phase 2 normally sits at 35-50%), the sham response is unknown, the trial is powered for a 46-53% reduction, and Jefferies used 40-50% in July 2025. Approval given a positive primary endpoint is about 90% (single pivotal trial, CSF protein elevations): 60 x 0.9 = 54%.",
+   "keyTrial": "EMPEROR (NCT06872125), Phase 3, randomized 1:1, double-blind, sham-procedure-controlled; 162 patients in the primary analysis population (US, UK, Japan; sham by lumbar puncture), about 150 evaluable assumed. Zorevunersen 70 mg on Day 1 and Day 57, then 45 mg on Day 169 and Day 281, over 52 weeks after an 8-week baseline. Primary endpoint: change in log-transformed major motor seizure frequency at Week 28; key secondaries at Week 52: seizure durability and a four-subdomain Vineland-3 composite.",
+   "efficacy": "No controlled data yet. In open-label Phase 1/2a and extension studies (n=81; NEJM, March 2026), patients given 70 mg then up to 45 mg every four months had median convulsive seizure reductions of 58.82% to 90.91% across monthly intervals over the first 20 months of extension, on top of standard drugs; two 70 mg loading doses beat natural history on major motor seizures at six months. Vineland-3 improved significantly versus extension baseline at years 1 to 4; in the 12-month Phase 1/2 analysis three of four subdomains missed significance individually while management cited a composite p-value below 0.01.",
+   "safety": "In the extensions, CSF protein above 50 mg/dL occurred in 86% (62 of 72) at the December 2025 cut and elevated CSF protein in about 94% of patients by September 2026, with no related clinical manifestations and no hydrocephalus; one patient discontinued for it. Post-lumbar puncture syndrome occurred in 25%; serious adverse events in 22% (Phase 1/2a) and 29% (extensions), all judged unrelated except one patient with suspected unexpected serious adverse reactions; three deaths (two sudden unexpected death in epilepsy, one malnutrition) were judged unrelated. The FDA earlier placed a partial clinical hold on certain doses and later removed it; in November 2022 the company capped chronic extension dosing at 30 mg in the US and 45 mg in the UK. No hold is active.",
+   "evidenceGaps": "No sham-controlled efficacy data; open-label seizure results are exposed to regression to the mean, attrition (77% of extension patients remained at four years) and background drug changes. The Vineland-3 composite was agreed with the FDA only in October 2026 and Europe will use a different analysis. Long-term meaning of CSF protein elevation is unknown, and no adult or under-2 data exist.",
+   "nextCatalyst": "Phase 3 EMPEROR topline readout, Q3 2027 (long-term open-label posters at the American Epilepsy Society meeting on 7 Dec 2026 come first)",
+   "competition": "Approved Dravet drugs (Fintepla, Epidiolex, Diacomit, clobazam) reduce seizures but do not address the SCN1A deficit; the company cites up to 57% of patients failing to reach a 50% seizure reduction on them. Zorevunersen is the most advanced SCN1A-targeted candidate and is dosed on top of these drugs. Lundbeck's bexicaserin Phase 3 in Dravet (108 patients) lists primary completion on 31 Dec 2026 and could read out before EMPEROR; Encoded's ETX101 gene therapy and Ionis's ION337 antisense drug are in Phase 1/2.",
+   "categoryName": "Dravet syndrome",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Fintepla (fenfluramine, UCB), Epidiolex (cannabidiol, Jazz Pharmaceuticals), Diacomit (stiripentol, Biocodex), clobazam (generic), bexicaserin/LP352 (Lundbeck), EPX-100 clemizole (Epygenix/Harmony Biosciences), ETX101 (Encoded Therapeutics), ION337 (Ionis Pharmaceuticals)",
+   "risks": [
+    "Sham-controlled effect falls well short of open-label results or misses the primary endpoint",
+    "Vineland-3 composite fails, weakening cognition claims and pricing, especially ex-US",
+    "CSF protein elevations lead to label restrictions, monitoring requirements or a longer review",
+    "NDA or approval timing slips past early 2028 while cash runs out, forcing dilutive financing"
+   ],
+   "sources": [
+    {
+     "name": "Stoke Q3 2026 results press release (8-K Exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001623526/000119312526437775/stok-ex99_1.htm"
+    },
+    {
+     "name": "Stoke press release: FDA meeting on planned zorevunersen NDA",
+     "date": "2026.10.05",
+     "url": "https://www.stocktitan.net/news/BIIB/stoke-therapeutics-announces-completion-of-successful-meeting-with-frb85sptrbpj.html"
+    },
+    {
+     "name": "Stoke and Biogen press release: American Epilepsy Society 2026 presentations",
+     "date": "2026.11.23",
+     "url": "https://www.stocktitan.net/news/BIIB/stoke-therapeutics-and-biogen-announce-presentations-of-long-term-znq2jfq1z6by.html"
+    },
+    {
+     "name": "Laux et al., Zorevunersen in Children and Adolescents with Dravet Syndrome, NEJM 394(10):969-982 (PubMed 41780062)",
+     "date": "2026.03.05",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=41780062,41515912"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06872125 (EMPEROR)",
+     "date": "2026.10.20",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06872125"
+    },
+    {
+     "name": "Stoke and Biogen press release: long-term data at the European Epilepsy Congress",
+     "date": "2026.09.03",
+     "url": "https://www.stocktitan.net/news/BIIB/stoke-therapeutics-and-biogen-present-long-term-clinical-data-that-u4tsttkxglr3.html"
+    },
+    {
+     "name": "Stoke 8-K Exhibit 99.1: American Epilepsy Society 2025 data (safety tables, natural history comparison)",
+     "date": "2025.12.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312525308781/d272524dex991.htm"
+    },
+    {
+     "name": "Stoke 10-Q Q3 2026, Note 7 License and collaboration agreements",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526445326/R15.htm"
+    },
+    {
+     "name": "Stoke 2025 Form 10-K (patents, prevalence, clinical hold history, voucher sunset, Biogen and Southampton terms)",
+     "date": "2026.03.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526108362/stok-20251231.htm"
+    },
+    {
+     "name": "Finviz article on Q3 2026 call (powering, Vineland composite, advisory committee view)",
+     "date": "2026.10.30",
+     "url": "https://finviz.com/news/412508/stoke-therapeutics-misses-on-launch-driven-spending-but-fda-endpoint-deal-strengthens-the-zorevunersen-case-as-cash-runway-tightens"
+    },
+    {
+     "name": "Finviz Q3 2026 preview article (15% discontinuation planning assumption)",
+     "date": "2026.10.22",
+     "url": "https://finviz.com/news/406643/stokes-fda-pre-nda-outcome-not-its-quarterly-loss-is-the-real-test-for-shareholders"
+    },
+    {
+     "name": "ClinicalTrials.gov search: active Dravet syndrome trials (bexicaserin, EPX-100, ETX101, ION337)",
+     "date": "2026.11.04",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Dravet+syndrome&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION&pageSize=50&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentInfo,PrimaryCompletionDate,LeadSponsorName,InterventionName,LastUpdatePostDate"
+    },
+    {
+     "name": "Yahoo Finance: Jefferies starts Stoke at Buy, peak sales and success probability",
+     "date": "2025.07.18",
+     "url": "https://finance.yahoo.com/news/jefferies-starts-stoke-buy-sees-141757355.html"
+    }
+   ]
+  },
+  {
+   "id": "stk-002-adoa",
+   "drug": "STK-002",
+   "brand": "",
+   "codes": "STK-002",
+   "indication": "Autosomal dominant optic atrophy (ADOA) caused by OPA1 variants",
+   "modality": "antisense oligonucleotide",
+   "target": "OPA1 pre-mRNA; raises OPA1 protein",
+   "mechanism": "Antisense oligonucleotide designed to raise OPA1 protein output from the healthy gene copy and restore mitochondrial function in retinal ganglion cells.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 OSPREY (open-label, single ascending dose, ages 6 to 55, eight sites in the UK, Germany, Denmark, Italy and Austria) dosed its first patient in February 2026; cohorts 1 and 2 are fully dosed, cohort 3 dosing is due to finish by end of 2026 and cohort 4 is expected to start in early 2027.",
+   "designations": "FDA orphan drug designation",
+   "rights": "Wholly owned worldwide by Stoke; platform patents licensed from the University of Southampton.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "Wholly owned rare-disease drug at 65% operating margin less an assumed 3% royalty to the University of Southampton (rate not disclosed) = 62%.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Own build. Prevalence of about 1 in 30,000 (10-K; the October 2026 release says 1 in 25,000) gives roughly 30,000 patients across the US, Europe and Japan; about 70% carry OPA1 variants (company cites 65-90%) = about 21,000; 12% treated at about $240,000 net a year = about $600M. No analyst estimates found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "Company-owned STK-002 patents expire 2038-2045 and licensed patents 2035-2036 before extensions (2025 10-K); assumes an owned patent with modest term extension. Seven-year orphan exclusivity would end about 2039.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 12,
+   "posRationale": "Base rate for ophthalmology from Phase 1 is 12%; a monogenic rare-disease target would lift it, but there are no human efficacy data, visual endpoints in a slowly progressive disease are hard to move after single doses, and the study is open-label. Net 10% to approval; 40% that the H1 2027 single-dose data show a clean safety profile plus an efficacy or biomarker signal.",
+   "keyTrial": "OSPREY, Phase 1, open-label, single-ascending-dose, four planned cohorts (cohort 1 n=3; total n not disclosed), ages 6 to 55 with OPA1-associated ADOA; no comparator. Primary: safety, tolerability and blood exposure; secondary: visual function, ocular structure, quality of life. Registered as ISRCTN41725621; not found on ClinicalTrials.gov.",
+   "efficacy": "No clinical efficacy data. Preclinical work showed dose-dependent increases in retinal exposure, target engagement and OPA1 protein, and improved mitochondrial function in patient-derived cells. The 47-patient FALCON natural history study linked mitochondrial oxidative stress to lower visual acuity.",
+   "safety": "First cohort (n=3) dosed with no serious or severe safety events reported as of August 2026; no later safety detail disclosed. Cohort 4 depends on ongoing safety assessments.",
+   "evidenceGaps": "No human proof of mechanism or efficacy; dose levels, dosing interval and registrational endpoint are undefined. Clinical route of administration is not stated in the pages opened (the 10-K describes injection into the eye in rabbits; intravitreal dosing in patients is unverified).",
+   "nextCatalyst": "Initial OSPREY safety and efficacy data from cohorts 3 and 4, H1 2027 (first guided in August 2026)",
+   "competition": "No approved ADOA treatment exists. PYC Therapeutics' PYC-001, an intravitreal RNA drug that also raises OPA1, began a single-dose Phase 1 (18 patients) in October 2024 and a repeat-dose Phase 1/2 (24 patients) in September 2025, about 16 months ahead of STK-002. An academic Phase 2/3 trial is testing nicotinamide.",
+   "categoryName": "Autosomal dominant optic atrophy (OPA1)",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "PYC-001 (PYC Therapeutics), nicotinamide (University Hospital Angers), idebenone (off-label use; Chiesi's Raxone is approved in the EU for Leber hereditary optic neuropathy)",
+   "risks": [
+    "No efficacy signal after single doses in a slowly progressive disease",
+    "Ocular inflammation or other injection-related safety findings at higher doses",
+    "PYC-001 reaches proof of concept first",
+    "Program deprioritized if cash tightens around the zorevunersen launch"
+   ],
+   "sources": [
+    {
+     "name": "Stoke press release: STK-002 data at American Academy of Ophthalmology 2026",
+     "date": "2026.10.12",
+     "url": "https://www.stocktitan.net/news/STOK/stoke-therapeutics-presents-data-supporting-the-disease-modifying-wmp11uil2h32.html"
+    },
+    {
+     "name": "Stoke press release: first patient dosed in Phase 1 OSPREY",
+     "date": "2026.02.11",
+     "url": "https://www.stocktitan.net/news/STOK/stoke-therapeutics-announces-first-patient-dosed-in-phase-1-study-of-bm6s66qry4kc.html"
+    },
+    {
+     "name": "Stoke Q3 2026 results press release (8-K Exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001623526/000119312526437775/stok-ex99_1.htm"
+    },
+    {
+     "name": "Stoke Q2 2026 results press release",
+     "date": "2026.08.03",
+     "url": "https://finviz.com/news/376277/stoke-therapeutics-announces-second-quarter-2026-financial-results-and-provides-business-updates"
+    },
+    {
+     "name": "Stoke 2025 Form 10-K (STK-002 patents, OSPREY design, ADOA prevalence)",
+     "date": "2026.03.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526108362/stok-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov search: autosomal dominant optic atrophy studies (PYC-001, nicotinamide)",
+     "date": "2026.09.17",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=optic+atrophy+autosomal+dominant&pageSize=20&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentInfo,PrimaryCompletionDate,CompletionDate,StartDate,LeadSponsorName,InterventionName,LastUpdatePostDate"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stoke Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526445326/stok-20260930.htm"
+  },
+  {
+   "name": "Stoke Q3 2026 results press release (8-K Exhibit 99.1)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001623526/000119312526437775/stok-ex99_1.htm"
+  },
+  {
+   "name": "Stoke 10-Q Q3 2026, statement of stockholders' equity (ATM sales by quarter)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526445326/R5.htm"
+  },
+  {
+   "name": "Stoke 10-Q Q3 2026, Note 9 Net loss per share (warrants, options, RSUs)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526445326/R17.htm"
+  },
+  {
+   "name": "Stoke 10-Q Q3 2026, Note 1 (shelf registrations and ATM capacity)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526445326/R9.htm"
+  },
+  {
+   "name": "Stoke 424B5 prospectus supplement, $200M ATM (option exercise price, pre-funded warrant terms)",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526330792/d137193d424b5.htm"
+  },
+  {
+   "name": "Stoke 2025 Form 10-K",
+   "date": "2026.03.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526108362/stok-20251231.htm"
+  },
+  {
+   "name": "Stoke press release: EMPEROR enrollment complete (8-K Exhibit 99.1)",
+   "date": "2026.06.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526289409/d924679dex991.htm"
+  },
+  {
+   "name": "Stoke Q1 2026 results press release (8-K Exhibit 99.1)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526212020/stok-ex99_1.htm"
+  },
+  {
+   "name": "Stoke press release: timeline update and year-end 2025 cash (8-K Exhibit 99.1)",
+   "date": "2026.01.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526009781/d36198dex991.htm"
+  },
+  {
+   "name": "SEC EDGAR filing index for Stoke (no deal or offering filings after the 10-Q)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001623526&type=&dateb=&owner=include&count=40"
+  },
+  {
+   "name": "stockanalysis.com STOK analyst forecast and statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/stok/forecast/"
+  },
+  {
+   "name": "finviz STOK quote and news list",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=STOK"
+  },
+  {
+   "name": "Stoke press release index (Stock Titan)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/STOK/"
+  }
+ ],
+ "researchNotes": "Valuation check: with the corrected inputs I estimate zorevunersen at about $2.76B if approved x 54% less risk-weighted development cost = about $1.42B, STK-002 about $15M, plus cash $359M and a risk-weighted voucher $65M: equity about $1.86B, or about $24 per diluted share (77.0M shares). That is about 32% below the $35.41 share price and about 48% below the $46.38 mean target (the draft inputs gave $27.27, 23% below). The gap is inside the 50% band and I did not close it: matching the price needs a success probability near 70% together with peak sales near $2.3B, or value for items outside the model (up to $385M of Biogen milestones, the SYNGAP1 program, a takeover premium after sector M&A on 24 Nov 2026). The stock is 34% above its 50-day average and short interest is about 22% of float (finviz). The draft's own valuation paragraph quoted figures ($1.15B rNPV, 70% of market cap) that did not match the model read-out; it is replaced here.\nUnverified or estimated: (1) the investor site returned HTTP 403, so no corporate presentation was opened; (2) the 10-Q main document truncates on fetch, so Management's Discussion (R&D by program, post-quarter ATM sales) was not read; financial data came from the filing's XBRL pages; (3) option weighted-average exercise price at 30 Sep 2026 (about $17.34) is rolled forward from the disclosed $16.72 at 30 Jun 2026; (4) the University of Southampton royalty rate on product sales is undisclosed, 3% assumed; (5) voucher sale value of $150M and Biogen's share, if any, are assumptions; (6) STK-002 clinical route of administration and OSPREY total size are not in pages opened, and the ISRCTN registry page did not render; (7) price and penetration assumptions are mine; the only published peak-sales estimate found is Jefferies' July 2025 range of $1.0-1.5B; (8) remaining development cost of $200M assumes zorevunersen is about 65% of the $59.8M quarterly R&D for seven quarters, less Biogen's 30% share; (9) competitor sales were not fetched; (10) a trade article says infant, toddler and adult Dravet studies are due to start by year-end 2026; no company page opened confirms this; (11) the cause of the 592,731-share increase between 30 Sep and 30 Oct 2026 is unknown.\nConflicts: finviz shows 64.81M shares (30 Sep balance sheet) versus 65.41M on the 10-Q cover (30 Oct 2026), which I used. finviz lists 11 Buy and 2 Hold while stockanalysis.com lists 12 Strong Buy and 2 Buy; I used stockanalysis.com. ClinicalTrials.gov lists EMPEROR enrollment as 170 estimated with primary completion March 2027, while the company reports 162 in the primary population plus 34 in Europe and 5 in China (201 in total) and a Q3 2027 readout after all patients reach Week 52; the company figures are more current. Year-end 2025 cash was $391.7M in the January 2026 release and $390.9M in the 10-K; the 10-K governs. ADOA prevalence is 1 in 30,000 in the 10-K and 1 in 25,000 in the October 2026 release.\nGuidance drift in 2026: readout moved from mid-2027 (January and May) to Q3 2027 (June); a rolling NDA start in Q1 2027 (June and August) became 'data submitted throughout H1 2027' (October), and a trade summary of the Q3 call says a rolling review is not guaranteed; runway wording shortened to 'into early 2028'. Company guidance of approval and launch in early 2028 implies a review faster than a standard 8-month priority review after an H2 2027 NDA completion; I model the decision around Q2 2028 and first sales at 2028.5, so the decision and launch may fall near or after the 31 May 2028 window end.\nLeft out of asset lines: the SYNGAP1 program with Acadia (lead optimization; 50/50 cost and profit share, up to $245M in milestones; Acadia ended the MECP2 and third programs in September 2025) and early haploinsufficiency research. Biogen's ex-US filing timeline was not found and is not listed as a catalyst. Lundbeck's bexicaserin Phase 3 Dravet readout (primary completion 31 Dec 2026) is a competitor event to watch. The Bedford headquarters moves to Waltham, Massachusetts, with occupancy expected late 2026.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "zorevunersen (STK-001) for Dravet syndrome",
+  "reason": "Zorevunersen is in a fully enrolled Phase 3 (EMPEROR, sham-controlled, readout Q3 2027), but all efficacy so far is open-label (59-91% median seizure reductions) with no controlled proof, and the Vineland-3 composite was agreed with the FDA only in October 2026; the second asset, STK-002, is Phase 1 with no human efficacy data. Peak sales are modeled at $1.8B (about 16,000 US patients), exclusivity runs to about 2041 on patents (regulatory exclusivity about 2035-36), and Stoke keeps about 46% of sales because Biogen holds ex-North America rights for a low-double-digit to high-teens royalty; approval probability is 54%.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "The sham-controlled EMPEROR result falls well short of open-label seizure reductions (powered for 46-53%) or misses the endpoint, and a weak or failed Vineland-3 composite would undercut cognition claims and pricing",
+   "Competition from Lundbeck's bexicaserin (Phase 3 primary completion Dec 2026) and approved drugs (Fintepla, Epidiolex), plus SCN1A-targeted rivals Encoded ETX101 and Ionis ION337, could crowd the Dravet market",
+   "Elevated CSF protein in about 94% of long-term patients could bring label restrictions or monitoring, while cash lasting only into early 2028 forces dilutive financing and may squeeze the early-stage STK-002 program (PYC-001 is about 16 months ahead)"
+  ],
+  "checked": true
+ }
+}

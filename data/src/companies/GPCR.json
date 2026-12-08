@@ -1,0 +1,567 @@
+{
+ "ticker": "GPCR",
+ "name": "Structure Therapeutics Inc.",
+ "exchange": "Nasdaq (ADS)",
+ "hq": "South San Francisco, California",
+ "website": "https://www.structuretx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The SEC filing list through 16 Nov 2026 shows only the Q3 8-K (9 Nov), the 10-Q and Schedule 13G/A filings, and the press-release index shows nothing after 9 Nov 2026 (checked 28 Nov 2026).",
+ "profile": "clinical_stage",
+ "oneLiner": "Cayman Islands-incorporated, South San Francisco-based developer of oral small-molecule drugs for obesity and diabetes, led by the once-daily GLP-1 agonist aleniglipron, now in Phase 3.",
+ "whyOnList": "The stock trades near net cash: market cap $1.29bn against $1.24bn of cash, so the market values a Phase 3 oral GLP-1 (16.3% placebo-adjusted weight loss at 44 weeks in an 85-patient Phase 2) at about $50M. Catalysts in the next 18 months are three supplementary aleniglipron readouts in Dec 2026 and oral amylin multiple-dose data in 1H 2027; the pivotal ACCOMPLISH topline (2H 2028) falls outside the window. A clean amylin readout or a partnership could re-rate the stock, but cash only lasts to about end-2028 and launch funding is unsolved.",
+ "therapeuticAreas": [
+  "Obesity",
+  "Type 2 diabetes"
+ ],
+ "market": {
+  "price": 18,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1288.6,
+  "sharesBasicM": 71.59,
+  "sharesDilutedM": 75.5,
+  "sharesNote": "Basic: 214,771,065 ordinary shares at 31 Oct 2026 (10-Q cover) divided by 3 ordinary shares per ADS = 71.59M ADS equivalents; 18 x 71.59 = $1,288.6M. Diluted adds 1.54M ADSs of pre-funded warrants (Dec 2025 offering; the 10-Q's Q3 net loss per share implies about 219M weighted ordinary shares, equal to the cover count plus these warrants, so they appear still outstanding) plus an estimated 2.4M ADS equivalents for in-the-money options and RSUs. Option data: 15.355M options at 31 Dec 2025 with a $6.65 average exercise price per ordinary share in SEC XBRL data (about $19.95 per ADS, so only older, cheaper grants are in the money); RSU counts and the 30 Sep option table were not readable, so the 2.4M is an unverified estimate. No ATM sales in the nine months to 30 Sep 2026 and no later financing found, so no new financing shares.",
+  "cashUSDm": 1240,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, convertible notes or royalty financing. Operating lease liabilities of $6.8M (stockanalysis.com counts them as debt) are excluded.",
+  "quarterlyOpexUSDm": 156.3,
+  "runwayGuidance": "Cash, equivalents and short-term investments expected to fund projected operations and key clinical milestones, including Phase 3 registrational costs, through the end of 2028; excludes pre-commercialization costs such as commercial manufacturing (Q3 2026 release).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 104.86,
+  "analystRatingSummary": "15 Buy (11 Strong Buy, 4 Buy), 1 Hold, 0 Sell; mean target $104.86, median $100.50, range $70-$145 per stockanalysis.com, updated 13 Nov 2026. Targets are 4-6x the price; whether they have been cut since the Sep-Nov decline is unverified."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Genentech (Roche) took a non-exclusive license in Dec 2025 for $100M upfront (booked as other license income in Q4 2025; cash appears collected in Q1 2026 and is in the $1.24bn) and pays low-single-digit royalties on its oral GLP-1 program, which the 10-K ties to CT-996 (Roche now calls its Phase 2 compound tifeglipron; the naming link is unverified). The royalty is worth perhaps $10-30M risk-adjusted by my rough estimate; left at 0 because it cannot be sourced.",
+ "thesis": {
+  "bull": [
+   "Phase 3 ACCOMPLISH repeats the Phase 2 effect: ACCESS II showed 16.3% placebo-adjusted weight loss at 180 mg at 44 weeks, against 9.0% placebo-adjusted at 72 weeks (17.2 mg, n=730) on the approved Foundayo label. Cross-trial comparison only.",
+   "The 2.5 mg starting dose cuts early dropouts: adverse-event discontinuations were under 5% in the 72-week extension, versus 10.4% in the ACCESS Phase 2b and 8% overall on the Foundayo label.",
+   "No drug-induced liver injury and no QTc signal in more than 625 participants (company statement, Mar 2026), the issue that led Pfizer to stop its oral GLP-1 danuglipron (background, not re-verified).",
+   "Low-cost small-molecule manufacturing and 24 patent families expiring 2041-2045 make a large-volume, low-price oral launch viable.",
+   "At $18 the market pays about net cash for the whole pipeline, so a clean 2027 amylin readout or any partnership could re-rate the stock."
+  ],
+  "bear": [
+   "Aleniglipron would launch around mid-2030 as at least the fourth oral incretin behind Lilly's Foundayo (approved 1 Apr 2026), Novo's Wegovy pill (DKK 5.4bn of Q3 2026 sales) and Ozempic pill, with Novo's oral zenagamtide and Viking's oral VK2735 also in Phase 3.",
+   "Cash falls to near zero around the end of 2028 on Phase 3 spending; launch preparation needs another $1bn or more, likely raised around a binary 2H 2028 readout.",
+   "ACCESS II had 85 patients and used an efficacy estimand; Phase 3 results under a treatment-regimen analysis will be lower, and the 72-week open-label extension (16.2% from baseline, not placebo-adjusted) is no better than ACCESS II at 44 weeks.",
+   "The oral amylin program ACCG-2671 caused nausea in 4 of 5 healthy volunteers at 5 mg and vomiting in 3 of 5, and the first obesity data are only 12 weeks long.",
+   "The stock fell 81% from its 52-week high of $94.90 and 49% from 18 Sep ($35.00) while Viking rose 8% and Lilly rose 21%; no company filing explains the fall."
+  ],
+  "keyDebate": "Will ACCOMPLISH-1 and -2 show roughly 12-15% placebo-adjusted weight loss with single-digit dropouts in 2H 2028, and can Structure fund and sell a fourth-to-market oral without giving most of the value away through dilution or a partnership?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Topline from the 44-week Phase 2 body composition study of aleniglipron (n=71; primary endpoint percent change in fat mass by DXA)",
+   "assetId": "aleniglipron-obesity",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Weight loss is mostly fat, with lean mass a smaller share of weight lost than the range often cited for injectable incretins (not verified here), and tolerability in line with the 3.4% adverse-event discontinuation seen at interim (median 20 weeks).",
+   "sourceUrl": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Topline from the 30-week Phase 2 aleniglipron study in type 2 diabetes with overweight or obesity (NCT07400588, n=58, completed 18 Sep 2026; primary endpoints safety, HbA1c secondary)",
+   "assetId": "aleniglipron-type-2-diabetes",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Clean safety with no liver signal, placebo-adjusted HbA1c fall of about 1.0 point or more and clinically meaningful weight loss at up to 180 mg, with adverse-event discontinuation under 10%; informs ACCOMPLISH-2 (already enrolling) and any glycemic-control filing.",
+   "sourceUrl": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Topline from the Phase 1 SWITCH study moving patients from injectable GLP-1s to oral aleniglipron (12 weeks of maintenance)",
+   "assetId": "aleniglipron-obesity",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Patients keep most of their injectable weight loss after switching, with few GI dropouts, supporting a switch-from-injectable market.",
+   "sourceUrl": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Phase 1 start of ACCG-3535, second oral amylin/calcitonin receptor agonist",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "First participant dosed on schedule; adds a back-up amylin candidate if ACCG-2671 tolerability disappoints.",
+   "sourceUrl": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "FY2026 results and 10-K: year-end cash, 2027 spend and runway wording (the FY2025 results and 10-K came on 26 Feb 2026)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Cash near $1.1bn at year-end, runway still guided through 2028 and Phase 3 enrollment ahead of plan.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926020562/gpcr-20251231x10k.htm"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Completion of enrollment in ACCOMPLISH-1 (n=3,600) and ACCOMPLISH-2 (n=1,100); a Sep 2028 primary completion date and 76-week treatment imply last patients in around April 2027 (company has not guided)",
+   "assetId": "aleniglipron-obesity",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Both trials fully enrolled by mid-2027, keeping the 2H 2028 topline on schedule.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07654361"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "Topline from the 84-day Phase 1/2a multiple-ascending-dose study of oral amylin agonist ACCG-2671 in adults with obesity, including a cohort on a stable injectable GLP-1",
+   "assetId": "accg-2671-obesity",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Placebo-adjusted weight loss of 8% or more at 12 weeks with weekly dosing and nausea or vomiting in under 40% of patients; the single-dose healthy-volunteer study had nausea in 4 of 5 at 5 mg.",
+   "sourceUrl": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-positive-clinical-data-across-oral-t093aig08adk.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Start of the clinical trial combining the oral amylin agonist with aleniglipron (moved from Q4 2026 to 2027 in the Q3 release)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Trial starts in 2027, using ACCG-2671 MAD data to pick doses.",
+   "sourceUrl": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
+  },
+  {
+   "date": "2028-03-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Dec 2027 to May 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Equity raise (ATM, with about $341.5M of capacity left) or an ex-US or co-commercialization partnership for aleniglipron to fund pre-commercial costs not covered by the end-2028 runway; timing is my inference and may fall after the 2H 2028 topline",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "A partnership with at least $300M upfront, or an equity raise at or above $25 a share, extending funding into 2030.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926124503/gpcr-20260930x10q.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "aleniglipron-obesity",
+   "drug": "aleniglipron",
+   "brand": "",
+   "codes": "GSBR-1290",
+   "indication": "Chronic weight management (obesity, or overweight with at least one comorbidity)",
+   "modality": "small molecule",
+   "target": "GLP-1 receptor",
+   "mechanism": "Once-daily oral, biased small-molecule agonist of the GLP-1 receptor that selectively activates G-protein signaling.",
+   "stage": "Phase 3",
+   "stageDetail": "ACCOMPLISH-1 (NCT07654361, n=3,600) started 13 Jul 2026 and ACCOMPLISH-2 (NCT07654374, n=1,100 with type 2 diabetes) started 17 Jul 2026, after positive FDA end-of-Phase 2 feedback; primary completion Sep 2028, topline 2H 2028.",
+   "designations": "None found (no Fast Track, Breakthrough or similar designation in the 10-K, company releases or trial records).",
+   "rights": "Wholly owned worldwide through subsidiary Gasherbrum Bio; no partner. Phase 3 sites listed so far are US only (71 sites).",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Wholly owned primary-care band is 40-55. I model a US launch by Structure (55% of sales) at 48% pre-tax margin and a partner ex-US (45% of sales) where Structure keeps about 30% via profit share or royalty: 0.55 x 48 + 0.45 x 30 = 39.9, rounded to 40. No third-party royalty on aleniglipron found; the Schrodinger royalties in the 10-K relate to the amylin (Aconcagua) and LPA1R (Lhotse) programs.",
+   "peakSalesUSDm": 3500,
+   "peakSalesBasis": "My estimate for a fourth-to-market oral GLP-1 launching about 2030: about 7% of an oral obesity market near $50bn. A first-pass consensus figure of $2.74bn for 2032 revenue (seed note) could not be checked because stockanalysis.com 2027-28 estimates are paywalled. Cut from the seed's $5.0bn because Foundayo and the Wegovy pill are already on the market.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.6,
+   "yearsToPeak": 7,
+   "loeYear": 2044,
+   "loeBasis": "10-K: 24 patent families expected to expire 2041-2045 before term adjustment or extension; the composition-of-matter family is not identified. I assume the earliest family (2041) is composition of matter and that patent term extension reaches the 14-years-after-approval cap, about 2044 for approval around mid-2030. Unverified. NCE exclusivity alone would end about 2035.",
+   "remainingDevCostUSDm": 1200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 68,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate is 50-58%. Raised because the mechanism is validated (Foundayo and Wegovy pill approved), Phase 3 repeats the Phase 2 endpoint (percent body-weight change) after positive FDA end-of-Phase 2 feedback, and ACCESS II was strongly positive at 16.3% placebo-adjusted. Held below 80% because ACCOMPLISH-1 is about 42 times larger than ACCESS II (85 patients), the efficacy estimand flatters Phase 2, tolerability at the 2.5 mg start rests on small interim data, and rare liver injury has sunk earlier oral GLP-1 programs. Approval is set 7 points below the readout for FDA and manufacturing risk. The readout falls outside the 18-month window.",
+   "keyTrial": "ACCOMPLISH-1: Phase 3, n=3,600 (excludes diabetes), randomized double-blind placebo-controlled, 45, 90 or 180 mg or placebo after a 2.5 mg start with 4-week steps, at least 76 weeks, primary endpoint percent change in body weight at week 76. ACCOMPLISH-2: n=1,100 with obesity or overweight and type 2 diabetes, same design and endpoint.",
+   "efficacy": "ACCESS Phase 2b (n=230, 36 weeks): placebo-adjusted weight change -8.2%, -9.8%, -11.3% at 45, 90, 120 mg (all p<0.0001; Nature Medicine, June 2026). ACCESS II (n=85, 44 weeks, efficacy estimand): placebo-adjusted -14.7%, -16.3%, -16.0% at 120, 180, 240 mg (p<0.0001; placebo +1.1%). Open-label extension at 72 weeks, not placebo-adjusted: -11.6%, -14.4%, -16.2% for the original 45, 90, 120 mg arms titrated up to 180 mg, no plateau in the top two. Foundayo label for comparison: -9.0% placebo-adjusted at 17.2 mg, 72 weeks, n=730 (Trial 1).",
+   "safety": "Treatment-related discontinuations were 10.4% in ACCESS, 3.7% (1 of 27) in ACCESS II weeks 28-44, and under 5% in the 72-week extension with a 2.5 mg start (2.0% at interim). Mostly mild to moderate GI events, worst during titration. No drug-induced liver injury, no QTc prolongation and no persistent liver-enzyme elevation reported in more than 625 participants (Mar 2026); some enzyme elevations resolved without discontinuation. No clinical holds. Class labeling (Foundayo) carries a boxed thyroid C-cell tumor warning and pancreatitis warnings; assume the same for aleniglipron.",
+   "evidenceGaps": "No Phase 3 data. ACCESS II is small and uses an efficacy estimand, with no treatment-regimen result. The extension is open-label and not placebo-adjusted. No head-to-head against Foundayo or Wegovy pill. No cardiovascular outcomes data. Liver safety at Phase 3 scale and 76-week durability are untested.",
+   "nextCatalyst": "Q4 2026 (about 15 Dec): body composition, type 2 diabetes and SWITCH toplines. ACCOMPLISH topline is 2H 2028, outside the 18-month window.",
+   "competition": "Eli Lilly's Foundayo (orforglipron) was approved 1 Apr 2026; Novo Nordisk's Wegovy pill is on sale in eight markets with Q3 2026 sales of DKK 5.4bn, and its Ozempic pill launched in the US in May. Novo's oral zenagamtide began Phase 3 (AMAZE 9) in Sep 2026, Viking's oral VK2735 Phase 3 trials (SUNRISE-1 and -2) are listed to start Nov 2026, and Roche's tifeglipron completed a 352-patient obesity Phase 2 in Apr 2026. Aleniglipron's Phase 2 weight loss is higher than Foundayo's label results, but cross-trial comparisons are weak.",
+   "categoryName": "Obesity: oral GLP-1 receptor agonists",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Foundayo/orforglipron (Eli Lilly, approved Apr 2026), Wegovy pill/oral semaglutide (Novo Nordisk, approved), oral zenagamtide (Novo Nordisk, Phase 3), oral VK2735 (Viking Therapeutics, Phase 3), tifeglipron (Roche, Phase 2); HS-10535 (Merck/Hansoh) and HRS-7535 (Kailera/Hengrui) not verified this session",
+   "risks": [
+    "Phase 3 weight loss or dropout rate falls short of Foundayo or Wegovy pill",
+    "Liver or other safety signal emerges in 4,700 patients",
+    "Launch in 2030 into a crowded, falling-price oral market",
+    "Pre-commercial funding gap forces dilutive financing or a partner on poor terms"
+   ],
+   "sources": [
+    {
+     "name": "Structure Therapeutics Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html",
+     "date": "2026.11.09"
+    },
+    {
+     "name": "Structure Therapeutics Q2 2026 results press release (Phase 3 design, doses)",
+     "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-second-quarter-2026-financial-results-f2cty5dm2cz9.html",
+     "date": "2026.08.06"
+    },
+    {
+     "name": "Structure press release: ACCESS 72-week extension and amylin Phase 1 data",
+     "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-positive-clinical-data-across-oral-t093aig08adk.html",
+     "date": "2026.09.08"
+    },
+    {
+     "name": "Structure ACCESS II topline release",
+     "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-positive-topline-data-from-phase-2-cevqxq23e3tq.html",
+     "date": "2026.03.16"
+    },
+    {
+     "name": "Nature Medicine, ACCESS Phase 2b abstract (PubMed 42249138)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42249138/",
+     "date": "2026.06.05"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07654361 (ACCOMPLISH-1)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07654361",
+     "date": "2026.08.10"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07654374 (ACCOMPLISH-2)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07654374",
+     "date": "2026.10.20"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07169942 (body composition study)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07169942",
+     "date": "2026.10.14"
+    },
+    {
+     "name": "Structure FY2025 Form 10-K (patent expiry, Genentech license)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926020562/gpcr-20251231x10k.htm",
+     "date": "2026.02.26"
+    },
+    {
+     "name": "FOUNDAYO (orforglipron) label, DailyMed",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ac446c5-feba-474f-a103-23facb9b5c62",
+     "date": "2026.07.29"
+    },
+    {
+     "name": "FDA Novel Drug Approvals 2026 (Foundayo approved 4/1/2026)",
+     "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+     "date": "2026.11.24"
+    },
+    {
+     "name": "Novo Nordisk Q3 2026 release (Wegovy pill sales, zenagamtide)",
+     "url": "https://www.stocktitan.net/news/NVO/novo-raises-full-year-outlook-on-continued-glp-1-momentum-with-third-pkn6ybrl9otd.html",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "ClinicalTrials.gov oral VK2735 Phase 3 (NCT07868835, NCT07868939)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VK2735&pageSize=20",
+     "date": "2026.11.28"
+    }
+   ]
+  },
+  {
+   "id": "aleniglipron-type-2-diabetes",
+   "drug": "aleniglipron",
+   "brand": "",
+   "codes": "GSBR-1290",
+   "indication": "Type 2 diabetes (glycemic control indication, separate from obesity with diabetes in ACCOMPLISH-2)",
+   "modality": "small molecule",
+   "target": "GLP-1 receptor",
+   "mechanism": "Once-daily oral small-molecule GLP-1 receptor agonist that lowers blood glucose and body weight.",
+   "stage": "Phase 2",
+   "stageDetail": "31-week Phase 2 (NCT07400588, n=58) completed 18 Sep 2026; topline guided for Q4 2026; no diabetes-specific Phase 3 announced (ACCOMPLISH-2 is a weight-management trial in people with diabetes).",
+   "designations": "None found.",
+   "rights": "Wholly owned worldwide through Gasherbrum Bio.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Same primary-care band and US/ex-US blend as the obesity line: 0.55 x 48 + 0.45 x 30 = 40. No third-party royalty found.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate of incremental glycemic-control sales beyond the diabetes patients already counted in the obesity line (ACCOMPLISH-2 covers obesity with diabetes); the diabetes market is crowded with Foundayo, Rybelsus and Ozempic pill, and generics.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 5,
+   "loeYear": 2044,
+   "loeBasis": "Same patent estate as the obesity line (24 families expiring 2041-2045 before extensions); see the obesity line for the extension assumption.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 15,
+   "posRationale": "The next event is a Phase 2 with safety primary endpoints and a validated mechanism, so a clean readout is likely. Approval probability starts at the Phase 2 base rate (about 15%) and is cut to 12% because no glycemic Phase 3 is planned or funded and obesity is the priority.",
+   "keyTrial": "NCT07400588: Phase 2, n=58, randomized double-blind placebo-controlled, aleniglipron up to 180 mg once daily versus placebo in type 2 diabetes with BMI of 27 or more, 31 weeks; primary endpoints safety and tolerability; HbA1c, weight and fasting glucose are secondary.",
+   "efficacy": "No results yet. ACCESS and its extension show weight loss but in people without diabetes.",
+   "safety": "No diabetes-specific safety data yet; the program-wide record shows no drug-induced liver injury in more than 625 participants.",
+   "evidenceGaps": "No HbA1c data, no Phase 3 plan, and a small sample.",
+   "nextCatalyst": "Q4 2026 (about 15 Dec): topline from the 30-week diabetes study.",
+   "competition": "Oral GLP-1 options are Foundayo (Lilly) and the Novo Nordisk pills, plus generics and injectables. Roche's tifeglipron is in a 330-patient Phase 2 in type 2 diabetes (NCT07112872, primary completion Feb 2028).",
+   "categoryName": "Type 2 diabetes: oral GLP-1 receptor agonists",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Foundayo/orforglipron (Eli Lilly), Rybelsus and Ozempic pill/oral semaglutide (Novo Nordisk), tifeglipron (Roche, Phase 2), injectable semaglutide (Novo Nordisk), tirzepatide (Eli Lilly)",
+   "risks": [
+    "No Phase 3 funded or planned",
+    "Crowded market with generic and low-price competition",
+    "Small Phase 2 may not show an HbA1c reduction that supports registration"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07400588",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400588",
+     "date": "2026.10.21"
+    },
+    {
+     "name": "Structure Therapeutics Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html",
+     "date": "2026.11.09"
+    },
+    {
+     "name": "ClinicalTrials.gov: Roche tifeglipron studies (NCT07112872, NCT07081958)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=CT-996&pageSize=10",
+     "date": "2026.11.28"
+    }
+   ]
+  },
+  {
+   "id": "accg-2671-obesity",
+   "drug": "ACCG-2671",
+   "brand": "",
+   "codes": "ACCG-2671",
+   "indication": "Chronic weight management (obesity), monotherapy and combination with GLP-1 agonists",
+   "modality": "small molecule",
+   "target": "Amylin and calcitonin receptors (dual amylin/calcitonin receptor agonist, DACRA)",
+   "mechanism": "Oral dual agonist of the amylin and calcitonin receptors with a half-life of about 6 days, intended for daily or weekly dosing.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1/2a single-ascending-dose results reported 8 Sep 2026; 84-day multiple-ascending-dose study in adults with obesity is dosing, topline guided for 1H 2027.",
+   "designations": "None found.",
+   "rights": "Wholly owned worldwide through subsidiary Aconcagua Bio; Schrodinger is owed milestones and low-single-digit royalties under the 2023 Aconcagua agreement.",
+   "econType": "owned",
+   "netMarginPct": 37,
+   "econNote": "Primary-care band with the same US/ex-US blend as aleniglipron (0.55 x 48 + 0.45 x 30 = 39.9) less an assumed 3% royalty to Schrodinger (10-K says low single digit; rate not disclosed in the text I could open): 39.9 - 3 = about 37.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "My estimate: about 6-8% of a roughly $30bn oral amylin and combination market in the mid-2030s; no analyst estimate found. Not additive with aleniglipron monotherapy sales.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "Assumed from patent filings around 2024-2025 (Aconcagua owns 13 patent families); the 10-K text I opened gives no expiry. Unverified.",
+   "remainingDevCostUSDm": 500,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 7,
+   "posBaseRatePct": 15,
+   "posRationale": "Phase 1 base rate for metabolic is about 15% (5-15 typical for Phase 1). Cut to 7% because efficacy is a single 10 mg dose (-3.3% at day 24, n=6), nausea hit 4 of 5 at 5 mg, and no oral amylin drug is approved. Remaining development cost of $500M includes about $50M of expected Schrodinger milestones (up to $89M in total, $12M paid through Jan 2026).",
+   "keyTrial": "Phase 1/2a: SAD portion n=31 healthy adults (1, 2, 5, 10 mg or placebo); MAD portion is placebo-controlled, 84 days, five cohorts in adults with obesity, including daily and weekly dosing and one cohort on a stable injectable GLP-1.",
+   "efficacy": "Single 10 mg dose (n=6): 3.3% mean weight loss at day 24; CTX-1 (a bone resorption marker) fell about 60% by day 2 across active cohorts.",
+   "safety": "No serious adverse events, no drug-related discontinuations, no drug-induced liver injury. Nausea 4 of 5 and vomiting 3 of 5 at 5 mg; GI events in 6 of 6 at 10 mg; none at placebo, 1 or 2 mg. Calcitonin-receptor activity raises a bone-resorption question that needs long-term data.",
+   "evidenceGaps": "No data in people with obesity yet; tolerability at weight-loss doses is unknown; no long-term bone data.",
+   "nextCatalyst": "1H 2027 (about 15 Apr 2027): ACCG-2671 MAD topline.",
+   "competition": "Novo Nordisk's CagriSema (21% weight loss at 68 weeks in REDEFINE 9; Novo is preparing a US launch for early 2027, subject to approval) and injectable amylin analogs lead the class; no oral amylin agonist is approved. Structure's pitch is an oral, weekly-capable agent for use alone or with aleniglipron.",
+   "categoryName": "Obesity: amylin and calcitonin receptor agonists",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "CagriSema (Novo Nordisk, US launch targeted early 2027), cagrilintide (Novo Nordisk), petrelintide (Zealand Pharma/Roche), eloralintide (Eli Lilly); the last three not verified this session",
+   "risks": [
+    "GI intolerance at weight-loss doses",
+    "Bone safety question from calcitonin receptor activity",
+    "Unproven oral amylin class",
+    "Early development funded without a partner"
+   ],
+   "sources": [
+    {
+     "name": "Structure press release: ACCG-2671 SAD data",
+     "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-positive-clinical-data-across-oral-t093aig08adk.html",
+     "date": "2026.09.08"
+    },
+    {
+     "name": "Structure Therapeutics Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html",
+     "date": "2026.11.09"
+    },
+    {
+     "name": "Structure FY2025 Form 10-K (Aconcagua and Schrodinger terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926020562/gpcr-20251231x10k.htm",
+     "date": "2026.02.26"
+    },
+    {
+     "name": "Novo Nordisk Q3 2026 release (CagriSema)",
+     "url": "https://www.stocktitan.net/news/NVO/novo-raises-full-year-outlook-on-continued-glp-1-momentum-with-third-pkn6ybrl9otd.html",
+     "date": "2026.11.04"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Structure Therapeutics Q3 2026 results press release",
+   "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html",
+   "date": "2026.11.09"
+  },
+  {
+   "name": "Form 10-Q for quarter ended 30 Sep 2026 (partial read: no equity or subsequent-events notes visible)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926124503/gpcr-20260930x10q.htm",
+   "date": "2026.11.09"
+  },
+  {
+   "name": "Q2 2026 results press release",
+   "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-second-quarter-2026-financial-results-f2cty5dm2cz9.html",
+   "date": "2026.08.06"
+  },
+  {
+   "name": "Q4 and FY2025 results press release (other license income $100M)",
+   "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-fourth-quarter-and-full-year-2025-np2t8p15i3oq.html",
+   "date": "2026.02.26"
+  },
+  {
+   "name": "Closing of upsized Dec 2025 offering (pre-funded warrants)",
+   "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-announces-closing-of-upsized-747-5-million-7w8ffx2xpo68.html",
+   "date": "2025.12.11"
+  },
+  {
+   "name": "Corporate presentation filed as 8-K Exhibit 99.2 (March 2026; no newer deck found, ir site returned 403)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926028023/tm268880d1_ex99-2.htm",
+   "date": "2026.03.16"
+  },
+  {
+   "name": "Form 10-K FY2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926020562/gpcr-20251231x10k.htm",
+   "date": "2026.02.26"
+  },
+  {
+   "name": "SEC XBRL: options outstanding at 31 Dec 2025 (15.355M, $6.65 average exercise price)",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001888886/us-gaap/ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber.json",
+   "date": "2026.02.26"
+  },
+  {
+   "name": "stockanalysis.com GPCR statistics",
+   "url": "https://stockanalysis.com/stocks/gpcr/statistics/",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "stockanalysis.com GPCR forecast (analyst targets)",
+   "url": "https://stockanalysis.com/stocks/gpcr/forecast/",
+   "date": "2026.11.13"
+  },
+  {
+   "name": "stockanalysis.com GPCR price history",
+   "url": "https://stockanalysis.com/stocks/gpcr/history/",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "Finviz GPCR quote and headline list",
+   "url": "https://finviz.com/quote.ashx?t=GPCR",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "SEC EDGAR submissions index for CIK 1888886",
+   "url": "https://data.sec.gov/submissions/CIK0001888886.json",
+   "date": "2026.11.28"
+  }
+ ],
+ "researchNotes": "CORRECTIONS TO THE DRAFT: (1) ltmRevenue changed from 100 to 0: the $100M Genentech payment was booked as other license income in Q4 2025 (not revenue), the 10-Q shows no revenue line, and stockanalysis.com shows revenue n/a; Q4 2025 operating income was $24.0M, not the $13.7M in the draft. (2) ACCG-2671 carries a low-single-digit Schrodinger royalty and up to $89M of milestones ($12M paid) under the Aconcagua agreement; the draft said no royalty. Margin cut 40 to 37 and development cost raised 450 to 500. (3) ACCOMPLISH-1 is about 42 times larger than ACCESS II, not 14 times. (4) Launch moved 2030.3 to 2030.6 (primary completion Sep 2028, filing about mid-2029, 12-month NME review); LOE moved 2043 to 2044 using the 14-year-from-approval extension cap (assumption). (5) Diabetes line approval probability cut 18 to 12 and development cost 400 to 300; HbA1c is a secondary endpoint, not primary. (6) Viking's oral Phase 3 start is Nov 2026 (listed), not Oct. (7) ACCESS II release date is 16 Mar 2026 (Stock Titan, 8-K deck same date); Finviz lists 5 Mar, conflict unresolved, Stock Titan treated as more credible. (8) Removed the unsourced Sep 2026 Novo M&A article claim. (9) Equity raise catalyst date moved to the window midpoint; FY2026 results importance cut to low; enrollment completion estimate moved to around Apr 2027. (10) Foundayo approval date (1 Apr 2026) and the stock's move since 18 Sep ($35.00 to $18.19, -48%; Viking +8%, Lilly +21%) are now verified. MODEL CHECK: with revised inputs the model value is about $29-30 per diluted share (obesity rNPV about $1.07bn, diabetes about -$0.05bn, amylin about -$0.03bn, plus $1.24bn cash; my approximation of the model), still about 65% above $18, outside the 50% band. I could not close the gap with input fixes. Not captured in the lines: pre-launch G&A (about $87M a year at the Q3 rate, roughly $300M to 2030, about $4 a share), launch-ramp losses and pre-commercial manufacturing, which push value to about $24-26 a share (35-45% above the price). Probabilities and peak sales are not tilted: at $2.0bn peak sales and 55% approval odds the obesity line is worth about zero and the equity about net cash. UNVERIFIED: option and RSU dilution (2.4M ADS estimate); whether the $100M Genentech payment was collected in Q1 2026 (inferred from prepaid assets falling from $124.1M to $35.2M); consensus revenue figures from the seed ($136M 2028, $820M 2030, $2.74bn 2032); ACCG-2671 patent expiry; aleniglipron composition-of-matter expiry; Foundayo's $149 monthly self-pay price (removed); Pfizer danuglipron liver history (background); petrelintide, eloralintide, HS-10535, HRS-7535 details; whether Roche's tifeglipron is the same compound as CT-996 (ClinicalTrials.gov lists CT-996 and RO7795081 separately). CONFLICTS: shares 71.59M (10-Q cover / 3) versus stockanalysis.com 71.59M and Finviz 71.36M (the balance-sheet figure at 30 Sep); I used the cover. Analysts: Finviz lists 15 (14 Buy, 1 Hold, mean $105.38), stockanalysis.com 16 (mean $104.86); used stockanalysis.com. The 10-Q Stock Titan and SEC text I opened was truncated before the equity, subsequent-events and liquidity notes; the going-concern statement I saw says cash funds operations for at least 12 months. EXCLUDED: ACCG-3535 (Phase 1 start Q4 2026), GLP-1/amylin combination (2027 start), LPA1R program LTSE-2578 with Schrodinger, renal and hepatic impairment Phase 1 studies, other preclinical programs. Phase 3 topline (2H 2028) and NDA filing (about 2029) fall outside the catalyst window. The unexplained 48% fall since 18 Sep (35.07 on 28 Sep to 22.88 on 20 Oct) coincides with insider Form 144 (21 Sep) and Form 4 (22 Sep) filings and three Schedule 13G/A filings (5 and 16 Nov), but the filings do not show who sold.",
+ "valueCase": {
+  "whyCheap": "The market values the company at about its cash: enterprise value is roughly $50M against $1.24bn of cash, so the Phase 3 program is priced near zero. Filings support these reasons: aleniglipron would be a late entrant behind Foundayo, the Wegovy pill and Ozempic pill; the pivotal readout is 2H 2028; and cash of $1.24bn funds operations only to about end-2028, excluding launch costs. The 48% fall since 18 Sep was not mirrored by peers and no company event explains most of it.",
+  "marketFears": [
+   "Cash of $1.24bn is spent on Phase 3 by end-2028 and a launch needs $1bn or more of new equity at a depressed price",
+   "Aleniglipron arrives around mid-2030 as a fourth-to-market oral at low net prices, with peak sales well under analyst models",
+   "Phase 3 weight loss under a treatment-regimen analysis is closer to Foundayo's 9% than the 16% seen in 85 Phase 2 patients",
+   "Oral amylin ACCG-2671 is too GI-intolerant to add value, and liver safety at Phase 3 scale is unproven"
+  ],
+  "closesGap": [
+   {
+    "event": "Body composition, type 2 diabetes and SWITCH toplines (Q4 2026)",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "FY2026 results: year-end cash, 2027 spend and runway wording",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "ACCOMPLISH enrollment completion (estimated)",
+    "date": "2027-04-15"
+   },
+   {
+    "event": "ACCG-2671 84-day multiple-ascending-dose topline (1H 2027)",
+    "date": "2027-04-15"
+   },
+   {
+    "event": "Equity raise or partnership to fund pre-commercial costs (estimated)",
+    "date": "2028-03-15"
+   },
+   {
+    "event": "ACCOMPLISH-1 and -2 topline (2H 2028, outside the 18-month window but the deciding event)",
+    "date": "2028-10-15"
+   }
+  ],
+  "trapRisks": [
+   "Raising $1bn or more at $18-25 a share would add 40-55M ADSs (55-75% dilution) before the Phase 3 result is known",
+   "An ex-US or co-promotion partner could take 40-50% of aleniglipron economics for a modest upfront",
+   "Peak sales below $2bn or Phase 3 approval odds near 55% erase most of the Phase 3 value (model value goes to about net cash)",
+   "G&A, pre-commercial and amylin spending could use cash on projects with a 7% approval chance"
+  ],
+  "financing": "Runway is about 9 quarters from 30 Sep 2026 (through end-2028 per management): Q3 operating expense of $156.3M less $12.7M non-cash share compensation and $11.7M interest income is about $132M net cash burn a quarter, so $1.24bn lasts roughly 9 quarters, and rising Phase 3 spend leaves little margin. The next financing is needed before launch, in 2028-2029, for $1bn or more; the ATM has about $341.5M available (19M ADSs, about 26% dilution at $18), and a $1bn raise at $18 would be about 55M new ADSs.",
+  "verdict": "Value trap risk",
+  "verdictReason": "My model value is about $29-30 a share ($24-26 after pre-launch costs) against $18, but nearly all of it sits in a Phase 3 asset whose funding runs out around end-2028, so a raise or partnership could transfer much of the value to new holders. The gap is within the error of peak sales and probability inputs."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "aleniglipron",
+  "reason": "Aleniglipron's proof is one 85-patient controlled Phase 2 (ACCESS II, 16.3% placebo-adjusted, efficacy estimand); the record itself expects Phase 3 to land lower at roughly 12-15%, the 72-week open-label extension was no better than the 44-week result, and no pivotal trial reads out until 2H 2028 (68% approval probability, 2044 exclusivity, $3.5bn peak-sales estimate). It also stacks several weaknesses instead of one: a launch around mid-2030 as at least the fourth oral incretin, only a 40% share of economics given an ex-US partner, no funding for launch (cash of $1.24bn lasts to about end-2028), and no real second leg, since the amylin ACCG-2671 is Phase 1 at 7% approval probability and the diabetes line is an unfunded Phase 2 at 12%.",
+  "exclusivityThrough": "2044",
+  "threats": [
+   "Late entry around mid-2030 behind Foundayo and the Wegovy and Ozempic pills, with Novo's oral zenagamtide and Viking's oral VK2735 also in Phase 3, compressing share and pricing for a fourth-to-market oral",
+   "Phase 3 ACCOMPLISH-1 and -2 (2H 2028) may show less than the Phase 2 result under a treatment-regimen analysis with higher dropouts, and the binary readout would leave a single-asset company without a fallback",
+   "Cash runs out near end-2028 and launch needs another $1bn or more, forcing dilution or a partnership that gives away value; the only other pipeline asset (oral amylin ACCG-2671) has just Phase 1 data from 6 patients with nausea in 4 of 5 at 5 mg"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 165,
+  "annualBasis": "Opex is $156.3M a quarter (about $625M a year); the record puts pre-launch G&A at about $87M a year at the Q3 rate and does not split G&A from R&D otherwise (the research notes). The model charges about $459M a year of drug development, so the remaining about $79M (625 - 87 - 459) is research on no listed drug (ACCG-3535, LPA1R, preclinical, the combination study); the pre-commercial build is not quantified in the record, so none is added at today's run-rate and it goes into the raise, and Genentech royalties stay out because the record leaves them unsourced.",
+  "untilYear": 2032.6,
+  "untilBasis": "Modelled launch of aleniglipron is 2030.6 plus two years; the company has no partner or sales until then, and stepped margins (16%, 24%, 32% of sales on a 7-year ramp to $3.5bn) first exceed about $165M a year of overhead and research in the second launch year, which ends about 2032.6.",
+  "raiseUSDm": 1000,
+  "raiseBasis": "Cash of $1,240M funds about 9 quarters at about $132M net burn (matches guidance through end-2028, which excludes pre-commercial costs), leaving about nothing. 2029 to mid-2030 (1.6 years) needs about $700M (opex about $490M a year less about $50M non-cash share compensation) plus a pre-commercial build of about $100-150M the record does not quantify; the launch years to 2032.6 need about $180M after about $320M of stepped margins (about $300M a year of overhead, research and the other drugs, less share compensation); total about $1.0bn, with no debt falling due, no revenue or partner cash the record supports, and in line with the record's 'needed before launch, $1bn or more' (about 55M new ADSs at $18, against an ATM with $341.5M left).",
+  "_checkNote": "The estimate checks against the record: G&A $87M a year is sourced, the $79M residual of research on no listed drug is consistent with $625M opex less $87M less the model's $459M, and 2032.6 follows the launch-plus-two rule and the stepped margins. My raise recomputation gives about $0.9-1.2bn (the colleague's 490 a year for 2029-30 leaves no separate pre-commercial build, offset by non-cash share compensation and interest income), so $1.0bn stands; only the basis wording was tightened."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "aleniglipron-obesity",
+  "drug": "aleniglipron",
+  "indication": "Chronic weight management (obesity, or overweight with at least one comorbidity)",
+  "evidence": "ACCESS II (randomized, placebo-controlled Phase 2, n=85, 44 weeks, efficacy estimand) gave placebo-adjusted weight loss of -14.7%, -16.3% and -16.0% at 120, 180 and 240 mg (all p<0.0001; placebo +1.1%); the larger ACCESS Phase 2b (n=230, 36 weeks) gave -8.2%, -9.8% and -11.3% at 45, 90 and 120 mg (all p<0.0001). There is no Phase 3 data, no treatment-regimen result, and the 72-week extension (-16.2% at best) is open-label and not placebo-adjusted.",
+  "vsStandard": "Foundayo's label shows -9.0% placebo-adjusted at 72 weeks (n=730), against -16.3% for aleniglipron at 44 weeks in 85 patients, but the record warns the cross-trial comparison is weak, the efficacy estimand flatters Phase 2, and it expects Phase 3 nearer 12-15%. The Phase 2b result (-11.3% at 36 weeks) is only modestly above Foundayo, and there is no head-to-head.",
+  "mechanism": "Yes: the target is the GLP-1 receptor, validated in obesity by the approved oral drugs Foundayo (orforglipron, approved 1 Apr 2026) and the Wegovy pill.",
+  "path": "Phase 3 ACCOMPLISH-1 (n=3,600) and ACCOMPLISH-2 (n=1,100, type 2 diabetes) started in July 2026 on the same percent body-weight endpoint (week 76) after what the record calls positive FDA end-of-Phase 2 feedback; the record shows no documented FDA agreement on the design (no special protocol assessment), no Fast Track or Breakthrough designation, and filing is expected around mid-2029.",
+  "risk": "Phase 3 weight loss under a treatment-regimen analysis and with higher dropouts lands near Foundayo's roughly 9% rather than the 16% seen in 85 Phase 2 patients (with liver safety at 4,700-patient scale untested), leaving a fourth-to-market oral with little value.",
+  "provesIt": {
+   "event": "ACCOMPLISH-1 and -2 topline (2H 2028; the nearer Q4 2026 toplines are body composition, type 2 diabetes and SWITCH studies, which would not change the grade)",
+   "date": "2028-10-15"
+  },
+  "_checkNote": "Downgraded from Strong signal to Early signal because the record only says Phase 3 began after \"positive FDA end-of-Phase 2 feedback\" and documents no agreed pivotal design, and the controlled proof is a single 85-patient efficacy-estimand Phase 2 that the record itself expects Phase 3 to undercut. The numbers in the original text were all supported by the record, so only the grade and the path, evidence and vsStandard wording changed."
+ }
+}

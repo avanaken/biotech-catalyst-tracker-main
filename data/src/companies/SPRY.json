@@ -1,0 +1,674 @@
+{
+ "ticker": "SPRY",
+ "name": "ARS Pharmaceuticals, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Diego, California",
+ "website": "https://www.ars-pharma.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR submissions feed (fetched 2026-11-26, filings through 2026-11-09) shows only the 10-Q and an 8-K (Items 2.02 and 9.01) on 2026-11-05, then Form 4 and Form 144 filings, with no S-3, 424B, 13D/G, SC TO or merger filings. The Credit Agreement lists a change in control as an event of default, and the ALK U.S. co-promotion contract carries a mid-seven to low-eight-digit fee if ARS terminates it in a change of control.",
+ "profile": "commercial_stage",
+ "oneLiner": "ARS Pharma sells neffy, the first needle-free epinephrine nasal spray for severe allergic reactions (anaphylaxis), directly in the US and through partners in Europe, the UK, Japan, China, Canada, Australia and New Zealand.",
+ "whyOnList": "It screens cheap because the share price fell 73% in 2026 to $3.10 after payer setbacks, a CEO change and flat US share, even though US neffy net sales rose each quarter ($17.5M, $26.2M, $33.4M) and management targets cash-flow breakeven by end 2027. The next 18 months bring ARS-2 interim data (Q1 2027), the Aquestive Anaphylm FDA date (2027-03-16) and the first Lupin patent-stay expiry (2028-02-13), each able to move the stock sharply.",
+ "therapeuticAreas": [
+  "Allergy and anaphylaxis",
+  "Chronic spontaneous urticaria"
+ ],
+ "market": {
+  "price": 3.1,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 311.6,
+  "sharesBasicM": 100.528,
+  "sharesDilutedM": 102.3,
+  "sharesNote": "Basic: 100,528,400 common shares on the 10-Q cover at 2026-11-03 (single class); 3.10 x 100.528 = $311.6M, matching stockanalysis.com. Diluted: basic + 0.045M warrants (10-Q Note 11) + about 1.7M net shares from in-the-money options by the treasury method (estimate). Options: 19.82M outstanding at 2026-09-30 with weighted average strike $8.17 (13.28M exercisable at $7.54), aggregate intrinsic value $10.6M at the $4.31 closing price on 9/30, which gives about 2.5M net shares at $4.31 and roughly 1.4M-2.1M at $3.10 because the strike distribution is not disclosed. No RSUs, pre-funded warrants or convertible notes. Cash is the 2026-09-30 balance; no financing since (no S-3 or 424B in the EDGAR feed). The $200M Cantor at-the-market program and the shelf had no sales through 2026-09-30.",
+  "cashUSDm": 138.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 125,
+  "debtNote": "Face value of term loans under the Credit Agreement (agent RA Capital Agency Services; lenders are affiliates of RA Capital and OMERS): $100M Term A (2025-09-29) + $25M Term B (funded 2026-09-25); carrying value $121.8M net of discount. Interest 5.50% plus the greater of 3-month SOFR or 3.00% (floor rate 8.5%), interest-only, optional paid-in-kind interest, matures 2030-09-29, prepayment premium and exit fee apply, secured on substantially all assets including intellectual property. The agreement was amended in July 2026. The 10-K states a minimum of $25.0M unrestricted cash at all times; the 10-Q says only 'minimum unrestricted cash balance in deposit accounts', so the current amount is unverified. RA Capital is the largest stockholder (over 10%) and a board member controls its general partner. Excluded: the $75.2M 'financing liability', an accounting entry for the ALK EEA licence payments because ARS holds a repurchase option; it is not a cash repayment obligation unless ARS exercises the option (fee at least a mid-nine-digit amount). Stockanalysis counts it, giving $197.0M. Undrawn: Term C $25M (needs trailing-12-month neffy net revenue of at least $100M; available to 2027-09-29) and Term D up to $100M (uncommitted, needs consent of all Term D lenders).",
+  "quarterlyOpexUSDm": 71.9,
+  "runwayGuidance": "Q3 2026 release: management 'continues to expect to reach cash flow breakeven by the end of 2027' on its current expense plan. 2H 2026 SG&A plus R&D guided to $114M-$126M including stock compensation (cash SG&A plus R&D $100M-$110M, per the Q2 release). The 10-Q states cash of $138.4M covers needs for at least 12 months after issuance, with no going-concern doubt. No runway stated in months.",
+  "ltmRevenueUSDm": 122.1,
+  "consensusPriceTargetUSD": 17,
+  "analystRatingSummary": "Strong Buy consensus: 4 analysts (3 Strong Buy, 1 Buy) per stockanalysis.com, mean and median target $17 (range $14-$20), Nov 2026; Finviz shows 10 Buy, 0 Hold. Nov 6 2026: Cantor cut target to $20 from $30, Raymond James cut to $17 from $28 and downgraded to Outperform; Leerink cut to $15 from $18 on Sep 8."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. ARS holds no listed equity stakes or priority review vouchers. ALK, Alfresa, Pediatrix and Seqirus partner income (royalties, supply, milestones) is captured inside the neffy line.",
+ "thesis": {
+  "bull": [
+   "US neffy net sales rose each quarter of 2026 ($17.5M, $26.2M, $33.4M) and unique prescribers grew 49% year over year to 19,605; share is 9% in field-targeted accounts (about 44% of the opportunity) against 2% elsewhere.",
+   "Q3 SG&A fell to $43.5M from $77.6M in Q2 after the end of linear TV advertising, and 2H 2026 cash SG&A plus R&D is guided to $100M-$110M. My arithmetic puts breakeven near $240M-$285M of annual total revenue at a 62%-73% gross margin, against a current run-rate of about $150M, so the target needs further growth and cost control.",
+   "Partners (ALK, Alfresa, Pediatrix, Seqirus) fund ex-US launches; ALK guides to more than $425M of peak sales in its own territories, and up to $310M of ALK milestones plus up to $80M from Pediatrix remain.",
+   "Eight Orange Book patents (composition and method patents not expected to expire before 2038), and on 2026-10-01 Lupin stipulated that its 1 mg and 2 mg products meet all limitations of the asserted claims of six of the eight patents, leaving validity as its defence on those.",
+   "ARS-2 interim data in Q1 2027 could open a second market (flares in chronic spontaneous urticaria) to which the stock assigns almost no value."
+  ],
+  "bear": [
+   "After more than two years on the market neffy holds 5% of US epinephrine prescriptions, flat with Q2 2026; Q3 US neffy revenue grew only 7% year over year ($33.4M vs $31.3M) and Finviz labelled the Q3 release a revenue miss.",
+   "Three generic filers challenge the eight Orange Book patents: Lupin (2 mg notice 2025-08-13, 1 mg notice 2026-02-06) and Cipla (notice 2026-03-25, suit filed 2026-04-10). An early-entry loss or settlement would cut franchise value by about two-thirds in the colleague's scenario runs.",
+   "Cash of $138.4M is about $113M above the $25M minimum-cash floor stated in the 10-K (amended July 2026, current figure unverified) held by a secured lender; cash and equivalents alone were only $25.6M at 9/30, and Q3 net loss was $35.6M.",
+   "Payer access stalled: no new commercial formulary additions in the 2026-07-01 cycle (stock fell 23.9% on 2026-06-25), and cutting consumer advertising may slow demand.",
+   "Leadership turnover (CEO replaced 2026-07-07, new CCO, CMO and CLO in 2026), two FDA untitled letters on TV ads, a securities class action (filed 2026-08-05), a TCPA fax class action (filed 2026-07-10), a trade-secret suit from device supplier Aptar, and heavy insider Form 144 selling."
+  ],
+  "keyDebate": "Can neffy reach roughly 13-20% of US epinephrine prescriptions (about $350M of US sales) and keep patent protection past the Lupin and Cipla cases before $138M of cash and a secured lender's minimum-cash floor run out?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Late 2026",
+   "certainty": "estimated",
+   "event": "ALK launches neffy in Canada (Health Canada approved 2026-04-15; ALK guided launch 'later in 2026' in May, not repeated in the Q3 release)",
+   "assetId": "neffy-type-1-allergic-reactions",
+   "type": "Launch",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Commercial launch in Canada by year-end; first supply and royalty revenue and progress toward ALK sales milestones.",
+   "sourceUrl": "https://www.stocktitan.net/news/SPRY/ars-pharmaceuticals-reports-first-quarter-2026-financial-results-and-lmdo7b4j6bew.html"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Jan 2027",
+   "certainty": "estimated",
+   "event": "CVS Caremark formulary decision on neffy (unverified: a Finviz headline summary says CVS deferred its decision to January; not found in company releases)",
+   "assetId": "neffy-type-1-allergic-reactions",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "CVS Caremark adds neffy without prior authorization on terms near the 50% gross-to-net target, effective in the January cycle.",
+   "sourceUrl": "https://finviz.com/quote.ashx?t=SPRY"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Interim Phase 2b data for ARS-2 in chronic spontaneous urticaria flares (slipped from Q4 2026 guidance given in May and June 2026)",
+   "assetId": "ars-2-chronic-spontaneous-urticaria",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Statistically significant itch-score (UAS 0-3) reduction versus placebo at 0.5 mg or 1 mg on flare days in the interim crossover population, with a clear dose choice for one Phase 3.",
+   "sourceUrl": "https://www.stocktitan.net/news/SPRY/ars-pharma-reports-business-highlights-and-third-quarter-2026-u3b9iar8ky0v.html"
+  },
+  {
+   "date": "2027-03-09",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Early-mid Mar 2027",
+   "certainty": "estimated",
+   "event": "Q4 2026 results, first 2027 guidance and 10-K (the FY2025 results came 2026-03-06 and the 10-K 2026-03-09)",
+   "assetId": "neffy-type-1-allergic-reactions",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Q4 US neffy net revenue above about $37M (Q3: $33.4M), share above 5% overall, the 2027 operating expense plan holding with year-end 2027 breakeven reaffirmed, and Term C ($25M) drawn or not needed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526097478/spry-20251231.htm"
+  },
+  {
+   "date": "2027-03-16",
+   "windowEnd": "2027-03-16",
+   "dateLabel": "16 Mar 2027",
+   "certainty": "fixed",
+   "event": "FDA goal date for Aquestive's Anaphylm (sublingual epinephrine film): Class 2 NDA resubmission (2026-09-16) after a complete response letter on 2026-01-30. A competitor event; a good outcome for ARS is another rejection or a narrow label",
+   "assetId": "neffy-type-1-allergic-reactions",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "Anaphylm is rejected again or approved with a narrow label; approval of a second non-injectable option would widen competition for neffy.",
+   "sourceUrl": "https://www.stocktitan.net/news/AQST/aquestive-therapeutics-announces-fda-acceptance-of-anaphylm-tm-nda-5za3njrhn8q9.html"
+  },
+  {
+   "date": "2027-05-13",
+   "windowEnd": "2027-05-17",
+   "dateLabel": "Mid-May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results (first quarter under the cut consumer-advertising plan; the Q1 2026 10-Q was filed 2026-05-15)",
+   "assetId": "neffy-type-1-allergic-reactions",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "US neffy net revenue above $40M, Medicaid coverage without prior authorization at a majority of state plans (company target early 2027, nine plans at Q1 2026), and operating cash burn under $20M.",
+   "sourceUrl": "https://www.stocktitan.net/news/SPRY/ars-pharmaceuticals-reports-first-quarter-2026-financial-results-and-lmdo7b4j6bew.html"
+  },
+  {
+   "date": "2027-06-25",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Late Jun 2027",
+   "certainty": "estimated",
+   "event": "Outcome of the 1 July 2027 payer formulary cycle (the 2026 cycle brought no new commercial additions and a 23.9% one-day fall on 2026-06-25)",
+   "assetId": "neffy-type-1-allergic-reactions",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A major pharmacy benefit manager adds neffy without prior authorization on terms near the 50% gross-to-net target.",
+   "sourceUrl": "https://www.stocktitan.net/news/SPRY/ars-pharmaceuticals-provides-commercial-and-financial-aahrdnefjliz.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-07-01",
+   "dateLabel": "1 Jul 2027",
+   "certainty": "fixed",
+   "event": "European Patent Office Board of Appeal oral proceedings on EP '649 (the Opposition Division upheld all claims on 2025-10-07; the opponent appealed)",
+   "assetId": "neffy-type-1-allergic-reactions",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Board of Appeal upholds the patent as granted or in a form that still covers neffy, protecting ALK and partner royalties in Europe; the patent does not affect US exclusivity.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/R18.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "estimated",
+   "event": "Potential start of a single pivotal ARS-2 Phase 3 study (the Q1 2026 release said mid-2027; the Q3 2026 release gives no Phase 3 timing and says only that results will inform the design)",
+   "assetId": "ars-2-chronic-spontaneous-urticaria",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Phase 3 design agreed with the FDA and first patient dosed, funded without an equity raise at current prices.",
+   "sourceUrl": "https://www.stocktitan.net/news/SPRY/ars-pharma-reports-business-highlights-and-third-quarter-2026-u3b9iar8ky0v.html"
+  },
+  {
+   "date": "2027-08-12",
+   "windowEnd": "2027-08-16",
+   "dateLabel": "Mid-Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results (Q2 2026 results came 2026-08-13)",
+   "assetId": "neffy-type-1-allergic-reactions",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Quarterly US neffy net revenue near $45M and operating loss under $10M, putting year-end 2027 breakeven in reach.",
+   "sourceUrl": "https://www.stocktitan.net/news/SPRY/ars-pharmaceuticals-outlines-strategic-priorities-including-a-h6r9s1wzhfiw.html"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "Full Phase 2b data for ARS-2 (company: later in 2027; ClinicalTrials.gov primary completion June 2027)",
+   "assetId": "ars-2-chronic-spontaneous-urticaria",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Full dataset confirms the interim effect, with a significant itch-score benefit and hive-score support in the secondary endpoint.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06927999"
+  },
+  {
+   "date": "2027-11-05",
+   "windowEnd": "2027-11-10",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results, the last print before the year-end 2027 cash-flow breakeven target (Q3 2026 results came 2026-11-05)",
+   "assetId": "neffy-type-1-allergic-reactions",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Positive operating cash flow in Q3 or Q4 guidance, cash above $75M and no equity raise.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/spry-20260930.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "End 2027",
+   "certainty": "guided",
+   "event": "Management target: cash-flow breakeven by year-end 2027",
+   "assetId": "neffy-type-1-allergic-reactions",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Quarterly operating cash flow at or above zero in Q4 2027 without new equity.",
+   "sourceUrl": "https://www.stocktitan.net/news/SPRY/ars-pharma-reports-business-highlights-and-third-quarter-2026-u3b9iar8ky0v.html"
+  },
+  {
+   "date": "2028-02-13",
+   "windowEnd": "2028-02-13",
+   "dateLabel": "13 Feb 2028 (stay expiry, my calculation)",
+   "certainty": "estimated",
+   "event": "Lupin 2 mg ANDA: 30-month stay measured from the 2025-08-13 notice expires; a District of New Jersey ruling is needed before FDA can finally approve. The stay for the 1 mg ANDA runs to about 2028-08-06 and for Cipla to about 2028-09-25 (both outside this window). No trial date found",
+   "assetId": "neffy-type-1-allergic-reactions",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Court upholds at least one asserted patent (Lupin has stipulated to infringement of six, so validity is the fight) or Lupin settles with entry at or near patent expiry (2038).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/R18.htm"
+  },
+  {
+   "date": "2028-03-09",
+   "windowEnd": "2028-03-15",
+   "dateLabel": "Early-mid Mar 2028",
+   "certainty": "estimated",
+   "event": "Q4 2027 results and 2028 guidance",
+   "assetId": "neffy-type-1-allergic-reactions",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Full-year 2027 US neffy sales near $200M, breakeven achieved, 2028 profit guidance.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526097478/spry-20251231.htm"
+  },
+  {
+   "date": "2028-05-14",
+   "windowEnd": "2028-05-17",
+   "dateLabel": "Mid-May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results (first full year after the breakeven target)",
+   "assetId": "neffy-type-1-allergic-reactions",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Positive operating cash flow for a second straight quarter and US neffy net revenue above $50M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/spry-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "neffy-type-1-allergic-reactions",
+   "drug": "epinephrine nasal spray",
+   "brand": "neffy (EURneffy in the EU)",
+   "codes": "ARS-1 (development code on ClinicalTrials.gov)",
+   "indication": "Emergency treatment of Type I allergic reactions including anaphylaxis, adults and children weighing 15 kg or more",
+   "modality": "small molecule",
+   "target": "Adrenergic receptors (alpha and beta)",
+   "mechanism": "Epinephrine delivered through the nasal mucosa with the Intravail absorption enhancer, giving blood levels within the range of approved epinephrine injections without a needle.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 2 mg on 2024-08-09 and 1 mg (15 to under 30 kg) on 2025-03-05, with the age limit removed on 2026-03-27; US launch Sept 2024. EU: EURneffy launched in Germany (June 2025) and the UK (Oct 2025), 1 mg authorised 2026-03-31. Japan approved Sept 2025 (Alfresa launch status unverified), China approved Dec 2025 (marketed as 优敏速), Australia and New Zealand launched by Seqirus Feb 2026, Canada approved 2026-04-15 (ALK launch pending).",
+   "designations": "None disclosed",
+   "rights": "ARS owns US rights and sells directly, with ALK U.S. co-promoting to up to 9,000 prescribers (contract to May 2029). ALK holds EU, UK, Canada and other territories (mid- to high-teens royalties plus supply); Alfresa holds Japan (transfer price in the low-double-digit percent of sales), Pediatrix China/Hong Kong/Macau/Taiwan and Seqirus Australia and New Zealand. Intravail is licensed from Aegis (mid-single-digit royalty and a $9.0M remaining milestone, now payable to an OrbiMed affiliate).",
+   "econType": "mixed",
+   "netMarginPct": 31,
+   "econNote": "Steady-state pre-tax operating profit as a share of worldwide end-market sales. US: 350 of 550 sales at 38% (100 - COGS 25 incl. Aegis royalty - SG&A 32 - R&D/other 5) = 133. Ex-US: 200 of 550 sales at about 20% (ALK royalty mid- to high-teens, Pediatrix low- to mid-double-digit above its minimum, Alfresa and Seqirus supply margin) = 40. Total 173 / 550 = 31%. Interest is excluded.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "My estimate: US 350 (about 20% of the company's $1.8B US net-sales estimate for the 3.2M patients who fill an auto-injector prescription, about 13% of prescriptions at today's net price) plus ex-US end-market 200 (about half of ALK's own guide of more than $425M for its territories, plus Japan, China and Australia). No consensus peak found; stockanalysis shows 2026 total company revenue of $121.3M and next-year $172.9M. The seed's $697M 2032 figure is unverified.",
+   "currentAnnualSalesUSDm": 134,
+   "launchYear": 2024.7,
+   "yearsToPeak": 7,
+   "loeYear": 2039,
+   "loeBasis": "10-K: composition and method patents not expected to expire until 2038 absent term adjustments; eight Orange Book patents. I used 2039.0 for possible adjustments (exact expiry dates not found). Lupin and Cipla ANDA litigation could bring earlier entry (see researchNotes).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 50,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US and ex-US, so approval probability is 100. The 55 reflects the next decisive events, the Q4 2026 print and 2027 guidance: sales are growing but share was flat quarter on quarter and the company has already cut spending after a missed payer win. Milestones: remaining face amount is about $391M (ALK up to $10M regulatory plus $300M sales-based, Pediatrix up to $80M, Seqirus up to $1M); sales thresholds are not disclosed, so I kept the colleague's $50M as a risked, discounted figure, not face value.",
+   "keyTrial": "Registrational programme of pharmacokinetic and pharmacodynamic studies per the label: healthy adults (N=42), allergic adults (N=42), nasal-allergen-challenge crossovers (N=36 and N=43) and children 4-17 years weighing 15 kg or more (N=42, single arm). No placebo-controlled clinical efficacy trial; approval rested on blood-level and haemodynamic matching to injectable epinephrine.",
+   "efficacy": "Label PK study in healthy adults: neffy 2 mg reached Cmax 341 pg/mL at median 30 minutes versus 283 pg/mL at 45 minutes for 0.3 mg intramuscular injection; exposure was studied during induced nasal congestion and with a second dose 10 minutes later. Commercial: Q3 2026 US net sales $33.4M, 5% overall US epinephrine share (9% in field-targeted accounts), 19,605 unique prescribers.",
+   "safety": "No boxed warning. Warnings: altered absorption with structural or anatomical nasal conditions, use in certain coexisting conditions, and sulfite allergy. Common reactions: one 2 mg dose in adults (N=134) nasal discomfort 10%, headache 6%; two doses (N=85) throat irritation 19%, headache 18%, nasal discomfort 13%, jitteriness 11%, tremor 8%; children 30 kg or more (n=21) nasal discomfort, paresthesia and rhinorrhea 19% each, epistaxis 10%. FDA untitled letters on TV advertising dated 2025-09-09 and 2026-01-23; ads withdrawn.",
+   "evidenceGaps": "No head-to-head real-world effectiveness data against auto-injectors; payer access without prior authorization is partial (about 57% of commercial lives per the Q2 2026 call, nine Medicaid states per the Q1 2026 release); uptake outside field-targeted accounts is only 2%.",
+   "nextCatalyst": "ALK Canada launch (late 2026), a CVS Caremark decision (January 2027, unverified), then Q4 2026 results and 2027 guidance, estimated about 2027-03-09.",
+   "competition": "Auto-injectors dominate: EpiPen (Viatris) and its Teva generic, the Adrenaclick generic (Amneal) and Auvi-Q (Kaleo). Aquestive's Anaphylm sublingual film has an FDA goal date of 2027-03-16; other nasal epinephrine developers are earlier stage (competitor names from the draft, not re-verified). neffy is the only approved needle-free spray, with room-temperature shelf life of 24-30 months, but its list price is higher than generics.",
+   "categoryName": "Anaphylaxis: emergency epinephrine (auto-injector and needle-free)",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "EpiPen (Viatris), epinephrine auto-injector generic (Teva), Adrenaclick generic (Amneal), Auvi-Q (Kaleo), Anaphylm sublingual film (Aquestive)",
+   "risks": [
+    "Lupin and Cipla generic challenges to all eight Orange Book patents (three Paragraph IV notices)",
+    "Flat 5% share and stalled payer access, with gross-to-net pressure",
+    "Cash and a secured lender's minimum-cash covenant limit room for error",
+    "Aptar device-supplier dispute and ALK change-of-control terms"
+   ],
+   "sources": [
+    {
+     "name": "ARS Pharmaceuticals Form 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526097478/spry-20251231.htm",
+     "date": "2026.03.09"
+    },
+    {
+     "name": "Form 10-Q Q3 2026, Note 9 (litigation and EPO appeal)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/R18.htm",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "Form 10-Q Q3 2026, Note 5 (collaboration agreements and remaining milestones)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/R12.htm",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "ARS Pharma Q3 2026 results press release (StockTitan copy)",
+     "url": "https://www.stocktitan.net/news/SPRY/ars-pharma-reports-business-highlights-and-third-quarter-2026-u3b9iar8ky0v.html",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "ARS Pharma Q2 2026 results and strategic priorities (StockTitan copy)",
+     "url": "https://www.stocktitan.net/news/SPRY/ars-pharmaceuticals-outlines-strategic-priorities-including-a-h6r9s1wzhfiw.html",
+     "date": "2026.08.13"
+    },
+    {
+     "name": "ARS Pharma Q1 2026 results (StockTitan copy)",
+     "url": "https://www.stocktitan.net/news/SPRY/ars-pharmaceuticals-reports-first-quarter-2026-financial-results-and-lmdo7b4j6bew.html",
+     "date": "2026.05.15"
+    },
+    {
+     "name": "ARS Pharma commercial and financial update (StockTitan copy)",
+     "url": "https://www.stocktitan.net/news/SPRY/ars-pharmaceuticals-provides-commercial-and-financial-aahrdnefjliz.html",
+     "date": "2026.06.24"
+    },
+    {
+     "name": "Aquestive Anaphylm NDA acceptance and PDUFA date (StockTitan copy)",
+     "url": "https://www.stocktitan.net/news/AQST/aquestive-therapeutics-announces-fda-acceptance-of-anaphylm-tm-nda-5za3njrhn8q9.html",
+     "date": "2026.10.15"
+    },
+    {
+     "name": "DailyMed neffy label (ARS Pharmaceuticals Operations)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1758142-a905-401d-8961-05829f51023a",
+     "date": "2026.04.14"
+    },
+    {
+     "name": "Q2 2026 earnings call highlights (57% of commercial lives without prior authorization)",
+     "url": "https://finance.yahoo.com/healthcare/articles/ars-pharmaceuticals-inc-spry-q2-050220757.html",
+     "date": "2026.08.14"
+    }
+   ]
+  },
+  {
+   "id": "ars-2-chronic-spontaneous-urticaria",
+   "drug": "intranasal epinephrine (ARS-2)",
+   "brand": "",
+   "codes": "ARS-2; NCT06927999",
+   "indication": "Rapid relief of acute flares in adults with chronic spontaneous urticaria (CSU) on background therapy",
+   "modality": "small molecule",
+   "target": "Adrenergic receptors (alpha and beta)",
+   "mechanism": "The neffy intranasal epinephrine technology at 0.5 mg and 1 mg doses, used on demand to resolve itch and hives during a CSU flare.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2b (NCT06927999) started 2025-07-09 and is recruiting; interim population fully enrolled; interim data guided Q1 2027 (moved from Q4 2026), full data later in 2027; the Q3 2026 release gives no Phase 3 start date.",
+   "designations": "None disclosed",
+   "rights": "Wholly owned by ARS worldwide as far as the filings show (Intravail licensed from Aegis). A July 2026 licence from an unnamed partner gave ARS exclusive worldwide rights to certain epinephrine-related IP for $12.5M upfront, up to $60M of milestones and sales royalties; whether it covers ARS-2 and whether ALK's ex-US licence extends to ARS-2 were not confirmed.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "US only, wholly owned: 100 - COGS 20 (includes the Aegis royalty) - SG&A 28 - R&D/other 7 = 45. I cut the draft's 50 because the July 2026 licence may add an undisclosed royalty; specialty drug sold to allergists and dermatologists through a partly shared field force.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate: about 100,000 US patients on repeat flare use at about $4,000 net a year. The company's own claim is more than $2B for monthly use in about 1.6M-2M US CSU patients; I used a fifth of that because the effect, payer reaction and flare frequency are unproven.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.8,
+   "yearsToPeak": 6,
+   "loeYear": 2039,
+   "loeBasis": "Platform patents are not expected to expire until 2038 per the 10-K; CSU-specific patents not confirmed, so none assumed.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate is 15% from Phase 2 to approval. Raised for a known, safe drug and an earlier positive placebo-controlled study (n=21, p<.05 on patient-reported hive and itch scores); held down because that study used 1 mg and 2 mg while the Phase 2b tests lower 0.5 mg and 1 mg doses, the Phase 2b is a 42-patient crossover with a subjective itch endpoint, no approved flare-rescue precedent exists, and a Phase 3 still has to be run. Interim success 50%; Phase 3 success and approval 40% of that.",
+   "keyTrial": "NCT06927999: Phase 2b, estimated n=42, randomized double-masked placebo-controlled three-period crossover of placebo, 0.5 mg and 1 mg spray in outpatients with CSU flares; primary endpoint change in UAS itch score (0-3) versus placebo on flare days.",
+   "efficacy": "No Phase 2b data yet. The earlier Phase 2 (NCT05496465, n=21, single-dose crossover, 1 mg or 2 mg versus placebo, PubMed 41702470) reported lower patient-reported hive and pruritus scores and lower investigator-rated urticaria and erythema scores for both doses (P < .05); the abstract gives no effect sizes.",
+   "safety": "Only minor adverse events in the earlier Phase 2. Class profile from neffy: label warnings on nasal conditions, coexisting conditions and sulfites, and no boxed warning. Monthly or more frequent use in CSU has not been tested for safety.",
+   "evidenceGaps": "No effect-size numbers published; interim sample is small; flare scoring is self-reported; doses differ from the earlier study; no FDA agreement on a Phase 3 design disclosed; payer value versus antihistamine up-dosing or Xolair untested.",
+   "nextCatalyst": "Interim Phase 2b data, Q1 2027 (best single date 2027-02-15).",
+   "competition": "CSU is treated with second-generation antihistamines, Xolair (omalizumab) and newer biologics and oral drugs that control disease over weeks; none is approved as an on-demand flare rescue, which is the gap ARS-2 targets. The risk is that better chronic control shrinks the flare pool.",
+   "categoryName": "Chronic spontaneous urticaria: add-on and flare treatment",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Xolair (Novartis/Genentech), Dupixent (Sanofi/Regeneron), Rhapsido remibrutinib (Novartis), barzolvolimab (Celldex), rilzabrutinib (Sanofi), second-generation antihistamines (generic)",
+   "risks": [
+    "Small crossover study may miss or fail to translate to Phase 3",
+    "No regulatory precedent for a flare-rescue endpoint",
+    "Funding the Phase 3 at a low share price"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06927999",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06927999",
+     "date": "2026.09.16"
+    },
+    {
+     "name": "PubMed 41702470: Efficacy of Epinephrine Nasal Spray in the Treatment of Urticaria (earlier Phase 2)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41702470",
+     "date": "unverified"
+    },
+    {
+     "name": "ARS Pharma Q3 2026 results press release (StockTitan copy)",
+     "url": "https://www.stocktitan.net/news/SPRY/ars-pharma-reports-business-highlights-and-third-quarter-2026-u3b9iar8ky0v.html",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "Form 10-Q Q3 2026, Note 10 (July 2026 licence)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/R19.htm",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "ARS Pharma Q1 2026 results (StockTitan copy)",
+     "url": "https://www.stocktitan.net/news/SPRY/ars-pharmaceuticals-reports-first-quarter-2026-financial-results-and-lmdo7b4j6bew.html",
+     "date": "2026.05.15"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for quarter ended 2026-09-30 (cover share count 100,528,400; balance sheet)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/spry-20260930.htm",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Form 10-Q Q3 2026 notes: Note 8 term loans",
+   "url": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/R17.htm",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Form 10-Q Q3 2026 notes: Note 9 commitments and contingencies (Lupin, Cipla, EPO, Aptar, class actions)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/R18.htm",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Form 10-Q Q3 2026 notes: Notes 11 and 12 (shares reserved, option activity)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/R21.htm",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Q3 2026 results press release (StockTitan copy)",
+   "url": "https://www.stocktitan.net/news/SPRY/ars-pharma-reports-business-highlights-and-third-quarter-2026-u3b9iar8ky0v.html",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Form 10-K FY2025 (Credit Agreement, ALK terms, Lupin litigation, patents)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526097478/spry-20251231.htm",
+   "date": "2026.03.09"
+  },
+  {
+   "name": "Annual report to shareholders (Form ARS), PDF (text not readable in this session)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001671858/000119312526191509/spry_fy2026_ars.pdf",
+   "date": "2026.04.29"
+  },
+  {
+   "name": "Q2 2026 results and strategic priorities (StockTitan copy)",
+   "url": "https://www.stocktitan.net/news/SPRY/ars-pharmaceuticals-outlines-strategic-priorities-including-a-h6r9s1wzhfiw.html",
+   "date": "2026.08.13"
+  },
+  {
+   "name": "CEO succession press release (StockTitan copy)",
+   "url": "https://www.stocktitan.net/news/SPRY/ars-pharmaceuticals-announces-ceo-twg35jyvnkw8.html",
+   "date": "2026.07.07"
+  },
+  {
+   "name": "EDGAR submissions feed for CIK 1671858 (filing list through 2026-11-09)",
+   "url": "https://data.sec.gov/submissions/CIK0001671858.json",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "Stockanalysis.com SPRY statistics (short interest, EV)",
+   "url": "https://stockanalysis.com/stocks/spry/statistics/",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "Stockanalysis.com SPRY forecast and price targets",
+   "url": "https://stockanalysis.com/stocks/spry/forecast/",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "Stockanalysis.com SPRY price history",
+   "url": "https://stockanalysis.com/stocks/spry/history/",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "Finviz SPRY quote page (52-week range, short float, analyst count, news list)",
+   "url": "https://finviz.com/quote.ashx?t=SPRY",
+   "date": "2026.11.26"
+  }
+ ],
+ "researchNotes": "VALUATION CHECK. The draft inputs produced $8.28 per diluted share (neffy $790M, ARS-2 $41M, cash 138, debt 125 = $845M equity) against $3.10, about 2.7x; the draft notes said $8.7 and 2.8x, which did not match the read-out and are corrected here. My edits (ARS-2 margin 50 to 45, diluted shares 102.1M to 102.3M) lower value only slightly, to about $8.2 (my estimate; the model was not rerun). Share count, worldwide versus company sales, partner economics and double counting hold. I kept the base neffy inputs and did not bend them to the price. The gap comes from (1) patent risk: the colleague's scenario runs put equity near $320M, roughly the market cap, if generics enter around 2029, and about $690M ($6.7 per share) with a 35% chance of early entry; there are now three filers (Lupin, Cipla) and no trial date; Lupin's 2026-10-01 stipulation of infringement on six patents narrows the case to validity and modestly helps ARS; (2) the model applies a steady-state 31% margin from launch, but ARS still loses money, so near-term profit is overstated; (3) US share was flat at 5% from Q2 to Q3 2026, and a US peak of $250M instead of $350M cuts neffy value by roughly 30%; (4) the $75.2M ALK financing liability is excluded from debt; including it removes about $0.73 per share. The seed's first-pass $11.97 per share was too generous.\n\nSEED CORRECTIONS. US neffy net product revenue was $17.5M (Q1), $26.2M (Q2) and $33.4M (Q3 2026); the seed's $22.7M, $33.7M, $37.7M are total revenue. Annualised US run-rate is $134M. Seed debt of $197M mixes $121.8M of term loans (face $125M) with a $75.2M non-cash financing liability. Seed peak $650M and margin 45% were above my $550M and 31%. The seed's $697M 2032 consensus is unverified; stockanalysis shows total revenue of $121.3M for 2026 and a next-year (2027) summary figure of $172.9M, with later years locked.\n\nDRAFT ERRORS FIXED. EPO: the Opposition Division upheld all claims on 2025-10-07 (not 2025-11-04); the opponent appealed and oral proceedings are set for 2027-07-01. Cipla's Paragraph IV challenge (notice 2026-03-25, suit 2026-04-10) and Lupin's 2026-10-01 stipulation were missing. Remaining ALK milestones are $10M regulatory plus $300M sales (not $15M plus $300M). Option count was 16.7M at year-end 2025; it is 19.8M at 2026-09-30 with a $8.17 average strike. Warrants come from the 10-Q (0.045M). The ATM had no sales through 2026-09-30, not only 2025-12-31. The breakeven claim of about $225M annual sales understated the cost base and is replaced by my $240M-$285M estimate. Room-temperature shelf life is 24-30 months (10-K), not 2 years flat. The zero-dosing-error and 700-subject figures could not be reconfirmed and were removed. The mid-2027 ARS-2 Phase 3 start came from the Q1 2026 release; the Q3 release gives no timing, so it is now estimated. Anaphylm approval odds on a Class 2 resubmission lowered the chance of a second rejection to 35 from 30 (my judgement).\n\nUNVERIFIED OR GAPS. CVS Caremark January 2027 decision: only a Finviz headline summary says CVS deferred to January; the company releases do not mention CVS timing and a search found no confirmation. Current minimum-cash covenant amount after the July 2026 amendment. Alfresa (Japan) launch status. ALK Canada launch date. Option strike distribution (diluted count range about 101.9M-102.7M). Lupin and Cipla trial dates (30-month stays are my arithmetic from notice dates: 2028-02-13, 2028-08-06, about 2028-09-25). Identity of the licensor in the July 2026 $12.5M licence and whether it covers ARS-2. Ex-US end-market sales are not disclosed. Whether Term C is already available (trailing-12-month neffy net revenue was about $97M by the colleague's estimate). Remaining ALK sales-milestone thresholds ($50M milestonesUSDm is a risked guess against about $391M face). How ALK EEA royalty cash is treated under the financing-liability accounting. Competitor lists and ARS-2 comparators are from the draft or memory and were not rechecked. The Form ARS PDF could not be read; year-end 2025 notes came from the 10-K.\n\nCONFLICTS. Float: 76.06M (StockTitan), 65.96M (Finviz), 49.12M (stockanalysis); none used. Analyst count: 4 (stockanalysis) versus 10 (Finviz); both show a $17 mean. Short interest: 18.9% of shares (stockanalysis) versus 29.2% of float (Finviz). Q1 2026 release date: StockTitan 2026-05-15, Finviz 2026-05-13. The 10-K gives Australia approval as both October and December 2025. I rely on the 10-K and 10-Q as most credible.\n\nPROGRAMS LEFT OUT. A Phase 4 trial (NCT06834165, neffy versus intramuscular adrenaline after food challenge, primary completion 2027-04), other intranasal epinephrine uses and earlier-stage ideas are not valued.",
+ "valueCase": {
+  "whyCheap": "The market lost faith in the launch: neffy holds 5% US share (flat from Q2 to Q3), the 2026-06-24 update showed no new commercial formulary wins (stock -23.9% that day), the CEO left on 2026-07-06 and the stock fell 73% in 2026 from about $11.65 to $3.10. Behind that sit three generic patent challenges (Lupin, Cipla), a securities class action over insurance-coverage timing, a $125M secured loan with a minimum-cash covenant, and 18.9% of shares sold short.",
+  "marketFears": [
+   "Lupin or Cipla wins or settles for early generic entry, cutting franchise life from 2039 to about 2029",
+   "US share stays near 5% and net price erodes, so sales plateau near $150M-$200M and breakeven slips past 2027",
+   "An equity raise near $3 to fund losses or the ARS-2 Phase 3 on a 100M share base",
+   "Secured lender terms (minimum cash, change-of-control default) leave little room for a bad quarter"
+  ],
+  "closesGap": [
+   {
+    "event": "CVS Caremark January formulary decision (unverified timing)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "ARS-2 interim Phase 2b data in chronic urticaria flares",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "Q4 2026 results and 2027 guidance (neffy sales, opex, Term C)",
+    "date": "2027-03-09"
+   },
+   {
+    "event": "Aquestive Anaphylm FDA goal date (competitive entry or second rejection)",
+    "date": "2027-03-16"
+   },
+   {
+    "event": "July 1 2027 payer formulary outcomes",
+    "date": "2027-06-25"
+   },
+   {
+    "event": "EPO Board of Appeal oral proceedings on EP '649",
+    "date": "2027-07-01"
+   },
+   {
+    "event": "Year-end 2027 cash-flow breakeven checkpoint",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "Lupin 2 mg ANDA 30-month stay expiry and patent ruling window",
+    "date": "2028-02-13"
+   }
+  ],
+  "trapRisks": [
+   "Lupin or Cipla outcome or settlement shortens exclusivity, cutting model value by roughly two-thirds",
+   "Operating leverage arrives later than modelled and the company raises equity near $3 (a $75M raise is about 24M shares, 24% dilution)",
+   "Secured lender with first claim on all assets; the $25M covenant floor in the 10-K leaves about $113M of usable cash, and the amended amount is unverified",
+   "Cash spent on the ARS-2 Phase 3 (about $60M), the $12.5M new licence and up to $60M of its milestones before neffy is self-funding"
+  ],
+  "financing": "Cash and investments $138.4M; Q3 net burn about $30M including the $12.5M licence payment (cash plus investments fell $5.4M after $25M of Term B proceeds), and 2H 2026 cash SG&A plus R&D is guided to $100M-$110M. That gives about 4-6 quarters of runway to a $25M floor, in line with the year-end 2027 breakeven target but with little cushion; the 10-Q reports no going-concern doubt. Next money: $25M Term C once trailing-12-month neffy sales reach $100M (probably after Q4 2026), then likely an equity raise in 2027 if the ramp lags; the $200M ATM and the shelf had no sales through 2026-09-30. At $3.10 a $75M raise would add about 24% to the share count.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "The model value is about 2.6x the price, but the gap closes if generics enter early or the US ramp plateaus, and both risks are unresolved with a thin cash cushion above a secured lender's floor. The franchise is growing and the discount looks wide, but the launch stall, three patent challengers and a covenant-limited balance sheet explain most of it."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "neffy (epinephrine nasal spray)",
+  "reason": "neffy is approved in the US (2024) and in Europe, the UK, Japan, China, Australia and Canada, and is the only approved needle-free epinephrine spray, but the approval rested on pharmacokinetic matching to injections (no placebo-controlled efficacy trial), and after two years it holds only 5% of US epinephrine prescriptions (flat quarter on quarter) against dominant auto-injectors, with peak sales estimated at about $550M. ARS sells directly in the US and keeps about 31% of worldwide sales as steady-state pre-tax margin (ex-US goes through ALK, Alfresa, Pediatrix and Seqirus), with eight Orange Book patents not expected to expire before 2038 (record loeYear 2039) but challenged by Lupin and Cipla (three Paragraph IV notices), and the only second leg, ARS-2 in chronic urticaria flares, is a 42-patient Phase 2b with a 20% approval probability, so the grade rests on one real but single-product, litigated, thinly financed asset.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "Lupin (2 mg and 1 mg notices) and Cipla (one notice) challenges to the eight Orange Book patents: Lupin has stipulated infringement of six, so validity is the fight, and its 30-month stays end from 2028-02-13; an early win or settlement could bring generic entry around 2029 and cut franchise value by roughly two-thirds",
+   "Auto-injectors (EpiPen, Teva and Amneal generics, Auvi-Q) dominate while neffy sits at a flat 5% US share with stalled payer access and gross-to-net pressure, and Aquestive's Anaphylm (FDA goal date 2027-03-16) could add a second non-injectable rival",
+   "Single-product dependence on a $125M secured loan with a minimum-cash covenant and a change-of-control default, with breakeven only targeted for end 2027, so an equity raise is likely while the ARS-2 second leg is still unproven small-crossover Phase 2 data"
+  ],
+  "checked": true
+ },
+ "gapCase": {
+  "date": "2026-11-29",
+  "rank": 12,
+  "of": 12,
+  "ranks": {
+   "payoff": 10,
+   "timing": 12,
+   "regret": 11
+  },
+  "reasons": {
+   "payoff": "The Lupin patent ruling at 50% good ($4.8) versus 50% bad ($0.6), after a 24% raise, gives an expected $2.70, -12.9% on $3.10 and -17.9% on the $3.29 27 Nov close, with an 81% loss in the bad case.",
+   "timing": "The decisive Lupin patent ruling is an estimated 13 Feb 2028 with no trial date in the record, outside the 12-month window, and a roughly $75M raise (about 24% dilution) is more likely than not before it, with $3.43 of the $5.09 gap structural.",
+   "regret": "A Lupin win or early settlement leaves about $0.60 against $3.10 (about -81%) at even odds, with a likely $75M raise (about 24% dilution) falling before the ruling as runway ends around February 2028."
+  },
+  "cause": "The market is pricing a real chance, about 40% on the model's own numbers, that Lupin or Cipla win or settle for generic neffy around 2029, a risk the model rates at zero, on top of a stalled US launch that has not yet funded itself.",
+  "causeType": "legal or exclusivity",
+  "structuralPart": "About $3.43 of the $5.09 gap (model $8.19 vs price $3.10) is structural and no dated event removes it: about $2.30 per share ($235M) of ramp-period losses the model does not charge (it credits a 31% margin from launch while the company burns cash until breakeven; this is time-limited, so I use it instead of an earlier estimate of a permanent $20M a year overhead), about $0.73 per share for the $75.2M ALK financing liability (disputed: one reading treats it as non-cash and already counted in royalties, so treat it as a sensitivity), and about $0.40 per share of dilution from a likely $75M raise at $3.10 (24.2M new shares). That leaves about $1.67 of gap between $4.77 and $3.10, which is roughly what a 40% chance of early generic entry would explain.",
+  "valueAfterCosts": 4.77,
+  "valueAfterCostsBasis": "Model equity $838M (102.3M shares) - $75.2M ALK liability - $235M ramp losses (my estimate, range $150M-$300M) = $527.8M; add a $75M raise at $3.10 (24.2M new shares) = $602.8M over 126.5M shares = $4.77 ($5.16 with no raise; $8.19 in the model).",
+  "events": [
+   {
+    "event": "Q4 2026 results, first 2027 guidance and 10-K",
+    "date": "2027-03-09",
+    "dateBasis": "estimate",
+    "goodOutcome": "Q4 US neffy net revenue above about $37M (Q3 was $33.4M, up only 7% on a year earlier; Q4 is seasonally weaker and consensus implies far less), share above 5%, year-end 2027 breakeven reaffirmed, and Term C ($25M) drawn or not needed.",
+    "probGoodPct": 25,
+    "valueIfGood": 5.2,
+    "valueIfBad": 4.65,
+    "settles": "little of it"
+   },
+   {
+    "event": "Outcome of the 1 July 2027 payer formulary cycle (the 2026 cycle added no commercial wins and the stock fell 23.9% in a day; a CVS Caremark January 2027 decision is unverified)",
+    "date": "2027-06-28",
+    "dateBasis": "estimate",
+    "goodOutcome": "A major pharmacy benefit manager adds neffy without prior authorization on terms near the 50% gross-to-net target, with US share heading clearly above 5%. Bad is a US plateau near $150M-$200M of sales, which I take as about a 30% cut to neffy value, plus a $75M raise at about $2.75.",
+    "probGoodPct": 30,
+    "valueIfGood": 5.2,
+    "valueIfBad": 2.8,
+    "settles": "part of it"
+   },
+   {
+    "event": "Management target of cash-flow breakeven by year-end 2027 (Q3 2027 results in early November are the last print before it)",
+    "date": "2027-12-31",
+    "dateBasis": "company guidance",
+    "goodOutcome": "Quarterly operating cash flow at or above zero in Q4 2027, cash above $75M and no new equity. The US run-rate is $134M a year against about $240M-$285M of annual sales needed to break even, so this needs a near doubling in about five quarters or deep cost cuts. Bad is a slip past 2027 with a $75M raise near $2.50 and about $60M more burn.",
+    "probGoodPct": 28,
+    "valueIfGood": 5.2,
+    "valueIfBad": 4.1,
+    "settles": "little of it"
+   },
+   {
+    "event": "Lupin 2 mg ANDA 30-month stay expiry and District of New Jersey patent ruling window (stay date is my calculation from the 2025-08-13 notice; no trial date is in the record, so the ruling may come before or after it, and the 1 mg and Cipla stays run to about Aug and Sep 2028)",
+    "date": "2028-02-13",
+    "dateBasis": "estimate",
+    "goodOutcome": "Court upholds the validity of at least one asserted patent against the 2 mg product (Lupin has stipulated infringement of six, so validity is the fight), keeping generic entry out to about 2038. A settlement is treated as bad unless entry is near expiry, which is unlikely. Bad is generic entry around 2029, cutting neffy value by about two-thirds: ($7.73 x 1/3 + $0.33 ARS-2 + $0.13 net cash) x 102.3M = $311M, less $75.2M and $235M, plus a $75M raise at $3.10 = about $0.60.",
+    "probGoodPct": 50,
+    "valueIfGood": 4.8,
+    "valueIfBad": 0.6,
+    "settles": "part of it"
+   }
+  ],
+  "decisiveEvent": 3,
+  "financingBefore": "Probably yes. Cash and investments were $138.4M at 30 Sep 2026 ($25.6M cash plus $112.7M short-term investments), against a $25M minimum-cash covenant that leaves about $113M usable. Nine-month 2026 operating cash use was $139.6M (about $46M a quarter), and the record gives 4-6 quarters of runway to the floor, which ends around the decisive Feb 2028 date. Do not count the $25M Term C as liquidity (the 10-Q says the credit agreement limits flexibility in drawing it). I treat a raise of about $75M at $3.10 before then as more likely than not (55-60%); the $200M ATM had no sales through 30 Sep 2026. ARS-2 Phase 3 (about $60M) is a further call on cash.",
+  "dilutionPct": 24,
+  "resolved12Pct": 12,
+  "resolved24Pct": 22,
+  "newsSince": "None found since 25 Nov 2026. The SEC feed shows no 8-K after the Q3 release on 2026-11-05 (latest filing a Form 144 on 2026-11-09), and Aquestive's Anaphylm goal date is still 2027-03-16. The only change is price: the close was $3.29 on 2026-11-27, so the gap to the model is $4.90. The checks were a feed and one web search, with no fresh read of the company's own page.",
+  "objection": "On these odds the stock is roughly fairly priced: weighting the Lupin outcome at 50/50 gives about $2.70 against $3.10, because the model's $8.19 assumes no early generics, a 31% margin from launch and no losses before breakeven. The ramp-loss figure ($235M) and the ALK deduction are my estimates and the ALK point is disputed, so the structural part could be about $0.7 smaller or $1 larger.",
+  "sources": [
+   {
+    "name": "SEC EDGAR submissions feed for ARS Pharmaceuticals (CIK 1671858)",
+    "url": "https://data.sec.gov/submissions/CIK0001671858.json"
+   },
+   {
+    "name": "ARS Pharma Q3 2026 results release (StockTitan copy)",
+    "url": "https://www.stocktitan.net/news/SPRY/ars-pharma-reports-business-highlights-and-third-quarter-2026-u3b9iar8ky0v.html"
+   },
+   {
+    "name": "ARS Pharma Form 10-Q for the period ended 2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/spry-20260930.htm"
+   },
+   {
+    "name": "Form 10-Q Q3 2026, Note 5: ALK collaboration and the EEA financing liability",
+    "url": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/R12.htm"
+   },
+   {
+    "name": "Form 10-Q Q3 2026, early generic entry scenario (R18)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1671858/000119312526449778/R18.htm"
+   },
+   {
+    "name": "Stockanalysis.com SPRY forecast: targets, 2026-2027 revenue and EPS consensus",
+    "url": "https://stockanalysis.com/stocks/spry/forecast/"
+   },
+   {
+    "name": "Stockanalysis.com SPRY price history: daily closes to 27 Nov 2026",
+    "url": "https://stockanalysis.com/stocks/spry/history/"
+   },
+   {
+    "name": "Aquestive: FDA acceptance of Anaphylm resubmission, goal date 16 March 2027 (Finviz copy)",
+    "url": "https://finviz.com/news/402852/aquestive-therapeutics-announces-fda-acceptance-of-anaphylm-nda-resubmission-and-pdufa-goal-date-of-march-16-2027"
+   }
+  ],
+  "_editorNote": "I moved the cause from launch execution to patent and exclusivity risk (the model's early-entry value of $311M matches the $312M market cap), replaced the permanent overhead charge with $235M of ramp losses, fixed the dilution field to 24% and cut all odds to the lower reviewer's figures (resolved 12/22, Lupin 50, payer 30, breakeven 28, Q4 25). I made the Lupin ruling the decisive event, recomputed every value from the model, and left the ARS-2 interim (2027-02-15) out because it is worth at most $0.33 a share."
+ }
+}

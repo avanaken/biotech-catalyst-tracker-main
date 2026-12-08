@@ -1,0 +1,585 @@
+{
+ "ticker": "AUPH",
+ "name": "Aurinia Pharmaceuticals Inc",
+ "exchange": "Nasdaq",
+ "hq": "Edmonton, Alberta, Canada",
+ "website": "https://www.auriniapharma.com",
+ "status": "independent",
+ "statusNote": "No sale or merger agreement in the SEC filing list (latest 8-K 30 Oct 2026), the 10-Q or the headline lists through 28 Nov 2026. Aurinia is the acquirer: it bought Kezar Life Sciences (completed 11 May 2026), and Board Chair Kevin Tang became CEO on 23 March 2026 with no salary, bonus or equity.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Aurinia sells Lupkynis (voclosporin), an oral calcineurin inhibitor for adults with active lupus nephritis, and is building a pipeline around aritinercept, a dual BAFF/APRIL inhibitor.",
+ "whyOnList": "The stock screens cheap on $486.5M of cash, a 52% LTM operating margin and GAAP profits, but the model value (about $13.3 a share) sits about 10% below the $14.82 price. Over the next 18 months it turns on 2027 guidance in February 2027 after Lupkynis sales stalled at about $79M a quarter, the Saphnelo and ianalumab lupus nephritis Phase 3 readouts, and whether rising aritinercept spend earns its cost.",
+ "therapeuticAreas": [
+  "Lupus nephritis",
+  "Autoimmune disease",
+  "Nephrology"
+ ],
+ "market": {
+  "price": 14.82,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1985.9,
+  "sharesBasicM": 133.99866,
+  "sharesDilutedM": 137.4,
+  "sharesNote": "Basic: 133,998,660 common shares at 29 Oct 2026 per the 10-Q cover (one share class, no ADRs). Diluted 137.4M: basic plus about 0.8M from 5.02M options (average strike $12.78, treasury method at $14.82, widened for strike dispersion) plus about 2.6M from 4.28M unvested RSUs and PSUs (my assumption: about 40% withheld for tax). This is conservative: the company's Q3 GAAP diluted weighted count was 135.2M against 133.4M basic, a 1.7M gap. No convertibles, warrants or pre-funded warrants; no financing and no buybacks since 30 Jun 2026. Cash excludes $0.4M restricted cash.",
+  "cashUSDm": 486.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 55.2,
+  "debtNote": "No borrowings. The 55.2 is the Monoplant (Swiss manufacturing) finance lease liability: 16.2 current plus 39.0 non-current; future payments total 60.9 (CHF 3.6M a quarter to 31 Mar 2030). Counted as debt because it is a fixed financing obligation; part of the cost already sits in cost of revenue, so this slightly double counts. Operating leases of 3.5 excluded; stockanalysis.com shows 58.66 including them.",
+  "quarterlyOpexUSDm": 48.3,
+  "runwayGuidance": "The company expects to fund operations with existing cash or operating cash flow; SG&A expected to remain substantially consistent and R&D expected to increase (10-Q, 30 Oct 2026). No going-concern language.",
+  "ltmRevenueUSDm": 321.7,
+  "consensusPriceTargetUSD": 18.5,
+  "analystRatingSummary": "4 Strong Buy, 2 Hold, 0 Sell (6 analysts); mean target 18.50, range 16 to 21, per stockanalysis.com, Nov 2026. finviz.com shows 9 analysts (6 Buy, 3 Hold) with the same 18.50 target."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "No royalty interests, listed equity stakes or vouchers beyond the Otsuka royalty (10-20% of Otsuka Territory Lupkynis sales), which sits inside the Lupkynis line. The Kezar CVR is owed by Aurinia to Kezar holders, not an asset.",
+ "thesis": {
+  "bull": [
+   "Lupkynis re-accelerates on triple therapy (voclosporin plus belimumab, obinutuzumab or anifrolumab; PRESERVE tests this) and reaches $550M or more of worldwide sales by 2031.",
+   "Cash of $486.5M and $131.5M of nine-month operating cash flow fund buybacks (about $86.6M of authorization unused) and shrink the share count.",
+   "The Teva settlement sets the earliest Teva generic entry at 7 Dec 2036, and Teva concedes validity and infringement of the two patents that expire in December 2037.",
+   "Aritinercept has class evidence in myasthenia gravis and IgA nephropathy from telitacicept, so a Phase 2 signal is plausible."
+  ],
+  "bear": [
+   "Lupkynis net sales were $79.4M in both Q2 and Q3 2026, and 2026 guidance implies $77.6M to $82.6M in Q4, so growth is slowing while Gazyva (labeled for lupus nephritis), Saphnelo and ianalumab Phase 3 data in 2027 add competition.",
+   "Five other ANDA suits remain open, the Teva deal allows earlier entry on undisclosed contingencies, and the composition patent expires in October 2027, leaving the 2037 dosing patents as the main barrier.",
+   "R&D doubled in Q3 to $16.6M and will keep rising, and aritinercept in gMG enters a crowded market with only a Phase 1/2 safety-primary trial.",
+   "A CEO who bought a cash-rich shell (Kezar) may redeploy cash into more acquisitions rather than returning it, and no shares were bought back in Q3."
+  ],
+  "keyDebate": "Can Lupkynis return to double-digit growth after three flat quarters against Gazyva, Saphnelo and ianalumab, or has it plateaued near $320M a year?"
+ },
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 30 Sep 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600620/000160062026000075/auph-20260930.htm",
+   "date": "2026.10.30"
+  },
+  {
+   "name": "Q3 and nine-month 2026 results press release (Stock Titan copy)",
+   "url": "https://www.stocktitan.net/news/AUPH/aurinia-pharmaceuticals-reports-financial-results-for-the-three-and-yvutpdyg6j3h.html",
+   "date": "2026.10.30"
+  },
+  {
+   "name": "Form 10-K for 2025 (patents, ANDA filers, HQ)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600620/000160062026000017/auph-20251231.htm",
+   "date": "2026.02.26"
+  },
+  {
+   "name": "Settlement of patent litigation with Teva press release",
+   "url": "https://www.stocktitan.net/news/AUPH/aurinia-settles-patent-litigation-with-dsb4blja334r.html",
+   "date": "2026.08.19"
+  },
+  {
+   "name": "Management transition press release",
+   "url": "https://www.stocktitan.net/news/AUPH/aurinia-announces-management-vtazhllzrjhh.html",
+   "date": "2026.03.23"
+  },
+  {
+   "name": "Form 8-K on management changes (Tang takes no compensation)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600620/000160062026000026/auph-20260320.htm",
+   "date": "2026.03.23"
+  },
+  {
+   "name": "stockanalysis.com AUPH statistics",
+   "url": "https://stockanalysis.com/stocks/auph/statistics/",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "stockanalysis.com AUPH forecast",
+   "url": "https://stockanalysis.com/stocks/auph/forecast/",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "finviz.com AUPH quote",
+   "url": "https://finviz.com/quote.ashx?t=AUPH",
+   "date": "2026.11.27"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION (second pass): share count, balance sheet, restricted cash, finance lease, guidance, Q1 to Q4 2025 and 2026 product sales, Teva terms, ANDA defendants, patent expiries (10-K), Kezar terms and accounting (10-Q), Tang compensation (8-K), PRESERVE, IRIS and SIRIUS-LN dates (ClinicalTrials.gov), gMG trial record, Vor timing, Gazyva and Lupkynis labels, AURORA 1 and PORTOLA abstracts. UNVERIFIED: (1) Consensus revenue for 2028 and later (seed: 448 in 2028, 526 in 2030, 673 in 2032); only 2027 total revenue of $388.7M and 2026 of $330.2M were seen, and stockanalysis.com hides the rest. (2) Otsuka Territory sales and royalties are not broken out; the 90/10 US/ex-US split and the ex-US peak of about 60 are estimates, and remaining Otsuka milestones are not quantified, so milestones are 0. (3) The three other aritinercept indications are unnamed; ClinicalTrials.gov lists only gMG, and aritinercept's origin and any licensor royalty are not stated in the 10-K or 10-Q. (4) The Oct 2026 corporate deck was not retrieved. (5) The Teva acceleration contingencies and any trial dates in the five other ANDA suits are not disclosed. (6) Gazyva's lupus nephritis approval date and the gMG and AIH comparator list (apart from Imaavy, seen on DailyMed) come from background knowledge. (7) Zetomipzomib patent expiry, peak sales and the 2027 to 2029 timing are my assumptions. (8) Why the stock fell from $15.97 (13 Nov, per a Form 4) to $14.82 (25 Nov) was not found; ILJIN, a former 5% holder, sold below 5% by 20 Aug 2026 (13D/A). CONFLICTS: stockanalysis.com counts 6 analysts and finviz 9 (I used stockanalysis); stockanalysis debt of 58.66 includes 3.5 of operating leases against the 10-Q finance lease of 55.2; the press release shows cash and investments of $486.9M including $0.4M restricted cash, the balance sheet 486.5 without it (used 486.5); the Q2 2026 results page the colleague cited returned HTTP 410, so the 8-K was used instead. SEED AND DRAFT CORRECTIONS: the draft headquarters (Rockville, Maryland) was wrong; the 10-K and 10-Q cover show Edmonton, Alberta. It cited a 12-15% Lupkynis growth rate, but product sales were $79.4M in both Q2 and Q3 2026 and Q4 guidance implies $77.6M to $82.6M, so I cut Lupkynis peak sales from 600 to 550 and shortened yearsToPeak to 10.5 to keep the curve at the current $318M run-rate. It quoted pooled-trial adverse events as AURORA 1 only, left out the zetomipzomib clinical hold and the FDA request for a hepatic-impairment study, and dated zetomipzomib launch in 2032. It carried cenerimod, a lupus (SLE) drug, as a lupus nephritis comparator. It staged the gMG line as Phase 2 while using a Phase 1 base rate. MODEL READ-OUT: the draft inputs gave $14.27 a diluted share. My inputs lower Lupkynis value by about 6% (about $1.44B), cut gMG to about +3, other aritinercept to about -5 and zetomipzomib to about -35 (approximate; I rescaled the harness result with my own curve rather than rerunning it). Equity value is about $1.83B including cash of $486.5M less $55.2M of lease debt, or about $13.3 a diluted share against $14.82. At the unverified seed consensus (673M peak) Lupkynis would be worth about 20% more and the stock about $15.5. The zetomipzomib line is a negative rNPV for a program Aurinia has not committed to fund; dropping it would add about $0.25 a share. No gap remains to close: the stock is priced slightly above the model value. Programs left out: Kezar's Sec61 assets (sold to Enodia on 12 Mar 2026, with CVR sharing) and the Everest collaboration (proceeds go to CVR holders).",
+ "valueCase": {
+  "whyCheap": "The market does not price Aurinia as deeply cheap: EV is about $1.55B, or 4.8x LTM revenue and 9x LTM operating income, for a single product with generic entry 10 years away. The likely drivers of the soft price are flat Lupkynis sales (about $79M in each of Q2 and Q3, with Q4 guided at $77.6M to $82.6M), a lupus nephritis label for Gazyva, a CEO change, R&D that doubled to $16.6M in Q3, and a 13D filer selling down; the stock trades about 10% above its 52-week low of $13.52 (high $19.25). The exact trigger for the slide from $15.97 on 13 Nov to $14.82 on 25 Nov was not found.",
+  "marketFears": [
+   "Lupkynis has stopped growing sequentially, and Gazyva (labeled for lupus nephritis), Saphnelo (Phase 3 primary completion Feb 2027) and ianalumab (Sep 2027) cap future growth.",
+   "Rising R&D and a CEO who just bought Kezar signal cash going to pipeline spending and acquisitions instead of buybacks; no shares were repurchased in Q3.",
+   "Five open ANDA suits, undisclosed Teva acceleration contingencies and a composition patent that expires in October 2027 could pull generic entry before December 2036."
+  ],
+  "closesGap": [
+   {
+    "event": "Q4 and FY2026 results with 2027 guidance",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "Q1 2027 results (Lupkynis sales versus $73.6M a year earlier)",
+    "date": "2027-05-06"
+   },
+   {
+    "event": "Vor Bio UPSTREAM MG telitacicept topline (class read for aritinercept in gMG)",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "Saphnelo IRIS Phase 3 lupus nephritis topline",
+    "date": "2027-07-31"
+   },
+   {
+    "event": "Ianalumab SIRIUS-LN Phase 3 topline",
+    "date": "2028-02-07"
+   }
+  ],
+  "trapRisks": [
+   "Cash is spent on acquisitions or an expanding aritinercept program with a negative risk-adjusted return.",
+   "Lupkynis growth stays flat to low single digits as combination therapy shifts to Gazyva or Saphnelo, cutting peak sales toward $450M.",
+   "A ruling or settlement in the five remaining ANDA suits moves generic entry earlier than December 2036.",
+   "Tang takes no pay and Tang Capital has a history of buying cash-rich biotechs, so a take-under or related-party deal is possible (no such deal exists today)."
+  ],
+  "financing": "Cash-generative: Q3 operating cash flow was $46.4M against quarterly operating expenses of $48.3M (including cost of revenue) and $83.7M of revenue, so runway is unlimited at the current burn and no raise is needed. About $86.6M of buyback authorization remains but none was used in Q3. The only dilution is equity awards (shares outstanding rose 1.1M in Q3 with no buybacks).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "My inputs give about $1.83B of equity value (about $13.3 a diluted share) against a $1.99B market cap, so the stock trades about 10% above model value."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-02-25",
+   "dateLabel": "Late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 and FY2026 results with first 2027 guidance (FY2025 results came on 26 Feb 2026)",
+   "assetId": "lupkynis-lupus-nephritis",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "2027 net product sales guidance midpoint of at least $355M (+14% on the 2026 guidance midpoint of $312.5M) and Q4 net product sales of at least $80M (Q3: $79.4M). Consensus 2027 total revenue is $388.7M.",
+   "sourceUrl": "https://www.stocktitan.net/news/AUPH/aurinia-pharmaceuticals-reports-financial-results-for-the-three-and-untsvuv11gnt.html"
+  },
+  {
+   "date": "2027-05-06",
+   "windowEnd": "2027-05-06",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results",
+   "assetId": "lupkynis-lupus-nephritis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Lupkynis net sales of at least $83M (about +13% on Q1 2026 net sales of $73.6M) and guidance reiterated or raised.",
+   "sourceUrl": "https://www.stocktitan.net/news/AUPH/aurinia-pharmaceuticals-reports-financial-results-for-the-three-ra0lg1gdsotr.html"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Vor Bio UPSTREAM MG Phase 3 topline for telitacicept, a dual BAFF/APRIL inhibitor (read-across to aritinercept); enrollment completed 8 Sep 2026 and the primary endpoint is at week 24",
+   "assetId": "aritinercept-myasthenia-gravis",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "A statistically significant MG-ADL improvement versus placebo at week 24 with a clean safety profile.",
+   "sourceUrl": "https://www.stocktitan.net/news/VOR/"
+  },
+  {
+   "date": "2027-07-31",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid 2027",
+   "certainty": "estimated",
+   "event": "AstraZeneca IRIS Phase 3 of Saphnelo (anifrolumab) in lupus nephritis (primary completion 23 Feb 2027; 363 patients; primary endpoint complete renal response at week 52)",
+   "assetId": "lupkynis-lupus-nephritis",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "For Aurinia, a modest complete renal response gain that supports add-on use with Lupkynis, not a stand-alone replacement.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05138133"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-05",
+   "dateLabel": "Early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results",
+   "assetId": "lupkynis-lupus-nephritis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Lupkynis net sales of at least $88M (about +11% on Q2 2026 net sales of $79.4M) and full-year guidance raised.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1600620/000160062026000059/auph-20260806.htm"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-04",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results",
+   "assetId": "lupkynis-lupus-nephritis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Lupkynis net sales of at least $90M (about +13% on Q3 2026 net sales of $79.4M) and R&D growth held in check.",
+   "sourceUrl": "https://www.stocktitan.net/news/AUPH/aurinia-pharmaceuticals-reports-financial-results-for-the-three-and-yvutpdyg6j3h.html"
+  },
+  {
+   "date": "2028-02-07",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027 to Q1 2028",
+   "certainty": "estimated",
+   "event": "Novartis SIRIUS-LN Phase 3 of ianalumab in lupus nephritis (452 patients; primary completion 21 Sep 2027)",
+   "assetId": "lupkynis-lupus-nephritis",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "For Aurinia, add-on benefit that preserves a role for a calcineurin inhibitor in triple therapy.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=ianalumab&query.cond=lupus+nephritis&pageSize=10"
+  },
+  {
+   "date": "2028-02-24",
+   "windowEnd": "2028-02-24",
+   "dateLabel": "Late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and FY2027 results with 2028 guidance",
+   "assetId": "lupkynis-lupus-nephritis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "FY2027 net product sales of at least $355M and 2028 guidance implying 8% or more growth.",
+   "sourceUrl": "https://www.stocktitan.net/news/AUPH/aurinia-pharmaceuticals-reports-financial-results-for-the-three-and-untsvuv11gnt.html"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-04",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results",
+   "assetId": "lupkynis-lupus-nephritis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Lupkynis net sales of at least $93M (about +12% on the Q1 2027 bar of $83M) and growth above 10%.",
+   "sourceUrl": "https://www.stocktitan.net/news/AUPH/aurinia-pharmaceuticals-reports-financial-results-for-the-three-ra0lg1gdsotr.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "lupkynis-lupus-nephritis",
+   "drug": "voclosporin",
+   "brand": "Lupkynis",
+   "codes": "n/a",
+   "indication": "Active lupus nephritis in adults, with background immunosuppressive therapy",
+   "modality": "small molecule",
+   "target": "Calcineurin",
+   "mechanism": "Oral calcineurin inhibitor that blocks T-cell activation and stabilizes podocytes to reduce proteinuria.",
+   "stage": "Approved",
+   "stageDetail": "Marketed in the US since 2021 (approval 22 Jan 2021); label revised Oct 2026; Q3 2026 net sales $79.4M (+12% year on year, flat versus Q2); 2026 net product sales guidance $310M to $315M; Phase 4 PRESERVE (combinations with belimumab, obinutuzumab or anifrolumab; 150 patients) started 22 Apr 2026.",
+   "designations": "Boxed warning for malignancies and serious infections; no orphan exclusivity found; US new chemical entity exclusivity ended 22 Jan 2026",
+   "rights": "Aurinia owns worldwide rights and sells in the US; Otsuka sells in Europe, Japan and the other Otsuka Territories (list not checked) and pays royalties of 10-20% of net sales, after a $50M upfront payment and unquantified milestones.",
+   "econType": "mixed",
+   "netMarginPct": 55,
+   "econNote": "9M 2026: cost of revenue 8.7% and SG&A 28.7% of revenue leave 62.6% before R&D. US steady state about 60% after 2 points of lifecycle R&D. Mix about 89% US at 60% and 11% ex-US at about 15% royalty: 0.89x60 + 0.11x15 = 55.1, rounded to 55.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "Worldwide end-market. US about 490: 2026 net product sales guidance $310M to $315M, sales flat at about $79M a quarter since Q2 2026, growth assumed to slow from 12% toward 4% by 2031 (7-8% a year on average). Ex-US about 60 through Otsuka (estimate; royalties not broken out). Below the unverified seed consensus of 673 for 2032; the only verified consensus is $388.7M total revenue for 2027.",
+   "currentAnnualSalesUSDm": 318,
+   "launchYear": 2021.1,
+   "yearsToPeak": 10.5,
+   "loeYear": 2036.9,
+   "loeBasis": "Teva may launch no earlier than 7 Dec 2036 (settlement 17 Aug 2026) unless undisclosed contingencies occur; the two dosing patents (10,286,036 and 11,622,991) expire Dec 2037; the composition patent (7,332,472, extended) expires Oct 2027; five other ANDA suits are pending in New Jersey.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed. yearsToPeak of 10.5 is a modeling input chosen so the S-curve from the 2021.1 launch gives about 318 of sales now (run-rate excludes Otsuka's ex-US sales) and about 550 around 2031.6.",
+   "keyTrial": "AURORA 1 (NCT03021499), Phase 3, n=357 randomized (179 voclosporin, 178 placebo), 52 weeks, double-blind, with mycophenolate and low-dose steroids; AURORA 2 (NCT03597464) 2-year blinded continuation, n=216",
+   "efficacy": "Complete renal response at week 52 was 41% (73/179) versus 23% (40/178) (odds ratio 2.65, 95% CI 1.64-4.27, p<0.0001). AURORA 2 at 3 years: 50.9% versus 39.0% (odds ratio 1.74, 95% CI 1.00-3.03). A June 2026 time-to-event analysis of AURORA 1 (safety population 356) showed hazard ratio 0.47 for renal event or death (p=0.0007); death alone was not significant (hazard ratio 0.19, p=0.09).",
+   "safety": "Label pooled AURORA 1 and 2 adverse events (voclosporin n=267 vs placebo n=266): decreased GFR 26% vs 9%, hypertension 19% vs 9%, diarrhea 19% vs 13%, headache 15% vs 8%, anemia 12% vs 6%; 14% of patients with GFR falls stopped drug. Boxed warning for malignancy and serious infection; hypersensitivity warning added 10/2025; contraindicated with strong CYP3A4 inhibitors.",
+   "evidenceGaps": "No head-to-head against Gazyva or Benlysta; PRESERVE combination data not due until 2029 (primary completion 2 Mar 2029); not recommended with cyclophosphamide; pediatric use not established (VOCAL Phase 3 stopped in 2025 after 9 patients, a sponsor decision).",
+   "nextCatalyst": "Q4 and FY2026 results with 2027 guidance, about 25 Feb 2027 (estimated)",
+   "competition": "Gazyva (Roche, obinutuzumab) carries a lupus nephritis indication per its Nov 2026 DailyMed label, and Benlysta (GSK) is established. Saphnelo (AstraZeneca) reads out Phase 3 around mid-2027 and ianalumab (Novartis) around early 2028. Lupkynis is used with these, and PRESERVE tests those combinations.",
+   "categoryName": "Lupus nephritis",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Benlysta (belimumab, GSK), Gazyva (obinutuzumab, Roche), Saphnelo (anifrolumab, AstraZeneca; Phase 3), ianalumab (Novartis; Phase 3), mycophenolate (generic standard of care)",
+   "risks": [
+    "Competing labels (Gazyva) and 2027 Phase 3 data slow growth that has already flattened sequentially.",
+    "Early generic entry from unresolved ANDA suits or Teva contingencies.",
+    "Boxed warning and renal monitoring burden limit use."
+   ],
+   "sources": [
+    {
+     "name": "DailyMed Lupkynis label (revised 10/2026)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f489295-1156-52c7-5fd0-5c4c52f9b813",
+     "date": "2026.11.11"
+    },
+    {
+     "name": "Form 10-Q for the quarter ended 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1600620/000160062026000075/auph-20260930.htm",
+     "date": "2026.10.30"
+    },
+    {
+     "name": "Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/AUPH/aurinia-pharmaceuticals-reports-financial-results-for-the-three-and-yvutpdyg6j3h.html",
+     "date": "2026.10.30"
+    },
+    {
+     "name": "Q1 2026 results press release (Q1 net product sales $73.6M)",
+     "url": "https://www.stocktitan.net/news/AUPH/aurinia-pharmaceuticals-reports-financial-results-for-the-three-ra0lg1gdsotr.html",
+     "date": "2026.05.07"
+    },
+    {
+     "name": "FY2025 results press release (Q4 2025 net product sales $74.2M)",
+     "url": "https://www.stocktitan.net/news/AUPH/aurinia-pharmaceuticals-reports-financial-results-for-the-three-and-untsvuv11gnt.html",
+     "date": "2026.02.26"
+    },
+    {
+     "name": "Form 10-K for 2025 (patents and ANDA filers)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1600620/000160062026000017/auph-20251231.htm",
+     "date": "2026.02.26"
+    },
+    {
+     "name": "AURORA 1 time-to-event analysis press release",
+     "url": "https://www.stocktitan.net/news/AUPH/lupkynis-associated-with-a-statistically-significant-53-reduction-in-lkadus09uuwr.html",
+     "date": "2026.06.04"
+    },
+    {
+     "name": "Teva settlement press release",
+     "url": "https://www.stocktitan.net/news/AUPH/aurinia-settles-patent-litigation-with-dsb4blja334r.html",
+     "date": "2026.08.19"
+    },
+    {
+     "name": "PubMed AURORA 1 (Rovin, Lancet 2021)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=33971155",
+     "date": "2021.05.29"
+    },
+    {
+     "name": "PubMed AURORA 2 (Saxena, Arthritis Rheumatol 2024; exact date not checked)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=37466424",
+     "date": "2024.01.01"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07611214 (PRESERVE)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=voclosporin+belimumab+obinutuzumab+anifrolumab&pageSize=10",
+     "date": "2026.08.03"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05138133 (Saphnelo IRIS)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05138133",
+     "date": "2026.10.28"
+    },
+    {
+     "name": "DailyMed Gazyva label (lupus nephritis indication, revised 11/2026)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=df12ceb2-5b4b-4ab5-a317-2a36bf2a3cda",
+     "date": "2026.11.18"
+    }
+   ]
+  },
+  {
+   "id": "aritinercept-myasthenia-gravis",
+   "drug": "aritinercept",
+   "brand": "",
+   "codes": "AUR200",
+   "indication": "Generalized myasthenia gravis",
+   "modality": "protein or enzyme",
+   "target": "BAFF and APRIL",
+   "mechanism": "Subcutaneous fusion protein that blocks both B-cell survival factors BAFF and APRIL to lower autoantibody-producing cells.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1/2 randomized, quadruple-masked, placebo-controlled study NCT07596901 (n=81) recruiting since 22 Apr 2026; the primary endpoint is safety; primary completion 2 Mar 2029.",
+   "designations": "None found",
+   "rights": "Aurinia wholly owned worldwide (no licensor or royalty stated in the 10-K or 10-Q; origin not stated).",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned specialty neuromuscular biologic: 60% specialty guide less 10 points for a larger salesforce and biologic cost of goods; no royalties found.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "About 6% of a roughly $6-7B gMG market by 2038 (my estimate; no published consensus found; market size unverified). Late to a crowded field of FcRn and complement drugs.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.3,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "12 years of biologic exclusivity from an assumed approval around early 2033; composition patent expiry not verified.",
+   "remainingDevCostUSDm": 160,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 6,
+   "posRationale": "The first patient study (Phase 1/2, safety primary, n=81) has not produced efficacy data, so it takes the neurology Phase 1 base rate of 6%. I roughly double it because the mechanism has human evidence in gMG (telitacicept, with the global Phase 3 topline due H1 2027) and the trial is placebo-controlled. The draft staged it as Phase 2 at 20%, above what a safety-primary study with no patient data supports.",
+   "keyTrial": "NCT07596901, Phase 1/2, n=81 (estimated), randomized quadruple-masked placebo-controlled with open-label extension, adults MGFA II-IV; primary endpoint treatment-emergent adverse events up to 73 weeks",
+   "efficacy": "No gMG data. Phase 1 single-ascending-dose in 61 healthy volunteers (5 mg to 300 mg): IgA down up to 48%, IgM up to 55%, IgG up to 20% at day 28; supports once-monthly dosing.",
+   "safety": "Phase 1: no treatment-related Grade 3 or higher events, serious events or discontinuations; injection site reactions 24% vs 13% placebo, all Grade 1; headache 11% vs 7%; upper respiratory infection 7% vs 0%. Healthy volunteers only.",
+   "evidenceGaps": "Dose and regimen not disclosed; no patient efficacy data; the primary endpoint is safety and MG-ADL is not the primary; a Phase 3 is still needed.",
+   "nextCatalyst": "No guided Aurinia data event in the window; Vor telitacicept UPSTREAM MG topline in H1 2027 is the read-across.",
+   "competition": "FcRn blockers (argenx, UCB, J&J's Imaavy), complement inhibitors (AstraZeneca, UCB) and telitacicept (Vor Bio and RemeGen, global Phase 3 enrolled, topline H1 2027) already lead. A monthly BAFF/APRIL injection would need to match FcRn efficacy.",
+   "categoryName": "Generalized myasthenia gravis: B-cell and FcRn therapies",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Vyvgart (efgartigimod, argenx), Imaavy (nipocalimab, Johnson & Johnson), Rystiggo (rozanolixizumab, UCB), Zilbrysq (zilucoplan, UCB), Soliris and Ultomiris (AstraZeneca), telitacicept (Vor Bio and RemeGen; Phase 3)",
+   "risks": [
+    "Late to market in a crowded gMG field.",
+    "No efficacy data yet; Phase 3 still required.",
+    "Spend rises ahead of data."
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07596901",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07596901",
+     "date": "2026.08.03"
+    },
+    {
+     "name": "Aritinercept Phase 1 results press release",
+     "url": "https://www.stocktitan.net/news/AUPH/aurinia-announces-positive-results-from-phase-1-study-of-or4r0ae687qp.html",
+     "date": "2025.06.30"
+    },
+    {
+     "name": "Vor Bio headlines (UPSTREAM MG timing, 8 Sep 2026 enrollment release)",
+     "url": "https://www.stocktitan.net/news/VOR/",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "DailyMed Imaavy label (gMG indication)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=imaavy",
+     "date": "2026.08.21"
+    }
+   ]
+  },
+  {
+   "id": "aritinercept-other-autoimmune",
+   "drug": "aritinercept",
+   "brand": "",
+   "codes": "AUR200",
+   "indication": "Other autoimmune diseases (three further indications in development; names not disclosed)",
+   "modality": "protein or enzyme",
+   "target": "BAFF and APRIL",
+   "mechanism": "Subcutaneous fusion protein that blocks BAFF and APRIL to lower autoantibody-producing B cells and plasma cells.",
+   "stage": "Phase 1",
+   "stageDetail": "The 10-Q says clinical development has started in four indications; only gMG is registered on ClinicalTrials.gov, the others are unnamed (the Q1 2026 release said three, Q3 says four).",
+   "designations": "None found",
+   "rights": "Aurinia wholly owned worldwide (origin and any licensor royalty not stated).",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned specialty immunology biologic: 60% guide less 10 points for biologic cost of goods and a larger salesforce.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Placeholder for the best of three undisclosed indications, anchored to other BAFF/APRIL programs in IgA nephropathy and Sjogren's disease; not a sourced estimate and kept separate from gMG.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034,
+   "yearsToPeak": 6,
+   "loeYear": 2045.7,
+   "loeBasis": "12 years from an assumed approval in early 2034; patent not verified.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 11,
+   "posRationale": "Autoimmune Phase 1 base rate is 11%; indications are unnamed so no uplift is given.",
+   "keyTrial": "Not disclosed",
+   "efficacy": "No efficacy data. See Phase 1 healthy-volunteer data on the gMG line.",
+   "safety": "Phase 1 healthy-volunteer data only; no treatment-related Grade 3 or higher events.",
+   "evidenceGaps": "Indications, designs and timelines are undisclosed.",
+   "nextCatalyst": "None guided.",
+   "competition": "Depends on the indication: telitacicept leads BAFF/APRIL, reported positive Phase 3 data in IgA nephropathy on 22 Oct 2026 (annualized eGFR decline 0.6 vs 5.7, p<0.001), and Vor has added RC298 (China filing H1 2027).",
+   "categoryName": "BAFF/APRIL dual inhibitors in autoimmune disease",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "telitacicept (RemeGen and Vor Bio), atacicept (Vera), sibeprenlimab (Otsuka), povetacicept (Vertex), Benlysta (belimumab, GSK)",
+   "risks": [
+    "Indications unnamed and unverified.",
+    "Spend ahead of data."
+   ],
+   "sources": [
+    {
+     "name": "Form 10-Q for the quarter ended 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1600620/000160062026000075/auph-20260930.htm",
+     "date": "2026.10.30"
+    },
+    {
+     "name": "Q1 2026 results press release (three indications)",
+     "url": "https://www.stocktitan.net/news/AUPH/aurinia-pharmaceuticals-reports-financial-results-for-the-three-ra0lg1gdsotr.html",
+     "date": "2026.05.07"
+    },
+    {
+     "name": "Vor Bio headlines (TELIGAN IgAN Phase 3, RC298)",
+     "url": "https://www.stocktitan.net/news/VOR/",
+     "date": "2026.11.12"
+    }
+   ]
+  },
+  {
+   "id": "zetomipzomib-autoimmune-hepatitis",
+   "drug": "zetomipzomib",
+   "brand": "",
+   "codes": "KZR-616",
+   "indication": "Autoimmune hepatitis",
+   "modality": "small molecule",
+   "target": "Immunoproteasome (LMP7 and LMP2)",
+   "mechanism": "First-in-class weekly subcutaneous immunoproteasome inhibitor that dampens immune-cell signaling.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2a PORTOLA finished (24 patients; primary completion 30 Apr 2025); the FDA granted Kezar a Type C meeting in Q1 2026 on a Phase 2b in relapsed or refractory AIH, with no outcome published; Aurinia completed the Kezar purchase on 11 May 2026 and has published no development plan.",
+   "designations": "None found",
+   "rights": "Aurinia owns it after the Kezar deal. Kezar holders hold a CVR on development or disposition proceeds, so Aurinia may not keep all sale proceeds (amount not disclosed). Aurinia expensed only $0.4M of acquired in-process R&D.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned specialty hepatology drug: 60% guide less 10 points for building a hepatology salesforce. CVR payments depend on development or disposition proceeds and are not modelled.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate: refractory AIH patients times price; no published consensus.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034.5,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Assumed from composition patents plus extension; not verified.",
+   "remainingDevCostUSDm": 170,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 14,
+   "posRationale": "Phase 2 base rate is about 14%; cut to 5% for a 24-patient trial that missed its primary endpoint, a past FDA partial clinical hold (lifted 15 Jul 2025 for PORTOLA), an FDA demand for 48-hour in-unit monitoring and a stand-alone hepatic-impairment study before another AIH trial (about 2 years of delay per Kezar), and a terminated lupus nephritis Phase 2b (PALIZADE, with the lupus nephritis hold still open as of July 2025).",
+   "keyTrial": "PORTOLA (NCT05569759), Phase 2a, n=24 randomized (16 drug, 7 placebo in the full analysis set), 24 weeks, 60 mg weekly vs placebo plus background therapy",
+   "efficacy": "Complete biochemical remission at week 24 was 50% vs 42.9% (difference 7.1%, 95% CI -38.5 to 48.3). Steroid taper to 5 mg or less was 37.5% vs 14.3%; the authors call the gains numerical.",
+   "safety": "Injection site reactions 93.8% vs 57.1%; systemic injection reactions 75% vs 14.3%; 18.8% stopped for adverse events; no drug-related serious events in PORTOLA. FDA partial clinical hold on PORTOLA was lifted 15 Jul 2025; the lupus nephritis hold applied after PALIZADE was terminated (reason and any deaths not stated in the sources I opened).",
+   "evidenceGaps": "Primary endpoint not met versus placebo; the FDA 48-hour monitoring requirement and the hepatic-impairment PK study request are unresolved; no Aurinia plan disclosed.",
+   "nextCatalyst": "None guided.",
+   "competition": "Standard care is steroids plus azathioprine, with mycophenolate and tacrolimus off-label. No approved second-line drug exists, but the data are weak.",
+   "categoryName": "Autoimmune hepatitis: second-line",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "prednisone (generic), azathioprine (generic), budesonide (generic), mycophenolate mofetil (generic, off-label), tacrolimus (generic, off-label)",
+   "risks": [
+    "Primary endpoint did not separate from placebo.",
+    "FDA monitoring requirement and hepatic-impairment study delay any trial by about 2 years.",
+    "CVR splits any sale proceeds."
+   ],
+   "sources": [
+    {
+     "name": "PubMed 42770396: PORTOLA phase 2a (publication date not checked)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42770396",
+     "date": "2026.01.01"
+    },
+    {
+     "name": "Kezar FDA update: Type C meeting granted",
+     "url": "https://www.stocktitan.net/news/KZR/kezar-life-sciences-announces-regulatory-update-on-zetomipzomib-rztszpn1w0hs.html",
+     "date": "2026.01.09"
+    },
+    {
+     "name": "Kezar FDA update: no agreement on registrational trial, strategic alternatives",
+     "url": "https://www.stocktitan.net/news/KZR/kezar-life-sciences-announces-regulatory-update-on-zetomipzomib-kiwhyj56pitw.html",
+     "date": "2025.10.16"
+    },
+    {
+     "name": "Kezar: FDA lifts partial clinical hold on PORTOLA",
+     "url": "https://www.stocktitan.net/news/KZR/kezar-life-sciences-announces-fda-has-lifted-partial-clinical-hold-48dl9jql9sjo.html",
+     "date": "2025.07.15"
+    },
+    {
+     "name": "Aurinia to acquire Kezar press release",
+     "url": "https://www.stocktitan.net/news/KZR/aurinia-pharmaceuticals-to-acquire-kezar-life-sciences-for-6-955-in-kmj8w5vq1ush.html",
+     "date": "2026.03.30"
+    },
+    {
+     "name": "Form 10-Q for the quarter ended 30 Sep 2026 (Kezar accounting and CVR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1600620/000160062026000075/auph-20260930.htm",
+     "date": "2026.10.30"
+    }
+   ]
+  }
+ ],
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Lupkynis (voclosporin)",
+  "reason": "Lupkynis is an approved, first-oral lupus nephritis drug with about $318M of sales now, a modeled peak of $550M, about 55% of sales kept as pre-tax profit, and a record loss-of-exclusivity date of 2036.9 (composition patent expires October 2027, backstopped by 2037 dosing patents), so it clears the long-lived, economics-kept and not-shrinking tests but not Franchise. The weaknesses are a single product with sales flat at $79.4M in Q2 and Q3 2026 in a crowded class (Gazyva, Benlysta, Saphnelo, ianalumab), no real second leg (aritinercept is Phase 1 and zetomipzomib missed its Phase 2 primary endpoint), and a 2036 exclusivity date that rests on contested dosing patents.",
+  "exclusivityThrough": "2036",
+  "threats": [
+   "Earlier generic entry: the composition patent expires in October 2027, five ANDA suits remain open, and the Teva settlement allows earlier entry on undisclosed contingencies, so the 2037 dosing patents are the main barrier",
+   "Lupkynis competition in lupus nephritis from Gazyva (now labeled for it), Saphnelo (Phase 3 readout mid-2027) and ianalumab (Phase 3 early 2028), which could keep sales near $320M a year or erode them",
+   "Weak second leg and capital allocation: aritinercept is Phase 1 in a gMG market already led by FcRn blockers and telitacicept, R&D is rising, and the CEO may redeploy the cash into more acquisitions after buying the Kezar shell"
+  ],
+  "checked": true
+ }
+}

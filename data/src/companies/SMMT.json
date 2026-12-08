@@ -1,0 +1,605 @@
+{
+ "ticker": "SMMT",
+ "name": "Summit Therapeutics Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Miami, Florida",
+ "website": "https://www.smmttx.com",
+ "status": "independent",
+ "statusNote": "Independent and Nasdaq-listed; a controlled company. Co-CEO Robert Duggan beneficially owned 71.8% of common stock at 1 Oct 2026 (special-meeting proxy), about 63% counting AstraZeneca's preferred as converted. AstraZeneca bought $2.0B of non-voting Class A convertible preferred (closed 5 Oct 2026; 12.0% as converted, convertible at its option since the 4 Nov 2026 charter amendment, one-year lock-up, preemptive rights and rights if a third party makes an acquisition proposal). No acquisition agreement or tender offer exists.",
+ "profile": "clinical_stage",
+ "oneLiner": "Summit is a single-asset oncology company developing ivonescimab, a PD-1 x VEGF bispecific antibody licensed from Akeso, for lung and other solid tumors outside China.",
+ "whyOnList": "HARMONi-3, the first global head-to-head of ivonescimab plus chemotherapy against Keytruda plus chemotherapy in first-line non-small cell lung cancer (NSCLC), reaches its squamous progression-free survival (PFS) analysis with an early overall survival (OS) look in Q4 2026, then an independent OS interim and the non-squamous PFS analysis in H1 2027. The Food and Drug Administration (FDA) rejected the EGFR-mutant application on 13 Nov 2026 for lack of a statistically significant OS benefit, so the stock ($10.59, down from a 52-week high of $29.23, 26.5% short float) turns on whether HARMONi-3 shows a survival benefit in a global population. Management holds its first call since the rejection on 30 Nov 2026.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Lung cancer",
+  "Solid tumors"
+ ],
+ "market": {
+  "price": 10.59,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 9623.3,
+  "sharesBasicM": 908.72,
+  "sharesDilutedM": 979.8,
+  "sharesNote": "Basic = 799.76M common shares outstanding at 30 Oct 2026 (10-Q cover; same figure in the 4 Nov 2026 resale prospectus) plus 108.96M common shares underlying AstraZeneca's Class A Convertible Preferred (108,955.3686 preferred x 1,000; issued 5 Oct 2026; non-voting, participates with common as converted, no cash redemption now that the charter amendment took effect 4 Nov 2026). The preferred is counted as a share class because its $2.0B is in cash. Diluted adds about 70.4M shares for 116.8M options at a $4.21 average strike by the treasury method at $10.59 (estimate from the average strike; grants struck above $10.59 cannot be separated) and 0.73M restricted stock units. Cash = $629.8M at 30 Sep 2026 plus $2.0B AstraZeneca gross proceeds; issuance costs were not disclosed and Q4 spending is not deducted. No at-the-market sales after quarter end were disclosed ($354M remains on the program). Data sites show 799.8M shares and an $8.47B market cap because they exclude the preferred.",
+  "cashUSDm": 2629.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No convertible notes, term loans or royalty financings. Operating lease liabilities of $20.0M are excluded. The AstraZeneca preferred is equity and is in the share count, not debt.",
+  "quarterlyOpexUSDm": 214.6,
+  "runwayGuidance": "10-Q (4 Nov 2026): with the AstraZeneca investment, cash and short-term investments \"provide sufficient cash to fund its operating cash needs for at least the next 12 months\". No multi-year runway was given. Non-GAAP operating expenses were $122.4M, $151.8M and $166.9M in Q1, Q2 and Q3 2026.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 28.67,
+  "analystRatingSummary": "17 analysts: 10 Strong Buy, 1 Buy, 5 Hold, 1 Sell; mean target $28.67, median $32.19, range $8.19 to $42.40 per stockanalysis.com (updated 18 Nov 2026). On 18 Nov 2026 Bernstein cut to Underperform ($8.30) and Leerink trimmed its Market Perform target to $11."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Ridinilazole was sold to Biossil in mid-2026 for $0.5M upfront, up to $1.5M of regulatory milestones, up to $103M of sales milestones and single-digit royalties; value treated as nil. No listed equity stakes or priority review vouchers.",
+ "thesis": {
+  "bull": [
+   "HARMONi-3 squamous shows a statistically significant PFS benefit and a clear OS trend versus Keytruda plus chemotherapy in Q4 2026, then a significant OS result at the H1 2027 interim, which would support a first-line filing in 2027.",
+   "Four Akeso Phase 3 trials in China have reported statistically significant OS benefits: HARMONi-A (hazard ratio 0.74), HARMONi-6 in the same squamous setting (0.66 versus tislelizumab plus chemotherapy), HARMONi-2 versus pembrolizumab (0.73) and HARMONi-GI1 in biliary tract cancer (0.75).",
+   "HARMONi-3 finished enrolling in Q2 2026 while the rival first-line lung trials from BioNTech/Bristol Myers Squibb (n=1,580) and Pfizer (n=1,410) are still recruiting and Merck's MK-2010 is in Phase 2.",
+   "Pro forma cash of about $2.6B funds the Phase 3 program through the key readouts, and AstraZeneca holds 12% with rights if a third party makes an acquisition proposal.",
+   "Non-squamous HARMONi-3 (H1 2027), HARMONi-7 (2028) and colorectal HARMONi-GI3 (2028 or later) give further registrational readouts if the first one works."
+  ],
+  "bear": [
+   "The FDA's 13 Nov 2026 complete response letter said PFS without statistically significant OS does not support approval in the EGFR-mutant setting and questioned data in which 93% of PFS events came from China; if the same bar applies in first line, an immature early OS look could leave HARMONi-3 unfileable for a year or more.",
+   "Effect sizes may shrink outside China: the monitoring committee recommended continuing as planned at the April 2026 squamous PFS interim (no early efficacy stop), and HARMONi (38% Western patients) missed OS at its primary analysis (hazard ratio 0.79, p=0.057; Western hazard ratio 0.98 at that cut).",
+   "Summit owes Akeso low-double-digit royalties and up to $4.56B of milestones, and bispecific rivals from Pfizer, BioNTech/Bristol Myers Squibb and Merck plus pembrolizumab biosimilars will pressure share and price.",
+   "Spending is climbing (non-GAAP operating expenses $167M in Q3 2026, up 61% year on year) across six Summit-sponsored Phase 3 trials, and earlier 2026 filings carried a going-concern warning before the AstraZeneca investment.",
+   "A $9.6B as-converted market value with no approved product, a 26.5% short float and a 71.8% controlling holder leaves large downside on a HARMONi-3 miss; Cantor puts it at 70-80%."
+  ],
+  "keyDebate": "Will HARMONi-3 show a statistically significant overall survival benefit over Keytruda plus chemotherapy in a global population, and soon enough to file in 2027?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-11-30",
+   "windowEnd": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "certainty": "fixed",
+   "event": "Corporate update and operational progress call (8:00 a.m. ET). First management call since the 13 Nov complete response letter; the Q3 release said a call would follow the FDA action, so this is likely that call. No agenda was published and HARMONi-3 data are not promised.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A clear plan and date for disclosing HARMONi-3 squamous results, a decision on the EGFR-mutant indication that does not commit large capital, and spending guidance that fits the $2.6B cash base.",
+   "sourceUrl": "https://www.stocktitan.net/news/SMMT/summit-therapeutics-to-host-corporate-update-and-operational-32k8llkl87hs.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026 (events expected to be reached in Q4; topline may slip into Q1 2027)",
+   "certainty": "guided",
+   "event": "HARMONi-3 squamous cohort: primary PFS analysis with a planned early interim OS analysis (ivonescimab + chemotherapy vs pembrolizumab + chemotherapy, first-line NSCLC)",
+   "assetId": "ivonescimab-1l-nsclc",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 62,
+   "winLooksLike": "Statistically significant PFS with a hazard ratio of about 0.70 or better, an OS hazard ratio trending at or below about 0.80, and a consistent effect in patients enrolled outside China.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/a2026_prx1105xq32026earn.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Decision on the EGFR-mutant NSCLC path after the complete response letter: resubmission attempt, new global trial or abandonment",
+   "assetId": "ivonescimab-egfrm-nsclc-post-tki",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 15,
+   "winLooksLike": "FDA agrees to a resubmission route that does not need a new trial; otherwise a decision not to fund a low-return study.",
+   "sourceUrl": "https://www.fiercepharma.com/pharma/fdas-complete-response-letter-summit-ivonescimab-cites-china-heavy-data-beyond-survival-miss"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "HARMONi-3 squamous cohort: interim OS analysis independent of PFS",
+   "assetId": "ivonescimab-1l-nsclc",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "OS crosses the interim significance boundary (hazard ratio of roughly 0.75 or better), which would make the squamous cohort fileable in 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/a2026_prx1105xq32026earn.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (events expected to be reached in H1; topline may follow in Q3 2027)",
+   "certainty": "guided",
+   "event": "HARMONi-3 non-squamous cohort: PFS analysis (about 1,000 patients)",
+   "assetId": "ivonescimab-1l-nsclc",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Statistically significant PFS versus pembrolizumab + chemotherapy with a hazard ratio near 0.75 or better and an OS trend below 0.85; this cohort is the larger market.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/a2026_prx1105xq32026earn.htm"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By mid-2027 (data generated; disclosure date not guided)",
+   "certainty": "guided",
+   "event": "Initial data from the Arcus collaboration: casdatifan + ivonescimab in clear cell renal cell carcinoma",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Response rate above current first-line doublets with manageable VEGF-type toxicity, supporting a registrational kidney cancer study.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/a2026_prx1105xq32026earn.htm"
+  },
+  {
+   "date": "2027-06-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Mid-2027 (estimated; major medical congress)",
+   "certainty": "estimated",
+   "event": "Full HARMONi-3 squamous dataset presented at a medical meeting (regional and PD-L1 subgroups, safety including bleeding)",
+   "assetId": "ivonescimab-1l-nsclc",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Hazard ratios outside China in line with the overall result, benefit in PD-L1 negative and positive tumors, and grade 3+ hemorrhage in low single digits.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000090/smmt-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated from ClinicalTrials.gov primary completion January 2027; not guided)",
+   "certainty": "estimated",
+   "event": "Akeso China Phase 3 PFS readout: ivonescimab + FOLFOXIRI vs bevacizumab + FOLFOXIRI in first-line metastatic colorectal cancer (NCT06951503, n=560); read-through to HARMONi-GI3",
+   "assetId": "ivonescimab-1l-colorectal",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "Statistically significant PFS by central review against bevacizumab, the first randomized evidence that the bispecific beats VEGF blockade alone in colorectal cancer.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06951503"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027",
+   "certainty": "guided",
+   "event": "HARMONi-GI3 (first-line colorectal cancer, about 900 patients) enrollment completion",
+   "assetId": "ivonescimab-1l-colorectal",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Enrollment completes on or ahead of schedule, keeping a PFS readout in 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/a2026_prx1105xq32026earn.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "HARMONi-7 (ivonescimab vs pembrolizumab monotherapy, PD-L1 high first-line NSCLC, 780 patients) enrollment completion",
+   "assetId": "ivonescimab-1l-nsclc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Enrollment completes in 2027 so that PFS and OS analyses can start in 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/a2026_prx1105xq32026earn.htm"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (estimated; depends on OS)",
+   "certainty": "estimated",
+   "event": "Biologics License Application (BLA) submission for first-line NSCLC based on HARMONi-3, if OS is statistically significant at the H1 2027 interim",
+   "assetId": "ivonescimab-1l-nsclc",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Submission in 2027 with significant OS in at least the squamous cohort and FDA agreement that the global dataset supports filing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000090/smmt-20260930.htm"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance and action date for a first-line NSCLC application, if submitted in H2 2027",
+   "assetId": "ivonescimab-1l-nsclc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 35,
+   "winLooksLike": "Acceptance with priority review and no advisory committee flagged, pointing to an FDA decision in H2 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000090/smmt-20260930.htm"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "H1 2028 (estimated from ClinicalTrials.gov primary completion April 2028; not guided)",
+   "certainty": "estimated",
+   "event": "HARMONi-7 first PFS and OS analyses (ivonescimab monotherapy vs pembrolizumab, PD-L1 high NSCLC)",
+   "assetId": "ivonescimab-1l-nsclc",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Significant PFS with an OS hazard ratio near the 0.58 seen in the PD-L1 high subgroup of HARMONi-2, supporting a chemotherapy-free label.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06767514"
+  },
+  {
+   "date": "2028-05-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Mid-2028 (estimated from ClinicalTrials.gov primary completion May 2028; enrollment ends Q3 2027, so it may slip later)",
+   "certainty": "estimated",
+   "event": "HARMONi-GI3 primary PFS analysis (ivonescimab + FOLFOX vs bevacizumab + FOLFOX, first-line colorectal cancer)",
+   "assetId": "ivonescimab-1l-colorectal",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Significant PFS by independent review with a hazard ratio of 0.75 or better and a supportive OS trend, since the FDA has shown that PFS alone may not carry an approval.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07228832"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ivonescimab-1l-nsclc",
+   "drug": "ivonescimab",
+   "brand": "",
+   "codes": "SMT112, AK112",
+   "indication": "First-line metastatic non-small cell lung cancer (NSCLC) without driver mutations: with chemotherapy in squamous and non-squamous disease (HARMONi-3) and as monotherapy in PD-L1 high disease (HARMONi-7)",
+   "modality": "bispecific antibody",
+   "target": "PD-1 and VEGF-A",
+   "mechanism": "Tetravalent bispecific antibody that blocks PD-1 and VEGF-A in one molecule, with cooperative binding that raises PD-1 affinity in the presence of VEGF.",
+   "stage": "Phase 3",
+   "stageDetail": "HARMONi-3 is fully enrolled (squamous Q1 2026, non-squamous Q2 2026). Events for the squamous PFS primary analysis are expected in Q4 2026 with an early OS interim alongside; an independent OS interim and non-squamous PFS events are expected in H1 2027. At an April 2026 squamous PFS interim the monitoring committee recommended continuing as planned (disclosed 30 Apr 2026). HARMONi-7 is still enrolling, with completion expected in 2027.",
+   "designations": "None verified for this indication.",
+   "rights": "Summit holds exclusive rights in the US, Canada, Europe, Japan, Latin America, the Middle East and Africa under its Akeso license; Akeso keeps China and the rest of the world and manufactures drug substance.",
+   "econType": "owned",
+   "netMarginPct": 43,
+   "econNote": "Wholly owned oncology margin 60% less an assumed 12% Akeso royalty (disclosed only as low double digit) less about 5 points for up to $4.56B of regulatory and commercial milestones owed to Akeso = 43%. Peak sales cover Summit's licensed territories only; Summit earns nothing on Akeso's China sales.",
+   "peakSalesUSDm": 8000,
+   "peakSalesBasis": "Own build for Summit territories on unverified epidemiology and price assumptions: US about 125,000 treated first-line patients x 27% share x $160,000 net per patient = $5.4B; Europe, Japan and other territories about 170,000 x 21% x $72,000 = $2.6B. Assumes a full label across histologies, two rival bispecifics by 2030 and pembrolizumab biosimilar pricing. No published consensus was found; the US patient count may be high, but Cantor cites a class market well above $50B and Summit's deck claims $15B+ revenue potential by 2033 across all indications.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.3,
+   "yearsToPeak": 6,
+   "loeYear": 2041.2,
+   "loeBasis": "12-year US biologic exclusivity from an assumed first approval in early 2029; licensed patents expire 2039 to 2040 before any patent term extension (10-K).",
+   "remainingDevCostUSDm": 600,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 62,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 48,
+   "posRationale": "Oncology Phase 3 base rate is about 48%. HARMONi-6 in China showed PFS hazard ratio 0.60 and OS hazard ratio 0.66 against PD-1 plus chemotherapy in squamous disease, which supports a 62% chance that the squamous PFS analysis is significant. Approval is set slightly below the base rate at 45%, a value-weighted blend of about 47% squamous, 40% non-squamous and 45% PD-L1 high monotherapy: the 13 Nov 2026 complete response letter shows the FDA will not approve on PFS without statistically significant OS and discounts China-heavy data, the April 2026 interim did not stop the trial early, and Western OS in HARMONi started at a hazard ratio of 0.98 before reaching 0.76.",
+   "keyTrial": "HARMONi-3 (NCT05899608): Phase 3, about 1,600 patients (about 600 squamous, 1,000 non-squamous), randomized double-blind, ivonescimab + platinum doublet vs pembrolizumab + platinum doublet, dual primary endpoints OS and investigator-assessed PFS analysed separately by histology; 260 sites in 17 countries including about 76 US and 46 China; listed primary completion Dec 2028. HARMONi-7 (NCT06767514): Phase 3, 780 patients, double-blind, ivonescimab vs pembrolizumab monotherapy in PD-L1 high disease, dual primary PFS and OS.",
+   "efficacy": "No HARMONi-3 results yet. China precedents from Akeso: HARMONi-6 (squamous, vs tislelizumab + chemotherapy, n=532) PFS hazard ratio 0.60 (95% CI 0.46-0.78; p<0.0001) and interim OS hazard ratio 0.66 (95% CI 0.50-0.87; p=0.0017; median 27.9 vs 23.7 months). HARMONi-2 (vs pembrolizumab, PD-L1 positive, n=398) PFS hazard ratio 0.51 (95% CI 0.38-0.69) and OS hazard ratio 0.73 (95% CI 0.57-0.95; p=0.009), 0.58 in PD-L1 high and 0.85 in PD-L1 low.",
+   "safety": "HARMONi-6: treatment-related serious adverse events 41.4% vs 34.3%, grade 3+ hemorrhage 2.6% vs 0.8%, discontinuation for treatment-related events 5.3% vs 4.5%. HARMONi-2: serious treatment-related events 29.9% vs 21.6%, discontinuation 4.1% vs 5.0%, treatment-related deaths 0.5% vs 1.5%. The HARMONi-3 monitoring committee noted no safety concerns at the April 2026 interim. No clinical holds found.",
+   "evidenceGaps": "No randomized data yet against pembrolizumab + chemotherapy in a global population or in non-squamous disease. OS maturity at the first analysis, the alpha split between PFS and OS and the share of HARMONi-3 patients enrolled in China are undisclosed.",
+   "nextCatalyst": "HARMONi-3 squamous primary PFS and early OS interim, guided Q4 2026 (corporate update call 30 Nov 2026).",
+   "competition": "Pembrolizumab (Keytruda, Merck) with or without chemotherapy is the standard of care, with US biosimilars expected from about 2028 (unverified). Rival PD-(L)1 x VEGF bispecifics are still recruiting first-line lung Phase 3 trials: pumitamig (BioNTech/Bristol Myers Squibb; ROSETTA Lung-02, n=1,580, primary completion Jan 2029) and PF-08634404 (Pfizer; Symbiotic-Lung-01, n=1,410, primary completion Feb 2029); Merck's MK-2010 (LM-299) is in Phase 2. TROP2 antibody-drug conjugates such as sacituzumab tirumotecan compete for the same first-line slot.",
+   "categoryName": "First-line NSCLC without driver mutations: PD-(L)1-based regimens",
+   "categoryArea": "Oncology",
+   "categoryComparators": "pembrolizumab (Merck), atezolizumab (Roche), cemiplimab (Regeneron), nivolumab + ipilimumab (Bristol Myers Squibb), durvalumab + tremelimumab (AstraZeneca), pumitamig (BioNTech/Bristol Myers Squibb), PF-08634404 (Pfizer), MK-2010 (Merck), sacituzumab tirumotecan (Merck/Kelun), datopotamab deruxtecan (AstraZeneca/Daiichi Sankyo)",
+   "risks": [
+    "A PFS win without statistically significant OS is unlikely to be approvable given the FDA's stance in the EGFR-mutant rejection",
+    "Smaller effect outside China than in Akeso's single-country trials",
+    "Class competition from Pfizer, BioNTech/Bristol Myers Squibb and Merck plus pembrolizumab biosimilar pricing",
+    "VEGF-related bleeding risk in squamous tumors"
+   ],
+   "sources": [
+    {
+     "name": "Summit Form 10-Q for Q3 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000090/smmt-20260930.htm",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "Summit Q3 2026 results press release (8-K exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/a2026_prx1105xq32026earn.htm",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "HARMONi-6 OS press release (ASCO 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000043/ivonescimab-withxchemoth.htm",
+     "date": "2026.05.31"
+    },
+    {
+     "name": "HARMONi-2 OS press release (WCLC 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000078/a2026_prx0913xharmoni-2o.htm",
+     "date": "2026.09.13"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05899608 (HARMONi-3)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05899608",
+     "date": "2026.10.08"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06767514 (HARMONi-7)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06767514",
+     "date": "2026.11.18"
+    },
+    {
+     "name": "Summit Q1 2026 results press release (squamous PFS interim outcome)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000037/a2026_prx0506xq12026earn.htm",
+     "date": "2026.04.30"
+    },
+    {
+     "name": "Summit Form 10-K for 2025 (HARMONi-6 and HARMONi-2 PFS, patents, license)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000015/smmt-20251231.htm",
+     "date": "2026.02.23"
+    },
+    {
+     "name": "ClinicalTrials.gov query: pumitamig (BNT327) Phase 3 trials",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=BNT327%20OR%20pumitamig&filter.advanced=AREA[Phase]PHASE3&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName,StartDate,Condition",
+     "date": "2026.11.25"
+    },
+    {
+     "name": "ClinicalTrials.gov query: PF-08634404 Phase 3 trials",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=PF-08634404%20OR%20SSGJ-707&filter.advanced=AREA[Phase]PHASE3&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName,StartDate,Condition",
+     "date": "2026.11.25"
+    },
+    {
+     "name": "ClinicalTrials.gov query: MK-2010 / LM-299 trials",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=MK-2010%20OR%20LM-299&pageSize=20&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName,StartDate",
+     "date": "2026.11.25"
+    },
+    {
+     "name": "Investing.com via Yahoo Finance: Cantor Black Friday biotech picks",
+     "url": "https://finance.yahoo.com/healthcare/articles/cantor-fitzgerald-names-black-friday-181641138.html",
+     "date": "2026.11.25"
+    }
+   ]
+  },
+  {
+   "id": "ivonescimab-1l-colorectal",
+   "drug": "ivonescimab",
+   "brand": "",
+   "codes": "SMT112, AK112",
+   "indication": "First-line unresectable metastatic colorectal cancer, excluding MSI-high and BRAF V600E disease, with FOLFOX chemotherapy (HARMONi-GI3)",
+   "modality": "bispecific antibody",
+   "target": "PD-1 and VEGF-A",
+   "mechanism": "Tetravalent bispecific antibody that blocks PD-1 and VEGF-A in one molecule, replacing bevacizumab's VEGF blockade and adding PD-1 inhibition.",
+   "stage": "Phase 3",
+   "stageDetail": "HARMONi-GI3 began enrolling in Q4 2025 (first patient 18 Nov 2025), targets about 900 patients and is ahead of plan, with enrollment completion expected in Q3 2027; ClinicalTrials.gov lists primary completion on 31 May 2028.",
+   "designations": "None verified.",
+   "rights": "Summit holds exclusive rights in the US, Canada, Europe, Japan, Latin America, the Middle East and Africa; Akeso keeps China and the rest of the world and runs its own China Phase 3 in first-line colorectal cancer (NCT06951503, n=560, with FOLFOXIRI).",
+   "econType": "owned",
+   "netMarginPct": 43,
+   "econNote": "Wholly owned oncology margin 60% less an assumed 12% Akeso royalty (low double digit) less about 5 points for milestones owed to Akeso = 43%. Peak sales cover Summit territories only.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "Own build for Summit territories on unverified epidemiology and price assumptions: US about 45,000 first-line microsatellite-stable patients x 30% share x $130,000 net = $1.75B; ex-US about $0.75B. Share is capped by low-cost bevacizumab biosimilars unless OS improves.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041.2,
+   "loeBasis": "12-year US biologic exclusivity runs from ivonescimab's first approval (assumed early 2029 in lung cancer); licensed patents expire 2039 to 2040 before extension.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 48,
+   "posRationale": "Oncology Phase 3 base rate is about 48%. Support is an uncontrolled 49-patient Phase 2 (response rate 70.8%) and the established role of VEGF blockade, which puts the PFS readout at the low end of the 35-50% range for a Phase 3 after an open-label Phase 2. PD-1 blockade has not helped in microsatellite-stable disease: nivolumab added to FOLFOX plus bevacizumab missed PFS in CheckMate 9X8 (hazard ratio 0.81, p=0.30). Approval is cut to 25% because PFS is the only primary endpoint and the FDA has just refused a PFS-only ivonescimab package.",
+   "keyTrial": "HARMONi-GI3 (NCT07228832): Phase 3, about 900 patients, randomized 1:1, double-blind, ivonescimab + mFOLFOX6 vs bevacizumab + mFOLFOX6 in first-line unresectable metastatic colorectal cancer; primary endpoint PFS by independent review, OS a key secondary; sites in 14 countries including the US and China.",
+   "efficacy": "Phase 2 AK112-206 extension (n=49, US and China, ASCO 2026): response rate 70.8% and disease control 100% across 10 and 20 mg/kg with mFOLFOX6; 9-month PFS rate 76.1% at 20 mg/kg with median follow-up under 10 months. No randomized comparison yet.",
+   "safety": "In AK112-206, 20.4% of patients had serious treatment-related adverse events, with no ivonescimab-related deaths and one ivonescimab-related discontinuation; the most common events were low neutrophil and white cell counts and anemia. Grade 3+ rates were not reported.",
+   "evidenceGaps": "No randomized data versus bevacizumab, immature PFS and no OS data in colorectal cancer. Whether the FDA will accept PFS as the approval endpoint is untested.",
+   "nextCatalyst": "HARMONi-GI3 enrollment completion, Q3 2027; Akeso's China Phase 3 may read out in 2027; HARMONi-GI3 PFS estimated mid-2028 or later.",
+   "competition": "Bevacizumab (Roche and biosimilars) with chemotherapy is the first-line standard, with cetuximab and panitumumab in RAS wild-type left-sided tumors. Bristol Myers Squibb (pumitamig, n=990) and Pfizer (PF-08634404, Symbiotic-GI-03, n=800) started Phase 3 trials against bevacizumab regimens in December 2025, within weeks of HARMONi-GI3, and both list primary completion in February 2030.",
+   "categoryName": "First-line metastatic colorectal cancer: anti-VEGF combinations",
+   "categoryArea": "Oncology",
+   "categoryComparators": "bevacizumab (Roche and biosimilars), cetuximab (Eli Lilly/Merck KGaA), panitumumab (Amgen), pembrolizumab in MSI-high (Merck), pumitamig (BioNTech/Bristol Myers Squibb), PF-08634404 (Pfizer)",
+   "risks": [
+    "PD-1 blockade has added nothing in microsatellite-stable disease in prior randomized trials",
+    "PFS-only primary endpoint may not satisfy the FDA",
+    "Premium pricing against biosimilar bevacizumab",
+    "Rival bispecific trials started within weeks of HARMONi-GI3"
+   ],
+   "sources": [
+    {
+     "name": "Summit press release: Phase 2 colorectal data at ASCO 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000043/encouraging-globalxphase.htm",
+     "date": "2026.05.30"
+    },
+    {
+     "name": "Summit Form 10-Q for Q3 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000090/smmt-20260930.htm",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07228832 (HARMONi-GI3)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07228832",
+     "date": "2026.11.23"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06951503 (Akeso China Phase 3, first-line colorectal)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06951503",
+     "date": "2026.03.04"
+    },
+    {
+     "name": "PubMed 38485190: CheckMate 9X8 Phase 2 results (J Immunother Cancer)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=38485190",
+     "date": "2024.03.13"
+    },
+    {
+     "name": "ClinicalTrials.gov query: pumitamig (BNT327) Phase 3 trials",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=BNT327%20OR%20pumitamig&filter.advanced=AREA[Phase]PHASE3&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName,StartDate,Condition",
+     "date": "2026.11.25"
+    },
+    {
+     "name": "ClinicalTrials.gov query: PF-08634404 Phase 3 trials",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=PF-08634404%20OR%20SSGJ-707&filter.advanced=AREA[Phase]PHASE3&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName,StartDate,Condition",
+     "date": "2026.11.25"
+    }
+   ]
+  },
+  {
+   "id": "ivonescimab-egfrm-nsclc-post-tki",
+   "drug": "ivonescimab",
+   "brand": "",
+   "codes": "SMT112, AK112",
+   "indication": "EGFR-mutated non-squamous NSCLC after a third-generation EGFR tyrosine kinase inhibitor, with platinum chemotherapy (HARMONi)",
+   "modality": "bispecific antibody",
+   "target": "PD-1 and VEGF-A",
+   "mechanism": "Tetravalent bispecific antibody that blocks PD-1 and VEGF-A in one molecule, added to platinum doublet chemotherapy.",
+   "stage": "Phase 3",
+   "stageDetail": "The FDA issued a complete response letter dated 13 Nov 2026 (announced 15 Nov; goal date was 14 Nov) on the application accepted in January 2026. It cited no statistically significant OS benefit, 93% of PFS events from China and a modest PFS gain that did not outweigh added toxicity, and asked for a new global trial. Summit has announced no plan; Citi reported on 16 Nov that it is considering a resubmission.",
+   "designations": "Fast Track (stated in the 29 Jan 2026 BLA acceptance release).",
+   "rights": "Summit holds exclusive rights in the US, Canada, Europe, Japan, Latin America, the Middle East and Africa; Akeso markets the drug in China, where this indication has been approved since May 2024.",
+   "econType": "owned",
+   "netMarginPct": 43,
+   "econNote": "Wholly owned oncology margin 60% less an assumed 12% Akeso royalty (low double digit) less about 5 points for milestones owed to Akeso = 43%. Peak sales cover Summit territories only.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Own build on unverified epidemiology and price assumptions: about 13,000 US post-osimertinib patients a year x 20% share x $130,000 net = $0.34B, plus about $0.26B from Europe, Japan and other territories.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 5,
+   "loeYear": 2041.2,
+   "loeBasis": "12-year US biologic exclusivity from the first ivonescimab approval (assumed early 2029 in first-line lung cancer); licensed patents expire 2039 to 2040 before extension.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 15,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 48,
+   "posRationale": "The FDA said the application cannot be approved without a statistically significant OS benefit and called the later OS analyses (hazard ratio 0.76, nominal p=0.0151) exploratory, so a resubmission of the same data has a low chance (Leerink: unlikely to change the outcome). Approval now needs a new global trial that Summit has not committed to and that would report after 2029. Development cost is a 30% probability-weighted share of an assumed $200M trial.",
+   "keyTrial": "HARMONi (NCT06396065): Phase 3, 438 randomized (219 per arm; 165 Western, 273 Asian), double-blind, ivonescimab + platinum doublet vs placebo + platinum doublet after a third-generation EGFR inhibitor; dual primary PFS and OS.",
+   "efficacy": "PFS hazard ratio 0.52 (95% CI 0.41-0.66; p<0.00001), median 6.8 vs 4.4 months. Primary OS hazard ratio 0.79 (95% CI 0.62-1.01; p=0.057), median 16.8 vs 14.0 months. June 2026 follow-up: 0.76 (95% CI 0.61-0.95; nominal p=0.0151) overall and 0.76 in Western patients (95% CI 0.52-1.10), up from 0.98 at the primary cut.",
+   "safety": "Discontinuation for treatment-related adverse events 7.3% with ivonescimab + chemotherapy vs 5.0% with chemotherapy; treatment-related deaths 1.8% vs 2.3% (4 vs 5 patients). The FDA judged that the PFS gain did not outweigh added toxicity.",
+   "evidenceGaps": "No statistically significant OS at the primary analysis and few Western PFS events; later OS cuts used different data cutoffs by region. A new adequately powered global trial would be needed.",
+   "nextCatalyst": "Decision on resubmission or a new trial, estimated H1 2027; may be addressed on the 30 Nov 2026 call.",
+   "competition": "Amivantamab + chemotherapy (Johnson & Johnson) and datopotamab deruxtecan (AstraZeneca/Daiichi Sankyo) are approved options after EGFR inhibitor failure, with sacituzumab tirumotecan (Merck/Kelun) in late development (competitor status from memory, unverified). Ivonescimab's PFS hazard ratio is competitive, but it lacks an approvable OS result and would arrive years later.",
+   "categoryName": "EGFR-mutant NSCLC after osimertinib",
+   "categoryArea": "Oncology",
+   "categoryComparators": "amivantamab + chemotherapy (Johnson & Johnson), datopotamab deruxtecan (AstraZeneca/Daiichi Sankyo), sacituzumab tirumotecan (Merck/Kelun), patritumab deruxtecan (Merck/Daiichi Sankyo), platinum-pemetrexed chemotherapy",
+   "risks": [
+    "FDA asks for a new global trial with statistically significant OS",
+    "Summit may drop the indication",
+    "Small market with approved alternatives"
+   ],
+   "sources": [
+    {
+     "name": "Summit press release: complete response letter (8-K exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm",
+     "date": "2026.11.15"
+    },
+    {
+     "name": "Fierce Pharma: FDA complete response letter cites China-heavy data",
+     "url": "https://www.fiercepharma.com/pharma/fdas-complete-response-letter-summit-ivonescimab-cites-china-heavy-data-beyond-survival-miss",
+     "date": "2026.11.17"
+    },
+    {
+     "name": "Summit press release: updated HARMONi OS at WCLC 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000081/a2026_prx0915xharmoniltf.htm",
+     "date": "2026.09.15"
+    },
+    {
+     "name": "BioPharma Dive via Yahoo Finance: FDA publishes rejection letter for Summit drug",
+     "url": "https://finance.yahoo.com/healthcare/articles/fda-publishes-rejection-letter-summit-142100215.html",
+     "date": "2026.11.18"
+    },
+    {
+     "name": "BioPharma Dive via Yahoo Finance: Summit shares fall as FDA rejects PD-1/VEGF drug",
+     "url": "https://finance.yahoo.com/healthcare/articles/summit-shares-fall-fda-rejects-171400041.html",
+     "date": "2026.11.16"
+    },
+    {
+     "name": "Summit press release: FDA accepts BLA (Fast Track, PDUFA date)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000006/a2026_prx0129xfdablaacce.htm",
+     "date": "2026.01.29"
+    },
+    {
+     "name": "Summit Form 10-K for 2025 (HARMONi primary results, patents)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000015/smmt-20251231.htm",
+     "date": "2026.02.23"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Summit Form 10-Q for the quarter ended 30 Sep 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000090/smmt-20260930.htm",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "Summit Q3 2026 results press release (8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/a2026_prx1105xq32026earn.htm",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "Summit Q3 2026 results press release (StockTitan copy)",
+   "url": "https://www.stocktitan.net/news/SMMT/summit-therapeutics-reports-financial-results-and-operational-42nhaa0or2jv.html",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "Summit Q2 2026 earnings presentation (latest deck found; investor presentations page returned no content)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000067/a20260723q2earningsdeck_.htm",
+   "date": "2026.07.23"
+  },
+  {
+   "name": "Summit Form 8-K: AstraZeneca $2.0B preferred stock purchase agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599298/000119312526405776/d178892d8k.htm",
+   "date": "2026.09.29"
+  },
+  {
+   "name": "Summit definitive proxy for the 4 Nov 2026 special meeting (ownership table, preferred terms)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599298/000119312526424642/d126889ddef14a.htm",
+   "date": "2026.10.19"
+  },
+  {
+   "name": "Summit Form 8-K: special meeting vote and charter amendment",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/smmt-20261104.htm",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "Summit 424B7 resale prospectus for AstraZeneca conversion shares",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599298/000119312526447652/d170959d424b7.htm",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "Summit press release: complete response letter for ivonescimab",
+   "url": "https://www.stocktitan.net/news/SMMT/summit-therapeutics-provides-update-regarding-ivonescimab-biologics-js92aruwk5qr.html",
+   "date": "2026.11.15"
+  },
+  {
+   "name": "Summit press release: HARMONi-10 Phase 3 in stage III NSCLC",
+   "url": "https://www.stocktitan.net/news/SMMT/summit-therapeutics-further-expands-ivonescimab-global-development-ekgxndag898m.html",
+   "date": "2026.11.18"
+  },
+  {
+   "name": "Summit press release: corporate update call on 30 Nov 2026",
+   "url": "https://www.stocktitan.net/news/SMMT/summit-therapeutics-to-host-corporate-update-and-operational-32k8llkl87hs.html",
+   "date": "2026.11.19"
+  },
+  {
+   "name": "StockTitan SMMT press release index",
+   "url": "https://www.stocktitan.net/news/SMMT/",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "stockanalysis.com SMMT analyst forecast",
+   "url": "https://stockanalysis.com/stocks/smmt/forecast/",
+   "date": "2026.11.18"
+  },
+  {
+   "name": "stockanalysis.com SMMT statistics",
+   "url": "https://stockanalysis.com/stocks/smmt/statistics/",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "Finviz SMMT quote, headlines and rating changes",
+   "url": "https://finviz.com/quote.ashx?t=SMMT",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "SEC EDGAR 8-K filing list for Summit",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=SMMT&type=8-K&dateb=&owner=include&count=20",
+   "date": "2026.11.18"
+  }
+ ],
+ "researchNotes": "Share count and market cap: data sites (stockanalysis.com, Finviz) show 799.8M shares, an $8.47B market cap and $629.8M cash because they exclude AstraZeneca's preferred stock and the $2.0B received on 5 Oct 2026. This record uses 908.72M as-converted shares ($9.62B) and pro forma cash of $2.63B (gross; issuance costs undisclosed, Q4 spending not deducted). The 10-Q, proxy and 4 Nov 2026 resale prospectus are the more credible sources; none says whether AstraZeneca has converted, which does not change the as-converted count. Cantor's cited enterprise value of just over $10B does not reconcile with these figures (about $7.0B).\nSource conflicts: the complete response letter is dated 13 Nov 2026 (Fierce Pharma, citing the FDA posting) and Summit announced it on 15 Nov; the goal date was 14 Nov. ClinicalTrials.gov lists HARMONi enrollment as 420, while Summit's releases show 438 randomized (219 per arm); the company figure is used. The 10-Q dates the ridinilazole sale agreement to June 2026 while the press release headline is dated 14 Jul 2026; not reconciled and not material. HARMONi-3 lists primary completion in Dec 2028 on ClinicalTrials.gov, only one to two months before the rival trials (Jan and Feb 2029); Summit's lead is in enrollment (complete Q2 2026) and in PFS timing, not in the listed OS completion date.\nRemoved or corrected from the draft: a Jefferies PFS hazard ratio threshold of 0.75 (not found in any page opened; Stocktwits reports Jefferies kept Buy and a $30 target on 16 Nov); a claim that Bernstein questioned regulatory execution (only the downgrade and $8.30 target were verified); and the statement that the FDA requires significant OS in first-line lung cancer (the FDA said this for the EGFR-mutant setting; applying it to HARMONi-3 is my inference).\nUnverified: epidemiology and pricing inputs behind peak sales are assumptions, and no published consensus peak sales estimate was found. The Akeso royalty is disclosed only as low double digit (12% assumed). Pembrolizumab biosimilar timing and the approval status of EGFR-mutant competitors come from memory. HARMONi-3 enrollment by region and the alpha split between PFS and OS are undisclosed. The agenda of the 30 Nov call is undisclosed. HARMONi-10 has no ClinicalTrials.gov record under ivonescimab and no stated sample size. The investor presentations and press release pages on smmttx.com returned no content, so the Q2 2026 earnings deck is cited.\nPrograms left out of the asset lines (three-line cap for one drug): HARMONi-10 (stage III NSCLC vs durvalumab after chemoradiation, PFS primary, sites opening Q4 2026), HARMONi-GU1 (Phase 2/3 with enfortumab vedotin in urothelial cancer, n=800, primary completion Oct 2030), SMT112-216 (Phase 2 kidney cancer, about 100 patients), ECOG-ACRIN EA2251 (biliary tract, Phase 2/3; Akeso's China HARMONi-GI1 showed OS hazard ratio 0.75, one-sided p=0.0031), GORTEC ILLUMINE (head and neck, n=780), the planned AstraZeneca/Daiichi Sankyo Phase 3 with Datroway in first-line triple-negative breast cancer, the sonesitatug vedotin combination with AstraZeneca, and collaborations with Revolution Medicines and Arcus. A proposed public offering was withdrawn on 10 Jun 2026; Summit raised $94.1M gross through its at-the-market program in Q3 2026. AstraZeneca's lock-up ends about 5 Oct 2027 and its 108.96M conversion shares are already registered for resale.\nModel check: with these inputs I estimate rNPV of roughly $3.8B for first-line NSCLC (about $9.2B if approved x 45%, less risk-weighted development cost), about $0.35B for colorectal and about nil for EGFR-mutant, plus $2.63B cash and no debt, for about $6.8B or roughly $7 per diluted share, about one-third below $10.59. The gap is within 50% and reflects indications not modelled, higher street assumptions (mean target $28.67; Cantor puts the odds of a positive OS result near 60%) and strategic value from AstraZeneca's stake; it is partly offset by unmodelled corporate spending (non-GAAP operating expenses near $670M a year and rising). Inputs were not adjusted to close the gap.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ivonescimab (first-line NSCLC, HARMONi-3 and HARMONi-7)",
+  "reason": "Summit is a single-asset company whose ivonescimab has no approval and no positive global pivotal trial: the FDA rejected the EGFR-mutant filing on 13 Nov 2026 for lack of statistically significant overall survival (OS), HARMONi-3 against Keytruda plus chemotherapy has not read out, and approval odds are 45% in first-line lung (25% in colorectal, which rests on an uncontrolled 49-patient Phase 2). The controlled proof is Akeso's China-only Phase 3 trials (HARMONi-6 OS hazard ratio 0.66), so there is no second leg with controlled evidence outside China; Summit would keep only about 43% of sales on an unverified $8B peak (Akeso royalty plus up to $4.56B of milestones, Akeso keeps China), and exclusivity to about 2041 is an assumed 12-year biologic term from a first approval not yet obtained.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "The FDA applies its OS bar from the EGFR-mutant rejection to first-line lung cancer, leaving HARMONi-3 unfileable or failing, with effect sizes shrinking outside China (HARMONi Western OS hazard ratio was 0.98 at the primary cut)",
+   "Rival PD-1 x VEGF bispecifics from Pfizer and BioNTech/Bristol Myers Squibb (Phase 3 primary completions Jan-Feb 2029), Merck's MK-2010, TROP2 antibody-drug conjugates and pembrolizumab biosimilars (expected from about 2028, unverified) erode share and price",
+   "Single-drug dependence on an Akeso license (low-double-digit royalties, up to $4.56B of milestones, Akeso keeps China) while spending rises toward about $670M a year across six Phase 3 trials"
+  ],
+  "checked": true
+ }
+}

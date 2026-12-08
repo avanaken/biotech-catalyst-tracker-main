@@ -1,0 +1,623 @@
+{
+ "ticker": "ORIC",
+ "name": "ORIC Pharmaceuticals, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "South San Francisco, California",
+ "website": "https://www.oricpharma.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR filing list (checked 2026-12-07) shows only the Q3 results 8-K and 10-Q (2026-11-16), an 8-K for ESMO data (2026-10-23), equity-plan 8-Ks, Form 4s, 144s and 13G/A ownership schedules to 2026-11-16; the StockTitan headline list runs to 2026-11-23 (investor conference notice). ORIC-259 (CIP2A) was handed to Cancer Research UK for early development in October 2026 with an ORIC option to reacquire.",
+ "profile": "clinical_stage",
+ "oneLiner": "ORIC develops rinzimetostat (ORIC-944), an oral PRC2 inhibitor in a Phase 3 with Bayer's darolutamide in post-abiraterone prostate cancer (Himalayas-1), and enozertinib (ORIC-114), an oral brain-penetrant EGFR inhibitor heading into a first-line Phase 3 in atypical-mutation lung cancer.",
+ "whyOnList": "At $8.25 the stock is 44% below its 52-week high of $14.68 (2026-08-19) and the $857M market cap on basic shares is about 2.5x cash of $345M. Pfizer's mevrometostat Phase 3 (MEVPRO-1, no result yet; registry primary completion 2027-02-28) is the near-term read-across for rinzimetostat, Redwood-1 for enozertinib starts in 1H 2027, and the Himalayas-1 readout falls around mid-2028.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Prostate cancer",
+  "Lung cancer"
+ ],
+ "market": {
+  "price": 8.25,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 857.4,
+  "sharesBasicM": 103.931597,
+  "sharesDilutedM": 112.5,
+  "sharesNote": "Basic = 103,931,597 common shares (10-Q cover, as of 2026-11-09; 103,865,706 at 2026-09-30); price x basic = 8.25 x 103.932 = $857.4M. Pre-funded warrants: 4,463,636 outstanding and unexercised at 2026-09-30 (exercise price $0.0001; from the May 2025 private placement of 14,130,313 shares and 5,100,532 pre-funded warrants at $6.50), counted as shares; the 65,891-share rise in the basic count from 2026-09-30 to 2026-11-09 is small, so any double count is under 0.1M. Options: 17,138,356 outstanding at a weighted average $6.99 (10-Q); intrinsic value $112.5M at the 2026-09-30 close of $13.47 equals 17.14M x (13.47 - 6.99) = $111M, so every option was in the money then. At $8.25 the strike table is not published, so the in-the-money count is estimated: exercisable 10,494,572 at $5.94; unvested 6,643,784 at about $8.65 (derived), of which the 2026 grants (3,896,158 at $8.60, less forfeits) and most 2025 grants (3,534,498 at $8.48) are out of the money at $8.25. Taking about 9.3M in-the-money options at an average strike of about $5.6, treasury method = 9.3M x (8.25 - 5.6) / 8.25 = about 3.0M net shares (range 2.6M to 3.4M; the estimate is not checkable without a strike table). RSUs 1,112,252 added in full. No other warrants, no convertible notes. Diluted = 103.932 + 4.464 + 3.0 + 1.112 = 112.5M. The Jefferies ATM (up to $200M, filed 2026-02-23) sold 4,698,400 shares at $12.96 for $59.9M net in 2026 and nothing in Q3; about $139M of capacity remains and is not counted. With pre-funded warrants the market cap is 108.396M x $8.25 = $894.3M.",
+  "cashUSDm": 345.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No debt: the 10-Q balance sheet shows only accounts payable, accrued liabilities and $2.6M of other long-term liabilities (operating leases). Cash $345.4M = cash and equivalents $33.8M + short-term investments $227.5M + long-term investments $84.0M (10-Q); the $261M on a data site is the current portion only. No financing after the balance sheet date found in EDGAR or the news list to 2026-11-23.",
+  "quarterlyOpexUSDm": 51.6,
+  "runwayGuidance": "10-Q: \"We expect our current cash, cash equivalents and investments will be sufficient to fund our current operating plan into the second half of 2028.\" The Q3 release adds that this runway extends beyond the anticipated primary endpoint readout from the first rinzimetostat Phase 3 trial. No substantial-doubt going-concern conclusion in the 10-Q (standard statement that management believes funds cover at least 12 months). Q3 operating expenses $51.6M (R&D $43.4M, G&A $8.2M), net loss $48.1M; nine-month operating cash use $106.0M. $345.4M against $51.6M a quarter is about 6.7 quarters, about 7.5 on cash burn net of about $6M quarterly stock compensation.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 21.14,
+  "analystRatingSummary": "16 analysts (S&P Global poll via stockanalysis.com, 2026-11-19): 13 Strong Buy, 2 Buy, 1 Hold, 0 Sell; mean target $21.14, median $21.50, range $14 to $26. Recent: JPMorgan Buy $26 (2026-11-19), H.C. Wainwright Buy $27 to $20 (2026-11-19), Wells Fargo Buy $25 to $23 (2026-11-18), Leerink Buy $26, Piper Sandler Buy $22 (2026-11-17). Targets are 2.6x the price."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No royalty interests, equity stakes or priority review vouchers. ORIC-533 (CD73 inhibitor, Phase 1b relapsed/refractory myeloma, completed; ORIC intends to seek a partner) and ORIC-259 (CIP2A; Cancer Research UK funds preclinical and Phase 1/2, ORIC has an option to reacquire, CRUK gets downstream milestones and royalties) are carried at zero. Bayer and Johnson & Johnson supply drug for combination trials and pay ORIC nothing.",
+ "thesis": {
+  "bull": [
+   "Rinzimetostat is wholly owned, royalty-free (Mirati/BMS licence has no milestones or royalties) and is already in a 600-patient Phase 3; a positive rPFS result would put it in a prostate market with large incumbents (Xtandi booked $1.5B US revenue at Pfizer in nine months of 2026)",
+   "Pfizer's mevrometostat MEVPRO-1 (n=609, no result yet) is a free look at whether PRC2 inhibition works in a Phase 3; a positive result raises odds for rinzimetostat, which is about 18 months behind and claims a cleaner safety profile (no grade 4 or 5, grade 3 fatigue 5%)",
+   "Enozertinib reported 80% BICR systemic and 67% BICR intracranial response in 26 first-line atypical-mutation patients with 65% brain metastases; FDA end-of-Phase-1 feedback supports a registrational trial with an ORR endpoint for accelerated approval",
+   "$345M cash funds the plan into 2H 2028, beyond the first Phase 3 readout, with no debt and a $200M ATM in reserve"
+  ],
+  "bear": [
+   "Rinzimetostat's Phase 1b landmark rPFS (59% at 10 months) is no better than mevrometostat + enzalutamide (63%) in cross-trial comparison, and Pfizer is first and no Phase 3 result is out; if MEVPRO-1 fails the class could be questioned",
+   "Both trials are open-label against physician's choice; the Himalayas-1 control can be a simple ARPI switch",
+   "J&J's JNJ-6143 (75% response in 16 patients, Phase 1) is a new threat and sent ORIC down 32% on 2026-10-26",
+   "Enozertinib's evidence is 26 patients; osimertinib and afatinib are strong comparators and rivals are ahead in atypical or exon 20 disease",
+   "Cash covers about 7 quarters, below the 2H 2028 Himalayas-1 readout plus a launch; dilution at $8 is likely"
+  ],
+  "keyDebate": "Does PRC2 inhibition with rinzimetostat plus darolutamide beat a physician's-choice ARPI switch or docetaxel in post-abiraterone mCRPC by enough to win share against Pfizer's mevrometostat, which reports first (MEVPRO-1, not yet reported), and is that worth more than the about $0.5B the market pays for the pipeline?"
+ },
+ "assets": [
+  {
+   "id": "rinzimetostat-post-abiraterone-mcrpc",
+   "drug": "rinzimetostat",
+   "indication": "Metastatic castration-resistant prostate cancer previously treated with abiraterone, in combination with darolutamide (Himalayas-1)",
+   "target": "PRC2 (EED subunit)",
+   "mechanism": "Allosteric PRC2 inhibitor via EED; oral small molecule",
+   "stage": "Phase 3",
+   "stageDetail": "Himalayas-1 (NCT07723248) started 2026-08-03 (registry; company announced initiation in July 2026); recruiting; registry primary completion estimated 2028-03 and study completion 2030-09. The company gives no readout date; its Q3 release says the cash runway 'into 2H 2028' extends beyond the anticipated primary endpoint readout from the first Phase 3, which puts the rPFS topline no later than about mid-2028. No second rinzimetostat Phase 3 has been announced (Q3 release: 'first Phase 3 trials either underway or planned across both programs' refers to Himalayas-1 and Redwood-1).",
+   "designations": "None found in the 10-K, 10-Q or releases opened.",
+   "rights": "ORIC owns worldwide rights under the Mirati licence (Bristol Myers Squibb since the 2024 merger): royalty-free, no milestones, no royalties owed. Bayer supplies darolutamide free for Himalayas-1 under a 2026-07-07 agreement and gets no licence; ORIC keeps full economic ownership and control. Johnson & Johnson supplies apalutamide for the Phase 1b cohort only.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned oncology guide 55-65; no royalty or milestone to Mirati/BMS (10-Q: 'not obligated to pay Mirati milestones or royalties'). Set at 55, the low end, because the drug is sold only with a third-party AR inhibitor, a mevrometostat rival is first to market, and a full US oncology launch must be funded for roughly $1B of sales. Darolutamide is bought separately by patients (Bayer books it); ORIC gets nothing from it.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "Own estimate; no consensus revenue found. About 20,000 US men a year reach second-line therapy for mCRPC after an AR inhibitor (assumption; most men now get an AR inhibitor earlier, which shrinks this group) x 22% share (a crowded setting: Pfizer's mevrometostat + enzalutamide is about 1.5 to 2 years ahead with a 609-patient trial fully enrolled, plus docetaxel, Pluvicto and a plain AR-inhibitor switch; ORIC's drug is added to darolutamide so the patient pays for two drugs) x about $120,000 net per patient-year (oral oncology net of rebates; median time on therapy under one year) = about $0.53B US; ex-US about 40% on top = about $0.74B, rounded to $0.75B. Benchmark: Pfizer booked $1.5B of Xtandi revenue in nine months of 2026 (its share only), but that drug is used across many settings and the line here is one narrow later-line setting.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.0,
+   "yearsToPeak": 6,
+   "loeYear": 2043.5,
+   "loeBasis": "10-K (2026-02-23): issued US patents on rinzimetostat composition and methods expected to expire in 2039 before any extension; pending applications 2039-2044. Term extension for regulatory delay (up to 5 years, capped at 14 years after approval) on an approval near late 2029 gives about 2043.5. No orphan or biologic exclusivity.",
+   "remainingDevCostUSDm": 280,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 44,
+   "posApprovalPct": 38,
+   "posBaseRatePct": 47,
+   "posRationale": "Base 47 (oncology, Phase 3 to approval; Phase 3 range 50-58 for all areas, oncology lower). Rule for a Phase 3 that follows a weak or open-label Phase 2: 35 to 50. Down from base: the whole efficacy case is two single-arm Phase 1b cohorts of 18 and 19 patients with about 8 months follow-up (company-compiled cross-trial comparison, no median rPFS, no response rate); 10-month landmark rPFS 59% is below the 63% the company cites for mevrometostat + enzalutamide; Himalayas-1 is open-label with a control of the physician's choice (ARPI switch or docetaxel), and Pfizer's randomized Phase 1 control arm did unusually badly (median rPFS 6.2 months vs a 13.8-month enzalutamide arm in a different trial), so the 0.51 hazard ratio there may overstate the class effect; the class has no Phase 3 result yet (Pfizer's MEVPRO-1 and MEVPRO-2 have not reported as of 2026-12-07); and the trial only started on 2026-08-03. Up: randomized Phase 1 data for the class, clean safety (no grade 4 or 5, grade 3 fatigue 5%). Net 44 for a positive primary endpoint and 38 for approval after filing and review (about 86% conversion of a positive trial, since an ARPI combination label needs overall survival not to trend worse). The earlier 43 sat above where the rule puts a Phase 3 with this evidence; 38 is inside 35 to 50.",
+   "keyTrial": "Himalayas-1 (NCT07723248), Phase 3, randomized 1:1, open-label, n=600 planned at over 250 sites in 25 countries; rinzimetostat 400 mg once daily + darolutamide vs physician's choice (darolutamide, enzalutamide or docetaxel) in post-abiraterone mCRPC; primary endpoint rPFS by BICR (RECIST 1.1/PCWG3); key secondary overall survival; sponsor ORIC, collaborator Bayer (registry, 2026-12-03). The registry lists a second record, the Phase 1 study NCT05413421 (n=275, primary completion 2027-06). No second Phase 3 has been announced in the 10-Q or Q3 release.",
+   "efficacy": "Phase 1b dose optimization, 400 mg + darolutamide, data cut 2026-08-14 (10-Q, 2026-11-16). Post-abiraterone cohort (n=18): at 7.8 months median follow-up 5 of 18 remain on treatment (28%), longest nearly 17 months; landmark rPFS 59% at each of 8, 9 and 10 months (earlier cut, March 2026: 84% at 5 months). Post-AR-inhibitor cohort (n=19): 6 of 19 ongoing (32%), landmark rPFS 71%, 59%, 59% at 8, 9, 10 months (March: 85% at 5 months). Company comparators: mevrometostat + enzalutamide 63% at each of 8, 9, 10 months (post-abiraterone) and 58%, 54%, 54% (post-AR-inhibitor); approved therapies about 35% to 50% at 10 months. Cross-trial, small, immature; no median rPFS or response rate in the pages opened.",
+   "safety": "At the 2026-08-14 cut with median follow-up about 8 months: most common treatment-related events fatigue 32% (11% grade 1, 16% grade 2, 5% grade 3), diarrhea 24% (19% grade 1, 5% grade 2), nausea 22%; no grade 4 or 5 events attributed to rinzimetostat or darolutamide. The 600 mg dose had modestly higher event and dose-modification rates (press coverage, March 2026), which is why 400 mg was chosen; the stock fell 41% on 2026-04-01 (close 12.67 to 7.47). Rat data show no hematologic tumorigenesis (ESMO 2026 poster); no clinical safety signal of that type reported.",
+   "evidenceGaps": "No randomized rinzimetostat data. No median rPFS, response rate or PSA response in the 10-Q. Himalayas-1 readout date unguided. Hazard-ratio assumption and enrollment progress undisclosed. Pfizer's Phase 3 results are not out. Commercial cost of dosing with darolutamide and Bayer's willingness to co-promote are untested. US mCRPC patient numbers and the net price are assumptions.",
+   "nextCatalyst": "Himalayas-1 rPFS topline (estimated Q2 to Q3 2028; registry primary completion 2028-03). Before that, read-across from Pfizer's MEVPRO-1 topline (not yet reported as of 2026-12-07; registry primary completion 2027-02-28).",
+   "competition": "Pfizer's mevrometostat (EZH2 inhibitor, a different PRC2 subunit) is ahead and has NOT reported a Phase 3 result: no mevrometostat item appears in Pfizer's Q3 2026 results release (2026-11-03) or in its news list to early December 2026. MEVPRO-1 (NCT06551324, mevrometostat + enzalutamide vs physician's choice of enzalutamide or docetaxel, post-abiraterone, n=609 enrolled, active not recruiting, registry primary completion 2027-02-28, no rPFS interim) and MEVPRO-2 (NCT06629779, placebo-controlled with enzalutamide, n=900, registry primary completion 2027-09-30). The only randomized data are Pfizer's Phase 1 expansion: median rPFS 14.3 months (n=41) with the combination vs 6.2 months (n=40) with enzalutamide alone, hazard ratio 0.51 (OnClive and Fierce Biotech, Feb 2025). A positive MEVPRO-1 would likely lead to a Pfizer filing in 2027 and approval about 2028, one to two years before rinzimetostat. ORIC's company-compiled comparison puts its post-abiraterone landmark rPFS at 59% (8, 9 and 10 months) against 63% for mevrometostat + enzalutamide (cross-trial, small cohorts). On 2026-10-26 Johnson & Johnson's JNJ-6143 reported 12 of 16 confirmed responders (75%) at 50 mg in heavily pretreated patients (Phase 1; secondary report), and ORIC closed 32% lower that day.",
+   "risks": [
+    "Pfizer's MEVPRO-1 or MEVPRO-2 fails or shows a small benefit, which would cut the odds for the whole class",
+    "Himalayas-1 misses rPFS or shows an effect no better than a plain ARPI switch",
+    "Mevrometostat reaches the market first and the Himalayas-1 population is already treated with it",
+    "Equity raise at a low price before the 2H 2028 readout"
+   ],
+   "sources": [
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, notes, MD&A)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1796280/000119312526463577/oric-20260930.htm",
+     "date": "2026-11-16"
+    },
+    {
+     "name": "ORIC Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/ORIC/oric-pharmaceuticals-reports-third-quarter-2026-financial-results-i1lfbp68sidk.html",
+     "date": "2026-11-16"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07723248 (Himalayas-1)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07723248",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05413421 (rinzimetostat Phase 1)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05413421",
+     "date": "2026-07-09"
+    },
+    {
+     "name": "ORIC Himalayas-1 initiation press release (Bayer supply)",
+     "url": "https://www.barchart.com/story/news/3282082/oric-pharmaceuticals-announces-initiation-of-himalayas-1-phase-3-trial-in-mcrpc-evaluating-rinzimetostat-in-combination-with-nubeqa-darolutamide-supported-by-clinical-collaboration-with-bayer",
+     "date": "2026-07-15"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06551324 (Pfizer MEVPRO-1)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06551324",
+     "date": "2026-10-30"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06629779 (Pfizer mevrometostat Phase 3, placebo-controlled)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06629779",
+     "date": "2026-11-18"
+    },
+    {
+     "name": "TIKR: ORIC sinks as J&J presents rival prostate cancer data (JNJ-6143)",
+     "url": "https://www.tikr.com/blog/oric-pharmaceuticals-sinks-22-as-jj-presents-rival-prostate-cancer-data",
+     "date": "2026-10-26"
+    },
+    {
+     "name": "Pfizer 10-Q for the quarter ended 2026-09-27 (Xtandi revenue)",
+     "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm",
+     "date": "2026-11-03"
+    },
+    {
+     "name": "Form 10-K for 2025 (patents, licences, competition)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1796280/000119312526064005/oric-20251231.htm",
+     "date": "2026-02-23"
+    }
+   ],
+   "brand": "",
+   "codes": "ORIC-944",
+   "modality": "small molecule",
+   "categoryId": "prostate-cancer-mcrpc-post-abiraterone",
+   "categoryName": "Metastatic castration-resistant prostate cancer after an androgen-receptor inhibitor: PRC2/EZH2 combinations",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Mevrometostat (Pfizer); enzalutamide/Xtandi (Pfizer, Astellas); darolutamide/Nubeqa (Bayer); Pluvicto (Novartis); docetaxel/cabazitaxel (generic, Sanofi); JNJ-6143 (Johnson & Johnson, Phase 1)"
+  },
+  {
+   "id": "rinzimetostat-other-mcrpc-settings",
+   "drug": "rinzimetostat",
+   "indication": "mCRPC after an AR inhibitor in other combinations and settings (post-AR-inhibitor cohort, apalutamide combination); incremental to Himalayas-1",
+   "target": "PRC2 (EED subunit)",
+   "mechanism": "Allosteric PRC2 inhibitor via EED; oral small molecule",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1b dose optimization is ongoing in NCT05413421 (n=275 planned, primary completion 2027-06) with a post-AR-inhibitor cohort (n=19) and apalutamide combination cohorts; no Phase 3 beyond Himalayas-1 has been announced.",
+   "designations": "None found.",
+   "rights": "As the Himalayas-1 line: ORIC owns worldwide; no Mirati/BMS royalty. Johnson & Johnson supplies apalutamide for the Phase 1b only and has no rights.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Same economics as the Himalayas-1 line: wholly owned, no licence royalty; 55 for a crowded setting. Remaining development cost set at $60M (a smaller second registrational study or expansion cohorts after Himalayas-1 data), not the $150M first assumed, because a trial with a negative value would not be funded.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Own estimate of INCREMENTAL sales from a second registrational trial in other mCRPC settings (for example the post-AR-inhibitor cohort or an apalutamide combination), not counted in the Himalayas-1 line: about 40% of that line. No second Phase 3 is announced, funded or registered; no consensus.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.0,
+   "yearsToPeak": 5,
+   "loeYear": 2043.5,
+   "loeBasis": "Same patents as the Himalayas-1 line (2039 before extension; extension capped at 14 years after first approval).",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 15,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 5,
+   "posRationale": "Base 5 (oncology, Phase 1 to approval). The line needs Himalayas-1 to succeed (38%) AND a second Phase 3 to be funded, started and positive (about 20%): 0.38 x 0.2 = about 8. Next catalyst 15 = chance that a second Phase 3 is started and reads positive.",
+   "keyTrial": "NCT05413421, Phase 1b dose optimization, non-randomized, n=275 planned (registry), rinzimetostat with darolutamide or apalutamide in mCRPC; primary outcome RP2D and pharmacokinetics.",
+   "efficacy": "Post-AR-inhibitor cohort (n=19, darolutamide combination, data cut 2026-08-14): 6 of 19 still on treatment (32%), 4 of them at 12 to 16 months; landmark rPFS 71% at 8 months, 59% at 9 and 10 months; median follow-up 7.6 months (10-Q). Apalutamide cohorts (Nov 2025, n=20 across both partners): PSA responses and ctDNA reductions at all doses, no numbers in the 10-Q.",
+   "safety": "As the Himalayas-1 line: no grade 4 or 5 events attributed to the study drugs; vast majority of treatment-related events grade 1.",
+   "evidenceGaps": "No second Phase 3 announced; the apalutamide combination has no selected dose after the March 2026 decision to take 400 mg with darolutamide forward; sample sizes are 18 to 20 per cohort.",
+   "nextCatalyst": "No dated event; a second Phase 3 announcement would be the first sign (not guided).",
+   "competition": "Same competitors as the Himalayas-1 line, plus earlier-line ARPI combinations (talazoparib + enzalutamide, approved in HRR-mutated disease; Pfizer's MEVPRO-2 in the placebo-controlled enzalutamide setting).",
+   "risks": [
+    "Funding a second Phase 3 before the first reads out",
+    "Phase 3 failure in Himalayas-1 removes the whole drug",
+    "Mevrometostat takes the combination-partner slot first"
+   ],
+   "sources": [
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, notes, MD&A)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1796280/000119312526463577/oric-20260930.htm",
+     "date": "2026-11-16"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05413421 (rinzimetostat Phase 1)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05413421",
+     "date": "2026-07-09"
+    },
+    {
+     "name": "ORIC Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/ORIC/oric-pharmaceuticals-reports-third-quarter-2026-financial-results-i1lfbp68sidk.html",
+     "date": "2026-11-16"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06629779 (Pfizer mevrometostat Phase 3, placebo-controlled)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06629779",
+     "date": "2026-11-18"
+    }
+   ],
+   "brand": "",
+   "codes": "ORIC-944",
+   "modality": "small molecule",
+   "categoryId": "prostate-cancer-mcrpc-post-abiraterone",
+   "categoryName": "Metastatic castration-resistant prostate cancer after an androgen-receptor inhibitor: PRC2/EZH2 combinations",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Mevrometostat (Pfizer); enzalutamide/Xtandi (Pfizer, Astellas); darolutamide/Nubeqa (Bayer); Pluvicto (Novartis); docetaxel/cabazitaxel (generic, Sanofi); JNJ-6143 (Johnson & Johnson, Phase 1)"
+  },
+  {
+   "id": "enozertinib-1l-egfr-atypical-nsclc",
+   "drug": "enozertinib",
+   "indication": "First-line EGFR atypical (PACC and L861Q) mutated non-small cell lung cancer, including untreated brain metastases",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1b data in 26 patients presented 2026-10-23 at ESMO; global Phase 3 Redwood-1 planned to start in 1H 2027 after end-of-Phase-1 FDA interaction (10-Q and press release); no Phase 3 registered yet.",
+   "designations": "None found.",
+   "econType": "owned",
+   "netMarginPct": 51,
+   "econNote": "Wholly owned oncology guide 55-65; 60 used for a wholly owned oral oncology drug, less the Voronoi royalty: tiered mid-single-digit to low-double-digit royalties on annual net sales in the ORIC territory (10-K for 2020, filed 2021-03-23; later filings say only 'royalties'), taken at about 9% on average at this sales level = 51. A small US patient base needs a dedicated sales force, which is the reason for not going above 60. Development and regulatory milestones to Voronoi (up to $111.0M) are inside remainingDevCostUSDm ($60M assumed); $225.0M commercial milestones are not separately modelled (about 5% of 5-year cumulative sales at the peak) and are covered by the margin.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "Own estimate; no consensus. About 2,500 US first-line patients a year with EGFR atypical mutations (assumption: about 10% of about 25,000 EGFR-mutated advanced NSCLC cases a year; not sourced) x 35% share (osimertinib and afatinib are the standard of care, and ArriVent, Taiho/Cullinan, Black Diamond and Dizal have drugs in the setting; status not re-verified) x about 2 years on therapy at any time x about $180,000 net per patient-year = about $0.32B US; ex-US ORIC territory adds about 40% = about $0.44B, rounded to $0.45B. Earlier build of 50% share and $230,000 a year was set higher than the competing field supports.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.0,
+   "yearsToPeak": 5,
+   "loeYear": 2043.9,
+   "loeBasis": "10-K (2026-02-23): issued US patents on enozertinib composition and formulations expected to expire 2040 before extension. Extension capped at 14 years after approval; with approval near 2029.7 the cap gives about 2043.9.",
+   "remainingDevCostUSDm": 260,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 15,
+   "posRationale": "Base 15 (Phase 2 oncology to approval); human proof of concept in a biomarker-defined group lifts it to the 20-35 range, set at 25 not 30 because the evidence is 26 patients in a single-arm Phase 1b, the registrational trial has not started, and the controls (osimertinib, afatinib) are strong. Up: 84% investigator-confirmed (80% BICR) systemic ORR and 67% BICR intracranial ORR in 26 patients with 65% baseline brain metastases, 6-month landmark PFS 88%; FDA end-of-Phase-1 alignment on a registrational design with an ORR endpoint for potential accelerated approval and a PFS endpoint for full approval. Down: 23% grade 3 treatment-related events, immature PFS and duration of response, no randomized comparison, others ahead in atypical or exon 20 disease. 55 for a positive first registrational read (ORR), 25 for approval.",
+   "keyTrial": "Phase 1b (NCT05315700, Phase 1/2, n=350 planned, primary completion 2027-06): enozertinib 80 mg once daily in treatment-naive EGFR atypical NSCLC. Planned Redwood-1: global Phase 3, about 360 patients with PACC and L861X mutations including untreated brain metastases, enozertinib 80 mg vs physician's choice of osimertinib or afatinib, dual primary endpoints ORR by BICR and PFS by BICR, key secondaries overall survival and intracranial ORR (press release 2026-10-23; not yet on ClinicalTrials.gov).",
+   "efficacy": "ESMO 2026 (cutoff 2026-09-04), n=26 (23 PACC, 3 L861Q), 65% brain metastases at baseline, 46% untreated brain metastases: confirmed systemic ORR 84% (21/25) by investigator and 80% (20/25) by BICR; intracranial ORR 70% by investigator in 10 patients with measurable CNS lesions and 67% (10/15) by BICR RANO-BM with 40% (6/15) complete responses; no new CNS lesions; 6-month landmark PFS 88%; median PFS and duration of response immature; ctDNA clearance 82% by cycle 3 day 1 (n=22).",
+   "safety": "Grade 3 treatment-related events in 6 of 26 (23%), all resolved with dose changes; no grade 4 or 5; no treatment-related discontinuations; diarrhea, paronychia and acneiform dermatitis most frequent (rates not given). Dose 80 mg once daily selected for Phase 3.",
+   "evidenceGaps": "No randomized data; Redwood-1 not yet registered; sample is 26 patients; median PFS and duration of response not reached; competitor numbers for the same mutations not shown by ORIC and not verified here; royalty rate to Voronoi undisclosed.",
+   "nextCatalyst": "Redwood-1 initiation in 1H 2027 (guided); exon 20 insertion data (monotherapy, with SC amivantamab, with chemotherapy) mid-2027.",
+   "competition": "Standard first-line care for atypical EGFR mutations is osimertinib or afatinib, which is also the Redwood-1 control. Other EGFR inhibitors aimed at exon 20 or PACC disease from ArriVent, Taiho/Cullinan, Black Diamond and Dizal are earlier in approval or Phase 3; their results and status were not re-opened this session. The stock fell 32% on 2026-10-26 (close 13.17 to 8.96) although the enozertinib ESMO release was 2026-10-23; the same-day coverage attributes the move to J&J's prostate data, so the market reaction to enozertinib itself is unclear.",
+   "risks": [
+    "Redwood-1 ORR or PFS is not better than osimertinib or afatinib",
+    "Small Phase 1b (26 patients) overstates the response rate",
+    "Royalty and commercial milestones to Voronoi reduce profit more than assumed",
+    "Funding a 360-patient Phase 3 alongside Himalayas-1"
+   ],
+   "sources": [
+    {
+     "name": "ORIC enozertinib ESMO 2026 press release (1L EGFR atypical NSCLC Phase 1b)",
+     "url": "https://www.stocktitan.net/news/ORIC/oric-pharmaceuticals-presents-potential-best-in-class-data-for-yjj98eophz5v.html",
+     "date": "2026-10-23"
+    },
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, notes, MD&A)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1796280/000119312526463577/oric-20260930.htm",
+     "date": "2026-11-16"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05315700 (enozertinib Phase 1/2)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05315700",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "ORIC 8-K, ESMO 2026 enozertinib program update",
+     "url": "https://www.sec.gov/Archives/edgar/data/1796280/000119312526429465/d152009d8k.htm",
+     "date": "2026-10-23"
+    },
+    {
+     "name": "Form 10-K for 2025 (patents, licences, competition)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1796280/000119312526064005/oric-20251231.htm",
+     "date": "2026-02-23"
+    }
+   ],
+   "brand": "",
+   "codes": "ORIC-114",
+   "modality": "small molecule",
+   "target": "EGFR exon 20 insertion and atypical (PACC, L861Q) mutations",
+   "mechanism": "Irreversible EGFR inhibitor, brain-penetrant; oral small molecule",
+   "rights": "ORIC holds an exclusive, sublicensable licence from Voronoi worldwide except China, Hong Kong, Macau and Taiwan (where Voronoi retains rights). Owed to Voronoi: up to $111.0M development and regulatory milestones and up to $225.0M commercial milestones on the first product, up to $272.0M more for a second product, plus royalties on net sales in the ORIC territory (rate not disclosed in current filings; the 10-K for 2020 described tiered mid-single-digit to low-double-digit royalties; a $5.0M milestone was paid in 2022). Johnson & Johnson supplies SC amivantamab for a Phase 1b combination and has no rights.",
+   "categoryId": "egfr-mutant-nsclc-atypical",
+   "categoryName": "First-line EGFR-mutant NSCLC with atypical (PACC, L861Q) or exon 20 insertion mutations",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Osimertinib/Tagrisso (AstraZeneca); afatinib/Gilotrif (Boehringer Ingelheim); amivantamab/Rybrevant (Johnson & Johnson); firmonertinib (ArriVent); zipalertinib (Taiho/Cullinan); silevertinib/BDTX-1535 (Black Diamond); sunvozertinib (Dizal). Approval status and data for these not re-verified in this session."
+  },
+  {
+   "id": "enozertinib-egfr-exon20-nsclc",
+   "drug": "enozertinib",
+   "indication": "EGFR exon 20 insertion NSCLC, first line: monotherapy and with subcutaneous amivantamab or chemotherapy (incremental to the atypical-mutation line)",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1b monotherapy, combination with SC amivantamab (NCT06816992, n=76 planned, primary completion 2026-12) and with chemotherapy are ongoing; data guided for mid-2027; no Phase 3 planned in this group.",
+   "designations": "None found.",
+   "econType": "owned",
+   "netMarginPct": 51,
+   "econNote": "As the atypical line: wholly owned less the Voronoi royalty (tiered mid-single-digit to low-double-digit, about 9% average); 51. Remaining development cost $40M (Phase 1b cohorts and a registrational plan), since no Phase 3 is planned.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "Own estimate of incremental sales: about 1,500 US first-line exon 20 patients a year (assumption) x 25% share against Johnson & Johnson's amivantamab regimens and other oral exon 20 inhibitors x about 2 years x $180,000 = about $0.14B US; ex-US adds little because the competing regimens are entrenched; rounded to $0.15B. No Phase 3 planned. The earlier $0.35B assumed a combination label with SC amivantamab, which Johnson & Johnson controls and which is unsupported.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.0,
+   "yearsToPeak": 5,
+   "loeYear": 2043.9,
+   "loeBasis": "Same enozertinib patents as the atypical line (2040 before extension; capped at 14 years after first approval).",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 15,
+   "posRationale": "Base 15 (Phase 2 oncology); cut because no Phase 3 is planned or funded for this group, the combination partner is a Johnson & Johnson product with no co-development rights, and approved and late-stage competitors already hold this mutation. 50 for acceptable mid-2027 data; 6 for approval.",
+   "keyTrial": "NCT05315700 (Phase 1/2, n=350) monotherapy and chemotherapy cohorts; NCT06816992 (Phase 1, n=76) enozertinib + SC amivantamab in first-line exon 20 NSCLC.",
+   "efficacy": "No exon 20-specific first-line numbers re-opened this session; the 10-Q says December 2025 ESMO Asia data showed competitive systemic response and CNS activity in exon 20 and PACC patients and selected 80 mg once daily. Combination data due mid-2027.",
+   "safety": "As the atypical line: 80 mg well tolerated with manageable on-target toxicity (10-Q).",
+   "evidenceGaps": "No exon 20 efficacy numbers verified; no Phase 3 plan; competitor set not re-verified.",
+   "nextCatalyst": "Mid-2027 data in first-line exon 20 NSCLC (monotherapy, with SC amivantamab, with chemotherapy), guided.",
+   "competition": "Johnson & Johnson's amivantamab regimens and several oral exon 20 inhibitors already treat this group (not re-verified this session).",
+   "risks": [
+    "Data do not separate from approved exon 20 regimens",
+    "No funded Phase 3",
+    "Johnson & Johnson controls the combination partner"
+   ],
+   "sources": [
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, notes, MD&A)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1796280/000119312526463577/oric-20260930.htm",
+     "date": "2026-11-16"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05315700 (enozertinib Phase 1/2)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05315700",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06816992 (enozertinib + SC amivantamab Phase 1)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06816992",
+     "date": "2026-12-01"
+    }
+   ],
+   "brand": "",
+   "codes": "ORIC-114",
+   "modality": "small molecule",
+   "target": "EGFR exon 20 insertion and atypical (PACC, L861Q) mutations",
+   "mechanism": "Irreversible EGFR inhibitor, brain-penetrant; oral small molecule",
+   "rights": "ORIC holds an exclusive, sublicensable licence from Voronoi worldwide except China, Hong Kong, Macau and Taiwan (where Voronoi retains rights). Owed to Voronoi: up to $111.0M development and regulatory milestones and up to $225.0M commercial milestones on the first product, up to $272.0M more for a second product, plus royalties on net sales in the ORIC territory (rate not disclosed; a $5.0M milestone was paid in 2022). Johnson & Johnson supplies SC amivantamab for a Phase 1b combination and has no rights.",
+   "categoryId": "egfr-mutant-nsclc-atypical",
+   "categoryName": "First-line EGFR-mutant NSCLC with atypical (PACC, L861Q) or exon 20 insertion mutations",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Osimertinib/Tagrisso (AstraZeneca); afatinib/Gilotrif (Boehringer Ingelheim); amivantamab/Rybrevant (Johnson & Johnson); firmonertinib (ArriVent); zipalertinib (Taiho/Cullinan); silevertinib/BDTX-1535 (Black Diamond); sunvozertinib (Dizal). Approval status and data for these not re-verified in this session."
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late Feb to Mar 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "FY2026 results and 10-K: year-end cash and runway wording; possible equity raise (ATM has about $139M of capacity)",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 0,
+   "winLooksLike": "Runway still guided into 2H 2028 with year-end cash near $300M and no discounted raise.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1796280/000119312526463577/oric-20260930.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "Redwood-1 Phase 3 initiation: enozertinib vs osimertinib or afatinib in first-line EGFR atypical NSCLC (about 360 patients; ORR and PFS by BICR)",
+   "assetId": "enozertinib-1l-egfr-atypical-nsclc",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "First patient dosed on the schedule guided; trial listed on ClinicalTrials.gov with ORR and PFS dual primary endpoints.",
+   "sourceUrl": "https://www.stocktitan.net/news/ORIC/oric-pharmaceuticals-presents-potential-best-in-class-data-for-yjj98eophz5v.html"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Pfizer MEVPRO-1 topline (mevrometostat + enzalutamide vs physician's choice, post-abiraterone, n=609, fully enrolled; registry primary completion 2027-02-28; no result reported as of 2026-12-07 and no readout date given by Pfizer): read-across to rinzimetostat's class",
+   "assetId": "rinzimetostat-post-abiraterone-mcrpc",
+   "type": "Competitor Phase 3 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Clear rPFS gain over enzalutamide or docetaxel by BICR (a hazard ratio near 0.6 to 0.7 or better), showing the PRC2 class works in a Phase 3; a miss would cut ORIC's probability sharply.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06551324"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Jun 2027 (registry)",
+   "certainty": "estimated",
+   "event": "Rinzimetostat Phase 1 study NCT05413421 primary completion (registry estimate): possible dose-optimization update",
+   "assetId": "rinzimetostat-other-mcrpc-settings",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Landmark rPFS in the post-AR-inhibitor and apalutamide cohorts holds at about 59% or better with longer follow-up.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05413421"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "Enozertinib data in first-line EGFR exon 20 insertion NSCLC: monotherapy, with SC amivantamab and with chemotherapy",
+   "assetId": "enozertinib-egfr-exon20-nsclc",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Response rate and intracranial response at or above approved exon 20 regimens with manageable skin and gut toxicity; a clear combination benefit with SC amivantamab.",
+   "sourceUrl": "https://www.stocktitan.net/news/ORIC/oric-pharmaceuticals-reports-third-quarter-2026-financial-results-i1lfbp68sidk.html"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027 to Q1 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Pfizer MEVPRO-2 topline (mevrometostat + enzalutamide vs placebo + enzalutamide, n=900 planned; registry primary completion 2027-09-30); not reported as of 2026-12-07",
+   "assetId": "rinzimetostat-post-abiraterone-mcrpc",
+   "type": "Competitor Phase 3 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Positive rPFS in the placebo-controlled setting, strengthening the class case; a miss while MEVPRO-1 is positive would split the class signal.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06629779"
+  },
+  {
+   "date": "2028-05-31",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Q2 to Q3 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Himalayas-1 rPFS topline (rinzimetostat + darolutamide vs physician's choice, n=600; registry primary completion 2028-03; ORIC gives no date but says runway into 2H 2028 extends beyond the readout)",
+   "assetId": "rinzimetostat-post-abiraterone-mcrpc",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 44,
+   "winLooksLike": "Statistically significant rPFS by BICR with a hazard ratio near 0.65 or better against the control arm and no overall survival detriment; a hazard ratio above 0.8 would be a miss.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07723248"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, notes, MD&A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796280/000119312526463577/oric-20260930.htm",
+   "date": "2026-11-16"
+  },
+  {
+   "name": "ORIC Q3 2026 results press release",
+   "url": "https://www.stocktitan.net/news/ORIC/oric-pharmaceuticals-reports-third-quarter-2026-financial-results-i1lfbp68sidk.html",
+   "date": "2026-11-16"
+  },
+  {
+   "name": "Form 10-K for 2025 (patents, licences, competition)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796280/000119312526064005/oric-20251231.htm",
+   "date": "2026-02-23"
+  },
+  {
+   "name": "ORIC enozertinib ESMO 2026 press release (1L EGFR atypical NSCLC Phase 1b)",
+   "url": "https://www.stocktitan.net/news/ORIC/oric-pharmaceuticals-presents-potential-best-in-class-data-for-yjj98eophz5v.html",
+   "date": "2026-10-23"
+  },
+  {
+   "name": "ORIC 8-K, ESMO 2026 enozertinib program update",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796280/000119312526429465/d152009d8k.htm",
+   "date": "2026-10-23"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07723248 (Himalayas-1)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07723248",
+   "date": "2026-12-03"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05413421 (rinzimetostat Phase 1)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05413421",
+   "date": "2026-07-09"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05315700 (enozertinib Phase 1/2)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05315700",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06816992 (enozertinib + SC amivantamab Phase 1)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06816992",
+   "date": "2026-12-01"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06551324 (Pfizer MEVPRO-1)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06551324",
+   "date": "2026-10-30"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06629779 (Pfizer mevrometostat Phase 3, placebo-controlled)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06629779",
+   "date": "2026-11-18"
+  },
+  {
+   "name": "Historical prices, ORIC (financialcontent.com)",
+   "url": "https://www.financialcontent.com/quote/NQ:ORIC/historical",
+   "date": "2026-12-07"
+  },
+  {
+   "name": "TIKR: ORIC sinks as J&J presents rival prostate cancer data (JNJ-6143)",
+   "url": "https://www.tikr.com/blog/oric-pharmaceuticals-sinks-22-as-jj-presents-rival-prostate-cancer-data",
+   "date": "2026-10-26"
+  },
+  {
+   "name": "stockanalysis.com ORIC forecast (S&P Global poll)",
+   "url": "https://stockanalysis.com/stocks/oric/forecast/",
+   "date": "2026-11-19"
+  },
+  {
+   "name": "Pfizer 10-Q for the quarter ended 2026-09-27 (Xtandi revenue)",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm",
+   "date": "2026-11-03"
+  },
+  {
+   "name": "ORIC Himalayas-1 initiation press release (Bayer supply)",
+   "url": "https://www.barchart.com/story/news/3282082/oric-pharmaceuticals-announces-initiation-of-himalayas-1-phase-3-trial-in-mcrpc-evaluating-rinzimetostat-in-combination-with-nubeqa-darolutamide-supported-by-clinical-collaboration-with-bayer",
+   "date": "2026-07-15"
+  },
+  {
+   "name": "Yahoo Finance daily chart data for ORIC (52-week range)",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/ORIC?range=2y&interval=1d",
+   "date": "2026-12-07"
+  },
+  {
+   "name": "Pfizer Q3 2026 results release (8-K exhibit 99.1; no mevrometostat Phase 3 result)",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm",
+   "date": "2026-11-03"
+  },
+  {
+   "name": "ORIC 10-K for 2020 (Voronoi royalty description)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796280/000156459021014865/oric-10k_20201231.htm",
+   "date": "2021-03-23"
+  },
+  {
+   "name": "MEVPRO-1 and MEVPRO-2 trial protocols (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13203012/",
+   "date": "2026-12-07"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION (pages opened 2026-12-07): 10-Q for 2026-09-30 (filed 2026-11-16: cover share count, balance sheet, income statement, option/RSU/pre-funded-warrant data, licence notes, MD&A programme text, ATM and runway wording); 10-K for 2025 (patent expiries, licences, supply agreements); 8-Ks of 2026-10-23, 2026-11-16, 2026-03-31; the ESMO 2026 enozertinib release and the Q3 release (via StockTitan); ClinicalTrials.gov records NCT07723248, NCT05413421, NCT05315700, NCT06816992 and Pfizer's NCT06551324 and NCT06629779; Pfizer's 10-Q for Xtandi revenue; daily prices (financialcontent.com and Yahoo chart data). Price: close on 2026-11-25 confirmed at $8.25 on both; 52-week range from Yahoo daily highs and lows 2025-11-26 to 2026-11-25: high $14.68, low $7.23 (the high is a daily high in October 2026; the low is 2026-11-20). Latest close in the data, 2026-12-04, was $9.06.\n\nWHERE THE SEED WAS WRONG OR UNSUPPORTED: (1) Cash $345M is correct ($345.4M including $84.0M of long-term investments); the $261M is the current portion only. (2) Debt $6M is wrong: the 10-Q shows no debt, only $2.6M of other long-term liabilities (leases). (3) Basic shares 103.9M is right (103,931,597 on the 2026-11-09 cover); pre-funded warrants of 4,463,636 were missing. (4) The seed treated Himalayas-1 as new but missed that it started 2026-08-03 and that Bayer's darolutamide supply agreement (2026-07-07) was for Himalayas-1; quick-screen 'Redwood-1 on 2027-06-30' is guided only as 1H 2027. (5) Peak sales were estimates; mine are $1.0B (down from $1.5B) for rinzimetostat post-abiraterone and $0.6B (down from $0.8B) for atypical-mutation enozertinib. (6) The seed says enozertinib is wholly owned; it carries a Voronoi royalty and milestones (up to $111.0M development/regulatory, $225.0M commercial, rate undisclosed), which lowers the margin; rinzimetostat carries none. (7) Seed approval odds 40% and 20% become 43% and 30% (see posRationale); the enozertinib raise reflects the October 2026 ESMO data. (8) Seed analyst target $21.14 is confirmed (16 analysts).\n\nPARTNERS: Bayer (clinical supply and collaboration agreement of 2024-05-14, amended 2024-10-23, and a new one 2026-07-07 for Himalayas-1) supplies darolutamide free; no licence, no payment, ORIC keeps full economic ownership and control. Johnson & Johnson supplies apalutamide (Phase 1b) and SC amivantamab (enozertinib Phase 1b, January 2025); no rights. Mirati (now Bristol Myers Squibb): exclusive worldwide, royalty-free licence on rinzimetostat, no milestones or royalties; the licence can be terminated for breach, patent challenge or discontinued development. Voronoi: licence on enozertinib, see assets. Cancer Research UK: ORIC-259, see otherAssetsNote.\n\nCOMPETITOR READ: Pfizer's mevrometostat Phase 3s are ahead. MEVPRO-1 is fully enrolled (609, registry 2026-10-30) with estimated primary completion 2027-02-28 and MEVPRO-2 (900 planned) 2027-09-30; I found NO published Phase 3 result and no Pfizer statement of the readout date, so the 1H 2027 timing is my inference from the registry dates. The 0.51 hazard ratio for mevrometostat + enzalutamide in an 81-patient randomized Phase 1 cohort comes from a search-result summary (OnClive, 2026-04-14), not from the abstract itself.\n\nSTOCK MOVES: -41% on 2026-04-01 after the 400 mg dose choice (close 12.67 to 7.47; the 600 mg dose had modestly higher adverse events per press coverage); -32% on 2026-10-26 (close 13.17 to 8.96) after J&J's JNJ-6143 prostate data at ESMO (TIKR says 22%; the close-to-close drop in the price table is 32%); a 5-day rebound from 7.36 (2026-11-20) to 9.38 (2026-12-02).\n\nPROGRAMMES LEFT OUT: ORIC-533 (CD73, myeloma Phase 1b done, partner wanted), ORIC-259 (CRUK-funded), and enozertinib in HER2 exon 20 (35% ORR in second-line-plus at ESMO Asia 2025 per a search snippet; not valued). Registry part B lists only ORIC-944 (own asset: two lines). No other drug in part B.\n\nCOULD NOT VERIFY: (1) Himalayas-1 topline timing: registry says primary completion 2028-03; one secondary source says 2H 2028; the company gives no date; I list no Himalayas-1 readout in the catalysts because it falls after 2028-05-31 on the later view. (2) Voronoi royalty rate (assumed 8%), US patient numbers and prices for both peak-sales builds (assumptions), and sales of Nubeqa, Pluvicto and the competing EGFR drugs (not found; only Pfizer's Xtandi revenue, which is Pfizer's share, was verified). (3) The in-the-money option count by strike (estimated 3.2M net by treasury method) and any pre-funded warrants exercised after 2026-09-30. Also not verified: the current status of ArriVent, Taiho/Cullinan, Black Diamond and Dizal EGFR drugs; the J&J JNJ-6143 figures (one secondary source). The 10-Q includes boilerplate going-concern language but no substantial-doubt conclusion.\n\nGAP TO MARKET: model value is about 11% below the price, so the stock does not screen as cheap on these inputs. The market pays about $512M for the pipeline; the model values it at about $483M ($372M rinzimetostat Himalayas-1, $18M other prostate settings, $91M enozertinib atypical, $2M exon 20). With pre-funded warrants counted the market cap is $894M. Consensus targets of $14 to $26 are not reproduced by any inputs I could defend.\n\nMODEL CHECK: value per diluted share $7.34 (equity $828M, 112.7M shares, 12% discount rate) versus the $8.25 price, a gap of -11%; rNPV by drug: rinzimetostat post-abiraterone mCRPC $372M ($3.30/share), rinzimetostat other mCRPC settings $18M ($0.16), enozertinib 1L EGFR atypical NSCLC $91M ($0.81), enozertinib exon 20 $2M ($0.02); the build ran clean with no warnings naming ORIC.\n\nSECOND CHECK. CONFIRMED against pages opened 2026-12-07: share counts (103,931,597 on the 10-Q cover; 103,865,706 at 2026-09-30; 4,463,636 pre-funded warrants at 2026-09-30; 17,138,356 options at $6.99; 1,112,252 RSUs); cash $345.4M and no debt (10-Q balance sheet: current liabilities are payables and accruals only); Q3 operating expenses $51.6M; runway 'into the second half of 2028'; no financing since 2026-09-30 (EDGAR and the StockTitan list to 2026-11-23); price $8.25 on 2026-11-25; Mirati licence royalty-free with no milestones; Himalayas-1 start 2026-08-03, n=600, primary completion 2028-03 (registry, updated 2026-12-03); Redwood-1 start guided 1H 2027; the rinzimetostat '2H 2026 program update' milestone was met by the Q3 release of 2026-11-16, so it is not listed as upcoming. PFIZER (item 1): Pfizer's Q3 2026 results release (8-K exhibit, 2026-11-03) contains no mevrometostat item, its news list to early December shows none, and the registry shows no results for MEVPRO-1 (NCT06551324: 609 enrolled, active not recruiting, primary completion 2027-02-28, study completion 2028-10-29; no interim analysis for rPFS per the protocol paper) or MEVPRO-2 (NCT06629779: 900, primary completion 2027-09-30, study completion 2028-11-30). Neither Phase 3 has reported; the only randomized data are the Phase 1 expansion (median rPFS 14.3 vs 6.2 months, n=41 vs 40, hazard ratio 0.51; OnClive and Fierce Biotech, Feb 2025). The protocol paper (PMC13203012) gives MEVPRO-1 and MEVPRO-2 completion as Oct and Nov 2028, which conflicts with the registry's 2027 primary completion; the topline date is therefore an estimate (mid-2027, window to Q3 2027). One search summary mentioned a 'positive' entry dated 15 May 2026 for an unnamed trial; I found no primary support. CHANGED: rinzimetostat Himalayas-1 peakSalesUSDm 1000 to 750 (22% share of about 20,000 US second-line patients at $120,000 net, plus ex-US 40%; a rival is 1 to 2 years ahead and the patient pays for two drugs); posApprovalPct 43 to 38 and posNextCatalystPct 50 to 44 (Phase 3 after single-arm n=37 data and an open-label control, class unproven; inside the 35-50 rule range); launchYear 2029.9 to 2030.0 (rPFS readout mid-2028 then filing and review); other-settings line peak 500 to 300, approval 12 to 8, launch 2032 to 2033, development cost 150 to 60 (a negative-value line is not funded); enozertinib atypical peak 600 to 450 (share 50% to 35%, price $230,000 to $180,000), approval 30 to 25, next catalyst 60 to 55, margin 52 to 51 (Voronoi royalty tiered mid-single-digit to low-double-digit per the 10-K for 2020, taken at about 9% instead of an assumed 8%); exon 20 line peak 350 to 150, approval 8 to 6, development cost 120 to 40; diluted shares 112.7M to 112.5M (options 3.2M to 3.0M; arithmetic in sharesNote); 52-week high date corrected to 2026-08-19 (not October) and the low to 2026-04-02 intraday $7.23 (not 2026-11-20); Himalayas-1 topline added as a catalyst (estimated Q2 to Q3 2028; ORIC says the runway extends beyond it) where the first pass omitted it; MEVPRO-1 window widened to mid-2027 to Q3 2027; FY2026 results added; whyOnList, thesis and the target and mechanism labels updated; valueCase added. MODEL READ-OUT: first draft inputs gave about -11% against the price; the corrected inputs give $4.58 per diluted share, -44% (equity $516M; rinzimetostat Himalayas-1 $155M, other settings $8M, enozertinib atypical $8M, exon 20 $1M; the market pays $512M for the pipeline). The gap to the price is explained by the lower peak sales, the Pfizer lead and a 38% approval chance; consensus targets of $14 to $26 (mean $21.14) cannot be reproduced from inputs I could support. The model does not charge corporate overhead or dilution. No second Phase 3 is announced for rinzimetostat. NOT VERIFIED: the exact Voronoi royalty rate and tiers (only the 2020 description 'tiered mid-single-digit to low-double-digit'); US patient numbers, shares and net prices behind each peak sales figure (assumptions, no consensus found); the in-the-money option count (no strike table; 2.6M to 3.4M net shares); Pfizer's expected MEVPRO-1 readout date; sales of Nubeqa and the competing EGFR drugs; the status of the ArriVent, Taiho/Cullinan, Black Diamond and Dizal drugs and JNJ-6143 data (secondary source); the OnClive and Fierce figures for the Pfizer Phase 1 (search results, not the abstract).",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $8.25 the market cap is $857M on basic shares and the market pays $512M for the pipeline above $345.4M of cash; the model values the pipeline at about $172M ($155M rinzimetostat in Himalayas-1, $8M rinzimetostat in other settings, $8M enozertinib in atypical-mutation lung cancer, $1M enozertinib in exon 20 disease), giving $4.58 per diluted share, 44% below the price. The stock fell 41% on 2026-04-01 after the 400 mg dose choice and 32% on 2026-10-26 when Johnson & Johnson showed a rival prostate drug, and it has since rebounded from $7.36 to about $9. The price is paying for a one-in-three chance that rinzimetostat wins a Phase 3 against Pfizer's drug, which is a year or two ahead, and for the early enozertinib data.",
+  "marketFears": [
+   "Pfizer's mevrometostat reaches the market first in the same setting with a 609-patient trial (MEVPRO-1) that has not yet reported",
+   "Rinzimetostat's 10-month landmark rPFS of 59% in 18 patients is no better than the 63% the company cites for mevrometostat, and Himalayas-1 is open-label",
+   "Johnson & Johnson's JNJ-6143 (12 of 16 responders, Phase 1) adds another rival",
+   "Enozertinib rests on 26 patients and faces osimertinib, afatinib and drugs from ArriVent, Taiho and others",
+   "A raise at a low price before the mid-2028 readout"
+  ],
+  "closesGap": [
+   {
+    "event": "Pfizer MEVPRO-1 topline (no result as of 2026-12-07; registry primary completion 2027-02-28; Pfizer gives no date)",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "Redwood-1 Phase 3 start for enozertinib in first-line EGFR atypical NSCLC (guided 1H 2027)",
+    "date": "2027-04-01"
+   },
+   {
+    "event": "Enozertinib first-line exon 20 monotherapy and SC amivantamab data (guided mid-2027)",
+    "date": "2027-07-01"
+   },
+   {
+    "event": "Pfizer MEVPRO-2 topline (registry primary completion 2027-09-30)",
+    "date": "2027-12-15"
+   },
+   {
+    "event": "Himalayas-1 rPFS topline (estimated; registry primary completion 2028-03, company says runway into 2H 2028 extends beyond it)",
+    "date": "2028-05-31"
+   }
+  ],
+  "trapRisks": [
+   "Cash of $345.4M funds about 6.7 quarters at $51.6M a quarter; by the Himalayas-1 readout the company will probably need a raise, and $250M at $8.25 would be about 30M shares, 29% of basic shares",
+   "A negative MEVPRO-1 would remove most of the value; the model's $155M for Himalayas-1 falls by $3.46 per share on a miss (read-out)",
+   "Peak sales of $750M for rinzimetostat and $450M for enozertinib are assumptions without consensus support and could be too high if Pfizer launches first or osimertinib holds share",
+   "Cash spent on a second Phase 3 or on in-licensing before Himalayas-1 reports",
+   "Corporate overhead beyond the asset lines is not in the model, and the $225M of Voronoi commercial milestones are covered only through the margin"
+  ],
+  "financing": "Cash, equivalents and investments were $345.4M at 2026-09-30 ($33.8M cash, $227.5M short-term and $84.0M long-term investments) with no debt; no financing since. Q3 operating expenses were $51.6M (R&D $43.4M, G&A $8.2M), net loss $48.1M, and nine-month operating cash use $106.0M, so cash covers about 6.7 quarters at the Q3 expense level. Management guides the current plan 'into the second half of 2028', beyond the Himalayas-1 readout; the 10-Q carries no substantial-doubt conclusion. A Jefferies at-the-market program of up to $200M (filed 2026-02-23) has about $139M left after selling 4,698,400 shares at $12.96 in 2026; a raise of $250M at $8.25 would add about 30M shares, 29% of the 103.9M basic shares.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model puts equity at $516M, or $4.58 per diluted share (112.5M shares), against $8.25: a gap of -44% on the read-out. The market pays $512M for the pipeline above cash while the model values it at about $172M, almost all of it rinzimetostat in Himalayas-1 ($155M at a 38% approval chance and $750M peak sales). Even a positive Himalayas-1 result lifts the model value by about $4.41 per share on the read-out, to about the current price, and the price already sits above the model value before the raise the company will probably need."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "rinzimetostat (ORIC-944)",
+  "reason": "ORIC owns rinzimetostat outright with no royalties or milestones owed, and its patents run to 2039 before extension and about 2043 if the term extension is granted, but its efficacy case is two single-arm Phase 1b cohorts of 18 and 19 patients and the Phase 3 (Himalayas-1, n=600, open-label) only started in August 2026. The second asset, enozertinib, rests on 26 first-line patients in a single-arm study and carries a royalty to Voronoi, so neither leg has controlled proof.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "Pfizer's mevrometostat is one to two years ahead in the same setting, and a failed or weak MEVPRO-1 or MEVPRO-2 would cast doubt on the whole drug class",
+   "Himalayas-1 compares against physician's-choice therapy (darolutamide, enzalutamide or docetaxel) and could miss or show no more than a plain switch of hormone therapy",
+   "Johnson & Johnson's JNJ-6143 (12 of 16 responders in a Phase 1 prostate study) is a new rival, lung-cancer incumbents (osimertinib, afatinib) are strong, and cash of $345M covers about 7 quarters, so a dilutive raise is likely around the mid-2028 readout"
+  ],
+  "checked": true
+ },
+ "pipelinePromise": {
+  "date": "2026-12-07",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "rinzimetostat-post-abiraterone-mcrpc",
+  "drug": "rinzimetostat (ORIC-944)",
+  "indication": "Metastatic castration-resistant prostate cancer after abiraterone, with darolutamide",
+  "evidence": "There is no randomized rinzimetostat data. The best evidence is the Phase 1b post-abiraterone cohort with darolutamide (n=18, data cut 2026-08-14): 10-month landmark radiographic progression-free survival (rPFS) was 59%, with 5 of 18 still on treatment at 7.8 months median follow-up.",
+  "vsStandard": "The company's cross-trial comparison puts 59% against 63% for Pfizer's mevrometostat plus enzalutamide and about 35% to 50% for approved therapies at 10 months. The cohorts are small and the comparison is across different trials, so it is weak.",
+  "mechanism": "The record shows no approved drug or human genetic finding that has validated this approach in prostate cancer. Pfizer's mevrometostat Phase 3 trials, the first controlled test of the class in this disease, have not reported.",
+  "path": "The Phase 3 Himalayas-1 (NCT07723248) is recruiting: randomized 1:1, open-label, 600 patients, primary endpoint rPFS by independent review, versus physician's choice (darolutamide, enzalutamide or docetaxel). The record shows no regulatory designation or agreement beyond the registered trial design.",
+  "risk": "Pfizer's MEVPRO-1 or MEVPRO-2 could fail or show a small benefit, which would cut the odds for rinzimetostat as well, and the open-label design against a physician's-choice control could misstate the true effect.",
+  "provesIt": {
+   "event": "Himalayas-1 rPFS topline (estimated; ORIC gives no date), with Pfizer's MEVPRO-1 topline around 2027-05-15 as the earlier read-across for the class.",
+   "date": "2028-05-31"
+  },
+  "_checkNote": "Grades kept (Unproven, Early signal). Corrected the cash/dilution wording (record: runway into 2H 2028, about 7 quarters), clarified the 2039/2043 patent term, removed 'weak control', and set provesIt to the Himalayas-1 readout instead of the competitor's."
+ }
+}

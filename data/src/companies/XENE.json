@@ -1,0 +1,752 @@
+{
+ "ticker": "XENE",
+ "name": "Xenon Pharmaceuticals Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Burnaby, British Columbia, Canada",
+ "website": "https://www.xenon-pharma.com",
+ "status": "independent",
+ "statusNote": "No deal found. EDGAR shows no merger, tender-offer or proxy filings through 16 Nov 2026 (latest: Schedule 13G on 16 Nov; 10-Q, 8-K and S-8 on 9 Nov), and press-release lists through 24 Nov 2026 show none.",
+ "profile": "clinical_stage",
+ "oneLiner": "Xenon is a clinical-stage neuroscience company whose lead drug azetukalner, a Kv7 potassium channel opener, is under FDA submission for focal seizures and in Phase 3 for generalized seizures and depression.",
+ "whyOnList": "X-NOVA2, the Phase 3 depression study, reads out in December 2026 and will show whether azetukalner works in depression and how serious the neuropsychiatric adverse events that paused psychiatry enrolment in September 2026 are. Xenon submitted the focal-seizure New Drug Application (NDA) in September 2026, so FDA acceptance (the 74-day letter falls around 30 Nov 2026), a Prescription Drug User Fee Act (PDUFA) date near mid-September 2027 and a launch around the turn of 2028 all sit inside the window. The stock trades 44% below its 52-week high of $72.66, so a clean epilepsy review could re-rate it, while spillover of the psychiatry safety signal into the epilepsy label would cut the core value.",
+ "therapeuticAreas": [
+  "Epilepsy",
+  "Depression",
+  "Pain"
+ ],
+ "market": {
+  "price": 40.55,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 3985.4,
+  "sharesBasicM": 98.285,
+  "sharesDilutedM": 102.2,
+  "sharesNote": "Basic = 98,284,734 common shares at 5 Nov 2026 (10-Q cover). Diluted adds 1,507,885 pre-funded warrants (exercise price $0.0001), about 1.5M shares from options by the treasury method (11,670,084 options at a $36.00 average strike; 6,347,318 exercisable at $32.02 treated as in the money, 2026 grants at $43.28 as out of the money; estimate) and 896,597 restricted and performance share units (725,347 + 171,250). No financing since 30 Sep 2026. The March 2026 offering (12,236,843 shares and 877,194 pre-funded warrants at $57.00; $747.5M gross, $707.6M net) and $130.0M of at-the-market sales (3,134,119 shares, of a $400M program) are already in the September cash and share counts.",
+  "cashUSDm": 1153.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, convertible notes or royalty financings. Total liabilities of $53.5M are payables and accruals ($44.2M), operating leases ($6.0M, which stockanalysis.com reports as debt) and other items.",
+  "quarterlyOpexUSDm": 120.1,
+  "runwayGuidance": "\"Based on current operating plans, Xenon anticipates having sufficient cash to fund operations into 2029\" (Q3 2026 release, 9 Nov 2026).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 71.56,
+  "analystRatingSummary": "14 Strong Buy, 3 Buy, 1 Hold, 0 Sell (18 analysts); mean target $71.56, median $71.50, range $46 to $90, per stockanalysis.com, updated 17 Nov 2026. Finviz shows $70.60 from 16 analysts."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. Neurocrine milestones are carried on the NBI-921355 line.",
+ "thesis": {
+  "bull": [
+   "The FDA accepts the focal-seizure NDA in December 2026 on a standard review and approves azetukalner around September 2027 without a boxed warning.",
+   "X-TOLE2 showed a 53.2% median seizure reduction at 25 mg versus 10.4% on placebo (42.7 points placebo-adjusted) with once-daily dosing and no titration, which supports about $1.6B of peak focal-seizure sales as the only Kv7 opener for epilepsy.",
+   "X-NOVA2 hits its HAM-D17 primary endpoint in December 2026 with neuropsychiatric events that titration or a lower dose can manage, restoring depression value that analysts such as Needham have removed from models.",
+   "X-ACKT succeeds around mid-2027 and adds a primary generalized tonic-clonic seizure label.",
+   "$1,153.5M of cash and no debt fund operations into 2029, and the rival Kv7 opener opakalim has enrolment paused in one Phase 3 study under an FDA partial hold."
+  ],
+  "bear": [
+   "Neuropsychiatric adverse events from the depression and bipolar Phase 3 studies (reported as confusion, somnolence, ataxia and rare psychosis) enter the same FDA safety review and lead to label warnings, an advisory committee or a longer review.",
+   "X-NOVA2 fails or wins with poor tolerability: Phase 2 X-NOVA missed its MADRS primary endpoint (p=0.14), the HAM-D17 result was an exploratory win (p=0.04), and enrolment stopped at 357 of 450 planned patients.",
+   "Epilepsy is a crowded, mostly generic market; cenobamate is entrenched, and its owner SK Biopharmaceuticals licensed opakalim in August 2026, with the RISE-3 readout due in H2 2026.",
+   "The 25 mg dose had a 14.5% adverse-event discontinuation rate versus 3.2% on placebo, and dizziness ran 20.5% (pooled doses) versus 3.2%.",
+   "Exclusivity after about 2032 rests on meal-dosing (2039) and crystalline-form (2040) patents that generic filers can challenge, and operating expenses of about $480M a year are rising into launch."
+  ],
+  "keyDebate": "Does the psychiatry safety signal stay out of the epilepsy review and label, so that the focal-seizure franchise alone supports a $4.0B market value?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-04",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Dec 2026 (estimated; management: 'in the coming months')",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance of the azetukalner NDA in focal seizures, with disclosure of the PDUFA date and review type",
+   "assetId": "azetukalner-focal-onset-seizures",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 93,
+   "winLooksLike": "NDA accepted for standard review with a PDUFA date in or before September 2027 and no advisory committee flagged. No announcement by mid-December would be a warning sign, since the 74-day letter falls around 30 Nov 2026.",
+   "sourceUrl": "https://finviz.com/news/419675/xenons-narrow-per-share-beat-masks-a-wider-loss-as-a-psychiatry-safety-pause-overshadows-the-on-time-azetukalner-nda"
+  },
+  {
+   "date": "2026-12-07",
+   "windowEnd": "2026-12-08",
+   "dateLabel": "4-8 Dec 2026",
+   "certainty": "fixed",
+   "event": "American Epilepsy Society 2026 (Denver): integrated safety and efficacy analysis from the NDA (poster 5 Dec, oral 7 Dec), 60-month X-TOLE open-label extension data, focal seizure subtype analysis",
+   "assetId": "azetukalner-focal-onset-seizures",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Pooled safety across 1,500 patient-years shows no new neuropsychiatric signal in epilepsy patients, and seizure reduction holds at 60 months.",
+   "sourceUrl": "https://www.stocktitan.net/news/XENE/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-u2ldo2fe360r.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "December 2026",
+   "certainty": "guided",
+   "event": "X-NOVA2 Phase 3 topline: azetukalner 20 mg monotherapy versus placebo in major depressive disorder (357 patients, HAM-D17 at week 6)",
+   "assetId": "azetukalner-mdd",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "Statistically significant HAM-D17 separation of 2.5 points or more at week 6, with neuropsychiatric adverse events that are infrequent, mostly mild and manageable by titration or a lower dose.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526453521/xene-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated; prior year 26 Feb)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with 2027 milestones, launch readiness and spending outlook",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Runway into 2029 reaffirmed, PDUFA date confirmed and X-ACKT topline timing guided.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526453521/xene-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Decision on the psychiatry program after X-NOVA2 data and an FDA meeting: resume enrolment in X-NOVA3 and X-CEED with a modified dose regimen, or stop",
+   "assetId": "azetukalner-mdd",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "FDA agrees to a modified dosing regimen and enrolment restarts in the depression and bipolar depression Phase 3 studies.",
+   "sourceUrl": "https://finviz.com/news/419675/xenons-narrow-per-share-beat-masks-a-wider-loss-as-a-psychiatry-safety-pause-overshadows-the-on-time-azetukalner-nda"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Start of Phase 2 proof-of-concept studies in acute pain for XEN1701 (NaV1.7) and XEN1120 (Kv7)",
+   "assetId": "xen1701-acute-pain",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Both studies start on time in a standard surgical pain model with a placebo or active control.",
+   "sourceUrl": "https://www.stocktitan.net/news/XENE/xenon-announces-positive-phase-1-and-new-preclinical-data-at-iasp-887nthlrhtim.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "NBI-921355 Phase 1b data (NaV1.2/NaV1.6 inhibitor, run by Neurocrine Biosciences)",
+   "assetId": "nbi-921355-epilepsy",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Tolerability and exposure support a Phase 2 epilepsy study and a milestone to Xenon.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526453521/xene-ex99_1.htm"
+  },
+  {
+   "date": "2027-07-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (estimated; ClinicalTrials.gov primary completion Apr 2027)",
+   "certainty": "estimated",
+   "event": "X-ACKT Phase 3 topline: azetukalner in primary generalized tonic-clonic seizures (about 160 patients)",
+   "assetId": "azetukalner-pgtcs",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Statistically significant reduction in monthly generalized tonic-clonic seizure frequency versus placebo over 12 weeks, with safety matching the focal-seizure studies.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05667142"
+  },
+  {
+   "date": "2027-09-17",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "About mid-Sep 2027 (estimated; PDUFA date not yet disclosed)",
+   "certainty": "estimated",
+   "event": "FDA decision on azetukalner for focal seizures (a standard review of a new molecular entity runs 10 months from the 60-day filing date, about 12 months after the September 2026 submission)",
+   "assetId": "azetukalner-focal-onset-seizures",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Approval of once-daily doses up to 25 mg without titration, no boxed warning, and psychiatric language limited to standard antiseizure class warnings.",
+   "sourceUrl": "https://www.stocktitan.net/news/XENE/xenon-announces-azetukalner-nda-submission-to-fda-for-focal-seizures-jfjsirt496ee.html"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to early 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "US launch of azetukalner in focal seizures (after any Drug Enforcement Administration scheduling)",
+   "assetId": "azetukalner-focal-onset-seizures",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Product available within about three months of approval with specialty pharmacy distribution and early payer coverage in place.",
+   "sourceUrl": "https://finviz.com/news/414602/xenons-nda-filing-status-takes-center-stage-after-a-40-slide-despite-upbeat-guidance"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "H2 2027 to H1 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "XEN1701 Phase 2 proof-of-concept topline in acute pain",
+   "assetId": "xen1701-acute-pain",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 25,
+   "winLooksLike": "Statistically significant pain-intensity reduction versus placebo over 48 hours with no blood pressure or syncope signal.",
+   "sourceUrl": "https://www.stocktitan.net/news/XENE/xenon-announces-positive-phase-1-and-new-preclinical-data-at-iasp-887nthlrhtim.html"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "H2 2027 to H1 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "XEN1120 Phase 2 proof-of-concept topline in acute pain",
+   "assetId": "xen1120-acute-pain",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 20,
+   "winLooksLike": "Statistically significant pain-intensity reduction versus placebo with tachycardia, dizziness and somnolence rates that allow outpatient use.",
+   "sourceUrl": "https://www.stocktitan.net/news/XENE/xenon-announces-positive-phase-1-and-new-preclinical-data-at-iasp-887nthlrhtim.html"
+  },
+  {
+   "date": "2028-03-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Early 2028 (estimated; ClinicalTrials.gov primary completion Jan 2028)",
+   "certainty": "estimated",
+   "event": "X-TOLE3 Phase 3 topline in focal seizures (about 360 patients; supports filings outside the US)",
+   "assetId": "azetukalner-focal-onset-seizures",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Both 15 mg and 25 mg repeat the X-TOLE2 seizure reductions, clearing submissions outside the US.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=azetukalner&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,StartDate,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate,Condition,Acronym,WhyStopped"
+  },
+  {
+   "date": "2028-05-08",
+   "windowEnd": "2028-05-15",
+   "dateLabel": "May 2028 (estimated, Q1 2028 results)",
+   "certainty": "estimated",
+   "event": "First reported azetukalner sales quarter, if launch occurs by early 2028",
+   "assetId": "azetukalner-focal-onset-seizures",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "First-quarter net sales and new-patient starts at or above consensus, with prescribing beyond epilepsy centers.",
+   "sourceUrl": "https://finviz.com/news/414602/xenons-nda-filing-status-takes-center-stage-after-a-40-slide-despite-upbeat-guidance"
+  }
+ ],
+ "assets": [
+  {
+   "id": "azetukalner-focal-onset-seizures",
+   "drug": "azetukalner",
+   "brand": "",
+   "codes": "XEN1101",
+   "indication": "Adjunctive treatment of focal onset seizures in adults",
+   "modality": "small molecule",
+   "target": "Kv7.2/7.3 (KCNQ2/3) potassium channels",
+   "mechanism": "Opens Kv7 potassium channels, which hyperpolarizes neurons and reduces the excitability that drives seizures.",
+   "stage": "Filed",
+   "stageDetail": "Xenon announced the NDA submission on 17 Sep 2026 (the Q3 release says only 'September 2026'), based on X-TOLE and X-TOLE2 across four doses. FDA acceptance and a PDUFA date were not announced as of 25 Nov 2026; the 74-day letter falls around 30 Nov 2026.",
+   "designations": "None disclosed in the sources read.",
+   "rights": "Xenon owns worldwide rights. It owes 1st Order Pharmaceuticals up to $6.0M in regulatory milestones and no royalties; a $6.0M payment in September 2018 bought out Bausch Health's milestones (up to $39.6M) and mid-to-high single-digit royalty.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "Wholly owned specialty neurology drug, guide range 60-70%. I use 58%: 62% on the roughly 80% of sales from the US (first commercial build) and about 40% on the 20% outside the US, where Xenon will likely use partners or distributors (0.8 x 62 + 0.2 x 40 = 57.6). No royalties owed.",
+   "peakSalesUSDm": 1600,
+   "peakSalesBasis": "Own build, not consensus (consensus peak estimates were not reachable). US: about 1.8M people with focal seizures (10-K); I assume 35% uncontrolled = 630k and a 12% peak share = 75k patients x about $17k net price at peak = $1.3B. Outside the US about $0.3B after X-TOLE3.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 6,
+   "loeYear": 2039.5,
+   "loeBasis": "US patents on oral dosing with or near a meal (2039) and crystalline forms (2040) per the 2025 10-K, before any extension; the issued portfolio expires between 2028 and 2046. Five-year new chemical entity exclusivity would end about 2032, and generic filers could challenge the form and method patents from about 2031 (my inference).",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 85,
+   "posBaseRatePct": 90,
+   "posRationale": "Two placebo-controlled trials hit the standard seizure-frequency endpoint with a dose response: p<0.001 at 15, 20 and 25 mg and p=0.04 at 10 mg. I shade the 90% filed base rate to 85% because acceptance is not yet confirmed, the psychiatry Phase 3 studies showed neuropsychiatric events that the FDA will review in the same safety database, and the Kv7 class has history (the FDA partial hold on opakalim over a rodent metabolite).",
+   "keyTrial": "X-TOLE2, Phase 3, 380 randomized (374 treated and analyzed), 12-week double-blind, 15 mg or 25 mg once daily with food, no titration, versus placebo. Supported by X-TOLE Phase 2b (n=325; 10, 20, 25 mg; 8 weeks).",
+   "efficacy": "X-TOLE2: median monthly focal seizure reduction 53.2% (25 mg) and 34.5% (15 mg) versus 10.4% placebo, both p<0.001; 50% responder rates 54.8% and 37.6% versus 20.8%. X-TOLE: 52.8% (25 mg), 46.4% (20 mg), 33.2% (10 mg, p=0.04) versus 18.2% placebo. Open-label extension at 20 mg: 83.2% median reduction at 24 months and 90.9% at 48 months (n=131 still on treatment).",
+   "safety": "X-TOLE2: dizziness 20.5% (pooled doses) versus 3.2% placebo; discontinuation for adverse events 14.5% (25 mg), 4.8% (15 mg), 3.2% (placebo); serious events 5.6%, 3.2%, 2.4%; no notable weight gain or retinal findings reported. The extension study showed memory impairment in 10.9% and serious events in 12.7%. Neuropsychiatric events in the separate psychiatry Phase 3 studies led to an enrolment pause in Sep 2026; Xenon says epilepsy studies are unaffected.",
+   "evidenceGaps": "No head-to-head data against cenobamate. Rates of psychiatric events and urinary retention in epilepsy patients were not in the sources read. Review type, scheduling status and label wording are unknown.",
+   "nextCatalyst": "FDA filing acceptance and PDUFA date, estimated December 2026; FDA decision estimated mid-September 2027.",
+   "competition": "More than 20 antiseizure medicines are approved and most are generic. Cenobamate (Xcopri) is the branded efficacy benchmark but needs slow titration; azetukalner offers a new mechanism, once-daily dosing and no titration. SK Biopharmaceuticals licensed the rival Kv7 opener opakalim from Biohaven in August 2026 (up to $795M); its RISE-2 study has enrolment paused under an FDA partial hold and RISE-3 topline is due in H2 2026, while Rapport's RAP-219 Phase 3 trials are enrolling.",
+   "categoryName": "Focal onset seizures: adjunctive branded antiseizure medicines",
+   "categoryArea": "Neurology",
+   "categoryComparators": "cenobamate (Xcopri, SK Biopharmaceuticals), brivaracetam (Briviact, UCB), lacosamide (Vimpat, UCB and generics), perampanel (Fycompa, Catalyst), eslicarbazepine (Aptiom, Sumitomo), opakalim/BHV-7000 (SK Biopharmaceuticals and Biohaven), RAP-219 (Rapport Therapeutics), vormatrigine (Praxis Precision Medicines), levetiracetam (generic), lamotrigine (generic)",
+   "risks": [
+    "Psychiatry safety signal leads to label warnings, an advisory committee or a review extension",
+    "Payer step edits behind generics and cenobamate slow uptake",
+    "14.5% discontinuation at 25 mg limits use of the most effective dose",
+    "Form and method patents challenged before 2039"
+   ],
+   "sources": [
+    {
+     "name": "Xenon press release: NDA submission and psychiatry program update",
+     "date": "2026.09.17",
+     "url": "https://www.stocktitan.net/news/XENE/xenon-announces-azetukalner-nda-submission-to-fda-for-focal-seizures-jfjsirt496ee.html"
+    },
+    {
+     "name": "Xenon Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526453521/xene-ex99_1.htm"
+    },
+    {
+     "name": "Xenon 8-K exhibit 99.1: X-TOLE2 topline results",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526097577/d107087dex991.htm"
+    },
+    {
+     "name": "Xenon press release: X-TOLE2 and 48-month extension data at AAN 2026",
+     "date": "2026.04.19",
+     "url": "https://finviz.com/news/345617/xenon-presents-azetukalner-phase-3-x-tole2-study-results-and-48-month-long-term-data-in-focal-onset-seizures-at-2026-aan-annual-meeting"
+    },
+    {
+     "name": "PubMed abstracts: X-TOLE2 (JAMA Neurology, PMID 43002431), X-TOLE (PMID 37812429), X-TOLE extension (PMID 40053315), X-NOVA (PMID 40423966)",
+     "date": "2026.11.09",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=43002431,40423966,37812429,40053315"
+    },
+    {
+     "name": "Xenon Form 10-K for 2025 (licence terms, patents, market size)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526076650/xene-20251231.htm"
+    },
+    {
+     "name": "Xenon press release: AES 2026 presentations",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/XENE/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-u2ldo2fe360r.html"
+    },
+    {
+     "name": "Earnings Whispers via Finviz: Q3 2026 call summary",
+     "date": "2026.11.09",
+     "url": "https://finviz.com/news/419675/xenons-narrow-per-share-beat-masks-a-wider-loss-as-a-psychiatry-safety-pause-overshadows-the-on-time-azetukalner-nda"
+    },
+    {
+     "name": "BioPharma Dive via Yahoo: FDA partial hold on Biohaven's opakalim and SK Biopharmaceuticals deal",
+     "date": "2026.09.10",
+     "url": "https://finance.yahoo.com/healthcare/articles/fda-places-partial-hold-biohaven-121300628.html"
+    },
+    {
+     "name": "Stocktitan Biohaven news list (Q3 2026 update: RISE-3 topline expected H2 2026)",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/BHVN/"
+    },
+    {
+     "name": "Stocktitan Rapport Therapeutics news list (Q3 2026 update: Phase 3 focal seizure trials enrolling)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/RAPP/"
+    }
+   ]
+  },
+  {
+   "id": "azetukalner-pgtcs",
+   "drug": "azetukalner",
+   "brand": "",
+   "codes": "XEN1101",
+   "indication": "Adjunctive treatment of primary generalized tonic-clonic seizures",
+   "modality": "small molecule",
+   "target": "Kv7.2/7.3 (KCNQ2/3) potassium channels",
+   "mechanism": "Opens Kv7 potassium channels, which hyperpolarizes neurons and reduces the excitability that drives seizures.",
+   "stage": "Phase 3",
+   "stageDetail": "X-ACKT (NCT05667142, about 160 patients) was still recruiting at the 2 Nov 2026 registry update; ClinicalTrials.gov estimates primary completion in April 2027 and Xenon has given no topline date.",
+   "designations": "None disclosed in the sources read.",
+   "rights": "Xenon owns worldwide rights; no royalties owed.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Label expansion sold by the same epilepsy field force, so incremental margin sits at the low end of the 60-70% specialty range after a partner share outside the US. No royalties owed.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "Own build: incremental sales from a generalized-seizure label, about 20% of the focal line. The 10-K puts US generalized-seizure patients at about 0.9M versus 1.8M focal; the tonic-clonic, drug-resistant subset is smaller. Counted separately from the focal line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.2,
+   "yearsToPeak": 5,
+   "loeYear": 2039.5,
+   "loeBasis": "Same patents as the focal line: dosing with a meal (2039) and crystalline forms (2040).",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 52,
+   "posBaseRatePct": 55,
+   "posRationale": "Efficacy in focal seizures is proven in two controlled trials and several focal drugs later won generalized tonic-clonic labels, which supports a rate above the Phase 3 base. There is no Phase 2 in this seizure type, the trial is small (about 160) and approval needs the focal NDA to clear first, so I hold the readout at 60% and approval at 52%.",
+   "keyTrial": "X-ACKT, Phase 3, about 160 patients, 1:1 azetukalner (25 mg in adults; 25 mg or 15 mg in adolescents aged 12 to 17) versus placebo as adjunctive therapy; primary endpoint median percent change in monthly seizure frequency over 12 weeks.",
+   "efficacy": "No data in this seizure type yet. Focal-seizure studies showed a 53% median seizure reduction at 25 mg.",
+   "safety": "Expected to match the focal studies: dizziness, somnolence and 14.5% adverse-event discontinuation at 25 mg in X-TOLE2. No data in adolescents disclosed.",
+   "evidenceGaps": "No human efficacy data in generalized epilepsy; enrolment progress and topline timing are not guided.",
+   "nextCatalyst": "X-ACKT topline, estimated mid-2027 (ClinicalTrials.gov primary completion April 2027).",
+   "competition": "Generalized tonic-clonic seizures are treated mostly with generic valproate, lamotrigine and levetiracetam, with perampanel and lacosamide as labeled adjuncts. Cenobamate's US label covers partial-onset seizures only (label revised Aug 2025). A positive X-ACKT would let Xenon position azetukalner as broad-spectrum, which matters to general neurologists.",
+   "categoryName": "Primary generalized tonic-clonic seizures: adjunctive antiseizure medicines",
+   "categoryArea": "Neurology",
+   "categoryComparators": "perampanel (Fycompa, Catalyst), lacosamide (Vimpat, UCB and generics), levetiracetam (generic), lamotrigine (generic), valproate (generic), topiramate (generic), cenobamate (Xcopri, SK Biopharmaceuticals; no generalized label as of Aug 2025)",
+   "risks": [
+    "Single small Phase 3 with no Phase 2 in this seizure type",
+    "Approval depends on the focal NDA outcome",
+    "Timing not guided by the company"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov: X-ACKT NCT05667142",
+     "date": "2026.11.02",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05667142"
+    },
+    {
+     "name": "Xenon Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526453521/xene-ex99_1.htm"
+    },
+    {
+     "name": "DailyMed: Xcopri (cenobamate) label",
+     "date": "2025.08.25",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=xcopri"
+    },
+    {
+     "name": "Xenon Form 10-K for 2025 (X-ACKT design, epilepsy prevalence)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526076650/xene-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "azetukalner-mdd",
+   "drug": "azetukalner",
+   "brand": "",
+   "codes": "XEN1101",
+   "indication": "Major depressive disorder",
+   "modality": "small molecule",
+   "target": "Kv7.2/7.3 (KCNQ2/3) potassium channels",
+   "mechanism": "Opens Kv7 potassium channels in reward circuits, which is proposed to relieve depressive symptoms and anhedonia.",
+   "stage": "Phase 3",
+   "stageDetail": "X-NOVA2 stopped enrolling at 357 of 450 planned patients after a voluntary pause announced 17 Sep 2026 for neuropsychiatric adverse events; primary completion was 28 Oct 2026 and topline is guided for December 2026. X-NOVA3 and the X-CEED bipolar depression study are paused to new patients; enrolled patients and both open-label extensions continue.",
+   "designations": "None disclosed in the sources read.",
+   "rights": "Xenon owns worldwide rights; no royalties owed.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned psychiatry drug needing a large sales force, guide range 40-55%; I use 45%. No royalties owed.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "Own build: about 21M US adults with depression a year (10-K); I assume 100k patients on a branded monotherapy at about $9k net ($0.9B) plus modest sales outside the US. Bipolar depression is not counted.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2039.5,
+   "loeBasis": "Same patents as epilepsy: dosing with a meal (2039) and crystalline forms (2040).",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 45,
+   "posRationale": "Phase 2 X-NOVA missed its MADRS primary endpoint (p=0.14) and won only on HAM-D17 as an exploratory endpoint (p=0.04, 56 patients per arm), which X-NOVA2 now uses as primary: a weak base for Phase 3. Xenon says about 360 patients is sufficient power; I estimate about 80% for a 2.5-point effect, and the neuropsychiatric events were not seen in Phase 2. Even with a win, a new dose regimen means at least one more full Phase 3, so cumulative approval odds are 12%.",
+   "keyTrial": "X-NOVA2 (NCT06775379), Phase 3, 357 patients at 45 US sites, azetukalner 20 mg once daily with food as monotherapy versus placebo for 6 weeks; primary endpoint change in HAM-D17 at week 6.",
+   "efficacy": "Phase 2 X-NOVA (n=168, three arms): MADRS difference at week 6 for 20 mg was -3.04 points (p=0.14, primary missed); HAM-D17 change -13.3 versus -10.2 (p=0.04, exploratory); anhedonia scale p=0.046. No Phase 3 data yet.",
+   "safety": "Sep 2026: Xenon paused new enrolment after an analysis of neuropsychiatric adverse events in the Phase 3 depression and bipolar studies, calling them consistent with the known profile but not seen in Phase 2. One press report cites confusion, somnolence, ataxia and rare psychosis; counts and rates are not disclosed. Xenon is evaluating dosing modifications.",
+   "evidenceGaps": "Event rates and severity are undisclosed. No positive primary endpoint in depression to date. No bipolar depression efficacy data.",
+   "nextCatalyst": "X-NOVA2 topline, December 2026.",
+   "competition": "Depression is served by generic antidepressants plus branded options such as Auvelity, Rexulti, Vraylar, Caplyta and Spravato. Azetukalner's pitch was a new mechanism with fast onset and an anhedonia benefit; a tolerability problem would remove the edge over atypical antipsychotics.",
+   "categoryName": "Major depressive disorder: branded oral antidepressants and adjuncts",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "dextromethorphan-bupropion (Auvelity, Axsome), brexpiprazole (Rexulti, Otsuka and Lundbeck), cariprazine (Vraylar, AbbVie), lumateperone (Caplyta, Johnson & Johnson), esketamine (Spravato, Johnson & Johnson), gepirone (Exxua, Fabre-Kramer), seltorexant (Johnson & Johnson), navacaprant (Neumora)",
+   "risks": [
+    "X-NOVA2 misses or wins with unacceptable tolerability",
+    "Lower dose or titration needed, forcing new Phase 3 studies and a 2031 or later launch",
+    "Safety findings feed into the epilepsy review",
+    "Only about 8 years of patent life after launch"
+   ],
+   "sources": [
+    {
+     "name": "Xenon press release: NDA submission and psychiatry program update",
+     "date": "2026.09.17",
+     "url": "https://www.stocktitan.net/news/XENE/xenon-announces-azetukalner-nda-submission-to-fda-for-focal-seizures-jfjsirt496ee.html"
+    },
+    {
+     "name": "Xenon Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526453521/xene-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov: X-NOVA2 NCT06775379 (terminated, 357 enrolled)",
+     "date": "2026.11.18",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06775379"
+    },
+    {
+     "name": "TIKR via Yahoo Finance: Xenon stock sinks 31% after pausing depression study enrollment",
+     "date": "2026.09.21",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/xenon-pharmaceuticals-stock-sinks-31-113727807.html"
+    },
+    {
+     "name": "PubMed: X-NOVA Phase 2, JAMA Network Open (PMID 40423966)",
+     "date": "2025.05.01",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=43002431,40423966,37812429,40053315"
+    },
+    {
+     "name": "Earnings Whispers via Finviz: Q3 2026 call summary",
+     "date": "2026.11.09",
+     "url": "https://finviz.com/news/419675/xenons-narrow-per-share-beat-masks-a-wider-loss-as-a-psychiatry-safety-pause-overshadows-the-on-time-azetukalner-nda"
+    },
+    {
+     "name": "ClinicalTrials.gov API: azetukalner studies (X-NOVA3, X-CEED status)",
+     "date": "2026.11.18",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=azetukalner&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,StartDate,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate,Condition,Acronym,WhyStopped"
+    }
+   ]
+  },
+  {
+   "id": "xen1701-acute-pain",
+   "drug": "XEN1701",
+   "brand": "",
+   "codes": "XEN1701",
+   "indication": "Acute pain",
+   "modality": "small molecule",
+   "target": "NaV1.7 sodium channel",
+   "mechanism": "Selectively inhibits the NaV1.7 sodium channel that carries pain signals in peripheral and central neurons.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 single and multiple ascending dose results in healthy volunteers were presented on 29 Oct 2026; a Phase 2 proof-of-concept study in acute pain is guided to start in H1 2027.",
+   "designations": "None disclosed.",
+   "rights": "Xenon owns worldwide rights.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned, but acute pain needs a hospital and primary-care footprint or a partner, so I use 50%, within the 40-55% large-salesforce range.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Placeholder from market analogy, not consensus: a later non-opioid entrant in US acute pain behind suzetrigine capturing a minority share. Unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Estimated from recent composition-of-matter filings plus extension; patent details unverified.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 25,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 6,
+   "posRationale": "NaV1.7 has human genetic validation, but earlier selective inhibitors failed in the clinic, largely on target engagement. Xenon's modeling predicts more than 75% channel occupancy at Phase 2 doses and Phase 1 showed no dose-limiting events, which supports the neurology Phase 1 base rate but no premium before human pain data.",
+   "keyTrial": "Phase 1 in healthy volunteers: 76 on XEN1701 and 22 on placebo across single-dose, multiple-dose, food-effect and cerebrospinal fluid cohorts.",
+   "efficacy": "No patient efficacy data. Modeling predicts more than 75% NaV1.7 occupancy in peripheral and central compartments at planned twice-daily Phase 2 doses.",
+   "safety": "No treatment-related serious or dose-limiting events and no discontinuations. Treatment-related events with possible autonomic cardiovascular effects ran 6.6% versus 4.2% on placebo. One third-party call summary cites a single severe syncope judged unlikely related; the press release does not mention it (unverified).",
+   "evidenceGaps": "No human analgesic data; Phase 2 design not final.",
+   "nextCatalyst": "Phase 2 acute pain study start, H1 2027; topline estimated H2 2027 to H1 2028.",
+   "competition": "Vertex's NaV1.8 blocker suzetrigine (Journavx) is the first approved non-opioid in this class, alongside generic opioids and anti-inflammatories. XEN1701 would need opioid-like efficacy to stand out.",
+   "categoryName": "Acute pain: non-opioid sodium channel blockers",
+   "categoryArea": "Neurology",
+   "categoryComparators": "suzetrigine (Journavx, Vertex), VX-993 (Vertex), LTGO-33 (Latigo Biotherapeutics), cebranopadol (Tris Pharma), generic opioids, generic NSAIDs",
+   "risks": [
+    "NaV1.7 class has repeatedly failed in patients",
+    "Autonomic cardiovascular effects at higher exposure",
+    "Commercial model needs a partner or large field force"
+   ],
+   "sources": [
+    {
+     "name": "Xenon press release: Phase 1 data for XEN1701 and XEN1120 at IASP 2026",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/XENE/xenon-announces-positive-phase-1-and-new-preclinical-data-at-iasp-887nthlrhtim.html"
+    },
+    {
+     "name": "Xenon Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526453521/xene-ex99_1.htm"
+    },
+    {
+     "name": "Earnings Whispers via Finviz: Q3 2026 call summary (syncope mention)",
+     "date": "2026.11.09",
+     "url": "https://finviz.com/news/419675/xenons-narrow-per-share-beat-masks-a-wider-loss-as-a-psychiatry-safety-pause-overshadows-the-on-time-azetukalner-nda"
+    }
+   ]
+  },
+  {
+   "id": "xen1120-acute-pain",
+   "drug": "XEN1120",
+   "brand": "",
+   "codes": "XEN1120",
+   "indication": "Acute pain",
+   "modality": "small molecule",
+   "target": "Kv7 potassium channels",
+   "mechanism": "Opens Kv7 potassium channels to dampen firing of pain-sensing neurons.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 single and multiple ascending dose results in healthy volunteers were presented on 29 Oct 2026; a Phase 2 proof-of-concept study in acute pain is guided to start in H1 2027.",
+   "designations": "None disclosed.",
+   "rights": "Xenon owns worldwide rights.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Same basis as XEN1701: wholly owned, large-salesforce market, 50%.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Placeholder from market analogy, set below XEN1701 because central side effects may narrow use. Unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Estimated from recent composition-of-matter filings plus extension; patent details unverified.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 20,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 6,
+   "posRationale": "Kv7 opening reduced pain in rodent and primate models, but there is no human analgesic proof for the class. Multiple-dose tachycardia (33.2% versus 12.5%), dizziness (29.2% versus 0%) and somnolence (25% versus 0%) point to a narrow therapeutic window, so I set approval odds slightly below the base rate.",
+   "keyTrial": "Phase 1 in healthy volunteers: 54 on XEN1120 and 18 on placebo across single-dose, multiple-dose and food-effect cohorts.",
+   "efficacy": "No patient efficacy data. Exposures exceeded levels predicted effective in rodent and primate models.",
+   "safety": "No serious or severe treatment-related events and no discontinuations. In multiple-dose cohorts: tachycardia 33.2% versus 12.5% placebo, dizziness 29.2% versus 0%, somnolence 25% versus 0%.",
+   "evidenceGaps": "No human analgesic data; tolerability at effective exposure unknown.",
+   "nextCatalyst": "Phase 2 acute pain study start, H1 2027; topline estimated H2 2027 to H1 2028.",
+   "competition": "Same field as XEN1701: suzetrigine, generic opioids and anti-inflammatories. A Kv7 opener would be a new mechanism in pain but carries central nervous system side effects that suzetrigine lacks.",
+   "categoryName": "Acute pain: non-opioid ion channel modulators",
+   "categoryArea": "Neurology",
+   "categoryComparators": "suzetrigine (Journavx, Vertex), VX-993 (Vertex), LTGO-33 (Latigo Biotherapeutics), cebranopadol (Tris Pharma), generic opioids, generic NSAIDs",
+   "risks": [
+    "No human proof that Kv7 opening relieves pain",
+    "Tachycardia, dizziness and somnolence in Phase 1",
+    "Overlaps with azetukalner class safety questions"
+   ],
+   "sources": [
+    {
+     "name": "Xenon press release: Phase 1 data for XEN1701 and XEN1120 at IASP 2026",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/XENE/xenon-announces-positive-phase-1-and-new-preclinical-data-at-iasp-887nthlrhtim.html"
+    },
+    {
+     "name": "Xenon press release (Finviz copy): IASP 2026 Phase 1 data",
+     "date": "2026.10.29",
+     "url": "https://finviz.com/news/411548/xenon-announces-positive-phase-1-and-new-preclinical-data-at-iasp-2026-supporting-advancement-of-xen1701-and-xen1120-to-phase-2-proof-of-concept-studies-in-acute-pain"
+    }
+   ]
+  },
+  {
+   "id": "nbi-921355-epilepsy",
+   "drug": "NBI-921355",
+   "brand": "",
+   "codes": "NBI-921355",
+   "indication": "Epilepsy (specific types not disclosed)",
+   "modality": "small molecule",
+   "target": "NaV1.2 and NaV1.6 sodium channels",
+   "mechanism": "Selectively inhibits NaV1.2 and NaV1.6 sodium channels to reduce neuronal hyperexcitability and seizures.",
+   "stage": "Phase 1",
+   "stageDetail": "Entered Phase 1 in healthy adults in February 2025; a Phase 1b study run by Neurocrine Biosciences is ongoing, with data expected in 2027.",
+   "designations": "None disclosed.",
+   "rights": "Neurocrine Biosciences holds worldwide rights under the December 2019 collaboration; Xenon receives milestones and royalties and can co-fund half of US development of one product for a higher US royalty (not exercised as of 26 Feb 2026).",
+   "econType": "royalty",
+   "netMarginPct": 8,
+   "econNote": "Royalty only. The December 2019 agreement pays a high-single-digit to low-double-digit royalty on development track candidates and a mid-single-digit to high-single-digit royalty on research compounds; which class NBI-921355 falls in is not disclosed, so I use 8%. The co-funding option would add a mid-single-digit percentage to US royalties.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Placeholder for a selective sodium channel blocker in epilepsy; no consensus found. Unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Estimated; patent details unverified.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 390,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 7,
+   "posBaseRatePct": 6,
+   "posRationale": "Sodium channel inhibition is a validated antiseizure mechanism, which supports a rate slightly above the 6% neurology Phase 1 base. There are no patient data yet and development pace depends on Neurocrine.",
+   "keyTrial": "Phase 1b conducted by Neurocrine; design not disclosed and no ClinicalTrials.gov record found under this code.",
+   "efficacy": "No efficacy data.",
+   "safety": "No safety data disclosed.",
+   "evidenceGaps": "Indication, trial design and the applicable royalty tier are not disclosed in the sources read.",
+   "nextCatalyst": "Phase 1b data in 2027.",
+   "competition": "Praxis is developing sodium channel blockers for focal and developmental epilepsies (relutrigine has an FDA target date of 27 Dec 2026), and cenobamate and lacosamide already act on sodium channels. NBI-921355 would need better tolerability or efficacy than these.",
+   "categoryName": "Epilepsy: selective sodium channel inhibitors",
+   "categoryArea": "Neurology",
+   "categoryComparators": "relutrigine (Praxis Precision Medicines), vormatrigine (Praxis Precision Medicines), cenobamate (Xcopri, SK Biopharmaceuticals), lacosamide (Vimpat, UCB and generics)",
+   "risks": [
+    "Partner controls timing and investment",
+    "Early stage with no patient data",
+    "Royalty tier unverified"
+   ],
+   "sources": [
+    {
+     "name": "Xenon 8-K: Neurocrine license and collaboration agreement terms",
+     "date": "2019.12.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582313/000156459019044971/xene-8k_20191202.htm"
+    },
+    {
+     "name": "Xenon Form 10-K for 2025 (Neurocrine milestones, $7.5M received Feb 2025)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526076650/xene-20251231.htm"
+    },
+    {
+     "name": "Xenon Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526453521/xene-ex99_1.htm"
+    },
+    {
+     "name": "Stocktitan Praxis news list (relutrigine target date, vormatrigine POWER1)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/PRAX/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Xenon Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526453701/xene-20260930.htm"
+  },
+  {
+   "name": "Xenon 10-Q XBRL detail: stock option activity (also R38, R39, R45, R46, R49 in the same folder)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526453701/R42.htm"
+  },
+  {
+   "name": "Xenon Q3 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526453521/xene-ex99_1.htm"
+  },
+  {
+   "name": "Xenon Q3 2026 results press release (Stocktitan copy)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/XENE/xenon-reports-q3-2026-financial-results-and-provides-business-cs0eq1khlk10.html"
+  },
+  {
+   "name": "Xenon press release: NDA submission and psychiatry program update",
+   "date": "2026.09.17",
+   "url": "https://www.stocktitan.net/news/XENE/xenon-announces-azetukalner-nda-submission-to-fda-for-focal-seizures-jfjsirt496ee.html"
+  },
+  {
+   "name": "Xenon Q2 2026 results press release",
+   "date": "2026.08.06",
+   "url": "https://finviz.com/news/378864/xenon-reports-q2-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "Xenon Form 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526076650/xene-20251231.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Xenon (all forms, through 16 Nov 2026)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001582313&type=&dateb=&owner=exclude&count=40"
+  },
+  {
+   "name": "Stockanalysis.com analyst forecast for XENE",
+   "date": "2026.11.17",
+   "url": "https://stockanalysis.com/stocks/xene/forecast/"
+  },
+  {
+   "name": "Stockanalysis.com statistics for XENE",
+   "date": "2026.11.26",
+   "url": "https://stockanalysis.com/stocks/xene/statistics/"
+  },
+  {
+   "name": "Finviz quote page for XENE (headlines, statistics)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=XENE"
+  },
+  {
+   "name": "Stocktitan press-release list for XENE",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/XENE/"
+  },
+  {
+   "name": "Xenon investor site (corporate presentation not reachable: HTTP 403)",
+   "url": "https://investor.xenon-pharma.com/"
+  }
+ ],
+ "researchNotes": "Unverified or estimated: (1) No PDUFA date exists yet. Xenon gives the submission only as 'September 2026' (announced 17 Sep); the mid-September 2027 decision date is my estimate from a standard 12-month clock, and review type, any advisory committee and any Drug Enforcement Administration scheduling step are undisclosed. 'Acceptance in the coming months' and the late-2027 to early-2028 launch base case come from Earnings Whispers summaries, not company releases. (2) The event types (confusion, somnolence, ataxia, rare psychosis) come from one TIKR article that attributes them to the company; Xenon's releases give no types, counts or rates. (3) X-ACKT, X-TOLE3 and pain Phase 2 readout dates are my estimates from ClinicalTrials.gov completion dates and study-start guidance. (4) Peak sales are my own builds; consensus peak estimates and cenobamate sales were not reachable. (5) NBI-921355: the 2019 8-K gives royalty tiers by compound class but no source read says which class applies, so 8% is an assumption; milestones of $390M assume the $7.5M paid in February 2025 counts against the $247.5M development and regulatory cap, plus $150M sales milestones. (6) Loss of exclusivity for the pain and Neurocrine lines is estimated; the 10-K text read does not identify which azetukalner patent expires in 2028 or any extension. (7) The XEN1701 syncope event appears only in the Earnings Whispers call summary; the press release reports no serious or dose-limiting treatment-related events. (8) The corporate presentation could not be opened (investor site HTTP 403); 10-Q notes were read through the SEC XBRL detail pages because the main page text truncates. (9) Competitor status for Vertex, Johnson & Johnson, Neumora, Latigo and Tris programs is from memory and unverified; the Biohaven and SK Biopharmaceuticals deal (announced 26 Aug 2026, closing not confirmed), the opakalim partial hold, Rapport's enrolling Phase 3 trials, Praxis's relutrigine target date and vormatrigine's 'mixed' POWER1 result were checked on headline lists only.\nConflicts: consensus target is $71.56 (18 analysts, stockanalysis.com) versus $70.60 (16 analysts, Finviz); I use stockanalysis.com. Stockanalysis.com shows $6.0M of debt, which is operating lease liabilities; the 10-Q shows no borrowings. ClinicalTrials.gov lists X-NOVA2 as 'Terminated' with 357 enrolled, reflecting the early stop to enrolment; the company still plans a December 2026 topline. The 17 Sep release guided X-NOVA2 topline to Q1 2027 and the 9 Nov release moved it to December 2026; the company releases are the more credible source. The X-TOLE2 press release counts 380 randomized while the JAMA Neurology abstract counts 374 randomized and treated.\nLeft out: bipolar depression (one X-CEED Phase 3 study plus its extension, paused, no Phase 2 data), XEN1720 (second NaV1.7 candidate, Phase 1 ongoing), the oral NaV1.1 potentiator XPC-837 for Dravet syndrome (IND-enabling), preclinical programs, and the X-FIRST open-label Phase 3b/4 first add-on study planned for Q1 2027. A competitor event to watch that is not in the catalyst list: opakalim RISE-3 topline, guided for H2 2026.\nModel check: with these inputs the model gives roughly $2.2B for focal seizures, $0.24B for generalized seizures, about zero for depression and the two pain lines after risk-weighted cost, and about $0.01B for NBI-921355, plus $1.15B cash and no debt: about $3.5B, or about $34.5 per diluted share, 15% below the $40.55 price. The gap is within tolerance and is explained by bipolar depression and earlier pipeline that I excluded. The model does not deduct unallocated corporate costs, which would lower the total.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "azetukalner (XEN1101) for adjunctive focal onset seizures",
+  "reason": "Azetukalner is filed with the FDA (NDA submitted September 2026; acceptance and PDUFA date not yet announced) on two placebo-controlled trials, X-TOLE2 (Phase 3) and X-TOLE (Phase 2b), that both hit the seizure-frequency endpoint with a dose response (53.2% median reduction at 25 mg vs 10.4% placebo, p<0.001). Xenon owns worldwide rights with no royalties and keeps about 58% of the roughly $1.6B peak sales estimate, but the asset is effectively a single product in a crowded, mostly generic focal-seizure market against entrenched cenobamate, the second legs are not proven (depression has 12% approval odds after a missed Phase 2 primary endpoint and a paused program, and the generalized-seizure label of about $350M rests on one small Phase 3 with no Phase 2).",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "Psychiatry-trial neuropsychiatric events (enrolment paused September 2026) could lead to label warnings, an advisory committee or a longer review of the epilepsy NDA, and a failed or poorly tolerated X-NOVA2 would remove the depression leg.",
+   "Crowded, mostly generic epilepsy market: cenobamate is entrenched, payer step edits sit behind generics, 14.5% adverse-event discontinuation at 25 mg limits use of the best dose, and the rival Kv7 opener opakalim (SK Biopharmaceuticals) and Rapport's RAP-219 are in development.",
+   "Protection after the new-chemical-entity exclusivity ends about 2032 rests on meal-dosing (2039) and crystalline-form (2040) patents that generic filers could challenge from about 2031, and the other pipeline assets (pain, NBI-921355) are Phase 1 with no efficacy data."
+  ],
+  "checked": true
+ }
+}

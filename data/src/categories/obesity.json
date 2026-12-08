@@ -1,0 +1,774 @@
+{
+ "id": "obesity",
+ "name": "Obesity: incretins, amylin and next-generation agents",
+ "area": "Metabolic and endocrine",
+ "definition": "Chronic weight management in adults with obesity (body mass index of 30 or more) or overweight (27 or more) with at least one weight-related condition, with or without type 2 diabetes. Drugs are given long term alongside diet and activity changes.",
+ "epidemiology": "US adult obesity prevalence was 41.9% (more than 100 million adults) in 2017 to March 2020, with 9.2% severe obesity (CDC National Health and Nutrition Examination Survey). WHO counts 940 million adults with obesity (about 16%) and 2.6 billion with overweight (about 45%, including those with obesity) worldwide in 2024. No source opened gave a treated-patient count.",
+ "standardOfCare": "First line is weekly injectable GLP-1 based therapy: tirzepatide (Zepbound) or semaglutide (Wegovy, with a 7.2 mg Wegovy HD dose approved 19 Mar 2026), now joined by daily pills (Wegovy pill from January 2026, Foundayo from April 2026). Older drugs (liraglutide, phentermine-topiramate, naltrexone-bupropion, orlistat) and bariatric surgery are used when incretins are unavailable or insufficient. Treatment is long term, because weight returns after stopping.",
+ "standardOfCareShort": "Zepbound, Wegovy injection and pill, Foundayo",
+ "marketSize": "Lilly Q3 2026: Zepbound $5.35B and Mounjaro $10.72B in the quarter (tirzepatide about $16.1B combined, obesity plus diabetes); Foundayo $184M in its second quarter on the market ($281M year to date). Novo Q3 2026: Wegovy pill DKK 5.4B in the quarter, and the Wegovy franchise holds over 50% of the US branded obesity market; full-year 2025 Wegovy injection sales were not confirmed in sources opened.",
+ "unmetNeed": "Approved drugs give mean weight loss of about 11% to 21% in 64 to 72 week trials, below the 25% to 28% reported for retatrutide, and 7% to 10% of patients stop for adverse events. Patients also want less frequent dosing (monthly), better tolerability, preserved lean mass, and maintenance after stopping.",
+ "drugs": [
+  {
+   "drug": "tirzepatide",
+   "brand": "Zepbound",
+   "company": "Eli Lilly",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Dual GIP and GLP-1 receptor agonist",
+   "modality": "Peptide",
+   "status": "Approved",
+   "statusDetail": "Approved for obesity in 2023; obstructive sleep apnea indication added; label revised 16 Nov 2026 and now includes an optic nerve injury (NAION) warning",
+   "dosing": "Subcutaneous, once weekly, 5, 10 or 15 mg after 2.5 mg step-up",
+   "keyTrial": "SURMOUNT-1 (label Study 1, NCT04184622), n=2,539, adults with obesity or overweight plus a comorbidity, without diabetes, placebo-controlled, 72 weeks",
+   "efficacy": "Mean weight change at 72 weeks: 15 mg -20.9% vs placebo -3.1% (-17.8 points); 10 mg -19.5%; 5 mg -15.0%. 56.7% lost 20% or more on 15 mg vs 3.1% on placebo.",
+   "safety": "Nausea 28%, diarrhea 23%, vomiting 13%, constipation 11% on 15 mg vs 8%, 8%, 2%, 5% on placebo. Discontinuation for adverse reactions 6.7% (15 mg) vs 3.4%. Boxed warning for thyroid C-cell tumors; NAION warning (6.4 vs 3.8 cases per 100,000 person-years for GLP-1 drugs vs placebo or comparators).",
+   "differentiation": "Current efficacy standard among approved drugs; in the open-label SURMOUNT-5 trial it beat semaglutide 2.4 mg at 72 weeks (about 20% vs 14%, from secondary citations, unverified).",
+   "annualSalesUSDm": 21408,
+   "salesYear": "Zepbound, Q3 2026 annualised (Q3 $5,352m x 4); year to date $14,440m",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+  },
+  {
+   "drug": "semaglutide 2.4 mg (injection)",
+   "brand": "Wegovy",
+   "company": "Novo Nordisk",
+   "ticker": "NVO",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "GLP-1 receptor agonist",
+   "modality": "Peptide",
+   "status": "Approved",
+   "statusDetail": "Approved for obesity in 2021; label adds cardiovascular risk reduction and MASH (accelerated approval); Wegovy HD (7.2 mg) approved 19 Mar 2026 for patients who tolerate 2.4 mg and need more weight loss",
+   "dosing": "Subcutaneous, once weekly, 2.4 mg maintenance; up to 7.2 mg in some patients",
+   "keyTrial": "Label Study 2, n=1,961 (1,306 drug, 655 placebo), adults with obesity or overweight plus comorbidity, 68 weeks; SELECT (NCT03574597), n=17,604, cardiovascular outcomes",
+   "efficacy": "Mean weight change at 68 weeks: -14.9% vs -2.4% placebo (-12.4 points); 66.1% lost 10% or more. SELECT: major adverse cardiovascular events hazard ratio 0.80 (95% confidence interval 0.72 to 0.90).",
+   "safety": "Nausea 44%, diarrhea 30%, vomiting 24%, constipation 24% vs 16%, 16%, 6%, 11% on placebo. Discontinuation for adverse reactions 6.8% vs 3.2%. Boxed warning for thyroid C-cell tumors.",
+   "differentiation": "Only obesity drug with both a cardiovascular outcomes label (SELECT) and a MASH indication, with the largest installed base.",
+   "annualSalesUSDm": 12000,
+   "salesYear": "2025 franchise, approximate (unverified, from memory; Novo Q3 2026 release did not split Wegovy injection)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+  },
+  {
+   "drug": "semaglutide 25 mg (oral)",
+   "brand": "Wegovy pill",
+   "company": "Novo Nordisk",
+   "ticker": "NVO",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "GLP-1 receptor agonist",
+   "modality": "Peptide with absorption enhancer (tablet)",
+   "status": "Approved",
+   "statusDetail": "FDA approved 22 Dec 2025; US launch January 2026; launched in four markets by end of Q3 2026 and eight by early November",
+   "dosing": "Oral, once daily on an empty stomach with up to 4 oz water, then wait 30 minutes before food or other drugs; titrate 1.5, 4, 9 then 25 mg",
+   "keyTrial": "OASIS 4 (label Study 7), n=307 (205 drug, 102 placebo), adults with obesity or overweight plus comorbidity, 64 weeks",
+   "efficacy": "Mean weight change at 64 weeks: -13.6% vs -2.4% placebo (-11.2 points); 59.8% lost 10% or more vs 14.4%. A figure of about 17% in patients who stayed on treatment is from memory (unverified).",
+   "safety": "The label says common reactions were similar to the injection (no tablet rates in the text read). Discontinuation for adverse reactions 6.9% vs 5.9% placebo. Boxed warning for thyroid C-cell tumors.",
+   "differentiation": "First oral GLP-1 for weight loss; label also lists cardiovascular risk reduction, with starter pricing from $149 a month and over 5 million US prescriptions by early August 2026.",
+   "annualSalesUSDm": 3300,
+   "salesYear": "Q3 2026 annualised (DKK 5,394m x 4, converted at an assumed 6.5 DKK per USD, rate unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+  },
+  {
+   "drug": "orforglipron",
+   "brand": "Foundayo",
+   "company": "Eli Lilly",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Non-peptide GLP-1 receptor agonist",
+   "modality": "Small molecule (tablet)",
+   "status": "Approved",
+   "statusDetail": "FDA approved 1 Apr 2026; Lilly plans a sleep apnea submission by end of 2026",
+   "dosing": "Oral, once daily, no food or water restrictions; titrate 0.8, 2.5, 5.5 mg then up to 17.2 mg",
+   "keyTrial": "ATTAIN-1 (label Trial 1, NCT05869903), n=3,127, adults with obesity without diabetes, placebo-controlled, 72 weeks; ATTAIN-2 (label Trial 2, NCT05872620), n=1,613 with type 2 diabetes",
+   "efficacy": "Mean weight change at 72 weeks without diabetes: 17.2 mg -11.1% vs placebo -2.1% (-9.0 points); 54.5% lost 10% or more. With type 2 diabetes: -9.6% vs -2.5%.",
+   "safety": "Pooled nausea 35%, vomiting 24%, diarrhea 25%, constipation 24% at 17.2 mg vs 10%, 4%, 11%, 9% on placebo. Discontinuation for adverse reactions 10% at 17.2 mg vs 3%. Boxed warning for thyroid C-cell tumors.",
+   "differentiation": "Small-molecule pill with no food restrictions and no peptide absorption enhancer; in ATTAIN-MAINTAIN it kept more weight off than placebo after patients stopped tirzepatide or semaglutide.",
+   "annualSalesUSDm": 736,
+   "salesYear": "Q3 2026 annualised (Q3 $184m x 4; year to date $281m)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ac446c5-feba-474f-a103-23facb9b5c62"
+  },
+  {
+   "drug": "cagrilintide + semaglutide",
+   "brand": "CagriSema",
+   "company": "Novo Nordisk",
+   "ticker": "NVO",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Amylin receptor agonist plus GLP-1 receptor agonist",
+   "modality": "Peptide combination",
+   "status": "Filed",
+   "statusDetail": "FDA submission reported as December 2025 (secondary press); Novo's 21 Sep 2026 release expects an FDA decision in Q4 2026 and Novo is preparing a US launch in early 2027; not on FDA's novel approvals list through 24 Nov 2026",
+   "dosing": "Subcutaneous, once weekly, cagrilintide 2.4 mg plus semaglutide 2.4 mg",
+   "keyTrial": "REDEFINE 1 (NCT05567796), n=3,417, adults with obesity or overweight plus comorbidity, 68 weeks, vs placebo, semaglutide and cagrilintide alone; REDEFINE 4 (NCT06131437), n=809, open-label vs tirzepatide 15 mg, 84 weeks",
+   "efficacy": "REDEFINE 1: -20.4% vs -3.0% placebo at 68 weeks (-17.3 points, treatment-policy estimand). REDEFINE 4 missed non-inferiority to tirzepatide: -23.0% vs -25.5% (efficacy estimand) and -20.2% vs -23.6% (treatment-regimen) at 84 weeks (company topline via trade press).",
+   "safety": "REDEFINE 1 gastrointestinal events 79.6% vs 39.9% placebo, mostly mild to moderate. Discontinuation rate not confirmed (unverified).",
+   "differentiation": "Adds amylin to semaglutide for more satiety, but lost the open-label head-to-head against tirzepatide; it beat tirzepatide 5 mg in type 2 diabetes (REIMAGINE 5, 12.4% vs 9.1% at 60 weeks, company release).",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40544433"
+  },
+  {
+   "drug": "retatrutide",
+   "brand": "",
+   "company": "Eli Lilly",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Triple GIP, GLP-1 and glucagon receptor agonist",
+   "modality": "Peptide",
+   "status": "Phase 3",
+   "statusDetail": "TRIUMPH-1, -2 and -4 have reported; head-to-head TRIUMPH-5 vs tirzepatide had primary completion registered for Nov 2026; Lilly plans a US marketing application in Q1 2027",
+   "dosing": "Subcutaneous, once weekly, titrated to 4, 9 or 12 mg",
+   "keyTrial": "TRIUMPH-1 (NCT05929066), n=2,339, adults with obesity or overweight without diabetes, placebo-controlled, 80 weeks (NEJM 2026); TRIUMPH-2 (NCT05929079), n=1,152 with type 2 diabetes",
+   "efficacy": "TRIUMPH-1 treatment-regimen estimand at 80 weeks: -25.0% at 12 mg vs -3.9% placebo (-21.0 points); Lilly's efficacy estimand -28.3%. TRIUMPH-4 (knee osteoarthritis, n=445): -23.7% at 12 mg vs -4.6% at 68 weeks.",
+   "safety": "Mostly gastrointestinal; dysesthesia (abnormal skin sensation) 4% to 7% vs 1% in TRIUMPH-2, where adverse-event discontinuation was 8% at 12 mg, 12% at 9 mg and 4% at 4 mg vs 5% placebo. TRIUMPH-1 discontinuation of 11% at 12 mg comes from trade press (unverified).",
+   "differentiation": "Highest weight loss of any drug with Phase 3 data, and beat Ozempic 2 mg in open-label type 2 diabetes (20.9% vs 9.4% at 80 weeks); the TRIUMPH-5 head-to-head with tirzepatide is the next test.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42814954,42810372"
+  },
+  {
+   "drug": "maridebart cafraglutide",
+   "brand": "MariTide",
+   "company": "Amgen",
+   "ticker": "AMGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "GLP-1 receptor agonist antibody fused to GIP receptor antagonist peptides",
+   "modality": "Antibody-peptide conjugate",
+   "status": "Phase 3",
+   "statusDetail": "MARITIME-1 (n=3,853) and MARITIME-2 (n=1,105) 72-week primary completion registered 21 Jan 2027; Amgen's Q3 2026 release says its cardiovascular and two sleep apnea Phase 3 studies finished enrolling",
+   "dosing": "Subcutaneous, once monthly (or less often); Phase 2 tested every 4 or 8 weeks",
+   "keyTrial": "Phase 2 (NCT05669599), n=592 (465 obesity, 127 with type 2 diabetes), 52 weeks, placebo-controlled (NEJM 2025); MARITIME-1 (NCT06858839), n=3,853",
+   "efficacy": "Phase 2 at 52 weeks, treatment-policy estimand: -12.3% to -16.2% vs -2.5% placebo in obesity; -8.4% to -12.3% vs -1.7% with type 2 diabetes.",
+   "safety": "Gastrointestinal events were common and fell with a lower starting dose and dose escalation; rates and discontinuation were not in the abstract (unverified).",
+   "differentiation": "Monthly dosing, the main convenience edge in the injectable class.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40549887"
+  },
+  {
+   "drug": "eloralintide",
+   "brand": "",
+   "company": "Eli Lilly",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective amylin receptor agonist",
+   "modality": "Peptide",
+   "status": "Phase 3",
+   "statusDetail": "ENLIGHTEN-1 (NCT07321886, n=1,980) recruiting, primary completion Mar 2028; EloraTZP (with tirzepatide) Phase 3 trials registered with primary completion Oct 2029",
+   "dosing": "Subcutaneous, once weekly",
+   "keyTrial": "Phase 2 (NCT06230523), n=263, adults with obesity or overweight without diabetes, 48 weeks, placebo-controlled (Lancet 2025)",
+   "efficacy": "Efficacy estimand at 48 weeks: -20% at 9 mg and -18% at 6 mg vs -0.4% placebo. EloraTZP Phase 2b in type 2 diabetes (n=367): -23.3% vs -14.8% for tirzepatide 15 mg at 48 weeks.",
+   "safety": "At 9 mg nausea 33% vs 14% placebo and fatigue 43% vs 12%; at 6 mg nausea 64%. In EloraTZP, adverse-event discontinuation was 10.8% to 27.0% vs 2.9% for tirzepatide; Phase 2 monotherapy discontinuation was not in the abstract (unverified).",
+   "differentiation": "Most advanced single-agent amylin drug after cagrilintide and the closest read-across for VK3019.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41207310"
+  },
+  {
+   "drug": "VK2735 (subcutaneous)",
+   "brand": "",
+   "company": "Viking Therapeutics",
+   "ticker": "VKTX",
+   "tracked": true,
+   "trackedTicker": "VKTX",
+   "mechanism": "Dual GLP-1 and GIP receptor agonist",
+   "modality": "Peptide",
+   "status": "Phase 3",
+   "statusDetail": "VANQUISH-1 and -2 fully enrolled; topline H2 2027 (company guidance; registry primary completion 1 Jul 2027); extension studies start Q1 2027",
+   "dosing": "Subcutaneous, once weekly in Phase 3 (7.5, 12.5 or 17.5 mg); every-other-week or monthly maintenance under study",
+   "keyTrial": "VANQUISH-1 (NCT07104500), about 4,500 adults without diabetes, 78 weeks vs placebo; VANQUISH-2 (NCT07104383), about 1,000 with type 2 diabetes (registry lists 1,100)",
+   "efficacy": "Phase 2 VENTURE, 13 weeks: up to 14.7% vs 1.7% placebo (13.1 points placebo-adjusted at 15 mg). Maintenance study: about 22% at week 33 on weekly 17.5 mg (n=13, exploratory); every-other-week dosing kept 83% to 97% and monthly 82% to 90% of week-21 loss vs 61% on placebo.",
+   "safety": "VENTURE nausea 43% and vomiting 18% (63% and 29% at 15 mg), none severe. Maintenance-study induction: 13% stopped early, 1% for an adverse event; maintenance-phase gastrointestinal events matched placebo.",
+   "differentiation": "Tirzepatide-like early weight loss with a less frequent maintenance dosing option and a tablet in development.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-reports-third-quarter-2026-financial-results-and-w044r3vjovrm.html"
+  },
+  {
+   "drug": "VK2735 (oral tablet)",
+   "brand": "",
+   "company": "Viking Therapeutics",
+   "ticker": "VKTX",
+   "tracked": true,
+   "trackedTicker": "VKTX",
+   "mechanism": "Dual GLP-1 and GIP receptor agonist",
+   "modality": "Peptide (tablet)",
+   "status": "Phase 3",
+   "statusDetail": "SUNRISE-1 and -2 started Oct 2026; registry primary completion Jul and Oct 2028; maintenance study Part 2 results in 2027",
+   "dosing": "Oral, once daily (27.5, 35 or 55 mg in Phase 3)",
+   "keyTrial": "SUNRISE-1 (NCT07868835) and SUNRISE-2 (NCT07868939), 560 adults each, 68 weeks vs placebo; Phase 2 VENTURE-Oral (NCT06828055), n=280, 13 weeks",
+   "efficacy": "VENTURE-Oral at 13 weeks: 12.2% at 120 mg vs 1.3% placebo (10.9 points placebo-adjusted); 80% lost 10% or more at 120 mg. 8.7% at 60 mg.",
+   "safety": "Early treatment discontinuation 20% (30 mg), 28% (60 mg), 38% (120 mg) vs 18% placebo; vomiting 15% to 35% vs 10%. Phase 3 uses slower titration from 10 mg.",
+   "differentiation": "Would be the first oral dual GLP-1 and GIP agonist, but arrives after two approved pills.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-reports-third-quarter-2026-financial-results-and-w044r3vjovrm.html"
+  },
+  {
+   "drug": "VK3019",
+   "brand": "",
+   "company": "Viking Therapeutics",
+   "ticker": "VKTX",
+   "tracked": true,
+   "trackedTicker": "VKTX",
+   "mechanism": "Dual amylin and calcitonin receptor agonist",
+   "modality": "Peptide",
+   "status": "Phase 1",
+   "statusDetail": "Single ascending dose study completes Q4 2026; multiple ascending dose study (4 weeks) starts Q1 2027",
+   "dosing": "Subcutaneous injection; frequency not disclosed",
+   "keyTrial": "Phase 1 single ascending dose, healthy adults with BMI of 30 or more, placebo-controlled; n not disclosed",
+   "efficacy": "No human efficacy data. Primate single dose: 10.0% weight change at day 7 vs 6.5% for cagrilintide (company data).",
+   "safety": "No human safety data disclosed.",
+   "differentiation": "Amylin-class asset intended mainly as a combination partner for VK2735.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-reports-third-quarter-2026-financial-results-and-w044r3vjovrm.html"
+  },
+  {
+   "drug": "ARO-INHBE (with ARO-ALK7)",
+   "brand": "",
+   "company": "Arrowhead Pharmaceuticals",
+   "ticker": "ARWR",
+   "tracked": true,
+   "trackedTicker": "ARWR",
+   "mechanism": "siRNA silencing activin E (INHBE) in liver or its receptor ALK7 in fat",
+   "modality": "siRNA",
+   "status": "Phase 1",
+   "statusDetail": "ARO-INHBE Phase 1/2a (active, not recruiting) primary completion 15 Oct 2027; ARO-ALK7 Phase 1/2a primary completion Feb 2027; further obesity data possible late 2026 to Jan 2027 (not confirmed by the company)",
+   "dosing": "Subcutaneous injection, infrequent dosing; schedule not disclosed",
+   "keyTrial": "AROINHBE-1001 (NCT06700538), n=190, adults with obesity with and without type 2 diabetes, alone and with tirzepatide, placebo-controlled",
+   "efficacy": "Interim: visceral fat down 15.6% at week 24 as monotherapy; with tirzepatide in obese diabetic patients, weight loss 9.4% vs 4.8% for tirzepatide alone at week 16 (company data).",
+   "safety": "Mostly mild adverse events, no discontinuations for adverse events, mild injection-site reactions (company data; tables not reviewed).",
+   "differentiation": "Fat-selective weight loss intended as an add-on to or maintenance after incretins.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/ARWR/"
+  },
+  {
+   "drug": "enicepatide (CT-388)",
+   "company": "Roche (Genentech; originally Carmot Therapeutics)",
+   "ticker": "RHHBY",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Signaling-biased once-weekly dual GLP-1 and GIP receptor agonist peptide, the same mechanism class as tirzepatide.",
+   "modality": "Peptide, weekly subcutaneous injection",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 is under way. Enith1 (NCT07351045, obesity or overweight without type 2 diabetes, placebo-controlled, primary endpoint percent weight change at week 72) started 16 Mar 2026, n=2,000 planned, active not recruiting, primary completion estimated 23 Mar 2028. Enith2 (NCT07351058, obesity or overweight with type 2 diabetes, placebo-controlled, week 72) started 23 Mar 2026, n=1,600 planned, recruiting, primary completion estimated 7 Aug 2028. A cardiovascular outcomes trial (Enith-MACE, NCT07918846, n=8,200) is not yet recruiting (start estimated 6 Jan 2027). A Phase 2 study of petrelintide with enicepatide (NCT07589686) is registered, not yet recruiting. Only Phase 2 efficacy data are public (registry reads 26 Nov 2026).",
+   "dosing": "Once weekly subcutaneous; Phase 2 used five up-titration cohorts with a top dose of 24 mg",
+   "keyTrial": "CT388-103 (NCT06525935), Phase 2, randomized, double-blind, placebo-controlled, n=469 adults with obesity or overweight plus at least one comorbidity, no type 2 diabetes, 48 weeks, primary endpoint percent change in body weight (registry: completed, no results posted)",
+   "efficacy": "At 48 weeks the 24 mg dose gave placebo-adjusted weight loss of 18.3 points (treatment-regimen estimand) and 22.5 points (efficacy estimand); 47.8% of patients on 24 mg lost 20% or more of body weight and 26.1% lost 30% or more, with no weight-loss plateau reached at 48 weeks (Roche release, 27 Jan 2026). Per-dose patient numbers were not reported.",
+   "safety": "Adverse-event discontinuation was 5.9% across all CT-388 arms versus 1.3% on placebo (pooled, not by dose). Per-dose tolerability and the type of adverse events were not given in the Roche release read.",
+   "differentiation": "Tirzepatide-like dual GLP-1/GIP mechanism whose 48-week treatment-regimen result (18.3 points) is numerically above tirzepatide's 17.8 points at 72 weeks, with no plateau at week 48 per Roche; but it is a Phase 2 cross-trial comparison at a shorter timepoint, and the Phase 3 trials do not reach primary completion until 2028.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.roche.com/media/releases/med-cor-2026-01-27",
+   "_phase2Sweep": true
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted mean body-weight change at the end of the main controlled trial, adults with obesity (points)",
+   "unit": "%",
+   "higherIsBetter": true,
+   "caveat": "Timepoints run from 48 to 80 weeks, MariTide is a Phase 2 best-arm range with the arm not identified, and populations and titration differ. All values use the treatment-policy or treatment-regimen estimand (all randomized patients); VK2735 (13-week Phase 2) and eloralintide (efficacy estimand) are left out because no like-for-like number exists. Enicepatide, added by the Phase 2 sweep, is a 48-week Phase 2 top-dose figure from a company release.",
+   "values": [
+    {
+     "drug": "retatrutide",
+     "value": 21,
+     "note": "TRIUMPH-1, 12 mg, 80 weeks, treatment-regimen estimand (NEJM 2026)"
+    },
+    {
+     "drug": "tirzepatide",
+     "value": 17.8,
+     "note": "SURMOUNT-1 (label), 15 mg, 72 weeks"
+    },
+    {
+     "drug": "cagrilintide + semaglutide",
+     "value": 17.3,
+     "note": "REDEFINE 1, 68 weeks, treatment-policy estimand"
+    },
+    {
+     "drug": "maridebart cafraglutide",
+     "value": 13.7,
+     "note": "Phase 2, best arm at 52 weeks (-16.2% vs -2.5%), treatment-policy"
+    },
+    {
+     "drug": "semaglutide 2.4 mg (injection)",
+     "value": 12.4,
+     "note": "Label Study 2, 68 weeks"
+    },
+    {
+     "drug": "semaglutide 25 mg (oral)",
+     "value": 11.2,
+     "note": "Label Study 7 (OASIS 4), 64 weeks"
+    },
+    {
+     "drug": "orforglipron",
+     "value": 9,
+     "note": "ATTAIN-1 (label Trial 1), 17.2 mg, 72 weeks"
+    },
+    {
+     "drug": "enicepatide (CT-388)",
+     "value": 18.3,
+     "note": "Phase 2, 24 mg (top dose), 48 weeks against tirzepatide's 72; company release, per-arm numbers not published",
+     "_phase2Sweep": true
+    }
+   ]
+  },
+  {
+   "name": "Permanent discontinuation due to adverse events at the highest studied dose (% of drug-arm patients, not placebo-adjusted)",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Trial lengths (64 to 80 weeks), titration schedules and placebo rates (3% to 6%) differ, and the retatrutide figure is a trade press report, not a primary source. VK2735 is left out because its only figure is a 21-week induction in a small Phase 2 study.",
+   "values": [
+    {
+     "drug": "tirzepatide",
+     "value": 6.7,
+     "note": "Label pooled weight trials, 15 mg vs 3.4% placebo"
+    },
+    {
+     "drug": "semaglutide 2.4 mg (injection)",
+     "value": 6.8,
+     "note": "Label weight trials vs 3.2% placebo"
+    },
+    {
+     "drug": "semaglutide 25 mg (oral)",
+     "value": 6.9,
+     "note": "Label Study 7, 64 weeks, vs 5.9% placebo"
+    },
+    {
+     "drug": "orforglipron",
+     "value": 10,
+     "note": "Label pooled ATTAIN-1 and -2, 17.2 mg, 72 weeks, vs 3% placebo"
+    },
+    {
+     "drug": "retatrutide",
+     "value": 11,
+     "note": "TRIUMPH-1, 12 mg, 80 weeks, vs 5% placebo (trade press, unverified)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "VKTX",
+   "assetId": "vk2735-sc-obesity",
+   "drug": "VK2735 (subcutaneous)",
+   "verdict": "Comparable",
+   "summary": "Phase 2 weight loss tracks tirzepatide's early pace at 13 to 33 weeks, but no Phase 3 data exist and retatrutide, CagriSema and probably MariTide and berobenatide will launch first. Its edge rests on exploratory every-other-week and monthly maintenance data from about 180 patients.",
+   "efficacyVs": "13.1 points placebo-adjusted at 13 weeks and about 22% at 33 weeks (n=13, not placebo-adjusted) cannot be matched to tirzepatide's 17.8 points at 72 weeks or retatrutide's 21.0 at 80 weeks. No plateau was seen, which is the key open question.",
+   "safetyVs": "VENTURE nausea 43% and vomiting 18% (63% and 29% at 15 mg) compare with tirzepatide's 28% and 13% at 15 mg, but VK2735 used 3-week titration steps and the trials differ. Maintenance-phase events matched placebo; Zepbound's label now carries an optic nerve injury (NAION) warning that may extend to other GLP-1 drugs.",
+   "convenienceVs": "Weekly injection matches Zepbound and Wegovy. Every-other-week or monthly maintenance would approach MariTide's monthly schedule, but it rests on a 12-week exploratory readout and would reach the label only by later supplement.",
+   "timingAndCommercial": "Phase 3 topline in H2 2027 implies filing in 2028 and launch around 2029 (estimate), after Zepbound, Wegovy, Foundayo, likely CagriSema in 2027 and retatrutide, with tirzepatide at about $16B a quarter. Viking owns worldwide rights and has $960M cash but no large launch partner.",
+   "whatWouldChangeView": "A Phase 3 result above 20% at 78 weeks with discontinuation for adverse events under 7%, or controlled data showing every-other-week or monthly dosing holds weight, would move the call up. A result under 17% or a high dropout rate would move it to Behind."
+  },
+  {
+   "ticker": "VKTX",
+   "assetId": "vk2735-oral-obesity",
+   "drug": "VK2735 (oral tablet)",
+   "verdict": "Too early to call",
+   "summary": "Only 13-week Phase 2 data exist, none at the Phase 3 doses, and two oral competitors are already on the market. Phase 3 data arrive in 2028, at or after the end of this tracker window.",
+   "efficacyVs": "10.9 points placebo-adjusted at 13 weeks at 120 mg compares with orforglipron's 9.0 at 72 weeks and Wegovy pill's 11.2 at 64 weeks, but timepoints differ and Phase 3 doses (27.5 to 55 mg) sit below those that gave double-digit loss.",
+   "safetyVs": "Early discontinuation of 38% at 120 mg vs 18% placebo, and nausea of 53% to 56% at 30 and 60 mg vs 48% placebo, look worse than Foundayo's 10% discontinuation for adverse reactions at 17.2 mg over 72 weeks, though the measures differ.",
+   "convenienceVs": "Once-daily tablet like both competitors; Foundayo needs no fasting while Wegovy pill does, and VK2735's food requirements are not disclosed. A heavy peptide dose per tablet raises cost-of-goods risk.",
+   "timingAndCommercial": "Foundayo launched April 2026 ($184M in Q3 2026) and Wegovy pill in January 2026 (DKK 5.4B in Q3); VK2735 would arrive about 2029 as a third pill. Maintenance Part 2 (injection-to-oral switch) in 2027 is the nearer test of a niche.",
+   "whatWouldChangeView": "Maintenance Part 2 showing weight held after switching to daily tablets, or Phase 3 weight loss above 15% at 68 weeks with discontinuation under 10%."
+  },
+  {
+   "ticker": "VKTX",
+   "assetId": "vk3019-obesity",
+   "drug": "VK3019",
+   "verdict": "Too early to call",
+   "summary": "No human data are available; the single ascending dose study finishes in Q4 2026. Cagrilintide, eloralintide and other amylin drugs are years ahead.",
+   "efficacyVs": "Primate day-7 weight change of 10.0% vs 6.5% for cagrilintide is a company-run animal comparison and does not predict human weight loss. Eloralintide shows about 20% at 48 weeks in people (efficacy estimand).",
+   "safetyVs": "No human tolerability data; amylin drugs show dose-dependent nausea and fatigue (eloralintide 9 mg: nausea 33%, fatigue 43%).",
+   "convenienceVs": "Subcutaneous with unknown dosing frequency; the calcitonin receptor activity is meant to extend duration versus cagrilintide's weekly schedule, which is unproven.",
+   "timingAndCommercial": "Phase 1 in 2026, multiple ascending dose from Q1 2027, human efficacy unlikely before H2 2027; Novo and Lilly already have Phase 3 amylin programs. Its value is mainly as a combination partner for VK2735.",
+   "whatWouldChangeView": "Multiple-dose data showing double-digit weight loss at 4 weeks with weekly or less frequent dosing, or combination data with VK2735 beating tirzepatide-like loss."
+  },
+  {
+   "ticker": "ARWR",
+   "assetId": "aro-inhbe-obesity",
+   "drug": "ARO-INHBE (with ARO-ALK7)",
+   "verdict": "Too early to call",
+   "summary": "Small Phase 1/2a cohorts show fat-selective effects (visceral fat down 15.6% at 24 weeks) and an add-on signal with tirzepatide, but there is no incretin-free weight-loss data and no Phase 2 obesity design. Wave's WVE-007 is a close competitor with a similar pitch.",
+   "efficacyVs": "9.4% vs 4.8% weight loss at week 16 on top of tirzepatide in diabetic patients is a small, short, company-reported result; it is not comparable with incretin Phase 3 trials, and monotherapy weight loss is modest.",
+   "safetyVs": "No discontinuations for adverse events and mild injection-site reactions in small cohorts; it carries none of the gastrointestinal burden of incretins so far, but long-term safety is unknown.",
+   "convenienceVs": "Infrequent subcutaneous dosing is the draw as maintenance therapy, against weekly incretins, but Arrowhead has not disclosed the schedule.",
+   "timingAndCommercial": "ARO-ALK7 primary completion Feb 2027 and ARO-INHBE Oct 2027; no partner, and management said in January 2026 it is not seeking one. A Phase 2 in MASH (n=252) is registered but not recruiting, and Wave reports six-month WVE-007 Phase 2a monotherapy data in 2027.",
+   "whatWouldChangeView": "Placebo-controlled data showing lean-mass preservation and added weight loss on top of tirzepatide at 6 months or longer, or WVE-007 data showing a clearer effect."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "company": "Novo Nordisk",
+   "drug": "CagriSema",
+   "event": "FDA decision on the weight-management application; Novo is preparing a US launch in early 2027.",
+   "whyItMatters": "Approval would add a roughly 20% weight-loss drug before VK2735 data, though it lost the head-to-head to tirzepatide in REDEFINE 4."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "company": "Eli Lilly",
+   "drug": "Foundayo (orforglipron)",
+   "event": "Lilly plans an FDA submission for obstructive sleep apnea after ATTAIN-OSA met its primary endpoint (breathing events down 21.1 vs 4.3 per hour without positive airway pressure).",
+   "whyItMatters": "Widens the label of the leading oral drug that oral VK2735 would have to displace."
+  },
+  {
+   "date": "2027-02-28",
+   "dateLabel": "Q1 2027 (estimate)",
+   "company": "Eli Lilly",
+   "drug": "retatrutide",
+   "event": "TRIUMPH-5 head-to-head vs tirzepatide in obesity (NCT06662383, n=800, primary completion registered Nov 2026) is expected to read out.",
+   "whyItMatters": "A win over tirzepatide would reset the efficacy bar that VK2735 is measured against."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "company": "Eli Lilly",
+   "drug": "retatrutide",
+   "event": "Lilly plans its US marketing application (Lilly TRIUMPH-2 release, 29 Sep 2026); on a standard review an approval would fall around early 2028 (estimate).",
+   "whyItMatters": "Retatrutide would launch about a year before VK2735's expected filing and sets the efficacy and dysesthesia benchmark."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "2027 (estimate; registry primary completion 21 Jan 2027)",
+   "company": "Amgen",
+   "drug": "maridebart cafraglutide (MariTide)",
+   "event": "MARITIME-1 (n=3,853) and MARITIME-2 (n=1,105) 72-week Phase 3 data are expected after registered primary completion in January 2027; Amgen has not given a date in sources opened.",
+   "whyItMatters": "Shows whether a monthly dose reaches tirzepatide-level weight loss, which would take VK2735's maintenance-dosing pitch."
+  },
+  {
+   "date": "2027-09-21",
+   "dateLabel": "Sep 2027 (registry primary completion)",
+   "company": "Pfizer",
+   "drug": "berobenatide (MET097, weekly)",
+   "event": "Phase 3 weekly obesity trial NCT07311850 (n=3,578) reaches registered primary completion; monthly Phase 3 trials complete from Feb 2028.",
+   "whyItMatters": "A second monthly-capable incretin from a large company would reach market ahead of or alongside VK2735 and compete for the maintenance-dosing niche."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "2027 (month not given)",
+   "company": "Wave Life Sciences",
+   "drug": "WVE-007 (INHBE siRNA)",
+   "event": "Six-month Phase 2a monotherapy data in higher-BMI patients; tirzepatide combination trial began Sep 2026.",
+   "whyItMatters": "Direct read-across for ARO-INHBE on fat-selective weight loss and durability."
+  },
+  {
+   "date": "2028-03-31",
+   "dateLabel": "Mar 2028",
+   "company": "Eli Lilly",
+   "drug": "eloralintide",
+   "event": "ENLIGHTEN-1 (n=1,980) primary completion registered Mar 2028; EloraTZP Phase 3 trials are registered for 2029.",
+   "whyItMatters": "First Phase 3 amylin data, setting the bar for VK3019 and for amylin add-ons to VK2735."
+  }
+ ],
+ "sources": [
+  {
+   "name": "DailyMed: Zepbound (tirzepatide) label, updated 16 Nov 2026",
+   "date": "2026.11.16",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+  },
+  {
+   "name": "DailyMed: Wegovy injection and tablet label, revised 6/2026",
+   "date": "2026.06.18",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+  },
+  {
+   "name": "DailyMed: Foundayo (orforglipron) label, revised 7/2026",
+   "date": "2026.07.29",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ac446c5-feba-474f-a103-23facb9b5c62"
+  },
+  {
+   "name": "FDA: Novel Drug Approvals 2026 (Foundayo approved 1 Apr 2026; CagriSema not listed through 24 Nov)",
+   "date": "2026.11.24",
+   "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+  },
+  {
+   "name": "PubMed: REDEFINE 1, CagriSema (NEJM 2025)",
+   "date": "2025.06.22",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40544433"
+  },
+  {
+   "name": "HCPLive: CagriSema REDEFINE 4 vs tirzepatide (secondary)",
+   "date": "2026.02.23",
+   "url": "https://hcplive.com/view/cagrisema-demonstrates-weight-loss-fails-to-achieve-primary-endpoint-compared-to-tirzepatide"
+  },
+  {
+   "name": "PubMed: retatrutide TRIUMPH-1 (NEJM) and TRIUMPH-2 (Lancet)",
+   "date": "2026.09.29",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42814954,42810372"
+  },
+  {
+   "name": "PubMed: retatrutide TRIUMPH-4 and sleep apnea trials (NEJM)",
+   "date": "2026.11.08",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=43001755,42942810,42904878"
+  },
+  {
+   "name": "PubMed: MariTide Phase 2 (NEJM)",
+   "date": "2025.06.23",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40549887"
+  },
+  {
+   "name": "PubMed: eloralintide Phase 2 (Lancet)",
+   "date": "2025.11.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41207310"
+  },
+  {
+   "name": "PubMed: survodutide SYNCHRONIZE-2 (NEJM) and SYNCHRONIZE-CVOT (Lancet)",
+   "date": "2026.10.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42820639,42895615"
+  },
+  {
+   "name": "Viking Q3 2026 results and corporate update",
+   "date": "2026.10.28",
+   "url": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-reports-third-quarter-2026-financial-results-and-w044r3vjovrm.html"
+  },
+  {
+   "name": "Lilly Q3 2026 financial results",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/LLY/lilly-reports-third-quarter-2026-financial-results-raises-full-year-6pqpbpd0gw14.html"
+  },
+  {
+   "name": "Lilly retatrutide TRANSCEND-T2D-2 release",
+   "date": "2026.10.28",
+   "url": "https://www.stocktitan.net/news/LLY/lilly-s-retatrutide-delivered-greater-a1c-reduction-and-more-than-ehzyui54chl0.html"
+  },
+  {
+   "name": "Lilly press release index (TRIUMPH-2 and EloraTZP, 29 to 30 Sep 2026; Foundayo OSA, 9 Nov 2026)",
+   "date": "2026.11.14",
+   "url": "https://www.stocktitan.net/news/LLY/page-3.html"
+  },
+  {
+   "name": "Lilly press release index, latest (ObesityWeek, Foundayo OSA)",
+   "date": "2026.11.14",
+   "url": "https://www.stocktitan.net/news/LLY/"
+  },
+  {
+   "name": "Novo Nordisk Q3 2026 results",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/NVO/novo-raises-full-year-outlook-on-continued-glp-1-momentum-with-third-pkn6ybrl9otd.html"
+  },
+  {
+   "name": "Novo Nordisk press release index (CagriSema REIMAGINE 5, REDEFINE 9 and NDA, 21 Sep 2026)",
+   "date": "2026.09.21",
+   "url": "https://www.stocktitan.net/news/NVO/page-3.html"
+  },
+  {
+   "name": "Novo Nordisk press release index (Wegovy HD 7.2 mg approval 19 Mar 2026; Wegovy pill launch)",
+   "date": "2026.03.19",
+   "url": "https://www.stocktitan.net/news/NVO/page-5.html"
+  },
+  {
+   "name": "Pfizer press release index (berobenatide, Blackstone funding)",
+   "date": "2026.11.11",
+   "url": "https://www.stocktitan.net/news/PFE/"
+  },
+  {
+   "name": "Amgen Q3 2026 results (MariTide enrollment)",
+   "date": "2026.11.03",
+   "url": "https://www.stocktitan.net/news/AMGN/"
+  },
+  {
+   "name": "ClinicalTrials.gov API: retatrutide registrations",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=retatrutide&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov API: maridebart registrations",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=maridebart&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov API: berobenatide registrations",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=berobenatide+OR+PF-08653944+OR+MET-097i&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov API: eloralintide registrations",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=eloralintide&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov API: VK2735 registrations",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VK2735&pageSize=20"
+  },
+  {
+   "name": "Wave Life Sciences press release index (WVE-007)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/WVE/"
+  },
+  {
+   "name": "Arrowhead press release index",
+   "date": "2026.11.17",
+   "url": "https://www.stocktitan.net/news/ARWR/"
+  },
+  {
+   "name": "CDC: adult obesity facts",
+   "date": "2024.01.01",
+   "url": "https://www.cdc.gov/obesity/adult-obesity-facts/index.html"
+  },
+  {
+   "name": "WHO: obesity and overweight fact sheet",
+   "date": "2025.01.01",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight"
+  },
+  {
+   "name": "Roche press release, CT-388 Phase II obesity topline",
+   "date": "2026.01.27",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-01-27"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06525935 (CT388-103)",
+   "date": "2026.10.05",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06525935"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07351045 (Enith1)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07351045"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07351058 (Enith2)",
+   "date": "2026.11.09",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07351058"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07918846 (Enith-MACE)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07918846"
+  },
+  {
+   "name": "PubMed 42843337, Cell Metabolism UBT251 Phase 2 in obesity",
+   "date": "2026.10",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42843337"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07177469 (UBT251 obesity Phase 2)",
+   "date": "2026.11.05",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07177469"
+  },
+  {
+   "name": "ClinicalTrials.gov UBT251 registrations (Phase 3 NCT07648225)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=UBT251&pageSize=20"
+  },
+  {
+   "name": "Structure Therapeutics ACCESS II topline (Stock Titan)",
+   "date": "2026.03.16",
+   "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-positive-topline-data-from-phase-2-cevqxq23e3tq.html"
+  },
+  {
+   "name": "Structure Therapeutics ACCESS topline (Stock Titan)",
+   "date": "2025.12.08",
+   "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-positive-topline-data-from-access-wn6mj14k9ovt.html"
+  },
+  {
+   "name": "Structure Therapeutics ACCESS extension and ACCOMPLISH start (Stock Titan)",
+   "date": "2026.09.08",
+   "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-positive-clinical-data-across-oral-t093aig08adk.html"
+  },
+  {
+   "name": "ClinicalTrials.gov aleniglipron registrations",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=aleniglipron&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06712836 (VESPER-1 posted results)",
+   "date": "2026.08.28",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06712836"
+  },
+  {
+   "name": "ClinicalTrials.gov berobenatide / MET097 registrations",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=berobenatide+OR+MET-097i+OR+MET097&pageSize=30"
+  },
+  {
+   "name": "PubMed 42810355, Lancet Diabetes Endocrinol petrelintide ZUPREME-1",
+   "date": "2026.09.29",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42810355"
+  },
+  {
+   "name": "ClinicalTrials.gov petrelintide registrations",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=petrelintide&pageSize=20"
+  }
+ ],
+ "researchNotes": "Unverified or secondary: Wegovy injection annual sales (about $12B, from memory; the Novo Q3 release did not split it); Wegovy pill dollar sales (DKK converted at an assumed rate); Wegovy pill 17% on-treatment figure; retatrutide TRIUMPH-1 discontinuation (trade press) and TRIUMPH-3 results (not found); REDEFINE 4 figures and the December 2025 CagriSema filing date (trade press and search summary, not Novo's release); Zepbound SURMOUNT-5 magnitude (secondary citations); MariTide and eloralintide discontinuation; MariTide Phase 3 data timing (registry only). Lilly's 28.3% TRIUMPH-1 efficacy-estimand figure comes from a summary of Lilly's release. The Foundayo label shows no NAION warning, while the Zepbound label has one (Section 5.9). Cross-trial caveats: estimands differ (treatment-policy vs efficacy), trials run 48 to 84 weeks, and REDEFINE 4, SURMOUNT-5 and TRANSCEND-T2D-2 are open-label. Left out to keep the table to 12 drugs: survodutide (SYNCHRONIZE-2 in type 2 diabetes reported 9.8% at 6.0 mg vs 3.9% placebo at 76 weeks, NEJM; the CVOT showed about 20% stopping for gastrointestinal events; SYNCHRONIZE-1 figures and filing plans not verified), berobenatide (Pfizer, monthly and weekly Phase 3; added to catalysts, no efficacy data fetched), petrelintide, ribupatide, aleniglipron, CT-996, elecoglipron, amycretin, Novo's licensed HRS-1596 and zenagamtide, WVE-007 (in catalysts), Saxenda, ABBV-295 and MET-233i.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [
+   "enicepatide (CT-388)"
+  ],
+  "valuesAdded": [
+   {
+    "drug": "enicepatide (CT-388)",
+    "metric": "Placebo-adjusted mean body-weight change at the end of the main controlled trial, adults with obesity (points)",
+    "value": 18.3,
+    "detail": "CT388-103 (NCT06525935), Phase 2, 24 mg (top dose), 48 weeks, treatment-regimen estimand (placebo-adjusted per Roche release of 27 Jan 2026), n=469 across five dose cohorts plus placebo (per-arm n not published); the efficacy-estimand value of 22.5 is not used. Shorter than tirzepatide's 72 weeks. Third check, 27 Nov 2026: confirmed against the Roche release; there is no paper and no posted result, and the size of the 24 mg arm is not published.",
+    "sourceUrl": "https://www.roche.com/media/releases/med-cor-2026-01-27"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "UBT251",
+    "company": "United Laboratories (United Bio-Technology (Hengqin)); Novo Nordisk sponsors several UBT251 trials on the registry",
+    "stage": "Phase 3 (obesity trial NCT07648225, n=600, started 4 Sep 2026, active not recruiting)",
+    "why": "Phase 2 (NCT07177469, n=205, 24 weeks, China, no type 2 diabetes, Cell Metabolism October 2026) reports least-squares mean placebo-adjusted differences of -11.5 to -17.7 points across the 2, 4 and 6 mg doses, but the abstract does not state the estimand or which dose gave which value, so no value can be confirmed as the treatment-regimen measure; the trial is also only 24 weeks versus 72 weeks for tirzepatide."
+   },
+   {
+    "drug": "aleniglipron",
+    "company": "Structure Therapeutics",
+    "stage": "Phase 3 (ACCOMPLISH-1 NCT07654361 and ACCOMPLISH-2 NCT07654374 enrolling, started Jul 2026), Phase 2 data only",
+    "why": "Placebo-adjusted 11.3 points at 36 weeks (ACCESS, n=230, 120 mg) and 16.3 points at 44 weeks (ACCESS II, n=85, 180 mg), but the company reports only the efficacy estimand, which the metric excludes; AE discontinuation is a pooled 10.4% across all active arms (range 7.7% to 13.3%, ACCESS) or 3.7% (ACCESS II, 120 mg or higher, weeks 28 to 44 only), not at the highest dose over the full trial."
+   },
+   {
+    "drug": "berobenatide (MET-097i)",
+    "company": "Pfizer (Metsera program)",
+    "stage": "Phase 3, Phase 2b data only",
+    "why": "VESPER-1 (NCT06712836, n=239) placebo-adjusted 14.1 points at 28 weeks (1.2 mg), but the registry states weights after discontinuation or other intercurrent events were excluded from the model (efficacy-type estimand), and the registry reports no adverse-event discontinuation counts, so no like-for-like number on either metric."
+   },
+   {
+    "drug": "petrelintide",
+    "company": "Zealand Pharma (Roche partnered)",
+    "stage": "Phase 3 started (Sep to Oct 2026), Phase 2 data only",
+    "why": "ZUPREME-1 (NCT06662539, n=493, Lancet Diabetes Endocrinol 2026) placebo-adjusted 6.2 to 8.1 points across the 1 to 9 mg doses at week 28, on the efficacy estimand only; discontinuation due to adverse events is not reported in the abstract."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "UBT251",
+    "why": "Removed from additions (no value was filed): Phase 2 abstract (PubMed 42843337) gives placebo-adjusted -11.5 to -17.7 points at 24 weeks but states no estimand and no dose-to-value mapping, so it cannot be confirmed as the treatment-regimen measure; the draft's Phase 2 status was also wrong because Phase 3 NCT07648225 started 4 Sep 2026. Listed under notComparable with no value."
+   },
+   {
+    "drug": "enicepatide (CT-388): efficacy-estimand value 22.5 points",
+    "why": "Not filed because the metric requires the treatment-policy or treatment-regimen estimand; only the 18.3 value is kept."
+   },
+   {
+    "drug": "enicepatide (CT-388): discontinuation value (5.9%)",
+    "why": "Not filed: the 5.9% is pooled across all CT-388 arms, not the highest dose, so it does not match the metric."
+   },
+   {
+    "drug": "berobenatide: '2 of 239 AE discontinuations' claim",
+    "why": "Could not be confirmed from any page opened; the registry reports no adverse-event discontinuation counts. Removed from the record."
+   },
+   {
+    "drug": "petrelintide: '7.7 to 8.1 points' range",
+    "why": "Wrong; the abstract gives 6.2 to 8.1 points across doses. Corrected, and it stays notComparable (efficacy estimand only)."
+   },
+   {
+    "drug": "Draft sources not opened (Healio, BioPharma Dive, Seeking Alpha, NCT06230523) and unverified statements",
+    "why": "Not opened in this check, so no number or status rests on them; removed from sources. Also removed: Novo co-authorship of UBT251, a registered enicepatide Phase 2 type 2 diabetes study, and the adherence-loss speculation."
+   }
+  ],
+  "notes": "Second-analyst check, 27 Nov 2026, using direct page fetches only (no web search). Enicepatide is the only drug with a confirmed like-for-like value on the placebo-adjusted weight metric: 18.3 points at 24 mg, 48 weeks, Phase 2 treatment-regimen estimand (Roche release and the registry, which confirm n=469, 48-week primary endpoint and the enicepatide name); it is cross-trial and at a shorter timepoint than tirzepatide's 17.8 points at 72 weeks. No value could be filed on the discontinuation metric because every source reports pooled or lower-dose rates. Draft corrections: Enith2 is a type 2 diabetes trial, not an obesity trial without diabetes; the petrelintide ZUPREME-1 range is 6.2 to 8.1 points, not 7.7 to 8.1; the registry reports no berobenatide adverse-event discontinuation counts, so the draft's '2 of 239' was removed; UBT251 is already in Phase 3 (NCT07648225), not Phase 2, and was moved from additions to notComparable because its estimand and dose-to-value mapping are not stated. Unverified draft claims removed: Novo Nordisk employees as co-authors, a Phase 2 enicepatide type 2 diabetes study, speculation about adherence losses, trade press and Healio/BioPharma Dive/Seeking Alpha sources that were not opened, and the eloralintide registry source. Eloralintide posted-results numbers were not re-checked; the class record already treats it as efficacy-estimand, so no value was added. Other candidates named in the draft (AstraZeneca, Pfizer monthly, Regor, Verdiva, HRS9531, efsubaglutide) were not followed up."
+ }
+}

@@ -1,0 +1,559 @@
+{
+ "id": "rheumatoid-arthritis-refractory",
+ "name": "Difficult-to-treat rheumatoid arthritis",
+ "area": "Immunology and inflammation",
+ "definition": "Difficult-to-treat rheumatoid arthritis (D2T RA) is active rheumatoid arthritis that persists after failure of two or more advanced therapies (biologic or targeted synthetic DMARDs) with different mechanisms. No drug is labelled specifically for it, so patients cycle through TNF, IL-6, CD80/86, CD20 and JAK inhibitors.",
+ "epidemiology": "Rheumatoid arthritis affects about 1% of adults, roughly 1.3 to 1.5 million in the US and about 18 million worldwide (from memory, unverified). Published estimates put D2T RA at roughly 5% to 20% of treated patients depending on definition (from memory, unverified); no source fetched in this session gave a count.",
+ "standardOfCare": "First-line advanced therapy is a TNF inhibitor added to methotrexate. After failure, patients move to another mechanism: a JAK inhibitor (upadacitinib, tofacitinib, baricitinib), an IL-6 blocker (tocilizumab, sarilumab), abatacept or rituximab. JAK labels now require prior TNF-inhibitor failure and carry boxed warnings for serious infection, mortality, malignancy, MACE and thrombosis.",
+ "standardOfCareShort": "JAK inhibitors, IL-6, abatacept, rituximab",
+ "marketSize": "No D2T-specific sales exist. The approved RA advanced-therapy drugs sell in the billions: Rinvoq $8.3B in 2025 (all indications, RA not split), Orencia $3.7B (2025, mostly RA) and Xeljanz $1.09B (2025). Actemra, rituximab, Olumiant and Kevzara are each roughly $0.3B to $2.6B (estimates, unverified).",
+ "unmetNeed": "Response rates fall with each additional failed mechanism, and no drug has a controlled registration dataset in patients who have failed two or more mechanisms. Patients with high ACPA (anti-citrullinated protein antibody) levels may need a different, autoantibody-targeted approach, and JAK boxed warnings limit use in older or cardiovascular-risk patients.",
+ "drugs": [
+  {
+   "drug": "imeroprubart",
+   "brand": "",
+   "company": "Immunovant, Inc.",
+   "ticker": "IMVT",
+   "tracked": true,
+   "trackedTicker": "IMVT",
+   "mechanism": "Blocks the neonatal Fc receptor (FcRn) to lower IgG autoantibodies such as ACPA and immune complexes",
+   "modality": "Monoclonal antibody",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2b randomized-withdrawal trial met its primary endpoint at 600 mg on 9 Nov 2026. The company plans FDA discussions in late 2026 and has not started a second trial; expanded RA development sits outside the current operating plan.",
+   "dosing": "600 mg once weekly for 16 weeks open-label, then 600 mg, 300 mg or placebo for 12 weeks (route not stated in the release; other IMVT-1402 trials use subcutaneous injection, unverified here)",
+   "keyTrial": "NCT06754462, Phase 2b: 170 patients with ACPA-positive D2T RA given open-label 600 mg; 117 ACR20 responders randomized to 600 mg (n=40), 300 mg (n=36) or placebo (n=41) for 12 weeks",
+   "efficacy": "Week 28 ACR20 maintained in 92.5% on 600 mg versus 75.6% on placebo (p=0.0139); 300 mg 75.0% (p=0.94). Exploratory ACR50 80.0% versus 56.1% (nominal p=0.0117); CDAI change -0.3 versus +3.1 (p=0.11) and SDAI +0.1 versus +3.5 (p=0.13) were not significant. Open-label Week 16 ACR20 was 72.7% (n=165).",
+   "safety": "In the randomized period, adverse events occurred in 22.5% on 600 mg, 28.6% on 300 mg and 30.8% on placebo; no serious events, no Grade 3 or higher events and no discontinuations for adverse events. Open-label safety numbers were not disclosed.",
+   "differentiation": "First FcRn blocker with a positive primary endpoint in D2T RA, with no JAK-style boxed warning to date, but the evidence is a short withdrawal design in about 40 patients per arm.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-kmh12vpb7km1.html"
+  },
+  {
+   "drug": "nipocalimab",
+   "brand": "Imaavy",
+   "company": "Johnson & Johnson",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Blocks FcRn to lower IgG and IgG autoantibodies",
+   "modality": "Monoclonal antibody",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2a IRIS-RA missed its primary endpoint (published 2024). No RA Phase 3 found; J&J is advancing it in Sjogren's disease (Phase 3 DAFFODIL). Approved in the US for myasthenia gravis (2025) and warm autoimmune hemolytic anemia (2026), not RA.",
+   "dosing": "15 mg/kg intravenous every 2 weeks (IRIS-RA regimen)",
+   "keyTrial": "IRIS-RA, NCT04991753, Phase 2a: 53 patients with moderate to severe RA and inadequate response or intolerance to anti-TNF, randomized 3:2 to nipocalimab (n=33) or placebo (n=20)",
+   "efficacy": "DAS28-CRP change at Week 12 was -1.03 with nipocalimab versus -0.58 with placebo, not significant. Larger effects appeared in patients with higher baseline ACPA, and ACPA reduction tracked with ACR50 and remission.",
+   "safety": "Three serious adverse events in the trial (burn infection, infusion-related reaction, deep vein thrombosis); the abstract gives no rates. It reduced IgG, ACPA and immune complexes but not CRP.",
+   "differentiation": "The only FcRn blocker with randomized RA data besides imeroprubart, and its miss with intravenous dosing in a broad TNF-failure group shows why ACPA-selected enrollment matters.",
+   "annualSalesUSDm": 0,
+   "salesYear": "No RA sales; myasthenia gravis sales not checked",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38942592"
+  },
+  {
+   "drug": "upadacitinib",
+   "brand": "Rinvoq",
+   "company": "AbbVie",
+   "ticker": "ABBV",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective JAK1 inhibitor",
+   "modality": "Small molecule (oral)",
+   "status": "Approved",
+   "statusDetail": "Approved in the US for RA in 2019; label (revised June 2026) covers adults with inadequate response or intolerance to one or more TNF blockers.",
+   "dosing": "15 mg orally once daily",
+   "keyTrial": "SELECT-BEYOND, Phase 3: 499 patients with inadequate response to biologic DMARDs, 15 mg or 30 mg versus placebo; SELECT-CHOICE, 657 patients versus abatacept",
+   "efficacy": "SELECT-BEYOND Week 12 ACR20 was 65% on 15 mg versus 28% on placebo. In SELECT-CHOICE, DAS28-CRP change was -2.52 versus -2.00 on abatacept (superior) and remission (DAS28-CRP below 2.6) was 30.0% versus 13.3%.",
+   "safety": "Label placebo-controlled RA data: upper respiratory infection 13.5% versus 9.5%, nausea 3.5%, cough 2.2%; serious infections 4.6 versus 2.3 per 100 patient-years. Boxed warning for serious infections, mortality, malignancy, MACE (major adverse cardiovascular events) and thrombosis.",
+   "differentiation": "Strongest head-to-head evidence in biologic-experienced RA (beat abatacept), but the JAK boxed warning limits use in older or high-risk patients.",
+   "annualSalesUSDm": 8304,
+   "salesYear": "2025, all indications",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095"
+  },
+  {
+   "drug": "tofacitinib",
+   "brand": "Xeljanz",
+   "company": "Pfizer",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "JAK inhibitor (JAK1/JAK3)",
+   "modality": "Small molecule (oral)",
+   "status": "Approved",
+   "statusDetail": "Approved in the US for RA in 2012; label (revised Nov 2026) covers inadequate response or intolerance to one or more TNF blockers.",
+   "dosing": "5 mg orally twice daily, or XR 11 mg once daily",
+   "keyTrial": "ORAL Step (label Study RA-V): TNF-inhibitor inadequate responders on methotrexate, 5 mg twice daily (n=133) versus placebo (n=132)",
+   "efficacy": "Month 3 ACR20 was 41% versus 24% on placebo.",
+   "safety": "Label placebo-controlled RA data (0 to 3 months): upper respiratory infection, nasopharyngitis, diarrhea and headache each 4% versus 2% to 3%; serious infections 1.7 versus 0.5 per 100 patient-years (5 and 10 mg pooled). Boxed warning for serious infections, mortality, malignancy, MACE and thrombosis.",
+   "differentiation": "The first JAK inhibitor in RA, now the weakest of the three on TNF-failure efficacy and facing loss of exclusivity.",
+   "annualSalesUSDm": 1087,
+   "salesYear": "2025",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cf74ba2f-afc5-4baa-8594-979c889a5831"
+  },
+  {
+   "drug": "baricitinib",
+   "brand": "Olumiant",
+   "company": "Eli Lilly and Company",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "JAK1/JAK2 inhibitor",
+   "modality": "Small molecule (oral)",
+   "status": "Approved",
+   "statusDetail": "Approved in the US for RA in 2018 (2 mg dose only); label updated Oct 2026 for patients with inadequate response to one or more TNF blockers.",
+   "dosing": "2 mg orally once daily",
+   "keyTrial": "RA-BEACON (label Study RA-4): 527 patients with inadequate response or intolerance to TNF inhibitors on background cDMARDs; 2 mg (n=174) versus placebo (n=176)",
+   "efficacy": "Week 12 ACR20 was 49% on 2 mg versus 27% on placebo (difference 22 points).",
+   "safety": "Label RA data (weeks 0 to 16, 2 mg): upper respiratory infection 16.3% versus 11.7%, nausea 2.7%, herpes zoster 1.0% versus 0.4%; serious infections 3.6 versus 4.2 per 100 patient-years. Boxed warning for serious infections, mortality, malignancy, MACE and thrombosis.",
+   "differentiation": "Lowest efficacy of the US JAK doses against TNF failure, with sales supported mainly by dermatology and alopecia areata rather than RA.",
+   "annualSalesUSDm": 1100,
+   "salesYear": "approx. 2025, all indications (estimate, unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=866e9f35-9035-4581-a4b1-75a621ab55cf"
+  },
+  {
+   "drug": "tocilizumab",
+   "brand": "Actemra",
+   "company": "Roche (Genentech)",
+   "ticker": "RHHBY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "IL-6 receptor antagonist",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "Approved in the US for RA in 2010; label revised Dec 2025. Biosimilars are marketed.",
+   "dosing": "IV 4 to 8 mg/kg every 4 weeks, or subcutaneous 162 mg every 1 to 2 weeks",
+   "keyTrial": "RADIATE (label Study V): 489 TNF-inhibitor inadequate responders on methotrexate, 8 mg/kg (n=170), 4 mg/kg (n=161), placebo (n=158)",
+   "efficacy": "Week 24 ACR20 was 50% on 8 mg/kg and 30% on 4 mg/kg versus 10% on placebo.",
+   "safety": "Label 24-week data: upper respiratory infection 8% versus 6%, hypertension 4%, ALT increase 3% versus 1%; neutrophils below 1000/mm3 in 3.4%; LDL up 20 mg/dL; serious infections 5.3 versus 3.9 per 100 patient-years; adverse-event discontinuation 5% versus 3%. Boxed warning for serious infections.",
+   "differentiation": "Largest placebo-adjusted effect after TNF failure, via a non-JAK mechanism without MACE or thrombosis boxed warnings.",
+   "annualSalesUSDm": 2600,
+   "salesYear": "approx. 2024, all indications (estimate, unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e5365ff-cb2a-4b16-b2c7-e35c6bf2de13"
+  },
+  {
+   "drug": "sarilumab",
+   "brand": "Kevzara",
+   "company": "Sanofi (with Regeneron royalty history)",
+   "ticker": "SNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "IL-6 receptor antagonist",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "Approved in the US for RA in 2017; label updated Feb 2026; indicated after inadequate response or intolerance to one or more DMARDs.",
+   "dosing": "200 mg subcutaneously every 2 weeks",
+   "keyTrial": "TARGET (label Study 2, NCT01146652): TNF-inhibitor inadequate responders on DMARDs, 200 mg versus placebo (n about 546, unverified)",
+   "efficacy": "Week 12 ACR20 was 62.5% on 200 mg versus 37.6% on placebo per the label text I fetched (weighted difference 25.3 points).",
+   "safety": "Label RA data: neutropenia 10% versus 0.2%, ALT increase 5% versus 2%, injection-site erythema 4%; serious infections 3.8 versus 2.5 per 100 patient-years; adverse-event discontinuation 8% on 200 mg versus 3% on placebo. Boxed warning for serious infections.",
+   "differentiation": "Subcutaneous IL-6 option with a fixed dose, but more neutropenia-related discontinuations than other IL-6 comparators.",
+   "annualSalesUSDm": 350,
+   "salesYear": "approx. 2024 (estimate, unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=827bc01c-d379-4266-a18c-c7f904b76af3"
+  },
+  {
+   "drug": "abatacept",
+   "brand": "Orencia",
+   "company": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "CD80/CD86 co-stimulation blocker (CTLA-4-Ig)",
+   "modality": "Fusion protein",
+   "status": "Approved",
+   "statusDetail": "Approved in the US for RA in 2005; label revised Nov 2025.",
+   "dosing": "IV weight-based (500 to 1,000 mg) at weeks 0, 2, 4 then every 4 weeks, or 125 mg subcutaneously weekly",
+   "keyTrial": "ATTAIN (label Study IV): TNF-inhibitor inadequate responders on DMARDs, abatacept (n=256) versus placebo (n=133)",
+   "efficacy": "Month 6 ACR20 was 50% versus 20% on placebo (p<0.001).",
+   "safety": "Label IV RA data: headache 18% versus 13%, nasopharyngitis 12% versus 9%, hypertension 7% versus 4%; serious infections 3% versus 1.9%; hypersensitivity and anaphylaxis reported. No boxed warning.",
+   "differentiation": "The only approved option here without a boxed warning, with the safest long-term profile in older patients, and the lowest safety bar for new entrants to beat.",
+   "annualSalesUSDm": 3705,
+   "salesYear": "2025",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb"
+  },
+  {
+   "drug": "rituximab",
+   "brand": "Rituxan (biosimilars Truxima, Ruxience, Riabni)",
+   "company": "Roche (Genentech)",
+   "ticker": "RHHBY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-CD20 B-cell depleting antibody",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "Approved in the US for RA after TNF-inhibitor failure in 2006; label updated Jan 2025. Biosimilars are marketed.",
+   "dosing": "Two 1,000 mg IV infusions 2 weeks apart, repeated no sooner than every 16 to 24 weeks, with methotrexate",
+   "keyTrial": "REFLEX (label Study 1): TNF-inhibitor inadequate responders on methotrexate, rituximab (n=298) versus placebo (n=201)",
+   "efficacy": "Week 24 ACR20 was 51% versus 18% on placebo (difference 33 points).",
+   "safety": "Label RA data: infusion reactions 32% versus 23% on the first infusion; upper respiratory infection 7% versus 6%; serious infections 4.31 per 100 patient-years (all exposure). Boxed warning for fatal infusion reactions, severe mucocutaneous reactions, hepatitis B reactivation and PML (progressive multifocal leukoencephalopathy).",
+   "differentiation": "Twice-yearly infusions and a B-cell mechanism that works best in seropositive patients, the closest mechanistic neighbour to autoantibody-lowering FcRn blockade.",
+   "annualSalesUSDm": 2000,
+   "salesYear": "approx. 2024, all indications and brands (estimate, unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b172773b-3905-4a1c-ad95-bab4b6126563"
+  },
+  {
+   "drug": "CLN-978",
+   "brand": "",
+   "company": "Cullinan Therapeutics",
+   "ticker": "CGEM",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "CD19 x CD3 T-cell engager that depletes B cells",
+   "modality": "Bispecific antibody (subcutaneous)",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1 in treatment-refractory RA is recruiting; Cullinan plans to report data in lupus, RA and Sjogren's disease in December 2026.",
+   "dosing": "Subcutaneous, dose-escalation then dose-evaluation parts (schedule not disclosed in the registry record)",
+   "keyTrial": "NCT06994143, Phase 1: about 37 adults with RA and inadequate response to at least two targeted therapies with different mechanisms; open-label, 48-week safety primary endpoint",
+   "efficacy": "No RA efficacy data disclosed yet.",
+   "safety": "No RA safety data disclosed yet; cytokine release syndrome is the main class risk for CD19 T-cell engagers and CAR-T.",
+   "differentiation": "Targets the same refractory population with deep B-cell depletion and a potential drug-free remission, an approach no approved RA drug offers.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06994143"
+  },
+  {
+   "drug": "peresolimab",
+   "brand": "",
+   "company": "Eli Lilly and Company",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PD-1 receptor agonist antibody that dampens autoreactive T cells",
+   "modality": "Monoclonal antibody",
+   "status": "Discontinued",
+   "statusDetail": "Phase 2b RA trial terminated for an unfavourable benefit-risk profile at interim analysis (primary completion Nov 2023).",
+   "dosing": "100 to 1000 mg subcutaneously every 4 weeks (Phase 2b arms)",
+   "keyTrial": "NCT05516758, Phase 2b: 491 patients with moderate to severe RA and inadequate response to at least one DMARD, three dose arms versus placebo",
+   "efficacy": "Week 12 ACR20 was 51.8% (1000 mg), 51.1% (400 mg), 44.1% (100 mg) versus 39.3% placebo, a small separation.",
+   "safety": "Registry record states an unfavourable benefit-risk profile at interim analysis; specific adverse-event rates were not retrieved.",
+   "differentiation": "A novel non-immunosuppressive mechanism that failed in a broader RA population, tempering expectations for new-mechanism entrants.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05516758"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted ACR20 response rate in TNF-inhibitor-inadequate-responder trials (12 to 24 weeks)",
+   "unit": "percentage points",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial, not head-to-head. Timepoints differ (12 weeks for JAK and sarilumab, 24 weeks for tocilizumab and rituximab, 6 months for abatacept), patients had failed one TNF inhibitor rather than two or more mechanisms, and background cDMARDs were used. Imeroprubart is left out because its randomized-withdrawal design in open-label responders has no like-for-like comparison. Nipocalimab, added by the Phase 2 sweep, is a 53-patient Phase 2a result whose primary endpoint was not significant.",
+   "values": [
+    {
+     "drug": "tocilizumab",
+     "value": 40,
+     "note": "RADIATE, 8 mg/kg IV, Week 24: 50% vs 10%"
+    },
+    {
+     "drug": "upadacitinib",
+     "value": 36,
+     "note": "SELECT-BEYOND, 15 mg, Week 12: 65% vs 28%"
+    },
+    {
+     "drug": "rituximab",
+     "value": 33,
+     "note": "REFLEX, 2 x 1000 mg, Week 24: 51% vs 18%"
+    },
+    {
+     "drug": "abatacept",
+     "value": 30,
+     "note": "ATTAIN, Month 6: 50% vs 20%"
+    },
+    {
+     "drug": "sarilumab",
+     "value": 25.3,
+     "note": "TARGET, 200 mg, Week 12: 62.5% vs 37.6% (label weighted difference)"
+    },
+    {
+     "drug": "baricitinib",
+     "value": 22,
+     "note": "RA-BEACON, 2 mg, Week 12: 49% vs 27%"
+    },
+    {
+     "drug": "tofacitinib",
+     "value": 17,
+     "note": "ORAL Step, 5 mg twice daily, Month 3: 41% vs 24%"
+    },
+    {
+     "drug": "nipocalimab",
+     "value": 25.5,
+     "note": "IRIS-RA Phase 2a, 15 mg/kg every 2 weeks, n=33 vs 20 placebo, Week 12 (45.5% vs 20.0%); primary endpoint not significant",
+     "_phase2Sweep": true
+    }
+   ]
+  },
+  {
+   "name": "Serious infections on the active arm during the placebo-controlled period",
+   "unit": "events per 100 patient-years",
+   "higherIsBetter": false,
+   "caveat": "Rates come from different labels, pooled populations and 12 to 24 week windows, with placebo rates of 0.5 to 4.2 per 100 patient-years, so differences are small and unreliable. Imeroprubart had no serious events in a 12-week, 35-patient safety set, which is not comparable. Abatacept (3% of patients) and rituximab (all-exposure rate) are not reported in the same format and are excluded.",
+   "values": [
+    {
+     "drug": "tofacitinib",
+     "value": 1.7,
+     "note": "Label, 0 to 3 months, 5 and 10 mg pooled (placebo 0.5)"
+    },
+    {
+     "drug": "baricitinib",
+     "value": 3.6,
+     "note": "Label, weeks 0 to 16, 2 mg (placebo 4.2)"
+    },
+    {
+     "drug": "sarilumab",
+     "value": 3.8,
+     "note": "Label, pre-rescue, 200 mg (placebo 2.5)"
+    },
+    {
+     "drug": "upadacitinib",
+     "value": 4.6,
+     "note": "Label, to Week 12/14, 15 mg (placebo 2.3)"
+    },
+    {
+     "drug": "tocilizumab",
+     "value": 5.3,
+     "note": "Label, 24 weeks, 8 mg/kg (placebo 3.9)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "IMVT",
+   "assetId": "imvt-1402-d2t-ra",
+   "drug": "imeroprubart",
+   "verdict": "Too early to call",
+   "summary": "The Phase 2b met its primary endpoint at 600 mg (92.5% versus 75.6% maintained ACR20), but it tests maintenance in patients who already responded to open-label drug, so it does not show how many refractory patients respond. The 300 mg arm failed, the CDAI and SDAI secondaries were not significant, and the company has not started a second trial or funded further RA work.",
+   "efficacyVs": "Not comparable cross-trial. The open-label Week 16 ACR20 of 72.7% is single-arm and sits above placebo-adjusted competitor rates, but those come from placebo-controlled induction in TNF-failure patients with much less prior therapy, so no ranking is possible. Nipocalimab, the only other FcRn blocker with RA data, missed in 53 patients.",
+   "safetyVs": "Clean so far (no serious or Grade 3 or higher events, no adverse-event discontinuations in 35 to 40 patients per arm for 12 weeks), and no boxed warning, against JAK boxed warnings for infection, MACE and thrombosis. The sample is too small and short to claim an advantage; open-label safety and IgG-lowering data were not disclosed.",
+   "convenienceVs": "Weekly dosing is more frequent than twice-yearly rituximab or twice-daily tofacitinib but needs no infusion chair if subcutaneous (route not confirmed for this trial). It needs no routine laboratory monitoring beyond what the label eventually requires, unlike JAK and IL-6 drugs (not yet established).",
+   "timingAndCommercial": "Earliest realistic registration is a second, larger trial after FDA input; no Phase 3 has begun and the plan sits outside the current operating plan, with $722.3M cash funding mainly Graves' disease and myasthenia gravis. No RA approval is plausible before 2029 (analyst estimate). It would enter against Rinvoq, Orencia and biosimilar rituximab with no precedent for an ACPA-positive niche label.",
+   "whatWouldChangeView": "A clear FDA agreement on a single registrational trial with funding, IgG and ACPA reduction data linking to response, and open-label safety numbers would move it toward Differentiated. A negative FDA read on the withdrawal design, or positive Cullinan CLN-978 or CAR-T data in the same patients, would move it toward Behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-15",
+   "dateLabel": "December 2026",
+   "company": "Cullinan Therapeutics",
+   "drug": "CLN-978",
+   "event": "Planned first multi-dose data in lupus, RA and Sjogren's disease (company guidance: December).",
+   "whyItMatters": "Early B-cell-depletion data in refractory RA would set the bar for deep, possibly drug-free responses that a chronic FcRn blocker must match."
+  },
+  {
+   "date": "2027-01-01",
+   "dateLabel": "2026 to 2027, date unverified",
+   "company": "Pfizer",
+   "drug": "tofacitinib (Xeljanz)",
+   "event": "Loss of exclusivity flagged by press coverage; date and US generic timing not confirmed.",
+   "whyItMatters": "Generic tofacitinib would pull down the price anchor for oral JAK therapy after TNF failure."
+  },
+  {
+   "date": "2027-10-19",
+   "dateLabel": "Oct 2027 (primary completion)",
+   "company": "Merck",
+   "drug": "MK-8690",
+   "event": "Phase 2 RA study (NCT07895524, 60 patients) primary completion; mechanism and refractory status not retrieved.",
+   "whyItMatters": "A new big-pharma RA mechanism entering Phase 2, signaling competitor interest, though its population is unconfirmed."
+  },
+  {
+   "date": "2027-12-30",
+   "dateLabel": "Dec 2027 (primary completion)",
+   "company": "Cullinan Therapeutics",
+   "drug": "CLN-978",
+   "event": "Phase 1 RA study (NCT06994143) primary completion after 48-week safety follow-up.",
+   "whyItMatters": "Full 48-week safety and durability in patients who failed two or more mechanisms, the exact imeroprubart population."
+  },
+  {
+   "date": "2027-12-30",
+   "dateLabel": "Dec 2027 (primary completion)",
+   "company": "Peking University People's Hospital",
+   "drug": "BCMA-CD19 CAR-T",
+   "event": "Phase 2 study in refractory autoimmune disease (NCT06794008, 50 patients) primary completion.",
+   "whyItMatters": "Controlled Phase 2 CAR-T data could show drug-free remission in refractory autoimmune disease, though the study is not RA-specific and the sponsor is China-based."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Immunovant Q2 FY2027 results and D2T RA data (StockTitan)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-kmh12vpb7km1.html"
+  },
+  {
+   "name": "Immunovant press release index (StockTitan)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/IMVT/"
+  },
+  {
+   "name": "IRIS-RA nipocalimab Phase 2a, RMD Open 2024 (PubMed)",
+   "date": "2024.07.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38942592"
+  },
+  {
+   "name": "Nipocalimab (Wikipedia, orientation only)",
+   "date": "2026.11.25",
+   "url": "https://en.wikipedia.org/wiki/Nipocalimab"
+  },
+  {
+   "name": "J&J nipocalimab Sjogren's update (StockTitan JNJ)",
+   "date": "2026.11.07",
+   "url": "https://www.stocktitan.net/news/JNJ/johnson-johnson-announces-new-phase-2-nipocalimab-study-data-in-goetdufy174b.html"
+  },
+  {
+   "name": "Rinvoq prescribing information (DailyMed, revised June 2026)",
+   "date": "2026.06.30",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095"
+  },
+  {
+   "name": "SELECT-BEYOND, Lancet 2018 (PubMed)",
+   "date": "2018.06.14",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=29908670"
+  },
+  {
+   "name": "SELECT-CHOICE NCT03086343 (ClinicalTrials.gov)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03086343"
+  },
+  {
+   "name": "Xeljanz prescribing information (DailyMed, Nov 2026)",
+   "date": "2026.11.10",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cf74ba2f-afc5-4baa-8594-979c889a5831"
+  },
+  {
+   "name": "Olumiant prescribing information (DailyMed, Oct 2026)",
+   "date": "2026.10.09",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=866e9f35-9035-4581-a4b1-75a621ab55cf"
+  },
+  {
+   "name": "Kevzara prescribing information (DailyMed, Feb 2026)",
+   "date": "2026.02.27",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=827bc01c-d379-4266-a18c-c7f904b76af3"
+  },
+  {
+   "name": "Orencia prescribing information (DailyMed, Nov 2025)",
+   "date": "2025.11.13",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb"
+  },
+  {
+   "name": "Actemra prescribing information (DailyMed, Dec 2025)",
+   "date": "2025.12.16",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e5365ff-cb2a-4b16-b2c7-e35c6bf2de13"
+  },
+  {
+   "name": "Rituxan prescribing information (DailyMed)",
+   "date": "2025.01.06",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b172773b-3905-4a1c-ad95-bab4b6126563"
+  },
+  {
+   "name": "AbbVie Q3 2026 results (Rinvoq nine-month $7.350B)",
+   "date": "2026.10.30",
+   "url": "https://news.abbvie.com/2026-10-30-AbbVie-Reports-Third-Quarter-2026-Financial-Results"
+  },
+  {
+   "name": "AbbVie full-year 2025 results (Rinvoq $8.304B)",
+   "date": "2026.02.04",
+   "url": "https://news.abbvie.com/2026-02-04-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2025-Financial-Results"
+  },
+  {
+   "name": "Bristol Myers Squibb Q4 2025 results (Orencia $3,705M)",
+   "date": "2026.02.05",
+   "url": "https://www.boardroomalpha.com/sec/bmy-8-k-2026-02-05-0000014272-26-000002/a2025q4ex991.htm"
+  },
+  {
+   "name": "Pfizer annual review (Xeljanz $1,087M)",
+   "date": "2026.02.01",
+   "url": "https://annualreview.pfizer.com/"
+  },
+  {
+   "name": "Cullinan CLN-978 RA study NCT06994143 (ClinicalTrials.gov)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06994143"
+  },
+  {
+   "name": "Cullinan press release index (StockTitan CGEM)",
+   "date": "2026.11.10",
+   "url": "https://www.stocktitan.net/news/CGEM/"
+  },
+  {
+   "name": "Peresolimab Phase 2b NCT05516758 (ClinicalTrials.gov)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05516758"
+  },
+  {
+   "name": "ClinicalTrials.gov RA refractory pipeline query",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=rheumatoid+arthritis&query.term=refractory+OR+difficult-to-treat&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04991753, nipocalimab IRIS-RA Phase 2a, posted results (last update 22 Aug 2025)",
+   "date": "2026.11.27",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04991753"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06028438, nipocalimab + certolizumab DAISY, posted results",
+   "date": "2026.11.27",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06028438"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03682705, elsubrutinib / ABBV-599 Phase 2, posted results",
+   "date": "2026.11.27",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03682705"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05198310, KPL-404 (abiprubart) Phase 2 in RA, posted results (basis for the drop; numbers verified)",
+   "date": "2026.11.27",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05198310"
+  },
+  {
+   "name": "Kiniksa Form 10-Q for the quarter ended 30 Sep 2026 (abiprubart: Sjogren's development discontinued, strategic alternatives, supply agreements terminated)",
+   "date": "2026.10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730430/000110465926119186/knsa-20260930x10q.htm"
+  },
+  {
+   "name": "Kiniksa Q3 2026 results press release (8-K Exhibit 99.1; no abiprubart program mentioned)",
+   "date": "2026.10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730430/000173043026000037/knsa-ex99d1.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov search for abiprubart / KPL-404 (3 studies; Sjogren's Phase 2 terminated; no RA Phase 3)",
+   "date": "2026.11.27",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=abiprubart%20OR%20KPL-404&pageSize=30"
+  }
+ ],
+ "researchNotes": "Verified this session: the status, dosing, boxed warnings and pivotal ACR20 numbers for Rinvoq, Xeljanz, Olumiant (2 mg), Kevzara, Orencia, Actemra and rituximab come from current DailyMed labels; SELECT-BEYOND and IRIS-RA from PubMed; SELECT-CHOICE from the ClinicalTrials.gov record; 2025 sales for Rinvoq, Orencia and Xeljanz from company documents. Not verified: sales for Olumiant, Actemra, Kevzara and rituximab (rough estimates from memory, flagged in salesYear); Kevzara TARGET sample size; the D2T epidemiology figures. The Kevzara ACR20 (62.5% vs 37.6%) is the label text as retrieved and higher than the 55.8% vs 33.7% I recall from the publication (unverified); the placebo-adjusted gap of about 25 points is similar either way. Olumiant's metric uses the US-approved 2 mg dose (4 mg gave a larger effect in the publication). Immunovant discrepancy: the company record says an End-of-Phase 2 FDA meeting is planned by end of 2026, but the 9 Nov 2026 release I fetched says only that FDA discussions are planned later in 2026; I treated both as the same event. The ClinicalTrials.gov record for NCT06754462 still shows 120 patients and a primary completion of Sep 2027, which is out of date against the company's 117-patient analysis. Cross-trial caveats: all comparators ran in TNF-inhibitor-failure patients, not in D2T populations after two or more mechanisms, and imeroprubart used an open-label lead-in plus randomized withdrawal, so no like-for-like metric includes it. Left out: olokizumab (not US-filed), TLL-018 (China Phase 3 JAK1/TYK2, Highlightll), several China-sponsored CAR-T and T-cell engager studies, BMS CC-97540 and Amgen blinatumomab (Phase 1 or 2 across autoimmune diseases, RA-specific data not found), Merck MK-8690 and AbbVie ABBV-722 (Phase 2, population and mechanism unconfirmed), Cabaletta rese-cel (no RA program found), and approved biosimilars of tocilizumab and rituximab, which are priced as alternatives to the originals. Nipocalimab sales in myasthenia gravis were not checked, so 0 reflects no RA sales only.",
+ "_verified": false,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [
+   {
+    "drug": "nipocalimab",
+    "metric": "Placebo-adjusted ACR20 response rate in TNF-inhibitor-inadequate-responder trials (12 to 24 weeks)",
+    "value": 25.5,
+    "detail": "IRIS-RA, NCT04991753, Phase 2a, 53 patients randomized 3:2 (nipocalimab n=33, placebo n=20), nipocalimab 15 mg/kg IV every 2 weeks through Week 10 on standard-of-care background therapy. Week 12 ACR20 45.5% vs 20.0% placebo (absolute rates, registry posted results), difference 25.5 points. Population: ACPA and/or RF-positive moderate to severe RA with inadequate response or intolerance to at least one anti-TNF agent (PubMed 38942592). ACR20 was a secondary endpoint with no reported test; the primary endpoint, DAS28-CRP change, was not significant (difference -0.45, p=0.224). The registry's ACR20 rows repeat the primary endpoint's confidence intervals (a reporting artifact); the percentages are as posted. Handling of missing data is not stated. Small trial.",
+    "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04991753"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "nipocalimab + certolizumab (DAISY)",
+    "company": "Johnson & Johnson",
+    "stage": "Phase 2a, completed (NCT06028438, n=103; registry updated 16 Oct 2025)",
+    "why": "Add-on to certolizumab versus certolizumab plus placebo, with no placebo-alone arm: Week 12 ACR20 62.9% vs 63.4%, DAS28-CRP difference -0.06 (p=0.822), so no placebo-adjusted number exists."
+   },
+   {
+    "drug": "elsubrutinib (ABBV-105) alone or with upadacitinib (ABBV-599)",
+    "company": "AbbVie",
+    "stage": "Phase 2, completed (NCT03682705, n=242; registry last updated May 2021)",
+    "why": "Population is bDMARD-inadequate responders or intolerant, 12 weeks, on background csDMARDs, and Week 12 ACR20 is posted (elsubrutinib 60 mg 41.5% n=41, 20 mg 30.8% n=39, 5 mg 34.1% n=41 vs placebo 47.4% n=19, all below placebo; ABBV-599 64.5% n=62), but the arms are tiny and ABBV-599 contains upadacitinib itself. I could not find a page dated within the last year that confirms the program's status (no mention in SEC 10-K or 10-Q filings of the past 12 months), so it is not filed."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "abiprubart (KPL-404)",
+    "why": "Program effectively discontinued: Kiniksa's Q3 2026 10-Q (filed 27 Oct 2026) states development was discontinued in Sjogren's disease in Feb 2025 with strategic alternatives being explored, clinical supply agreements were terminated, and direct spend was about $0.3M in 9M 2026; no RA Phase 3 exists and the Q3 2026 press release lists no abiprubart program (the undated pipeline page showing Phase 2 RA is not reliable). The 40.6-point value itself matches the registry (80.6% n=31 vs 40.0% n=20, 400 mg every 4 weeks, Week 12, secondary endpoint) but is a weak, internally inconsistent signal (ACR50 and ACR70 show no benefit in the same cohort; primary DAS28-CRP not significant). When in doubt, drop."
+   }
+  ],
+  "notes": "Benchmark metric is placebo-adjusted ACR20 in TNF-inhibitor-inadequate-responder trials, with upadacitinib (SELECT-BEYOND, 15 mg, Week 12, 65% vs 28%) at 36 points. Abiprubart (draft addition) was dropped: its registry numbers check out (Week 12 ACR20 80.6% n=31 vs 40.0% n=20 on 400 mg every 4 weeks, 40.6 points, secondary endpoint), but Kiniksa's Q3 2026 10-Q says it discontinued abiprubart in Sjogren's disease in Feb 2025 and is exploring strategic alternatives for the asset, with clinical supply agreements terminated and about $0.3M spent in the first nine months of 2026, so the undated pipeline page showing Phase 2 RA is stale. The signal was also weak (ACR50 difference 2.3 points with odds ratio 0.97 and ACR70 9.7% vs 25.0% in the same cohort, primary DAS28-CRP not significant at that dose, a 25% to 50% placebo range across cohorts, population including JAK-inhibitor failures). Nipocalimab's 25.5-point value is the only same-measure addition, taken from posted registry results, and is below the drug to beat. A draft claim that ACR20 in IRIS-RA was 'not powered' was removed as unsourced. Not covered: non-US programs without registry results and conference-only data."
+ }
+}

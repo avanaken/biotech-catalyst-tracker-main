@@ -1,0 +1,538 @@
+{
+ "ticker": "VOR",
+ "name": "Vor Biopharma Inc. (Vor Bio)",
+ "exchange": "Nasdaq",
+ "hq": "Boston, Massachusetts",
+ "website": "https://www.vorbio.com",
+ "status": "independent",
+ "statusNote": "Independent and listed on Nasdaq. EDGAR shows no merger, tender offer or going-private filing through 25 Nov 2026; the latest 8-K (12 Nov 2026) covers the amended RemeGen license that adds RC298.",
+ "profile": "clinical_stage",
+ "oneLiner": "Vor Bio is a clinical-stage autoimmune company developing telitacicept, a dual BAFF/APRIL inhibitor licensed from RemeGen for all territories outside Greater China, with global Phase 3 trials in generalized myasthenia gravis (gMG) and Sjogren's disease.",
+ "whyOnList": "The global Phase 3 UPSTREAM MG trial (191 patients, enrollment complete 8 Sep 2026) reads out in the first half of 2027 and decides whether telitacicept, approved in China for five indications, gets a US filing. The China Phase 3 showed a 4.83-point placebo-adjusted gain on the Myasthenia Gravis Activities of Daily Living scale (MG-ADL), two to three times the 1.6 to 2.3 points on recent gMG labels, so a global result near 3 points or better would reprice the stock and a miss would leave little beyond about $4.80 of cash per diluted share. A Biologics License Application (BLA) and FDA acceptance could follow inside the 18-month window.",
+ "therapeuticAreas": [
+  "Myasthenia gravis",
+  "Sjogren's disease",
+  "B-cell autoimmune disease"
+ ],
+ "market": {
+  "price": 20.39,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1252.6,
+  "sharesBasicM": 61.434,
+  "sharesDilutedM": 100.3,
+  "sharesNote": "Basic: 61,434,344 common shares at 26 Oct 2026 (10-Q cover; 61,429,555 at 30 Sep 2026 per the 30 Oct 2026 prospectus supplement). Diluted (100.3M) adds 31,172,260 warrants with a $0.002 exercise price and no expiry (June 2025 private placement and RemeGen warrant); 2,300,000 pre-funded warrants ($0.0001) issued to RemeGen on 11 Nov 2026 for RC298; about 3.73M net shares by the treasury method from 7,669,746 options at a $10.50 weighted average plus 59,250 at $18.06; 398,066 restricted stock units and 604,285 performance stock units; and about 0.62M net shares from 3,491,953 warrants struck at $16.76 (expire 30 Dec 2031). Diluted market value at $20.39 is about $2.05B, 63% above the basic market cap. Cash is the 30 Sep 2026 balance; no financing has closed since, and the $10M RC298 upfront paid in Nov 2026 is not deducted. A $150M at-the-market program (William Blair, RBC) opened on 30 Oct 2026; no sales under it are disclosed, and any would add shares and cash.",
+  "cashUSDm": 481.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings or convertible notes. Operating lease liabilities are $2.8M. The $594.7M warrant liability is a non-cash fair-value item for the $0.002 warrants, which are counted in diluted shares, not debt.",
+  "quarterlyOpexUSDm": 58.4,
+  "runwayGuidance": "Cash, cash equivalents and marketable securities of $481.6M are projected to fund operations into early 2029 (Q3 2026 release, 30 Oct 2026; reaffirmed 12 Nov 2026).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 38.97,
+  "analystRatingSummary": "10 analysts: 8 Strong Buy, 1 Buy, 1 Hold; mean target $38.97, median $40, range $27 to $50, per stockanalysis.com, updated 18 Nov 2026 (Finviz shows 16 analysts, 14 Buy and 2 Hold, mean $39.00)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. RC298 (long-acting BAFF/APRIL fusion protein, IND-enabling) and unfunded telitacicept indications outside Greater China (IgA nephropathy, lupus and others) are not modelled.",
+ "thesis": {
+  "bull": [
+   "UPSTREAM MG reproduces at least 3 of the 4.83 placebo-adjusted MG-ADL points from the China Phase 3, which would be the largest gain on any gMG label, with weekly self-injection.",
+   "The FDA accepts one 191-patient global trial plus the 114-patient China Phase 3 and China post-marketing safety as a filing package, allowing a BLA around the end of 2027 and approval around the end of 2028.",
+   "Sjogren's disease adds a second market: the China Phase 3 showed a 3.8-point placebo-adjusted ESSDAI gain at 160 mg against 1.4 to 1.8 points for dazodalibep in its global Phase 3, and efgartigimod's Phase 3 stop in Oct 2026 removes one competitor.",
+   "Cash of $481.6M funds operations into early 2029, past the gMG readout and a possible BLA.",
+   "Two-year TELIGAN kidney data (eGFR slope -0.6 versus -5.7 mL/min/1.73 m2 per year) and RC298 leave room for added indications or a partnership after the gMG readout."
+  ],
+  "bear": [
+   "China data may not carry over: the China gMG placebo arm improved 0.91 MG-ADL points against 2.2 to 2.6 in recent global trials, which would narrow the treatment gap. No controlled telitacicept data exist outside China in any indication.",
+   "gMG is crowded: nine targeted drugs carry the indication, including Klygefa and Livsayis since Nov 2026, and Vyvgart Hytrulo now covers all adult gMG.",
+   "Dilution: 33.5M penny and pre-funded warrants lift diluted shares to about 100M, and RemeGen is owed high single-digit to mid-teen royalties plus up to $330M regulatory and $3.775B sales milestones.",
+   "The FDA must inspect RemeGen's Chinese manufacturing and may ask for more non-Chinese safety exposure or a second trial.",
+   "Sjogren's reads out around 2029 behind ianalumab and dazodalibep, argenx has already filed Vyvgart for ocular myasthenia gravis, and Vor has no global IgA nephropathy program."
+  ],
+  "keyDebate": "Will UPSTREAM MG reproduce enough of the China Phase 3 effect (4.83 MG-ADL points over placebo) to make telitacicept a differentiated gMG drug, or does the result shrink to an undifferentiated 1.5 to 2.5 points in a global population?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Topline 24-week results from the global Phase 3 UPSTREAM MG trial of telitacicept in generalized myasthenia gravis (n=191)",
+   "assetId": "telitacicept-generalized-myasthenia-gravis",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "MG-ADL primary endpoint met at week 24 (the 70% refers to this). A placebo-adjusted gain of 3 points or more, against 1.6 to 2.3 on recent labels and 4.83 in China, with supportive QMG and no serious infection signal, would mark clear differentiation.",
+   "sourceUrl": "https://www.stocktitan.net/news/VOR/vor-bio-reports-third-quarter-2026-financial-results-and-provides-3zwr6d7y19iu.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "First patient dosed in the global Phase 3 UPSTREAM oMG trial of telitacicept in ocular myasthenia gravis",
+   "assetId": "telitacicept-ocular-myasthenia-gravis",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Trial starts on time with a disclosed design, size and an endpoint agreed with the FDA.",
+   "sourceUrl": "https://www.stocktitan.net/news/VOR/vor-completes-enrollment-of-global-phase-3-upstream-mg-trial-and-srhf9a0t9apb.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "RemeGen submits a China investigational new drug application (IND) for RC298, the long-acting BAFF/APRIL inhibitor added to Vor's license",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "IND filed in China on schedule so RemeGen can start Phase 1.",
+   "sourceUrl": "https://www.stocktitan.net/news/VOR/vor-bio-expands-strategic-partnership-with-reme-gen-adding-next-baz7mxsvdipb.html"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (inferred from ClinicalTrials.gov primary completion of 31 Dec 2026)",
+   "certainty": "estimated",
+   "event": "RemeGen China Phase 3 readout of telitacicept in ocular myasthenia gravis (NCT07249632, n=120)",
+   "assetId": "telitacicept-ocular-myasthenia-gravis",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Significant improvement in the MGII ocular score at week 24 versus placebo, the first controlled telitacicept evidence in ocular disease.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07249632"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (inferred; medical meeting)",
+   "certainty": "estimated",
+   "event": "Full UPSTREAM MG dataset presented at a medical meeting, including secondary endpoints, subgroups and early open-label extension data",
+   "assetId": "telitacicept-generalized-myasthenia-gravis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Consistent benefit across AChR and MuSK subgroups and regions, minimal symptom expression rates near the China trial's 23.7% at week 24, and infection rates similar to placebo.",
+   "sourceUrl": "https://quartr.com/events/vor-biopharma-inc-vor-citigroup-s-biopharma-back-to-school-summit-2026_FeUNBVik"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027 to Q1 2028 (inferred; no company guidance)",
+   "certainty": "estimated",
+   "event": "BLA submission to the FDA for telitacicept in generalized myasthenia gravis",
+   "assetId": "telitacicept-generalized-myasthenia-gravis",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "BLA filed within about nine months of topline, built on UPSTREAM MG plus the China Phase 3, with no FDA request for another trial.",
+   "sourceUrl": "https://quartr.com/events/vor-biopharma-inc-vor-citigroup-s-biopharma-back-to-school-summit-2026_FeUNBVik"
+  },
+  {
+   "date": "2028-02-28",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q1 to Q2 2028 (inferred)",
+   "certainty": "estimated",
+   "event": "FDA acceptance of the gMG BLA and assignment of a decision date",
+   "assetId": "telitacicept-generalized-myasthenia-gravis",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "BLA accepted for filing with a decision date around the end of 2028 and no planned advisory committee.",
+   "sourceUrl": "https://quartr.com/events/vor-biopharma-inc-vor-citigroup-s-biopharma-back-to-school-summit-2026_FeUNBVik"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Around Q1 2028 (inferred from a Dec 2028 primary completion and a week-48 endpoint)",
+   "certainty": "estimated",
+   "event": "Enrollment completion in the global Phase 3 UPSTREAM SjD trial of telitacicept in primary Sjogren's disease (target n=250)",
+   "assetId": "telitacicept-sjogrens-disease",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "All 250 patients randomized by early 2028, keeping the week-48 topline on track for about the start of 2029.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07404865"
+  }
+ ],
+ "assets": [
+  {
+   "id": "telitacicept-generalized-myasthenia-gravis",
+   "drug": "telitacicept",
+   "brand": "Tai'ai (China, RemeGen); none in the US",
+   "codes": "RC18, RC18-L",
+   "indication": "Generalized myasthenia gravis (gMG) in adults positive for acetylcholine receptor (AChR) or muscle-specific kinase (MuSK) antibodies",
+   "modality": "protein or enzyme",
+   "target": "BAFF (BLyS) and APRIL",
+   "mechanism": "A TACI-Fc fusion protein that binds and neutralizes the B-cell survival cytokines BAFF and APRIL, reducing autoreactive B cells, plasma cells and autoantibodies.",
+   "stage": "Phase 3",
+   "stageDetail": "Global Phase 3 UPSTREAM MG (NCT06456580) completed enrollment on 8 Sep 2026 with 191 patients; topline 24-week data are guided for the first half of 2027. China's National Medical Products Administration (NMPA) approved telitacicept for AChR-positive gMG in May 2025.",
+   "designations": "FDA orphan drug and Fast Track designations for myasthenia gravis, per Myasthenia Gravis News (16 Apr 2025); not confirmed on an FDA or company page this session. Approved in China (May 2025).",
+   "rights": "Vor holds exclusive development and commercial rights outside Greater China under a June 2025 license (amended and restated 11 Nov 2026) and bears all costs there. RemeGen keeps mainland China, Hong Kong, Macau and Taiwan. Vor has a non-exclusive manufacturing license for its territory.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned rare or specialty drug at 65% operating margin, minus RemeGen's tiered royalty of high single digits to mid-teens (about 12% average assumed), minus about 3% for sales milestones (up to $3.775B across licensed products) = about 50% of ex-Greater China sales. China sales belong to RemeGen and are excluded from peak sales. RemeGen also takes a single-digit share of proceeds if Vor sublicenses before a specified development event.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Own estimate; no published consensus found. US: about 90,000 gMG patients (figure not found in pages opened this session), about 75,000 antibody positive, about 45% on targeted biologics by the early 2030s. Differentiated case (placebo-adjusted MG-ADL gain of 3 points or more): 18% share, about 6,000 patients x $220,000 net = $1.3B US, about $2.0B with Europe and Japan. Undifferentiated case (about 2 points, tenth entrant): about 5% share, about $0.6B worldwide. Weighted 60/40 given approval = about $1.5B.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.2,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "12 years of US biologic reference product exclusivity from an assumed first FDA approval around the end of 2028 or early 2029. US patent expiries are unverified.",
+   "remainingDevCostUSDm": 240,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 58,
+   "posBaseRatePct": 55,
+   "posRationale": "Start from the 50 to 58% Phase 3 base rate. Raise for a positive placebo-controlled China Phase 3 on the same endpoint and duration (MG-ADL -5.74 versus -0.91, p<0.001, n=114) and a 191-patient global trial that keeps high power even if the effect halves. Lower for China-only controlled evidence, a placebo response far below the 2.2 to 2.6 points in recent global trials, injection-site reactions that could unblind a patient-reported endpoint, and the failed Phase 2 of BAFF-only belimumab (p=0.256). That gives 70% for a positive readout; approval is cut to 58% for reliance on one global trial plus Chinese data and for FDA inspection of RemeGen's manufacturing.",
+   "keyTrial": "UPSTREAM MG (NCT06456580): global Phase 3, n=191, randomized, double-blind, weekly subcutaneous telitacicept versus placebo for 24 weeks, then a 48-week open-label extension; adults with AChR or MuSK antibodies, MG-ADL 6 or higher and QMG 8 or higher; 15 countries including the US, China, Japan and EU states; primary endpoint MG-ADL change at week 24. Dose and randomization ratio are not disclosed (China Phase 3 used 240 mg weekly).",
+   "efficacy": "China Phase 3 (n=114, 240 mg weekly, week 24): MG-ADL change -5.74 versus -0.91 for placebo (difference 4.83, p<0.001, primary endpoint); Quantitative Myasthenia Gravis (QMG) score -8.66 versus -2.27 (p<0.001); 98.1% versus 12.0% improved by 3 or more MG-ADL points and 87.0% versus 16.0% by 5 or more QMG points. At week 48, continuously treated patients were at -7.5 MG-ADL and -9.8 QMG; 23.7% reached minimal symptom expression by week 24 and about 42% at some point over 48 weeks.",
+   "safety": "China Phase 3: adverse events 86.0% versus 82.5% for placebo, infections 45.6% versus 59.6%, serious adverse events 7.0% versus 10.5%; no new signals through 48 weeks. Other indications: in the 318-patient TELIGAN IgA nephropathy trial over two years, serious adverse events were 8.2% versus 18.2%, serious infections 1.9% versus 4.4% and injection-site reactions 56.0% versus 18.9%; the China lupus Phase 3 showed reduced IgG in 15.6% versus 1.2% and upper respiratory infection in 31.7% versus 19.0%. No clinical holds found.",
+   "evidenceGaps": "No controlled data in non-Chinese patients in any indication; the legacy global lupus trial was terminated at 91 patients without reported results. UPSTREAM MG dose, randomization ratio and powering are not disclosed. FDA views on the filing package and the safety database are not public. The China gMG Phase 3 has no full journal publication on PubMed.",
+   "nextCatalyst": "UPSTREAM MG topline 24-week results, H1 2027 (ClinicalTrials.gov primary completion March 2027).",
+   "competition": "Nine targeted drugs carry a gMG indication: the FcRn blockers Vyvgart and Vyvgart Hytrulo (all adult gMG since a May 2026 label revision), Rystiggo and Imaavy; the complement inhibitors Soliris, Ultomiris, Zilbrysq and Klygefa (approved Nov 2026); the complement siRNA Livsayis (approved Nov 2026); and the CD19 antibody Uplizna. Label MG-ADL gains over placebo run from 1.6 (Klygefa) to 2.3 points (Livsayis), so telitacicept needs about 3 points or more to stand out; weekly self-injection is convenient but not unique.",
+   "categoryName": "Generalized myasthenia gravis",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Vyvgart and Vyvgart Hytrulo efgartigimod (argenx), Rystiggo rozanolixizumab (UCB), Imaavy nipocalimab (Johnson & Johnson), Ultomiris ravulizumab and Soliris eculizumab (AstraZeneca), Zilbrysq zilucoplan (UCB), Uplizna inebilizumab (Amgen), Klygefa gefurulimab (AstraZeneca), Livsayis cemdisiran (Regeneron), IMVT-1402 (Immunovant, Phase 3), iptacopan (Novartis, Phase 3)",
+   "risks": [
+    "Global trial shows a much smaller effect than the China Phase 3 because of higher placebo response and different background therapy",
+    "FDA asks for more non-Chinese safety exposure, a second trial, or finds problems at RemeGen's manufacturing site",
+    "Nine approved targeted therapies limit share and price for a 2029 entrant",
+    "Royalties and milestones owed to RemeGen cut margins"
+   ],
+   "sources": [
+    {
+     "name": "Vor Bio Q3 2026 results press release",
+     "date": "2026.10.30",
+     "url": "https://www.stocktitan.net/news/VOR/vor-bio-reports-third-quarter-2026-financial-results-and-provides-3zwr6d7y19iu.html"
+    },
+    {
+     "name": "Vor completes enrollment of UPSTREAM MG and adds ocular MG",
+     "date": "2026.09.08",
+     "url": "https://www.stocktitan.net/news/VOR/vor-completes-enrollment-of-global-phase-3-upstream-mg-trial-and-srhf9a0t9apb.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06456580 (UPSTREAM MG), last update posted",
+     "date": "2026.10.15",
+     "url": "https://clinicaltrials.gov/study/NCT06456580"
+    },
+    {
+     "name": "NeurologyLive: telitacicept 48-week analysis, with China Phase 3 efficacy and safety rates",
+     "date": "2026.10.14",
+     "url": "https://www.neurologylive.com/view/telitacicept-shows-deepening-durable-response-myasthenia-gravis"
+    },
+    {
+     "name": "NeurologyLive: China Phase 3 gMG results at AAN 2025",
+     "date": "2025.04.15",
+     "url": "https://www.neurologylive.com/view/investigational-telitacicept-significantly-improves-myasthenia-gravis-outcomes-phase-3-study"
+    },
+    {
+     "name": "Myasthenia Gravis News: China Phase 3 results and FDA designations",
+     "date": "2025.04.16",
+     "url": "https://myastheniagravisnews.com/news/telitacicept-found-reduce-gmg-severity-phase-3-trial-china/"
+    },
+    {
+     "name": "Telitacicept minimal symptom expression through 48 weeks (China Phase 3 post hoc)",
+     "date": "2026.09.29",
+     "url": "https://www.stocktitan.net/news/VOR/telitacicept-demonstrates-deep-and-durable-minimal-symptom-7ixlx10ywwle.html"
+    },
+    {
+     "name": "Telitacicept 48-week China Phase 3 gMG data",
+     "date": "2025.10.29",
+     "url": "https://www.stocktitan.net/news/VOR/telitacicept-demonstrates-sustained-efficacy-and-favorable-safety-ltep3fk9cr16.html"
+    },
+    {
+     "name": "Vor Bio 10-Q for Q3 2026, significant agreements note (RemeGen license terms)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1817229/000119312526439905/R19.htm"
+    },
+    {
+     "name": "DailyMed: Livsayis (cemdisiran) label, MG-ADL difference -2.3",
+     "date": "2026.11.18",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=122beaf9-5add-45ae-9a2e-457af1a7dddf"
+    },
+    {
+     "name": "DailyMed: Uplizna (inebilizumab) label with gMG indication, MG-ADL difference -1.9",
+     "date": "2026.09.21",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=834db232-afb0-4dcf-93e0-009ce8245c20"
+    },
+    {
+     "name": "DailyMed: Vyvgart Hytrulo label, revised May 2026 (adult gMG)",
+     "date": "2026.11.17",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7104d9e5-9910-47f5-9a93-741ac50f43b6"
+    },
+    {
+     "name": "AJMC: FDA approves weekly gefurulimab (Klygefa) for gMG, MG-ADL difference -1.6",
+     "date": "2026.11.16",
+     "url": "https://www.ajmc.com/view/fda-approves-weekly-gefurulimab-for-generalized-myasthenia-gravis"
+    },
+    {
+     "name": "PubMed 29661905: belimumab Phase 2 in gMG (Neurology 2018)",
+     "date": "2018.04.17",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=29661905"
+    },
+    {
+     "name": "PubMed: NEJM telitacicept lupus Phase 3 (41092329) and TELIGAN interim (42127391)",
+     "date": "2026.05.14",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42127391,41092329,40953977"
+    },
+    {
+     "name": "Two-year TELIGAN IgA nephropathy data (safety rates)",
+     "date": "2026.10.22",
+     "url": "https://www.stocktitan.net/news/VOR/telitacicept-demonstrates-durable-preservation-of-kidney-function-bbfw97z5l39m.html"
+    }
+   ]
+  },
+  {
+   "id": "telitacicept-sjogrens-disease",
+   "drug": "telitacicept",
+   "brand": "Tai'ai (China, RemeGen); none in the US",
+   "codes": "RC18, RC18-L",
+   "indication": "Active primary Sjogren's disease (anti-SSA positive, ESSDAI 5 or higher)",
+   "modality": "protein or enzyme",
+   "target": "BAFF (BLyS) and APRIL",
+   "mechanism": "A TACI-Fc fusion protein that neutralizes BAFF and APRIL, lowering the B-cell hyperactivity and autoantibody production that drive systemic Sjogren's disease.",
+   "stage": "Phase 3",
+   "stageDetail": "Global Phase 3 UPSTREAM SjD (NCT07404865) dosed its first patient in March 2026 and is recruiting toward 250 patients; ClinicalTrials.gov lists primary completion in December 2028. China's NMPA approved the indication for adults on 8 Jun 2026.",
+   "designations": "None found for the US. Approved in China (June 2026).",
+   "rights": "Vor holds exclusive rights outside Greater China; RemeGen keeps Greater China.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Wholly owned specialty rheumatology drug needing a larger salesforce at about 57% operating margin, minus about 12% average royalty to RemeGen, minus about 3% for sales milestones = about 42%.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Own estimate; no published consensus found. US: about 290,000 diagnosed patients (figure not found in pages opened this session), about a third with moderate to severe systemic disease = about 97,000; about 27% on targeted biologics at peak (my assumption) = about 26,000; 15% share as third or fourth entrant with weekly dosing = about 3,900 patients x about $110,000 net = about $0.45B; ex-US adds about $0.25B. Price is uncertain because the same molecule would carry rare-disease pricing in gMG.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.6,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "12 years of US biologic exclusivity runs from the first approval of the molecule, assumed around the end of 2028 or early 2029 in gMG, so a 2030 Sjogren's launch gets about 10 years. Patents unverified.",
+   "remainingDevCostUSDm": 260,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 58,
+   "posApprovalPct": 43,
+   "posBaseRatePct": 55,
+   "posRationale": "Start from the 50 to 58% Phase 3 base rate. Raise for a positive 381-patient China Phase 3 on ESSDAI with dose response (160 mg -4.4, 80 mg -3.0, placebo -0.6 at week 24; p<0.0001 for 160 mg) and BAFF-pathway support from ianalumab's two positive Phase 3 trials. Lower because global trials show large placebo responses (dazodalibep placebo -3.8 at week 48) and gains over placebo of only 1.4 to 1.8 points, which a 250-patient trial is thinly powered to detect; the primary endpoint moves to week 48; and efgartigimod's Phase 3 stopped for futility in Oct 2026. That gives 58% for a positive readout and 43% for approval after a cut for a possible FDA request for a second global trial.",
+   "keyTrial": "UPSTREAM SjD (NCT07404865): global Phase 3, about 250 adults, randomized, double-blind, two arms, weekly subcutaneous telitacicept versus placebo; primary endpoint change in the EULAR Sjogren's Syndrome Disease Activity Index (ESSDAI) at week 48; 49 sites so far in the US and Georgia. Dose and randomization ratio are not disclosed.",
+   "efficacy": "China Phase 3 (n=381, 48 weeks): ESSDAI change at week 24 was -4.4 at 160 mg and -3.0 at 80 mg versus -0.6 for placebo (p<0.0001 for 160 mg; both doses significant); at week 48, -4.6 and -3.2 versus -0.4. ESSDAI response of 3 or more points at week 24: 71.8% versus 19.3%. Patient-reported ESSPRI change at week 24: -1.88 versus -0.36. China Phase 2 (n=42): 160 mg beat placebo by 4.3 points (p=0.002); 240 mg did not reach significance (p=0.056).",
+   "safety": "China Phase 3: safety described as comparable to placebo, most adverse events mild to moderate, no new signals; event rates and discontinuations were not disclosed. Phase 2: no serious adverse events on telitacicept. Class effects seen in other trials include lower immunoglobulins and injection-site reactions.",
+   "evidenceGaps": "No data outside China, where the placebo arm barely moved. Dose and randomization ratio of the global trial are undisclosed. It is unclear whether the FDA will accept one global trial plus the China Phase 3. The company has not guided readout timing. The China Phase 3 has no full journal publication on PubMed.",
+   "nextCatalyst": "Enrollment completion around Q1 2028 (inferred); topline after the December 2028 primary completion date, outside the 18-month window.",
+   "competition": "No disease-modifying drug carries an FDA label for Sjogren's (no ianalumab label on DailyMed as of 25 Nov 2026). Novartis's ianalumab (BAFF receptor antibody) met its primary endpoint in two Phase 3 trials, holds FDA Breakthrough designation and was due for filing from early 2026; Amgen's dazodalibep reported a positive Phase 3 in Nov 2026 (ESSDAI -5.6 versus -3.8 for placebo at week 48); Bristol Myers Squibb's deucravacitinib has a 774-patient Phase 3 completing. argenx stopped efgartigimod's Phase 3 for futility on 8 Oct 2026. Telitacicept's China effect is larger on paper, but it would launch two to four years behind the leaders.",
+   "categoryName": "Sjogren's disease: systemic disease-modifying biologics",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "ianalumab (Novartis), dazodalibep (Amgen), nipocalimab (Johnson & Johnson), deucravacitinib (Bristol Myers Squibb), IBI355 (Innovent, Phase 2)",
+   "risks": [
+    "Higher placebo response in a global population erodes the ESSDAI difference",
+    "Third or fourth to market behind ianalumab and dazodalibep, with weekly dosing",
+    "FDA may require a second global Phase 3",
+    "Pricing conflict between a rare-disease price in gMG and a rheumatology price in Sjogren's"
+   ],
+   "sources": [
+    {
+     "name": "Vor Bio doses first patient in UPSTREAM SjD",
+     "date": "2026.03.30",
+     "url": "https://www.stocktitan.net/news/VOR/vor-bio-doses-first-patient-in-global-phase-3-upstream-sj-d-5kcxjnq6qaex.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07404865 (UPSTREAM SjD), last update posted",
+     "date": "2026.10.19",
+     "url": "https://clinicaltrials.gov/study/NCT07404865"
+    },
+    {
+     "name": "China Phase 3 Sjogren's results (ACR Convergence 2025)",
+     "date": "2025.10.14",
+     "url": "https://www.stocktitan.net/news/VOR/telitacicept-demonstrates-clinically-meaningful-and-statistically-rhk3fvxmzkrr.html"
+    },
+    {
+     "name": "Telitacicept receives NMPA approval for Sjogren's disease in China",
+     "date": "2026.06.08",
+     "url": "https://www.stocktitan.net/news/VOR/telitacicept-receives-nmpa-approval-for-the-treatment-of-sjogren-s-f1im0h3jus1z.html"
+    },
+    {
+     "name": "PubMed 37399108: telitacicept Phase 2 in primary Sjogren's syndrome (Rheumatology)",
+     "date": "2023.07.03",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=43018905,38726639,37399108"
+    },
+    {
+     "name": "AJMC: dazodalibep shows Phase 3 benefit in Sjogren disease",
+     "date": "2026.11.18",
+     "url": "https://www.ajmc.com/view/dazodalibep-shows-phase-3-benefit-in-sj-gren-disease"
+    },
+    {
+     "name": "Novartis: ianalumab receives FDA Breakthrough Therapy designation",
+     "date": "2026.01.16",
+     "url": "https://www.novartis.com/news/media-releases/novartis-ianalumab-receives-fda-breakthrough-therapy-designation-sjogrens-disease"
+    },
+    {
+     "name": "argenx: Phase 3 UNITY study of efgartigimod in Sjogren's discontinued for futility",
+     "date": "2026.10.08",
+     "url": "https://www.stocktitan.net/news/ARGX/argenx-provides-update-on-phase-3-unity-study-of-efgartigimod-sc-in-4lz9ig6cbscj.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05946941 (deucravacitinib Phase 3 in Sjogren's, seen in API listing)",
+     "url": "https://clinicaltrials.gov/study/NCT05946941"
+    }
+   ]
+  },
+  {
+   "id": "telitacicept-ocular-myasthenia-gravis",
+   "drug": "telitacicept",
+   "brand": "Tai'ai (China, RemeGen); none in the US",
+   "codes": "RC18, RC18-L",
+   "indication": "Ocular myasthenia gravis (oMG)",
+   "modality": "protein or enzyme",
+   "target": "BAFF (BLyS) and APRIL",
+   "mechanism": "A TACI-Fc fusion protein that neutralizes BAFF and APRIL to reduce the autoantibody-producing B cells and plasma cells that cause myasthenia gravis.",
+   "stage": "Phase 3",
+   "stageDetail": "Vor's global registrational Phase 3 UPSTREAM oMG is planned, not yet registered on ClinicalTrials.gov, with first patient dosing guided for the first half of 2027. RemeGen is running a 120-patient China Phase 3 (NCT07249632, started 13 Jan 2026) with primary completion listed as 31 Dec 2026.",
+   "designations": "None found.",
+   "rights": "Vor holds exclusive rights outside Greater China; RemeGen keeps Greater China.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Same economics as gMG: 65% rare or specialty margin minus about 12% royalty and about 3% sales milestones to RemeGen = about 50%. Shares the gMG neurology salesforce.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "Own estimate. Management sizes ocular MG at about $1B (Citi conference summary, Sep 2026). Assumes about 15,000 US patients with persistent ocular-only disease (my assumption), about 6% on telitacicept as the second targeted entrant behind Vyvgart x $220,000 net = about $200M, plus about $50M ex-US.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.6,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed first approval around the end of 2028 or early 2029 (gMG). Patents unverified.",
+   "remainingDevCostUSDm": 140,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 50,
+   "posRationale": "No controlled ocular data exist for telitacicept, so start at the 50% Phase 3 base rate. Raise for the positive China gMG Phase 3 and for efgartigimod's ocular Phase 3, which led to a supplemental BLA and shows antibody lowering works in ocular disease: 60% for RemeGen's China readout. Approval is 35% because the global trial has not started, its endpoint is undisclosed, and the program is unlikely to continue if UPSTREAM MG fails.",
+   "keyTrial": "UPSTREAM oMG: planned global registrational Phase 3; design, size and endpoint not disclosed. RemeGen China Phase 3 NCT07249632: n=120, 1:1 telitacicept versus placebo, double-blind, primary endpoint change in the Myasthenia Gravis Impairment Index (MGII) ocular score at week 24.",
+   "efficacy": "No controlled ocular efficacy data reported. Supporting evidence is the China gMG Phase 3 (MG-ADL -5.74 versus -0.91 at week 24, p<0.001) and retrospective real-world ocular series from China.",
+   "safety": "No ocular-specific controlled data. In the China gMG Phase 3, adverse events were 86.0% versus 82.5% for placebo and serious adverse events 7.0% versus 10.5%.",
+   "evidenceGaps": "No controlled efficacy data in ocular disease, no disclosed global trial design or endpoint, and no public FDA agreement on a registrational ocular endpoint.",
+   "nextCatalyst": "First patient dosed in UPSTREAM oMG, H1 2027; RemeGen China Phase 3 readout possible in 2027 (inferred).",
+   "competition": "No targeted therapy is approved for ocular MG yet, but argenx has submitted a supplemental BLA for Vyvgart after its 141-patient ADAPT OCULUS Phase 3, so Vyvgart should reach the market about three years ahead. UCB has a 120-patient Phase 3 of rozanolixizumab in ocular MG with primary completion in Dec 2028. Current care is pyridostigmine, steroids and off-label immunosuppressants.",
+   "categoryName": "Ocular myasthenia gravis",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Vyvgart efgartigimod (argenx, supplemental BLA submitted), Rystiggo rozanolixizumab (UCB, Phase 3), pyridostigmine (generic), prednisone (generic), azathioprine and mycophenolate (generic immunosuppressants)",
+   "risks": [
+    "Global trial not yet started; design and endpoint undisclosed",
+    "Depends on a positive gMG readout",
+    "Vyvgart is filed for ocular MG and will be established before telitacicept arrives",
+    "Payers may resist rare-disease pricing for milder ocular disease"
+   ],
+   "sources": [
+    {
+     "name": "Vor completes enrollment of UPSTREAM MG and adds ocular MG",
+     "date": "2026.09.08",
+     "url": "https://www.stocktitan.net/news/VOR/vor-completes-enrollment-of-global-phase-3-upstream-mg-trial-and-srhf9a0t9apb.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07249632 (RemeGen China Phase 3 in ocular MG), last update posted",
+     "date": "2026.04.09",
+     "url": "https://clinicaltrials.gov/study/NCT07249632"
+    },
+    {
+     "name": "argenx Q3 2026 results (supplemental BLA for Vyvgart in ocular MG submitted)",
+     "date": "2026.10.22",
+     "url": "https://www.stocktitan.net/news/ARGX/argenx-reports-third-quarter-2026-financial-results-and-provides-ywgpdhnqi5ef.html"
+    },
+    {
+     "name": "argenx AANEM and MGFA data release (ADAPT OCULUS follow-up)",
+     "date": "2026.09.29",
+     "url": "https://www.stocktitan.net/news/ARGX/argenx-presents-new-data-at-aanem-and-mgfa-scientific-session-o5m7xjmdovhm.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07463521 (rozanolixizumab Phase 3 in ocular MG, seen in API listing)",
+     "url": "https://clinicaltrials.gov/study/NCT07463521"
+    },
+    {
+     "name": "Vor Bio pipeline page",
+     "url": "https://www.vorbio.com/our-pipeline/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Vor Biopharma Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817229/000119312526439905/vor-20260930.htm"
+  },
+  {
+   "name": "10-Q note: stockholders' equity and warrants",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817229/000119312526439905/R16.htm"
+  },
+  {
+   "name": "10-Q notes: stock-based compensation and net loss per share",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817229/000119312526439905/R20.htm"
+  },
+  {
+   "name": "Vor Bio Q3 2026 financial results press release",
+   "date": "2026.10.30",
+   "url": "https://www.stocktitan.net/news/VOR/vor-bio-reports-third-quarter-2026-financial-results-and-provides-3zwr6d7y19iu.html"
+  },
+  {
+   "name": "Prospectus supplement (424B5) for $150M at-the-market program",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817229/000119312526439975/d180165d424b5.htm"
+  },
+  {
+   "name": "Form 8-K: amended and restated RemeGen license adding RC298",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817229/000119312526456955/vor-20261111.htm"
+  },
+  {
+   "name": "Press release: Vor Bio expands RemeGen partnership with RC298",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/VOR/vor-bio-expands-strategic-partnership-with-reme-gen-adding-next-baz7mxsvdipb.html"
+  },
+  {
+   "name": "Press release: two-year TELIGAN IgA nephropathy data",
+   "date": "2026.10.22",
+   "url": "https://www.stocktitan.net/news/VOR/telitacicept-demonstrates-durable-preservation-of-kidney-function-bbfw97z5l39m.html"
+  },
+  {
+   "name": "SEC EDGAR filing list for Vor Biopharma (checked for deal filings)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=VOR&type=&dateb=&owner=include&count=40"
+  },
+  {
+   "name": "Vor Bio pipeline page (corporate deck on ir.vorbio.com returned HTTP 403)",
+   "url": "https://www.vorbio.com/our-pipeline/"
+  },
+  {
+   "name": "Citi Biopharma Back to School Summit summary, Sep 2026 (Quartr)",
+   "url": "https://quartr.com/events/vor-biopharma-inc-vor-citigroup-s-biopharma-back-to-school-summit-2026_FeUNBVik"
+  },
+  {
+   "name": "stockanalysis.com analyst forecast for VOR",
+   "date": "2026.11.18",
+   "url": "https://stockanalysis.com/stocks/vor/forecast/"
+  },
+  {
+   "name": "stockanalysis.com statistics for VOR",
+   "date": "2026.11.26",
+   "url": "https://stockanalysis.com/stocks/vor/statistics/"
+  },
+  {
+   "name": "Finviz quote page for VOR",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=VOR"
+  }
+ ],
+ "researchNotes": "Valuation gap: on the revised inputs I estimate pipeline rNPV near $1.2B (gMG about $1.08B, Sjogren's about $0.12B, ocular MG about $0.01B) plus $482M cash and no debt, about $1.7B or roughly $17 per diluted share (100.3M shares), about 17% below the $20.39 price and less than half the $38.97 mean target. The draft read $22.40; the difference comes from a lower gMG peak ($1.5B blended versus a $1.8B best case), a Sjogren's peak cut from $1.2B to $0.7B after an arithmetic error in the draft's patient count, and lower Sjogren's and ocular probabilities. I did not tune inputs to the price. Analyst targets likely assume higher peak sales, added indications such as IgA nephropathy, and takeover value. The basic market cap ($1,253M) understates the equity claim; diluted market value is about $2.05B. Future G&A and unallocated burn are not deducted by the model.\nConflicts: the China gMG p-value is p<0.001 in NeurologyLive (Oct 2026); a search summary cited one outlet with QMG -7.8 versus -1.9, but NeurologyLive and Myasthenia Gravis News both give -8.66 versus -2.27, which I used. The Quartr summary says six China approvals; company releases say five (lupus, rheumatoid arthritis, gMG, IgA nephropathy conditional, Sjogren's), which I treat as correct. Finviz shows 16 analysts (14 Buy, 2 Hold); stockanalysis.com shows 10; I used stockanalysis.com for the target. The 10-Q warrant note does not reconcile 2025 warrants issued (50,999,999) and exercised with the 31,172,260 outstanding; the outstanding figure ties to the 34,664,213 total in the per-share note, so I used it.\nUnverified: use of the new $150M at-the-market program since 30 Oct 2026; BLA timing (no company guidance, so the BLA submission and FDA acceptance catalysts are my estimates, as are the China ocular readout, the full-data presentation and Sjogren's enrollment completion); UPSTREAM MG and UPSTREAM SjD dose, randomization ratio and powering; FDA orphan and Fast Track designations for myasthenia gravis (trade press only); US patent expiries; US patient counts of about 90,000 gMG and 290,000 Sjogren's (not in pages opened); allocation of the $330M regulatory milestones (about a third per indication assumed inside remainingDevCostUSDm); the FDA filing status of ianalumab (one unsourced blog reports BLA acceptance with priority review; no label on DailyMed); the date of Uplizna's gMG approval (indication confirmed on the label); nipocalimab's Phase 3 status in Sjogren's; the Tai'ai brand name. The corporate deck on ir.vorbio.com returned HTTP 403 and the 17 Nov 2026 Jefferies fireside chat was not accessible.\nLeft out: IgA nephropathy (China TELIGAN: eGFR slope -0.6 versus -5.7 mL/min/1.73 m2 per year over two years, p<0.001; NEJM interim publication 14 May 2026) is not a Vor global program per the pipeline page; a global trial or partnership would be upside. RC298 (long-acting BAFF/APRIL fusion protein, IND-enabling; China IND guided for H1 2027; Vor paid $10M cash plus 2.3M pre-funded warrants and owes up to $300M in milestones) is preclinical and unmodelled. Lupus was dropped: the legacy global REMESLE-1 trial was terminated at 91 patients and REMESLE-2 withdrawn. Former cell therapy programs (trem-cel, VCAR33) show no spend in Q3 2026.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "telitacicept (generalized myasthenia gravis)",
+  "reason": "Telitacicept has one positive controlled Phase 3 in gMG, run in China only (n=114, MG-ADL -5.74 vs -0.91, p<0.001) and approved there in May 2025, but there are no controlled data outside China in any indication, the 191-patient global Phase 3 UPSTREAM MG reads out in H1 2027, the record puts approval at 58%, and BAFF-only belimumab failed its gMG Phase 2. The record puts peak sales at about $1.5B in a gMG market already holding nine targeted drugs, with US exclusivity to about 2041 that is only assumed from a late-2028 approval (patents unverified), Vor keeps about 50% of ex-Greater China sales after RemeGen royalties and milestones, and the second leg is weak because Sjogren's (Phase 3, 43% approval) would be third or fourth to market and ocular MG has no controlled data.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "The global trial shows a much smaller effect than China (China placebo arm moved 0.91 MG-ADL points vs 2.2 to 2.6 in recent global trials), leaving an undifferentiated gain of about 2 points against label gains of 1.6 to 2.3 for nine approved gMG drugs",
+   "The FDA asks for a second trial or more non-Chinese safety exposure, or finds problems at RemeGen's Chinese manufacturing site, delaying or blocking approval and leaving the assumed 2041 exclusivity unconfirmed",
+   "RemeGen royalties (high single digits to mid-teens) and up to $3.775B of sales milestones, plus about 100M diluted shares from penny warrants, cap what Vor and its holders keep, while Sjogren's entry behind ianalumab and dazodalibep and Vyvgart's roughly three-year head start in ocular MG limit the second leg"
+  ],
+  "checked": true
+ }
+}

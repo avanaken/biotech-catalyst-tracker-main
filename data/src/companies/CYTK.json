@@ -1,0 +1,715 @@
+{
+ "ticker": "CYTK",
+ "name": "Cytokinetics, Incorporated",
+ "exchange": "Nasdaq",
+ "hq": "South San Francisco, California",
+ "website": "https://www.cytokinetics.com",
+ "status": "independent",
+ "statusNote": "Independent and listed on Nasdaq. EDGAR shows no 8-K after 4 Nov 2026 and no tender-offer, merger or offering filing through 25 Nov 2026 (only Schedule 13G filings on 10 and 16 Nov). Royalty Pharma loans carry change-of-control repayment features (150% to 237.5% of principal on the omecamtiv loan).",
+ "profile": "commercial_stage",
+ "oneLiner": "Cytokinetics is a cardiac muscle biology company selling Myqorzo (aficamten), a cardiac myosin inhibitor approved by the FDA on 19 Dec 2025 for obstructive hypertrophic cardiomyopathy (oHCM), with late-stage programs in non-obstructive HCM and heart failure.",
+ "whyOnList": "Myqorzo is in its first launch year (Q3 2026 net sales $44.5M, up 76% on Q2) against Bristol Myers Squibb's Camzyos ($420M in Q3 2026). The company still guides a Q4 2026 supplemental application for non-obstructive HCM (nHCM) after ACACIA-HCM met both primary endpoints where Camzyos failed; an FDA decision is likely in the second half of 2027. That decision and the quarterly launch prints drive a stock that sits 31% below its 52-week high of $88.31; the heart failure imbalance during titration in ACACIA-HCM is the main regulatory risk.",
+ "therapeuticAreas": [
+  "Cardiovascular",
+  "Hypertrophic cardiomyopathy",
+  "Heart failure"
+ ],
+ "market": {
+  "price": 60.58,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 8439,
+  "sharesBasicM": 139.303,
+  "sharesDilutedM": 148.7,
+  "sharesNote": "Basic: 139,303,351 common shares outstanding at 2 Nov 2026 (10-Q cover). This includes 11,338,028 shares sold at $71.00 on 8 May 2026 (net proceeds $760.1M) and 2,002,817 shares issued in Q2 2026 on conversion of the last $21.1M of 2026 Notes. No shares have been sold under the at-the-market program and no financing has closed since 30 Sep 2026. Diluted adds: 2.751M shares for the 3.50% 2027 Notes ($140.5M principal, conversion price about $51.08, in the money); 2.832M restricted and performance stock units; 0.051M employee purchase plan shares; and about 3.8M net shares from 10.518M options by the treasury method. The option figure is an estimate: the 30 Sep 2026 weighted-average strike is not in the 10-Q notes; I assume about 7.7M options in the money at an average strike near $31 and treat the 1.52M options granted in Q1 2026 at about $60 as at the money. The 1.75% 2031 Notes (10.962M shares, conversion price about $68.42) are out of the money and excluded. Cash is the balance-sheet figure: $203.4M cash, $926.6M short-term and $453.6M long-term investments.",
+  "cashUSDm": 1583.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 1152,
+  "debtNote": "Included: $750.0M 1.75% convertible notes due 1 Oct 2031 at face (out of the money); Royalty Pharma term loans (Tranche 1 $50M, Tranche 4 $75M, Tranche 5 $100M, Tranche 6 $50M; $275M principal, each repaid at 190% in quarterly instalments to the tenth anniversary of funding) at about $279M carrying value ($244.3M non-current plus about $34.6M current); Royalty Pharma omecamtiv loan ($100M principal) at $123.0M fair value. Under that loan, 227.5% of principal is repaid in 22 quarterly payments from 30 Sep 2028 if the Phase 3 trial is not successful by 30 Jun 2028; 237.5% from 31 Mar 2030 if it succeeds but approval misses 31 Dec 2029; about 124% plus a 2% royalty if it succeeds and is approved in time. Excluded: $140.5M 3.50% notes due 1 Jul 2027, which are in the money and counted as 2.751M diluted shares; the $381.6M aficamten and $200.1M omecamtiv revenue-participation liabilities, because those royalties are deducted in netMarginPct; $31.3M embedded derivatives; $13.2M ulacamten revenue-participation liability. A further $175M Tranche 7 is undrawn and drawable through 19 Dec 2026. Discounting the contractual term-loan and omecamtiv-loan payments at 10.5% instead of their 13% to 18% effective rates would add roughly $70M.",
+  "quarterlyOpexUSDm": 214.6,
+  "runwayGuidance": "The 10-Q says existing cash and investments will fund cash requirements for at least the next 12 months; no longer runway is guided. Net cash used in operations was $429.3M in the first nine months of 2026. 2026 guidance: combined GAAP R&D and SG&A of $860M to $890M, including $130M to $140M of stock-based compensation.",
+  "ltmRevenueUSDm": 113.3,
+  "consensusPriceTargetUSD": 109.42,
+  "analystRatingSummary": "13 Strong Buy, 7 Buy, 2 Hold, 0 Sell (22 analysts); mean target $109.42, median $107, range $78 to $146, per stockanalysis.com, 25 Nov 2026. J.P. Morgan cut its target to $100 on 20 Nov 2026. Finviz shows $109.26 from 14 analysts."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "No royalty interests, listed equity stakes or priority review vouchers identified. A $5.0M private equity investment carried at cost is ignored. Partner milestones from Sanofi and Bayer are carried on the obstructive HCM asset line.",
+ "assets": [
+  {
+   "id": "aficamten-ohcm",
+   "drug": "aficamten",
+   "brand": "Myqorzo",
+   "codes": "CK-274; CK-3773274; BAY3723113 (Bayer, Japan)",
+   "indication": "Symptomatic obstructive hypertrophic cardiomyopathy (oHCM) in adults",
+   "modality": "small molecule",
+   "target": "Cardiac myosin",
+   "mechanism": "Selective allosteric, reversible cardiac myosin inhibitor that reduces the number of active actin-myosin cross-bridges, lowering hypercontractility and the left ventricular outflow tract gradient.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 19 Dec 2025; available in the US from about 27 Jan 2026. The FDA approved a supplement adding MAPLE-HCM data versus metoprolol to the label (announced 16 Nov 2026; indication unchanged). Also approved in China (Dec 2025; Sanofi launched Q1 2026), the EU (17 Feb 2026; Germany launch Jun 2026), the UK (Jul 2026; launch guided for Q4 2026) and Canada (Oct 2026).",
+   "designations": "Orphan Drug for symptomatic HCM (FDA, 2021; per 10-K). Breakthrough Therapy for oHCM: unverified this session (not in the 10-K text or FDA pages fetched). Label carries a boxed warning for heart failure; distribution only through a Risk Evaluation and Mitigation Strategy (REMS).",
+   "rights": "Cytokinetics owns worldwide rights except Greater China (Sanofi; tiered royalties in the low-to-high teens) and Japan (Bayer; tiered royalties, rates undisclosed). Royalty Pharma receives 4.5% of worldwide annual net sales up to $5.0B and 1% above.",
+   "econType": "mixed",
+   "netMarginPct": 47,
+   "econNote": "About 92% of sales in owned territories at a 55% steady-state operating margin (specialist cardiology with a REMS-supported field force; SG&A already runs at $450M a year) = 50.6; about 8% in Sanofi and Bayer territories at an assumed 15% royalty = 1.2; less the 4.5% Royalty Pharma royalty on worldwide sales = 47.3, rounded to 47. Using the 60% bottom of the specialty range for owned territories would give 52.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "Own build; no published consensus peak found. US: about 120,000 symptomatic oHCM patients eligible for a cardiac myosin inhibitor (management cites 110,000 to 120,000), 55% eventual class penetration, 45% aficamten share (new-to-brand share was about 45% exiting Q3 2026), about $70,000 net per patient-year (assumption; list price not retrieved) = about $2.1B; plus about $0.4B outside the US. Cross-check: Camzyos runs at $1.68B annualised, up 42% year on year in Q3 2026; the company estimates the oHCM market could exceed $5B in the US and Europe by 2035.",
+   "currentAnnualSalesUSDm": 178,
+   "launchYear": 2026.07,
+   "yearsToPeak": 6,
+   "loeYear": 2039.9,
+   "loeBasis": "US composition-of-matter patent 10,836,755 expires 2039; a patent term extension to 19 Dec 2039 was requested on 4 Feb 2026 (14 years from approval). Method-of-treatment patent 12,370,179 runs to 2042. New chemical entity exclusivity ends Dec 2030 and orphan exclusivity Dec 2032.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 300,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved. Remaining risk is commercial: share against Camzyos, REMS burden, new entrants from about 2029 and the Bristol Myers Squibb patent dispute. milestonesUSDm is a haircut figure: the contractual maximum is about $135M remaining from Sanofi ($160M total less $25M earned) plus up to EUR 70M development and commercial and EUR 490M sales milestones from Bayer.",
+   "keyTrial": "SEQUOIA-HCM: Phase 3, n=282 (142 aficamten, 140 placebo), randomised, double-blind, placebo-controlled, 24 weeks. MAPLE-HCM: Phase 3, n=175 (88 versus 87), double-blind, double-dummy versus metoprolol monotherapy, 24 weeks.",
+   "efficacy": "SEQUOIA-HCM: peak oxygen uptake (pVO2) rose 1.7 mL/kg/min more than placebo (95% CI 1.0 to 2.4; p<0.0001); Kansas City Cardiomyopathy Questionnaire clinical summary score (KCCQ-CSS) +7.3 points (p<0.0001); NYHA class improved in 58.5% versus 24.3%; Valsalva outflow gradient -48.8 mmHg versus placebo. MAPLE-HCM met its pVO2 primary endpoint versus metoprolol; NYHA class improved in 51% versus 26% (p<0.001), KCCQ-CSS +6.3 points (p=0.005), gradient -33 mmHg.",
+   "safety": "Boxed warning for heart failure from systolic dysfunction; do not start below 55% ejection fraction; echocardiograms 2 to 8 weeks after each dose change, then every 6 months. Ejection fraction below 50% in 4% versus 1% in SEQUOIA-HCM. Hypertension 8% versus 2% (15% versus 3% against metoprolol). In the FOREST-HCM extension (n=410), 12 patients (2.9%) fell below 50%, none below 40%. Rifampin is contraindicated.",
+   "evidenceGaps": "No outcomes data on mortality or hospitalisation. No head-to-head trial against Camzyos. The label says the clinical meaning of the MAPLE-HCM pVO2 result is unclear because metoprolol blunts heart rate. The real-world ASPEN-HCM study, which could support lighter REMS monitoring, started in Sep 2026.",
+   "nextCatalyst": "Q4 and full-year 2026 results, about 24 Feb 2027 (estimated); CEDAR-HCM adolescent topline in early 2027.",
+   "competition": "Camzyos (mavacamten, Bristol Myers Squibb) leads with $420M worldwide in Q3 2026 ($299M US) and gained a label for pediatric patients of 30 kg or more on 30 Sep 2026. Myqorzo held about 45% of new-to-brand cardiac myosin inhibitor prescriptions exiting Q3 2026, helped by flexible titration, fewer drug-interaction limits and beta-blocker comparison data in its label. Edgewise plans to start the Phase 3 STRATUS-HCM trial of EDG-7500 in Q4 2026 with dosing by tolerability and no echo-guided titration; Braveheart Bio's BHB-1893 is in Phase 3 versus metoprolol (primary completion Oct 2028) and Lexicon's sotagliflozin SONATA-HCM trial completes in early 2027.",
+   "categoryName": "Hypertrophic cardiomyopathy: cardiac myosin inhibitors (obstructive)",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Camzyos (mavacamten, Bristol Myers Squibb), EDG-7500 (Edgewise Therapeutics; Phase 3 starting), BHB-1893 / HRS-1893 (Braveheart Bio / Shandong Suncadia), sotagliflozin (Lexicon), metoprolol and other beta-blockers (generic), disopyramide (generic)",
+   "risks": [
+    "Launch pace: US sales of $43.1M in Q3 2026 against Camzyos US sales of $299M; SG&A of $113M a quarter keeps the operating loss near $167M",
+    "Bristol Myers Squibb / MyoKardia patent 12,616,697 (issued 5 May 2026, claims recite aficamten): Cytokinetics sued for a declaratory judgment on 13 Aug 2026; defendants had not responded as of the 10-Q",
+    "EDG-7500 Phase 3 uses no echo-guided dosing, which would undercut the REMS-bound class if it works; Bristol is also working to lighten Camzyos monitoring",
+    "Securities class action (filed Sep 2025, class period Dec 2023 to May 2025) with a motion to dismiss pending; three European patents face oppositions"
+   ],
+   "sources": [
+    {
+     "name": "Cytokinetics Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+    },
+    {
+     "name": "Myqorzo prescribing information expanded with MAPLE-HCM data (press release)",
+     "date": "2026.11.16",
+     "url": "https://www.stocktitan.net/news/CYTK/cytokinetics-announces-prescribing-information-for-myqorzo-aficamten-m8jpc186zr37.html"
+    },
+    {
+     "name": "DailyMed: Myqorzo (aficamten) label, revised 11/2026",
+     "date": "2026.11.23",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd778507-1274-4d1a-a659-5431d55c543a"
+    },
+    {
+     "name": "FDA Novel Drug Approvals for 2025 (Myqorzo approved 12/19/2025)",
+     "date": "2025.12.19",
+     "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+     "name": "Cytokinetics 10-K for 2025 (patents, oppositions, market size)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526076495/cytk-20251231.htm"
+    },
+    {
+     "name": "10-Q note 4: Sanofi and Bayer arrangements (R11)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526447408/R11.htm"
+    },
+    {
+     "name": "10-Q note 9: commitments and contingencies, litigation (R16)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526447408/R16.htm"
+    },
+    {
+     "name": "Bristol Myers Squibb Q3 2026 results (Camzyos sales and pediatric approval)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/a2026q3ex991-filing.htm"
+    },
+    {
+     "name": "Earnings Whispers via Finviz: Q3 2026 launch metrics",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/416343/cytokinetics-beats-as-myqorzo-sales-jump-76-but-a-flat-operating-loss-and-slumping-shares-keep-the-bar-high"
+    },
+    {
+     "name": "8-K: declaratory judgment complaint against Bristol Myers Squibb and MyoKardia",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526348060/cytk-20260813.htm"
+    },
+    {
+     "name": "Edgewise press release: end-of-Phase 2 meeting and STRATUS-HCM Phase 3 design for EDG-7500",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/EWTX/edgewise-therapeutics-announces-productive-end-of-phase-2-meeting-kmv09c21frhk.html"
+    }
+   ]
+  },
+  {
+   "id": "aficamten-nhcm",
+   "drug": "aficamten",
+   "brand": "Myqorzo",
+   "codes": "CK-274; CK-3773274",
+   "indication": "Symptomatic non-obstructive hypertrophic cardiomyopathy (nHCM) in adults",
+   "modality": "small molecule",
+   "target": "Cardiac myosin",
+   "mechanism": "Selective allosteric cardiac myosin inhibitor that reduces hypercontractility and improves diastolic relaxation.",
+   "stage": "Phase 3",
+   "stageDetail": "ACACIA-HCM met both primary endpoints (topline 5 May 2026; full data at ESC and in NEJM on 28 Aug 2026). The company guides a supplemental New Drug Application (sNDA) in Q4 2026 and an EU Type II variation in early 2027; its 24 Nov 2026 release still describes the sNDA as planned, so it is not yet submitted.",
+   "designations": "Orphan Drug for symptomatic HCM (2021). No nHCM-specific Breakthrough Therapy or priority review status verified.",
+   "rights": "Same as obstructive HCM: Cytokinetics worldwide except Greater China (Sanofi) and Japan (Bayer); Royalty Pharma receives 4.5% of worldwide annual net sales up to $5.0B and 1% above.",
+   "econType": "mixed",
+   "netMarginPct": 47,
+   "econNote": "Same arithmetic as the obstructive line: 92% owned territories x 55% = 50.6, plus 8% partner territories x 15% royalty = 1.2, less 4.5% Royalty Pharma royalty = 47.3, rounded to 47. Incremental margin could be higher because the field force and REMS infrastructure already exist.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Own build; no published consensus found. About half of more than 300,000 diagnosed US HCM patients are non-obstructive; assume about 70,000 symptomatic and eligible, 25% peak penetration (held down by a 3.0-point KCCQ effect and the titration echo burden) at about $70,000 net = about $1.2B US, plus about $0.3B elsewhere. Separate from the obstructive line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.9,
+   "yearsToPeak": 6,
+   "loeYear": 2039.9,
+   "loeBasis": "Same patents as obstructive HCM: composition of matter with extension requested to 19 Dec 2039; method-of-treatment patent to 2042.",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 80,
+   "posBaseRatePct": 55,
+   "posRationale": "Base rate for a Phase 3 program is about 55%, but the pivotal trial has already met both primary endpoints (p=0.021 and p=0.003) with NEJM publication, and the drug is approved with a REMS in the obstructive form. I hold 80 rather than the 85 to 95 for a clean filing because the application is not yet submitted, the KCCQ gain is small (3.0 points), heart failure serious events were 12 (4.7%) versus 3 (1.2%), discontinuations were 7.0% versus 1.9%, and an advisory committee or label restrictions are possible.",
+   "keyTrial": "ACACIA-HCM (NCT06081894): Phase 3, n=517 randomised outside Japan (258 aficamten, 259 placebo), double-blind, placebo-controlled, 1:1, primary analysis at 36 weeks with treatment up to 72 weeks.",
+   "efficacy": "KCCQ clinical summary score improved 11.4 versus 8.4 points (difference 3.0; 95% CI 0.5 to 5.5; p=0.021). Peak oxygen uptake improved 0.67 mL/kg/min versus placebo (95% CI 0.22 to 1.1; p=0.003). NYHA class improved in 41.9% versus 27.8% (p<0.001); NT-proBNP fell 57% relative to placebo (p<0.001).",
+   "safety": "Ejection fraction below 50% in 10.5% versus 0.8% (reversible). Heart failure serious adverse events: 12 (4.7%) on aficamten (2 with low ejection fraction, 10 without) versus 3 (1.2%) on placebo, all during titration or before week 12. Serious adverse events 20.2% versus 14.7%; discontinuations for adverse events 7.0% versus 1.9%. Cardiovascular composite events 8.5% versus 7.7%.",
+   "evidenceGaps": "The KCCQ difference of 3.0 points sits below the 5-point change often cited as clinically meaningful. Health-status benefit declined within four weeks of withdrawal. No reduction in cardiovascular events; left atrial volume index was not significant at week 36 (p=0.058). The FDA's view of the early heart failure imbalance is not disclosed.",
+   "nextCatalyst": "sNDA submission guided for Q4 2026 (by 31 Dec 2026); FDA decision estimated H2 2027.",
+   "competition": "No drug is approved for nHCM. Camzyos failed in ODYSSEY-HCM, and Bristol's repeat trial (SOLSTICE-HCM, n=500) is not yet recruiting, with primary completion in Jul 2029. Edgewise plans to start STRATUS-HCM in Q4 2026 with about 400 nHCM patients and a 24-week pVO2 endpoint, so EDG-7500 could report before the other rivals; Lexicon's sotagliflozin SONATA-HCM (obstructive and non-obstructive) completes in early 2027 and Braveheart Bio's BHB-1893 nHCM Phase 3 in Dec 2029.",
+   "categoryName": "Hypertrophic cardiomyopathy: non-obstructive",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Camzyos (mavacamten, Bristol Myers Squibb; SOLSTICE-HCM Phase 3), EDG-7500 (Edgewise; STRATUS-HCM Phase 3 starting Q4 2026), sotagliflozin (Lexicon; SONATA-HCM Phase 3), BHB-1893 / HRS-1893 (Braveheart Bio; NOBLEHEART-HCM Phase 3), beta-blockers and calcium channel blockers (generic, off-label)",
+   "risks": [
+    "Heart failure events during titration (12 versus 3) could bring an advisory committee, a narrower label or tighter REMS monitoring",
+    "Small effect size may limit uptake and payer coverage even with approval",
+    "sNDA not yet submitted as of 24 Nov 2026; a standard review puts the decision in Q4 2027",
+    "Sotagliflozin data in 2027 could add a cheaper oral option, and EDG-7500 is entering Phase 3 without echo-guided dosing"
+   ],
+   "sources": [
+    {
+     "name": "Cytokinetics press release: positive ACACIA-HCM results at ESC 2026 (8-K exhibit 99.1)",
+     "date": "2026.08.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526372456/cytk-ex99_1.htm"
+    },
+    {
+     "name": "Masri A et al., NEJM 2026, Aficamten for Symptomatic Nonobstructive HCM (PubMed 42663312)",
+     "date": "2026.08.28",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42663312"
+    },
+    {
+     "name": "Cytokinetics press release: additional ACACIA-HCM data at HFSA 2026 (heart failure event counts and timing)",
+     "date": "2026.10.12",
+     "url": "https://finviz.com/news/401374/cytokinetics-announces-additional-data-from-acacia-hcm-presented-at-the-hfsa-annual-scientific-meeting-2026"
+    },
+    {
+     "name": "Cytokinetics press release: additional aficamten data at HCMS/AHA 2026",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/CYTK/cytokinetics-announces-additional-data-related-to-aficamten-ycpk5vmtbstm.html"
+    },
+    {
+     "name": "Cytokinetics press release: December investor conferences (sNDA still planned for Q4 2026)",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/CYTK/cytokinetics-to-participate-in-december-investor-25priruh1sis.html"
+    },
+    {
+     "name": "ClinicalTrials.gov: Phase 3 HCM trials (SOLSTICE-HCM, SONATA-HCM, NOBLEHEART-HCM, ACACIA-HCM)",
+     "date": "2026.11.24",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=hypertrophic%20cardiomyopathy&filter.advanced=AREA[Phase](PHASE3)&pageSize=40&sort=LastUpdatePostDate:desc&fields=NCTId,BriefTitle,Acronym,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,StartDate,LeadSponsorName,InterventionName,LastUpdatePostDate"
+    },
+    {
+     "name": "Edgewise press release: STRATUS-HCM Phase 3 design for EDG-7500",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/EWTX/edgewise-therapeutics-announces-productive-end-of-phase-2-meeting-kmv09c21frhk.html"
+    },
+    {
+     "name": "Cytokinetics Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+    }
+   ]
+  },
+  {
+   "id": "omecamtiv-mecarbil-hfref",
+   "drug": "omecamtiv mecarbil",
+   "brand": "",
+   "codes": "CK-1827452; AMG 423",
+   "indication": "Chronic heart failure with severely reduced ejection fraction (HFrEF, ejection fraction below 30%)",
+   "modality": "small molecule",
+   "target": "Cardiac myosin",
+   "mechanism": "Selective cardiac myosin activator that increases the number of force-producing cross-bridges and lengthens systolic ejection time.",
+   "stage": "Phase 3",
+   "stageDetail": "The FDA issued a complete response letter on the original application in Feb 2023. Confirmatory Phase 3 COMET-HF (n about 1,800) started 19 Dec 2024 and is recruiting; the Q3 2026 release says enrolment continues through 2027 (the Q2 release said through 2026). The trial is event-driven (at least 850 events, interim at about 570), so the final readout likely falls in mid to late 2028.",
+   "designations": "None verified this session.",
+   "rights": "Cytokinetics owns worldwide rights except China and Taiwan (Corxel). Royalty Pharma holds a royalty of up to 5.5% of worldwide net sales. Its 2024 $100M loan adds a 2.0% royalty only if the Phase 3 trial succeeds by 30 Jun 2028 and the FDA approves by 31 Dec 2029.",
+   "econType": "owned",
+   "netMarginPct": 36,
+   "econNote": "42% steady-state operating margin for a heart failure drug needing a hospital and community cardiology field force, less the 5.5% Royalty Pharma royalty = 36.5, less a 0.5-point allowance for the 2.0% loan-linked royalty (about a one-in-four chance it applies, given the 30 Jun 2028 success deadline) = 36. The loan repayment itself is in debt at $123.0M fair value.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "Own build; no consensus found. Label would be limited to severely reduced ejection fraction with recent worsening, roughly 250,000 to 300,000 eligible patients in the US and Europe (assumption); 8% to 10% penetration at about $4,000 net a year in the US and less in Europe gives $0.8B to $1.0B.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 7,
+   "loeYear": 2039,
+   "loeBasis": "US salt-form and formulation patents (9,988,354 and 9,951,015) expire 2034; method-of-treatment patents expire 2038 (11,576,910) and 2041 (12,194,039). A patent term extension of up to five years on one patent would reach about 2039, which I use.",
+   "remainingDevCostUSDm": 160,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 50,
+   "posRationale": "Phase 3 base rate is about 50%. COMET-HF tests the low-ejection-fraction subgroup that drove GALACTIC-HF (hazard ratio 0.92 overall in 8,256 patients), a post-hoc enrichment, and management says it is powered for a hazard ratio of about 0.86 to 0.88, leaving little margin. The FDA already rejected the drug once, so approval needs a clean primary result; I set 45% for the trial and 40% for approval.",
+   "keyTrial": "COMET-HF (NCT06736574): Phase 3, n about 1,800, randomised 1:1, double-blind, placebo-controlled on top of standard therapy; primary endpoint time to cardiovascular death, heart failure event, transplant or ventricular assist device, or stroke; ends at 850 or more events with a futility and efficacy interim at about 570.",
+   "efficacy": "No COMET-HF data yet. GALACTIC-HF (n=8,256) cut the primary composite of heart failure event or cardiovascular death by 8% (37.0% versus 39.1%; hazard ratio 0.92; 95% CI 0.86 to 0.99; p=0.03) with no effect on cardiovascular death (hazard ratio 1.01).",
+   "safety": "In GALACTIC-HF, cardiac ischaemic and ventricular arrhythmia events occurred at similar rates on drug and placebo. Dosing is guided by plasma concentration (25, 37.5 or 50 mg twice daily).",
+   "evidenceGaps": "The severe-ejection-fraction benefit has never been tested prospectively. No mortality benefit shown. Timing of the interim and final analyses is not guided.",
+   "nextCatalyst": "COMET-HF interim analysis at about 570 events, estimated late 2027 to Q1 2028 (not guided); final readout likely mid to late 2028.",
+   "competition": "Standard therapy is four generic or near-generic classes (sacubitril/valsartan, beta-blockers, mineralocorticoid antagonists, SGLT2 inhibitors), with Merck and Bayer's Verquvo (vericiguat) used after worsening events. Omecamtiv would be the only myosin activator and targets patients who cannot tolerate full doses of standard therapy because of low blood pressure, but the expected benefit is modest.",
+   "categoryName": "Heart failure with reduced ejection fraction: add-on therapy for advanced disease",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Entresto (sacubitril/valsartan, Novartis), Farxiga (dapagliflozin, AstraZeneca), Jardiance (empagliflozin, Boehringer Ingelheim / Lilly), Verquvo (vericiguat, Merck / Bayer), digoxin (generic), ivabradine (Amgen / generic)",
+   "risks": [
+    "COMET-HF could miss or stop for futility at the interim analysis",
+    "Timing: if the trial is not successful by 30 Jun 2028, by failure or by delay, the $100M Royalty Pharma loan repays at 227.5% ($227.5M) in 22 quarterly payments from 30 Sep 2028",
+    "Prior FDA rejection raises the evidentiary bar",
+    "Modest effect size would limit pricing and uptake"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06736574 (COMET-HF), updated 19 Nov 2026",
+     "date": "2026.11.19",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06736574"
+    },
+    {
+     "name": "Cytokinetics Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+    },
+    {
+     "name": "Cytokinetics 10-K for 2025, Royalty Pharma note (R12): omecamtiv loan scenarios",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526076495/R12.htm"
+    },
+    {
+     "name": "Cytokinetics 10-K for 2025 (omecamtiv patents, Feb 2023 complete response letter)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526076495/cytk-20251231.htm"
+    },
+    {
+     "name": "Teerlink JR et al., NEJM 2021, GALACTIC-HF (PubMed 33185990)",
+     "date": "2021.01.14",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=33185990"
+    },
+    {
+     "name": "GuruFocus via Yahoo Finance: Q2 2026 call highlights (COMET-HF powering and interim)",
+     "date": "2026.08.07",
+     "url": "https://finance.yahoo.com/healthcare/articles/cytokinetics-inc-cytk-q2-2026-051028803.html"
+    }
+   ]
+  },
+  {
+   "id": "ulacamten-hfpef",
+   "drug": "ulacamten",
+   "brand": "",
+   "codes": "CK-586; CK-4021586",
+   "indication": "Heart failure with preserved ejection fraction (HFpEF) with ejection fraction of 60% or higher",
+   "modality": "small molecule",
+   "target": "Cardiac myosin",
+   "mechanism": "Cardiac myosin inhibitor with a different binding mode from aficamten, intended to reduce hypercontractility and improve relaxation in the hypercontractile subset of HFpEF.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 AMBER-HFpEF (n about 60, three dose cohorts from 150 mg to 600 mg, 12 weeks) started Feb 2025 and is recruiting; Cohort 1 enrolment is guided to complete in Q4 2026 (the ClinicalTrials.gov completion date of Sep 2026 is stale). No data date is guided.",
+   "designations": "None verified.",
+   "rights": "Cytokinetics owns worldwide rights. Royalty Pharma paid $50M for a 1% royalty on net sales and may add up to 3.5 points by funding 50% of Phase 3 costs, up to $150M.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "45% steady-state operating margin for a large-field-force cardiology drug, less a Royalty Pharma royalty of 1% to 4.5% (3% assumed) = 42.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "Own build; no consensus found. HFpEF affects about 3 million US patients; the subset with ejection fraction of 60% or more is roughly a third (assumption). About 5% penetration of about 1 million US patients at about $30,000 net gives about $1.5B US, plus about $1.0B elsewhere. Low confidence.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 7,
+   "loeYear": 2042,
+   "loeBasis": "Unverified estimate: the ulacamten patent table was not found in the 10-K text retrieved; 2042 assumes composition-of-matter filings around 2021 to 2022 plus extension.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 12,
+   "posRationale": "Cardiovascular Phase 2 programs reach approval about 10% to 15% of the time. AMBER-HFpEF is a small safety and dose-finding study with biomarker secondaries, so it cannot establish efficacy; ACACIA-HCM gives indirect support for myosin inhibition in non-obstructed hypercontractile hearts, while its heart failure imbalance is a caution for an older HFpEF population. I set 10%.",
+   "keyTrial": "AMBER-HFpEF (NCT06793371): Phase 2, n about 60, randomised, double-blind, placebo-controlled, three sequential dose cohorts, 12 weeks; primary endpoints are early discontinuation, ejection fraction below 40% and adverse events.",
+   "efficacy": "No patient efficacy data yet. Secondary endpoints include change in NT-proBNP and ejection fraction at weeks 6 and 12.",
+   "safety": "No patient safety data disclosed. The class risk is excess reduction in ejection fraction and heart failure.",
+   "evidenceGaps": "No human proof of concept in HFpEF. Dose, patient selection and pivotal endpoints are undefined.",
+   "nextCatalyst": "AMBER-HFpEF Cohort 1 enrolment completion guided for Q4 2026; first cohort data estimated 2027 (not guided).",
+   "competition": "SGLT2 inhibitors, finerenone and incretins (semaglutide, tirzepatide) are approved or established in HFpEF. In-class rivals: Bristol's MYK-224 (AURORA-HFpEF Phase 2, n=227, primary completion Dec 2026), Edgewise's EDG-15400 (Phase 2 EQUINOX-HFpEF, first patient dosed 8 Oct 2026) and Shandong Suncadia's HRS-1893 (Phase 2, primary completion Mar 2027). Ulacamten targets the hypercontractile subset, which no approved drug addresses directly; MYK-224 is ahead and will read out first.",
+   "categoryName": "Heart failure with preserved ejection fraction: cardiac myosin inhibitors",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "MYK-224 (Bristol Myers Squibb), EDG-15400 (Edgewise Therapeutics), HRS-1893 (Shandong Suncadia), Jardiance (empagliflozin, Boehringer Ingelheim / Lilly), Farxiga (dapagliflozin, AstraZeneca), Kerendia (finerenone, Bayer), semaglutide (Novo Nordisk), tirzepatide (Eli Lilly)",
+   "risks": [
+    "No efficacy data; Phase 2 is small and safety-focused",
+    "Heart failure signal seen with aficamten in nHCM may recur in older HFpEF patients",
+    "Pivotal programme would be large and costly; Royalty Pharma funding is at its option",
+    "Bristol's larger MYK-224 Phase 2 reads out first and sets the class read-through"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06793371 (AMBER-HFpEF), updated 27 Aug 2026",
+     "date": "2026.08.27",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06793371"
+    },
+    {
+     "name": "Cytokinetics Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+    },
+    {
+     "name": "Cytokinetics 10-K for 2025, Royalty Pharma note (R12): ulacamten royalty and funding option",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526076495/R12.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov: MYK-224, EDG-7500, HRS-1893 and sotagliflozin trials",
+     "date": "2026.11.18",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=EDG-7500%20OR%20MYK-224%20OR%20BMS-986435%20OR%20sotagliflozin%20OR%20HRS-1893%20OR%20BHB-1893&query.cond=cardiomyopathy%20OR%20heart%20failure%20with%20preserved&pageSize=40&fields=NCTId,BriefTitle,Acronym,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,StartDate,LeadSponsorName,InterventionName,LastUpdatePostDate"
+    },
+    {
+     "name": "Edgewise news index (EQUINOX-HFpEF first patient dosed, Q3 2026 results)",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/EWTX/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-12-13",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Submission of the supplemental New Drug Application for aficamten in non-obstructive HCM, based on ACACIA-HCM",
+   "assetId": "aficamten-nhcm",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Company confirms submission by 31 Dec 2026, requests priority review and discloses no new FDA data requests.",
+   "sourceUrl": "https://www.stocktitan.net/news/CYTK/cytokinetics-to-participate-in-december-investor-25priruh1sis.html"
+  },
+  {
+   "date": "2026-12-13",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Myqorzo launch in the United Kingdom after MHRA authorisation (Jul 2026) and a positive NICE recommendation",
+   "assetId": "aficamten-ohcm",
+   "type": "Launch",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First UK commercial sales booked in Q4 2026.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+  },
+  {
+   "date": "2026-12-13",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "AMBER-HFpEF Cohort 1 enrolment completion for ulacamten",
+   "assetId": "ulacamten-hfpef",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Cohort 1 fully enrolled and the safety review clears escalation to Cohort 2 (300 mg or 450 mg).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027",
+   "certainty": "guided",
+   "event": "CEDAR-HCM adolescent cohort topline (aficamten in paediatric obstructive HCM, ages 12 to under 18)",
+   "assetId": "aficamten-ohcm",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Significant reduction in Valsalva outflow gradient at week 12 versus placebo with no ejection fraction below 40%, supporting a paediatric label to match Camzyos (approved for 30 kg and above on 30 Sep 2026).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06412666"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027",
+   "certainty": "guided",
+   "event": "EU Type II variation filing for aficamten in non-obstructive HCM",
+   "assetId": "aficamten-nhcm",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Variation submitted to the European Medicines Agency in Q1 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-24",
+   "windowEnd": "2027-03-01",
+   "dateLabel": "Late Feb 2027 (estimated; prior year 24 Feb)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results: first full-year Myqorzo sales print, 2027 expense outlook and nHCM filing status",
+   "assetId": "aficamten-ohcm",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Q4 Myqorzo net revenue above about $64M (consensus 2026 total revenue of $163M implies about $67M total for Q4), new-to-brand share above 50%, and 2027 operating expense growth below revenue growth.",
+   "sourceUrl": "https://stockanalysis.com/stocks/cytk/forecast/"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "FDA acceptance of the nHCM supplemental application, with review classification and target action date",
+   "assetId": "aficamten-nhcm",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Filing accepted with priority review (decision by about mid-2027) and no advisory committee planned.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By H1 2027",
+   "certainty": "guided",
+   "event": "Myqorzo launches in more than five additional European markets",
+   "assetId": "aficamten-ohcm",
+   "type": "Launch",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Reimbursed launches in at least five more European countries by mid-2027; the Q3 2026 release says only that additional countries follow in 2027, and European revenue is expected to stay small until 2028 to 2029.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526338021/cytk-ex99_1.htm"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "Early May 2027 (estimated; prior year 5 May)",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: Myqorzo sales after the annual insurance reset and first read on 2027 trajectory",
+   "assetId": "aficamten-ohcm",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Sequential growth in Myqorzo net revenue despite Q1 gross-to-net pressure, and new-to-brand share at or above 50%.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CYTK&type=8-K&dateb=&owner=include&count=20"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated)",
+   "certainty": "estimated",
+   "event": "First AMBER-HFpEF cohort data for ulacamten",
+   "assetId": "ulacamten-hfpef",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "No ejection fraction below 40%, low discontinuation, and a dose-related fall in NT-proBNP that supports higher-dose cohorts.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06793371"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-12",
+   "dateLabel": "Early Aug 2027 (estimated; prior year 6 Aug)",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: Myqorzo sales and update on the nHCM review",
+   "assetId": "aficamten-ohcm",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Quarterly Myqorzo net revenue above $100M and no advisory committee scheduled for the nHCM supplement.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CYTK&type=8-K&dateb=&owner=include&count=20"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (estimated; mid-2027 if priority review)",
+   "certainty": "estimated",
+   "event": "FDA decision on aficamten for non-obstructive HCM",
+   "assetId": "aficamten-nhcm",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "Approval for symptomatic nHCM without a new restriction beyond the existing boxed warning and REMS, and no added echo visits during titration.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-11",
+   "dateLabel": "Early Nov 2027 (estimated; prior year 4 Nov)",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: Myqorzo sales ahead of the nHCM decision or launch",
+   "assetId": "aficamten-ohcm",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Annualised Myqorzo run-rate above $500M with operating loss narrowing year on year.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CYTK&type=8-K&dateb=&owner=include&count=20"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 2027 (estimated; company says potential launch in 2027)",
+   "certainty": "estimated",
+   "event": "US launch of Myqorzo in non-obstructive HCM, if approved",
+   "assetId": "aficamten-nhcm",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 78,
+   "winLooksLike": "Launch within weeks of approval through the existing field force and REMS-certified prescribers.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526338021/cytk-ex99_1.htm"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to Q1 2028 (estimated; not guided)",
+   "certainty": "estimated",
+   "event": "COMET-HF interim futility and efficacy analysis at about 570 events (omecamtiv mecarbil)",
+   "assetId": "omecamtiv-mecarbil-hfref",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Data monitoring committee recommends continuing unchanged; management has said the bar for an early efficacy stop is very high.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06736574"
+  },
+  {
+   "date": "2028-02-23",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "Late Feb 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results: second-year Myqorzo sales and first non-obstructive HCM sales print",
+   "assetId": "aficamten-ohcm",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "2027 Myqorzo net revenue above about $450M with an exit run-rate above $600M, and early nHCM uptake visible in new-to-brand share.",
+   "sourceUrl": "https://stockanalysis.com/stocks/cytk/forecast/"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "European decision on the nHCM Type II variation for aficamten",
+   "assetId": "aficamten-nhcm",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Positive opinion from the EU medicines committee and European Commission approval of the nHCM indication.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-11",
+   "dateLabel": "Early May 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2028 results: first full quarter of non-obstructive HCM sales if approved on a standard review",
+   "assetId": "aficamten-nhcm",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Visible step-up in new patient starts from nHCM and no rise in heart failure reports through the REMS.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CYTK&type=8-K&dateb=&owner=include&count=20"
+  }
+ ],
+ "thesis": {
+  "bull": [
+   "Myqorzo reaches a majority of new cardiac myosin inhibitor starts: it exited Q3 2026 at about 45%, the class is growing 56% a year, and the label now carries comparison data against a beta-blocker.",
+   "The FDA approves non-obstructive HCM in 2027 without added restrictions, opening a population about as large as obstructive HCM where Camzyos failed and Bristol's repeat trial does not finish until 2029.",
+   "Sales scale faster than costs: revenue went from $4.8M to $25.3M to $44.5M over the first three quarters while combined R&D and SG&A guidance holds at $860M to $890M.",
+   "Cash of $1.58B plus an undrawn $175M tranche (available to 19 Dec 2026) funds the company through the nHCM decision without new equity.",
+   "A commercial-stage cardiology asset with US exclusivity to late 2039 is a plausible acquisition target."
+  ],
+  "bear": [
+   "The heart failure imbalance in ACACIA-HCM (12 serious events versus 3) and a 3.0-point KCCQ gain lead to an advisory committee, a restricted label or slow nHCM uptake.",
+   "Camzyos keeps the installed base ($299M US sales in Q3 2026, pediatric label) and Myqorzo's share gain stalls below 50%; Edgewise's EDG-7500 enters Phase 3 in both HCM forms with no echo-guided dosing.",
+   "Operating loss stays near $167M a quarter and non-cash royalty interest is rising, so the company may need more capital before break-even; Royalty Pharma takes 4.5% of sales and term loans repay at 190%.",
+   "Legal overhang: Bristol's MyoKardia patent 12,616,697 has claims reciting aficamten, and a securities class action is pending.",
+   "Omecamtiv mecarbil and ulacamten add little value inside 18 months, and the $100M omecamtiv loan repays at $227.5M from Sep 2028 unless COMET-HF succeeds by 30 Jun 2028."
+  ],
+  "keyDebate": "Will the FDA approve aficamten for non-obstructive HCM in 2027 with a label clean enough to make it a second growth leg, given a small symptom benefit and early heart failure events, while the obstructive launch keeps taking share from Camzyos?"
+ },
+ "sources": [
+  {
+   "name": "Cytokinetics Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526447408/cytk-20260930.htm"
+  },
+  {
+   "name": "Cytokinetics Q3 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+  },
+  {
+   "name": "Cytokinetics investor presentation filed with 8-K (most recent deck retrievable; the IR events page loads dynamically and returned no content)",
+   "date": "2026.05.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526206420/d124879dex991.htm"
+  },
+  {
+   "name": "Cytokinetics Form 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526076495/cytk-20251231.htm"
+  },
+  {
+   "name": "10-Q note 3: Agreements with Royalty Pharma (R10)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526447408/R10.htm"
+  },
+  {
+   "name": "10-Q note 2: securities excluded from diluted loss per share (R9, R28)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526447408/R28.htm"
+  },
+  {
+   "name": "10-Q note 7: Debt (R14) and note 8: Stockholders' equity (R15)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526447408/R14.htm"
+  },
+  {
+   "name": "10-K note: Royalty Pharma agreements, loan repayment scenarios and tranches (R12)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526076495/R12.htm"
+  },
+  {
+   "name": "10-K note: Debt details for 2027 and 2031 convertible notes (R48)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526076495/R48.htm"
+  },
+  {
+   "name": "Cytokinetics Q2 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526338021/cytk-ex99_1.htm"
+  },
+  {
+   "name": "SEC EDGAR filing index for Cytokinetics (no filings after 16 Nov 2026; no deal or offering filings)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001061983&type=&dateb=&owner=exclude&count=40"
+  },
+  {
+   "name": "stockanalysis.com: CYTK statistics, forecast and price history",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/cytk/statistics/"
+  },
+  {
+   "name": "StockTitan CYTK press release index",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/CYTK/"
+  },
+  {
+   "name": "Finviz CYTK quote page and headline list",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=CYTK"
+  }
+ ],
+ "researchNotes": "Model check: the corrected inputs give about $5.1B for obstructive HCM, $1.8B risk-weighted for non-obstructive HCM, about $0.1B for omecamtiv and under $0.1B for ulacamten, plus $1.58B cash less $1.15B debt: about $7.5B, or roughly $50 to $51 per diluted share against $60.58 (about 17% below). The gap is inside tolerance and I did not adjust inputs to close it. A 60% owned-territory margin (bottom of the specialty range) instead of 55% would add about $5 a share; analysts at a $109 mean target likely carry combined aficamten peak sales of $5B or more. The stock rose 19% over 23 to 25 Nov 2026 with no company news; Edgewise and Lexicon rose the same days.\nUnverified or estimated: (1) The nHCM sNDA is guided for Q4 2026 and was still described as planned on 24 Nov 2026; acceptance, FDA decision, launch and EU decision dates are my estimates from standard review clocks (10 months standard, 6 months priority). (2) COMET-HF timing is not guided. ClinicalTrials.gov still lists primary completion Sep 2027, the Q2 2026 release said enrolment continues through 2026 and the Q3 release says through 2027. With 850 events required, I estimate the interim around late 2027 to Q1 2028 and the final readout in mid to late 2028, outside the catalyst window. The 30 Jun 2028 success deadline in the Royalty Pharma loan is from the 2025 10-K; the 10-Q note does not restate it. (3) Japan: a summary of the May 2026 deck read Japan as under review with a 2H 2026 decision, which conflicts with Bayer's CAMELLIA-HCM Phase 3 (primary completion Jul 2026, still active) and with the Q2 and Q3 releases, which only describe support for a potential Japanese filing. The releases are more credible; no Japan catalyst is listed. (4) Net price per patient ($70,000), Myqorzo list price and eligible-patient counts for omecamtiv and ulacamten are assumptions. (5) Option strikes at 30 Sep 2026 are not in the 10-Q notes; diluted shares use an estimate. (6) Breakthrough Therapy status for aficamten, omecamtiv designations, the ulacamten patent expiry, and the outcome of the June 2026 European opposition hearing on EP 3740481 are unverified. (7) Stock-based compensation guidance prints as a reversed range in the release; read as $130M to $140M. (8) The main 10-Q document did not load in full, so MD&A text was checked through the XBRL note pages (R9 to R17) and the press release.\nConflicts: stockanalysis.com shows 22 analysts with a $109.42 mean target; Finviz shows 14 analysts and $109.26. Finviz lists 139.22M shares versus 139.303M on the 10-Q cover (cover used). ACACIA-HCM enrolment is 517 in the NEJM and press release (outside Japan) versus 548 on ClinicalTrials.gov (includes the Japan cohort). GALACTIC-HF p-value is 0.03 in the NEJM abstract and 0.025 in company materials.\nDebt treatment: Royalty Pharma royalty liabilities ($381.6M aficamten, $200.1M omecamtiv carrying value) are excluded from debt and handled through netMarginPct; term loans and the omecamtiv loan are at carrying or fair value because they repay at 190% to 237.5% of principal. The $140.5M 2027 Notes mature 1 Jul 2027 and are in the money at $60.58 but were out of the money on 20 Nov 2026 ($50.78); below about $51.08 they would be $140.5M of debt instead of 2.751M shares. Tranche 7 ($175M) lapses if not drawn by 19 Dec 2026.\nLeft out as separate lines: CEDAR-HCM paediatric obstructive HCM (folded into the obstructive line), CK-089 (second Phase 1 single-ascending-dose study ongoing), and a research collaboration begun May 2025. Dated items not listed as catalysts: investor fireside chats on 1 Dec and 8 Dec 2026, the Tranche 7 deadline, and the 2027 Notes maturity. Competitor events that could move the stock: Lexicon SONATA-HCM topline (enrolment completed 27 Jul 2026; primary completion Jan 2027), Edgewise STRATUS-HCM start (Q4 2026), Bristol's MYK-224 AURORA-HFpEF (primary completion Dec 2026) and SOLSTICE-HCM start, and any ruling in the Delaware patent case (no dated court events found). A securities class action (N.D. Cal., filed 17 Sep 2025) has a motion to dismiss pending with no hearing date found.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "aficamten (Myqorzo)",
+  "reason": "Myqorzo is FDA-approved (19 Dec 2025) for obstructive HCM on two positive randomized Phase 3 trials (SEQUOIA-HCM vs placebo, MAPLE-HCM vs metoprolol), but it is the second cardiac myosin inhibitor to market, with Q3 2026 sales of $44.5M against $420M for Camzyos, so it is not first or proven best in a market the company says could exceed $5B in the US and Europe by 2035. The company keeps about 47% of sales after the 4.5% Royalty Pharma royalty and the Sanofi/Bayer territory deals, the composition-of-matter patent runs to 2039 (extension to 19 Dec 2039 requested, not granted), and the second leg is the same molecule in non-obstructive HCM (ACACIA-HCM met both endpoints, 80% approval probability, sNDA not yet filed), while omecamtiv (Phase 3, 40%) and ulacamten (Phase 2) are unproven.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "Camzyos keeps the installed base ($299M US sales in Q3 2026) and a pediatric label, while Edgewise's EDG-7500 (Phase 3 planned to start Q4 2026, no echo-guided dosing), Braveheart's BHB-1893 (Phase 3) and Lexicon's sotagliflozin could undercut the REMS-bound, echo-monitored class",
+   "Value rests on one molecule: the nHCM sNDA is not yet filed, and the heart failure imbalance in ACACIA-HCM (12 vs 3 serious events) with a small 3.0-point KCCQ gain could bring an advisory committee, a restricted label, tighter REMS or weak uptake",
+   "Bristol Myers Squibb/MyoKardia patent 12,616,697 has claims reciting aficamten (declaratory judgment suit filed Aug 2026, defendants had not responded), and the Dec 2039 extension is only requested; new chemical entity exclusivity ends Dec 2030 and orphan exclusivity Dec 2032"
+  ],
+  "checked": true
+ }
+}

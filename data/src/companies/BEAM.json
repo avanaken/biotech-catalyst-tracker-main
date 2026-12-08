@@ -1,0 +1,602 @@
+{
+ "ticker": "BEAM",
+ "name": "Beam Therapeutics Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Cambridge, Massachusetts",
+ "website": "https://beamtx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found in the stocktitan press-release list (latest item 2026-11-10) or the EDGAR 8-K list (latest 8-K 2026-11-03, results). Beam sold its Orbital Therapeutics stake to Bristol-Myers Squibb in December 2025 for $255.1M of closing cash (10-K FY2025).",
+ "profile": "clinical_stage",
+ "oneLiner": "Beam develops base-editing medicines: an ex vivo cell therapy for sickle cell disease heading to a Biologics License Application (BLA), and in vivo liver editors for alpha-1 antitrypsin deficiency, glycogen storage disease type Ia and phenylketonuria.",
+ "whyOnList": "The stock sits 38% below its 52-week high of $38.26 after a weak first AATD read in March 2026 and a risto-cel topline with no numbers; 27.8% of the float is sold short and cash of $1.04B is 42% of the $2.47B market cap. Next 18 months: risto-cel BLA (as early as year-end 2026), FDA decision (estimated Q4 2027 to Q1 2028), BEAM-302 pivotal dosing completion (H1 2027) and first commercial infusions (Q2 2028). It screens cheap against the $49.85 analyst target, but the model value is only about 2% above the price (see valueCase).",
+ "therapeuticAreas": [
+  "Gene editing",
+  "Sickle cell disease",
+  "Rare liver and lung genetic disease"
+ ],
+ "market": {
+  "price": 23.83,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 2466.3,
+  "sharesBasicM": 103.4956,
+  "sharesDilutedM": 106.3,
+  "sharesNote": "Basic: 103,495,644 common shares on the 10-Q cover as of 2026-10-27 (price x shares = $2,466.3M). stockanalysis.com shows 99.67M, which does not match the cover or the 103,443,235 shares on the 2026-09-30 balance sheet; the 10-Q is used. Diluted adds: 1.405M pre-funded warrants (issued March 2025 at a $0.01 exercise price; Q3 weighted-average shares exceed outstanding shares by about 1.3M, so nearly all appear unexercised); about 1.0M net shares from in-the-money options (12.73M options outstanding at a $34.92 average strike, 8.21M exercisable at $39.19, so most are out of the money; the in-the-money split is my estimate); and about 0.4M net shares from 3,825,844 unvested restricted stock units (10-Q), by the treasury method with $81.6M of unrecognized compensation as assumed proceeds (3.83M gross; counting all of them would give 109.7M diluted). The draft's 3.5M RSU figure was unverified and ignored the treasury method. No financing has closed since 2026-09-30: shares rose only 52k between 2026-09-30 and 2026-10-27, so cash is the quarter-end figure.",
+  "cashUSDm": 1043.9,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 100,
+  "debtNote": "Senior secured term loan with Sixth Street Lending Partners: $100M drawn 2026-02-24 (carrying value $100.4M on the 10-Q balance sheet) at 3-month SOFR + 6.50% (1.00% floor), matures 2033-02-24, no amortization. The facility is up to $500M: $100M on FDA acceptance of the risto-cel BLA, $100M at Beam's option on approval, $100M at Beam's option on a risto-cel sales target, and $100M by mutual agreement; deadlines not stated in the 8-K. Excludes $143.5M of lease liabilities (stockanalysis.com's $243.9M 'total debt' includes them). No convertible notes outstanding; the loan permits up to $400M of unsecured convertibles. Covenant: minimum liquidity of $40M while market cap is below $1.75B, rising to $80M and $125M after the first two delayed draws.",
+  "quarterlyOpexUSDm": 141.6,
+  "runwayGuidance": "Cash plus an additional $200 million from the Sixth Street facility, if conditions are met, is expected to fund operations into mid-2029 (Q3 2026 release, 2026-11-03).",
+  "ltmRevenueUSDm": 146.6,
+  "consensusPriceTargetUSD": 49.85,
+  "analystRatingSummary": "12 Strong Buy, 1 Buy, 2 Hold, 0 Sell (15 analysts); mean target $49.85, median $45, range $26 to $80 per stockanalysis.com, Nov 2026 (finviz shows 13 analysts, mean $48.93)"
+ },
+ "otherAssetsUSDm": 40,
+ "otherAssetsNote": "Risk-weighted estimate, not a filing figure: about $20M for the up to $26.3M of Orbital sale proceeds still in escrow; about $15M for Lilly development milestones tied to the Verve cardiovascular licenses (up to $350M in total, $50M received through 2026-09-30, so up to $300M remains, mostly early-stage programs); about $5M for Pfizer milestones on the liver candidate Pfizer licensed in December 2025 (amounts undisclosed; Beam can opt in to a 35% profit share). Apellis is valued at zero: Apellis was acquired by Biogen in May 2026, and Biogen told Beam in September 2026 it will end its rights to the FcRN program in December 2026. Preclinical and platform programs (BEAM-304, ESCAPE/BEAM-103, in vivo HSC LNPs) are not valued.",
+ "thesis": {
+  "bull": [
+   "Risto-cel BLA is filed in Q1 2027 or earlier, accepted (unlocking a $100M loan draw) and approved around Q4 2027, as Casgevy was on a single-arm dataset.",
+   "Risto-cel's HbF above 60% and fast engraftment let it take a meaningful share of a market where Casgevy sold $99.2M in Q3 2026, about $400M a year, under three years after launch.",
+   "The 50-patient BEAM-302 pivotal cohort completes dosing in H1 2027 and the 12-month serum AAT biomarker holds above the 11 uM protective threshold, supporting accelerated approval of a one-time AATD therapy.",
+   "$1.04B of cash plus up to $200M of loan draws funds both filings into mid-2029, so no dilutive raise is needed before the first launch data."
+  ],
+  "bear": [
+   "Ex vivo sickle cell therapies sell slowly: busulfan conditioning, a median 4.5 months from cell collection to dosing and few treatment centers cap uptake, and Beam is a first-time launcher with a new chief commercial officer (appointed 2026-09-01).",
+   "FDA may not accept the 12-month AAT biomarker for accelerated approval; the multi-dose BEAM-302 cohort saw a Grade 4 ALT elevation and one 60 mg patient had Grade 3 ALT/AST, so liver safety could stall the pivotal path.",
+   "Wave's RNA editor WVE-006 reported FDA alignment on a registrational path (2026-10-01) with multidose data due Q4 2026, and chronic AAT augmentation is entrenched.",
+   "Net cash burn is about $100M a quarter and the model does not charge about $250M a year of platform and overhead cost, so a further equity raise is likely by 2028; BEAM-301 now faces an approved AAV gene therapy (Genglycos)."
+  ],
+  "keyDebate": "Will the FDA approve BEAM-302 on a 12-month AAT biomarker and will physicians and payers adopt it, given AATD is about $0.64B of the model value and the stock needs it to approach the analyst targets?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "dateLabel": "12 Dec 2026",
+   "certainty": "fixed",
+   "event": "Oral presentation of interim BEACON data (risto-cel, sickle cell disease) at the American Society of Hematology (ASH) meeting (abstract 335, 5:00 pm CT, New Orleans)",
+   "assetId": "risto-cel-sickle-cell-disease",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Longer follow-up with more than 31 patients, no severe vaso-occlusive crises after engraftment, mean HbF above 60%, and no new deaths or serious events unrelated to conditioning.",
+   "sourceUrl": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-to-present-updated-clinical-data-from-beacon-phase-iw7mi1bmfisq.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026 (competitor event)",
+   "certainty": "guided",
+   "event": "Wave Life Sciences reports 600 mg monthly multidose cohort data for WVE-006 (RNA editing, AATD); read-across to BEAM-302",
+   "assetId": "beam-302-aatd",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "For Beam, a Wave result with total AAT well below the 11 uM threshold or a liver safety signal; a strong Wave result would weaken BEAM-302's differentiation.",
+   "sourceUrl": "https://www.stocktitan.net/news/WVE/wave-life-sciences-announces-fda-feedback-supports-registrational-ocmna101u479.html"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "As early as year-end 2026 (est. Q1 2027)",
+   "certainty": "guided",
+   "event": "Submit risto-cel BLA to FDA (first potential base-editing BLA); company guides 'as early as year-end 2026'",
+   "assetId": "risto-cel-sickle-cell-disease",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Complete BLA submitted by end of Q1 2027 with no new manufacturing (CMC) or clinical data requests.",
+   "sourceUrl": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-announces-positive-topline-pivotal-data-from-3hi71xhokyvy.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027",
+   "certainty": "guided",
+   "event": "First patient dosed in BEAM-304 (PKU, R408W mutation) Phase 1/2",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "First dosing on schedule with no clinical hold.",
+   "sourceUrl": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-reports-third-quarter-2026-financial-results-and-n1je59lvrxir.html"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-05-31",
+   "dateLabel": "Q1 to Q2 2027 (est., 60 days after filing)",
+   "certainty": "estimated",
+   "event": "FDA files (accepts) risto-cel BLA; acceptance allows a $100M Sixth Street delayed draw (deadline not disclosed)",
+   "assetId": "risto-cel-sickle-cell-disease",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "BLA accepted with priority review, a PDUFA date within about 8 months of submission and no advisory committee planned.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526065191/beam-20260224.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Complete dosing of the ~50-patient BEAM-302 global pivotal cohort",
+   "assetId": "beam-302-aatd",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Cohort fully dosed at 60 mg on schedule with no new Grade 3 or higher liver enzyme events or serious adverse events.",
+   "sourceUrl": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-reports-third-quarter-2026-financial-results-and-n1je59lvrxir.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (medical meeting, date not guided)",
+   "certainty": "guided",
+   "event": "Detailed pivotal BEACON results (VF12 rate, hemoglobin, serious adverse events) at a 2027 medical meeting; the November 2026 topline gave no numbers",
+   "assetId": "risto-cel-sickle-cell-disease",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Most evaluable patients free of severe vaso-occlusive crises for 12 months, with safety close to the earlier cohort and no new deaths.",
+   "sourceUrl": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-announces-positive-topline-pivotal-data-from-3hi71xhokyvy.html"
+  },
+  {
+   "date": "2027-09-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Sep 2027 (est.; congress dates unverified)",
+   "certainty": "estimated",
+   "event": "Updated BEAM-302 Phase 1/2 and early pivotal-cohort data at a respiratory meeting (Beam gave the 2026 update at the ERS Congress, 5-9 September 2026)",
+   "assetId": "beam-302-aatd",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "60 mg patients sustain total AAT above 11 uM at 12 months with M-AAT above 90% and no new Grade 3+ liver safety signal.",
+   "sourceUrl": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-presents-updated-clinical-data-from-the-phase-1-2-64cnwyq13rpm.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (est.)",
+   "certainty": "estimated",
+   "event": "BEAM-301 (GSDIa) 60 mg cohort data and FDA feedback on an approval path (company has not guided timing)",
+   "assetId": "beam-301-gsd1a",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "At least two of three 60 mg patients reach the 15-hour fasting maximum with cornstarch cut by 100%, no repeat Grade 3 infusion reactions, and FDA agrees a small registrational study.",
+   "sourceUrl": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-reports-initial-clinical-data-from-phase-1-2-trial-jayq3ufsog0c.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027 to Q1 2028 (est.)",
+   "certainty": "estimated",
+   "event": "FDA decision on risto-cel BLA (about 8 months from a Q1 2027 submission under priority review; about 12 months if standard review)",
+   "assetId": "risto-cel-sickle-cell-disease",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Approval for adults and adolescents with severe SCD, without a restrictive label or a REMS beyond conditioning-related warnings.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526065191/beam-20260224.htm"
+  },
+  {
+   "date": "2028-04-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Q2 2028 (est.)",
+   "certainty": "estimated",
+   "event": "First commercial risto-cel infusions and first product revenue (cell collection to dosing took a median 4.5 months in BEACON, so sales lag approval)",
+   "assetId": "risto-cel-sickle-cell-disease",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Treatment centers activated and first patients infused within about two quarters of approval; cell collections begin in the approval quarter.",
+   "sourceUrl": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-announces-publication-of-beacon-phase-1-2-data-for-j25k04uvowlv.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "risto-cel-sickle-cell-disease",
+   "drug": "risto-cel (ristoglogene autogetemcel)",
+   "brand": "none yet",
+   "codes": "BEAM-101",
+   "indication": "Severe sickle cell disease (adults and adolescents)",
+   "modality": "cell therapy",
+   "target": "HBG1/2 promoters (BCL11A binding site); raises fetal hemoglobin",
+   "mechanism": "One-time autologous CD34+ cell therapy base-edited at the HBG1/2 promoters to block BCL11A binding and switch on fetal hemoglobin, given after busulfan conditioning.",
+   "stage": "Phase 3",
+   "stageDetail": "Pivotal BEACON Phase 1/2 met its primary endpoint at a prespecified interim analysis (topline 2026-11-10; 49 patients treated, 31 with the required 12-month follow-up); BLA expected as early as year-end 2026 and not filed as of 2026-11-28.",
+   "designations": "FDA orphan drug and Regenerative Medicine Advanced Therapy (RMAT) designations (10-K FY2025, beamtx.com pipeline page); accepted into the FDA CMC Development and Readiness Pilot (CDRP)",
+   "rights": "Wholly owned worldwide by Beam; in-licensed Harvard and Editas patent families carry royalties.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Wholly owned ex vivo cell therapy: 50% steady-state operating margin (high manufacturing, conditioning-support and treatment-center costs, small salesforce) minus about 8% estimated stacked royalties = 42%. Royalty basis: Harvard 'low single digit' (10-K), Editas 'low to mid single digit' plus pass-through of its own in-license rates (10-K), a 1.00% royalty under a July 2024 settlement agreement (10-Q; counterparty not named on the page read), Bio Palette a fraction of a percent. Exact rates and which products they cover are undisclosed.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "About 450 to 500 patients a year x about $2.0M net price, cross-checked to Casgevy: $99.2M in Q3 2026 (about $400M run-rate, sickle cell and beta-thalassemia combined, about 3 years after the December 2023 US approval; Vertex release 2026-11-02). Risto-cel launches about 4 years after Casgevy and sells only in sickle cell. First-pass note had $1.2B. Consensus not split by drug; unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.3,
+   "yearsToPeak": 6,
+   "loeYear": 2039.9,
+   "loeBasis": "12 years of biologic exclusivity from an expected approval in Q4 2027; Beam's owned US patents expire 2039 to 2046 and in-licensed patents 2034 to 2044 (10-K).",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 80,
+   "posBaseRatePct": 58,
+   "posRationale": "Base 58% (Phase 3 to approval, all areas; hematology runs higher). Raised because the pivotal single-arm trial met its adjudicated primary endpoint and Beam reports FDA interactions on the BLA package are complete (January 2026 release). Cut from the draft's 85% to 80% because the BLA is unfiled, no pivotal numbers have been disclosed, the dataset is small and open-label, and cell-therapy manufacturing is a common cause of delay; the 85 to 95 range applies to filed packages with clean disclosed data.",
+   "keyTrial": "BEACON (NCT05456880), Phase 1/2, open-label single-arm, 49 treated adults and adolescents with severe SCD (39 adults, 10 adolescents), no comparator; primary endpoint freedom from severe vaso-occlusive crises for 12 consecutive months (VF12). The ClinicalTrials.gov record is stale (lists 15 patients estimated, updated 2025-12-16, different primary outcomes).",
+   "efficacy": "Pivotal topline (cutoff 2026-10-20): primary endpoint VF12 met per independent adjudication and all secondary endpoints met; no numbers disclosed yet. Earlier cut (n=31, 2025-08-06): mean HbF above 60%, HbS below 40%, no investigator-reported severe vaso-occlusive crises after engraftment, neutrophil engraftment median 17.5 days (range 12-30), platelet engraftment median 19 days; published in NEJM 2026-04-01.",
+   "safety": "One death from respiratory failure about 4 months after infusion, judged likely related to busulfan and not to risto-cel. Most common events (stomatitis, febrile neutropenia, decreased appetite) match busulfan conditioning; 29% of patients needed no platelet transfusion after treatment, so 71% needed at least one. Pivotal safety endpoints were met; deaths in the larger pivotal cohort were not mentioned in the topline release.",
+   "evidenceGaps": "Pivotal results (VF12 rate, hemoglobin, serious adverse events) are held for a 2027 medical meeting; follow-up is short (median under 12 months in the published cut); no fertility, secondary malignancy or long-term durability data; commercial manufacturing success rate unknown.",
+   "nextCatalyst": "ASH oral presentation 2026-12-12; BLA submission as early as year-end 2026 (est. Q1 2027).",
+   "competition": "Casgevy (Vertex/CRISPR Therapeutics) is approved and sold $99.2M in Q3 2026; in July 2026 FDA extended it to children aged 2 and older. Lyfgenia (now marketed by Genetix Biotherapeutics, formerly bluebird bio) is also approved. Risto-cel's pitch is higher HbF and faster engraftment, but it uses the same busulfan conditioning, so the commercial bottleneck is shared.",
+   "categoryName": "Sickle cell disease: one-time gene therapies",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Casgevy (Vertex/CRISPR Therapeutics), Lyfgenia (Genetix Biotherapeutics, formerly bluebird bio), Adakveo (Novartis, chronic), hydroxyurea (generic, standard of care)",
+   "risks": [
+    "BLA delay or FDA CMC request pushes approval into 2028",
+    "Slow treatment-center ramp and busulfan conditioning limit patient uptake",
+    "Open-label single-arm data attract a restrictive label or confirmatory-study demand",
+    "Payer coverage and outcomes-based contracting compress net price"
+   ],
+   "sources": [
+    {
+     "name": "Beam press release: positive topline pivotal BEACON data (stocktitan copy)",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-announces-positive-topline-pivotal-data-from-3hi71xhokyvy.html",
+     "date": "2026.11.10"
+    },
+    {
+     "name": "Beam press release: ASH 2026 oral presentation",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-to-present-updated-clinical-data-from-beacon-phase-iw7mi1bmfisq.html",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "Beam press release: BEACON NEJM publication",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-announces-publication-of-beacon-phase-1-2-data-for-j25k04uvowlv.html",
+     "date": "2026.04.01"
+    },
+    {
+     "name": "Beam press release: BEACON ASH 2025 data",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-reports-updated-data-from-beacon-phase-1-2-trial-xrtksny4fp09.html",
+     "date": "2025.12.06"
+    },
+    {
+     "name": "Beam press release: 2026 strategic priorities (BLA package, CDRP)",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-sets-strategic-priorities-for-its-genetic-disease-04enqdkv6274.html",
+     "date": "2026.01.11"
+    },
+    {
+     "name": "Beam pipeline page (designations)",
+     "url": "https://beamtx.com/pipeline/",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "Vertex Q3 2026 results (Casgevy revenue)",
+     "url": "https://www.stocktitan.net/news/VRTX/vertex-reports-third-quarter-2026-financial-tr6cum559bql.html",
+     "date": "2026.11.02"
+    },
+    {
+     "name": "DailyMed Lyfgenia label (Genetix Biotherapeutics)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lyfgenia",
+     "date": "2026.07.24"
+    },
+    {
+     "name": "ClinicalTrials.gov BEACON NCT05456880",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05456880",
+     "date": "2025.12.16"
+    }
+   ]
+  },
+  {
+   "id": "beam-302-aatd",
+   "drug": "BEAM-302",
+   "brand": "none yet",
+   "codes": "BEAM-302",
+   "indication": "Alpha-1 antitrypsin deficiency (PiZZ) with lung disease, with or without liver disease",
+   "modality": "gene editing",
+   "target": "SERPINA1 E342K (Z allele) correction in hepatocytes",
+   "mechanism": "Lipid nanoparticle (LNP)-delivered adenine base editor that corrects the Z mutation in liver cells, restoring normal M-AAT secretion and cutting mutant Z-AAT.",
+   "stage": "Phase 3",
+   "stageDetail": "Global pivotal cohort (about 50 patients at 60 mg, an expansion of the Phase 1/2 trial) began dosing in July 2026; dosing completion guided for H1 2027; Beam plans an accelerated-approval BLA on 12-month AAT biomarkers.",
+   "designations": "FDA orphan drug and RMAT designations (beamtx.com pipeline page); accepted into the FDA CDRP pilot (January 2026 release)",
+   "rights": "Wholly owned worldwide by Beam.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Wholly owned in vivo editing product: 50% steady-state operating margin (single-dose LNP lowers cost of goods versus a cell therapy, but a large respiratory and rare-disease commercial effort is needed) minus about 8% estimated royalties on the same licensed editing IP stack as risto-cel (Harvard, Editas, settlement royalty; rates undisclosed) = 42%. The draft used 5%.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Patients x penetration x price: about 600 to 750 patients treated a year x about $2M net one-time price, limited by diagnosis rates and competition from chronic augmentation and RNA editing. First-pass figure of $2.5B was above the draft's cited 2032 consensus total revenue of $1.8B (a Pro-only figure that could not be re-verified), so it is reduced.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041.5,
+   "loeBasis": "12 years of biologic exclusivity from an expected approval around mid-2029; owned US patents expire 2039 to 2046 (10-K).",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 55,
+   "posRationale": "Base 55% (pivotal-stage to approval). Raised for consistent biomarker data above the 11 uM protective level and FDA feedback supporting accelerated approval (January 2026 release called it alignment; March, May and September releases say 'feedback'); Wave reports a similar FDA path for WVE-006, which supports the biomarker route. Lowered for no formal agreement stated in the release text, a first-in-class LNP editor with a Grade 4 ALT event in the multi-dose cohort and Grade 3 ALT/AST in one 60 mg patient, and short durability follow-up.",
+   "keyTrial": "BEAM-302 Phase 1/2 with pivotal expansion cohort (Part C) (NCT06389877), open-label, about 50 additional patients at 60 mg, no comparator, 192 patients planned in total; primary endpoint AAT biomarkers over 12 months; ClinicalTrials.gov lists primary completion May 2028 (estimated).",
+   "efficacy": "At 60 mg single dose, mean total AAT 14.4 uM (Part A lung, n=6) and 13.5 uM (Part B liver, n=5) versus about 5 uM baseline, above the 11 uM threshold; mutant Z-AAT down 84%; corrected M-AAT 93% of circulating AAT; up to 18 months follow-up (ERS, cutoff 2026-06-24, 29 single-dose patients). The March 2026 cut showed 16.1 uM at 60 mg (Part A) and 14.4 uM at 75 mg (n=9), so the 60 mg mean fell 1.7 uM between cuts.",
+   "safety": "Infusion-related reactions in 41% of patients (mostly mild to moderate); mostly Grade 1 ALT/AST rises; one 60 mg Part B patient had transient Grade 3 ALT/AST with no bilirubin rise. In the 2x60 mg multi-dose cohort (n=3) one patient had Grade 4 ALT and Grade 3 AST, all asymptomatic. No serious adverse events or dose-limiting toxicities in single-dose cohorts up to 75 mg as of March 2026; the September release did not report serious adverse events.",
+   "evidenceGaps": "No placebo or clinical-outcome data (FEV1, exacerbations); biomarker durability beyond about 18 months unknown; FDA acceptance of the surrogate is described as feedback, not a binding agreement; long-term off-target and liver safety of a permanent edit untested; the 60 mg mean fell between data cuts.",
+   "nextCatalyst": "Pivotal cohort dosing completion, H1 2027; 12-month biomarker data and BLA about mid to late 2028 (outside the window).",
+   "competition": "Wave's WVE-006 (RNA editing, chronic dosing) reported FDA alignment on a single two-year registrational trial with a one-year biomarker interim for accelerated approval (2026-10-01), with multidose data due Q4 2026. Plasma augmentation (Prolastin-C, Zemaira, Glassia, Aralast NP) is the entrenched standard of care, and the 10-K also names YolTech, Prime Medicine, Korro Bio and Arrowhead among AATD developers. BEAM-302 offers a one-time fix with total AAT above the threshold.",
+   "categoryName": "Alpha-1 antitrypsin deficiency",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "WVE-006 (Wave Life Sciences, RNA editing), YolTech (gene editing), Prolastin-C (Grifols), Zemaira (CSL Behring), Glassia and Aralast NP (Takeda)",
+   "risks": [
+    "FDA rejects or narrows the 12-month AAT biomarker accelerated pathway",
+    "Liver enzyme events (Grade 3 and 4 seen) recur in 50 patients and trigger a hold or label warning",
+    "Slow patient identification and competition from RNA editing and augmentation cap peak sales",
+    "BLA timing slips to 2029 because of 12-month follow-up"
+   ],
+   "sources": [
+    {
+     "name": "Beam press release: updated BEAM-302 data at ERS 2026",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-presents-updated-clinical-data-from-the-phase-1-2-64cnwyq13rpm.html",
+     "date": "2026.09.08"
+    },
+    {
+     "name": "Beam press release: BEAM-302 update and pivotal plan",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-announces-compelling-updated-clinical-data-from-r92ilkyhz7bj.html",
+     "date": "2026.03.25"
+    },
+    {
+     "name": "Beam press release: 2026 strategic priorities and runway",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-sets-strategic-priorities-for-its-genetic-disease-04enqdkv6274.html",
+     "date": "2026.01.11"
+    },
+    {
+     "name": "Beam Q2 2026 results (first pivotal patient dosed)",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-reports-second-quarter-2026-financial-results-and-nf7o1i5c5tw6.html",
+     "date": "2026.08.04"
+    },
+    {
+     "name": "Beam pipeline page (designations)",
+     "url": "https://beamtx.com/pipeline/",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "Wave Life Sciences: FDA feedback on WVE-006 registrational path",
+     "url": "https://www.stocktitan.net/news/WVE/wave-life-sciences-announces-fda-feedback-supports-registrational-ocmna101u479.html",
+     "date": "2026.10.01"
+    },
+    {
+     "name": "ClinicalTrials.gov BEAM-302 NCT06389877",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06389877",
+     "date": "2026.10.05"
+    }
+   ]
+  },
+  {
+   "id": "beam-301-gsd1a",
+   "drug": "BEAM-301",
+   "brand": "none yet",
+   "codes": "BEAM-301",
+   "indication": "Glycogen storage disease type Ia (patients homozygous or compound heterozygous for the R83C variant)",
+   "modality": "gene editing",
+   "target": "G6PC R83C variant correction in hepatocytes",
+   "mechanism": "LNP-delivered adenine base editor that corrects the G6PC R83C mutation so liver cells can release glucose without continuous cornstarch.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2 dose exploration: six patients treated at 20 mg and 40 mg (data cutoff 2026-08-17, reported 2026-10-27); 60 mg cohort enrolling; Beam plans to engage FDA on an approval path.",
+   "designations": "None verified (not listed on the beamtx.com pipeline page)",
+   "rights": "Wholly owned worldwide by Beam.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Wholly owned in vivo editing product for an ultra-rare disease: 50% steady-state operating margin minus about 8% estimated royalties on the licensed editing IP stack = 42%.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "About 1,200 addressable R83C patients in US and Europe (estimate, unverified; disease about 1 in 100,000), roughly 150 treated a year at about $2M. Reduced from the first-pass $600M because Ultragenyx's AAV gene therapy Genglycos won accelerated approval in August 2026.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "12 years of biologic exclusivity from an assumed approval around 2030 to 2031.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 15,
+   "posRationale": "Base 15% (Phase 2 to approval; rare disease roughly doubles the average, but early data and no defined pathway pull it back). Held at 12%: strong effect in two of three 40 mg patients, but one non-responder, Grade 3 infusion reactions, six patients total, no FDA-agreed path and an approved competitor.",
+   "keyTrial": "BEAM-301 Phase 1/2 open-label dose exploration and expansion, 6 patients so far (3 at 20 mg, 3 at 40 mg; median follow-up 7.6 months), no comparator; primary outcomes safety and time to fasting hypoglycemia.",
+   "efficacy": "At 40 mg, median time to hypoglycemia rose from 2.5 hours to 15.0 hours (the protocol's 15-hour cap) at Day 36; two of three 40 mg patients reached the cap and stopped cornstarch entirely; at 20 mg, 2.9 to 4.3 hours. One 40 mg patient did not respond (Beam cites high BMI and heterozygosity).",
+   "safety": "No dose-limiting toxicities, Grade 4 or 5 events or discontinuations; all six patients had related events and four had serious related events, including three Grade 3 infusion-related reactions; diarrhea and rhabdomyolysis (both resolved) were also serious. Transaminase rises were Grade 1 except one Grade 2 AST. Premedication and infusion rate were changed after the reactions.",
+   "evidenceGaps": "Six patients; 60 mg dose and responder rate unknown; no pivotal design or accelerated-approval endpoint agreed with FDA.",
+   "nextCatalyst": "60 mg cohort data and FDA path feedback, no date guided (estimated H2 2027).",
+   "competition": "Genglycos (pariglasgene brecaparvovec, Ultragenyx AAV8 gene therapy) won FDA accelerated approval in August 2026 for patients 8 and older and has launched, so BEAM-301 would be second to market. Standard care is uncooked cornstarch and frequent feeding. BEAM-301 has a one-time, non-viral delivery and strong fasting data, but from six patients.",
+   "categoryName": "Glycogen storage disease type Ia",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Genglycos (Ultragenyx, AAV8 gene therapy, approved August 2026), cornstarch and Glycosade dietary management (standard of care)",
+   "risks": [
+    "Infusion reactions and rhabdomyolysis limit the dose or label",
+    "Only R83C patients are eligible, which shrinks the market",
+    "Approved Genglycos sets the efficacy and price bar",
+    "No agreed FDA path adds development cost and delay"
+   ],
+   "sources": [
+    {
+     "name": "Beam press release: initial BEAM-301 data at ESGCT",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-reports-initial-clinical-data-from-phase-1-2-trial-jayq3ufsog0c.html",
+     "date": "2026.10.27"
+    },
+    {
+     "name": "Beam Q3 2026 results",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-reports-third-quarter-2026-financial-results-and-n1je59lvrxir.html",
+     "date": "2026.11.03"
+    },
+    {
+     "name": "Ultragenyx Q3 2026 results (Genglycos approval)",
+     "url": "https://www.stocktitan.net/news/RARE/ultragenyx-reports-third-quarter-2026-financial-results-announces-unk9bfhaka6w.html",
+     "date": "2026.11.03"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Beam Form 10-Q for quarter ended 2026-09-30 (SEC EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/beam-20260930.htm",
+   "date": "2026.11.03"
+  },
+  {
+   "name": "10-Q detail: restricted stock and antidilutive securities (R63, R64)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R64.htm",
+   "date": "2026.11.03"
+  },
+  {
+   "name": "10-Q detail: common stock, pre-funded warrants and ATM (R59)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R59.htm",
+   "date": "2026.11.03"
+  },
+  {
+   "name": "10-Q detail: Lilly, Apellis and Biogen agreements (R58)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R58.htm",
+   "date": "2026.11.03"
+  },
+  {
+   "name": "10-Q detail: stock option activity (R62)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R62.htm",
+   "date": "2026.11.03"
+  },
+  {
+   "name": "Beam Q3 2026 financial results and clinical progress update",
+   "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-reports-third-quarter-2026-financial-results-and-n1je59lvrxir.html",
+   "date": "2026.11.03"
+  },
+  {
+   "name": "Beam Form 8-K: Sixth Street financing agreement (SEC EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526065191/beam-20260224.htm",
+   "date": "2026.02.24"
+  },
+  {
+   "name": "Beam Form 10-K for fiscal 2025 (SEC EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526065194/beam-20251231.htm",
+   "date": "2026.02.24"
+  },
+  {
+   "name": "Beam Q4 and FY2025 results (revenue, Pfizer opt-in)",
+   "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-reports-fourth-quarter-and-year-end-2025-financial-tzz64aid0dn4.html",
+   "date": "2026.02.24"
+  },
+  {
+   "name": "Beam news list (stocktitan)",
+   "url": "https://www.stocktitan.net/news/BEAM/",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "stockanalysis.com BEAM statistics",
+   "url": "https://stockanalysis.com/stocks/beam/statistics/",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "stockanalysis.com BEAM forecast",
+   "url": "https://stockanalysis.com/stocks/beam/forecast/",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "finviz BEAM quote (52-week range, short float)",
+   "url": "https://finviz.com/quote.ashx?t=BEAM",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "SEC EDGAR 8-K filing list for Beam",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BEAM&type=8-K&dateb=&owner=include&count=10",
+   "date": "2026.11.28"
+  }
+ ],
+ "researchNotes": "Verified this session: status, HQ (10-Q cover), share count, cash, debt, LTM revenue ($146.6M = Q4 2025 $114.1M + nine months 2026 $32.5M, mostly one-time collaboration items), pre-funded warrants (1,405k issued March 2025), unvested restricted stock (3,825,844), options (12.73M at $34.92), orphan and RMAT designations for risto-cel and BEAM-302, Genglycos approval, Wave FDA feedback. Corrections to the draft: RSU dilution recomputed by the treasury method (diluted 106.3M, not 109M); the draft's 42% risto-cel margin did not equal its own arithmetic (50% minus 6% is 44%), so royalties are restated at about 8% from the disclosed stack and all three lines use 42%; risto-cel launch moved to 2028.3 (first infusions Q2 2028 follow approval by about 4.5 months) and approval probability cut to 80%; the unsupported ATS 2026 claim was removed; Lilly milestones received are $50M, not $25M; Biogen's FcRN termination added; BEAM-302 AATD value is about $0.64B, not $0.8B. Unverified: consensus revenue by drug (stockanalysis.com forecast beyond FY2026 is Pro-only); the in-the-money option split (estimate); royalty rates and the counterparty of the 1.00% settlement royalty; Pfizer milestone amounts; ERS and respiratory meeting dates for 2027; the 1,200 addressable GSDIa patients; whether Jefferies ATM capacity remains (10-Q shows a $1.1B maximum with $864M and 13.77M shares at $62.75 sold historically, about $236M unused if still effective; no 2026 sales visible). Source conflicts: stockanalysis.com 99.67M shares and $243.9M debt versus 10-Q 103.50M shares and $100M loan plus $143.5M leases (10-Q used); analyst count 15 and $49.85 target (stockanalysis.com, used) versus 13 and $48.93 (finviz); ClinicalTrials.gov BEACON record (15 patients, 2025-12-16) is stale versus 49 treated; closing price $24.04 on 2026-11-27 versus the fixed $23.83. Programs left out: BEAM-304 (PKU, IND cleared June 2026, first dosing early 2027), BEAM-103/ESCAPE, in vivo HSC LNPs, Pfizer liver program, Apellis/Biogen complement programs. Model gap: the draft read-out was $25.18 on 109M shares; with my inputs (royalties 8%, risto-cel launch 2028.3 and 80% approval, 106.3M shares, other assets $40M) I estimate about $24.4 per share, about 2% above the price (my scaling of the draft read-out, not a rerun). The model charges only asset-specific development cost ($530M in total). Cash burn is about $100M a quarter (cash $1,245.2M at 2025-12-31 plus $100M loan less $1,043.9M), about $400M a year, versus about $150M a year of modelled asset spend, leaving about $250M a year of platform, discovery and overhead cost unmodelled; three years of that at 12% is about $600M or about $5.6 per share, which would put value near $19. The $49.85 analyst target needs far higher BEAM-302 sales or probability than the evidence supports; inputs were not bent to match it. Events outside the window: BEAM-302 12-month pivotal data and BLA (about mid to late 2028), FDA decision (about 2029).",
+ "valueCase": {
+  "whyCheap": "The stock fell from a 52-week high of $38.26 to $23.83 after the first AATD data disappointed in March 2026 (down 9.8% over the day after 2026-03-10 and 3.5% on 2026-03-25, when a Grade 4 ALT event in the multi-dose cohort was disclosed) and after the pivotal risto-cel topline gave no numbers (down 6.9% on 2026-11-10). The market also prices slow ex vivo sickle cell uptake, about $400M a year of cash burn, and heavy short interest (27.8% of float).",
+  "marketFears": [
+   "BEAM-302 liver safety and FDA acceptance of a surrogate AAT endpoint for accelerated approval",
+   "Slow commercial ramp for ex vivo risto-cel, with busulfan conditioning and a first-time launcher",
+   "A 2027 to 2028 equity raise at a depressed price",
+   "Wave's RNA editor and AAT augmentation limiting AATD share"
+  ],
+  "closesGap": [
+   {
+    "event": "ASH oral presentation of interim BEACON data",
+    "date": "2026-12-12"
+   },
+   {
+    "event": "Risto-cel BLA submitted",
+    "date": "2027-01-31"
+   },
+   {
+    "event": "FDA accepts risto-cel BLA (priority review, $100M loan draw)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "BEAM-302 pivotal cohort dosing complete",
+    "date": "2027-04-01"
+   },
+   {
+    "event": "Detailed pivotal BEACON results at a 2027 medical meeting",
+    "date": "2027-07-01"
+   },
+   {
+    "event": "Updated BEAM-302 data at a respiratory meeting",
+    "date": "2027-09-15"
+   },
+   {
+    "event": "FDA decision on risto-cel",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "First commercial risto-cel infusions and revenue",
+    "date": "2028-04-15"
+   }
+  ],
+  "trapRisks": [
+   "BEAM-302 accelerated approval refused or delayed, leaving AATD worth well under the $0.64B modelled",
+   "Risto-cel peak sales stay near Casgevy's pace and miss $1.0B",
+   "Platform and overhead spend of about $250M a year outside asset development costs consumes the cash cushion",
+   "An equity raise of $400M at about $24 adds about 16% to the share count",
+   "A competitor approval in GSDIa or AATD first"
+  ],
+  "financing": "Cash of $1,043.9M against net burn of about $100M a quarter is roughly 10 quarters (about 12 with the $200M of loan draws that depend on BLA acceptance and approval); management guides into mid-2029, but burn will rise with launch and the pivotal. A Jefferies at-the-market agreement (up to $1.1B, about $236M unused if still effective, inferred) and permitted convertibles up to $400M are available. The next equity raise is likely in 2027 to 2028 around the risto-cel launch or the BEAM-302 filing; $400M at $24 is about 16.8M shares, or about 16% of basic shares.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model puts equity near $24 per diluted share, about 2% above the price, before about $250M a year of platform and overhead cost the model does not charge; charging three years of it takes value to roughly $19. Upside to the $49.85 analyst target needs BEAM-302 approval and sales well above what the evidence supports."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "BEAM-302",
+  "reason": "The model value leans on BEAM-302 (about $0.64B of it), which has only uncontrolled early biomarker data, a multi-dose Grade 4 ALT elevation and no agreed approval path beyond FDA \"feedback\" on a 12-month AAT biomarker. Risto-cel has a pivotal single-arm trial that met its adjudicated endpoint, but it reported no numbers, the BLA is unfiled, and it would be a late entrant behind approved Casgevy and Lyfgenia in a slow-uptake ex vivo market.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "FDA may not accept the 12-month AAT biomarker for accelerated approval, or liver safety (ALT/AST elevations with LNP dosing) could stall the pivotal path for BEAM-302",
+   "Wave's WVE-006 RNA editor has FDA alignment on a registrational path, and entrenched chronic AAT augmentation (Prolastin-C, Zemaira) crowds the AATD market",
+   "Ex vivo risto-cel faces slow uptake (busulfan conditioning, about 4.5 months from collection to dosing, few treatment centers) against approved Casgevy and Lyfgenia, while Beam is a first-time launcher burning about $100M a quarter"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 300,
+  "annualBasis": "Operating expenses are $141.6M a quarter ($566M a year); the record does not split G&A from research, so the split is assumed. $566M less the $209M a year the model charges for the three drugs is about $357M; less roughly $55M of non-cash stock pay (assumed: the record gives only $81.6M of unrecognized RSU cost) is about $300M. Cross-check: net cash burn of about $400M a year (cash $1,245.2M + $100M loan - $1,043.9M over nine months) plus about $43M a year of mostly one-time collaboration revenue is about $445M of cash cost, about $236M to $280M after the $209M, so $300M also leaves room for the pre-launch selling build under the new chief commercial officer (not quantified in the record). The record's own figure is about $250M. No recurring income taken off.",
+  "untilYear": 2030.3,
+  "untilBasis": "Risto-cel modelled launch 2028.3 plus two years; no signed partner or sales covers the cost sooner (Casgevy sold only $99.2M in Q3 2026), and the BEAM-302 launch at 2029.5 keeps costs high.",
+  "raiseUSDm": 400,
+  "raiseBasis": "Cash need from 2026-09-30 to 2030.3 is 3.55 years at about $452M a year (the mid-2029 guidance implies ($1,044M cash + $200M loan draws) / 2.75 years; a bottom-up of $509M, then $452M, then $337M by period gives the same $1.6B) = about $1,605M; less cash $1,044M, less $200M of Sixth Street draws, less about $77M of risto-cel margin = about $284M. Add the loan's minimum-liquidity covenant ($80M after the first draw, $125M after the second) that makes about $125M of that cash unusable: about $410M, so $400M (the record also says $400M at $24). The $100M of debt is not due until 2033; burn rising with launch and the pivotal supports a 2027 to 2028 raise.",
+  "_checkNote": "The annual cost of $300M, the 2030.3 date and the arithmetic all hold up against the record. The raise was too low at $300M: the colleague left out the Sixth Street minimum-liquidity covenant (up to $125M of cash that cannot be spent), which takes the gap from about $284M to about $410M and matches the record's own $400M at $24."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "risto-cel-sickle-cell-disease",
+  "drug": "risto-cel (ristoglogene autogetemcel)",
+  "indication": "Severe sickle cell disease (adults and adolescents)",
+  "evidence": "BEACON (NCT05456880) is an open-label, single-arm Phase 1/2 pivotal study of 49 treated adults and adolescents with severe SCD and no comparator. Its primary endpoint, freedom from severe vaso-occlusive crises for 12 consecutive months (VF12), was met per independent adjudication at the prespecified interim (topline 2026-11-10, cutoff 2026-10-20; 31 patients had 12-month follow-up), but no VF12 rate or other number is disclosed. The only numbers are from the earlier n=31 cut (NEJM 2026-04-01): mean HbF above 60%, HbS below 40%, and no investigator-reported severe VOCs after engraftment.",
+  "vsStandard": "No comparison can be made on the record: it has no VF12 numbers for risto-cel and no head-to-head or cross-trial HbF or engraftment figures for Casgevy (approved, $99.2M sales in Q3 2026, sickle cell and beta-thalassemia combined) or Lyfgenia. Higher HbF and faster engraftment (neutrophils at a median of 17.5 days) are Beam's pitch, not a shown advantage, and risto-cel uses the same busulfan conditioning.",
+  "mechanism": "Not shown in the record. Casgevy is approved in SCD (US approval December 2023) and risto-cel raises fetal hemoglobin by blocking BCL11A binding at the HBG1/2 promoters, so the route looks similar, but the record does not name Casgevy's mechanism or cite human genetics, so validation is inferred rather than documented.",
+  "path": "The BLA is not filed as of 2026-11-28; Beam guides to as early as year-end 2026 (est. Q1 2027) and says FDA interactions on the package are complete (January 2026 release), but the record does not show FDA agreeing that single-arm data suffice (the point appears only as a bull-case assumption that Casgevy won on a single-arm dataset). The drug has orphan and RMAT designations and is in the CDRP pilot; an FDA decision is estimated for Q4 2027 to Q1 2028.",
+  "risk": "No pivotal numbers have been disclosed, so a small open-label dataset with cell-therapy manufacturing risk could draw an FDA CMC request, a restrictive label or a confirmatory-study demand, delaying approval into 2028.",
+  "provesIt": {
+   "event": "ASH oral presentation of interim BEACON data (VF12 rate, patients beyond the n=31 cut, safety, deaths); the BLA submission and FDA acceptance (est. 2027-03-31) would follow.",
+   "date": "2026-12-12"
+  },
+  "_checkNote": "Downgraded from Strong signal to Early signal: the effect on VF12 is undisclosed so \"clear effect\" cannot be tested, FDA acceptance of single-arm evidence and the mechanism validation are inferred from Casgevy, not documented in the record. Also removed the claim that risto-cel has higher HbF and faster engraftment than Casgevy (the record gives no Casgevy figures) and the unsupported HbF-persistence genetics claim."
+ }
+}

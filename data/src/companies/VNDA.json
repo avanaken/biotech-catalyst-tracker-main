@@ -1,0 +1,1045 @@
+{
+ "ticker": "VNDA",
+ "name": "Vanda Pharmaceuticals Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Washington, D.C.",
+ "website": "https://www.vandapharma.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. Checked the EDGAR filing list through 2026-11-24 (latest filings: Schedule 13D from the CEO on crossing 5% by option vesting, 2026-11-24; 8-K 2026-11-20 on the MSN patent settlement; Q3 10-Q 2026-10-29) and stocktitan headlines through 2026-11-11. Ticker VNDA on the Nasdaq Global Market (10-Q cover). A shareholder-rights plan (Series A Junior Participating Preferred certificate amended April 2024) is listed among the 10-Q exhibits. Re-checked 6 Dec 2026: the EDGAR submissions list shows nothing filed after the 24 Nov 2026 Schedule 13D (no financing, no Bysanti launch or Quimilza 8-K).",
+ "profile": "commercial_stage",
+ "oneLiner": "Vanda sells four US drugs (Fanapt for schizophrenia and bipolar I, Hetlioz, Ponvory for multiple sclerosis and, since May 2026, Nereus for motion-induced vomiting), holds an approved but not yet launched Fanapt follow-on (Bysanti) and awaits an FDA decision on Quimilza (imsidolimab) for generalized pustular psoriasis on 12 Dec 2026.",
+ "whyOnList": "The shares trade at about 1.0x 2026 revenue guided above $240M and near cash ($140.5M against a $235.8M market cap), and three dated events can move them: the Quimilza FDA decision on 12 Dec 2026, the Bysanti launch guided for Q4 2026 and the Hetlioz jet lag hearing from 14 Dec 2026. The model values the company at $4.00 a diluted share against a $3.90 price (+3%), so it is priced about right rather than cheap: the marketed drugs lost money after selling cost in 2026 (nine-month sales $172.1M against selling, general and administrative expense of $199.8M), and Quimilza carries most of the model's value.",
+ "therapeuticAreas": [
+  "Psychiatry",
+  "Rare disease",
+  "Neurology"
+ ],
+ "market": {
+  "price": 3.9,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 235.8,
+  "sharesBasicM": 60.47,
+  "sharesDilutedM": 64.84,
+  "sharesNote": "Basic 60,469,687 shares at 2026-10-22 (10-Q cover); the CEO's Schedule 13D (24 Nov 2026) cites 60,471,687 at 2026-11-17 from the transfer agent; 60.47M used. Market cap 3.90 x 60.47 = $235.8M. Pre-funded warrants and other warrants: none (no warrant note in the 10-Q; equity is common stock only, preferred none issued). Options 3,730,494 at a $12.78 weighted average strike (CEO's 1,520,000 options at $7.05 to $20.62) are all out of the money at $3.90, so the treasury method adds 0. Unvested RSUs 4,001,978 count in full (no exercise price). PSUs 364,999 at target (0-150% on relative total shareholder return to 2028), counted at target. Total options, RSUs and PSUs 8,097,472 at 2026-09-30 (10-Q), 6,135,078 shares still available for grant. Diluted = 60.47 + 0 + 4.002 + 0.365 = 64.84M. No convertible notes. No at-the-market sales or financing since the quarter (EDGAR list through 2026-11-24); a fixed $200M universal shelf (Form S-3 filed 2026-02-12, no sales agent named) is unused.",
+  "cashUSDm": 140.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, convertible notes, term loans or royalty financing in the 10-Q balance sheet (total liabilities $182.5M are payables and accruals $60.6M, product revenue allowances $94.4M, leases and other). Cash $140.5M = $61.9M cash and equivalents + $78.6M marketable securities. Lease liabilities (operating non-current $14.9M, finance non-current $2.3M plus current portions) are excluded; stockanalysis.com shows $22.0M of debt, which is these leases. Interest-bearing debt is zero.",
+  "quarterlyOpexUSDm": 93.3,
+  "runwayGuidance": "10-Q (29 Oct 2026): cash, equivalents and marketable securities and cash from product sales 'will be sufficient for at least the next 12 months'; no going-concern language. The 5 Aug 2026 release said cash was 'expected to fund operations through at least the end of 2027' and that operating expenses should fall 'by the end of 2026 and more substantially throughout 2027'; the 28 Oct release dropped the end-2027 wording and says only that operating expenses should 'decrease further in future quarters'. The 10-Q says the company 'may need or desire' additional capital. Cash fell $29.5M in Q3 2026 and $123.4M in nine months; operating cash use was $109.7M for nine months ($36.6M a quarter).",
+  "ltmRevenueUSDm": 229.3,
+  "consensusPriceTargetUSD": 11.38,
+  "analystRatingSummary": "stockanalysis.com (Nov 2026): 4 analysts, 3 Strong Buy and 1 Hold, mean target $11.38, median $10.50, range $4.50-$20.00; finviz (4 Dec 2026): 6 Buy, 3 Hold, 0 Sell, mean target $11.38. Fintel shows a mean of $11.64 and Oppenheimer initiated at Buy with a $10 target on 23 Sep 2026; H.C. Wainwright cut to $21 from $24 on 5 Nov 2026 (search summaries, not opened)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. No listed equity stakes or priority review vouchers found. The Court of Federal Claims suit for taking of trade secrets (filed May 2023, lost at trial court, appeal argued at the Federal Circuit on 7 Dec 2026 per the 10-Q) has no value counted. Accumulated deficit of $528M and a full valuation allowance on deferred tax assets imply loss carryforwards that the model's flat 21% tax ignores (unvalued upside). Research outside the modelled drugs is not charged anywhere in the model: VQW-765 (failed, on hold), VTR-297, the CFTR portfolio, the Fanapt long-acting injectable (Phase 3 NCT06961968) and iloperidone in hypertension (Phase 2), about $25M a year on the 10-Q project table (nine-month direct costs of $20.1M for those programs plus about $5.9M of indirect research cost).",
+ "thesis": {
+  "bull": [
+   "Quimilza is approved on 12 Dec 2026 and launches in Q1 2027: the model values it at $129M (about $1.98 a share at 80% odds), the largest positive line, in an orphan disease with a validated IL-36 receptor mechanism.",
+   "Operating expenses already fell 18% in Q3 2026 to $93.3M from $114.3M in Q2, and management says they fall further 'by the end of 2026 and more substantially throughout 2027'; every $10M a year of selling cost removed adds about $0.3 a share in a side run of the model.",
+   "Fanapt prescriptions grew 25% in Q3 2026, its 6% Sanofi royalty ends in November 2026, and Bysanti (data exclusivity to 20 Feb 2031) is the vehicle for keeping Fanapt patients after generic entry on 2 Nov 2027.",
+   "Cash of $140.5M with no debt means the shares are priced near cash for four marketed drugs and 2026 revenue guided above $240M.",
+   "Uncredited options: a win in the Hetlioz jet lag hearing (14 to 18 Dec 2026), the Hetlioz insomnia appeal, the positive Hetlioz delayed sleep-wake Phase 3 and the positive Nereus GLP-1 vomiting Phase 3."
+  ],
+  "bear": [
+   "The marketed drugs do not cover their selling cost: nine-month 2026 sales of $172.1M against SG&A of $199.8M and R&D of $93.0M gave a $137.6M operating loss, and FY2025 SG&A of $238.0M exceeded sales of $216.1M.",
+   "Cash fell $123.4M in nine months and $29.5M in Q3, about four to five quarters at those paces; management 'may need or desire' more capital, and $100M at $3.90 would be 25.6M new shares (42% of basic).",
+   "Generic Fanapt arrives 2 Nov 2027 under the Alembic licence (Fanapt was 56% of Q3 sales); Bysanti has no new efficacy data, its launch slipped from 'second half' to Q4 2026 and payers can require generic iloperidone first.",
+   "Hetlioz sales fell 21% in nine months and Delaware granted Teva and Apotex summary judgment of non-infringement on the '129 and '556 patents in September 2026; Nereus made $1.6M in Q3 against a $10-30M 2026 guide that the October release dropped.",
+   "The FDA has refused or held up tradipitant in gastroparesis (partial clinical hold) and Hetlioz in jet lag and insomnia, and litigation and control by the founder-CEO and a rights plan remain."
+  ],
+  "keyDebate": "Can Vanda cut selling and administrative cost from the Q3 pace of $238M a year to about $215M while Quimilza and Bysanti launch and Fanapt holds its patients through generic entry on 2 Nov 2027, before cash of $140.5M is used up?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-07",
+   "windowEnd": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "certainty": "fixed",
+   "event": "Federal Circuit oral argument on Vanda's appeal of the Court of Federal Claims ruling against its trade-secret taking claim (10-Q). Not valued in the model.",
+   "assetId": "",
+   "type": "Court ruling",
+   "importance": "low",
+   "posPct": 20,
+   "winLooksLike": "Court revives the claim; a loss ends it. Damages, if any, are years away.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000134717826000002/vnda-20260930.htm"
+  },
+  {
+   "date": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "dateLabel": "12 Dec 2026",
+   "certainty": "fixed",
+   "event": "FDA action on the Quimilza (imsidolimab) BLA for generalized pustular psoriasis (PDUFA target date 12 Dec 2026; BLA submitted Q4 2025, accepted with this date per the 6 May 2026 release).",
+   "assetId": "imsidolimab-gpp",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "Approval with a label covering GPP flares, no REMS and no boxed warning; launch in Q1 2027. A complete response letter or a delay would remove the lowest-risk new launch.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "BYSANTI (milsaperidone) US commercial launch in bipolar I and schizophrenia (FDA approved 20 Feb 2026; launch guidance moved from 'second half of 2026' in August to 'Q4 2026' in the 28 Oct release). No launch announcement was found through 6 Dec 2026.",
+   "assetId": "bysanti-bipolar-schizophrenia",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Launch announced by year-end with payer coverage that does not force a step through generic iloperidone; first prescriptions visible in IQVIA data in Q1 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+  },
+  {
+   "date": "2026-12-16",
+   "windowEnd": "2026-12-18",
+   "dateLabel": "14-18 Dec 2026",
+   "certainty": "fixed",
+   "event": "Five-day FDA administrative hearing before an Administrative Law Judge on HETLIOZ for jet lag disorder (14 to 18 Dec 2026). The hearing follows a D.C. Circuit ruling that set aside the FDA's refusal; the ALJ and Commissioner decisions follow later and are undated.",
+   "assetId": "hetlioz-non24-sms",
+   "type": "Regulatory proceeding",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "Hearing proceeds on schedule and the ALJ record favours Vanda; an eventual approval would add a jet lag indication, but the label would sit beside existing generics.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "estimated",
+   "event": "Quimilza first commercial sales if approved on 12 Dec 2026 (the company has not given a launch date).",
+   "assetId": "imsidolimab-gpp",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Launch within about a quarter of approval and first revenue reported with Q1 2027 results.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+  },
+  {
+   "date": "2027-02-18",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Mid-Feb to early Mar 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with 2027 guidance (Q4 2025 results were released 11 Feb 2026; no 2027 date announced). Watch 2026 revenue against the 'greater than $240 million' guide, Q4 cash, BYSANTI and NEREUS first sales and the promised drop in operating expenses.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "2026 revenue above $245M, Q4 operating expenses clearly below the $93.3M of Q3 (SG&A near $50M a quarter), year-end cash near $110M or better, and 2027 guidance that includes BYSANTI and Quimilza revenue.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "estimated",
+   "event": "D.C. Circuit decision on Vanda's challenge to the FDA refusal to hold a hearing on, or approve, the HETLIOZ insomnia sNDA (oral argument held 23 Sep 2026; decision pending, no date published; timing is an inference).",
+   "assetId": "hetlioz-non24-sms",
+   "type": "Court ruling",
+   "importance": "low",
+   "posPct": 35,
+   "winLooksLike": "Court orders a hearing or remands the sNDA; a loss ends the insomnia path.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Topline results of the BYSANTI Phase 3 trial as once-daily adjunct in major depressive disorder (NCT06830044; n=500 target, 55% enrolled at 28 Oct 2026; primary endpoint MADRS change at week 6). Guidance has slipped from Q1 2027 to H1 2027 and looks aggressive: ClinicalTrials.gov lists primary completion of March 2028.",
+   "assetId": "bysanti-mdd-adjunctive",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Statistically significant MADRS improvement over placebo at week 6 of at least about 2 points, with a safety profile in line with Fanapt; one trial may still leave a second trial to run.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+  },
+  {
+   "date": "2027-05-06",
+   "windowEnd": "2027-05-10",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results (Q1 2026 results came 6 May 2026). First full quarter of BYSANTI and first read on Quimilza.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Total revenue above $75M, BYSANTI prescriptions building, operating expenses near $75M or lower.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026031241/vnda8-k562026exhibit991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Mid-2027 (estimate)",
+   "certainty": "estimated",
+   "event": "HETLIOZ sNDA submission for delayed sleep-wake phase disorder after an FDA meeting (company says it intends to discuss the data with the FDA and file an sNDA; no date given). The 43-patient Phase 3 (NCT04652882) met its primary endpoint: sleep onset 37.1 minutes earlier than placebo, p=0.022.",
+   "assetId": "hetlioz-non24-sms",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "FDA agrees a single small Phase 3 plus prior work supports filing; label expansion would be the first DSWPD medicine but generic capsules compete.",
+   "sourceUrl": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-announces-positive-phase-iii-results-for-w3gij0529abr.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027",
+   "certainty": "guided",
+   "event": "FDA meeting on the NEREUS Study 3601 results and the regulatory path for an sNDA in GLP-1 vomiting. The release says feedback on the proposed sNDA is expected 'during 2027'. No filing date given.",
+   "assetId": "tradipitant-glp1-vomiting",
+   "type": "Regulatory meeting",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "FDA accepts Study 3601 (single 1 mg semaglutide challenge) as the pivotal study or asks for one modest confirmatory trial; a request for a titration-based trial would push approval beyond 2029.",
+   "sourceUrl": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-announces-positive-results-from-study-3601-of-89rgos2ui54k.html"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-10",
+   "dateLabel": "Early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results (Q2 2026 results came 5 Aug 2026).",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Positive operating cash flow trend visible and cash above $100M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026053308/vnda8-k852026exhibit991.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "estimated",
+   "event": "D.C. Circuit ruling on Vanda's petition against the FDA refusal of a hearing on NEREUS in gastroparesis (briefing completed in mid-November 2026; no argument date published). Timing is an inference. Not valued in the model.",
+   "assetId": "",
+   "type": "Court ruling",
+   "importance": "low",
+   "posPct": 25,
+   "winLooksLike": "Court orders a hearing; a loss ends gastroparesis and weakens Vanda's position with the FDA on tradipitant generally.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+  },
+  {
+   "date": "2027-10-28",
+   "windowEnd": "2027-11-04",
+   "dateLabel": "Late Oct to early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results (Q3 2026 came 28 Oct 2026).",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Operating loss close to break-even and BYSANTI above 40% of the old Fanapt prescription base.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+  },
+  {
+   "date": "2027-11-02",
+   "windowEnd": "2027-11-02",
+   "dateLabel": "2 Nov 2027",
+   "certainty": "fixed",
+   "event": "Alembic's licence to sell generic Fanapt (iloperidone) in the US begins on expiry of the '610 patent (settlement per the Q3 2026 10-Q). Other ANDA filers may follow; BYSANTI must carry the franchise.",
+   "assetId": "fanapt-schizophrenia-bipolar",
+   "type": "Loss of exclusivity",
+   "importance": "high",
+   "posPct": 15,
+   "winLooksLike": "Fanapt scripts have already migrated to BYSANTI so the revenue drop is limited; the model assumes 60% of Fanapt sales are lost in the year after entry. A different outcome is a later entry if another filer is blocked, which is not expected.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000134717826000002/vnda-20260930.htm"
+  },
+  {
+   "date": "2027-12-01",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to Q1 2028",
+   "certainty": "estimated",
+   "event": "NEREUS sNDA submission for vomiting prevention in GLP-1 therapy (needs the 2027 FDA meeting first; the standard 10-month review would put a decision in late 2028, after this window).",
+   "assetId": "tradipitant-glp1-vomiting",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Submission accepted for review with no request for new clinical trials.",
+   "sourceUrl": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-announces-positive-results-from-study-3601-of-89rgos2ui54k.html"
+  },
+  {
+   "date": "2028-01-01",
+   "windowEnd": "2028-04-30",
+   "dateLabel": "Early 2028",
+   "certainty": "estimated",
+   "event": "HETLIOZ DSWPD sNDA action if filed by mid-2027 (standard 10-month review; very uncertain timing).",
+   "assetId": "hetlioz-non24-sms",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "Approval of the DSWPD indication on one 43-patient Phase 3.",
+   "sourceUrl": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-announces-positive-phase-iii-results-for-w3gij0529abr.html"
+  },
+  {
+   "date": "2028-01-01",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028",
+   "certainty": "estimated",
+   "event": "Topline of the iloperidone long-acting injectable Phase 3 randomized-withdrawal study in schizophrenia (NCT06961968, n=400, primary completion estimated Nov 2027 per ClinicalTrials.gov; company gave no guided date). An LAI could extend the franchise beyond generic oral Fanapt.",
+   "assetId": "",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Significant delay in time to relapse versus placebo; supports an NDA in 2028.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06961968"
+  },
+  {
+   "date": "2028-02-17",
+   "windowEnd": "2028-03-02",
+   "dateLabel": "Mid-Feb to early Mar 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results (estimate from the 2026 pattern).",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Full-year 2027 revenue above $260M with a clear opex decline and cash above $60M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026007256/vnda8-k2112026exhibit991.htm"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-08",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "First quarter showing the effect of generic Fanapt entry; revenue stable or growing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026031241/vnda8-k562026exhibit991.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "fanapt-schizophrenia-bipolar",
+   "drug": "iloperidone",
+   "brand": "Fanapt",
+   "codes": "",
+   "indication": "Schizophrenia (adults) and acute manic or mixed episodes of bipolar I disorder",
+   "modality": "small molecule",
+   "target": "Dopamine D2 and serotonin 5-HT2A receptor antagonist",
+   "mechanism": "Atypical antipsychotic with high 5-HT2A and D2 affinity and low motor side effects.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved for schizophrenia in May 2009 and for acute manic or mixed episodes of bipolar I in 2024. Q3 2026 net sales $38.8M (+24% year on year, +8% on Q2); nine-month sales $104.3M (+24%), which projects to about $143M for 2026 against the $150-170M Fanapt and Bysanti product guide given in May and August; the October release replaced the product guide with total 2026 revenue 'greater than $240 million'. Alembic settlement (October 2026) gives a non-exclusive licence to sell generic Fanapt from 2 Nov 2027.",
+   "designations": "None",
+   "rights": "Vanda owns all US and Canadian rights (transferred by Novartis in the December 2014 settlement). A 6% royalty to Sanofi on US net sales ends in November 2026.",
+   "econType": "owned",
+   "netMarginPct": 13,
+   "econNote": "Margin set from the company's income statement, not the 40-55 guide. Nine months of 2026: product sales $172.1M, cost of goods $10.9M, SG&A $199.8M, R&D $93.0M, operating loss $137.6M; sales less cost of goods less SG&A was -$38.6M before any R&D (Q3 alone +$6.1M, helped by $7.0M of Hetlioz orders pulled into July). FY2025: SG&A $238.0M on $216.1M of sales; FY2024: $146.4M on $198.8M. Allocation used for every marketed line: steady-state SG&A of $215M (Q3 pace $238M a year, less an assumed 10% cut; management gives no figure), of which $18M is Quimilza's own team, $40M is general, legal and corporate cost spread by sales, and $157M is selling and marketing split by effort: Fanapt and Bysanti 58% ($91M; salesforce and television), Nereus 16% ($25M), Ponvory 14% ($22M), Hetlioz 12% ($19M). Fanapt on 2027 sales of $150M: cost of goods 4% ($6M; the 6% Sanofi royalty ends Nov 2026), selling $91M, general $25M, lifecycle R&D $8M (direct Fanapt cost $19.5M a year includes the long-acting injectable, which is not modelled) = $130M, so about 13% is kept. At the Q3 pace of $238M the same arithmetic leaves about 5%; at $200M about 22%.",
+   "peakSalesUSDm": 165,
+   "peakSalesBasis": "Run-rate $155M (Q3 2026 x 4). Nine-month sales of $104.3M put 2026 near $143M, below the old $150-170M guide, so 2027 is taken at about $165M (about 15% growth, slower than the 24% of 2026), the last year before generic entry on 2 Nov 2027. No consensus peak found. Bipolar adoption drives the growth.",
+   "currentAnnualSalesUSDm": 155,
+   "launchYear": 2010.0,
+   "yearsToPeak": 17,
+   "loeYear": 2027.85,
+   "loeBasis": "Settlement with Alembic (Q3 2026 10-Q): non-exclusive licence for generic Fanapt in the US from 2 Nov 2027, the expiry date of US Patent 8,586,610 (genotype method of treatment, 10-K: 'set to expire in 2027'). Other Orange Book method-of-treatment patents run to December 2031 (10-K); no other ANDA settlement or filer is disclosed, so more than one generic could start in November 2027 (not verified). A 2029 date is not supported.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and selling; risk is commercial and legal and sits in the 2027.85 loss-of-exclusivity date and the small-molecule erosion curve (40% of sales kept in the first full year after entry). Bysanti is valued separately, so Fanapt is not credited with a post-generic tail beyond the model curve.",
+   "keyTrial": "Registration trials (2009) in schizophrenia and the bipolar I mania trial (2024 label). Prescription data from IQVIA cited by the company: Q3 2026 TRx up 25% and new-to-brand up 18% year on year.",
+   "efficacy": "Marketed; sales and prescriptions growing 24-25% a year since the bipolar launch. Not a controlled-trial update.",
+   "safety": "Established label: QT prolongation, orthostasis, weight gain, boxed warnings class-standard for antipsychotics (dementia mortality). No new safety news.",
+   "evidenceGaps": "How many Fanapt patients move to Bysanti before generics; whether payers step through cheaper generic iloperidone; whether other ANDA filers follow Alembic; how far selling cost falls.",
+   "nextCatalyst": "Q4 2026 results (Feb 2027); generic entry 2 Nov 2027.",
+   "competition": "Atypical antipsychotics in schizophrenia and bipolar I: Abilify and generic aripiprazole, Rexulti (Otsuka/Lundbeck), Vraylar (AbbVie), Latuda and generic lurasidone, Caplyta (Intra-Cellular, now J&J), Cobenfy (BMS) and generic quetiapine, olanzapine, risperidone. The company says the antipsychotic class is worth about $20B. Fanapt's $155M is under 1% of that, and it has grown by marketing spend rather than superiority.",
+   "categoryName": "Schizophrenia and bipolar I: atypical antipsychotics",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Rexulti/brexpiprazole (Otsuka, Lundbeck), Vraylar/cariprazine (AbbVie), Caplyta/lumateperone (Intra-Cellular Therapies), Abilify/aripiprazole (Otsuka), Latuda/lurasidone (Sunovion), Cobenfy/xanomeline-trospium (Bristol Myers Squibb), Fanapt/iloperidone (Vanda)",
+   "risks": [
+    "Generic Fanapt from 2 Nov 2027 under the Alembic licence; more filers possible",
+    "Selling cost stays near $238M a year, leaving about 5% margin",
+    "Payors prefer cheap generic atypicals",
+    "Bysanti may not retain Fanapt patients"
+   ],
+   "sources": [
+    {
+     "name": "Vanda Q3 2026 results release (EX-99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+    },
+    {
+     "name": "Vanda Form 10-Q, quarter ended 2026-09-30 (Fanapt royalty, Alembic settlement)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000134717826000002/vnda-20260930.htm"
+    },
+    {
+     "name": "Vanda Form 10-K FY2025 (patents)",
+     "date": "2026.02.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026007460/vnda-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "bysanti-bipolar-schizophrenia",
+   "drug": "milsaperidone",
+   "brand": "BYSANTI",
+   "codes": "VHX-896, P88",
+   "indication": "Acute manic or mixed episodes of bipolar I disorder and schizophrenia (adults)",
+   "modality": "small molecule",
+   "target": "Dopamine D2 and serotonin 5-HT2A receptor antagonist",
+   "mechanism": "Active metabolite of iloperidone (P88); a Fanapt follow-on with its own exclusivity.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 20 Feb 2026 for acute manic or mixed episodes of bipolar I and for schizophrenia (adults), on pharmacokinetic bridging to Fanapt. US launch guidance moved from 'second half of 2026' (Q2 release, 5 Aug 2026) to 'Q4 2026' (Q3 release, 28 Oct 2026); no launch release or 8-K was found through 6 Dec 2026, and the price is not published. Data exclusivity to 20 Feb 2031; the company says multiple patents, the latest to 31 May 2044.",
+   "designations": "None found",
+   "rights": "Wholly owned by Vanda; no licensor royalty found in the 10-K or 10-Q.",
+   "econType": "owned",
+   "netMarginPct": 13,
+   "econNote": "Same selling platform as Fanapt, so it carries the franchise's allocated cost (see Fanapt): after Fanapt's own generic erosion the franchise sales fall to about $75M in 2031 against $165M before generics, so the model uses 13%, equal to Fanapt's, on the assumption that the salesforce shrinks with sales. No royalty found in the 10-K or 10-Q. The first three launch years carry the model's own launch-margin ramp.",
+   "peakSalesUSDm": 70,
+   "peakSalesBasis": "Bysanti is the active metabolite of iloperidone (shown bioequivalent), approved on the Fanapt datasets with no new efficacy trial and the same label (Psychiatric Times, 20 Feb 2026). It can only sell to patients who would otherwise take Fanapt or generic iloperidone, so peak sales are the part of the $165M Fanapt franchise it keeps after generics plus modest growth. It is not rated therapeutically equivalent to generic iloperidone, so pharmacists cannot substitute, but payers can require the generic first. Assumed $70M by 2031 (about 40% of the franchise's 2027 sales); Fanapt's eroded tail adds about $8M, so the franchise holds about $75M against $165M. A $200M peak would keep more than all of Fanapt's sales; $300M has no support. Includes converted Fanapt volume; the Fanapt line erodes in the model, so this is a hand-off, and Bysanti's first sales in 2027 are small (about $2M).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.0,
+   "yearsToPeak": 5,
+   "loeYear": 2032.6,
+   "loeBasis": "Data exclusivity (new chemical entity, 5 years) ends 20 Feb 2031. A generic can file a Paragraph IV certification from 20 Feb 2030, which starts a 30-month stay that runs to a limit of 7.5 years after approval (about Aug 2033). 2032.6 is used as a point inside that range. Patents the company says run to 2044 were not tested, and the 10-K says new chemical entity patent applications were still pending; they are not counted.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved by the FDA on 20 Feb 2026 (two Vanda releases, the 8-K and the 10-Q). It has not launched as of 6 Dec 2026; the risk is commercial and sits in peak sales and the ramp.",
+   "keyTrial": "Approval rested on a bioequivalence-based bridge to Fanapt (Vanda started the Fanapt/BYSANTI bioequivalence study in 2021; NDA accepted May 2025). ClinicalTrials.gov: bioequivalence study NCT04969211 (VHX-896 vs iloperidone tablets, healthy volunteers) and NCT06494397 (steady-state PK).",
+   "efficacy": "No new efficacy trial: the label rests on the Fanapt dataset and bioequivalence. Management calls it a franchise extension, not a new efficacy advance.",
+   "safety": "Expected to mirror Fanapt (same active moiety family); label detail not read.",
+   "evidenceGaps": "Price and payor coverage versus generic iloperidone; no switching data; launch date not confirmed (already slipped a quarter); patent estate untested.",
+   "nextCatalyst": "US launch, guided Q4 2026; first sales with Q1 2027 results (early May 2027).",
+   "competition": "Same class as Fanapt: Rexulti, Vraylar, Caplyta, Abilify and generics. BYSANTI is not rated therapeutically equivalent to generic iloperidone, so pharmacists cannot substitute between them, but payors can require generic iloperidone first.",
+   "categoryName": "Schizophrenia and bipolar I: atypical antipsychotics",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Rexulti/brexpiprazole (Otsuka, Lundbeck), Vraylar/cariprazine (AbbVie), Caplyta/lumateperone (Intra-Cellular Therapies), Abilify/aripiprazole (Otsuka), Latuda/lurasidone (Sunovion), Cobenfy/xanomeline-trospium (Bristol Myers Squibb), Bysanti/milsaperidone (Vanda)",
+   "risks": [
+    "Payors force generic iloperidone first",
+    "Launch slips again or is slow with a constrained salesforce",
+    "Franchise patients do not convert before Fanapt generics arrive (2 Nov 2027)",
+    "Patent estate untested before 2031"
+   ],
+   "sources": [
+    {
+     "name": "Vanda Q1 2026 results release (EX-99.1): Bysanti approved 20 Feb 2026",
+     "date": "2026.05.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026031241/vnda8-k562026exhibit991.htm"
+    },
+    {
+     "name": "Vanda Q3 2026 results release (EX-99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+    },
+    {
+     "name": "Vanda Form 10-K FY2025",
+     "date": "2026.02.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026007460/vnda-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "bysanti-mdd-adjunctive",
+   "drug": "milsaperidone",
+   "brand": "BYSANTI",
+   "codes": "VHX-896",
+   "indication": "Adjunctive treatment of major depressive disorder (MDD)",
+   "modality": "small molecule",
+   "target": "Dopamine D2 and serotonin 5-HT2A receptor antagonist",
+   "mechanism": "Atypical antipsychotic used as an add-on to an antidepressant.",
+   "stage": "Phase 3",
+   "stageDetail": "One Phase 3 (NCT06830044, n=500 target, 54 US and European sites) was 55% enrolled on 28 Oct 2026; topline guidance has slipped from 'Q1 2027' (6 May release) to 'first half of 2027' (5 Aug and 28 Oct releases); ClinicalTrials.gov lists primary completion of March 2028.",
+   "designations": "None",
+   "rights": "Wholly owned by Vanda.",
+   "econType": "owned",
+   "netMarginPct": 15,
+   "econNote": "Incremental adjunct sales on the Bysanti platform, so no new salesforce, but selling cost per dollar in an adjunct market against generic aripiprazole is high and exclusivity is short: 15%, about the franchise margin of 13% plus a little for the incremental nature.",
+   "peakSalesUSDm": 50,
+   "peakSalesBasis": "Incremental sales above the Bysanti bipolar and schizophrenia line: $50M, below that line's $70M. Adjunctive depression is crowded with Rexulti, Vraylar and cheap generic aripiprazole, and exclusivity after a mid-2029 launch is about 3 years (to 2032.6). No consensus figure found. The $60M remaining cost is an estimate, not company disclosure, and drives most of the line's negative value.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 5,
+   "loeYear": 2032.6,
+   "loeBasis": "Same as BYSANTI (exclusivity to Feb 2031 plus a possible 30-month stay); a new-indication supplement would add three years of clinical-investigation exclusivity only for the MDD use.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 50,
+   "posRationale": "Base rate for a Phase 3 in psychiatry about 50%. Adjusted down: one unreplicated trial (adjunctive MDD programs usually need two positive trials), no Phase 2 in MDD found for this molecule, a placebo response problem typical of MDD, and timing that may slip. Approval needs a positive readout (45) and a second trial or FDA acceptance of one (about 55 of those), giving about 25. Remaining cost of $60M is an estimate for a second trial and filing; not verified.",
+   "keyTrial": "NCT06830044: Phase 3, randomised, double-blind, placebo-controlled, quadruple-masked; n=500 target; primary endpoint change in MADRS at week 6; secondary CGI-S and CGI-C.",
+   "efficacy": "None reported.",
+   "safety": "None reported; class effects of atypical antipsychotics apply.",
+   "evidenceGaps": "Dose, background antidepressant mix and any Phase 2 data are not public; whether FDA will accept one trial.",
+   "nextCatalyst": "Topline results, guided H1 2027.",
+   "competition": "Adjunctive MDD: Rexulti (brepiprazole, Otsuka/Lundbeck), Vraylar (AbbVie), Abilify and generic aripiprazole, Seroquel XR and generic quetiapine, Spravato (J&J), and Auvelity (Axsome).",
+   "categoryName": "Adjunctive major depressive disorder",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Rexulti/brexpiprazole (Otsuka, Lundbeck), Vraylar/cariprazine (AbbVie), Abilify/aripiprazole (Otsuka), Seroquel XR/quetiapine (AstraZeneca), Spravato/esketamine (J&J), Auvelity (Axsome)",
+   "risks": [
+    "Trial misses on a high placebo response",
+    "FDA wants a second trial",
+    "Under 3.5 years of exclusivity left at launch",
+    "Timing slips past H1 2027 (already moved once)"
+   ],
+   "sources": [
+    {
+     "name": "Vanda Q3 2026 results release (EX-99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06830044",
+     "date": "2026.09.24",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06830044"
+    }
+   ]
+  },
+  {
+   "id": "imsidolimab-gpp",
+   "drug": "imsidolimab",
+   "brand": "Quimilza",
+   "codes": "ANB019",
+   "indication": "Generalized pustular psoriasis (GPP)",
+   "modality": "monoclonal antibody (IL-36 receptor)",
+   "target": "IL-36 receptor",
+   "mechanism": "Humanized IgG4 antibody that blocks IL-36 receptor signalling, the pathway behind GPP flares.",
+   "stage": "Filed",
+   "stageDetail": "BLA submitted Q4 2025 (December), accepted with a PDUFA target action date of 12 Dec 2026 (first stated 6 May 2026). EU orphan designation granted 24 Aug 2026. Pivotal data published in NEJM Evidence on 28 Apr 2026.",
+   "designations": "EU orphan designation (24 Aug 2026); US orphan status not confirmed",
+   "rights": "Vanda holds exclusive worldwide rights under a January 2025 licence from AnaptysBio: $10M upfront and $5M supply paid; up to $35M of remaining milestones ($5M each for first US and EU approval, $25M sales milestone) and a 10% royalty on global net sales owed to AnaptysBio. The royalty and milestones are costs to Vanda.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned rare-disease biologic licensed from AnaptysBio. Guide 60-70 less the 10% royalty is the starting point; cost kept: royalty 10%, cost of goods about 10% (assumed for an antibody; not disclosed), a small dermatology and medical team of about $18M (about 20% of $100M of sales), general cost about 5% and lifecycle work (pediatric, EU, post-approval studies) about 10% = 45%. The $5M US approval milestone is in remaining cost (15 + 5 = $20M); the $5M EU and $25M sales milestones are not deducted.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "No consensus peak found. Spevigo (spesolimab), the approved IL-36 receptor antibody since 2022 for flares and since 2024 for prevention, is the benchmark, but its sales could not be found: Boehringer Ingelheim does not list it among its top products, LEO Pharma said it would add under 1% to its 2025 revenue growth with three months of sales, and LEO paid Boehringer EUR 90M upfront plus tiered royalties and milestones in 2025 (a price that points to sales well below $300M). One third-party page estimates EUR 200-400M for 2024; it is not a company figure and is not relied on. As a second entrant behind an approved drug, with data in 45 patients and flare treatment the most likely label (GEMINI-2, the prevention study, was ended early; the BLA scope is not public), the model takes $100M, about 25-35% of a $300M market. At about $200k net a year this is about 500 treated patients.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.1,
+   "yearsToPeak": 5,
+   "loeYear": 2038.9,
+   "loeBasis": "12 years of biologic reference-product exclusivity from a 12 Dec 2026 approval gives 12 Dec 2038. The company says patents run into the late 2030s.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 80,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed-to-approval base rate about 90% (PROB: 85-95 for clean pivotal data without an advisory committee, 40-70 for a contested dataset). Held at 80: one pivotal trial of 45 patients (primary 8 of 15 on each dose versus 2 of 15 on placebo), the reported p-value differs between sources (0.0131 at topline; about 0.023 later; not on ClinicalTrials.gov), GEMINI-2 was terminated early by the sponsor in July 2024, this is the sponsor's first biologic and the manufacturing and inspection record is unknown, and the FDA has refused several Vanda applications. Supports: the FDA approved Spevigo on 53 patients, orphan disease, validated mechanism, rapid onset, no safety imbalance on the registry. Approval and next catalyst are the same event (12 Dec 2026).",
+   "keyTrial": "GEMINI-1 (NCT05352893): Phase 3, randomised, double-blind, placebo-controlled, n=45 (15 per arm), single IV dose of 750 mg or 300 mg or placebo, primary endpoint GPPPGA 0 or 1 at week 4. GEMINI-2 (NCT05366855): long-term relapse-prevention extension, n=42, terminated July 2024, 200 mg SC.",
+   "efficacy": "GEMINI-1, ClinicalTrials.gov results: GPPPGA clear or almost clear at week 4 in 8 of 15 (53%) on 750 mg, 8 of 15 (53%) on 300 mg and 2 of 15 (13%) on placebo; p about 0.023 per a secondary summary of the NEJM Evidence paper and 0.0131 for the 750 mg arm at topline per an earlier trade report (not checked against the paper). Pustulation (PRS 0 or 1) at week 1: 6, 10 and 2 patients. GEMINI-2: among eight placebo-randomised responders 63% flared versus none of eight on monthly SC imsidolimab (trade report).",
+   "safety": "Adverse-event counts on ClinicalTrials.gov: serious events 0 of 15 in each imsidolimab arm and 1 of 15 on placebo in GEMINI-1; label and warnings are not yet public.",
+   "evidenceGaps": "Small sample; p-value conflict; no head-to-head data versus Spevigo; the sponsor ended GEMINI-2 early; BLA scope (flare only or also prevention), manufacturing inspection status, price and payor positioning not public; Spevigo sales not found.",
+   "nextCatalyst": "FDA action on 12 Dec 2026 (PDUFA).",
+   "competition": "Spevigo (spesolimab, Boehringer Ingelheim, now LEO Pharma; approved in more than 40 countries) was the first approved GPP drug, with flare treatment and prevention labels; imsidolimab would be a second IL-36 receptor antibody. Spevigo sales were not found in any page opened. Other options are acitretin, cyclosporine, methotrexate and TNF, IL-17 and IL-23 inhibitors used off-label.",
+   "categoryName": "Generalized pustular psoriasis: IL-36 receptor antibodies",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Spevigo/spesolimab (Boehringer Ingelheim, LEO Pharma), Quimilza/imsidolimab (Vanda, licensed from AnaptysBio)",
+   "risks": [
+    "Complete response letter or delay on 12 Dec 2026",
+    "Second entrant behind an established IL-36 drug, with a small and unproven market",
+    "10% royalty and milestones to AnaptysBio",
+    "Fixed selling team cost on an ultra-rare disease"
+   ],
+   "sources": [
+    {
+     "name": "Vanda Q3 2026 results release (EX-99.1): PDUFA 12 Dec 2026",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+    },
+    {
+     "name": "Vanda Q1 2026 results release (EX-99.1): BLA accepted",
+     "date": "2026.05.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026031241/vnda8-k562026exhibit991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov GEMINI-1 NCT05352893",
+     "date": "2026.09.01",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05352893"
+    },
+    {
+     "name": "ClinicalTrials.gov GEMINI-2 NCT05366855",
+     "date": "2026.09.01",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05366855"
+    },
+    {
+     "name": "Vanda EADV 2026 poster release",
+     "date": "2026.10.02",
+     "url": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-announces-presentation-at-2026-eadv-annual-vocd6xzri7w9.html"
+    },
+    {
+     "name": "Vanda Form 10-Q (AnaptysBio licence terms)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000134717826000002/vnda-20260930.htm"
+    }
+   ]
+  },
+  {
+   "id": "nereus-motion-sickness",
+   "drug": "tradipitant",
+   "brand": "NEREUS",
+   "codes": "VLY-686",
+   "indication": "Prevention of vomiting induced by motion (adults)",
+   "modality": "small molecule",
+   "target": "Neurokinin-1 (NK-1) receptor",
+   "mechanism": "Oral NK-1 antagonist acting at the area postrema and nucleus tractus solitarius.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 30 Dec 2025 (10-K). Commercially available in the US from May 2026 through the direct-to-consumer site nereus.us; sales-force promotion began in Q3 2026. Net sales $1.0M in Q2 and $1.6M in Q3 2026; nine-month sales $2.6M. The 2026 guide of $10-30M from NEREUS (May 2026) was not repeated in October; total 2026 revenue guidance is now 'greater than $240M'.",
+   "designations": "None",
+   "rights": "Vanda holds exclusive worldwide rights from Eli Lilly (2012 licence). Paid $15.0M to date including a $10.0M approval milestone in Q1 2026; remaining $5.0M on first EU approval and up to $80.0M of sales milestones; tiered royalties up to the low double digits.",
+   "econType": "owned",
+   "netMarginPct": 8,
+   "econNote": "Launch-stage consumer drug. Cost kept at steady state on $40M of sales: cost of goods about 5%, Lilly royalty about 10% (tiered, up to the low double digits), selling and direct-to-consumer advertising about $20M (50%), general cost 5%, lifecycle R&D (open-label safety study) 10%, leaving about 20% at scale; 8% is used because today's selling spend (about $25M a year allocated) against $6.4M of sales is a loss the model's launch ramp cannot show (negative margins are not allowed), roughly $20M a year in 2027 that is not charged. Sales milestones up to $80M owed to Lilly are not deducted.",
+   "peakSalesUSDm": 40,
+   "peakSalesBasis": "Run-rate $6.4M (Q3 2026 x 4) after five months on sale, with revenue still constrained for wholesaler stocking. Cash price is $85 a capsule (nereus.us, once-daily dosing, minimum order two capsules; the page also shows a $255 insurance list price), so $40M is about 470,000 capsules a year, against over-the-counter dimenhydrinate and meclizine and the scopolamine patch. Q3 growth of $0.6M after a month of promotion does not support a $75M peak; no consensus found. The company's $10-30M 2026 guide was dropped in October (nine months $2.6M).",
+   "currentAnnualSalesUSDm": 6.4,
+   "launchYear": 2026.4,
+   "yearsToPeak": 6,
+   "loeYear": 2030.99,
+   "loeBasis": "FDA new-chemical-entity exclusivity expires 30 Dec 2030 (10-K). Lilly's compound patent expired in the US in June 2024; the company has pending applications whose latest expiry is 2036, not granted and not counted.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved 30 Dec 2025 and on sale; risk is demand and price and sits in peak sales and the ramp.",
+   "keyTrial": "Motion Syros (NCT04327661) and Motion Serifos (NCT05903924), placebo-controlled Phase 3 trials in motion sickness; Motion Delos open-label safety (NCT06138613, estimated completion Sept 2027).",
+   "efficacy": "Motion Syros (company, via a search summary of the approval release): vomiting 18.3-19.5% with NEREUS versus 44.3% with placebo (p<0.0001). Not re-read in the label.",
+   "safety": "Label not read; 10-Q describes no safety issue.",
+   "evidenceGaps": "Net price, refill rate and conversion from nereus.us are not disclosed; episodic use limits recurring revenue; label detail not verified.",
+   "nextCatalyst": "Q4 2026 results (Feb 2027) for second full-quarter launch trajectory.",
+   "competition": "Scopolamine patches (Transderm Scop and generics), and over-the-counter dimenhydrinate (Dramamine) and meclizine (Bonine). NEREUS is the first new prescription medicine for motion-induced vomiting in over 40 years, per the company, but must justify a prescription and cash price against inexpensive alternatives.",
+   "categoryName": "Motion sickness: vomiting prevention",
+   "categoryArea": "Gastroenterology and neurology",
+   "categoryComparators": "Transderm Scop/scopolamine (Baxter and generics), Dramamine/dimenhydrinate (Prestige), Bonine/meclizine (Prestige), Nereus/tradipitant (Vanda)",
+   "risks": [
+    "Slow direct-to-consumer adoption and low refills at an $85 cash price",
+    "Low price tolerance against OTC alternatives",
+    "NCE exclusivity ends Dec 2030 with no granted later patents",
+    "Lilly royalty and sales milestones; launch spend runs ahead of sales"
+   ],
+   "sources": [
+    {
+     "name": "Vanda Q3 2026 results release (EX-99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+    },
+    {
+     "name": "Vanda Form 10-K FY2025 (approval 30 Dec 2025, patents, NCE exclusivity)",
+     "date": "2026.02.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026007460/vnda-20251231.htm"
+    },
+    {
+     "name": "Vanda Form 10-Q (Lilly licence terms)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000134717826000002/vnda-20260930.htm"
+    }
+   ]
+  },
+  {
+   "id": "tradipitant-glp1-vomiting",
+   "drug": "tradipitant",
+   "brand": "NEREUS",
+   "codes": "VLY-686",
+   "indication": "Prevention of vomiting associated with GLP-1 receptor agonist therapy",
+   "modality": "small molecule",
+   "target": "Neurokinin-1 (NK-1) receptor",
+   "mechanism": "Oral NK-1 antagonist that blocks the vomiting centre response to GLP-1 agonists.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 Study 3601 (VP-VLY-686-3601; ClinicalTrials.gov record matched as NCT07446439, completed 15 Sep 2026) read out positive on 27 Oct 2026. No sNDA filed; Vanda plans to discuss the results with the FDA, with the meeting and feedback expected 'during 2027'. The FDA has refused tradipitant in gastroparesis (D.C. Circuit petition pending, briefing finished in mid-November) and in April 2026 Vanda sued over a partial clinical hold on a 52-week gastroparesis safety study that the FDA tied to a 9-month non-rodent toxicity study Vanda has declined to run.",
+   "designations": "None",
+   "rights": "Wholly owned; same Lilly licence as the motion sickness line (royalty up to low double digits).",
+   "econType": "owned",
+   "netMarginPct": 15,
+   "econNote": "Same economics as the motion sickness line at scale: cost of goods 5%, Lilly royalty about 10%, selling about 50% for a prescriber and payor product, general cost 5%, lifecycle 15 = 15%.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "No consensus peak found. $100M is about 1.2M capsules a year at the $85 cash price (for example 400,000 dose-start courses of three capsules); the trial effect is a 15.5-point fall in any vomiting after one 1 mg semaglutide dose, almost all of it on days 1 and 2, so use is episodic at dose starts, not chronic, against cheap generic ondansetron. Price, payor coverage and prescriber demand not verified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.0,
+   "yearsToPeak": 4,
+   "loeYear": 2031.9,
+   "loeBasis": "NCE exclusivity for tradipitant ends 30 Dec 2030; a new-indication supplement would add three years of clinical-investigation exclusivity for this use, to about late 2031 or 2032 if approved around 2029. Pending patent applications to 2036 are not counted. Only about three years of sales remain after a 2029 launch.",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 45,
+   "posRationale": "Base rate for Phase 3 to approval in gastroenterology about 45. Positive: significant primary (43.0% versus 58.5%, p=0.006) and key secondary (p=0.002), consistent with Phase 2. Negative: no filing or FDA alignment; a single 1 mg challenge without titration; a modest absolute effect; no safety rates reported; chronic or repeated GLP-1 use may trigger the 9-month non-rodent toxicity study the FDA has required for extended dosing in the gastroparesis hold; and the FDA's refusal history on this molecule. posNextCatalyst (50) is the chance the 2027 FDA meeting accepts the dataset or asks only for modest further work; posApproval (25) is the cumulative chance, lowered for the toxicity-study and FDA-history risk.",
+   "keyTrial": "Study 3601 (VP-VLY-686-3601): Phase 3, randomised, placebo-controlled; n=306 analysed per the release (142 tradipitant, 164 placebo); ClinicalTrials.gov NCT07446439 lists 376 enrolled; single 1 mg semaglutide challenge in healthy overweight or obese adults; NEREUS dose not stated in the release.",
+   "efficacy": "Any vomiting (primary): 43.0% (61/142) versus 58.5% (96/164), p=0.006 (27% relative reduction). Vomiting plus worst nausea 3 or more (key secondary): 33.1% versus 50.6%, p=0.002. Post hoc: frequent multi-day vomiting 6.3% versus 15.9% (p=0.008); more than 10 episodes 2.8% versus 14.6% (p=0.0003).",
+   "safety": "Described as generally well tolerated, with no new safety signals; no adverse-event rates in the release.",
+   "evidenceGaps": "Not tested with titration or chronic dosing; no nausea-only endpoint result; ClinicalTrials.gov enrolment (376) differs from the analysed 306; no FDA feedback; repeated dosing safety; payor willingness.",
+   "nextCatalyst": "FDA meeting on the sNDA path during 2027 (company guidance).",
+   "competition": "No approved drug for GLP-1 induced vomiting. Patients use dose titration, ondansetron and other antiemetics off-label; Zofran generics are cheap. Other NK-1 antagonists (aprepitant, Emend and generics; rolapitant) are approved for chemotherapy-induced vomiting, not this use.",
+   "categoryName": "GLP-1 induced nausea and vomiting",
+   "categoryArea": "Gastroenterology and metabolism",
+   "categoryComparators": "Ondansetron/Zofran generics (off-label), Emend/aprepitant (Merck, off-label), Varubi/rolapitant (TerSera), dose-titration of Wegovy and Zepbound (Novo Nordisk, Eli Lilly), Nereus/tradipitant (Vanda)",
+   "risks": [
+    "FDA wants a titration-based or second trial, or the 9-month toxicity study",
+    "FDA relationship and gastroparesis refusal and clinical hold",
+    "Modest absolute effect, episodic use and payors unwilling to cover",
+    "About 3 years of exclusivity after a 2029 launch"
+   ],
+   "sources": [
+    {
+     "name": "Vanda Study 3601 results release",
+     "date": "2026.10.27",
+     "url": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-announces-positive-results-from-study-3601-of-89rgos2ui54k.html"
+    },
+    {
+     "name": "ClinicalTrials.gov Thetis NCT07446439",
+     "date": "2026.10.01",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07446439"
+    },
+    {
+     "name": "Vanda Q3 2026 results release (EX-99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+    }
+   ]
+  },
+  {
+   "id": "ponvory-relapsing-ms",
+   "drug": "ponesimod",
+   "brand": "PONVORY",
+   "codes": "ACT-128800",
+   "indication": "Relapsing forms of multiple sclerosis (US and Canada)",
+   "modality": "small molecule",
+   "target": "Sphingosine-1-phosphate receptor 1 (S1P1) modulator",
+   "mechanism": "Selective S1P1 modulator that keeps lymphocytes in lymph nodes.",
+   "stage": "Approved",
+   "stageDetail": "Marketed in the US; Vanda bought US and Canadian rights from Actelion (Janssen) in December 2023 for $104.9M. Q3 2026 net sales $7.7M (up 10% year on year, down 2% on Q2); nine-month sales $21.9M; FY2025 $27.4M.",
+   "designations": "None",
+   "rights": "Vanda owns all US and Canadian rights; no royalty. A pediatric study is run with a third party and the cost is shared equally.",
+   "econType": "owned",
+   "netMarginPct": 3,
+   "econNote": "Specialty neurology drug in a crowded class. Allocated cost on 2027 sales of $32M: cost of goods 4%, selling about $22M (14% of the $157M selling pool), general cost about $5M, lifecycle and pediatric study cost about $5M (shared equally with a third party) = about 97%, so 3% is kept. No royalty. Bought for $104.9M in December 2023, it now sells $31M a year and earns about nothing after the selling cost it carries.",
+   "peakSalesUSDm": 33,
+   "peakSalesBasis": "Run-rate $31M (Q3 2026 x 4); Q3 net sales $7.7M (+10% year on year, -2% on Q2), growth from price not volume (nine months $21.9M, +11%). Assumes about $33M before the November 2029 compound-patent expiry. No royalty (Vanda owns US and Canadian rights outright).",
+   "currentAnnualSalesUSDm": 31,
+   "launchYear": 2021.5,
+   "yearsToPeak": 6,
+   "loeYear": 2029.9,
+   "loeBasis": "Compound patent (Reissue 43,728 with patent-term extension) expires November 2029 (10-K); NCE exclusivity ended March 2026; a crystalline-form patent runs to May 2032 and method-of-treatment patents to 2035-2042, untested. No ANDA filer found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and selling; risk is commercial.",
+   "keyTrial": "OPTIMUM (NCT02425644), Phase 3 versus teriflunomide, n=1,133 (label trial; not re-verified in this pass).",
+   "efficacy": "Marketed; sales stable at about $7-8M a quarter. OPTIMUM trial result not re-read.",
+   "safety": "Class S1P warnings (infection, macular edema, bradycardia); not re-read.",
+   "evidenceGaps": "Real-world share and persistence not disclosed; pediatric study outcome.",
+   "nextCatalyst": "Quarterly sales with Q4 2026 results (Feb 2027).",
+   "competition": "Relapsing MS has many oral and infusion options: Gilenya and generic fingolimod, Mayzent (Novartis), Zeposia (Bristol Myers Squibb), Aubagio and generic teriflunomide, Ocrevus (Roche), Kesimpta (Novartis). Ponvory has a small share and holds sales through price.",
+   "categoryName": "Relapsing multiple sclerosis: S1P modulators",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Zeposia/ozanimod (Bristol Myers Squibb), Mayzent/siponimod (Novartis), Gilenya/fingolimod (Novartis and generics), Ponvory/ponesimod (Vanda)",
+   "risks": [
+    "Flat volume with generic S1P competition",
+    "Compound patent expires Nov 2029 (crystalline form to May 2032, method patents 2035-2042, untested)",
+    "Cost to sell exceeds gross profit at this scale"
+   ],
+   "sources": [
+    {
+     "name": "Vanda Q3 2026 results release (EX-99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+    },
+    {
+     "name": "Vanda Form 10-K FY2025 (Ponvory patents)",
+     "date": "2026.02.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026007460/vnda-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "hetlioz-non24-sms",
+   "drug": "tasimelteon",
+   "brand": "HETLIOZ and HETLIOZ LQ",
+   "codes": "VEC-162",
+   "indication": "Non-24-hour sleep-wake disorder (adults) and nighttime sleep disturbances in Smith-Magenis syndrome (capsules from age 16; LQ oral suspension ages 3-15)",
+   "modality": "small molecule",
+   "target": "Melatonin MT1 and MT2 receptor agonist",
+   "mechanism": "Melatonin receptor agonist that entrains the circadian clock.",
+   "stage": "Approved",
+   "stageDetail": "Approved 2014 (Non-24) and 2020 (SMS). Generic capsules (Teva, Apotex, then MSN) on sale since Q1 2023. Q3 2026 net sales $21.7M including $7.0M of orders shipped 29 Jun and recognised 1 Jul; Q2 2026 was $5.6M; Q2 plus Q3 $27.3M, about $13.7M a quarter; nine-month sales $43.2M, down 21%; FY2025 $71.4M and FY2024 $76.7M. In September 2026 the Delaware court granted Teva and Apotex summary judgment of non-infringement on the '129 and '556 capsule patents (Vanda is 'evaluating future options'). A 16 Nov 2026 settlement lets MSN launch generic Hetlioz LQ in Q1 2040 (earlier in defined cases). Positive delayed sleep-wake Phase 3 on 29 Sep 2026; jet lag hearing 14-18 Dec 2026; insomnia appeal argued 23 Sep 2026 and pending.",
+   "designations": "Orphan (Non-24, SMS)",
+   "rights": "Vanda owns worldwide rights under a 2004 licence from BMS; no remaining milestones; royalty ended in the US in April 2024 (5% on German sales ends Oct 2026).",
+   "econType": "owned",
+   "netMarginPct": 18,
+   "econNote": "Mature orphan-priced product on the shared platform with little promotion. Allocated cost on 2027 sales of $45M: cost of goods 6% (German royalty ends Oct 2026), selling about $19M (12% of the pool), general cost $7.6M, R&D on new uses (delayed sleep-wake, jet lag, insomnia, none credited) about $8M = 81%, leaving about 19%, set at 18 because fixed cost does not fall as fast as sales (about -20% a year). No US royalty since April 2024.",
+   "peakSalesUSDm": 32,
+   "peakSalesBasis": "Sales are falling about 20% a year with generics in the market: $55M run-rate (Q2 plus Q3 2026 x 2, net of the $7.0M shipment that crossed the quarter end), FY2025 $71.4M. The model takes sales down in a straight line to a $32M floor by 2028 (the protected LQ suspension for children and a loyal capsule base; the LQ share of sales is not disclosed), flat to 2030, then the small-molecule erosion curve. Delayed sleep-wake, jet lag and insomnia are not credited. No consensus found.",
+   "currentAnnualSalesUSDm": 55,
+   "launchYear": 2014.3,
+   "yearsToPeak": 14,
+   "loeYear": 2030.0,
+   "loeBasis": "Generic capsules launched in Q1 2023 after the NCE patent expired in December 2022. Teva and Apotex won summary judgment of non-infringement on the '129 and '556 method patents in September 2026, so capsule protection from those patents is gone unless an appeal succeeds. The LQ suspension is protected by a formulation patent to 2040 and the MSN settlement fixes its generic entry at Q1 2040 (earlier on patent loss or a third-party generic launch). The model's 2030.0 is a blended date for the capsule-led decline, not a patent expiry.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed; the risk is generic erosion, which the model applies from the current run-rate. New uses are not credited because each carries a separate approval risk.",
+   "keyTrial": "DSWPD Phase 3 (VP-VEC-162-3502, NCT04652882): n=43 at 26 US and European sites, tasimelteon 20 mg versus placebo for 28 days. Earlier approvals rested on SET and RESET (Non-24) and the Smith-Magenis trial.",
+   "efficacy": "DSWPD: sleep onset 42.5 minutes earlier on tasimelteon versus 5.4 minutes on placebo, difference 37.1 minutes (p=0.022); 60% (12/20) versus 15% (3/20) advanced sleep onset by 30 minutes or more (p=0.008, exploratory).",
+   "safety": "DSWPD study safety consistent with the label, no new signals.",
+   "evidenceGaps": "Underlying demand after generics; DSWPD data are from 43 patients; the ALJ outcome and insomnia appeal are open; the share of sales that is LQ (protected to 2040) is not disclosed.",
+   "nextCatalyst": "Jet lag FDA hearing 14-18 Dec 2026; Q4 2026 results.",
+   "competition": "Generic tasimelteon capsules from Teva, Apotex and MSN, and melatonin and other off-label sleep drugs. For SMS the LQ oral suspension is the only approved option for children.",
+   "categoryName": "Circadian rhythm sleep disorders",
+   "categoryArea": "Neurology and sleep",
+   "categoryComparators": "Hetlioz/tasimelteon (Vanda) and generic tasimelteon (Teva, Apotex, MSN); off-label melatonin; Rozerem/ramelteon (Takeda) for insomnia",
+   "risks": [
+    "Further generic erosion of capsules (patent loss in Delaware, September 2026)",
+    "LQ protection ends or breaks before 2040",
+    "New-use filings face an FDA that has refused jet lag and insomnia",
+    "Fluctuating wholesaler orders"
+   ],
+   "sources": [
+    {
+     "name": "Vanda Q3 2026 results release (EX-99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+    },
+    {
+     "name": "Vanda 8-K: MSN settlement for HETLIOZ LQ",
+     "date": "2026.11.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026075166/vnda-20261116.htm"
+    },
+    {
+     "name": "Vanda DSWPD Phase 3 release",
+     "date": "2026.09.29",
+     "url": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-announces-positive-phase-iii-results-for-w3gij0529abr.html"
+    },
+    {
+     "name": "Vanda Form 10-Q (legal matters)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000134717826000002/vnda-20260930.htm"
+    },
+    {
+     "name": "Vanda Form 10-Q (Delaware summary judgment for Teva and Apotex, September 2026)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347178/000134717826000002/vnda-20260930.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Vanda Form 10-Q, quarter ended 2026-09-30",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000134717826000002/vnda-20260930.htm"
+  },
+  {
+   "name": "Vanda Q3 2026 results release (EX-99.1)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+  },
+  {
+   "name": "Vanda Q2 2026 results release (EX-99.1)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026053308/vnda8-k852026exhibit991.htm"
+  },
+  {
+   "name": "Vanda Q1 2026 results release (EX-99.1)",
+   "date": "2026.05.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026031241/vnda8-k562026exhibit991.htm"
+  },
+  {
+   "name": "Vanda Q4 and FY2025 results release (EX-99.1)",
+   "date": "2026.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026007256/vnda8-k2112026exhibit991.htm"
+  },
+  {
+   "name": "Vanda Form 10-K FY2025",
+   "date": "2026.02.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026007460/vnda-20251231.htm"
+  },
+  {
+   "name": "Vanda 8-K: Settlement and License Agreement with MSN (HETLIOZ LQ)",
+   "date": "2026.11.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026075166/vnda-20261116.htm"
+  },
+  {
+   "name": "Schedule 13D, CEO M. Polymeropoulos (shares outstanding 60,471,687 at 17 Nov 2026)",
+   "date": "2026.11.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000119312526475804/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Vanda S-3 universal shelf",
+   "date": "2026.02.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026007476/vnda-20260212sx3.htm"
+  },
+  {
+   "name": "Vanda Study 3601 results release (NEREUS in GLP-1 vomiting)",
+   "date": "2026.10.27",
+   "url": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-announces-positive-results-from-study-3601-of-89rgos2ui54k.html"
+  },
+  {
+   "name": "Vanda DSWPD Phase 3 release (HETLIOZ)",
+   "date": "2026.09.29",
+   "url": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-announces-positive-phase-iii-results-for-w3gij0529abr.html"
+  },
+  {
+   "name": "Vanda VQW-765 Phase 3 update",
+   "date": "2026.10.14",
+   "url": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-provides-update-on-vqw-765-clinical-l6arganf2ji0.html"
+  },
+  {
+   "name": "Vanda EADV 2026 imsidolimab presentations",
+   "date": "2026.10.02",
+   "url": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-announces-presentation-at-2026-eadv-annual-vocd6xzri7w9.html"
+  },
+  {
+   "name": "stockanalysis.com VNDA price history (25 Nov 2026 close $3.90)",
+   "date": "2026.12.06",
+   "url": "https://stockanalysis.com/stocks/vnda/history/"
+  },
+  {
+   "name": "stockanalysis.com VNDA forecast (analyst targets)",
+   "date": "2026.12.06",
+   "url": "https://stockanalysis.com/stocks/vnda/forecast/"
+  },
+  {
+   "name": "finviz VNDA quote (52-week range $3.35-$9.94)",
+   "date": "2026.12.04",
+   "url": "https://finviz.com/quote.ashx?t=VNDA"
+  },
+  {
+   "name": "ClinicalTrials.gov: Vanda pipeline records (NCT06830044, NCT07446439, NCT04652882, NCT05352893, NCT06961968)",
+   "date": "2026.09.24",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06830044"
+  },
+  {
+   "name": "Vanda investor news list (stocktitan)",
+   "date": "2026.12.06",
+   "url": "https://www.stocktitan.net/news/VNDA/"
+  },
+  {
+   "name": "stockanalysis.com VNDA overview (52-week range 3.350-9.940; 4 Dec 2026 close 4.36)",
+   "date": "2026.12.06",
+   "url": "https://stockanalysis.com/stocks/vnda/"
+  },
+  {
+   "name": "Yahoo Finance weekly chart data (52-week high 9.94 in the week of 9 Mar 2026)",
+   "date": "2026.12.06",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/VNDA?range=2y&interval=1wk"
+  },
+  {
+   "name": "NEREUS direct-to-consumer site (cash price $85 a capsule)",
+   "date": "2026.12.06",
+   "url": "https://www.nereus.us"
+  },
+  {
+   "name": "Psychiatric Times: FDA approves Bysanti (pharmacokinetic bridging to Fanapt)",
+   "date": "2026.02.20",
+   "url": "https://www.psychiatrictimes.com/view/fda-approves-bysanti-for-treatment-of-bipolar-1-disorder-and-schizophrenia"
+  },
+  {
+   "name": "SEC EDGAR submissions list for Vanda (latest filing 24 Nov 2026)",
+   "date": "2026.12.06",
+   "url": "https://data.sec.gov/submissions/CIK0001347178.json"
+  },
+  {
+   "name": "Vanda Q2 2026 release (Bysanti launch 'second half of 2026'; cash through end of 2027)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026053308/vnda8-k852026exhibit991.htm"
+  }
+ ],
+ "researchNotes": "VERIFIED FROM PRIMARY SOURCES (opened 6 Dec 2026): Q3 2026 10-Q and EX-99.1 release (revenue, opex, cash $140.5M, shares, options and RSUs, licences, legal matters, Fanapt Alembic settlement, runway wording); FY2025 10-K (patents, approval dates, shelf); Q1, Q2 and Q4 releases (guidance history, Bysanti approval date 20 Feb 2026, Quimilza PDUFA 12 Dec 2026); 8-K 20 Nov 2026 (MSN HETLIOZ LQ settlement); CEO Schedule 13D (60,471,687 shares at 17 Nov 2026); Study 3601, DSWPD and VQW-765 releases; ClinicalTrials.gov records. Price: close on 25 Nov 2026 was $3.90 (stockanalysis.com history); 52-week range $3.35 to $9.94 (finviz, as of 4 Dec 2026; the high is from before the window's last two weeks, and the $3.35 low was set 23 Nov 2026).\n\nSEED CORRECTIONS. (1) Debt: the seed's $22M is lease liabilities, not borrowings; Vanda has no debt, no convertible notes and no royalty financing; debtUSDm is 0. (2) Fanapt loss of exclusivity: the seed's 2029 is wrong; the Q3 10-Q says Alembic (ANDA, '610 patent) settled with a licence to sell generic Fanapt from 2 Nov 2027; I used 2027.85. (3) Bysanti: approved 20 Feb 2026 (confirmed in two releases and the 10-Q), launch guided Q4 2026 but not confirmed by any launch release; the seed's 2038 LOE and $300M peak were not supported (exclusivity runs to Feb 2031; I used 2032.6 and $200M). (4) Nereus: approved 30 Dec 2025 and on sale since May 2026, but sales are $1.6M a quarter; the May guide of $10-30M for 2026 was dropped. The seed's $250M peak lumped motion sickness and GLP-1 vomiting; I split them ($75M and $200M, the latter at 35% approval). (5) Imsidolimab (Quimilza) is licensed from AnaptysBio (10% royalty and $35M of milestones); the seed called it wholly owned; peak cut from $250M to $175M and margin set at 55 (60-70 rare-disease guide less the 10% royalty). (6) Ponvory is owned in the US and Canada, bought from Janssen for $104.9M in December 2023; there is no royalty (the seed said 'royalty'). (7) Hetlioz run-rate is about $55M, not $65-70M; Q3's $21.7M includes $7.0M of orders shipped 29 June and recognised 1 July. (8) VQW-765 failed on 14 Oct 2026 (the seed part B date of August is the trial's primary completion date). (9) Seed treats the Fanapt margin as 55%; the company's actual selling cost makes that unsupported, so I used 40%.\n\nHOW THE MODEL HANDLES SELLING COST. Margins are pre-tax profit on end-market sales after selling cost, set from Vanda's own SG&A ($59.6M in Q3 2026, about $240M annualised, against product sales of $69.8M a quarter). Steady-state cost is assumed lower than the launch-year level because three launches and a television campaign sit in today's SG&A; this is a judgement. The model has no corporate overhead line and no deduction for the loss-making interval before costs fall, which is why the model value is far above the price (see MODEL CHECK).\n\nCOULD NOT VERIFY. (1) Whether Bysanti has actually launched, its price and payor coverage, and Nereus' price: no post-approval release found. (2) Spevigo sales and GPP patient numbers, so the $175M Quimilza peak is an estimate; the p-value of GEMINI-1 is reported as 0.0131 and as 0.023 in secondary summaries and the NEJM Evidence paper was not opened; GEMINI-2 was terminated by the sponsor in July 2024. (3) Analyst numbers and the consensus revenue path beyond 2026 ($241.8M for 2026; 2027 about $305.6M per stockanalysis, rest behind a paywall); NEREUS motion-sickness efficacy figures came from a search summary of the approval release. Not opened: the ARS and 10-K item on Fanapt ANDA filers other than Alembic, so more generic entry in 2027 cannot be ruled out.\n\nAlso: ClinicalTrials.gov enrolment for Thetis (NCT07446439) is 376 while the release analyses 306; I matched the NCT number to Study 3601 by design and dates, not from the release. The jet lag ALJ decision, the D.C. Circuit insomnia ruling, the Delaware Hetlioz patent ruling and the NEREUS gastroparesis appeal are all undated; they are in catalysts as estimates. The nine-month cash use of $109.7M (about $36.6M a quarter) matches the $35M burn in the seed, but Q4 2026 may be higher with Bysanti and Quimilza launch spending.\n\nPROGRAMS LEFT OUT. VQW-765 (failed, on hold), iloperidone LAI (Phase 3 NCT06961968, in catalysts), iloperidone in hypertension (Phase 2), tradipitant in gastroparesis (FDA refusal, litigation) and atopic dermatitis, HETLIOZ in DSWPD, jet lag, insomnia and pediatric Non-24 (folded into the Hetlioz line without value), CFTR portfolio, VTR-297, tulmimetostat.\n\nGAP BETWEEN MODEL AND PRICE. The model value is more than twice the market cap; the cause is not a hidden asset. Quimilza alone is $302M of the $559M asset total, so the market is either discounting approval, the launch price, or the royalty-burdened margin, or is treating the roughly $90M a year of current pre-tax losses as permanent. Seed's first-pass $32 a share is not reproduced. A hypothetical FDA rejection on 12 Dec 2026 takes about $4.9 a share off the model; the cash burn through 2027 if costs do not fall (about $150M) would use all cash and force dilution at a low price. I kept these inputs because they follow the PROB and VALUE rules; the gap should be read as a model that credits steady-state margins to a company currently losing money, not as proof of mispricing.\n\nMODEL CHECK: model value $10.80 per diluted share (64.84M shares; equity $700M at a 10.5% discount rate), price $3.90, gap +177%; cash $140.5M, debt $0. Asset values: Fanapt $84M ($1.30/sh), Bysanti bipolar and schizophrenia $135M ($2.09), Bysanti MDD -$46M (-$0.71), imsidolimab $302M ($4.66), Nereus motion sickness $33M ($0.51), tradipitant GLP-1 vomiting -$7M (-$0.11), Ponvory $34M ($0.52), Hetlioz $24M ($0.37).\n\nSECOND CHECK. Opened 6 Dec 2026: the Q3 2026 10-Q and release (income statement, product sales, project costs, cash, share data, licences, legal note, runway wording), the FY2025 10-K and results release (patents, FY2024-FY2025 income statements), the Q1 and Q2 releases (guidance history), the 8-K of 20 Nov 2026 (MSN), the CEO's Schedule 13D, the S-3 shelf, EDGAR submissions list, ClinicalTrials.gov records, the Study 3601 and delayed sleep-wake releases, stockanalysis.com and Yahoo price data, nereus.us, a Psychiatric Times article on the Bysanti approval. CONFIRMED: 25 Nov 2026 close $3.90 (low $3.62, high $3.93 that day); 52-week high $9.94 (week of 9 Mar 2026) and low $3.35 (23 Nov 2026 intraday); basic shares 60.47M and market cap $235.8M; no pre-funded warrants; cash $140.5M and no debt; Q3 opex $93.3M; LTM revenue $229.3M; Fanapt generic licence from 2 Nov 2027 ('610 patent expiry); Bysanti approved 20 Feb 2026 with exclusivity to 20 Feb 2031; Quimilza PDUFA 12 Dec 2026 and the AnaptysBio terms ($35M milestones, 10% royalty); Nereus terms (Lilly); MSN Hetlioz LQ settlement (Q1 2040); Study 3601 and DSWPD figures. CHANGED (old to new): (1) margins from the income statement, since the marketed drugs did not cover selling cost: Fanapt 40 to 13, Bysanti 40 to 13, Hetlioz 55 to 18, Ponvory 40 to 3, Nereus motion sickness 35 to 8, Quimilza 55 to 45, Bysanti depression 40 to 15, Nereus GLP-1 35 to 15 (allocation in the Fanapt econNote: $215M steady-state SG&A, $18M to Quimilza, $40M general, $157M selling split 58/16/14/12 across Fanapt-Bysanti, Nereus, Ponvory, Hetlioz); marketed lines are worth $66M against $310M with the earlier inputs ($235M at the old margins with the new sales paths). (2) Peaks: Fanapt 175 to 165 (nine-month sales imply about $143M for 2026, below the $150-170M guide; the October release dropped the product guide), Bysanti 200 to 70 (it can only sell to Fanapt-type patients, so it is capped by the franchise left after generics; the old figure kept more than all Fanapt sales), Bysanti depression 100 to 50, Quimilza 175 to 100 (second entrant behind Spevigo, sales of which were not found; LEO paid EUR 90M upfront for it), Nereus motion sickness 75 to 40 ($85 a capsule, $1.6M in Q3, guide dropped), tradipitant GLP-1 200 to 100, Ponvory 35 to 33, Hetlioz 55 to 32 with LOE 2023.1 to 2030.0 (the old date erased sales by 2029 although LQ is protected to 2040; Delaware ruled for Teva and Apotex in Sept 2026). (3) Odds: tradipitant GLP-1 approval 35 to 25 and next-event 55 to 50 (single-dose design, 9-month toxicity-study requirement behind the gastroparesis hold, FDA record). Quimilza kept at 80 (see posRationale). (4) Launch years: Bysanti 2026.95 to 2027.0, Bysanti depression 2029.0 to 2029.5, tradipitant GLP-1 2028.9 to 2029.0. (5) Quimilza remaining cost 15 to 20 for the $5M US approval milestone. (6) Catalysts: removed the Delaware Teva and Apotex ruling (already decided, against Vanda, in Sept 2026); added the 7 Dec 2026 Federal Circuit argument and the D.C. Circuit Nereus gastroparesis petition; moved window-start dates to midpoints; noted the Bysanti launch and depression readout slips; the 'wins' in the thesis no longer cite the Delaware case. (7) Guidance wording: product guide of $150-170M was dropped in October, total guide cut to above $240M; end-2027 runway wording dropped. (8) Model read-out: draft inputs gave $10.80 (+177%, $96M paid for the pipeline); corrected inputs give $4.00 (+3%). Verdict Not cheap on closer look. UNVERIFIED: Spevigo sales and GPP patient numbers (none found in any page opened); the Quimilza BLA scope (flare only or also prevention) and its manufacturing and inspection status; the p-values of GEMINI-1 (0.0131 and 0.023 reported, not on ClinicalTrials.gov, NEJM Evidence not opened); Bysanti launch date, price and payor coverage; whether other Fanapt ANDA filers follow Alembic; the split of SG&A between selling and general cost and between products (my allocation, not disclosed) and the steady-state SG&A of $215M (management gives no figure); remaining development costs ($60M Bysanti depression, $30M tradipitant, $20M Quimilza are estimates); Nereus motion-sickness efficacy (taken from a search summary of the approval release); analyst targets (secondary pages); whether the S-3 became effective on 5 May 2026 (taken from the earlier notes, not re-opened); the 2026 fourth-quarter burn. Side calculations quoted in valueCase (other research, Nereus launch loss, cost sensitivities) are my estimates or re-runs of the same record with changed margins, not the production read-out of the final record.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model: $4.00 a diluted share against a $3.90 price (+3%), with the market paying $96M above net cash for the pipeline and the model's drug values summing to $118M, of which Quimilza is $129M. The stock fell from a 52-week high of $9.94 (March 2026) to a low of $3.35 (23 Nov 2026) because the four marketed drugs earn nothing after selling cost: nine months of 2026 gave sales of $172.1M, SG&A of $199.8M, R&D of $93.0M and an operating loss of $137.6M, cash fell $123.4M, the October release cut the revenue guide from $240-290M to 'greater than $240M' and dropped the end-2027 runway wording, and Delaware ruled against Vanda on the Hetlioz capsule patents in September 2026.",
+  "marketFears": [
+   "Selling cost does not fall: at the Q3 pace of $238M a year the marketed drugs earn nothing and the model gives $3.41 a share (side run with margins re-cut to that cost)",
+   "Quimilza is refused on 12 Dec 2026 or sells little behind Spevigo; a refusal takes $2.28 a share off the model value",
+   "Generic Fanapt arrives 2 Nov 2027 before Bysanti converts patients; Bysanti has no new efficacy data, its launch has slipped to Q4 2026 and payers can require generic iloperidone first",
+   "A raise below $4 within about four to five quarters: $100M at $3.90 is 25.6M new shares, 42% of basic",
+   "The FDA and litigation record: tradipitant refused in gastroparesis, Hetlioz refused in jet lag and insomnia, and the September 2026 Delaware loss on Hetlioz capsule patents"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA action on the Quimilza (imsidolimab) BLA for generalized pustular psoriasis (PDUFA date)",
+    "date": "2026-12-12"
+   },
+   {
+    "event": "Bysanti US launch (guided Q4 2026; already slipped from the second half)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "Q4 and full-year 2026 results with 2027 guidance: operating expenses against the $93.3M of Q3 and year-end cash (date estimated)",
+    "date": "2027-02-18"
+   },
+   {
+    "event": "Bysanti Phase 3 topline in adjunctive depression (guided H1 2027, slipped from Q1)",
+    "date": "2027-04-01"
+   },
+   {
+    "event": "Q1 2027 results: first full quarter of Bysanti and first Quimilza sales (date estimated)",
+    "date": "2027-05-06"
+   },
+   {
+    "event": "FDA feedback on a Nereus sNDA for GLP-1 vomiting (guided during 2027)",
+    "date": "2027-07-01"
+   },
+   {
+    "event": "Q2 2027 results: cash against the roughly $110M expected at year-end 2026 (date estimated)",
+    "date": "2027-08-05"
+   },
+   {
+    "event": "Generic Fanapt can launch under the Alembic licence",
+    "date": "2027-11-02"
+   }
+  ],
+  "trapRisks": [
+   "The model leaves out research outside the modelled drugs (VQW-765, VTR-297, CFTR, Fanapt long-acting injectable and hypertension), about $25M a year, or about $1.0 a share over three years at 10.5% before tax (side calculation, not model output)",
+   "Nereus selling spend of about $25M a year against $6.4M of sales is a launch loss the margin cannot show (the model does not allow a negative margin): about $20M a year in 2027 and 2028, about $0.5 a share (side calculation)",
+   "The model starts from cash of $140.5M at 30 Sep 2026 and does not deduct burn since then (Q3 burned $29.5M); with 2027 selling cost at $238M instead of $215M the model gives $3.41, and at $200M it gives $4.44 (side runs of the same record with margins re-cut)",
+   "Quimilza is most of the case: without it the model is about $2.02 a share, and the $100M peak assumes a second entrant gets a quarter to a third of an orphan market whose leader's sales could not be found",
+   "A dilutive raise: Vanda 'may need or desire' more capital, a $200M shelf is on file, and $100M at $3.90 issues 25.6M shares; offset in part by loss carryforwards (accumulated deficit $528M, fully reserved) that the model's flat 21% tax ignores"
+  ],
+  "financing": "Cash, equivalents and marketable securities were $140.5M at 2026-09-30 ($61.9M cash and $78.6M securities) with no debt; Q3 cash fell $29.5M and operating cash use was $109.7M in nine months ($36.6M a quarter), so cash lasts about four to five quarters at those paces, into Q3 or Q4 2027. The 10-Q says cash and product sales are sufficient for 'at least the next 12 months' with no going-concern language; the August wording 'through at least the end of 2027' was dropped in October. Management says operating expenses fall 'by the end of 2026 and more substantially throughout 2027' but gives no figure. Likely next step: a raise in 2027, probably before or soon after generic Fanapt on 2 Nov 2027, from a $200M shelf (filed 12 Feb 2026, no sales agent named, unused). At $3.90, $75M is 19.2M shares (+32% of 60.47M basic) and $100M is 25.6M (+42%); at a 10% discount ($3.51) $100M is 28.5M. Quimilza approval would trigger a $5M milestone to AnaptysBio and the EU approval a $5M milestone to Lilly (Nereus).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $4.00 a diluted share (64.84M shares) against a $3.90 price, a gap of +3%; the market pays $96M above net cash for the pipeline and the model's drug values sum to $118M, so the price already pays for Quimilza ($129M, 80% odds) and nothing is left over. The marketed drugs are worth $66M on margins after the selling cost they carry (Fanapt $26M, Bysanti $17M, Hetlioz $17M, Nereus $4M, Ponvory $2M), against about $235M at margins of 40-55% (typical for large-salesforce drugs), because Vanda lost $137.6M at the operating line in nine months on $172.1M of sales. Items the model does not charge (about $25M a year of other research, Nereus launch losses and the burn since 30 Sep) are larger than the 3% gap."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Fanapt (iloperidone), with its follow-on Bysanti (milsaperidone)",
+  "reason": "Fanapt made 56% of third-quarter 2026 sales and generic versions are licensed to launch on 2 Nov 2027, Bysanti's data exclusivity ends only in Feb 2031 and it has no new efficacy data, and Hetlioz sales fell 21% in the first nine months of 2026 while Delaware ruled against Vanda on its capsule patents in September 2026. The four marketed drugs lost money after selling cost (nine-month sales $172.1M against SG&A $199.8M and R&D $93.0M), so most of the long-lived value rests on Quimilza, if approved, a second entrant behind Spevigo with a 10% royalty owed to AnaptysBio and exclusivity to about 2038.",
+  "exclusivityThrough": "2027",
+  "threats": [
+   "Generic Fanapt from 2 Nov 2027 before Bysanti converts patients, with payers able to require generic iloperidone first",
+   "Selling and administrative cost staying near $238M a year while cash of $140.5M lasts about four to five quarters at the recent burn, forcing a dilutive raise",
+   "Quimilza refused on 12 Dec 2026 or selling little behind Spevigo, and further Hetlioz generic and FDA setbacks (jet lag, insomnia, tradipitant in gastroparesis)"
+  ],
+  "checked": true
+ },
+ "pipelinePromise": {
+  "date": "2026-12-06",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "imsidolimab-gpp",
+  "drug": "imsidolimab (Quimilza)",
+  "indication": "Generalized pustular psoriasis",
+  "evidence": "GEMINI-1 (NCT05352893) was a randomised, double-blind, placebo-controlled Phase 3 in 45 patients (15 per arm): GPPPGA clear or almost clear at week 4 in 8 of 15 (53%) on each of 750 mg and 300 mg versus 2 of 15 (13%) on placebo, with reported p-values of 0.0131 and about 0.023 in different sources.",
+  "vsStandard": "Spevigo (spesolimab), the approved IL-36 receptor antibody, is the nearest competitor and was approved on 53 patients; there are no head-to-head data, and imsidolimab would be a second entrant.",
+  "mechanism": "Validated in this disease by Spevigo, an approved IL-36 receptor antibody for generalized pustular psoriasis flares since 2022.",
+  "path": "The BLA was accepted with an FDA action date of 12 Dec 2026, and the filing rests on GEMINI-1; the scope (flare treatment only or also prevention) is not public.",
+  "risk": "The pivotal trial is small, the p-value differs between sources, GEMINI-2 was ended early by the sponsor, and this is Vanda's first biologic with an unknown manufacturing inspection record.",
+  "provesIt": {
+   "event": "FDA action on the Quimilza (imsidolimab) BLA for generalized pustular psoriasis (PDUFA date)",
+   "date": "2026-12-12"
+  },
+  "_checkNote": "Grades kept (Short-lived is the lowest; GEMINI-1 is a positive randomized Phase 3). Fixed the Hetlioz sentence (the 21% fall predates the September ruling), the cash-runway threat (it follows cash burn, not selling cost), and hedged the Quimilza value as dependent on approval."
+ },
+ "spending": {
+  "date": "2026-12-06",
+  "checked": true,
+  "annualUSDm": 45,
+  "annualBasis": "Research that belongs to none of the modelled drugs (VTR-297, the CFTR portfolio, the Fanapt long-acting injectable and hypertension work, and the failed VQW-765 wind-down) is $26M for nine months of 2026 ($20.1M direct plus about $5.9M indirect on the 10-Q project table), about $30M a year after allowing for the VQW-765 stop; Nereus selling spend of about $25M a year against $6.4M of sales is a launch loss of about $15M a year that the 8% margin cannot show. General cost ($40M) and the $157M selling pool are already inside the drugs' reduced margins at $215M steady-state SG&A, and the remaining development cost of Bysanti depression ($60M), tradipitant ($30M) and Quimilza ($20M) is charged separately, so none of these is counted again.",
+  "untilYear": 2029.5,
+  "untilBasis": "Quimilza is modelled to launch in early 2027 (2027.1), which gives 2029.1, but generic Fanapt from 2 November 2027 shrinks the profit pool, Quimilza does not reach its $100M peak until about 2030, and on the model's own margins less this cost the company is still slightly short of break-even in early 2029.",
+  "raiseUSDm": 85,
+  "raiseBasis": "Cash was $140.5M at 30 September 2026 with no debt falling due. Cash use is about $33M in Q4 2026 (the record expects about $110M at year-end), about $65M in 2027 (margin profit of about $50M less than the cost above, plus part of the gap between the $238M Q3 SG&A pace and the assumed $215M), about $60M in 2028 (Fanapt sales fall about 60% while selling cost lags) and about $12M to mid-2029, roughly $170M in all; adding about $50M of working cash against $140.5M leaves about $80M, or about $85M gross after fees (22M shares at $3.90, 36% of basic shares). This agrees with cash lasting into Q3 or Q4 2027 at the current pace, the 10-Q's 'at least the next 12 months' and the expected 2027 raise; the working-cash and SG&A figures are assumptions, since the record gives neither."
+ }
+}

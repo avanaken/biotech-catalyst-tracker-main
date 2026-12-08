@@ -1,0 +1,444 @@
+{
+ "ticker": "IMMX",
+ "name": "Immix Biopharma Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Los Angeles, California",
+ "website": "https://immixbio.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer in the StockTitan and Finviz headline lists (latest item 2026.11.12) or the SEC filing list (latest filings: Form 4s on 2026-11-20, then the 10-Q and results 8-K on 2026-11-12). The website immixbio.com was opened and is the company site.",
+ "profile": "clinical_stage",
+ "oneLiner": "Immix is a Los Angeles clinical-stage company developing NXC-201, an autologous anti-BCMA CAR-T cell therapy for relapsed/refractory AL amyloidosis, a rare plasma-cell disease with no FDA-approved drug in that setting.",
+ "whyOnList": "The next 18 months hold the 45-patient NEXICART-2 oral presentation at ASH on 14 Dec 2026, a BLA submission guided for mid-2027 and a possible FDA decision in Q1-Q2 2028. It screens cheap on a $23.59 mean analyst target, a price 49% below the 52-week high and cash equal to 53% of market cap. On closer look, the record's own model value sits slightly below the price.",
+ "therapeuticAreas": [
+  "Hematology",
+  "Oncology",
+  "Cell therapy"
+ ],
+ "market": {
+  "price": 7.73,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 647.9,
+  "sharesBasicM": 83.812,
+  "sharesDilutedM": 91.15,
+  "sharesNote": "Basic: 83,812,456 common shares on the Q3 2026 10-Q cover as of 2026-10-30, after the 2026-09-30 close of the $125M offering (7.73 x 83.812 = $647.9M). The equity statement showed about 83.88M at 9/30; not reconciled, immaterial. Diluted adds: 2.404M pre-funded warrants (1.914M at $0.0001 and 0.490M at $0.01; not in the cover count); 1.924M warrants at $2.00 by treasury method (1.426M); 0.038M warrants at $6.25 (0.007M); 6.839M options at $3.82 weighted-average strike by treasury method (3.459M; an estimate because strikes vary and 1.67M options were granted in 2026 at about $8.85); 0.044M unvested RSUs. No convertible notes. The Citizens ATM is not counted. Cash: $340.9M at 9/30 = $320.3M cash + $16.0M short-term + $4.6M long-term investments; no financing has closed since quarter end (no 8-K or release after 2026-11-12 other than Form 4s).",
+  "cashUSDm": 340.9,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No notes, term loans or royalty financing. Operating lease liabilities of $0.97M (also shown as total debt of $0.97M by stockanalysis.com) are excluded as immaterial. The 9/30 cash already includes net proceeds of about $117.1M from the 2026-09-30 offering, so nothing is added.",
+  "quarterlyOpexUSDm": 15.9,
+  "runwayGuidance": "Q3 2026 release: cash, equivalents and marketable securities of $340.9M are expected to provide operating runway into mid-2028. 10-Q: existing resources fund operating expenses and capital needs for at least 12 months from issuance, on a going-concern basis with no going-concern doubt stated. Operating cash outflow was $12.3M in Q3 2026.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 23.59,
+  "analystRatingSummary": "4 Strong Buy, 4 Buy, 0 Hold, 0 Sell (Nov 2026); mean target $23.59, median $22, range $16.30-$30 per stockanalysis.com. Recent moves per the same page: JPMorgan initiated Overweight with a $21 target (about 2026-11-23), Morgan Stanley $21, Mizuho $22, H.C. Wainwright $27; BofA target $30 (2026-09-29)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "No royalty interests, listed stakes or priority review vouchers found. Early programs (for example IMX-110 in solid tumors) and the Israeli investigator-sponsored HBI0101 study (NCT06971380) carry no value; a CIRM grant mentioned in the draft could not be confirmed and is ignored.",
+ "thesis": {
+  "bull": [
+   "NEXICART-2 shows an 89% complete response rate (40 of 45) by independent review, organ response in 20 of 21 evaluable patients, no Grade 3 or higher CRS and no neurotoxicity, and the FDA has granted Breakthrough Therapy, RMAT and orphan designations.",
+   "A BLA is guided for mid-2027; with priority review a decision could land in Q1-Q2 2028, and no therapy is approved for relapsed AL amyloidosis.",
+   "Class precedent for BCMA CAR-T exists in myeloma, and the company reports 100% manufacturing success with a median 14-day vein-to-vein time.",
+   "$340.9M of cash (53% of market cap) funds the BLA and pre-launch work, with runway guided into mid-2028.",
+   "A positive randomized NEXICART-3 against daratumumab plus CyBorD would open the larger newly diagnosed market."
+  ],
+  "bear": [
+   "The pivotal trial is 45 patients, open-label and single-arm; median follow-up is 282 days (25 of 45 patients have under 12 months) and 4 patients died while in complete response (none judged treatment related).",
+   "Uptake is limited by cardiac and renal organ involvement, treatment-centre capacity and CAR-T logistics, so peak sales could land below sell-side estimates (unverified, up to $931M by 2032).",
+   "Immix raised $375M gross in 12 months (Dec 2025, May 2026, Sep 2026), has a $750M shelf and an ATM, and guides runway only into mid-2028, so more dilution is likely before or at launch.",
+   "BLA guidance slipped from 2026 to mid-2027, the chief medical officer hired in March 2026 was terminated in July 2026, and the stock trades 30% below the $11.00 September offering price with 16.9% of float sold short.",
+   "NEXICART-3 costs about $140M (estimate), must beat a strong and cheap comparator, and has negative value in the model."
+  ],
+  "keyDebate": "Will the FDA approve a 45-patient single-arm CAR-T on complete response rate, and can a rare, cardiac-limited population support sales above $500M a year at about $500k a patient?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-14",
+   "windowEnd": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "certainty": "fixed",
+   "event": "ASH 2026 oral presentation (abstract 826, 11:15 AM CT, session 652) of 45-patient NEXICART-2 safety and efficacy data.",
+   "assetId": "nxc-201-relapsed-refractory-al-amyloidosis",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 88,
+   "winLooksLike": "CR rate at or above about 85% by independent review, no Grade 3 or higher CRS or neurotoxicity, organ response above 85%, no relapses among complete responders, no treatment-related deaths and longer follow-up than the 282-day median in the October 2026 deck.",
+   "sourceUrl": "https://www.stocktitan.net/news/IMMX/immix-biopharma-s-nxc-201-nexicart-2-interim-clinical-trial-results-tar0uyfj2xht.html"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-01-14",
+   "dateLabel": "11-14 Jan 2027",
+   "certainty": "guided",
+   "event": "Company presentation at the 45th J.P. Morgan Healthcare Conference (San Francisco); possible update to BLA and NEXICART-3 timing.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Reaffirmed mid-2027 BLA timing, NEXICART-3 on track for H1 2027 and no new financing.",
+   "sourceUrl": "https://www.stocktitan.net/news/IMMX/immix-biopharma-reports-third-quarter-2026-financial-results-and-byrgut9wmqxr.html"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Start of NEXICART-3, the randomized Phase 3 of NXC-201 versus daratumumab plus CyBorD in newly diagnosed AL amyloidosis (260 patients planned).",
+   "assetId": "nxc-201-newly-diagnosed-al-amyloidosis",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patient randomized by June 2027 (ClinicalTrials.gov estimate is January 2027); FDA alignment on the design is not disclosed.",
+   "sourceUrl": "https://www.stocktitan.net/news/IMMX/immix-biopharma-reports-third-quarter-2026-financial-results-and-byrgut9wmqxr.html"
+  },
+  {
+   "date": "2027-07-16",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "Final NEXICART-2 readout and BLA submission for NXC-201 in relapsed/refractory AL amyloidosis. Guidance slipped from 2026 (January 2026) to after Q3 2026 data (March 2026) to mid-2027 (September 2026).",
+   "assetId": "nxc-201-relapsed-refractory-al-amyloidosis",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "BLA submitted by August 2027 with at least 12 months of follow-up on all 45 patients and a complete CMC (manufacturing) module.",
+   "sourceUrl": "https://www.stocktitan.net/news/IMMX/immix-biopharma-announces-89-complete-response-rate-at-interim-m71chr2vji3y.html"
+  },
+  {
+   "date": "2027-09-22",
+   "windowEnd": "2027-10-30",
+   "dateLabel": "Sep-Oct 2027",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the BLA (60 days after submission); Priority Review is likely given Breakthrough designation.",
+   "assetId": "nxc-201-relapsed-refractory-al-amyloidosis",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 88,
+   "winLooksLike": "BLA accepted for Priority Review with a goal date in H1 2028 and no advisory committee planned.",
+   "sourceUrl": "https://www.stocktitan.net/news/IMMX/immix-biopharma-reports-third-quarter-2026-financial-results-and-byrgut9wmqxr.html"
+  },
+  {
+   "date": "2028-04-01",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q1-Q2 2028",
+   "certainty": "estimated",
+   "event": "FDA approval decision on NXC-201 in relapsed/refractory AL amyloidosis (inferred: mid-2027 submission plus 8 months for priority review; a standard 12-month review would fall after 31 May 2028).",
+   "assetId": "nxc-201-relapsed-refractory-al-amyloidosis",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 68,
+   "winLooksLike": "Approval on complete response rate with a label that covers patients after prior anti-CD38 antibody and proteasome inhibitor therapy and no restrictive cardiac exclusion beyond Mayo stage IIIB.",
+   "sourceUrl": "https://www.stocktitan.net/news/IMMX/immix-biopharma-announces-89-complete-response-rate-at-interim-m71chr2vji3y.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "nxc-201-relapsed-refractory-al-amyloidosis",
+   "drug": "NXC-201",
+   "brand": "none",
+   "codes": "NXC-201; formerly HBI0101",
+   "indication": "Relapsed/refractory AL amyloidosis (after prior anti-CD38 antibody and proteasome inhibitor)",
+   "modality": "cell therapy",
+   "target": "BCMA",
+   "mechanism": "Autologous anti-BCMA CAR-T cells that kill the abnormal plasma cells producing the amyloid-forming light chains.",
+   "stage": "Phase 3",
+   "stageDetail": "NEXICART-2 (45 patients, Phase 1b/2, described by the company as registrational) is fully enrolled; the company reports 40 of 45 complete responses (data cutoff 2026-08-04); oral presentation at ASH on 2026-12-14; BLA guided for mid-2027. Stage set to Phase 3 under the pivotal-Phase 2 rule.",
+   "designations": "FDA Breakthrough Therapy (announced 2026-01-28), FDA RMAT (announced 2025-02-10), FDA orphan drug and EMA orphan drug (award dates unverified).",
+   "rights": "Immix, through its subsidiary Nexcella Inc., sponsors the trials. Licensed IP carries a 5% royalty (HADASIT/BIRAD licence, plus sales milestones up to $20M) and a mid-single-digit royalty (USMRF cell-therapy patent licence, with milestones of $10.0M at Phase III start and $13.5M at first commercial sale); territory scope is unverified and the draft's expansion of USMRF as U.S. Medical Research Foundation was not confirmed.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "Wholly owned cell therapy: 45% base (guide 35-50, with high autologous cost of goods and hospital logistics) minus about 10 points for royalties owed (5% plus mid-single-digit) = 35%.",
+   "peakSalesUSDm": 525,
+   "peakSalesBasis": "Own build from company epidemiology: about 3,447 U.S. patients become relapsed/refractory each year (30,506 eligible prevalent patients); about 900 treated a year at peak (about 26% of annual flow plus draw-down of the prevalent pool) at about $500k net (Carvykti average selling price of $588k per CMS, as cited by the company, less about 15% for discounts) = about $450M, plus about $75M ex-U.S. The company's 3,000 patients a year at $588k (about $1.8B) is not used. Sell-side $931M for 2032 (from the seed notes) is unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 5,
+   "loeYear": 2040.3,
+   "loeBasis": "12 years of biologic exclusivity from an expected approval around April 2028; patent expiry not verified.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 88,
+   "posApprovalPct": 68,
+   "posBaseRatePct": 50,
+   "posRationale": "Base 50% is the Phase 3-to-approval rate. Up: 89% CR by independent review against 0-10% for investigator's-choice therapy (company-cited external data), organ response in 20 of 21 evaluable patients, no Grade 3 or higher CRS or neurotoxicity, Breakthrough and RMAT designations, 100% manufacturing success and no approved therapy. Down: 45 patients, single arm, 25 patients with under 12 months of follow-up, 4 deaths in complete responders, 57% Grade 3 or higher neutropenia, BLA timing that slipped by about a year, a first BLA and manufacturing review for a small company, and no disclosed FDA agreement on the BLA package. The ASH presentation mostly repeats disclosed data.",
+   "keyTrial": "NEXICART-2 (NCT06097832), Phase 1b/2, n=45 (3 at 150M cells, 42 at 450M cells), open-label single-arm, no comparator; prior CD38 antibody and proteasome inhibitor required; excludes Mayo stage IIIB, NYHA class III/IV, concomitant myeloma and prior BCMA therapy.",
+   "efficacy": "Data cutoff 2026-08-04 (company deck, Oct 2026; Sep 2026 release): complete response (CR) in 40 of 45 patients (89%) by independent review, median time to CR 3 months; 4 more are MRD-negative (minimal residual disease) and pending, which could lift CR to 44 of 45 (98%); 1 patient withdrew at day 90 with hematologic progression. Organ response 20 of 21 evaluable (cardiac 9 of 9, renal 11 of 12), median cardiac response 26 days. Median prior lines 3 (range 1-10); median follow-up 282 days (range 90-594; first 20 patients 474 days). Earlier cuts: CR 75% (15/20, ASH 2025) and 95% (19/20, May 2026).",
+   "safety": "Aug 2026 cut (company deck, 450M-cell dose, n=42): CRS (cytokine release syndrome) any grade 88%, none above Grade 2, median duration 1 day; no neurotoxicity; neutropenia 66% (57% above Grade 2), anemia 21% (16%), thrombocytopenia 21% (11%), infections 7% (2% severe), one Grade 2 or higher cardiac event. No Grade 5 event related to NXC-201, but 4 patients died while in CR (dialysis catheter infection; aspiration pneumonia after a fall; arrhythmia with low potassium; aspiration pneumonia from amyloid swallowing dysfunction), judged unrelated. No clinical hold found in the sources reviewed.",
+   "evidenceGaps": "No comparator; 25 of 45 patients have under 12 months of follow-up and durability is unproven; ClinicalTrials.gov lists safety, MTD and dose as primary outcomes with response secondary; the company calls CR an FDA regulatory endpoint but no FDA agreement on a single-arm BLA package is disclosed; CMC and potency data are not public; deaths in CR show frailty of the population.",
+   "nextCatalyst": "ASH 2026 oral presentation of 45-patient data on 2026-12-14; BLA submission guided for mid-2027.",
+   "competition": "No therapy is labelled for relapsed AL amyloidosis; patients get off-label daratumumab (Johnson & Johnson) regimens, bortezomib or venetoclax. Amyloid-targeting antibodies have failed (birtamimab AFFIRM-AL did not meet its primary endpoint per ClinicalTrials.gov; anselamimab CARES results were posted 2026-06-17 and not reviewed). BCMA bispecifics are Phase 1/2 but report high CR rates per the company deck (linvoseltamab 18 of 20, etentamig 91% in 34 patients), are off the shelf, and could take later-line use; another CAR-T (AZD0120, Alexion) is Phase 1/2.",
+   "categoryName": "Relapsed/refractory AL amyloidosis",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Darzalex Faspro (daratumumab, Johnson & Johnson, off-label), linvoseltamab (Regeneron), etentamig (AbbVie), JNJ-79635322 (Johnson & Johnson), elranatamab (Pfizer, investigator trial), AZD0120 (Alexion/AstraZeneca), anselamimab (Alexion/AstraZeneca), birtamimab (Prothena)",
+   "risks": [
+    "FDA may not accept CR rate in 45 single-arm patients as the approval basis, or may ask for 12-month follow-up on all patients",
+    "First BLA and manufacturing review for a small company with an in-house autologous process",
+    "Uptake limited by cardiac and renal organ involvement, frailty and treatment-centre capacity",
+    "Off-the-shelf BCMA bispecifics may take the post-CD38 market"
+   ],
+   "sources": [
+    {
+     "name": "Immix NEXICART-2 interim update, 89% CR (40 of 45), BLA mid-2027",
+     "date": "2026.09.29",
+     "url": "https://www.stocktitan.net/news/IMMX/immix-biopharma-announces-89-complete-response-rate-at-interim-m71chr2vji3y.html"
+    },
+    {
+     "name": "Immix corporate presentation, October 2026 (45-patient efficacy, safety, follow-up, epidemiology, pricing)",
+     "date": "2026.10.01",
+     "url": "https://immixbio.com/wp-content/uploads/2026/10/IMMX-Corporate-presentation-October-2026.pdf"
+    },
+    {
+     "name": "Immix Q3 2026 results (BLA mid-2027, cash $340.9M, runway into mid-2028)",
+     "date": "2026.11.12",
+     "url": "https://immixbio.com/immix-biopharma-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress/"
+    },
+    {
+     "name": "Immix ASH 2026 oral presentation notice (abstract 826, 14 Dec 2026)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/IMMX/immix-biopharma-s-nxc-201-nexicart-2-interim-clinical-trial-results-tar0uyfj2xht.html"
+    },
+    {
+     "name": "Immix 95% CR interim update (20 patients, one-year follow-up by end March 2027)",
+     "date": "2026.05.21",
+     "url": "https://www.stocktitan.net/news/IMMX/immix-biopharma-announces-95-complete-response-rate-in-interim-622q5z0oixqa.html"
+    },
+    {
+     "name": "Immix ASH 2025 oral presentation, 20-patient data",
+     "date": "2025.12.07",
+     "url": "https://www.stocktitan.net/news/IMMX/at-ash-2025-oral-presentation-immix-biopharma-reports-positive-phase-vvz6pl7scp1z.html"
+    },
+    {
+     "name": "Immix Breakthrough Therapy Designation release",
+     "date": "2026.01.28",
+     "url": "https://www.stocktitan.net/news/IMMX/immix-biopharma-receives-u-s-fda-breakthrough-therapy-designation-fsjqkbmq4n82.html"
+    },
+    {
+     "name": "Immix NEXICART-2 enrollment completion",
+     "date": "2026.03.30",
+     "url": "https://www.stocktitan.net/news/IMMX/immix-biopharma-announces-enrollment-completion-of-bla-enabling-o6et6epooqt5.html"
+    },
+    {
+     "name": "StockTitan list including RMAT designation headline",
+     "date": "2025.02.10",
+     "url": "https://www.stocktitan.net/news/IMMX/page-4.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06097832 (NEXICART-2)",
+     "date": "2026.07.14",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06097832"
+    },
+    {
+     "name": "Immix Form 10-Q Q3 2026 (royalties, milestones, warrants, options)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1873835/000149315226051383/form10-q.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov AL amyloidosis competitor trials",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=AL+amyloidosis&query.term=relapsed&filter.overallStatus=RECRUITING|ACTIVE_NOT_RECRUITING|NOT_YET_RECRUITING&pageSize=30"
+    },
+    {
+     "name": "ClinicalTrials.gov birtamimab AFFIRM-AL (did not meet primary endpoint)",
+     "date": "2025.12.16",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=birtamimab&pageSize=5"
+    }
+   ]
+  },
+  {
+   "id": "nxc-201-newly-diagnosed-al-amyloidosis",
+   "drug": "NXC-201",
+   "brand": "none",
+   "codes": "NXC-201; NEXICART-3 (NCT07709715)",
+   "indication": "Newly diagnosed systemic AL amyloidosis",
+   "modality": "cell therapy",
+   "target": "BCMA",
+   "mechanism": "Same autologous anti-BCMA CAR-T, tested first line against daratumumab plus CyBorD.",
+   "stage": "Phase 3",
+   "stageDetail": "NEXICART-3 (260 patients, randomized 1:1 versus daratumumab plus CyBorD) is registered as not yet recruiting with an estimated start of January 2027; the company guides initiation to H1 2027. No front-line human data exist.",
+   "designations": "Breakthrough and RMAT apply to the relapsed/refractory indication; none confirmed for front-line.",
+   "rights": "Same as the relapsed/refractory line (Immix via Nexcella; royalties of 5% plus mid-single-digit; scope unverified).",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "Same arithmetic as the relapsed/refractory line: 45% cell-therapy base minus about 10 points of royalties = 35%.",
+   "peakSalesUSDm": 225,
+   "peakSalesBasis": "Own build: about 5,386 U.S. new AL patients a year (company figure, Laires 2025), of whom about 20% (assumption) are suited to CAR-T first line, about 35% (assumption) treated = about 380 patients at about $500k net = about $190M, plus about $35M ex-U.S. Incremental to the relapsed/refractory line. The draft's $350M contained an arithmetic error (4,500 x 20% x 35% x $430k is $135M, not $270M).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 5,
+   "loeYear": 2040.3,
+   "loeBasis": "Same BLA exclusivity as the relapsed/refractory line (12 years from about April 2028); patent expiry not verified. Short remaining exclusivity limits value.",
+   "remainingDevCostUSDm": 140,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 40,
+   "posRationale": "Base 40% for an oncology Phase 3. The trial has not started, the comparator (daratumumab plus CyBorD) is strong, cheap and outpatient, and the supporting single-arm data are in a different (relapsed) population, so probability sits below base. Positive: very high CR in relapsed patients and a hard CR-rate primary endpoint. Next catalyst probability refers to the pivotal result.",
+   "keyTrial": "NEXICART-3 (NCT07709715), Phase 3, n=260 planned, randomized 1:1 open-label, NXC-201 versus daratumumab plus cyclophosphamide, bortezomib and dexamethasone; excludes Mayo stage IIIB and NYHA class III/IV.",
+   "efficacy": "No data yet. ClinicalTrials.gov primary outcomes: overall complete hematologic response rate at 24 months and major organ deterioration progression-free survival at 60 months; the company deck lists CR as the primary endpoint.",
+   "safety": "No data in this setting. Newly diagnosed patients with Mayo stage IIIA cardiac disease could carry higher CAR-T toxicity and early-death risk (inference).",
+   "evidenceGaps": "No front-line CAR-T data; ClinicalTrials.gov primary completion of December 2028 cannot be reconciled with a 24-month endpoint and a 260-patient enrollment; no disclosed FDA alignment on the design; CRS and organ safety in newly diagnosed cardiac patients unknown.",
+   "nextCatalyst": "First patient randomized, guided for H1 2027 (registry estimate January 2027).",
+   "competition": "Daratumumab (Darzalex Faspro, Johnson & Johnson) plus bortezomib, cyclophosphamide and dexamethasone is the labelled standard for newly diagnosed AL amyloidosis (DailyMed label revised 2/2026). Amyloid-depleting antibodies have missed endpoints. A one-time CAR-T must beat a well-tolerated outpatient regimen, and bispecifics could move earlier over time.",
+   "categoryName": "Newly diagnosed AL amyloidosis",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Darzalex Faspro (daratumumab, Johnson & Johnson), bortezomib-cyclophosphamide-dexamethasone (generic), anselamimab (Alexion/AstraZeneca), birtamimab (Prothena)",
+   "risks": [
+    "Trial must beat daratumumab plus CyBorD, an effective standard of care",
+    "About $140M of cost and a launch near 2032 leave about 8 years of exclusivity",
+    "Cardiac toxicity in newly diagnosed patients",
+    "Label breadth limited by organ-involvement exclusions"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07709715 (NEXICART-3)",
+     "date": "2026.07.16",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07709715"
+    },
+    {
+     "name": "Immix Q3 2026 results (NEXICART-3 initiation H1 2027)",
+     "date": "2026.11.12",
+     "url": "https://immixbio.com/immix-biopharma-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress/"
+    },
+    {
+     "name": "Immix corporate presentation, October 2026 (NEXICART-3 design, incidence)",
+     "date": "2026.10.01",
+     "url": "https://immixbio.com/wp-content/uploads/2026/10/IMMX-Corporate-presentation-October-2026.pdf"
+    },
+    {
+     "name": "DailyMed Darzalex Faspro label (newly diagnosed AL amyloidosis indication)",
+     "date": "2026.10.12",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=darzalex+faspro"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Immix Form 10-Q, quarter ended 2026-09-30 (cover read; subsequent-events note not read)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873835/000149315226051383/form10-q.htm"
+  },
+  {
+   "name": "Immix Q3 2026 financial results and corporate update (company site)",
+   "date": "2026.11.12",
+   "url": "https://immixbio.com/immix-biopharma-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress/"
+  },
+  {
+   "name": "Immix corporate presentation, October 2026 (day of month not shown)",
+   "date": "2026.10.01",
+   "url": "https://immixbio.com/wp-content/uploads/2026/10/IMMX-Corporate-presentation-October-2026.pdf"
+  },
+  {
+   "name": "Immix prospectus supplement 424B5 for the $125M offering (shares, warrants, options, ATM, lock-up)",
+   "date": "2026.09.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873835/000149315226044771/form424b5.htm"
+  },
+  {
+   "name": "Immix 8-K, termination of chief medical officer",
+   "date": "2026.07.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873835/000149315226033829/form8-k.htm"
+  },
+  {
+   "name": "SEC EDGAR filing index (submissions JSON; latest Form 4 on 2026-11-20)",
+   "date": "2026.11.28",
+   "url": "https://data.sec.gov/submissions/CIK0001873835.json"
+  },
+  {
+   "name": "Immix press-release index (StockTitan)",
+   "date": "2026.11.28",
+   "url": "https://www.stocktitan.net/news/IMMX/"
+  },
+  {
+   "name": "Finviz quote and headline list (52-week range, short float)",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=IMMX"
+  },
+  {
+   "name": "StockAnalysis statistics (shares, cash, short interest)",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/immx/statistics/"
+  },
+  {
+   "name": "StockAnalysis forecast (analyst targets and ratings)",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/immx/forecast/"
+  },
+  {
+   "name": "StockAnalysis quarterly balance sheet (cash, investments, liabilities)",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/immx/financials/balance-sheet/?p=quarterly"
+  },
+  {
+   "name": "Immix $150M offering pricing (16.78M shares at $8.94)",
+   "date": "2026.05.21",
+   "url": "https://www.stocktitan.net/news/IMMX/immix-biopharma-announces-pricing-of-150-million-underwritten-97i9voeezk5g.html"
+  },
+  {
+   "name": "Immix $125M offering closing (net about $117.1M)",
+   "date": "2026.09.30",
+   "url": "https://www.stocktitan.net/news/IMMX/immix-biopharma-announces-closing-of-125-million-underwritten-6atbfx0gtsuk.html"
+  },
+  {
+   "name": "Immix December 2025 offering (StockTitan page 2: 19.1M shares at $5.10, net about $93.7M)",
+   "date": "2025.12.09",
+   "url": "https://www.stocktitan.net/news/IMMX/page-2.html"
+  }
+ ],
+ "researchNotes": "CORRECTIONS TO DRAFT: (1) Efficacy and safety now use the October 2026 deck (data cutoff 2026-08-04), which the draft did not open: median prior lines in the 45-patient set is 3, not 4 (4 was the first 20 patients); median follow-up 282 days exists; CRS any grade 88%; 57% Grade 3 or higher neutropenia; 4 deaths in CR; 1 progression. (2) The front-line peak sales arithmetic was wrong by 2x and the front-line launch of 2030.7 ignored a 24-month endpoint on a trial not yet started; moved to 2032.0. (3) The seed claim that NXC-201 is a fresh, not frozen, product was not supported by any page I opened and was removed. (4) The $750M shelf is the total registered amount (S-3 effective 2026-01-22), not remaining capacity; about $275M has been sold off it. (5) Raises in 12 months are $375M gross (Dec 2025 $100M, May 2026 $150M, Sep 2026 $125M), about $352M net. (6) BLA guidance slipped from 2026 (Jan 2026 release) to after Q3 2026 data (Mar 2026) to mid-2027 (Sep 2026); CMO Richard Graydon, appointed 2026-03-30, was terminated 2026-07-17 for reasons stated as unrelated to his activities. (7) Launch catalyst at end of May 2028 removed: it stacked two inferences and fell at or beyond the 31 May 2028 horizon. Catalyst dates now use window midpoints. (8) Net margin 38% to 35% (cell-therapy base 45% inside the 35-50 guide, less about 10 points of royalties); R/R peak sales 400 to 525; R/R remaining development cost 70 to 100 because runway guided only into mid-2028 implies about $49M a quarter of burn ($340.9M over about 7 quarters) including pre-launch build, CMC, milestones owed ($13.5M at first sale) and NEXICART-3 start; corporate overhead beyond that is not modelled. UNVERIFIED: sell-side revenue ($129M 2028, $549M 2030, $931M 2032; paywalled); the 10-Q subsequent-events note (the fetch ended at its heading) and MD&A; orphan designation award dates; the USMRF full name and licence territory; whether the H&B 5% and USMRF mid-single-digit royalties both apply to NXC-201; patent expiry; shelf amount remaining; the $140M NEXICART-3 cost (my estimate); the exact date of the J.P. Morgan analyst initiation (stockanalysis shows 'about 4 days ago' on Nov 27, so about Nov 23, not Nov 24); the day of the October 2026 deck. CONFLICTS: ATM size is $100M per the 10-Q (increased 2026-03-25; $18.4M used since inception) but the 424B5 says $31.6M remains of an original $50M; the 10-Q is later and I used it but the 424B5 figure implies only $50M was registered. Enrollment was 40 in the Mar 2026 release and 45 later (trial upsized); I used 45. Cover share count 83.81M versus 83.88M in the equity statement; used the cover. The Q3 release says runway into mid-2028 while the 10-Q says at least 12 months; the release is management's planning view and implies much higher burn than the $12.3M Q3 outflow. LEFT OUT: NCT06971380 (HBI0101 Phase 2, Israel, 180 patients), NCT04720313, IMX-110 and other early programs. MODEL GAP: with these inputs my hand-run of the S-curve model gives R/R PV if approved of about $535M and rNPV of about $335M, front-line rNPV of about minus $50M, total about $285M plus $340.9M cash = about $626M, or about $6.9 per diluted share (91.15M) versus $7.73 (about 11% below the price); inside the 50% band. The $23.59 analyst target (about $2.1B equity value) would need peak sales above about $1.5B or approval odds above 85%; the company's own 3,000 patients a year at $588k is the only route there and I could not support it. I could not run the harness model, so figures are approximate.",
+ "valueCase": {
+  "whyCheap": "The stock trades at $7.73, 30% below the $11.00 September 2026 offering and 49% below the $15.10 52-week high. The market is weighing repeated equity raises ($375M gross in 12 months, a $750M shelf and an ATM), 16.9% of float sold short, a BLA date that slipped about a year, a chief medical officer terminated in July, and doubts that a 45-patient single-arm CAR-T can reach large sales in a cardiac-limited disease. Enterprise value is only about $307M basic ($364M diluted) because cash is $340.9M.",
+  "marketFears": [
+   "FDA asks for longer follow-up or a randomized trial, delaying the BLA beyond mid-2027 (guidance has already slipped once)",
+   "CAR-T uptake in AL amyloidosis is slow because of cardiac and renal organ involvement, frailty (4 deaths in CR) and treatment-centre capacity",
+   "Off-the-shelf BCMA bispecifics from Regeneron, AbbVie and Johnson & Johnson take the post-CD38 market",
+   "More dilution to fund launch and the NEXICART-3 Phase 3, with runway guided only into mid-2028"
+  ],
+  "closesGap": [
+   {
+    "event": "ASH 2026 oral: full 45-patient NEXICART-2 efficacy and safety",
+    "date": "2026-12-14"
+   },
+   {
+    "event": "J.P. Morgan Healthcare Conference presentation (timing and funding update)",
+    "date": "2027-01-12"
+   },
+   {
+    "event": "NEXICART-3 first patient randomized",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "BLA submission for relapsed/refractory AL amyloidosis",
+    "date": "2027-07-16"
+   },
+   {
+    "event": "FDA filing acceptance and priority review decision",
+    "date": "2027-09-22"
+   },
+   {
+    "event": "FDA approval decision (inferred)",
+    "date": "2028-04-01"
+   }
+  ],
+  "trapRisks": [
+   "Approval slips or comes with a narrow label, cutting peak sales below $300M",
+   "Equity raised at or near $8 before the FDA decision adds 20% or more to the share count",
+   "NEXICART-3 spend of about $140M destroys value if the trial fails against daratumumab plus CyBorD",
+   "Cash spent on non-core programs or a larger commercial build than the relapsed indication supports"
+  ],
+  "financing": "Cash of $340.9M against Q3 opex of $15.9M is more than 20 quarters at today's burn, but management guides runway only into mid-2028 (about 7 quarters, or about $49M a quarter) once NEXICART-3, CMC and launch build start. The next raise is most likely around BLA acceptance or approval; the 90-day company lock-up from the 2026-09-29 offering ends about 2026-12-28, which frees the ATM. A $150M raise at $7.73 would add about 19.4M shares (23% of basic, 21% of diluted); Immix has raised three times in 12 months.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "Model equity value is about $607M (about $6.7 per diluted share) against a $648M market cap and $7.73 price; cash is 53% of market cap and the relapsed/refractory CAR-T adds about $335M of risk-adjusted value while the front-line trial subtracts about $60M. The $23.59 analyst target needs peak sales or probabilities this record cannot support."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "NXC-201",
+  "reason": "The whole value rests on NXC-201, an anti-BCMA CAR-T for relapsed/refractory AL amyloidosis, whose evidence is a 45-patient open-label single-arm trial (89% complete response by independent review, median follow-up 282 days, 25 of 45 patients under 12 months, 4 deaths while in complete response). The company keeps about 35% of sales after royalties and CAR-T costs, peak sales are about $525M for the lead indication, the BLA slipped to mid-2027, and the second indication (newly diagnosed) has not started Phase 3.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "FDA may not accept a 45-patient single-arm complete-response result for approval, or may ask for longer follow-up or a controlled trial.",
+   "A small, cardiac- and renal-limited population with CAR-T logistics and treatment-centre capacity could hold sales below the $500M-plus needed.",
+   "Repeated equity raises ($375M gross in 12 months, a $750M shelf and an ATM) with runway only to mid-2028 mean ongoing dilution, and J&J daratumumab regimens are entrenched in earlier-line AL amyloidosis."
+  ],
+  "checked": true
+ }
+}

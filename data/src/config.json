@@ -1,0 +1,1035 @@
+{
+ "asOf": "2026-11-25",
+ "priceDate": "2026-11-25",
+ "windowEnd": "2028-05-31",
+ "ranking": [
+  "MLYS",
+  "COGT",
+  "PHVS",
+  "XENE",
+  "PRAX",
+  "ARWR",
+  "BBIO",
+  "NTLA",
+  "UTHR",
+  "VOR",
+  "VKTX",
+  "STOK",
+  "CELC",
+  "CMPS",
+  "NAMS",
+  "IMNM",
+  "DYN",
+  "TSHA",
+  "CYTK",
+  "AGIO",
+  "RVMD",
+  "MDGL",
+  "IMVT",
+  "KOD",
+  "PCVX",
+  "CGON",
+  "ABVX",
+  "DFTX",
+  "SMMT"
+ ],
+ "prices": {
+  "NTLA": {
+   "price": 10.31,
+   "date": "2026-11-25",
+   "week52High": 18.48,
+   "week52Low": 8.085,
+   "name": "Intellia Therapeutics, Inc."
+  },
+  "IMNM": {
+   "price": 18.39,
+   "date": "2026-11-25",
+   "week52High": 30.06,
+   "week52Low": 15.55,
+   "name": "Immunome, Inc."
+  },
+  "DYN": {
+   "price": 17.74,
+   "date": "2026-11-25",
+   "week52High": 27.305,
+   "week52Low": 14,
+   "name": "Dyne Therapeutics, Inc."
+  },
+  "STOK": {
+   "price": 35.41,
+   "date": "2026-11-25",
+   "week52High": 40.22,
+   "week52Low": 22.05,
+   "name": "Stoke Therapeutics, Inc."
+  },
+  "XENE": {
+   "price": 40.55,
+   "date": "2026-11-25",
+   "week52High": 72.66,
+   "week52Low": 33.38,
+   "name": "Xenon Pharmaceuticals Inc."
+  },
+  "PHVS": {
+   "price": 34.06,
+   "date": "2026-11-25",
+   "week52High": 43.25,
+   "week52Low": 23.15,
+   "name": "Pharvaris N.V."
+  },
+  "CMPS": {
+   "price": 8.92,
+   "date": "2026-11-25",
+   "week52High": 15.87,
+   "week52Low": 4.88,
+   "name": "COMPASS Pathways plc"
+  },
+  "IMVT": {
+   "price": 35.81,
+   "date": "2026-11-25",
+   "week52High": 45.42,
+   "week52Low": 21.93,
+   "name": "Immunovant, Inc."
+  },
+  "CYTK": {
+   "price": 60.58,
+   "date": "2026-11-25",
+   "week52High": 88.31,
+   "week52Low": 50.32,
+   "name": "Cytokinetics, Incorporated"
+  },
+  "VKTX": {
+   "price": 31.38,
+   "date": "2026-11-25",
+   "week52High": 43.1,
+   "week52Low": 23.82,
+   "name": "Viking Therapeutics, Inc."
+  },
+  "TSHA": {
+   "price": 4.03,
+   "date": "2026-11-25",
+   "week52High": 7.3,
+   "week52Low": 3.455,
+   "name": "Taysha Gene Therapies, Inc."
+  },
+  "DFTX": {
+   "price": 31.09,
+   "date": "2026-11-25",
+   "week52High": 49.7,
+   "week52Low": 11.69,
+   "name": "Definium Therapeutics, Inc."
+  },
+  "KOD": {
+   "price": 110.38,
+   "date": "2026-11-25",
+   "week52High": 115.91,
+   "week52Low": 20.88,
+   "name": "Kodiak Sciences Inc."
+  },
+  "VOR": {
+   "price": 20.39,
+   "date": "2026-11-25",
+   "week52High": 26,
+   "week52Low": 7.21,
+   "name": "Vor Biopharma Inc."
+  },
+  "BBIO": {
+   "price": 89.79,
+   "date": "2026-11-25",
+   "week52High": 93.415,
+   "week52Low": 62.5,
+   "name": "BridgeBio Pharma, Inc."
+  },
+  "PRAX": {
+   "price": 347.09,
+   "date": "2026-11-25",
+   "week52High": 392.7,
+   "week52Low": 171.2,
+   "name": "Praxis Precision Medicines, Inc."
+  },
+  "PCVX": {
+   "price": 63.57,
+   "date": "2026-11-25",
+   "week52High": 90.75,
+   "week52Low": 42.4,
+   "name": "Vaxcyte, Inc."
+  },
+  "MDGL": {
+   "price": 429.75,
+   "date": "2026-11-25",
+   "week52High": 615,
+   "week52Low": 353.54,
+   "name": "Madrigal Pharmaceuticals, Inc."
+  },
+  "CGON": {
+   "price": 84.71,
+   "date": "2026-11-25",
+   "week52High": 93.95,
+   "week52Low": 37.01,
+   "name": "CG Oncology, Inc."
+  },
+  "ARWR": {
+   "price": 49.59,
+   "date": "2026-11-25",
+   "week52High": 95.49,
+   "week52Low": 41.17,
+   "name": "Arrowhead Pharmaceuticals, Inc."
+  },
+  "NAMS": {
+   "price": 24.18,
+   "date": "2026-11-25",
+   "week52High": 42.205,
+   "week52Low": 17.9,
+   "name": "NewAmsterdam Pharma Company N.V."
+  },
+  "MLYS": {
+   "price": 15.41,
+   "date": "2026-11-25",
+   "week52High": 44.13,
+   "week52Low": 13.57,
+   "name": "Mineralys Therapeutics, Inc."
+  },
+  "RVMD": {
+   "price": 175.67,
+   "date": "2026-11-25",
+   "week52High": 224.31,
+   "week52Low": 73,
+   "name": "Revolution Medicines, Inc."
+  },
+  "ABVX": {
+   "price": 84.05,
+   "date": "2026-11-25",
+   "week52High": 148.83,
+   "week52Low": 62.7,
+   "name": "ABIVAX Société Anonyme"
+  },
+  "AGIO": {
+   "price": 31.5,
+   "date": "2026-11-25",
+   "week52High": 44.09,
+   "week52Low": 24.16,
+   "name": "Agios Pharmaceuticals, Inc."
+  },
+  "COGT": {
+   "price": 36.08,
+   "date": "2026-11-25",
+   "week52High": 43.73,
+   "week52Low": 26.36,
+   "name": "Cogent Biosciences, Inc."
+  },
+  "UTHR": {
+   "price": 590.67,
+   "date": "2026-11-25",
+   "week52High": 614.23,
+   "week52Low": 455.63,
+   "name": "United Therapeutics Corporation"
+  },
+  "CELC": {
+   "price": 71.74,
+   "date": "2026-11-25",
+   "week52High": 151.02,
+   "week52Low": 53.2,
+   "name": "Celcuity Inc."
+  },
+  "SMMT": {
+   "price": 10.59,
+   "date": "2026-11-25",
+   "week52High": 29.23,
+   "week52Low": 9.89,
+   "name": "Summit Therapeutics Inc."
+  },
+  "KYTX": {
+   "price": 4.71,
+   "date": "2026-11-25",
+   "week52High": 13.67,
+   "week52Low": 4.175,
+   "name": "Kyverna Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "KROS": {
+   "price": 13.28,
+   "date": "2026-11-25",
+   "week52High": 22.55,
+   "week52Low": 8.98,
+   "name": "Keros Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "LXEO": {
+   "price": 3.9,
+   "date": "2026-11-25",
+   "week52High": 10.99,
+   "week52Low": 2.55,
+   "name": "Lexeo Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "LRMR": {
+   "price": 3.16,
+   "date": "2026-11-25",
+   "week52High": 6.42,
+   "week52Low": 1.915,
+   "name": "Larimar Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "APMD": {
+   "price": 15.57,
+   "date": "2026-11-25",
+   "week52High": 35.29,
+   "week52Low": 13.88,
+   "name": "Apnimed, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "SPRY": {
+   "price": 3.1,
+   "date": "2026-11-25",
+   "week52High": 13.15,
+   "week52Low": 2.44,
+   "name": "ARS Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "ARDX": {
+   "price": 3.08,
+   "date": "2026-11-25",
+   "week52High": 8.4,
+   "week52Low": 2.8,
+   "name": "Ardelyx, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "NGNE": {
+   "price": 25.15,
+   "date": "2026-11-25",
+   "week52High": 43.66,
+   "week52Low": 15.93,
+   "name": "Neurogene Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "VERA": {
+   "price": 29.5,
+   "date": "2026-11-25",
+   "week52High": 56.05,
+   "week52Low": 25.08,
+   "name": "Vera Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "LEGN": {
+   "price": 17.64,
+   "date": "2026-11-25",
+   "week52High": 37.5,
+   "week52Low": 15.145,
+   "name": "Legend Biotech Corporation",
+   "exchange": "NasdaqGS"
+  },
+  "ZVRA": {
+   "price": 9.26,
+   "date": "2026-11-25",
+   "week52High": 15.035,
+   "week52Low": 8.01,
+   "name": "Zevra Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "IMRX": {
+   "price": 4.06,
+   "date": "2026-11-25",
+   "week52High": 8.48,
+   "week52Low": 3.289,
+   "name": "Immuneering Corporation",
+   "exchange": "NasdaqGM"
+  },
+  "RGNX": {
+   "price": 8.16,
+   "date": "2026-11-25",
+   "week52High": 16.19,
+   "week52Low": 5.455,
+   "name": "REGENXBIO Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "MLTX": {
+   "price": 13.22,
+   "date": "2026-11-25",
+   "week52High": 23.29,
+   "week52Low": 9.46,
+   "name": "MoonLake Immunotherapeutics",
+   "exchange": "NasdaqCM"
+  },
+  "PHAR": {
+   "price": 10.05,
+   "date": "2026-11-25",
+   "week52High": 21.34,
+   "week52Low": 9.11,
+   "name": "Pharming Group N.V.",
+   "exchange": "NasdaqGM"
+  },
+  "NKTR": {
+   "price": 32.62,
+   "date": "2026-11-25",
+   "week52High": 109,
+   "week52Low": 30.13,
+   "name": "Nektar Therapeutics",
+   "exchange": "NasdaqCM"
+  },
+  "RCKT": {
+   "price": 2.43,
+   "date": "2026-11-25",
+   "week52High": 5.45,
+   "week52Low": 1.94,
+   "name": "Rocket Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "IMCR": {
+   "price": 29.415,
+   "date": "2026-11-25",
+   "week52High": 40.715,
+   "week52Low": 25.613,
+   "name": "Immunocore Holdings plc",
+   "exchange": "NasdaqGS"
+  },
+  "BCAX": {
+   "price": 9.94,
+   "date": "2026-11-25",
+   "week52High": 30.99,
+   "week52Low": 7.87,
+   "name": "Bicara Therapeutics Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "ANNX": {
+   "price": 3.48,
+   "date": "2026-11-25",
+   "week52High": 7.18,
+   "week52Low": 3.07,
+   "name": "Annexon, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "ACAD": {
+   "price": 18.31,
+   "date": "2026-11-25",
+   "week52High": 30.96,
+   "week52Low": 15.86,
+   "name": "ACADIA Pharmaceuticals Inc."
+  },
+  "ANIP": {
+   "price": 69.67,
+   "date": "2026-11-25",
+   "week52High": 87.76,
+   "week52Low": 67.14,
+   "name": "ANI Pharmaceuticals, Inc."
+  },
+  "ARQT": {
+   "price": 29.59,
+   "date": "2026-11-25",
+   "week52High": 34.8,
+   "week52Low": 19.295,
+   "name": "Arcutis Biotherapeutics Inc."
+  },
+  "AUPH": {
+   "price": 14.82,
+   "date": "2026-11-25",
+   "week52High": 19.25,
+   "week52Low": 13.52,
+   "name": "Aurinia Pharmaceuticals Inc"
+  },
+  "AXSM": {
+   "price": 148.31,
+   "date": "2026-11-25",
+   "week52High": 260.19,
+   "week52Low": 123,
+   "name": "Axsome Therapeutics, Inc."
+  },
+  "BCRX": {
+   "price": 7.61,
+   "date": "2026-11-25",
+   "week52High": 11.22,
+   "week52Low": 6.23,
+   "name": "BioCryst Pharmaceuticals Inc."
+  },
+  "CRSP": {
+   "price": 42.56,
+   "date": "2026-11-25",
+   "week52High": 63.45,
+   "week52Low": 38.15,
+   "name": "CRISPR Therapeutics AG"
+  },
+  "GPCR": {
+   "price": 18,
+   "date": "2026-11-25",
+   "week52High": 94.9,
+   "week52Low": 16.06,
+   "name": "Structure Therapeutics Inc."
+  },
+  "HCM": {
+   "price": 13.49,
+   "date": "2026-11-25",
+   "week52High": 16.33,
+   "week52Low": 9.77,
+   "name": "HUTCHMED (China) Limited"
+  },
+  "INVA": {
+   "price": 18.85,
+   "date": "2026-11-25",
+   "week52High": 25.15,
+   "week52Low": 18.19,
+   "name": "Innoviva, Inc."
+  },
+  "IONS": {
+   "price": 29.96,
+   "date": "2026-11-25",
+   "week52High": 86.74,
+   "week52Low": 26.53,
+   "name": "Ionis Pharmaceuticals Inc."
+  },
+  "KLRA": {
+   "price": 12.34,
+   "date": "2026-11-25",
+   "week52High": 28.23,
+   "week52Low": 9.76,
+   "name": "Kailera Therapeutics Inc."
+  },
+  "KNSA": {
+   "price": 100.985,
+   "date": "2026-11-25",
+   "week52High": 103.37,
+   "week52Low": 37.02,
+   "name": "Kiniksa Pharmaceuticals International plc"
+  },
+  "KURA": {
+   "price": 8.35,
+   "date": "2026-11-25",
+   "week52High": 13.9,
+   "week52Low": 6.75,
+   "name": "Kura Oncology Inc."
+  },
+  "LQDA": {
+   "price": 56.28,
+   "date": "2026-11-25",
+   "week52High": 93.61,
+   "week52Low": 22.31,
+   "name": "Liquidia Corporation"
+  },
+  "NRIX": {
+   "price": 14.76,
+   "date": "2026-11-25",
+   "week52High": 28.23,
+   "week52Low": 12.825,
+   "name": "Nurix Therapeutics Inc."
+  },
+  "OCUL": {
+   "price": 6.1,
+   "date": "2026-11-25",
+   "week52High": 16.44,
+   "week52Low": 5.54,
+   "name": "Ocular Therapeutix Inc."
+  },
+  "PTCT": {
+   "price": 62.05,
+   "date": "2026-11-25",
+   "week52High": 90.87,
+   "week52Low": 56.18,
+   "name": "PTC Therapeutics Inc."
+  },
+  "SNDX": {
+   "price": 9.77,
+   "date": "2026-11-25",
+   "week52High": 25.59,
+   "week52Low": 8.41,
+   "name": "Syndax Pharmaceuticals Inc."
+  },
+  "TARS": {
+   "price": 79.39,
+   "date": "2026-11-25",
+   "week52High": 91.53,
+   "week52Low": 53.89,
+   "name": "Tarsus Pharmaceuticals Inc."
+  },
+  "TGTX": {
+   "price": 68.37,
+   "date": "2026-11-25",
+   "week52High": 71.24,
+   "week52Low": 26.76,
+   "name": "TG Therapeutics Inc."
+  },
+  "TVTX": {
+   "price": 53.48,
+   "date": "2026-11-25",
+   "week52High": 68.73,
+   "week52Low": 22.59,
+   "name": "Travere Therapeutics Inc."
+  },
+  "URGN": {
+   "price": 28.91,
+   "date": "2026-11-25",
+   "week52High": 50.81,
+   "week52Low": 16.5,
+   "name": "UroGen Pharma Ltd."
+  },
+  "VRDN": {
+   "price": 37.91,
+   "date": "2026-11-25",
+   "week52High": 38.265,
+   "week52Low": 13.18,
+   "name": "Viridian Therapeutics, Inc."
+  },
+  "ADRX": {
+   "price": 13.77,
+   "date": "2026-11-25",
+   "week52High": 23.21,
+   "week52Low": 12.5,
+   "name": "ADARx Pharmaceuticals, Inc."
+  },
+  "AURA": {
+   "price": 7.75,
+   "date": "2026-11-25",
+   "week52High": 9.535,
+   "week52Low": 4.73,
+   "name": "Aura Biosciences Inc."
+  },
+  "BEAM": {
+   "price": 23.83,
+   "date": "2026-11-25",
+   "week52High": 38.26,
+   "week52Low": 20.44,
+   "name": "Beam Therapeutics Inc."
+  },
+  "CADL": {
+   "price": 5.72,
+   "date": "2026-11-25",
+   "week52High": 14,
+   "week52Low": 4.38,
+   "name": "Candel Therapeutics Inc."
+  },
+  "FDMT": {
+   "price": 11.8,
+   "date": "2026-11-25",
+   "week52High": 16.93,
+   "week52Low": 6.96,
+   "name": "4D Molecular Therapeutics, Inc."
+  },
+  "IMMX": {
+   "price": 7.73,
+   "date": "2026-11-25",
+   "week52High": 15.1,
+   "week52Low": 3.78,
+   "name": "Immix Biopharma Inc."
+  },
+  "IMTX": {
+   "price": 6.96,
+   "date": "2026-11-25",
+   "week52High": 12.41,
+   "week52Low": 5.715,
+   "name": "Immatics N.V."
+  },
+  "LTGO": {
+   "price": 13.73,
+   "date": "2026-11-25",
+   "week52High": 25.93,
+   "week52Low": 10.24,
+   "name": "Latigo Biotherapeutics Inc."
+  },
+  "MESO": {
+   "price": 11.61,
+   "date": "2026-11-25",
+   "week52High": 21.5,
+   "week52Low": 10.87,
+   "name": "Mesoblast Limited"
+  },
+  "MNKD": {
+   "price": 4.06,
+   "date": "2026-11-25",
+   "week52High": 6.51,
+   "week52Low": 2.23,
+   "name": "MannKind Corporation"
+  },
+  "NUVB": {
+   "price": 4.31,
+   "date": "2026-11-25",
+   "week52High": 9.75,
+   "week52Low": 3.71,
+   "name": "Nuvation Bio Inc."
+  },
+  "OMER": {
+   "price": 14.66,
+   "date": "2026-11-25",
+   "week52High": 21.24,
+   "week52Low": 6.7,
+   "name": "Omeros Corporation"
+  },
+  "PGEN": {
+   "price": 4.69,
+   "date": "2026-11-25",
+   "week52High": 8.98,
+   "week52Low": 3.04,
+   "name": "Precigen, Inc."
+  },
+  "PHAT": {
+   "price": 5.645,
+   "date": "2026-11-25",
+   "week52High": 18.31,
+   "week52Low": 4.585,
+   "name": "Phathom Pharmaceuticals Inc."
+  },
+  "QURE": {
+   "price": 22.4,
+   "date": "2026-11-25",
+   "week52High": 51.72,
+   "week52Low": 8.73,
+   "name": "uniQure N.V."
+  },
+  "RAPP": {
+   "price": 25.32,
+   "date": "2026-11-25",
+   "week52High": 52.93,
+   "week52Low": 22.061,
+   "name": "Rapport Therapeutics Inc."
+  },
+  "RZLT": {
+   "price": 4.58,
+   "date": "2026-11-25",
+   "week52High": 11.165,
+   "week52Low": 1.07,
+   "name": "Rezolute, Inc."
+  },
+  "SUPN": {
+   "price": 30.59,
+   "date": "2026-11-25",
+   "week52High": 42.81,
+   "week52Low": 25.92,
+   "name": "Supernus, Inc."
+  },
+  "TLX": {
+   "price": 8.91,
+   "date": "2026-11-25",
+   "week52High": 13.11,
+   "week52Low": 6.28,
+   "name": "Telix Pharmaceuticals Limited"
+  },
+  "VIR": {
+   "price": 9.81,
+   "date": "2026-11-25",
+   "week52High": 14.38,
+   "week52Low": 5.45,
+   "name": "Vir Biotechnology, Inc."
+  },
+  "VSTM": {
+   "price": 7.73,
+   "date": "2026-11-25",
+   "week52High": 10.79,
+   "week52Low": 3.43,
+   "name": "Verastem, Inc."
+  },
+  "WVE": {
+   "price": 3.04,
+   "date": "2026-11-25",
+   "week52High": 21.73,
+   "week52Low": 2.55,
+   "name": "Wave Life Sciences Inc."
+  },
+  "XFOR": {
+   "price": 3.14,
+   "date": "2026-11-25",
+   "week52High": 4.83,
+   "week52Low": 2.43,
+   "name": "X4 Pharmaceuticals Inc."
+  },
+  "ZLAB": {
+   "price": 23.07,
+   "date": "2026-11-25",
+   "week52High": 29.02,
+   "week52Low": 15.96,
+   "name": "Zai Lab Limited"
+  },
+  "GENB": {
+   "price": 11.31,
+   "date": "2026-11-25",
+   "week52High": 22.67,
+   "week52Low": 9.4,
+   "name": "Generate Biomedicines, Inc."
+  },
+  "OLMA": {
+   "price": 8.2,
+   "date": "2026-11-25",
+   "week52High": 36.26,
+   "week52Low": 6.24,
+   "name": "Olema Oncology Inc."
+  },
+  "ALMS": {
+   "price": 4.54,
+   "date": "2026-11-25",
+   "week52High": 31.35,
+   "week52Low": 3.935,
+   "name": "Alumis Inc."
+  },
+  "AVIR": {
+   "price": 3.88,
+   "date": "2026-11-25",
+   "week52High": 6.45,
+   "week52Low": 3.03,
+   "name": "Atea Pharmaceuticals, Inc."
+  },
+  "DBVT": {
+   "price": 10.09,
+   "date": "2026-11-25",
+   "week52High": 26.19,
+   "week52Low": 8.63,
+   "name": "DBV Technologies S.A."
+  },
+  "VNDA": {
+   "price": 3.9,
+   "date": "2026-11-25",
+   "week52High": 9.94,
+   "week52Low": 3.35,
+   "name": "Vanda Pharmaceuticals Inc."
+  },
+  "BNTC": {
+   "price": 8.81,
+   "date": "2026-11-25",
+   "week52High": 14.39,
+   "week52Low": 7.72,
+   "name": "Benitec Biopharma Inc."
+  },
+  "RIGL": {
+   "price": 44.63,
+   "date": "2026-11-25",
+   "week52High": 52.6,
+   "week52Low": 24.95,
+   "name": "Rigel Pharmaceuticals, Inc."
+  },
+  "ORIC": {
+   "price": 8.25,
+   "date": "2026-11-25",
+   "week52High": 14.68,
+   "week52Low": 7.23,
+   "name": "ORIC Pharmaceuticals, Inc."
+  },
+  "CGEM": {
+   "price": 10.07,
+   "date": "2026-11-25",
+   "week52High": 23.19,
+   "week52Low": 8.47,
+   "name": "Cullinan Therapeutics, Inc."
+  },
+  "GLUE": {
+   "price": 9.34,
+   "date": "2026-11-25",
+   "week52High": 25.77,
+   "week52Low": 8.44,
+   "name": "Monte Rosa Therapeutics, Inc."
+  },
+  "ALLO": {
+   "price": 0.66,
+   "date": "2026-11-25",
+   "week52High": 4.46,
+   "week52Low": 0.61,
+   "name": "Allogene Therapeutics, Inc."
+  },
+  "AGEN": {
+   "price": 5.97,
+   "date": "2026-11-25",
+   "week52High": 10.31,
+   "week52Low": 2.71,
+   "name": "Agenus Inc."
+  }
+ },
+ "categoryMap": {
+  "PRAX:ulixacaltamide-essential-tremor": "essential-tremor",
+  "PRAX:relutrigine-scn2a-scn8a-dee": "developmental-epileptic-encephalopathies",
+  "PRAX:relutrigine-broad-dee": "developmental-epileptic-encephalopathies",
+  "PRAX:elsunersen-scn2a-dee": "developmental-epileptic-encephalopathies",
+  "STOK:zorevunersen-dravet-syndrome": "developmental-epileptic-encephalopathies",
+  "XENE:azetukalner-focal-onset-seizures": "epilepsy-focal-generalized",
+  "XENE:azetukalner-pgtcs": "epilepsy-focal-generalized",
+  "XENE:nbi-921355-epilepsy": "epilepsy-focal-generalized",
+  "PRAX:vormatrigine-focal-onset-seizures": "epilepsy-focal-generalized",
+  "CMPS:comp360-treatment-resistant-depression": "depression-ptsd",
+  "CMPS:comp360-ptsd": "depression-ptsd",
+  "XENE:azetukalner-mdd": "depression-ptsd",
+  "DFTX:dt120-mdd": "depression-ptsd",
+  "DFTX:dt120-ptsd": "depression-ptsd",
+  "XENE:xen1701-acute-pain": "acute-pain-non-opioid",
+  "XENE:xen1120-acute-pain": "acute-pain-non-opioid",
+  "ARWR:aro-mapt-alzheimers-tauopathies": "alzheimers-disease",
+  "NAMS:obicetrapib-preclinical-alzheimers": "alzheimers-disease",
+  "TSHA:tsha-102-rett-syndrome": "rett-syndrome",
+  "VOR:telitacicept-generalized-myasthenia-gravis": "myasthenia-gravis",
+  "VOR:telitacicept-ocular-myasthenia-gravis": "myasthenia-gravis",
+  "IMVT:imvt-1402-myasthenia-gravis": "myasthenia-gravis",
+  "VOR:telitacicept-sjogrens-disease": "sjogrens-disease",
+  "DYN:z-basivarsen-dm1": "myotonic-dystrophy-fshd",
+  "DYN:dyne-302-fshd": "myotonic-dystrophy-fshd",
+  "ARWR:sarepta-muscle-sirna-dm1-fshd": "myotonic-dystrophy-fshd",
+  "DYN:z-rostudirsen-dmd-exon-51": "duchenne-muscular-dystrophy",
+  "DYN:dmd-other-exons-44-45-53-55": "duchenne-muscular-dystrophy",
+  "BBIO:ribitol-lgmd2i-r9": "lgmd2i-r9",
+  "MLYS:lorundrostat-hypertension": "hypertension-aldosterone",
+  "ARWR:plozasiran-shtg": "hypertriglyceridemia",
+  "ARWR:plozasiran-fcs": "hypertriglyceridemia",
+  "NAMS:obicetrapib-us-row-ldl-cv-risk": "ldl-lowering",
+  "NAMS:obicetrapib-europe-menarini": "ldl-lowering",
+  "ARWR:zodasiran-hofh": "ldl-lowering",
+  "ARWR:aro-dimer-pa-mixed-hyperlipidemia": "ldl-lowering",
+  "BBIO:acoramidis-attr-cm": "attr-amyloidosis",
+  "NTLA:nex-z-attr-cm": "attr-amyloidosis",
+  "NTLA:nex-z-attrv-pn": "attr-amyloidosis",
+  "CYTK:aficamten-ohcm": "hypertrophic-cardiomyopathy",
+  "CYTK:aficamten-nhcm": "hypertrophic-cardiomyopathy",
+  "CYTK:omecamtiv-mecarbil-hfref": "heart-failure",
+  "CYTK:ulacamten-hfpef": "heart-failure",
+  "VKTX:vk2735-sc-obesity": "obesity",
+  "VKTX:vk2735-oral-obesity": "obesity",
+  "VKTX:vk3019-obesity": "obesity",
+  "ARWR:aro-inhbe-obesity": "obesity",
+  "VKTX:vk2809-mash": "mash",
+  "MDGL:resmetirom-mash-f2-f3": "mash",
+  "MDGL:resmetirom-mash-cirrhosis-f4c": "mash",
+  "MDGL:ervogastat-resmetirom-combination": "mash",
+  "MDGL:mgl-2086-resmetirom-combination": "mash",
+  "MDGL:mgl-0795-pnpla3-sirna": "mash",
+  "ARWR:fazirsiran-aatd-liver-disease": "aatd-liver-disease",
+  "BBIO:encaleret-adh1": "hypoparathyroidism-adh1",
+  "BBIO:encaleret-chronic-hypoparathyroidism": "hypoparathyroidism-adh1",
+  "BBIO:infigratinib-achondroplasia": "achondroplasia",
+  "BBIO:infigratinib-hypochondroplasia": "achondroplasia",
+  "NTLA:lonvo-z-hae": "hereditary-angioedema",
+  "PHVS:deucrictibant-xr-hae-prophylaxis": "hereditary-angioedema",
+  "PHVS:deucrictibant-ir-hae-on-demand": "hereditary-angioedema",
+  "PHVS:deucrictibant-aae-c1inh": "hereditary-angioedema",
+  "COGT:bezuclastinib-nonadvsm": "systemic-mastocytosis",
+  "COGT:bezuclastinib-advsm": "systemic-mastocytosis",
+  "COGT:bezuclastinib-gist-2l": "gist",
+  "CELC:gedatolisib-2l-pik3ca-wt": "hr-positive-breast-cancer",
+  "CELC:gedatolisib-2l-pik3ca-mutant": "hr-positive-breast-cancer",
+  "CELC:gedatolisib-1l-hr-pos-abc": "hr-positive-breast-cancer",
+  "CELC:gedatolisib-mcrpc": "prostate-cancer-mcrpc",
+  "IMNM:varegacestat-desmoid-tumors": "desmoid-tumors",
+  "IMNM:im-1021-b-cell-lymphoma": "adc-radioligand-early",
+  "IMNM:im-1617-solid-tumors": "adc-radioligand-early",
+  "IMNM:im-3050-fap-solid-tumors": "adc-radioligand-early",
+  "IMNM:im-1340-solid-tumors": "adc-radioligand-early",
+  "AGIO:mitapivat-thalassemia": "hemoglobinopathies-pk-deficiency",
+  "AGIO:mitapivat-sickle-cell": "hemoglobinopathies-pk-deficiency",
+  "AGIO:mitapivat-pk-deficiency": "hemoglobinopathies-pk-deficiency",
+  "AGIO:ag-236-polycythemia-vera": "polycythemia-vera",
+  "AGIO:cevidoplenib-itp": "immune-thrombocytopenia",
+  "AGIO:ag-181-phenylketonuria": "phenylketonuria",
+  "UTHR:tyvaso-pah-ph-ild": "pulmonary-arterial-hypertension",
+  "UTHR:ralinepag-pah": "pulmonary-arterial-hypertension",
+  "UTHR:orenitram-pah": "pulmonary-arterial-hypertension",
+  "UTHR:remodulin-pah": "pulmonary-arterial-hypertension",
+  "UTHR:tyvaso-ipf": "pulmonary-fibrosis",
+  "UTHR:tyvaso-ppf": "pulmonary-fibrosis",
+  "UTHR:unituxin-neuroblastoma": "neuroblastoma",
+  "UTHR:ukidney-esrd": "kidney-xenotransplantation",
+  "STOK:stk-002-adoa": "autosomal-dominant-optic-atrophy",
+  "RVMD:daraxonrasib-2l-pancreatic": "ras-pancreatic-cancer",
+  "RVMD:daraxonrasib-1l-pancreatic": "ras-pancreatic-cancer",
+  "RVMD:zoldonrasib-g12d-pancreatic": "ras-pancreatic-cancer",
+  "RVMD:daraxonrasib-nsclc": "ras-nsclc",
+  "RVMD:zoldonrasib-g12d-nsclc": "ras-nsclc",
+  "RVMD:elironrasib-g12c-nsclc": "ras-nsclc",
+  "RVMD:zoldonrasib-g12d-colorectal": "colorectal-cancer-first-line",
+  "SMMT:ivonescimab-1l-colorectal": "colorectal-cancer-first-line",
+  "SMMT:ivonescimab-1l-nsclc": "nsclc-pd1-vegf",
+  "SMMT:ivonescimab-egfrm-nsclc-post-tki": "nsclc-pd1-vegf",
+  "IMVT:imvt-1402-graves-disease": "graves-disease",
+  "IMVT:imvt-1402-cidp": "cidp",
+  "IMVT:imvt-1402-d2t-ra": "rheumatoid-arthritis-refractory",
+  "KOD:zenkuda-wet-amd": "retinal-vascular-disease",
+  "KOD:zenkuda-diabetic-retinopathy": "retinal-vascular-disease",
+  "KOD:ksi-501-dme": "retinal-vascular-disease",
+  "KOD:zenkuda-rvo": "retinal-vascular-disease",
+  "KOD:ksi-101-mesi": "uveitic-macular-edema",
+  "PCVX:vax-31-adult": "pneumococcal-vaccines",
+  "PCVX:vax-31-infant": "pneumococcal-vaccines",
+  "PCVX:vax-a1-group-a-strep": "group-a-strep-vaccines",
+  "CGON:cretostimogene-bcg-unresponsive-nmibc": "nmibc",
+  "CGON:cretostimogene-intermediate-risk-nmibc": "nmibc",
+  "CGON:cretostimogene-bcg-naive-exposed-nmibc": "nmibc",
+  "ABVX:obefazimod-ulcerative-colitis": "inflammatory-bowel-disease",
+  "ABVX:obefazimod-crohns-disease": "inflammatory-bowel-disease",
+  "DFTX:dt120-gad": "generalized-anxiety-disorder",
+  "DFTX:dt402-asd": "autism-spectrum-disorder"
+ },
+ "notes": [
+  "Company research and its second check were run at full depth; the class comparisons were drafted and checked with a lighter model to fit usage limits, so treat competitor figures as a first read and follow the source links before relying on one.",
+  "Web search was rationed during research; most facts come from pages read directly (company filings and releases, ClinicalTrials.gov, FDA labels, PubMed)."
+ ],
+ "bench": [],
+ "valueRanking": [
+  "ACAD",
+  "ADRX",
+  "AGEN",
+  "ALLO",
+  "ALMS",
+  "ANIP",
+  "ANNX",
+  "APMD",
+  "ARDX",
+  "ARQT",
+  "AUPH",
+  "AURA",
+  "AVIR",
+  "AXSM",
+  "BCAX",
+  "BCRX",
+  "BEAM",
+  "BNTC",
+  "CADL",
+  "CGEM",
+  "CRSP",
+  "DBVT",
+  "FDMT",
+  "GENB",
+  "GLUE",
+  "GPCR",
+  "HCM",
+  "IMCR",
+  "IMMX",
+  "IMRX",
+  "IMTX",
+  "INVA",
+  "IONS",
+  "KLRA",
+  "KNSA",
+  "KROS",
+  "KURA",
+  "KYTX",
+  "LEGN",
+  "LQDA",
+  "LRMR",
+  "LTGO",
+  "LXEO",
+  "MESO",
+  "MLTX",
+  "MNKD",
+  "NGNE",
+  "NKTR",
+  "NRIX",
+  "NUVB",
+  "OCUL",
+  "OLMA",
+  "OMER",
+  "ORIC",
+  "PGEN",
+  "PHAR",
+  "PHAT",
+  "PTCT",
+  "QURE",
+  "RAPP",
+  "RCKT",
+  "RGNX",
+  "RIGL",
+  "RZLT",
+  "SNDX",
+  "SPRY",
+  "SUPN",
+  "TARS",
+  "TGTX",
+  "TLX",
+  "TVTX",
+  "URGN",
+  "VERA",
+  "VIR",
+  "VNDA",
+  "VRDN",
+  "VSTM",
+  "WVE",
+  "XFOR",
+  "ZLAB",
+  "ZVRA"
+ ]
+}

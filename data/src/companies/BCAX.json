@@ -1,0 +1,445 @@
+{
+ "ticker": "BCAX",
+ "name": "Bicara Therapeutics Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Boston, Massachusetts",
+ "website": "https://www.bicara.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The Stock Titan and finviz news lists and the EDGAR 8-K list show nothing after 9 Nov 2026 (3Q26 results). Biocon, RA Capital and TPG are principal stockholders affiliated with board members (10-K).",
+ "profile": "clinical_stage",
+ "oneLiner": "Boston clinical-stage company with one drug, ficerafusp alfa, an EGFR antibody fused to a TGF-beta trap, in a pivotal Phase 2/3 trial for first-line HPV-negative head and neck cancer.",
+ "whyOnList": "The stock sits about 68% below its 52-week high of $30.99 after Genmab's petosemtamab won a first-line Phase 3 on 28 Oct 2026, and net cash of $441M covers two-thirds of the $660M market cap. The mid-2027 interim readout of FORTIFI-HN01 is the event that could move the stock 50% or more either way. On a closer look the model value is about $12 per diluted share (about $10-11 after pre-launch G&A) against $9.94, so the upside is modest and the 'cheap' screen result is mostly a cash-plus-option story.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Head and neck cancer"
+ ],
+ "market": {
+  "price": 9.94,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 659.9,
+  "sharesBasicM": 66.387,
+  "sharesDilutedM": 69.6,
+  "sharesNote": "Basic: 66,387,197 common shares on the 10-Q cover as of 3 Nov 2026 (price x shares = $659.9M). Diluted adds 2,200,000 pre-funded warrants ($0.0001 strike, unexercised) and about 1.0M net shares from in-the-money options by the treasury method at $9.94. Options total 12.41M at a $12.96 average strike, of which 4.18M are exercisable at $8.49 (pooled treasury value about 0.6M); the strike distribution is not disclosed, so the in-the-money count is my estimate (unverified). No RSU balance is disclosed. Cash of $442.3M is the 30 Sep 2026 balance; no financing has closed since (no ATM sales in 2026; $120M of the $150M ATM and the $400M shelf remain unused).",
+  "cashUSDm": 442.3,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No debt, convertible notes or royalty financing. The $0.88M operating lease liability that stockanalysis.com shows as debt is excluded.",
+  "quarterlyOpexUSDm": 75.7,
+  "runwayGuidance": "Cash, equivalents and marketable securities of $442.3M expected to fund operations into the first half of 2029 (3Q26 release, 9 Nov 2026). The 10-Q says cash funds operations for at least one year from issuance and carries no going-concern doubt.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 32.17,
+  "analystRatingSummary": "14 analysts per stockanalysis.com: 10 Strong Buy, 3 Buy, 0 Hold, 1 Strong Sell; mean target $32.17, median $34.50, range $8-$43 (Nov 2026). finviz shows 16 analysts (12 Buy, 3 Hold, 1 Sell), mean $31.27, including Goldman Sachs Neutral to Sell with an $8 target on 30 Oct 2026. Several targets were cut 3-11 dollars on 10-11 Nov but remain far above the price."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No royalties, vouchers or listed stakes. Colorectal, cutaneous squamous cell, anal and other Phase 1b or Phase 2 programs are folded into researchNotes and carry no separate value.",
+ "thesis": {
+  "bull": [
+   "The FORTIFI-HN01 interim (mid-2027) confirms the Phase 1b response rate (54% confirmed ORR, 25% complete responses at 1500 mg weekly) against placebo plus pembrolizumab, whose historical ORR is far lower.",
+   "Petosemtamab's 28 Oct 2026 Phase 3 win (OS hazard ratio 0.50 with pembrolizumab) validates the EGFR bispecific plus pembrolizumab approach in the same setting, and the market for a second agent is large.",
+   "Breakthrough Therapy designation, a blinded randomized pivotal trial and no royalty or milestone payments to Biocon leave nearly all economics with Bicara.",
+   "Net cash of $441M ($6.65 per basic share) leaves the market paying about $218M of enterprise value for the drug.",
+   "The TGF-beta trap component may add durability or reach in HPV-negative disease that EGFR-only competitors lack."
+  ],
+  "bear": [
+   "Petosemtamab reached a Phase 3 survival win first and may reach the market first, so Bicara becomes the second entrant and loses pricing power and share. Genmab's Phase 2 first-line data (ORR 63%, median OS 28.2 months, n=43) also look stronger than Bicara's Phase 1b (ORR 54%, median OS 21.3 months, n=28), though cross-trial.",
+   "A secondary source (Earnings Whispers) reports management now expects both labels to include survival data, so ORR-based accelerated approval and a 2028 launch may slip; final OS data are not due until about 2029.",
+   "Quarterly opex rose to $75.7M and cash fell $55M in 3Q26; accrued liabilities rose from $18.9M to $46.2M, so a dilutive raise near the interim is likely.",
+   "Y-Trap inventorship litigation over patents it alleges are licensed to Bicara is in discovery, and the licensed Biocon patent family expires in 2033 before extensions.",
+   "CEO, CFO and COO changes in 2026, colorectal data slipped to January 2027, and a Form 144 sale filing on 21 Oct 2026 weaken confidence in execution."
+  ],
+  "keyDebate": "Can ficerafusp alfa show a survival and response profile in the FORTIFI-HN01 interim that earns a meaningful share of first-line head and neck cancer once petosemtamab is already approved or about to be?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-16",
+   "dateLabel": "14-16 Dec 2026",
+   "certainty": "fixed",
+   "event": "Preclinical fibrosis and drug-penetration data for ficerafusp alfa at the ESMO Immuno-Oncology and Advanced Therapies Congress, London (congress runs 14-16 Dec; presentation day not stated)",
+   "assetId": "ficerafusp-alfa-1l-hpv-negative-hnscc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Preclinical data that support the TGF-beta mechanism and tumor penetration. Little effect on valuation either way.",
+   "sourceUrl": "https://www.stocktitan.net/news/BCAX/bicara-therapeutics-reports-third-quarter-2026-financial-results-and-4qolkin13uqq.html"
+  },
+  {
+   "date": "2026-12-16",
+   "windowEnd": "2026-12-16",
+   "dateLabel": "16 Dec 2026",
+   "certainty": "fixed",
+   "event": "Genmab virtual R&D update (announced 4 Nov 2026); possible petosemtamab first-line Phase 3 commentary or regulatory plans (content not announced)",
+   "assetId": "ficerafusp-alfa-1l-hpv-negative-hnscc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "For Bicara, no sign that petosemtamab is filed early or on an accelerated schedule; an early filing or priority review would shorten Bicara's second-entrant window.",
+   "sourceUrl": "https://www.stocktitan.net/news/GMAB/"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "January 2027",
+   "certainty": "guided",
+   "event": "Phase 1b expansion data in third-line-plus RAS/BRAF wild-type microsatellite-stable colorectal cancer (monotherapy and combination with pembrolizumab); slipped from 2H 2026",
+   "assetId": "ficerafusp-alfa-1l-hpv-negative-hnscc",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Confirmed ORR clearly above the roughly 10-15% seen with later-line anti-EGFR rechallenge (benchmark not verified this session), with durable responses, which would open a second tumor type.",
+   "sourceUrl": "https://www.stocktitan.net/news/BCAX/bicara-therapeutics-reports-third-quarter-2026-financial-results-and-4qolkin13uqq.html"
+  },
+  {
+   "date": "2027-06-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Competitor read-across: Genmab full LiGeR-HN1 data presentation and petosemtamab first-line regulatory filing (Genmab named no venue or filing date; LiGeR-HN1 primary completion is Jan 2028 on ClinicalTrials.gov)",
+   "assetId": "ficerafusp-alfa-1l-hpv-negative-hnscc",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "For Bicara, an OS-based petosemtamab label with median survival and ORR that FORTIFI-HN01 can match; a higher petosemtamab bar lowers Bicara's share and probability.",
+   "sourceUrl": "https://www.stocktitan.net/news/GMAB/genmab-announces-statistically-significant-clinically-meaningful-w10xw5pqcnlz.html"
+  },
+  {
+   "date": "2027-07-14",
+   "windowEnd": "2027-07-14",
+   "dateLabel": "On or before 14 Jul 2027",
+   "certainty": "guided",
+   "event": "Patent Trial and Appeal Board final written decision on Bicara's post-grant review (PGR2026-00025) of Johns Hopkins University patent 12,295,968; Bicara is the petitioner, so a win means the challenged claims are held unpatentable. Link to the Y-Trap case is unverified",
+   "assetId": "ficerafusp-alfa-1l-hpv-negative-hnscc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "The challenged claims are held unpatentable, removing a patent that could be asserted against or cloud ficerafusp alfa. Effect on the drug is unverified; the 10-Q gives only the case number, institution date (15 Jul 2026) and deadline.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023658/000162828026072169/bcax-20260930.htm"
+  },
+  {
+   "date": "2027-07-15",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "FORTIFI-HN01 interim topline (ORR by blinded independent review; interim survival look planned, scope undisclosed) in first-line HPV-negative head and neck cancer",
+   "assetId": "ficerafusp-alfa-1l-hpv-negative-hnscc",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Statistically significant ORR gain over placebo plus pembrolizumab (about 55% versus about 20%) and an interim overall survival hazard ratio near or below 0.70 that is consistent with petosemtamab's 0.50, with no new safety signal.",
+   "sourceUrl": "https://www.stocktitan.net/news/BCAX/bicara-therapeutics-reports-third-quarter-2026-financial-results-and-4qolkin13uqq.html"
+  },
+  {
+   "date": "2027-09-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "estimated",
+   "event": "Equity raise (follow-on or ATM use) likely around or after the interim readout to fund launch preparation; $120M of the ATM and a $400M shelf are available",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "A raise of $150-250M at or above the pre-data price after a positive interim, adding under 25% to the share count.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023658/000162828026072169/bcax-20260930.htm"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 2027",
+   "certainty": "estimated",
+   "event": "BLA submission for ficerafusp alfa plus pembrolizumab, assuming a positive interim (no company-guided submission date; the 10-Q cites a potential U.S. launch in 2028)",
+   "assetId": "ficerafusp-alfa-1l-hpv-negative-hnscc",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Submission on schedule with FDA agreement that interim ORR plus survival trend supports review.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023658/000162828026072169/bcax-20260930.htm"
+  },
+  {
+   "date": "2028-01-15",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "Q1 2028",
+   "certainty": "estimated",
+   "event": "FDA acceptance of the BLA, with priority review expected given Breakthrough designation (PDUFA date would fall about mid to late 2028, outside the window)",
+   "assetId": "ficerafusp-alfa-1l-hpv-negative-hnscc",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Filing accepted with priority review and no advisory committee planned.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023658/000162828026072169/bcax-20260930.htm"
+  },
+  {
+   "date": "2028-05-15",
+   "windowEnd": "2028-08-31",
+   "dateLabel": "Mid-2028 (my estimate from ClinicalTrials.gov primary completion Mar 2028)",
+   "certainty": "estimated",
+   "event": "FORTIFI-FLEX (NCT07807163, Phase 2, n=160 planned) results for a 12-week 1500 mg weekly loading dose then 2250 mg every three weeks versus 1500 mg weekly; company says results by the time of a potential U.S. approval",
+   "assetId": "ficerafusp-alfa-1l-hpv-negative-hnscc",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Similar ORR and exposure with the less frequent schedule, supporting a simpler commercial regimen.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=ficerafusp&pageSize=20"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ficerafusp-alfa-1l-hpv-negative-hnscc",
+   "drug": "ficerafusp alfa",
+   "brand": "none",
+   "codes": "BCA101",
+   "indication": "First-line recurrent or metastatic HPV-negative head and neck squamous cell carcinoma, PD-L1 CPS 1 or higher, with pembrolizumab",
+   "modality": "bispecific antibody",
+   "target": "EGFR and TGF-beta",
+   "mechanism": "An anti-EGFR antibody fused to a TGF-beta trap that blocks tumor growth signalling and TGF-beta-driven immune exclusion and fibrosis, given with pembrolizumab.",
+   "stage": "Phase 3",
+   "stageDetail": "FORTIFI-HN01 (Phase 2/3, about 650 patients, started 28 Jan 2025) reached substantial enrollment (company statement 9 Nov 2026); the 1500 mg weekly dose was chosen in Jan 2026 and Phase 3 began Feb 2026; interim topline due mid-2027.",
+   "designations": "FDA Breakthrough Therapy designation, announced 13 Oct 2025 (first-line, PD-L1 CPS 1 or higher, with pembrolizumab, excluding HPV-positive oropharyngeal cancer).",
+   "rights": "Bicara holds worldwide rights under a 2019 Biocon Contract Transfer and License Agreement (exclusive license to one patent family; INR 550M paid; no further milestones or royalties per the 10-K). No Johns Hopkins license was found in the 10-K or 10-Q; Johns Hopkins is the owner of the patent Bicara is challenging at the PTAB. Pembrolizumab supply is under a collaboration with MSD International GmbH; terms not found.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned oncology guide 55-65; I use the 60 midpoint. The Biocon license carries no royalty or milestones, and no other royalty-bearing license was found, so no deduction. The earlier 3-point Johns Hopkins deduction had no support and is removed. Net 60% of worldwide sales.",
+   "peakSalesUSDm": 850,
+   "peakSalesBasis": "Bottom-up, no consensus found: about 9,000 U.S. first-line HPV-negative CPS 1+ patients a year x 28% share as the second entrant x about $170k net per course = about $430M U.S.; ex-U.S. about 0.6x = about $255M; later expansion to CPS<1 and other cohorts about $165M. Cut from $1,000M because petosemtamab has the survival win and stronger Phase 2 numbers, and the expansion cohorts have no data yet. Patient count and price are my estimates (unverified).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.8,
+   "yearsToPeak": 5,
+   "loeYear": 2040.6,
+   "loeBasis": "Biologic exclusivity of 12 years from an assumed approval in about Q3 2028. The licensed composition patent family expires in 2033 (10-K); a 5-year term extension reaches about 2038, below the 12-year exclusivity. Formulation and PD-1 combination families (2041) are pending.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 48,
+   "posRationale": "Phase 3 oncology base is about 48%. Raised for a validated drug class (petosemtamab plus pembrolizumab beat pembrolizumab with OS hazard ratio 0.50), Breakthrough designation, a blinded randomized design and large Phase 1b effects. Lowered because the Phase 1b was small and single-arm (n=27-30 a cohort), a secondary source says management now expects survival data in the label, and the second entrant faces a tougher FDA and payer bar.",
+   "keyTrial": "FORTIFI-HN01 (NCT06788990): Phase 2/3, double-blind, about 650 patients; Phase 2 randomized 1:1:1 to 1500 mg or 750 mg weekly or placebo, each with pembrolizumab 200 mg every 3 weeks; Phase 3 compares the chosen dose with placebo plus pembrolizumab (randomization ratio not found); Phase 3 primary endpoints ORR by blinded review (about 2 years) and overall survival (about 3 years); primary completion estimated Apr 2028, study completion Jul 2029.",
+   "efficacy": "Phase 1b, first-line HPV-negative, data cut 31 Mar 2026, 1500 mg weekly (n=28): confirmed ORR 54%, complete response 25%, median duration of response 21.7 months, median PFS 9.9 months, median OS 21.3 months, 3-year OS 31% versus roughly half that in a company retrospective pembrolizumab-alone comparison (cross-trial, no p-value). The 750 mg weekly (n=30) and 2000 mg every 2 weeks (n=27) cohorts gave ORR 57% and 48%.",
+   "safety": "About 90 first-line HPV-negative patients (10-K): no treatment-related deaths; the most frequent suspected treatment-related event was acneiform rash; TGF-beta-related events were nearly all transient grade 1-2 mucosal bleeds or epistaxis. Company calls the drug generally well tolerated with no new safety signals. Grade 3+ rates and discontinuation rates were not found (unverified). No clinical hold reported.",
+   "evidenceGaps": "No randomized efficacy data yet; Phase 1b comparison to history is cross-trial. Survival benefit versus pembrolizumab unproven, interim OS scope undisclosed, FDA feedback on accelerated approval is described only in the 10-K (ORR-based accelerated approval with OS confirmation), and full safety tables were not retrieved.",
+   "nextCatalyst": "FORTIFI-HN01 interim topline, mid-2027 (about 15 Jul 2027)",
+   "competition": "Genmab's petosemtamab (EGFR x LGR5) reported a first-line Phase 3 win on 28 Oct 2026 (LiGeR-HN1, open-label, n=699 enrolled): OS hazard ratio 0.50 (95% CI 0.37-0.67, p<0.0001) and ORR odds ratio 3.17 with pembrolizumab; it holds Breakthrough designation, and Genmab plans to engage regulators. Its Phase 2 first-line data show ORR 63% and median OS 28.2 months (n=43). J&J's amivantamab has a Phase 3 added to standard of care (OrigAMI-5, NCT07276399, n=600, primary completion Jun 2029) and ivonescimab has a Phase 3 versus pembrolizumab (NCT07264075, n=780, completion May 2030). Pembrolizumab with or without chemotherapy and cetuximab with chemotherapy remain the standard.",
+   "categoryName": "First-line PD-L1-positive recurrent or metastatic head and neck cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Keytruda (pembrolizumab, Merck), Erbitux (cetuximab, Lilly/Merck KGaA), petosemtamab (Genmab/Merus), amivantamab (Johnson & Johnson), ivonescimab (Akeso/Summit), ficerafusp alfa (Bicara)",
+   "risks": [
+    "Petosemtamab reaches approval first with a survival-based label, shrinking Bicara's share and price.",
+    "Interim ORR could be positive without a survival signal, delaying filing to the final analysis around 2029.",
+    "Y-Trap inventorship suit and patent challenges could cost money or cloud ownership of licensed patents.",
+    "Cash burn exceeds runway guidance, forcing dilution before launch."
+   ],
+   "sources": [
+    {
+     "name": "Bicara 3Q26 results press release (via Stock Titan)",
+     "url": "https://www.stocktitan.net/news/BCAX/bicara-therapeutics-reports-third-quarter-2026-financial-results-and-4qolkin13uqq.html",
+     "date": "2026.11.09"
+    },
+    {
+     "name": "Bicara 10-Q for quarter ended 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/2023658/000162828026072169/bcax-20260930.htm",
+     "date": "2026.11.09"
+    },
+    {
+     "name": "Bicara 10-K for 2025 (design, FDA feedback, Biocon license, patents, safety)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2023658/000162828026022010/bcax-20251231.htm",
+     "date": "2026.03.30"
+    },
+    {
+     "name": "OncLive: Breakthrough Therapy designation for ficerafusp alfa",
+     "url": "https://www.onclive.com/view/ficerafusp-alfa-earns-fda-breakthrough-therapy-designation-for-hpv-negative-recurrent-metastatic-hnscc",
+     "date": "2025.10.13"
+    },
+    {
+     "name": "ClinicalTrials.gov FORTIFI-HN01 NCT06788990",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06788990",
+     "date": "2026.11.19"
+    },
+    {
+     "name": "ClinicalTrials.gov ficerafusp alfa study list (incl. FORTIFI-FLEX NCT07807163)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ficerafusp&pageSize=20",
+     "date": "2026.11.26"
+    },
+    {
+     "name": "Bicara three-year follow-up data press release (via Stock Titan)",
+     "url": "https://www.stocktitan.net/news/BCAX/ficerafusp-alfa-plus-pembrolizumab-demonstrated-differentiated-three-q8h3eeio135m.html",
+     "date": "2026.05.21"
+    },
+    {
+     "name": "Genmab LiGeR-HN1 Phase 3 press release (via Stock Titan)",
+     "url": "https://www.stocktitan.net/news/GMAB/genmab-announces-statistically-significant-clinically-meaningful-w10xw5pqcnlz.html",
+     "date": "2026.10.28"
+    },
+    {
+     "name": "Genmab updated Phase 2 first-line data (via Stock Titan)",
+     "url": "https://www.stocktitan.net/news/GMAB/genmab-announces-updated-phase-2-data-demonstrating-more-than-two-xuz80nq4q2qz.html",
+     "date": "2026.10.26"
+    },
+    {
+     "name": "ClinicalTrials.gov petosemtamab studies",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=petosemtamab&pageSize=20",
+     "date": "2026.11.26"
+    },
+    {
+     "name": "ClinicalTrials.gov amivantamab head and neck studies",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=amivantamab&query.cond=head+and+neck&pageSize=10",
+     "date": "2026.11.26"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bicara 10-Q, quarter ended 30 Sep 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/2023658/000162828026072169/bcax-20260930.htm",
+   "date": "2026.11.09"
+  },
+  {
+   "name": "Bicara 3Q26 results press release (via Stock Titan)",
+   "url": "https://www.stocktitan.net/news/BCAX/bicara-therapeutics-reports-third-quarter-2026-financial-results-and-4qolkin13uqq.html",
+   "date": "2026.11.09"
+  },
+  {
+   "name": "Bicara 2Q26 results and leadership transitions press release (via Stock Titan)",
+   "url": "https://www.stocktitan.net/news/BCAX/bicara-therapeutics-reports-second-quarter-2026-progress-and-pxk9gt64tgkv.html",
+   "date": "2026.08.11"
+  },
+  {
+   "name": "Bicara 10-K for 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/2023658/000162828026022010/bcax-20251231.htm",
+   "date": "2026.03.30"
+  },
+  {
+   "name": "Stock Titan BCAX press-release list",
+   "url": "https://www.stocktitan.net/news/BCAX/",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "SEC EDGAR 8-K filing list for Bicara (CIK 2023658)",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2023658&type=8-K&dateb=&owner=include&count=10",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "finviz BCAX quote and news (price, 52-week range, short interest, analyst history)",
+   "url": "https://finviz.com/quote.ashx?t=BCAX",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "Earnings Whispers 3Q26 article via finviz",
+   "url": "https://finviz.com/news/419270/bicara-therapeutics-misses-as-losses-widen-enrollment-milestone-overshadowed-by-a-competitive-reset-in-head-and-neck-cancer",
+   "date": "2026.11.09"
+  },
+  {
+   "name": "stockanalysis.com BCAX statistics",
+   "url": "https://stockanalysis.com/stocks/bcax/statistics/",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "stockanalysis.com BCAX quarterly balance sheet",
+   "url": "https://stockanalysis.com/stocks/bcax/financials/balance-sheet/?p=quarterly",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "stockanalysis.com BCAX forecast",
+   "url": "https://stockanalysis.com/stocks/bcax/forecast/",
+   "date": "2026.11.13"
+  },
+  {
+   "name": "Genmab news list (R&D update 16 Dec 2026)",
+   "url": "https://www.stocktitan.net/news/GMAB/",
+   "date": "2026.11.04"
+  }
+ ],
+ "researchNotes": "VALUATION CHECK. Corrected inputs: peak $850M, 60% margin, launch 2028.8, 5 years to peak, loss of exclusivity 2040.6, 12% discount, 45% approval. Scaling the draft model run (PV if approved $1,494M at $1,000M peak and 57% margin) by peak x margin (-10.5%) and the 0.1-year later launch (-1%) gives about $1.32B, which fits the rule of thumb (about 1.5x peak at this margin and delay). Times 45% = about $595M, less about $173M risk-weighted development cost = about $420M. Add cash $442M, no debt: about $865M, or about $12.4 per diluted share (69.6M) versus $9.94 (+25%). Pre-launch G&A and commercial build (about $75M a year) is not in these inputs; deducting $100-140M brings value to about $10.5-11 per share, close to the price. Equity raised before launch adds more dilution. The model value is a figure I scaled by hand from the harness run, not a rerun.\n\nGAP TO ANALYSTS. Mean target $32 implies about $2.2B equity value; I could not close this. Likely causes: targets not fully updated for the 28 Oct data (cuts of $3-11 on 10-11 Nov remain far above price), and higher peak or probability assumptions. Consensus sales estimates were not found on stockanalysis.com.\n\nCONFLICTS AND UNVERIFIED. (1) Analyst counts differ: stockanalysis 14 (mean $32.17) versus finviz 16 (mean $31.27). I used stockanalysis. The Goldman Sachs Sell with $8 target on 30 Oct 2026 is confirmed in finviz's ratings table. (2) Insider ownership is 33.9% on finviz versus 1.83% on stockanalysis; unreconciled. (3) CEO: the 11 Aug 2026 release says Ryan Cohlhepp becomes CEO on 1 Jan 2027 and Claire Mazumdar becomes Vice Chair; the 9 Nov release signs him as President, Interim CEO and COO, and Earnings Whispers says he has been interim CEO since early fall. No 8-K Item 5.02 appears after 28 Jul 2026, so the timing of the change is unresolved. (4) Earnings Whispers (secondary) says management conceded it trails petosemtamab by under a year and expects survival data in both labels; the company text I opened does not say this, and the 10-K says ORR-based accelerated approval with OS confirmation. Company filings are more credible for regulatory plans. (5) No Johns Hopkins license, royalty or milestone terms exist in the sections opened; the draft's 3-point royalty placeholder is removed. The relationship between PGR2026-00025 (Johns Hopkins patent 12,295,968) and the Y-Trap suit is unverified. (6) FORTIFI-HN01 Phase 3 randomization ratio, sample size and interim statistical plan are not disclosed; ClinicalTrials.gov lists ORR and OS as Phase 3 primary endpoints. (7) Petosemtamab BLA timing and median OS were not given in Genmab's 28 Oct release. (8) The placebo-plus-pembrolizumab ORR benchmark of about 20% and the 10-15% later-line colorectal benchmark come from general knowledge, not a page opened this session. (9) The in-the-money option count (about 1.0M net shares) is an estimate. (10) The 10-Q 9-month weighted shares of 65.7M and Q3 68.4M are consistent with 66.2M common plus 2.2M pre-funded warrants. (11) The 52-week high of $30.99 and low of $7.87 come from finviz without dates; the draft's $26.95 peak on 19 Aug and low on 2 Nov were not confirmed and are dropped.\n\nPROGRAMS LEFT OUT. Phase 1b 3L+ colorectal (data January 2027), Phase 1b cohorts in CPS<1 and HPV-positive smokers, Phase 2 with nivolumab in platinum-refractory disease (NCT07529873, n=131), neoadjuvant Phase 2 (NCT07465276, n=32), SBRT Phase 1/2 (NCT07552558, n=45, not yet recruiting), cutaneous and anal squamous cell Phase 1b. Counted in peak sales only as about $165M of later expansion; no separate value.\n\nOTHER FACTS. Short interest 24.4% of float (finviz) or 26.7% of float (stockanalysis). February 2026 offering raised about $161.8M net (8,581,250 shares plus 2.2M pre-funded warrants). Accumulated deficit $541.9M. Cash used in operations $137.8M in nine months 2026. 3Q26 net loss $71.2M with $10.0M stock-based compensation and $4.5M interest income. The draft's first-pass $21.75 per share relied on $1,800M peak sales and a 40% approval probability; those were too generous.",
+ "valueCase": {
+  "whyCheap": "On 28 Oct 2026 Genmab reported that petosemtamab plus pembrolizumab cut the risk of death by 50% in first-line head and neck cancer, the same setting as Bicara's only drug; the stock is about 68% below its 52-week high of $30.99 (finviz) after a 52-week low of $7.87. Cash burn rose (3Q26 opex $75.7M versus $40.7M a year earlier), Goldman Sachs cut to Sell with an $8 target on 30 Oct, and the CEO, CFO and COO roles are all changing.",
+  "marketFears": [
+   "Bicara will be the second approved EGFR bispecific in first-line head and neck cancer and lose share and price to petosemtamab.",
+   "The interim at mid-2027 will not carry enough survival data for accelerated approval, pushing launch from 2028 to about 2029.",
+   "Cash burn of $55-60M a quarter will force an equity raise at a low price before launch.",
+   "Management turnover and the Y-Trap patent inventorship case add execution and ownership risk."
+  ],
+  "closesGap": [
+   {
+    "event": "Genmab virtual R&D update (possible petosemtamab regulatory plans)",
+    "date": "2026-12-16"
+   },
+   {
+    "event": "Colorectal Phase 1b expansion data (3L+ MSS RAS/BRAF wild-type)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "Genmab LiGeR-HN1 full data and petosemtamab filing (estimate)",
+    "date": "2027-06-01"
+   },
+   {
+    "event": "Patent Trial and Appeal Board final decision on patent 12,295,968",
+    "date": "2027-07-14"
+   },
+   {
+    "event": "FORTIFI-HN01 interim topline (ORR plus interim survival)",
+    "date": "2027-07-15"
+   },
+   {
+    "event": "Likely equity raise after the interim",
+    "date": "2027-09-01"
+   },
+   {
+    "event": "BLA submission (if the interim is positive)",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "FDA acceptance and priority review decision on the BLA",
+    "date": "2028-01-15"
+   }
+  ],
+  "trapRisks": [
+   "Most of the value is cash that burns about $60M a quarter, so waiting costs about $0.85 per share each quarter.",
+   "A failed or ambiguous interim would leave a stock worth little more than remaining cash, and the second-entrant penalty could lower peak sales below $600M.",
+   "A $200-250M raise at about $10 would add 20-25M shares, roughly 30-36% dilution on the 69.6M diluted count.",
+   "Pre-launch commercial spending and new trials (nivolumab, neoadjuvant, SBRT, colorectal) consume cash without adding modelled value."
+  ],
+  "financing": "Cash of $442.3M at 30 Sep 2026 covers about 7-8 quarters at the $55-61M quarterly burn seen in 3Q26 (roughly mid-2028), shorter than the guided 'into 1H 2029'. A raise of $200-250M is likely around or after the mid-2027 interim; the $400M shelf and $120M of ATM capacity are available. At $9.94 that would add about 20-25M shares, or 30-36% dilution.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "After the petosemtamab Phase 3 win, my model gives about $12 per diluted share (about $10.5-11 after pre-launch G&A) against a $9.94 price, a gap inside the margin of error, and about $6.65 of the price is cash that is burning quickly. The first-pass upside depended on $1.8B peak sales that the competitive reset no longer supports."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ficerafusp alfa (BCA101)",
+  "reason": "All value rests on ficerafusp alfa, which is in the Phase 2/3 FORTIFI-HN01 trial (interim mid-2027, no randomized efficacy data yet) and has only small single-arm Phase 1b proof (n=28, ORR 54%, median OS 21.3 months, cross-trial), with a 45% approval probability; it would be the second EGFR bispecific in first-line HPV-negative head and neck cancer after Genmab's petosemtamab won a Phase 3 (OS HR 0.50). Modelled peak sales are $850M, Bicara keeps about 60% (the Biocon license carries no royalties or milestones), and exclusivity is modelled to about 2040.6 (12-year biologic exclusivity from an assumed Q3 2028 approval), which holds only if approval comes.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "Petosemtamab reaches market first with a survival-based label and stronger Phase 2 numbers (ORR 63%, median OS 28.2 months, cross-trial), cutting Bicara's share and pricing power; J&J's amivantamab and ivonescimab Phase 3 trials add more entrants.",
+   "The interim may show ORR without a survival signal, pushing filing to the final analysis around 2029 and leaving a single-asset company burning about $55-60M a quarter, with a likely raise diluting existing holders by 30-36%.",
+   "Ownership and patent risk: the licensed Biocon composition patent family expires in 2033 (term extension reaches only about 2038, so the 2040 date rests on biologic exclusivity after an approval that has not happened), and the Y-Trap inventorship suit could cloud ownership; Bicara's own PTAB challenge to Johns Hopkins patent 12,295,968 is pending, with any link to Y-Trap unverified."
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 110,
+  "annualBasis": "The record does not split G&A from research: total operating expense is $75.7M a quarter (about $303M a year, including $10.0M a quarter of stock compensation, 3Q26 release). Less the model's $184M a year for ficerafusp alfa, the leftover is about $119M a year, or about $79M if the non-cash stock compensation is taken out. The record puts pre-launch G&A and commercial build at about $75M a year, and the $35M for unvalued programs (colorectal, nivolumab, neoadjuvant, SBRT) is an assumption rather than a record figure, so the $110M comes from the leftover, not from $75M plus $35M. I keep $110M because stock compensation is a real cost to holders and pre-launch build will rise toward 2028.",
+  "untilYear": 2030.8,
+  "untilBasis": "The modelled launch is 2028.8, plus two years; no partner, royalty or sales income comes before then, and in the first two years the stepped margins (40% and 60% of 60%) give only about $20M and $90M of contribution against overhead of about $110M a year.",
+  "raiseUSDm": 210,
+  "raiseBasis": "Development $350M plus overhead of $80-110M a year over 1.9 years, less about $25M interest income, is about $480-530M to launch. Two launch years of overhead ($200-240M) less about $110M of launch contribution is $90-130M, so total need is about $565-660M, centred near $615M. Cash is $442M at 30 Sep, about $400M after Q4 burn, so the raise is about $160-260M, and I use $210M. Its basis is the model's $350M and a current burn of $244M a year. Company guidance of cash into 1H 2029 would imply a smaller raise, and the record's own estimate is $200-250M. There is no debt, and the $400M shelf and $120M of ATM capacity are available.",
+  "_checkNote": "The $110M run-rate, 2030.8 and the overall size of the raise hold up. I corrected the annual basis, since the $35M for unvalued programs is not in the record and the figure is really the leftover after the model's drug charge. I lowered the raise from $220M to $210M because the colleague's own arithmetic ($495M + $150M - $442M) gives about $203M."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "ficerafusp-alfa-1l-hpv-negative-hnscc",
+  "drug": "ficerafusp alfa",
+  "indication": "First-line recurrent or metastatic HPV-negative head and neck squamous cell carcinoma, PD-L1 CPS 1 or higher, with pembrolizumab",
+  "evidence": "There is no randomized efficacy data yet. The case rests on a single-arm Phase 1b (1500 mg weekly, n=28, data cut 31 Mar 2026): confirmed ORR 54%, complete response 25%, median PFS 9.9 months, median OS 21.3 months, 3-year OS 31%. The randomized, double-blind FORTIFI-HN01 (about 650 patients, Phase 2/3, placebo plus pembrolizumab control) has not read out.",
+  "vsStandard": "The company's retrospective pembrolizumab-alone comparison puts 3-year OS at roughly half of 31% (cross-trial, no p-value, so not a controlled comparison). The nearest competitor, petosemtamab plus pembrolizumab, reported a first-line Phase 3 win (open-label, n=699 enrolled) with OS hazard ratio 0.50 (95% CI 0.37-0.67); its Phase 2 gave ORR 63% and median OS 28.2 months (n=43), against Bicara's 54% and 21.3 months (n=28), a cross-trial comparison that still points to a stronger competitor.",
+  "mechanism": "EGFR blockade is validated in head and neck cancer by approved cetuximab (with chemotherapy), and the EGFR plus pembrolizumab first-line combination is supported by petosemtamab's Phase 3 win (OS HR 0.50), but petosemtamab is an unapproved EGFR x LGR5 bispecific and no approved drug yet pairs EGFR with pembrolizumab here. The added TGF-beta trap is not validated in this disease by an approved drug or by human genetics.",
+  "path": "FDA Breakthrough Therapy designation (13 Oct 2025) for first-line PD-L1 CPS 1 or higher with pembrolizumab. The Phase 3 primary endpoints are ORR and OS (primary completion estimated Apr 2028); ORR-based accelerated approval with OS confirmation is described only in the 10-K, and a secondary source says management now expects survival data in the label, so the filing path is not agreed with the FDA on the record.",
+  "risk": "The interim may show a response rate without a survival signal, which would push filing to the final analysis around 2029, while petosemtamab reaches approval first with an OS-based label.",
+  "provesIt": {
+   "event": "FORTIFI-HN01 interim topline (ORR by blinded independent review, interim survival look of undisclosed scope)",
+   "date": "2027-07-15"
+  },
+  "_checkNote": "The grade of Early signal stands: there is no randomized efficacy result, the Phase 1b is single-arm (n=28), the TGF-beta mechanism is unvalidated and the filing path is not agreed, so no condition for Strong signal is met. I corrected the text: cetuximab is approved with chemotherapy rather than with pembrolizumab, petosemtamab is unapproved and open-label, and the petosemtamab-versus-Bicara comparison is cross-trial."
+ }
+}

@@ -1,0 +1,720 @@
+{
+ "ticker": "TARS",
+ "name": "Tarsus Pharmaceuticals Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Irvine, California",
+ "website": "https://tarsusrx.com",
+ "status": "independent",
+ "statusNote": "No takeover, merger or tender offer found. The EDGAR filing list shows no 8-K after 2026-11-03 (filings to 2026-11-17 are Forms 4, 144 and 13G/A); the Stock Titan headline list runs to 2026-11-05 and the Finviz news list to the same date, with no deal. Tarsus is the acquirer: iRenix Medical (closed 2026-07-06) and Alkeus Pharmaceuticals (closed 2026-09-04; $270M cash plus 2,908,692 shares upfront, up to $350M of milestones).",
+ "profile": "commercial_stage",
+ "oneLiner": "Tarsus sells Xdemvy (lotilaner 0.25%), the only FDA-approved drop for Demodex blepharitis (an eyelid mite infestation), and has added Stargardt disease, ocular antisepsis, ocular rosacea and Lyme prevention programs.",
+ "whyOnList": "Xdemvy net product sales grew 64% to $194.6M in Q3 2026; the Q4 2026 print with 2027 guidance is due about late February 2027, followed in H1 2027 by Phase 2 toplines for ocular rosacea (KORE) and Lyme prevention (Calliope) and the IRX-101 Phase 3 start. A 2027 guide at or above the $942M consensus, or a Lyme efficacy signal, could move the stock 15-25%, and a miss could cut it by a similar amount. For this screen the stock trades at 5.75x trailing sales and the $103 consensus target sits 30% above the $79.39 price, but my adjusted model value is only about 10% above the price.",
+ "therapeuticAreas": [
+  "Ophthalmology",
+  "Rare genetic disease",
+  "Infectious disease and vaccines"
+ ],
+ "market": {
+  "price": 79.39,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 3914.4,
+  "sharesBasicM": 49.3056,
+  "sharesDilutedM": 55.3,
+  "sharesNote": "Basic: 49,305,552 common shares at 2026-10-29 (10-Q cover); 79.39 x 49.3056 = 3,914.4. This already includes the August 2026 PIPE (2,098,519 shares) and the 2,908,692 Alkeus and 607,093 iRenix acquisition shares. Diluted adds 0.446M pre-funded warrants (446,125 at 2026-09-30), 3.439M from 5.171M options (weighted-average strike $26.60, treasury method at $79.39), 1.469M unvested RSUs and 0.646M unvested performance stock units (assumed to vest at target; new versus the draft). No convertible notes. The $250M Alkeus approval milestone may be paid in Tarsus stock; not counted because it does not exist yet. Cash is the 2026-09-30 balance ($136.5M cash plus $173.1M marketable securities); no financing has closed since and no 8-K was filed after 2026-11-03. Excludes $6.7M of long-term investments and $16.5M of lease liabilities.",
+  "cashUSDm": 309.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 75,
+  "debtNote": "Pharmakon 2024 term loan, $75.0M drawn April 2024; $72.9M net carrying value at 2026-09-30. No financial covenants; lien on substantially all assets; all delayed-draw tranches expired unused by 2025-12-31 (10-K). Maturity and interest rate not found in the pages I could read (unverified). Excludes lease liabilities ($16.5M; stockanalysis total debt of $89.4M includes them) and the Alkeus contingent consideration ($85.7M fair value), which is charged to the gildeuretinol line.",
+  "quarterlyOpexUSDm": 224.5,
+  "runwayGuidance": "10-Q (2026-11-03): capital resources 'sufficient to meet projected operating expense requirements and other liquidity needs for at least 12 months'; management notes it may need to raise additional capital. Opex figure excludes $632.2M of acquired in-process R&D (reported total operating expenses $856.7M).",
+  "ltmRevenueUSDm": 682.2,
+  "consensusPriceTargetUSD": 103.44,
+  "analystRatingSummary": "9 Strong Buy, 1 Buy, 0 Hold among 10 analysts; mean target $103.44, high $116, low $88 (stockanalysis.com, Nov 2026). Finviz shows $102.70 from 11 analysts."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Xdemvy China rights are licensed to Grand Pharma (tiered low-to-high-teens royalties, fully constrained; a $15.0M China regulatory milestone was recognised in Q1 2026); not modelled. $6.7M of long-term investments not counted (nature unverified). No priority review voucher found; gildeuretinol carries Rare Pediatric Disease designation but voucher eligibility is unverified.",
+ "thesis": {
+  "bull": [
+   "Xdemvy keeps compounding: Q3 2026 net product sales of $194.6M (up 64%), more than 1 million bottles dispensed and $1B cumulative sales, daily-prescribing eye care professionals up about 20% during Q3, and refills at about 20% of prescriptions. Reaching $1.8B needs under 2M bottles a year from a pool of up to 25M US patients.",
+   "Operating leverage is visible in the cost structure: gross margin is 93% and SG&A (about $605-620M guided for 2026, secondary source) is front-loaded against $715-730M of guided sales. Each $100M of added sales at a 55% steady-state margin adds about $43M after tax.",
+   "Cash flow from operations was positive in the first nine months of 2026 (+$30.6M: Q1 -$24.7M, Q2 +$61.2M, Q3 -$6.0M), and cash of $309.6M exceeds the $75M term loan, so no equity raise is needed to reach 2027.",
+   "The H1 2027 readouts are cheap options: Calliope (Lyme prevention, 722 people, fully enrolled) and KORE (ocular rosacea, 155 planned) each could open a second franchise.",
+   "If the company-owned formulation patents (about 48 issued, natural expiry 2038 per the 10-K) hold, Xdemvy has exclusivity to 2038."
+  ],
+  "bear": [
+   "Growth is slowing (86% in Q1 to 64% in Q3 2026) and consensus already implies a sharp deceleration after 2027; $1.8B needs sales to rise about 2.3x from today's $778M run-rate.",
+   "$632M of acquired in-process R&D and $260M of net cash plus about 3.5M new shares went to iRenix and Alkeus. Gildeuretinol is second to Belite Bio's tinlarebant (FDA action date 12 May 2027), has weaker Phase 2 data, and carries up to $350M of milestones plus royalties.",
+   "Generic exposure: the Elanco-licensed composition patents expire around 2029-2032, new-chemical-entity exclusivity ends about 2028-07-24, and the 2038 formulation patents are untested. A generic filing from 2027-07-24 could reach market about 2031 absent a patent win (inference).",
+   "Tarsus deferred Europe and Japan filings over most-favored-nation pricing concerns (secondary source), and a new chief commercial officer was named 2026-10-28 after an officer departure 8-K in July, so execution risk rose as spend rose.",
+   "About 5.1M shares issued in the PIPE and the Alkeus deal were registered for resale on 2026-10-13 and the Alkeus two-month lock-up has expired; with short interest at 13.6% of float, a miss against the February 2027 guide would hit a stock priced for a beat."
+  ],
+  "keyDebate": "Can Xdemvy reach about $1.8B and hold it to the late 2030s, given decelerating growth and generic entry risk, while management spends heavily on a second-to-market Stargardt drug?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-23",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with 2027 guidance (date inferred from last year's 10-K filing on 2026-02-23)",
+   "assetId": "xdemvy-demodex-blepharitis",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Q4 net product sales at or above $216M (top of the $715-730M full-year guide, secondary source) and 2027 guidance at or above the $942M total-revenue consensus; SG&A guide shows operating leverage.",
+   "sourceUrl": "https://finviz.com/news/415071/tarsus-beats-as-xdemvy-guidance-rises-again-but-a-632-million-pipeline-bet-reshapes-the-balance-sheet"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "KORE Phase 2 topline: lotilaner gel (TP-04) in ocular rosacea (155 planned, vehicle-controlled, 16 weeks)",
+   "assetId": "lotilaner-gel-ocular-rosacea",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Clean safety (the registered primary endpoint is treatment-emergent adverse events; secondary are eye pressure and visual acuity) plus any efficacy signal Tarsus chooses to report. No efficacy endpoint is registered, so efficacy would be exploratory.",
+   "sourceUrl": "https://www.stocktitan.net/news/TARS/tarsus-reports-third-quarter-2026-financial-lwuege7pwxg5.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Calliope Phase 2b topline: oral TP-05 for Lyme disease prevention (722 people with tick exposure, low and high dose vs placebo)",
+   "assetId": "lotilaner-oral-lyme-prophylaxis",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "Acceptable safety plus a signal of fewer Lyme cases or tick-borne infections than placebo that supports a Phase 3-ready package (company wording). Registered outcomes are safety and pharmacokinetics only, and the registry lists primary completion as October 2027, so H1 2027 may be a partial look.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07562087"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "IRX-101 Phase 3 COMFORT trial start (240 planned, versus 5% povidone-iodine, primary endpoint injection pain at 1 hour)",
+   "assetId": "irx-101-intravitreal-antisepsis",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patient dosed in H1 2027 as guided; management's $20-30M cost to approval (secondary source) holds. The registry still shows an estimated 2026-09-01 start, so a slip is possible.",
+   "sourceUrl": "https://www.stocktitan.net/news/TARS/tarsus-reports-third-quarter-2026-financial-lwuege7pwxg5.html"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results (Q1 is seasonally the weakest quarter: $145.4M in Q1 2026)",
+   "assetId": "xdemvy-demodex-blepharitis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Net product sales at or above about $185M (+27% year on year) with gross margin near 93% and SG&A growth below sales growth.",
+   "sourceUrl": "https://www.stocktitan.net/news/TARS/tarsus-reports-second-quarter-2026-financial-results-advances-next-bu8s8398mz66.html"
+  },
+  {
+   "date": "2027-05-12",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "12 May 2027",
+   "certainty": "fixed",
+   "event": "FDA action date for competitor tinlarebant (Belite Bio) in Stargardt disease, extended three months from 2027-02-12 (priority review, no advisory committee planned)",
+   "assetId": "gildeuretinol-stargardt",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Approval of tinlarebant (probability shown) would validate the lesion-growth endpoint for NORTHSTAR but make gildeuretinol second to market; a complete response letter would help Tarsus.",
+   "sourceUrl": "https://www.stocktitan.net/news/BLTE/belite-bio-announces-extension-of-fda-review-timeline-for-3151e7t0t8gf.html"
+  },
+  {
+   "date": "2027-07-24",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "estimated",
+   "event": "Earliest date a generic can file an abbreviated application for lotilaner (new-chemical-entity exclusivity minus one year; FDA approval date was 2023-07-24); watch for a Paragraph IV challenge disclosure",
+   "assetId": "xdemvy-demodex-blepharitis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "No Paragraph IV notice disclosed within a year of the window opening, or a challenge Tarsus says is blocked by the 2038 formulation patents. Orange Book patent listings were not checked.",
+   "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217603"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-12",
+   "dateLabel": "early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results",
+   "assetId": "xdemvy-demodex-blepharitis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Net product sales at or above about $225M (+30% year on year versus $173.9M) and full-year guidance raised.",
+   "sourceUrl": "https://www.stocktitan.net/news/TARS/tarsus-reports-second-quarter-2026-financial-results-advances-next-bu8s8398mz66.html"
+  },
+  {
+   "date": "2027-11-03",
+   "windowEnd": "2027-11-10",
+   "dateLabel": "early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results",
+   "assetId": "xdemvy-demodex-blepharitis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Net product sales at or above about $245M (+26% year on year versus $194.6M) and positive GAAP operating income excluding acquisition charges.",
+   "sourceUrl": "https://www.stocktitan.net/news/TARS/tarsus-reports-third-quarter-2026-financial-lwuege7pwxg5.html"
+  },
+  {
+   "date": "2028-02-23",
+   "windowEnd": "2028-03-05",
+   "dateLabel": "late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results with 2028 guidance",
+   "assetId": "xdemvy-demodex-blepharitis",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "2027 net product sales at or above $942M and 2028 guidance near the $1.14B consensus (unverified; the page shows 2028 estimates to paid users only), which would show growth holding near 20%.",
+   "sourceUrl": "https://stockanalysis.com/stocks/tars/forecast/"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-11",
+   "dateLabel": "early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results",
+   "assetId": "xdemvy-demodex-blepharitis",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Net product sales near or above $225M with year-on-year growth of 20% or more.",
+   "sourceUrl": "https://www.stocktitan.net/news/TARS/tarsus-reports-third-quarter-2026-financial-lwuege7pwxg5.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "xdemvy-demodex-blepharitis",
+   "drug": "lotilaner ophthalmic solution 0.25%",
+   "brand": "Xdemvy",
+   "codes": "TP-03",
+   "indication": "Demodex blepharitis",
+   "modality": "small molecule",
+   "target": "GABA-gated chloride channels of Demodex mites",
+   "mechanism": "Lotilaner paralyses and kills the Demodex mites that live in eyelash follicles, treating the root cause of collarettes and lid inflammation.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 2023-07-24 (NDA 217603), marketed from August 2023; Q3 2026 net product sales $194.6M (up 64% year on year), more than $1B cumulative sales and more than 1M bottles dispensed.",
+   "designations": "Type 1 new molecular entity (Drugs@FDA), so five-year new-chemical-entity exclusivity to about 2028-07-24 (inferred); no other designations found.",
+   "rights": "Tarsus owns US and rest-of-world rights outside China; China, Hong Kong, Macau and Taiwan licensed to Grand Pharma (tiered low-to-high-teens royalties); underlying lotilaner IP licensed from Elanco (tiered mid-to-high single-digit royalty; a $10.0M sales-based milestone was capitalised in September 2026).",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Gross margin 93% in Q3 2026 (cost of sales 7.1% of sales). Steady state assumed: 93 minus SG&A about 30 (large eye-care field force plus direct-to-consumer advertising) minus R&D about 8 (pipeline) = 55, the top of the 40-55 guide for large-salesforce drugs. Elanco royalty is assumed to sit inside cost of sales (unverified); if it sits outside, margin is about 50. China royalties ignored. 2026 margin is far lower: SG&A is about 85-89% of sales and operating margin excluding acquisition charges is about -11% for nine months.",
+   "peakSalesUSDm": 1800,
+   "peakSalesBasis": "Consensus total revenue 2026 $741.5M and 2027 $942M (stockanalysis.com, verified; 2026 includes $16.7M of license revenue, so it is consistent with the $715-730M product-sales guide). 2028 $1,135M, 2030 $1,557M and 2032 $2,016M are from the seed notes (unverified; the page shows them to paid users only). Cut to $1.8B because growth is decelerating and the out-year consensus is unverified. Cross-check: about $1,170 net per bottle (Q4 2025 $151.7M on about 130K bottles, 10-K) x about 1.55M bottles a year, against up to 25M US patients.",
+   "currentAnnualSalesUSDm": 778,
+   "launchYear": 2023.6,
+   "yearsToPeak": 7,
+   "loeYear": 2038,
+   "loeBasis": "Company-owned Xdemvy patents (about 48 issued) expire about 2038 (10-K 2025). Elanco-licensed composition patents expire about 2029-2030, extendable to 2032, and NCE exclusivity ends about 2028-07-24, so 2038 relies on formulation patents not yet tested in court. A Paragraph IV filing in the NCE-1 year (from 2027-07-24) would carry a stay to about 2031-01 (inference). Rule used: later of key patent expiries; the 2038 date is the largest single sensitivity.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed. The open question is commercial growth and generic timing, not approval.",
+   "keyTrial": "Saturn-1 (NCT04475432, Phase 2/3, n=421) and Saturn-2 (NCT04784091, Phase 3, n=412): 6 weeks of twice-daily lotilaner 0.25% versus vehicle, primary endpoint collarette cure (no more than 2 collarettes on the upper lid) at Day 43.",
+   "efficacy": "Primary endpoint, collarette cure at Day 43: 44.0% vs 7.4% (Saturn-1, p<0.0001) and 56.0% vs 12.5% (Saturn-2, p<0.0001). Mite eradication: 68% vs 17% and 50% vs 14% (label, p<0.01); erythema cure 19% vs 7% and 30% vs 9%.",
+   "safety": "Pooled 833 patients: instillation-site stinging or burning 10%; chalazion or hordeolum and punctate keratitis each under 2%. No boxed warning; warning on contamination of the dropper tip. Not established in patients under 18.",
+   "evidenceGaps": "No head-to-head or long-term retreatment trial; retreatment evidence is observational (refills about 20% of Q3 2026 prescriptions; 98% of eye care professionals with retreatment experience satisfied). Net price per bottle is not in the label.",
+   "nextCatalyst": "Q4 and full-year 2026 results with 2027 guidance, about 2027-02-23 (estimated).",
+   "competition": "No other approved Demodex blepharitis drug. Glaukos GLK-321 is in a 250-patient Phase 2 (NCT07400965, recruiting since 2025-12-05); an investigator-led oral moxidectin study (n=24) finished. Other options are tea tree oil, lid wipes and off-label antiparasitics.",
+   "categoryName": "Demodex blepharitis",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Xdemvy (Tarsus), GLK-321 (Glaukos, Phase 2), Blephademodex wipes (Laboratoires Thea), tea tree oil lid scrubs, oral moxidectin (investigator-led Phase 4), off-label ivermectin",
+   "risks": [
+    "Growth slowing faster than the roughly 20% consensus path for 2028",
+    "Generic entry before 2038 if formulation patents fail",
+    "Elanco royalty and sales-based milestones plus gross-to-net rising with volume (gross-to-net level unverified)",
+    "Europe and Japan filings deferred over most-favored-nation pricing concerns"
+   ],
+   "sources": [
+    {
+     "name": "Tarsus Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm"
+    },
+    {
+     "name": "Tarsus Q3 2026 results press release (Stock Titan, business commentary)",
+     "date": "2026.11.03",
+     "url": "https://www.stocktitan.net/news/TARS/tarsus-reports-third-quarter-2026-financial-lwuege7pwxg5.html"
+    },
+    {
+     "name": "XDEMVY prescribing information, DailyMed",
+     "date": "2024.08.12",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ccd9e37c-654e-4e84-8c85-6523457df979"
+    },
+    {
+     "name": "Drugs@FDA NDA 217603 (approval date, new molecular entity)",
+     "date": "2026.11.28",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217603"
+    },
+    {
+     "name": "PubMed Saturn-2 (Ophthalmology 2023;130:1015, issue date) and Saturn-1 (Cornea 2023;42:435)",
+     "date": "2023.10.01",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=37285925,35965392,38494618"
+    },
+    {
+     "name": "Tarsus 10-K 2025 (patents, royalties, 2025 sales)",
+     "date": "2026.02.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000019/tars-20251231.htm"
+    },
+    {
+     "name": "stockanalysis.com forecast (consensus revenue and targets)",
+     "date": "2026.11.27",
+     "url": "https://stockanalysis.com/stocks/tars/forecast/"
+    },
+    {
+     "name": "ClinicalTrials.gov Demodex blepharitis studies (competitors)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Demodex+Blepharitis&pageSize=30"
+    }
+   ]
+  },
+  {
+   "id": "gildeuretinol-stargardt",
+   "drug": "gildeuretinol acetate",
+   "brand": "",
+   "codes": "ALK-001",
+   "indication": "Stargardt disease",
+   "modality": "small molecule",
+   "target": "Vitamin A dimerisation (deuterated vitamin A analogue)",
+   "mechanism": "A once-daily oral deuterated vitamin A that slows formation of toxic vitamin A dimers (bisretinoids) in the retina, aiming to slow lesion growth.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 NORTHSTAR (NCT07419334) started 2026-06-03 and is recruiting at 14 US sites listed; topline guided to 2029 and registry primary completion October 2029. Acquired with Alkeus on 2026-09-04.",
+   "designations": "Breakthrough Therapy, Orphan Drug, Fast Track, Rare Pediatric Disease",
+   "rights": "Tarsus owns worldwide rights through the Alkeus acquisition ($270M cash plus 2,908,692 shares upfront). Owes up to $250M on US approval (cash and/or stock at Tarsus's choice), $100M cash on first US sale, a low-to-mid single-digit tiered royalty on worldwide net sales, and employee performance awards of $28.5M (approval) and $11.4M (first sale).",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned rare-disease oral drug: 65 specialty guide minus about 4 for the Alkeus tiered royalty (midpoint of low-to-mid single digit) = 61, set at 60. Milestones are not in the margin. Their risk-weighted values are $47.7M (approval) and $19.5M (first sale) per the 10-Q fair values, plus about $14M for the performance awards (35% of $39.9M unrecognised); the sum of about $81M is added to development cost. The model may weight cost by probability again, so the deduction is probably understated; nominal milestones of $350M are large against about $266M of modelled value if approved.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "No consensus found. Tarsus says up to 86,000 US patients with more than 36,000 clinically diagnosed. Assume about 36,000 US diagnosed x 45% treated x 25% share (second to market behind tinlarebant, weaker Phase 2 effect) x about $110K net a year = $445M, plus about $55M from Europe and Japan = $500M. Price and share are unverified assumptions.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.2,
+   "yearsToPeak": 5,
+   "loeYear": 2038,
+   "loeBasis": "Unverified: composition patent term not found; a secondary source says protection rests on orphan exclusivity rather than composition patents. Seven years of orphan exclusivity from an assumed early 2031 approval gives about 2038.",
+   "remainingDevCostUSDm": 256,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate about 55%. Cut because Phase 2 TEASE-1 showed a modest effect (14.9% lesion-growth reduction in randomised patients, p=0.008; 21.6% including natural-history controls) and the related geographic atrophy trial SAGA missed its primary endpoint (p=0.075). Offsets are Breakthrough designation, a double-masked placebo-controlled Phase 3 on the same lesion-growth endpoint, and an endpoint the FDA is already reviewing for tinlarebant. A secondary source says the FDA may require a second Phase 3.",
+   "keyTrial": "NORTHSTAR (NCT07419334): Phase 3, randomised, placebo-controlled, n=230 aged 8-45, daily oral for 24 months; primary endpoint annualised growth rate of atrophic lesions on fundus autofluorescence, month 6 to 24; secondary low-luminance visual acuity.",
+   "efficacy": "TEASE-1 (Phase 2, JAMA Ophthalmology 2026, n=50 randomised plus 54 natural-history cases): lesion growth 0.182 vs 0.232 mm/year (difference -0.050, 95% CI -0.072 to -0.027, p<0.001, 21.6% reduction); randomised-only 0.206 vs 0.242 mm/year (-0.036, 95% CI -0.062 to -0.009, p=0.008, 14.9% reduction).",
+   "safety": "TEASE-1: adverse events mostly mild or moderate and evenly distributed; no treatment-related serious events, liver abnormalities or night-blindness reports. Tarsus cites over 400 people studied across trials. SAGA (n=198, geographic atrophy) adverse events not captured.",
+   "evidenceGaps": "Small Phase 2 with a mixed control group; no visual-function benefit shown in Stargardt; Phase 3 powered on lesion growth with low-luminance visual acuity secondary. Effect size is well below tinlarebant's 35.7% in DRAGON (different trial and population).",
+   "nextCatalyst": "NORTHSTAR topline, 2029 (guided); nearest dated read-through is the tinlarebant FDA action on 2027-05-12.",
+   "competition": "Belite Bio's tinlarebant met its Phase 3 DRAGON primary endpoint (35.7% lesion-growth reduction, n=104, ages 12-20) and has FDA priority review with an action date of 2027-05-12 after a three-month extension; if approved it would lead gildeuretinol by about four years. Belite also filed in Japan, the UK, Switzerland and Singapore. Ocugen has a gene therapy in development.",
+   "categoryName": "Stargardt disease: oral visual-cycle modulators",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "tinlarebant (Belite Bio, FDA action date 2027-05-12), gildeuretinol (Tarsus), OCU410ST gene therapy (Ocugen), no approved therapy today",
+   "risks": [
+    "Second to market with a smaller Phase 2 effect than tinlarebant",
+    "FDA may require a second Phase 3, delaying launch and adding cost",
+    "$350M of cash or stock milestones plus awards and royalties reduce net value",
+    "Development spend of $150-200M to approval (secondary source) lands on a company still near break-even"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NORTHSTAR NCT07419334",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07419334"
+    },
+    {
+     "name": "PubMed abstracts: TEASE-1 (JAMA Ophthalmol, October 2026 issue) and SAGA",
+     "date": "2026.10.01",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42690655,42242606,41861379,40725253"
+    },
+    {
+     "name": "Tarsus completes acquisition of Alkeus",
+     "date": "2026.09.04",
+     "url": "https://www.stocktitan.net/news/TARS/tarsus-pharmaceuticals-completes-acquisition-of-alkeus-5hzti9oekvl8.html"
+    },
+    {
+     "name": "Tarsus 8-K merger agreement (consideration and milestones)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000060/tars-20260731.htm"
+    },
+    {
+     "name": "Tarsus 10-Q Q3 2026 (milestones, contingent consideration, performance awards)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm"
+    },
+    {
+     "name": "Belite Bio Q3 2026 results (DRAGON, NDA, priority review)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/BLTE/belite-bio-reports-unaudited-third-quarter-2026-financial-results-9jlxaumhdb6g.html"
+    },
+    {
+     "name": "Belite Bio extension of FDA review timeline",
+     "date": "2026.11.20",
+     "url": "https://www.stocktitan.net/news/BLTE/belite-bio-announces-extension-of-fda-review-timeline-for-3151e7t0t8gf.html"
+    }
+   ]
+  },
+  {
+   "id": "lotilaner-oral-lyme-prophylaxis",
+   "drug": "lotilaner (oral tablet)",
+   "brand": "",
+   "codes": "TP-05",
+   "indication": "Lyme disease prevention (pre-exposure prophylaxis)",
+   "modality": "small molecule",
+   "target": "Tick GABA-gated chloride channels",
+   "mechanism": "An oral tablet taken during tick season that makes the host's blood lethal to feeding ticks, aiming to stop transmission of the Lyme bacterium.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2b Calliope (NCT07562087) started 2026-03-09 and is fully enrolled at 722; topline guided to H1 2027 to support a Phase 3-ready package.",
+   "designations": "None found",
+   "rights": "Tarsus owns worldwide rights; underlying IP licensed from Elanco (All Human Uses agreement, tiered mid-to-high single-digit royalty per the 10-K). Partnering after Phase 2 is a possible route to market (colleague-reported from the 10-K; unverified).",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Seasonal prophylaxis sold to a broad at-risk population: 60 wholly owned specialty/primary-care blend minus about 7 for the Elanco royalty minus extra field-force cost = 50. If partnered, Tarsus would keep roughly half of that.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "No consensus found. Assume about 3M high-risk adults in endemic US counties x 15% uptake x about $900 a season = $405M, no ex-US. Unverified assumptions; the Pfizer/Valneva vaccine could cap uptake.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2038,
+   "loeBasis": "Unverified: TP-05 patent terms not found. Assumed to match the company-owned lotilaner formulation patents (about 2038); lotilaner is not a new chemical entity for TP-05, so no new five-year exclusivity is assumed. That leaves about six years of protection after launch.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 15,
+   "posRationale": "Phase 2 to approval base rate about 15% (infectious disease Phase 1 to approval 13%). No human efficacy data yet, the registered outcomes are safety and pharmacokinetics only, there is no precedent efficacy endpoint for a prevention pill, and Lyme case counts are low (the Pfizer/Valneva trial accrued fewer cases than expected), so a Phase 2 efficacy signal is unlikely to be clear. Human tick-kill pharmacology exists per the colleague's notes (unverified).",
+   "keyTrial": "Calliope (NCT07562087): Phase 2b, randomised, double-blind, placebo-controlled, 722 adults aged 18-70 with tick exposure, low dose, high dose or placebo; registered primary outcomes are adverse events, labs, vital signs and ECG; secondary are blood concentration and half-life.",
+   "efficacy": "No human efficacy data yet. The registry title says 'Safety and Efficacy' but lists no efficacy outcome; topline guided H1 2027.",
+   "safety": "Adverse event data for TP-05 in this population not yet reported. A 67-person Phase 1 pharmacokinetic study (NCT05138796) completed in 2022; no results found. Oral systemic exposure at the prevention dose is the open question.",
+   "evidenceGaps": "No efficacy endpoint agreed with the FDA; unknown dose and schedule; registry primary completion October 2027 conflicts with the guided H1 2027 topline; seasonal compliance for months of dosing.",
+   "nextCatalyst": "Calliope topline, H1 2027 (guided; best estimate 2027-04-01).",
+   "competition": "Pfizer and Valneva's vaccine (PF-07307405, formerly VLA15) showed 73.2% efficacy (95% CI 15.8 to 93.5) in the Phase 3 VALOR trial (March 2026); the primary analysis missed the pre-set lower-bound criterion of 20% but a second analysis met it (74.8%, CI 21.7 to 93.9). The European Medicines Agency validated its filing in August 2026. Post-tick-bite antibiotics are the current standard.",
+   "categoryName": "Lyme disease prevention",
+   "categoryArea": "Infectious disease and vaccines",
+   "categoryComparators": "PF-07307405 vaccine (Pfizer and Valneva, Phase 3 complete, EU filing validated), TP-05 (Tarsus), post-exposure doxycycline (generic, off-label), tick repellents and permethrin clothing",
+   "risks": [
+    "Efficacy not shown in people and not a registered outcome",
+    "A vaccine could reach the market first and cover the same buyers",
+    "Phase 3 would be large and costly because Lyme event rates are low, possibly beyond Tarsus's means without a partner",
+    "Safety of a pill taken for months in healthy people"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov Calliope NCT07562087",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07562087"
+    },
+    {
+     "name": "Tarsus Q3 2026 results press release (Stock Titan)",
+     "date": "2026.11.03",
+     "url": "https://www.stocktitan.net/news/TARS/tarsus-reports-third-quarter-2026-financial-lwuege7pwxg5.html"
+    },
+    {
+     "name": "ClinicalTrials.gov lotilaner studies",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=lotilaner&pageSize=30"
+    },
+    {
+     "name": "Pfizer and Valneva Lyme vaccine Phase 3 VALOR results",
+     "date": "2026.03.23",
+     "url": "https://www.stocktitan.net/news/PFE/pfizer-and-valneva-announce-lyme-disease-vaccine-candidate-r6dvrecv5keo.html"
+    },
+    {
+     "name": "Pfizer and Valneva EMA validation",
+     "date": "2026.08.14",
+     "url": "https://www.stocktitan.net/news/PFE/pfizer-and-valneva-s-lyme-disease-vaccine-candidate-marketing-sozqylkdjgd4.html"
+    },
+    {
+     "name": "Tarsus 10-K 2025 (Elanco royalties)",
+     "date": "2026.02.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000019/tars-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "lotilaner-gel-ocular-rosacea",
+   "drug": "lotilaner ophthalmic gel",
+   "brand": "",
+   "codes": "TP-04",
+   "indication": "Ocular rosacea",
+   "modality": "small molecule",
+   "target": "Demodex mite GABA-gated chloride channels",
+   "mechanism": "A topical lotilaner gel meant to clear Demodex mites and reduce the lid and surface inflammation linked to rosacea.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 KORE (NCT07443202) started 2025-12-05, enrolling by invitation (155 planned); registry primary completion 2026-12-31 (estimate); topline guided to H1 2027.",
+   "designations": "None found",
+   "rights": "Tarsus owns global rights; IP licensed from Elanco (Eye and Derm agreement, mid-to-high single-digit royalty).",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned specialty ophthalmic: 62 guide minus about 7 Elanco royalty = 55.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "No consensus. Assume about 2M diagnosed ocular rosacea patients treated in the US x 20% x about $850 a course = $340M, rounded to $350M. Unverified; overlaps partly with Xdemvy patients, so kept low to avoid double counting.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2038,
+   "loeBasis": "Unverified: assumed to match company-owned lotilaner patents (about 2038); no new-chemical-entity exclusivity is available because lotilaner is already approved.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 14,
+   "posBaseRatePct": 15,
+   "posRationale": "Phase 2 base rate about 15%. KORE's registered primary endpoint is safety, so the readout shows tolerability and at most an exploratory efficacy signal; a 37-patient Phase 2 in papulopustular rosacea (NCT05838170) completed in 2023 with no results found. The mechanism is validated by Xdemvy, which lifts the odds slightly.",
+   "keyTrial": "KORE (NCT07443202): Phase 2, randomised, vehicle-controlled, n=155 planned adults with ocular rosacea, high and low dose for 16 weeks; primary endpoint treatment-emergent adverse events; secondary eye pressure and visual acuity.",
+   "efficacy": "No efficacy data yet; no efficacy outcome is registered.",
+   "safety": "Not yet reported; intraocular pressure and visual acuity are secondary safety measures.",
+   "evidenceGaps": "No accepted regulatory endpoint for ocular rosacea; dose not yet chosen; small trial; no efficacy endpoint registered.",
+   "nextCatalyst": "KORE topline, H1 2027 (guided; best estimate 2027-04-01).",
+   "competition": "No approved drug targets ocular rosacea directly; treatment is lid hygiene, artificial tears, oral doxycycline and topical cyclosporine. Xdemvy is used in some rosacea patients with Demodex.",
+   "categoryName": "Ocular rosacea",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "TP-04 (Tarsus), Xdemvy (Tarsus, off-label overlap), cyclosporine ophthalmic emulsion (AbbVie, off-label), oral doxycycline (generic), azithromycin lid therapy (generic)",
+   "risks": [
+    "Safety-only primary endpoint gives weak proof of efficacy",
+    "Undefined regulatory path and endpoint",
+    "Revenue partly cannibalises Xdemvy",
+    "Phase 3 cost and timing could slip beyond 2031"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov KORE NCT07443202",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07443202"
+    },
+    {
+     "name": "Tarsus Q3 2026 results press release (Stock Titan)",
+     "date": "2026.11.03",
+     "url": "https://www.stocktitan.net/news/TARS/tarsus-reports-third-quarter-2026-financial-lwuege7pwxg5.html"
+    },
+    {
+     "name": "ClinicalTrials.gov lotilaner studies",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=lotilaner&pageSize=30"
+    }
+   ]
+  },
+  {
+   "id": "irx-101-intravitreal-antisepsis",
+   "drug": "IRX-101",
+   "brand": "",
+   "codes": "IRX-101",
+   "indication": "Pain and corneal toxicity after intravitreal injection (ocular antisepsis)",
+   "modality": "small molecule",
+   "target": "Non-specific microbial oxidation (chlorine dioxide)",
+   "mechanism": "A stable aqueous chlorine dioxide ocular antiseptic meant to replace povidone-iodine before eye injections with less pain and surface damage.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 RELIEF (155 patients versus 5% povidone-iodine, primary outcome safety) is complete (primary completion 2025-03-06, study completion 2026-03-31) with no posted results; Phase 3 COMFORT start guided to H1 2027, topline 2028. Acquired with iRenix on 2026-07-06.",
+   "designations": "None found",
+   "rights": "Tarsus owns worldwide rights through the iRenix acquisition ($81.0M in-process R&D expensed; consideration split of $37.3M cash and 607,093 shares is from the colleague's notes and was not re-verified).",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned specialty ophthalmic product sold to retina practices: 60 guide minus 5 for a small, price-sensitive market = 55. No royalty obligation found.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "No consensus. Company cites over 11M US procedures a year; assume 11M x 35% share x about $30 per use = $115M, plus ex-US, about $150M. The price per use against a near-free generic standard is unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 4,
+   "loeYear": 2035.5,
+   "loeBasis": "Patent terms not found (unverified). Uses five years of new-chemical-entity exclusivity from an assumed mid-2030 approval, if chlorine dioxide qualifies; any patents would extend this.",
+   "remainingDevCostUSDm": 25,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate about 55% (Phase 2 is complete, so the Phase 3 rate applies), cut because RELIEF results are unposted, an earlier Phase 3 (CLEAN, NCT05127525) was terminated for an adverse event after 5 patients, and COMFORT's main endpoint (patient-reported pain at 1 hour) is subjective. Offset by a short, cheap trial (management estimate $20-30M to approval, secondary source).",
+   "keyTrial": "COMFORT (NCT05750589): Phase 3, randomised, double-masked, n=240 planned, IRX-101 versus 5% povidone-iodine in patients receiving intravitreal injections; primary endpoint mean pain score on a visual analog scale at 1 hour, secondary corneal staining. The registry still shows an estimated 2026-09-01 start, primary completion 2027-01-31 and completion 2027-12-31, which conflicts with company guidance of an H1 2027 start.",
+   "efficacy": "No efficacy results found. RELIEF compared IRX-101 with 5% povidone-iodine on safety by slit-lamp and fundus exam at 1 hour and 1 week; no results posted.",
+   "safety": "CLEAN (Phase 3, 2021, primary outcome endophthalmitis) was terminated for an adverse event after 5 patients enrolled; no details posted. No other safety data found.",
+   "evidenceGaps": "No public Phase 2 data; unexplained CLEAN termination; payer willingness to pay a premium in a generic-priced category; Phase 3 primary endpoint is subjective.",
+   "nextCatalyst": "Phase 3 COMFORT start, H1 2027; topline 2028.",
+   "competition": "Povidone-iodine 5% is the cheap standard and is deeply embedded; chlorhexidine is an alternative. The pain claim must prove clinically meaningful comfort gains.",
+   "categoryName": "Ocular antisepsis for intravitreal injection",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "IRX-101 (Tarsus), povidone-iodine 5% (generic standard), chlorhexidine ophthalmic (generic), povidone-iodine 1.25% preparations",
+   "risks": [
+    "Low price tolerance in a commodity category",
+    "Unposted Phase 2 results and an unexplained early Phase 3 termination",
+    "Subjective pain endpoint",
+    "Trial timing conflict between registry and company guidance"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov IRX-101 studies",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=IRX-101&pageSize=10"
+    },
+    {
+     "name": "ClinicalTrials.gov RELIEF NCT05747430",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05747430"
+    },
+    {
+     "name": "ClinicalTrials.gov COMFORT NCT05750589",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05750589"
+    },
+    {
+     "name": "ClinicalTrials.gov CLEAN NCT05127525",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05127525"
+    },
+    {
+     "name": "Tarsus Q2 2026 results (IRX-101 details)",
+     "date": "2026.08.06",
+     "url": "https://www.stocktitan.net/news/TARS/tarsus-reports-second-quarter-2026-financial-results-advances-next-bu8s8398mz66.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Tarsus 10-Q for quarter ended 2026-09-30",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm"
+  },
+  {
+   "name": "Tarsus Q3 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm"
+  },
+  {
+   "name": "Tarsus Q3 2026 results press release (Stock Titan)",
+   "date": "2026.11.03",
+   "url": "https://www.stocktitan.net/news/TARS/tarsus-reports-third-quarter-2026-financial-lwuege7pwxg5.html"
+  },
+  {
+   "name": "Tarsus Q2 2026 results press release",
+   "date": "2026.08.06",
+   "url": "https://www.stocktitan.net/news/TARS/tarsus-reports-second-quarter-2026-financial-results-advances-next-bu8s8398mz66.html"
+  },
+  {
+   "name": "Tarsus $125M private placement announcement",
+   "date": "2026.08.06",
+   "url": "https://www.stocktitan.net/news/TARS/tarsus-pharmaceuticals-announces-oversubscribed-125-0-million-7b0xphvypkl3.html"
+  },
+  {
+   "name": "Tarsus Form S-3ASR resale of Alkeus shares (2,908,692 shares)",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819790/000119312526420618/d158620ds3asr.htm"
+  },
+  {
+   "name": "Tarsus Form S-3 resale of PIPE shares (2,232,144 shares)",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819790/000119312526420490/d152392ds3asr.htm"
+  },
+  {
+   "name": "Tarsus investor conference notice (Guggenheim 11/10, Jefferies 11/18-19, Piper Sandler 12/1)",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/TARS/tarsus-to-participate-in-upcoming-investor-3r2vl8r0sf7w.html"
+  },
+  {
+   "name": "SEC EDGAR filing list (data.sec.gov submissions, filings to 2026-11-17)",
+   "date": "2026.11.28",
+   "url": "https://data.sec.gov/submissions/CIK0001819790.json"
+  },
+  {
+   "name": "Tarsus 10-K for 2025",
+   "date": "2026.02.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000019/tars-20251231.htm"
+  },
+  {
+   "name": "Finviz article on Q3 results (guidance range, secondary source)",
+   "date": "2026.11.03",
+   "url": "https://finviz.com/news/415071/tarsus-beats-as-xdemvy-guidance-rises-again-but-a-632-million-pipeline-bet-reshapes-the-balance-sheet"
+  },
+  {
+   "name": "stockanalysis.com statistics",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/tars/statistics/"
+  },
+  {
+   "name": "stockanalysis.com forecast",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/tars/forecast/"
+  },
+  {
+   "name": "stockanalysis.com quarterly cash flow statement",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/tars/financials/cash-flow-statement/?p=quarterly"
+  },
+  {
+   "name": "stockanalysis.com quarterly balance sheet",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/tars/financials/balance-sheet/?p=quarterly"
+  },
+  {
+   "name": "Finviz quote page",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=TARS"
+  }
+ ],
+ "researchNotes": "VALUATION. The draft read-out was $97.76 per diluted share on 54.66M shares (+23% versus $79.39), not the $99-109 the colleague wrote. My changes: diluted shares 55.30M (adds performance stock units); Xdemvy margin 60 to 55; Lyme launch 2032.0, development cost $200M, probabilities 30/10; IRX-101 launch 2030.5, exclusivity to 2035.5, probabilities 40/30; gildeuretinol development cost $256M. I did not re-run the model. A hand adjustment gives Xdemvy about $4.7B, the four pipeline lines about -$0.1B, plus $309.6M cash less $75M debt: equity about $4.8-4.9B, or $85-90 per diluted share, about 10% above the price and 15% below the $103 mean target. That is inside the 50% band, so I made no further change. The largest sensitivity is Xdemvy exclusivity: the draft estimated that a 2032 generic entry removes about $1.8B (about $33 a share), which would put value below the price. The model applies a steady-state margin from launch while 2026 operating margin excluding acquisition charges is about -11%, which overstates near-term profit by perhaps $100-200M of present value.\n\nDRAFT ERRORS FIXED. Xdemvy approval date is 2023-07-24 (Drugs@FDA), not the assumed 25 July, so the first generic filing date (NCE-1) is 2027-07-24. The Saturn primary endpoint is collarette cure (44.0% vs 7.4%; 56.0% vs 12.5%), not mite eradication. Stockanalysis 2026 consensus ($741.5M) is total revenue including $16.7M of license revenue and is consistent with the $715-730M product-sales guide; it is not stale. The 30% unaided awareness claim is not in the Q3 release and was removed. KORE and Calliope have no registered efficacy outcomes, so efficacy wording and win criteria were corrected. RELIEF completed 2026-03-31 and its primary outcome is safety. CLEAN was terminated for an adverse event after 5 patients; the draft said only that it ended. COMFORT registry completion is 2027-12-31 (primary completion 2027-01-31). Tinlarebant priority review is confirmed. Aperta Biosciences and Atticus Medical competitor claims were not found in the registry and were removed. Alkeus terms confirmed from the 8-Ks: $270M cash plus 2,908,692 shares ($180M at $61.38) upfront, $250M on US approval, $100M on first US sale; the 10-Q adds $28.5M and $11.4M of performance awards. Q1 2026 growth was 86%, not 85%. HQ confirmed (17700 Laguna Canyon Road, Irvine).\n\nUNVERIFIED OR CONFLICTING. (1) 2026 guidance of $715-730M product sales and SG&A $605-620M come from a Finviz article (2026-11-03); the press release has no guidance. (2) Consensus for 2028 ($1,135M), 2030 ($1,557M) and 2032 ($2,016M) is from the seed notes only; stockanalysis shows 2028 to paid users only. (3) Pharmakon loan maturity and rate not found; the 10-K and 10-Q text I could read did not include the debt note. (4) Orange Book listings and any Paragraph IV notices were not checked. (5) Whether the Elanco royalty sits in cost of sales is unclear. (6) Management cost-to-approval estimates ($150-200M gildeuretinol, $20-30M IRX-101) and the comment that the FDA could require a second Phase 3 come from the Finviz article. (7) Calliope registry primary completion (October 2027) conflicts with company guidance of H1 2027 topline; I used company guidance. IRX-101 registry dates conflict with company guidance; company guidance is more credible. (8) The corporate presentation was not read: ir.tarsusrx.com returned HTTP 403. (9) Chief commercial officer departure in July 2026 is inferred from a 2026-07-13 8-K (Item 5.02) and the 2026-10-28 appointment; the departing person was not confirmed. (10) China approval timing ('potential 2026' per the colleague's reading of the 10-K) is unverified. (11) The $2.9M Alkeus and 0.6M iRenix share counts are verified for Alkeus (S-3ASR) but the iRenix cash and share split is not. (12) Whether the 2023 at-the-market prospectus is still usable after its three-year shelf life is unverified.\n\nLEFT OUT. TP-03 ex-US: Europe and Japan filings deferred over most-favored-nation pricing (secondary source); China partner Grand Pharma. Lotilaner malaria vector-control Phase 1b (Medicines for Malaria Venture, NCT07758985, started 2026-09-14, partner-funded). Meibomian gland dysfunction Phase 2 (NCT06054217, status unknown). IRX-101 Phase 3 topline, guided 2028, falls after 31 May 2028 by midpoint and is excluded from catalysts. Gildeuretinol Phase 3 topline (2029) is outside the window. Investor conferences (Piper Sandler 2026-12-01) are not catalysts. Pfizer/Valneva EMA decision date is not guided.\n\nGAP. Model value is modestly above price; the remaining gap rests on Xdemvy exclusivity to 2038, which I could not confirm. I did not tilt inputs toward the price or the analyst target.",
+ "valueCase": {
+  "whyCheap": "The stock trades at 5.75x trailing sales with 64% growth, but growth is slowing (86% in Q1 to 64% in Q3 2026), consensus assumes a sharp slowdown after 2027, and Tarsus spent $632M of in-process R&D, $260M of net cash and about 3.5M shares on two acquisitions outside its core eye-mite franchise. The shares fell 4.9% on the Q3 results day despite a guidance raise (Finviz), and about 5.1M recently issued shares are registered for resale (S-3 filings of 2026-10-13) with the Alkeus lock-up already expired. Further drags are NCE exclusivity ending about July 2028, untested 2038 formulation patents, and 13.6% short interest.",
+  "marketFears": [
+   "Xdemvy growth fades faster than consensus once the easiest-to-treat patients are done, and the 2027 guide disappoints",
+   "Generic lotilaner arrives before 2038 because composition patents expire 2029-2032 and formulation patents are untested",
+   "Cash and attention diverted into a second-to-market Stargardt drug with up to $350M of milestones, royalties and a possible second Phase 3",
+   "Selling spend near 85% of 2026 sales delays profitability, and PIPE and Alkeus holders sell into strength"
+  ],
+  "closesGap": [
+   {
+    "event": "Q4 2026 results and 2027 guidance (consensus 2027 revenue $942M)",
+    "date": "2027-02-23"
+   },
+   {
+    "event": "KORE ocular rosacea and Calliope Lyme prevention Phase 2 toplines (H1 2027 window)",
+    "date": "2027-04-01"
+   },
+   {
+    "event": "Q1 2027 results (first read on 2027 growth versus about 27% implied)",
+    "date": "2027-05-05"
+   },
+   {
+    "event": "FDA action on competitor tinlarebant in Stargardt",
+    "date": "2027-05-12"
+   },
+   {
+    "event": "NCE-1 date: earliest generic filing and any Paragraph IV disclosure",
+    "date": "2027-07-24"
+   },
+   {
+    "event": "Q4 2027 results and 2028 guidance (growth held near 20% or not)",
+    "date": "2028-02-23"
+   }
+  ],
+  "trapRisks": [
+   "Exclusivity shorter than 2038 would remove about $1.8B of modelled value (for a 2032 entry) and the gap with it",
+   "Value leaks to Alkeus holders ($350M of milestones, royalties, awards) and to spending on gildeuretinol, Lyme and rosacea programs whose modelled value is near zero or negative",
+   "A larger equity raise to fund Phase 3 trials or buy more assets, or milestone payments made in stock",
+   "Peak-sales path depends on unverified consensus beyond 2027; each 10% cut to peak sales removes about $0.5B"
+  ],
+  "financing": "No raise is needed near term: operating cash flow was +$30.6M over nine months of 2026 (Q3 -$6.0M), cash and securities are $309.6M against a $75M term loan, and Q3 operating loss excluding acquisition charges was about $30M, so about 10 quarters of cover at that rate. Management says resources last at least 12 months and it may need capital. The $100M Jefferies at-the-market program is unused (whether the 2023 prospectus is still usable is unverified) and would add about 1.3M shares (2.6% at $79.39); a raise for the gildeuretinol Phase 3 ($150-200M, secondary source) would add about 2-2.5M shares (4-5%).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "My adjusted inputs give about $85-90 per diluted share against $79.39, a gap of about 10% that is inside the error of the unverified 2038 exclusivity and out-year consensus; with a 2032 generic entry the value falls below the price. The reasons for the low price (deceleration, patent risk, resale overhang, acquisition spend) are real."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Xdemvy (lotilaner ophthalmic solution 0.25%)",
+  "reason": "Xdemvy is the only approved Demodex blepharitis drug, with $778M run-rate sales, 93% gross margin, about 55% of sales kept as pre-tax profit, and formulation patents to 2038 (about 48 issued, but untested in court). The weakness is that it is a single product with slowing growth (86% to 64%), composition patents and NCE exclusivity ending around 2028-2032, and a second leg (Stargardt gildeuretinol) that is a Phase 3 second-to-market drug with modest Phase 2 data behind Belite Bio's tinlarebant, while other pipeline assets are early-stage.",
+  "exclusivityThrough": "2038",
+  "threats": [
+   "Generic filings could start from mid-2027 once NCE exclusivity ends (~2028-07), with market entry around 2031 if the untested 2038 formulation patents fail and the Elanco-licensed composition patents expire 2029-2032",
+   "Growth deceleration (86% to 64%) and consensus implying a sharp slowdown after 2027 may leave Xdemvy well short of the ~$1.8B peak, leaving the company dependent on one product",
+   "Gildeuretinol is second to Belite Bio's tinlarebant (FDA action 2027-05-12) with weaker Phase 2 data, and the $632M in-process R&D, $260M net cash and new shares spent on acquisitions may not pay off; Glaukos GLK-321 is a potential Demodex competitor"
+  ],
+  "checked": true
+ }
+}

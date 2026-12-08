@@ -1,0 +1,496 @@
+{
+ "ticker": "LXEO",
+ "name": "Lexeo Therapeutics Inc.",
+ "exchange": "NASDAQ",
+ "hq": "New York, NY",
+ "website": "https://www.lexeotx.com",
+ "status": "independent",
+ "statusNote": "No takeover, merger or tender offer found. The EDGAR 8-K list runs to 2026-11-16 and the StockTitan headline list shows only Lexeo's own acquisition of Mantle Therapeutics (closed 2026-09-29) and access or option deals with Vivet and Apertura. A $300M universal shelf (Form S-3) was filed 2026-10-29.",
+ "profile": "clinical_stage",
+ "oneLiner": "New York gene therapy company developing one-time AAVrh10 treatments for Friedreich ataxia cardiomyopathy (LX2006) and PKP2 arrhythmogenic cardiomyopathy (LX2020).",
+ "whyOnList": "Enterprise value is about $104M (market cap $323M less $219M of cash and Treasuries), and the stock sits 65% below its 52-week high of $10.99. The next 18 months hold an FDA agreement on the LX2020 pivotal design (1H 2027) and randomized LX2006 topline data (2H 2027). It screens cheap on headline numbers, but the model value is only about 25% above the price.",
+ "therapeuticAreas": [
+  "Gene therapy",
+  "Cardiomyopathy",
+  "Friedreich ataxia"
+ ],
+ "market": {
+  "price": 3.9,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 322.9,
+  "sharesBasicM": 82.79,
+  "sharesDilutedM": 95.5,
+  "sharesNote": "Basic 82,788,599 shares on the 10-Q cover (as of 2026-11-12); market cap = 3.90 x 82.79 = 322.9. The count was 82,786,036 on 2026-09-30, so no ATM sales were made from 1 Oct to 12 Nov; later sales are unknown. Diluted adds 7.35M pre-funded warrants (7,346,269), 3.60M net shares from 13,009,536 common warrants struck at $2.82 (treasury method at $3.90), about 0.3M net shares from 6,988,375 options (average strike $7.68; aggregate intrinsic value only $0.4M at the $2.74 Sept 30 price, so the in-the-money count is an estimate) and 1.48M unvested RSUs and PRSUs (904,048 + 576,930). Warrant exercise proceeds (about $37M if all exercised) are not added to cash. No financing closed after 2026-09-30, so cash is the quarter-end figure.",
+  "cashUSDm": 219.1,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings. StockAnalysis shows $6.25M of debt, which is lease liabilities ($5.8M operating, $0.45M finance) and is left out. Restricted cash of $3.2M is excluded from cash. Mantle milestones (up to $30.6M per the 10-Q) are contingent, not debt; a $1.3M contingent liability is booked.",
+  "quarterlyOpexUSDm": 40.4,
+  "runwayGuidance": "Management expects cash, equivalents and investments to fund operations into 2028 (Q3 2026 release, 2026-11-16). The Q3 opex figure includes one-time Mantle and LX2006 milestone costs.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 25.11,
+  "analystRatingSummary": "7 Strong Buy, 2 Buy, 0 Hold (9 analysts); mean target $25.11, median $23, range $9 to $42 per stockanalysis.com, updated 2026-11-17. Finviz shows 11 Buy and a $26.12 average target, so analyst counts differ by source."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None valued. Early Friedreich ataxia programs bought with Mantle (LX3010 oral, preclinical LX3030, LX3050, LX3070), options on Vivet and Apertura technology, and a 12% preferred stake in a private company (worth $3.4M when received in 2025; current carrying value not verified) are left out.",
+ "thesis": {
+  "bull": [
+   "SUNRISE-FA 2 only has to repeat Phase 1/2 results: in the six patients with abnormal baseline left ventricular mass index (LVMI), LVMI fell 18% at 6 months, and by 28% in the three mid- and high-dose patients, against a trial powered for a 15% effect and a 10% clinical benchmark.",
+   "FDA feedback shaped the SUNRISE-FA 2 control arm, FDA recommended dropping the cardiac frataxin co-primary, and it confirmed no extra nonclinical bridging studies; the commercial-scale process is cleared for the trial and the BLA plan allows reduced process-validation batches.",
+   "For LX2020, FDA is open to guideline-defined non-sustained ventricular tachycardia (NSVT) as the surrogate for accelerated approval and granted RMAT in August 2026; all 7 high-dose patients were below the NSVT threshold at the latest visit versus 47% above it in natural history at one year.",
+   "At about $104M of enterprise value, positive LX2006 topline data plus a 2028 BLA would re-rate the stock toward analyst targets ($9 to $42).",
+   "Cash of $219M funds operations into 2028, past the 2H 2027 topline."
+  ],
+  "bear": [
+   "SUNRISE-FA 2 is open-label with 13 treated and 13 untreated patients, and the 28% LVMI figure rests on 3 patients; the pivotal dose (1.2x10^12 vg/kg) may match only the top Phase 1/2 cohort, which had one abnormal-baseline patient (cohort doses not verified).",
+   "As of the Aug 2026 report only the first site was active and one patient enrolled; no later enrollment count was found, so the 2H 2027 topline needs all 13 treated patients dosed by about mid-2027.",
+   "FDA acceptance of LVMI as an accelerated-approval surrogate is not stated in any source, and the confirmatory plan for full approval is unsettled.",
+   "Cash runs out in 2028 before launch; a raise after topline near today's price would be large against a $323M market cap, with a $300M shelf filed and roughly $35M of ATM capacity left; short interest is 21.5% of shares.",
+   "LX2020 data are 10 patients, open-label, with one Grade 3 sustained ventricular tachycardia event; the pivotal control arm is undecided.",
+   "Competing Friedreich ataxia drugs are ahead: Larimar completed its nomlabofusp BLA on 2026-11-09 and targets approval around mid-2027."
+  ],
+  "keyDebate": "Will SUNRISE-FA 2 show a clear LVMI reduction versus untreated controls in 2H 2027, and will FDA accept it for accelerated approval, before Lexeo must raise equity at a low price?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027",
+   "certainty": "guided",
+   "event": "Portfolio prioritization update focused on acquired Mantle Friedreich ataxia assets (which program goes to the clinic)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "One Mantle program picked for a clinic start inside the current runway, with 'into 2028' guidance unchanged.",
+   "sourceUrl": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-enters-into-agreement-to-acquire-mantle-28ozv4ahw8go.html"
+  },
+  {
+   "date": "2027-03-30",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late Mar 2027",
+   "certainty": "estimated",
+   "event": "FY2026 results and 10-K (date inferred from the 2026-03-30 8-K a year earlier): runway update and SUNRISE-FA 2 enrollment status",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Runway still 'into 2028' and all 13 SUNRISE-FA 2 treatment slots dosed or scheduled, which de-risks the 2H 2027 topline date.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1907108&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "LX2020 pivotal design, statistical analysis plan and confirmatory evidence strategy finalized with FDA",
+   "assetId": "lx2020-pkp2-arrhythmogenic-cardiomyopathy",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "FDA agrees a roughly 60-80 patient study with a 12-month NSVT responder-rate primary endpoint and a feasible control arm.",
+   "sourceUrl": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-announces-positive-interim-phase-i-ii-data-and-wtmvqdglf6lx.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "estimated",
+   "event": "Update on LX2006 confirmatory evidence strategy for full approval (12-month secondary endpoints) after FDA discussions; no date guided",
+   "assetId": "lx2006-friedreich-ataxia-cardiomyopathy",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "FDA accepts 12-month mFARS, KCCQ or troponin data from SUNRISE-FA 2 plus natural history as confirmation, with no new randomized trial.",
+   "sourceUrl": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-announces-regulatory-update-and-registrational-mzzw7768ihwn.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "IND submission for the next Friedreich ataxia development candidate (from the Mantle or Lexeo pipeline)",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "IND cleared with no clinical hold.",
+   "sourceUrl": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-enters-into-agreement-to-acquire-mantle-28ozv4ahw8go.html"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "SUNRISE-FA 2 topline data: LX2006 vs untreated control on LVMI by cardiac MRI at week 26 (13 vs 13 patients)",
+   "assetId": "lx2006-friedreich-ataxia-cardiomyopathy",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "LVMI reduction of 15% or more versus control with a consistent troponin and mFARS direction and no new Grade 3+ treatment-related safety events.",
+   "sourceUrl": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-announces-regulatory-update-and-registrational-mzzw7768ihwn.html"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "LX2020 pivotal study initiation supporting accelerated approval",
+   "assetId": "lx2020-pkp2-arrhythmogenic-cardiomyopathy",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "First patient dosed in a pivotal study with an FDA-agreed endpoint, funded within existing cash.",
+   "sourceUrl": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-announces-positive-interim-phase-i-ii-data-and-wtmvqdglf6lx.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "Late 2027 to early 2028",
+   "certainty": "estimated",
+   "event": "Equity financing after SUNRISE-FA 2 topline (runway ends in 2028; $300M shelf filed 2026-10-29; about $35M of the $75M Leerink ATM left by inference)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Raise of $150M or more at a price above $6 after positive data; a raise near $3 to $4 would add about 40% to the share count.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526437001/d238747ds3.htm"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "1H 2028",
+   "certainty": "guided",
+   "event": "LX2006 BLA submission under accelerated approval",
+   "assetId": "lx2006-friedreich-ataxia-cardiomyopathy",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Complete BLA filed on schedule, with reduced process-validation batches accepted by FDA.",
+   "sourceUrl": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-announces-regulatory-update-and-registrational-mzzw7768ihwn.html"
+  },
+  {
+   "date": "2028-05-30",
+   "windowEnd": "2028-08-29",
+   "dateLabel": "Mid-2028",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance and priority review decision for the LX2006 BLA (about 60 days after submission)",
+   "assetId": "lx2006-friedreich-ataxia-cardiomyopathy",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "BLA accepted with priority review, which would set a decision about 8 months after submission (around early 2029).",
+   "sourceUrl": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-announces-regulatory-update-and-registrational-mzzw7768ihwn.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "lx2006-friedreich-ataxia-cardiomyopathy",
+   "drug": "LX2006",
+   "brand": "",
+   "codes": "AAVrh10hFXN; AAVrh.10hFXN",
+   "indication": "Friedreich ataxia cardiomyopathy",
+   "modality": "gene therapy",
+   "target": "Frataxin (FXN) gene replacement",
+   "mechanism": "One-time intravenous AAVrh10 vector delivers a working frataxin gene to heart cells to reverse the mitochondrial deficiency behind cardiac hypertrophy.",
+   "stage": "Phase 3",
+   "stageDetail": "Registrational Phase 2 SUNRISE-FA 2 (NCT07721025) started 2026-06-25 with the first patient enrolled in June; topline guided 2H 2027 and BLA guided 1H 2028 under accelerated approval.",
+   "designations": "Company materials list FDA Breakthrough Therapy, RMAT, Orphan Drug, Rare Pediatric Disease, Fast Track and EC Orphan; only selection for the FDA CMC Development and Readiness Pilot was re-confirmed this session (Q3 deck), so the other designations are unverified.",
+   "rights": "Wholly owned worldwide (Q3 deck: Lexeo retains global rights across programs). Originated at Weill Cornell Medicine. The 10-Q lists licensor royalties (Adverum: tiered high single digits to sub-teens; Cornell: rate not disclosed) and milestones, but does not say which program each covers.",
+   "econType": "owned",
+   "netMarginPct": 38,
+   "econNote": "Gene therapy guide 35-50; midpoint about 43 less licensor royalties of roughly 5 points blended (Adverum tiered high single digits to sub-teens, Cornell undisclosed; program attribution unverified) gives 38%. Applied to worldwide end-market sales before tax.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "About 5,000 US and 15,000 worldwide FA patients (company deck). Assume about 60% of US patients are eligible (3,000) and 25% are treated over 5 years (150 a year) plus about 50 newly eligible a year: 200 US patients at $2.2M net is about $440M, plus about 100 ex-US at about $1M is about $100M, total about $550M. A one-time therapy depletes the prevalent pool, so a flat peak held for 12 years needs this time-average, not a front-loaded year. Seed first-pass $1.2B (consensus 2032 revenue $1.15B, unverified; StockAnalysis revenue forecasts are Pro-only) is not supported.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.25,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "12-year biologic exclusivity from assumed approval around early 2029 (BLA 1H 2028 plus about 8 months of priority review); 7-year orphan exclusivity ends sooner.",
+   "remainingDevCostUSDm": 110,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 30,
+   "posRationale": "Phase 2 to approval is about 15%; doubled for rare disease and a biomarker-selected population gives about 30. Raised for a randomized design shaped by FDA feedback, an objective blinded MRI endpoint and Phase 1/2 effects (18% in 6 patients, 28% in 3) above the 15% power bar; lowered because n=26, open-label, the strongest benchmark rests on 3 patients, and accelerated approval on LVMI is not confirmed by FDA in any source. 60% topline success times about 75% for acceptance and approval gives 45.",
+   "keyTrial": "SUNRISE-FA 2 (NCT07721025), registrational Phase 2, n=26 (13 LX2006 at 1.2x10^12 vg/kg and 13 untreated randomized concurrent controls, crossover after 26 weeks), open-label with blinded outcome assessment, age 16 and over with LVMI at least 2 SD above normal; ClinicalTrials.gov also lists a non-randomized pediatric cohort (ages 6 to under 16) for safety, and whether it is inside the 26 is unclear",
+   "efficacy": "Phase 1/2 (n=17 dosed): in the abnormal-baseline LVMI subgroup (n=6) LVMI fell 18% at 6 months, 23% at 12 months and 25% at 24 months; in the mid- and high-dose patients of that subgroup (n=3) it fell 28%, 33% and 35%. mFARS: open-label cohort (n=16) versus matched UNIFAI controls (n=44) showed a significant slope difference (p=0.008); the 11 patients with 24 months of follow-up improved 2.13 points per year versus matched controls. Pivotal primary endpoint: percent change in LVMI by cardiac MRI at week 26, powered for a 15% effect.",
+   "safety": "No Grade 3 or higher serious adverse events to date among 17 dosed; one possibly treatment-related Grade 2 asymptomatic myocarditis observed one year after dosing; no clinically significant complement activation; minimal, transient liver enzyme rises (JAMA Cardiology release, 2026-06-17).",
+   "evidenceGaps": "Small n; open-label; no sham; troponin values not quantified in the sources; the LVMI benchmark rests on 3 patients; whether the pivotal dose matches the cohorts that produced the 28% result is unverified; LVMI is a surrogate whose link to survival is unproven; confirmatory strategy for full approval not agreed; commercial-scale process validation not yet shown; SUNRISE-FA 2 enrollment status unknown after the first patient.",
+   "nextCatalyst": "SUNRISE-FA 2 topline LVMI data, 2H 2027 (best estimate 2027-09-30).",
+   "competition": "Skyclarys (omaveloxolone, Biogen) is an approved oral therapy for Friedreich ataxia in patients 16 and older (label and sales not re-checked) with no cardiac-specific claim. Larimar completed its rolling BLA for nomlabofusp on 2026-11-09 and guides FDA acceptance in early 2027, approval around mid-2027 and launch in Q3 2027. Solid Biosciences' SGT-212 has dosed 5 patients with initial data guided Q1 2027, and Design Therapeutics' DT-216P2 guides a registrational plan in Q4 2026 and 12-week data in Q1 2027.",
+   "categoryName": "Friedreich ataxia",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Skyclarys omaveloxolone (Biogen), nomlabofusp (Larimar Therapeutics), SGT-212 gene therapy (Solid Biosciences), DT-216P2 (Design Therapeutics), vatiquinone (PTC Therapeutics; status not verified), LX2006 (Lexeo)",
+   "risks": [
+    "SUNRISE-FA 2 misses the 15% LVMI bar or shows a smaller effect than the 3-patient subgroup",
+    "Slow enrollment pushes topline past 2H 2027, and each year of delay costs about 11% of value",
+    "FDA declines accelerated approval on LVMI or asks for a larger confirmatory trial",
+    "Gene therapy safety event (myocarditis, liver, complement) or manufacturing validation delay"
+   ],
+   "sources": [
+    {
+     "name": "Lexeo: regulatory update and registrational trial design for LX2006 (press release)",
+     "date": "2026.06.15",
+     "url": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-announces-regulatory-update-and-registrational-mzzw7768ihwn.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07721025 SUNRISE-FA 2",
+     "date": "2026.11.17",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07721025"
+    },
+    {
+     "name": "Lexeo Q3 2026 corporate presentation (8-K EX-99.3)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462015/lxeo-ex99_3.htm"
+    },
+    {
+     "name": "Lexeo: JAMA Cardiology publication of LX2006 Phase I/II data (press release)",
+     "date": "2026.06.17",
+     "url": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-announces-publication-in-jama-cardiology-of-phase-4shuvjcbec5t.html"
+    },
+    {
+     "name": "Lexeo Q2 2026 results (SUNRISE-FA 2 first patient, site activation)",
+     "date": "2026.08.12",
+     "url": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-reports-second-quarter-2026-financial-results-and-1n5wjkscdbmf.html"
+    },
+    {
+     "name": "Lexeo 10-Q license agreements note (royalties and milestones, XBRL R62)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462020/R62.htm"
+    },
+    {
+     "name": "Larimar completes rolling BLA submission for nomlabofusp (press release)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-completes-rolling-bla-submission-seeking-j8te16dxsrye.html"
+    },
+    {
+     "name": "Solid Biosciences news list (SGT-212 timing)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/SLDB/"
+    },
+    {
+     "name": "Design Therapeutics news list (DT-216P2 timing)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/DSGN/"
+    }
+   ]
+  },
+  {
+   "id": "lx2020-pkp2-arrhythmogenic-cardiomyopathy",
+   "drug": "LX2020",
+   "brand": "",
+   "codes": "AAVrh10-PKP2",
+   "indication": "PKP2-related arrhythmogenic cardiomyopathy",
+   "modality": "gene therapy",
+   "target": "Plakophilin-2 (PKP2) gene replacement",
+   "mechanism": "One-time intravenous AAVrh10 vector delivers a working PKP2 gene to heart cells to restore desmosome function and reduce arrhythmia.",
+   "stage": "Phase 2",
+   "stageDetail": "HEROIC-PKP2 Phase 1/2 (NCT06109181) is fully enrolled with 10 dosed (data cutoff 2026-10-15; 9 have 12 months or more); interim data reported 2026-11-16; pivotal design agreement with FDA guided 1H 2027 and pivotal start 2H 2027.",
+   "designations": "FDA RMAT (August 2026, per S-3 and Q2 release)",
+   "rights": "Wholly owned worldwide (Q3 deck: Lexeo retains global rights across programs). Licensor royalty and milestone terms in the 10-Q are not attributed to a program.",
+   "econType": "owned",
+   "netMarginPct": 38,
+   "econNote": "Same 38% as LX2006: gene therapy guide 35-50, midpoint about 43, less about 5 points of blended licensor royalties (program attribution unverified). Applied to worldwide end-market sales before tax.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Company cites about 60,000 US patients and a $4-6B total market. I assume about 25% (15,000) are mid-spectrum patients with ICD and NSVT, 8-10% treated over 5 years (about 250 a year) at $2.5M net, about $625M, plus about $75M ex-US. Not double counted with LX2006. Consensus peak not found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2042.5,
+   "loeBasis": "12-year biologic exclusivity from assumed approval around mid-2030 (pivotal start 2H 2027, 12-month primary endpoint, BLA about 2029-2030).",
+   "remainingDevCostUSDm": 180,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 10,
+   "posRationale": "Cardiovascular Phase 1 to approval is about 5%, doubled to about 10 for rare disease. Raised to 20 (Phase 2 with human proof of concept runs 20-35) for RMAT, FDA openness to guideline NSVT as a surrogate and an 80% mean NSVT reduction in 7 high-dose patients; held at the bottom of the range because n=10, open-label, NSVT counts vary night to night, the control arm and statistics are undecided and one serious Grade 3 event occurred. Next event is FDA agreement on the pivotal design (70).",
+   "keyTrial": "HEROIC-PKP2 (NCT06109181), Phase 1/2, n=10 dosed (3 at 2x10^13 vg/kg, 7 at 6x10^13 vg/kg), open-label single ascending dose, 52 weeks plus 4-year follow-up; no concurrent control (natural history SNAPSHOT n=15 used for comparison). The registered primary endpoint is safety; NSVT is exploratory.",
+   "efficacy": "High-dose (n=7): mean per-patient NSVT reduction of 80% and PVC reduction of 44% at the latest visit; NSVT improved in 6 of 7; 5 of 6 evaluable patients had under 1 NSVT per day at 12 months (83%) and all 7 were below the threshold at the latest visit; mean NSVT episodes per week fell from about 13 at baseline to about 6 at 12 months. Natural history: NSVT up 53% at 12 months and the share above threshold rose from 27% to 47%. 5 of 7 reported symptom improvement.",
+   "safety": "Generally well tolerated in all 10; no discontinuations and no clinically significant complement activation; liver enzyme elevations in high-dose cohorts managed per protocol without hospitalization; one Grade 3 serious ventricular tachycardia event 3 months after dosing (treated with drugs, discharged, called consistent with natural course by the company).",
+   "evidenceGaps": "n=10, open-label, no concurrent control; the 80% figure is a mean of individual percentage changes, while mean weekly NSVT counts fell about 55-60% at 12 months; surrogate not tied to outcomes; pivotal design, statistics, control arm and confirmatory plan not agreed; only two dose levels.",
+   "nextCatalyst": "FDA agreement on pivotal design, statistical analysis plan and confirmatory strategy, 1H 2027 (best estimate 2027-03-31).",
+   "competition": "No approved disease-modifying therapy; standard care is beta blockers, flecainide, ablation and ICD. Tenaya's TN-401 (AAV9 PKP2) received RMAT on 2026-09-14, plans a pivotal-trial update in Q4 2026 and has $66.8M of cash guided into Q4 2027. Rocket's RP-A601 is in Phase 1 enrollment and Rocket holds $279M of cash.",
+   "categoryName": "PKP2 arrhythmogenic cardiomyopathy gene therapy",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "LX2020 (Lexeo), TN-401 (Tenaya Therapeutics), RP-A601 (Rocket Pharmaceuticals), flecainide and beta blockers (generic standard of care)",
+   "risks": [
+    "FDA does not accept NSVT as the surrogate or rejects the control design",
+    "Open-label responses fade or are not reproduced in a controlled pivotal",
+    "Gene therapy safety (arrhythmia events, liver, complement) at larger scale",
+    "Pivotal cost of about $180M cannot be funded without large dilution"
+   ],
+   "sources": [
+    {
+     "name": "Lexeo: positive interim Phase I/II data and regulatory update for LX2020; Q3 2026 results (press release)",
+     "date": "2026.11.16",
+     "url": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-announces-positive-interim-phase-i-ii-data-and-wtmvqdglf6lx.html"
+    },
+    {
+     "name": "Lexeo Q3 2026 corporate presentation (8-K EX-99.3)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462015/lxeo-ex99_3.htm"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript (StockAnalysis)",
+     "date": "2026.11.16",
+     "url": "https://stockanalysis.com/stocks/lxeo/transcripts/729177-q3-2026-study-result/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06109181 HEROIC-PKP2",
+     "date": "2025.11.12",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06109181"
+    },
+    {
+     "name": "Tenaya news list (TN-401 RMAT, Q3 results)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/TNYA/"
+    },
+    {
+     "name": "Rocket news list (RP-A601 Phase 1, Q3 results)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/RCKT/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lexeo 10-Q for quarter ended 2026-09-30 (cover, balance sheet; XBRL R pages 18-24, 42, 52-62)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462020/lxeo-20260930.htm"
+  },
+  {
+   "name": "Lexeo Q3 2026 results and LX2020 interim data (press release)",
+   "date": "2026.11.16",
+   "url": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-announces-positive-interim-phase-i-ii-data-and-wtmvqdglf6lx.html"
+  },
+  {
+   "name": "Lexeo Q3 2026 corporate presentation (8-K EX-99.3)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462015/lxeo-ex99_3.htm"
+  },
+  {
+   "name": "Lexeo Q2 2026 results and operational highlights",
+   "date": "2026.08.12",
+   "url": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-reports-second-quarter-2026-financial-results-and-1n5wjkscdbmf.html"
+  },
+  {
+   "name": "Lexeo Mantle Therapeutics acquisition and collaborations",
+   "date": "2026.09.22",
+   "url": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-enters-into-agreement-to-acquire-mantle-28ozv4ahw8go.html"
+  },
+  {
+   "name": "Lexeo Form S-3 universal shelf, $300M",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526437001/d238747ds3.htm"
+  },
+  {
+   "name": "Lexeo EDGAR 8-K list",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1907108&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "name": "StockAnalysis analyst forecast page",
+   "date": "2026.11.17",
+   "url": "https://stockanalysis.com/stocks/lxeo/forecast/"
+  },
+  {
+   "name": "StockAnalysis statistics page (short interest, EV)",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/lxeo/statistics/"
+  },
+  {
+   "name": "Finviz quote page (share count, 52-week range, analyst count)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=LXEO"
+  }
+ ],
+ "researchNotes": "MODEL CHECK. I scaled the draft read-out rather than rerunning the model. Changes: LX2006 peak 650 to 550, margin 40 to 38, launch 2029.0 to 2029.25; LX2020 margin 40 to 38 and approval probability 15 to 20. That gives LX2006 value if approved of about $555M and rNPV about $195M, and LX2020 about $520M and rNPV about $47M. Pipeline about $240M plus cash $219.1M, no debt, no other assets is about $460M, or about $4.8 per diluted share (95.5M) versus $3.90 (+24%), inside the 50% band, so inputs stay. The model does not charge unallocated G&A (about $24M a year from 9M 2026 G&A of $21.5M), Mantle and other early-program spending or the contingent Mantle payments; these would erase most of the 24% gap.\n\nGAP TO ANALYSTS. The $25.11 mean (range $9-$42) implies about $2.4B of equity value. That needs LX2006 peak well above $1B, about 70% approval odds and a LX2020 line worth $0.5B or more. I could not verify consensus peak sales (StockAnalysis revenue forecasts are Pro-only). The seed first-pass $17.16 per share used 65% margin, 55% success and $1.2B peak, all above the standards applied here.\n\nCORRECTIONS TO THE DRAFT. (1) The 18% LVMI figure is the abnormal-baseline subgroup of 6, not 'overall' patients; 28% is the 3 mid- and high-dose patients of that subgroup. (2) The p=0.008 belongs to the 16-vs-44 mFARS slope comparison, not the 11-patient 24-month analysis. (3) ATM capacity: the 10-Q gives a $75M Leerink program with $39.6M gross sold, so about $35.4M remains if that is cumulative (the 10-Q does not state remaining capacity); the draft's $37M used net proceeds. (4) Mantle consideration: the 10-Q shows $7.5M initial consideration plus up to $30.6M of potential milestones ($10M cash, $2M stock, $18.6M linked to Neurogenetics Consulting LLC, plus other items), versus $21.3M in the press release; the 10-Q is more credible. (5) The draft's $8.6M HIM LLC rent, 'Type B meeting', Weill Cornell-only royalty and 'FDA-endorsed' wording were not supported by anything opened and were removed or softened. (6) The 'down 61% over 12 months' claim was wrong: $3.90 is 51% below the $8.00 Oct 2025 offering price, 65% below the $10.99 52-week high and 53% above the $2.55 low. (7) Diluted shares 95.6M to 95.5M after an option re-estimate. (8) Launch, LOE and catalyst dates made consistent with a BLA in 1H 2028 and 8 months of priority review.\n\nCONFLICTS AND UNVERIFIED. Analyst count: StockAnalysis 9 analysts at $25.11, Finviz 11 at $26.12; I use StockAnalysis (dated). The CLARITY-FA natural history study had 26 participants enrolled per the Nov 16 call, which is a different study from SUNRISE-FA 2; no SUNRISE-FA 2 enrollment count after the first patient (Aug 2026 release) was found, so the topline date is at risk. Going-concern text, ATM remaining capacity, and the 10-Q liquidity section were not read (the fetched filing text stopped at the equity statement); cash of $219M, working capital of about $181M and runway into 2028 make a going-concern warning unlikely but unconfirmed. The 10-Q cover date (Nov 12) is later than the subsequent-events date (Nov 10); I did not resolve this. Designations other than the CMC pilot are unverified. Which licensor royalties (Adverum, Cornell, UCSD) apply to LX2006 versus LX2020 is not stated; milestone exposure includes up to $49M Adverum commercialization, up to $17.5M Adverum development and regulatory, and up to $100M under a third Cornell license. Pivotal dose versus Phase 1/2 cohort doses unverified. Skyclarys sales and label, and vatiquinone status, were not checked. A search snippet from Trefis (not opened) attributes the late-2025 to Feb 2026 decline to doubts about LX2020 interim data and says an analyst cut LX2020 approval odds from 25% to 15%; treat as unverified. Raymond James ($42) and Cantor ($37) target raises are not opened.\n\nLEFT OUT. LX3010 (oral HDAC inhibitor plus NRF2 activator; about 6-point mFARS gain at 16 weeks and 9-fold frataxin in muscle in 11 patients, company-reported); LX3030, LX3050, LX3070 (preclinical, Mantle); option and access deals (Vivet VTX-PID, Apertura TfR1 CapX, Weill Cornell intracisternal dosing); LX2021 (desmoplakin) and LX2022 (TNNI3 HCM), preclinical with IND-enabling work and no IND date. No Lexeo events are guided for Q4 2026 or December 2026 (the Nov 16 call named none), so none are listed.",
+ "valueCase": {
+  "whyCheap": "The market values the pipeline at about $104M of enterprise value because both assets rest on small open-label datasets (n=17 and n=10) and the pivotal LX2006 study has 26 patients, so one result decides the equity. The stock is 51% below the $8.00 Oct 2025 offering and 65% below its 52-week high, with a $300M shelf, 7.5M ATM shares sold in 2026 at an average $5.26 and a runway that ends in 2028 before launch all signalling dilution; short interest is 21.5% of shares. No filing explains the slide, and the 13.5% drop on 2026-09-23 followed the Mantle announcement, which suggests the market dislikes spending on early programs.",
+  "marketFears": [
+   "SUNRISE-FA 2 (13 vs 13 patients, open-label) misses the 15% LVMI bar or FDA rejects LVMI as an accelerated-approval surrogate",
+   "Large equity raise at or near today's price in late 2027 or early 2028 to fund the BLA, launch and LX2020 pivotal study",
+   "Slow SUNRISE-FA 2 enrollment (one patient as of August 2026) delays topline and the BLA past guidance",
+   "Mantle and other early Friedreich ataxia programs diverting cash from the two lead assets"
+  ],
+  "closesGap": [
+   {
+    "event": "LX2020 pivotal design, statistical analysis plan and confirmatory strategy agreed with FDA",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "FY2026 results: runway and SUNRISE-FA 2 enrollment status",
+    "date": "2027-03-30"
+   },
+   {
+    "event": "SUNRISE-FA 2 topline LVMI data for LX2006",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "LX2020 pivotal study initiation",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Post-topline equity financing: price and size set the dilution",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "LX2006 BLA submission under accelerated approval",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "Positive topline followed by a raise of $150M or more at a modest price, since cash covers only into 2028 and launch costs come after",
+   "FDA requires a larger or longer confirmatory trial for full approval, delaying launch beyond 2029 and cutting value about 11% per year of delay",
+   "LX2020 pivotal costs ($180M), Mantle programs, up to $30.6M of Mantle milestones and unallocated G&A of about $24M a year consume the cash the model counts as value",
+   "A one-time therapy treats the prevalent pool within a few years, so sustained sales fall below the modelled peak"
+  ],
+  "financing": "Cash of $219.1M against an average burn of about $22.5M a quarter over 9M 2026 (rising to $30M or more as pivotal studies and BLA work ramp) gives about 7 to 9 quarters, consistent with 'into 2028'. A raise is likely after the 2H 2027 topline; $150M at $3.90 would add 38M shares (40% of the diluted count), at $8 about 19M (20%). Remaining ATM capacity is about $35M of $75M by inference; the $300M shelf was filed 2026-10-29.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "On my inputs (LX2006 peak $550M at 45% approval odds, LX2020 at 20%) model equity value is about $460M, or $4.8 per diluted share, versus $3.90. That 24% gap is only about half of one year of operating expenses ($162M, or $1.69 per diluted share), and it disappears once unallocated G&A and early-program spending are charged, so there is no clear discount; analyst targets of $9-$42 need a peak and odds well above the evidence."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "LX2006",
+  "reason": "LX2006 (one-time AAVrh10 frataxin gene therapy for Friedreich ataxia cardiomyopathy) has only uncontrolled proof so far, Phase 1/2 in 17 patients with LVMI down 18% in 6 and 28% in 3, and its registrational Phase 2 SUNRISE-FA 2 (13 treated vs 13 untreated, open-label, topline 2H 2027) is small and unread, with 45% approval odds, about $550M peak sales and an unconfirmed LVMI accelerated-approval surrogate; the second leg LX2020 is a 10-patient open-label Phase 1/2 with no control arm and 20% approval odds. Lexeo owns both worldwide and keeps about 38% of sales, but the 2041 exclusivity date is only an assumption (12-year biologic exclusivity from an assumed early-2029 approval, with orphan exclusivity ending sooner), and Larimar's nomlabofusp (approval targeted mid-2027) and Biogen's approved Skyclarys are ahead in Friedreich ataxia.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "SUNRISE-FA 2 (open-label, n=26) shows less than the 15% LVMI reduction it is powered for, or FDA does not accept LVMI as an accelerated-approval surrogate and asks for a larger or longer confirmatory trial, delaying launch past 2029",
+   "Friedreich ataxia competitors take the patient pool first: Larimar's nomlabofusp (BLA completed 2026-11-09, approval targeted mid-2027, launch Q3 2027), Biogen's approved Skyclarys, and Solid Biosciences' SGT-212 gene therapy, with Design Therapeutics' DT-216P2 also advancing",
+   "Cash of $219M lasts only into 2028, before launch, so a large dilutive raise is likely after topline, and a one-time therapy depletes the prevalent patient pool, keeping sustained sales below the $550M modeled peak"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 45,
+  "annualBasis": "G&A is about $28M a year (9M 2026 G&A $21.5M x 12/9 = $28.7M; the record's research note says about $24M, which does not reconcile with its own $21.5M for nine months), plus about $17M a year of research on no modelled drug (Mantle LX3010/LX3030/LX3050/LX3070, preclinical LX2021/LX2022, early-2027 prioritization to a clinic start). The record gives no R&D split, so the research part is an assumption. No pre-launch selling cost yet (LX2006 launch 2029.25). Cross-check: $90.7M modelled development plus $45M is $136M a year, a little above the record's $98-125M a year burn implied by 7-9 quarters of cash, so $45M is not too low.",
+  "untilYear": 2031.25,
+  "untilBasis": "LX2006 modelled launch 2029.25 plus two years: no sales or partner payments today, LX2020 pivotal spend runs to 2031, and the 'into 2028' runway guidance leaves no self-funding before launch.",
+  "raiseUSDm": 280,
+  "raiseBasis": "Need from 30 Sep 2026 to 2031.25: LX2006 development $110M + LX2020 development $180M + $45M x 4.5 years = $202M + about $10M cash Mantle milestones = about $502M; the launch build and early LX2006 sales (contingent on approval and not in the record) are treated as netting to about zero; less cash $219M gives about $283M, so $280M (about 72M shares at $3.90, 75% of the diluted count; up to $37M of warrant proceeds at $2.82 and interest income not counted). That fits cash lasting only to about Q2-Q4 2028 (guidance 'into 2028', 7-9 quarters) and a raise after the 2H 2027 topline; no debt falls due.",
+  "_checkNote": "The $45M a year and 2031.25 hold up, but the G&A figure was annualized wrong ($21.5M for 9 months is $28.7M, not $24M), so I moved the split to $28M G&A plus $17M research. I rebuilt the raise from 30 Sep cash over 4.5 years with launch cost and early sales netting to zero, which gives about $283M against the colleague's $270M, so I set it at $280M."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "lx2006-friedreich-ataxia-cardiomyopathy",
+  "drug": "LX2006",
+  "indication": "Friedreich ataxia cardiomyopathy",
+  "evidence": "There is no controlled result yet: the only data are open-label Phase 1/2 (n=17 dosed), where LVMI fell 18% at 6 months in the 6 abnormal-baseline patients and 28% in the 3 mid/high-dose patients, and the randomized registrational SUNRISE-FA 2 (13 treated vs 13 untreated, open-label with blinded MRI, primary endpoint % change in LVMI at week 26, powered for a 15% effect) started in June 2026 with one patient enrolled as of August.",
+  "vsStandard": "Skyclarys (omaveloxolone, oral, age 16 and up) is the approved standard but has no cardiac-specific claim, so LX2006 has no approved cardiac comparator; the 18% and 28% LVMI falls compare with the 15% power bar and a 10% clinical benchmark, but rest on 6 and 3 patients, and Larimar's nomlabofusp BLA (completed 2026-11-09, launch guided Q3 2027) would reach the market first.",
+  "mechanism": "Not validated in this disease: no approved frataxin gene therapy exists, and the record cites neither an approved drug nor human genetics proving that raising frataxin reverses the cardiomyopathy (LVMI as a surrogate for survival is unproven); the mechanism is biologically plausible (FXN loss causes the mitochondrial deficit).",
+  "path": "Registrational design was shaped by FDA feedback (FDA recommended dropping the cardiac frataxin co-primary and confirmed no extra nonclinical bridging studies; selected for the FDA CMC pilot), and the BLA is guided for 1H 2028 under accelerated approval, but the record says FDA acceptance of LVMI as an accelerated-approval endpoint is not confirmed in any source and the confirmatory strategy for full approval is not agreed; Breakthrough, RMAT, Orphan and other designations are company-listed but unverified.",
+  "risk": "SUNRISE-FA 2 (only 13 vs 13, open-label) misses the 15% LVMI bar or shows a smaller effect than the 3-patient subgroup, or FDA declines LVMI as an accelerated-approval surrogate.",
+  "provesIt": {
+   "event": "SUNRISE-FA 2 topline LVMI data (LX2006 vs untreated control at week 26), which would raise the grade toward 'Strong signal' if it clears 15%",
+   "date": "2027-09-30"
+  },
+  "_checkNote": "Early signal is already the right grade and none of the numbers needed correcting. No controlled efficacy result exists: the 18% and 28% LVMI falls come from open-label Phase 1/2 subgroups of 6 and 3. SUNRISE-FA 2 has one enrolled patient as of August 2026. The mechanism is not shown to reverse the cardiomyopathy, and FDA has not confirmed that LVMI can support accelerated approval. Each figure in the text checks against the record."
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "id": "neuroblastoma",
+ "drugToBeat": {
+  "drug": "dinutuximab (Unituxin)",
+  "company": "United Therapeutics Corporation",
+  "why": "It is the only anti-GD2 antibody with a randomized survival benefit in first-line post-consolidation therapy (ANBL0032, label EFS HR 0.57, OS HR 0.58; trial stopped early for efficacy) and is the backbone of current COG protocols."
+ },
+ "incumbentFlaw": "Boxed warning for serious infusion reactions and neurotoxicity; grade 3-4 pain 51%, grade 3-4 infusion reactions 25 to 26% and 19% stopped therapy for adverse reactions. Each cycle is 4 consecutive days of 10 to 20 hour IV infusions for up to 5 cycles with IL-2 and GM-CSF, and 5-year EFS in the long-term follow-up was only 56.6% (OS 73.2%), so more than 4 in 10 treated patients had an event within 5 years.",
+ "scores": [
+  {
+   "drug": "dinutuximab",
+   "company": "United Therapeutics",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "Randomized Phase 3 ANBL0032 (n=226, stopped early): 2-year EFS 66% vs 46%, 5-year EFS 56.6% vs 46.1% (P=0.042); grade 3-4 pain 51%, 19% discontinued for adverse reactions."
+  },
+  {
+   "drug": "naxitamab",
+   "company": "SERB Pharmaceuticals (private)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "Single-arm relapsed bone/marrow disease: ORR 45% (n=22) and 34% (n=38); boxed warning, grade 3-4 infusion reactions 32 to 68%; infusions on days 1, 3 and 5 only."
+  },
+  {
+   "drug": "dinutuximab beta",
+   "company": "Recordati",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "HR-NBL1 R2 (n=406): 3-year EFS 56% alone vs 60% with IL-2 (P=0.76), no no-antibody arm; grade 3-4 hypersensitivity 10%; EU only."
+  },
+  {
+   "drug": "eflornithine",
+   "company": "US WorldMeds (private)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 2,
+   "note": "Oral maintenance after antibody; EFS HR 0.48 vs external ANBL0032 controls (n=105 single-arm); an add-on to dinutuximab, not a substitute."
+  },
+  {
+   "drug": "GD2-CART01",
+   "company": "Bambino Gesu Children's Hospital (academic)",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "Phase 1/2 single-center, n=27 in NEJM: ORR 63%, CRS 74% (mostly mild), 3-year EFS 36% at the recommended dose; not commercial."
+  },
+  {
+   "drug": "lorlatinib",
+   "company": "Pfizer",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 1,
+   "note": "Phase 1 single-agent ORR 30% in ALK-driven disease; hypertriglyceridemia 90%; Phase 3 ANBL1531 (n=750) adds lorlatinib to chemotherapy in ALK-altered disease, reads out about Sep 2030."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "COG ANBL1221, NCT01767194",
+   "comparison": "Irinotecan-temozolomide plus dinutuximab versus plus temsirolimus, relapsed or refractory neuroblastoma",
+   "status": "Completed, randomized Phase 2 selection design (73 enrolled in registry; 35 randomized in the published report)",
+   "readout": "Published 2017 (Lancet Oncol); registry primary completion 2018-06-30",
+   "result": "Objective response after 6 cycles 9/17 (53%) with dinutuximab versus 1/18 (6%) with temsirolimus; grade 3+ pain 44% on the dinutuximab arm. Compares dinutuximab with a non-antibody drug, not with another anti-GD2 antibody; both arms are labelled experimental in the registry.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28549783/"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "UTHR",
+   "assetId": "unituxin-neuroblastoma",
+   "drug": "dinutuximab (Unituxin)",
+   "status": "Leading candidate",
+   "evidenceGrade": "No comparative data",
+   "edge": "Only anti-GD2 antibody with a randomized first-line survival benefit versus isotretinoin alone: 2-year EFS 66% vs 46% (label EFS HR 0.57, 0.37 to 0.89; OS HR 0.58, 0.37 to 0.91), but the trial stopped early after 61% of expected events so 2-year figures are likely overstated; long-term follow-up gave 5-year EFS 56.6% vs 46.1% (P=0.042) and OS 73.2% vs 56.6% (P=0.045). It is the backbone that naxitamab, eflornithine and lorlatinib are being added to rather than replacing.",
+   "against": "No registered randomized trial pits it against another GD2 antibody or CAR-T. Its main rivals are naxitamab (single-arm relapsed ORR 45%) and dinutuximab beta (3-year EFS 56 to 60%, different trial, no no-antibody arm); an unanchored matching-adjusted comparison favours dinutuximab beta over naxitamab in relapse, and none ranks either against dinutuximab. The call rests on incumbency and one randomized control, not on a head-to-head win, and no challenger has been tested against it.",
+   "proofEvent": "No registered head-to-head trial would prove or disprove it. NCT06172296 (Phase 3, n=478) tests moving dinutuximab into induction, which extends its role but is not a comparison with another antibody.",
+   "proofDate": "",
+   "proofDateLabel": "No dated proof event; no head-to-head registered",
+   "whatWouldDisprove": "A randomized first-line trial in which naxitamab, dinutuximab beta or a CAR-T beats or replaces dinutuximab on EFS; none is registered. A US biosimilar after exclusivity ends in Mar 2027 would hit price, not the class ranking."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "naxitamab (Danyelza)",
+   "company": "SERB Pharmaceuticals (private)",
+   "why": "Humanized anti-GD2 with ORR 45% (36% CR) in relapsed bone/marrow disease and a shorter schedule (days 1, 3, 5), but single-arm, n=22 to 38, same boxed warning, no randomized data and an unanchored MAIC (PMID 40940820) that favours dinutuximab beta on PFS (HR 0.47) and ORR (60.1% vs 43.3%); confirmatory Study 201 due by Mar 2027."
+  },
+  {
+   "drug": "dinutuximab beta (Qarziba)",
+   "company": "Recordati",
+   "why": "The European anti-GD2 standard with the largest randomized programme (HR-NBL1, n=3,569 registered) and evidence IL-2 can be dropped (3-year EFS 56% vs 60%), but not filed in the US and never tested head-to-head against dinutuximab or naxitamab; its only comparison with naxitamab is an unanchored MAIC."
+  },
+  {
+   "drug": "GD2-CART01",
+   "company": "Bambino Gesu Children's Hospital (academic)",
+   "why": "Highest reported relapse response rate (ORR 63%, n=27) with a single infusion, but single-center Phase 1/2 with 3-year EFS 36% and no commercial sponsor or filing; primary completion Dec 2026."
+  },
+  {
+   "drug": "eflornithine (Iwilfin)",
+   "company": "US WorldMeds (private)",
+   "why": "Oral maintenance with EFS HR 0.48 and OS HR 0.32 versus external controls, but it follows antibody therapy and a Phase 2 relapsed trial (NCT03794349) showed no gain when added to dinutuximab chemotherapy (response 57.4% with vs 63.6% without)."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov API: dinutuximab neuroblastoma studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=dinutuximab&query.cond=neuroblastoma&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov API: naxitamab studies (23 listed, none randomized against another antibody)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=naxitamab&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov API: eflornithine neuroblastoma studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=eflornithine&query.cond=neuroblastoma&pageSize=20",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT01767194 (ANBL1221)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT01767194",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT01704716 (HR-NBL1)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=NCT01704716",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT03794349 (eflornithine plus dinutuximab chemotherapy, results)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03794349",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT02559778 (PEDS-PLAN)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT02559778",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT06172296 (dinutuximab in induction)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06172296",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT03126916 (ANBL1531)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03126916",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT03373097 (GD2-CART01)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03373097",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "Mody et al., Lancet Oncol 2017: ANBL1221, PMID 28549783",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28549783/",
+   "date": "2017-06-01"
+  },
+  {
+   "name": "Ladenstein et al., Lancet Oncol 2018: HR-NBL1 R2, PMID 30442501",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30442501/",
+   "date": "2018-12-01"
+  },
+  {
+   "name": "Yu et al., NEJM 2010: ANBL0032, PMID 20879881",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20879881/",
+   "date": "2010-09-30"
+  },
+  {
+   "name": "Yu et al., Clin Cancer Res 2021: ANBL0032 long-term follow-up, PMID 33504555",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33504555/",
+   "date": "2021-04-15"
+  },
+  {
+   "name": "Cancers 2025: dinutuximab beta versus naxitamab, matching-adjusted indirect comparison, PMID 40940820",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40940820/",
+   "date": "2025"
+  },
+  {
+   "name": "Frontiers in Oncology 2026: adjusted indirect comparison of dinutuximab beta cohorts, PMID 42908775",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42908775/",
+   "date": "2026"
+  },
+  {
+   "name": "Lode et al., Biomedicines 2026: IL-2-free dinutuximab beta with or without retinoic acid, PMID 42940006",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42940006/",
+   "date": "2026"
+  },
+  {
+   "name": "Wieczorek et al., Frontiers in Oncology 2026: GM-CSF contribution to anti-GD2 therapy, systematic review, PMID 42760926",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42760926/",
+   "date": "2026-09-04"
+  },
+  {
+   "name": "DailyMed: Unituxin label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d66bdf0d-9d65-45de-ae5b-a58617c27492",
+   "date": "2026-07-08"
+  }
+ ],
+ "notes": "Rating downgraded from Best in class (proven) to Leading candidate: dinutuximab has not beaten a rival in a randomized head-to-head, and no challenger has been tested against it, so it is the established standard by incumbency and a randomized no-antibody control, not a proven winner. Head-to-head: the only randomized active-versus-active trial found is ANBL1221 (NCT01767194; dinutuximab beat temsirolimus, a non-antibody). No registered trial compares two anti-GD2 antibodies or an antibody with CAR-T. Trials removed from the head-to-head list because they are add-on or timing designs on the same antibody, not drug-versus-drug: HR-NBL1 R2 (NCT01704716, ch14.18/CHO with vs without IL-2, 3-year EFS 60% vs 56%, P=0.76; R4 continuous versus short infusion exists in the registry, result unverified), NCT03794349 (eflornithine added to dinutuximab chemotherapy, Phase 2, n=94, response 63.6% without vs 57.4% with, 1-year PFS 66.9% vs 56.0%, registry data), PEDS-PLAN NCT02559778 (with vs without DFMO, n=500, primary completion Sep 2030), NCT06172296 (dinutuximab added to induction cycles 2 to 5, standard arm already gives it later, n=478, Dec 2029) and ANBL1531 NCT03126916 (lorlatinib arm E versus chemotherapy backbone, n=750, Sep 2030). Indirect evidence: no network meta-analysis found; PubMed returned only unanchored comparisons: a matching-adjusted comparison of dinutuximab beta versus naxitamab in relapsed bone/marrow disease (PMID 40940820, PFS HR 0.47, ORR 60.1% vs 43.3%, naxitamab data from Studies 201 and 230; sponsor not checked) and dinutuximab beta historical-control and cohort comparisons (PMIDs 41658575, 42908775, 42940006). A 2026 review (PMID 42760926) found no study isolating GM-CSF's contribution. Cross-trial caveats: ANBL0032 (first-line, post-transplant, stopped early so 2-year figures are likely overstated) cannot be ranked against HR-NBL1 (Europe, 3-year EFS, no no-antibody arm) or naxitamab's relapsed single-arm ORR. The ANBL1221 registry record does not carry the ANBL1221 label; the link rests on the PMID 28549783 title. Dinutuximab's exclusivity position (nominal end Mar 2027, no biosimilar filing found) is third-party and unverified. Only dinutuximab is tracked; other scores are analyst judgement from the class record.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "dinutuximab (Unituxin)",
+   "was": "Best in class (proven)",
+   "now": "Leading candidate",
+   "reason": "It never beat a rival in a randomized head-to-head and no challenger has been tested against it; its randomized control was isotretinoin alone. The 'established standard challengers tried and failed to beat' limb is not met, and there is no dated proof event that tests it against another antibody."
+  },
+  {
+   "drug": "dinutuximab (Unituxin)",
+   "was": "proofDate 2029-12-31 (NCT06172296)",
+   "now": "empty; no dated proof event",
+   "reason": "NCT06172296 tests dinutuximab timing (its standard arm already gives dinutuximab later), not a comparison with a rival, so it cannot prove or disprove the class claim."
+  },
+  {
+   "drug": "dinutuximab (Unituxin)",
+   "was": "Edge quoted 2-year EFS 66% vs 46% without caveat",
+   "now": "Adds that ANBL0032 stopped early (61% of events) and 5-year EFS was 56.6% vs 46.1% (P=0.042), OS 73.2% vs 56.6% (P=0.045)",
+   "reason": "Verified against PMID 20879881 and PMID 33504555; 2-year figures are likely overstated."
+  },
+  {
+   "drug": "incumbent flaw / score note",
+   "was": "2-year EFS only 66%, about a third had an event within 2 years",
+   "now": "5-year EFS 56.6%, more than 4 in 10 had an event within 5 years; infusion reactions 25 to 26%",
+   "reason": "Long-term follow-up and label text give a more accurate picture; label gives 26% in text and 25% in table."
+  },
+  {
+   "drug": "ANBL1221 head-to-head",
+   "was": "registry id not confirmed; 'Published 2017'",
+   "now": "NCT01767194, Phase 2, 73 enrolled in registry, 35 randomized in publication, both arms labelled experimental; primary completion 2018-06-30",
+   "reason": "Registry id and design confirmed on ClinicalTrials.gov and PMID 28549783; 9/17 vs 1/18 responses verified."
+  },
+  {
+   "drug": "headToHead list",
+   "was": "5 rows: ANBL1221, HR-NBL1 R2, NCT03794349, PEDS-PLAN NCT02559778, NCT06172296",
+   "now": "1 row: ANBL1221 only",
+   "reason": "The other four are add-on or timing comparisons of the same antibody (IL-2, eflornithine, dinutuximab in induction), not two active drugs compared directly; their details are kept in notes. ANBL1221 also compares against a non-antibody, not a rival GD2 antibody."
+  },
+  {
+   "drug": "notes / indirect evidence",
+   "was": "No network meta-analysis; only unanchored comparisons of dinutuximab beta cohorts",
+   "now": "Also lists the unanchored MAIC of dinutuximab beta versus naxitamab (PMID 40940820: PFS HR 0.47, ORR 60.1% vs 43.3%)",
+   "reason": "PubMed search found it; it is the only published indirect comparison between two anti-GD2 antibodies and was missing. It is not a network meta-analysis and does not involve dinutuximab."
+  },
+  {
+   "drug": "naxitamab and dinutuximab beta (otherContenders)",
+   "was": "No mention of indirect comparison",
+   "now": "Notes the MAIC favouring dinutuximab beta over naxitamab in relapse, and the eflornithine add-on trial numbers (57.4% vs 63.6% response)",
+   "reason": "Evidence base for the contender claims; all unanchored and not randomized."
+  },
+  {
+   "drug": "sources",
+   "was": "12 sources",
+   "now": "19 sources, adding PMID 33504555, PMID 40940820, PMID 42940006, NCT01767194, NCT01704716, NCT06172296 and NCT03126916",
+   "reason": "Supports the corrected figures and trial ids."
+  }
+ ]
+}

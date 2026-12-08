@@ -1,0 +1,581 @@
+{
+ "id": "epilepsy-focal-generalized",
+ "name": "Focal and generalized epilepsy: adjunctive antiseizure drugs",
+ "area": "Neurology",
+ "definition": "Adults with focal onset seizures, and with primary generalized tonic-clonic (PGTC) seizures, whose seizures continue despite one or more antiseizure medicines and who need an add-on drug. The class is the branded adjunctive antiseizure drugs and the late-stage pipeline.",
+ "epidemiology": "About 3.5 million people in the US have epilepsy (figure cited by Praxis, Nov 2026, not checked against a primary source) and about 50 million worldwide (WHO figure, unverified). Roughly 60% of adults have focal-onset seizures and about one third do not reach seizure freedom on drugs (both unverified); PGTC seizures affect a smaller group, and no US count of diagnosed and treated adjunctive patients was found.",
+ "standardOfCare": "Most patients start on generic drugs: levetiracetam, lamotrigine, carbamazepine or oxcarbazepine for focal seizures, and valproate, lamotrigine or levetiracetam for generalized seizures. Patients who keep seizing add a second or third drug; branded add-ons include cenobamate (Xcopri, the efficacy benchmark but with a 10-week titration to the 200 mg maintenance dose), brivaracetam, lacosamide and perampanel, and the last two are labeled for PGTC seizures. Lacosamide and perampanel face generics (US lacosamide since 2022, perampanel tablets since mid-2025), Briviact lost US exclusivity in Feb 2026, and cenobamate's US label still covers partial-onset seizures only.",
+ "standardOfCareShort": "Generic levetiracetam, lamotrigine; add-on Xcopri, Briviact, Vimpat",
+ "marketSize": "Among branded add-ons, Briviact sold EUR 758M worldwide in 2025 (about $0.86B at roughly 1.13 USD per EUR), Xcopri sold $443M in 2025 (US; 2026 guidance $550M to $580M; $441M in the first nine months of 2026), and Fycompa sold $113M in 2025 (down 61% in Q1 2026 to $13.8M after generics). These three total about $1.4B for 2025; UCB does not report Vimpat separately.",
+ "unmetNeed": "About one third of patients do not control seizures with current drugs, and drugs that work in refractory patients, such as cenobamate, need slow titration and cause sedation and dizziness. Neurologists want a once-daily, no-titration add-on with cenobamate-level efficacy and a drug that treats both focal and generalized seizures.",
+ "drugs": [
+  {
+   "drug": "azetukalner",
+   "brand": "",
+   "company": "Xenon Pharmaceuticals",
+   "ticker": "XENE",
+   "tracked": true,
+   "trackedTicker": "XENE",
+   "mechanism": "Opens Kv7.2/7.3 (KCNQ2/3) potassium channels, which hyperpolarizes neurons and reduces seizure-prone excitability.",
+   "modality": "Small molecule",
+   "status": "Filed",
+   "statusDetail": "NDA for focal onset seizures announced 17 Sep 2026; FDA acceptance and PDUFA date not announced as of 25 Nov 2026 (74-day letter due about 30 Nov 2026); decision estimated mid-Sep 2027. PGTC seizures: Phase 3 X-ACKT, topline estimated mid-2027 (registry primary completion Apr 2027).",
+   "dosing": "Oral, 15 mg or 25 mg once daily with food, no titration.",
+   "keyTrial": "X-TOLE2: Phase 3, n=380 randomized (25 mg n=124, 15 mg n=125, placebo n=125; 374 analyzed), adults with focal seizures and a median of 5 prior drugs, 12 weeks, versus placebo. Supported by X-TOLE Phase 2b (n=325; 10, 20, 25 mg; 8 weeks).",
+   "efficacy": "X-TOLE2 median monthly seizure reduction 53.2% (25 mg) and 34.5% (15 mg) versus 10.4% placebo (placebo-adjusted 42.7 points at 25 mg); 50% responder rate 54.8% and 37.6% versus 20.8%. X-TOLE (Phase 2b, JAMA Neurology 2023): 52.8% (25 mg), 46.4% (20 mg), 33.2% (10 mg) versus 18.2%.",
+   "safety": "X-TOLE2 dizziness 20.5% (both doses pooled) versus 3.2% placebo, with somnolence 8.8% versus 7.2%; discontinuation for adverse events 14.5% (25 mg), 4.8% (15 mg), 3.2% (placebo); serious events 5.6%, 3.2%, 2.4%. The company record reports memory impairment in 10.9% in the long-term extension (not seen in the releases opened, unverified); enrolment in the company's depression Phase 3 studies was paused in Sep 2026 after neuropsychiatric events (company says epilepsy studies are unaffected).",
+   "differentiation": "The only Kv7 opener with positive Phase 3 data and an NDA under review, and an add-on with cenobamate-range efficacy that starts at full dose without titration.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://www.stocktitan.net/news/XENE/xenon-announces-positive-topline-data-from-phase-3-x-tole2-study-of-tx73uh8b5hzx.html"
+  },
+  {
+   "drug": "vormatrigine",
+   "brand": "",
+   "company": "Praxis Precision Medicines",
+   "ticker": "PRAX",
+   "tracked": true,
+   "trackedTicker": "PRAX",
+   "mechanism": "Sodium channel modulator designed to block channels preferentially in hyperexcitable neurons.",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "POWER1 (Phase 2/3, n=255 per the company record) missed its primary endpoint on 1 Jun 2026; POWER2 (Phase 3, about 300 patients) restarted with design changes and has no readout guidance (estimated H2 2027 to Q1 2028). POWER3 monotherapy study to start in 2027.",
+   "dosing": "Oral, once daily (20 mg then 30 mg in POWER1; 20, 30 or 40 mg in POWER2).",
+   "keyTrial": "POWER2 (NCT07505004): Phase 3, about 300 adults on 1 to 3 antiseizure drugs, 20, 30 or 40 mg versus placebo for 12 weeks. POWER1 used 20 mg for 6 weeks then 30 mg for 6 weeks.",
+   "efficacy": "POWER1 missed the primary endpoint (percent change in monthly focal seizures); the 50% responder secondary endpoint was met and the effect was larger at 30 mg in the second half. The company gave no effect sizes or placebo response; earlier open-label RADIANT showed a 54% median reduction at 8 weeks (n=62, from the company record, unverified).",
+   "safety": "Described as generally well tolerated, with adverse-event discontinuations under 10% and about 90% of vormatrigine patients entering the open-label extension. Event-level rates were not disclosed.",
+   "differentiation": "Once-daily sodium channel agent with a short dose step-up and a possible generalized-epilepsy use, but no positive primary endpoint in a blinded trial yet.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-vormatrigine-program-3k6c2t22gthx.html"
+  },
+  {
+   "drug": "NBI-921355",
+   "brand": "",
+   "company": "Xenon Pharmaceuticals (partnered with Neurocrine Biosciences)",
+   "ticker": "XENE",
+   "tracked": true,
+   "trackedTicker": "XENE",
+   "mechanism": "Selectively inhibits NaV1.2 and NaV1.6 sodium channels to reduce neuronal hyperexcitability.",
+   "modality": "Small molecule",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1b run by Neurocrine is ongoing; data expected in 2027.",
+   "dosing": "Oral (frequency not disclosed).",
+   "keyTrial": "Phase 1b run by Neurocrine; design not disclosed and no ClinicalTrials.gov record found under this code.",
+   "efficacy": "No efficacy data disclosed.",
+   "safety": "No safety data disclosed.",
+   "differentiation": "Selective NaV1.2/1.6 inhibitor aimed at better tolerability than non-selective sodium channel drugs; Xenon holds only milestones and royalties.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://www.stocktitan.net/news/XENE/xenon-reports-q3-2026-financial-results-and-provides-business-cs0eq1khlk10.html"
+  },
+  {
+   "drug": "cenobamate",
+   "brand": "Xcopri",
+   "company": "SK Biopharmaceuticals (SK Life Science in the US)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Enhances inactivation of voltage-gated sodium channels (persistent current) and positively modulates GABA-A receptors.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved Nov 2019 for partial-onset seizures in adults (label revised Aug 2025). A PGTC supplemental NDA was announced 4 Nov 2026, with no FDA acceptance or action date given; decision likely about Sep 2027 (estimate).",
+   "dosing": "Oral, once daily; start 12.5 mg and raise every 2 weeks (25, 50, 100, 150 mg) to 200 mg from week 11; maximum 400 mg.",
+   "keyTrial": "Study NCT01866111 (Krauss, Lancet Neurology 2020): n=437, adults on 1 to 3 drugs, placebo versus 100, 200 or 400 mg, 6-week titration plus 12-week maintenance. A second label study tested 200 mg versus placebo.",
+   "efficacy": "Krauss 2020 median seizure reduction 55.0% (200 mg and 400 mg) versus 24.0% placebo; 50% responder rate 56% (200 mg) and 64% (400 mg) versus 25%. The label reports 55.6% versus 21.5% in the 200 mg study; PGTC Phase 3 (n=169, company release): 71.9% versus 39.6% reduction, p=0.003.",
+   "safety": "Label pooled rates at 200 mg and 400 mg versus placebo: somnolence 22% and 37% versus 11%, dizziness 22% and 33% versus 15%, diplopia 7% and 15% versus 2%. Discontinuation for adverse events 9% (200 mg) and 21% (400 mg) versus 4%; warnings for DRESS (drug rash with eosinophilia and systemic symptoms), QT shortening and liver injury, no boxed warning.",
+   "differentiation": "Efficacy benchmark in refractory focal seizures, with the highest seizure-free rate among add-ons (21% at 400 mg in the label dose-response study), at the price of slow titration.",
+   "annualSalesUSDm": 443,
+   "salesYear": "2025 (US; 2026 guidance $550M-$580M; $441M in nine months of 2026)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=565c2126-57ae-4e29-b443-723bbe7e2072"
+  },
+  {
+   "drug": "brivaracetam",
+   "brand": "Briviact",
+   "company": "UCB",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Binds synaptic vesicle protein 2A (SV2A) with higher affinity than levetiracetam.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved Feb 2016 for partial-onset seizures (age 1 month and up); UCB reports US exclusivity ended Feb 2026 and European exclusivity Aug 2026.",
+   "dosing": "Oral or intravenous, twice daily; start 50 mg twice daily, maintenance 25 to 100 mg twice daily; no titration needed.",
+   "keyTrial": "Three pivotal adjunctive placebo-controlled studies in adults with partial-onset seizures, doses of 50, 100 and 200 mg per day.",
+   "efficacy": "Reduction over placebo in seizure frequency: 25.2% (100 mg) and 25.7% (200 mg) in Study 3 (28-day frequency, significant); 9.5% and 17.0% in Study 1 and 16.9% at 50 mg in Study 2 (7-day frequency; significance as read from the label table, unverified).",
+   "safety": "Pooled adults: somnolence/sedation 16% versus 8% placebo, dizziness 12% versus 7%, fatigue 9% versus 4%, nausea/vomiting 5% versus 3%; discontinuation for adverse events 5%, 8% and 7% at 50, 100 and 200 mg versus 4%. No boxed warning seen in the label text read.",
+   "differentiation": "Best tolerated of the branded add-ons and dosable from day one, but with the smallest efficacy effect.",
+   "annualSalesUSDm": 857,
+   "salesYear": "2025 (EUR 758M, converted at about 1.13 USD per EUR, approximate)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cf2f439-0e97-443e-8e33-25ecef616f6c"
+  },
+  {
+   "drug": "lacosamide",
+   "brand": "Vimpat",
+   "company": "UCB (generics from multiple companies)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Enhances slow inactivation of voltage-gated sodium channels.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved 2008 for partial-onset seizures (age 1 month and up); adjunctive PGTC indication for age 4 and up is in the current label (revised May 2026); generics in the US since 2022.",
+   "dosing": "Oral or intravenous, twice daily; start 50 mg twice daily as adjunct, increase 50 mg twice daily weekly to a maximum of 200 mg twice daily.",
+   "keyTrial": "Adjunctive partial-onset trials (200 and 400 mg per day versus placebo, per label summary) and PGTC Study 5 (24 weeks, VIMPAT n=118 analyzed, placebo n=121).",
+   "efficacy": "Partial-onset 50% responder rate 40% (400 mg) versus 23% placebo. PGTC: hazard ratio for a second PGTC seizure 0.548 (95% CI 0.381 to 0.788, p=0.001); PGTC-free at 24 weeks 31.3% versus 17.2%.",
+   "safety": "Dizziness 16% (200 mg) and 30% (400 mg) versus 8%; diplopia 6% and 10% versus 2%; discontinuation for adverse events 8% and 17% versus 5%. Dose-dependent PR interval prolongation and AV block warning; the label advises an ECG before starting and at maintenance dose in at-risk patients.",
+   "differentiation": "Low-cost generic add-on with an approved PGTC indication; efficacy is a step below cenobamate.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a (UCB does not report Vimpat separately; 0 means not disclosed)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e79b42c-38a3-4b2c-a196-a5a1948250e2"
+  },
+  {
+   "drug": "perampanel",
+   "brand": "Fycompa",
+   "company": "Catalyst Pharmaceuticals (acquisition by Angelini Pharma agreed 2026; closing inferred from a 16 Jul 2026 SEC filing)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Non-competitive AMPA-type glutamate receptor antagonist.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved 2012 for partial-onset seizures (age 4 and up); adjunctive PGTC indication in patients 12 and older; tablet generics since mid-2025, oral suspension generic since Dec 2025.",
+   "dosing": "Oral, once daily at bedtime; start 2 mg, raise by 2 mg weekly to 8 to 12 mg.",
+   "keyTrial": "Pooled partial-onset trials (4, 8 and 12 mg) and PGTC Study 4 (8 mg versus placebo, n=81 per arm).",
+   "efficacy": "Partial-onset 50% responder rate 35% (8 and 12 mg) versus 19% placebo. PGTC median seizure reduction 76% versus 38% (p<0.0001).",
+   "safety": "Boxed warning for serious psychiatric and behavioral reactions. Dizziness 32% (8 mg) and 43% (12 mg) versus 9%; irritability 7% and 12% versus 3%; falls 5% and 10% versus 3%; discontinuation for adverse events 8% (8 mg) and 19% (12 mg) versus 5%.",
+   "differentiation": "Broad focal and PGTC label with a once-daily dose, held back by the boxed warning and generic erosion.",
+   "annualSalesUSDm": 113,
+   "salesYear": "2025 (Q1 2026 $13.8M, down 61%; the Feb 2026 guidance of $40M-$45M was not updated)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ec812ea3-de3a-4271-957c-db8f692d1ae3"
+  },
+  {
+   "drug": "opakalim (BHV-7000)",
+   "brand": "",
+   "company": "Biohaven (license to SK Biopharmaceuticals agreed 26 Aug 2026; closing pending as of 29 Oct 2026)",
+   "ticker": "BHVN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective Kv7.2/7.3 potassium channel activator (same target as azetukalner).",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "Phase 2/3 RISE 3 fully randomized, topline guided for H2 2026 (registry primary completion Oct 2026); RISE 2 has new enrollment paused under an FDA partial clinical hold issued 4 Sep 2026 (rodent metabolite), registry primary completion Dec 2026.",
+   "dosing": "Oral, once daily, no titration (company description).",
+   "keyTrial": "RISE 3 (NCT06309966): Phase 2/3, n=390, refractory focal epilepsy, 50 or 75 mg versus placebo, 8-week double-blind; primary endpoint change in 28-day seizure frequency at 75 mg. RISE 2 (NCT06132893): n=390, Part A 25 and 50 mg, Part B 75 mg, 12-week double-blind.",
+   "efficacy": "No efficacy data disclosed.",
+   "safety": "Company reports it is generally safe and well tolerated in more than 1,200 participants dosed; no event rates disclosed.",
+   "differentiation": "Closest mechanistic rival to azetukalner and, once the license closes, backed by SK Biopharmaceuticals, which already sells Xcopri.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://www.stocktitan.net/news/BHVN/biohaven-reports-recent-business-developments-and-third-quarter-2026-9fzsnlklwzoc.html"
+  },
+  {
+   "drug": "RAP-219",
+   "brand": "",
+   "company": "Rapport Therapeutics",
+   "ticker": "RAPP",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Negative allosteric modulator of AMPA receptors that contain the TARP gamma-8 subunit, which is concentrated in brain regions where focal seizures start (company release).",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 FOCUS 1 and FOCUS 2 enrolling (registry primary completion Jul 2029); initial long-term safety data due Q4 2026, with an open-label poster at AES on 6 Dec 2026; PGTC Phase 3 to start 1H 2027.",
+   "dosing": "Oral tablet once daily (medium and high dose arms; doses not listed); estimated half-life about 22 days per the company.",
+   "keyTrial": "FOCUS 1 (NCT07563881, n=333) and FOCUS 2 (NCT07594119, n=312): Phase 3, adults with focal seizures, medium or high dose versus placebo, primary endpoints at week 14 (FOCUS 1 registry). Phase 2a: open-label, n=30, drug-resistant focal seizures.",
+   "efficacy": "Open-label Phase 2a: weeks 9 to 12 median reduction of 90% in clinical seizures and 80% in long episodes versus baseline; weeks 13 to 16, 59% and 68%. No controlled data.",
+   "safety": "No event rates disclosed in the sources read; initial long-term safety data expected Q4 2026.",
+   "differentiation": "New mechanism with a very long half-life, but controlled efficacy data are years away.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://www.stocktitan.net/news/RAPP/rapport-therapeutics-reports-second-quarter-2026-financials-and-ty9a10q2u2s6.html"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted 50% responder rate, focal seizures, at the highest dose in the pivotal program (12 to 19 weeks)",
+   "unit": "percentage points",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial comparison: titration (cenobamate 6 weeks, azetukalner none), 8 to 19 week treatment periods, baseline seizure burden and prior drug failures differ, and azetukalner's placebo response in X-TOLE2 was low. Cenobamate and azetukalner figures come from one trial each, lacosamide and perampanel from pooled label data.",
+   "values": [
+    {
+     "drug": "azetukalner",
+     "value": 34,
+     "note": "X-TOLE2, 25 mg: 54.8% versus 20.8%, 12 weeks"
+    },
+    {
+     "drug": "cenobamate",
+     "value": 39,
+     "note": "Krauss 2020, 400 mg: 64% versus 25%, 12-week maintenance (200 mg: 56% versus 25%, +31)"
+    },
+    {
+     "drug": "lacosamide",
+     "value": 17,
+     "note": "Label, 400 mg: 40% versus 23%, adjunctive trials"
+    },
+    {
+     "drug": "perampanel",
+     "value": 16,
+     "note": "Label, 8 and 12 mg: 35% versus 19%, pooled trials"
+    }
+   ]
+  },
+  {
+   "name": "Discontinuation due to adverse events at the highest dose tested (percent of patients, active arm)",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Highest tested dose is above the recommended maintenance dose for cenobamate (200 mg: 9%); titration and treatment length differ. Placebo rates were 3% to 5% in each program.",
+   "values": [
+    {
+     "drug": "brivaracetam",
+     "value": 7,
+     "note": "Label, 200 mg per day vs 4% placebo"
+    },
+    {
+     "drug": "azetukalner",
+     "value": 14.5,
+     "note": "X-TOLE2, 25 mg vs 3.2% placebo (15 mg: 4.8%)"
+    },
+    {
+     "drug": "lacosamide",
+     "value": 17,
+     "note": "Label, 400 mg vs 5% placebo"
+    },
+    {
+     "drug": "perampanel",
+     "value": 19,
+     "note": "Label, 12 mg vs 5% placebo"
+    },
+    {
+     "drug": "cenobamate",
+     "value": 21,
+     "note": "Label, 400 mg vs 4% placebo (200 mg: 9%; 14% at 200 mg in Krauss 2020)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "XENE",
+   "assetId": "azetukalner-focal-onset-seizures",
+   "drug": "azetukalner",
+   "verdict": "Differentiated",
+   "summary": "Azetukalner shows efficacy in the same range as cenobamate and needs no titration, which is a clear convenience edge. The 25 mg dose has a higher adverse-event discontinuation rate than cenobamate at 200 mg, and the psychiatry program pause leaves a safety question open.",
+   "efficacyVs": "X-TOLE2 25 mg gave a 54.8% responder rate versus 20.8% placebo (+34 points) and a 53.2% versus 10.4% median reduction; cenobamate gave +39 points at 400 mg (64% versus 25%) and +31 at 200 mg, with a 55.0% versus 24.0% median reduction. Azetukalner's absolute reduction matches cenobamate's, its placebo-adjusted gain looks larger only because placebo response was low, and its 15 mg dose is clearly weaker; there are no head-to-head data.",
+   "safetyVs": "Discontinuation for adverse events was 14.5% at 25 mg versus 9% at cenobamate 200 mg (14% in Krauss 2020) and 21% at 400 mg; dizziness was 20.5% (doses pooled) against 22% for cenobamate 200 mg. Memory impairment (10.9%) in the extension study is from the company record and unverified, and psychiatric and urinary events in epilepsy patients were not disclosed in the sources read.",
+   "convenienceVs": "Once daily with food and no titration, against cenobamate's 10-week titration, twice-daily brivaracetam and lacosamide, and weekly titration for perampanel. No ECG requirement or boxed warning has been disclosed.",
+   "timingAndCommercial": "NDA announced 17 Sep 2026 with a decision estimated mid-Sep 2027, so it will launch against a growing cenobamate franchise (Q3 2026 US sales $157M, about 152,000 prescriptions) that may also hold a PGTC label by then. SK Biopharmaceuticals is licensing opakalim, a second Kv7 opener, with its 150-person neurology field force; Xenon holds $1.15B of cash and owns worldwide rights but has no US commercial track record.",
+   "whatWouldChangeView": "A clean review with no boxed warning and no psychiatric or memory signal in epilepsy patients would move it toward best-in-class potential. A restrictive label, neuropsychiatric events in epilepsy data, or a positive opakalim RISE 3 readout at similar efficacy would push it toward comparable."
+  },
+  {
+   "ticker": "XENE",
+   "assetId": "azetukalner-pgtcs",
+   "drug": "azetukalner",
+   "verdict": "Too early to call",
+   "summary": "X-ACKT (about 160 patients) is the first controlled test of azetukalner in PGTC seizures and has no data yet. A positive result would add a second label claim, but cenobamate has already filed for the same claim.",
+   "efficacyVs": "No data in this seizure type. Comparators set a high bar: perampanel 76% versus 38% median PGTC reduction, lacosamide 31.3% versus 17.2% PGTC-free, and cenobamate 71.9% versus 39.6% in its own Phase 3 (n=169).",
+   "safetyVs": "Expected to match the focal studies (dizziness, somnolence, 14.5% discontinuation at 25 mg); no adolescent data disclosed. Perampanel carries a boxed psychiatric warning that azetukalner may avoid.",
+   "convenienceVs": "Once-daily no-titration dosing would be an advantage over perampanel's weekly titration and twice-daily lacosamide.",
+   "timingAndCommercial": "Topline estimated mid-2027 (registry primary completion Apr 2027). Cenobamate's PGTC supplement was announced in Nov 2026 and may be approved around Sep 2027, so azetukalner would be second to market in generalized seizures.",
+   "whatWouldChangeView": "A PGTC median reduction near or above 70% with clear placebo separation would support a Differentiated rating; a miss or a placebo response near 40% would remove the broad-spectrum case."
+  },
+  {
+   "ticker": "PRAX",
+   "assetId": "vormatrigine-focal-onset-seizures",
+   "drug": "vormatrigine",
+   "verdict": "Behind",
+   "summary": "POWER1 missed its primary endpoint, so no blinded trial has met its primary endpoint for vormatrigine, and POWER2 restarted with undisclosed design changes. Azetukalner is filed and cenobamate is entrenched, so vormatrigine would reach the market late and without proven efficacy.",
+   "efficacyVs": "The company disclosed no effect sizes; only the 50% responder secondary endpoint was met. Cenobamate (+39 points on responders at 400 mg) and azetukalner (+34) have positive controlled data that vormatrigine lacks.",
+   "safetyVs": "Adverse-event discontinuations under 10% and about 90% extension entry are encouraging but come without event-level rates, so tolerability cannot be ranked.",
+   "convenienceVs": "Once-daily dosing matches cenobamate and azetukalner, and POWER1 used a two-step dose (20 mg then 30 mg) rather than a long titration.",
+   "timingAndCommercial": "POWER2 topline is estimated H2 2027 to Q1 2028 (no company guidance), implying an NDA in 2028 and a launch in 2029 at the earliest, about two years behind azetukalner. Praxis holds about $1.3B of cash and is focused on relutrigine (PDUFA 27 Dec 2026) and ulixacaltamide (PDUFA 29 Jan 2027).",
+   "whatWouldChangeView": "A positive POWER2 with a median reduction near 50% and low discontinuation would move it to Comparable; a second miss would end the focal program."
+  },
+  {
+   "ticker": "XENE",
+   "assetId": "nbi-921355-epilepsy",
+   "drug": "NBI-921355",
+   "verdict": "Too early to call",
+   "summary": "NBI-921355 is in Phase 1b with no efficacy or safety data disclosed, and Neurocrine controls development. It matters to Xenon only through milestones and royalties.",
+   "efficacyVs": "No data; cenobamate and lacosamide already act on sodium channels with proven efficacy, and vormatrigine's mixed POWER1 result shows a new sodium channel drug can miss in Phase 2/3.",
+   "safetyVs": "No data; a selective NaV1.2/1.6 profile would need to avoid the dizziness and sedation seen with non-selective sodium channel drugs.",
+   "convenienceVs": "Dosing not disclosed.",
+   "timingAndCommercial": "Phase 1b data expected in 2027, so any launch is years away and behind azetukalner, which Xenon owns in full. The royalty tier is not disclosed in the sources read.",
+   "whatWouldChangeView": "Controlled seizure-reduction data above 40% placebo-adjusted with clean tolerability would raise its standing; a disclosed indication and trial design are needed before any rating beyond too early to call."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-04",
+   "dateLabel": "4-8 Dec 2026 (American Epilepsy Society meeting)",
+   "company": "Xenon, Rapport, SK Biopharmaceuticals",
+   "drug": "azetukalner, RAP-219, cenobamate",
+   "event": "Six azetukalner focal seizure abstracts (X-TOLE and X-TOLE2), RAP-219 open-label safety poster (6 Dec) and Phase 2a analyses (7 Dec), and additional cenobamate PGTC analysis, in Denver.",
+   "whyItMatters": "First look at extension safety, memory and neuropsychiatric events for azetukalner and early long-term safety for RAP-219."
+  },
+  {
+   "date": "2026-12-27",
+   "dateLabel": "27 Dec 2026 (FDA target action date)",
+   "company": "Praxis Precision Medicines",
+   "drug": "relutrigine",
+   "event": "FDA decision on relutrigine for SCN2A and SCN8A developmental and epileptic encephalopathies (sodium channel agent, not an adjunctive focal drug).",
+   "whyItMatters": "Sets the commercial footing of Praxis, the vormatrigine sponsor, and shows how FDA treats its sodium channel chemistry."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "H2 2026 (company guidance)",
+   "company": "Biohaven / SK Biopharmaceuticals",
+   "drug": "opakalim (BHV-7000)",
+   "event": "Topline from the Phase 2/3 RISE 3 study (n=390, 50 and 75 mg) in refractory focal epilepsy; the SK license closing is also pending.",
+   "whyItMatters": "First placebo-controlled efficacy data for the closest Kv7 rival; a result above +30 points on responders would erode azetukalner's mechanism advantage."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "1H 2027 (estimate; registry completion Dec 2026)",
+   "company": "Biohaven / SK Biopharmaceuticals",
+   "drug": "opakalim (BHV-7000)",
+   "event": "RISE 2 readout, timing not guided, because new enrollment has been paused under the 4 Sep 2026 partial clinical hold.",
+   "whyItMatters": "A second opakalim trial would set the filing timeline and show whether the hold delays an NDA behind azetukalner."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "1H 2027 (company guidance)",
+   "company": "Rapport Therapeutics",
+   "drug": "RAP-219",
+   "event": "Start of Phase 3 in PGTC seizures.",
+   "whyItMatters": "Adds a generalized-seizure challenger to azetukalner's X-ACKT, though its focal Phase 3 primary completion is Jul 2029."
+  },
+  {
+   "date": "2027-09-04",
+   "dateLabel": "About Sep 2027 (estimate)",
+   "company": "SK Biopharmaceuticals",
+   "drug": "cenobamate",
+   "event": "FDA decision on the supplemental NDA adding PGTC seizures (announced 4 Nov 2026; standard 10-month review assumed, no action date announced).",
+   "whyItMatters": "Cenobamate would gain a PGTC label before any Kv7 opener, removing the generalized-seizure advantage azetukalner hopes to claim."
+  },
+  {
+   "date": "2027-08-31",
+   "dateLabel": "Aug 2027 (registry primary completion)",
+   "company": "Supernus Pharmaceuticals",
+   "drug": "SPN-817",
+   "event": "Phase 2 placebo-controlled study (NCT06798896, n=216) in adults with focal seizures reads out.",
+   "whyItMatters": "A novel-mechanism entrant; positive data would add another add-on option, though it is two phases behind azetukalner."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "H2 2027 to Q1 2028 (estimate)",
+   "company": "Praxis Precision Medicines",
+   "drug": "vormatrigine",
+   "event": "POWER2 Phase 3 topline in focal onset seizures after the restart.",
+   "whyItMatters": "A positive result would revive the main sodium channel competitor, but it would reach market after azetukalner."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Xcopri (cenobamate) prescribing information, DailyMed",
+   "date": "2025.08.25",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=565c2126-57ae-4e29-b443-723bbe7e2072"
+  },
+  {
+   "name": "Briviact (brivaracetam) prescribing information, DailyMed",
+   "date": "2026.11.05",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cf2f439-0e97-443e-8e33-25ecef616f6c"
+  },
+  {
+   "name": "Vimpat (lacosamide) prescribing information, DailyMed",
+   "date": "2026.05.12",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e79b42c-38a3-4b2c-a196-a5a1948250e2"
+  },
+  {
+   "name": "Fycompa (perampanel) prescribing information, DailyMed",
+   "date": "2024.01.05",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ec812ea3-de3a-4271-957c-db8f692d1ae3"
+  },
+  {
+   "name": "Xenon: positive topline data from Phase 3 X-TOLE2",
+   "date": "2026.03.09",
+   "url": "https://www.stocktitan.net/news/XENE/xenon-announces-positive-topline-data-from-phase-3-x-tole2-study-of-tx73uh8b5hzx.html"
+  },
+  {
+   "name": "Xenon: X-TOLE2 full results and long-term extension",
+   "date": "2026.04.19",
+   "url": "https://www.stocktitan.net/news/XENE/xenon-presents-azetukalner-phase-3-x-tole2-study-results-and-48-stntd0sxy7sj.html"
+  },
+  {
+   "name": "Xenon: azetukalner NDA submission for focal seizures",
+   "date": "2026.09.17",
+   "url": "https://www.stocktitan.net/news/XENE/xenon-announces-azetukalner-nda-submission-to-fda-for-focal-seizures-jfjsirt496ee.html"
+  },
+  {
+   "name": "Xenon: Q3 2026 financial results and business update",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/XENE/xenon-reports-q3-2026-financial-results-and-provides-business-cs0eq1khlk10.html"
+  },
+  {
+   "name": "Xenon press-release index",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/XENE/"
+  },
+  {
+   "name": "X-TOLE Phase 2b, JAMA Neurology (PubMed 37812429)",
+   "date": "2023.10.09",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=37812429"
+  },
+  {
+   "name": "Krauss et al., adjunctive cenobamate dose-response trial, Lancet Neurology (PubMed 31734103)",
+   "date": "2020.01.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=31734103"
+  },
+  {
+   "name": "ClinicalTrials.gov azetukalner studies (X-TOLE2 completed, X-TOLE3, X-ACKT)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=azetukalner&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov RISE 3 (NCT06309966)",
+   "date": "2026.08.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06309966"
+  },
+  {
+   "name": "ClinicalTrials.gov RISE 2 (NCT06132893)",
+   "date": "2026.09.30",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06132893"
+  },
+  {
+   "name": "ClinicalTrials.gov RAP-219 FOCUS-1 (NCT07563881)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07563881"
+  },
+  {
+   "name": "ClinicalTrials.gov focal onset seizure trials in progress (query)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=focal+onset+seizures&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING&pageSize=40"
+  },
+  {
+   "name": "Praxis: vormatrigine program update (POWER1)",
+   "date": "2026.06.01",
+   "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-vormatrigine-program-3k6c2t22gthx.html"
+  },
+  {
+   "name": "Praxis: Q3 2026 corporate update and results",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-corporate-update-and-reports-3ii9bw6am0kw.html"
+  },
+  {
+   "name": "Rapport: Q2 2026 financials and RAP-219 update",
+   "date": "2026.08.05",
+   "url": "https://www.stocktitan.net/news/RAPP/rapport-therapeutics-reports-second-quarter-2026-financials-and-ty9a10q2u2s6.html"
+  },
+  {
+   "name": "Rapport press-release index (Q3 2026 and AES notice)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/RAPP/"
+  },
+  {
+   "name": "Biohaven: Q3 2026 business developments (partial clinical hold, RISE 3)",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/BHVN/biohaven-reports-recent-business-developments-and-third-quarter-2026-9fzsnlklwzoc.html"
+  },
+  {
+   "name": "Biohaven and SK Biopharmaceuticals Kv7 license",
+   "date": "2026.08.26",
+   "url": "https://www.stocktitan.net/news/BHVN/biohaven-and-sk-biopharmaceuticals-enter-into-strategic-global-jaxxyr7lb7t1.html"
+  },
+  {
+   "name": "SK Biopharmaceuticals: PGTC supplemental NDA for cenobamate",
+   "date": "2026.11.04",
+   "url": "https://www.webull.com/news/15866063832194048"
+  },
+  {
+   "name": "Fierce Pharma: Xcopri PGTC Phase 3 result",
+   "date": "2025.09.17",
+   "url": "https://www.fiercepharma.com/pharma/sks-blockbuster-hopeful-xcopri-reduces-seizures-phase-3-trial-teeing-fda-expansion-bid"
+  },
+  {
+   "name": "SK Biopharmaceuticals Q4 2025 earnings summary (Xcopri 2025 sales, 2026 guidance)",
+   "date": "2026.02.01",
+   "url": "https://quartr.com/events/sk-biopharmaceuticals-co-ltd-326030-q4-2025_FM0YFVhW"
+  },
+  {
+   "name": "Asiae: SK Biopharmaceuticals Q3 2026 results (Xcopri US sales), via search result only",
+   "date": "2026.11.05",
+   "url": "https://view.asiae.co.kr/en/article/2026110510232958840"
+  },
+  {
+   "name": "UCB full-year 2025 results (Briviact net sales, loss of exclusivity)",
+   "date": "2026.02.26",
+   "url": "https://www.ucb.com/sites/default/files/2026-02/UCB-PR-2025-FY-Results-ENG.pdf"
+  },
+  {
+   "name": "Catalyst Pharmaceuticals Q4 and full-year 2025 results (Fycompa)",
+   "date": "2026.02.25",
+   "url": "https://www.stocktitan.net/news/CPRX/catalyst-pharmaceuticals-reports-record-fourth-quarter-and-record-a53zjewkd19q.html"
+  },
+  {
+   "name": "Catalyst Pharmaceuticals Q1 2026 results (Fycompa)",
+   "date": "2026.05.11",
+   "url": "https://www.stocktitan.net/news/CPRX/catalyst-pharmaceuticals-reports-first-quarter-2026-financial-noyigykbg2d7.html"
+  },
+  {
+   "name": "SEC EDGAR 8-K list for Catalyst Pharmaceuticals (16 Jul 2026 filing items 2.01, 3.01, 5.01)",
+   "date": "2026.07.16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001369568&type=8-K&dateb=&owner=include&count=10"
+  }
+ ],
+ "researchNotes": "Verified this session against pages opened: X-TOLE2 numbers (Xenon releases of 9 Mar and 19 Apr 2026), the cenobamate, brivaracetam, lacosamide and perampanel labels, the Krauss and X-TOLE abstracts, Briviact sales and exclusivity (UCB FY2025 report), Fycompa sales (Catalyst releases), registry entries and company releases for the tracked and pipeline drugs. Not verified: global epidemiology (WHO 50 million, focal share, drug-resistant share), the Praxis POWER1 n=255 and RADIANT figures (company record and registry only), the X-TOLE2 extension memory impairment rate (10.9%) and the 24-month extension figure, the Briviact USD conversion, the cenobamate PGTC decision date (assumed 10-month standard review), Vimpat sales (UCB does not break them out), Briviact Study 1 and 2 significance (read from a table with unclear formatting), lacosamide trial doses beyond 200 and 400 mg, and SPN-817 timing (registry only). Xcopri 2025 and 2026 sales come from secondary summaries (quartr, Korean press via search). The Angelini closing of Catalyst is inferred from SEC 8-K item codes dated 16 Jul 2026; no press release was opened. Cross-trial caveats: responder-rate and discontinuation comparisons mix trials with different titration, length, dose basis and baseline refractoriness, and no azetukalner head-to-head exists. Brivaracetam is left out of metric 1 because no responder-difference number was read. Competitors left out: levetiracetam, lamotrigine, valproate, topiramate (generic, no catalyst); eslicarbazepine (Aptiom, Sumitomo; not checked this session, generic status unverified); relutrigine (DEE indication, kept only as a Praxis catalyst); cannabidiol oral solution (Jazz); NRTX-1001 cell therapy (Phase 3, surgical-type, primary completion Feb 2029). FDA acceptance and PDUFA date for azetukalner were not announced as of 25 Nov 2026.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "RAP-219",
+    "company": "Rapport Therapeutics",
+    "stage": "Phase 3 (FOCUS 1 and FOCUS 2 enrolling, per class record); Phase 2a open-label completed",
+    "why": "The only epilepsy efficacy figure on the company pages opened is a median seizure reduction versus baseline (up to 90% at weeks 9 to 12) from an open-label Phase 2a with no placebo arm. There is no 50% responder rate and no epilepsy adverse-event discontinuation figure on the Rapport press-release index (the 3.2% vs 0.8% discontinuation figure there is from the bipolar mania trial, not epilepsy)."
+   },
+   {
+    "drug": "NRTX-1001 (rezanecel)",
+    "company": "Neurona Therapeutics",
+    "stage": "Phase 3 EPIC (NCT05135091, recruiting, n=88 estimated, primary completion Feb 2029) and Phase 1/2 bilateral study (NCT06422923, open-label, n=10 estimated)",
+    "why": "Cell therapy for mesial temporal lobe epilepsy. The unilateral study is Phase 3, not Phase 2; the Phase 1/2 study is single-arm and open-label; neither has posted results, and no responder-rate or discontinuation number was obtained from a page opened."
+   },
+   {
+    "drug": "opakalim (BHV-7000)",
+    "company": "Biohaven",
+    "stage": "Phase 2/3 (RISE 3 NCT06309966 active, not recruiting; RISE 2 NCT06132893)",
+    "why": "Registry shows no posted results. The Biohaven press-release index (latest item 19 Nov 2026) shows no RISE 3 topline, and the 29 Oct 2026 release still guides results to 2H 2026. No data on either metric."
+   },
+   {
+    "drug": "SPN-817",
+    "company": "Supernus",
+    "stage": "Phase 2 (RENAISSANCE 2, NCT06798896, recruiting, n=216 estimated, primary completion Aug 2027)",
+    "why": "Placebo-controlled study still enrolling with no results posted; only an open-label extension (NCT07141329, enrolling by invitation) is registered."
+   },
+   {
+    "drug": "CB03-154",
+    "company": "Shanghai Zhimeng Biopharma",
+    "stage": "Phase 2 (NCT06612775, recruiting, n=180 estimated, primary completion Sep 2027)",
+    "why": "Randomized quadruple-masked study still recruiting with no results posted."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "darigabat (CVL-865), whole entry",
+    "why": "The company has not announced a discontinuation, but the registry shows the program stopped. NCT04686786 (open-label extension) was closed early after the REALIZE primary miss (posted 11 Dec 2025). NCT05941442 (panic disorder) was terminated for enrollment and design challenges (posted 7 May 2026). No darigabat trial is active, and no page from the last year shows development in epilepsy continuing. The AbbVie pipeline page was unreadable (403) and the one web search found no 2026 company statement. Doubt means drop. The REALIZE numbers themselves were confirmed and are kept in the notes."
+   },
+   {
+    "drug": "darigabat: value 8.3 on 'Placebo-adjusted 50% responder rate, focal seizures, at the highest dose in the pivotal program'",
+    "why": "Dropped with the entry. The figures were confirmed (38.3% vs 30.0%, 25 mg BID, analyzed n=47 vs 50, 8-week maintenance, Phase 2, p=0.587). The note also contained an unsupported 'Phase 2b-style' label for the Krauss trial and gave randomized rather than analyzed numbers."
+   },
+   {
+    "drug": "darigabat: value 9.6 on 'Discontinuation due to adverse events at the highest dose tested'",
+    "why": "Dropped with the entry. The 9.6% was a percentage computed by the draft from posted participant-flow counts (5 of 52) rather than a number the registry posts as a percentage, and it carried the same status concern."
+   }
+  ],
+  "notes": "Checked the class and best-in-class records, then the posted results and registry status of darigabat (REALIZE, NCT04244175). The darigabat figures were confirmed from the posted results and matched the draft: responders 38.3% at 25 mg BID (analyzed n=47) vs 30.0% on placebo (n=50), p=0.587; adverse-event withdrawal 5 of 52 vs 3 of 51. The darigabat entry was dropped because the program looks stopped and no page from the last year shows active development (details in dropped). The exact figures are kept here in case it is reinstated: placebo-adjusted 50% responder rate +8.3 points (38.3 minus 30.0, difference of posted percentages, 8-week maintenance phase, not significant) and adverse-event discontinuation 9.6% (5 of 52, computed from posted participant-flow counts) vs 5.9% on placebo; both are well short of cenobamate (+39 points; 21% at 400 mg). Draft errors found: the suicidal-ideation count was incomplete (C-SSRS shows 2 'wish to be dead' plus 1 non-specific active thoughts at 25 mg, 3 in all, vs 0 on placebo and 1 at 7.5 mg); the responder figures are from 47 and 50 analyzed patients, not 52 and 51 randomized; the 'Phase 2b-style' label for Krauss 2020 was unsupported; and NRTX-1001 NCT05135091 is Phase 3, not Phase 1/2. The unopened sources (NCT06769659, the Neurona news page, the broad screening listing) and the vormatrigine open-label NCT06908356 mention were removed because they were not opened or confirmed this session. No new metric was proposed. Limits: AbbVie pipeline page returned 403 and was not read; one web search found no 2026 company statement on darigabat."
+ }
+}

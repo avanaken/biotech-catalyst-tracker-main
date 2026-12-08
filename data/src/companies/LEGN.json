@@ -1,0 +1,705 @@
+{
+ "ticker": "LEGN",
+ "name": "Legend Biotech Corporation",
+ "exchange": "Nasdaq (ADS; 1 ADS = 2 ordinary shares)",
+ "hq": "Bridgewater, New Jersey",
+ "website": "https://legendbiotech.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR 6-K list shows nothing after 2026-11-10 and the stocktitan and finviz headline lists show no deal. A Stocktwits piece (2026.09.15) speculated about a buyout after the Novartis-veteran CEO hire; this is speculation only.",
+ "profile": "commercial_stage",
+ "oneLiner": "Legend Biotech co-owns CARVYKTI, a BCMA-directed CAR-T cell therapy for multiple myeloma, with Johnson & Johnson (Janssen) and is building in vivo and allogeneic cell therapies.",
+ "whyOnList": "The shares fell 16% on 2026-11-10 after Q3 US CARVYKTI sales were flat sequentially at $472M and management flagged slower earlier-line share gains, then slid to $17.64, near the 52-week low of $15.15. The model value sits about 20-25% above the price even after cutting peak sales and margin, so it screens as moderately cheap, with the gap resting on CARVYKTI holding double-digit growth in 2027.",
+ "therapeuticAreas": [
+  "Multiple myeloma",
+  "CAR-T cell therapy",
+  "B-cell lymphoma"
+ ],
+ "market": {
+  "price": 17.64,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 3421.6,
+  "sharesBasicM": 193.97,
+  "sharesDilutedM": 199.5,
+  "sharesNote": "387,938,033 ordinary shares at 2026-09-30 (Q3 6-K note 11) = 193.97M ADS equivalents at 2 ordinary shares per ADS; stockanalysis and finviz show the same 193.97M. Diluted adds about 5.5M ADS equivalents (estimate): Q3 2026 diluted minus basic weighted shares was 12.7M ordinary shares (400.3M vs 387.6M) at a Q3 average price well above $17.64, scaled down for the current price. Option and RSU counts are not disclosed in the 6-K. No convertibles or pre-funded warrants. Cash is the 2026-09-30 balance; the 6-K lists no subsequent events and no financing since. The June 2026 offering (7.7M ADS at $29.35, about $212M net per the Q2 release) is already in the cash and share counts.",
+  "cashUSDm": 852.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 44.1,
+  "debtNote": "Janssen interest-bearing advanced funding only (about 12.6 principal plus 31.5 accrued interest; effective rate 7.49%; all current; Janssen recoups it from Legend's share of profits and certain milestones). Lease liabilities of 123.3 are excluded; stockanalysis total debt of 167.4 includes them. No other borrowings.",
+  "quarterlyOpexUSDm": 312.7,
+  "runwayGuidance": "Cash, time deposits and expected operating cash generation sufficient for operational and loan repayment needs for at least the next 12 months (Q3 2026 6-K); runway 'beyond 2026'; management reaffirmed company-wide profitability for FY2026 on an adjusted net income basis.",
+  "ltmRevenueUSDm": 1358.5,
+  "consensusPriceTargetUSD": 40.93,
+  "analystRatingSummary": "14 analysts: 3 Strong Buy, 5 Buy, 6 Hold, 0 Sell; mean target $40.93, median $38.51, range $20-$65 per stockanalysis.com, Nov 2026 (finviz shows 9 Buy, 7 Hold, mean $40.63). Several targets are stale: Evercore cut to In Line at $20 on 2026.11.13; Oppenheimer cut to $25 from $40; Goldman cut to $34."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Not valued: LB2102 (DLL3 CAR-T licensed to Novartis; 20-F states eligibility for up to $1.01B in milestones; $100M upfront and royalty terms not re-checked; Phase 1, mixed small-cell lung cancer data) and LB2505 (BCMA in vivo, Janssen opt-in status undisclosed). The model has no line for unallocated pipeline R&D, so zero is a rough offset between that cost and these options.",
+ "thesis": {
+  "bull": [
+   "CARVYKTI still grows double digits in 2027 (management: 'double-digit growth year over year'), as ex-US launches in 20 markets mature and 2L-3L reaches 50% of US apheresis volume, with 80-85% of 2L-3L patients BCMA-naive.",
+   "Gross margin on net product sales was 58% in Q3 2026 against a low-50s guide, with the high 50s guided for Q4; Q2 and Q3 2026 were both GAAP profitable (Q3 included a one-time $24M share-based compensation credit).",
+   "CARTITUDE-5 and -6 first-line readouts could add roughly $1B+ of peak sales; management cites $5B+ franchise potential.",
+   "Cash of $852.5M against $44.1M of debt covers about a quarter of the market cap, and the company is near self-funding.",
+   "Five-year CARTITUDE-2 data (10 of 20 patients alive and progression-free off treatment) and NCCN preference for CAR-T over T-cell engagers when both are viable support the durability pitch."
+  ],
+  "bear": [
+   "US sales were flat sequentially in Q3 ($472M in both Q2 and Q3 per J&J reconciliation tables) and US growth slowed from 32% to 19%; management says Q4 and 2027 consensus sits at the high end of its scenarios.",
+   "J&J sells competing bispecifics (Tecvayli US sales $236M, up from $115M a year earlier; Talvey US $112M) and controls CARVYKTI commercialization; Gilead's anito-cel has an FDA date of 2026-12-23.",
+   "Legend keeps only half of collaboration profit, and with a 58% gross margin and heavy pipeline R&D, each sales dollar is worth far less than for a wholly owned drug.",
+   "Leadership turned over in 2026 (CEO resigned; interim CEO from July; new CEO from Novartis on 2026-09-15) and the June raise at $29.35 is now 40% under water.",
+   "Open-label first-line trials against VRd, an outdated control, may not satisfy regulators; the early-death signal in CARTITUDE-4 (14% vs 12% at 10 months) could resurface."
+  ],
+  "keyDebate": "Does CARVYKTI keep growing beyond about $3B of annual sales as bispecifics and anito-cel crowd 2L-3L, or has US growth stalled?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "dateLabel": "12 Dec 2026",
+   "certainty": "fixed",
+   "event": "ASH 2026 oral presentations (New Orleans): CITADEL parkinsonism analysis (abstract 272, 2:15 PM CT) and CARTITUDE-4 daratumumab-refractory subgroup (abstract 276, 3:15 PM CT)",
+   "assetId": "carvykti-relapsed-refractory-myeloma",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Survival benefit holds in daratumumab-refractory patients and preemptive steroids cut parkinsonism risk without hurting efficacy.",
+   "sourceUrl": "https://www.stocktitan.net/news/LEGN/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-1lt3yf6r62ep.html"
+  },
+  {
+   "date": "2026-12-13",
+   "windowEnd": "2026-12-13",
+   "dateLabel": "13 Dec 2026",
+   "certainty": "fixed",
+   "event": "ASH 2026 poster (6:00-8:00 PM CT): LB2501 in vivo CD19/CD20 CAR-T first-in-human update in B-cell NHL (abstract 4169)",
+   "assetId": "lb2501-b-cell-nhl",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Responses at dose levels 2 and 3 deepen with longer follow-up (above 4.8 months) and no dose-limiting toxicity or ICANS.",
+   "sourceUrl": "https://www.stocktitan.net/news/LEGN/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-1lt3yf6r62ep.html"
+  },
+  {
+   "date": "2026-12-23",
+   "windowEnd": "2026-12-23",
+   "dateLabel": "23 Dec 2026",
+   "certainty": "fixed",
+   "event": "Competitor: FDA action date for Gilead/Arcellx anito-cel (BCMA CAR-T) in relapsed/refractory myeloma after 3 or more prior lines; Gilead also presents anito-cel vs cilta-cel matching-adjusted comparisons at ASH on 13 Dec (abstract 4043)",
+   "assetId": "",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 88,
+   "winLooksLike": "For Legend, a good outcome is approval limited to the 4L+ setting (3+ prior lines) with a warning profile no better than CARVYKTI; a clean neurotoxicity label or a rapid move to earlier lines is negative. posPct is the chance of on-time approval.",
+   "sourceUrl": "https://www.stocktitan.net/news/GILD/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-9quzqlnlkm0d.html"
+  },
+  {
+   "date": "2027-01-25",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Late Jan 2027 (est.)",
+   "certainty": "estimated",
+   "event": "J&J Q4 2026 results: first CARVYKTI Q4 net trade sales print (Q3 was $710M, US $472M)",
+   "assetId": "carvykti-relapsed-refractory-myeloma",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Q4 net trade sales of $730M or more with US sales up sequentially; flat or lower US sales extends the deceleration. Date inferred from J&J's 2026.10.13 Q3 release; J&J has not published the Q4 date on the pages checked.",
+   "sourceUrl": "https://www.stocktitan.net/news/JNJ/johnson-johnson-reports-q3-2026-results-raises-2026-0g7p2bxvmz3v.html"
+  },
+  {
+   "date": "2027-03-10",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mar 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Legend Q4 and FY2026 results with 2027 CARVYKTI outlook and confirmation of FY2026 adjusted profit",
+   "assetId": "carvykti-relapsed-refractory-myeloma",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "FY2026 adjusted net income positive, 2027 growth outlook of low-double digits or better, gross margin held in the high 50s. Last year's results came 2026.03.10; the seed's 2027-02-25 date is unverified.",
+   "sourceUrl": "https://www.stocktitan.net/news/LEGN/legend-biotech-reports-fourth-quarter-and-full-year-2025-results-and-2y78tisir6kt.html"
+  },
+  {
+   "date": "2027-04-14",
+   "windowEnd": "2027-04-20",
+   "dateLabel": "Mid Apr 2027 (est.)",
+   "certainty": "estimated",
+   "event": "J&J Q1 2027 results: CARVYKTI Q1 net trade sales and first read on anito-cel launch effect",
+   "assetId": "carvykti-relapsed-refractory-myeloma",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Sequential US growth resumes and total sales exceed Q4 2026. Date inferred from J&J's October release cadence; not confirmed.",
+   "sourceUrl": "https://www.stocktitan.net/news/JNJ/johnson-johnson-reports-q3-2026-results-raises-2026-0g7p2bxvmz3v.html"
+  },
+  {
+   "date": "2027-05-12",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "May 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Legend Q1 2027 results (CARVYKTI Q1 sales, US earlier-line mix, anito-cel launch effect)",
+   "assetId": "carvykti-relapsed-refractory-myeloma",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Sequential US growth resumes despite the anito-cel launch.",
+   "sourceUrl": "https://www.stocktitan.net/news/LEGN/legend-biotech-reports-third-quarter-2026-results-and-recent-4rwvbyr09t2d.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (est.)",
+   "certainty": "estimated",
+   "event": "First US patient dosed in LB2501 Phase I-A (dose confirmation) after the 2026-10-15 IND clearance",
+   "assetId": "lb2501-b-cell-nhl",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Trial opens and dosing starts in H1 2027. Management gave no start date on the Q3 call.",
+   "sourceUrl": "https://stockanalysis.com/stocks/legn/transcripts/729917-q3-2026/"
+  },
+  {
+   "date": "2027-07-14",
+   "windowEnd": "2027-07-20",
+   "dateLabel": "Mid Jul 2027 (est.)",
+   "certainty": "estimated",
+   "event": "J&J Q2 2027 results: CARVYKTI Q2 net trade sales",
+   "assetId": "carvykti-relapsed-refractory-myeloma",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Year-over-year growth of 10% or more. Date inferred from J&J cadence; not confirmed.",
+   "sourceUrl": "https://www.stocktitan.net/news/JNJ/johnson-johnson-reports-q3-2026-results-raises-2026-0g7p2bxvmz3v.html"
+  },
+  {
+   "date": "2027-08-11",
+   "windowEnd": "2027-08-11",
+   "dateLabel": "Aug 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Legend Q2 2027 results (CARVYKTI sales and margin)",
+   "assetId": "carvykti-relapsed-refractory-myeloma",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Year-over-year growth stays in double digits and gross margin holds near 58%.",
+   "sourceUrl": "https://www.stocktitan.net/news/LEGN/legend-biotech-reports-second-quarter-2026-results-and-recent-nmtqxxtdcdgw.html"
+  },
+  {
+   "date": "2027-10-13",
+   "windowEnd": "2027-10-19",
+   "dateLabel": "Mid Oct 2027 (est.)",
+   "certainty": "estimated",
+   "event": "J&J Q3 2027 results: CARVYKTI Q3 net trade sales",
+   "assetId": "carvykti-relapsed-refractory-myeloma",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Net trade sales above $800M with ex-US growth offsetting slower US share gains. Date inferred from the 2026.10.13 release; not confirmed.",
+   "sourceUrl": "https://www.stocktitan.net/news/JNJ/johnson-johnson-reports-q3-2026-results-raises-2026-0g7p2bxvmz3v.html"
+  },
+  {
+   "date": "2027-11-10",
+   "windowEnd": "2027-11-10",
+   "dateLabel": "Nov 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Legend Q3 2027 results",
+   "assetId": "carvykti-relapsed-refractory-myeloma",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Continued double-digit growth and positive GAAP profit.",
+   "sourceUrl": "https://www.stocktitan.net/news/LEGN/legend-biotech-reports-third-quarter-2026-results-and-recent-4rwvbyr09t2d.html"
+  },
+  {
+   "date": "2027-12-12",
+   "windowEnd": "2027-12-14",
+   "dateLabel": "ASH Dec 2027 (est.; dates unverified)",
+   "certainty": "estimated",
+   "event": "ASH 2027: LB2501 dose-escalation and expansion update; CARVYKTI long-term data",
+   "assetId": "lb2501-b-cell-nhl",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Complete response rates hold above 60% with 12 months of follow-up in B-cell NHL and a clean safety profile. ASH has not published 2027 meeting dates on the page checked.",
+   "sourceUrl": "https://stockanalysis.com/stocks/legn/transcripts/729917-q3-2026/"
+  },
+  {
+   "date": "2028-03-08",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "2027 at earliest; est. H1 2028 or later",
+   "certainty": "estimated",
+   "event": "CARTITUDE-5 (VRd then cilta-cel vs VRd then Rd, newly diagnosed myeloma) progression-free survival topline",
+   "assetId": "carvykti-newly-diagnosed-myeloma",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 68,
+   "winLooksLike": "Statistically significant PFS benefit (hazard ratio near 0.5 or better) with MRD-negativity gains and no early overall survival detriment. Management said the soonest readout is 2027; the study is event-driven and ClinicalTrials.gov (updated 2026-11-03) lists primary completion of 2029-02-14, so the chance it reads out inside this window is below 50%.",
+   "sourceUrl": "https://stockanalysis.com/stocks/legn/transcripts/729917-q3-2026/"
+  },
+  {
+   "date": "2028-03-10",
+   "windowEnd": "2028-03-10",
+   "dateLabel": "Mar 2028 (est.)",
+   "certainty": "estimated",
+   "event": "Legend Q4 and FY2027 results (first full year of company-wide profit, 2028 outlook)",
+   "assetId": "carvykti-relapsed-refractory-myeloma",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "FY2027 CARVYKTI growth at or above 10% and GAAP profit.",
+   "sourceUrl": "https://www.stocktitan.net/news/LEGN/legend-biotech-reports-fourth-quarter-and-full-year-2025-results-and-2y78tisir6kt.html"
+  },
+  {
+   "date": "2028-05-10",
+   "windowEnd": "2028-05-10",
+   "dateLabel": "May 2028 (est.)",
+   "certainty": "estimated",
+   "event": "Legend Q1 2028 results (CARVYKTI sales, first read after any CARTITUDE-5 topline)",
+   "assetId": "carvykti-relapsed-refractory-myeloma",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Double-digit year-over-year growth and positive GAAP profit.",
+   "sourceUrl": "https://www.stocktitan.net/news/LEGN/legend-biotech-reports-second-quarter-2026-results-and-recent-nmtqxxtdcdgw.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "carvykti-relapsed-refractory-myeloma",
+   "drug": "ciltacabtagene autoleucel (cilta-cel)",
+   "brand": "CARVYKTI",
+   "codes": "JNJ-68284528, LCAR-B38M",
+   "indication": "Relapsed/refractory multiple myeloma after at least 1 prior line including a proteasome inhibitor and an immunomodulatory agent, lenalidomide-refractory (US label); earlier-line use in other markets (EU label not re-checked)",
+   "modality": "cell therapy",
+   "target": "BCMA",
+   "mechanism": "Autologous CAR-T with two BCMA-binding domains that kills BCMA-expressing myeloma cells after a single infusion.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 2022-02-28 (4L+) and expanded 2024-04 to 1+ prior line, lenalidomide-refractory; current label revised 2025-10 (REMS removed 2025-06); available at 373 treatment sites in 20 markets at Q3 2026.",
+   "designations": "FDA Breakthrough Therapy and Orphan Drug; EMA PRIME (per 20-F)",
+   "rights": "Legend and Janssen share development, production and commercialization costs and profits or losses 50/50 outside Greater China; in Greater China Legend bears and keeps 70% (20-F). Janssen sells ex-China. Legend books about 50% of net trade sales as collaboration revenue ($353.2M of $710M in Q3 2026).",
+   "econType": "profit_share",
+   "netMarginPct": 20,
+   "econNote": "Legend's collaboration revenue is already about 50% of net trade sales. Steady state on that revenue: gross margin 58% (Q3 2026 actual; high 50s guided for Q4) less sales, distribution and admin of about 10% (Q3 2026 was about 20% before operating leverage; at $1.75B of Legend revenue a fixed base of about $175M is 10%) less maintenance R&D of about 7% = about 41%. 41% x 50% = about 20% of worldwide net trade sales. Draft used 22% on a 37% cost of sales and 11% overhead, both more favourable than Q3 actuals. No third-party royalty found in the 20-F text read.",
+   "peakSalesUSDm": 3500,
+   "peakSalesBasis": "Q3 2026 run-rate $2,840M ($710M x 4); 2026E about $2.7B (Q1 597, Q2 657, Q3 710, Q4 assumed about 730). Management guides double-digit 2027 growth (about $3.0-3.1B), then slower growth as bispecifics and anito-cel take 2L-3L share. Management's $5B+ potential includes first-line, which is modelled separately (1,300 here plus 3,500 = 4,800). No consensus peak figure found.",
+   "currentAnnualSalesUSDm": 2840,
+   "launchYear": 2022.2,
+   "yearsToPeak": 7,
+   "loeYear": 2034.2,
+   "loeBasis": "Biologic exclusivity ends 2034.2 (12 years from 2022-02-28 approval), the only date supported by a source. Patent expiry was not found in the 20-F text read; a 2016-2017 filing family would run to about 2036-2037 (unverified), so 2034.2 is conservative. The draft's 2037 and the seed's 2040 are unverified.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed; no regulatory risk on the current label. Commercial risk is carried in the peak sales and margin inputs. Years to peak is 7 so the S-curve reproduces the actual $2.84B run-rate 4.7 years after launch.",
+   "keyTrial": "CARTITUDE-4 (NCT04181827): Phase 3, n=419 (208 cilta-cel, 211 standard of care), open-label, randomized 1:1 to cilta-cel vs PVd or DPd in lenalidomide-refractory myeloma after 1-3 prior lines",
+   "efficacy": "Median PFS not reached vs 11.8 months, hazard ratio 0.29 (95% CI 0.22-0.39); overall survival hazard ratio 0.55 (0.39-0.79), p=0.0009, at 33.6 months median follow-up (Lancet Oncology, 2026). CARTITUDE-2 cohort A (n=20): 10 patients (50%) alive and progression-free off treatment at 5 years.",
+   "safety": "Boxed warnings: CRS, ICANS, parkinsonism and Guillain-Barre, HLH/MAS, prolonged cytopenia, enterocolitis, secondary hematological malignancies including T-cell malignancies. Label pooled safety (n=285): grade 3 or higher CRS 4%, ICANS 2%, myeloid neoplasms 5% (13/285). CARTITUDE-4: grade 4 adverse events 75% vs 56% (mostly neutropenia); more early deaths in first 10 months than control (29/208, 14% vs 25/211, 12%); treatment-related deaths 3% (6/208), four from infection.",
+   "evidenceGaps": "No head-to-head trial against bispecifics (Tecvayli, Tec-Dara, Talvey) or anito-cel (Gilead is presenting indirect comparisons at ASH); small 5-year dataset (n=20); US growth is slowing in 2L-3L (flat sequentially in Q3 2026).",
+   "nextCatalyst": "J&J Q4 2026 results, about 2027-01-25 (CARVYKTI Q4 sales); Legend Q4/FY2026 results about 2027-03-10",
+   "competition": "Bispecifics (Tecvayli, Talvey, Elrexfio, Lynozyfic) are off-the-shelf and J&J's own Tecvayli worldwide sales rose 76% in Q3 2026 ($312M vs $177M). Anito-cel (Gilead/Arcellx, 4L+ BLA, PDUFA 2026-12-23) is the first new BCMA CAR-T rival and Abecma is a weaker incumbent. NCCN now prefers BCMA CAR-T over T-cell engagers when both are viable.",
+   "categoryName": "BCMA-directed therapies in relapsed/refractory multiple myeloma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Abecma (BMS/2seventy), Tecvayli (J&J), Talvey (J&J), Elrexfio (Pfizer), Lynozyfic (Regeneron), Blenrep (GSK), anito-cel (Gilead/Arcellx)",
+   "risks": [
+    "US growth stalled (flat sequentially in Q3 2026) before anito-cel launches",
+    "J&J favors its own bispecifics and controls commercialization",
+    "Neurotoxicity, secondary malignancy and early-death signals",
+    "2seventy bio (Bristol Myers Squibb) patent suit against Legend and Janssen filed 2026-01-05 in the Unified Patent Court, seeking unspecified damages"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 earnings release (Exhibit 99.1, 6-K)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1801198/000180119826000026/a991earningsreleaseq32026.htm"
+    },
+    {
+     "name": "J&J Q3 2026 results (CARVYKTI $710M, Tecvayli, Talvey)",
+     "date": "2026.10.13",
+     "url": "https://www.stocktitan.net/news/JNJ/johnson-johnson-reports-q3-2026-results-raises-2026-0g7p2bxvmz3v.html"
+    },
+    {
+     "name": "CARVYKTI prescribing information, DailyMed",
+     "date": "2025.10.16",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d040b91-3fb8-41db-ba7f-60a36f06e2c2"
+    },
+    {
+     "name": "CARTITUDE-4 updated analysis, Lancet Oncology (PubMed)",
+     "date": "2026.01.07",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41519141/"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript",
+     "date": "2026.11.10",
+     "url": "https://stockanalysis.com/stocks/legn/transcripts/729917-q3-2026/"
+    },
+    {
+     "name": "Q2 2026 results press release (J&J reconciliation: US $472.0M in Q2)",
+     "date": "2026.08.11",
+     "url": "https://www.stocktitan.net/news/LEGN/legend-biotech-reports-second-quarter-2026-results-and-recent-nmtqxxtdcdgw.html"
+    },
+    {
+     "name": "FY2025 annual report (20-F): collaboration terms, designations, 2seventy suit",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1801198/000180119826000008/legn-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "carvykti-newly-diagnosed-myeloma",
+   "drug": "ciltacabtagene autoleucel (cilta-cel)",
+   "brand": "CARVYKTI",
+   "codes": "JNJ-68284528",
+   "indication": "Newly diagnosed multiple myeloma (CARTITUDE-5 transplant not intended; CARTITUDE-6 transplant eligible)",
+   "modality": "cell therapy",
+   "target": "BCMA",
+   "mechanism": "Single-infusion BCMA CAR-T given after VRd induction in place of continuous lenalidomide maintenance or stem cell transplant.",
+   "stage": "Phase 3",
+   "stageDetail": "CARTITUDE-5 (n=743) and CARTITUDE-6 (n=759) fully enrolled and active, not recruiting; both event-driven; CARTITUDE-5 readout in 2027 at the earliest per management (2026.11.10) but ClinicalTrials.gov lists primary completion of 2029-02-14; CARTITUDE-6 later (primary completion 2033-06).",
+   "designations": "None for this indication",
+   "rights": "Same 50/50 collaboration as line 1 (Greater China 70/30 Legend); trials sponsored by Janssen.",
+   "econType": "profit_share",
+   "netMarginPct": 20,
+   "econNote": "Same collaboration economics as line 1: about 41% margin on Legend's collaboration revenue, Legend revenue is 50% of net trade sales, so about 20% of worldwide sales.",
+   "peakSalesUSDm": 1300,
+   "peakSalesBasis": "Incremental to line 1: first-line cell therapy uptake of about 10-12% of roughly 12,000 US plus EU transplant-ineligible and eligible patients a year at about $450K net, plus Japan, net of cannibalised relapsed-line use. Estimate only; no analyst figure found. Line 1 covers only relapsed use.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 5,
+   "loeYear": 2034.2,
+   "loeBasis": "Same product exclusivity as line 1 (12 years from 2022-02-28); patent date unverified. A 2030 launch leaves only about 4 years before this date, so the line carries little value unless patents run later.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 68,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate 50-58%. Positives: CARTITUDE-4 showed PFS and overall survival gains. Negatives: open-label design, VRd control is below current daratumumab-based standards (management says FDA discussed it and DVRd data will be added), early-death signal in CARTITUDE-4, and no precedent for first-line cell therapy approval. Net equals the base rate.",
+   "keyTrial": "CARTITUDE-5 (NCT04923893): Phase 3, n=743, open-label, VRd then cilta-cel vs VRd then Rd maintenance, newly diagnosed, transplant not planned; primary endpoint PFS",
+   "efficacy": "No results yet. Primary completion listed as 2029-02-14 (estimated); study completion 2036-09. CARTITUDE-6 (NCT05257083, n=759, DVRd then cilta-cel vs DVRd then transplant) has dual primary endpoints PFS and sustained MRD-negative complete response; primary completion 2033-06.",
+   "safety": "No trial data yet. Concern is early deaths and infections in fitter, newly diagnosed patients; CARTITUDE-4 showed 14% vs 12% early deaths and 5% myeloid neoplasms in the pooled label population.",
+   "evidenceGaps": "Control arm VRd is not the current standard for transplant-ineligible patients; no OS data; unknown FDA appetite for MRD as an early endpoint in CARTITUDE-6.",
+   "nextCatalyst": "CARTITUDE-5 PFS topline, 2027 at the earliest, estimated H1 2028 or later",
+   "competition": "Daratumumab-based quadruplets (D-VRd, DRd) are first-line standard; bispecific combinations are in first-line trials (Tecvayli-Darzalex, Elrexfio, Talvey) and anito-cel has a first-line study (GEM-AnitoFIRST). A positive CARTITUDE-5 would be the first cell therapy approved before relapse.",
+   "categoryName": "Newly diagnosed multiple myeloma: BCMA cell therapy and bispecifics",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Darzalex Faspro (J&J), Tecvayli (J&J), Talvey (J&J), Elrexfio (Pfizer), anito-cel (Gilead/Arcellx), Abecma (BMS), Revlimid generics",
+   "risks": [
+    "Readout slips past mid-2028 because events accrue slowly",
+    "VRd control rejected as outdated; filing needs CARTITUDE-6",
+    "Competing bispecific regimens win first-line share",
+    "Remaining cost is an estimate"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT04923893 (CARTITUDE-5)",
+     "date": "2026.11.03",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT04923893"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05257083 (CARTITUDE-6)",
+     "date": "2026.03.17",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05257083"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript",
+     "date": "2026.11.10",
+     "url": "https://stockanalysis.com/stocks/legn/transcripts/729917-q3-2026/"
+    },
+    {
+     "name": "Gilead/Kite ASH 2026 and anito-cel PDUFA release",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/GILD/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-9quzqlnlkm0d.html"
+    }
+   ]
+  },
+  {
+   "id": "lb2501-b-cell-nhl",
+   "drug": "LB2501",
+   "brand": "",
+   "codes": "LB2501",
+   "indication": "Relapsed/refractory B-cell non-Hodgkin lymphoma (autoimmune expansion planned)",
+   "modality": "cell therapy",
+   "target": "CD19/CD20",
+   "mechanism": "In vivo CAR-T: a vector injected into the patient makes T cells express a dual CD19/CD20 CAR without ex vivo manufacturing.",
+   "stage": "Phase 1",
+   "stageDetail": "Investigator-initiated Phase 1 in China (n=19) with an ASH 2026 poster on 2026-12-13; FDA cleared the IND 2026-10-15 for a US Phase I-A (dose confirmation) study with no start date given.",
+   "designations": "None",
+   "rights": "Legend owns it; no partner disclosed in sources reviewed (unverified).",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Wholly owned cell therapy: 35-50 range per guide; in vivo avoids ex vivo manufacturing cost but needs a commercial build and a new vector supply chain; 40 used (draft 45).",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "Late-line NHL CAR-T market of about $3B today plus earlier-line expansion; assumed 25-30% share by 2037. Pure estimate; no analyst figure found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044.5,
+   "loeBasis": "12 years of biologic exclusivity from assumed 2032 approval; patents not reviewed.",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posRationale": "Phase 1 base rate: oncology 5%, hematology 24%; first human data for a new modality, short follow-up (median 4.8 months) and n=19, so 10%. Next catalyst is a data update, which is likely to look good. Launch moved to 2032.5 because the US study has not started and still needs Phase 1B/2 work.",
+   "keyTrial": "Investigator-initiated Phase 1 (China), dose-escalation n=19 (DL1 n=6, DL2 n=8, DL3 n=5), single arm",
+   "efficacy": "DL2: 100% objective response and complete response (n=8); DL3: 60% objective and complete response (n=5); median follow-up 4.8 months (ASH abstract per Q3 call). EHA 2026 earlier cut: 6/6 responses, 5/6 complete responses at DL2.",
+   "safety": "No dose-limiting toxicities, ICANS or deaths reported at ASH cut; at the EHA cut no serious adverse events, and CRS was grade 1-2 with no steroids needed.",
+   "evidenceGaps": "Durability beyond 6 months, US dose selection, vector manufacturing at scale, secondary T-cell malignancy risk of in vivo integration.",
+   "nextCatalyst": "ASH poster 4169 on 2026-12-13",
+   "competition": "Approved autologous CD19 CAR-Ts (Yescarta, Breyanzi, Kymriah) and bispecifics (Columvi, Epkinly) lead lymphoma. In vivo rivals include AstraZeneca/EsoBiotec and Capstan (AbbVie); Pfizer licensed three in vivo autoimmune CAR-T programs in Nov 2026 (terms not verified).",
+   "categoryName": "In vivo CAR-T cell therapy",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Yescarta (Gilead/Kite), Breyanzi (BMS), Kymriah (Novartis), Columvi (Roche), Epkinly (AbbVie/Genmab), Capstan CPTX2309 (AbbVie), EsoBiotec ESO-T01 (AstraZeneca)",
+   "risks": [
+    "Tiny dataset with short follow-up",
+    "Novel vector safety unknown",
+    "US Phase 1/2 has no start date",
+    "Heavy spend before any approval"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 earnings call transcript",
+     "date": "2026.11.10",
+     "url": "https://stockanalysis.com/stocks/legn/transcripts/729917-q3-2026/"
+    },
+    {
+     "name": "Q2 2026 results (EHA LB2501 data)",
+     "date": "2026.08.11",
+     "url": "https://www.stocktitan.net/news/LEGN/legend-biotech-reports-second-quarter-2026-results-and-recent-nmtqxxtdcdgw.html"
+    },
+    {
+     "name": "ASH 2026 presentation preview",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/LEGN/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-1lt3yf6r62ep.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Q3 2026 results 6-K (financial statements)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1801198/000180119826000026/legn-20260930.htm"
+  },
+  {
+   "name": "Q3 2026 earnings release (Exhibit 99.1)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1801198/000180119826000026/a991earningsreleaseq32026.htm"
+  },
+  {
+   "name": "Q3 2026 results press release",
+   "date": "2026.11.10",
+   "url": "https://www.stocktitan.net/news/LEGN/legend-biotech-reports-third-quarter-2026-results-and-recent-4rwvbyr09t2d.html"
+  },
+  {
+   "name": "Q3 2026 earnings call transcript",
+   "date": "2026.11.10",
+   "url": "https://stockanalysis.com/stocks/legn/transcripts/729917-q3-2026/"
+  },
+  {
+   "name": "Q2 2026 results press release",
+   "date": "2026.08.11",
+   "url": "https://www.stocktitan.net/news/LEGN/legend-biotech-reports-second-quarter-2026-results-and-recent-nmtqxxtdcdgw.html"
+  },
+  {
+   "name": "FY2025 annual report 20-F",
+   "date": "2026.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1801198/000180119826000008/legn-20251231.htm"
+  },
+  {
+   "name": "June 2026 public offering pricing",
+   "date": "2026.06.17",
+   "url": "https://finviz.com/news/362529/legend-biotech-corporation-announces-pricing-of-public-offering"
+  },
+  {
+   "name": "stockanalysis LEGN forecast",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/legn/forecast/"
+  },
+  {
+   "name": "stockanalysis LEGN statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/legn/statistics/"
+  },
+  {
+   "name": "finviz LEGN quote",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=LEGN"
+  },
+  {
+   "name": "stocktitan LEGN news list",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/LEGN/"
+  },
+  {
+   "name": "CEO appointment (Ingrid Zhang)",
+   "date": "2026.09.15",
+   "url": "https://www.stocktitan.net/news/LEGN/legend-biotech-appoints-ingrid-zhang-as-chief-executive-o87fpjv8xeg6.html"
+  },
+  {
+   "name": "EDGAR 6-K filing list for Legend",
+   "date": "2026.11.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LEGN&type=6-K&dateb=&owner=include&count=10"
+  }
+ ],
+ "researchNotes": "Changes from the draft: (1) Headquarters is Bridgewater, NJ (77 Corporate Drive; Q3 2026 6-K); the 20-F from March 2026 still shows Somerset. (2) Net margin cut from 22% to 20%: the draft's 11% overhead and 37% cost of sales were better than Q3 actuals (58% gross margin; sales, distribution and admin were about 20% of collaboration revenue before operating leverage, and underlying SG&A was about $94M excluding the $24M credit). (3) LOE moved from 2037 to 2034.2 because only the biologic exclusivity date is sourced; patent expiry could not be found in the 20-F text I could read (parts of the filing were not retrievable), so true exclusivity may run longer, which is upside not modelled. (4) CARTITUDE-5 catalyst moved to a March 2028 midpoint with a note that ClinicalTrials.gov primary completion is 2029-02-14; first-line launch moved from 2029.8 to 2030.0. (5) LB2501 launch moved to 2032.5 and margin to 40%. (6) Draft 2027 sales of $3.15-3.3B overstated double-digit growth; 2026E is about $2.7B so 10-15% growth gives about $3.0-3.1B. (7) Removed the unsourced claims of 10,000-patient capacity and a 99% manufacturing success rate (transcript says capacity is not quantified) and the unsupported '35% over 52 weeks' (the 52-week range is $15.15-$37.50). (8) Anito-cel BLA is for 3+ prior lines, so the draft's 'broad 2L label' framing was wrong; text fixed. (9) Added J&J quarterly CARVYKTI prints (Q1-Q3 2027) and Legend Q1 2028 results, which fall inside the window. (10) Added T-cell malignancy boxed warning, grade 4 event rates and the early-death counts from the label and Lancet Oncology paper; dropped the unverified 60.5-month median PFS for CARTITUDE-2. Verified without change: share count 387,938,033 ordinary = 193.97M ADS, cash 852.5 (460.7 + 391.8), debt 44.1, lease liabilities 123.3, no financing since quarter end, Q3 US sales $472M flat vs Q2 $472.0M (J&J tables), ASH dates 2026-12-12/13, anito-cel PDUFA 2026-12-23, 2seventy suit filed 2026-01-05, designations, 50/50 and 70/30 splits. Unverified: patent expiry; remaining Janssen milestones (20-F shows $350M upfront plus $415M milestones through 2025; $56.0M more recognised in Q2 2026; remainder not disclosed, set to 0); LB2102 upfront and royalty terms; Pfizer in vivo licence terms; LB2501 ownership; Legend and J&J Q4 2026 and later reporting dates (inferred from cadence); ASH 2027 dates; approval status of Lynozyfic, Blenrep, Elrexfio and Abecma comparators; the draft claim that J&J advance repayment explained $89.3M of nine-month cash outflow; the daily price path (stockanalysis shows a 10.3% intraday drop to $21.78 on Nov 10, stocktitan shows a 15.97% close-to-close drop; I used stocktitan). Conflicts: finviz shows 9 Buy and 7 Hold with a $40.63 mean target against stockanalysis 8 Buy and 6 Hold with $40.93; stockanalysis is used. I did not find a corporate presentation; investors.legendbiotech.com returned 403. Left out: LB2102, LB2505, LUCAR-G39D (allogeneic), autoimmune CAR-T programs, a possible Chinese advance pricing agreement (not found in sources read), and 2seventy's damages claim (unspecified). Model check: my approximate re-estimate (not a run of the exact model) of line values after the changes is about $3.5B for line 1, about $0.05-0.1B for line 2 and near zero for LB2501, plus 852.5 cash less 44.1 debt, giving roughly $4.4B or about $22 per diluted ADS, about 25% above $17.64. The draft's $27 came from the 22% margin and 2037 exclusivity. The gap to the $40.93 mean target comes from analysts using richer margins, longer exclusivity and higher peaks; I did not bend inputs toward either, and many targets pre-date the Nov 10 guide-down. The zero value for other assets ignores unallocated pipeline R&D (not quantified) and LB2102 milestone option value.",
+ "valueCase": {
+  "whyCheap": "The shares fell about 16% on 2026-11-10 after Q3 US CARVYKTI sales were flat sequentially at $472M, US growth slowed to 19% from 32%, and management said Q4 and 2027 consensus sits at the high end of its scenarios (slower earlier-line share gains and ex-US launch delays). Q3 GAAP profit was helped by a one-time $24M share-based compensation credit. Stacked on a CEO resignation, a new CEO from Novartis and a June raise at $29.35, investors now price a stalled franchise facing anito-cel and J&J's own bispecifics, and the stock sits near its $15.15 52-week low.",
+  "marketFears": [
+   "US CARVYKTI growth has stalled and anito-cel (FDA date 2026-12-23) will cap 2L-3L share",
+   "J&J favors its own bispecifics, whose worldwide sales rose 76% in Q3 2026",
+   "In vivo CAR-T and bispecifics make autologous cell therapy obsolete before first-line approval",
+   "Leadership churn and cash spent on the in vivo pipeline instead of returned profit"
+  ],
+  "closesGap": [
+   {
+    "event": "Anito-cel FDA decision and label",
+    "date": "2026-12-23"
+   },
+   {
+    "event": "J&J Q4 2026 results with CARVYKTI Q4 net trade sales",
+    "date": "2027-01-25"
+   },
+   {
+    "event": "Legend Q4/FY2026 results and 2027 outlook",
+    "date": "2027-03-10"
+   },
+   {
+    "event": "Legend Q1 2027 results (first quarter with anito-cel on market)",
+    "date": "2027-05-12"
+   },
+   {
+    "event": "CARTITUDE-5 PFS topline (2027 at earliest; may slip past mid-2028)",
+    "date": "2028-03-08"
+   }
+  ],
+  "trapRisks": [
+   "Legend gets only half of collaboration profit and J&J controls commercial decisions and sells competing bispecifics",
+   "Sales peak near $3B (below the modelled 3.5B) as bispecifics and anito-cel take share",
+   "CARTITUDE-5 fails, reads out after 2028 or the VRd control is rejected, removing the first-line option; with exclusivity modelled to 2034, a late first-line launch adds little",
+   "A Chinese tax change, the 2seventy patent suit (unspecified damages) or heavy in vivo R&D spend absorb profit; a take-under by J&J or Novartis could cap upside"
+  ],
+  "financing": "Cash of $852.5M covers about 24 quarters at the Q3 operating cash burn of $35.9M or about 18 quarters at the nine-month average of $47M, and management guides to company-wide adjusted profit in FY2026. No financing is needed; the J&J advance has only $44.1M left. A $200M raise at $17.64 would issue about 11.3M ADS (5.8% dilution).",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "The sequential flat US sales and guide-down explain most of the fall, and the model already uses a $3.5B relapsed-line peak, 20% margin and 2034 exclusivity. The remaining 20-25% upside to about $22 per ADS is within model error and depends on CARVYKTI holding double-digit growth through 2027."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "CARVYKTI (ciltacabtagene autoleucel, BCMA CAR-T)",
+  "reason": "CARVYKTI is approved for relapsed/refractory myeloma after 1+ prior line and is backed by the open-label Phase 3 CARTITUDE-4 (PFS hazard ratio 0.29, OS hazard ratio 0.55). It has a $2.84B run-rate, NCCN preference over T-cell engagers when both are viable, and 20% of worldwide sales as Legend's profit share (Janssen holds the other half and controls commercialization). The only sourced exclusivity date is biologic exclusivity to 2034, short of the 2035 Franchise bar, and the second leg is unproven (first-line CARTITUDE-5 and -6 have no data, and LB2501 is a 19-patient Phase 1).",
+  "exclusivityThrough": "2034",
+  "threats": [
+   "Bispecifics (J&J's own Tecvayli, up 76% worldwide in Q3 2026, plus Talvey, Elrexfio and Lynozyfic) and Gilead/Arcellx anito-cel (FDA date 2026-12-23, 4L+) could cap 2L-3L share, and US sales were already flat sequentially in Q3 2026 at $472M.",
+   "J&J controls commercialization and sells competing bispecifics, while Legend keeps only half of the profit (about 20% of worldwide sales), so sales that stall near $3B leave little profit for Legend.",
+   "First-line expansion is uncertain: CARTITUDE-5 is open-label against an outdated VRd control and may not read out until 2028 or later, so a 2030 launch would leave only about 4 years before 2034 exclusivity ends; boxed-warning safety signals (early deaths, secondary T-cell malignancies), the 2seventy/BMS patent suit and in vivo CAR-T or bispecifics making autologous therapy obsolete add further risk."
+  ],
+  "checked": true
+ },
+ "gapCase": {
+  "date": "2026-11-29",
+  "rank": 11,
+  "of": 12,
+  "ranks": {
+   "payoff": 11,
+   "timing": 8,
+   "regret": 6
+  },
+  "reasons": {
+   "payoff": "The J&J Q4 CARVYKTI print at 35% good ($15.1) versus 65% bad ($12.6) gives an expected $13.48, -23.6% on $17.64, because both outcomes sit below the price.",
+   "timing": "The J&J Q4 CARVYKTI print in late Jan 2027 is early and needs no financing ($853M cash), but one quarter cannot tell a $3.0B peak from $3.5B and the $7.05 structural charge puts after-cost value at $15.1, below the $17.64 price.",
+   "regret": "A soft CARVYKTI Q4 print leaves about $12.6 against $17.64 (about -29%) and the after-cost value of $15.1 is already below the price, cushioned only by $853M of cash covering about 4.5 years of burn with no raise needed."
+  },
+  "cause": "US CARVYKTI sales stalled in Q3 2026 (US flat sequentially at $472M) and management said Q4 and 2027 consensus sits at the high end of its own scenarios, so the market prices a franchise squeezed by anito-cel and J&J's own bispecifics, with thin profit left for Legend after its own costs.",
+  "causeType": "launch execution",
+  "structuralPart": "About $7.05 per share that no dated event settles. (1) Uncharged pipeline R&D: R&D was $95.3M in Q3 2026 ($381M a year) and the model charges none of it beyond each drug's own development cost. Charging about half, $190M a year, over the 7.3 years to the 2034.2 exclusivity end at 10.5% (annuity factor 4.93) is $937M, or $4.68 per diluted share; the half is a judgment, not a recorded figure. (2) Overhead: the Q3 SG&A of $69.8M included a one-time $24M credit, so the 19% of worldwide sales left after cost of collaboration revenue and SG&A is flattered. Charging the $96M a year ($24M x 4) that the credit hid is $473M, or $2.37 per share. Lease liabilities ($123.3M) are not deducted because rent is already in operating costs. J&J's half of the profit is already excluded by the 20% share kept.",
+  "valueAfterCosts": 15.1,
+  "valueAfterCostsBasis": "$22.18 model value less $4.68 R&D ($190M a year x 4.93 / 200M diluted shares) less $2.37 SG&A ($96M a year x 4.93 / 200M) less $0 dilution (no raise needed) = about $15.1, about 14% below the $17.64 price; range about $13 if SG&A gets no leverage to about $17.5 on an R&D-only charge, before any unvalued option value.",
+  "events": [
+   {
+    "event": "FDA decision on Gilead/Arcellx anito-cel (BCMA CAR-T), relapsed/refractory myeloma after 3 or more prior lines",
+    "date": "2026-12-23",
+    "dateBasis": "regulatory date",
+    "goodOutcome": "Approval limited to 4L+ (3+ prior lines) with a safety and neurotoxicity label no better than CARVYKTI and no near-term path to 2L-3L. On-time approval is about 87%, but a label no better than CARVYKTI is only about 58% likely given approval, so the joint chance is about 50%. A 4L+ approval is the expected result and adds nothing to the model value; only a clean label or a quick move to earlier lines moves the shares (bad case about a third of the $2.55 per share a $3.0B peak would remove, my estimate).",
+    "probGoodPct": 50,
+    "valueIfGood": 15.1,
+    "valueIfBad": 14.3,
+    "settles": "little of it"
+   },
+   {
+    "event": "J&J Q4 2026 results: first CARVYKTI Q4 net trade sales print (J&J has not published the date; window 2027-01-25 to 2027-01-31)",
+    "date": "2027-01-28",
+    "dateBasis": "estimate",
+    "goodOutcome": "Q4 net trade sales of $745M or more (about 5% above Q3's $710M, roughly what the Street's 2026 total implies) with US sales above $472M. The record's bar of $730M is probably below consensus and would not re-rate the shares. One quarter cannot tell a $3.0B peak from a $3.5B one, so even a good print leaves the model value after costs near $15.1.",
+    "probGoodPct": 35,
+    "valueIfGood": 15.1,
+    "valueIfBad": 12.6,
+    "settles": "part of it"
+   },
+   {
+    "event": "Legend Q4 and FY2026 results with 2027 CARVYKTI outlook (last year's came 2026-03-10; 2027 date not announced)",
+    "date": "2027-03-10",
+    "dateBasis": "estimate",
+    "goodOutcome": "FY2026 adjusted net income positive, a 2027 CARVYKTI growth outlook of 15% or more (consensus 2027 revenue is +17.6%; management has only said double-digit), gross margin held in the high 50s and SG&A falling. Low-double-digit growth would be a miss against consensus. Management already reaffirmed 2026 profit and double-digit 2027 growth on the Q3 call, so little of this is new. Bad case: an outlook below 10% implies a peak near $3.15B, about $1.79 per share less.",
+    "probGoodPct": 40,
+    "valueIfGood": 15.1,
+    "valueIfBad": 13.3,
+    "settles": "little of it"
+   },
+   {
+    "event": "CARTITUDE-5 progression-free survival topline (first-line myeloma, VRd then cilta-cel vs VRd then Rd)",
+    "date": "2028-04-19",
+    "dateBasis": "estimate",
+    "goodOutcome": "Statistically significant PFS benefit (hazard ratio near 0.5 or better) with MRD-negativity gains and no early overall survival detriment. The chance shown is the joint chance of reading out by 30 Nov 2028 (about 30%, because ClinicalTrials.gov lists primary completion as 2029-02-14 and management said only that 2027 is the soonest) and a good result (68%, the record's figure): 0.30 x 0.68 = about 20%. The date is the midpoint of the record's 2028-03-08 to 2028-05-31 window and may slip well past it. Model swing +0.61 / -1.29 per share.",
+    "probGoodPct": 20,
+    "valueIfGood": 15.7,
+    "valueIfBad": 13.8,
+    "settles": "little of it"
+   }
+  ],
+  "decisiveEvent": 1,
+  "financingBefore": "None needed. Cash and time deposits are $853M ($460.7M plus $391.8M) against $44.1M of debt (the J&J advance). Operating cash burn was $35.9M in Q3 and $141.9M over nine months ($189M a year), so cash covers about 4.5 years at the nine-month rate (about 5.9 years at the Q3-only rate). Management reaffirmed company-wide adjusted profit for FY2026. For scale, a $200M raise at $17.64 would add about 11.3M ADS (5.8%), but nothing requires it before the January 2027 print.",
+  "dilutionPct": 0,
+  "resolved12Pct": 22,
+  "resolved24Pct": 32,
+  "newsSince": "2026-11-27: Legend announced an investor event with a webcast on 2026-12-13 during ASH (New Orleans) on CARVYKTI and LB2501, confirmed in the Stock Titan news list. No financing, guidance change, FDA action or change to any event date was found. The anito-cel action date of 2026-12-23 is confirmed in Gilead's own release and its 4 Nov ASH release; no later update was found. None of the listed events has happened yet.",
+  "objection": "The model's 20% profit share is closer to an end-state margin than to what Legend earns today: Q3 profit after R&D was only a few percent of worldwide sales, and SG&A was flattered by a one-time $24M credit, so after realistic costs the model value is near $15, below the $17.64 price. None of the dated events can tell a $3.0B peak from a $3.5B one, a good print at or below consensus need not re-rate the stock, and CARTITUDE-5 is unlikely to read out before late 2028.",
+  "sources": [
+   {
+    "name": "Legend Q3 2026 earnings release, Exhibit 99.1 (SEC): sales, cash, burn, R&D, SG&A, leases, share count",
+    "url": "https://www.sec.gov/Archives/edgar/data/1801198/000180119826000026/a991earningsreleaseq32026.htm"
+   },
+   {
+    "name": "Legend Q3 2026 earnings call transcript: Q4/2027 consensus at the high end of management's scenarios, double-digit 2027 growth, CARTITUDE-5 soonest 2027",
+    "url": "https://stockanalysis.com/stocks/legn/transcripts/729917-q3-2026/"
+   },
+   {
+    "name": "stockanalysis LEGN forecast: consensus revenue and price targets",
+    "url": "https://stockanalysis.com/stocks/legn/forecast/"
+   },
+   {
+    "name": "Gilead press release on the Arcellx acquisition: anito-cel BLA for fourth line, action date 23 Dec 2026",
+    "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-to-acquire-arcellx-to-maximize-long-term-potential-of-anito-cel"
+   },
+   {
+    "name": "Stock Titan: Gilead and Kite ASH 2026 release (anito-cel PDUFA 23 Dec 2026)",
+    "url": "https://www.stocktitan.net/news/GILD/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-9quzqlnlkm0d.html"
+   },
+   {
+    "name": "ClinicalTrials.gov record for CARTITUDE-5 (NCT04923893): primary completion 2029-02-14 est., updated 2026-11-03",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT04923893"
+   },
+   {
+    "name": "Stock Titan LEGN news list: latest item 27 Nov 2026 (ASH investor webcast 13 Dec 2026)",
+    "url": "https://www.stocktitan.net/news/LEGN/"
+   },
+   {
+    "name": "Legend FY2025 results release dated 10 March 2026 (basis for the March date)",
+    "url": "https://www.stocktitan.net/news/LEGN/legend-biotech-reports-fourth-quarter-and-full-year-2025-results-and-2y78tisir6kt.html"
+   },
+   {
+    "name": "J&J Q3 2026 release: CARVYKTI $710M worldwide, $472M US; no Q4 date stated",
+    "url": "https://www.stocktitan.net/news/JNJ/johnson-johnson-reports-q3-2026-results-raises-2026-0g7p2bxvmz3v.html"
+   }
+  ],
+  "_editorNote": "Replaced the claim that management guided to the high end of consensus with the correct reading (consensus is at the high end of its scenarios), charged SG&A and R&D over the full 7.3 years to 2034 to get $15.1 instead of $18.6, and cut the anito-cel odds to 50%, the J&J print to 35% with a $745M bar, and CARTITUDE-5 to a 20% joint chance. Also moved the Legend results date to 2027-03-10 (it had fallen on a Saturday), fixed the runway to 4.5 years, cut the resolution odds to 22% and 32%, and recomputed the bad-case values on the cost-adjusted base."
+ }
+}

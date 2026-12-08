@@ -1,0 +1,557 @@
+{
+ "id": "pulmonary-fibrosis",
+ "name": "Idiopathic and progressive pulmonary fibrosis",
+ "area": "Respiratory",
+ "definition": "Idiopathic pulmonary fibrosis (IPF) is a chronic, fatal scarring lung disease of unknown cause, mostly in people over 60. Progressive pulmonary fibrosis (PPF) covers other fibrosing interstitial lung diseases (for example autoimmune and hypersensitivity-related) whose lung function keeps falling despite treatment.",
+ "epidemiology": "Roughly 100,000 to 150,000 people live with IPF in the US and about 3 million worldwide, with median survival of 3 to 5 years from diagnosis (unverified, from memory). PPF develops in an estimated 15 to 40% of patients with non-IPF fibrosing lung disease (unverified); many patients in both groups are untreated or on a single antifibrotic.",
+ "standardOfCare": "First-line IPF therapy is an oral antifibrotic, nintedanib (Ofev) or pirfenidone (Esbriet and generics), which roughly halve the rate of forced vital capacity (FVC) decline but do not stop it. Boehringer Ingelheim's nerandomilast (Jascayd) was approved for IPF in October 2025 and for PPF in December 2025 and can be taken with nintedanib or pirfenidone; nintedanib has been approved for progressive fibrosing disease since 2020. Lung transplant and symptom care remain the only options after failure.",
+ "standardOfCareShort": "Nintedanib, pirfenidone, nerandomilast (Jascayd)",
+ "marketSize": "Ofev (nintedanib) had worldwide sales of EUR 3.8 billion (about USD 4.3 billion) in 2025, up 5% at constant currency; Boehringer expects it to decline as Jascayd takes share. Roche does not report Esbriet separately (it is outside Roche's top-20 product table) and pirfenidone has faced US generics since 2022 (unverified); Jascayd sales are not disclosed.",
+ "unmetNeed": "No approved drug stops or reverses fibrosis, and approved agents cut one-year FVC loss by only about 64 to 193 mL against placebo, with 15 to 21% of treated patients stopping for adverse events. Patients need add-on mechanisms that improve lung function and cut exacerbations and death, and better tolerability.",
+ "drugs": [
+  {
+   "drug": "treprostinil (inhaled)",
+   "brand": "Tyvaso",
+   "company": "United Therapeutics Corporation",
+   "ticker": "UTHR",
+   "tracked": true,
+   "trackedTicker": "UTHR",
+   "mechanism": "Inhaled prostacyclin analogue acting on IP, EP2 and DP1 receptors; thought to slow fibrosis through antifibrotic prostanoid signalling as well as vasodilation",
+   "modality": "Small molecule, nebulized inhalation",
+   "status": "Filed",
+   "statusDetail": "Supplemental NDA for nebulized Tyvaso in IPF accepted 2026-09-02 on standard review; FDA action date late April 2027 (2027-04-26 per company record). Ferrer has filed with the European Medicines Agency (per company record; not confirmed on pages opened). PPF: Phase 3 TETON-PPF fully enrolled (754 patients, August 2026), topline H2 2027.",
+   "dosing": "Nebulized, 12 breaths four times a day after titration; the 2027 launch is nebulizer only (Tyvaso DPI and soft mist inhaler not studied in IPF)",
+   "keyTrial": "TETON-1 (n=598, US and Canada) and TETON-2 (n=593, rest of world): Phase 3, randomized, double-blind, placebo-controlled, 52 weeks, about 76% on background nintedanib or pirfenidone",
+   "efficacy": "Difference in median FVC change vs placebo at week 52: +130.1 mL (95% CI 82.2 to 178.1) in TETON-1, +95.6 mL (52.2 to 139.0) in TETON-2, +111.8 mL pooled (79.7 to 144.0). Clinical worsening hazard ratio 0.67 (TETON-1), 0.71 (TETON-2), 0.69 pooled; pooled acute exacerbation hazard ratio 0.52; all-cause death hazard ratio 0.70 (95% CI 0.47 to 1.05, p=0.086).",
+   "safety": "Cough 54.8% vs 33.1% (TETON-1) and 48.3% vs 24.1% (TETON-2). Discontinuation for any reason 40.5% vs 32.8% and 33.6% vs 24.7%; adverse events drove 20.7% vs 14.7% in TETON-1 and about half of discontinuations in TETON-2. Pooled deaths 6.9% vs 9.4%.",
+   "differentiation": "Adds a placebo-controlled FVC benefit and a clinical worsening reduction on top of standard antifibrotics, at the cost of a four-times-daily nebulizer and cough.",
+   "annualSalesUSDm": 2015,
+   "salesYear": "Annualised Q3 2026 (DPI USD 378.5m plus nebulized USD 125.3m, times 4); pulmonary hypertension only, no IPF sales yet",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42149993"
+  },
+  {
+   "drug": "nintedanib",
+   "brand": "Ofev",
+   "company": "Boehringer Ingelheim",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Intracellular tyrosine kinase inhibitor (VEGFR, FGFR, PDGFR)",
+   "modality": "Small molecule, oral capsule",
+   "status": "Approved",
+   "statusDetail": "US approved for IPF 2014; SSc-ILD 2019; progressive fibrosing ILD 2020. EU generic (Accord) received a positive opinion in February 2024; US generic timing not verified.",
+   "dosing": "150 mg orally twice daily with food (100 mg twice daily in mild hepatic impairment)",
+   "keyTrial": "INPULSIS-1 and -2 (IPF, 52 weeks, placebo; n about 1,066 combined, unverified); INBUILD (progressive fibrosing ILD, placebo)",
+   "efficacy": "IPF one-year FVC decline vs placebo: -60 vs -191 mL (label Study 1), -115 vs -240 mL (INPULSIS-1) and -114 vs -207 mL (INPULSIS-2), differences 131, 125 and 94 mL. Progressive ILD (INBUILD): -81 vs -188 mL, difference 107 mL (95% CI 65 to 148).",
+   "safety": "IPF pooled label studies: diarrhea 62% vs 18%, nausea 24% vs 7%, liver enzyme elevation 14% vs 3%, bleeding 10% vs 7%; discontinuation for adverse reactions 21% vs 15%. Liver tests needed at baseline, then regularly in the first 3 months and periodically after; no boxed warning.",
+   "differentiation": "Only antifibrotic approved for IPF, systemic sclerosis ILD and progressive fibrosing ILD, with a decade of use.",
+   "annualSalesUSDm": 4300,
+   "salesYear": "2025 (EUR 3.8bn)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=da1c9f37-779e-4682-816f-93d0faa4cfc9"
+  },
+  {
+   "drug": "pirfenidone",
+   "brand": "Esbriet",
+   "company": "Roche (Genentech); generics",
+   "ticker": "RHHBY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral antifibrotic and anti-inflammatory agent; exact target unknown (reduces TGF-beta signalling)",
+   "modality": "Small molecule, oral capsule or tablet",
+   "status": "Approved",
+   "statusDetail": "US approved for IPF October 2014 (tablet 2017); US generics since 2022 (unverified). Not approved for PPF.",
+   "dosing": "801 mg orally three times daily with food after a 14-day titration",
+   "keyTrial": "Label Study 1 (ASCEND, IPF, 52 weeks, placebo; n=555 unverified); label Studies 2 and 3 (CAPACITY 004 and 006, 72 weeks)",
+   "efficacy": "Study 1 FVC decline at week 52: -235 vs -428 mL (difference 193 mL). Of the two 72-week studies, Study 2 was positive (157 mL difference) and Study 3 showed no significant difference.",
+   "safety": "Nausea 36% vs 16%, rash 30% vs 10%, diarrhea 26% vs 20%, photosensitivity 9% vs 1%; discontinuation for adverse events 14.6% vs 9.6%. Liver tests monthly for 6 months then every 3 months; no boxed warning.",
+   "differentiation": "Lowest-cost antifibrotic after US generic entry, but three-times-daily dosing, rash and photosensitivity limit use, and co-use roughly halves nerandomilast trough levels.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not separately reported by Roche (absent from FY2025 top-20 table); 0 means undisclosed, not unmarketed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e"
+  },
+  {
+   "drug": "nerandomilast",
+   "brand": "Jascayd",
+   "company": "Boehringer Ingelheim",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Preferential phosphodiesterase 4B (PDE4B) inhibitor",
+   "modality": "Small molecule, oral tablet",
+   "status": "Approved",
+   "statusDetail": "US approved for IPF October 2025 and PPF December 2025; EU authorized July 2026. Management said in March 2026 that uptake is tracking above Ofev's launch.",
+   "dosing": "18 mg orally twice daily, with or without food; 9 mg twice daily only if 18 mg is not tolerated (not with pirfenidone)",
+   "keyTrial": "FIBRONEER-IPF (n=1,177, 52 weeks, placebo, 77.7% on background antifibrotic) and FIBRONEER-ILD (n=1,178, PPF, 52 weeks, placebo, 43.5% on nintedanib)",
+   "efficacy": "FVC difference vs placebo at week 52 for 18 mg (label): 64 mL (95% CI 25 to 102) in IPF and 65 mL (30 to 101) in PPF. Key composite of exacerbation, respiratory hospitalization or death missed significance in both (IPF hazard ratio 1.17; PPF 0.77, 95% CI 0.59 to 1.01); PPF all-cause mortality hazard ratio 0.51 (not multiplicity-controlled).",
+   "safety": "IPF 18 mg vs placebo: diarrhea 42% vs 17% (62% vs 28% with nintedanib), weight decrease 11% vs 8%; discontinuation for adverse reactions 15% vs 11%. No boxed warning; PPF neoplasms 5% vs 3%.",
+   "differentiation": "First new IPF mechanism in over a decade, approved in both IPF and PPF, usable alone or on top of nintedanib, with simple twice-daily oral dosing.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Launched Q4 2025; sales not disclosed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa1b14c6-957f-d326-5099-911bfe33e391"
+  },
+  {
+   "drug": "admilparant",
+   "brand": "",
+   "company": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Lysophosphatidic acid receptor 1 (LPA1) antagonist",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "ALOFT-IPF met its primary endpoint at 60 mg (topline 2026-10-12); BMS will meet health authorities and gave no filing date. ALOFT-PPF topline expected early 2027.",
+   "dosing": "Orally twice daily (60 mg or 120 mg in Phase 3)",
+   "keyTrial": "ALOFT-IPF (n=1,255, 52 weeks, 60 mg, 120 mg or placebo, background antifibrotics allowed); ALOFT-PPF (n about 1,057, with or without background antifibrotic)",
+   "efficacy": "ALOFT-IPF: 60 mg significantly improved absolute FVC change at week 52 vs placebo; 120 mg slowed decline but missed significance; no effect sizes released. Phase 2 (26 weeks, 60 mg twice daily): percent-predicted FVC decline -1.2 vs -2.7 points in IPF (difference 1.4, 95% CI -0.1 to 3.0) and -1.1 vs -4.3 in PPF (difference 3.2, 0.7 to 5.7).",
+   "safety": "BMS reports both Phase 3 doses well tolerated, with adverse-event discontinuations low and similar to placebo (no rates released). Phase 2 showed transient day-1 blood pressure falls, larger than placebo; ALOFT-IPF opened with a 60-patient single-blind cohort whose primary endpoint was syncope.",
+   "differentiation": "Oral antifibrotic with a new mechanism and a Phase 3 hit in IPF, but a flat dose response (120 mg missed) and no effect size yet.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx"
+  },
+  {
+   "drug": "treprostinil palmitil inhalation powder (TPIP)",
+   "brand": "",
+   "company": "Insmed (to be acquired by Sanofi)",
+   "ticker": "INSM",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Prodrug of treprostinil (prostacyclin analogue) delivered as a dry powder to the lung",
+   "modality": "Small molecule, dry powder inhaler",
+   "status": "Phase 3",
+   "statusDetail": "Insmed describes PALM-PPF as started (release of 2026-10-15; registry lists a 2026-12-01 estimated start); PALM-IPF start expected H1 2027. Sanofi agreed on 2026-11-24 to buy Insmed for USD 175 a share (about USD 41.0bn), closing expected H1 2027.",
+   "dosing": "Inhaled dry powder once daily, titrated from 80 mcg up to 1,280 mcg, for up to 104 weeks",
+   "keyTrial": "PALM-PPF (NCT07805785, n=800, placebo-controlled, FVC at week 52, primary completion 2030-08)",
+   "efficacy": "No controlled data in IPF or PPF yet.",
+   "safety": "No fibrosis safety data; as an inhaled prostacyclin analogue, cough is the expected signal (inference).",
+   "differentiation": "Once-daily dry-powder competitor to Tyvaso in fibrosis, years behind: PPF primary completion is August 2030.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07805785"
+  },
+  {
+   "drug": "pirfenidone inhalation solution (AP01)",
+   "brand": "",
+   "company": "Avalyn Pharma",
+   "ticker": "AVLN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Inhaled formulation of pirfenidone (same antifibrotic action, lung-targeted)",
+   "modality": "Small molecule, nebulized inhalation (eFlow nebulizer)",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2b MIST in PPF fully enrolled in June 2026 (398 patients vs 375 target); 12-month topline expected H2 2027. No Phase 3 announced.",
+   "dosing": "Inhaled by eFlow nebulizer; schedule not verified",
+   "keyTrial": "MIST (NCT06329401, n=398, PPF, 52 weeks, randomized, double-blind, placebo-controlled)",
+   "efficacy": "No controlled data reported to date in the sources checked.",
+   "safety": "Aims to cut the systemic nausea, rash and photosensitivity of oral pirfenidone; no PPF safety data yet.",
+   "differentiation": "Targets better tolerability of pirfenidone by delivering it to the lung.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/AVLN/"
+  },
+  {
+   "drug": "buloxibutid",
+   "brand": "",
+   "company": "Vicore Pharma",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Angiotensin II type 2 (AT2) receptor agonist acting on alveolar epithelial cells",
+   "modality": "Small molecule, oral",
+   "status": "Phase 2",
+   "statusDetail": "ASPIRE (registry Phase 2, described by the company as Phase 2b) is fully enrolled; primary completion estimated May 2027.",
+   "dosing": "Orally twice daily (50 mg or 100 mg)",
+   "keyTrial": "ASPIRE (NCT06588686, n=378, IPF, 52 weeks, placebo-controlled, primary endpoint absolute FVC change in mL)",
+   "efficacy": "No Phase 2b data yet; earlier Phase 2a results not verified in this session.",
+   "safety": "Not verified.",
+   "differentiation": "Epithelial repair mechanism, a different approach from antifibrotics, with a readout ahead of most competitors.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06588686"
+  },
+  {
+   "drug": "rentosertib",
+   "brand": "",
+   "company": "Insilico Medicine",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "TNIK (Traf2- and Nck-interacting kinase) inhibitor, discovered with generative AI",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 in IPF started 2026-09-09 (n=320, recruiting, primary completion 2029-10).",
+   "dosing": "Orally once daily (Phase 3 dose not given in the registry; 60 mg once daily was the best Phase 2a arm)",
+   "keyTrial": "Phase 2a (n=71, 12 weeks, placebo-controlled); Phase 3 NCT07687459 (annual rate of FVC decline over 52 weeks, placebo)",
+   "efficacy": "Phase 2a, 60 mg once daily: FVC +98.4 mL (95% CI 10.9 to 185.9; n=18) vs -20.3 mL on placebo (n=17) over 12 weeks; small sample, wide intervals.",
+   "safety": "Any adverse event in 83.3% on 60 mg once daily vs 70.6% on placebo; liver toxicity and diarrhea were the main reasons for stopping.",
+   "differentiation": "FVC rose above baseline on 60 mg in Phase 2a, but data are 12 weeks in 18 patients.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07687459"
+  },
+  {
+   "drug": "bexotegrast",
+   "brand": "",
+   "company": "Pliant Therapeutics",
+   "ticker": "PLRX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Dual alpha-v beta-6 and alpha-v beta-1 integrin inhibitor (blocks TGF-beta activation)",
+   "modality": "Small molecule, oral",
+   "status": "Discontinued",
+   "statusDetail": "BEACON-IPF terminated in 2025 on a data safety monitoring board recommendation (study end April 2025); Pliant now focuses on oncology and RNA delivery.",
+   "dosing": "Orally once daily (160 mg or 320 mg)",
+   "keyTrial": "BEACON-IPF (NCT06097260, registry Phase 2, 320 randomized 1:1:1 to 160 mg, 320 mg or placebo, 52-week design)",
+   "efficacy": "Only 3 to 4 patients per arm reached week 52, so the primary FVC analysis (n=1 to 2 per arm) is uninterpretable. Progression composite (10% FVC fall, hospitalization, exacerbation or death) hazard ratio vs placebo 3.31 (160 mg) and 5.36 (320 mg).",
+   "safety": "Registry results: serious adverse events 6 (placebo), 17 (160 mg), 21 (320 mg); deaths 0, 6 and 4. IPF worsening was the most common serious event (1, 6 and 8 patients).",
+   "differentiation": "Read-across: a Phase 2a signal turned into harm in the larger trial, a reminder of the high failure rate for new IPF mechanisms.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06097260"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted change in FVC at week 52 in IPF",
+   "unit": "mL",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial: pirfenidone and nintedanib trials (2008-2014) mostly enrolled untreated patients, while TETON and FIBRONEER-IPF allowed 76 to 78% background antifibrotic use. TETON reports differences in median change; the others report adjusted means.",
+   "values": [
+    {
+     "drug": "treprostinil (inhaled)",
+     "value": 111.8,
+     "note": "TETON-1 and -2 pooled, median-based, add-on in about 76% of patients"
+    },
+    {
+     "drug": "nintedanib",
+     "value": 109.5,
+     "note": "Simple average of INPULSIS-1 (125.3) and INPULSIS-2 (93.7), adjusted annual rate, 52 weeks"
+    },
+    {
+     "drug": "pirfenidone",
+     "value": 193,
+     "note": "Label Study 1 (ASCEND), -235 vs -428 mL; Study 3 showed no significant difference"
+    },
+    {
+     "drug": "nerandomilast",
+     "value": 64,
+     "note": "FIBRONEER-IPF 18 mg twice daily, FDA label (publication: 68.8 mL)"
+    }
+   ]
+  },
+  {
+   "name": "Discontinuation due to adverse events on active drug, IPF trials (52 weeks)",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Definitions differ: the TETON figure is adverse-event discontinuation in TETON-1 only (overall discontinuation was 33.6 to 40.5%), and the older trials ran 52 to 72 weeks; placebo rates range 10 to 15%.",
+   "values": [
+    {
+     "drug": "treprostinil (inhaled)",
+     "value": 20.7,
+     "note": "TETON-1 vs 14.7% placebo"
+    },
+    {
+     "drug": "nintedanib",
+     "value": 21,
+     "note": "Label pooled IPF studies vs 15% placebo"
+    },
+    {
+     "drug": "pirfenidone",
+     "value": 14.6,
+     "note": "Label pooled studies vs 9.6% placebo"
+    },
+    {
+     "drug": "nerandomilast",
+     "value": 15,
+     "note": "FIBRONEER-IPF 18 mg vs 11% placebo"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "UTHR",
+   "assetId": "tyvaso-ipf",
+   "drug": "treprostinil (inhaled)",
+   "verdict": "Differentiated",
+   "summary": "Pooled TETON-1 and -2 showed a +111.8 mL difference in median 52-week FVC change over placebo, on top of antifibrotics in 76% of patients, plus a 31% lower risk of clinical worsening. Cross-trial the FVC effect is similar to nintedanib's and above nerandomilast's, but a four-times-daily nebulizer, cough and higher discontinuation point to an add-on niche, with FDA action due late April 2027.",
+   "efficacyVs": "Pooled +111.8 mL is similar to nintedanib (about 110 mL in INPULSIS) and above nerandomilast 18 mg (+64 mL), but TETON used medians and measured the effect on top of antifibrotics. Clinical worsening hazard ratio 0.69 is not directly comparable with Jascayd's exacerbation, hospitalization or death composite, which missed significance in IPF (hazard ratio 1.17); overall survival was not significant (hazard ratio 0.70, p=0.086).",
+   "safetyVs": "Cough in about half of patients (vs 24 to 33% on placebo) and adverse-event discontinuation of 20.7% in TETON-1 match nintedanib (21%) and exceed nerandomilast (15%); there is no liver monitoring and little gastrointestinal burden. Pooled deaths were lower (6.9% vs 9.4%).",
+   "convenienceVs": "Four nebulizer sessions a day is the heaviest regimen in the class versus oral twice-daily Jascayd or Ofev; the dry powder and soft mist devices are not yet studied in IPF.",
+   "timingAndCommercial": "Tyvaso would be the next IPF approval after Jascayd (October 2025, uptake above Ofev's launch per Boehringer) and could precede admilparant, which met its Phase 3 endpoint at 60 mg and has not filed. United Therapeutics already sells Tyvaso to pulmonologists in pulmonary hypertension (Q3 2026: DPI USD 378.5m, nebulized USD 125.3m, down 12%), and Ferrer covers Europe; IPF price and payer terms are not disclosed.",
+   "whatWouldChangeView": "An FDA label that includes the clinical worsening benefit would support a durable add-on role; a delay, a narrow label, or admilparant showing a larger FVC effect with oral dosing would move the view to Comparable. Data on top of nerandomilast and a DPI bridging study would help."
+  },
+  {
+   "ticker": "UTHR",
+   "assetId": "tyvaso-ppf",
+   "drug": "treprostinil (inhaled)",
+   "verdict": "Too early to call",
+   "summary": "TETON-PPF has no efficacy data until topline in H2 2027; the only support is the pooled IPF result (+111.8 mL). It would enter a PPF market where Ofev and Jascayd are already approved and ALOFT-PPF reads out first.",
+   "efficacyVs": "Nintedanib (+107 mL, INBUILD) and nerandomilast (+65 mL) set the bar; TETON-PPF is powered at 90% to detect 80 mL, so a result near IPF levels would match or beat both.",
+   "safetyVs": "Expected to resemble IPF: cough in about half of patients and one-year discontinuation of 34 to 41% on drug (IPF data), against nerandomilast's 15% adverse-event discontinuation (IPF).",
+   "convenienceVs": "Same four-times-daily nebulizer burden versus oral twice-daily competitors; TPIP, a once-daily inhaled competitor, has a PPF primary completion in August 2030.",
+   "timingAndCommercial": "Topline H2 2027, with an FDA agreement that one PPF study is sufficient, would support a filing in 2028. ALOFT-PPF (early 2027) and Avalyn's MIST (H2 2027) read out before or alongside it; the registry still lists 698 patients and November 2027 completion against the company's 754 and H2 2027.",
+   "whatWouldChangeView": "A TETON-PPF FVC gain of 80 mL or more with a clinical worsening benefit would move the verdict to Differentiated; a result below 60 mL would move it to Behind. A strong ALOFT-PPF result would raise the bar."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Early 2027 (BMS guidance)",
+   "company": "Bristol Myers Squibb",
+   "drug": "admilparant",
+   "event": "ALOFT-PPF Phase 3 topline in progressive pulmonary fibrosis (n about 1,057)",
+   "whyItMatters": "First Phase 3 PPF result from a new mechanism ahead of TETON-PPF, and a test of Tyvaso's PPF positioning; the registry lists primary completion as December 2027, so the date could slip."
+  },
+  {
+   "date": "2027-05-20",
+   "dateLabel": "Around ATS 2027 (est.)",
+   "company": "Bristol Myers Squibb",
+   "drug": "admilparant",
+   "event": "Detailed ALOFT-IPF results (FVC difference, safety, background therapy) at a future medical meeting; BMS has not named the meeting",
+   "whyItMatters": "The FVC effect size of 60 mg versus Tyvaso's +111.8 mL and nerandomilast's +64 mL decides whether admilparant sets a higher bar for Tyvaso's add-on case."
+  },
+  {
+   "date": "2027-04-28",
+   "dateLabel": "Apr 2027 (registry date)",
+   "company": "Boehringer Ingelheim",
+   "drug": "nerandomilast",
+   "event": "Primary completion of the long-term follow-up study in pulmonary fibrosis (n=1,666)",
+   "whyItMatters": "Longer survival and tolerability data on Jascayd, the main drug Tyvaso would be added to, and a source of real combination-use evidence."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "company": "Sanofi / Insmed",
+   "drug": "treprostinil palmitil (TPIP)",
+   "event": "Sanofi's USD 41.0bn acquisition of Insmed expected to close; PALM-IPF Phase 3 start also guided for H1 2027",
+   "whyItMatters": "Puts a large-cap sponsor behind the nearest inhaled-prostacyclin rival to Tyvaso in fibrosis, though data are years away."
+  },
+  {
+   "date": "2027-07-31",
+   "dateLabel": "Mid-to-late 2027 (est.)",
+   "company": "Vicore Pharma",
+   "drug": "buloxibutid",
+   "event": "ASPIRE Phase 2b topline in IPF (registry primary completion May 2027; company guidance not verified)",
+   "whyItMatters": "Tests a non-antifibrotic mechanism at 52 weeks; a positive result adds another add-on candidate to the IPF field."
+  },
+  {
+   "date": "2027-10-31",
+   "dateLabel": "H2 2027",
+   "company": "Avalyn Pharma",
+   "drug": "pirfenidone inhalation solution (AP01)",
+   "event": "MIST Phase 2b topline in progressive pulmonary fibrosis (n=398)",
+   "whyItMatters": "Reads out in the same half-year as TETON-PPF and tests inhaled delivery against the oral pirfenidone tolerability problems."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "Not guided (est. 2027-28)",
+   "company": "Bristol Myers Squibb",
+   "drug": "admilparant",
+   "event": "Regulatory submission for IPF after health authority talks; BMS gave no date",
+   "whyItMatters": "A 2028 launch would put an oral admilparant next to Tyvaso within a year of its own, so timing sets the competitive window."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "H1 2027 (est.; registry completion Dec 2026)",
+   "company": "Avalyn Pharma",
+   "drug": "AP02 (nintedanib inhalation solution)",
+   "event": "Phase 2 (NCT07194382, n=160, placebo-controlled) in IPF reaches primary completion in December 2026; readout date not guided",
+   "whyItMatters": "An inhaled version of nintedanib is the closest alternative route to a better-tolerated add-on if Tyvaso's cough and nebulizer burden limit uptake."
+  }
+ ],
+ "sources": [
+  {
+   "name": "BMS: ALOFT-IPF met primary endpoint (admilparant)",
+   "date": "2026.10.12",
+   "url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx"
+  },
+  {
+   "name": "DailyMed: Jascayd (nerandomilast) label, revised 8/2026",
+   "date": "2026.08.14",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa1b14c6-957f-d326-5099-911bfe33e391"
+  },
+  {
+   "name": "DailyMed: Ofev (nintedanib) label",
+   "date": "2025.11.20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=da1c9f37-779e-4682-816f-93d0faa4cfc9"
+  },
+  {
+   "name": "DailyMed: Esbriet (pirfenidone) label",
+   "date": "2025.12.05",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e"
+  },
+  {
+   "name": "Fierce Pharma: Boehringer says Jascayd uptake trending above Ofev; Ofev 2025 sales EUR 3.8bn",
+   "date": "2026.03.25",
+   "url": "https://www.fiercepharma.com/pharma/uptake-boehringers-jascayd-trending-above-ofev-decade-ago"
+  },
+  {
+   "name": "Wikipedia: Nerandomilast (approval dates)",
+   "url": "https://en.wikipedia.org/wiki/Nerandomilast"
+  },
+  {
+   "name": "Wikipedia: Nintedanib (approvals, EU generic)",
+   "url": "https://en.wikipedia.org/wiki/Nintedanib"
+  },
+  {
+   "name": "Roche full-year 2025 results (Esbriet not separately reported)",
+   "date": "2026.01.29",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-01-29"
+  },
+  {
+   "name": "PubMed: TETON-1 and pooled results, NEJM 2026",
+   "date": "2026.05.18",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42149993"
+  },
+  {
+   "name": "PubMed: TETON-2, NEJM 2026",
+   "date": "2026.03.11",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41812190"
+  },
+  {
+   "name": "PubMed: TETON-1 and -2 combined results (AJRCCM) and TETON meta-analysis",
+   "date": "2026.09.23",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42776606,42930051"
+  },
+  {
+   "name": "PubMed: INPULSIS-1 and -2 (nintedanib), NEJM 2014",
+   "date": "2014.05.18",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=24836310"
+  },
+  {
+   "name": "PubMed: FIBRONEER-IPF and FIBRONEER-ILD, NEJM 2025",
+   "date": "2025.05.18",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40387033,40388329"
+  },
+  {
+   "name": "PubMed: admilparant Phase 2 (AJRCCM) and post hoc (Chest)",
+   "date": "2025.02.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39393084,40210090"
+  },
+  {
+   "name": "PubMed: ALOFT-IPF protocol (BMJ Open Respiratory Research)",
+   "date": "2026.10.09",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42869508"
+  },
+  {
+   "name": "PubMed: rentosertib Phase 2a (Nature Medicine)",
+   "date": "2025.06.03",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40461817"
+  },
+  {
+   "name": "ClinicalTrials.gov: BEACON-IPF (bexotegrast), terminated, results posted",
+   "date": "2026.08.05",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06097260"
+  },
+  {
+   "name": "ClinicalTrials.gov: ASPIRE (buloxibutid)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06588686"
+  },
+  {
+   "name": "ClinicalTrials.gov: rentosertib Phase 3 in IPF",
+   "date": "2026.10.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07687459"
+  },
+  {
+   "name": "ClinicalTrials.gov: PALM-PPF (TPIP)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07805785"
+  },
+  {
+   "name": "ClinicalTrials.gov: TETON-PPF",
+   "date": "2026.07.01",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05943535"
+  },
+  {
+   "name": "ClinicalTrials.gov: Phase 2/3 programs in progressive pulmonary fibrosis",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=progressive+pulmonary+fibrosis&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&filter.advanced=AREA[Phase](PHASE2 OR PHASE3)&pageSize=40&fields=NCTId,BriefTitle,Phase,OverallStatus,LeadSponsorName,InterventionName,EnrollmentCount,PrimaryCompletionDate"
+  },
+  {
+   "name": "ClinicalTrials.gov: Phase 2/3 programs in idiopathic pulmonary fibrosis",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=idiopathic+pulmonary+fibrosis&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&filter.advanced=AREA[Phase](PHASE2 OR PHASE3)&pageSize=60&fields=NCTId,BriefTitle,Phase,OverallStatus,LeadSponsorName,InterventionName,EnrollmentCount,PrimaryCompletionDate"
+  },
+  {
+   "name": "Stock Titan: Insmed news (PALM program, Sanofi acquisition)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/INSM/"
+  },
+  {
+   "name": "Stock Titan: Avalyn Pharma news (AP01, MIST)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/AVLN/"
+  },
+  {
+   "name": "Stock Titan: United Therapeutics news (Q3 2026 results, TETON-PPF, sNDA acceptance)",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/UTHR/"
+  },
+  {
+   "name": "Stock Titan: Pliant Therapeutics news",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/PLRX/"
+  }
+ ],
+ "researchNotes": "Verified this session: Tyvaso Q3 2026 sales, sNDA acceptance (2026-09-02) and TETON-PPF enrollment (754) on Stock Titan; TETON-1 and TETON-2 numbers in NEJM abstracts; pooled FVC and deaths in the AJRCCM abstract; Jascayd, Ofev and Esbriet label numbers; Sanofi-Insmed terms via the Stock Titan summary (the Sanofi release itself could not be opened because a fetch limit was hit). Unverified: IPF and PPF prevalence, INPULSIS n, ASCEND n, Esbriet US generic dates and sales (Roche does not report them), Ferrer's EMA filing (company record only), Vicore topline timing, AP01 and AP02 readout timing, Ofev US generic timing, Jascayd sales. Cross-trial cautions: TETON reports differences in medians while nintedanib, pirfenidone and nerandomilast report adjusted means; TETON and FIBRONEER-IPF allowed 76 to 78% background antifibrotics, older trials did not; TETON's clinical worsening composite differs from FIBRONEER's. Discrepancies: TETON-PPF registry shows 698 patients and November 2027 completion versus the company's 754 and H2 2027; ALOFT-PPF registry completion is December 2027 versus BMS guidance of early 2027; PALM-PPF registry start is 2026-12-01 versus Insmed's statement that it has begun. Left out: Chinese Phase 3 agents (HEC585, HSK44459, AK3280, TDI01), PureTech deupirfenidone (Phase 3 vs pirfenidone, n=1,100, completion 2029-11, no efficacy data in this session), Phase 2 candidates (AstraZeneca AZD8965, AbbVie ABBV-142, Contineum PIPE-791, Chiesi zampilimab, Rein LTI-03, MannKind MNKD-201, Boehringer BI 765423 and BI 3810477), and Trevi NAL ER (cough, not disease-modifying). Pamrevlumab and ziritaxestat failures were not researched.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "taladegib (ENV-101)",
+    "company": "Endeavor BioMedicines",
+    "stage": "Phase 2b WHISTLE-PF (NCT06422884) completed (primary completion 2026-08-21), n=213, 24 weeks, 73% on background standard of care; Phase 3 plans to be discussed with regulators",
+    "why": "Topline press release (2026-10-08) says the primary ppFVC endpoint and FVC in mL were significant vs placebo but gives no numbers; the only published figure is Phase 2a percent-predicted FVC (+3.95 points at 12 weeks), a different unit"
+   },
+   {
+    "drug": "axatilimab",
+    "company": "Syndax Pharmaceuticals",
+    "stage": "Phase 2 MAXPIRe (NCT06132256, n=145), completed 2026-08-27 per registry",
+    "why": "Primary endpoint is annualized rate of decline in trough FVC over 26 weeks; registry has no posted results and no FVC number was found on a page opened (the draft's missed-endpoint claim could not be re-confirmed)"
+   },
+   {
+    "drug": "TTI-101",
+    "company": "Tvardi Therapeutics",
+    "stage": "Phase 2 REVERT IPF (NCT05671835, n=100), completed per registry",
+    "why": "Registry primary outcome is number of participants with an adverse event at 16 weeks, not FVC; no posted results and no FVC mL value found on a page opened"
+   },
+   {
+    "drug": "BBT-877",
+    "company": "Bridge Biotherapeutics",
+    "stage": "Phase 2 (NCT05483907, n=129, 24 weeks), completed per registry",
+    "why": "Primary endpoint is FVC decline in mL vs placebo at 24 weeks, but the registry has no posted results and no source with the number was opened, so no value is filed"
+   },
+   {
+    "drug": "SB17170 (SPARK Biopharma), jaktinib (Zelgen), SHR-1906 (Hengrui), anlotinib (Wenzhou)",
+    "company": "Various",
+    "stage": "Phase 2 completed (SB17170 NCT06747923, jaktinib NCT04312594, SHR-1906 NCT05722964) or active not recruiting (anlotinib NCT05828953) per ClinicalTrials.gov",
+    "why": "Registry entries have no posted results and no press release or paper with an FVC number was found"
+   },
+   {
+    "drug": "deupirfenidone (LYT-100)",
+    "company": "PureTech Health",
+    "stage": "Phase 3",
+    "why": "ELEVATE-IPF Phase 2b (64 patients on 825 mg three times a day against 65 on placebo): lung function fell 91 mL less than on placebo over 26 weeks (P=0.02). The class measure is at week 52, and the gap widens with time, so a 26-week figure cannot be read against it."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "axatilimab (claim only, drug kept under notComparable)",
+    "why": "Draft said it missed its primary endpoint per a 2026-11-02 Q3 release and that Syndax would stop IPF development; Stock Titan was Forbidden and no page opened confirms it, so the claim was removed. Registry confirms Phase 2 MAXPIRe completed 2026-08-27, no results posted."
+   },
+   {
+    "drug": "TTI-101 (claim only, drug kept under notComparable)",
+    "why": "Draft said the company reported the study did not meet its goals; the news page could not be opened. Registry confirms completed Phase 2 with an adverse-event primary outcome and no results, so the claim was removed."
+   },
+   {
+    "drug": "BBT-877 (claim only, drug kept under notComparable)",
+    "why": "Draft said the Phase 2 missed its primary endpoint in April 2025 and cited an FVC snippet (-75.7 vs -50.2 mL) from a page that was not opened; both removed. Registry confirms a completed Phase 2 with no posted results."
+   }
+  ],
+  "notes": "Second-analyst check: every number in the two additions values and the one valuesForExisting entry was re-opened and matched (PubMed abstract and PMC full text for ELEVATE-IPF; PMC full text for rentosertib; ClinicalTrials.gov for status and phase). Deupirfenidone's 91.0 mL is a 26-week, single-arm (825 mg) frequentist secondary analysis of placebo-adjusted adjusted-mean FVC change in mL, the same measure as the metric but at half the timepoint and not annualised; the Bayesian primary analysis was 62.3 mL, so it should be read as a lower-confidence cross-trial point. For rentosertib the paper gives arm means (+98.4 mL vs -20.3 mL at 12 weeks, 60 mg once daily) but no stated between-group difference, so no FVC value is filed rather than subtracting. Stock Titan returned Forbidden, so the draft's claims that axatilimab and TTI-101 missed their goals (and BBT-877's search-snippet FVC numbers) could not be re-confirmed and were removed; those drugs stay only as not-comparable with registry-verified facts. The ticker PRTC was not confirmed on a page opened. No web search was used."
+ }
+}

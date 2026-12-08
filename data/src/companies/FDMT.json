@@ -1,0 +1,533 @@
+{
+ "ticker": "FDMT",
+ "name": "4D Molecular Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Emeryville, California",
+ "website": "https://4dmoleculartherapeutics.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The SEC filing feed shows no 8-K, SC TO or SC 14D9 after the Q3 10-Q and 8-K of 2026-11-12 (latest filings are 13G/A on 2026-11-16), and the press-release list ends 2026-11-13. Otsuka holds Asia-Pacific licence rights to 4D-150 only.",
+ "profile": "clinical_stage",
+ "oneLiner": "4DMT develops adeno-associated virus (AAV) gene therapies, led by 4D-150, a one-time intravitreal injection in Phase 3 for wet age-related macular degeneration (wet AMD) and diabetic macular edema (DME).",
+ "whyOnList": "Screens cheap on basic shares: a $665M market cap against $375M of cash is an enterprise value near $310M. Counting 16.0M pre-funded warrants, enterprise value is about $535M and the model gap narrows to roughly 11%. The stock turns on two Phase 3 non-inferiority readouts against aflibercept, 4FRONT-1 (Q2 2027) and 4FRONT-2 (H2 2027), plus a gene therapy read-through from AbbVie/REGENXBIO sura-vec pivotal data due in Q4 2026.",
+ "therapeuticAreas": [
+  "Ophthalmology",
+  "Gene therapy",
+  "Respiratory (cystic fibrosis)"
+ ],
+ "market": {
+  "price": 11.8,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 665.3,
+  "sharesBasicM": 56.379,
+  "sharesDilutedM": 75.4,
+  "sharesNote": "Basic 56,379,402 common shares per the 10-Q cover (as of 2026-11-09). Pre-funded warrants: 16,004,945 (exercise price $0.0001, same cover); they explain why Q3 weighted-average shares were 72.25M. Options: 11,589,618 outstanding at 2026-09-30 (XBRL); weighted-average exercise price was $14.53 at 2025-12-31 and the current figure was not found (the 10-Q text fetch was truncated before the equity note). Intrinsic value of options was only $4.56M at 2025-12-31. I estimate about 1.9M net shares from in-the-money options by the treasury method at $11.80 and about 1.1M from restricted stock units (RSU count not found), so diluted = 56.38 + 16.00 + 3.0 = 75.4M (estimate). No convertible notes. No equity financing since 2026-09-30 (no 424B, S-3 or equity 8-K in the SEC feed through 2026-11-16), so cash has no post-quarter adjustment. At-the-market sales in 2026: 1,012,145 shares for $9.7M net in Q1 and 2,506,327 shares for $21.9M net in Q2, none in Q3.",
+  "cashUSDm": 375,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 20,
+  "debtNote": "Hercules Capital term loan: $20M drawn at close on 2026-06-29 (carrying value $19.7M at 2026-09-30). A further $30M tranche is optional through 2027-06-15, $100M is milestone-based and $50M needs lender approval; none are drawn or counted. Operating lease liabilities of $18.7M are excluded (stockanalysis total debt of $38.4M includes them). Interest rate and maturity were not disclosed in the press releases and could not be read from the truncated 10-Q: unverified.",
+  "quarterlyOpexUSDm": 85.4,
+  "runwayGuidance": "Cash, equivalents and marketable securities plus expected Otsuka payments are expected to fund operations \"at least into the second half of 2028\" (Q3 2026 results, 2026-11-12).",
+  "ltmRevenueUSDm": 96.1,
+  "consensusPriceTargetUSD": 28.09,
+  "analystRatingSummary": "12 analysts: 9 Strong Buy, 2 Buy, 1 Hold, 0 Sell; mean target $28.09, median $28, range $18 to $37 per stockanalysis.com (S&P Global), Nov 2026. Finviz shows 9 Buy, 3 Hold and a $28.60 mean."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. Otsuka milestones are included in the 4D-150 asset lines. 4D-175 (geographic atrophy; active IND, no clinic timing or funding) and earlier platform programs are left out as unvalued.",
+ "thesis": {
+  "bull": [
+   "4FRONT-1 and 4FRONT-2 both show non-inferior best-corrected visual acuity (BCVA) versus aflibercept 2 mg every 8 weeks with a large cut in injections, as the PRISM Phase 2b data suggested (78% fewer injections over two years, 2.7 vs 12.0 projected).",
+   "Safety stays clean: intraocular inflammation was 2.8% (2 of 71) at the Phase 3 dose, mild and early, with no hypotony, vasculitis or endophthalmitis attributed to 4D-150.",
+   "Enterprise value is small against the opportunity: about $310M on basic shares and about $535M on diluted shares, in a multi-billion-dollar anti-VEGF market.",
+   "FDA and EMA alignment on a DME filing built on one Phase 3 trial (4SIGHT) plus wet AMD data, RMAT status in DME, and up to $336M of Otsuka milestones add optionality.",
+   "Positive sura-vec pivotal data in Q4 2026 and a positive 4FRONT-1 could re-rate the stock and open cheaper financing before launch."
+  ],
+  "bear": [
+   "Non-inferiority versus aflibercept is a hard bar in this class: EyePoint missed its primary endpoint in both Phase 3 trials in 2026 (LUGANO, LUCIA), and supplemental injections in both arms blur the comparison.",
+   "Phase 2 evidence is small: PRISM Phase 2b had 45 patients and SPECTRA 22, with 9 in the DME dose cohort, and PRISM BCVA letter values were not disclosed. Phase 3 populations are broader and both trials must succeed.",
+   "The company likely needs $250M-$300M or more of new capital before launch, probably around 4FRONT-1 data, with 16.0M pre-funded warrants outstanding and at-the-market sales already used in 2026.",
+   "Retina physicians may resist a product that replaces billable injections, and a one-time gene therapy faces payer, manufacturing and CBER (FDA Center for Biologics) inspection risk, so peak sales could land well below the modelled $1.8B."
+  ],
+  "keyDebate": "Will 4D-150 prove non-inferior to aflibercept in both 4FRONT trials, with enough injection reduction to justify a one-time gene therapy, before the company must raise equity at a lower price?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Read-through: AbbVie/REGENXBIO sura-vec (surabgene lomparvovec, ABBV-RGX-314) pivotal wet AMD topline (ATMOSPHERE and ASCENT)",
+   "assetId": "4d-150-wet-amd",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Both pivotal trials meet non-inferiority on BCVA with fewer injections and no inflammation problem, which supports gene therapy in wet AMD and FDA acceptance of the endpoint. REGENXBIO reiterated Q4 2026 on 2026-11-05.",
+   "sourceUrl": "https://www.stocktitan.net/news/RGNX/"
+  },
+  {
+   "date": "2026-12-22",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Year-end 2026",
+   "certainty": "guided",
+   "event": "4D-710 (cystic fibrosis) AEROW Phase 1/2 trial and program update (Phase 1 interim data were first guided for year-end 2025 and have slipped)",
+   "assetId": "4d-710-cystic-fibrosis",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 35,
+   "winLooksLike": "Sustained CFTR expression in lung biopsies plus a clear gain in lung function (ppFEV1 or lung clearance index) at the 2.5E14 vg dose with no dose-limiting toxicity.",
+   "sourceUrl": "https://www.stocktitan.net/news/FDMT/4dmt-reports-third-quarter-2026-financial-results-operational-wo0u7n7u4afu.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q1 to H1 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Lilly ixo-vec (Adverum) ARTEMIS Phase 3 wet AMD topline, if Lilly discloses it (Adverum guided Q1 2027 before Lilly closed the acquisition on 2025-12-09)",
+   "assetId": "4d-150-wet-amd",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Non-inferior BCVA versus aflibercept with fewer injections, supporting intravitreal gene therapy as a class. Timing and disclosure are unconfirmed.",
+   "sourceUrl": "https://www.stocktitan.net/news/ADVM/"
+  },
+  {
+   "date": "2027-05-16",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "certainty": "guided",
+   "event": "4FRONT-1 (North America, n=523) Phase 3 topline: 4D-150 versus aflibercept 2 mg Q8W in wet AMD",
+   "assetId": "4d-150-wet-amd",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Non-inferior mean BCVA change at Week 52 (margin 4 letters), injection burden down by about 60% or more versus aflibercept, and no new inflammation signal. ClinicalTrials.gov lists primary completion as June 2027, so late Q2 is more likely than early.",
+   "sourceUrl": "https://www.stocktitan.net/news/FDMT/4dmt-reports-third-quarter-2026-financial-results-operational-wo0u7n7u4afu.html"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "4FRONT-2 (global, n=531) Phase 3 topline: 4D-150 versus aflibercept 2 mg Q8W in wet AMD",
+   "assetId": "4d-150-wet-amd",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 68,
+   "winLooksLike": "Repeats 4FRONT-1: non-inferior BCVA at Week 52 including recently diagnosed treatment-experienced patients, with a large injection reduction. Randomization finished in August 2026, so the last Week 52 visit falls in August 2027; ClinicalTrials.gov lists primary completion as November 2027.",
+   "sourceUrl": "https://www.stocktitan.net/news/FDMT/4dmt-reports-third-quarter-2026-financial-results-operational-wo0u7n7u4afu.html"
+  },
+  {
+   "date": "2028-05-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Q2 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "BLA submission for 4D-150 in wet AMD (company has not guided a date)",
+   "assetId": "4d-150-wet-amd",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "BLA submitted on both 4FRONT trials by mid-2028, with a manufacturing (CMC) package the FDA accepts for filing. My estimate allows 4 to 6 months after 4FRONT-2 topline.",
+   "sourceUrl": "https://www.stocktitan.net/news/FDMT/4dmt-advances-4d-150-into-phase-3-for-second-large-market-retina-lmzjs3l7xy8s.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "4d-150-wet-amd",
+   "drug": "4D-150",
+   "brand": "none",
+   "codes": "4D-150; R100 AAV vector",
+   "indication": "Neovascular (wet) age-related macular degeneration",
+   "modality": "gene therapy",
+   "target": "VEGF-A, -B, PlGF (aflibercept transgene) and VEGF-C (RNAi)",
+   "mechanism": "A single intravitreal injection of an R100 AAV vector that makes the retina express aflibercept and an anti-VEGF-C RNA continuously.",
+   "stage": "Phase 3",
+   "stageDetail": "Two Phase 3 trials fully randomized (4FRONT-1 n=523 in March 2026; 4FRONT-2 n=531 in August 2026); toplines guided to Q2 2027 and H2 2027; no BLA date guided.",
+   "designations": "Unverified for wet AMD (none stated in the releases opened); FDA RMAT (Regenerative Medicine Advanced Therapy) granted for the DME indication.",
+   "rights": "4DMT owns worldwide rights except Asia-Pacific (Japan, China, Australia and others), which is exclusively licensed to Otsuka for wet AMD and DME (October 2025: $85M upfront, at least $50M of development cost sharing over three years, up to $336M of regulatory and commercial milestones, tiered double-digit royalties).",
+   "econType": "mixed",
+   "netMarginPct": 36,
+   "econNote": "Own US/EU/rest of world (about 75% of sales, assumed) at 45% (gene therapy range 35-50) = 33.8; Otsuka territory (about 25%, assumed) at an assumed 15% royalty (tiered double-digit, rate undisclosed) = 3.8; total 37.6, less about 1.5 for assumed minor licensor royalties (unverified) = 36.",
+   "peakSalesUSDm": 1800,
+   "peakSalesBasis": "Own estimate: about 22,500 patients treated a year worldwide at about $80,000 net, or about 15% of a wet AMD anti-VEGF market of roughly $12B by the mid-2030s (market size from my estimate, unverified). The draft's $2.0B took 13% of a $15B market that includes DME, which double counted against the separate DME line. Seed notes cite consensus company revenue of $497M in 2030 and $1,226M in 2032; I could not verify them (stockanalysis forecasts beyond 2026 are paywalled), and they cover company revenue, which excludes most Otsuka-territory sales.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.7,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Estimated 12-year biologic exclusivity from an assumed approval in mid-2029 (BLA about Q2 2028 plus a 12-month standard review; no RMAT or priority review for wet AMD found); patent expiry dates not verified.",
+   "remainingDevCostUSDm": 380,
+   "milestonesUSDm": 250,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 52,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate is about 55%. Approval needs both 4FRONT trials to pass (about 70% each, strongly correlated, so about 55-60% for both) and then a clean BLA and CBER manufacturing review (about 90%). Supports: controlled Phase 2b with a consistent 70-80% injection reduction, benign safety, a 4-letter margin that allows supplemental injections, and aflibercept non-inferiority met by Kodiak's Zenkuda in 2026. Against: small Phase 2 evidence with no BCVA letters disclosed, EyePoint's two 2026 misses, and gene therapy manufacturing and CBER risk.",
+   "keyTrial": "4FRONT-1 (NCT06864988) and 4FRONT-2 (NCT07064759): Phase 3, randomized, double-masked, 4D-150 3E10 vg/eye single injection versus aflibercept 2 mg Q8W, n=523 and n=531 per the company (ClinicalTrials.gov still lists 480 each); 4FRONT-2 also enrolls recently diagnosed treatment-experienced patients.",
+   "efficacy": "No Phase 3 data yet. PRISM Phase 2b (n=45, 30 at the Phase 3 dose, cutoff 2026-05-18): 78% fewer injections over two years (2.7 vs 12.0 projected on-label aflibercept) and 87% fewer in the recently diagnosed subgroup (n=15; 1.6 vs 12.0); BCVA and central subfield thickness described as consistently maintained, with no letter values given. Primary endpoint of both Phase 3 trials is non-inferior mean BCVA change at Week 52; the company said a 4-letter margin is aligned with PMDA (Japan) and EMA (2026-01-07).",
+   "safety": "Across PRISM Phase 1/2a and 2b at the Phase 3 dose (n=71): intraocular inflammation in 2.8% (2 of 71), mild 1+ and early, none after week 28; no hypotony, endophthalmitis, vasculitis or choroidal effusion attributed to 4D-150. Serious adverse events and discontinuation rates were not reported in the release. No clinical hold found.",
+   "evidenceGaps": "No head-to-head Phase 3 data; BCVA letters, supplemental-injection criteria and steroid regimen not disclosed; the FDA's non-inferiority margin was not found; commercial manufacturing and potency assay data not disclosed.",
+   "nextCatalyst": "Sura-vec pivotal read-through in Q4 2026; 4FRONT-1 topline Q2 2027 (best estimate 2027-05-16)",
+   "competition": "Marketed anti-VEGF agents (Eylea, Eylea HD, Vabysmo) set the efficacy bar. Long-acting rivals: Ocular's Axpaxli (SOL-1 met its primary endpoint; NDA planned Q4 2026; SOL-R topline Q1 2028), Kodiak's Zenkuda (met its DAYBREAK primary endpoint 2026-09-28; filing planned Q4 2026) and EyePoint's Duravyu (missed in LUGANO and LUCIA; EyePoint cut 53% of staff and is ending the wet AMD program early). Gene therapy rivals are AbbVie/REGENXBIO sura-vec (pivotal data Q4 2026) and Lilly's ixo-vec (Phase 3 ARTEMIS). 4D-150 competes on a one-time injection with an in-office intravitreal route, versus sura-vec's subretinal or suprachoroidal delivery.",
+   "categoryName": "Wet AMD: gene therapy and long-acting anti-VEGF",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Eylea HD (Regeneron), Vabysmo (Roche), Susvimo (Roche), sura-vec ABBV-RGX-314 (AbbVie/REGENXBIO), ixo-vec (Lilly/Adverum), Axpaxli (Ocular Therapeutix), Zenkuda tarcocimab (Kodiak), Duravyu (EyePoint)",
+   "risks": [
+    "Either 4FRONT trial misses non-inferiority, and the FDA likely needs both",
+    "Small Phase 2 base (n=45) may overstate the injection reduction in broader Phase 3 populations",
+    "Gene therapy manufacturing, potency assay or CBER inspection delay to the BLA",
+    "Retina practice economics and payer coverage slow uptake"
+   ],
+   "sources": [
+    {
+     "name": "4DMT Q3 2026 results press release (Stock Titan)",
+     "url": "https://www.stocktitan.net/news/FDMT/4dmt-reports-third-quarter-2026-financial-results-operational-wo0u7n7u4afu.html",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "ClinicalTrials.gov 4D-150 study query (NCT06864988, NCT07064759)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=4D-150&pageSize=20",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "4DMT PRISM 2-year data press release (finviz)",
+     "url": "https://finviz.com/news/369678/4dmt-announces-positive-2-year-data-from-prism-phase-2b-clinical-trial-in-a-broad-wet-amd-population",
+     "date": "2026.07.18"
+    },
+    {
+     "name": "4DMT 2026 milestones press release (finviz)",
+     "url": "https://finviz.com/news/269263/4dmt-provides-company-update-and-anticipated-development-milestones-for-2026",
+     "date": "2026.01.07"
+    },
+    {
+     "name": "4DMT 4FRONT-2 enrollment complete press release (finviz)",
+     "url": "https://finviz.com/news/364567/4dmt-completes-enrollment-for-4front-2-global-phase-3-clinical-trial-of-4d-150-in-wet-amd",
+     "date": "2026.06.29"
+    },
+    {
+     "name": "Otsuka licence press release (finviz)",
+     "url": "https://finviz.com/news/212700/4dmt-announces-exclusive-license-agreement-with-otsuka-pharmaceutical-co-ltd-for-development-and-commercialization-of-4d-150-in-asia-pacific",
+     "date": "2025.10.30"
+    },
+    {
+     "name": "EyePoint headlines (Stock Titan)",
+     "url": "https://www.stocktitan.net/news/EYPT/",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "Kodiak headlines (Stock Titan)",
+     "url": "https://www.stocktitan.net/news/KOD/",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "Ocular Therapeutix headlines (Stock Titan)",
+     "url": "https://www.stocktitan.net/news/OCUL/",
+     "date": "2026.11.24"
+    },
+    {
+     "name": "REGENXBIO headlines (Stock Titan)",
+     "url": "https://www.stocktitan.net/news/RGNX/",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "Adverum headlines incl. Lilly acquisition (Stock Titan)",
+     "url": "https://www.stocktitan.net/news/ADVM/",
+     "date": "2025.12.09"
+    }
+   ]
+  },
+  {
+   "id": "4d-150-dme",
+   "drug": "4D-150",
+   "brand": "none",
+   "codes": "4D-150; R100 AAV vector",
+   "indication": "Diabetic macular edema (DME)",
+   "modality": "gene therapy",
+   "target": "VEGF-A, -B, PlGF (aflibercept transgene) and VEGF-C (RNAi)",
+   "mechanism": "The same single intravitreal R100 vector injection, here to control fluid leak in diabetic eyes with fewer injections.",
+   "stage": "Phase 3",
+   "stageDetail": "4SIGHT (n=514, treatment-naive) started 2026-09-18 with first patients enrolled by 2026-09-28; ClinicalTrials.gov lists primary completion January 2029; no readout timing guided.",
+   "designations": "FDA RMAT; FDA and EMA aligned on a BLA/MAA based on 4SIGHT plus SPECTRA, PRISM and the two 4FRONT trials.",
+   "rights": "4DMT owns worldwide rights except Asia-Pacific, which is licensed to Otsuka (wet AMD and DME).",
+   "econType": "mixed",
+   "netMarginPct": 36,
+   "econNote": "Same split as wet AMD: 75% owned at 45% = 33.8, 25% Otsuka royalty at an assumed 15% = 3.8, less about 1.5 assumed licensor royalties = 36.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Own estimate: about 1M US DME patients per the company; I assume about 5% of a roughly $6B-$7B worldwide DME anti-VEGF market (my estimate, unverified) after wet AMD approval, with no overlap to the wet AMD line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Same product, so 12-year biologic exclusivity runs from the first approval (wet AMD, assumed mid-2029); not extended for DME.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 86,
+   "posNextCatalystPct": 58,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate about 55%. The filing relies on both wet AMD data and the single 4SIGHT trial, so approval needs the wet AMD program to succeed (about 52%), then 4SIGHT non-inferiority (about 70% given wet AMD success, on a 9-patient Phase 2 efficacy base), then approval (about 92%), which is about 35%. The agreed single-trial path and RMAT status keep 4SIGHT itself at 58%.",
+   "keyTrial": "4SIGHT (NCT07867080): Phase 3, randomized, double-masked, 4D-150 3E10 vg/eye versus aflibercept 2 mg Q8W, n=514, treatment-naive; five aflibercept loading doses, with randomization after the first three if CST falls at least 10% and no more than 400 microns, or is below 315 microns.",
+   "efficacy": "SPECTRA Phase 1/2 two-year data (cutoff 2026-03-12), Phase 3 dose, n=9: BCVA +10.8 letters, central subfield thickness down 176 microns, 5.2 supplemental injections versus 13.0 projected (61% fewer; 75% on 4SIGHT criteria, retrospective); 2 of 9 injection-free. Phase 3 primary endpoint is non-inferior BCVA change at Week 52.",
+   "safety": "SPECTRA n=22: no intraocular inflammation at any timepoint, no ocular serious adverse events, no hypotony, endophthalmitis, vasculitis or retinal artery occlusion.",
+   "evidenceGaps": "Efficacy sample of 9; no controlled data in DME; readout timing and non-inferiority margin not disclosed.",
+   "nextCatalyst": "No readout in the window; 4SIGHT topline about H1 2029 (ClinicalTrials.gov primary completion January 2029)",
+   "competition": "Eylea, Eylea HD and Vabysmo dominate DME. Kodiak started a Phase 3 of KSI-501 in DME (ALTO, about 910 patients, first patients 2026-08-10), and REGENXBIO's sura-vec has three-year Phase 2 ALTITUDE data in diabetic retinopathy (2026-09-24). Durability with fewer injections is the 4D-150 pitch, but controlled data are needed.",
+   "categoryName": "DME: gene therapy and long-acting anti-VEGF",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Eylea HD (Regeneron), Vabysmo (Roche), Eylea (Regeneron/Bayer), KSI-501 (Kodiak), sura-vec (AbbVie/REGENXBIO)",
+   "risks": [
+    "Wet AMD failure would sink the combined filing path",
+    "Single Phase 3 with an n=9 efficacy base from Phase 2",
+    "Needs heavy spending (about $200M) before any readout",
+    "Slow adoption relative to wet AMD"
+   ],
+   "sources": [
+    {
+     "name": "4DMT 4SIGHT Phase 3 press release (Stock Titan)",
+     "url": "https://www.stocktitan.net/news/FDMT/4dmt-advances-4d-150-into-phase-3-for-second-large-market-retina-lmzjs3l7xy8s.html",
+     "date": "2026.09.28"
+    },
+    {
+     "name": "ClinicalTrials.gov 4D-150 study query (NCT07867080 4SIGHT, NCT05930561 SPECTRA)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=4D-150&pageSize=20",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "Otsuka licence press release (finviz)",
+     "url": "https://finviz.com/news/212700/4dmt-announces-exclusive-license-agreement-with-otsuka-pharmaceutical-co-ltd-for-development-and-commercialization-of-4d-150-in-asia-pacific",
+     "date": "2025.10.30"
+    },
+    {
+     "name": "Kodiak headlines (Stock Titan)",
+     "url": "https://www.stocktitan.net/news/KOD/",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "REGENXBIO headlines (Stock Titan)",
+     "url": "https://www.stocktitan.net/news/RGNX/",
+     "date": "2026.11.05"
+    }
+   ]
+  },
+  {
+   "id": "4d-710-cystic-fibrosis",
+   "drug": "4D-710",
+   "brand": "none",
+   "codes": "4D-710; A101 vector",
+   "indication": "Cystic fibrosis (variant-agnostic, inhaled)",
+   "modality": "gene therapy",
+   "target": "CFTR (codon-optimized CFTR delta-R transgene)",
+   "mechanism": "An aerosolized AAV (A101) vector delivers a working CFTR gene to airway cells, independent of the patient's CFTR variant.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 dose-expansion cohort of AEROW enrolling (NCT05248230, registry enrollment 30, primary completion June 2027); Phase 1/2 program update guided for year-end 2026, after interim Phase 1 data first guided for year-end 2025 did not appear.",
+   "designations": "FDA Orphan Drug and Rare Pediatric Disease designations.",
+   "rights": "4DMT owns the program; the Cystic Fibrosis Foundation has committed nearly $32M, including up to $11M of 4DMT equity ($7.5M closed October 2025) in two tranches, and the company said in January 2026 that the Phase 2 is fully funded by the Foundation; no royalty to the Foundation was mentioned.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned gene therapy in a rare disease: 45% (gene therapy range 35-50); no licensor royalty found.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Own estimate: about 10% of about 105,000 worldwide patients (about 10,500) cannot benefit from modulators; about 10% net penetration at several hundred thousand dollars per course; no consensus found. Patient numbers unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2044.5,
+   "loeBasis": "Assumed 12-year biologic exclusivity from an assumed 2031-32 approval.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 7,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate from Phase 2 is about 15% (respiratory Phase 1 8% roughly doubled for rare disease). I cut well below base: no efficacy data in sources opened, inhaled gene delivery has no precedent, interim data have already slipped a year, and Phase 3 funding is not secured.",
+   "keyTrial": "AEROW (NCT05248230): Phase 1/2 open-label, inhaled single dose of 4D-710 in adults with cystic fibrosis who cannot use or tolerate CFTR modulators (dose levels 2.5E14 and 5E14 vg per the company), registry enrollment 30, 60-month safety follow-up, plus a sub-study in adults on a stable modulator.",
+   "efficacy": "No efficacy results found in sources opened. The company website lists early results at NACFC 2022 (3 patients, restored CFTR production) and a November 2023 update (quality-of-life gains); I did not open those releases. The Oct 2025 release said interim Phase 1 data (about 9 lower-dose patients, 3 to 18 months) would come by year-end 2025; the January 2026 release gave none and moved the update to H2 2026.",
+   "safety": "Not reported in sources opened; the registry primary endpoint is adverse-event incidence over 60 months.",
+   "evidenceGaps": "No clinical efficacy or durability data in sources opened; redosing unproven; pivotal design and funding undefined.",
+   "nextCatalyst": "AEROW Phase 1/2 and program update by year-end 2026",
+   "competition": "Vertex's CFTR modulators (Trikafta and successors) treat most patients, so the target is the roughly 10% who cannot use them. Other genetic approaches (Vertex/Moderna inhaled mRNA, Spirovant, Krystal) are in earlier or similar-stage development; their current status was not verified.",
+   "categoryName": "Cystic fibrosis: genetic medicines for non-modulator patients",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Trikafta/Alyftrek (Vertex), VX-522 inhaled CFTR mRNA (Vertex/Moderna), KB407 (Krystal Biotech), SP-101 (Spirovant)",
+   "risks": [
+    "No efficacy evidence found; interim data already slipped a year",
+    "Phase 3 funding not secured",
+    "Small addressable group and modulator coverage keep expanding"
+   ],
+   "sources": [
+    {
+     "name": "4DMT 4D-710 Phase 2 and CF Foundation release (finviz)",
+     "url": "https://finviz.com/news/190580/4dmt-advances-4d-710-to-phase-2-with-additional-funding-and-support-from-the-cystic-fibrosis-foundation",
+     "date": "2025.10.13"
+    },
+    {
+     "name": "4DMT 2026 milestones press release (finviz)",
+     "url": "https://finviz.com/news/269263/4dmt-provides-company-update-and-anticipated-development-milestones-for-2026",
+     "date": "2026.01.07"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05248230 via study query",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=4D-710&pageSize=5",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "4DMT Q3 2026 results press release (Stock Titan)",
+     "url": "https://www.stocktitan.net/news/FDMT/4dmt-reports-third-quarter-2026-financial-results-operational-wo0u7n7u4afu.html",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "4DMT company website (pipeline news summaries)",
+     "url": "https://4dmoleculartherapeutics.com/",
+     "date": "2026.11.28"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for quarter ended 2026-09-30 (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "Q3 2026 results press release (Stock Titan)",
+   "url": "https://www.stocktitan.net/news/FDMT/4dmt-reports-third-quarter-2026-financial-results-operational-wo0u7n7u4afu.html",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "Q2 2026 results press release incl. Hercules facility (Stock Titan)",
+   "url": "https://www.stocktitan.net/news/FDMT/4dmt-reports-second-quarter-2026-financial-results-operational-xj8ch6wxx0lg.html",
+   "date": "2026.08.13"
+  },
+  {
+   "name": "Hercules credit facility press release (finviz)",
+   "url": "https://finviz.com/news/364562/4dmt-secures-strategic-credit-facility-for-up-to-200-million-from-hercules-capital",
+   "date": "2026.06.29"
+  },
+  {
+   "name": "SEC EDGAR submissions feed (filing list)",
+   "url": "https://data.sec.gov/submissions/CIK0001650648.json",
+   "date": "2026.11.16"
+  },
+  {
+   "name": "SEC EDGAR 8-K list",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FDMT&type=8-K&dateb=&owner=include&count=10",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "SEC XBRL options outstanding",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001650648/us-gaap/ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber.json",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "stockanalysis.com forecast (analyst targets)",
+   "url": "https://stockanalysis.com/stocks/fdmt/forecast/",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "stockanalysis.com statistics (short interest, EV)",
+   "url": "https://stockanalysis.com/stocks/fdmt/statistics/",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "stockanalysis.com quarterly balance sheet",
+   "url": "https://stockanalysis.com/stocks/fdmt/financials/balance-sheet/?p=quarterly",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "finviz FDMT quote page (analyst mix, insider trades)",
+   "url": "https://finviz.com/quote.ashx?t=FDMT",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "Investor Day announcement (21 Oct 2026; slides and transcript not opened)",
+   "url": "https://www.stocktitan.net/news/FDMT/4dmt-to-host-investor-day-on-october-21-hindpn2jtt5c.html",
+   "date": "2026.10.05"
+  },
+  {
+   "name": "Investor conference list (Evercore 1 Dec, Citi 2 Dec, Piper 3 Dec, Barclays 10 Dec 2026)",
+   "url": "https://www.stocktitan.net/news/FDMT/4dmt-to-participate-in-upcoming-investor-79mz0nlo8ppe.html",
+   "date": "2026.11.03"
+  }
+ ],
+ "researchNotes": "MODEL READ-OUT AND VALUATION GAP: The draft inputs gave $15.82 per diluted share (+34% versus $11.80). The draft's own notes said about $12.3 and a 'not cheap' verdict, which did not match that read-out. After my input changes (wet AMD peak $2.0B to $1.8B, launch 2029.4 to 2029.7, approval 55% to 52%; DME approval 42% to 35%; 4D-710 remaining cost $250M to $150M) my approximate re-run is about $675M of pipeline rNPV, $1.03B equity value and about $13.7 per diluted share (+16%); this is a hand scaling of the draft output, not a harness run. The model omits G&A (about $55M-$60M a year: $39.8M in the first nine months of 2026) and platform R&D outside the three lines; about two and a half years of G&A before launch is roughly $150M, or about $2 per share, which takes value to about $11.7, near the price. The remaining gap versus the $28.09 analyst mean cannot be closed on my inputs: analysts likely use higher peak sales, higher probabilities and 2028-2029 launch timing, and I did not tilt inputs toward them.\n\nCORRECTIONS TO DRAFT: peak sales double counted the DME market base; the wet AMD BLA and launch timing were slightly early; DME approval ignored that approval depends on the wet AMD result; 4D-710 text said 'no efficacy results' without noting the early NACFC releases listed on the company site, and omitted that interim data guided for year-end 2025 slipped to year-end 2026; the 4D-710 Phase 2 is CFF-funded, so remaining company cost to approval was overstated. Catalyst list was out of date order and lacked the Lilly ixo-vec competitor event.\n\nUNVERIFIED: Hercules interest rate, maturity and fees (10-Q text fetch truncated after the cash flow statement; the notes, going-concern and subsequent-events sections were not read, though no going-concern language appears in the Q3 release and cash covers about 6.7 quarters); at-the-market remaining capacity; RSU count and current option exercise prices (diluted count is an estimate); wet AMD regulatory designations; FDA non-inferiority margin (4 letters is the company's statement for PMDA and EMA); BLA timing (my estimate); consensus revenue by year; the $250M/$86M split of the $336M Otsuka milestones (my allocation); Otsuka royalty rate and territory share of sales; wet AMD and DME market sizes; 4D-710 patient numbers and rival CF genetic programs' status; Investor Day (2026-10-21) slides and transcript (ir site returned HTTP 403), so management peak-sales commentary is unavailable; whether Lilly will disclose ARTEMIS.\n\nCONFLICTS: stockanalysis shows 9 Strong Buy, 2 Buy, 1 Hold with a $28.09 mean; finviz shows 9 Buy, 3 Hold and $28.60. I used stockanalysis (S&P Global). ClinicalTrials.gov lists 480 patients per 4FRONT trial; the company reports 523 and 531 randomized (more credible). stockanalysis total debt of $38.4M includes $18.7M of leases; I counted only the $20M Hercules face value. Q2 2026 release guided the 4D-710 update to Q4 2026 and the Q3 release to year-end 2026.\n\nMARKET CONTEXT: stock fell 6.7% on 2026-11-12 (Q3 results) and closed at $11.49 on 2026-11-27 (52-week range $6.96 to $16.93). Short interest is 11.24M shares, about 20% of shares outstanding and 25.6% of float (stockanalysis). Insider sales by an officer at $12.92 to $13.90 in September and October 2026 appear in Form 4 and 144 filings (finviz); plan type not checked.\n\nLEFT OUT: 4D-175 (geographic atrophy; IND active, no timing or funding); earlier platform programs and collaborations (Astellas, Arbor). Competitor events not listed as FDMT catalysts: Ocular Axpaxli NDA (planned Q4 2026) and SOL-R topline (Q1 2028), Kodiak Zenkuda BLA (Q4 2026), EyePoint DME Phase 3 toplines (early Q4 2027). Investor conferences on 1, 2, 3 and 10 December 2026 are not treated as catalysts.",
+ "valueCase": {
+  "whyCheap": "The stock trades below model value mainly because the price rests on two binary Phase 3 non-inferiority trials with no data until Q2 2027, in a class where EyePoint's two Phase 3 trials missed in 2026. The company burns about $56M of cash a quarter against $375M, carries 16.0M pre-funded warrants, used its at-the-market program in H1 2026 and must raise $250M-$300M or more before launch. About 20% of shares outstanding are sold short.",
+  "marketFears": [
+   "Non-inferiority to aflibercept fails in one or both 4FRONT trials, as it did for EyePoint's Duravyu",
+   "Equity raise of $250M-$300M or more at or near the current price in 2027, on top of 16.0M pre-funded warrants",
+   "Gene therapy durability, inflammation or manufacturing problems that delay or block the BLA",
+   "Retina practice economics and payer pushback cap uptake of a one-time therapy"
+  ],
+  "closesGap": [
+   {
+    "event": "AbbVie/REGENXBIO sura-vec pivotal wet AMD topline (read-through)",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "4D-710 AEROW Phase 1/2 program update",
+    "date": "2026-12-22"
+   },
+   {
+    "event": "4FRONT-1 Phase 3 topline",
+    "date": "2027-05-16"
+   },
+   {
+    "event": "Likely equity financing after 4FRONT-1 data (estimate)",
+    "date": "2027-07-15"
+   },
+   {
+    "event": "4FRONT-2 Phase 3 topline",
+    "date": "2027-10-31"
+   },
+   {
+    "event": "Wet AMD BLA submission (estimate)",
+    "date": "2028-05-15"
+   }
+  ],
+  "trapRisks": [
+   "A raise of about $250M at $11.80 would add about 21M shares, roughly 28% on 75M diluted shares",
+   "Peak sales could be far below $1.8B if retina specialists resist or payers restrict coverage",
+   "Spend on DME Phase 3 (about $200M), 4D-710 and platform work before wet AMD is approved",
+   "Otsuka milestones (up to $336M) depend on regulatory and sales events in Asia-Pacific that are years away"
+  ],
+  "financing": "Cash $375.0M at 2026-09-30; cash fell $55.6M in Q3 (from $430.6M), and burn rises as the 4SIGHT DME trial ramps, so about 6 to 7 quarters, to roughly mid-2028, versus management's 'at least into H2 2028' including Otsuka payments. A $30M Hercules tranche is available to 2027-06-15. The next equity need is most likely after 4FRONT-1 (mid-2027); $250M at $11.80 is about 21M shares, about 28% dilution on 75M diluted shares, less if the data are positive and the price is higher.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "My approximate model value is about $13.1 per diluted share (+11% versus $11.80) before about $2 per share of unmodelled G&A and platform spend, which puts it near the price. The apparent discount to the $28 analyst target comes from basic share counts that exclude 16.0M pre-funded warrants and from more generous peak sales and probabilities."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "4D-150",
+  "reason": "4D-150 is in Phase 3 for wet AMD and DME, but its only controlled proof is a 45-patient Phase 2b (PRISM) and a 22-patient Phase 2 (SPECTRA, 9 in the DME dose cohort); no Phase 3 data is due before Q2 2027, and the record puts approval at 52% for wet AMD and 35% for DME. The company keeps about 36% of sales after Otsuka's territory and licensor royalties, and the second asset (4D-710 in CF) is Phase 2 with no efficacy data and a 7% approval probability.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "Failure to show non-inferiority to aflibercept in both 4FRONT trials; EyePoint's two Phase 3 trials missed in 2026, and the program needs both to pass.",
+   "Long-acting competitors (Ocular's Axpaxli, Kodiak's Zenkuda and KSI-501, REGENXBIO's sura-vec) plus Eylea HD and Vabysmo could take the durability niche before a one-time gene therapy launches in 2029-2031.",
+   "Heavy dilution from raising $250M-$300M or more before launch (16.0M pre-funded warrants outstanding, at-the-market sales already used), plus retina physician resistance to a product that replaces billable injections."
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 130,
+  "annualBasis": "Opex $342M a year less the $211M of development the model charges leaves $131M unmodelled. Of that, G&A is about $55-60M ($39.8M in nine months of 2026, the research notes) and the other roughly $74M is platform R&D, 4D-175, manufacturing and other cost in no modelled drug; the record gives no R&D split, so I take the subtraction and net off only about $1M-$7M a year for the Otsuka cost sharing (at least $50M over three years from Oct 2025, ending 2028), and leave a small pre-launch selling allowance in the figure.",
+  "untilYear": 2031.7,
+  "untilBasis": "Modelled wet AMD launch 2029.7 plus two years, since launch margins step 40/60/80% and 4SIGHT DME (primary completion Jan 2029) and the DME launch (2031) keep spend high; the company guides only 'at least into H2 2028' with Otsuka payments.",
+  "raiseUSDm": 700,
+  "raiseBasis": "Net burn from Q4 2026 to 2031.7 of about $1.15B (about 58 in Q4 2026, then 235, 240, 255 and 225 for 2027-2030, and 140 for the 0.7-year 2031 stub, ramping from $222M a year now with 4SIGHT and the launch build) plus $20M Hercules debt, less $375M cash and about $50M of Otsuka money the record supports, is about $750M, or about $700M after early launch margin; that is about 59M shares at $11.80, 79% of the 75.4M diluted shares. This burn path puts cash out in about H1 2028, consistent with the record's mid-2028 and guidance of H2 2028 with Otsuka payments.",
+  "_checkNote": "The raise was too low because the colleague's 2031 stub was only $56M for 0.7 year (about $140M at the run-rate), and the unmodelled annual cost rests on an unsupported $45-50M platform R&D guess where the record's own subtraction (342 less 211 = 131) supports about $130M; the self-funding year of 2031.7 holds."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "4d-150-wet-amd",
+  "drug": "4D-150",
+  "indication": "Neovascular (wet) age-related macular degeneration",
+  "evidence": "No Phase 3 data yet. The record calls PRISM Phase 2b (n=45, 30 at the Phase 3 dose, cutoff 2026-05-18) its only controlled proof, but the result shown is injection burden against a projected on-label aflibercept count, not a randomized arm: 78% fewer injections over two years (2.7 vs 12.0), 87% fewer in the recently diagnosed subgroup (n=15; 1.6 vs 12.0). BCVA, the Phase 3 primary endpoint, was described as maintained with no letter values disclosed.",
+  "vsStandard": "The Phase 3 bar is non-inferior mean BCVA change at Week 52 versus aflibercept 2 mg Q8W (company's 4-letter margin), which has no data yet; the only comparison on record is 2.7 injections over two years versus a projected 12.0 on aflibercept. Rivals are mixed: Kodiak's Zenkuda and Ocular's Axpaxli met primary endpoints, while EyePoint's Duravyu missed in both Phase 3 trials (LUGANO, LUCIA).",
+  "mechanism": "The aflibercept transgene (VEGF-A, -B, PlGF) is validated in wet AMD by approved anti-VEGF drugs, but the anti-VEGF-C RNAi has no approved drug behind it, and one-time gene therapy delivery and durability is not validated: sura-vec and ixo-vec pivotal data are still pending.",
+  "path": "Two randomized, double-masked Phase 3 trials are enrolled (4FRONT-1 n=523, 4FRONT-2 n=531) with toplines guided to Q2 2027 and H2 2027; no wet AMD designation is verified (RMAT is for DME only) and no BLA date is guided. The 4-letter margin is stated as aligned with PMDA and EMA only; the FDA's margin was not found, so the pivotal design is not shown as agreed with the FDA.",
+  "risk": "Either 4FRONT trial missing non-inferiority to aflibercept, since the FDA likely needs both to pass, on a 45-patient Phase 2b base with no disclosed BCVA letters that may overstate the effect.",
+  "provesIt": {
+   "event": "4FRONT-1 Phase 3 topline (4D-150 versus aflibercept 2 mg Q8W, Week 52 BCVA non-inferiority): a miss would move the grade to Contested, while a pass alone would not lift it until 4FRONT-2 reads out (H2 2027) and the FDA design is confirmed",
+   "date": "2027-05-16"
+  },
+  "_checkNote": "The grade of Early signal stands: no Phase 3 data, BCVA letters undisclosed, and the FDA margin is not found. I corrected wording the record does not support: the PRISM comparison is against a projected aflibercept count, not a randomized arm. I also noted that the anti-VEGF-C RNAi is unvalidated, that RMAT is DME-only, and that one 4FRONT-1 pass alone would not lift the grade."
+ }
+}

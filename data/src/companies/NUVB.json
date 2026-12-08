@@ -1,0 +1,515 @@
+{
+ "ticker": "NUVB",
+ "name": "Nuvation Bio Inc.",
+ "exchange": "NYSE",
+ "hq": "New York, New York",
+ "website": "https://www.nuvationbio.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. StockTitan and Finviz headline lists run through 2026-11-24, the EDGAR 8-K list ends with the 2026-11-04 results filing, and the 10-Q for the quarter ended 2026-09-30 (filed 2026-11-04) shows no deal. Ticker NUVB on NYSE confirmed on StockTitan.",
+ "profile": "commercial_stage",
+ "oneLiner": "Nuvation Bio sells IBTROZI (taletrectinib), a once-daily oral ROS1 inhibitor for ROS1-positive non-small cell lung cancer, and is running a pivotal Phase 3 program for safusidenib in IDH1-mutant glioma.",
+ "whyOnList": "Screens cheap against the $12.40 analyst mean target (+187%) and a $1.3B enterprise value on a $110M US run-rate franchise. The next 18 months turn on IBTROZI sales prints (preliminary Q4 2026 numbers likely in mid-January 2027), an EU decision guided for H1 2027, and whether first-line starts, which fell about 24% in Q3 2026, recover. My model value is below the price, so this is a catalyst story, not a mispricing.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Neuro-oncology"
+ ],
+ "market": {
+  "price": 4.31,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1521.5,
+  "sharesBasicM": 353.02,
+  "sharesDilutedM": 361,
+  "sharesNote": "Basic: 353,017,638 shares on the 10-Q cover as of 2026-10-30 (351,923,570 Class A plus 1,000,000 Class B at 2026-09-30); 4.31 x 353.02 = 1,521.5. Diluted adds an estimated 8M net shares from options and RSUs by the treasury method; award counts are unverified (the 10-Q text I could open was truncated before the equity note; 2026 option exercises averaged about $2.05 a share, so many options are in the money). No pre-funded warrants (warrant liability is nil at 2026-09-30). The 0.75% convertible notes due 2032-07-01 convert at about $7.84 a share (127.4941 shares per $1,000; about 36.7M shares on $287.5M) with a $10.458 capped call, out of the money at $4.31, so the shares are excluded. Cash of $663.4M is the 2026-09-30 balance and already includes about $36.5M net proceeds from the July 2026 greenshoe; no financing since.",
+  "cashUSDm": 663.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 465.2,
+  "debtNote": "Convertible notes at face $287.5M (out of the money, so left in debt) + Sagard revenue interest financing liability $171.7M (carrying $168.0M plus $3.6M deferred costs; $150M funded June 2025) + short-term borrowings $6.0M (Bank of Hangzhou loans). The senior secured term loan was repaid in full from the June 2026 note proceeds. StockAnalysis.com shows total debt of $468.1M, which uses carrying values and adds about $14.6M of leases (my arithmetic). Sagard repayment percentages and caps are unverified this session (10-K text truncated).",
+  "quarterlyOpexUSDm": 87.2,
+  "runwayGuidance": "No runway or profitability guidance in the Q1, Q2 or Q3 2026 releases; the Q2 release says only that the balance sheet gives financial flexibility. The FY2025 10-K runway wording was not re-checked.",
+  "ltmRevenueUSDm": 201.7,
+  "consensusPriceTargetUSD": 12.4,
+  "analystRatingSummary": "8 Strong Buy, 3 Buy, 1 Hold (12 analysts); mean target $12.40, median $11.50, range $7 to $21 per stockanalysis.com, Nov 2026. Finviz shows 13 analysts (12 Buy, 1 Hold)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None valued. The drug-drug conjugate platform, NUV-1511 (Phase 1/2, NCT06334432) and NUV-868 have no disclosed clinical data and are not named in the Q3 2026 release. Partner milestones (up to about $320M, mostly sales-based) are not in otherAssets; the model input is on the IBTROZI line.",
+ "thesis": {
+  "bull": [
+   "IBTROZI US sales grew 25% and 18% in Q2 and Q3 2026 ($23.2M to $27.5M) even with flat starts, as patients stay on therapy; the label now carries a 49.7-month median duration of response in TKI-naive patients.",
+   "Ex-US value builds with little spend: EU decision via Eisai guided for H1 2027 (EUR 25M regulatory milestone, up to EUR 120M sales milestones, low- to high-teens royalty), China reimbursement since 2026-01-01, Japan approved.",
+   "Safusidenib targets a validated mechanism (vorasidenib is approved in grade 2) and the Phase 2 showed a 51.9% response rate and 79% 36-month progression-free survival; SIGMA is placebo-controlled with a progression-free survival primary endpoint and Fast Track status.",
+   "Cash of $663M covers about 19 quarters at the Q3 burn of about $34M, so no equity raise is needed before SIGMA data in 2029."
+  ],
+  "bear": [
+   "First-line starts fell: about 160 starts a quarter in both Q2 and Q3, but the TKI-naive share dropped from about 85% to 65%, so TKI-naive starts fell from about 136 to about 104 (-24%), and overall ROS1 TKI starts fell about 15% (IQVIA, per company).",
+   "GSK bought Nuvalent in 2026 (stockanalysis.com lists NUVL as acquired by GSK, delisted 2026-07-15); zidesamtinib (Jideytro) launched 2026-07-22 for pretreated patients and Nuvalent planned a label-expansion filing in H2 2026, so IBTROZI's first-line lead now faces a large-company competitor.",
+   "Debt of $465M, about 24% of the float sold short, and quarterly operating costs of $87M against $45M of revenue; US IBTROZI sales are only $110M a year.",
+   "Safusidenib pivotal data are guided for 2029, outside the next 18 months, the Phase 2 response rate is mostly minor responses (4 of 27 partial), and the high-risk astrocytoma maintenance setting is unproven."
+  ],
+  "keyDebate": "Can US IBTROZI first-line starts recover above about 105 a quarter against a GSK-owned zidesamtinib, or has the ROS1 pool capped US sales near $300M to $400M?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Year-end 2026",
+   "certainty": "guided",
+   "event": "Update on new preclinical candidates from the drug-drug conjugate platform",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A named development candidate with an IND-enabling plan; no stock impact expected, a quiet update would confirm de-prioritization.",
+   "sourceUrl": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-third-quarter-2026-financial-results-and-bq38zn6dby4z.html"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "Mid-Jan 2027",
+   "certainty": "estimated",
+   "event": "Preliminary Q4 and FY2026 IBTROZI net sales, new patient starts and 2027 outlook, around the J.P. Morgan Healthcare Conference (the company pre-announced Q4 2025 on 2026-01-12)",
+   "assetId": "ibtrozi-ros1-nsclc",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "US IBTROZI sales of $30M or more (up 9% or more from $27.5M), new starts at or above 160 and TKI-naive starts back above about 105.",
+   "sourceUrl": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-preliminary-fourth-quarter-and-full-year-2025-9ielbry0cg62.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q1 to Q2 2027",
+   "certainty": "estimated",
+   "event": "UK MHRA decision on taletrectinib via the International Recognition Procedure (Eisai application validated 2026-06-29; no decision date given)",
+   "assetId": "ibtrozi-ros1-nsclc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "UK approval for advanced ROS1-positive NSCLC; small revenue effect. Timing is my estimate and unverified.",
+   "sourceUrl": "https://www.stocktitan.net/news/NUVB/nuvation-bio-announces-marketing-authorisation-application-for-ulwvydm2bnpi.html"
+  },
+  {
+   "date": "2027-03-02",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Early Mar 2027",
+   "certainty": "estimated",
+   "event": "Q4 and FY2026 results: IBTROZI net sales split, royalties, opex (Q4 2025 results came 2026-03-02)",
+   "assetId": "ibtrozi-ros1-nsclc",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Confirms the January preliminary sales, quarterly operating loss below $40M and any 2027 guidance on spending.",
+   "sourceUrl": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-fourth-quarter-and-full-year-2025-financial-n3r8tyf4pke9.html"
+  },
+  {
+   "date": "2027-05-04",
+   "windowEnd": "2027-05-07",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: IBTROZI sales and TKI-naive share of starts",
+   "assetId": "ibtrozi-ros1-nsclc",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "IBTROZI US sales of $33M or more and TKI-naive starts above about 105 a quarter.",
+   "sourceUrl": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-first-quarter-2026-financial-results-and-ar6kxpghym1c.html"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "EU decision on taletrectinib (CHMP opinion, then European Commission decision; standard review, EMA validated 2026-03-26 with Eisai, decision guided for the first half of 2027); a EUR 25M regulatory milestone is part of the Eisai deal",
+   "assetId": "ibtrozi-ros1-nsclc",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 88,
+   "winLooksLike": "Positive opinion for full approval in TKI-naive and pretreated ROS1 NSCLC with no restriction to later lines, followed by Eisai launches in Germany and other EU markets.",
+   "sourceUrl": "https://www.stocktitan.net/news/NUVB/eisai-and-nuvation-bio-announce-marketing-authorisation-application-rk5kgtg1byjl.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "SIGMA exploratory grade 3 oligodendroglioma cohort data (about 40 patients, primary endpoint objective response rate); guided for 2027 in the Q1 2026 release, not repeated in the Q3 release",
+   "assetId": "safusidenib-idh1-glioma",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Confirmed objective response rate by blinded independent review above about 40%, with partial responses, not only minor responses, and durable responses; non-pivotal, so it does not change the SIGMA timeline.",
+   "sourceUrl": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-first-quarter-2026-financial-results-and-ar6kxpghym1c.html"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-08",
+   "dateLabel": "Early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: IBTROZI sales and ex-US royalty and milestone revenue",
+   "assetId": "ibtrozi-ros1-nsclc",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "IBTROZI US sales of $36M or more and quarterly operating cash burn below $30M.",
+   "sourceUrl": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-second-quarter-2026-financial-results-and-sf78qh8weof1.html"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-08",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: IBTROZI sales and first Eisai-related European revenue",
+   "assetId": "ibtrozi-ros1-nsclc",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "IBTROZI US sales of $39M or more and the first European supply or royalty revenue.",
+   "sourceUrl": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-third-quarter-2026-financial-results-and-bq38zn6dby4z.html"
+  },
+  {
+   "date": "2028-01-11",
+   "windowEnd": "2028-01-14",
+   "dateLabel": "Mid-Jan 2028",
+   "certainty": "estimated",
+   "event": "Preliminary Q4 and FY2027 IBTROZI sales and 2028 outlook around the J.P. Morgan Healthcare Conference",
+   "assetId": "ibtrozi-ros1-nsclc",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "US IBTROZI sales of $42M or more in Q4 2027 and cash above $450M.",
+   "sourceUrl": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-preliminary-fourth-quarter-and-full-year-2025-9ielbry0cg62.html"
+  },
+  {
+   "date": "2028-03-02",
+   "windowEnd": "2028-03-06",
+   "dateLabel": "Early Mar 2028",
+   "certainty": "estimated",
+   "event": "Q4 and FY2027 results: full-year IBTROZI sales, royalties and operating loss",
+   "assetId": "ibtrozi-ros1-nsclc",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Quarterly operating loss under $20M in Q4 2027 and a clear path to break-even; the 2027 total revenue consensus is behind a paywall and was not verified.",
+   "sourceUrl": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-fourth-quarter-and-full-year-2025-financial-n3r8tyf4pke9.html"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-08",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results: IBTROZI sales and European launch uptake",
+   "assetId": "ibtrozi-ros1-nsclc",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "IBTROZI US sales of $45M or more and European royalty revenue above $5M a quarter.",
+   "sourceUrl": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-first-quarter-2026-financial-results-and-ar6kxpghym1c.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ibtrozi-ros1-nsclc",
+   "drug": "taletrectinib",
+   "brand": "IBTROZI (DOVBLERON in China)",
+   "codes": "AB-106, DS-6051b",
+   "indication": "ROS1-positive locally advanced or metastatic non-small cell lung cancer, TKI-naive and previously treated",
+   "modality": "small molecule",
+   "target": "ROS1 (and NTRK) kinase",
+   "mechanism": "Oral next-generation ROS1 tyrosine kinase inhibitor designed to reach the brain and to avoid TRK-related neurologic side effects.",
+   "stage": "Approved",
+   "stageDetail": "FDA full approval 2025-06-11; supplemental NDA adding a 49.7-month median duration of response approved and announced 2026-09-16, about four months before its 2027-01-04 goal date; approved in Japan 2025-09 and reimbursed in China from 2026-01-01; EU application (Eisai and Nuvation) validated 2026-03-26 with a decision guided for H1 2027; UK application (Eisai, International Recognition Procedure) validated 2026-06-29.",
+   "designations": "FDA Orphan Drug Designation for ROS1-positive NSCLC (10-K); Breakthrough Therapy and Priority Review before approval (from the earlier record, not re-verified); NCCN listing for ROS1 NSCLC and CNS cancers.",
+   "rights": "Nuvation owns the US and sells it itself. Eisai (January 2026) has Europe, Middle East, North Africa, Russia, Turkey, Canada, Australia, New Zealand, India and several Southeast Asian markets; Innovent has China, Hong Kong, Macau and Taiwan; Nippon Kayaku has Japan. Nuvation pays Daiichi Sankyo a high single-digit royalty on worldwide net sales (country by country to the later of patent expiry or 10 years after first sale) and owes up to $20M of remaining sales milestones.",
+   "econType": "mixed",
+   "netMarginPct": 31,
+   "econNote": "Peak split of $640M: US $340M at 52% (60% wholly owned oncology margin less about 8% Daiichi royalty) = $177M; Europe and other Eisai markets $150M at about 7% (average royalty about 15% less 8% to Daiichi) = $10.5M; China $100M at about 10% (Innovent royalty mid-teens to low-twenties, about 18% less 8%) = $10M; Japan $50M at about 4% (lower-mid double-digit royalty about 12% less 8%) = $2M. Total about $199.5M, or 31% of $640M. Sagard revenue interest payments are counted in debt, not in the margin.",
+   "peakSalesUSDm": 640,
+   "peakSalesBasis": "Own estimate. US $340M: about 640 new starts a year (160 a quarter, flat in Q2 and Q3 2026) x about 3 years average time on treatment = about 1,900 active patients x about $175k net per patient-year at 2031 prices (about $150k today: Q3 sales of $27.5M annualised over roughly 750 active patients, my estimate from 900 or more cumulative starts). Ex-US $300M: Europe $150M, China $100M (royalties of $2.7M a quarter from China and Japan at 6 months of reimbursement imply end sales near $55M a year already), Japan $50M. Consensus beyond 2026 is behind a paywall, so no consensus cross-check. The draft's $800M used about 2,500 active patients and $190k net a patient, which its own 640 starts a year did not support.",
+   "currentAnnualSalesUSDm": 110,
+   "launchYear": 2025.45,
+   "yearsToPeak": 5.5,
+   "loeYear": 2037,
+   "loeBasis": "Composition-of-matter patent expires 2033; Nuvation applied for a five-year US patent-term extension to 2038, not yet granted (10-K). I use 2037 as a blend: 2038 if granted (about 80% in my judgment), 2033 if refused. Orphan exclusivity runs 7 years from approval (to mid-2032) and NCE exclusivity to 2030-06; other patents run to 2042.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 320,
+   "posNextCatalystPct": 88,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US (full approval), Japan and China, so approval probability is 100. The next decisive regulatory event is the EU decision via Eisai, guided for H1 2027; it is likely positive on the FDA label and pivotal data, and the Q1 2026 pre-submission meeting with the rapporteurs was favorable. The commercial risk sits in the peak-sales estimate, not the probability.",
+   "keyTrial": "TRUST-I (China, NCT04395677, n=173) and TRUST-II (global, NCT04919811, n=189 in the company analysis, 217 enrolled per ClinicalTrials.gov): single-arm Phase 2, no comparator. Confirmatory TRUST-III vs crizotinib (China, TKI-naive, n=194, primary completion 2029-01) and adjuvant TRUST-IV (Phase 3, placebo-controlled, n=180, primary endpoint disease-free survival, primary completion 2030-08).",
+   "efficacy": "TKI-naive pooled confirmed objective response rate 89.8% and median duration of response 49.7 months (label update, 51-month median follow-up); no prior chemotherapy n=127: response rate 89.8%, duration 54.3 months; prior chemotherapy n=30: 90.0% and 48.3 months (WCLC 2026). Primary endpoint was confirmed objective response rate in single-arm studies.",
+   "safety": "Label: fatal liver events 0.6%; AST increase 88% (10% grade 3 or 4) and ALT increase 85% (13%); interstitial lung disease or pneumonitis 2.3% (1.1% grade 3 or 4, one death); QTcF above 500 msec 2.6%; fractures 3.4%; hyperuricemia 14%; myalgia 10%; embryo-fetal toxicity; most common reactions (20% or more) are diarrhea, nausea, vomiting, dizziness, rash, constipation and fatigue. Safety sections were unchanged in the September 2026 update; no holds.",
+   "evidenceGaps": "No randomized comparison to repotrectinib, entrectinib or zidesamtinib; TRUST-III and TRUST-IV do not read out before 2029 to 2030; subgroup counts are small (n=18 to 30); no net price or active patient count is disclosed.",
+   "nextCatalyst": "Preliminary Q4 and FY2026 IBTROZI sales and 2027 outlook, about 2027-01-12; EU decision guided for H1 2027.",
+   "competition": "Crizotinib (Pfizer), entrectinib (Rozlytrek, Roche), repotrectinib (Augtyro, Bristol Myers Squibb) and, since 2026-07-22, zidesamtinib (Jideytro) for previously treated patients; Nuvalent was acquired by GSK in 2026 (per stockanalysis.com) and planned a label-expansion filing in H2 2026. IBTROZI reports a long median response duration and a low rate of neurologic side effects, and holds the lead in new starts, but starts are flat and TKI-naive starts fell in Q3.",
+   "categoryName": "ROS1-positive non-small cell lung cancer: ROS1 inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Xalkori (crizotinib, Pfizer), Rozlytrek (entrectinib, Roche), Augtyro (repotrectinib, Bristol Myers Squibb), Jideytro (zidesamtinib, Nuvalent, now GSK), Ibtrozi (taletrectinib, Nuvation Bio)",
+   "risks": [
+    "US starts stay near or below 160 a quarter and TKI-naive starts keep falling, capping US sales near $300M to $400M.",
+    "Zidesamtinib, owned by GSK, wins first-line share if a TKI-naive label follows.",
+    "Patent-term extension is not granted, moving US exclusivity from 2038 toward 2033.",
+    "Sagard revenue interest takes a share of US sales until its cap is reached."
+   ],
+   "sources": [
+    {
+     "name": "Nuvation Bio Q3 2026 results press release (via StockTitan)",
+     "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-third-quarter-2026-financial-results-and-bq38zn6dby4z.html",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "Nuvation Bio Q2 2026 results press release (via StockTitan)",
+     "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-second-quarter-2026-financial-results-and-sf78qh8weof1.html",
+     "date": "2026.08.06"
+    },
+    {
+     "name": "Nuvation Bio Q1 2026 results press release (via StockTitan)",
+     "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-first-quarter-2026-financial-results-and-ar6kxpghym1c.html",
+     "date": "2026.05.04"
+    },
+    {
+     "name": "FDA approval of IBTROZI supplemental NDA (via StockTitan)",
+     "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-announces-fda-approval-of-supplemental-new-drug-vg6dhpdt4ofx.html",
+     "date": "2026.09.16"
+    },
+    {
+     "name": "WCLC 2026 subgroup analyses press release (via StockTitan)",
+     "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-announces-new-analyses-reinforcing-the-durable-h3kqitqaex6t.html",
+     "date": "2026.09.15"
+    },
+    {
+     "name": "Eisai and Nuvation Bio EMA validation press release (via StockTitan)",
+     "url": "https://www.stocktitan.net/news/NUVB/eisai-and-nuvation-bio-announce-marketing-authorisation-application-rk5kgtg1byjl.html",
+     "date": "2026.03.26"
+    },
+    {
+     "name": "UK MHRA validation press release (via StockTitan)",
+     "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-announces-marketing-authorisation-application-for-ulwvydm2bnpi.html",
+     "date": "2026.06.29"
+    },
+    {
+     "name": "Nuvation Bio and Eisai licensing agreement press release (via StockTitan)",
+     "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-and-eisai-enter-into-exclusive-licensing-agreement-for-0flxka8qjl6z.html",
+     "date": "2026.01.12"
+    },
+    {
+     "name": "Nuvation Bio Form 10-K FY2025 (partner terms, royalties, patents)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1811063/000119312526085584/nuvb-20251231.htm",
+     "date": "2026.03.02"
+    },
+    {
+     "name": "ClinicalTrials.gov taletrectinib study list",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=taletrectinib&pageSize=20",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "DailyMed label for JIDEYTRO (zidesamtinib), Nuvalent",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3760e421-b523-4d9b-e063-6394a90ab94b",
+     "date": "2026.11.16"
+    },
+    {
+     "name": "StockAnalysis.com NUVL page (acquired by GSK, delisted 2026-07-15)",
+     "url": "https://stockanalysis.com/stocks/nuvl/",
+     "date": "2026.11.28"
+    }
+   ]
+  },
+  {
+   "id": "safusidenib-idh1-glioma",
+   "drug": "safusidenib",
+   "brand": "",
+   "codes": "AB-218, DS-1001b",
+   "indication": "IDH1-mutant glioma (pivotal SIGMA Phase 3: maintenance after radiation or chemoradiation in high-risk astrocytoma; Phase 3 G307 in newly diagnosed grade 2 outside the US)",
+   "modality": "small molecule",
+   "target": "Mutant IDH1",
+   "mechanism": "Oral, brain-penetrant inhibitor of the mutant IDH1 enzyme that blocks production of the oncometabolite 2-hydroxyglutarate.",
+   "stage": "Phase 3",
+   "stageDetail": "SIGMA (NCT05303519) is recruiting (first randomized Phase 3 patient October 2025, expanded to six European countries 2026-10-29, enrollment estimated at 365, primary completion estimated 2028-12-01, company guides pivotal data for 2029); Phase 3 G307 (NCT07712757, n=140, not yet recruiting, primary completion 2029-05) and Phase 2 G209 (NCT07703436, post-vorasidenib, n=40, recruiting) started in 2026.",
+   "designations": "FDA Fast Track for IDH1-mutant glioma (August 2026); orphan designation not found in the sources opened.",
+   "rights": "Nuvation owns exclusive worldwide rights including Japan (added by amendment with Daiichi Sankyo on 2026-04-01; financial terms not disclosed). Per the FY2025 10-K, before that amendment, Nuvation owed Daiichi a high single-digit royalty on net sales and up to $98M of milestones ($3M development, $50M regulatory, $45M sales); current terms are unverified.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "Wholly owned oncology at 60% pre-tax operating margin less the high single-digit (about 8%) Daiichi Sankyo royalty = 52% of worldwide sales; ex-US partnering would lower this.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Own estimate: about 2,500 new US IDH-mutant glioma cases a year (10-K), about 1,000 treated high-risk astrocytoma patients a year x 35% share x about 3 years of therapy x $250k = about $250M US, plus about $250M ex-US (Europe, Japan, China) with the grade 2 setting launching later and behind vorasidenib. The draft's $700M double counted a grade 2 launch that G307 cannot support before about 2032 and was close to the Voranigo analog the seed used; an RBC $3B headline (Stocktwits, 2026-07-20) was not opened.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Patent families expire 2035 to 2041 before extension (10-K); a patent-term extension of up to five years is available but not granted; royalties to Daiichi run to the later of patent expiry or 10 years after first sale.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 42,
+   "posApprovalPct": 38,
+   "posBaseRatePct": 50,
+   "posRationale": "Oncology Phase 3 base rate is about 50%. Vorasidenib's approval in grade 2 validates mutant IDH inhibition, but safusidenib's Phase 2 is 27 Japanese grade 2 patients with no control, 10 of the 14 responses are minor responses (4 partial), and SIGMA tests a higher-risk astrocytoma population (including grade 4) where vorasidenib is unproven. That places it in the 35 to 50 range for Phase 3 after an uncontrolled Phase 2; approval is below the readout probability because of filing and review risk.",
+   "keyTrial": "SIGMA (G203, NCT05303519), Phase 3, quadruple masked, estimated n=365: Part 1 dose finding (about 25, fully enrolled 2023-12); Part 2 about 300 randomized 1:1 to safusidenib 250 mg twice daily or placebo as maintenance after radiation or chemoradiation plus 6 to 12 cycles of temozolomide in IDH1-mutant grade 2 or 3 astrocytoma with high-risk features or grade 4 astrocytoma, primary endpoint progression-free survival by blinded independent central review (RANO 2.0); Part 3 about 40 open-label grade 3 oligodendroglioma, primary endpoint response rate. A data monitoring committee exists; no interim analysis is disclosed.",
+   "efficacy": "Phase 2 J201 (Japan, grade 2, chemo- and radiotherapy-naive, n=27, 38.8-month median follow-up, central assessment): confirmed objective response rate 51.9% (14.8% partial, 37.0% minor), clinical benefit rate 81.5%, 36-month progression-free survival 79%, median time to response 14.1 months, median duration of response not reached.",
+   "safety": "Discontinuation for adverse events 11.1% (3 of 27); alopecia 59%, arthralgia 56%, skin hyperpigmentation 52%, ALT increase 41%, rash 37%; median exposure 46.7 months; no new safety signals per the company; grade 3 or higher rates not reported in the release.",
+   "evidenceGaps": "No controlled data; the Phase 2 is 27 Japanese grade 2 patients and its response rate counts minor responses, while the pivotal trial targets high-risk astrocytoma; no end-of-Phase 2 FDA feedback disclosed; interim analysis and event-driven timing not disclosed; current Daiichi terms after the Japan amendment not disclosed.",
+   "nextCatalyst": "SIGMA oligodendroglioma cohort data guided for 2027 (non-pivotal); SIGMA progression-free survival readout guided for 2029, outside the window.",
+   "competition": "Servier's Voranigo (vorasidenib) is approved for grade 2 astrocytoma and oligodendroglioma and is the standard in the low-grade setting (status from the earlier record, not re-verified). Olutasidenib (Rigel) is an IDH1 inhibitor approved in AML, with glioma use not re-checked. Safusidenib is positioned for post-chemoradiation maintenance in high-risk astrocytoma, after vorasidenib progression (G209) and in markets where vorasidenib is not available (G307).",
+   "categoryName": "IDH-mutant glioma: mutant IDH inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Voranigo (vorasidenib, Servier), olutasidenib (Rigel), safusidenib (Nuvation Bio), temozolomide and radiotherapy (standard of care)",
+   "risks": [
+    "SIGMA fails or shows a small progression-free survival benefit in a higher-risk astrocytoma population.",
+    "Readout slips beyond 2029 given enrollment still expanding in Europe.",
+    "Voranigo entrenchment in grade 2 limits share and price.",
+    "Cost of the four-study program exceeds the $200M estimate."
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov record NCT05303519 (SIGMA)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05303519",
+     "date": "2026.11.17"
+    },
+    {
+     "name": "ClinicalTrials.gov safusidenib study list (G307, G209, SAFU-G3)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=safusidenib&pageSize=20",
+     "date": "2026.11.17"
+    },
+    {
+     "name": "Safusidenib long-term Phase 2 data at SNO 2026 (via StockTitan)",
+     "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-presented-additional-long-term-follow-up-data-from-1uiv66a11anj.html",
+     "date": "2026.11.16"
+    },
+    {
+     "name": "SIGMA Phase 3 expansion press release (via StockTitan)",
+     "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-to-expand-pivotal-phase-3-sigma-study-of-safusidenib-n9c6hwusorda.html",
+     "date": "2026.10.29"
+    },
+    {
+     "name": "FDA Fast Track press release (via StockTitan)",
+     "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-granted-fda-fast-track-designation-for-safusidenib-for-h2o1oc4uafn0.html",
+     "date": "2026.08.20"
+    },
+    {
+     "name": "Japan rights acquisition press release (via StockTitan)",
+     "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-announces-acquisition-of-japan-rights-to-safusidenib-cdw4htywtd4f.html",
+     "date": "2026.04.01"
+    },
+    {
+     "name": "Nuvation Bio Q1 2026 results press release (SIGMA timing guidance)",
+     "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-first-quarter-2026-financial-results-and-ar6kxpghym1c.html",
+     "date": "2026.05.04"
+    },
+    {
+     "name": "Nuvation Bio Form 10-K FY2025 (Daiichi Sankyo terms, case counts, patents)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1811063/000119312526085584/nuvb-20251231.htm",
+     "date": "2026.03.02"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Nuvation Bio Form 10-Q for the quarter ended 2026-09-30 (cover share count, balance sheet)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1811063/000119312526447238/nuvb-20260930.htm",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "Q3 2026 financial results and business update press release (via StockTitan)",
+   "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-third-quarter-2026-financial-results-and-bq38zn6dby4z.html",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "Q2 2026 financial results press release (via StockTitan)",
+   "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-reports-second-quarter-2026-financial-results-and-sf78qh8weof1.html",
+   "date": "2026.08.06"
+  },
+  {
+   "name": "Form 10-K FY2025 (Eisai, Daiichi, Innovent, Nippon Kayaku terms; patents)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1811063/000119312526085584/nuvb-20251231.htm",
+   "date": "2026.03.02"
+  },
+  {
+   "name": "424B5 prospectus supplement, 0.75% convertible senior notes due 2032",
+   "url": "https://www.sec.gov/Archives/edgar/data/1811063/000119312526286494/d125210d424b5.htm",
+   "date": "2026.06.25"
+  },
+  {
+   "name": "Convertible notes pricing press release (conversion price, capped call cap price; via StockTitan)",
+   "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-announces-pricing-of-upsized-offering-of-250-0-million-9tqsclfbe0u3.html",
+   "date": "2026.06.25"
+  },
+  {
+   "name": "Finviz quote page and headline list (key statistics, short interest, news)",
+   "url": "https://finviz.com/quote.ashx?t=NUVB",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "StockAnalysis.com forecast page (analyst targets, 2026 revenue consensus)",
+   "url": "https://stockanalysis.com/stocks/nuvb/forecast/",
+   "date": "2026.11.18"
+  },
+  {
+   "name": "StockAnalysis.com quarterly balance sheet",
+   "url": "https://stockanalysis.com/stocks/nuvb/financials/balance-sheet/?p=quarterly",
+   "date": "2026.09.30"
+  },
+  {
+   "name": "StockAnalysis.com quarterly income statement",
+   "url": "https://stockanalysis.com/stocks/nuvb/financials/?p=quarterly",
+   "date": "2026.09.30"
+  },
+  {
+   "name": "Investor conference notice (Citi 2026-12-01, Evercore 2026-12-02; via StockTitan)",
+   "url": "https://www.stocktitan.net/news/NUVB/nuvation-bio-to-participate-in-upcoming-investor-1hujnbzji3hn.html",
+   "date": "2026.11.24"
+  }
+ ],
+ "researchNotes": "VALUATION CHECK. With my corrected inputs the model gives roughly $0.9B for IBTROZI (peak $640M, 31% margin, launch 2025.45, 5.5 years to peak, loe 2037, 10.5% rate), about $0.07B for safusidenib after probability and development cost, plus cash $663.4M less debt $465.2M: about $1.17B, or about $3.2 a share on 361M diluted shares, about 25% below the $4.31 price (inside the 50% test). Partner milestones (up to about $320M, mostly sales-based) are not in the model read-out; a risk-adjusted present value of roughly $0.2 to $0.3 a share would move the estimate to about $3.4 to $3.5. The gap to the $12.40 mean target is not closed: only the 2026 revenue consensus ($203M) is free on stockanalysis.com, so I could not test what IBTROZI revenue analysts assume for 2030 and later.\n\nKEY CORRECTIONS. (1) First-line trend: the draft said the first-line share was rising and called the 136 to 104 fall unconfirmed. The company's own releases give it: Q2 2026 starts about 160 with about 85% TKI-naive (about 136), Q3 about 160 with 65% (about 104), a 24% fall; Q1 had about 200 starts with more than half TKI-naive; Q4 2025 had 216 starts. (2) Competitor: Nuvalent is no longer independent. StockAnalysis.com lists NUVL as acquired by GSK and delisted 2026-07-15 (headlines cite a $10.6B deal); I did not open a GSK or SEC document, so treat the deal as reported, not verified. Jideytro has a marketing start date of 2026-07-22 for previously treated patients only; Nuvalent's Q1 2026 headline said a label-expansion submission was planned for H2 2026, which the draft described only as expansion strategies. (3) EU timing: the Eisai and Nuvation release of 2026-03-26 points to a decision in the first half of 2027, not Q3 2027. The UK application was submitted by Eisai through the International Recognition Procedure, not by Nuvation; no UK timeline is given, and my 2027 window is an unverified estimate. (4) IBTROZI peak sales cut from $800M to $640M because the draft's US $480M needed about 2,500 active patients and $190k a patient, which 640 starts a year does not support; margin falls to 31% on the lower US share; loeYear moved from 2038 to 2037 because the patent-term extension is applied for, not granted. (5) Safusidenib peak cut from $700M to $500M, launch moved to 2031.0 (SIGMA enrollment still expanding, pivotal data guided for 2029), probabilities trimmed to 42 and 38. (6) The draft's '2027 consensus $249.7M' is not on the page (2027 is paywalled), so it is removed. (7) Missed catalysts added: January 2027 and January 2028 preliminary results, Q1 2028 results, and the SIGMA oligodendroglioma cohort data guided for 2027. (8) Milestones input raised from $250M to $320M: Eisai EUR 145M at an assumed 1.15 USD per EUR (about $167M), Innovent $17M regulatory plus about $100M commercial, Nippon Kayaku $35M; sales milestone thresholds are not disclosed, and Nuvation owes Daiichi up to $20M of sales milestones.\n\nUNVERIFIED. Option and RSU counts (diluted share estimate is mine); Sagard repayment percentages and caps (draft cited 5.5% of US sales to $600M, 3.0% to $1B, capped at 1.6x to 2.0x; I could not open the notes); whether the patent-term extension is granted; Breakthrough and Priority Review history; nature of Daiichi terms after the April 2026 Japan amendment; the GSK acquisition (secondary source only); UK review timing; EU milestone trigger wording; IBTROZI net price and active patient count (my estimates); Voranigo sales and current status; olutasidenib in glioma; the 10-K runway sentence.\n\nCONFLICTS. Analyst count 12 (stockanalysis.com) versus 13 (Finviz); I used stockanalysis.com for the breakdown. Float is 253M (Finviz, short float 24.6%) versus 266M (stockanalysis.com, 23.5%); I state both. TRUST-II is n=189 in company releases versus 217 enrolled on ClinicalTrials.gov. Finviz shows shares outstanding 351.9M (Class A at 2026-09-30); the 10-Q cover (353.02M at 2026-10-30) is used. A Finviz AI-assisted article gave first-line share as 85% in one place and 65% in another; the company releases show 85% in Q2 and 65% in Q3, so both were right for different quarters.\n\nLEFT OUT. NUV-1511 (Phase 1/2, NCT06334432), NUV-868 and the drug-drug conjugate platform: no disclosed data, valued at zero. IBTROZI TRUST-III (China, primary completion 2029-01) and TRUST-IV (primary completion 2030-08) are not valued separately and no development cost is added. SAFU-G3 (Phase 2, n=20) is folded into the safusidenib line. Competitor events (zidesamtinib TKI-naive FDA action) have no confirmed date and are not listed as catalysts; December 2026 investor conferences (Citi 2026-12-01, Evercore 2026-12-02) are omitted as non-events.\n\nUNCLOSED GAP. My model value (about $3.2 to $3.5) is 20 to 25% below the price and about 75% below the $12.40 target. The value is highly sensitive to US IBTROZI peak sales: each $100M of US peak is worth about $0.7 to $0.8 a share, and the margin split with partner territories is a second driver.",
+ "valueCase": {
+  "whyCheap": "The stock is down about 55% from its 52-week high of $9.75 because new IBTROZI patient starts flattened at about 160 a quarter (from 216 in Q4 2025 and about 200 in Q1 2026) and TKI-naive starts fell about 24% in Q3 2026 as the TKI-naive share of starts dropped from about 85% to 65%. Zidesamtinib (Jideytro) launched in July 2026 and its owner Nuvalent was bought by GSK, the company carries $465M of debt (a $287.5M convertible and a $172M Sagard revenue-interest liability), and about 24% of the float is sold short. The enterprise value of about $1.3B is paying for a $110M US run-rate franchise.",
+  "marketFears": [
+   "ROS1 is a niche pool and US starts have peaked near 160 to 200 a quarter, capping US sales near $300M to $400M.",
+   "GSK-owned zidesamtinib takes first-line share if its planned label expansion succeeds, and repotrectinib already competes there.",
+   "Operating spending of $87M a quarter against $45M of revenue, with a convertible due 2032 and revenue-interest payments reducing US profit.",
+   "Safusidenib pivotal data are not due until 2029, so there is no pivotal pipeline catalyst in the next 18 months."
+  ],
+  "closesGap": [
+   {
+    "event": "Preliminary Q4 and FY2026 IBTROZI sales, starts and 2027 outlook",
+    "date": "2027-01-12"
+   },
+   {
+    "event": "Q4 and FY2026 results",
+    "date": "2027-03-02"
+   },
+   {
+    "event": "EU decision on taletrectinib via Eisai (EUR 25M milestone)",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "Q2 2027 results: IBTROZI sales of $36M or more and ex-US royalties",
+    "date": "2027-08-05"
+   },
+   {
+    "event": "Preliminary Q4 and FY2027 results and 2028 outlook",
+    "date": "2028-01-11"
+   }
+  ],
+  "trapRisks": [
+   "US sales plateau near $300M to $400M, which cuts the IBTROZI value by about 40% from my base case.",
+   "Safusidenib fails in SIGMA (about 62% chance of no approval in my estimate) after another $200M of spending.",
+   "A raise at or below $4.31 if burn exceeds plan, or acquisitions and new programs absorbing cash, since the company has said little about the drug-drug conjugate platform.",
+   "The patent term extension is refused, ending US exclusivity near 2033 instead of 2037."
+  ],
+  "financing": "About 19 quarters of cash at the Q3 burn of about $34M a quarter ($663M), so no near-term raise is required and management gave no runway guidance. The 0.75% convertible matures 2032-07-01 ($287.5M, conversion price $7.84, capped call to $10.458) and Sagard takes a share of US sales; a $150M equity raise at $4.31 would issue about 35M shares (about 10% dilution), but none appears needed before 2028.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "My corrected inputs value equity at about $3.4 a share, about 20% below $4.31. The $12.40 analyst target is not reproducible from free data, and flat starts, falling first-line starts and a GSK-owned competitor explain the discount."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "taletrectinib (IBTROZI)",
+  "reason": "IBTROZI is approved with exclusivity to 2037, but it is the fourth or fifth ROS1 inhibitor in a small, crowded class (crizotinib, entrectinib, repotrectinib, and now GSK-owned zidesamtinib), its peak is only $640M, and the company keeps just 31% of sales as pre-tax profit after the Daiichi royalty and Eisai ex-US economics. New starts are shrinking (TKI-naive starts down about 24% in Q3 2026, overall ROS1 TKI starts down about 15%, US sales about $110M a year), and the only second leg, safusidenib, rests on an uncontrolled 27-patient Phase 2 with a 38% approval probability against Servier's Voranigo, so several Solid-grade weaknesses stack up and no condition of Franchise is met.",
+  "exclusivityThrough": "2037",
+  "threats": [
+   "GSK-owned zidesamtinib (Jideytro, launched July 2026, first-line label expansion planned) taking first-line ROS1 share from IBTROZI while the small ROS1 pool caps US sales near $300M to $400M",
+   "Partner economics: the 8% Daiichi royalty and Eisai holding ex-US markets (company keeps about 7% there) limit what the company keeps even if sales reach the $640M peak",
+   "$465M of debt (convertible plus Sagard revenue-interest liability) against $87M of quarterly operating costs and $45M of quarterly revenue, with safusidenib's Phase 3 likely to fail or face Voranigo as the low-grade standard"
+  ],
+  "checked": true
+ }
+}

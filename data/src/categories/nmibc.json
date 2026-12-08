@@ -1,0 +1,719 @@
+{
+ "id": "nmibc",
+ "name": "Non-muscle invasive bladder cancer",
+ "area": "Oncology",
+ "definition": "Non-muscle invasive bladder cancer (NMIBC) is bladder tumor confined to the lining (Ta, carcinoma in situ) or the layer beneath it (T1). The tracked settings are high-risk disease that no longer responds to BCG (Bacillus Calmette-Guerin), high-risk BCG-naive or BCG-exposed disease, and intermediate-risk or high-grade Ta disease after tumor resection.",
+ "epidemiology": "The American Cancer Society projects about 84,530 new US bladder cancer cases and 17,870 deaths in 2026; roughly 75% are non-muscle invasive at diagnosis (commonly cited figure, not on the page opened). J&J management cited US populations of about 4,000 BCG-unresponsive carcinoma in situ patients, about 15,000 recurrent after BCG and about 50,000 BCG-naive high-risk patients; CG Oncology cites about 50,000 intermediate-risk or high-grade Ta patients. Worldwide incidence of about 500,000 new bladder cancer cases a year is unverified.",
+ "standardOfCare": "Transurethral resection is followed by intravesical therapy by risk. BCG induction and maintenance remains first line for high-risk disease, and intravesical gemcitabine or mitomycin is used off label for intermediate-risk disease. After BCG fails, options are cystectomy or, for patients who decline it, Inlexzo, Anktiva plus BCG, Adstiladrin or Keytruda; Imfinzi plus BCG was approved for BCG-naive high-risk disease on 28 May 2026 and Zusduri for recurrent low-grade intermediate-risk disease in June 2025.",
+ "standardOfCareShort": "BCG; Inlexzo, Anktiva, Adstiladrin, Keytruda, Zusduri",
+ "marketSize": "Annualised Q3 2026 sales of the four newest NMIBC brands are about $0.9 billion: Inlexzo about $360 million (more than $90 million in Q3 2026), Zusduri about $272 million ($68.0 million), Anktiva about $195 million ($48.7 million) and Adstiladrin about $75 million (2024 trade-press figure, unverified; Ferring is private). Keytruda sold $29.5 billion in 2024 across all indications and does not split out NMIBC; 2025 sales were not checked.",
+ "unmetNeed": "Patients need durable complete responses that avoid cystectomy, with fewer instillation visits and fewer bladder side effects. No therapy is approved to prevent recurrence in intermediate-risk disease, and BCG-naive patients still rely on BCG despite frequent relapse.",
+ "drugs": [
+  {
+   "drug": "cretostimogene grenadenorepvec (BCG-unresponsive)",
+   "brand": "",
+   "company": "CG Oncology",
+   "ticker": "CGON",
+   "tracked": true,
+   "trackedTicker": "CGON",
+   "mechanism": "Oncolytic adenovirus serotype 5 that replicates in Rb-pathway-defective tumor cells and expresses GM-CSF",
+   "modality": "Gene therapy (oncolytic virus)",
+   "status": "Phase 3",
+   "statusDetail": "Rolling BLA started Q4 2025; on 16 Nov 2026 the company said it will broaden the BLA to papillary-only disease and complete it before the end of March 2027 (earlier guidance was Q4 2026); Cohort P 12-month data poster at the Society of Urologic Oncology (SUO) meeting, 1-4 Dec 2026",
+   "dosing": "Intravesical instillation of 1x10^12 viral particles weekly for a 6-week induction, then maintenance; re-induction allowed for persistent disease at 3 months",
+   "keyTrial": "BOND-003 (NCT04452591), single-arm Phase 3, Cohort C n=112 treated (110 evaluable) BCG-unresponsive carcinoma in situ; Cohort P n=56 papillary-only; no comparator",
+   "efficacy": "Cohort C complete response at any time 75.5% (83/110; 95% CI 66.3 to 83.2; Lancet Oncology 2026, data cut 23 Jun 2025, median follow-up 25.8 months); company reports 46.4% complete response at 12 months, 41.8% at 24 months and duration of response 64.2% at 12 months and 60.1% at 24 months. A BJU International re-analysis (Sep 2026, per company record, not opened) puts 12-month complete response at 38% if re-induced patients count as non-responders.",
+   "safety": "Treatment-related adverse events in 63% (71/112), mostly Grade 1 to 2 bladder spasm (25%), pollakiuria (22%) and urgency (21%). No Grade 3 or 4 treatment-related events, treatment-related discontinuations or deaths; 2 serious Grade 2 events (non-infective cystitis, bladder haemorrhage).",
+   "differentiation": "Response rate is below Inlexzo's 82% on a cross-trial basis, but there were no Grade 3 or higher treatment-related events, and it reaches the market about two years or more after Inlexzo.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42508433/"
+  },
+  {
+   "drug": "cretostimogene grenadenorepvec (intermediate-risk)",
+   "brand": "",
+   "company": "CG Oncology",
+   "ticker": "CGON",
+   "tracked": true,
+   "trackedTicker": "CGON",
+   "mechanism": "Oncolytic adenovirus serotype 5 that replicates in Rb-pathway-defective tumor cells and expresses GM-CSF",
+   "modality": "Gene therapy (oncolytic virus)",
+   "status": "Phase 3",
+   "statusDetail": "PIVOT-006 topline positive 16 Nov 2026; full data at SUO late-breaking podium on 2 Dec 2026; second BLA guided for Q2 2027",
+   "dosing": "Intravesical, 6-week induction then maintenance through about month 12",
+   "keyTrial": "PIVOT-006 (NCT06111235), Phase 3, n=367, open-label, randomized 1:1 to adjuvant cretostimogene versus surveillance after resection; crossover allowed on recurrence",
+   "efficacy": "Recurrence-free survival hazard ratio 0.32 (95% CI 0.23 to 0.45; p<0.0001) versus surveillance, a 68% lower recurrence risk at 17 months median follow-up (26 Oct 2026 cut). Absolute rates by arm and subgroup hazard ratios are not yet disclosed.",
+   "safety": "No Grade 3 or higher treatment-related adverse events and no treatment-related discontinuations; event rates not yet disclosed.",
+   "differentiation": "Randomized topline win versus surveillance in a setting with no approved adjuvant drug, but no comparison with intravesical chemotherapy and only a press release so far.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/CGON/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-pmd320fjow5c.html"
+  },
+  {
+   "drug": "cretostimogene grenadenorepvec (BCG-naive or exposed)",
+   "brand": "",
+   "company": "CG Oncology",
+   "ticker": "CGON",
+   "tracked": true,
+   "trackedTicker": "CGON",
+   "mechanism": "Oncolytic adenovirus serotype 5 that replicates in Rb-pathway-defective tumor cells and expresses GM-CSF",
+   "modality": "Gene therapy (oncolytic virus)",
+   "status": "Phase 2",
+   "statusDetail": "CORE-008 recruiting (primary completion Mar 2027 per ClinicalTrials.gov); Cohort CX 12-month data at SUO late-breaking podium; no BCG-exposed Phase 3 appears among registered NMIBC Phase 3 trials",
+   "dosing": "Intravesical instillation of 1x10^12 viral particles, alone or with intravesical gemcitabine (Cohort CX)",
+   "keyTrial": "CORE-008 (NCT06567743), Phase 2, open-label, 325 patients planned across Cohort A (BCG-naive), Cohort B (BCG-exposed) and Cohort CX (with gemcitabine, concurrent versus sequential); no external comparator",
+   "efficacy": "Cohort A BCG-naive carcinoma in situ complete response 83.7% (41/49; 95% CI 70.3 to 92.7); Cohort CX 85.7% (24/28) with high-grade event-free survival 89.5% at 6 months (median follow-up 6.6 months). Both are company figures from the company record.",
+   "safety": "No Grade 3 or higher treatment-related adverse events, deaths or treatment-related discontinuations in Cohort A (n=54); none Grade 3 or higher in Cohort CX.",
+   "differentiation": "Single-arm response rates are high, but they come from small, short-follow-up cohorts in a setting where rivals already have randomized data.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/CGON/"
+  },
+  {
+   "drug": "TAR-200 (gemcitabine intravesical system)",
+   "brand": "Inlexzo",
+   "company": "Johnson & Johnson",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Sustained intravesical release of gemcitabine (225 mg) from an indwelling device",
+   "modality": "Drug-device combination (chemotherapy)",
+   "status": "Approved",
+   "statusDetail": "Approved Sep 2025 for BCG-unresponsive carcinoma in situ with or without papillary tumors; J&J says the FDA invited a papillary-only label expansion (submission not confirmed); Phase 3 SunRISe-3 (n=1,135, primary completion Sep 2029) and SunRISe-5 (n=272, Nov 2030)",
+   "dosing": "Inserted in the bladder every 3 weeks for up to 6 months (8 doses), then every 12 weeks for up to 18 months (6 doses); each system is removed after 3 weeks",
+   "keyTrial": "SunRISe-1 Cohort 2 (NCT04640623), single-arm Phase 2b, n=83 evaluable BCG-unresponsive carcinoma in situ",
+   "efficacy": "Complete response 82% (95% CI 72 to 90); 51% of the 68 responders had a response lasting 12 months or more (35/68); response duration up to 44+ months.",
+   "safety": "Safety population n=85: urinary tract infection 44% (6% Grade 3 to 4), dysuria 42%; serious adverse reactions 24%, fatal 1.2%, discontinuation 7%, dosing interruption 41%; lipase increase 28% (12% Grade 3 to 4).",
+   "differentiation": "Highest reported response rate among BCG-unresponsive carcinoma in situ agents, an outpatient device with no BCG, and the fastest sales ramp, though with 24% serious adverse reactions.",
+   "annualSalesUSDm": 360,
+   "salesYear": "Q3 2026 annualised (more than $90 million in Q3; nearly $200 million year to date, from earnings call summary)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb"
+  },
+  {
+   "drug": "nogapendekin alfa inbakicept (Anktiva) plus BCG",
+   "brand": "Anktiva",
+   "company": "ImmunityBio",
+   "ticker": "IBRX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "IL-15 superagonist complex given with BCG to expand natural killer and T cells",
+   "modality": "Biologic (fusion protein) plus BCG",
+   "status": "Approved",
+   "statusDetail": "Approved Apr 2024 for BCG-unresponsive carcinoma in situ; label broadened to high-grade papillary-only disease on 14 Oct 2026; sBLA for BCG-naive disease planned by end-2026",
+   "dosing": "400 mcg with BCG weekly for 6 weeks, then weekly for 3 weeks at months 4, 7, 10, 13 and 19; extended maintenance up to 37 months",
+   "keyTrial": "QUILT-3.032 Cohort A (NCT03022825), single-arm, n=77 BCG-unresponsive carcinoma in situ; QUILT-2.005, randomized, open-label, n=370 BCG-naive high-grade NMIBC versus BCG alone",
+   "efficacy": "Complete response 62% (95% CI 51 to 73); among 48 responders 58% kept response 12 months or more and 40% 24 months or more. QUILT-2.005 met its primary endpoint versus BCG alone in the carcinoma in situ population (company release, 9 Nov 2026; no numbers disclosed).",
+   "safety": "Cohort A n=88: increased creatinine 76% (lab), dysuria 32%, hematuria 32%, frequency 27%; serious reactions 16%, one fatal cardiac arrest (1.1%), discontinuation 7%, interruption 34%. The 10% muscle-invasive progression figure in the draft was not confirmed (unverified).",
+   "differentiation": "First novel agent with randomized BCG-naive topline data and a papillary-only label, but it must be given with BCG.",
+   "annualSalesUSDm": 195,
+   "salesYear": "Q3 2026 annualised ($48.7 million in Q3)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eae31db8-3e7a-d9e0-708d-74419d1b50ff"
+  },
+  {
+   "drug": "nadofaragene firadenovec",
+   "brand": "Adstiladrin",
+   "company": "Ferring Pharmaceuticals",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Non-replicating adenovirus vector delivering the interferon alfa-2b gene to bladder cells",
+   "modality": "Gene therapy",
+   "status": "Approved",
+   "statusDetail": "Approved Dec 2022 for BCG-unresponsive carcinoma in situ with or without papillary tumors; ABLE-32 versus observation in intermediate-risk disease (n=454, primary completion Sep 2028)",
+   "dosing": "75 mL (3 x 10^11 viral particles/mL) by catheter once every 3 months, retained 1 hour, with anticholinergic premedication",
+   "keyTrial": "CS-003 (NCT02773849), single-arm Phase 3, 157 treated (safety), 103 with carcinoma in situ enrolled, 98 evaluable for response",
+   "efficacy": "Complete response 51% (95% CI 41 to 61); among 50 responders median duration 9.7 months (range 3 to 52+) and 46% lasted 12 months or more.",
+   "safety": "Instillation site discharge 33%, fatigue 24%, bladder spasm 21%, urgency 20%, hematuria 18% (all grades); Grade 3 events 1% or less each; serious adverse reactions 11%, discontinuation 1.9%, interruption 34%.",
+   "differentiation": "Quarterly dosing with the lowest discontinuation rate among the instilled agents, but the lowest response rate among the newer approved agents.",
+   "annualSalesUSDm": 75,
+   "salesYear": "2024 (about $75 million, trade-press figure, unverified; 2025 not found)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa"
+  },
+  {
+   "drug": "pembrolizumab",
+   "brand": "Keytruda",
+   "company": "Merck",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-PD-1 antibody",
+   "modality": "Monoclonal antibody (intravenous)",
+   "status": "Approved",
+   "statusDetail": "Approved Jan 2020 for BCG-unresponsive high-risk carcinoma in situ with or without papillary tumors in patients ineligible for or declining cystectomy; label revised 10/2026",
+   "dosing": "200 mg every 3 weeks or 400 mg every 6 weeks, intravenous, up to 24 months",
+   "keyTrial": "KEYNOTE-057 Cohort A (NCT02625961), single-arm Phase 2, n=96 evaluable carcinoma in situ (101 treated)",
+   "efficacy": "Complete response 41% (39/96; 95% CI 30.7 to 51.1) at 3 months; median duration of response 16.2 months and 46% of the 39 responders lasted 12 months or more (label).",
+   "safety": "Grade 3 to 4 treatment-related adverse events 13% (101 patients), serious treatment-related events 8%; immune-mediated events (thyroid, colitis, pneumonitis) require monitoring.",
+   "differentiation": "Intravenous option with no bladder instillation, but the lowest response rate among approved agents and systemic immune toxicity.",
+   "annualSalesUSDm": 29500,
+   "salesYear": "2024 (all indications; NMIBC not split; 2025 not checked)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287"
+  },
+  {
+   "drug": "mitomycin intravesical gel (UGN-102)",
+   "brand": "Zusduri",
+   "company": "UroGen Pharma",
+   "ticker": "URGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Mitomycin in a reverse-thermal hydrogel that holds drug in the bladder for hours",
+   "modality": "Chemotherapy (sustained-release gel)",
+   "status": "Approved",
+   "statusDetail": "Approved 12 Jun 2025 for recurrent low-grade intermediate-risk NMIBC; follow-on UGN-103 (new mitomycin formulation) has a 14 Jun 2027 FDA action date",
+   "dosing": "75 mg (56 mL) by catheter once weekly for 6 weeks",
+   "keyTrial": "ENVISION, single-arm Phase 3, n=240 enrolled (223 evaluable), recurrent low-grade intermediate-risk NMIBC",
+   "efficacy": "Complete response at 3 months 78% (95% CI 72 to 83); 79% of 173 responders (137) stayed in response 12 months or more.",
+   "safety": "Safety n=240: dysuria 23%, urinary tract infection 12%, hematuria 10%; serious reactions 12%, one fatal cardiac failure, discontinuation 2.9%, interruption 10%.",
+   "differentiation": "Chemoablation of existing tumors, not adjuvant prevention, so it treats a different setting from cretostimogene's PIVOT-006 population.",
+   "annualSalesUSDm": 272,
+   "salesYear": "Q3 2026 annualised ($68.0 million in Q3)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8dc68793-bca8-4e3d-b672-622961b58255"
+  },
+  {
+   "drug": "detalimogene voraplasmid",
+   "brand": "",
+   "company": "enGene",
+   "ticker": "ENGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Non-viral plasmid gene therapy encoding interleukin-12 and an inhibitory RNA against the RIG-I pathway (EG-70)",
+   "modality": "Non-viral gene therapy",
+   "status": "Phase 2",
+   "statusDetail": "Pivotal LEGEND Cohort 1 reported 11 Nov 2026; BLA submission to start by end-2026, complete in 1H 2027, potential approval in 2027",
+   "dosing": "Intravesical instillation (induction then maintenance; schedule unverified)",
+   "keyTrial": "LEGEND (NCT04752722), Phase 1/2, single-arm, Cohort 1 n=125 enrolled, 120 efficacy-evaluable BCG-unresponsive carcinoma in situ (29 Oct 2026 cut)",
+   "efficacy": "Complete response at any time 56% (120 evaluable); 12-month complete response 24% (up from 13% in April 2026); about 43% of responders kept response 12 months or more and median response duration 10.1 months (both preliminary).",
+   "safety": "Serious treatment-related adverse events 2% among 125 patients assessed.",
+   "differentiation": "Clean safety, but response and 12-month durability trail the other new agents on a cross-trial basis.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/ENGN/en-gene-to-initiate-a-bla-submission-for-detalimogene-by-year-end-e8dafn60f9qh.html"
+  },
+  {
+   "drug": "durvalumab plus BCG",
+   "brand": "Imfinzi",
+   "company": "AstraZeneca",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-PD-L1 antibody added to BCG",
+   "modality": "Monoclonal antibody (intravenous) plus BCG",
+   "status": "Approved",
+   "statusDetail": "Approved 28 May 2026 for BCG-naive high-risk NMIBC (FDA oncology approvals page); DailyMed label revised 8/2026",
+   "dosing": "1,500 mg intravenously every 4 weeks for 13 cycles with BCG induction and maintenance",
+   "keyTrial": "POTOMAC (NCT03528694), Phase 3, n=1,018 BCG-naive high-risk NMIBC, durvalumab plus BCG induction and maintenance versus BCG alone (open-label, 3 arms)",
+   "efficacy": "Disease-free survival hazard ratio 0.68 (95% CI 0.50 to 0.93; p=0.015) at 60.7 months median follow-up; 67 (20%) versus 98 (29%) had an event.",
+   "safety": "Grade 3 to 4 treatment-related adverse events 21% with durvalumab plus BCG versus 4% with BCG; completion of treatment 53% versus 54%; no treatment-related deaths.",
+   "differentiation": "Only randomized checkpoint-inhibitor add-on to BCG with a US label, but the benefit is modest and adds systemic toxicity.",
+   "annualSalesUSDm": 0,
+   "salesYear": "NMIBC sales not disclosed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3"
+  },
+  {
+   "drug": "BCG (TICE)",
+   "brand": "TICE BCG",
+   "company": "Merck",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Live attenuated Mycobacterium bovis that triggers a local immune response against bladder tumor",
+   "modality": "Live bacterial immunotherapy",
+   "status": "Approved",
+   "statusDetail": "Approved decades ago for carcinoma in situ and high-risk NMIBC; first-line standard for BCG-naive high-risk disease",
+   "dosing": "Weekly for 6 weeks, then maintenance courses for 1 to 3 years",
+   "keyTrial": "Decades of randomized trials against chemotherapy; control arm in POTOMAC, QUILT-2.005 and SunRISe-3",
+   "efficacy": "In POTOMAC, 29% of patients on BCG alone had a disease-free survival event at 60.7 months median follow-up; carcinoma in situ complete response is about 70% (unverified).",
+   "safety": "Cystitis and frequency are common; Grade 3 to 4 treatment-related events 4% in POTOMAC; BCG sepsis is rare (unverified); supply is constrained (unverified).",
+   "differentiation": "Cheap, entrenched control arm that every new agent is measured against or combined with.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed",
+   "sourceUrl": ""
+  },
+  {
+   "drug": "TAR-210 (erdafitinib intravesical system)",
+   "brand": "",
+   "company": "Johnson & Johnson",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Sustained intravesical release of erdafitinib, an FGFR kinase inhibitor, from an indwelling device",
+   "modality": "Drug-device combination (targeted therapy)",
+   "status": "Phase 3",
+   "statusDetail": "MoonRISe-3 primary completion Apr 2028 and MoonRISe-1 Jun 2028 (estimated, ClinicalTrials.gov)",
+   "dosing": "Inserted on day 1, removed after 12 weeks and replaced every 12 weeks for about a year",
+   "keyTrial": "MoonRISe-1 (NCT06319820), Phase 3, n=641, FGFR-altered intermediate-risk NMIBC, TAR-210 versus mitomycin C or gemcitabine; MoonRISe-3 (NCT06919965), n=220, high-risk NMIBC versus intravesical chemotherapy",
+   "efficacy": "No Phase 3 data. Phase 1 conference abstracts reported complete response of 87% to 90% in intermediate-risk disease (small single-arm cohorts; figures differ between presentations; unverified).",
+   "safety": "Not reviewed for this record; no Phase 3 safety data yet.",
+   "differentiation": "Biomarker-selected (FGFR-altered) device aimed at the intermediate-risk setting that PIVOT-006 targets, tested against chemotherapy.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06319820"
+  },
+  {
+   "drug": "TARA-002 (BCG-unresponsive)",
+   "company": "Protara Therapeutics",
+   "ticker": "TARA",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Lyophilized Streptococcus pyogenes (Group A, type 3, Su strain) cell preparation instilled in the bladder as an immunotherapy.",
+   "modality": "Biologic (bacterial cell immunotherapy)",
+   "status": "Phase 2",
+   "statusDetail": "ADVANCED-2 (NCT05951179, registry phase Phase 2, recruiting, registry updated 24 Aug 2026) BCG-unresponsive registrational cohort (Cohort B): the Q3 2026 release (6 Nov 2026) says enrollment is expected to complete in Q4 2026 and reports no new BCG-unresponsive data. Separately, the Phase 3 ADVANCED-3 (NCT07480356, TARA-002 versus investigator's choice of intravesical chemotherapy in BCG-naive high-grade NMIBC) is recruiting, started 29 May 2026. Not approved. Data below are from the 28 Jan 2026 cut (release of 10 Mar 2026).",
+   "dosing": "Six weekly intravesical instillations (with optional six-dose re-induction), then three weekly instillations every 3 months (maintenance at months 6, 9, 12, 15, 18 and 24 per registry); numeric dose not stated.",
+   "keyTrial": "ADVANCED-2 (NCT05951179), Phase 2, open-label, single-arm; Cohort B BCG-unresponsive high-grade CIS (with or without Ta/T1), 35 evaluable for any-time CR at the 28 Jan 2026 cut; registry enrollment 131 (estimated) across Cohorts A and B.",
+   "efficacy": "Complete response at any time 65.7% (23/35); 68.2% (15/22) at 6 months and 33.3% (5/12) at 12 months; 8 of 13 re-induced patients (61.5%) reached CR at 6 months; Kaplan-Meier probability of holding CR for 6 months among responders 71.1% (95% CI 46.7 to 95.5).",
+   "safety": "Company reports no Grade 3 or higher treatment-related adverse events, no related serious adverse events per investigators and no discontinuations for treatment-related events, but these are not broken out by cohort; most treatment-related events were Grade 1; common events were dysuria, bladder spasm, fatigue and urgency.",
+   "differentiation": "Office-based instillation with a clean reported safety profile, but any-time CR trails TAR-200 and 12-month CR is 5 of 12 in a small subset.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/TARA/protara-therapeutics-announces-fourth-quarter-and-full-year-2025-ibquo5rod8l4.html",
+   "_phase2Sweep": true
+  },
+  {
+   "drug": "Ruvidar (TLD-1433) photodynamic therapy",
+   "company": "Theralase Technologies",
+   "ticker": "TLTFF",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "Ruvidar",
+   "mechanism": "Light-activated photodynamic drug instilled in the bladder and activated with a laser (TLC-3200 system) to destroy tumor tissue.",
+   "modality": "Photodynamic therapy (drug-device combination)",
+   "status": "Phase 2",
+   "statusDetail": "Study II interim analysis reported 26 Oct 2026 (96 patients enrolled; registry NCT03945162 still lists the study as recruiting, Phase 2, primary completion Dec 2026 estimated). The 26 Oct 2026 release says the company is compiling a Canadian NDS and a US NDA and anticipates marketing decisions in 2027; the Theralase index shows submission timing slipping from 3Q 2026 to 4Q 2026 (release of 18 Sep 2026), and a collaborative clinical development agreement with Ferring described in the 4 May 2026 release. Not filed or approved per the pages opened.",
+   "dosing": "Single bladder instillation followed by laser light activation at a therapeutic dose; numeric dose and schedule not given in the release.",
+   "keyTrial": "Study II (registry NCT03945162, Phase 2, single-arm, open-label, recruiting, enrollment 90 planned), BCG-unresponsive (98%) or BCG-intolerant (2%) NMIBC CIS with or without Ta/T1 (82% pure CIS); 96 enrolled, 93 assessed for the primary endpoint, 11 sites in Canada and the US.",
+   "efficacy": "Complete response at any time 64.5% (60/93; 95% CI 49.2 to 79.9) and 73.1% (68/93) including indeterminate responses; 40.7% (22/54) CR at 450 days; median response duration 14.9 months (95% CI 12.1 to 17.7); CR 22.4% (11/49) at 2 years and 18.4% (9/49) at 3 years.",
+   "safety": "25 serious adverse events (26.9%) including 14 Grade 3, 4 Grade 4 and 3 Grade 5 events; the release does not say how many were treatment-related and gives no Grade 5 causes; 92% of serious events were stated not to be treatment-emergent; discontinuations for adverse events not reported.",
+   "differentiation": "Single-session light-based treatment with occasional multi-year responses (one patient with CR for 7 years), but CR falls to about 41% at 450 days and the safety record includes three Grade 5 events with causes undisclosed.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/TLTFF/theralase-provides-bladder-cancer-clinical-study-u2hcpn3ojdwz.html",
+   "_phase2Sweep": true
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Complete response at any time, BCG-unresponsive carcinoma in situ (single-arm trials)",
+   "unit": "%",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial comparison of single-arm studies with different follow-up, central versus investigator review and cohort sizes; the Adstiladrin response window was not confirmed. Keytruda (41% at 3 months only) is excluded because its timepoint differs. TARA-002 and Ruvidar were added by the Phase 2 sweep from interim company releases of Phase 2 trials.",
+   "values": [
+    {
+     "drug": "TAR-200 (gemcitabine intravesical system)",
+     "value": 82,
+     "note": "SunRISe-1 Cohort 2, n=83, label"
+    },
+    {
+     "drug": "cretostimogene grenadenorepvec (BCG-unresponsive)",
+     "value": 75.5,
+     "note": "BOND-003 Cohort C, n=110, 23 Jun 2025 cut, Lancet Oncology"
+    },
+    {
+     "drug": "nogapendekin alfa inbakicept (Anktiva) plus BCG",
+     "value": 62,
+     "note": "QUILT-3.032 Cohort A, n=77, label"
+    },
+    {
+     "drug": "detalimogene voraplasmid",
+     "value": 56,
+     "note": "LEGEND Cohort 1, n=120, 29 Oct 2026 cut"
+    },
+    {
+     "drug": "nadofaragene firadenovec",
+     "value": 51,
+     "note": "CS-003, n=98 evaluable, label"
+    },
+    {
+     "drug": "TARA-002 (BCG-unresponsive)",
+     "value": 65.7,
+     "note": "ADVANCED-2 Cohort B, Phase 2 interim, 23/35 evaluable, company release; response definition may differ from TAR-200's",
+     "_phase2Sweep": true
+    },
+    {
+     "drug": "Ruvidar (TLD-1433) photodynamic therapy",
+     "value": 64.5,
+     "note": "Study II Phase 2 interim, 60/93 assessed, company release of 26 Oct 2026; central review not stated",
+     "_phase2Sweep": true
+    }
+   ]
+  },
+  {
+   "name": "Discontinuation due to adverse events, BCG-unresponsive carcinoma in situ",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Cretostimogene counts treatment-related discontinuations only, while labels count discontinuations due to any adverse reaction; treatment durations differ (Adstiladrin quarterly, Inlexzo up to 24 months).",
+   "values": [
+    {
+     "drug": "cretostimogene grenadenorepvec (BCG-unresponsive)",
+     "value": 0,
+     "note": "BOND-003 Cohort C, treatment-related, Lancet Oncology"
+    },
+    {
+     "drug": "nadofaragene firadenovec",
+     "value": 1.9,
+     "note": "CS-003 n=157, label"
+    },
+    {
+     "drug": "TAR-200 (gemcitabine intravesical system)",
+     "value": 7,
+     "note": "SunRISe-1 safety population n=85, label"
+    },
+    {
+     "drug": "nogapendekin alfa inbakicept (Anktiva) plus BCG",
+     "value": 7,
+     "note": "QUILT-3.032 Cohort A n=88, label"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "CGON",
+   "assetId": "cretostimogene-bcg-unresponsive-nmibc",
+   "drug": "cretostimogene grenadenorepvec (BCG-unresponsive)",
+   "verdict": "Differentiated",
+   "summary": "Cretostimogene's 75.5% complete response is below Inlexzo's 82% but above Anktiva, Adstiladrin and Keytruda, with no Grade 3 or higher treatment-related events. It will reach the market about two years or more after Inlexzo and about three years after Anktiva, so its edge is tolerability, not response rate.",
+   "efficacyVs": "75.5% complete response against 82% for Inlexzo, 62% for Anktiva, 51% for Adstiladrin and 41% for Keytruda in single-arm trials; a Sep 2026 re-analysis (per company record) cuts 12-month complete response from 45% to 38% if re-induced patients count as non-responders.",
+   "safetyVs": "No Grade 3 or 4 treatment-related events or treatment-related discontinuations, against 7% discontinuation for Inlexzo and Anktiva and 24% serious adverse reactions on Inlexzo.",
+   "convenienceVs": "Weekly induction then maintenance instillation, versus a device inserted every 3 weeks (Inlexzo), quarterly instillation (Adstiladrin) and weekly BCG-linked dosing (Anktiva).",
+   "timingAndCommercial": "BLA completion moved to before end of March 2027 to add papillary-only disease, so approval is possible in late 2027 at the earliest (estimate), about two years behind Inlexzo, whose Q3 2026 sales were above $90 million. Capacity is 40,000 to 50,000 vials a year, no FDA inspection outcome is disclosed and no price is set.",
+   "whatWouldChangeView": "A clean FDA inspection and BLA acceptance with priority review, or 12-month Cohort P data that hold near the 80% high-grade event-free survival at 9 months, would strengthen the view; any durability loss in Cohort C or a manufacturing delay would weaken it."
+  },
+  {
+   "ticker": "CGON",
+   "assetId": "cretostimogene-intermediate-risk-nmibc",
+   "drug": "cretostimogene grenadenorepvec (intermediate-risk)",
+   "verdict": "Differentiated",
+   "summary": "PIVOT-006 is a randomized Phase 3 with a recurrence-free survival hazard ratio of 0.32 against surveillance in intermediate-risk and high-grade Ta disease, where no drug is approved to prevent recurrence. The comparator is surveillance only, the trial is open-label and only topline data exist until 2 Dec 2026.",
+   "efficacyVs": "The hazard ratio of 0.32 against surveillance is not comparable with POTOMAC's 0.68 for Imfinzi plus BCG, which tested a higher-risk BCG-naive population against BCG; no trial has compared cretostimogene with intravesical chemotherapy.",
+   "safetyVs": "No Grade 3 or higher treatment-related events, versus 21% Grade 3 to 4 treatment-related events for Imfinzi plus BCG and 12% serious reactions for Zusduri (different populations and settings).",
+   "convenienceVs": "Six-week induction then maintenance to about month 12 after resection, versus weekly chemotherapy gel (Zusduri, 6 weeks) or a 12-weekly erdafitinib device (TAR-210) limited to FGFR-altered tumors.",
+   "timingAndCommercial": "Second BLA is guided for Q2 2027, so approval would come after Zusduri (June 2025) and before the randomized rivals ABLE-32 (Sep 2028) and TAR-210 MoonRISe-1 (Jun 2028) mature. Payers must accept a biologic for a roughly 50,000-patient lower-risk population, and vial supply for that volume is untested.",
+   "whatWouldChangeView": "Absolute recurrence-free rates, event counts and results by post-operative chemotherapy use at SUO on 2 Dec 2026 would settle how large the benefit is; weak low-grade subgroup data or durability past 17 months would cut the opportunity."
+  },
+  {
+   "ticker": "CGON",
+   "assetId": "cretostimogene-bcg-naive-exposed-nmibc",
+   "drug": "cretostimogene grenadenorepvec (BCG-naive or exposed)",
+   "verdict": "Too early to call",
+   "summary": "CORE-008 is a single-arm Phase 2 with high early response rates (83.7% in BCG-naive carcinoma in situ, 85.7% with gemcitabine) but no randomized data and no 12-month durability. Rivals already have randomized evidence: Imfinzi plus BCG (POTOMAC, approved May 2026) and Anktiva plus BCG (QUILT-2.005 topline).",
+   "efficacyVs": "No controlled comparison exists; POTOMAC showed a disease-free survival hazard ratio of 0.68 against BCG, and QUILT-2.005 met its primary endpoint against BCG with no numbers released.",
+   "safetyVs": "No Grade 3 or higher treatment-related events in 54 BCG-naive patients, against 21% Grade 3 to 4 treatment-related events with Imfinzi plus BCG.",
+   "convenienceVs": "A BCG-free option is possible, versus Imfinzi and Anktiva, which both add to BCG, whose supply is constrained (unverified).",
+   "timingAndCommercial": "No registrational trial for BCG-exposed or BCG-naive disease is registered, while SunRISe-3 (n=1,135, primary completion Sep 2029) and the QUILT-2.005 sBLA (planned by end-2026) are ahead. Any launch is several years away.",
+   "whatWouldChangeView": "Cohort CX 12-month data at SUO, Cohort B (BCG-exposed monotherapy) data, and a registered randomized Phase 3 design against BCG or chemotherapy would move this to a rated view."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-31",
+   "dateLabel": "By end 2026",
+   "company": "ImmunityBio",
+   "drug": "Anktiva plus BCG",
+   "event": "Planned supplemental BLA in BCG-naive carcinoma in situ based on QUILT-2.005 (n=370, open-label versus BCG alone); full data at an upcoming congress, date not given",
+   "whyItMatters": "First randomized novel-agent data against BCG in the setting where cretostimogene's Cohort A is still single-arm."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "By end 2026",
+   "company": "enGene",
+   "drug": "detalimogene voraplasmid",
+   "event": "BLA initiation for BCG-unresponsive carcinoma in situ; completion expected 1H 2027, potential approval in 2027",
+   "whyItMatters": "A gene-therapy rival could reach market before cretostimogene, but its 56% response and 24% 12-month response trail cretostimogene on a cross-trial basis."
+  },
+  {
+   "date": "2027-02-28",
+   "dateLabel": "Feb 2027 (estimated start)",
+   "company": "Relmada Therapeutics",
+   "drug": "NDV-01",
+   "event": "Phase 3 SPECTRUM master protocol (NCT07464145, n=393: intermediate-risk versus observation, BCG-unresponsive single-arm) estimated start; IND submission planned by end-2026",
+   "whyItMatters": "A sustained-release gemcitabine-docetaxel entrant in both intermediate-risk and BCG-unresponsive disease, though primary completion is not until Dec 2029."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "1H 2027 (estimate)",
+   "company": "Johnson & Johnson",
+   "drug": "Inlexzo (TAR-200)",
+   "event": "Possible filing to add papillary-only disease; the FDA has invited the submission per the Q3 2026 earnings call (submission and timing not confirmed)",
+   "whyItMatters": "Would let Inlexzo cover the same papillary-only population that cretostimogene is adding to its BLA, widening the incumbent's lead."
+  },
+  {
+   "date": "2027-06-14",
+   "dateLabel": "14 Jun 2027",
+   "company": "UroGen Pharma",
+   "drug": "UGN-103",
+   "event": "FDA action date for recurrent low-grade intermediate-risk NMIBC (UTOPIA n=99, 77.8% complete response at 3 months)",
+   "whyItMatters": "Adds a second chemoablation product to the intermediate-risk setting that cretostimogene will enter with its Q2 2027 BLA."
+  },
+  {
+   "date": "2027-10-31",
+   "dateLabel": "2H 2027 (estimate)",
+   "company": "ImmunityBio",
+   "drug": "Anktiva plus BCG",
+   "event": "Possible FDA decision on the BCG-naive supplemental BLA, depending on submission date and review clock (estimate)",
+   "whyItMatters": "A BCG-naive label for Anktiva would put another combination ahead of cretostimogene's BCG-naive Phase 2 program."
+  },
+  {
+   "date": "2028-04-06",
+   "dateLabel": "Apr 2028 (estimated primary completion)",
+   "company": "Johnson & Johnson",
+   "drug": "TAR-210",
+   "event": "MoonRISe-3 (n=220, high-risk NMIBC versus intravesical chemotherapy) primary completion; MoonRISe-1 (n=641, FGFR-altered intermediate-risk) follows on 28 Jun 2028",
+   "whyItMatters": "First randomized data for a targeted intravesical device in NMIBC, including the intermediate-risk setting where cretostimogene has PIVOT-006."
+  },
+  {
+   "date": "2028-04-30",
+   "dateLabel": "Apr 2028 (estimated primary completion)",
+   "company": "Protara Therapeutics",
+   "drug": "TARA-002",
+   "event": "Phase 3 versus intravesical chemotherapy in BCG-naive high-grade NMIBC (NCT07480356, n=284, started May 2026) primary completion; BCG-unresponsive registrational cohort enrollment due to finish by end-2026",
+   "whyItMatters": "Another BCG-naive challenger; Phase 2 showed 72% complete response at any time and 55% at 12 months in about 31 patients, below cretostimogene's 83.7% Cohort A rate on a cross-trial basis."
+  }
+ ],
+ "sources": [
+  {
+   "name": "DailyMed: INLEXZO label (SunRISe-1 Cohort 2, safety)",
+   "date": "2026.10.29",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb"
+  },
+  {
+   "name": "DailyMed: ANKTIVA label (QUILT-3.032, safety)",
+   "date": "2026.10.30",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eae31db8-3e7a-d9e0-708d-74419d1b50ff"
+  },
+  {
+   "name": "DailyMed: ADSTILADRIN label (CS-003, safety)",
+   "date": "2026.03.30",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa"
+  },
+  {
+   "name": "DailyMed: ZUSDURI label (ENVISION)",
+   "date": "2025.06.20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8dc68793-bca8-4e3d-b672-622961b58255"
+  },
+  {
+   "name": "DailyMed: KEYTRUDA label (KEYNOTE-057, NMIBC indication)",
+   "date": "2026.10.16",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287"
+  },
+  {
+   "name": "DailyMed: IMFINZI label (BCG-naive NMIBC indication and dosing)",
+   "date": "2026.08.31",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3"
+  },
+  {
+   "name": "FDA: oncology approval notifications (Imfinzi with BCG 28 May 2026; Anktiva papillary 14 Oct 2026)",
+   "date": "2026.11.25",
+   "url": "http://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications"
+  },
+  {
+   "name": "PubMed: POTOMAC final analysis, Lancet 2025 (PMID 41115436)",
+   "date": "2025.10.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41115436/"
+  },
+  {
+   "name": "PubMed: KEYNOTE-057 Cohort A, Lancet Oncology (PMID 34051177)",
+   "date": "2021.06.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34051177/"
+  },
+  {
+   "name": "PubMed: BOND-003 Cohort C, Lancet Oncology 2026;27(8) (PMID 42508433)",
+   "date": "2026.07.27",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42508433/"
+  },
+  {
+   "name": "PubMed: Nadofaragene firadenovec Phase 3, Lancet Oncology (PMID 33253641)",
+   "date": "2021.01.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33253641/"
+  },
+  {
+   "name": "CG Oncology: PIVOT-006 topline press release",
+   "date": "2026.11.16",
+   "url": "https://www.stocktitan.net/news/CGON/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-pmd320fjow5c.html"
+  },
+  {
+   "name": "CG Oncology: Q3 2026 results (superseded BLA timing)",
+   "date": "2026.11.06",
+   "url": "https://www.stocktitan.net/news/CGON/cg-oncology-reports-third-quarter-2026-financial-results-and-0lisi0pwjat5.html"
+  },
+  {
+   "name": "CG Oncology press release index (SUO presentations 25 Nov 2026)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/CGON/"
+  },
+  {
+   "name": "ImmunityBio: QUILT-2.005 met primary endpoint",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/IBRX/immunity-bio-announces-anktiva-plus-bcg-meets-primary-endpoint-in-912nnt005svb.html"
+  },
+  {
+   "name": "ImmunityBio: FDA expands Anktiva approval to papillary-only disease",
+   "date": "2026.10.14",
+   "url": "https://www.stocktitan.net/news/IBRX/fda-expands-anktiva-approval-for-bcg-unresponsive-non-muscle-7jvyxd0na4np.html"
+  },
+  {
+   "name": "ImmunityBio press release index (Q3 2026 sales $48.7 million)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/IBRX/"
+  },
+  {
+   "name": "UroGen: UGN-103 NDA acceptance, UTOPIA data, action date 14 Jun 2027",
+   "date": "2026.10.19",
+   "url": "https://www.stocktitan.net/news/URGN/uro-gen-announces-fda-acceptance-of-the-new-drug-application-for-ugn-ogs2bo7m7vt8.html"
+  },
+  {
+   "name": "UroGen: Q3 2026 results (Zusduri $68.0 million)",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/URGN/uro-gen-reports-68-0-million-of-zusduri-revenue-and-provides-third-4agfeuq66l53.html"
+  },
+  {
+   "name": "enGene: BLA plan and LEGEND Cohort 1 update",
+   "date": "2026.11.11",
+   "url": "https://www.stocktitan.net/news/ENGN/en-gene-to-initiate-a-bla-submission-for-detalimogene-by-year-end-e8dafn60f9qh.html"
+  },
+  {
+   "name": "Protara press release index (TARA-002 ADVANCED-2, Q3 2026)",
+   "date": "2026.11.06",
+   "url": "https://www.stocktitan.net/news/TARA/"
+  },
+  {
+   "name": "Relmada press release index (NDV-01 Q3 2026 update)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/RLMD/"
+  },
+  {
+   "name": "J&J Q3 2026 earnings call summary (Inlexzo sales, papillary filing)",
+   "date": "2026.10.13",
+   "url": "https://longbridge.com/news/301750100"
+  },
+  {
+   "name": "ClinicalTrials.gov: MoonRISe-1 (NCT06319820)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/study/NCT06319820"
+  },
+  {
+   "name": "ClinicalTrials.gov: NDV-01 Phase 3 (NCT07464145)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/study/NCT07464145"
+  },
+  {
+   "name": "ClinicalTrials.gov: TARA-002 Phase 3 (NCT07480356)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/study/NCT07480356"
+  },
+  {
+   "name": "American Cancer Society: bladder cancer key statistics",
+   "date": "2026.11.25",
+   "url": "https://www.cancer.org/cancer/types/bladder-cancer/about/key-statistics.html"
+  },
+  {
+   "name": "ClinicalTrials.gov SunRISe-1 NCT04640623 (posted results)",
+   "date": "2026.11.03",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04640623"
+  },
+  {
+   "name": "ClinicalTrials.gov SunRISe-3 NCT05714202",
+   "date": "2026.09.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05714202"
+  },
+  {
+   "name": "Protara Q4 and FY2025 results, ADVANCED-2 BCG-unresponsive data",
+   "date": "2026.03.10",
+   "url": "https://www.stocktitan.net/news/TARA/protara-therapeutics-announces-fourth-quarter-and-full-year-2025-ibquo5rod8l4.html"
+  },
+  {
+   "name": "Protara Q3 2026 results (BCG-unresponsive cohort enrollment guidance)",
+   "date": "2026.11.06",
+   "url": "https://www.stocktitan.net/news/TARA/protara-therapeutics-announces-third-quarter-2026-financial-results-na0bztt9uve8.html"
+  },
+  {
+   "name": "ClinicalTrials.gov ADVANCED-2 NCT05951179",
+   "date": "2026.08.24",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05951179"
+  },
+  {
+   "name": "ClinicalTrials.gov ADVANCED-3 NCT07480356",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07480356"
+  },
+  {
+   "name": "Theralase bladder cancer clinical study update (Ruvidar Study II)",
+   "date": "2026.10.26",
+   "url": "https://www.stocktitan.net/news/TLTFF/theralase-provides-bladder-cancer-clinical-study-u2hcpn3ojdwz.html"
+  },
+  {
+   "name": "StockTitan Theralase news index",
+   "date": "2026.10.26",
+   "url": "https://www.stocktitan.net/news/TLTFF/"
+  },
+  {
+   "name": "ClinicalTrials.gov Ruvidar Study II NCT03945162",
+   "date": "2025.11.24",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03945162"
+  },
+  {
+   "name": "Relmada Q3 2026 results (NDV-01 Phase 2)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/RLMD/relmada-therapeutics-reports-third-quarter-2026-financial-results-uiu3iz0mqobb.html"
+  },
+  {
+   "name": "ClinicalTrials.gov atezolizumab NCT02844816 (posted results)",
+   "date": "2025.05.22",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT02844816"
+  },
+  {
+   "name": "ClinicalTrials.gov HS-10566 NCT07468851",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07468851"
+  }
+ ],
+ "researchNotes": "Verified against opened pages: Inlexzo, Anktiva, Adstiladrin, Zusduri and Keytruda label figures; POTOMAC and KEYNOTE-057 abstracts; BOND-003 Lancet Oncology abstract; Imfinzi BCG approval date (28 May 2026); PIVOT-006, LEGEND, UTOPIA and QUILT-2.005 releases; ClinicalTrials.gov entries. Unverified: Adstiladrin sales (Ferring pages returned 403), Keytruda 2025 sales, the BJU International re-analysis and Cohort CX/Cohort A numbers (company record only), the 10% Anktiva progression figure, TAR-210 Phase 1 response rates, BCG carcinoma in situ response (about 70%) and BCG supply, detalimogene dosing, the 75% non-muscle-invasive share and 500,000 worldwide cases. Inlexzo sales come from a secondary summary of the 13 Oct 2026 call. Metrics are cross-trial comparisons of single-arm studies; Keytruda and Zusduri were dropped from the charts for non-comparable timepoint and population. Left out: sasanlimab (Pfizer; CREST Phase 3 positive, EU application withdrawn Feb 2026 per one search result, no US approval seen on the FDA list and US filing status unconfirmed), valrubicin, UGN-103 as a row (kept as catalyst), Verity-BCG, Alpha1H, TARA-002 and NDV-01 as rows (in catalysts), Chinese-sponsor agents.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [
+   "TARA-002 (BCG-unresponsive)",
+   "Ruvidar (TLD-1433) photodynamic therapy"
+  ],
+  "valuesAdded": [
+   {
+    "drug": "TARA-002 (BCG-unresponsive)",
+    "metric": "Complete response at any time, BCG-unresponsive carcinoma in situ (single-arm trials)",
+    "value": 65.7,
+    "detail": "ADVANCED-2 Cohort B (NCT05951179), Phase 2, 23/35 evaluable BCG-unresponsive high-grade CIS patients (with or without Ta/T1), company release of 10 Mar 2026 (data cut 28 Jan 2026), interim and company-reported, enrollment ongoing. Registry primary outcome is high-grade CR at any time by central pathology, which may differ from the cystoscopy-plus-cytology CR definition used for TAR-200; the release does not give its own CR definition.",
+    "sourceUrl": "https://www.stocktitan.net/news/TARA/protara-therapeutics-announces-fourth-quarter-and-full-year-2025-ibquo5rod8l4.html"
+   },
+   {
+    "drug": "Ruvidar (TLD-1433) photodynamic therapy",
+    "metric": "Complete response at any time, BCG-unresponsive carcinoma in situ (single-arm trials)",
+    "value": 64.5,
+    "detail": "Study II (NCT03945162), Phase 2 interim, 60/93 assessed, 98% BCG-unresponsive and 2% BCG-intolerant, CIS with or without papillary disease, company release of 26 Oct 2026; no data cut-off date given and the release does not define CR. The registry primary outcome defines CR at any time point as negative cystoscopy and negative or atypical urine cytology (or positive cystoscopy with biopsy-proven benign or low-grade NMIBC and negative cytology), similar to the TAR-200 definition, but central versus local review is not stated.",
+    "sourceUrl": "https://www.stocktitan.net/news/TLTFF/theralase-provides-bladder-cancer-clinical-study-u2hcpn3ojdwz.html"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "NDV-01 (sustained-release gemcitabine plus docetaxel)",
+    "company": "Relmada Therapeutics",
+    "stage": "Phase 2 (TRGC-011), Phase 3 SPECTRUM planned (IND targeted year-end 2026)",
+    "why": "Q3 2026 release reports any-time CR of 96% (22/23) in the BCG-unresponsive subgroup, but does not define CR or state CIS status for the Phase 2 patients and gives no registry id; not the same measure, so no value filed."
+   },
+   {
+    "drug": "atezolizumab",
+    "company": "National Cancer Institute (SWOG S1605)",
+    "stage": "Phase 2 completed (NCT02844816)",
+    "why": "Posted CR is 27% (95% CI 17 to 38; n=74 CIS patients) at Week 25 by biopsy only, no any-time CR; different timepoint and definition; not approved in NMIBC."
+   },
+   {
+    "drug": "HS-10566",
+    "company": "Jiangsu Hansoh Pharmaceutical",
+    "stage": "Phase 1/2 (NCT07468851), recruiting",
+    "why": "Registry shows no results posted; no efficacy number available."
+   }
+  ],
+  "dropped": [],
+  "notes": "Only one metric carries a drug-to-beat value (complete response at any time in BCG-unresponsive CIS; TAR-200 82%). Second-analyst check against opened pages: all three values (67.9, 65.7, 64.5) confirmed; none is within 15% of 82%. Corrections made: SunRISe-1 dosing added from the registry arm text and registry phase stated as Phase 2; removed the unverified 'planned 75 to 100' for TARA-002 Cohort B; Protara enrollment guidance corrected to Q4 2026 and the BCG-naive Phase 3 ADVANCED-3 (NCT07480356, started 29 May 2026) confirmed in the registry; Ruvidar statusDetail corrected because the opened pages say applications are being prepared (not that rolling submissions start 4Q 2026), and the registry CR definition added to the note. Caveats: TARA-002 and Ruvidar figures are company-reported interim data with no peer-reviewed confirmation, and the TARA-002 data cut (28 Jan 2026) is about ten months old. Not covered: cetrelimab alone (SunRISe-1 Cohort 3, 46.4%, n=28, not added), the discontinuation-due-to-adverse-events metric (no comparable cohort-level figures confirmed), and Chinese-sponsor agents with no posted results. The Relmada statements were checked on the Q3 2026 release; the NDV-01 sustained-release component was not independently re-verified."
+ }
+}

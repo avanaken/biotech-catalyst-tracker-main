@@ -1,0 +1,252 @@
+{
+ "id": "achondroplasia",
+ "drugToBeat": {
+  "drug": "vosoritide (Voxzogo)",
+  "company": "BioMarin Pharmaceutical Inc.",
+  "why": "It is the approved standard with about 90% of class sales ($927M in 2025), the longest follow-up since 2021, no US lower age limit, and the only drug with positive Phase 3 data in hypochondroplasia."
+ },
+ "incumbentFlaw": "Vosoritide needs a daily injection plus 240 to 300 mL of fluid within the hour before each dose, and its placebo-adjusted gain is 1.57 cm per year (95% CI 1.22 to 1.93). In Study 1, injection site swelling was 62% versus 36% on placebo, urticaria 25% versus 10%, and decreased blood pressure 13% versus 5%, with a low blood pressure warning on the label.",
+ "scores": [
+  {
+   "drug": "vosoritide (Voxzogo)",
+   "company": "BioMarin",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 5,
+   "note": "Placebo-adjusted growth velocity 1.57 cm per year (Study 1, n=121) plus a second Phase 3 in hypochondroplasia (n=81); daily injection with hydration and a blood pressure warning."
+  },
+  {
+   "drug": "infigratinib (achondroplasia)",
+   "company": "BridgeBio Pharma",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "PROPEL 3 (n=114) gave 1.74 cm per year over placebo (95% CI 1.31 to 2.17), a 0.17 cm gap to vosoritide that sits inside overlapping intervals, so efficacy is scored typical; oral once daily, serious adverse events 5% versus 3% with none judged related, no label yet."
+  },
+  {
+   "drug": "infigratinib (hypochondroplasia)",
+   "company": "BridgeBio Pharma",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 2,
+   "note": "Open-label Phase 2 dose-finding in 24 children, no data disclosed; efficacy and safety are neutral placeholders, not measured scores."
+  },
+  {
+   "drug": "navepegritide (Yuviwel)",
+   "company": "Ascendis Pharma",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "ApproaCH (n=84, ages 2 to 11) gave 1.49 cm per year over placebo; weekly injection, vomiting 21% versus 14% and injection-site reaction 19% versus 14% in pooled data, and the label warns of transient blood pressure drops."
+  },
+  {
+   "drug": "navepegritide plus lonapegsomatropin",
+   "company": "Ascendis Pharma",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 2,
+   "note": "Single-arm Phase 2 COACH (n=21): 8.69 versus 5.95 cm per year against matched navepegritide-alone controls in 12 naive children; two weekly injections and growth hormone monitoring."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "ASPEN (NCT07441876)",
+   "comparison": "BMN 333 (weekly, low, medium or high dose) versus daily vosoritide in children aged 2 to 17 with achondroplasia; randomized parallel-assignment Phase 2/3, single-blind (outcome assessor masked)",
+   "status": "Recruiting; started 20 Apr 2026, estimated n=160",
+   "readout": "Phase 2 dose-response data guided for 2027; primary completion estimated June 2029",
+   "result": "not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07441876"
+  },
+  {
+   "trial": "cAtCH (NCT07924059)",
+   "comparison": "Randomized, quadruple-masked, three arms: navepegritide plus lonapegsomatropin, navepegritide plus placebo, or lonapegsomatropin plus placebo, children aged 2 to 17; primary endpoint is the combination versus navepegritide alone, so it is an add-on design within one company's drugs with no vosoritide or infigratinib arm",
+   "status": "Registry lists it as not yet recruiting (estimated start Nov 2026, record updated 12 Nov 2026), estimated n=144; Ascendis says it has started",
+   "readout": "Primary completion estimated Sept 2028",
+   "result": "not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07924059"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "BBIO",
+   "assetId": "infigratinib-achondroplasia",
+   "drug": "infigratinib",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Oral once-daily dosing at similar efficacy: 1.74 cm per year over placebo (95% CI 1.31 to 2.17) versus 1.57 for vosoritide (95% CI 1.22 to 1.93), a 0.17 cm gap that is not statistically supported, with serious adverse events 5% versus 3% on placebo and none judged related.",
+   "against": "vosoritide (Voxzogo)",
+   "proofEvent": "FDA decision on the Priority Review NDA (no advisory committee planned), where a label close to the PROPEL 3 data without a boxed warning or heavy monitoring would support the claim; first US uptake against Voxzogo and Yuviwel follows. No head-to-head trial, network meta-analysis or matching-adjusted comparison including infigratinib exists.",
+   "proofDate": "2027-02-04",
+   "proofDateLabel": "FDA PDUFA date 4 Feb 2027",
+   "whatWouldDisprove": "A restrictive label or a retinal, corneal or phosphate safety signal in growing children, adult-height data showing no advantage, or a BMN 333 or navepegritide plus growth hormone result that raises the growth velocity bar clearly above 1.74 cm per year."
+  },
+  {
+   "ticker": "BBIO",
+   "assetId": "infigratinib-hypochondroplasia",
+   "drug": "infigratinib (hypochondroplasia)",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Only oral candidate aimed at hypochondroplasia, but no efficacy or safety data are disclosed and the dose is still being searched.",
+   "against": "vosoritide (Voxzogo), which has 2.33 cm per year over placebo (95% CI 1.85 to 2.82, n=81) in Phase 3 and an FDA target date of 30 May 2027",
+   "proofEvent": "Phase 2 dose-finding update from ACCEL 2/3 (24 children at 0.128 and 0.25 mg/kg, higher-dose cohorts being added); timing not guided, ClinicalTrials.gov lists primary completion of the first 24 children as January 2027.",
+   "proofDate": "2027-12-31",
+   "proofDateLabel": "2027, not guided (estimate)",
+   "whatWouldDisprove": "A Phase 2 height velocity gain well below vosoritide's roughly 2 cm per year, a dose-limiting phosphate or eye signal at the needed dose, or further delay in starting the placebo-controlled Phase 3 part."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "navepegritide plus lonapegsomatropin (TransCon CNP + hGH)",
+   "company": "Ascendis Pharma",
+   "why": "COACH Phase 2 showed 8.69 cm per year versus 5.95 on matched navepegritide alone in 12 naive children; the randomized cAtCH Phase 3 (n=144) tests the combination, but the data so far are single-arm and two weekly injections are needed."
+  },
+  {
+   "drug": "navepegritide (Yuviwel)",
+   "company": "Ascendis Pharma",
+   "why": "Approved in the US (Feb 2026) as a weekly rather than daily injection, with 1.49 cm per year over placebo; it competes on dosing, not efficacy, and has infant data due Q3 2027."
+  },
+  {
+   "drug": "BMN 333",
+   "company": "BioMarin Pharmaceutical Inc.",
+   "why": "Weekly CNP analog being tested directly against daily vosoritide in the randomized ASPEN trial (NCT07441876); no efficacy data yet, and Phase 2 dose-response is guided for 2027."
+  },
+  {
+   "drug": "TYRA-300 (dabogratinib)",
+   "company": "Tyra Biosciences",
+   "why": "Oral FGFR3-selective inhibitor meant to avoid FGFR1-2 effects such as hyperphosphatemia; no data yet, with the first sentinel cohort results (about 25 children) guided for 2027."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Phase 3 Trial of Oral Infigratinib in Children with Achondroplasia, NEJM 2026 (PubMed 42370681)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42370681",
+   "date": "2026-09-03"
+  },
+  {
+   "name": "Voxzogo (vosoritide) FDA label, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=228e8560-04a4-4bb1-a81f-29531a9e4d27&type=display",
+   "date": "2025-11-25"
+  },
+  {
+   "name": "Yuviwel (navepegritide) FDA label, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=e01c1197-338f-414c-b804-808e129ebc8c&type=display",
+   "date": "2026-03-25"
+  },
+  {
+   "name": "A Phase 3 Trial of Vosoritide in Children with Hypochondroplasia, NEJM Evidence 2026 (PubMed 42713641)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42713641",
+   "date": "2026-09-09"
+  },
+  {
+   "name": "Navepegritide plus lonapegsomatropin, Phase 2 COACH, Eur J Endocrinol 2026 (PubMed 42144862)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42144862",
+   "date": "2026-06-01"
+  },
+  {
+   "name": "ClinicalTrials.gov ASPEN, BMN 333 versus vosoritide (NCT07441876)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07441876",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov cAtCH (NCT07924059)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07924059",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov infigratinib achondroplasia studies (PROPEL 3 NCT06164951, NCT07169279, NCT06926491)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=infigratinib&query.cond=achondroplasia&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov vosoritide achondroplasia studies (only ASPEN has an active comparator)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=vosoritide&query.cond=achondroplasia&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov navepegritide studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=navepegritide+OR+TransCon+CNP&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "Achondroplasia management in the era of targeted therapies: a meta-analysis of CNP analogs, J Endocr Soc 2026 (PubMed 42306228)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42306228",
+   "date": "2026"
+  },
+  {
+   "name": "Achondroplasia treatments in children aged 5 and older, Mol Cell Pediatr 2025 (PubMed 41148554)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41148554",
+   "date": "2025"
+  },
+  {
+   "name": "BridgeBio Q3 2026 results (PDUFA 4 Feb 2027)",
+   "url": "https://www.stocktitan.net/news/BBIO/bridge-bio-reports-third-quarter-2026-financial-results-and-dbfdq39hqm3u.html",
+   "date": "2026-10-29"
+  },
+  {
+   "name": "BioMarin Q3 2026 results",
+   "url": "https://www.stocktitan.net/news/BMRN/bio-marin-reports-third-quarter-2026-financial-and-operating-8hq96jjpgg7x.html",
+   "date": "2026-11-02"
+  },
+  {
+   "name": "Ascendis Q3 2026 results",
+   "url": "https://stocktitan.net/news/ASND/ascendis-pharma-reports-third-quarter-2026-financial-vg4cqompt3bf.html",
+   "date": "2026-11-12"
+  }
+ ],
+ "notes": "Two randomized trials in the class involve more than one active drug: ASPEN (BMN 333 versus vosoritide; registry confirms randomized, parallel assignment, outcome-assessor masking only; no readout before 2027) and cAtCH (add-on design within Ascendis drugs). Neither includes infigratinib, and ClinicalTrials.gov lists no active-comparator arm in any infigratinib achondroplasia study. No network meta-analysis or matching-adjusted comparison including infigratinib was found: a PubMed search for infigratinib with vosoritide and indirect or network methods returned nothing, the 2026 J Endocr Soc meta-analysis pooled only vosoritide and navepegritide against placebo (1.36 cm per year, 95% CI 1.05 to 1.68) with no indirect comparison, and the 2025 Mol Cell Pediatr narrative review states its cross-trial figures are not a direct efficacy comparison. The infigratinib rating is Possible candidate because the efficacy gap is 0.17 cm per year inside overlapping intervals (infigratinib 1.31 to 2.17, vosoritide 1.22 to 1.93, navepegritide 1.05 to 1.93), ages differ (3 to 17, 5.1 to 14.9, 2 to 11), and missing-data handling differs; its oral dosing is real but no indirect comparison or label supports a Leading candidate call yet. The upper-to-lower body segment ratio did not improve significantly with infigratinib (-0.02, CI -0.06 to 0.01), and the CNP meta-analysis also found no short-term ratio effect, so proportions do not separate the drugs. The hypochondroplasia scores for efficacy and safety are neutral placeholders. Unverified: the infigratinib hyperphosphatemia rate of 4% (not in the NEJM abstract or the Q3 release; the class record gives it without a primary source) and the absence of retinal or corneal events (company statement only); cAtCH start (registry says not yet recruiting, company says started); the proof date for infigratinib in hypochondroplasia (company gave no date). Inherited from the class record: epidemiology and the Yuviwel USD sales figure are unverified.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "infigratinib (achondroplasia)",
+   "was": "Leading candidate",
+   "now": "Possible candidate",
+   "reason": "The only comparison with vosoritide is cross-trial, with a 0.17 cm per year gap (1.74 vs 1.57) inside overlapping 95% CIs, different ages and imputation; no indirect comparison, network meta-analysis or head-to-head exists (PubMed and ClinicalTrials.gov checked), and no label is issued yet. The definition requires a large cross-trial gap or an indirect comparison for Leading candidate, so the oral-dosing edge alone does not qualify."
+  },
+  {
+   "drug": "infigratinib (achondroplasia)",
+   "was": "Edge text: 'equal or slightly better efficacy', 'no injection-site or blood pressure warning'",
+   "now": "Similar efficacy, gap not statistically supported; serious adverse events 5% vs 3% on placebo, none judged related",
+   "reason": "No infigratinib label exists, so a 'no warning' claim cannot yet be made; the 4% hyperphosphatemia figure is not in the NEJM abstract or BridgeBio Q3 release and is now flagged unverified."
+  },
+  {
+   "drug": "infigratinib (achondroplasia) score",
+   "was": "efficacy 4",
+   "now": "efficacy 3",
+   "reason": "A numerical lead of 0.17 cm per year with overlapping CIs does not support scoring above typical; the oral route is already captured in the convenience score."
+  },
+  {
+   "drug": "navepegritide (Yuviwel) score",
+   "was": "safety 4",
+   "now": "safety 3",
+   "reason": "The Yuviwel label also warns of transient blood pressure drops, and vomiting was 21% vs 14%; its profile does not clearly beat vosoritide's, so a score above the incumbent is unsupported."
+  },
+  {
+   "drug": "ASPEN (NCT07441876)",
+   "was": "Unverified whether formally randomized",
+   "now": "Randomized, parallel assignment, single-blind (outcome assessor masked), confirmed on the registry record",
+   "reason": "Fetched the ClinicalTrials.gov record; allocation is randomized."
+  },
+  {
+   "drug": "cAtCH (NCT07924059)",
+   "was": "Add-on design only, no arm detail",
+   "now": "Randomized, quadruple-masked, three arms including lonapegsomatropin plus placebo versus navepegritide plus placebo; still add-on primary endpoint and no vosoritide or infigratinib arm",
+   "reason": "Registry record clarifies allocation, masking and arms; status still 'not yet recruiting' (updated 12 Nov 2026)."
+  },
+  {
+   "drug": "Class notes and sources",
+   "was": "Notes said no NMA or MAIC found, ASPEN randomization unverified",
+   "now": "Added confirmation that no vosoritide or infigratinib study besides ASPEN has an active-comparator arm; added the vosoritide ClinicalTrials.gov listing as a source",
+   "reason": "Checked ClinicalTrials.gov active-comparator arms for vosoritide and infigratinib studies and PubMed for indirect comparisons."
+  }
+ ]
+}

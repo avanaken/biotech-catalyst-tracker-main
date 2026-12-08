@@ -1,0 +1,701 @@
+{
+ "ticker": "VERA",
+ "name": "Vera Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Brisbane, California",
+ "website": "https://www.veratx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The SEC 8-K list runs to 2026-11-05 (earnings only); Stock Titan, Finviz and the investor site list no deal news through 2026-11-25. Ticker VERA, Nasdaq Class A common stock, confirmed on the 10-Q cover.",
+ "profile": "commercial_stage",
+ "oneLiner": "Vera sells TRUTAKNA (atacicept-vymj), a weekly BAFF and APRIL inhibitor with FDA accelerated approval (2026-07-07) for IgA nephropathy, and is testing it in other antibody-driven kidney diseases.",
+ "whyOnList": "Market cap of $2.13B is under half the model value of about $5.2B; the price equates to about $1.0B of peak sales against launch share-loss fears (weekly dosing versus two 4-weekly rivals) and a likely 2027 equity raise. Catalysts are the first full launch quarter (late Feb 2027), Vertex's povetacicept FDA decision (due by 28 Feb 2027) and the full-approval decision on the sBLA (guided mid-2027).",
+ "therapeuticAreas": [
+  "Nephrology",
+  "Immunology",
+  "Rare kidney disease"
+ ],
+ "market": {
+  "price": 29.5,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 2132.8,
+  "sharesBasicM": 72.299,
+  "sharesDilutedM": 77,
+  "sharesNote": "The 10-Q loss-per-share note lists only 9,726,290 options, 2,245,765 unvested RSUs and 19,714 ESPP shares as potentially dilutive; no warrants or pre-funded warrants",
+  "cashUSDm": 458,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 150,
+  "debtNote": "Oxford term loan principal: $75M funded June 2025 plus $75M drawn October 2026 (10-Q notes payable page). Interest is 1-month SOFR plus 4.95% with a 3.75% floor (9.74% effective rate); interest-only to August 2029 (August 2030 if a revenue milestone is met); principal of $34.1M due 2029 and $40.9M in 2030; maturity June 2030. Excludes the 5% exit fee accruing on principal and about $1.4M of leases. Secured on substantially all assets. No convertible notes.",
+  "quarterlyOpexUSDm": 106,
+  "runwayGuidance": "Confirmed in 10-Q Note 1: resources sufficient for at least the next 12 months after the issuance date; the note also says Vera intends to raise capital through public or private equity offerings and had a $1.1B accumulated deficit",
+  "ltmRevenueUSDm": 10.3,
+  "consensusPriceTargetUSD": 71.36,
+  "analystRatingSummary": "11 Strong Buy, 1 Buy, 2 Hold, 0 Sell (14 analysts); mean target $71.36, median $75, range $29 to $100 per stockanalysis.com, Nov 2026 (estimates last updated 2026-11-17; several targets were cut after Q3, for example Wedbush to $29 and Guggenheim to $66)"
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "No royalty interests, listed stakes or priority review vouchers. VT-109 (preclinical) and MAU868 (Phase 2 BK virus antibody) carry no value in this record.",
+ "thesis": {
+  "bull": [
+   "FDA converts TRUTAKNA to full approval in mid-2027 on ORIGIN 3 data that met every prespecified endpoint: annualised eGFR slope -0.6 vs -5.6 mL/min/1.73m2 per year and a 76% reduction in the composite kidney progression risk (hazard ratio 0.24).",
+   "The launch is ahead of the Street: Q3 net revenue was $10.3M against a $3.3M consensus (StockAnalysis), with about 700 patient start forms in 17 weeks and payer coverage reportedly moving toward 50% of covered lives by year-end (Quartr AI summary, not a transcript).",
+   "Consensus sees about $3.1B of IgAN sales by 2037 (Visible Alpha via S&P Global, secondary and unverified). At a $425,000 list price, $2.5B needs about 8,300 patients at roughly $300,000 net, about 5% of the roughly 160,000 diagnosed US patients.",
+   "Vertex's povetacicept decision slipped from 2026-11-30 to no later than 2027-02-28, giving Vera more uncontested months.",
+   "Worldwide rights and 12-year biologic exclusivity to 2038 allow EU (Q1 2027) and Japan (2H 2027) filings, monthly-dosing and PIONEER label expansion."
+  ],
+  "bear": [
+   "Cash of $458M pro forma burns about $100M to $115M a quarter; with 'at least 12 months' of runway language, an equity raise in 2027 is likely at a price near today's.",
+   "Voyxact (Otsuka, APRIL only, 4-weekly, $390,000 list) has been on the market since late 2025 and povetacicept (Vertex, 4-weekly) may be approved by February 2027; TRUTAKNA is weekly and lists at $425,000.",
+   "Ares (Merck KGaA affiliate) takes a low double-digit to mid-teen royalty plus up to $515M of sales milestones, and the loan is secured on all assets (the minimum-cash covenant from 2027-03-31 falls away while market cap is at least $1.0B).",
+   "Accelerated approval is conditional; a delay or restrictive label on the full-approval sBLA would hit the stock.",
+   "Short interest is 15.7% of shares outstanding (23% of float) and sell-side targets were cut after Q3 (Wedbush to $29, Guggenheim to $66, H.C. Wainwright to $75)."
+  ],
+  "keyDebate": "Can Vera build TRUTAKNA to more than $1B of annual sales by 2029 against Otsuka and Vertex without a large equity raise at a depressed price?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Late Q4 2026",
+   "certainty": "estimated",
+   "event": "Phase 2 monthly-dosing dose-ranging data for atacicept in IgAN (NCT07020923, 90 patients, primary endpoint Gd-IgA1 through week 24; timing from a Quartr AI summary of the Q3 call, not in the press release or deck)",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Gd-IgA1 and proteinuria reductions on monthly arms close to the weekly arm (ORIGIN 3 weekly: proteinuria down 46% from baseline at week 36), which would answer the 4-weekly competitor dosing gap.",
+   "sourceUrl": "https://quartr.com/events/vera-therapeutics-inc-vera-q3-2026_F3sCATGD"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Jan 2027",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance and review class for the sBLA seeking full approval (submitted 2026-11-03; 60-day filing date about 2027-01-02)",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 98,
+   "winLooksLike": "Acceptance with no major deficiency. Priority review (6 months) would put the decision near May 2027; standard review (10 months) near September 2027.",
+   "sourceUrl": "https://finviz.com/news/417571/vera-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "EMA marketing authorisation application submission for atacicept in IgAN (company says it is aligned with EU regulators; may trigger a regulatory milestone to Ares, amount unverified)",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Submission completed in Q1 2027 on the full ORIGIN 3 dataset, with EU orphan designation already held.",
+   "sourceUrl": "https://finviz.com/news/417571/vera-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 2026 results: first full quarter of TRUTAKNA sales (date inferred from the 2026-02-26 prior-year 8-K)",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Q4 net product revenue of $21M or more (StockAnalysis 2026 consensus $31.2M less Q3's $10.3M) and start forms well above the roughly 700 reported on 2026-11-05.",
+   "sourceUrl": "https://stockanalysis.com/stocks/vera/forecast/"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "By 28 Feb 2027",
+   "certainty": "guided",
+   "event": "FDA decision on Vertex's povetacicept (BAFF/APRIL, every 4 weeks) in IgAN, extended from 2026-11-30 after a major amendment (competitor event)",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "For Vera, a further delay or a complete response letter helps; approval on time adds a third BAFF/APRIL-pathway rival with 4-weekly dosing. The posPct is the chance of approval by the date.",
+   "sourceUrl": "https://www.stocktitan.net/news/VRTX/vertex-announces-extension-of-pdufa-target-action-date-by-up-to-drf6l31zd0qe.html"
+  },
+  {
+   "date": "2027-05-07",
+   "windowEnd": "2027-05-14",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: second full launch quarter (date inferred from the 2026-05-07 prior-year 8-K)",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Net revenue above Q4 2026 and on a path to the $215M to $258M 2027 consensus, with quarterly operating expense stable or falling from $106M.",
+   "sourceUrl": "https://stockanalysis.com/stocks/vera/forecast/"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "certainty": "estimated",
+   "event": "Phase 2 monthly-dosing results from the switch arm (weekly for 24 weeks, then monthly); timing from a Quartr AI summary of the Q3 call",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Proteinuria and eGFR held after switching to monthly dosing, supporting a lower-burden lifecycle formulation.",
+   "sourceUrl": "https://quartr.com/events/vera-therapeutics-inc-vera-q3-2026_F3sCATGD"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "FDA decision on the sBLA for full (traditional) approval of TRUTAKNA in adults with primary IgAN; no PDUFA date disclosed",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 92,
+   "winLooksLike": "Full approval with an eGFR-based indication, no UPCR eligibility floor, no REMS and no boxed warning.",
+   "sourceUrl": "https://finviz.com/news/417571/vera-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "date": "2027-07-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Next financing: equity raise or draw of the Oxford debt tranches ($50M discretionary tranche expires 2026-12-31; two $50M commercial-milestone tranches and $200M by mutual consent have no stated deadline)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "A raise of $300M or more priced at or above $35, or debt tranches used instead, extending cash into 2029. The posPct is the chance of a raise at or above $35.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449826/R14.htm"
+  },
+  {
+   "date": "2027-08-10",
+   "windowEnd": "2027-08-14",
+   "dateLabel": "Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: first quarter after expected full approval (date inferred from the 2026-08-10 prior-year 8-K)",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Revenue run-rate above $200M a year and no loss of demand share to Voyxact or povetacicept.",
+   "sourceUrl": "https://stockanalysis.com/stocks/vera/forecast/"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "Japanese new drug application (J-NDA) submission for atacicept in IgAN",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Submission on schedule; Japan orphan designation already held.",
+   "sourceUrl": "https://ir.veratx.com/static-files/469e722f-5da8-4dad-9a54-e52ba68596f7"
+  },
+  {
+   "date": "2027-11-05",
+   "windowEnd": "2027-11-12",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: third full quarter after approval (date inferred from the 2026-11-05 prior-year release)",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Net revenue run-rate above $300M a year and operating expense growing slower than sales, narrowing the cash burn.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449780/vera-ex99_1.htm"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to early 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "PIONEER Phase 2 results in primary membranous nephropathy, FSGS and minimal change disease (ClinicalTrials.gov primary and study completion 2027-11; company deck marks PIONEER results in 2026, 2027 and 2028 without dates)",
+   "assetId": "atacicept-pmn-fsgs-mcd",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "In pMN, remission rates and anti-PLA2R clearance in a cohort much larger than the 16 patients shown (only 6 to 7 reached week 36), plus proteinuria remission in FSGS or MCD, enough to justify a Phase 3.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06983028"
+  },
+  {
+   "date": "2028-02-25",
+   "windowEnd": "2028-03-03",
+   "dateLabel": "Late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results (date inferred from the 2026-02-26 prior-year 8-K)",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Full-year 2027 net revenue in line with the $215M to $258M consensus and 2028 guidance or a path to cash-flow breakeven.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449780/vera-ex99_1.htm"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q2 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "EMA CHMP opinion on atacicept in IgAN (inferred from a Q1 2027 filing and a typical 12 to 14 month review)",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Positive CHMP opinion on a standard marketing authorisation, opening the EU market in 2H 2028.",
+   "sourceUrl": "https://finviz.com/news/417571/vera-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "date": "2028-05-05",
+   "windowEnd": "2028-05-12",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results (date inferred from the 2026-05-07 prior-year 8-K)",
+   "assetId": "atacicept-iga-nephropathy",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Continued sequential revenue growth and quarterly burn below $75M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449780/vera-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "atacicept-iga-nephropathy",
+   "drug": "atacicept (atacicept-vymj)",
+   "brand": "TRUTAKNA",
+   "codes": "atacicept-vymj; ORIGIN 3 = NCT04716231; monthly-dosing Phase 2 = NCT07020923",
+   "indication": "IgA nephropathy (IgAN), adults at risk of progression",
+   "modality": "protein or enzyme",
+   "target": "BAFF and APRIL",
+   "mechanism": "A soluble TACI-Fc fusion protein that binds and neutralises both BAFF and APRIL, cutting B-cell production of galactose-deficient IgA1 and the immune complexes that damage the kidney.",
+   "stage": "Approved",
+   "stageDetail": "FDA accelerated approval on 2026-07-07 (priority review) for proteinuria reduction; sBLA for full approval submitted 2026-11-03 with a decision guided for mid-2027; EU application planned Q1 2027 and Japan 2H 2027.",
+   "designations": "Breakthrough Therapy (IgAN) and priority review for the original BLA (PDUFA target 2026-07-07), both per the FY2025 10-K; accelerated approval (US). Orphan designation received in the EU and Japan; US orphan designation was being sought at the FY2025 10-K (current status unverified).",
+   "rights": "Vera holds worldwide exclusive rights under the 2020 licence from Ares Trading S.A. (Merck KGaA affiliate). It pays royalties of low double-digit to mid-teen percent of net sales, sales milestones up to $515M (first $15M at $250M of annual sales) and regulatory milestones of up to $141.5M for other regions and indications, plus $20M on US IgAN approval.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "65% steady-state margin for a wholly owned specialty biologic, minus about 13 points of royalty to Ares (midpoint of low double-digit to mid-teen), minus about 2 points for sales milestones ($515M in total against cumulative sales) = 50%.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "Visible Alpha consensus of about $3.1B IgAN sales in 2037 ($215M in 2027) and a BofA estimate near $3B for 2037, both quoted in an S&P Global piece (Sept 2026) whose page returned HTTP 403, so figures come from a search-result summary and are unverified. Set about 20% below consensus for five or more competing IgAN drugs. Cross-check: $425,000 list price (BioPharma Dive, 2026.07.07) and an assumed 70% net, about $300,000 per patient-year, so $2.5B needs about 8,300 patients, about 5% of 160,000 diagnosed US patients (Vera estimate).",
+   "currentAnnualSalesUSDm": 41.1,
+   "launchYear": 2026.6,
+   "yearsToPeak": 5.5,
+   "loeYear": 2038.5,
+   "loeBasis": "12 years of biologic exclusivity from the 2026-07-07 first licensure. The four issued US patents expire 2027 to 2029 without extension and add nothing; patent applications to 2041 are pending.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 92,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 90,
+   "posRationale": "Already approved (accelerated). Full approval is rated 92% against a 90% filed-to-approval base rate: ORIGIN 3 met all prespecified endpoints, FDA agreed the eGFR analysis plan in June 2026, serious adverse events were lower than placebo, and Otsuka reports similar eGFR stabilisation. Risks are the novel eGFR timing and review slippage. The model treats the drug as approved (100%) and does not haircut for loss of accelerated approval.",
+   "keyTrial": "ORIGIN 3 (NCT04716231), Phase 3, 428 randomised and dosed (214 per arm), double-blind, atacicept 150 mg subcutaneous weekly vs placebo on stable RAS blockade; 49% of patients from Asia; week 36 primary analysis on the first 203 randomised; placebo patients move to open-label after week 104.",
+   "efficacy": "Week 36 UPCR (urine protein to creatinine ratio) down 42% vs placebo (95% CI 29 to 52, p<0.0001; -46% vs -7%). Week 52 eGFR -0.1 vs -5.7 mL/min/1.73m2, a 5.6 difference (95% CI 3.7 to 7.5, p<0.0001). Annualised eGFR slope through week 104 was -0.6 vs -5.6, a 5.0 difference (p<0.0001). Composite kidney progression hazard ratio 0.24 (95% CI 0.12 to 0.48, p<0.0001): sustained 30% eGFR decline in 11 (5%) vs 38 (18%) patients; dialysis, transplant or death in 0 vs 7. The 104-week eGFR difference of 11.1 is exploratory with a nominal p-value.",
+   "safety": "Adverse events 75% vs 78% placebo; serious adverse events 7% vs 15%; adverse event discontinuations 2% vs 10% (4 vs 22 patients; one atacicept patient stopped for splenic abscess); serious or severe infections 3% vs 4%; injection-site reactions 25% vs 7%; hypersensitivity 10% vs 11%. No opportunistic infections, no clinically relevant hypogammaglobulinemia, no deaths on drug (1 on placebo). Label warns of infections (32% vs 28%) and live-vaccine interference; the label summary in the company deck shows no boxed warning or REMS.",
+   "evidenceGaps": "Full approval rests on FDA review of the eGFR dataset; the 104-week eGFR change is exploratory. No head-to-head data against Voyxact or povetacicept. Placebo patients cross to open-label after week 104, so controlled safety beyond two years is limited.",
+   "nextCatalyst": "Q4 2026 results around 2027-02-26 (first full launch quarter); FDA decision on the sBLA for full approval guided mid-2027 (estimated 2027-06-30).",
+   "competition": "Otsuka's Voyxact (sibeprenlimab, APRIL only, every 4 weeks, $390,000 list) has been on the market since late 2025; Vertex's povetacicept (BAFF/APRIL, every 4 weeks) showed a 49.8% placebo-adjusted proteinuria cut at week 36 and has an FDA decision due by 2027-02-28. Filspari had $200.2M of Q3 2026 sales (IgAN and FSGS combined) and Novartis sells Fabhalta and Vanrafia. TRUTAKNA lists at $425,000 a year; its edges are dual BAFF/APRIL action and the 76% progression reduction, its gap is weekly dosing.",
+   "categoryName": "IgA nephropathy: BAFF/APRIL inhibitors",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "Voyxact (sibeprenlimab, Otsuka), povetacicept (Vertex), Filspari (sparsentan, Travere), Vanrafia (atrasentan, Novartis), Fabhalta (iptacopan, Novartis), Tarpeyo (budesonide, Calliditas/Asahi Kasei)",
+   "risks": [
+    "FDA delays or narrows full approval; accelerated approval stays conditional until then",
+    "Share loss to 4-weekly Voyxact and povetacicept in a market with five or more drugs",
+    "Weekly injection and prior-authorisation friction slow net sales; royalty and milestones to Ares cut margin",
+    "Equity raise in 2027 at a low price dilutes holders"
+   ],
+   "sources": [
+    {
+     "name": "Vera Q3 2026 results press release (via Finviz)",
+     "url": "https://finviz.com/news/417571/vera-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "Vera corporate presentation, November 2026 (ORIGIN 3 slides 11-22, catalyst slide 33; PDF text extracted locally)",
+     "url": "https://ir.veratx.com/static-files/469e722f-5da8-4dad-9a54-e52ba68596f7",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "Vera ORIGIN 3 final efficacy release (Stock Titan)",
+     "url": "https://www.stocktitan.net/news/VERA/vera-therapeutics-announces-positive-origin-3-final-efficacy-653adjcg4tbt.html",
+     "date": "2026.10.22"
+    },
+    {
+     "name": "BioPharma Dive: FDA approves Vera's Trutakna (list price $425,000)",
+     "url": "https://www.biopharmadive.com/news/vera-fda-approve-trutakna-IgAN-kidney-disease-atacicept/824620/",
+     "date": "2026.07.07"
+    },
+    {
+     "name": "Fierce Pharma: FDA approves Trutakna, IgAN market battle (Voyxact comparison)",
+     "url": "https://www.fiercepharma.com/pharma/fda-approves-vera-therapeutics-atacicept-setting-igan-market-battle-novartis-otsuka",
+     "date": "2026.07.07"
+    },
+    {
+     "name": "Fierce Pharma: Vera strong Phase 3 data intensifies rivalry with Otsuka",
+     "url": "https://www.fiercepharma.com/pharma/vera-strong-phase-3-igan-data-trutakna-intensify-kidney-disease-rivalry-otsuka",
+     "date": "2026.09.16"
+    },
+    {
+     "name": "Vertex RAINIER Phase 3 povetacicept release (Stock Titan)",
+     "url": "https://www.stocktitan.net/news/VRTX/phase-3-rainier-results-supporting-best-in-class-potential-of-i8qdc4svlmdr.html",
+     "date": "2026.10.23"
+    },
+    {
+     "name": "Vera FY2025 10-K (Ares licence terms, patents, exclusivity, priority review, Breakthrough Therapy)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526077442/vera-20251231.htm",
+     "date": "2026.02.26"
+    },
+    {
+     "name": "Travere Q3 2026 results (Filspari sales)",
+     "url": "https://www.stocktitan.net/news/TVTX/travere-therapeutics-reports-third-quarter-2026-financial-e5ipfdqflnl1.html",
+     "date": "2026.11.02"
+    },
+    {
+     "name": "ClinicalTrials.gov: Monthly Dosing of Atacicept in IgAN (NCT07020923)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07020923",
+     "date": "2026.11.26"
+    }
+   ]
+  },
+  {
+   "id": "atacicept-pmn-fsgs-mcd",
+   "drug": "atacicept (atacicept-vymj)",
+   "brand": "TRUTAKNA (investigational use)",
+   "codes": "PIONEER = NCT06983028",
+   "indication": "Primary membranous nephropathy, focal segmental glomerulosclerosis and minimal change disease",
+   "modality": "protein or enzyme",
+   "target": "BAFF and APRIL",
+   "mechanism": "Same TACI-Fc fusion protein; blocking BAFF and APRIL lowers autoantibody-producing B cells, such as anti-PLA2R in membranous nephropathy.",
+   "stage": "Phase 2",
+   "stageDetail": "PIONEER Phase 2 (250 planned, open-label, three cohorts) is recruiting; a first look at 16 pMN patients was presented at ASN Kidney Week on 2026-10-24 and ClinicalTrials.gov lists study completion for 2027-11; no Phase 3 announced.",
+   "designations": "None identified",
+   "rights": "Vera, worldwide, under the Ares licence (same royalty; up to $141.5M of regulatory milestones for other regions and indications).",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "65% steady-state margin for a wholly owned specialty biologic minus about 13 points of Ares royalty minus about 2 points of milestones = 50%.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Own estimate, no published consensus: about 1,300 treated patients across pMN, FSGS and MCD at roughly $300,000 net a year (70% of the $425,000 IgAN list price), cut from the draft's $500M because Roche, Biogen and Vertex are already in pMN Phase 3. Prevalence inputs are unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 5,
+   "loeYear": 2038.5,
+   "loeBasis": "Same 12-year biologic exclusivity from the 2026-07-07 first licensure; a new indication adds none.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 15,
+   "posRationale": "Phase 2 to approval base rate is about 15%. pMN data show antibody and proteinuria drops in a handful of patients, but the cohort is 16 patients, open-label, with only 6 to 7 evaluable at week 36, and FSGS and MCD have no data. Vertex's povetacicept (Phase 3, primary completion 2029-06), Roche's obinutuzumab and Biogen's felzartamab are ahead in pMN, so approval odds are set below the base rate at 12%. 50% is the chance the readout supports a Phase 3 start.",
+   "keyTrial": "PIONEER (NCT06983028), Phase 2, 250 planned, non-randomised open-label, three cohorts (IgAN or IgAVN; pMN with anti-PLA2R of 25 RU/mL or more, UPCR 1.5 g/g or more and eGFR 30 or more; MCD/FSGS with anti-nephrin antibodies), atacicept 150 mg weekly, no comparator; primary endpoints UPCR change at week 36 and safety.",
+   "efficacy": "pMN interim (n=16, baseline UPCR 4.5 g/g, median anti-PLA2R 83 RU/mL): anti-PLA2R antibody and proteinuria reductions detectable from week 4; magnitudes are in charts and were not extracted; evaluable patients fell to 7 (anti-PLA2R) and 6 (UPCR) by week 36. The IgAN cohort (n=101) showed a 52% geometric-mean UPCR cut at week 36 (fewer patients at that time point), against 46% from baseline in the ORIGIN 3 atacicept arm.",
+   "safety": "pMN (n=16): adverse events 75%, serious adverse events 12% (2 patients), no discontinuations, no deaths, no opportunistic infections. IgAN cohort (n=101): serious adverse events 4%, 0 discontinuations for adverse events.",
+   "evidenceGaps": "Tiny uncontrolled pMN sample, no FSGS or MCD data, no FDA agreement on a registrational endpoint, no Phase 3 designed or funded. The Phase 3 lupus nephritis trial (COMPASS, NCT05609812) is withdrawn.",
+   "nextCatalyst": "PIONEER pMN, FSGS and MCD results, estimated late 2027 to early 2028 (ClinicalTrials.gov completion 2027-11).",
+   "competition": "Rituximab is the standard off-label pMN treatment. Phase 3 pMN programs on ClinicalTrials.gov include Roche's obinutuzumab (primary completion 2025-12), Vertex's povetacicept (2029-06), Biogen's felzartamab (2030-01), Amgen's inebilizumab and BeOne's zanubrutinib. In FSGS, Travere's Filspari is already marketed, with Apellis and Boehringer Ingelheim programs in late-stage trials.",
+   "categoryName": "Primary membranous nephropathy and podocytopathies (FSGS, MCD)",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "rituximab (Roche/Genentech, off-label), obinutuzumab (Roche), felzartamab (Biogen), povetacicept (Vertex), inebilizumab (Amgen), zanubrutinib (BeOne), Filspari (sparsentan, Travere), APL2 (Apellis), BI 764198 (Boehringer Ingelheim)",
+   "risks": [
+    "Small open-label data may not replicate in a controlled Phase 3",
+    "Regulators may not accept anti-PLA2R remission as an approval endpoint",
+    "Rivals reach the pMN market first and Phase 3 spend competes with launch costs for limited cash"
+   ],
+   "sources": [
+    {
+     "name": "Vera corporate presentation, November 2026 (PIONEER slides 23-29)",
+     "url": "https://ir.veratx.com/static-files/469e722f-5da8-4dad-9a54-e52ba68596f7",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "ClinicalTrials.gov: Atacicept in Multiple Glomerular Diseases (PIONEER)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06983028",
+     "date": "2026.11.26"
+    },
+    {
+     "name": "ClinicalTrials.gov listing of atacicept studies sponsored by Vera",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=atacicept&query.spons=Vera&pageSize=20",
+     "date": "2026.11.26"
+    },
+    {
+     "name": "ClinicalTrials.gov: Phase 3 membranous nephropathy studies (competitor list)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=membranous+nephropathy&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,ENROLLING_BY_INVITATION,NOT_YET_RECRUITING&query.term=AREA[Phase]PHASE3&pageSize=15",
+     "date": "2026.11.26"
+    },
+    {
+     "name": "ClinicalTrials.gov: Phase 3 FSGS and minimal change disease studies (competitor list)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=minimal+change+disease+OR+focal+segmental+glomerulosclerosis&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&query.term=AREA[Phase]PHASE3&pageSize=15",
+     "date": "2026.11.26"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Vera Form 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, XBRL notes R14 debt, R15 equity, R16 stock compensation)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449826/vera-20260930.htm",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Vera Q3 2026 results press release, 8-K EX-99.1 (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449780/vera-ex99_1.htm",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Vera Q3 2026 results press release (Finviz)",
+   "url": "https://finviz.com/news/417571/vera-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Vera Notes Payable XBRL page (Oxford loan terms, covenants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449826/R14.htm",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Vera Stockholders' Equity XBRL page (December 2025 offering)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449826/R15.htm",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Vera Stock Compensation XBRL page (options and RSUs)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449826/R16.htm",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Vera corporate presentation, November 2026 (deck is dated November 2026; day assumed)",
+   "url": "https://ir.veratx.com/static-files/469e722f-5da8-4dad-9a54-e52ba68596f7",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Vera Q3 2026 call summary (Quartr, AI-generated, not a transcript)",
+   "url": "https://quartr.com/events/vera-therapeutics-inc-vera-q3-2026_F3sCATGD",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Vera Q2 2026 results press release (Stock Titan)",
+   "url": "https://www.stocktitan.net/news/VERA/vera-therapeutics-provides-business-update-and-reports-second-klscpc7l0d3q.html",
+   "date": "2026.08.10"
+  },
+  {
+   "name": "Vera FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526077442/vera-20251231.htm",
+   "date": "2026.02.26"
+  },
+  {
+   "name": "StockAnalysis VERA statistics (shares, short interest, balance sheet)",
+   "url": "https://stockanalysis.com/stocks/vera/statistics/",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "StockAnalysis VERA analyst forecast",
+   "url": "https://stockanalysis.com/stocks/vera/forecast/",
+   "date": "2026.11.17"
+  },
+  {
+   "name": "StockAnalysis VERA overview (52-week range, target changes)",
+   "url": "https://stockanalysis.com/stocks/vera/",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "Finviz VERA quote and headline list",
+   "url": "https://finviz.com/quote.ashx?t=VERA",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "Vertex povetacicept PDUFA extension release (Stock Titan)",
+   "url": "https://www.stocktitan.net/news/VRTX/vertex-announces-extension-of-pdufa-target-action-date-by-up-to-drf6l31zd0qe.html",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "Vera investor relations home page (events calendar)",
+   "url": "https://ir.veratx.com/",
+   "date": "2026.11.24"
+  },
+  {
+   "name": "SEC EDGAR Vera 8-K list",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=VERA&type=8-K&dateb=&owner=include&count=10",
+   "date": "2026.11.26"
+  }
+ ],
+ "researchNotes": "PRICE: the tracker price of $29.50 is the 2026-11-25 regular-session close (52-week range $25.08 to $56.05). After hours that day VERA traded at $34.43 (+16.7%) after Vertex said the FDA moved povetacicept's decision from 2026-11-30 to no later than 2027-02-28 (Finviz, StockAnalysis). The screen price excludes that move.\n\nSECOND-ANALYST CORRECTIONS (see change log): ORIGIN 3 dialysis, transplant or death was 0 vs 7, not 0 vs 8; the claim that Otsuka had about 1,000 start forms against Vera's 700 has no source I could open and is removed (the Fierce Pharma article does not compare them); the price cross-check used $60K net per patient but TRUTAKNA lists at $425,000 (BioPharma Dive), so the patient-count logic was rewritten; Q3 revenue consensus was $3.3M (StockAnalysis), not $2.6M; Filspari's $200.2M is IgAN and FSGS combined; priority review and Breakthrough Therapy are confirmed by the FY2025 10-K; the loan's minimum-cash covenant does not apply while market cap is at least $1.0B; the monthly-dosing trial (NCT07020923) is randomised and open-label with a Gd-IgA1 primary endpoint, so the 'de novo' and 'switch' labels rest only on the Quartr AI summary; the draft's claim of an October 2026 manufacturing cancellation costing $14.6M is not supported (the Q3 release says lower R&D reflects manufacturing costs capitalised as inventory) and is removed; diluted shares set to 77.0M; the second line cut to $400M peak, 12% approval and 2031.5 launch because povetacicept, obinutuzumab and felzartamab are ahead in pMN. Added Q3 2027, Q4 2027 and Q1 2028 results dates and re-typed the CHMP opinion.\n\nSOURCE CONFLICTS AND GAPS: (1) The company deck calls Vera 'San Francisco-based'; the 10-Q cover, 10-K and press releases say Brisbane, California, which I used. (2) Quartr's summary says start forms came 'roughly five weeks' after approval; 2026-07-07 to 2026-11-05 is 17 weeks, matching the transcript snippet on StockAnalysis. (3) Consensus 2026 revenue is $24M (Visible Alpha, via a search-result summary of an S&P Global page that returned HTTP 403) vs $31.2M (StockAnalysis, last updated 2026-11-17); the $3.1B 2037 and BofA $3B figures are unverified secondary data. (4) The runway wording ('at least 12 months'), monthly-dosing data timing and the payer-coverage comment come from the Quartr AI summary; the 10-Q MD&A, going-concern and subsequent-events text could not be read (the fetch returned only the front part), but the 'at least 12 months' wording implies no going-concern doubt. (5) No pre-funded warrants appear in the equity, option or EPS pages read; the full warrant note was not read. (6) The option treasury-method figure is my estimate from aggregate strike data. (7) The EU filing milestone to Ares (draft said $10M) is unverified; the 10-K confirms only up to $141.5M of regulatory milestones for other regions and indications. (8) Company-level R&D run-rate and ramp-year loss estimates are mine.\n\nLEFT OUT OF ASSET LINES: VT-109 (preclinical next-generation BAFF/APRIL antibody, Stanford licence); MAU868 (BK virus antibody, Phase 2; Novartis milestones up to $62M and mid to high single-digit royalties payable by Vera); monthly-dosing atacicept (folded into line 1 as lifecycle); pediatric IgAN, IgAVN and post-transplant IgAN cohorts of PIONEER; ORIGIN Extend long-term follow-up (company deck shows results in 2026, 2027 and 2028 without dates; CT.gov completion 2028-07); the withdrawn lupus nephritis Phase 3.\n\nMODEL CHECK: on the draft inputs the model gave $4,962M pipeline rNPV, equity $5,270M and $68.53 per diluted share on 76.9M shares. My revisions (77.0M diluted shares; line 2 at $400M peak, 12%, 2031.5) move that to roughly $5.2B and about $68 per diluted share, 2.3x to 2.5x the $2.13B market cap (scaled from the draft read-out, model not rerun). Line 1 is unchanged and drives nearly all of it. The model applies a steady-state 50% margin from the first sale; Q3 operating expense was $106M against $10.3M of revenue, and I estimate $0.6B to $0.8B of ramp-year losses not captured, which lowers value to about $4.5B to $4.7B, about $58 to $61 per share, still about 2.1x the market cap. Because value scales with peak sales, the current market cap matches a peak of about $1.0B before dilution. I checked the main inputs (peak $2.5B is 20% below an unverified $3.1B consensus and needs about 5% of diagnosed US patients at $300,000 net; 50% margin after royalty; 2038.5 exclusivity; 92% full-approval odds) and could not close the gap with inputs I can defend; the first-pass numbers in the seed notes were too generous and are already corrected. The gap reflects the market pricing share loss to 4-weekly rivals, net-price erosion, ramp losses and a depressed-price raise.\n\nSkeptical re-check of the read, 27 Nov 2026: the read was changed from \"Mispriced on the evidence\" to \"Cheap for a reason\". The facts mostly hold and the runway wording is now confirmed in the 10-Q, with no financing found since quarter end, but the read does not survive the record's own downside. The base case is $68.14 against $29.50, yet about $700M of launch-year losses the model omits and a $1.5B peak (which the record itself names as a risk) leave $32.09, and the price is matched by about $1.4B of peak sales after overhead rather than $1.0B. I downgrade to Cheap for a reason: the upside depends on one unverified input, a $2.5B peak against two 4-weekly rivals, which the first full launch quarter in late February 2027 will start to test. Corrections found: Restore: in October 2026 Vera cancelled certain scheduled R&D manufacturing activities and estimates a loss of up to $14.6M, to be recognised in R&D expense in Q4 2026 (The second analyst removed a true fact. 10-Q Note 9 (Commitments and Contingencies) states it as a subsequent event. The same note shows $88.1M of minimum TRUTAKNA purchase obligations) | $10.0M on the first EU approval application filing plus up to $131.5M for other regions and indications; sales milestones up to $515.0M starting at $15.0M at $250M of net sales and $50.0M at $500M; the $20.0M US approval milestone was paid in August 2026 and is amortised to cost of sales; royalties are recorded in cost of sales (10-Q Note 5 gives the split. The draft's $10M EU filing figure was right and is payable around Q1 2027) Still unresolved: The 10-Q MD&A could not be opened (SEC returned 403 to a direct download and the page fetch stops at the cash flow statement), so ATM or shelf capacity and any MD&A runway detail are unread; the runway wording itself is confirmed from Note 1; The $3.1B 2037 Visible Alpha consensus and BofA $3B figure behind the $2.5B peak remain unverified (S&P Global page returned 403 to the earlier analyst); I did not spend a search on it; The launch-year overhead of $600M to $900M is my estimate (2027-2030 operating costs against the model's assumed margin, less development cost the model already charges and an allowance for tax losses); it is not company guidance; No source for Voyxact sales or start forms, so the share-loss fear cannot be sized against launch data until Q4 2026 results (about 2027-02-26); Net price: the 70% net-to-list assumption ($300,000 a patient-year) and payer coverage rate are not in any primary source read; Q3 cost of sales was 32% of revenue including royalties and $0.3M amortisation; whether this falls enough to support a 50% steady-state margin is unknown after one partial quarter; The record's $29.50 price excludes the 2026-11-25 after-hours move to $34.43 after Vertex's FDA delay; against $34.43 the $1.5B-peak case after overhead is 7% below the price; US orphan designation status for atacicept is still unverified.",
+ "valueCase": {
+  "whyCheap": "Vera used $305.9M of operating cash in nine months against $459M of pro forma cash, and its 10-Q says resources cover at least the next 12 months and that it intends to raise equity, so investors expect dilution. TRUTAKNA is a weekly injection priced at $425,000 against 4-weekly Voyxact (on the market since late 2025) and Vertex's povetacicept (FDA decision due by 2027-02-28), and two of 14 analysts (Wedbush $29, Leerink $34) value the stock near today's price. The $2.5B peak that drives the model rests on a reportedly $3.1B 2037 consensus that could not be verified, and the model reaches peak in 2032, five years before that consensus date.",
+  "marketFears": [
+   "Peak sales of $1.0B to $1.5B rather than $2.5B because Voyxact and povetacicept dose every 4 weeks and five or more IgAN drugs compete; after launch losses the price already matches about $1.4B",
+   "An equity raise in 2027 at or below $30: the 10-Q says Vera intends to raise capital through equity offerings and gives only 12 months of cover",
+   "Launch-year losses: Q3 operating expense was $106.0M against $10.3M of revenue, and cost of sales was $3.3M (32% of revenue, including Ares royalties)",
+   "Net price erosion and prior-authorisation friction as payers choose between three BAFF/APRIL-pathway drugs (payer coverage rate not disclosed in the press release)",
+   "A delayed or narrowed full-approval decision on the sBLA submitted 2026-11-03 (guided mid-2027, no PDUFA date)",
+   "Povetacicept approval by 2027-02-28 adding a same-mechanism 4-weekly rival from a larger company"
+  ],
+  "closesGap": [
+   {
+    "event": "Phase 2 monthly-dosing data (answers the dosing-frequency gap; timing per Quartr summary)",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "FDA filing acceptance of the sBLA and review class",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "Q4 2026 results: first full launch quarter, needs about $21M of revenue",
+    "date": "2027-02-26"
+   },
+   {
+    "event": "Vertex povetacicept FDA decision, due by this date",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "Q1 2027 results: second full launch quarter and burn trend",
+    "date": "2027-05-07"
+   },
+   {
+    "event": "FDA decision on sBLA for full approval (guided mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Next financing and its price",
+    "date": "2027-07-15"
+   },
+   {
+    "event": "Q2 2027 results: first quarter after expected full approval",
+    "date": "2027-08-10"
+   }
+  ],
+  "trapRisks": [
+   "Peak sales settle at $1.0B to $1.5B: the model gives $27.71 at $1.0B and $41.18 at $1.5B before overhead, and $18.62 and $32.09 after $700M of launch-year losses",
+   "Launch-year losses of about $0.6B to $0.9B (my estimate) are not in the model, which books a profit from the first sale; they take the base case from $68.14 to between $60.34 and $56.45",
+   "Dilution: raising $400M at $29.50 adds 13.6M shares (18% of the 77.0M diluted count); with overhead the base case falls to $54.62",
+   "Slower ramp: if peak comes in 2036-2037 as the unverified consensus implies rather than 2032, value is $50.47, or $41.38 after overhead",
+   "Lower margin: at 40% instead of 50% value is $54.47, or $45.38 after overhead; first-quarter cost of sales was 32% of revenue including royalties",
+   "Oxford loan of $150M is secured on substantially all assets with a 5% exit fee; the minimum-cash covenant from 2027-03-31 applies only if market cap falls below $1.0B",
+   "Fixed commitments: $88.1M of minimum TRUTAKNA purchase obligations ($38.9M in the rest of 2026, $49.2M in 2027) and up to $515M of sales milestones to Ares ($15M at $250M of sales, $50M at $500M)",
+   "Cash diverted to PIONEER Phase 3 trials, VT-109 and MAU868 before the IgAN franchise funds itself"
+  ],
+  "financing": "Confirmed: $384.0M of cash and securities at 2026-09-30, $459M pro forma for the $75M Oxford loan draw in late October (Q3 press release); debt principal $150M. The 10-Q (Note 1) says resources are sufficient for at least the next 12 months after the 2026-11-05 issuance date, that losses will continue, and that Vera intends to raise capital through public or private equity offerings; the press release gives no runway. Operating cash use was $305.9M in nine months (about $102M a quarter). Up to $350M more debt is available subject to conditions. EDGAR shows no 8-K, prospectus supplement or shelf filing after the 2026-11-05 10-Q (only Form 4 and Schedule 13G filings to 2026-11-24), and Stock Titan lists no offering, so no equity financing since quarter end was found. ATM or shelf capacity was not read.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "The model gives $68.14 a share (+131%) on a $2.5B peak, but that falls to $59.04 after about $700M of launch-year losses the model does not charge, and the record's own downside of a $1.5B peak leaves $32.09 (+8.8%) after those losses and $25.36 (-14.0%) at $1.25B. After overhead the $29.50 price matches about $1.4B of peak sales, not the $1.0B the record states, so competition from two 4-weekly rivals plus the funding need explain most of the gap."
+ },
+ "_verified": true,
+ "_challenged": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "TRUTAKNA (atacicept-vymj), BAFF/APRIL inhibitor for IgA nephropathy",
+  "reason": "TRUTAKNA has FDA accelerated approval (2026-07-07) and a positive double-blind Phase 3 (ORIGIN 3, 428 patients) that met every prespecified endpoint, including a 76% cut in kidney progression risk (HR 0.24) and an annualised eGFR slope of -0.6 vs -5.6, in a growing IgAN market with a $2.5B modelled peak, 12-year biologic exclusivity to about 2038, and about 50% of sales kept after the Ares royalty (low double-digit to mid-teen percent) and up to $515M of sales milestones. It stops at Solid because it is effectively a single product in a crowded class (weekly dosing against 4-weekly Voyxact, already marketed, and Vertex's povetacicept, among five or more IgAN drugs, so not first or clearly best), and the only second leg, PIONEER in membranous nephropathy, FSGS and minimal change disease, is open-label Phase 2 with 16 pMN patients and a 12% approval probability.",
+  "exclusivityThrough": "2038",
+  "threats": [
+   "Share loss and net-price erosion to 4-weekly Voyxact (Otsuka, on the market since late 2025) and Vertex's povetacicept (FDA decision due by 2027-02-28) against TRUTAKNA's weekly dosing and $425,000 list price, in a market with five or more IgAN drugs",
+   "Full approval is not yet secured: the sBLA (submitted 2026-11-03, decision guided mid-2027) could be delayed or narrowed, leaving accelerated approval conditional, and the 104-week eGFR difference is exploratory",
+   "Single-product dependence with a thin second leg and a thin patent position: the 2038 exclusivity is biologic data exclusivity only (the four issued patents expire 2027 to 2029), and PIONEER may not replicate in controlled Phase 3 trials where Roche, Biogen and Vertex are already ahead"
+  ],
+  "checked": true
+ },
+ "gapCase": {
+  "date": "2026-11-29",
+  "rank": 5,
+  "of": 12,
+  "ranks": {
+   "payoff": 4,
+   "timing": 7,
+   "regret": 5
+  },
+  "reasons": {
+   "payoff": "The Q2 2027 print at 40% good ($43.9) versus 60% bad ($25.8), after an 18% raise, gives an expected $33.04, which is +12% on the $29.50 screen price but -3.6% on the $34.26 27 Nov close a buyer would actually pay, so I rank it on the latter.",
+   "timing": "Near-term events (monthly-dosing data about 23 Dec 2026 at 70%, a rival's 28 Feb 2027 FDA date) settle only part or little, while the decisive Q2 2027 sales print in Aug 2027 comes after a roughly $400M raise adding about 18% to the share count.",
+   "regret": "A bad Q2 2027 print leaves about $25.8, which is -13% on the $29.50 screen price but -25% on the $34.26 close of 27 Nov, and a $400M raise (about 18% dilution) at roughly $100M a quarter of burn lands before that print."
+  },
+  "cause": "The market doubts that weekly-dosed TRUTAKNA can reach the model's $2.5B peak against 4-weekly Voyxact and Vertex's povetacicept, while Vera burns about $100M a quarter and has said it will raise equity.",
+  "causeType": "competition",
+  "structuralPart": "About $13.75 of the $68.14 (20%) will not be closed by any dated event, because the model charges none of it. (a) Launch-year overhead and research spending of about $700M (estimate, range $0.6B to $0.9B) is $9.10 a share: Q3 operating expense was $106.0M against $10.3M of revenue, and PIONEER, VT-109 and MAU868 are paid from the same cash. (b) A $400M raise adds 13.6M shares (18%) and costs $4.42 a share if priced at $29.50 (59.04 to 54.62), or about $3.26 at the $34.26 close; it shrinks if the stock re-rates first. (c) About $0.23 a share ($17.5M) for the $7.5M exit fee on the $150M loan and a roughly $10M EU filing milestone that the model books at zero. The record's Ares sales milestones are already taken out of the model's 50% margin. A 2036 to 2037 peak instead of 2032 would take a further $17.67 off, but that is a timing judgment, not a fixed cost.",
+  "valueAfterCosts": 37.8,
+  "valueAfterCostsBasis": "Model value after $700M of launch-year losses and $400M raised at $29.50 (13.6M new shares on 77.0M), weighted by peak sales: 25% at $2.5B ($54.61), 25% at $2.0B ($43.15), 30% at $1.5B ($31.70), 20% at $1.0B ($20.25) = $38.0; less $17.5M for the exit fee and EU milestone ($0.23 a share) = $37.8. At the full $2.5B peak alone it is $54.4.",
+  "events": [
+   {
+    "event": "Phase 2 monthly-dosing dose-ranging data for atacicept in IgAN (90 patients, primary endpoint Gd-IgA1 through week 24); timing comes only from an AI summary of the Q3 call, not from the press release",
+    "date": "2026-12-23",
+    "dateBasis": "estimate",
+    "goodOutcome": "Gd-IgA1 and proteinuria reductions on the monthly arms close to the weekly arm (ORIGIN 3 weekly: proteinuria down 46% from baseline at week 36), which would answer the 4-weekly rival dosing gap. The record gives 80%; I use 70% because the date is unconfirmed and a slip past December counts as no result. Values are my estimate from the model's $26.94 a share per $1B of peak: good lifts the peak to about $1.75B ($38.0 after $700M losses, $17.5M of extras and a $400M raise at $34.26); bad leaves about $1.5B ($31.5 with the raise at $29.50).",
+    "probGoodPct": 70,
+    "valueIfGood": 38,
+    "valueIfBad": 31.5,
+    "settles": "part of it"
+   },
+   {
+    "event": "FDA decision on Vertex's povetacicept in IgAN (every-4-weeks BAFF/APRIL rival), extended from 2026-11-30 to no later than 2027-02-28 after a major amendment",
+    "date": "2027-02-28",
+    "dateBasis": "regulatory date",
+    "goodOutcome": "Good for Vera means no approval by 2027-02-28: a complete response letter or a further delay. The record gives 80% for approval by the date; a major amendment after a prompt answer to an FDA request usually ends in approval, so I use 12% for the good outcome (estimates ranged from 12% to 20%). The shares already rose 16.1% to $34.26 on the delay, so part of this is in the price. Values are my estimate: no approval keeps the peak near $1.75B ($38.0); on-time approval takes it to $1.5B ($31.5, about the $29.50 price before the delay).",
+    "probGoodPct": 12,
+    "valueIfGood": 38,
+    "valueIfBad": 31.5,
+    "settles": "little of it"
+   },
+   {
+    "event": "Q4 2026 results: first full quarter of TRUTAKNA sales (date inferred from the 2026-02-26 prior-year 8-K, window 2027-02-26 to 2027-03-05)",
+    "date": "2027-03-01",
+    "dateBasis": "estimate",
+    "goodOutcome": "Q4 net product revenue of $21M or more (consensus $31.2M for 2026 less Q3's $10.3M) and start forms well above the roughly 700 reported on 2026-11-05. $21M is the consensus, so hitting it is close to a coin flip with a small tilt for a launch beat, and the start-form clause is a second test: 55% (the record gives 65%). Values are my estimate: a beat supports a peak near $1.75B ($38.0); a miss points to about $1.25B ($25.8 with the raise at $29.50). One print cannot separate $1.5B from $2.5B.",
+    "probGoodPct": 55,
+    "valueIfGood": 38,
+    "valueIfBad": 25.8,
+    "settles": "part of it"
+   },
+   {
+    "event": "Q2 2027 results: third full launch quarter, after the sBLA for full approval (submitted 2026-11-03, guided mid-2027, no PDUFA date) is due and with povetacicept possibly on the market (date inferred from the 2026-08-10 prior-year 8-K, window 2027-08-10 to 2027-08-14)",
+    "date": "2027-08-12",
+    "dateBasis": "estimate",
+    "goodOutcome": "Net revenue run-rate above $200M a year (about $50M or more in the quarter), no visible share loss to Voyxact or povetacicept, and quarterly operating expense flat or falling from $106M. This is the $215M to $258M consensus case and needs revenue to rise about 2.4x from a $21M Q4 in two quarters, with a second condition on costs: 40% (an earlier estimate was 55%, the record gives 65%). It likely follows the equity raise. Values are my estimate: good takes the peak to about $2.0B ($43.9); a run-rate under about $150M a year points to $1.25B ($25.8).",
+    "probGoodPct": 40,
+    "valueIfGood": 43.9,
+    "valueIfBad": 25.8,
+    "settles": "part of it"
+   }
+  ],
+  "decisiveEvent": 3,
+  "financingBefore": "Needs about $400M before the Q2 2027 results, most likely right after the Q4 2026 print or the full-approval news. Cash was $384.0M at 2026-09-30, or $459M pro forma for the $75M loan draw, against $150M of debt. Burn has run about $102M a quarter (nine months $305.9M), the record's bear case is $100M to $115M, and Q4 2026 carries up to $14.6M of cancelled manufacturing and $38.9M of minimum purchase obligations. At $105M a quarter, cash is about $144M at 2027-06-30. The 10-Q (Note 1) already says Vera intends to raise equity. Up to $350M more debt is available subject to conditions ($50M discretionary tranche expires 2026-12-31) and could replace part of the equity. $400M at $29.50 adds 13.6M shares (18% of 77.0M); at $34.26 it adds 11.7M (15%). The record gives only a 40% chance of pricing at $35 or more.",
+  "dilutionPct": 18,
+  "resolved12Pct": 19,
+  "resolved24Pct": 28,
+  "newsSince": "VERA closed at $34.26 on 2026-11-27, up 16.1% from $29.50 (day range $32.55 to $35.49, market cap $2.48B) after Vertex announced on 2026-11-25 that its povetacicept decision moves from 2026-11-30 to no later than 2027-02-28. Against $34.26 the model's $68.14 is +99%, not +131%, so about $4.76 of the $38.64 gap has already closed on a rival's delay alone. Vera itself has issued nothing since 2026-11-23 (fireside chats on 2026-12-01 and 2026-12-02); EDGAR shows no filing after the 2026-11-05 10-Q except Form 4 and Schedule 13G. No financing, FDA or data release found.",
+  "objection": "Even the good outcomes are close to what the market already expects: a $200M-plus run-rate in 2027 is the $215M to $258M consensus, and the stock still trades at $34.26 against a $71.36 mean target after a threefold Q3 revenue beat. No 2027 print can show a 2032 peak, the raise probably lands before the decisive print, and the stock moved 16% on a rival's delay, so the model's $68.14 may stay out of reach for years.",
+  "sources": [
+   {
+    "name": "StockAnalysis VERA quote page, opened 2026-11-29 (27 Nov close $34.26, market cap $2.48B, target cuts after Q3, Q3 revenue $10.3M vs $3.32M consensus)",
+    "url": "https://stockanalysis.com/stocks/vera/"
+   },
+   {
+    "name": "StockAnalysis VERA analyst forecast (via the record: $71.36 mean target, 14 analysts, consensus revenue)",
+    "url": "https://stockanalysis.com/stocks/vera/forecast/"
+   },
+   {
+    "name": "Vertex povetacicept PDUFA extension release, 2026-11-25 (new date no later than 2027-02-28, major amendment)",
+    "url": "https://www.stocktitan.net/news/VRTX/vertex-announces-extension-of-pdufa-target-action-date-by-up-to-drf6l31zd0qe.html"
+   },
+   {
+    "name": "Vera Q3 2026 results press release, 8-K EX-99.1 (sBLA submitted 2026-11-03, $384.0M cash, $459M pro forma, $350M debt available, $305.9M nine-month cash use)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449780/vera-ex99_1.htm"
+   },
+   {
+    "name": "Vera Form 10-Q for the quarter ended 2026-09-30 (12-month wording, equity-raise intent, loan tranches, Ares milestones)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449826/vera-20260930.htm"
+   },
+   {
+    "name": "Quartr AI-generated summary of the Vera Q3 2026 call (monthly dose-ranging data later in Q4 2026, switch cohorts Q2 2027; unconfirmed)",
+    "url": "https://quartr.com/events/vera-therapeutics-inc-vera-q3-2026_F3sCATGD"
+   },
+   {
+    "name": "Vera investor relations press releases, opened 2026-11-29 (newest item 2026-11-23)",
+    "url": "https://ir.veratx.com/news-events/press-releases"
+   },
+   {
+    "name": "EDGAR filing list for Vera (CIK 1831828): nothing after 2026-11-05 except Form 4 and 13G filings",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1831828&type=&dateb=&owner=include&count=20"
+   },
+   {
+    "name": "Vera release of 2026-01-07: original atacicept BLA accepted for Priority Review, Breakthrough designation",
+    "url": "https://www.biospace.com/press-releases/vera-therapeutics-announces-u-s-fda-granted-priority-review-to-biologics-license-application-for-atacicept-for-treatment-of-adults-with-iga-nephropathy"
+   }
+  ],
+  "_editorNote": "Re-based on the $34.26 close of 2026-11-27 (gap +99%) and replaced the $54.62 best case with a peak-weighted $37.8 after costs, with the exit fee and EU milestone added. Cut the odds to 70%, 12%, 55% and 40%, and good-case values to $38.0 to $43.9, resolved odds to 19% and 28%, and burn to $105M a quarter. Dropped the sBLA decision event, whose label-only upside settles little, and added the monthly-dosing data."
+ }
+}

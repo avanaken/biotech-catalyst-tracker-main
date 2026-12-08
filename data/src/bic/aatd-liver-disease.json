@@ -1,0 +1,185 @@
+{
+ "id": "aatd-liver-disease",
+ "drugToBeat": {
+  "drug": "fazirsiran",
+  "company": "Arrowhead Pharmaceuticals / Takeda",
+  "why": "No drug is approved for AATD liver disease, and fazirsiran is the only one in Phase 3 (REDWOOD plus a mild-fibrosis safety study) and the only one with placebo-controlled biopsy data."
+ },
+ "incumbentFlaw": "Fazirsiran's histology benefit is unproven: in the Phase 2 SEQUOIA trial a histologic score improved in 7 of 14 treated patients versus 3 of 8 on placebo (50% vs 38%, 22 biopsied patients, no significance reported), and the pivotal REDWOOD primary completion is 17 Jan 2029. It also lowers Z-AAT only and does not raise circulating AAT, so patients with lung disease may still need weekly augmentation.",
+ "scores": [
+  {
+   "drug": "fazirsiran",
+   "company": "Arrowhead / Takeda",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "SEQUOIA (n=40, randomized): serum Z-AAT down 94% vs placebo at 200 mg, but the histologic score improved in only 7/14 vs 3/8; Phase 3 REDWOOD (n=160 estimated) has primary completion 17 Jan 2029."
+  },
+  {
+   "drug": "BEAM-302",
+   "company": "Beam Therapeutics",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 5,
+   "evidence": 2,
+   "note": "Open-label, single 60 mg infusion: serum Z-AAT down 84% (n=5 liver, n=6 lung cohorts), total AAT 13.5 uM in liver cohort; 41% infusion reactions and one Grade 3 ALT/AST rise; no fibrosis data."
+  },
+  {
+   "drug": "WVE-006",
+   "company": "Wave Life Sciences",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "Open-label, n=8 per cohort: Z-AAT down 70.5% (200 mg biweekly), M-AAT 64% of total; no serious events reported; no liver histology."
+  },
+  {
+   "drug": "Prolastin-C Liquid (augmentation)",
+   "company": "Grifols",
+   "tracked": false,
+   "efficacy": 1,
+   "safety": 4,
+   "convenience": 1,
+   "evidence": 1,
+   "note": "Approved for AATD emphysema only; weekly 60 mg/kg IV infusion and no effect on liver Z-AAT or fibrosis."
+  }
+ ],
+ "headToHead": [],
+ "candidates": [
+  {
+   "ticker": "ARWR",
+   "assetId": "fazirsiran-aatd-liver-disease",
+   "drug": "fazirsiran",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Only AATD liver program in Phase 3 with randomized, placebo-controlled biopsy data, and serum Z-AAT down 94% placebo-adjusted at 200 mg (SEQUOIA) versus 84% for BEAM-302 and 70.5% for WVE-006 in open-label trials; dosing is subcutaneous every 12 weeks. The Z-AAT gap is not like-for-like and the biopsy gap over placebo is small (7/14 vs 3/8).",
+   "against": "BEAM-302 (Beam) and WVE-006 (Wave), the editing programs that could treat lung and liver disease together; no drug is approved for the liver indication.",
+   "proofEvent": "REDWOOD Phase 3 (NCT05677971, n=160 estimated, F2 to F4 enrolled): at least one-stage fibrosis improvement versus placebo at Week 106 in F2 to F3; primary completion 17 Jan 2029 per registry. The mild-fibrosis study (NCT06165341, F1, completes 26 Aug 2028) uses safety and CT lung density as primary endpoints, with fibrosis only secondary.",
+   "proofDate": "2029-01-17",
+   "proofDateLabel": "Jan 2029 (registry primary completion; results follow)",
+   "whatWouldDisprove": "REDWOOD missing the primary fibrosis endpoint, a lung-function or CT lung-density signal in the Phase 3 monitoring, or liver biopsy data from an editor showing clearly greater fibrosis reversal."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "BEAM-302",
+   "company": "Beam Therapeutics",
+   "why": "One-time base-editing infusion raised total AAT from 4.7 to 13.5 uM in its liver cohort (F1 to F3) with Z-AAT down 84%, and Beam plans an accelerated approval filing on 12-month AAT biomarkers; liver benefit is unshown, it is irreversible, and 41% had infusion reactions."
+  },
+  {
+   "drug": "WVE-006",
+   "company": "Wave Life Sciences",
+   "why": "Subcutaneous RNA editor that raises M-AAT and cuts Z-AAT; FDA aligned on a two-year registrational trial with a one-year interim (1 Oct 2026, per a third-party relay), and 600 mg monthly data are due 4Q 2026, but there is no histology and Z-AAT lowering is smaller than fazirsiran's."
+  },
+  {
+   "drug": "TSRA-196",
+   "company": "Tessera Therapeutics",
+   "why": "LNP gene editor whose Phase 1/2 (NCT07227207, started 21 Apr 2026) includes a dedicated F2/F3 liver cohort, the closest editor design to fazirsiran's population; no data released, primary completion estimated Mar 2029."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov NCT05677971 (REDWOOD, fazirsiran Phase 3), API record",
+   "url": "https://clinicaltrials.gov/study/NCT05677971",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06165341 (fazirsiran mild-fibrosis Phase 3, placebo-controlled)",
+   "url": "https://clinicaltrials.gov/study/NCT06165341",
+   "date": "2026-11-12"
+  },
+  {
+   "name": "ClinicalTrials.gov fazirsiran study search (6 studies, no active-comparator arm)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=fazirsiran&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov AATD condition search (active-comparator screen)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=alpha-1+antitrypsin+deficiency&pageSize=50",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT01379469 (carbamazepine vs placebo, AATD liver disease, terminated)",
+   "url": "https://clinicaltrials.gov/study/NCT01379469",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06389877 (BEAM-302, single-arm open-label)",
+   "url": "https://clinicaltrials.gov/study/NCT06389877",
+   "date": "2026-10-05"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06405633 (WVE-006, all arms experimental, non-randomized)",
+   "url": "https://clinicaltrials.gov/study/NCT06405633",
+   "date": "2026-11-16"
+  },
+  {
+   "name": "Clark et al., SEQUOIA, Gastroenterology 2024 (PubMed abstract via E-utilities)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38964420/",
+   "date": "2024-10-01"
+  },
+  {
+   "name": "Strnad et al., NEJM 2022 (fazirsiran open-label Phase 2)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35748699/",
+   "date": "2022-08-11"
+  },
+  {
+   "name": "Wave Life Sciences, RestorAATion-2 update (BioSpace)",
+   "url": "https://www.biospace.com/press-releases/wave-life-sciences-announces-positive-update-on-restoraation-2-trial-wve-006-galnac-rna-editing-achieves-mz-like-phenotype-across-both-biweekly-and-monthly-dosing",
+   "date": "2026-05-18"
+  },
+  {
+   "name": "Beam Therapeutics, updated BEAM-302 data at ERS (StockTitan)",
+   "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-presents-updated-clinical-data-from-the-phase-1-2-64cnwyq13rpm.html",
+   "date": "2026-09-08"
+  },
+  {
+   "name": "DailyMed, Prolastin-C Liquid label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2b620e6b-6a24-0957-1288-ae529c4cc3a2"
+  }
+ ],
+ "notes": "Skeptic review 26 Nov 2026: fazirsiran downgraded from Leading candidate to Possible candidate because its edge over editors rests on a cross-trial Z-AAT comparison that is not like-for-like (placebo-adjusted Week 16 serum Z-AAT versus open-label change from baseline in n=5 to 8 cohorts), editors also raise M-AAT, and the only controlled fibrosis-related signal is small (7/14 vs 3/8, 22 biopsied patients, no p-value). No randomized head-to-head trial exists in AATD liver disease: ClinicalTrials.gov shows only placebo comparators for fazirsiran (6 studies, no active-comparator arm), a single-arm design for BEAM-302 (n=192 estimated) and non-randomized all-experimental arms for WVE-006 (n=48 estimated); a PubMed search for network or indirect comparisons returned zero hits, so no indirect comparison was found. The one liver-disease trial with an Active Comparator label, carbamazepine (NCT01379469, 20 patients, terminated), is carbamazepine versus placebo and could not assess its outcomes, so it is not head-to-head. Randomized active-comparator trials found in AATD lung disease only are excluded: SAR447537 versus plasma-derived A1PI (NCT05856331, Phase 2, completed), Alpha-1 15% subcutaneous versus intravenous (NCT07555483, Phase 3), and a Respreeza versus Zemaira CT lung-density study (NCT07326592, Phase 4). Fazirsiran is both the drug to beat and the only tracked drug, so the rating compares it with the editors, not with an approved standard. The SEQUOIA abstract words the 7/14 vs 3/8 result as a viral hepatitis histologic score improving by more than 1 point in patients above F0 fibrosis; earlier wording that called it a fibrosis improvement was corrected, and the full text was not checked. The mild-fibrosis Phase 3 (NCT06165341, F1) has safety and CT lung density as primary endpoints and fibrosis only as secondary. REDWOOD primary completion is 17 Jan 2029 per the registry, which conflicts with 31 Mar 2027 on Arrowhead's pipeline page; the registry date is used. Beam figures (60 mg: total AAT 5.0 to 14.4 uM lung and 4.7 to 13.5 uM liver, Z-AAT down 84%, 41% infusion reactions, one Grade 3 ALT/AST) and Wave figures (n=8 per cohort, Z-AAT down 70.5% and 67.7%, no serious events) match the pages fetched, but both are company-presented and the Beam page is a StockTitan relay. Wave's FDA feedback date and its 4Q 2026 600 mg monthly data were not re-checked and no release was found. Not checked: Vertex, Korro, AIR-001 and BMN 349 efficacy (no data released).",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "fazirsiran",
+   "was": "Leading candidate",
+   "now": "Possible candidate",
+   "reason": "Edge over editors rests on a cross-trial Z-AAT gap (94% placebo-adjusted vs 84% and 70.5% open-label) that is not like-for-like and not a large gap on a clinical endpoint; the only controlled histology signal is small (7/14 vs 3/8, 22 patients); no head-to-head or indirect comparison exists and the pivotal readout is Jan 2029."
+  },
+  {
+   "drug": "fazirsiran (score)",
+   "was": "efficacy 4",
+   "now": "efficacy 3",
+   "reason": "Best-in-class Z-AAT lowering is a biomarker; the main endpoint (fibrosis) is unproven for every drug and fazirsiran's histology gap over placebo is small."
+  },
+  {
+   "drug": "fazirsiran (score note)",
+   "was": "described the 7/14 vs 3/8 result as 'fibrosis gain'",
+   "now": "described it as an improved histologic score, with Phase 3 reading out Jan 2029",
+   "reason": "The SEQUOIA abstract reports a viral hepatitis histologic score improving by more than 1 point in patients above F0, not a fibrosis stage change."
+  },
+  {
+   "drug": "fazirsiran (proofEvent)",
+   "was": "Mild-fibrosis study (NCT06165341) listed alongside REDWOOD as fibrosis proof",
+   "now": "Noted that NCT06165341 has safety and CT lung density as primary endpoints and fibrosis only as secondary",
+   "reason": "Registry record fetched 26 Nov 2026 shows no fibrosis primary endpoint, so it is not a proof event for fibrosis benefit."
+  },
+  {
+   "drug": "headToHead",
+   "was": "Empty; no mention of liver trial with Active Comparator label",
+   "now": "Still empty, with carbamazepine NCT01379469 (vs placebo, terminated, n=20) and lung-only active-comparator trials documented as excluded",
+   "reason": "Verified that none of these is a randomized head-to-head in AATD liver disease; the carbamazepine trial's 'active comparator' label refers to carbamazepine versus placebo."
+  },
+  {
+   "drug": "WVE-006 (otherContenders)",
+   "was": "FDA alignment dated 1 Oct 2026 stated as fact",
+   "now": "Marked as per a third-party relay",
+   "reason": "Not confirmed against a primary Wave release; the May 2026 press release fetched only says feedback was expected mid-2026."
+  }
+ ]
+}

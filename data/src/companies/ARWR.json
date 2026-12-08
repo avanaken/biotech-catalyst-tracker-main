@@ -1,0 +1,966 @@
+{
+ "ticker": "ARWR",
+ "name": "Arrowhead Pharmaceuticals, Inc.",
+ "exchange": "NASDAQ",
+ "hq": "Pasadena, California",
+ "website": "https://www.arrowheadpharma.com",
+ "status": "independent",
+ "statusNote": "No merger, tender offer or going-private filing appears on the EDGAR filing list through the 10-K of 12 Nov 2026, in the StockTitan press-release index through 17 Nov 2026 or in the Finviz headline list through 25 Nov 2026. Shares trade on the Nasdaq Global Select Market under ARWR. A seed note that RBC flagged the company as a takeover candidate was not verified.",
+ "profile": "commercial_stage",
+ "oneLiner": "Arrowhead is an RNA interference (RNAi) drug developer with one marketed product, Redemplo (plozasiran) for familial chylomicronemia syndrome, a filed label expansion into severe hypertriglyceridemia, and about 20 partnered and wholly owned clinical candidates.",
+ "whyOnList": "The FDA is reviewing the plozasiran supplemental application for severe hypertriglyceridemia (sHTG) on a six-month priority clock, with a decision and US launch expected in Q2 2027; the label would move the drug from an ultra-rare disease ($6.6M of fiscal 2026 sales) to about 3.5 million US patients. The first sHTG sales prints in H2 2027 will show whether Arrowhead avoids the slow start that made Ionis halve its 2026 Tryngolza guidance. Zodasiran Phase 3 data in homozygous familial hypercholesterolemia follow in H2 2027, and the stock sits 48% below its 52-week high.",
+ "therapeuticAreas": [
+  "Cardiometabolic",
+  "Hepatology",
+  "Neuromuscular and CNS"
+ ],
+ "market": {
+  "price": 49.59,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 7010.4,
+  "sharesBasicM": 141.368,
+  "sharesDilutedM": 149.87,
+  "sharesNote": "Basic: 141,368,004 common shares outstanding on 5 Nov 2026 (10-K cover). Diluted adds 2.468M pre-funded warrants (917,441 from 2024 and 1,550,387 from Jan 2026, none exercised at 30 Sep 2026), about 5.83M restricted stock units at full value (5.710M at 30 Sep 2026, less about 0.08M that became shares by 5 Nov, plus 196,885 inducement units approved 22 Oct 2026), and about 0.2M net shares for 0.755M options (exercise prices not opened; estimate). The $700M 0.00% convertible notes due 2032 convert at $87.07 (8.039M shares), out of the money at $49.59, so they stay in debt and out of the share count. Cash is $1,193.0M at 30 Sep 2026 less about $12.4M for the 2 Nov 2026 refinancing ($404.4M payoff of the old Sixth Street loan, $400.0M new loan, 2% lender fee). No equity raised since 30 Sep 2026; no at-the-market sales in the September quarter.",
+  "cashUSDm": 1180.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 1100,
+  "debtNote": "$400.0M Sixth Street senior secured term loan (three-month SOFR + 5.50%, due 2 Nov 2031, no amortization, $125M minimum cash covenant) plus $700.0M 0.00% convertible senior notes due 15 Jan 2032 at face (conversion price $87.07, capped call to $119.33). Excluded: the $400.4M 'liability related to sale of future royalties' (Royalty Pharma, olpasiran), because the 10-K states the company is not required to repay it and the sold olpasiran royalties are not valued as an asset here; and about $6.8M of Visirna bank lines.",
+  "quarterlyOpexUSDm": 259.4,
+  "runwayGuidance": "No explicit runway statement found in the fiscal 2026 results release, the refinancing release or the 10-K text opened. Fiscal Q4 2026 operating expenses were $474.4M including the $215M voucher purchase, or $259.4M excluding it (derived: full year $1,158.0M less nine months $683.6M). Fiscal 2026 operating cash outflow was $271.9M after about $485M of partner cash.",
+  "ltmRevenueUSDm": 450.8,
+  "consensusPriceTargetUSD": 105.86,
+  "analystRatingSummary": "15 analysts: 10 Strong Buy, 4 Buy, 1 Hold; mean target $105.86, median $105, range $73 to $126, per stockanalysis.com, 24 Nov 2026"
+ },
+ "otherAssetsUSDm": 435,
+ "otherAssetsNote": "Three items. (1) Unused rare pediatric disease priority review voucher bought for $215M in fiscal Q4 2026; valued at $200M, the midpoint of the $180M to $220M recent sale range cited by Chardan. (2) Four remaining $50M annual installments from Sarepta (Feb 2027 to Feb 2030), present value about $160M. (3) About $75M risk-weighted for milestones on programs without an asset line: olpasiran (Amgen and Royalty Pharma, up to $485M remaining; weighting cut after the rival Lp(a) drug pelacarsen missed its outcomes trial on 4 Sep 2026), GSK-4532990 ($100M due at first Phase 3 dosing), Novartis ARO-SNCA (up to $2.0B) and Madrigal ARO-PNPLA3 (up to $975M). Item 3 is my estimate. The 19.3% Bisirna stake (carrying value $7.5M) is ignored.",
+ "thesis": {
+  "bull": [
+   "FDA approves plozasiran for sHTG in Q2 2027 with an acute pancreatitis claim, giving a quarterly 25 mg injection with a 78% pooled pancreatitis reduction the same label Tryngolza won in June 2026.",
+   "Payers cover patients above 500 mg/dL with prior pancreatitis without heavy step edits; formulary policies already covering 160 million lives for FCS extend to sHTG and the field force, expanded to 20,000 prescriber targets, converts scripts to paid shipments.",
+   "Quarterly dosing and no liver enzyme or liver fat warning win majority share against monthly Tryngolza, supporting management's $3B to $4B peak.",
+   "Zodasiran YOSEMITE reads out positive in H2 2027 and adds a second product for the same sales force.",
+   "Partner cash keeps arriving ($50M a year from Sarepta through 2030 plus milestones) and the unused voucher can be sold for about $200M, limiting dilution."
+  ],
+  "bear": [
+   "sHTG is a new treatment category and Ionis's launch shows it: Tryngolza sold $9M in Q3 2026 (after a net price cut on 1 Apr 2026) and 2026 guidance fell to about $50M from $100M to $110M. Arrowhead's own CEO calls the first two years a slow burn.",
+   "Tryngolza is reported to be priced below Redemplo's $45,000 list price and has a head start of about ten months; payers may restrict use to triglycerides of 880 mg/dL or more, or to prior pancreatitis.",
+   "Worsening glycemic control (14.3% versus 8.7% on placebo) in a largely diabetic population could bring label language or prescriber caution.",
+   "Operating expenses excluding the voucher were $943M in fiscal 2026 against $1.18B of cash and $1.1B of debt. Partner cash of about $485M held fiscal 2026 operating cash outflow to $272M and will not repeat at that level, so a slow launch means another raise; stockholders' equity is $50M.",
+   "Collaboration revenue is lumpy and falling ($444M in fiscal 2026 versus $829M), and Ionis's patent infringement suit over plozasiran goes to trial on 11 Jul 2028."
+  ],
+  "keyDebate": "Does plozasiran's sHTG launch ramp fast enough to reach multi-billion-dollar sales, or does it repeat Tryngolza's slow start because payers and physicians treat sHTG as a narrow, high-risk niche?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026 (by end of 2026)",
+   "certainty": "guided",
+   "event": "Sarepta multiple-dose Phase 1/2 data for SRP-1003 (myotonic dystrophy type 1; DMPK knockdown and splicing correction) and SRP-1001 (facioscapulohumeral muscular dystrophy; DUX4 knockdown)",
+   "assetId": "sarepta-muscle-sirna-dm1-fshd",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Dose-dependent target knockdown in muscle with splicing correction in DM1, early functional signals and no treatment-related cardiac events, enough for Sarepta to commit to Phase 3.",
+   "sourceUrl": "https://www.stocktitan.net/news/SRPT/sarepta-therapeutics-announces-third-quarter-2026-financial-results-3sehontfe4lj.html"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Late 2026 to Jan 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Additional ARO-INHBE and ARO-ALK7 obesity data. The CEO said on 16 Sep 2026 that obesity and fatty-liver programs would report more results 'later this year'; the 12 Nov results release did not repeat this, and last year's update came on 6 Jan 2026.",
+   "assetId": "aro-inhbe-obesity",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Larger cohorts confirm roughly double the weight loss of tirzepatide alone at 16 to 24 weeks with visceral fat loss above 20%, durable effect on quarterly or less frequent dosing, and a defined Phase 2 obesity plan.",
+   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/not-gangbusters-launch-arrowhead-predicts-174152964.html"
+  },
+  {
+   "date": "2027-01-08",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Early to mid Jan 2027 (est., 60 to 74 days after the 2 Nov 2026 submission)",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance of the plozasiran sHTG supplemental application and possible disclosure of the goal date",
+   "assetId": "plozasiran-shtg",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Acceptance with six-month priority review, a goal date in or before early May 2027 and no advisory committee planned.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-granted-entry-in-the-fda-star-pilot-lnkim1bgioad.html"
+  },
+  {
+   "date": "2027-02-09",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Feb 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Transition-period report (Form 10-QT, Oct to Dec 2026) with Redemplo FCS sales and sHTG launch-readiness update",
+   "assetId": "plozasiran-fcs",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Quarterly Redemplo sales above $5M, weekly new prescriptions holding at 50 to 60 or higher, and better conversion of prescriptions to paid shipments.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-494prhwqjnhq.html"
+  },
+  {
+   "date": "2027-05-02",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (goal date not disclosed; about 2 May 2027 if counted six months from 2 Nov 2026)",
+   "certainty": "guided",
+   "event": "FDA decision on plozasiran (Redemplo) for severe hypertriglyceridemia. The STAR pilot targets action at least one month before the goal date, so April is possible.",
+   "assetId": "plozasiran-shtg",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 93,
+   "winLooksLike": "Approval for adults with triglycerides of 500 mg/dL or more, including a claim to reduce acute pancreatitis risk, with no boxed warning and glycemic effects handled in the adverse reactions section.",
+   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/chardan-revisits-top-pick-biotech-204606763.html"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "certainty": "guided",
+   "event": "US launch of Redemplo in severe hypertriglyceridemia",
+   "assetId": "plozasiran-shtg",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 88,
+   "winLooksLike": "Launch within weeks of approval at the existing $45,000 list price, with payer policies in place for patients above 500 mg/dL with prior pancreatitis.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-494prhwqjnhq.html"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "2027 (est., at a medical congress; study completion estimated Jul 2027)",
+   "certainty": "estimated",
+   "event": "ARO-DIMER-PA multiple-dose Phase 1/2a data and dose selection",
+   "assetId": "aro-dimer-pa-mixed-hyperlipidemia",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Repeat dosing holds LDL cholesterol reductions above 50% and triglyceride reductions above 70% with fewer injection-site and immune-related reactions at the selected dose.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-announces-interim-topline-clinical-data-d3dugxekf0wv.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "ARO-MAPT Phase 1/2a data updates, including first early Alzheimer's disease patient cohorts",
+   "assetId": "aro-mapt-alzheimers-tauopathies",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Cerebrospinal fluid tau reductions of 50% or more in patients, matching healthy volunteers, with no neurobehavioral or hematologic safety signal and a defined Phase 2 plan.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-announces-aro-mapt-interim-phase-1-2a-eeg8ojadhkz6.html"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-15",
+   "dateLabel": "Early Aug 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: first partial quarter of sHTG sales",
+   "assetId": "plozasiran-shtg",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Clear step-up in weekly prescriptions and prescriber count after approval, plus payer coverage disclosures that go beyond the 880 mg/dL threshold.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-494prhwqjnhq.html"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "Zodasiran Phase 3 YOSEMITE topline in homozygous familial hypercholesterolemia (study completion guided for mid-2027; ClinicalTrials.gov primary completion 20 Aug 2027)",
+   "assetId": "zodasiran-hofh",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Placebo-adjusted LDL cholesterol reduction of 35% or more at month 12 with clean liver and glycemic safety, supporting filings in multiple regions.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-completes-enrollment-in-global-phase-3-xbiib58fptcy.html"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-15",
+   "dateLabel": "Early Nov 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: first full quarter of Redemplo sHTG sales",
+   "assetId": "plozasiran-shtg",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Quarterly Redemplo sales several times the $9M Tryngolza posted in its first full sHTG quarter (my bar: $30M or more) with accelerating weekly prescriptions.",
+   "sourceUrl": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027 to Q1 2028 (est.)",
+   "certainty": "estimated",
+   "event": "Zodasiran new drug application submission for homozygous familial hypercholesterolemia (the company says filings follow study completion; a year-end 2027 target in the seed notes is unverified)",
+   "assetId": "zodasiran-hofh",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Submission within about six months of topline, with a decision on whether to spend or sell the priority review voucher.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-494prhwqjnhq.html"
+  },
+  {
+   "date": "2028-02-17",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "Feb 2028 (est.)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results: Redemplo sales trajectory and any 2028 guidance",
+   "assetId": "plozasiran-shtg",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Sequential sales growth above 50% and a 2028 outlook consistent with several hundred million dollars of annual sales.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-494prhwqjnhq.html"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-15",
+   "dateLabel": "Early May 2028 (est.)",
+   "certainty": "estimated",
+   "event": "Q1 2028 results: third full quarter of Redemplo sHTG sales",
+   "assetId": "plozasiran-shtg",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Continued sequential growth and payer coverage that supports an annual run-rate above $300M.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-494prhwqjnhq.html"
+  },
+  {
+   "date": "2028-05-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (est.; ClinicalTrials.gov primary completion 31 Mar 2028)",
+   "certainty": "estimated",
+   "event": "Amgen's olpasiran Phase 3 OCEAN(a)-Outcomes readout (7,297 patients, lipoprotein(a)); Arrowhead keeps milestones only, royalties were sold to Royalty Pharma",
+   "assetId": "",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 35,
+   "winLooksLike": "Statistically significant reduction in major cardiovascular events, which would open approval-linked milestones (up to $485M remains from Amgen and Royalty Pharma) and support Arrowhead's liver platform. The bar rose after pelacarsen missed its outcomes trial in Sep 2026.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05581303?fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,EnrollmentType,PrimaryCompletionDate,PrimaryCompletionDateType,CompletionDate,StartDate,LastUpdatePostDate,StatusVerifiedDate"
+  }
+ ],
+ "assets": [
+  {
+   "id": "plozasiran-shtg",
+   "drug": "plozasiran",
+   "brand": "Redemplo",
+   "codes": "ARO-APOC3, VSA001, SAR449124",
+   "indication": "Severe hypertriglyceridemia (triglycerides of 500 mg/dL or more), adjunct to diet",
+   "modality": "siRNA",
+   "target": "APOC3 (apolipoprotein C-III)",
+   "mechanism": "Liver-targeted small interfering RNA that silences APOC3, lowering apolipoprotein C-III and speeding clearance of triglyceride-rich lipoproteins.",
+   "stage": "Filed",
+   "stageDetail": "Supplemental new drug application submitted 2 Nov 2026 (date per Chardan and Earnings Whispers coverage; the company release and 10-K say only 'submitted') under the FDA STAR pilot, which gives a six-month priority review; no goal date disclosed and US launch is guided for Q2 2027.",
+   "designations": "FDA Breakthrough Therapy designation for sHTG (per the 30 Aug 2026 company release). FDA Split Real Time Application Review (STAR) pilot entry granted 7 Oct 2026: six-month priority review without spending the priority review voucher.",
+   "rights": "Arrowhead owns worldwide rights outside Greater China and sells directly in the US and through commercial partners elsewhere. Sanofi bought Greater China rights from Visirna (56% owned by Arrowhead) in Aug 2025 ($130M upfront, $10M paid on China FCS approval, up to $255M further milestones plus royalties).",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "Wholly owned cardiometabolic drug sold by a large field force (40 to 55% guide). US about 88% of sales at a 55% steady-state margin, ex-US about 12% through partners at about 30%: 0.88 x 55 + 0.12 x 30 = 52. No licensor royalties disclosed; the Ionis patent suit (trial 11 Jul 2028) could add one.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "My estimate, below management's $3B to $4B peak (mostly US). US: about 3.5M people with triglycerides of 500 mg/dL or more; about 70,000 treated at peak (2%, mostly prior pancreatitis or 880 mg/dL or more) at about $32,000 net (list $45,000) = $2.2B, plus $0.3B outside the US. Haircut reflects Tryngolza's slow start and likely payer restrictions. Cantor (25 Nov 2026) says the share price implies $1.5B to $2B. Excludes FCS.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.4,
+   "yearsToPeak": 7,
+   "loeYear": 2038.7,
+   "loeBasis": "Latest Orange Book patents for Redemplo expire 10 Sep 2038 (two others on 7 Mar 2037). No patent term extension is listed yet; an extension could run to about Nov 2039 (14 years from approval) but is unverified and not assumed.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 144,
+   "posNextCatalystPct": 93,
+   "posApprovalPct": 93,
+   "posBaseRatePct": 90,
+   "posRationale": "Starts from the 90% filed base rate. Two placebo-controlled Phase 3 trials met every prespecified endpoint, the pooled pancreatitis analysis was significant (rate ratio 0.22, P=0.008), results are in the New England Journal of Medicine, the drug is already approved at the same dose, the FDA granted Breakthrough Therapy designation and STAR entry, and olezarsen won the same label with a pancreatitis claim in June 2026. Held at 93% for the glycemic imbalance (14.3% versus 8.7%) and the small number of pancreatitis events (18).",
+   "keyTrial": "SHASTA-3 (NCT06347003, n=446) and SHASTA-4 (NCT06347016, n=311): Phase 3, randomized 2:1, double-blind, placebo-controlled, plozasiran 25 mg subcutaneous every three months; primary endpoint percent change in fasting triglycerides at month 12; 757 randomized in the pooled analysis.",
+   "efficacy": "Median triglyceride change at month 12 of -79% and -81%; placebo-adjusted median difference -45 points (95% CI -51 to -38) and -47 points (-54 to -39). Triglycerides below 500 mg/dL in 91% and 93% versus 51% and 50% on placebo (P<0.001); below 150 mg/dL in 52% and 55% versus 7.9% and 2.0%. Pooled adjudicated acute pancreatitis: 1 versus 5 events per 100 patient-years, rate ratio 0.22 (95% CI 0.07 to 0.67), P=0.008; with prior pancreatitis, rate ratio 0.09 (0.02 to 0.41), P=0.002.",
+   "safety": "Adverse events in 73% of both arms; serious events 8.3% versus 10% on placebo; discontinuation for adverse events 1.4% versus 0.8%. Worsening glycemic control in 14.3% versus 8.7%. Three deaths on plozasiran, all judged unrelated. No meaningful liver enzyme or platelet changes and no liver fat increase on MRI (p=0.70). The FCS label lists hyperglycemia (20% versus 8%), headache, nausea and injection-site reactions, with 6% discontinuing; no holds found.",
+   "evidenceGaps": "No cardiovascular outcomes data. The pancreatitis result rests on 18 events, 15 of them in 95 patients with prior events (analyst count). Detailed HbA1c data were not opened. No head-to-head against olezarsen. The dedicated pancreatitis outcomes trial SHASTA-5 (NCT06880770, n=288) has primary completion in Mar 2029.",
+   "nextCatalyst": "FDA decision in Q2 2027, about 2 May 2027 if the goal date is six months from submission (not disclosed)",
+   "competition": "Ionis's Tryngolza (olezarsen) won the US sHTG label in June 2026 with a pancreatitis risk-reduction claim, and an EU label for 880 mg/dL or more was announced 17 Nov 2026. It is dosed every four weeks, carries a liver enzyme and hepatic fat warning, and started slowly: Q3 2026 sales were $9M after a net price cut on 1 Apr 2026 and 2026 guidance fell to about $50M. Plozasiran is quarterly with no liver signal; Tryngolza is reported to be priced below Redemplo (figure not found). Generic fibrates and omega-3 products are the standard of care and payers will likely require them first.",
+   "categoryName": "Severe hypertriglyceridemia: APOC3 silencers",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Tryngolza (olezarsen; Ionis, Sobi), Redemplo (plozasiran; Arrowhead, Sanofi in China), Vascepa (icosapent ethyl; Amarin), Lovaza and generic omega-3 ethyl esters, fenofibrate (generic), pegozafermin (Roche), zodasiran (Arrowhead), solbinsiran (Eli Lilly)",
+   "risks": [
+    "Slow category build: Tryngolza's 2026 guidance was halved about four months into its sHTG launch",
+    "Payer restriction to 880 mg/dL or prior pancreatitis, and price pressure from a cheaper Tryngolza",
+    "Glycemic worsening could limit use in diabetic patients, who make up much of the population",
+    "Ionis patent infringement suit over plozasiran, trial set for 11 Jul 2028"
+   ],
+   "sources": [
+    {
+     "name": "Watts GF et al., Plozasiran for Severe Hypertriglyceridemia and Risk of Pancreatitis, N Engl J Med 2026;395:1805 (PubMed abstract)",
+     "date": "2026.11.05",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=43048772,42981569,42955217,43038338"
+    },
+    {
+     "name": "Arrowhead presents SHASTA-3 and SHASTA-4 data at ESC 2026 (press release)",
+     "date": "2026.08.30",
+     "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-presents-phase-3-shasta-3-and-shasta-4-wihbwlyp54mp.html"
+    },
+    {
+     "name": "Arrowhead presents plozasiran data at AHA 2026 (press release)",
+     "date": "2026.11.07",
+     "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-presents-plozasiran-data-highlighting-c5d134mvr527.html"
+    },
+    {
+     "name": "Arrowhead granted entry in the FDA STAR pilot program (press release)",
+     "date": "2026.10.07",
+     "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-granted-entry-in-the-fda-star-pilot-lnkim1bgioad.html"
+    },
+    {
+     "name": "Arrowhead fiscal 2026 year-end results (press release)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-494prhwqjnhq.html"
+    },
+    {
+     "name": "Chardan revisits a top pick after fiscal 2026 results (Yahoo Finance): sNDA filed 2 Nov 2026",
+     "date": "2026.11.17",
+     "url": "https://finance.yahoo.com/healthcare/articles/chardan-revisits-top-pick-biotech-204606763.html"
+    },
+    {
+     "name": "Ionis Q3 2026 results (Tryngolza sales and guidance cut)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+    },
+    {
+     "name": "Ionis Q2 2026 results (Tryngolza net price cut effective 1 Apr 2026)",
+     "date": "2026.07.29",
+     "url": "https://www.stocktitan.net/news/IONS/ionis-reports-second-quarter-2026-financial-results-and-highlights-9zc5k69yp6fs.html"
+    },
+    {
+     "name": "DailyMed Tryngolza label (sHTG indication, liver enzyme and hepatic fat warning)",
+     "date": "2026.07.03",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=olezarsen"
+    },
+    {
+     "name": "FDA Orange Book, Redemplo patents and exclusivity (NDA 219947)",
+     "date": "2026.11.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=219947&Appl_type=N"
+    },
+    {
+     "name": "Arrowhead 10-K fiscal 2026, commitments and contingencies note (Ionis suit)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R14.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov plozasiran studies",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=plozasiran&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,CompletionDate,StartDate,LeadSponsorName"
+    }
+   ]
+  },
+  {
+   "id": "plozasiran-fcs",
+   "drug": "plozasiran",
+   "brand": "Redemplo",
+   "codes": "ARO-APOC3, VSA001, SAR449124",
+   "indication": "Familial chylomicronemia syndrome (FCS), adjunct to diet to reduce triglycerides in adults",
+   "modality": "siRNA",
+   "target": "APOC3 (apolipoprotein C-III)",
+   "mechanism": "Liver-targeted small interfering RNA that silences APOC3, lowering apolipoprotein C-III and triglycerides.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved on 18 Nov 2025 and launched the same month. Also approved in Canada and China (both by Jan 2026; China on 7 Jan 2026), Australia (1 May 2026), the EU (22 Jun 2026) and the UK (27 Oct 2026, with a NICE funding recommendation).",
+   "designations": "Orphan drug exclusivity for FCS to 18 Nov 2032 (Orange Book).",
+   "rights": "Arrowhead worldwide outside Greater China, sold directly in the US and through commercial partners elsewhere; Sanofi holds Greater China.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned rare-disease drug: 60 to 70% guide; taken at 60% because the $45,000 list price is low for an ultra-rare product and the field force is shared with sHTG. No licensor royalties disclosed.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate: about 3,000 treated US patients with genetic or clinically diagnosed FCS (management estimates about 6,500 US patients) at about $38,000 net = $115M, plus about $35M outside the US. Kept low to avoid double counting with the sHTG line, since current prescriptions (50 to 60 a week) likely include patients who would otherwise fall under sHTG.",
+   "currentAnnualSalesUSDm": 12,
+   "launchYear": 2025.9,
+   "yearsToPeak": 5,
+   "loeYear": 2038.7,
+   "loeBasis": "Latest Orange Book patents expire 10 Sep 2038, before any patent term extension; orphan exclusivity runs to 18 Nov 2032.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US and at least five other jurisdictions; the remaining risk is commercial, not regulatory.",
+   "keyTrial": "PALISADE (NCT05089084): Phase 3, n=75, randomized, double-blind, placebo-controlled, plozasiran 25 mg or 50 mg every three months; primary endpoint triglyceride change at month 10; open-label extension to 36 months of total treatment.",
+   "efficacy": "PALISADE: median fasting triglyceride change at month 10 of -80% on 25 mg versus -17% on placebo (P<0.001); the label gives a median difference of -58.7% (95% CI -89.6 to -27.9). Acute pancreatitis odds ratio 0.17 (95% CI 0.03 to 0.94; P=0.03). Extension through 36 months: median triglycerides down 76% and APOC3 down 89%; 57% below 880 mg/dL and 48% below 500 mg/dL at extension month 24.",
+   "safety": "Label adverse reactions: hyperglycemia 20% versus 8% on placebo, headache 16% versus 8%, nausea 14% versus 8%, injection-site reactions 10% versus 4%; 6% discontinued for adverse reactions (hyperglycemia, urticaria). No contraindications. Extension (n=63): serious events 11%, discontinuations 5%, increased HbA1c in 8%, one death judged unrelated.",
+   "evidenceGaps": "Quarterly product revenue is not broken out; the $12M run-rate is derived (fiscal 2026 sales $6.6M less about $2.4M in fiscal Q3 and about $1M in fiscal Q2 leaves about $3M for fiscal Q4). Net price is not disclosed.",
+   "nextCatalyst": "Transition-period report with Redemplo sales, estimated Feb 2027",
+   "competition": "Tryngolza (olezarsen; Ionis) has been on the US market for FCS since Dec 2024 and is dosed every four weeks; Waylivra (volanesorsen) is available in Europe. Redemplo is quarterly with no platelet or liver monitoring, and reached 950 cumulative new prescriptions and more than 640 prescribers by 30 Sep 2026.",
+   "categoryName": "Familial chylomicronemia syndrome: APOC3 silencers",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Tryngolza (olezarsen; Ionis, Sobi), Waylivra (volanesorsen; Sobi, Europe), Redemplo (plozasiran; Arrowhead), fenofibrate (generic), omega-3 ethyl esters (generic)",
+   "risks": [
+    "Conversion of prescriptions to paid shipments is a stated bottleneck",
+    "List price conflict: $60,000 cited in Jan 2026, $45,000 cited in Aug and Nov 2026",
+    "Small population; value depends on the sHTG label"
+   ],
+   "sources": [
+    {
+     "name": "DailyMed Redemplo label (label updated 25 Aug 2026)",
+     "date": "2026.08.25",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fd37993-f85a-4af1-8bbe-133299f226ed"
+    },
+    {
+     "name": "PubMed abstracts incl. PALISADE (N Engl J Med, online 2 Sep 2024)",
+     "date": "2024.09.02",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=35748699,38964420,40851970,39751968,39225259"
+    },
+    {
+     "name": "FDA Orange Book, Redemplo patents and exclusivity (NDA 219947)",
+     "date": "2026.11.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=219947&Appl_type=N"
+    },
+    {
+     "name": "Arrowhead 10-K fiscal 2026, revenue recognition note (R9)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R9.htm"
+    },
+    {
+     "name": "Arrowhead fiscal Q3 2026 earnings call highlights (Yahoo Finance): $45,000 list price, $2.4M quarterly sales",
+     "date": "2026.08.05",
+     "url": "https://finance.yahoo.com/healthcare/articles/arrowhead-pharmaceuticals-inc-arwr-q3-050543483.html"
+    },
+    {
+     "name": "Arrowhead at JPM conference (Yahoo Finance): Canada and China approvals, $60,000 price",
+     "date": "2026.01.12",
+     "url": "https://finance.yahoo.com/m/bcfd04b7-ce0a-3cb9-b3cf-d0b360b2cf65/arrowhead-pharmaceuticals.html"
+    },
+    {
+     "name": "Earnings Whispers on fiscal Q4 2026 results (Finviz)",
+     "date": "2026.11.12",
+     "url": "https://finviz.com/news/422354/arrowheads-deep-fourth-quarter-miss-collides-with-an-accelerated-shtg-timeline-and-inflecting-redemplo-demand"
+    }
+   ]
+  },
+  {
+   "id": "zodasiran-hofh",
+   "drug": "zodasiran",
+   "brand": "",
+   "codes": "ARO-ANG3, VSA003",
+   "indication": "Homozygous familial hypercholesterolemia (HoFH) in patients aged 12 and older",
+   "modality": "siRNA",
+   "target": "ANGPTL3 (angiopoietin-like protein 3)",
+   "mechanism": "Liver-targeted small interfering RNA that silences ANGPTL3, lowering LDL cholesterol through a pathway that does not depend on the LDL receptor.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 YOSEMITE completed enrollment at 70 patients on 27 Jul 2026 (target raised from 60); study completion is guided for mid-2027 (ClinicalTrials.gov primary completion 20 Aug 2027) with data in H2 2027 and filings to follow.",
+   "designations": "FDA Orphan Drug Designation for HoFH.",
+   "rights": "Arrowhead worldwide outside Greater China; Visirna (56% owned by Arrowhead) runs a 46-patient Phase 3 in China as VSA003.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "Wholly owned rare-disease drug (60 to 70% guide), sold by the existing Redemplo field force; 62% after modest launch costs. No licensor royalties disclosed.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate from an analog: Evkeeza, the approved ANGPTL3 antibody, sold $55M in the US in Q3 2026 (about $220M annualised, up 28%). Global HoFH prevalence of 1 in 250,000 to 360,000 implies about 1,000 to 1,300 US patients; about 500 to 700 treated worldwide at $400,000 to $450,000 net gives about $300M if quarterly subcutaneous dosing takes a large share from a monthly infusion. No published consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.2,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "ANGPTL3 patent group estimated to expire in 2038 per the 10-K; I assume about two years of patent term extension (estimate, unverified). Orphan exclusivity would run seven years from approval.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 58,
+   "posRationale": "Starts from the 50 to 58% Phase 3 base rate. ANGPTL3 inhibition is validated in HoFH by an approved antibody, LDL cholesterol is an accepted approval endpoint, and the open-label Phase 2 (n=18) showed 36% LDL lowering at the 200 mg Phase 3 dose with no discontinuations. A 2:1 placebo-controlled trial of 70 patients has ample power for an effect that size. Discount for a small open-label Phase 2 with a wide confidence interval (-58% to -14% at 200 mg) and for filing execution.",
+   "keyTrial": "YOSEMITE (NCT07037771): Phase 3, n=70, randomized 2:1, double-blind, placebo-controlled, zodasiran 200 mg subcutaneous every three months for four doses on top of maximally tolerated therapy; primary endpoint percent change in fasting LDL cholesterol at month 12.",
+   "efficacy": "Phase 2 GATEWAY (open-label, n=18, Lancet Diabetes Endocrinol): mean LDL cholesterol change at month 6 of -35.7% at 200 mg (95% CI -57.6 to -13.7) and -39.9% at 300 mg (-53.9 to -26.0); pooled -40.7% over a further 12 months; -55.8% in patients on PCSK9 inhibitors. Management cited about 41% in Jan 2026.",
+   "safety": "GATEWAY: adverse events in 67% of each dose group (nasopharyngitis, dizziness, upper respiratory infection); no discontinuations, no drug-related severe adverse events, no deaths. The extension was stopped early for business reasons.",
+   "evidenceGaps": "No placebo-controlled HoFH data yet; the Phase 2 had nine patients per dose. The adolescent study (NCT07473843, n=10) is listed to start Jan 2027.",
+   "nextCatalyst": "YOSEMITE topline, H2 2027",
+   "competition": "Evkeeza (evinacumab; Regeneron, Ultragenyx outside the US) is the approved ANGPTL3 antibody, given as a monthly intravenous infusion, with US sales of $55M in Q3 2026. Lomitapide is an older oral option with liver toxicity. Zodasiran offers quarterly subcutaneous dosing; its Phase 2 LDL lowering (about 36% to 40%, open label) has not been compared with evinacumab.",
+   "categoryName": "Homozygous familial hypercholesterolemia: ANGPTL3 inhibitors",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Evkeeza (evinacumab; Regeneron, Ultragenyx), Juxtapid (lomitapide; Chiesi), Repatha (evolocumab; Amgen), Praluent (alirocumab; Regeneron), Leqvio (inclisiran; Novartis), solbinsiran (Eli Lilly), zodasiran (Arrowhead)",
+   "risks": [
+    "Small market with an entrenched antibody competitor",
+    "Phase 2 was open-label with 18 patients",
+    "Launch timing depends on filing speed; using the priority review voucher would shorten review but forgo about $200M of sale proceeds"
+   ],
+   "sources": [
+    {
+     "name": "Arrowhead completes enrollment in Phase 3 YOSEMITE (press release)",
+     "date": "2026.07.27",
+     "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-completes-enrollment-in-global-phase-3-xbiib58fptcy.html"
+    },
+    {
+     "name": "PubMed abstracts incl. GATEWAY Phase 2 in HoFH (Lancet Diabetes Endocrinol, Feb 2026 issue)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=41422812,41190668,40576350,39668448,39794291"
+    },
+    {
+     "name": "ClinicalTrials.gov YOSEMITE record (last update 12 Aug 2026)",
+     "date": "2026.08.12",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07037771?fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,EnrollmentType,PrimaryCompletionDate,PrimaryCompletionDateType,CompletionDate,StartDate,LastUpdatePostDate,StatusVerifiedDate,PrimaryOutcomeMeasure,PrimaryOutcomeTimeFrame"
+    },
+    {
+     "name": "ClinicalTrials.gov zodasiran studies",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=zodasiran&pageSize=20&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,CompletionDate,StartDate,LeadSponsorName"
+    },
+    {
+     "name": "Regeneron Q3 2026 results (Evkeeza US sales)",
+     "date": "2026.10.30",
+     "url": "https://www.stocktitan.net/news/REGN/regeneron-reports-third-quarter-2026-financial-and-operating-bp0y0cpwqk56.html"
+    },
+    {
+     "name": "Arrowhead at JPM conference (Yahoo Finance)",
+     "date": "2026.01.12",
+     "url": "https://finance.yahoo.com/m/bcfd04b7-ce0a-3cb9-b3cf-d0b360b2cf65/arrowhead-pharmaceuticals.html"
+    }
+   ]
+  },
+  {
+   "id": "fazirsiran-aatd-liver-disease",
+   "drug": "fazirsiran",
+   "brand": "",
+   "codes": "TAK-999, ARO-AAT",
+   "indication": "Liver disease associated with alpha-1 antitrypsin deficiency (AATD)",
+   "modality": "siRNA",
+   "target": "SERPINA1 (mutant Z alpha-1 antitrypsin)",
+   "mechanism": "Liver-targeted small interfering RNA that reduces production of misfolded Z alpha-1 antitrypsin protein, which accumulates in and damages the liver.",
+   "stage": "Phase 3",
+   "stageDetail": "Takeda is running Phase 3 studies: REDWOOD in F2 to F3 fibrosis (NCT05677971, n=160, still listed as recruiting on 13 May 2026, primary completion estimated 17 Jan 2029) and a mild-fibrosis study (NCT06165341, n=50, primary completion Aug 2028).",
+   "designations": "unverified in this session",
+   "rights": "Takeda holds a worldwide license (Oct 2020). US: co-commercialized under a 50/50 profit share. Outside the US: Takeda commercializes and pays Arrowhead tiered royalties of 20% to 25%. Up to $527.5M of milestones remain.",
+   "econType": "mixed",
+   "netMarginPct": 29,
+   "econNote": "US about 65% of sales at half of a 65% rare-disease margin = 32.5%; ex-US about 35% of sales at a 22% average royalty. 0.65 x 32.5 + 0.35 x 22 = 28.8, rounded to 29.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate: about 5,000 treated patients worldwide with diagnosed AATD liver fibrosis at about $200,000 net. No consensus figure opened in this session.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "The 10-K estimates the AAT patent group expires in 2035 and 2038 before extensions; I assume about two years of patent term extension on the 2038 family (estimate, unverified). Orphan exclusivity, if granted, would run seven years from approval.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 527.5,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 50,
+   "posRationale": "Starts from the 50% Phase 3 base rate. The drug removes the causal protein (liver Z-AAT down 83% to 93% in Phase 2) and fibrosis regressed in 7 of 15 open-label patients, but the placebo-controlled Phase 2 showed only 7 of 14 versus 3 of 8 improving on histology, and the pivotal endpoint is a one-stage fibrosis improvement at week 106, an endpoint with a mixed record in liver disease.",
+   "keyTrial": "REDWOOD (NCT05677971): Phase 3, n=160 (estimated), randomized, placebo-controlled, fazirsiran in AATD liver disease with F2 or F3 fibrosis; primary endpoint at least one-stage fibrosis improvement on biopsy at week 106. Sponsor Takeda.",
+   "efficacy": "Open-label Phase 2 (n=16, N Engl J Med 2022): median liver Z-AAT down 83%; fibrosis regressed in 7 of 15 and progressed in 2 of 15. Placebo-controlled Phase 2 SEQUOIA (n=40, Gastroenterology 2024): serum Z-AAT down 61%, 83% and 94% versus placebo at week 16 by dose (P<0.0001); liver Z-AAT down 93% versus up 26% on placebo; fibrosis score improved in 7 of 14 versus 3 of 8 on placebo.",
+   "safety": "No adverse events led to discontinuation in either Phase 2 trial; four serious events in the open-label study all resolved; lung function stayed stable in SEQUOIA. No clinical hold found in the 10-K.",
+   "evidenceGaps": "Pivotal data are more than two years away. Phase 2 histology rested on 15 and 22 biopsied patients, and the placebo-controlled fibrosis difference was small. The company pipeline page lists a 31 Mar 2027 primary completion for REDWOOD, which conflicts with the registry.",
+   "nextCatalyst": "Phase 3 mild-fibrosis study primary completion Aug 2028 and REDWOOD Jan 2029, both outside the 18-month window",
+   "competition": "No approved therapy for AATD liver disease. Development-stage approaches include RNA and DNA editing for AATD (Wave Life Sciences, Beam Therapeutics) and other silencing or folding-corrector programs; fazirsiran is the most advanced.",
+   "categoryName": "Alpha-1 antitrypsin deficiency liver disease",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "fazirsiran (Takeda, Arrowhead), WVE-006 (Wave Life Sciences), BEAM-302 (Beam Therapeutics), belcesiran (Novo Nordisk), augmentation therapy for lung disease only (Prolastin-C; Grifols)",
+   "risks": [
+    "Histologic endpoint risk",
+    "Readout outside the tracker window",
+    "Takeda controls development and timing"
+   ],
+   "sources": [
+    {
+     "name": "PubMed abstracts: fazirsiran open-label Phase 2 (N Engl J Med 2022) and SEQUOIA (Gastroenterology, online 2 Jul 2024)",
+     "date": "2024.07.02",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=35748699,38964420,40851970,39751968,39225259"
+    },
+    {
+     "name": "ClinicalTrials.gov REDWOOD record (last update 13 May 2026)",
+     "date": "2026.05.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05677971?fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,EnrollmentType,PrimaryCompletionDate,PrimaryCompletionDateType,CompletionDate,StartDate,LastUpdatePostDate,StatusVerifiedDate,PrimaryOutcomeMeasure,PrimaryOutcomeTimeFrame"
+    },
+    {
+     "name": "ClinicalTrials.gov fazirsiran studies",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=fazirsiran&pageSize=20&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,CompletionDate,StartDate,LeadSponsorName"
+    },
+    {
+     "name": "Arrowhead 10-K fiscal 2026 (pipeline, patent expiry estimates)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/arwr-20260930.htm"
+    },
+    {
+     "name": "Arrowhead 10-K fiscal 2026, revenue recognition note (Takeda terms)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R9.htm"
+    }
+   ]
+  },
+  {
+   "id": "aro-inhbe-obesity",
+   "drug": "ARO-INHBE (with sister program ARO-ALK7)",
+   "brand": "",
+   "codes": "ARO-INHBE, ARO-ALK7",
+   "indication": "Obesity, with or without type 2 diabetes, and metabolic dysfunction-associated steatohepatitis (MASH)",
+   "modality": "siRNA",
+   "target": "INHBE (activin E) in liver; ALK7 (ACVR1C) in fat tissue",
+   "mechanism": "Small interfering RNAs that silence activin E in the liver or its receptor ALK7 in fat cells, releasing a brake on fat breakdown so that weight loss comes mainly from fat.",
+   "stage": "Phase 1",
+   "stageDetail": "ARO-INHBE Phase 1/2a in obesity is active, not recruiting (NCT06700538, n=190, primary completion Oct 2027); a 252-patient Phase 2 in MASH is registered but not yet recruiting (NCT07859813); ARO-ALK7 Phase 1/2a is recruiting (NCT06937203, n=150, primary completion Feb 2027).",
+   "designations": "None disclosed.",
+   "rights": "Wholly owned by Arrowhead; management said in Jan 2026 it is not looking to partner these programs.",
+   "econType": "owned",
+   "netMarginPct": 25,
+   "econNote": "Owned today. A primary-care obesity or MASH drug would carry a 40 to 55% margin if kept, but I assume a Phase 3 partner takes about half the economics given trial cost and Arrowhead's partnering record: about 25% effective share of worldwide sales.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "My estimate for an add-on to incretin therapy or a maintenance agent that improves fat loss: about 500,000 treated patients worldwide at about $4,000 net a year. Highly uncertain; no consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 7,
+   "loeYear": 2043,
+   "loeBasis": "The 10-K estimates INHBE and ALK7 patent groups expire in 2044 before extensions; set a year earlier as a conservative estimate.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 15,
+   "posRationale": "Starts from the 15% Phase 1 base rate for metabolic drugs. Human genetics support both targets and early data show target knockdown, liver and visceral fat loss, and roughly double the weight loss of tirzepatide alone at 16 weeks. No uplift taken: cohorts are small, monotherapy weight loss is modest, there is no placebo-controlled Phase 2 yet, and the regulatory and commercial bar in obesity is rising.",
+   "keyTrial": "AROINHBE-1001 (NCT06700538): Phase 1/2a, n=190 on the registry, single and multiple doses alone and with tirzepatide in adults with obesity with and without type 2 diabetes, placebo-controlled.",
+   "efficacy": "Interim data (Jan 2026): activin E down 85% after one 400 mg dose; visceral fat down 9.9% at week 16 and 15.6% at week 24 as monotherapy; with tirzepatide in obese diabetic patients, weight loss 9.4% versus 4.8% for tirzepatide alone at week 16, visceral fat down about 23% and liver fat down 76.7%. EASL (May 2026): placebo-adjusted liver fat down 44% as monotherapy (n=10, p<0.01). ARO-ALK7: 88% ALK7 knockdown and 14% placebo-adjusted visceral fat reduction at week 8.",
+   "safety": "Most adverse events mild; no adverse events led to study or drug discontinuation; injection-site reactions mild and self-limited (EASL release, May 2026). Detailed tables not reviewed.",
+   "evidenceGaps": "Small cohorts, short follow-up, no peer-reviewed publication opened. Durability, lean mass preservation and performance without an incretin remain open. No Phase 2 obesity design or start date disclosed.",
+   "nextCatalyst": "Further obesity data, estimated late 2026 to Jan 2027 (not repeated in the 12 Nov 2026 release)",
+   "competition": "Incretin injectables and orals from Eli Lilly and Novo Nordisk dominate obesity. Wave Life Sciences is developing an INHBE siRNA (WVE-007) with a similar fat-selective pitch. Arrowhead positions its drugs as add-ons or maintenance therapy with infrequent dosing.",
+   "categoryName": "Obesity: fat-selective siRNA (INHBE and ALK7)",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Zepbound (tirzepatide; Eli Lilly), Wegovy (semaglutide; Novo Nordisk), orforglipron (Eli Lilly), CagriSema (Novo Nordisk), MariTide (Amgen), WVE-007 (Wave Life Sciences), ARO-ALK7 (Arrowhead)",
+   "risks": [
+    "Early data from small cohorts",
+    "Phase 3 cost in obesity or MASH likely requires a partner",
+    "Competing INHBE programs and fast-moving incretin standards"
+   ],
+   "sources": [
+    {
+     "name": "Arrowhead presents ARO-INHBE data at EASL 2026 (press release)",
+     "date": "2026.05.27",
+     "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-presents-new-clinical-data-on-rn-ai-based-hhdjw0i8ik8s.html"
+    },
+    {
+     "name": "Arrowhead at JPM conference (Yahoo Finance)",
+     "date": "2026.01.12",
+     "url": "https://finance.yahoo.com/m/bcfd04b7-ce0a-3cb9-b3cf-d0b360b2cf65/arrowhead-pharmaceuticals.html"
+    },
+    {
+     "name": "ClinicalTrials.gov ARO-INHBE, ARO-ALK7 and ARO-MAPT studies",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=ARO-INHBE+OR+ARO-ALK7+OR+ARO-DIMER-PA+OR+ARO-MAPT&pageSize=20&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,CompletionDate,StartDate,LeadSponsorName"
+    },
+    {
+     "name": "Arrowhead predicts slow burn to $3B-$4B peak, highlights pipeline (Yahoo Finance)",
+     "date": "2026.09.16",
+     "url": "https://finance.yahoo.com/healthcare/articles/not-gangbusters-launch-arrowhead-predicts-174152964.html"
+    }
+   ]
+  },
+  {
+   "id": "aro-mapt-alzheimers-tauopathies",
+   "drug": "ARO-MAPT",
+   "brand": "",
+   "codes": "ARO-MAPT, ARO-MAPT-SC",
+   "indication": "Early Alzheimer's disease and primary tauopathies (frontotemporal dementia with MAPT mutations, progressive supranuclear palsy)",
+   "modality": "siRNA",
+   "target": "MAPT (tau)",
+   "mechanism": "Subcutaneously dosed small interfering RNA that crosses the blood-brain barrier and silences tau production in the central nervous system.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1/2a (NCT07221344, n=160 on the registry, primary completion Jun 2027) reported interim healthy-volunteer data on 14 Oct 2026; early Alzheimer's cohorts are enrolling and data updates are guided for 2027.",
+   "designations": "None disclosed.",
+   "rights": "Wholly owned by Arrowhead (Novartis holds a separate license to ARO-SNCA and other targets on the same delivery platform).",
+   "econType": "owned",
+   "netMarginPct": 20,
+   "econNote": "Owned today. Alzheimer's Phase 3 programs cost over $500M, so I assume an out-license after Phase 2 with about 20% effective economics (royalties plus milestones) on worldwide sales.",
+   "peakSalesUSDm": 3000,
+   "peakSalesBasis": "My estimate for a quarterly subcutaneous disease-modifying Alzheimer's drug with clinical benefit: about 150,000 treated patients worldwide at about $20,000 net. Highly uncertain; no consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 7,
+   "loeYear": 2044,
+   "loeBasis": "Unverified estimate based on 20-year patent terms for recent filings; the MAPT patent group is not listed in the 10-K text opened.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 6,
+   "posRationale": "Starts from the 6% Phase 1 base rate for neurology. Raised slightly for a clear pharmacodynamic result (73% mean tau reduction in spinal fluid after subcutaneous dosing, above the 50 to 60% bar management set) and for supportive open-label two-year data from Biogen and Ionis's intrathecal tau antisense drug. There are no patient data yet, and Alzheimer's efficacy trials have a poor record.",
+   "keyTrial": "AROMAPT-SC-1001 (NCT07221344): Phase 1/2a, placebo-controlled dose escalation, about 64 healthy volunteers and up to 48 early Alzheimer's patients planned, subcutaneous dosing.",
+   "efficacy": "Healthy volunteers, Day 105: mean cerebrospinal fluid total tau down 40% at 2.1 mg/kg, 69% at 6.4 mg/kg and 73% at 12.8 mg/kg (maximum 85%), 90 days after the last dose, supporting dosing every three months or less often.",
+   "safety": "Most adverse events mild; no serious events, deaths or discontinuations; no persistent anemia or neurobehavioral events. Most common: injection-site reactions, bruising, upper respiratory infection, back pain, headache.",
+   "evidenceGaps": "No patient data, no tau PET or clinical outcomes, and long-term safety of chronic tau lowering is unknown.",
+   "nextCatalyst": "Phase 1/2a data updates including patient cohorts, 2027",
+   "competition": "Biogen and Ionis's diranersen, an intrathecal tau antisense drug, reported a 38% slowing of decline at two years from an open-label extension of its Phase 2 CELIA study in Nov 2026 and is the mechanism leader. Approved amyloid antibodies Leqembi and Kisunla set the commercial benchmark. ARO-MAPT's edge is subcutaneous quarterly dosing.",
+   "categoryName": "Alzheimer's disease: tau-lowering therapies",
+   "categoryArea": "Neurology",
+   "categoryComparators": "diranersen (Biogen, Ionis), Leqembi (lecanemab; Eisai, Biogen), Kisunla (donanemab; Eli Lilly), etalanetug / E2814 (Eisai), mivelsiran (Alnylam, Regeneron), ARO-MAPT (Arrowhead)",
+   "risks": [
+    "Phase 1 asset with no patient efficacy data",
+    "High cost and failure rate of Alzheimer's efficacy trials",
+    "Intrathecal competitor is years ahead"
+   ],
+   "sources": [
+    {
+     "name": "Arrowhead announces ARO-MAPT interim Phase 1/2a data (press release)",
+     "date": "2026.10.14",
+     "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-announces-aro-mapt-interim-phase-1-2a-eeg8ojadhkz6.html"
+    },
+    {
+     "name": "ClinicalTrials.gov ARO-MAPT study listing",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=ARO-INHBE+OR+ARO-ALK7+OR+ARO-DIMER-PA+OR+ARO-MAPT&pageSize=20&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,CompletionDate,StartDate,LeadSponsorName"
+    },
+    {
+     "name": "Ionis news index (diranersen two-year data, 17 Nov 2026)",
+     "date": "2026.11.17",
+     "url": "https://www.stocktitan.net/news/IONS/"
+    }
+   ]
+  },
+  {
+   "id": "aro-dimer-pa-mixed-hyperlipidemia",
+   "drug": "ARO-DIMER-PA",
+   "brand": "",
+   "codes": "ARO-DIMER-PA",
+   "indication": "Atherosclerotic cardiovascular disease with mixed hyperlipidemia",
+   "modality": "siRNA",
+   "target": "PCSK9 and APOC3 (dual)",
+   "mechanism": "A single molecule carrying two small interfering RNAs that silences PCSK9 and APOC3 together, lowering LDL cholesterol and triglycerides.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1/2a (NCT07223658, up to 78 adults) started Jan 2026; interim single-dose data were reported 15 Sep 2026 and at the American Heart Association meeting on 7 Nov 2026; multiple-dose cohorts are ongoing and dose selection is open.",
+   "designations": "None disclosed.",
+   "rights": "Wholly owned by Arrowhead.",
+   "econType": "owned",
+   "netMarginPct": 20,
+   "econNote": "Owned today. A broad cardiovascular label needs an outcomes trial, so I assume an out-license with about 20% effective economics on worldwide sales.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "My estimate: a twice-yearly or quarterly injection for mixed hyperlipidemia taking a minority share of the injectable PCSK9 market (about 400,000 patients at about $5,000 net). Highly uncertain.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 7,
+   "loeYear": 2044,
+   "loeBasis": "The 10-K estimates the APOC3/PCSK9 dimer patent group expires in 2045 before extensions; set a year earlier as a conservative estimate.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 7,
+   "posBaseRatePct": 5,
+   "posRationale": "Starts from the 5% Phase 1 base rate for cardiovascular drugs. Both targets are clinically validated and single doses lowered both lipids, but injection-site erythema occurred in 20 of 21 treated subjects, immune-related events were flagged in post-results coverage, and approval for a broad population would need a long outcomes trial against entrenched PCSK9 drugs.",
+   "keyTrial": "ARO-DIMER-PA-1001 (NCT07223658): Phase 1/2a single and multiple ascending dose study in mixed hyperlipidemia; interim set of 21 treated and 10 placebo subjects (single doses of 25 to 400 mg).",
+   "efficacy": "Single dose, change from baseline across dose levels: LDL cholesterol down 26 to 65% (mean), triglycerides down 56 to 78% (median), ApoB down 32 to 66%, PCSK9 down 50 to 89%, APOC3 down 43 to 95%. Mean maximal reductions in the Sep 2026 release: LDL cholesterol 54%, triglycerides 73%.",
+   "safety": "Injection-site erythema in 20 of 21 treated subjects and none on placebo; one Grade 3 syncope at 400 mg; hyperglycemia in 3; one aminotransferase elevation at 200 mg; no serious adverse events or deaths. Post-results coverage cited immune-related adverse events and unresolved dose selection.",
+   "evidenceGaps": "No multiple-dose or placebo-adjusted data; tolerability at the effective dose is unresolved; no outcomes plan disclosed.",
+   "nextCatalyst": "Multiple-dose data at a medical congress, estimated 2027",
+   "competition": "Injectable PCSK9 drugs Repatha, Praluent and Leqvio, and Merck's oral enlicitide, cover LDL lowering; APOC3 silencers including Arrowhead's own plozasiran cover triglycerides. The dimer's case is one injection for both, but its LDL lowering is similar to existing PCSK9 drugs.",
+   "categoryName": "Mixed hyperlipidemia: PCSK9-based combination lipid lowering",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Repatha (evolocumab; Amgen), Praluent (alirocumab; Regeneron), Leqvio (inclisiran; Novartis), enlicitide (Merck), Tryngolza (olezarsen; Ionis), Redemplo (plozasiran; Arrowhead)",
+   "risks": [
+    "Injection-site and immune-related reactions",
+    "Needs a cardiovascular outcomes trial and a partner",
+    "Shares fell more than 10% on the first data"
+   ],
+   "sources": [
+    {
+     "name": "Arrowhead announces ARO-DIMER-PA interim topline data (press release)",
+     "date": "2026.09.15",
+     "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-announces-interim-topline-clinical-data-d3dugxekf0wv.html"
+    },
+    {
+     "name": "Arrowhead AHA 2026 press release with ARO-DIMER-PA detail",
+     "date": "2026.11.07",
+     "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-presents-plozasiran-data-highlighting-c5d134mvr527.html"
+    },
+    {
+     "name": "ARWR falls after ARO-DIMER-PA interim data (Yahoo Finance)",
+     "date": "2026.09.15",
+     "url": "https://finance.yahoo.com/healthcare/articles/arwr-stock-track-worst-day-190342085.html"
+    },
+    {
+     "name": "Earnings Whispers on fiscal Q4 2026 results (Finviz)",
+     "date": "2026.11.12",
+     "url": "https://finviz.com/news/422354/arrowheads-deep-fourth-quarter-miss-collides-with-an-accelerated-shtg-timeline-and-inflecting-redemplo-demand"
+    }
+   ]
+  },
+  {
+   "id": "sarepta-muscle-sirna-dm1-fshd",
+   "drug": "SRP-1003 and SRP-1001",
+   "brand": "",
+   "codes": "SRP-1003 (ARO-DM1), SRP-1001 (ARO-DUX4)",
+   "indication": "Myotonic dystrophy type 1 (DM1) and facioscapulohumeral muscular dystrophy type 1 (FSHD1)",
+   "modality": "siRNA",
+   "target": "DMPK (SRP-1003); DUX4 (SRP-1001)",
+   "mechanism": "Muscle-targeted small interfering RNAs, given intravenously, that silence the toxic DMPK transcript in DM1 or the DUX4 gene in FSHD.",
+   "stage": "Phase 2",
+   "stageDetail": "Both are in Phase 1/2 studies run by Sarepta (SRP-1003: NCT06138743, n=78; SRP-1001: NCT06131983, n=60). Proof-of-concept data came in Mar 2026, multiple-dose data are guided for Q4 2026, and Sarepta said on 5 Nov 2026 it is preparing both for Phase 3, including clinical supply manufacturing.",
+   "designations": "unverified in this session",
+   "rights": "Sarepta holds exclusive worldwide rights under the Nov 2024 agreement and funds development; Arrowhead receives regulatory milestones of $110M to $180M and sales milestones of $500M to $700M per program, plus tiered royalties up to the low double digits. Sarepta may terminate on 30 days' notice before approval.",
+   "econType": "royalty",
+   "netMarginPct": 9,
+   "econNote": "Royalty only: tiers run up to the low double digits, so I assume a 9% average on worldwide sales. Sarepta bears all costs.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate for the two programs combined: about $1.0B in DM1 and $0.5B in FSHD as one of several RNA-targeted entrants in each disease. No consensus figure opened.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "The 10-K estimates the DUX4 patent group expires in 2041 and the DM1 group in 2043 before extensions; 2042 is the midpoint.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 1490,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 18,
+   "posBaseRatePct": 15,
+   "posRationale": "Starts from the 15% Phase 2 base rate. Both drugs showed target engagement in muscle, and one analyst called the DUX4 knockdown impressive, which supports a modest uplift for a rare genetic disease. DM1 data were described as very limited, one cardiac event occurred in each study, competitors are ahead, and Sarepta controls pace and funding.",
+   "keyTrial": "Sarepta Phase 1/2 single and multiple ascending dose studies: SRP-1003 in DM1 (NCT06138743, n=78, primary completion 31 Dec 2026) and SRP-1001 in FSHD1 (NCT06131983, n=60, primary completion 31 Dec 2028).",
+   "efficacy": "Mar 2026 Phase 1/2 data: high muscle drug concentrations and target gene suppression for both; SRP-1001 suppressed DUX4-regulated genes after a single dose more than competing programs per one analyst. Numeric results not opened.",
+   "safety": "No severe side effects reported; one cardiac event in each study, both described as apparently unrelated to treatment.",
+   "evidenceGaps": "No functional outcome data; numeric knockdown not reviewed here; registrational design not disclosed. The $1,490M milestone figure is the midpoint of the disclosed per-program ranges, and most of it is sales milestones that need high sales.",
+   "nextCatalyst": "Multiple-dose data for both programs, Q4 2026 (by end of 2026)",
+   "competition": "In DM1, antibody-oligonucleotide conjugates from Avidity and Dyne and a peptide conjugate from PepGen are ahead in development; PepGen shares rose 132% on rare-disease data on 10 Nov 2026 per a Barron's headline. In FSHD, Avidity's delpacibart braxlosiran leads. Sarepta's drugs are later; comparative knockdown figures were not opened.",
+   "categoryName": "Myotonic dystrophy type 1 and FSHD: RNA-targeted therapies",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "delpacibart etedesiran (Avidity, Novartis), DYNE-101 (Dyne Therapeutics), PGN-EDODM1 (PepGen), delpacibart braxlosiran (Avidity, Novartis), SRP-1003 and SRP-1001 (Sarepta, Arrowhead)",
+   "risks": [
+    "Partner-controlled; Sarepta already exercised a step-in right on some programs and can terminate on 30 days' notice",
+    "Later to market than conjugate competitors",
+    "Cardiac safety will stay under scrutiny"
+   ],
+   "sources": [
+    {
+     "name": "Sarepta Q3 2026 results (multiple-dose data in Q4 2026, Phase 3 preparation)",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/SRPT/sarepta-therapeutics-announces-third-quarter-2026-financial-results-3sehontfe4lj.html"
+    },
+    {
+     "name": "Arrowhead 10-K fiscal 2026, revenue recognition note (Sarepta terms)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R9.htm"
+    },
+    {
+     "name": "Sarepta sees early success with RNAi drugs from Arrowhead (BioPharma Dive via Yahoo Finance)",
+     "date": "2026.03.25",
+     "url": "https://finance.yahoo.com/m/38c72114-2901-32d1-b4b1-4953eea45ec4/sarepta-sees-early-success.html"
+    },
+    {
+     "name": "ClinicalTrials.gov SRP-1001 and SRP-1003 studies",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=SRP-1001+OR+SRP-1003+OR+ARO-DM1+OR+ARO-DUX4&pageSize=20&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,CompletionDate,StartDate,LeadSponsorName"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Arrowhead Form 10-K for fiscal year ended 30 Sep 2026 (latest periodic report; next is a 10-QT for Oct to Dec 2026)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/arwr-20260930.htm"
+  },
+  {
+   "name": "Arrowhead fiscal 2026 year-end results press release",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-494prhwqjnhq.html"
+  },
+  {
+   "name": "10-K note: financing agreement and convertible notes",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R22.htm"
+  },
+  {
+   "name": "10-K note: subsequent events (refinancing terms, fiscal year change)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R26.htm"
+  },
+  {
+   "name": "10-K note: stockholders' equity (pre-funded warrants, ATM)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R13.htm"
+  },
+  {
+   "name": "10-K note: net loss per share (options, RSUs, convertible shares)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R24.htm"
+  },
+  {
+   "name": "10-K note: liability related to sale of future royalties",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R21.htm"
+  },
+  {
+   "name": "10-K: consolidated statements of cash flows",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R7.htm"
+  },
+  {
+   "name": "Arrowhead refinances credit facility (press release)",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-refinances-existing-credit-facility-ot7u2g9iyek0.html"
+  },
+  {
+   "name": "Arrowhead inducement grants (196,885 RSUs approved 22 Oct 2026)",
+   "date": "2026.11.17",
+   "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-reports-inducement-grants-under-nasdaq-od655mkahrgv.html"
+  },
+  {
+   "name": "Arrowhead acquires FDA priority review voucher (press release)",
+   "date": "2026.08.04",
+   "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-acquires-fda-priority-review-zhbxgy654kgz.html"
+  },
+  {
+   "name": "Form 10-Q for quarter ended 30 Jun 2026, income statement",
+   "date": "2026.08.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000057/R4.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Arrowhead (all forms)",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879407&type=&dateb=&owner=exclude&count=40"
+  },
+  {
+   "name": "Ionis: pelacarsen Lp(a)HORIZON Phase 3 missed its primary endpoint",
+   "date": "2026.09.04",
+   "url": "https://www.stocktitan.net/news/IONS/ionis-partner-novartis-announces-lp-a-horizon-phase-3-topline-so5sesex65z1.html"
+  },
+  {
+   "name": "Cantor Fitzgerald biotech picks (Yahoo Finance): $87 valuation, price implies $1.5B to $2B Redemplo peak",
+   "date": "2026.11.25",
+   "url": "https://finance.yahoo.com/healthcare/articles/cantor-fitzgerald-names-black-friday-181641138.html"
+  },
+  {
+   "name": "Arrowhead investor conference schedule (Citi and Piper Sandler, 2 Dec 2026)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-to-participate-in-upcoming-investor-xwdg7pja4i9f.html"
+  },
+  {
+   "name": "Arrowhead pipeline page (company website; trial dates appear stale)",
+   "date": "2026.11.25",
+   "url": "https://arrowheadpharma.com/pipeline/"
+  },
+  {
+   "name": "stockanalysis.com ARWR analyst forecast",
+   "date": "2026.11.24",
+   "url": "https://stockanalysis.com/stocks/arwr/forecast/"
+  },
+  {
+   "name": "stockanalysis.com ARWR statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/arwr/statistics/"
+  },
+  {
+   "name": "Finviz ARWR quote and news index",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=ARWR"
+  },
+  {
+   "name": "StockTitan ARWR press-release index",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/ARWR/"
+  }
+ ],
+ "researchNotes": "Access limits: ir.arrowheadpharma.com returned HTTP 403, so press releases were read on StockTitan and the latest corporate presentation was not opened. No fiscal Q4 call transcript was opened. The 10-K was read in part (cover, business, patents, start of MD&A) plus XBRL note pages for debt, equity, revenue, royalties, contingencies and cash flow.\n\nUnverified or derived items: (1) FDA goal date. The company has not disclosed one. Chardan and Earnings Whispers date the sNDA submission to 2 Nov 2026; a six-month clock gives about 2 May 2027, and the STAR pilot targets action at least a month earlier. (2) Cash runway: no management statement found. (3) Quarterly figures are derived: fiscal Q4 opex $474.4M (full year $1,158.0M less nine months $683.6M), $259.4M excluding the $215M voucher; fiscal Q4 Redemplo sales about $3M, annualised to $12M. (4) Zodasiran NDA timing is my estimate; the company says only that filings follow study completion in mid-2027. (5) Tryngolza's list price was not found; one article says it is below Redemplo's, and Ionis disclosed a net price cut effective 1 Apr 2026. (6) Fazirsiran and Sarepta program designations, Sarepta numeric knockdown data and option exercise prices were not opened. (7) Patent term extensions are not verified for any line. The Orange Book lists Redemplo patents to 10 Sep 2038 and orphan exclusivity to 18 Nov 2032, with no new chemical entity exclusivity shown; an extension could add up to about 1.2 years for plozasiran and is not assumed. For zodasiran and fazirsiran I assume two years on the 2038 patent estimates. (8) Peak sales for all lines are my estimates; no consensus peak figures were accessible. stockanalysis.com shows consensus fiscal 2027 revenue of $310.7M (range $122M to $820M). (9) The status of Novartis's acquisition of Avidity was not re-checked.\n\nConflicts: (a) Fazirsiran timing. The company pipeline page lists REDWOOD primary completion on 31 Mar 2027 and OCEAN(a)-Outcomes ending 16 Dec 2026; ClinicalTrials.gov, updated 13 May 2026 and 27 Oct 2026, shows 17 Jan 2029 (REDWOOD still recruiting) and 31 Mar 2028. I use the registry because the company page carries other stale dates. If the company page were right, a fazirsiran Phase 3 readout would fall inside the catalyst window. (b) Redemplo list price was reported as $60,000 in Jan 2026 and $45,000 in Aug and Nov 2026; I use the later figure. (c) The voucher is described as bought in August 2026 (company release of 7 Oct) and September 2026 (10-K); it is one voucher, expensed at $215M and still held. (d) Finviz shows 14 analysts and a $105.92 target versus stockanalysis.com's 15 analysts and $105.86; I use stockanalysis.com. (e) Zodasiran Phase 2: management cited about 41% LDL lowering; the published GATEWAY primary result at the 200 mg Phase 3 dose is 35.7%.\n\nTreatment choices: the $400.4M Royalty Pharma liability is excluded from debt because there is no obligation to repay and olpasiran royalties are not valued. Olpasiran milestone value in other assets was cut after pelacarsen, the rival Lp(a) drug, missed its outcomes trial on 4 Sep 2026. Sanofi's $255M of China milestones are entered at Arrowhead's 56% share of Visirna ($144M). Zodasiran launch assumes a standard review because the voucher is valued as sold in other assets. Early mass-market programs (ARO-INHBE, ARO-MAPT, ARO-DIMER-PA) are modeled as partnered after Phase 2 despite the CEO's Jan 2026 comment that obesity is not for partnering.\n\nPrograms left out of asset lines: olpasiran (Amgen; royalties sold to Royalty Pharma), GSK-4532990 (Phase 2b; Arrowhead keeps mid-teens to 20% royalties), daplusiran/tomligisiran (GSK, hepatitis B Phase 2), ARO-PNPLA3 (Madrigal; $25M upfront, up to $975M milestones, high-single-digit to mid-teen royalties), ARO-SNCA (Novartis, preclinical), ARO-RAGE (Phase 2), ARO-C3 and ARO-CFB (Phase 1/2a complete), Sarepta's SRP-1002, SRP-1004, SRP-1005 and preclinical programs, plozasiran in Greater China (Sanofi) and Visirna's China zodasiran study. Undated possible events not in the catalyst list: sale of the priority review voucher, GSK-4532990 Phase 3 start ($100M milestone), Sarepta Phase 3 starts, ex-US sHTG filings, and the Ionis patent trial on 11 Jul 2028 (outside the window).\n\nModel check: the draft read-out gave $41.24 per diluted share against $49.59 (17% below). My changes roughly offset: fazirsiran rises on the longer exclusivity, zodasiran and ARO-MAPT fall slightly, other assets fall $15M and diluted shares rise 0.1M, leaving about $41 to $42 per share. The remaining gap reflects a $2.5B sHTG peak against management's $3B to $4B and no value for the platform beyond named programs. The model ignores unallocated R&D and overhead, which cuts the other way. I did not adjust inputs to close the gap.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "plozasiran (Redemplo), APOC3 siRNA, approved for FCS and filed for severe hypertriglyceridemia",
+  "reason": "Plozasiran is approved for FCS and filed for sHTG (FDA decision expected Q2 2027) on two placebo-controlled Phase 3 trials that met every endpoint (median triglycerides down 79% and 81%, pancreatitis rate ratio 0.22 on only 18 events), in a market of about 3.5M US patients with an estimated $2.5B peak, about 52% of sales kept as a wholly owned drug, and patents to Sep 2038 with no extension assumed. The weakness is a single product that is second to market behind Ionis's Tryngolza (Q3 2026 sales $9M, 2026 guidance cut to about $50M) and a thin second leg: zodasiran is a Phase 3 HoFH drug with an estimated $300M peak and open-label Phase 2 proof, and the other programs are Phase 1 or partner-controlled.",
+  "exclusivityThrough": "2038",
+  "threats": [
+   "Ionis's Tryngolza has a head start of about ten months, is dosed monthly rather than quarterly, and is reported to be priced below Redemplo's $45,000 list price; payers may also restrict sHTG coverage to triglycerides of 880 mg/dL or more or to prior pancreatitis, so the category may build as slowly as it has for Tryngolza.",
+   "Ionis's patent infringement suit over plozasiran goes to trial on 11 Jul 2028 and could add a royalty; sHTG has no orphan protection (FCS orphan exclusivity ends Nov 2032), so exclusivity to Sep 2038 rests on patents alone.",
+   "Worsening glycemic control (14.3% versus 8.7% on placebo) in a largely diabetic population could bring label language or prescriber caution, and with $1.18B of cash against $1.1B of debt, about $943M of fiscal 2026 operating expenses excluding the voucher and falling partner revenue, a slow single-drug launch could force dilutive raises."
+  ],
+  "checked": true
+ }
+}

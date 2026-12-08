@@ -1,0 +1,616 @@
+{
+ "id": "heart-failure",
+ "name": "Heart failure: myosin modulators and newer add-on therapy",
+ "area": "Cardiovascular",
+ "definition": "Chronic heart failure (HF), in which the heart cannot pump or fill well enough to meet the body's needs. The class covers HF with reduced ejection fraction (HFrEF, LVEF 40% or below, with the omecamtiv target being below 30%) and HF with mildly reduced or preserved ejection fraction (HFmrEF/HFpEF, LVEF above 40%).",
+ "epidemiology": "About 6.7 million US adults aged 20 and older have HF, and HF was mentioned on 452,573 US death certificates in 2023 (CDC). Worldwide estimates run to about 40 million people (2015 figure). Roughly half of patients have preserved ejection fraction (unverified, from memory); EU and Japan diagnosed and treated counts were not confirmed in this session.",
+ "standardOfCare": "HFrEF patients receive four drug classes: an angiotensin receptor-neprilysin inhibitor (sacubitril/valsartan, now generic in the US) or ACE inhibitor/ARB, a beta-blocker, a mineralocorticoid receptor antagonist (spironolactone, eplerenone) and an SGLT2 inhibitor (dapagliflozin, empagliflozin). Vericiguat, ivabradine and digoxin are add-ons after worsening events. In HFmrEF/HFpEF, SGLT2 inhibitors are the base therapy, finerenone is approved in the US since 2025 for LVEF of 40% or higher, and incretins (tirzepatide, semaglutide) are used for patients with obesity and symptom burden.",
+ "standardOfCareShort": "SGLT2 inhibitors, Entresto, MRAs, finerenone, vericiguat",
+ "marketSize": "The four largest HF-labelled brands made about $27bn in 2025 across all their indications (HF, diabetes, kidney disease; HF-only sales are not disclosed): Jardiance EUR 8.8bn (about $9.9bn at 1.13 USD/EUR), Farxiga $8.4bn, Entresto $7.7bn, Kerendia EUR 829m ($936m). Entresto and Farxiga now face US generics, so class revenue shifts toward Jardiance, Kerendia and obesity drugs.",
+ "unmetNeed": "Patients with very low ejection fraction, low blood pressure or kidney disease often cannot take full doses of standard therapy, and no drug has shown a mortality benefit on top of four-drug therapy since the SGLT2 inhibitors. In HFpEF, benefit is limited to roughly 15 to 20% relative risk reduction and no drug targets the hypercontractile subset directly.",
+ "drugs": [
+  {
+   "drug": "omecamtiv mecarbil",
+   "brand": "",
+   "company": "Cytokinetics",
+   "ticker": "CYTK",
+   "tracked": true,
+   "trackedTicker": "CYTK",
+   "mechanism": "Selective cardiac myosin activator; increases force-producing cross-bridges and lengthens systolic ejection time",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "FDA complete response letter Feb 2023 (GALACTIC-HF not persuasive enough). Confirmatory COMET-HF is recruiting; interim analysis at about 570 events estimated H2 2027 (not guided); final readout likely after May 2028 per company records.",
+   "dosing": "Oral tablet twice daily, 25, 37.5 or 50 mg, titrated by plasma concentration",
+   "keyTrial": "COMET-HF (NCT06736574): n about 1,800, LVEF below 30% (below 25% with atrial fibrillation), placebo-controlled on top of standard therapy; GALACTIC-HF (n=8,256, LVEF 35% or below) was the prior pivotal trial",
+   "efficacy": "GALACTIC-HF: primary composite of HF event or cardiovascular death 37.0% vs 39.1% (HR 0.92, 95% CI 0.86-0.99); cardiovascular death 19.6% vs 19.4% (HR 1.01). Benefit was larger at lower ejection fraction (post hoc); COMET-HF has no data yet.",
+   "safety": "GALACTIC-HF: cardiac ischaemic and ventricular arrhythmia events similar to placebo; troponin I about 4 ng/L higher at week 24. Plasma-level-guided dosing means blood tests during titration; no boxed warning (not approved).",
+   "differentiation": "Only myosin activator in HFrEF, aimed at very low ejection fraction patients who cannot tolerate full doses of standard drugs.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06736574"
+  },
+  {
+   "drug": "ulacamten",
+   "brand": "",
+   "company": "Cytokinetics",
+   "ticker": "CYTK",
+   "tracked": true,
+   "trackedTicker": "CYTK",
+   "mechanism": "Cardiac myosin inhibitor (binding mode differs from aficamten) to reduce hypercontractility and improve relaxation",
+   "modality": "Small molecule",
+   "status": "Phase 2",
+   "statusDetail": "AMBER-HFpEF recruiting; Cohort 1 enrolment guided to complete Q4 2026; first cohort data estimated 2027 (not guided). ClinicalTrials.gov still lists primary completion as Sep 2026, which looks stale.",
+   "dosing": "Oral, once daily in the trial (150 to 600 mg across three dose cohorts), echocardiography-guided",
+   "keyTrial": "AMBER-HFpEF (NCT06793371): Phase 2, n about 60, LVEF 60% or higher, three sequential dose cohorts vs matching placebo, 12 weeks",
+   "efficacy": "No patient efficacy data. Secondary endpoints are change in NT-proBNP (a heart strain blood marker) and ejection fraction at weeks 6 and 12.",
+   "safety": "No patient data disclosed. Primary endpoints are early discontinuation, LVEF below 40% and adverse events; the class risk is excess ejection fraction reduction and HF.",
+   "differentiation": "Targets the hypercontractile HFpEF subset, which no approved drug addresses directly.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06793371"
+  },
+  {
+   "drug": "sacubitril/valsartan",
+   "brand": "Entresto",
+   "company": "Novartis",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Angiotensin receptor-neprilysin inhibitor",
+   "modality": "Small molecule combination",
+   "status": "Approved",
+   "statusDetail": "FDA approved July 2015 for HFrEF; US generics launched in 2025 (about 40 generic labels on DailyMed); Novartis Q4 2025 sales fell 45% at constant currency.",
+   "dosing": "Oral tablet twice daily (24/26 mg up to 97/103 mg)",
+   "keyTrial": "PARADIGM-HF: n=8,442, LVEF 40% or below, vs enalapril; PARAGON-HF: n=4,822, LVEF 45% or higher, vs valsartan",
+   "efficacy": "PARADIGM-HF: cardiovascular death or HF hospitalisation 21.8% vs 26.5% (HR 0.80); cardiovascular death HR 0.80; all-cause death HR 0.84. PARAGON-HF missed (rate ratio 0.87, 95% CI 0.75-1.01).",
+   "safety": "Hypotension, angioedema and hyperkalaemia; the abstract reports more hypotension and angioedema than enalapril. Symptomatic hypotension about 14% vs 9% and discontinuation for adverse events 10.7% vs 12.3% (from memory, unverified); boxed warning for fetal toxicity.",
+   "differentiation": "Only HFrEF drug with a mortality benefit over an active ACE inhibitor comparator; now cheap as a generic.",
+   "annualSalesUSDm": 7748,
+   "salesYear": "2025 (all indications)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f"
+  },
+  {
+   "drug": "dapagliflozin",
+   "brand": "Farxiga",
+   "company": "AstraZeneca",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Sodium-glucose cotransporter 2 (SGLT2) inhibitor",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA approved for HFrEF May 2020; label now covers HF across ejection fractions (June 2026 revision). Generic dapagliflozin is on DailyMed (43 labels); AstraZeneca guided US exclusivity loss around April 2026.",
+   "dosing": "10 mg oral tablet once daily",
+   "keyTrial": "DAPA-HF: n=4,744, HFrEF; DELIVER: n=6,263, LVEF above 40%; both vs placebo",
+   "efficacy": "DAPA-HF: worsening HF or cardiovascular death 16.3% vs 21.2% (HR 0.74, 95% CI 0.65-0.85). DELIVER: 16.4% vs 19.5% (HR 0.82, 95% CI 0.73-0.92).",
+   "safety": "Adverse event incidence similar to placebo in HF trials; genital mycotic infections about 5% vs 1% in diabetes pools and volume depletion; no boxed warning.",
+   "differentiation": "One pill for HFrEF and HFpEF with no titration, no potassium monitoring and now low-cost generics.",
+   "annualSalesUSDm": 8401,
+   "salesYear": "2025 (all indications, secondary source)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72ad22ae-efe6-4cd6-a302-98aaee423d69"
+  },
+  {
+   "drug": "empagliflozin",
+   "brand": "Jardiance",
+   "company": "Boehringer Ingelheim / Eli Lilly",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "SGLT2 inhibitor",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA label covers HF in adults (approved for HFrEF 2021, extended to preserved EF in 2022, from memory). US compound patent runs to 2029; Medicare negotiated price effective 2026.",
+   "dosing": "10 mg oral tablet once daily",
+   "keyTrial": "EMPEROR-Reduced: n=3,730, LVEF 40% or below; EMPEROR-Preserved: n=5,988, LVEF above 40%; both vs placebo",
+   "efficacy": "EMPEROR-Reduced: cardiovascular death or HF hospitalisation 19.4% vs 24.7% (HR 0.75, 95% CI 0.65-0.86). EMPEROR-Preserved: 13.8% vs 17.1% (HR 0.79, 95% CI 0.69-0.90).",
+   "safety": "Genital and urinary tract infections and hypotension more frequent than placebo; genital mycotic infections 4.1% vs 0.9% in diabetes pools; no boxed warning.",
+   "differentiation": "Largest SGLT2 brand (about 51% of the SGLT2 market in Q4 2025) with positive results at both ends of the ejection fraction range and no generic until 2029.",
+   "annualSalesUSDm": 9900,
+   "salesYear": "2025 (EUR 8.8bn converted at about 1.13; all indications)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565"
+  },
+  {
+   "drug": "vericiguat",
+   "brand": "Verquvo",
+   "company": "Merck / Bayer",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Soluble guanylate cyclase stimulator",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA approved January 2021 for HFrEF (LVEF below 45%) after an HF hospitalisation or outpatient IV diuretics; VICTOR (Sept 2025) missed its primary endpoint in a lower-risk population.",
+   "dosing": "Oral tablet once daily with food, 2.5 or 5 mg up-titrated to 10 mg",
+   "keyTrial": "VICTORIA: n=5,050 after worsening event; VICTOR: n=6,105 stable ambulatory HFrEF, both vs placebo",
+   "efficacy": "VICTORIA: cardiovascular death or HF hospitalisation HR 0.90 (95% CI 0.82-0.98). VICTOR: 18.0% vs 19.1% (HR 0.93, 95% CI 0.83-1.04, p=0.22); cardiovascular death 9.6% vs 11.3% (HR 0.83, nominal).",
+   "safety": "Symptomatic hypotension 9.1% vs 7.9% and syncope 4.0% vs 3.5% in VICTORIA (11.3% vs 9.2% hypotension in VICTOR); anemia 10% vs 7%. Boxed warning for embryo-fetal toxicity.",
+   "differentiation": "Fourth-line add-on proven in the highest-risk, recently worsened patients, but with the smallest effect among current options.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not confirmed (not found in Merck 10-K excerpts)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=17056d73-1b1b-4bf2-9c07-b7a9367f0d6d"
+  },
+  {
+   "drug": "finerenone",
+   "brand": "Kerendia",
+   "company": "Bayer",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Non-steroidal mineralocorticoid receptor antagonist",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA approved for HF with LVEF of 40% or higher in 2025 (exact date not confirmed); FINALITY-HF (HFrEF intolerant of steroidal MRAs, n=2,600) and a hospitalised-HF trial (n=5,200) are ongoing.",
+   "dosing": "Oral tablet once daily, 20 or 40 mg by kidney function; potassium and eGFR check at 4 weeks",
+   "keyTrial": "FINEARTS-HF: n=6,001, LVEF 40% or higher, vs placebo, median follow-up 32 months",
+   "efficacy": "Total worsening HF events plus cardiovascular death: 1,083 vs 1,283 events (rate ratio 0.84, 95% CI 0.74-0.95); total HF events rate ratio 0.82; cardiovascular death HR 0.93 (not significant).",
+   "safety": "Hyperkalaemia (14.0% vs 6.9% in pooled kidney trials per label); renal adverse reactions 18% vs 12%; dose changes 9% vs 4%. No boxed warning.",
+   "differentiation": "First outcome-positive MRA in HFmrEF/HFpEF, adding to an SGLT2 inhibitor.",
+   "annualSalesUSDm": 936,
+   "salesYear": "2025 (EUR 829m, all indications)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc726765-5d5a-4d6e-b037-b847bda9fb7c"
+  },
+  {
+   "drug": "tirzepatide",
+   "brand": "Zepbound / Mounjaro",
+   "company": "Eli Lilly",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Dual GIP and GLP-1 receptor agonist",
+   "modality": "Peptide, subcutaneous",
+   "status": "Phase 3",
+   "statusDetail": "SUMMIT published Jan 2025. Lilly's 2025 10-K lists HFpEF as approved in the EU only; the November 2026 US Zepbound label has no HF indication.",
+   "dosing": "Subcutaneous injection once weekly",
+   "keyTrial": "SUMMIT: n=731, HFpEF with obesity (BMI 30 or more), vs placebo, 52 weeks",
+   "efficacy": "Cardiovascular death or worsening HF event HR 0.62 (95% CI 0.41-0.95); KCCQ-CSS (patient symptom score) +6.9 points vs placebo (95% CI 3.3-10.6).",
+   "safety": "Discontinuation of trial drug 6.3% vs 1.4%, mainly gastrointestinal adverse events; weight-loss class warnings (pancreatitis, gallbladder disease).",
+   "differentiation": "Largest HFpEF effect on events so far (HR 0.62) but only in obese patients and from a small trial.",
+   "annualSalesUSDm": 36507,
+   "salesYear": "2025 (Mounjaro $22,965m plus Zepbound $13,542m; not HF-specific)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+  },
+  {
+   "drug": "semaglutide",
+   "brand": "Wegovy / Ozempic",
+   "company": "Novo Nordisk",
+   "ticker": "NVO",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "GLP-1 receptor agonist",
+   "modality": "Peptide, subcutaneous",
+   "status": "Phase 3",
+   "statusDetail": "STEP-HFpEF completed in 2023; the June 2026 Wegovy label lists no HF indication (cardiovascular risk reduction, weight, MASH only).",
+   "dosing": "Subcutaneous injection once weekly (2.4 mg)",
+   "keyTrial": "STEP-HFpEF: n=529, HFpEF with obesity, vs placebo, 52 weeks",
+   "efficacy": "KCCQ-CSS +16.6 vs +8.7 points (difference 7.8, 95% CI 4.8-10.9); body weight -13.3% vs -2.6%.",
+   "safety": "Serious adverse events 13.3% vs 26.7%; gastrointestinal adverse events are the main tolerability issue (rates not confirmed).",
+   "differentiation": "Symptom and weight benefit in obese HFpEF, with no outcome data in HF specifically.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not confirmed (not HF-specific)",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/37622681/"
+  },
+  {
+   "drug": "BMS-986435 (MYK-224)",
+   "brand": "",
+   "company": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Cardiac myosin inhibitor",
+   "modality": "Small molecule",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2a in HFpEF fully enrolled (227 patients); primary completion estimated 14 Dec 2026.",
+   "dosing": "Oral; doses and frequency not disclosed on the registry",
+   "keyTrial": "NCT06122779: Phase 2a, n=227, stable symptomatic HFpEF, aged 40 to 85, placebo-controlled, safety and tolerability",
+   "efficacy": "No efficacy data disclosed; primary endpoints are adverse events.",
+   "safety": "No data disclosed. An earlier obstructive hypertrophic cardiomyopathy trial (n=18) was terminated in 2024.",
+   "differentiation": "Same hypercontractility approach as ulacamten from a large-cap sponsor, with a larger and earlier Phase 2.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06122779"
+  },
+  {
+   "drug": "vicadrostat + empagliflozin",
+   "brand": "",
+   "company": "Boehringer Ingelheim",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Aldosterone synthase inhibitor plus SGLT2 inhibitor",
+   "modality": "Small molecule combination",
+   "status": "Phase 3",
+   "statusDetail": "EASi-HF Preserved recruiting; primary completion estimated 22 May 2028.",
+   "dosing": "Oral, once daily",
+   "keyTrial": "EASi-HF Preserved (NCT06424288): n=6,712, LVEF 40% or higher, vicadrostat plus empagliflozin vs placebo plus empagliflozin",
+   "efficacy": "No data yet; primary endpoint is cardiovascular death, HF hospitalisation or urgent HF visit.",
+   "safety": "No HF data yet; hyperkalaemia and blood pressure are the expected class issues.",
+   "differentiation": "Tests whether blocking aldosterone synthesis adds benefit on top of an SGLT2 inhibitor.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06424288"
+  },
+  {
+   "drug": "balcinrenone/dapagliflozin",
+   "brand": "",
+   "company": "AstraZeneca",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Mineralocorticoid receptor modulator plus SGLT2 inhibitor",
+   "modality": "Small molecule combination",
+   "status": "Phase 3",
+   "statusDetail": "BalanceD-HF fully enrolled (4,005); primary completion estimated 16 Apr 2027.",
+   "dosing": "Oral, once daily (15/10 mg or 40/10 mg vs dapagliflozin 10 mg)",
+   "keyTrial": "BalanceD-HF (NCT06307652): n=4,005, HF with eGFR 20 to below 60 and recent HF event, vs dapagliflozin 10 mg",
+   "efficacy": "No data yet; primary endpoint is cardiovascular death, HF hospitalisation or HF event without hospitalisation.",
+   "safety": "No data yet; designed to limit hyperkalaemia in kidney disease.",
+   "differentiation": "Aims at patients with kidney disease who cannot take an MRA.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06307652"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "HFrEF: hazard ratio for the primary composite (cardiovascular death plus HF event) vs control",
+   "unit": "ratio",
+   "higherIsBetter": false,
+   "caveat": "Cross-trial: sacubitril/valsartan was compared with enalapril, not placebo; the others add to background therapy that was less intensive in the older trials (GALACTIC-HF ran 2017-2020, VICTORIA 2016-2019). Populations differ in risk and ejection fraction.",
+   "values": [
+    {
+     "drug": "dapagliflozin",
+     "value": 0.74,
+     "note": "DAPA-HF, n=4,744, median about 18 months"
+    },
+    {
+     "drug": "empagliflozin",
+     "value": 0.75,
+     "note": "EMPEROR-Reduced, n=3,730, median about 16 months"
+    },
+    {
+     "drug": "sacubitril/valsartan",
+     "value": 0.8,
+     "note": "PARADIGM-HF vs enalapril, n=8,442, median 27 months"
+    },
+    {
+     "drug": "vericiguat",
+     "value": 0.9,
+     "note": "VICTORIA, n=5,050, median 10.8 months (VICTOR HR 0.93, not significant)"
+    },
+    {
+     "drug": "omecamtiv mecarbil",
+     "value": 0.92,
+     "note": "GALACTIC-HF, n=8,256, median 21.8 months, HF event or cardiovascular death"
+    }
+   ]
+  },
+  {
+   "name": "HFmrEF/HFpEF: hazard or rate ratio for the primary composite (cardiovascular death plus HF events) vs control",
+   "unit": "ratio",
+   "higherIsBetter": false,
+   "caveat": "No tracked drug has data here; shown as the bar ulacamten must clear. Finerenone's figure is a rate ratio for total events; tirzepatide's comes from 731 patients with obesity over 52 weeks and sacubitril/valsartan was tested vs valsartan in LVEF 45% or higher.",
+   "values": [
+    {
+     "drug": "tirzepatide",
+     "value": 0.62,
+     "note": "SUMMIT, n=731, obesity, 52 weeks, HR (95% CI 0.41-0.95)"
+    },
+    {
+     "drug": "empagliflozin",
+     "value": 0.79,
+     "note": "EMPEROR-Preserved, n=5,988, HR"
+    },
+    {
+     "drug": "dapagliflozin",
+     "value": 0.82,
+     "note": "DELIVER, n=6,263, HR"
+    },
+    {
+     "drug": "finerenone",
+     "value": 0.84,
+     "note": "FINEARTS-HF, n=6,001, rate ratio for total events"
+    },
+    {
+     "drug": "sacubitril/valsartan",
+     "value": 0.87,
+     "note": "PARAGON-HF vs valsartan, n=4,822, rate ratio (not significant)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "CYTK",
+   "assetId": "omecamtiv-mecarbil-hfref",
+   "drug": "omecamtiv mecarbil",
+   "verdict": "Behind",
+   "summary": "GALACTIC-HF showed a small, marginal reduction in events (HR 0.92) with no effect on cardiovascular death, well short of the SGLT2 inhibitors and sacubitril/valsartan. Its case rests on COMET-HF proving the benefit in patients with LVEF below 30%, a subgroup finding that has never been tested prospectively.",
+   "efficacyVs": "HR 0.92 against 0.74 (dapagliflozin), 0.75 (empagliflozin), 0.80 (sacubitril/valsartan vs enalapril) and 0.90 (vericiguat, VICTORIA); cardiovascular death HR 1.01 against 0.80 for sacubitril/valsartan. Cross-trial comparison, but the drug sits at the weak end. The Royalty Pharma loan sets success at a composite HR below 0.85 with cardiovascular death HR below 1.0, which would still be less than the SGLT2 effect.",
+   "safetyVs": "No excess ischaemic or arrhythmic events in GALACTIC-HF and little blood pressure effect, which suits patients limited by hypotension on sacubitril/valsartan or by hyperkalaemia on MRAs. Troponin I rose about 4 ng/L; no boxed warning, unlike Entresto and Verquvo (fetal toxicity).",
+   "convenienceVs": "Twice-daily tablet with dose set by plasma concentration, so patients need a blood test during titration. SGLT2 inhibitors, finerenone and vericiguat are fixed once-daily doses.",
+   "timingAndCommercial": "Not approved; the FDA issued a complete response letter in Feb 2023 and a new filing follows COMET-HF. ClinicalTrials.gov (updated 19 Nov 2026) estimates primary completion Sep 2027, while company records point to a final readout after May 2028; the Royalty Pharma loan needs trial success by 30 Jun 2028 and approval by 31 Dec 2029. By launch, Entresto and dapagliflozin will be generic, which raises the price bar for a modest add-on.",
+   "whatWouldChangeView": "An early COMET-HF interim stop for efficacy, a final composite HR below 0.85 with a favourable cardiovascular death trend, or clear benefit in low blood pressure patients unable to use full GDMT. A futility stop would end the case."
+  },
+  {
+   "ticker": "CYTK",
+   "assetId": "ulacamten-hfpef",
+   "drug": "ulacamten",
+   "verdict": "Too early to call",
+   "summary": "No patient data exist; AMBER-HFpEF is a roughly 60-patient safety and dose-finding study. The aim is the hypercontractile HFpEF subset, where no approved drug is targeted, but Bristol's MYK-224 is further along with 227 patients enrolled.",
+   "efficacyVs": "No efficacy data. Any pivotal trial must beat an SGLT2 inhibitor base (HR 0.79 to 0.82) plus finerenone (rate ratio 0.84), with tirzepatide setting HR 0.62 in obese patients.",
+   "safetyVs": "Unknown. The class risk is a drop in ejection fraction and HF worsening (primary endpoint tracks LVEF below 40%); Cytokinetics has human myosin inhibitor experience from aficamten, now marketed as Myqorzo.",
+   "convenienceVs": "Once-daily oral in the trial but with echocardiography-guided titration, a heavier monitoring burden than SGLT2 inhibitors or finerenone.",
+   "timingAndCommercial": "Phase 2; Cohort 1 enrolment is guided to finish Q4 2026 and data are estimated for 2027, with the earlier 10-K guidance of Cohort 2 enrolment by end 2026 now apparently slipped. BMS completes its Phase 2a in Dec 2026, Edgewise (EQUINOX-HFpEF, n=90) and Suncadia (HRS-1893, n=48) read out around 2027. Royalty Pharma may add 3.5 points of revenue interest after AMBER results.",
+   "whatWouldChangeView": "Cohort data showing a dose with NT-proBNP and symptom benefit while ejection fraction stays above 40%, then a defined target population and a Phase 3 design. Ejection fraction drops or HF events in a cohort, or a cleaner BMS dataset, would move it to Behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-14",
+   "dateLabel": "Dec 2026 (registry estimate)",
+   "company": "Bristol Myers Squibb",
+   "drug": "BMS-986435 (MYK-224)",
+   "event": "Primary completion of the Phase 2a HFpEF study (n=227); safety and tolerability data expected 2027.",
+   "whyItMatters": "First sizeable safety dataset for a myosin inhibitor in HFpEF, setting the bar and the risk read-across for ulacamten."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Mar 2027 (registry estimate)",
+   "company": "Shandong Suncadia",
+   "drug": "HRS-1893",
+   "event": "Primary completion of the Phase 2 HFpEF trial (n=48).",
+   "whyItMatters": "Third in-class rival; early read on ejection fraction effects at lower enrolment than AMBER-HFpEF."
+  },
+  {
+   "date": "2027-04-16",
+   "dateLabel": "Apr 2027 completion; data H2 2027 (estimate)",
+   "company": "AstraZeneca",
+   "drug": "balcinrenone/dapagliflozin",
+   "event": "BalanceD-HF (n=4,005) primary completion; topline likely in H2 2027.",
+   "whyItMatters": "A positive result would lift the base-therapy bar in HF with kidney disease, the patient group that omecamtiv and ulacamten would also target."
+  },
+  {
+   "date": "2027-08-31",
+   "dateLabel": "H2 2027 (estimate)",
+   "company": "Bayer",
+   "drug": "finerenone",
+   "event": "FINALITY-HF readout (n=2,600) in HFrEF patients who cannot take steroidal MRAs; registry primary completion Aug 2026 with study completion Jan 2028.",
+   "whyItMatters": "Would add a fifth HFrEF drug for the intolerant population that overlaps with omecamtiv's intended low blood pressure niche."
+  },
+  {
+   "date": "2027-11-30",
+   "dateLabel": "Nov 2027 (registry estimate)",
+   "company": "Bayer",
+   "drug": "finerenone",
+   "event": "Primary completion of the hospitalised HF trial (NCT06008197, n=5,200, likely REDEFINE-HF).",
+   "whyItMatters": "Could extend finerenone into early post-hospital use and strengthen its position in preserved ejection fraction."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "Dec 2027 (registry estimate)",
+   "company": "Edgewise Therapeutics",
+   "drug": "EDG-15400",
+   "event": "Primary completion of EQUINOX-HFpEF Phase 2 (n=90).",
+   "whyItMatters": "Another in-class HFpEF dataset; a cleaner safety profile would weaken ulacamten's differentiation."
+  },
+  {
+   "date": "2028-05-22",
+   "dateLabel": "May 2028 (registry estimate); results after window",
+   "company": "Boehringer Ingelheim",
+   "drug": "vicadrostat + empagliflozin",
+   "event": "Primary completion of EASi-HF Preserved (n=6,712, LVEF 40% or higher); results follow after the end of this window.",
+   "whyItMatters": "Largest HFpEF/HFmrEF outcome trial of an add-on to an SGLT2 inhibitor, setting the efficacy bar ulacamten must beat."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Cytokinetics press release index (StockTitan), Q3 2026 results 4 Nov 2026",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/CYTK/"
+  },
+  {
+   "name": "ClinicalTrials.gov COMET-HF NCT06736574",
+   "date": "2026.11.19",
+   "url": "https://clinicaltrials.gov/study/NCT06736574"
+  },
+  {
+   "name": "ClinicalTrials.gov AMBER-HFpEF NCT06793371",
+   "date": "2026.08.27",
+   "url": "https://clinicaltrials.gov/study/NCT06793371"
+  },
+  {
+   "name": "Cytokinetics 10-K FY2025 (CRL Feb 2023, Royalty Pharma terms, Corxel)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526076495/cytk-20251231.htm"
+  },
+  {
+   "name": "GALACTIC-HF, N Engl J Med (PubMed 33185990)",
+   "date": "2020.11.13",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33185990/"
+  },
+  {
+   "name": "DailyMed Kerendia label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc726765-5d5a-4d6e-b037-b847bda9fb7c"
+  },
+  {
+   "name": "FINEARTS-HF, N Engl J Med (PubMed 39225278)",
+   "date": "2024.09.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39225278/"
+  },
+  {
+   "name": "DailyMed Verquvo label (rev. Jan 2026)",
+   "date": "2026.02.06",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=17056d73-1b1b-4bf2-9c07-b7a9367f0d6d"
+  },
+  {
+   "name": "VICTOR, Lancet (PubMed 40897189)",
+   "date": "2025.09.27",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40897189/"
+  },
+  {
+   "name": "VICTORIA, N Engl J Med (PubMed 32222134)",
+   "date": "2020.05.14",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32222134/"
+  },
+  {
+   "name": "DailyMed Entresto label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f"
+  },
+  {
+   "name": "PARADIGM-HF, N Engl J Med (PubMed 25176015)",
+   "date": "2014.09.11",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25176015/"
+  },
+  {
+   "name": "PARAGON-HF, N Engl J Med (PubMed 31475794)",
+   "date": "2019.10.24",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31475794/"
+  },
+  {
+   "name": "DailyMed Farxiga label (rev. Jun 2026)",
+   "date": "2026.06.03",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72ad22ae-efe6-4cd6-a302-98aaee423d69"
+  },
+  {
+   "name": "DAPA-HF, N Engl J Med (PubMed 31535829)",
+   "date": "2019.11.21",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31535829/"
+  },
+  {
+   "name": "DELIVER, N Engl J Med (PubMed 36027570)",
+   "date": "2022.09.22",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36027570/"
+  },
+  {
+   "name": "DailyMed Jardiance label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565"
+  },
+  {
+   "name": "EMPEROR-Preserved, N Engl J Med (PubMed 34449189)",
+   "date": "2021.10.14",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34449189/"
+  },
+  {
+   "name": "EMPEROR-Reduced, N Engl J Med (PubMed 32865377)",
+   "date": "2020.10.08",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32865377/"
+  },
+  {
+   "name": "SUMMIT tirzepatide HFpEF, N Engl J Med (PubMed 39555826)",
+   "date": "2025.01.30",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39555826/"
+  },
+  {
+   "name": "DailyMed Zepbound label (rev. 16 Nov 2026)",
+   "date": "2026.11.16",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+  },
+  {
+   "name": "Eli Lilly 10-K FY2025 (pipeline table: tirzepatide HFpEF approved in the EU; Mounjaro and Zepbound revenue)",
+   "date": "2026.02.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm"
+  },
+  {
+   "name": "STEP-HFpEF semaglutide, N Engl J Med (PubMed 37622681)",
+   "date": "2023.09.21",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37622681/"
+  },
+  {
+   "name": "DailyMed Wegovy label (rev. Jun 2026)",
+   "date": "2026.06.18",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+  },
+  {
+   "name": "ClinicalTrials.gov BMS-986435/MYK-224 HFpEF NCT06122779",
+   "date": "2026.07.30",
+   "url": "https://clinicaltrials.gov/study/NCT06122779"
+  },
+  {
+   "name": "ClinicalTrials.gov EASi-HF Preserved NCT06424288",
+   "date": "2026.11.12",
+   "url": "https://clinicaltrials.gov/study/NCT06424288"
+  },
+  {
+   "name": "ClinicalTrials.gov BalanceD-HF NCT06307652",
+   "date": "2026.11.18",
+   "url": "https://clinicaltrials.gov/study/NCT06307652"
+  },
+  {
+   "name": "ClinicalTrials.gov FINALITY-HF NCT06033950",
+   "date": "2026.07.10",
+   "url": "https://clinicaltrials.gov/study/NCT06033950"
+  },
+  {
+   "name": "ClinicalTrials.gov ziltivekimab HERMES NCT05636176 (terminated)",
+   "date": "2026.10.01",
+   "url": "https://clinicaltrials.gov/study/NCT05636176"
+  },
+  {
+   "name": "Novartis full-year 2025 product sales (Entresto $7,748m)",
+   "url": "https://www.novartis.com/Investors/financial-data/product-sales"
+  },
+  {
+   "name": "Fierce Pharma: Novartis 2026 outlook (Entresto Q4 2025 decline)",
+   "url": "https://www.fiercepharma.com/pharma/novartis-ceo-projects-2026-growth-despite-largest-patent-expiry-company-history"
+  },
+  {
+   "name": "Fierce Pharma: Bayer 2026 outlook (Kerendia EUR 829m in 2025)",
+   "date": "2026.03.04",
+   "url": "https://www.fiercepharma.com/pharma/bayer-looking-one-more-year-resilience-growth-kicks-behind-nubeqa-kerendia"
+  },
+  {
+   "name": "CDC heart failure facts",
+   "url": "https://www.cdc.gov/heart-disease/about/heart-failure.html"
+  }
+ ],
+ "researchNotes": "Timing conflict on COMET-HF: ClinicalTrials.gov (updated 19 Nov 2026) estimates primary completion Sep 2027, but the trial is event-driven (850 events) and company records say enrolment runs through 2027, so I kept the company view (final readout after May 2028); the Royalty Pharma loan sets success at composite HR below 0.85 and cardiovascular death HR below 1.0 by 30 Jun 2028. The Cytokinetics Q3 2026 release could not be fetched (HTTP 410); I relied on the StockTitan index and the FY2025 10-K. The 10-K guided Cohort 2 enrolment by end 2026, while company records now say Cohort 1 completes in Q4 2026, which looks like a slip. GALACTIC-HF p-value is 0.03 in the abstract (company records say 0.025). Unverified: PARADIGM-HF hypotension and discontinuation rates (from memory), the subgroup effect by ejection fraction, empagliflozin HF label dates, the exact finerenone HF approval date, and whether Lilly filed or withdrew a US HFpEF application (the Zepbound label has no HF indication; the 10-K shows EU approval only). Sales: Farxiga $8,401m comes from a secondary summary of AstraZeneca results; Jardiance EUR 8.8bn was converted at an assumed 1.13 USD/EUR from a Boehringer release seen via search; Kerendia EUR 829m is from Fierce Pharma; Verquvo sales were not found, so 0 is a placeholder not a claim of no sales; semaglutide sales not confirmed. Both metrics are cross-trial: the second has no tracked drug and shows the HFpEF bar; I used it instead of a tolerability metric because adverse event rates were not like-for-like. Left out: ziltivekimab (HERMES, n=4,874, terminated Sep 2026 with no reason given), ivabradine, digoxin and generic MRAs and beta-blockers (generic, no pivotal updates), Amgen's maridebart cafraglutide, AstraZeneca's elecoglipron and Novo's NNC0487-0111 HFpEF Phase 3s (primary completion mid-2028 or later), Tenax levosimendan in pulmonary hypertension with HFpEF (Phase 3 LEVEL completed mid-2026, results not found), and EASi-HF Reduced (not fetched).",
+ "_verified": false,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": false,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "volenrelaxin (long-acting relaxin)",
+    "company": "Eli Lilly",
+    "stage": "Phase 2, worsening HFpEF (NCT05592275, n=332, stopped early by sponsor)",
+    "why": "Only HR is for HF hospitalization alone (2.64, 95% CI 0.93-7.56, a harm signal), not the CV death plus HF event composite; primary endpoint was left atrial strain."
+   },
+   {
+    "drug": "XXB750 (NPR1 agonist antibody)",
+    "company": "Novartis (sponsor inferred from code prefix; not confirmed in the abstract)",
+    "stage": "Phase 2, LVEF below 50% (NCT06142383, n=136, stopped by DMC)",
+    "why": "Primary endpoint was NT-proBNP change; death or worsening HF reported only as crude percentages (25% vs 0% placebo), no HR; harm signal."
+   },
+   {
+    "drug": "mitiperstat (AZD4831)",
+    "company": "AstraZeneca",
+    "stage": "Phase 2b, HFpEF/HFmrEF (NCT04986202, n=711)",
+    "why": "Co-primary endpoints were KCCQ-TSS and 6-minute walk, both negative; no clinical-event composite HR reported."
+   },
+   {
+    "drug": "CRD-740 (PDE9 inhibitor)",
+    "company": "Cardurion (sponsor inferred, not stated in abstract)",
+    "stage": "Phase 2, HFrEF (CARDINAL-HF, NCT05409183, n=60)",
+    "why": "Pharmacodynamic endpoint (plasma cGMP) only; no event data."
+   },
+   {
+    "drug": "CDR132L (antisense miR-132 inhibitor)",
+    "company": "Cardior Pharmaceuticals",
+    "stage": "Phase 2, reduced LVEF after MI (NCT05350969, n=294)",
+    "why": "Results posted on LVESVI, LVEF, NT-proBNP and KCCQ; no CV death plus HF event hazard ratio."
+   },
+   {
+    "drug": "sotatercept",
+    "company": "Merck (Acceleron)",
+    "stage": "Phase 2 CADENCE, combined pre/post-capillary PH due to HFpEF (NCT04945460, n=165)",
+    "why": "Hazard ratio is for time to clinical worsening (a PH-specific composite), not CV death plus HF events; the primary endpoint was pulmonary vascular resistance."
+   }
+  ],
+  "dropped": [],
+  "notes": "Both class metrics already carry an empagliflozin value (HR 0.75 HFrEF, 0.79 HFmrEF/HFpEF), so no newMetric was needed. I scanned all 211 Phase 2 heart-failure studies with posted results on ClinicalTrials.gov for hazard-ratio outcomes and for CV death plus HF-event composites, then searched PubMed for 2025-2026 randomized Phase 2 HF papers (volenrelaxin, mitiperstat, XXB750, CRD-740). No Phase 2 drug reports a hazard ratio on the same CV death plus HF event composite, which is expected because these trials are too small and short and use biomarker, imaging or symptom endpoints, so additions and valuesForExisting are empty. Not searched: Phase 2 programs without posted registry results or a 2025-2026 PubMed paper (for example company-only press releases, and ulacamten and BMS-986435, which have no efficacy data yet); I used 0 of the 2 allowed web searches and did not use stocktitan."
+ }
+}

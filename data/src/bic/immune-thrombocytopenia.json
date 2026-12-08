@@ -1,0 +1,221 @@
+{
+ "id": "immune-thrombocytopenia",
+ "drugToBeat": {
+  "drug": "romiplostim (Nplate)",
+  "company": "Amgen",
+  "why": "It has the highest placebo-controlled durable response among approved second-line drugs in non-splenectomized adults (61% vs 5%), the longest track record in ITP, and the largest ITP franchise ($1,524M global sales in 2025, all indications)."
+ },
+ "incumbentFlaw": "Romiplostim needs a weekly subcutaneous injection with dose titration up to 10 mcg/kg, and response drops to 38% (vs 0%) in splenectomized patients (pooled durable response 41/83, 49%). Thrombotic events occur in the ITP population (DVT 1.4%, pulmonary embolism 1.2%, myocardial infarction 0.8%), and neutralizing antibodies can cause loss of response. Response also depends on continued dosing.",
+ "scores": [
+  {
+   "drug": "romiplostim",
+   "company": "Amgen",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "Durable response 61% vs 5% (non-splenectomized) and 38% vs 0% (splenectomized); weekly subcutaneous injection; thrombosis 1.4% DVT, 1.2% PE; no boxed warning."
+  },
+  {
+   "drug": "eltrombopag",
+   "company": "Novartis",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "RAISE (n=197) sustained response 60% vs 10% on the label definition; boxed warning for hepatotoxicity, liver monitoring, food spacing; now generic in the US."
+  },
+  {
+   "drug": "avatrombopag",
+   "company": "Sobi",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "Phase 3 n=49: 12.4 vs 0 median weeks at 50,000 or more; once-daily oral, no liver boxed warning, but thrombosis 7% in pooled ITP data."
+  },
+  {
+   "drug": "rilzabrutinib",
+   "company": "Sanofi",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "LUNA 3 (n=202) durable response 23.3% vs 0%; twice-daily oral; diarrhea 32%; warnings for infection and liver injury."
+  },
+  {
+   "drug": "fostamatinib",
+   "company": "Rigel",
+   "tracked": false,
+   "efficacy": 1,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 3,
+   "note": "Pooled FIT-1 and FIT-2 stable response 17% vs 2%; hypertension 28%, diarrhea 31%, ALT or AST above 3x ULN in 9%; twice-daily with BP and liver monitoring."
+  },
+  {
+   "drug": "sovleplenib",
+   "company": "HUTCHMED",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "ESLIM-01 (n=188, China only) durable response 48% vs 0% with 71% prior TPO agonist use; once-daily oral; approved in China 19 Nov 2026, no US pivotal trial."
+  },
+  {
+   "drug": "ianalumab",
+   "company": "Novartis",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "VAYHIT2 (n=152, add-on to eltrombopag) freedom from treatment failure at 12 months 54% vs 30%; 4 monthly IV doses; serious adverse events 16% at 9 mg/kg vs 4% placebo."
+  },
+  {
+   "drug": "cevidoplenib",
+   "company": "Agios Pharmaceuticals",
+   "tracked": true,
+   "efficacy": 1,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "Randomized Phase 2 (n=60) missed its primary endpoint: 46% and 64% responders vs 33% on placebo (12 patients); twice-daily oral; no safety rates beyond liver enzyme and GI events."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "NCT04371939 (romiplostim vs eltrombopag in Wiskott-Aldrich syndrome)",
+   "comparison": "Romiplostim vs eltrombopag, randomized 1:1 crossover, patients with Wiskott-Aldrich syndrome thrombocytopenia (not primary ITP)",
+   "status": "Phase 2; registry status unknown (last known recruiting)",
+   "readout": "Primary completion estimated Dec 2022; no update found",
+   "result": "not yet reported (no results found)",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT04371939"
+  },
+  {
+   "trial": "NCT06497036 (GP40141 biosimilar vs Nplate)",
+   "comparison": "Proposed romiplostim biosimilar vs reference Nplate, randomized single-blind, adults with ITP; same molecule, so it does not rank different drugs",
+   "status": "Phase 3; active, not recruiting",
+   "readout": "Primary completion estimated 31 Mar 2028",
+   "result": "not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06497036"
+  },
+  {
+   "trial": "NCT04518475 (eltrombopag plus rituximab vs eltrombopag)",
+   "comparison": "Eltrombopag plus one rituximab 375 mg/m2 infusion vs eltrombopag alone, randomized open-label, adults with primary ITP; an add-on design, not a comparison of two competing drugs",
+   "status": "Phase 4; recruiting",
+   "readout": "Primary completion estimated 10 Feb 2029",
+   "result": "not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT04518475"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "AGIO",
+   "assetId": "cevidoplenib-itp",
+   "drug": "cevidoplenib",
+   "status": "Not a candidate",
+   "evidenceGrade": "No comparative data",
+   "edge": "Claimed better tolerability and durability than fostamatinib, but only liver enzyme and GI events were described, with no rates, and no controlled data show a durability advantage. Best Phase 2 arm (400 mg twice daily) had 64% responders vs 33% placebo, not significant.",
+   "against": "romiplostim (Nplate), and in its own SYK class sovleplenib (48% durable response vs 0%) and fostamatinib (17% vs 2%)",
+   "proofEvent": "Phase 3 start (guided H1 2028 after manufacturing work); any efficacy proof would need a positive Phase 3 readout, which is not scheduled and would land after 2031.",
+   "proofDate": "2028-06-30",
+   "proofDateLabel": "H1 2028 (Phase 3 start, company guidance)",
+   "whatWouldDisprove": "A Phase 3 start slipping past 2028, or a Phase 3 durable response below the 17% to 23% that fostamatinib and rilzabrutinib reached, or US approval of sovleplenib or ianalumab first."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "sovleplenib (Syvik)",
+   "company": "HUTCHMED",
+   "why": "A 48% durable response vs 0% in ESLIM-01 in a heavily pretreated group (median 4 prior lines, 71% prior TPO agonist) is the best randomized result among newer oral agents, and it is approved in China (19 Nov 2026). It is China-only data, and a network meta-analysis puts its platelet response RR at 30.5 vs placebo, with wide intervals (4.3 to 214.9)."
+  },
+  {
+   "drug": "ianalumab",
+   "company": "Novartis",
+   "why": "A 4-month IV course aimed at remission off treatment; VAYHIT2 showed 54% vs 30% freedom from treatment failure at 12 months on top of eltrombopag. VAYHIT1 (first line, n=226) finished primary data collection on 29 Oct 2026, and topline results are expected in 2027 (estimate)."
+  },
+  {
+   "drug": "mezagitamab",
+   "company": "Takeda",
+   "why": "A 91% platelet response (10/11) at 600 mg vs 23% placebo in a small Phase 2 (n=41), with an 8-week subcutaneous course. The Phase 3 (NCT06722235, n=171, durable response weeks 19 to 24) completes about March 2028 and must confirm it."
+  },
+  {
+   "drug": "avatrombopag (Doptelet)",
+   "company": "Sobi",
+   "why": "Ranked top for platelet response in two 2026 network meta-analyses (RR 4.67 and RR 12.23 vs placebo), with once-daily oral dosing and no hepatotoxicity boxed warning. Its own pivotal trial was small (n=49), and thrombosis was 7% in pooled ITP data."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Class record: immune-thrombocytopenia.json (fact-checked, includes DailyMed labels, trial publications and company releases)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c45f9a58-37c1-4f76-8e36-97d38c577037",
+   "date": "2026-06-23"
+  },
+  {
+   "name": "Agios release: cevidoplenib license from Oscotec",
+   "url": "https://finviz.com/news/358313/agios-enters-exclusive-global-license-agreement-with-oscotec-to-develop-and-commercialize-next-generation-syk-inhibitor-cevidoplenib",
+   "date": "2026-06-01"
+  },
+  {
+   "name": "ClinicalTrials.gov: cevidoplenib Phase 2 (NCT04056195)",
+   "url": "https://clinicaltrials.gov/study/NCT04056195"
+  },
+  {
+   "name": "ClinicalTrials.gov: romiplostim vs eltrombopag in Wiskott-Aldrich (NCT04371939)",
+   "url": "https://clinicaltrials.gov/study/NCT04371939"
+  },
+  {
+   "name": "ClinicalTrials.gov: GP40141 vs Nplate (NCT06497036)",
+   "url": "https://clinicaltrials.gov/study/NCT06497036"
+  },
+  {
+   "name": "ClinicalTrials.gov: eltrombopag plus rituximab vs eltrombopag (NCT04518475)",
+   "url": "https://clinicaltrials.gov/study/NCT04518475"
+  },
+  {
+   "name": "ClinicalTrials.gov: mezagitamab Phase 3 (NCT06722235)",
+   "url": "https://clinicaltrials.gov/study/NCT06722235"
+  },
+  {
+   "name": "ClinicalTrials.gov: efgartigimod IV Phase 3 (NCT06544499)",
+   "url": "https://clinicaltrials.gov/study/NCT06544499"
+  },
+  {
+   "name": "ClinicalTrials.gov: rilzabrutinib LUNA 3 and LUNA 4 (NCT04562766, NCT07007962)",
+   "url": "https://clinicaltrials.gov/study/NCT07007962"
+  },
+  {
+   "name": "ClinicalTrials.gov: sovleplenib ESLIM-01 (NCT05029635)",
+   "url": "https://clinicaltrials.gov/study/NCT05029635"
+  },
+  {
+   "name": "PubMed: BTK and SYK inhibitors in ITP network meta-analysis, EJHaem 2026 (PMID 42894830)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42894830/"
+  },
+  {
+   "name": "PubMed: Subsequent therapies in adults with primary ITP, network meta-analysis, Front Med 2026 (PMID 43074926)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43074926/"
+  },
+  {
+   "name": "PubMed: Non-first-line drugs for ITP, network meta-analysis, Expert Rev Hematol (PMID 41017452)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41017452/"
+  },
+  {
+   "name": "PubMed: SYK inhibitors for ITP meta-analysis of RCTs, Transfus Apher Sci 2026 (PMID 42061221)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42061221/"
+  },
+  {
+   "name": "PubMed: Hetrombopag review (PMID 42970480)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42970480/"
+  }
+ ],
+ "notes": "No randomized head-to-head trial between two different approved ITP drugs was found, on ClinicalTrials.gov or PubMed. The three listed trials are a Wiskott-Aldrich population trial, a biosimilar comparison and an add-on design, so none ranks the drug to beat against a challenger. Romiplostim is called the drug to beat on cross-trial data and market position; eltrombopag has a numerically higher label response (60%) but a boxed hepatotoxicity warning and is now generic. Cross-trial caveats: response definitions differ (6 of 8 weeks, 4 of 6 visits, weeks 5 to 24), populations differ (older, less pretreated TPO agonist trials vs heavily pretreated Chinese sovleplenib patients), and the romiplostim 49% is a pooled calculation from label counts. Network meta-analyses (EJHaem 2026 on BTK and SYK inhibitors, Front Med 2026, Expert Rev Hematol) use platelet response risk ratios vs placebo with very wide intervals driven by near-zero placebo rates, so they do not establish a ranking; none was found that includes cevidoplenib. Cevidoplenib figures (46% and 64% vs 33% responders) come from the company record's ClinicalTrials.gov results; the class record said Agios disclosed no rates, and I did not re-verify the posted results. Unverified: the CT.gov list pages were long and only the first 100,000 characters were read, so a further randomized active-comparator trial could be missing; NCT04371939 status is unknown; ianalumab and mezagitamab timelines are estimates; the NMA abstracts were read in summary, not the full papers.",
+ "_challenged": false,
+ "_changes": []
+}

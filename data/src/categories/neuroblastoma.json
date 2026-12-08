@@ -1,0 +1,549 @@
+{
+ "id": "neuroblastoma",
+ "name": "High-risk neuroblastoma",
+ "area": "Oncology",
+ "definition": "Neuroblastoma is a cancer of immature sympathetic nerve cells that mostly affects children under 5. High-risk disease (older age, MYCN amplification or metastatic spread) is treated with multimodal therapy and has long-term survival of roughly 50 percent or less.",
+ "epidemiology": "Neuroblastoma affects about 1 in 7,000 children and makes up 6 to 10 percent of childhood cancers, with about 90 percent of cases diagnosed before age 5 (Wikipedia, fetched). About 700 to 800 US children are diagnosed each year and roughly 40 percent are high risk (American Cancer Society and COG figures from memory, unverified this session); Europe has a similar per-capita burden.",
+ "standardOfCare": "Patients receive intensive induction chemotherapy, surgery, high-dose chemotherapy with autologous stem cell rescue and radiation, then 5 cycles of anti-GD2 immunotherapy (dinutuximab with GM-CSF, IL-2 and isotretinoin in the US; dinutuximab beta in Europe). Eflornithine (Iwilfin) tablets can follow immunotherapy for up to 2 years to reduce relapse. Relapsed or refractory bone and bone marrow disease is treated with naxitamab plus GM-CSF or with off-label dinutuximab plus irinotecan and temozolomide.",
+ "standardOfCareShort": "Dinutuximab, naxitamab, eflornithine, isotretinoin",
+ "marketSize": "Disclosed sales are about USD 235M a year for Unituxin (annualised from Q2 and Q3 2026) and about USD 80M for Danyelza (annualised from H1 2025), so the class is above USD 315M. Iwilfin (private US WorldMeds) and Qarziba (Recordati) do not disclose product sales in sources reached this session.",
+ "unmetNeed": "About 1 in 2 high-risk patients still relapse or progress, and relapsed disease has no curative standard. Anti-GD2 antibodies cause severe pain and infusion reactions, and no randomized first-line trial has tested anything against the dinutuximab standard.",
+ "drugs": [
+  {
+   "drug": "dinutuximab",
+   "brand": "Unituxin",
+   "company": "United Therapeutics Corporation",
+   "ticker": "UTHR",
+   "tracked": true,
+   "trackedTicker": "UTHR",
+   "mechanism": "Binds the GD2 glycolipid on neuroblastoma cells and triggers antibody-dependent and complement-mediated killing",
+   "modality": "Chimeric monoclonal antibody (anti-GD2)",
+   "status": "Approved",
+   "statusDetail": "FDA approved March 2015; 12-year biologic exclusivity nominally ends March 2027 and no biosimilar filing was found",
+   "dosing": "17.5 mg/m2/day IV over 10 to 20 hours for 4 consecutive days, up to 5 cycles, with GM-CSF, IL-2 and isotretinoin",
+   "keyTrial": "COG ANBL0032 (Phase 3, n=226 published, 113 per arm in label analysis, post-transplant responders, versus isotretinoin alone)",
+   "efficacy": "2-year EFS 66% versus 46% (P=0.01), 2-year OS 86% versus 75%; label analysis EFS HR 0.57 (95% CI 0.37 to 0.89) and OS HR 0.58 (0.37 to 0.91).",
+   "safety": "Boxed warning for serious infusion reactions and neurotoxicity. Grade 3-4 pain 51%, grade 3-4 infusion reactions 25%, grade 3-4 peripheral neuropathy 3%; 19% discontinued therapy for adverse reactions.",
+   "differentiation": "The only US anti-GD2 antibody with a randomized survival benefit in first-line post-consolidation therapy, and the backbone of current COG protocols.",
+   "annualSalesUSDm": 235,
+   "salesYear": "Annualised from Q2 and Q3 2026 ($65.2M and $52.3M)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d66bdf0d-9d65-45de-ae5b-a58617c27492"
+  },
+  {
+   "drug": "naxitamab",
+   "brand": "Danyelza",
+   "company": "SERB Pharmaceuticals (acquired Y-mAbs Therapeutics, completed 16 Sep 2025)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Binds GD2 on neuroblastoma cells and triggers antibody-dependent cell-mediated cytotoxicity",
+   "modality": "Humanized monoclonal antibody (anti-GD2)",
+   "status": "Approved",
+   "statusDetail": "FDA accelerated approval November 2020 for relapsed or refractory disease; confirmatory Study 201 completion expected by 31 Mar 2027 (company 10-K)",
+   "dosing": "3 mg/kg/day (max 150 mg) IV on days 1, 3 and 5 of 4-week cycles, with GM-CSF",
+   "keyTrial": "Study 201 (NCT03363373, single-arm, efficacy n=22 at approval) and Study 12-230 (NCT01757626, single-arm, n=38), relapsed or refractory bone or bone marrow disease",
+   "efficacy": "Overall response rate 45% (36% complete response) in Study 201 and 34% (26% complete response) in Study 12-230; median duration of response 6.2 months in Study 201.",
+   "safety": "Boxed warning for serious infusion reactions and neurotoxicity. Any-grade pain 94 to 100% (grade 3-4 72% and 2.8%), grade 3-4 infusion reactions 68% and 32%; discontinuation for adverse reactions 12% and 8%.",
+   "differentiation": "The only US-approved antibody for relapsed or refractory disease, now owned by a private rare-oncology company.",
+   "annualSalesUSDm": 80,
+   "salesYear": "H1 2025 annualised (Q1 $20.9M, Q2 $19.0M); company now private",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29a80c6b-8bad-4650-8c7f-f18490c868ec"
+  },
+  {
+   "drug": "eflornithine",
+   "brand": "Iwilfin",
+   "company": "US WorldMeds (USWM, LLC)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Irreversibly inhibits ornithine decarboxylase, reducing polyamine synthesis needed for MYCN-driven tumor growth",
+   "modality": "Small molecule (oral)",
+   "status": "Approved",
+   "statusDetail": "FDA approved December 2023 as maintenance after anti-GD2 immunotherapy; label updated March 2026",
+   "dosing": "Oral tablets twice daily dosed by body surface area (192 to 768 mg per dose), up to 2 years",
+   "keyTrial": "Study 3b (NMTRC003B, single-arm, n=105) versus external ANBL0032 controls; matched analysis 90 versus 270 patients",
+   "efficacy": "EFS HR 0.48 (95% CI 0.27 to 0.85) and OS HR 0.32 (0.15 to 0.70) versus external controls; the published JCO analysis gave EFS HR 0.50 and OS HR 0.38.",
+   "safety": "Pooled n=360: hearing loss 11%, otitis media 10%, grade 3-4 ALT increase 11%; Study 3b permanent discontinuation 11%, otitis media 32%. No boxed warning; audiograms and liver tests required.",
+   "differentiation": "The only oral maintenance option, used after dinutuximab rather than instead of it.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed (private company)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6716d8cc-66e6-4cee-935c-ccb85ed984f5"
+  },
+  {
+   "drug": "dinutuximab beta",
+   "brand": "Qarziba",
+   "company": "Recordati",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Binds GD2 on neuroblastoma cells and triggers immune-mediated killing",
+   "modality": "Chimeric monoclonal antibody (anti-GD2, CHO-cell derived)",
+   "status": "Phase 3",
+   "statusDetail": "Not approved or filed in the US; EU approval 8 May 2017 (exceptional circumstances). No US milestone found.",
+   "dosing": "IV infusion in 5-day or 10-day courses every 35 days for 5 courses, with isotretinoin; IL-2 only for relapsed or refractory disease",
+   "keyTrial": "HR-NBL1/SIOPEN randomization R2 (Phase 3, n=406, dinutuximab beta alone versus with subcutaneous IL-2, post-consolidation)",
+   "efficacy": "3-year EFS 56% (95% CI 49 to 63) alone versus 60% (53 to 66) with IL-2 (P=0.76); no concurrent no-antibody arm.",
+   "safety": "Alone, grade 3-4 hypersensitivity 10%, capillary leak 4%, pain 16%, fever 14%; pooled grade 3-4 neurotoxicity 4.0% (n=1,102).",
+   "differentiation": "Standard anti-GD2 antibody in Europe with a longer, slower infusion and evidence that IL-2 can be dropped.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed in sources reached",
+   "sourceUrl": "https://www.ema.europa.eu/en/medicines/human/EPAR/qarziba"
+  },
+  {
+   "drug": "lorlatinib",
+   "brand": "Lorbrena",
+   "company": "Pfizer",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Inhibits anaplastic lymphoma kinase (ALK), which is mutated or amplified in about 10 to 15% of neuroblastoma (unverified)",
+   "modality": "Small molecule kinase inhibitor (oral)",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 COG ANBL1531 (recruiting; primary completion estimated Sep 2030) adds lorlatinib to first-line therapy in ALK-altered high-risk disease",
+   "dosing": "Oral daily; recommended Phase 2 dose 115 mg/m2 in children",
+   "keyTrial": "COG ANBL1531 (NCT03126916, Phase 3, n=750 planned, randomized to 131I-MIBG or lorlatinib arms versus chemotherapy)",
+   "efficacy": "Phase 1 (Nat Med 2023): ORR 30% in children as a single agent, 63% with topotecan and cyclophosphamide; ANBL1531 primary endpoint is 3-year EFS, not yet reported.",
+   "safety": "Hypertriglyceridemia 90%, hypercholesterolemia 79%, weight gain 87%; neurobehavioral events mainly in adults and reversible with dose holds.",
+   "differentiation": "A biomarker-selected oral option for ALK-driven disease that could be added to first-line therapy rather than replace antibodies.",
+   "annualSalesUSDm": 0,
+   "salesYear": "No neuroblastoma sales (adult ALK lung cancer only)",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03126916"
+  },
+  {
+   "drug": "GD2-CART01",
+   "brand": "",
+   "company": "Bambino Gesu Children's Hospital (academic)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Autologous T cells engineered with a GD2-directed chimeric antigen receptor and an inducible caspase 9 safety switch",
+   "modality": "CAR T-cell therapy",
+   "status": "Phase 2",
+   "statusDetail": "Phase 1/2 NCT03373097 active, not recruiting; primary completion estimated December 2026; no filing",
+   "dosing": "Single IV infusion; recommended dose 10 x 10^6 CAR-positive cells/kg after lymphodepletion (lymphodepletion regimen unverified)",
+   "keyTrial": "NCT03373097 (Phase 1/2, n=27 in NEJM 2023, relapsed or refractory high-risk disease, single arm)",
+   "efficacy": "ORR 63% (9 complete, 8 partial responses); at the recommended dose 3-year OS 60% and EFS 36%.",
+   "safety": "Cytokine release syndrome in 74% (mild in 19 of 20 cases); suicide gene activated in 1 patient; no dose-limiting toxicities.",
+   "differentiation": "The highest response rate reported in relapsed disease, but single-center, early-phase and not commercial.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03373097"
+  },
+  {
+   "drug": "131I-MIBG plus vorinostat",
+   "company": "New Approaches to Neuroblastoma Therapy (NANT) Consortium (academic; no commercial sponsor)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "131I-MIBG delivers targeted radiation to norepinephrine-transporter-expressing neuroblastoma cells; the HDAC inhibitor vorinostat is added as a radiosensitizer.",
+   "modality": "Radiopharmaceutical plus small-molecule HDAC inhibitor",
+   "status": "Phase 2",
+   "statusDetail": "Randomized Phase 2 NANT 2011-01 (NCT02035137) completed (primary completion 2021-02-26; JCO 2021). Phase 1 follow-on of MIBG with dinutuximab with or without vorinostat published JCO 2025 (PMID 40549985; Phase 1, no value used). Successor randomized Phase 2 NANT 2021-02 (NCT07261241; MIBG plus vorinostat vs MIBG plus dinutuximab vs all three; n=118 planned) is not yet recruiting, estimated start 2026-12-31 (registry page updated 2026-08-21). No Phase 3 found.",
+   "dosing": "131I-MIBG 18 mCi/kg IV day 1 with autologous stem cell infusion day 15; vorinostat 180 mg/m2 (max 400 mg) orally once daily (abstract: days 1 to 12; registry: days -1 to +12, 14 doses); one course for the primary endpoint.",
+   "keyTrial": "NANT 2011-01 (NCT02035137), randomized Phase 2 pick-the-winner, 3 arms (MIBG alone; MIBG plus vincristine and irinotecan; MIBG plus vorinostat), 114 enrolled, 105 eligible and evaluable (34 on vorinostat arm), relapsed or refractory MIBG-avid neuroblastoma, ages 1 to 30.",
+   "efficacy": "Response rate (partial response or better by NANT criteria after one course) 32% (95% CI 18 to 51; 11 of 34 on registry) with MIBG plus vorinostat versus 14% with MIBG alone and 14% with MIBG plus vincristine and irinotecan; 4 more vorinostat-arm patients had a minor response (not counted).",
+   "safety": "Grade 3 or higher non-hematologic toxicity after course 1: 35% on vorinostat arm versus 19% MIBG alone and 49% with vincristine plus irinotecan; autologous stem cell rescue required.",
+   "differentiation": "Radiotherapy-based, non-antibody approach limited to MIBG-avid disease; randomized Phase 2 that picked a winner among MIBG combinations, but response is below the dinutuximab benchmark and uses a single-course (day 43 to 50) response window.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/34270348/",
+   "_phase2Sweep": true
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Objective response rate in relapsed or refractory high-risk neuroblastoma (best response in the pivotal or lead trial)",
+   "unit": "%",
+   "higherIsBetter": true,
+   "caveat": "Single-arm or small randomized studies with 17 to 53 evaluable patients, different response criteria, different disease sites (naxitamab bone and marrow only; lorlatinib ALK-driven only) and different lines of prior therapy; dinutuximab was given with irinotecan, temozolomide and GM-CSF. 131I-MIBG plus vorinostat (response after one course) and dinutuximab beta (BEACON-Immuno) were added by the Phase 2 sweep.",
+   "values": [
+    {
+     "drug": "naxitamab",
+     "value": 45,
+     "note": "Study 201, n=22 evaluable, with GM-CSF (34% in Study 12-230, n=38)"
+    },
+    {
+     "drug": "dinutuximab",
+     "value": 41.5,
+     "note": "COG ANBL1221 expansion, n=53, with irinotecan, temozolomide and GM-CSF (off-label)"
+    },
+    {
+     "drug": "GD2-CART01",
+     "value": 63,
+     "note": "NEJM 2023 Phase 1/2, n=27"
+    },
+    {
+     "drug": "lorlatinib",
+     "value": 30,
+     "note": "Phase 1 Nat Med 2023, children, single agent, ALK-driven disease"
+    },
+    {
+     "drug": "131I-MIBG plus vorinostat",
+     "value": 32,
+     "note": "NANT 2011-01 randomized Phase 2, n=34, response after one course by NANT criteria, MIBG-avid disease only",
+     "_phase2Sweep": true
+    },
+    {
+     "drug": "dinutuximab beta",
+     "value": 30.2,
+     "note": "BEACON-Immuno randomized Phase 2, 13 of 43 with temozolomide-based chemotherapy vs 4 of 22 on chemotherapy alone",
+     "_phase2Sweep": true
+    }
+   ]
+  },
+  {
+   "name": "Permanent discontinuation of therapy due to adverse reactions",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Cross-trial: dinutuximab figure is from a randomized first-line trial, naxitamab from two single-arm relapsed trials (8% in Study 12-230), eflornithine from a single-arm maintenance study.",
+   "values": [
+    {
+     "drug": "dinutuximab",
+     "value": 19,
+     "note": "Label, discontinued study therapy for adverse reactions, n=134"
+    },
+    {
+     "drug": "naxitamab",
+     "value": 12,
+     "note": "Study 201, n=25 (8% in Study 12-230, n=72)"
+    },
+    {
+     "drug": "eflornithine",
+     "value": 11,
+     "note": "Study 3b, n=85, permanent discontinuation for adverse reaction"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "UTHR",
+   "assetId": "unituxin-neuroblastoma",
+   "drug": "dinutuximab",
+   "verdict": "Differentiated",
+   "summary": "Unituxin is the only US-approved first-line anti-GD2 antibody with a randomized survival benefit and remains the backbone of COG protocols. Its edge is evidence and entrenchment, not tolerability, and the products that have arrived since 2020 (naxitamab for relapse, eflornithine for maintenance) extend its regimen rather than displace it.",
+   "efficacyVs": "Randomized ANBL0032 gave 2-year EFS 66% versus 46% (label HR 0.57). Dinutuximab beta reached 3-year EFS of 56% to 60% in a different, European trial without a no-antibody arm, so the two cannot be ranked. Eflornithine's HR of 0.48 against external controls is an add-on after antibody therapy, and naxitamab has no first-line randomized data.",
+   "safetyVs": "Boxed warning; grade 3-4 pain 51%, grade 3-4 infusion reactions 25%, 19% discontinued for adverse reactions. Naxitamab carries the same boxed warning with similar or higher pain rates; eflornithine is milder (hearing loss 11%, otitis media 10%) but is not an antibody substitute.",
+   "convenienceVs": "Four consecutive days of 10 to 20 hour IV infusions per cycle for 5 cycles, with IV opioid cover, is heavier than naxitamab's three infusion days per 4-week cycle and far heavier than oral eflornithine. Dinutuximab beta's longer courses in Europe are comparable in burden.",
+   "timingAndCommercial": "Approved in March 2015 with no US first-line rival; Q3 2026 sales were $52.3M (up 9%) after $65.2M in Q2, small against company Q3 revenue of $832.5M. Nominal 12-year biologic exclusivity ends March 2027, but no biosimilar filing was found, third-party patent estimates run 2032 to 2039, and a rare pediatric market limits generic appeal.",
+   "whatWouldChangeView": "A randomized first-line trial showing another GD2 antibody or a CAR-T beats or replaces dinutuximab would move the view to Behind; a biosimilar filing or supply problem would add pricing risk; a randomized eflornithine or lorlatinib add-on benefit would lengthen the regimen and support volume."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Dec 2026",
+   "company": "Sun Yat-Sen University Cancer Center",
+   "drug": "naxitamab",
+   "event": "Primary completion of Phase 2 NCT06013618 (n=120) of naxitamab alone and with GM-CSF, irinotecan, temozolomide or sintilimab in high-risk or relapsed neuroblastoma.",
+   "whyItMatters": "Could add naxitamab data in China and in combinations, with no direct read on first-line dinutuximab."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Dec 2026",
+   "company": "Bambino Gesu Children's Hospital",
+   "drug": "GD2-CART01",
+   "event": "Estimated primary completion of Phase 1/2 NCT03373097 (n=42), following the 2023 NEJM report.",
+   "whyItMatters": "A single-center CAR-T with 63% ORR in relapse could move into registrational plans and pressure relapse-line antibodies."
+  },
+  {
+   "date": "2027-03-10",
+   "dateLabel": "Mar 2027",
+   "company": "United Therapeutics (FDA exclusivity)",
+   "drug": "dinutuximab",
+   "event": "Nominal end of 12-year biologic reference-product exclusivity for Unituxin (approved 10 Mar 2015).",
+   "whyItMatters": "Opens the first date a US biosimilar could be approved, though no filing was found and patents are listed to 2032 or later."
+  },
+  {
+   "date": "2027-03-21",
+   "dateLabel": "Mar 2027",
+   "company": "Memorial Sloan Kettering Cancer Center",
+   "drug": "OPT-821 vaccine plus oral beta-glucan",
+   "event": "Primary completion of Phase 2 NCT06057948 (n=100) in neuroblastoma.",
+   "whyItMatters": "A GD2 vaccine strategy that could compete with eflornithine for the post-immunotherapy maintenance slot."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "company": "SERB Pharmaceuticals (Y-mAbs)",
+   "drug": "naxitamab",
+   "event": "Expected completion of confirmatory Study 201 (NCT03363373) needed to convert accelerated approval to full approval; the registry lists primary completion as 30 Jun 2026, so timing is uncertain.",
+   "whyItMatters": "Full approval secures Danyelza's relapsed-disease position, which is the main use of anti-GD2 therapy outside Unituxin's first-line label."
+  },
+  {
+   "date": "2027-06-15",
+   "dateLabel": "Jun 2027",
+   "company": "SciClone Pharmaceuticals",
+   "drug": "naxitamab",
+   "event": "Estimated primary completion of Phase 4 NCT06047535 (n=62) of naxitamab, GM-CSF and isotretinoin maintenance in first complete response (not yet recruiting).",
+   "whyItMatters": "First-line naxitamab use, where Unituxin is the standard, is being tested in China."
+  },
+  {
+   "date": "2028-02-28",
+   "dateLabel": "Feb 2028",
+   "company": "US WorldMeds / Beat Childhood (Sholler)",
+   "drug": "eflornithine",
+   "event": "Estimated primary completion of Neuroblastoma Maintenance Therapy Trial NCT02679144 (n=441).",
+   "whyItMatters": "Larger dataset for Iwilfin that could expand its post-immunotherapy use and the regimen's total cost."
+  },
+  {
+   "date": "2028-12-31",
+   "dateLabel": "Dec 2028",
+   "company": "New Approaches to Neuroblastoma Therapy Consortium",
+   "drug": "dinutuximab plus NK cells",
+   "event": "Estimated primary completion of Phase 2 STING trial NCT06450041 (n=62) combining temozolomide, irinotecan, TGF-beta imprinted NK cells and dinutuximab.",
+   "whyItMatters": "Tests a cell-therapy add-on that still uses dinutuximab, so it would support Unituxin volume if positive."
+  }
+ ],
+ "sources": [
+  {
+   "name": "DailyMed: Unituxin (dinutuximab) label, United Therapeutics",
+   "date": "2026.07.08",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d66bdf0d-9d65-45de-ae5b-a58617c27492"
+  },
+  {
+   "name": "DailyMed: Danyelza (naxitamab-gqgk) label, Y-mAbs",
+   "date": "2025.09.08",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29a80c6b-8bad-4650-8c7f-f18490c868ec"
+  },
+  {
+   "name": "DailyMed: Iwilfin (eflornithine) label, USWM",
+   "date": "2026.03.30",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6716d8cc-66e6-4cee-935c-ccb85ed984f5"
+  },
+  {
+   "name": "Yu et al., NEJM: Anti-GD2 antibody with GM-CSF, IL-2 and isotretinoin (ANBL0032), PMID 20879881",
+   "date": "2010.09.30",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20879881/"
+  },
+  {
+   "name": "Ladenstein et al., Lancet Oncol: dinutuximab beta with or without IL-2 (HR-NBL1), PMID 30442501",
+   "date": "2018.12.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30442501/"
+  },
+  {
+   "name": "Wieczorek et al., Cancers: neurotoxicity with dinutuximab beta, PMID 35454826",
+   "date": "2022.04.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35454826/"
+  },
+  {
+   "name": "Oesterheld et al., JCO: eflornithine maintenance versus ANBL0032 controls, PMID 37883734",
+   "date": "2024.01.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37883734/"
+  },
+  {
+   "name": "Mody et al., Lancet Oncol: ANBL1221 randomized Phase 2, PMID 28549783",
+   "date": "2017.06.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28549783/"
+  },
+  {
+   "name": "Mody et al., JCO: dinutuximab with irinotecan and temozolomide expansion, PMID 32343642",
+   "date": "2020.07.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32343642/"
+  },
+  {
+   "name": "Goldsmith et al., Nat Med: lorlatinib in ALK-driven neuroblastoma Phase 1, PMID 37012551",
+   "date": "2023.04.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37012551/"
+  },
+  {
+   "name": "Del Bufalo et al., NEJM: GD2-CART01 in neuroblastoma, PMID 37018492",
+   "date": "2023.04.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37018492/"
+  },
+  {
+   "name": "Kushner et al., Int J Cancer: naxitamab plus GM-CSF in second or later remission, PMID 41670398",
+   "date": "2026.06.15",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41670398/"
+  },
+  {
+   "name": "EMA: Qarziba EPAR",
+   "date": "2017.05.08",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/qarziba"
+  },
+  {
+   "name": "SERB Pharmaceuticals completes acquisition of Y-mAbs",
+   "date": "2025.09.16",
+   "url": "https://serb.com/news/serb-pharmaceuticals-completes-acquisition-of-y-mabs-therapeutics/"
+  },
+  {
+   "name": "Y-mAbs press releases (Q1 and Q2 2025 results, SERB deal)",
+   "date": "2025.08.08",
+   "url": "https://www.stocktitan.net/news/YMAB/"
+  },
+  {
+   "name": "Y-mAbs 10-K FY2024 (Study 201 confirmatory trial, ex-US partners)",
+   "date": "2025.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1722964/000155837025002105/ymab-20241231x10k.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov: ANBL1531 (NCT03126916)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03126916"
+  },
+  {
+   "name": "ClinicalTrials.gov: naxitamab studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=naxitamab&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov: eflornithine neuroblastoma studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=eflornithine&query.cond=neuroblastoma&pageSize=20"
+  },
+  {
+   "name": "DrugPatentWatch: dinutuximab biologic exclusivity and patents",
+   "date": "2026.07.18",
+   "url": "https://www.drugpatentwatch.com/p/biologics/ingredient/dinutuximab"
+  },
+  {
+   "name": "Wikipedia: Neuroblastoma",
+   "url": "https://en.wikipedia.org/wiki/Neuroblastoma"
+  },
+  {
+   "name": "BEACON-Immuno, dinutuximab beta plus temozolomide-based chemotherapy, JCO (PMID 41385757)",
+   "date": "2026.01.20",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41385757/"
+  },
+  {
+   "name": "BEACON-Immuno full text (PMC12794700, NCT02308527)",
+   "date": "2026.01.20",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12794700/fullTextXML"
+  },
+  {
+   "name": "NANT 2011-01 randomized Phase 2 of MIBG regimens, JCO (PMID 34270348)",
+   "date": "2021.11.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34270348/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT02035137 (NANT 2011-01 results)",
+   "date": "2022.06.08",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT02035137"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07261241 (NANT 2021-02 MIBG with vorinostat and/or dinutuximab)",
+   "date": "2026.08.21",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07261241"
+  },
+  {
+   "name": "MIBG with dinutuximab with or without vorinostat Phase 1, JCO (PMID 40549985)",
+   "date": "2025.06.23",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40549985/"
+  },
+  {
+   "name": "Alisertib plus irinotecan and temozolomide Phase II, Clin Cancer Res (PMID 30093449)",
+   "date": "2018.12.15",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30093449/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT01601535 (alisertib NANT results)",
+   "date": "2019.07.31",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT01601535"
+  },
+  {
+   "name": "ClinicalTrials.gov alisertib trial listing (no active neuroblastoma study)",
+   "date": "2026.11.27",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=alisertib&pageSize=40"
+  },
+  {
+   "name": "GD2-CART01 final Phase 1/2 results, Nat Med (PMID 40841488)",
+   "date": "2025.11",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40841488/"
+  },
+  {
+   "name": "Idasanutlin iMATRIX Phase I/II, Target Oncol (PMID 41379293)",
+   "date": "2026.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41379293/"
+  },
+  {
+   "name": "Crizotinib Japan Phase 1/2, Cancer Sci (PMID 41457564)",
+   "date": "2026.03",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41457564/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03213652 (ensartinib Pediatric MATCH)",
+   "date": "2026.11.24",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03213652"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03709680 (palbociclib plus chemotherapy)",
+   "date": "2026.10.07",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03709680"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT01857934 (hu14.18K322A newly diagnosed)",
+   "date": "2026.09.22",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT01857934"
+  }
+ ],
+ "researchNotes": "The tracked-drug figures (approval March 2015, Q3 2026 sales $52.3M, Q2 $65.2M, ANBL0032 2-year EFS 66% versus 46%) were not contradicted; the label's own analysis (113 per arm) gives EFS HR 0.57. Unituxin sales are annualised from two quarters; Q3 2026 revenue of $832.5M comes from a Stock Titan index entry, and the Q3 Unituxin line itself comes from the company record, not from a page fetched here. Danyelza sales are H1 2025 annualised because SERB is private and Y-mAbs no longer reports; Iwilfin and Qarziba sales were not found and are entered as 0. DrugPatentWatch says Unituxin is no longer commercially available in the US, which conflicts with reported Q3 2026 sales, so I treated that statement as unreliable and used the page only for the exclusivity date, absence of biosimilar filings and patent estimates (third-party, unverified). US incidence (700 to 800 cases a year, about 40% high risk) and the 10 to 15% ALK-altered share are from memory and unverified. The dinutuximab beta entry is marked Phase 3 only to fit the status list: it is not filed in the US, and its 3-year EFS figures come from a European IL-2 randomization. Lorlatinib and GD2-CART01 were included as late or notable pipeline options. Left out: omburtamab (Y-mAbs CNS neuroblastoma BLA, believed to have received a complete response letter in 2022 and been dropped; not verified this session), Azedra (131I-MIBG, approved only for pheochromocytoma and paraganglioma; neuroblastoma use is off-label), BEACON-type bevacizumab chemotherapy regimens (no approved agent), and the many Phase 1 CAR-T and NK programs. Cross-trial comparisons here are descriptive only: first-line, post-transplant, relapsed and external-control designs are not interchangeable. The NCI Phase 3 NCT06172296 (dinutuximab added to induction, n=478, primary completion Dec 2029) and ANBL1531 (Sep 2030) read out after the catalyst window.",
+ "_verified": false,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [
+   "131I-MIBG plus vorinostat"
+  ],
+  "valuesAdded": [
+   {
+    "drug": "131I-MIBG plus vorinostat",
+    "metric": "Objective response rate in relapsed or refractory high-risk neuroblastoma (best response in the pivotal or lead trial)",
+    "value": 32,
+    "detail": "NANT 2011-01 (NCT02035137), randomized Phase 2, vorinostat arm n=34 evaluable, MIBG 18 mCi/kg plus vorinostat 180 mg/m2. Response = CR/CR-MRD/PR by NANT v1.2 criteria after ONE course (day 43 to 50), central review, intent to treat; the benchmark is best response across a full multi-cycle regimen by INRC. MIBG-avid disease only, ages 1 to 30, stem cell rescue. Registry 11 of 34; publication 32% (95% CI 18 to 51).",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/34270348/"
+   },
+   {
+    "drug": "dinutuximab beta",
+    "metric": "Objective response rate in relapsed or refractory high-risk neuroblastoma (best response in the pivotal or lead trial)",
+    "value": 30.2,
+    "detail": "ITCC-SIOPEN BEACON-Immuno (NCT02308527), randomized open-label Phase 2; dinutuximab beta 10 mg/m2/24 h as a 7-day infusion added to temozolomide-based chemotherapy (temozolomide alone n=6, or with topotecan n=37; no irinotecan). 13 of 43 responders on the dinutuximab beta arms (pooled) versus 4 of 22 (18.2%) on chemotherapy alone; primary endpoint best objective response (CR or PR) during up to six 4-week cycles; 27.9% (12 of 43) when scored by INRC only. 65 patients randomized 1:2, relapsed or refractory high-risk neuroblastoma, median age 4 years (not limited to first relapse, unlike the benchmark). JCO Jan 2026.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41385757/"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "palbociclib plus topotecan and cyclophosphamide (neuroblastoma cohort)",
+    "company": "Pfizer",
+    "stage": "Phase 1/2 (NCT03709680; registry lists Phase 2)",
+    "why": "Neuroblastoma cohort ORR 28.6% (n=7) counts CR, PR or minor response by INRC, so it is not the same measure as CR plus PR; tiny cohort."
+   },
+   {
+    "drug": "ensartinib",
+    "company": "National Cancer Institute (Pediatric MATCH)",
+    "stage": "Phase 2 (NCT03213652)",
+    "why": "Registry ORR 33.3% (n=12) is pooled across ALK-altered solid tumors, lymphoma and histiocytosis; no neuroblastoma-only number."
+   },
+   {
+    "drug": "crizotinib (Japan)",
+    "company": "Academic Japan study",
+    "stage": "Phase 1/2 (UMIN000028075)",
+    "why": "Only 2 neuroblastoma patients in the Phase 1 part; the 72.7% ORR is for ALK-positive ALCL only (PMID 41457564)."
+   },
+   {
+    "drug": "hu14.18K322A (St Jude)",
+    "company": "St. Jude Children's Research Hospital",
+    "stage": "Phase 2 (NCT01857934)",
+    "why": "ORR 42% (n=63) is for newly diagnosed high-risk induction after two courses, not relapsed or refractory disease."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "idasanutlin with venetoclax or chemotherapy (Roche, NCT04029688)",
+    "why": "ORR 11.1% (n=9, TP53 wild-type neuroblastoma) confirmed in PMID 41379293, but it pools venetoclax and chemotherapy combination arms in a Phase 1/2 study, and the discontinuation claim in the draft was not confirmed from a page opened; removed rather than carried with an unverified status."
+   },
+   {
+    "drug": "bevacizumab with temozolomide, irinotecan or topotecan (BEACON-Neuroblastoma, NCT02308527)",
+    "why": "No ORR number was extracted or confirmed from a source opened, and bevacizumab is an approved drug; dropped from notComparable."
+   },
+   {
+    "drug": "hu14.18K322A plus N-803, NK cells plus dinutuximab, GPC2/hALK CAR-T, GD2/B7-H3 CAR-NK",
+    "why": "Draft said registered but no response data; none of these records or statuses were opened or confirmed and no number exists, so nothing can be reported."
+   },
+   {
+    "drug": "alisertib plus irinotecan and temozolomide",
+    "why": "Left out on review: The second analyst could not confirm that alisertib is still in development for neuroblastoma, so it is not added to the class table."
+   }
+  ],
+  "notes": "All three draft values were confirmed against sources opened now: MIBG plus vorinostat 32% (11 of 34, JCO PMID 34270348 and registry), alisertib 21% (4 of 19, PMID 30093449 and registry), dinutuximab beta 30.2% (13 of 43, PMID 41385757). Edits: stated the one-course timepoint and NANT criteria for MIBG; noted the vorinostat day schedule differs between abstract and registry; corrected the alisertib sponsor/status wording (dormant in neuroblastoma, not formally discontinued); removed the unverified 'no GM-CSF' claim from the dinutuximab beta note and added that the BEACON-Immuno value pools two dB arms and drops to 27.9% by INRC alone; verified the 2025 MIBG-dinutuximab paper is Phase 1 (BORR 42%), so no value was taken. Flags for the class record (not changed): the 41.5% benchmark is 22 of 53 overall (17 randomized plus 36 expansion; expansion alone 36.1%), not expansion-only as the best-in-class note says; dinutuximab beta is EU-approved (EMA 2017) while the record labels it Phase 3, so its status label is a judgment call; GD2-CART01 final Nat Med update reports ORR 66% (21 of 32), which the record could refresh. Weakest points: alisertib has no page from the last year specific to neuroblastoma (status rests on a current registry search plus 2026 trial pages in other cancers), and the two additions use different response criteria and windows than the benchmark. The one allowed web search was not used."
+ }
+}

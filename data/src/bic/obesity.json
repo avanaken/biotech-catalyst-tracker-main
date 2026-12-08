@@ -1,0 +1,329 @@
+{
+ "id": "obesity",
+ "drugToBeat": {
+  "drug": "tirzepatide (Zepbound)",
+  "company": "Eli Lilly",
+  "why": "It is the only approved drug that beat semaglutide 2.4 mg head to head (SURMOUNT-5, 20.2% vs 13.7% at 72 weeks) and it won the open-label tirzepatide-controlled test against CagriSema in REDEFINE 4, with about $16.1B of combined Zepbound and Mounjaro sales in Q3 2026."
+ },
+ "incumbentFlaw": "Placebo-adjusted loss of 17.8 points at 72 weeks (SURMOUNT-1, 15 mg) sits below the 21.0 points retatrutide showed at 80 weeks in TRIUMPH-1 (cross-trial), and 6.7% of patients on 15 mg stopped for adverse events versus 3.4% on placebo. The label carries a thyroid C-cell boxed warning and, since 16 Nov 2026, an optic nerve injury (NAION) warning; dosing is a weekly injection indefinitely.",
+ "scores": [
+  {
+   "drug": "tirzepatide (Zepbound)",
+   "company": "Eli Lilly",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 5,
+   "note": "SURMOUNT-1 -20.9% vs -3.1% at 72 weeks; beat semaglutide 2.4 mg by 6.5 points in SURMOUNT-5; 6.7% stopped for adverse events."
+  },
+  {
+   "drug": "retatrutide",
+   "company": "Eli Lilly",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "TRIUMPH-1 -25.0% vs -3.9% at 80 weeks (treatment-regimen); dysesthesia 4% to 7% and 8% adverse-event discontinuation at 12 mg in TRIUMPH-2; head-to-head vs tirzepatide (TRIUMPH-5) pending."
+  },
+  {
+   "drug": "CagriSema (cagrilintide + semaglutide)",
+   "company": "Novo Nordisk",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "REDEFINE 1 -20.4% vs -3.0% at 68 weeks, but missed non-inferiority to tirzepatide in REDEFINE 4 (-20.2% vs -23.6%, treatment-regimen)."
+  },
+  {
+   "drug": "MariTide (maridebart cafraglutide)",
+   "company": "Amgen",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 3,
+   "note": "Monthly dosing; Phase 2 best arm -16.2% vs -2.5% at 52 weeks; Phase 3 MARITIME-1 and -2 primary completion registered Jan 2027; tolerability figures unverified."
+  },
+  {
+   "drug": "VK2735 subcutaneous",
+   "company": "Viking Therapeutics",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "Randomized Phase 2: 14.7% vs 1.7% at 13 weeks; about 22% at week 33 in 13 patients; nausea 43% and vomiting 18% in VENTURE; Phase 3 not read out."
+  },
+  {
+   "drug": "VK2735 oral tablet",
+   "company": "Viking Therapeutics",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "13-week Phase 2: 12.2% at 120 mg vs 1.3%, but 38% stopped early at 120 mg vs 18% on placebo; Phase 3 doses (27.5 to 55 mg) are lower and untested."
+  },
+  {
+   "drug": "VK3019",
+   "company": "Viking Therapeutics",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 1,
+   "note": "Phase 1 only; the only efficacy signal is a primate single-dose result (10.0% at day 7 vs 6.5% for cagrilintide). Safety score is neutral because there are no human data."
+  },
+  {
+   "drug": "ARO-INHBE (with ARO-ALK7)",
+   "company": "Arrowhead Pharmaceuticals",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "Phase 1/2a: visceral fat down 15.6% at week 24 alone; with tirzepatide 9.4% vs 4.8% weight loss at week 16 (small cohorts); no discontinuations for adverse events; dosing schedule undisclosed."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "SURMOUNT-5 (NCT05822830)",
+   "comparison": "Tirzepatide 15 mg or maximum tolerated dose vs semaglutide 2.4 mg or maximum tolerated dose, adults with obesity or overweight plus a comorbidity (n=751)",
+   "status": "Completed (primary completion 13 Nov 2024)",
+   "readout": "Reported",
+   "result": "Week 72 weight change -20.2% vs -13.7%, difference -6.5 points (95% CI -8.1 to -4.9); 55.0% vs 31.1% lost 20% or more. A Japanese subgroup (n=383) gave -20.1% vs -12.9%. Open-label per the class record (not shown on the registry page read).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05822830"
+  },
+  {
+   "trial": "REDEFINE 4 (NCT06131437)",
+   "comparison": "CagriSema 2.4 mg/2.4 mg vs tirzepatide 15 mg, adults with obesity plus a comorbidity, 84 weeks (n=809, open-label)",
+   "status": "Completed (primary completion 8 Dec 2025)",
+   "readout": "Reported by trade press, Feb 2026; no results posted on the registry",
+   "result": "Missed non-inferiority: -23.0% vs -25.5% (efficacy estimand) and -20.2% vs -23.6% (treatment-regimen). Figures are from trade press, not a Novo release or paper.",
+   "sourceUrl": "https://hcplive.com/view/cagrisema-demonstrates-weight-loss-fails-to-achieve-primary-endpoint-compared-to-tirzepatide"
+  },
+  {
+   "trial": "TRIUMPH-5 (NCT06662383)",
+   "comparison": "Retatrutide vs tirzepatide, adults with obesity, weight change at week 80 (n=800, estimated)",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion Nov 2026 (registry); topline expected about Q1 2027 (estimate, not guided by Lilly)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06662383"
+  },
+  {
+   "trial": "TRANSCEND-T2D-2 (NCT06260722)",
+   "comparison": "Retatrutide 9 or 12 mg vs semaglutide (Ozempic) 2 mg, type 2 diabetes on metformin, 80 weeks, open-label (1,298 per Lilly; registry lists 1,250)",
+   "status": "Topline reported 28 Oct 2026 (registry still shows active, not recruiting)",
+   "readout": "Oct 2026 topline; full data not yet presented",
+   "result": "Weight -20.9% (12 mg) and -19.5% (9 mg) vs -9.4% (efficacy estimand); A1C -2.2% vs -1.8%; adverse-event discontinuation 7.9% and 4.8% vs 2.7%. Type 2 diabetes population, not obesity.",
+   "sourceUrl": "https://www.stocktitan.net/news/LLY/lilly-s-retatrutide-delivered-greater-a1c-reduction-and-more-than-ehzyui54chl0.html"
+  },
+  {
+   "trial": "REIMAGINE 4 (NCT06221969, name unconfirmed)",
+   "comparison": "CagriSema vs tirzepatide 15 mg, type 2 diabetes on metformin with or without an SGLT2 inhibitor, 68 weeks (n=1,024)",
+   "status": "Completed (primary completion 4 Mar 2026)",
+   "readout": "No results posted on the registry",
+   "result": "Not confirmed. The class record cites a Novo release of 12.4% vs 9.1% vs tirzepatide 5 mg at 60 weeks under the name REIMAGINE 5, which does not match this registry entry (15 mg, 68 weeks); unverified.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06221969"
+  },
+  {
+   "trial": "NCT07564414 (CagriSema dose-comparison study)",
+   "comparison": "Two CagriSema doses vs semaglutide, obesity with or without type 2 diabetes, 72 weeks (n=2,500, double-blind)",
+   "status": "Recruiting",
+   "readout": "Primary completion Feb 2028 (registry)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07564414"
+  },
+  {
+   "trial": "VESPER-SWITCH (NCT07845500)",
+   "comparison": "Switch to monthly berobenatide vs continuing weekly semaglutide or tirzepatide, adults with overweight or obesity, weight change at week 32 (n=660, open-label)",
+   "status": "Recruiting (started 30 Sep 2026)",
+   "readout": "Primary completion Feb 2028 (registry)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07845500"
+  },
+  {
+   "trial": "HDM1005 vs tirzepatide (NCT07521631)",
+   "comparison": "HDM1005 at three doses vs tirzepatide, obese adults without diabetes, weight change at week 40 (n=372, open-label, sponsor Hangzhou Zhongmei Huadong)",
+   "status": "Recruiting",
+   "readout": "Primary completion Feb 2027 (registry)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07521631"
+  },
+  {
+   "trial": "AMPLIFY-1 (NCT07881432)",
+   "comparison": "EloraTZP (eloralintide plus tirzepatide) at five doses vs tirzepatide vs eloralintide vs placebo, adults with obesity (BMI 35 or more) without type 2 diabetes, weight change at week 100 (n=2,115)",
+   "status": "Not yet recruiting (start estimated Dec 2026)",
+   "readout": "Primary completion Oct 2029 (registry)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07881432"
+  },
+  {
+   "trial": "Maridebart cafraglutide vs semaglutide (NCT07866066)",
+   "comparison": "MariTide vs semaglutide, type 2 diabetes (n=1,300)",
+   "status": "Recruiting",
+   "readout": "Primary completion Sep 2028 (registry)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07866066"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "VKTX",
+   "assetId": "vk2735-sc-obesity",
+   "drug": "VK2735 (subcutaneous)",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Same dual GLP-1/GIP mechanism as tirzepatide with a tirzepatide-like early pace (14.7% vs 1.7% placebo at 13 weeks; about 22% at week 33 in 13 patients), plus exploratory every-other-week and monthly maintenance that kept 82% to 97% of week-21 loss vs 61% on placebo.",
+   "against": "tirzepatide (Zepbound), -20.9% at 72 weeks and 17.8 points placebo-adjusted in SURMOUNT-1",
+   "proofEvent": "VANQUISH-1 Phase 3 topline (n about 4,500, 78 weeks, placebo-controlled); no head-to-head against tirzepatide is registered",
+   "proofDate": "2027-12-31",
+   "proofDateLabel": "H2 2027 (company guidance; registry primary completion 1 Jul 2027)",
+   "whatWouldDisprove": "Placebo-adjusted weight loss below about 17.8 points at 78 weeks, or adverse-event discontinuation above tirzepatide's 6.7%, would show no edge over the drug to beat; maintenance dosing data that fail to hold weight would remove the convenience claim."
+  },
+  {
+   "ticker": "VKTX",
+   "assetId": "vk2735-oral-obesity",
+   "drug": "VK2735 (oral tablet)",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Would be the first oral dual GLP-1/GIP agonist; 13-week Phase 2 showed 12.2% at 120 mg vs 1.3% placebo, but there are no data at the Phase 3 doses (27.5 to 55 mg) or beyond 13 weeks, so no comparison with a 72-week injectable result is possible.",
+   "against": "tirzepatide (Zepbound) for class-wide efficacy; Wegovy pill (-13.6% at 64 weeks) and Foundayo (-11.1% at 72 weeks) as the oral standards",
+   "proofEvent": "Maintenance study Part 2 (injection-to-tablet switch) in 2027, then SUNRISE-1 and SUNRISE-2 Phase 3 (560 patients each, 68 weeks)",
+   "proofDate": "2028-12-31",
+   "proofDateLabel": "2028 (company guidance; registry primary completion Jul and Oct 2028)",
+   "whatWouldDisprove": "Phase 3 weight loss below the roughly 11% to 14% of the two approved pills at 68 weeks, or early discontinuation near the 25% to 38% seen at 60 to 120 mg in Phase 2, would end the claim."
+  },
+  {
+   "ticker": "VKTX",
+   "assetId": "vk3019-obesity",
+   "drug": "VK3019",
+   "status": "Too early to tell",
+   "evidenceGrade": "Mechanism only",
+   "edge": "Dual amylin and calcitonin receptor agonist whose only efficacy evidence is a primate single-dose result (10.0% at day 7 vs 6.5% for cagrilintide); no human weight data exist.",
+   "against": "tirzepatide (Zepbound); amylin peers cagrilintide and eloralintide (about 20% at 48 weeks in Phase 2, efficacy estimand)",
+   "proofEvent": "Phase 1 single ascending dose completion (Q4 2026), then the 4-week multiple ascending dose study (starts Q1 2027)",
+   "proofDate": "2027-12-31",
+   "proofDateLabel": "H2 2027 (estimate; Viking has not guided data timing)",
+   "whatWouldDisprove": "Multiple-dose weight loss below that of cagrilintide-class peers at 4 weeks, or dose-limiting nausea, would end the claim."
+  },
+  {
+   "ticker": "ARWR",
+   "assetId": "aro-inhbe-obesity",
+   "drug": "ARO-INHBE (with ARO-ALK7)",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Fat-selective siRNA: visceral fat down 15.6% at week 24 as monotherapy, and 9.4% vs 4.8% weight loss at week 16 when added to tirzepatide in a small diabetic cohort (company data). It is an add-on to incretins, not a challenger to them.",
+   "against": "tirzepatide (Zepbound), as an add-on or maintenance partner rather than a replacement",
+   "proofEvent": "ARO-INHBE Phase 1/2a (NCT06700538) primary completion; ARO-ALK7 (NCT06937203) completes Feb 2027 and more obesity data are possible from late 2026 (not confirmed by the company)",
+   "proofDate": "2027-10-15",
+   "proofDateLabel": "Oct 2027 (registry primary completion for ARO-INHBE)",
+   "whatWouldDisprove": "Placebo-controlled data showing no extra weight loss or lean-mass preservation on top of tirzepatide at 6 months or longer, or a clearer effect from Wave's WVE-007, would end the claim."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "retatrutide",
+   "company": "Eli Lilly",
+   "why": "Highest weight loss with Phase 3 data (TRIUMPH-1 -25.0% vs -3.9% at 80 weeks, 21.0 points placebo-adjusted vs tirzepatide's 17.8 in a separate trial) and a randomized head-to-head against tirzepatide (TRIUMPH-5, primary completion Nov 2026); dysesthesia and 8% to 11% adverse-event discontinuation at 12 mg are the cost."
+  },
+  {
+   "drug": "eloralintide / EloraTZP",
+   "company": "Eli Lilly",
+   "why": "In a type 2 diabetes Phase 2b the eloralintide-tirzepatide combination lost 23.3% vs 14.8% for tirzepatide 15 mg at 48 weeks, but adverse-event discontinuation was 10.8% to 27.0% vs 2.9%; the Phase 3 AMPLIFY-1 includes a tirzepatide arm and completes Oct 2029."
+  },
+  {
+   "drug": "MariTide (maridebart cafraglutide)",
+   "company": "Amgen",
+   "why": "Monthly or less frequent dosing is the clearest convenience edge among injectables; Phase 2 showed -12.3% to -16.2% at 52 weeks, and the 72-week MARITIME-1 and -2 trials have registered primary completion on 21 Jan 2027."
+  },
+  {
+   "drug": "CagriSema (cagrilintide + semaglutide)",
+   "company": "Novo Nordisk",
+   "why": "Roughly 20% weight loss in REDEFINE 1 and an FDA decision expected Q4 2026, but it lost the head-to-head to tirzepatide in REDEFINE 4 (-20.2% vs -23.6%), so it is a credible second-line option rather than the best drug."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov: SURMOUNT-5 (NCT05822830), posted results",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05822830"
+  },
+  {
+   "name": "ClinicalTrials.gov: REDEFINE 4 (NCT06131437)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06131437"
+  },
+  {
+   "name": "ClinicalTrials.gov: TRIUMPH-5 (NCT06662383)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06662383"
+  },
+  {
+   "name": "ClinicalTrials.gov: CagriSema vs tirzepatide in type 2 diabetes (NCT06221969)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06221969"
+  },
+  {
+   "name": "ClinicalTrials.gov: CagriSema doses vs semaglutide (NCT07564414)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07564414"
+  },
+  {
+   "name": "ClinicalTrials.gov: VESPER-SWITCH, berobenatide switch (NCT07845500)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07845500"
+  },
+  {
+   "name": "ClinicalTrials.gov: HDM1005 vs tirzepatide (NCT07521631)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07521631"
+  },
+  {
+   "name": "ClinicalTrials.gov: AMPLIFY-1, EloraTZP (NCT07881432)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07881432"
+  },
+  {
+   "name": "ClinicalTrials.gov API: retatrutide registrations (active-comparator screen)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=retatrutide&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov API: VK2735 registrations (no active comparator)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VK2735&pageSize=20"
+  },
+  {
+   "name": "Lilly retatrutide TRANSCEND-T2D-2 release (via Stock Titan)",
+   "date": "2026-10-28",
+   "url": "https://www.stocktitan.net/news/LLY/lilly-s-retatrutide-delivered-greater-a1c-reduction-and-more-than-ehzyui54chl0.html"
+  },
+  {
+   "name": "HCPLive: CagriSema REDEFINE 4 vs tirzepatide (secondary)",
+   "date": "2026-02-23",
+   "url": "https://hcplive.com/view/cagrisema-demonstrates-weight-loss-fails-to-achieve-primary-endpoint-compared-to-tirzepatide"
+  },
+  {
+   "name": "DailyMed: Zepbound (tirzepatide) label, updated 16 Nov 2026",
+   "date": "2026-11-16",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+  },
+  {
+   "name": "Viking Q3 2026 results and corporate update",
+   "date": "2026-10-28",
+   "url": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-reports-third-quarter-2026-financial-results-and-w044r3vjovrm.html"
+  },
+  {
+   "name": "Arrowhead press release index",
+   "date": "2026-11-17",
+   "url": "https://www.stocktitan.net/news/ARWR/"
+  }
+ ],
+ "notes": "No tracked drug (VK2735, VK3019, ARO-INHBE) has a registered randomized trial against an active drug; the registry screen of VK2735 and INHBE/ALK7/VK3019 studies found only placebo controls. Viking's Phase 3 arms are typed as placebo comparators that list VK2735 as the intervention, probably a registry labeling error (unverified against the protocol). No network meta-analysis of weight loss was found in the PubMed search (results were lean-mass, arrhythmia and narrative reviews), so no indirect-comparison grade is assigned. Cross-trial caveats: estimands differ (treatment-policy vs efficacy), trials run 13 to 84 weeks, populations and titration differ, and the 13-week VK2735 data cannot be set against 72-week results. SURMOUNT-5 randomization and masking were not shown on the registry text read (the class record calls it open-label); REDEFINE 4 numbers come from trade press; the REIMAGINE naming and the 12.4% vs 9.1% result are unverified; the TRANSCEND-T2D-2 figures are Lilly topline in an open-label type 2 diabetes trial; the Pfizer, Huadong and AMPLIFY-1 trials are registry-only. TRIUMPH-5 readout timing (Q1 2027) is my estimate from the Nov 2026 registry primary completion; Lilly has not guided it. Scores are judgment calls within this class, and the safety score for VK3019 is neutral because no human data exist. Verdict logic: tirzepatide is the drug to beat and no tracked drug has data that could displace it; the tracked VK2735 injection is the only one with a plausible claim, and it rests on 13- to 33-week Phase 2 data.",
+ "_challenged": false,
+ "_changes": []
+}

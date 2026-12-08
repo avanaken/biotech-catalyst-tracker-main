@@ -1,0 +1,528 @@
+{
+ "ticker": "QURE",
+ "name": "uniQure N.V.",
+ "exchange": "Nasdaq Global Select Market",
+ "hq": "Amsterdam, Netherlands (US operations in Lexington, Massachusetts)",
+ "website": "https://www.uniqure.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The SEC 8-K list through 2026-11-28 ends with the 2026-11-04 Q3 results filing, and the StockTitan press-release list shows no deal news.",
+ "profile": "clinical_stage",
+ "oneLiner": "Dutch gene-therapy company whose value rests on AMT-130, a one-time brain infusion for Huntington's disease under FDA priority review, plus early epilepsy and Fabry programs and a Hemgenix royalty that is sold to a royalty financier.",
+ "whyOnList": "The FDA action date for AMT-130 in Huntington's disease is 1 May 2027, with an advisory committee tentatively planned before it; approval would make it the first therapy to slow the disease. The stock fell from a 52-week high of $51.72 to $22.40 after non-significant 48-month data and trades at about $12 a share above cash, below the $58 mean analyst target. My model value is about $27 a share (+20%); the market price implies about 43% approval odds against my 58%.",
+ "therapeuticAreas": [
+  "Gene therapy",
+  "Neurology",
+  "Rare genetic disease"
+ ],
+ "market": {
+  "price": 22.4,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1571.1,
+  "sharesBasicM": 70.139,
+  "sharesDilutedM": 74.07,
+  "sharesNote": "Basic = 70,138,860 ordinary shares at 2026-11-02 (10-Q cover); no ADS, no convertible notes, and all 526,314 pre-funded warrants were exercised in Aug 2026. The June 2026 offering (5,686,813 shares at $45.50, net $242.7M) is in the count and in cash. Diluted adds about 1.37M net shares from 4.90M options by the treasury method at $22.40 (2.87M vested at $19.36 give 0.39M; 2.02M unvested at $11.58 give 0.98M) and 2.56M unvested RSUs and PSUs (2,535,055 RSUs plus 28,750 PSUs); ESPP of 21,368 ignored. Draft showed about 1.6M from options (rough average-price method) and 74.3M diluted; I used the vested/unvested split.",
+  "cashUSDm": 768.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 50,
+  "debtNote": "Hercules term loan: $50.0M principal drawn (amortized cost $50.7M). In July 2026 the draw period for the $100.0M tranche was extended to 2027-09-30; per the FY2025 10-K it is conditional on AMT-130 approval, and a further $25M tranche needs Hercules' approval. The rate (greater of 9.45% or prime plus 2.45%) and the 2030-10-01 maturity come from the FY2025 10-K for the 2025 facility; terms of the 2026 amended facility are not confirmed. The $502.1M royalty-financing liability (HemB SPV, L.P.; $497.3M non-current plus $4.8M current; effective rate 10.0% to 11.5%) is excluded together with the matching Hemgenix royalty stream, because $15.4M of 9M 2026 royalty payments went to the purchaser against $14.6M of Hemgenix license revenue, so shareholders receive no net cash from either side. The record definition counts such liabilities as debt; counting it with no offsetting asset cuts value by about $6.8 a share. Cap, recourse and post-cap terms are unverified (the 10-Q refers to the annual report, and I could not reach the 10-K note). Also excluded: $18.7M contingent consideration on AMT-260 (up to $162.4M).",
+  "quarterlyOpexUSDm": 59.7,
+  "runwayGuidance": "Management: cash, equivalents and investments of $768.4M expected to fund operations into 2030 (Q3 2026 release, 2026-11-04; the FY2025 10-K said into the second half of 2029 before the June 2026 raise).",
+  "ltmRevenueUSDm": 20.2,
+  "consensusPriceTargetUSD": 58.14,
+  "analystRatingSummary": "13 analysts: 10 Strong Buy, 1 Buy, 2 Hold, 0 Sell; mean target $58.14, median $59.62, range $27.37 to $92.85 (stockanalysis.com, Nov 2026). Barclays cut to Equal Weight at a $28 target on 2026-10-05 and held it on 2026-11-05; H.C. Wainwright cut its target from $80 to $65 on 2026-11-23."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Hemgenix (CSL Behring) royalties were sold to HemB SPV, L.P. in May 2023 and pass through to the financier, so they carry no separate value here and the matching liability is excluded from debt. Any royalty residual after the financier's cap is unverified, so set to 0. AMT-162 (SOD1 ALS; enrollment paused since September 2025) and preclinical platforms carry no value here.",
+ "thesis": {
+  "bull": [
+   "FDA accepted the BLA with priority review and set a 1 May 2027 action date; AMT-130 holds Breakthrough Therapy, RMAT and Fast Track designations, and in June 2026 FDA said 36-month data from 12 high-dose patients could be the primary basis for accelerated approval.",
+   "A favorable advisory committee vote or a clean approval would move value toward the $58 mean analyst target; the 36-month analysis of 15 high-dose patients shows 80% cUHDRS slowing (nominal p=0.005) and high dose beats low dose at 48 months.",
+   "Cash of $768.4M funds operations into 2030, so approval needs no immediate raise, and the $100M Hercules tranche can open on approval before 2027-09-30.",
+   "The confirmatory trial (about 200 patients, 2:1 versus standard of care, TFC at 36 months) is aligned with FDA, and US screening is planned by end 2026.",
+   "AMT-130 is the only one-time disease-modifying Huntington's therapy near approval; the nearest oral rivals are in Phase 2/3 or Phase 3 with data from mid-2027 at the earliest."
+  ],
+  "bear": [
+   "The prespecified 48-month cUHDRS endpoint missed significance (44% slowing, p=0.144) against an external control with 53% missing data, and the BLA rests on 12 high-dose patients.",
+   "FDA said in December 2025 and March 2026 that the Phase I/II data compared to an external control were not sufficient, then reversed in June 2026; an advisory committee is tentatively planned and could reverse the view again.",
+   "Five of 17 high-dose patients (29%) had treatment-related serious CNS inflammation events (all resolved; the company quotes 17%, which matches 5 of all 29 treated), and delivery needs MRI-guided neurosurgery at specialist centers, which caps launch pace.",
+   "A request for the 48-month data could count as a major amendment and push the action date back three months.",
+   "A complete response letter would leave about $10 a share in cash with a $40M to $60M quarterly burn and no second late-stage asset."
+  ],
+  "keyDebate": "Will FDA and an advisory committee treat 12 high-dose patients versus a propensity-matched external control as enough for accelerated approval, given the 48-month primary endpoint missed significance?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "US screening begins for the randomized confirmatory AMT-130 study (about 200 patients, 2:1 vs standard of care, TFC at 36 months)",
+   "assetId": "amt-130-huntingtons-disease",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Company confirms the first US sites screening before year end, supporting FDA's expectation that the study is well underway at approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-03-25",
+   "windowEnd": "2027-04-20",
+   "dateLabel": "Spring 2027 (date not set)",
+   "certainty": "estimated",
+   "event": "FDA advisory committee meeting on the AMT-130 BLA (FDA acceptance letter says it is tentatively planning one; no date announced and none on the FDA calendar as of 2026-11-24)",
+   "assetId": "amt-130-huntingtons-disease",
+   "type": "Advisory committee",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Majority vote that the 36-month external-control data are adequate and benefit outweighs risk, with the panel treating the 48-month result as supportive.",
+   "sourceUrl": "https://www.stocktitan.net/news/QURE/uni-qure-announces-fda-acceptance-and-priority-review-of-the-zbkw04fh9ft6.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "Updated AMT-260 (refractory mesial temporal lobe epilepsy) Phase I/IIa results including the second dose cohort of seven patients",
+   "assetId": "amt-260-mesial-temporal-lobe-epilepsy",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "At least half of dosed patients show a 50% or greater reduction in disabling seizures at 6 months with no related serious adverse events (first cohort: 3 of 6 responders with 79 to 100% reductions).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "Updated AMT-191 (Fabry disease) Phase I/II results across all cohorts after dosing resumed in August 2026",
+   "assetId": "amt-191-fabry-disease",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Dose-dependent enzyme activity with enzyme-replacement withdrawal sustained at mid and high dose and no new dose-limiting liver toxicity.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-05-01",
+   "windowEnd": "2027-05-01",
+   "dateLabel": "1 May 2027",
+   "certainty": "fixed",
+   "event": "FDA PDUFA target action date for the AMT-130 (ifezuntirgene inilparvovec) BLA, accelerated approval, priority review (1 May 2027 is a Saturday, so action may come on 30 April)",
+   "assetId": "amt-130-huntingtons-disease",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 58,
+   "winLooksLike": "Accelerated approval for Huntington's disease with a broad label (early manifest adults) and a confirmatory trial already underway.",
+   "sourceUrl": "https://www.stocktitan.net/news/QURE/uni-qure-announces-fda-acceptance-and-priority-review-of-the-zbkw04fh9ft6.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (estimate)",
+   "certainty": "estimated",
+   "event": "UK MHRA decision on the AMT-130 marketing authorization application (validated in Q3 2026; decision date not guided)",
+   "assetId": "amt-130-huntingtons-disease",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Conditional UK authorization, giving a first non-US approval and a reference price.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm"
+  },
+  {
+   "date": "2028-01-04",
+   "windowEnd": "2028-03-05",
+   "dateLabel": "Q3 to Q4 2027 results (estimate)",
+   "certainty": "estimated",
+   "event": "First AMT-130 commercial sales reported, if approved (earliest likely in Q3 or Q4 2027 results; Q4 results in late Feb or early Mar 2028 are the more likely print)",
+   "assetId": "amt-130-huntingtons-disease",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 52,
+   "winLooksLike": "First product revenue with 15 or more treatment centers active and a scheduled patient backlog; management said it expects more than 15 and possibly 25 to 30 centers at launch.",
+   "sourceUrl": "https://finviz.com/news/415675/uniqure-misses-on-both-lines-but-q3-turns-on-amt-130s-priority-review-bla-and-an-advisory-committee-overhang"
+  }
+ ],
+ "assets": [
+  {
+   "id": "amt-130-huntingtons-disease",
+   "drug": "ifezuntirgene inilparvovec",
+   "brand": "none yet",
+   "codes": "AMT-130",
+   "indication": "Huntington's disease (early manifest adults)",
+   "modality": "gene therapy",
+   "target": "Huntingtin (HTT) mRNA lowering",
+   "mechanism": "AAV5 vector delivers a microRNA that lowers huntingtin gene expression, infused once into the striatum by MRI-guided neurosurgery.",
+   "stage": "Filed",
+   "stageDetail": "BLA submitted 2026-09-02 for accelerated approval; accepted 2026-11-02 with priority review and a PDUFA date of 2027-05-01; FDA tentatively plans an advisory committee (date not set); UK MHRA application validated in Q3 2026.",
+   "designations": "Breakthrough Therapy, RMAT, Fast Track; Orphan Drug (per FY2025 10-K summary)",
+   "rights": "Wholly owned by uniQure worldwide; single-digit royalty to Cold Spring Harbor Laboratory (CSHL) on licensed patents (patent term to 2031).",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "45% pre-tax operating margin for a wholly owned, neurosurgically delivered gene therapy (guide 35 to 50; high cost of goods and treatment-center support) less about 3 points for the single-digit CSHL royalty = 42%.",
+   "peakSalesUSDm": 1600,
+   "peakSalesBasis": "About 40,000 US symptomatic patients and 75,000 across the US, EU and UK (FY2025 10-K summary). I assume about 550 US infusions a year at about $2.5M net (US $1.4B) plus about 150 EU/UK patients at about $1.3M ($0.2B) = $1.6B; 550 infusions a year equals about 20 per center across the 25 to 30 centers management targets. Draft used 650 US infusions and $1.8B, resting on seed-note consensus ($967M in 2030, $1.62B in 2032) that I could not verify; the only consensus I could open is StockAnalysis 2027 revenue of $112.9M (2028 onward is paywalled). No launch price has been announced.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.7,
+   "yearsToPeak": 6,
+   "loeYear": 2039.3,
+   "loeBasis": "12 years of biologic exclusivity from assumed approval in May 2027; CSHL-licensed patents expire in 2031 but other patent families and orphan exclusivity apply.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 58,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed base rate is 90%; I cut it by 32 points for a contested dataset. For: FDA said in June 2026 that 36-month data can be the primary basis, granted priority review, and the drug has Breakthrough and RMAT status. Against: 12 high-dose patients versus a matched external control with 53% missing data at 48 months, the 48-month primary endpoint missed (p=0.144), FDA argued for a randomized trial as late as March 2026, and an advisory committee is planned.",
+   "keyTrial": "Phase I/II NCT04120493 (US; first 26 patients randomized to 10 high dose, 6 low dose or 10 sham) and NCT05243017 (EU open label, 13 patients; ClinicalTrials.gov lists 14); BLA compares 12 high-dose patients at 36 months with a propensity-matched Enroll-HD external control. 29 patients had been treated in the first two US cohorts by 29 September 2026 (17 high dose, 12 low dose), with a third cohort of 12 on immunosuppression and a fourth of 6 in lower-striatal-volume patients.",
+   "efficacy": "36 months, 15 high-dose patients: cUHDRS slowing 80% (nominal p=0.005), Total Functional Capacity (TFC) slowing 67% (nominal p=0.011). 48 months, 12 high-dose: cUHDRS 44% (p=0.144, prespecified primary endpoint, not significant), TFC 61% (nominal p=0.008); post hoc against an earlier control set, cUHDRS 53.5% (p=0.041). CSF neurofilament light 6% below baseline at 36 months and 4% above at 48 months.",
+   "safety": "Treatment-related serious CNS inflammation events in 5 of 17 high-dose patients (29%), all resolved; the company states 17%, which matches 5 of the 29 patients treated. Described as generally well tolerated; one low-dose death by suicide about 5 years after treatment, judged unrelated. Procedure risks from striatal neurosurgery. No clinical hold found.",
+   "evidenceGaps": "No randomized comparison for the filed dataset; the effect shrinks from 36 to 48 months; the external control loses 53% of patients by 48 months; the confirmatory trial (about 200 patients, TFC at 36 months) has not started screening.",
+   "nextCatalyst": "FDA advisory committee (tentative, spring 2027, no date), then PDUFA action 2027-05-01.",
+   "competition": "No approved therapy slows Huntington's disease. Novartis's votoplam is in a 770-patient Phase 3 (primary completion 2030) and PTC meets FDA on an accelerated path in Q1 2027; Prilenia's pridopidine began a 400-patient Phase 3 in July 2026 (primary completion June 2028); Skyhawk's oral SKY-0515 has a 120-patient Phase 2/3 (primary completion May 2027) and a 400-patient study ending 2028. AMT-130 is the only one-time disease-modifying therapy near approval but needs brain surgery.",
+   "categoryName": "Huntington's disease: disease-modifying therapies",
+   "categoryArea": "Neurology",
+   "categoryComparators": "votoplam (Novartis/PTC Therapeutics), pridopidine (Prilenia), SKY-0515 (Skyhawk), tominersen (Roche), SPK-10001 (Roche/Spark), AB-1001 (AskBio)",
+   "risks": [
+    "FDA rejects or demands a randomized trial first",
+    "Advisory committee votes against the external-control evidence",
+    "Launch gated by neurosurgical center capacity, payer coverage and standard-of-care arm dropout in the confirmatory trial",
+    "Request for 48-month data pushes the action date back three months"
+   ],
+   "sources": [
+    {
+     "name": "uniQure FDA acceptance and priority review press release (StockTitan)",
+     "date": "2026.11.02",
+     "url": "https://www.stocktitan.net/news/QURE/uni-qure-announces-fda-acceptance-and-priority-review-of-the-zbkw04fh9ft6.html"
+    },
+    {
+     "name": "uniQure additional Phase I/II data press release (StockTitan)",
+     "date": "2026.09.29",
+     "url": "https://www.stocktitan.net/news/QURE/uni-qure-announces-additional-data-from-ongoing-phase-i-ii-studies-jstf2dsanqen.html"
+    },
+    {
+     "name": "uniQure BLA submission press release (StockTitan)",
+     "date": "2026.09.02",
+     "url": "https://www.stocktitan.net/news/QURE/uni-qure-announces-submission-of-biologics-license-application-for-h21hwojlx3x6.html"
+    },
+    {
+     "name": "uniQure Q3 2026 results press release (SEC Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm"
+    },
+    {
+     "name": "uniQure Type B meeting press release (SEC Exhibit 99.1)",
+     "date": "2026.06.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926074853/tm2618105d1_ex99-1.htm"
+    },
+    {
+     "name": "uniQure FY2025 10-K summary (StockTitan): FDA history, patents, patient numbers",
+     "date": "2026.03.02",
+     "url": "https://www.stocktitan.net/sec-filings/QURE/10-k-uni-qure-n-v-files-annual-report-45f169666bd6.html"
+    },
+    {
+     "name": "Earnings Whispers via finviz: Q3 call risks and launch plans",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415675/uniqure-misses-on-both-lines-but-q3-turns-on-amt-130s-priority-review-bla-and-an-advisory-committee-overhang"
+    },
+    {
+     "name": "FDA advisory committee calendar (no uniQure meeting listed)",
+     "date": "2026.11.24",
+     "url": "https://www.fda.gov/advisory-committees/advisory-committee-calendar"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04120493 and NCT05243017 listing (AMT-130)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=AMT-130&pageSize=20"
+    },
+    {
+     "name": "PTC Therapeutics Q3 2026 release (votoplam FDA meeting Q1 2027)",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-third-quarter-2kmv00k4wcju.html"
+    },
+    {
+     "name": "ClinicalTrials.gov votoplam studies (NCT07326709 Phase 3, 770 patients)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=votoplam&pageSize=10"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07609108 pridopidine Phase 3",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07609108"
+    },
+    {
+     "name": "ClinicalTrials.gov SKY-0515 studies (Falcon-HD Phase 2/3)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=SKY-0515&pageSize=10"
+    }
+   ]
+  },
+  {
+   "id": "amt-260-mesial-temporal-lobe-epilepsy",
+   "drug": "AMT-260",
+   "brand": "none",
+   "codes": "AMT-260; AAV9-hSyn1-miGRIK2",
+   "indication": "Refractory unilateral mesial temporal lobe epilepsy",
+   "modality": "gene therapy",
+   "target": "GRIK2 (GluK2 kainate receptor subunit)",
+   "mechanism": "AAV9 vector delivers two microRNAs that silence GRIK2 in the seizure-generating temporal lobe, given once by neurosurgical infusion.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase I/IIa (NCT06063850, 12 planned); second dose cohort of seven patients fully enrolled in Q3 2026; updated results guided for 1H 2027.",
+   "designations": "none found",
+   "rights": "Wholly owned by uniQure; AAV9-based GRIK2 license from Regenxbio (royalty-bearing, terms undisclosed); up to EUR 143.1M ($162.4M) contingent payments to former Corlieve holders.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "45% for a wholly owned neurosurgical gene therapy (guide 35 to 50) less about 5 points for the undisclosed Regenxbio licence royalty and Corlieve milestones = 40%.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Assumed about 650 US patients a year at about $1.5M net after a Phase 3, from about 240,000 US refractory patients with a mesial temporal lesion (FY2025 10-K summary); no published analyst estimate found and no price benchmark, so treat as unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2043.8,
+   "loeBasis": "12 years of biologic exclusivity from assumed approval in late 2031 (draft showed 2044; 2031 plus 12 is 2043).",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 6,
+   "posRationale": "Neurology Phase 1 base rate is 6%; raised to 10% for early human proof of concept (3 of 6 patients had 79 to 100% seizure cuts), offset by open-label design, three variable responders and a Phase 3 still needed.",
+   "keyTrial": "GenTLE Phase I/IIa NCT06063850, open label, dose escalation, 12 planned patients with unilateral refractory mesial temporal lobe epilepsy (primary completion estimated 2026-11-30 on ClinicalTrials.gov).",
+   "efficacy": "First low-dose cohort (6 patients, cutoff 2026-05-29): 3 patients had 79 to 100% fewer disabling seizures in months 4 to 6; 3 varied from a 33% decrease to a 36% increase.",
+   "safety": "No related serious adverse events as of 2026-06-19; mild to moderate events, most commonly headache (2 patients); no immunosuppression needed.",
+   "evidenceGaps": "Open label, 6 patients, 6 months of follow-up, no sham control, durability unknown, pivotal design not agreed.",
+   "nextCatalyst": "Updated Phase I/IIa results, 1H 2027.",
+   "competition": "Neurona's NRTX-1001 cell therapy is ahead: its Phase 3 (NCT05135091, 88 patients, primary completion Feb 2029) is recruiting. Established options are antiseizure drugs, resective or laser surgery and responsive neurostimulation.",
+   "categoryName": "Drug-resistant mesial temporal lobe epilepsy: surgical biologics",
+   "categoryArea": "Neurology",
+   "categoryComparators": "NRTX-1001 (Neurona Therapeutics), cenobamate (SK Life Science), NeuroPace responsive neurostimulation, laser ablation and resective surgery",
+   "risks": [
+    "Responses uneven across patients",
+    "Neurosurgical delivery limits uptake",
+    "Phase 3 cost falls on uniQure"
+   ],
+   "sources": [
+    {
+     "name": "uniQure Q2 2026 results press release (StockTitan)",
+     "date": "2026.07.29",
+     "url": "https://www.stocktitan.net/news/QURE/uni-qure-announces-second-quarter-2026-financial-results-and-phupgsyak4qg.html"
+    },
+    {
+     "name": "uniQure Q3 2026 results press release (SEC Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06063850 (AMT-260)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=AMT-260&pageSize=10"
+    },
+    {
+     "name": "ClinicalTrials.gov NRTX-1001 studies (Neurona Phase 3 EPIC)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=NRTX-1001&pageSize=10"
+    }
+   ]
+  },
+  {
+   "id": "amt-191-fabry-disease",
+   "drug": "AMT-191",
+   "brand": "none",
+   "codes": "AMT-191",
+   "indication": "Classic Fabry disease",
+   "modality": "gene therapy",
+   "target": "GLA gene (alpha-galactosidase A) replacement",
+   "mechanism": "AAV5 vector with a liver-specific promoter makes the liver secrete alpha-galactosidase A, aiming to replace enzyme infusions.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase I/II (NCT06270316, 20 planned); 11 patients dosed through the 2026-03-15 cutoff; dosing in mid and high cohorts resumed in August 2026 after a pause for liver enzyme rises.",
+   "designations": "none found",
+   "rights": "Wholly owned by uniQure.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "45% for a wholly owned gene therapy in a rare indication (guide 35 to 50) less about 5 points for unmodelled manufacturing costs at small volumes = 40%.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Assumed about 160 patients a year at about $2.5M net, a small share of about 7,000 US classic Fabry patients (FY2025 10-K summary) in a market served by enzyme replacement and oral drugs; no published analyst estimate found. Draft used $500M; I cut it because PTC plans to launch a competing Fabry gene therapy (ST-920) in 2027 and AMT-191 has dose-limiting liver toxicity.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044.3,
+   "loeBasis": "12 years of biologic exclusivity from assumed approval in about early 2032.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 12,
+   "posRationale": "Phase 1 base rate for metabolic and rare disease is about 12 to 15%; cut to 8% because two mid-dose patients had dose-limiting liver enzyme rises, the top dose had earlier serious events, a safe and active dose is not yet established, and a competing gene therapy is filing first.",
+   "keyTrial": "Phase I/II NCT06270316, open label, three dose levels, 20 planned adults with classic Fabry disease (primary completion estimated Dec 2027).",
+   "efficacy": "11 patients (cutoff 2026-03-15): alpha-Gal A activity rose in a dose-dependent way (1 to 16.2x mean normal at low dose, 14.5 to 229.6x mid, 58.7 to 143.6x high); plasma lyso-Gb3 stable; all 11 withdrawn from enzyme replacement therapy.",
+   "safety": "Asymptomatic grade 3 liver enzyme elevations in two mid-dose patients, confirmed dose-limiting and resolved by end of May 2026 with immunosuppression; two serious events at the high dose reported in September 2025 (details not in the releases I opened); dosing paused, then resumed August 2026.",
+   "evidenceGaps": "No clinical outcomes (kidney, heart, pain); follow-up from about 3 to over 18 months; optimal dose and need for immunosuppression unclear.",
+   "nextCatalyst": "Updated results across all cohorts, 1H 2027.",
+   "competition": "Fabry is served by enzyme replacement (Fabrazyme, Elfabrio) and migalastat (Galafold). The closest rival is PTC's ST-920 (isaralgagene civaparvovec) gene therapy: PTC bought it in September 2026, expects to finish its rolling BLA in Q4 2026 and to launch in 2027. Sanofi's oral venglustat has finished two Phase 3 trials (PERIDOT, CARAT; results not found) and 4D Molecular's 4D-310 is in Phase 1/2.",
+   "categoryName": "Fabry disease: gene therapy and substrate reduction",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Fabrazyme (Sanofi), Elfabrio (Chiesi/Protalix), Galafold (Amicus), ST-920 (PTC Therapeutics), venglustat (Sanofi), 4D-310 (4D Molecular Therapeutics)",
+   "risks": [
+    "Liver toxicity limits usable dose",
+    "Crowded Fabry market with entrenched therapies",
+    "Competing gene therapy ST-920 reaches market first"
+   ],
+   "sources": [
+    {
+     "name": "uniQure Q2 2026 results press release (StockTitan)",
+     "date": "2026.07.29",
+     "url": "https://www.stocktitan.net/news/QURE/uni-qure-announces-second-quarter-2026-financial-results-and-phupgsyak4qg.html"
+    },
+    {
+     "name": "uniQure Q3 2026 results press release (SEC Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06270316 (AMT-191)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=AMT-191&pageSize=10"
+    },
+    {
+     "name": "PTC Therapeutics news list (ST-920 acquisition closed 2026-09-21; rolling BLA Q4 2026)",
+     "date": "2026.11.03",
+     "url": "https://www.stocktitan.net/news/PTCT/"
+    },
+    {
+     "name": "Sangamo news list (ST-920 rolling BLA, sale to PTC)",
+     "date": "2026.10.13",
+     "url": "https://www.stocktitan.net/news/SGMO/"
+    },
+    {
+     "name": "ClinicalTrials.gov venglustat Fabry studies (CARAT, PERIDOT)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=venglustat&query.cond=Fabry&pageSize=10"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "uniQure Form 10-Q for quarter ended 2026-09-30 (cover shares, balance sheet, debt, royalty financing)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/qure-20260930x10q.htm"
+  },
+  {
+   "name": "uniQure Q3 2026 financial results press release (8-K Exhibit 99.1)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm"
+  },
+  {
+   "name": "uniQure Q3 2026 results press release (StockTitan, with upcoming events and commercial readiness)",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/QURE/uni-qure-announces-third-quarter-2026-financial-results-and-provides-i2stzum7gog4.html"
+  },
+  {
+   "name": "10-Q XBRL: option activity (R44), RSUs (R45), anti-dilutive shares (R51)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/R44.htm"
+  },
+  {
+   "name": "uniQure pricing of upsized $225M public offering at $45.50 (StockTitan)",
+   "date": "2026.06.23",
+   "url": "https://www.stocktitan.net/news/QURE/uni-qure-announces-pricing-of-upsized-225-million-public-8p5hbldmy9i0.html"
+  },
+  {
+   "name": "StockAnalysis statistics, forecast and price history pages for QURE",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/qure/forecast/"
+  },
+  {
+   "name": "Finviz QURE quote page (news list, 52-week range, rating changes)",
+   "date": "2026.11.28",
+   "url": "https://finviz.com/quote.ashx?t=QURE"
+  },
+  {
+   "name": "SEC EDGAR 8-K filing list for uniQure (CIK 1590560)",
+   "date": "2026.11.28",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=QURE&type=8-K&dateb=&owner=include&count=10"
+  }
+ ],
+ "researchNotes": "VALUATION READ-OUT: the harness result on the draft inputs was $29.14 per diluted share (+30% vs $22.40); AMT-130 was worth $2,465M if approved and $1,382M risk-weighted. The draft's own 'model check' ($22.2 a share, AMT-130 PV before probability $1.85B) did not match the harness and led to a wrong 'Not cheap' verdict; I discarded it. With my changes (AMT-130 peak $1.6B, AMT-191 peak $0.4B, LOE tweaks, diluted shares 74.07M) I estimate by scaling the harness output (not re-run): AMT-130 about $1.22B, AMT-260 about $0.05B, AMT-191 about $0.01B, so equity about $2.0B and about $27 a share, +20% vs the price. The market price implies about 43% AMT-130 approval odds against my 58%. Sensitivity: counting the $502.1M royalty liability as debt with no offsetting royalty asset lowers value by about $6.8 a share to about $20, 10% below the price. The gap to the $58 mean target (13 analysts) needs roughly 80%+ approval odds and higher peak sales; I cannot support that on the evidence.\n\nCHANGES VS DRAFT: (1) Safety: 5 of 17 high-dose patients is 29%, not 17%; the company's 17% matches 5 of all 29 treated. (2) Peak sales cut to $1.6B (AMT-130) because the draft's $1.8B leaned on seed-note consensus I could not verify and needs 650 infusions a year from 25 to 30 centers. (3) AMT-191 peak cut to $0.4B and Fabry competition corrected (ST-920 added; lucerastat dropped because I found no late-stage program). (4) LOE for AMT-260 and AMT-191 corrected to 12 years from approval. (5) First-sales catalyst date moved to the window midpoint. (6) Diluted shares 74.07M. (7) Quarterly burn and runway wording corrected.\n\nCONFLICTS: (1) Cash: company reports $768.4M including $99.97M of non-current investments; StockAnalysis shows $668.5M (current only); I use the company figure. (2) 29 Sept move: StockAnalysis shows close $39.11 to $24.51 (-37.3%), matching StockTitan; a finviz headline says 64% (intraday). I use 37%. (3) Dose comparison at 48 months differs slightly between the 29 Sept release and the Q3 release; the company release is more credible. (4) Press-release dates on finviz are shifted by days for some items (BLA submission shown 30 Jul); I use StockTitan and the 8-K list (2026-09-02). (5) Analyst counts: finviz 10 analysts (mean $58.08) vs StockAnalysis 13 (mean $58.14); I use StockAnalysis. (6) The 52-week high of $51.72 is from finviz (date not shown); StockAnalysis closes show $45.28 on 2026-09-22.\n\nUNVERIFIED: advisory committee date (none announced; none on the FDA calendar as of 2026-11-24); UK MHRA decision date; first-sales timing; AMT-130 launch price; consensus sales path ($347M 2028, $967M 2030, $1.62B 2032 came from the seed notes); peak sales for AMT-260 and AMT-191; royalty cap, recourse and post-cap rights on the HemB SPV financing (10-Q defers to the annual report); Hercules rate and maturity after the 2026 amendment; Regenxbio royalty rate; total patients treated with AMT-130 (the draft's 51 is not in the sources I opened); venglustat Phase 3 results; the two high-dose AMT-191 serious events from September 2025. PDUFA 1 May 2027 is a Saturday. A 48-month data request could count as a major amendment and extend review by three months; not counted as a dated event.\n\nLEFT OUT: AMT-162 (SOD1 ALS; licensed from Apic Bio; 5 patients dosed, enrollment paused in September 2025 after a related serious event per the FY2025 10-K summary; absent from the Q2 and Q3 releases); the Hemgenix royalty (see above); preclinical platforms; the Corlieve contingent consideration ($18.7M fair value, up to $162.4M). Competitor events outside the catalyst list: PTC meets FDA on votoplam in Q1 2027; PTC expects to complete the ST-920 BLA in Q4 2026; Skyhawk's SKY-0515 Phase 2/3 reaches primary completion around May 2027.",
+ "valueCase": {
+  "whyCheap": "The stock fell from a 52-week high of $51.72 to $22.40. On 29 September 48-month data missed significance on the primary cUHDRS endpoint (44% slowing, p=0.144) and the shares fell 37% in one day (close $39.11 to $24.51). On 2 November FDA accepted the BLA but said it tentatively plans an advisory committee; the same agency had said in December 2025 and March 2026 that external-control data were not enough. Cash is $768.4M ($10.4 per diluted share), so the market pays about $0.9B for AMT-130 and the pipeline.",
+  "marketFears": [
+   "FDA or an advisory committee rejects accelerated approval built on 12 patients and an external control that loses 53% of its data by 48 months",
+   "The effect fades over time (80% cUHDRS slowing at 36 months, 44% at 48 months)",
+   "CNS inflammation in 5 of 17 high-dose patients and neurosurgical delivery slow the launch",
+   "A request for 48-month data delays the 1 May 2027 decision by three months"
+  ],
+  "closesGap": [
+   {
+    "event": "US confirmatory study screening starts (guided by end of 2026)",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "FDA advisory committee on AMT-130 (tentative, date not announced)",
+    "date": "2027-03-25"
+   },
+   {
+    "event": "Updated AMT-260 epilepsy and AMT-191 Fabry data (1H 2027)",
+    "date": "2027-04-01"
+   },
+   {
+    "event": "FDA action on AMT-130 BLA (PDUFA date)",
+    "date": "2027-05-01"
+   },
+   {
+    "event": "First AMT-130 commercial sales reported, if approved",
+    "date": "2028-01-04"
+   }
+  ],
+  "trapRisks": [
+   "Approval comes with a narrow label or burdensome confirmatory-trial terms, or the randomized trial fails to confirm the effect",
+   "Dilution after approval: a $200M raise at $22.40 would add about 8.9M shares (about 13% of the basic count)",
+   "Launch is slow because few neurosurgical centers can infuse patients, so sales trail the seed-note consensus of $347M in 2028 (unverified)",
+   "The royalty financier's claim on Hemgenix royalties (liability $502.1M) may leave nothing for shareholders, and recourse terms are unverified",
+   "A rejection leaves cash near $10 a share with a $40M to $60M quarterly burn"
+  ],
+  "financing": "Runway is about 13 quarters at the Q3 operating expenses of $59.7M and about 16 quarters at the trailing cash burn of about $48M a quarter (cash fell $42M in Q3); management guides into 2030. No raise is needed before approval; the $100M Hercules tranche becomes available on approval before 2027-09-30. A post-approval equity raise of $200M at the current price would add about 8.9M shares, about 13% of the basic count.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "My inputs (58% approval, $1.6B peak, 42% margin) give about $27 a share, 20% above the price; the market implies about 43% approval odds, and a real approval risk (contested external-control data, a planned advisory committee, a prior FDA reversal) explains that gap. If the royalty financing counts as debt with no offset, value falls to about $20."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ifezuntirgene inilparvovec (AMT-130)",
+  "reason": "AMT-130 for Huntington's disease is filed with priority review, but the BLA rests on 12 high-dose patients compared with a propensity-matched external control (53% missing data at 48 months), and the prespecified 48-month cUHDRS endpoint missed significance (44% slowing, p=0.144). FDA said twice that this kind of comparison was not sufficient before reversing in June 2026, an advisory committee is tentatively planned, and the follow-on epilepsy and Fabry programs are Phase 1 with 10% and 8% approval odds.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "FDA or an advisory committee rejects or delays accelerated approval, or demands a controlled trial, because the evidence is a small single-arm study against an external control and the 48-month primary endpoint missed significance",
+   "Safety and delivery limits: 5 of 17 high-dose patients (29%) had serious CNS inflammation events, and MRI-guided neurosurgery at specialist centers caps launch pace",
+   "Competing Huntington's programs (Novartis votoplam in a 770-patient Phase 3, PTC on an accelerated path, Prilenia pridopidine Phase 3) could set a stronger standard of care, and the Hemgenix royalty is already sold to a financier, so no second revenue leg backs the pipeline"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 80,
+  "annualBasis": "The record gives only total operating expenses ($59.7M a quarter, about $239M a year, Q3 2026 release) and does not split G&A from R&D, so I take opex less what the model actually charges in the next twelve months: AMT-130's $120M remaining cost (the $150M a year is that $120M squeezed into the 0.8 years to 2027.7, not a yearly run-rate) plus about $37.8M for AMT-260 and AMT-191, which leaves about $81M for G&A, research on no modelled drug (AMT-162, preclinical platforms, manufacturing) and pre-launch selling. Hemgenix revenue is not netted because $15.4M of 9M 2026 royalty payments go to the financier against $14.6M of Hemgenix license revenue.",
+  "untilYear": 2029.7,
+  "untilBasis": "Modelled AMT-130 launch of 2027.7 plus two years, with launch margins stepped at 40%, 60% and 80% of the full margin, and management's guide of cash into 2030 fits this; no partner or sales income covers cost sooner.",
+  "raiseUSDm": 0,
+  "raiseBasis": "To 2029.7 is 11.8 quarters, so flat opex of $59.7M a quarter is $704M, plus about $14M interest on the $50M Hercules loan (rate and maturity from the FY2025 10-K; the 2026 amended terms are unconfirmed), against cash of $768.4M, leaving about $50M spare. If launch build lifts opex 20%, need is about $860M and the gap is about $90M, which the $100M Hercules tranche (opens on approval before 2027-09-30) and first AMT-130 sales from 2027.7 cover. The $50M loan falls due 2030-10-01, after 2029.7, management guides cash into 2030, and the record says no raise is needed before approval, so I keep 0 (a post-approval raise is a risk, not a supported base case).",
+  "_checkNote": "The colleague netted $188M a year of modelled development from opex, but $150M of that is AMT-130's $120M total squeezed into 0.8 years, not a yearly run-rate; the next twelve months of model charge are about $158M, so the unmodelled cost is about $80M, not $50M. The 2029.7 funding year and the zero raise hold up against cash, guidance and the 2030 debt maturity."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "amt-130-huntingtons-disease",
+  "drug": "ifezuntirgene inilparvovec",
+  "indication": "Huntington's disease (early manifest adults)",
+  "evidence": "There is no randomized comparison for the filed dataset: the BLA compares 12 high-dose patients at 36 months with a propensity-matched Enroll-HD external control (53% of control data missing by 48 months); the prespecified 48-month cUHDRS primary endpoint missed (44% slowing, p=0.144), though 36-month cUHDRS slowing was 80% (nominal p=0.005, 15 patients) and TFC slowing 61% at 48 months (nominal p=0.008). The randomized part of the Phase I/II (10 high dose, 6 low dose, 10 sham) is not the basis of the filing.",
+  "vsStandard": "No approved therapy slows Huntington's disease, so the comparison is an external natural-history control, not standard of care, and the record has no head-to-head or cross-trial effect sizes for rivals. Novartis votoplam (770-patient Phase 3 ending 2030, PTC meeting FDA on an accelerated path in Q1 2027), Prilenia pridopidine (400-patient Phase 3 ending June 2028) and oral Skyhawk SKY-0515 (120-patient Phase 2/3 ending May 2027) are all later or unproven, while AMT-130 is the only one-time therapy near approval but needs MRI-guided brain surgery.",
+  "mechanism": "Not validated in this disease: the record shows no approved huntingtin-lowering drug and cites no human genetics supporting HTT lowering as a treatment, so the mechanism (AAV5 delivering a microRNA that lowers HTT mRNA) rests on this program's own data, with CSF neurofilament light flat (6% below baseline at 36 months, 4% above at 48).",
+  "path": "BLA for accelerated approval accepted 2026-11-02 with priority review and a PDUFA date of 2027-05-01, with Breakthrough, RMAT and Fast Track designations; FDA said in December 2025 and March 2026 that external-control data were not sufficient, reversed in June 2026 to accept 36-month data as the primary basis, and tentatively plans an advisory committee. A randomized confirmatory trial (about 200 patients, 2:1 vs standard of care, TFC at 36 months) is aligned with FDA but US screening has not started (guided by end of 2026).",
+  "risk": "FDA or the advisory committee rejects the 12-patient external-control package, or demands a randomized trial first, given the missed 48-month primary endpoint and serious CNS inflammation in 5 of 17 high-dose patients (29%).",
+  "provesIt": {
+   "event": "FDA advisory committee vote on the AMT-130 BLA (tentative, no date announced; the record's date is an estimate), followed by the PDUFA action on 2027-05-01",
+   "date": "2027-03-25"
+  },
+  "_checkNote": "Contested stands: the prespecified primary endpoint missed against an external control and FDA twice called that package insufficient, so no lower grade exists and no condition for a higher one is met. I corrected text the record does not support: it never states a human-genetics basis for HTT lowering, it does not call votoplam oral or show the rivals as clearly later than a May 2027 PDUFA, and the advisory date is only an estimate."
+ }
+}

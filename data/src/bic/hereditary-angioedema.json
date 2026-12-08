@@ -1,0 +1,278 @@
+{
+ "id": "hereditary-angioedema",
+ "drugToBeat": {
+  "drug": "Takhzyro (lanadelumab)",
+  "company": "Takeda",
+  "why": "It is the injectable prophylaxis standard with the longest record (US approval 2018), about $1.5 billion of annual sales and an 87% attack reduction in HELP, and no challenger has beaten it in a randomized head-to-head trial."
+ },
+ "incumbentFlaw": "It needs an injection every 2 weeks (every 4 weeks only after 6 months of control), and only 44% of patients were attack-free over 26 weeks in HELP (the 300 mg every 2 weeks arm had 27 patients). Injection site reactions were 56% versus 34% on placebo.",
+ "scores": [
+  {
+   "drug": "Takhzyro (lanadelumab)",
+   "company": "Takeda",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "HELP: 87% attack reduction, 44% attack-free, injection every 2 weeks, injection site reactions 56%."
+  },
+  {
+   "drug": "Andembry (garadacimab)",
+   "company": "CSL",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "VANGUARD (n=64): 89.2% reduction, 62% attack-free, monthly dosing, no label warnings; CSL-funded indirect comparisons favor it over Takhzyro."
+  },
+  {
+   "drug": "Orladeyo (berotralstat)",
+   "company": "BioCryst",
+   "tracked": false,
+   "efficacy": 1,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "APeX-2: 44.2% reduction, the weakest efficacy in the class; GI effects and QTc rise above the labeled dose; daily oral capsule."
+  },
+  {
+   "drug": "lonvoguran ziclumeran",
+   "company": "Intellia Therapeutics",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "HAELO (n=80, NEJM): 87% reduction after one infusion, no serious or grade 3 or higher events in the drug arm, but infusion reactions are common (55% per company record, unverified), the edit is permanent and median follow-up is 7.5 months."
+  },
+  {
+   "drug": "deucrictibant XR (prophylaxis)",
+   "company": "Pharvaris",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "CHAPTER-3 (n=85): 83% reduction (87% in Type 1/2, post hoc) from a once-daily pill, about double Orladeyo; grade 3 and 4 event details unpublished."
+  },
+  {
+   "drug": "deucrictibant IR (on-demand)",
+   "company": "Pharvaris",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "RAPIDe-3 (n=134 crossover): median 1.28 hours to symptom relief versus more than 12 hours on placebo with one 20 mg capsule; scored against on-demand drugs (Ekterly, icatibant), not prophylaxis."
+  },
+  {
+   "drug": "deucrictibant (acquired angioedema)",
+   "company": "Pharvaris",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 2,
+   "note": "Only 7 patients in investigator studies (3 in a randomized crossover); efficacy score is a neutral placeholder because no company controlled data exist until CREAATE part 1 in Q1 2027."
+  },
+  {
+   "drug": "Ekterly (sebetralstat)",
+   "company": "KalVista (Chiesi)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "KONFIDENT label: median 2.0 hours to symptom relief at 600 mg (two tablets); CYP3A4 interaction limits and QTc rise of 10.4 ms at 2.5 times the top dose."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "FAST-2 (NCT00500656)",
+   "comparison": "Icatibant 30 mg subcutaneous versus oral tranexamic acid for acute HAE attacks, adults",
+   "status": "Completed (primary completion 2006-07-25)",
+   "readout": "2006",
+   "result": "Median time to onset of symptom relief 2.0 hours (n=36) versus 12.0 hours (n=38), hazard ratio 3.48 (95% CI 1.90 to 6.36), p<0.001. This is the only completed randomized active-versus-active HAE trial found, and it is old and does not involve any tracked drug.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT00500656"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "NTLA",
+   "assetId": "lonvo-z-hae",
+   "drug": "lonvoguran ziclumeran",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "One 50 mg infusion gave an 87% attack reduction versus placebo in HAELO (n=80, 95% CI 78% to 93%), equal to Takhzyro's 87% in HELP and Andembry's 89.2% is higher, and replaces dosing every 2 weeks; the company's 62% attack-free and therapy-free figure is a different endpoint from Takhzyro's 44% attack-free and was not in the NEJM abstract (unverified).",
+   "against": "Takhzyro (lanadelumab); also Andembry (89.2%).",
+   "proofEvent": "FDA decision on the BLA (Priority Review), then label terms (boxed warning or REMS), long-term durability and liver safety data.",
+   "proofDate": "2027-03-10",
+   "proofDateLabel": "FDA decision (PDUFA) 10 Mar 2027",
+   "whatWouldDisprove": "A late safety signal (liver, infusion or off-target effects), a restrictive label, or loss of attack control in longer follow-up; efficacy is only equal to injectables and no indirect comparison exists, so any claim rests on one-time dosing and its safety. Multi-year durability plus a clean label would support an upgrade to Leading candidate."
+  },
+  {
+   "ticker": "PHVS",
+   "assetId": "deucrictibant-xr-hae-prophylaxis",
+   "drug": "deucrictibant XR (prophylaxis)",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "A once-daily oral tablet cut attacks 83% versus placebo in CHAPTER-3 (n=85), nearly double Orladeyo's 44.2% and close to Takhzyro's 87%; 45% were attack-free over 24 weeks.",
+   "against": "Takhzyro for overall class leadership; Orladeyo as the oral incumbent.",
+   "proofEvent": "US NDA submission (H1 2027) and FDA decision, including published absolute attack rates and grade 3 and 4 event details.",
+   "proofDate": "2028-06-30",
+   "proofDateLabel": "FDA decision, H1 2028 (company estimate)",
+   "whatWouldDisprove": "A label with liver, QT or lab warnings, or CHAPTER-4 long-term data showing lost efficacy or a safety signal; it also trails Takhzyro and Andembry on efficacy in cross-trial terms and needs daily dosing, so at best it is best oral, not best overall."
+  },
+  {
+   "ticker": "PHVS",
+   "assetId": "deucrictibant-ir-hae-on-demand",
+   "drug": "deucrictibant IR (on-demand)",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Median 1.28 hours to symptom relief with one 20 mg capsule versus 2.0 hours for Ekterly's label (600 mg) and 2.0 hours to 50% symptom reduction for icatibant; relief endpoints differ between trials.",
+   "against": "Ekterly (sebetralstat) and generic icatibant for on-demand use; Takhzyro remains the drug to beat for prophylaxis.",
+   "proofEvent": "FDA action on the NDA, with the label's interaction and QT language, and early launch uptake versus Ekterly.",
+   "proofDate": "2027-04-23",
+   "proofDateLabel": "FDA action date 23 Apr 2027",
+   "whatWouldDisprove": "A Complete Response Letter or a label with CYP3A4 or QT limits like Ekterly's, or weak uptake against Ekterly (about 21 months ahead) and generic icatibant."
+  },
+  {
+   "ticker": "PHVS",
+   "assetId": "deucrictibant-aae-c1inh",
+   "drug": "deucrictibant (acquired angioedema)",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "No therapy is approved for acquired angioedema, so success would give the first labeled option; investigator data are 0.0 attacks per month on drug versus 2.0, 0.6 and 1.0 on placebo in 3 crossover patients.",
+   "against": "Off-label icatibant, C1 inhibitors, Takhzyro and rituximab (no approved drug exists).",
+   "proofEvent": "CREAATE part 1 topline (XR versus placebo, about 24 patients, 12 weeks).",
+   "proofDate": "2027-03-31",
+   "proofDateLabel": "Q1 2027 (company guidance)",
+   "whatWouldDisprove": "No clear attack reduction versus placebo in part 1 of CREAATE; with about 24 patients, a miss could also reflect small-sample noise."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "Andembry (garadacimab)",
+   "company": "CSL",
+   "why": "Highest placebo-controlled attack reduction in the class (89.2%, 62% attack-free, monthly, no label warnings), and a CSL-affiliated MAIC found fewer moderate or severe attacks than Takhzyro every 2 weeks (RR 0.25, 95% CI 0.07 to 0.84) and fewer attacks overall than Takhzyro every 4 weeks (RR 0.29); a Takeda-authored letter disputes it."
+  },
+  {
+   "drug": "navenibart",
+   "company": "BioCryst",
+   "why": "A long-acting kallikrein antibody dosed every 3 or 6 months in the 157-patient Phase 3 ALPHA-ORBIT; if it matches the 87% to 89% class level it would be the least frequent injectable, with topline guided for Q3 2027 and no controlled data yet."
+  },
+  {
+   "drug": "Ekterly (sebetralstat)",
+   "company": "KalVista (Chiesi)",
+   "why": "The only approved oral on-demand drug and the incumbent deucrictibant IR must beat on the same oral route (2.0 hours to relief on the label); an unanchored MAIC found IV recombinant C1 inhibitor resolved attacks faster (HR 4.52), so it is not the class leader on every endpoint."
+  },
+  {
+   "drug": "ADX-324",
+   "company": "ADARx Pharmaceuticals",
+   "why": "An siRNA against prekallikrein in Phase 3 STOP-HAE (estimated n=90, primary completion November 2027) that could offer infrequent dosing like lonvo-z; no controlled efficacy data have been reported."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Class record and company record (company releases, DailyMed labels, NEJM and Lancet abstracts), fact-checked 25 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=15f99d8c-efe7-4f7d-aa20-0d0f1e30c6e8",
+   "date": "2026-11-25"
+  },
+  {
+   "name": "PubMed 42294842: HAELO, lonvoguran ziclumeran in HAE, NEJM 2026 (87% reduction, 52 vs 28 patients, median follow-up 7.5 months)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42294842"
+  },
+  {
+   "name": "Intellia 8-K exhibit: BLA accepted with Priority Review, PDUFA 10 Mar 2027, no advisory committee planned",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001652130/000119312526448673/ntla-ex99_1.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov: FAST-2 icatibant versus tranexamic acid (NCT00500656)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT00500656"
+  },
+  {
+   "name": "ClinicalTrials.gov: HAE randomized studies, active-comparator arm search (only FAST-2 compares two different drugs)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=hereditary+angioedema&query.term=AREA[DesignAllocation]RANDOMIZED&pageSize=100"
+  },
+  {
+   "name": "ClinicalTrials.gov: lanadelumab studies, placebo comparators only",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=lanadelumab&query.cond=angioedema&pageSize=50"
+  },
+  {
+   "name": "ClinicalTrials.gov: garadacimab, donidalorsen, berotralstat, sebetralstat, navenibart studies, no randomized drug-versus-drug trial",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=garadacimab+OR+donidalorsen+OR+berotralstat+OR+sebetralstat+OR+navenibart&pageSize=60"
+  },
+  {
+   "name": "ClinicalTrials.gov: deucrictibant studies (query.intr=deucrictibant), no active comparator arms",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=deucrictibant&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov: HAELO and other NTLA-2002 studies, saline comparator only",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=NTLA-2002&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov: ALPHA-ORBIT navenibart (NCT06842823), placebo-controlled",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06842823"
+  },
+  {
+   "name": "PubMed 40434599: Bayesian NMA of long-term prophylaxis, garadacimab versus lanadelumab, C1 inhibitor and berotralstat (CSL-funded), Drugs R D 2025",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40434599"
+  },
+  {
+   "name": "PubMed 40637159: MAIC of garadacimab versus lanadelumab (CSL-affiliated authors), J Comp Eff Res 2025",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40637159"
+  },
+  {
+   "name": "PubMed 42895650: Takeda-authored letter on the garadacimab versus lanadelumab MAIC, J Comp Eff Res 2026",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42895650"
+  },
+  {
+   "name": "PubMed 42068479: MAIC of recombinant C1 inhibitor versus sebetralstat for on-demand treatment, Adv Ther 2026",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42068479"
+  },
+  {
+   "name": "PubMed 40089800: NMA and MAIC of sebetralstat versus recombinant C1 inhibitor, Allergy Asthma Clin Immunol 2025",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40089800"
+  },
+  {
+   "name": "DailyMed: ANDEMBRY label (VANGUARD 89.2% reduction, no warnings)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07b0b671-db81-49f0-a402-0c0219db7fa2"
+  }
+ ],
+ "notes": "Skeptic pass 26 Nov 2026. No randomized head-to-head trial between two modern HAE drugs exists, completed or ongoing, in the ClinicalTrials.gov searches run here (HAE randomized studies, lanadelumab, garadacimab, donidalorsen, berotralstat, sebetralstat, navenibart, NTLA-2002 and deucrictibant queries); all pivotal trials are placebo-controlled, and the only active-comparator trial found is the 2006 FAST-2 (icatibant versus tranexamic acid, n=36 versus 38, confirmed on the registry). A withdrawn Berinert comparison (NCT04898309), a two-formulation C1 inhibitor PK study (NCT01760343), a navenibart presentation PK study (NCT07635095, same drug) and a single-arm garadacimab switch study (NCT06806657) are not head-to-head. NCT06346899 (lanadelumab and icatibant in China) has no typed arms and is treated as unverified and not a comparison. Indirect evidence is thin and mostly sponsor-linked: a CSL-funded NMA and a MAIC by CSL-affiliated authors favor garadacimab over lanadelumab and berotralstat, a Takeda-authored letter disputes it, and a garadacimab versus donidalorsen MAIC is only cited as an ISPOR 2025 poster (unverified). A PubMed search for network or indirect comparisons including lonvo-z, deucrictibant or donidalorsen returned zero hits. No drug is rated Best in class (proven) or Leading candidate after the skeptic review. Lonvo-z was downgraded from Leading to Possible: its efficacy equals Takhzyro's (87%) and trails Andembry's, its only edge is one-time dosing, there is no indirect comparison, follow-up is a median 7.5 months in 52 treated patients, the edit is permanent, and its safety record outside the NEJM abstract (infusion reaction rate, liver data) is unverified. Cross-trial caveats: baseline attack rates, run-in rules, attack definitions, follow-up windows (lonvo-z counts weeks 5 to 28 and 71% were already on prophylaxis) and population (CHAPTER-3 includes normal C1 inhibitor patients) differ, and lonvo-z's 62% attack-free and therapy-free is not the same endpoint as Andembry's or Takhzyro's attack-free rate. Takhzyro is chosen as drug to beat for the largest sales and longest record; a case exists for Andembry on cross-trial efficacy. The class mixes prophylaxis and on-demand drugs, so deucrictibant IR is judged against Ekterly and icatibant, and its 1.28 hours versus Ekterly's 2.0 hours label figure (company record cites 1.61 hours for the 300 mg dose) uses different relief definitions. The AAE efficacy score is a neutral placeholder. Verified this pass: HAELO NEJM abstract numbers, Takhzyro label HELP figures (87%, 44% attack-free, 56% versus 34% injection site reactions), lonvo-z PDUFA 10 Mar 2027 and no advisory committee. Still unverified: HAELO 62% versus 11% and the 55% infusion reaction rate, CHAPTER-3 CI and grade 3 and 4 counts, navenibart ALPHA-SOLAR numbers, and the Ekterly pediatric NDA submission.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "lonvoguran ziclumeran",
+   "was": "Leading candidate",
+   "now": "Possible candidate",
+   "reason": "Efficacy only equals Takhzyro (87% in both) and trails Andembry (89.2%); the edge is one-time dosing with no indirect comparison, 52 treated patients, median 7.5 months of follow-up, a permanent edit and an unverified infusion reaction rate. The Leading definition needs a consistent efficacy advantage or a clear dosing or safety advantage backed by indirect or large-gap cross-trial data, which is not met."
+  },
+  {
+   "drug": "lonvoguran ziclumeran",
+   "was": "Edge text cited 62% attack-free and therapy-free as a company figure",
+   "now": "Marked as not in the NEJM abstract (unverified) and noted Andembry's 89.2% is higher",
+   "reason": "The HAELO NEJM abstract opened this pass reports no attack-free rate; the figure is not like-for-like with Takhzyro's 44% attack-free."
+  },
+  {
+   "drug": "lonvoguran ziclumeran (score note)",
+   "was": "HAELO (n=80): 87% reduction ... infusion reactions are common (55% per company brief)",
+   "now": "Added NEJM attribution and 'unverified' to the 55% infusion reaction figure; scores unchanged",
+   "reason": "The 55% rate was not in the abstract opened; scores of 4, 3, 5, 4 still fit the verified facts."
+  },
+  {
+   "drug": "Class notes and sources",
+   "was": "Headline notes said lonvo-z was rated Leading on dosing advantage; no Best in class or Leading rating was challenged",
+   "now": "Notes now state no drug is Best in class (proven) or Leading candidate; added registry searches for lanadelumab, garadacimab, donidalorsen, berotralstat, sebetralstat and navenibart (no randomized drug-versus-drug trial), HAELO PubMed and Intellia 8-K sources, and noted NCT06346899, NCT06806657 and NCT07635095 are not head-to-head",
+   "reason": "Confirms head-to-head list is complete: FAST-2 (n=36 vs 38, HR 3.48) remains the only randomized active-versus-active trial."
+  },
+  {
+   "drug": "Andembry MAIC (otherContenders)",
+   "was": "CSL-funded MAIC",
+   "now": "MAIC by CSL-affiliated authors",
+   "reason": "The PubMed record shows CSL employee authors and a CSL-paid consultant but no funding statement, so 'CSL-funded' was not confirmed for the MAIC (the NMA funding claim is left as in the class record)."
+  }
+ ]
+}

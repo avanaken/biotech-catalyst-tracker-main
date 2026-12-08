@@ -1,0 +1,535 @@
+{
+ "ticker": "RAPP",
+ "name": "Rapport Therapeutics Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Boston, Massachusetts",
+ "website": "https://www.rapportrx.com",
+ "status": "independent",
+ "statusNote": "No takeover, merger or tender offer found. Checked the stocktitan and finviz headline lists (latest item 2026-11-24), the SEC 8-K list through 2026-11-04 (Items 1.01, 2.02, 2.03, 3.02, 5.07, 7.01, 8.01 only), and the Q3 2026 10-Q. Press release says Nasdaq: RAPP.",
+ "profile": "clinical_stage",
+ "oneLiner": "Clinical-stage neuroscience company developing RAP-219, an oral small molecule that selectively blocks the TARPγ8-bound AMPA receptor, for focal onset seizures and bipolar mania.",
+ "whyOnList": "The stock trades at $25.32, 52% below its $52.93 high, and 16 analysts average a $64.21 target, so a price screen flags it as cheap. Cash less the $172.5M of convertible notes is 43% of the market cap, so the market pays about $868M for the pipeline. Catalysts in the next 18 months are open-label long-term epilepsy data (6 Dec 2026), an FDA end-of-Phase 2 meeting on bipolar mania (Q1 2027) and guidance on epilepsy topline timing (about mid-2027); pivotal epilepsy data are not due before late 2029.",
+ "therapeuticAreas": [
+  "Neurology",
+  "Psychiatry"
+ ],
+ "market": {
+  "price": 25.32,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1511.1,
+  "sharesBasicM": 59.68,
+  "sharesDilutedM": 63.94,
+  "sharesNote": "Basic: 48.09M shares at 2026-09-30 plus 9,761,905 public shares and 1,428,571 private-placement shares from the October offerings (closed 2026-11-02) equals the 59,279,630 on the 10-Q cover at 2026-11-02, so the cover includes the offerings. Add about 0.40M shares for roughly $10M of November at-the-market sales at $25.05, which the Q3 release reports after the cover count (worst-case double count 0.7%). Diluted adds 1.19M pre-funded warrants ($0.001 exercise), about 3.0M from options by the treasury method at $25.32 (7.95M options at $16.72 average strike: 2.23M granted in 2026 at $28.92 are mostly out of the money; the other 5.72M average about $12 strike), and 0.07M unvested RSUs. The 6.44M shares under the $172.5M convertible notes (conversion price $26.775, above $25.32) are excluded. Cash = $395.0M at 2026-09-30 plus about $420.7M of October offering and November at-the-market net proceeds, as stated in the company's unaudited estimate of $815.4M at 2026-11-03; that estimate does not deduct October to November burn (about $14M a month).",
+  "cashUSDm": 815.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 172.5,
+  "debtNote": "2.25% convertible senior notes due 2032-12-01 at face value, after the underwriters' option was exercised in full. Out of the money at $25.32 (conversion price $26.775, 27.5% premium to $21.00), so counted as debt and its 6.44M shares are left out of diluted shares. Settlement is physical (shares), irrevocably elected effective 2026-10-30. Company may redeem for cash on or after the later of 2030-12-06 and 60 days after specified RAP-219 trial data, if the stock trades at or above $34.81 (130% of conversion price) for 20 of 30 trading days. Lease liabilities of $9.4M are excluded.",
+  "quarterlyOpexUSDm": 44.1,
+  "runwayGuidance": "Management expects cash to fund operating expenses and capital expenditures through the end of 2029 (Q3 2026 press release, 2026-11-04). Management says this covers the two epilepsy and two bipolar Phase 3 trials, the PGTCS trial and the long-acting injectable readout.",
+  "ltmRevenueUSDm": 20,
+  "consensusPriceTargetUSD": 64.21,
+  "analystRatingSummary": "16 analysts: 15 Strong Buy, 1 Buy, 0 Hold; mean target 64.21, median 63.50, range 47 to 89 (stockanalysis.com, Nov 2026; finviz shows 14 analysts)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. The Tenacia China license ($308M sales milestones and royalties) is valued inside the focal seizure line. RAP-641, the long-acting injectable and hearing programs carry no value in the model.",
+ "thesis": {
+  "bull": [
+   "The Phase 3 FOCUS 1 and FOCUS 2 trials repeat the open-label Phase 2a seizure reductions (71% in electrographic long episodes, 78% in clinical seizures) against placebo, and RAP-219 becomes a standard adjunct in focal epilepsy.",
+   "The 22-day half-life supports a monthly long-acting injectable launched 18 to 36 months after the oral; management's market research says it could double epilepsy sales, and its patents could run past the 2036 composition-of-matter patent.",
+   "The bipolar mania Phase 3 trials, run at a higher 1.25 mg dose with global sites to control placebo, show the roughly 4-point YMRS (Young Mania Rating Scale) gap they are powered for, adding a second large indication.",
+   "$815M of cash funds the epilepsy and bipolar Phase 3 programs through 2029 without another raise."
+  ],
+  "bear": [
+   "The only epilepsy efficacy data are 30 open-label patients with implanted neurostimulators; placebo-controlled adjunctive epilepsy trials usually show much smaller effects than 71 to 78%.",
+   "Both FOCUS trials list primary completion of July 2029, so launch is about 2031 with roughly 9 years of patent life left after a 2036 composition-of-matter expiry plus extension.",
+   "The bipolar mania Phase 2 won on a 3.1-point YMRS difference at p=0.045, with agitation 16.7% vs 9.4% and adverse-event discontinuations 3.2% vs 0.8%; the Phase 3 dose (1.25 mg) is untested in mania.",
+   "Xenon's azetukalner has an NDA filed in September 2026 and targets launch in early 2028, and Xcopri is entrenched, so RAP-219 would be the third or fourth new focal seizure option.",
+   "The company raised $432M gross ($410.7M net, including $172.5M of convertible notes) at $21.00 in late October and has an at-the-market program; another raise before or at launch is likely."
+  ],
+  "keyDebate": "Will RAP-219 beat placebo in focal epilepsy by 30% or more in two Phase 3 trials, given that the supporting data are 30 open-label patients?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-06",
+   "windowEnd": "2026-12-06",
+   "dateLabel": "6 Dec 2026",
+   "certainty": "fixed",
+   "event": "Interim long-term open-label safety and effectiveness data for RAP-219 in focal onset seizures at the American Epilepsy Society meeting (Poster 2.510, Denver); two more Phase 2a analyses on 7 Dec (posters 3.297 and 3.298).",
+   "assetId": "rap-219-focal-onset-seizures",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Seizure reductions hold at 3 to 6 months of exposure, with no new safety signal beyond mild dizziness and headache and low discontinuation.",
+   "sourceUrl": "https://www.stocktitan.net/news/RAPP/rapport-to-present-new-long-term-open-label-safety-data-in-focal-prww8v8cg1lg.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "End-of-Phase 2 FDA meeting for bipolar mania and the Phase 3 design (two parallel trials; management has also spoken of three trials to get two positives; dose likely raised to 1.25 mg).",
+   "assetId": "rap-219-bipolar-mania",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "FDA accepts the 1.25 mg dose, a roughly 4-point YMRS effect size and two pivotal trials, with no request for an extra Phase 2.",
+   "sourceUrl": "https://www.stocktitan.net/news/RAPP/rapport-therapeutics-reports-third-quarter-2026-financials-and-2hu2fky9g8ln.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "Phase 3 trial start in primary generalized tonic-clonic seizures (PGTCS).",
+   "assetId": "rap-219-pgtcs",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "First patient dosed on schedule with a pivotal design agreed with the FDA.",
+   "sourceUrl": "https://www.stocktitan.net/news/RAPP/rapport-therapeutics-reports-third-quarter-2026-financials-and-2hu2fky9g8ln.html"
+  },
+  {
+   "date": "2027-07-15",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Around mid-2027",
+   "certainty": "guided",
+   "event": "Management expects to be able to guide the timing of FOCUS 1 and FOCUS 2 topline data (CEO at the Stifel conference, Nov 2026).",
+   "assetId": "rap-219-focal-onset-seizures",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Topline guided for 2H 2029 or earlier (registry primary completion is July 2029); guidance of 2030 pushes launch past 2031.",
+   "sourceUrl": "https://stockanalysis.com/stocks/rapp/transcripts/794464-stifel-2026-healthcare-conference-2026/"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027",
+   "certainty": "guided",
+   "event": "Initial Phase 1 pharmacokinetic data for the RAP-219 long-acting injectable (target 30-day dosing interval; Phase 1 NCT07923097, n=60, started Nov 2026).",
+   "assetId": "rap-219-focal-onset-seizures",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Steady monthly exposure matching oral levels, no dose dumping, acceptable injection-site tolerability.",
+   "sourceUrl": "https://www.stocktitan.net/news/RAPP/rapport-therapeutics-reports-third-quarter-2026-financials-and-2hu2fky9g8ln.html"
+  },
+  {
+   "date": "2027-09-17",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "Q3-Q4 2027 (estimate)",
+   "certainty": "estimated",
+   "event": "Read-across: FDA decision on Xenon's azetukalner for focal seizures (NDA submitted Sep 2026; standard review implies about Sep 2027; FDA acceptance and PDUFA date not confirmed in sources opened; Xenon targets launch in early 2028).",
+   "assetId": "rap-219-focal-onset-seizures",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Approval with a broad adjunctive label and premium pricing confirms the market RAP-219 would enter; a delay or narrow label hurts the class.",
+   "sourceUrl": "https://stockanalysis.com/stocks/xene/"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "Start of two pivotal Phase 3 trials in acute bipolar mania.",
+   "assetId": "rap-219-bipolar-mania",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Both trials start on schedule, funded within the 2029 runway.",
+   "sourceUrl": "https://www.stocktitan.net/news/RAPP/rapport-therapeutics-reports-third-quarter-2026-financials-and-2hu2fky9g8ln.html"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "Preliminary Phase 1 results for RAP-641 (α6 nicotinic receptor program for chronic pain and migraine; Phase 1 start planned, IND cleared).",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Clean single-dose safety and target engagement supporting a Phase 2 start.",
+   "sourceUrl": "https://www.stocktitan.net/news/RAPP/rapport-therapeutics-reports-third-quarter-2026-financials-and-2hu2fky9g8ln.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "rap-219-focal-onset-seizures",
+   "drug": "RAP-219",
+   "brand": "none",
+   "codes": "RAP-219",
+   "indication": "Drug-resistant focal onset seizures (adjunctive therapy in adults)",
+   "modality": "small molecule",
+   "target": "TARPγ8-bound AMPA receptor (AMPAR)",
+   "mechanism": "Negative allosteric modulator that blocks AMPA receptors only when they carry the TARPγ8 subunit, concentrated in hippocampus and cortex, aiming for seizure control with less sedation than perampanel.",
+   "stage": "Phase 3",
+   "stageDetail": "FOCUS 1 (n=333, started 2026-06-05) and FOCUS 2 (n=312, started 2026-09-01) are enrolling; both list primary completion July 2029 and study completion September 2029. Tenacia began recruiting its China Phase 3 in Q4 2026.",
+   "designations": "None disclosed in the Q3 2026 release, the pipeline page or the Nov 2026 conference transcripts.",
+   "rights": "Rapport owns worldwide rights except mainland China, Hong Kong, Macau and Taiwan, licensed to Tenacia (US$20.0M upfront received; up to $308.0M contingent sales milestones plus first-commercial-sale milestones; tiered royalties mid-single to mid-teens; Tenacia shares global trial costs at an undisclosed percentage). Rapport owes Janssen mid-to-high single-digit royalties on worldwide net sales, up to $76.0M development milestones (none paid as of the FY2025 10-K) and up to $40.0M sales milestones.",
+   "econType": "mixed",
+   "netMarginPct": 42,
+   "econNote": "Sales split of the $1.5B peak: US 67%, Europe and Japan 20%, China 13%. US: 59% pre-tax margin for a specialty neurology drug less 7% Janssen royalty = 52. Europe and Japan: assumed part self-commercialized, part partnered = 35. China (Tenacia): about 10% average royalty less 7% owed to Janssen = 3 (assumes Janssen's royalty applies to Tenacia sales; unverified). Blend 0.67 x 52 + 0.20 x 35 + 0.13 x 3 = 42. The 7% Janssen rate is my midpoint of 'mid-to-high single digit' (FY2025 10-K).",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Bottom-up: about 72k US patients at peak (12% of ~600k drug-resistant focal patients) x ~$13k net per year = ~$0.95B US, plus ~$0.3B Europe and Japan and ~$0.2B China. Anchor: SK Biopharmaceuticals, maker of Xcopri, reports TTM revenue of KRW 928B (roughly US$0.65B at about 1,400 KRW per dollar; FX is my assumption) about 6.5 years after launch. No sell-side peak estimate found; stockanalysis shows 2027-2028 revenue estimates only to paid users. Long-acting injectable upside excluded. First pass used $1.8B; I cut it because a launch in 2031 behind Xcopri and azetukalner supports a lower penetration than 15%.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.4,
+   "yearsToPeak": 6,
+   "loeYear": 2040.5,
+   "loeBasis": "Composition-of-matter patent family expires 2036 before extension (FY2025 10-K; two further families expire 2037). Assumes about 4.5 years of patent term extension (capped at 5 years and 14 years from approval); exact expiry month not disclosed. New chemical entity exclusivity ends about 2036. Long-acting injectable patents could extend this; no expiry dates disclosed.",
+   "remainingDevCostUSDm": 330,
+   "milestonesUSDm": 308,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 50,
+   "posRationale": "Base 50% for Phase 3 in neurology. Up for a validated class (perampanel, an AMPA blocker, is approved in focal seizures), very large open-label Phase 2a effects, and a Phase 3 that management says is powered conservatively for a 30 to 35% placebo-adjusted effect. Down because Phase 2a was open-label in 30 patients with neurostimulators and two separate trials must both win. Next decisive event is topline in about late 2029; approval 45% after a 90% filing and review factor.",
+   "keyTrial": "FOCUS 1 (NCT07563881, n=333; high dose, medium dose, placebo 1:1:1) and FOCUS 2 (NCT07594119, n=312; medium dose, low dose, placebo 1:1:1): Phase 3, quadruple-masked, placebo-controlled, 14-week double-blind period, adults 18 to 75 on 1 to 3 maintenance antiseizure drugs; primary endpoint median percent change in seizure frequency, with the 50% responder rate reported alongside.",
+   "efficacy": "Phase 2a (open-label, n=30, implanted RNS neurostimulator; American Academy of Neurology, Apr 2026): median reduction 71% in electrographic long episodes and 78% in clinical seizures, 24% seizure-free; weeks 9-12 median reduction 80% (long episodes) and 90% (clinical seizures); weeks 13-16 68% and 59%. P-values (0.0001 and 0.01), the 85.2% and 72% responder rates from the first pass are unverified this session.",
+   "safety": "Phase 2a safety from the first pass (not re-verified this session): no serious adverse events, dizziness 26.7%, headache 16.7%, all mild to moderate, 86.7% completed dosing. Management reports about 250 subjects exposed across programs with no sedation or metabolic signal. No placebo-controlled epilepsy safety data. Estimated half-life 22 days.",
+   "evidenceGaps": "No randomized epilepsy data, a small and highly refractory device population, and Phase 3 doses not disclosed in mg. The Phase 3 population (1 to 3 antiseizure drugs) is less refractory than Phase 2a, which may change both drug effect and placebo response.",
+   "nextCatalyst": "Interim long-term open-label data at AES on 2026-12-06; guidance on Phase 3 topline timing expected around mid-2027.",
+   "competition": "Xcopri (SK Biopharmaceuticals) leads the newer adjunctive drugs; azetukalner (Xenon) has an NDA filed Sep 2026 for a likely early 2028 launch, and Biohaven's BHV-7000 and Praxis' vormatrigine are behind (status of these two not re-checked this session). RAP-219 would launch about 3 years after azetukalner and must show a clear efficacy or tolerability edge.",
+   "categoryName": "Focal onset seizures: adjunctive anti-seizure medicines",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Xcopri (cenobamate, SK Biopharmaceuticals), Briviact (brivaracetam, UCB), Fycompa (perampanel, Eisai), azetukalner (Xenon, NDA filed), BHV-7000/opakalim (Biohaven), vormatrigine (Praxis), SPN-817 (Supernus)",
+   "risks": [
+    "Placebo-controlled effect much smaller than the open-label 71 to 78%",
+    "Two Phase 3 trials must both win; enrollment is slow (primary completion July 2029) and could slip",
+    "Dizziness and other CNS side effects at higher doses",
+    "Only about 9 years of patent life after a 2031 launch"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07563881 (FOCUS 1)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07563881",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07594119 (FOCUS 2)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07594119",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "ClinicalTrials.gov study list for RAP-219",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=RAP-219&pageSize=20",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06377930 (Phase 2a, open-label)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06377930",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "Rapport Form 10-K for FY2025 (Janssen terms, 2036 patent)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526099360/rapp-20251231.htm",
+     "date": "2026.03.10"
+    },
+    {
+     "name": "Rapport Form 10-Q Q3 2026, Note 9/10 license note R20 (Tenacia terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526446217/R20.htm",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "Rapport Q2 2026 results press release (Phase 2a follow-up, Tenacia)",
+     "url": "https://www.stocktitan.net/news/RAPP/rapport-therapeutics-reports-second-quarter-2026-financials-and-ty9a10q2u2s6.html",
+     "date": "2026.08.05"
+    },
+    {
+     "name": "Rapport Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/RAPP/rapport-therapeutics-reports-third-quarter-2026-financials-and-2hu2fky9g8ln.html",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "Rapport at Stifel Healthcare Conference (transcript)",
+     "url": "https://stockanalysis.com/stocks/rapp/transcripts/794464-stifel-2026-healthcare-conference-2026/",
+     "date": "2026.11.11"
+    },
+    {
+     "name": "Rapport at Jefferies Healthcare Conference (transcript)",
+     "url": "https://stockanalysis.com/stocks/rapp/transcripts/794483-jefferies-global-healthcare-conference/",
+     "date": "2026.11.16"
+    },
+    {
+     "name": "Rapport AES 2026 presentation announcement",
+     "url": "https://www.stocktitan.net/news/RAPP/rapport-to-present-new-long-term-open-label-safety-data-in-focal-prww8v8cg1lg.html",
+     "date": "2026.11.24"
+    },
+    {
+     "name": "Xenon news list (azetukalner NDA submitted 2026-09-17; Q3 2026 results 2026-11-09)",
+     "url": "https://www.stocktitan.net/news/XENE/",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "stockanalysis.com SK Biopharmaceuticals page (TTM revenue KRW 928B)",
+     "url": "https://stockanalysis.com/quote/krx/326030/",
+     "date": "2026.11.28"
+    }
+   ]
+  },
+  {
+   "id": "rap-219-bipolar-mania",
+   "drug": "RAP-219",
+   "brand": "none",
+   "codes": "RAP-219",
+   "indication": "Acute manic episodes in bipolar I disorder",
+   "modality": "small molecule",
+   "target": "TARPγ8-bound AMPA receptor (AMPAR)",
+   "mechanism": "Same TARPγ8-selective AMPA receptor blocker, dampening hippocampal and limbic glutamate signalling without dopamine blockade.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 (n=253) met its primary and key secondary endpoints, announced 2026-10-20; end-of-Phase 2 FDA meeting due Q1 2027; two Phase 3 trials planned to start 2H 2027.",
+   "designations": "None disclosed in the Q3 2026 release, the pipeline page or the Nov 2026 conference transcripts.",
+   "rights": "Rapport owns worldwide rights except mainland China, Hong Kong, Macau and Taiwan; the Tenacia license covers 'indications including FOS and bipolar mania' (10-Q Note on Tenacia, as read). Janssen royalties apply.",
+   "econType": "mixed",
+   "netMarginPct": 32,
+   "econNote": "Sales split of the $0.8B peak: US 65%, Europe and Japan 20%, China 15%. US: 47% pre-tax margin for a large-salesforce psychiatry drug less 7% Janssen royalty = 40. Europe and Japan: assumed largely partnered = 25. China: about 10% Tenacia royalty less 7% owed to Janssen = 3. Blend 0.65 x 40 + 0.20 x 25 + 0.15 x 3 = 32. First pass showed 40 and left out the China and partner share.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "First-pass note cites a Jefferies estimate of about $1B peak (via Barron's; not opened, unverified). I use $800M: a non-antipsychotic with a 3.1-point effect should capture a niche of US acute mania use against cheap generics, plus ex-US sales. Management gives no peak or patient figure.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 7,
+   "loeYear": 2040.5,
+   "loeBasis": "Same composition-of-matter patent (expires 2036 before extension); 2040.5 assumes one patent term extension that does not stack across indications. Exact expiry month unverified.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 22,
+   "posBaseRatePct": 12,
+   "posRationale": "Base 12% for Phase 2 in psychiatry. Up for a met primary and key secondary endpoint and a clean tolerability profile against placebo; down because p=0.045 is borderline, the 3.1-point effect is below the roughly 4 points the Phase 3 is powered for at 90%, the Phase 3 uses an untested higher dose (1.25 mg), and management plans three trials hoping for two wins (the Q3 release says two). Next decisive event is the FDA meeting; approval needs two positive Phase 3 trials.",
+   "keyTrial": "Phase 2 NCT07046494: randomized, double-blind, placebo-controlled, US inpatient, n=253 (0.75 mg once daily vs placebo), 3-week treatment, bipolar I with YMRS of at least 25 (baseline 36.9 vs 35.8).",
+   "efficacy": "Week 3 YMRS: 3.1-point placebo-adjusted improvement (reduction of 15.4 vs 12.3 points; p=0.045); CGI-BP mania severity 0.4 better than placebo (p=0.024); placebo-adjusted effect grew from 0.9 (week 1) to 2.2 (week 2) to 3.1.",
+   "safety": "Treatment-emergent adverse events 51.6% vs 52.8% placebo; psychiatric events 34.9% vs 33.1%; no serious adverse events; discontinuation for adverse events 3.2% vs 0.8%; agitation 16.7% vs 9.4%; nausea 5.6% vs 1.6%; insomnia 14.3% vs 15.0%; headache 5.6% vs 10.2%; somnolence 0.8% vs 3.1%. Weight and metabolic data were not in the release (management said at Stifel there were no metabolic changes). 8-week post-treatment safety follow-up not yet released.",
+   "evidenceGaps": "Single trial with a borderline p-value; 8-week follow-up not yet released; Phase 3 dose (1.25 mg), setting (outpatient with day passes under discussion) and number of trials not agreed with the FDA; no maintenance or depression data.",
+   "nextCatalyst": "End-of-Phase 2 FDA meeting in Q1 2027 (date not fixed); Phase 3 start 2H 2027.",
+   "competition": "Acute mania is treated with generic antipsychotics (quetiapine, olanzapine, risperidone), lithium and valproate, plus AbbVie's Vraylar. Cobenfy (Bristol Myers Squibb) is reported in bipolar development (not re-checked this session). RAP-219 would need a tolerability argument because its effect size looks smaller than antipsychotics.",
+   "categoryName": "Acute bipolar I mania",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Vraylar (cariprazine, AbbVie), Zyprexa (olanzapine, Lilly; generic), Seroquel (quetiapine, AstraZeneca; generic), Risperdal (risperidone, Johnson & Johnson; generic), lithium and valproate (generic), Cobenfy (xanomeline-trospium, Bristol Myers Squibb; development status unverified)",
+   "risks": [
+    "Phase 3 may not reproduce a p=0.045 result, especially at a new dose",
+    "High placebo response in mania trials",
+    "Small effect size limits uptake against generics",
+    "Agitation and discontinuation imbalance"
+   ],
+   "sources": [
+    {
+     "name": "Rapport Phase 2 bipolar mania topline press release",
+     "url": "https://www.stocktitan.net/news/RAPP/rapport-therapeutics-announces-positive-topline-results-from-its-k7r8kk2ioyj7.html",
+     "date": "2026.10.20"
+    },
+    {
+     "name": "Rapport at Jefferies Healthcare Conference (transcript)",
+     "url": "https://stockanalysis.com/stocks/rapp/transcripts/794483-jefferies-global-healthcare-conference/",
+     "date": "2026.11.16"
+    },
+    {
+     "name": "Rapport at Stifel Healthcare Conference (transcript)",
+     "url": "https://stockanalysis.com/stocks/rapp/transcripts/794464-stifel-2026-healthcare-conference-2026/",
+     "date": "2026.11.11"
+    },
+    {
+     "name": "Rapport Form 10-Q Q3 2026, Tenacia license note R20",
+     "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526446217/R20.htm",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "ClinicalTrials.gov study list for RAP-219 (NCT07046494 completed)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=RAP-219&pageSize=20",
+     "date": "2026.11.28"
+    }
+   ]
+  },
+  {
+   "id": "rap-219-pgtcs",
+   "drug": "RAP-219",
+   "brand": "none",
+   "codes": "RAP-219",
+   "indication": "Primary generalized tonic-clonic seizures (PGTCS)",
+   "modality": "small molecule",
+   "target": "TARPγ8-bound AMPA receptor (AMPAR)",
+   "mechanism": "Same TARPγ8-selective AMPA receptor blocker; the AMPA class is established in generalized seizures through perampanel.",
+   "stage": "Phase 2",
+   "stageDetail": "No PGTCS patient data and no PGTCS trial registered on ClinicalTrials.gov as of 2026-11-28; management plans to start a Phase 3 trial in 1H 2027. Labelled Phase 2 because the first efficacy test in this indication is still ahead.",
+   "designations": "None disclosed.",
+   "rights": "Rapport owns worldwide rights except mainland China, Hong Kong, Macau and Taiwan. The Tenacia license covers 'indications including FOS and bipolar mania'; PGTCS inclusion is likely but not confirmed.",
+   "econType": "mixed",
+   "netMarginPct": 42,
+   "econNote": "Same epilepsy salesforce and blend as the focal seizure line: 0.67 x 52 (US) + 0.20 x 35 (Europe and Japan) + 0.13 x 3 (China royalty less Janssen) = 42.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Rapport estimates about 0.8 million US PGTCS patients (FY2025 10-K) and management calls PGTCS the next-largest adult epilepsy population. I assume about one-fifth of focal seizure sales because generalized epilepsy has cheap generic options. No sell-side figure found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 5,
+   "loeYear": 2040.5,
+   "loeBasis": "Same patent as the focal seizure line; shares one extension.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 10,
+   "posRationale": "No PGTCS data exist, so the pivotal trial is the first efficacy test; base 10% for neurology from an early stage. Up for approved-class precedent (perampanel in PGTCS), shared safety and exposure data, and a Phase 3 design funded directly; down because TARPγ8 expression is concentrated in hippocampus and cortex and generalized seizures involve broader circuits. Approval is also tied to focal seizure success. Next decisive event is Phase 3 topline, around 2031.",
+   "keyTrial": "Not yet registered; design not disclosed.",
+   "efficacy": "No PGTCS efficacy data.",
+   "safety": "No PGTCS safety data; see focal seizure line.",
+   "evidenceGaps": "No human data in generalized epilepsy; trial design, size and endpoints not disclosed. PGTCS trials enroll slowly: Xenon's X-ACKT (NCT05667142) started in 2023 and is still recruiting.",
+   "nextCatalyst": "Phase 3 start in 1H 2027.",
+   "competition": "Perampanel (Fycompa) and generic levetiracetam, valproate and lamotrigine are used; Xenon's azetukalner has a Phase 3 trial (X-ACKT) still recruiting in PGTCS.",
+   "categoryName": "Primary generalized tonic-clonic seizures",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Fycompa (perampanel, Eisai), Keppra (levetiracetam, UCB; generic), valproate (generic), lamotrigine (generic), azetukalner (Xenon, Phase 3 X-ACKT)",
+   "risks": [
+    "No human efficacy data in generalized epilepsy",
+    "Value depends on the focal seizure Phase 3 succeeding",
+    "Small market with cheap generics and slow PGTCS enrollment",
+    "Trial not yet started"
+   ],
+   "sources": [
+    {
+     "name": "Rapport Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/RAPP/rapport-therapeutics-reports-third-quarter-2026-financials-and-2hu2fky9g8ln.html",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "Rapport at Stifel Healthcare Conference (transcript)",
+     "url": "https://stockanalysis.com/stocks/rapp/transcripts/794464-stifel-2026-healthcare-conference-2026/",
+     "date": "2026.11.11"
+    },
+    {
+     "name": "Rapport Form 10-K for FY2025 (PGTCS patient estimate)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526099360/rapp-20251231.htm",
+     "date": "2026.03.10"
+    },
+    {
+     "name": "ClinicalTrials.gov search for PGTCS studies (no Rapport trial; X-ACKT recruiting)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=PGTCS+OR+%22primary+generalized+tonic-clonic%22+RAP-219&pageSize=10",
+     "date": "2026.11.28"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rapport Form 10-Q, quarter ended 2026-09-30 (cover: 59,279,630 shares at 2026-11-02)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526446217/rapp-20260930.htm",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "Rapport Q3 2026 results and business update (press release)",
+   "url": "https://www.stocktitan.net/news/RAPP/rapport-therapeutics-reports-third-quarter-2026-financials-and-2hu2fky9g8ln.html",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "Rapport Form 8-K, offering terms, underwriting agreement and convertible notes (Items 1.01, 2.03, 3.02)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526441851/d49801d8k.htm",
+   "date": "2026.10.30"
+  },
+  {
+   "name": "Rapport closing of offerings and convertible notes (press release)",
+   "url": "https://www.stocktitan.net/news/RAPP/rapport-announces-closing-of-public-offerings-of-common-stock-and-emi8ppddzm3k.html",
+   "date": "2026.11.02"
+  },
+  {
+   "name": "Rapport pricing of offerings (press release)",
+   "url": "https://www.stocktitan.net/news/RAPP/rapport-announces-pricing-of-underwritten-offerings-of-common-stock-umu3z1horhxq.html",
+   "date": "2026.10.28"
+  },
+  {
+   "name": "Rapport Form 10-K for FY2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526099360/rapp-20251231.htm",
+   "date": "2026.03.10"
+  },
+  {
+   "name": "Rapport Q2 2026 results and business update (press release)",
+   "url": "https://www.stocktitan.net/news/RAPP/rapport-therapeutics-reports-second-quarter-2026-financials-and-ty9a10q2u2s6.html",
+   "date": "2026.08.05"
+  },
+  {
+   "name": "Rapport AES 2026 presentation announcement (press release)",
+   "url": "https://www.stocktitan.net/news/RAPP/rapport-to-present-new-long-term-open-label-safety-data-in-focal-prww8v8cg1lg.html",
+   "date": "2026.11.24"
+  },
+  {
+   "name": "Rapport pipeline page (company website)",
+   "url": "https://www.rapportrx.com/pipeline/",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "stockanalysis.com analyst forecast page (targets, ratings)",
+   "url": "https://stockanalysis.com/stocks/rapp/forecast/",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "stockanalysis.com statistics page (price, shares, cash, debt)",
+   "url": "https://stockanalysis.com/stocks/rapp/statistics/",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "stockanalysis.com price history (daily closes, drops)",
+   "url": "https://stockanalysis.com/stocks/rapp/history/",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "finviz quote page (52-week range, headlines)",
+   "url": "https://finviz.com/quote.ashx?t=RAPP",
+   "date": "2026.11.27"
+  }
+ ],
+ "researchNotes": "Verified this session: 10-Q cover share count and balance sheet (cash $74.8M, short-term investments $320.3M, total $395.0M at 2026-09-30; 48.09M shares at quarter end); Q3 opex $44.1M and net loss $40.2M; October offering terms from the 8-K and closing release (8,333,334 firm shares plus 1,428,571 option shares at $21.00, 1,190,476 pre-funded warrants, 1,428,571 private-placement shares, $172.5M notes, $410.7M net, about $432M gross); 10-Q option table (7,954,938 options, $16.72 average strike); Tenacia terms (10-Q); Janssen terms and 2036 patent (10-K); FOCUS 1 and 2 registry designs; Q3 guidance; AES schedule; analyst data. The company investor site and individual 8-K exhibits other than the 8-K main body were not read in full; the 10-Q subsequent-events note was not reachable (the pages opened covered notes 1-13 but not the events note).\n\nCorrections to the first pass: (1) Peak sales for focal seizures cut from $1.8B to $1.5B (penetration 12% not 15%; Xcopri anchor). (2) Focal margin 45 to 42 and bipolar margin 40 to 32: the first pass assumed 85% of sales fully owned and, for bipolar, did not apply the China and partner share it described; China net margin is about 3 (10% royalty less 7% Janssen), not 5. (3) PGTCS relabelled Phase 2 (no trial started, no data), probabilities lowered (30 next, 25 approval, base 10), launch moved from 2032 to 2033 because PGTCS trials enroll slowly (Xenon's X-ACKT has been recruiting since 2023). (4) Focal launch 2031.4 (topline about Sep to Oct 2029, NDA about Q1 2030, standard 12-month review). (5) Diluted shares 63.94M: option dilution recomputed by tranche (about 3.0M, not 2.7M). (6) Convertible settlement conflict resolved: the 8-K and closing release state physical (share) settlement, irrevocably elected effective 2026-10-30; the pricing release's 'cash, shares or combination' wording was superseded. (7) Removed the claim that the FDA supported two parallel Phase 3 trials at an end-of-Phase 2 meeting; no source opened says so. (8) The 'about $411M raised' is net and includes $172.5M of convertible notes; equity raised is about $260M gross including $30M private placement. (9) Tenacia covers 'indications including FOS and bipolar mania', so bipolar is licensed; PGTCS is probably covered but unconfirmed. (10) Designations: none disclosed in any source opened (Q3 release, pipeline page, registry, transcripts).\n\nSource conflicts: finviz shows 48.09M shares (the 2026-09-30 count, stale after the October offerings); stockanalysis shows 59.28M (cover). The cover count reconciles exactly to 48.09M plus the 11.19M offering and private-placement shares, so I trust the cover count. Bipolar Phase 3: the Q3 release says two trials; management said at Stifel and Jefferies it would run three to get two positives. The Stifel call is dated 2026-11-11 on its page but about 2026-11-10 elsewhere; Jefferies about 2026-11-16 (approximate).\n\nUnverified or unknown: the Phase 2a p-values, responder rates and adverse-event rates in the first pass; the Janssen royalty tier actually applied to RAP-219 (I use 7%) and whether it applies to Tenacia sales; how much of the $76M Janssen development milestones is unpaid (I include $50M in focal development cost) and the $40M sales milestones (not modelled); Tenacia's global cost-share percentage (not modelled, would lower development cost); whether FDA has accepted Xenon's NDA and any PDUFA date; the cause of the 17.7% drop on 2026-09-23 (no company release; RAPP had closed at 41.47 the day before); the 52.93 high is confirmed by finviz but the date is not; Jefferies bipolar $1B peak; Cobenfy bipolar status; at-the-market capacity remaining (10-Q Note 7: $150M under the March 2026 shelf, none sold at 2026-09-30, about $10M sold in November, so about $140M may remain). The 8-week bipolar follow-up data are promised for a future medical conference with no date, so they are not listed as a catalyst.\n\nLeft out of the asset lines: RAP-219 long-acting injectable (Phase 1 NCT07923097, n=60, started Nov 2026; management says it could double epilepsy sales; not modelled), RAP-641 (α6 nicotinic agonist, IND cleared), hearing programs (α9α10), peripheral neuropathic pain (website pipeline, no trial seen), and the 30-patient long-term open-label study NCT07219407 (primary completion 2028-02).\n\nModel check: I could not run the exact model, so I reproduced the draft read-out with an approximate S-curve and scaled each line by my input changes. Result: focal seizures about $260M rNPV, bipolar about -$63M, PGTCS about -$30M; pipeline about $167M plus cash $815.4M less debt $172.5M gives about $810M, or about $12.7 per diluted share (63.94M) against $25.32 (about -50%) and the $64.21 analyst target. The draft showed $15.04. Corporate G&A (about $40M a year) and the unmodelled Janssen sales milestones would lower this slightly; the Tenacia first-commercial-sale milestones and the long-acting injectable would raise it. The market-implied pipeline value is about $868M (market cap less cash plus debt) against my roughly $170M. I could not close that gap without a 2029 launch, peak sales near $3B or more for epilepsy, or much higher Phase 3 odds, and the evidence does not support those inputs. The sell-side average target of $64 appears to rely on earlier launch, larger sales (including the long-acting injectable) or much higher probabilities; consensus revenue estimates were not accessible.",
+ "valueCase": {
+  "whyCheap": "It is not clearly cheap. The stock fell from a $52.93 high to about $25 after a $432M gross raise at $21.00 on 2026-10-28 (an 18.3% one-day fall), a marginal bipolar Phase 2 result (p=0.045; stock fell 14.7% the next day), and a 17.7% fall on 2026-09-23 with no company release. Cash is $815M and convertible debt $172.5M against a $1.51B market cap, so the market pays about $868M enterprise value for a pipeline whose only epilepsy data are 30 open-label patients and whose pivotal data are not due until late 2029.",
+  "marketFears": [
+   "Open-label 71 to 78% seizure reductions will shrink sharply against placebo in FOCUS 1 and 2",
+   "Another equity raise before launch, with a $172.5M convertible and an at-the-market program already in place",
+   "Bipolar mania effect (3.1 points, p=0.045) is too small for approval or uptake",
+   "A crowded focal seizure market with azetukalner arriving about 3 years earlier"
+  ],
+  "closesGap": [
+   {
+    "event": "Interim long-term open-label safety and effectiveness data at AES (Poster 2.510)",
+    "date": "2026-12-06"
+   },
+   {
+    "event": "End-of-Phase 2 FDA meeting on bipolar mania Phase 3 design",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "Management guidance on FOCUS 1 and FOCUS 2 topline timing",
+    "date": "2027-07-15"
+   },
+   {
+    "event": "Long-acting injectable Phase 1 pharmacokinetic data",
+    "date": "2027-08-15"
+   },
+   {
+    "event": "Read-across: FDA decision on Xenon's azetukalner (estimated)",
+    "date": "2027-09-17"
+   },
+   {
+    "event": "Start of two bipolar mania Phase 3 trials",
+    "date": "2027-09-30"
+   }
+  ],
+  "trapRisks": [
+   "FOCUS trials show a placebo-adjusted effect below 25%, leaving little value beyond cash",
+   "Launch slips beyond 2031, shortening exclusivity against a 2036 patent before extension",
+   "Raise of $300M to $500M at a lower price to fund launch, diluting holders by 19 to 31%",
+   "Cash spent on three bipolar Phase 3 trials with a marginal Phase 2 and on in-licensing (the offering use of proceeds allows acquisitions)"
+  ],
+  "financing": "Management guides cash to last through the end of 2029, which is 13 quarters from 2026-09-30. Q3 operating expenses were $44.1M and will rise with two epilepsy, two bipolar and one PGTCS Phase 3 trial; $815M would last about 18 quarters at the current rate and about 14 at $58M a quarter. Next financing need is launch build in 2030, likely $300M to $500M after FOCUS data; at $25.32 that is 12M to 20M shares, 19 to 31% of diluted shares. About $140M of at-the-market capacity may remain (unverified). The $172.5M 2.25% convertible matures 2032-12-01 and settles in shares.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "My inputs give about $0.8B equity value, or about $12.7 per diluted share, against a $25.32 price, because the epilepsy readout and launch are about 2029 and 2031 and the cash is already in the price. Value above that needs an earlier launch, larger peak sales or higher Phase 3 odds than the evidence supports."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "RAP-219",
+  "reason": "The only epilepsy efficacy data are 30 open-label Phase 2a patients, and the one controlled trial, in bipolar mania, was marginal (p=0.045, 3.1-point YMRS difference, with a higher untested Phase 3 dose). Pivotal focal-seizure data are not due until mid-2029 (primary completion July 2029) and the record puts approval odds at 45%, so although exclusivity is long (2040.5) and the company keeps most of the economics, the value rests on a Phase 3 that has not read out.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "Phase 3 FOCUS trials may fail to show the 30% or more placebo-adjusted effect, since the 71 to 78% open-label effects came from 30 patients with implanted neurostimulators and placebo-controlled adjunctive epilepsy trials usually show much smaller effects",
+   "Xenon's azetukalner (NDA filed Sep 2026, launch targeted early 2028) and the entrenched Xcopri will occupy the newer adjunctive-epilepsy market about three years before RAP-219 launches around 2031",
+   "Bipolar mania program is borderline (p=0.045, more agitation and adverse-event discontinuations than placebo) and faces cheap generic antipsychotics, lithium and Vraylar, and the company keeps only about 32 to 42% of sales as pre-tax profit after the Janssen royalty and ex-US economics"
+  ],
+  "checked": true
+ }
+}

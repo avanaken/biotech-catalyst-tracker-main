@@ -1,0 +1,617 @@
+{
+ "ticker": "MLTX",
+ "name": "MoonLake Immunotherapeutics",
+ "exchange": "Nasdaq",
+ "hq": "Zug, Switzerland",
+ "website": "https://www.moonlaketx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found in the Q3 2026 10-Q, the EDGAR filing list (latest filing 2026.11.04), the stocktitan feed (latest item 2026.11.04), Finviz or stockanalysis.com. A 12 Jul 2026 Stocktwits piece on retail buyout speculation is not a deal signal. Listed on the Nasdaq Capital Market.",
+ "profile": "clinical_stage",
+ "oneLiner": "MoonLake is a clinical-stage, Cayman Islands-incorporated biotech developing sonelokimab, a trivalent IL-17A/IL-17F nanobody, for hidradenitis suppurativa, psoriatic arthritis and other IL-17 diseases.",
+ "whyOnList": "MoonLake submitted a US BLA for sonelokimab in hidradenitis suppurativa on 30 Sep 2026: filing acceptance is due by end of November 2026 and the PDUFA date and Priority Review decision by mid-December, followed by psoriatic arthritis data from IZAR-2 (Q1 2027) and IZAR-1 Week 52 (Q2 2027). At $13.22 the $1,125M market cap is 2.8x net cash of $398.5M and 43% below the 52-week high of $23.29, because the HS package includes a second Phase 3 trial (VELA-2) that missed its primary analysis.",
+ "therapeuticAreas": [
+  "Immunology",
+  "Dermatology",
+  "Rheumatology"
+ ],
+ "market": {
+  "price": 13.22,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1125.1,
+  "sharesBasicM": 85.107,
+  "sharesDilutedM": 86.3,
+  "sharesNote": "Basic = 85,106,685 Class A shares on the 10-Q cover (1 Nov 2026); no Class B, Class C or preference shares are outstanding; 13.22 x 85.107 = $1,125.1M (Finviz and stockanalysis show 85.11M). Diluted adds 1.0M pre-funded warrants from the June 2026 offering ($0.0001 exercise price, no expiry; the 30 Sep share count equals the 30 Jun count plus the 1.5M over-allotment shares, so none were exercised) and about 0.2M net shares from in-the-money options by the treasury method (2.61M options at a weighted-average strike of $14.75, 0.48M exercisable at $14.89; the in-the-money slice is my estimate because the strike distribution was not read). 0.50M unvested restricted stock awards are assumed to be inside the basic count. No convertibles. Cash is the 30 Sep 2026 balance: the cover count on 1 Nov equals the 30 Sep count and no ATM shares were sold in Q3, so no post-quarter proceeds are added.",
+  "cashUSDm": 498.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 100,
+  "debtNote": "Hercules Capital senior secured term loan: $75M Tranche 1 (March 2025) plus $25M Tranche 2 (February 2026), drawn at face $100.0M, matures 1 Apr 2030, interest the greater of prime + 1.45% or 8.45% (less 0.25% on BLA approval). A 6.95% end-of-term charge (about $7M) applies to Tranches 1 and 2 and is not included. Leases of $1.6M are excluded (stockanalysis total debt $101.6M). No convertible notes. In covenant compliance at 30 Sep 2026.",
+  "quarterlyOpexUSDm": 79.9,
+  "runwayGuidance": "Management expects cash runway to mid-2028 (Q3 2026 release, 4 Nov 2026); up to $400M more non-dilutive Hercules capital is available, subject to milestones and lender approval.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 30.29,
+  "analystRatingSummary": "12 Buy (11 Strong Buy, 1 Buy), 2 Hold, 2 Strong Sell; mean target $30.29, median $30, range $6 to $57 per stockanalysis.com (S&P Global), 16 analysts, updated 16 Nov 2026. Finviz shows a $32 mean from 11 analysts."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No royalty interests, listed stakes or priority review vouchers.",
+ "thesis": {
+  "bull": [
+   "The FDA accepts the HS BLA, then grants Priority Review (PDUFA near 29 May 2027 instead of near 29 Sep 2027) and approves on VELA-1, MIRA and the adolescent trial, as the FDA said in January and April 2026 that MIRA can help establish substantial evidence.",
+   "The label cites MIRA (about 43% HiSCR75, 29 points over placebo at Week 12) and VELA Week 52 response rates (67.2% HiSCR75, as observed), and sonelokimab takes share in a market where UCB's Bimzelx earned about EUR 504M from HS in H1 2026 (about EUR 1bn annualised).",
+   "IZAR-2 (Q1 2027) and IZAR-1 Week 52 (Q2 2027) confirm psoriatic arthritis efficacy against placebo, opening a second indication of about $500M peak sales.",
+   "Cash of $498.5M plus Hercules tranches funds the company to mid-2028, so a raise can follow approval at a higher price.",
+   "At $13.22 the market pays about $727M of enterprise value for one filed indication and one Phase 3 indication on a validated mechanism."
+  ],
+  "bear": [
+   "The BLA rests on one clean pivotal win (VELA-1) plus a Phase 2 trial (MIRA): VELA-2 missed its composite primary analysis (+9 points, p=0.053) and passed only under the treatment-policy analysis (+10 points, p=0.033), and the FDA has not said how much weight VELA-2 carries.",
+   "HS is crowded: Humira, Cosentyx and Bimzelx are approved, Incyte's oral povorcitinib won EU approval on 16 Nov 2026 with US approval expected Q1 2027, and AbbVie and Novartis have Phase 3 programs; Bimzelx has a multi-year real-world lead.",
+   "Placebo-controlled PsA comparisons for IZAR-1 stay blinded until the Phase 3 program completes, so the market cannot size the PsA effect, and PsA is a very crowded class.",
+   "The company burns $62-80M a quarter, will spend more at launch, and has a $300M ATM against a $1.1bn market cap, so approval may be followed by a raise of 20% or more.",
+   "Merck KGaA royalties (low to mid teens of net sales) and up to EUR 299.6M of milestones cut the share of sales that reaches shareholders."
+  ],
+  "keyDebate": "Will the FDA approve sonelokimab for HS on a package that includes one trial that missed its primary analysis, and if so, can a late, smaller company win share against Bimzelx?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-11-30",
+   "windowEnd": "2026-11-30",
+   "dateLabel": "By end Nov 2026",
+   "certainty": "guided",
+   "event": "FDA decision to accept (file) the HS BLA for sonelokimab; the 60-day filing date is 29 Nov 2026. Acceptance triggers a EUR 15.0M milestone to Merck KGaA, already accrued. No announcement as of 26 Nov 2026.",
+   "assetId": "sonelokimab-hidradenitis-suppurativa",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 93,
+   "winLooksLike": "Company announces the BLA is accepted for review with no refuse-to-file letter; a refuse-to-file letter would be a severe negative.",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "date": "2026-11-30",
+   "windowEnd": "2026-11-30",
+   "dateLabel": "Nov 2026",
+   "certainty": "guided",
+   "event": "Enrolment start in the Phase 3 NOVA trial of sonelokimab in palmoplantar pustulosis (n=372, Fast Track; ClinicalTrials.gov shows not yet recruiting).",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "First patients enrolled on schedule; the program sits outside the 2028 valuation window (primary completion Apr 2029).",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "date": "2026-12-14",
+   "windowEnd": "2026-12-15",
+   "dateLabel": "Mid-Dec 2026",
+   "certainty": "guided",
+   "event": "FDA day-74 filing communication: PDUFA goal date assigned and Priority Review vs standard review disclosed for the HS BLA.",
+   "assetId": "sonelokimab-hidradenitis-suppurativa",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 25,
+   "winLooksLike": "Priority Review granted, setting a PDUFA date near 29 May 2027 (about 4 months before the standard date near 29 Sep 2027); standard review is the base case and the company calls Priority Review an upside scenario.",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "IZAR-2 Week 16 topline in anti-TNF-inadequate-responder psoriatic arthritis (n=600, placebo-controlled, risankizumab reference arm; ClinicalTrials.gov primary completion 4 Jan 2027). Unblinding follows a predefined protocol, and the company has not said how much placebo-adjusted detail it will release.",
+   "assetId": "sonelokimab-psoriatic-arthritis",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "ACR50 at Week 16 beats placebo by a clinically meaningful margin (about 20 points or more) with a rate at or near the risankizumab arm. A result after 15 Mar 2027 would miss the Hercules Tranche 3 deadline ($50M, also needs positive IZAR-1).",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027",
+   "certainty": "guided",
+   "event": "P-OLARIS Phase 2 results in psoriatic arthritis (company also lists axial spondyloarthritis; design and size not disclosed).",
+   "assetId": "sonelokimab-psoriatic-arthritis",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Clinical and imaging response consistent with the S-OLARIS axSpA study (81% ASAS40 at Week 12 in 26 patients, no control arm reported).",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "VELA-TEEN (adolescent HS, n=35) final results presented at a scientific meeting. The company expects trial completion in Q4 2026; ClinicalTrials.gov already lists it completed on 28 Sep 2026.",
+   "assetId": "sonelokimab-hidradenitis-suppurativa",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Adolescent HiSCR75 and pharmacokinetics consistent with the interim (about 68% HiSCR75 at Week 24, n=22) and no new safety signal.",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "FDA mid-cycle review communication for the HS BLA.",
+   "assetId": "sonelokimab-hidradenitis-suppurativa",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "No major deficiencies raised and no advisory committee planned.",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "certainty": "guided",
+   "event": "IZAR-1 Week 52 topline (n=960, biologic-naive PsA), including radiographic progression. In August the company said placebo comparisons stay blinded until the Phase 3 program completes, so how much placebo-controlled detail appears is unclear.",
+   "assetId": "sonelokimab-psoriatic-arthritis",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Durable response at Week 52, a placebo-adjusted ACR50 of about 20 points or more if disclosed, and no radiographic progression signal against the class.",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "date": "2027-09-29",
+   "windowEnd": "2027-09-29",
+   "dateLabel": "About 29 Sep 2027 (standard); about 29 May 2027 if Priority Review",
+   "certainty": "estimated",
+   "event": "FDA approval decision on the HS BLA. My calculation from the 30 Sep 2026 submission: PDUFA goal 12 months after submission for standard review (10 months from the 60-day filing date), 8 months for Priority Review. The company has not disclosed a PDUFA date.",
+   "assetId": "sonelokimab-hidradenitis-suppurativa",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Approval for moderate-to-severe HS in patients 12 and older with a label citing MIRA and VELA response rates and no restrictive warnings.",
+   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/mltx-stock-climbs-optimism-ahead-225045750.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "US commercial launch of sonelokimab in HS, if approved; also triggers a first-commercial-sale milestone to Merck KGaA.",
+   "assetId": "sonelokimab-hidradenitis-suppurativa",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Launch within a quarter of approval with broad payer coverage and a Hercules Tranche 5 draw (up to $100M, available for 60 days after approval, no later than 15 Dec 2027).",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "VELA open-label extension Year 1 data in HS.",
+   "assetId": "sonelokimab-hidradenitis-suppurativa",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Response maintained through two years with no new safety signal.",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 2027",
+   "certainty": "guided",
+   "event": "IZAR-2 Week 52 results in anti-TNF-inadequate-responder PsA (ClinicalTrials.gov completion 13 Sep 2027).",
+   "assetId": "sonelokimab-psoriatic-arthritis",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Response durable through Week 52 and at least comparable to the risankizumab reference arm.",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028",
+   "certainty": "estimated",
+   "event": "Submission of the PsA application (supplement to the HS BLA if approved) after both IZAR Week 52 datasets. The company has not guided a filing date; this is my inference.",
+   "assetId": "sonelokimab-psoriatic-arthritis",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Filing completed on IZAR-1 and IZAR-2 with an adequate safety database, pointing to approval around early 2029.",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "date": "2028-02-25",
+   "windowEnd": "2028-03-10",
+   "dateLabel": "Late Feb to early Mar 2028 (Q4 2027 results)",
+   "certainty": "estimated",
+   "event": "First reported US HS product sales (Q4 2027 results, assuming launch in Q4 2027). My inference from launch guidance and the 2025 results date (22 Feb 2026).",
+   "assetId": "sonelokimab-hidradenitis-suppurativa",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Q4 2027 net sales at or above the pace implied by stockanalysis consensus of $18.9M for full-year 2027, with early payer coverage and prescriber uptake versus the Bimzelx HS launch.",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-positive-topline-results-from-its-phase-2-eaxsttgwf928.html"
+  },
+  {
+   "date": "2028-05-01",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q2 2028",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance of the PsA application, about 60 days after the estimated Q1 2028 submission. My inference.",
+   "assetId": "sonelokimab-psoriatic-arthritis",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Application accepted with a standard review clock and no refuse-to-file letter.",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "date": "2028-05-12",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q1 2028 results, May 2028",
+   "certainty": "estimated",
+   "event": "Second reported quarter of US HS sales (Q1 2028 results; Q1 2026 results came out 10 May 2026). My inference.",
+   "assetId": "sonelokimab-hidradenitis-suppurativa",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Sequential sales growth and a prescriber ramp at or above the early Bimzelx HS curve.",
+   "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-immunotherapeutics-announces-positive-outcome-from-its-1ivg111lr8us.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "sonelokimab-hidradenitis-suppurativa",
+   "drug": "sonelokimab",
+   "brand": "none announced",
+   "codes": "SLK; M1095; ALX-0761",
+   "indication": "Moderate-to-severe hidradenitis suppurativa (adults and adolescents 12+)",
+   "modality": "antibody",
+   "target": "IL-17A and IL-17F (also binds albumin)",
+   "mechanism": "Trivalent nanobody that blocks IL-17A and IL-17F and binds albumin for tissue penetration and a longer half-life.",
+   "stage": "Filed",
+   "stageDetail": "BLA submitted 30 Sep 2026; FDA filing acceptance expected by end of November 2026, PDUFA date and Priority Review decision by mid-December 2026, mid-cycle review H1 2027, US launch H2 2027 if approved. No acceptance announced as of 26 Nov 2026.",
+   "designations": "Priority Review requested (not yet granted). Fast Track granted for palmoplantar pustulosis only (2 Feb 2026), not HS.",
+   "rights": "MoonLake holds worldwide rights under a sublicense from Merck KGaA (MHKDG), whose license comes from Ablynx; it owes Merck KGaA low-to-mid-teen percent royalties on net sales and up to EUR 299.6M of milestones (EUR 15.0M for BLA acceptance already accrued).",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Wholly owned but royalty-burdened. Per 100 of worldwide sales: COGS 10, Merck KGaA royalty about 13 (low to mid teens), SG&A 25, R&D and medical 7, sales-threshold milestone amortisation about 3 = 58 of cost, so 42% pre-tax operating margin. The 40-55 benchmark for a large-salesforce specialty biologic applies before the royalty; the draft's 45% sat above that range once royalty is deducted.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "Third-party summary of the 22 Jun 2026 Investor Day (Quartr, AI-generated) cites an HS market of $10-15bn by 2035 and net price above $100,000 a year; I assume about 10% share including adolescents. Cross-check: Bimzelx HS was 33% of UCB's EUR 1,528M H1 2026 Bimzelx sales, about EUR 504M or EUR 1bn annualised. A Visible Alpha consensus of $1.3bn HS peak (S&P Global, Oct 2025) appeared only in a search snippet and the page returned 403, so it is unverified. stockanalysis shows 2027 consensus revenue of $18.9M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.8,
+   "yearsToPeak": 6,
+   "loeYear": 2039.6,
+   "loeBasis": "12 years of US biologic exclusivity from first licensure (assumed approval May-Sep 2027). Composition patents (US 10,017,568; 10,829,552; 11,773,159) run to May 2032 before any extension; pending families would expire 2043-44 if issued. Regulatory exclusivity is the later date.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 93,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed-to-approval base rate is about 90%; a filed package with a contested dataset runs 40-70%. I use 65% because the BLA relies on one clean pivotal trial (VELA-1, +17 points HiSCR75, p<0.001), a second that missed its composite primary (VELA-2, +9 points, p=0.053; +10 points, p=0.033 on treatment policy) and a Phase 2 (MIRA, +29 points). The FDA said in Jan 2026 that no new trials are needed and confirmed at the 1 Apr 2026 pre-BLA meeting that MIRA can support substantial evidence, but did not commit on VELA-2 efficacy. Analyst views span 53% (Visible Alpha, Oct 2025, unverified) to 70% (H.C. Wainwright, Sep 2026). 93% is the probability of filing acceptance, the next event.",
+   "keyTrial": "VELA-1 (NCT06411379, n=418) and VELA-2 (NCT06411899, n=422): identical Phase 3, global, randomized, double-blind, placebo-controlled, sonelokimab 120 mg SC vs placebo, primary endpoint HiSCR75 at Week 16; supported by MIRA (NCT05322473, Phase 2, n=234, adalimumab reference arm) and VELA-TEEN (NCT06768671, open-label adolescents, n=35).",
+   "efficacy": "Week 16: VELA-1 HiSCR75 35% vs placebo +17 points (p<0.001); VELA-2 +9 points on the composite primary analysis (p=0.053, missed) and +10 points under the treatment-policy analysis (36% on drug, p=0.033). MIRA Week 12: HiSCR75 43%, 29 points over placebo (p<0.001). Week 52 pooled, as observed (n=396): HiSCR75 67.2%, HiSCR100 33.1%, IHS4-100 26.0%. Adolescents (interim Week 24, n=22): about 68% HiSCR75.",
+   "safety": "Company reports no new safety signals through Week 52 and discontinuation at the low end of other pivotal HS trials, but its releases give no adverse event or discontinuation percentages. IL-17 class risks to watch: candidiasis, infections and inflammatory bowel disease. No clinical hold found.",
+   "evidenceGaps": "VELA-2 missed its primary analysis; Week 52 data are as-observed and not placebo-controlled; no head-to-head against Bimzelx (the company's cross-trial claim of about 10% more responders names no comparator); full adverse event rates not public; the FDA has not said how much weight VELA-2 efficacy carries.",
+   "nextCatalyst": "FDA BLA filing acceptance by end of November 2026 (60-day date 29 Nov 2026); PDUFA date and Priority Review decision by mid-December 2026.",
+   "competition": "Humira, Cosentyx (label covers ages 12+) and Bimzelx are approved in HS; Bimzelx took about EUR 504M in HS in H1 2026. Incyte's oral povorcitinib won EU approval on 16 Nov 2026 with US approval expected Q1 2027. AbbVie's lutikizumab Phase 3 (primary completion Dec 2026) and Novartis's remibrutinib Phase 3 (mid-2027) are next; upadacitinib Phase 3 completes 2028. Sonelokimab's cross-trial Week 52 response rates look competitive, but placebo response and the VELA-2 miss weaken the comparison.",
+   "categoryName": "Hidradenitis suppurativa: biologics and oral systemics",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Humira (adalimumab, AbbVie), Cosentyx (secukinumab, Novartis), Bimzelx (bimekizumab, UCB), povorcitinib (Incyte; EU-approved Nov 2026), lutikizumab (AbbVie, Phase 3), upadacitinib (AbbVie, Phase 3), remibrutinib (Novartis, Phase 3)",
+   "risks": [
+    "FDA refuses to file or issues a complete response because VELA-2 missed and the package leans on a Phase 2",
+    "Standard review (base case about 29 Sep 2027) pushes launch to Q4 2027",
+    "Crowded HS market with Bimzelx entrenched and povorcitinib launching in the US in 2027",
+    "Royalty and milestone burden to Merck KGaA limits margin"
+   ],
+   "sources": [
+    {
+     "name": "MoonLake Q3 2026 results and business update (stocktitan copy of press release)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+    },
+    {
+     "name": "MoonLake Week 52 VELA results (stocktitan; Finviz lists a 17 Jun headline)",
+     "date": "2026.06.21",
+     "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-week-52-results-of-sonelokimab-from-its-phase-3-920c4wwo2p9h.html"
+    },
+    {
+     "name": "MoonLake final pre-BLA FDA meeting and Q1 2026 results",
+     "date": "2026.05.10",
+     "url": "https://www.stocktitan.net/news/MLTX/moon-lake-immunotherapeutics-announces-positive-outcome-from-its-1ivg111lr8us.html"
+    },
+    {
+     "name": "MoonLake Type B FDA meeting outcome (VELA-2 treatment-policy result)",
+     "date": "2026.01.08",
+     "url": "https://www.stocktitan.net/news/MLTX/moon-lake-immunotherapeutics-announces-positive-outcome-from-type-b-rs5fp7nl4eqi.html"
+    },
+    {
+     "name": "MoonLake Week 40 VELA results (AAD 2026)",
+     "date": "2026.03.28",
+     "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-week-40-results-from-its-phase-3-clinical-trials-wnp0kyzz40o7.html"
+    },
+    {
+     "name": "Form 10-K for 2025 (patents, Merck KGaA license terms)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158626000002/mnlk-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov sonelokimab studies",
+     "date": "2026.11.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=sonelokimab&pageSize=30"
+    },
+    {
+     "name": "ClinicalTrials.gov Phase 3 HS programs (competitors)",
+     "date": "2026.11.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=hidradenitis+suppurativa&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION&query.term=AREA[Phase]PHASE3&pageSize=50"
+    },
+    {
+     "name": "UCB half-year 2026 report (Bimzelx sales, HS share)",
+     "date": "2026.07.30",
+     "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase"
+    },
+    {
+     "name": "Incyte news feed (povorcitinib EU approval, US expected Q1 2027)",
+     "date": "2026.11.16",
+     "url": "https://www.stocktitan.net/news/INCY/"
+    },
+    {
+     "name": "DailyMed Cosentyx label (HS, ages 12+)",
+     "date": "2026.11.16",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cosentyx"
+    },
+    {
+     "name": "Yahoo Finance/Stocktwits: ahead of FDA acceptance deadline (6 vs 10 month review clocks)",
+     "date": "2026.11.11",
+     "url": "https://finance.yahoo.com/healthcare/articles/mltx-stock-climbs-optimism-ahead-225045750.html"
+    },
+    {
+     "name": "Quartr Investor Day 2026 summary (AI-generated; market size, price)",
+     "date": "2026.06.22",
+     "url": "https://quartr.com/events/moonlake-immunotherapeutics-mltx-investor-day-2026_FGSuzKeP"
+    }
+   ]
+  },
+  {
+   "id": "sonelokimab-psoriatic-arthritis",
+   "drug": "sonelokimab",
+   "brand": "none announced",
+   "codes": "SLK; M1095; ALX-0761",
+   "indication": "Active psoriatic arthritis (biologic-naive and TNF-inadequate responders)",
+   "modality": "antibody",
+   "target": "IL-17A and IL-17F (also binds albumin)",
+   "mechanism": "Trivalent nanobody that blocks IL-17A and IL-17F and binds albumin for tissue penetration and a longer half-life.",
+   "stage": "Phase 3",
+   "stageDetail": "IZAR-1 Week 16 primary endpoint met (10 Aug 2026), Week 52 topline Q2 2027; IZAR-2 fully enrolled Sep 2026, Week 16 topline Q1 2027, Week 52 Q4 2027; no filing date guided.",
+   "designations": "None for PsA.",
+   "rights": "Same Merck KGaA sublicense as HS: worldwide rights, low-to-mid-teen percent royalties on net sales; milestones are shared across indications.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Wholly owned with the same royalty burden. Per 100 of sales: COGS 10, Merck KGaA royalty about 13, SG&A 27 (late entrant in a crowded class, rheumatology salesforce only partly shared with HS), R&D and medical 7, milestones about 3 = 60 of cost, so 40%.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Assumption, not found in a published estimate: a late entrant (launch 2029) after Bimzelx, Cosentyx, Taltz and IL-23 drugs, taking about 3% of an assumed $15bn PsA advanced-therapy market (market size unverified). Analog: Bimzelx PsA plus axial disease was 22% of EUR 1,528M in H1 2026, about EUR 670M annualised for the incumbent IL-17A/F. Draft used $600M and the first-pass seed $800M. Axial spondyloarthritis and palmoplantar pustulosis are excluded to avoid double counting.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 6,
+   "loeYear": 2039.6,
+   "loeBasis": "Same product as HS, so US exclusivity runs 12 years from first licensure (HS approval assumed 2027); composition patents expire May 2032 before extension.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 to approval base rate is about 55% for autoimmune. Raised to 70% because IZAR-1 met its Week 16 primary endpoint (ACR50 42.1% on 60 mg with induction, in line with approved IL-17s), the mechanism is validated in PsA by Cosentyx, Taltz and Bimzelx, and Phase 2 ARGO was positive. Held below 75% because placebo-adjusted numbers are still blinded and IZAR-2 is a harder TNF-inadequate population. H.C. Wainwright uses 60% (Sep 2026).",
+   "keyTrial": "IZAR-1 (NCT06641076, Phase 3, n=960, biologic-naive, randomized double-blind placebo-controlled, primary ACR50 at Week 16) and IZAR-2 (NCT06641089, Phase 3, n=600, TNF-inadequate responders, placebo-controlled with risankizumab reference arm).",
+   "efficacy": "IZAR-1 Week 16, 60 mg with induction: ACR50 42.1% (primary, company says met), ACR20 66.5%, MDA 41.2%, PASI90 61% in patients with skin involvement, HAQ-DI -0.427. Placebo rates, p-values and the 120 mg arm were not disclosed (blinded until the program completes).",
+   "safety": "Blinded safety consistent with earlier sonelokimab trials, no new signals; low dropout through Week 16. Candidiasis and IBD are class risks.",
+   "evidenceGaps": "Placebo-adjusted effect and p-values undisclosed; radiographic progression pending; IZAR-2 not read out; no head-to-head against Bimzelx; absolute ACR50 of 42.1% is similar to, not above, approved IL-17 inhibitors.",
+   "nextCatalyst": "IZAR-2 Week 16 topline, Q1 2027 (company guidance).",
+   "competition": "PsA is the most crowded IL-17 indication: Cosentyx, Taltz, Bimzelx, Skyrizi, Tremfya and Humira are approved. IZAR-2 is the first PsA trial with a risankizumab reference arm, which allows a direct comparison but risks looking no better than IL-23.",
+   "categoryName": "Psoriatic arthritis: IL-17 and IL-23 biologics",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Bimzelx (bimekizumab, UCB), Cosentyx (secukinumab, Novartis), Taltz (ixekizumab, Lilly), Skyrizi (risankizumab, AbbVie), Tremfya (guselkumab, J&J), Humira (adalimumab, AbbVie)",
+   "risks": [
+    "Placebo-adjusted IZAR-1 effect proves modest once unblinded",
+    "IZAR-2 in TNF-inadequate responders fails or trails risankizumab",
+    "Late entry into a crowded class limits share and pricing",
+    "Filing slips to 2028 and launch beyond 2029"
+   ],
+   "sources": [
+    {
+     "name": "MoonLake IZAR-1 topline and Q2 2026 results",
+     "date": "2026.08.10",
+     "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-positive-topline-results-from-the-phase-3-izar-1-nis4yxxx5z9r.html"
+    },
+    {
+     "name": "MoonLake Q3 2026 results and business update",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+    },
+    {
+     "name": "ClinicalTrials.gov sonelokimab studies (IZAR-1 NCT06641076, IZAR-2 NCT06641089)",
+     "date": "2026.11.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=sonelokimab&pageSize=30"
+    },
+    {
+     "name": "Yahoo Finance/Stocktwits on IZAR-1 reaction (placebo comparisons blinded)",
+     "date": "2026.08.10",
+     "url": "https://finance.yahoo.com/healthcare/articles/moonlake-psoriatic-arthritis-drug-shows-132429067.html"
+    },
+    {
+     "name": "Yahoo Finance/Stocktwits: worst week since last fall (H.C. Wainwright approval odds)",
+     "date": "2026.09.11",
+     "url": "https://finance.yahoo.com/healthcare/articles/mltx-stock-track-worst-week-174803005.html"
+    },
+    {
+     "name": "UCB half-year 2026 report (Bimzelx indication split)",
+     "date": "2026.07.30",
+     "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "MoonLake Form 10-Q for quarter ended 30 Sep 2026 (cover shares, Hercules loan, options, ATM, Merck KGaA terms)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158626000015/mnlk-20260930.htm"
+  },
+  {
+   "name": "MoonLake Q3 2026 results press release (SEC 8-K exhibit)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000013/moonlake-pressreleasexq320.htm"
+  },
+  {
+   "name": "MoonLake Q3 2026 results press release (stocktitan copy)",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+  },
+  {
+   "name": "Form 10-K for 2025",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158626000002/mnlk-20251231.htm"
+  },
+  {
+   "name": "MoonLake $200M public offering pricing ($20.00 per share)",
+   "date": "2026.06.23",
+   "url": "https://www.stocktitan.net/news/MLTX/moon-lake-immunotherapeutics-announces-pricing-of-upsized-200-p76858wi6hqx.html"
+  },
+  {
+   "name": "stockanalysis.com MLTX statistics and balance sheet",
+   "date": "2026.11.26",
+   "url": "https://stockanalysis.com/stocks/mltx/statistics/"
+  },
+  {
+   "name": "stockanalysis.com MLTX analyst forecast",
+   "date": "2026.11.16",
+   "url": "https://stockanalysis.com/stocks/mltx/forecast/"
+  },
+  {
+   "name": "Finviz MLTX quote and news list",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=MLTX"
+  },
+  {
+   "name": "stocktitan MLTX news feed (latest item 4 Nov 2026)",
+   "date": "2026.11.26",
+   "url": "https://www.stocktitan.net/news/MLTX/"
+  },
+  {
+   "name": "Yahoo Finance/Stocktwits: ahead of FDA acceptance deadline",
+   "date": "2026.11.11",
+   "url": "https://finance.yahoo.com/healthcare/articles/mltx-stock-climbs-optimism-ahead-225045750.html"
+  },
+  {
+   "name": "Yahoo Finance/Stocktwits: worst week since last fall",
+   "date": "2026.09.11",
+   "url": "https://finance.yahoo.com/healthcare/articles/mltx-stock-track-worst-week-174803005.html"
+  },
+  {
+   "name": "SEC EDGAR submissions feed for CIK 0001821586",
+   "date": "2026.11.26",
+   "url": "https://data.sec.gov/submissions/CIK0001821586.json"
+  },
+  {
+   "name": "MoonLake Phase 2 S-OLARIS axSpA results and 2025 results",
+   "date": "2026.02.22",
+   "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-positive-topline-results-from-its-phase-2-eaxsttgwf928.html"
+  },
+  {
+   "name": "MoonLake Fast Track designation in PPP (LEDA results)",
+   "date": "2026.02.02",
+   "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-fda-fast-track-designation-for-sonelokimab-gisvun7nv9ni.html"
+  }
+ ],
+ "researchNotes": "MODEL CHECK (my scaling of the harness read-out; I did not rerun the model). With HS margin 42% and 65% approval and PsA peak $500M, margin 40% and 70% approval: HS rNPV about $0.96bn, PsA about $0.26bn, total about $1.22bn; plus cash $498.5M less debt $100M gives about $1.62bn equity, about $18.8 per diluted share (86.3M) versus $13.22 (+42%), inside the 50% band. The draft inputs gave $20.96 (+59%). Gap drivers I could not close: the model ignores pre-sales launch losses (about $200-300M of commercial build-out, about $1.5-2.3 per share after risk-weighting, which would narrow the gap to about +25-30%) and ignores PPP, axSpA and preclinical options. At the share price the market implies about 34% HS approval if PsA keeps its modelled value. A $250M raise at $13.22 (+19M shares) would cut value to about $17.8 per share. DRAFT ERRORS CORRECTED: Priority Review decision timing (latest guidance is mid-December, not end of November); mid-cycle date (2027-05-15 sat inside an H1 2027 window and after the likely March date); FDA decision date (the 29 Jul 2027 midpoint matched neither scenario); PsA stageDetail asserted a filing after both Week 52 readouts although the company gave no filing date; HS margin 45% was above the benchmark net of royalty; HS market size was cited as $15bn but the only source I opened says $10-15bn; the 9.93% effective rate and 'from 1 Apr 2027' end-of-term wording in debtNote were not in the sources I read; the 'about EUR 1bn a year' Bimzelx HS figure is an annualisation of EUR 504M in H1 2026; the closing valueCase claim that a 10-point cut in approval odds closes the gap was arithmetically wrong. SEED GENEROSITY (draft notes, kept): the first-pass seed used 80% HS approval, 55% margin, $1.4bn and $800M peaks, 75% PsA approval and no debt. VERIFIED THIS SESSION: shares, cash, debt, Hercules terms, options, pre-funded warrants, ATM ($300M available, 2.76M shares sold in 2026 at $18.52 for about $50.3M net, none in Q3), BLA submission date, Q3 financials, Merck KGaA royalty and milestone terms, patents to May 2032, trial IDs and sizes, HQ (Zug, from the 10-Q cover), Cosentyx HS label, povorcitinib EU approval, Bimzelx HS share, no filing after 2026.11.04. CONFLICTS: stockanalysis shows a $30.29 mean target (16 analysts) and Finviz $32 (11 analysts); I use stockanalysis (broader, dated 16 Nov). VELA-TEEN: the company says trial completion in Q4 2026, ClinicalTrials.gov lists it completed 28 Sep 2026; I use the company's results timing (Q1 2027). Week 52 release is dated 21 Jun by stocktitan and 17 Jun by Finviz; I use stocktitan. The 10-K says up to EUR 299.6M of milestones with EUR 7.5M recognised, the 10-Q says up to EUR 299.6M additional with EUR 15.0M accrued for acceptance; whether the accrued amount sits inside the EUR 299.6M is unclear. Hercules Tranche 3 expires 15 Mar 2027, which may fall before IZAR-2 reads out if data arrive late in Q1. UNVERIFIED: consensus HS peak sales (a $1.3bn Visible Alpha figure from Oct 2025 appeared only in a search snippet; S&P page returned 403); the 2026 Capital Markets Day peak-sales target of $8bn+ (search snippet only); PsA market size and share; number of in-the-money options (0.2M is an estimate); the corporate deck and Investor Day content (ir.moonlaketx.com returned 403; only a third-party AI summary was read); the competition and risk factor sections of the 10-K; the PsA competitor list (standard knowledge). Whether IZAR-1 and IZAR-2 releases will include placebo-adjusted numbers is not stated: in August the company said comparisons stay blinded until the Phase 3 program completes. PROGRAMS LEFT OUT: palmoplantar pustulosis (Phase 3 NOVA NCT07951983, n=372, Fast Track, not yet recruiting, primary completion 2 Apr 2029, outside the window; Phase 2 LEDA n=32, 64% mean PPPASI reduction at Week 16, PPPASI75 39%); axial spondyloarthritis (Phase 2 S-OLARIS, 26 patients, 81% ASAS40 at Week 12, primary endpoint PET uptake, no Phase 3 announced); P-OLARIS Phase 2; psoriasis and other IL-17 indications. Q3 operating expense of $79.9M includes about $17M of accrued Merck KGaA acceptance milestone, so the underlying run-rate is about $63M, in line with the $62M quarterly operating cash outflow over nine months (net loss $211.1M for nine months).",
+ "valueCase": {
+  "whyCheap": "The stock is down from the $20.00 June 2026 offering price (52-week high $23.29, and about 80% below its pre-September 2025 level after VELA-2 missed its primary analysis) because the HS filing is a contested package: the FDA has not said how much weight VELA-2 carries, so approval leans on a Phase 2. The HS market is crowded with Bimzelx entrenched and povorcitinib approved in the EU on 16 Nov 2026, PsA data show only absolute response rates until 2027, and a $300M ATM plus launch spending point to a raise. The stock fell about 15% in the week to 11 Sep 2026 ahead of the filing and rose about 17% in the week to 11 Nov.",
+  "marketFears": [
+   "FDA refuses to file or issues a complete response because VELA-2 missed and the package leans on a Phase 2 trial",
+   "Standard review pushes approval to late Sep 2027 and launch to Q4 2027 instead of mid-2027",
+   "Late entry into HS and PsA against Bimzelx, Cosentyx and a new oral (povorcitinib) caps share and price",
+   "Dilution: launch spending of $65-80M a quarter against $498.5M of cash and a $300M ATM"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA filing acceptance (60-day date 29 Nov 2026)",
+    "date": "2026-11-30"
+   },
+   {
+    "event": "PDUFA date and Priority Review decision (day 74)",
+    "date": "2026-12-14"
+   },
+   {
+    "event": "IZAR-2 Week 16 topline in PsA",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "IZAR-1 Week 52 topline in PsA",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "FDA approval decision on HS BLA (about 29 Sep 2027 if standard review, about 29 May 2027 if Priority Review)",
+    "date": "2027-09-29"
+   },
+   {
+    "event": "Next equity raise or ATM use (estimated, after approval or IZAR data)",
+    "date": "2027-10-31"
+   },
+   {
+    "event": "First reported HS sales (Q4 2027 results)",
+    "date": "2028-02-25"
+   }
+  ],
+  "trapRisks": [
+   "Approval comes with a narrow or restrictive label, or a complete response letter requires a new HS trial, cutting HS value by half or more",
+   "A raise of $250M at about $13 adds about 19M shares (22%), shifting about a fifth of the value to new holders",
+   "Launch spend and G&A (new Miami lease of about $16.5M and UK lease of about $8.9M) consume cash before sales ramp, so profits arrive later than the model assumes",
+   "Merck KGaA royalties (low to mid teens) and milestones of up to EUR 299.6M take a larger share if sales beat the base case"
+  ],
+  "financing": "Cash of $498.5M against about $62M of quarterly operating cash outflow is about 8 quarters; management guides to mid-2028 (about 7 quarters) and spend will rise at launch. The next financing is likely in H2 2027 after approval, using Hercules Tranche 3 (up to $50M, needs positive IZAR-1 and IZAR-2, expires 15 Mar 2027), Tranche 5 (up to $100M on HS approval, expires 15 Dec 2027), Tranche 6 (up to $250M, lender approval) and the $300M ATM. A $250M raise at $13.22 would be about 22% dilution on 86.3M diluted shares.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "My rNPV of about $18.8 per share is 42% above the price, and the price implies roughly 34% HS approval against my 65%; the gap rests on one contested FDA judgement (VELA-2 plus a Phase 2) and excludes launch losses of about $200-300M. A crowded market and a likely post-approval raise explain most of the discount."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "sonelokimab (IL-17A/F nanobody), hidradenitis suppurativa BLA (filed 30 Sep 2026, not yet approved)",
+  "reason": "The HS BLA rests on one clean Phase 3 win (VELA-1, +17 points HiSCR75, p<0.001) and a Phase 2 (MIRA, +29 points), while the second pivotal trial missed its primary analysis (VELA-2, +9 points, p=0.053) and the FDA has not said how much weight it carries, so the record puts approval at about 65% and the market price implies roughly 34%; the second leg, PsA (about $500M assumed peak), has only an undisclosed-placebo Phase 3 Week 16 result (IZAR-1 ACR50 42.1%, in line with approved IL-17s) and IZAR-2 is unread. Sonelokimab is a late entrant in crowded HS and PsA classes behind Bimzelx, Cosentyx and Humira, with an assumed $1.2bn HS peak (about 10% share of a $10-15bn market), assumed 12-year biologic exclusivity to about 2039 that exists only if approved (composition patents end May 2032), and MoonLake keeps about 42% of sales as a wholly owned asset after a low-to-mid-teens Merck KGaA royalty.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "Regulatory contest over the HS package: a refusal or complete response because VELA-2 missed and the case leans on a Phase 2 would cut HS value by half or more, and the 2039 exclusivity date only exists if the drug is approved (patents end May 2032).",
+   "Late entry against Bimzelx, which already earned about EUR 504M in HS in H1 2026, plus Cosentyx, Humira, oral povorcitinib (EU-approved 16 Nov 2026, US expected Q1 2027) and AbbVie and Novartis Phase 3 programs, capping HS share and price; PsA is even more crowded and IZAR-2 may look no better than risankizumab.",
+   "One molecule carries the whole company, funded by about $62-80M of quarterly burn against $498.5M cash, so a post-approval raise of 20% or more is likely, and Merck KGaA royalties plus up to EUR 299.6M of milestones take a further share of the economics."
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 115,
+  "annualBasis": "The record does not split G&A from research, so I used a residual method: underlying opex about $63M a quarter ($79.9M less about $17M accrued Merck KGaA milestone, matching $62M cash outflow), about $252M a year, less the $205M a year the model charges for sonelokimab development, leaves about $47M for G&A and non-drug research (PPP Phase 3 NOVA, axSpA, P-OLARIS). The $38M selling add was too low: the record says spend rises at launch and puts the launch losses the model ignores at $200-300M, so I took launch-period spend at the top of the record's $65-80M a quarter ($320M a year), which adds about $68M a year (about $197M over 2.9 years, the low end of that $200-300M).",
+  "untilYear": 2029.8,
+  "untilBasis": "Kept: modelled HS launch 2027.8 plus two years, with no partner, no sales and cash guided only to mid-2028, and the model's stepped launch margins (40%, 60%, 80%) not covering the build until about then.",
+  "raiseUSDm": 200,
+  "raiseBasis": "Cash need from 30 Sep 2026 to 2029.8 is about $300M to launch (1.05 years averaging about $286M a year) plus $640M over two launch years at $320M a year plus about $17M accrued Merck KGaA milestone, about $957M; less about $250M of HS gross profit (a haircut to the model's own ramp of about $308M; the record supports only $18.9M of 2027 consensus sales), less $499M cash, gives about $208M, rounded to $200M. Hercules $100M falls due 1 Apr 2030, after 2029.8, so no repayment is counted (though $107M with end-of-term charge falls due 6 months later); the path runs out of cash about mid-2028, matching guidance, and $200M is about 15M shares (17.5%) at $13.22, inside the $300M ATM and Hercules tranches.",
+  "_checkNote": "The colleague's $38M selling build was too low against the record's own $200-300M launch-loss estimate and \"spend will rise at launch\"; raising launch-period spend to $320M a year lifts the annual cost from $85M to $115M and the raise from $130M to $200M, and the cash path still ends about mid-2028 as guided. The $47M overhead and research residual, the 2029.8 date and the Hercules maturity treatment were sound and kept."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "sonelokimab-hidradenitis-suppurativa",
+  "drug": "sonelokimab",
+  "indication": "Moderate-to-severe hidradenitis suppurativa (adults and adolescents 12+)",
+  "evidence": "VELA-1 (n=418, randomized, double-blind, placebo-controlled, Phase 3) met its primary endpoint, HiSCR75 at Week 16: 35% on drug, +17 points over placebo, p<0.001. The identical VELA-2 (n=422) missed its composite primary analysis (+9 points, p=0.053) and reached +10 points (p=0.033) only on the treatment-policy analysis; the Phase 2 MIRA (n=234) showed 43% HiSCR75 at Week 12, +29 points over placebo.",
+  "vsStandard": "No head-to-head trial exists; the company's cross-trial claim of about 10% more responders names no comparator, and the Week 52 pooled HiSCR75 of 67.2% is as observed (n=396), not placebo-controlled. Bimzelx already earned about EUR 504M in HS in H1 2026 and Incyte's oral povorcitinib was EU-approved on 16 Nov 2026 with US approval expected Q1 2027.",
+  "mechanism": "Yes: IL-17 blockade is validated in HS by approved Cosentyx (secukinumab) and Bimzelx (bimekizumab), so the target is not in question; the open question is the evidence package, not the mechanism.",
+  "path": "The HS BLA was submitted 30 Sep 2026 with filing acceptance due by end of November 2026 (not announced as of 26 Nov); Priority Review is requested but not granted, and there is no HS Fast Track. The FDA said in Jan 2026 that no new trials are needed and on 1 Apr 2026 that MIRA can support substantial evidence, but did not commit on how much weight VELA-2 efficacy carries.",
+  "risk": "The FDA treats VELA-2 as a failed second pivotal trial and refuses to file or issues a complete response because the package leans on a Phase 2, which the record says would cut HS value by half or more.",
+  "provesIt": {
+   "event": "FDA approval decision on the HS BLA (about 29 Sep 2027 on standard review, about 29 May 2027 if Priority Review is granted); filing acceptance (2026-11-30) and the day-74 Priority Review notice (2026-12-14) come first.",
+   "date": "2027-09-29"
+  },
+  "_checkNote": "Contested stands and cannot go lower: the record shows VELA-2 missed its composite primary analysis (p=0.053) and the FDA has not committed on how much weight VELA-2 carries, which the rubric names as Contested, and an upgrade to Proven is not plainly met. Every number checked against the record; the figures are unchanged and I only trimmed wording (vsStandard to two sentences, mechanism now cites the generic names)."
+ }
+}

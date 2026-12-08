@@ -1,0 +1,177 @@
+{
+ "id": "lgmd2i-r9",
+ "drugToBeat": {
+  "drug": "ribitol (Welgemda)",
+  "company": "BridgeBio Pharma (via ML Bio Solutions)",
+  "why": "It is the only approved therapy for LGMD2I/R9 (FDA traditional approval, 23 Nov 2026) and the only one with randomized Phase 3 data, so every other program is at best an early challenger."
+ },
+ "incumbentFlaw": "Controlled data cover only a prespecified 12-month interim analysis of FORTIFY (112 enrolled, ages 12-60, weight over 30 kg; the analysed number is not stated, cardiac subsets used 105-109). The registry primary endpoint, North Star at 36 months, reads out late 2027 or early 2028, and there are no data under 30 kg. It is a twice-daily lifelong oral dose (9 g or 12 g by weight in FORTIFY) at a list price of about $983,500 a year, and the label was not on DailyMed on 26 Nov 2026, so warnings are unverified.",
+ "scores": [
+  {
+   "drug": "ribitol (Welgemda)",
+   "company": "BridgeBio Pharma",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "At 12 months versus placebo (interim): 100-meter timed test 0.27 m/s faster (p<0.0001), FVC 4.89 points better (p=0.0071), North Star 2.6 points better (company, Jan 2026; labelled nominally significant, not alpha-controlled); diarrhea was the main adverse reaction with no discontinuations."
+  },
+  {
+   "drug": "AB-1003 (LION-101)",
+   "company": "AskBio (Bayer)",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "Randomized placebo-controlled Phase 1/2, n=9, primary endpoint is safety over 52 weeks; no results posted, primary completion Dec 2028. Efficacy and safety scores are placeholders because no data exist."
+  },
+  {
+   "drug": "ATA-100 (GNT0006)",
+   "company": "Atamyo Therapeutics",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 1,
+   "note": "Open-label Phase 1, n=6, no results posted; excludes AAV9-antibody-positive patients and those with cardiomyopathy. Efficacy and safety scores are placeholders because no data exist."
+  },
+  {
+   "drug": "SRP-9003 (bidridistrogene xeboparvovec)",
+   "company": "Sarepta Therapeutics",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "Single-arm Phase 3 in LGMD2E/R4, n=17, not FKRP disease; more than 40% had liver-injury-type adverse events (none judged related) and FDA put Sarepta's LGMD programs on clinical hold in Jul 2025 (BioSpace, Oct 2025); read-across only."
+  }
+ ],
+ "headToHead": [],
+ "candidates": [
+  {
+   "ticker": "BBIO",
+   "assetId": "ribitol-lgmd2i-r9",
+   "drug": "ribitol (Welgemda)",
+   "status": "Possible candidate",
+   "evidenceGrade": "No comparative data",
+   "edge": "It is the first approved LGMD therapy and the drug to beat by default, with placebo-controlled 12-month interim gains of 0.27 m/s on the 100-meter timed test, 4.89 points of predicted FVC and 2.6 North Star points, but no rival has any efficacy data to compare against.",
+   "against": "Supportive care and placebo (no approved active comparator exists); FKRP gene therapies (AB-1003, ATA-100) have no efficacy data to compare.",
+   "proofEvent": "FORTIFY 36-month primary endpoint (North Star change from baseline) and long-term safety; the registry lists primary completion Sep 2027 and BridgeBio guides to topline in late 2027 or early 2028.",
+   "proofDate": "2027-12-31",
+   "proofDateLabel": "Late 2027 to early 2028 (company guidance)",
+   "whatWouldDisprove": "A 36-month North Star difference versus placebo that is small or not significant, loss of the 12-month walking and FVC gains, a safety signal in long-term data or the final label (label not yet on DailyMed), or positive efficacy from an FKRP gene therapy that offers a one-time fix."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "AB-1003 (LION-101)",
+   "company": "AskBio (Bayer)",
+   "why": "One-time FKRP gene replacement from a large sponsor in a randomized, placebo-controlled Phase 1/2 (NCT05230459, n=9), but no efficacy data and primary completion is Dec 2028."
+  },
+  {
+   "drug": "ATA-100 (GNT0006)",
+   "company": "Atamyo Therapeutics",
+   "why": "First FKRP gene therapy in the clinic (NCT05224505, n=6, AAV9, 9.0E+12 or 2.7E+13 vg/kg); primary phase completed Feb 2025 with no results posted, and cardiomyopathy and AAV9-antibody-positive patients were excluded."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov FORTIFY NCT05775848 (API record)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05775848",
+   "date": "2026-09-09"
+  },
+  {
+   "name": "BridgeBio press release: Welgemda receives traditional approval",
+   "url": "https://www.stocktitan.net/news/BBIO/welgemda-tm-bbp-418-ribitol-receives-traditional-approval-as-the-3xtwxicnldfl.html",
+   "date": "2026-11-23"
+  },
+  {
+   "name": "BioPharma Dive: FDA approves BridgeBio muscular dystrophy drug",
+   "url": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
+   "date": "2026-11-23"
+  },
+  {
+   "name": "BridgeBio J.P. Morgan 2026 update (2.6-point North Star benefit at 12 months)",
+   "url": "https://www.stocktitan.net/news/BBIO/bridge-bio-announces-commercial-progress-program-updates-and-2026-kp79gf6kbs6h.html",
+   "date": "2026-01-12"
+  },
+  {
+   "name": "BridgeBio press release: BBP-418 cardiac results (exploratory, non-alpha-controlled)",
+   "url": "https://www.stocktitan.net/news/BBIO/bbp-418-demonstrates-potential-to-be-disease-modifying-therapy-jz9k96r5fp3i.html",
+   "date": "2026-10-05"
+  },
+  {
+   "name": "ClinicalTrials.gov AB-1003 NCT05230459",
+   "url": "https://clinicaltrials.gov/study/NCT05230459"
+  },
+  {
+   "name": "ClinicalTrials.gov ATA-100 NCT05224505",
+   "url": "https://clinicaltrials.gov/study/NCT05224505"
+  },
+  {
+   "name": "ClinicalTrials.gov SRP-9003 EMERGENE NCT06246513",
+   "url": "https://clinicaltrials.gov/study/NCT06246513"
+  },
+  {
+   "name": "BioSpace: Sarepta LGMD asset yields promising data",
+   "url": "https://www.biospace.com/drug-development/sareptas-not-done-with-gene-therapy-yet-as-lgmd-asset-yields-promising-data",
+   "date": "2025-10-15"
+  },
+  {
+   "name": "ClinicalTrials.gov ribitol open-label extension NCT07678775",
+   "url": "https://clinicaltrials.gov/study/NCT07678775"
+  },
+  {
+   "name": "ClinicalTrials.gov BBP-418 Phase 2 NCT04800874",
+   "url": "https://clinicaltrials.gov/study/NCT04800874"
+  }
+ ],
+ "notes": "No randomized trial compares two active drugs in LGMD2I/R9. ClinicalTrials.gov (condition LGMD, intervention ribitol) shows FORTIFY (placebo-controlled; its 'Active Comparator' label is the ribitol arm, and the record lists both interventions under both arms, a data-entry quirk), a placebo-controlled AB-1003 trial with two dose cohorts, single-arm ATA-100, open-label Phase 2 BBP-418 (NCT04800874, n=14, three dose cohorts), Pfizer PF-06252616 Phase 1/2 (NCT02841267, n=19, three dose cohorts of one drug) and a terminated single-arm deflazacort study (NCT03783923, n=11). PubMed returned no network meta-analysis for ribitol, FKRP or limb-girdle dystrophy, so no indirect comparison exists. Rating downgraded from Leading candidate to Possible candidate: ribitol is the drug to beat and the only drug with randomized efficacy data, but it has no comparative evidence against any active drug, so neither Leading candidate (needs an indirect or large like-for-like cross-trial gap) nor Best in class (proven) is met, and its primary endpoint has not read out. This does not mean the data are weak: the 12-month placebo-controlled gains are significant and the drug is approved. Caveats: the company says the primary and key secondary endpoints were met at a prespecified 12-month interim analysis, but the registry primary endpoint is North Star at 36 months; the approval release calls the North Star result 'nominally significant' with no effect size or p-value (the 2.6-point figure is from the Jan 2026 company update), and the earlier class-record values of p=0.0001 for North Star and 82% creatine kinase reduction were not found in the sources checked, so treat them as unverified. Cardiac findings (October 2026) are exploratory and not alpha-controlled. The registry lists the 36-month walking secondary as the 10-meter walk test while the company reports a 100-meter timed test at 12 months; the two are not interchangeable. The DailyMed search for Welgemda returned no label on 26 Nov 2026, so label dosing, warnings and adverse-event rates are unverified and the press release gives no dose. Safety, convenience and 'mechanism not fully known' statements rest on the company release and the class record. Gene therapy scores are placeholders because no efficacy data exist, not because efficacy was shown to be poor. SRP-9003 is a different subtype (LGMD2E/R4), scored for read-across only; BioSpace (Oct 2025) reported an FDA clinical hold on Sarepta's LGMD programs from Jul 2025 and its current status is unverified. Registry dates are sponsor estimates and can change.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "ribitol (Welgemda)",
+   "was": "Leading candidate (evidenceGrade: No comparative data)",
+   "now": "Possible candidate (evidenceGrade: No comparative data)",
+   "reason": "Leading candidate requires an indirect or large like-for-like cross-trial comparison against the drug to beat; ribitol is the drug to beat, no active comparator or rival efficacy data exist, and its registry primary endpoint (36-month North Star) has not read out. Not best in class (proven) either: no head-to-head win and no challenger has tried to beat it."
+  },
+  {
+   "drug": "ribitol (Welgemda)",
+   "was": "incumbentFlaw cited 'interim analysis (n=112...)' and 'FDA says the mechanism is not fully known'",
+   "now": "112 is enrollment; the analysed n is not disclosed (cardiac subsets used 105-109); mechanism wording removed; label unverified on DailyMed",
+   "reason": "Press releases and registry do not state the interim n, and the FDA mechanism statement was not found in sources fetched."
+  },
+  {
+   "drug": "ribitol (Welgemda)",
+   "was": "Score note stated North Star 2.6 points as an approval-release figure with no caveat",
+   "now": "Note attributes 2.6 points to the Jan 2026 company update and says it is nominally significant, not alpha-controlled; efficacy 4, safety 4, convenience 3, evidence 4 kept",
+   "reason": "The approval release gives no North Star effect size and calls it nominally significant; 100-meter timed test (0.27 m/s, p<0.0001) and FVC (4.89, p=0.0071) were confirmed."
+  },
+  {
+   "drug": "AB-1003, ATA-100",
+   "was": "Scores 2/2 presented as assessments",
+   "now": "Scores kept but flagged as placeholders",
+   "reason": "No efficacy or safety results exist for either; AB-1003 primary outcome is safety over 52 weeks (confirmed), ATA-100 excludes AAV9-antibody and cardiomyopathy patients (confirmed)."
+  },
+  {
+   "drug": "SRP-9003",
+   "was": "Note mentioned liver events only",
+   "now": "Note adds none judged related and the Jul 2025 FDA clinical hold on Sarepta LGMD programs",
+   "reason": "Confirmed in BioSpace (Oct 2025); current hold status unverified."
+  },
+  {
+   "drug": "headToHead",
+   "was": "Empty array",
+   "now": "Empty array confirmed; notes now list Phase 2 BBP-418 (NCT04800874), PF-06252616 (NCT02841267) and deflazacort (NCT03783923) as non-comparative studies",
+   "reason": "ClinicalTrials.gov class search found no randomized trial with two different active drugs; PubMed network meta-analysis search returned 0 results."
+  },
+  {
+   "drug": "sources",
+   "was": "No JPM update, cardiac release or Phase 2 record",
+   "now": "Added Jan 2026 JPM release, Oct 2026 cardiac release and NCT04800874",
+   "reason": "These support the North Star figure, the interim design caveats and the full trial inventory."
+  }
+ ]
+}

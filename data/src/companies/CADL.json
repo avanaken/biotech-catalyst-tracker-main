@@ -1,0 +1,673 @@
+{
+ "ticker": "CADL",
+ "name": "Candel Therapeutics Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Needham, Massachusetts",
+ "website": "https://www.candeltx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The 8-K list on EDGAR (latest filings 2026-11-12), the StockTitan and Finviz headline lists (to 2026-11-27) and the stockanalysis.com news list show none. Two law firms announced investor investigations after the BLA delay (SBS Law 2026-11-17, Hagens Berman 2026-11-19); no lawsuit found, and the 10-Q says the company is party to no material litigation.",
+ "profile": "clinical_stage",
+ "oneLiner": "Candel develops off-the-shelf viral immunotherapies for solid tumors, led by aglatimagene besadenovec (CAN-2409), which has a positive Phase 3 in localized prostate cancer and a first BLA planned for mid-2027.",
+ "whyOnList": "Screens cheap: at $5.72 the $449M market cap is about 2.2x cash of $203M, with one positive randomized Phase 3 in prostate cancer. The stock fell 26% on 2026-11-13 when the BLA moved from Q4 2026 to mid-2027, so the next 18 months turn on BLA submission, FDA acceptance and the pre-launch financing.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Prostate cancer",
+  "Viral gene therapy"
+ ],
+ "market": {
+  "price": 5.72,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 448.7,
+  "sharesBasicM": 78.446,
+  "sharesDilutedM": 80.8,
+  "sharesNote": "Basic = 78,445,937 common shares (10-Q cover, as of 2026-11-05; identical to shares outstanding at 2026-09-30, so no ATM sales after quarter end through that date). No pre-funded warrants appear in the 10-Q warrant table. Diluted adds about 2.2M net shares by the treasury method at $5.72: exercisable options 4.88M at $3.63 give about 1.8M; unvested options 4.18M at weighted average $7.00 give about 0.4M (estimate; strike distribution not disclosed); NC Ohio Trust warrants 162,740 at $1.46 give about 0.12M. Excluded: Series B warrants 3.67M at $6.81 (out of the money, expire Sept 2027); conditional Series B warrants 3.67M at $6.81 in four tranches tied to 10-day average prices of $12.47 to $14.68; lender warrants 254,642 at $5.89; 272,247 unvested performance stock units. Cash excludes any proceeds from the new $50M Jefferies ATM (filed 2026-11-12); stockanalysis.com still shows 78.45M shares on 2026-11-27, so no sales are visible, but sales after 2026-11-05 are unverified.",
+  "cashUSDm": 203.1,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 51,
+  "debtNote": "Face value: Trinity Capital term loan $50.0M (first tranche drawn Oct 2025; matures 2030-10-01; floating at the greater of WSJ prime + 3.0% or 9.75%, 13.90% weighted average at 2026-09-30; interest only for 36 months) plus Periphagen note $1.0M principal (about $1.4M with accrued interest due Nov 2027). Excludes the 4.25% final payment fee on the Trinity loan (about $2.1M) and $19.4M of non-cash warrant liability. Carrying value is $48.2M ($47.1M term loan plus $1.1M other). No convertible notes. Trinity covenant: while market cap is below $550M, cash must stay at or above 67.5% of obligations (about $34M now), rising to 75% from the earlier of 2027-10-01 or certain regulatory notices.",
+  "quarterlyOpexUSDm": 23,
+  "runwayGuidance": "Cash and equivalents of $203.1M are expected to fund the current operating plan into Q2 2028 (Q3 2026 release, 2026-11-12). The 10-Q states the financial statements assume a going concern and resources cover at least 12 months, and says viability depends on raising additional capital. No substantial doubt language was found.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 17.67,
+  "analystRatingSummary": "10 analysts, all Buy (stockanalysis.com lists all 10 as Strong Buy; S&P Global), mean target $17.67, median $18, range $11 to $29, last updated 2026-11-16. Finviz shows 11 analysts, all Buy. Targets cut 2026-11-13 to 11-16: Canaccord $25 to $13, Citi $26 to $20, H.C. Wainwright $23 to $18, Freedom Capital $15 to $11, BofA $18 to $15, Stifel $22 to $19. Mean may still include stale targets."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. The RTW royalty-purchase agreement ($100M payable on FDA approval in prostate cancer, against a 4.67% US royalty capped at $250M) is modelled inside the prostate line. The $19.4M warrant liability is non-cash and not deducted. A $2.5M Ventagen sales milestone is immaterial and ignored.",
+ "thesis": {
+  "bull": [
+   "The randomized, double-blind Phase 3 (PrTK03, n=745) met its disease-free survival primary endpoint (HR 0.70, 95% CI 0.52 to 0.94, p=0.016) in a trial run under a Special Protocol Assessment with the FDA.",
+   "Fast Track and RMAT designations allow rolling submission and possible priority review, which would put an FDA decision in about Q2 2028 if the BLA completes by mid-2027.",
+   "Safety is clean: Grade 3 or worse events 8% vs 7% on placebo and no treatment-related deaths. An add-on to radiotherapy that does not need prolonged hormone therapy could reach about $600M a year.",
+   "RTW pays $100M on approval, and $203M cash plus a renewed $50M ATM and optional Trinity tranches give options to reach launch.",
+   "AURORA (Phase 3, non-squamous NSCLC after checkpoint failure) and the glioma program add option value the model credits only lightly."
+  ],
+  "bear": [
+   "The BLA slipped six months for unexplained assay refinement and ongoing FDA dialogue; a comparability request or a longer slip would extend the cash need and delay the $100M RTW payment.",
+   "Efficacy is modest and rests on one trial: the HR upper bound is 0.94, the endpoint counts biopsy-detected local recurrence, and no overall survival or metastasis benefit is shown. A critical letter was published in Lancet Oncology (Sept 2026).",
+   "Cash covers only into Q2 2028, about when approval is due, and the Trinity covenant keeps about $34M locked. A $150M raise at $5.72 would add about 26M shares (33%).",
+   "Commercial uptake is unproven: three intraprostatic injections with valacyclovir must be adopted by radiation oncologists and urologists, and the company has never launched a product.",
+   "AURORA is a large Phase 3 against docetaxel that runs to about 2031, well beyond the runway, and the glioma program has no randomized data."
+  ],
+  "keyDebate": "Will the FDA accept a BLA for aglatimagene on the single Phase 3 DFS result with a refined assay by mid-2027, and can Candel fund the launch without heavy dilution?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-05-31",
+   "dateLabel": "H1 2027",
+   "certainty": "estimated",
+   "event": "Outcome of FDA dialogue on assay refinement; Candel confirms or moves the mid-2027 BLA date (FY2026 results, about mid-March 2027, are the likely first update)",
+   "assetId": "aglatimagene-localized-prostate-cancer",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Management confirms mid-2027 BLA submission with FDA agreement on the assay approach and no new clinical or comparability study requested.",
+   "sourceUrl": "https://www.stocktitan.net/news/CADL/candel-therapeutics-reports-third-quarter-2026-financial-results-and-0ovtssa5zvt3.html"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "H1 to mid-2027 (est.)",
+   "certainty": "estimated",
+   "event": "PrTK05 Phase 2 biomarker and shedding study completes (CT.gov primary completion Feb 2027); results to be included in the BLA",
+   "assetId": "aglatimagene-localized-prostate-cancer",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Confirms systemic CD8+ T-cell activation and vector DNA cleared from urine by weeks 16 to 18 in the full cohort (45 planned).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07332000"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "mid to H2 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Possible final linoserpaturev Phase 1b data (CT.gov primary completion Jan 2027, completion Jan 2028); company has not guided a date or announced a Phase 2",
+   "assetId": "linoserpaturev-recurrent-high-grade-glioma",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Arm C (n=12) keeps median overall survival at 14 months or more with mature follow-up and the company announces a randomized trial plan.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03152318"
+  },
+  {
+   "date": "2027-07-16",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "Complete BLA submission for aglatimagene in localized prostate cancer (guided as the middle of 2027, subject to FDA dialogue; was Q4 2026)",
+   "assetId": "aglatimagene-localized-prostate-cancer",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "BLA completed by end of August 2027 with all CMC and potency data included and no further slip in guidance.",
+   "sourceUrl": "https://www.stocktitan.net/news/CADL/candel-therapeutics-reports-third-quarter-2026-financial-results-and-0ovtssa5zvt3.html"
+  },
+  {
+   "date": "2027-09-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Sept 2027",
+   "certainty": "guided",
+   "event": "Series B warrants (3.67M at $6.81) expire; exercise would bring about $25M and add shares. Conditional Series B warrants (3.67M) expire the same month and need 10-day average prices of $12.47 or more",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Stock above $6.81 so Series B warrants are exercised for cash before expiry.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458380/R54.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "Q3-Q4 2027 (est.)",
+   "certainty": "estimated",
+   "event": "FDA filing decision (day 60) and review designation for the BLA",
+   "assetId": "aglatimagene-localized-prostate-cancer",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "BLA accepted without a refuse-to-file, with priority review and a goal date about 8 months after completion.",
+   "sourceUrl": "https://www.stocktitan.net/news/CADL/candel-therapeutics-reports-third-quarter-2026-financial-results-and-0ovtssa5zvt3.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "H2 2027 to Q1 2028 (est.)",
+   "certainty": "estimated",
+   "event": "Equity raise to fund launch (cash guided only into Q2 2028; new $50M Jefferies ATM signed 2026-11-12)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "At least $100M raised at or above about $6 a share, after BLA acceptance, with dilution under 25%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458522/d177170d8k.htm"
+  },
+  {
+   "date": "2028-05-01",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Q2-Q3 2028 (est.)",
+   "certainty": "estimated",
+   "event": "FDA action on the aglatimagene BLA (priority review from a July 2027 completion points to about March to April 2028; standard review to July to August 2028); RTW pays $100M on approval if the approval-by date in its agreement is met",
+   "assetId": "aglatimagene-localized-prostate-cancer",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Approval for intermediate- and high-risk localized prostate cancer with radiotherapy, a label close to the Phase 3 population and no post-marketing efficacy trial that blocks launch.",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/cadl-stock-heads-worst-ever-144111015.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "aglatimagene-localized-prostate-cancer",
+   "drug": "aglatimagene besadenovec plus valacyclovir",
+   "brand": "none (not approved)",
+   "codes": "CAN-2409; ProstAtak",
+   "indication": "Newly diagnosed intermediate- and high-risk localized prostate cancer, given with radiotherapy",
+   "modality": "gene therapy",
+   "target": "Adenovirus-delivered HSV thymidine kinase gene, activated by the prodrug valacyclovir",
+   "mechanism": "An injected adenovirus delivers a thymidine kinase gene into the prostate; valacyclovir then kills tumor cells and releases antigens to trigger a systemic anti-tumor immune response.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 PrTK03 met its primary endpoint (published Lancet Oncology, June 2026). The BLA is not submitted; on 2026-11-12 Candel moved it from Q4 2026 to mid-2027, citing assay refinement timelines and ongoing FDA dialogue.",
+   "designations": "Fast Track and RMAT for newly diagnosed intermediate- to high-risk localized prostate cancer (RMAT announced 2025-05-28; Fast Track date unverified); the pivotal Phase 3 ran under a Special Protocol Assessment (company releases, 2026-10-01 and 2026-11-06)",
+   "rights": "Candel owns worldwide rights, except a Ventagen licence for Mexico, Belize, Guatemala, Honduras, El Salvador, Costa Rica, Nicaragua, Panama, Colombia and Bolivia. RTW Investments pays $100M on FDA approval in return for a US royalty of 4.67% of annual net sales up to $1B (1.33% above), which may step to 6.67% if sales targets are missed, ending at a $250M cap; change of control allows a buy-out. EVERSANA is the US commercialization partner (announced 2026-04-29; terms not opened).",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned oncology benchmark 60, less about 5 for injection-based gene-therapy manufacturing and outsourced commercial services = 55; less about 4.7 for the RTW royalty (4.67% of US sales, nearly all sales; cap not reached before about 2040) = about 50. The $100M RTW payment is shown as a milestone. No other licensor royalty found (not verified in the 10-Q licence notes).",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Own estimate: 333,830 new US prostate cancer cases in 2026 (American Cancer Society, opened). Unsourced assumptions: about 50% intermediate or high risk and about 30% treated with radiotherapy = about 50,000 men; 25% peak share = about 12,500 patients x $45,000 net price = about $560M, plus about $40M ex-US = about $600M. The first pass used 30% share ($700M); I cut it because the benefit is modest (HR 0.70, no overall survival gain). Consensus of $982M by 2032 in the seed notes is unverified and not used.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 6,
+   "loeYear": 2040.4,
+   "loeBasis": "12-year US biologic exclusivity from an assumed approval around 2028.4. The 2034 US patent expiry (colleague's reading of the 10-Q; not re-opened) plus up to 5 years of extension would end near 2039, earlier than the regulatory date.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 100,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 50,
+   "posRationale": "Base 50 for a Phase 3 asset. Up: randomized, double-blind Phase 3 met its SPA-agreed primary endpoint, clean safety, RMAT. Down: modest effect (HR 0.70, upper CI 0.94), one trial, a biopsy-driven endpoint, a published critical letter, and an unexplained assay or CMC issue at CBER that already cost six months. Net 60; 75 for BLA completion on the mid-2027 timeline as the next decisive event.",
+   "keyTrial": "PrTK03 (NCT01436968), Phase 3, n=745 (496 aglatimagene vs 249 placebo, 2:1), double-blind, 51 US and Puerto Rico centres, enrolled 2012-02 to 2021-09; three intraprostatic injections each with valacyclovir, on top of standard or hypofractionated radiotherapy with optional ADT; primary endpoint disease-free survival (intention to treat). ClinicalTrials.gov still lists 711 estimated; the Lancet Oncology paper reports 745.",
+   "efficacy": "Primary DFS: HR 0.70 (95% CI 0.52 to 0.94), p=0.016, median follow-up 50.3 months; median DFS not reached vs 86.1 months on placebo (Lancet Oncology abstract). Company Nov 2026 update, intermediate-risk patients: 41% lower risk of recurrence or prostate-cancer-specific death (p=0.0034, median follow-up 58.0 months); negative 2-year biopsies 80% (n=167) vs 63% (n=62), p=0.0018. Prostate-cancer-specific DFS HR 0.62 (p=0.0046) and PSA nadir under 0.2 ng/ml in 67.1% vs 58.6% are from the first pass and unverified.",
+   "safety": "Grade 3 or worse treatment-emergent events 40 of 479 (8%) vs 17 of 232 (7%); the most common was acute kidney injury, 9 (2%) vs 4 (2%). Serious events 6% vs 7%; treatment-related serious events 8 (2%: four acute kidney injury, two pyrexia, one influenza-like illness, one urinary retention) vs 5 (2%). No treatment-related deaths. No clinical hold or boxed warning appears in any source opened.",
+   "evidenceGaps": "No overall survival or metastasis-free survival benefit shown. DFS counts biopsy-detected local recurrence. The conventional-radiotherapy subgroup HR of 0.76 (CI 0.53 to 1.07) from the first pass is unverified. A letter questioning the trial (Büttner et al.) and the authors' reply appeared in Lancet Oncology, Oct 2026; I read only the titles. Cause of the assay delay is undisclosed; Canaccord speculates about Phase 3 vs commercial material differences. ULYSSES (Phase 2, active surveillance, NCT02768363, 187 patients) result not verified.",
+   "nextCatalyst": "Confirmation of FDA dialogue and mid-2027 BLA completion (H1 2027 update; submission about 2027-07-16).",
+   "competition": "No approved drug adds to curative radiotherapy for intermediate-risk disease beyond short-term androgen deprivation therapy; the Nubeqa (darolutamide) label lists only castration-resistant and metastatic indications (DailyMed). Androgen-receptor inhibitors are in radiotherapy trials for high-risk disease: ATLAS (apalutamide, primary completion est. 2027-03), DASL-HiCaP (darolutamide, est. 2028-01) and ENZARAD (enzalutamide, est. 2026-06), per ClinicalTrials.gov. Aglatimagene is a local, time-limited add-on without long hormone therapy, but its benefit has not reached survival.",
+   "categoryName": "Localized prostate cancer: add-ons to curative radiotherapy",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Androgen deprivation therapy such as leuprolide (generic) and relugolix/Orgovyx (Sumitomo Pharma); apalutamide/Erleada (Johnson & Johnson, ATLAS); darolutamide/Nubeqa (Bayer, DASL-HiCaP); enzalutamide/Xtandi (Astellas, Pfizer; ENZARAD). Trial status from ClinicalTrials.gov; none approved for localized disease per the Nubeqa label",
+   "risks": [
+    "BLA slips again or FDA asks for more assay or comparability work (already cut from Q4 2026 to mid-2027)",
+    "FDA questions a single trial whose DFS endpoint relies on biopsy-detected local recurrence",
+    "RTW $100M requires approval by a date Candel has not disclosed in the sections opened",
+    "Slow uptake by radiation oncologists and payors; no prior launch experience"
+   ],
+   "sources": [
+    {
+     "name": "Candel Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/CADL/candel-therapeutics-reports-third-quarter-2026-financial-results-and-0ovtssa5zvt3.html",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "Lancet Oncology 2026;27:673-685 (DeWeese et al.), PubMed 42225101",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42225101",
+     "date": "2026.06.02"
+    },
+    {
+     "name": "10-Q Note 14, RTW Purchase Agreement (R23)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458380/R23.htm",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "Lancet Oncology letter, Re-evaluating aglatimagene (PubMed 42805200) and authors' reply (42805201)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42805200,42805201",
+     "date": "2026.09.28"
+    },
+    {
+     "name": "Candel SITC 2026 data press release (SPA, designations)",
+     "url": "https://www.stocktitan.net/news/CADL/candel-therapeutics-presents-sitc-2026-data-highlighting-systemic-afopgensx9xc.html",
+     "date": "2026.11.06"
+    },
+    {
+     "name": "Yahoo Finance / Stocktwits: CADL worst-ever session, Stifel and Canaccord comments",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cadl-stock-heads-worst-ever-144111015.html",
+     "date": "2026.11.13"
+    },
+    {
+     "name": "American Cancer Society prostate cancer key statistics (2026 estimates)",
+     "url": "https://www.cancer.org/cancer/types/prostate-cancer/about/key-statistics.html"
+    },
+    {
+     "name": "ClinicalTrials.gov: NCT01436968, NCT07332000, NCT02768363; ATLAS NCT02531516, DASL-HiCaP NCT04136353, ENZARAD NCT02446444",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=aglatimagene&pageSize=20",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "DailyMed Nubeqa label",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a7cb212-56e4-4b9d-a73d-bfee7fe4735e"
+    }
+   ]
+  },
+  {
+   "id": "aglatimagene-nsclc-post-checkpoint",
+   "drug": "aglatimagene besadenovec plus valacyclovir",
+   "brand": "none (not approved)",
+   "codes": "CAN-2409",
+   "indication": "Stage IV non-squamous non-small cell lung cancer progressing on a PD-(L)1 inhibitor, with continued pembrolizumab",
+   "modality": "gene therapy",
+   "target": "Adenovirus-delivered HSV thymidine kinase gene, activated by valacyclovir",
+   "mechanism": "Intratumoral adenovirus plus valacyclovir kills tumor cells and primes a systemic T-cell response intended to restore checkpoint inhibitor activity.",
+   "stage": "Phase 3",
+   "stageDetail": "Pivotal Phase 3 AURORA (NCT07660094) is recruiting; the first site opened in June 2026. About 500 patients, about 150 sites worldwide, 1:1 against docetaxel, primary endpoint overall survival; ClinicalTrials.gov primary completion 2031-10-22 (estimated).",
+   "designations": "Fast Track for NSCLC (date unverified). The company calls AURORA pivotal; I found no FDA statement that it can serve as the registrational study.",
+   "rights": "Candel owns worldwide rights (Ventagen licence for Mexico, Central America, Colombia and Bolivia).",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned oncology benchmark 60, less about 5 for gene-therapy manufacturing and outsourced commercial services = 55, less about 10 for likely ex-US partnering and a larger lung footprint = 45. No royalty owed; the RTW royalty covers prostate only.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "Own estimate: about 24,000 US patients a year reach second-line therapy for non-squamous disease after PD-(L)1 failure (unsourced assumption) x 18% share x $80,000 = about $345M US, plus about $105M ex-US = about $450M. The first pass used 25% share ($600M); I cut it because newer agents will compete by 2033 and the Phase 2a signal is weaker than first stated (see efficacy).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 6,
+   "loeYear": 2045.3,
+   "loeBasis": "12-year US biologic exclusivity from an assumed approval around 2033.3 (OS readout about late 2031, BLA 2032, standard review); the 2034 patent is not the binding date.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 40,
+   "posRationale": "Base 40 for a Phase 3 oncology asset. Down: the Phase 2a was single-arm and open-label; the headline 24.5-month median overall survival is for the 46 per-protocol patients who completed two injections and 12-week imaging, while the 73-patient safety population had 14.3 months; second-line lung trials after checkpoint inhibitors have a poor record. Next decisive event is the overall survival readout around late 2031, outside the catalyst window.",
+   "keyTrial": "AURORA (NCT07660094), Phase 3, about 500 patients, aglatimagene plus valacyclovir with continued pembrolizumab vs docetaxel, 1:1; primary endpoint overall survival. Open-label status is likely but not stated in the sources opened.",
+   "efficacy": "Phase 2a (NCT04495153, single-arm, open-label; 76 enrolled, 73 treated): median OS 24.5 months (95% CI 16.0 to 33.8) in 46 evaluable patients; 14.3 months in the 73-patient safety population; cohort 2 (progression at baseline, n=41) 21.5 months with 37% alive beyond 24 months; non-squamous with progression (n=33) 25.4 months; intention-to-treat non-squamous 16.7 months. Objective response 10.9% (5 of 46), disease control 71.7%. Historical docetaxel medians cited by the company: 9.8 to 11.8 months (12.3 non-squamous). J Immunother Cancer 2026;14(9):e015821.",
+   "safety": "No grade 4 treatment-related events and no treatment-related deaths; 10 of 73 (13.7%) had grade 3 treatment-related events; 6 patients discontinued for adverse events, 2 possibly treatment-related. No clinical hold found.",
+   "evidenceGaps": "No randomized data. The headline survival is from an evaluable subset that had to survive to complete treatment and imaging, which biases it upward; comparison with docetaxel is cross-trial. The company press release of 2026-11-06 quotes 25.4 months and 50% alive at 24 months for n=46, which conflicts with the published paper (24.5 months; 37% at 24 months in cohort 2); I trust the paper.",
+   "nextCatalyst": "No dated event in the window; AURORA enrollment updates only. Primary completion 2031-10-22 per ClinicalTrials.gov.",
+   "competition": "Second-line standard is docetaxel, with or without ramucirumab. Datroway (datopotamab deruxtecan) is approved only for EGFR-mutated NSCLC after EGFR therapy and chemotherapy, and Emrelis (telisotuzumab vedotin) only for non-squamous NSCLC with high c-Met overexpression (both DailyMed labels), so neither covers the general post-checkpoint population yet. Ivonescimab and other bispecifics or ADCs may enter by 2031 (not verified this session).",
+   "categoryName": "Non-squamous NSCLC after checkpoint inhibitor failure",
+   "categoryArea": "Oncology",
+   "categoryComparators": "docetaxel (generic) with or without ramucirumab/Cyramza (Eli Lilly); Datroway/datopotamab deruxtecan (AstraZeneca, Daiichi Sankyo; EGFR-mutated only); Emrelis/telisotuzumab vedotin (AbbVie; c-Met high only); ivonescimab (Summit, Akeso) and sacituzumab tirumotecan (Merck) (unverified)",
+   "risks": [
+    "Open-label control arm and OS endpoint need a large effect over docetaxel",
+    "Cost of about $150M (my estimate) and readout around 2031 fall after the guided runway into Q2 2028, so a partner or raise is needed",
+    "Logistics of injecting lung or lymph node lesions limit uptake",
+    "Newer ADC and bispecific options may raise the comparator bar by 2031"
+   ],
+   "sources": [
+    {
+     "name": "Candel Phase 2a publication press release (GlobeNewswire)",
+     "url": "https://www.stocktitan.net/news/CADL/candel-therapeutics-announces-publication-of-phase-2a-trial-data-3v5i5xj9n7e4.html",
+     "date": "2026.10.01"
+    },
+    {
+     "name": "J Immunother Cancer 2026;14(9):e015821, PubMed 42805763",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42805763",
+     "date": "2026.09.28"
+    },
+    {
+     "name": "Candel Q3 2026 results press release (AURORA design)",
+     "url": "https://www.stocktitan.net/news/CADL/candel-therapeutics-reports-third-quarter-2026-financial-results-and-0ovtssa5zvt3.html",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "Candel SITC 2026 data press release",
+     "url": "https://www.stocktitan.net/news/CADL/candel-therapeutics-presents-sitc-2026-data-highlighting-systemic-afopgensx9xc.html",
+     "date": "2026.11.06"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07660094 and NCT04495153 list entry",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=aglatimagene&pageSize=20",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "DailyMed Datroway label",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2950227c-6230-4ca4-a135-46e44d9424a0"
+    },
+    {
+     "name": "DailyMed Emrelis label",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bc04f980-3957-4e35-ab81-8ec2ffe87215"
+    }
+   ]
+  },
+  {
+   "id": "linoserpaturev-recurrent-high-grade-glioma",
+   "drug": "linoserpaturev",
+   "brand": "none (not approved)",
+   "codes": "CAN-3110; rQNestin34.5v.2",
+   "indication": "Recurrent high-grade glioma (recurrent glioblastoma)",
+   "modality": "gene therapy",
+   "target": "Nestin-dependent replication of an engineered herpes simplex virus (ICP34.5 re-expressed in Nestin-positive tumor cells)",
+   "mechanism": "A herpes simplex virus that replicates in Nestin-expressing glioma cells, kills them and draws in T cells against the tumor.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1b (NCT03152318, 62 patients, active not recruiting, primary completion Jan 2027, completion Jan 2028). Candel and academic collaborators, supported by Break Through Cancer, are evaluating repeat injections in an expansion cohort; no Phase 2 has been announced.",
+   "designations": "Fast Track and Orphan Drug for recurrent high-grade glioma (Candel press release 2026-11-06; grant dates unverified)",
+   "rights": "Exclusive worldwide licence from Mass General Brigham (MGB, 2020). Candel owes royalties that rise with sales from low to high single digits, an annual minimum royalty after first sale, a single-digit royalty on derived products, and cumulative milestones of up to $39.0M (10-Q).",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned orphan oncology benchmark 60, less about 5 for gene-therapy manufacturing and outsourced commercial services, less about 5 for the MGB royalty (low to high single digit, rising with sales; ladder undisclosed) = about 50.",
+   "peakSalesUSDm": 270,
+   "peakSalesBasis": "Own estimate: about 12,000 US recurrent glioblastoma patients a year (unsourced assumption) x 15% share x $150,000 = about $270M, US only. Speculative; no randomized data. The first pass used 20% share ($350M).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2035,
+   "yearsToPeak": 5,
+   "loeYear": 2047,
+   "loeBasis": "12-year US biologic exclusivity from an assumed approval around 2035; MGB patents expire about 2036 before extension (colleague's reading of the 10-Q; not re-opened).",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 5,
+   "posRationale": "Base 5 for Phase 1 oncology. Single-arm Phase 1b shows median overall survival of 12.0 months (arms A+B) vs historical controls, but there is no randomized data, arm C is small (n=12) and immature, and the bevacizumab analysis was not significant (p=0.78). No randomized trial is announced.",
+   "keyTrial": "NCT03152318, Phase 1b, 62 patients, no comparator: arms A and B single injection (n=50) and arm C repeat dosing up to six injections (n=12).",
+   "efficacy": "Arms A+B: median OS 12.0 months (95% CI 8.3 to 14.4), median follow-up 68.6 months; survival 22%, 16%, 10% and 4% at 18, 24, 36 and 48 months. Arm C: median OS 14.3 months (95% CI 8.9 to not reached), median follow-up 15.3 months, 5 of 12 alive at the 2026-07-13 cutoff; immature. Exploratory bevacizumab analysis (n=41 single-injection, 28 later given bevacizumab) was not significant (p=0.7793).",
+   "safety": "Company describes it as generally well tolerated with no dose-limiting toxicity; adverse event rates are not given in the releases opened (unverified).",
+   "evidenceGaps": "No control arm, small repeat-dosing cohort, pseudo-progression complicates imaging, and no randomized Phase 2 is announced or funded.",
+   "nextCatalyst": "Final Phase 1b data and any randomized trial plan; undated (CT.gov primary completion Jan 2027).",
+   "competition": "Recurrent glioblastoma has no cure; options are lomustine, bevacizumab, re-resection and tumor-treating fields. Other oncolytic viruses exist (G47-delta/teserpaturev is conditionally approved in Japan, from background knowledge; not verified).",
+   "categoryName": "Recurrent glioblastoma and high-grade glioma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "lomustine (generic); bevacizumab/Avastin (Roche); tumor-treating fields Optune (Novocure); teserpaturev/G47-delta, Delytact (Daiichi Sankyo, Japan); DNX-2401 (DNAtrix) (all unverified)",
+   "risks": [
+    "No randomized evidence; likely 8 or more years to approval if at all",
+    "A randomized trial would compete for scarce cash with AURORA and the prostate launch",
+    "Immature repeat-dosing data may regress with longer follow-up"
+   ],
+   "sources": [
+    {
+     "name": "Candel SITC 2026 data press release",
+     "url": "https://www.stocktitan.net/news/CADL/candel-therapeutics-presents-sitc-2026-data-highlighting-systemic-afopgensx9xc.html",
+     "date": "2026.11.06"
+    },
+    {
+     "name": "Candel SITC presentation announcement (expansion cohort, Break Through Cancer)",
+     "url": "https://www.stocktitan.net/news/CADL/candel-therapeutics-to-present-at-the-sitc-2026-annual-67l24d0bmtgc.html",
+     "date": "2026.10.02"
+    },
+    {
+     "name": "10-Q MGB licence note (R21)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458380/R21.htm",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03152318",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=linoserpaturev+OR+CAN-3110&pageSize=20",
+     "date": "2026.11.28"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Candel Q3 2026 financial results and corporate highlights (press release)",
+   "url": "https://www.stocktitan.net/news/CADL/candel-therapeutics-reports-third-quarter-2026-financial-results-and-0ovtssa5zvt3.html",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "Form 10-Q for the quarter ended Sept 30, 2026 (cover, balance sheet, cash flow)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458380/cadl-20260930.htm",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "10-Q XBRL notes: term loan R15, warrants R54, options R57, reserved shares R53",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458380/R15.htm",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "Form 8-K: Second Amended and Restated Open Market Sale Agreement, Jefferies, up to $50M ATM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458522/d177170d8k.htm",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "Candel SITC 2026 data press release",
+   "url": "https://www.stocktitan.net/news/CADL/candel-therapeutics-presents-sitc-2026-data-highlighting-systemic-afopgensx9xc.html",
+   "date": "2026.11.06"
+  },
+  {
+   "name": "StockAnalysis statistics page (market cap, cash, debt, short interest)",
+   "url": "https://stockanalysis.com/stocks/cadl/statistics/",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "StockAnalysis forecast page (analyst targets and rating changes)",
+   "url": "https://stockanalysis.com/stocks/cadl/forecast/",
+   "date": "2026.11.16"
+  },
+  {
+   "name": "Finviz CADL quote and headline list",
+   "url": "https://finviz.com/quote.ashx?t=CADL",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "StockTitan CADL news list",
+   "url": "https://www.stocktitan.net/news/CADL/",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "Yahoo Finance / Investing.com: stock plummets on BLA delay (Stifel comment)",
+   "url": "https://finance.yahoo.com/healthcare/articles/candel-therapeutics-stock-plummets-35-141730886.html",
+   "date": "2026.11.13"
+  },
+  {
+   "name": "SEC EDGAR 8-K filing list for Candel (CIK 1841387)",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CADL&type=8-K&dateb=&owner=include&count=10",
+   "date": "2026.11.28"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION: Q3 2026 release; 10-Q cover (78,445,937 shares at 2026-11-05), balance sheet, cash flow, term loan, warrants, options, reserved shares, RTW and MGB notes and subsequent events via XBRL R pages; ATM 8-K; ClinicalTrials.gov entries; PubMed abstracts for the Lancet Oncology Phase 3 paper and the J Immunother Cancer Phase 2a paper; DailyMed labels; stockanalysis.com and Finviz. NOT VERIFIED: the corporate deck (ir.candeltx.com returns 403); 10-Q MD&A text (the page truncates before it), so the 2034 patent expiry, MGB patent expiry, PCSS-DFS HR 0.62, PSA nadir, conventional-radiotherapy subgroup HR 0.76 and the RTW approval-by date are first-pass figures I could not re-open; Lancet Oncology letters (titles only); Trinity tranche milestone dates (the first pass said $20M tied to 2027-03-31 and $30M to 2027-12-31; the 10-Q says only 'subject to milestones'); ULYSSES result; glioma adverse event rates; competitor status beyond ClinicalTrials.gov and DailyMed; EVERSANA terms; the CEO sale of 220,866 shares at $11.50 on 2026-09-10 is from Finviz only. CORRECTIONS TO THE FIRST PASS: (1) the Lancet paper was cited as PMID 42805201, which is the authors' reply letter; the paper is PMID 42225101; (2) NSCLC median OS of 25.4 months was labelled as n=46 per protocol; the paper gives 24.5 months for n=46 and 25.4 months only for the 33 non-squamous patients with progression; safety-population OS is 14.3 months and ORR 10.9%; (3) the 41% risk reduction (p=0.0034) is an intermediate-risk result, not the whole trial; primary p-value is 0.016 in the abstract; (4) the stock closed down 26.1% on 2026-11-13 (intraday about 35%); (5) the glioma IND clearance in Jan 2026 and the claim that FDA said AURORA can be registrational are not in any source opened and were removed; (6) the first-pass catalyst for PrTK05 data was dated after the BLA it feeds; (7) the draft's own $7.40 per share hand calculation did not match the model read-out of $10.71. CONFLICTS: Q3 release and paper (24.5 months) vs SITC release (25.4 months) for NSCLC per-protocol OS, paper is more credible; analyst count 10 (stockanalysis) vs 11 (Finviz); short interest 18.0% of shares (stockanalysis) vs 22.4% of float (Finviz); PrTK03 enrollment 745 (paper) vs 711 (ClinicalTrials.gov, stale); debt $49.8M carrying (stockanalysis) vs $51.0M face used here. LEFT OUT: pancreatic cancer (aglatimagene; Fast Track and Orphan Drug; ClinicalTrials.gov entry NCT02446093 status unknown, last updated 2024) and melanoma and other preclinical HSV work; ULYSSES and PrTK05 are not modelled. Events guided for December 2026: none found. Not in catalysts: first sales (after the window), Q4 and Q1 results, optional Trinity tranches, AURORA enrollment, and competitor readouts (ATLAS est. 2027-03, DASL-HiCaP est. 2028-01 per ClinicalTrials.gov). MODEL CHECK (my approximation; I could not run the harness): the draft inputs gave $10.71 per diluted share (+87%), driven by $700M peak, 55% margin and 58% approval on prostate. With corrected inputs (prostate peak $600M, margin 50, P 60%; NSCLC peak $450M, margin 45, P 25%, launch 2033.5; glioma peak $270M, launch 2035) I estimate prostate rNPV about $535M, NSCLC about $0 to 5M, glioma about -$4M, so pipeline about $535M + cash $203M - debt $51M = about $685M, or about $8.5 per diluted share (+48%). Unmodelled overhead of about $85M (my estimate: corporate G&A to approval about $50M plus pre-launch commercial build about $35M) cuts this to about $7.4 (+30%); a $125M raise at $5.72 would trim it to about $7.0. The remaining gap sits within the error of the peak-sales, margin and approval inputs, and I did not push inputs toward the price. The analyst mean target of $17.67 assumes higher peak sales (the seed cites about $1B), higher approval odds and an earlier launch; I did not adjust toward it.",
+ "valueCase": {
+  "whyCheap": "The stock fell 26% on 2026-11-13 (about 35% intraday) after Candel moved the first BLA from Q4 2026 to mid-2027 for assay refinement and FDA dialogue, resetting launch to about mid-2028 (Stifel). The market also prices financing risk: cash lasts only into Q2 2028, a new $50M ATM was filed the same day after the first $50M ATM was fully used at higher prices, 18% of shares are sold short, law firms announced investigations, and the CEO sold shares at $11.50 on 2026-09-10 (Finviz).",
+  "marketFears": [
+   "The assay or comparability issue is larger than disclosed and delays or complicates the BLA beyond mid-2027",
+   "One trial with a modest effect (HR 0.70, upper CI 0.94) and a biopsy-based DFS endpoint may not be enough for approval",
+   "Heavy dilution before launch, about a third of the company if $150M is raised near $5.72",
+   "Slow uptake for a three-injection prostate procedure from a first-time launcher"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA dialogue outcome on assay refinement and confirmation or slip of mid-2027 BLA timing (FY2026 results)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Complete BLA submission",
+    "date": "2027-07-16"
+   },
+   {
+    "event": "FDA filing acceptance and review designation (priority or standard)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Pre-launch equity financing size and price",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "FDA decision on aglatimagene in localized prostate cancer, plus $100M RTW payment on approval",
+    "date": "2028-05-01"
+   }
+  ],
+  "trapRisks": [
+   "Equity raised at a low price before the BLA is accepted would take a large share of the value",
+   "The assay problem reflects a larger comparability issue and the company must repeat work or run a bridging study",
+   "RTW's $100M requires approval by a date not seen in the sections opened; a slip could breach it, and the RTW royalty plus Trinity debt rank ahead of equity",
+   "Trinity requires cash of at least about $34M (67.5% of obligations, rising to 75%) while market cap is below $550M, which cuts usable cash",
+   "Cash is spent on AURORA and glioma before the prostate launch is secured",
+   "A change of control needs a buy-out of RTW and Trinity, which could produce a take-under"
+  ],
+  "financing": "Cash $203.1M against Q3 operating expenses of $23.0M (cash used in operations $19.4M a quarter over nine months). Guidance is into Q2 2028, about 7 quarters from 2026-09-30, and the Trinity covenant locks about $34M. Next need is $100M to $150M before or around the FDA decision. The $50M Jefferies ATM alone is about 8.7M shares (11% of basic); $150M at $5.72 is about 26M shares (33%). Optional Trinity tranches ($20M and $30M, milestone-based; $30M more at lender discretion) add debt.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "The BLA slip, the unexplained assay issue, thin funding and legal overhang are real and explain most of the price. My corrected model value is about $8.1 per share before and about $7.0 after unmodelled overhead, only 22% to 41% above $5.72 and within the error of the peak-sales and approval inputs."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "aglatimagene besadenovec (CAN-2409) plus valacyclovir, localized prostate cancer",
+  "reason": "The anchor has a positive randomized, double-blind Phase 3 that met its SPA-agreed primary endpoint (HR 0.70, upper CI 0.94, clean safety, RMAT), is wholly owned with about 50% of sales kept as pre-tax profit, and is expected to hold exclusivity to about 2040, so the value rests on controlled proof and not on Phase 1 or single-arm data. The one clear weakness is that it is a single product with a modest, biopsy-driven effect and no survival or metastasis benefit; lung (single-arm Phase 2a) and glioma (Phase 1) are too immature to count as a second leg, which rules out Franchise.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "FDA rejects or further delays the BLA (comparability request, assay/CMC issue) because approval rests on one modest Phase 3 with a biopsy-detected recurrence endpoint that a Lancet Oncology letter has criticized",
+   "Weak commercial adoption: three intraprostatic injections plus valacyclovir must displace radiotherapy-plus-ADT practice, with no overall survival or metastasis benefit to support uptake, capping peak sales near $600M",
+   "Financing and dilution: cash lasts only into Q2 2028, about $34M is locked by the Trinity covenant, and a $150M raise at $5.72 would add about 33% more shares, which could force weak partnering terms that dilute the economics the company keeps"
+  ],
+  "checked": true
+ },
+ "gapCase": {
+  "date": "2026-11-29",
+  "rank": 6,
+  "of": 12,
+  "ranks": {
+   "payoff": 7,
+   "timing": 2,
+   "regret": 10
+  },
+  "reasons": {
+   "payoff": "The FDA action at 42% good ($10.8) versus 58% bad ($1.5), after a 28% raise, gives an expected $5.41, -5.5% on $5.72 and -9.9% on the $6.00 27 Nov close, with a 74% loss in the bad case.",
+   "timing": "The filing-delay cause is tested by three steps inside 12 months (FDA assay dialogue about Mar 2027 at 65%, BLA guided mid-2027, acceptance about Oct 2027) with $203.1M of cash covering them and the highest 12-month resolution at 42%, but the decisive FDA action is about Aug 2028 and needs a roughly $125M raise first.",
+   "regret": "A failed first-cycle FDA action leaves about $1.5 against $5.72 (about -74%) on a single-asset company with 100% of value unapproved and a roughly $125M raise (about 28% dilution) needed before the decision."
+  },
+  "cause": "The stock fell about 26% on 2026-11-13 when Candel moved the first BLA from Q4 2026 to mid-2027 for an undisclosed assay refinement, which leaves approval resting on one modest Phase 3 and a cash runway (into Q2 2028) that forces a large pre-launch raise.",
+  "causeType": "regulatory or filing delay",
+  "structuralPart": "About $1.57 of the $2.35 gap (about 67%) is not settled by any dated event. Overhead and pre-launch commercial build the model does not charge is about $85M, or $1.05 per diluted share. Raise fees (about 6%), the Trinity exit fee (about $2M) and dilution priced at $5.72 or lower after a bad event cost about $0.52 more. The Trinity interest is not deducted, because the model already subtracts the $51M of debt at face and the 13.9% effective rate is close to the 12% discount rate. The RTW royalty is inside the prostate line. About $0.78 of the gap (6.50 vs 5.72) is left for events to close, which is the same size as the error in the approval chance.",
+  "valueAfterCosts": 6.5,
+  "valueAfterCostsBasis": "Plain arithmetic: ($652M model equity - $85M overhead and build - $2.1M Trinity exit fee + $117.5M net of a $125M raise at $5.72 with 6% fees) / (80.8M + 21.9M shares) = $682M / 102.7M = $6.65. Weighting the states (55% approval track at about $9.2, 30% slip or new study at about $4.1, 15% failure at about $1.4, as a bad-news raise is priced lower) gives $6.50, about 14% above $5.72.",
+  "events": [
+   {
+    "event": "FDA dialogue outcome on the assay refinement: Candel confirms or moves the mid-2027 BLA date (FY2026 results are the first likely update)",
+    "date": "2027-03-15",
+    "dateBasis": "estimate",
+    "goodOutcome": "Management confirms mid-2027 BLA completion with FDA agreement on the assay approach and no new clinical or comparability study. The record gives 75%; I use 65% because the cause of the slip is undisclosed and CMC-type slips tend to repeat.",
+    "probGoodPct": 65,
+    "valueIfGood": 8,
+    "valueIfBad": 3.4,
+    "settles": "part of it"
+   },
+   {
+    "event": "Complete BLA submission for aglatimagene in localized prostate cancer (guided as mid-2027; treat the date as a window)",
+    "date": "2027-08-08",
+    "dateBasis": "company guidance",
+    "goodOutcome": "BLA completed by 2027-08-31 with all CMC and potency data and no further slip in guidance. The record gives 65%; I use 52% (about 80% given a good dialogue outcome), since the company has just used its slack on an unexplained item. A filing in Oct to Nov 2027 is plausible but does not count as good.",
+    "probGoodPct": 52,
+    "valueIfGood": 8.2,
+    "valueIfBad": 3.8,
+    "settles": "part of it"
+   },
+   {
+    "event": "FDA filing decision (day 60) and review designation",
+    "date": "2027-10-15",
+    "dateBasis": "estimate",
+    "goodOutcome": "BLA accepted by 2027-10-31 with no refuse-to-file; about 93% once submitted, so 48% unconditional (52% x 93%). Priority review is less than even odds and is not the base case: FDA decides the designation, and standard review points to about Aug 2028.",
+    "probGoodPct": 48,
+    "valueIfGood": 9.2,
+    "valueIfBad": 3.4,
+    "settles": "part of it"
+   },
+   {
+    "event": "FDA action on the aglatimagene BLA; the $100M RTW payment on approval is financing (for a 4.67% US royalty to a $250M cap), not value, and its approval-by date was not seen (priority review would point to about Apr 2028, standard review to Aug 2028)",
+    "date": "2028-08-15",
+    "dateBasis": "estimate",
+    "goodOutcome": "First-cycle approval by 2028-09-30 for intermediate- and high-risk localized prostate cancer with radiotherapy, a label close to the Phase 3 population and no post-marketing efficacy trial that blocks launch. I use 42% (about 72% for first-cycle approval once accepted, less the chance that the filing comes too late for a decision by then), below an earlier estimate of 50% and the model's 60% lifetime figure.",
+    "probGoodPct": 42,
+    "valueIfGood": 10.8,
+    "valueIfBad": 1.5,
+    "settles": "most of it"
+   }
+  ],
+  "decisiveEvent": 3,
+  "financingBefore": "Cash is $203.1M (2026-09-30) against Q3 operating expenses of $23.0M (cash used in operations averaged $19.4M a quarter over nine months), and guidance runs only into Q2 2028, before a standard-review FDA action in about Aug 2028. About $100M to $150M must be raised before or around the decision; I assume $125M at $5.72 (21.9M shares, $117.5M net of fees). Only good news at events 1 to 3 supports a price near $6 or above; the Feb 2026 follow-on priced at $5.45. The $50M Jefferies ATM alone is about 8.7M shares. The Trinity covenant locks about $34M (rising to about 75% of obligations, about $37.5M, from 2027-10-01) while market cap is below $550M (about $7.01 per basic share). The Series B warrants (3.67M at $6.81, expiring Sept 2027) add about $25M only above $6.81. Optional Trinity tranches ($20M and $30M) would add debt.",
+  "dilutionPct": 28,
+  "resolved12Pct": 42,
+  "resolved24Pct": 40,
+  "newsSince": "No company news found since the 2026-11-12 Q3 release and 8-Ks (including the new $50M ATM); no event date has moved. The stock closed at $6.00 on 2026-11-27 versus $5.72 on 2026-11-25, with no stated cause. Analyst target cuts were dated 2026-11-13 to 11-16.",
+  "objection": "About two-thirds of the $2.35 gap is overhead, fees and dilution the model never charges, so after costs the stock is worth about $6.50 against $5.72 to $6.00, and the remaining upside is within the error of the 60% approval chance (on the model alone the $5.72 to $6.00 price implies about 41% to 43%, and after costs about 54% to 56%). Any good interim news is likely to be met by a pre-launch raise that caps the price, and the assay or CMC problem is the same kind of risk the 60% approval chance already prices in.",
+  "sources": [
+   {
+    "name": "Candel Q3 2026 results release: mid-2027 BLA for assay refinement, cash into Q2 2028, opex $23.0M, G&A $7.4M",
+    "url": "https://www.stocktitan.net/news/CADL/candel-therapeutics-reports-third-quarter-2026-financial-results-and-0ovtssa5zvt3.html"
+   },
+   {
+    "name": "StockTitan CADL news list (newest item 2026-11-12)",
+    "url": "https://www.stocktitan.net/news/CADL/"
+   },
+   {
+    "name": "SEC EDGAR 8-K list for Candel (newest filings 2026-11-12; prior full-year results 8-K 2026-03-12)",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CADL&type=8-K&dateb=&owner=include&count=10"
+   },
+   {
+    "name": "Form 10-Q for the quarter ended 2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458380/cadl-20260930.htm"
+   },
+   {
+    "name": "10-Q Note 6: Trinity term loan (13.90% effective rate, covenant, tranches)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458380/R15.htm"
+   },
+   {
+    "name": "10-Q Note 9: common stock (Feb 2026 $100M follow-on at $5.45, ATMs)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458380/R18.htm"
+   },
+   {
+    "name": "10-Q Note 10: warrants (Series B 3.67M at $6.81 expiring Sept 2027)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458380/R19.htm"
+   },
+   {
+    "name": "10-Q Note 14: RTW purchase agreement ($100M on approval, 4.67% royalty, $250M cap)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458380/R23.htm"
+   },
+   {
+    "name": "Form 8-K: Jefferies $50M ATM, 2026-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458522/d177170d8k.htm"
+   },
+   {
+    "name": "FDA page on priority review (FDA decides the designation)",
+    "url": "https://www.fda.gov/patients/fast-track-breakthrough-therapy-accelerated-approval-priority-review/priority-review"
+   },
+   {
+    "name": "Yahoo Finance: stock plummets on BLA delay, Stifel comment",
+    "url": "https://finance.yahoo.com/healthcare/articles/candel-therapeutics-stock-plummets-35-141730886.html"
+   },
+   {
+    "name": "StockAnalysis forecast: 10 analysts all Buy, mean target $17.67, $6.00 close on 2026-11-27",
+    "url": "https://stockanalysis.com/stocks/cadl/forecast/"
+   }
+  ],
+  "_editorNote": "Cut every event probability to the lower skeptic figure (65/52/48/42 from 70/62/57/50), moved the first event to mid-March 2027 and the FDA action to Aug 2028, and lowered the failure value to $1.5 and the approved value to $10.8. Dropped the Trinity interest deduction as double counting, added raise fees and a lower-priced raise, so value after costs is $6.50 (from $6.70), structural part $1.57 (from $1.37), and resolution odds 42/40 (from 55/52).",
+  "pipeline": {
+   "rank": 5,
+   "of": 7,
+   "ranks": {
+    "payoff": 3,
+    "timing": 3,
+    "regret": 6
+   },
+   "reasons": {
+    "payoff": "The FDA action is worth 0.42 x $10.8 + 0.58 x $1.5 = $5.41 against $5.72 (-5.5%) on the strict reading, rising to about $5.9 (+3%) if the roughly 42% late-or-unfiled share of the bad branch lands near $3.4 rather than $1.5, so it is about break-even after 28% dilution with an +89% win.",
+    "timing": "The cause is a BLA slip that is tested directly within 12 months (FDA dialogue update about Mar 2027 at 65%, BLA completion by Aug 2027 at 52%; 42% resolved in 12 months), but every date is an estimate or guidance, the event that settles most is FDA action about Aug 2028 beyond the cash runway, and a 28% raise comes first.",
+    "regret": "A failed FDA action leaves about $1.5 against $5.72 (about 26% retained) at 58% odds of disappointment, and the runway ends in Q2 2028 before the decision, forcing a roughly $125M raise (28% dilution) that would price lower on any bad interim news."
+   }
+  }
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 39,
+  "annualBasis": "Q3 2026 G&A is $7.4M a quarter = $29.6M a year (Q3 release, cited in the record's sources); opex is $23M a quarter, so research is about $62M a year, all of it for the three listed drugs and below the $87.5M a year the model already charges, so no research is left out. Add the record's pre-launch commercial build of about $35M (research notes) over the 3.6 years to 2030.5: (29.6 x 3.6 + 35) / 3.6 = about $39M a year.",
+  "untilYear": 2030.5,
+  "untilBasis": "Modelled prostate launch 2028.5 plus two years: no revenue today, the $100M RTW payment comes only on approval, and on the model's stepped margins (40/60/80%) the lead drug covers about $92M a year of cost only at about 2030.8, so 2030.5 is the earliest defensible date.",
+  "raiseUSDm": 100,
+  "raiseBasis": "To approval (about 2028.6): 1.85 yr x $96M (the $24M a quarter that guidance implies: ($203M less $34M locked) / 7 quarters) + $35M build + $1.4M Periphagen note = $214M. Approval to 2030.5: 1.9 yr x $100M + about $44M Trinity amortization (36-month interest-only period ends Oct 2028, 21 of 24 months to the 2030-10-01 maturity; the record does not state amortization) = $234M. Less $100M RTW and about $55M launch-margin cash ($10M + $45M on the linear ramp) leaves $293M, less $203M cash = $90M, plus about $5M covenant cash still locked on the small remaining loan = about $94M net; at 6% fees about $100M gross. If the loan is instead a bullet repaid after 2030.5 the locked cash stays at $37.5M and the net need is $84M. Guidance check: cash is about $48M short at approval, and guidance runs only into Q2 2028; $100M is the low end of the record's $100M to $150M need.",
+  "_checkNote": "The annual cost ($39M) and 2030.5 end year check out against the record, but the colleague's raise double-counted: it kept $37.5M of covenant-locked cash while also repaying $45M of the loan that locks it (the lock falls as the loan is repaid). Recomputed need is about $84M to $94M net, about $100M gross of fees, so I cut the raise from $125M to $100M."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "aglatimagene-localized-prostate-cancer",
+  "drug": "aglatimagene besadenovec plus valacyclovir",
+  "indication": "Newly diagnosed intermediate- and high-risk localized prostate cancer, given with radiotherapy",
+  "evidence": "PrTK03 (NCT01436968) was a randomized, double-blind, placebo-controlled Phase 3 (n=745, 496 vs 249) run under an FDA Special Protocol Assessment, on top of radiotherapy; it met its primary endpoint, disease-free survival: HR 0.70 (95% CI 0.52 to 0.94), p=0.016, median follow-up 50.3 months, median DFS not reached vs 86.1 months on placebo (Lancet Oncology, June 2026). It is a single trial, and DFS counts biopsy-detected local recurrence.",
+  "vsStandard": "No approved drug adds to curative radiotherapy in intermediate-risk disease beyond short-term androgen deprivation; androgen-receptor inhibitors (ATLAS, DASL-HiCaP, ENZARAD) are still in radiotherapy trials for high-risk disease. The effect is modest (upper CI 0.94), with no overall or metastasis-free survival benefit shown; the larger numbers (41% lower risk of recurrence or prostate-cancer death, p=0.0034; 80% vs 63% negative 2-year biopsies) are company-reported intermediate-risk results, and the record gives no separate high-risk result.",
+  "mechanism": "Not validated by an approved drug or by human genetics in prostate cancer: an injected adenovirus delivers a thymidine kinase gene that valacyclovir activates, killing tumor cells and triggering an immune response. The only human support in this disease is the trial itself, with clean safety (grade 3 or worse events 8% vs 7%).",
+  "path": "Fast Track and RMAT; the Phase 3 ran under an SPA, but the BLA is not filed and on 2026-11-12 was moved from Q4 2026 to mid-2027 for assay refinement and ongoing FDA dialogue (cause undisclosed), so FDA has not yet agreed the filing package.",
+  "risk": "The BLA slips again or FDA asks for more assay or comparability work, or questions a single trial with a modest effect whose DFS endpoint counts biopsy-detected local recurrence.",
+  "provesIt": {
+   "event": "Candel confirms or moves the mid-2027 BLA date after FDA dialogue on the assay (FY2026 results), then BLA completion (about 2027-07-16) and FDA filing acceptance",
+   "date": "2027-03-31"
+  },
+  "_checkNote": "Downgraded from Proven to Strong signal: the Phase 3 is randomized and met its primary endpoint, but the record shows no filing and no FDA agreement on the package (BLA moved to mid-2027 over an unexplained assay issue), and the effect is modest (upper CI 0.94, no OS or MFS benefit, biopsy-driven endpoint). The mechanism is also unvalidated by an approved drug or genetics (noted in the field); I held it at Strong signal rather than Early signal because the positive randomized Phase 3 outranks the Phase 2 evidence that tier assumes. I also tightened the competitor line (AR-inhibitor trials are in high-risk disease) and flagged that the 41% figure is company-reported and intermediate-risk only."
+ }
+}

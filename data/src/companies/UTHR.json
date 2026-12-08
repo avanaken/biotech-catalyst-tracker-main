@@ -1,0 +1,1005 @@
+{
+ "ticker": "UTHR",
+ "name": "United Therapeutics Corporation",
+ "exchange": "Nasdaq",
+ "hq": "Silver Spring, Maryland (co-headquarters in Research Triangle Park, North Carolina)",
+ "website": "https://www.unither.com",
+ "status": "independent",
+ "statusNote": "Independent. No acquisition, merger or tender offer appears in the EDGAR 8-K list (latest 8-K 4 Nov 2026), the company press-release index (through 20 Nov 2026) or the Finviz headline feed (through 25 Nov 2026). The company is a buyer (Thymmune for about $140M upfront on 1 Jul 2026; $525M ralinepag royalty buyout on 3 Nov 2026) and has a new $2.0B repurchase authorization running to 21 Oct 2027.",
+ "profile": "profitable_commercial",
+ "oneLiner": "United Therapeutics sells treprostinil-based drugs for pulmonary arterial hypertension (PAH) and pulmonary hypertension associated with interstitial lung disease (PH-ILD), led by inhaled Tyvaso, and is developing manufactured organs for transplant.",
+ "whyOnList": "Two FDA decisions land two months apart: nebulized Tyvaso in idiopathic pulmonary fibrosis (IPF) on 26 Apr 2027 and once-daily oral ralinepag in PAH on 24 Jun 2027, followed by the TETON-PPF Phase 3 readout in progressive pulmonary fibrosis (PPF) in H2 2027. The company sizes IPF and PPF at about 300,000 US patients against at least 30,000 in PH-ILD, so approval and early uptake decide whether revenue steps up from the current $3.2B. The October 2026 Liquidia settlement takes Yutrepia out of PH-ILD promotion now and off the label once the FDA approves the amendment; management expects the shift of patients to Tyvaso to be moderate at first.",
+ "therapeuticAreas": [
+  "Pulmonary hypertension",
+  "Pulmonary fibrosis",
+  "Organ manufacturing"
+ ],
+ "market": {
+  "price": 590.67,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 25155.87,
+  "sharesBasicM": 42.5887,
+  "sharesDilutedM": 45.79,
+  "sharesNote": "Basic: 42,588,726 common shares outstanding at 28 Oct 2026 (10-Q cover); single share class; 42,382,126 were outstanding at 30 Sep 2026. Diluted adds 1.78M shares for 2,887,103 options at a $225.66 weighted average exercise price (treasury method at $590.67) and 1,419,103 unvested RSUs, both as of 30 Sep 2026; this may overstate dilution by about 0.1M shares because some October share issuance probably came from those options. No convertible notes or warrants. The September 2026 accelerated share repurchase ($477.6M; 719,376 shares delivered at inception, 75% of contract value) settles in Q4 2026 and may retire more shares; purchases under the new $2.0B authorization are not disclosed. Cash is pro forma: $3,535.7M at 30 Sep 2026 (cash $1,188.9M, current marketable investments $879.0M including $97.9M of listed equity securities, non-current $1,467.8M), less the $525.0M ralinepag royalty buyout paid to Arena (Pfizer) on 3 Nov 2026, plus $185.0M received from Liquidia on 19 Oct 2026, less $10.0M paid to Liquidia on 16 Oct 2026. All three cash movements are stated in the 10-Q notes. Q4 operating cash flow and Q4 buybacks are not included.",
+  "cashUSDm": 3185.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings under the $2.5B unsecured revolving credit facility (2025 Credit Agreement, maturity extended in May 2026 to April 2031) at 30 Sep 2026. No convertible notes or royalty financings.",
+  "quarterlyOpexUSDm": 524.7,
+  "runwayGuidance": "Not applicable: GAAP-profitable with $1,083.4M of operating cash flow in the first nine months of 2026 and $1.4B over the trailing twelve months. Management caps 2027 cash operating budgets, excluding legal, at no more than 55% of prior-year revenue (Jefferies conference, 17 Nov 2026). Q3 2026 operating expenses of $524.7M include $99.1M cost of sales and a $133.6M Thymmune in-process R&D charge, net of a $66.5M litigation accrual reversal.",
+  "ltmRevenueUSDm": 3187.5,
+  "consensusPriceTargetUSD": 687.14,
+  "analystRatingSummary": "9 Strong Buy, 3 Buy, 2 Hold, 1 Strong Sell (15 analysts); mean target $687.14, median $711.50, range $390 to $850, per stockanalysis.com, Nov 2026"
+ },
+ "otherAssetsUSDm": 145.4,
+ "otherAssetsNote": "Remaining Liquidia settlement receivable: two installments of $72.7M due on or before 1 Feb 2027 and 30 Apr 2027 (8-K, 14 Oct 2026; pre-tax, the full $330.4M gain will be booked in Q4 2026). Listed equity securities of $97.9M are already inside cash and marketable investments. Investments in privately held companies carried at $90.1M are excluded. No priority review vouchers identified.",
+ "thesis": {
+  "bull": [
+   "FDA approves nebulized Tyvaso for IPF on 26 Apr 2027 with a broad label, and first-year uptake approaches the 10,000 patients management has stocked nebulizers and starter kits for.",
+   "Removal of PH-ILD from the Yutrepia label redirects new PH-ILD starts to Tyvaso; Q3 2026 Tyvaso sales were a record $503.8M and referrals across the portfolio topped 1,000 in October 2026, a monthly record.",
+   "Ralinepag is approved on 24 Jun 2027 as the first once-daily oral prostacyclin receptor agonist and carries no royalty after the $525M buyout.",
+   "TETON-PPF reads out positive in H2 2027, opening a population the company sizes at about 200,000 US patients.",
+   "Buybacks continue: $2.0B repurchased in the first nine months of 2026 and a further $2.0B authorized to 21 Oct 2027, with no debt and $1.4B of trailing operating cash flow."
+  ],
+  "bear": [
+   "The ralinepag API contract manufacturer (Sinopharm) holds an FDA Official Action Indicated status from an early-2026 inspection; if it is not cleared, a complete response letter or a delay past June 2027 follows.",
+   "IPF uptake disappoints: cough hit about half of TETON patients, 34 to 41% stopped treatment within a year, dosing is four nebulizer sessions a day, and Boehringer Ingelheim, which sells Ofev and Jascayd, sued in July 2026 over the hiring of its former sales representatives and seeks an injunction.",
+   "The base erodes: Yutrepia stays in PAH (more than 70% of its September 2026 referrals), a generic nebulized Tyvaso has been permitted since January 2026, Orenitram generics may enter from June 2027, and revenue for the first nine months of 2026 was flat on 2025 ($2,397M versus $2,393M).",
+   "Spending rises faster than sales: Q3 2026 R&D more than doubled with the $133.6M Thymmune charge, Q4 2026 will carry the $525M ralinepag buyout as R&D expense, and xenotransplant programs absorb capital for years before any revenue.",
+   "Tyvaso DPI and the soft mist inhaler still need bridging work for IPF, and the soft mist inhaler NDA has slipped from end of 2026 to 2027."
+  ],
+  "keyDebate": "Will Tyvaso in IPF, and then PPF, ramp fast enough to more than offset competitive and generic erosion of the PAH franchise and support a $25B valuation on $3.2B of revenue?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "UKidney EXPAND trial: sixth and final transplant of the first cohort (four were done by 23 Sep 2026)",
+   "assetId": "ukidney-esrd",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Six transplants done by year end with no graft loss or zoonotic infection reported, starting the 12-week clock for the FDA data package.",
+   "sourceUrl": "https://stockanalysis.com/stocks/uthr/transcripts/798018-ubs-global-biopharma-conference-2026/"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "Investigational new drug application for ralinepag dry powder inhaler (first pivotal study planned in PH-ILD)",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "IND filed and cleared so Phase 1 pharmacokinetic work in healthy volunteers starts in early 2027.",
+   "sourceUrl": "https://ir.unither.com/press-releases/2026/08-05-2026-113027315"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-01-14",
+   "dateLabel": "11 to 14 Jan 2027",
+   "certainty": "guided",
+   "event": "J.P. Morgan Healthcare Conference presentation: 2027 outlook, IPF launch plan and status of the $4B run-rate goal (presentation day not yet announced)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Management keeps the path to a $4B annualized revenue run-rate by end of 2027, reports Q4 referral strength holding and confirms the sixth EXPAND transplant.",
+   "sourceUrl": "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/events-and-presentations/q3-2026-investor-presentation.pdf"
+  },
+  {
+   "date": "2027-02-24",
+   "windowEnd": "2027-02-24",
+   "dateLabel": "Late Feb 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 2026 results: first full quarter after the Yutrepia PH-ILD settlement; Tyvaso trend and 2027 launch commentary. GAAP figures will include the $525M ralinepag buyout expense and a $330.4M settlement gain.",
+   "assetId": "tyvaso-pah-ph-ild",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Total Tyvaso revenue above the Q3 2026 record of $503.8M and DPI growth above 13%, showing record referrals converting to sales.",
+   "sourceUrl": "https://stockanalysis.com/stocks/uthr/transcripts/725111-q3-2026/"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "FDA action on Liquidia's supplement, filed 1 Oct 2026, to remove the PH-ILD indication from the Yutrepia label (no FDA goal date disclosed)",
+   "assetId": "tyvaso-pah-ph-ild",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Label amendment approved, Liquidia stops all sales of Yutrepia labeled for PH-ILD and payers redirect new PH-ILD starts to Tyvaso.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/R20.htm"
+  },
+  {
+   "date": "2027-04-26",
+   "windowEnd": "2027-04-26",
+   "dateLabel": "26 Apr 2027",
+   "certainty": "fixed",
+   "event": "FDA decision (PDUFA date) on nebulized Tyvaso supplemental NDA for idiopathic pulmonary fibrosis",
+   "assetId": "tyvaso-ipf",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 93,
+   "winLooksLike": "Approval for IPF without restriction by background antifibrotic use, with the clinical worsening and exacerbation data in the label.",
+   "sourceUrl": "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/events-and-presentations/q3-2026-investor-presentation.pdf"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-05",
+   "dateLabel": "Early May 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: PH-ILD recapture after the early-year payer reauthorization cycle and first IPF launch commentary",
+   "assetId": "tyvaso-pah-ph-ild",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Tyvaso DPI growth accelerates above 13% year on year and management gives IPF referral numbers for the first days of launch.",
+   "sourceUrl": "https://stockanalysis.com/stocks/uthr/transcripts/798026-jefferies-global-healthcare-conference/"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "US launch of nebulized Tyvaso in IPF (management: middle of 2027)",
+   "assetId": "tyvaso-ipf",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Promotion starts within weeks of approval at the existing Tyvaso price, with Medicare Part B coverage in place.",
+   "sourceUrl": "https://stockanalysis.com/stocks/uthr/transcripts/743301-12th-annual-cantor-fitzgerald-global-healthcare-conference/"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "FDA feedback on the first six UKidney EXPAND transplants and decision to open the second cohort (up to 44 more patients)",
+   "assetId": "ukidney-esrd",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "FDA and the independent committee allow expansion to more centers with no protocol hold.",
+   "sourceUrl": "https://stockanalysis.com/stocks/uthr/transcripts/798018-ubs-global-biopharma-conference-2026/"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Jun 2027",
+   "certainty": "guided",
+   "event": "Earliest generic Orenitram entry under the Actavis settlement (ANI may follow in December 2027)",
+   "assetId": "orenitram-pah",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 35,
+   "winLooksLike": "No generic launches at the settlement date, or erosion stays slow as it did for Remodulin.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000006/uthr-20251231.htm"
+  },
+  {
+   "date": "2027-06-24",
+   "windowEnd": "2027-06-24",
+   "dateLabel": "24 Jun 2027",
+   "certainty": "fixed",
+   "event": "FDA decision (PDUFA date) on oral ralinepag NDA for pulmonary arterial hypertension",
+   "assetId": "ralinepag-pah",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 68,
+   "winLooksLike": "First-cycle approval with a clinical worsening claim, which requires the API supplier's Official Action Indicated status to be cleared or a second supplier qualified before the date.",
+   "sourceUrl": "https://ir.unither.com/press-releases/2026/08-24-2026-120021913"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "NDA submission for treprostinil soft mist inhaler (moved from end of 2026 after an FDA meeting; more manufacturing and pharmacokinetic data needed)",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "NDA filed in 2027 with no new patient outcome study required.",
+   "sourceUrl": "https://stockanalysis.com/stocks/uthr/transcripts/725111-q3-2026/"
+  },
+  {
+   "date": "2027-08-04",
+   "windowEnd": "2027-08-04",
+   "dateLabel": "Early Aug 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: first sales quarter including IPF",
+   "assetId": "tyvaso-ipf",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Nebulized Tyvaso returns to sequential growth and management reports several thousand IPF referrals in the first two months.",
+   "sourceUrl": "https://stockanalysis.com/stocks/uthr/transcripts/798018-ubs-global-biopharma-conference-2026/"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "US launch of oral ralinepag in PAH, if approved on time",
+   "assetId": "ralinepag-pah",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Commercial supply ships within a quarter of approval with payer coverage at parity to Uptravi.",
+   "sourceUrl": "https://ir.unither.com/press-releases/2026/08-24-2026-120021913"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "TETON-PPF Phase 3 topline: nebulized Tyvaso in progressive pulmonary fibrosis (n=754)",
+   "assetId": "tyvaso-ppf",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Statistically significant improvement in absolute forced vital capacity at week 52, with an effect near the 96 to 130 mL seen in IPF and clinical worsening trending the same way.",
+   "sourceUrl": "https://ir.unither.com/press-releases/2026/08-17-2026-120020653"
+  },
+  {
+   "date": "2027-11-03",
+   "windowEnd": "2027-11-03",
+   "dateLabel": "Early Nov 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: first full IPF quarter and, if approved on time, first ralinepag sales",
+   "assetId": "tyvaso-ipf",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Total revenue on a trajectory toward $1.0B a quarter, the level implied by the $4B run-rate goal for end of 2027.",
+   "sourceUrl": "https://stockanalysis.com/stocks/uthr/transcripts/661418-q2-2026/"
+  },
+  {
+   "date": "2028-02-23",
+   "windowEnd": "2028-02-23",
+   "dateLabel": "Late Feb 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 2027 results: test of the $4B annualized revenue run-rate goal for end of 2027, a path management said in August 2026 had narrowed",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Q4 2027 revenue at or near $1.0B with IPF and ralinepag both contributing.",
+   "sourceUrl": "https://stockanalysis.com/stocks/uthr/transcripts/661418-q2-2026/"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "H1 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Supplemental NDA submission for nebulized Tyvaso in PPF, if TETON-PPF succeeds",
+   "assetId": "tyvaso-ppf",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Supplemental NDA filed within about six months of topline on the single study management says the FDA accepted.",
+   "sourceUrl": "https://ir.unither.com/press-releases/2026/08-17-2026-120020653"
+  },
+  {
+   "date": "2028-05-03",
+   "windowEnd": "2028-05-03",
+   "dateLabel": "Early May 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2028 results: IPF one year after approval and third ralinepag quarter",
+   "assetId": "tyvaso-ipf",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "IPF patients on therapy tracking toward the 10,000 first-year planning figure and ralinepag adding sequentially.",
+   "sourceUrl": "https://stockanalysis.com/stocks/uthr/transcripts/743301-12th-annual-cantor-fitzgerald-global-healthcare-conference/"
+  }
+ ],
+ "assets": [
+  {
+   "id": "tyvaso-pah-ph-ild",
+   "drug": "treprostinil (inhaled)",
+   "brand": "Tyvaso, Tyvaso DPI",
+   "codes": "",
+   "indication": "Pulmonary arterial hypertension (PAH, WHO Group 1) and pulmonary hypertension associated with interstitial lung disease (PH-ILD, WHO Group 3)",
+   "modality": "small molecule",
+   "target": "Prostacyclin (IP) receptor",
+   "mechanism": "Inhaled prostacyclin analogue that dilates pulmonary and systemic arteries and inhibits platelet aggregation.",
+   "stage": "Approved",
+   "stageDetail": "Nebulized Tyvaso approved for PAH (2009) and PH-ILD (2021); Tyvaso DPI (dry powder inhaler) approved May 2022. Q3 2026 sales were a record $503.8M (DPI $378.5M, up 13%; nebulized $125.3M, down 12%) after three quarters between $453M and $464M.",
+   "designations": "No unexpired regulatory exclusivity is listed in the Orange Book for Tyvaso DPI (checked 26 Nov 2026); protection rests on patents.",
+   "rights": "United Therapeutics owns worldwide rights. Tyvaso DPI uses MannKind technology under license (10% royalty on net sales; MannKind manufactures under a supply agreement running to 31 Dec 2031). US sales were $496M of the $504M in Q3 2026.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "65% wholly owned specialty margin less the 10% MannKind royalty on Tyvaso DPI, which is 75% of franchise sales (0.10 x 0.75 = 7.5 points): 65 - 7.5 = 57.5, rounded to 58.",
+   "peakSalesUSDm": 2300,
+   "peakSalesBasis": "Average level assumed for 2028 to 2035, not a company figure. Starts from the Q3 2026 run-rate of $2,015M (last four quarters: $1,879M), adds PH-ILD starts redirected from Yutrepia and DPI growth, and subtracts nebulized decline, Yutrepia gains in PAH and possible entry of Insmed's once-daily TPIP around 2029 to 2030. Cut from the draft's $2,500M because consensus 2027 total revenue of $3.62B (stockanalysis.com) leaves roughly $2.1B for this line in 2027 after the other products, IPF and ralinepag.",
+   "currentAnnualSalesUSDm": 2015.2,
+   "launchYear": 2009.7,
+   "yearsToPeak": 5,
+   "loeYear": 2035.3,
+   "loeBasis": "Tyvaso DPI drug-product patent 10,421,729 expires 1 Apr 2035 (Orange Book). PH-ILD method patents run to 16 Apr 2041 (12,740,954) and 3 Feb 2042 (11,826,327, the patent a Delaware court found valid and infringed by Yutrepia on 30 Sep 2026). Nebulized Tyvaso is exposed earlier: its patents expire 2027 to 2028 and the Watson settlement has allowed a generic since January 2026, though no generic treprostinil inhalation label is listed on DailyMed as of 26 Nov 2026.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed; the risk is commercial erosion, not regulatory.",
+   "keyTrial": "TRIUMPH I (Phase 3, n=235, PAH, 12 weeks, placebo-controlled) and INCREASE (Phase 3, n=326, PH-ILD, 16 weeks, placebo-controlled); BREEZE supported the switch to DPI.",
+   "efficacy": "INCREASE: six-minute walk distance improved 31.1 m over placebo at week 16 by least-squares mean (95% CI 16.9 to 45.4; p<0.001; NEJM 2021); the label reports a 21 m median difference (p=0.004) and a clinical worsening hazard ratio of 0.61 (95% CI 0.40 to 0.92). TRIUMPH I: 20 m median difference at week 12 (p<0.001).",
+   "safety": "Cough in 54% versus 29% on placebo, headache 41% versus 23% and throat irritation 25% versus 14% in TRIUMPH I. Label warnings for symptomatic hypotension, bleeding risk, CYP2C8 drug interactions and bronchospasm. No holds.",
+   "evidenceGaps": "No outcome data versus Yutrepia or versus sotatercept-based regimens; the company does not split PAH from PH-ILD revenue, so the size of the PH-ILD recapture cannot be measured directly.",
+   "nextCatalyst": "Q4 2026 results, late Feb 2027 (estimated): first full quarter after the Liquidia settlement.",
+   "competition": "Liquidia's Yutrepia (inhaled dry powder treprostinil) sold $222.7M in Q3 2026 and keeps its PAH label, but stopped PH-ILD promotion and filed on 1 Oct 2026 to remove the indication after a Delaware court found infringement of the 2042 patent; the DailyMed label still listed PH-ILD on 26 Nov 2026. Merck's Winrevair is moving earlier in PAH treatment, and Insmed's once-daily TPIP is in or entering Phase 3 for PAH, PH-ILD and pulmonary fibrosis.",
+   "categoryName": "PAH and PH-ILD: inhaled prostacyclins",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Yutrepia (Liquidia), Winrevair/sotatercept (Merck), Uptravi/selexipag (Johnson & Johnson), Opsynvi (Johnson & Johnson), TPIP/treprostinil palmitil (Insmed), L606 liposomal treprostinil (Liquidia/Pharmosa), seralutinib (Gossamer Bio), generic treprostinil inhalation (Watson/Teva, not yet approved)",
+   "risks": [
+    "Yutrepia keeps taking PAH share, and existing PH-ILD patients on Yutrepia are not required to switch",
+    "Approval of a generic nebulized Tyvaso, permitted since January 2026",
+    "Nebulized sales fell 12% in Q3 2026",
+    "TPIP or L606 reaching the market before 2035"
+   ],
+   "sources": [
+    {
+     "name": "United Therapeutics Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/UTHR/united-therapeutics-corporation-reports-third-quarter-2026-financial-oxkl9k2xo0vu.html"
+    },
+    {
+     "name": "Q3 2026 corporate update presentation (quarterly Tyvaso revenue, US share)",
+     "date": "2026.11.04",
+     "url": "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/events-and-presentations/q3-2026-investor-presentation.pdf"
+    },
+    {
+     "name": "Form 10-Q Q3 2026, litigation note (Liquidia ruling, settlement, payment dates, label supplement)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/R20.htm"
+    },
+    {
+     "name": "Form 8-K: Liquidia settlement terms",
+     "date": "2026.10.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1082554/000110465926115723/tm2627546d1_8k.htm"
+    },
+    {
+     "name": "FDA Orange Book: Tyvaso DPI (NDA 214324) patents and exclusivity",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=214324&Appl_type=N"
+    },
+    {
+     "name": "Form 10-K for 2025 (patents, Watson settlement, MannKind royalty, competition)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000006/uthr-20251231.htm"
+    },
+    {
+     "name": "DailyMed: Tyvaso label (trial results, adverse reactions, warnings)",
+     "date": "2026.04.14",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbc31ab1-a80f-4b50-a3b1-39910b0fb609"
+    },
+    {
+     "name": "PubMed abstract: INCREASE trial, NEJM (PMID 33440084)",
+     "date": "2021.01.28",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=33440084"
+    },
+    {
+     "name": "Liquidia Q3 2026 results press release (Yutrepia sales, referral mix, label supplement)",
+     "date": "2026.11.10",
+     "url": "https://www.stocktitan.net/news/LQDA/liquidia-corporation-reports-third-quarter-2026-financial-c00qvogsjufw.html"
+    },
+    {
+     "name": "DailyMed search: treprostinil labels (no generic inhalation product listed)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=treprostinil&pagesize=100"
+    }
+   ]
+  },
+  {
+   "id": "tyvaso-ipf",
+   "drug": "treprostinil (inhaled)",
+   "brand": "Tyvaso",
+   "codes": "",
+   "indication": "Idiopathic pulmonary fibrosis (IPF)",
+   "modality": "small molecule",
+   "target": "Prostacyclin (IP) receptor; also EP2 and DP1 receptors",
+   "mechanism": "Inhaled prostacyclin analogue thought to slow fibrosis through antifibrotic prostanoid receptor signalling in addition to vasodilation.",
+   "stage": "Filed",
+   "stageDetail": "Supplemental NDA for nebulized Tyvaso submitted in late June 2026 and accepted 2 Sep 2026 on a standard 10-month review (the company had planned to seek priority review); PDUFA date 26 Apr 2027 per the company's 4 Nov 2026 presentation. Distributor Ferrer has filed with the European Medicines Agency (management, 17 Nov 2026).",
+   "designations": "Orphan drug designation for treprostinil in IPF from the FDA and the European Medicines Agency (press release, 2 Sep 2026).",
+   "rights": "United Therapeutics owns worldwide rights and books US sales; Ferrer distributes outside the US. The 2027 launch is nebulized only; Tyvaso DPI needs a pharmacokinetic bridging program that management plans to start after launch, and requirements for the soft mist inhaler are not yet agreed with the FDA.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "65% wholly owned specialty margin less the 10% MannKind royalty on an assumed 50% DPI share at steady state (5 points): 65 - 5 = 60. Launch is nebulized, which carries no MannKind royalty.",
+   "peakSalesUSDm": 3000,
+   "peakSalesBasis": "About 100,000 US IPF patients (10-K) x about 17.5% on therapy at steady state x about $170,000 net per patient-year (management cites about $200,000 reimbursed) = about $3.0B. Published analyst peaks run from $2.3B (TD Cowen, described as conservative) to $3B to $4B (UBS) and $5.8B by 2033 (H.C. Wainwright), per Investing.com, 29 Sep 2025. An S&P Global consensus of $1.5B in 2030 and $3.4B in 2033 appeared in a search snippet only (unverified; page returned 403).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.4,
+   "yearsToPeak": 5,
+   "loeYear": 2035.3,
+   "loeBasis": "Seven-year orphan exclusivity from an April 2027 approval would run to about April 2034; the Tyvaso DPI drug-product patent expires 1 Apr 2035 (Orange Book) and applies only once DPI is bridged into IPF. Nebulized Tyvaso patents expire 2027 to 2028, so off-label use of a generic nebulized treprostinil is a risk before 2035. IPF-specific method patents are unverified.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 93,
+   "posApprovalPct": 93,
+   "posBaseRatePct": 90,
+   "posRationale": "Two placebo-controlled Phase 3 trials each hit the FDA-accepted forced vital capacity endpoint at p<0.001 and were published in the New England Journal of Medicine, on a product already approved and manufactured, with no advisory committee announced. Slightly above the 90% filed base rate; the deduction is for higher discontinuation on drug and a standard rather than priority review.",
+   "keyTrial": "TETON-1 (Phase 3, n=598, US and Canada) and TETON-2 (Phase 3, n=593, rest of world): randomized 1:1, double-blind, placebo-controlled, 52 weeks, on top of background nintedanib or pirfenidone where used.",
+   "efficacy": "Change in absolute forced vital capacity at week 52 versus placebo: +130.1 mL in TETON-1 (95% CI 82.2 to 178.1; p<0.001), +95.6 mL in TETON-2 (95% CI 52.2 to 139.0; p<0.001), +111.8 mL pooled (95% CI 79.7 to 144.0; p<0.0001). Pooled clinical worsening hazard ratio 0.69 (95% CI 0.57 to 0.84; p=0.0002) and acute exacerbation hazard ratio 0.52 (95% CI 0.30 to 0.91; p=0.022); exacerbations were not significant in either trial alone.",
+   "safety": "Cough in 54.8% versus 33.1% (TETON-1) and 48.3% versus 24.1% (TETON-2). Discontinuation by week 52 was 40.5% versus 32.8% and 33.6% versus 24.7%; adverse events were the main reason in 20.7% versus 14.7% in TETON-1. Pooled deaths 6.9% versus 9.4%. No holds.",
+   "evidenceGaps": "Survival favored Tyvaso but was not statistically significant, and no hazard ratio appears in the sources opened. No data with nerandomilast as background; DPI has not been studied in IPF; persistence outside trials with four daily sessions is unknown. The share of patients on background antifibrotics (about three quarters in the draft) was not re-verified.",
+   "nextCatalyst": "FDA decision 26 Apr 2027.",
+   "competition": "Standard care is oral nintedanib (Ofev) or pirfenidone, joined by Boehringer Ingelheim's nerandomilast (Jascayd), which the 10-K lists as FDA-approved. Tyvaso was tested mostly as an add-on and would be the first inhaled option, but it needs four nebulizer sessions a day and causes cough in about half of patients.",
+   "categoryName": "Idiopathic pulmonary fibrosis",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Ofev/nintedanib (Boehringer Ingelheim), Esbriet/pirfenidone (Roche and generics), Jascayd/nerandomilast (Boehringer Ingelheim), admilparant (Bristol Myers Squibb), deupirfenidone (PureTech), TPIP/treprostinil palmitil (Insmed)",
+   "risks": [
+    "Persistence below the trials given cough and four-times-daily dosing",
+    "Medicare Part B coverage terms and payer step edits behind oral antifibrotics",
+    "DPI and soft mist inhaler bridging requirements not yet agreed with the FDA",
+    "Boehringer Ingelheim's July 2026 suit over hired sales representatives seeks an injunction",
+    "A substitutable generic nebulized Tyvaso"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 corporate update presentation (PDUFA date 26 Apr 2027)",
+     "date": "2026.11.04",
+     "url": "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/events-and-presentations/q3-2026-investor-presentation.pdf"
+    },
+    {
+     "name": "Press release: FDA acceptance of sNDA for nebulized Tyvaso in IPF",
+     "date": "2026.09.02",
+     "url": "https://ir.unither.com/press-releases/2026/09-02-2026-120033661"
+    },
+    {
+     "name": "Press release: TETON-1 published in NEJM, pooled results",
+     "date": "2026.05.18",
+     "url": "https://ir.unither.com/press-releases/2026/05-18-2026-211528317"
+    },
+    {
+     "name": "PubMed abstracts: TETON-1 and TETON-2 (NEJM, PMIDs 42149993 and 41812190) and pooled analysis (PMID 42776606)",
+     "date": "2026.09.23",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=42776606,42520828,42149993,41812190"
+    },
+    {
+     "name": "Jefferies Global Healthcare Conference transcript summary (PDUFA date, pricing, Ferrer EMA filing)",
+     "date": "2026.11.17",
+     "url": "https://stockanalysis.com/stocks/uthr/transcripts/798026-jefferies-global-healthcare-conference/"
+    },
+    {
+     "name": "Cantor Fitzgerald conference transcript summary (patients, price, standard review, DPI plan)",
+     "date": "2026.09.09",
+     "url": "https://stockanalysis.com/stocks/uthr/transcripts/743301-12th-annual-cantor-fitzgerald-global-healthcare-conference/"
+    },
+    {
+     "name": "Q2 2026 earnings call transcript summary (sNDA submitted late June 2026)",
+     "date": "2026.08.05",
+     "url": "https://stockanalysis.com/stocks/uthr/transcripts/661418-q2-2026/"
+    },
+    {
+     "name": "Investing.com: analyst peak sales estimates for Tyvaso in IPF",
+     "date": "2025.09.29",
+     "url": "https://ng.investing.com/news/analyst-ratings/united-therapeutics-stock-holds-buy-rating-at-td-cowen-on-strong-ipf-data-93CH-2122989"
+    },
+    {
+     "name": "Form 10-Q Q3 2026, litigation note (Boehringer Ingelheim suit)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/R20.htm"
+    }
+   ]
+  },
+  {
+   "id": "ralinepag-pah",
+   "drug": "ralinepag",
+   "brand": "Genraldi (anticipated name, per management)",
+   "codes": "APD811",
+   "indication": "Pulmonary arterial hypertension (PAH)",
+   "modality": "small molecule",
+   "target": "Prostacyclin (IP) receptor",
+   "mechanism": "Once-daily oral selective IP receptor agonist with vasodilatory, anti-proliferative and anti-inflammatory effects.",
+   "stage": "Filed",
+   "stageDetail": "NDA submitted June 2026 and accepted 24 Aug 2026; PDUFA date 24 Jun 2027. The API contract manufacturer (Sinopharm) received an FDA Official Action Indicated status after an early-2026 inspection and has responded; management is evaluating a second manufacturer but calls that a tall order (16 Nov 2026).",
+   "designations": "None verified",
+   "rights": "Exclusive worldwide license from Arena (now Pfizer) signed 15 Nov 2018 and closed 24 Jan 2019 for $800M upfront. All royalties, oral and inhaled, were bought out for $525M paid on 3 Nov 2026. United Therapeutics still owes $150M on first oral approval in Japan, France, Italy, the UK, Spain or Germany and $250M on first US approval of inhaled ralinepag for PAH.",
+   "econType": "owned",
+   "netMarginPct": 65,
+   "econNote": "65% wholly owned specialty margin; the former low double-digit tiered Arena royalty is zero after the $525M buyout (already deducted from cash). The $150M ex-US approval milestone owed to Arena is not in the margin.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "No consensus peak found. Management has pointed to about $2B by 2030 (COO, TD Cowen conference, 2 Mar 2026, per TIKR), which is a target, not a forecast. Cut from the draft's $1.8B to $1.5B worldwide: sales will be almost all US because the company has little ex-US infrastructure, the nearest analog Uptravi faces generics, 19% of patients stopped for adverse events, and part of the volume is Orenitram patients switching.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.7,
+   "yearsToPeak": 5,
+   "loeYear": 2036,
+   "loeBasis": "10-K: US patent protection likely through at least the mid-2030s including possible patent term extension; five-year new chemical entity exclusivity would run to mid-2032. The CEO has said 2040 and the 2040s at conferences; the 10-K is the more credible source.",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 85,
+   "posBaseRatePct": 90,
+   "posRationale": "Efficacy is clean (55% reduction in clinical worsening, p<0.0001, published in The Lancet) in a validated class, so the risk is the API supplier's unresolved inspection status. I put approval on 24 Jun 2027 at about 68%; the 85% counts approval on the first cycle or after a manufacturing-only resubmission, discounted for the delay that would bring.",
+   "keyTrial": "ADVANCE OUTCOMES (Phase 3; 728 randomized and dosed, 687 in the primary analysis; 1:1, double-blind, placebo-controlled, event-driven, on top of background therapy; 80% on dual therapy).",
+   "efficacy": "Time to first clinical worsening: hazard ratio 0.45 (95% CI 0.33 to 0.62; p<0.0001), events in 18% versus 36%. At week 28: NT-proBNP down 24.3% versus placebo (p=0.0013), six-minute walk distance +20.4 m (p=0.0033), odds of clinical improvement up 47% (p=0.015).",
+   "safety": "Discontinuation for adverse events 19% versus 3%; serious adverse events 28% versus 31%; adverse events leading to death 4% in each arm. Most common events were headache, diarrhea, nausea and myalgia. No clinical hold; the open issue is the API site's Official Action Indicated status.",
+   "evidenceGaps": "No head-to-head data against selexipag; mortality and hospitalization results were not broken out in the sources opened; the single-pill triple combination is paused after the FDA required a full factorial study.",
+   "nextCatalyst": "FDA decision 24 Jun 2027.",
+   "competition": "Uptravi (selexipag, Johnson & Johnson) is the only approved oral IP receptor agonist and is dosed twice daily; the 10-K expects a US generic in 2026, though trade press reports later dates for some filers. Ralinepag offers once-daily dosing and a 55% clinical worsening reduction on heavier background therapy, but will be positioned behind Winrevair in many treatment algorithms.",
+   "categoryName": "PAH: oral prostacyclin pathway agents",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Uptravi/selexipag (Johnson & Johnson), generic selexipag, Orenitram/oral treprostinil (United Therapeutics), Winrevair/sotatercept (Merck), Opsynvi/macitentan-tadalafil (Johnson & Johnson), seralutinib (Gossamer Bio), TPIP (Insmed)",
+   "risks": [
+    "Complete response or delay tied to the Sinopharm API site inspection",
+    "Payer preference for generic selexipag",
+    "19% adverse-event discontinuation limits persistence",
+    "Cannibalization of Orenitram"
+   ],
+   "sources": [
+    {
+     "name": "Press release: buydown of ralinepag royalty, PDUFA date 24 Jun 2027",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/UTHR/united-therapeutics-announces-buydown-of-ralinepag-ris0awui4jjy.html"
+    },
+    {
+     "name": "Form 10-Q Q3 2026, subsequent events note ($525.0M paid 3 Nov 2026; license terms)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/R22.htm"
+    },
+    {
+     "name": "Press release: FDA accepts ralinepag NDA",
+     "date": "2026.08.24",
+     "url": "https://ir.unither.com/press-releases/2026/08-24-2026-120021913"
+    },
+    {
+     "name": "Press release: ADVANCE OUTCOMES published in The Lancet",
+     "date": "2026.07.29",
+     "url": "https://ir.unither.com/press-releases/2026/07-29-2026-113020821"
+    },
+    {
+     "name": "PubMed abstract: ADVANCE OUTCOMES, Lancet (PMID 42520828)",
+     "date": "2026.08.08",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=42776606,42520828,42149993,41812190"
+    },
+    {
+     "name": "UBS Global Biopharma Conference transcript summary (Sinopharm inspection status, brand name)",
+     "date": "2026.11.16",
+     "url": "https://stockanalysis.com/stocks/uthr/transcripts/798018-ubs-global-biopharma-conference-2026/"
+    },
+    {
+     "name": "TIKR article citing management's $2B by 2030 comment",
+     "date": "2026.04.21",
+     "url": "https://www.tikr.com/blog/united-therapeutics-crosses-3-billion-in-revenue-as-ralinepag-data-reshapes-the-investment-case"
+    },
+    {
+     "name": "Form 10-K for 2025 (ralinepag patents, Uptravi generic expectation)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000006/uthr-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "tyvaso-ppf",
+   "drug": "treprostinil (inhaled)",
+   "brand": "Tyvaso",
+   "codes": "",
+   "indication": "Progressive pulmonary fibrosis (PPF)",
+   "modality": "small molecule",
+   "target": "Prostacyclin (IP) receptor; also EP2 and DP1 receptors",
+   "mechanism": "Inhaled prostacyclin analogue thought to slow fibrosis through antifibrotic prostanoid receptor signalling in addition to vasodilation.",
+   "stage": "Phase 3",
+   "stageDetail": "TETON-PPF reached full enrollment in August 2026 with 754 patients against a target of 698; topline data are guided for H2 2027 after 52 weeks of treatment. The CEO says the FDA accepted a single PPF study as sufficient (9 Sep 2026).",
+   "designations": "None. The company sizes US PPF at about 200,000 patients, which is the orphan threshold.",
+   "rights": "United Therapeutics owns worldwide rights; Ferrer distributes outside the US.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Same as IPF: 65% specialty margin less 5 points for the MannKind royalty on an assumed 50% DPI share = 60.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "About 200,000 US PPF patients (company estimate; the 10-K cites more than 180,000) x about 7.5% on therapy x about $170,000 net per patient-year = about $2.5B. Lower penetration than IPF because diagnosis is less standardized and the indication is not orphan. No consensus figure found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.2,
+   "yearsToPeak": 5,
+   "loeYear": 2035.3,
+   "loeBasis": "Tyvaso DPI drug-product patent expires 1 Apr 2035 (Orange Book); no orphan exclusivity is expected; three-year new-indication exclusivity would end earlier.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 55,
+   "posRationale": "Same drug, dose, endpoint and 52-week design as two positive IPF Phase 3 trials, and nintedanib carried its IPF result into progressive fibrosing disease. Above the 50 to 58% Phase 3 base rate; the deduction is for a more mixed population and cough-driven dropout.",
+   "keyTrial": "TETON-PPF (Phase 3, NCT05943535, n=754 enrolled, randomized 1:1, double-blind, placebo-controlled, 52 weeks; primary endpoint change in absolute forced vital capacity).",
+   "efficacy": "No PPF data yet. Supporting evidence: pooled IPF trials showed +111.8 mL forced vital capacity versus placebo at week 52 (p<0.0001). An analyst's remark that the study has 90% power to detect 80 mL was not confirmed by management (unverified).",
+   "safety": "Expected to match IPF: cough in about half of patients and one-year discontinuation of 34 to 41% on drug.",
+   "evidenceGaps": "No randomized fibrosis data outside IPF apart from a post-hoc analysis of the INCREASE study in PH-ILD; powering assumptions are not public.",
+   "nextCatalyst": "TETON-PPF topline, H2 2027.",
+   "competition": "Ofev is approved for progressive fibrosing interstitial lung disease, Boehringer Ingelheim's Jascayd has Phase 3 data in the setting, and Insmed plans Phase 3 work with TPIP. Tyvaso would again be an add-on with a different mechanism.",
+   "categoryName": "Progressive pulmonary fibrosis",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Ofev/nintedanib (Boehringer Ingelheim), Jascayd/nerandomilast (Boehringer Ingelheim), admilparant (Bristol Myers Squibb), TPIP/treprostinil palmitil (Insmed), deupirfenidone (PureTech)",
+   "risks": [
+    "Heterogeneous population dilutes the effect size",
+    "Launch around 2029 leaves about six years before DPI patents expire",
+    "A non-orphan indication could expose Tyvaso to Medicare price negotiation (unverified)",
+    "Differential dropout from cough"
+   ],
+   "sources": [
+    {
+     "name": "Press release: TETON-PPF reaches full enrollment",
+     "date": "2026.08.17",
+     "url": "https://ir.unither.com/press-releases/2026/08-17-2026-120020653"
+    },
+    {
+     "name": "Q3 2026 corporate update presentation (754 enrolled versus 698 target; data 2H 2027)",
+     "date": "2026.11.04",
+     "url": "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/events-and-presentations/q3-2026-investor-presentation.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov: NCT05943535 (last update posted 13 Jul 2026)",
+     "date": "2026.07.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05943535"
+    },
+    {
+     "name": "UBS Global Biopharma Conference transcript summary (unblinding Q3 to Q4 2027)",
+     "date": "2026.11.16",
+     "url": "https://stockanalysis.com/stocks/uthr/transcripts/798018-ubs-global-biopharma-conference-2026/"
+    },
+    {
+     "name": "Cantor Fitzgerald conference transcript summary (PPF sizing, single-study statement)",
+     "date": "2026.09.09",
+     "url": "https://stockanalysis.com/stocks/uthr/transcripts/743301-12th-annual-cantor-fitzgerald-global-healthcare-conference/"
+    }
+   ]
+  },
+  {
+   "id": "remodulin-pah",
+   "drug": "treprostinil (injection)",
+   "brand": "Remodulin",
+   "codes": "",
+   "indication": "Pulmonary arterial hypertension (PAH), subcutaneous or intravenous infusion",
+   "modality": "small molecule",
+   "target": "Prostacyclin (IP) receptor",
+   "mechanism": "Continuously infused prostacyclin analogue for advanced PAH.",
+   "stage": "Approved",
+   "stageDetail": "Approved 2002; Q3 2026 sales were $122.0M, down 3% (US $109M). Generic treprostinil injection has been sold in the US since March 2019 with limited erosion.",
+   "designations": "Regulatory exclusivity expired",
+   "rights": "United Therapeutics owns worldwide rights; ex-US sales go through distributors.",
+   "econType": "owned",
+   "netMarginPct": 65,
+   "econNote": "Wholly owned specialty drug: 65%.",
+   "peakSalesUSDm": 480,
+   "peakSalesBasis": "Q3 2026 run-rate of $488M, trimmed for the low single-digit annual decline seen in 2026.",
+   "currentAnnualSalesUSDm": 488,
+   "launchYear": 2002.4,
+   "yearsToPeak": 5,
+   "loeYear": 2028.9,
+   "loeBasis": "Generics have been on the market since 2019 (Sandoz, Teva, Dr. Reddy's and Alembic labels on DailyMed). The model date uses the drug-substance patents expiring 15 Dec 2028 (Orange Book) and diluent patents expiring 2028 to 2029 (10-K) as the point where erosion speeds up.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed.",
+   "keyTrial": "Two identical 12-week, randomized, double-blind, placebo-controlled studies in PAH (n=470 combined).",
+   "efficacy": "Median six-minute walk change of +10 m versus 0 m on placebo, which the label says did not reach conventional statistical significance; in an 8-week transition study 13 of 14 patients moved off epoprostenol successfully versus 1 of 8 on placebo (p=0.0002).",
+   "safety": "Infusion site pain in 85% versus 27% and infusion site reaction in 83% versus 27% with subcutaneous use; label warning for bloodstream infection and sepsis with intravenous lines.",
+   "evidenceGaps": "None material to value.",
+   "nextCatalyst": "Quarterly sales; Q4 2026 results late Feb 2027 (estimated).",
+   "competition": "Generic treprostinil injection (Sandoz and others) and earlier use of Winrevair, which may delay the step to parenteral therapy.",
+   "categoryName": "PAH: parenteral prostacyclins",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Generic treprostinil injection (Sandoz, Teva, Dr. Reddy's, Alembic), epoprostenol/Veletri (Johnson & Johnson), Winrevair/sotatercept (Merck), Uptravi IV (Johnson & Johnson)",
+   "risks": [
+    "Faster generic substitution",
+    "Sotatercept reducing the need for infused prostacyclins",
+    "Pump supply dependence"
+   ],
+   "sources": [
+    {
+     "name": "United Therapeutics Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/UTHR/united-therapeutics-corporation-reports-third-quarter-2026-financial-oxkl9k2xo0vu.html"
+    },
+    {
+     "name": "DailyMed: Remodulin label",
+     "date": "2026.07.02",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c80bb38-e8db-4138-9f0d-dbbf9c673185"
+    },
+    {
+     "name": "Form 10-K for 2025 (generic competition, patents)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000006/uthr-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "orenitram-pah",
+   "drug": "treprostinil (oral, extended release)",
+   "brand": "Orenitram",
+   "codes": "UT-15C",
+   "indication": "Pulmonary arterial hypertension (PAH), to delay disease progression and improve exercise capacity",
+   "modality": "small molecule",
+   "target": "Prostacyclin (IP) receptor",
+   "mechanism": "Oral extended-release prostacyclin analogue dosed two or three times daily.",
+   "stage": "Approved",
+   "stageDetail": "Approved December 2013; Q3 2026 sales were a record $145.0M, up 11%. Settlements allow generic entry from June 2027 (Actavis) and December 2027 (ANI), or earlier in certain circumstances.",
+   "designations": "Orphan exclusivity for the delayed-progression indication expired 18 Oct 2026 (Orange Book)",
+   "rights": "United Therapeutics owns worldwide rights; sales are almost all US.",
+   "econType": "owned",
+   "netMarginPct": 65,
+   "econNote": "Wholly owned specialty drug with no material royalty identified: 65%.",
+   "peakSalesUSDm": 580,
+   "peakSalesBasis": "Q3 2026 run-rate ($145.0M x 4); no growth assumed ahead of generics and the ralinepag launch.",
+   "currentAnnualSalesUSDm": 580,
+   "launchYear": 2014.4,
+   "yearsToPeak": 5,
+   "loeYear": 2027.5,
+   "loeBasis": "Settlements allow Actavis to launch a generic in June 2027 and ANI in December 2027 (10-K); Orange Book formulation patents run to 2031. No generic extended-release treprostinil label is on DailyMed as of 26 Nov 2026.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed.",
+   "keyTrial": "FREEDOM-EV (Phase 3, n=690, event-driven, placebo-controlled, added to one oral background therapy; Study 4 in the label).",
+   "efficacy": "Clinical worsening in 26% versus 36% on placebo: hazard ratio 0.75 (95% CI 0.57 to 0.99; p=0.039), per the label.",
+   "safety": "Headache 75% versus 35%, diarrhea 69% versus 29%, flushing 45% versus 8% and nausea 40% versus 23% in FREEDOM-EV; label warnings on abrupt discontinuation and tablet retention in patients with diverticulosis.",
+   "evidenceGaps": "No comparison with selexipag or ralinepag.",
+   "nextCatalyst": "Earliest generic entry June 2027.",
+   "competition": "Competes with twice-daily Uptravi and, from mid-2027 if approved, with United Therapeutics' own once-daily ralinepag and generic oral treprostinil.",
+   "categoryName": "PAH: oral prostacyclin pathway agents",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Uptravi/selexipag (Johnson & Johnson), generic selexipag, ralinepag (United Therapeutics), Winrevair/sotatercept (Merck), Opsynvi (Johnson & Johnson)",
+   "risks": [
+    "Generic entry from June 2027",
+    "Switching to ralinepag after approval",
+    "Generic selexipag"
+   ],
+   "sources": [
+    {
+     "name": "United Therapeutics Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/UTHR/united-therapeutics-corporation-reports-third-quarter-2026-financial-oxkl9k2xo0vu.html"
+    },
+    {
+     "name": "FDA Orange Book: Orenitram (NDA 203496) patents and exclusivity",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=203496&Appl_type=N"
+    },
+    {
+     "name": "DailyMed: Orenitram label",
+     "date": "2024.11.20",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ed2003a-c801-411e-831e-d06079bb0d7c"
+    },
+    {
+     "name": "Form 10-K for 2025 (generic settlement dates)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000006/uthr-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "unituxin-neuroblastoma",
+   "drug": "dinutuximab",
+   "brand": "Unituxin",
+   "codes": "ch14.18",
+   "indication": "High-risk neuroblastoma in pediatric patients",
+   "modality": "antibody",
+   "target": "GD2",
+   "mechanism": "Chimeric monoclonal antibody that binds the GD2 glycolipid on neuroblastoma cells and triggers immune-mediated killing.",
+   "stage": "Approved",
+   "stageDetail": "Approved March 2015; Q3 2026 sales were $52.3M, up 9% (Q2 2026: $65.2M).",
+   "designations": "12-year biologic data exclusivity runs through March 2027 (10-K); orphan exclusivity has expired",
+   "rights": "United Therapeutics owns worldwide rights.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Low end of the wholly owned oncology range (55 to 65%) because of single-site biologic manufacturing and small scale: 55%.",
+   "peakSalesUSDm": 220,
+   "peakSalesBasis": "Average of the last two quarters annualized (($52.3M + $65.2M) x 2 = $235M), held near the current level for a small, stable pediatric population.",
+   "currentAnnualSalesUSDm": 209.2,
+   "launchYear": 2015.6,
+   "yearsToPeak": 5,
+   "loeYear": 2027.2,
+   "loeBasis": "12-year biologic exclusivity ends March 2027 and no patents cover the drug product (10-K). No biosimilar filing was identified, so erosion may come later than the model assumes.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed.",
+   "keyTrial": "Children's Oncology Group ANBL0032 (Phase 3, n=226, randomized, open-label, dinutuximab plus cytokines and isotretinoin versus isotretinoin alone).",
+   "efficacy": "Event-free survival hazard ratio 0.57 (95% CI 0.37 to 0.89; p=0.01), with events in 29% versus 44%; overall survival hazard ratio 0.58 (95% CI 0.37 to 0.91), per the label.",
+   "safety": "Boxed warning for serious infusion reactions (26% of patients) and neurotoxicity, including severe neuropathic pain in most patients.",
+   "evidenceGaps": "None material to value.",
+   "nextCatalyst": "End of biologic exclusivity March 2027.",
+   "competition": "The 10-K names Danyelza (naxitamab) for relapsed or refractory disease in the US and Qarziba (dinutuximab beta) in Europe; Unituxin is the most prescribed antibody for high-risk neuroblastoma in the US per the company.",
+   "categoryName": "High-risk neuroblastoma: anti-GD2 antibodies",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Danyelza/naxitamab (Y-mAbs), Qarziba/dinutuximab beta (Recordati), eflornithine/Iwilfin (US WorldMeds)",
+   "risks": [
+    "Single manufacturing site with limited batch capacity",
+    "Biosimilar entry after March 2027",
+    "Lumpy quarterly ordering"
+   ],
+   "sources": [
+    {
+     "name": "United Therapeutics Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/UTHR/united-therapeutics-corporation-reports-third-quarter-2026-financial-oxkl9k2xo0vu.html"
+    },
+    {
+     "name": "DailyMed: Unituxin label",
+     "date": "2026.07.06",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=unituxin"
+    },
+    {
+     "name": "Form 10-K for 2025 (Unituxin exclusivity and competitors)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000006/uthr-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "ukidney-esrd",
+   "drug": "UKidney (10 gene-edited pig kidney)",
+   "brand": "UKidney",
+   "codes": "10 GE Xenokidney",
+   "indication": "End-stage renal disease (kidney xenotransplant)",
+   "modality": "other",
+   "target": "Not applicable (organ replacement)",
+   "mechanism": "Kidney from a pig line with ten genetic edits intended to reduce rejection and improve compatibility with human recipients.",
+   "stage": "Phase 1",
+   "stageDetail": "EXPAND (NCT06878560), which the company calls a combined Phase 1/2/3 study (ClinicalTrials.gov lists Phase 1/2, up to 50 patients, two centers), had transplanted four of the six first-cohort patients by 23 Sep 2026 per the CEO; the sixth is targeted by end of 2026, with data to the FDA about 12 weeks later. Registrational status is pending FDA agreement per the company's November 2026 deck.",
+   "designations": "None verified for UKidney. The April 2026 regenerative medicine advanced therapy designation was for miroliverELAP, a different product.",
+   "rights": "United Therapeutics (through Revivicor) owns worldwide rights.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Mid-range of the 35 to 50% guide for cell and gene therapies, reflecting pathogen-free animal facilities and transplant logistics: 40%.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "My estimate: about 3,000 US transplants a year at about $650,000 per organ = about $2.0B. No consensus figure found; pricing and capacity are unproven. Management talks of about 1,000 xenografts a year from each of three facilities by 2030.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "12 years of biologic exclusivity from an assumed 2031 approval. Management targets commercial launch not later than 2030; 2031 allows for slippage.",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 8,
+   "posRationale": "First-in-human study with six patients; above the 8% Phase 1 base rate because the protocol can expand to registration in a single study, but no graft survival data are public from this trial and registrational status is not yet agreed with the FDA.",
+   "keyTrial": "EXPAND (Phase 1/2/3 per the company, n=up to 50, open-label, single-arm; first cohort of six at NYU Langone and Northwestern).",
+   "efficacy": "No efficacy data released from EXPAND.",
+   "safety": "No safety data released; expansion requires independent committee and FDA review of the first six patients.",
+   "evidenceGaps": "Graft survival beyond 12 weeks, infection risk under the immunosuppression regimen, and whether the FDA will size down or extend the second cohort.",
+   "nextCatalyst": "Sixth transplant by end of 2026; FDA feedback on the first cohort in Q2 2027 (estimated).",
+   "competition": "eGenesis is running its own gene-edited pig kidney trial (not verified this session); the comparators in practice are dialysis and deceased-donor transplant waiting lists.",
+   "categoryName": "Kidney xenotransplantation",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "EGEN-2784 pig kidney (eGenesis), UThymoKidney (United Therapeutics), deceased and living donor allografts, dialysis",
+   "risks": [
+    "Rejection or infection in early recipients halts the trial",
+    "Unproven reimbursement and manufacturing scale",
+    "Long timeline to revenue with heavy capital spending"
+   ],
+   "sources": [
+    {
+     "name": "UBS Global Biopharma Conference transcript summary (sixth transplant by end of 2026; second cohort of up to 44)",
+     "date": "2026.11.16",
+     "url": "https://stockanalysis.com/stocks/uthr/transcripts/798018-ubs-global-biopharma-conference-2026/"
+    },
+    {
+     "name": "Bernstein Healthcare Forum transcript summary (four transplants done; launch not later than 2030)",
+     "date": "2026.09.23",
+     "url": "https://stockanalysis.com/stocks/uthr/transcripts/743395-bernstein-insights-healthcare-leaders-and-disruptors-3rd-annual-healthcare-forum/"
+    },
+    {
+     "name": "ClinicalTrials.gov: NCT06878560 (last update posted 27 Mar 2026)",
+     "date": "2026.03.27",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06878560"
+    },
+    {
+     "name": "Press release: first transplant in EXTEND trial of UThymoKidney (EXPAND described)",
+     "date": "2026.11.20",
+     "url": "https://www.stocktitan.net/news/UTHR/united-therapeutics-corporation-announces-first-transplant-in-extend-ziekosxey3rc.html"
+    },
+    {
+     "name": "Q3 2026 corporate update presentation (registrational status pending FDA agreement)",
+     "date": "2026.11.04",
+     "url": "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/events-and-presentations/q3-2026-investor-presentation.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 30 Sep 2026 (cover, balance sheet)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm"
+  },
+  {
+   "name": "Form 10-Q Q3 2026: subsequent events note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/R22.htm"
+  },
+  {
+   "name": "Form 10-Q Q3 2026: litigation note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/R20.htm"
+  },
+  {
+   "name": "Form 10-Q Q3 2026: stockholders' equity note (repurchases)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/R17.htm"
+  },
+  {
+   "name": "Form 10-Q Q3 2026: balance sheet",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/R2.htm"
+  },
+  {
+   "name": "Q3 2026 financial results press release",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/UTHR/united-therapeutics-corporation-reports-third-quarter-2026-financial-oxkl9k2xo0vu.html"
+  },
+  {
+   "name": "Q3 2026 corporate update presentation",
+   "date": "2026.11.04",
+   "url": "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/events-and-presentations/q3-2026-investor-presentation.pdf"
+  },
+  {
+   "name": "Form 10-K for fiscal 2025",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000006/uthr-20251231.htm"
+  },
+  {
+   "name": "Form 8-K: Liquidia settlement agreement",
+   "date": "2026.10.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1082554/000110465926115723/tm2627546d1_8k.htm"
+  },
+  {
+   "name": "EDGAR 8-K filing list (status check)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=UTHR&type=8-K&dateb=&owner=include&count=20"
+  },
+  {
+   "name": "Company press-release index (investor relations site)",
+   "date": "2026.11.20",
+   "url": "https://ir.unither.com/press-releases"
+  },
+  {
+   "name": "Q3 2026 earnings call transcript summary",
+   "date": "2026.11.04",
+   "url": "https://stockanalysis.com/stocks/uthr/transcripts/725111-q3-2026/"
+  },
+  {
+   "name": "UBS Global Biopharma Conference transcript summary",
+   "date": "2026.11.16",
+   "url": "https://stockanalysis.com/stocks/uthr/transcripts/798018-ubs-global-biopharma-conference-2026/"
+  },
+  {
+   "name": "Jefferies Global Healthcare Conference transcript summary",
+   "date": "2026.11.17",
+   "url": "https://stockanalysis.com/stocks/uthr/transcripts/798026-jefferies-global-healthcare-conference/"
+  },
+  {
+   "name": "stockanalysis.com statistics and analyst forecast pages",
+   "date": "2026.11.26",
+   "url": "https://stockanalysis.com/stocks/uthr/forecast/"
+  },
+  {
+   "name": "Finviz quote page (statistics and headline list)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=UTHR"
+  }
+ ],
+ "researchNotes": "Model check: scaling the draft read-out for my two peak-sales cuts gives about $17.0B of product rNPV (Tyvaso PAH/PH-ILD about $6.6B, IPF about $4.8B, ralinepag about $2.4B, PPF about $1.8B, Remodulin, Orenitram and Unituxin about $1.2B together, UKidney about $0.2B) plus $3.19B pro forma cash and $0.15B Liquidia receivable, or about $20.4B and about $445 per diluted share, roughly 25% below the $590.67 share price and 35% below the $687 mean target. I did not adjust inputs to close the gap. Likely reasons: analysts carry higher IPF peaks (UBS $3B to $4B, H.C. Wainwright $5.8B by 2033) and size PPF at two to three times IPF; the model gives no value to the soft mist inhaler, ralinepag dry powder, PH-COPD or organ programs beyond UKidney; Q4 2026 cash generation (about $350M a quarter) and buyback accretion are not included; and sales erode after 2035 with no terminal value.\n\nCash treatment: reported cash and marketable investments were $3,535.7M at 30 Sep 2026. The 10-Q notes confirm $185.0M received from Liquidia on 19 Oct 2026, $10.0M paid to Liquidia on 16 Oct 2026 and $525.0M paid to Arena on 3 Nov 2026, so pro forma cash of $3,185.7M is supported. The $330.4M Liquidia gain (other income) and the $525.0M buyout (R&D expense) will both be booked in Q4 2026; I did not tax-effect either. Share count could be lower than 42.59M after the September ASR settles and any Q4 purchases.\n\nRalinepag probability: approval on 24 Jun 2027 is about 68% because of the Sinopharm API inspection status; cumulative approval is about 90%. The schema caps posApprovalPct at posNextCatalystPct, so both are set to 85% as a value-equivalent (first-cycle approval plus a delayed manufacturing-only resubmission), and the catalyst line carries the 68% on-time figure.\n\nConflicts: (1) IPF action date: the 2 Sep 2026 press release says late April 2027; the company's 4 Nov 2026 presentation and November conference remarks give 26 Apr 2027, which I treat as fixed. The CEO called the filing an NDA at Cantor; the press release says supplemental NDA. (2) Liquidia settlement: Liquidia's release says $175M net and installments due 31 Jan and 30 Apr 2027; the United Therapeutics 8-K and 10-Q say $185.0M received, $10.0M paid, installments due on or before 1 Feb and 30 Apr 2027. The filings are the more credible source. (3) TETON-PPF size: ClinicalTrials.gov still lists 698 and recruiting (last updated 13 Jul 2026); the company reports 754 enrolled and enrollment complete. (4) Ralinepag patent life: 10-K says mid-2030s, the CEO said 2040 and the 2040s; I used 2036. (5) Share count: Finviz shows 42.38M (the 30 Sep figure); the 10-Q cover shows 42.59M at 28 Oct, which I used. (6) Analyst counts: Finviz shows 12 analysts, stockanalysis.com 15; same $687.14 mean target. (7) INCREASE effect size: 31.1 m least-squares mean in NEJM versus 21 m median in the label. (8) Generic selexipag: the 10-K expects a US launch in 2026; a Citeline headline found in search says one filer's entry moved to 2030 (not opened).\n\nUnverified: S&P Global consensus for IPF sales ($172M in 2027, $527M in 2028, $1.5B in 2030, $3.4B in 2033; search snippet, page returned 403). Any consensus peak for ralinepag or PPF. Uptravi sales. Whether the FDA sent Sinopharm a warning letter. FDA goal date for the Yutrepia label supplement. Medicare price negotiation exposure for treprostinil, including loss of orphan-only status if PPF is approved (the 10-K sections read do not address it). IPF method patents. TETON-PPF powering. The pooled TETON survival hazard ratio and the share of TETON patients on background antifibrotics. The number of EXPAND transplants done since September. I could read only the first part of the 10-Q main document, so management's discussion was not read; the notes were read through the filing's XBRL report pages.\n\nNew since the draft: Boehringer Ingelheim sued United Therapeutics in Delaware Chancery Court on 17 Jul 2026 over the hiring of former Boehringer sales representatives (trade secrets, tortious interference; amended complaint 22 Oct 2026; discovery ongoing). The trade secret trial against a former employee now at Liquidia is set for January 2027. The Adcirca license expires 31 Dec 2026.\n\nPrograms left out of the asset lines: treprostinil soft mist inhaler (NDA moved to 2027), ralinepag dry powder inhaler (IND due by end of 2026), single-pill triple combination with ralinepag (paused; FDA wants a full factorial study), treprostinil-iloprost soft mist inhaler (Phase 1 cleared October 2026), SUMMIT Phase 2 in pulmonary hypertension with COPD (NCT07923591, n=40, not yet recruiting, primary completion May 2028, readout likely after the tracker window), UThymoKidney (EXTEND, first transplant announced 20 Nov 2026), UHeart (EXPRESS, cleared May 2026), miroliverELAP (RMAT designation April 2026), THY-100 from Thymmune (preclinical; about $140M upfront, up to $160M of milestones owed), Ferrer's European filing for Tyvaso in IPF, Adcirca ($4.5M a quarter) and the LungFX perfusion device. United Therapeutics still owes Arena $150M on first oral ralinepag approval in a major ex-US market and $250M on first US approval of inhaled ralinepag; neither is in the model. Management's statements about $50B to $100B of revenue in the early 2030s were not used.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Tyvaso (inhaled treprostinil, nebulized and DPI) in PAH and PH-ILD",
+  "reason": "Tyvaso is approved with positive placebo-controlled Phase 3 trials (TRIUMPH I in PAH, INCREASE in PH-ILD), had record Q3 2026 sales of $503.8M (about $2.0B run-rate), and the company keeps about 58% of sales after a 10% MannKind royalty on DPI, with the DPI drug-product patent running to April 2035 and PH-ILD method patents to 2041-2042. It is not clearly first or best in a growing market: Yutrepia (inhaled treprostinil) keeps its PAH label and still listed PH-ILD on 26 Nov 2026, Winrevair is moving earlier in PAH, nebulized Tyvaso fell 12% in Q3 2026 with a generic permitted since January 2026, and nine-month 2026 revenue was flat ($2,397M versus $2,393M). The second leg is real but not yet delivered (IPF sNDA with two positive Phase 3 trials and a 26 Apr 2027 PDUFA, TETON-PPF Phase 3 reading H2 2027, ralinepag PDUFA 24 Jun 2027 with an unresolved API-site inspection), so a crowded, eroding class is the clear weakness.",
+  "exclusivityThrough": "2035",
+  "threats": [
+   "Share loss in the treprostinil and PAH base: Yutrepia keeps its PAH label ($222.7M in Q3 2026) and existing PH-ILD patients are not required to switch, Winrevair moves earlier in treatment, a generic nebulized Tyvaso has been permitted since January 2026 (nebulized patents expire 2027 to 2028), and Insmed's once-daily TPIP or Liquidia's L606 could arrive around 2029-2030, before the April 2035 DPI patent expiry.",
+   "IPF and PPF uptake falls short of the roughly $3.0B IPF and $2.5B PPF peaks the record assumes: cough in about half of patients, 34-41% stopping within a year, four nebulizer sessions a day, entrenched Ofev and Boehringer Ingelheim's Jascayd (Boehringer is also suing over hired sales representatives), DPI bridging not yet agreed with the FDA, and TETON-PPF unproven in a more mixed population.",
+   "Secondary products shrink while spending rises: Orenitram generics may enter from June 2027, Unituxin's biologic exclusivity ends March 2027, ralinepag depends on clearing the Sinopharm API site's Official Action Indicated status, and xenotransplant programs (UKidney Phase 1, single-arm, 12% approval probability) absorb capital for years with no revenue."
+  ],
+  "checked": true
+ }
+}

@@ -1,0 +1,34 @@
+#!/usr/bin/env node
+/**
+ * Builds the standalone site into public/: only what the page loads (index.html, css/*.css, js/*.js and the generated data/*.js).
+ * The research sources (data/src), these scripts, the Excel export and the local server are left out. It is the same list the
+ * terminal's plugin serves (biotech-plugin.mjs at the repo root). Used when this folder is deployed on its own (vercel.json).
+ *
+ * It copies data/*.js as they are: run `node scripts/build-data.mjs` first if the research records changed.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const out = path.join(root, 'public');
+const served = (rel) => rel === 'index.html' || /^(css\/[\w-][\w.-]*\.css|js\/[\w-][\w.-]*\.js|data\/[\w-][\w.-]*\.js)$/.test(rel);
+
+const files = ['index.html', ...['css', 'js', 'data'].flatMap((sub) => fs.readdirSync(path.join(root, sub)).map((name) => `${sub}/${name}`))].filter(served);
+// what index.html loads: a missing file would publish a page that cannot start
+const need = ['index.html', 'css/styles.css', 'js/rnpv.js', 'js/charts.js', 'js/app.js', 'data/meta.js', 'data/companies.js', 'data/categories.js', 'data/value.js', 'data/changes.js', 'data/judgment.js', 'data/mechanisms.js', 'data/registry.js'];
+const missing = need.filter((f) => !files.includes(f));
+if (missing.length) {
+  console.error(`build-site: missing ${missing.join(', ')} (run node scripts/build-data.mjs first)`);
+  process.exit(1);
+}
+
+fs.rmSync(out, { recursive: true, force: true });
+let bytes = 0;
+for (const rel of files) {
+  const to = path.join(out, rel);
+  fs.mkdirSync(path.dirname(to), { recursive: true });
+  fs.copyFileSync(path.join(root, rel), to);
+  bytes += fs.statSync(to).size;
+}
+console.log(`build-site: ${files.length} files, ${(bytes / 1e6).toFixed(1)} MB -> public/`);

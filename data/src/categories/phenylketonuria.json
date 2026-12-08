@@ -1,0 +1,408 @@
+{
+ "id": "phenylketonuria",
+ "name": "Phenylketonuria",
+ "area": "Rare genetic disease",
+ "definition": "Phenylketonuria (PKU) is an inherited deficiency of the liver enzyme phenylalanine hydroxylase (PAH) that lets the amino acid phenylalanine (Phe) build up in blood and damage the brain. The class covers children and adults with PKU who need to lower blood Phe beyond a Phe-restricted diet.",
+ "epidemiology": "PTC cites about 58,000 people living with PKU worldwide (company figure, Aug 2026). US prevalence is roughly 16,000 to 20,000 diagnosed patients and the EU is similar (unverified); only a minority are on drug therapy, with PTC reporting over 2,000 active Sephience patients worldwide at 30 Sep 2026.",
+ "standardOfCare": "All patients start with a lifelong Phe-restricted diet plus Phe-free medical foods. Drug therapy adds on top: sapropterin (Kuvan and generics) for patients who respond to tetrahydrobiopterin (BH4), sepiapterin (Sephience, FDA-approved July 2025) as a more potent oral BH4 precursor for sepiapterin-responsive patients from 1 month of age, and pegvaliase (Palynziq, injection) for patients aged 12 and older with Phe above 600 micromol/L on existing management.",
+ "standardOfCareShort": "Phe diet, Sephience, Kuvan/sapropterin, Palynziq",
+ "marketSize": "Branded class sales were about $645M in 2025 (Palynziq $433M, Kuvan $100M, Sephience $112M since July 2025 launch; generic sapropterin excluded). In the first nine months of 2026 the three brands made about $865M (Sephience $457.8M, Palynziq $336M, Kuvan $71M), and Sephience is now the largest brand at a $181.9M Q3 run-rate.",
+ "unmetNeed": "Only a minority of patients reach guideline Phe targets with oral BH4-type drugs, and the one option for non-responders (Palynziq) carries a boxed anaphylaxis warning, a REMS (restricted-distribution) program and daily injections. A potent oral drug for non-BH4-responsive patients, and a one-time cure, are still missing.",
+ "drugs": [
+  {
+   "drug": "AG-181",
+   "brand": "",
+   "company": "Agios Pharmaceuticals",
+   "ticker": "AGIO",
+   "tracked": true,
+   "trackedTicker": "AGIO",
+   "mechanism": "PAH stabilizer intended to restore enzyme activity and lower blood Phe",
+   "modality": "Small molecule (oral)",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1b in 20 PKU patients (NCT07241234) started Apr 2026; proof-of-mechanism data guided for before end of 2026; registry primary completion Jan 2028",
+   "dosing": "Oral (regimen in patients not disclosed)",
+   "keyTrial": "Phase 1b NCT07241234, n=20 PKU patients, open Phase 1 safety/PK/Phe study, no comparator; healthy-volunteer Phase 1 (n=88) completed Dec 2025",
+   "efficacy": "No patient data. Preclinical Phe fell below 360 micromol/L at 300 mg/kg (management statement, not independently verified).",
+   "safety": "No safety issue disclosed from the 88-volunteer single and multiple ascending dose study; no patient safety data.",
+   "differentiation": "Only PAH-stabilizer approach in the class, with a potential to work across genotypes, but it is non-core to Agios and may be partnered or sold.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07241234"
+  },
+  {
+   "drug": "sepiapterin",
+   "brand": "Sephience",
+   "company": "PTC Therapeutics",
+   "ticker": "PTCT",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "BH4 precursor that raises intracellular BH4 and also acts as a PAH pharmacological chaperone",
+   "modality": "Small molecule (oral powder)",
+   "status": "Approved",
+   "statusDetail": "FDA approved July 2025 (label updated Apr 2026 to age 1 month and older); EU approved June 2025, Japan Dec 2025, Brazil Feb 2026",
+   "dosing": "Oral powder once daily with food; 60 mg/kg/day for age 2 and older",
+   "keyTrial": "APHENITY Phase 3 (NCT05099640): Part 1 open-label n=157; Part 2 double-blind n=98 randomized (49 per arm) vs placebo, 6 weeks, age 2 and older",
+   "efficacy": "Part 2 mean Phe fell 62.8% vs +1.4% on placebo (adjusted difference -64.2 percentage points, 95% CI -74.1 to -54.4; Phe about 236 vs 638 micromol/L at Weeks 5-6). In AMPLIPHY, Phe fell 180.4 micromol/L more than sapropterin; in the APHENITY extension (n=102) dietary Phe tolerance rose from 27.6 to 62.5 mg/kg/day at Week 26.",
+   "safety": "Part 2 adverse reactions: diarrhea 7%, headache 7%, abdominal pain 5%, hypophenylalaninemia 4% (2 of 37 children), feces discoloration 4%. Label warns of bleeding (hematomas, heavy menstrual bleeding) and levodopa interaction; extension discontinuations for treatment-related events 1.8%, no boxed warning.",
+   "differentiation": "Largest controlled Phe reduction of any oral PKU drug, effective in some sapropterin non-responders, and now the class sales leader.",
+   "annualSalesUSDm": 728,
+   "salesYear": "Q3 2026 annualised ($181.9M x4); FY2025 $112M since launch",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32ac719c-49f0-4105-9c46-18c19583a5c2"
+  },
+  {
+   "drug": "sapropterin",
+   "brand": "Kuvan",
+   "company": "BioMarin Pharmaceutical",
+   "ticker": "BMRN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Synthetic BH4 cofactor that boosts residual PAH activity",
+   "modality": "Small molecule (oral tablet or powder)",
+   "status": "Approved",
+   "statusDetail": "FDA approved 2007; generic sapropterin on the US market",
+   "dosing": "Oral once daily with a meal; 10 to 20 mg/kg/day, adjusted within 5 to 20 mg/kg/day",
+   "keyTrial": "Study 2 (double-blind, placebo-controlled): n=88 responders from Study 1 (n=489 screened), 6 weeks, KUVAN 10 mg/kg vs placebo",
+   "efficacy": "Only 20% of patients responded (Phe down 30% or more) at 10 mg/kg/day. In responders mean Phe fell 239 vs rose 6 micromol/L on placebo (-29% vs +3%; Week 6 Phe 607 vs 891 micromol/L).",
+   "safety": "Headache 15% (placebo 14%), rhinorrhea 11%, pharyngolaryngeal pain 10%, diarrhea 8%, vomiting 8%. Warnings: anaphylaxis, upper GI mucosal inflammation, hypophenylalaninemia in young children; no boxed warning.",
+   "differentiation": "Oldest and cheapest option with generics, but limited to BH4-responsive patients and shrinking.",
+   "annualSalesUSDm": 100,
+   "salesYear": "FY2025 (brand only, excludes generics)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af38711e-8873-4790-a92d-4d583e23fb89"
+  },
+  {
+   "drug": "pegvaliase",
+   "brand": "Palynziq",
+   "company": "BioMarin Pharmaceutical",
+   "ticker": "BMRN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PEGylated phenylalanine ammonia lyase (enzyme substitution) that breaks down Phe independently of PAH",
+   "modality": "Enzyme (pegylated protein, subcutaneous)",
+   "status": "Approved",
+   "statusDetail": "FDA approved 2018 for adults; adolescent (12 to 17) label expansion approved 27 Feb 2026; EU adolescent decision expected 2026",
+   "dosing": "Subcutaneous injection; weekly induction and titration over at least 5 weeks to a 20 mg once-daily maintenance dose (up to 60 mg)",
+   "keyTrial": "Adult Study 2 (n=261 aged 16 to 55, randomized to 20 or 40 mg); PEGASUS Phase 3 adolescent (n=55, 36 vs 19 diet only, 72 weeks, open-label)",
+   "efficacy": "Adults (baseline Phe 1,233 micromol/L): at 24 months 76% reached Phe 600 or below, 66% 360 or below and 50% 120 or below (n=86 evaluable of 118). Adolescents: Phe change -473 vs -19 micromol/L on diet only at Week 72 (difference -409, 95% CI -579 to -240).",
+   "safety": "Boxed warning for anaphylaxis (10% of adults, 29 of 285; 11% of adolescents), epinephrine and REMS required. Injection-site reactions 88%, arthralgia 74%, other hypersensitivity 54% during titration; adverse-event discontinuation 15% in adults and 5.6% in adolescents.",
+   "differentiation": "Strongest Phe lowering in patients with high baseline Phe, regardless of BH4 responsiveness, at the cost of injections and anaphylaxis risk.",
+   "annualSalesUSDm": 433,
+   "salesYear": "FY2025 (9M 2026: $336M, +9%)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6dba844a-db02-44f8-8593-ce497ed9406c"
+  },
+  {
+   "drug": "JNT-517 (repinatrabit)",
+   "brand": "",
+   "company": "Otsuka Pharmaceutical (acquired Jnana Therapeutics)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Inhibitor of the SLC6A19 amino acid transporter, increasing urinary loss of Phe and other neutral amino acids",
+   "modality": "Small molecule (oral tablet)",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 JNT517-301 (NCT06971731) recruiting since Oct 2025; primary completion Mar 2028 (registry estimate); long-term study NCT06628128 primary completion Nov 2027",
+   "dosing": "Oral twice daily, high and low dose set by age (75 mg or 150 mg BID in the adult Phase 1/2 work)",
+   "keyTrial": "Phase 3 NCT06971731: n=120 planned, age 4 and older, 6-week double-blind placebo-controlled Period 1 then 46 weeks open label; primary is Phe change at Weeks 2, 4 and 6",
+   "efficacy": "Phase 1/2 adults, 150 mg BID for 28 days (11 active, 7 placebo, baseline Phe 920 micromol/L): mean Phe down 60% (average of Days 14, 21, 28), 5 of 11 below 360 and 2 of 11 below 120 micromol/L. 75 mg BID gave a 44% reduction. A Phase 2 adolescent study is reported positive but numbers were not available.",
+   "safety": "No serious adverse events in the 150 mg cohort; other adverse event rates were not disclosed. Pharmacology causes loss of other neutral amino acids, which late-stage trials must monitor.",
+   "differentiation": "First oral drug that lowers Phe regardless of PAH genotype, which could cover patients who do not respond to BH4-type drugs and avoid Palynziq injections.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06971731"
+  },
+  {
+   "drug": "BMN 307",
+   "brand": "",
+   "company": "BioMarin Pharmaceutical",
+   "ticker": "BMRN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAV vector delivering a working PAH gene to the liver",
+   "modality": "Gene therapy (AAV, single IV infusion)",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1/2 (NCT04480567) active, not recruiting; registry primary completion Dec 2027; no company update in 2026 filings reviewed",
+   "dosing": "Single intravenous infusion",
+   "keyTrial": "Phase 1/2 NCT04480567: open-label dose escalation in adults with PKU, three dose levels, planned n=100, primary is Phe change at Week 12",
+   "efficacy": "No results posted on the registry; no efficacy data retrieved.",
+   "safety": "No results posted; five-year safety follow-up ongoing.",
+   "differentiation": "One-time dosing could remove the need for chronic therapy, but the program has had no public update and BioMarin did not mention it in its 2026 releases.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04480567"
+  },
+  {
+   "drug": "NGGT002",
+   "brand": "",
+   "company": "NGGT (Suzhou) Biotechnology",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "rAAV8 vector carrying the human PAH gene",
+   "modality": "Gene therapy (AAV8, single IV infusion)",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1/2 (NCT06687733) recruiting in China; primary completion Aug 2027; a second US-linked study (NCT06332807, PHEdom) runs to Dec 2030",
+   "dosing": "Single intravenous infusion",
+   "keyTrial": "Phase 1/2 NCT06687733: open-label, three dose cohorts, planned n=18 adults, safety and Phe change at Weeks 12, 28, 52",
+   "efficacy": "No interim data posted.",
+   "safety": "No data posted.",
+   "differentiation": "A China-based gene therapy that is among the few still active after the AAV PKU setbacks.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06687733"
+  },
+  {
+   "drug": "SAR444836",
+   "brand": "",
+   "company": "Sanofi",
+   "ticker": "SNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAV vector delivering a human PAH gene",
+   "modality": "Gene therapy (AAV, single IV infusion)",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1/2 (NCT05972629) active, not recruiting; registry primary completion Apr 2030",
+   "dosing": "Single intravenous infusion",
+   "keyTrial": "Phase 1/2 NCT05972629: open-label dose escalation then expansion in adults with uncontrolled classical PKU, n=32",
+   "efficacy": "No results posted; Sanofi links a plain-language summary that was not reviewed.",
+   "safety": "Primary endpoint is adverse events through Week 260; no results posted.",
+   "differentiation": "Big-pharma backed gene therapy, but readouts are years away.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05972629"
+  },
+  {
+   "drug": "HMI-102",
+   "brand": "",
+   "company": "Homology Medicines",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAVHSC15 vector carrying the human PAH gene",
+   "modality": "Gene therapy (AAV, single IV infusion)",
+   "status": "Discontinued",
+   "statusDetail": "Development stopped (unverified, from memory); only a long-term follow-up study (NCT04348708) remains, ending 2026",
+   "dosing": "Single intravenous infusion",
+   "keyTrial": "pheNIX Phase 1/2 in adults with PKU (n=21 in long-term follow-up)",
+   "efficacy": "Phe reductions were inconsistent and mostly not durable (unverified, from memory).",
+   "safety": "No new data retrieved.",
+   "differentiation": "Read-across: first PKU gene therapy to stall, showing that durable Phe control with AAV is hard to achieve.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04348708"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Change in blood Phe vs control (percentage points, short-term)",
+   "unit": "percentage points",
+   "higherIsBetter": false,
+   "caveat": "Different populations, durations and controls: Sephience and Kuvan are 6-week placebo-adjusted values in responders; JNT-517 is a 28-day mean change from baseline in 11 adults (placebo adjustment not reported); Palynziq is a Week 72 open-label difference versus diet only in adolescents, derived from group means. AG-181 has no patient data.",
+   "values": [
+    {
+     "drug": "sepiapterin",
+     "value": -64.2,
+     "note": "APHENITY Part 2, adjusted difference vs placebo at Weeks 5-6 (label)"
+    },
+    {
+     "drug": "sapropterin",
+     "value": -32,
+     "note": "Study 2 in responders, -29% vs +3% at Week 6 (difference derived)"
+    },
+    {
+     "drug": "JNT-517 (repinatrabit)",
+     "value": -60,
+     "note": "Phase 1/2 150 mg BID, mean change from baseline avg of Days 14, 21, 28, not placebo-adjusted (company release)"
+    },
+    {
+     "drug": "pegvaliase",
+     "value": -44,
+     "note": "PEGASUS adolescents Week 72, -46% vs -2% on diet only (derived from -473 vs -19 micromol/L)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "AGIO",
+   "assetId": "ag-181-phenylketonuria",
+   "drug": "AG-181",
+   "verdict": "Too early to call",
+   "summary": "AG-181 has no patient efficacy data; the first look at Phe in PKU patients comes from a 20-patient Phase 1b guided for before end of 2026. Even if positive, it is years behind Sephience, Palynziq and JNT-517, and Agios says PKU is outside its core focus.",
+   "efficacyVs": "Nothing to compare: Sephience cut Phe 64 percentage points vs placebo and Palynziq took 66% of evaluable adults to 360 micromol/L or below, while AG-181 only has a preclinical claim of Phe under 360 at 300 mg/kg.",
+   "safetyVs": "No patient safety data; 88 healthy volunteers showed no disclosed issue, which is no worse than the oral peers (Sephience 7% diarrhea and headache) and avoids Palynziq's boxed anaphylaxis warning.",
+   "convenienceVs": "If dosed orally it would match Sephience (daily powder) and Kuvan and beat Palynziq's injections, but the regimen and responder genotypes are unknown.",
+   "timingAndCommercial": "Registry primary completion is Jan 2028 and no Phase 2 or 3 is planned; the earliest launch would be in the 2030s, against a market where Sephience already sells about $730M annualised and JNT-517 completes Phase 3 in 2028. Agios has cut over 100 R&D roles and signalled a partner or sale.",
+   "whatWouldChangeView": "Proof-of-mechanism data showing a Phe fall of 30% or more in non-BH4-responders, a clean safety profile, and a partner willing to fund Phase 2 would move this to Differentiated; a flat Phe signal would make the asset non-viable."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-31",
+   "dateLabel": "2026 (company guidance)",
+   "company": "BioMarin",
+   "drug": "Palynziq (pegvaliase)",
+   "event": "EU decision on adolescent (12 to 17) label expansion expected",
+   "whyItMatters": "Extends the only non-BH4-dependent therapy into a younger EU population, raising the bar for any new oral entrant."
+  },
+  {
+   "date": "2027-02-19",
+   "dateLabel": "Feb 2027 (estimated, based on prior-year timing)",
+   "company": "PTC Therapeutics",
+   "drug": "Sephience (sepiapterin)",
+   "event": "FY2026 results and 2027 guidance, showing patient count against 2,000+ at Sep 2026",
+   "whyItMatters": "Sets the revenue ceiling and uptake pace for oral PKU drugs and any partner valuation for AG-181."
+  },
+  {
+   "date": "2027-06-01",
+   "dateLabel": "Jun 2027 (registry estimate)",
+   "company": "Chongqing Peg-Bio",
+   "drug": "PL54",
+   "event": "Phase 1 primary completion in adults with PKU (NCT07672756)",
+   "whyItMatters": "New early-stage entrant, shows crowding of non-oral enzyme and other mechanisms."
+  },
+  {
+   "date": "2027-08-11",
+   "dateLabel": "Aug 2027 (registry estimate)",
+   "company": "NGGT",
+   "drug": "NGGT002",
+   "event": "Phase 1/2 primary completion with Phe change at Week 52",
+   "whyItMatters": "First look at whether an AAV PKU gene therapy gives durable Phe control after the HMI-102 setback."
+  },
+  {
+   "date": "2027-11-01",
+   "dateLabel": "Nov 2027 (registry estimate)",
+   "company": "Otsuka",
+   "drug": "JNT-517 (repinatrabit)",
+   "event": "Primary completion of the long-term safety study (NCT06628128, n=240)",
+   "whyItMatters": "Provides the 1-year safety record needed for filing; amino acid loss would be the key watch item."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "Dec 2027 (registry estimate)",
+   "company": "BioMarin",
+   "drug": "BMN 307",
+   "event": "Phase 1/2 primary completion (NCT04480567); program status otherwise unreported",
+   "whyItMatters": "Would show whether a large-company AAV approach reaches durable Phe control or is dropped."
+  },
+  {
+   "date": "2028-03-01",
+   "dateLabel": "Mar 2028 (registry estimate)",
+   "company": "Otsuka",
+   "drug": "JNT-517 (repinatrabit)",
+   "event": "Phase 3 JNT517-301 primary completion; the 6-week placebo-controlled Phe result likely reads out earlier (unverified)",
+   "whyItMatters": "First pivotal data for an oral genotype-independent drug, which sets the efficacy bar AG-181 would need to meet and could lead to a US filing in 2028."
+  },
+  {
+   "date": "2028-05-31",
+   "dateLabel": "By May 2028 (analyst estimate)",
+   "company": "Otsuka",
+   "drug": "JNT-517 (repinatrabit)",
+   "event": "Possible NDA submission after Phase 3 completes",
+   "whyItMatters": "A 2029 launch would put a third oral drug against Sephience and generic sapropterin."
+  }
+ ],
+ "sources": [
+  {
+   "name": "DailyMed: Sephience (sepiapterin) label, revised 4/2026",
+   "date": "2026.04.24",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32ac719c-49f0-4105-9c46-18c19583a5c2"
+  },
+  {
+   "name": "DailyMed: Palynziq (pegvaliase-pqpz) label, revised 2/2026",
+   "date": "2026.03.02",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6dba844a-db02-44f8-8593-ce497ed9406c"
+  },
+  {
+   "name": "DailyMed: Kuvan (sapropterin) label",
+   "date": "2026.11.19",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af38711e-8873-4790-a92d-4d583e23fb89"
+  },
+  {
+   "name": "BioMarin press release: FDA approves Palynziq for adolescents (PEGASUS data)",
+   "date": "2026.02.27",
+   "url": "https://www.stocktitan.net/news/BMRN/u-s-food-and-drug-administration-approves-bio-marin-s-palynziq-5n54a1o6i7mm.html"
+  },
+  {
+   "name": "BioMarin Q3 2026 results (Palynziq and Kuvan revenue)",
+   "date": "2026.11.02",
+   "url": "https://www.stocktitan.net/news/BMRN/bio-marin-reports-third-quarter-2026-financial-and-operating-8hq96jjpgg7x.html"
+  },
+  {
+   "name": "BioMarin Q1 2026 results (Palynziq adolescent launch commentary)",
+   "date": "2026.05.04",
+   "url": "https://www.stocktitan.net/news/BMRN/bio-marin-reports-first-quarter-2026-financial-and-operating-trksso7nppdy.html"
+  },
+  {
+   "name": "BioMarin Q4 and FY2025 results (Palynziq $433M, Kuvan $100M)",
+   "date": "2026.02.23",
+   "url": "https://www.stocktitan.net/news/BMRN/bio-marin-reports-fourth-quarter-and-full-year-2025-financial-and-wluj27jz7hvn.html"
+  },
+  {
+   "name": "PTC Therapeutics Q3 2026 results (Sephience $181.9M, over 2,000 patients)",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-third-quarter-2kmv00k4wcju.html"
+  },
+  {
+   "name": "PTC Therapeutics Q4 and FY2025 results (Sephience launch, Japan and Brazil approvals)",
+   "date": "2026.02.19",
+   "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-fourth-7ifksc2ll7hc.html"
+  },
+  {
+   "name": "PTC Therapeutics: new Sephience data at SSIEM 2026 (AMPLIPHY switch, 58,000 patients)",
+   "date": "2026.08.24",
+   "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-announces-new-sephience-tm-sepiapterin-data-n2rfu43f2zwa.html"
+  },
+  {
+   "name": "PubMed: APHENITY Extension interim dietary Phe tolerance, Genetics in Medicine",
+   "date": "2026.01.12",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41537382/"
+  },
+  {
+   "name": "PubMed: Sepiapterin from sapropterin to next-generation therapy, Mol Genet Metab (AMPLIPHY 180.4 micromol/L)",
+   "date": "2026.05.10",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42119485/"
+  },
+  {
+   "name": "ClinicalTrials.gov: JNT-517 Phase 3 (NCT06971731)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06971731"
+  },
+  {
+   "name": "ClinicalTrials.gov: PKU studies in progress (class search)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Phenylketonuria&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION&pageSize=40"
+  },
+  {
+   "name": "Jnana Therapeutics: JNT-517 Phase 1/2 data release",
+   "date": "2024.12.01",
+   "url": "https://www.biospace.com/press-releases/jnana-therapeutics-presents-new-positive-data-from-phase-1-2-study-of-jnt-517-in-individuals-with-phenylketonuria-results-support-planned-pivotal-study-in-early-2025"
+  },
+  {
+   "name": "ClinicalTrials.gov: AG-181 Phase 1b (NCT07241234)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07241234"
+  },
+  {
+   "name": "ClinicalTrials.gov: BMN 307 (NCT04480567)",
+   "date": "2024.12.12",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04480567"
+  },
+  {
+   "name": "ClinicalTrials.gov: SAR444836 (NCT05972629)",
+   "date": "2026.11.23",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05972629"
+  },
+  {
+   "name": "ClinicalTrials.gov: NGGT002 (NCT06687733)",
+   "date": "2026.08.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06687733"
+  },
+  {
+   "name": "Agios news feed (Q2 and Q3 2026 results, AG-181 Phase 1b start)",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/AGIO/"
+  }
+ ],
+ "researchNotes": "Tracked-drug figures for AG-181 were taken as given; the Agios Q3 2026 release (5 Nov) did not mention AG-181 or PKU, so the end-2026 data guidance could not be re-confirmed and the registry primary completion (Jan 2028) is much later. Unverified: US and EU PKU prevalence; the Sephience EU approval date (June 2025, from Wikipedia, not a primary source); BMN 307 current status (registry last updated Dec 2024, no company mention); HMI-102 discontinuation and outcome (from memory); JNT-517 Phase 3 doses (75 and 150 mg BID, from a search snippet of the Otsuka trial page) and the timing of its 6-week readout. JNT-517 Phase 2 adolescent data (BioWorld, March 2026, paywalled) were not retrievable; sources conflict on whether that study was open-label or blinded. Sephience Part 1 responder rate is 66% in the label but 73% (114 of 156) in a plain-language summary; the label figure was used. Palynziq adolescent n is 36 vs 19 in the efficacy table but 55 in the safety text (55 total randomized). Palynziq adult responder rates (76%, 66%, 50%) are for patients still on treatment at 24 months, so they overstate intent-to-treat success; the label's Phe-change tables for the original adult trials were not retrieved. The metric 1 values are not comparable across drugs (different populations, durations and controls). No second metric is shown because adverse-event discontinuation could be compared for only Palynziq and Sephience (Kuvan label gave no rate). Kuvan sales exclude US generic sapropterin sales, which were not found. Early-stage entrants left out: GenSci144 (Changchun GeneScience, Phase 1), PL54 (Chongqing Peg-Bio, Phase 1, listed only as a catalyst), Phelimin (MipSalus), GS1168 (Gritgen) and SAR444836 only listed for completeness.",
+ "standardOfCareShort_note_unused": "",
+ "_verified": false
+}

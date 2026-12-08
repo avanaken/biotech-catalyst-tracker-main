@@ -1,0 +1,681 @@
+{
+ "ticker": "TGTX",
+ "name": "TG Therapeutics Inc.",
+ "exchange": "NASDAQ",
+ "hq": "Morrisville, North Carolina",
+ "website": "https://www.tgtherapeutics.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found: the EDGAR 8-K list runs to 2026-11-09 with only earnings, annual meeting, financing and Regulation FD items, and the Stock Titan and Finviz press-release feeds through 2026-11-25 show none. Yahoo/Stocktwits articles dated 2026-08-21 and 2026-10-30 (opened) describe buyout talk as unconfirmed rumor; the article names no suitor and the company has not commented.",
+ "profile": "profitable_commercial",
+ "oneLiner": "TG Therapeutics sells Briumvi (ublituximab-xiiy), an anti-CD20 antibody for relapsing multiple sclerosis (MS), in the US, and is developing a subcutaneous version, an allogeneic CD19 CAR T-cell therapy (azer-cel) for progressive MS, and myasthenia gravis and schizophrenia studies.",
+ "whyOnList": "TGTX does not screen cheap: our risk-adjusted value of about $50 per share sits about 26% below the $68.37 price and near the $69.43 mean analyst target. It stays on the list for the catalyst case: subcutaneous Briumvi Phase 3 topline around year-end 2026 or early 2027, preliminary 2026 results and 2027 guidance in January, and the FDA decision on single-dose initiation on 10 Jul 2027.",
+ "therapeuticAreas": [
+  "Multiple sclerosis",
+  "Neuroimmunology",
+  "Cell therapy"
+ ],
+ "market": {
+  "price": 68.37,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 10334,
+  "sharesBasicM": 151.148,
+  "sharesDilutedM": 154.5,
+  "sharesNote": "Basic = 151,147,827 shares on the 10-Q cover as of 2026-11-04 (151,159,605 at 2026-09-30). It includes about 11.05M unvested restricted shares; the 140.1M on stockanalysis.com and the 140.8M Q3 weighted-average basic count exclude them. Diluted adds about 3.3M for 4,024,156 options by the treasury method at $68.37, assuming a $12 average strike (the weighted-average exercise price is not disclosed in the 10-Q pages opened; unverified). Not counted: 1,972,380 stock tracking units (liability-classified and remeasured at fair value, so cash-settled treatment is inferred) and warrants (Hercules exercised its remaining warrants in September 2026; none outstanding). No convertible notes; term loan only. Cash is the company-reported $556.7M at 2026-09-30 (cash, equivalents and investment securities excluding equity investments; balance-sheet cash $429.4M plus short-term $75.3M plus long-term $56.0M investments is $560.7M, the $4.0M gap being equity investments). No financing since quarter end; cover shares are 151.148M versus 151.160M at quarter end, so no meaningful October buyback. $200M of the $300M buyback authorization remains used up to $300M cumulative per the Q3 release, so the company has no remaining capacity stated in the pages opened.",
+  "cashUSDm": 556.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 750,
+  "debtNote": "Term loan of $750M principal from Blue Owl Capital, drawn 2026-03-18 and due 2031-03-18 ($745.6M carrying value after $4.4M unamortized costs); it repaid the $250M 2029 loan. Interest is SOFR (1.00% floor) plus 4.75% on a leverage grid; Q3 2026 interest expense was $15.8M. Amortization is $37.5M a quarter from the quarter ending 2030-03-31 (deferrable if a leverage test is met); secured by substantially all assets; the company reported covenant compliance at 2026-09-30. Stockanalysis.com shows $754.4M because it adds lease liabilities. The facility allows a further $250M at mutual discretion (Blue Owl release, 2026-03-19).",
+  "quarterlyOpexUSDm": 132,
+  "runwayGuidance": "10-Q: cash, equivalents and investment securities are sufficient to fund operations and meet liquidity needs for more than twelve months, and the company does not currently expect to need additional capital. The company describes itself as cash-flow positive and plans to balance business investment with buybacks.",
+  "ltmRevenueUSDm": 897.8,
+  "consensusPriceTargetUSD": 69.43,
+  "analystRatingSummary": "5 Strong Buy, 1 Buy, 0 Hold, 1 Sell (7 analysts); mean target $69.43, median $75, range $21 to $86; stockanalysis.com, Nov 2026. Finviz shows a $66.67 average target and 9 Buy, 1 Hold, 1 Sell."
+ },
+ "otherAssetsUSDm": 287,
+ "otherAssetsNote": "About $283M for an 85% present-value haircut on the $333.4M deferred tax asset (the model taxes profit at a full 21%, so the shield is not otherwise counted; the 85% factor is our estimate of utilisation timing and is unverified) plus about $4M of equity investments (the gap between $560.7M of balance-sheet investments and the $556.7M cash figure).",
+ "thesis": {
+  "bull": [
+   "Briumvi keeps growing: US net sales were $232.6M in Q3 2026 (up 52% year over year) and management expects Q4 above $260M, a run rate above $1B; consensus total revenue is $999M for 2026 and $1.34B for 2027 (stockanalysis.com), and first-pass figures of about $2.2B in 2030 and $2.75B in 2032 (unverified) are reached or beaten.",
+   "Subcutaneous Briumvi passes the Phase 3 pharmacokinetic non-inferiority test around the turn of the year and launches in 2028 as a quarterly self-injected autoinjector, opening the roughly 35% of new anti-CD20 starts that are self-injected.",
+   "The single-dose 600 mg initiation regimen is approved by 10 Jul 2027 and speeds starts in late 2027 and 2028.",
+   "Newer US patents run to 2042 before adjustments and could hold off biosimilars well beyond the December 2034 regulatory exclusivity; the draft model put this at about $2B more value (about $14 per share) than our 2035 base case (sensitivity not re-run).",
+   "A strategic buyer pays a control premium for a profitable MS franchise; buyout talk exists but is unconfirmed rumor."
+  ],
+  "bear": [
+   "At $68.37 the price is about 36% above our model value of roughly $50 per share and in line with the $69.43 mean target, so results must beat consensus for the stock to rise.",
+   "Sequential US growth slowed to 2% in Q3 ($227.7M to $232.6M, after 17% in Q2), and Q4 guidance needs 12% to 14%; a miss would hit a stock that rose 108% in 52 weeks.",
+   "Gross-to-net pressure, competitors with subcutaneous dosing (ocrelizumab subcutaneous, ofatumumab) and Ocrevus biosimilars from about 2029 (our inference from 12-year exclusivity after the March 2017 approval) could cap price and share before Briumvi's own exclusivity ends.",
+   "Short interest is 20.3% of shares, and Briumvi is a single-product franchise whose earliest composition patent expires in 2029 before extension.",
+   "Azer-cel and the myasthenia gravis and schizophrenia programs are early and raise spending (2026 R&D plus SG&A guidance of $450M to $500M excluding stock compensation)."
+  ],
+  "keyDebate": "Can Briumvi reach roughly $2.5B or more of annual sales and hold it through the mid-2030s against subcutaneous and biosimilar anti-CD20 competition, or is the stock already paying for that outcome?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-01",
+   "windowEnd": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "certainty": "fixed",
+   "event": "CEO fireside chat at the Evercore Healthcare Conference (10:00 ET, live webcast)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Management reiterates Q4 US Briumvi sales above $260M and the subcutaneous topline timing, with no sign of gross-to-net or demand softening.",
+   "sourceUrl": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-to-participate-in-the-9th-annual-evercore-healthcare-9jlbljcpson2.html"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "Mid Jan 2027",
+   "certainty": "estimated",
+   "event": "Preliminary Q4 and full-year 2026 revenue and first 2027 guidance, likely at the J.P. Morgan Healthcare Conference (company issued preliminary results and guidance by 8-K on 2026-01-13 and 2025-01-14; the 2027 date is our inference)",
+   "assetId": "ublituximab-iv-relapsing-ms",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Q4 US Briumvi sales of $262M or more (guided above $260M), full-year 2026 total revenue at or above $1B, and 2027 revenue guidance at or above the $1.34B consensus.",
+   "sourceUrl": "https://finviz.com/quote.ashx?t=TGTX"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Year-end 2026 / early 2027",
+   "certainty": "guided",
+   "event": "Subcutaneous Briumvi Phase 3 topline (NCT07211633, 360 patients, primary endpoint AUC 0-24 weeks versus IV; primary completion estimated 2026-10-31)",
+   "assetId": "ublituximab-sc-relapsing-ms",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "At least one subcutaneous regimen meets non-inferior AUC 0-24 weeks versus IV (90% confidence interval within 0.80 to 1.25) with quarterly dosing, B-cell depletion maintained and no new safety signal.",
+   "sourceUrl": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-reports-third-quarter-2026-financial-results-and-jy1kmdswb7zz.html"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-02",
+   "dateLabel": "Late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results (date inferred from the 2026-02-26 8-K last year)",
+   "assetId": "ublituximab-iv-relapsing-ms",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Q4 US Briumvi sales of $265M or more and 2027 guidance confirmed or raised versus the January preliminary figures.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TGTX&type=8-K&dateb=&owner=include&count=20"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "estimated",
+   "event": "Primary completion of the subcutaneous injection-site and autoinjector versus syringe bioavailability Phase 2 (NCT07503873, 350 patients); the data support the bridging package for the BLA (release timing not guided)",
+   "assetId": "ublituximab-sc-relapsing-ms",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Autoinjector bioavailability comparable to syringe with acceptable injection-site reactions, supporting a 2027 BLA submission.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=ublituximab&pageSize=40&fields=NCTId,BriefTitle,Phase,OverallStatus,Condition,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results (date inferred from the 2026-05-06 8-K last year)",
+   "assetId": "ublituximab-iv-relapsing-ms",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "US Briumvi net sales above $275M, showing growth continues after the slower Q3 2026 sequential gain.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TGTX&type=8-K&dateb=&owner=include&count=20"
+  },
+  {
+   "date": "2027-07-10",
+   "windowEnd": "2027-07-10",
+   "dateLabel": "10 Jul 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on the sBLA for single-dose 600 mg Briumvi initiation (PDUFA target action date; accepted 2026-11-24)",
+   "assetId": "ublituximab-iv-relapsing-ms",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "Approval of a single 600 mg Day 1 infusion in place of 150 mg Day 1 plus 450 mg Day 15, with no new safety warnings.",
+   "sourceUrl": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-announces-fda-acceptance-of-supplemental-biologics-c8014guqgubk.html"
+  },
+  {
+   "date": "2027-08-03",
+   "windowEnd": "2027-08-10",
+   "dateLabel": "Early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results (date inferred from the 2026-08-03 8-K last year); first quarter after the single-dose decision",
+   "assetId": "ublituximab-iv-relapsing-ms",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "US Briumvi net sales above $310M with management confirming single-dose launch timing and stable gross-to-net.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TGTX&type=8-K&dateb=&owner=include&count=20"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 to Q3 2027",
+   "certainty": "estimated",
+   "event": "Subcutaneous Briumvi BLA submission (management: BLA prepared after Phase 3 topline, with a bridging study included, launch targeted for 2028; the window is our inference)",
+   "assetId": "ublituximab-sc-relapsing-ms",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "BLA submitted by Q3 2027 with the autoinjector and bridging data included, keeping a 2028 launch on track.",
+   "sourceUrl": "https://www.webull.com/news/15894292795158528"
+  },
+  {
+   "date": "2027-08-20",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 to Q3 2027",
+   "certainty": "guided",
+   "event": "Launch of simplified single-dose IV initiation if approved (management: approval and launch around mid-2027; usage builds in late 2027 and 2028; no pricing change)",
+   "assetId": "ublituximab-iv-relapsing-ms",
+   "type": "Launch",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Launch within weeks of the PDUFA date with rising new-patient starts reported on the Q3 call.",
+   "sourceUrl": "https://www.webull.com/news/15894292795158528"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "Q4 2027",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance of the subcutaneous Briumvi BLA (about 60 days after submission)",
+   "assetId": "ublituximab-sc-relapsing-ms",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 92,
+   "winLooksLike": "Acceptance with a goal date in mid-2028 or earlier.",
+   "sourceUrl": "https://www.webull.com/news/15894292795158528"
+  },
+  {
+   "date": "2027-11-08",
+   "windowEnd": "2027-11-15",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results (date inferred from the 2026-11-09 release)",
+   "assetId": "ublituximab-iv-relapsing-ms",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "US Briumvi net sales growing 30% or more year over year (above about $302M) with a visible single-dose tailwind.",
+   "sourceUrl": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-reports-third-quarter-2026-financial-results-and-jy1kmdswb7zz.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "estimated",
+   "event": "Updated azer-cel Phase 1 data in progressive MS (longer follow-up, more patients; congress timing is our inference; the company gave no date)",
+   "assetId": "azer-cel-progressive-ms",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Disability stable or improved in 80% or more of 40 or more patients at 6 months, no new high-grade toxicity, and a stated Phase 2 or registrational design.",
+   "sourceUrl": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-announces-phase-1-data-evaluating-azer-cel-in-85uff3zwdw3g.html"
+  },
+  {
+   "date": "2028-02-25",
+   "windowEnd": "2028-03-03",
+   "dateLabel": "Late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results with 2028 guidance",
+   "assetId": "ublituximab-iv-relapsing-ms",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "FY2027 revenue at or above the $1.34B consensus and 2028 guidance at or above about $1.59B (first-pass consensus, unverified).",
+   "sourceUrl": "https://stockanalysis.com/stocks/tgtx/forecast/"
+  },
+  {
+   "date": "2028-05-05",
+   "windowEnd": "2028-05-12",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results and subcutaneous Briumvi review status (company targets a 2028 launch; our estimate puts the FDA decision at about mid-2028, after the window)",
+   "assetId": "ublituximab-sc-relapsing-ms",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "US Briumvi sales above $400M per quarter and an on-schedule subcutaneous review.",
+   "sourceUrl": "https://www.webull.com/news/15894292795158528"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ublituximab-iv-relapsing-ms",
+   "drug": "ublituximab-xiiy",
+   "brand": "Briumvi",
+   "codes": "TG-1101; LFB-R603",
+   "indication": "Relapsing forms of multiple sclerosis (clinically isolated syndrome, relapsing-remitting, active secondary progressive) in adults, IV",
+   "modality": "antibody",
+   "target": "CD20",
+   "mechanism": "Glyco-engineered anti-CD20 monoclonal antibody that depletes B cells with enhanced antibody-dependent cellular cytotoxicity.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved in December 2022 and launched in January 2023; the sBLA for a single 600 mg initiation dose was accepted on 2026-11-24 with a PDUFA date of 2027-07-10.",
+   "designations": "None found for the MS indication; the 10-K says approved by several regulators outside the US without naming them (unverified list).",
+   "rights": "TG owns US rights outright and holds Canada and Mexico; LFB Group licensed worldwide rights excluding France and Belgium (milestones complete, about $31M paid; royalty rises from mid- to high-single-digit percent of net sales); Neuraxpharm commercialises outside the US, Canada and Mexico (excluding certain Asian countries) under a July 2023 agreement, paying tiered double-digit royalties up to 30%.",
+   "econType": "mixed",
+   "netMarginPct": 60,
+   "econNote": "US is about 90% of end-market sales at about 64% pre-tax margin (reported US gross margin 87% after LFB royalty, less SG&A about 19% and R&D about 4% of sales at maturity); ex-US is about 10% via Neuraxpharm at about 22% (royalty up to 30% less the LFB share, plus supply margin). 0.90 x 64 + 0.10 x 22 = 59.8, rounded to 60. LFB royalty expense was $25.1M in Q3 2026 (about 10% of $240.0M product revenue; the 10-Q describes the rate as mid- to high-single-digit, so the excess likely reflects royalties on partner income).",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "US run-rate is $930M (Q3 2026 $232.6M x 4); consensus total revenue is $999M for 2026 and $1.34B for 2027 (stockanalysis.com). First-pass consensus of $1.59B (2028), $2.22B (2030) and $2.75B (2032, including subcutaneous) is unverified. We set the IV line at $2.5B worldwide end-market (US about $2.25B, ex-US about $0.25B) and put the subcutaneous increment on its own line; TG books only part of ex-US end-market sales, so TG revenue consensus sits below end-market sales.",
+   "currentAnnualSalesUSDm": 960,
+   "launchYear": 2023,
+   "yearsToPeak": 8,
+   "loeYear": 2035,
+   "loeBasis": "12-year biologic exclusivity from the December 2022 approval runs to December 2034 (10-K); biosimilar approval is barred until then. The earliest composition-of-matter patent expires in 2029 before extension. A newer family of four issued US patents runs to 2042 before adjustments, extensions and terminal disclaimers; management says IP extends into the mid-2040s. We do not assume the 2042 patents block biosimilars (untested).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 482.5,
+   "posNextCatalystPct": 92,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Already approved. The single-dose sBLA rests on a met Phase 3 bioequivalence endpoint (ENHANCE, AUC 0-16 weeks ratio about 1.0, 90% confidence interval 0.80 to 1.25) with no Grade 3 or higher infusion reactions, so approval by 10 Jul 2027 is likely. The milestone figure is the remaining Neuraxpharm launch and commercial milestones per the 10-Q ('up to'); it is not in our rNPV, and only part is reachable at our ex-US sales.",
+   "keyTrial": "ULTIMATE I and II, Phase 3, n=549 and 545, randomized double-blind double-dummy, ublituximab (150 mg Day 1, 450 mg Day 15, then 450 mg every 24 weeks) versus teriflunomide 14 mg daily, 96 weeks. ENHANCE (NCT05877963), Phase 3b, n=800 planned in Parts A to C, Part B randomized double-blind placebo-controlled single 600 mg Day 1 versus 150 mg plus 450 mg initiation.",
+   "efficacy": "ULTIMATE I: annualized relapse rate 0.076 versus 0.188 for teriflunomide (59% lower, p<0.001); ULTIMATE II: 0.091 versus 0.178 (49% lower, p=0.002); gadolinium-enhancing lesions about 97% lower in both; pooled 12-week confirmed disability progression 5.2% versus 5.9% (hazard ratio 0.84, p=0.51, not significant). Seven-year extension (2026-10-21): annualized relapse rate 0.018 at Year 7; 11.7% of continuously treated patients had 24-week confirmed disability progression versus 17.4% in the teriflunomide-switch group (p=0.0148). ENHANCE met its primary endpoint: single-dose AUC ratio about 1.0 (90% confidence interval 0.80 to 1.25).",
+   "safety": "No boxed warning. Label warnings: infusion reactions (48% versus 12% for teriflunomide; 0.6% serious), infections (serious 5% versus 3%; three infection deaths, all on Briumvi), hepatitis B reactivation, progressive multifocal leukoencephalopathy (PML), low immunoglobulins, liver injury and fetal risk. Seven-year data show no rise in exposure-adjusted adverse event rates; ENHANCE infusion-reaction rates were lower than in ULTIMATE with no Grade 3 or higher events. No clinical holds found.",
+   "evidenceGaps": "No head-to-head randomized trial versus ocrelizumab or ofatumumab; the five-year comparison published 2026-10-12 is an unanchored matching-adjusted indirect comparison funded by Neuraxpharm (confirmed disability progression hazard ratio 0.56 versus ocrelizumab and 0.51 versus ofatumumab; the authors call it exploratory). Real-world persistence data are not public. ENHANCE full results are not yet presented.",
+   "nextCatalyst": "Preliminary Q4 and FY2026 results with 2027 guidance (about 2027-01-12, estimated); sBLA PDUFA 2027-07-10.",
+   "competition": "Ocrevus (ocrelizumab, Roche, IV and healthcare-provider-administered subcutaneous) is the larger anti-CD20 and Kesimpta (ofatumumab, Novartis) is the self-injected option, which Briumvi cannot yet serve (about 35% of new anti-CD20 starts, per management). Briumvi competes on a one-hour twice-yearly infusion; in the ENABLE real-world study 30% of patients had switched from a prior anti-CD20.",
+   "categoryName": "Relapsing multiple sclerosis: anti-CD20 antibodies",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Ocrevus and Ocrevus Zunovo (Roche), Kesimpta (Novartis), Briumvi (TG Therapeutics), rituximab biosimilars (off-label, various), Tysabri (Biogen), tolebrutinib (Sanofi, BTK inhibitor; status unverified), remibrutinib (Novartis, BTK inhibitor; status unverified), frexalimab (Sanofi, anti-CD40L; status unverified)",
+   "risks": [
+    "Gross-to-net erosion and payer contracting pressure",
+    "Ocrelizumab biosimilars from about 2029 and subcutaneous competitors",
+    "Single-asset concentration with a 2029 composition patent expiry before extension",
+    "Medicare 340B changes (management: about 5% of business)"
+   ],
+   "sources": [
+    {
+     "name": "TG Therapeutics Q3 2026 results press release (via Stock Titan)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-reports-third-quarter-2026-financial-results-and-jy1kmdswb7zz.html"
+    },
+    {
+     "name": "TG Therapeutics Q2 2026 results press release (via Stock Titan)",
+     "date": "2026.08.03",
+     "url": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-reports-second-quarter-2026-financial-results-and-pne1gifjzogs.html"
+    },
+    {
+     "name": "FDA acceptance of single-dose initiation sBLA press release (via Stock Titan)",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-announces-fda-acceptance-of-supplemental-biologics-c8014guqgubk.html"
+    },
+    {
+     "name": "ClinicalTrials.gov ENHANCE NCT05877963",
+     "date": "2026.11.24",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05877963"
+    },
+    {
+     "name": "TG Therapeutics 10-K FY2025 (patents, exclusivity, competition)",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1001316/000143774926006133/tgtx20251231_10k.htm"
+    },
+    {
+     "name": "TG Therapeutics 10-Q Q3 2026, license agreements note",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1001316/000162828026072257/R15.htm"
+    },
+    {
+     "name": "MSToronto2026 data highlights press release (seven-year extension, ENHANCE, ENABLE)",
+     "date": "2026.10.21",
+     "url": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-highlights-new-clinical-data-across-multiple-zm4pytktvsb6.html"
+    },
+    {
+     "name": "Five-year comparative analysis press release (matching-adjusted indirect comparison)",
+     "date": "2026.10.12",
+     "url": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-announces-publication-of-five-year-comparative-fpsclvszbgmo.html"
+    },
+    {
+     "name": "Q3 2026 call summary (Benzinga via Webull)",
+     "date": "2026.11.09",
+     "url": "https://www.webull.com/news/15894292795158528"
+    },
+    {
+     "name": "DailyMed Briumvi label",
+     "date": "2026.02.23",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a77cd8c-811b-407c-9140-d0c5c26435c2"
+    },
+    {
+     "name": "ULTIMATE I and II, N Engl J Med (PubMed 36001711)",
+     "date": "2022.08.25",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=36001711"
+    }
+   ]
+  },
+  {
+   "id": "ublituximab-sc-relapsing-ms",
+   "drug": "ublituximab (subcutaneous)",
+   "brand": "Briumvi SC (proposed)",
+   "codes": "NCT07211633; NCT07503873",
+   "indication": "Relapsing multiple sclerosis, subcutaneous autoinjector (line extension; incremental sales only)",
+   "modality": "antibody",
+   "target": "CD20",
+   "mechanism": "Same anti-CD20 antibody given as a self-administered subcutaneous injection about every three months.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (NCT07211633) completed enrollment on 2026-04-15 with primary completion estimated 2026-10-31; topline is guided to year-end 2026 or early 2027, management will prepare the BLA after topline and include a bridging study, and launch is targeted for 2028.",
+   "designations": "None found.",
+   "rights": "Wholly owned by TG in the US; same Neuraxpharm and LFB arrangements as IV elsewhere.",
+   "econType": "mixed",
+   "netMarginPct": 58,
+   "econNote": "IV-line economics (0.90 x 64 US + 0.10 x 22 ex-US = about 60) less about 2 points for autoinjector device cost and self-injection support = 58.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "Incremental, after cannibalisation of IV. Estimate: about 35% of new US anti-CD20 starts are self-injected (management); capturing about 9% to 10% of a self-injected anti-CD20 segment we size at roughly $5B (our estimate, unverified) gives about $450M. Management says subcutaneous can 'more than double' peak sales; we do not adopt that.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.6,
+   "yearsToPeak": 4,
+   "loeYear": 2035,
+   "loeBasis": "Same molecule, so reference product exclusivity to December 2034 applies; a subcutaneous formulation patent family is only in the PCT phase (10-K) and is not relied on.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 88,
+   "posApprovalPct": 78,
+   "posBaseRatePct": 55,
+   "posRationale": "Base is about 55% for Phase 3 to approval. Raised because the primary endpoint is pharmacokinetic non-inferiority of a validated molecule, Phase 1 bioavailability exceeded 60%, and subcutaneous ocrelizumab was approved on a pharmacokinetic design (from memory, not re-fetched). Held below 90% for dose-selection risk (two regimens), the autoinjector and manufacturing readiness, and the need for a bridging study in the package.",
+   "keyTrial": "NCT07211633, Phase 3, n=360, open-label randomized non-inferiority; subcutaneous regimens 1 and 2 versus the approved IV dose; primary endpoint AUC 0-24 weeks.",
+   "efficacy": "No Phase 3 data yet. Phase 1: mean bioavailability above 60% versus IV, supporting the quarterly regimen under test (press release 2026-06-03).",
+   "safety": "No subcutaneous safety data disclosed beyond Phase 1; injection-site reactions are the main unknown.",
+   "evidenceGaps": "No Phase 3 pharmacokinetic readout, no clinical efficacy bridge beyond secondary endpoints, no autoinjector human-factors results disclosed, and the Phase 2 injection-site and autoinjector study (NCT07503873, 350 patients, primary completion estimated 2027-03-31) is still running.",
+   "nextCatalyst": "Phase 3 topline, year-end 2026 to early 2027 (best estimate 2027-01-31).",
+   "competition": "Ocrevus Zunovo (Roche, healthcare-provider-administered subcutaneous) and Kesimpta (Novartis, self-injection) are already marketed. Briumvi SC would be the only quarterly self-injected anti-CD20 if approved (our reading of the marketed dosing; not re-verified).",
+   "categoryName": "Relapsing multiple sclerosis: subcutaneous and self-administered anti-CD20",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Kesimpta (Novartis), Ocrevus Zunovo (Roche), Briumvi SC (TG Therapeutics), Tysabri subcutaneous (Biogen), interferon and glatiramer injectables (various)",
+   "risks": [
+    "Pharmacokinetic non-inferiority missed or one regimen dropped",
+    "Autoinjector or manufacturing delays push launch to 2029",
+    "Cannibalisation of IV is higher than assumed"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07211633 record",
+     "date": "2026.10.23",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07211633"
+    },
+    {
+     "name": "ClinicalTrials.gov ublituximab studies list (includes NCT07503873)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ublituximab&pageSize=40&fields=NCTId,BriefTitle,Phase,OverallStatus,Condition,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName"
+    },
+    {
+     "name": "TG Therapeutics Q3 2026 results press release (via Stock Titan)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-reports-third-quarter-2026-financial-results-and-jy1kmdswb7zz.html"
+    },
+    {
+     "name": "Q3 2026 call summary (Benzinga via Webull)",
+     "date": "2026.11.09",
+     "url": "https://www.webull.com/news/15894292795158528"
+    },
+    {
+     "name": "Subcutaneous Phase 1 press release (via Stock Titan)",
+     "date": "2026.06.03",
+     "url": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-announces-positive-results-from-phase-1-trial-hlc7j2ubdzas.html"
+    },
+    {
+     "name": "TG Therapeutics 10-K FY2025",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1001316/000143774926006133/tgtx20251231_10k.htm"
+    }
+   ]
+  },
+  {
+   "id": "azer-cel-progressive-ms",
+   "drug": "azercabtagene zapreleucel (azer-cel)",
+   "brand": "",
+   "codes": "PBCAR0191; NCT06680037",
+   "indication": "Progressive multiple sclerosis (progression independent of relapse activity despite high-efficacy therapy)",
+   "modality": "cell therapy",
+   "target": "CD19",
+   "mechanism": "Allogeneic off-the-shelf CD19-directed CAR T-cell therapy that depletes B cells, given after bendamustine lymphodepletion.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 in B-cell mediated autoimmune disorders (NCT06680037, 100 patients estimated, started 2025-05-06, primary completion estimated 2026-12-01); first data in 26 progressive MS patients were presented 2026-10-23 (cutoff 2026-09-03).",
+   "designations": "None found.",
+   "rights": "TG holds exclusive worldwide autoimmune and non-oncology rights from Precision BioSciences; TG pays high-single to low-double-digit royalties and owes up to $286M of milestones, plus low-single-digit royalties and up to $13M of milestones to MaxCyte.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "Wholly owned cell therapy guide 35 to 50; about 47 before royalties minus about 12 (Precision about 10%, MaxCyte about 2%) = 35. Milestone payments of up to $286M (Precision) and $13M (MaxCyte) are not in the model and would lower value further.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Estimate: about 40,000 US patients with progression despite anti-CD20 therapy x about 10% penetration x about $200,000 net price = $800M; no approved analog exists, so this is speculative and unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044.5,
+   "loeBasis": "12 years of biologic exclusivity from an assumed approval in mid-2032.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 6,
+   "posRationale": "Base is 6% for neurology from Phase 1. Early safety is clean and early MRI is quiet, but there is no control group, median follow-up is 4.9 months, and no CAR-T has been approved in MS, so we do not adjust upward.",
+   "keyTrial": "NCT06680037, Phase 1, open-label dose escalation, n=26 reported (six dose levels, 30M to 500M cells), all with prior anti-CD20 therapy and median baseline EDSS 6.0, no control.",
+   "efficacy": "EDSS (Expanded Disability Status Scale) stable or improved at Day 90 in 89% (16 of 18 evaluable; the release subtitle says 16 of 19) and at Day 180 in 88% (7 of 8); three patients improved by 2.0 points or more at Day 90; no gadolinium-enhancing or new T2 lesions in 22 MRI-evaluable patients; peripheral B cells below 10 per microliter in 96% (25 of 26).",
+   "safety": "No dose-limiting toxicity, no Grade 3 or higher cytokine release syndrome, no Grade 2 or higher neurotoxicity (ICANS), no graft-versus-host disease and no Grade 3 or higher infections; median follow-up 4.9 months (range 0.1 to 15.0).",
+   "evidenceGaps": "No control arm, small and short follow-up, multiple dose levels, no registrational path or timing disclosed (none given on the Q3 call), and durability after B-cell reconstitution (seen from Day 42) is unknown.",
+   "nextCatalyst": "Longer-term follow-up data, H2 2027 (estimated); no Phase 2 timing given.",
+   "competition": "Ocrevus is the only approved therapy for primary progressive MS and offers modest benefit (our understanding; not re-verified); BTK inhibitors target non-relapsing progression. Autologous CD19 CAR-T programs from other companies are also entering MS.",
+   "categoryName": "Progressive multiple sclerosis: cell therapy and B-cell depletion",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Ocrevus (Roche, primary progressive), Mayzent (Novartis, secondary progressive), tolebrutinib (Sanofi; status unverified), autologous CD19 CAR-T programs (various; unverified)",
+   "risks": [
+    "Efficacy not confirmed without controls",
+    "Cell therapy cost and administration limit uptake",
+    "Late-stage cost of about $300M or more before any revenue"
+   ],
+   "sources": [
+    {
+     "name": "Azer-cel Phase 1 progressive MS press release (via Stock Titan)",
+     "date": "2026.10.23",
+     "url": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-announces-phase-1-data-evaluating-azer-cel-in-85uff3zwdw3g.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06680037 record",
+     "date": "2026.10.27",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06680037"
+    },
+    {
+     "name": "TG Therapeutics 10-Q Q3 2026, license agreements note",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1001316/000162828026072257/R15.htm"
+    }
+   ]
+  },
+  {
+   "id": "ublituximab-myasthenia-gravis",
+   "drug": "ublituximab",
+   "brand": "",
+   "codes": "",
+   "indication": "Generalized myasthenia gravis, IV maintenance after FcRn-inhibitor (efgartigimod) induction",
+   "modality": "antibody",
+   "target": "CD20",
+   "mechanism": "B-cell depletion to reduce pathogenic autoantibody production after rapid antibody removal by an FcRn inhibitor.",
+   "stage": "Phase 2",
+   "stageDetail": "A potentially registration-directed randomized Phase 2 (about 120 patients) was announced as started on 2026-06-09, alongside positive Phase 1 topline for subcutaneous Briumvi in myasthenia gravis; no ClinicalTrials.gov record was found for it.",
+   "designations": "None found.",
+   "rights": "Wholly owned by TG.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Specialty autoimmune drug using the existing commercial infrastructure: wholly owned 60 to 70 guide, less about 10% LFB royalty and extra neurology launch costs = 55.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Estimate: about 70,000 US generalized myasthenia gravis patients x about 10% on anti-CD20 maintenance x about $45,000 net annual price = about $315M (inputs unverified); no analyst estimate found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2035,
+   "loeBasis": "Same molecule, reference product exclusivity to December 2034; a new indication adds no new exclusivity.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 15,
+   "posRationale": "Base is about 15% for Phase 2 to approval across areas (autoimmune Phase 1 base 11%). Cut slightly because anti-CD20 efficacy in myasthenia gravis is unproven in a controlled trial (Phase 1 was 11 open-label patients), FcRn and complement drugs are entrenched and only about 8 years of exclusivity remain.",
+   "keyTrial": "Randomized Phase 2, about 120 patients: one efgartigimod induction cycle (four weekly infusions), then responders (MG-ADL improvement of 2 points or more) randomized 1:1 to IV Briumvi or placebo for 24 weeks; primary endpoint time to clinical worsening (MG-ADL increase of 2 points or more, or crisis requiring hospitalization); 72-week open-label extension.",
+   "efficacy": "No controlled data. Phase 1 of subcutaneous Briumvi (n=11, AChR-antibody-positive, mean MG-ADL 8.24 at baseline): 82% reached the MG-ADL minimal clinically important difference by Week 24, mean improvement 4.6 points, median time to response 30 days; open-label and small.",
+   "safety": "Company describes subcutaneous Briumvi as generally well tolerated in the Phase 1 with a profile consistent with IV Briumvi in MS; no numbers given. Same label warnings as MS apply.",
+   "evidenceGaps": "No controlled efficacy data, no readout timing, and the release itself flags that the study may not be accepted as registrational.",
+   "nextCatalyst": "Phase 2 readout timing not disclosed; no dated event in the window.",
+   "competition": "Vyvgart (argenx), Rystiggo (UCB), Imaavy (J&J) and complement inhibitors (Soliris and Ultomiris, AstraZeneca; Zilbrysq, UCB) are marketed (statuses from memory, not re-fetched). Rituximab is used off-label as a B-cell-depleting option.",
+   "categoryName": "Generalized myasthenia gravis: FcRn inhibitors and complement inhibitors",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Vyvgart (argenx), Rystiggo (UCB), Imaavy (nipocalimab, Johnson & Johnson), Soliris and Ultomiris (AstraZeneca), Zilbrysq (UCB), rituximab (off-label)",
+   "risks": [
+    "No controlled efficacy data",
+    "Crowded market with entrenched mechanisms",
+    "Short remaining exclusivity"
+   ],
+   "sources": [
+    {
+     "name": "Positive topline Phase 1 data in myasthenia gravis and Phase 2 start (via Stock Titan)",
+     "date": "2026.06.09",
+     "url": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-announces-positive-topline-phase-1-data-for-3buotpcotyu9.html"
+    },
+    {
+     "name": "TG Therapeutics Q3 2026 results press release (via Stock Titan)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-reports-third-quarter-2026-financial-results-and-jy1kmdswb7zz.html"
+    },
+    {
+     "name": "ClinicalTrials.gov ublituximab studies list (no myasthenia gravis record)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ublituximab&pageSize=40&fields=NCTId,BriefTitle,Phase,OverallStatus,Condition,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "TG Therapeutics 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, income statement, loan note, license note)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001316/000162828026072257/R2.htm"
+  },
+  {
+   "name": "TG Therapeutics 10-Q Q3 2026, term loan note",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001316/000162828026072257/R13.htm"
+  },
+  {
+   "name": "Q3 2026 financial results press release (via Stock Titan)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-reports-third-quarter-2026-financial-results-and-jy1kmdswb7zz.html"
+  },
+  {
+   "name": "Blue Owl $500M non-dilutive capital and buyback expansion press release (via Stock Titan)",
+   "date": "2026.03.19",
+   "url": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-secures-an-additional-500-million-in-non-dilutive-bgancnlm8g27.html"
+  },
+  {
+   "name": "TG Therapeutics 10-K FY2025",
+   "date": "2026.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001316/000143774926006133/tgtx20251231_10k.htm"
+  },
+  {
+   "name": "SEC EDGAR 8-K filing list",
+   "date": "2026.11.28",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TGTX&type=8-K&dateb=&owner=include&count=20"
+  },
+  {
+   "name": "Stockanalysis.com key statistics (TTM revenue, short interest)",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/tgtx/statistics/"
+  },
+  {
+   "name": "Stockanalysis.com analyst forecast",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/tgtx/forecast/"
+  },
+  {
+   "name": "Finviz quote page and headline list",
+   "date": "2026.11.28",
+   "url": "https://finviz.com/quote.ashx?t=TGTX"
+  },
+  {
+   "name": "Stock Titan TGTX press-release index",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/TGTX/"
+  },
+  {
+   "name": "Q3 2026 call summary (Benzinga via Webull)",
+   "date": "2026.11.09",
+   "url": "https://www.webull.com/news/15894292795158528"
+  },
+  {
+   "name": "Evercore healthcare conference notice (CEO fireside 2026-12-01, 10:00 ET)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/TGTX/tg-therapeutics-to-participate-in-the-9th-annual-evercore-healthcare-9jlbljcpson2.html"
+  },
+  {
+   "name": "TGTX stock hits 52-week high amid buyout speculation (Stocktwits via Yahoo)",
+   "date": "2026.10.30",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tgtx-stock-hits-fresh-52-180033544.html"
+  }
+ ],
+ "researchNotes": "VALUATION. The model read-out on the draft inputs was $48.80 per diluted share (equity $7.54B; IV Briumvi $6.98B, subcutaneous $0.49B, azer-cel and myasthenia gravis about -$0.03B combined). We raised the IV margin from 58 to 60 after finding reported US gross margin of 87% (the draft used 83%), which adds roughly $0.24B (about $1.55 per share), and trimmed other assets from $289M to $287M (arithmetic fix); we did not re-run the model, so the post-change figure of about $50 per share is a scaled estimate. That is about 26% below the $68.37 price, inside the 50% check. The draft's own sensitivities: loss of exclusivity in 2042 instead of 2035 lifts IV to about $9.3B (about $65 per share); $3.0B peak at a 60% margin gives about $8.8B for IV. The price therefore needs the 2042 patents to hold, sales above consensus or a takeover premium. We keep 2035 because 12-year biologic exclusivity is certain, the 2042 patents are untested and carry terminal-disclaimer and adjustment caveats in the 10-K, and the earliest composition patent runs out in 2029 before extension. yearsToPeak is 8 (not the 5 to 6 specialty norm) because the observed path (about $1.0B in 2026, $1.34B consensus in 2027) implies a slow S-curve from the 2023 launch; at 6 the model would peak before consensus.\n\nCHANGES BY THIS REVIEW. Efficacy: ULTIMATE results were quoted from memory as a pooled 0.08 versus 0.19; label and NEJM abstract give 0.076 versus 0.188 (ULTIMATE I) and 0.091 versus 0.178 (ULTIMATE II). Seven-year extension wording was garbled (88.3% progression-free versus 17.4% progression) and is corrected to 11.7% versus 17.4% with progression. Removed unsupported claims: '14 straight quarters of sales growth', 'treatment-naive about 40% of new starts', 'one-third of starts are switches', 'lower price' and 'BLA preparation is under way' (none appear in the Q2 or Q3 releases or call summary; the call said the BLA is prepared after topline). Added the missing facts that Q3 US sales grew only 2% sequentially ($227.7M to $232.6M) and that Q4 guidance implies 12% to 14%. Added the January preliminary-results event (8-K Item 7.01 on 2026-01-13 and 2025-01-14), the 2026-12-01 Evercore event and the NCT07503873 primary completion; fixed event dates that were window starts rather than midpoints. Debt: lender is Blue Owl Capital (SOFR plus 4.75%, amortization from 2030). MG: Phase 2 started in June 2026 (draft said Q3), about 120 patients, with Phase 1 n=11. Buyout article was opened: rumor only. Stock moved up about 6% on 2026-11-09 despite missing the whisper EPS (draft implied the stock fell). Value case said '108% over 52 months'; correct is 52 weeks. IV current sales changed from $930M (US only) to $960M (reported product revenue x 4).\n\nUNVERIFIED. (1) Consensus revenue for 2028 ($1.59B), 2030 ($2.22B) and 2032 ($2.75B) comes from the seed; stockanalysis.com shows only 2026 and 2027, and 2027 is a Pro-only summary card. (2) Option weighted-average strike ($12 assumed); diluted shares move by about 0.1M per $2 of strike. (3) Ex-US Briumvi end-market sales (the Q3 Neuraxpharm milestone implies at least about EUR 50M year to date) and the ex-US approval list. (4) Competitor statuses (tolebrutinib, remibrutinib, frexalimab, Imaavy, Ocrevus and Kesimpta sales) and Ocrevus biosimilar timing (about 2029 is our inference from 12-year exclusivity). (5) Earnings and J.P. Morgan dates are inferred from last year's filings. (6) Subcutaneous ocrelizumab approval design and the self-injected segment size ($5B) are not sourced. (7) The 85% present-value factor on the deferred tax asset, and the $4.0M equity investment figure (derived as a balance-sheet difference). (8) Whether the subcutaneous filing is a new BLA or a supplement, which sets the decision date.\n\nSOURCE CONFLICTS. Stockanalysis.com mean target $69.43 (7 analysts) versus Finviz $66.67 (11 analysts); we use stockanalysis.com and list its range. Azer-cel Day 90 denominator is 18 in the body and 19 in the subtitle of the same release; we use 18. Press-release cash $556.7M versus stockanalysis.com $504.7M (excludes long-term investments); we use the company figure. Shares: 10-Q cover 151.15M versus stockanalysis.com 140.1M (excludes unvested restricted stock); we use the 10-Q. Quarterly operating expenses of $132.0M are R&D $51.3M plus SG&A $80.7M; total costs and expenses including $42.1M of cost of revenue are $174.0M. The 10-Q describes the LFB royalty as mid- to high-single-digit while $25.1M is about 10% of product revenue; likely partner-income royalties are included.\n\nLEFT OUT. Schizophrenia (open-label Phase 2, about 60 patients, primary endpoint 20% PANSS reduction at Week 12, started 2026-07-06; no timing or sizing), pediatric Phase 2/3 (NCT07220252, primary completion 2030), investigator-led programs (necrotizing myopathy, Down syndrome regression disorder, ocrelizumab wearing-off), legacy oncology assets (umbralisib withdrawn; cosibelimab sold). The subcutaneous FDA decision is likely about mid-2028, just outside the catalyst window. Neuraxpharm milestones of up to $482.5M are listed on the IV line but are not in our rNPV.\n\nGAP. Our value of about $50 per share versus $68.37 could not be closed on the evidence. A control premium and the 2042 patent family are the most credible bridges; neither is counted. Per the draft notes the first-pass seed value was $61.57 on a 2038 loss of exclusivity (seed not seen by this review).",
+ "valueCase": {
+  "whyCheap": "It does not screen cheap on closer look. The stock is up about 108% over 52 weeks to a 52-week high of $71.24 (low $26.76) as Briumvi sales beat and 2026 guidance was raised four times, and the price now sits near the $69.43 mean analyst target. The earlier discount reflected gross-to-net, competition and subcutaneous-formulation fears, which positive Q2 and Q3 results and the single-dose filing eased.",
+  "marketFears": [
+   "Gross-to-net pricing erosion and 340B and Medicare changes",
+   "Ocrelizumab subcutaneous and ofatumumab pulling new starts toward self-injection",
+   "Ocrelizumab biosimilars from about 2029 pressuring anti-CD20 pricing",
+   "A Q4 miss: Q3 sequential US growth was only 2%, guidance implies 12% to 14%, and short interest is about 20%"
+  ],
+  "closesGap": [
+   {
+    "event": "J.P. Morgan conference: preliminary Q4 and FY2026 revenue and 2027 guidance (estimated)",
+    "date": "2027-01-12"
+   },
+   {
+    "event": "Subcutaneous Briumvi Phase 3 topline",
+    "date": "2027-01-31"
+   },
+   {
+    "event": "Q4 and FY2026 results",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "FDA decision on single-dose initiation (PDUFA)",
+    "date": "2027-07-10"
+   },
+   {
+    "event": "Q2 2027 results (first print after single-dose decision)",
+    "date": "2027-08-03"
+   },
+   {
+    "event": "Subcutaneous BLA submission",
+    "date": "2027-08-15"
+   },
+   {
+    "event": "Q4 and FY2027 results with 2028 guidance",
+    "date": "2028-02-25"
+   }
+  ],
+  "trapRisks": [
+   "Value on paper depends on December 2034 exclusivity holding; biosimilar entry could come earlier if patents fail, or later if the 2042 patents hold (upside)",
+   "Sales plateau below $2.5B if gross-to-net or competition worsens",
+   "Cash spent on azer-cel, myasthenia gravis and schizophrenia programs (about $300M for azer-cel alone, plus up to $286M of Precision milestones) rather than buybacks, or a take-under bid",
+   "Buybacks at an average of $49 in Q3 are far below the $68 price, so further repurchases add less per dollar; the $300M authorization is fully used"
+  ],
+  "financing": "Not a financing story. Q3 operating income was $85.9M and the company says it does not expect to need capital, so cash runway in quarters is not a constraint. Cash is $556.7M against a $750M Blue Owl term loan due 2031 (net debt about $193M; interest about $16M a quarter; amortization starts 2030); a further $250M of debt is available at mutual discretion. $300M of buybacks have retired about 8.9M shares. The only dilution is about 4.0M options plus restricted stock already counted.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "Our inputs give an equity value of about $7.8B (about $50 per share), 26% below the $10.33B market cap, because exclusivity ends in December 2034 and consensus sales already sit near our peak. The price is only justified if the 2042 patents hold, sales beat consensus or a buyer pays a premium."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Briumvi (ublituximab-xiiy) for relapsing multiple sclerosis",
+  "reason": "Briumvi is an approved anti-CD20 for relapsing MS with about $960M of current sales, a $2.5B peak estimate, exclusivity to 2035 and roughly 60% pre-tax profit kept by the company after the LFB royalty, so it is not short-lived or unproven. It misses Franchise because it is neither first nor best in a crowded class (Ocrevus is larger and Kesimpta owns self-injection) and has no real second leg: subcutaneous Briumvi is a Phase 3 line extension worth about $450M peak, azer-cel is Phase 1 and myasthenia gravis is Phase 2.",
+  "exclusivityThrough": "2035",
+  "threats": [
+   "Subcutaneous and self-injected anti-CD20 competitors (Ocrevus Zunovo, Kesimpta) hold about 35% of new anti-CD20 starts that Briumvi cannot yet serve, and Ocrevus biosimilars could arrive from about 2029, before Briumvi's own exclusivity ends",
+   "Single-product concentration: US sales growth slowed to 2% sequentially in Q3 and gross-to-net pressure could cap price and share, with $750M of debt adding financial leverage",
+   "The pipeline is not yet a second leg: subcutaneous Briumvi carries dose-selection risk (78% approval probability), and azer-cel (Phase 1, 6% probability) and myasthenia gravis (Phase 2, 12%) lack controlled proof"
+  ],
+  "checked": true
+ }
+}

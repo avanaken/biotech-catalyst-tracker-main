@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biotech Catalyst Tracker</title>
+<script>
+// Shown inside the terminal, the page is opened with ?theme=dark or ?theme=light so it matches the terminal's theme instead of the system setting.
+(function () {
+  // Opened as /research/sectors/biotech, without the closing slash, the page's relative files would resolve one folder up: go to the folder's own address.
+  if (/\/research\/sectors\/biotech$/.test(location.pathname)) { location.replace(location.pathname + '/' + location.search + location.hash); return; }
+  var m = /[?&]theme=(dark|light)(?:&|$)/.exec(location.search);
+  if (m) document.documentElement.setAttribute('data-theme', m[1]);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#/companies">Biotech catalyst tracker</a>
+    <nav class="tabs" aria-label="Sections">
+      <a class="tab" data-tab="companies" href="#/companies">Companies</a>
+      <a class="tab" data-tab="categories" href="#/categories">Therapeutic categories</a>
+      <a class="tab" data-tab="value" href="#/value">Value screen</a>
+      <a class="tab" data-tab="watch" href="#/watch">Best-in-class watch</a>
+      <a class="tab" data-tab="mechanisms" href="#/mechanisms">New mechanisms</a>
+      <a class="tab" data-tab="changes" href="#/changes">Daily changes</a>
+      <a class="tab" data-tab="weekly" href="#/weekly">Weekly changes</a>
+      <a class="tab" data-tab="judgment" href="#/judgment">Agent view</a>
+      <a class="tab" data-tab="method" href="#/method">Method</a>
+    </nav>
+    <div class="top-meta" id="top-meta"></div>
+  </div>
+</header>
+<main id="view" class="view" tabindex="-1"></main>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+
+<script src="https://cdn.jsdelivr.net/npm/highcharts@11.4.8/highcharts.js" integrity="sha384-XxsZMNol0nU0LnC2cYsyhRNbfyK7CPmF7WrlFvZDdlCKn9hzVkXsHxCHVaKwkl76" crossorigin="anonymous"></script>
+<script src="js/rnpv.js"></script>
+<script src="data/meta.js"></script>
+<script src="data/companies.js"></script>
+<script src="data/categories.js"></script>
+<script src="data/value.js"></script>
+<script src="data/changes.js"></script>
+<script src="data/judgment.js"></script>
+<script src="data/mechanisms.js"></script>
+<script src="data/registry.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

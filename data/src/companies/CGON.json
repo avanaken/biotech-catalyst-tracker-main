@@ -1,0 +1,628 @@
+{
+ "ticker": "CGON",
+ "name": "CG Oncology, Inc.",
+ "exchange": "NASDAQ",
+ "hq": "Dallas, Texas",
+ "website": "https://cgoncology.com",
+ "status": "independent",
+ "statusNote": "No deal found. The EDGAR filing index through 18 Nov 2026 shows only Forms 4 and 144, Schedule 13G/A amendments, the Q3 10-Q, two 8-Ks (results; PIVOT-006) and an Aug 2026 at-the-market prospectus supplement. No merger, tender-offer or Schedule 13D filing appears, and finviz and stocktitan headlines through 25 Nov 2026 show none.",
+ "profile": "clinical_stage",
+ "oneLiner": "CG Oncology is a single-asset, late-stage company developing cretostimogene grenadenorepvec, an intravesical oncolytic adenovirus, for non-muscle invasive bladder cancer (NMIBC).",
+ "whyOnList": "Cretostimogene has two positive registrational datasets: BOND-003 in Bacillus Calmette-Guerin (BCG)-unresponsive disease (75.5% complete response) and PIVOT-006 in intermediate-risk disease (hazard ratio 0.32, 16 Nov 2026), with full PIVOT-006 data due 2 Dec 2026. The company guides completion of its first Biologics License Application (BLA) before the end of March 2027 and a second BLA in Q2 2027, which puts a first FDA decision and launch around late 2027 to early 2028. No PDUFA date exists yet, so BLA completion, filing acceptance and review classification are the events that move the stock.",
+ "therapeuticAreas": [
+  "Uro-oncology",
+  "Bladder cancer"
+ ],
+ "market": {
+  "price": 84.71,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 7566,
+  "sharesBasicM": 89.319,
+  "sharesDilutedM": 94.46,
+  "sharesNote": "Basic: 89,318,916 common shares outstanding at 4 Nov 2026 (Q3 2026 10-Q cover). Diluted adds 7,135,032 options at a $26.09 weighted average exercise price by the treasury method at $84.71 (4.94M net shares) and 201,837 performance stock units. The 10-Q shows no pre-funded warrants, warrants or convertible notes (the SafeGuard convertible note converted in July 2025). The last equity raise was 6,941,407 at-the-market shares at $57.56 in Q1 2026 ($391.4M net), already in cash and the share count. About $500M of at-the-market capacity remains under the Jefferies agreement (prospectus supplement 6 Aug 2026); no filing shows sales after 4 Nov 2026, but this is unverified.",
+  "cashUSDm": 984.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 3,
+  "debtNote": "Only the $3.0M unsecured Biovire Note (subsidiary), due 28 Feb 2028. No convertible notes, term loans or royalty financing. Operating lease liabilities of $6.2M are excluded (stockanalysis.com shows $9.24M total debt because it includes them).",
+  "quarterlyOpexUSDm": 64.9,
+  "runwayGuidance": "Existing cash, cash equivalents and marketable securities \"will be sufficient to fund operations through 2029\" (Q3 2026 results, 6 Nov 2026).",
+  "ltmRevenueUSDm": 6.2,
+  "consensusPriceTargetUSD": 109.69,
+  "analystRatingSummary": "14 analysts: 10 Strong Buy, 3 Buy, 1 Hold; mean target $109.69, median $112, range $87 to $150 per stockanalysis.com (updated 19 Nov 2026). After PIVOT-006: Guggenheim $120, Morgan Stanley $117, Truist $100, RBC $97 (downgrade to Sector Perform, 17 Nov 2026), Wedbush $91."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. Biovire, a 99.96%-owned fill-finish contract manufacturer consolidated since July 2025, produces about $6M of annual service revenue at a negative gross margin and is treated as part of the cost base.",
+ "assets": [
+  {
+   "id": "cretostimogene-bcg-unresponsive-nmibc",
+   "drug": "cretostimogene grenadenorepvec",
+   "brand": "",
+   "codes": "CG0070",
+   "indication": "High-risk BCG-unresponsive non-muscle invasive bladder cancer (carcinoma in situ with or without papillary tumors, plus high-grade papillary-only disease)",
+   "modality": "gene therapy",
+   "target": "Retinoblastoma (Rb) pathway-defective tumor cells; GM-CSF transgene",
+   "mechanism": "Intravesical oncolytic adenovirus (serotype 5) that replicates selectively in Rb-pathway-defective bladder tumor cells and expresses GM-CSF to stimulate an anti-tumor immune response.",
+   "stage": "Phase 3",
+   "stageDetail": "Rolling BLA started Q4 2025 and is not yet complete. On 16 Nov 2026 the company said that, on FDA feedback, it will broaden the BLA to add high-grade papillary-only disease (BOND-003 Cohort P) and complete it before the end of March 2027 (prior guidance Q4 2026); it also said all BLA-enabling manufacturing work is finished.",
+   "designations": "FDA Breakthrough Therapy and Fast Track for BCG-unresponsive NMIBC (company press release, 16 Nov 2026)",
+   "rights": "CG Oncology owns worldwide rights except 20 Asian countries including Japan, South Korea, India and Taiwan (Kissei) and mainland China, Hong Kong and Macau (Lepu Biopharma).",
+   "econType": "mixed",
+   "netMarginPct": 53,
+   "econNote": "Owned US, Europe and rest of world (about 88% of sales): 60% oncology margin less a low single-digit (about 2%) royalty owed to Kissei = 58% x 0.88 = 51.0. Kissei territory (about 9%): mid-twenties royalty, 25% x 0.09 = 2.3. China (about 3%): high single-digit royalty, 8% x 0.03 = 0.2. Subtotal 53.5. Less the disputed 5% ANI royalty weighted at about 20% for ANI's Delaware Supreme Court appeal (1.0) = about 53.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "The 10-K cites up to 25,000 addressable US BCG-unresponsive patients. I assume about 15,000 treated a year, about 23% share against four approved rivals (about 3,500 patients) at about $260,000 net per patient-year (rivals list at $200,000 to $690,000 annualised per the company deck) = about $0.9B US, plus about 10% ex-US. Benchmarks: Anktiva sold $48.7M in Q3 2026 (about $195M annualised) 2.5 years after launch; RBC estimates up to $3.2B peak US sales by 2035 across all cretostimogene indications.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.2,
+   "yearsToPeak": 6,
+   "loeYear": 2039.9,
+   "loeBasis": "12 years of US biologics reference product exclusivity from an assumed first approval in late 2027. Five issued US patents expire 2036 to 2038 before any extension; pending applications run to 2045 (2025 10-K).",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 100,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 82,
+   "posBaseRatePct": 55,
+   "posRationale": "Base rate for a Phase 3 asset is 50 to 58%, and about 90% once filed. BOND-003 used the single-arm complete-response design that supported four approvals in this setting, the result is in the upper group of those precedents with no Grade 3+ treatment-related events, the data are published in The Lancet Oncology, and the FDA asked for papillary-only patients to be added (it approved Anktiva for papillary-only disease on single-arm data on 14 Oct 2026). I stop at 82% because the BLA is still incomplete after guidance moved from 2026 to March 2027, the product is a live virus reviewed by the FDA's biologics center, and commercial supply must scale 10x. posNextCatalystPct is the chance the review ends in approval; first-cycle approval is about 75%.",
+   "keyTrial": "BOND-003 (NCT04452591), Phase 3, single-arm, open-label, 41 centers. Cohort C: 112 treated, 110 evaluable, BCG-unresponsive carcinoma in situ with or without Ta/T1; primary endpoint centrally confirmed complete response at any time. Cohort P: 56 treated, 51 evaluable, papillary-only; primary endpoint high-grade event-free survival. No comparator.",
+   "efficacy": "Cohort C (23 Jun 2025 cut, median follow-up 25.8 months): complete response at any time 75.5% (83/110; 95% CI 66.3 to 83.2); complete response 46.4% at 12 months (51/110) and 41.8% at 24 months (46/110); Kaplan-Meier duration of response 64.2% at 12 months and 60.1% at 24 months; 96.6% free of progression to muscle-invasive disease; bladder preservation about 81% at 24 months. Cohort P (1 Sep 2025 cut): high-grade event-free survival 95.7% at 3 months, 84.6% at 6 months and 80.4% at 9 months. Single-arm, so no p-value.",
+   "safety": "Cohort C: treatment-related adverse events in 63% (71/112), mostly Grade 1 to 2 bladder spasm (25%), frequency (22%) and urgency (21%). No Grade 3 or higher treatment-related events and no treatment-related discontinuations or deaths; two patients had serious Grade 2 treatment-related events (non-infective cystitis, bladder haemorrhage). No clinical hold is disclosed in the filings reviewed.",
+   "evidenceGaps": "Single-arm data only. Cohort P has 9-month data on 51 evaluable patients; 12-month data arrive 4 Dec 2026. A BJU International re-analysis (Sep 2026) cuts the 12-month complete response from 45% to 38% when re-induced patients count as non-responders. Current capacity is 40,000 to 50,000 vials a year with a 10x scale-up under way, no FDA inspection outcome is disclosed, and no price is set.",
+   "nextCatalyst": "BOND-003 Cohort P 12-month data, Society of Urologic Oncology (SUO) poster 323, 4 Dec 2026; BLA completion before the end of March 2027.",
+   "competition": "Four approved options exist: Johnson & Johnson's Inlexzo (approved Sep 2025; carcinoma in situ with or without papillary tumors), ImmunityBio's Anktiva plus BCG (label broadened to papillary-only disease on 14 Oct 2026; Q3 2026 sales $48.7M), Ferring's Adstiladrin and Merck's Keytruda. enGene plans to start a BLA for detalimogene by end-2026 (56% complete response, 24% at 12 months). Cretostimogene's response and 24-month durability sit in the upper group with Inlexzo on cross-trial comparison, with the cleanest tolerability, but it will launch more than two years behind Inlexzo and more than three behind Anktiva.",
+   "categoryName": "BCG-unresponsive non-muscle invasive bladder cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Inlexzo / TAR-200 (Johnson & Johnson), Anktiva + BCG (ImmunityBio), Adstiladrin (Ferring), Keytruda (Merck), valrubicin (Endo), detalimogene voraplasmid / EG-70 (enGene), TARA-002 (Protara), NDV-01 (Relmada)",
+   "risks": [
+    "BLA completion slips past March 2027 or the FDA refuses to file",
+    "Manufacturing scale-up or inspection findings lead to a complete response letter or constrain launch supply",
+    "Fifth entrant behind Inlexzo and Anktiva, which now also has the papillary-only label",
+    "ANI wins its appeal and a 5% royalty on worldwide sales applies"
+   ],
+   "sources": [
+    {
+     "name": "CG Oncology press release: PIVOT-006 topline and BLA timing update",
+     "date": "2026.11.16",
+     "url": "https://finviz.com/news/423079/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-cancer-nmibc"
+    },
+    {
+     "name": "CG Oncology corporate presentation (Form 8-K Exhibit 99.2): capacity, patient numbers, milestones",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_2.htm"
+    },
+    {
+     "name": "Tyson et al., BOND-003 Cohort C, The Lancet Oncology 27(8):983-993 (PubMed 42508433)",
+     "date": "2026.08.01",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42508433"
+    },
+    {
+     "name": "CG Oncology press release: BOND-003 Cohort C published in The Lancet Oncology",
+     "date": "2026.07.27",
+     "url": "https://finviz.com/news/373101/cg-oncology-announces-publication-of-pivotal-phase-3-bond-003-cohort-c-study-results-in-the-lancet-oncology"
+    },
+    {
+     "name": "CG Oncology press release: SUO 2025 data (BOND-003 Cohort P, CORE-008 Cohort A)",
+     "date": "2025.12.05",
+     "url": "https://finviz.com/news/246713/new-cretostimogene-grenadenorepvec-data-highlight-its-potential-to-become-the-backbone-therapy-for-high-risk-non-muscle-invasive-bladder-cancer"
+    },
+    {
+     "name": "Robesti et al., BJU International: harmonised efficacy across BCG-unresponsive trials (PubMed 42798234)",
+     "date": "2026.09.25",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42967132,42798234,42508430"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04452591 (BOND-003)",
+     "date": "2026.07.10",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT04452591"
+    },
+    {
+     "name": "CG Oncology 2025 Form 10-K (licenses, patents, patient numbers, competition)",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526079498/ck0001991792-20251231.htm"
+    },
+    {
+     "name": "DailyMed: Inlexzo label (Janssen Biotech), updated Oct 2026",
+     "date": "2026.10.26",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb"
+    },
+    {
+     "name": "DailyMed: Anktiva label search result (indication now all BCG-unresponsive NMIBC)",
+     "date": "2026.10.27",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=anktiva"
+    },
+    {
+     "name": "ImmunityBio press release index (papillary-only approval 14 Oct 2026; Q3 2026 sales)",
+     "date": "2026.11.19",
+     "url": "https://www.stocktitan.net/news/IBRX/"
+    },
+    {
+     "name": "enGene press release index (LEGEND data and BLA timing, 11 Nov 2026)",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/ENGN/"
+    }
+   ]
+  },
+  {
+   "id": "cretostimogene-intermediate-risk-nmibc",
+   "drug": "cretostimogene grenadenorepvec",
+   "brand": "",
+   "codes": "CG0070",
+   "indication": "Adjuvant treatment of intermediate-risk and high-grade Ta (3 cm or smaller) non-muscle invasive bladder cancer after tumor resection",
+   "modality": "gene therapy",
+   "target": "Retinoblastoma (Rb) pathway-defective tumor cells; GM-CSF transgene",
+   "mechanism": "Intravesical oncolytic adenovirus (serotype 5) that replicates selectively in Rb-pathway-defective bladder tumor cells and expresses GM-CSF to stimulate an anti-tumor immune response.",
+   "stage": "Phase 3",
+   "stageDetail": "PIVOT-006 met its primary endpoint on 16 Nov 2026 (median follow-up 17 months, 26 Oct 2026 cut). Full data are due at SUO on 2 Dec 2026 and a second BLA is guided for Q2 2027.",
+   "designations": "None disclosed for this indication",
+   "rights": "CG Oncology owns worldwide rights except 20 Asian countries including Japan, South Korea, India and Taiwan (Kissei) and mainland China, Hong Kong and Macau (Lepu Biopharma).",
+   "econType": "mixed",
+   "netMarginPct": 53,
+   "econNote": "Same structure as the BCG-unresponsive line: 58% on owned sales (60% less about 2% Kissei royalty) x 0.88 = 51.0; Kissei territory 25% x 0.09 = 2.3; China 8% x 0.03 = 0.2; less the disputed 5% ANI royalty weighted at about 20% (1.0) = about 53.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "Company cites about 50,000 addressable US patients with no approved adjuvant option. I assume 20% penetration (10,000 patients) at about $175,000 net per course (induction plus maintenance through month 12, about 14 instillations) = $1.75B US, plus about 12% ex-US. Benchmarks: UroGen's Zusduri sold $68.0M in Q3 2026, five quarters into launch in recurrent low-grade intermediate-risk disease; this line plus the other two is consistent with RBC's estimate of up to $3.2B peak US sales by 2035.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 6,
+   "loeYear": 2039.9,
+   "loeBasis": "12 years of US biologics reference product exclusivity runs from first licensure of the product (assumed late 2027), not from this indication. Issued US patents expire 2036 to 2038 before any extension.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 82,
+   "posApprovalPct": 78,
+   "posBaseRatePct": 55,
+   "posRationale": "Base rate for a Phase 3 asset is 50 to 58%; a positive pivotal trial moves it toward the filed range. PIVOT-006 is randomized (n=367) with a large, highly significant effect (hazard ratio 0.32, p<0.0001) reported in both low-grade and high-grade patients and no Grade 3+ treatment-related events. I hold at 78% because only topline numbers are public, the trial is open-label against surveillance with investigator cystoscopy, FDA views on this comparator and endpoint are not disclosed, the application is not yet submitted, and approval shares the manufacturing package and scale-up with the first BLA.",
+   "keyTrial": "PIVOT-006 (NCT06111235), Phase 3, n=367, open-label, randomized 1:1 at 95 US and Canadian sites: adjuvant cretostimogene (6-week induction, then maintenance through about month 12) after tumor resection versus surveillance; patients who recur on surveillance can cross over. Primary endpoint recurrence-free survival.",
+   "efficacy": "Recurrence-free survival hazard ratio 0.32 (95% CI 0.23 to 0.45; p<0.0001), a 68% reduction in recurrence risk versus surveillance at 17 months median follow-up. The company reports benefit in both high-grade and low-grade patients. Absolute 12-month rates by arm are not yet disclosed.",
+   "safety": "No Grade 3 or higher treatment-related adverse events and no treatment-related discontinuations; described as consistent with prior studies. Event rates are not yet disclosed.",
+   "evidenceGaps": "No absolute recurrence-free survival rates, event counts, subgroup hazard ratios or data by post-operative chemotherapy use until the 2 Dec 2026 presentation. Open-label design; no comparison with intravesical chemotherapy; durability beyond 17 months, payer willingness to fund a biologic in lower-risk disease and vial supply for a 50,000-patient population are untested.",
+   "nextCatalyst": "Full PIVOT-006 data, late-breaking podium at SUO, 2 Dec 2026; second BLA submission Q2 2027.",
+   "competition": "No adjuvant therapy is FDA-approved for intermediate-risk disease; practice is surveillance or off-label intravesical gemcitabine or mitomycin. UroGen's Zusduri (approved June 2025 for recurrent low-grade intermediate-risk tumors, by chemoablation) sold $68.0M in Q3 2026, and its follow-on UGN-103 has a 14 June 2027 FDA action date. Randomized rivals read out later: Ferring's nadofaragene versus observation (ABLE-32, n=454, primary completion Sep 2028) and Johnson & Johnson's TAR-210 versus chemotherapy (MoonRISe-1, n=641, primary completion Jun 2028).",
+   "categoryName": "Intermediate-risk non-muscle invasive bladder cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Zusduri / UGN-102 (UroGen), UGN-103 (UroGen), TAR-210 erdafitinib intravesical system (Johnson & Johnson), nadofaragene firadenovec / Adstiladrin (Ferring), intravesical gemcitabine (generic), intravesical mitomycin (generic), Alpha1H (Hamlet Pharma)",
+   "risks": [
+    "Full data on 2 Dec 2026 show a weaker effect in a key subgroup or a small absolute benefit",
+    "FDA questions the surveillance comparator or the open-label recurrence endpoint",
+    "Payers restrict a high-priced biologic where cheap chemotherapy is used",
+    "Second BLA slips beyond Q2 2027 or supply scale-up lags, pushing launch past mid-2028"
+   ],
+   "sources": [
+    {
+     "name": "CG Oncology press release: PIVOT-006 topline",
+     "date": "2026.11.16",
+     "url": "https://finviz.com/news/423079/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-cancer-nmibc"
+    },
+    {
+     "name": "CG Oncology Form 8-K, Items 7.01 and 8.01 (PIVOT-006, BLA timing)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-20261116.htm"
+    },
+    {
+     "name": "CG Oncology press release: SUO 2026 presentations",
+     "date": "2026.11.25",
+     "url": "https://finviz.com/news/427273/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06111235 (PIVOT-006)",
+     "date": "2026.07.01",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06111235"
+    },
+    {
+     "name": "BioPharma Dive (via Yahoo Finance): CG Oncology drug delivers exceptional results (RBC peak sales estimate)",
+     "date": "2026.11.16",
+     "url": "https://finance.yahoo.com/healthcare/articles/cg-oncology-drug-delivers-exceptional-170000975.html"
+    },
+    {
+     "name": "ClinicalTrials.gov search: Phase 3 trials in intermediate-risk NMIBC (ABLE-32, MoonRISe-1)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=intermediate+risk+non-muscle+invasive+bladder+cancer&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING&query.term=AREA[Phase]PHASE3&pageSize=25&fields=NCTId,BriefTitle,Acronym,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName,InterventionName"
+    },
+    {
+     "name": "DailyMed: Zusduri label search result (UroGen Pharma)",
+     "date": "2025.06.20",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=zusduri"
+    },
+    {
+     "name": "UroGen press release index (Q3 2026 Zusduri sales; UGN-103 action date)",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/URGN/"
+    }
+   ]
+  },
+  {
+   "id": "cretostimogene-bcg-naive-exposed-nmibc",
+   "drug": "cretostimogene grenadenorepvec",
+   "brand": "",
+   "codes": "CG0070",
+   "indication": "High-risk BCG-naive and BCG-exposed non-muscle invasive bladder cancer, as monotherapy or with intravesical gemcitabine",
+   "modality": "gene therapy",
+   "target": "Retinoblastoma (Rb) pathway-defective tumor cells; GM-CSF transgene",
+   "mechanism": "Intravesical oncolytic adenovirus (serotype 5) that replicates selectively in Rb-pathway-defective bladder tumor cells and expresses GM-CSF to stimulate an anti-tumor immune response.",
+   "stage": "Phase 2",
+   "stageDetail": "CORE-008 (Phase 2, up to 325 patients) is recruiting. Cohort A (BCG-naive) reported an 83.7% complete response in Dec 2025 and Cohort CX (with gemcitabine) 85.7% in May 2026; 12-month Cohort CX data are due 4 Dec 2026. The 16 Nov 2026 corporate deck lists initiation of a BCG-exposed Phase 3 trial as a milestone, but no such trial is registered on ClinicalTrials.gov.",
+   "designations": "None disclosed for this indication",
+   "rights": "CG Oncology owns worldwide rights except 20 Asian countries including Japan, South Korea, India and Taiwan (Kissei) and mainland China, Hong Kong and Macau (Lepu Biopharma).",
+   "econType": "mixed",
+   "netMarginPct": 53,
+   "econNote": "Same blend as the other lines: 58% on owned sales x 0.88 = 51.0; Kissei territory 25% x 0.09 = 2.3; China 8% x 0.03 = 0.2; less the disputed 5% ANI royalty weighted at about 20% (1.0) = about 53.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "The 10-K cites up to 25,000 BCG-naive and up to 50,000 BCG-exposed US patients. I assume about 3,500 treated patients (under 5% of 75,000, because BCG stays first line and Imfinzi plus BCG and Anktiva plus BCG now compete in BCG-naive disease) at about $200,000 net. No published analyst estimate found for this line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2039.9,
+   "loeBasis": "12 years of US biologics reference product exclusivity from an assumed first approval of the product in late 2027; issued US patents expire 2036 to 2038 before extension.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate for Phase 2 to approval is about 15%, lower in oncology. I raise it to 30% because the same drug has two positive registrational datasets in adjacent NMIBC settings, early CORE-008 response rates are high (83.7% in BCG-naive, 85.7% with gemcitabine) and safety is clean. I do not go higher because cohorts are small, follow-up is short, the planned BCG-exposed Phase 3 has not started or been registered, and Imfinzi plus BCG is already labeled in BCG-naive disease. The next event, 12-month Cohort CX data on 4 Dec 2026, is titled as sustained one-year responses, hence 70%.",
+   "keyTrial": "CORE-008 (NCT06567743), Phase 2, open-label, multi-cohort, up to 325 patients: Cohort A BCG-naive (up to 125), Cohort B BCG-exposed (up to 150), Cohort CX cretostimogene plus gemcitabine, concurrent versus sequential, randomized 1:1 (up to 50). No external comparator.",
+   "efficacy": "Cohort A (BCG-naive carcinoma in situ, 1 Sep 2025 cut): complete response 83.7% (41/49; 95% CI 70.3 to 92.7), 88.0% (22/25) with the optimized two-step instillation. Cohort CX (13 Mar 2026 cut, median follow-up 6.6 months): complete response 85.7% (24/28; 95% CI 67.3 to 96.0) in the intention-to-treat group; high-grade event-free survival 96.0% at 3 months and 89.5% at 6 months. Single-arm, no p-values.",
+   "safety": "No Grade 3 or higher treatment-related adverse events, no deaths and no treatment-related discontinuations in Cohort A (n=54); no Grade 3 or higher treatment-related events or deaths in Cohort CX.",
+   "evidenceGaps": "No 12-month durability yet in either cohort, no Cohort B (BCG-exposed monotherapy) data, no randomized comparison with BCG or chemotherapy, and no disclosed design or start date for the BCG-exposed Phase 3.",
+   "nextCatalyst": "CORE-008 Cohort CX 12-month data, late-breaking podium at SUO, 4 Dec 2026.",
+   "competition": "BCG remains first line. AstraZeneca's Imfinzi plus BCG is labeled for BCG-naive high-risk NMIBC (label revised Aug 2026), and ImmunityBio said on 9 Nov 2026 that Anktiva plus BCG beat BCG alone in BCG-naive carcinoma in situ, with a supplemental filing planned by end-2026. Johnson & Johnson's TAR-200 is in Phase 3 in BCG-naive disease (SunRISe-3, n=1,135, primary completion Sep 2029) and after BCG versus chemotherapy (SunRISe-5, n=272, Nov 2030); Protara's TARA-002 showed a 55% 12-month complete response in BCG-naive patients.",
+   "categoryName": "High-risk BCG-naive and BCG-exposed non-muscle invasive bladder cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "BCG / TICE (Merck), Imfinzi + BCG (AstraZeneca), Anktiva + BCG (ImmunityBio), TAR-200 / Inlexzo (Johnson & Johnson), Keytruda + BCG (Merck), Adstiladrin (Ferring), TARA-002 (Protara), Verity-BCG (Verity Pharmaceuticals)",
+   "risks": [
+    "Phase 3 design and start date are undisclosed; approval timing is my assumption",
+    "Durability falls off at 12 months",
+    "Imfinzi plus BCG and Anktiva plus BCG take the BCG-naive setting first",
+    "BCG supply recovers and reduces the need for alternatives"
+   ],
+   "sources": [
+    {
+     "name": "CG Oncology press release: CORE-008 Cohort CX first results",
+     "date": "2026.05.15",
+     "url": "https://finviz.com/news/354854/cg-oncology-reports-positive-first-results-from-core-008-cohort-cx-phase-2-trial-evaluating-intravesical-combination-therapy-in-high-risk-bcg-exposed-and-bcg-unresponsive-patients"
+    },
+    {
+     "name": "CG Oncology press release: SUO 2025 data (CORE-008 Cohort A)",
+     "date": "2025.12.05",
+     "url": "https://finviz.com/news/246713/new-cretostimogene-grenadenorepvec-data-highlight-its-potential-to-become-the-backbone-therapy-for-high-risk-non-muscle-invasive-bladder-cancer"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06567743 (CORE-008)",
+     "date": "2026.09.03",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06567743"
+    },
+    {
+     "name": "ClinicalTrials.gov search: all cretostimogene studies (no BCG-exposed Phase 3 registered)",
+     "date": "2026.09.11",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=cretostimogene&pageSize=30&fields=NCTId,BriefTitle,Acronym,OverallStatus,Phase,EnrollmentCount,EnrollmentType,StartDate,PrimaryCompletionDate,CompletionDate,LeadSponsorName,LastUpdatePostDate,Condition"
+    },
+    {
+     "name": "CG Oncology corporate presentation (Form 8-K Exhibit 99.2): milestone slide lists BCG-exposed Phase 3 initiation",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_2.htm"
+    },
+    {
+     "name": "CG Oncology press release: SUO 2026 presentations",
+     "date": "2026.11.25",
+     "url": "https://finviz.com/news/427273/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting"
+    },
+    {
+     "name": "DailyMed: Imfinzi label search result (BCG-naive high-risk NMIBC indication)",
+     "date": "2026.08.31",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=imfinzi"
+    },
+    {
+     "name": "ImmunityBio press release index (QUILT-2.005 BCG-naive result, 9 Nov 2026)",
+     "date": "2026.11.19",
+     "url": "https://www.stocktitan.net/news/IBRX/"
+    },
+    {
+     "name": "ClinicalTrials.gov search: TAR-200 trials in NMIBC (SunRISe-3, SunRISe-5)",
+     "date": "2026.11.03",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=TAR-200&query.cond=non-muscle+invasive+bladder+cancer&pageSize=20&fields=NCTId,BriefTitle,Acronym,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName,LastUpdatePostDate"
+    },
+    {
+     "name": "Protara press release index (TARA-002 12-month data, 15 May 2026)",
+     "date": "2026.11.06",
+     "url": "https://www.stocktitan.net/news/TARA/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-12-02",
+   "windowEnd": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "certainty": "fixed",
+   "event": "Full PIVOT-006 data: late-breaking podium at the Society of Urologic Oncology (SUO) annual meeting, with 12-month recurrence-free survival, results by tumor grade and by post-operative chemotherapy use, and safety",
+   "assetId": "cretostimogene-intermediate-risk-nmibc",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Absolute 12-month recurrence-free survival gap of 25 points or more, hazard ratios below 0.5 in both low-grade and high-grade strata and regardless of post-operative chemotherapy, and no new safety findings.",
+   "sourceUrl": "https://finviz.com/news/427273/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting"
+  },
+  {
+   "date": "2026-12-04",
+   "windowEnd": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "certainty": "fixed",
+   "event": "BOND-003 Cohort P updated 12-month results (BCG-unresponsive papillary-only disease), SUO poster 323; this cohort supports the broadened first BLA",
+   "assetId": "cretostimogene-bcg-unresponsive-nmibc",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "12-month high-grade event-free survival of about 70% or better (80.4% at 9 months), no progression to muscle-invasive disease and no Grade 3+ treatment-related events.",
+   "sourceUrl": "https://finviz.com/news/427273/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting"
+  },
+  {
+   "date": "2026-12-04",
+   "windowEnd": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "certainty": "fixed",
+   "event": "CORE-008 Cohort CX 12-month data (cretostimogene plus gemcitabine in BCG-exposed or BCG-unresponsive disease), SUO late-breaking podium",
+   "assetId": "cretostimogene-bcg-naive-exposed-nmibc",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "12-month high-grade event-free survival near 75% or better (89.5% at 6 months) with no Grade 3+ treatment-related events.",
+   "sourceUrl": "https://finviz.com/news/427273/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting"
+  },
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "late Feb 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with BLA progress and 2027 guidance (2025 results came on 27 Feb 2026)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Management reaffirms BLA completion by end of March 2027 and the Q2 2027 second BLA, with cash runway through 2029 unchanged.",
+   "sourceUrl": "https://finviz.com/news/324981/cg-oncology-reports-2025-year-end-financial-results-and-provides-business-updates"
+  },
+  {
+   "date": "2027-03-16",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "before end of March 2027",
+   "certainty": "guided",
+   "event": "Completion of the rolling BLA for BCG-unresponsive NMIBC, broadened to include high-grade papillary-only disease",
+   "assetId": "cretostimogene-bcg-unresponsive-nmibc",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Company confirms the full BLA, including the manufacturing module and Cohort P data, was submitted on or before 31 March 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-20261116.htm"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "certainty": "guided",
+   "event": "Second BLA submission for intermediate-risk and high-grade Ta NMIBC, based on PIVOT-006",
+   "assetId": "cretostimogene-intermediate-risk-nmibc",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Submission announced by 30 June 2027 with no request from the FDA for longer follow-up.",
+   "sourceUrl": "https://finviz.com/news/423079/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-cancer-nmibc"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "CORE-008 Cohort A durability data in BCG-naive high-risk NMIBC (guided for 2026 in the Q1 and Q2 2026 releases but absent from the Q3 release and the December 2026 SUO line-up)",
+   "assetId": "cretostimogene-bcg-naive-exposed-nmibc",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "12-month complete response of 60% or better in BCG-naive carcinoma in situ.",
+   "sourceUrl": "https://finviz.com/news/378613/cg-oncology-reports-second-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "date": "2027-05-28",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "about 60 days after BLA completion (estimated late May 2027)",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance of the first BLA, review classification and first PDUFA date",
+   "assetId": "cretostimogene-bcg-unresponsive-nmibc",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "BLA accepted with priority review, a PDUFA date in Q4 2027 and no advisory committee planned.",
+   "sourceUrl": "https://finviz.com/news/423079/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-cancer-nmibc"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Delaware Supreme Court ruling on ANI Pharmaceuticals' appeal over a 5% royalty on worldwide cretostimogene sales (appeal filed 17 Aug 2026)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "The court affirms the July 2025 jury verdict and summary judgment that CG Oncology owes ANI no royalty.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1991792/000199179226000012/ck0001991792-20260930.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "BOND-003 Cohort C long-term follow-up data (pipeline slide of the 16 Nov 2026 deck lists long-term data for 2027)",
+   "assetId": "cretostimogene-bcg-unresponsive-nmibc",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "36-month complete response holds near the 41.8% seen at 24 months with no new safety findings.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_2.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated; year column on the milestone slide unverified)",
+   "certainty": "estimated",
+   "event": "Initiation of a Phase 3 trial in BCG-exposed NMIBC, listed on the milestone slide of the 16 Nov 2026 deck; no design disclosed and no trial registered yet",
+   "assetId": "cretostimogene-bcg-naive-exposed-nmibc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "A registered randomized Phase 3 with an FDA-agreed endpoint and first patient dosed in 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_2.htm"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance of the second BLA (intermediate-risk) and review classification",
+   "assetId": "cretostimogene-intermediate-risk-nmibc",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Accepted with priority review, putting the decision in Q1 2028 instead of Q2 2028.",
+   "sourceUrl": "https://finviz.com/news/423079/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-cancer-nmibc"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027 to Q1 2028 (estimated; no PDUFA date set)",
+   "certainty": "estimated",
+   "event": "FDA decision on the first BLA, BCG-unresponsive NMIBC (8 months after a March 2027 submission under priority review; 12 months if standard)",
+   "assetId": "cretostimogene-bcg-unresponsive-nmibc",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "First-cycle approval with a label covering carcinoma in situ and papillary-only disease and no boxed warning.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-20261116.htm"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q1 to Q2 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "US launch of cretostimogene in BCG-unresponsive NMIBC, with price disclosure and first sales in the following quarterly report",
+   "assetId": "cretostimogene-bcg-unresponsive-nmibc",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Launch within a quarter of approval, price in line with approved rivals ($200,000 to $690,000 annualised) and supply to all target urology networks.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_2.htm"
+  },
+  {
+   "date": "2028-04-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Q1 to Q2 2028 (estimated; no PDUFA date set)",
+   "certainty": "estimated",
+   "event": "FDA decision on the second BLA, intermediate-risk and high-grade Ta NMIBC (8 months after a Q2 2027 submission if priority; 12 months if standard, which could fall after 31 May 2028)",
+   "assetId": "cretostimogene-intermediate-risk-nmibc",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Approval as adjuvant therapy across intermediate-risk and high-grade Ta disease without restriction to patients unsuited to chemotherapy.",
+   "sourceUrl": "https://finviz.com/news/423079/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-cancer-nmibc"
+  }
+ ],
+ "thesis": {
+  "bull": [
+   "Both BLAs go in on the current schedule (before end of March 2027 and in Q2 2027) and the first is approved on the first cycle around the end of 2027 with a label that includes papillary-only disease.",
+   "Full PIVOT-006 data on 2 Dec 2026 confirm a large absolute benefit across grades, supporting a broad adjuvant label in a setting with about 50,000 US patients and no approved adjuvant therapy.",
+   "No Grade 3+ treatment-related events in any reported cohort and nurse-administered dosing win share from Inlexzo, Anktiva and Adstiladrin in community urology.",
+   "CORE-008 durability and a BCG-exposed Phase 3 extend use into earlier high-risk disease, up to 75,000 more US patients.",
+   "$984.5M of cash funds operations through 2029 per management, so the first two launches need no new capital."
+  ],
+  "bear": [
+   "The first BLA is still incomplete a year after the rolling submission began, with guidance moved from 2026 to March 2027; another slip or a complete response letter pushes first revenue to late 2028 or beyond.",
+   "The stock trades at about $7.6B against roughly $4.8B on my risk-adjusted numbers, so both approvals and a strong launch are already assumed.",
+   "Cretostimogene would be the fifth approved option in BCG-unresponsive disease, launching more than two years behind Inlexzo and after Anktiva gained the papillary-only label.",
+   "Current capacity is 40,000 to 50,000 vials a year; the intermediate-risk indication needs the 10x scale-up, and payers may limit a high-priced biologic where generic chemotherapy is the habit.",
+   "PIVOT-006 is open-label against surveillance and only topline data are public; the full dataset or FDA review could narrow the label."
+  ],
+  "keyDebate": "Does cretostimogene reach the US market on its first review cycle around the end of 2027 with a broad label in both settings, and can the intermediate-risk indication support $2B or more of sales at specialty-biologic pricing?"
+ },
+ "sources": [
+  {
+   "name": "CG Oncology Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1991792/000199179226000012/ck0001991792-20260930.htm"
+  },
+  {
+   "name": "CG Oncology Q3 2026 results press release",
+   "date": "2026.11.06",
+   "url": "https://finviz.com/news/418354/cg-oncology-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "CG Oncology corporate presentation (Form 8-K Exhibit 99.2)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_2.htm"
+  },
+  {
+   "name": "CG Oncology Form 8-K: PIVOT-006 topline and BLA timing",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-20261116.htm"
+  },
+  {
+   "name": "CG Oncology press release: PIVOT-006 topline (stocktitan copy)",
+   "date": "2026.11.16",
+   "url": "https://www.stocktitan.net/news/CGON/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-pmd320fjow5c.html"
+  },
+  {
+   "name": "CG Oncology 2025 Form 10-K",
+   "date": "2026.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526079498/ck0001991792-20251231.htm"
+  },
+  {
+   "name": "CG Oncology Q2 2026 results press release (ANI ruling, milestones)",
+   "date": "2026.08.06",
+   "url": "https://finviz.com/news/378613/cg-oncology-reports-second-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "CG Oncology Q1 2026 results press release (at-the-market financing, BLA guidance)",
+   "date": "2026.05.08",
+   "url": "https://finviz.com/news/352579/cg-oncology-reports-first-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "SEC EDGAR filing index for CG Oncology (CIK 1991792)",
+   "date": "2026.11.18",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1991792&type=&dateb=&owner=include&count=40"
+  },
+  {
+   "name": "stockanalysis.com CGON analyst forecast",
+   "date": "2026.11.19",
+   "url": "https://stockanalysis.com/stocks/cgon/forecast/"
+  },
+  {
+   "name": "stockanalysis.com CGON statistics",
+   "date": "2026.11.26",
+   "url": "https://stockanalysis.com/stocks/cgon/statistics/"
+  },
+  {
+   "name": "finviz CGON quote page (headlines, analyst actions)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=CGON"
+  },
+  {
+   "name": "stocktitan CGON press release index",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/CGON/"
+  },
+  {
+   "name": "FDA: approved cellular and gene therapy products (lists Imlygic and Adstiladrin)",
+   "date": "2026.10.30",
+   "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products"
+  }
+ ],
+ "researchNotes": "Verified this session against pages I fetched: share count (89,318,916 at 4 Nov 2026, 10-Q cover), cash ($984.5M), debt ($3.0M Biovire Note), Q3 operating expenses ($64.853M), PIVOT-006 topline, BLA timing, the SUO schedule, license terms (10-K and 10-Q Note 8), trial designs (ClinicalTrials.gov), the BOND-003 publication (PubMed 42508433) and competitor labels (DailyMed). Headquarters is Dallas, Texas per the 10-Q and 8-K covers. No deal: EDGAR shows nothing after Forms 4 on 18 Nov 2026.\n\nCorrections to the draft. (1) Competition was stale: Anktiva's label now covers all BCG-unresponsive NMIBC including papillary-only disease (approved 14 Oct 2026; DailyMed label revised 27 Oct 2026), Imfinzi plus BCG is labeled for BCG-naive high-risk NMIBC (label revised Aug 2026), and Anktiva plus BCG won its BCG-naive Phase 3 (9 Nov 2026). (2) The draft said no registrational plan exists for earlier high-risk disease; the 16 Nov 2026 deck lists \"Initiation of BCG-Exposed Ph 3 Trial\" on its milestone slide. I could not read which year column (2026 or 2027) it sits under and no trial is registered, so the catalyst date is my estimate. (3) The draft said the manufacturing module was the last to finish. The 16 Nov 2026 press release says all BLA-enabling manufacturing activities for both filings are complete and ties the move to March 2027 to adding papillary-only data after FDA feedback. The deck gives current capacity of 40,000 to 50,000 vials a year with a 10x scale-up under way; my estimate is that peak demand needs about 60,000 vials for the BCG-unresponsive line and about 140,000 for intermediate-risk. (4) BLA timing as verified: \"complete in 2026\" (10-K, Feb 2026); Q4 2026 \"following alignment discussions with FDA\" (Q1 release, May 2026); then March 2027 (16 Nov 2026). The press release says \"before the end of March 2027\"; the 8-K says \"in March 2027\". BioPharma Dive says the company has pushed the timeline back several times.\n\nConflicts between sources. Cohort P size: 56 treated and 51 evaluable (Dec 2025 release) versus n=54 (Nov 2026 deck); I used the release. Deck slide 4 still footnotes Cohort P as a Phase 2 cohort not intended for regulatory approval, which the 16 Nov 2026 BLA plan supersedes. Addressable patients: the 10-K gives up to 25,000 BCG-unresponsive, 50,000 intermediate-risk, 25,000 BCG-naive and 50,000 BCG-exposed; the deck shows bars of 50K, 50K, 25K and 25K whose labels I could not map, so I used the 10-K. Duration of response: 64.2% and 60.1% at 12 and 24 months (Lancet Oncology release, Jul 2026) versus 64.1% and 58.3% (Sep 2025 release); I used the published figures. The draft's 81.2% cystectomy-free figure appears only as \"about 81%\" in the sources I opened. finviz counts 16 analysts (13 Buy, 3 Hold) and stockanalysis 14; both give a $109.69 mean target. The 10-Q liquidity section says cash lasts \"at least the next twelve months\" (standard wording); the press release says through 2029. A BJU International re-analysis (Sep 2026) puts the 12-month complete response at 38% versus the reported 45 to 46% when re-induced patients count as failures.\n\nUnverified. Cretostimogene price (none disclosed); peak sales by indication (my patient x price builds, cross-checked against RBC's $3.2B US estimate, Anktiva's $48.7M and Zusduri's $68.0M Q3 2026 sales); whether at-the-market shares were sold after 4 Nov 2026 (no 424B or 8-K says so; about $500M of capacity remains and the stock hit a record on 16 Nov); Kissei milestones already received (filings give only the $100M total: $33M development and regulatory, $67M commercial); whether either BLA gets priority review; FDA inspection status; timing of the Delaware Supreme Court ruling, Cohort A durability data, Cohort C long-term data and the BCG-exposed Phase 3 start; Relmada NDV-01 and Keytruda plus BCG status. The company investor site, investors.com and SEC pages via curl could not be fetched; press releases were read through finviz, stocktitan and SEC exhibits. Consensus revenue beyond 2026 is behind a paywall.\n\nModality. Changed from \"other\" to \"gene therapy\": the FDA regulates genetically modified oncolytic viruses as gene therapy products (its approved cellular and gene therapy list includes Imlygic and Adstiladrin). The margin follows the wholly owned oncology guide (60% before royalties), not the one-time gene therapy guide, because this is an off-the-shelf multi-dose vial product.\n\nEconomics. Kissei milestones of up to $100M sit on the BCG-unresponsive line; Lepu milestones of up to $60M are left out as small and distant. The ANI royalty (5% of worldwide net sales if ANI wins on appeal) is weighted at about 20%, costing 1 point of margin; a full loss would cut netMarginPct by about 4 more points on every line.\n\nPrograms left out: CORE-001 (cretostimogene plus pembrolizumab, Phase 2), the expanded access program (NCT06443944), Lepu's 16-patient China Phase 2 (NCT07283835) and Biovire's contract fill-finish business.\n\nModel check. My inputs give roughly $1.3B (BCG-unresponsive), $2.4B (intermediate-risk) and $0.1B (BCG-naive and exposed) of rNPV, plus $0.98B net cash = about $4.8B, or about $51 per diluted share, about 40% below $84.71. The gap survives the checks; my changes (later launch dates, tougher competition in the Phase 2 line, 1 point of margin) widened it slightly from the draft's 37%. The price implies roughly $6B of combined peak sales, approval probabilities above 90% on both BLAs, a lower discount rate than 12%, or a takeover premium. I cannot support those before the full PIVOT-006 data and a completed submission.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "cretostimogene grenadenorepvec (CG0070), intravesical oncolytic adenovirus for non-muscle invasive bladder cancer",
+  "reason": "The grade rests on one drug with two positive pivotal datasets: the randomized, open-label 367-patient PIVOT-006 in intermediate-risk disease (recurrence-free survival hazard ratio 0.32, p<0.0001, topline only, about 50,000 US patients with no approved adjuvant therapy, peak sales estimate $2.0B) and the single-arm BOND-003 in BCG-unresponsive disease (75.5% complete response, $1.0B peak, fifth entrant behind four approved options). Nothing is approved or filed yet, so the exclusivity date of about 2039 is only an estimate (12 years of biologic exclusivity from an assumed late-2027 approval, with issued patents to 2036-2038), and the company keeps about 53% of sales after Kissei and Lepu royalties and a 5% ANI royalty weighted at 20%; one product, an untested FDA view of the surveillance comparator and a crowded second indication keep this from being a Franchise.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "Crowded BCG-unresponsive market: it would launch as the fifth option, more than two years behind Johnson & Johnson's Inlexzo and after Anktiva gained the papillary-only label, while Imfinzi plus BCG and Anktiva plus BCG are taking BCG-naive disease, so the second leg is weaker than the anchor.",
+   "Single-product regulatory and supply risk: the first BLA has slipped from 2026 to March 2027, the product is a live virus, and capacity of 40,000 to 50,000 vials a year needs a 10x scale-up, so a delay or complete response letter would push first revenue out and delay the exclusivity clock.",
+   "Intermediate-risk value rests on an open-label trial against surveillance with only topline data public: the FDA could narrow the label, payers could restrict a high-priced biologic where generic chemotherapy is habit, and Johnson & Johnson's TAR-210 and Ferring's nadofaragene have randomized trials completing in mid-to-late 2028."
+  ],
+  "checked": true
+ }
+}

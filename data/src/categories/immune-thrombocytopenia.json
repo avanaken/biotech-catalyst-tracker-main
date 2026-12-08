@@ -1,0 +1,566 @@
+{
+ "id": "immune-thrombocytopenia",
+ "name": "Immune thrombocytopenia",
+ "area": "Hematology",
+ "definition": "Immune thrombocytopenia (ITP) is an autoimmune disorder in which antibodies and T cells destroy platelets and impair their production, leaving platelet counts below 100,000 per microliter and raising bleeding risk. The class covers adults with persistent (3 to 12 months) or chronic (over 12 months) primary ITP who no longer respond adequately to corticosteroids.",
+ "epidemiology": "Adult incidence is roughly 2 to 4 per 100,000 per year, and most adult cases become persistent or chronic. US prevalence is on the order of 60,000 to 100,000 adults, with similar per-capita rates in Europe and Japan (unverified, from memory; not confirmed against a source this session). China runs a large, fast-growing ITP market, which is why several new entrants (sovleplenib, hetrombopag, CD38 and BTK agents) start there.",
+ "standardOfCare": "First-line treatment is a short course of corticosteroids (dexamethasone or prednisone), with intravenous immunoglobulin or anti-D for rapid platelet rises. Patients who relapse or fail steroids move to second-line thrombopoietin receptor agonists (romiplostim, eltrombopag, avatrombopag), the SYK inhibitor fostamatinib or the BTK inhibitor rilzabrutinib (approved August 2025), with off-label rituximab and splenectomy as later options. Generic eltrombopag entered the US in mid-2025.",
+ "standardOfCareShort": "Steroids; TPO agonists; Tavalisse; Wayrilz",
+ "marketSize": "Nplate (Amgen) had global sales of $1,524M in 2025 and Promacta/Revolade (Novartis) $1,636M, down 26% on US generics from mid-2025; both include small non-ITP uses. Doptelet (Sobi) sold SEK 1,508M in Q4 2025 alone (includes liver-disease use), and Tavalisse (Rigel) had $158.8M in 2025 and $130.6M in the first nine months of 2026.",
+ "unmetNeed": "Most second-line drugs control platelets only while the patient keeps taking them, and only about one in four to one in two patients reach a durable response in placebo-controlled trials. Patients want oral options that work after TPO agonist failure, avoid thrombosis and liver monitoring, and ideally induce remission after a finite course.",
+ "drugs": [
+  {
+   "drug": "cevidoplenib",
+   "brand": "",
+   "company": "Agios Pharmaceuticals (licensed from Oscotec)",
+   "ticker": "AGIO",
+   "tracked": true,
+   "trackedTicker": "AGIO",
+   "mechanism": "Selective spleen tyrosine kinase (SYK) inhibitor that blocks Fc-receptor signaling in macrophages",
+   "modality": "Small molecule, oral",
+   "status": "Phase 2",
+   "statusDetail": "Licensed 1 Jun 2026 after a Phase 2 that missed its primary endpoint; Phase 3 start guided for H1 2028 after manufacturing work, so launch is unlikely before 2031.",
+   "dosing": "Oral, 200 mg or 400 mg twice daily in Phase 2 (12 weeks)",
+   "keyTrial": "Phase 2 NCT04056195: n=60 adults with persistent or chronic ITP, platelets below 30,000 per microliter, randomized 1:2:2 to placebo, 200 mg or 400 mg twice daily; 68% had 3 or more prior lines.",
+   "efficacy": "The primary platelet-response endpoint (30,000 per microliter or more and doubled, at any visit) did not reach significance. Agios cites more durable responses than placebo on secondary measures but disclosed no response rates.",
+   "safety": "Described as well tolerated; the most common related events were transient liver enzyme rises and gastrointestinal events. No rates disclosed.",
+   "differentiation": "Positioned as a next-generation SYK inhibitor with better tolerability and durability than fostamatinib, but no controlled data show that yet.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://finviz.com/news/358313/agios-enters-exclusive-global-license-agreement-with-oscotec-to-develop-and-commercialize-next-generation-syk-inhibitor-cevidoplenib"
+  },
+  {
+   "drug": "fostamatinib",
+   "brand": "Tavalisse",
+   "company": "Rigel Pharmaceuticals",
+   "ticker": "RIGL",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "SYK inhibitor (prodrug of R406) that reduces macrophage Fc-receptor mediated platelet destruction",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved for chronic ITP in 2018 (year from memory); Q3 2026 sales grew only 3% year on year.",
+   "dosing": "Oral, 100 mg twice daily, raised to 150 mg twice daily after about 4 weeks if platelets stay below 50,000",
+   "keyTrial": "FIT-1 (n=76) and FIT-2 (n=74): placebo-controlled, 24 weeks, adults with persistent or chronic ITP and prior therapy.",
+   "efficacy": "Stable platelet response (50,000 or more on at least 4 of 6 visits, weeks 14 to 24): 18% vs 0% in FIT-1 and 16% vs 4% in FIT-2 (not significant alone); pooled 17/101 (17%) vs 1/49 (2%). 8 of 47 (17%) prior TPO agonist patients responded.",
+   "safety": "Diarrhea 31%, hypertension 28%, nausea 19%, ALT increase 11%, neutropenia 6% (vs placebo 15%, 13%, 8%, 0%, 0%). ALT or AST above 3 times the upper limit in 9%; label calls for blood pressure, liver and blood count monitoring. No boxed warning.",
+   "differentiation": "The only approved SYK inhibitor and an oral non-TPO option, but with modest response rates and a blood pressure and liver monitoring burden.",
+   "annualSalesUSDm": 158.8,
+   "salesYear": "2025 (US net product sales)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21149cc3-049b-43e2-b141-c9499160556c"
+  },
+  {
+   "drug": "rilzabrutinib",
+   "brand": "Wayrilz",
+   "company": "Sanofi",
+   "ticker": "SNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Reversible covalent Bruton's tyrosine kinase (BTK) inhibitor that cuts macrophage platelet destruction and autoantibody production",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved August 2025; EU approval announced 23 Dec 2025. Phase 3 in ITP after first-line failure (NCT07007962) completes about Nov 2027.",
+   "dosing": "Oral, 400 mg twice daily, with or without food",
+   "keyTrial": "LUNA 3 (NCT04562766): n=202 adults with persistent or chronic ITP, 24-week double-blind, rilzabrutinib 133 vs placebo 69.",
+   "efficacy": "Durable platelet response 23.3% (31/133) vs 0% (p<0.0001); median time to first response 36 days; 33% vs 58% needed rescue therapy; 64% vs 32% had a platelet response at week 12.",
+   "safety": "Diarrhea 32%, nausea 20%, headache 18%, abdominal pain 14%, COVID-19 14% (mostly grade 1 to 2); grade 1 to 2 neutropenia 11%. Discontinuation for adverse reactions 4.5%. Warnings: serious infections (one fatal pneumonia), liver injury, embryo-fetal toxicity. No boxed warning.",
+   "differentiation": "The newest approved oral second-line agent with a placebo-controlled durable response and a twice-daily tablet, but the 23% rate is modest.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed separately (EUR 1M in launch quarter Q3 2025)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=95ffd367-9b0c-4f75-8487-5d8f3c0a5ad0"
+  },
+  {
+   "drug": "romiplostim",
+   "brand": "Nplate",
+   "company": "Amgen",
+   "ticker": "AMGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Thrombopoietin receptor agonist (peptibody)",
+   "modality": "Fc-peptide fusion protein, subcutaneous injection",
+   "status": "Approved",
+   "statusDetail": "FDA approved 2008 (year from memory); a Phase 3 of romiplostim plus prednisone in newly diagnosed ITP (NCT07700238) completes Sep 2029.",
+   "dosing": "Subcutaneous once weekly, starting 1 mcg/kg, titrated to a maximum of 10 mcg/kg",
+   "keyTrial": "Two placebo-controlled 24-week studies in adults: non-splenectomized (n=62) and splenectomized (n=63); pediatric study n=62.",
+   "efficacy": "Durable platelet response (50,000 or more on at least 6 of the last 8 weeks): 25/41 (61%) vs 1/21 (5%) in non-splenectomized and 16/42 (38%) vs 0/21 (0%) in splenectomized patients. Pediatric: 52% vs 10%.",
+   "safety": "Headache 35% (32% placebo), arthralgia 26%, dizziness 17%, insomnia 16%, myalgia 14%; thrombotic events in the ITP population include deep vein thrombosis 1.4%, pulmonary embolism 1.2%, myocardial infarction 0.8%. No boxed warning; loss of response from neutralizing antibodies is possible.",
+   "differentiation": "Highest placebo-controlled durable response among approved second-line drugs and the market leader by sales, but it needs weekly injections.",
+   "annualSalesUSDm": 1524,
+   "salesYear": "2025 (global, all indications)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c45f9a58-37c1-4f76-8e36-97d38c577037"
+  },
+  {
+   "drug": "eltrombopag",
+   "brand": "Promacta",
+   "company": "Novartis",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Thrombopoietin receptor agonist",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved for ITP in 2008 (year from memory); generics entered the US in mid-2025, and Novartis Q4 2025 sales fell 63%.",
+   "dosing": "Oral once daily, 50 mg start (25 mg in East or Southeast Asian ancestry or hepatic impairment), maximum 75 mg, taken away from calcium-rich food",
+   "keyTrial": "RAISE (n=197): 6-month placebo-controlled study in adults with chronic ITP, eltrombopag 50 mg (135) vs placebo (62).",
+   "efficacy": "Label: sustained response (50,000 to 400,000 for 6 of the last 8 weeks) in 60% vs 10%. Publication: 79% vs 28% had a count in range at least once (odds ratio 8.2); rescue therapy 18% vs 40%.",
+   "safety": "Nausea 9%, diarrhea 9%, ALT increase 5% vs 3% for placebo; thromboembolic events 2% vs 0% in RAISE. Boxed warning for hepatotoxicity and for hepatic decompensation in hepatitis C; requires liver monitoring.",
+   "differentiation": "The oral TPO agonist with the longest track record and now generic, so it sets the price floor for the class.",
+   "annualSalesUSDm": 1636,
+   "salesYear": "2025 (global, all indications; ITP not split)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7714a0ed-34bb-46e6-a0a5-b363908b22c2"
+  },
+  {
+   "drug": "avatrombopag",
+   "brand": "Doptelet",
+   "company": "Sobi",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Thrombopoietin receptor agonist",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved for chronic ITP in 2021 (year from memory); label revised July 2025 and includes children aged 1 year and older.",
+   "dosing": "Oral once daily with food, 20 mg start, maximum 40 mg; weekly platelet checks until stable",
+   "keyTrial": "Phase 3 NCT01438840: n=49 adults with chronic ITP, 6 months, avatrombopag 32 vs placebo 17.",
+   "efficacy": "Median cumulative weeks with platelets at or above 50,000 without rescue: 12.4 vs 0 (p<0.0001); 66% (21/32) vs 0% reached 50,000 by day 8.",
+   "safety": "Headache 31%, fatigue 28%, contusion 26%, epistaxis 19% (pooled ITP, n=128). Arterial or venous thrombosis 7%; serious adverse reactions 9%; discontinuation for headache 1.6%. No boxed warning and no liver monitoring requirement.",
+   "differentiation": "Oral TPO agonist with once-daily dosing, no hepatotoxicity boxed warning and a fast onset, but it carries the class thrombosis warning.",
+   "annualSalesUSDm": 635,
+   "salesYear": "Q4 2025 annualised (SEK 1,508M x4, converted at an assumed 9.5 SEK per USD; unverified; includes chronic liver disease use)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2d5960d-6c18-46cc-86bd-089222b09852"
+  },
+  {
+   "drug": "efgartigimod",
+   "brand": "Vyvgart",
+   "company": "argenx",
+   "ticker": "ARGX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Neonatal Fc receptor (FcRn) blocker that lowers pathogenic IgG autoantibodies",
+   "modality": "Antibody Fc fragment; intravenous or subcutaneous (PH20)",
+   "status": "Phase 3",
+   "statusDetail": "Not approved for ITP in the US. The subcutaneous Phase 3 missed its primary endpoint; a new IV Phase 3 (NCT06544499, n=69) completes about June 2028.",
+   "dosing": "IV 10 mg/kg weekly for 4 weeks then adjusted by platelet count (ADVANCE IV)",
+   "keyTrial": "ADVANCE IV (NCT04188379): n=131, 24 weeks, IV efgartigimod vs placebo, chronic ITP primary population n=118. ADVANCE SC (NCT04687072): n=207.",
+   "efficacy": "ADVANCE IV: sustained platelet response (50,000 or more on at least 4 of 6 visits, weeks 19 to 24) 22% (17/78) vs 5% (2/40), p=0.032. ADVANCE SC missed: 13.7% vs 16.2% (p=0.51).",
+   "safety": "Well tolerated in ADVANCE IV: headache 16% vs 13%, hematuria 16% vs 16%, petechiae 15% vs 27%. Infection risk and IgG lowering are the class concerns in other indications.",
+   "differentiation": "Antibody-lowering mechanism with no platelet-count or liver monitoring, but modest ITP efficacy and a failed subcutaneous trial.",
+   "annualSalesUSDm": 6800,
+   "salesYear": "Q3 2026 annualised ($1.7B x4, all indications; no ITP sales)",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04687072"
+  },
+  {
+   "drug": "ianalumab",
+   "brand": "",
+   "company": "Novartis",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "B-cell depleting anti-BAFF-R antibody (also blocks BAFF signaling)",
+   "modality": "Monoclonal antibody, IV monthly for 4 months",
+   "status": "Phase 3",
+   "statusDetail": "VAYHIT2 (add-on to eltrombopag) published in NEJM Dec 2025. VAYHIT1 (first line, with steroids) finished primary data collection on 29 Oct 2026; filing status not confirmed.",
+   "dosing": "IV once monthly for 4 months (3 mg/kg or 9 mg/kg), a finite course",
+   "keyTrial": "VAYHIT2 (NCT05653219): n=152, adults with ITP after first-line steroids, ianalumab 9 mg/kg, 3 mg/kg or placebo plus eltrombopag. VAYHIT1 (NCT05653349): n=226, first line.",
+   "efficacy": "Freedom from treatment failure at 12 months: 54% (9 mg/kg) and 51% (3 mg/kg) vs 30% placebo (hazard ratios 0.55 and 0.58); stable response at 6 months 62% vs 39% at 9 mg/kg.",
+   "safety": "Overall adverse event rates similar across arms; serious adverse events 16% (9 mg/kg), 6% (3 mg/kg) and 4% (placebo).",
+   "differentiation": "The only late-stage drug aiming at remission off treatment after a 4-month course, which would change how ITP is treated.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05653219"
+  },
+  {
+   "drug": "sovleplenib",
+   "brand": "Syvik",
+   "company": "HUTCHMED",
+   "ticker": "HCM",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "SYK inhibitor",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "Approved in China on 19 Nov 2026 for chronic ITP and warm antibody autoimmune hemolytic anemia. In the US only orphan drug designation (28 Oct 2026); no US registrational trial is listed.",
+   "dosing": "Oral once daily (300 mg in ESLIM-01; unverified)",
+   "keyTrial": "ESLIM-01 (NCT05029635): n=188 in China, 24 weeks, sovleplenib 126 vs placebo 62; median 4 prior lines, 71% prior TPO agonist.",
+   "efficacy": "Durable response 48% (61/126) vs 0% (difference 48%, p<0.0001); median time to response 8 days vs 30 days.",
+   "safety": "Any adverse event 99% vs 85%; serious adverse events 21% vs 18%; grade 3 or higher: platelet count decrease 7% (placebo 10%), neutrophil decrease 3%, hypertension 3%. No deaths.",
+   "differentiation": "Same SYK class as fostamatinib and cevidoplenib but with a 48% durable response in a heavily pretreated population, the strongest data in the class.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38885672/"
+  },
+  {
+   "drug": "mezagitamab",
+   "brand": "",
+   "company": "Takeda",
+   "ticker": "TAK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-CD38 antibody that depletes plasma cells and plasmablasts",
+   "modality": "Monoclonal antibody, subcutaneous weekly",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 in chronic ITP (NCT06722235, n=171) completes about Mar 2028; a follow-up study (NCT06948318) runs to Jul 2029.",
+   "dosing": "Subcutaneous once weekly for 8 weeks in Phase 2 (600 mg best dose); Phase 3 regimen unverified",
+   "keyTrial": "Phase 2 (NCT04278924, NEJM 2026): n=41 adults with persistent or chronic ITP, mean 4 prior therapies, mezagitamab 100, 300 or 600 mg vs placebo weekly for 8 weeks.",
+   "efficacy": "Platelet response (50,000 or more and 20,000 above baseline on at least 2 visits through week 16): 10/11 (91%) at 600 mg vs 3/13 (23%) placebo.",
+   "safety": "Any adverse event 68% vs 69% placebo; grade 3 or higher 18% vs 23%; serious adverse events 14% vs 8%.",
+   "differentiation": "A short subcutaneous course with a very high early response rate in a small trial, which Phase 3 must confirm.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06722235"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Durable or sustained platelet response rate on drug in placebo-controlled pivotal trials, about 24 weeks",
+   "unit": "%",
+   "higherIsBetter": true,
+   "caveat": "Definitions differ: romiplostim and eltrombopag count 6 of the last 8 weeks at 50,000 or more, fostamatinib 4 of 6 visits in weeks 14 to 24, efgartigimod 4 of 6 visits in weeks 19 to 24, rilzabrutinib and sovleplenib durable response over weeks 13 to 24 and 5 to 24. Populations differ (romiplostim and eltrombopag trials were older, less heavily pretreated; sovleplenib is a Chinese population). Placebo rates were 0 to 10% except efgartigimod SC. Romiplostim value is a pooled calculation across splenectomized and non-splenectomized studies.",
+   "values": [
+    {
+     "drug": "romiplostim",
+     "value": 49,
+     "note": "Pooled 41/83 from two 24-week studies (61% non-splenectomized, 38% splenectomized); placebo 1/42"
+    },
+    {
+     "drug": "eltrombopag",
+     "value": 60,
+     "note": "RAISE, label sustained response at 6 months; placebo 10%"
+    },
+    {
+     "drug": "sovleplenib",
+     "value": 48,
+     "note": "ESLIM-01, durable response weeks 5 to 24, n=126; placebo 0%"
+    },
+    {
+     "drug": "rilzabrutinib",
+     "value": 23.3,
+     "note": "LUNA 3, durable response, 31/133; placebo 0%"
+    },
+    {
+     "drug": "efgartigimod",
+     "value": 22,
+     "note": "ADVANCE IV, sustained response in chronic ITP, 17/78; placebo 5%. SC version failed (13.7% vs 16.2%)"
+    },
+    {
+     "drug": "fostamatinib",
+     "value": 17,
+     "note": "FIT-1 and FIT-2 pooled stable response weeks 14 to 24, 17/101; placebo 2%"
+    }
+   ]
+  },
+  {
+   "name": "Diarrhea (all grades) on drug in placebo-controlled pivotal ITP trials",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Diarrhea is the signature adverse event of the kinase inhibitors; the label tables use different thresholds for listing events, and sovleplenib and cevidoplenib rates were not available. Different trial lengths and populations limit direct comparison.",
+   "values": [
+    {
+     "drug": "rilzabrutinib",
+     "value": 32,
+     "note": "LUNA 3, 24 weeks; placebo 10%"
+    },
+    {
+     "drug": "fostamatinib",
+     "value": 31,
+     "note": "FIT-1 and FIT-2 pooled label table; placebo 15%"
+    },
+    {
+     "drug": "eltrombopag",
+     "value": 9,
+     "note": "RAISE and other placebo-controlled ITP trials, label table; placebo 7%"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "AGIO",
+   "assetId": "cevidoplenib-itp",
+   "drug": "cevidoplenib",
+   "verdict": "Behind",
+   "summary": "Cevidoplenib missed the primary endpoint in its only controlled trial (n=60), Agios disclosed no response rates, and Phase 3 does not start until H1 2028, so a launch would come after 2031. It would enter against six approved or near-approved options with positive placebo-controlled data, including a same-class SYK inhibitor (sovleplenib) with a 48% durable response.",
+   "efficacyVs": "No positive controlled efficacy. Sovleplenib reached 48% durable response vs 0% (ESLIM-01), fostamatinib 17% vs 2%, rilzabrutinib 23% vs 0%. Cevidoplenib's patients were heavily pretreated (68% had 3 or more lines), which may explain some of the miss, but Agios gave no numbers to test that.",
+   "safetyVs": "Described as well tolerated with transient liver enzyme and gastrointestinal events, without rates. Fostamatinib has diarrhea 31%, hypertension 28% and ALT rises 11%; rilzabrutinib has diarrhea 32% and 4.5% discontinuation, so a cleaner profile is plausible but unproven.",
+   "convenienceVs": "Twice-daily oral tablets, the same convenience as Tavalisse and Wayrilz. TPO agonists need weekly injection (romiplostim) or once-daily dosing with food (avatrombopag), and ianalumab and mezagitamab offer finite antibody courses.",
+   "timingAndCommercial": "Fostamatinib (2018) and rilzabrutinib (2025) are already on market; Wayrilz and Tavalisse growth is slowing (Tavalisse Q3 2026 up 3%). Ianalumab, mezagitamab and sovleplenib are likely to reach patients first. Agios paid only $25M upfront and owes up to $140M in milestones, which limits the downside, but cites up to $1B peak US sales that the data do not yet support.",
+   "whatWouldChangeView": "Disclosure of response rates showing a dose-responsive durable response near 40% or better, an FDA-agreed Phase 3 design that excludes the missed endpoint, or a failure of competing SYK and BTK drugs. Evidence that manufacturing work will not slip the H1 2028 start would also help."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-12",
+   "dateLabel": "12 to 15 Dec 2026",
+   "company": "Rigel Pharmaceuticals",
+   "drug": "fostamatinib",
+   "event": "ASH 2026 annual meeting: three fostamatinib posters (combination use, 799-patient Japanese surveillance) and possible new ITP data from other sponsors.",
+   "whyItMatters": "Fostamatinib is the closest comparator for a SYK inhibitor, and ASH is where ianalumab, mezagitamab and sovleplenib follow-up data often appear."
+  },
+  {
+   "date": "2027-01-29",
+   "dateLabel": "Q1 2027 (estimate)",
+   "company": "Sanofi",
+   "drug": "rilzabrutinib",
+   "event": "First full-year Wayrilz sales disclosure in Sanofi FY2026 results (date estimated; Sanofi has not split Wayrilz sales in Q3 2026 materials seen).",
+   "whyItMatters": "Wayrilz uptake shows how much room a new oral second-line agent has against Tavalisse and TPO agonists."
+  },
+  {
+   "date": "2027-03-01",
+   "dateLabel": "H1 2027 (estimate)",
+   "company": "Novartis",
+   "drug": "ianalumab",
+   "event": "Topline results from VAYHIT1, the first-line Phase 3 (n=226); primary data collection finished 29 Oct 2026 and the endpoint is stable response off treatment at 12 months.",
+   "whyItMatters": "A positive result would support a remission-oriented 4-month course that undercuts the chronic-therapy model all oral drugs, including cevidoplenib, rely on."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "H1 2027 (estimate)",
+   "company": "HUTCHMED",
+   "drug": "sovleplenib",
+   "event": "China launch of Syvik after 19 Nov 2026 approval, and any announcement of a US or global pivotal ITP trial after the October 2026 orphan designation.",
+   "whyItMatters": "A same-class SYK inhibitor with a 48% durable response sets the efficacy bar cevidoplenib must clear, and could reach the US before cevidoplenib's Phase 3 starts."
+  },
+  {
+   "date": "2027-11-05",
+   "dateLabel": "Nov 2027",
+   "company": "Sanofi",
+   "drug": "rilzabrutinib",
+   "event": "Primary completion of the Phase 3 study of rilzabrutinib in ITP after first-line failure (NCT07007962, n=60).",
+   "whyItMatters": "Label-expansion or confirmatory data could extend Wayrilz earlier in the treatment sequence."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "2027 (estimate; filing not confirmed)",
+   "company": "Novartis",
+   "drug": "ianalumab",
+   "event": "Possible US and EU filing or decision for ianalumab plus eltrombopag in steroid-refractory ITP based on VAYHIT2 (NEJM Dec 2025); a managed access program is listed on ClinicalTrials.gov.",
+   "whyItMatters": "First approval of a finite-course B-cell depleting antibody would reset second-line expectations before cevidoplenib's Phase 3 even starts."
+  },
+  {
+   "date": "2028-03-16",
+   "dateLabel": "Mar 2028",
+   "company": "Takeda",
+   "drug": "mezagitamab",
+   "event": "Primary completion of the Phase 3 chronic ITP study (NCT06722235, n=171).",
+   "whyItMatters": "Confirmation of the 91% Phase 2 response at 600 mg would make a short subcutaneous course the main late-entry threat."
+  },
+  {
+   "date": "2028-05-31",
+   "dateLabel": "By mid-2028 (just after window)",
+   "company": "argenx",
+   "drug": "efgartigimod",
+   "event": "The IV Phase 3 (NCT06544499, n=69) has estimated primary completion in June 2028, after the failed subcutaneous ADVANCE SC.",
+   "whyItMatters": "A positive result would put an FcRn blocker with no liver or blood pressure monitoring back into the ITP market."
+  }
+ ],
+ "sources": [
+  {
+   "name": "DailyMed: Wayrilz (rilzabrutinib) label",
+   "date": "2025.08.26",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=95ffd367-9b0c-4f75-8487-5d8f3c0a5ad0"
+  },
+  {
+   "name": "DailyMed: Tavalisse (fostamatinib) label",
+   "date": "2025.11.05",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21149cc3-049b-43e2-b141-c9499160556c"
+  },
+  {
+   "name": "DailyMed: Nplate (romiplostim) label",
+   "date": "2026.06.23",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c45f9a58-37c1-4f76-8e36-97d38c577037"
+  },
+  {
+   "name": "DailyMed: Doptelet (avatrombopag) label",
+   "date": "2025.08.13",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2d5960d-6c18-46cc-86bd-089222b09852"
+  },
+  {
+   "name": "DailyMed: Promacta (eltrombopag) label",
+   "date": "2025.12.18",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7714a0ed-34bb-46e6-a0a5-b363908b22c2"
+  },
+  {
+   "name": "RAISE eltrombopag Phase 3, Lancet",
+   "date": "2010.08.23",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20739054/"
+  },
+  {
+   "name": "ADVANCE IV efgartigimod Phase 3, Lancet",
+   "date": "2023.09.28",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37778358/"
+  },
+  {
+   "name": "ClinicalTrials.gov: ADVANCE SC efgartigimod results (NCT04687072)",
+   "date": "2024.10.31",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04687072"
+  },
+  {
+   "name": "ClinicalTrials.gov: efgartigimod IV Phase 3 (NCT06544499)",
+   "date": "2026.05.01",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06544499"
+  },
+  {
+   "name": "ESLIM-01 sovleplenib Phase 3, Lancet Haematology",
+   "date": "2024.08.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38885672/"
+  },
+  {
+   "name": "Hutchmed news feed: Syvik China approval and US orphan designations",
+   "date": "2026.11.19",
+   "url": "https://www.stocktitan.net/news/HCM/"
+  },
+  {
+   "name": "ClinicalTrials.gov: VAYHIT2 ianalumab plus eltrombopag (NCT05653219); NEJM 2026;394:1503",
+   "date": "2025.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT05653219"
+  },
+  {
+   "name": "ClinicalTrials.gov: VAYHIT1 ianalumab first line (NCT05653349)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05653349"
+  },
+  {
+   "name": "PubMed: mezagitamab Phase 2 in ITP, NEJM 2026",
+   "date": "2026.04.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=mezagitamab+immune+thrombocytopenia"
+  },
+  {
+   "name": "ClinicalTrials.gov: mezagitamab Phase 3 chronic ITP (NCT06722235)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/study/NCT06722235"
+  },
+  {
+   "name": "ClinicalTrials.gov: Phase 2 and 3 ITP studies recruiting or active",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=immune+thrombocytopenia&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING&filter.advanced=AREA[Phase](PHASE2%20OR%20PHASE3)&pageSize=60"
+  },
+  {
+   "name": "LUNA 3 rilzabrutinib Phase 3, Blood 2025 (PMC full text)",
+   "date": "2025.06.12",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12824683/"
+  },
+  {
+   "name": "Wikipedia: Rilzabrutinib",
+   "url": "https://en.wikipedia.org/wiki/Rilzabrutinib"
+  },
+  {
+   "name": "Agios release: cevidoplenib license from Oscotec",
+   "date": "2026.06.01",
+   "url": "https://finviz.com/news/358313/agios-enters-exclusive-global-license-agreement-with-oscotec-to-develop-and-commercialize-next-generation-syk-inhibitor-cevidoplenib"
+  },
+  {
+   "name": "Rigel Q3 2026 financial results (Tavalisse sales)",
+   "date": "2026.11.05",
+   "url": "https://finviz.com/news/417561/rigel-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Rigel Q4 and full-year 2025 results (Tavalisse sales)",
+   "url": "https://finviz.com/news/328783/rigel-provides-fourth-quarter-and-full-year-2025-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "Rigel press release index (Tavalisse ASH 2026 posters)",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/RIGL/"
+  },
+  {
+   "name": "Amgen Q4 and full-year 2025 results (Nplate sales)",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+  },
+  {
+   "name": "Novartis full-year 2025 release (Promacta sales)",
+   "date": "2026.02.04",
+   "url": "https://www.novartis.com/news/media-releases/novartis-delivered-high-single-digit-sales-growth-achieved-40-core-margin-and-further-advanced-pipeline-2025.md"
+  },
+  {
+   "name": "Sobi Q4 and full-year 2025 report (Doptelet Q4 sales)",
+   "date": "2026.02.05",
+   "url": "https://news.cision.com/swedish-orphan-biovitrum-ab/r/sobi-q4-and-fy-2025-report--closing-the-year-with-significant-growth-and-strategic-progress,c4302724"
+  },
+  {
+   "name": "Sanofi Q3 2025 release (Wayrilz EUR 1M launch quarter)",
+   "date": "2025.10.24",
+   "url": "https://live.euronext.com/en/products/equities/company-news/2025-10-24-press-release-q3-continued-sales-and-earnings-progress"
+  },
+  {
+   "name": "Sanofi: Wayrilz approved in EU",
+   "date": "2025.12.23",
+   "url": "https://live.euronext.com/en/products/equities/company-news/2025-12-23-press-release-sanofis-wayrilz-approved-eu-first-btk"
+  },
+  {
+   "name": "argenx news feed (Q3 2026 Vyvgart net sales)",
+   "date": "2026.10.22",
+   "url": "https://www.stocktitan.net/news/ARGX/"
+  }
+ ],
+ "researchNotes": "Tracked-drug figures for cevidoplenib match the Agios release of 1 Jun 2026; no contradicting primary source was found. Unverified or estimated items: (1) epidemiology figures are from memory; (2) US approval years for Tavalisse (2018), Nplate and Promacta (2008) and Doptelet in ITP (2021) are from memory; (3) Wayrilz sales were not found beyond EUR 1M in Q3 2025, so annualSalesUSDm is set to 0 as 'not disclosed', not 'not marketed'; (4) Doptelet value is Q4 2025 SEK 1,508M x4 at an assumed 9.5 SEK per USD and includes chronic liver disease use, because the full-year figure was not reachable; (5) Vyvgart value is Q3 2026 global net sales of $1.7B x4 across all indications, with no ITP sales; (6) sovleplenib 300 mg daily dose is from memory; (7) the Phase 3 regimen for mezagitamab and the ianalumab ITP filing timeline were not confirmed; ianalumab catalyst dates are estimates; (8) the Sanofi FY2026 results date is an estimate. Cross-trial caveats: response definitions and populations differ (see metric caveats). RAISE differs by source: the label reports 60% vs 10% sustained response, the Lancet abstract reports 79% vs 28% for any count of 50,000 to 400,000; the metric uses the label figure. Romiplostim's 49% is my pooled calculation from label counts. Mezagitamab's 91% (n=11 at 600 mg) is from a small Phase 2 with a looser response definition, so it is excluded from the bar chart. Sovleplenib is rated Phase 3 in the status field because its pivotal trial is done and it is approved in China, but it has no US registrational study. Left out: hetrombopag, orelabrutinib, zanubrutinib and CD38, CAR-T and complement approaches in Chinese investigator trials; pirtobrutinib (Phase 1/2), budoprutug, DZD8586, TQB3473 and CM313 (early or China-only); rituximab, IVIG and anti-D as generic or off-label standards. Efgartigimod approval in ITP outside the US (for example Japan) was not checked.",
+ "_verified": false,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "mezagitamab",
+    "company": "Takeda",
+    "stage": "Phase 2 complete (NCT04278924, n=41), Phase 3 ongoing (NCT06722235, n=171 est., recruiting, primary durable platelet response up to week 24, no results)",
+    "why": "Posted Phase 2 secondary result is platelet response (>=50,000 and >=20,000 above baseline on at least 2 visits) at weeks 16 and 32; 600 mg 10/11 (90.9%) vs placebo 3/13 (23.1%) at week 16. This is a point-in-time response, not a durable response over weeks 13 to 24 or 19 to 24, and the Phase 2 primary endpoint was safety."
+   },
+   {
+    "drug": "cevidoplenib",
+    "company": "Agios (licensed from Oscotec)",
+    "stage": "Phase 2 complete (NCT04056195, n=61)",
+    "why": "Posted primary endpoint is platelet response (>=30,000 and doubling) up to week 12; no durable or sustained response measure is posted."
+   },
+   {
+    "drug": "orelabrutinib",
+    "company": "InnoCare",
+    "stage": "Phase 2 published (Am J Hematol 2024, PMID 38546375); Phase 3 NCT06004856 (n=195 est., primary durable response rate, registry status unknown, last updated May 2024)",
+    "why": "PubMed record is a letter with no abstract and the paper is paywalled; the only 40% / 83% sustained figures seen were in a secondary report, so they were not verified or filed."
+   },
+   {
+    "drug": "zanubrutinib (investigator-initiated in ITP)",
+    "company": "BeiGene (study at Peking University People's Hospital)",
+    "stage": "Phase 2 single-arm (NCT05279872, n=20)",
+    "why": "Sustained response 35% (7/20) at 6-month follow-up follows an 80 mg daily 6-week course and an overall response defined as >=30 with doubling; single-arm, not the >=50 durable response measure."
+   },
+   {
+    "drug": "pirtobrutinib",
+    "company": "Eli Lilly",
+    "stage": "Phase 1/2 (NCT06721013), recruiting (record updated 23 Nov 2026)",
+    "why": "No results reported; Phase 2 efficacy vs placebo to week 24, primary completion estimated Feb 2028."
+   },
+   {
+    "drug": "budoprutug",
+    "company": "Climb Bio",
+    "stage": "Phase 1b/2a (NCT07043946), recruiting",
+    "why": "No results posted; primary endpoint is adverse events up to week 48, primary completion estimated Aug 2027."
+   },
+   {
+    "drug": "CM313 SC (same drug, SC Phase 2)",
+    "company": "Keymed Biosciences",
+    "stage": "Phase 2 (NCT06594146), active not recruiting (record last updated Apr 2025)",
+    "why": "No results posted; primary outcome is adverse events up to week 16."
+   },
+   {
+    "drug": "CM313",
+    "company": "Keymed Biosciences (Greater China; ex-Greater China rights licensed to Timberlyne Therapeutics in Jan 2025). The IV randomized trial was run by the Institute of Hematology & Blood Diseases Hospital, CAMS/PUMC, Tianjin",
+    "stage": "Phase 2",
+    "why": "Randomized Phase 2 (30 patients on drug): 50% held a platelet count of 50 or more at four of the last six visits, against 7% on placebo. That is a post hoc measure taken in weeks 19 to 24, after dosing ended at week 8, not the on-treatment durable response the class measure uses."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "DZD8586, tafasitamab, NVG-2089, ESG206, CM336, CID-103 (grouped notComparable row)",
+    "why": "The draft asserted these have registered ITP studies with no results, but none of them could be confirmed from a source opened in this pass, so the row was removed rather than carried forward unverified."
+   },
+   {
+    "drug": "CM313 long-term sustained response 60% (18/30)",
+    "why": "Not filed: the pre-specified definition (>=30 x10^9/L with doubling, 6 of 8 visits, weeks 17 to 24) uses a 30 threshold and is not the same measure as the >=50 durable response metric."
+   }
+  ],
+  "notes": "Romiplostim already carries a value (49%, pooled 6 of the last 8 weeks at >=50 on drug) on the durable or sustained response metric, so no new metric was needed; the diarrhea metric has no drug-to-beat value and was not used. Re-checked CM313 against the BMJ full text and both registry records. The 50% value (15/30) is a post hoc 4-of-6-visit endpoint (weeks 19 to 24) that matches efgartigimod's filed definition, was reached off treatment after an 8-week course, and sits at or just above romiplostim's 49% only on a different definition, so it is a loose comparison; it is retained with those caveats stated. Corrections to the draft: the registry records were last updated Dec 2024 and Apr 2025 (not Nov 2026), so CM313's current program status rests on the Keymed 26 Mar 2026 annual results rather than the registry. Mezagitamab and cevidoplenib are already in the class drug list but have no value on this metric. Not verified in this pass and therefore removed: the grouped Phase 1/2 programs DZD8586, tafasitamab, NVG-2089, ESG206, CM336 and CID-103 (note that Keymed's Mar 2026 release states CM336/OM336 is expected to enter registrational studies in 2027). Missing: orelabrutinib primary-source numbers (paywalled) and any CM313 ASH 2026 or later company data. No web search was used."
+ }
+}

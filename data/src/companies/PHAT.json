@@ -1,0 +1,587 @@
+{
+ "ticker": "PHAT",
+ "name": "Phathom Pharmaceuticals Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Florham Park, New Jersey",
+ "website": "https://www.phathompharma.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR 8-K list (latest 2026.11.18, item 5.02, principal accounting officer resignation) and the stocktitan and finviz headline lists through 2026.11.24 show none. The 13D clarification dates from 2025.08.20; 13D/A and 13G/A amendments filed 2026.11.02 and 2026.11.10 were not opened.",
+ "profile": "commercial_stage",
+ "oneLiner": "Phathom sells VOQUEZNA (vonoprazan), a potassium-competitive acid blocker for erosive and non-erosive GERD (gastroesophageal reflux disease) and H. pylori infection, in the US under a license from Takeda.",
+ "whyOnList": "At $5.645 the stock is down 63% in a year, and its enterprise value of about $837M is 2.6x the midpoint of 2026 revenue guidance ($310-325M) at an 80% gross margin. My approximate model value is $6.7 a share, 19% above the price, but equity sits behind $562M of debt and an exclusivity lawsuit. Dated events that can move it: EoE (eosinophilic esophagitis) Phase 2 data in December 2026, the rival tegoprazan FDA decision (about January 2027), 2027 guidance in late February 2027, and the FDA and court rulings on exclusivity from 2027 to early 2028.",
+ "therapeuticAreas": [
+  "Gastroenterology",
+  "GERD and acid-related disease"
+ ],
+ "market": {
+  "price": 5.645,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 458.9,
+  "sharesBasicM": 81.29,
+  "sharesDilutedM": 89.1,
+  "sharesNote": "Basic 81,291,520 common shares per the 10-Q cover as of 2026.10.27 (one class). Diluted adds 3.86M pre-funded warrants (10-Q: 3,859,000 sold since inception, Jan 2026 tranche of 1,250,078 unexercised; total warrants reserved 3,950,228 includes the Hercules warrant for 74,782 shares at $33.43, out of the money), about 0.7M net shares from in-the-money options (7,178,108 outstanding at a $8.58 average strike, 3,840,956 exercisable at $9.73; in-the-money share is an estimate: 20% at a $3 average strike), and 3.21M unvested RSUs (2,819,774) and PSUs (393,636) counted in full. The Takeda warrant (7,588,000 shares at $0.00004613, expires 2029.05.07 per the 10-Q) is not in the 10-Q reserved-share table and the Q3 weighted-average share count (84.89M) matches basic plus pre-funded warrants only, so it appears to have been exercised earlier; I could not confirm this and excluded it. No convertible notes. The $150M Jefferies at-the-market program is unused. No financing has closed since 9/30, so cash is the 9/30 balance.",
+  "cashUSDm": 184.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 562.5,
+  "debtNote": "Hercules term loan principal $175.0M (carrying value $165.5M net of discount; floating cash interest at the greater of WSJ Prime + 3.10% or 9.85%; interest-only to December 2027, then 2.5% of original principal a month; scheduled principal $52.5M in 2028 and $126.0M in 2029; matures 2029.02.01) plus the revenue interest financing liability at its $387.5M carrying value. The revenue interest agreement (NovaQuest, Sagard, Hercules and OC III LVS LX LP) took $275M, charges 10% of net sales with step-downs until investors receive 200% of $275M, has paid $36.4M to date, and requires 100% of $275M to be paid by 2028.12.31 (cash gross-up if royalties fall short). Carrying value uses a 10.17% effective rate and is the best proxy for the present value of expected payments, so the royalty is not also deducted from margin. Stockanalysis shows $555.5M including leases. A $3.5M Hercules final fee is excluded.",
+  "quarterlyOpexUSDm": 66.4,
+  "runwayGuidance": "Management (Q3 2026 release): cash plus future operating cash flow should cover investments and all outstanding debt obligations without new debt or equity; positive cash flow from operations for the second consecutive quarter; durable cash-flow positivity expected in 2027 (Q4 2025 release). Covenants per the 10-Q: Hercules minimum cash of 20% of principal (about $35M) plus a performance test (market cap above $900M, or cash of 50% of principal, or net product revenue at 75% of 2026 projections); revenue interest minimum cash of $119.3M from 2026.10.01, stepping to 75% from 2027.10.01 and 100% from 2028.10.01 of a reference amount (implied $238.6M; definition not read).",
+  "ltmRevenueUSDm": 274.9,
+  "consensusPriceTargetUSD": 19.65,
+  "analystRatingSummary": "11 analysts (S&P Global via stockanalysis.com): 8 Strong Buy, 2 Buy, 1 Hold, 0 Sell; mean target $19.65, median $21.50, range $7.50 (Leerink) to $29, Nov 2026. Recent: Barclays $14 to $10 (2026.11.18), Leerink $10 to $7.50 (2026.11.02), Guggenheim $22 and H.C. Wainwright $26 reiterated 2026.10.30. Finviz counts 13 analysts."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No royalty interests, listed stakes or priority review vouchers found.",
+ "thesis": {
+  "bull": [
+   "VOQUEZNA revenue grows from $338.9M annualised (Q3 2026) toward $1.0B as covered prescriptions rise 19% to 24% a quarter (Q3 +19%, Q2 +24%) and the BlinkRx $0 copay (2026.11.03) and prior-authorization assistance reduce access friction. Consensus 2027 revenue is $488M.",
+   "FDA keeps its June 2025 decision, BDR and Saba lose, and NCE exclusivity runs to 2032.05.03, leaving about 5 years of branded sales after the ramp. Cantor sees a low chance of reversal.",
+   "Operating cash flow turned positive in Q2 and Q3 2026 and management guides to cash-flow positivity in 2027, so the Hercules loan and the revenue interest agreement can be paid mostly from operations.",
+   "Positive EoE Phase 2 data (December 2026) or as-needed NERD Phase 3 data (Q1 2028) would widen the label, though both add little value because exclusivity is short at their launch dates.",
+   "At $5.645 the enterprise value of about $837M is 2.6x 2026 revenue guidance for a drug with an 80% gross margin."
+  ],
+  "bear": [
+   "BDR and Saba succeed or the FDA reverses itself after reopening the question (docket FDA-2026-N-13038); generic vonoprazan could then be approved from 2028 to 2030 (composition patent expires August 2028 without extension, about April 2030 with the 607-day extension, formulation patent August 2030) with $562M of debt outstanding.",
+   "Growth is slowing from workflow friction: 2026 revenue guidance was cut to $310-325M from $320-345M on 2026.07.30 (stock fell 22%) and Q3 revenue grew 14% sequentially against 27% in Q2, 1.7% below consensus.",
+   "GERD is a genericised market where cheap PPIs are the default and payers use step edits; Sebela's tegoprazan could be approved as early as January 2027.",
+   "Leverage: the revenue interest agreement needs 100% of $275M paid by 2028.12.31 (only $36.4M paid so far, so a cash gross-up is likely), its cash hold steps up in 2027 and 2028, and the term loan amortises from January 2028, so a 2028 refinancing or equity raise is likely.",
+   "GAAP profit is not yet reached (nine-month operating loss $19.5M, net loss $61.8M), and the principal accounting officer resigns effective 2026.12.04 with no successor named."
+  ],
+  "keyDebate": "Does VOQUEZNA keep US exclusivity to May 2032 and reach about $1.0B of sales, or does the BDR challenge cut that runway to 2029-2030 and leave equity holders behind $562M of debt?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Topline 12-week blinded results of Phase 2 pHalcon-EoE-201 (vonoprazan 20 mg vs placebo, n=95) in eosinophilic esophagitis; 12-week primary completion was 2026.09.11 (actual) per ClinicalTrials.gov; company guides topline in Q4 2026",
+   "assetId": "vonoprazan-eoe",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Placebo-adjusted share of patients with peak eosinophil count below 15 per high-power field at week 12 of at least 30 points with p<0.05, plus a dysphagia-days benefit; PPIs historically clear about 50% of EoE patients versus about 10% on placebo (my recollection of published meta-analyses, not fetched).",
+   "sourceUrl": "https://www.stocktitan.net/news/PHAT/phathom-pharmaceuticals-reports-third-quarter-2026-financial-results-1h960v4txzdz.html"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "estimated",
+   "event": "FDA decision on a rival potassium-competitive acid blocker (tegoprazan, Sebela; NDA submitted 2026.01.12). A 12-month standard review of a new molecular entity gives about 2027.01.12 (my inference; no target date published); an Earnings Whispers article on the Q3 results says approval could come as early as January 2027, and Leerink cites Q1 2027. posPct is the chance the outcome is good for PHAT (no first-cycle approval).",
+   "assetId": "vonoprazan-gerd-hpylori",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 15,
+   "winLooksLike": "For PHAT a good outcome is a complete response letter or a narrow label; a clean approval with a 2027 launch ends VOQUEZNA's first-in-class position (probability about 85%). Management argues a second entrant expands the category.",
+   "sourceUrl": "https://www.sebelapharma.com/news-and-events"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-02-25",
+   "dateLabel": "late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with first 2027 guidance (last year's report came Thursday 2026.02.26)",
+   "assetId": "vonoprazan-gerd-hpylori",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Q4 revenue of at least $95M (guidance implies $92.7M to $107.7M), 2027 revenue guidance of $450M or more (consensus $488M), and a third straight quarter of positive operating cash flow. The 2026.07.30 guidance cut caused a 22% one-day fall.",
+   "sourceUrl": "https://finviz.com/news/323039/phathom-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-financial-results-and-provides-2026-financial-guidance"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "estimated",
+   "event": "Company decision on an EoE Phase 3 after the Phase 2 topline (no company guidance; my inference)",
+   "assetId": "vonoprazan-eoe",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "Company commits to a Phase 3 after FDA feedback on endpoints; with under 1 year of exclusivity left at a 2031 launch, a decision not to proceed is a rational outcome."
+  },
+  {
+   "date": "2027-04-29",
+   "windowEnd": "2027-04-29",
+   "dateLabel": "late Apr 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results (last year's report came Thursday 2026.04.30)",
+   "assetId": "vonoprazan-gerd-hpylori",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Revenue of $105M or more with covered prescriptions up at least 10% a quarter and positive operating cash flow."
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "estimated",
+   "event": "FDA response on docket FDA-2026-N-13038 (comments closed 2026.11.23) on whether to keep recognising 10 years of NCE exclusivity for VOQUEZNA to 2032.05.03; no date announced",
+   "assetId": "vonoprazan-gerd-hpylori",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "FDA reaffirms its 2025.06.06 decision and the Orange Book keeps exclusivity to 2032.05.03; a reversal would open ANDA approval as early as 2027 and put equity value near $3 a share in my downside case.",
+   "sourceUrl": "https://www.stocktitan.net/news/PHAT/phathom-pharmaceuticals-provides-update-on-fda-hl7zzhuy7gy8.html"
+  },
+  {
+   "date": "2027-07-29",
+   "windowEnd": "2027-07-29",
+   "dateLabel": "late Jul 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results (last year's report came Thursday 2026.07.30)",
+   "assetId": "vonoprazan-gerd-hpylori",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Revenue of $115M or more, first GAAP operating profit, and growth that survives any rival launch."
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-10-01",
+   "dateLabel": "1 Oct 2027",
+   "certainty": "fixed",
+   "event": "Revenue interest agreement minimum cash requirement steps up from 50% to 75% of the reference amount (about $179M if the reference stays at the implied $238.6M; my arithmetic). posPct is the chance Phathom meets it without raising capital.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Cash at 2027 Q3 end stays above about $179M while operating cash flow is positive; a shortfall forces a raise or waiver.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526436961/R14.htm"
+  },
+  {
+   "date": "2027-10-28",
+   "windowEnd": "2027-10-28",
+   "dateLabel": "late Oct 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results (last year's report came Thursday 2026.10.29)",
+   "assetId": "vonoprazan-gerd-hpylori",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Revenue of $135M or more and sustained positive free cash flow."
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027 to Q1 2028",
+   "certainty": "estimated",
+   "event": "US District Court for D.C. ruling on the BDR (and related Saba) challenge to the FDA's exclusivity decision; BDR sued 2026.10.21 to 2026.10.23, Phathom's intervention was granted per its Q3 release (2026.10.26); no schedule published and appeals could extend it (my inference on timing)",
+   "assetId": "vonoprazan-gerd-hpylori",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "Court upholds the FDA decision and exclusivity to 2032.05.03; a loss cuts about 3 years of branded sales.",
+   "sourceUrl": "https://www.stocktitan.net/news/PHAT/phathom-pharmaceuticals-provides-update-on-litigation-filed-by-bdr-r2au1hoswp3r.html"
+  },
+  {
+   "date": "2028-01-01",
+   "windowEnd": "2028-01-31",
+   "dateLabel": "Jan 2028",
+   "certainty": "fixed",
+   "event": "Hercules term loan interest-only period ends December 2027; monthly principal of 2.5% of original principal ($4.4M a month, $52.5M in 2028) starts",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Paid from operating cash flow with cash above covenant levels; a refinancing announced before this date would lower the risk.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526436961/R13.htm"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028",
+   "certainty": "guided",
+   "event": "Topline results of Phase 3 pHalcon-NERD-302 (as-needed vonoprazan 10 mg vs placebo, n about 500); ClinicalTrials.gov lists primary completion 2027.10.20 (estimated)",
+   "assetId": "vonoprazan-nerd-as-needed",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Statistically significant gain in the share of treated heartburn episodes with complete relief at 2 hours sustained for 24 hours, up to week 12, supporting an as-needed label.",
+   "sourceUrl": "https://finviz.com/news/396383/phathom-pharmaceuticals-announces-initiation-of-registrational-phase-3-study-of-voquezna-vonoprazan-for-as-needed-treatment-of-non-erosive-gerd"
+  },
+  {
+   "date": "2028-02-24",
+   "windowEnd": "2028-02-24",
+   "dateLabel": "late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results with 2028 guidance",
+   "assetId": "vonoprazan-gerd-hpylori",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "2027 revenue of $450M or more, 2028 guidance near the roughly $676M consensus (unverified), and a funded plan for the 2028 debt payments."
+  },
+  {
+   "date": "2028-04-27",
+   "windowEnd": "2028-04-27",
+   "dateLabel": "late Apr 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results",
+   "assetId": "vonoprazan-gerd-hpylori",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Revenue of $150M or more and a funded plan for the revenue interest minimum payment due 2028.12.31."
+  }
+ ],
+ "assets": [
+  {
+   "id": "vonoprazan-gerd-hpylori",
+   "drug": "vonoprazan",
+   "brand": "VOQUEZNA (tablets; DUAL PAK and TRIPLE PAK for H. pylori)",
+   "codes": "TAK-438; vonoprazan fumarate",
+   "indication": "Erosive esophagitis healing and maintenance, heartburn in non-erosive GERD, H. pylori infection (US)",
+   "modality": "small molecule",
+   "target": "H+/K+ ATPase (proton pump), potassium-competitive acid blocker",
+   "mechanism": "Blocks gastric acid secretion by competing with potassium at the proton pump, giving faster and longer acid suppression than proton pump inhibitors.",
+   "stage": "Approved",
+   "stageDetail": "Marketed in the US: Paks for H. pylori approved 2022.05.03, erosive esophagitis tablets approved in Q4 2023 (launch date unverified), non-erosive GERD heartburn approved 2024.07.17. Q3 2026 net revenue $84.7M, up 71% year over year and 14% quarter over quarter; over 2M prescriptions filled through 2026.10.16.",
+   "designations": "QIDP (qualified infectious disease product) designation for the Paks (May 2021); NCE exclusivity to 2032.05.03 (5 years plus 5-year GAIN Act extension, Orange Book corrected June 2025; under legal challenge); 607-day patent term extension on the composition-of-matter patent (enforceability for tablets uncertain).",
+   "rights": "Phathom owns US, Europe and Canada rights under the 2019 Takeda license; Takeda keeps the rest of the world. Phathom owes Takeda tiered royalties averaging in the low double digits and up to $250M of sales milestones (how much is already paid: not found). A revenue interest agreement (NovaQuest, Sagard, Hercules and OC III LVS LX LP) takes 10% of net sales (step-downs apply) until investors receive 200% of the $275M funded.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Gross margin about 80% (guided; Q3 2026: 78.3%), with Takeda royalties assumed to sit in cost of revenue. Steady-state SG&A plus R&D about 33% of $1.0B sales (2026 non-GAAP opex guide $235-245M on about $317M) and about 2 points for Takeda sales milestones ($250M maximum, about 4% of roughly $5.8B of remaining sales to loss of exclusivity, discounted): 80 - 33 - 2 = 45. The 10% revenue interest royalty is not deducted because the liability is counted in debt.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Consensus 2027 revenue is $488.0M (stockanalysis, verified); 2030 $947.6M and 2032 $1,185M come from the draft's earlier notes and are unverified. Set at $1.0B, below the unverified 2032 figure, because the 2026 guidance cut shows a slower ramp. Check: about 4.5M prescriptions a year at about $223 net per script (Q3 $84.7M over about 380K scripts) is $1.0B, versus about 1.5M scripts annualised now. US only; no Europe or Canada plan.",
+   "currentAnnualSalesUSDm": 338.9,
+   "launchYear": 2023.9,
+   "yearsToPeak": 7,
+   "loeYear": 2031.4,
+   "loeBasis": "Statutory exclusivity ends 2032.05.03 (2032.34) but is under challenge by BDR and Saba. Probability-weighted: 70% x 2032.34 plus 30% x 2029.3 gives 2031.4. The downside date sits between the composition patent expiry without extension (August 2028, 2028.6) and with the 607-day extension (about April 2030, 2030.3), allowing for patent litigation stays. Launch year 2023.9 is the tablet launch after the Q4 2023 erosive esophagitis approval (launch date not seen in a fetched page).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US for all listed indications. The next decisive event is the FDA response on exclusivity: FDA granted the citizen petition on 2025.06.06, and Cantor sees a low chance of reversal, but FDA opened a new public docket on 2026.10.23 after BDR sued, and the GAIN Act extension is the target of the suit. I put 80% on FDA keeping its decision and 88% on the court upholding it, about 70% that exclusivity holds to 2032 (the draft used 75%).",
+   "keyTrial": "PHALCON-EE, Phase 3, n=1,024 healing phase and 878 maintenance, double-blind vonoprazan 20 mg vs lansoprazole 30 mg for up to 8 weeks, then 10 mg or 20 mg vs lansoprazole 15 mg for 24 weeks (NCT04124926). Also PHALCON-NERD-301 (n=776, placebo-controlled, 4 weeks) and PHALCON-HP (n=1,046, H. pylori).",
+   "efficacy": "Erosive esophagitis healing by week 8: 92.9% vs 84.6% (difference 8.3 points, 95% CI 4.5 to 12.2; noninferior, exploratory superiority); LA grade C/D healing at week 2: difference 17.6 points (7.4 to 27.4). Maintenance at week 24 vs lansoprazole 15 mg: 20 mg +8.7 points (1.8 to 15.5), 10 mg +7.2 points (0.2 to 14.1); label shows 79% vs 72% for 10 mg. NERD: 45% vs 28% heartburn-free days through week 4 (difference 17 points, 95% CI 12 to 22, p<0.001). H. pylori triple therapy: 85% vs 79% eradication in non-resistant strains, 81% vs 69% in all randomized patients, 66% vs 32% in clarithromycin-resistant strains.",
+   "safety": "No boxed warning. Label adverse reactions at 2-3% in the healing trial (n=514 vs 510): gastritis 3%, diarrhea, abdominal distension, abdominal pain and nausea 2% each; NERD adverse reactions about 2% each. Warnings: gastric malignancy, acute tubulointerstitial nephritis, C. difficile diarrhea, fracture, severe cutaneous reactions, vitamin B12 and magnesium deficiency, chromogranin A test interference, fundic gland polyps. Contraindicated with rilpivirine. No clinical hold found; discontinuation rates not read.",
+   "evidenceGaps": "No head-to-head against esomeprazole or other first-line PPIs, which payers ask for, and no outcomes data. Real-world adoption is limited by prior authorization and step edits, especially in milder GERD.",
+   "nextCatalyst": "Tegoprazan FDA decision, about 2027.01.12 (estimated); Q4 2026 results with 2027 guidance, about 2027.02.25; FDA response on the exclusivity docket (H1 2027) and court ruling (Q4 2027 to Q1 2028).",
+   "competition": "Generic PPIs (omeprazole, esomeprazole, pantoprazole) hold most GERD volume at low cost. Sebela's tegoprazan filed an NDA on 2026.01.12 with positive Phase 3 erosive, maintenance and NERD data and could be approved as early as January 2027. Cinclus's linaprazan glurate has a completed Phase 3 erosive esophagitis trial vs lansoprazole (primary completion 2026.09.28 per ClinicalTrials.gov, results not found) and Daewoong's fexuprazan has no US filing found. VOQUEZNA beat lansoprazole in PHALCON-EE, but no head-to-head data exist against other acid blockers.",
+   "categoryName": "GERD: potassium-competitive acid blockers",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "Tegoprazan (Sebela), fexuprazan (Daewoong), linaprazan glurate (Cinclus Pharma), esomeprazole/Nexium (generic), omeprazole (generic), pantoprazole (generic), Talicia (RedHill; H. pylori)",
+   "risks": [
+    "Loss or shortening of NCE exclusivity to 2032 through the BDR and Saba suits or an FDA reversal",
+    "Slow prescription conversion from prior authorization and step edits against cheap PPIs",
+    "Rival acid blocker launch in 2027 and net price pressure (gross-to-net 55-59%)",
+    "Revenue interest and Hercules debt service from 2028 with covenant cash holds"
+   ],
+   "sources": [
+    {
+     "name": "Phathom Q3 2026 results press release",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/PHAT/phathom-pharmaceuticals-reports-third-quarter-2026-financial-results-1h960v4txzdz.html"
+    },
+    {
+     "name": "DailyMed VOQUEZNA label (revised 11/2025)",
+     "date": "2026.07.16",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cc52ac5-77ec-4d66-a770-762a1a960914"
+    },
+    {
+     "name": "PubMed 36228734, Gastroenterology 2023, vonoprazan vs lansoprazole in erosive esophagitis",
+     "date": "2022.10.10",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=36228734"
+    },
+    {
+     "name": "Phathom FDA litigation update",
+     "date": "2026.10.26",
+     "url": "https://www.stocktitan.net/news/PHAT/phathom-pharmaceuticals-provides-update-on-fda-hl7zzhuy7gy8.html"
+    },
+    {
+     "name": "Phathom 10-K FY2025 (patents, Takeda license, exclusivity)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526073379/phat-20251231.htm"
+    },
+    {
+     "name": "Phathom 10-Q Note 6, revenue interest financing",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526436961/R14.htm"
+    }
+   ]
+  },
+  {
+   "id": "vonoprazan-nerd-as-needed",
+   "drug": "vonoprazan",
+   "brand": "VOQUEZNA",
+   "codes": "pHalcon-NERD-302",
+   "indication": "As-needed treatment of heartburn in non-erosive GERD (label expansion)",
+   "modality": "small molecule",
+   "target": "H+/K+ ATPase (proton pump), potassium-competitive acid blocker",
+   "mechanism": "Same acid blocker, dosed 10 mg as needed instead of daily, using its fast onset to relieve heartburn episodes.",
+   "stage": "Phase 3",
+   "stageDetail": "Registrational Phase 3 first subject dosed 2026.09.29 (ClinicalTrials.gov start 2026.09.25); about 500 patients at about 80 US sites; primary completion 2027.10.20 (estimated); topline guided for Q1 2028.",
+   "designations": "None.",
+   "rights": "Phathom owns US rights; Takeda royalties apply.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Same economics as the marketed line (80% gross margin, 33% opex, 2 points of Takeda milestones) with little added selling cost, so 45; revenue interest royalty excluded because it is counted in debt.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "Incremental sales only (not in the VOQUEZNA line): assumes about 600K US patients on as-needed use at about $330 a year net. My estimate; no analyst figure found and the US NERD patient count is unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.6,
+   "yearsToPeak": 4,
+   "loeYear": 2031.4,
+   "loeBasis": "Same as the marketed line: 2032.05.03 statutory exclusivity, probability-weighted to 2031.4. Any 3-year new-indication exclusivity would not extend molecule exclusivity.",
+   "remainingDevCostUSDm": 35,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate about 55%. Raised by the positive daily-dose NERD Phase 3 (45% vs 28% heartburn-free days, p<0.001) and a validated mechanism; lowered by a new patient-reported episodic endpoint, no as-needed Phase 2 data found, and a 4-week open-label run-in that enriches responders. Approval after a positive readout is about 90% (supplemental filing).",
+   "keyTrial": "pHalcon-NERD-302, Phase 3, n about 500, randomised double-blind vonoprazan 10 mg as needed vs placebo as needed through 24 weeks after a 4-week open-label daily run-in; heartburn at least 4 days a week at entry (NCT07752407).",
+   "efficacy": "No Phase 3 as-needed data yet. Primary endpoint: percentage of treated heartburn episodes with complete relief at 2 hours sustained for 24 hours, up to week 12. Daily 10 mg NERD-301: 45% vs 28% heartburn-free days (label).",
+   "safety": "No new signal expected; daily-dose NERD adverse reactions about 2% each (abdominal pain, constipation, diarrhea, nausea, urinary tract infection).",
+   "evidenceGaps": "As-needed Phase 2 data not found; payer value of as-needed use unproven; effect against placebo on a new endpoint is untested in Phase 3.",
+   "nextCatalyst": "Topline results Q1 2028 (estimated mid-February to March 2028).",
+   "competition": "No US acid suppressant carries an as-needed NERD label; OTC H2 blockers and PPIs are used as needed off label. Sebela announced positive Phase 3 tegoprazan NERD data for presentation at ACG 2026 (announced 2026.10.12) and could compete.",
+   "categoryName": "Non-erosive GERD: as-needed acid suppression",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "Tegoprazan (Sebela), esomeprazole (generic), omeprazole (generic), famotidine (generic OTC), Gaviscon (Reckitt)",
+   "risks": [
+    "New endpoint may not be accepted or may miss",
+    "Only about 2 years of exclusivity left at launch, so value is small",
+    "Cannibalises daily-dose sales"
+   ],
+   "sources": [
+    {
+     "name": "Phathom starts Phase 3 as-needed NERD study",
+     "date": "2026.09.29",
+     "url": "https://finviz.com/news/396383/phathom-pharmaceuticals-announces-initiation-of-registrational-phase-3-study-of-voquezna-vonoprazan-for-as-needed-treatment-of-non-erosive-gerd"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07752407",
+     "date": "2026.11.19",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07752407"
+    }
+   ]
+  },
+  {
+   "id": "vonoprazan-eoe",
+   "drug": "vonoprazan",
+   "brand": "VOQUEZNA",
+   "codes": "pHalcon-EoE-201",
+   "indication": "Eosinophilic esophagitis in adults",
+   "modality": "small molecule",
+   "target": "H+/K+ ATPase (proton pump), potassium-competitive acid blocker",
+   "mechanism": "Deeper acid suppression may reduce acid-driven esophageal inflammation in the roughly half of EoE patients who respond to PPIs.",
+   "stage": "Phase 2",
+   "stageDetail": "Enrollment of 95 patients completed 2026.06.23; 12-week primary completion 2026.09.11 (actual); study completion December 2026 (estimated); topline from the 12-week blinded part guided for Q4 2026.",
+   "designations": "None.",
+   "rights": "Phathom owns US rights; Takeda royalties apply.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Same cost structure as the marketed line; revenue interest royalty excluded because it is counted in debt.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "Incremental sales: about 200K diagnosed US adults, 15% share, about $5K net a year (my estimate; no analyst figure found); Dupixent and Eohilia are the benchmarks. Much EoE use already occurs off label with PPIs.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 4,
+   "loeYear": 2031.4,
+   "loeBasis": "Same as the marketed line (probability-weighted 2031.4; statutory 2032.05.03). A pediatric extension is not modelled and no pediatric written request was found.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 15,
+   "posRationale": "Phase 2 to approval base rate about 15%. No human EoE proof of concept for vonoprazan yet, but PPIs clear eosinophils in about half of EoE patients versus about 10% on placebo, so a win on a placebo-controlled histologic endpoint is likely (65%). Approval then needs a successful Phase 3 (about 60%) and FDA acceptance, giving about 25% cumulative.",
+   "keyTrial": "pHalcon-EoE-201, Phase 2, n=95, randomised double-blind vonoprazan 20 mg daily vs placebo for 12 weeks, then 12 weeks of vonoprazan 20 mg in both arms (NCT06851559).",
+   "efficacy": "No data yet. Primary endpoint: participants at week 12 with peak esophageal eosinophil count below 15 per high-power field. Secondary: dysphagia days, EoE Endoscopic Reference Score, peak eosinophil count.",
+   "safety": "No EoE-specific data; marketed-dose safety as above.",
+   "evidenceGaps": "No human EoE proof of concept for a potassium-competitive acid blocker; Phase 3 design, pediatric plan and FDA endpoint feedback not yet agreed.",
+   "nextCatalyst": "Topline 12-week results, Q4 2026 (estimated 2026.12.15).",
+   "competition": "Dupixent (Regeneron/Sanofi) and Eohilia (budesonide, Takeda) are approved; PPIs are first-line off label and generic. BMS's cendakimab and AstraZeneca's tezepelumab have completed Phase 3 trials (filing and result status unverified). Vonoprazan would compete as an oral once-daily option but must beat cheap PPIs on value.",
+   "categoryName": "Eosinophilic esophagitis",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "Dupixent (Regeneron/Sanofi), Eohilia budesonide oral suspension (Takeda), generic PPIs used off label (omeprazole, esomeprazole), cendakimab (BMS), tezepelumab (AstraZeneca/Amgen), barzolvolimab (Celldex)",
+   "risks": [
+    "Phase 2 may miss the histologic endpoint",
+    "Little exclusivity remains by 2031, so the economics may not justify Phase 3",
+    "Cheap generic PPIs set a low price anchor"
+   ],
+   "sources": [
+    {
+     "name": "Phathom completes enrollment in EoE Phase 2",
+     "date": "2026.06.23",
+     "url": "https://finviz.com/news/363270/phathom-pharmaceuticals-completes-patient-enrollment-ahead-of-schedule-in-phase-2-phalcon-eoe-201-study-of-voquezna-vonoprazan-in-eosinophilic-esophagitis-eoe"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06851559",
+     "date": "2026.10.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06851559"
+    },
+    {
+     "name": "Phathom Q3 2026 results press release (Q4 2026 topline guidance)",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/PHAT/phathom-pharmaceuticals-reports-third-quarter-2026-financial-results-1h960v4txzdz.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Phathom Q3 2026 results press release",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/PHAT/phathom-pharmaceuticals-reports-third-quarter-2026-financial-results-1h960v4txzdz.html"
+  },
+  {
+   "name": "Phathom 10-Q for quarter ended 2026.09.30",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526436961/phat-20260930.htm"
+  },
+  {
+   "name": "Phathom 10-Q Note 5, debt (Hercules term loan)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526436961/R13.htm"
+  },
+  {
+   "name": "Phathom 10-Q Note 7, stockholders' equity (warrants, options, RSUs)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526436961/R15.htm"
+  },
+  {
+   "name": "Phathom 10-K FY2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526073379/phat-20251231.htm"
+  },
+  {
+   "name": "Phathom 8-K (VP Finance and principal accounting officer resignation)",
+   "date": "2026.11.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526467065/d158794d8k.htm"
+  },
+  {
+   "name": "Phathom Q2 2026 results press release (guidance cut)",
+   "date": "2026.07.30",
+   "url": "https://finviz.com/news/374794/phathom-pharmaceuticals-reports-second-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "Phathom Q4 and FY2025 results and 2026 guidance",
+   "date": "2026.02.26",
+   "url": "https://finviz.com/news/323039/phathom-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-financial-results-and-provides-2026-financial-guidance"
+  },
+  {
+   "name": "Phathom prices $130M offering of common stock and pre-funded warrants",
+   "date": "2026.01.07",
+   "url": "https://finviz.com/news/270157/phathom-pharmaceuticals-announces-pricing-of-130-million-public-offering-of-common-stock-and-pre-funded-warrants"
+  },
+  {
+   "name": "BDR litigation update",
+   "date": "2026.10.23",
+   "url": "https://www.stocktitan.net/news/PHAT/phathom-pharmaceuticals-provides-update-on-litigation-filed-by-bdr-r2au1hoswp3r.html"
+  },
+  {
+   "name": "Phathom FDA litigation update",
+   "date": "2026.10.26",
+   "url": "https://www.stocktitan.net/news/PHAT/phathom-pharmaceuticals-provides-update-on-fda-hl7zzhuy7gy8.html"
+  },
+  {
+   "name": "Earnings Whispers: Phathom Q3 miss and exclusivity overhang (tegoprazan as early as January 2027)",
+   "date": "2026.10.29",
+   "url": "https://finviz.com/news/411751/phathom-misses-on-a-decelerating-quarter-as-cash-flow-progress-collides-with-a-new-voquezna-exclusivity-overhang"
+  },
+  {
+   "name": "Phathom to participate in Evercore healthcare conference (fireside chat 2026.12.01)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/PHAT/phathom-pharmaceuticals-to-participate-in-the-9th-annual-evercore-gjqomenr52eq.html"
+  },
+  {
+   "name": "Stockanalysis statistics",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/phat/statistics/"
+  },
+  {
+   "name": "Stockanalysis forecast",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/phat/forecast/"
+  },
+  {
+   "name": "Finviz quote and headline list",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=PHAT"
+  },
+  {
+   "name": "Yahoo Finance: Leerink initiates at Market Perform, rival acid blocker decision Q1 2027",
+   "date": "2026.09.09",
+   "url": "https://finance.yahoo.com/healthcare/articles/phat-stock-falls-7-leerink-172651753.html"
+  },
+  {
+   "name": "Yahoo Finance: PHAT worst day on BDR suit, Cantor comment",
+   "date": "2026.10.23",
+   "url": "https://finance.yahoo.com/healthcare/articles/phat-stock-eyes-worst-day-174521501.html"
+  },
+  {
+   "name": "Yahoo Finance: PHAT 22% fall on 2026.07.30",
+   "date": "2026.07.30",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/phat-stock-clocks-worst-day-220959234.html"
+  },
+  {
+   "name": "Sebela news page (tegoprazan NDA submitted 2026.01.12)",
+   "date": "2026.11.28",
+   "url": "https://www.sebelapharma.com/news-and-events"
+  }
+ ],
+ "researchNotes": "CORRECTIONS TO THE DRAFT: (1) The model value in the draft text ($8.5 a share, 1.7x market cap) did not match the model read-out ($6.25); I rebuilt it from corrected inputs (see below). (2) Pre-funded warrants are 3.86M, not 4.2M; RSUs and PSUs total 3.21M, not 3.0M (10-Q Note 7). (3) Cash covenants were wrong: the revenue interest minimum cash is $119.3M from 2026.10.01 (not $30M), stepping to 75% and 100% of a reference amount in 2027 and 2028; the Hercules minimum is 20% of principal (about $35M) plus a performance test. (4) The revenue interest investors are NovaQuest, Sagard, Hercules and OC III LVS LX LP; only $36.4M has been paid against the 100% minimum of $275M due 2028.12.31, so a gross-up is likely. My rough estimate: royalties of about 8-9% of sales on consensus revenue reach about $140M by end 2028, leaving a gross-up near $135M (unverified estimate). (5) Efficacy errors fixed: maintenance 79% vs 72% is the 10 mg arm (difference 7.2 points); the 20 mg difference is 8.7 points; safety omitted gastric malignancy, chromogranin A interference and the rilpivirine contraindication, and listed hypertension and 6% rates not in the label table. (6) NERD approval date is 2024.07.17, not 07.18. (7) The tegoprazan decision date moved from 2027.02.15 to about 2027.01.12 (12 months after the 2026.01.12 submission; Earnings Whispers says as early as January 2027). (8) The 2026.07.30 event was the first guidance cut, not a second. (9) Unsupported items removed: Craig-Hallum target cut, pediatric exclusivity as a catalyst, a positive as-needed Phase 2 study, the claim that FDA had not accepted the NERD endpoint for PPIs. (10) The principal accounting officer, not just a finance officer, resigned (effective 2026.12.04, no successor named). (11) yearsToPeak cut from 8 to 7 to fit the consensus path (2027 $488M verified; 2030 about $948M unverified); exclusivity-hold probability cut from 75% to 70% because FDA reopened the issue in a public docket; downside generic date 2029.3 retained.\\n\\nMODEL CHECK: the draft inputs read out at $975M for the marketed line and $6.25 a share. I scaled my own replication of the S-curve so the draft inputs reproduce that $975M, then re-ran with corrected inputs (peak $1.0B, 45% margin, 7 years to peak, loss of exclusivity 2031.4, 10.5% discount rate, 21% tax). Approximate result: marketed line about $1.04B, as-needed NERD about -$12M, EoE about -$27M; equity about $621M, or about $7.0 per diluted share (89.1M) against $5.645 (+24%). Scenarios per share: exclusivity holds to 2032.34 about $8.4; lost with generics from 2029.3 about $2.9; lost with generics from 2030.3 about $5.1; peak sales of $700M about $3.5 to $4.5. The price implies roughly a 35-40% chance of the favourable outcome against my 70%. A 10% change in marketed-line value moves equity about 17% because $562M of debt sits ahead of it. These are approximations of the tracker model, not its exact output. The gap to the $19.65 mean analyst target is not closed: the target appears to assume exclusivity holds, peak sales above $1.2B and no debt drag (my inference); the low target is $7.50 (Leerink), close to my base case.\\n\\nUNVERIFIED OR NOT FOUND: Takeda warrant status (appears exercised; see sharesNote); how many options are in the money; Takeda royalty tiers and milestones already paid; the revenue interest reference amount and royalty step-down thresholds; tegoprazan target action date; court schedule; whether the court granted intervention (the 2026.10.26 release says Phathom moved to intervene, the Q3 release and Earnings Whispers say it was granted; I used the later sources); consensus 2028 and 2030 revenue; tablet launch month; fexuprazan US plans; tezepelumab and cendakimab EoE outcomes; linaprazan glurate Phase 3 results. Short interest conflicts: 9.69M shares is 11.9% of shares outstanding and 14.7% of float (stockanalysis) or 18.8% of float (finviz); I used the range. Price: $5.645 fixed by the tracker (2026.11.25); $5.59 on 2026.11.27.\\n\\nPROGRAMS LEFT OUT: Barrett's esophagus, orally disintegrating tablet (Phase 1 completed), possible OTC product, pediatric and pregnancy studies, Europe and Canada launch (company only evaluating); H. pylori Paks are in the marketed line. Management said business development capacity begins in 2027, which is a cash-use risk. Linaprazan glurate Phase 3 readout (Cinclus) could land in the window but no date was found.",
+ "valueCase": {
+  "whyCheap": "The market prices a levered equity (EV about $837M: debt $562M against cash $185M) tied to one drug whose exclusivity is now in court. The stock fell 22% on 2026.07.30 when 2026 revenue guidance was cut to $310-325M, then 18% on 2026.10.23 when BDR sued the FDA over the GAIN Act extension that gives VOQUEZNA exclusivity to May 2032. Short interest of 12-19%, a Leerink Hold at $7.50 and a Barclays cut to $10 add pressure.",
+  "marketFears": [
+   "Generic vonoprazan from 2029-2030 if the BDR and Saba suits succeed or the FDA reverses, with $562M of debt still outstanding",
+   "Revenue growth slowing below the $488M consensus for 2027 because of prior-authorization friction in a genericised PPI market",
+   "Rival acid blocker (tegoprazan) approved as early as January 2027 and launching in 2027, with pressure on net price",
+   "Refinancing the 2028-2029 term loan and covering the 2028.12.31 revenue interest minimum payment at an equity price near $5"
+  ],
+  "closesGap": [
+   {
+    "event": "EoE Phase 2 topline (Q4 2026)",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "FDA decision on the rival acid blocker tegoprazan (estimated)",
+    "date": "2027-01-12"
+   },
+   {
+    "event": "Q4 2026 results and 2027 revenue guidance",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "FDA response on the exclusivity docket (estimated)",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "District court ruling on the BDR and Saba challenge (estimated)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "NERD-302 as-needed Phase 3 topline",
+    "date": "2028-02-15"
+   }
+  ],
+  "trapRisks": [
+   "Exclusivity lost: if generics arrive from 2029-2030, sales fall faster than modelled and debt takes most of the remaining value (about $3 to $5 a share in my downside cases)",
+   "Peak sales stall near $700M because of payer step edits and a second acid blocker, which puts equity near $3.5 to $4.5 a share",
+   "Debt service: the revenue interest minimum of $275M by 2028.12.31 (only $36.4M paid, gross-up likely about $135M on my estimate), cash holds stepping up to about $179M in October 2027 and about $239M in October 2028, and $52.5M of term loan principal in 2028 could force a dilutive raise or costly refinancing",
+   "Management spends cash on business development (guided to start in 2027) or Phase 3 programs (EoE, as-needed NERD) with only 1-2 years of exclusivity left at launch",
+   "Principal accounting officer resigning 2026.12.04 with no successor named while covenants are tight"
+  ],
+  "financing": "Operating cash flow was positive in Q2 and Q3 2026 (cash rose $1.6M and $2.1M with no financing), so burn is not the issue and quarterly net burn is about zero. The constraint is covenant cash: $184.6M of cash against a $119.3M revenue interest hold leaves about $65M usable, and the hold rises in October 2027 and October 2028. The next financing need is 2028: term loan amortisation of $52.5M, a likely revenue interest gross-up near $135M by 2028.12.31 (my estimate), and the 2029.02.01 loan maturity. A refinancing or equity raise in 2027-2028 is likely; at $5.645 a $100M raise would add about 17.7M shares (22% of basic). The $150M Jefferies at-the-market program is unused.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "My corrected model gives about $6.7 a share, 19% above the price, but the discount is explained by a real exclusivity lawsuit and $562M of debt with covenant cash holds, and outcomes range from about $3 to $8.4 a share. The price implies roughly a 35-40% chance that exclusivity holds against my 70%, so the stock is cheap only if you accept my legal odds."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "VOQUEZNA (vonoprazan)",
+  "reason": "The only marketed asset is VOQUEZNA, licensed from Takeda, with $338.9M of sales and a loss of exclusivity listed at 2031.4 (May 2032 if the GAIN Act extension holds). That is before the 2032 cutoff, and an FDA docket reopened after BDR sued could cut it to 2028-2030, while the company keeps only about 45% of sales as pre-tax profit, owes $562.5M of debt against $184.6M of cash, and faces generic PPIs and Sebela's tegoprazan, which could be approved as early as January 2027.",
+  "exclusivityThrough": "2031",
+  "threats": [
+   "Generic vonoprazan entering 2028-2030 if BDR/Saba win the GAIN Act exclusivity challenge or the FDA reverses (composition patent expires August 2028 without extension) while $562M of debt is outstanding",
+   "Sebela's tegoprazan, with positive Phase 3 erosive and NERD data and a possible January 2027 approval, takes share in the potassium-competitive acid blocker class",
+   "Cheap generic PPIs and payer step edits cap growth in GERD, already visible in the 2026 revenue guidance cut and slowing sequential growth"
+  ],
+  "checked": true
+ }
+}

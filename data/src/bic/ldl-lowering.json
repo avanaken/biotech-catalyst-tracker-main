@@ -1,0 +1,271 @@
+{
+ "id": "ldl-lowering",
+ "drugToBeat": {
+  "drug": "evolocumab (Repatha)",
+  "company": "Amgen",
+  "why": "It is the approved non-statin with the strongest data in the class: LDL-C down 63% to 71% at week 12 (LAPLACE-2), two outcomes trials (FOURIER MACE HR 0.85; VESALIUS-CV HR 0.75, nominal all-cause mortality HR 0.80) and about $4.3B annualised sales."
+ },
+ "incumbentFlaw": "Evolocumab is an injection every 2 weeks or monthly that payers reimburse narrowly, so most patients who miss LDL-C goals are not on it. In HoFH it lowered LDL-C only 31% at week 12 (TESLA), and the oral pill enlicitide now gives 56% to 59% lowering against placebo (CORALreef Lipids and HeFH) without an injection.",
+ "scores": [
+  {
+   "drug": "evolocumab (Repatha)",
+   "company": "Amgen",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 4,
+   "convenience": 2,
+   "evidence": 5,
+   "note": "LDL-C -71% vs placebo at week 12 (140 mg every 2 weeks), FOURIER and VESALIUS-CV outcomes benefit; injection every 2 weeks or monthly."
+  },
+  {
+   "drug": "enlicitide (Lipfendra)",
+   "company": "Merck",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "Oral PCSK9 inhibitor: -56% to -59% vs placebo at week 24, and beat ezetimibe plus bempedoic acid by 28.1 points head to head (CORALreef AddOn); fasting dose, no outcomes data until about 2029."
+  },
+  {
+   "drug": "inclisiran (Leqvio)",
+   "company": "Novartis",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "LDL-C -48% to -52% vs placebo at day 510 with two clinic doses a year; ORION-4 and V2P outcomes pending."
+  },
+  {
+   "drug": "AZD0780 (laroprovstat)",
+   "company": "AstraZeneca",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "Randomized Phase 2 (n=428): -50.7% at 30 mg, week 12; Phase 3 LDL-C data due early 2027, Phase 3 dose and fasting requirement not disclosed."
+  },
+  {
+   "drug": "obicetrapib",
+   "company": "NewAmsterdam Pharma",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "BROADWAY (n=2,530) LDL-C -32.6 points vs placebo alone and -48.6% with ezetimibe (TANDEM); discontinuation 4.1% vs 5.3%; PREVAIL outcomes pending."
+  },
+  {
+   "drug": "zodasiran (HoFH)",
+   "company": "Arrowhead Pharmaceuticals",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 2,
+   "note": "Open-label Phase 2 in 18 HoFH patients: LDL-C -35.7% (200 mg) and -39.9% (300 mg) at month 6, no placebo arm; quarterly subcutaneous dosing."
+  },
+  {
+   "drug": "ARO-DIMER-PA",
+   "company": "Arrowhead Pharmaceuticals",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 1,
+   "note": "Single-dose Phase 1/2a (21 treated, 10 placebo): LDL-C down 26% to 65% from baseline, injection-site erythema in 20 of 21 treated; dosing interval not set."
+  },
+  {
+   "drug": "evinacumab (Evkeeza), HoFH",
+   "company": "Regeneron",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 3,
+   "note": "ELIPSE-HoFH (n=65): LDL-C -49% vs placebo at week 24 regardless of LDL-receptor status; monthly 60-minute infusion and an anaphylaxis warning."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "CORALreef AddOn (NCT06450366)",
+   "comparison": "Enlicitide 20 mg vs bempedoic acid 180 mg, ezetimibe 10 mg, or both, statin-treated adults at ASCVD or intermediate-to-high risk, n=301, double-blind, 56 days",
+   "status": "Completed; results posted on ClinicalTrials.gov 27 Mar 2026; published in JACC (PMID 42017875)",
+   "readout": "Reported March 2026 (ACC 2026)",
+   "result": "LDL-C change from baseline at day 56: enlicitide -64.6%, bempedoic acid -6.3%, ezetimibe -27.8%, ezetimibe plus bempedoic acid -36.5%. Enlicitide beat each comparator (differences -56.7, -36.0 and -28.1 points, all p<0.001); adverse events 39.6% vs 36% to 45%.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06450366"
+  },
+  {
+   "trial": "MEDICI (NCT07614958)",
+   "comparison": "Obicetrapib 10 mg vs bempedoic acid 180 mg, adults with primary non-familial hypercholesterolemia or mixed dyslipidemia at high to very high CV risk, n=426, 84 days; sponsor Menarini",
+   "status": "Recruiting (start 6 May 2026); no results posted",
+   "readout": "Primary completion Jan 2027 (estimated); topline likely H1 2027",
+   "result": "Not yet reported. Primary endpoint is LDL-C change from baseline at day 84; both arms are single agents, not the ezetimibe combinations.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07614958"
+  },
+  {
+   "trial": "ODYSSEY COMBO II (NCT01644188)",
+   "comparison": "Alirocumab 75 to 150 mg every 2 weeks vs ezetimibe 10 mg on top of statin, high CV risk, n=720, 24 weeks",
+   "status": "Completed (primary completion May 2014)",
+   "readout": "Completed",
+   "result": "LDL-C at week 24: alirocumab -50.6% vs ezetimibe -20.7%, a difference of -29.8 points (95% CI -34.4 to -25.3, p<0.0001).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT01644188"
+  },
+  {
+   "trial": "LAPLACE-2 (NCT01763866)",
+   "comparison": "Evolocumab 140 mg every 2 weeks or 420 mg monthly vs placebo and vs ezetimibe 10 mg (atorvastatin cohorts only), added to statins, n=1,899 randomized to blinded product, 12 weeks",
+   "status": "Completed (primary completion Nov 2013)",
+   "readout": "Completed",
+   "result": "Evolocumab arms are the source of the -71% and -63% placebo-corrected figures; the evolocumab versus ezetimibe numbers were not retrieved here (unverified).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT01763866"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "NAMS",
+   "assetId": "obicetrapib-us-row-ldl-cv-risk",
+   "drug": "obicetrapib (US and rest of world, ASCVD and HeFH)",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "A once-daily 10 mg pill with no fasting rule that also lowers Lp(a) and ApoB, with PREVAIL (n=9,541) due to give the first CETP outcomes result about two years before the oral PCSK9 outcomes trials (primary completion Oct to Nov 2029). LDL-C lowering is the weak point: -32.6 points alone, and -48.6% with ezetimibe, vs -71% (evolocumab) and -56% to -59% (enlicitide).",
+   "against": "Evolocumab (Repatha); nearest oral rival is enlicitide (Lipfendra)",
+   "proofEvent": "PREVAIL interim DSMB recommendation on the 4-point MACE endpoint (event trigger Q4 2026, outcome Q1 2027), then final results if the trial continues; no US NDA has been filed.",
+   "proofDate": "2027-03-31",
+   "proofDateLabel": "Q1 2027 (interim; company guidance)",
+   "whatWouldDisprove": "Futility at the interim, a final MACE hazard ratio near 1.0, a confirmed stroke imbalance (BROADWAY HR 1.39, CI 0.50-3.86), or an FDA requirement to finish PREVAIL before any filing."
+  },
+  {
+   "ticker": "NAMS",
+   "assetId": "obicetrapib-europe-menarini",
+   "drug": "obicetrapib (Europe, Ubeslo and Evlarco via Menarini)",
+   "status": "Not a candidate",
+   "evidenceGrade": "Indirect comparison",
+   "edge": "The fixed-dose combination lowered LDL-C 48.6% vs placebo (TANDEM), against -36.5% for ezetimibe plus bempedoic acid in CORALreef AddOn and -38% on the Nexlizet label; a 2026 network meta-analysis (PMID 42817005) gives -49.15% vs -36.90%. This is an edge over bempedoic acid in Europe, not over the class benchmark.",
+   "against": "Evolocumab (class benchmark); in Europe its first rival is bempedoic acid with ezetimibe, until enlicitide is approved there",
+   "proofEvent": "MEDICI topline vs bempedoic acid monotherapy, plus first Menarini sales and German reimbursement terms (Q4 2026 results, about Feb 2027).",
+   "proofDate": "2027-03-31",
+   "proofDateLabel": "H1 2027 (estimated; MEDICI primary completion Jan 2027)",
+   "whatWouldDisprove": "MEDICI failing to beat bempedoic acid, or EU approval of enlicitide (-56% to -59% vs placebo, 7 to 10 points above the combination), would end the claim."
+  },
+  {
+   "ticker": "ARWR",
+   "assetId": "zodasiran-hofh",
+   "drug": "zodasiran (HoFH)",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Quarterly subcutaneous dosing and an ANGPTL3 mechanism that does not need the LDL receptor; open-label Phase 2 LDL-C was -35.7% (200 mg) and -39.9% (300 mg) at month 6 in 18 patients, vs -49% placebo-adjusted for evinacumab in a randomized trial.",
+   "against": "Evinacumab (Evkeeza), the HoFH benchmark; lomitapide for the oral option",
+   "proofEvent": "YOSEMITE (NCT07037771, n=70, 2:1 vs placebo) month-12 LDL-C topline, then filing.",
+   "proofDate": "2027-10-31",
+   "proofDateLabel": "H2 2027 (primary completion 20 Aug 2027 on ClinicalTrials.gov)",
+   "whatWouldDisprove": "A placebo-adjusted LDL-C fall near 30% or below, or liver or injection-site problems, would leave it behind evinacumab's -49%."
+  },
+  {
+   "ticker": "ARWR",
+   "assetId": "aro-dimer-pa-mixed-hyperlipidemia",
+   "drug": "ARO-DIMER-PA",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "One injection against both PCSK9 and APOC3: single-dose LDL-C down 26% to 65% and triglycerides down 56% to 78% from baseline in 21 treated patients, not placebo-adjusted. The LDL-C effect sits inside the range of existing PCSK9 drugs, so the claim rests on the triglyceride benefit.",
+   "against": "Evolocumab (class benchmark); inclisiran as the other PCSK9 siRNA",
+   "proofEvent": "Multiple-dose Phase 1/2a data with placebo comparison and a chosen dose and interval.",
+   "proofDate": "",
+   "proofDateLabel": "Not dated by the company (draft estimate 2027)",
+   "whatWouldDisprove": "Multiple-dose LDL-C lowering below about 50%, or dose-limiting injection-site reactions, syncope or glucose problems (20 of 21 had erythema, 3 hyperglycemia, one Grade 3 syncope at 400 mg)."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "enlicitide (Lipfendra)",
+   "company": "Merck",
+   "why": "The strongest challenger to evolocumab: an approved oral PCSK9 inhibitor with -56% to -59% LDL-C vs placebo and a randomized win over ezetimibe plus bempedoic acid (-64.6% vs -36.5%, CORALreef AddOn); it needs fasting dosing and has no outcomes data until about 2029."
+  },
+  {
+   "drug": "AZD0780 (laroprovstat)",
+   "company": "AstraZeneca",
+   "why": "Second oral PCSK9 inhibitor, -50.7% at 30 mg in Phase 2; Phase 3 LDL-C data are due early 2027 and an outcomes trial (n=15,100) completes about Oct 2029."
+  },
+  {
+   "drug": "inclisiran (Leqvio)",
+   "company": "Novartis",
+   "why": "Two doses a year with -48% to -52% LDL-C lowering; ORION-4 (n=16,124) and V2P (n=17,004) outcomes readouts in 2027 could give it a leading adherence-plus-outcomes case."
+  },
+  {
+   "drug": "NNC0385-0434",
+   "company": "Novo Nordisk",
+   "why": "Oral PCSK9 peptide ranked at -61.8% (100 mg) vs placebo in a 2026 network meta-analysis of oral PCSK9 inhibitors (PMID 42837061); its development stage was not checked and is unverified."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov: CORALreef AddOn NCT06450366",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06450366"
+  },
+  {
+   "name": "JACC: Enlicitide versus oral nonstatin therapies, CORALreef AddOn (PMID 42017875)",
+   "date": "2026-03-30",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42017875/"
+  },
+  {
+   "name": "ClinicalTrials.gov: MEDICI NCT07614958",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07614958"
+  },
+  {
+   "name": "ClinicalTrials.gov: ODYSSEY COMBO II NCT01644188",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT01644188"
+  },
+  {
+   "name": "ClinicalTrials.gov: LAPLACE-2 NCT01763866",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT01763866"
+  },
+  {
+   "name": "Network meta-analysis of oral non-statin therapies (Endocrinol Diabetes Metab, PMID 42817005)",
+   "date": "2026-10-01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42817005/"
+  },
+  {
+   "name": "Network meta-analysis of oral PCSK9 inhibitors (Endocrine, PMID 42837061)",
+   "date": "2026-10-06",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42837061/"
+  },
+  {
+   "name": "Meta-analysis of oral PCSK9 inhibitor RCTs (Eur J Prev Cardiol, PMID 42169510)",
+   "date": "2026-05-22",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42169510/"
+  },
+  {
+   "name": "ClinicalTrials.gov: zodasiran and evinacumab studies (YOSEMITE NCT07037771, SPRUCE NCT07473843, VSA003 NCT06712771, EVOLVE-HoFH NCT07447648)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07037771"
+  },
+  {
+   "name": "ClinicalTrials.gov: PREVAIL NCT05202509 and BROADWAY NCT05142722 (obicetrapib)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05202509"
+  },
+  {
+   "name": "NewAmsterdam Pharma Q3 2026 corporate update",
+   "date": "2026-11-04",
+   "url": "https://www.stocktitan.net/news/NAMS/new-amsterdam-pharma-provides-corporate-update-and-reports-third-eo202m8swsoo.html"
+  },
+  {
+   "name": "ClinicalTrials.gov: ORION-3 NCT03060577 (non-randomized inclisiran vs evolocumab extension)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03060577"
+  },
+  {
+   "name": "Class record: ldl-lowering.json (fact-checked label and trial data)",
+   "date": "2026-11-26",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e"
+  }
+ ],
+ "notes": "No randomized head-to-head trial exists between any tracked drug and a competing drug, and none exists between the class benchmark (evolocumab) and a newer entrant; the closest is CORALreef AddOn (untracked enlicitide vs oral non-statins) and the pending MEDICI (obicetrapib vs bempedoic acid monotherapy). CORALreef AddOn reads across to obicetrapib: its ezetimibe plus bempedoic acid arm gave -36.5% at day 56, so obicetrapib plus ezetimibe (-48.6%, TANDEM) leads that combination in cross-trial terms, but enlicitide beat it by 28.1 points in a randomized trial; bempedoic acid alone gave only -6.3% there, so a MEDICI win over bempedoic acid monotherapy would be a low bar. Cross-trial caveats: AddOn uses change from baseline at day 56 with no placebo correction, while the other LDL-C figures are placebo-corrected at week 12 to 24 or day 84, and baselines and backgrounds differ. The network meta-analyses (PMIDs 42817005, 42837061) were read from abstracts only; 42817005 did not state placebo correction. ORION-3 (inclisiran vs evolocumab) is an open-label non-randomized extension, so it is excluded from the head-to-head list. The LAPLACE-2 evolocumab vs ezetimibe numbers were not retrieved (unverified). ClinicalTrials.gov still lists PREVAIL primary completion as Nov 2026 (estimated), which conflicts with company guidance of an interim readout in Q1 2027; the company date is used. The 4 Nov 2026 NewAmsterdam release says Menarini plans a German launch by year-end 2026 and does not mention a US NDA; the company record reports a Nov 2026 launch from management remarks, unconfirmed on a primary page. Registry scans of enlicitide, obicetrapib and AZD0780 studies read only the first 100,000 characters of each listing, so a smaller active-comparator study could be missed; no HoFH head-to-head involving zodasiran was found. Other figures come from the class record and the company record and were not re-verified. Nothing in this record is investment advice.",
+ "_challenged": false,
+ "_changes": []
+}

@@ -1,0 +1,639 @@
+{
+ "id": "autism-spectrum-disorder",
+ "name": "Autism spectrum disorder: core symptoms",
+ "area": "Psychiatry",
+ "definition": "Autism spectrum disorder (ASD) is a neurodevelopmental condition defined by persistent deficits in social communication and interaction plus restricted, repetitive behaviours. This class covers drugs aimed at those core symptoms, and the two antipsychotics approved only for the associated irritability.",
+ "epidemiology": "US: about 1 in 31 eight-year-olds (about 3.2%) were identified with ASD in 2022 data from 16 CDC surveillance communities. Worldwide prevalence is roughly 1% of children (unverified); no US or global count of adults who are diagnosed and treated was found in this session.",
+ "standardOfCare": "No drug is approved for the core social-communication or repetitive-behaviour symptoms; first-line care is behavioural and educational therapy. Risperidone (FDA 2006) and aripiprazole (FDA 2009) are approved only for irritability in children, and both carry weight gain, sedation and movement-disorder risks. Everything else prescribed for core symptoms is off-label.",
+ "standardOfCareShort": "Behavioural therapy; risperidone, aripiprazole for irritability only",
+ "marketSize": "No revenue exists for core-symptom treatment. The two irritability drugs are generic in the US (aripiprazole since April 2015) and sales are not split by autism use; the global Abilify franchise was about US$7 billion in 2013 across all indications, before generics.",
+ "unmetNeed": "Nothing approved improves social communication or repetitive behaviours, and four large trials of three mechanisms (vasopressin V1a blockade, oxytocin, bumetanide) failed against high placebo response. Irritability drugs add substantial weight gain and sedation, so a safer option is also needed.",
+ "drugs": [
+  {
+   "drug": "R(-)-MDMA (DT402, formerly MM402)",
+   "brand": "",
+   "company": "Definium Therapeutics (formerly MindMed)",
+   "ticker": "DFTX",
+   "tracked": true,
+   "trackedTicker": "DFTX",
+   "mechanism": "R-enantiomer of MDMA; serotonin release and 5-HT2A receptor activity (empathogen), intended to raise social engagement with less stimulant effect than racemic MDMA",
+   "modality": "Small molecule",
+   "status": "Phase 2",
+   "statusDetail": "Open-label Phase 2a (NCT07303907) completed 16 Sep 2026 after 5 adults dosed; multiple-dose Phase 2 expected to start in 2027",
+   "dosing": "Oral, single 200 mg dose in the Phase 2a; multi-day dosing to be tested next",
+   "keyTrial": "Phase 2a NCT07303907: open-label, single arm, n=5 dosed (up to 20 planned), adults 18-65 with ASD and SRS-2 of 66 or higher, no comparator",
+   "efficacy": "Exploratory and unpowered: company reports less rigidity and fixation, more social engagement, empathy and closeness, and less anxiety and irritability. Registered primary endpoint is an 11-point patient-rated effect scale over 24 hours and day 15, not a validated ASD measure; no numbers published.",
+   "safety": "Well tolerated in 5 adults; most common events were euphoria, fatigue and enhanced relaxation. No rates, discontinuations or cardiovascular data reported.",
+   "differentiation": "Only core-symptom candidate in this class with a mechanism that directly targets prosocial behaviour, but it is days-long single-dose psychoactive treatment with no controlled data.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07303907"
+  },
+  {
+   "drug": "risperidone",
+   "brand": "Risperdal",
+   "company": "Johnson & Johnson (Janssen); many generics",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Dopamine D2 and serotonin 5-HT2A antagonist (atypical antipsychotic)",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved 2006 for irritability associated with autistic disorder in ages 5 to 16; generic for many years",
+   "dosing": "Oral tablet, orally disintegrating tablet or solution, once or twice daily; 0.5 to 3 mg/day by weight in the label trials",
+   "keyTrial": "Two 8-week placebo-controlled trials (n=101, ages 5-16; n=55, ages 5-12) and a 6-week fixed-dose trial (n=96, ages 5-17); primary endpoint Aberrant Behavior Checklist Irritability subscale (ABC-I)",
+   "efficacy": "In the 6-week fixed-dose trial the high dose cut ABC-I by 12.4 points versus 3.5 on placebo (p<0.001); the low dose did not separate (7.4 points, p=0.164). The two 8-week trials were positive on ABC-I and the Clinical Global Impression scale; the label gives no point differences for them.",
+   "safety": "Pooled autism trials vs placebo: sedation 63% vs 15%, increased appetite 44% vs 15%, fatigue 31% vs 9%, constipation 17% vs 6%, parkinsonism 8% vs 1%, weight increased 8% vs 2%. Discontinuation for adverse events was about 1 patient in the two 8-week trials (n=156). Boxed warning: higher death rate in elderly patients with dementia-related psychosis.",
+   "differentiation": "Incumbent irritability treatment with the longest track record, a relapse-prevention withdrawal study, and the lowest cost; it does not treat core symptoms.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not disclosed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/7e117c7e-02fc-4343-92a1-230061dfc5e0.xml"
+  },
+  {
+   "drug": "aripiprazole",
+   "brand": "Abilify",
+   "company": "Otsuka Pharmaceutical; many generics",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Dopamine D2 partial agonist and serotonin 5-HT1A partial agonist, 5-HT2A antagonist",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved 2009 for irritability associated with autistic disorder in ages 6 to 17; US generics since April 2015",
+   "dosing": "Oral once daily, start 2 mg, target 5 to 15 mg/day, steps of up to 5 mg at least a week apart",
+   "keyTrial": "Two 8-week placebo-controlled trials in ages 6-17: flexible dose 2-15 mg (n=98) and fixed 5, 10 or 15 mg (n=218); primary endpoint ABC-I",
+   "efficacy": "Placebo-adjusted ABC-I change was -7.9 points (95% CI -11.7 to -4.1) in the flexible-dose trial and -4.0, -4.8 and -6.0 points at 5, 10 and 15 mg in the fixed-dose trial. A 16-week maintenance withdrawal trial did not establish efficacy.",
+   "safety": "Vs placebo: sedation 21% vs 4%, fatigue 17% vs 2%, vomiting 14% vs 7%, somnolence 10% vs 4%, tremor 10% vs 0%; extrapyramidal events 18% vs 2%. Weight gain of 7% or more in 26.3% vs 7.1%; discontinuation for adverse events 10% vs 8%. Boxed warnings: dementia-related psychosis mortality and antidepressant-related suicidality.",
+   "differentiation": "Smaller dose-related effect than risperidone in cross-trial view but a more established label for ages 6-17; both share the metabolic liability.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not disclosed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/c040bd1d-45b7-49f2-93ea-aed7220b30ac.xml"
+  },
+  {
+   "drug": "zolmitriptan bilayer IR/ER (ML-004)",
+   "brand": "",
+   "company": "MapLight Therapeutics",
+   "ticker": "MPLT",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Serotonin 5-HT1B/1D receptor agonist (zolmitriptan, repurposed from migraine)",
+   "modality": "Small molecule",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 IRIS missed its primary endpoint 22 Jun 2026; End-of-Phase 2 FDA meeting planned and a Phase 3 in adolescent irritability under discussion (announced 6 Oct 2026); open-label extension primary completion Nov 2027",
+   "dosing": "Oral once-daily gastroretentive bilayer tablet, 12 to 72 mg",
+   "keyTrial": "IRIS NCT05081245: randomised, double-blind, placebo-controlled, n=161 analysed (102 adolescents 12-17, 59 adults 18-45), primary endpoint caregiver Autism Behavior Inventory Social Communication domain at week 12",
+   "efficacy": "Missed the primary social-communication endpoint (no numbers reported). Prespecified subgroup of adolescents with baseline ABC-I above 16 (n=20): ABC-I difference vs placebo -9.58 points, effect size 1.33, nominal p=0.013; across all ages with ABC-I above 16 (n=26) the effect size was 0.64, nominal p=0.13.",
+   "safety": "Adverse events 62.7% vs 41.2% in adolescents and 86.7% vs 72.4% in adults. Adolescent headache 13.7% vs 3.9%, somnolence 11.8% vs 0%, nausea 9.8% vs 0%; 3.9% stopped for adverse events vs 0%. No serious events and no extrapyramidal events on drug; weight gain below placebo.",
+   "differentiation": "First sponsor-run program to retreat from social communication to irritability, where its antipsychotic-free profile could contrast with risperidone and aripiprazole if the small subgroup signal holds.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed for ASD",
+   "sourceUrl": "https://finviz.com/news/362944/maplight-announces-topline-results-from-phase-2-iris-study-for-ml-004-in-autism-spectrum-disorder"
+  },
+  {
+   "drug": "balovaptan",
+   "brand": "",
+   "company": "Roche",
+   "ticker": "RHHBY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective vasopressin V1a receptor antagonist",
+   "modality": "Small molecule",
+   "status": "Discontinued",
+   "statusDetail": "Phase 3 V1aduct stopped for futility (published 2022); development in ASD discontinued",
+   "dosing": "Oral once daily, 10 mg",
+   "keyTrial": "V1aduct: Phase 3, randomised, double-blind, placebo-controlled, 322 adults randomised (164 balovaptan, 158 placebo), 24 weeks",
+   "efficacy": "Vineland-II two-domain composite at week 24: interim treatment difference -1.84 points (95% CI -5.15 to 1.48) for balovaptan vs placebo; final-analysis changes 4.56 vs 6.83 points. High placebo response.",
+   "safety": "Adverse events 60% vs 66% on placebo; nasopharyngitis 9% vs 12%, diarrhoea 7% vs 9%; serious events 1% vs 3%.",
+   "differentiation": "The best-funded and most advanced social-communication failure; it set a Vineland benchmark and showed placebo response of about 7 points over 24 weeks.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=35151410"
+  },
+  {
+   "drug": "bumetanide oral solution",
+   "brand": "",
+   "company": "Servier",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "NKCC1 chloride transporter inhibitor (loop diuretic) aimed at restoring GABA inhibition",
+   "modality": "Small molecule",
+   "status": "Discontinued",
+   "statusDetail": "Both Phase 3 SIGN trials stopped for no significant benefit (2021); sponsor discontinued paediatric ASD development; academic Phase 3 in Egypt (NCT04766177) still recruiting",
+   "dosing": "Oral solution, 0.5 mg twice daily in the ages 7-17 trial",
+   "keyTrial": "SIGN 1 (ages 7-17, n=211) and SIGN 2 (ages 2-6, n=211): randomised, double-blind, placebo-controlled, 26 weeks, primary endpoint change in Childhood Autism Rating Scale 2 (CARS2)",
+   "efficacy": "No significant difference from placebo on CARS2 in either trial (effect sizes not reported in the abstract). A 2026 post hoc machine-learning analysis found responder subgroups of up to 40% of patients, written by authors with ties to the developers.",
+   "safety": "Hypokalaemia, thirst, polyuria and dry mouth occurred more often than on placebo (rates not given in the abstract); no unexpected safety findings reported.",
+   "differentiation": "Shows that a mechanism-based trial in 422 children can fail on the core-symptom scale; informs read-across for any other trial using CARS2 or similar global rating.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=37794745"
+  },
+  {
+   "drug": "intranasal oxytocin",
+   "brand": "",
+   "company": "Academic sponsors (SOARS-B led by Duke)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oxytocin receptor agonist",
+   "modality": "Peptide (nasal spray)",
+   "status": "Phase 2",
+   "statusDetail": "Large 2021 trial negative; no company-led late-stage program; small academic Phase 2 studies still recruiting",
+   "dosing": "Intranasal spray daily, target 48 IU in the SOARS-B trial",
+   "keyTrial": "SOARS-B: Phase 2, randomised, placebo-controlled, n=290 enrolled (146 oxytocin, 144 placebo), ages 3-17, 24 weeks, primary endpoint ABC modified Social Withdrawal subscale",
+   "efficacy": "Change on the primary scale was -3.7 vs -3.5 on placebo (difference -0.2, 95% CI -1.5 to 1.0, p=0.61); secondary social and IQ measures did not differ.",
+   "safety": "Adverse event incidence and severity similar to placebo.",
+   "differentiation": "Safe but ineffective in the largest trial; a clean negative that sets the placebo benchmark for social withdrawal scales.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed for ASD",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=34644471"
+  },
+  {
+   "drug": "leucovorin (folinic acid)",
+   "brand": "",
+   "company": "Academic sponsors (SARRC, KK Women's and Children's Hospital, Prof. Adi Aran)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Reduced folate that bypasses the folate receptor alpha block to raise brain folate",
+   "modality": "Small molecule",
+   "status": "Phase 2",
+   "statusDetail": "FDA approved leucovorin tablets on 10 Mar 2026 for FOLR1-related cerebral folate transport deficiency, not for ASD; ASD trials are Phase 2 with readouts 2027",
+   "dosing": "Oral daily; 2 mg/kg/day capped at 50 mg in the 2024 trial",
+   "keyTrial": "Placebo-controlled Phase 2 trials, for example SARRC NCT04060019 and NCT04060030 (n=80 each, young children) and KK Women's NCT07630506 (n=184)",
+   "efficacy": "The largest published paediatric trial (n=80, CARS change 3.6 vs 2.4 on placebo) was retracted in January 2026; no valid controlled efficacy result is available.",
+   "safety": "Reported no adverse reactions in the retracted trial; no controlled safety data for ASD.",
+   "differentiation": "Widely discussed after the Sept 2025 FDA announcement, but evidence for core symptoms is weak and professional bodies do not recommend routine use.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not split",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39243316"
+  },
+  {
+   "drug": "lumateperone",
+   "brand": "Caplyta",
+   "company": "Johnson & Johnson (via Intra-Cellular Therapies)",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Serotonin 5-HT2A antagonist with dopamine D2 presynaptic partial agonism and postsynaptic antagonism",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 in ASD irritability (ages 13-17) primary completion Jun 2027; not approved for ASD",
+   "dosing": "Oral capsule once daily, 21 mg or 42 mg in the trial",
+   "keyTrial": "NCT06706674 and NCT06690398: randomised, double-blind, placebo-controlled, planned n=160 each, 6 weeks, primary endpoint ABC-I",
+   "efficacy": "No ASD data yet.",
+   "safety": "No ASD data yet.",
+   "differentiation": "A newer antipsychotic with lower metabolic and movement liability in adult labels that could challenge risperidone and aripiprazole on irritability; irrelevant to core symptoms.",
+   "annualSalesUSDm": 680,
+   "salesYear": "2024 (unverified, all indications)",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06706674"
+  },
+  {
+   "drug": "xanomeline-trospium (KarXT, plus KarX-EC)",
+   "brand": "Cobenfy",
+   "company": "Bristol-Myers Squibb",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Muscarinic M1/M4 agonist (xanomeline) with peripheral muscarinic antagonist (trospium)",
+   "modality": "Small molecule combination",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 in ASD irritability started 6 Oct 2026; primary completion Aug 2029",
+   "dosing": "Oral, specified dose on specified days (not stated in the registry)",
+   "keyTrial": "NCT07284745 and NCT07285798: randomised, double-blind, placebo-controlled, planned n=176 each, ages 5-17, ABC-I at week 8",
+   "efficacy": "No ASD data yet.",
+   "safety": "No ASD data yet; a 400-patient long-term safety study (NCT07424404) is recruiting.",
+   "differentiation": "First non-dopamine-blocking mechanism in a late-stage ASD irritability program.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not verified",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07284745"
+  },
+  {
+   "drug": "NTI164 (cannabidiolic-acid-dominant cannabis extract)",
+   "brand": "",
+   "company": "Fenix Innovation Group with Neurotech International",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Full-spectrum cannabis plant extract, CBDA-dominant, very low THC; mechanism not specified in the registry",
+   "modality": "Botanical extract",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 started 1 Nov 2026 in Australia; primary completion estimated Jul 2029",
+   "dosing": "Oral daily for 16 weeks (dose not stated)",
+   "keyTrial": "NCT07257939: randomised, double-blind, placebo-controlled, planned n=200, ages 6-21, primary endpoint Vineland-3 Adaptive Behaviour Composite at week 16",
+   "efficacy": "No controlled efficacy data reviewed.",
+   "safety": "Not reviewed.",
+   "differentiation": "Only core-symptom-type Phase 3 now enrolling, but it uses a functioning endpoint and a botanical product.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07257939"
+  },
+  {
+   "drug": "codabakalner (SPG601)",
+   "brand": "",
+   "company": "Spinogenix",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Synaptic-restoring small molecule (mechanism not specified in the registry)",
+   "modality": "Small molecule",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2b/3 in Fragile X and ASD not yet recruiting; planned start Dec 2026",
+   "dosing": "Oral daily (4 weeks in Phase 2b, 12 weeks in Phase 3; doses not stated)",
+   "keyTrial": "NCT07439510: randomised, double-blind, placebo-controlled, planned n=120, males 18-45 in Phase 2b; ASD arm primary endpoint Vineland-3 Adaptive Behavior Composite at day 28",
+   "efficacy": "No data.",
+   "safety": "No data.",
+   "differentiation": "Adaptive-behaviour endpoint in adult men with ASD; the Phase 3 stage is limited to Fragile X.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07439510"
+  },
+  {
+   "drug": "pimavanserin",
+   "company": "ACADIA Pharmaceuticals",
+   "ticker": "ACAD",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "Nuplazid (approved for Parkinson's disease psychosis only)",
+   "mechanism": "Selective serotonin 5-HT2A inverse agonist and antagonist; no dopamine D2 blockade.",
+   "modality": "Small molecule, oral",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2/3 trial NCT05523895 (registry lists Phase 2 and Phase 3; the JAACAP paper calls it Phase 2) completed 27 Sep 2024 with no significant ABC-I benefit over placebo; results posted 24 Aug 2025; published in JAACAP 19 May 2026 (PMID 42162607). The open-label extension NCT05555615 (209 enrolled) was terminated 14 Feb 2025 'for business reasons and not due to safety concerns' (registry updated 3 Dec 2025), and that record says the antecedent double-blind study was ended early for lack of efficacy. No further irritability trial was found. A separate academic Phase 2 (NCT05999240, New York State Psychiatric Institute, ACADIA a collaborator, n=30 estimated, rigid-compulsive behaviours, primary completion Oct 2027) was recruiting at its 2 Sep 2026 update. No formal ACADIA discontinuation statement for ASD irritability was found in ACADIA news items dated Aug to Nov 2026.",
+   "dosing": "Once-daily capsule, two dose arms by age: ages 5-12 got 10 or 20 mg/day; ages 13-17 got 20 or 34 mg/day; 6 weeks.",
+   "keyTrial": "NCT05523895: Phase 2/3, randomized 1:1:1 (placebo, low dose, high dose), quadruple-masked per registry (double-masked per paper), placebo-controlled, 237 enrolled (236 in the safety set: 78 placebo, 77 low, 81 high), ages 5-17 with ASD irritability; primary endpoint change from baseline at week 6 in caregiver-rated ABC-I (full analysis set 72 placebo, 64 low, 74 high).",
+   "efficacy": "ABC-I least-squares mean change at week 6 was -9.6 on placebo vs -11.2 on low dose and -11.2 on high dose (JAACAP abstract and registry agree). Registry mixed-model difference vs placebo was -1.6 for each dose (95% CI -4.6 to 1.4, p=0.2986 low; -4.5 to 1.3, p=0.2859 high); neither dose was significantly different from placebo. The registry posts only the primary outcome, so no secondary-endpoint result was verified.",
+   "safety": "Treatment-emergent adverse events in 50.0% placebo, 46.8% low dose and 53.1% high dose (JAACAP abstract); the abstract states no serious treatment-emergent events or deaths, whereas the registry serious-event table lists 1 hypersensitivity event on placebo and none on drug (unreconciled). Registry (events at or above 5% in any arm only) somnolence: 4/78 placebo, 2/77 low dose, 4/81 high dose; sedation is not listed.",
+   "differentiation": "Non-dopamine-blocking mechanism, but it showed no irritability effect over placebo, so differentiation from risperidone is moot on current data; the registry adverse-event table only lists events at or above 5%, so absence of movement or weight events cannot be claimed.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05523895",
+   "_phase2Sweep": true
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted reduction in Aberrant Behavior Checklist Irritability subscale (ABC-I) score, 6 to 12 weeks",
+   "unit": "points",
+   "higherIsBetter": true,
+   "caveat": "Irritability, not core symptoms. Trials differ in length (6, 8 and 12 weeks), age and dose; the ML-004 figure is a small prespecified adolescent subgroup (n=20) with nominal p-values, so it is not comparable to full-population label data. No core-symptom comparator exists for R(-)-MDMA. Pimavanserin, added by the Phase 2 sweep, is a 6-week Phase 2/3 result that was not significant.",
+   "values": [
+    {
+     "drug": "aripiprazole",
+     "value": 7.9,
+     "note": "Flexible 2-15 mg, n=98, 8 weeks (label Study 1); fixed-dose arms 4.0 to 6.0"
+    },
+    {
+     "drug": "risperidone",
+     "value": 8.9,
+     "note": "High fixed dose 12.4 vs 3.5 on placebo, n=96 total, 6 weeks (label)"
+    },
+    {
+     "drug": "zolmitriptan bilayer IR/ER (ML-004)",
+     "value": 9.58,
+     "note": "Adolescents with ABC-I above 16, n=20, week 12, nominal p=0.013"
+    },
+    {
+     "drug": "pimavanserin",
+     "value": 1.6,
+     "note": "Phase 2/3 NCT05523895, week 6, 74 high dose vs 72 placebo, ages 5-17; not significant (p=0.2859)",
+     "_phase2Sweep": true
+    }
+   ]
+  },
+  {
+   "name": "Sedation or somnolence incidence on drug in placebo-controlled autism trials",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Terms differ: risperidone and aripiprazole are 'sedation' from the label, ML-004 is 'somnolence' in adolescents only; aripiprazole somnolence alone was 10% vs 4%. Patient ages and trial length differ.",
+   "values": [
+    {
+     "drug": "risperidone",
+     "value": 63,
+     "note": "Sedation, 63% vs 15% placebo (n=107 vs 115), 6 to 8 weeks"
+    },
+    {
+     "drug": "aripiprazole",
+     "value": 21,
+     "note": "Sedation, 21% vs 4% placebo (n=212 vs 101), 8 weeks"
+    },
+    {
+     "drug": "zolmitriptan bilayer IR/ER (ML-004)",
+     "value": 11.8,
+     "note": "Somnolence in adolescents, 11.8% vs 0% placebo, IRIS 12 weeks"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "DFTX",
+   "assetId": "dt402-asd",
+   "drug": "R(-)-MDMA (DT402)",
+   "verdict": "Too early to call",
+   "summary": "DT402 has only an open-label, single-dose, five-patient study with no validated endpoint, so no efficacy conclusion is possible. The class has never produced a positive controlled core-symptom trial, and the only approved drugs treat irritability, so the bar is evidence of any controlled benefit.",
+   "efficacyVs": "No comparable efficacy number exists. Competitors such as balovaptan (Vineland-II difference -1.84 points) and oxytocin (ABC social withdrawal difference -0.2) failed controlled trials after 6 months; DT402 reports only company-described improvements in five adults with a placebo response that an open-label design cannot measure.",
+   "safetyVs": "Five adults had euphoria, fatigue and relaxation with no serious events reported, but there are no rates and no data on blood pressure, heart rate or abuse potential. Risperidone and aripiprazole carry 21% to 63% sedation and sizeable weight gain, so DT402 might look cleaner if multi-day dosing holds up, which is untested.",
+   "convenienceVs": "Single oral dose at a clinical site versus daily tablets for the antipsychotics and the other core-symptom candidates; multi-day dosing is planned, and any session-based psychoactive treatment will need monitoring and a supervised setting.",
+   "timingAndCommercial": "No approved core-symptom drug exists, so first entry is open, but the next study starts only in 2027 and a controlled readout is probably 2028 or later. Definium keeps worldwide rights; its value rests on the anxiety and depression Phase 3 programs, so ASD is an option rather than a driver.",
+   "whatWouldChangeView": "A placebo-controlled study showing a clinically meaningful change on a validated social-communication scale such as SRS-2 or Vineland, with cardiovascular safety data, would move it toward Differentiated. A negative or uncontrolled-only follow-up would move it toward Behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-01",
+   "dateLabel": "Dec 2026 (planned start)",
+   "company": "Spinogenix",
+   "drug": "codabakalner (SPG601)",
+   "event": "Planned start of Phase 2b/3 in Fragile X and ASD (NCT07439510); ASD arm uses a Vineland-3 primary endpoint at day 28",
+   "whyItMatters": "Adult ASD adaptive-behaviour trial in the same population as DT402; a 4-week design tests how fast a signal can show."
+  },
+  {
+   "date": "2027-01-31",
+   "dateLabel": "Jan 2027 (primary completion)",
+   "company": "Southwest Autism Research & Resource Center",
+   "drug": "levoleucovorin (NCT04060019 and NCT04060030)",
+   "event": "Primary completion of two placebo-controlled trials in young children with language and social deficits (n=80 each)",
+   "whyItMatters": "First controlled data after the January 2026 retraction of the largest leucovorin trial; could reset or end enthusiasm for folate treatment."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "H1 2027 (estimate)",
+   "company": "MapLight Therapeutics",
+   "drug": "zolmitriptan bilayer IR/ER (ML-004)",
+   "event": "End-of-Phase 2 FDA meeting and decision on a Phase 3 in adolescent irritability",
+   "whyItMatters": "A move to irritability confirms that social-communication endpoints failed again and could add a non-antipsychotic competitor to the irritability market."
+  },
+  {
+   "date": "2027-06-21",
+   "dateLabel": "Jun 2027 (primary completion)",
+   "company": "Johnson & Johnson (Intra-Cellular Therapies)",
+   "drug": "lumateperone (Caplyta)",
+   "event": "Primary completion of two Phase 3 trials in adolescent ASD irritability (NCT06706674, NCT06690398)",
+   "whyItMatters": "Topline later in 2027 would show whether a newer antipsychotic can beat risperidone and aripiprazole on irritability, the only approved ASD indication."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "Jun 2027 (primary completion)",
+   "company": "KK Women's and Children's Hospital",
+   "drug": "folinic acid (NCT07630506)",
+   "event": "Primary completion of a placebo-controlled trial in 184 children with ASD",
+   "whyItMatters": "Largest ongoing folate trial; a clean result either way shapes off-label use."
+  },
+  {
+   "date": "2027-10-31",
+   "dateLabel": "Oct 2027 (primary completion)",
+   "company": "New York State Psychiatric Institute",
+   "drug": "pimavanserin (NCT05999240)",
+   "event": "Primary completion of a placebo-controlled trial of rigid-compulsive symptoms in ASD (n=30)",
+   "whyItMatters": "Small test of 5-HT2A inverse agonism for restricted and repetitive behaviours, overlapping the 5-HT2A pharmacology of DT402."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "Dec 2027 (primary completion)",
+   "company": "Prof. Adi Aran",
+   "drug": "folinic acid (NCT07642661)",
+   "event": "Primary completion of a placebo-controlled trial in 150 children with ASD",
+   "whyItMatters": "Second large independent folate trial; combined with the KK Women's study it will settle the leucovorin question for core symptoms."
+  },
+  {
+   "date": "2028-01-31",
+   "dateLabel": "Jan 2028 (primary completion)",
+   "company": "Stanford University",
+   "drug": "N-acetylcysteine (NCT05664789)",
+   "event": "Primary completion of a Phase 2/3 trial in 144 patients targeting repetitive behaviours",
+   "whyItMatters": "One of few controlled trials aimed at repetitive behaviours, a core symptom domain DT402 also claims to affect."
+  }
+ ],
+ "sources": [
+  {
+   "name": "DailyMed: Risperdal label (Janssen), sections 6 and 14.4",
+   "date": "2026.10.26",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/7e117c7e-02fc-4343-92a1-230061dfc5e0.xml"
+  },
+  {
+   "name": "DailyMed: Abilify tablets label (Otsuka), sections 2.4, 6 and 14.4",
+   "date": "2025.02.03",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/c040bd1d-45b7-49f2-93ea-aed7220b30ac.xml"
+  },
+  {
+   "name": "Lancet Psychiatry: balovaptan V1aduct Phase 3 (PMID 35151410)",
+   "date": "2022.03.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=35151410"
+  },
+  {
+   "name": "NEJM: intranasal oxytocin in children with ASD, SOARS-B (PMID 34644471)",
+   "date": "2021.10.21",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=34644471"
+  },
+  {
+   "name": "Autism Research: bumetanide SIGN 1 and SIGN 2 Phase 3 (PMID 37794745)",
+   "date": "2023.10.04",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=37794745"
+  },
+  {
+   "name": "Translational Psychiatry: bumetanide Q-Finder re-analysis (PMID 41633963)",
+   "date": "2026.02.03",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41633963"
+  },
+  {
+   "name": "Eur J Pediatr: folinic acid RCT, retracted (PMID 39243316)",
+   "date": "2024.09.07",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39243316"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07303907: DT402 Phase 2a in adults with ASD",
+   "date": "2026.11.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07303907"
+  },
+  {
+   "name": "Definium Therapeutics: DT402 pipeline page",
+   "url": "https://definiumtx.com/pipeline/dt402/"
+  },
+  {
+   "name": "MapLight press release: topline IRIS Phase 2 results for ML-004 (via Finviz)",
+   "date": "2026.06.22",
+   "url": "https://finviz.com/news/362944/maplight-announces-topline-results-from-phase-2-iris-study-for-ml-004-in-autism-spectrum-disorder"
+  },
+  {
+   "name": "StockTitan: MapLight news index (Q2 report, 6 Oct 2026 Phase 3 plan)",
+   "date": "2026.10.06",
+   "url": "https://www.stocktitan.net/news/MPLT/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05081245: ML-004 IRIS Phase 2",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05081245"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06706674: lumateperone in ASD irritability",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06706674"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07284745: KarXT in ASD irritability",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07284745"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07257939: NTI164 Phase 3",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07257939"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07439510: codabakalner Phase 2b/3",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07439510"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03715166: bumetanide SIGN 1",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03715166"
+  },
+  {
+   "name": "CDC autism data: ADDM prevalence 1 in 31 (2022 data)",
+   "url": "https://www.cdc.gov/autism/data-research/autism-data-visualization-tool.html"
+  },
+  {
+   "name": "Wikipedia: Folinic acid (FDA leucovorin action, trial retraction)",
+   "url": "https://en.wikipedia.org/wiki/Folinic_acid"
+  },
+  {
+   "name": "Wikipedia: Aripiprazole (approval date, generics, sales)",
+   "url": "https://en.wikipedia.org/wiki/Aripiprazole"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05523895: pimavanserin Phase 2/3 in ASD irritability, posted results",
+   "date": "2025.08.24",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05523895"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05555615: pimavanserin extension, terminated for business reasons",
+   "date": "2025.12.03",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05555615"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05999240: pimavanserin NYSPI Phase 2 in ASD, recruiting",
+   "date": "2026.09.02",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05999240"
+  },
+  {
+   "name": "PubMed: pimavanserin for irritability in ASD, Phase 2 randomized trial, JAACAP (PMID 42162607)",
+   "date": "2026.05.19",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42162607"
+  },
+  {
+   "name": "StockTitan: ACADIA news index (no ASD or pimavanserin development statement in Aug to Nov 2026 items)",
+   "date": "2026.11.17",
+   "url": "https://www.stocktitan.net/news/ACAD/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04745026: CBD-OS Phase 2 in ASD (dropped, program inactive)",
+   "date": "2025.03.30",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04745026"
+  },
+  {
+   "name": "Jazz Pharmaceuticals pipeline page (no ASD program listed), last updated Nov 2026",
+   "date": "2026.11",
+   "url": "https://www.jazzpharma.com/science/pipeline/"
+  },
+  {
+   "name": "StockTitan: Jazz news index (no ASD item, items to 3 Nov 2026)",
+   "date": "2026.11.03",
+   "url": "https://www.stocktitan.net/news/JAZZ/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03664232: JNJ-42165279 Phase 2 in ASD, posted results",
+   "date": "2025.04.23",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03664232"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT00627705: N-acetylcysteine Phase 2 in ASD, posted results",
+   "date": "2017.05.18",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT00627705"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04895215: AB-2004 Phase 2 in ASD irritability, no results posted",
+   "date": "2025.11.21",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04895215"
+  },
+  {
+   "name": "PubMed: CBD for severe behavioral problems in youths with intellectual disability, JAMA Pediatrics (PMID 43037991)",
+   "date": "2026.11.16",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=43037991"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03771560: folinic acid open-label ASD",
+   "date": "2019.12.03",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03771560"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT01624194: intranasal oxytocin Phase 2 in ASD (Stanford)",
+   "date": "2019.07.15",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT01624194"
+  }
+ ],
+ "researchNotes": "Tracked-drug figures come from the company record and were checked against ClinicalTrials.gov NCT07303907 (5 enrolled, single 200 mg dose, completed 16 Sep 2026) and the Definium pipeline page (five adults, multi-day dosing study in 2027); no contradiction found. The registry primary endpoint is a patient-rated 11-point effect scale, and the registry lists one New York site. Unverified items: Caplyta 2024 sales of about US$680 million and the J&J acquisition of Intra-Cellular come from prior knowledge, not fetched pages; global autism prevalence of about 1% is unverified; Cobenfy and Risperdal/Abilify revenue were not found, so sales are entered as 0 and are not zeros. Risperidone label gives point differences only for the 6-week fixed-dose trial, and the roughly 1-patient discontinuation count comes from two trials pooled. Roche's discontinuation date for balovaptan was not found. ML-004 primary endpoint is week 12 in press releases but day 110 in the registry; IRIS sample is 161 in the release and 168 in the registry. Cross-trial comparisons mix irritability and social scales and 6 to 26 week designs. Left out: arbaclofen, suramin, cannabidiol and microbiome trials (small, academic, Phase 2 or unclear) and Curemark CM-AT (open-label Phase 3 extension, controlled results not found). This record covers the companies in the class and their named competitors.",
+ "_verified": false,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [
+   "pimavanserin"
+  ],
+  "valuesAdded": [
+   {
+    "drug": "pimavanserin",
+    "metric": "Placebo-adjusted reduction in Aberrant Behavior Checklist Irritability subscale (ABC-I) score, 6 to 12 weeks",
+    "value": 1.6,
+    "detail": "NCT05523895, Phase 2/3, week 6 (inside the 6 to 12 week window), 237 enrolled; analysed 72 placebo, 64 low dose, 74 high dose. Registry mixed-model 'mean difference (final values)' of -1.6 points drug minus placebo on a lower-is-better scale (LS mean change -11.2 vs -9.6, so the arithmetic confirms the sign), i.e. a 1.6-point placebo-adjusted reduction, identical for the low dose (10 or 20 mg/day; CI -4.6 to 1.4, p=0.2986) and the high dose (20 or 34 mg/day; CI -4.5 to 1.3, p=0.2859). Not statistically significant. Ages 5-17, full pediatric population. Absolute-change endpoint, so same measure as the risperidone and aripiprazole placebo-adjusted values.",
+    "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05523895"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "JNJ-42165279 (FAAH inhibitor)",
+    "company": "Janssen (Johnson & Johnson)",
+    "stage": "Phase 2 Envision (NCT03664232), n=78, 25 mg twice daily for 12 weeks; primary completion 17 Oct 2022, results posted 23 Apr 2025",
+    "why": "Primary outcomes are Autism Behavior Inventory and SRS-2 measures; ABC-I is only a secondary outcome posted as arm means at day 85 (25 mg BID -4.18 vs placebo BID -3.80), with no placebo-adjusted difference, so no value was filed. The draft's 'completed Apr 2025' was wrong (that is the results-posting date) and its 'no effect' claim on the primary endpoint was not verified."
+   },
+   {
+    "drug": "N-acetylcysteine",
+    "company": "Stanford University (academic)",
+    "stage": "Phase 2, NCT00627705, 12 weeks, completed Sep 2010, registry last updated May 2017",
+    "why": "Registry gives only absolute ABC-I means (n=14 vs 15; baseline 16.9 vs 14.8, week 12 7.2 on drug vs 13.1 on placebo) and a group-by-time interaction test, not a placebo-adjusted difference, so no value was filed; old academic trial with no sponsor program found."
+   },
+   {
+    "drug": "AB-2004",
+    "company": "Vertero Therapeutics (sponsor per registry)",
+    "stage": "Phase 2, NCT04895215, n=156, completed Dec 2023, registry updated 21 Nov 2025",
+    "why": "Primary endpoint is ABC-I change at week 8, but no results are posted on the registry; no number available (PubMed was not checked)."
+   },
+   {
+    "drug": "Cannabidiol isolate 10 mg/kg/day (academic, Australia)",
+    "company": "Australian children's hospitals (academic)",
+    "stage": "Randomized controlled trial (phase not stated), 8 weeks, n=131, JAMA Pediatrics online 16 Nov 2026 (PMID 43037991)",
+    "why": "Population is intellectual disability with severe behaviour problems (84% with comorbid autism), not an ASD trial; end-of-treatment ABC-I difference 2.4 (95% CI -1.5 to 6.3), CBD minus placebo, i.e. numerically worse than placebo; reported as absolute end scores, not an ASD placebo-adjusted change."
+   },
+   {
+    "drug": "Folinic acid (leucovorin), UCSF",
+    "company": "University of California, San Francisco",
+    "stage": "Phase 2/3 open-label, n=18 enrolled, NCT03771560, completed Jun 2018",
+    "why": "Open-label single group with no placebo; primary outcome is ABC total score, no ABC-I reported."
+   },
+   {
+    "drug": "Intranasal oxytocin (Stanford trial)",
+    "company": "Stanford University",
+    "stage": "Phase 2, NCT01624194, 24 IU twice daily for 4 weeks, completed May 2016",
+    "why": "Primary endpoint is parent-rated SRS; ABC-I is posted only as arm means at week 4 (8.86 vs 11.78), outside the 6 to 12 week window, with no placebo-adjusted difference."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "cannabidiol oral solution (CBD-OS, GWP42003-P), Jazz Pharmaceuticals",
+    "why": "The numbers were verifiable but current status was not: the registry (NCT04745026) was last updated 30 Mar 2025, more than a year ago, and the Jazz pipeline page dated Nov 2026 and Jazz news items to 3 Nov 2026 list no ASD program, so the program appears inactive. The week 12 ABC-I sign (3.37 favoring placebo, filed as -3.37) was also inferred from raw arm means rather than stated by the registry. The draft's dosing line also misstated the schedule: it was 5 mg/kg/day for 1 week then 10 mg/kg/day for 11 weeks. When in doubt, dropped."
+   },
+   {
+    "drug": "pimavanserin: claim 'no secondary endpoint separated from placebo'",
+    "why": "The registry posts only the primary outcome, so this claim could not be confirmed and was removed from the pimavanserin entry (the drug and its two values are retained)."
+   }
+  ],
+  "notes": "Second-analyst check against live registry JSON and abstracts opened 27 Nov 2026. Pimavanserin numbers were confirmed: ABC-I LS mean change -9.6 / -11.2 / -11.2, difference -1.6 for both doses (drug minus placebo, arithmetic consistent), CIs and p-values, doses, and somnolence counts 4/78, 2/77, 4/81. Corrections: the registry posts only the primary outcome, so the draft's 'no secondary endpoint separated from placebo' was removed; the registry shows 1 serious event on placebo (hypersensitivity) while the paper abstract says no serious events, now flagged; the 'no movement or weight liability' claim was removed because the registry table lists only events at or above 5%; enrolment is 237 enrolled/236 safety set, not 'randomized'; the registry phase is 2/3 while the paper says Phase 2. Pimavanserin is kept because ACADIA is a collaborator on a recruiting ASD Phase 2 (page updated Sep 2026), but its irritability program looks finished (extension terminated Feb 2025; no formal ACADIA statement found), and its 1.6-point effect is far below risperidone (8.9 label, 7.89 Cochrane). CBD-OS (NCT04745026) was dropped: values were verifiable (ABC-I week 12 LS difference 3.37, CI -0.48 to 7.21, p=0.085, favoring placebo; the sign was inferred from raw means -6.97 vs -8.57 and was consistent across all five ABC subscales; dose 5 mg/kg/day for 1 week then 10 mg/kg/day for 11 weeks, twice daily), but the registry was last updated Mar 2025 and the Jazz pipeline dated Nov 2026 lists no ASD program, so current status could not be confirmed. notComparable entries were each re-opened; the JNJ-42165279 completion date was corrected. No new metric was needed and no existing drug had a fileable placebo-adjusted ABC-I value, so valuesForExisting is empty."
+ }
+}

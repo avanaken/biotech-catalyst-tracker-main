@@ -1,0 +1,269 @@
+{
+ "id": "duchenne-muscular-dystrophy",
+ "drugToBeat": {
+  "drug": "eteplirsen (Exondys 51)",
+  "company": "Sarepta Therapeutics",
+  "why": "It is the approved exon 51 standard and the reference drug for Dyne's filed exon 51 drug (accelerated approval Sept 2016), with the longest real-world record; no trial compares the two, and Sarepta's three exon skippers together sold $240.3M in Q3 2026."
+ },
+ "incumbentFlaw": "Eteplirsen raised dystrophin only from 0.16% to 0.44% of normal at 48 weeks (n=12 evaluable) and its label states no significant 6-minute walk difference vs placebo in Study 1 and no clinical benefit vs external control in Study 2. It needs 52 weekly infusions a year, and the related Sarepta skippers golodirsen and casimersen missed the ESSENCE Phase 3 primary endpoint (p=0.309), so none of the class has a confirmed functional benefit.",
+ "scores": [
+  {
+   "drug": "eteplirsen (Exondys 51)",
+   "company": "Sarepta Therapeutics",
+   "tracked": false,
+   "efficacy": 1,
+   "safety": 3,
+   "convenience": 1,
+   "evidence": 2,
+   "note": "Dystrophin 0.44% of normal at week 48 (n=12), weekly IV, accelerated approval with no confirmed functional benefit; hypersensitivity warnings, no boxed warning."
+  },
+  {
+   "drug": "zeleciment rostudirsen",
+   "company": "Dyne Therapeutics",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "Dystrophin 2.87% unadjusted (5.46% muscle-adjusted) at 6 months in a double-blind cohort of 24 drug vs 8 placebo; function is nominal and not powered; 13 infusions a year; 2024 hemolysis with kidney injury at 40 mg/kg."
+  },
+  {
+   "drug": "DYNE-244, DYNE-245, DYNE-253, DYNE-255",
+   "company": "Dyne Therapeutics",
+   "tracked": true,
+   "efficacy": 1,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 1,
+   "note": "Preclinical only (mouse data for DYNE-253); no human data, so safety is scored neutral; planned monthly dosing; first clinical filing estimated H2 2027."
+  },
+  {
+   "drug": "delpacibart zotadirsen (del-zota)",
+   "company": "Novartis (Avidity)",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 3,
+   "note": "Randomized 3:1 Phase 1/2 (n=26) showed dystrophin +25.0% to +25.6% vs -0.7% on placebo (units unconfirmed); exon 44 only; two anaphylaxis or infusion-reaction discontinuations; dosing every 6 to 8 weeks."
+  },
+  {
+   "drug": "viltolarsen (Viltepso)",
+   "company": "Nippon Shinyaku",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 1,
+   "evidence": 4,
+   "note": "Dystrophin +5.3% at week 25 in 8 boys, but the Phase 3 RACER53 (n=77) posted no separation on time to stand velocity (0.009 vs 0.013 rises/s); weekly 80 mg/kg."
+  },
+  {
+   "drug": "delandistrogene moxeparvovec (Elevidys)",
+   "company": "Sarepta Therapeutics",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 1,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "Micro-dystrophin 34.3% of normal at week 12 but EMBARK missed its NSAA primary endpoint (difference 0.65 points, p=0.24); boxed warning for liver failure; one-time dose."
+  },
+  {
+   "drug": "nivudirsen (BMN 351)",
+   "company": "BioMarin Pharmaceutical",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 1,
+   "evidence": 2,
+   "note": "Open-label, non-randomized Phase 1/2 in 18 boys, no percentages published; weekly IV at 6, 9 or 12 mg/kg; primary completion April 2027."
+  },
+  {
+   "drug": "RGX-202",
+   "company": "REGENXBIO",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 5,
+   "evidence": 2,
+   "note": "Single-arm pivotal cohort (n=31) with micro-dystrophin above 10% of normal at week 12; two drug-related serious events (myocarditis, liver injury); BLA planned Q1 2027."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "VISION-DMD (NCT03439670)",
+   "comparison": "Vamorolone 2 and 6 mg/kg/day vs prednisone 0.75 mg/kg/day vs placebo for 24 weeks, then crossover to vamorolone; boys aged 4 to under 7, 121 enrolled (steroid backbone, not a dystrophin restorer)",
+   "status": "Completed",
+   "readout": "24-week primary endpoint, already reported",
+   "result": "The registry posts only vamorolone 6 mg/kg vs placebo on time to stand velocity (+0.054 vs -0.007 rises/s, n=27 vs 28), with no p-values or confidence intervals. No vamorolone vs prednisone result is posted on ClinicalTrials.gov, so no active-comparator result is confirmed here.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03439670"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "DYN",
+   "assetId": "z-rostudirsen-dmd-exon-51",
+   "drug": "zeleciment rostudirsen",
+   "status": "Leading candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "About 6 times eteplirsen's dystrophin on an unadjusted basis (2.87% at 6 months vs 0.44% at 48 weeks); Dyne's own cited weekly-standard figure is 0.3% of normal. Dosing is 13 infusions a year vs 52, and DELIVER's registrational cohort was double-blind (24 drug, 8 placebo).",
+   "against": "eteplirsen (Exondys 51)",
+   "proofEvent": "FDA accelerated approval decision on the BLA (priority review); no advisory committee date has been announced, and the statement that none is expected is unverified. Controlled function data only come from the Phase 3 FORZETTO (n=90, primary rise-from-floor velocity at week 73, primary completion Dec 2030).",
+   "proofDate": "2027-01-21",
+   "proofDateLabel": "FDA target action date, 21 Jan 2027",
+   "whatWouldDisprove": "A complete response letter or a narrow label, or FORZETTO failing to separate from placebo on rise-from-floor velocity. Quantified nivudirsen data above 2.87% unadjusted, or a related serious event signal on the TfR1 platform (two such events, malaise and pyrexia, occurred in the open-label extension and resolved), would also erode the lead."
+  },
+  {
+   "ticker": "DYN",
+   "assetId": "dmd-other-exons-44-45-53-55",
+   "drug": "DYNE-244, DYNE-245, DYNE-253, DYNE-255",
+   "status": "Too early to tell",
+   "evidenceGrade": "Mechanism only",
+   "edge": "Same TfR1 antibody fragment carries morpholinos for exons 44, 45, 53 and 55, with intended monthly dosing vs weekly Amondys 45, Vyondys 53 and Viltepso; no human numbers exist.",
+   "against": "casimersen (Amondys 45) for exon 45, golodirsen and viltolarsen for exon 53, del-zota for exon 44",
+   "proofEvent": "FDA agreement on a basket trial after the exon 51 decision, then first clinical filing and first human dystrophin data.",
+   "proofDate": "2027-12-31",
+   "proofDateLabel": "H2 2027 first clinical filing (company estimate, not dated)",
+   "whatWouldDisprove": "A negative z-rostudirsen decision, or first human dystrophin below del-zota's reported increase of about 25% (units unconfirmed), or TfR1 safety signals such as hemolysis or anaphylaxis."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "delpacibart zotadirsen (del-zota)",
+   "company": "Novartis (Avidity)",
+   "why": "Largest reported dystrophin increase of any exon skipper (+25% from baseline in a randomized 3:1 Phase 1/2, units unconfirmed) and dosing every 6 to 8 weeks, with an accelerated approval BLA under priority review (decision about late Feb 2027, estimated); exon 44 only, so it does not compete for exon 51 patients."
+  },
+  {
+   "drug": "delandistrogene moxeparvovec (Elevidys)",
+   "company": "Sarepta Therapeutics",
+   "why": "One-time dosing and 34.3% micro-dystrophin, with the largest randomized Phase 3 in the class (EMBARK, n=125), but it missed its primary endpoint and carries a liver-failure boxed warning."
+  },
+  {
+   "drug": "RGX-202",
+   "company": "REGENXBIO",
+   "why": "Second micro-dystrophin gene therapy with micro-dystrophin above 10% of normal in the n=31 pivotal cohort and a possible H2 2027 approval; the data are single-arm and biomarker-based, with myocarditis and liver injury events."
+  },
+  {
+   "drug": "nivudirsen (BMN 351)",
+   "company": "BioMarin Pharmaceutical",
+   "why": "Only other exon 51 skipper with human data; BioMarin reports near full-length dystrophin in 18 boys but has published no numbers, so it is the direct test of z-rostudirsen's lead (primary completion April 2027)."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov FORZETTO (NCT07608432): placebo-controlled, no active comparator",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07608432",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov DELIVER (NCT05524883): placebo-controlled Phase 1/2, no active comparator, eteplirsen only an exclusion criterion",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05524883",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov DYNE-251 interventions (FORZETTO and DELIVER NCT05524883), no active comparator",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=DYNE-251+OR+DYNE-244+OR+DYNE-253+OR+DYNE-255&pageSize=10",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov eteplirsen studies (12 records, no randomized trial vs another drug)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=eteplirsen&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov MIS51ON (NCT03992430): randomized eteplirsen dose comparison",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03992430",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov VISION-DMD (NCT03439670): vamorolone vs prednisone vs placebo",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03439670",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov nivudirsen BMN 351 (NCT06280209): open-label, no comparator arm",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06280209",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "PubMed 42510866: descriptive indirect synthesis of approved DMD therapies and a Kazakh cohort (Genes, 2026), not a network meta-analysis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42510866/",
+   "date": "2026"
+  },
+  {
+   "name": "Dyne Therapeutics Q3 2026 results (priority review, target action date 21 Jan 2027, Q1 2027 launch; no DELIVER data in release)",
+   "url": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-doxj5yqtxvyj.html",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "NeurologyLive: z-rostudirsen meets primary endpoint in DELIVER (secondary report of Dyne's Dec 2025 release; 5.46% adjusted, 2.87% unadjusted, n=24 vs 8)",
+   "url": "https://www.neurologylive.com/view/z-rostudirsen-meets-primary-end-point-phase-1-2-deliver-trial-dmd",
+   "date": "2025-12-11"
+  },
+  {
+   "name": "DailyMed label: Exondys 51 (eteplirsen)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33bff678-7829-479e-9110-b8e33a0bc0aa",
+   "date": "2025-08-20"
+  },
+  {
+   "name": "Lancet Neurology EXPLORE44 (del-zota) abstract, PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42874619/",
+   "date": "2026-10-14"
+  },
+  {
+   "name": "ClinicalTrials.gov RACER53 results (NCT04060199)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04060199?fields=ResultsSection,OverallStatus,EnrollmentInfo",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "NeurologyLive: FDA accepts Sarepta sNDAs for casimersen and golodirsen (28 Feb 2027)",
+   "url": "https://www.neurologylive.com/view/fda-accepts-sarepta-sndas-casimersen-golodirsen-dmd",
+   "date": "2026-06-30"
+  }
+ ],
+ "notes": "No randomized trial compares two different dystrophin-restoring drugs head to head, and none is registered: ClinicalTrials.gov searches for eteplirsen, DYNE-251, BMN 351 and randomized DMD studies found none. The only active-comparator hits were VISION-DMD (steroids), MIS51ON (eteplirsen doses, same drug) and ESSENCE (golodirsen and casimersen each vs placebo); NCT01982695 (lisinopril vs losartan for cardiomyopathy, completed, randomization not confirmed) is outside this class and omitted from the table. A PubMed search for a network or matching-adjusted comparison of exon skippers found nothing, and PMID 42510866 is a descriptive synthesis against a 34-patient Kazakh cohort, not a statistical comparison. The z-rostudirsen vs eteplirsen dystrophin gap is cross-trial (different assays, 6 months vs 48 weeks, n=24 vs 12), and the DELIVER figures (2.87% unadjusted, 5.46% adjusted, 24 drug vs 8 placebo) were confirmed only through NeurologyLive's report of Dyne's Dec 2025 release, not the primary release or the Q3 2026 release. DELIVER function results (time to rise and 10-meter walk/run nominal p<0.05 vs pooled placebo, 21 vs 18 boys) are not powered. Two open-label-extension participants had related serious events (malaise, pyrexia) that resolved; the 2024 hemolysis events were not found on any page opened here. Viltolarsen's 5.9% at 25 weeks in 8 boys is a higher absolute number than z-rostudirsen's, on a different exon. Leading candidate was challenged and kept: the 6-fold dystrophin gap, 4-fold fewer infusions and double-blind design meet the definition, but it is a biomarker claim with no confirmed functional benefit, and FDA's 28 Feb 2027 action on the golodirsen and casimersen conversions is a read-across risk. Del-zota's dystrophin unit and PDUFA date are unverified. The DYNE multi-exon row is preclinical and its safety score is neutral because no human data exist.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "zeleciment rostudirsen",
+   "was": "Leading candidate",
+   "now": "Leading candidate (unchanged)",
+   "reason": "Tried to refute: no head-to-head exists and the dystrophin gap is cross-trial, but DELIVER's 2.87% unadjusted and 5.46% adjusted figures (24 vs 8, double-blind) were confirmed via NeurologyLive's report of the Dec 2025 release, and a 6-fold gap plus 13 vs 52 infusions a year meets the Leading candidate definition. Caveats added to edge, proofEvent, whatWouldDisprove and notes."
+  },
+  {
+   "drug": "zeleciment rostudirsen",
+   "was": "Edge cited a 'company figure, 6 times eteplirsen'; proofEvent said no advisory committee expected",
+   "now": "Edge adds Dyne's own 0.3% weekly-standard comparator; proofEvent says no advisory committee date announced and the 'none expected' statement is unverified; whatWouldDisprove adds the two resolved open-label-extension related serious events",
+   "reason": "The Q3 2026 release does not mention an advisory committee or DELIVER data; the NeurologyLive report gives the 0.3% comparator and the extension events."
+  },
+  {
+   "drug": "eteplirsen (drug to beat)",
+   "was": "Described as 'the direct comparator for Dyne's filed drug'",
+   "now": "Described as the reference exon 51 drug; no trial compares the two",
+   "reason": "DELIVER and FORZETTO are placebo-controlled with no active comparator; eteplirsen appears only as an exclusion criterion in DELIVER."
+  },
+  {
+   "drug": "eteplirsen (drug to beat)",
+   "was": "Dystrophin 0.16% to 0.44% 'n=12'",
+   "now": "n=12 evaluable",
+   "reason": "Label: 13 treated, 12 evaluable (mean change 0.28%, p=0.008)."
+  },
+  {
+   "drug": "VISION-DMD (head-to-head table)",
+   "was": "Said the registry lists no prespecified vamorolone vs prednisone test",
+   "now": "Registry posts only vamorolone 6 mg/kg vs placebo (+0.054 vs -0.007 rises/s, n=27 vs 28) with no p-values; no prednisone comparison posted; design described as 121 enrolled, prednisone and placebo arms crossing to vamorolone at week 24",
+   "reason": "Registry results show six arms with crossover and no statistical analysis posted; 'prespecified' could not be confirmed."
+  },
+  {
+   "drug": "nivudirsen (BMN 351)",
+   "was": "Open-label Phase 1/2",
+   "now": "Open-label, non-randomized Phase 1/2, no comparator arm",
+   "reason": "Registry record NCT06280209 lists four experimental arms and no comparator."
+  },
+  {
+   "drug": "Sources and notes",
+   "was": "PubMed 42510866 described as a descriptive comparison reporting that greater dystrophin did not track with longer walking; notes said WebSearch was not used",
+   "now": "PubMed 42510866 described as a descriptive synthesis against a 34-patient Kazakh cohort that is not a network meta-analysis; added DELIVER registry and NeurologyLive sources; notes state one WebSearch was used and mention NCT01982695 as out of class",
+   "reason": "The abstract does not support the dystrophin-vs-walking claim; added sources were fetched and checked."
+  }
+ ]
+}

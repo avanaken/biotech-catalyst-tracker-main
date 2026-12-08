@@ -1,0 +1,598 @@
+{
+ "ticker": "ZVRA",
+ "name": "Zevra Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Boston, Massachusetts",
+ "website": "https://www.zevra.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. Checked: stocktitan headline list (newest item 2026.11.13), finviz headlines (newest 2026.11.18), and the EDGAR 8-K list (newest 2026.11.03). Last checked 2026.11.26.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Zevra is a Boston-based rare disease company that sells Miplyffa (arimoclomol), the first FDA-approved Niemann-Pick disease type C treatment, and runs a Phase 3 trial of celiprolol in vascular Ehlers-Danlos syndrome.",
+ "whyOnList": "The stock is 38% below its 52-week high ($15.03) after two negative European CHMP (Committee for Medicinal Products for Human Use) opinions, yet Q3 2026 operating income was $11.6M and cash is $270.9M with no debt, about half the $551M market cap. Catalysts: European Commission refusal (about 19 Jan 2027), infant sNDA (supplemental new drug application) filing (Q1 2027), FDA feedback on a celiprolol filing path (H1 2027) and quarterly Miplyffa sales and new-patient counts. Stable new-patient starts would remove the main discount; a further slide would confirm it.",
+ "therapeuticAreas": [
+  "Rare genetic disease",
+  "Neurology",
+  "Metabolic"
+ ],
+ "market": {
+  "price": 9.26,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 551,
+  "sharesBasicM": 59.505,
+  "sharesDilutedM": 61.6,
+  "sharesNote": "The Q3 2026 release itself reports 68,968,909 fully diluted shares (59,439,959 common plus awards and warrants). sharesDilutedM of 61.6M remains a treasury-method estimate because strikes are not disclosed in the text read.",
+  "cashUSDm": 270.9,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "Credit Agreement (about $63.1M with paid-in-kind interest) repaid in full 2026-03-12. Other liabilities not counted as debt: $1.2M leases, $7.7M warrant liability (warrants may be redeemable for cash at Black-Scholes value; shares are in the diluted count) and $1.7M CVR (contingent value right) liability. A $14.8M EAP clawback reserve sits in discount and rebate liabilities.",
+  "quarterlyOpexUSDm": 24.1,
+  "runwayGuidance": "Q3 2026 release: based on its current operating forecast, the company believes available financial resources are sufficient to execute on its strategic priorities. Q2 2026 release added independence from the capital markets. No numeric runway given. The 10-Q liquidity section could not be read.",
+  "ltmRevenueUSDm": 147.8,
+  "consensusPriceTargetUSD": 23,
+  "analystRatingSummary": "9 analysts per S&P Global via stockanalysis.com (2026.11.19): 7 Strong Buy, 2 Buy, 0 Hold; mean $23, median $21, range $18 to $35. Guggenheim cut to $18 from $23 on 2026-11-13; BTIG cut to $21 from $24 on 2026-11-19. Finviz shows 7 analysts, all Buy."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. The rare pediatric disease priority review voucher was sold on 2025-04-01 for net proceeds of $148.3M (10-K). The entire SDX portfolio (Azstarys and KP1077) was sold to Commave in March 2026 for $50M total (8-K 2026.03.16; 10-Q says $50.0M received); that cash is in the balance sheet. Federal net operating loss carryforwards of about $230M at year-end 2025 are not valued by the model.",
+ "thesis": {
+  "bull": [
+   "Miplyffa keeps growing on persistence and a larger diagnosed pool: Q3 sales were $34.0M (up 12.6% on Q2, up 52% year on year), and management says claims data show more diagnosed US NPC patients than the 300-350 estimate (secondary source).",
+   "Q3 operating income was $11.6M and cash is $270.9M (49% of market cap) with zero debt, so enterprise value of about $280M is about 6x annualised Q3 operating income.",
+   "Longer exclusivity possible: US patent 11,707,456 (expiry 2041-11-19) was submitted for Orange Book listing and a patent term extension on US 11,045,460 (expires 2029) is pending at the USPTO.",
+   "Celiprolol has Orphan and Breakthrough Therapy designations, an FDA Special Protocol Assessment for DiSCOVER, and a 2010 randomised trial (HR 0.36); a retrospective real-world-data route could shorten the path to a filing.",
+   "Infant label expansion (sNDA planned Q1 2027) adds about 5% to the addressable population per management."
+  ],
+  "bear": [
+   "New US enrollment forms fell to 13 in Q3 2026 (14 in Q2) from 24 in Q4 2025, so recent growth comes from persistence rather than new starts.",
+   "Aqneursa (IntraBio) targets the same neurological NPC population without a miglustat requirement, is approved in the EU (January 2026) and now for ataxia-telangiectasia (18 Sep 2026); Shionogi agreed in October 2026 to buy IntraBio for $2B upfront.",
+   "The EU path is closed: negative CHMP opinions on 2026-07-24 and 2026-11-13; EAP (expanded access program) reimbursements already fell to $3.6M in Q3 from $9.0M in Q2.",
+   "Exclusivity is shorter than it looks: orphan exclusivity ends in 2031, the 2029 method patent extension is undecided, and the 2041 patent is untested.",
+   "DiSCOVER has 4 events in 72 patients against 46 needed for the final analysis (28 for the interim); at that event rate a result before 2031 is unlikely and the trial may be underpowered."
+  ],
+  "keyDebate": "Does Miplyffa keep adding enough patients to reach about $250M of sales before US exclusivity ends (2031 to 2033), or has the new-patient funnel peaked near today's $136M run rate?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-19",
+   "windowEnd": "2027-01-19",
+   "dateLabel": "about 19 Jan 2027",
+   "certainty": "guided",
+   "event": "European Commission decision on the arimoclomol marketing authorisation application after the final negative CHMP opinion (company said within 67 days of 2026-11-13; the exact day is arithmetic)",
+   "assetId": "miplyffa-niemann-pick-c",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 2,
+   "winLooksLike": "Refusal is expected and largely priced in after the 18.6% fall on 2026-11-13; a positive decision would be a surprise.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZVRA/zevra-therapeutics-announces-final-chmp-opinion-on-arimoclomol-for-nuq9pzh5j225.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Submit sNDA to extend Miplyffa to infants under 24 months",
+   "assetId": "miplyffa-niemann-pick-c",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Filing completed in Q1 2027 with no new safety signal from the pediatric substudy.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+  },
+  {
+   "date": "2027-03-09",
+   "windowEnd": "2027-03-12",
+   "dateLabel": "Early Mar 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results: Miplyffa sales, new enrollment forms, 2027 spending (FY2025 results came on 2026-03-09)",
+   "assetId": "miplyffa-niemann-pick-c",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Miplyffa sales at or above $36M in Q4 with enrollment forms back above 15 a quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000009/zvra-20260309xex991earnings.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "FDA follow-up on the celiprolol submission strategy using retrospective real-world data alongside DiSCOVER (timing from a secondary summary of the Q3 call; the Q3 release gives no date)",
+   "assetId": "celiprolol-vascular-eds",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "FDA agrees a filing can rest on DiSCOVER interim or partial data plus real-world evidence, pulling approval forward from the 2032 to 2033 standard-path date.",
+   "sourceUrl": "https://finviz.com/news/415028/zevra-beats-as-miplyffa-hits-a-record-but-fading-eap-revenue-and-rising-spend-cloud-the-quarter"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: Miplyffa sales, new-patient trend, EAP reimbursements after the EU refusal (Q1 2026 results were filed 2026-05-06)",
+   "assetId": "miplyffa-niemann-pick-c",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Miplyffa sales above $37M with new enrollment forms stable or rising.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1434647&type=8-K&dateb=&owner=include&count=20"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-15",
+   "dateLabel": "Q2 2027",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance for the infant Miplyffa sNDA (about 60 to 74 days after submission)",
+   "assetId": "miplyffa-niemann-pick-c",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "FDA accepts the sNDA for review without a refuse-to-file.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (USPTO)",
+   "certainty": "estimated",
+   "event": "USPTO determination on patent term extension for US 11,045,460 (decision described as slipping to 2027 in a secondary source)",
+   "assetId": "miplyffa-niemann-pick-c",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Extension granted, moving the 2029 method-patent expiry out toward 2033-2034.",
+   "sourceUrl": "https://finviz.com/news/415028/zevra-beats-as-miplyffa-hits-a-record-but-fading-eap-revenue-and-rising-spend-cloud-the-quarter"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-10",
+   "dateLabel": "Early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: Miplyffa sales run rate and new-patient trend (Q2 2026 results came on 2026-08-05)",
+   "assetId": "miplyffa-niemann-pick-c",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Miplyffa sales above $38M a quarter, showing the new-start slowdown has stabilised.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000087/zvra-20260930.htm"
+  },
+  {
+   "date": "2027-11-03",
+   "windowEnd": "2027-11-10",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: Miplyffa sales, enrollment forms, 2028 spending (Q3 2026 results came on 2026-11-03)",
+   "assetId": "miplyffa-niemann-pick-c",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Miplyffa sales above $40M a quarter with enrollment forms at or above 15.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+  },
+  {
+   "date": "2027-11-08",
+   "windowEnd": "2028-01-31",
+   "dateLabel": "Late 2027 to Jan 2028",
+   "certainty": "estimated",
+   "event": "FDA decision on the infant sNDA (6-month priority to 10-month standard review from a Q1 2027 submission)",
+   "assetId": "miplyffa-niemann-pick-c",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 92,
+   "winLooksLike": "Label extended to infants under 24 months, adding about 5% to the addressable population.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+  },
+  {
+   "date": "2028-03-08",
+   "windowEnd": "2028-03-12",
+   "dateLabel": "Early Mar 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results: first full year of Miplyffa sales after the EU refusal and the sNDA decision",
+   "assetId": "miplyffa-niemann-pick-c",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "FY2027 total revenue near or above the $176.5M consensus shown on stockanalysis.com.",
+   "sourceUrl": "https://stockanalysis.com/stocks/zvra/forecast/"
+  },
+  {
+   "date": "2028-05-08",
+   "windowEnd": "2028-05-12",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results: Miplyffa sales and new-patient trend",
+   "assetId": "miplyffa-niemann-pick-c",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Miplyffa sales above $44M a quarter, in line with a path to about $250M by 2030.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1434647&type=8-K&dateb=&owner=include&count=20"
+  }
+ ],
+ "assets": [
+  {
+   "id": "miplyffa-niemann-pick-c",
+   "drug": "arimoclomol",
+   "brand": "Miplyffa",
+   "codes": "OrphaZyme; formerly Arimoclomol; NPC-002 trial",
+   "indication": "Niemann-Pick disease type C (neurological manifestations), US",
+   "modality": "small molecule",
+   "target": "Heat shock protein 70 (HSP70) amplification",
+   "mechanism": "Amplifies the heat shock response to improve lysosomal protein folding and lipid clearance in NPC cells.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 2024-09-20 in combination with miglustat for patients aged 2 and older (label revised March 2026); EU final negative CHMP opinion 2026-11-13, European Commission decision due about 2027-01-19; infant sNDA planned Q1 2027.",
+   "designations": "EU orphan medicinal product designation and US rare pediatric disease designation (a voucher was earned and sold, per 10-K). US orphan, fast track and breakthrough designations come from earlier company announcements and were not re-verified.",
+   "rights": "Wholly owned by Zevra worldwide; mid-single-digit royalty on net sales owed to XOMA (acquired by Ligand in July 2026, per 10-Q). The $4.0M XOMA EU-approval milestone will not be triggered if the EU refusal stands.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Guide for wholly owned rare disease 65, less about 5 for the XOMA royalty gives 60; trimmed 5 points because SG&A is already $76M a year (Q3 $19.1M x 4) against $136M of Miplyffa sales and must stay near that as sales scale to $250M. Cross-check: 250 - 12 cost of goods - 12 royalty - 90 SG&A = about 136, or 54%.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "About 300 treated US patients x about $0.8M net per patient a year (analyst-style assumption, not company-disclosed) plus infants. Cross-check: Q3 sales of $34.0M annualise to $136M, or at most $0.7M per enrollment form (197 forms since launch). 2027 consensus total revenue is $176.5M (stockanalysis.com, includes EAP and Olpruva); the draft's $339M 2032 figure could not be reproduced. A path to $250M by about 2030 needs new starts to hold near 13 to 15 forms a quarter.",
+   "currentAnnualSalesUSDm": 136,
+   "launchYear": 2024.8,
+   "yearsToPeak": 5,
+   "loeYear": 2033,
+   "loeBasis": "Patent 11,707,456 is listed in the Orange Book (submitted 2026-06-05, expires 2041-11-19, flagged drug substance and drug product, use code U-4021). Orphan exclusivity (ODE-496) expires 2031-09-20 and new chemical entity exclusivity 2029-09-20; patents 9,289,472, 9,884,058 and 11,045,460 expire June to August 2029. loeYear 2033 stays a judgment; the hard floor is 2031.72, not 2031.0.",
+   "remainingDevCostUSDm": 5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 92,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed; 100% approval. The next decisive event valued here is the infant sNDA (92); the EU refusal is not valued.",
+   "keyTrial": "NPC-002 (NCT02612129), Phase 2/3, n=50 (34 arimoclomol, 16 placebo), randomised 2:1, double-blind, placebo-controlled, 12 months, ages 2 to 18, stratified by miglustat use",
+   "efficacy": "Five-domain NPC Clinical Severity Scale change at month 12 was 0.76 vs 2.15 on placebo, difference -1.40 (95% CI -2.76 to -0.03; p=0.046), a 65% reduction in annual progression; miglustat subgroup difference -2.06 (p=0.006). The draft's rescored four-domain result (difference -1.70, p=0.0155) was not in the abstract opened and is unverified.",
+   "safety": "Label warnings: hypersensitivity (urticaria, angioedema), embryo-fetal toxicity, creatinine rise of 10-20% without a change in glomerular function. In the miglustat subgroup (n=26 vs 13): upper respiratory infection 31% vs 15%, weight decrease 15% vs 0%, tremor 12% vs 0%, urticaria 12% vs 0%. Serious adverse events 14.7% vs 31.3%; 3 of 50 treated patients (6%) stopped for adverse reactions.",
+   "evidenceGaps": "Pivotal result is marginal (p=0.046) and small (n=50); effect without miglustat is unassessed; no head-to-head against Aqneursa; EMA rejected the package twice.",
+   "nextCatalyst": "EC decision on the EU application about 2027-01-19 (refusal expected); infant sNDA filing Q1 2027.",
+   "competition": "Aqneursa (levacetylleucine, IntraBio) was approved in the US on 2024-09-24, covers patients weighing 15 kg or more, showed an fSARA difference of -0.4 (p<0.001, n=60, 12-week crossover) and needs no miglustat; it is also approved in the EU (January 2026) and for ataxia-telangiectasia (September 2026), and Shionogi agreed to buy IntraBio for $2B upfront. Nizubaglustat (Azafaros) is in Phase 3 (primary completion estimated May 2028); the adrabetadex trials (Mandos) were terminated or completed and Trappsol Cyclo status is unverified.",
+   "categoryName": "Niemann-Pick disease type C",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Aqneursa (levacetylleucine; IntraBio/Shionogi, deal pending), nizubaglustat (Azafaros, Phase 3), miglustat (Zavesca; Johnson & Johnson/Actelion; used with Miplyffa), Miplyffa (Zevra)",
+   "risks": [
+    "New-patient enrollment forms fell to 13 in Q3 2026 from 24 in Q4 2025",
+    "Aqneursa now backed by Shionogi and approved in the EU",
+    "Exclusivity could end in 2031 if the 2041 patent fails and the extension is denied",
+    "EAP reimbursements ($9.0M in Q2, $3.6M in Q3) fall away after the EU refusal"
+   ],
+   "sources": [
+    {
+     "name": "Zevra Q3 2026 results press release (8-K ex. 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+    },
+    {
+     "name": "Zevra Form 10-Q, quarter ended 2026-09-30",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000087/zvra-20260930.htm"
+    },
+    {
+     "name": "Zevra Q2 2026 results press release (stocktitan copy)",
+     "date": "2026.08.05",
+     "url": "https://www.stocktitan.net/news/ZVRA/zevra-reports-second-quarter-2026-financial-results-and-corporate-e37mvj2i3r6o.html"
+    },
+    {
+     "name": "Zevra 10-K for 2025 (exclusivity, XOMA royalty, voucher)",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000011/zvra-20251231.htm"
+    },
+    {
+     "name": "MIPLYFFA prescribing information, DailyMed",
+     "date": "2026.03.20",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5feffc0e-453d-47fa-91dd-38d4952309bc"
+    },
+    {
+     "name": "Mengel et al., J Inherit Metab Dis 2021 (PMID 34418116; year only, exact date not retrieved)",
+     "date": "2021.01.01",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34418116/"
+    },
+    {
+     "name": "Zevra final CHMP opinion press release",
+     "date": "2026.11.13",
+     "url": "https://www.stocktitan.net/news/ZVRA/zevra-therapeutics-announces-final-chmp-opinion-on-arimoclomol-for-nuq9pzh5j225.html"
+    },
+    {
+     "name": "Orange Book patent announcement (via finviz; headline list dates it 2026-05-29)",
+     "date": "2026.05.29",
+     "url": "https://finviz.com/news/360124/zevra-therapeutics-announces-orange-book-listing-of-us-patent-strengthening-exclusivity-for-miplyffa"
+    },
+    {
+     "name": "Earnings Whispers Q3 2026 review via finviz (secondary: call commentary, PTE slip, Shionogi)",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415028/zevra-beats-as-miplyffa-hits-a-record-but-fading-eap-revenue-and-rising-spend-cloud-the-quarter"
+    },
+    {
+     "name": "AQNEURSA prescribing information, DailyMed",
+     "date": "2026.11.16",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f248e55-d1bb-13f9-e063-6294a90a05ce"
+    },
+    {
+     "name": "BioSpectrum Asia: Shionogi to acquire IntraBio for $2B",
+     "date": "2026.10.08",
+     "url": "https://www.biospectrumasia.com/news/41/28492/japans-shionogi-continues-rare-disease-expansion-with-acquisition-of-intrabio-for-2-b.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NPC interventional trials query (nizubaglustat, IB1001)",
+     "date": "2026.11.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Niemann-Pick+Disease+Type+C&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION&pageSize=30"
+    }
+   ]
+  },
+  {
+   "id": "celiprolol-vascular-eds",
+   "drug": "celiprolol",
+   "brand": "",
+   "codes": "ACER-002; DiSCOVER trial NCT05432466",
+   "indication": "Vascular Ehlers-Danlos syndrome (COL3A1-confirmed), prevention of vascular events",
+   "modality": "small molecule",
+   "target": "Beta-1 adrenergic receptor (antagonist) and beta-2 receptor (partial agonist)",
+   "mechanism": "Oral beta-blocker with beta-2 partial agonism intended to lower arterial wall stress and prevent arterial dissection and rupture.",
+   "stage": "Phase 3",
+   "stageDetail": "DiSCOVER had 72 of about 150 patients enrolled and 4 confirmed events as of 2026-09-30 (6 enrolled in Q3); the company held a second Type C FDA meeting on a submission strategy using retrospective real-world data, with FDA follow-up targeted for H1 2027 (secondary source).",
+   "designations": "FDA Orphan Drug (January 2015) and Breakthrough Therapy (April 2022, COL3A1-positive vEDS), per 10-K; Special Protocol Assessment agreed for DiSCOVER (Q3 2026 release)",
+   "rights": "Wholly owned by Zevra through the Acer Therapeutics acquisition; US patent 11,523,997 (methods of celiprolol therapy for vEDS, expires November 2038) is exclusively licensed from AP-HP (Assistance Publique-Hôpitaux de Paris). Royalty, milestone and territory terms were not in the text read. A $1.7M CVR liability from the Acer deal is on the balance sheet.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Guide for wholly owned ultra-rare drug 65, less an allowance of 5 for unverified licence royalties to AP-HP and a small specialist sales force sharing infrastructure with Miplyffa; no royalty terms found.",
+   "peakSalesUSDm": 240,
+   "peakSalesBasis": "About 7,500 US patients (10-K); assume 40% diagnosed with genetic confirmation and 40% treated: about 1,200 patients x about $200K net a year = $240M. US only: the draft's extra $60M for other territories is dropped because ex-US rights could not be verified. Own estimate; no published consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2039,
+   "loeBasis": "Licensed US patent 11,523,997 expires November 2038; seven-year orphan exclusivity from a 2032 approval ends about 2039; six months of paediatric exclusivity is possible but not granted (10-K) and a patent term extension is possible. The draft's 2040 is trimmed to 2039.",
+   "remainingDevCostUSDm": 70,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 42,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base about 55; plus for a plausible mechanism, a randomised 2010 trial (HR 0.36, p=0.040), Breakthrough status and an SPA; minus for the earlier trial being open-label and small (53 patients, 33 with COL3A1), only 4 events in 72 patients (a low pooled event rate that risks power and delays the 46-event analysis) and slow enrolment (6 a quarter). Next event is FDA feedback on a filing path (50).",
+   "keyTrial": "DiSCOVER (NCT05432466), Phase 3, about 150 patients aged 15 to 64, randomised 2:1 celiprolol 400 mg daily vs placebo, double-blind, decentralised, event-driven; primary endpoint time to first vEDS clinical event; interim analysis at 28 events and final at 46 events",
+   "efficacy": "No DiSCOVER efficacy data. Prior randomised open-label trial with blinded event assessment (Lancet 2010, n=53, mean follow-up 47 months): arterial rupture or dissection in 20% (5/25) on celiprolol vs 50% (14/28) on control, HR 0.36 (95% CI 0.15-0.88; p=0.040), stopped early for benefit.",
+   "safety": "2010 trial: severe fatigue in 1 patient and mild fatigue in 2 on dose increases. Beta-blocker class effects (fatigue, bradycardia); DiSCOVER requires washout of other beta-blockers. No clinical hold disclosed in the Q3 2026 release.",
+   "evidenceGaps": "No blinded efficacy data yet; the 2010 control arm had a 50% event rate that DiSCOVER is not replicating (4 events in 72 patients, pooled); benefit outside COL3A1 carriers unproven; ClinicalTrials.gov (last updated 2025.08.24) estimates primary completion in March 2029, which looks optimistic at the current event rate.",
+   "nextCatalyst": "FDA follow-up on celiprolol submission strategy, H1 2027 (secondary source); DiSCOVER interim (28 events) not expected before 2029 and probably later.",
+   "competition": "No approved vEDS drug in the US, and ClinicalTrials.gov shows no other interventional vEDS drug trial beyond the 2010 celiprolol study (search results were truncated). Clinicians use off-label beta-blockers (celiprolol in France) and angiotensin blockers; celiprolol would be the first labelled therapy.",
+   "categoryName": "Vascular Ehlers-Danlos syndrome",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Celiprolol (Zevra), off-label generic beta-blockers (metoprolol, atenolol), off-label angiotensin receptor blockers (losartan, irbesartan), prophylactic surgery",
+   "risks": [
+    "DiSCOVER underpowered if the event rate stays low",
+    "FDA may not accept real-world data for filing",
+    "Enrolment of 6 patients a quarter pushes readout past 2030",
+    "Unverified royalty or milestone obligations to AP-HP"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT05432466 (DiSCOVER)",
+     "date": "2025.08.24",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05432466"
+    },
+    {
+     "name": "Ong et al., Lancet 2010 (PMID 20825986)",
+     "date": "2010.09.07",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20825986/"
+    },
+    {
+     "name": "Zevra Q3 2026 results press release (8-K ex. 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+    },
+    {
+     "name": "Zevra Q2 2026 results press release (stocktitan copy)",
+     "date": "2026.08.05",
+     "url": "https://www.stocktitan.net/news/ZVRA/zevra-reports-second-quarter-2026-financial-results-and-corporate-e37mvj2i3r6o.html"
+    },
+    {
+     "name": "Zevra Q4 and FY2025 results press release (8-K ex. 99.1; 52 patients, 1 event at year-end 2025)",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000009/zvra-20260309xex991earnings.htm"
+    },
+    {
+     "name": "Zevra 10-K for 2025 (designations, patents, prevalence)",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000011/zvra-20251231.htm"
+    },
+    {
+     "name": "Earnings Whispers Q3 2026 review via finviz (secondary; FDA follow-up timing)",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415028/zevra-beats-as-miplyffa-hits-a-record-but-fading-eap-revenue-and-rising-spend-cloud-the-quarter"
+    }
+   ]
+  },
+  {
+   "id": "olpruva-urea-cycle",
+   "drug": "sodium phenylbutyrate (oral suspension)",
+   "brand": "Olpruva",
+   "codes": "ACER-001",
+   "indication": "Urea cycle disorders",
+   "modality": "small molecule",
+   "target": "Nitrogen scavenger (phenylacetate pathway)",
+   "mechanism": "Prodrug of phenylacetate that removes excess ammonia by conjugating glutamine for urinary excretion.",
+   "stage": "Approved",
+   "stageDetail": "Approved and marketed in the US since 2023; net revenue $0.2M in Q3 2026 and $0.8M in FY2025; the draft's statement that the intangible asset was impaired to zero in Q2 2025 was not re-checked.",
+   "designations": "Unverified (draft listed Orphan)",
+   "rights": "Zevra owns US rights. A 10% royalty on US net sales, capped at $45.0M, is owed under the Relief license (total payments up to $56.5M with milestones); rights to the US royalty were sold to Soleus Capital on 2025-04-10 (10-K, seller not stated in the text read). Relief holds European rights; Zevra may receive up to 10% royalty on European net sales (no revenue to date).",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Guide 60-70 for rare disease less 10% royalty, less a haircut for a sub-scale product with fixed commercial costs: 45.",
+   "peakSalesUSDm": 5,
+   "peakSalesBasis": "FY2025 sales were $0.8M and Q2 and Q3 2026 were $0.2M each; allow modest recovery to $5M. Own estimate.",
+   "currentAnnualSalesUSDm": 0.8,
+   "launchYear": 2023.5,
+   "yearsToPeak": 4,
+   "loeYear": 2032,
+   "loeBasis": "10-K lists Baylor College of Medicine sodium phenylbutyrate patents to 2032 and a combination-product patent to June 2038; which cover the US product was not confirmed, so 2032 is used (draft's 2035 was unsupported). Immaterial to value.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed.",
+   "keyTrial": "Bioequivalence-based approval vs sodium phenylbutyrate (no pivotal efficacy trial); unverified this session",
+   "efficacy": "Approval based on bioequivalence to existing phenylbutyrate formulations; no efficacy data used in the model.",
+   "safety": "Phenylbutyrate class effects; no specific new signals found in sources opened; label not re-checked.",
+   "evidenceGaps": "Commercial traction has been negligible; label, orphan status and safety details not re-checked this session.",
+   "nextCatalyst": "None dated.",
+   "competition": "Entrenched incumbents Ravicti (glycerol phenylbutyrate) and Buphenyl (sodium phenylbutyrate) from Amgen/Horizon, plus Carbaglu (Recordati) and Pheburane (Medunik) hold the market. Olpruva's pitch is taste-masked dosing, which has not converted into sales.",
+   "categoryName": "Urea cycle disorders",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Ravicti (Amgen/Horizon), Buphenyl (Amgen/Horizon), Pheburane (Medunik), Carbaglu (Recordati), Olpruva (Zevra)",
+   "risks": [
+    "Sales of $0.2M a quarter show no uptake",
+    "Could be discontinued or divested"
+   ],
+   "sources": [
+    {
+     "name": "Zevra Q3 2026 results press release (8-K ex. 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+    },
+    {
+     "name": "Zevra Q4 and FY2025 results press release (8-K ex. 99.1; Olpruva $0.8M FY2025)",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000009/zvra-20260309xex991earnings.htm"
+    },
+    {
+     "name": "Zevra 10-K for 2025 (Relief license, patents)",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000011/zvra-20251231.htm"
+    },
+    {
+     "name": "Zevra Form 10-Q, quarter ended 2026-09-30",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000087/zvra-20260930.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zevra Form 10-Q, quarter ended 2026-09-30 (cover shares, balance sheet, EPS note)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000087/zvra-20260930.htm"
+  },
+  {
+   "name": "Zevra Q3 2026 results press release (8-K ex. 99.1)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+  },
+  {
+   "name": "Zevra Q3 2026 results press release (stocktitan copy)",
+   "date": "2026.11.03",
+   "url": "https://www.stocktitan.net/news/ZVRA/zevra-reports-third-quarter-2026-financial-results-and-corporate-syaxw90m6deb.html"
+  },
+  {
+   "name": "Zevra Q4 and FY2025 results press release (8-K ex. 99.1)",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000009/zvra-20260309xex991earnings.htm"
+  },
+  {
+   "name": "Zevra SDX portfolio sale to Commave press release (8-K ex. 99.1)",
+   "date": "2026.03.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000015/zvra-20260316xex991.htm"
+  },
+  {
+   "name": "Zevra Form 10-K for 2025",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000011/zvra-20251231.htm"
+  },
+  {
+   "name": "EDGAR 8-K filing list for Zevra (CIK 1434647)",
+   "date": "2026.11.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1434647&type=8-K&dateb=&owner=include&count=20"
+  },
+  {
+   "name": "stockanalysis.com ZVRA forecast (analyst targets, revenue consensus)",
+   "date": "2026.11.26",
+   "url": "https://stockanalysis.com/stocks/zvra/forecast/"
+  },
+  {
+   "name": "stockanalysis.com ZVRA statistics (shares, TTM revenue)",
+   "date": "2026.11.26",
+   "url": "https://stockanalysis.com/stocks/zvra/statistics/"
+  },
+  {
+   "name": "stockanalysis.com ZVRA quarterly balance sheet",
+   "date": "2026.11.26",
+   "url": "https://stockanalysis.com/stocks/zvra/financials/balance-sheet/?p=quarterly"
+  },
+  {
+   "name": "finviz ZVRA quote and headline list",
+   "date": "2026.11.26",
+   "url": "https://finviz.com/quote.ashx?t=ZVRA"
+  },
+  {
+   "name": "stocktitan ZVRA press-release list",
+   "date": "2026.11.26",
+   "url": "https://www.stocktitan.net/news/ZVRA/"
+  }
+ ],
+ "researchNotes": "CHANGES FROM THE DRAFT. (1) Diluted shares cut to 61.6M from 62.4M: Q3 observed dilution was 2.32M at a higher average price, so the draft's 2.9M was too high. (2) Celiprolol: launch moved to 2032.5 from 2031 because 4 events in about 72 patients implies a pooled event rate near 4% a year, so 46 events likely arrive in 2031 to 2032 unless the FDA accepts the real-world-data route; peak cut to $240M (US only) because ex-US rights are unverified; LOE 2039 from 2040; FDA follow-up importance cut to medium. (3) Olpruva LOE 2032 from 2035 (unsupported). (4) EV multiple in the bull case was wrong: $280M / ($11.6M x 4) is 6.0x, not 3.7x. (5) Shionogi-IntraBio is now an announced $2B deal (pending), not 'reportedly'. (6) NPC-002 age range is 2 to 18, not 2 to 19; Miplyffa adverse event rates apply to the miglustat subgroup (n=26 vs 13). (7) Competition: adrabetadex trials are terminated or completed and Trappsol Cyclo is not among active NPC trials, so both 'in development' claims are dropped; nizubaglustat (Azafaros) Phase 3 added. (8) Added Q1 2027, Q3 2027 and Q1 2028 results as catalysts; infant sNDA decision window moved earlier (efficacy supplements run 6 to 10 months from submission). (9) Guggenheim cut dated 2026-11-13 (draft said about 11-16); removed the unsourced Quartr 'at least 12 months' runway claim; PRV proceeds are $148.3M net, not $150.0M gross.\\n\\nUNVERIFIED OR CONFLICTING. Celiprolol FDA follow-up timing (H1 2027), the PTE slipping to 2027, the 'diagnosed pool above 300-350' comment and the Shionogi comment on the call come from a secondary article (Earnings Whispers via finviz). Shionogi-IntraBio: the $2B upfront price and 2026.10.08 date come from BioSpectrum Asia, which I opened; a WebSearch summary said it was announced 2026-10-05 and expected to close by year end, but the NJBIZ page returned 403 so that closing timing is unconfirmed. Orange Book listing of patent 11,707,456 is submitted, not confirmed listed; the release is dated 2026-05-29 on finviz's headline list (the draft said 2026-06-08, the date of later trade-press coverage). Option and warrant strikes, the 10-Q liquidity and subsequent-events text, and going-concern wording could not be read (fetch truncated); the 2025 10-K says resources cover at least 12 months. Miplyffa US orphan, fast track and breakthrough designations, the rescored four-domain NPC-002 result, the US EAP four-year data (n=20) and the Olpruva impairment, orphan status and label were not re-verified. Celiprolol licence royalty and territory terms are not disclosed in the text read. The EAP 9M figure of $22.7M in the draft could not be reproduced; only $9.0M (Q2) and $3.6M (Q3) are confirmed. Nine-month operating income of $80.5M includes the $43.3M Commave settlement gain; Q3 operating income of $11.6M is clean. Stockanalysis cash of $195.6M is the short-term subset; the company's $270.9M includes $75.3M of non-current investments (confirmed on the balance sheet). Corporate presentation not found. Published Miplyffa net price is not in sources opened.\\n\\nPROGRAMS LEFT OUT. EU arimoclomol (refused; EAP revenue not valued, $13.0M in FY2025), Azstarys royalties and KP1077 (sold), preclinical work (none disclosed). Competitor events outside the window: nizubaglustat Phase 3 primary completion estimated May 2028; Shionogi-IntraBio closing expected around year end 2026. No Zevra event is guided for December 2026.\\n\\nMODEL CHECK. The draft inputs gave $14.19 per diluted share (+53%). My approximate re-run with the changes above (not the harness run): Miplyffa about $480M after $5M development cost, celiprolol about $55M, Olpruva about $9M, plus cash $270.9M, equals about $815M, or about $13.2 per 61.6M diluted shares, 43% above $9.26 and below the $23 analyst mean. The gap is not closed by share-count or double-counting errors. It rests on Miplyffa growing from $136M to $250M; at $136M flat to a 2031-2032 exclusivity loss Miplyffa alone is worth about the $280M enterprise value, so the market pays little for growth, longer exclusivity or celiprolol. Model value is most sensitive to loeYear (2031 instead of 2033 removes about $80-100M, my estimate) and to peak sales given 13 new forms a quarter. Unvalued upside: about $230M of federal NOLs and EAP profit; unvalued downside: EAP reimbursements fade after the EU refusal.\n\nSkeptical re-check of the read, 27 Nov 2026: the read was changed from \"Mispriced on the evidence\" to \"Cheap for a reason\". The balance-sheet facts hold (cash $270.9M, no debt, Q3 Miplyffa sales $34.0M, no financing since quarter end) and the 2041 patent is in fact listed in the Orange Book, but the read does not survive its own downside cases. Engine value is $13.00 (+40%) in the base, $10.33 (+12%) with a $150M plateau, $11.67 (+26%) with exclusivity ending September 2031, $9.53 (+3%) with both, and $11.78 (+27%) for the base after a $75M overhead allowance. New enrollment forms averaged 12 a quarter in 2026 (Q1 was 9, omitted from the record) and today's margin is far below the 55% modelled, so the reason for the low price is real and large against the gap: downgrade to \"Cheap for a reason\". Corrections found: EAP net reimbursements were $22.7M for the nine months to 30 September 2026 (10-Q), made up of $10.2M in Q1, $9.0M in Q2 and $3.6M in Q3. (The 10-Q revenue note gives $22.7M for nine months and the Q1 2026 release gives $10.2M) | New US enrollment forms were 24 in Q4 2025 (52 in all of 2025), then 9 in Q1, 14 in Q2 and 13 in Q3 2026 (cumulative 161, 170, 184, 197). (The Q1 2026 figure of 9 is missing; the 2026 average is 12 a quarter, below the 13 to 15 the base case says it needs) Still unresolved: 10-Q liquidity, subsequent-events and risk-factor text could not be read (fetch covered the statements and notes only); no numeric cash runway is stated in any release opened; Option and warrant strike prices; the diluted count of 61.6M is an estimate between 59.5M basic and the company's 68.97M fully diluted; Net price per patient, patients on therapy and discontinuation rate are not disclosed; Miplyffa sales rose 38% from Q1 to Q3 2026 while cumulative forms rose 16%, and the driver (price, conversion lag, inventory) is not known; Whether a generic filer will challenge patent 11,707,456 (a filing is possible from 20 September 2028) and how strong that patent is; status of the patent term extension on 11,045,460 is from a secondary source only; Size of the overhead allowance: $75M is my estimate; a fixed-cost cross-check on the base case gives about $110M, and about $230M of federal tax losses at year-end 2025 (not re-verified, partly used in 2026) offset some of it; Celiprolol FDA follow-up timing (the Q1 release said a meeting in H2 2026, the Q3 release says a Type C meeting was held, H1 2027 comes from a secondary article) and AP-HP licence terms; ClinicalTrials.gov still lists Acer as sponsor, last updated August 2025; Aqneursa US share and the Shionogi-IntraBio closing date; Share price falls on the two CHMP dates (24% and 18.6% in the record) were not rechecked by me.",
+ "valueCase": {
+  "whyCheap": "The shares sit near the 52-week low after negative CHMP opinions on 24 July and 13 November 2026, and US new enrollment forms ran at 9, 14 and 13 a quarter in 2026 against 52 in all of 2025, so investors doubt Miplyffa grows far beyond its $136M run rate. The FDA Orange Book shows orphan exclusivity ending 20 September 2031; the only later protection is a patent expiring in 2041 that was listed in June 2026 and is untested. At today's cost base the business earns well under the 55% margin the model assumes (Q3 operating income was $11.6M on $37.8M of revenue), and management holds $270.9M of cash with a stated aim of inorganic growth and no buyback.",
+  "marketFears": [
+   "US new-patient starts stay near the 2026 pace (9, 14 and 13 forms a quarter, against 24 in Q4 2025), capping Miplyffa well below the $250M peak in the model",
+   "Miplyffa loses US exclusivity when orphan exclusivity ends on 20 September 2031; the 2041 patent is listed in the Orange Book but untested, and the three older listed patents expire in 2029",
+   "Aqneursa, with Shionogi's agreed $2B purchase of IntraBio (closing unconfirmed), takes new NPC patients and has Europe to itself after the EU refusal of arimoclomol",
+   "Profit margin stays near today's level (about 31% operating margin in Q3) because SG&A of about $76M a year is largely fixed",
+   "EAP reimbursements ($10.2M in Q1, $9.0M in Q2, $3.6M in Q3 2026) fade after the EU refusal",
+   "Cash is spent on acquisitions or on a long celiprolol trial with only 4 events in 72 patients"
+  ],
+  "closesGap": [
+   {
+    "event": "European Commission refusal of arimoclomol (removes EU overhang)",
+    "date": "2027-01-19"
+   },
+   {
+    "event": "Q4 and FY2026 results: Miplyffa sales and enrollment forms",
+    "date": "2027-03-09"
+   },
+   {
+    "event": "FDA follow-up on celiprolol filing strategy",
+    "date": "2027-04-01"
+   },
+   {
+    "event": "Q1 2027 results: new-patient trend and sales run rate",
+    "date": "2027-05-05"
+   },
+   {
+    "event": "USPTO decision on Miplyffa patent term extension",
+    "date": "2027-07-01"
+   },
+   {
+    "event": "Q2 2027 results: new-patient trend and sales run rate",
+    "date": "2027-08-05"
+   },
+   {
+    "event": "FDA decision on infant sNDA",
+    "date": "2027-11-08"
+   }
+  ],
+  "trapRisks": [
+   "Miplyffa sales plateau near $150M: model value $10.33 (+12%), or $9.11 (-2%) after a $75M overhead allowance",
+   "Exclusivity ends with the orphan period in September 2031: $11.67 (+26%); the reviewer's harsher January 2031 case gives $10.86 (+17%)",
+   "Plateau and 2031 exclusivity together: $9.53 (+3%) at September 2031, $9.05 (-2%) at January 2031",
+   "Margin on Miplyffa of 45% instead of 55%: $11.55 (+25%); a $150M plateau at a 40% margin gives $8.88 (-4%)",
+   "Overhead and research spending the model does not charge: my estimate of about $75M present value cuts the base to $11.78 (+27%); a fixed-cost cross-check suggests the cut could be nearer $110M, partly offset by unvalued tax losses",
+   "Management spends cash on a deal that adds no value: $150M spent, on top of overhead, leaves $9.35 (+1%); the 10-K states an aim of inorganic growth and no buyback or dividend is planned",
+   "DiSCOVER fails after the money is spent: $11.52 (+25%)",
+   "Dilution: the company's own fully diluted count of 68.97M shares gives $11.61 (+25%); a $100M raise at $9.26 gives $12.44 (+34%)"
+  ],
+  "financing": "No financing need is confirmed. Cash, equivalents and investments were $270.9M at 30 September 2026 ($122.1M cash, $73.4M current and $75.3M non-current investments), up from $260.2M at 30 June; long-term debt is zero after the credit agreement was repaid; nine-month operating cash flow was +$33.2M. The Q3 release says resources are sufficient to execute on strategic priorities and gives no numeric runway; it drops the phrase about independence from the capital markets that the Q4 2025 and Q2 2026 releases carried. EDGAR shows no S-3, prospectus supplement or financing 8-K since quarter end (only the 10-Q, the results 8-K, a 13G/A, a Form 4 and a Form 144). The $75M ATM was unused at 30 September and the $350M shelf became effective 13 June 2024. The 10-Q liquidity and subsequent-events text still could not be read.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "The model base is $13.00 (+40%), but the record's own downside cases remove most of it: a $150M Miplyffa plateau gives $10.33 (+12%), exclusivity ending with the orphan period in September 2031 gives $11.67 (+26%), and both together give $9.53 (+3%). A $75M allowance for overhead the model omits takes the base to $11.78 (+27%) and the plateau case to $9.11 (-2%), so the slowing new-patient funnel and the 2031 exclusivity floor explain most of the gap."
+ },
+ "_verified": true,
+ "_challenged": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Miplyffa (arimoclomol)",
+  "reason": "Miplyffa is FDA-approved for Niemann-Pick type C and wholly owned (about 55% net margin after a mid-single-digit XOMA royalty), but it rests on one small, marginal randomised trial (n=50, p=0.046, 95% CI -2.76 to -0.03), peak sales are an estimated $250M against a $136M run rate, and new US enrollment forms fell from 24 in Q4 2025 to 9, 14 and 13 in 2026. Exclusivity is only certain to September 2031 (orphan exclusivity; older patents end in 2029), the record's 2033 loeYear is a judgment resting on an untested 2041 patent, and the second leg, celiprolol, is a Phase 3 with no blinded efficacy data, a 42% approval probability and 4 events in 72 patients. Graded Short-lived on review because exclusivity is only certain to September 2031.",
+  "exclusivityThrough": "2031",
+  "threats": [
+   "Aqneursa needs no miglustat, is approved in the EU and now has Shionogi's $2B purchase of IntraBio behind it, while Miplyffa new enrollment forms stalled at 13 in Q3 2026 and the EU path is closed after two negative CHMP opinions.",
+   "Exclusivity could end in September 2031: orphan exclusivity is the hard floor, the 2029 patents are undecided on term extension, the 2041 patent (listed June 2026) is untested, and a generic challenge is possible from September 2028.",
+   "The anchor evidence is thin and the second leg is slow: one small p=0.046 pivotal trial, and a celiprolol Phase 3 that may be underpowered at 4 events in 72 patients against 46 needed, with enrollment of about 6 a quarter pushing a readout past 2030."
+  ],
+  "checked": true
+ }
+}

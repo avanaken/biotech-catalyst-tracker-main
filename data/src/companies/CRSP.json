@@ -1,0 +1,736 @@
+{
+ "ticker": "CRSP",
+ "name": "CRISPR Therapeutics AG",
+ "exchange": "NASDAQ",
+ "hq": "Zug, Switzerland (US operations in Boston, Massachusetts)",
+ "website": "https://crisprtx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR 8-K list (opened 2026-11-28) shows only earnings (Item 2.02; latest 2026-11-02), the CFO change (5.02; 2026-10-19), the June 2026 shareholder meeting (5.02, 5.03, 5.07), the March 2026 convertible notes (1.01, 2.03, 3.02) with the 11 Mar 2026 pricing notice (8.01), and a 12 Jan 2026 Item 8.01 filing. Nothing was filed after 2 Nov 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Swiss-domiciled gene-editing company that shares 40% of the profits and costs of Vertex's Casgevy (the first approved CRISPR medicine) and is building in vivo liver-editing, allogeneic CAR-T and siRNA programs.",
+ "whyOnList": "Screens cheap on headline measures: enterprise value is about $2.45B (market cap $4.13B less $2.28B of cash and securities plus $600M of convertible notes), the stock is 33% below its 52-week high of $63.45, and the mean analyst target is $85.42. On this review's inputs the model value is about $37 a share, below the $42.56 price, so the apparent discount rests on analyst assumptions the data do not yet support.",
+ "therapeuticAreas": [
+  "Hematology (gene editing)",
+  "Cardiovascular (in vivo editing, siRNA)",
+  "Autoimmune and B-cell cancers (allogeneic CAR-T)"
+ ],
+ "market": {
+  "price": 42.56,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 4128.4,
+  "sharesBasicM": 97.0008,
+  "sharesDilutedM": 99.5,
+  "sharesNote": "Basic = 97,000,813 common shares on the 10-Q cover at 2026-10-30 (single class, no ADRs; 42.56 x 97.0008 = $4,128.4M). Finviz shows 96.86M, which is the 30 Sep accounting count (96,855,526). Diluted adds 1.98M unvested restricted common shares (10-Q: 1,976,199; weighted-average shares of 96.74M show they are excluded from the accounting count, and registered shares of 98.6M at 30 Sep exceed issued shares of 96.9M) and about 0.5M net shares from in-the-money options by the treasury method (6.65M options, weighted strike $56.07, so only the low-strike tranche counts; estimate, strike distribution not disclosed). No pre-funded warrants disclosed. The $600M convertible notes convert at $76.56 (7.84M shares), out of the money, so they are excluded from diluted shares and kept in debt. Cash is the 2026-09-30 figure ($192.0M cash + $2,080.5M current + $4.0M non-current marketable securities). No financing has closed since: no 8-K after 2 Nov 2026 and no 2026 ATM sales (10-Q). A $12.5M milestone cash payment to Sirius is due in Q4 2026 and is not deducted.",
+  "cashUSDm": 2276.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 600,
+  "debtNote": "$600M 1.125% convertible senior notes due 1 March 2031 (effective coupon 1.7308% after a Swiss withholding gross-up; carrying value $586.9M; issuance costs $14.6M). Conversion price $76.56, so out of the money and left in debt; no capped call is disclosed. Stockanalysis shows total debt of $779.8M because it adds $192.9M of operating lease liabilities; leases are excluded here.",
+  "quarterlyOpexUSDm": 142.7,
+  "runwayGuidance": "No runway guidance in the Q1, Q2 or Q3 2026 releases. The 10-Q MD&A could not be read through the fetch tool. Operating cash burn was $282.1M in the first nine months of 2026 (10-Q cash flow), about $94M a quarter: $2,276.6M of cash covers about 24 quarters, or about 18 quarters after setting aside $600M for the 2031 notes.",
+  "ltmRevenueUSDm": 25.2,
+  "consensusPriceTargetUSD": 85.42,
+  "analystRatingSummary": "9 Strong Buy, 4 Buy, 10 Hold, 0 Sell (23 analysts); mean target $85.42, median $80, range $44 to $291 per stockanalysis.com, Nov 2026. Finviz shows 17 analysts (9 Buy, 8 Hold) and a $82.74 mean."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None valued. Contingent items not counted: up to $43M (or 42% of net transfer proceeds) from Vertex under the May 2024 priority review voucher letter agreement, not yet recognised; Vertex milestone and royalty rights (up to $410M per collaboration target for three targets, up to $125M under a non-exclusive license, up to $775M on DMD/DM1) are constrained or unrecognised per the 10-Q. Sirius option rights (two siRNA targets at $10M each) carry cost obligations as well as upside.",
+ "thesis": {
+  "bull": [
+   "Casgevy revenue is compounding: $43M in Q1, $76M in Q2 and $99M in Q3 2026 (up 30% on Q2, nearly 6x Q3 2025), more than 750 patients have started treatment, and the FDA label widened to age 2+ in July 2026 (about 5,500 more eligible patients). CRSP's 40% profit share turns positive as the program reaches break-even.",
+   "Cash of $2.28B against $600M of notes due 2031 covers about 18 quarters of the current $94M quarterly burn after repaying the notes, so no equity raise is needed to reach the next data sets.",
+   "CTX310 (ANGPTL3 editing) cut triglycerides 63% at Day 30 in 10 severe hypertriglyceridemia patients with no treatment-related serious adverse events, and the FDA granted two RMAT (regenerative medicine advanced therapy) designations; a registrational path would make it a large one-time-therapy franchise.",
+   "Zugo-cel (allogeneic CD19 CAR-T) shows 5 of 6 systemic sclerosis patients with an rCRISS-25 response at Month 3 and 9 of 9 myositis patients with a moderate or major response, with CRS no worse than Grade 2 and no ICANS in 21 patients, while Novartis and BMS paused autologous autoimmune CAR-T trials around 31 Aug to 2 Sep 2026.",
+   "Factor XI is now a validated class (Bayer's asundexian approved by the FDA on 9 Nov 2026 for secondary stroke prevention), and CTX611 is a long-acting siRNA with a Phase 2 knee-surgery update due by year-end."
+  ],
+  "bear": [
+   "Casgevy is a slow-start curative therapy (roughly 50 infusions a quarter, my inference from $99M of revenue), with long patient journeys, and CRSP still books net collaboration expense of $41.3M a quarter, so the profit share has not started.",
+   "The pipeline rests on small, open-label, early data (10 patients for CTX310 sHTG, 21 for zugo-cel); one-time in vivo liver editing carries irreversible safety risk and the FDA has not agreed a registrational endpoint.",
+   "The sHTG market is proving hard to commercialise: Ionis cut 2026 Tryngolza sales guidance to about $50M from $100-110M on 9 Nov 2026 (its stock fell 21% that day), and Arrowhead's plozasiran is filed for a potential Q2 2027 launch, so a one-time editing product faces entrenched chronic drugs.",
+   "CRSP burns about $94M of cash a quarter with opex of $143M, rising as registrational trials start; the $600M notes mature in 2031 and $557M of at-the-market (ATM) capacity remains usable at any time.",
+   "Short interest is 17.4M shares (about 18% of shares), the stock trades 33% below its high, and CFO (19 Oct) and CTO (2 Nov) changes add execution noise."
+  ],
+  "keyDebate": "Is Casgevy plus the pipeline worth more than the roughly $2.45B enterprise value the market assigns, i.e. will Casgevy reach about $3B of sales and will CTX310 earn a pivotal program?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-13",
+   "windowEnd": "2026-12-13",
+   "dateLabel": "13 Dec 2026",
+   "certainty": "fixed",
+   "event": "Zugo-cel oral presentation at the American Society of Hematology (ASH) annual meeting: dose-dependent efficacy in relapsed or refractory large B-cell lymphoma (abstract 706, session 704, 5:15 p.m. CST; meeting runs 12-15 Dec)",
+   "assetId": "zugo-cel-large-b-cell-lymphoma",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Complete response rate of 50% or more at the top dose level with no ICANS and CRS no worse than Grade 2, comparable to approved autologous CD19 CAR-T.",
+   "sourceUrl": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-to-present-clinical-data-from-zugo-cel-in-large-2bnzld7soc6g.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "2H 2026 (by year-end)",
+   "certainty": "guided",
+   "event": "CTX611 (SRSD107, Factor XI siRNA) Phase 2 total knee arthroplasty update; enrollment complete per the Q3 release, update guided for 2H 2026",
+   "assetId": "ctx611-vte-prevention-tka",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "At least one single-dose arm with total VTE incidence at or below enoxaparin 40 mg daily and no excess major or clinically relevant bleeding, supporting a Phase 3 start in 2027.",
+   "sourceUrl": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-business-update-and-reports-third-4e8yb49lj724.html"
+  },
+  {
+   "date": "2027-01-13",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "Jan 2027 (JPMorgan Healthcare Conference week)",
+   "certainty": "estimated",
+   "event": "Annual corporate update and 2027 milestones (CRSP filed an Item 8.01 8-K on 12 Jan 2026; content not opened, so the 2027 repeat is inferred)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Management confirms the 2027 data and regulatory timelines, including the CTX310 registrational path, with no new delays.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CRSP&type=8-K&dateb=&owner=include&count=20"
+  },
+  {
+   "date": "2027-02-11",
+   "windowEnd": "2027-02-11",
+   "dateLabel": "Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 2026 results and Vertex Q4 print of Casgevy sales (CRSP reported Q4 2025 on 12 Feb 2026)",
+   "assetId": "casgevy-sickle-cell-beta-thalassemia",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Q4 2026 Casgevy revenue of $120M or more (up 20%+ on Q3's $99M) and a shrinking CRSP net collaboration expense.",
+   "sourceUrl": "https://www.stocktitan.net/news/VRTX/vertex-reports-third-quarter-2026-financial-tr6cum559bql.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "estimated",
+   "event": "FDA feedback on a CTX310 registrational path and start of the next CTX310 trial (management said in March 2026 it was focused on meeting regulators to define the path; no date guided)",
+   "assetId": "ctx310-severe-hypertriglyceridemia",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "FDA accepts a triglyceride-based or pancreatitis-risk registrational design in sHTG, with a Phase 2/3 start announced.",
+   "sourceUrl": "https://finance.yahoo.com/m/2def8600-4614-31c4-93bd-87e26c5886ee/crispr-therapeutics-pivots.html"
+  },
+  {
+   "date": "2027-05-03",
+   "windowEnd": "2027-05-03",
+   "dateLabel": "May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results and Casgevy sales print",
+   "assetId": "casgevy-sickle-cell-beta-thalassemia",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Casgevy quarterly revenue above $140M with pediatric infusions starting to contribute.",
+   "sourceUrl": "https://www.stocktitan.net/news/CRSP/"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Mid-2027",
+   "certainty": "estimated",
+   "event": "Data from six programs beyond Casgevy across more than six indications by mid-2027 (CEO statement at the TD Cowen conference, reported by MarketBeat on 8 Mar 2026; not repeated in the Q3 2026 release)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "First CTX340 (angiotensinogen) blood pressure data and CTX460 (alpha-1 antitrypsin) data show dose-dependent target reduction without liver safety signals.",
+   "sourceUrl": "https://finance.yahoo.com/m/2def8600-4614-31c4-93bd-87e26c5886ee/crispr-therapeutics-pivots.html"
+  },
+  {
+   "date": "2027-07-02",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Update on up to two additional siRNA targets under the Sirius option ($10M per option exercise; update guided for 2027 in the Q3 release)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Company exercises an option and names a cardiovascular or metabolic target without raising spend beyond plan.",
+   "sourceUrl": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-business-update-and-reports-third-4e8yb49lj724.html"
+  },
+  {
+   "date": "2027-08-02",
+   "windowEnd": "2027-08-02",
+   "dateLabel": "Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results and Casgevy sales print",
+   "assetId": "casgevy-sickle-cell-beta-thalassemia",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Casgevy quarterly revenue of $170M or more and the program reporting a profit for CRSP's 40% share.",
+   "sourceUrl": "https://www.stocktitan.net/news/CRSP/"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "estimated",
+   "event": "CTX611 Phase 3 initiation (CRISPR leads global Phase 3 per the Q3 release; no start date guided)",
+   "assetId": "ctx611-vte-prevention-tka",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Phase 3 vs enoxaparin or apixaban starts in 2027 with the Sirius 50/50 cost share intact.",
+   "sourceUrl": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-business-update-and-reports-third-4e8yb49lj724.html"
+  },
+  {
+   "date": "2027-08-23",
+   "windowEnd": "2027-11-15",
+   "dateLabel": "Mid-2027 to Q4 2027 (EULAR or ACR meetings)",
+   "certainty": "estimated",
+   "event": "Updated zugo-cel autoimmune Phase 1 data (lupus, systemic sclerosis, myositis) at a 2027 rheumatology meeting; dose escalation to 200M cells ongoing (next update timing not stated in the 8 Nov 2026 release)",
+   "assetId": "zugo-cel-autoimmune",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Responses hold at 12 months in 20+ patients across SLE, SSc and IIM with no ICANS, IEC-HS or severe infections.",
+   "sourceUrl": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-update-on-zugocabtagene-geleucel-zugo-zf4inii8fzfs.html"
+  },
+  {
+   "date": "2027-10-07",
+   "windowEnd": "2027-11-17",
+   "dateLabel": "H2 2027 (ESC or AHA meetings)",
+   "certainty": "estimated",
+   "event": "Expanded CTX310 Phase 1b data (more sHTG, mixed dyslipidemia and LDL-C cohorts; longer follow-up); the trial's primary completion is June 2027",
+   "assetId": "ctx310-severe-hypertriglyceridemia",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Triglyceride reduction of 60% or more sustained at 6 to 12 months in 25+ patients with no treatment-related serious adverse events or liver signals.",
+   "sourceUrl": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-presents-phase-1b-data-for-ctx310-demonstrating-nao9svbtrtnw.html"
+  },
+  {
+   "date": "2027-11-01",
+   "windowEnd": "2027-11-01",
+   "dateLabel": "Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results and Casgevy sales print",
+   "assetId": "casgevy-sickle-cell-beta-thalassemia",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Casgevy quarterly revenue above $220M, annualised run-rate near $900M.",
+   "sourceUrl": "https://www.stocktitan.net/news/CRSP/"
+  },
+  {
+   "date": "2028-02-14",
+   "windowEnd": "2028-02-14",
+   "dateLabel": "Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 2027 and full-year 2027 results with Casgevy sales print",
+   "assetId": "casgevy-sickle-cell-beta-thalassemia",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Full-year 2027 Casgevy revenue of about $800M and a quarterly run-rate above $1B annualised.",
+   "sourceUrl": "https://www.stocktitan.net/news/CRSP/"
+  },
+  {
+   "date": "2028-05-02",
+   "windowEnd": "2028-05-02",
+   "dateLabel": "May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results and Casgevy sales print",
+   "assetId": "casgevy-sickle-cell-beta-thalassemia",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Casgevy quarterly revenue above $280M with CRSP booking a net profit share.",
+   "sourceUrl": "https://www.stocktitan.net/news/CRSP/"
+  }
+ ],
+ "assets": [
+  {
+   "id": "casgevy-sickle-cell-beta-thalassemia",
+   "drug": "exagamglogene autotemcel (exa-cel)",
+   "brand": "Casgevy",
+   "codes": "CTX001",
+   "indication": "Sickle cell disease with recurrent vaso-occlusive crises and transfusion-dependent beta-thalassemia, age 2 and older",
+   "modality": "gene editing",
+   "target": "BCL11A erythroid enhancer",
+   "mechanism": "Ex vivo CRISPR/Cas9 editing of a patient's blood stem cells to switch on fetal hemoglobin, then reinfusion after busulfan conditioning.",
+   "stage": "Approved",
+   "stageDetail": "FDA label extended to ages 2+ in July 2026 (label revised 7 July 2026); approved for ages 12+ in 36 (Vertex) to 39 (CRISPR) countries; more than 750 patients had initiated treatment by Q3 2026; Q3 2026 revenue $99M.",
+   "designations": "Orphan, Fast Track, RMAT, rare pediatric disease (prior designations; not re-verified this session)",
+   "rights": "Vertex leads development, manufacturing and sales worldwide; net profits and losses are shared 60% Vertex, 40% CRISPR (A&R JDCA, 10-Q).",
+   "econType": "profit_share",
+   "netMarginPct": 18,
+   "econNote": "CRSP profit share of 40% x an assumed 45% steady-state operating margin for an ex vivo cell therapy (guide 35-50) = 18% of worldwide sales. No licensor royalties found in the 10-Q note on significant contracts (R16).",
+   "peakSalesUSDm": 3000,
+   "peakSalesBasis": "My estimate: about 1,650 infusions a year at a blended net price near $1.8M against more than 60,000 eligible patients (about 37,000 in North America and Europe and 23,000 in the Middle East per the Q1 2026 release) plus about 5,500 more aged 2 to 11. Q3 2026 run-rate is $397M and growing 30% a quarter. No published consensus found (stockanalysis revenue beyond 2026 is Pro-only), so the figure is unverified against consensus. yearsToPeak of 9 reflects the slow ramp to date: it puts the S-curve near $400-500M today.",
+   "currentAnnualSalesUSDm": 397,
+   "launchYear": 2024.5,
+   "yearsToPeak": 9,
+   "loeYear": 2036,
+   "loeBasis": "12-year biologic exclusivity from the December 2023 FDA approval gives December 2035; patent expiry not verified (CRISPR/Cas9 families may run later), so 2036 is an estimate.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US (ages 2+), EU, UK and Middle East. The next event is a quarterly sales print; the 80% is the chance that sequential growth continues at 15% or more.",
+   "keyTrial": "CLIMB-121 (SCD, Trial 1, n=44 treated, ages 12+) and CLIMB-111 (TDT, Trial 2, n=52), single-arm Phase 2/3; pediatric Trials 4 (SCD, n=11) and 5 (TDT, n=15), ages 5 to 11",
+   "efficacy": "SCD ages 12+: 29 of 31 evaluable (93.5%) free of severe VOC for 12 consecutive months (VF12); ages 5-11: 8 of 8. TDT ages 12+: 32 of 35 (91.4%) transfusion independent for 12 months (TI12); ages 5-11: 8 of 9 (89%). Median follow-up of responders 17.5 to 22.2 months (DailyMed label, revised 7/2026).",
+   "safety": "No boxed warning. Warnings: neutrophil engraftment failure, delayed platelet engraftment with bleeding risk, hypersensitivity, and off-target editing that cannot be ruled out. Busulfan effects: grade 3-4 neutropenia and thrombocytopenia in 100% of patients, febrile neutropenia 48-87%, mucositis 71-86%, veno-occlusive disease 2-13%; serious adverse events 33-46%. Deaths: one SCD patient from COVID-19 with respiratory failure (not related per label) and one pediatric TDT patient from pneumonia and multi-organ failure after veno-occlusive disease and HLH.",
+   "evidenceGaps": "Single-arm trials with about 17 to 22 months median follow-up of responders; 15-year follow-up ongoing. Cells-collected, infusion and treatment-center counts are not disclosed (Q1 to Q3 2026 releases); only 'patients initiated' (more than 750) is given.",
+   "nextCatalyst": "Q4 2026 Casgevy sales with Vertex and CRSP results, about 11 February 2027 (estimated)",
+   "competition": "Beam's risto-cel (base-edited; BEACON pivotal trial met its primary endpoint, announced 10 Nov 2026) plans a US filing as early as year-end 2026 and a 2027 launch. Agios's mitapivat has an SCD PDUFA date of 1 Feb 2027 (extended from 1 Nov 2026; oral, hemoglobin-modifying) and already sells in other indications ($55.4M worldwide net revenue in Q3 2026). Casgevy competes on one-time cure but requires busulfan conditioning and months of treatment-center time.",
+   "categoryName": "Sickle cell disease and beta-thalassemia: curative and disease-modifying therapies",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Lyfgenia (Genetix/bluebird), Zynteglo (bluebird), risto-cel (Beam Therapeutics), mitapivat/Aqvesme (Agios), Endari (Emmaus), Adakveo (Novartis), Reblozyl (Bristol Myers Squibb)",
+   "risks": [
+    "Slow ramp: conditioning toxicity, fertility concerns and treatment-center capacity limit infusions",
+    "Beam's risto-cel enters in 2027 with a gentler conditioning profile",
+    "Vertex controls pricing and commercial execution; CRSP receives 40% of profit only once the program turns profitable",
+    "Payer pushback outside the US on a $2M-plus price"
+   ],
+   "sources": [
+    {
+     "name": "Vertex Q3 2026 financial results (CASGEVY $99M, 9M $218.5M, approvals)",
+     "date": "2026.11.02",
+     "url": "https://www.stocktitan.net/news/VRTX/vertex-reports-third-quarter-2026-financial-tr6cum559bql.html"
+    },
+    {
+     "name": "CRISPR Q3 2026 business update (750+ patients initiated, collaboration expense)",
+     "date": "2026.11.02",
+     "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-business-update-and-reports-third-4e8yb49lj724.html"
+    },
+    {
+     "name": "CRISPR Q1 2026 business update (60,000+ eligible patients, Q1 revenue $43M)",
+     "date": "2026.05.04",
+     "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-business-update-and-reports-first-sdrpmbu7dwil.html"
+    },
+    {
+     "name": "CRISPR Q2 2026 business update (Q2 revenue $76M, 5,500 newly eligible patients)",
+     "date": "2026.08.03",
+     "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-business-update-and-reports-second-nhf3zul1gjzd.html"
+    },
+    {
+     "name": "CASGEVY FDA label (DailyMed, revised July 2026)",
+     "date": "2026.07.07",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c3e12ad-e2fe-4d3f-a630-ea7364d9e846"
+    },
+    {
+     "name": "CRISPR Q3 2026 10-Q, Note on Significant Contracts (R16)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1674416/000119312526443665/R16.htm"
+    },
+    {
+     "name": "Beam Therapeutics news list (risto-cel BEACON topline)",
+     "date": "2026.11.10",
+     "url": "https://www.stocktitan.net/news/BEAM/"
+    },
+    {
+     "name": "Agios news list (mitapivat SCD PDUFA 1 Feb 2027)",
+     "date": "2026.10.30",
+     "url": "https://www.stocktitan.net/news/AGIO/"
+    }
+   ]
+  },
+  {
+   "id": "ctx310-severe-hypertriglyceridemia",
+   "drug": "CTX310",
+   "codes": "CTX310",
+   "indication": "Severe hypertriglyceridemia, mixed dyslipidemia and refractory elevated LDL-C",
+   "modality": "gene editing",
+   "target": "ANGPTL3",
+   "mechanism": "One-time lipid nanoparticle infusion delivering CRISPR/Cas9 to liver cells to knock out ANGPTL3 and lower triglycerides and LDL-C.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1/1b ongoing (NCT07491172, about 90 patients, primary completion June 2027, completion June 2028); sHTG cohort data presented at AHA on 9 Nov 2026.",
+   "designations": "RMAT for severe hypertriglyceridemia and for elevated LDL-C (announced in the Q3 2026 release; grant dates not given)",
+   "rights": "Wholly owned by CRISPR, worldwide.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned one-time gene-editing therapy sold to cardiometabolic specialists: guide 35-50 for gene therapy and 40-55 for large-salesforce drugs; 45 used. No licensor royalties identified in the 10-Q.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "My estimate: about 1M US adults with TG above 880 mg/dL plus refractory LDL-C patients; about 8,000 patients a year at $250K one-time net price. Cut from the seed's $3B because chronic sHTG drugs are launching slowly (Tryngolza 2026 guidance cut to about $50M) and the LDL-C effect in the sHTG cohort is small (-16%). No consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 7,
+   "loeYear": 2044,
+   "loeBasis": "Assumes 12 years of biologic exclusivity from a 2032 approval; patent position not verified.",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 10,
+   "posRationale": "Phase 1 base rates are 5% (cardiovascular) to 15% (metabolic); raised for a human-validated target (ANGPTL3 loss of function, evinacumab approved) and a clear TG effect, cut for 10-patient open-label data, irreversible liver editing and no agreed registrational endpoint. The next catalyst is FDA path clarity and further cohorts.",
+   "keyTrial": "CTX310 Phase 1/1b, open-label dose escalation and expansion, sHTG cohort n=10 (flat 40 mg if under 85 kg, 50 mg if 85 kg or more; one Phase 1a patient at 56.5 mg), no comparator",
+   "efficacy": "sHTG cohort at Day 30 (mean change): TG -63%, ANGPTL3 -65%, non-HDL-C -51%, ApoB -23%, LDL-C -16% (low baseline 60 mg/dL); ANGPTL3 and TG reductions maintained in participants with 90+ days of follow-up (7 patients). Phase 1a (n=15, four disease groups) at the highest dose of 0.8 mg/kg at one year: ANGPTL3 -79%, TG -48%, LDL-C -53% (NEJM and ESC, 28 Aug 2026). No statistical testing reported.",
+   "safety": "sHTG cohort: no treatment-related serious or Grade 3+ adverse events, no clinically relevant AST/ALT rise, one Grade 2 infusion reaction, no pancreatitis on study (3 of 10 had a pancreatitis history). Phase 1a: one allergic reaction, three Grade 2 infusion reactions, one earlier transient transaminase elevation, no Grade 3+ liver changes.",
+   "evidenceGaps": "Tiny open-label sample, 30 to 90+ days of follow-up in the sHTG cohort, no pancreatitis-event data, no FDA-agreed endpoint, and no long-term safety for permanent editing (off-target, liver, pregnancy).",
+   "nextCatalyst": "FDA feedback on registrational path, estimated H1 2027 (no date guided); expanded Phase 1b data at ESC or AHA 2027 (estimated)",
+   "competition": "Chronic sHTG drugs are first: Ionis's Tryngolza (FDA June 2026, EU 17 Nov 2026) had its 2026 sales guidance cut to about $50M, and Arrowhead's plozasiran is filed (FDA STAR priority program) for a potential Q2 2027 launch after two positive Phase 3 trials (pooled acute pancreatitis events -78% vs placebo; worsening glycemic control 14% vs 8.7%). CTX310 offers a one-time dose, but its 10-patient Day-30 data are not comparable with the larger controlled chronic-drug trials.",
+   "categoryName": "Severe hypertriglyceridemia and refractory dyslipidemia",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Tryngolza/olezarsen (Ionis, Sobi ex-US), Redemplo/plozasiran (Arrowhead), Evkeeza (Regeneron), Juxtapid (Amryt), Praluent/Repatha (Regeneron, Amgen), VERVE-102 (Lilly/Verve)",
+   "risks": [
+    "Irreversible editing raises the safety bar; one liver event could stop the class",
+    "No agreed registrational endpoint; pancreatitis outcome trials would be large and slow",
+    "Weak commercial pull in sHTG so far",
+    "Capital need if CRSP runs pivotal trials alone"
+   ],
+   "sources": [
+    {
+     "name": "CRISPR Therapeutics presents Phase 1b CTX310 data at AHA 2026",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-presents-phase-1b-data-for-ctx310-demonstrating-nao9svbtrtnw.html"
+    },
+    {
+     "name": "CRISPR presents Phase 1a CTX310 durability data at ESC 2026",
+     "date": "2026.08.28",
+     "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-presents-phase-1a-data-for-ctx310-demonstrating-hsdlt9r8cydm.html"
+    },
+    {
+     "name": "CRISPR Q3 2026 business update (RMAT designations)",
+     "date": "2026.11.02",
+     "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-business-update-and-reports-third-4e8yb49lj724.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07491172",
+     "date": "2026.09.18",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=CTX310"
+    },
+    {
+     "name": "Ionis news list (Tryngolza sHTG, guidance cut, EU approval)",
+     "date": "2026.11.17",
+     "url": "https://www.stocktitan.net/news/IONS/"
+    },
+    {
+     "name": "Arrowhead news list (plozasiran sHTG Phase 3, filing)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/ARWR/"
+    }
+   ]
+  },
+  {
+   "id": "zugo-cel-autoimmune",
+   "drug": "zugocabtagene geleucel (zugo-cel)",
+   "codes": "CTX112",
+   "indication": "Refractory autoimmune disease (lupus, systemic sclerosis, inflammatory myositis, plus hematology and neuroimmune baskets)",
+   "modality": "cell therapy",
+   "target": "CD19",
+   "mechanism": "Off-the-shelf allogeneic CD19 CAR-T cells, edited with CRISPR to reduce rejection and graft-versus-host disease, to reset B-cell-driven autoimmunity.",
+   "stage": "Phase 1",
+   "stageDetail": "Three Phase 1 and Phase 1/2 baskets (NCT06925542 rheumatology, n=80, recruiting; NCT07549698 hematology, n=60, recruiting; NCT07804004 neurology, n=220, not yet recruiting); rheumatology data at ACR on 8 Nov 2026 (21 dosed as of 15 Oct 2026).",
+   "designations": "None found for autoimmune indications",
+   "rights": "Wholly owned by CRISPR; the only partner arrangements in the 10-Q contracts note are Vertex and Sirius, and the Lilly link is a pirtobrutinib combination study in lymphoma.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned allogeneic cell therapy: guide 35-50 for cell therapy; 45 used because off-the-shelf manufacturing lowers cost of goods but the market is hospital-based. No licensor royalties found.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: about 6,000 refractory SLE, SSc and myositis patients treated a year in the US and EU at $250K net, about 3% of roughly 200K refractory patients; analog to autologous CAR-T lymphoma pricing. No consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044.5,
+   "loeBasis": "12 years of biologic exclusivity from an assumed 2032 approval; patents not verified.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 9,
+   "posBaseRatePct": 11,
+   "posRationale": "Autoimmune Phase 1 base rate is 11%. Human proof of concept in 21 patients and a clean safety profile lift it; allogeneic persistence unproven, no registrational design yet, small n and class safety scares (Novartis, BMS) pull it back.",
+   "keyTrial": "CTX112 Phase 1 in refractory autoimmune disease (NCT06925542), open-label dose escalation, n=80 planned (primary completion Dec 2031), no comparator",
+   "efficacy": "As of 15 Oct 2026, 21 dosed (SLE 4, SSc 8, IIM 9). SSc (cutoff 21 Jul 2026): 5 of 6 (83%) rCRISS-25 responders at Month 3 on standard lymphodepletion, 2 reaching rCRISS-50, all 5 responders maintained. IIM: 9 of 9 moderate or major TIS responses. SLE: 2 of 3 evaluable in drug-free DORIS remission through at least Month 9, one beyond one year.",
+   "safety": "In 21 patients: no dose-limiting toxicity, CRS not above Grade 2, no ICANS or IEC-HS, no severe infections, no GVHD, no deaths. Six patients received 200M cells with higher expansion than at 100M.",
+   "evidenceGaps": "Tiny uncontrolled sets per disease, 3 to 12 months of follow-up, no drug-free remission durability beyond one SLE patient, no randomised comparison to rituximab, bispecifics or autologous CAR-T, no registrational plan disclosed.",
+   "nextCatalyst": "Updated Phase 1 data at a 2027 rheumatology meeting (EULAR or ACR), estimated; no timing stated by the company",
+   "competition": "Autologous CAR-T from Kyverna and Cabaletta is nearest to filing; Novartis and BMS paused autoimmune CAR-T trials around 31 Aug to 2 Sep 2026 (three participant deaths at Novartis; reversible inflammatory events at BMS), and an analyst suggested allogeneic products such as Allogene's and Fate's may carry lower risk. T-cell engager antibodies are a further competitor for the same patients.",
+   "categoryName": "Autoimmune CAR-T: lupus, systemic sclerosis and myositis",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "KYV-101 (Kyverna), rese-cel (Cabaletta Bio), CD19 NEX-T/BMS-986353 (Bristol Myers Squibb, paused), rapcabtagene autoleucel (Novartis, paused), cema-cel (Allogene), FT819 (Fate Therapeutics)",
+   "risks": [
+    "Responses may fade without persistence of donor T cells",
+    "Class safety scare could slow regulators and enrollment",
+    "Long Phase 1 timelines (primary completion 2031) delay a pivotal start",
+    "Crowded field including bispecific T-cell engagers"
+   ],
+   "sources": [
+    {
+     "name": "CRISPR zugo-cel update in refractory rheumatologic autoimmune diseases",
+     "date": "2026.11.08",
+     "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-update-on-zugocabtagene-geleucel-zugo-zf4inii8fzfs.html"
+    },
+    {
+     "name": "ClinicalTrials.gov CTX112 studies",
+     "date": "2026.10.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=CTX112"
+    },
+    {
+     "name": "BioPharma Dive: Autoimmune CAR-T faces tough questions after Novartis and BMS study halts",
+     "date": "2026.09.02",
+     "url": "https://finance.yahoo.com/m/83974e62-c412-3abc-b3ba-63cdd4efb826/autoimmune-car-t-faces-tough.html"
+    }
+   ]
+  },
+  {
+   "id": "ctx611-vte-prevention-tka",
+   "drug": "CTX611 (SRSD107)",
+   "codes": "SRSD107, CTX611",
+   "indication": "Prevention of venous thromboembolism after total knee arthroplasty (first indication); chronic coronary and peripheral artery disease studied separately",
+   "modality": "siRNA",
+   "target": "Factor XI",
+   "mechanism": "Long-acting subcutaneous siRNA that lowers liver production of Factor XI to prevent clots with less bleeding risk than standard anticoagulants.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 TKA trial (NCT07140523, about 450 patients, ClinicalTrials.gov primary completion 30 Jun 2026 estimated) fully enrolled per the Q3 2026 release; update guided for 2H 2026.",
+   "designations": "None found",
+   "rights": "Co-developed with Sirius Therapeutics, costs and profits shared 50/50; CRISPR leads global Phase 3 and US commercialisation, Sirius leads Greater China (May 2025 agreement).",
+   "econType": "profit_share",
+   "netMarginPct": 22,
+   "econNote": "50% profit share x about 45% operating margin for a large-salesforce cardiovascular drug (guide 40-55, halved) = about 22% of worldwide sales; Greater China sales are booked by Sirius and counted in end-market sales. CRSP owes Sirius up to $75M of development milestones, treated as a cost.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate: post-surgery VTE prophylaxis after knee and hip replacement, about 1.5M US and EU procedures a year, 15% share at $450 per course plus follow-on chronic uses not counted. No consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "Assumes patent life to about 2042 (siRNA compound, not verified) as the later of patent and regulatory exclusivity.",
+   "remainingDevCostUSDm": 225,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 22,
+   "posBaseRatePct": 15,
+   "posRationale": "Phase 2 base rate is 15% (cardiovascular is lower, 5% from Phase 1). Raised because Factor XI is a validated class (Bayer's asundexian approved 9 Nov 2026) and the TKA VTE endpoint is short, venography-based and against enoxaparin; held below the 20-35% range for Phase 2 programs with patient proof of concept because SRSD107 has no efficacy data in patients and the Phase 2 is open-label and dose-finding. Cut from 28% in the draft for that reason.",
+   "keyTrial": "SRSD107 vs enoxaparin in TKA (NCT07140523), Phase 2, randomised, open-label (blinded endpoint evaluation), dose-finding, 3 single-dose SRSD107 arms vs enoxaparin 40 mg daily, n about 450, ages 60-80",
+   "efficacy": "Phase 2 result not yet reported. Primary endpoint is total VTE (venography-confirmed DVT, PE, unexplained death) through Day 12 plus or minus 2. Phase 1 healthy-volunteer studies are reported complete (not re-checked).",
+   "safety": "No Phase 2 safety data yet; bleeding (major and clinically relevant non-major) is a key secondary endpoint.",
+   "evidenceGaps": "Open-label design, one site listed on ClinicalTrials.gov (Czechia; record last updated Jan 2026), no efficacy data in patients, and the Phase 3 design with FDA is not agreed.",
+   "nextCatalyst": "Phase 2 TKA update, guided for 2H 2026 (by 31 December 2026)",
+   "competition": "Bayer's Sunharbo (asundexian) is the first Factor XIa drug approved (FDA 9 Nov 2026 for secondary stroke prevention, orderable 20 Nov 2026, $748.50 per 30 days). Other Factor XI agents are in late-stage development; enoxaparin and apixaban are cheap incumbents in orthopedic VTE prevention, so price is a headwind.",
+   "categoryName": "Factor XI inhibitors: venous thromboembolism prevention",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Sunharbo/asundexian (Bayer), milvexian (Bristol Myers Squibb and Johnson & Johnson), abelacimab (Anthos/Novartis), REGN7508 (Regeneron), Eliquis (Bristol Myers Squibb and Pfizer), Lovenox/enoxaparin (generic)",
+   "risks": [
+    "Open-label Phase 2 may not translate to Phase 3 superiority or non-inferiority",
+    "Generic enoxaparin sets a low price anchor",
+    "Sirius milestones of up to $75M and the 50% cost share rise with Phase 3",
+    "Bleeding in older orthopedic patients"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07140523 (SRSD107 vs enoxaparin in TKA)",
+     "date": "2026.01.15",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07140523"
+    },
+    {
+     "name": "CRISPR Q3 2026 business update (CTX611 enrollment complete, 2H 2026 update)",
+     "date": "2026.11.02",
+     "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-business-update-and-reports-third-4e8yb49lj724.html"
+    },
+    {
+     "name": "CRISPR Q3 2026 10-Q, Sirius terms (R16)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1674416/000119312526443665/R16.htm"
+    },
+    {
+     "name": "Bayer news list (Sunharbo approval and launch)",
+     "date": "2026.11.20",
+     "url": "https://www.stocktitan.net/news/BAYRY/"
+    }
+   ]
+  },
+  {
+   "id": "zugo-cel-large-b-cell-lymphoma",
+   "drug": "zugocabtagene geleucel (zugo-cel)",
+   "codes": "CTX112",
+   "indication": "Relapsed or refractory large B-cell lymphoma and other B-cell malignancies",
+   "modality": "cell therapy",
+   "target": "CD19",
+   "mechanism": "Off-the-shelf allogeneic CD19 CAR-T cells edited with CRISPR to avoid rejection and graft-versus-host disease.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1/2 trial (NCT05643742, n=120 estimated, primary completion Jan 2030) recruiting; oral presentation at ASH on 13 Dec 2026.",
+   "designations": "None found",
+   "rights": "Wholly owned by CRISPR; a combination study with Lilly's pirtobrutinib in aggressive B-cell lymphomas has started (Q1 2026 release).",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned oncology cell therapy: guide 35-50 for cell therapy; 45 used.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate: allogeneic share of a crowded third-line-plus LBCL market, about 1,500 patients a year at $400K; no consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 5,
+   "loeYear": 2043.5,
+   "loeBasis": "12 years of biologic exclusivity from an assumed 2031 approval.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 5,
+   "posRationale": "Oncology Phase 1 base rate is 5%. The ASH abstract title reports dose-dependent efficacy, but the field has approved autologous CD19 CAR-T and bispecifics, so a pivotal program is unlikely to be funded ahead of autoimmune.",
+   "keyTrial": "CTX112 Phase 1/2 in relapsed or refractory B-cell malignancies (NCT05643742), open-label, n=120 planned, no comparator",
+   "efficacy": "Only the ASH abstract title is public (dose-dependent efficacy in highly refractory LBCL); response rates were not found before the meeting.",
+   "safety": "No lymphoma-specific safety data public; the autoimmune cohort shows CRS up to Grade 2 and no ICANS.",
+   "evidenceGaps": "No disclosed response rates, n or follow-up for lymphoma; no randomised data; no pivotal plan.",
+   "nextCatalyst": "ASH oral presentation, 13 December 2026",
+   "competition": "Autologous CD19 CAR-Ts (Yescarta, Breyanzi, Kymriah) and CD20xCD3 bispecifics (Columvi, Epkinly, Lunsumio) are established; allogeneic rivals include Allogene's cema-cel (named from memory, not checked this session).",
+   "categoryName": "Large B-cell lymphoma: CD19 CAR-T and bispecifics",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Yescarta (Gilead/Kite), Breyanzi (Bristol Myers Squibb), Kymriah (Novartis), Columvi (Roche), Epkinly (AbbVie/Genmab), cema-cel (Allogene)",
+   "risks": [
+    "Crowded market with approved CAR-T and bispecifics",
+    "Allogeneic persistence shorter than autologous",
+    "Capital likely directed to autoimmune first"
+   ],
+   "sources": [
+    {
+     "name": "CRISPR to present zugo-cel LBCL data at ASH 2026",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-to-present-clinical-data-from-zugo-cel-in-large-2bnzld7soc6g.html"
+    },
+    {
+     "name": "ClinicalTrials.gov CTX112 studies",
+     "date": "2026.10.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=CTX112"
+    },
+    {
+     "name": "CRISPR Q1 2026 business update (pirtobrutinib combination study started)",
+     "date": "2026.05.04",
+     "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-business-update-and-reports-first-sdrpmbu7dwil.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "CRISPR Therapeutics Form 10-Q for the quarter ended 30 Sep 2026 (cover and statements; MD&A not readable via fetch)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674416/000119312526443665/crsp-20260930.htm"
+  },
+  {
+   "name": "CRISPR Q3 2026 business update and financial results",
+   "date": "2026.11.02",
+   "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-business-update-and-reports-third-4e8yb49lj724.html"
+  },
+  {
+   "name": "CRISPR Q2 2026 business update and financial results",
+   "date": "2026.08.03",
+   "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-business-update-and-reports-second-nhf3zul1gjzd.html"
+  },
+  {
+   "name": "CRISPR Q1 2026 business update and financial results",
+   "date": "2026.05.04",
+   "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-provides-business-update-and-reports-first-sdrpmbu7dwil.html"
+  },
+  {
+   "name": "EDGAR CRSP 8-K filing list (no filing after 2 Nov 2026)",
+   "date": "2026.11.28",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CRSP&type=8-K&dateb=&owner=include&count=20"
+  },
+  {
+   "name": "CRISPR 8-K: $600M convertible senior notes due 2031",
+   "date": "2026.03.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674416/000119312526108333/crsp-20260316.htm"
+  },
+  {
+   "name": "10-Q XBRL: balance sheet (R2), cash flow (R7), income statement (R4), options (R50), restricted shares (R52), anti-dilutive securities (R53), share capital and ATM (R19), debt (R45)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674416/000119312526443665/R2.htm"
+  },
+  {
+   "name": "Stockanalysis.com CRSP statistics (market data, short interest)",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/crsp/statistics/"
+  },
+  {
+   "name": "Stockanalysis.com CRSP forecast (analyst targets and ratings)",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/crsp/forecast/"
+  },
+  {
+   "name": "Finviz CRSP quote and news list (52-week high 63.45)",
+   "date": "2026.11.28",
+   "url": "https://finviz.com/quote.ashx?t=CRSP"
+  },
+  {
+   "name": "CRISPR to present at upcoming investor conferences (1 and 2 Dec 2026)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-to-present-at-upcoming-investor-to8yyvjor3u5.html"
+  },
+  {
+   "name": "CRISPR CFO transition (A.J. Silver succeeds Raju Prasad)",
+   "date": "2026.10.19",
+   "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-announces-chief-financial-officer-ziqs0949g4oq.html"
+  },
+  {
+   "name": "MarketBeat via Yahoo: CRISPR pivots beyond Casgevy (TD Cowen conference, six programs by mid-2027)",
+   "date": "2026.03.08",
+   "url": "https://finance.yahoo.com/m/2def8600-4614-31c4-93bd-87e26c5886ee/crispr-therapeutics-pivots.html"
+  },
+  {
+   "name": "Corporate presentation not retrieved (ir.crisprtx.com returned 403, crisprtx.com/about-us/investors returned 404)",
+   "date": "2026.11.28",
+   "url": "https://crisprtx.com"
+  }
+ ],
+ "researchNotes": "UNVERIFIED OR GAPS: (1) The company investor site returned 403 and 404, so no corporate deck was read; guidance comes from the Q1, Q2 and Q3 2026 releases (via Stock Titan) and the 10-Q XBRL notes. (2) The 10-Q main document is cut off at the equity statement in the fetch tool, so MD&A liquidity wording, the going-concern assessment and subsequent events were not read; no going-concern warning appears in the releases and the balance sheet ($2.28B cash and securities, $141M current liabilities) makes one unlikely, but this is not confirmed. runwayGuidance is therefore my derivation. (3) The mid-2027 'six programs' statement and the FDA-path goal for CTX310 come from a MarketBeat summary of a March 2026 conference, not a primary page. (4) Casgevy patent expiry and the 60,000+ eligible pool: the pool is now confirmed in the Q1 2026 release; patent expiry is unverified, so loeYear 2036 is an estimate. Casgevy designations, Lyfgenia, Zynteglo, Evkeeza, Endari, Adakveo, Reblozyl, milvexian, abelacimab, REGN7508, Allogene, Fate and the lymphoma comparators are named from memory and not checked. (5) Net option shares of 0.5M in diluted shares are an estimate. (6) Casgevy cells-collected, infusion and treatment-center counts are not disclosed; Q3 states more than 750 patients initiated. (7) The cause of CRSP's 9.8% fall on 10 Nov 2026 is not confirmed; it came a day after the CTX310 sHTG data and Ionis's 21% fall on a Tryngolza guidance cut, and on the day of Beam's risto-cel topline. CONFLICTS: Casgevy approved in 39 countries for ages 12+ (CRSP) vs 36 (Vertex); CRSP's figure is later in the sentence but the two releases are the same date, so both are shown. Stockanalysis shows market cap $4.11B and price $42.37 (27 Nov close) vs the tracker price $42.56 (25 Nov); the tracker price is used. Stockanalysis total debt $779.8M includes $192.9M of leases; the face value of financial debt is $600M. Seed consensus revenue could not be verified (Pro-only) and is not used. Stockanalysis shows 23 analysts (mean target $85.42) and Finviz 17 (mean $82.74); stockanalysis is used. SEED AND DRAFT CORRECTIONS: the seed used a 30% margin on Casgevy sales for a 40% profit share (implies a 75% margin pool), $2.5B peak, 60% margins on CTX310 and zugo-cel and no dilution; the model inputs here are 18% margin, $3.0B peak, 45% margins and 99.5M diluted shares. The draft quoted $55.4M as Agios thalassemia sales; it is worldwide mitapivat net revenue. The draft also said Casgevy patient counts were not disclosed; Q3 gives more than 750 patients started. The draft's runway arithmetic ('six years' on net cash) is corrected to about 18 quarters net of the notes. The draft's CTX611 approval probability is cut from 28% to 22%. PROGRAMS LEFT OUT: CTX320 (Lp(a)) appears in none of the Q1 to Q3 2026 releases, which now list CTX321 (Lp(a), IND/CTA-enabling, no timing) instead; the March 2026 gating on Novartis's HORIZON outcome trial is stale and unconfirmed. CTX340 (AGT, refractory hypertension) and CTX460 (SERPINA1, alpha-1 antitrypsin) are in Phase 1 with no timing; CTX213 (type 1 diabetes), two in vivo CAR-T programs and other zugo-cel baskets (hematology, neurology) are preclinical or early. Together I put option value at under $200M, not in the model. Competitor events that could move the stock but are not CRSP catalysts: Beam risto-cel ASH data 12 Dec 2026 and a BLA as early as year-end 2026; Agios mitapivat SCD PDUFA 1 Feb 2027; Arrowhead plozasiran launch Q2 2027. Investor conferences on 1 and 2 Dec 2026 (Piper Sandler, Citi, Evercore) are not listed as catalysts. MODEL CHECK (12% discount, 21% tax, S-curve, 30% yearly erosion after loss of exclusivity): the draft inputs gave $37.00 per diluted share ($3,681M equity value) vs a $42.56 price (-13%) and a $85.42 target. My only input change (CTX611 approval probability 28% to 22%) lowers value by roughly $15-20M, about $0.2 a share, so the result stays near $37 (not re-run through the model). Casgevy supplies $1.88B of the $2.0B pipeline value; the in vivo and CAR-T lines add about $0.15B after development costs. GAP NOT CLOSED: the $85.42 analyst mean implies about $8.5B of equity value, roughly $4.8B above my number. I could not see the analyst models; they probably assume Casgevy sales well above $3B and a large in vivo editing franchise that Phase 1 data do not support at standard base rates. Profile is clinical_stage because CRSP books no Casgevy product revenue (TTM revenue $25M is mostly recognised deferred Vertex revenue and grants); a lower discount rate for a commercial-stage company would raise the value by perhaps 10 to 15%.",
+ "valueCase": {
+  "whyCheap": "The market pays about $2.45B of enterprise value for a 40% profit share in Casgevy (a $397M run-rate drug that still costs CRSP $41M a quarter net) plus Phase 1 in vivo editing and CAR-T programs with 10 to 21 patients each and a Phase 2 siRNA. The stock is 33% below its 52-week high of $63.45 after the late-August autoimmune CAR-T pauses at Novartis and BMS (CRSP shares fell sharply, then recovered, per BioPharma Dive), a 9.8% fall on 10 Nov (the day after the CTX310 sHTG data and Ionis's guidance cut; cause not confirmed), 18% short interest and a CFO change. No financing overhang is visible: cash covers about 18 quarters of burn after the 2031 notes, and no going-concern language was seen in the releases.",
+  "marketFears": [
+   "Casgevy ramps slowly because of conditioning toxicity, treatment-center capacity and the 2027 arrival of Beam's risto-cel, so CRSP's 40% share stays small",
+   "CTX310 never gets a registrational endpoint, and sHTG is a weak commercial market (Tryngolza guidance cut to about $50M)",
+   "Autoimmune CAR-T class safety problems spill over to zugo-cel",
+   "Cash burn of about $94M a quarter rises as programs enter pivotal trials, leading to equity raises"
+  ],
+  "closesGap": [
+   {
+    "event": "ASH zugo-cel lymphoma oral presentation",
+    "date": "2026-12-13"
+   },
+   {
+    "event": "CTX611 Factor XI Phase 2 knee-surgery update (guided 2H 2026)",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "Q4 2026 Casgevy sales and CRSP results",
+    "date": "2027-02-11"
+   },
+   {
+    "event": "FDA feedback on CTX310 registrational path (estimated H1 2027)",
+    "date": "2027-04-01"
+   },
+   {
+    "event": "Data from six non-Casgevy programs (CEO guidance, mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Q2 2027 Casgevy sales print (profit-share turn)",
+    "date": "2027-08-02"
+   },
+   {
+    "event": "Expanded CTX310 data and zugo-cel autoimmune update at 2027 meetings",
+    "date": "2027-10-07"
+   }
+  ],
+  "trapRisks": [
+   "Casgevy profit share could stay near zero for years because Vertex books most costs and controls pricing",
+   "Dilution: $557M of ATM capacity remains, and issuing $300M at $42.56 would add about 7M shares (about 7%)",
+   "Cash spent on a broad pipeline (cardiovascular, autoimmune, siRNA options at $10M each plus up to $300M of milestones per licensed target) rather than returned to holders",
+   "A class-wide safety event in LNP liver editing or CAR-T would cut pipeline value to zero while Casgevy value is unaffected"
+  ],
+  "financing": "Cash and securities of $2,276.6M cover about 24 quarters at the current $94M operating cash burn, or about 18 quarters after setting aside $600M for the notes due 1 March 2031 (conversion price $76.56). Opex of $143M a quarter will rise with Phase 3 and pivotal trials. No financing is needed before 2028; the next likely event is an ATM or follow-on after positive data, and a $300M raise at $42.56 would add about 7M shares (about 7% dilution).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "My rNPV inputs give about $3.66B of equity value (about $37 a share on 99.5M diluted shares) against a $4.13B market cap, because Casgevy is worth about $1.9B on an 18% margin and the Phase 1 pipeline assets carry little risk-adjusted value after development costs. The $85 analyst target is not reproduced by any defensible set of inputs."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "exagamglogene autotemcel (Casgevy, exa-cel)",
+  "reason": "Casgevy is the first approved CRISPR medicine (US, EU, UK, Middle East), with a $397M sales run-rate, a $3B peak estimate and exclusivity to 2036, but Vertex holds 60% of the profit share and CRSP keeps only about 18% of worldwide sales as pre-tax profit, which is still negative today (net collaboration expense of $41.3M a quarter). The rest of the pipeline (CTX310 and zugo-cel in Phase 1 on 10 to 21 open-label patients, CTX611 in Phase 2) has no controlled proof, so one approved, partner-shared product carries the value.",
+  "exclusivityThrough": "2036",
+  "threats": [
+   "Beam's base-edited risto-cel met its pivotal primary endpoint on 10 Nov 2026 and plans a US filing as early as year-end 2026 and a 2027 launch, and Agios's oral mitapivat has a 1 Feb 2027 PDUFA date for SCD, so Casgevy's first-in-class lead could be eroded.",
+   "Casgevy's launch is slow, at about 50 infusions a quarter, and CRSP still books $41.3M a quarter of net collaboration expense, so the 40% profit share may stay small or take years to start.",
+   "The pipeline rests on early, small data with class safety risk: irreversible in vivo liver editing for CTX310, autoimmune CAR-T pauses at Novartis and BMS, and a weak sHTG market (Ionis cut Tryngolza guidance to about $50M, with Arrowhead's plozasiran filed)."
+  ],
+  "checked": true
+ }
+}

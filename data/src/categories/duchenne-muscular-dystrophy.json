@@ -1,0 +1,740 @@
+{
+ "id": "duchenne-muscular-dystrophy",
+ "name": "Duchenne muscular dystrophy: exon skipping and dystrophin restoration",
+ "area": "Neuromuscular",
+ "definition": "Duchenne muscular dystrophy (DMD) is an X-linked disease in which mutations in the DMD gene stop production of working dystrophin, causing progressive muscle loss, loss of walking in the early teens, and heart and breathing failure. This class covers drugs that restore dystrophin (exon-skipping oligonucleotides, antibody-conjugated oligonucleotides, gene therapy) plus the steroid and HDAC-inhibitor drugs used alongside them.",
+ "epidemiology": "DMD affects about 1 in 3,500 to 5,000 live male births (Wikipedia gives 1 in 3,500 to 6,000), roughly 12,000 to 15,000 US patients (unverified, training data). Exon skipping fits only specific deletions: about 13% of patients for exon 51, about 8% each for exons 53 and 45, and about 6% for exon 44 (unverified). Dyne management says about 500 US patients take Exondys 51 (company figure, unverified).",
+ "standardOfCare": "Nearly all boys take a corticosteroid (prednisone, deflazacort or vamorolone), and some add givinostat (age 6 and older). Patients with a matching deletion can receive weekly intravenous exon skippers (eteplirsen, golodirsen, casimersen, viltolarsen) under accelerated approval, and ambulatory patients aged 4 and older can receive one-time Elevidys gene therapy, which carries a boxed warning for liver failure. No dystrophin-restoring drug has met a primary functional endpoint in a randomized confirmatory trial (ESSENCE and EMBARK missed; RACER53 showed no separation on its posted results).",
+ "standardOfCareShort": "Steroids, exon skippers, Elevidys, givinostat",
+ "marketSize": "Sarepta's three exon skippers sold $240.3M and Elevidys $83.5M in Q3 2026, about $1.3B annualised combined; Sarepta guides 2026 net product revenue to $1.25B to $1.3B. Agamree 2026 guidance was $140M to $150M (set Feb 2026, since withdrawn after the Angelini deal); Duvyzat and Viltepso sales were not found.",
+ "unmetNeed": "Current exon skippers raise dystrophin to roughly 1% of normal, need weekly infusions, and have not shown a confirmed functional benefit. Patients also lack options for most exons beyond 51, 53, 45 and 44, for non-ambulatory boys, and for boys excluded from gene therapy.",
+ "drugs": [
+  {
+   "drug": "zeleciment rostudirsen",
+   "brand": "",
+   "company": "Dyne Therapeutics",
+   "ticker": "DYN",
+   "tracked": true,
+   "trackedTicker": "DYN",
+   "mechanism": "Transferrin receptor 1 (TfR1) antibody fragment carries an exon 51-skipping morpholino into muscle to make shortened dystrophin",
+   "modality": "Antibody fragment-conjugated antisense oligonucleotide (PMO)",
+   "status": "Filed",
+   "statusDetail": "BLA for accelerated approval under priority review; FDA target action date 21 Jan 2027; management says no advisory committee expected; US launch targeted Q1 2027",
+   "dosing": "20 mg/kg IV every 4 weeks",
+   "keyTrial": "DELIVER (NCT05524883), Phase 1/2, n=86; registrational cohort n=32 boys aged 4 to 16 (24 drug, 8 placebo), double-blind; confirmatory Phase 3 FORZETTO (NCT07608432), n=90, started mid-2026, primary endpoint rise-from-floor velocity at week 73, primary completion Dec 2030",
+   "efficacy": "Dystrophin at 6 months 5.46% of normal adjusted for muscle content (primary endpoint, p<0.0001) and 2.87% unadjusted (nominal p<0.0001) (company figures, DELIVER release not opened). Time to rise and 10-meter walk/run velocity favored drug vs pooled placebo (post hoc, nominal p<0.05; 21 vs 18 boys); numerical changes not published.",
+   "safety": "No related serious events in the registrational cohort; fever and headache most common. Two boys on 40 mg/kg in 2024 had serious events including hemolysis with acute kidney injury (recovered; all moved to 20 mg/kg). Discontinuation rate not reported; 113 patient-years of exposure.",
+   "differentiation": "Monthly dosing and about 6 to 10 times the dystrophin of weekly eteplirsen in cross-trial comparison, at the cost of a thin controlled functional dataset.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-doxj5yqtxvyj.html"
+  },
+  {
+   "drug": "DYNE-244, DYNE-245, DYNE-253, DYNE-255",
+   "brand": "",
+   "company": "Dyne Therapeutics",
+   "ticker": "DYN",
+   "tracked": true,
+   "trackedTicker": "DYN",
+   "mechanism": "Same TfR1 antibody fragment carries exon-specific morpholinos to skip exons 44, 45, 53 and 55",
+   "modality": "Antibody fragment-conjugated antisense oligonucleotide (PMO)",
+   "status": "Preclinical",
+   "statusDetail": "Preclinical (status list has no preclinical value; entering IND-enabling work); basket trial design to be discussed with FDA after the exon 51 decision; first clinical filing estimated H2 2027",
+   "dosing": "Not yet defined",
+   "keyTrial": "None yet; planned basket trial with four active arms and one placebo",
+   "efficacy": "Preclinical only: in vitro exon skipping for all four and in vivo skipping and dystrophin for DYNE-253 in mice (presented Sept 2026); no numbers released.",
+   "safety": "No human data.",
+   "differentiation": "Extends one delivery platform across four exons, so a z-rostudirsen approval would de-risk the rest.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/DYN/"
+  },
+  {
+   "drug": "eteplirsen",
+   "brand": "Exondys 51",
+   "company": "Sarepta Therapeutics",
+   "ticker": "SRPT",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Skips exon 51 of dystrophin pre-mRNA",
+   "modality": "Antisense oligonucleotide (PMO)",
+   "status": "Approved",
+   "statusDetail": "US accelerated approval Sept 2016; EMA refused approval 2018 (from memory, unverified); label revised Aug 2025",
+   "dosing": "30 mg/kg IV weekly (35 to 60 minute infusion)",
+   "keyTrial": "Study 1 (n=12: 8 drug, 4 placebo, 24 weeks) and open-label Study 2 with external control; dystrophin Study 3 (n=13 enrolled, 12 evaluable, 48 weeks, open-label)",
+   "efficacy": "Dystrophin rose from 0.16% to 0.44% of normal at 48 weeks (mean change 0.28%, label p<0.05 in text, p=0.008 in table) and averaged 0.93% at 180 weeks (11 biopsies). Label states no significant 6-minute walk difference vs placebo in Study 1 and that Study 2 showed no clinical benefit vs external control.",
+   "safety": "Study 1 (pooled 30 and 50 mg/kg, n=8 vs 4): balance disorder 38% and vomiting 38% vs 0% on placebo, contact dermatitis 25% vs 0%. Hypersensitivity reactions (bronchospasm, urticaria) are in warnings; no boxed warning.",
+   "differentiation": "Only approved exon 51 skipper and the direct comparator for zeleciment rostudirsen, with the longest real-world record.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not split (0 means not disclosed); Sarepta's three exon skippers together $240.3M in Q3 2026 (about $961M annualised)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33bff678-7829-479e-9110-b8e33a0bc0aa"
+  },
+  {
+   "drug": "golodirsen",
+   "brand": "Vyondys 53",
+   "company": "Sarepta Therapeutics",
+   "ticker": "SRPT",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Skips exon 53 of dystrophin pre-mRNA",
+   "modality": "Antisense oligonucleotide (PMO)",
+   "status": "Approved",
+   "statusDetail": "US accelerated approval Dec 2019; sNDA to convert to traditional approval has an FDA target action date of 28 Feb 2027",
+   "dosing": "30 mg/kg IV weekly",
+   "keyTrial": "Study 4053-101 Part 2 (n=25 for dystrophin, 48 weeks); confirmatory ESSENCE (NCT02500381), Phase 3, about 225 boys vs placebo (2:1), shared with casimersen",
+   "efficacy": "Dystrophin rose from 0.10% to 1.02% of normal at week 48 (mean change 0.92%, p<0.001). In ESSENCE (golodirsen and casimersen pooled, 96 weeks) the 4-step ascend velocity primary endpoint missed (difference 0.06 steps/s, 95% CI -0.05 to 0.16, p=0.309).",
+   "safety": "Headache 41% and pyrexia 41% (vs 10% and 14% placebo), fall 29%, abdominal pain 27% (n=41 vs 21). Kidney toxicity warning with cystatin C and urine monitoring; hypersensitivity including anaphylaxis reported.",
+   "differentiation": "Incumbent in exon 53 with a failed confirmatory trial, now facing viltolarsen and a Dyne exon 53 candidate years away.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not split (0 means not disclosed); see eteplirsen",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=35c227d1-5b24-44b0-b5d3-f0f6b1c46bd5"
+  },
+  {
+   "drug": "casimersen",
+   "brand": "Amondys 45",
+   "company": "Sarepta Therapeutics",
+   "ticker": "SRPT",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Skips exon 45 of dystrophin pre-mRNA",
+   "modality": "Antisense oligonucleotide (PMO)",
+   "status": "Approved",
+   "statusDetail": "US accelerated approval Feb 2021; sNDA to convert to traditional approval has an FDA target action date of 28 Feb 2027",
+   "dosing": "30 mg/kg IV weekly",
+   "keyTrial": "ESSENCE (label Study 1, NCT02500381; also called Study 4045-301): casimersen n=57 vs placebo n=31; dystrophin interim n=27 vs 16 at week 48; the same trial is the confirmatory study",
+   "efficacy": "Dystrophin rose from 0.93% to 1.74% of normal at week 48 (+0.81%) vs +0.22% on placebo, a difference of 0.59% (p=0.004). ESSENCE primary endpoint missed (pooled with golodirsen, p=0.309); pooled 6-minute walk difference 5.34 (95% CI -23.32 to 34.00).",
+   "safety": "Upper respiratory infection 65% (placebo 55%), cough 33%, pyrexia 33%, headache 32%, arthralgia 21%, oropharyngeal pain 21%. Kidney toxicity warning with monthly urine dipstick and 3-monthly cystatin C and urine protein; no new signals through week 144 of ESSENCE.",
+   "differentiation": "Only approved exon 45 skipper, so Dyne's exon 45 candidate would face a weekly-dosed, low-dystrophin incumbent.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not split (0 means not disclosed); see eteplirsen",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9e5fd44-eeda-4580-bba1-a734828bbcc3"
+  },
+  {
+   "drug": "viltolarsen",
+   "brand": "Viltepso",
+   "company": "Nippon Shinyaku (NS Pharma)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Skips exon 53 of dystrophin pre-mRNA",
+   "modality": "Antisense oligonucleotide (PMO)",
+   "status": "Approved",
+   "statusDetail": "US accelerated approval Aug 2020; DailyMed lists a label update on 2 Nov 2026 (content of the change not confirmed)",
+   "dosing": "80 mg/kg IV weekly (60 minute infusion)",
+   "keyTrial": "Phase 2 Study 1 (n=8 at 80 mg/kg, week 25 biopsy); confirmatory RACER53 (NCT04060199), Phase 3, n=77 (38 drug, 39 placebo), 48 weeks",
+   "efficacy": "Dystrophin rose 5.3% of normal by Western blot at week 25 (0.6% to 5.9%, p=0.01, n=8; mass spectrometry +3.7%, nominal p=0.03). ClinicalTrials.gov results for RACER53 show no separation on time to stand velocity at week 49 (0.009 vs 0.013 rises/s; no p-value posted).",
+   "safety": "Upper respiratory infection 63%, injection site reaction 25%, cough 19%, pyrexia 19% (pooled studies, n=16). Kidney toxicity warning with cystatin C and urine monitoring.",
+   "differentiation": "Highest dystrophin of the weekly PMOs in a very small sample, but a second weekly-dosed exon 53 drug with a null-looking confirmatory trial.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed in sources reviewed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ffff9a8-6d6a-4dcb-8493-1b6cc3a5d123"
+  },
+  {
+   "drug": "delpacibart zotadirsen (del-zota)",
+   "brand": "",
+   "company": "Novartis (acquired Avidity Biosciences)",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Transferrin receptor 1 antibody carries an exon 44-skipping morpholino into muscle",
+   "modality": "Antibody-conjugated antisense oligonucleotide (PMO)",
+   "status": "Filed",
+   "statusDetail": "BLA for accelerated approval accepted with priority review (announced 8 Sept 2026); PDUFA date not disclosed, about late Feb 2027 by the priority-review clock (estimate); FDA listed no DMD approval as of 24 Nov 2026",
+   "dosing": "IV every 6 weeks at 5 mg/kg or every 8 weeks at 10 mg/kg in EXPLORE44; every 6 weeks in SAFARI44",
+   "keyTrial": "EXPLORE44 (NCT05670730), Phase 1/2, randomized 3:1 vs placebo; Part B n=26 aged 7 to 27 with exon 44-amenable DMD (9 on 5 mg/kg, 10 on 10 mg/kg, 7 placebo); confirmatory SAFARI44 (NCT07587242), Phase 3, n=70 vs placebo at ex-US sites, primary time to rise velocity at week 54, started Sept 2026",
+   "efficacy": "Dystrophin rose +25.0% (5 mg/kg, month 4) and +25.6% (10 mg/kg, month 5) from baseline vs -0.7% on placebo (nominal p=0.008 and 0.001; n=7 to 10 per arm); the abstract does not state the unit (unverified). Exon 44 skipping rose 36.6% and 43.4% vs 1.6%.",
+   "safety": "Adverse events 84% on drug vs 86% on placebo in Part B, mostly mild or moderate; two boys on 5 mg/kg stopped for anaphylaxis or an infusion reaction. Same TfR1 class as Dyne's asset.",
+   "differentiation": "Class peer to z-rostudirsen on exon 44 only, with the largest reported dystrophin increase of any exon skipper (units unconfirmed), so it does not compete for exon 51 patients but tests FDA's view of TfR1 conjugates.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42874619/"
+  },
+  {
+   "drug": "delandistrogene moxeparvovec",
+   "brand": "Elevidys",
+   "company": "Sarepta Therapeutics (ex-US: Roche)",
+   "ticker": "SRPT",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAVrh74 vector delivers a shortened micro-dystrophin gene",
+   "modality": "AAV gene therapy",
+   "status": "Approved",
+   "statusDetail": "US accelerated approval June 2023; Nov 2025 label limited it to ambulatory patients aged 4 and older and added a boxed warning; contraindications revised Aug 2026; current label text carries no accelerated-approval language; EMA committee recommended against approval July 2025",
+   "dosing": "Single IV infusion, 1.33 x 10^14 vg/kg under 70 kg (9.31 x 10^15 vg fixed dose at 70 kg or more); steroids from 1 day before to at least 60 days after",
+   "keyTrial": "EMBARK (label Study 3), Phase 3, n=125 randomized ambulatory boys aged 4 to 7 (63 drug and 61 placebo in the label analysis), 52 weeks; ENVISION (NCT05881408), n=148, primary completion 31 May 2027",
+   "efficacy": "Micro-dystrophin 34.3% of normal at week 12 (n=17). North Star Ambulatory Assessment difference vs placebo at week 52 was 0.65 points (95% CI -0.45 to 1.74, p=0.24, not significant); time to rise -0.64 s and 10-meter walk/run -0.42 s favored drug.",
+   "safety": "Boxed warning for acute serious liver injury and acute liver failure, including fatal cases. Vomiting 65%, nausea 43%, liver injury 40%, pyrexia 28%, thrombocytopenia 8%, troponin-I increase 8% (pooled n=156); weekly liver tests for 3 months, platelets for 2 weeks and troponin for 1 month.",
+   "differentiation": "One-time dosing and high micro-dystrophin, but a missed primary endpoint, a liver-failure boxed warning and a shrunken eligible population.",
+   "annualSalesUSDm": 334,
+   "salesYear": "Q3 2026 ($83.5M) annualised",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3525abcd-fbd2-46c5-9706-cffdf2e8a361"
+  },
+  {
+   "drug": "givinostat",
+   "brand": "Duvyzat",
+   "company": "Italfarmaco",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Histone deacetylase inhibitor that reduces inflammation and fibrosis in muscle",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "US approval March 2024 for age 6 and older; Phase 3 in non-ambulatory patients (NCT05933057) primary completion Feb 2028",
+   "dosing": "Oral suspension twice daily with food, weight-based (22.2 to 53.2 mg)",
+   "keyTrial": "EPIK-DMD (NCT02851797), Phase 3, n=179 randomized (118 drug, 61 placebo), ambulatory boys aged 6 and older on steroids, 18 months; primary analysis in the muscle fat fraction population (81 drug, 39 placebo)",
+   "efficacy": "4-stair climb change at month 18 was +1.25 s on drug vs +3.03 s on placebo, difference -1.78 s (95% CI -3.46 to -0.11, p=0.037). North Star Ambulatory Assessment favored drug but lost significance after multiplicity adjustment.",
+   "safety": "Diarrhea 37% vs 20%, abdominal pain 34% vs 25%, thrombocytopenia 33% vs 0%, nausea or vomiting 32% vs 18%, hypertriglyceridemia 23% vs 7%; 2% stopped for adverse reactions (not split by arm). Platelet, triglyceride and QTc monitoring.",
+   "differentiation": "Oral, mutation-agnostic add-on to steroids with a positive randomized primary endpoint, so it complements rather than replaces dystrophin restoration.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed (private company; 0 means not disclosed)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a28a3db-7880-4ac2-a2f2-2b4e362aafb6"
+  },
+  {
+   "drug": "vamorolone",
+   "brand": "Agamree",
+   "company": "Catalyst Pharmaceuticals (US; Angelini Pharma acquisition pending as of July 2026); Santhera (ex-US)",
+   "ticker": "CPRX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Dissociative steroid that keeps anti-inflammatory activity with less hormonal and bone toxicity",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "US approval Oct 2023 for age 2 and older",
+   "dosing": "6 mg/kg orally once daily (up to 300 mg)",
+   "keyTrial": "VISION-DMD (label Study 1, NCT03439670), 121 boys aged 4 to under 7 in four arms (30 per arm on placebo, 2 mg/kg, 6 mg/kg, plus 31 on prednisone), 24 weeks",
+   "efficacy": "Time to stand velocity at week 24 rose 0.048 rises/s on 6 mg/kg vs -0.012 on placebo, difference 0.060 (95% CI 0.023 to 0.098, p=0.002).",
+   "safety": "Cushingoid features 29% on 6 mg/kg vs 0% placebo, vomiting 14% (7%), weight increase 11% (3%), psychiatric disorders 21% (14%). Standard steroid warnings including adrenal suppression and infection risk.",
+   "differentiation": "Steroid backbone with a better growth and bone profile; background therapy for any dystrophin restorer.",
+   "annualSalesUSDm": 145,
+   "salesYear": "2026 guidance midpoint ($140M to $150M, Feb 2026), not reported actual",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fb376f09-cf9c-42b5-b4dd-02d5bcd73211"
+  },
+  {
+   "drug": "nivudirsen (BMN 351)",
+   "brand": "",
+   "company": "BioMarin Pharmaceutical",
+   "ticker": "BMRN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Skips exon 51 of dystrophin pre-mRNA",
+   "modality": "Antisense oligonucleotide (next-generation chemistry)",
+   "status": "Phase 2",
+   "statusDetail": "Phase 1/2 (NCT06280209) active, not recruiting; primary completion April 2027; no filing plan disclosed",
+   "dosing": "IV once weekly at 6, 9 or 12 mg/kg",
+   "keyTrial": "Study 351-201, Phase 1/2, open-label dose escalation, n=18 boys aged 4 to 10, exon 51-amenable",
+   "efficacy": "BioMarin reports near full-length dystrophin and positive functional trends; no percentages, timepoints or functional numbers published.",
+   "safety": "Described as generally well tolerated; no adverse event rates published.",
+   "differentiation": "Only other exon 51 asset with human data, but weekly dosing and no quantified results.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/BMRN/bio-marin-announces-five-year-phase-3-data-for-pombiliti-x2cho5mltfwc.html"
+  },
+  {
+   "drug": "RGX-202",
+   "brand": "",
+   "company": "REGENXBIO",
+   "ticker": "RGNX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAV8 vector delivers a micro-dystrophin with a C-terminal domain",
+   "modality": "AAV gene therapy",
+   "status": "Phase 3",
+   "statusDetail": "Pivotal AFFINITY DUCHENNE met its primary endpoint (reported by Aug 2026; full data Oct 2026); pre-BLA meeting Q4 2026, BLA for accelerated approval planned Q1 2027 (slipped from Q3 2026), approval possible H2 2027",
+   "dosing": "Single IV infusion, 2 x 10^14 genome copies/kg with an immune suppression regimen",
+   "keyTrial": "AFFINITY DUCHENNE (NCT05693142), Phase 2/3 per ClinicalTrials.gov, pivotal cohort n=31 ambulatory boys aged 1 and older, single-arm",
+   "efficacy": "Mean micro-dystrophin above 10% of normal at week 12, with 93% of evaluable boys above 10% (p<0.0001, 30 biopsies). One-year function in only 9 boys favored external controls; no randomized functional data.",
+   "safety": "Two drug-related serious events in the pivotal cohort: subacute myocarditis (8-year-old, resolved) and asymptomatic liver injury (10-year-old). Vomiting (n=19), fatigue (n=11) and nausea (n=10) most common.",
+   "differentiation": "Second-in-class micro-dystrophin gene therapy that may avoid the Elevidys liver signal, but data are biomarker-driven and single-arm so far.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.neurologylive.com/view/rgx-202-meets-primary-end-point-phase-3-duchenne-trial"
+  },
+  {
+   "drug": "brogidirsen (NS-089/NCNP-02)",
+   "company": "Nippon Shinyaku (NS Pharma) / National Center of Neurology and Psychiatry, Japan",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Dual-targeting phosphorodiamidate morpholino antisense oligonucleotide (two directly linked 12-mer sequences) that skips exon 44 of the DMD gene to restore a shortened, functional dystrophin.",
+   "modality": "Antisense oligonucleotide (PMO)",
+   "status": "Phase 2",
+   "statusDetail": "Phase 1/2 (NCT04129294, 6 boys) is complete and published (Cell Rep Med, Jan 2025). The Phase 2 study NCT05996003 (open-label, 2 parts, n=20 estimated: 6 from cohort 1 plus 14 added in cohort 2) is active, not recruiting, registry updated 15 Sep 2026, primary completion estimated 26 Feb 2027; its primary outcomes are safety, PK and change in Western blot dystrophin at week 25. A global Phase 2 extension (NCT07943598, n=20 estimated) is enrolling by invitation with start estimated 16 Dec 2026. Exon 44 only.",
+   "dosing": "Weekly IV infusion over about 1 hour. Phase 1/2: 4-week dose finding at 1.62, 10, 40 and 80 mg/kg, then 24 weeks at 40 mg/kg (cohort 1) or 80 mg/kg (cohort 2). The Phase 2 registry record describes weekly IV infusion at the Part 1 maximum tolerated dose and lists no mg/kg amounts.",
+   "keyTrial": "NCT04129294 Phase 1/2, open-label dose escalation, 6 ambulant boys aged 4 to 13 (3 at 40 mg/kg, 3 at 80 mg/kg, 24 weeks); Phase 2 NCT05996003 single-arm open-label, 20 boys (estimated), ongoing.",
+   "efficacy": "Dystrophin by Western blot (dystrophin/ACTN2 band ratio, expressed as percent of normal) after 24 weeks: 16.63% (SD 2.58) at 40 mg/kg and 24.47% (SD 2.08) at 80 mg/kg, mean 20.55% across all six; dose-dependent. The paper reports no apparent improvement in motor function, only maintenance of function, and there is no controlled functional comparison.",
+   "safety": "No serious adverse events and no discontinuations in 6 patients; the most common drug-related events were raised urinary beta-2 microglobulin (3 of 6), raised urine albumin/creatinine ratio (2 of 6) and raised cystatin C (2 of 6), all of them in the 40 mg/kg cohort (only one drug-related event was reported at 80 mg/kg). These are kidney-marker signals to watch in larger studies.",
+   "differentiation": "Highest absolute dystrophin number among exon skippers with human data in this sweep, but n=3 per dose, open-label, a Phase 1/2 with no placebo, exon 44 only (does not compete for exon 51 patients), still weekly IV, and the paper does not state whether its percent-of-normal derivation matches other sponsors' assays.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11866436/",
+   "_phase2Sweep": true
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Dystrophin level on treatment, exon skippers (% of normal, Western blot, unadjusted for muscle content)",
+   "unit": "%",
+   "higherIsBetter": true,
+   "caveat": "Absolute levels, not changes; sponsors use different Western blot assays, timepoints (25 weeks to 6 months), doses and sample sizes (n=8 to 27; n=3 for brogidirsen, added by the Phase 2 sweep, whose patients' baseline level is not reported), and the exon 44 conjugate del-zota is left out because its abstract does not state units. No head-to-head trial exists and none of these levels has been tied to confirmed clinical benefit.",
+   "values": [
+    {
+     "drug": "eteplirsen",
+     "value": 0.44,
+     "note": "Label Study 3, 30 mg/kg weekly, week 48, n=12 (baseline 0.16%)"
+    },
+    {
+     "drug": "golodirsen",
+     "value": 1.02,
+     "note": "Label Study 1 Part 2, 30 mg/kg weekly, week 48, n=25 (baseline 0.10%)"
+    },
+    {
+     "drug": "casimersen",
+     "value": 1.74,
+     "note": "Label Study 1 (ESSENCE interim), week 48, n=27 (baseline 0.93%; difference vs placebo 0.59%)"
+    },
+    {
+     "drug": "viltolarsen",
+     "value": 5.9,
+     "note": "Label Phase 2 Study 1, 80 mg/kg weekly, week 25, n=8 (baseline 0.6%)"
+    },
+    {
+     "drug": "zeleciment rostudirsen",
+     "value": 2.87,
+     "note": "DELIVER registrational cohort, 20 mg/kg every 4 weeks, 6 months, unadjusted (5.46% adjusted for muscle content); company figure"
+    },
+    {
+     "drug": "brogidirsen (NS-089/NCNP-02)",
+     "value": 24.47,
+     "note": "Phase 1/2, open-label, 80 mg/kg weekly (higher of two doses), week 24, n=3; baseline level not reported, different exon and assay from the label figure",
+     "_phase2Sweep": true
+    }
+   ]
+  },
+  {
+   "name": "Scheduled IV infusions per year, chronic exon skippers",
+   "unit": "infusions",
+   "higherIsBetter": false,
+   "caveat": "A convenience measure, not tolerability: like-for-like tolerability numbers do not exist across these drugs. It counts scheduled doses from labels or trial schedules and ignores infusion duration, premedication and monitoring visits; del-zota's filed schedule is not public (EXPLORE44 also tested 10 mg/kg every 8 weeks, about 6.5 a year).",
+   "values": [
+    {
+     "drug": "eteplirsen",
+     "value": 52,
+     "note": "30 mg/kg weekly"
+    },
+    {
+     "drug": "golodirsen",
+     "value": 52,
+     "note": "30 mg/kg weekly"
+    },
+    {
+     "drug": "casimersen",
+     "value": 52,
+     "note": "30 mg/kg weekly"
+    },
+    {
+     "drug": "viltolarsen",
+     "value": 52,
+     "note": "80 mg/kg weekly"
+    },
+    {
+     "drug": "zeleciment rostudirsen",
+     "value": 13,
+     "note": "20 mg/kg every 4 weeks in DELIVER and FORZETTO"
+    },
+    {
+     "drug": "delpacibart zotadirsen (del-zota)",
+     "value": 8.7,
+     "note": "5 mg/kg every 6 weeks (52 divided by 6), the SAFARI44 schedule"
+    },
+    {
+     "drug": "brogidirsen (NS-089/NCNP-02)",
+     "value": 52,
+     "note": "Weekly IV infusion in the Phase 1/2 and Phase 2 trials; 52 per year if continued weekly",
+     "_phase2Sweep": true
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "DYN",
+   "assetId": "z-rostudirsen-dmd-exon-51",
+   "drug": "zeleciment rostudirsen",
+   "verdict": "Differentiated",
+   "summary": "Z-rostudirsen leads the only approved exon 51 drug on dystrophin (2.87% unadjusted at 6 months vs 0.44% at 48 weeks for eteplirsen) and on dosing (monthly vs weekly), and its FDA decision is due 21 Jan 2027. The edge rests on a biomarker; controlled functional evidence is post hoc and no exon skipper has confirmed clinical benefit, so the main risk is regulatory.",
+   "efficacyVs": "Dystrophin is roughly 6 times eteplirsen's label figure, but assays and timepoints differ and viltolarsen reached 5.9% at 25 weeks in 8 boys. Time to rise and 10-meter walk/run favored drug vs pooled placebo only as post hoc nominal results (21 vs 18 boys); del-zota's reported dystrophin increase (about 25%, units unconfirmed) is on a different exon.",
+   "safetyVs": "No boxed warning and no related serious events in the registrational cohort, but the 2024 hemolysis with acute kidney injury cases at 40 mg/kg and the anaphylaxis and infusion-reaction discontinuations on the TfR1 peer del-zota keep infusion reactions and kidney monitoring on the watch list. Incumbent PMOs carry kidney and hypersensitivity warnings and have a much longer safety record.",
+   "convenienceVs": "13 infusions a year against 52 for eteplirsen; Elevidys is one-time but limited to ambulatory boys aged 4 and older with a liver boxed warning. Antibody-conjugate manufacturing and any extra monitoring are unknown until the label is out.",
+   "timingAndCommercial": "Priority review, accelerated approval route, no advisory committee expected; launch is targeted Q1 2027, and Dyne holds $1.134B cash with runway into Q2 2028 and full worldwide rights. Sarepta's exon skippers still earn $240.3M a quarter, and FDA's 28 Feb 2027 action on the ESSENCE-based conversions will show how it treats dystrophin-only evidence; Phase 3 FORZETTO primary completion is Dec 2030.",
+   "whatWouldChangeView": "A complete response letter, a narrow label or an advisory committee would move it toward Comparable or Behind. A strong label with no REMS or boxed warning, FDA acting favorably on the ESSENCE-based conversions, or controlled functional data from FORZETTO would move it toward Best-in-class potential; quantified nivudirsen data would test the lead."
+  },
+  {
+   "ticker": "DYN",
+   "assetId": "dmd-other-exons-44-45-53-55",
+   "drug": "DYNE-244, DYNE-245, DYNE-253, DYNE-255",
+   "verdict": "Too early to call",
+   "summary": "These four exon candidates are preclinical, with no human data, no agreed trial design and no dated IND filing. Their value depends on the z-rostudirsen decision and on FDA feedback on a basket trial.",
+   "efficacyVs": "No human efficacy; only in vitro skipping for all four and mouse dystrophin for DYNE-253, with no numbers released. Del-zota already shows a reported dystrophin increase of about 25% in exon 44 (units unconfirmed) and is filed.",
+   "safetyVs": "No human data. The TfR1 class carries infusion-reaction and hemolysis questions seen with z-rostudirsen and del-zota that the platform must clear first.",
+   "convenienceVs": "Intended monthly IV dosing like z-rostudirsen, against weekly PMOs for exons 45 and 53 and a six-weekly del-zota for exon 44.",
+   "timingAndCommercial": "First clinical filing is estimated H2 2027, behind del-zota (exon 44, filed) and Entrada's ENTR-601-44 and ENTR-601-45 (Phase 1/2, primary completion 2029); Wave's exon 53 WVE-N531 completed its Phase 1/2 primary endpoint in Oct 2026 but its filing status could not be confirmed. Each exon covers only about 6% to 8% of patients (unverified), so each is a niche launch against Amondys 45, Vyondys 53 and Viltepso.",
+   "whatWouldChangeView": "FDA agreement on a basket trial and a dated IND for exons 45 and 53 would add substance; first human dystrophin data above del-zota's would make it Differentiated; a negative exon 51 decision would cut the platform's value."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Late Q4 2026",
+   "company": "Solid Biosciences",
+   "drug": "SGT-003",
+   "event": "FDA meeting on a possible accelerated approval path for the micro-dystrophin gene therapy; 53 participants dosed in INSPIRE DUCHENNE, and Phase 3 IMPACT DUCHENNE (NCT07160634, n=80) is dosing.",
+   "whyItMatters": "A permitted accelerated route would add a third micro-dystrophin competitor to Elevidys and RGX-202 and show how FDA treats biomarker-based filings in DMD."
+  },
+  {
+   "date": "2027-02-25",
+   "dateLabel": "About late Feb 2027 (estimate)",
+   "company": "Novartis (Avidity)",
+   "drug": "delpacibart zotadirsen (del-zota)",
+   "event": "FDA decision on the accelerated approval BLA for exon 44 under priority review; the PDUFA date is not disclosed, and this date is an estimate from the 8 Sept 2026 acceptance (about 75 days after a late-June submission).",
+   "whyItMatters": "Approval would be the first TfR1 antibody-oligonucleotide conjugate in DMD, a read-across on FDA's view of the platform about five weeks after z-rostudirsen's 21 Jan 2027 decision."
+  },
+  {
+   "date": "2027-02-28",
+   "dateLabel": "28 Feb 2027",
+   "company": "Sarepta Therapeutics",
+   "drug": "casimersen and golodirsen (Amondys 45, Vyondys 53)",
+   "event": "FDA target action date for sNDAs converting the accelerated approvals to traditional approval, despite the ESSENCE primary endpoint missing (p=0.309).",
+   "whyItMatters": "A conversion would show FDA still accepts dystrophin plus supportive evidence; a refusal would raise risk for all dystrophin-based accelerated approvals, including z-rostudirsen's."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "company": "REGENXBIO",
+   "drug": "RGX-202",
+   "event": "BLA submission for accelerated approval of the micro-dystrophin gene therapy, after a Q4 2026 pre-BLA meeting.",
+   "whyItMatters": "Sets up a second gene therapy for ambulatory boys and shows whether FDA will accept a single-arm, biomarker-based filing after the Elevidys EMBARK miss."
+  },
+  {
+   "date": "2027-04-14",
+   "dateLabel": "Apr 2027 (primary completion)",
+   "company": "BioMarin",
+   "drug": "nivudirsen (BMN 351)",
+   "event": "Phase 1/2 study in 18 boys with exon 51-amenable DMD reaches primary completion; quantified dystrophin and safety data could follow.",
+   "whyItMatters": "The only other exon 51 asset with human data; numbers beating z-rostudirsen's 2.87% unadjusted would erode its lead."
+  },
+  {
+   "date": "2027-05-31",
+   "dateLabel": "May 2027 (primary completion)",
+   "company": "Sarepta Therapeutics",
+   "drug": "delandistrogene moxeparvovec (Elevidys)",
+   "event": "ENVISION (NCT05881408, n=148; non-ambulatory cohort and ambulatory cohort aged 8 to under 18) reaches primary completion.",
+   "whyItMatters": "A miss would pressure Elevidys' label and Sarepta's cash flow; a win would strengthen the one-time gene therapy alternative to chronic exon skipping."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "H2 2027 (company guidance)",
+   "company": "REGENXBIO",
+   "drug": "RGX-202",
+   "event": "Potential FDA approval if the Q1 2027 BLA is filed and accepted with priority review.",
+   "whyItMatters": "Would be the second micro-dystrophin gene therapy on the market and compete for ambulatory boys that exon skippers also target."
+  },
+  {
+   "date": "2028-02-29",
+   "dateLabel": "Feb 2028 (primary completion)",
+   "company": "Italfarmaco",
+   "drug": "givinostat (Duvyzat)",
+   "event": "Phase 3 in non-ambulatory patients (NCT05933057) reaches primary completion.",
+   "whyItMatters": "A positive result would extend the steroid add-on into non-ambulatory boys, the group that dystrophin restorers and gene therapy currently serve poorly."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Dyne Therapeutics Q3 2026 results (z-rostudirsen target action date 21 Jan 2027, cash, DMD candidates)",
+   "url": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-doxj5yqtxvyj.html",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Dyne Therapeutics news feed (2026 release list)",
+   "url": "https://www.stocktitan.net/news/DYN/",
+   "date": "2026.11.24"
+  },
+  {
+   "name": "Sarepta Q3 2026 results (PMO and Elevidys sales, 2026 guidance)",
+   "url": "https://www.stocktitan.net/news/SRPT/sarepta-therapeutics-announces-third-quarter-2026-financial-results-3sehontfe4lj.html",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Capricor regulatory update: complete response letter for deramiocel",
+   "url": "https://www.stocktitan.net/news/CAPR/capricor-therapeutics-provides-regulatory-update-on-deramiocel-bla-m2g318mp0q76.html",
+   "date": "2026.11.20"
+  },
+  {
+   "name": "Capricor Q3 2026 results (HOPE-3, PDUFA extension)",
+   "url": "https://www.stocktitan.net/news/CAPR/capricor-therapeutics-reports-third-quarter-2026-financial-results-6i5s9jv59n1z.html",
+   "date": "2026.11.10"
+  },
+  {
+   "name": "REGENXBIO Q3 2026 results (RGX-202 BLA timing)",
+   "url": "https://www.stocktitan.net/news/RGNX/regenxbio-reports-third-quarter-2026-financial-results-and-s5a8jnfzuw09.html",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "NeurologyLive: RGX-202 meets primary endpoint in Phase 3 AFFINITY DUCHENNE",
+   "url": "https://www.neurologylive.com/view/rgx-202-meets-primary-end-point-phase-3-duchenne-trial",
+   "date": "2026.10.16"
+  },
+  {
+   "name": "Solid Biosciences news feed (Q3 2026 SGT-003 update)",
+   "url": "https://www.stocktitan.net/news/SLDB/",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "BioMarin release with nivudirsen Phase 1/2 DMD update",
+   "url": "https://www.stocktitan.net/news/BMRN/bio-marin-announces-five-year-phase-3-data-for-pombiliti-x2cho5mltfwc.html",
+   "date": "2026.10.02"
+  },
+  {
+   "name": "NeurologyLive: FDA accepts Sarepta sNDAs for casimersen and golodirsen (target action date 28 Feb 2027)",
+   "url": "https://www.neurologylive.com/view/fda-accepts-sarepta-sndas-casimersen-golodirsen-dmd",
+   "date": "2026.06.30"
+  },
+  {
+   "name": "MDA 2026 abstract: ESSENCE topline results",
+   "url": "https://www.mdaconference.org/abstract-library/efficacy-and-safety-of-golodirsen-and-casimersen-compared-with-placebo-in-duchenne-muscular-dystrophy-essence-phase-3-topline-results/",
+   "date": "2026.03.01"
+  },
+  {
+   "name": "Lancet Neurology EXPLORE44 (del-zota) abstract, PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42874619/",
+   "date": "2026.10.14"
+  },
+  {
+   "name": "PPMD: FDA accepts del-zota BLA with priority review",
+   "url": "https://www.parentprojectmd.org/?p=29061",
+   "date": "2026.09.08"
+  },
+  {
+   "name": "ClinicalTrials.gov SAFARI44 (NCT07587242)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07587242",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "ClinicalTrials.gov FORZETTO (NCT07608432)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07608432",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "ClinicalTrials.gov RACER53 results (NCT04060199)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04060199?fields=ResultsSection,OverallStatus,EnrollmentInfo",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "ClinicalTrials.gov ENVISION (NCT05881408)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05881408?fields=BriefTitle,OverallStatus,Phase,EnrollmentInfo,StartDate,PrimaryCompletionDate,EligibilityModule,ArmsInterventionsModule",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "ClinicalTrials.gov nivudirsen/BMN 351 Phase 1/2 (NCT06280209)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06280209",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "ClinicalTrials.gov WVE-N531 FORWARD-53 (NCT04906460)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04906460?fields=BriefTitle,OverallStatus,Phase,EnrollmentInfo,PrimaryCompletionDate,StartDate,LastUpdatePostDate,ArmsInterventionsModule",
+   "date": "2026.10.19"
+  },
+  {
+   "name": "ClinicalTrials.gov list of DMD Phase 2/3 studies (recruiting or active)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Duchenne+Muscular+Dystrophy&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&query.term=AREA[Phase](PHASE2+OR+PHASE3)&pageSize=40&fields=NCTId,BriefTitle,Phase,OverallStatus,LeadSponsorName,PrimaryCompletionDate",
+   "date": "2026.11.26"
+  },
+  {
+   "name": "Catalyst Pharmaceuticals news feed (Agamree guidance, Angelini acquisition)",
+   "url": "https://www.stocktitan.net/news/CPRX/",
+   "date": "2026.07.09"
+  },
+  {
+   "name": "FDA novel drug approvals 2026 (57 approvals as of 24 Nov 2026, none for DMD)",
+   "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+   "date": "2026.11.24"
+  },
+  {
+   "name": "DailyMed label: Exondys 51 (eteplirsen)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33bff678-7829-479e-9110-b8e33a0bc0aa",
+   "date": "2025.08.20"
+  },
+  {
+   "name": "DailyMed label: Vyondys 53 (golodirsen)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=35c227d1-5b24-44b0-b5d3-f0f6b1c46bd5",
+   "date": "2025.07.08"
+  },
+  {
+   "name": "DailyMed label: Amondys 45 (casimersen)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9e5fd44-eeda-4580-bba1-a734828bbcc3",
+   "date": "2026.02.25"
+  },
+  {
+   "name": "DailyMed label: Viltepso (viltolarsen)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ffff9a8-6d6a-4dcb-8493-1b6cc3a5d123",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "DailyMed label: Elevidys (delandistrogene moxeparvovec)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3525abcd-fbd2-46c5-9706-cffdf2e8a361",
+   "date": "2026.11.19"
+  },
+  {
+   "name": "DailyMed label: Duvyzat (givinostat)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a28a3db-7880-4ac2-a2f2-2b4e362aafb6",
+   "date": "2026.11.23"
+  },
+  {
+   "name": "DailyMed label: Agamree (vamorolone)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fb376f09-cf9c-42b5-b4dd-02d5bcd73211",
+   "date": "2026.04.08"
+  },
+  {
+   "name": "Wikipedia: Delandistrogene moxeparvovec (Nov 2025 label change, EMA opinion)",
+   "url": "https://en.wikipedia.org/wiki/Delandistrogene_moxeparvovec"
+  },
+  {
+   "name": "Wikipedia: Duchenne muscular dystrophy (incidence, approvals)",
+   "url": "https://en.wikipedia.org/wiki/Duchenne_muscular_dystrophy"
+  },
+  {
+   "name": "Komaki et al., Cell Rep Med 2025: brogidirsen Phase 1/2 (full text, PMC)",
+   "date": "2025.01.09",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11866436/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04129294: NS-089/NCNP-02 Phase 1/2 (completed)",
+   "date": "2022.09.29",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04129294"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05996003: NS-089/NCNP-02-201 Phase 2",
+   "date": "2026.09.15",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05996003"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07943598: brogidirsen global Phase 2 extension",
+   "date": "2026.11.17",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07943598"
+  },
+  {
+   "name": "Entrada: positive results from first cohort of ELEVATE-45-201 (ENTR-601-45)",
+   "date": "2026.10.14",
+   "url": "https://www.stocktitan.net/news/TRDA/entrada-therapeutics-announces-positive-results-from-the-first-gsci6uvdjomv.html"
+  },
+  {
+   "name": "Entrada news index (cohort 3 15 mg/kg recommendation for ELEVATE-45-201, ELEVATE-44-201 timing, Q3 2026 results)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/TRDA/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07038824: ELEVATE-45-201",
+   "date": "2026.08.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07038824"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07037862: ELEVATE-44-201",
+   "date": "2026.08.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07037862"
+  },
+  {
+   "name": "Wave: FORWARD-53 WVE-N531 48-week data",
+   "date": "2025.03.26",
+   "url": "https://www.stocktitan.net/news/WVE/wave-life-sciences-announces-positive-data-from-forward-53-clinical-p0d9j1z9es0c.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04906460: FORWARD-53",
+   "date": "2026.10.19",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04906460"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07209332: WVE-N531 open-label extension",
+   "date": "2026.03.06",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07209332"
+  },
+  {
+   "name": "PubMed EXPLORE44 abstract (del-zota), Lancet Neurol 2026",
+   "date": "2026.11",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42874619&rettype=abstract&retmode=text"
+  },
+  {
+   "name": "DailyMed label: Exondys 51 (eteplirsen), drug-to-beat assay definition (percent of healthy-subject dystrophin by Western blot)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/33bff678-7829-479e-9110-b8e33a0bc0aa.xml"
+  }
+ ],
+ "researchNotes": "Tracked-drug figures come from the 25 Nov 2026 company record; the Dyne target action date (21 Jan 2027), cash and launch timing were confirmed on Dyne's Q3 release, but DELIVER efficacy, the 2024 hemolysis events, the 20 Jul 2026 acceptance and the roughly 500 US Exondys patients were not on any page I could open (unverified against the primary release). Dystrophin values use different assays and timepoints, so the chart is directional; del-zota is excluded from it because the Lancet Neurology abstract gives no unit. The del-zota PDUFA date is an estimate (not disclosed). Sales: Sarepta does not split its three exon skippers (shown as 0, meaning not disclosed); Viltepso and Duvyzat sales were not found; Agamree uses Feb 2026 guidance because Catalyst stopped guiding after the Angelini deal and Q3 actuals were not reachable. Epidemiology and exon-amenability shares are from training data (unverified). Eteplirsen's confirmatory trial status, the EMA 2018 refusal, Elevidys' June 2024 traditional approval and any Viltepso label change on 2 Nov 2026 were not confirmed. Left out to stay within 12 entries: deramiocel (Capricor; cell therapy for upper limb impairment in patients over 9, not a dystrophin restorer; complete response letter 20 Nov 2026 citing lack of substantial evidence of effectiveness, a read-across for FDA strictness; the draft's 3 to 9 advisory vote claim was unsupported and removed), WVE-N531 (Wave, exon 53, Phase 1/2 primary completion Oct 2026; Wave's Q3 2026 release does not mention DMD, so its NDA plan could not be confirmed), Entrada ENTR-601-44 and ENTR-601-45 (Phase 1/2, primary completion 2029), SGT-003 (Solid, Phase 3 IMPACT DUCHENNE; kept as a catalyst), NS-050, NS-089 and other Phase 1/2 or 2 exon skippers, and non-dystrophin Phase 2 drugs such as Edgewise's sevasemten.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [
+   "brogidirsen (NS-089/NCNP-02)"
+  ],
+  "valuesAdded": [
+   {
+    "drug": "brogidirsen (NS-089/NCNP-02)",
+    "metric": "Dystrophin level on treatment, exon skippers (% of normal, Western blot, unadjusted for muscle content)",
+    "value": 24.47,
+    "detail": "Komaki et al., Cell Rep Med 2025 (published 9 Jan 2025), Phase 1/2 NCT04129294, open-label, 80 mg/kg weekly IV, week 24 biopsy (biceps brachii), n=3 (40 mg/kg gave 16.63%, n=3; mean of all 6 = 20.55%). Absolute post-treatment level, quantified as dystrophin/ACTN2 band intensity ratio and stated as percent of typical healthy level; no muscle-content adjustment is described, but the paper does not say how the normal reference was derived, so this is a cross-trial figure with residual uncertainty about assay comparability. Different exon, tiny n, earlier-phase trial and a later timepoint than the eteplirsen label figure (week 48); closest comparator is viltolarsen's 5.9% at week 25, which the authors cite themselves. Third check, 27 Nov 2026: the figure is confirmed, but it is the higher of two dose groups of three boys each; the patients' baseline level is not reported, and boys who can be treated by exon 44 skipping can make some dystrophin untreated. The Phase 2 readout (20 boys) is due after February 2027.",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11866436/"
+   },
+   {
+    "drug": "brogidirsen (NS-089/NCNP-02)",
+    "metric": "Scheduled IV infusions per year, chronic exon skippers",
+    "value": 52,
+    "detail": "Once-weekly IV infusion in the Phase 1/2 NCT04129294 (40 and 80 mg/kg, 24 weeks, n=6) and in the Phase 2 NCT05996003 (registry summary: weekly IV infusion, n=20 estimated); the extension NCT07943598 also doses weekly for up to 120 weeks; 52 per year if continued weekly. Dose amounts for Phase 2 are not listed on the registry.",
+    "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05996003"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "WVE-N531",
+    "company": "Wave Life Sciences",
+    "stage": "Phase 2 per Wave (FORWARD-53, NCT04906460, Phase 1/2, open-label, 25 enrolled, active not recruiting, primary completion Oct 2026 estimated, registry updated 19 Oct 2026; Phase 2 extension NCT07209332 enrolling by invitation)",
+    "why": "Wave reports dystrophin as muscle-content-adjusted (9.0% at week 24, 6.4% at week 48, 10 mg/kg every 2 weeks, 8 boys with paired biopsies), which is not the unadjusted percent of normal in the metric; no unadjusted figure was found on the page opened. The Wave data page is dated Mar 2025 (older than a year), so only the registry confirms current status, and the route of administration is not stated on the pages opened, so no infusion count is filed."
+   },
+   {
+    "drug": "ENTR-601-45",
+    "company": "Entrada Therapeutics",
+    "stage": "Phase 1/2 (ELEVATE-45-201, NCT07038824)",
+    "why": "Dystrophin is given only as change from baseline (+0.10% vs -0.02% placebo, MHC-normalized Western blot, below the 0.25% quantification limit), not an absolute level, so no dystrophin value is filed; only the scheduled-infusion count is filed above."
+   },
+   {
+    "drug": "ENTR-601-44",
+    "company": "Entrada Therapeutics",
+    "stage": "Phase 1/2 (ELEVATE-44-201, NCT07037862, recruiting)",
+    "why": "No dystrophin results released yet; per Entrada's news index (Oct and Nov 2026) cohort 1 data are expected by year-end 2026 and cohort 2 in Q1 2027; cohort 3 at 18 mg/kg was recommended on 14 Oct 2026."
+   },
+   {
+    "drug": "delpacibart zotadirsen (del-zota), already in table",
+    "company": "Novartis (Avidity)",
+    "stage": "Filed (EXPLORE44 Phase 1/2, NCT05670730, randomised placebo-controlled, complete)",
+    "why": "The Lancet Neurology abstract (Nov 2026) gives dystrophin only as change from baseline to month 4 or 5, not an absolute level, so no dystrophin value is filed; its infusion value is already in the class record."
+   },
+   {
+    "drug": "ENTR-601-45",
+    "company": "Entrada Therapeutics",
+    "stage": "Phase 2",
+    "why": "Only a tolerability or dosing number was found, with no efficacy result on the same measure as the drug to beat."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "PGN-EDO51 (PepGen), vesleteplirsen (Sarepta), NS-050, DS-5141b, micro-dystrophin gene therapies (SGT-003, RGX-202) as draft claims",
+    "why": "The draft's statements about their discontinuation or lack of results rest on listings and news pages I did not open in this check (PepGen news index returned 403, ClinicalTrials.gov listing and Europe PMC record not re-opened); they are not carried into the cleaned record and no values were ever filed for them."
+   },
+   {
+    "drug": "Draft claim: brogidirsen Phase 2 registry gives no infusion schedule",
+    "why": "Wrong. NCT05996003 summary states weekly IV infusion; the 52 per year value is retained and re-sourced to the registry."
+   }
+  ],
+  "notes": "Second-analyst check, 0 web searches; every number below was re-read on a page opened today. Brogidirsen: 24.47% (80 mg/kg, n=3), 16.63% (40 mg/kg, n=3) and 20.55% mean confirmed in the Cell Rep Med paper; it is quantified as a dystrophin/ACTN2 ratio against a healthy reference with no muscle-content adjustment described, which is the same family of loading-control normalization as the eteplirsen label's percent of healthy-subject dystrophin, but the paper does not detail the reference derivation, so the value is kept as a cross-trial, low-n figure and should be dropped if a stricter same-assay standard is applied. Corrections to the draft: the Phase 2 registry record does state weekly IV dosing (the infusion count is now sourced to NCT05996003, not the 2025 paper); the Phase 2 is a two-part dose-finding-then-selected-dose study, not a fixed-dose study; the brogidirsen kidney-marker events were all in the 40 mg/kg cohort; Entrada's 18 Nov 2026 15 mg/kg recommendation does belong to ENTR-601-45 (the 18 mg/kg recommendation of 14 Oct belongs to ENTR-601-44); ENTR-601-45 dystrophin is normalized to myosin heavy chain with a 0.25% quantification limit. ENTR-601-45 infusion count (8.7) is a designed 6-week schedule from the registry, not a validated chronic regimen. Draft claims about PGN-EDO51 (PepGen), vesleteplirsen (Sarepta), NS-050, DS-5141b and micro-dystrophin gene therapies, and the Europe PMC record, were not re-opened in this check and are not carried forward; Wave's WVE-N531 filing status remains unverified. No newMetric was needed: the drug to beat (eteplirsen) already has a value on both metrics in the class record (0.44% and 52 per year)."
+ }
+}

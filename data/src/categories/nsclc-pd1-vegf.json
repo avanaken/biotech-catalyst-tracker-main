@@ -1,0 +1,675 @@
+{
+ "id": "nsclc-pd1-vegf",
+ "name": "Non-small cell lung cancer: PD-1/VEGF bispecifics and checkpoint immunotherapy",
+ "area": "Oncology",
+ "definition": "Advanced or metastatic non-small cell lung cancer (NSCLC) treated first line without a targetable driver mutation, and EGFR-mutated NSCLC after progression on an EGFR tyrosine kinase inhibitor (TKI). The class covers PD-(L)1 immunotherapy regimens, the new PD-1/VEGF bispecific antibodies, and the antibody-drug conjugates and bispecifics that compete for the post-TKI slot.",
+ "epidemiology": "The American Cancer Society projects 229,410 new US lung cancer cases and 124,990 deaths in 2026, with NSCLC about 77% of cases (roughly 177,000 US NSCLC cases). EGFR mutations occur in roughly 10-15% of Western and 30-40% of Asian NSCLC (from memory, unverified), and China reports about 1 million new lung cancer cases a year (unverified).",
+ "standardOfCare": "First line without a driver mutation, patients receive pembrolizumab alone (PD-L1 1% or higher, with the largest benefit at 50% or higher) or a PD-(L)1 antibody plus platinum chemotherapy; pembrolizumab plus chemotherapy is the benchmark, with nivolumab plus ipilimumab (with or without 2 cycles of chemotherapy) and atezolizumab plus bevacizumab plus chemotherapy as alternatives. In EGFR-mutated disease, first line is osimertinib or amivantamab plus lazertinib; after osimertinib, patients get platinum-pemetrexed with or without amivantamab, and datopotamab deruxtecan (accelerated approval) after chemotherapy. PD-1/VEGF bispecifics are not approved in the US; ivonescimab received a complete response letter on 13 Nov 2026.",
+ "standardOfCareShort": "Pembrolizumab plus chemotherapy; amivantamab, Dato-DXd after TKI",
+ "marketSize": "Keytruda and Keytruda Qlex together sold $31.7 billion in 2025 (all indications, lung its largest single use but not split out) and $25.0 billion in the first nine months of 2026, including $8.6 billion in Q3 2026 of which Qlex was $830 million. Opdivo sold about $9.3 billion in 2024 across all indications (unverified); NSCLC-only sales for the class are not reported in the sources checked.",
+ "unmetNeed": "First-line chemo-immunotherapy still yields median progression-free survival of about 6 to 9 months in the pivotal trials (6.4 months in KEYNOTE-407 to 8.8 months in KEYNOTE-189), so a better PD-(L)1 backbone is the biggest prize, and Keytruda faces US patent expiry from 2028. After a third-generation EGFR TKI, no option has shown a clear survival gain over chemotherapy in a global trial, and the FDA told Summit that a significant survival benefit is needed.",
+ "drugs": [
+  {
+   "drug": "ivonescimab (1L NSCLC)",
+   "brand": "",
+   "company": "Summit Therapeutics (licensed from Akeso)",
+   "ticker": "SMMT",
+   "tracked": true,
+   "trackedTicker": "SMMT",
+   "mechanism": "Tetravalent bispecific antibody blocking PD-1 and VEGF-A, with cooperative binding that raises PD-1 affinity when VEGF is present.",
+   "modality": "Bispecific antibody (PD-1 x VEGF-A)",
+   "status": "Phase 3",
+   "statusDetail": "HARMONi-3 squamous progression-free survival (PFS) primary analysis with early overall survival (OS) interim guided Q4 2026 (corporate call 30 Nov 2026); OS interim and non-squamous PFS in H1 2027. HARMONi-3 lists primary completion December 2028 and HARMONi-7 (monotherapy) April 2028.",
+   "dosing": "IV infusion every 3 weeks with platinum chemotherapy; the registry gives no mg dose (20 mg/kg in the China trials, from memory, unverified)",
+   "keyTrial": "HARMONi-3 (NCT05899608): about 1,600 patients, first-line squamous (about 600) and non-squamous (about 1,000), double-blind, ivonescimab + platinum doublet vs pembrolizumab + platinum doublet, dual primary OS and PFS. HARMONi-7 (NCT06767514): 780 patients, PD-L1 high, ivonescimab vs pembrolizumab.",
+   "efficacy": "No global result yet. China HARMONi-6 (squamous, n=532, vs tislelizumab + chemotherapy): median PFS 11.1 vs 6.9 months, PFS hazard ratio 0.60 (company figure), interim OS hazard ratio 0.66 (95% CI 0.50-0.87; median 27.9 vs 23.7 months). China HARMONi-2 (PD-L1 positive, n=398, vs pembrolizumab): median PFS 11.1 vs 5.8 months, PFS hazard ratio 0.51 (95% CI 0.38-0.69); OS hazard ratio 0.73 is a company figure.",
+   "safety": "HARMONi-6: grade 3+ treatment-related adverse events 69% vs 59%, grade 3+ hemorrhage 3% vs 1%, treatment-related discontinuation 5.3% vs 4.5% (company figure). HARMONi-2: grade 3+ treatment-related events 29% vs 16%; the HARMONi-3 monitoring committee found no safety concern at the April 2026 interim.",
+   "differentiation": "First PD-1/VEGF bispecific with randomized Phase 3 wins over a PD-(L)1 comparator (China only), with a first global PFS readout due about 2 years before rivals' Phase 3 trials complete.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed in the US (Akeso sells in China)",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05899608"
+  },
+  {
+   "drug": "ivonescimab (EGFR-mutant post-TKI)",
+   "brand": "",
+   "company": "Summit Therapeutics (licensed from Akeso)",
+   "ticker": "SMMT",
+   "tracked": true,
+   "trackedTicker": "SMMT",
+   "mechanism": "Tetravalent PD-1 and VEGF-A bispecific antibody added to platinum chemotherapy.",
+   "modality": "Bispecific antibody (PD-1 x VEGF-A)",
+   "status": "Phase 3",
+   "statusDetail": "FDA complete response letter dated 13 Nov 2026 (announced 15 Nov) asked for a new global trial; Summit has announced no plan, with a resubmission or new-trial decision estimated H1 2027. Approved in China since May 2024.",
+   "dosing": "IV infusion every 3 weeks with platinum-pemetrexed chemotherapy for 4 cycles, then maintenance ivonescimab plus pemetrexed",
+   "keyTrial": "HARMONi (NCT06396065): 438 randomized (165 Western, 273 Asian), double-blind, ivonescimab + platinum doublet vs placebo + platinum doublet after a third-generation EGFR TKI.",
+   "efficacy": "PFS hazard ratio 0.52 (95% CI 0.41-0.66), median 6.8 vs 4.4 months. Primary OS hazard ratio 0.79 (95% CI 0.62-1.01; p=0.057), median 16.8 vs 14.0 months; June 2026 follow-up 0.76 (nominal p=0.0151), 0.76 in Western patients.",
+   "safety": "Treatment-related discontinuation 7.3% vs 5.0%; treatment-related deaths 1.8% vs 2.3%. The FDA judged the PFS gain did not outweigh added toxicity.",
+   "differentiation": "PFS effect matches the best post-TKI options, but it is the only one here without an approvable OS result, and 93% of PFS events came from China.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed in the US",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06396065"
+  },
+  {
+   "drug": "pembrolizumab",
+   "brand": "Keytruda / Keytruda Qlex",
+   "company": "Merck",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-PD-1 monoclonal antibody.",
+   "modality": "Monoclonal antibody (PD-1)",
+   "status": "Approved",
+   "statusDetail": "First-line NSCLC approvals 2016 (monotherapy) and 2018 (with chemotherapy), dates from memory; label revised October 2026. Subcutaneous Keytruda Qlex approved September 2025 (from memory); US patent expiries begin 2028.",
+   "dosing": "IV 200 mg every 3 weeks or 400 mg every 6 weeks (label); subcutaneous Qlex schedule unverified",
+   "keyTrial": "KEYNOTE-189 (n=616, non-squamous + pemetrexed/platinum vs placebo); KEYNOTE-407 (n=559, squamous + carboplatin/taxane vs placebo); KEYNOTE-024 (n=305, PD-L1 50% or higher vs chemotherapy).",
+   "efficacy": "KEYNOTE-189 (label): OS hazard ratio 0.49, PFS 8.8 vs 4.9 months, ORR 48% vs 19%. KEYNOTE-407 (label): OS hazard ratio 0.64 (15.9 vs 11.3 months), PFS 6.4 vs 4.8 months, ORR 58% vs 35%. KEYNOTE-024 (label): OS 30.0 vs 14.2 months (hazard ratio 0.60), PFS 10.3 vs 6.0 months.",
+   "safety": "Label: pembrolizumab was discontinued for adverse reactions in 20% of patients in KEYNOTE-189 (pneumonitis 3%, acute kidney injury 2%) and 15% in KEYNOTE-407, where febrile neutropenia and pneumonia were the leading serious reactions (6% each). No boxed warning; immune-mediated events include pneumonitis and thyroid disease. KEYNOTE-189 fatal-event rate was not read (unverified).",
+   "differentiation": "The incumbent standard in every first-line PD-L1 stratum, with a subcutaneous option that Merck is using to defend share before patent expiry.",
+   "annualSalesUSDm": 31681,
+   "salesYear": "2025 (Keytruda $31,641M + Qlex $40M), all indications",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287"
+  },
+  {
+   "drug": "atezolizumab + bevacizumab",
+   "brand": "Tecentriq + Avastin",
+   "company": "Roche",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-PD-L1 antibody with anti-VEGF-A antibody plus carboplatin and paclitaxel.",
+   "modality": "Monoclonal antibodies (PD-L1 + VEGF-A)",
+   "status": "Approved",
+   "statusDetail": "Approved in first-line non-squamous NSCLC without EGFR or ALK alterations in 2018 (IMpower150, date from memory, unverified); Tecentriq label revised October 2026.",
+   "dosing": "IV every 3 weeks (atezolizumab 1,200 mg, bevacizumab 15 mg/kg) with carboplatin and paclitaxel for 4-6 cycles, then maintenance",
+   "keyTrial": "IMpower150 (n=1,202 in three arms): atezolizumab + bevacizumab + carboplatin + paclitaxel (ABCP) vs bevacizumab + chemotherapy (BCP), non-squamous.",
+   "efficacy": "Label interim analysis in the EGFR/ALK wild-type population: OS 19.2 vs 14.7 months (hazard ratio 0.78), PFS 8.5 vs 7.0 months (hazard ratio 0.71), ORR 55% vs 42%. Final OS 19.5 vs 14.7 months, hazard ratio 0.80 (95% CI 0.67-0.95).",
+   "safety": "Label: atezolizumab was discontinued for adverse reactions in 15% of IMpower150 patients (pneumonitis 1.8%), with interruption in 48%. Adds bevacizumab risks (bleeding, hypertension, proteinuria); grade 3-4 and fatal rates were not read (unverified).",
+   "differentiation": "The only approved PD-(L)1 plus VEGF-A regimen, so it is the clinical precedent for ivonescimab's mechanism, though it uses two separate antibodies and has lost share to pembrolizumab.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Marketed; sales not confirmed in sources checked",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee"
+  },
+  {
+   "drug": "nivolumab + ipilimumab",
+   "brand": "Opdivo + Yervoy",
+   "company": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-PD-1 with anti-CTLA-4 antibody, with 2 cycles of platinum chemotherapy in the CheckMate 9LA regimen.",
+   "modality": "Monoclonal antibodies (PD-1 + CTLA-4)",
+   "status": "Approved",
+   "statusDetail": "First-line NSCLC approvals 2020 (CheckMate 227 and 9LA, dates from memory, unverified); Opdivo label revised August 2026.",
+   "dosing": "Nivolumab 360 mg every 3 weeks plus ipilimumab 1 mg/kg every 6 weeks, IV, with 2 cycles of chemotherapy in the 9LA regimen",
+   "keyTrial": "CheckMate 9LA (n=719): nivolumab + ipilimumab + 2 cycles chemotherapy vs 4 cycles chemotherapy, all histologies.",
+   "efficacy": "Label: OS 15.6 vs 10.9 months (hazard ratio 0.66, 95% CI 0.55-0.80), PFS 6.8 vs 5.0 months (hazard ratio 0.70), ORR 38% vs 25%. 4-year update (publication): OS hazard ratio 0.74 (95% CI 0.63-0.87), 4-year OS 21% vs 16%.",
+   "safety": "Higher immune-related and treatment-related toxicity than chemotherapy; 61 patients stopped all components for treatment-related events by the 4-year update. Overall discontinuation and grade 3-4 rates were not read (unverified).",
+   "differentiation": "Long-tail survival benefit, especially in PD-L1 below 1% (5-year OS 20% vs 7% in a pooled analysis, from the earlier draft, unverified), at the cost of more immune toxicity.",
+   "annualSalesUSDm": 9300,
+   "salesYear": "2024 (Opdivo, all indications, unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394"
+  },
+  {
+   "drug": "pumitamig",
+   "brand": "",
+   "company": "BioNTech / Bristol Myers Squibb",
+   "ticker": "BNTX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Bispecific antibody blocking PD-L1 and VEGF-A.",
+   "modality": "Bispecific antibody (PD-L1 x VEGF-A)",
+   "status": "Phase 3",
+   "statusDetail": "ROSETTA Lung-02 Phase 2/3 is recruiting with primary completion January 2029; no earlier Phase 3 readout is registered.",
+   "dosing": "IV every 3 weeks, 1,500 mg flat dose selected for Phase 3",
+   "keyTrial": "ROSETTA Lung-02 (NCT06712316): Phase 2/3, 1,580 patients, first-line squamous and non-squamous NSCLC, pumitamig + chemotherapy vs pembrolizumab + carboplatin with pemetrexed or paclitaxel.",
+   "efficacy": "Phase 2 (ASCO 2026, 44 enrolled, 40 evaluable, April 2026 cutoff, randomized to 1,400 or 2,000 mg): confirmed ORR 62.5% (95% CI 45.8-77.3%), 57.1% non-squamous and 68.4% squamous, 47.6% in PD-L1 below 1%; no PFS or OS yet.",
+   "safety": "Grade 3+ treatment-related events 48.8% (23.3% pumitamig-related), discontinuation for treatment-related events 18.6%, 1 treatment-related death, hemorrhage of any grade 20.9% with one grade 3 case (n=43).",
+   "differentiation": "Largest pharma backing (BMS) and a different target (PD-L1), but with no randomized efficacy data yet and a Phase 3 that completes in 2029.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06712316"
+  },
+  {
+   "drug": "PF-08634404 (tivunatamig)",
+   "brand": "",
+   "company": "Pfizer (licensed from 3SBio)",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PD-1 and VEGF-A bispecific antibody.",
+   "modality": "Bispecific antibody (PD-1 x VEGF-A)",
+   "status": "Phase 3",
+   "statusDetail": "Symbiotic-Lung-01 is recruiting with primary completion 27 Feb 2029 (registry updated 20 Nov 2026).",
+   "dosing": "IV every 3 weeks, 10 mg/kg in the China Phase 2",
+   "keyTrial": "Symbiotic-Lung-01 (NCT07222566): 1,410 patients, PF-08634404 + chemotherapy vs pembrolizumab + chemotherapy, squamous (part 1) and non-squamous (part 2), dual primary OS and PFS by blinded independent review.",
+   "efficacy": "China Phase 2 (n=261, ESMO 2026, company data via an aggregator, unverified): median PFS 13.6 months squamous and 13.8 non-squamous vs 8.3 and 9.7 with tislelizumab + chemotherapy; confirmed ORR 80.7% and 77.5% vs 67.7% and 44.7%.",
+   "safety": "Grade 3+ treatment-related events described as comparable to the tislelizumab control; no rates found.",
+   "differentiation": "Phase 3 uses OS and PFS as dual primary endpoints against pembrolizumab + chemotherapy from the start, like HARMONi-3.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07222566"
+  },
+  {
+   "drug": "amivantamab + chemotherapy",
+   "brand": "Rybrevant / Rybrevant Faspro",
+   "company": "Johnson & Johnson",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "EGFR-MET bispecific antibody combined with carboplatin and pemetrexed.",
+   "modality": "Bispecific antibody (EGFR x MET)",
+   "status": "Approved",
+   "statusDetail": "Approved September 2024 with carboplatin-pemetrexed after EGFR TKI progression (exon 19 deletion or L858R; date from memory); subcutaneous Faspro is also labelled for this use (label revised November 2026).",
+   "dosing": "IV 1,400 or 1,750 mg weekly for 4 weeks then every 3 weeks (weight-based); subcutaneous every 3 weeks after a loading period",
+   "keyTrial": "MARIPOSA-2 (n=394): amivantamab + carboplatin-pemetrexed vs carboplatin-pemetrexed after osimertinib.",
+   "efficacy": "Label: PFS 6.3 vs 4.2 months, hazard ratio 0.48 (95% CI 0.36-0.64); ORR 53% vs 29%. Second interim OS hazard ratio 0.73 (95% CI 0.54-0.99), not statistically significant (17.7 vs 15.3 months).",
+   "safety": "Label (n=130 vs 243): rash 72% vs 12%, infusion-related reactions 59% vs 0.4% (IV), nail toxicity 45%, venous thromboembolism 10% vs 4.5%, serious reactions 32%, fatal reactions 2.3%, permanent discontinuation 11%.",
+   "differentiation": "Only approved non-chemotherapy-alone regimen after osimertinib with a PFS hazard ratio near 0.5, and the on-label benchmark for HARMONi.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Marketed; sales not confirmed in sources checked",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1466c070-9f97-4fa4-a955-6a6b59981fb8"
+  },
+  {
+   "drug": "datopotamab deruxtecan",
+   "brand": "Datroway",
+   "company": "AstraZeneca / Daiichi Sankyo",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "TROP2-directed antibody-drug conjugate carrying a topoisomerase I inhibitor.",
+   "modality": "Antibody-drug conjugate (TROP2)",
+   "status": "Approved",
+   "statusDetail": "Accelerated approval (2025, date from memory) for EGFR-mutated NSCLC after EGFR therapy and platinum chemotherapy, label revised May 2026; confirmatory TROPION-Lung15 (vs chemotherapy after osimertinib, n=768) primary completion January 2027.",
+   "dosing": "IV 6 mg/kg every 3 weeks",
+   "keyTrial": "Pooled TROPION-Lung05 (single arm) and TROPION-Lung01 EGFR-mutated patients (n=114 for efficacy; n=125 for safety with TROPION-PanTumor01); confirmatory TROPION-Lung15 randomizes 768 patients.",
+   "efficacy": "Label: ORR 45% (95% CI 35-54%) by blinded review, median duration of response 6.5 months; no randomized PFS or OS in this setting yet.",
+   "safety": "Label (n=125): stomatitis 71% (9% grade 3-4), nausea 50%, alopecia 49%; interstitial lung disease 7% across NSCLC trials with 1.7% fatal; permanent discontinuation 8%; no boxed warning seen in the label text read.",
+   "differentiation": "Approved post-chemotherapy EGFR option, but on response-rate data only.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Marketed; sales not confirmed in sources checked",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2950227c-6230-4ca4-a135-46e44d9424a0"
+  },
+  {
+   "drug": "sacituzumab tirumotecan",
+   "brand": "",
+   "company": "Merck / Kelun-Biotech",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "TROP2-directed antibody-drug conjugate carrying a topoisomerase I inhibitor.",
+   "modality": "Antibody-drug conjugate (TROP2)",
+   "status": "Phase 3",
+   "statusDetail": "Global TroFuse-004 (previously treated non-squamous with EGFR or other alterations, n=556) primary completion May 2027 and TroFuse-009 (EGFR-mutated after TKI, n=550) August 2028; not filed in the US.",
+   "dosing": "IV every 2 weeks in the China trial (dose unverified)",
+   "keyTrial": "OptiTROP-Lung04 (China, n=376, NEJM 2026): sac-TMT vs pemetrexed-platinum after EGFR TKI; global MK-2870-004 and -009 vs chemotherapy.",
+   "efficacy": "PFS 8.3 vs 4.3 months, hazard ratio 0.49 (95% CI 0.39-0.62); OS hazard ratio 0.60 (95% CI 0.44-0.82), 18-month OS 65.8% vs 48.0%.",
+   "safety": "Grade 3+ treatment-related events 58.0% vs 53.8%, led by neutropenia (39.9% vs 33.0%, from the earlier draft, unverified); discontinuation not found.",
+   "differentiation": "The one post-TKI rival with a statistically significant OS gain in a randomized trial, though in a China-only population.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed in the US",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41124220/"
+  },
+  {
+   "drug": "izalontamab brengitecan",
+   "brand": "",
+   "company": "Bristol Myers Squibb / SystImmune",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "EGFR x HER3 bispecific antibody-drug conjugate carrying a topoisomerase I inhibitor.",
+   "modality": "Bispecific antibody-drug conjugate (EGFR x HER3)",
+   "status": "Phase 3",
+   "statusDetail": "FDA Breakthrough Therapy designation; global IZABRIGHT-Lung01 (Phase 2/3, n=661) primary completion December 2028; China PANKU-Lung01 interim reported 26 Oct 2026.",
+   "dosing": "IV on a 3-week cycle (exact dose unverified)",
+   "keyTrial": "PANKU-Lung01 (NCT06382116, China, Phase 3, n=432, sponsored by Sichuan Baili): iza-bren (BL-B01D1) vs platinum-pemetrexed after EGFR TKI; IZABRIGHT-Lung01 (NCT07100080) vs platinum chemotherapy with or without amivantamab.",
+   "efficacy": "Interim PFS 11.1 vs 5.7 months, hazard ratio 0.40 (p<0.0001); confirmed ORR 60.2% vs 34.5%; OS immature but trending favorably (company release summary).",
+   "safety": "Treatment-related discontinuation 1.9%; 2 adjudicated interstitial lung disease cases; grade 3+ rates not provided.",
+   "differentiation": "Strongest post-TKI PFS signal in the class, but China-only and without OS.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=izalontamab+brengitecan&query.cond=lung&pageSize=20"
+  },
+  {
+   "drug": "patritumab deruxtecan",
+   "brand": "",
+   "company": "Merck / Daiichi Sankyo",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "HER3-directed antibody-drug conjugate carrying a topoisomerase I inhibitor.",
+   "modality": "Antibody-drug conjugate (HER3)",
+   "status": "Discontinued",
+   "statusDetail": "Not approved in the US; the application was withdrawn in 2025 after HERTHENA-Lung02 showed no survival benefit (from memory, unverified; not confirmed in any source fetched).",
+   "dosing": "IV every 3 weeks",
+   "keyTrial": "HERTHENA-Lung02 (NCT05338970, n=586): patritumab deruxtecan vs platinum-pemetrexed in EGFR-mutated NSCLC after a third-generation TKI.",
+   "efficacy": "PFS hazard ratio 0.77 (95% CI 0.63-0.94) per a 2026 meta-analysis, which called OS immature; an OS hazard ratio of about 0.98 is from memory (unverified).",
+   "safety": "Interstitial lung disease and cytopenias are the class risks; rates not confirmed here.",
+   "differentiation": "Read-across: a PFS gain in the 0.7-0.8 range without an OS benefit did not earn approval, the same gap the FDA cited for ivonescimab.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42534809/"
+  },
+  {
+   "drug": "HB0025",
+   "company": "Huabo Biopharm / Shanghai Huaota Biopharmaceutical (private, China; authors also affiliated with Zhejiang Huahai Pharmaceutical)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Bispecific fusion protein that blocks PD-L1 and traps VEGF (anti-PD-L1 antibody fused to a receptor-domain VEGF trap).",
+   "modality": "Bispecific antibody fusion protein (PD-L1 x VEGF trap)",
+   "status": "Phase 2",
+   "statusDetail": "Highest NSCLC evidence is a Phase 2 (registered as Phase 1b/2, NCT06758557; registry shows Recruiting but was last updated 23 Jan 2025). Two first-line NSCLC Phase 3s are registered but the registry shows them Not yet recruiting: squamous vs pembrolizumab + paclitaxel-carboplatin (NCT07360132, n=480 estimated, PFS primary, record updated 22 Jan 2026) and non-squamous vs tislelizumab + chemotherapy (NCT07383116, n=500 estimated, record updated 3 Feb 2026); actual start not confirmed. A Phase 3 in endometrial cancer (NCT07902999, n=333 estimated) is Recruiting (record updated 29 Oct 2026). Not discontinued or approved.",
+   "dosing": "IV every 3 weeks, 10 or 20 mg/kg, with platinum chemotherapy for up to 6 cycles (paclitaxel-carboplatin in squamous, pemetrexed-carboplatin in non-squamous), then HB0025 maintenance (with pemetrexed in non-squamous) until progression or unacceptable toxicity.",
+   "keyTrial": "NCT06758557: open-label, non-randomized Phase 2 (registered Phase 1b/2) at 13 hospitals in China, 169 efficacy-evaluable patients with untreated, driver-negative stage IIIB/C-IV NSCLC (84 squamous, 85 non-squamous), enrolled 15 Jan 2024 to 21 May 2025, data cutoff 20 Apr 2026; JAMA Oncology, online 5 Nov 2026 (PMID 42986615).",
+   "efficacy": "Squamous cohort (n=84): median PFS 14.78 months (95% CI 11.30 to not estimable), confirmed ORR 68.2% (95% CI 45.1-86.1%) at 10 mg/kg and 74.2% (95% CI 61.5-84.5%) at 20 mg/kg, 12-month PFS rate 62.1%, 12-month OS rate 85.5%. Non-squamous cohort (n=85): median PFS 12.52 months (95% CI 10.15-16.56), confirmed ORR 36.4% at 10 mg/kg and 57.1% at 20 mg/kg.",
+   "safety": "Grade 3 or higher treatment-related adverse events 60.7% (51/84) in squamous and 65.9% (56/85) in non-squamous, mainly hematologic; any-grade immune-related adverse events related to HB0025 in 25% (21/84) of squamous and 23.5% (20/85) of non-squamous patients. The JAMA Oncology abstract gives no discontinuation rate.",
+   "differentiation": "Its squamous Phase 3 (NCT07360132) is registered against pembrolizumab + paclitaxel-carboplatin, the drug to beat, and the published squamous median PFS with chemotherapy is numerically above the 6.4 months of KEYNOTE-407. Evidence is single-arm, China-only and unrandomized, the Phase 3s are not confirmed to have started, and the 14.78-month figure has an unestimable upper confidence bound.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42986615/",
+   "_phase2Sweep": true
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Median progression-free survival, first-line squamous NSCLC, experimental arm with platinum chemotherapy",
+   "unit": "months",
+   "higherIsBetter": true,
+   "caveat": "Squamous disease only, which leaves three drugs from the class research and HB0025, a single-arm Phase 2 figure added by the Phase 2 sweep (no control arm, so not on the same footing as the randomized trials). HARMONi-6 and the PF-08634404 study are China trials against tislelizumab + chemotherapy (control PFS 6.9 and 8.3 months, so the populations differ), KEYNOTE-407 is global against placebo + chemotherapy (control 4.8 months), and the PF-08634404 figure is a Phase 2 company number via an aggregator. Atezolizumab and nivolumab regimens were removed because their trials were non-squamous or mixed histology.",
+   "values": [
+    {
+     "drug": "ivonescimab (1L NSCLC)",
+     "value": 11.1,
+     "note": "HARMONi-6, squamous, China, vs 6.9 months with tislelizumab + chemotherapy"
+    },
+    {
+     "drug": "PF-08634404 (tivunatamig)",
+     "value": 13.6,
+     "note": "China Phase 2, squamous, ESMO 2026, vs 8.3 months with tislelizumab + chemotherapy (unverified)"
+    },
+    {
+     "drug": "pembrolizumab",
+     "value": 6.4,
+     "note": "KEYNOTE-407 squamous per label, vs 4.8 months with placebo + chemotherapy"
+    },
+    {
+     "drug": "HB0025",
+     "value": 14.78,
+     "note": "Phase 2, single arm with no control, n=84 squamous, doses pooled, China; PFS a secondary endpoint and immature",
+     "_phase2Sweep": true
+    }
+   ]
+  },
+  {
+   "name": "Discontinuation of the PD-(L)1 or PD-(L)1/VEGF antibody for adverse events, first-line chemotherapy combinations",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Attribution differs: ivonescimab and pumitamig figures count treatment-related events only, while the pembrolizumab and atezolizumab label figures count all-cause events, so the first two are understated against the last two. Pumitamig is a 43-patient open-label Phase 2, and histologies and comparators differ. Post-TKI trials and antibody-drug conjugates were removed.",
+   "values": [
+    {
+     "drug": "ivonescimab (1L NSCLC)",
+     "value": 5.3,
+     "note": "HARMONi-6, treatment-related, vs 4.5% with tislelizumab + chemotherapy (company figure)"
+    },
+    {
+     "drug": "pumitamig",
+     "value": 18.6,
+     "note": "ROSETTA Lung-02 Phase 2, treatment-related, n=43"
+    },
+    {
+     "drug": "pembrolizumab",
+     "value": 15,
+     "note": "KEYNOTE-407 squamous, all-cause, label, with chemotherapy"
+    },
+    {
+     "drug": "atezolizumab + bevacizumab",
+     "value": 15,
+     "note": "IMpower150 non-squamous, atezolizumab discontinued for adverse reactions, all-cause, label"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "SMMT",
+   "assetId": "ivonescimab-1l-nsclc",
+   "drug": "ivonescimab (1L NSCLC)",
+   "verdict": "Too early to call",
+   "summary": "China randomized trials beat both pembrolizumab (HARMONi-2) and tislelizumab + chemotherapy (HARMONi-6) on PFS, with OS gains against tislelizumab + chemotherapy, but no global randomized result exists and the post-TKI trial showed Western efficacy can lag Asian. HARMONi-3 squamous PFS, guided for Q4 2026, is the first controlled test against pembrolizumab + chemotherapy.",
+   "efficacyVs": "Against pembrolizumab alone in China, median PFS was 11.1 vs 5.8 months (hazard ratio 0.51) with an OS hazard ratio of 0.73 (company figure); against tislelizumab + chemotherapy, the OS hazard ratio was 0.66. Cross-trial, its 11.1-month squamous PFS compares with 6.4 months for pembrolizumab + chemotherapy in KEYNOTE-407 and an unverified 13.6 months for Pfizer's PF-08634404 in a China Phase 2.",
+   "safetyVs": "More serious toxicity than the PD-(L)1 comparators: HARMONi-6 grade 3+ treatment-related events 69% vs 59% and hemorrhage 3% vs 1%; HARMONi-2 29% vs 16%. Treatment-related discontinuation stayed about 5% (company figure), below pumitamig's 18.6% in a small Phase 2.",
+   "convenienceVs": "IV every 3 weeks with chemotherapy, similar to pembrolizumab every 3 weeks, but without the every-6-week or subcutaneous options Merck offers with Keytruda and Keytruda Qlex.",
+   "timingAndCommercial": "Summit's squamous PFS readout is guided for Q4 2026, about 2 years before the first rival Phase 3 completions (pumitamig January 2029, PF-08634404 February 2029), though HARMONi-3 itself lists primary completion in December 2028. Keytruda family sales were $8.6 billion in Q3 2026 and its US patents expire from 2028; Summit held $629.8 million cash at 30 Sep 2026 plus a $2 billion AstraZeneca equity investment closed 5 Oct 2026, and its shares fell 16.5% on the 15 Nov complete response letter.",
+   "whatWouldChangeView": "A positive squamous HARMONi-3 PFS with a favorable OS trend and no excess bleeding would move it to best-in-class potential. A PFS hazard ratio near 1, an OS detriment, or results driven by China-site patients as in HARMONi would move it to behind."
+  },
+  {
+   "ticker": "SMMT",
+   "assetId": "ivonescimab-egfrm-nsclc-post-tki",
+   "drug": "ivonescimab (EGFR-mutant post-TKI)",
+   "verdict": "Behind",
+   "summary": "The FDA rejected the application on 13 Nov 2026 for lack of a significant OS benefit and a modest PFS gain with added toxicity, and asked for a new global trial. Approved and later-stage competitors have equal or better PFS effects and some already have approval or survival data.",
+   "efficacyVs": "PFS hazard ratio 0.52 compares with 0.48 for amivantamab + chemotherapy (MARIPOSA-2), 0.49 for sacituzumab tirumotecan (China, OS hazard ratio 0.60) and 0.40 for iza-bren (China, interim); OS hazard ratio 0.79 at the primary cut missed significance (0.76 in later follow-up, nominal).",
+   "safetyVs": "Treatment-related discontinuation 7.3% vs 5.0% and deaths 1.8% vs 2.3% are modest next to amivantamab's rash 72% and infusion reactions 59%, but the FDA still judged the benefit not to outweigh toxicity.",
+   "convenienceVs": "IV every 3 weeks with chemotherapy, simpler than weekly-start amivantamab and without the stomatitis and ocular management of antibody-drug conjugates.",
+   "timingAndCommercial": "Amivantamab (approved September 2024) and datopotamab deruxtecan (accelerated approval 2025) already hold the US slot, so a new trial would deliver data around 2029 or later; Summit has announced no plan and the post-TKI market is secondary to its first-line program.",
+   "whatWouldChangeView": "A clear Summit plan for a global trial with OS as primary endpoint, or FDA agreement to accept the June 2026 Western OS hazard ratio of 0.76 for resubmission, would soften this view. A first-line HARMONi-3 win would also reduce the weight of this indication."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Dec 2026",
+   "company": "Merck / LaNova",
+   "drug": "MK-2010 (LM-299)",
+   "event": "Primary completion of the Phase 1/2 LM-299 study (NCT06650566); a Phase 2 (n=480, primary completion Sep 2028) is recruiting.",
+   "whyItMatters": "First clinical look at Merck's own PD-1/VEGF bispecific, which Merck could pair with its Keytruda franchise defence."
+  },
+  {
+   "date": "2027-01-11",
+   "dateLabel": "Jan 2027 primary completion; readout est. H1 2027",
+   "company": "AstraZeneca / Daiichi Sankyo",
+   "drug": "datopotamab deruxtecan",
+   "event": "TROPION-Lung15 (Dato-DXd with or without osimertinib vs platinum chemotherapy after osimertinib, n=768) reaches primary completion.",
+   "whyItMatters": "A positive randomized PFS result would turn its accelerated approval into a full one and raise the bar for any ivonescimab resubmission."
+  },
+  {
+   "date": "2027-05-10",
+   "dateLabel": "May 2027",
+   "company": "Merck / Kelun-Biotech",
+   "drug": "sacituzumab tirumotecan",
+   "event": "TroFuse-004 (n=556, previously treated non-squamous with EGFR or other alterations vs chemotherapy) reaches primary completion.",
+   "whyItMatters": "First global randomized read for the drug whose China trial showed OS hazard ratio 0.60 after TKI."
+  },
+  {
+   "date": "2027-08-31",
+   "dateLabel": "H2 2027 (estimate)",
+   "company": "AstraZeneca",
+   "drug": "osimertinib + savolitinib",
+   "event": "FDA decision on the US application for SAFFRON (MET-driven EGFR-mutated NSCLC after osimertinib; AstraZeneca reported a 45% lower risk of progression or death vs chemotherapy on 25 Oct 2026), estimated from a standard review clock.",
+   "whyItMatters": "Adds a biomarker-selected option in the same post-TKI setting; the OS result was not verified."
+  },
+  {
+   "date": "2027-11-01",
+   "dateLabel": "Nov 2027",
+   "company": "AstraZeneca / Daiichi Sankyo",
+   "drug": "datopotamab deruxtecan + durvalumab + carboplatin",
+   "event": "AVANZAR first-line Phase 3 (n=1,350) reaches primary completion.",
+   "whyItMatters": "The first Phase 3 of a TROP2 antibody-drug conjugate in the first-line slot HARMONi-3 targets."
+  },
+  {
+   "date": "2028-01-01",
+   "dateLabel": "2028 (month unconfirmed)",
+   "company": "Merck",
+   "drug": "pembrolizumab (Keytruda)",
+   "event": "US patent expirations begin, with Merck shifting patients to subcutaneous Keytruda Qlex beforehand.",
+   "whyItMatters": "Biosimilar pricing would lower the cost of the HARMONi-3 comparator arm while Summit's first launch would still be at premium pricing."
+  },
+  {
+   "date": "2028-01-25",
+   "dateLabel": "Jan 2028",
+   "company": "Merck / Kelun-Biotech",
+   "drug": "sacituzumab tirumotecan + pembrolizumab",
+   "event": "TroFuse-007 (PD-L1 50% or higher, n=614, combination vs pembrolizumab) reaches primary completion.",
+   "whyItMatters": "Tests an antibody-drug conjugate add-on to pembrolizumab in the same PD-L1-high group as HARMONi-7."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Summit Therapeutics news index (StockTitan): CRL update 15 Nov 2026, Q3 results 4 Nov 2026, call notice 19 Nov 2026, HARMONi-10 launch 18 Nov 2026",
+   "date": "2026.11.19",
+   "url": "https://www.stocktitan.net/news/SMMT/"
+  },
+  {
+   "name": "ClinicalTrials.gov HARMONi-3 (NCT05899608)",
+   "date": "2026.10.08",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05899608"
+  },
+  {
+   "name": "ClinicalTrials.gov HARMONi-7 (NCT06767514)",
+   "date": "2026.11.18",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06767514"
+  },
+  {
+   "name": "ClinicalTrials.gov HARMONi (NCT06396065)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06396065"
+  },
+  {
+   "name": "HARMONi-6 interim OS, Lancet 2026 (PubMed 42218899)",
+   "date": "2026.06.27",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42218899/"
+  },
+  {
+   "name": "HARMONi-6 plain-language summary with PFS, Future Oncology 2026 (PubMed 42233228)",
+   "date": "2026.06.03",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42233228/"
+  },
+  {
+   "name": "HARMONi-2 ivonescimab vs pembrolizumab, Lancet 2025 (PubMed 40057343)",
+   "date": "2025.03.08",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40057343/"
+  },
+  {
+   "name": "KEYTRUDA prescribing information (DailyMed, revised 10/2026)",
+   "date": "2026.10.16",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287"
+  },
+  {
+   "name": "Merck Q3 2026 earnings release as reproduced in an SEC filing (Keytruda $8,601M, Qlex $830M, nine months, 2025 full year)",
+   "date": "2026.10.29",
+   "url": "https://last10k.com/sec-filings/mrk/0001104659-26-119825.htm"
+  },
+  {
+   "name": "TECENTRIQ prescribing information (DailyMed, revised 10/2026)",
+   "date": "2026.10.13",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee"
+  },
+  {
+   "name": "IMpower150 final OS, J Thorac Oncol 2021 (PubMed 34311108)",
+   "date": "2021.11.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34311108/"
+  },
+  {
+   "name": "OPDIVO prescribing information (DailyMed, revised 8/2026)",
+   "date": "2026.08.12",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394"
+  },
+  {
+   "name": "CheckMate 9LA 4-year update, J Immunother Cancer 2024 (PubMed 38346853)",
+   "date": "2024.02.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38346853/"
+  },
+  {
+   "name": "RYBREVANT prescribing information (DailyMed, revised 11/2025)",
+   "date": "2025.11.11",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1466c070-9f97-4fa4-a955-6a6b59981fb8"
+  },
+  {
+   "name": "RYBREVANT FASPRO prescribing information (DailyMed, revised 11/2026)",
+   "date": "2026.11.05",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e58b045-e352-4f62-99bf-77fae1bebc69"
+  },
+  {
+   "name": "DATROWAY prescribing information (DailyMed, revised 5/2026)",
+   "date": "2026.05.27",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2950227c-6230-4ca4-a135-46e44d9424a0"
+  },
+  {
+   "name": "OptiTROP-Lung04 sacituzumab tirumotecan, NEJM (PubMed 41124220)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41124220/"
+  },
+  {
+   "name": "Meta-analysis of ADCs in EGFR-mutant NSCLC after TKI (HER3-DXd PFS), Front Oncol 2026",
+   "date": "2026.07.16",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42534809/"
+  },
+  {
+   "name": "ClinicalTrials.gov ROSETTA Lung-02 (NCT06712316)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06712316"
+  },
+  {
+   "name": "ClinicalTrials.gov Symbiotic-Lung-01 (NCT07222566)",
+   "date": "2026.11.20",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07222566"
+  },
+  {
+   "name": "OncLive: pumitamig plus chemotherapy ROSETTA Lung-02 Phase 2 (ASCO 2026)",
+   "date": "2026.06.16",
+   "url": "https://www.onclive.com/view/pumitamig-plus-chemo-demonstrates-encouraging-efficacy-in-frontline-nsclc"
+  },
+  {
+   "name": "BioNTech news index (StockTitan): ROSETTA Lung-107 release 25 Oct 2026, Q3 results 3 Nov 2026",
+   "date": "2026.11.03",
+   "url": "https://www.stocktitan.net/news/BNTX/"
+  },
+  {
+   "name": "MedPath SSGJ-707 / tivunatamig page (ESMO 2026 China Phase 2, Pfizer deal terms; secondary source)",
+   "url": "https://trial.medpath.com/drug/a97825b86b6432bd/ssgj-707"
+  },
+  {
+   "name": "Bristol Myers Squibb news index (StockTitan): iza-bren PANKU-Lung01 release 26 Oct 2026",
+   "date": "2026.10.26",
+   "url": "https://www.stocktitan.net/news/BMY/"
+  },
+  {
+   "name": "ClinicalTrials.gov PANKU-Lung01 (NCT06382116)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06382116"
+  },
+  {
+   "name": "ClinicalTrials.gov iza-bren lung studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=izalontamab+brengitecan&query.cond=lung&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov sacituzumab tirumotecan (MK-2870) lung Phase 3 studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=MK-2870&query.cond=lung+cancer&filter.advanced=AREA[Phase]PHASE3&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov datopotamab deruxtecan lung Phase 3 studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=datopotamab+deruxtecan&query.cond=lung+cancer&filter.advanced=AREA[Phase]PHASE3&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov MK-2010 / LM-299 studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=LM-299+OR+MK-2010&pageSize=10"
+  },
+  {
+   "name": "AstraZeneca news index (StockTitan): SAFFRON, 25 Oct 2026",
+   "date": "2026.10.25",
+   "url": "https://www.stocktitan.net/news/AZN/"
+  },
+  {
+   "name": "American Cancer Society lung cancer key statistics 2026",
+   "url": "https://www.cancer.org/cancer/types/lung-cancer/about/key-statistics.html"
+  },
+  {
+   "name": "HB0025 With Chemotherapy for Advanced NSCLC: A Phase 2 Nonrandomized Clinical Trial (JAMA Oncology abstract, PubMed 42986615; registration NCT06758557)",
+   "date": "2026.11.05",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42986615/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06758557 (HB0025 Phase 1b/2; sponsor Huabo Biopharm)",
+   "date": "2025.01.23",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06758557"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07360132 (HB0025 squamous Phase 3 vs pembrolizumab)",
+   "date": "2026.01.22",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07360132"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07383116 (HB0025 non-squamous Phase 3 vs tislelizumab)",
+   "date": "2026.02.03",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07383116"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07902999 (HB0025 endometrial Phase 3)",
+   "date": "2026.10.29",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07902999"
+  },
+  {
+   "name": "PD-(L)1xVEGF bispecific antibodies in solid tumors: ASCO 2026 updates (PMC13723926)",
+   "date": "2026.10.31",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13723926/"
+  },
+  {
+   "name": "OncLive: Pumitamig plus chemo in frontline NSCLC (ROSETTA Lung-02)",
+   "date": "2026.06.16",
+   "url": "https://onclive.com/view/pumitamig-plus-chemo-demonstrates-encouraging-efficacy-in-frontline-nsclc"
+  },
+  {
+   "name": "OncLive: RC148 plus chemotherapy in frontline NSCLC Q&A",
+   "date": "2026.09.15",
+   "url": "https://www.onclive.com/view/rc148-plus-chemotherapy-in-frontline-nsclc-a-q-a-with-yuanyuan-zhao-md"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06969027 (JS207 Phase 2; registry only, no results)",
+   "date": "2026.08.04",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06969027"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06883630 (RC148 Phase 1b)",
+   "date": "2026.03.05",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06883630"
+  }
+ ],
+ "researchNotes": "Tracked-drug figures come from the company record; HARMONi-6 and HARMONi-2 safety, HARMONi-6 OS and HARMONi-2 PFS were rechecked against PubMed, while the HARMONi-6 PFS hazard ratio (0.60), HARMONi-2 OS hazard ratio (0.73) and HARMONi-6 discontinuation (5.3% vs 4.5%) are company figures not seen in a primary page. Unverified items: ivonescimab mg dose; KEYNOTE-189 fatal rate; IMpower150 grade 3-4 rate; CheckMate 9LA overall discontinuation and grade 3-4 rates; Opdivo 2024 sales; approval dates for atezolizumab, nivolumab + ipilimumab, datopotamab deruxtecan, amivantamab, Keytruda Qlex; patritumab deruxtecan withdrawal and OS hazard ratio; sac-TMT and iza-bren dosing and sac-TMT neutropenia rates; EGFR-mutation prevalence; the tivunatamig INN and all PF-08634404 efficacy (company data via a secondary page); the SAFFRON OS hazard ratio (the draft's 0.68 was removed) and FDA decision date; the Keytruda patent month. Sales for Tecentriq, Rybrevant and Datroway were not found and are shown as 0 with a note; Keytruda sales are 2025 full year from Merck's Q3 2026 release as reproduced in an SEC filing page, and the Q3 2026 quarter included purchase-timing effects, so it was not annualised. The draft's pembrolizumab single-agent wording (PD-L1 50% or higher) was corrected to PD-L1 1% or higher per the label. The draft's ROSETTA Lung-202 entry was removed because no such registry record was found. Cross-trial comparisons mix China and global trials, histologies and comparators, so metrics are indicative only. Left out as lower relevance: cemiplimab, durvalumab + tremelimumab, tislelizumab, osimertinib and lazertinib first-line regimens, MK-2010 as a drug entry (Phase 1/2 to Phase 2, only in catalysts), HARMONi-A, and Summit's new HARMONi-10 (stage III vs durvalumab, launched 18 Nov 2026).",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [
+   "HB0025"
+  ],
+  "valuesAdded": [
+   {
+    "drug": "HB0025",
+    "metric": "Median progression-free survival, first-line squamous NSCLC, experimental arm with platinum chemotherapy",
+    "value": 14.78,
+    "detail": "NCT06758557, open-label non-randomized Phase 2 (registered Phase 1b/2), squamous cohort n=84, HB0025 10 or 20 mg/kg every 3 weeks + paclitaxel-carboplatin up to 6 cycles then HB0025 maintenance, China, data cutoff 20 Apr 2026; 95% CI 11.30 to not estimable; single arm so no control PFS; PFS is a secondary endpoint and the abstract does not say who assessed it (the earlier draft's 'investigator-assessed' is unconfirmed). Pooled across both dose groups. An ASCO 2026 abstract summarized in a secondary review (earlier cut, 119 evaluable) gave 12.62 months for squamous and was not used. Third check, 27 Nov 2026: confirmed (JAMA Oncology, 5 Nov 2026). There is no control arm; a Phase 3 against pembrolizumab is registered, with no result expected before 2028.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42986615/"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "RC148 (ABBV-1480)",
+    "company": "RemeGen / AbbVie",
+    "stage": "Phase 1b (RC148-C002, NCT06883630, active not recruiting); squamous Phase 3 NCT07416474 recruiting",
+    "why": "Only an objective response rate is available (90.0% in squamous, n=27, with chemotherapy at 10 mg/kg, OncLive 15 Sep 2026); no median PFS found, so no value is filed."
+   },
+   {
+    "drug": "IMM2510 (palverafusp alfa)",
+    "company": "ImmuneOnco",
+    "stage": "Phase 1 (NCT05972460), Phase 3 planned",
+    "why": "The only PFS (9.4 months, 22 evaluable) is monotherapy in immunotherapy-pretreated squamous NSCLC, not first-line with platinum chemotherapy, so it is not the same measure."
+   },
+   {
+    "drug": "SSGJ-707 (PF-08634404)",
+    "company": "3SBio / Pfizer",
+    "stage": "Phase 2 monotherapy (NCT06361927); Phase 3 Symbiotic-Lung-01 recruiting",
+    "why": "Already in the class record. The only PFS seen in a source opened here is 12.4 months for monotherapy in PD-L1 1% or higher NSCLC (n=34, all histologies, no chemotherapy); the class record's 13.6 months squamous with chemotherapy was not confirmed."
+   },
+   {
+    "drug": "pumitamig (BNT327)",
+    "company": "BioNTech / Bristol Myers Squibb",
+    "stage": "Phase 2/3 ROSETTA Lung-02 (NCT06712316)",
+    "why": "Already in the class record. The Phase 2 chemotherapy combination reports response and safety only (ORR 62.5%, discontinuation 18.6%), no PFS; the 13.6-month PFS on the OncLive page is monotherapy in non-squamous PD-L1 below 1% disease."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "JS207",
+    "why": "The draft's only number (monotherapy ORR 58.1%, 62 evaluable) came from a search summary and was not confirmed in a source opened here; the registry record (NCT06969027, Phase 2, n=69, active not recruiting, updated 4 Aug 2026) has ORR as primary endpoint and posts no results, so no PFS or comparable value exists."
+   },
+   {
+    "drug": "HB0025 discontinuation rate (4.8%, 6/125)",
+    "why": "Appears only in a secondary review of an earlier ASCO cut, mixed histology and unattributed; the JAMA Oncology abstract gives no discontinuation rate, so nothing is filed under the discontinuation metric."
+   },
+   {
+    "drug": "HB0025 squamous median PFS 12.62 months (ASCO 2026 secondary summary)",
+    "why": "Not used: earlier cut, secondary source, and inconsistent with the primary paper's 14.78 months."
+   }
+  ],
+  "notes": "Opened PubMed (abstract and XML), the four HB0025 registry records, the JS207 and RC148 registry records, the ASCO 2026 review (PMC) and two OncLive pages; no web search was used. HB0025 squamous median PFS 14.78 months, n=84, CI, dosing, chemotherapy partner and registry id all confirmed in the JAMA Oncology abstract and kept as the only filed value. Changes to the draft: status set to Phase 2 because the NSCLC Phase 3s show Not yet recruiting on records from Jan/Feb 2026 (the NCT06758557 record is stale, verified Jan 2025); removed the unconfirmed 'investigator-assessed' label on PFS, the unsourced protocol name 'HB0025-C-01' and the unsupported 'only PD-L1 x VEGF-trap' claim; added IMM2510 detail corrected to Phase 1 and pumitamig to the not-comparable list; JS207 dropped. No discontinuation value filed because the abstract gives none (4.8% in a secondary review is an earlier mixed-histology cut). Caution on the existing class record: the 13.6-month PFS filed for PF-08634404 could not be confirmed and the same number appears on OncLive for pumitamig monotherapy in non-squamous PD-L1 below 1% disease, so it may be a mix-up and should be rechecked. The ASCO review's 12.62 (squamous) and 14.65 (non-squamous) month PFS for HB0025 differ from and appear swapped relative to the JAMA values (14.78 and 12.52), so the primary-paper numbers were kept and the discrepancy noted."
+ }
+}

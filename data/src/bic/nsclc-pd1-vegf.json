@@ -1,0 +1,438 @@
+{
+ "id": "nsclc-pd1-vegf",
+ "drugToBeat": {
+  "drug": "pembrolizumab + platinum chemotherapy (Keytruda / Keytruda Qlex)",
+  "company": "Merck",
+  "why": "It is the approved first-line standard in every PD-L1 stratum, with Keytruda family sales of $31.7 billion in 2025 (all indications) and OS benefit shown in KEYNOTE-189 (hazard ratio 0.49) and KEYNOTE-407 (0.64), and it is the comparator in the global first-line Phase 3s of the PD-1/VEGF bispecifics (HARMONi-3, HARMONi-7, ROSETTA Lung-02, ROSETTA Lung-202, Symbiotic-Lung-01), though China-only trials use tislelizumab."
+ },
+ "incumbentFlaw": "Median PFS with chemotherapy is only 6.4 months in squamous disease (KEYNOTE-407) and 8.8 months in non-squamous disease (KEYNOTE-189), and 15% to 20% of patients stopped pembrolizumab for adverse events in those trials. US patent expiry starts in 2028 (month unconfirmed), which lowers the price of the comparator arm for any challenger.",
+ "scores": [
+  {
+   "drug": "pembrolizumab + platinum chemotherapy",
+   "company": "Merck",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "KEYNOTE-189 OS hazard ratio 0.49 and KEYNOTE-407 0.64 versus placebo + chemotherapy; label discontinuation 15% to 20%; every-6-week and subcutaneous options exist."
+  },
+  {
+   "drug": "ivonescimab (1L NSCLC)",
+   "company": "Summit Therapeutics",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "Three randomized Phase 3s but China-only versus PD-(L)1 comparators: PFS hazard ratio 0.51 versus pembrolizumab (HARMONi-2) and OS hazard ratio 0.66 versus tislelizumab + chemotherapy (HARMONi-6); grade 3+ treatment-related events 69% vs 59% in HARMONi-6; no result yet against pembrolizumab + chemotherapy, and an early HARMONi-3 squamous PFS look did not meet its bar."
+  },
+  {
+   "drug": "ivonescimab (EGFR-mutant post-TKI)",
+   "company": "Summit Therapeutics",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "Global Phase 3 HARMONi: PFS hazard ratio 0.52 but primary OS hazard ratio 0.79 (p=0.057), and the FDA issued a complete response letter on 13 Nov 2026."
+  },
+  {
+   "drug": "pumitamig (PD-L1 x VEGF-A)",
+   "company": "BioNTech / Bristol Myers Squibb",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "Phase 2 of 44 patients: ORR 62.5%, treatment-related discontinuation 18.6%, grade 3+ treatment-related events 48.8%; no PFS or OS yet."
+  },
+  {
+   "drug": "PF-08634404 (PD-1 x VEGF-A)",
+   "company": "Pfizer / 3SBio",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "China Phase 2 (n=261) median PFS 13.6 months squamous vs 8.3 with tislelizumab + chemotherapy, a company figure via a secondary source and unverified; no safety rates found."
+  },
+  {
+   "drug": "atezolizumab + bevacizumab + chemotherapy",
+   "company": "Roche",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "IMpower150 final OS hazard ratio 0.80 versus bevacizumab + chemotherapy, non-squamous only; two antibodies with bevacizumab bleeding and blood pressure risks."
+  },
+  {
+   "drug": "amivantamab + carboplatin-pemetrexed (post-TKI)",
+   "company": "Johnson & Johnson",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "MARIPOSA-2 PFS hazard ratio 0.48, OS hazard ratio 0.73 not significant; rash 72% and infusion reactions 59% (IV) on the label."
+  },
+  {
+   "drug": "sacituzumab tirumotecan (post-TKI)",
+   "company": "Merck / Kelun-Biotech",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "China Phase 3 OptiTROP-Lung04 (n=376): PFS hazard ratio 0.49 and OS hazard ratio 0.60 versus chemotherapy; global trials read out 2027 and 2028."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "HARMONi-2 (NCT05499390)",
+   "comparison": "Ivonescimab monotherapy (20 mg/kg) vs pembrolizumab monotherapy (200 mg), first-line PD-L1 positive NSCLC without EGFR or ALK alterations, China only (55 hospitals), n=398",
+   "status": "Randomized, double-blind Phase 3; primary PFS analysis published; registry status active, not recruiting (updated 9 Mar 2026), OS a secondary endpoint",
+   "readout": "PFS reported March 2025 (Lancet 405:839); OS figures are company-reported and not seen in a primary paper",
+   "result": "Median PFS 11.1 vs 5.8 months, hazard ratio 0.51 (95% CI 0.38-0.69); grade 3+ treatment-related events 29% vs 16%; OS hazard ratio 0.73 is a company figure, unverified here (a Cancer Discovery news item says OS improved, no numbers).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05499390"
+  },
+  {
+   "trial": "HARMONi-6 (NCT05840016)",
+   "comparison": "Ivonescimab + carboplatin/paclitaxel vs tislelizumab + carboplatin/paclitaxel, first-line squamous NSCLC, China only (50 hospitals), n=532 (a PD-1 comparator, not pembrolizumab)",
+   "status": "Randomized, double-blind Phase 3; interim OS analysis published",
+   "readout": "Lancet 2026;407:2620, interim OS after 204 deaths (per class record)",
+   "result": "Median OS 27.9 vs 23.7 months, hazard ratio 0.66 (95% CI 0.50-0.87); grade 3+ treatment-related events 69% vs 59%; PFS 11.1 vs 6.9 months, hazard ratio 0.60, and grade 3+ hemorrhage 3% vs 1% are company or class-record figures not seen in the abstract.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42218899/"
+  },
+  {
+   "trial": "HARMONi-3 (NCT05899608)",
+   "comparison": "Ivonescimab + platinum doublet vs pembrolizumab + platinum doublet, first-line squamous (about 600) and non-squamous (about 1,000) NSCLC, global, 1,600 patients, cohorts analyzed independently",
+   "status": "Active, not recruiting; double-blind; primary outcomes OS (ITT) and investigator-assessed PFS",
+   "readout": "Squamous PFS primary analysis with early OS interim guided Q4 2026 (update call 30 Nov 2026, from the company record); OS interim and non-squamous PFS H1 2027; registry primary completion 31 Dec 2028",
+   "result": "Not yet reported. An independent committee recommended continuing after an early squamous PFS interim that did not meet the bar for an early filing (BioSpace, 4 May 2026; no hazard ratio disclosed).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05899608"
+  },
+  {
+   "trial": "HARMONi-7 (NCT06767514)",
+   "comparison": "Ivonescimab monotherapy vs pembrolizumab monotherapy, first-line PD-L1 high NSCLC, 780 patients",
+   "status": "Recruiting; dual primary OS and PFS",
+   "readout": "Primary completion April 2028 (estimated, registry updated 18 Nov 2026)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06767514"
+  },
+  {
+   "trial": "ROSETTA Lung-02 (NCT06712316)",
+   "comparison": "Pumitamig + chemotherapy vs pembrolizumab + carboplatin with pemetrexed or paclitaxel, first-line NSCLC, Phase 2/3, 1,580 patients",
+   "status": "Recruiting; Phase 3 primary endpoint is PFS by blinded independent review",
+   "readout": "Primary completion January 2029 (estimated); registry updated 2 Nov 2026",
+   "result": "Not yet reported for the randomized comparison; Phase 2 dose-selection data show ORR 62.5% (n=40 evaluable).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06712316"
+  },
+  {
+   "trial": "ROSETTA Lung-202 (NCT07361510)",
+   "comparison": "Pumitamig monotherapy vs pembrolizumab, first-line locally advanced or metastatic NSCLC with PD-L1 50% or higher, 750 patients",
+   "status": "Recruiting since 12 Mar 2026; randomized, double-blind Phase 3; dual primary PFS by blinded independent review and OS",
+   "readout": "Primary completion 14 Oct 2031 (estimated); registry updated 23 Nov 2026",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07361510"
+  },
+  {
+   "trial": "Symbiotic-Lung-01 (NCT07222566)",
+   "comparison": "PF-08634404 + chemotherapy vs pembrolizumab + chemotherapy, first-line squamous (part 1) and non-squamous (part 2) NSCLC, 1,410 patients",
+   "status": "Recruiting; dual primary OS and PFS by blinded independent review",
+   "readout": "Primary completion 27 Feb 2029 (estimated); registry updated 20 Nov 2026",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07222566"
+  },
+  {
+   "trial": "RC148 squamous Phase 3 (NCT07416474)",
+   "comparison": "RC148 (RemeGen PD-1/VEGF bispecific, mechanism per class context, not confirmed in the record) + carboplatin/paclitaxel vs tislelizumab + carboplatin/paclitaxel, first-line squamous NSCLC, China only, 574 patients",
+   "status": "Recruiting since 3 Apr 2026; randomized, double-blind Phase 3; primary endpoint PFS",
+   "readout": "Primary completion 31 Dec 2027 (estimated); registry updated 14 Jul 2026",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07416474"
+  },
+  {
+   "trial": "RC148 non-squamous Phase 3 (NCT07829549)",
+   "comparison": "RC148 + pemetrexed/carboplatin vs tislelizumab + pemetrexed/carboplatin, first-line non-squamous NSCLC without actionable alterations, 540 patients",
+   "status": "Recruiting since 10 Oct 2026; randomized, quadruple-masked Phase 3; primary endpoint PFS by blinded independent review",
+   "readout": "Primary completion April 2031 (estimated); registry updated 12 Nov 2026",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07829549"
+  },
+  {
+   "trial": "SCTB14 Phase 3 (NCT07362459)",
+   "comparison": "SCTB14 (Sinocelltech; mechanism not confirmed in the record) vs pembrolizumab 200 mg every 3 weeks, first-line driver-gene-negative NSCLC with PD-L1 TPS 10% or higher, China, 246 patients",
+   "status": "Recruiting; randomized, quadruple-masked Phase 3; primary endpoint PFS by blinded independent review",
+   "readout": "Primary completion July 2027 (estimated); registry updated 23 Jan 2026",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07362459"
+  },
+  {
+   "trial": "SSGJ-707 Phase 3 (NCT06980272)",
+   "comparison": "SSGJ-707 (PD-1/VEGF bispecific, Shenyang Sunshine) vs pembrolizumab, advanced NSCLC",
+   "status": "Terminated with 3 patients enrolled (reason not checked)",
+   "readout": "Registry primary completion 1 Feb 2026",
+   "result": "No efficacy result; the trial ended after 3 patients",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06980272"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "SMMT",
+   "assetId": "ivonescimab-1l-nsclc",
+   "drug": "ivonescimab (1L NSCLC)",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "HARMONi-2 (randomized, China, n=398) beat pembrolizumab alone on PFS, 11.1 vs 5.8 months, hazard ratio 0.51; HARMONi-6 (squamous, n=532) beat tislelizumab + chemotherapy on OS, hazard ratio 0.66, and PFS, 11.1 vs 6.9 months. These are the strongest randomized data of any PD-1/VEGF drug, but none is against pembrolizumab + chemotherapy and no network or matching-adjusted comparison exists.",
+   "against": "Pembrolizumab + platinum chemotherapy; the randomized data are against pembrolizumab alone (HARMONi-2) or tislelizumab + chemotherapy (HARMONi-6), never against pembrolizumab + chemotherapy, and all are China-only.",
+   "proofEvent": "HARMONi-3 squamous PFS primary analysis with early OS interim versus pembrolizumab + chemotherapy (an early squamous PFS look in May 2026 did not meet its bar), then OS interim and non-squamous PFS in H1 2027 and HARMONi-7 versus pembrolizumab in PD-L1 high disease (April 2028).",
+   "proofDate": "2026-12-31",
+   "proofDateLabel": "Q4 2026 (company guidance; update call 30 Nov 2026)",
+   "whatWouldDisprove": "A HARMONi-3 squamous PFS hazard ratio near 1 (for example above 0.85), any OS detriment, excess bleeding, or a benefit driven by Chinese patients as in the post-TKI HARMONi trial, where 93% of PFS events came from China."
+  },
+  {
+   "ticker": "SMMT",
+   "assetId": "ivonescimab-egfrm-nsclc-post-tki",
+   "drug": "ivonescimab (EGFR-mutant post-TKI)",
+   "status": "Not a candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "PFS hazard ratio 0.52 (median 6.8 vs 4.4 months) versus chemotherapy, and a later-cut OS hazard ratio of 0.76 (nominal p=0.0151), with simpler dosing than amivantamab and no antibody-drug conjugate toxicities.",
+   "against": "Amivantamab + carboplatin-pemetrexed (PFS hazard ratio 0.48 in MARIPOSA-2, approved September 2024) is the post-TKI benchmark, since pembrolizumab regimens are not used in this setting.",
+   "proofEvent": "Summit decision on resubmission or a new global trial after the 13 Nov 2026 FDA complete response letter, which cited a missing significant OS benefit and 93% of PFS events from China.",
+   "proofDate": "2027-06-30",
+   "proofDateLabel": "H1 2027 (estimated, no company plan announced)",
+   "whatWouldDisprove": "A new global trial with OS as primary endpoint that misses (OS hazard ratio above about 0.85), another FDA rejection, or positive TROPION-Lung15 and global sacituzumab tirumotecan results that set a higher bar."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "PF-08634404 (PD-1 x VEGF-A)",
+   "company": "Pfizer / 3SBio",
+   "why": "China Phase 2 PFS of 13.6 months squamous (unverified company data) exceeds ivonescimab's 11.1 months across trials, and Symbiotic-Lung-01 tests it against pembrolizumab + chemotherapy with OS and PFS as dual primaries, but completes only in February 2029."
+  },
+  {
+   "drug": "pumitamig (PD-L1 x VEGF-A)",
+   "company": "BioNTech / Bristol Myers Squibb",
+   "why": "ROSETTA Lung-02 (1,580 patients, January 2029) and ROSETTA Lung-202 (750 patients, PD-L1 50% or higher, October 2031) both randomize against pembrolizumab, but efficacy data are limited to a 44-patient Phase 2 (ORR 62.5%) with 18.6% treatment-related discontinuation."
+  },
+  {
+   "drug": "sacituzumab tirumotecan (TROP2 ADC)",
+   "company": "Merck / Kelun-Biotech",
+   "why": "After a TKI it is the one rival with a significant OS gain in a randomized trial (hazard ratio 0.60, China, n=376), and TroFuse-007 tests it on top of pembrolizumab first line in PD-L1 high disease (primary completion January 2028)."
+  },
+  {
+   "drug": "izalontamab brengitecan (EGFR x HER3 bispecific ADC)",
+   "company": "Bristol Myers Squibb / SystImmune",
+   "why": "China Phase 3 interim PFS 11.1 vs 5.7 months (hazard ratio 0.40) after a TKI is the strongest post-TKI PFS signal, but it is a company release summary with immature OS and no global data until 2028."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov HARMONi-3 (NCT05899608), fetched 26 Nov 2026",
+   "date": "2026-10-08",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05899608"
+  },
+  {
+   "name": "ClinicalTrials.gov HARMONi-7 (NCT06767514)",
+   "date": "2026-11-18",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06767514"
+  },
+  {
+   "name": "ClinicalTrials.gov HARMONi-2 (NCT05499390)",
+   "date": "2026-03-09",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05499390"
+  },
+  {
+   "name": "ClinicalTrials.gov ivonescimab lung Phase 3 studies including HARMONi-6 (NCT05840016) and HARMONi-A (NCT05184712)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=ivonescimab+OR+AK112&query.cond=lung+cancer&filter.advanced=AREA[Phase]PHASE3&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov ROSETTA Lung-02 (NCT06712316)",
+   "date": "2026-11-02",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06712316"
+  },
+  {
+   "name": "ClinicalTrials.gov ROSETTA Lung-202 (NCT07361510)",
+   "date": "2026-11-23",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07361510"
+  },
+  {
+   "name": "ClinicalTrials.gov Symbiotic-Lung-01 (NCT07222566)",
+   "date": "2026-11-20",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07222566"
+  },
+  {
+   "name": "ClinicalTrials.gov RC148 squamous Phase 3 (NCT07416474)",
+   "date": "2026-07-14",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07416474"
+  },
+  {
+   "name": "ClinicalTrials.gov RC148 non-squamous Phase 3 (NCT07829549)",
+   "date": "2026-11-12",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07829549"
+  },
+  {
+   "name": "ClinicalTrials.gov SCTB14 Phase 3 (NCT07362459)",
+   "date": "2026-01-23",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07362459"
+  },
+  {
+   "name": "ClinicalTrials.gov PD-1/VEGF bispecific lung studies (pumitamig, PF-08634404, SSGJ-707 NCT06980272, RC148, SCTB14, MK-2010)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%28PF-08634404+OR+SSGJ-707+OR+BNT327+OR+pumitamig+OR+MK-2010+OR+LM-299+OR+SCTB14+OR+RC148+OR+AP505%29+AND+lung&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov TroFuse-007 (NCT06170788)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=TroFuse-007+OR+MK-2870-007&pageSize=5"
+  },
+  {
+   "name": "ClinicalTrials.gov MK-2870 lung studies including MK-2870-023 (NCT06422143)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=MK-2870&query.cond=lung+cancer&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov MK-2010 / LM-299 studies including NCT07793942",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=LM-299+OR+MK-2010&pageSize=10"
+  },
+  {
+   "name": "HARMONi-2 ivonescimab vs pembrolizumab, Lancet 2025 (PubMed 40057343, abstract via E-utilities)",
+   "date": "2025-03-08",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40057343/"
+  },
+  {
+   "name": "HARMONi-2 plain-language summary, Future Oncology 2026 (PubMed 41457351)",
+   "date": "2025-12-28",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41457351/"
+  },
+  {
+   "name": "HARMONi-6 interim OS, Lancet 2026 (PubMed 42218899)",
+   "date": "2026-06-27",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42218899/"
+  },
+  {
+   "name": "BioSpace: Summit shares descend as PD-1/VEGF asset misses early survival mark (HARMONi-3 early squamous PFS interim)",
+   "date": "2026-05-04",
+   "url": "https://www.biospace.com/drug-development/summit-shares-descend-as-pd-1-vegf-asset-misses-early-survival-mark"
+  },
+  {
+   "name": "NMA after EGFR-TKI failure, Front Immunol 2026 (PubMed 42602055)",
+   "date": "2026-07-31",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42602055/"
+  },
+  {
+   "name": "Cost-effectiveness NMA, ivonescimab vs sintilimab and atezolizumab regimens after TKI, Front Public Health 2026 (PubMed 42564047)",
+   "date": "2026-07-23",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42564047/"
+  },
+  {
+   "name": "Bayesian NMA of ADCs in EGFR-TKI-resistant NSCLC, Ther Adv Med Oncol 2025 (PubMed 41415897)",
+   "date": "2025-12-16",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41415897/"
+  },
+  {
+   "name": "Bayesian NMA of regimens after EGFR-TKI progression, Ther Adv Med Oncol 2025 (PubMed 40396122)",
+   "date": "2025-05-22",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40396122/"
+  },
+  {
+   "name": "KEYTRUDA prescribing information (DailyMed, revised 10/2026)",
+   "date": "2026-10-16",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287"
+  },
+  {
+   "name": "RYBREVANT prescribing information (DailyMed, revised 11/2025)",
+   "date": "2025-11-11",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1466c070-9f97-4fa4-a955-6a6b59981fb8"
+  },
+  {
+   "name": "OptiTROP-Lung04 sacituzumab tirumotecan, NEJM (PubMed 41124220)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41124220/"
+  },
+  {
+   "name": "Class record nsclc-pd1-vegf (fact-checked, 25 Nov 2026)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06396065"
+  }
+ ],
+ "notes": "Skeptic review, 26 Nov 2026. No randomized trial has yet compared ivonescimab with pembrolizumab + chemotherapy; HARMONi-3 is the first. Ivonescimab 1L was downgraded from Leading candidate to Possible candidate because its randomized wins are China-only and against pembrolizumab alone or tislelizumab + chemotherapy, the only trial against the drug to beat gave no early win (BioSpace, 4 May 2026, early squamous PFS interim, no hazard ratio disclosed), it carries more grade 3+ toxicity (69% vs 59% in HARMONi-6), the FDA has said a significant OS benefit is needed, and the same drug's global post-TKI trial had 93% of PFS events from China. Registry ids are now confirmed: HARMONi-2 NCT05499390 and HARMONi-6 NCT05840016. The HARMONi-2 OS hazard ratio 0.73 is a company figure not seen in a primary paper, and the 95% CI of 0.57-0.95 in the earlier draft had no source and was removed; the HARMONi-6 PFS hazard ratio 0.60 and hemorrhage rates also remain unverified here. The class record's earlier statement that no ROSETTA Lung-202 record existed is superseded: NCT07361510 is registered (pumitamig vs pembrolizumab, PD-L1 50% or higher, 750 patients). Competing China trials of other PD-1/VEGF drugs use tislelizumab (RC148, NCT07416474 squamous with PFS completion Dec 2027, NCT07829549) or pembrolizumab (SCTB14, July 2027; SSGJ-707, terminated). Network meta-analyses: my PubMed searches for ivonescimab against pembrolizumab, and for first-line PD-1/VEGF network meta-analyses, returned no results; the one post-TKI network analysis checked (Front Immunol 2026) gives ivonescimab + chemotherapy PFS hazard ratio 0.49 and OS 0.76, sacituzumab tirumotecan PFS 0.49 and OS 0.60, all against chemotherapy, with no direct estimate against pembrolizumab or amivantamab. Not listed as head-to-head because both arms contain the same drug or the setting is outside this class: TroFuse-007 (NCT06170788) and MK-2870-023 (NCT06422143) are add-on designs on top of pembrolizumab; ROSETTA Lung-201 (NCT07361497, pumitamig vs durvalumab) and Summit's HARMONi-10 (vs durvalumab) are stage III after chemoradiation. HARMONi-A (NCT05184712) and HARMONi (NCT06396065) are against placebo + chemotherapy. Cross-trial caveats: China trials use tislelizumab or pembrolizumab monotherapy comparators with different control PFS (6.9 vs 5.8 vs 4.8 months), 93% of HARMONi-6 patients were male, and the post-TKI HARMONi trial showed Western benefit lagging Asian. The 30 Nov 2026 update call and Q4 guidance rest on the company record, and the April 2026 safety review in the class record versus the May 2026 early PFS interim reported by BioSpace are not fully reconciled (dates unverified). SCTB14's and RC148's mechanisms were not confirmed in the registry records. The post-TKI benchmark is amivantamab + chemotherapy; the pembrolizumab drug-to-beat choice applies to first line.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "ivonescimab (1L NSCLC)",
+   "was": "Leading candidate",
+   "now": "Possible candidate",
+   "reason": "Randomized wins are China-only and against pembrolizumab alone or tislelizumab + chemotherapy, never the drug to beat; the one trial against pembrolizumab + chemotherapy (HARMONi-3) had an early squamous PFS interim in May 2026 that did not meet the bar for an early filing (BioSpace, 4 May 2026); higher grade 3+ toxicity and an FDA OS requirement remain."
+  },
+  {
+   "drug": "ivonescimab (1L NSCLC)",
+   "was": "evidenceGrade: Head-to-head trial",
+   "now": "evidenceGrade: Cross-trial comparison",
+   "reason": "No randomized trial compares it with pembrolizumab + chemotherapy, and no network or matching-adjusted analysis exists (PubMed searches returned nothing); HARMONi-2 and HARMONi-6 used different comparators."
+  },
+  {
+   "drug": "ivonescimab (1L NSCLC) whatWouldDisprove",
+   "was": "Western OS hazard ratio was 0.98 at the primary cut",
+   "now": "Benefit driven by Chinese patients, with 93% of PFS events from China in HARMONi",
+   "reason": "The 0.98 Western figure was not in the class record, which gives 0.76 in Western patients at the June 2026 follow-up; replaced with the supported 93% figure."
+  },
+  {
+   "drug": "headToHead: HARMONi-2 and HARMONi-6",
+   "was": "Registry ids not confirmed",
+   "now": "NCT05499390 and NCT05840016",
+   "reason": "Confirmed on ClinicalTrials.gov; the HARMONi-2 record shows OS as a secondary endpoint and status active, not recruiting."
+  },
+  {
+   "drug": "headToHead: HARMONi-2 OS",
+   "was": "OS hazard ratio 0.73 (95% CI 0.57-0.95)",
+   "now": "OS hazard ratio 0.73, company figure, unverified",
+   "reason": "The confidence interval has no source in the class record or in the primary abstract, which reports no OS."
+  },
+  {
+   "drug": "headToHead: HARMONi-3",
+   "was": "Not yet reported; April 2026 review found no safety concern",
+   "now": "Not yet reported; early squamous PFS interim did not meet the early-filing bar, trial continued (no hazard ratio disclosed)",
+   "reason": "BioSpace, 4 May 2026, reports the monitoring committee recommended continuing and that the bar for an early filing was not met."
+  },
+  {
+   "drug": "headToHead: missing trials",
+   "was": "Not listed",
+   "now": "Added ROSETTA Lung-202 (NCT07361510, pumitamig vs pembrolizumab, 750 patients, Oct 2031), RC148 squamous (NCT07416474) and non-squamous (NCT07829549) vs tislelizumab + chemotherapy, SCTB14 (NCT07362459) vs pembrolizumab, SSGJ-707 (NCT06980272, terminated)",
+   "reason": "Found on ClinicalTrials.gov as randomized active-comparator Phase 3 first-line NSCLC trials; the earlier statement that no ROSETTA Lung-202 record existed is wrong."
+  },
+  {
+   "drug": "headToHead: TroFuse-007 and MK-2870-023",
+   "was": "Listed as head-to-head",
+   "now": "Removed from the table and explained in notes",
+   "reason": "Both are add-on designs (pembrolizumab + sacituzumab tirumotecan vs pembrolizumab), not a direct comparison of two competing drugs."
+  },
+  {
+   "drug": "drugToBeat why",
+   "was": "Comparator in every pending Phase 3 of the PD-1/VEGF bispecifics",
+   "now": "Comparator in the global first-line Phase 3s; China trials use tislelizumab",
+   "reason": "HARMONi-6 and both RemeGen RC148 Phase 3s use tislelizumab and ROSETTA Lung-201 uses durvalumab, so the claim was overstated."
+  },
+  {
+   "drug": "ivonescimab (1L NSCLC) evidence score",
+   "was": "3",
+   "now": "4",
+   "reason": "Rubric: 3 means a randomized Phase 2; ivonescimab has three large randomized Phase 3s (HARMONi-2, HARMONi-6, HARMONi), though China-led and not against the drug to beat."
+  },
+  {
+   "drug": "sacituzumab tirumotecan evidence score",
+   "was": "3",
+   "now": "4",
+   "reason": "It has one large randomized Phase 3 (OptiTROP-Lung04, n=376), which the rubric scores 4."
+  },
+  {
+   "drug": "PF-08634404 efficacy score",
+   "was": "4",
+   "now": "3",
+   "reason": "The 13.6-month PFS is an unverified company figure from a secondary source, so it cannot support an above-typical score."
+  },
+  {
+   "drug": "pumitamig otherContenders entry",
+   "was": "ROSETTA Lung-02 only",
+   "now": "ROSETTA Lung-02 and ROSETTA Lung-202",
+   "reason": "Adds the newly registered randomized comparison against pembrolizumab in PD-L1 50% or higher disease."
+  }
+ ]
+}

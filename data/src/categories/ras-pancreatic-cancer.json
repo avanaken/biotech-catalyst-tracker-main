@@ -1,0 +1,599 @@
+{
+ "id": "ras-pancreatic-cancer",
+ "name": "RAS-mutant pancreatic cancer",
+ "area": "Oncology",
+ "definition": "Metastatic pancreatic ductal adenocarcinoma, a cancer in which KRAS or another RAS gene is mutated in roughly nine in ten tumors (459 of 500 patients in the pivotal second-line trial had a RAS G12 mutation). The class covers first-line patients and previously treated patients who receive systemic therapy.",
+ "epidemiology": "The American Cancer Society projects about 67,530 new US pancreatic cancer cases and 52,740 deaths in 2026. About half of patients have metastatic disease at diagnosis (unverified; the American Cancer Society key-statistics page does not give the share). Worldwide there are roughly 500,000 new cases a year (unverified).",
+ "standardOfCare": "First line is chemotherapy chosen by fitness: NALIRIFOX (FDA approved Feb 2024), FOLFIRINOX, or gemcitabine plus nab-paclitaxel, with median survival of 8.5 to 11.1 months in the pivotal trials. After first-line failure, daraxonrasib (RASONQUE, FDA approved 26 Aug 2026) is listed by Revolution Medicines as a National Comprehensive Cancer Network Category 1 preferred subsequent therapy (not checked on the NCCN site), ahead of liposomal irinotecan with fluorouracil or FOLFOX. The US label also covers patients who are not candidates for multiagent chemotherapy.",
+ "standardOfCareShort": "Daraxonrasib 2L; NALIRIFOX, FOLFIRINOX, gem/nab-paclitaxel 1L",
+ "marketSize": "RASONQUE net sales were $197.6 million in Q3 2026, covering about five weeks after the 26 Aug launch and including channel stocking and patients moving off expanded access; the company says not to extrapolate it. The chemotherapy base is shrinking: Abraxane worldwide sales (all cancers) fell 58% to $368 million in 2025 from $875 million in 2024, and Ipsen reports Onivyde sales of EUR 207.4 million in 2025 (not re-verified this session).",
+ "unmetNeed": "Second-line survival is about twice that of chemotherapy with daraxonrasib, but first-line median survival is still 8.5 to 11.1 months and no RAS inhibitor has randomized first-line data yet. G12R and RAS wild-type tumors, and the skin, mouth and gut toxicity of RAS(ON) inhibitors, remain open problems.",
+ "drugs": [
+  {
+   "drug": "daraxonrasib (second line)",
+   "brand": "RASONQUE",
+   "company": "Revolution Medicines, Inc.",
+   "ticker": "RVMD",
+   "tracked": true,
+   "trackedTicker": "RVMD",
+   "mechanism": "Oral tri-complex inhibitor that binds cyclophilin A and active GTP-bound RAS, blocking signaling from G12, G13 and Q61 mutant and wild-type RAS.",
+   "modality": "Small molecule, multi-selective RAS(ON) inhibitor",
+   "status": "Approved",
+   "statusDetail": "FDA approved 26 Aug 2026 for metastatic disease after at least one prior systemic therapy or in patients not candidates for multiagent therapy; European Commission approved 16 Nov 2026 (previously treated patients), with country-by-country reimbursement to follow.",
+   "dosing": "300 mg orally once daily until progression; dose reductions to 200 mg then 150 mg; skin prophylaxis recommended (per colleague draft, not re-checked in the label).",
+   "keyTrial": "RASolute 302 (NCT06625320): Phase 3, n=500 (248 versus 252), open-label, daraxonrasib versus investigator's choice of chemotherapy in metastatic pancreatic cancer after one prior line.",
+   "efficacy": "Median overall survival 13.2 versus 6.7 months (hazard ratio 0.40, 95% CI 0.30-0.53). Median progression-free survival 7.2 versus 3.6 months (hazard ratio 0.49, 95% CI 0.38-0.64); response rate 30% versus 11%.",
+   "safety": "Rash 87% (13% Grade 3-4), diarrhea 67% (7%), stomatitis 56% (12%); GI perforation 0.9% and interstitial lung disease 2.4% (one fatal each). Serious adverse reactions 30%, permanent discontinuation 2.9%, dose interruption 69%, dose reduction 37%; no boxed warning.",
+   "differentiation": "First approved RAS inhibitor in pancreatic cancer, with an overall survival hazard ratio of 0.40 against chemotherapy and a 2.9% discontinuation rate.",
+   "annualSalesUSDm": 197.6,
+   "salesYear": "Q3 2026 (about five weeks after launch, not annualised)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a65923-d072-4dac-8620-8eabbf8c3641"
+  },
+  {
+   "drug": "daraxonrasib (first line, with GnP)",
+   "brand": "RASONQUE",
+   "company": "Revolution Medicines, Inc.",
+   "ticker": "RVMD",
+   "tracked": true,
+   "trackedTicker": "RVMD",
+   "mechanism": "Oral tri-complex inhibitor of active GTP-bound mutant and wild-type RAS, given alone or with gemcitabine and nab-paclitaxel.",
+   "modality": "Small molecule, multi-selective RAS(ON) inhibitor",
+   "status": "Phase 3",
+   "statusDetail": "RASolute 303 started 9 Mar 2026; US enrollment is complete and global enrollment is guided to finish in H1 2027; ClinicalTrials.gov estimates primary completion in April 2028 (no readout date guided). FDA Breakthrough Therapy Designation for the combination with gemcitabine and nab-paclitaxel on 14 Sep 2026.",
+   "dosing": "Oral once daily (200 mg with chemotherapy in the Phase 1/2 cohort; 300 mg alone in the earlier monotherapy cohort), with gemcitabine and nab-paclitaxel infusions. Phase 3 dose not stated in the registry.",
+   "keyTrial": "RASolute 303 (NCT07491445): Phase 3, n=900 (estimated), open-label, daraxonrasib alone or with gemcitabine and nab-paclitaxel versus gemcitabine and nab-paclitaxel; primary endpoints progression-free survival (blinded review) and overall survival, combination versus chemotherapy.",
+   "efficacy": "Phase 1/2 combination (n=61, cutoff 28 Sep 2026, 18.3 months median follow-up): confirmed response rate 60.7% (95% CI 47.3-72.9), median progression-free survival 12.8 months, 12-month survival 76.6%. Earlier monotherapy cohort (about 40 patients, Dec 2025 cutoff): response rate 47%, 6-month progression-free survival 71% (unverified this session).",
+   "safety": "The November 2026 update gave no new Grade 3 or higher table. Earlier combination cut (n=40, Dec 2025, unverified this session): Grade 3 or higher anemia 33%, neutrophil decrease 20%, fatigue 18%; 5% stopped daraxonrasib and 15% stopped chemotherapy. Monotherapy Grade 3 or higher treatment-related events 38% (unverified this session).",
+   "differentiation": "The only RAS inhibitor with a randomized first-line trial that has finished US enrollment, and the first to test a chemotherapy-free arm.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed in first line (sales counted in second-line entry)",
+   "sourceUrl": "https://www.stocktitan.net/news/RVMD/revolution-medicines-presents-updated-phase-1-2-data-for-rasonque-e3r3gax7hr6x.html"
+  },
+  {
+   "drug": "zoldonrasib",
+   "brand": "",
+   "company": "Revolution Medicines, Inc.",
+   "ticker": "RVMD",
+   "tracked": true,
+   "trackedTicker": "RVMD",
+   "mechanism": "Oral covalent tri-complex inhibitor selective for the active GTP-bound RAS G12D mutant.",
+   "modality": "Small molecule, RAS(ON) G12D-selective inhibitor",
+   "status": "Phase 3",
+   "statusDetail": "RASolute 305 (with chemotherapy) started 22 May 2026, primary completion estimated 30 Dec 2028; RASolute 309 (with daraxonrasib) first patients dosed 5 Oct 2026, primary completion estimated March 2029.",
+   "dosing": "Oral tablets; dose and schedule not stated in the registry or in sources opened this session.",
+   "keyTrial": "RASolute 305 (NCT07621718): Phase 3, n=670, double-blind, zoldonrasib plus modified FOLFIRINOX or gemcitabine and nab-paclitaxel versus placebo plus the same chemotherapy, first-line G12D; primary endpoints progression-free survival and overall survival. RASolute 309 (NCT07805954): n=400, open-label, zoldonrasib plus daraxonrasib versus gemcitabine and nab-paclitaxel.",
+   "efficacy": "Phase 1/2 first line (cutoff 8 Feb 2026, company record, not re-fetched): response rate 82% with modified FOLFIRINOX (41 treated) and 61% with gemcitabine and nab-paclitaxel (40 treated). With daraxonrasib in previously treated patients (n=60): response rate 50% in second line and 47% in later lines; median progression-free survival 9.6 and 7.6 months.",
+   "safety": "With chemotherapy, Grade 3 or higher treatment-related events 61% to 80%, mostly neutropenia and anemia; no Grade 5 (company record). The daraxonrasib doublet had Grade 3 or higher events in 35% (rash 12%, anemia 10%); 2% stopped zoldonrasib and 5% stopped daraxonrasib.",
+   "differentiation": "G12D-selective agent from the same company that can be given with chemotherapy or as a doublet with daraxonrasib; Tango reports a 54% response rate for vopimetostat plus zoldonrasib in 35 patients.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07621718"
+  },
+  {
+   "drug": "NALIRIFOX (irinotecan liposome)",
+   "brand": "ONIVYDE",
+   "company": "Ipsen",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Liposomal topoisomerase I inhibitor given with oxaliplatin, fluorouracil and leucovorin.",
+   "modality": "Liposomal chemotherapy combination",
+   "status": "Approved",
+   "statusDetail": "FDA approved first-line NALIRIFOX in Feb 2024; approved after gemcitabine-based therapy since 2015.",
+   "dosing": "50 mg/m2 intravenously every 2 weeks with oxaliplatin, fluorouracil and leucovorin (70 mg/m2 with fluorouracil and leucovorin in second line).",
+   "keyTrial": "NAPOLI 3 (NCT04083235): Phase 3, n=770, first-line metastatic pancreatic cancer, NALIRIFOX versus gemcitabine plus nab-paclitaxel.",
+   "efficacy": "Median overall survival 11.1 versus 9.2 months (hazard ratio 0.84, 95% CI 0.71-0.99 per label; 0.83 in the Lancet paper). Median progression-free survival 7.4 versus 5.6 months (hazard ratio 0.70); response rate 41.8% versus 36.2%, not statistically significant.",
+   "safety": "Grade 3-4 diarrhea 22% versus 5%; Grade 3-4 neutropenia 26%; permanent discontinuation for adverse reactions 17% and dose reduction 52% (no comparator rates in the label). Boxed warning for severe neutropenia and severe diarrhea.",
+   "differentiation": "Latest first-line chemotherapy to beat gemcitabine plus nab-paclitaxel on survival, with a modest 1.9-month gain.",
+   "annualSalesUSDm": 234,
+   "salesYear": "FY2025 (EUR 207.4m per colleague, converted at about 1.13; not re-verified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8b58efa-1820-48a4-b70d-62918fc4abfc"
+  },
+  {
+   "drug": "FOLFIRINOX",
+   "brand": "",
+   "company": "Generic regimen",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Combination of fluorouracil, leucovorin, irinotecan and oxaliplatin.",
+   "modality": "Chemotherapy combination",
+   "status": "Approved",
+   "statusDetail": "NCCN-listed standard since 2011 (generic drugs, no single FDA label); used for fit patients.",
+   "dosing": "Intravenous every 2 weeks (modified versions often omit the fluorouracil bolus).",
+   "keyTrial": "PRODIGE 4/ACCORD 11 (NCT00112658): Phase 3, n=342, first-line metastatic pancreatic cancer in fit patients, FOLFIRINOX versus gemcitabine.",
+   "efficacy": "Median overall survival 11.1 versus 6.8 months (hazard ratio 0.57, 95% CI 0.45-0.73). Median progression-free survival 6.4 versus 3.3 months; response rate 31.6% versus 9.4%.",
+   "safety": "Febrile neutropenia 5.4%; more neutropenia, diarrhea and neuropathy than gemcitabine; Grade 3-4 neutropenia about 46% (unverified, not in the abstract).",
+   "differentiation": "The reference regimen for fit patients and the chemotherapy backbone for several first-line RAS combinations.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Generic, no branded sales",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/21561347/"
+  },
+  {
+   "drug": "gemcitabine + nab-paclitaxel",
+   "brand": "ABRAXANE",
+   "company": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Nucleoside analog plus albumin-bound taxane.",
+   "modality": "Chemotherapy combination",
+   "status": "Approved",
+   "statusDetail": "FDA approved for pancreatic cancer in 2013; generic nab-paclitaxel is on the market.",
+   "dosing": "Nab-paclitaxel 125 mg/m2 intravenously on days 1, 8 and 15 of a 28-day cycle, followed by gemcitabine.",
+   "keyTrial": "MPACT: Phase 3, n=861, first-line metastatic pancreatic cancer, nab-paclitaxel plus gemcitabine versus gemcitabine.",
+   "efficacy": "Median overall survival 8.5 versus 6.7 months (hazard ratio 0.72, 95% CI 0.62-0.83). Median progression-free survival 5.5 versus 3.7 months; response rate 23% versus 7%.",
+   "safety": "Grade 3 or higher neutropenia 38%, peripheral neuropathy 17%, fatigue 18%, thrombocytopenia 13%, diarrhea 6% (label, n=421). Permanent discontinuation for neuropathy 8%, fatigue 4% and thrombocytopenia 2%; overall discontinuation rate not given in the label. Boxed warning for severe myelosuppression.",
+   "differentiation": "Most widely used first-line regimen and the control arm in RASolute 303, MAPKeeper 301 and several G12D trials.",
+   "annualSalesUSDm": 368,
+   "salesYear": "FY2025 (Abraxane, all indications, worldwide)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24d10449-2936-4cd3-b7db-a7683db721e4"
+  },
+  {
+   "drug": "ERAS-0015",
+   "brand": "",
+   "company": "Erasca, Inc.",
+   "ticker": "ERAS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral pan-RAS molecular glue that forms a complex with cyclophilin A to inhibit RAS, with the highest activity against G12D and G12V.",
+   "modality": "Small molecule, pan-RAS molecular glue",
+   "status": "Phase 1",
+   "statusDetail": "First-line Phase 3 start guided for H1 2027; FDA Fast Track designation in metastatic pancreatic cancer; clinical collaboration with Bristol Myers Squibb (navlimetostat) announced 17 Nov 2026; Phase 1/2 with Tango's vopimetostat started 4 Nov 2026.",
+   "dosing": "Oral, once daily (32 mg in the pancreatic cohort).",
+   "keyTrial": "Phase 1 monotherapy (n=122 all tumors, 16-32 mg; pancreatic cohort at 32 mg n=25, second line or later, 84% third line or later, 44% G12R; cutoff 1 Sep 2026); no comparator.",
+   "efficacy": "Confirmed response rate 44% in 25 pancreatic patients and 69% in the G12D or G12V subgroup (n=13; G12D 63% of 8, G12V 80% of 5). Progression-free survival and disease control rate not reported, and the release's footnote on the 13-patient subgroup does not reconcile with 69%.",
+   "safety": "At 32 mg across tumor types (n=54): no treatment discontinuations, dose reductions 16.7%, dose interruptions 13.0%. One fatal pneumonitis at 24 mg in a heavily pretreated pancreatic patient; Grade 3 or higher event rates not reported.",
+   "differentiation": "Oral pan-RAS agent with a high early response rate in a mostly late-line cohort and a fatal pneumonitis signal that needs watching.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/ERAS/erasca-reports-broad-and-robust-phase-1-clinical-efficacy-and-4vn742fctgdk.html"
+  },
+  {
+   "drug": "VS-7375 (GFH375)",
+   "brand": "",
+   "company": "Verastem, Inc. (licensed from GenFleet Therapeutics)",
+   "ticker": "VSTM",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral KRAS G12D(ON/OFF) inhibitor.",
+   "modality": "Small molecule, G12D-selective inhibitor",
+   "status": "Phase 2",
+   "statusDetail": "US Phase 2 TARGET-D 201 (second line) first dosed 16 Jun 2026, enrollment to complete by end of 2026, initial data Q2 2027; first-line Phase 3 TARGET-D 301 to open by end of 2026 after FDA alignment on design; GenFleet runs a second-line Phase 3 (GFH375, n=320) in China.",
+   "dosing": "Oral, 900 mg once daily.",
+   "keyTrial": "Phase 1/2 (22 previously treated PDAC patients at 900 mg, median follow-up 6.4 months, cutoff 7 Oct 2026); no comparator.",
+   "efficacy": "Confirmed response rate 41% in second line or later (9/22, including two complete responses) and 50% in second line (4/8); 6-month progression-free survival 67%; disease control 86%.",
+   "safety": "Pooled across KRAS G12D tumors at 900 mg (n=48): Grade 3 treatment-related events 10%, discontinuation for adverse events 2%, relative dose intensity 97%.",
+   "differentiation": "G12D-selective oral drug with low discontinuation and a planned chemotherapy-free first-line arm (with an anti-EGFR antibody).",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/vs-7375-demonstrates-robust-anti-tumor-activity-across-advanced-kras-ddyz2obb9ht1.html"
+  },
+  {
+   "drug": "setidegrasib (ASP3082)",
+   "brand": "",
+   "company": "Astellas Pharma Inc.",
+   "ticker": "ALPMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Targeted protein degrader that breaks down KRAS G12D.",
+   "modality": "Protein degrader (intravenous)",
+   "status": "Phase 3",
+   "statusDetail": "First-line Phase 3 started 17 Feb 2026; primary completion estimated 31 Aug 2029.",
+   "dosing": "Once-weekly intravenous infusion; 600 mg in Phase 1, Phase 3 dose not stated in the registry.",
+   "keyTrial": "NCT07409272: Phase 3, n=614 (estimated), double-blind, setidegrasib plus mFOLFIRINOX or NALIRIFOX versus placebo plus the same chemotherapy, first-line G12D; primary endpoint overall survival.",
+   "efficacy": "Phase 1 (NEJM 2026): 21 pancreatic patients at 600 mg (second or third line, 67% third line), response rate 24% (95% CI 8-47), median progression-free survival 3.0 months, median overall survival 10.3 months.",
+   "safety": "At 600 mg across tumor types (n=76): Grade 3 or higher events 42%, infusion-related reactions 80%, nausea 30%; 2 patients stopped for adverse events.",
+   "differentiation": "Only G12D degrader in Phase 3, but weekly infusions and a 24% response rate in a small Phase 1 cohort trail the oral inhibitors.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41879829/"
+  },
+  {
+   "drug": "INCB161734",
+   "brand": "",
+   "company": "Incyte Corporation",
+   "ticker": "INCY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral KRAS G12D-selective inhibitor given with chemotherapy.",
+   "modality": "Small molecule, G12D-selective inhibitor",
+   "status": "Phase 3",
+   "statusDetail": "DAWN-303 started 9 Apr 2026; primary completion estimated 15 Sep 2028; Incyte guides topline data in 2028.",
+   "dosing": "Oral tablet once daily with chemotherapy (1,200 mg per colleague draft, not stated in the registry; unverified).",
+   "keyTrial": "DAWN-303 (NCT07522073): Phase 3, n=588 (estimated), double-blind, INCB161734 plus mFOLFIRINOX or gemcitabine and nab-paclitaxel versus placebo plus the same; first-line G12D; primary endpoints overall survival, progression-free survival and response rate.",
+   "efficacy": "Phase 1 first line (cutoff 6 Jul 2026): response rate 89% or 81% with mFOLFIRINOX (n=27) and 69% or 58% with gemcitabine and nab-paclitaxel (n=26), where the release gives two figures labeled confirmed plus pending without saying which is confirmed alone; 6-month progression-free survival 90% and 80%; disease control 100% and 96%.",
+   "safety": "Diarrhea 65-68%, nausea 64-65%, neutrophil decrease 57-65% (mostly Grade 1-2 gastrointestinal events); one patient stopped INCB161734 for treatment-related events across 53 patients.",
+   "differentiation": "Western first-line G12D Phase 3 with the earliest guided topline (2028), placebo-controlled with 588 patients.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/INCY/incyte-highlights-new-data-advancing-its-gastrointestinal-cancer-llxl05dkypzt.html"
+  },
+  {
+   "drug": "atebimetinib",
+   "brand": "",
+   "company": "Immuneering Corporation",
+   "ticker": "IMRX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral MEK inhibitor given with modified gemcitabine and nab-paclitaxel, acting downstream of RAS in all RAS-mutant tumors.",
+   "modality": "Small molecule MEK inhibitor",
+   "status": "Phase 3",
+   "statusDetail": "MAPKeeper 301 started 5 Jun 2026; primary completion June 2028 (estimated); topline guided for mid-2028 and could come sooner; enrollment ahead of schedule, expanding from 510 to about 570 patients.",
+   "dosing": "Oral tablet once daily with modified gemcitabine and nab-paclitaxel given every 2 weeks; dose not stated in the registry.",
+   "keyTrial": "MAPKeeper 301 (NCT07562152): Phase 3, n=570 (estimated), open-label, atebimetinib plus modified gemcitabine and nab-paclitaxel versus gemcitabine and nab-paclitaxel, first line; primary endpoint overall survival.",
+   "efficacy": "Phase 2 first-line single-arm (n=55 per colleague, unverified; presented at ASCO June 2026): median overall survival 17.3 months with the combination, as restated in company releases in Nov 2026. Progression-free survival and response rate not retrieved.",
+   "safety": "Detailed safety rates not retrieved (unverified).",
+   "differentiation": "Not RAS-selective, so it covers wild-type RAS and G12R tumors, but the survival figure rests on a single-arm study.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07562152"
+  },
+  {
+   "drug": "vopimetostat + daraxonrasib",
+   "brand": "",
+   "company": "Tango Therapeutics, Inc.",
+   "ticker": "TNGX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral PRMT5 inhibitor that acts selectively in MTAP-deleted tumors, combined with daraxonrasib.",
+   "modality": "Small molecule combination",
+   "status": "Phase 2",
+   "statusDetail": "Phase 1/2 ongoing; first-line registrational Phase 3 (1:1 versus chemotherapy) guided to start in H1 2027; Tango also plans to discuss second-line approval with regulators.",
+   "dosing": "Vopimetostat 200 mg (dose level 1) and daraxonrasib 100 mg, both orally once daily.",
+   "keyTrial": "Phase 1/2 in MTAP-deleted, RAS-mutant pancreatic cancer (22 efficacy-evaluable, 13 of them third line, cutoff 20 Aug 2026); no comparator.",
+   "efficacy": "Response rate 82% (18/22), of which 11 were confirmed partial responses (50%) and 7 were unconfirmed at cutoff; disease control 100%; median progression-free survival not reached, 9-month rate 88% (median follow-up 7.1 months).",
+   "safety": "At dose level 1 (n=25): Grade 3 treatment-related events 40%, no discontinuations, dose reductions 20%; stomatitis 48%, rash 44%, diarrhea 28%, all Grade 1-2. The 250 mg dose level had 3 dose-limiting toxicities in 2 of 4 patients.",
+   "differentiation": "Restricted to MTAP-deleted tumors and needs daraxonrasib as a partner drug, but shows the highest reported response rate in the class, including unconfirmed responses.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/TNGX/tango-presents-promising-results-from-phase-1-2-study-of-d0ct6ajxa3vi.html"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Overall survival hazard ratio versus control in the pivotal randomized Phase 3 trial",
+   "unit": "ratio",
+   "higherIsBetter": false,
+   "caveat": "Each trial had a different control and line of therapy: daraxonrasib versus chemotherapy after one prior line, NALIRIFOX versus gemcitabine plus nab-paclitaxel, FOLFIRINOX and nab-paclitaxel versus gemcitabine alone. A lower ratio against a weaker control is not evidence of a stronger drug, and no head-to-head data exist.",
+   "values": [
+    {
+     "drug": "daraxonrasib (second line)",
+     "value": 0.4,
+     "note": "RASolute 302, second line, n=500, versus investigator's choice chemotherapy"
+    },
+    {
+     "drug": "FOLFIRINOX",
+     "value": 0.57,
+     "note": "PRODIGE 4/ACCORD 11, first line, n=342, versus gemcitabine"
+    },
+    {
+     "drug": "gemcitabine + nab-paclitaxel",
+     "value": 0.72,
+     "note": "MPACT, first line, n=861, versus gemcitabine"
+    },
+    {
+     "drug": "NALIRIFOX (irinotecan liposome)",
+     "value": 0.84,
+     "note": "NAPOLI 3, first line, n=770, versus gemcitabine plus nab-paclitaxel (label; 0.83 in the Lancet paper)"
+    }
+   ]
+  },
+  {
+   "name": "Grade 3 or higher diarrhea in the pivotal trial",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Different lines of therapy and grading windows (Grade 3-4 for daraxonrasib and NALIRIFOX, Grade 3 or higher for nab-paclitaxel). Diarrhea is the signature toxicity of irinotecan but omits rash, neuropathy and neutropenia, which dominate for other drugs.",
+   "values": [
+    {
+     "drug": "daraxonrasib (second line)",
+     "value": 7,
+     "note": "Label, RASolute 302, n=241 treated, Grade 3-4"
+    },
+    {
+     "drug": "NALIRIFOX (irinotecan liposome)",
+     "value": 22,
+     "note": "Label, NAPOLI 3, n=370 treated, Grade 3-4"
+    },
+    {
+     "drug": "gemcitabine + nab-paclitaxel",
+     "value": 6,
+     "note": "Abraxane label, MPACT, n=421 treated, Grade 3 or higher"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "RVMD",
+   "assetId": "daraxonrasib-2l-pancreatic",
+   "drug": "daraxonrasib (RASONQUE), second line",
+   "verdict": "Best-in-class potential",
+   "summary": "RASONQUE is the only approved RAS inhibitor in pancreatic cancer and nearly doubled median survival against chemotherapy (13.2 versus 6.7 months, hazard ratio 0.40) in a randomized Phase 3. The nearest competitors are Phase 1/2 or first-line-only, so no targeted rival has controlled data yet.",
+   "efficacyVs": "Exploratory hazard ratios were 0.32 against liposomal irinotecan (95% CI 0.18-0.58) and 0.45 against gemcitabine plus nab-paclitaxel; benefit is weaker in G12R (0.61, interval 0.29-1.30 crosses 1). ERAS-0015 (44%) and VS-7375 (41%) report higher response rates than its 30%, but in small, mostly third-line cohorts without controls.",
+   "safetyVs": "Rash 87%, stomatitis 56% and diarrhea 67% are frequent, with one fatal GI perforation and one fatal interstitial lung disease case, but permanent discontinuation is 2.9% against 17% for NALIRIFOX (cross-trial, different lines). Grade 3 or higher treatment-related events were 43.6% versus 57.5% with chemotherapy (company figure, not confirmed in the label or ESMO release).",
+   "convenienceVs": "Oral 300 mg tablet once daily, but with skin prophylaxis and 69% dose interruptions, versus intravenous chemotherapy every 1 to 2 weeks.",
+   "timingAndCommercial": "First to market (US 26 Aug 2026, EU 16 Nov 2026) with $197.6 million in Q3 2026 sales, over 5,000 US patients treated and claims paid by plans covering over 90% of US pancreatic cancer lives. Q3 included channel stocking and expanded-access transition, so the first full quarter (guided for late Feb 2027) is the cleaner read.",
+   "whatWouldChangeView": "A first-line randomized failure in RASolute 303, rival pan-RAS or G12D agents showing higher response with less skin toxicity in controlled data, or real-world discontinuation well above the 2.9% trial rate."
+  },
+  {
+   "ticker": "RVMD",
+   "assetId": "daraxonrasib-1l-pancreatic",
+   "drug": "daraxonrasib (RASONQUE), first line",
+   "verdict": "Too early to call",
+   "summary": "No randomized first-line data exist. The Phase 1/2 combination (60.7% confirmed response rate and 12.8 months median progression-free survival in 61 patients) looks promising against the 5.5 to 7.4 months seen with chemotherapy standards, but cross-trial comparisons are weak.",
+   "efficacyVs": "The combination's 12.8 months median progression-free survival compares with 7.4 months for NALIRIFOX and 5.5 months for gemcitabine plus nab-paclitaxel in randomized trials; atebimetinib reports 17.3 months median overall survival in a single arm and Tango reports an 82% response rate (half confirmed) in a small MTAP-deleted cohort.",
+   "safetyVs": "The earlier cut showed Grade 3 or higher anemia of 33% and neutrophil decrease of 20%, with 15% stopping chemotherapy (unverified this session); the chemotherapy-free arm had 38% Grade 3 or higher events. The November update gave no new safety table.",
+   "convenienceVs": "The monotherapy arm could remove chemotherapy infusions entirely; Verastem plans a chemotherapy-free arm with an anti-EGFR antibody in its own first-line trial.",
+   "timingAndCommercial": "Global enrollment completes in H1 2027 and the registry shows primary completion in April 2028, so a filing is unlikely before the second half of 2028. The FDA granted Breakthrough Therapy Designation on 14 Sep 2026, and competing first-line Phase 3 trials (INCB161734 and atebimetinib read out in 2028; ERAS-0015, VS-7375 and vopimetostat start in 2026 to 2027) are close behind.",
+   "whatWouldChangeView": "A statistically significant overall survival gain for the combination arm in RASolute 303 would make this best-in-class; a miss, or a result diluted by control-arm crossover, would move it to comparable."
+  },
+  {
+   "ticker": "RVMD",
+   "assetId": "zoldonrasib-g12d-pancreatic",
+   "drug": "zoldonrasib",
+   "verdict": "Too early to call",
+   "summary": "Zoldonrasib has high Phase 1/2 first-line response rates (82% with modified FOLFIRINOX, 61% with gemcitabine and nab-paclitaxel) but no randomized or survival data. Two Phase 3 trials started in 2026 and cannot read out before late 2028.",
+   "efficacyVs": "Response rates are similar to INCB161734 (89% or 81% with mFOLFIRINOX, 69% or 58% with gemcitabine and nab-paclitaxel) and ERAS-0015 (63% in 8 G12D patients); all samples are small and unrandomized.",
+   "safetyVs": "Grade 3 or higher events of 61% to 80% with chemotherapy are driven by neutropenia and anemia, similar to the chemotherapy backbone; the daraxonrasib doublet had 35% Grade 3 or higher events and low discontinuation.",
+   "convenienceVs": "Oral tablet like INCB161734 and VS-7375 and unlike the weekly infusion of setidegrasib; dose and schedule were not confirmed this session.",
+   "timingAndCommercial": "Third Western G12D first-line Phase 3 to start, behind Astellas (Feb 2026) and Incyte (Apr 2026), with placebo-controlled RASolute 305 completing around 30 Dec 2028 versus Sep 2028 for Incyte. It competes for the same G12D patients as daraxonrasib but can be combined with it inside one company in RASolute 309.",
+   "whatWouldChangeView": "Randomized progression-free and survival data in RASolute 305 or 309, and evidence that the doublet beats daraxonrasib plus chemotherapy, would change the call."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "company": "Verastem, Inc.",
+   "drug": "VS-7375 (GFH375)",
+   "event": "Planned opening of the first-line Phase 3 TARGET-D 301 (VS-7375 with anti-EGFR, VS-7375 with gemcitabine and nab-paclitaxel, versus chemotherapy; dual primary endpoints progression-free survival and response rate) and initial pancreatic data for the 600 mg plus cetuximab cohort.",
+   "whyItMatters": "Another oral G12D inhibitor enters first-line Phase 3 and tests a chemotherapy-free arm that competes with RASolute 303's monotherapy arm."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "company": "Verastem, Inc.",
+   "drug": "VS-7375 (GFH375)",
+   "event": "Initial first-line data for VS-7375 with gemcitabine and nab-paclitaxel.",
+   "whyItMatters": "First look at whether VS-7375 can match the 61% to 82% response rates reported for zoldonrasib and INCB161734 with chemotherapy."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "company": "Verastem, Inc.",
+   "drug": "VS-7375 (GFH375)",
+   "event": "Initial data from the Phase 2 TARGET-D 201 trial in second-line G12D pancreatic cancer (enrollment completes by end of 2026).",
+   "whyItMatters": "A larger second-line set than the 8-patient 50% response rate, directly comparable with RASONQUE's second-line profile."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "company": "Erasca, Inc.",
+   "drug": "ERAS-0015",
+   "event": "Start of the first-line pancreatic cancer Phase 3 (guided in the 20 Nov 2026 release).",
+   "whyItMatters": "Adds an oral pan-RAS challenger to daraxonrasib in first line; no readout date has been guided."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "company": "Tango Therapeutics, Inc.",
+   "drug": "vopimetostat + daraxonrasib",
+   "event": "Start of the first-line Phase 3 in MTAP-deleted pancreatic cancer (1:1 versus chemotherapy; primary endpoints response rate and progression-free survival), and regulator discussions on a second-line approval route.",
+   "whyItMatters": "Could create a combination that builds on RASONQUE in a biomarker subset, and an early second-line filing would compete with RASONQUE's own label."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "company": "Immuneering Corporation",
+   "drug": "atebimetinib",
+   "event": "Updated Phase 2 data with extended follow-up in first-line pancreatic cancer (17.3 months median overall survival at the June 2026 presentation); MAPKeeper 301 topline is guided for mid-2028, potentially sooner.",
+   "whyItMatters": "A mature single-arm survival number sets the bar that first-line RAS inhibitor Phase 3 trials are measured against."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "June 2027 (estimated)",
+   "company": "GenFleet Therapeutics",
+   "drug": "GFH375 (VS-7375)",
+   "event": "Registry-estimated primary completion of the China Phase 3 (n=320, second-line KRAS G12D versus chemotherapy).",
+   "whyItMatters": "First randomized data for a G12D oral inhibitor, though in China only, with a chemotherapy control comparable to RASolute 302."
+  }
+ ],
+ "sources": [
+  {
+   "name": "RASONQUE US prescribing information (DailyMed)",
+   "date": "2026.11.23",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a65923-d072-4dac-8620-8eabbf8c3641"
+  },
+  {
+   "name": "Revolution Medicines third-quarter 2026 results",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-reports-third-quarter-2026-financial-results-i7oe494slqyu.html"
+  },
+  {
+   "name": "Revolution Medicines RASolute 302 overall survival subgroups (ESMO 2026)",
+   "date": "2026.10.23",
+   "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-presents-overall-survival-data-for-rasonquetm-c9oplyfw94l9.html"
+  },
+  {
+   "name": "Revolution Medicines first-line Phase 1/2 update (ENA 2026)",
+   "date": "2026.11.19",
+   "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-presents-updated-phase-1-2-data-for-rasonque-e3r3gax7hr6x.html"
+  },
+  {
+   "name": "Revolution Medicines press release index (EC approval, Breakthrough designation, RASolute 309)",
+   "date": "2026.11.16",
+   "url": "https://www.stocktitan.net/news/RVMD/"
+  },
+  {
+   "name": "ONIVYDE US prescribing information (DailyMed)",
+   "date": "2025.03.05",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8b58efa-1820-48a4-b70d-62918fc4abfc"
+  },
+  {
+   "name": "ABRAXANE US prescribing information (DailyMed)",
+   "date": "2022.10.31",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24d10449-2936-4cd3-b7db-a7683db721e4"
+  },
+  {
+   "name": "Wainberg et al., NAPOLI 3, Lancet (PubMed)",
+   "date": "2023.09.12",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37708904/"
+  },
+  {
+   "name": "Conroy et al., FOLFIRINOX versus gemcitabine, NEJM (PubMed)",
+   "date": "2011.05.12",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21561347/"
+  },
+  {
+   "name": "Park et al., Setidegrasib in NSCLC and pancreatic cancer, NEJM (PubMed)",
+   "date": "2026.03.25",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41879829/"
+  },
+  {
+   "name": "Erasca ERAS-0015 Phase 1 data release",
+   "date": "2026.11.20",
+   "url": "https://www.stocktitan.net/news/ERAS/erasca-reports-broad-and-robust-phase-1-clinical-efficacy-and-4vn742fctgdk.html"
+  },
+  {
+   "name": "Erasca press release index",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/ERAS/"
+  },
+  {
+   "name": "Verastem VS-7375 anti-tumor activity release",
+   "date": "2026.10.14",
+   "url": "https://www.stocktitan.net/news/VSTM/vs-7375-demonstrates-robust-anti-tumor-activity-across-advanced-kras-ddyz2obb9ht1.html"
+  },
+  {
+   "name": "Tango vopimetostat plus daraxonrasib Phase 1/2 results",
+   "date": "2026.10.23",
+   "url": "https://www.stocktitan.net/news/TNGX/tango-presents-promising-results-from-phase-1-2-study-of-d0ct6ajxa3vi.html"
+  },
+  {
+   "name": "Incyte gastrointestinal cancer data at ESMO 2026 (INCB161734)",
+   "date": "2026.10.26",
+   "url": "https://www.stocktitan.net/news/INCY/incyte-highlights-new-data-advancing-its-gastrointestinal-cancer-llxl05dkypzt.html"
+  },
+  {
+   "name": "Immuneering press release index (atebimetinib, MAPKeeper 301)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/IMRX/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07621718 (RASolute 305, zoldonrasib)",
+   "date": "2026.11.06",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07621718"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07491445 (RASolute 303, daraxonrasib)",
+   "date": "2026.11.16",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07491445"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07409272 (setidegrasib Phase 3)",
+   "date": "2026.11.01",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07409272"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07522073 (DAWN-303, INCB161734)",
+   "date": "2026.11.01",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07522073"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07562152 (MAPKeeper 301, atebimetinib)",
+   "date": "2026.11.01",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07562152"
+  },
+  {
+   "name": "ClinicalTrials.gov pancreatic cancer KRAS Phase 3 listing",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=pancreatic+cancer+KRAS&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&filter.advanced=AREA[Phase]PHASE3&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07262567 (GFH375 Phase 3, China)",
+   "date": "2026.11.01",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07262567"
+  },
+  {
+   "name": "Bristol Myers Squibb fourth-quarter 2025 results (Abraxane sales)",
+   "date": "2026.02.05",
+   "url": "https://www.boardroomalpha.com/sec/bmy-8-k-2026-02-05-0000014272-26-000002/a2025q4ex991.htm"
+  },
+  {
+   "name": "Ipsen FY2025 results announcement (Onivyde sales; PDF unreadable in this session)",
+   "date": "2026.02.12",
+   "url": "https://www.ipsen.com/wp-content/uploads/2026/02/Ipsen-PR_FY-2025-Results-Announcement_12022026.pdf"
+  },
+  {
+   "name": "American Cancer Society pancreatic cancer key statistics",
+   "date": "2026.01.01",
+   "url": "https://www.cancer.org/cancer/types/pancreatic-cancer/about/key-statistics.html"
+  }
+ ],
+ "researchNotes": "Checked this session against primary pages: RASONQUE label (efficacy, safety, dosing, indication), Onivyde and Abraxane labels, NAPOLI 3 and ACCORD abstracts, setidegrasib NEJM abstract, company releases for Revolution, Erasca, Verastem, Tango and Incyte, ClinicalTrials.gov records, American Cancer Society 2026 estimates, and BMS Abraxane sales. Not re-verified: Ipsen Onivyde sales of EUR 207.4m (PDF unreadable here) and the 1.13 conversion; zoldonrasib Phase 1/2 figures, earlier daraxonrasib first-line monotherapy and combination safety cuts, and the 43.6% versus 57.5% Grade 3 or higher event rates (all from the 25 Nov company record); FOLFIRINOX Grade 3-4 neutropenia; atebimetinib n=55 and safety; INCB161734 dose; global incidence and metastatic share. The draft's 24% gemcitabine plus nab-paclitaxel discontinuation figure and the pooled ERAS-0015 and VS-7375 discontinuation values were removed because they were unverified or not comparable. NALIRIFOX hazard ratio is 0.84 in the label and 0.83 in the Lancet paper. Left out: Novocure Optune Pax (locally advanced disease), Hengrui HRS-4642 (China Phase 3, n=588, primary completion 2029-04), Jiangxi Kvvit DN022150 (China Phase 3 trials not yet recruiting), Eli Lilly LY3962673 (Phase 1 MOONRAY-01, no pancreatic data found), Amgen AMG 410 (no trial found), elironrasib (G12C, not a pancreatic program) and RASolute 304 (resected disease). The table is kept to 12 drugs, so no further companies were added. DAWN-303 (Sep 2028), MAPKeeper 301 (mid-2028) and setidegrasib (Aug 2029) readouts fall after the 31 May 2028 window.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "HRS-4642 (liposomal KRAS G12D inhibitor) + nab-paclitaxel/gemcitabine",
+    "company": "Jiangsu Hengrui Pharmaceuticals (sponsor; first author at Renji Hospital, Shanghai Jiao Tong University)",
+    "stage": "Phase 1b/2 (NCT06520488), first-line; 31 treated (30 treatment-naive); Nature Medicine, 9 Jul 2026",
+    "why": "Primary endpoint was confirmed objective response rate 63.3% (95% CI 43.9-80.1) in 30 treatment-naive patients, median follow-up 12.3 months; Grade 3 or higher TRAEs 90.3% overall. No OS hazard ratio and no Grade 3+ diarrhea figure is given, so neither class metric can be filled. The draft's attribution to Zhejiang University was not supported by the source."
+   },
+   {
+    "drug": "siG12D-LODER + gemcitabine/nab-paclitaxel",
+    "company": "Silexion Therapeutics",
+    "stage": "Phase 2 (NCT01676259), locally advanced disease; cohort 1 randomized, 37 enrolled, mITT 29 (18 vs 11); Clin Cancer Res 16 Mar 2026",
+    "why": "OS hazard ratio 1.47 (95% CI 0.643-3.365, p=0.361) is from a small Phase 2 mITT analysis, not a pivotal Phase 3 trial; the hazard ratio sits against medians of 22.7 vs 21.9 months, so direction is unclear. Locally advanced population; Grade 3+ diarrhea not reported (diarrhea is mentioned only in a Grade 5 case narrative)."
+   },
+   {
+    "drug": "vopimetostat + daraxonrasib (already in class table)",
+    "company": "Tango Therapeutics",
+    "stage": "Phase 1/2 (NCT06922591), second/third line, 22 efficacy-evaluable, cutoff 20 Aug 2026",
+    "why": "Release says diarrhea 28%, with stomatitis 48% and rash 44%, all Grade 1-2 at dose level 1 (n=25), so Grade 3+ diarrhea was apparently zero there; but it is a dose-escalation Phase 1/2 with a second dose level (n=4, 3 dose-limiting toxicities), not a pivotal trial, so it is not filed under the pivotal-trial diarrhea metric. No OS hazard ratio."
+   },
+   {
+    "drug": "INCB161734 (already in class table)",
+    "company": "Incyte",
+    "stage": "Phase 1, first-line PDAC, n=54 (mFOLFIRINOX 27, GnP 26), 1,200 mg once daily, cutoff 6 Jul 2026",
+    "why": "Diarrhea reported only as all-grade 65-68%, with GI TRAEs 'mostly Grade 1/2' and no Grade 3+ diarrhea number; no OS hazard ratio."
+   },
+   {
+    "drug": "ERAS-0015 (already in class table)",
+    "company": "Erasca",
+    "stage": "Phase 1 pancreatic cohort, cutoff 1 Sep 2026",
+    "why": "Release gives no diarrhea rates by grade and no survival hazard ratio; one fatal pneumonitis only."
+   },
+   {
+    "drug": "VS-7375 (GFH375) (already in class table)",
+    "company": "Verastem / GenFleet",
+    "stage": "Phase 1/2 TARGET-D 101, 900 mg once daily, safety cutoff 29 Sep 2026",
+    "why": "Only pooled Grade 3 TRAEs 10% and any Grade 3 GI TRAE 2% (n=48, mixed KRAS G12D tumors; one Grade 3 nausea case); not a Grade 3+ diarrhea figure and not from a pivotal trial. Confirmed response rate 41% (9/22, second line or later) is on a different endpoint from either class metric."
+   },
+   {
+    "drug": "atebimetinib (already in class table)",
+    "company": "Immuneering",
+    "stage": "Phase 2 first-line single-arm (ASCO June 2026), with Phase 3 MAPKeeper 301 ongoing",
+    "why": "Only a median OS of 17.3 months from single-arm data, restated in company news; no hazard ratio and no safety breakdown on the pages opened. The draft's n=55 was not confirmed from any page opened and has been removed."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "atebimetinib (patient count n=55 only)",
+    "why": "The n=55 for the Phase 2 first-line study could not be confirmed from any page opened (the Immuneering news index gives only the 17.3-month median OS); the figure was removed from the not-comparable entry."
+   },
+   {
+    "drug": "HRS-4642 (draft attribution to Zhejiang University investigators)",
+    "why": "Not supported by the source. The Nature Medicine paper (NCT06520488) is Hengrui-sponsored with a first author at Renji Hospital, Shanghai Jiao Tong University; the attribution was replaced."
+   }
+  ],
+  "notes": "Opened this session: the RASONQUE label, the RASolute 302 registry record, a ClinicalTrials.gov listing of 77 Phase 2 pancreatic KRAS/RAS studies, releases for VS-7375, vopimetostat, INCB161734, ERAS-0015, the Immuneering index, the siG12D-LODER paper and the HRS-4642 Nature Medicine abstract. No web search was used. Both class metrics (pivotal Phase 3 OS hazard ratio; Grade 3+ diarrhea in the pivotal trial) are defined on randomized Phase 3 trials, and no Phase 2 or Phase 1/2 program reports either, so no values are filed and no drugs added; the draft's conclusion stands. Corrections to the draft: the claim that no Phase 2 trial has posted results was wrong (a few older, non-RAS-inhibitor trials such as NCT03637491 and NCT03989115 have results) but none is comparable; HRS-4642 attribution and registry id fixed (primary source is Nature Medicine, NCT06520488, Hengrui-sponsored); siG12D-LODER mITT size added (29); the vopimetostat reason now reflects that diarrhea was all Grade 1-2 at dose level 1; the unverified atebimetinib n=55 was removed. Objective response rate is the only endpoint the Phase 1/2 releases share with the drug to beat, but the daraxonrasib 30% is not stated to be confirmed and is by independent review in a randomized trial, so it was not filed. Not checked: PubMed was not queried; unchecked leads (Jacobio JAB-23E73, Tyligand TSN1611, Arvinas ARV-806, Hengrui SHR-A2102) have no reported comparable number found."
+ }
+}

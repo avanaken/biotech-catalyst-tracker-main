@@ -1,0 +1,348 @@
+{
+ "ticker": "NGNE",
+ "name": "Neurogene Inc.",
+ "exchange": "Nasdaq",
+ "hq": "New York, New York",
+ "website": "https://www.neurogene.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found in the SEC filing list (latest: 10-Q and 8-K of 2026-11-09, four Schedule 13G/A filings of 2026-11-16) or the press-release list (newest item 2026-11-09), checked 2026-11-26. Schedule 13G holders: Prudential 11.2%, Jennison 11.1%, Redmile 9.9%, RTW 9.3%, Samsara 9.7% combined (9.0% for the main fund), Baker Bros 4.99%.",
+ "profile": "clinical_stage",
+ "oneLiner": "Neurogene is a clinical-stage company developing NGN-401, a one-time AAV9 gene therapy that delivers regulated full-length MECP2 into the brain to treat Rett syndrome.",
+ "whyOnList": "The Embolden registrational readout is guided for H2 2027: 25 girls are dosed against a success bar of 9 responders (36%), and 8 of 10 Phase 1/2 participants met the same composite at 12 months. The stock screens cheap on common shares only (market cap $521M against $359.7M cash, enterprise value about $161M); counting 7.46M pre-funded warrants, options and RSUs the diluted enterprise value is about $375M. The Embolden topline or Taysha's H1 2027 interim data could move the stock 30% or more.",
+ "therapeuticAreas": [
+  "Rett syndrome",
+  "Gene therapy",
+  "Rare neurology"
+ ],
+ "market": {
+  "price": 25.15,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 520.6,
+  "sharesBasicM": 20.700905,
+  "sharesDilutedM": 29.2,
+  "sharesNote": "Basic: 20,700,905 common shares on the 10-Q cover (as of 2026-11-05); 25.15 x 20.700905 = $520.6M. Diluted adds 7,459,225 pre-funded warrants (exercise price $0.000001 to $0.001, outstanding at 2026-09-30; any exercised before 2026-11-05 would already be in the basic count, effect not disclosed), about 0.5M net shares from 3,014,748 options (weighted average strike $22.94, 1,239,247 exercisable at $24.29; the treasury method at the average strike gives 0.27M, raised for strike dispersion), and 534,154 unvested RSUs (282,030) and probable-vesting PSUs (252,124). Cash includes the July 2026 offering (4,124,999 shares at $30.00 plus 666,666 pre-funded warrants, net $134.8M to $134.9M) and ATM sales of $61.9M net to date ($31.8M net in 9M 2026); all those shares are in the 10-Q counts. No financing since 2026-09-30 found in the filing list.",
+  "cashUSDm": 359.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No convertible notes, term loans or royalty financing. Stockanalysis shows $7.55M total debt, which is operating lease liabilities only ($3.01M current, $4.54M non-current), so it is excluded here.",
+  "quarterlyOpexUSDm": 32.4,
+  "runwayGuidance": "Cash, cash equivalents and short-term investments of $359.7 million expected to fund operations into the first quarter of 2029 (Q3 2026 release and 10-Q). The 10-Q also says the company will need substantial additional capital and may reduce operations if it cannot raise it; it reports no going-concern doubt.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 77.63,
+  "analystRatingSummary": "9 Strong Buy, 1 Buy, 0 Hold; mean target $77.63, median $64, range $46 to $166 per stockanalysis.com forecast page (updated 2026-11-17). Finviz shows 9 Buy, 1 Hold and a $76.78 mean."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. NGN-401 holds a Rare Pediatric Disease designation, so a priority review voucher is possible on approval, but the voucher program's current authority was not verified and no value is included. NGN-101 (CLN5 Batten disease) was deprioritized after the FDA denied RMAT designation in November 2024. The Houston manufacturing facility is an operating asset already inside the opex and development cost lines.",
+ "thesis": {
+  "bull": [
+   "Embolden clears its bar: 8 of 10 Phase 1/2 participants (80%) met the composite responder definition (CGI-I of 3 or less plus a gain of any one developmental milestone) at 12 months, and all 10 improved on CGI-I with at least one milestone by the June 2026 cutoff, against a success threshold of 9 of 25 (36%).",
+   "FDA aligned on the design and the November 2026 analysis-plan update through the START Pilot Program, and NGN-401 holds Breakthrough Therapy, RMAT, Fast Track, Orphan and Rare Pediatric Disease designations, which allow rolling BLA submission and make priority review likely.",
+   "The 1E15 vg dose has had no HLH in 35 participants across studies (cutoff 2026-11-08) and no treatment-related serious adverse events or dose-limiting toxicities in Embolden (cutoff 2026-06-16), which would answer the safety overhang from the fatal 2024 high-dose event.",
+   "$359.7M of cash funds operations into Q1 2029, past a BLA decision expected around late 2028, so approval does not depend on a new raise.",
+   "Rett has a proven paying market: Acadia's Daybue is guided to $505M to $520M of 2026 sales, and a one-time gene therapy could take a large share of prevalent patients."
+  ],
+  "bear": [
+   "Single-arm, open-label trial with a clinician-rated composite endpoint; FDA's cell and gene therapy division may question the response definition or durability even if 9 of 25 respond.",
+   "Taysha's TSHA-102 has a 17-patient pivotal trial, $422.8M cash, completed PPQ and interim 6-month data plus FDA pathway feedback guided for H1 2027, so it may file first and split a small patient pool.",
+   "Gene-therapy safety history: a patient dosed at 3E15 vg in November 2024 died of a severe hyperinflammatory reaction (HLH per other outlets) and the high-dose arm was dropped; any new HLH or liver event at 1E15 vg would hit the stock hard.",
+   "Fully diluted shares are 29.2M against 20.7M common, and a raise is likely before launch: a further $150M at the current price would add about 6M shares (about 20% of the diluted count)."
+  ],
+  "keyDebate": "Does a roughly 36% responder bar on an open-label, baseline-controlled composite endpoint earn a full approval, and does NGN-401 hold meaningful share once Taysha's intrathecal gene therapy is also on the market?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year-end 2026",
+   "certainty": "guided",
+   "event": "Completion of Process Performance Qualification (PPQ) manufacturing runs for NGN-401, the commercial-process validation needed for the BLA",
+   "assetId": "ngn-401-rett-syndrome",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Company confirms PPQ runs completed on schedule and meeting specifications, keeping the BLA timeline intact.",
+   "sourceUrl": "https://www.stocktitan.net/news/NGNE/neurogene-reports-third-quarter-2026-financial-results-and-yvapty2xibny.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Competitor read-through: Taysha expects FDA feedback on the CMC section of its TSHA-102 BLA plan (Type B meeting guided for Q4 2026, feedback Q1 2027)",
+   "assetId": "ngn-401-rett-syndrome",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "FDA accepts Taysha's PPQ-based CMC package without new studies; this shows the CMC bar NGN-401 must also meet and brings a rival filing closer.",
+   "sourceUrl": "https://www.stocktitan.net/news/TSHA/taysha-gene-therapies-reports-third-quarter-2026-financial-results-1cern3pvtyba.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Competitor read-through: Taysha guides topline from the 6-month interim analysis of its TSHA-102 pivotal trial and FDA feedback on its BLA pathway",
+   "assetId": "ngn-401-rett-syndrome",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Taysha shows a clean safety profile and a response rate clearly above natural history, which validates the Rett gene therapy endpoint and FDA path without showing a clearly better product.",
+   "sourceUrl": "https://www.stocktitan.net/news/TSHA/taysha-gene-therapies-reports-third-quarter-2026-financial-results-1cern3pvtyba.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "Topline results from the Embolden registrational trial of NGN-401 (12-month primary endpoint, 25 participants in the primary analysis)",
+   "assetId": "ngn-401-rett-syndrome",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 78,
+   "winLooksLike": "At least 9 of 25 responders (36%) on CGI-I of 3 or less plus a gain in any one developmental milestone; a response rate near the Phase 1/2 level (8 of 10 at 12 months) and no new HLH or treatment-related serious adverse events at 1E15 vg.",
+   "sourceUrl": "https://www.stocktitan.net/news/NGNE/neurogene-reports-third-quarter-2026-financial-results-and-yvapty2xibny.html"
+  },
+  {
+   "date": "2028-01-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028 (estimate)",
+   "certainty": "estimated",
+   "event": "BLA submission for NGN-401 (the company lists the BLA after PPQ and the Embolden topline but has given no date)",
+   "assetId": "ngn-401-rett-syndrome",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Complete BLA submitted within about one quarter of topline data, with a priority review request.",
+   "sourceUrl": "https://www.stocktitan.net/sec-filings/NGNE/8-k-neurogene-inc-reports-material-event-1654b53c326e.html"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q2 2028 (estimate)",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance of the NGN-401 BLA with priority review and a PDUFA date set (about 60 days after a complete submission; the PDUFA date itself would fall in H2 2028, outside this window)",
+   "assetId": "ngn-401-rett-syndrome",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "BLA accepted with priority review and no advisory committee planned.",
+   "sourceUrl": "https://www.stocktitan.net/sec-filings/NGNE/8-k-neurogene-inc-reports-material-event-1654b53c326e.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ngn-401-rett-syndrome",
+   "drug": "NGN-401",
+   "brand": "none",
+   "codes": "NGN-401; EXACT (Exogenous and Endogenous Auto-regulated Cassette Technology) platform",
+   "indication": "Rett syndrome (females aged 3 and older)",
+   "modality": "gene therapy",
+   "target": "MECP2 (methyl-CpG binding protein 2) gene replacement",
+   "mechanism": "One-time intracerebroventricular (ICV) dose of an AAV9 vector carrying full-length human MECP2 under the EXACT regulatory system, which limits expression to avoid MeCP2 overexpression toxicity.",
+   "stage": "Phase 3",
+   "stageDetail": "Embolden registrational trial dosed all 25 participants (announced 2026-06-08); topline expected H2 2027; PPQ manufacturing runs expected to finish by end of 2026; BLA planned after topline with no date given.",
+   "designations": "FDA Breakthrough Therapy (Feb 2026), RMAT, Fast Track, Orphan Drug, Rare Pediatric Disease, START Pilot Program; EMA ATMP, Orphan, PRIME; UK MHRA ILAP.",
+   "rights": "Wholly owned worldwide by Neurogene. Licensed from the University of Edinburgh (March 2022) for EXACT and optimized MECP2 cassettes: low single-digit royalties until the later of patent expiry or 10 years from first sale per country, up to $5.3M regulatory milestones ($0.3M paid; $2.0M due on first approval, $3.0M on second) and up to $25.0M sales milestones. Also owes low single-digit royalties to Virovek (applicability to NGN-401 not confirmed) and up to $2.5M regulatory milestones to Sigma-Aldrich.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Wholly owned gene therapy, guide range 35 to 50, set at 45 for a rare pediatric disease with a small specialty salesforce, less about 3 points for Edinburgh and Virovek low single-digit royalties (exact rates undisclosed): 45 - 3 = 42. Edinburgh sales milestones (up to $25M) not modelled.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Own build, unsourced inputs: about 7,000 US diagnosed females aged 3+ (not verified) x 85% eligible = about 6,000; about 45% treated across all Rett gene therapies within eight years and a 50% NGN-401 share gives about 1,300 patients, plus about 45 new patients a year from roughly 180 US births with Rett x 85% x 60% x 50% (incidence about 1 in 10,000 female births, not verified). At $2.5M net, 2029 to 2041 US sales total about $4.6B; adding about 30% ex-US gives about $6.6B. The model holds peak flat to loss of exclusivity, so the flat-equivalent peak is about $700M (actual peak year near $900M, then falling as the prevalent pool depletes). Consensus revenue could not be read (stockanalysis forecast is paywalled).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 5,
+   "loeYear": 2040.9,
+   "loeBasis": "12 years of biologic regulatory exclusivity from an assumed approval in about Q4 2028; patent expiry not checked.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 78,
+   "posApprovalPct": 58,
+   "posBaseRatePct": 55,
+   "posRationale": "Base rate for Phase 3 to approval is about 55%. Up: 8 of 10 Phase 1/2 participants (80%) met the composite at 12 months against a 36% bar, FDA agreed the design through START, and Breakthrough and RMAT designations. Down: single-arm open-label trial with clinician-rated endpoints, a broader age range than Phase 1/2, gene-therapy CMC and safety risk including the 2024 fatal high-dose event, and the bar moving from 8 of 24 to 9 of 25 in November 2026. I put a positive readout at 78% and approval given a positive readout at about 75%, which gives 58%.",
+   "keyTrial": "Embolden (NCT05898620), registrational Phase 3 portion of the NGN-401 study; single-arm, open-label, baseline-controlled; 25 dosed (original target 20), females aged 3+, 1E15 vg ICV; primary endpoint at 12 months with blinded central video raters; no comparator.",
+   "efficacy": "Phase 1/2 (n=10, cutoff 2026-06-16, 12 to 30 months follow-up): 8 of 10 (80%) met the composite responder definition at 12 months (CGI-I of 3 or less plus at least one milestone, per the 2026-11-09 8-K slides); all 10 improved on CGI-I and gained at least one milestone by the cutoff, 47 milestones in total (4.7 average); 7 of 10 gained 2 or more milestones across 2 or more domains; Rett Syndrome Gross Motor Scale and Hand Function Scale gains p<0.001 (scores not disclosed); median 2 months to first improvement. Embolden success threshold is 9 of 25 responders (36%), announced 2026-11-09 after all 25 dosed were placed in the primary analysis; the 2026-06-08 release gave 8 of 24 (33%).",
+   "safety": "1E15 vg was generally well tolerated in 35 participants as of 2026-11-08, with no HLH (hemophagocytic lymphohistiocytosis) at this dose. Treatment-related events were Grade 1 or 2 and mostly resolved; no treatment-related serious adverse events or dose-limiting toxicities in Embolden as of 2026-06-16. At 3E15 vg, the third patient, dosed in November 2024, developed a severe systemic hyperinflammatory reaction (reported as HLH by other outlets) and died; the high-dose arm was dropped, FDA allowed the study to continue at 1E15 vg, and HLH monitoring was added. Liver safety data are not reported in the releases read.",
+   "evidenceGaps": "No randomized control; durability beyond 30 months and in the 25 Embolden patients is unknown; no disclosed FDA position on whether a 36% responder rate supports full approval; the 8-K slides also show a stricter CGI-I of 2 or less plus 2 milestones definition whose role is unexplained; commercial-scale comparability not yet shown; no price or payer data.",
+   "nextCatalyst": "PPQ runs complete by year-end 2026 (guided); Embolden topline H2 2027 (guided).",
+   "competition": "Acadia's Daybue (trofinetide) is the only approved Rett drug, a chronic oral symptom treatment guided to $505M to $520M of 2026 sales (Q3 2026 $140M, up 39%), approved in Europe in August 2026. Taysha's TSHA-102 is an intrathecal AAV9 gene therapy with a 17-patient pivotal trial, $422.8M cash, completed PPQ, and 6-month interim data plus FDA pathway feedback guided for H1 2027. NGN-401 uses ICV delivery and a different regulatory cassette; no head-to-head data exist.",
+   "categoryName": "Rett syndrome",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Daybue/trofinetide (Acadia, approved), TSHA-102 (Taysha Gene Therapies, pivotal), intrathecal AAV-MECP2 (Guangzhou Women and Children's Medical Center, early Phase 1). No other late-stage Rett programs found on ClinicalTrials.gov.",
+   "risks": [
+    "Embolden misses 9 of 25 or FDA rejects a single-arm open-label dataset as approvable",
+    "New HLH or liver toxicity at 1E15 vg",
+    "TSHA-102 reaches approval first and takes share",
+    "Manufacturing or PPQ comparability delay"
+   ],
+   "sources": [
+    {
+     "name": "Neurogene Q3 2026 results press release",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/NGNE/neurogene-reports-third-quarter-2026-financial-results-and-yvapty2xibny.html"
+    },
+    {
+     "name": "Neurogene Form 8-K, Embolden statistical analysis plan update and investor slides",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/sec-filings/NGNE/8-k-neurogene-inc-reports-material-event-1654b53c326e.html"
+    },
+    {
+     "name": "Neurogene Form 10-Q, quarter ended 2026-09-30",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/sec-filings/NGNE/10-q-neurogene-inc-quarterly-earnings-report-309caeb1fc73.html"
+    },
+    {
+     "name": "Embolden dosing completion press release (original 33%, 8 of 24 threshold)",
+     "date": "2026.06.08",
+     "url": "https://www.stocktitan.net/news/NGNE/neurogene-announces-successful-completion-of-dosing-in-embolden-tm-jono1qlrtx79.html"
+    },
+    {
+     "name": "Phase 1/2 long-term data press release",
+     "date": "2026.06.29",
+     "url": "https://www.stocktitan.net/news/NGNE/neurogene-reports-positive-long-term-clinical-data-from-phase-1-2-z8qfjczkmmeu.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05898620",
+     "date": "2026.06.10",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05898620"
+    },
+    {
+     "name": "Taysha Q3 2026 results (TSHA-102 competitor timeline)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/TSHA/taysha-gene-therapies-reports-third-quarter-2026-financial-results-1cern3pvtyba.html"
+    },
+    {
+     "name": "Acadia Q3 2026 results (Daybue sales and guidance)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/ACAD/acadia-pharmaceuticals-reports-third-quarter-2026-financial-kd34jh7bompu.html"
+    },
+    {
+     "name": "BioPharma Dive, November 2024 serious adverse event report",
+     "date": "2024.11.12",
+     "url": "https://www.biopharmadive.com/news/neurogene-rett-syndrome-setback-gene-therapy/732636/"
+    },
+    {
+     "name": "BioSpace, patient death in Neurogene Rett trial and drop of high-dose arm",
+     "date": "2024.11.22",
+     "url": "https://www.biospace.com/drug-development/patient-death-in-rett-syndrome-trial-forces-neurogene-to-drop-high-dose-arm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Neurogene Form 10-Q for Q3 2026 (cover shares, pre-funded warrants, options, liquidity, licences)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/sec-filings/NGNE/10-q-neurogene-inc-quarterly-earnings-report-309caeb1fc73.html"
+  },
+  {
+   "name": "Neurogene Q3 2026 results press release",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/NGNE/neurogene-reports-third-quarter-2026-financial-results-and-yvapty2xibny.html"
+  },
+  {
+   "name": "Neurogene Form 8-K with investor slides (Phase 1/2 responder rate, BLA sequence)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/sec-filings/NGNE/8-k-neurogene-inc-reports-material-event-1654b53c326e.html"
+  },
+  {
+   "name": "Neurogene Q2 2026 results press release",
+   "date": "2026.08.11",
+   "url": "https://www.stocktitan.net/news/NGNE/neurogene-reports-second-quarter-2026-financial-results-and-xlbbfdns2sb9.html"
+  },
+  {
+   "name": "Neurogene 424B filings list (July 2026 offering and ATM)",
+   "date": "2026.07.01",
+   "url": "https://www.stocktitan.net/sec-filings/NGNE/424b.html"
+  },
+  {
+   "name": "Neurogene SEC filings list (13G holders, 10-Q, 8-K)",
+   "date": "2026.11.16",
+   "url": "https://www.stocktitan.net/sec-filings/NGNE/"
+  },
+  {
+   "name": "Neurogene press-release list",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/NGNE/"
+  },
+  {
+   "name": "Stockanalysis NGNE forecast page (analyst ratings and targets)",
+   "date": "2026.11.17",
+   "url": "https://stockanalysis.com/stocks/ngne/forecast/"
+  },
+  {
+   "name": "Stockanalysis NGNE statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/ngne/statistics/"
+  },
+  {
+   "name": "Stockanalysis NGNE quarterly balance sheet",
+   "date": "2026.09.30",
+   "url": "https://stockanalysis.com/stocks/ngne/financials/balance-sheet/?p=quarterly"
+  },
+  {
+   "name": "Finviz NGNE quote page (short float, headlines)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=NGNE"
+  },
+  {
+   "name": "Stockanalysis NGNE price history",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/ngne/history/"
+  },
+  {
+   "name": "Neurogene ESGCT data press release",
+   "date": "2026.10.27",
+   "url": "https://www.stocktitan.net/news/NGNE/neurogene-presents-new-data-at-esgct-congress-that-reinforce-key-w7ka7horxc7c.html"
+  }
+ ],
+ "researchNotes": "Corrections to the earlier draft: (1) Phase 1/2 responder rate: the draft said all 10 participants cleared the Embolden composite; the 8-K slides say 8 of 10 (80%) met it at 12 months, while the June release says all 10 improved on CGI-I and gained at least one milestone by cutoff. I use 8 of 10 for the like-for-like comparison with the 36% bar. (2) The 2024 high-dose event was a patient death (BioSpace, 2024.11.22); the draft safety text omitted it. The HLH label comes from other outlets in a search; BioSpace itself says systemic hyperinflammatory syndrome. (3) Peak sales cut from $900M to $700M flat-equivalent: a one-time therapy depletes the prevalent pool, and the model holds peak flat to 2040.9; the $900M figure implied about 4,000 treated patients at $2.5M. (4) Margin 43 to 42 to include the Virovek low single-digit royalty. (5) Runway arithmetic: $359.7M less Q3 net loss of $29.0M gives about 12 quarters, not 11; management guides into Q1 2029 (about 9 to 10 quarters) because spend rises toward launch. (6) The price move is 36% from $33.60 (2026-09-22) to $21.56 (2026-10-13), and 25% down to $25.15 now; the draft said 34% to the present. (7) Added Taysha CMC feedback (Q1 2027); BLA events now cite the 8-K slide that lists the BLA after topline.\n\nModel check: draft inputs gave $28.73 per diluted share. With peak $700M, margin 42%, launch 2029.0, approval 58% and $250M development cost, my scaling of the draft read-out gives PV if approved of about $750M, rNPV of about $340M, equity value of about $700M with cash, or about $24 per diluted share (29.2M) against $25.15, within 6% of the price. Against the $734M diluted market cap the stock is at fair value on my inputs. Sell-side targets (mean $77.63, median $64) imply peak sales or probability far above mine; I did not move inputs toward them. This is a scaling estimate, not a rerun of the harness model.\n\nWhy the stock fell: no company news appears in the press-release or filing lists between 2026-09-22 and 2026-10-13 (closes $33.60 to $21.56, including -9.4% on 09-25 and -11.8% on 10-13); cause not found. The stock rose 14.7% and 12.7% on 10-27 and 10-28 after the ESGCT release. Short interest is 5.83M shares, 28% of common shares (stockanalysis) and 33.65% of float per finviz (43.62% per stockanalysis; the two sites use different float figures). Possible drivers, all unverified: sector selling in gene therapy, supply after the $30 offering, competitor positioning against Taysha.\n\nUnverified or not opened: company IR site and Business Wire returned 403, so the February 2026 Breakthrough release and FY2025 results were not read (the designation date comes from the finviz headline list, 2026-02-26). US Rett prevalence, incidence and the $2.5M net price are analyst-style assumptions, not sourced. Edinburgh and Virovek royalty rates are described only as low single digit; whether Virovek applies to NGN-401 is unknown. Patent expiry not checked. The 10-Q text read ended before its subsequent events note, so post-quarter events are checked only through the filing and press-release lists. Option strike distribution is not disclosed, so the treasury-method count is an estimate (0.27M to 0.7M plausible). Rare Pediatric Disease priority review voucher: program authority not verified, value excluded. ClinicalTrials.gov lists enrollment 33 (estimated) and primary completion 2029-12 for the combined study; Embolden timing is company guidance. CVR obligations from the Neoleukin merger carry royalties whose products the 10-Q excerpt does not name; assumed not to apply to NGN-401 (unverified). Analyst counts differ slightly (stockanalysis 9 Strong Buy, 1 Buy; finviz 9 Buy, 1 Hold); I used stockanalysis. Programs left out: NGN-101 (CLN5 Batten disease), deprioritized after the FDA denied RMAT in November 2024, and early discovery work.",
+ "valueCase": {
+  "whyCheap": "The stock is not clearly cheap: the $521M market cap counts 20.7M common shares only, while 7.46M pre-funded warrants, options and RSUs lift the count to about 29.2M (diluted market cap about $734M), and my value is about $23 per diluted share against $25.15. The shares fell 36% from $33.60 (2026-09-22) to $21.56 (2026-10-13) with no company news found, recovered to $25.15, and sit below the $30.00 July offering price. The market is discounting a binary single-asset readout, heavy short interest (28% of common shares), a likely pre-launch raise and Taysha as a better-funded rival.",
+  "marketFears": [
+   "The Embolden response rate lands near the 36% bar, or FDA treats a single-arm open-label composite endpoint as insufficient for full approval.",
+   "Taysha's TSHA-102 gets there first with more cash ($422.8M) and completed PPQ, and takes the patient pool.",
+   "A new HLH or liver safety event at 1E15 vg repeats the fatal 2024 high-dose problem.",
+   "Equity raises before launch, with $86.2M left on the ATM and 7.46M pre-funded warrants outstanding."
+  ],
+  "closesGap": [
+   {
+    "event": "PPQ manufacturing runs complete",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "Taysha CMC feedback and 6-month pivotal interim data with FDA pathway feedback (competitor read-through)",
+    "date": "2027-04-01"
+   },
+   {
+    "event": "Embolden topline results",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "BLA submission, then FDA acceptance with priority review",
+    "date": "2028-04-30"
+   }
+  ],
+  "trapRisks": [
+   "Peak sales below $700M if Taysha takes half the pool or payers cap a $2M+ price.",
+   "A pre-launch raise at or near today's price: $150M at $25 adds about 6M shares, roughly 20% dilution.",
+   "Approval slips beyond 2029 because of CMC or an FDA request for more patients, which costs about 11% of value per year of delay.",
+   "Cash spent on new programs (CLN5 or discovery) that does not add value."
+  ],
+  "financing": "Runway is about 9 to 10 quarters at management's plan (into Q1 2029) and about 12 quarters at the Q3 net loss of $29.0M ($32.4M opex less $3.4M other income); operating cash use was $79.0M for nine months. The next raise is most likely after a positive H2 2027 topline, when a $100M to $200M offering at a higher price would be less dilutive; $86.2M remains on the ATM now. A raise at today's price would add about 20% to the diluted count.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "With 29.2M diluted shares, 42% margin, $700M flat-equivalent peak sales and 58% approval probability, model equity value is about $670M, or about $23 per share against $25.15. The sell-side mean target of $77.63 depends on far higher peak sales or probability than the evidence supports on a single-arm trial."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "NGN-401",
+  "reason": "NGN-401 is a one-time AAV9 MECP2 gene therapy for Rett syndrome whose value rests on a single-arm, open-label, baseline-controlled registrational trial (Embolden, 25 dosed, topline H2 2027) and on 8 of 10 Phase 1/2 responders on a clinician-rated composite, with no controlled comparator, a 58% approval probability and a fatal 2024 high-dose event. The company wholly owns it and would keep most of the economics (about 42% net margin, flat-equivalent peak sales about $700M in a small prevalent pool), and exclusivity is expected to run to about 2040 (12 years of biologic exclusivity from an assumed late-2028 approval, patents not checked), but Taysha's better-funded TSHA-102 may file first and there is no second asset.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "FDA rejects or asks for more data on a single-arm, open-label, clinician-rated composite endpoint, or Embolden lands near the 36% (9 of 25) bar and durability fades beyond 30 months",
+   "Taysha's TSHA-102 (intrathecal AAV9, $422.8M cash, PPQ complete, interim data H1 2027) is approved first and splits a small patient pool, while Daybue stays as a chronic oral option",
+   "New HLH or liver toxicity at 1E15 vg, or CMC/PPQ comparability problems, in a single-asset company with no second leg; a one-time therapy also depletes its own prevalent pool, so sales fall after the peak"
+  ],
+  "checked": true
+ }
+}

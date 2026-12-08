@@ -1,0 +1,420 @@
+{
+ "ticker": "LRMR",
+ "name": "Larimar Therapeutics Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Bala Cynwyd, Pennsylvania",
+ "website": "https://www.larimartx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The Stock Titan headline list runs to 2026-11-23 (latest item: Citi conference notice) and the EDGAR Form 8-K list runs to 2026-11-16 (all 10 recent filings are 8-Ks, none after the Q3 results). The 8-K texts themselves were not opened.",
+ "profile": "clinical_stage",
+ "oneLiner": "Larimar is a single-asset company developing nomlabofusp, a daily subcutaneous frataxin replacement protein for Friedreich's ataxia, and completed a rolling Biologics License Application (BLA) for accelerated approval on 9 Nov 2026.",
+ "whyOnList": "The stock trades at a $331M market cap against $128.7M of cash, so the market assigns about $200M to a filed Breakthrough-designated drug with FDA acceptance due in early 2027 and an approval decision guided for mid-2027. It screens as cheap because analyst targets average $14.20, but the 10-Q carries going-concern doubt with cash lasting only to late Q2 2027, and the open-label data include anaphylaxis in 10 of 41-43 participants.",
+ "therapeuticAreas": [
+  "Friedreich's ataxia",
+  "Rare neurodegenerative disease",
+  "Protein replacement"
+ ],
+ "market": {
+  "price": 3.16,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 330.65,
+  "sharesBasicM": 104.635,
+  "sharesDilutedM": 111.4,
+  "sharesNote": "Basic = 104,634,619 common shares on the 10-Q cover (as of 2026-11-10), equal to the 30 Sep balance sheet count, so no ATM sales between 1 Oct and 10 Nov. Diluted adds 5.0M common from 500,000 Series A convertible preferred (10 common per preferred, 9.99% holder ownership cap, no voting rights; holder identity not verified), 1.246M RSUs (including 0.2M performance units not yet probable), and about 0.5M net shares from in-the-money options by the treasury method (estimate: 11,650,891 options at a $5.66 weighted-average strike, of which 6.23M exercisable at $7.37, so only a minority are below $3.16; strike distribution not seen). No pre-funded warrants found in the excerpts read. Stockanalysis shows 105.13M shares (104.63M plus 0.5M preferred shares counted one-for-one, which understates conversion); Finviz shows 103.88M, which does not match the 10-Q.",
+  "cashUSDm": 128.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No convertible notes, term loan or royalty financing found. Stockanalysis shows $4.78M debt, which is operating lease liabilities ($4.77M), excluded here. No financing completed after 30 Sep (share count unchanged to 10 Nov; no 8-K after 16 Nov). About $96.9M remains available on the Guggenheim at-the-market (ATM) program; Q3 2026 sales were 751,682 shares for $3.1M net.",
+  "quarterlyOpexUSDm": 32.5,
+  "runwayGuidance": "Management projects cash runway 'into late Q2 2027' (shortened from 'into the third quarter of 2027' in the August release); the 10-Q states conditions raise substantial doubt about the company's ability to continue as a going concern.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 14.2,
+  "analystRatingSummary": "9 Strong Buy, 2 Buy, 0 Hold, 0 Sell; mean target $14.20 (median $13, low $5, high $26) per stockanalysis.com (S&P Global), Nov 2026. Finviz shows 10 Buy, 1 Hold and a $15.14 mean target."
+ },
+ "otherAssetsUSDm": 65,
+ "otherAssetsNote": "Risk-adjusted rare pediatric disease priority review voucher: assumed $150M sale price (not verified this session) x 50% approval probability x about 90% for program and sale risk = about $65M. The program was reauthorized on 3 Feb 2026 through 30 Sep 2029 (Fierce Pharma, 4 Feb 2026), and the company reports Rare Pediatric Disease designation for nomlabofusp. Preclinical platform given no value.",
+ "thesis": {
+  "bull": [
+   "The FDA's pre-BLA meeting minutes say the open-label package appears capable of supporting submission and review, that skin frataxin can be considered as a novel surrogate endpoint, and that Larimar's exposure-response analysis is the type that could support the BLA. Breakthrough Therapy and Fast Track designations give frequent FDA contact.",
+   "Skin frataxin rose above the heterozygous-carrier threshold (8.2 pg/ug) in 9 of 9 participants at 12 months, and mFARS fell 1.0 points at one year (n=13) against a 1.6-point rise in the FACOMS natural-history reference (n=189).",
+   "Acceptance in early 2027 and approval in mid-2027 would re-rate the stock within about 8 months; Skyclarys at $178.2M in Q3 2026 (about $713M annualized) shows the market size.",
+   "Approval would bring a priority review voucher worth an assumed $150M, roughly a year of burn at $32M of quarterly operating expense, plus a wholly owned US launch."
+  ],
+  "bear": [
+   "Skin frataxin has never been validated as a surrogate, and the clinical comparison is 13 patients at one year (7 at 18 months) against an external natural-history reference, so the FDA may ask for FORWARD-FA data (primary completion July 2029) first.",
+   "Anaphylaxis occurred in 10 of 41-43 open-label participants (9 with prior exposure), which could mean a boxed warning, a monitored first-dose setting and slower uptake.",
+   "Cash of $128.7M funds operations only into late Q2 2027, before the mid-2027 decision, and the 10-Q carries going-concern doubt, so a large equity raise at today's price is likely.",
+   "Biogen's oral Skyclarys is established ($178.2M in Q3 2026, up 34% year on year), Biogen's pediatric Phase 3 (ages 2 to under 16, n=255) has primary completion in Nov 2027, and nomlabofusp needs a daily injection.",
+   "Single-asset company with no royalty or partner cash flow; a refuse-to-file, a standard 12-month review or a request for more data leaves only cash and a funding gap."
+  ],
+  "keyDebate": "Will the FDA grant accelerated approval on a skin frataxin surrogate and small open-label data despite a 23-24% anaphylaxis rate, and will Larimar fund the launch without heavy dilution?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-01",
+   "windowEnd": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "certainty": "fixed",
+   "event": "Citi 2026 Global Healthcare Conference fireside chat (3:00 PM ET, Miami); management may update BLA timing and financing",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 100,
+   "winLooksLike": "Management reiterates early-2027 acceptance and mid-2027 approval timing and gives no new financing or safety surprise.",
+   "sourceUrl": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-to-participate-in-the-citi-2026-global-2l5ivna0sp6w.html"
+  },
+  {
+   "date": "2027-01-22",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027",
+   "certainty": "guided",
+   "event": "FDA decision to accept the nomlabofusp BLA for filing (day-60 filing date about 8 Jan 2027 and day-74 letter about 22 Jan, counted from the 9 Nov 2026 completion; company guides 'early 2027')",
+   "assetId": "nomlabofusp-friedreichs-ataxia",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "Acceptance with priority review and a goal date by mid-2027, with no advisory committee and no request to add clinical data before review.",
+   "sourceUrl": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-completes-rolling-bla-submission-seeking-j8te16dxsrye.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Open-label study safety update (anaphylaxis, dosing regimen, exposure-response) submitted to the FDA",
+   "assetId": "nomlabofusp-friedreichs-ataxia",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "No new anaphylaxis in treatment-naive patients on the modified starting-dose regimen, and skin frataxin and clinical trends holding in the larger cohort.",
+   "sourceUrl": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-reports-third-quarter-2026-financial-and-4irv5xv9h81l.html"
+  },
+  {
+   "date": "2027-03-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "estimated",
+   "event": "Equity financing to bridge the launch (cash runs out late Q2 2027; $96.9M ATM capacity plus a likely follow-on after BLA acceptance)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "At least $120M raised at or above the then-current price after acceptance, extending runway through 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526462242/R9.htm"
+  },
+  {
+   "date": "2027-03-16",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mid-Mar 2027",
+   "certainty": "estimated",
+   "event": "FY2026 results and 10-K (going-concern language, updated runway, commercial plan)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Runway extended past the approval date, with going-concern doubt removed or a funded plan stated.",
+   "sourceUrl": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-reports-third-quarter-2026-financial-and-4irv5xv9h81l.html"
+  },
+  {
+   "date": "2027-07-09",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "FDA decision on accelerated approval of nomlabofusp (company guides 'mid-2027'; 9 Jul 2027 is the 8-month priority-review date from the 9 Nov 2026 submission; PDUFA date not announced and priority review not confirmed; a standard review would give about 9 Nov 2027)",
+   "assetId": "nomlabofusp-friedreichs-ataxia",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Accelerated approval on skin frataxin with an age range covering adolescents and children, a boxed warning or REMS no stricter than first-dose monitoring, and FORWARD-FA as the confirmatory study.",
+   "sourceUrl": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-reports-third-quarter-2026-financial-and-4irv5xv9h81l.html"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 to Q3 2027",
+   "certainty": "estimated",
+   "event": "Sale of the rare pediatric disease priority review voucher if nomlabofusp is approved (company targets obtaining and monetizing it mid-2027)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Voucher sold for $140M or more, funding the launch and the confirmatory trial.",
+   "sourceUrl": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-completes-rolling-bla-submission-seeking-j8te16dxsrye.html"
+  },
+  {
+   "date": "2027-09-01",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027",
+   "certainty": "guided",
+   "event": "Targeted US commercial launch of nomlabofusp if approved",
+   "assetId": "nomlabofusp-friedreichs-ataxia",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Drug on market within weeks of approval with a REMS or monitoring programme that does not delay first shipments.",
+   "sourceUrl": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-reports-third-quarter-2026-financial-and-4irv5xv9h81l.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q3 to Q4 2027 results",
+   "certainty": "estimated",
+   "event": "First reported nomlabofusp sales and patient start numbers",
+   "assetId": "nomlabofusp-friedreichs-ataxia",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Dozens of patient starts in the first quarter, with a switch or add-on mix versus Skyclarys and low discontinuation after first doses.",
+   "sourceUrl": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-reports-third-quarter-2026-financial-and-4irv5xv9h81l.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "nomlabofusp-friedreichs-ataxia",
+   "drug": "nomlabofusp",
+   "brand": "",
+   "codes": "CTI-1601",
+   "indication": "Friedreich's ataxia (accelerated approval; open-label study covers ages 12 and up, protocol now extended to ages 2 to 11)",
+   "modality": "protein or enzyme",
+   "target": "Frataxin (mitochondrial frataxin replacement)",
+   "mechanism": "Recombinant human frataxin delivered into cells and mitochondria by daily subcutaneous injection to replace the missing frataxin protein.",
+   "stage": "Filed",
+   "stageDetail": "Rolling BLA for accelerated approval completed 9 Nov 2026; FDA acceptance for filing guided for early 2027, approval guided for mid-2027 and US launch for Q3 2027; PDUFA date and priority review status not announced.",
+   "designations": "Breakthrough Therapy, Fast Track, Rare Pediatric Disease and Orphan Drug (per the 9 Nov 2026 release); participation in the FDA START pilot is unverified.",
+   "rights": "Larimar owns worldwide rights. It owes Indiana University a low-single-digit royalty on net sales (tripled during any patent-validity dispute; minimum under $0.1M a year), $2.0M of milestones ($0.7M on BLA filing, $1.3M on approval) and a high-single to low-double-digit percentage of any sublicense consideration. No partner today.",
+   "econType": "mixed",
+   "netMarginPct": 52,
+   "econNote": "Own the US (about 65% of sales) at 65% operating margin; ex-US (about 35%) assumed partnered or distributor-sold at about 35% blended margin (after the Indiana University sublicense share): 0.65 x 65 + 0.35 x 35 = 54.5%, less about 3% for the Indiana University royalty = about 52%.",
+   "peakSalesUSDm": 650,
+   "peakSalesBasis": "Patients x penetration x price: about 5,000 US patients and 15,000 outside the US (company-style prevalence, not re-verified); about 1,200 treated at peak in the US at about $350K net = $420M, plus about $230M ex-US = about $650M. Skyclarys earned $178.2M in Q3 2026 (US $97.2M, rest of world $81.0M; about $713M annualized, 3.5 years after launch), which bounds the market. Published analyst peak estimates are paywalled; S&P consensus 2027 revenue is $38.8M per stockanalysis.com. The seed's $599M 2032 consensus is unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.8,
+   "yearsToPeak": 5,
+   "loeYear": 2039.5,
+   "loeBasis": "Biologic: 12 years of reference-product exclusivity from an assumed mid-2027 approval; patent expiry not checked.",
+   "remainingDevCostUSDm": 90,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate for a filed application is about 90%. I cut it to 50% because the surrogate (skin frataxin) is novel and not accepted by the FDA, the efficacy evidence is open-label with 9 patients at 12 months on skin frataxin and 13 on clinical outcomes versus an external natural-history group, and 10 of 41-43 patients had anaphylaxis. Positives: Breakthrough designation, FDA pre-BLA minutes that call the package capable of supporting review, and a large unmet need. The next event is BLA acceptance, which I put at 90%.",
+   "keyTrial": "Long-term open-label study NCT06447025 (Phase 2, n=85 planned, 43 dosed by June 2026, no comparator; compared with FACOMS natural history); confirmatory FORWARD-FA NCT07778836 (Phase 3, n=150, randomized, double-blind, placebo-controlled, 72 weeks, first patient dosed 30 Oct 2026; ClinicalTrials.gov lists ages 12 to 40, the company release says ages 2 to 40).",
+   "efficacy": "Data cutoff March 2026. Skin frataxin (pg/ug): baseline 3.7 (n=27), 12 months 12.1 (n=9, all above the 8.2 threshold, about 50% of the healthy mean), 18 months 10.7 (n=3). mFARS (modified Friedreich's Ataxia Rating Scale) at one year -1.0 (n=13) versus +1.6 in FACOMS (n=189); at 18 months -2.3 (n=7) versus an interpolated +2.3. FARS-ADL -1.1 versus +1.5; 9-hole peg test -15.6 s versus +6.1 s. No p-values reported; the comparison is uncontrolled.",
+   "safety": "Anaphylaxis in 10 of 41-43 participants (9 had prior exposure, 1 of 11 treatment-naive), all recovered; generalized urticaria in 3, no new cases after antihistamine premedication. Injection-site reactions mild to moderate, no withdrawals. 21 participants discontinued, 8 of them withdrawals (3 for other adverse events). The starting-dose regimen was changed in 2025 with FDA agreement (BioSpace, 30 Sep 2025: 7 of 39 then). No clinical hold found.",
+   "evidenceGaps": "No controlled efficacy data yet (FORWARD-FA primary completion July 2029). Surrogate not validated; skin only, no muscle frataxin. 18-month data come from 3 to 7 patients. Pediatric data are limited (children 2 to 11 only recently added to the protocol). Treatment-naive anaphylaxis rate on the new regimen rests on 11 patients.",
+   "nextCatalyst": "FDA acceptance of the BLA for filing, early 2027 (about 22 Jan 2027 if the day-74 letter follows the 9 Nov 2026 completion).",
+   "competition": "Biogen's oral Skyclarys (omaveloxolone) is approved and earned $178.2M in Q3 2026; Biogen's pediatric Phase 3 BRAVE (ages 2 to under 16, n=255) has primary completion in Nov 2027. PTC's open-label vatiquinone study PROVE-FA (ages 7 to 21, n=120) is not yet recruiting; Lexeo, Solid, Neurocrine, Design and Graviton run earlier programs. Nomlabofusp targets the root cause (frataxin deficiency) but needs daily injection and carries an anaphylaxis risk.",
+   "categoryName": "Friedreich's ataxia",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Skyclarys (omaveloxolone; Biogen), vatiquinone (PTC Therapeutics), DT-216P2 (Design Therapeutics), LX2006 gene therapy (Lexeo Therapeutics), SGT-212 gene therapy (Solid Biosciences), NBIB-0000223 gene therapy (Neurocrine Biosciences), GV101 (Graviton Bioscience)",
+   "risks": [
+    "FDA rejects skin frataxin as a surrogate or refuses to file, and asks for FORWARD-FA data (2029)",
+    "Anaphylaxis leads to a boxed warning, REMS or restricted uptake",
+    "Cash runs out in late Q2 2027, forcing a dilutive raise before the approval decision",
+    "Standard 12-month review (goal date about Nov 2027) instead of priority review would push approval past the mid-2027 guidance and the cash runway"
+   ],
+   "sources": [
+    {
+     "name": "Larimar press release: completes rolling BLA submission",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-completes-rolling-bla-submission-seeking-j8te16dxsrye.html"
+    },
+    {
+     "name": "Larimar press release: positive open-label data and first BLA module",
+     "date": "2026.06.29",
+     "url": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-reports-positive-open-label-data-and-submission-brxo5xqfktxj.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07778836 (FORWARD-FA)",
+     "date": "2026.11.24",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07778836"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06447025 (open-label study)",
+     "date": "2026.10.27",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06447025"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06953583 (Biogen BRAVE, pediatric omaveloxolone)",
+     "date": "2026.11.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06953583"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07681713 (PTC PROVE-FA)",
+     "date": "2026.11.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07681713"
+    },
+    {
+     "name": "ClinicalTrials.gov Friedreich ataxia interventional studies list",
+     "date": "2026.11.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Friedreich+Ataxia&filter.overallStatus=RECRUITING,NOT_YET_RECRUITING,ACTIVE_NOT_RECRUITING,ENROLLING_BY_INVITATION&pageSize=40"
+    },
+    {
+     "name": "Larimar 10-Q Q3 2026, licence note (R16)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526462242/R16.htm"
+    },
+    {
+     "name": "BioSpace: anaphylaxis concerns, shares fall 33%",
+     "date": "2025.09.30",
+     "url": "https://www.biospace.com/drug-development/larimars-friedreichs-ataxia-drug-troubled-by-anaphylaxis-concerns-shares-fall"
+    },
+    {
+     "name": "Biogen Q3 2026 results press release, 8-K Exhibit 99.1 (Skyclarys $178.2M, US $97.2M, rest of world $81.0M)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Fierce Pharma: rare pediatric disease voucher program revived through Sep 2029",
+     "date": "2026.02.04",
+     "url": "https://www.fiercepharma.com/pharma/fdas-rare-pediatric-disease-voucher-program-revived-2026-government-funding-bill"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Larimar 10-Q for quarter ended 30 Sep 2026 (cover, equity and liquidity)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526462242/lrmr-20260930.htm"
+  },
+  {
+   "name": "Larimar 10-Q liquidity and going-concern note (R9)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526462242/R9.htm"
+  },
+  {
+   "name": "Larimar 10-Q equity note: preferred, ATM, options, RSUs (R15)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526462242/R15.htm"
+  },
+  {
+   "name": "Larimar Q3 2026 financial and business update",
+   "date": "2026.11.16",
+   "url": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-reports-third-quarter-2026-financial-and-4irv5xv9h81l.html"
+  },
+  {
+   "name": "Larimar Q2 2026 financial and business update",
+   "date": "2026.08.04",
+   "url": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-reports-second-quarter-2026-financial-and-2zflox77ung6.html"
+  },
+  {
+   "name": "Citi conference announcement (1 Dec 2026)",
+   "date": "2026.11.23",
+   "url": "https://www.stocktitan.net/news/LRMR/larimar-therapeutics-to-participate-in-the-citi-2026-global-2l5ivna0sp6w.html"
+  },
+  {
+   "name": "Stock Analysis LRMR statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/lrmr/statistics/"
+  },
+  {
+   "name": "Stock Analysis LRMR analyst forecast",
+   "date": "2026.11.26",
+   "url": "https://stockanalysis.com/stocks/lrmr/forecast/"
+  },
+  {
+   "name": "Stock Analysis LRMR quarterly balance sheet",
+   "date": "2026.11.26",
+   "url": "https://stockanalysis.com/stocks/lrmr/financials/balance-sheet/?p=quarterly"
+  },
+  {
+   "name": "Finviz LRMR quote and headline list",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=LRMR"
+  },
+  {
+   "name": "SEC EDGAR Form 8-K list for Larimar",
+   "date": "2026.11.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LRMR&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "name": "Stock Titan LRMR press release index",
+   "date": "2026.11.23",
+   "url": "https://www.stocktitan.net/news/LRMR/"
+  }
+ ],
+ "researchNotes": "UNVERIFIED / GAPS: (1) No corporate deck: ir.larimartx.com failed its certificate check and investors.larimartx.com returned 403 for the first pass. (2) Option strike distribution not seen, so net option dilution (about 0.5M shares) is an estimate and may be nearer 0.1-0.3M; the earlier '$0.4M intrinsic value' figure was not found in the R15 note and is dropped. The Series A preferred holder is not named in the excerpts read; the first pass's 'Blue Owl' attribution and its 13G reference are removed as unverified. (3) The $150M voucher price is an assumption; the program itself is verified as reauthorized to 30 Sep 2029. (4) Peak-sales inputs (US prevalence about 5,000, ex-US about 15,000, $350K net price) are estimates; analyst peak forecasts are paywalled (S&P consensus 2027 revenue is $38.8M). (5) The PDUFA date is not announced and priority review is not confirmed: the 9 Jul 2027 decision date assumes priority review (8 months from 9 Nov 2026); standard review would give about 9 Nov 2027, after the cash runway ends. Whether the FDA will hold an advisory committee is unknown and not listed. (6) Anaphylaxis count conflicts inside the 29 Jun 2026 release (10 of 41 in the body, 10 of 43 in the highlights); the company's own range is used. (7) FORWARD-FA conflict: ClinicalTrials.gov (updated 24 Nov 2026) says ages 12 to 40 and 72 weeks; the company release says ages 2 to 40 and 18 months. The registry entry is the more credible for design; the release for intent. (8) Analyst data conflict: stockanalysis shows 9 Strong Buy / 2 Buy and a $14.20 mean target; Finviz shows 10 Buy / 1 Hold and $15.14. Stockanalysis is used. Finviz also shows insider buying in Nov 2026 (CEO, CFO, COO and directors at about $2.67 to $3.01), a 24.2% short float and a $100M upsized public offering in Feb 2026; the offering price and share count were not seen, but common shares rose from 83.1M to 104.6M between 31 Dec 2025 and 30 Sep 2026. (9) Breakthrough 'adults and children' scope and START pilot participation from the first pass could not be confirmed and are dropped or marked unverified.\\n\\nCORRECTIONS TO THE FIRST PASS: seed peak sales $800M and P(approval) 78% were too generous; $650M and 50% are used. Seed debt $5M is operating lease liabilities, so debt is 0. The 29 Jun 2026 one-day share fall was 12.6% (Stock Titan), not 15-17%. Skyclarys Q3 2026 revenue of $178.2M is now confirmed from Biogen's 28 Oct 2026 Exhibit 99.1 (first pass used an unopened search summary). The voucher program is confirmed active, so the 70% program-risk haircut is cut to about 10% and other assets rise from $50M to $65M. Going-concern language is confirmed in the 10-Q liquidity note (not in the results release). Market cap is 3.16 x 104.635M = $330.65M.\\n\\nMODEL CHECK: model value is about $6.1 to $6.3 per diluted share against $3.16 (about +95%), outside the 50% band, and the input checks above do not close it. Main reasons: (a) the model credits a steady-state 52% margin and ignores launch-year losses and commercial build cost beyond $90M of development spend; (b) it uses today's share count while the company must raise about $150M, or about 47M shares at $3.16; after such a raise value falls to about $5.3 per share, still about 70% above the price; (c) the market likely prices approval nearer 25-35% than 50%, given the unvalidated surrogate, the 23-24% anaphylaxis rate and going-concern doubt; (d) 24% of the float is short. I kept the 50% approval probability and $650M peak rather than force the model toward the price; the $14.20 mean target implies near-certain approval and peak sales above $1B and is not supported by these inputs. Programs left out: preclinical intracellular protein delivery platform (no value assigned).",
+ "valueCase": {
+  "whyCheap": "The market prices Larimar as a binary FDA event with a funding gap. The 10-Q states going-concern doubt with cash lasting only to late Q2 2027, before the mid-2027 decision, and the runway shortened from Q3 2027 in August. Anaphylaxis in 10 of 41-43 open-label patients (stock down 33% on 30 Sep 2025 and 12.6% on 29 Jun 2026), a novel skin-frataxin surrogate resting on 9 to 13 uncontrolled patients, a $100M offering in Feb 2026 that lifted the share count about 26% in nine months, and a 24% short float add to the discount.",
+  "marketFears": [
+   "The FDA refuses to file or rejects skin frataxin as a surrogate and demands FORWARD-FA data due 2029",
+   "Anaphylaxis brings a boxed warning, REMS or first-dose monitoring that slows uptake against oral Skyclarys",
+   "A large equity raise at or below $3 before or just after the approval decision, roughly 45% dilution",
+   "Going-concern language and the shortened runway signal weak financing leverage"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA decision to accept the BLA for filing, with priority review and goal date",
+    "date": "2027-01-22"
+   },
+   {
+    "event": "Open-label safety update to the FDA (anaphylaxis on the modified dosing regimen)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "FY2026 10-K and financing: whether going-concern doubt is removed and at what price equity is raised",
+    "date": "2027-03-16"
+   },
+   {
+    "event": "FDA accelerated-approval decision on nomlabofusp",
+    "date": "2027-07-09"
+   },
+   {
+    "event": "Priority review voucher sale and first reported launch sales",
+    "date": "2027-11-15"
+   }
+  ],
+  "trapRisks": [
+   "Approval comes with a boxed warning or restricted use and sales reach only $300M to $400M",
+   "A $150M or larger raise at about $3 transfers a large share of the value to new holders before the approval",
+   "Standard review pushes the decision to about Nov 2027, past the cash runway, or the voucher sells for under $100M (price assumption unverified)",
+   "FORWARD-FA fails to confirm benefit in 2029, leading to withdrawal of the accelerated approval after launch"
+  ],
+  "financing": "About 3 quarters of runway (late Q2 2027) at about $32M quarterly operating expense and about $40M quarterly operating cash use (nine months to 30 Sep: $119.8M). Next need is an equity raise of $120M to $200M around BLA acceptance, with $96.9M of ATM capacity; at $3.16 a $150M raise is about 47M new shares (about 45% of 104.6M basic). A voucher sale (assumed $150M) after approval would offset part of this.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "The model value of about $6.2 per diluted share is about 95% above the price before dilution and about 70% above it after a likely $150M raise, but the going-concern warning, an unvalidated surrogate, a 23-24% anaphylaxis rate and a 50% approval probability explain most of that gap. The $14.20 analyst target does not survive a 50% approval probability and $650M peak sales."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "nomlabofusp",
+  "reason": "Nomlabofusp (frataxin replacement for Friedreich's ataxia) is filed, with the rolling BLA completed 9 Nov 2026, but the proof is uncontrolled: skin frataxin in 9 patients and mFARS in 13 at one year against an external natural-history group, a novel unvalidated surrogate, no controlled data until FORWARD-FA (primary completion July 2029), anaphylaxis in 10 of 41-43 participants, and a 50% approval probability. Peak sales are estimated at about $650M against Biogen's approved oral Skyclarys (about $713M annualized); Larimar owns worldwide rights and keeps about 52% of sales, with exclusivity assumed to about 2039 (12 years of biologic exclusivity from an assumed mid-2027 approval, patents not checked), but it is a single-asset company with going-concern doubt and cash only into late Q2 2027.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "FDA refuses to file or rejects skin frataxin as a surrogate and asks for FORWARD-FA data first, or later withdraws accelerated approval if FORWARD-FA (2029) fails to confirm benefit",
+   "Anaphylaxis leads to a boxed warning, REMS or first-dose monitoring, and a daily injection loses share to oral Skyclarys, whose pediatric Phase 3 (BRAVE) has primary completion in Nov 2027",
+   "Going-concern doubt forces a roughly $150M equity raise (about 45% dilution) before or near the approval decision, while gene-therapy and other Friedreich's ataxia programs (Lexeo, Solid, Neurocrine, Design, PTC) could displace it over ten years"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 45,
+  "annualBasis": "Record gives opex of $32.5M a quarter (about $130M a year) and no G&A/R&D split. The model charges about $100M a year of nomlabofusp development, so the uncharged remainder is about $30M a year of G&A plus the preclinical platform (no value assigned), consistent with a typical G&A of about 25% of opex. I add about $15M a year of pre-launch selling (assumption; the record gives no figure, though cash use of about $160M a year runs above opex), roughly the average of a $25M-a-year build over the 0.9 years to launch. The stepped launch margins cover selling after launch.",
+  "untilYear": 2029.8,
+  "untilBasis": "Modelled launch 2027.8 plus two years: on stepped margins (40%, 60% of 52%) the two launch years give only about $74M of contribution, and FORWARD-FA completes July 2029, so the company is near self-funding only by about 2029.8; there is no partner or royalty income.",
+  "raiseUSDm": 210,
+  "raiseBasis": "To launch: 1.05 years from 30 Sep 2026 at about $160M cash use plus $15M build = $184M. Launch to 2029.8: about $190M a year of costs = $380M, less $221M gross profit (cumulative sales of $260M at 85%) = $159M net; total $343M less $129M cash gives about $214M (a model-margin cross-check gives about $230M). That is above the company's $120M to $200M need (which aims at runway through 2028), exceeds the $96.9M ATM, is not offset by the unverified $150M voucher, and at $3.16 is about 66M shares, 63% of 104.6M basic.",
+  "_checkNote": "Each number checks out against the record: the $30M G&A and platform remainder is opex of $130M less the model's $100M a year of development, the self-funding year follows the launch-plus-two rule, and the raise recomputes to $214M (about $230M on the model's own launch margins), near the top of company guidance. The only soft input, the $15M selling cost, is an assumption of the right size."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "nomlabofusp-friedreichs-ataxia",
+  "drug": "nomlabofusp",
+  "indication": "Friedreich's ataxia (accelerated approval; open-label study covers ages 12 and up, protocol now extended to ages 2 to 11)",
+  "evidence": "There is no controlled efficacy evidence. The case rests on open-label Phase 2 study NCT06447025 (43 dosed, no comparator): skin frataxin rose from 3.7 pg/ug at baseline (n=27) to 12.1 at 12 months (n=9), and mFARS fell 1.0 at one year (n=13) versus a 1.6 rise in the external FACOMS natural-history group (n=189), with no p-values reported.",
+  "vsStandard": "Skyclarys (omaveloxolone) is approved, oral and earned $178.2M in Q3 2026; nomlabofusp has no head-to-head or controlled data, needs a daily injection, and had anaphylaxis in 10 of 41-43 patients. Its mFARS result is compared only with an external natural-history group (-1.0 vs +1.6 at one year; -2.3 vs an interpolated +2.3 at 18 months, n=7).",
+  "mechanism": "Not validated as a treatment: the record lists no approved frataxin-replacement drug, and Skyclarys is the only approved drug it names in this disease. Human genetics supports the biology (Friedreich's ataxia is frataxin deficiency, and heterozygous carriers above the 8.2 pg/ug threshold are healthy), but skin frataxin has never been validated as a surrogate; FDA pre-BLA minutes say it can be considered as a novel surrogate, not that it is accepted.",
+  "path": "Rolling BLA for accelerated approval completed 9 Nov 2026, with Breakthrough, Fast Track, Rare Pediatric Disease and Orphan designations; FDA pre-BLA minutes say the open-label package appears capable of supporting review, but filing acceptance, priority review and a PDUFA date are unconfirmed, and the placebo-controlled confirmatory FORWARD-FA trial (n=150) has primary completion only in July 2029.",
+  "risk": "The FDA rejects the unvalidated skin-frataxin surrogate or refuses to file and asks for FORWARD-FA data first, or accepts it with a boxed warning or REMS because of the 23-24% anaphylaxis rate, while cash runs out in late Q2 2027 and the 10-Q carries going-concern doubt.",
+  "provesIt": {
+   "event": "FDA decision to accept the BLA for filing, ideally with priority review (day-74 letter about 22 Jan 2027; company guides early 2027)",
+   "date": "2027-01-22"
+  },
+  "_checkNote": "The grade of Early signal stands: the evidence is open-label with an external comparator, the surrogate is unvalidated and no controlled trial has read out, so no higher grade is met, and no FDA refusal or clinical hold puts it in Contested. I only corrected wording the record does not support: the claim that Skyclarys has a different mechanism and that no drug replaces frataxin, and FORWARD-FA \"completes\" (it is primary completion); I also added the baseline n and noted the FDA minutes say skin frataxin can be considered."
+ }
+}

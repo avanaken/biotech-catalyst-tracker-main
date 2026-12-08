@@ -1,0 +1,189 @@
+{
+ "id": "uveitic-macular-edema",
+ "drugToBeat": {
+  "drug": "dexamethasone intravitreal implant (Ozurdex)",
+  "company": "AbbVie (Allergan)",
+  "why": "It is the most widely used treatment for uveitic macular edema and the only agent that has won randomized head-to-head trials in this indication (POINT against periocular triamcinolone, MERIT against ranibizumab and methotrexate), although Xipere holds the only US label that names uveitic macular edema."
+ },
+ "incumbentFlaw": "Steroid pressure and cataract risk: eye pressure rose in 25% vs 2% sham in the pooled label studies, and in MERIT 32% of implant eyes reached 24 mmHg or more and 10% reached 30 mmHg or more by week 24. The effect lasts roughly 3 to 6 months, so edema recurs and the implant is repeated, and the label covers posterior uveitis rather than macular edema.",
+ "scores": [
+  {
+   "drug": "dexamethasone intravitreal implant (Ozurdex)",
+   "company": "AbbVie",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "MERIT week 12: central thickness down 35% vs 22% ranibizumab and 11% methotrexate, and only arm with a significant letter gain (+4.9); pressure rise 25% vs 2% in label studies."
+  },
+  {
+   "drug": "triamcinolone acetonide suprachoroidal (Xipere)",
+   "company": "Bausch + Lomb",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "PEACHTREE: 47% vs 16% sham gained 15 or more letters at week 24; pressure rise 6% to 14% and cataract 7%."
+  },
+  {
+   "drug": "vamikibart 0.25 mg",
+   "company": "Roche (Genentech)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "Week 16 gain of 15 or more letters was 26% vs 6% (MEERKAT) and 34% vs 13% (SANDCAT); the 1 mg dose missed its test in SANDCAT; no steroid effects reported but event rates unpublished."
+  },
+  {
+   "drug": "tabirafusp alfa (KSI-101)",
+   "company": "Kodiak Sciences",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 2,
+   "note": "Open-label APEX (n=41) had 54% to 62% of eyes gaining 15 or more letters at week 24, but there is no sham arm and no adverse event rates, and dosing is six monthly injections then individualized."
+  },
+  {
+   "drug": "fluocinolone acetonide implant 0.18 mg (Yutiq)",
+   "company": "ANI Pharmaceuticals",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 1,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "Uveitis recurrence at 6 months 18% to 22% vs 54% to 79% sham for up to 36 months, but cataract in 56% of phakic eyes vs 23% sham."
+  },
+  {
+   "drug": "adalimumab (Humira and biosimilars)",
+   "company": "AbbVie",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 5,
+   "note": "VISUAL II treatment failure hazard ratio 0.57; boxed warning for infections and malignancy and never tested for macular edema resolution."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "POINT (NCT02374060)",
+   "comparison": "Periocular triamcinolone 40 mg vs intravitreal triamcinolone 4 mg vs dexamethasone implant, uveitic macular edema, n=192",
+   "status": "Completed (primary completion 2017-08-30); published Ophthalmology 2019",
+   "readout": "Published 2019 (8-week primary endpoint)",
+   "result": "Central thickness fell 23% (periocular), 39% (intravitreal triamcinolone) and 46% (implant) at week 8; both intravitreal arms beat periocular (hazard ratios 0.79 and 0.69) and the implant was noninferior to intravitreal triamcinolone (HR 0.88). Letters gained were 5 higher with intravitreal drugs; pressure of 24 mmHg or more was more likely with the implant (HR 2.52) than periocular.",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=30269924"
+  },
+  {
+   "trial": "MERIT (NCT02623426)",
+   "comparison": "Intravitreal ranibizumab 0.5 mg vs methotrexate 400 microgram vs dexamethasone implant 0.7 mg, persistent or recurrent uveitic macular edema, n=194",
+   "status": "Completed (primary completion 2021-10-27); published Ophthalmology 2023, 24-week follow-up 2024 to 2025",
+   "readout": "Published 2023 (week 12) and 2024 (week 24)",
+   "result": "Week 12 central thickness fell 35% (implant), 22% (ranibizumab) and 11% (methotrexate); implant beat methotrexate (p<0.01) and ranibizumab (p=0.018) and was the only arm with a significant letter gain (+4.86). At week 24, 32% of implant eyes had pressure of 24 mmHg or more and 10% had 30 mmHg or more.",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=37318415"
+  },
+  {
+   "trial": "NCT02556424",
+   "comparison": "Subconjunctival triamcinolone vs intravitreal dexamethasone implant, inflammatory macular edema, n=114",
+   "status": "Completed (primary completion 2021-02-15)",
+   "readout": "Primary completion February 2021",
+   "result": "Results not retrieved in this session (unverified).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT02556424"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "KOD",
+   "assetId": "ksi-101-mesi",
+   "drug": "tabirafusp alfa (KSI-101)",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Steroid-free blockade of both IL-6 and VEGF; in open-label APEX (n=41) 54% to 62% of eyes gained 15 or more letters and 80% were fluid-free at week 24, against 47% for Xipere and 26% to 34% for vamikibart 0.25 mg (controlled trials, different timepoints).",
+   "against": "Dexamethasone implant (Ozurdex), with vamikibart as the first-biologic rival",
+   "proofEvent": "PEAK Pivotal Analysis 1 topline (first 300 patients, randomized sham-controlled Phase 3, primary endpoint BCVA change averaged over weeks 20 and 24); Pivotal Analysis 2 topline follows in Q2 2027.",
+   "proofDate": "2026-12-23",
+   "proofDateLabel": "December 2026 (company guidance, CEO said before Christmas; exact date unverified)",
+   "whatWouldDisprove": "A mean letter gain under about 5 above sham, a responder rate below 40%, or a sham response as high as vamikibart's 6% to 13%, or an intraocular inflammation signal, would end the case for it as best in class."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "vamikibart",
+   "company": "Roche (Genentech)",
+   "why": "Two completed sham-controlled Phase 3 trials, a filed BLA with an FDA decision expected by July 2027, and a steroid-free profile with about 30% retreatment after week 20; the split SANDCAT result and the 20 point placebo-adjusted gain at week 16 limit the claim."
+  },
+  {
+   "drug": "triamcinolone acetonide suprachoroidal (Xipere)",
+   "company": "Bausch + Lomb",
+   "why": "Only US label naming macular edema associated with uveitis, a 31 point placebo-adjusted gain in 15-letter responders at week 24, and the largest central thickness reduction in a 2026 network meta-analysis of intraocular therapies."
+  },
+  {
+   "drug": "OCS-01 (dexamethasone eye drops)",
+   "company": "Oculis (ownership unverified); investigator-sponsored",
+   "why": "Non-invasive topical steroid, but the only evidence is a 28-patient Phase 2 (NCT05608837) with dose arms and no active comparator, primary completion October 2026, no results seen."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Class record: uveitic-macular-edema.json (fact-checked)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=KSI-101",
+   "date": "2026-11-25"
+  },
+  {
+   "name": "ClinicalTrials.gov search: uveitic macular edema randomized studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=uveitic+macular+edema&pageSize=40",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "PubMed 30269924: POINT trial (Ophthalmology 2019)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=30269924",
+   "date": "2019"
+  },
+  {
+   "name": "PubMed 37318415: MERIT trial (Ophthalmology 2023)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=37318415",
+   "date": "2023"
+  },
+  {
+   "name": "PubMed 39612949: MERIT 24-week follow-up",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39612949",
+   "date": "2024"
+  },
+  {
+   "name": "PubMed 42386095: network meta-analysis of intraocular therapies for non-infectious uveitis (Surv Ophthalmol 2026)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42386095",
+   "date": "2026"
+  },
+  {
+   "name": "ClinicalTrials.gov PEAK NCT06990399",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06990399",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov vamikibart studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=vamikibart&pageSize=20",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "Ophthalmology Times: AAO 2026 vamikibart and FDA BLA acceptance",
+   "url": "https://www.ophthalmologytimes.com/view/aao-2026-vamikibart-shows-sustained-gains-in-uveitic-macular-edema-as-fda-accepts-bla",
+   "date": "2026"
+  },
+  {
+   "name": "Kodiak Sciences press release index (Stock Titan)",
+   "url": "https://www.stocktitan.net/news/KOD/",
+   "date": "2026-11-12"
+  },
+  {
+   "name": "DailyMed labels: Ozurdex, Xipere, Yutiq, Humira",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f",
+   "date": "2026"
+  }
+ ],
+ "notes": "Only one tracked drug (KOD), and it has no randomized data, so it is Too early to tell. No head-to-head trial exists between a biologic (KSI-101 or vamikibart) and any steroid; the only direct comparisons in uveitic macular edema are steroid vs steroid (POINT, NCT02556424) and implant vs ranibizumab vs methotrexate (MERIT), so any claim against Ozurdex rests on cross-trial reads. Cross-trial caveats: Xipere is week 24 from PEACHTREE (non-edema-selected uveitis with edema), vamikibart is week 16 with a split Phase 3 result, Ozurdex week 8 data come from a posterior uveitis study not an edema trial, and KSI-101 is open-label with n=41. Vamikibart sham response was 6% to 13%, so KSI-101's sham arm is the key unknown. Choice of Ozurdex over Xipere as the drug to beat is a judgment based on use and head-to-head wins; Xipere has the only edema label. Other randomized active-comparator studies found were withdrawn, terminated or tiny (NCT00846625, NCT01095809, NCT00371111, NCT00893854) and one systemic uveitis trial is ongoing (FOCUS NCT06258915, adalimumab vs mycophenolate, not yet recruiting, n=120, primary completion June 2027); NCT02929251, NCT03828019 and NCT04798755 compare systemic agents in uveitis generally with no confirmed macular edema endpoint. Vamikibart's Phase 2 DME trial (NCT05151731) used ranibizumab as comparator but is diabetic, not uveitic. Unverified: filed vamikibart dose, vamikibart 52-week numbers and safety rates, results of NCT02556424, the exact PEAK Pivotal Analysis 1 date, and whether the network meta-analysis effect sizes hold (abstract gave no numbers).",
+ "_challenged": false,
+ "_changes": []
+}

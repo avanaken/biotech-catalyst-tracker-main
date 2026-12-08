@@ -1,0 +1,287 @@
+{
+ "id": "heart-failure",
+ "drugToBeat": {
+  "drug": "empagliflozin (Jardiance)",
+  "company": "Boehringer Ingelheim / Eli Lilly",
+  "why": "Largest-selling HF-labelled brand (about $9.9bn in 2025, all indications) and the only drug with positive outcome trials at both ends of the ejection fraction range (EMPEROR-Reduced HR 0.75, EMPEROR-Preserved HR 0.79), once daily with no titration; dapagliflozin is equivalent on data but now generic."
+ },
+ "incumbentFlaw": "Benefit is a ceiling rather than a cure: in HFpEF the SGLT2 effect is only about a 21% relative reduction (HR 0.79; 13.8% of patients still had an event vs 17.1% on placebo), and no drug has shown a mortality gain on top of four-drug therapy since the SGLT2 inhibitors. Genital mycotic infections run about 4.1% vs 0.9% in diabetes pools, and many low-blood-pressure or low-EF patients still cannot tolerate full doses of the other three pillars.",
+ "scores": [
+  {
+   "drug": "empagliflozin",
+   "company": "Boehringer Ingelheim / Eli Lilly",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 5,
+   "note": "Two large Phase 3 trials: HR 0.75 in HFrEF (n=3,730) and 0.79 in HFpEF (n=5,988); fixed 10 mg once daily, no boxed warning."
+  },
+  {
+   "drug": "dapagliflozin",
+   "company": "AstraZeneca",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 5,
+   "note": "DAPA-HF HR 0.74 (n=4,744) and DELIVER HR 0.82 (n=6,263); same once-daily 10 mg profile, US generics from 2026."
+  },
+  {
+   "drug": "sacubitril/valsartan",
+   "company": "Novartis",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 5,
+   "note": "PARADIGM-HF HR 0.80 vs active enalapril with all-cause death HR 0.84; PARAGON-HF missed (rate ratio 0.87); twice daily, hypotension, angioedema, boxed fetal toxicity warning."
+  },
+  {
+   "drug": "omecamtiv mecarbil",
+   "company": "Cytokinetics",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 4,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "GALACTIC-HF (n=8,256) HR 0.92 with cardiovascular death HR 1.01; twice daily with plasma-level-guided dosing; no ischaemic or arrhythmia excess."
+  },
+  {
+   "drug": "ulacamten",
+   "company": "Cytokinetics",
+   "tracked": true,
+   "efficacy": 1,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "No patient data; AMBER-HFpEF is a roughly 60-patient Phase 2 with echo-guided dosing and a class risk of excess LVEF reduction."
+  },
+  {
+   "drug": "tirzepatide",
+   "company": "Eli Lilly",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "SUMMIT (n=731, obese HFpEF, 52 weeks) HR 0.62 (95% CI 0.41-0.95); discontinuation 6.3% vs 1.4%; weekly injection; no US HF label."
+  },
+  {
+   "drug": "finerenone",
+   "company": "Bayer",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "FINEARTS-HF (n=6,001) rate ratio 0.84 for total events; hyperkalaemia 14.0% vs 6.9% in pooled kidney trials; potassium check at 4 weeks."
+  },
+  {
+   "drug": "vericiguat",
+   "company": "Merck / Bayer",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "VICTORIA HR 0.90 but VICTOR missed (HR 0.93, p=0.22); hypotension 9.1% vs 7.9%; boxed embryo-fetal warning."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "BalanceD-HF (NCT06307652)",
+   "comparison": "Balcinrenone/dapagliflozin (15/10 mg or 40/10 mg) vs dapagliflozin 10 mg, HF with eGFR 20 to below 60 and recent HF event, n=4,005",
+   "status": "Active, not recruiting (registry update 18 Nov 2026)",
+   "readout": "Primary completion 16 Apr 2027 (estimate); topline likely H2 2027",
+   "result": "Not yet reported. Add-on design: tests the combination against its SGLT2 component, not two competing classes.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06307652"
+  },
+  {
+   "trial": "EASi-HF Preserved (NCT06424288)",
+   "comparison": "Vicadrostat plus empagliflozin vs placebo plus empagliflozin, LVEF 40% or higher, n=6,712",
+   "status": "Recruiting (registry update 12 Nov 2026)",
+   "readout": "Primary completion 22 May 2028 (estimate); results after that",
+   "result": "Not yet reported. Add-on design with empagliflozin in both arms.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06424288"
+  },
+  {
+   "trial": "NCT06915870 (single-centre, Pakistan)",
+   "comparison": "Empagliflozin 10 mg vs dapagliflozin 10 mg in HF patients with type 2 diabetes, n=108, 12 weeks, primary endpoint change in LVEF",
+   "status": "Completed 13 Jan 2025",
+   "readout": "Completed; no results posted on the registry",
+   "result": "Not reported on the registry; too small and short to settle an outcomes question.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06915870"
+  },
+  {
+   "trial": "APPLE TREE (NCT06642272)",
+   "comparison": "Empagliflozin vs dapagliflozin, pragmatic cluster-randomised in the electronic health record; conditions are type 2 diabetes, HF and CKD, n=17,200",
+   "status": "Recruiting (registry update Sep 2026)",
+   "readout": "Primary completion 31 Dec 2028 (estimate)",
+   "result": "Not yet reported. HF is one of three target conditions, so the HF subgroup may be underpowered.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06642272"
+  },
+  {
+   "trial": "PARADIGM-HF (registry id not checked)",
+   "comparison": "Sacubitril/valsartan vs enalapril, HFrEF LVEF 40% or below, n=8,442",
+   "status": "Completed (published 2014)",
+   "readout": "Reported Sep 2014",
+   "result": "Cardiovascular death or HF hospitalisation 21.8% vs 26.5% (HR 0.80); all-cause death HR 0.84. The one active-comparator win in the class, over an ACE inhibitor rather than a competing new drug.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25176015/"
+  },
+  {
+   "trial": "PARAGON-HF (registry id not checked)",
+   "comparison": "Sacubitril/valsartan vs valsartan, LVEF 45% or higher, n=4,822",
+   "status": "Completed (published 2019)",
+   "readout": "Reported Oct 2019",
+   "result": "Missed the primary endpoint (rate ratio 0.87, 95% CI 0.75-1.01).",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/31475794/"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "CYTK",
+   "assetId": "omecamtiv-mecarbil-hfref",
+   "drug": "omecamtiv mecarbil",
+   "status": "Not a candidate",
+   "evidenceGrade": "Indirect comparison",
+   "edge": "Neutral on blood pressure and potassium with no ischaemic or arrhythmia excess, so it could suit patients limited by hypotension or hyperkalaemia on standard therapy. A post hoc GALACTIC-HF signal at lower LVEF has never been tested prospectively.",
+   "against": "empagliflozin (and dapagliflozin as the equivalent SGLT2 inhibitor)",
+   "proofEvent": "COMET-HF (NCT06736574, n about 1,800, LVEF below 30%): interim at about 570 events, final at 850 or more events; success per the Royalty Pharma loan is composite HR below 0.85 with cardiovascular death HR below 1.0.",
+   "proofDate": "2027-12-31",
+   "proofDateLabel": "Interim late 2027 to Q1 2028 (estimate, not guided); final after May 2028",
+   "whatWouldDisprove": "A futility stop at the interim, or a final composite HR above 0.85 or cardiovascular death HR above 1.0, which would leave it well behind the SGLT2 inhibitors (HR 0.74 to 0.75). An NMA already puts SGLT2 inhibitors ahead of omecamtiv (risk ratio 0.80, 95% CI 0.72-0.88)."
+  },
+  {
+   "ticker": "CYTK",
+   "assetId": "ulacamten-hfpef",
+   "drug": "ulacamten",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Targets the hypercontractile HFpEF subset (LVEF 60% or higher), which no approved drug addresses directly; no efficacy or safety numbers exist.",
+   "against": "empagliflozin (HR 0.79 in HFpEF), with finerenone (rate ratio 0.84) and tirzepatide (HR 0.62, obese patients) as add-on benchmarks",
+   "proofEvent": "AMBER-HFpEF (NCT06793371, n about 60, 12 weeks) Cohort 1 dose-finding, safety and NT-proBNP data, then a Phase 3 design; BMS-986435 (n=227, primary completion 14 Dec 2026) reads out first and sets the class safety bar.",
+   "proofDate": "2027-12-31",
+   "proofDateLabel": "2027 (company estimate, not guided; registry still shows Sep 2026, which looks stale)",
+   "whatWouldDisprove": "LVEF falling below 40% or HF events in a cohort, no NT-proBNP or symptom signal at a tolerable dose, or a cleaner myosin inhibitor dataset from BMS."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "tirzepatide (Zepbound / Mounjaro)",
+   "company": "Eli Lilly",
+   "why": "SUMMIT showed HR 0.62 (95% CI 0.41-0.95) for cardiovascular death or worsening HF in obese HFpEF, the largest effect in the class, but from 731 patients over 52 weeks, with 6.3% vs 1.4% drug discontinuation and no US HF label as of Nov 2026."
+  },
+  {
+   "drug": "dapagliflozin (Farxiga)",
+   "company": "AstraZeneca",
+   "why": "Matches empagliflozin on efficacy (DAPA-HF HR 0.74, DELIVER HR 0.82), is now generic in the US and has a broad HF label, so it may be the practical standard even if not the largest brand."
+  },
+  {
+   "drug": "vicadrostat + empagliflozin",
+   "company": "Boehringer Ingelheim",
+   "why": "EASi-HF Preserved (n=6,712) is the largest add-on-to-SGLT2 outcome trial in HFpEF/HFmrEF, with empagliflozin in both arms; primary completion May 2028."
+  },
+  {
+   "drug": "BMS-986435 (MYK-224)",
+   "company": "Bristol Myers Squibb",
+   "why": "Same hypercontractility approach as ulacamten with 227 patients enrolled in a Phase 2a (primary completion 14 Dec 2026, safety endpoints only), so it is ahead of ulacamten."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov COMET-HF NCT06736574 (arms: omecamtiv vs placebo, primary completion Sep 2027 est., updated 19 Nov 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT06736574",
+   "date": "2026-11-19"
+  },
+  {
+   "name": "ClinicalTrials.gov AMBER-HFpEF NCT06793371 (three cohorts vs placebo, n=60)",
+   "url": "https://clinicaltrials.gov/study/NCT06793371",
+   "date": "2026-08-27"
+  },
+  {
+   "name": "ClinicalTrials.gov BalanceD-HF NCT06307652 (active comparator dapagliflozin)",
+   "url": "https://clinicaltrials.gov/study/NCT06307652",
+   "date": "2026-11-18"
+  },
+  {
+   "name": "ClinicalTrials.gov EASi-HF Preserved NCT06424288",
+   "url": "https://clinicaltrials.gov/study/NCT06424288",
+   "date": "2026-11-12"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06915870 empagliflozin vs dapagliflozin in HF",
+   "url": "https://clinicaltrials.gov/study/NCT06915870"
+  },
+  {
+   "name": "ClinicalTrials.gov APPLE TREE NCT06642272 empagliflozin vs dapagliflozin",
+   "url": "https://clinicaltrials.gov/study/NCT06642272"
+  },
+  {
+   "name": "ClinicalTrials.gov AURORA-HFpEF BMS-986435 NCT06122779",
+   "url": "https://clinicaltrials.gov/study/NCT06122779",
+   "date": "2026-07-30"
+  },
+  {
+   "name": "ClinicalTrials.gov FINALITY-HF NCT06033950",
+   "url": "https://clinicaltrials.gov/study/NCT06033950"
+  },
+  {
+   "name": "Network meta-analysis of new HFrEF drugs including omecamtiv (PubMed 35054042)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35054042/",
+   "date": "2022"
+  },
+  {
+   "name": "Modern HFrEF therapies in subgroups, network meta-analysis (PubMed 39284285)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39284285/",
+   "date": "2024"
+  },
+  {
+   "name": "Finerenone, SGLT2 inhibitors, RASi and ARNI in HFpEF/HFmrEF, network meta-analysis (PubMed 42222151)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42222151/",
+   "date": "2026"
+  },
+  {
+   "name": "GALACTIC-HF, N Engl J Med (PubMed 33185990)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33185990/",
+   "date": "2020-11-13"
+  },
+  {
+   "name": "PARADIGM-HF, N Engl J Med (PubMed 25176015)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25176015/",
+   "date": "2014-09-11"
+  },
+  {
+   "name": "PARAGON-HF, N Engl J Med (PubMed 31475794)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31475794/",
+   "date": "2019-10-24"
+  },
+  {
+   "name": "EMPEROR-Reduced, N Engl J Med (PubMed 32865377)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32865377/",
+   "date": "2020-10-08"
+  },
+  {
+   "name": "EMPEROR-Preserved, N Engl J Med (PubMed 34449189)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34449189/",
+   "date": "2021-10-14"
+  },
+  {
+   "name": "SUMMIT tirzepatide HFpEF, N Engl J Med (PubMed 39555826)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39555826/",
+   "date": "2025-01-30"
+  },
+  {
+   "name": "Cytokinetics Q3 2026 results summary (secondary: transcript and analyst summaries; official release not fetched)",
+   "url": "https://quartr.com/events/cytokinetics-inc-cytk-q3-2026_ofcgjPN8",
+   "date": "2026-11-04"
+  },
+  {
+   "name": "Class record: heart-failure.json (fact-checked, 25 Nov 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT06736574"
+  }
+ ],
+ "notes": "No randomized trial compares omecamtiv mecarbil or ulacamten with another active drug; ClinicalTrials.gov lists only placebo arms for omecamtiv (COMET-HF, METEORIC-HF) and ulacamten. The only head-to-head data are PARADIGM-HF and PARAGON-HF (sacubitril/valsartan vs ACE inhibitor or ARB) and trials with an SGLT2 inhibitor in both arms; the two empagliflozin vs dapagliflozin trials found are a 108-patient single-centre study with no posted results and the pragmatic APPLE TREE (HF is one of three conditions). The best indirect evidence is a 2022 network meta-analysis giving SGLT2 inhibitors vs omecamtiv a risk ratio of 0.80 (0.72-0.88); it reports risk ratios, not hazard ratios, and was not re-derived here. A 2026 HFpEF network meta-analysis reports odds ratios only and no composite, so it was not used for scores. All efficacy comparisons are cross-trial: sacubitril/valsartan was tested against enalapril, not placebo; GALACTIC-HF and VICTORIA ran 2016-2020 on lighter background therapy; SUMMIT is a small obese-only trial; finerenone's figure is a total-event rate ratio. Unverified: the GALACTIC-HF benefit at lower ejection fraction (the PubMed abstract reports no subgroup, the class record calls it post hoc); registry ids for PARADIGM-HF and PARAGON-HF were not checked; the omecamtiv proof date is an estimate because the company does not guide interim or final timing (registry says Sep 2027, company statements imply later); the Q3 2026 Cytokinetics release was not fetched and Q3 details come from secondary summaries (Cohort 1 enrolment on track for Q4 2026, COMET-HF enrolment through 2027). Judgement calls: empagliflozin is chosen as drug to beat on share and breadth over dapagliflozin; omecamtiv is rated Not a candidate because its claim is a niche add-on with a 0.92 vs 0.74-0.75 gap, not best in class; balcinrenone/dapagliflozin and sacubitril/valsartan are left out of other contenders because the first has no data yet and the second is established in HFrEF but not in HFpEF.",
+ "_challenged": false,
+ "_changes": []
+}

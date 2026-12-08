@@ -1,0 +1,595 @@
+{
+ "id": "hemoglobinopathies-pk-deficiency",
+ "name": "Thalassemia, sickle cell disease and PK deficiency",
+ "area": "Hematology",
+ "definition": "Inherited red blood cell disorders that cause chronic hemolytic anemia: alpha- and beta-thalassemia (reduced globin chain production), sickle cell disease (abnormal hemoglobin S that polymerizes and blocks blood vessels) and pyruvate kinase (PK) deficiency (an enzyme defect that starves red cells of energy). Patients may be transfusion-dependent or non-transfusion-dependent.",
+ "epidemiology": "Sickle cell disease affects about 100,000 people in the US (CDC, based on 2010 studies) and millions worldwide, mostly in sub-Saharan Africa. Thalassemia affects a few thousand transfusion-dependent patients in the US and Europe plus a larger non-transfusion-dependent group, with most of the burden in South and Southeast Asia and the Middle East (patient counts unverified, from memory). PK deficiency is ultra-rare: about 51 cases per million by gene frequency (Wikipedia), with a few thousand diagnosed patients in the US and Europe (unverified).",
+ "standardOfCare": "Thalassemia: regular red cell transfusions with iron chelation, luspatercept (injection) for transfusion-dependent beta-thalassemia, mitapivat (oral, approved Dec 2025) for alpha- and beta-thalassemia, and the gene therapies Casgevy and Zynteglo for a small transfusion-dependent subset. Sickle cell disease: hydroxyurea first, then L-glutamine or crizanlizumab (whose confirmatory trial missed), transfusion, and one-time gene therapy (Casgevy, Lyfgenia) or stem cell transplant for severe disease; voxelotor was withdrawn worldwide in Sept 2024. PK deficiency: transfusion, splenectomy and mitapivat, the only approved disease-modifying drug (Feb 2022).",
+ "standardOfCareShort": "Transfusion, hydroxyurea, luspatercept, mitapivat, gene therapy",
+ "marketSize": "The class has no published total. In the first nine months of 2026 Reblozyl (luspatercept, thalassemia plus myelodysplastic syndromes) had $2,040 million of sales (Q3 $750 million), Casgevy $218.5 million (Q3 $99.2 million) and mitapivat $120.9 million (Q3 $55.4 million, all three indications). Emmaus, maker of Endari, reported $12.5 million of total net revenue in 2025.",
+ "unmetNeed": "Sickle cell disease lacks an approved oral, once-daily drug with a proven fall in pain crises, and gene therapy needs myeloablative busulfan conditioning, which limits uptake. Transfusion-dependent thalassemia has no option that cuts transfusions in most patients short of gene therapy, and PK deficiency has nothing beyond mitapivat for patients who do not respond.",
+ "drugs": [
+  {
+   "drug": "mitapivat (thalassemia)",
+   "brand": "AQVESME",
+   "company": "Agios Pharmaceuticals",
+   "ticker": "AGIO",
+   "tracked": true,
+   "trackedTicker": "AGIO",
+   "mechanism": "Oral allosteric activator of red cell pyruvate kinase (PKR) that raises ATP and extends red cell survival.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA approved 23 Dec 2025 for adults and launched late Jan 2026 under a REMS; EU approved 22 May 2026. Pediatric Phase 3 trials (ENERGIZE-Kids) have primary completion in 2029.",
+   "dosing": "Oral, 100 mg twice daily",
+   "keyTrial": "ENERGIZE (Phase 3, n=194, non-transfusion-dependent, mitapivat versus placebo 2:1, 24 weeks) and ENERGIZE-T (Phase 3, n=258, transfusion-dependent, 2:1 versus placebo, 48 weeks)",
+   "efficacy": "ENERGIZE: hemoglobin response (average rise of 1.0 g/dL or more, weeks 12-24) 42.3% versus 1.6%, adjusted difference 40.9 points, p<0.0001. ENERGIZE-T: transfusion reduction response (50% or greater cut in units over any 12 weeks) 30.4% versus 12.6%, adjusted difference 17.6 points, p=0.0003.",
+   "safety": "Boxed warning for hepatocellular injury (5 cases across the trials, 2 serious, all within 6 months); available only through the AQVESME REMS with liver tests every 4 weeks for 24 weeks. Headache 24.9% and insomnia 24.3% (versus 10.8% and 8.8% on placebo); the label reports permanent discontinuation for adverse reactions of 1.3%, while ENERGIZE-T all-cause adverse event discontinuation was 6% versus 1% (company record, unverified against the publication).",
+   "differentiation": "Only oral drug approved for both transfusion-dependent and non-transfusion-dependent, alpha- and beta-thalassemia.",
+   "annualSalesUSDm": 222,
+   "salesYear": "Q3 2026 x4 run-rate ($55.4 million); all mitapivat indications and regions combined, Agios does not split by indication; nine months 2026 $120.9 million",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d4e2654-1636-0d01-e063-6394a90af303"
+  },
+  {
+   "drug": "mitapivat (sickle cell disease)",
+   "brand": "Not announced",
+   "company": "Agios Pharmaceuticals",
+   "ticker": "AGIO",
+   "tracked": true,
+   "trackedTicker": "AGIO",
+   "mechanism": "Activates red cell pyruvate kinase to raise ATP and lower 2,3-diphosphoglycerate, reducing hemoglobin S polymerization, sickling and hemolysis.",
+   "modality": "Small molecule",
+   "status": "Filed",
+   "statusDetail": "sNDA for accelerated approval under Priority Review; FDA decision (PDUFA date) moved from 1 Nov 2026 to 1 Feb 2027 after the FDA classed Agios' response on a REMS as a major amendment; REMS and labeling still under discussion.",
+   "dosing": "Oral, 100 mg twice daily",
+   "keyTrial": "RISE UP (Phase 3, NCT05031780, n=207, ages 16 and older with 2 to 10 crises in the prior year, mitapivat versus placebo 2:1, 52 weeks)",
+   "efficacy": "Hemoglobin response (average rise of 1.0 g/dL or more, weeks 24-52) 41% versus 3%, p<0.0001. Annualized pain-crisis rate 2.6 versus 3.1, p=0.1213, so the co-primary endpoint missed; fatigue score did not improve (p=0.71, company record).",
+   "safety": "Serious adverse events 20% versus 29% on placebo; discontinuation for adverse events 4.3% versus 2.9% and 3 deaths versus 2, none judged related (company record). No thalassemia-style liver injury signal in the trial or extension data to 9 Oct 2026.",
+   "differentiation": "Earliest oral pyruvate kinase activator likely to reach sickle cell patients, but it raised hemoglobin without a proven fall in pain crises.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed in this indication",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42913682"
+  },
+  {
+   "drug": "mitapivat (PK deficiency)",
+   "brand": "PYRUKYND",
+   "company": "Agios Pharmaceuticals",
+   "ticker": "AGIO",
+   "tracked": true,
+   "trackedTicker": "AGIO",
+   "mechanism": "Activates mutant and wild-type red cell pyruvate kinase to restore glycolysis and ATP, reducing hemolysis.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA approved 17 Feb 2022 for adults; also approved in the EU and Great Britain. The US label says pediatric use is not established.",
+   "dosing": "Oral, 5 mg twice daily titrated to 20 or 50 mg twice daily; taper on stopping",
+   "keyTrial": "ACTIVATE (Phase 3, n=80, not regularly transfused, 1:1 versus placebo) and ACTIVATE-T (single arm, n=27, regularly transfused)",
+   "efficacy": "ACTIVATE: hemoglobin response (sustained rise of 1.5 g/dL or more) 40% versus 0%, p<0.0001, mean change +1.7 versus -0.1 g/dL. ACTIVATE-T: 33% cut transfusions by a third or more and 22% became transfusion-free.",
+   "safety": "Warnings for acute hemolysis on abrupt stopping and for hepatocellular injury seen at higher doses in another condition (liver tests monthly for 6 months). Back pain 15% versus 8%, arthralgia 10% versus 5%, hypertriglyceridemia 8% versus 3%; serious adverse reactions 10%; no REMS in this indication.",
+   "differentiation": "Only approved disease-modifying treatment for PK deficiency; the alternatives are transfusion and splenectomy.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Included in the combined mitapivat line (Agios does not split sales by indication)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ccee896-e313-4c6c-9674-b4746ada0a90"
+  },
+  {
+   "drug": "luspatercept",
+   "brand": "REBLOZYL",
+   "company": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Activin receptor ligand trap that promotes late-stage red cell maturation.",
+   "modality": "Fusion protein (injection)",
+   "status": "Approved",
+   "statusDetail": "FDA approved Nov 2019 for adults with beta-thalassemia needing regular transfusions (not non-transfusion-dependent disease; pediatric use not established); alpha-thalassemia Phase 2 (NCT05664737, n=189) primary completion 16 Jul 2027; new thalassemia data at ASH 12-15 Dec 2026.",
+   "dosing": "Subcutaneous, 1 mg/kg every 3 weeks, raised to 1.25 mg/kg if no response",
+   "keyTrial": "BELIEVE (Phase 3, n=336, transfusion-dependent beta-thalassemia, 2:1 versus placebo, 48 weeks)",
+   "efficacy": "Transfusion burden reduction of 33% or more (weeks 13-24) in 21.0% versus 4.5%, difference 16.5 points, p<0.0001; 50% or greater reduction in 7.1% versus 1.8% (weeks 13-24) and 10.3% versus 0.9% (weeks 37-48).",
+   "safety": "Thromboembolic events 3.6%, bone pain 20% versus 8%, hypertension 8% versus 3%; permanent discontinuation for adverse reactions 5.4%; no boxed warning.",
+   "differentiation": "Established standard for transfusion-dependent beta-thalassemia since 2019, but injected every 3 weeks and not labeled for non-transfusion-dependent disease.",
+   "annualSalesUSDm": 2720,
+   "salesYear": "First nine months of 2026 ($2,040 million) annualised; includes myelodysplastic syndromes",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8"
+  },
+  {
+   "drug": "exagamglogene autotemcel",
+   "brand": "CASGEVY",
+   "company": "Vertex Pharmaceuticals / CRISPR Therapeutics",
+   "ticker": "VRTX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "CRISPR-Cas9 edit of the BCL11A erythroid enhancer that restores fetal hemoglobin.",
+   "modality": "Ex vivo gene-edited cell therapy",
+   "status": "Approved",
+   "statusDetail": "FDA approved Dec 2023 (sickle cell disease) and Jan 2024 (transfusion-dependent beta-thalassemia); label extended to age 2 and older in July 2026.",
+   "dosing": "One-time infusion after intravenous busulfan myeloablative conditioning",
+   "keyTrial": "Single-arm trials: sickle cell disease n=44 infused (31 evaluable, age 12 and older) and transfusion-dependent beta-thalassemia n=52 infused (35 evaluable); smaller pediatric trials ages 5 to 11",
+   "efficacy": "Sickle cell disease: 29/31 (93.5%) free of severe pain crises for 12 consecutive months. Transfusion-dependent beta-thalassemia: 32/35 (91.4%) transfusion-independent for 12 consecutive months.",
+   "safety": "Grade 3/4 mucositis 86% (sickle cell) and 71% (thalassemia) and neutropenia and thrombocytopenia in all patients, from busulfan; serious adverse reactions 45% (sickle cell) and 33% (thalassemia); veno-occlusive disease 2% to 10%; hemophagocytic lymphohistiocytosis 2% in thalassemia, with one death after VOD and HLH; no boxed warning.",
+   "differentiation": "One-time therapy with a label down to age 2 in both diseases, but it needs myeloablative conditioning.",
+   "annualSalesUSDm": 397,
+   "salesYear": "Q3 2026 ($99.2 million) x4 run-rate; nine months $218.5 million",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c3e12ad-e2fe-4d3f-a630-ea7364d9e846"
+  },
+  {
+   "drug": "lovotibeglogene autotemcel",
+   "brand": "LYFGENIA",
+   "company": "Genetix Biotherapeutics (formerly bluebird bio)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Lentiviral addition of an anti-sickling beta-globin gene (HbAT87Q).",
+   "modality": "Ex vivo gene therapy",
+   "status": "Approved",
+   "statusDetail": "FDA approved Dec 2023 for sickle cell disease, age 12 and older.",
+   "dosing": "One-time infusion after intravenous busulfan myeloablative conditioning",
+   "keyTrial": "Study 1-C (single arm, open label; 32 in the efficacy population with at least 4 vaso-occlusive events in the prior 24 months, 45 in the safety population)",
+   "efficacy": "Complete resolution of vaso-occlusive events (6-18 months after infusion) 28/32 (88%); complete resolution of severe events 30/32 (94%).",
+   "safety": "Boxed warning for hematologic malignancy (2 acute myeloid leukemia cases with an earlier version of the product, 1 myelodysplastic syndrome); grade 3 or higher stomatitis 71%, thrombocytopenia 69%, febrile neutropenia 44%; serious adverse events 73%.",
+   "differentiation": "Gene addition approach that carries a boxed malignancy warning, which Casgevy does not (cross-trial, different products and follow-up).",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed (private company)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d1b475e-5781-2bd1-e063-6294a90a7311"
+  },
+  {
+   "drug": "betibeglogene autotemcel",
+   "brand": "ZYNTEGLO",
+   "company": "Genetix Biotherapeutics (formerly bluebird bio)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Lentiviral addition of a functional beta-globin gene.",
+   "modality": "Ex vivo gene therapy",
+   "status": "Approved",
+   "statusDetail": "FDA approved Aug 2022 for adults and children with beta-thalassemia needing regular transfusions (EU withdrawal in 2022, unverified).",
+   "dosing": "One-time infusion after busulfan myeloablative conditioning",
+   "keyTrial": "Two Phase 3 single-arm studies (n=23 and n=18; 41 treated)",
+   "efficacy": "Transfusion independence in 32/36 evaluable patients (89%; 95% CI 74-97), median hemoglobin 11.5 g/dL during independence.",
+   "safety": "Serious adverse reactions 37%; grade 3 or higher mucositis 63%, febrile neutropenia 51%, veno-occlusive liver disease 7%; no boxed warning but lifelong monitoring for vector-related insertional oncogenesis.",
+   "differentiation": "One-time option for transfusion-dependent beta-thalassemia with a smaller commercial presence than Casgevy.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed (private company)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86931613-c262-47f5-8202-bc31fa69ad3d"
+  },
+  {
+   "drug": "etavopivat",
+   "brand": "Not yet named",
+   "company": "Novo Nordisk (acquired from Forma Therapeutics)",
+   "ticker": "NVO",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral red cell pyruvate kinase (PKR) activator that raises ATP and lowers 2,3-diphosphoglycerate.",
+   "modality": "Small molecule",
+   "status": "Filed",
+   "statusDetail": "NDA and EU application submitted, announced by Novo on 12-13 Nov 2026; Novo expects FDA action in 2027 without giving a date. FDA granted Fast Track, Rare Pediatric Disease and Orphan designations.",
+   "dosing": "Oral, 400 mg once daily",
+   "keyTrial": "HIBISCUS (Phase 2/3, NCT04624659; Phase 3 portion n=385, ages 12 and older, 2-15 crises in prior year, versus placebo, 52 weeks)",
+   "efficacy": "Annualized pain-crisis rate down 27% versus placebo at week 52 and median time to first crisis 38.4 versus 20.9 weeks; hemoglobin response (rise above 1 g/dL, week 24) 48.7% versus 7.2%. Topline only, no p-values or absolute crisis rates published.",
+   "safety": "Topline safety described as consistent with earlier etavopivat studies; no adverse event rates disclosed.",
+   "differentiation": "Same class as mitapivat but dosed once daily and reported to meet both co-primary endpoints.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=920485"
+  },
+  {
+   "drug": "hydroxyurea",
+   "brand": "SIKLOS, DROXIA, generics",
+   "company": "Multiple (Siklos: Medunik/Theravia)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Ribonucleotide reductase inhibitor that raises fetal hemoglobin.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "First-line therapy for sickle cell anemia for decades; Siklos approved 2017 for age 2 and older.",
+   "dosing": "Oral, once daily, titrated up to 35 mg/kg/day",
+   "keyTrial": "Siklos label: ESCORT-HU (single arm; safety population 405 children and 1,077 adults); original placebo-controlled MSH trial (1995) cut crises by about 44% (unverified, from memory)",
+   "efficacy": "ESCORT-HU adults: patients with at least one vaso-occlusive episode fell from 63.8% to 38.4% after 12 months; median fetal hemoglobin rose from 5.2% to 14.2% (about 6 months).",
+   "safety": "Boxed warning for myelosuppression and malignancy; neutropenia 4.6% (adults) to 13% (children); blood counts every 2 weeks during titration.",
+   "differentiation": "Low-cost generic first-line standard with long-term safety experience, but under-used.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not tracked (generic market); 0 is a placeholder",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76957c0d-0f98-4376-bb06-eee651adc09d"
+  },
+  {
+   "drug": "crizanlizumab",
+   "brand": "ADAKVEO",
+   "company": "Novartis",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Monoclonal antibody against P-selectin that blocks red cell and platelet adhesion to the vessel wall.",
+   "modality": "Monoclonal antibody (infusion)",
+   "status": "Approved",
+   "statusDetail": "FDA approved Nov 2019 for age 16 and older; the confirmatory STAND trial did not confirm benefit and the label says efficacy was evaluated but not established.",
+   "dosing": "Intravenous, 5 mg/kg over 30 minutes at weeks 0 and 2, then every 4 weeks",
+   "keyTrial": "SUSTAIN (Phase 2, 52 weeks, 5 mg/kg n=67 versus placebo n=65) and STAND (Phase 3, 5 mg/kg n=84 versus placebo n=85)",
+   "efficacy": "SUSTAIN: median annualized crisis rate 1.63 versus 2.98 (p=0.010). STAND: adjusted annualized rate 2.49 versus 2.30 (rate ratio 1.08, not significant).",
+   "safety": "SUSTAIN: arthralgia 18% versus 8%, nausea 18% versus 11%, back pain 15% versus 11%; infusion-related reactions 3% (SUSTAIN) and 7% (STAND).",
+   "differentiation": "Only approved sickle cell antibody, but the confirmatory trial missed and monthly infusions limit use.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not retrieved this session; 0 is a placeholder",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b2b7f8b4-fe9a-4a86-8129-9e43f99a20c6"
+  },
+  {
+   "drug": "L-glutamine",
+   "brand": "ENDARI",
+   "company": "Emmaus Life Sciences",
+   "ticker": "EMMA",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Amino acid that raises NAD redox capacity in sickle red cells, reducing oxidative damage.",
+   "modality": "Oral powder",
+   "status": "Approved",
+   "statusDetail": "FDA approved July 2017 for age 5 and older; Emmaus reports US generic competition eroding sales in 2026.",
+   "dosing": "Oral powder in food or drink, twice daily (5, 10 or 15 g per dose by weight)",
+   "keyTrial": "Phase 3 NCT01179217 (n=230 with 2 or more crises in the prior year, 48 weeks, versus placebo; 152 versus 78 analyzed)",
+   "efficacy": "Median crises 3 versus 4; median hospitalizations 2 versus 3; acute chest syndrome 8.6% versus 23.1%; crisis rate ratio 0.75 (95% CI 0.62-0.90; 0.55-1.01 with a second method).",
+   "safety": "Constipation 21%, nausea 19%, headache 18%; discontinuation for adverse reactions 2.7%; 3 deaths versus none, judged unrelated.",
+   "differentiation": "Well-tolerated oral add-on with a modest benefit and a twice-daily powder regimen.",
+   "annualSalesUSDm": 13,
+   "salesYear": "2025; Emmaus total net revenue of $12.5 million, mostly Endari (not split)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5a783f4-12ef-4326-8faa-40018e45ba3b"
+  },
+  {
+   "drug": "osivelotor",
+   "brand": "Not named",
+   "company": "Pfizer",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Next-generation hemoglobin S polymerization inhibitor that increases hemoglobin oxygen affinity (successor to voxelotor).",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "Phase 2/3 (NCT05431088, n=389) recruiting; primary completion estimated 30 Dec 2030.",
+   "dosing": "Oral, once daily (dose not verified this session)",
+   "keyTrial": "Phase 2/3 NCT05431088: Part A dose finding in adults; Part B with 48-week co-primary endpoints (design details beyond the registry unverified)",
+   "efficacy": "No controlled data disclosed; Part B co-primary endpoints are hemoglobin response at week 48 and annualized pain-crisis rate through week 48.",
+   "safety": "No safety data retrieved; the class carries the withdrawal history of voxelotor.",
+   "differentiation": "Same mechanism as voxelotor, which Pfizer withdrew worldwide in Sept 2024 amid excess deaths and more crises, now in a 48-week controlled trial.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05431088"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Reduction in annualized sickle cell pain-crisis rate versus placebo in Phase 3 trials, 48 to 52 weeks",
+   "unit": "%",
+   "higherIsBetter": true,
+   "caveat": "All four are placebo-controlled Phase 3 trials, but the etavopivat figure is an unpublished topline with no p-value, L-glutamine counted crises over 48 weeks with a 2017-era design (its second statistical method had a confidence interval reaching 1.01), mitapivat missed significance, and populations and crisis definitions differ. Negative values mean the drug arm had more crises. Hydroxyurea and gene therapies are excluded because they lack comparable placebo-controlled rates.",
+   "values": [
+    {
+     "drug": "etavopivat",
+     "value": 27,
+     "note": "HIBISCUS Phase 3 portion, week 52, topline, p-value not published"
+    },
+    {
+     "drug": "L-glutamine",
+     "value": 25,
+     "note": "Phase 3 NCT01179217, 48 weeks, rate ratio 0.75"
+    },
+    {
+     "drug": "mitapivat (sickle cell disease)",
+     "value": 14,
+     "note": "RISE UP, 52 weeks: 2.62 versus 3.05 per year, p=0.1213, not significant"
+    },
+    {
+     "drug": "crizanlizumab",
+     "value": -8,
+     "note": "STAND Phase 3: 2.49 versus 2.30 per year, rate ratio 1.08, not significant (Phase 2 SUSTAIN median rate was 45% lower)"
+    }
+   ]
+  },
+  {
+   "name": "Permanent discontinuation due to adverse reactions in pivotal controlled trials (FDA label)",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Values are the adverse reaction discontinuation rates in the FDA labels for the active arm, not placebo-adjusted, across different diseases and durations (48 weeks for BELIEVE and L-glutamine, pooled 24 and 48 weeks for AQVESME). RISE UP (4.3% all-cause adverse events) and ENERGIZE-T (6% all-cause) are excluded because they use a different definition.",
+   "values": [
+    {
+     "drug": "mitapivat (thalassemia)",
+     "value": 1.3,
+     "note": "AQVESME label, pooled ENERGIZE and ENERGIZE-T"
+    },
+    {
+     "drug": "L-glutamine",
+     "value": 2.7,
+     "note": "Endari label, Phase 3, 48 weeks (5 of 187)"
+    },
+    {
+     "drug": "luspatercept",
+     "value": 5.4,
+     "note": "Reblozyl label, BELIEVE, 48 weeks"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "AGIO",
+   "assetId": "mitapivat-thalassemia",
+   "drug": "mitapivat (thalassemia)",
+   "verdict": "Differentiated",
+   "summary": "AQVESME is the only oral drug approved for both transfusion-dependent and non-transfusion-dependent alpha- and beta-thalassemia, and it is selling (619 cumulative completed start forms by 30 Sep 2026, about 75% still on therapy at 6 months). The transfusion-dependent benefit is modest, and the boxed liver warning with a REMS adds friction.",
+   "efficacyVs": "Non-transfusion-dependent: 42.3% versus 1.6% hemoglobin response, and luspatercept is not labeled for that group. Transfusion-dependent: 30.4% versus 12.6% had a 50% or greater transfusion cut, an 18-point gap; luspatercept's BELIEVE used a 33% threshold (21.0% versus 4.5%, 16.5 points), so the two are not directly comparable, and Casgevy gave 91% transfusion independence in 35 evaluable patients.",
+   "safetyVs": "Boxed hepatocellular injury warning with liver tests every 4 weeks for 24 weeks and a REMS; luspatercept has no boxed warning but a 3.6% thromboembolic rate and bone pain, and gene therapy requires busulfan conditioning.",
+   "convenienceVs": "Oral twice daily versus a luspatercept injection every 3 weeks and one-time but hospital-based gene therapy; the REMS and liver monitoring offset some of the oral advantage.",
+   "timingAndCommercial": "Launched late Jan 2026, six years after luspatercept entered transfusion-dependent beta-thalassemia (Reblozyl nine-month 2026 sales $2,040 million, including myelodysplastic syndromes). Total mitapivat revenue was $55.4 million in Q3 2026 across all indications; Agios owns worldwide rights and targets non-GAAP profitability in 2028.",
+   "whatWouldChangeView": "Persistence beyond 12 months, new liver injury cases, or luspatercept alpha-thalassemia Phase 2 data (primary completion July 2027) that erodes the alpha-thalassemia niche would change the view."
+  },
+  {
+   "ticker": "AGIO",
+   "assetId": "mitapivat-sickle-cell",
+   "drug": "mitapivat (sickle cell disease)",
+   "verdict": "Behind",
+   "summary": "RISE UP raised hemoglobin (41% versus 3%) but missed the pain-crisis co-primary (2.6 versus 3.1 per year, p=0.1213). Etavopivat reported a 27% crisis reduction and 48.7% hemoglobin response with once-daily dosing and was filed in Nov 2026, but its data are topline only. Mitapivat's edge is timing, with an FDA decision on 1 Feb 2027, and it may launch with a REMS.",
+   "efficacyVs": "Mitapivat cut crises by about 14% (not significant) against etavopivat's 27% (topline, no p-value); hemoglobin response rates (41% versus 48.7%) use different windows and thresholds and are not directly comparable. Crizanlizumab missed its Phase 3 confirmation and L-glutamine shows a modest benefit, while Casgevy gave 93.5% freedom from severe crises in 31 evaluable patients.",
+   "safetyVs": "Serious adverse events 20% versus 29% on placebo and no liver injury pattern so far; etavopivat has not disclosed adverse event rates, and gene therapies carry busulfan toxicity and, for Lyfgenia, a boxed malignancy warning.",
+   "convenienceVs": "Twice-daily oral dosing versus once-daily etavopivat; both are easier than monthly crizanlizumab infusions or one-time gene therapy that requires conditioning.",
+   "timingAndCommercial": "FDA decision 1 Feb 2027 under accelerated approval, roughly 5 to 9 months before etavopivat (estimate; Novo gives only 2027). Accelerated approval rests on hemoglobin, the confirmatory REIGNITE trial (transfusion-free endpoint) does not complete until Aug 2029, and Agios stopped tebapivat in sickle cell in July 2026, leaving no second sickle cell asset.",
+   "whatWouldChangeView": "A clean label without a REMS, full etavopivat data showing a weaker effect or safety problems, or RISE UP extension data tying hemoglobin response to fewer crises would improve the view; a complete response letter or a REMS requirement would worsen it."
+  },
+  {
+   "ticker": "AGIO",
+   "assetId": "mitapivat-pk-deficiency",
+   "drug": "mitapivat (PK deficiency)",
+   "verdict": "Differentiated",
+   "summary": "PYRUKYND is the only approved disease-modifying drug for adult PK deficiency, so it has no direct competitor; the alternatives are transfusion and splenectomy. The market is ultra-rare and the pediatric program had mixed results.",
+   "efficacyVs": "No head-to-head comparator exists; ACTIVATE showed a 40% versus 0% hemoglobin response and ACTIVATE-T showed 33% with a transfusion reduction and 22% transfusion-free. Transfusion and splenectomy do not correct the enzyme defect.",
+   "safetyVs": "Acute hemolysis on abrupt stopping and liver injury warnings (monthly liver tests for 6 months) are managed without a REMS, compared with transfusion-related iron overload and surgical risk for the alternatives.",
+   "convenienceVs": "Oral twice-daily tablet versus periodic transfusions or splenectomy, though dose tapering is required when stopping.",
+   "timingAndCommercial": "Approved Feb 2022; Agios does not split revenue by indication. Rocket's RP-L301 gene therapy has a completed 4-patient Phase 1 and a Phase 2 listed as suspended on ClinicalTrials.gov (April 2026 update), so no near-term entrant. Pediatric trials gave mixed results (ACTIVATE-Kids met its primary endpoint in Feb 2025, ACTIVATE-KidsT missed in Aug 2024, per company record) and the US label is still adult only.",
+   "whatWouldChangeView": "A pediatric label expansion, a disclosed patient count, or a gene therapy re-entering pivotal testing would change the view."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-12",
+   "dateLabel": "12 Dec 2026",
+   "company": "Beam Therapeutics",
+   "drug": "risto-cel (BEAM-101)",
+   "event": "Oral presentation of updated BEACON data at ASH (49 treated as of 20 Oct 2026, 31 with completed efficacy follow-up; Nov 2026 topline met the primary endpoint of freedom from severe pain crises for 12 months).",
+   "whyItMatters": "A base-edited one-time sickle cell therapy that could challenge Casgevy and strengthens the curative alternative to mitapivat."
+  },
+  {
+   "date": "2026-12-13",
+   "dateLabel": "12-15 Dec 2026",
+   "company": "Bristol Myers Squibb",
+   "drug": "luspatercept (Reblozyl)",
+   "event": "Alpha- and beta-thalassemia data at ASH.",
+   "whyItMatters": "Any alpha-thalassemia signal would challenge AQVESME's position as the only approved drug in that niche."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Year-end 2026 (estimate)",
+   "company": "Beam Therapeutics",
+   "drug": "risto-cel",
+   "event": "BLA submission planned as early as year-end 2026.",
+   "whyItMatters": "Starts the clock on a third approved gene therapy for sickle cell disease."
+  },
+  {
+   "date": "2027-06-12",
+   "dateLabel": "Mid-2027 (estimate)",
+   "company": "Novo Nordisk",
+   "drug": "etavopivat",
+   "event": "Full HIBISCUS data at a medical meeting and journal publication (Novo says 'future conference'; estimated at the EHA congress).",
+   "whyItMatters": "First look at p-values and adverse event rates for the once-daily competitor to mitapivat in sickle cell disease."
+  },
+  {
+   "date": "2027-07-16",
+   "dateLabel": "16 Jul 2027",
+   "company": "Bristol Myers Squibb",
+   "drug": "luspatercept (Reblozyl)",
+   "event": "Primary completion of the Phase 2 alpha-thalassemia study (NCT05664737, n=189).",
+   "whyItMatters": "Could extend Reblozyl into alpha-thalassemia, where AQVESME is currently the only approved drug."
+  },
+  {
+   "date": "2027-08-27",
+   "dateLabel": "27 Aug 2027",
+   "company": "Novo Nordisk",
+   "drug": "etavopivat",
+   "event": "Primary completion of HIBISCUS 2 (NCT06612268, n=510, 52-week vaso-occlusive crisis endpoint).",
+   "whyItMatters": "Second Phase 3 test of etavopivat's crisis reduction, the endpoint mitapivat missed."
+  },
+  {
+   "date": "2027-09-30",
+   "dateLabel": "2027 (estimate; Novo gives no date)",
+   "company": "Novo Nordisk",
+   "drug": "etavopivat",
+   "event": "FDA decision on the NDA submitted in Nov 2026; priority review would point to mid-2027 and standard review to about Nov 2027.",
+   "whyItMatters": "Sets the competitive position within months of any mitapivat sickle cell launch."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "2027 (targeted)",
+   "company": "Beam Therapeutics",
+   "drug": "risto-cel",
+   "event": "Targeted US launch following BLA review (Beam targets a 2027 launch).",
+   "whyItMatters": "Adds a base-editing curative option to the sickle cell market alongside Casgevy and Lyfgenia."
+  }
+ ],
+ "sources": [
+  {
+   "name": "AQVESME (mitapivat) FDA label, DailyMed",
+   "date": "2026.08.31",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d4e2654-1636-0d01-e063-6394a90af303"
+  },
+  {
+   "name": "PYRUKYND (mitapivat) FDA label, DailyMed",
+   "date": "2026.07.06",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ccee896-e313-4c6c-9674-b4746ada0a90"
+  },
+  {
+   "name": "Agios Q3 2026 results (SEC 8-K exhibit 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000129/agio-110526xfyxex991earnin.htm"
+  },
+  {
+   "name": "Agios press release index (Stock Titan)",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/AGIO/"
+  },
+  {
+   "name": "RISE UP Phase 3 mitapivat sickle cell, The Lancet (PubMed 42913682)",
+   "date": "2026.10.24",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42913682"
+  },
+  {
+   "name": "REBLOZYL FDA label, DailyMed",
+   "date": "2026.10.20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8"
+  },
+  {
+   "name": "BMS Q3 2026 results (SEC 8-K exhibit 99.1)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/a2026q3ex991-filing.htm"
+  },
+  {
+   "name": "BMS press releases (Stock Titan), ASH 2026 release",
+   "date": "2026.11.19",
+   "url": "https://www.stocktitan.net/news/BMY/"
+  },
+  {
+   "name": "ClinicalTrials.gov luspatercept thalassemia studies (NCT05664737)",
+   "date": "2026.09.10",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=luspatercept&query.cond=thalassemia&pageSize=20"
+  },
+  {
+   "name": "CASGEVY FDA label, DailyMed",
+   "date": "2026.07.07",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c3e12ad-e2fe-4d3f-a630-ea7364d9e846"
+  },
+  {
+   "name": "Vertex Q3 2026 results (SEC 8-K exhibit 99.1)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+  },
+  {
+   "name": "LYFGENIA FDA label, DailyMed",
+   "date": "2026.07.24",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d1b475e-5781-2bd1-e063-6294a90a7311"
+  },
+  {
+   "name": "ZYNTEGLO FDA label, DailyMed",
+   "date": "2026.07.24",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86931613-c262-47f5-8202-bc31fa69ad3d"
+  },
+  {
+   "name": "ADAKVEO FDA label, DailyMed",
+   "date": "2026.06.08",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b2b7f8b4-fe9a-4a86-8129-9e43f99a20c6"
+  },
+  {
+   "name": "ENDARI FDA label, DailyMed",
+   "date": "2025.06.20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5a783f4-12ef-4326-8faa-40018e45ba3b"
+  },
+  {
+   "name": "Emmaus Life Sciences press releases (Stock Titan), revenue",
+   "date": "2026.11.18",
+   "url": "https://www.stocktitan.net/news/EMMA/"
+  },
+  {
+   "name": "SIKLOS (hydroxyurea) FDA label, DailyMed",
+   "date": "2026.01.08",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76957c0d-0f98-4376-bb06-eee651adc09d"
+  },
+  {
+   "name": "Novo Nordisk: etavopivat submitted to FDA and EMA",
+   "date": "2026.11.13",
+   "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=920485"
+  },
+  {
+   "name": "HCPLive: etavopivat submitted to FDA after 27% VOC reduction",
+   "date": "2026.11.13",
+   "url": "https://www.hcplive.com/view/etavopivat-submitted-to-fda-after-27-voc-reduction-in-phase-3-scd-trial"
+  },
+  {
+   "name": "BioSpace: Novo's late-stage sickle cell win piles pressure on competitors",
+   "date": "2026.04.20",
+   "url": "https://www.biospace.com/drug-development/novos-late-stage-sickle-cell-win-piles-pressure-on-competitors"
+  },
+  {
+   "name": "Pharmaphorum: Novo Nordisk preps filings for etavopivat",
+   "date": "2026.04.21",
+   "url": "https://pharmaphorum.com/news/novo-nordisk-preps-filings-sickle-cell-drug-etavopivat"
+  },
+  {
+   "name": "ClinicalTrials.gov HIBISCUS NCT04624659",
+   "date": "2026.04.06",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04624659"
+  },
+  {
+   "name": "ClinicalTrials.gov etavopivat studies (HIBISCUS 2 NCT06612268)",
+   "date": "2026.09.17",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=etavopivat&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov osivelotor NCT05431088",
+   "date": "2026.08.18",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05431088"
+  },
+  {
+   "name": "ClinicalTrials.gov sickle cell Phase 2/3 landscape query",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=sickle+cell+disease&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov thalassemia Phase 2/3 landscape query",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=thalassemia&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov RP-L301 (NCT04105166, NCT06422351)",
+   "date": "2026.04.16",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=RP-L301&pageSize=5"
+  },
+  {
+   "name": "Beam Therapeutics press releases (Stock Titan), BEACON topline and ASH",
+   "date": "2026.11.10",
+   "url": "https://www.stocktitan.net/news/BEAM/"
+  },
+  {
+   "name": "Fulcrum Therapeutics press releases (Stock Titan), pociredir discontinuation",
+   "date": "2026.06.01",
+   "url": "https://www.stocktitan.net/news/FULC/"
+  },
+  {
+   "name": "CDC sickle cell disease data",
+   "url": "https://www.cdc.gov/sickle-cell/data/index.html"
+  },
+  {
+   "name": "Voxelotor, Wikipedia (withdrawal Sept 2024)",
+   "url": "https://en.wikipedia.org/wiki/Voxelotor"
+  }
+ ],
+ "researchNotes": "Draft errors corrected: Zynteglo efficacy denominator (89% is 32/36 evaluable, not 41), Lyfgenia '4 responders relapsed' (the label shows 4 of 32 did not have complete resolution), Adakveo trial sizes and age, Siklos label date, osivelotor dosing and design details that were not sourced, the claim that etavopivat's primary release was unretrieved, and PK deficiency pediatric and Rocket status. Unverified: epidemiology counts for thalassemia and diagnosed PK deficiency, the 1995 hydroxyurea MSH result, ENERGIZE-T 6% all-cause discontinuation, RISE UP fatigue and death counts, ACTIVATE-Kids results, Genetix as the renamed bluebird bio (inferred from the ClinicalTrials.gov sponsor), Zynteglo EU withdrawal, osivelotor dose, and sales for Adakveo, Lyfgenia, Zynteglo and hydroxyurea (0 is a placeholder, not zero sales). Sales: mitapivat is not split by indication, so the Q3 x4 run-rate sits on the thalassemia row; Reblozyl is nine months annualised and includes myelodysplastic syndromes; Casgevy is Q3 x4; Endari is Emmaus total 2025 revenue. Sources disagree on etavopivat's time to first crisis (Novo: about 4 months; BioSpace and Pharmaphorum: median 38.4 versus 20.9 weeks, a gap of about 17.5 weeks, which matches); the 27% is described as an annualized rate reduction by Pharmaphorum and HCPLive but BioSpace does not say whether it is relative. The crisis metric compares unpublished etavopivat topline with older trials. Left out of the table, which is kept to 12 entries: Beam risto-cel (pivotal Phase 1/2 BEACON positive topline Nov 2026, BLA not yet filed, kept as catalysts), pociredir (Fulcrum, discontinued June 2026 after FDA malignancy-risk feedback on PRC2 inhibitors), tebapivat (Agios, stopped in sickle cell July 2026), voxelotor (withdrawn Sept 2024, EMA kept suspension Oct 2025), Novartis ITU512 (Phase 1/2), Editas EDIT-301 (Phase 1/2, inactive) and early thalassemia Phase 2 candidates (Regeneron REGN7999 with primary completion Dec 2026, Pharmacosmos SP-420, AND017, SNH-119014). Cross-trial comparisons are unadjusted for population, endpoint threshold and trial duration.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "risto-cel (BEAM-101)",
+    "company": "Beam Therapeutics",
+    "stage": "Phase 1/2 pivotal (BEACON), sickle cell disease; BLA expected as early as year-end 2026",
+    "why": "Single-arm base-edited cell therapy; the 10 Nov 2026 topline (49 treated as of 20 Oct 2026, 31 with completed efficacy follow-up) reports freedom from severe vaso-occlusive crises for 12 months and gives no adverse-reaction discontinuation rate, so there is no value for the discontinuation metric."
+   },
+   {
+    "drug": "vamifeport (non-transfusion-dependent beta-thalassemia)",
+    "company": "CSL Vifor (CSL Behring); formerly Vifor Pharma",
+    "stage": "Phase 2",
+    "why": "Only a tolerability or dosing number was found, with no efficacy result on the same measure as the drug to beat."
+   },
+   {
+    "drug": "vamifeport (sickle cell disease)",
+    "company": "CSL Vifor (CSL Behring); formerly Vifor Pharma",
+    "stage": "Phase 2",
+    "why": "Only a tolerability or dosing number was found, with no efficacy result on the same measure as the drug to beat."
+   }
+  ],
+  "dropped": [],
+  "notes": "Only the discontinuation metric carries a luspatercept value (5.4%, re-confirmed in the Reblozyl label), so no newMetric was set; the sickle pain-crisis metric is Phase 3 placebo-controlled and has no luspatercept number, so Phase 2 vamifeport was not filed under it. Corrections made to the draft: NTDT enrolment was 25 adults aged 18-65 (not adolescents; the protocol allowed 12-65), placebo TSAT change is -1.3 (not +1.3), sickle cell dose range is 60-360 mg/day (not 30-360), SCD eligibility ages 18-60 added, status wording tightened (no active thalassemia or sickle cell study; vamifeport is only active in HFE hemochromatosis), and the NTDT dose ambiguity between registry and publication is stated. Both values are Phase 2a active-arm absolute rates (treatment-related or any-AE discontinuation, not placebo-adjusted) and are small-n and short-duration versus the pivotal-label 5.4%, so they are indicative only. Dropped sources: sapablursen, isoquercetin and listing queries cited in the draft were not opened by me, so they are no longer cited as sources (those drugs stay excluded). Not independently re-verified: no CSL pipeline page was reachable (HTTP 429, AdisInsight needs login), and Beam risto-cel details rest on one Stock Titan summary. Etavopivat HIBISCUS (NCT04624659) shows no posted results, so it has no value in valuesForExisting."
+ }
+}

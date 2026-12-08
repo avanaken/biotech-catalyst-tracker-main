@@ -1,0 +1,779 @@
+{
+ "ticker": "INVA",
+ "name": "Innoviva, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Burlingame, California",
+ "website": "https://www.inva.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The stocktitan and finviz headline lists show only the 24 Nov 2026 conference notice and the 25 Nov 2026 WHO release after the Q3 results, and the SEC 8-K list ends with the 4 Nov 2026 results filing (checked 2026-11-28). The company is buying back stock under a $125M program, about $42M unused at 30 Sep 2026.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Innoviva owns GSK royalties on Relvar/Breo and Anoro Ellipta, sells hospital anti-infective and critical-care drugs (Giapreza, Xacduro, Xerava, Zevtera, Nuzolvence), and holds a $535M strategic investment portfolio led by a 67% stake in Armata Pharmaceuticals.",
+ "whyOnList": "The stock trades at $18.85, near the bottom of its $18.19 to $25.15 52-week range after Q3 results, an Armata write-down and shrinking GSK royalties. Net cash of $259M plus carried investments of $535M (my value $425M) cover about 51% to 59% of the $1.34B market cap, and nine-month operating cash flow of $129M supports a buyback. The next 18 months bring the Armata Phase 3 start, 2027 guidance (late Feb 2027), Nuzolvence launch uptake and the Breo Medicare price cut on 1 Jan 2027.",
+ "therapeuticAreas": [
+  "Infectious disease",
+  "Critical care",
+  "Respiratory royalties"
+ ],
+ "market": {
+  "price": 18.85,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1339.9,
+  "sharesBasicM": 71.081,
+  "sharesDilutedM": 71.84,
+  "sharesNote": "Basic 71,081,477 shares on the 10-Q cover as of 2026-10-31 (71.536M at 2026-09-30, so net October share count fell about 0.45M, consistent with buybacks). Diluted adds 0.76M for options and RSUs (nine-month 2026 diluted minus basic weighted shares; option strikes not retrieved, so this is an estimate). The 2028 convertible notes (9.955M shares at $26.22) are out of the money at $18.85, excluded from diluted shares and kept in debt. Cash is the 2026-09-30 balance of $581.4M and does not deduct about $9M of estimated October buybacks (inferred from the share count), which about one month of operating cash flow offsets. No financing since quarter end.",
+  "cashUSDm": 581.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 322.2,
+  "debtNote": "$261.0M 2.125% convertible senior notes due 2028-03-15 at face (net carrying $258.8M; conversion price about $26.22, out of the money) plus the $61.2M deferred royalty obligation to HealthCare Royalty Partners on Giapreza at carrying value (royalty on worldwide Giapreza sales, 18% from 2024 with step-downs, capped at $225M, ends 2031-01-01 at the latest; undiscounted remaining payments are likely $65M to $75M, my estimate). Leases and other long-term liabilities are excluded. Because the HCR liability is in debt, the Giapreza margin does not deduct that royalty.",
+  "quarterlyOpexUSDm": 42.2,
+  "runwayGuidance": "No runway guidance; the company is self-funding. Nine-month 2026 operating cash flow was +$129.0M. Management says it is on track for at least $150M of 2026 US net product sales.",
+  "ltmRevenueUSDm": 438.3,
+  "consensusPriceTargetUSD": 33.83,
+  "analystRatingSummary": "4 Strong Buy, 1 Buy, 0 Hold, 0 Sell, 1 Strong Sell (6 analysts); mean target $33.83, median $34, range $18 to $46, per stockanalysis.com, Nov 2026. Piper Sandler initiated at Overweight with a $29 target on 18 Nov 2026 (per finviz)."
+ },
+ "otherAssetsUSDm": 425,
+ "otherAssetsNote": "Strategic investments were carried at $535.5M on 2026-09-30: Armata $323.7M (common 25.08M shares $92.0M, 10.65M warrants $29.9M, convertible note $68.1M on $30.1M principal, term loans $133.6M on $110.1M principal), other equity and convertible debt $179.9M (of which Syndeio $125.7M), ISP Fund $31.9M. My value: Armata about $260M (common at the 27 Nov price of $3.06 = $77M; warrants about $26M and convertible note about $60M scaled for the fall from $3.67; term loans $133.6M unchanged; sum about $296M less a 12% haircut because Armata has $18.3M of cash against $187M of current liabilities), other strategic holdings $135M (25% haircut to Level 3 carrying values), ISP Fund $31.9M at carrying value. Total about $427M, rounded to $425M. This is my estimate; the Armata and Syndeio values are the most judgmental numbers in the record.",
+ "thesis": {
+  "bull": [
+   "Royalties of about $232M a year gross plus $129M of nine-month operating cash flow fund buybacks and leave cash of $581M against the $261M 2028 convertible.",
+   "US specialty product sales grew 45% to $43.3M in Q3 2026 and nine-month US sales were $114.1M, so the at-least-$150M 2026 guide needs only $36M in Q4; Xacduro is the fastest grower ($11.6M, $12.0M, $16.1M in Q1 to Q3).",
+   "Nuzolvence is FDA approved (Dec 2025), commercially available in the US and recommended by WHO on 25 Nov 2026 as an oral alternative to ceftriaxone, with 10 years of US exclusivity.",
+   "Net cash of $259M plus carried investments of $535M equal 59% of the $1.34B market cap, so the royalty and specialty businesses are priced at about $550M to $650M against about $175M of nine-month operating income."
+  ],
+  "bear": [
+   "Relvar/Breo and Anoro royalties are shrinking: gross royalties fell 8% in nine months, GSK's Relvar/Breo sales fell 14% in Q3 (-13% in nine months), and Medicare negotiated prices start in 2027 (Breo) and 2028 (Anoro). The royalty end date is not disclosed in the filings I could read.",
+   "Armata, 60% of the strategic book at carrying value, has a $114M market cap, $18.3M of cash and $187M of current liabilities. Innoviva will likely fund its Phase 3, and the stake's carrying value fell from $603.4M to $323.7M in two quarters.",
+   "Specialty sales are small against SG&A of $37M a quarter (75% of US product sales); Giapreza faces generics in the early 2030s and Zevtera and Nuzolvence have yet to show meaningful sales.",
+   "Capital goes to new ventures (Nortiva Bio, $55M of Q2 commitments to portfolio companies, Armata loans) as well as buybacks, and GAAP results swing with fair-value marks (Q3 2026 net loss $73.9M)."
+  ],
+  "keyDebate": "Does a declining GSK royalty stream of undisclosed length plus a still-small hospital portfolio earn enough, and will the $535M investment book (mostly Armata) turn into cash for shareholders, to justify more than a price near net cash plus investments?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-03",
+   "windowEnd": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "certainty": "fixed",
+   "event": "Management fireside chat at the Piper Sandler 38th Annual Healthcare Conference",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Management gives early Nuzolvence uptake and payer-coverage detail and commits to returning cash rather than funding new ventures",
+   "sourceUrl": "https://www.stocktitan.net/news/INVA/"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "H2 2026 (Armata guidance)",
+   "certainty": "guided",
+   "event": "Armata (67.4% owned by Innoviva) targets the start of the AP-SA02 Phase 3 in Staphylococcus aureus bacteremia in H2 2026, pending FDA concurrence on the protocol (not yet stated as given at the Q3 release); Armata has $18.3M of cash and Innoviva is its lender",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "FDA agrees the protocol, first patient dosed by year end, and Innoviva funds it on terms that do not add materially to its exposure; a slip into 2027 is likely if site agreements are still open",
+   "sourceUrl": "https://www.stocktitan.net/news/ARMP/armata-pharmaceuticals-announces-financial-results-for-the-third-lurzz16wsc8u.html"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-01-01",
+   "dateLabel": "1 Jan 2027",
+   "certainty": "fixed",
+   "event": "Medicare negotiated price (maximum fair price) for Relvar/Breo Ellipta takes effect; Innoviva receives 15% of the first $3.0B and 5% above of Relvar/Breo global net sales",
+   "assetId": "gsk-royalties-breo-anoro",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "2027 gross royalties decline less than 10% year on year (nine-month 2026 decline was 8%; the US was 35% of Q3 Relvar/Breo plus Anoro sales)",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526071776/inva-20251231.htm"
+  },
+  {
+   "date": "2027-02-04",
+   "windowEnd": "2027-02-10",
+   "dateLabel": "Early Feb 2027",
+   "certainty": "estimated",
+   "event": "GSK Q4 and full-year 2026 results with Relvar/Breo and Anoro sales, the base for Innoviva's royalty (date inferred from GSK's 28 Oct Q3 timing; not confirmed)",
+   "assetId": "gsk-royalties-breo-anoro",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Relvar/Breo declines slow from the 14% fall in Q3 2026 and Anoro stays flat or grows",
+   "sourceUrl": "https://www.gsk.com/en-gb/investors/quarterly-results/"
+  },
+  {
+   "date": "2027-02-24",
+   "windowEnd": "2027-02-26",
+   "dateLabel": "Late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results: US net product sales versus the at-least-$150M guide (nine-month US sales were $114.1M), first Nuzolvence sales, 2027 guidance and any new buyback authorization (prior-year release was 25 Feb 2026)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "FY2026 US product sales of $158M or more (Q4 above $44M) and 2027 guidance implying 25% or more growth",
+   "sourceUrl": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q1 to Q2 2027",
+   "certainty": "estimated",
+   "event": "The $125M buyback ($82.7M used through 30 Sep 2026, about $26M to $31M a quarter, so about $42M left) runs out; management decides on a new authorization versus other uses of cash (Armata funding, Nortiva Bio, acquisitions)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "A new buyback authorization and no large cash outlay on new ventures",
+   "sourceUrl": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-07",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: Nuzolvence launch uptake, Xacduro and Giapreza growth, buyback pace",
+   "assetId": "nuzolvence-gonorrhea",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Nuzolvence reported in revenue with visible payer coverage and total US product sales above $48M",
+   "sourceUrl": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html"
+  },
+  {
+   "date": "2027-08-04",
+   "windowEnd": "2027-08-06",
+   "dateLabel": "Early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: second full quarter of Nuzolvence, Xacduro ex-US licence income from Dr. Reddy's territories",
+   "assetId": "xacduro-crab-pneumonia",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Xacduro US sales above $20M a quarter and total US product sales above $55M",
+   "sourceUrl": "https://www.stocktitan.net/news/INVA/innoviva-reports-second-quarter-2026-financial-results-highlights-l3xcejqvxg5c.html"
+  },
+  {
+   "date": "2027-11-03",
+   "windowEnd": "2027-11-05",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results; first look at the repayment plan for the March 2028 convertible notes",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "US product sales growth holds above 25% and management confirms repayment from cash",
+   "sourceUrl": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html"
+  },
+  {
+   "date": "2028-01-01",
+   "windowEnd": "2028-01-01",
+   "dateLabel": "1 Jan 2028",
+   "certainty": "fixed",
+   "event": "Medicare negotiated price for Anoro Ellipta takes effect",
+   "assetId": "gsk-royalties-breo-anoro",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Anoro royalty (6.5% to 10% tiers) declines less than 10% in 2028",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526071776/inva-20251231.htm"
+  },
+  {
+   "date": "2028-02-24",
+   "windowEnd": "2028-02-28",
+   "dateLabel": "Late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results with 2028 guidance",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "FY2027 US product sales near $200M and total royalties stable enough to cover buybacks",
+   "sourceUrl": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html"
+  },
+  {
+   "date": "2028-03-15",
+   "windowEnd": "2028-03-15",
+   "dateLabel": "15 Mar 2028",
+   "certainty": "fixed",
+   "event": "$261.0M 2.125% convertible notes mature (conversion price about $26.22); settlement method (cash, shares or both) not confirmed in the pages I opened",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Notes repaid from cash on hand with no equity issued, since the share price is below $26.22 and cash is $581M",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526447384/R19.htm"
+  },
+  {
+   "date": "2028-05-03",
+   "windowEnd": "2028-05-05",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results, first quarter after the convertible repayment and the Anoro price cut",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Net cash stays positive after repayment and the US product sales run-rate exceeds $240M",
+   "sourceUrl": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html"
+  },
+  {
+   "date": "2028-05-05",
+   "windowEnd": "2028-05-20",
+   "dateLabel": "May 2028 (ClinicalTrials.gov estimate)",
+   "certainty": "estimated",
+   "event": "Primary completion of the pediatric Phase 1b of sulbactam-durlobactam (NCT06801223, 48 patients; study completion est. 2028-05-20)",
+   "assetId": "xacduro-crab-pneumonia",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Enrollment completes on time and no new safety signal, supporting a pediatric label extension",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06801223"
+  }
+ ],
+ "assets": [
+  {
+   "id": "gsk-royalties-breo-anoro",
+   "drug": "Royalties on Relvar/Breo Ellipta (fluticasone furoate/vilanterol) and Anoro Ellipta (umeclidinium/vilanterol)",
+   "brand": "Relvar/Breo Ellipta, Anoro Ellipta (GSK)",
+   "codes": "FF/VI, UMEC/VI; LABA Collaboration Agreement (2002)",
+   "indication": "COPD and asthma (royalty income)",
+   "modality": "small molecule",
+   "target": "Long-acting beta2 agonist (vilanterol) combinations",
+   "mechanism": "Innoviva owns the royalty on the vilanterol-containing combinations GSK sells; GSK makes and markets the products.",
+   "stage": "Approved",
+   "stageDetail": "Marketed by GSK. Q3 2026 gross royalties were $58.1M (down 8% year on year); nine-month gross royalties were $176.5M versus $192.0M.",
+   "designations": "None",
+   "rights": "Innoviva receives 15% of the first $3.0B of annual global Relvar/Breo net sales and 5% above; Anoro tiers rise from 6.5% to 10%. The 10-K says the collaboration developed three combination products and Innoviva keeps rights in two (Relvar/Breo and Anoro); Trelegy is not mentioned in the Innoviva filings I opened and is not in the royalty base.",
+   "econType": "royalty",
+   "netMarginPct": 11,
+   "econNote": "Gross royalties $58.1M x 4 = $232M on annualized Relvar/Breo plus Anoro end-market sales of about $1.9B (Q3 2026 GBP 221M + 138M per GSK, annualized, at an assumed 1.33 USD per GBP, FX unverified) = about 12.2% blended. Less about 1 point for corporate overhead = 11%. Amortization of capitalized GSK fees ($13.8M a year) is non-cash and excluded.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Time-average of a declining stream, not a true peak. Q3 2026 end-market run-rate is about $1.9B, and combined Relvar/Breo plus Anoro sales fell about 9% in nine months (GBP 1,087M against about 1,193M, derived from GSK's reported -13% and -1%). An 8% yearly fall from $1.9B averages about $1.5B over 2027 to 2031, with Medicare prices starting Jan 2027 (Breo) and Jan 2028 (Anoro). The first-pass $1.7B assumed a flat path.",
+   "currentAnnualSalesUSDm": 1900,
+   "launchYear": 2015,
+   "yearsToPeak": 4,
+   "loeYear": 2031,
+   "loeBasis": "Unverified. The 10-K and 10-Q pages I opened state no royalty term or patent expiry for these products. 2031 is the first-pass estimate; if royalties end earlier the value falls sharply (each year is about $120M after tax before discounting).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed. The open risk is the pace of royalty decline (price cuts, generic Advair and Breo substitution, patent end), not approval; 60 is the chance 2027 gross royalties fall less than 10%, given the 8% fall in nine months 2026 and the Breo Medicare price from January 2027.",
+   "keyTrial": "Registrational program complete (FF/VI and UMEC/VI COPD and asthma Phase 3s).",
+   "efficacy": "Not applicable. Commercial results per GSK: Q3 2026 Relvar/Breo GBP 221M (-14% at actual exchange rates; US 76M, Europe 76M, International 69M), Anoro GBP 138M (+1%); nine months Relvar/Breo GBP 682M (-13%), Anoro GBP 405M (-1%).",
+   "safety": "Marketed products with long-acting beta agonist class labeling. Nothing new in the Q3 2026 filings.",
+   "evidenceGaps": "Royalty term and expiry, the split of royalty between Relvar/Breo and Anoro, the GBP/USD conversion, and generic timing are not disclosed in the pages I could open.",
+   "nextCatalyst": "Medicare negotiated price for Relvar/Breo effective 2027-01-01; GSK Q4 2026 results early Feb 2027 (date unconfirmed).",
+   "competition": "Trelegy, Breztri and Trimbow triple therapies are taking COPD share, and generic Advair and Symbicort erode the class. GSK reports decreases in other respiratory products from competition and generic erosion.",
+   "categoryName": "COPD and asthma: inhaled LABA/ICS and LABA/LAMA combinations",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Trelegy Ellipta (GSK), Breztri Aerosphere (AstraZeneca), Trimbow (Chiesi), Symbicort (AstraZeneca), Stiolto Respimat (Boehringer Ingelheim), Advair generics (Viatris and others)",
+   "risks": [
+    "Royalty expiry or step-down date unverified",
+    "Medicare negotiated prices from 2027 and 2028",
+    "Generic Breo or Anoro entry",
+    "GSK controls promotion and may shift spend to Trelegy"
+   ],
+   "sources": [
+    {
+     "name": "Innoviva Form 10-K for FY2025 (royalty tiers, products retained, Medicare dates)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526071776/inva-20251231.htm",
+     "date": "2026.02.25"
+    },
+    {
+     "name": "GSK Q3 2026 results announcement (Ellipta sales table)",
+     "url": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
+     "date": "2026.10.28"
+    },
+    {
+     "name": "Innoviva Q3 2026 results press release (royalty revenue)",
+     "url": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html",
+     "date": "2026.11.04"
+    }
+   ]
+  },
+  {
+   "id": "xacduro-crab-pneumonia",
+   "drug": "sulbactam-durlobactam",
+   "brand": "Xacduro",
+   "codes": "SUL-DUR",
+   "indication": "Hospital-acquired and ventilator-associated bacterial pneumonia caused by Acinetobacter baumannii-calcoaceticus complex",
+   "modality": "small molecule",
+   "target": "Penicillin-binding proteins (sulbactam) with a beta-lactamase inhibitor (durlobactam)",
+   "mechanism": "Sulbactam kills Acinetobacter and durlobactam protects it from class A, C and D beta-lactamases.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 23 May 2023 for adults with HABP/VABP caused by susceptible Acinetobacter. US sales were $16.1M in Q3 2026 versus $12.0M in Q2 and $11.6M in Q1; 2025 US sales were $33.4M.",
+   "designations": "QIDP (Qualified Infectious Disease Product); other designations unverified",
+   "rights": "Innoviva Specialty Therapeutics owns it in the US and unlicensed territories. Zai Lab holds Asia-Pacific rights (10-Q Note 4). Dr. Reddy's licensed South and Central America, the Caribbean, Russia and CIS in June 2026 for an upfront, milestones and tiered royalties (amounts undisclosed).",
+   "econType": "mixed",
+   "netMarginPct": 42,
+   "econNote": "Own the US (about 85% of sales, my estimate) at about 45% operating margin; royalty or distributor economics ex-US (about 15%) at about 25%. Blend 0.85 x 45 + 0.15 x 25 = 42. The US margin is gross margin of about 70% (cost of products sold was 30% of product sales in Q3 2026, 37% in nine months) less about 25% of sales for hospital SG&A at scale; it is below the 60-70 guide because current IST SG&A is $37M a quarter on $49M of product sales.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "Own estimate, no consensus found: about 20,000 US patients a year with severe carbapenem-resistant Acinetobacter infections x 45% penetration x about $17,000 per course = about $150M US, plus about $50M ex-US end-market. Patient count and price are assumptions. Q3 2026 US run-rate is $64M, 2.1x the Q1 to Q3 2025 average quarter.",
+   "currentAnnualSalesUSDm": 64,
+   "launchYear": 2023.6,
+   "yearsToPeak": 7,
+   "loeYear": 2035.9,
+   "loeBasis": "Four issued US patents expire 2 April 2033 and 17 November 2035 (10-K); the later date is used. Patent term extension not checked.",
+   "remainingDevCostUSDm": 10,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed; the risk is the sales ramp, not approval. 85 is the chance the Q4 2026 and 2027 prints show continued growth above 30% year on year.",
+   "keyTrial": "ATTACK (NCT03894046), Phase 3, 181 randomized, 125 in the primary Acinetobacter analysis (63 sulbactam-durlobactam, 62 colistin), each with background imipenem-cilastatin; non-inferiority design with a 20% margin.",
+   "efficacy": "28-day all-cause mortality 19.0% (12/63) versus 32.3% (20/62), difference -13.2 points (95% CI -30.0 to 3.5), non-inferior to colistin but not superior. Clinical cure at test of cure 61.9% (39/63) versus 40.3% (25/62).",
+   "safety": "No boxed warning. Warnings: hypersensitivity including anaphylaxis, C. difficile diarrhea, drug resistance. Most common adverse reactions: liver test abnormalities 19%, diarrhea 17%, anemia 13%, hypokalemia 12%. Acute kidney injury 6% versus 36% for colistin; discontinuation for adverse reactions 11% versus 16%. A hypersensitivity registry (NCT06746883, 100 patients) runs to Jan 2029.",
+   "evidenceGaps": "Small single randomized trial; mortality confidence interval includes no difference; pediatric Phase 1b (NCT06801223, primary completion May 2028); real-world outcomes outside pneumonia; investigator-run mycobacterial study (NCT07485010, primary completion April 2031).",
+   "nextCatalyst": "Q4 2026 results, late Feb 2027, with Xacduro quarterly sales (Q3: $16.1M US).",
+   "competition": "Colistin and polymyxin regimens, tigecycline and cefiderocol (Fetroja) are used for carbapenem-resistant Acinetobacter. Xacduro is the only product with a randomized trial showing non-inferior mortality to colistin in this pathogen; a claim that IDSA 2026 guidance names it preferred is unverified.",
+   "categoryName": "Carbapenem-resistant Acinetobacter baumannii infections",
+   "categoryArea": "Infectious disease and vaccines",
+   "categoryComparators": "Xacduro (Innoviva), Fetroja cefiderocol (Shionogi), colistin generics, Tygacil tigecycline (Pfizer), Xerava eravacycline (Innoviva), minocycline generics",
+   "risks": [
+    "Narrow patient pool limits ceiling",
+    "Hospital formulary and stewardship restrictions",
+    "Competition from cefiderocol and cheap generics",
+    "Ex-US licence income small and undisclosed"
+   ],
+   "sources": [
+    {
+     "name": "Innoviva Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "Xacduro prescribing information (DailyMed)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0167aec-a89d-4e96-afe5-2ccf3e89fe72",
+     "date": "2025.12.09"
+    },
+    {
+     "name": "ATTACK trial, Lancet Infectious Diseases 2023 (PubMed 37182534)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=37182534",
+     "date": "2023.05.11"
+    },
+    {
+     "name": "Dr. Reddy's distribution and licensing release",
+     "url": "https://www.stocktitan.net/news/INVA/innoviva-specialty-therapeutics-announces-distribution-and-licensing-uqmj82r0xass.html",
+     "date": "2026.06.16"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06801223 pediatric study",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06801223",
+     "date": "2026.11.28"
+    }
+   ]
+  },
+  {
+   "id": "giapreza-septic-shock",
+   "drug": "angiotensin II",
+   "brand": "Giapreza",
+   "codes": "LJPC-501",
+   "indication": "Septic or other distributive shock to raise blood pressure",
+   "modality": "peptide",
+   "target": "Angiotensin II type 1 receptor",
+   "mechanism": "Synthetic angiotensin II constricts blood vessels to restore blood pressure in vasopressor-resistant shock.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved December 2017. US sales were $23.1M in Q3 2026, $21.0M in Q2 and $19.7M in Q1; 2025 US sales were $71.8M. EU and UK approvals are unverified.",
+   "designations": "None verified; 12 licensed US patents expire 2029 to 2034 and 4 more 2034 to 2040 (10-K)",
+   "rights": "Innoviva owns it through the La Jolla acquisition. PAION holds European rights (10-Q Note 4). HealthCare Royalty Partners receives a royalty on worldwide net sales (18% from 2024 with sales-based step-downs) until 2031-01-01 or $225M; that obligation ($61.2M carrying) is in debt.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned hospital drug: gross margin about 70% (COGS about 30% of product sales) less about 25% for shared critical-care sales cost at scale = 45. HCR royalty is counted in debt, not in margin. Below the 60-70 guide because current IST SG&A is $37M a quarter on $49M of product sales.",
+   "peakSalesUSDm": 130,
+   "peakSalesBasis": "Own estimate, no consensus found: Q3 2026 US run-rate $92M, about 30% above the Q1 to Q3 2025 average quarter ($17.5M, from $71.8M less Q4 2025 $19.3M); quarter-on-quarter growth was 10% in Q3. I assume growth flattens near $130M before generics.",
+   "currentAnnualSalesUSDm": 92,
+   "launchYear": 2018,
+   "yearsToPeak": 11,
+   "loeYear": 2032,
+   "loeBasis": "Feb 2025 settlement with Gland and Fresenius Kabi permits generic entry 'in the early 2030s' (10-K); exact date not disclosed, so 2032.0 is my estimate. Licensed patents run to 2034 and later.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed; the risk is growth and the date of generic entry.",
+   "keyTrial": "ATHOS-3, Phase 3, 344 randomized (321 treated), angiotensin II versus placebo on top of standard vasopressors in vasodilatory shock.",
+   "efficacy": "MAP response at hour 3: 70% versus 23% (label; NEJM 69.9% versus 23.4%, odds ratio 7.95, p<0.001). 28-day mortality 46% versus 54%, hazard ratio 0.78 (95% CI 0.57 to 1.07), not significant.",
+   "safety": "No boxed warning. Warning for arterial and venous thrombosis: thromboembolic events 12.9% versus 5.1% on placebo (deep vein thrombosis 4.3% versus 0%); venous thromboembolism prophylaxis advised. Other events: thrombocytopenia 9.8%, tachycardia 8.6%, fungal infection 6.1% versus 1.3%, delirium 5.5%, peripheral ischemia 4.3%.",
+   "evidenceGaps": "No proven mortality benefit; pediatric use is investigator-run (NCT07212686, Phase 4, 30 patients, primary completion June 2030).",
+   "nextCatalyst": "Q4 2026 results, late Feb 2027.",
+   "competition": "Norepinephrine, vasopressin and methylene blue are first-line and cheap. Giapreza is used as a later-line add-on with evidence on blood pressure only.",
+   "categoryName": "Septic and vasodilatory shock: vasopressors",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Giapreza angiotensin II (Innoviva), Vasostrict vasopressin (Endo and generics), norepinephrine generics, phenylephrine generics, methylene blue (generic, off-label)",
+   "risks": [
+    "Generic entry early 2030s",
+    "No mortality benefit limits growth",
+    "Thrombosis warning",
+    "Hospital budget pressure versus cheap vasopressors"
+   ],
+   "sources": [
+    {
+     "name": "Giapreza prescribing information (DailyMed)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c265d69a-3efe-4107-9a9e-e6fd3d531c48",
+     "date": "2026.07.24"
+    },
+    {
+     "name": "ATHOS-3, NEJM 2017 (PubMed 28528561)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=28528561",
+     "date": "2017.08.03"
+    },
+    {
+     "name": "Innoviva Form 10-Q for Q3 2026, debt note (HCR obligation)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526447384/R19.htm",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "Innoviva Form 10-K for FY2025 (patents, settlement)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526071776/inva-20251231.htm",
+     "date": "2026.02.25"
+    },
+    {
+     "name": "Innoviva Q4 and FY2025 results (2025 US sales by product)",
+     "url": "https://www.stocktitan.net/news/INVA/innoviva-reports-fourth-quarter-and-full-year-2025-financial-results-qmr5hddoopvz.html",
+     "date": "2026.02.25"
+    }
+   ]
+  },
+  {
+   "id": "nuzolvence-gonorrhea",
+   "drug": "zoliflodacin",
+   "brand": "Nuzolvence",
+   "codes": "ETX0914, AZD0914",
+   "indication": "Uncomplicated urogenital gonorrhea",
+   "modality": "small molecule",
+   "target": "Bacterial type II topoisomerase (GyrB)",
+   "mechanism": "First-in-class spiropyrimidinetrione that blocks bacterial DNA gyrase, given as a single oral dose.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 2025-12-12 for ages 12+ and 35 kg+; Thai FDA approved about six months later; commercially available in the US per the Q3 2026 release (Q3 sales not disclosed, initial effort on market access); WHO guideline group recommended it as an alternative to ceftriaxone on 2026-11-25.",
+   "designations": "QIDP (implied by 10 years of US exclusivity from Dec 2025); other designations unverified",
+   "rights": "Innoviva owns all rights except WHO-defined low-income and select middle-income countries, which sit with GARDP (Global Antibiotic R&D Partnership), which funded Phase 3. The DailyMed label list also shows a Nuzolvence entry under Dr. Reddy's Laboratories Inc. (Feb 2026); that company's role is unverified.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Own the high-income markets (about 90% of sales, my estimate) at about 42% operating margin (oral product, low COGS, launch-heavy SG&A on shared IST infrastructure); about 10% of sales through GARDP territories at about 10%. Blend 0.9 x 42 + 0.1 x 10 = 39, rounded to 40.",
+   "peakSalesUSDm": 80,
+   "peakSalesBasis": "Own estimate, no consensus found: about 600,000 US cases a year (colleague figure, unverified) x 15% share (single-dose oral alternative to cheap injected ceftriaxone, payer access uncertain, GSK's Blujepa also approved) x about $900 net price (assumed; price not disclosed) = about $80M, with ex-US end-market small. The first-pass $100M assumed 20% share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2026.9,
+   "yearsToPeak": 7,
+   "loeYear": 2035.95,
+   "loeBasis": "10 years of FDA market exclusivity from Dec 2025 (10-K); patents expire Oct 2029, Jan 2034 and May 2035, so exclusivity is the later date.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved. The 65 is the chance Q1 2027 shows Nuzolvence sales with payer coverage; adoption risk is in peak sales and ramp length, not the approval probability.",
+   "keyTrial": "Phase 3, open-label, 930 randomized 2:1 (621 zoliflodacin, 309 comparator), single-dose oral zoliflodacin 3 g versus ceftriaxone 500 mg intramuscular plus azithromycin 1 g, non-inferiority on urogenital microbiological cure (Lancet, published 2025-12-11).",
+   "efficacy": "Microbiological cure 90.9% (460/506) versus 96.2% (229/238) for ceftriaxone plus azithromycin; difference -5.3 points (95% CI -8.7 to -1.4 per label), non-inferior against a 12% margin.",
+   "safety": "No serious adverse events or discontinuations reported in the label's trial data. Headache 10% versus 5%, dizziness 3%, nausea 3%, diarrhea 2%; neutropenia 12% versus 14% in patients with normal baseline counts. Warnings: embryo-fetal toxicity (avoid in pregnancy; male partners use contraception 3 months), testicular toxicity and male fertility (animal data), hypersensitivity, C. difficile. Contraindicated with moderate or strong CYP3A4 inducers.",
+   "evidenceGaps": "Open-label design; cure rate 5.3 points below the comparator; failures at anogenital sites and limited extragenital data; indication is urogenital only; no human pregnancy data.",
+   "nextCatalyst": "Q1 2027 results (about 2027-05-05) for the first full quarter of Nuzolvence sales.",
+   "competition": "Ceftriaxone (cheap, injected, rising resistance) is the standard. GSK's Blujepa (gepotidacin) is also approved for uncomplicated gonorrhea but only where alternatives are limited, as two 3 g doses 12 hours apart, with diarrhea in 49% of patients and QTc warnings. Nuzolvence is a single oral dose with a new mechanism but a lower cure rate than ceftriaxone plus azithromycin.",
+   "categoryName": "Uncomplicated gonorrhea: oral and single-dose antibiotics",
+   "categoryArea": "Infectious disease and vaccines",
+   "categoryComparators": "Nuzolvence zoliflodacin (Innoviva), Blujepa gepotidacin (GSK), ceftriaxone generics, cefixime (generic), azithromycin (generic)",
+   "risks": [
+    "Payer coverage and use mostly in public-health clinics",
+    "Cure rate below ceftriaxone plus azithromycin",
+    "Gepotidacin competition",
+    "Low-priced GARDP territories"
+   ],
+   "sources": [
+    {
+     "name": "Innoviva WHO recommendation release",
+     "url": "https://www.stocktitan.net/news/INVA/zoliflodacin-nuzolvence-receives-who-recommendation-as-alternative-x91eqtme4xmf.html",
+     "date": "2026.11.25"
+    },
+    {
+     "name": "Nuzolvence prescribing information (DailyMed)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4beda35a-21b0-4b34-84ea-be6ea8cae50f",
+     "date": "2026.10.29"
+    },
+    {
+     "name": "Zoliflodacin Phase 3, Lancet 2025 (PubMed 41391465)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41391465",
+     "date": "2025.12.11"
+    },
+    {
+     "name": "Blujepa prescribing information (DailyMed)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80b57cfe-7819-4d95-a57d-014af42f118d",
+     "date": "2026.02.23"
+    },
+    {
+     "name": "Innoviva Form 10-K for FY2025 (approval, GARDP, exclusivity)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526071776/inva-20251231.htm",
+     "date": "2026.02.25"
+    }
+   ]
+  },
+  {
+   "id": "zevtera-bacterial-infections",
+   "drug": "ceftobiprole medocaril",
+   "brand": "Zevtera",
+   "codes": "BAL5788, BPR",
+   "indication": "Staphylococcus aureus bacteremia, acute bacterial skin infections and community-acquired bacterial pneumonia",
+   "modality": "small molecule",
+   "target": "Penicillin-binding proteins including PBP2a (MRSA)",
+   "mechanism": "Fifth-generation cephalosporin that binds the penicillin-binding protein that makes MRSA resistant to other beta-lactams.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved April 2024 for S. aureus bacteremia (including right-sided endocarditis) and ABSSSI in adults and CABP in adults and children 3 months and older; US launch noted in the Q3 2025 release. US sales are not broken out and are under $1M a quarter by difference (Q3 2026 US product sales of $43.3M less Giapreza, Xacduro and Xerava of $42.6M, which also leaves room for early Nuzolvence).",
+   "designations": "QIDP; 10 years FDA exclusivity from April 2024",
+   "rights": "Innoviva Specialty Therapeutics licensed US commercial rights from Basilea (Dec 2024) for a $4.0M upfront plus tiered royalties and milestones on US net sales; rates undisclosed. Basilea supplies the drug product.",
+   "econType": "owned",
+   "netMarginPct": 28,
+   "econNote": "Innoviva books US sales and pays Basilea tiered royalties and supply costs (undisclosed). Assumption: 100 - 30 COGS and supply - 20 Basilea royalty - 22 SG&A = 28. The first-pass 35 and its 'royalty' label were unsupported.",
+   "peakSalesUSDm": 40,
+   "peakSalesBasis": "Own estimate, no consensus found: US sales are under $1M a quarter after about 18 months on the market, and the MRSA bacteremia and skin infection market is crowded with cheap generics (vancomycin, daptomycin). $40M is about 50 times the current run-rate and assumes the pediatric and bacteremia labels build use in hospitals. The first-pass $100M had no basis.",
+   "currentAnnualSalesUSDm": 3,
+   "launchYear": 2025.4,
+   "yearsToPeak": 8,
+   "loeYear": 2034.3,
+   "loeBasis": "10 years FDA market exclusivity from April 2024 (10-K); patent expiry not stated in the pages I opened.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US. 60 is the chance the 2027 prints show Zevtera sales above $5M a quarter; the open question is commercial uptake.",
+   "keyTrial": "Three Phase 3 trials supported approval (S. aureus bacteremia versus daptomycin with or without aztreonam, ABSSSI, CABP). Pediatric S. aureus bacteremia Phase 3 NCT07929493 (60 patients, not yet recruiting, primary completion Oct 2028).",
+   "efficacy": "S. aureus bacteremia overall success at the post-treatment visit 69.8% (132/189) versus 68.7% (136/198) for daptomycin with or without aztreonam (label). ABSSSI and CABP efficacy figures not retrieved: unverified.",
+   "safety": "No boxed warning. Warnings: seizures and other CNS reactions, hypersensitivity including anaphylaxis, C. difficile, and higher mortality in ventilator-associated pneumonia (not an approved use; discontinuation 14% versus 10.4% in that trial). Nausea 10% to 11%, vomiting 8% to 9%, hypokalemia 9% in the bacteremia trial; discontinuation for adverse events 9.4% versus 9.1% in bacteremia.",
+   "evidenceGaps": "No US sales disclosure; pediatric data due after 2028; non-inferiority only in bacteremia (success 69.8% on both arms).",
+   "nextCatalyst": "Q4 2026 results (late Feb 2027) and any product sales disclosure.",
+   "competition": "Vancomycin, daptomycin, linezolid and ceftaroline (Teflaro) cover MRSA indications at lower prices; dalbavancin and oritavancin are alternatives in skin infection.",
+   "categoryName": "MRSA bacteremia and skin infections: anti-MRSA beta-lactams and lipoglycopeptides",
+   "categoryArea": "Infectious disease and vaccines",
+   "categoryComparators": "Zevtera ceftobiprole (Innoviva), Teflaro ceftaroline (AbbVie), Dalvance dalbavancin (AbbVie), Orbactiv oritavancin (Melinta), Cubicin daptomycin (Merck and generics), vancomycin generics",
+   "risks": [
+    "Crowded generic MRSA market",
+    "Undisclosed Basilea royalty burden",
+    "Sales not disclosed separately",
+    "Pediatric trial adds cost"
+   ],
+   "sources": [
+    {
+     "name": "Zevtera prescribing information (DailyMed)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2bd685df-7dc6-78a6-e063-6294a90a580b",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "Innoviva Form 10-K for FY2025 (Basilea licence terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526071776/inva-20251231.htm",
+     "date": "2026.02.25"
+    },
+    {
+     "name": "Innoviva IDWeek 2026 presentation release",
+     "url": "https://www.stocktitan.net/news/INVA/innoviva-specialty-therapeutics-to-present-data-across-infectious-c0k2hw1fichk.html",
+     "date": "2026.10.19"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07929493 pediatric SAB Phase 3",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07929493",
+     "date": "2026.11.28"
+    }
+   ]
+  },
+  {
+   "id": "xerava-ciai",
+   "drug": "eravacycline",
+   "brand": "Xerava",
+   "codes": "TP-434",
+   "indication": "Complicated intra-abdominal infections",
+   "modality": "small molecule",
+   "target": "Bacterial 30S ribosome",
+   "mechanism": "Fluorocycline antibiotic that blocks bacterial protein synthesis, including in many resistant Gram-negatives.",
+   "stage": "Approved",
+   "stageDetail": "Marketed in the US since 2018. US sales were $3.4M in Q3 2026, $3.3M in Q2 and $2.5M in Q1; 2025 US sales were $13.3M. Pediatric Phase 2 (NCT06794541) primary completion Feb 2029.",
+   "designations": "QIDP; 5-year FDASIA exclusivity (expired)",
+   "rights": "Owned by Innoviva (Tetraphase). PAION holds European rights and Everest Medicines holds China and other Asian rights (10-Q Note 4).",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned, mature product on shared infrastructure: about 70% gross margin less about 20% allocated selling cost = 50.",
+   "peakSalesUSDm": 15,
+   "peakSalesBasis": "Q3 2026 US run-rate $13.6M, in line with 2025 ($13.3M); allow a small rise.",
+   "currentAnnualSalesUSDm": 13.6,
+   "launchYear": 2018.6,
+   "yearsToPeak": 8,
+   "loeYear": 2030.4,
+   "loeBasis": "Two issued US patents expire 2029-08-07 absent adjustments; one carries 315 days of term adjustment, giving about June 2030 (10-K); patent term restoration is applied for on one US patent. Crystalline-form patents run to 2037, but I assume generic entry at the core patent date.",
+   "remainingDevCostUSDm": 5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed; value is small and stable.",
+   "keyTrial": "Two Phase 3 cIAI trials (NCT01844856 versus ertapenem; NCT02784704 versus meropenem).",
+   "efficacy": "Clinical cure at test of cure 86.8% (191/220) versus 87.6% for ertapenem (difference -0.8, 95% CI -7.1 to 5.5) and 90.8% (177/195) versus 91.2% for meropenem (difference -0.5, 95% CI -6.3 to 5.3). Not indicated for complicated urinary tract infection (trials did not show efficacy).",
+   "safety": "No boxed warning. Infusion site reactions 7.7%, nausea 6.5%, vomiting 3.7%; discontinuation 2% versus 2%. Warnings: hypersensitivity, tooth discoloration and enamel hypoplasia, bone growth inhibition, C. difficile, tetracycline-class effects (photosensitivity, pancreatitis, pseudotumor cerebri).",
+   "evidenceGaps": "Pediatric cIAI data due 2029; flat US sales.",
+   "nextCatalyst": "Quarterly sales in Q4 2026 results (Feb 2027).",
+   "competition": "Tigecycline (Tygacil) and carbapenem-sparing beta-lactams (Zerbaxa, Avycaz, Recarbrio) lead hospital cIAI treatment.",
+   "categoryName": "Complicated intra-abdominal infections: broad-spectrum IV antibiotics",
+   "categoryArea": "Infectious disease and vaccines",
+   "categoryComparators": "Xerava eravacycline (Innoviva), Tygacil tigecycline (Pfizer), Zerbaxa ceftolozane-tazobactam (Merck), Avycaz ceftazidime-avibactam (AbbVie), Recarbrio imipenem-relebactam (Merck)",
+   "risks": [
+    "Flat sales",
+    "Patent expiry 2029 to 2030",
+    "Small base"
+   ],
+   "sources": [
+    {
+     "name": "Xerava prescribing information (DailyMed)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4b188d4-f467-470c-ad7b-25ffbdd8862a",
+     "date": "2026.11.09"
+    },
+    {
+     "name": "Innoviva Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "Innoviva Form 10-K for FY2025 (Xerava patents)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526071776/inva-20251231.htm",
+     "date": "2026.02.25"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06794541 pediatric Phase 2",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06794541",
+     "date": "2026.11.28"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Innoviva Form 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, income statement, debt, investments, EPS notes)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526447384/inva-20260930.htm",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "Innoviva Q3 2026 financial results press release",
+   "url": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "Innoviva Q2 2026 financial results press release",
+   "url": "https://www.stocktitan.net/news/INVA/innoviva-reports-second-quarter-2026-financial-results-highlights-l3xcejqvxg5c.html",
+   "date": "2026.08.05"
+  },
+  {
+   "name": "Innoviva Q1 2026 financial results press release",
+   "url": "https://www.stocktitan.net/news/INVA/innoviva-reports-first-quarter-2026-financial-results-highlights-foo6e45hkavc.html",
+   "date": "2026.05.06"
+  },
+  {
+   "name": "Innoviva Q4 and FY2025 financial results press release",
+   "url": "https://www.stocktitan.net/news/INVA/innoviva-reports-fourth-quarter-and-full-year-2025-financial-results-qmr5hddoopvz.html",
+   "date": "2026.02.25"
+  },
+  {
+   "name": "Innoviva Form 10-K for FY2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526071776/inva-20251231.htm",
+   "date": "2026.02.25"
+  },
+  {
+   "name": "stockanalysis.com forecast (analyst targets)",
+   "url": "https://stockanalysis.com/stocks/inva/forecast/",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "stockanalysis.com statistics (shares, cash, revenue TTM, short interest)",
+   "url": "https://stockanalysis.com/stocks/inva/statistics/",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "finviz INVA quote and headline list",
+   "url": "https://finviz.com/quote.ashx?t=INVA",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "Innoviva headline list (stocktitan)",
+   "url": "https://www.stocktitan.net/news/INVA/",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "GSK Q3 2026 results announcement",
+   "url": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf",
+   "date": "2026.10.28"
+  },
+  {
+   "name": "Armata Pharmaceuticals Q3 2026 results",
+   "url": "https://www.stocktitan.net/news/ARMP/armata-pharmaceuticals-announces-financial-results-for-the-third-lurzz16wsc8u.html",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "Corporate presentation: not retrieved (investor.inva.com returned 403)",
+   "url": "https://investor.inva.com/presentations-events",
+   "date": "unverified"
+  }
+ ],
+ "researchNotes": "MODEL CHECK (my arithmetic, model not rerun; 9% discount, 21% tax): royalties about $515M (1,500 x 11% x 0.79 = $130M a year, 4.1 years to 2031, plus tail); Xacduro about $350M; Giapreza about $245M; Nuzolvence about $90M; Zevtera about $25M; Xerava about $12M; total operations about $1.24B. Add cash $581M, subtract debt $322M, add other assets $425M = about $1.93B, or about $26.8 per diluted share versus $18.85 (+42%), inside the 50% band. The draft inputs gave $30.15 (+60%). Remaining gap: the market pays about $650M for operations (market cap $1.34B less net cash $259M less investments at my $425M) against my $1.24B. Two items drive it and I could not verify either: a royalty end date of 2031 (a 2029 end cuts about $190M, or about $2.6 a share) and Armata at $260M (zero Armata value cuts about $3.6 a share). With both, value is about $21, +12%.\n\nCORRECTIONS TO THE DRAFT: (1) ATTACK was 181 randomized with 125 in the primary analysis, not '207 (Part A 125 randomized)'; efficacy and safety now come from the label and the Lancet Infectious Diseases abstract. (2) Zai Lab holds Asia-Pacific rights to Xacduro, not only Greater China. (3) Giapreza 'growing about 10% a year' was quarter-on-quarter; growth against the 2025 quarterly average is about 30%. (4) Zevtera was labelled 'royalty'; Innoviva books US sales, so econType is owned, margin 28, peak cut from $100M to $40M. (5) Margins for the hospital lines were cut 3 to 6 points because cost of products sold was 30% to 37% of sales and SG&A is $37M a quarter. (6) Nuzolvence peak cut to $80M; Blujepa described as restricted to patients with few alternatives and two-dose. (7) Royalty peak cut to $1.5B to reflect a declining path. (8) 'Armata lost $134M in two quarters' was wrong: $134M was Q3 alone and the two-quarter fall was $280M ($603.4M to $323.7M); Armata is 60%, not 61%, of the book. (9) Armata Phase 3 start probability cut from 55 to 35 because the FDA has not yet concurred on the protocol and site agreements are open. (10) Buyback exhaustion moved from mid 2027 to Q1 to Q2 2027 (about $42M left at 30 Sep). (11) 'Q3 revenue miss' stays unverified: revenue was down 1.6% year on year, an AP snapshot shows adjusted EPS of $0.50, and a Zacks headline says it topped estimates; I found no consensus figures. The stock fell 9.5% on the news day per finviz. (12) Added the 3 Dec 2026 Piper Sandler conference and the May 2028 Xacduro pediatric completion.\n\nUNVERIFIED: royalty term and patent expiry for Relvar/Breo and Anoro (not in the 10-K or 10-Q text I could open; 2031 is an estimate and the largest sensitivity); GBP to USD rate (1.33 assumed); Giapreza generic entry date ('early 2030s'); Zevtera sales and Basilea royalty rates; Dr. Reddy's deal terms and its role as labeler on a Nuzolvence DailyMed entry; Xacduro China approval and IDSA 2026 preference; Giapreza EU and UK approvals; ABSSSI and CABP efficacy for Zevtera; Nuzolvence US case count and price; option strikes; earnings and GSK Q4 dates (inferred from the 2026 pattern: Feb 25, May 6, Aug 5, Nov 4); settlement method for the 2028 notes; October buyback amount; corporate deck and IR events page (investor.inva.com returned 403); Armata and Syndeio fair values; Piper Sandler's $29 target comes from the finviz ratings table only.\n\nCONFLICTS: Finviz lists 71.54M shares (30 Sep balance sheet); the 10-Q cover shows 71,081,477 on 2026-10-31, the later and more credible figure. Stockanalysis lists price $18.84 on 2026-11-27; the tracker's $18.85 on 2026-11-25 is used. Stockanalysis cash $590.1M includes $8.7M of ISP Fund investments; 10-Q cash is $581.4M. Stockanalysis total debt $331M adds other liabilities; I use $261.0M converts plus $61.2M HCR obligation. The draft said Innoviva's Armata loans were $222M at fair value; the 10-Q shows $140.2M principal ($110.1M term loans, $30.1M convertible note) at $201.7M fair value, while Armata's own liabilities to all lenders are $221.5M.\n\nPROGRAMS LEFT OUT: Armata (67.4% owned, 25.08M shares; AP-SA02 Phase 3 in S. aureus bacteremia with Breakthrough, Fast Track and QIDP designations; value sits in other assets); Nortiva Bio (long-acting oral medicines, launched June 2026); other strategic holdings (Syndeio, Beacon, ImaginAb, InCarda, Nanolive, Lyndra). Long-term income tax payable of $19.4M and deferred tax are not deducted. Technical note: the ISP Fund $31.9M includes $8.7M of money-market cash that is not in cash and equivalents, so there is no double count.",
+ "valueCase": {
+  "whyCheap": "The market sees a shrinking royalty (gross royalties down 8% in nine months 2026; Medicare prices in 2027 and 2028), hospital products that are small against $37M of quarterly SG&A, and a holding company whose largest investment, Armata, fell $280M in carrying value over two quarters ($603.4M at 31 Mar to $323.7M at 30 Sep). The stock fell 9.5% on the news day after Q3 results and sits near the bottom of its $18.19 to $25.15 range, with short interest at 10.4% of float.",
+  "marketFears": [
+   "Royalty falls faster than expected from price cuts and generic Breo or Anoro, with an undisclosed royalty end date",
+   "Armata cannot fund its Phase 3 without Innoviva, and more cash flows into a stake that has lost half its carrying value",
+   "Specialty products (Zevtera, Nuzolvence) do not scale and SG&A stays high",
+   "Management spends cash on new ventures (Nortiva Bio, portfolio commitments) instead of buybacks"
+  ],
+  "closesGap": [
+   {
+    "event": "Armata AP-SA02 Phase 3 start and funding terms",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "Medicare negotiated price for Breo takes effect",
+    "date": "2027-01-01"
+   },
+   {
+    "event": "Q4 and FY2026 results: US product sales versus at least $150M, 2027 guidance, buyback decision",
+    "date": "2027-02-24"
+   },
+   {
+    "event": "Buyback authorization used up; new authorization or other capital use",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "Q1 2027 results: first full quarter of Nuzolvence sales",
+    "date": "2027-05-05"
+   },
+   {
+    "event": "Medicare negotiated price for Anoro takes effect",
+    "date": "2028-01-01"
+   },
+   {
+    "event": "$261M convertible notes mature",
+    "date": "2028-03-15"
+   }
+  ],
+  "trapRisks": [
+   "Royalty ends or steps down before 2031, or generic Breo arrives earlier",
+   "Armata needs $100M or more of Phase 3 funding and carrying values fall again",
+   "Cash goes to Nortiva Bio, strategic investments or acquisitions instead of buybacks",
+   "Giapreza generics in the early 2030s and low Nuzolvence uptake leave specialty at under $300M of sales",
+   "Private holdings are marked at Level 3 values (Syndeio $125.7M) that cannot be sold at carrying value"
+  ],
+  "financing": "No funding need: cash of $581M covers the $261M 2028 convertible, and nine-month 2026 operating cash flow was +$129M (about +$43M a quarter), so runway is not applicable. The main cash call is Armata's Phase 3 (Armata has $18.3M cash, $83.9M of term debt due within a year and $187M of current liabilities) plus $55M of Q2 commitments to portfolio companies; funding it would use Innoviva cash, not new shares. About $42M of buyback authorization remained at 30 Sep. No equity raise is needed at $18.85 and none is assumed; the converts at $26.22 are out of the money.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "A skeptical challenge put the value at about $21 to $22 a share, 11% to 17% above the price, not $26.67. The GSK royalties are likely to end about 2029, not 2031, and the model under-charges overhead and the Armata funding. The royalty cliff is the reason for the price, and the remaining gap depends on when it arrives."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Royalties on Relvar/Breo Ellipta and Anoro Ellipta (GSK)",
+  "reason": "The main earner is a GSK royalty on Relvar/Breo and Anoro that loses exclusivity in 2031 and is shrinking: gross royalties fell 8% in nine months, GSK's Relvar/Breo sales fell 14% in Q3, Medicare negotiated prices start in 2027 and 2028, and Innoviva keeps only about 11% of end-market sales as pre-tax profit. The owned hospital products are small (Xacduro $64M, Giapreza $92M of sales against about $37M of quarterly SG&A, with Giapreza facing generics around 2032), and the largest investment, Armata (about 60% of the $535M strategic book), is a cash-poor holding whose carrying value fell from $603M to $324M in two quarters.",
+  "exclusivityThrough": "2031",
+  "threats": [
+   "Faster royalty decline from Medicare negotiated prices (Breo 2027, Anoro 2028), generic Advair and Breo substitution, and Trelegy/Breztri/Trimbow triple-therapy share gains, with exclusivity ending in 2031 (the royalty end date itself is not disclosed)",
+   "Armata funding burden and further write-downs: $18.3M cash against $187M current liabilities, with Innoviva likely funding its Phase 3",
+   "Small hospital portfolio failing to scale against heavy SG&A: Giapreza generics in the early 2030s, slow Zevtera and Nuzolvence uptake, and cheap incumbents (colistin, norepinephrine, ceftriaxone)"
+  ],
+  "checked": true
+ },
+ "_challenged": true
+}

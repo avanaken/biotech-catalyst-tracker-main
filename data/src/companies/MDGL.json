@@ -1,0 +1,883 @@
+{
+ "ticker": "MDGL",
+ "name": "Madrigal Pharmaceuticals, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "West Conshohocken, Pennsylvania",
+ "website": "https://www.madrigalpharma.com",
+ "status": "independent",
+ "statusNote": "Independent and listed on Nasdaq as MDGL. The EDGAR filing index through 25 Nov 2026 shows no merger, tender-offer or proxy filings; the latest 8-K (3 Nov 2026) covers Q3 results only. Baker Bros. Advisors filed a Schedule 13D/A on 6 Nov 2026 after buying common stock (2,330,144 shares, 9.99% of the class, held for investment). A 13 Jul 2026 headline carried retail takeover speculation only.",
+ "profile": "commercial_stage",
+ "oneLiner": "Madrigal sells Rezdiffra (resmetirom), the first drug approved for metabolic dysfunction-associated steatohepatitis (MASH) with F2-F3 liver fibrosis, and is building a combination pipeline around it.",
+ "whyOnList": "MAESTRO-NASH OUTCOMES in compensated MASH cirrhosis (F4c) is guided to read out in late 2027; a win would give Rezdiffra the first cirrhosis label (360,000 addressable US patients per management) and support full approval, while a miss caps the label at F2-F3. Before that, quarterly Rezdiffra sales ($431.3M in Q3 2026, up 50% year on year), the 2027 step-up in gross-to-net discounts as Medicare Part D contracts start, and competitor Phase 3 data (lanifibranor in Q4 2026, FGF21 analogues possibly in H1 2027) drive the stock. Shares set a 52-week low of $353.54 in November 2026 and trade 30% below the $615 high.",
+ "therapeuticAreas": [
+  "Hepatology (MASH)",
+  "Cardiometabolic"
+ ],
+ "market": {
+  "price": 429.75,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 11001.6,
+  "sharesBasicM": 25.6,
+  "sharesDilutedM": 30.93,
+  "sharesNote": "Basic = 23.230M common shares (10-Q cover, 29 Oct 2026) + 2.370M Series A and B preferred shares convertible 1:1 into common. Data vendors quote a $9.98B market cap on common shares only. Diluted adds 3.606M pre-funded warrants ($0.0001 exercise price; 2.048M from 2023 and 1.558M from 2024, consistent with the 29.25M basic weighted-average count in Q3), 0.500M net shares from 0.936M options (weighted-average exercise price $200.40, treasury method at $429.75), 0.921M restricted stock units, 0.136M performance units at target (up to 0.273M), 0.150M earned performance units held by the chief executive awaiting settlement, and 0.015M lender warrants. No convertible notes. No financing since quarter end (the $300M at-the-market facility was unused in the first nine months of 2026), so cash is the 30 Sep 2026 balance of cash, equivalents and marketable securities ($961.0M, excluding $0.8M restricted cash).",
+  "cashUSDm": 961,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 350,
+  "debtNote": "$350.0M senior secured term loan from Blue Owl funds at face value (carried at $341.3M net of discount); interest at three-month SOFR plus 4.75% (8.48% at 30 Sep 2026), matures 17 Jul 2030, $100M minimum cash covenant. A further $150M delayed-draw tranche is available until 31 Dec 2027 and is undrawn; a $250M incremental facility is uncommitted.",
+  "quarterlyOpexUSDm": 375.3,
+  "runwayGuidance": "The Q3 2026 10-Q (Note 3) says cash, cash equivalents and marketable securities at 30 Sep 2026 will be sufficient to fund operations past one year from issuance of the financial statements. Management said operating cash flow was positive in Q2 and Q3 2026 (nine-month operating cash use was $23.6M) and that the company may dip in and out of profitability in the near term.",
+  "ltmRevenueUSDm": 1427.9,
+  "consensusPriceTargetUSD": 688.78,
+  "analystRatingSummary": "19 analysts: 15 Strong Buy, 3 Buy, 1 Hold; mean target $688.78, median $660, range $479 to $962 per stockanalysis.com, updated 20 Nov 2026"
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No royalty interests, listed equity stakes or priority review vouchers appear in the filings reviewed.",
+ "thesis": {
+  "bull": [
+   "Volume keeps compounding: net patient adds of about 6,000, 6,750 and 6,850 in Q1 to Q3 2026 (55,850 on therapy at 30 Sep 2026) carry 2027 revenue to or above the $2.19B consensus even with gross-to-net at the high end of the mid-to-high 30s.",
+   "MAESTRO-NASH OUTCOMES shows fewer liver events in late 2027, giving Rezdiffra the first compensated cirrhosis label (360,000 addressable US patients per management) and supporting conversion to full approval.",
+   "The Orange Book dosing patents expiring 4 Feb 2045 hold, so exclusivity runs about 11 years beyond the September 2033 crystal-form and use patents.",
+   "Wegovy and new entrants grow diagnosis more than they displace Rezdiffra: management reports about 25% GLP-1 co-use (up to 53% in one real-world dataset at the November 2026 liver meeting) and no slowdown after five quarters of Wegovy competition.",
+   "Operating leverage: Q3 2026 operating income was $56.0M on $431.3M of sales, and 2026 R&D is guided nominally lower than 2025."
+  ],
+  "bear": [
+   "OUTCOMES misses or is ambiguous: 845 patients with about 211 on placebo, a 5-10% annual placebo event rate, an undisclosed event target, accrual management calls choppy, and no stop if events lag past 31 Dec 2027.",
+   "Net price erodes: gross-to-net went from the low end of 20-30% in 2025 to the mid-to-high 30s in 2026 and is guided to the high end of that range in 2027 as Medicare Part D contracts start in Q1; Medicare price negotiation could apply from about 2033 (my inference from statute timing).",
+   "Competition arrives on efficacy: lanifibranor Phase 3 topline is due in Q4 2026, FGF21 analogue Phase 3 biopsy readouts were last guided for H1 2027, GSK's efimosfermin Phase 3 trials list March 2028 primary completion, and incretins follow.",
+   "Patent life is shorter than guided: the composition patent expires in Sep 2027 and crystal-form and use patents in Sep 2033; the 2042-2045 patents are method-of-use dosing patents that generic filers can challenge from 14 Mar 2028.",
+   "Costs and obligations: SG&A was $265.7M in Q3 2026 with Q4 guided higher, 12-month persistence is 60-72%, four licensing deals carry up to about $7.4B of milestones owed by Madrigal, and a former employee filed a whistleblower retaliation suit on 9 Oct 2026."
+  ],
+  "keyDebate": "Will MAESTRO-NASH OUTCOMES show a clear reduction in liver events in late 2027, opening cirrhosis and securing full approval, before discounting and new entrants flatten F2-F3 growth?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-01",
+   "windowEnd": "2026-12-02",
+   "dateLabel": "1-2 Dec 2026",
+   "certainty": "fixed",
+   "event": "Fireside chats at the Evercore Healthcare Conference (1 Dec, 8:20 a.m. ET) and Piper Sandler Healthcare Conference (2 Dec, 8:30 a.m. ET); possible colour on Q4 patient adds and 2027 gross-to-net",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Management repeats comfort with 2027 consensus (about $2.19B revenue) and describes Q4 net patient adds at or above the Q3 pace of about 6,850.",
+   "sourceUrl": "https://www.stocktitan.net/news/MDGL/madrigal-pharmaceuticals-announces-participation-at-three-upcoming-v32awhrbrhnf.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Competitor readout: Inventiva topline from NATiV3, the Phase 3 trial of oral lanifibranor in MASH with F2-F3 fibrosis (n=1,000). Inventiva repeated Q4 2026 timing on 23 Nov 2026; no result was out by 25 Nov.",
+   "assetId": "resmetirom-mash-f2-f3",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "For Madrigal: lanifibranor misses a primary endpoint, or hits with weight gain and oedema that keep it behind Rezdiffra as the first-line oral. The 40% reflects a positive Phase 2b, so a hit is more likely than a miss.",
+   "sourceUrl": "https://inventivapharma.com/wp-content/uploads/Inventiva-PR-Q3-Financial-Results-EN-11.23.26-.pdf"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-01-14",
+   "dateLabel": "Jan 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "J.P. Morgan Healthcare Conference presentation (2027 attendance not yet announced). Madrigal presented on 12 Jan 2026 without an 8-K sales pre-announcement; it did pre-announce by 8-K in January 2025.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Any preliminary Q4 2026 Rezdiffra sales above Q3's $431.3M and more than 62,000 patients on therapy.",
+   "sourceUrl": "https://stockanalysis.com/stocks/mdgl/transcripts/"
+  },
+  {
+   "date": "2027-02-18",
+   "windowEnd": "2027-02-26",
+   "dateLabel": "Feb 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with 2027 gross-to-net and expense outlook (prior-year release was 19 Feb 2026)",
+   "assetId": "resmetirom-mash-f2-f3",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Q4 sales at or above about $473M (the amount implied by the $1.58B full-year consensus after $1,106.9M in nine months) and 2027 gross-to-net held within the mid-to-high 30s range.",
+   "sourceUrl": "https://finviz.com/news/315447/madrigal-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-financial-results"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Start of MAESTRO-CSPH, a second event-driven Phase 3 outcomes trial in more than 2,000 F4c patients enriched for clinically significant portal hypertension (subject to FDA discussions)",
+   "assetId": "resmetirom-mash-cirrhosis-f4c",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "FDA agrees the protocol and the first patient is dosed by mid-2027, with noninvasive enrolment criteria accepted.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (89bio guidance, Aug 2025; not reconfirmed by Roche)",
+   "certainty": "estimated",
+   "event": "Competitor readout: week-52 biopsy data from ENLIGHTEN-Fibrosis, the Phase 3 trial of pegozafermin (Roche) in MASH with F2-F3 fibrosis (n=1,350), intended to support accelerated approval",
+   "assetId": "resmetirom-mash-f2-f3",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "For Madrigal: fibrosis improvement that is no better than Phase 2b, or tolerability and injection burden that leave Rezdiffra as first-line therapy. A clean hit is the more likely outcome.",
+   "sourceUrl": "https://www.stocktitan.net/news/ETNB/89bio-reports-second-quarter-2025-financial-results-and-corporate-uztn6hzanv0o.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (Akero guidance, Aug 2025; not reconfirmed by Novo Nordisk)",
+   "certainty": "estimated",
+   "event": "Competitor readout: week-52 biopsy data from SYNCHRONY Histology, the Phase 3 trial of efruxifermin (Novo Nordisk/Akero) in noncirrhotic MASH with fibrosis (n=1,650; cohort 1 about 750)",
+   "assetId": "resmetirom-mash-f2-f3",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "For Madrigal: a miss or a fibrosis effect below Phase 2b, or gastrointestinal tolerability that limits use to later-line patients. A clean hit is the more likely outcome.",
+   "sourceUrl": "https://www.stocktitan.net/news/AKRO/akero-therapeutics-reports-second-quarter-2025-financial-results-and-2u5e2x076hoy.html"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "May 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: first quarter with Medicare Part D contracts in force and the usual first-quarter seasonal dip (prior-year release was 6 May 2026)",
+   "assetId": "resmetirom-mash-f2-f3",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Net sales flat to up on Q4 2026 despite higher discounts, with net patient adds of 6,500 or more.",
+   "sourceUrl": "https://finviz.com/news/351162/madrigal-pharmaceuticals-reports-first-quarter-2026-financial-results-and-provides-corporate-updates"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "MGL-2086 (oral GLP-1) Phase 1 single and multiple ascending dose completion, then start of a Phase 2 combination trial with resmetirom; no data disclosure date guided",
+   "assetId": "mgl-2086-resmetirom-combination",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Clean liver safety, once-daily exposure, tolerability in line with other oral GLP-1 drugs, and a Phase 2 combination start in 2027.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Start of Phase 2 combination trial of ervogastat plus resmetirom, after the Phase 1 drug-drug interaction study that began in October 2026",
+   "assetId": "ervogastat-resmetirom-combination",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "No interaction that forces a resmetirom dose change, and Phase 2 dosing starts in 2027.",
+   "sourceUrl": "https://www.madrigalpharma.com/pipeline/"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Start of Phase 2 combination trial of MGL-0795 (PNPLA3 small interfering RNA) plus resmetirom, following regulatory discussions",
+   "assetId": "mgl-0795-pnpla3-sirna",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "FDA agrees a genotype-selected Phase 2 design and dosing starts in 2027.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "date": "2027-07-29",
+   "windowEnd": "2027-08-05",
+   "dateLabel": "Late Jul 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q2 2027 results (prior-year release was 30 Jul 2026)",
+   "assetId": "resmetirom-mash-f2-f3",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Sequential sales growth of 8% or more and an update that OUTCOMES event accrual still supports a late-2027 readout.",
+   "sourceUrl": "https://finviz.com/news/374828/madrigal-pharmaceuticals-reports-second-quarter-2026-financial-results-and-provides-corporate-updates"
+  },
+  {
+   "date": "2027-11-02",
+   "windowEnd": "2027-11-09",
+   "dateLabel": "Early Nov 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q3 2027 results (prior-year release was 3 Nov 2026)",
+   "assetId": "resmetirom-mash-f2-f3",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Quarterly sales near $600M and confirmation of the OUTCOMES readout timing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Late 2027",
+   "certainty": "guided",
+   "event": "MAESTRO-NASH OUTCOMES topline: event-driven Phase 3 of resmetirom 80 mg versus placebo in 845 patients with compensated MASH cirrhosis (F4c). Timing is management's best estimate and moves with event accrual; the trial will not stop if events are short at 31 Dec 2027, so slippage into 2028 is possible.",
+   "assetId": "resmetirom-mash-cirrhosis-f4c",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Statistically significant reduction in the composite of death, transplant, decompensation events and MELD rise to 15 or more (hazard ratio about 0.70 or lower), with hard decompensation events trending the same way and no new liver safety signal.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm"
+  },
+  {
+   "date": "2028-02-17",
+   "windowEnd": "2028-02-25",
+   "dateLabel": "Feb 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results with 2028 outlook and F4c filing plan",
+   "assetId": "resmetirom-mash-f2-f3",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Full-year 2027 sales at or above the $2.19B consensus and a dated supplemental filing plan for F4c.",
+   "sourceUrl": "https://stockanalysis.com/stocks/mdgl/forecast/"
+  },
+  {
+   "date": "2028-03-14",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "From 14 Mar 2028",
+   "certainty": "estimated",
+   "event": "First date generic applicants can file abbreviated new drug applications with Paragraph IV patent challenges (one year before new chemical entity exclusivity ends on 14 Mar 2029); notice letters typically follow within weeks to months",
+   "assetId": "resmetirom-mash-f2-f3",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 20,
+   "winLooksLike": "No Paragraph IV notice by mid-2028, or challenges that leave the 2045 dosing patents uncontested.",
+   "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=002&Appl_No=217785&Appl_type=N"
+  },
+  {
+   "date": "2028-04-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Supplemental new drug application for compensated MASH cirrhosis and full approval, if OUTCOMES is positive (company has not guided a filing date)",
+   "assetId": "resmetirom-mash-cirrhosis-f4c",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Filing within about six months of topline with a priority review request.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026009514/mdgl-20251231.htm"
+  },
+  {
+   "date": "2028-05-03",
+   "windowEnd": "2028-05-10",
+   "dateLabel": "May 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2028 results",
+   "assetId": "resmetirom-mash-f2-f3",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Year-on-year sales growth above 25% with stable gross-to-net.",
+   "sourceUrl": "https://stockanalysis.com/stocks/mdgl/forecast/"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028",
+   "certainty": "guided",
+   "event": "MAESTRO-NASH 54-month clinical outcomes data in noncirrhotic F2-F3 MASH, the post-marketing confirmatory readout for full approval. The 10-K guides 2028 and ClinicalTrials.gov lists primary completion in January 2028, so the readout could fall inside or just after the tracker window.",
+   "assetId": "resmetirom-mash-f2-f3",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Significant reduction in the composite of progression to cirrhosis, decompensation, transplant and death versus placebo, supporting conversion to full approval.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03900429"
+  }
+ ],
+ "assets": [
+  {
+   "id": "resmetirom-mash-f2-f3",
+   "drug": "resmetirom",
+   "brand": "Rezdiffra",
+   "codes": "MGL-3196, VIA-3196",
+   "indication": "Noncirrhotic metabolic dysfunction-associated steatohepatitis (MASH) with moderate to advanced liver fibrosis (F2-F3)",
+   "modality": "small molecule",
+   "target": "Thyroid hormone receptor beta (THR-beta)",
+   "mechanism": "Oral, liver-directed THR-beta agonist that raises hepatic fat oxidation and lowers liver fat, inflammation and fibrosis.",
+   "stage": "Approved",
+   "stageDetail": "FDA accelerated approval on 14 Mar 2024; the label revised July 2026 still carries accelerated-approval wording. European Commission conditional authorisation in August 2025, launched in Germany in September 2025. Q3 2026 net sales were $431.3M (up 50% year on year) with more than 55,850 patients on therapy.",
+   "designations": "FDA accelerated approval with Breakthrough Therapy, Fast Track and Priority Review designations (FDA press release, 14 Mar 2024); EU conditional marketing authorisation (August 2025).",
+   "rights": "Madrigal holds worldwide rights under a license from Roche, which receives a tiered single-digit royalty on net sales. Madrigal commercialises directly in the US and Germany and may use distributors in smaller markets.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "Specialty drug with a large field force (hepatology, gastroenterology, endocrinology) and consumer advertising: 60% steady-state operating margin less about 8% Roche royalty (tiered single digit; Q3 2026 cost of sales including royalty was 8.8% of sales) = 52%.",
+   "peakSalesUSDm": 4500,
+   "peakSalesBasis": "About 160,000 treated patients worldwide at a blended net price near $28,000 a year (Q3 2026 sales imply about $33,000 per US patient-year before the 2027 discount step-up). That is roughly 15% of a diagnosed US F2-F3 pool that stood above 530,000 at mid-2026 and is growing more than 30% a year, plus about $400M ex-US. Consensus revenue is $1.58B for 2026 and $2.19B for 2027; no published consensus peak was found.",
+   "currentAnnualSalesUSDm": 1725,
+   "launchYear": 2024.3,
+   "yearsToPeak": 7,
+   "loeYear": 2045.1,
+   "loeBasis": "Orange Book method-of-use dosing patents 12,377,104 and 12,667,575 expire 4 Feb 2045 (rosuvastatin co-dosing patent 12,661,359 expires 28 Jan 2042). Composition patent 7,452,882 expires 12 Sep 2027 and crystal-form and use patents on 17 Sep 2033; new chemical entity exclusivity ends 14 Mar 2029. If generic filers defeat the dosing patents, exclusivity ends about 2033, which would cut this line's value by roughly a third.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, so approval probability is 100. The 65% is for the 54-month MAESTRO-NASH outcomes readout guided for 2028, which converts accelerated approval to full approval. Management expects about 90% of events to be biopsy-defined progression to cirrhosis, where the week-52 fibrosis benefit should carry over; against that, the fibrosis effect was 10-12 points over placebo and no outcomes data exist yet.",
+   "keyTrial": "MAESTRO-NASH (NCT03900429): Phase 3, 1,759 enrolled (966 in the week-52 primary analysis), randomised 1:1:1 to resmetirom 80 mg, 100 mg or placebo once daily; dual biopsy endpoints at week 52 and a composite clinical outcome endpoint at month 54.",
+   "efficacy": "Week 52: MASH resolution without fibrosis worsening in 25.9% (80 mg) and 29.9% (100 mg) versus 9.7% placebo; fibrosis improvement of at least one stage in 24.2% and 25.9% versus 14.2% (p<0.001 for all). LDL cholesterol fell 13.6% and 16.3% at week 24 versus a 0.1% rise on placebo. Real-world datasets at the November 2026 liver meeting showed 37-55% of patients with a 25% or greater liver stiffness improvement at about 12 months (n=35 to 195 per dataset).",
+   "safety": "Diarrhoea and nausea are the main adverse events (diarrhoea 23-33 versus 14 per 100 patient-years on placebo). Label warnings cover hepatotoxicity (one drug-induced autoimmune-like hepatitis case), gallbladder events and statin dose limits; no boxed warning and no contraindications. Serious adverse events were 10.9-12.7% versus 11.5% on placebo.",
+   "evidenceGaps": "No clinical outcomes data yet; 54-month outcomes are guided for 2028. Fibrosis benefit over placebo is 10-12 percentage points. Twelve-month persistence is up to 72% in pharmacy claims data (60-70% cited by management in February 2026), and benefit on top of GLP-1 drugs rests on observational data.",
+   "nextCatalyst": "Competitor lanifibranor Phase 3 (NATiV3) topline, Q4 2026; then Q4 and full-year 2026 results with the 2027 gross-to-net outlook, about 18 Feb 2027 (estimated).",
+   "competition": "Wegovy (semaglutide, Novo Nordisk) carries a MASH indication; management says five quarters of overlap have not slowed Rezdiffra and about 25% of patients use a GLP-1 drug alongside it. Oral lanifibranor (Inventiva) reports Phase 3 in Q4 2026; the FGF21 analogues pegozafermin (Roche) and efruxifermin (Novo Nordisk/Akero) had Phase 3 week-52 biopsy readouts guided for H1 2027 by their prior owners, efimosfermin (GSK) Phase 3 trials list March 2028 primary completion and survodutide (Boehringer Ingelheim) lists June 2029. Rezdiffra's edge is oral once-daily dosing, tolerability and a three-year head start; the injectables' larger Phase 2 histology effects were not re-verified this session.",
+   "categoryName": "MASH: noncirrhotic F2-F3 fibrosis",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "Wegovy/semaglutide (Novo Nordisk), efruxifermin (Novo Nordisk/Akero), pegozafermin (Roche/89bio), lanifibranor (Inventiva), survodutide (Boehringer Ingelheim), tirzepatide (Eli Lilly), retatrutide (Eli Lilly), efimosfermin (GSK)",
+   "risks": [
+    "Gross-to-net discounts rise again in 2027 with Medicare Part D contracts; Medicare price negotiation could apply from about 2033 (inferred from statute timing for a 2024 small-molecule approval)",
+    "Accelerated approval could be withdrawn if confirmatory outcomes trials fail",
+    "Generic Paragraph IV challenges to the 2045 dosing patents can be filed from 14 Mar 2028",
+    "Higher-efficacy injectables and a second oral (lanifibranor) take share from 2028"
+   ],
+   "sources": [
+    {
+     "name": "Madrigal Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm"
+    },
+    {
+     "name": "FDA press release: first treatment for liver scarring due to fatty liver disease (Rezdiffra approval and designations)",
+     "date": "2024.03.14",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-patients-liver-scarring-due-fatty-liver-disease"
+    },
+    {
+     "name": "FDA Orange Book patent and exclusivity listing, NDA 217785 (Rezdiffra 80 mg)",
+     "date": "2026.11.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=002&Appl_No=217785&Appl_type=N"
+    },
+    {
+     "name": "Harrison et al., Phase 3 trial of resmetirom in NASH with liver fibrosis, NEJM (PubMed 38324483)",
+     "date": "2024.02.08",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38324483"
+    },
+    {
+     "name": "DailyMed Rezdiffra label (revised July 2026)",
+     "date": "2026.07.29",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e67ea09f-a840-439c-86c8-f98585f978b2"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03900429 (MAESTRO-NASH), last updated 1 Jun 2026",
+     "date": "2026.06.01",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT03900429"
+    },
+    {
+     "name": "Madrigal Q3 2026 earnings call transcript (Motley Fool)",
+     "date": "2026.11.03",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Madrigal at Jefferies Global Healthcare Conference, transcript (stockanalysis.com)",
+     "date": "2026.11.17",
+     "url": "https://stockanalysis.com/stocks/mdgl/transcripts/801888-jefferies-global-healthcare-conference/"
+    },
+    {
+     "name": "Madrigal real-world data at AASLD 2026 press release",
+     "date": "2026.11.05",
+     "url": "https://finviz.com/news/417142/madrigal-announces-new-real-world-data-at-aasld-2026-demonstrating-improvements-in-liver-stiffness-and-cardiometabolic-health-markers-with-rezdiffra"
+    },
+    {
+     "name": "Inventiva Q3 2026 results press release (NATiV3 topline timing)",
+     "date": "2026.11.23",
+     "url": "https://inventivapharma.com/wp-content/uploads/Inventiva-PR-Q3-Financial-Results-EN-11.23.26-.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov efimosfermin trial listing (GSK Phase 3 timelines)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=efimosfermin&pageSize=10&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName,LastUpdatePostDate"
+    }
+   ]
+  },
+  {
+   "id": "resmetirom-mash-cirrhosis-f4c",
+   "drug": "resmetirom",
+   "brand": "Rezdiffra",
+   "codes": "MGL-3196",
+   "indication": "Compensated MASH cirrhosis (F4c)",
+   "modality": "small molecule",
+   "target": "Thyroid hormone receptor beta (THR-beta)",
+   "mechanism": "Oral, liver-directed THR-beta agonist intended to slow progression from compensated cirrhosis to decompensation by lowering liver fat, stiffness and portal hypertension risk.",
+   "stage": "Phase 3",
+   "stageDetail": "MAESTRO-NASH OUTCOMES is fully enrolled (845 patients) and active; topline is guided for late 2027 as of 3 Nov 2026 (previously 2027), and management said on 17 Nov 2026 that timing could move either way with event accrual. A second outcomes trial, MAESTRO-CSPH (more than 2,000 patients), is due to start in H1 2027 with results in the early 2030s.",
+   "designations": "None verified for this indication.",
+   "rights": "Madrigal worldwide under the Roche license; tiered single-digit royalty to Roche.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "Label expansion sold by the existing field force: 66% incremental operating margin less about 8% Roche royalty = 58%.",
+   "peakSalesUSDm": 2200,
+   "peakSalesBasis": "360,000 addressable US F4c patients (management estimate, raised from 245,000 on 3 Nov 2026) x 20% penetration x about $27,000 net price = about $1.95B US, plus about $250M ex-US. Incremental to the F2-F3 line; no consensus figure found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.2,
+   "yearsToPeak": 5,
+   "loeYear": 2045.1,
+   "loeBasis": "Same Orange Book dosing patents as F2-F3 (4 Feb 2045); a separate F4c method patent (12,661,361) is described by the company as protecting to 2042. Exposed to the same 2033 downside if the dosing patents are invalidated.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 55,
+   "posRationale": "Base rate for Phase 3 is 50-58%, and a Phase 3 that follows only open-label data sits in a 35-50% range. Up: the drug is approved in the adjacent F2-F3 stage and two-year open-label F4c data show falling portal hypertension risk scores. Down: no controlled evidence in cirrhosis, about 211 placebo patients with a 5-10% annual event rate (so the trial probably needs a hazard ratio near 0.6 to be well powered; the event target is undisclosed), a composite that includes MELD rise, choppy accrual and no prior drug succeeding on outcomes in MASH cirrhosis. Readout 45%; approval given success about 90%, so 40%.",
+   "keyTrial": "MAESTRO-NASH OUTCOMES (NCT05500222): Phase 3, n=845, double-blind, randomised 3:1 to resmetirom 80 mg or placebo, event-driven; primary endpoint is a composite of all-cause death, liver transplant, ascites, hepatic encephalopathy, variceal bleeding or confirmed MELD rise from below 12 to 15 or more.",
+   "efficacy": "No controlled results yet. In the open-label F4c cohort of MAESTRO-NAFLD-1 (180 patients), the share of patients at high risk of clinically significant portal hypertension fell from 75% at baseline to 60.3% at year 1 and 54.5% at year 2, and mean ANTICIPATE-NASH risk scores fell by up to 37.6% (EASL 2026).",
+   "safety": "No new signal reported in the open-label cirrhosis cohort; liver-related events were infrequent. The label says safety and effectiveness are not established in MASH cirrhosis and to avoid use in decompensated cirrhosis; the trial uses the 80 mg dose only. About 25-30% of trial patients were on a stable GLP-1 drug at baseline.",
+   "evidenceGaps": "No randomised evidence in cirrhosis; the number of events required and statistical power are undisclosed; event accrual is described as choppy; open-label biomarker gains have not been linked to fewer events. ClinicalTrials.gov still lists primary completion as December 2026 (record last updated July 2026), which predates the late-2027 guidance.",
+   "nextCatalyst": "MAESTRO-NASH OUTCOMES topline, late 2027 (guided, event-driven); MAESTRO-CSPH start in H1 2027 comes first but is not decisive.",
+   "competition": "No drug is approved for MASH cirrhosis. Phase 3 cirrhosis trials on ClinicalTrials.gov: pegozafermin (Roche; n=1,800, primary completion June 2028), survodutide (Boehringer Ingelheim; n=1,590, June 2029), efruxifermin (Novo Nordisk/Akero; n=2,150, February 2030) and efimosfermin (GSK; n=380, October 2030 and n=1,740, June 2033). Management expects no competitor before 2030; 89bio's last guidance (August 2025) was cirrhosis biopsy data in 2028 to support accelerated approval, which could bring pegozafermin earlier.",
+   "categoryName": "MASH: compensated cirrhosis (F4c)",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "efruxifermin (Novo Nordisk/Akero), pegozafermin (Roche/89bio), survodutide (Boehringer Ingelheim), efimosfermin (GSK), semaglutide (Novo Nordisk)",
+   "risks": [
+    "Trial misses or delivers a result driven by MELD changes that the FDA discounts",
+    "Readout slips into 2028 because events accrue slowly",
+    "A miss also weakens the confirmatory package for the F2-F3 accelerated approval",
+    "Pegozafermin could seek accelerated approval in cirrhosis on 2028 biopsy data, ahead of management's 2030 competitor estimate"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT05500222 (MAESTRO-NASH OUTCOMES), last updated 8 Jul 2026",
+     "date": "2026.07.08",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05500222"
+    },
+    {
+     "name": "Madrigal Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm"
+    },
+    {
+     "name": "Madrigal Q3 2026 earnings call transcript (Motley Fool)",
+     "date": "2026.11.03",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Madrigal at Jefferies Global Healthcare Conference, transcript (stockanalysis.com)",
+     "date": "2026.11.17",
+     "url": "https://stockanalysis.com/stocks/mdgl/transcripts/801888-jefferies-global-healthcare-conference/"
+    },
+    {
+     "name": "Madrigal EASL 2026 data press release",
+     "date": "2026.05.27",
+     "url": "https://finviz.com/news/357310/madrigal-presents-data-demonstrating-rezdiffra-reduced-markers-of-cardiovascular-and-liver-related-risk-in-patients-with-mash"
+    },
+    {
+     "name": "Madrigal 10-K for fiscal 2025",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026009514/mdgl-20251231.htm"
+    },
+    {
+     "name": "Madrigal three new resmetirom patents press release",
+     "date": "2026.07.13",
+     "url": "https://finviz.com/news/367380/madrigal-pharmaceuticals-announces-three-new-resmetirom-patents-strengthening-ip-portfolio"
+    },
+    {
+     "name": "ClinicalTrials.gov competitor Phase 3 MASH trial listing (fibrosis and cirrhosis timelines)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?filter.ids=NCT04849728,NCT06215716,NCT06318169,NCT06632444,NCT04822181,NCT06419374,NCT06528314,NCT06161571,NCT06632457,NCT05989711,NCT06374875&pageSize=20&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,StartDate,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate,InterventionName,LeadSponsorName,Condition"
+    },
+    {
+     "name": "89bio Q2 2025 results press release (ENLIGHTEN timing before Roche acquisition)",
+     "date": "2025.08.07",
+     "url": "https://www.stocktitan.net/news/ETNB/89bio-reports-second-quarter-2025-financial-results-and-corporate-uztn6hzanv0o.html"
+    }
+   ]
+  },
+  {
+   "id": "ervogastat-resmetirom-combination",
+   "drug": "ervogastat",
+   "brand": "",
+   "codes": "PF-06865571",
+   "indication": "MASH with F2-F3 fibrosis, in combination with resmetirom",
+   "modality": "small molecule",
+   "target": "Diacylglycerol acyltransferase 2 (DGAT-2)",
+   "mechanism": "Oral DGAT-2 inhibitor that blocks the final step of triglyceride synthesis, lowering liver fat through a pathway separate from resmetirom.",
+   "stage": "Phase 2",
+   "stageDetail": "Pfizer's 48-week Phase 2b MIRNA trial (n=255) completed in January 2024; ervogastat alone missed the histology primary endpoint. Madrigal announced the license on 9 Jan 2026, began a Phase 1 drug-drug interaction study with resmetirom in October 2026 and plans a Phase 2 combination trial in 2027.",
+   "designations": "None verified.",
+   "rights": "Madrigal holds an exclusive global license from Pfizer ($50M upfront paid December 2025; up to $70M development and regulatory milestones; low-double-digit royalty to Pfizer).",
+   "econType": "owned",
+   "netMarginPct": 49,
+   "econNote": "60% specialty operating margin less about 11% Pfizer royalty (low double digit) = 49%. Counts only incremental sales from the combination, not the resmetirom base.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate, no consensus available: about 25% of roughly 160,000 resmetirom patients move to a combination at about $12,500 incremental net price a year (a 40-50% premium to Rezdiffra's roughly $28,000) = $500M. The draft used $25,000 incremental, which is hard to defend for an add-on that missed its monotherapy histology endpoint. Low confidence.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "Unverified estimate; ervogastat patent expiry was not found in the sources opened. Combination patents could extend this.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 9,
+   "posBaseRatePct": 15,
+   "posRationale": "Phase 2 base rate is about 15%. Ervogastat cut liver fat, but in Pfizer's 48-week MIRNA trial no monotherapy dose beat placebo on the histology composite and fibrosis improvement did not separate in any arm. The resmetirom combination is untested in patients and MIRNA used twice-daily dosing, so I set 40% for a positive Phase 2 combination readout and 9% to approval, below base rate.",
+   "keyTrial": "MIRNA (NCT04321031): Pfizer Phase 2b, n=255, double-blind, placebo-controlled, ervogastat 25-300 mg twice daily alone or 150-300 mg with clesacostat for 48 weeks in biopsy-confirmed MASH with F2-F3 fibrosis. Madrigal's Phase 2 combination trial with resmetirom is planned for 2027, design subject to FDA consultation.",
+   "efficacy": "MIRNA week 48: the composite of MASH resolution or fibrosis improvement was reached by 45-52% on ervogastat alone versus 38% on placebo, and no monotherapy dose met the endpoint (90% confidence intervals include zero); only the clesacostat combination arms did (63-66%). Madrigal cites a published Phase 2 result at 150 mg: 72% of patients with a liver fat reduction of 30% or more and 61% with 50% or more on MRI.",
+   "safety": "MIRNA: no deaths; serious adverse events in 2-13% on ervogastat alone versus 3% on placebo, with most events mild or moderate and not dose-related. The clesacostat combination worsened fasting lipids; Madrigal's plan pairs ervogastat with resmetirom instead.",
+   "evidenceGaps": "No combination data with resmetirom in patients; monotherapy missed histology; interaction study results not yet reported; once-daily dosing not shown in the sources opened.",
+   "nextCatalyst": "Phase 2 combination trial start, 2027 (guided).",
+   "competition": "Competes for the add-on slot with GLP-1 drugs, FGF21 analogues and Madrigal's own MGL-2086 and MGL-0795. Its appeal is an all-oral combination with Rezdiffra.",
+   "categoryName": "MASH: noncirrhotic F2-F3 fibrosis",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "Wegovy/semaglutide (Novo Nordisk), efruxifermin (Novo Nordisk/Akero), pegozafermin (Roche/89bio), lanifibranor (Inventiva), survodutide (Boehringer Ingelheim), tirzepatide (Eli Lilly)",
+   "risks": [
+    "No added histology benefit over resmetirom alone, as with ervogastat monotherapy versus placebo",
+    "Payers resist paying for a second branded oral",
+    "Timeline to approval runs past 2032"
+   ],
+   "sources": [
+    {
+     "name": "Madrigal ervogastat license press release",
+     "date": "2026.01.09",
+     "url": "https://finviz.com/news/271852/madrigal-expands-its-mash-pipeline-with-exclusive-global-license-agreement-for-ervogastat-a-phase-2-oral-dgat-2-inhibitor"
+    },
+    {
+     "name": "MIRNA Phase 2 trial of ervogastat with or without clesacostat, Lancet Gastroenterology & Hepatology (PubMed 40753985)",
+     "date": "2025.07.31",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40753985"
+    },
+    {
+     "name": "Madrigal pipeline page",
+     "date": "2026.11.25",
+     "url": "https://www.madrigalpharma.com/pipeline/"
+    },
+    {
+     "name": "Madrigal 10-Q for Q3 2026",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069145/mdgl-20260930.htm"
+    },
+    {
+     "name": "Madrigal Q3 2026 earnings call transcript (Motley Fool)",
+     "date": "2026.11.03",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "mgl-2086-resmetirom-combination",
+   "drug": "MGL-2086",
+   "brand": "",
+   "codes": "MGL-2086",
+   "indication": "MASH with F2-F3 fibrosis, in combination with resmetirom",
+   "modality": "small molecule",
+   "target": "Glucagon-like peptide-1 (GLP-1) receptor",
+   "mechanism": "Oral small-molecule GLP-1 receptor agonist (an orforglipron derivative) meant to add weight loss to resmetirom's liver-directed effect.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 single ascending dose study in healthy volunteers began in June 2026 and the single and multiple ascending dose work is ongoing; a Phase 2 combination trial with resmetirom is planned for 2027.",
+   "designations": "None.",
+   "rights": "Madrigal holds an exclusive global license from CSPC Pharmaceutical ($120M upfront paid October 2025; up to $2.0B milestones; mid-single to low-double-digit royalty to CSPC).",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "57% operating margin (specialty launch with some primary-care competition) less about 9% CSPC royalty = 48%. Counts only incremental combination sales.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate, no consensus available: about 30% of roughly 160,000 resmetirom patients on a fixed-dose oral combination at about $10,000 incremental net price a year = about $480M, rounded to $500M. The draft assumed $30,000 incremental, more than Rezdiffra's own net price, which stand-alone oral GLP-1 drugs co-prescribed with Rezdiffra would undercut. Low confidence; current oral GLP-1 net prices were not verified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Unverified estimate based on a recently discovered molecule; patent details were not found in the sources opened.",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 10,
+   "posRationale": "Phase 1 base rate is 8-15%. The GLP-1 mechanism is validated and the scaffold derives from orforglipron, but no human data are disclosed, other oral small-molecule GLP-1 programs have stopped on liver safety (not re-verified this session), and by launch the drug would face low-cost semaglutide and branded oral incretins.",
+   "keyTrial": "Phase 1 single and multiple ascending dose study in healthy volunteers (started June 2026; size not disclosed, and no registry entry appears under Madrigal as sponsor on ClinicalTrials.gov).",
+   "efficacy": "No human efficacy data. Rationale given by the company: weight loss adds to the antifibrotic response to resmetirom.",
+   "safety": "No data disclosed. Liver enzyme elevations are the class risk to watch for oral small-molecule GLP-1 agonists.",
+   "evidenceGaps": "No pharmacokinetic, weight-loss or safety data in humans; no combination data.",
+   "nextCatalyst": "Phase 1 completion and Phase 2 combination start, 2027 (guided; no data date given).",
+   "competition": "Would compete with co-prescribed Wegovy, orforglipron (Eli Lilly) and other incretins that patients can already combine with Rezdiffra; management says about 25% of Rezdiffra patients take a GLP-1 drug today. The differentiator is a single oral combination pill.",
+   "categoryName": "MASH: noncirrhotic F2-F3 fibrosis",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "Wegovy/semaglutide (Novo Nordisk), orforglipron (Eli Lilly), tirzepatide (Eli Lilly), survodutide (Boehringer Ingelheim), efruxifermin (Novo Nordisk/Akero), pegozafermin (Roche/89bio)",
+   "risks": [
+    "Liver or tolerability signal in Phase 1",
+    "Free combination of Rezdiffra with a low-cost GLP-1 makes a branded combination hard to price",
+    "Up to $2.0B of milestones owed to CSPC"
+   ],
+   "sources": [
+    {
+     "name": "Madrigal Q2 2026 results press release",
+     "date": "2026.07.30",
+     "url": "https://finviz.com/news/374828/madrigal-pharmaceuticals-reports-second-quarter-2026-financial-results-and-provides-corporate-updates"
+    },
+    {
+     "name": "Madrigal 10-Q for Q3 2026",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069145/mdgl-20260930.htm"
+    },
+    {
+     "name": "Madrigal Q3 2026 earnings call transcript (Motley Fool)",
+     "date": "2026.11.03",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "ClinicalTrials.gov listing of Madrigal-sponsored studies",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Madrigal&pageSize=40&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,StartDate,PrimaryCompletionDate,LastUpdatePostDate,InterventionName"
+    }
+   ]
+  },
+  {
+   "id": "mgl-0795-pnpla3-sirna",
+   "drug": "MGL-0795",
+   "brand": "",
+   "codes": "MGL-0795, ARO-PNPLA3",
+   "indication": "MASH with F2-F3 fibrosis in patients homozygous for the PNPLA3 I148M variant, in combination with resmetirom",
+   "modality": "siRNA",
+   "target": "PNPLA3 (patatin-like phospholipase domain-containing protein 3)",
+   "mechanism": "Liver-targeted small interfering RNA (siRNA) that silences hepatic PNPLA3 expression, removing the variant protein that drives fat accumulation in carriers.",
+   "stage": "Phase 1",
+   "stageDetail": "Arrowhead completed Phase 1 trials in the US (n=55) and Japan (n=9); Madrigal licensed the asset on 5 May 2026 and plans a Phase 2 combination trial with resmetirom in 2027 after FDA consultation.",
+   "designations": "None verified.",
+   "rights": "Madrigal holds an exclusive global license from Arrowhead Pharmaceuticals ($25M upfront paid June 2026; up to $975M milestones; high-single-digit to mid-teens royalty to Arrowhead).",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "60% specialty operating margin less about 12% Arrowhead royalty (high single digit to mid-teens) = 48%. Counts only incremental sales of the siRNA.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate, no consensus available: Madrigal says about 30% of F2-F3 patients are homozygous for PNPLA3 I148M, so about 48,000 of roughly 160,000 resmetirom patients are eligible; 40% uptake x about $25,000 net a year = about $480M, rounded to $500M. The draft's own inputs (20-25% uptake of 50,000 patients) gave under $300M, not the $1.0B entered. Low confidence.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "Unverified estimate; patent expiry was not found in the sources opened.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posRationale": "Phase 1 base rate of 8-15%, with a genetically validated, genotype-selected target arguing for the upper half. Offsets: liver fat fell only in homozygous patients after a single dose, there is no fibrosis or histology data, and no PNPLA3-directed drug has shown a histology benefit in the sources opened.",
+   "keyTrial": "Arrowhead Phase 1 (US, n=55, double-blind, placebo-controlled, single dose, patients with fatty liver disease carrying PNPLA3 I148M; published in NEJM per Madrigal) plus a Japanese Phase 1 (n=9); Phase 2 combination with resmetirom planned for 2027.",
+   "efficacy": "Homozygous patients at the highest dose had liver fat reductions of up to 46% on MRI at 12 weeks after a single dose, visible by week 6 and sustained through at least week 24; heterozygous patients showed no effect.",
+   "safety": "No clinically meaningful adverse events reported in Phase 1 (company statement).",
+   "evidenceGaps": "No histology, fibrosis or combination data; small single-dose studies; requires genotyping in routine practice.",
+   "nextCatalyst": "Phase 2 combination trial start, 2027 (guided).",
+   "competition": "Direct PNPLA3 rivals on ClinicalTrials.gov: AZD2693 (AstraZeneca; Phase 2 in 148M carriers, n=220, completed July 2025), ALN-PNP (Regeneron; Phase 1/2, n=172, primary completion August 2027) and LY3849891 (Eli Lilly; Phase 1, n=115, completed May 2026); their results were not opened. MGL-0795 would be an add-on to Rezdiffra in a genotype-defined subgroup.",
+   "categoryName": "MASH: noncirrhotic F2-F3 fibrosis",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "AZD2693 (AstraZeneca), ALN-PNP (Regeneron), LY3849891 (Eli Lilly), Wegovy/semaglutide (Novo Nordisk), efruxifermin (Novo Nordisk/Akero), pegozafermin (Roche/89bio), lanifibranor (Inventiva), survodutide (Boehringer Ingelheim)",
+   "risks": [
+    "Liver fat reduction does not translate into fibrosis benefit",
+    "Benefit limited to homozygous carriers narrows the market",
+    "Up to $975M of milestones owed to Arrowhead"
+   ],
+   "sources": [
+    {
+     "name": "Madrigal ARO-PNPLA3 license press release",
+     "date": "2026.05.05",
+     "url": "https://finviz.com/news/350666/madrigal-adds-clinical-stage-sirna-asset-targeting-pnpla3-to-its-mash-pipeline"
+    },
+    {
+     "name": "Madrigal 10-Q for Q3 2026",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069145/mdgl-20260930.htm"
+    },
+    {
+     "name": "Madrigal Q3 2026 earnings call transcript (Motley Fool)",
+     "date": "2026.11.03",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "ClinicalTrials.gov PNPLA3 trial listing (rival programs)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=PNPLA3&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING,COMPLETED&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,InterventionName,LeadSponsorName"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Madrigal 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069145/mdgl-20260930.htm"
+  },
+  {
+   "name": "Madrigal Q3 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm"
+  },
+  {
+   "name": "Madrigal Q3 2026 results press release with financial tables (StockTitan copy)",
+   "date": "2026.11.03",
+   "url": "https://www.stocktitan.net/news/MDGL/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-dtl08mftso1m.html"
+  },
+  {
+   "name": "Madrigal Q3 2026 earnings call transcript (Motley Fool)",
+   "date": "2026.11.03",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Madrigal at Jefferies Global Healthcare Conference, transcript (stockanalysis.com)",
+   "date": "2026.11.17",
+   "url": "https://stockanalysis.com/stocks/mdgl/transcripts/801888-jefferies-global-healthcare-conference/"
+  },
+  {
+   "name": "Madrigal pipeline page (corporate deck not reachable; investor site returned HTTP 403)",
+   "date": "2026.11.25",
+   "url": "https://www.madrigalpharma.com/pipeline/"
+  },
+  {
+   "name": "Madrigal 10-K for fiscal 2025",
+   "date": "2026.02.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026009514/mdgl-20251231.htm"
+  },
+  {
+   "name": "SEC EDGAR filing index for Madrigal (no deal filings through 25 Nov 2026)",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001157601&type=&dateb=&owner=exclude&count=40"
+  },
+  {
+   "name": "Baker Bros. Advisors Schedule 13D/A (Amendment No. 5)",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1157601/000110465926124003/primary_doc.xml"
+  },
+  {
+   "name": "stockanalysis.com MDGL forecast and analyst ratings",
+   "date": "2026.11.20",
+   "url": "https://stockanalysis.com/stocks/mdgl/forecast/"
+  },
+  {
+   "name": "stockanalysis.com MDGL statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/mdgl/statistics/"
+  },
+  {
+   "name": "Finviz MDGL quote page (price, 52-week range, headline list)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=MDGL"
+  },
+  {
+   "name": "Madrigal investor conference participation press release",
+   "date": "2026.11.13",
+   "url": "https://www.stocktitan.net/news/MDGL/madrigal-pharmaceuticals-announces-participation-at-three-upcoming-v32awhrbrhnf.html"
+  },
+  {
+   "name": "Inventiva Q3 2026 results press release (NATiV3 timing)",
+   "date": "2026.11.23",
+   "url": "https://inventivapharma.com/wp-content/uploads/Inventiva-PR-Q3-Financial-Results-EN-11.23.26-.pdf"
+  },
+  {
+   "name": "StockTitan Madrigal news list (16 Sep to 19 Nov 2026 on the cached page: no financing, FDA letter, trial failure or partner termination; inducement option strikes $538.71 and $430.36)",
+   "date": "2026-11-28",
+   "url": "https://www.stocktitan.net/news/MDGL/"
+  },
+  {
+   "name": "SEC EDGAR filing index for Madrigal (after 3 Nov 2026 only a Schedule 13D/A on 6 Nov and a Schedule 13G/A on 16 Nov; no S-3, 424B or deal filings)",
+   "date": "2026-11-28",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001157601&type=&dateb=&owner=exclude&count=20"
+  },
+  {
+   "name": "stockanalysis.com MDGL overview (price $431.06 on 27 Nov 2026, 52-week range $353.54-$615.00, Kaplan Fox investigation notice 17 Nov)",
+   "date": "2026-11-27",
+   "url": "https://stockanalysis.com/stocks/mdgl/"
+  }
+ ],
+ "researchNotes": "SHARE COUNT: Vendors (stockanalysis, Finviz) show a $9.98B market cap on 23.23M common shares. The record uses 25.60M (common plus 2.37M convertible preferred) so market cap is $11.0B; with 3.61M pre-funded warrants and equity awards the fully diluted count is 30.93M and fully diluted value about $13.3B. The 10-Q says basic weighted-average shares (29.25M in Q3) include common, preferred, pre-funded warrants and 150,000 earned chief-executive performance units awaiting settlement, which confirms the warrants remain outstanding; the 10-Q text read does not restate the warrant count outstanding, so 3.606M is the issued amount.\nPROFILE: Q3 2026 was the first GAAP-profitable quarter (net income $55.4M) but the nine-month net loss is $96.9M, the last-twelve-month net loss is about $155M and management says profit may come and go, so the record uses commercial_stage.\nCONFLICTS: (1) ClinicalTrials.gov lists MAESTRO-NASH OUTCOMES primary completion as December 2026 (record last updated 8 Jul 2026); the company's 3 Nov and 17 Nov 2026 guidance of late 2027 is newer and more credible. (2) GLP-1 co-use: management said about 25% on the 3 Nov 2026 call; the 'up to 53%' figure comes from one real-world dataset in the 5 Nov 2026 liver-meeting release. The management figure is the better population estimate. (3) The Q3 release reports $961.8M of cash including $0.8M restricted cash; the record uses $961.0M (cash, equivalents and marketable securities from the 10-Q balance sheet). (4) The 10-K lists composition patent 7,452,882 expiring 12 Sep 2026 while the Orange Book shows 12 Sep 2027, which fits an interim patent term extension; which patent carries the final extension and its end date are unverified. (5) FGF21 Phase 3 biopsy timing: the H1 2027 dates come from 89bio and Akero releases of August 2025, before Roche and Novo Nordisk took over; ClinicalTrials.gov primary completion dates (February 2029 and February 2033) cover the outcomes follow-up and do not settle the biopsy readout timing. Treat both catalysts as estimates.\nLOSS OF EXCLUSIVITY: loeYear 2045.1 follows the latest Orange Book patents, which are method-of-use dosing patents. Substance and crystal-form patents end by Sep 2033. If generic challengers (eligible to file from 14 Mar 2028) defeat the dosing patents, the F2-F3 line's value falls by roughly a third. Medicare price negotiation from about 2033 is my inference from statute timing for a small molecule approved in 2024, not a company statement.\nVALUATION: With the corrected inputs I estimate equity value near $15.5B to $15.7B, or roughly $500 to $510 per diluted share, about 17% above the $429.75 price and below the $689 mean analyst target. The gap is inside the 50% tolerance, so no input was moved toward the price. My changes removed about $0.4B versus the draft: F4c approval probability 45% to 40% and launch 2029.0 to 2029.2, and lower peak sales for the three combination programs. Those three lines now carry slightly negative risk-adjusted value because risk-weighted development cost exceeds risk-weighted profit; the model does not capture their defensive value in extending the franchise beyond the resmetirom patents. The F2-F3 line (about $13.5B) dominates and rests on $4.5B peak sales held flat to 2045.\nUNVERIFIED: number of events and power for OUTCOMES; list price and ex-US sales (not disclosed); patent expiries for ervogastat, MGL-2086 and MGL-0795; whether ervogastat can be dosed once daily; J.P. Morgan 2027 attendance and all future earnings dates (estimated from prior-year dates); current Roche and Novo Nordisk guidance for FGF21 Phase 3 biopsy readouts; closing of the Novo Nordisk/Akero deal (announcement of 9 Oct 2025 opened, closing not opened); Phase 2 effect sizes of competing injectables; NATiV3 result (Inventiva still guided Q4 2026 on 23 Nov 2026 and ClinicalTrials.gov shows primary completion on 29 Sep 2026); the liquidity section of the 10-Q beyond Note 3 (page text truncated). The investor site (ir.madrigalpharma.com) returned HTTP 403, so the latest corporate deck was not opened. No published consensus peak sales was found; peak figures are bottom-up.\nLEFT OUT: six preclinical siRNA programs licensed from Ribo/Ribocure (February 2026; $60M upfront, up to $4.4B milestones, $4.0M milestone paid in Q3 2026), two early Pfizer assets, three exploratory assets, and small resmetirom studies (paediatric Phase 2 NCT07763015, post-transplant Phase 2 NCT07335601, heart failure with preserved ejection fraction Phase 1 NCT07830758, Phase 4 concomitant therapy NCT07848191). Milestones Madrigal owes licensors (up to about $7.4B across CSPC, Arrowhead, Ribo and Pfizer) and about $306M of drug-substance purchase commitments through 2029 are not captured by the model fields. MAESTRO-CSPH will cost several hundred million dollars into the early 2030s; only about $250M is charged to the F4c line.\nLEGAL: A former employee filed a Sarbanes-Oxley whistleblower retaliation complaint on 9 Oct 2026 (Charlton v. Madrigal, N.D. Illinois); the company disputes it and the allegations' substance was not found in the sources opened. Several law firms issued investor-investigation notices in November 2026 after the post-earnings share drop; no securities class action filing was found.",
+ "_verified": true,
+ "valueCase": {
+  "whyCheap": "I found no failed trial, FDA letter, partner exit or financing overhang: Rezdiffra sold $431.3M in Q3 2026 (up 50%), cash is $961.8M and the 10-Q (Note 3) says cash funds operations for more than a year. Q3 was the first profitable quarter (net income $55.4M, operating income $56.0M, a 13% margin), but the nine-month net loss is $96.9M and management says profit may come and go. The shares are about 30% below the $615 high; inducement option strikes fell from $538.71 (16 Sep) to $430.36 (18 Nov), the stock fell 8.08% on 3 Nov despite beating consensus and hit a 52-week low of $353.54 in November before recovering about 22% to $431.06 on 27 Nov. I could not find a documented trigger for the drop before the Q3 results, so the stated reasons (net-price step-down, binary cirrhosis trial now guided to late 2027, heavy selling and in-licensing spend) are inference.",
+  "marketFears": [
+   "Net price erosion: gross-to-net rose from the 20-30% range in 2025 to the mid-to-high 30s in 2026 and is guided to the high end in 2027 as Medicare Part D contracts start in Q1 2027 (per the record; the 3 Nov transcript is garbled on the 2027 wording).",
+   "MAESTRO-NASH OUTCOMES in F4c cirrhosis is binary: 845 patients, about 211 on placebo, undisclosed event target, accrual described as 'choppy', guided to late 2027 (previously 2027) with no stop if events lag. Management said on 17 Nov that timing could move either way, so this is a timing risk, not a confirmed slip. A miss caps the label at F2-F3 and weakens the confirmatory package for accelerated approval.",
+   "Competition and patents: lanifibranor Phase 3 topline guided for Q4 2026, FGF21 analogue biopsy data in H1 2027 (estimated, from prior owners' 2025 guidance), and Paragraph IV filings possible from 14 Mar 2028 against the 2045 method-of-use dosing patents, with composition and crystal-form patents ending Sep 2027 and Sep 2033.",
+   "Spending discipline and earnings quality: Q3 SG&A was $265.7M (up from $209.1M, on an endocrinology field force and direct-to-consumer advertising) and the 10-Q says SG&A will keep rising; profit may be intermittent. Four in-licensing deals carry up to about $7.4B of milestones on Phase 1/2 and preclinical assets, and a whistleblower retaliation suit (9 Oct 2026) and law-firm investigation notices (Kaplan Fox, 17 Nov) add noise."
+  ],
+  "closesGap": [
+   {
+    "event": "Evercore (1 Dec) and Piper Sandler (2 Dec) fireside chats: any colour on Q4 patient adds and 2027 gross-to-net",
+    "date": "2026-12-01"
+   },
+   {
+    "event": "Inventiva NATiV3 lanifibranor Phase 3 topline in F2-F3 MASH (guided Q4 2026, repeated 23 Nov; not out as of 25 Nov 2026; date is a placeholder inside the quarter)",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "Possible J.P. Morgan conference update or 8-K with preliminary Q4 2026 Rezdiffra sales (estimated; Madrigal pre-announced in Jan 2025 but not Jan 2026)",
+    "date": "2027-01-12"
+   },
+   {
+    "event": "Q4 and full-year 2026 results with 2027 gross-to-net, expense outlook and patient adds (estimated date)",
+    "date": "2027-02-18"
+   },
+   {
+    "event": "Q1 2027 results: first quarter with Medicare Part D contracts in force and seasonal dip (estimated date)",
+    "date": "2027-05-05"
+   },
+   {
+    "event": "FGF21 Phase 3 week-52 biopsy readouts: pegozafermin (Roche) and efruxifermin (Novo Nordisk/Akero), H1 2027 per the prior owners' 2025 guidance, not reconfirmed",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "MAESTRO-CSPH second outcomes trial start in more than 2,000 F4c patients, guided H1 2027 (subject to FDA discussions; adds several hundred million dollars of cost)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Q2 2027 results: sequential growth and whether OUTCOMES event accrual still supports late 2027 (estimated date)",
+    "date": "2027-07-29"
+   },
+   {
+    "event": "Q3 2027 results: quarterly sales near $600M needed and confirmation of OUTCOMES timing (estimated date)",
+    "date": "2027-11-02"
+   },
+   {
+    "event": "MAESTRO-NASH OUTCOMES topline in compensated cirrhosis, guided late 2027 and event-driven; slippage into 2028 is possible",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "Q4 and full-year 2027 results with 2028 outlook and F4c filing plan (estimated date)",
+    "date": "2028-02-17"
+   },
+   {
+    "event": "First date generic applicants can file Paragraph IV challenges to Rezdiffra patents; notice letters follow within weeks to months",
+    "date": "2028-03-14"
+   },
+   {
+    "event": "Possible supplemental NDA for F4c and full approval if OUTCOMES is positive (company has not guided a date)",
+    "date": "2028-04-15"
+   },
+   {
+    "event": "Q1 2028 results: year-on-year growth above 25% with stable gross-to-net (estimated date)",
+    "date": "2028-05-03"
+   },
+   {
+    "event": "MAESTRO-NASH 54-month outcomes in F2-F3 (10-K guides 2028; ClinicalTrials.gov lists primary completion Jan 2028), could land inside or just after the window",
+    "date": ""
+   }
+  ],
+  "trapRisks": [
+   "Patent: if challengers defeat the 2045 method-of-use dosing patents, exclusivity ends about 2033 and the record puts the F2-F3 line down by roughly a third, about $4.5B or $145 a share, which is twice the whole $73 gap to the model.",
+   "The model holds $4.5B of F2-F3 peak sales flat to 2045 with no price erosion; Medicare negotiation could apply from about 2033 (the record's inference), and net price is already falling toward the mid-to-high 30s of gross-to-net. The model's 52% steady-state net margin compares with a 13% Q3 operating margin today; if the model applies the steady-state margin before sales mature, near-term cash flow is overstated (I could not check how the model ramps margin).",
+   "Cash goes to new projects instead of shareholders: about $255M of licence upfronts since October 2025 (CSPC $120M Oct 2025, Pfizer $50M Dec 2025, Ribocure $60M Feb 2026, Arrowhead $25M Jun 2026) on assets the model values at about zero or below, up to $7.4B of milestones, about $306M of drug-substance purchase commitments through 2029, and a $150M undrawn delayed-draw loan that makes more deals easy to fund.",
+   "OUTCOMES fails or is ambiguous (about 211 placebo patients, undisclosed power), which would cap the label at F2-F3, put conversion of the accelerated approval at risk and remove the F4c line.",
+   "Stock-based compensation was $38.9M in Q3 (about $155M a year, about 1.2% of the diluted count a year at $430), a steady dilution that comes on top of any deal."
+  ],
+  "financing": "No near-term need. Cash, equivalents and marketable securities were $961.8M at 30 Sep 2026 ($961.0M excluding $0.8M restricted cash) against a $350.0M Blue Owl term loan (SOFR plus 4.75%, 8.48%, about $30M a year of interest, matures 17 Jul 2030 with $367M of scheduled payments in 2030, $100M minimum unrestricted cash covenant, in compliance, 3% make-whole if prepaid within a year). Operating cash use was only $23.6M in nine months (about $8M a quarter) and cash fell $26.8M from $988.6M at year-end 2025, so runway at the current burn is not a constraint; even at ten times that burn ($80M a quarter) cash above the $100M floor would last about 10-11 quarters. Note 3 says cash is sufficient for more than a year; I saw no going-concern language in the roughly 100,000 characters of the 10-Q that I could read. Optional sources are a $150M delayed-draw loan (undrawn to 31 Dec 2027) and a $300M Cowen at-the-market facility (nothing sold in the first nine months of 2025 or 2026); a full ATM sale at about $430 would be about 0.7M shares, about 2% of 30.9M diluted shares. I could not read the 10-Q's MD&A liquidity text, shelf registration status or subsequent-events note, and EDGAR shows no S-3, 424B or financing 8-K after 3 Nov.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's $502.51 is 17% above the $429.75 close, but charging unmodelled corporate overhead and early research (my estimate: $200-300M a year, about 13-20% of annual operating expenses of about $1,501M ($375.3M a quarter), for 5-8 years, $25-52 a share, central about $35) leaves the gap at roughly 5-11%, within the 10% band, before any haircut to the flat $4.5B peak or to the 13% current margin. Financing and dilution are not the problem; this reads as a fairly priced profitable launch whose upside rests on OUTCOMES and the 2045 patents."
+ },
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Rezdiffra (resmetirom) in noncirrhotic MASH with F2-F3 fibrosis",
+  "reason": "Rezdiffra is the first drug approved for MASH with F2-F3 fibrosis, with a positive Phase 3 biopsy trial, 55,850 patients on therapy, $431.3M of Q3 2026 sales, once-daily oral dosing and an economic share Madrigal mostly keeps (single-digit royalty to Roche). It does not reach Franchise because the single product is still on accelerated approval with no outcomes data, firm exclusivity runs only to the 2033 crystal-form and use patents (the 2045 dosing patents can be challenged from March 2028), and the second leg (cirrhosis expansion, Phase 1/2 combinations) has no controlled proof.",
+  "exclusivityThrough": "2045",
+  "threats": [
+   "Generic Paragraph IV challenges from 14 Mar 2028 could invalidate the 2045 dosing patents and pull exclusivity back to about 2033 (new chemical entity exclusivity ends 14 Mar 2029).",
+   "Higher-efficacy injectables (pegozafermin, efruxifermin, efimosfermin), oral lanifibranor and incretins can take share from 2027-2030, and Wegovy already carries a MASH label.",
+   "Net price erosion from Medicare Part D contracts in 2027 and possible Medicare price negotiation from about 2033, with accelerated approval at risk if confirmatory outcomes data disappoint."
+  ],
+  "checked": true
+ },
+ "_valueCaseDate": "2026-11-28"
+}

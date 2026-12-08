@@ -1,0 +1,826 @@
+{
+ "ticker": "MNKD",
+ "name": "MannKind Corporation",
+ "exchange": "Nasdaq",
+ "hq": "Danbury, Connecticut",
+ "website": "https://www.mannkindcorp.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found: the EDGAR 8-K list through 5 Nov 2026 and the StockTitan headline list through 10 Nov 2026 show none. MannKind itself acquired scPharmaceuticals (Furoscix) on 7 Oct 2025. A 424B7 filed 21 Aug 2026 registers resale of 12,853,470 shares (including 2,412,632 pre-funded warrant shares) from the July 2026 private placement; MannKind receives no proceeds.",
+ "profile": "commercial_stage",
+ "oneLiner": "MannKind sells Afrezza (inhaled insulin), Furoscix (subcutaneous furosemide) and V-Go, earns a 10% royalty and supply revenue on United Therapeutics' Tyvaso DPI, and is developing inhaled nintedanib for idiopathic pulmonary fibrosis.",
+ "whyOnList": "At $4.06 the stock sits about 20% below modelled equity value of roughly $5.1 per diluted share, held down by $572M of debt-like liabilities, a GAAP net loss and a thin cash cushion. Catalysts: Q4 2026 results (about 25 Feb 2027), where management expects Furoscix revenue above the $37.7M earned in all of H1 2026; whether MannKind funds itself without a cheap equity raise; and the 24 Jun 2027 FDA decision on United Therapeutics' oral ralinepag. A Furoscix beat with no dilutive raise could move the stock 20% or more.",
+ "therapeuticAreas": [
+  "Cardiometabolic",
+  "Pulmonary hypertension and lung disease",
+  "Diabetes"
+ ],
+ "market": {
+  "price": 4.06,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1305.9,
+  "sharesBasicM": 321.64,
+  "sharesDilutedM": 345.72,
+  "sharesNote": "Basic: 321,640,118 common shares at 23 Oct 2026 (10-Q cover, R1); 4.06 x 321.64 = $1,305.9M. Diluted adds 2.41M pre-funded warrants ($0.01 strike, 2,412,632 outstanding at 30 Sep 2026), 5.73M net shares from 11.88M options at a $2.10 weighted-average strike (treasury method at $4.06; 4.77M are exercisable), and 15.94M unvested RSUs, Market RSUs and performance units (all counted, no strike, which is conservative). No convertible notes remain: the $36.3M notes matured 1 Mar 2026 and were settled on 4 Mar 2026 for $35.5M cash plus 569,023 shares. No financing completed after 30 Sep 2026 (no later 8-K through 10 Nov 2026). The $200M Cantor at-the-market program (dated 26 Feb 2026) has sold no shares and is not counted.",
+  "cashUSDm": 96.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 572.4,
+  "debtNote": "Blackstone senior secured term loan $325.0M face (due 6 Aug 2030, SOFR with 2% floor plus 4.75%, effective rate 9.18%) + $144.6M liability for the Dec 2023 sale to Sagard of 1% of Tyvaso DPI royalties (carrying value; $150.0M upfront received; fair value $89.6M) + $102.8M Danbury sale-leaseback financing liability. No in-the-money convertibles. Excluded: $50.0M of additional delayed-draw commitments (availability conditions unverified) and $300.0M uncommitted delayed-draw capacity; Deerfield Afrezza milestone rights (up to $40.0M contingent; carrying $2.0M, fair value $17.4M, which would cut equity by about $0.05 per share if counted at fair value); and CVR milestone 2 of up to $0.25 per CVR (about $14.9M), where the 10-Q expects no payout.",
+  "quarterlyOpexUSDm": 104.1,
+  "runwayGuidance": "No runway number given. The colleague's reading of the 10-Q (not re-verified, because the filing's MD&A would not load) is that cash and investments, product sales, royalties, and if necessary Blackstone borrowings or other debt or equity financing are expected to meet needs for the next 12 months. The term loan requires at least $40.0M of liquidity, tested quarterly (10-Q R62; FY2025 10-K risk factor defines it as unrestricted cash and equivalents in the lenders' collateral accounts).",
+  "ltmRevenueUSDm": 413.4,
+  "consensusPriceTargetUSD": 8.33,
+  "analystRatingSummary": "8 Strong Buy, 0 Buy, 1 Hold, 0 Sell (9 analysts, S&P Global via stockanalysis.com, page updated 6 Nov 2026); mean target $8.33, median $8.00, range $5.00 to $13.00. Cantor raised its target to $10 on 5 Nov 2026."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None valued. MannKind holds an undisclosed equity stake, board seat and royalty rights in Rose Pharma (ROSE-010, inhaled GLP-1; agreement announced 9 Sep 2026, no financial terms disclosed). Sagard milestones per the 10-Q: $50.0M at $1.9B and $45.0M at $2.3B of revenue over 12 consecutive months; recent Tyvaso DPI run-rate is about $1.5B, so they are not counted (deadline dates unverified).",
+ "thesis": {
+  "bull": [
+   "Furoscix ReadyFlow turns a 5-hour on-body infusor into a 10-second autoinjector: about 75% of weekly shipments were ReadyFlow by late Oct 2026, and management expects Q4 Furoscix revenue to exceed the $37.7M earned in all of H1 2026 (Q3 was $22.4M).",
+   "The Tyvaso DPI royalty and supply stream (Q3 2026 end-market sales $378.5M, up 13%) is contractual: Sagard's 1% royalty period runs to 31 Dec 2042, and a Delaware court found UT's '327 PH-ILD patent valid and infringed on 30 Sep 2026.",
+   "Afrezza gained a pediatric label (ages 6 and older, 29 May 2026) and the FDA released the 8,000 to 10,000 patient lung-cancer postmarketing trial on 27 May 2026; total prescriptions rose about 17% in Q3 and about 2,000 children have been treated.",
+   "Q3 2026 operating loss was only $2.2M on $101.9M of revenue; consensus 2027 revenue is $507M, and operating leverage could reach GAAP operating profit in 2027.",
+   "Inhaled nintedanib is a low-cost option on an IPF market where Ofev had $4.1B of 2024 net revenue, if INFLO-2 shows an efficacy signal."
+  ],
+  "bear": [
+   "Debt-like liabilities of $572M against $96.6M of cash and a $40M minimum-liquidity covenant (cash and equivalents $41.3M at quarter end) point to an equity raise or a delayed-draw loan within about a year.",
+   "Net other expense (mostly interest) was $21.0M in Q3, so GAAP net profit needs about $84M a year of operating income; operating profit alone will not stop the net losses.",
+   "Liquidia's Yutrepia reached $222.7M of Q3 sales (up 31% on Q2) and UT says competitive therapies hurt Tyvaso DPI sales; UT has FDA clearance for soft-mist inhaler trials of treprostinil (PH-COPD Phase 2) and treprostinil-iloprost (Phase 1).",
+   "Furoscix revenue was flat from Q2 ($22.2M) to Q3 ($22.4M) and has only 3.8 years of history; Lasix ONYU (SQ Innovation, CHF only) gained a label in late 2025, and ReadyFlow may cannibalise the higher-priced infusor.",
+   "The lead Phase 3 pipeline asset died (ICoN-1 for MNKD-101 stopped for futility in Nov 2025), nintedanib DPI has no efficacy data, Afrezza sales are flat over 9M 2026 at $51.6M, and the pediatric Phase 3 missed its non-inferiority margin."
+  ],
+  "keyDebate": "Can Furoscix ReadyFlow lift quarterly sales from $22M toward $60M or more fast enough to carry about $21M a quarter of net interest and other expense and the $40M liquidity covenant without a dilutive raise?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year-end 2026",
+   "certainty": "guided",
+   "event": "Ralinepag DPI (MNKD-1501) IND filing; the Q2 2026 release said MannKind is on track for an IND filing by year end, and the Q3 release did not repeat the date",
+   "assetId": "ralinepag-dpi-ph-ild",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "IND filed and cleared, with United Therapeutics starting clinical work in 2027, which MannKind says would bring $15M of development milestones in 2027.",
+   "sourceUrl": "https://www.stocktitan.net/news/MNKD/mann-kind-reports-second-quarter-2026-financial-results-and-provides-8oj68ojmd3le.html"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb to early Mar 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results: first full quarter of Furoscix ReadyFlow and the 31 Dec 2026 covenant test; date inferred from prior reports (26 Feb 2026, 6 May, 5 Aug and 5 Nov 2026)",
+   "assetId": "furoscix-edema-hf-ckd",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Furoscix net revenue above $37.7M (management's stated bar), total revenue above $105M, cash and investments above $85M. Consensus FY2026 revenue of $441.9M implies about $140M in Q4, which looks stale or includes lumpy items.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MNKD&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-08",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: Furoscix ReadyFlow run-rate and margin, Afrezza pediatric uptake",
+   "assetId": "furoscix-edema-hf-ckd",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Furoscix revenue of $45M or more, with company-level commercial gross margin (excluding amortization) at or above Q3 2026's 82%.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MNKD&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "date": "2027-06-24",
+   "windowEnd": "2027-06-24",
+   "dateLabel": "24 Jun 2027",
+   "certainty": "fixed",
+   "event": "FDA user-fee action date for United Therapeutics' oral ralinepag NDA in pulmonary arterial hypertension; read-through to the molecule behind MannKind's ralinepag DPI royalty and milestones",
+   "assetId": "ralinepag-dpi-ph-ild",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Approval of oral ralinepag, which supports UT's inhaled ralinepag plans in PH-ILD, IPF and progressive pulmonary fibrosis.",
+   "sourceUrl": "https://www.stocktitan.net/news/UTHR/united-therapeutics-announces-buydown-of-ralinepag-ris0awui4jjy.html"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 to Q3 2027",
+   "certainty": "estimated",
+   "event": "Financing event: equity raise, at-the-market sales or draw of the $50M additional delayed-draw commitment to rebuild cash ahead of the $40M liquidity covenant",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Cash needs met by the delayed-draw loan or equity sold at $4.00 or higher, with dilution under 5%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449776/R62.htm"
+  },
+  {
+   "date": "2027-07-02",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Ralinepag DPI development milestone payments to MannKind ($15M expected in 2027 out of up to $35M, which the 10-Q treats as constrained)",
+   "assetId": "ralinepag-dpi-ph-ild",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "$15M received in 2027 as UT advances the program.",
+   "sourceUrl": "https://www.stocktitan.net/news/MNKD/mann-kind-reports-third-quarter-2026-financial-results-and-provides-w77i6u0ey3bb.html"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-08",
+   "dateLabel": "Early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results",
+   "assetId": "furoscix-edema-hf-ckd",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Furoscix revenue above $50M and GAAP operating profit for a second quarter.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MNKD&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-10-15",
+   "dateLabel": "By 15 Oct 2027 (unverified)",
+   "certainty": "estimated",
+   "event": "UT gives its 2028 Tyvaso DPI purchase quantity under the supply agreement; the colleague cited a 15 October contract deadline, which I could not confirm. The supply agreement itself runs to 31 Dec 2031 with automatic two-year renewals (10-Q R67)",
+   "assetId": "tyvaso-dpi-royalty-supply",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "2028 order at or above 2027 volume, showing UT is not shifting supply to other sources or products.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449776/R67.htm"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-07",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: first test of full-year ReadyFlow economics and term-loan covenant headroom",
+   "assetId": "furoscix-edema-hf-ckd",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Year-on-year revenue growth above 20% and GAAP operating profit large enough to approach net breakeven (net other expense is about $21M a quarter).",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MNKD&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Late 2027",
+   "certainty": "guided",
+   "event": "INHALE-1st data: Afrezza plus basal insulin in youth with newly diagnosed type 1 diabetes (Phase 2, single-arm, open-label, up to 100 patients, 13 weeks); the registry shows primary completion Mar 2027 and study completion Sep 2027, so data could come earlier than guided",
+   "assetId": "afrezza-diabetes",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "A majority of participants reach 70% or more time in range (70-180 mg/dL) at 13 weeks with no FEV1 decline signal. The primary endpoint has no stated pass threshold and there is no comparator.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/899460/000119312526243074/mnkd-20260527.htm"
+  },
+  {
+   "date": "2028-02-24",
+   "windowEnd": "2028-03-03",
+   "dateLabel": "Late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results (consensus 2027 revenue $507.3M)",
+   "assetId": "furoscix-edema-hf-ckd",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "2027 revenue of $500M or more, GAAP operating profit for the year, and Furoscix above $200M annualised.",
+   "sourceUrl": "https://stockanalysis.com/stocks/mnkd/forecast/"
+  },
+  {
+   "date": "2028-04-22",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Mid-Mar to May 2028",
+   "certainty": "estimated",
+   "event": "INFLO-2 Phase 2 topline for nintedanib DPI in IPF (registry NCT07679893: primary completion 30 Dec 2027 for outcomes through 36 weeks, study completion Jun 2028; MannKind has given no readout date)",
+   "assetId": "nintedanib-dpi-ipf",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Clean tolerability with low cough and bronchospasm rates, no FEV1 decline versus placebo, and a numerically smaller 12-week FVC decline on drug than on placebo.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07679893"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-08",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results",
+   "assetId": "furoscix-edema-hf-ckd",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Continued double-digit year-on-year growth in Furoscix and Afrezza with positive operating cash flow.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MNKD&type=8-K&dateb=&owner=include&count=10"
+  }
+ ],
+ "assets": [
+  {
+   "id": "furoscix-edema-hf-ckd",
+   "drug": "furosemide injection (subcutaneous)",
+   "brand": "Furoscix (on-body infusor) and Furoscix ReadyFlow (autoinjector)",
+   "codes": "none found",
+   "indication": "Edema in adults with chronic heart failure or chronic kidney disease (including nephrotic syndrome); infusor also for pediatric patients 43 kg and over",
+   "modality": "small molecule",
+   "target": "NKCC2 (loop diuretic)",
+   "mechanism": "pH-neutral subcutaneous furosemide that gives intravenous-equivalent diuresis at home.",
+   "stage": "Approved",
+   "stageDetail": "Infusor on market since early 2023 (launch month not re-verified); ReadyFlow 80 mg/mL autoinjector approved 23 Jul 2026 for adults, shipping from mid-Sep 2026, about 75% of weekly Furoscix shipments by late Oct 2026.",
+   "designations": "none found",
+   "rights": "Wholly owned by MannKind worldwide through the scPharmaceuticals acquisition (closed 7 Oct 2025, equity value $303.8M). Former scPharma holders hold a CVR: milestone 1 paid $44.8M in Q3 2026; milestone 2 pays $0.10 to $0.25 per CVR (up to about $14.9M) at $110M to $120M of net sales, and the 10-Q expects no payout.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Wholly owned cardiorenal specialty drug sold by a sizeable salesforce: guide 40-55. Set at 40 because company SG&A rose 111% year on year to $61.4M in Q3 and Furoscix is still scaling; margin should improve as ReadyFlow replaces the infusor. No licensor royalty found; the prior revenue-share arrangement was bought out at closing (colleague's reading, not re-verified).",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "Judgement. MannKind's Aug 2025 deck says every 100K patients is about $350M of revenue; about 130K treated patients gives about $455M. FY2027 consensus company revenue of $507M implies roughly $170M to $190M of Furoscix in 2027 after royalties, Afrezza, V-Go and services (my inference), consistent with a ramp toward $450M by about 2033. The first-pass claims of a US addressable market above $10B and about $850M of consensus revenue in 2032 could not be confirmed in pages I opened. Not double counted with Afrezza or Tyvaso DPI.",
+   "currentAnnualSalesUSDm": 89.5,
+   "launchYear": 2023.1,
+   "yearsToPeak": 10,
+   "loeYear": 2040,
+   "loeBasis": "FY2025 10-K: core formulation patents expire 2034; the separate ReadyFlow formulation family has terms extending into 2040 (25 issued patents, 35 pending). 2040 assumes ReadyFlow carries most volume; if the 2034 family governs, value falls.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and marketed. The next test is whether Q4 2026 Furoscix revenue exceeds the $37.7M earned in H1 2026, which management guided to (Q2 was $22.2M, Q3 $22.4M). yearsToPeak is 10, not the 5-6 specialty norm, because run-rate is only $89.5M after about 3.8 years; the S-curve then gives about $145M at today's date, close to the Q4 run-rate implied by guidance.",
+   "keyTrial": "Label PK/PD data: infusor vs IV furosemide in NYHA class II-III heart failure; ReadyFlow vs IV in healthy adults (label) and a randomized crossover bioequivalence study at thigh and upper arm (HFSA 2026, n not stated). No outcomes trial found.",
+   "efficacy": "Label: ReadyFlow relative bioavailability 107.3% (90% CI 103.9 to 110.8) vs IV in healthy adults at the abdomen; infusor 99.6% (90% CI 94.8 to 104.8) in NYHA II-III heart failure. HFSA 2026 crossover study: 91.3% (thigh) and 92.7% (upper arm), meeting prespecified AUC bioequivalence, with similar urine output and sodium excretion to IV.",
+   "safety": "Most common reactions are injection-site erythema, bruising, edema and pain (no rates in the label excerpt I read). Warnings: fluid and electrolyte abnormalities, worsening renal function, ototoxicity, acute urinary retention, and incomplete dosing (infusor can stop early; autoinjector window must turn fully yellow). Contraindicated in anuria and furosemide hypersensitivity (adhesive hypersensitivity for the infusor). ReadyFlow is for adults only; no clinical holds found.",
+   "evidenceGaps": "No randomized hospitalisation or mortality data; bioequivalence rather than outcomes evidence; ReadyFlow at the abdomen is supported by healthy-volunteer data, and the thigh and upper-arm data differ (91-93% vs 107%); infusor-to-ReadyFlow switching may lower revenue per script until volumes build.",
+   "nextCatalyst": "Q4 2026 results, about 25 Feb 2027: Furoscix revenue above $37.7M.",
+   "competition": "Lasix ONYU (SQ Innovation, subcutaneous furosemide, adults with chronic heart failure only) has a DailyMed label from late 2025; its launch date and share are unverified. Furoscix also competes with intravenous furosemide in clinics and hospitals and with oral loop diuretics. ReadyFlow's 10-second autoinjector is a convenience advantage over on-body devices.",
+   "categoryName": "Subcutaneous loop diuretics for congestion in heart failure and CKD",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Lasix ONYU (SQ Innovation), IV furosemide (generic), oral torsemide (generic), oral bumetanide (generic), Furoscix on-body infusor (MannKind)",
+   "risks": [
+    "Lasix ONYU or later entrants take share",
+    "ReadyFlow conversion lowers net revenue per patient if pricing or reimbursement tightens",
+    "Heavy SG&A means margin may stay below 40% longer than modelled",
+    "Sales to date ($89.5M annualised) are well below the 130K-patient peak assumption"
+   ],
+   "sources": [
+    {
+     "name": "MannKind Q3 2026 10-Q (cover page and R pages)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449776/mnkd-20260930.htm"
+    },
+    {
+     "name": "MannKind Q3 2026 10-Q, R46 (scPharmaceuticals acquisition and CVR terms)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449776/R46.htm"
+    },
+    {
+     "name": "MannKind Q3 2026 results press release (8-K Ex. 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449743/mnkd-ex99_1.htm"
+    },
+    {
+     "name": "MannKind Q2 2026 results (Furoscix H1 $37.7M, ReadyFlow approval 23 Jul 2026)",
+     "date": "2026.08.05",
+     "url": "https://www.stocktitan.net/news/MNKD/mann-kind-reports-second-quarter-2026-financial-results-and-provides-8oj68ojmd3le.html"
+    },
+    {
+     "name": "MannKind FY2025 10-K (patents)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526073516/mnkd-20251231.htm"
+    },
+    {
+     "name": "DailyMed Furoscix label (version 20)",
+     "date": "2026.08.03",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eac958dd-8d43-e44e-e053-2995a90a4d5e"
+    },
+    {
+     "name": "MannKind HFSA 2026 ReadyFlow data release",
+     "date": "2026.10.09",
+     "url": "https://www.stocktitan.net/news/MNKD/mann-kind-data-at-hfsa-2026-highlights-new-evidence-supporting-oksjvi6vl3kj.html"
+    },
+    {
+     "name": "MannKind scPharmaceuticals acquisition deck (8-K Ex. 99.2)",
+     "date": "2025.08.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312525186994/d931701dex992.htm"
+    },
+    {
+     "name": "DailyMed Lasix ONYU label",
+     "date": "2025.12.02",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lasix+onyu"
+    }
+   ]
+  },
+  {
+   "id": "tyvaso-dpi-royalty-supply",
+   "drug": "treprostinil inhalation powder",
+   "brand": "Tyvaso DPI (sold by United Therapeutics)",
+   "codes": "none",
+   "indication": "Pulmonary arterial hypertension (PAH) and pulmonary hypertension associated with interstitial lung disease (PH-ILD)",
+   "modality": "small molecule",
+   "target": "Prostacyclin (IP) receptor",
+   "mechanism": "Dry-powder treprostinil made with MannKind's Technosphere (FDKP) platform and inhaler, delivering a prostacyclin analogue to the lung.",
+   "stage": "Approved",
+   "stageDetail": "Approved for PAH and PH-ILD (label updated Nov 2025) and sold by UT since mid-2022; Q3 2026 net revenue $378.5M (+13% year on year). Liquidia settled all litigation with UT on 13 Oct 2026 and has submitted a supplement to remove PH-ILD from the Yutrepia label (FDA outcome pending).",
+   "designations": "none",
+   "rights": "UT owns development and sales worldwide. MannKind receives a 10% royalty on net sales; 1% was sold to Sagard (royalty period 1 Oct 2023 to 31 Dec 2042), leaving 9% in cash. MannKind is exclusive manufacturer under a supply agreement running to 31 Dec 2031 with automatic two-year renewals unless UT gives 24 months' notice or MannKind gives 48 months' notice.",
+   "econType": "royalty",
+   "netMarginPct": 12,
+   "econNote": "10% royalty (full rate used because the Sagard 1% sale is carried as debt) plus supply margin of roughly 2 to 3 points of end-market sales per the colleague's 10-Q read (not re-verified): 10 + about 2.7 = about 12.7, trimmed to 12 for plant costs not otherwise allocated.",
+   "peakSalesUSDm": 1800,
+   "peakSalesBasis": "Q3 2026 Tyvaso DPI net revenue $378.5M x 4 = $1.51B run-rate, growing 13% year on year. Peak assumes about 19% more growth to 2028, held back by Yutrepia ($222.7M in Q3 2026, up 31% on Q2) and UT's soft-mist inhaler programs. No published consensus peak found; judgement.",
+   "currentAnnualSalesUSDm": 1514,
+   "launchYear": 2022.4,
+   "yearsToPeak": 6,
+   "loeYear": 2042.1,
+   "loeBasis": "Sagard's royalty period ends 31 Dec 2042 (10-Q R81). UT's '327 PH-ILD patent was held valid and infringed on 30 Sep 2026; its Feb 2042 expiry is unverified. MannKind's own longest-lived Tyvaso DPI patent expires 2035 (10-K), so the 2042 royalty life rests on contract terms and UT's patent, not MannKind's patents; the UT royalty term itself could not be confirmed.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and growing. The next tests are quarterly Tyvaso DPI revenue against Yutrepia's share gains and UT's 2028 purchase quantity.",
+   "keyTrial": "Approval rested on BREEZE (open-label, 51 PAH patients, 3 weeks, switch from nebulized Tyvaso) and the INCREASE trial of nebulized Tyvaso in PH-ILD; INCREASE details are from memory and not re-verified.",
+   "efficacy": "Commercial: Tyvaso DPI net revenue Q3 2026 $378.5M vs $336.2M in Q3 2025 (+13%, driven by volume of $43.9M and a price increase, partly offset by higher gross-to-net); total Tyvaso $503.8M (+5%). MannKind royalty revenue $37.5M in Q3 (+12%).",
+   "safety": "Label warnings: symptomatic hypotension, bleeding risk, CYP2C8 interactions, bronchospasm in asthma, COPD or bronchial hyperreactivity. In BREEZE, cough 35.3%, headache 15.7%, dyspnea 7.8%, nausea 5.9%. Discontinuation rates not found in the label text read; MannKind's statement that under 3% of adults stop either DPI product because of cough was not re-verified.",
+   "evidenceGaps": "No head-to-head data against Yutrepia; MannKind does not control UT's pricing, promotion or its shift toward other inhaled products. UT's TETON phase 3 trials of inhaled treprostinil in IPF are completed (registry), but filing status was not checked; an IPF label would add upside and compete with nintedanib DPI.",
+   "nextCatalyst": "Q4 2026 UT and MannKind results (Feb 2027); UT 2028 purchase notice (date unverified).",
+   "competition": "Liquidia's Yutrepia (dry-powder treprostinil, launched mid-2025) sold $222.7M in Q3 2026 and is limited to PAH after the settlement if the FDA accepts the PH-ILD label removal; UT's nebulized Tyvaso is declining (-12%). UT has FDA clearance for soft-mist treprostinil trials (PH-COPD Phase 2, Oct 2026) and a treprostinil-iloprost soft-mist Phase 1; the colleague cites UT calling a soft-mist inhaler a category killer for dry-powder inhalers (unverified).",
+   "categoryName": "Inhaled treprostinil for PAH and PH-ILD",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Yutrepia (Liquidia), nebulized Tyvaso (United Therapeutics), treprostinil soft-mist inhaler (United Therapeutics, investigational), Remodulin (United Therapeutics), Uptravi (Johnson & Johnson)",
+   "risks": [
+    "UT shifts patients to its soft-mist inhaler or other products",
+    "Yutrepia keeps taking PAH share and UT's gross-to-net rises",
+    "Royalty term or patent challenges before 2042",
+    "Annual UT purchase quantity falls (collaborations and services revenue, mostly product sold to UT, fell 27% in Q3)"
+   ],
+   "sources": [
+    {
+     "name": "MannKind Q3 2026 10-Q, R81 and R67 (royalty, Sagard terms, supply agreement)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449776/R81.htm"
+    },
+    {
+     "name": "MannKind Q3 2026 10-Q, R67 (UT royalty and supply term)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449776/R67.htm"
+    },
+    {
+     "name": "United Therapeutics Q3 2026 results",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/UTHR/united-therapeutics-corporation-reports-third-quarter-2026-financial-oxkl9k2xo0vu.html"
+    },
+    {
+     "name": "United Therapeutics headline list (SMI trial clearances, ralinepag)",
+     "date": "2026.11.28",
+     "url": "https://www.stocktitan.net/news/UTHR/"
+    },
+    {
+     "name": "Liquidia Q3 2026 results (Yutrepia sales)",
+     "date": "2026.11.10",
+     "url": "https://www.stocktitan.net/news/LQDA/liquidia-corporation-reports-third-quarter-2026-financial-c00qvogsjufw.html"
+    },
+    {
+     "name": "Liquidia global settlement with UT",
+     "date": "2026.10.13",
+     "url": "https://www.stocktitan.net/news/LQDA/liquidia-announces-global-settlement-resolving-all-pending-4a7bxn3uqotv.html"
+    },
+    {
+     "name": "DailyMed Tyvaso DPI label",
+     "date": "2025.11.20",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ddc3d400-bcb3-4b09-aae2-0768b10a5b0f"
+    },
+    {
+     "name": "MannKind FY2025 10-K (patents, 10% royalty)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526073516/mnkd-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "afrezza-diabetes",
+   "drug": "insulin human inhalation powder",
+   "brand": "Afrezza",
+   "codes": "TI (Technosphere insulin)",
+   "indication": "Glycemic control in adults and children aged 6 and older with type 1 or type 2 diabetes",
+   "modality": "protein or enzyme",
+   "target": "Insulin receptor",
+   "mechanism": "Ultra-rapid-acting inhaled human insulin delivered as a Technosphere dry powder at the start of meals.",
+   "stage": "Approved",
+   "stageDetail": "Approved Jun 2014; pediatric indication (ages 6 and older) approved 29 May 2026 and launched; the FDA released the 8,000 to 10,000 patient lung-cancer postmarketing trial requirement on 27 May 2026.",
+   "designations": "none",
+   "rights": "Wholly owned by MannKind. Cipla holds an India license (2018). Insulin purchase commitments of EUR 55.2M (about $63.7M) run to 2036, plus EUR 11.8M of estimated capacity fees (10-Q R86). Deerfield holds contingent Afrezza milestone rights (up to $40.0M, carried at $2.0M).",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "Wholly owned primary-care-style drug: guide 40-55. Set at 35 for a small-scale brand carrying fixed insulin purchase commitments and contingent milestone payments to Deerfield (not in debt).",
+   "peakSalesUSDm": 125,
+   "peakSalesBasis": "Q3 2026 sales $19.3M (+5%; 9M flat at $51.6M) = $77.4M run-rate; Q3 total prescriptions up about 17% quarter on quarter and about 2,000 children treated since the pediatric launch. Assume about 60% more sales, to about $125M by the early 2030s. Cut from the draft's $175M (a doubling after five years of flat sales and a pediatric trial that missed non-inferiority); the first-pass $500M was far above any support.",
+   "currentAnnualSalesUSDm": 77.4,
+   "launchYear": 2015.1,
+   "yearsToPeak": 18,
+   "loeYear": 2032,
+   "loeBasis": "Longest-lived Afrezza patent expires 2032 (10-K FY2025). The 12-year biologic exclusivity from the Jun 2014 approval lapsed in Jun 2026, so 2032 is the later date. yearsToPeak was 20 in the draft, which put peak after loss of exclusivity; 18 puts peak near 2033.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved for adults and for children aged 6 and older. The remaining event is INHALE-1st (Phase 2, single-arm, up to 100 youth, 13 weeks) in late 2027, funded by a Breakthrough T1D grant; it has no comparator and no stated pass threshold, so 70% reflects a low bar.",
+   "keyTrial": "INHALE-1 (Phase 3, n=230 youth aged 4-17, 98% type 1, randomized 1:1, 26 weeks, Afrezza vs rapid-acting analog, both with basal insulin and CGM, 0.4% non-inferiority margin)",
+   "efficacy": "HbA1c rose from 8.22% to 8.41% on Afrezza and was flat at 8.21% on analog; adjusted difference 0.18% (95% CI -0.07 to 0.43), non-inferiority not met (P=0.091). Time in range did not differ (P=0.38); treatment satisfaction was higher (P=0.004) and weight gain lower (P=0.009). In the extension, HbA1c on Afrezza rose a further 0.38% from week 26 to 52 (P=0.003).",
+   "safety": "Boxed warning: acute bronchospasm in chronic lung disease; contraindicated in asthma and COPD. Warnings: lung cancer (2 cases in 2,750 patient-years vs 0 in 2,169 in comparators, causality unclear), FEV1 decline of about 40 mL more than comparators (spirometry at baseline, 6 months, then annually), and hypoglycemia. Adult cough about 27% vs 5%; pediatric cough 21% vs 3%. INHALE-1 severe hypoglycemia: 2 Afrezza vs 1 analog patient; FEV1 change did not differ at 26 weeks (P=0.53); extension FEV1 change -0.5% predicted pooled across groups, no serious pulmonary events.",
+   "evidenceGaps": "Pediatric Phase 3 missed its non-inferiority margin and HbA1c drifted up over 52 weeks; INHALE-1st is single-arm and open-label; the lung-cancer signal remains unresolved even though the postmarketing trial was released.",
+   "nextCatalyst": "INHALE-1st data, late 2027 (registry primary completion Mar 2027).",
+   "competition": "Injected rapid-acting analogs (Novo Nordisk, Eli Lilly, Sanofi), pumps and automated insulin delivery dominate mealtime insulin. Afrezza's edge is a fast inhaled profile and no needle, but it has gained little share in 11 years.",
+   "categoryName": "Mealtime insulin: ultra-rapid-acting",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Fiasp (Novo Nordisk), Lyumjev (Eli Lilly), NovoLog (Novo Nordisk), Humalog (Eli Lilly), Apidra (Sanofi)",
+   "risks": [
+    "Prescriptions stay flat after the pediatric launch",
+    "Fixed insulin purchase commitments weigh on margin at low volume",
+    "Boxed bronchospasm warning and unresolved lung-cancer signal limit prescribing",
+    "Patent expiry in 2032"
+   ],
+   "sources": [
+    {
+     "name": "MannKind 8-K on Afrezza pediatric approval",
+     "date": "2026.06.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526252544/mnkd-20260529.htm"
+    },
+    {
+     "name": "MannKind 8-K on postmarketing release and INHALE-1st",
+     "date": "2026.05.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526243074/mnkd-20260527.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov INHALE-1st (NCT07224321)",
+     "date": "2026.08.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07224321"
+    },
+    {
+     "name": "DailyMed Afrezza label (revised May 2026)",
+     "date": "2026.05.30",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29f4637b-e204-425b-b89c-7238008d8c10"
+    },
+    {
+     "name": "INHALE-1 randomized trial, Diabetes Care 2026;49(1):179-187 (PMID 41223151)",
+     "date": "2026.01.01",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41223151/"
+    },
+    {
+     "name": "INHALE-1 extension, Diabetes Technology & Therapeutics 2026;28(8):772-781 (PMID 41640105)",
+     "date": "2026.08.01",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41640105/"
+    },
+    {
+     "name": "MannKind Q3 2026 results press release",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449743/mnkd-ex99_1.htm"
+    },
+    {
+     "name": "MannKind Q3 2026 10-Q, R86 and R81 (purchase commitments, Deerfield)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449776/R86.htm"
+    },
+    {
+     "name": "MannKind FY2025 10-K (patents)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526073516/mnkd-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "nintedanib-dpi-ipf",
+   "drug": "nintedanib dry powder inhalation",
+   "brand": "none",
+   "codes": "MNKD-201",
+   "indication": "Idiopathic pulmonary fibrosis (IPF)",
+   "modality": "small molecule",
+   "target": "VEGFR, FGFR and PDGFR tyrosine kinases",
+   "mechanism": "Inhaled Technosphere formulation of nintedanib designed to reach lung tissue at therapeutic levels with lower systemic exposure and fewer gastrointestinal effects than the oral drug.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1b INFLO-1 (n=27) reported 29 Jul 2026; global randomized Phase 2 INFLO-2 started 15 May 2026 (first patient 3 Jun 2026) and is recruiting, with primary completion estimated 30 Dec 2027.",
+   "designations": "none found",
+   "rights": "Wholly owned by MannKind worldwide.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned specialty respiratory drug sold to pulmonologists: guide 40-55 for a large salesforce, 60-70 for rare disease; set 55 because IPF care is concentrated in specialist centres.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "About 12% of Ofev's 2024 net revenue of $4.1B (MannKind Aug 2025 deck, which covers all Ofev indications); about 100,000 US IPF patients (company). No analyst peak found; this is a judgement, and generic oral nintedanib, nerandomilast and a possible Tyvaso IPF label are headwinds by a 2033 launch.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Assumed formulation patent life; patent expiry for MNKD-201 not found in the 10-K, so unverified.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 15,
+   "posRationale": "Phase 2 to approval base rate is about 15% (respiratory Phase 1 to approval 8%). Held at the base rate: the active drug is approved and the platform is validated in two inhaled products, but INFLO-2 is safety-led, has only a secondary efficacy signal, and no efficacy data exist. Next catalyst is positive if tolerability is clean and FVC trends favour drug.",
+   "keyTrial": "INFLO-2 (Phase 2, randomized, double-blind, placebo-controlled): 12 weeks, then 24-week open-label extension; company says about 210 patients at about 85 sites; ClinicalTrials.gov NCT07679893 lists 153 (estimated) at one Canadian site",
+   "efficacy": "INFLO-1 (Phase 1b, n=27, 10 US sites, 7-day, two dose regimens vs placebo) was a safety study: no efficacy data, spirometry similar to placebo. INFLO-2 primary endpoints are safety and tolerability (plus FEV1 and bronchospasm); annualized FVC decline is a secondary signal.",
+   "safety": "INFLO-1: no serious adverse events, bronchospasm, drug-related diarrhea, nausea or vomiting, discontinuations or dose reductions; about 90% had no cough and the rest was mostly mild and transient. Cumulative exposure: 48 people, 18 with IPF.",
+   "evidenceGaps": "No efficacy evidence in IPF; dosing differs between the press release (2 mg four times daily or 4 mg twice daily) and the registry (2 mg and 4 mg twice daily); enrolment differs (about 210 vs 153); no Phase 3 design agreed with the FDA.",
+   "nextCatalyst": "INFLO-2 topline, estimated mid-Mar to May 2028.",
+   "competition": "Oral Ofev (Boehringer Ingelheim) and pirfenidone are standard of care. Boehringer's nerandomilast (Jascayd) is FDA-approved for IPF and progressive pulmonary fibrosis (initial approval 2025, DailyMed label Aug 2026). UT's two inhaled treprostinil TETON Phase 3 trials in IPF are completed and UT plans inhaled ralinepag for IPF.",
+   "categoryName": "Idiopathic pulmonary fibrosis: antifibrotics",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Ofev (Boehringer Ingelheim), Esbriet and generic pirfenidone (Roche), Jascayd/nerandomilast (Boehringer Ingelheim), Tyvaso inhaled treprostinil in IPF (United Therapeutics, Phase 3 completed), ralinepag DPI (United Therapeutics)",
+   "risks": [
+    "No efficacy signal at 12 weeks",
+    "Cough or bronchospasm with a powder inhaler in fibrotic lungs",
+    "Crowded IPF market and generic oral nintedanib",
+    "MannKind may need a partner or new capital to fund Phase 3"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov INFLO-2 (NCT07679893)",
+     "date": "2026.09.14",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07679893"
+    },
+    {
+     "name": "MannKind INFLO-1 Phase 1b results",
+     "date": "2026.07.29",
+     "url": "https://www.stocktitan.net/news/MNKD/mann-kind-reports-positive-phase-1b-inflo-1-results-demonstrating-ployg41tgtyq.html"
+    },
+    {
+     "name": "DailyMed Jascayd (nerandomilast) label",
+     "date": "2026.08.31",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=nerandomilast"
+    },
+    {
+     "name": "ClinicalTrials.gov treprostinil IPF studies (TETON)",
+     "date": "2026.11.24",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=treprostinil&query.cond=Idiopathic+Pulmonary+Fibrosis&pageSize=10"
+    },
+    {
+     "name": "MannKind scPharmaceuticals deck (Ofev $4.1B)",
+     "date": "2025.08.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312525186994/d931701dex992.htm"
+    }
+   ]
+  },
+  {
+   "id": "ralinepag-dpi-ph-ild",
+   "drug": "ralinepag inhalation powder",
+   "brand": "none",
+   "codes": "MNKD-1501",
+   "indication": "PH-ILD first, then IPF and progressive pulmonary fibrosis",
+   "modality": "small molecule",
+   "target": "Prostacyclin (IP) receptor",
+   "mechanism": "Dry-powder inhaled ralinepag formulated on MannKind's Technosphere platform; ralinepag may support once-daily dosing.",
+   "stage": "Preclinical",
+   "stageDetail": "MannKind finished formulation work and says UT will pursue clinical development; in Aug 2026 MannKind said it was on track for an IND filing by year end 2026 (not repeated in the Q3 release). No inhaled ralinepag study is registered on ClinicalTrials.gov. UT's oral ralinepag NDA has an action date of 24 Jun 2027.",
+   "designations": "none",
+   "rights": "UT develops, makes and sells it. MannKind received a $5.0M upfront and a $5.0M supplemental payment (Q2 2026), can earn up to $35.0M of development milestones (constrained; $15M expected in 2027) and receives a 10% royalty on net sales (10-Q R67).",
+   "econType": "royalty",
+   "netMarginPct": 10,
+   "econNote": "Royalty only: 10% of net sales, no MannKind cost after formulation, no licensor royalty owed. Sales that replace Tyvaso DPI earn the same 10% royalty, so the incremental gain is smaller than the sales figure implies.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Judgement, cut from $500M: ralinepag DPI sales that replace Tyvaso DPI add no royalty, so only incremental IPF, progressive pulmonary fibrosis and new PH-ILD patients count. No published estimate.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Assumed; patent expiry for the DPI product not found, unverified.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 35,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 8,
+   "posRationale": "No human data for the inhaled formulation, so the 8% Phase 1 respiratory base rate is used as an upper proxy for preclinical. The molecule has an oral NDA under review and UT funds the program, but UT bought out the Arena royalty on 4 Nov 2026 for $525M, which supports continued investment. Next catalyst (IND filing) is likely positive but low impact.",
+   "keyTrial": "None in humans for the DPI. Oral ralinepag Phase 3 ADVANCE OUTCOMES (NCT03626688, n=687, completed 31 Dec 2025) supports an NDA under review (action date 24 Jun 2027); results not retrieved.",
+   "efficacy": "No DPI data. Oral ralinepag results not retrieved.",
+   "safety": "No DPI data.",
+   "evidenceGaps": "No clinical data for the inhaled formulation; no PH-ILD efficacy data for ralinepag; UT decides timing and investment and owes Arena a $250M milestone on the first US PAH approval of an inhaled version.",
+   "nextCatalyst": "IND filing by year-end 2026 (guided Aug 2026); $15M of milestones expected in 2027.",
+   "competition": "Inhaled treprostinil (Tyvaso DPI, which UT itself sells) and Yutrepia in PAH; ralinepag DPI would compete with UT's own products for PH-ILD.",
+   "categoryName": "Pulmonary hypertension with ILD: inhaled prostacyclins",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Tyvaso DPI (United Therapeutics, MannKind), nebulized Tyvaso (United Therapeutics), Yutrepia (Liquidia, PAH only after settlement), treprostinil soft-mist inhaler (United Therapeutics, investigational)",
+   "risks": [
+    "UT delays or drops the program",
+    "Cannibalises Tyvaso DPI at the same 10% royalty",
+    "Phase 1 PK does not match oral exposure",
+    "Long timeline to any revenue"
+   ],
+   "sources": [
+    {
+     "name": "United Therapeutics ralinepag royalty buydown (NDA action date 24 Jun 2027, inhaled version)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/UTHR/united-therapeutics-announces-buydown-of-ralinepag-ris0awui4jjy.html"
+    },
+    {
+     "name": "MannKind Q3 2026 10-Q, R67 ($35M milestones, 10% royalty)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449776/R67.htm"
+    },
+    {
+     "name": "MannKind Q3 2026 results press release ($15M in 2027)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449743/mnkd-ex99_1.htm"
+    },
+    {
+     "name": "MannKind Q2 2026 results (IND by year-end 2026, $5M payment)",
+     "date": "2026.08.05",
+     "url": "https://www.stocktitan.net/news/MNKD/mann-kind-reports-second-quarter-2026-financial-results-and-provides-8oj68ojmd3le.html"
+    },
+    {
+     "name": "ClinicalTrials.gov ralinepag studies",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=MNKD-1501+OR+ralinepag&pageSize=20"
+    }
+   ]
+  },
+  {
+   "id": "v-go-insulin-delivery",
+   "drug": "V-Go wearable insulin delivery device",
+   "brand": "V-Go",
+   "codes": "none",
+   "indication": "Continuous basal and on-demand mealtime insulin delivery in diabetes",
+   "modality": "other",
+   "target": "Not applicable (mechanical delivery device)",
+   "mechanism": "Disposable patch-like device delivering a preset 24-hour basal rate and mealtime boluses of the patient's insulin.",
+   "stage": "Approved",
+   "stageDetail": "510(k) device on market since 2012 (clearance year and the 2022 acquisition from Zealand Pharma are from memory, not re-verified); Q3 2026 sales $3.3M (-14%), 9M down 24%.",
+   "designations": "none",
+   "rights": "Wholly owned by MannKind.",
+   "econType": "owned",
+   "netMarginPct": 10,
+   "econNote": "Declining low-scale device business; assume 10% pre-tax margin, well below the 40-55 guide, because volumes are falling and the sales force is shared.",
+   "peakSalesUSDm": 13,
+   "peakSalesBasis": "Current run-rate of about $13M (Q3 2026 net revenue $3.277M x 4); no growth assumed, which is generous given a 24% decline over 9M 2026. Raised from $12M so peak is not below current sales.",
+   "currentAnnualSalesUSDm": 13.1,
+   "launchYear": 2012,
+   "yearsToPeak": 1,
+   "loeYear": 2033,
+   "loeBasis": "Longest-lived V-Go patent expires 2033 (10-K FY2025).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Cleared and marketed device; no regulatory event pending.",
+   "keyTrial": "Not applicable (510(k) device)",
+   "efficacy": "Not applicable",
+   "safety": "Not applicable",
+   "evidenceGaps": "Sales declining; no new clinical data planned.",
+   "nextCatalyst": "None dated.",
+   "competition": "Tubeless and tubed insulin pumps (Insulet Omnipod and others) and multiple daily injections have taken the market.",
+   "categoryName": "Wearable mealtime insulin delivery for type 2 diabetes",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Omnipod (Insulet), CeQur Simplicity (CeQur), insulin pens (Novo Nordisk, Eli Lilly)",
+   "risks": [
+    "Continued revenue decline",
+    "Possible discontinuation"
+   ],
+   "sources": [
+    {
+     "name": "MannKind Q3 2026 results press release (V-Go $3.277M, -14%)",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/MNKD/mann-kind-reports-third-quarter-2026-financial-results-and-provides-w77i6u0ey3bb.html"
+    },
+    {
+     "name": "MannKind FY2025 10-K (V-Go patents to 2033)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526073516/mnkd-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "MannKind Form 10-Q, quarter ended 30 Sep 2026 (cover and financial statements)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449776/mnkd-20260930.htm"
+  },
+  {
+   "name": "MannKind 10-Q R pages: R62 borrowings, R72-R79 equity, R81 commitments, R70 fair values",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449776/R62.htm"
+  },
+  {
+   "name": "MannKind Q3 2026 results press release (8-K Ex. 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526449743/mnkd-ex99_1.htm"
+  },
+  {
+   "name": "MannKind Q3 2026 results press release (StockTitan, earnings tables)",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/MNKD/mann-kind-reports-third-quarter-2026-financial-results-and-provides-w77i6u0ey3bb.html"
+  },
+  {
+   "name": "MannKind Q2 2026 results press release",
+   "date": "2026.08.05",
+   "url": "https://www.stocktitan.net/news/MNKD/mann-kind-reports-second-quarter-2026-financial-results-and-provides-8oj68ojmd3le.html"
+  },
+  {
+   "name": "MannKind FY2025 Form 10-K",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526073516/mnkd-20251231.htm"
+  },
+  {
+   "name": "MannKind 8-K: ICoN-1 (MNKD-101) discontinued for futility",
+   "date": "2025.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312525273321/d25083d8k.htm"
+  },
+  {
+   "name": "MannKind Form 424B7 resale prospectus (12,853,470 shares)",
+   "date": "2026.08.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312526361093/d109391d424b7.htm"
+  },
+  {
+   "name": "SEC EDGAR 8-K filing list for MNKD",
+   "date": "2026.11.28",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MNKD&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "name": "MannKind press releases list (StockTitan)",
+   "date": "2026.11.10",
+   "url": "https://www.stocktitan.net/news/MNKD/"
+  },
+  {
+   "name": "stockanalysis.com MNKD forecast (analyst targets and revenue)",
+   "date": "2026.11.06",
+   "url": "https://stockanalysis.com/stocks/mnkd/forecast/"
+  },
+  {
+   "name": "stockanalysis.com MNKD statistics",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/mnkd/statistics/"
+  },
+  {
+   "name": "stockanalysis.com MNKD quarterly financials (LTM revenue)",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/mnkd/financials/?p=quarterly"
+  },
+  {
+   "name": "MannKind-scPharmaceuticals acquisition deck (8-K)",
+   "date": "2025.08.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/899460/000119312525186994/d931701dex992.htm"
+  }
+ ],
+ "researchNotes": "CORRECTIONS TO FIRST PASS (kept from the colleague's draft and re-checked): cash is $96.6M at 30 Sep 2026 (cash $41.3M plus short-term investments $55.3M); MNKD-101 is dead (ICoN-1 stopped for futility 10 Nov 2025, 0 of the first 46 completers converted sputum cultures; MannKind still mentions preclinical-to-Phase 1 dry-powder MNKD-102); Furoscix run-rate is $89.5M and Afrezza $77.4M; the Tyvaso DPI royalty and supply line is included; debt of $572.4M is $325.0M term loan face + $144.6M Sagard liability + $102.8M sale-leaseback (stockanalysis shows $578.1M including leases). Share counts, cash, debt, LTM revenue ($413.4M), Q3 opex ($104.1M), PFW, option and RSU counts all tie to the 10-Q cover and R pages.\n\nSECOND-ANALYST CHANGES: (1) The draft's model value of $6.5 to $6.6 per diluted share did not match the model read-out ($5.25 on draft inputs); on corrected inputs my approximation is about $5.1 (equity about $1.75B vs $1.31B market cap, +25%), so whyOnList, verdict and notes were rewritten. (2) Afrezza peak cut to $125M and yearsToPeak 20 to 18; nintedanib probability 18% to 15% and development cost $200M to $250M; ralinepag DPI peak $500M to $300M (cannibalises Tyvaso DPI at the same 10% royalty); V-Go peak $12M to $13M. (3) Removed unsupported claims: the Q3 revenue miss versus $108.5M consensus (Q3 adjusted EPS was $(0.01), in line with consensus; revenue fell 7% from Q2's $109.4M), the Furoscix commercial gross margin of 75% vs 80% (company-level product margin excluding amortization was about 82% in Q3), the $10B Furoscix addressable market, the 2032 consensus of about $850M, Afrezza new-to-brand prescriptions up 80%, the Lasix ONYU 1 Dec 2025 launch date, the North Carolina UT plant, and the 'not for chronic use' Furoscix label line. (4) Fixed: ReadyFlow bioavailability per label is 107.3% (abdomen, healthy adults), with 91.3% and 92.7% from the HFSA thigh and upper-arm study; the Deerfield (not Barings) milestone rights are carried at $2.0M with $17.4M fair value (draft had these reversed); the CVR payment was $44.8M for ReadyFlow approval with no Afrezza component; Liquidia has submitted a label-removal supplement for PH-ILD, not completed it; INHALE-1st pass bar was invented; Afrezza safety now includes the boxed bronchospasm warning, lung-cancer data and FEV1 decline; the INHALE-1 FEV1 extension figure is pooled across both groups. (5) Net profit math: net other expense was $21.0M in Q3 (9M $54.5M), so GAAP net profit needs about $84M a year of operating income; the draft's GAAP-profit wording ignored this.\n\nMODEL CHECK: I fitted a smoothstep S-curve (10.5% discount rate, 21% tax) to the harness read-out for the six draft lines; it matched within about 20% and I scaled each asset by its own draft ratio. Corrected rNPVs: Furoscix about $769M and Tyvaso DPI about $1,339M (unchanged inputs), Afrezza about $137M, nintedanib DPI about -$26M, ralinepag DPI about $4M, V-Go about $7M; sum about $2.23B. Equity = 2.23 + cash 0.097 - debt 0.572 = about $1.75B, or about $5.1 per diluted share vs $4.06 (+25%) and the $8.33 mean target. The gap is inside model error: a 10% move in asset value is about $0.64 per share because of leverage. If Furoscix peaks at $300M instead of $450M, value falls about $0.9B less tax effects (about $2.2 per share on my fit); if Tyvaso DPI peaks at $1.5B instead of $1.8B, about $0.25B.\n\nUNVERIFIED OR CONFLICTING: The 10-Q and UT 10-Q MD&A pages would not load in this session (only financial statements and R pages), so going-concern language, subsequent events and the quoted liquidity sentence are unverified; I checked 8-K filings through 5 Nov 2026 and found no post-quarter financing. Not verified: UT's '327 expiry (Feb 2042), UT's ralinepag DPI development plan, the 15 October purchase-notice deadline, UT calling a soft-mist inhaler a category killer, UT royalty term length, Furoscix launch month (2023.1), Afrezza first sales (2015.1), Tyvaso DPI approval date, V-Go clearance year and acquisition date, INCREASE trial details, the Sagard milestone deadlines (R81 says 'total revenues' of $1.9B and $2.3B over 12 consecutive months), whether short-term investments count toward the $40M covenant, availability terms of the $50M delayed-draw commitment, and the status of any UT IPF filing from the completed TETON trials. Conflicts: INFLO-2 enrolment (about 210 company vs 153 registry) and dosing; INHALE-1st registry shows primary completion Mar 2027 and ages 6 to 17 versus 'late 2027' and ages 10 to 17 in the May 2026 8-K (registry is newer; guidance date kept); FY2026 consensus revenue $441.9M implies about $140M in Q4 vs $101.9M in Q3, which looks stale. Consensus 2028 and later revenue is behind a paywall. The Q4 2026 and later earnings dates are inferred from past report dates.\n\nPROGRAMS LEFT OUT: MNKD-102 (dry-powder clofazimine, moving toward Phase 1), MNKD-701 (bumetanide, exploratory), Rose Pharma ROSE-010 inhaled GLP-1 (worldwide Technosphere license; equity, royalties and a board seat; no terms disclosed), Cipla India Afrezza (immaterial). Other liabilities not in debt: Deerfield milestone rights (max $40.0M contingent; $17.4M fair value), CVR milestone 2 (up to $14.9M, no payout expected), EUR 55.2M insulin purchase commitments plus EUR 11.8M capacity fees. The Sagard liability is carried at $144.6M against a fair value of $89.6M, so counting it at carrying value is conservative by about $55M. Restricted: the Frazier funds' resale registration (12.85M shares) is a possible share-price overhang.",
+ "valueCase": {
+  "whyCheap": "Equity is a leveraged claim: $572M of term loan, royalty-sale and sale-leaseback liabilities sit against $96.6M of cash, and net other expense of about $21M a quarter keeps GAAP net income negative (Q3 net loss $23.2M, 9M $58.9M) even though operating loss was only $2.2M. Q3 revenue fell 7% from Q2 to $101.9M with Furoscix flat at $22.4M during the ReadyFlow switchover, Yutrepia is taking PAH share from Tyvaso DPI, and the July placement at $3.89 plus a registered 12.85M-share resale and a $200M unused at-the-market program signal more dilution risk. The stock also remembers the Nov 2025 ICoN-1 futility stop.",
+  "marketFears": [
+   "Another equity raise below $4: cash $96.6M against a $40M minimum-liquidity covenant, with cash and equivalents of $41.3M at quarter end",
+   "Tyvaso DPI royalty erosion from Yutrepia ($222.7M in Q3 2026, up 31% on Q2) and UT's soft-mist inhaler programs",
+   "Furoscix infusor-to-ReadyFlow conversion lowering revenue per script while Lasix ONYU competes, with Q3 Furoscix flat at $22.4M",
+   "Afrezza staying flat near $75M a year despite the pediatric label and a boxed bronchospasm warning"
+  ],
+  "closesGap": [
+   {
+    "event": "Q4 and full-year 2026 results: Furoscix revenue above $37.7M, cash and covenant headroom",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "Q1 2027 results: ReadyFlow run-rate and company gross margin",
+    "date": "2027-05-05"
+   },
+   {
+    "event": "FDA decision on UT's oral ralinepag (read-through to ralinepag DPI)",
+    "date": "2027-06-24"
+   },
+   {
+    "event": "Financing: equity or delayed-draw loan to protect the $40M liquidity covenant",
+    "date": "2027-08-15"
+   },
+   {
+    "event": "Q3 2027 results: approach to GAAP breakeven",
+    "date": "2027-11-04"
+   },
+   {
+    "event": "INFLO-2 Phase 2 topline for nintedanib DPI",
+    "date": "2028-04-22"
+   }
+  ],
+  "trapRisks": [
+   "Dilution: raising $75M at $4.06 issues about 18.5M shares (5.7%), and the full $200M at-the-market program would issue about 49M (15%)",
+   "Covenant squeeze: cash and equivalents were $41.3M at 30 Sep 2026 against the $40.0M minimum, so a miss forces a raise on lenders' terms (short-term investments of $55.3M may or may not count; unverified)",
+   "Value sits in a royalty stream controlled by UT, which can shift patients to its own inhaler programs or other products, and a term-loan interest bill of about $30M a year (9.18%) plus sale-leaseback and royalty-liability interest of about $21M a quarter in total net other expense",
+   "Cash spent on new projects (nintedanib Phase 3, Rose Pharma support, MNKD-102) before profitability is proven"
+  ],
+  "financing": "Cash $96.6M. Excluding the $49.8M placement and $44.8M CVR payment, Q3 cash fell about $19.5M, so runway is about 5 quarters to zero and about 3 quarters to the $40M floor if only cash counts, though Q4 should improve as Furoscix revenue rises. The next financing need is H1 to H2 2027; options are the $50M additional delayed-draw commitment, the $200M at-the-market program or another private placement, likely diluting 5% to 15% at $4.06.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "On corrected inputs the model puts equity near $1.75B, about $5.1 per diluted share, only 25% above the price and inside the error band; leverage, a thin covenant cushion and a Furoscix ramp that has not yet shown in revenue explain most of the discount. The case holds if Furoscix reaches the Q4 bar without a dilutive raise."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Tyvaso DPI (treprostinil inhalation powder), royalty and supply economics",
+  "reason": "Tyvaso DPI is owned and sold by United Therapeutics, and MannKind keeps only about 12% of its roughly $1.5B of sales (a 10% royalty plus supply margin), which is about $182M of pre-tax profit, or roughly three quarters of the ~$246M the digest's own margins imply across approved products, so the main asset mostly belongs to a partner and is under share attack from Liquidia's Yutrepia ($222.7M in Q3, up 31% on Q2). The assets MannKind owns outright are small and not clearly growing: Furoscix is $89.5M and flat from Q2 to Q3 (exclusivity to 2040) with an unproven ReadyFlow ramp, Afrezza is $77.4M with little share gain in 11 years and exclusivity ending 2032, and V-Go is $13M and declining, while the second leg is a Phase 2 nintedanib program at 15% probability and a preclinical ralinepag royalty at 8%, all carried with $572M of debt-like liabilities against $96.6M of cash.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "Liquidia's Yutrepia and UT's own soft-mist treprostinil and ralinepag inhaled programs taking volume from Tyvaso DPI, which is the royalty stream carrying about three quarters of MannKind's pre-tax economics and is controlled by UT, not MannKind",
+   "Leverage: $572M of debt-like liabilities, about $21M a quarter of net other expense and a $40M liquidity covenant against $41.3M of cash and equivalents, pointing to dilutive equity or costly debt that caps what long-term holders keep",
+   "The owned products fail to scale: Furoscix flat at about $22M a quarter against Lasix ONYU and IV furosemide, Afrezza losing ground to injected analogs and pumps with exclusivity ending 2032, and V-Go shrinking"
+  ],
+  "checked": true
+ }
+}

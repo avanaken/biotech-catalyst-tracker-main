@@ -1,0 +1,599 @@
+{
+ "ticker": "KYTX",
+ "name": "Kyverna Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Emeryville, California",
+ "website": "https://www.kyvernatx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR filing list (checked 26 Nov 2026) ends with a Schedule 13G/A on 16 Nov 2026, and the stocktitan.net and finviz headline lists show none. Law-firm notices on 12 Nov and 24 Nov 2026 about possible insider fiduciary breaches are investigation solicitations, not deals. 10-Q cover and 8-K cover confirm Nasdaq, ticker KYTX.",
+ "profile": "clinical_stage",
+ "oneLiner": "Kyverna develops miv-cel, an autologous CD19 CAR T-cell therapy, for neurologic autoimmune diseases, and in its 12 Nov 2026 release says it has completed the first BLA for a CAR-T therapy in autoimmune disease (stiff person syndrome).",
+ "whyOnList": "The stock trades at $4.71, an enterprise value of about $152M against net cash of $145.6M ($2.30 a basic share), with a completed stiff person syndrome Biologics License Application (BLA) and a registrational myasthenia gravis Phase 3 under way. The next events are the FDA filing and priority-review decision (about Jan 2027), an approval decision (about Jul to Nov 2027) and the myasthenia gravis Phase 3 readout (about Q1 2028, my estimate). It screens as cheap because the price is below my modelled value even after a 24% short float and an at-the-market financing overhang.",
+ "therapeuticAreas": [
+  "Neurology",
+  "Autoimmune disease",
+  "Cell therapy"
+ ],
+ "market": {
+  "price": 4.71,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 297.8,
+  "sharesBasicM": 63.22,
+  "sharesDilutedM": 65.6,
+  "sharesNote": "Basic 63,221,970 shares at 6 Nov 2026 per the Q3 10-Q cover (62,537,376 at 30 Sep 2026); 4.71 x 63.22 = $297.8M. The 0.68M-share rise after quarter end is unexplained in the pages I could read (at-the-market sales, option exercises or RSU vesting). Diluted adds an estimated 0.9M in-the-money option shares by the treasury method and about 1.5M RSUs. Basis: XBRL shows 9.94M options outstanding at a $6.08 average strike and 3.69M exercisable at $5.01 on 30 Sep 2026; because even the exercisable average is above $4.71, I assume only about 2.5M options are in the money at an average strike near $3.0 (2026 exercises raised about $3.5 a share). RSUs were 1.28M at 31 Dec 2025 and are not disclosed at 30 Sep 2026, so 1.5M is an estimate. No pre-funded warrants or convertible notes found (424B5 of 2 Apr 2026 lists none). The draft's 3.3M option shares rested on an unsupported strike mix and are cut. Cash excludes any at-the-market proceeds after 30 Sep 2026 (not disclosed in the pages I could read; at most about $3M).",
+  "cashUSDm": 170.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 25,
+  "debtNote": "Oxford Finance term loan, $25.0M drawn at face on 3 Nov 2025 (loan payable net $24.958M at 30 Sep 2026). Floating rate, greater of 1-month Term SOFR or 3.75%, plus 5.00%; interest-only to 1 Nov 2028 (extendable to 1 Nov 2029 on milestones); matures 1 Oct 2030. Facility up to $150M; $15.0M of Term A stays available to 31 Dec 2026 under the 8 Jul 2026 amendment (1.0% non-utilization fee if undrawn). Final-payment fee not disclosed in the pages read. Excludes operating lease liabilities of $7.5M and a $3.75M accrued related-party license expense. No convertible notes.",
+  "quarterlyOpexUSDm": 42.9,
+  "runwayGuidance": "Q3 2026 release (12 Nov 2026): cash of $170.6M plus amounts available to draw under the Oxford Finance facility expected to fund operations into 2028. 10-Q liquidity text per the stocktitan summary: resources cover at least 12 months. No going-concern language seen in the pages read.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 30.4,
+  "analystRatingSummary": "6 analysts: 4 Strong Buy, 2 Buy, 0 Hold; mean target $30.40, median $32, range $25 to $33 per stockanalysis.com, 23 Nov 2026. Finviz shows 8 analysts and the same $30.40 mean."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "No royalty interests, listed equity stakes or priority review vouchers found. Progressive multiple sclerosis (RMAT, Phase 1 data only) and other autoimmune indications are not valued; see researchNotes.",
+ "thesis": {
+  "bull": [
+   "FDA approves miv-cel in stiff person syndrome around mid-2027 as the first autoimmune CAR-T and the only approved stiff person syndrome therapy, backed by a 46% median walking-speed gain (p=0.0003 at week 16), 49% at one year (p<0.0001), and no high-grade cytokine release syndrome or neurotoxicity.",
+   "The registrational Phase 2/3 in generalized myasthenia gravis (KYSA-6) repeats the 7-of-7 responder rate of the Phase 2 against standard of care, opening a market larger than stiff person syndrome.",
+   "The CEO says the price will exceed the $500K to $600K of oncology cell therapies; at that price a 550-patient-a-year launch supports about $300M of sales, and an approval could allow a raise of $150M or more without heavy discounting.",
+   "Enterprise value is about $152M, so the price assumes little for either line; approval alone should lift the stock toward net cash plus a roughly $325M-peak orphan launch."
+  ],
+  "bear": [
+   "Single-arm stiff person syndrome data in 26 patients with no control arm; FDA could ask for more data or issue a complete response letter, with cell-therapy manufacturing (CMC) the usual cause.",
+   "Stiff person syndrome is small (about 6,000 diagnosed U.S. patients, 2,000 to 2,500 initial target), so approval alone supports roughly $325M peak sales on my inputs, far below what analyst targets of $25 to $33 imply.",
+   "Cash of $170.6M burns about $39M a quarter in operating cash, so a raise is likely by late 2027; at $4.71 a $150M raise issues about 32M shares (about 50% of today's basic count), and a $100M at-the-market program (about $9M used through Q3) is in place.",
+   "Myasthenia gravis is crowded (FcRn inhibitors, complement inhibitors, the anti-CD19 antibody Uplizna, Cartesian's Descartes-08 Phase 3 read in Q1 2027), the Phase 3 is open-label, and off-the-shelf or in vivo approaches could displace autologous CAR-T."
+  ],
+  "keyDebate": "Does FDA approval of a one-time CAR-T in a roughly 6,000-patient disease, plus an open-label myasthenia gravis Phase 3, create enough value to outweigh the dilution needed to fund both launches?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-12",
+   "windowEnd": "2026-12-15",
+   "dateLabel": "12-15 Dec 2026 (ASH 2026)",
+   "certainty": "guided",
+   "event": "Additional one-year KYSA-8 biomarker data at the American Society of Hematology (ASH) annual meeting, held 12-15 Dec 2026 in New Orleans",
+   "assetId": "miv-cel-stiff-person-syndrome",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Biomarker data (B-cell depletion, GAD65 antibody titers) consistent with the durable clinical response already reported; no new safety signal.",
+   "sourceUrl": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-vdwkofr1wb98.html"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "31 Dec 2026",
+   "certainty": "fixed",
+   "event": "Deadline to draw the remaining $15.0M of Oxford Term A loans; drawing it also unlocks the extended Term B and Term C availability under the 8 Jul 2026 amendment",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Full $15.0M drawn by 31 Dec 2026, adding to cash and keeping the later Term B and Term C tranches available; an undrawn amount costs a 1.0% fee and drops the amended terms.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526298979/kytx-20260708.htm"
+  },
+  {
+   "date": "2027-01-18",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Jan 2027",
+   "certainty": "estimated",
+   "event": "FDA BLA filing decision and priority review decision for miv-cel in stiff person syndrome (day 60 after submission; company announces acceptance, usually within about 74 days)",
+   "assetId": "miv-cel-stiff-person-syndrome",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "BLA accepted with priority review, putting the decision date at about July 2027 (8 months from submission; the exact completion date is not disclosed, only that it was done by 12 Nov 2026). Standard review would push it to about Nov 2027.",
+   "sourceUrl": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-vdwkofr1wb98.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027",
+   "certainty": "guided",
+   "event": "Progressive multiple sclerosis development strategy update after FDA discussions (RMAT in non-active secondary progressive MS)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "FDA alignment on a pivotal design that Kyverna can fund, or a partner for it; a plan that needs more than $300M alone would be a negative.",
+   "sourceUrl": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-highlights-promising-updated-clinical-data-with-nrza70m193l7.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Read-through: Cartesian Therapeutics reports Phase 3 AURORA topline for Descartes-08 in generalized myasthenia gravis (company guidance 1Q27; BLA planned mid-2027)",
+   "assetId": "miv-cel-generalized-myasthenia-gravis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "A positive result validates cell therapy in myasthenia gravis and the endpoints; it also adds a competitor, so the net read-through is mixed.",
+   "sourceUrl": "https://www.stocktitan.net/news/RNAC/"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "Complete enrollment in the Phase 3 KYSA-6 trial in generalized myasthenia gravis",
+   "assetId": "miv-cel-generalized-myasthenia-gravis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Enrollment of about 60 to 66 patients completed on or before mid-2027, which holds the 24-week readout to early 2028.",
+   "sourceUrl": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-vdwkofr1wb98.html"
+  },
+  {
+   "date": "2027-07-12",
+   "windowEnd": "2027-11-12",
+   "dateLabel": "Jul to Nov 2027",
+   "certainty": "estimated",
+   "event": "FDA approval decision (PDUFA date) for miv-cel in stiff person syndrome; about July 2027 if priority review (8 months from submission), about Nov 2027 if standard (12 months). Both assume submission completed on 12 Nov 2026; an earlier completion pulls the dates forward",
+   "assetId": "miv-cel-stiff-person-syndrome",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 82,
+   "winLooksLike": "Approval of miv-cel as the first stiff person syndrome therapy with a label covering adults with an inadequate response to immunotherapy, and no restrictions on treatment centers beyond the usual CAR-T set.",
+   "sourceUrl": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-vdwkofr1wb98.html"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "estimated",
+   "event": "Equity financing (follow-on or at-the-market) to fund launch and the myasthenia gravis BLA; cash of $170.6M at 30 Sep 2026 lasts to about Q4 2027 at the current operating cash burn, and an earlier at-the-market raise is possible",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "A raise of $150M or more at or above $6 a share after approval, with limited discount. A raise at or below $5 would be a negative.",
+   "sourceUrl": "https://www.stocktitan.net/sec-filings/KYTX/"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 2027",
+   "certainty": "estimated",
+   "event": "U.S. commercial launch of miv-cel in stiff person syndrome (company guides a possible 2027 approval and launch)",
+   "assetId": "miv-cel-stiff-person-syndrome",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "First patients collected and treated at about 10 initial treatment centers within a quarter of approval.",
+   "sourceUrl": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-vdwkofr1wb98.html"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "H1 2028",
+   "certainty": "estimated",
+   "event": "Phase 3 KYSA-6 topline in generalized myasthenia gravis (co-primary MG-ADL and QMG at 24 weeks versus standard of care); company has not guided a date; inferred from enrollment completion in mid-2027 plus 24 weeks plus analysis time; ClinicalTrials.gov lists primary completion Sep 2027 (estimated)",
+   "assetId": "miv-cel-generalized-myasthenia-gravis",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Both co-primary endpoints met against standard of care, with a mean MG-ADL gain of about 6 points or more (Phase 2 saw 8.3) and no high-grade cytokine release syndrome or neurotoxicity.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06193889"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028",
+   "certainty": "guided",
+   "event": "Read-through: Cabaletta Bio plans its rese-cel BLA for myositis in 1Q28 (topline 2H27), a second autoimmune CAR-T filing that tests FDA appetite for the class",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Cabaletta files on schedule, which confirms the FDA path for autoimmune CAR-T; a delay or safety setback in the class would weigh on sentiment.",
+   "sourceUrl": "https://www.stocktitan.net/news/CABA/"
+  },
+  {
+   "date": "2028-03-20",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Mar 2028 (Q4 2027 results)",
+   "certainty": "estimated",
+   "event": "First reported miv-cel product revenue (Q4 2027 results and 10-K) and launch commentary",
+   "assetId": "miv-cel-stiff-person-syndrome",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Initial infusions and a patient pipeline of 50 or more enrolled or scheduled patients, with a disclosed net price at or above $500K.",
+   "sourceUrl": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-vdwkofr1wb98.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "miv-cel-stiff-person-syndrome",
+   "drug": "mivocabtagene autoleucel (miv-cel)",
+   "brand": "none yet",
+   "codes": "KYV-101",
+   "indication": "Treatment-refractory stiff person syndrome (adults)",
+   "modality": "cell therapy",
+   "target": "CD19",
+   "mechanism": "Autologous, fully human CD19-directed CAR T-cell therapy with CD28 co-stimulation that deeply and transiently depletes B cells, given as a single infusion after fludarabine and cyclophosphamide lymphodepletion.",
+   "stage": "Filed",
+   "stageDetail": "Rolling BLA reported complete in the 12 Nov 2026 release (exact completion date not disclosed) with priority review requested under RMAT but not yet granted; FDA filing decision due within 60 days of submission (about Jan 2027); company cites a potential approval and launch in 2027.",
+   "designations": "RMAT (stiff person syndrome, Jul 2024; generalized myasthenia gravis, Aug 2024; non-active secondary progressive MS, 2026); Orphan Drug (stiff person syndrome, Aug 2024, per the FY2025 10-K)",
+   "rights": "Wholly owned by Kyverna worldwide. U.S. commercial supply from ElevateBio under a Clinical and Commercial Supply Agreement signed 27 Jul 2026 (five-year initial term per the 8-K summary; financial terms undisclosed). The CD19 CAR is licensed from the U.S. National Institutes of Health (NIH) with a low single-digit percent royalty on net sales; Kite/Gilead agreement terms not verified.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Wholly owned cell therapy: guide range 35-50. Arithmetic: about 43% operating margin after cost of goods and hospital-network support on a small orphan population, less an NIH royalty of low single digits (about 3% assumed), gives about 40%. Kite/Gilead royalty terms not seen; any royalty is assumed inside the 40.",
+   "peakSalesUSDm": 325,
+   "peakSalesBasis": "No published consensus found (stockanalysis revenue forecast is paywalled; next-year revenue $18.0M). Company: about 6,000 diagnosed U.S. patients, initial target 2,000 to 2,500 refractory patients, about 10 starting centers. I assume about 550 treatments a year at peak (about 55% of 2,500 over 5 years plus new refractory patients) at a $550K net price, about $300M, plus about $25M ex-U.S. The CEO said the price should exceed the $500K to $600K of oncology cell therapies (Stocktwits, 24 Sep 2026); no price is disclosed, so $550K is my assumption. The first-pass $500M is not supported.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.9,
+   "yearsToPeak": 4.5,
+   "loeYear": 2039.5,
+   "loeBasis": "12-year BLA reference-product exclusivity from an assumed approval in mid-2027 (orphan exclusivity of 7 years is shorter). The 10-K says the NIH-licensed CD19 CAR patent family expires nominally in 2035 and the miv-cel method-of-treatment applications (pending, nominal 2042 to 2043) are not yet issued; the 10-K says it is unclear whether miv-cel qualifies for the 12-year exclusivity.",
+   "remainingDevCostUSDm": 90,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 82,
+   "posApprovalPct": 82,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed-to-approval base rate is about 90%. I take 8 points off for a 26-patient single-arm pivotal trial, the first autoimmune CAR-T review at the FDA's cell-therapy office, and CMC risk at a first-time commercial sponsor. Supports: FDA agreed in May 2026 that KYSA-8 is sufficient to support the BLA, effect sizes are large (p<0.0001 at one year), there is no approved therapy, and RMAT and orphan status apply.",
+   "keyTrial": "KYSA-8 (NCT06588491), Phase 2 registrational, single-arm, open-label, n=26 treated (27 enrolled on ClinicalTrials.gov, primary completion 25 Jun 2026); single 1x10^8 CAR T-cell dose; no comparator (natural history analysis to be added to the BLA).",
+   "efficacy": "Primary endpoint, timed 25-foot walk at week 16: median improvement 46% (p=0.0003); 81% (21/26) had a clinically meaningful gain of 20% or more. At one year, median improvement 49% (p<0.0001), 77% (20/26) still responders, 92% (24/26) free of chronic immunotherapy; secondary scales improved (p between 0.0003 and <0.0001). Published in JAMA Neurology on 9 Nov 2026.",
+   "safety": "No high-grade cytokine release syndrome, immune effector cell-associated neurotoxicity or IEC-HS through one year. Grade 3/4 neutropenia in 4 patients at the primary analysis and 5 at one year; serious treatment-related adverse events in 3 patients, all resolved. Discontinuations not reported. Class risks (prolonged cytopenias, infections, secondary malignancy warning for CAR-T) apply.",
+   "evidenceGaps": "Single-arm and open-label with a performance-based walking endpoint; n=26; median follow-up of the primary analysis was 6.5 months (range 4.4 to 12.2); no randomized control; durability and retreatment beyond one year unknown; commercial price and center network undisclosed.",
+   "nextCatalyst": "FDA filing decision and priority review decision about Jan 2027; approval decision about Jul 2027 (priority) or Nov 2027 (standard).",
+   "competition": "No FDA-approved stiff person syndrome therapy exists (company statement); care is off-label IVIG, baclofen and benzodiazepines. Efgartigimod (argenx) is in investigator Phase 2 and Phase 2/3 trials, a Kedrion IVIG Phase 3 is not yet recruiting, and Adicet (Phase 1), CRISPR Therapeutics (Phase 1/2, not yet recruiting) and a Huashan Hospital CD20/BCMA CAR-T (Phase 1, not yet recruiting) are early. No cell-therapy rival is past Phase 1 or 1/2 in this indication.",
+   "categoryName": "Stiff person syndrome",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Off-label IVIG (Kedrion IVIg 10% Phase 3), efgartigimod (argenx, investigator Phase 2 and Phase 2/3), prulacabtagene leucel (Adicet Therapeutics, Phase 1), CTX112 (CRISPR Therapeutics, Phase 1/2), CD20/BCMA CAR-T (Huashan Hospital, Phase 1), generic baclofen and diazepam",
+   "risks": [
+    "Complete response letter or review extension over manufacturing (CMC) or the single-arm design",
+    "Small addressable population (about 2,000 to 2,500 initial patients) and slow treatment-center ramp",
+    "Price, reimbursement and hospital capacity for autologous CAR-T are unproven in autoimmune disease"
+   ],
+   "sources": [
+    {
+     "name": "Kyverna Q3 2026 results and BLA completion press release (stocktitan)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-vdwkofr1wb98.html"
+    },
+    {
+     "name": "Kyverna full one-year KYSA-8 data press release (stocktitan)",
+     "date": "2026.10.21",
+     "url": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-presents-full-one-year-registrational-data-set-pzr9zrjj1d4y.html"
+    },
+    {
+     "name": "Kyverna JAMA Neurology publication press release (stocktitan)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-announces-publication-of-registrational-miv-cel-we6eitxrfhxt.html"
+    },
+    {
+     "name": "Kyverna AAN primary analysis press release (finviz)",
+     "date": "2026.04.21",
+     "url": "https://finviz.com/news/346455/kyverna-presents-registrational-trial-primary-analysis-for-miv-cel-in-stiff-person-syndrome-demonstrating-statistically-significant-durable-clinical-benefit-across-all-endpoints-in-an-oral-late-breaker-session-at-aan-annual-meeting"
+    },
+    {
+     "name": "Kyverna Q1 2026 results, FDA pre-BLA alignment (finviz)",
+     "date": "2026.05.12",
+     "url": "https://finviz.com/news/353548/kyverna-therapeutics-announces-initiation-of-rolling-sps-bla-submission-and-reports-first-quarter-2026-financial-results"
+    },
+    {
+     "name": "ClinicalTrials.gov KYSA-8 NCT06588491",
+     "date": "2026.07.24",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06588491"
+    },
+    {
+     "name": "Kyverna FY2025 Form 10-K (designations, NIH license, patents)",
+     "date": "2026.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm"
+    },
+    {
+     "name": "Stocktwits: CEO says disease burden justifies a premium price",
+     "date": "2026.09.24",
+     "url": "https://stocktwits.com/news-articles/Markets/Equity/kytx-stock-reverses-gains-after-one-year-cell-therapy-trial-data-but-ceo-says-disease-burden-justifies-a-premium-price/cZMJ9W5RB9t"
+    },
+    {
+     "name": "Yahoo Finance: Kyverna showcases miv-cel (patient numbers, treatment centers)",
+     "date": "2026.04.25",
+     "url": "https://finance.yahoo.com/sectors/healthcare/articles/kyverna-therapeutics-showcases-miv-cel-123147111.html"
+    },
+    {
+     "name": "ElevateBio commercial supply agreement press release (stocktitan)",
+     "date": "2026.07.27",
+     "url": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-and-elevate-bio-enter-into-commercial-e0eddrbal3n3.html"
+    },
+    {
+     "name": "ClinicalTrials.gov stiff person syndrome studies (competitors)",
+     "date": "2026.11.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=stiff+person+syndrome&pageSize=30&fields=NCTId,BriefTitle,Phase,OverallStatus,LeadSponsorName,InterventionName,EnrollmentInfo,PrimaryCompletionDate"
+    }
+   ]
+  },
+  {
+   "id": "miv-cel-generalized-myasthenia-gravis",
+   "drug": "mivocabtagene autoleucel (miv-cel)",
+   "brand": "none yet",
+   "codes": "KYV-101",
+   "indication": "Refractory generalized myasthenia gravis (AChR or MuSK antibody positive)",
+   "modality": "cell therapy",
+   "target": "CD19",
+   "mechanism": "Autologous CD19 CAR T-cell therapy that depletes B cells to reduce pathogenic autoantibodies, given once after lymphodepletion.",
+   "stage": "Phase 3",
+   "stageDetail": "KYSA-6 registrational Phase 2/3 is recruiting (ClinicalTrials.gov lists 22 sites, all recruiting, updated 29 Jul 2026; 15 sites were active in May 2026); company expects enrollment completion in mid-2027; ClinicalTrials.gov lists primary completion Sep 2027 (estimated).",
+   "designations": "RMAT (Aug 2024); Orphan Drug (Apr 2024) and EMA orphan designation (Nov 2024), per the FY2025 10-K",
+   "rights": "Wholly owned by Kyverna worldwide; same ElevateBio U.S. commercial supply agreement and NIH CD19 CAR license (low single-digit royalty) as the stiff person syndrome line.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Wholly owned cell therapy: guide range 35-50; 40 as for stiff person syndrome (about 43% before an assumed 3% NIH royalty). Larger volume gives scale benefits, offset by the lower net price needed against FcRn and complement drugs. Kite/Gilead royalty terms not seen.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "No published consensus found (the first-pass $1.2B, and its cited $1.6B consensus for 2032, could not be verified). Company: about 80,000 U.S. gMG patients; trial population has failed at least 2 immunosuppressants (about 20,000 to 25,000 patients, my estimate). I assume about 25% treated over 7 years, about 900 treatments a year at about $500K net (below the $550K assumed for stiff person syndrome because FcRn and complement drugs set a price ceiling), plus about $50M ex-U.S.: about $500M. No overlap with the stiff person syndrome line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.7,
+   "yearsToPeak": 5,
+   "loeYear": 2041.5,
+   "loeBasis": "12-year BLA reference-product exclusivity from an assumed approval in mid-2029; the CAR construct patent family expires nominally in 2035 and method-of-treatment applications are pending (10-K); the 10-K says qualification for 12-year exclusivity is unclear.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 to approval base rate is about 50-58% (autoimmune from Phase 1 is only 11%). I add for a very large open-label Phase 2 effect (7 of 7 meeting both endpoints, mean MG-ADL fall of 8.3) and established MG-ADL and QMG endpoints, and subtract for n=7, open-label control against standard of care, a small Phase 3 (about 60 to 66), and BLA and CMC risk. Readout 70, then about 86% from readout to approval, to 60.",
+   "keyTrial": "KYSA-6 (NCT06193889), Phase 2/3, randomized 1:1, open-label, about 60 patients per the 10-K (66 on ClinicalTrials.gov), miv-cel versus continued standard of care with optional crossover after 24 weeks; co-primary MG-ADL and QMG at 24 weeks; designed to test miv-cel without background immunosuppression.",
+   "efficacy": "Phase 2 (n=7, open-label, refractory including prior FcRn and complement inhibitors): all 7 had clinically meaningful MG-ADL and QMG gains at 24 weeks (mean falls of 8.3 and 11.7 points); minimal symptom expression in 57% at last follow-up; 6 of 7 off immunosuppressants; benefit lasting up to 1.5 years in 5 patients with at least one year of follow-up.",
+   "safety": "No high-grade cytokine release syndrome, ICANS or IEC-HS in 7 patients; grade 3/4 and serious adverse events were not reported in the release. The safety base is too small to characterize rare events. Lymphodepletion and class-wide CAR-T warnings apply.",
+   "evidenceGaps": "No Phase 3 data; n=7 for the Phase 2; open-label control (placebo-free) invites bias on subjective MG-ADL scoring; durability beyond 1.5 years and head-to-head benefit against FcRn drugs unknown; MuSK-positive patients are allowed, adding heterogeneity.",
+   "nextCatalyst": "Enrollment completion mid-2027; 24-week topline about Feb 2028 (estimated; company has not guided a readout date).",
+   "competition": "Crowded: FcRn inhibitors, complement inhibitors and the anti-CD19 antibody inebilizumab (Uplizna, label lists gMG) are approved, and chronic dosing is the norm. The nearest cell-therapy rivals are Cartesian's Descartes-08 (Phase 3 AURORA topline guided 1Q27, BLA mid-2027) and Cabaletta's rese-cel (Phase 1/2 RESET-MG complete, no registrational timing). Miv-cel competes on a one-time, immunosuppressant-free profile in a refractory subset.",
+   "categoryName": "Generalized myasthenia gravis: refractory, cell therapy and targeted biologics",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Efgartigimod (Vyvgart, argenx), rozanolixizumab (Rystiggo, UCB), nipocalimab (Imaavy, Johnson & Johnson), zilucoplan (Zilbrysq, UCB), ravulizumab (Ultomiris, AstraZeneca/Alexion), eculizumab (Soliris, AstraZeneca/Alexion), inebilizumab (Uplizna, Amgen/Horizon), Descartes-08 (Cartesian Therapeutics), rese-cel (Cabaletta Bio)",
+   "risks": [
+    "Open-label Phase 3 of about 60 to 66 patients could miss on one co-primary endpoint or show smaller benefit than the n=7 Phase 2",
+    "Chronic FcRn and complement therapies, Uplizna and Descartes-08 limit price and uptake",
+    "Funding the Phase 3 and BLA requires large spend beyond the stiff person syndrome launch (modelled at $250M)"
+   ],
+   "sources": [
+    {
+     "name": "Kyverna one-year SPS and gMG data press release (stocktitan)",
+     "date": "2026.09.24",
+     "url": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-reports-positive-one-year-data-demonstrating-s1wmb4u3hfun.html"
+    },
+    {
+     "name": "ClinicalTrials.gov KYSA-6 NCT06193889",
+     "date": "2026.07.29",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06193889"
+    },
+    {
+     "name": "Kyverna FY2025 Form 10-K (designations, KYSA-6 design)",
+     "date": "2026.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm"
+    },
+    {
+     "name": "Cartesian Therapeutics (RNAC) headline list, AURORA timing (stocktitan)",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/RNAC/"
+    },
+    {
+     "name": "Cabaletta Bio (CABA) headline list, rese-cel timing (stocktitan)",
+     "date": "2026.11.08",
+     "url": "https://www.stocktitan.net/news/CABA/"
+    },
+    {
+     "name": "DailyMed UPLIZNA label (gMG indication)",
+     "date": "2026.09.29",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=uplizna"
+    },
+    {
+     "name": "Kyverna Q1 2026 results (15 active KYSA-6 sites, finviz)",
+     "date": "2026.05.12",
+     "url": "https://finviz.com/news/353548/kyverna-therapeutics-announces-initiation-of-rolling-sps-bla-submission-and-reports-first-quarter-2026-financial-results"
+    },
+    {
+     "name": "Kyverna Q3 2026 results press release (stocktitan)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-vdwkofr1wb98.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Kyverna Q3 2026 results and BLA completion press release (stocktitan)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-vdwkofr1wb98.html"
+  },
+  {
+   "name": "Form 10-Q for the quarter ended 30 Sep 2026 (cover page and financial statements read; notes and MD&A truncated)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm"
+  },
+  {
+   "name": "Form 8-K cover, Q3 results (address, exchange)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526457040/kytx-20261112.htm"
+  },
+  {
+   "name": "EDGAR filing list for Kyverna (CIK 1994702)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1994702&type=&dateb=&owner=include&count=40"
+  },
+  {
+   "name": "SEC XBRL: options outstanding, exercisable and strike prices (10-Q 30 Sep 2026)",
+   "date": "2026.11.12",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001994702/us-gaap/ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber.json"
+  },
+  {
+   "name": "Form 8-K, Oxford loan amendment (Item 1.01)",
+   "date": "2026.07.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526298979/kytx-20260708.htm"
+  },
+  {
+   "name": "Form 8-K, Oxford Finance loan agreement",
+   "date": "2025.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312525261719/kytx-20251102.htm"
+  },
+  {
+   "name": "Kyverna FY2025 Form 10-K",
+   "date": "2026.03.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm"
+  },
+  {
+   "name": "At-the-market prospectus supplement, $100M Jefferies program (424B5)",
+   "date": "2026.04.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526140377/kytx_424b5_final_atm_pro.htm"
+  },
+  {
+   "name": "stocktitan SEC filing summaries (10-Q liquidity, Term A loan amendment)",
+   "date": "2026.11.16",
+   "url": "https://www.stocktitan.net/sec-filings/KYTX/"
+  },
+  {
+   "name": "StockAnalysis KYTX statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/kytx/statistics/"
+  },
+  {
+   "name": "StockAnalysis KYTX analyst forecast",
+   "date": "2026.11.23",
+   "url": "https://stockanalysis.com/stocks/kytx/forecast/"
+  },
+  {
+   "name": "StockAnalysis KYTX quarterly balance sheet",
+   "date": "2026.09.30",
+   "url": "https://stockanalysis.com/stocks/kytx/financials/balance-sheet/?p=quarterly"
+  },
+  {
+   "name": "StockAnalysis KYTX price history",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/kytx/history/"
+  },
+  {
+   "name": "Finviz KYTX quote and headlines",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=KYTX"
+  },
+  {
+   "name": "stocktitan KYTX headline list",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/KYTX/"
+  },
+  {
+   "name": "Kyverna Q2 2026 results press release (stocktitan)",
+   "date": "2026.08.11",
+   "url": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-reports-pipeline-progress-and-second-quarter-cnrh69xcf72v.html"
+  },
+  {
+   "name": "Kyverna Q1 2026 results (finviz)",
+   "date": "2026.05.12",
+   "url": "https://finviz.com/news/353548/kyverna-therapeutics-announces-initiation-of-rolling-sps-bla-submission-and-reports-first-quarter-2026-financial-results"
+  },
+  {
+   "name": "Kyverna progressive MS data press release (stocktitan)",
+   "date": "2026.10.23",
+   "url": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-highlights-promising-updated-clinical-data-with-nrza70m193l7.html"
+  },
+  {
+   "name": "ASH 2026 annual meeting page (dates 12-15 Dec 2026)",
+   "url": "https://www.hematology.org/meetings/annual-meeting"
+  },
+  {
+   "name": "ClinicalTrials.gov KYSA-6 NCT06193889",
+   "date": "2026.07.29",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06193889"
+  }
+ ],
+ "researchNotes": "Model check: the draft read-out was rNPV $356M (stiff person syndrome $218M, myasthenia gravis $138M), equity $502M, $7.40 per diluted share. My corrected inputs lift stiff person syndrome peak sales to $325M (CEO price comment) and cut diluted shares to 65.6M. Scaling the draft read-out (I did not rerun the model): stiff person syndrome value if approved about $370M, rNPV about $288M; myasthenia gravis unchanged at $138M; equity about $572M, about $8.70 per diluted share, about 85% above $4.71. That is outside the 50% band, so I looked for the cause. (1) The model carries no corporate overhead: Q3 general and administrative expense was $15.9M (about $64M a year, up from $8.3M a year earlier) and R&D on programs I do not value (multiple sclerosis, lifecycle work) runs on top. Charging about $150M of present-value overhead through 2029 lowers equity to about $420M, or about $6.4 a share (+36%). (2) The model counts no future dilution; a raise of $150M at $4.71 adds about 32M shares. (3) The market may assign lower approval odds or a lower price than the $550K I assume. I keep my probabilities (82% and 60%) and do not force the model toward the share price. The analyst mean target of $30.40 is more than 3x my value; I could not close that gap (stockanalysis revenue forecasts are paywalled; 2027 revenue consensus shown as $18.0M). First-pass corrections: peak sales cut from $500M to $325M (stiff person syndrome) and from $1.2B to $500M (myasthenia gravis); the $1.6B 2032 consensus could not be found; net margin cut to 40%. Remaining development cost kept at $90M (stiff person syndrome) and $250M (myasthenia gravis); these include launch preparation and an allocated share of manufacturing and regulatory spend and are my estimates, not company figures. Draft errors fixed: ASH 2026 runs 12-15 Dec 2026, not 7 Dec; the January 2027 event is the FDA filing decision, not a priority-review decision date; the draft's $2.18 net cash per share was wrong ($2.30 per basic share); the draft claimed the 10-Q body was unreadable, but the cover page and financial statements are readable (63,221,970 shares at 6 Nov 2026 confirmed); the draft's 3.3M in-the-money option shares rested on an invented strike mix; the draft's claim that Finviz dated the one-year data 2 Sep was wrong (Finviz shows 24 Sep); gMG designations omitted Orphan (Apr 2024); a $450K price below oncology CAR-T conflicted with the CEO's stated intent. Unverified or unreadable: 10-Q notes and MD&A (Oxford rate and fees, ATM sales after 30 Sep, RSU count, going-concern wording, subsequent events), Kite/Gilead license royalties and the $3.75M related-party accrual, exact BLA completion date (so the priority-review date is a calculation from 12 Nov and could be earlier), and the cause of the price fall. Price path: $7.04 on 17 Sep to $4.71 on 25 Nov with no single trigger (largest one-day fall 10.7% on 5 Nov, cause not found); finviz lists a 2 Sep BioPharma Dive headline on autoimmune CAR-T scrutiny after Novartis and Bristol Myers Squibb study halts, which I did not open. Candidate causes, all inference: 24.5% short float, the $100M at-the-market overhang, about 4.4 quarters of cash, small stiff person syndrome market, no priority review yet, sector worry on autoimmune CAR-T, and the stock fading after the 24 Sep one-year data. ClinicalTrials.gov lists KYSA-8 at 27 enrolled versus 26 treated in company releases (company figure used); KYSA-6 is 66 on the registry versus about 60 in the 10-K. Stockanalysis lists 6 analysts and finviz 8. Programs left out of asset lines: non-active secondary progressive MS (RMAT; Stanford Phase 1 n=6 open-label, 4 of 5 sustained benefit at one year; strategy update guided by early 2027), valued at zero because a pivotal trial would cost more than $300M against a probability near 10%; KYV-102 (deprioritized per the 12 Nov 2026 release); lupus nephritis and systemic sclerosis studies (terminated per the colleague's registry check; reasons not verified); dermatomyositis, rheumatoid arthritis and ANCA vasculitis (investigator or Phase 1). Law-firm notices of 12 and 24 Nov 2026 are solicitations with no filed claim seen.",
+ "valueCase": {
+  "whyCheap": "The market values Kyverna at an enterprise value of about $152M, essentially net cash of $145.6M plus a small premium for a filed stiff person syndrome BLA and an open-label myasthenia gravis Phase 3. The stock has fallen about 66% from its $13.67 high and from $7.04 on 17 Sep without a failed trial or FDA setback; no primary source explains the drop, but the pattern fits a funding overhang (cash lasts about 4.4 quarters, a $100M at-the-market program is live, 24.5% of the float is short) and doubts that a roughly 6,000-patient disease can carry a first-time commercial launch.",
+  "marketFears": [
+   "A raise of $150M or more at a low price within 12 months: cash covers about 4.4 quarters at about $39M of quarterly operating cash use, and the stiff person syndrome launch will not self-fund.",
+   "FDA delay or complete response letter on a 26-patient single-arm BLA, with cell-therapy manufacturing as the likely cause, and no priority review granted yet.",
+   "Small stiff person syndrome market (about $325M peak in my model) and an open-label myasthenia gravis Phase 3 against crowded FcRn, complement, Uplizna and Descartes-08 competition.",
+   "Rising overhead (general and administrative expense $15.9M in Q3 versus $8.3M a year ago) and autoimmune CAR-T sector worry, with autologous CAR-T possibly displaced by off-the-shelf or in vivo approaches."
+  ],
+  "closesGap": [
+   {
+    "event": "FDA BLA filing decision and priority review decision (stiff person syndrome)",
+    "date": "2027-01-18"
+   },
+   {
+    "event": "Cartesian Descartes-08 Phase 3 AURORA topline (myasthenia gravis read-through)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "Progressive MS development strategy update",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "Phase 3 KYSA-6 enrollment completion (myasthenia gravis)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA approval decision, miv-cel in stiff person syndrome (priority July, standard Nov 2027)",
+    "date": "2027-07-12"
+   },
+   {
+    "event": "Post-approval equity raise: size and price show the dilution cost",
+    "date": "2027-08-15"
+   },
+   {
+    "event": "Phase 3 KYSA-6 topline in generalized myasthenia gravis",
+    "date": "2028-02-15"
+   },
+   {
+    "event": "First miv-cel product revenue and launch metrics (Q4 2027 results)",
+    "date": "2028-03-20"
+   }
+  ],
+  "trapRisks": [
+   "Approval comes, but net price and treatment-center ramp support well under $325M peak, so a $150M or larger raise at $5 to $6 gives away most of the upside.",
+   "Myasthenia gravis Phase 3 misses or shows a small gain over standard of care, removing about $140M of modelled value and leaving a stiff person syndrome-only business with fixed costs of about $170M a year.",
+   "Management spends on progressive MS or other programs (Phase 1 data only) before the core launch is self-funding.",
+   "A CRL or a delay to Nov 2027 pushes launch past the cash runway and forces a raise at a trough price; the model applies 82% approval, not certainty."
+  ],
+  "financing": "Operating cash use was $117.3M in nine months (about $39M a quarter; cash fell $108.7M net of $9M at-the-market and $2.6M option proceeds), so runway is about 4.4 quarters (to about Q4 2027) before launch revenue; management guides into 2028 counting loan draws. Available sources: $15M Term A (expires 31 Dec 2026), up to about $110M of later Oxford tranches (conditional) and about $90M of remaining at-the-market capacity. A raise of $150M at $4.71 issues about 32M shares (about 50% of basic shares); I expect a raise in H2 2027, likely after FDA action, and a second one before myasthenia gravis launch in 2029. None counted in sharesDilutedM.",
+  "verdict": "Value trap risk",
+  "verdictReason": "On my inputs equity is worth about $9.0 a share before corporate overhead and about $6.7 after, against $4.71, so the stock is cheap on paper, but the gap rests on two launches that need about $340M of modelled spend, cash lasts about 4.4 quarters, and an at-the-market program and 24.5% short float cap the stock until FDA action. The value reaches shareholders only if approval comes before a forced low-price raise."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "miv-cel (mivocabtagene autoleucel, KYV-101), autologous CD19 CAR-T, stiff person syndrome",
+  "reason": "The anchor is a completed rolling BLA (filing decision still pending, 82% approval odds) resting on KYSA-8, a single-arm, open-label Phase 2 in 26 patients (46% median walking-speed gain, p=0.0003, no control arm), and the second leg, myasthenia gravis, is a still-recruiting open-label Phase 2/3 of about 60 to 66 patients built on a 7-patient Phase 2, so all of the value lacks controlled proof. The market is small (about 6,000 diagnosed US patients, roughly $325M peak sales, no approved rival), Kyverna wholly owns the drug and keeps about 40% net margin after a low single-digit NIH royalty, and exclusivity is modelled to about 2039 only on an assumed 12-year biologic term that the 10-K says is unclear.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "FDA complete response letter, review extension or a demand for more data on a 26-patient single-arm BLA, with cell-therapy manufacturing at a first-time commercial sponsor (ElevateBio supplies commercial product) the usual cause",
+   "Exclusivity is shakier than the 2039 date implies: the 10-K says it is unclear whether miv-cel qualifies for 12-year reference-product exclusivity, the licensed CD19 CAR patent family expires nominally in 2035, and the method-of-treatment applications (nominal 2042 to 2043) are still pending",
+   "The second leg faces crowded myasthenia gravis competition (FcRn and complement drugs, Uplizna, Cartesian's Descartes-08 Phase 3 reading in Q1 2027), the Phase 3 is open-label against standard of care, and off-the-shelf or in vivo cell therapies could displace autologous CAR-T"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 75,
+  "annualBasis": "Q3 2026 G&A was $15.9M, about $64M a year (the research notes; the record's account of the price). Total opex is $42.9M a quarter, so R&D is about $108M a year, and the model already charges $179M a year for the two drugs' development (including launch prep), which more than covers it. I keep about $10M a year for research on no modelled drug (progressive MS, lifecycle work), since the record gives no R&D split. Pre-launch selling is inside the $90M and $250M charges, and post-launch selling is inside the 40% margin.",
+  "untilYear": 2029.9,
+  "untilBasis": "Modelled stiff person syndrome launch 2027.9 plus two years; by then the SPS sales rate is only about $144M with a stepped margin of about 32%, so the business is not yet self-funding, and the record expects a second raise before the myasthenia gravis launch in 2029.",
+  "raiseUSDm": 300,
+  "raiseBasis": "The window runs 30 Sep 2026 to 2029.9, which is 3.15 years. Cash need is about $495M at today's $157M a year cash use, and about $525M if the model's $340M of drug development is added to $75M a year of overhead, so about $510M. Less cash $171M and about $32M of launch contribution (40% margin stepped 40/60/80% on a linear ramp to $325M) gives about $305M, rounded to $300M; there is no partner income and no principal due before 2030 (interest-only to Nov 2028, extendable to Nov 2029). This fits the record's $150M raise in H2 2027 plus a second raise before 2029, and runway guidance of 'into 2028' (cash plus $15M Term A lasts about 14 months from 30 Sep 2026). The Term A draw and any conditional Oxford tranches (up to about $110M) are debt and would only trim the equity part.",
+  "_checkNote": "The annual cost ($75M) and the self-funding year (2029.9) hold up against the record. The raise was too low: the colleague counted 2.9 years from 30 Sep 2026 to 2029.9 when it is 3.15, which lifts the cash need to about $510M and the raise from $275M to about $300M."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "miv-cel-stiff-person-syndrome",
+  "drug": "mivocabtagene autoleucel (miv-cel)",
+  "indication": "Treatment-refractory stiff person syndrome (adults)",
+  "evidence": "KYSA-8 (NCT06588491) is a registrational, single-arm, open-label Phase 2 in 26 treated adults with refractory stiff person syndrome, with no randomized or other control arm; the primary endpoint, timed 25-foot walk at week 16, improved a median 46% (p=0.0003) with 81% (21/26) gaining 20% or more, and at one year 49% (p<0.0001) with 77% (20/26) still responders and 92% (24/26) off chronic immunotherapy (JAMA Neurology, 9 Nov 2026). There is no controlled evidence, the endpoint is a performance-based walking test, and median follow-up at the primary analysis was only 6.5 months.",
+  "vsStandard": "No FDA-approved stiff person syndrome therapy exists; care is off-label IVIG, baclofen and benzodiazepines, and the record has no head-to-head or controlled comparison (a natural history analysis is still to be added to the BLA). No rival cell therapy is past Phase 1 or 1/2; argenx efgartigimod is in investigator Phase 2 and Phase 2/3 and a Kedrion IVIG Phase 3 is not yet recruiting.",
+  "mechanism": "Not validated in this disease: no approved drug has shown that CD19 or B-cell depletion works in stiff person syndrome, and the record cites no human genetics. The only approved CD19-directed drug it names is Uplizna (inebilizumab), whose label lists generalized myasthenia gravis, a different disease.",
+  "path": "The rolling BLA was reported complete on 12 Nov 2026 and FDA agreed in May 2026 that KYSA-8 is sufficient to support it, with RMAT and Orphan designations; the filing decision and priority review request are pending (about Jan 2027), with approval about Jul 2027 (priority) or Nov 2027 (standard).",
+  "risk": "A complete response letter or review extension over manufacturing (CMC) at a first-time commercial sponsor, or over the 26-patient single-arm design at FDA's first autoimmune CAR-T review.",
+  "provesIt": {
+   "event": "FDA BLA filing decision and priority review decision for miv-cel in stiff person syndrome (acceptance and review clock); the approval decision follows about Jul to Nov 2027",
+   "date": "2027-01-18"
+  },
+  "_checkNote": "Downgraded from Strong signal to Early signal because the mechanism condition is not met: no approved drug or human genetics in the record validates CD19 or B-cell depletion in stiff person syndrome itself (Uplizna is labelled for myasthenia gravis), and the case rests on 26 open-label, uncontrolled patients. I also dropped the unsourced claim about approved oncology CAR-T drugs and added the 6.5-month median follow-up and the pending natural history comparison."
+ }
+}

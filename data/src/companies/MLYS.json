@@ -1,0 +1,698 @@
+{
+ "ticker": "MLYS",
+ "name": "Mineralys Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Radnor, Pennsylvania",
+ "website": "https://www.mineralystx.com",
+ "status": "independent",
+ "statusNote": "Independent and listed on the Nasdaq Global Select Market as of 25 Nov 2026. EDGAR shows no filing after the 4 Nov 2026 10-Q and 8-K, and no merger, tender offer or acquisition agreement. A change of control would make $100M of Tanabe Pharma milestones due immediately.",
+ "profile": "clinical_stage",
+ "oneLiner": "Single-asset company awaiting an FDA decision on lorundrostat, an oral aldosterone synthase inhibitor (ASI) for hypertension not controlled on other drugs, which it plans to launch alone in the US in 2027.",
+ "whyOnList": "The FDA decision on lorundrostat is due 22 December 2026, backed by two positive pivotal trials and the Q2 2026 US launch of AstraZeneca's same-class Baxfendy (baxdrostat) with no boxed warning. The stock closed at $15.41, 65% below its 52-week high of $44.13, after falling 27% over 30 Oct and 2 Nov 2026; AstraZeneca reported only $9M of Baxfendy sales for its first full quarter on 30 Oct. The label, the list price and the first two quarters of 2027 sales against AstraZeneca will reset the valuation in either direction.",
+ "therapeuticAreas": [
+  "Cardiovascular",
+  "Hypertension",
+  "Cardiorenal"
+ ],
+ "market": {
+  "price": 15.41,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1364.7,
+  "sharesBasicM": 88.557,
+  "sharesDilutedM": 91.7,
+  "sharesNote": "Basic: 88,557,097 common shares outstanding at 29 Oct 2026 (10-Q cover; one share class). Diluted adds 549,755 pre-funded warrants, 1,353,753 unvested restricted stock units and about 1.2M net shares from in-the-money options by the treasury method. The option figure is an estimate: 7,494,869 options were outstanding at 30 Sep 2026 and the 10-Q gives no strike; the 10-K shows 6,577,499 options at a $14.40 weighted average strike at 31 Dec 2025, and I assume about 4.6M are struck near $11.30. No convertible debt. Cash is the 30 Sep 2026 balance; EDGAR shows no financing since. The June 2026 offering (5,660,378 shares at $26.50, $143.6M net) and 568,320 at-the-market shares sold in 2026 ($20.2M net) are already in cash and shares. The $150M Tranche B loan available after approval is not in cash or debt.",
+  "cashUSDm": 624.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 100,
+  "debtNote": "$100M Tranche A senior secured term loan from Pharmakon-managed funds, drawn 2 Jun 2026 (carrying value $98.3M). Interest is three-month SOFR with a 3.25% floor plus 5.50%: 9.16% at inception, 11.38% effective including fees. Maturity is 3 Jun 2031, accelerated to 30 Jun 2028 with repayment in four equal instalments from 30 Sep 2027 if the FDA has not approved lorundrostat by 30 Sep 2027. The facility is up to $500M: $150M Tranche B must be drawn by 30 Apr 2027 after approval; $150M Tranche C and $100M Tranche D depend on net sales milestones. Not in debt: contingent Tanabe milestones of up to $255M (first commercial sale and annual sales targets) plus up to $10M for a second indication.",
+  "quarterlyOpexUSDm": 60.1,
+  "runwayGuidance": "Management says cash, cash equivalents and investments of $624.7M will fund planned operations, including the lorundrostat commercial launch, \"into 2028\" (Q3 2026 release, 4 Nov 2026).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 43.56,
+  "analystRatingSummary": "11 analysts: 9 Buy or Strong Buy, 2 Hold; mean target $43.56, median $52, low $19, high $56 per stockanalysis.com, 25 Nov 2026. H.C. Wainwright ($56), Wells Fargo ($55) and Stifel ($52) reiterated Buy ratings on 5 to 9 Nov 2026 after the share price fall; UBS cut its target to $19 from $29 (Neutral) on 6 Nov 2026."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. Mineralys holds no royalty interests, equity stakes or priority review vouchers.",
+ "thesis": {
+  "bull": [
+   "The FDA approves lorundrostat on 22 Dec 2026 with an indication that matches Baxfendy's, the Launch-HTN result in the label (11.6 mmHg placebo-adjusted at week 12) and kidney-function language down to an estimated glomerular filtration rate (eGFR) of 30 versus 45 for Baxfendy.",
+   "AstraZeneca builds the ASI class (about 12,000 Baxfendy patient starts in Q3 2026, payers using a look-back on two or three failed drugs instead of a spironolactone step) and Mineralys wins parity access among its 45,000 to 50,000 target prescribers.",
+   "Confirmed potassium above 6.0 mmol/L in 0.6% of Launch-HTN patients on 50 mg and a 10 to 12 hour half-life (Baxfendy: about 26 hours) let Mineralys position lorundrostat as the easier ASI to manage.",
+   "Full ownership after the $200M Tanabe royalty buyout (6% to 10% royalties removed, patents assigned 27 Oct 2026) raises margins and simplifies an ex-US licence or a sale of the company.",
+   "Cash of $625M plus $150M of term loan available on approval funds the launch into 2028 without an equity raise at the current price."
+  ],
+  "bear": [
+   "Baxfendy sold only $9M in its first full quarter with AstraZeneca's salesforce behind it; Mineralys (76 employees at 31 Dec 2025, before its 2026 salesforce build) launches second, about nine months later, and the $84M 2027 revenue consensus looks high against that analog.",
+   "The Institute for Clinical and Economic Review (ICER) rated both ASIs \"promising but inconclusive\" against spironolactone and set a fair price of $760 to $1,600 a year for lorundrostat versus Baxfendy's $10,950 list price, which gives payers grounds for step edits and heavy rebates.",
+   "Medicare formulary coverage is a 2028 planning assumption, so 2027 volume depends on commercial plans and medical exceptions, mostly in fourth-line resistant hypertension.",
+   "Operating expenses of about $240M a year before launch costs, a term loan costing 9% to 11%, and up to $255M of Tanabe milestones could force a dilutive raise in 2027 or 2028.",
+   "No outcomes trial is planned, while Boehringer Ingelheim and AstraZeneca run kidney and heart failure outcome trials that could give rivals broader labels from 2027 to 2029."
+  ],
+  "keyDebate": "Can a single-product company win enough share of a slow-starting drug class against AstraZeneca's Baxfendy to justify a solo US launch, or is the value only realised through a partner or a buyer?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-11-30",
+   "windowEnd": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "certainty": "fixed",
+   "event": "ICER final evidence report and meeting summary on baxdrostat and lorundrostat for hypertension",
+   "assetId": "lorundrostat-hypertension",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 30,
+   "winLooksLike": "The final report does not lower the 1 Oct 2026 price benchmark ($760 to $1,600 a year for lorundrostat) and its policy recommendations do not endorse a mandatory step through spironolactone before an ASI.",
+   "sourceUrl": "https://icer.org/assessment/hypertension-2026/"
+  },
+  {
+   "date": "2026-12-22",
+   "windowEnd": "2026-12-22",
+   "dateLabel": "22 Dec 2026",
+   "certainty": "fixed",
+   "event": "FDA decision (PDUFA target date) on the lorundrostat NDA for hypertension in combination with other antihypertensive drugs",
+   "assetId": "lorundrostat-hypertension",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 92,
+   "winLooksLike": "On-time approval with no boxed warning and an indication as broad as Baxfendy's. Upside: kidney-function language down to an eGFR of 30, Advance-HTN alongside Launch-HTN in the clinical studies section, and no outcomes-trial requirement.",
+   "sourceUrl": "https://ir.mineralystx.com/news-events/press-releases/detail/127/mineralys-therapeutics-reports-third-quarter-2026-financial"
+  },
+  {
+   "date": "2027-02-09",
+   "windowEnd": "2027-02-12",
+   "dateLabel": "Early February 2027 (estimate; AstraZeneca reported FY2025 on 10 Feb 2026)",
+   "certainty": "estimated",
+   "event": "Competitor read-through: AstraZeneca full-year 2026 results with Baxfendy fourth-quarter sales (Q3 2026: $9M)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Baxfendy fourth-quarter sales at least double the $9M third quarter, showing the ASI class is building before lorundrostat launches.",
+   "sourceUrl": "https://www.astrazeneca.com/investor-relations/results-and-presentations.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (estimate; company says 2027, as soon as possible after approval)",
+   "certainty": "estimated",
+   "event": "US commercial launch of lorundrostat with disclosure of list price, access strategy and launch metrics",
+   "assetId": "lorundrostat-hypertension",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Product in pharmacies within about eight weeks of approval, a list price near Baxfendy's $10,950 a year, and early payer policies that mirror Baxfendy's look-back on two or three prior drugs.",
+   "sourceUrl": "https://stockanalysis.com/stocks/mlys/transcripts/793461-stifel-2026-healthcare-conference-2026/"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "By 30 Apr 2027",
+   "certainty": "guided",
+   "event": "Draw of the $150M Tranche B term loan from Pharmakon, required after FDA approval",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Approval satisfies the condition and the $150M is drawn, lifting pro forma cash to about $775M before burn and removing the repayment trigger of 30 Sep 2027.",
+   "sourceUrl": "https://ir.mineralystx.com/sec-filings/all-sec-filings/content/0001933414-26-000144/mlys-20260930.htm"
+  },
+  {
+   "date": "2027-03-11",
+   "windowEnd": "2027-03-19",
+   "dateLabel": "Mid-March 2027 (estimate; FY2025 results came 12 Mar 2026)",
+   "certainty": "estimated",
+   "event": "Fourth quarter and full-year 2026 results with first post-approval update on launch timing, 2027 spending and runway",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Runway still guided into 2028 after launch costs, 2027 expense guidance that does not imply an equity raise in 2027, and a concrete plan for ex-US partnering and the next clinical study.",
+   "sourceUrl": "https://ir.mineralystx.com/news-events/press-releases"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Early 2027 (management expectation, 9 Sep 2026)",
+   "certainty": "estimated",
+   "event": "Updated US hypertension treatment guidance that could add aldosterone synthase inhibitors",
+   "assetId": "lorundrostat-hypertension",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Guidance names ASIs as a fourth-line option at parity with mineralocorticoid receptor antagonists such as spironolactone, which supports payer coverage and primary-care use.",
+   "sourceUrl": "https://stockanalysis.com/stocks/mlys/transcripts/740223-wells-fargo-21st-annual-healthcare-conference/"
+  },
+  {
+   "date": "2027-05-06",
+   "windowEnd": "2027-05-14",
+   "dateLabel": "Early May 2027 (estimate; Q1 2026 results came 6 May 2026)",
+   "certainty": "estimated",
+   "event": "First quarter 2027 results: first lorundrostat sales print (partial quarter) and early prescription and coverage data",
+   "assetId": "lorundrostat-hypertension",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "First net sales booked, launch on schedule, and commercial coverage policies in place for a majority of covered lives without a spironolactone step.",
+   "sourceUrl": "https://ir.mineralystx.com/news-events/press-releases"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "2027 (estimate; trial primary completion 31 Dec 2026)",
+   "certainty": "estimated",
+   "event": "Competitor read-through: Boehringer Ingelheim EASi-KIDNEY Phase 3 outcome trial of vicadrostat plus empagliflozin in chronic kidney disease (n=8,371)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A positive kidney outcome result supports the ASI class and the lorundrostat albuminuria data without safety findings that tighten class labelling on potassium. It would also give a rival an outcomes claim lorundrostat lacks.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06531824?fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,CompletionDate,StartDate,LeadSponsorName,Condition,PrimaryOutcomeMeasure"
+  },
+  {
+   "date": "2027-08-10",
+   "windowEnd": "2027-08-13",
+   "dateLabel": "Mid-August 2027 (estimate; Q2 2026 results came 11 Aug 2026)",
+   "certainty": "estimated",
+   "event": "Second quarter 2027 results: first full quarter of lorundrostat sales",
+   "assetId": "lorundrostat-hypertension",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Net sales at or above the $9M Baxfendy booked in its first full quarter, a quarter or more of new ASI prescriptions, and a net price that holds.",
+   "sourceUrl": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-announcement.pdf"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-10-15",
+   "dateLabel": "October 2027 (estimate; annual Medicare plan publication)",
+   "certainty": "estimated",
+   "event": "2028 Medicare Part D formularies published; management's planning assumption is full Medicare formulary coverage in 2028",
+   "assetId": "lorundrostat-hypertension",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Lorundrostat is listed on the 2028 formularies of the largest Part D plans at parity with Baxfendy.",
+   "sourceUrl": "https://stockanalysis.com/stocks/mlys/transcripts/793449-3rd-annual-guggenheim-healthcare-innovation-conference/"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-12",
+   "dateLabel": "Early November 2027 (estimate; Q3 2026 results came 4 Nov 2026)",
+   "certainty": "estimated",
+   "event": "Third quarter 2027 results: launch trajectory, share of new ASI prescriptions against Baxfendy, and cash runway",
+   "assetId": "lorundrostat-hypertension",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Sequential sales growth above 50%, at least a quarter of new ASI prescriptions, and no equity financing needed before 2028.",
+   "sourceUrl": "https://ir.mineralystx.com/news-events/press-releases"
+  },
+  {
+   "date": "2028-03-09",
+   "windowEnd": "2028-03-17",
+   "dateLabel": "Mid-March 2028 (estimate)",
+   "certainty": "estimated",
+   "event": "Full-year 2027 results: first full-year sales, 2028 outlook, Medicare formulary status and funding plan as the guided runway nears its end",
+   "assetId": "lorundrostat-hypertension",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "2027 net sales at or above the $84M consensus, Medicare Part D positions secured for 2028, and funding through the sales-linked Pharmakon tranches instead of discounted equity.",
+   "sourceUrl": "https://stockanalysis.com/stocks/mlys/forecast/"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-12",
+   "dateLabel": "Early May 2028 (estimate)",
+   "certainty": "estimated",
+   "event": "First quarter 2028 results: first quarter with expected Medicare formulary coverage",
+   "assetId": "lorundrostat-hypertension",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "A step up in volume from Medicare patients with gross-to-net holding, putting 2028 sales on course for $250M or more.",
+   "sourceUrl": "https://stockanalysis.com/stocks/mlys/transcripts/793449-3rd-annual-guggenheim-healthcare-innovation-conference/"
+  }
+ ],
+ "assets": [
+  {
+   "id": "lorundrostat-hypertension",
+   "drug": "lorundrostat",
+   "brand": "",
+   "codes": "MT-4129, MLS-101",
+   "indication": "Hypertension in adults, in combination with other antihypertensive drugs (uncontrolled and treatment-resistant hypertension)",
+   "modality": "small molecule",
+   "target": "Aldosterone synthase (CYP11B2)",
+   "mechanism": "Oral once-daily selective inhibitor of aldosterone synthase that lowers aldosterone production, reducing sodium and water retention and blood pressure.",
+   "stage": "Filed",
+   "stageDetail": "NDA submitted 22 December 2025, acceptance announced 9 March 2026, PDUFA target date 22 December 2026. The 4 November 2026 10-Q says an advisory committee is not currently anticipated, and on 10 November 2026 the CEO said label discussions with the FDA were under way.",
+   "designations": "None disclosed; standard review. Five-year new chemical entity exclusivity expected on approval.",
+   "rights": "Mineralys owns worldwide rights. Tanabe Pharma assigned the patents and know-how on 27 October 2026 after a $200M royalty buyout in June 2026; Tanabe keeps a right of first negotiation for Japan and is owed up to $255M of commercial milestones plus up to $10M for a second indication. No commercial partner; management says it will not launch outside the US on its own.",
+   "econType": "mixed",
+   "netMarginPct": 39,
+   "econNote": "US (about $1,050M of the $1,300M peak) sold by Mineralys at a 48% steady-state operating margin with no royalty = $504M. Ex-US (about $250M) through a future partner at an assumed 15% royalty = $38M. Blend = $542M / $1,300M = 42%. Subtract about 2.5 points for up to $265M of Tanabe milestones, which fall early against roughly $11B of lifetime sales = 39%. No ex-US partner is signed, so the royalty rate is an assumption.",
+   "peakSalesUSDm": 1300,
+   "peakSalesBasis": "No published consensus peak found (stockanalysis.com shows only $84M for 2027). Bottom-up: about 20M US adults uncontrolled on two or more drugs; the ASI class reaches about 700,000 treated patients at a net price of about $5,500 a year (Baxfendy list price $10,950 a year per ICER, 50% gross-to-net) = about $3.85B US class sales; lorundrostat takes about 27% as second entrant = about $1,050M. Ex-US partner sales about $250M. Baxfendy's first full quarter was $9M, so the class size is an assumption, not an observed trend.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.2,
+   "yearsToPeak": 7,
+   "loeYear": 2038.5,
+   "loeBasis": "Estimate. The 10-K gives nominal expiries of 2035 to about 2042 for the patents licensed from Tanabe (now assigned) and does not say which is the composition patent. I assume composition expiry in 2035 plus about 3.25 years of patent term extension: half of the US testing period (first US trial started July 2021, NDA December 2025) plus the 12-month review. The legal maximum (five years, capped at 14 years after approval) would give 2040. Later formulation and method patents (to 2042 to 2046) are upside. Five-year regulatory exclusivity ends in late 2031.",
+   "remainingDevCostUSDm": 5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 92,
+   "posApprovalPct": 92,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate for filed applications is about 90%. Adjusted up for two positive pivotal trials on the accepted blood-pressure endpoint, 48-week extension data with no new safety findings, no planned advisory committee, label discussions under way, and the 2026 approval of same-class baxdrostat with no boxed warning or contraindications. Held back by a second pivotal trial that was a 285-patient Phase 2, a single third-party manufacturer with undisclosed inspection status, and the company's own warning about FDA staffing or shutdown delays.",
+   "keyTrial": "Launch-HTN (Phase 3, n=1,083, randomized double-blind, lorundrostat 50 mg or 50 to 100 mg vs placebo for 12 weeks on top of two to five antihypertensives) and Advance-HTN (pivotal Phase 2, n=285, vs placebo on a standardized regimen, 24-hour ambulatory endpoint). Transform-HTN open-label extension (632 Launch-HTN patients) supplies 48-week data.",
+   "efficacy": "Launch-HTN: automated office systolic pressure fell 16.9 mmHg on 50 mg vs 7.9 mmHg on placebo at week 6 (difference -9.1 mmHg, 95% CI -13.3 to -4.9, P<0.001); the week 12 difference was -11.6 mmHg (p<0.0001) and 46% reached below 130 mmHg. Advance-HTN: 24-hour ambulatory systolic pressure fell 15.4 mmHg at week 12, -7.9 mmHg vs placebo (97.5% CI -13.3 to -2.6, p=0.001). Transform-HTN: -17.8 mmHg at week 48 (n=504) with 56% below 130 mmHg.",
+   "safety": "Launch-HTN: potassium above 6.0 mmol/L at scheduled visits in 1.1% (50 mg) and 1.5% (50 to 100 mg), confirmed on repeat in 0.6% and 1.1%; serious adverse events 2.2% and 0.7% vs 3.0% on placebo; 0.37% stopped for hyperkalemia. Advance-HTN: potassium above 6.0 in 5.3% and 7.4% (confirmed 2.1% and 3.2%) vs none on placebo; serious adverse events 6.4% and 8.4% vs 2.1%. Transform-HTN over 48 weeks: 5.9% stopped for adverse events (1.6% for hyperkalemia) and 5.1% had a dose reduction, interruption or discontinuation for hyperkalemia. Hyponatremia and an early eGFR decline also occur. No clinical hold disclosed.",
+   "evidenceGaps": "No cardiovascular or kidney outcomes trial and none planned. No head-to-head data against baxdrostat or spironolactone; cross-trial potassium comparisons use different definitions. Placebo-controlled exposure is limited to 12 weeks. Kidney disease data come from a 59-patient, four-week crossover trial (Explore-CKD). The sleep apnea trial missed its apnea endpoint.",
+   "nextCatalyst": "FDA decision on 22 December 2026 (PDUFA target date).",
+   "competition": "AstraZeneca launched Baxfendy (baxdrostat) in the US in Q2 2026 at a list price of $10,950 a year; it sold $9M in Q3 2026, its first full quarter, with about 12,000 patient starts. Its label shows -9.8 mmHg placebo-adjusted at week 12 on 2 mg, hyperkalemia in 10.2% vs 2.5% on placebo, and no data for starting below an eGFR of 45. Lorundrostat shows a similar or slightly larger blood pressure effect and a shorter half-life but arrives about nine months later against a far larger salesforce; ICER rated both drugs \"promising but inconclusive\" against generic spironolactone. Boehringer Ingelheim's vicadrostat is in Phase 3 outcome trials with empagliflozin.",
+   "categoryName": "Hypertension: aldosterone synthase inhibitors and other add-on agents for uncontrolled or resistant hypertension",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Baxfendy/baxdrostat (AstraZeneca), vicadrostat (Boehringer Ingelheim), Tryvio/aprocitentan (Idorsia), zilebesiran (Alnylam/Roche), spironolactone (generic), eplerenone (generic), Kerendia/finerenone (Bayer), dexfadrostat (Damian Pharma)",
+   "risks": [
+    "Second to market behind AstraZeneca with a smaller salesforce and no partner, in a class that started slowly ($9M in Baxfendy's first full quarter)",
+    "Payer step edits and rebates: ICER's fair-price range for lorundrostat is $760 to $1,600 a year against a $10,950 class list price",
+    "Launch spending, a 9% to 11% term loan and up to $255M of Tanabe milestones outpace sales, forcing dilution in 2027 or 2028",
+    "Rivals gain kidney or heart failure outcome claims that lorundrostat will not have"
+   ],
+   "sources": [
+    {
+     "name": "Mineralys Q3 2026 results press release",
+     "date": "2026.11.04",
+     "url": "https://ir.mineralystx.com/news-events/press-releases/detail/127/mineralys-therapeutics-reports-third-quarter-2026-financial"
+    },
+    {
+     "name": "Mineralys Form 10-Q for the quarter ended 30 Sep 2026 (advisory committee wording, Tanabe terms, term loan)",
+     "date": "2026.11.04",
+     "url": "https://ir.mineralystx.com/sec-filings/all-sec-filings/content/0001933414-26-000144/mlys-20260930.htm"
+    },
+    {
+     "name": "Mineralys press release: FDA acceptance of lorundrostat NDA",
+     "date": "2026.03.09",
+     "url": "https://ir.mineralystx.com/news-events/press-releases/detail/93/mineralys-therapeutics-announces-fda-acceptance-of-nda-for"
+    },
+    {
+     "name": "Mineralys press release: Transform-HTN open-label extension data at AHA 2026",
+     "date": "2026.11.08",
+     "url": "https://ir.mineralystx.com/news-events/press-releases/detail/129/mineralys-therapeutics-presents-new-late-breaking-data-from"
+    },
+    {
+     "name": "Launch-HTN (JAMA 2025;334(5):409-418) and Advance-HTN (NEJM 2025;392:1813-1823) PubMed abstracts",
+     "date": "2025.08.05",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40587141,40267417,42778148"
+    },
+    {
+     "name": "Mineralys Form 10-K for 2025 (trial results, patents, employees, option table)",
+     "date": "2026.03.12",
+     "url": "https://ir.mineralystx.com/sec-filings/all-sec-filings/content/0001933414-26-000056/mlys-20251231.htm"
+    },
+    {
+     "name": "Form 8-K: Tanabe licence termination, IP assignment and payment obligation agreement",
+     "date": "2026.10.29",
+     "url": "https://ir.mineralystx.com/sec-filings/all-sec-filings/content/0001933414-26-000136/mlys-20261027.htm"
+    },
+    {
+     "name": "Mineralys press release: Explore-CKD publication in Kidney International",
+     "date": "2026.10.28",
+     "url": "https://ir.mineralystx.com/news-events/press-releases/detail/124/mineralys-therapeutics-announces-publication-of-phase-2"
+    },
+    {
+     "name": "BAXFENDY (baxdrostat) prescribing information, DailyMed",
+     "date": "2026.08.07",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b1fc1ee7-facc-4099-b3db-a4c1daeaa4be&type=display"
+    },
+    {
+     "name": "AstraZeneca 9M and Q3 2026 results announcement (Baxfendy sales $9M in Q3, $12M year to date; US launch Q2 2026)",
+     "date": "2026.10.30",
+     "url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-announcement.pdf"
+    },
+    {
+     "name": "ICER press release: evidence report on treatments for hypertension (ratings, price benchmarks, Baxfendy list price)",
+     "date": "2026.10.01",
+     "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-releases-evidence-report-on-treatments-for-hypertension/"
+    },
+    {
+     "name": "ICER assessment page: baxdrostat and lorundrostat for hypertension (timeline)",
+     "date": "2026.10.29",
+     "url": "https://icer.org/assessment/hypertension-2026/"
+    },
+    {
+     "name": "Mineralys Q3 2026 earnings call transcript (stockanalysis.com)",
+     "date": "2026.11.04",
+     "url": "https://stockanalysis.com/stocks/mlys/transcripts/730239-q3-2026/"
+    },
+    {
+     "name": "Mineralys at Stifel 2026 Healthcare Conference transcript",
+     "date": "2026.11.12",
+     "url": "https://stockanalysis.com/stocks/mlys/transcripts/793461-stifel-2026-healthcare-conference-2026/"
+    },
+    {
+     "name": "Mineralys at Guggenheim Healthcare Innovation Conference transcript",
+     "date": "2026.11.10",
+     "url": "https://stockanalysis.com/stocks/mlys/transcripts/793449-3rd-annual-guggenheim-healthcare-innovation-conference/"
+    },
+    {
+     "name": "Mineralys at Wells Fargo Healthcare Conference transcript (label expectations, guideline timing)",
+     "date": "2026.09.09",
+     "url": "https://stockanalysis.com/stocks/mlys/transcripts/740223-wells-fargo-21st-annual-healthcare-conference/"
+    },
+    {
+     "name": "ClinicalTrials.gov: lorundrostat studies (accessed 25 Nov 2026)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=lorundrostat&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,CompletionDate,StartDate,LeadSponsorName,Condition"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.04",
+   "url": "https://ir.mineralystx.com/sec-filings/all-sec-filings/content/0001933414-26-000144/mlys-20260930.htm"
+  },
+  {
+   "name": "Q3 2026 financial results press release",
+   "date": "2026.11.04",
+   "url": "https://ir.mineralystx.com/news-events/press-releases/detail/127/mineralys-therapeutics-reports-third-quarter-2026-financial"
+  },
+  {
+   "name": "Corporate overview presentation, November 2026",
+   "date": "2026.11.04",
+   "url": "https://d1io3yog0oux5.cloudfront.net/_b997464d0b429ef658885a1873870b5e/mineralystx/db/3199/29982/pdf/Mineralys_Corporate_Deck_November_2026.pdf"
+  },
+  {
+   "name": "Form 8-K: Q3 results and resignation of director Derek DiRocco effective 31 Dec 2026",
+   "date": "2026.11.04",
+   "url": "https://ir.mineralystx.com/sec-filings/all-sec-filings/content/0001933414-26-000142/mlys-20261029.htm"
+  },
+  {
+   "name": "SEC EDGAR 8-K filing index for Mineralys (latest filing 4 Nov 2026)",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001933414&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "name": "Q2 2026 financial results press release (Tanabe buyout, term loan, equity offering)",
+   "date": "2026.08.11",
+   "url": "https://ir.mineralystx.com/news-events/press-releases/detail/111/mineralys-therapeutics-reports-second-quarter-2026"
+  },
+  {
+   "name": "Press release: repurchase of Tanabe royalty obligations and concurrent financing",
+   "date": "2026.06.03",
+   "url": "https://ir.mineralystx.com/news-events/press-releases/detail/104/mineralys-therapeutics-announces-repurchase-of-royalty"
+  },
+  {
+   "name": "Form 8-K: Pharmakon loan agreement and Tanabe fourth amendment",
+   "date": "2026.06.03",
+   "url": "https://ir.mineralystx.com/sec-filings/all-sec-filings/content/0001628280-26-040024/mlys-20260602.htm"
+  },
+  {
+   "name": "Prospectus supplement (424B5) for June 2026 offering (opened by the first analyst; terms confirmed in the 10-Q)",
+   "date": "2026.06.03",
+   "url": "https://ir.mineralystx.com/sec-filings/all-sec-filings/content/0001628280-26-040216/myls-finalprospectusjune20.htm"
+  },
+  {
+   "name": "stockanalysis.com analyst forecast and ratings pages for MLYS",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/mlys/forecast/"
+  },
+  {
+   "name": "stockanalysis.com price history for MLYS",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/mlys/history/"
+  },
+  {
+   "name": "Finviz quote page for MLYS (headline list, 52-week range)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=MLYS"
+  },
+  {
+   "name": "Stock Titan news list for MLYS (releases 2 Oct to 8 Nov 2026; no FDA letter, financing or partner termination listed)",
+   "date": "2026-11-08",
+   "url": "https://www.stocktitan.net/news/MLYS/"
+  },
+  {
+   "name": "SEC EDGAR submissions for Mineralys (latest filing 4 Nov 2026, none after)",
+   "date": "2026-11-04",
+   "url": "https://data.sec.gov/submissions/CIK0001933414.json"
+  },
+  {
+   "name": "ICER press release: evidence report on hypertension treatments (ratings; benchmarks $760 to $1,600 lorundrostat and $1,400 to $2,500 baxdrostat; $10,950 Baxfendy list price)",
+   "date": "2026-10-01",
+   "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-releases-evidence-report-on-treatments-for-hypertension/"
+  },
+  {
+   "name": "ICER assessment page: baxdrostat and lorundrostat for hypertension (timeline: public meeting 29 Oct, final report 30 Nov 2026)",
+   "date": "2026-11-28",
+   "url": "https://icer.org/assessment/hypertension-2026/"
+  },
+  {
+   "name": "Mineralys at Stifel 2026 Healthcare Conference transcript (2027 launch, payer access, runway, no pre-approval raise discussed)",
+   "date": "2026-11-12",
+   "url": "https://stockanalysis.com/stocks/mlys/transcripts/793461-stifel-2026-healthcare-conference-2026/"
+  },
+  {
+   "name": "stockanalysis.com MLYS quote page (52-week range $13.57 to $43.89, UBS target cut, no news after 8 Nov)",
+   "date": "2026-11-27",
+   "url": "https://stockanalysis.com/stocks/mlys/"
+  }
+ ],
+ "researchNotes": "Model check: the draft inputs gave about $23.50 per diluted share, 53% above the $15.41 price. Three input corrections lower that to about $20 (rNPV about $1.3B, equity value about $1.85B, 30% above the price): loss of exclusivity moved from 2040 to 2038.5, peak sales cut from $1,400M to $1,300M on a 50% gross-to-net assumption against the verified $10,950 list price, and margin cut from 41% to 39% for Tanabe milestones. The rest of the gap stays open. The model applies a steady-state margin from the first dollar of sales, while operating expenses already run at $60M a quarter before launch; I estimate launch-phase losses of roughly $500M in present value (my estimate, not a model input), about $5 to $6 per share. The market also appears to price a slow class ramp after Baxfendy's $9M first full quarter and ICER's low price benchmark. Analyst targets ($43.56 mean) sit far above both figures.\n\nShare price fall: the two largest daily declines (14.4% on 30 Oct and 14.5% on 2 Nov 2026, $21.24 to $15.55) came before the Q3 results of 4 Nov. They follow ICER's 29 Oct public meeting and AstraZeneca's 30 Oct results showing $9M of Baxfendy sales. The link is my inference from timing; I found no article stating the cause. The draft's Q3 EPS consensus of -$0.54 is unverified (reported EPS was -$0.64) and the 52-week low of $13.57 came after the results.\n\nUnverified or partly verified: (1) Baxfendy's exact approval date; DailyMed shows initial US approval in 2026 and AstraZeneca reports a Q2 2026 US launch. (2) Patent detail: the 10-K gives only a 2035 to about 2042 range; the composition expiry year and the patent term extension length are my estimates, and the loss-of-exclusivity year could fall anywhere from 2038 to 2040. (3) Option dilution: the 10-Q gives no strike prices, so the 1.2M net option shares are an estimate (range 1.0M to 1.3M). (4) Launch month, salesforce size, list price and gross-to-net are not disclosed; management will guide after approval. (5) The Tanabe milestone due at first commercial sale is not broken out. (6) The \"early 2027\" guideline update is one management comment (Wells Fargo conference, 9 Sep 2026). (7) The JAMA Launch-HTN paper has an erratum dated 10 Feb 2026 that I did not review. (8) No consensus peak sales figure was found. (9) Earnings dates in 2027 and 2028, the AstraZeneca results date and the Medicare formulary date are inferred from prior-year patterns. (10) The draft's 2-to-1 physician preference for lorundrostat over baxdrostat: the November 2026 deck text confirms a company-commissioned survey of 102 physicians (Sept 2025) but I could not confirm the ratio. (11) Manufacturing inspection status is not disclosed.\n\nSource conflicts: (a) Launch-HTN serious adverse events are 2.2% (50 mg) vs 3.0% (placebo) in the 10-K results section but 2.4% vs 3.3% in the 10-K overview and the deck; I use the results section. (b) Advance-HTN placebo serious adverse events are 2.1% in the 10-K and appear as 3.2% in the deck; the 10-K is used. (c) Advance-HTN potassium above 6.0 mmol/L is 5% and 7% in the NEJM abstract (scheduled visits) and 2.1% and 3.2% after repeat testing per the 10-K; both are shown. (d) Explore-CKD enrolment is 60 on ClinicalTrials.gov and 59 randomized in company documents. (e) Share counts: 10-Q cover 88,557,097; the deck shows 89,106,852 including pre-funded warrants; Finviz shows 88.53M.\n\nSource access: filings were read from ir.mineralystx.com copies and the EDGAR filing index; the company events page returned 404. Transcripts were read through page summaries, so short quotes should be checked before publication.\n\nPrograms folded in, not modelled separately: hypertension with chronic kidney disease (Explore-CKD Phase 2, n=59, four weeks: -7.5 mmHg vs placebo, p=0.0024; albuminuria down 30.5% from baseline and 25.6% vs placebo; published in Kidney International, Oct 2026) and with obstructive sleep apnea (Explore-OSA Phase 2, n=48: no effect on the apnea-hypopnea index; blood pressure fell). Management is evaluating further studies, has ruled out a 5,000 to 10,000 patient outcomes trial and has announced no new trial, so there are no company clinical readouts in the window; Transform-HTN completes in May 2027 per ClinicalTrials.gov. Undated events that could matter: an ex-US partnership, a sale of the company, an equity raise, and AstraZeneca's baxdrostat plus dapagliflozin kidney trial (primary completion Feb 2028). Other: director Derek DiRocco resigns from the board on 31 Dec 2026; a fireside chat at the Evercore conference is set for 1 Dec 2026.",
+ "_verified": true,
+ "valueCase": {
+  "whyCheap": "The stock fell 27% in two sessions (14.4% on 30 Oct, 14.5% on 2 Nov 2026; $21.24 to $15.55), after ICER's 29 Oct public meeting on its 1 Oct benchmark of $760 to $1,600 a year for lorundrostat and AstraZeneca's 30 Oct report of only $9M of Baxfendy sales in its first full quarter. It then hit $13.66 on 20 Nov and closed $15.31 on 27 Nov, 65% below its 52-week high; the timing link to ICER and AstraZeneca is an inference, since no article gives a cause. The market is pricing a slow, rebate-heavy launch by a single-product company that arrives second (PDUFA 22 Dec 2026, no advisory committee planned, so approval failure is not the issue), while carrying a financing overhang: $187.2M of a $300M at-the-market (ATM) program is still open, an S-3 shelf is on file, and quarterly operating expenses have risen to $60.1M. The model's $20 also charges no corporate overhead, so part of the 30% gap is the model, not the market.",
+  "marketFears": [
+   "The ASI class ramps slowly: Baxfendy sold $9M in its first full quarter (about 12,000 patient starts), so the $1.3B peak (a class-size assumption, not an observed trend) and the $84M 2027 consensus look high",
+   "Payer step edits and heavy rebates: ICER's 1 Oct report rated both drugs 'promising but inconclusive' against generic spironolactone or eplerenone and 'comparable or inferior' against amlodipine, and set a $760 to $1,600 a year benchmark for lorundrostat against Baxfendy's $10,950 list price; the final report is due 30 Nov 2026",
+   "Launch spending (Q3 G&A $37.4M versus $9.7M a year earlier; net loss $57.3M), a secured term loan at 11.38% effective, and up to $255M of Tanabe milestones could force an equity raise at a low price in 2027 or 2028",
+   "No outcomes trial is planned while Boehringer Ingelheim and AstraZeneca run kidney and heart failure outcome trials, which could give rivals broader labels; UBS cut its target to $19 (Neutral) in early November 2026"
+  ],
+  "closesGap": [
+   {
+    "event": "ICER final evidence report and meeting summary: does the $760 to $1,600 benchmark hold, and is there any step-through-spironolactone recommendation",
+    "date": "2026-11-30"
+   },
+   {
+    "event": "FDA decision on the lorundrostat NDA (PDUFA target date): label breadth, eGFR language, no boxed warning; approval also satisfies the Tranche B condition. A post-approval equity raise is also possible",
+    "date": "2026-12-22"
+   },
+   {
+    "event": "AstraZeneca full-year 2026 results with Baxfendy Q4 sales versus $9M in Q3 (date inferred from the 10 Feb 2026 pattern)",
+    "date": "2027-02-10"
+   },
+   {
+    "event": "Mineralys Q4 and full-year 2026 results: first post-approval view of launch timing, 2027 spending and whether runway is still 'into 2028' (date inferred from the 12 Mar 2026 pattern)",
+    "date": "2027-03-11"
+   },
+   {
+    "event": "US launch with list price and access strategy, expected Q1 2027 (estimate; the company says only 2027, as soon as possible after approval)",
+    "date": "2027-03-01"
+   },
+   {
+    "event": "Updated US hypertension guidance that could add ASIs as a fourth-line option (one management comment, 9 Sep 2026; window early to mid 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Draw of the $150M Tranche B term loan, required by 30 Apr 2027 after approval",
+    "date": "2027-04-30"
+   },
+   {
+    "event": "First quarter 2027 results: first lorundrostat sales print (partial quarter) and early coverage data (date inferred)",
+    "date": "2027-05-06"
+   },
+   {
+    "event": "Second quarter 2027 results: first full quarter of sales, to compare with Baxfendy's $9M (date inferred)",
+    "date": "2027-08-10"
+   },
+   {
+    "event": "Loan repayment trigger: only if lorundrostat is still unapproved on this date; maturity would move to 30 Jun 2028 with about $25M quarterly instalments from 30 Sep 2027",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "2028 Medicare Part D formularies published; management plans on Medicare coverage in 2028 (date inferred)",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "Third quarter 2027 results: launch trajectory, share of new ASI prescriptions, cash runway (date inferred)",
+    "date": "2027-11-04"
+   },
+   {
+    "event": "Full-year 2027 results: sales versus the $84M consensus, Medicare status and funding plan as the guided runway ('into 2028') nears its end; the minimum trailing-twelve-month net product revenue covenant is tested from fiscal 2028 (date inferred)",
+    "date": "2028-03-09"
+   },
+   {
+    "event": "First quarter 2028 results: first quarter with expected Medicare coverage; test of a roughly $250M 2028 sales path (date inferred)",
+    "date": "2028-05-04"
+   }
+  ],
+  "trapRisks": [
+   "Sales run at a Baxfendy-like pace, so peak sales end well under the modelled $1.3B and the roughly 39% net margin is never reached; the model charges no overhead from the first dollar of sales, while operating expenses already run at $60.1M a quarter against only $5M of remaining modelled development cost",
+   "Dilution at a low price: $187.2M of the $300M ATM was still available at 30 Sep 2026 (about 12M shares, about 14% of the basic count, at $15.41) and an S-3 shelf (No. 333-291435) is in place; a $300M raise at $15 would add about 20M shares (about 22% to 23%). The ATM sold shares at an average $35.66 in 2026, so a raise now would cost far more shares per dollar. A raise on approval news is plausible even though none is planned (my inference)",
+   "Debt service and covenants: secured on substantially all assets, 11.38% effective rate, a minimum liquidity covenant (amount not disclosed) and a minimum trailing-twelve-month net product revenue covenant tested from fiscal 2028; a missed approval by 30 Sep 2027 would accelerate maturity to 30 Jun 2028",
+   "Cash goes to Tanabe milestones (up to $255M plus $10M; up to $100M becomes due immediately on certain change-of-control transactions, which could cut a bid or lift its cost), launch overspend or new clinical programs, and a take-under sale after a weak launch would hand the value to the buyer",
+   "Tariffs of up to 100% on imported lorundrostat drug product (10-Q risk factor) and a single third-party manufacturer with undisclosed inspection status"
+  ],
+  "financing": "Cash and investments were $624.7M at 30 Sep 2026 against $100M of term loan (11.38% effective); Q3 operating expenses were $60.1M and net loss $57.3M, which is about 10 quarters of runway at that rate, but launch spending should push burn toward $80M to $100M a quarter, or about 6 to 8 quarters, consistent with management's 'into 2028' guidance (net operating cash use was $115.1M in the first nine months of 2026). The $150M Tranche B must be drawn by 30 Apr 2027 after approval and adds about two quarters; Tranches C and D ($250M) are conditional (the record ties them to net sales milestones; management has described them as at its discretion). The next equity need is likely in 2028, earlier if the launch is slow or if management raises on approval; $187.2M of ATM capacity is about 12M shares or 14% at $15.41, and a $300M raise at about $15 is about 20M shares or 22% to 23%. No raise is planned before approval, and the 10-Q has no going-concern doubt and states the cash funds operations for at least twelve months.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's 30% premium rests on a $1.3B peak built from an unobserved class size and charges no overhead: the $60.1M quarterly operating expense run-rate ($240M a year) carried for 2 to 3 years until sales cover it is about $440M to $610M in present value, or $5 to $7 a share, which takes $20 to about $13 to $15, at or below the $15.41 price before any dilution from the open ATM or a post-approval raise. Approval itself is not the issue (92% probability), but the low price reflects a real slow-ramp risk that the model does not charge."
+ },
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "lorundrostat (oral aldosterone synthase inhibitor) for hypertension",
+  "reason": "Lorundrostat has a positive Phase 3 (Launch-HTN, n=1,083, -9.1 mmHg versus placebo at week 6, -11.6 mmHg at week 12) and a positive pivotal Phase 2 (Advance-HTN, n=285), 48-week open-label data (-17.8 mmHg), worldwide rights assigned back by Tanabe on 27 Oct 2026 (Tanabe keeps a right of first negotiation for Japan and is owed up to $255M of milestones), and exclusivity estimated to about 2038. It misses Franchise on three counts: it is second to AstraZeneca's Baxfendy in a class that sold $9M in its first full quarter, it has no second leg (only a four-week, 59-patient kidney study and a failed sleep apnea endpoint), and it is a single product with no outcomes trial.",
+  "exclusivityThrough": "2038",
+  "threats": [
+   "AstraZeneca (Baxfendy, with a far larger salesforce and a head start) and Boehringer Ingelheim's vicadrostat win payer position and kidney or heart failure outcome labels that lorundrostat will not have",
+   "Net price erosion from payer rebates and step edits, with ICER's $760 to $1,600 a year benchmark against Baxfendy's $10,950 list price, plus generic spironolactone and eplerenone as the cheap comparators",
+   "Dependence on one product and one US launch with no partner, an 11.38% secured loan over its IP and the $255M Tanabe milestone burden; the 2038 exclusivity is an estimate (the 10-K gives patent expiries of 2035 to about 2042, and five-year regulatory exclusivity ends in late 2031)"
+  ],
+  "checked": true
+ },
+ "_valueCaseDate": "2026-11-28",
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 160,
+  "annualBasis": "Q3 2026 G&A was $37.4M (vs $9.7M a year earlier, the launch build, which includes pre-launch selling), so x4 = about $150M a year; no revenue, collaboration or royalty offsets it (the record's account of the price, Q3 2026 release). The other $22.7M of the $60.1M quarterly opex is research, all lorundrostat (no research outside the listed drug is named), so it is excluded, except about $10M a year for the part the model leaves out: R&D runs about $91M a year against the model's $5M remaining development charge, roughly $27M of real R&D to launch vs $5M charged.",
+  "untilYear": 2029.2,
+  "untilBasis": "Modelled launch 2027.2 plus two years; the record supports no earlier self-funding (2027 consensus only $84M, a roughly $250M 2028 path, Medicare coverage assumed only in 2028, covenant on net revenue tested from 2028) and gives no date later than the record's own '2 to 3 years' of carrying cost.",
+  "raiseUSDm": 160,
+  "raiseBasis": "Cash need from 30 Sep 2026 to 2029.2 is about $930M (Q4 2026 $70M, 2027 $380M, 2028 $400M, 2029 stub $80M, in line with the record's $80-100M a quarter launch burn), less about $194M of net sales cash (haircut to the $84M 2027 consensus: $40M, $130M, $45M, less 10% costs) = about $736M, less $625M cash = about $112M; add about $50M for the undisclosed minimum-liquidity covenant = about $160M, or about 10M shares at $15.41 (12% of basic), inside the $187M open ATM. The $100M loan matures 2031 so no debt falls due; the $150M Tranche B (debt, 92% approval-conditional, extra interest about $17M a year) would cover this but is not counted as equity, and Tanabe milestones are left to the model's margin; cash alone lasts to about mid-2028, consistent with 'into 2028' guidance.",
+  "_checkNote": "The G&A run-rate ($150M) and the 2029.2 year check out against the record, but the estimate omitted about $10M a year of real lorundrostat R&D the model's $5M charge does not cover. The raise rested on an invented $100M covenant floor and a headline ($210M) that did not match its own $200M figure; recomputed it is about $112M of shortfall plus a $50M liquidity allowance, so $160M."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "lorundrostat-hypertension",
+  "drug": "lorundrostat",
+  "indication": "Hypertension in adults, in combination with other antihypertensive drugs (uncontrolled and treatment-resistant hypertension)",
+  "evidence": "Launch-HTN, a randomized double-blind Phase 3 (n=1,083) on top of two to five antihypertensives, was positive: week 6 automated office systolic pressure fell 16.9 mmHg on 50 mg vs 7.9 mmHg on placebo (difference -9.1 mmHg, 95% CI -13.3 to -4.9, P<0.001), and the week 12 difference was -11.6 mmHg. The second pivotal, Advance-HTN (Phase 2, n=285), gave -7.9 mmHg vs placebo on 24-hour ambulatory systolic pressure (p=0.001).",
+  "vsStandard": "AstraZeneca's approved Baxfendy (baxdrostat) shows -9.8 mmHg placebo-adjusted at week 12, so lorundrostat's effect is similar or slightly larger across different trials, with potassium above 6.0 mmol/L in 1.1% to 1.5% at scheduled visits (Launch-HTN; Baxfendy label hyperkalemia 10.2% vs 2.5% on placebo, definitions differ). There is no head-to-head trial and ICER rates both \"promising but inconclusive\" against generic spironolactone.",
+  "mechanism": "Validated: AstraZeneca's Baxfendy, a same-class aldosterone synthase inhibitor, was approved in 2026 for hypertension with no boxed warning, which supports the mechanism in this exact indication.",
+  "path": "NDA filed 22 December 2025 and accepted 9 March 2026 under standard review with a PDUFA date of 22 December 2026; no designations, no advisory committee anticipated, and label discussions with the FDA under way (CEO, 10 Nov 2026).",
+  "risk": "Approval is unlikely to be the problem (92%); the thing most likely to sink the value is a slow, rebate-heavy launch behind Baxfendy ($9M in its first full quarter) by a single-product company with a smaller salesforce and ICER's $760 to $1,600 a year price benchmark.",
+  "provesIt": {
+   "event": "FDA decision (PDUFA target date) on the lorundrostat NDA; an approval with no boxed warning would confirm the grade, a complete response letter or a boxed warning would lower it to Contested.",
+   "date": "2026-12-22"
+  },
+  "_checkNote": "Every condition checks out against the record: Launch-HTN is randomized, double-blind and placebo-controlled with 1,083 patients, positive at -9.1 mmHg (CI excludes zero), on par with approved Baxfendy's -9.8 mmHg, same-class mechanism validated by Baxfendy's 2026 approval, and the NDA is filed and accepted with label talks under way; all figures match. One caveat is that the record calls the trial \"positive\" on the accepted endpoint but never labels week 6 as primary, and there is no head-to-head against spironolactone, neither enough to downgrade a filed drug."
+ },
+ "gapCase": {
+  "date": "2026-11-29",
+  "rank": null,
+  "of": null,
+  "ranks": null,
+  "reasons": null,
+  "pipeline": {
+   "rank": 7,
+   "of": 7,
+   "ranks": {
+    "payoff": 7,
+    "timing": 6,
+    "regret": 3
+   },
+   "reasons": {
+    "payoff": "The decisive first-full-quarter print is worth 0.28 x $17.0 + 0.72 x $8.1 = $10.59 against $15.41 (-31%, about $9.6 or -38% after the 20% chance of a $5.5 complete response on 22 Dec), since the after-costs value of $14.8 is already below the price.",
+    "timing": "The 22 Dec 2026 PDUFA settles little, the deciding event is a first-full-quarter sales print on an estimated date (Aug 2027) at only 28% odds, and on cautious costs the $14.8 value is already below the $15.41 price, so the whole gap is structural.",
+    "regret": "A weak first full sales quarter leaves about $8.1 against $15.41 (about 53% retained) with no equity needed before it, but the after-costs value of $14.8 is already below the price so there is no discount cushioning the fall, and a complete response letter on 22 Dec would leave $5.5."
+   }
+  },
+  "cause": "The market is pricing a slow, rebate-heavy 2027 launch by a single-product company arriving second to AstraZeneca's Baxfendy (only $9M in its first full quarter) under ICER's $760 to $1,600 a year price benchmark, and the model's $20 also leaves out the launch overhead the company is already spending.",
+  "causeType": "launch execution",
+  "structuralPart": "All of the $4.59 gap between the model's $20.00 and the $15.41 price is structural on a cautious cost basis, and no dated event settles it. Corporate overhead and under-charged R&D of $160M a year carried for 3 years after the 2027.2 launch (the record's 2 to 3 years) is $439M of present value, or $4.79 per diluted share (an earlier estimate that used only 2.3 years, $324M, gave $16.36). The required $150M Tranche B (must be drawn by 30 Apr 2027 after approval) costs about $40M of net interest and fees, or about $0.44 a share. Selling about 10M shares (11-12% of basic) at $15.41 to fund the gap changes little. Net result is $14.84, which is $0.57 below the price. The earlier figure with only 2.3 years of carry and no Tranche B cost is $16.36, leaving a $0.95 (6%) discount at most.",
+  "valueAfterCosts": 14.8,
+  "valueAfterCostsBasis": "($1,834M model equity - $439M present value of $160M a year of overhead and R&D for 3 years from the 2027.2 launch - about $40M net carry and fees on the required $150M Tranche B + $160M equity raised) / (91.7M diluted + 10.4M new shares at $15.41) = $1,515M / 102.1M = $14.84; an earlier estimate of $16.36 used 2.3 years ($324M) and no Tranche B cost.",
+  "events": [
+   {
+    "event": "ICER final evidence report and meeting summary on baxdrostat and lorundrostat for hypertension (benchmark and policy recommendations, not a payer decision)",
+    "date": "2026-11-30",
+    "dateBasis": "regulatory date",
+    "goodOutcome": "The 1 Oct 2026 benchmark of $760 to $1,600 a year for lorundrostat is not lowered and the policy recommendations do not endorse a mandatory step through spironolactone before an ASI (record chance 30%). A good result only holds the benchmark; it does not lift the price. Values are my estimate: good about $15.0, bad about $13.5.",
+    "probGoodPct": 30,
+    "valueIfGood": 15,
+    "valueIfBad": 13.5,
+    "settles": "little of it"
+   },
+   {
+    "event": "FDA decision on the lorundrostat NDA (PDUFA target date)",
+    "date": "2026-12-22",
+    "dateBasis": "regulatory date",
+    "goodOutcome": "On-time approval with no boxed warning and an indication as broad as Baxfendy's. Approval alone is about 85% to 88%, but the full outcome defined here (record 92% is the model's approval chance only) is nearer 80%. Model swing +1.25 a share spread over about 102M shares is +$1.12. A complete response letter takes the value to about $5.5 (the model's -14.33 swing on $20, less about $0.2 for wind-down; my estimate).",
+    "probGoodPct": 80,
+    "valueIfGood": 16,
+    "valueIfBad": 5.5,
+    "settles": "little of it"
+   },
+   {
+    "event": "Mineralys second quarter 2027 results: first full quarter of lorundrostat sales",
+    "date": "2027-08-11",
+    "dateBasis": "estimate",
+    "goodOutcome": "Net sales at or above the $9M Baxfendy booked in its first full quarter, at least a quarter of new ASI prescriptions, and net price holding. Record chance 40% for the combined result; cut to 28% because launch must be by about 31 Mar 2027 for Q2 to be the first full quarter (record 75%, no company commitment), and the $84M 2027 consensus implies $10M to $15M in Q2. Values are my estimate: good about $17.0 (2 years of overhead, no discounted equity); bad (Baxfendy-or-slower ramp, peak sales near $700M, 3 years of overhead about $520M, $40M Tranche B cost, a $300M raise at about $11) about $8.1.",
+    "probGoodPct": 28,
+    "valueIfGood": 17,
+    "valueIfBad": 8.1,
+    "settles": "most of it"
+   },
+   {
+    "event": "Full-year 2027 results: first full-year sales, 2028 outlook, Medicare Part D status and funding plan",
+    "date": "2028-03-09",
+    "dateBasis": "estimate",
+    "goodOutcome": "2027 net sales at or above the $84M consensus (roughly $3M, $12M, $25M and $44M by quarter), 2028 Part D positions secured and funding through the Pharmakon tranches rather than discounted equity (record chance 30%, cut to 25%). Values are my estimate: good about $18.0, bad (2027 sales near the $40M haircut case and an equity raise at a low price) about $10.5.",
+    "probGoodPct": 25,
+    "valueIfGood": 18,
+    "valueIfBad": 10.5,
+    "settles": "part of it"
+   }
+  ],
+  "decisiveEvent": 2,
+  "financingBefore": "No equity must be raised before the decisive event (Aug 2027). Cash was $624.7M at 30 Sep 2026; burn of about $70M in Q4 2026 and about $380M in 2027 uses roughly $300M by August 2027, leaving about $320M, plus the $150M Tranche B, which is required to be drawn by 30 Apr 2027 after approval (debt at 11.38% effective; Tranches C $150M and D $100M depend on sales milestones). The likely equity need is about $160M (about 10M shares, 11-12%) in late 2027 or 2028, inside the $187.2M open ATM (about 12M shares at $15.41); management could raise earlier on approval news (the record's inference), and a $300M raise would be about 20M shares (22% to 23%).",
+  "dilutionPct": 0,
+  "resolved12Pct": 22,
+  "resolved24Pct": 33,
+  "newsSince": "None found as of 2026-11-29. The company's press release page shows nothing after 8 Nov 2026 (Transform-HTN data at AHA), the EDGAR index shows nothing after the 4 Nov 2026 10-Q and 8-K, and ICER's assessment page still lists the final report as an upcoming milestone for 30 Nov 2026 (the benchmark figures are in ICER's 1 Oct 2026 press release; none changed since that release). No change to the 22 Dec 2026 PDUFA date was found, and the stock closed $15.31 on 27 Nov 2026.",
+  "objection": "After a cautious reading of launch costs and the required Tranche B, the model gives about $14.8 against a $15.41 price, so there is no discount left for an event to close. Even a good decisive print (about $17.0 at 28%) falls short of the $17.7 midpoint between price and model value, and a weak one means a discounted raise and a value near $8.1.",
+  "sources": [
+   {
+    "name": "Mineralys Q3 2026 10-Q (PDUFA date, Tranche B required draw by 30 Apr 2027, Tranches C and D, ATM $187.2M, covenants, no going-concern language)",
+    "url": "https://ir.mineralystx.com/sec-filings/all-sec-filings/content/0001933414-26-000144/mlys-20260930.htm"
+   },
+   {
+    "name": "Mineralys Q3 2026 results release (PDUFA 22 Dec 2026, cash $624.7M, runway into 2028, Q3 opex $60.1M and G&A $37.4M)",
+    "url": "https://ir.mineralystx.com/news-events/press-releases/detail/127/mineralys-therapeutics-reports-third-quarter-2026-financial"
+   },
+   {
+    "name": "Mineralys press releases page (latest item 8 Nov 2026)",
+    "url": "https://ir.mineralystx.com/news-events/press-releases"
+   },
+   {
+    "name": "Stifel 2026 Healthcare Conference transcript, 12 Nov 2026 (launch in 2027, label discussions, Baxfendy early revenue distorted, funding)",
+    "url": "https://stockanalysis.com/stocks/mlys/transcripts/793461-stifel-2026-healthcare-conference-2026/"
+   },
+   {
+    "name": "ICER assessment page: baxdrostat and lorundrostat for hypertension (final report 30 Nov 2026 still upcoming)",
+    "url": "https://icer.org/assessment/hypertension-2026/"
+   },
+   {
+    "name": "ICER 1 Oct 2026 press release (benchmarks $760 to $1,600 lorundrostat, $1,400 to $2,500 baxdrostat; $10,950 list)",
+    "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-releases-evidence-report-on-treatments-for-hypertension/"
+   },
+   {
+    "name": "AstraZeneca investor relations page (Full Year and Q4 2026 results on 9 Feb 2027)",
+    "url": "https://www.astrazeneca.com/investor-relations.html"
+   },
+   {
+    "name": "stockanalysis.com MLYS quote page ($15.31 at 27 Nov 2026, 52-week range, analyst targets)",
+    "url": "https://stockanalysis.com/stocks/mlys/"
+   },
+   {
+    "name": "SEC EDGAR filing index for Mineralys (latest filings 4 Nov 2026)",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001933414&type=&dateb=&owner=include&count=10"
+   }
+  ],
+  "_editorNote": "Cut valueAfterCosts from $16.36 to $14.8 (3 years of overhead carry, $439M, and the mandatory Tranche B carry of about $40M, so the gap is now fully structural). Added the 30 Nov 2026 ICER report, dropped the AstraZeneca read-through to stay at four events, lowered the odds (FDA 92 to 80, Q2 2027 40 to 28, FY2027 30 to 25, resolved 22 and 33), rebased the event values, set the Q2 2027 and FY2027 dates to 2027-08-11 and 2028-03-09, and fixed the newsSince wording."
+ }
+}

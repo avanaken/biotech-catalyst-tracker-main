@@ -1,0 +1,526 @@
+{
+ "ticker": "XFOR",
+ "name": "X4 Pharmaceuticals Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Boston, Massachusetts",
+ "website": "https://www.x4pharma.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer in the press-release list (latest item 2026.11.04), the 8-K list (latest 2026.10.29) or the Q3 2026 10-Q. Insider buying is token: Executive Chair Adam Craig bought 4,600 shares at $2.58 (about $12K) on 2026-10-16 after selling 47,436 shares at $4.44 on 2026-08-12 (Finviz insider table).",
+ "profile": "commercial_stage",
+ "oneLiner": "Boston rare-immune-disease company that sells Xolremdi (mavorixafor, an oral CXCR4 antagonist) in the US for WHIM syndrome and is running the Phase 3 4WARD trial in primary chronic neutropenia.",
+ "whyOnList": "The stock screens as cheap against the analyst mean target of $11.60 and against gross cash of $187.7M (market cap $321M), but the model value on this record is about the share price. The next 18 months hold 4WARD enrollment completion (guided Q4 2026) and a 4WARD topline in Q1 2028 that decides the company: a win opens a US pool of about 15,000 symptomatic patients with no approved oral therapy, a miss leaves cash, $80M of debt and a small WHIM franchise.",
+ "therapeuticAreas": [
+  "Hematology",
+  "Rare immune disease"
+ ],
+ "market": {
+  "price": 3.14,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 320.6,
+  "sharesBasicM": 102.11,
+  "sharesDilutedM": 131.3,
+  "sharesNote": "Basic: 102,113,554 common shares on the Q3 2026 10-Q cover (as of 2026-11-02); 3.14 x 102.11 = 320.6. Diluted adds 25.7M pre-funded warrants (outstanding 2026-09-30, exercise price $0.03 or less; basic count rose 1.2M from 100.9M at 2026-09-30 to 102.11M at 2026-11-02, so up to 1.2M may already be exercised and double counted), about 3.0M net shares from 15.92M options at a $2.50 weighted-average strike (treasury method at $3.14; estimate, strike distribution not seen), and 0.48M unvested RSUs. Excluded as out of the money: K2 conversion right (up to $15M of principal at $3.2341, about 4.6M shares) and other warrants (about 2.5M per the draft; unverified). The Q3 2026 weighted-average share count of 126.5M includes the pre-funded warrants, so the 102.1M cover figure understates the economic share count by about 25%. No sales under the $75M at-the-market program through 2026-11-04.",
+  "cashUSDm": 187.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 80,
+  "debtNote": "K2 HealthVentures senior secured term loan: $80.0M first tranche funded 2026-10-07, up to $70M more at lender discretion, cash interest at the greater of 8.55% or prime plus 1.55% plus 1.0% paid-in-kind, interest-only to 2029-10-01, maturity 2030-10-01. It repaid the Hercules loan ($75.0M principal plus fees; total payoff and K2 closing costs not disclosed). Up to $15M of principal converts at $3.2341, above the $3.14 price, so it stays in debt at face and its shares are not in the diluted count. The 2026-09-30 balance sheet shows the old Hercules loan (carrying value $77.0M; stockanalysis shows $77.2M).",
+  "quarterlyOpexUSDm": 22.9,
+  "runwayGuidance": "Cash runway into Q1 2029 (Q3 2026 release; Investor Day deck says into 2029). The 10-Q says cash funds operations and debt obligations for at least 12 months and that product sales and licensing over the next 12 months will not cover operating expenses.",
+  "ltmRevenueUSDm": 16.96,
+  "consensusPriceTargetUSD": 11.6,
+  "analystRatingSummary": "5 Strong Buy, 0 Hold, 0 Sell; mean target $11.60, median $12, range $10 to $13 per stockanalysis.com (5 analysts, Nov 2026). Finviz shows 12 analysts (11 Buy, 1 Hold) with the same $11.60 mean."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. Norgine (Europe, Australia, New Zealand) royalties and milestones are counted inside the asset lines. The Class C warrant liability is immaterial.",
+ "thesis": {
+  "bull": [
+   "4WARD wins both co-primary endpoints (ANC response above 500 cells/uL and annualized infection rate) in 126 patients, giving the first oral therapy for primary chronic neutropenia in a US pool of about 15,000 symptomatic patients (company estimate from claims data).",
+   "The ANC effect is established in humans: the WHIM Phase 3 showed time above ANC 500 of 15.0 vs 2.8 hours (P<.001) and 60% fewer infections, and the open-label Phase 2 in chronic neutropenia normalized mean ANC on monotherapy.",
+   "FDA agreed at the Type C meeting that 126 patients keeps adequate overall power and that the proposed safety database is acceptable for a potential sNDA; Fast Track is in place, so approval could come late 2028 or early 2029.",
+   "Cash of $187.7M funds operations into Q1 2029 per management, and the K2 loan is interest-only to October 2029 with a $70M second tranche available at lender discretion.",
+   "Norgine owes up to EUR 221M of further milestones plus royalties rising to the mid-twenties on European, Australian and New Zealand sales, which adds non-dilutive upside if chronic neutropenia is approved."
+  ],
+  "bear": [
+   "4WARD must win two co-primary endpoints in a mixed population (congenital, autoimmune, idiopathic) after only open-label, single-arm Phase 2 data (n=23) in chronic neutropenia; infection-rate benefit was shown against placebo only in WHIM (n=31).",
+   "The timeline has slipped: 4WARD enrollment guidance moved from Q3 to Q4 2026, topline moved from H2 2027 (10-K) to Q1 2028, and the trial was cut from 176 to 126 patients. The stock closed down 13.2% on 2026-09-08, the day of the Type C news (cause not stated by the company). The company warns the FDA may not accept that the smaller trial is adequately powered for key secondary endpoints.",
+   "Xolremdi US sales are $2.8M a quarter and the company burns about $20M a quarter, so the commercial base does not cover costs.",
+   "Dilution overhang: 25.7M pre-funded warrants, an unused $75M at-the-market program, a K2 conversion right at $3.2341, and a likely raise after the readout; basic shares rose from 90.9M at 2025 year-end to 102.1M in 2026.",
+   "Cheap, familiar generic G-CSF (filgrastim) and low diagnosis rates could cap uptake and net price."
+  ],
+  "keyDebate": "Will 4WARD, a 126-patient placebo-controlled trial reading out in Q1 2028, win both co-primary endpoints, and can X4 fund the launch without heavy dilution?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-20",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "4WARD (Phase 3 primary chronic neutropenia) enrollment completes at 126 patients; company guides to completion by year-end 2026 (earlier guide was Q3 2026)",
+   "assetId": "mavorixafor-chronic-neutropenia",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Company announces full enrollment of 126 by 2026-12-31, keeping topline on the Q1 2028 guide; a slip into 2027 would push topline out.",
+   "sourceUrl": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-reports-third-quarter-2026-financial-results-and-6d081y11qftt.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "4STEPS Phase 2b (G-CSF dose reduction, about 25 patients at about 25 US and UK sites) enrolls first patient",
+   "assetId": "mavorixafor-chronic-neutropenia",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "First patient dosed in Q1 2027 on schedule.",
+   "sourceUrl": "https://www.stocktitan.net/sec-filings/XFOR/8-k-x4-pharmaceuticals-inc-reports-material-event-71b6fc4a1af9.html"
+  },
+  {
+   "date": "2027-03-17",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mar 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results: Xolremdi US sales, cash and runway update (date inferred from the 10-K filing date of 2026-03-18)",
+   "assetId": "mavorixafor-whim-syndrome",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Xolremdi net sales above $3M in the quarter (Q3 2026: $2.77M), 4WARD enrollment confirmed complete, runway guidance held at Q1 2029 or later.",
+   "sourceUrl": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-reports-third-quarter-2026-financial-results-and-6d081y11qftt.html"
+  },
+  {
+   "date": "2027-05-06",
+   "windowEnd": "2027-05-15",
+   "dateLabel": "May 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: Xolremdi sales, Norgine EU launch revenue, cash",
+   "assetId": "mavorixafor-whim-syndrome",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Xolremdi net sales growing 30% or more year on year with quarterly net cash burn near or below $20M.",
+   "sourceUrl": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-reports-second-quarter-2026-financial-results-and-1ia0cs41eysa.html"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-15",
+   "dateLabel": "Aug 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: Xolremdi sales trend and any Norgine EU launch revenue or milestones (Q2 2026 results came 2026-08-06)",
+   "assetId": "mavorixafor-whim-syndrome",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Xolremdi net sales growing about 30% or more year on year (Q3 2026 grew 77%) with no opex step-up.",
+   "sourceUrl": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-reports-second-quarter-2026-financial-results-and-1ia0cs41eysa.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-10-01",
+   "dateLabel": "1 Oct 2027",
+   "certainty": "fixed",
+   "event": "K2 loan minimum-liquidity covenant begins: unrestricted cash of at least 75% of outstanding obligations (reducible to 40% if conditions are met) applies if market cap is below $800M",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Cash stays well above 75% of K2 obligations (about $60M on $80M), which it should on the Q1 2029 runway.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/xfor-20260930.htm"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-15",
+   "dateLabel": "Nov 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: last quarterly update before the 4WARD readout; cash and runway",
+   "assetId": "mavorixafor-whim-syndrome",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Cash near $105M with runway guidance still into Q1 2029 and 4WARD topline guide unchanged.",
+   "sourceUrl": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-reports-third-quarter-2026-financial-results-and-6d081y11qftt.html"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Dec 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "4WARD primary completion (last patient finishes 52 weeks; ClinicalTrials.gov estimate December 2027), followed by database lock",
+   "assetId": "mavorixafor-chronic-neutropenia",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "No change to the ClinicalTrials.gov primary completion date, which keeps the Q1 2028 topline guide intact.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06056297"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028",
+   "certainty": "guided",
+   "event": "4WARD Phase 3 topline results in primary chronic neutropenia (co-primary: ANC response above 500 cells/uL and annualized infection rate; N=126, 52 weeks, 1:1 vs placebo). The Type C release of 2026-09-08 said H1 2028; the Q3 release and Investor Day say Q1 2028.",
+   "assetId": "mavorixafor-chronic-neutropenia",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Both co-primary endpoints met with p<0.05, with an infection-rate reduction near the 60% seen in WHIM and no new safety signal; a miss on either endpoint would remove most of the pipeline value.",
+   "sourceUrl": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-reports-third-quarter-2026-financial-results-and-6d081y11qftt.html"
+  },
+  {
+   "date": "2028-03-01",
+   "windowEnd": "2028-04-30",
+   "dateLabel": "Q1-Q2 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Equity financing and/or $70M K2 second-tranche draw after the 4WARD readout to fund the chronic neutropenia launch (estimate; no company guidance)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A raise of $100M or more priced at or above the post-data stock price with limited discount; after a miss, no raise on good terms.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/xfor-20260930.htm"
+  },
+  {
+   "date": "2028-03-16",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Mar 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results: cash, runway and Xolremdi sales, likely close to the 4WARD topline",
+   "assetId": "mavorixafor-whim-syndrome",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Cash near $85M with runway guidance held into Q1 2029.",
+   "sourceUrl": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-reports-third-quarter-2026-financial-results-and-6d081y11qftt.html"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Q1 to H1 2028",
+   "certainty": "guided",
+   "event": "4STEPS Phase 2b topline (G-CSF cessation and dose reduction at 6 months); the Q3 release says Q1 2028, the Investor Day 8-K says H1 2028",
+   "assetId": "mavorixafor-chronic-neutropenia",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "A clear share of patients stop G-CSF or cut the dose by 75% or more with stable ANC, supporting a label that covers G-CSF-treated patients (37% of 4WARD enrollees take G-CSF).",
+   "sourceUrl": "https://www.stocktitan.net/sec-filings/XFOR/8-k-x4-pharmaceuticals-inc-reports-material-event-71b6fc4a1af9.html"
+  },
+  {
+   "date": "2028-05-05",
+   "windowEnd": "2028-05-15",
+   "dateLabel": "May 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2028 results: first financial update after the 4WARD topline; financing and sNDA timing",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "After a 4WARD win, sNDA timing confirmed for Q2 2028 and funding plan stated.",
+   "sourceUrl": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-reports-third-quarter-2026-financial-results-and-6d081y11qftt.html"
+  },
+  {
+   "date": "2028-05-23",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Q2 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "sNDA submission for mavorixafor in chronic neutropenia (management guides potential approval late 2028 or early 2029 and has not dated the filing; inferred from that guide and a six-month priority-review clock)",
+   "assetId": "mavorixafor-chronic-neutropenia",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "sNDA submitted within about three months of topline with priority review requested under Fast Track, supporting an approval decision by early 2029.",
+   "sourceUrl": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-highlights-clinical-progress-and-market-9nrgks8683ib.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "mavorixafor-chronic-neutropenia",
+   "drug": "mavorixafor",
+   "brand": "Xolremdi (WHIM brand; no CN brand yet)",
+   "codes": "X4P-001, AMD070",
+   "indication": "Primary chronic neutropenia (congenital, acquired primary autoimmune and idiopathic) with recurrent or serious infections, age 12+",
+   "modality": "small molecule",
+   "target": "CXCR4",
+   "mechanism": "Oral once-daily CXCR4 antagonist that releases mature neutrophils from bone marrow into blood, raising the absolute neutrophil count.",
+   "stage": "Phase 3",
+   "stageDetail": "4WARD (NCT06056297) is recruiting; target cut from 176 to 126 patients after the FDA Type C meeting (announced 2026-09-08), enrollment completion guided for Q4 2026, topline Q1 2028 (the Type C release said H1 2028; ClinicalTrials.gov primary completion December 2027), potential approval late 2028 or early 2029.",
+   "designations": "Fast Track (chronic neutropenia). US and EU orphan designations are held for mavorixafor in WHIM; orphan status for chronic neutropenia is not confirmed.",
+   "rights": "X4 owns US rights. Norgine holds an exclusive license for Europe, Australia and New Zealand covering all indications including WHIM and chronic neutropenia (EUR 28.5M upfront received; up to EUR 221M further milestones after the EUR 5.0M received in Q2 2026; escalating double-digit royalties up to the mid-twenties). Abbisko holds mainland China, Taiwan, Hong Kong and Macau (financial terms not found). Genzyme (Sanofi) is owed US royalties of 6% on annual net sales up to $150M, 10% from $150M to $300M and 12% above $300M, 15% of Norgine upfront and certain milestone payments, and $0.5M, $1.5M and $3.0M at $50M, $150M and $300M cumulative net sales.",
+   "econType": "mixed",
+   "netMarginPct": 45,
+   "econNote": "US sales $550M: 60% operating margin for a wholly owned specialty drug less an effective Genzyme royalty of about 9.8% (6% x 150 + 10% x 150 + 12% x 250 = $54M on $550M) = about 50%, or $275M. Ex-US sales $100M via Norgine: X4 earns about 20% royalty less 15% of that paid to Genzyme (3 points) = about 17%, or $17M. Total $292M / $650M = 45%. Abbisko territory excluded (terms unknown).",
+   "peakSalesUSDm": 650,
+   "peakSalesBasis": "US $550M: company estimate of about 15,000 symptomatic US patients age 12+ (ANC below 1,000, 2+ infections; Komodo claims, 2025), 20% peak penetration (3,000 patients) at an assumed $150K net per year = $450M, plus about $100M weighted for label expansion toward the 30,000-patient pool. Ex-US end-market sales $100M in Norgine territories. Net price and penetration are analyst assumptions; the company discloses no pricing or peak sales. The draft cited a first-pass consensus 2032 revenue of $689M that I could not re-verify (stockanalysis gates 2027+ estimates): unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.2,
+   "yearsToPeak": 6,
+   "loeYear": 2038,
+   "loeBasis": "Company states US patent protection through 2038 (Investor Day 8-K 2026.10.29). The 10-K says the co-owned portfolio expires in 2036 before term adjustments, so 2038 depends on extension. NCE exclusivity (to about April 2029) would not cover a new indication alone.",
+   "remainingDevCostUSDm": 105,
+   "milestonesUSDm": 75,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 55,
+   "posRationale": "Base 55% (Phase 3 to approval; hematology runs above average). Plus: the ANC effect and 60% infection-rate reduction were shown in the WHIM Phase 3, the Phase 2 chronic neutropenia study normalized ANC, and FDA agreed 126 patients keeps adequate overall power. Minus: chronic neutropenia evidence is open-label and single-arm (n=23 Phase 2), both co-primaries must hit in a mixed population, and the company warns FDA may not accept the power for key secondary endpoints. Net 50% for a positive readout, 45% for approval (about 90% approval after a clean win).",
+   "keyTrial": "4WARD (NCT06056297), Phase 3, N=126 (cut from 176), 1:1 randomized, double-blind, placebo-controlled, 52 weeks, once-daily mavorixafor with or without G-CSF; ages 12+, ANC below 1,000 cells/uL and 2+ infections in prior year. Powered 93% for ANC response and 89% for annualized infection rate (ITT).",
+   "efficacy": "No controlled chronic neutropenia data yet. Phase 1b (n=25): single 400 mg dose raised ANC in all patients, mean peak increase above 3,000 cells/uL; all 14 neutropenic patients normalized. Phase 2 (n=23, six months, open-label; 10 monotherapy, 13 with G-CSF): mean ANC normal by Month 3 on monotherapy; G-CSF reduced in 9 of 12 eligible patients (mean reduction 70% at Month 6), 3 stopped G-CSF. In WHIM Phase 3 (n=31): time above ANC 500 15.0 vs 2.8 hours (P<.001); annualized infection rate 1.7 vs 4.2 (60% lower, nominal P=.007). Blinded 4WARD baseline: median ANC 483, 68% with 3+ infections, 37% on G-CSF.",
+   "safety": "Phase 1b and Phase 2: low-grade treatment-related events (mostly mild to moderate nausea and diarrhea), no drug-related serious adverse events. WHIM label warnings: embryo-fetal toxicity and QTc prolongation, no boxed warning; common events thrombocytopenia (21% vs 0%), pityriasis, rash, rhinitis (14% each), epistaxis, vomiting, dizziness (14% vs 6%). No treatment discontinuations for adverse events in the WHIM Phase 3. No clinical hold found.",
+   "evidenceGaps": "No placebo-controlled infection-rate data in chronic neutropenia; Phase 2 reported no infection endpoint; effect in autoimmune and idiopathic subtypes versus congenital unknown; G-CSF-treated patients are 37% of enrollees; no pricing or payer data; FDA feedback on the size cut is non-binding and the company says FDA may not accept the power for key secondary endpoints.",
+   "nextCatalyst": "4WARD enrollment completion by year-end 2026 (2026-12-31); topline Q1 2028.",
+   "competition": "Standard care is injectable G-CSF (filgrastim and biosimilars) plus antibiotics; no oral therapy is approved for primary chronic neutropenia and the company's filings name no late-stage rival (competitor list not independently verified). Mavorixafor would be the first oral option and could be used alone or to cut G-CSF dose, but G-CSF is cheap, familiar and effective for severe neutropenia.",
+   "categoryName": "Primary chronic neutropenia",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Filgrastim (Neupogen, Amgen) and biosimilars, pegfilgrastim (Neulasta, Amgen; chronic neutropenia use unverified)",
+   "risks": [
+    "4WARD misses either co-primary endpoint",
+    "Heterogeneous population dilutes the infection-rate effect",
+    "Low diagnosis rate and G-CSF inertia cap penetration and net price",
+    "Financing before launch is dilutive at today's price"
+   ],
+   "sources": [
+    {
+     "name": "X4 Q3 2026 results press release (4WARD timing, runway, 4STEPS)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-reports-third-quarter-2026-financial-results-and-6d081y11qftt.html"
+    },
+    {
+     "name": "X4 Investor Day 8-K (market sizing, 4WARD power, baseline, 4STEPS)",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/sec-filings/XFOR/8-k-x4-pharmaceuticals-inc-reports-material-event-71b6fc4a1af9.html"
+    },
+    {
+     "name": "X4 Investor Day press release (market sizing, timing)",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-highlights-clinical-progress-and-market-9nrgks8683ib.html"
+    },
+    {
+     "name": "X4 FDA Type C meeting press release",
+     "date": "2026.09.08",
+     "url": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-announces-positive-outcome-from-fda-type-c-so2hfm506282.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06056297 (4WARD)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06056297"
+    },
+    {
+     "name": "X4 FY2025 10-K (Phase 1b/2 results, Norgine, Genzyme royalties, designations)",
+     "date": "2026.03.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000018/xfor-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "mavorixafor-whim-syndrome",
+   "drug": "mavorixafor",
+   "brand": "Xolremdi",
+   "codes": "X4P-001, AMD070",
+   "indication": "WHIM syndrome (warts, hypogammaglobulinemia, infections, myelokathexis), age 12+",
+   "modality": "small molecule",
+   "target": "CXCR4",
+   "mechanism": "Oral CXCR4 antagonist that blocks the overactive CXCR4 signalling in WHIM and frees neutrophils and lymphocytes from bone marrow.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved April 2024 (NDA218709; US marketing start 2024-05-21); European Commission approval 2026-04-29, with the EU authorization transferred to Norgine in July 2026. US net sales were $2.77M in Q3 2026 ($7.6M for nine months).",
+   "designations": "US Orphan, Breakthrough Therapy, Fast Track and Rare Pediatric Disease designations for WHIM, and EU orphan designation (10-K).",
+   "rights": "X4 owns US rights and sells in the US. Norgine holds Europe, Australia and New Zealand; unnamed commercial partners cover MENA per the Investor Day 8-K; Abbisko holds mainland China, Taiwan, Hong Kong and Macau (terms not found). Genzyme (Sanofi) receives tiered US royalties of 6% to 12%.",
+   "econType": "mixed",
+   "netMarginPct": 43,
+   "econNote": "US sales $35M at 60% less Genzyme royalty of 6% = 54% = $18.9M. Ex-US sales $15M via Norgine at about 17% net royalty = $2.6M. Total $21.5M / $50M = 43%. Abbisko excluded.",
+   "peakSalesUSDm": 50,
+   "peakSalesBasis": "Run-rate is $11.1M (Q3 2026 net product revenue $2.77M x 4), up 77% year on year; I assume about 4.5x growth over five years including Norgine territories. WHIM patient counts and price were not found in the pages read, so this is an analyst judgment: unverified.",
+   "currentAnnualSalesUSDm": 11.1,
+   "launchYear": 2024.4,
+   "yearsToPeak": 5,
+   "loeYear": 2038,
+   "loeBasis": "Company states US patent protection through 2038. Orphan exclusivity for WHIM would run to about April 2031 and NCE exclusivity to about April 2029 (derived from the April 2024 approval; not stated in the pages read).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US (2024) and EU (2026); commercial risk sits in the peak sales and margin inputs. Norgine regulatory milestones are fully constrained in revenue recognition, so none are counted here; the remaining Norgine milestones are assigned to the chronic neutropenia line.",
+   "keyTrial": "4WHIM (NCT03995108), Phase 3, N=31 (14 mavorixafor, 17 placebo), randomized, double-blind, placebo-controlled, 52 weeks; Blood 2024;144(1):35-45.",
+   "efficacy": "Time above ANC 500 cells/uL: 15.0 vs 2.8 hours (P<.001). Time above ALC 1,000: 15.8 vs 4.6 hours (P<.001). Annualized infection rate 1.7 vs 4.2, 60% lower (nominal P=.007). Total infection score 40% lower.",
+   "safety": "No discontinuations due to adverse events and no treatment-related serious adverse events in the Phase 3. Label warnings: embryo-fetal toxicity and QTc prolongation; no boxed warning. Common events: thrombocytopenia 21% vs 0%, pityriasis, rash, rhinitis (14% each), epistaxis, vomiting, dizziness.",
+   "evidenceGaps": "Small trial (n=31); US and EU patient counts on therapy not disclosed; long-term real-world data limited; the 10-K calls the FDA approval accelerated while the DailyMed label page does not state it (unresolved); MENA and other approvals pending.",
+   "nextCatalyst": "Q4 and FY2026 results with Xolremdi sales, about March 2027 (estimated).",
+   "competition": "WHIM is ultra-rare and Xolremdi is the only approved WHIM therapy; physicians otherwise use G-CSF, immunoglobulin and off-label plerixafor (a Sanofi injectable CXCR4 antagonist; use not verified in the pages read). The limit is diagnosis and patient count, not competition.",
+   "categoryName": "WHIM syndrome",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Plerixafor (Mozobil, Sanofi; off-label), filgrastim (Neupogen, Amgen; off-label), intravenous immunoglobulin",
+   "risks": [
+    "Very small patient pool limits peak sales",
+    "Diagnosis rate improves slowly",
+    "Growth slows from the 77% year-on-year rate as the diagnosed backlog is used up"
+   ],
+   "sources": [
+    {
+     "name": "X4 Q3 2026 results press release (sales, EU status)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-reports-third-quarter-2026-financial-results-and-6d081y11qftt.html"
+    },
+    {
+     "name": "X4 Q2 2026 results press release (EU approval, Norgine milestones)",
+     "date": "2026.08.06",
+     "url": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-reports-second-quarter-2026-financial-results-and-1ia0cs41eysa.html"
+    },
+    {
+     "name": "DailyMed Xolremdi label",
+     "date": "2024.11.18",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f3a5ee3-ca73-4876-85a0-ed1e108a2237"
+    },
+    {
+     "name": "PubMed abstracts incl. Badolato et al., Blood 2024 (4WHIM Phase 3)",
+     "date": "2024.07.04",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38643510,40223492,40212179"
+    },
+    {
+     "name": "X4 Q3 2026 10-Q (Norgine, Genzyme, K2 terms)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/xfor-20260930.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "X4 Pharmaceuticals Q3 2026 Form 10-Q (cover shares, balance sheet, options, pre-funded warrants, K2)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/xfor-20260930.htm"
+  },
+  {
+   "name": "X4 Q3 2026 results press release",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-reports-third-quarter-2026-financial-results-and-6d081y11qftt.html"
+  },
+  {
+   "name": "Investor Day presentation, Exhibit 99.1 to 8-K (corporate deck)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000084/ex991_x4presentation.htm"
+  },
+  {
+   "name": "X4 K2 HealthVentures facility press release",
+   "date": "2026.10.08",
+   "url": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-secures-up-to-150-million-senior-debt-facility-stu49mjlb1uz.html"
+  },
+  {
+   "name": "X4 FDA Type C meeting press release",
+   "date": "2026.09.08",
+   "url": "https://www.stocktitan.net/news/XFOR/x4-pharmaceuticals-announces-positive-outcome-from-fda-type-c-so2hfm506282.html"
+  },
+  {
+   "name": "X4 FY2025 Form 10-K",
+   "date": "2026.03.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000018/xfor-20251231.htm"
+  },
+  {
+   "name": "stockanalysis.com statistics page (market data, TTM)",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/xfor/statistics/"
+  },
+  {
+   "name": "stockanalysis.com forecast page (analyst targets)",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/xfor/forecast/"
+  },
+  {
+   "name": "Finviz XFOR quote page (analyst count, insider transactions, short interest)",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=XFOR"
+  },
+  {
+   "name": "ClinicalTrials.gov 4STEPS NCT07902830",
+   "date": "2026.10.29",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07902830"
+  }
+ ],
+ "researchNotes": "MODEL CHECK: the draft inputs gave $2.86 per diluted share (equity value $375M on 131.3M shares) versus $3.14. The draft's own text claimed about $3.7; that text overstated the chronic neutropenia value (it showed $270M against $160M in the model read-out), so I replaced it. My corrections move the value up and are small: remaining chronic neutropenia spend cut from $170M to $105M (about $45M more risk-weighted value, because the draft had loaded about $65M of corporate G&A that the definition excludes), launch 2029.1 to 2029.2 (about -$3M), WHIM margin 45% to 43% (about -$5M). My rough re-estimate is equity value of about $410M, or about $3.1 per diluted share, in line with $3.14; I did not re-run the model, so treat it as approximate (plus or minus 10%). Excluded corporate G&A (about $33M a year, $24.5M for nine months 2026) before the 2029 launch is worth roughly $0.5 per share if included. At a 12% discount rate (clinical-stage) rather than 10.5% the value would be about 10% lower; I kept commercial_stage because Xolremdi has $7.6M of nine-month US sales. The $11.60 analyst target is not supported by these inputs: it needs roughly a 4WARD win, about $650M peak sales with little dilution. The market-implied 4WARD success odds are close to my 45% approval estimate. UNVERIFIED: (1) the draft's first-pass consensus revenue of $40.7M/$316.5M/$689.3M for 2028/2030/2032 (stockanalysis gates 2027+; only 2026 $16.0M and 2027 $11.56M are visible). (2) Abbisko financial terms. (3) WHIM patient counts, Xolremdi price, chronic neutropenia net price: not disclosed; peak sales rest on my assumptions. (4) How much of the Norgine milestone pool (up to EUR 221M) is chronic neutropenia versus WHIM and sales-based; I assigned $75M to chronic neutropenia. (5) Orphan and NCE exclusivity dates are derived. (6) Pro forma cash: K2 $80.0M funded less Hercules $75.0M principal plus undisclosed fees and K2 costs leaves roughly zero, so cash stays at $187.7M. (7) The option treasury count (3.0M) is an estimate; up to 1.2M pre-funded warrants may have been exercised since 2026-09-30. (8) About 2.5M other warrants and their strikes. (9) Competitor set in chronic neutropenia; filings name none. (10) The 10-K calls Xolremdi approval accelerated; the DailyMed label does not. CONFLICTS: 4WARD topline: 10-K says H2 2027, Type C release (2026-09-08) says H1 2028, Q3 release and Investor Day say Q1 2028; I used Q1 2028 (latest company documents); ClinicalTrials.gov primary completion December 2027. 4STEPS topline: Q3 release says Q1 2028, Investor Day 8-K says H1 2028, so I show a Q1 to H1 window; ClinicalTrials.gov NCT07902830 lists 40 patients, start December 2026 and primary completion 2029-01-30, versus about 25 patients in company materials (I used the company figure; the registry horizon likely reflects a 56-week safety period). Float: stockanalysis 50.7M, Finviz 77.3M, Investor Day page 94.3M. Basic shares: Finviz and stockanalysis 100.9M is the 2026-09-30 count; the 10-Q cover (102.11M at 2026-11-02) is used. Analyst count: stockanalysis 5, Finviz 12. Debt: stockanalysis $77.2M is the old Hercules balance; K2 $80.0M used. LEFT OUT: oncology, HIV, renal cancer and melanoma studies (terminated or completed, no value); hepatic impairment and drug interaction studies (clinical pharmacology). Genzyme royalty tiers are assumed annual and apply to all US sales of both lines. Hercules warrants remain outstanding (strike unknown, treated as out of the money).",
+ "valueCase": {
+  "whyCheap": "The market cap of $321M is 1.7x gross cash and about 3x net cash ($107.7M), because the value rests on a single binary readout (4WARD, Q1 2028) whose timeline has slipped and whose sample size was cut from 176 to 126 patients; the stock closed down 13.2% on the Type C news day (2026-09-08; the company gave no cause). Xolremdi sales are $2.8M a quarter against about $20M of quarterly cash burn, share count rose from 90.9M to 102.1M in 2026 with 25.7M pre-funded warrants outstanding, and short interest is about 10% of float (Finviz). The 10-K also warned that future assessments could again raise substantial doubt about going concern; the Q3 10-Q says cash funds at least 12 months.",
+  "marketFears": [
+   "4WARD fails one of two co-primary endpoints after only open-label Phase 2 data in chronic neutropenia, with the smaller trial less able to show significance",
+   "A large equity raise after the readout dilutes holders, and a failure strands $80M of K2 debt against a thin WHIM business",
+   "Chronic neutropenia uptake and net price stay low against cheap, entrenched G-CSF",
+   "The pre-funded warrant, option and K2 conversion overhang caps the price until the readout"
+  ],
+  "closesGap": [
+   {
+    "event": "4WARD enrollment completion (guided by year-end 2026)",
+    "date": "2026-12-20"
+   },
+   {
+    "event": "Q4/FY2026 results: Xolremdi sales and runway update",
+    "date": "2027-03-17"
+   },
+   {
+    "event": "4WARD Phase 3 topline (Q1 2028)",
+    "date": "2028-02-15"
+   },
+   {
+    "event": "Post-readout equity raise or K2 second tranche",
+    "date": "2028-03-01"
+   },
+   {
+    "event": "4STEPS Phase 2b topline (Q1 to H1 2028)",
+    "date": "2028-03-31"
+   },
+   {
+    "event": "sNDA submission for chronic neutropenia",
+    "date": "2028-05-23"
+   }
+  ],
+  "trapRisks": [
+   "4WARD succeeds but the label is narrower than the 15,000-patient base case or net price is below $150K, cutting peak sales",
+   "Post-readout raise at a low price: $150M at $3.50 is about 43M new shares, 33% of the diluted count",
+   "Genzyme royalties (6% to 12%) and Norgine royalty splits leave less margin than modelled",
+   "Cash is spent on pre-launch build and corporate overhead (about $33M a year of G&A, not in the model) before the readout, shortening the Q1 2029 runway",
+   "From 2027-10-01 the K2 covenant requires cash of at least 75% of obligations while market cap is below $800M, which limits flexibility after a miss"
+  ],
+  "financing": "Cash of $187.7M against a net burn of about $20.3M a quarter (Q3 2026) is about 9 quarters, matching the Q1 2029 guide; about $65M to $85M would remain at the Q1 2028 readout. A raise of $100M to $150M is likely after the data, which is 20M to 30M new shares at $5 after a win or 32M to 48M at $3.14 if the data are mixed. The $70M K2 second tranche needs lender approval; the $75M at-the-market program is unused as of 2026-11-04.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is about $3.2 per diluted share (131.3M shares), about 3% above the $3.14 price, so there is no margin of safety; the first pass's +177% disappeared once pre-funded warrants, Genzyme royalties and a 45% approval probability were applied. The stock is a binary 2028 readout with likely post-data dilution, and the $11.60 analyst target needs a clean 4WARD win."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "mavorixafor",
+  "reason": "The approved WHIM indication is ultra-rare (peak sales about $50M, $11.1M now), so the value rests on primary chronic neutropenia, where evidence is only open-label single-arm Phase 2 (n=23) and the 126-patient Phase 3 4WARD must win two co-primary endpoints, with a 45% approval probability and a slipped timeline reading out Q1 2028. Exclusivity is stated by the company as US patent protection to 2038 (the 10-K shows 2036 before term adjustments) and it would be the first oral therapy against injectable G-CSF, but the company keeps only about 45% of sales after the Genzyme royalty and the Norgine arrangement.",
+  "exclusivityThrough": "2038",
+  "threats": [
+   "4WARD fails one or both co-primary endpoints in a mixed congenital, autoimmune and idiopathic population, or FDA does not accept the cut to 126 patients as adequately powered for secondary endpoints",
+   "Funding: about $20M quarterly burn against $2.8M quarterly sales and $80M debt forces dilution (share count already 90.9M to 102.1M plus 25.7M pre-funded warrants) before any chronic neutropenia launch",
+   "Royalty and partner leakage (Genzyme royalty up to 12% and Norgine ex-US) caps retained economics, entrenched cheap G-CSF and biosimilars limit uptake in neutropenia, and the 2038 patent date depends on term extension from a 2036 base"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 35,
+  "annualBasis": "The record puts general and administrative expense at about $33M a year ($24.5M for nine months 2026, the research notes), inside $91.6M a year of operating expenses. The record does not split research from selling, so I took opex less G&A ($32.7M), less the model's 4WARD charge ($45.7M a year) and the cost inside the 43% WHIM margin ($6.3M), which leaves about $7M unassigned; I added roughly half of it ($2M to $3M) as non-drug research and pre-launch commercial cost the record flags but does not size, giving about $35M.",
+  "untilYear": 2031.2,
+  "untilBasis": "Modelled chronic neutropenia launch 2029.2 plus two years: the model's own stepped margins (40%, 60%, 80% of 45%, on a 6-year ramp to $650M) only roughly cover G&A by then, WHIM sales of $11M and the unsigned or constrained Norgine milestones do not cover it sooner, and the record gives no reason to go later.",
+  "raiseUSDm": 100,
+  "raiseBasis": "Net burn of $20.3M a quarter from 2026-09-30 to the 2029.2 launch is about $199M (against $188M cash, matching the Q1 2029 guide); 2029.2 to 2031.2 needs about $45M net (G&A of about $72M and interest of about $14M less early launch margin of about $41M); $83M of K2 debt (with PIK) falls due 2030-10-01; plus about $10M of unsized 2028 pre-launch build: about $337M less $188M cash less about $50M of Norgine milestones (the record's $75M is an unverified assumption, so I haircut it) is about $100M. That sits at the low end of the record's likely $100M to $150M post-data raise (about 32M shares at $3.14), and the K2 covenant (cash of at least 75% of obligations from 2027-10-01) forces the raise before the money runs out.",
+  "_checkNote": "G&A of $33M and the 2031.2 self-funding year check out against the record, so I only added a small slice (to $35M) of the roughly $7M of opex left unassigned. The raise of $150M was too high because it assumed about $60M a year of net burn after launch, which the model's own sales ramp does not support, and it counted the unverified $75M milestone in full. I recomputed it at about $100M."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "mavorixafor-chronic-neutropenia",
+  "drug": "mavorixafor",
+  "indication": "Primary chronic neutropenia (congenital, acquired primary autoimmune and idiopathic) with recurrent or serious infections, age 12+",
+  "evidence": "There is no controlled chronic neutropenia data yet: the only chronic neutropenia data are open-label and uncontrolled (Phase 1b n=25; Phase 2 n=23, six months, mean ANC normal by Month 3 on monotherapy; G-CSF reduced in 9 of 12 eligible patients, mean reduction 70% at Month 6, and 3 stopped it). The randomized trial, 4WARD (Phase 3, N=126 after a cut from 176, 1:1 double-blind vs placebo, 52 weeks, co-primaries ANC response above 500 and annualized infection rate), is still recruiting.",
+  "vsStandard": "Not comparable yet: injectable G-CSF (filgrastim and biosimilars) is cheap, familiar and effective, and mavorixafor would be the first oral option, either alone or to cut G-CSF dose; the only placebo-controlled data are in WHIM, a different genetic disease (n=31, infections 1.7 vs 4.2 a year, 60% lower, nominal P=.007; time above ANC 500 of 15.0 vs 2.8 hours).",
+  "mechanism": "CXCR4 blockade is validated only by the drug's own WHIM approval (Xolremdi, April 2024, a genetic gain-of-function disease), and the ANC effect is human-confirmed; no approved drug or human genetics has validated CXCR4 in primary chronic neutropenia, where congenital, autoimmune and idiopathic subtypes are mixed, and G-CSF validates raising neutrophils, not CXCR4.",
+  "path": "Fast Track for chronic neutropenia; FDA feedback announced 2026-09-08 (Type C) agreed 126 patients keeps adequate overall power and that the safety database suits a potential sNDA, but it is non-binding and the company warns FDA may not accept the power for key secondary endpoints; orphan status in chronic neutropenia is not confirmed and no filing exists (sNDA estimated Q2 2028).",
+  "risk": "4WARD misses either of its two co-primary endpoints in a mixed population, after the cut from 176 to 126 patients, with no placebo-controlled chronic neutropenia infection data behind it (model approval chance 45%).",
+  "provesIt": {
+   "event": "4WARD Phase 3 topline in primary chronic neutropenia (guided Q1 2028; the Type C release said H1 2028); enrollment completion by year-end 2026 comes first but would not change the grade",
+   "date": "2028-02-15"
+  },
+  "_checkNote": "The grade holds: Early signal is the highest the record supports, since the only chronic neutropenia data are open-label (n=23 and n=25), 4WARD is still recruiting, and CXCR4 is validated only in WHIM, not in this disease. I corrected wording only: the Phase 2 G-CSF figure now matches the record (9 of 12 reduced, mean 70% at Month 6, 3 stopped), the Type C item is dated as feedback announced 2026-09-08 rather than a meeting on that date, and the WHIM data are labelled as a different disease."
+ }
+}

@@ -1,0 +1,333 @@
+{
+ "id": "myasthenia-gravis",
+ "drugToBeat": {
+  "drug": "efgartigimod alfa (Vyvgart, Vyvgart Hytrulo)",
+  "company": "argenx",
+  "why": "It has the largest share (net sales $4,534m in 9M 2026, MG and CIDP combined), the broadest label (all adult gMG since May 2026), the only positive targeted-drug Phase 3 in ocular MG, and the best ranking among FcRn and complement drugs on numbers needed to treat and cost per responder in one 2026 network meta-analysis (two other 2026 analyses did not rank it first)."
+ },
+ "incumbentFlaw": "The pivotal gain is modest and defined by a low bar: in ADAPT (AChR+, cycle 1) 68% vs 30% were MG-ADL responders, where a responder needs only a 2-point improvement sustained 4 weeks, and a placebo-adjusted MG-ADL difference at 24 to 26 weeks was not found in the sources read (the label gives it only in a figure). Dosing is in repeated 4-week weekly cycles, SC injection-site reactions were 38%, and urinary tract infection was 10% vs 5%, so a drug with a deeper or continuous response, or a bigger like-for-like MG-ADL gain, has room to differentiate.",
+ "scores": [
+  {
+   "drug": "efgartigimod alfa",
+   "company": "argenx",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "ADAPT cycle 1 AChR+ responders 68% vs 30%; top-ranked on numbers needed to treat in one 2026 network meta-analysis; no boxed warning; weekly SC in 4-week cycles with self-injection."
+  },
+  {
+   "drug": "telitacicept",
+   "company": "Vor Biopharma",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "One China-only Phase 3 (n=114, no results posted, no journal publication found, company-reported) MG-ADL -5.74 vs -0.91 at week 24 (difference 4.83), with a placebo response far below other trials (-1.4 to -3.3); small safety database; weekly continuous SC; no Western controlled data until UPSTREAM MG."
+  },
+  {
+   "drug": "imeroprubart (IMVT-1402)",
+   "company": "Immunovant",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 1,
+   "note": "No MG data; same-target batoclimab gained 2.0 MG-ADL points over placebo at week 12 on the high dose (company record, not re-checked); weekly SC; efficacy and safety scores are placeholders, not evidence."
+  },
+  {
+   "drug": "rozanolixizumab",
+   "company": "UCB",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "MG-ADL difference -2.6 at day 43 (not 6 months); headache 44% vs 19%; weekly SC infusion for 6 weeks; covers MuSK."
+  },
+  {
+   "drug": "cemdisiran",
+   "company": "Regeneron",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "NIMBLE MG-ADL difference -2.3 at week 24, the largest among approved drugs at 22 to 26 weeks; every 3 months but clinic-given; meningococcal boxed warning."
+  },
+  {
+   "drug": "inebilizumab",
+   "company": "Amgen",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "MINT MG-ADL difference -1.9 at week 26; twice-yearly IV; IgG below normal in 29% vs 8%; warnings for hypogammaglobulinemia and PML."
+  },
+  {
+   "drug": "nipocalimab",
+   "company": "Johnson & Johnson",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 4,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "Vivacity-MG3 MG-ADL difference -1.5 (weeks 22 and 24), the smallest in the cross-trial set; IV every 2 weeks; peripheral edema 12% vs 2%."
+  },
+  {
+   "drug": "ravulizumab",
+   "company": "AstraZeneca",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "CHAMPION-MG MG-ADL difference -1.6 at week 26; IV every 8 weeks; meningococcal boxed warning and serious infections at least 9% vs 4%."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "EPIC, NCT07217587",
+   "comparison": "Nipocalimab vs efgartigimod IV, adults with gMG; arm 2 patients may switch to nipocalimab between weeks 4 and 12",
+   "status": "Recruiting; Phase 3b, randomized, open-label; sponsor Johnson & Johnson (Janssen); n=115 planned; started 5 Jan 2026",
+   "readout": "Primary completion 28 Sep 2027 (estimated)",
+   "result": "Not yet reported. Primary endpoint is mean percent change in total IgG over weeks 8, 10 and 12, a biomarker; MG-ADL and QMG at weeks 8 to 12 are secondary endpoints, so the trial is not powered as a clinical efficacy comparison.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07217587"
+  },
+  {
+   "trial": "EFG vs IVIG in TAMG, NCT07231523",
+   "comparison": "Efgartigimod vs IVIG, each with thymectomy, thymoma-associated MG",
+   "status": "Not yet recruiting; Phase 3, randomized, open-label; sponsor Shanghai Zhongshan Hospital; n=64 planned; single listed site in China; record last updated 17 Nov 2025, so the Dec 2025 start estimate has passed and status may be stale",
+   "readout": "Primary completion 1 Jun 2027 (estimated)",
+   "result": "Not yet reported. Primary endpoint is QMG change from baseline to 2 weeks after surgery; a niche perioperative setting, not general gMG.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07231523"
+  },
+  {
+   "trial": "IVIG vs plasma exchange in MG, NCT01179893",
+   "comparison": "IVIG vs plasma exchange, MG exacerbation; older standard therapies, not a test of any tracked or targeted drug",
+   "status": "Completed; Phase 4, randomized; sponsor University Health Network, Toronto; n=87 actual",
+   "readout": "Primary completion Jul 2010",
+   "result": "Results not reviewed (unverified).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT01179893"
+  },
+  {
+   "trial": "Leflunomide vs azathioprine after thymectomy, NCT01727193",
+   "comparison": "Leflunomide vs azathioprine, MG after extended thymectomy; conventional immunosuppressants",
+   "status": "Completed; Phase 3, randomized; sponsor Sun Yat-Sen University First Affiliated Hospital; n=290 actual",
+   "readout": "Primary completion 18 Oct 2021",
+   "result": "Results not reviewed (unverified).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT01727193"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "VOR",
+   "assetId": "telitacicept-generalized-myasthenia-gravis",
+   "drug": "telitacicept",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "One China-only, company-reported, unpublished Phase 3 (NCT05737160, n=114, 240 mg weekly, no results posted) shows MG-ADL -5.74 vs -0.91 at week 24, a 4.83-point gain against 1.5 to 2.3 for approved drugs at weeks 22 to 26, and QMG difference about 6.4 vs 2.0 to 3.5 for FcRn and complement agents. No boxed warning and serious adverse events 7.0% vs 10.5% on placebo, but the gap rests on one small trial with an unusually low placebo response.",
+   "against": "efgartigimod alfa (Vyvgart, Vyvgart Hytrulo)",
+   "proofEvent": "UPSTREAM MG (NCT06456580, n=191, AChR or MuSK positive, vs placebo) topline MG-ADL change at week 24; it is placebo-controlled, so it can confirm the size of effect in Western patients but cannot prove superiority over efgartigimod.",
+   "proofDate": "2027-06-30",
+   "proofDateLabel": "H1 2027 (company guidance; registry primary completion Mar 2027)",
+   "whatWouldDisprove": "A placebo-adjusted MG-ADL gain under about 2.5 points in UPSTREAM MG (in line with approved drugs), or new infection, low IgG or injection-reaction signals. The very low China placebo response (-0.91 vs -1.4 to -3.3 elsewhere) may inflate the gap."
+  },
+  {
+   "ticker": "VOR",
+   "assetId": "telitacicept-ocular-myasthenia-gravis",
+   "drug": "telitacicept",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "No controlled ocular data. Only small retrospective Chinese series (minimal symptom expression in 68.4% of 19 patients at 6 months; 7 of 12 refractory patients, 58.3%, at week 12) and the gMG result.",
+   "against": "efgartigimod alfa (Vyvgart), whose ADAPT OCULUS Phase 3 (n=141) met its primary endpoint (p=0.012) and has a supplemental BLA in review",
+   "proofEvent": "RemeGen China Phase 3 (NCT07249632, n=120, MGII ocular score at week 24, listed primary completion 31 Dec 2026), then first patient dosed in global UPSTREAM oMG (H1 2027); no ocular readout would settle the comparison before efgartigimod is likely labelled.",
+   "proofDate": "2027-12-31",
+   "proofDateLabel": "2027 (inferred; no dated readout guided)",
+   "whatWouldDisprove": "A miss or small effect in the RemeGen ocular trial, or an FDA demand for a long registrational ocular trial that leaves telitacicept years behind efgartigimod."
+  },
+  {
+   "ticker": "IMVT",
+   "assetId": "imvt-1402-myasthenia-gravis",
+   "drug": "imeroprubart (IMVT-1402)",
+   "status": "Too early to tell",
+   "evidenceGrade": "Mechanism only",
+   "edge": "Weekly SC FcRn blocker pitched as free of the albumin and LDL effects seen with batoclimab; no MG efficacy data. Batoclimab read-across at week 12 (-5.6 on 680 mg vs -3.6 placebo, 2.0-point gain) is in line with the approved FcRn class, not ahead of it.",
+   "against": "efgartigimod alfa (Vyvgart Hytrulo), the same-target weekly SC drug already marketed",
+   "proofEvent": "Phase 3 NCT07039916 (n=231, 600 mg or 300 mg weekly vs placebo, MG-ADL change at week 12) topline; the J&J EPIC trial (nipocalimab vs efgartigimod, IgG endpoint, Sep 2027) sets the IgG-lowering benchmark but does not involve imeroprubart.",
+   "proofDate": "2027-12-31",
+   "proofDateLabel": "CY2027 (registry primary completion Dec 2027; slip into Q1 2028 possible)",
+   "whatWouldDisprove": "A week-12 MG-ADL gain under 2 points over placebo, no separation of the 300 mg dose (as in rheumatoid arthritis, where 300 mg missed with p=0.94), or an albumin, LDL or infection signal."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "cemdisiran (Livsayis)",
+   "company": "Regeneron",
+   "why": "Approved 18 Nov 2026 with the largest placebo-adjusted MG-ADL gain among approved drugs at week 24 (2.3 points, 76.6% vs 44.1% responders) and every-3-month dosing, offset by a meningococcal boxed warning and clinic administration."
+  },
+  {
+   "drug": "rozanolixizumab (Rystiggo)",
+   "company": "UCB",
+   "why": "MG-ADL difference of 2.6 at day 43 and QMG difference up to 4.8, plus MuSK coverage; ranked best on MG-ADL in a 2026 antibody network meta-analysis (p-score 0.77, mean difference -2.33), but measured at 6 weeks and with headache in 44%."
+  },
+  {
+   "drug": "inebilizumab (Uplizna)",
+   "company": "Amgen",
+   "why": "Twice-yearly maintenance and MuSK data (MINT MG-ADL difference 1.9), the closest mechanistic comparator to telitacicept, with hypogammaglobulinemia and PML warnings."
+  },
+  {
+   "drug": "Descartes-08",
+   "company": "Cartesian Therapeutics",
+   "why": "Short-course mRNA CAR-T aimed at durable remission; Phase 3 AURORA (n=128, MG-ADL responders at month 4) topline Q1 2027, with only uncontrolled data so far."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Class record: myasthenia-gravis.json (fact-checked 25 Nov 2026)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=myasthenia+gravis",
+   "date": "2026-11-25"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07217587 (EPIC, nipocalimab vs efgartigimod)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07217587",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07231523 (efgartigimod vs IVIG, thymoma-associated MG)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07231523",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06827587 (efgartigimod then telitacicept vs telitacicept)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06827587",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05737160 (telitacicept China Phase 3 gMG, no posted results)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05737160",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06456580 (UPSTREAM MG, telitacicept)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06456580",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov query: randomized active-comparator myasthenia gravis trials",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=myasthenia+gravis&filter.advanced=AREA[DesignAllocation]RANDOMIZED+AND+AREA[ArmGroupType]ACTIVE_COMPARATOR&pageSize=50",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07673627 (ADAPT Forward 2 ISA2, empasiprubart)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07673627",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07039916 (imeroprubart gMG Phase 3)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07039916",
+   "date": "2026-11-13"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07249632 (telitacicept ocular MG, China Phase 3)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07249632",
+   "date": "2026-04-09"
+  },
+  {
+   "name": "PubMed 2026 gMG network meta-analyses (Curr Med Res Opin cost per responder; Neurology Bayesian; Brain Behav monoclonal antibodies), PMIDs 42495790, 42467874, 42304705",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42495790,42467874,42304705",
+   "date": "2026-06-01"
+  },
+  {
+   "name": "PubMed telitacicept in MG search (systematic review PMID 42712352 and retrospective series); no Phase 3 publication found",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmax=10&term=telitacicept+myasthenia+gravis",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ADAPT Phase 3 of efgartigimod in gMG, Lancet Neurology (PMID 34146511)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=34146511",
+   "date": "2021-07-01"
+  },
+  {
+   "name": "VYVGART HYTRULO US prescribing information, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7104d9e5-9910-47f5-9a93-741ac50f43b6",
+   "date": "2026-11-23"
+  },
+  {
+   "name": "Vor Bio press release index",
+   "url": "https://www.stocktitan.net/news/VOR/",
+   "date": "2026-11-12"
+  },
+  {
+   "name": "Immunovant press release index",
+   "url": "https://www.stocktitan.net/news/IMVT/",
+   "date": "2026-11-09"
+  },
+  {
+   "name": "argenx Q3 2026 results",
+   "url": "https://www.stocktitan.net/news/ARGX/argenx-reports-third-quarter-2026-financial-results-and-provides-ywgpdhnqi5ef.html",
+   "date": "2026-10-22"
+  }
+ ],
+ "notes": "No randomized head-to-head trial has reported on a targeted MG drug, so no drug is proven best in class and efgartigimod is the de facto standard by share and breadth of label, not by a head-to-head win. Two ongoing randomized active-comparator trials involve a targeted drug: EPIC (nipocalimab vs efgartigimod, IgG endpoint, Sep 2027) and efgartigimod vs IVIG in thymoma MG (China, n=64, record not updated since Nov 2025). Two completed legacy trials (IVIG vs plasma exchange; leflunomide vs azathioprine) are listed for completeness and their results were not reviewed (unverified); other old IVIG-vs-plasmapheresis and mycophenolate-vs-azathioprine registrations also exist. Excluded as not true two-drug comparisons: NCT06827587 (Wenzhou: efgartigimod then telitacicept vs telitacicept alone tests a sequence or add-on, not efgartigimod vs telitacicept; primary completion Feb 2026 but still not yet recruiting, so dates look stale), NCT04735432 and NCT04951622 (formulations of the same molecule), NCT07673627 (efgartigimod is an open-label safety follow-up arm) and NCT07673744 (ublituximab maintenance after efgartigimod induction, placebo-controlled). Network meta-analyses: none of three 2026 analyses included telitacicept. The Curr Med Res Opin analysis ranked efgartigimod IV highest on numbers needed to treat (MG-ADL 5-point NNT 1.94) and cost per responder, but it is a responder-based, placebo-controlled-trial network; the Neurology analysis found FcRn, complement and CD19 classes comparable (MG-ADL about -1.8 to -1.9 vs placebo each); the Brain Behav analysis ranked rozanolixizumab best on MG-ADL and batoclimab 680 mg best on QMG (mean difference -5.17), which suggests the batoclimab read-across for imeroprubart may look stronger on QMG than on MG-ADL. Telitacicept's lead rests on one unpublished China-only trial (no posted results, no journal article found in PubMed; the only other randomized data are a 29-patient open-label Phase 2 with no placebo) with a very low placebo response (-0.91), so the cross-trial gap is probably overstated and the rating is capped at Possible candidate until UPSTREAM MG reports. An efgartigimod placebo-adjusted MG-ADL difference at 24 to 26 weeks was not found, so the gap to the incumbent is clearest on QMG and against complement drugs. A search snippet mentioned a telitacicept-only pooled meta-analysis (week 24 MG-ADL -4.39, QMG -6.28, low certainty, mostly retrospective Chinese cohorts); not opened and unverified. Efgartigimod sales are MG and CIDP combined. Imeroprubart scores are provisional because it has no MG data, and the batoclimab numbers come from the company record and were not re-checked. UPSTREAM MG dose is not listed in the registry.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "telitacicept (generalized MG)",
+   "was": "Leading candidate",
+   "now": "Possible candidate",
+   "reason": "The only support is one China-only, unpublished, company-reported Phase 3 (n=114) with no posted results and an unusually low placebo response (-0.91 vs -1.4 to -3.3 in other trials). There is no indirect comparison (absent from all three 2026 network meta-analyses) and no head-to-head trial. The definition puts single-country, small cross-trial evidence under Possible candidate."
+  },
+  {
+   "drug": "telitacicept scores",
+   "was": "efficacy 5, safety 4",
+   "now": "efficacy 4, safety 3",
+   "reason": "A single small trial with a low placebo response does not establish best-in-class efficacy; safety rests on 114 patients, with injection-site reactions of 56% vs 18.9% and reduced IgG in other indications."
+  },
+  {
+   "drug": "imeroprubart scores",
+   "was": "safety 4",
+   "now": "safety 3",
+   "reason": "No MG safety data exist; the earlier score was an unsupported placeholder. Efficacy 3 kept as a provisional placeholder and labelled as such."
+  },
+  {
+   "drug": "efgartigimod (drug to beat), why",
+   "was": "ranked first in a 2026 network meta-analysis of gMG drugs on numbers needed to treat and cost per responder",
+   "now": "best ranking in one of three 2026 network meta-analyses; the other two did not rank it first",
+   "reason": "The Neurology analysis found classes comparable and the Brain Behav analysis ranked rozanolixizumab best on MG-ADL, so the claim was overstated."
+  },
+  {
+   "drug": "efgartigimod, incumbent flaw",
+   "was": "MG-ADL difference at 24 to 26 weeks not found",
+   "now": "same, adding that the label shows the ADAPT mean change only in a figure",
+   "reason": "Checked DailyMed label and ADAPT abstract; no numeric placebo-adjusted MG-ADL difference is given."
+  },
+  {
+   "drug": "Head-to-head: EPIC NCT07217587",
+   "was": "Primary endpoint IgG, gives no clinical efficacy comparison",
+   "now": "Primary endpoint IgG; MG-ADL and QMG at weeks 8 to 12 are secondary endpoints; phase labelled 3b",
+   "reason": "The registry lists MG-ADL and QMG among 20 secondary outcomes, so the earlier wording understated what the trial will report."
+  },
+  {
+   "drug": "Head-to-head: NCT07231523 (efgartigimod vs IVIG)",
+   "was": "Not yet recruiting, n=64, China only",
+   "now": "Same, noting a single listed site and that the record was last updated 17 Nov 2025 with a Dec 2025 estimated start already passed",
+   "reason": "The status may be stale; flagged rather than asserted as current."
+  },
+  {
+   "drug": "Head-to-head: NCT06827587 (Wenzhou, efgartigimod then telitacicept vs telitacicept alone)",
+   "was": "Listed as a head-to-head trial with a caveat",
+   "now": "Removed from the head-to-head list, explained in notes",
+   "reason": "It compares a sequence or add-on against telitacicept alone, not two drugs against each other."
+  },
+  {
+   "drug": "Head-to-head: NCT01179893 and NCT01727193",
+   "was": "Missing",
+   "now": "Added as completed legacy active-comparator trials (IVIG vs plasma exchange; leflunomide vs azathioprine), results unverified",
+   "reason": "A ClinicalTrials.gov active-comparator query returned them as randomized two-drug comparisons in MG; they do not involve tracked drugs."
+  }
+ ]
+}

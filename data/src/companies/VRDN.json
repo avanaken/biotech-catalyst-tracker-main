@@ -1,0 +1,605 @@
+{
+ "ticker": "VRDN",
+ "name": "Viridian Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Waltham, Massachusetts",
+ "website": "https://www.viridiantherapeutics.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The SEC 8-K list runs to 2026-11-09 (no deal items), and the stocktitan and finviz headline lists run to 2026-11-24 with none either. Last financing was May 2026: $250M of 1.75% convertible notes due 2032 plus 8.456M common shares at $17.00 ($143.8M gross), about $394M gross in total.",
+ "profile": "commercial_stage",
+ "oneLiner": "Viridian sells Lumvoa (veligrotug), an intravenous IGF-1R antibody approved in June 2026 for thyroid eye disease, and is developing a subcutaneous follow-on (elegrobart) and an FcRn inhibitor (VRDN-008).",
+ "whyOnList": "Viridian screens as fairly valued, not cheap: the model gives about $35 per diluted share against the $37.91 price. The next 18 months hold the second and third Lumvoa sales prints (Feb and May 2027), the elegrobart BLA filing (Q1 2027) and FDA decision (about Mar 2028), and a registrational VRDN-008 myasthenia gravis trial start (mid-2027). Q4 2026 sales near $50M would show whether the $24.7M first quarter reflected demand or stocking.",
+ "therapeuticAreas": [
+  "Thyroid eye disease",
+  "Ophthalmology",
+  "Autoimmune disease (FcRn)"
+ ],
+ "market": {
+  "price": 37.91,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 4305,
+  "sharesBasicM": 113.558,
+  "sharesDilutedM": 145.85,
+  "sharesNote": "Basic = 113,558,449 common shares at 2 Nov 2026 (10-Q cover). Diluted adds 12.111M common shares from convertible Series A and B preferred (30 Sep 2026), 8.178M from 16.516M options at $19.14 average strike (treasury method at $37.91), 1.859M RSUs, and 10.142M from the $250M 1.75% convertible notes due 2032 (40.5680 shares per $1,000; conversion price about $24.65, in the money). The 10-Q text contains no 'pre-funded' wording and shows no warrants outstanding at 30 Sep 2026; no capped call is mentioned. Option strikes are averaged, so the treasury count is approximate. Cash is the 30 Sep 2026 balance; the 10-Q reports no subsequent events and no sales under the $300M at-the-market program in 2026. The stock closed at $38.82 on 27 Nov, after the fixed 25 Nov reference price.",
+  "cashUSDm": 955.2,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 130,
+  "debtNote": "Debt is the DRI Healthcare royalty-financing liability at cash received ($55.0M Oct 2025 + $75.0M after the June 2026 approval); carrying value is $121.6M at a 27.1% imputed rate, and termination requires repaying an undisclosed multiple. The $250M convertible notes are excluded because they are in the money and their 10.142M shares are in sharesDilutedM. The Hercules loan was repaid in May 2026 ($55.1M). Lease liabilities (about $3.0M, from the draft, not re-checked) and the $11.6M change-of-control derivative are ignored. Stockanalysis.com total debt of $245.5M is the notes plus leases and omits the DRI liability.",
+  "quarterlyOpexUSDm": 129.2,
+  "runwayGuidance": "Management: existing cash plus anticipated Lumvoa and, if approved, elegrobart revenues are expected to fund current plans 'through profitability'; no date or burn figure given. The 10-Q states cash funds planned operations for at least twelve months from issuance and warns resources could run out sooner than expected.",
+  "ltmRevenueUSDm": 26.3,
+  "consensusPriceTargetUSD": 42.76,
+  "analystRatingSummary": "15 Strong Buy, 3 Buy, 0 Hold per stockanalysis.com (18 analysts; mean target $42.76, median $42, range $33-$54, Nov 2026); finviz shows 15 Buy, 2 Hold across 17 analysts. Bank of America initiated at Buy with a $47 target on 2026-11-19; Jefferies target is $35."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. VRDN-006 (Fc-fragment FcRn, Phase 1 healthy-volunteer data), VRDN-292 (TSHR program, Phase 1 start guided Q4 2026), Kissei (Japan, tiered royalties in the twenties to mid-thirties percent) and Zenas/Zai Lab (China, tiered royalties) are not valued separately. Part of the up-to-$315M Kissei milestone pool is captured through the milestone fields.",
+ "thesis": {
+  "bull": [
+   "Lumvoa's first launch quarter brought $24.7M of net product revenue ($25.75M total revenue against a $5.75M consensus), and Bank of America's physician checks point to over 70% TED share within two years.",
+   "A permanent J-code (J3242) starts 2027-01-01, which should ease billing and speed infusion-centre adoption.",
+   "Elegrobart hit its proptosis primary endpoint in both Phase 3 trials (REVEAL-1 n=132, REVEAL-2 n=204); an at-home autoinjector could reach chronic TED patients, who Bank of America estimates are about 80% of the TED population and largely untreated.",
+   "VRDN-008 showed 74% peak IgG reduction and a 15-18 day half-life in healthy volunteers, supporting every-8-week dosing in a validated class, with a myasthenia gravis trial planned for mid-2027.",
+   "$955M of cash; management says the plan is funded 'through profitability', so no near-term equity raise is required on its plan."
+  ],
+  "bear": [
+   "Launch durability is unproven: receivables of $29.8M exceeded quarterly product revenue (management cites extended terms before the J-code), only 'more than 100' patients were on therapy, the patient start-form KPI was dropped, about 70% of covered lives lacked formal payer policies, and no 2027 guidance was given.",
+   "Amgen's subcutaneous Tepezza on-body injector reported 76.7% vs 19.6% proptosis response in April 2026, which weakens elegrobart's at-home positioning; elegrobart's proptosis responder rates (54-63% active, 50-54% chronic) trail the intravenous drugs.",
+   "The label carries hearing impairment (15% vs 6% placebo), hyperglycemia and inflammatory bowel disease warnings, which can limit use in older and diabetic patients.",
+   "Dilution is already large: 145.8M diluted shares vs 113.6M basic, a $250M convertible, and a 27%-rate royalty financing that takes 7.5% of US sales up to $600M a year.",
+   "The stock rose from $29.96 (20 Nov) to $38.82 (27 Nov) with no company news in the headline lists, now above the model value of about $35; short interest is 13.6% of float (finviz)."
+  ],
+  "keyDebate": "Can Lumvoa plus subcutaneous elegrobart reach about $1.8B of combined sales against Amgen's Tepezza and its on-body injector, enough to support a $5.5B diluted market value?"
+ },
+ "valueCase": {
+  "whyCheap": "The stock is not cheap on a diluted basis. It fell nearly 40% after REVEAL-1 efficacy disappointed in March 2026 and closed at $14.06 on 4 May, then re-rated on REVEAL-2 (opened 35.6% higher on 5 May), the June approval, a Q3 revenue beat (it closed at $25.15 the day before the print) and a late-November run to $37.91. A first-pass screen looked cheap only because it used 113.6M basic shares and treated the convertible as debt.",
+  "marketFears": [
+   "Launch durability: Q3 sales came with large receivables, thin patient metrics and no 2027 guidance.",
+   "Subcutaneous Tepezza from Amgen (76.7% vs 19.6% proptosis response, Phase 3 topline April 2026) could blunt elegrobart.",
+   "Elegrobart's weaker REVEAL-1 efficacy and missed secondary endpoints (Q4W CAS, Q8W diplopia) may limit its price and share.",
+   "Cash burn of about $100M a quarter and a layered capital structure (convertible plus royalty financing)."
+  ],
+  "closesGap": [
+   {
+    "event": "Lumvoa J-code J3242 takes effect",
+    "date": "2027-01-01"
+   },
+   {
+    "event": "Q4 2026 results: second Lumvoa sales print and patient count",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "Elegrobart BLA submission (guided Q1 2027)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "Veligrotug EU CHMP opinion (estimated H1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Q1 2027 results: first quarter with the permanent J-code",
+    "date": "2027-05-05"
+   },
+   {
+    "event": "Elegrobart FDA decision (estimated from a Q1 2027 filing and standard review)",
+    "date": "2028-03-08"
+   }
+  ],
+  "trapRisks": [
+   "Lumvoa sales may fall short of the $1.2B peak assumed if the first quarter included channel build, or if Amgen's subcutaneous Tepezza keeps the chronic market.",
+   "Dilution: 10.1M convertible shares and 12.1M preferred shares already sit above the basic count; an equity raise at any price adds more.",
+   "The DRI royalty financing costs 7.5% of US sales to $600M a year (low double digits if elegrobart is not approved by a set date); its present value likely exceeds the $130M carried as debt.",
+   "Spending on FcRn (VRDN-008 registrational work, an estimated $350M) and other new programs could divert cash from a business that has not reached profitability."
+  ],
+  "financing": "Cash of $955.2M against an operating loss of about $100M a quarter (Q3 operating expenses $129.2M, loss from operations $103.5M) gives about 9 to 10 quarters at today's burn, longer as Lumvoa grows. Q3 cash fell only about $26M because the $75M DRI milestone arrived in the quarter. No raise is needed on management's plan, but the $300M ATM is unused and an opportunistic $300M raise at $38 would add about 7.9M shares (about 5% of diluted).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "On 145.85M diluted shares, $955M of cash and $130M of royalty-financing debt, the model gives about $5.2B, or about $35 a share, roughly 7% below the $37.91 price and 9% below the 27 Nov close. The gap to the $42.76 analyst target comes from higher analyst peak sales (Bank of America: $1.3B Lumvoa plus $1.7B elegrobart) and a launch-phase loss the model ignores."
+ },
+ "assets": [
+  {
+   "id": "veligrotug-thyroid-eye-disease",
+   "drug": "veligrotug-vvze",
+   "brand": "Lumvoa",
+   "codes": "VRDN-001",
+   "indication": "Thyroid eye disease, active and chronic (intravenous)",
+   "modality": "antibody",
+   "target": "IGF-1R",
+   "mechanism": "Full antagonist monoclonal antibody against the insulin-like growth factor 1 receptor, given as five intravenous infusions every three weeks (10 mg/kg).",
+   "stage": "Approved",
+   "stageDetail": "FDA approved on 2026-06-26 under Priority Review, ahead of the 2026-06-30 PDUFA date, for TED regardless of activity or duration; launched immediately, with Q3 2026 net product revenue of $24.7M; EU marketing authorisation application submitted January 2026 and accepted February 2026.",
+   "designations": "Breakthrough Therapy (May 2025); Priority Review. No orphan designation found.",
+   "rights": "Viridian owns worldwide rights ex-Japan (Kissei, tiered royalties in the twenties to mid-thirties percent; up to $315M further milestones across veligrotug and elegrobart) and ex-Greater China (Zenas, sublicensed to Zai Lab); in-licensed from ImmunoGen (mid-single-digit royalty; ImmunoGen now part of AbbVie, not re-verified); DRI Healthcare holds a tiered royalty on US net sales.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "65% wholly owned specialty margin minus a mid-single-digit royalty to ImmunoGen (about 5 points) = 60%. The DRI royalty (7.5% of US sales to $600M, then 0.8% and 0.25%) is not subtracted because the DRI liability is counted as debt. Japan and China sales earn only royalties, a small share of the total.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "Bank of America estimates $1.3B; seed consensus for total revenue (elegrobart included) of about $1.75B in 2032 could not be verified. Cross-check: Tepezza runs at about $2.1B annualised (Q3 2026 sales $526M), so $1.2B is about 55-60% of today's market. Lumvoa's price is not disclosed, so no patients-times-price build was possible.",
+   "currentAnnualSalesUSDm": 98.7,
+   "launchYear": 2026.5,
+   "yearsToPeak": 5,
+   "loeYear": 2038.5,
+   "loeBasis": "12 years of biologic exclusivity from the 2026-06-26 approval. Issued Viridian patents expire no earlier than 2041 (10-K), but their coverage of veligrotug is not confirmed, so 2038.5 is used.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 100,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 90,
+   "posRationale": "Approved in the US. The next regulatory event is an EU opinion; 85% reflects a clean Phase 3 package in an indication with an approved comparator. Base rate is filed-to-approval (about 90%). Milestones are an estimated $100M share of the up-to-$315M Kissei package, split between veligrotug and elegrobart (split unverified).",
+   "keyTrial": "THRIVE (NCT05176639, active TED, 75 vs 38 in the label analysis) and THRIVE-2 (NCT06021054, chronic TED, 125 vs 63); two Phase 3 randomised, double-masked, placebo-controlled trials; five infusions of 10 mg/kg every 3 weeks; week 15 endpoint.",
+   "efficacy": "Week 15 proptosis responder rate: 70% vs 5% (THRIVE, p<0.01) and 57% vs 8% (THRIVE-2, p<0.01). Mean proptosis change -2.9 mm and -2.4 mm vs -0.5 mm (p<0.01). Diplopia resolution 49% vs 12% (p<0.01) and 32% vs 14% (p=0.02).",
+   "safety": "Label (n=200 vs 101): muscle spasms 40% vs 7%, hearing impairment 15% vs 6%, hyperglycemia 13% vs 5%, infusion reactions 9% vs 2%; menstrual disorders in 29% of menstruating women vs 6%. Warnings for severe and sometimes permanent hearing loss, inflammatory bowel disease, hyperglycemia, infusion reactions and embryo-fetal toxicity. 94% completed five infusions (99% on placebo).",
+   "evidenceGaps": "No head-to-head trial against Tepezza; no real-world durability data; Lumvoa price and launch KPIs not disclosed; one quarter of sales, with receivables above quarterly revenue; the label does not report discontinuation rates.",
+   "nextCatalyst": "Q4 2026 results with the second Lumvoa sales print, estimated 2027-02-25; EU CHMP opinion estimated H1 2027.",
+   "competition": "Amgen's Tepezza (IGF-1R, eight infusions; Q3 2026 sales $526M, down 6% year on year on lower inventory) is the incumbent, and Amgen's subcutaneous on-body injector reported positive Phase 3 data in April 2026 with no filing announced. Others in development: Sling's linsitinib (oral; a new Phase 3 is recruiting, primary completion June 2028) and Immunovant's batoclimab (Phase 3 trials completed).",
+   "categoryName": "Thyroid eye disease",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Tepezza (Amgen), subcutaneous Tepezza on-body injector (Amgen), elegrobart (Viridian), linsitinib (Sling Therapeutics), batoclimab (Immunovant)",
+   "risks": [
+    "Launch durability and payer coverage (about 70% of lives without formal policy)",
+    "Subcutaneous Tepezza erodes the at-home and chronic segments",
+    "Hearing, hyperglycemia and IBD warnings limit patient mix",
+    "Receivables ($29.8M) above Q3 product revenue raise doubt on underlying demand"
+   ],
+   "sources": [
+    {
+     "name": "FDA label for Lumvoa (DailyMed)",
+     "date": "2026.07.02",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11bc286a-5411-45af-af3f-69ad38efb610"
+    },
+    {
+     "name": "Viridian approval and launch release",
+     "date": "2026.06.26",
+     "url": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-announces-u-s-fda-approval-and-launch-of-w6eswct1do92.html"
+    },
+    {
+     "name": "Viridian Q3 2026 results release",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-reports-third-quarter-2026-financial-results-tlntriczwwek.html"
+    },
+    {
+     "name": "Finviz analysis of Lumvoa launch (receivables, payer coverage, consensus)",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415597/viridians-lumvoa-launch-crushes-revenue-expectations-but-thin-disclosure-leaves-durability-questions-open"
+    },
+    {
+     "name": "Amgen Q3 2026 results (Tepezza sales)",
+     "date": "2026.11.03",
+     "url": "https://www.stocktitan.net/news/AMGN/amgen-reports-third-quarter-2026-financial-fa0bllbsq9fh.html"
+    },
+    {
+     "name": "Viridian 10-K FY2025 (licences, EU MAA)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590750/000159075026000007/vrdn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov veligrotug studies",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=veligrotug&pageSize=15"
+    }
+   ]
+  },
+  {
+   "id": "elegrobart-thyroid-eye-disease",
+   "drug": "elegrobart",
+   "brand": "",
+   "codes": "VRDN-003",
+   "indication": "Thyroid eye disease, active and chronic (subcutaneous autoinjector)",
+   "modality": "antibody",
+   "target": "IGF-1R",
+   "mechanism": "Half-life-extended anti-IGF-1R monoclonal antibody for at-home subcutaneous autoinjector dosing every 4 or 8 weeks.",
+   "stage": "Phase 3",
+   "stageDetail": "Both Phase 3 trials reported (REVEAL-1 on 2026-03-30, REVEAL-2 on 2026-05-05); BLA submission guided for Q1 2027 seeking Q4W and Q8W dosing.",
+   "designations": "None found.",
+   "rights": "Viridian worldwide ex-Japan (Kissei) and ex-Greater China (Zenas, sublicensed to Zai Lab, which runs a China Phase 3 of ZL-1109, an alias of VRDN-003); discovered with Paragon Therapeutics (mid-single-digit royalty); covered by the DRI royalty financing.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "65% owned specialty margin minus a mid-single-digit Paragon royalty (5 points) minus about 2 points for autoinjector and higher-dose cost of goods = 58%. DRI royalty not subtracted (counted as debt).",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Estimate net of cannibalisation of veligrotug: at-home use for chronic patients at lower efficacy than intravenous drugs and facing Amgen's subcutaneous Tepezza. Bank of America estimates $1.7B; seed consensus for total revenue of about $1.75B in 2032 (unverified) implies a smaller figure when shared with veligrotug.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "Issued Viridian patents expire no earlier than 2041 (10-K); 12-year biologic exclusivity from an assumed early-2028 approval ends about 2040. Product-specific patent expiry not verified.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 100,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 80,
+   "posBaseRatePct": 58,
+   "posRationale": "Two positive Phase 3 trials on the FDA proptosis endpoint (p<0.0001 in both) with a class-validated mechanism. Next decisive event is the FDA decision. Approval at 80% (draft 85%) because the BLA is not yet filed, Q4W CAS and Q8W diplopia secondaries missed, hearing events are class-typical, and autoinjector CMC readiness and FDA feedback are not public. Base rate is Phase 3 to approval (about 58%). Development cost and the $100M milestone share are estimates (unverified).",
+   "keyTrial": "REVEAL-1 (NCT06625411): Phase 3, active TED, n=132, 1:1:1 elegrobart Q4W, Q8W or placebo (44 per arm), week 24. REVEAL-2 (NCT06625398): Phase 3, chronic TED, n=204 (70, 68, 66), same design.",
+   "efficacy": "REVEAL-1 proptosis responder 54% (Q4W) and 63% (Q8W) vs 18% placebo (p<0.0001); mean proptosis change -2.33 and -2.50 mm vs -0.81 mm; diplopia responder 71% vs 32% (Q4W, p=0.0009); CAS 0-1 57% vs 50% (Q4W, p=0.24) and 69% vs 50% (Q8W, p=0.03, above the 0.025 threshold). REVEAL-2 proptosis responder 50% and 54% vs 15% (p<0.0001); mean change -1.9 and -2.1 mm vs -0.5 mm; Q4W diplopia responder 61% vs 38% (p=0.0118).",
+   "safety": "REVEAL-1 placebo-adjusted hearing impairment 11.3% (Q4W) and 2.3% (Q8W), all tinnitus. REVEAL-2 hearing impairment 4.1% and 8.8%; 91% completed treatment; no treatment-related serious adverse events. Hyperglycemia and discontinuation rates were not reported in the releases read.",
+   "evidenceGaps": "Q4W CAS and Q8W diplopia endpoints missed the 0.025 threshold; no head-to-head or switch data against Tepezza; hearing and glucose data only in topline form; FDA review feedback and CMC readiness not public.",
+   "nextCatalyst": "BLA submission, guided Q1 2027 (estimated 2027-02-15); FDA decision estimated about 2028-03-08.",
+   "competition": "Amgen's subcutaneous Tepezza on-body injector (every 2 weeks for 12 injections) posted 76.7% vs 19.6% proptosis response in active TED, above elegrobart's 54-63%, though elegrobart dosing is every 4 or 8 weeks. Sling's oral linsitinib (Phase 3 recruiting) and Immunovant's batoclimab (Phase 3 completed) are other non-intravenous options in development.",
+   "categoryName": "Thyroid eye disease: subcutaneous IGF-1R antibodies",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Subcutaneous Tepezza on-body injector (Amgen), Tepezza (Amgen), Lumvoa (Viridian), linsitinib (Sling Therapeutics), batoclimab (Immunovant), ZL-1109 (Zai Lab, China)",
+   "risks": [
+    "FDA may question the missed CAS and diplopia secondaries",
+    "Weaker efficacy than intravenous drugs and Amgen's subcutaneous Tepezza",
+    "Cannibalises Lumvoa sales",
+    "Autoinjector manufacturing and supply readiness"
+   ],
+   "sources": [
+    {
+     "name": "REVEAL-1 topline release",
+     "date": "2026.03.30",
+     "url": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-announces-positive-topline-results-from-98dtjgfvd94w.html"
+    },
+    {
+     "name": "REVEAL-2 topline release",
+     "date": "2026.05.05",
+     "url": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-announces-positive-topline-results-from-vub54qrzh3ny.html"
+    },
+    {
+     "name": "Amgen subcutaneous Tepezza Phase 3 topline",
+     "date": "2026.04.06",
+     "url": "https://www.stocktitan.net/news/AMGN/amgen-announces-positive-topline-phase-3-results-for-subcutaneous-dghwm063c2fz.html"
+    },
+    {
+     "name": "Viridian Q3 2026 results release",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-reports-third-quarter-2026-financial-results-tlntriczwwek.html"
+    },
+    {
+     "name": "Form 10-Q Q3 2026 (DRI financing note, Kissei and Paragon terms)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590750/000159075026000022/vrdn-20260930.htm"
+    },
+    {
+     "name": "Bank of America initiation summary",
+     "date": "2026.11.19",
+     "url": "https://finance.yahoo.com/healthcare/articles/viridian-therapeutics-initiated-buy-bank-174800059.html"
+    },
+    {
+     "name": "ClinicalTrials.gov ZL-1109 (VRDN-003) China Phase 3 record",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07211776"
+    },
+    {
+     "name": "ClinicalTrials.gov elegrobart studies",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VRDN-003+OR+elegrobart&pageSize=10"
+    }
+   ]
+  },
+  {
+   "id": "vrdn-008-myasthenia-gravis",
+   "drug": "VRDN-008",
+   "brand": "",
+   "codes": "VRDN-008",
+   "indication": "Generalized myasthenia gravis (first registrational indication) and other IgG-mediated autoimmune diseases",
+   "modality": "protein or enzyme",
+   "target": "FcRn (neonatal Fc receptor)",
+   "mechanism": "Half-life-extended bifunctional FcRn inhibitor (Fc fragment plus albumin-binding domain) that lowers circulating IgG, dosed subcutaneously via an on-body injector.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 healthy-volunteer data reported 2026-11-09; a placebo-controlled registrational trial in myasthenia gravis is planned for mid-2027, pending regulatory feedback that could change or delay it.",
+   "designations": "None.",
+   "rights": "Viridian worldwide; licensed from Paragon Therapeutics (mid-single-digit royalty); exclusive global rights to Enable Injections' enFuse on-body injector for FcRn drugs.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "60% wholly owned specialty neurology margin minus a mid-single-digit Paragon royalty (5 points) = 55%. Not covered by the DRI royalty financing as far as the 10-Q text read shows.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Seed estimate of $1.0B retained as a judgement: later entrant behind approved FcRn drugs in myasthenia gravis with room in other IgG-mediated diseases. No analyst peak found (Bank of America assigns no value; Jefferies gives no figure).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043.5,
+   "loeBasis": "12 years of biologic exclusivity from an assumed 2031 approval (Jefferies sees pivotal data around end-2029 and approval by 2031); issued patents run to 2041 or later.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 11,
+   "posRationale": "Base rate is autoimmune Phase 1 to approval (11%). Raised to 15% because FcRn is a validated class and the molecule showed 74% IgG reduction with long half-life, but there is no patient efficacy yet and the dose is large (3,000 mg on-body injector). Next event is a trial start (85% likely on schedule). The $350M remaining development cost is an unverified seed estimate.",
+   "keyTrial": "Phase 1 healthy-volunteer study (enrolment and dose in mg not stated in the release): two subcutaneous doses, at start and week 4; planned placebo-controlled registrational MG trial with Q4W and Q8W arms in 2027.",
+   "efficacy": "Peak IgG reduction 74%, sustained through 8 weeks after dosing; half-life 15-18 days (up to 6x first-generation Fc fragments).",
+   "safety": "No serious adverse events or dose-limiting toxicities reported; albumin and LDL spared; generally well tolerated (healthy volunteers only).",
+   "evidenceGaps": "No patient data, no enrolment count disclosed, no efficacy in myasthenia gravis; large-volume on-body injector (about 3,000 mg over about 30 minutes per Jefferies); no regulatory feedback on the registrational design.",
+   "nextCatalyst": "Registrational myasthenia gravis trial start, guided mid-2027.",
+   "competition": "Approved FcRn drugs in myasthenia gravis include argenx's Vyvgart (including Hytrulo), UCB's Rystiggo and Johnson & Johnson's Imaavy (all listed on DailyMed; indications confirmed for Imaavy and Rystiggo). Jefferies names argenx's long-acting ARGX-213 as the main competitive uncertainty. VRDN-008's edge would be every-8-week dosing.",
+   "categoryName": "Generalized myasthenia gravis: FcRn inhibitors",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Vyvgart (argenx), Rystiggo (UCB), Imaavy (Johnson & Johnson), ARGX-213 (argenx)",
+   "risks": [
+    "No patient efficacy data; healthy-volunteer biomarker only",
+    "Crowded FcRn class with approved incumbents",
+    "Large-volume dosing device",
+    "About $350M of further development cost (estimate) before any approval"
+   ],
+   "sources": [
+    {
+     "name": "VRDN-008 Phase 1 results release",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-announces-positive-vrdn-008-phase-1-results-4az2vb3qi079.html"
+    },
+    {
+     "name": "Jefferies view on VRDN-008",
+     "date": "2026.11.09",
+     "url": "https://finance.yahoo.com/healthcare/articles/viridian-therapeutics-gains-long-term-200600307.html"
+    },
+    {
+     "name": "DailyMed Imaavy listing",
+     "date": "2026.08.26",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=imaavy"
+    },
+    {
+     "name": "DailyMed Rystiggo listing",
+     "date": "2026.10.26",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=rystiggo"
+    },
+    {
+     "name": "DailyMed Vyvgart listing",
+     "date": "2026.11.28",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=vyvgart"
+    },
+    {
+     "name": "Viridian 10-K FY2025 (Paragon licence terms)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590750/000159075026000007/vrdn-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "VRDN-292 (TSHR program) Phase 1 start in Graves' disease patients; IND on track",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Phase 1 start announced by 31 Dec 2026.",
+   "sourceUrl": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-reports-third-quarter-2026-financial-results-tlntriczwwek.html"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-01-01",
+   "dateLabel": "1 Jan 2027",
+   "certainty": "fixed",
+   "event": "Permanent J-code J3242 takes effect for Lumvoa",
+   "assetId": "veligrotug-thyroid-eye-disease",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 95,
+   "winLooksLike": "Claims pay without delay and receivables fall from $29.8M as infusion centres lose the extended terms.",
+   "sourceUrl": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-reports-third-quarter-2026-financial-results-tlntriczwwek.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Elegrobart BLA submission to the FDA (Q4W and Q8W dosing)",
+   "assetId": "elegrobart-thyroid-eye-disease",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "Submission announced by 31 Mar 2027 covering both regimens and both active and chronic TED.",
+   "sourceUrl": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-reports-third-quarter-2026-financial-results-tlntriczwwek.html"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 2026 results: second Lumvoa sales print and patient count (last year's Q4 report came on 26 Feb)",
+   "assetId": "veligrotug-thyroid-eye-disease",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Product revenue near or above $50M (consensus 2026 revenue $76.2M less $26.2M reported in nine months) with patients well above 100 and no inventory build.",
+   "sourceUrl": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-highlights-recent-progress-and-reports-fourth-ndu8fm1k6ksj.html"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "estimated",
+   "event": "EMA CHMP opinion on the veligrotug marketing authorisation application (submitted Jan 2026, accepted Feb 2026; no company timing given)",
+   "assetId": "veligrotug-thyroid-eye-disease",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Positive CHMP opinion covering active and chronic TED, followed by a European Commission decision about two months later.",
+   "sourceUrl": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-reports-first-quarter-2026-financial-results-mq7g0ivl0cu2.html"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-10",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: first quarter with the permanent J-code",
+   "assetId": "veligrotug-thyroid-eye-disease",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Quarterly product revenue clearly above Q4 2026, supporting an annualised run-rate near $300M by mid-2027 (consensus 2027 revenue about $323M).",
+   "sourceUrl": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-reports-first-quarter-2026-financial-results-mq7g0ivl0cu2.html"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-15",
+   "dateLabel": "Q2 2027",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance of the elegrobart BLA (about 60 days after submission) and review designation",
+   "assetId": "elegrobart-thyroid-eye-disease",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 95,
+   "winLooksLike": "BLA accepted with no refusal to file and a PDUFA date in Q1 2028.",
+   "sourceUrl": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-reports-third-quarter-2026-financial-results-tlntriczwwek.html"
+  },
+  {
+   "date": "2027-06-06",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "estimated",
+   "event": "European Commission decision on Lumvoa (veligrotug) in TED",
+   "assetId": "veligrotug-thyroid-eye-disease",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "EU approval with a label that includes chronic TED, opening a launch or partnering decision for Europe.",
+   "sourceUrl": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-reports-first-quarter-2026-financial-results-mq7g0ivl0cu2.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "Start of the VRDN-008 registrational placebo-controlled trial in myasthenia gravis (Q4W and Q8W arms), pending regulatory feedback",
+   "assetId": "vrdn-008-myasthenia-gravis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Trial begins on schedule after regulatory feedback that supports at least one pivotal trial as the path to a BLA.",
+   "sourceUrl": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-announces-positive-vrdn-008-phase-1-results-4az2vb3qi079.html"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-10",
+   "dateLabel": "Early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: Lumvoa sales one year after launch",
+   "assetId": "veligrotug-thyroid-eye-disease",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Sequential growth of 20% or more with disclosed patient and prescriber counts.",
+   "sourceUrl": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-highlights-recent-business-progress-and-tytyo434vzsb.html"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-10",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: Lumvoa sales and cash position ahead of the elegrobart decision",
+   "assetId": "veligrotug-thyroid-eye-disease",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Annualised Lumvoa sales above $500M and cash above $600M.",
+   "sourceUrl": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-reports-third-quarter-2026-financial-results-tlntriczwwek.html"
+  },
+  {
+   "date": "2028-02-25",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "Late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results: first full year of Lumvoa sales",
+   "assetId": "veligrotug-thyroid-eye-disease",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "FY2027 revenue at or above the $323M consensus.",
+   "sourceUrl": "https://stockanalysis.com/stocks/vrdn/forecast/"
+  },
+  {
+   "date": "2028-03-08",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028",
+   "certainty": "estimated",
+   "event": "FDA decision on the elegrobart BLA (standard 12-month review from a Q1 2027 submission; midpoint of the window)",
+   "assetId": "elegrobart-thyroid-eye-disease",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "Approval for both active and chronic TED with Q4W and Q8W autoinjector dosing and no REMS; approval by the contract date also triggers a $50M DRI payment (date not disclosed).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1590750/000159075026000022/vrdn-20260930.htm"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-10",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results: first elegrobart launch commentary and Lumvoa sales",
+   "assetId": "elegrobart-thyroid-eye-disease",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Elegrobart launch on schedule and Lumvoa sales tracking toward consensus 2028 revenue of about $700M (seed figure, unverified).",
+   "sourceUrl": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-reports-third-quarter-2026-financial-results-tlntriczwwek.html"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 2026-09-30 (cover share count, balance sheet, notes, DRI financing, options)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590750/000159075026000022/vrdn-20260930.htm"
+  },
+  {
+   "name": "Q3 2026 financial results press release (stocktitan)",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-reports-third-quarter-2026-financial-results-tlntriczwwek.html"
+  },
+  {
+   "name": "Q3 2026 financial results press release (finviz copy)",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/news/415251/viridian-therapeutics-reports-third-quarter-2026-financial-results-and-highlights-recent-business-progress"
+  },
+  {
+   "name": "Pricing of upsized convertible notes and common stock offerings",
+   "date": "2026.05.06",
+   "url": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-announces-pricing-of-upsized-concurrent-public-u1dwm0uyftfc.html"
+  },
+  {
+   "name": "Q2 2026 results press release",
+   "date": "2026.08.06",
+   "url": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-highlights-recent-business-progress-and-tytyo434vzsb.html"
+  },
+  {
+   "name": "Q1 2026 results press release",
+   "date": "2026.05.05",
+   "url": "https://www.stocktitan.net/news/VRDN/viridian-therapeutics-reports-first-quarter-2026-financial-results-mq7g0ivl0cu2.html"
+  },
+  {
+   "name": "Form 10-K for FY2025 (licences, Kissei, TED market)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590750/000159075026000007/vrdn-20251231.htm"
+  },
+  {
+   "name": "Stockanalysis.com forecast page (analyst ratings and targets)",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/vrdn/forecast/"
+  },
+  {
+   "name": "Stockanalysis.com statistics page",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/vrdn/statistics/"
+  },
+  {
+   "name": "Stockanalysis.com price history",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/vrdn/history/"
+  },
+  {
+   "name": "Finviz quote page and news list",
+   "date": "2026.11.28",
+   "url": "https://finviz.com/quote.ashx?t=VRDN"
+  },
+  {
+   "name": "Stocktitan VRDN press-release index",
+   "date": "2026.11.28",
+   "url": "https://www.stocktitan.net/news/VRDN/"
+  }
+ ],
+ "researchNotes": "Model check after review: pipeline rNPV about $4.33B (veligrotug $3.2B incl. about $0.08B milestones; elegrobart about $1.0B after cutting approval odds to 80%; VRDN-008 about $0.08B), plus $955M cash minus $130M debt = about $5.16B equity, or about $35.4 per diluted share (145.85M) vs the $37.91 reference price (about 7% below; 9% below the $38.82 close of 27 Nov). The 10.5% commercial_stage rate, 21% tax and post-LOE erosion are the model's. The model ignores launch-phase operating losses (about $100M a quarter), so true value is lower. Each $100M of veligrotug peak sales is worth about $0.26B ($1.8 per share). First-pass notes were too generous: they used 113.6M basic shares, treated stockanalysis debt of $245.5M as loans (it is the convertible plus leases and omits the $121.6M DRI liability), and put elegrobart at $700M peak with 75% approval odds. The draft's $5.1B and $35 are close to my result; the small gap to the $42.76 target comes from analyst peak sales (Bank of America $1.3B + $1.7B vs my $1.2B + $0.6B), which I did not adopt because Tepezza, the incumbent, runs at about $2.1B across the whole market. Verified this session: status, share count (113,558,449 at 2 Nov), cash $955.2M, Q3 financials, options 16.516M at $19.14, RSUs 1.859M, preferred 12.111M as-converted, convertible terms, no pre-funded warrants or warrants outstanding in the 10-Q text read, DRI terms, label safety and trial data, REVEAL-1/2 data, HQ (10-Q cover), peers' status. DRI detail: the $25M elegrobart Phase 3 and $15M payments were not achieved and DRI says the company is not eligible; the remaining inflows are $50M on elegrobart approval by a set date, $50M at the company's election on $1.1B sales, and up to $30M on terms to be agreed; the DRI royalty is 7.5% of US net sales to $600M (low double digits if elegrobart is not approved by a set date), 0.8% from $600M to $900M and 0.25% from $900M to $2B. Its present value likely exceeds the $130M debt used. Conflicts: finviz and BusinessWire list the approval release on 25 Jun 2026, while stocktitan and the Q2 release say 26 Jun; 26 Jun used. Stockanalysis shows 15 Strong Buy and 3 Buy; finviz shows 15 Buy and 2 Hold (stockanalysis used). Yahoo says the stock fell nearly 40% after REVEAL-1 (exact date not given; REVEAL-1 released 30 Mar). The draft's $13.18 52-week low and $38.27 high could not be verified; the visible history shows a $14.06 close on 4 May and a $38.82 close on 27 Nov. The cause of the rise from $29.96 (20 Nov) to $37.91 (25 Nov) is not identified in the headline lists (unverified). Unverified: Lumvoa price (not disclosed); capped call (none mentioned); EPS-note anti-dilutive counts (not seen); remaining ATM capacity; the elegrobart review clock (standard assumed); split of Kissei milestones ($315M total; $100M per line is an estimate); remaining elegrobart development cost ($80M estimate) and VRDN-008 cost ($350M estimate); VRDN-008 peak sales; patent expiry by product; ImmunoGen now being part of AbbVie; seed consensus revenue for 2028-2032 (stockanalysis locks those years; visible only 2026 $76.2M and 2027 $323M; the $703M 2028 figure is from the seed); Jefferies target (now $35; earlier $45 not verified). Removed as unverified: Tepezza 2025 sales about $1.9B, Roche satralizumab Phase 3 failure, pacibekitug, AMG 732 and IBI311 as comparators, the 3,500-course and $340K price build, the week-52 durability figures, and Immunovant IMVT-1402 as a named MG comparator. Corporate presentation not retrievable (investors site shows empty events page). Programs left out: VRDN-006 (Fc-fragment FcRn, Phase 1 healthy-volunteer data consistent with class; development plan timing not confirmed after Nov 2026), VRDN-292 (TSHR program, Phase 1 start Q4 2026), veligrotug Phase 4 trial in teprotumumab responders (NCT07832136, n=30, recruiting, primary completion April 2027 estimated), Zai Lab's China Phase 3 of ZL-1109 (VRDN-003; n=108, primary completion March 2027 estimated), Kissei and Zenas/Zai Lab royalties. Elegrobart REVEAL-1 placebo-adjusted comparisons and Amgen's subcutaneous Tepezza data (76.7% vs 19.6%) are cross-trial comparisons.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "veligrotug (Lumvoa)",
+  "reason": "Lumvoa (veligrotug) is approved for thyroid eye disease with exclusivity to about 2038, and Viridian keeps roughly 60% of sales as pre-tax profit after a small royalty. Elegrobart has two positive Phase 3 trials, so the asset has controlled proof, but the clear weakness is that it is a single-indication, second-to-market IGF-1R franchise behind Amgen's Tepezza (Q3 2026 sales $526M) and its subcutaneous on-body injector (76.7% vs 19.6% proptosis response), with an unproven launch (only 'more than 100' patients on therapy) and a Phase 1 FcRn asset that adds no controlled proof.",
+  "exclusivityThrough": "2038",
+  "threats": [
+   "Amgen's subcutaneous Tepezza on-body injector, with higher proptosis response than elegrobart's 54-63%, could take the at-home market and cap elegrobart",
+   "Label warnings (hearing impairment 15% vs 6% placebo, hyperglycemia, inflammatory bowel disease) and thin payer policy coverage (about 70% of covered lives lacked formal policies) may limit uptake and durability of the launch",
+   "Concentration in one indication (thyroid eye disease), with the only other leg VRDN-008 in Phase 1 against entrenched FcRn drugs (Vyvgart, Rystiggo, Imaavy), plus new entrants such as oral linsitinib"
+  ],
+  "checked": true
+ }
+}

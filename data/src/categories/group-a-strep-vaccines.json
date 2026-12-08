@@ -1,0 +1,288 @@
+{
+ "id": "group-a-strep-vaccines",
+ "name": "Group A Streptococcus vaccines",
+ "area": "Infectious disease and vaccines",
+ "definition": "Prevention of disease caused by Streptococcus pyogenes (Group A Streptococcus, GAS), from strep throat and impetigo to invasive infection and the autoimmune sequelae acute rheumatic fever (ARF) and rheumatic heart disease (RHD). No GAS vaccine is licensed anywhere, so the class consists of early clinical candidates in healthy adults.",
+ "epidemiology": "Worldwide, GAS causes over 600 million pharyngitis cases a year; the WHO estimates 55 million people live with RHD and about 360,000 die of it each year, mostly in low- and middle-income countries and among Indigenous peoples in high-income ones. In the US, the CDC estimates 20,000 to 27,000 invasive GAS cases and 1,800 to 2,400 deaths a year, plus about 5.2 million outpatient pharyngitis visits a year in people under 65; invasive disease hit a 20-year high in 2023. Vaxcyte cites about 800 million illnesses and over 600,000 deaths a year worldwide (company figure, not independently checked).",
+ "standardOfCare": "There is no vaccine. Pharyngitis and skin infections are treated with penicillin V, amoxicillin or a cephalosporin; invasive disease needs hospital care with a beta-lactam plus clindamycin, and intravenous immunoglobulin in some toxic shock cases. Patients with ARF or RHD receive monthly injections of benzathine penicillin G for secondary prophylaxis, often for a decade or more.",
+ "standardOfCareShort": "Penicillin or amoxicillin; benzathine penicillin G prophylaxis",
+ "marketSize": "Class sales are zero in 2026 because nothing is approved. Vaxcyte puts the US economic cost of GAS illness at more than $6 billion a year, but no vaccine revenue forecast exists and the commercial case depends on a licensure path that is not yet settled.",
+ "unmetNeed": "Doctors cannot prevent GAS infection, and the autoimmune complications that kill most patients (ARF and RHD) arise after infection that antibiotics often miss. Vaccine development has stalled for decades on strain diversity (over 200 M-protein types), fear of autoimmune cross-reactivity with heart tissue, and the lack of a validated immune correlate of protection.",
+ "drugs": [
+  {
+   "drug": "VAX-A1",
+   "brand": "",
+   "company": "Vaxcyte, Inc.",
+   "ticker": "PCVX",
+   "tracked": true,
+   "trackedTicker": "PCVX",
+   "mechanism": "Conjugate vaccine pairing a modified Group A carbohydrate (polyrhamnose, epitopes linked to autoimmune cross-reactivity removed) with three conserved proteins: streptolysin O, C5a peptidase and SpyAD",
+   "modality": "Protein-polysaccharide conjugate vaccine (cell-free synthesis, site-specific conjugation)",
+   "status": "Phase 1",
+   "statusDetail": "First-in-human study started June 2026; Stage 1 cleared by the safety board and Stage 2 (Low and Mid Dose, third dose added) is advancing, with High Dose moved to a new Stage 3. Topline Phase 1 data guided for H2 2027.",
+   "dosing": "Intramuscular; 3 doses (Day 1, Month 2, Month 6) at Low and Mid Dose, 2 doses at High Dose",
+   "keyTrial": "NCT07616934: Phase 1, n=about 80, randomized, observer-blind, saline placebo-controlled dose escalation in healthy adults 18 to 40 in Australia",
+   "efficacy": "No human immunogenicity data released. Secondary endpoints will measure IgG titers, fold rise and seroresponse against all four antigens.",
+   "safety": "No safety numbers released. Independent safety board cleared Stage 1; High Dose enrollment was paused into a later stage pending review. The trial tracks acute rheumatic fever, carditis and glomerulonephritis as events of special interest.",
+   "differentiation": "Only candidate to combine an engineered carbohydrate designed to avoid heart cross-reactivity with three conserved proteins, backed by about $3.4 billion of pro forma cash (30 Sep 2026).",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07616934"
+  },
+  {
+   "drug": "GSK 4-component Strep A vaccine (alum or AS37 adjuvant)",
+   "brand": "",
+   "company": "GSK plc",
+   "ticker": "GSK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Four conserved antigens (immunogenicity measured against streptolysin O, SpyCEP, SpyAD and Group A carbohydrate), adjuvanted with alum or the TLR7 agonist AS37",
+   "modality": "Multi-component conjugate/protein vaccine",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1 started 29 Jul 2025; estimated primary completion 29 Jun 2027. This contradicts the 'preclinical' status in the 10-K-based record: the registry shows it is already in humans and about 10 months ahead of VAX-A1.",
+   "dosing": "Intramuscular; 3 doses on Days 1, 31 and 121",
+   "keyTrial": "NCT07085702: Phase 1, n=108 (estimated), randomized, observer-blind, placebo-controlled (alum placebo), low/medium/high dose with alum or AS37, healthy adults 18 to 25, Australia",
+   "efficacy": "No human data released. Secondary endpoints are IgG geometric mean concentrations, and 2-fold and 4-fold rises, against the four antigens.",
+   "safety": "No data released. Primary endpoints include solicited and unsolicited events, serious events, and adverse events of special interest (potential immune-mediated disorders and rheumatic carditis) to Day 301.",
+   "differentiation": "Large-vaccine-maker sponsor with an established adjuvant (AS37) and a dose-by-adjuvant design that could show whether adjuvant choice moves antibody levels.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07085702"
+  },
+  {
+   "drug": "J8-K4S2 and p*17-K4S2",
+   "brand": "",
+   "company": "University of Alberta (with Griffith University)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Conserved M-protein C-region peptides (J8 or p*17) plus the K4S2 fragment of SpyCEP, each conjugated to the carrier protein CRM197",
+   "modality": "Peptide-carrier conjugate vaccine",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1/2 completed 12 May 2025; results not posted on ClinicalTrials.gov and described as pending peer review. No Phase 2 announced.",
+   "dosing": "Intramuscular; 3 doses at weeks 0, 3 and 6 (J8-K4S2 56.25 ug total; p*17-K4S2 31.25 ug total)",
+   "keyTrial": "NCT04882514: Phase 1/2, n=30, randomized, double-blind, rabies vaccine (Rabavert) comparator, healthy adults 18 to 45, Edmonton, Canada",
+   "efficacy": "No results published. Secondary endpoint was antibody titers at each dose and 6 months after the last dose.",
+   "safety": "No results published. Primary endpoint was adverse events to 6 months, including echocardiograms for mitral regurgitation; volunteers with pre-existing valve disease were excluded.",
+   "differentiation": "Academic candidate with the first completed GAS trial of the 2020s that included echocardiographic heart monitoring.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT04882514"
+  },
+  {
+   "drug": "StreptAnova",
+   "brand": "",
+   "company": "Dalhousie University",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Multivalent recombinant M-protein vaccine (30 M types, per developer literature; unverified)",
+   "modality": "Recombinant protein vaccine",
+   "status": "Phase 1",
+   "statusDetail": "Registry lists start Aug 2015 and completion Dec 2017 with status 'Unknown'; I found no later development, so it is probably stalled.",
+   "dosing": "Intramuscular; 600 ug protein on days 0, 30 and 180",
+   "keyTrial": "NCT02564237: Phase 1, n=39 listed (45 planned), randomized 2:1, comparator hepatitis A, hepatitis B or HPV vaccine, healthy adults 18 to 50, Canada",
+   "efficacy": "No results in the registry. A 2023 landscape review describes one candidate with Phase 1 safety and immunogenicity, which is likely an earlier version.",
+   "safety": "No results in the registry.",
+   "differentiation": "Strain-specific M-protein approach, so it competes on serotype coverage rather than conserved antigens.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT02564237"
+  },
+  {
+   "drug": "StreptInCor",
+   "brand": "",
+   "company": "University of Sao Paulo Heart Institute (InCor)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Synthetic peptide from the conserved C-terminal region of M protein, containing B- and T-cell epitopes",
+   "modality": "Synthetic peptide vaccine",
+   "status": "Phase 1",
+   "statusDetail": "Phase I/IIa registered but 'Not yet recruiting' (last update Jul 2025, planned start Oct 2025, primary completion Oct 2027, study completion Dec 2028); an earlier Butantan trial (NCT03998592) was withdrawn with zero patients in 2021.",
+   "dosing": "Intramuscular with aluminum hydroxide; 2 doses 28 days apart plus a 6-month booster; doses 25, 50, 100, 200 ug",
+   "keyTrial": "NCT07078357: Phase I/IIa, n=60 (estimated), randomized, double-blind, adjuvant-only placebo, healthy adults 18 to 45, Brazil",
+   "efficacy": "No human data. Primary immunogenicity endpoint is a 4-fold or greater IgG rise against the peptide at 6 months.",
+   "safety": "No human data. Primary safety endpoint is absence of serious adverse events related to the product to 6 months.",
+   "differentiation": "Lowest-cost peptide approach aimed at Brazil, a high-RHD-burden country, but with funding and timing that look uncertain.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07078357"
+  }
+ ],
+ "metrics": [],
+ "trackedAssessments": [
+  {
+   "ticker": "PCVX",
+   "assetId": "vax-a1-group-a-strep",
+   "drug": "VAX-A1",
+   "verdict": "Too early to call",
+   "summary": "VAX-A1 is in a first-in-human Phase 1 with no immunogenicity or safety numbers released, so no efficacy judgment is possible. It is one of two industry-backed GAS vaccines in human trials and the better funded, but GSK started about 10 months earlier. The program carries almost no weight in Vaxcyte's valuation, which is driven by the VAX-31 pneumococcal vaccine.",
+   "efficacyVs": "No human data from any candidate has been published that allows comparison. Preclinical and Phase 1 results for peptide candidates (J8-K4S2) are unpublished. VAX-A1 and GSK's vaccine share three of four antigens (streptolysin O, SpyAD, Group A carbohydrate), so their antibody profiles will likely be comparable.",
+   "safetyVs": "The central risk across the class is autoimmune cross-reactivity (rheumatic fever and carditis). VAX-A1 removes carbohydrate epitopes linked to this, and its trial tracks acute rheumatic fever, carditis and glomerulonephritis. The safety board paused High Dose into a new stage, which is routine escalation but worth watching. GSK tracks the same events; the Alberta trial used echocardiograms.",
+   "convenienceVs": "Intramuscular, 3 doses over 6 months at Low and Mid Dose versus GSK's 3 doses over about 4 months. A multi-dose adult schedule is fine for Phase 1, but a pediatric or low-income-country product will need fewer visits.",
+   "timingAndCommercial": "VAX-A1 topline is guided for H2 2027; GSK's Phase 1 is estimated to complete in June 2027, so GSK is likely to report first. No licensure endpoint is agreed: WHO and the Strep A Vaccine Global Consortium propose pharyngitis prevention in children for initial licensure, which would need a large pediatric efficacy trial and probably a human challenge model (CHIVAS, Murdoch Children's) to bridge. Vaxcyte has about $3.4 billion pro forma cash (30 Sep 2026), so funding is not the constraint.",
+   "whatWouldChangeView": "Positive: Phase 1 data showing high IgG against all four antigens with no cardiac or autoimmune signals, plus a defined pediatric pharyngitis efficacy plan. Negative: a safety-board hold, an antibody response clearly below GSK's adjuvanted vaccine, or a heart-related event of special interest."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-05-31",
+   "dateLabel": "May 2027 (estimated)",
+   "company": "Murdoch Childrens Research Institute",
+   "drug": "CHIVAS-IgG passive immunization challenge",
+   "event": "Primary completion of a 60-person human challenge trial testing whether pooled antibodies (IVIg) prevent M1 strep throat after throat inoculation.",
+   "whyItMatters": "A positive result would show antibodies can protect humans and could help define a correlate of protection, the missing piece for licensing any GAS vaccine."
+  },
+  {
+   "date": "2027-06-29",
+   "dateLabel": "29 Jun 2027 (registry estimate)",
+   "company": "GSK",
+   "drug": "4-component Strep A vaccine (alum or AS37)",
+   "event": "Estimated primary completion of the 108-person Phase 1; first immunogenicity data for GSK's candidate could follow in H2 2027.",
+   "whyItMatters": "First look at antibody levels for a vaccine sharing three antigens with VAX-A1, and a direct read on whether AS37 beats alum."
+  },
+  {
+   "date": "2027-02-28",
+   "dateLabel": "Feb 2027 (planned start)",
+   "company": "Cincinnati Children's Hospital Medical Center",
+   "drug": "Early RHD vaccine-readiness study (NCT07790302)",
+   "event": "Planned start of a 7,500-child echocardiography study across Africa to prepare sites for Strep A vaccine efficacy trials.",
+   "whyItMatters": "Builds the trial infrastructure and early-RHD endpoint data a Phase 3 would need, but is not a vaccine trial."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "H1 2027 (estimate)",
+   "company": "University of Alberta / Griffith University",
+   "drug": "J8-K4S2 and p*17-K4S2",
+   "event": "Publication of Phase 1/2 safety and immunogenicity results for the 30-person trial completed in May 2025.",
+   "whyItMatters": "Would be the first published modern human data for a conserved-antigen GAS vaccine and the first test of echocardiographic safety monitoring."
+  },
+  {
+   "date": "2027-10-01",
+   "dateLabel": "Oct 2027 (registry estimate)",
+   "company": "University of Sao Paulo Heart Institute",
+   "drug": "StreptInCor",
+   "event": "Estimated primary completion of the Phase I/IIa study if it starts; the registry still shows 'not yet recruiting'.",
+   "whyItMatters": "Low probability of timely data, so it is a tail risk for read-across rather than a near-term competitor."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "Dec 2027 (registry estimate)",
+   "company": "Vaxcyte, Inc.",
+   "drug": "VAX-A1",
+   "event": "Primary and study completion of Phase 1 (NCT07616934); topline guided H2 2027 for early cohorts.",
+   "whyItMatters": "Tracked-asset catalyst, and the first test of whether the engineered carbohydrate plus three proteins raises antibodies without safety signals."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "H2 2027 (estimate)",
+   "company": "WHO / Strep A Vaccine Global Consortium",
+   "drug": "Preferred Product Characteristics and R&D Roadmap update",
+   "event": "Expected update of WHO guidance reflecting the 2026 expert report that proposes pharyngitis prevention in children as the primary licensure endpoint.",
+   "whyItMatters": "Defines how big and how long a Phase 3 must be, and therefore the cost and timing of any GAS vaccine program."
+  },
+  {
+   "date": "2028-03-31",
+   "dateLabel": "H1 2028 (estimate)",
+   "company": "GSK",
+   "drug": "4-component Strep A vaccine",
+   "event": "Possible decision to start Phase 2 after Phase 1 data; no company guidance exists.",
+   "whyItMatters": "A Phase 2 start would put GSK a stage ahead of VAX-A1 and make it the one to beat."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov NCT07616934, VAX-A1 Phase 1 (Vaxcyte)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/study/NCT07616934"
+  },
+  {
+   "name": "Vaxcyte first participant dosed in VAX-A1 Phase 1 (via BioSpace)",
+   "date": "2026.06.03",
+   "url": "https://www.biospace.com/press-releases/vaxcyte-doses-first-participant-in-phase-1-study-evaluating-vax-a1-for-the-prevention-of-disease-caused-by-group-a-streptococcus-in-healthy-adults"
+  },
+  {
+   "name": "Finviz PCVX news index (Q3 2026 results, VAX-A1 and VAX-31 headlines)",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/quote.ashx?t=PCVX"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07085702, GSK 4-component Strep A vaccine Phase 1",
+   "date": "2026.08.11",
+   "url": "https://clinicaltrials.gov/study/NCT07085702"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04882514, J8-K4S2 and p*17-K4S2 Phase 1/2 (University of Alberta)",
+   "date": "2025.05.28",
+   "url": "https://clinicaltrials.gov/study/NCT04882514"
+  },
+  {
+   "name": "Trials 2024: protocol of peptide-based GAS vaccine Phase 1 (PMID 39563457)",
+   "date": "2024.11.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39563457/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07078357, StreptInCor Phase I/IIa",
+   "date": "2025.07.22",
+   "url": "https://clinicaltrials.gov/study/NCT07078357"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03998592, Butantan synthetic vaccine (withdrawn)",
+   "date": "2021.05.01",
+   "url": "https://clinicaltrials.gov/study/NCT03998592"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT02564237, StreptAnova Phase 1 (Dalhousie)",
+   "date": "2015.08.01",
+   "url": "https://clinicaltrials.gov/study/NCT02564237"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07864350, CHIVAS-IgG passive immunization challenge",
+   "date": "2026.10.01",
+   "url": "https://clinicaltrials.gov/study/NCT07864350"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06992141, CHIVAS-M1 human infection model",
+   "date": "2026.03.16",
+   "url": "https://clinicaltrials.gov/study/NCT06992141"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07790302, early RHD vaccine-readiness study in Africa",
+   "date": "2026.11.01",
+   "url": "https://clinicaltrials.gov/study/NCT07790302"
+  },
+  {
+   "name": "Vaccine 2026: Clinical endpoints for trials of Strep A vaccines, two expert meetings (PMID 42976510)",
+   "date": "2026.01.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42976510/"
+  },
+  {
+   "name": "Immunologic Research 2026: GAS vaccine strategies review (PMID 42955549)",
+   "date": "2026.01.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42955549/"
+  },
+  {
+   "name": "WHO fact sheet: Rheumatic heart disease",
+   "date": "",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease"
+  },
+  {
+   "name": "CDC: Group A strep surveillance and trends",
+   "date": "",
+   "url": "https://www.cdc.gov/group-a-strep/php/surveillance/index.html"
+  },
+  {
+   "name": "University of Queensland: promising results push strep vaccine (mRNA, Moderna partnership)",
+   "date": "2025.08.01",
+   "url": "https://news.uq.edu.au/2025-08-promising-results-push-strep-vaccine"
+  },
+  {
+   "name": "MHRA: needle-free Strep A vaccine research (GMMA, GSK Vaccines Institute for Global Health)",
+   "date": "2026.10.01",
+   "url": "https://www.gov.uk/government/news/new-mhra-researchputs-needle-free-strep-a-vaccinewithin-reach"
+  }
+ ],
+ "researchNotes": "Only four non-tracked developers appear in the company record and in the sources opened. Four non-Vaxcyte candidates are listed (GSK, Alberta/Griffith, Dalhousie StreptAnova, USP StreptInCor); all are Phase 1 or earlier, and no company besides GSK and Vaxcyte is running an industry-sponsored trial.\n\nContradictions with the company record: (1) GSK is listed as preclinical, but ClinicalTrials.gov NCT07085702 shows a Phase 1 in 108 adults aged 18 to 25 started 29 Jul 2025 (last updated 11 Aug 2026). A search snippet claimed a June 2026 GSK start in 80 adults aged 18 to 40; that matches VAX-A1, not GSK, and I did not use it. (2) Moderna is listed as Phase 1; the only primary page I found (University of Queensland, Aug 2025) describes the Moderna-partnered mRNA vaccine as early preclinical with a human product at least 3 years away, and Moderna's pipeline pages I could open showed no Strep A program. I left Moderna and the University of Queensland mRNA program out of the table because the schema has no preclinical status. A 2024 paper reports a 30-valent M-protein mRNA vaccine in rabbits only. (3) The Vaxcyte first-dose release says two doses; the registry (updated 25 Nov 2025... as of the 25 Nov 2026 record) lists three doses at Low and Mid Dose, which matches the company record's 'third dose added'. Vaxcyte's release also describes the carbohydrate as modified to remove epitopes linked to autoimmunity; the company record calls it polyrhamnose.\n\nLeft out: VaxForm (early stage, no source found), the GSK-MHRA nasal/sublingual GMMA vaccine and the Queensland mRNA vaccine (mouse data only), the Murdoch Children's IVIg challenge (a passive-antibody experiment, not a vaccine), and older or terminated 1980s to 2000s M-protein vaccine trials.\n\nUnverified: StreptAnova being a 30-valent M-protein vaccine (from memory); penicillin-based standard of care (general knowledge, not fetched); Vaxcyte's 800 million illness and 600,000 death figures (company press release). Registry dates for StreptInCor are stale (planned October 2025 start, still 'not yet recruiting'), so its timing is low-confidence. Catalyst dates marked estimate are my own judgment from registry completion dates, not company guidance. No metrics are given because no candidate has published human immunogenicity or safety numbers, so no like-for-like comparison exists.",
+ "_verified": false
+}

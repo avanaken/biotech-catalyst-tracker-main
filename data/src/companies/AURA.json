@@ -1,0 +1,405 @@
+{
+ "ticker": "AURA",
+ "name": "Aura Biosciences Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Boston, Massachusetts",
+ "website": "https://www.aurabiosciences.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer in the EDGAR 8-K list (latest 8-K 2026-11-09), the StockTitan headline list or the Finviz news list through 2026-11-28. Company is independent and listed on Nasdaq.",
+ "profile": "clinical_stage",
+ "oneLiner": "Aura develops bel-sar, a light-activated virus-like drug conjugate injected into the eye, for early choroidal melanoma and other ocular cancers.",
+ "whyOnList": "The stock screens as cheap only against the $16.6 mean analyst target; my model value is about $4.0 a share against $7.75. The decisive event is the CoMpass Phase 3 topline in early choroidal melanoma, guided for 2H 2027, with an investor event on 8 Dec 2026 and a program update on choroidal metastases and ocular surface cancers in Q1 2027 before it. A positive read would support a BLA filing (Biologics License Application, not yet guided, estimated 1H 2028); a miss would leave $297M of cash as the main support.",
+ "therapeuticAreas": [
+  "Ocular oncology",
+  "Oncology",
+  "Ophthalmology"
+ ],
+ "market": {
+  "price": 7.75,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 806.6,
+  "sharesBasicM": 104.074,
+  "sharesDilutedM": 116.4,
+  "sharesNote": "Basic = 104,074,302 common shares on the 10-Q cover at 2026-11-04 (single class). This is after the May 2026 offering and after the concurrent repurchase of 6,922,870 shares from Matrix Capital Management at $5.64 ($39.1M, shown as treasury stock at 2026-09-30). Diluted adds about 7.37M pre-funded warrants ($0.00001 strike: 3,571,435 at 2025-12-31 plus 3.8M issued in May 2026, per the 424B5; Q3 weighted-average shares of 111.07M against 103.95M outstanding are consistent with about 7M), about 1.41M from 3.83M common warrants at $4.90 (treasury method at $7.75; 2025-12-31 balance, expiry unverified), about 0.8M from in-the-money options (estimate: 6.47M options at $7.93 average at 2025-12-31 plus 1.67M granted at $6.14; most strikes near or above the price) and about 2.7M unvested restricted stock units (estimate: 2.69M at 2025-12-31 plus 1.15M granted, less vesting and layoff forfeitures). No financing has closed since the 2026-09-30 balance sheet, so cash and share counts are on the same date. The 10-Q equity notes were truncated in my fetch, so the warrant, option and RSU counts are not confirmed at 2026-09-30.",
+  "cashUSDm": 297.2,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No debt, term loan or convertible notes on the 2026-09-30 balance sheet. Stockanalysis.com shows $16.17M 'debt', which is operating lease liabilities ($3.3M current plus $12.9M long-term), not borrowings; excluded.",
+  "quarterlyOpexUSDm": 35.1,
+  "runwayGuidance": "Cash, equivalents and marketable securities of $297.2M expected to fund operations into the first half of 2029 (Q3 2026 release, 2026-11-09).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 16.6,
+  "analystRatingSummary": "5 Strong Buy, 1 Buy, 0 Hold, 0 Sell; mean target $16.60 (range $12-$23, median $15) per stockanalysis.com, updated 2026-11-09 and checked Nov 2026; Finviz shows 5 Buy and a $17.00 average."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. Early programs in ocular surface cancer (Phase 1) and bladder cancer (Phase 1b/2, deprioritised) are not valued.",
+ "thesis": {
+  "bull": [
+   "CoMpass is randomised, masked and sham-controlled and runs under a Special Protocol Assessment with the FDA, so a statistically significant win on time to tumour progression is the agreed basis for the trial design.",
+   "No FDA-approved drug treats early choroidal melanoma or indeterminate lesions; current options (plaque radiotherapy, proton beam, enucleation) can cost vision, so a vision-preserving injection could expand the treated pool.",
+   "Cash of $297M funds operations into 1H 2029, past the 2H 2027 readout and a likely BLA filing, so no forced raise before data.",
+   "Wholly owned, with a concentrated call point (about 50 ocular oncologists in the US and 50 in Europe per the 10-K) that a small sales force can cover, supporting a high operating margin.",
+   "Choroidal metastases (20,000 US and Europe cases a year per the 10-K) and ocular surface cancers (35,000) could add indications using the same drug and delivery system."
+  ],
+  "bear": [
+   "Single asset, single pivotal trial of 108 patients: one miss on time to progression removes most of the value.",
+   "Phase 2 was 22 patients and uncontrolled, with 8 of 10 eligible patients controlled at 12 months; the effect size assumed in the Phase 3 power calculation (power above 90%) is not disclosed.",
+   "The 10-K says the FDA and EMA may require two Phase 3 trials, which would add roughly two years and cash needs beyond 1H 2029.",
+   "Early choroidal melanoma is a small rare-disease market; at my $410M peak, the market cap of $807M already pays for a successful trial.",
+   "Launch needs a new contract manufacturer (supply relationship set up in 2026), a three-component product (drug, microinjector, laser) and likely a further equity raise at or after the readout."
+  ],
+  "keyDebate": "Is early choroidal melanoma worth about $410M a year at peak (my estimate) or above $1B (what the share price implies at a 50% chance of success), and does CoMpass beat sham on time to progression with enough margin for a single-trial approval?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-01",
+   "windowEnd": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "certainty": "fixed",
+   "event": "Evercore Healthcare Conference fireside chat, 2:10 p.m. ET (CEO Natalie Holles)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Management reiterates 2H 2027 topline and runway into 1H 2029 with no change in BLA or financing language.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452620/aura-ex99_1.htm"
+  },
+  {
+   "date": "2026-12-08",
+   "windowEnd": "2026-12-08",
+   "dateLabel": "8 Dec 2026",
+   "certainty": "fixed",
+   "event": "Early choroidal melanoma investor and analyst virtual event, 7:30-9:00 a.m. ET (management and Dr. Arun Singh, Cleveland Clinic): treatment paradigm, unmet need and updated epidemiology",
+   "assetId": "bel-sar-early-choroidal-melanoma",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Updated epidemiology confirms or raises the 8,000-patient early-disease estimate and shows clinician demand for a vision-preserving option; any pricing, BLA timing or CoMpass statistical detail is a bonus, since the company has not said it will give them.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452620/aura-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Program update on choroidal metastases (Phase 2): disease burden, trial design and timelines to future data readouts, including study completion guidance. No efficacy data guided.",
+   "assetId": "bel-sar-choroidal-metastases",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "A defined registrational path and data timing for choroidal metastases and no safety issues, funded within the 1H 2029 runway.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452620/aura-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Program update on ocular surface cancers (Phase 1): disease burden, trial design and timelines to future data readouts. No efficacy data guided.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "A named Phase 2 design and data timing for ocular surface cancers, with no change to the runway.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452620/aura-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-30",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late Mar 2027",
+   "certainty": "estimated",
+   "event": "FY2026 results and 10-K (the FY2025 10-K and results were filed 2026-03-30); updated runway and ATM or shelf status",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Runway guidance held at 1H 2029 or later, no going-concern language, and no new equity raise.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526130401/aura-20251231.htm"
+  },
+  {
+   "date": "2027-05-11",
+   "windowEnd": "2027-05-15",
+   "dateLabel": "Mid May 2027 (estimate)",
+   "certainty": "estimated",
+   "event": "Q1 2027 results and 10-Q (Q1 2026 results were released 2026-05-11); cash and runway update",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Cash of about $240M or more, runway guidance held, and CoMpass topline still guided for 2H 2027.",
+   "sourceUrl": "https://www.stocktitan.net/news/AURA/aura-biosciences-reports-first-quarter-2026-financial-results-and-inbfb3ikrgb2.html"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "CoMpass Phase 3 topline: high-dose bel-sar vs sham on time to tumour progression at the 15-month (65-week) primary endpoint",
+   "assetId": "bel-sar-early-choroidal-melanoma",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "High dose beats sham on time to progression with statistical significance and a clinically large hazard ratio, vision-preserving secondary endpoint supportive, and no new ocular safety signal.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452620/aura-ex99_1.htm"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (estimate)",
+   "certainty": "estimated",
+   "event": "BLA submission for bel-sar (single BLA covering drug, SCS microinjector and laser); company has not guided a date",
+   "assetId": "bel-sar-early-choroidal-melanoma",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 52,
+   "winLooksLike": "BLA submitted within about six months of a positive topline with FDA filing acceptance and a priority review request.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526130401/aura-20251231.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "bel-sar-early-choroidal-melanoma",
+   "drug": "belzupacap sarotalocan (bel-sar)",
+   "brand": "none (not approved)",
+   "codes": "AU-011",
+   "indication": "Early choroidal melanoma (small choroidal melanoma and primary indeterminate lesions)",
+   "modality": "other",
+   "target": "Heparan sulfate proteoglycans on tumour cells (virus-like particle binding)",
+   "mechanism": "A virus-like drug conjugate (modified HPV16 capsid carrying the IRDye 700DX photosensitiser) is injected under the retina's choroid layer and activated by infrared laser, which kills tumour cells locally and triggers an immune response.",
+   "stage": "Phase 3",
+   "stageDetail": "CoMpass (NCT06007690) completed enrolment of 108 patients (announced 2026-06-01); all have finished treatment and are in 24-month follow-up; topline from the 15-month primary endpoint is guided for 2H 2027 (ClinicalTrials.gov primary completion estimate 2027-11-15, record updated 2026-10-13).",
+   "designations": "FDA and EMA Orphan Drug (early choroidal melanoma); FDA Fast Track (early choroidal melanoma); FDA Special Protocol Assessment for CoMpass",
+   "rights": "Wholly owned worldwide. In-licensed from the NIH (exclusive, low single-digit royalty on net sales), Rakuten/LI-COR (dye, low single-digit royalty) and Clearside Biomedical (suprachoroidal microinjector, low to mid single-digit royalty, up to $21.0M milestones payable by Aura).",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "Wholly owned specialty oncology with a small sales force: 64% operating margin before royalties, less about 6 points of combined in-license royalties (NIH low single digit, Rakuten low single digit, Clearside low to mid single digit; 1.5+2+2.5 assumed) = 58%.",
+   "peakSalesUSDm": 410,
+   "peakSalesBasis": "Own estimate: about 8,000 early choroidal melanoma patients a year in the US and Europe, including indeterminate lesions (company, 10-K). Roughly 3,300 US patients (assumed 40% of the total) x 60% penetration x $150k net price = $297M; about 4,700 European patients x 40% x $60k = $113M; total about $410M. The draft added $40M for indeterminate lesions, which the 10-K already counts in the 8,000, so I removed it. The seed's consensus 2032 revenue of $826M could not be verified (stockanalysis.com puts estimates behind a paywall) and probably includes other indications.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.3,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed early-2029 approval. Patent families per the 10-K run to 2033 (codon-optimised nucleic acids), 2034 (NIH/CRADA) and 2040 (ophthalmic composition, pending); the NIH family expires 2028 and the Inserm family 2029. EU orphan exclusivity is up to 10 years.",
+   "remainingDevCostUSDm": 230,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 48,
+   "posRationale": "Start at the oncology Phase 3-to-approval base rate of about 48%. Upside: randomised, masked, sham-controlled design, FDA-agreed endpoint and analysis under a Special Protocol Assessment, local mechanism with a clear tumour-growth readout, power above 90%. Downside: the Phase 2 had 22 patients and was uncontrolled (8 of 10 eligible patients controlled), the pivotal trial has only 108 patients across three arms, the FDA and EMA may require two Phase 3 trials, and a new contract manufacturer and a three-component product add filing risk. Net: 55% for a positive readout and 50% for approval.",
+   "keyTrial": "CoMpass (NCT06007690), Phase 3, n=108 (actual), global randomised masked superiority trial; high-dose bel-sar + laser vs low-dose bel-sar + laser vs sham injection + sham laser (2:1:2); primary endpoint time to tumour progression (65 weeks), high dose vs sham; secondary endpoint time to progression or visual acuity failure; sham patients get standard-of-care rescue on progression.",
+   "efficacy": "No Phase 3 data yet. Phase 2 (NCT04417530, n=22, suprachoroidal): in 10 Phase 3-eligible patients, 80% (8 of 10) tumour control at 12 months; post-treatment growth among responders averaged 0.011 mm/year versus 0.351 mm/year before study entry (p<0.0001 per the company); visual acuity preserved in 90% (9 of 10).",
+   "safety": "Phase 2: no treatment-related serious adverse events and no treatment-related posterior inflammation; anterior chamber inflammation in 18% and eye pain in 9%, all mild (Grade 1). No clinical hold or FDA safety letter appears in the 8-K list through 2026-11-09.",
+   "evidenceGaps": "No randomised efficacy data; the treatment effect assumed in the power calculation is not disclosed; the FDA or EMA may still require two Phase 3 trials (10-K); durability beyond 15 months and the visual outcome versus radiotherapy are unproven; manufacturing is moving to a new contract manufacturer.",
+   "nextCatalyst": "Investor event 2026-12-08 (epidemiology, unmet need); CoMpass topline guided 2H 2027 (my estimate Q4 2027, around 2027-10-31).",
+   "competition": "No FDA-approved drug treats early choroidal melanoma; standard care is plaque brachytherapy, proton beam radiotherapy or enucleation, which can cost vision, plus observation of indeterminate lesions. IDEAYA's darovasertib Phase 3 OptimUM-10 (NCT07015190, 520 patients, recruiting, primary completion estimated Oct 2030) enrols primary uveal melanoma patients who need plaque brachytherapy or enucleation, so it overlaps the upper end of the bel-sar population but reports no data before 2030. Immunocore's Kimmtrak is approved only for metastatic disease.",
+   "categoryName": "Early choroidal melanoma: vision-preserving local therapy",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Plaque brachytherapy (generic), proton beam therapy (generic), darovasertib neoadjuvant (IDEAYA), Kimmtrak/tebentafusp (Immunocore, metastatic only)",
+   "risks": [
+    "CoMpass misses its primary endpoint or shows a small effect after a favourable but uncontrolled Phase 2.",
+    "The FDA or EMA asks for a second Phase 3 trial, adding about two years and cash needs.",
+    "Peak sales below $410M if price or penetration lags, or radiotherapy remains the default for tumours already being treated.",
+    "Three-component product (drug, microinjector, laser) and a new contract manufacturer raise filing and manufacturing risk."
+   ],
+   "sources": [
+    {
+     "name": "Aura Q3 2026 press release (8-K Ex 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452620/aura-ex99_1.htm",
+     "date": "2026.11.09"
+    },
+    {
+     "name": "Aura 10-K FY2025 (Phase 2 data, SPA, market size, patents, licences, second-trial warning)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526130401/aura-20251231.htm",
+     "date": "2026.03.30"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06007690 (CoMpass)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06007690",
+     "date": "2026.10.13"
+    },
+    {
+     "name": "Aura enrolment completion release",
+     "url": "https://www.stocktitan.net/news/AURA/aura-biosciences-announces-enrollment-completion-in-phase-3-co-mpass-stgqm3reej3g.html",
+     "date": "2026.06.01"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07015190 (IDEAYA OptimUM-10)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07015190"
+    },
+    {
+     "name": "IDEAYA headline list (stocktitan)",
+     "url": "https://www.stocktitan.net/news/IDYA/",
+     "date": "2026.11.03"
+    }
+   ]
+  },
+  {
+   "id": "bel-sar-choroidal-metastases",
+   "drug": "belzupacap sarotalocan (bel-sar)",
+   "brand": "none (not approved)",
+   "codes": "AU-011",
+   "indication": "Metastases to the choroid",
+   "modality": "other",
+   "target": "Heparan sulfate proteoglycans on tumour cells (virus-like particle binding)",
+   "mechanism": "The same light-activated virus-like drug conjugate, injected suprachoroidally and laser-activated, to destroy secondary tumours in the choroid.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 dose-escalation study NCT06643884 is recruiting (24 patients planned; registry primary completion estimate 2026-11-30, completion 2027-10-31); Aura guided a Q1 2027 update on disease burden, trial design and timelines to future data readouts, with no data guided.",
+   "designations": "FDA Fast Track (metastases to the choroid) per the draft; not re-verified in the filings I opened",
+   "rights": "Wholly owned worldwide; same NIH, Rakuten/LI-COR and Clearside royalties as the lead indication.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned oncology: 61% operating margin before royalties, less about 6 points of in-license royalties = 55%.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Own estimate: about 20,000 US and European cases a year (10-K) x about 15% treated with bel-sar x about $100k net price = $300M. No consensus figure found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "Same molecule: 12-year biologic exclusivity from the first approval (assumed early 2029); a pending ophthalmic composition patent runs to 2040. A later indication does not extend it.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 8,
+   "posRationale": "Oncology Phase 2-to-approval base rate is about 8%. Human proof of concept exists in primary choroidal melanoma, but this is an open-label dose-escalation study of 24 patients with tumour-size primary measures, a registrational design is not defined, and it depends on CoMpass succeeding. The Q1 2027 update carries no data, so the next decisive event is the Phase 2 data, date not guided: 40% for a clear tumour response, 10% for approval.",
+   "keyTrial": "NCT06643884: Phase 2, n=24 (estimated), open-label, non-randomised dose escalation (40 to 200 ug, 1 or 2 cycles, six treatment arms) plus an observational no-treatment cohort; primary outcomes are change in tumour thickness (ultrasound) and basal diameter (fundus photos) 4 weeks after treatment.",
+   "efficacy": "No data released. The Q1 2026 release guided early data in 2026; by the Q2 2026 release the company guided a Q1 2027 update that includes study completion guidance.",
+   "safety": "No data released.",
+   "evidenceGaps": "No efficacy or safety data; no randomised or registrational design; unclear which primary cancers and what comparator the FDA would accept.",
+   "nextCatalyst": "Program update, guided Q1 2027 (2027-02-15 to 2027-03-31); no data guided.",
+   "competition": "Treatment is external beam photon or proton radiotherapy, off-label verteporfin photodynamic therapy in small cases, and systemic therapy for the primary cancer. Bel-sar would be a local, vision-sparing option, but there is no comparative data.",
+   "categoryName": "Choroidal metastases: local ocular therapy",
+   "categoryArea": "Oncology",
+   "categoryComparators": "External beam radiotherapy (generic), proton beam therapy (generic), verteporfin photodynamic therapy (Bausch, off-label), systemic therapy for the primary cancer",
+   "risks": [
+    "Early open-label data may not show a clear tumour response.",
+    "Needs its own pivotal trial and cash beyond the current runway.",
+    "Small treated share if radiotherapy and systemic drugs control the eye lesion."
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06643884",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06643884",
+     "date": "2026.10.08"
+    },
+    {
+     "name": "Aura Q3 2026 press release (8-K Ex 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452620/aura-ex99_1.htm",
+     "date": "2026.11.09"
+    },
+    {
+     "name": "Aura Q2 2026 results (Q1 2027 update with study completion guidance)",
+     "url": "https://www.stocktitan.net/news/AURA/aura-biosciences-reports-second-quarter-2026-financial-results-and-txznn1dgn3e8.html",
+     "date": "2026.08.11"
+    },
+    {
+     "name": "Aura 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526130401/aura-20251231.htm",
+     "date": "2026.03.30"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Aura 10-Q for quarter ended 2026-09-30 (cover shares, balance sheet)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452636/aura-20260930.htm",
+   "date": "2026.11.09"
+  },
+  {
+   "name": "Aura Q3 2026 results (8-K Ex 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526452620/aura-ex99_1.htm",
+   "date": "2026.11.09"
+  },
+  {
+   "name": "Aura 424B5 prospectus supplement (May 2026 offering terms, Matrix repurchase, options, RSUs, warrants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526204513/d145684d424b5.htm",
+   "date": "2026.05.05"
+  },
+  {
+   "name": "Aura Q2 2026 results (restructuring, runway)",
+   "url": "https://www.stocktitan.net/news/AURA/aura-biosciences-reports-second-quarter-2026-financial-results-and-txznn1dgn3e8.html",
+   "date": "2026.08.11"
+  },
+  {
+   "name": "Aura Q1 2026 results (financing, CEO change)",
+   "url": "https://www.stocktitan.net/news/AURA/aura-biosciences-reports-first-quarter-2026-financial-results-and-inbfb3ikrgb2.html",
+   "date": "2026.05.11"
+  },
+  {
+   "name": "SEC EDGAR 8-K filing list",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AURA&type=8-K&dateb=&owner=include&count=10",
+   "date": "2026.11.28"
+  },
+  {
+   "name": "Stockanalysis.com forecast (analyst targets, updated 2026-11-09)",
+   "url": "https://stockanalysis.com/stocks/aura/forecast/",
+   "date": "2026.11.23"
+  },
+  {
+   "name": "Stockanalysis.com statistics (shares, short interest)",
+   "url": "https://stockanalysis.com/stocks/aura/statistics/",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "Finviz AURA quote page (price, news list)",
+   "url": "https://finviz.com/quote.ashx?t=AURA",
+   "date": "2026.11.27"
+  }
+ ],
+ "researchNotes": "Valuation (my model, 12% discount, 21% tax) after corrections: early choroidal melanoma peak cut from $450M to $410M, which lowers the approximate rNPV from about $178M to about $153M; choroidal metastases about $11M; pipeline about $164M; plus cash $297.2M, no debt, no other assets = about $461M equity, or about $4.0 per diluted share (116.4M) against $7.75 (about -49%) and 0.57x the $806.6M market cap. The gap to the price survives checking. The market enterprise value is about $510M; scaling the early-melanoma value linearly with peak sales at a 50% chance of approval, the price implies peak sales near $1.1B, versus $410M here and an unverified $826M 2032 consensus in the seed. At $826M my model gives about $720M equity, or about $6.2 a share, still below $7.75. The draft note that the price is consistent with consensus peak sales and that this gives about $817M was not supported by the model and is withdrawn. The gap to the $16.6 mean target is a peak-sales and probability difference I cannot close from public data. The first-pass seed was too generous: peak $800M, $150M development cost, no royalties, 65% margin; the draft cut peak to $450M, raised development cost to $230M and applied 58% margin, and I cut peak to $410M after removing a $40M double count.\n\nVerified this session: no deal or tender offer; Evercore fireside chat 2026-12-01 and early choroidal melanoma investor event 2026-12-08 (Q3 release); the Q1 2027 update is on disease burden, trial design and timelines, not data (Q3 release), so it is typed Other, not a readout; CoMpass topline guided 2H 2027; cash $297.2M, no debt, opex $35.1M; cover shares 104,074,302; Matrix repurchase of 6.92M shares for $39.1M at $5.64; pre-funded warrant, option, RSU and common warrant balances at 2025-12-31 from the 424B5; 10-K market sizes, royalty terms, 2:1:2 randomisation, power above 90% and the possible second Phase 3; IDEAYA OptimUM-10 design.\n\nUnverified or limited: (1) Seed consensus revenue (2028 $60.9M, 2030 $378.8M, 2032 $826.3M) could not be confirmed; stockanalysis.com shows only 'revenue next year $4.93M' and locks the rest. (2) The 10-Q equity notes were truncated in my fetch, so warrants, options and RSUs are not confirmed at 2026-09-30, and the expiry of the $4.90 warrants is unverified. The 10-Q text says warrant exercises, option exercises and RSU vesting occurred in 2026; total share growth from the May offering net of the repurchase to 2026-09-30 was only about 1.2M, so any warrant exercise is small. Diluted count is an estimate. (3) The 10-Q XBRL tags reference an at-the-market offering dated 2026-08-11; I could not read the text. The 10-K described a $75M at-the-market program under a March 2024 shelf, which expires about March 2027. Current availability is unverified. (4) The investor site ir.aurabiosciences.com was not retrievable and the corporate deck was not found, so no deck is listed. (5) The BLA submission date is not guided; my H1 2028 date is an inference. (6) Topline timing: the company guides 2H 2027 (Q3 release: on track); the last patient enrolled around May 2026 and ClinicalTrials.gov lists primary completion 2027-11-15, so I place the read at 2027-10-31 rather than the 2H midpoint. (7) The company's market-size counts (11,000 choroidal melanoma cases a year in the US and Europe, 8,000 early) look high against published uveal melanoma incidence; I used them but they carry risk, and the 2026-12-08 event will update the epidemiology. (8) The share price of $7.75 is fixed by the tracker; Finviz and stockanalysis.com show $7.86 on 2026-11-27. (9) The FDA Fast Track designation for choroidal metastases was not re-verified in the filings I opened. (10) The Phase 2 p<0.0001 is the company's statement; I did not open the publication.\n\nPrograms left out: ocular surface cancers Phase 1 (35,000 US and Europe cases a year per the 10-K; early proof of concept; no data, no pivotal path); non-muscle-invasive bladder cancer Phase 1b/2 (NCT05483868, 55 patients, primary completion estimated 2027-03; deprioritised in Q2 2026; interim 81% objective response and 69% complete response at 3 months in 16 intermediate-risk patients, durability on only 3 to 4 evaluable patients). Corporate events: 20% workforce restructuring in Q3 2026 (about $4.5M charge against $2.9M to $3.2M guided in August), CEO Natalie Holles replaced founder Elisabet de los Pinos on 2026-04-30, and a new contract manufacturer relationship for bel-sar. The FDA leadership default of one adequate trial plus confirmatory evidence (February 2026, cited in the 10-K regulatory overview) helps a single-trial path, but the 10-K still warns of a possible second trial.",
+ "valueCase": {
+  "whyCheap": "The stock does not look cheap on my numbers. The $806.6M market cap less $297.2M of cash leaves about $510M of enterprise value, which my model supports only if bel-sar peaks near $0.83B at a 50% chance of approval. The stock rose 16.8% on 2026-11-09 after the Q3 release, and the $12-$23 analyst targets (mean $16.60) are what make it look cheap. Risks the price already carries: a May 2026 raise at $6.00, a prior going-concern audit opinion in the FY2025 10-K, and short interest of 10.1% of shares.",
+  "marketFears": [
+   "A single 108-patient pivotal trial with an uncontrolled 22-patient Phase 2 behind it.",
+   "The FDA or EMA asking for a second Phase 3, which the 10-K flags as possible.",
+   "A further equity raise to fund the 2029 launch.",
+   "A small rare-disease market that caps peak sales."
+  ],
+  "closesGap": [
+   {
+    "event": "Early choroidal melanoma investor event: updated epidemiology and unmet need",
+    "date": "2026-12-08"
+   },
+   {
+    "event": "Choroidal metastases and ocular surface program updates (trial design and timelines)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "CoMpass Phase 3 topline",
+    "date": "2027-10-31"
+   },
+   {
+    "event": "Post-data equity raise (estimated; price and size set the dilution)",
+    "date": "2027-11-30"
+   },
+   {
+    "event": "BLA submission (estimated)",
+    "date": "2028-04-30"
+   }
+  ],
+  "trapRisks": [
+   "CoMpass misses and the stock falls toward cash of about $2.55 a diluted share and falling.",
+   "A second Phase 3 request pushes launch past 2030 and requires another raise.",
+   "Peak sales settle near $300-410M, below what the current price already assumes.",
+   "A raise of $250M after a win at today's price would add about 28% to the diluted share count; further equity may follow a miss at a much lower price.",
+   "Cash redirected to ocular surface or bladder programs before approval."
+  ],
+  "financing": "About 9 to 10 quarters of runway: $297.2M of cash against cash use of $26.6M in Q3 (cash fell from $323.8M to $297.2M) and about $32M in Q2, and Q3 operating expenses of $35.1M including $4.5M of restructuring, in line with management's 'into 1H 2029'. A launch-funding raise of $200-300M is likely after CoMpass data (Q4 2027 to 1H 2028); at $7.75 that is 26-39M shares, 22-33% of the 116.4M diluted count. The 10-K described a $75M at-the-market program under a March 2024 shelf; its current status is unverified. Securities counted in the diluted share count exist today; any new raise is not.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "My inputs put equity value at about $461M (about $4.0 a diluted share), 0.57x the $806.6M market cap. The price already pays for peak sales near $0.83B at a 50% chance of success, so the gap to the analyst target rests on sales and probability assumptions I cannot support from public data."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "belzupacap sarotalocan (bel-sar)",
+  "reason": "Bel-sar has no controlled proof yet: the Phase 2 was 22 patients and uncontrolled (8 of 10 eligible controlled at 12 months), and the single 108-patient sham-controlled Phase 3 (CoMpass) has not read out. Peak sales are about $410M in a small rare-disease market with a 50% approval probability, and the only second leg (choroidal metastases, 24-patient open-label Phase 2) is early and depends on CoMpass succeeding, though exclusivity to 2041, 58% of economics kept and no approved competitor are real positives.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "CoMpass misses on time to progression, or the FDA/EMA require a second Phase 3, adding about two years and cash needs beyond 1H 2029 for a single-asset company",
+   "Competing treatments such as IDEAYA's darovasertib Phase 3 (OptimUM-10), or radiotherapy and plaque brachytherapy staying the standard of care, limit uptake in a small market",
+   "Launch execution risk: a new contract manufacturer, a three-component product (drug, microinjector, light device), and a balance sheet that may force dilutive raises"
+  ],
+  "checked": true
+ }
+}

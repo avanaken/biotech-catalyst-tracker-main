@@ -1,0 +1,439 @@
+{
+ "id": "nmibc",
+ "drugToBeat": {
+  "drug": "TAR-200 (Inlexzo, gemcitabine intravesical system)",
+  "company": "Johnson & Johnson",
+  "why": "In BCG-unresponsive carcinoma in situ, the main tracked setting, it has the highest complete response in the class (82%, n=83, label) and the fastest sales ramp (over $90 million in Q3 2026); BCG remains the standard in BCG-naive disease and surveillance or off-label chemotherapy in intermediate-risk disease."
+ },
+ "incumbentFlaw": "Inlexzo carries serious adverse reactions in 24% of patients, fatal reactions in 1.2%, urinary tract infection in 44% (6% Grade 3 to 4), Grade 3 to 4 lipase increase in 12%, dosing interruption in 41% and discontinuation in 7%. Only 35 of 68 responders (51%) kept the response 12 months or longer, which is about 42% of the 83 treated patients, and the label rests on one single-arm Phase 2b cohort with up to 14 device insertions over 24 months.",
+ "scores": [
+  {
+   "drug": "TAR-200 (Inlexzo)",
+   "company": "Johnson & Johnson",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "82% complete response (n=83, single-arm, label) but 24% serious adverse reactions and 1.2% fatal; Phase 3 SunRISe-3 does not read out before 2029."
+  },
+  {
+   "drug": "Anktiva plus BCG",
+   "company": "ImmunityBio",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 3,
+   "note": "62% complete response (n=77, single-arm); randomized QUILT-2.005 versus BCG met its primary endpoint in BCG-naive disease (9 Nov 2026, no numbers); needs BCG and up to 37 months of dosing."
+  },
+  {
+   "drug": "Adstiladrin (nadofaragene)",
+   "company": "Ferring Pharmaceuticals",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "51% complete response (n=98 evaluable), quarterly dosing, 1.9% discontinuation, 11% serious reactions."
+  },
+  {
+   "drug": "Imfinzi plus BCG",
+   "company": "AstraZeneca",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "POTOMAC (n=1,018) disease-free survival hazard ratio 0.68 (95% CI 0.50 to 0.93) versus BCG; Grade 3 to 4 treatment-related events 21% versus 4%; 13 intravenous cycles added to BCG."
+  },
+  {
+   "drug": "Zusduri (UGN-102)",
+   "company": "UroGen Pharma",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "78% complete response at 3 months in recurrent low-grade intermediate-risk disease (single-arm n=223 evaluable); chemoablation, not adjuvant; serious reactions 12%."
+  },
+  {
+   "drug": "cretostimogene (BCG-unresponsive)",
+   "company": "CG Oncology",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 5,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "75% complete response (83/110, single-arm, Lancet Oncology abstract) and no Grade 3 or higher treatment-related events; 46.4% 12-month complete response is a company figure (38% in a company-cited re-analysis counting re-induced patients as failures)."
+  },
+  {
+   "drug": "cretostimogene (intermediate-risk)",
+   "company": "CG Oncology",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 5,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "PIVOT-006 (n=367, open-label, registered as versus observation) recurrence-free survival hazard ratio 0.32 versus surveillance only; topline press release, no active-drug comparator, full data 2 Dec 2026."
+  },
+  {
+   "drug": "cretostimogene (BCG-naive or exposed)",
+   "company": "CG Oncology",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 5,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "CORE-008 single-arm Phase 2: 83.7% complete response in BCG-naive carcinoma in situ (41/49), 85.7% with gemcitabine (24/28, median follow-up 6.6 months); company figures, no randomized data."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "SunRISe-3 (NCT05714202)",
+   "comparison": "TAR-200 with or without cetrelimab versus BCG, BCG-naive high-risk NMIBC, n=1,135",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion 2029-09-18",
+   "result": "Not yet reported; primary endpoint event-free survival.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05714202"
+  },
+  {
+   "trial": "SunRISe-5 (NCT06211764)",
+   "comparison": "TAR-200 versus intravesical mitomycin C or gemcitabine, recurrent high-risk NMIBC after BCG, n=272",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion 2030-11-27",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06211764"
+  },
+  {
+   "trial": "MoonRISe-1 (NCT06319820)",
+   "comparison": "TAR-210 (erdafitinib system) versus mitomycin C or gemcitabine, intermediate-risk NMIBC (FGFR-altered per the class record; the registry fields I read did not state FGFR status), n=641",
+   "status": "Recruiting",
+   "readout": "Primary completion 2028-06-28",
+   "result": "Not yet reported; primary endpoint disease-free survival.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06319820"
+  },
+  {
+   "trial": "MoonRISe-3 (NCT06919965)",
+   "comparison": "TAR-210 versus intravesical mitomycin C or gemcitabine, high-risk NMIBC, n=220",
+   "status": "Recruiting",
+   "readout": "Primary completion 2028-04-06",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06919965"
+  },
+  {
+   "trial": "THOR-2 (NCT04172675)",
+   "comparison": "Oral erdafitinib versus investigator's choice of intravesical gemcitabine, mitomycin C or hyperthermic mitomycin C, high-risk papillary-only NMIBC recurring after BCG (Cohort 1, randomized); Cohorts 2 and 3 are single-arm; n=107 in total",
+   "status": "Completed",
+   "readout": "Primary completion 2024-07-12 (actual)",
+   "result": "Cohort 1 recurrence-free survival hazard ratio 0.28 (95% CI 0.13 to 0.61; p=0.0007), 49 erdafitinib versus 24 chemotherapy patients; median not estimable versus 11.6 months (registry-posted results; small, not a cretostimogene comparison).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT04172675"
+  },
+  {
+   "trial": "BRIDGE (NCT05538663)",
+   "comparison": "BCG versus intravesical gemcitabine plus docetaxel, high-risk NMIBC, n=870 (ECOG-ACRIN)",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion 2029-11-01",
+   "result": "Not yet reported; primary endpoint event-free survival.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05538663"
+  },
+  {
+   "trial": "POTOMAC (NCT03528694)",
+   "comparison": "Durvalumab plus BCG induction and maintenance versus BCG induction and maintenance, BCG-naive high-risk NMIBC, n=1,018 randomized 1:1:1 (add-on design, open-label)",
+   "status": "Primary analysis published (Lancet 2025); approved 28 May 2026",
+   "readout": "Reported",
+   "result": "Disease-free survival hazard ratio 0.68 (95% CI 0.50 to 0.93; p=0.015); Grade 3 to 4 treatment-related events 21% (71/336) versus 4% (13/339).",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41115436/"
+  },
+  {
+   "trial": "CREST (NCT04165317)",
+   "comparison": "Sasanlimab plus BCG induction and maintenance versus BCG induction and maintenance, BCG-naive high-risk NMIBC, n=1,055 randomized 1:1:1 (add-on design)",
+   "status": "Primary analysis published (Nature Medicine, Aug 2025); registry status not rechecked",
+   "readout": "Reported",
+   "result": "Event-free survival hazard ratio 0.68 (95% CI 0.49 to 0.94; one-sided p=0.0095); 36-month event-free survival 82.1% versus 74.8%. Grade 3 to 4 safety not in the abstract; US regulatory status unverified.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/40450141/"
+  },
+  {
+   "trial": "QUILT-2.005 (registry NCT02138734, mapping inferred)",
+   "comparison": "Anktiva (N-803) plus BCG versus BCG alone, BCG-naive high-grade NMIBC, n=370 per company (369 enrolled per registry; registry lists Phase 1/2; add-on design, open-label)",
+   "status": "Final primary analysis positive (company release 9 Nov 2026); registry primary completion 2026-09-30, active not recruiting",
+   "readout": "Full data at an unspecified upcoming congress; sBLA by end-2026",
+   "result": "Statistically significant improvement versus BCG alone in carcinoma in situ per the company; no numbers disclosed, and I did not open the release.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT02138734"
+  },
+  {
+   "trial": "KEYNOTE-676 (NCT03711032)",
+   "comparison": "Pembrolizumab plus BCG versus BCG alone, high-risk NMIBC, n=1,397 (add-on design)",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion 2028-07-31",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT03711032"
+  },
+  {
+   "trial": "TARA-002 Phase 3 (NCT07480356)",
+   "comparison": "TARA-002 versus investigator's choice of intravesical chemotherapy, BCG-naive high-grade NMIBC, n=284",
+   "status": "Recruiting",
+   "readout": "Primary completion 2028-04",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07480356"
+  },
+  {
+   "trial": "Nadofaragene versus best usual care (NCT06929286)",
+   "comparison": "Nadofaragene firadenovec versus best usual care (gemcitabine, docetaxel), NMIBC (population not confirmed), n=125",
+   "status": "Recruiting",
+   "readout": "Primary completion 2028-04",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06929286"
+  },
+  {
+   "trial": "Nadofaragene alone or with chemotherapy or pembrolizumab (NCT06545955)",
+   "comparison": "Nadofaragene alone versus nadofaragene plus gemcitabine and docetaxel versus nadofaragene plus pembrolizumab, high-grade BCG-unresponsive NMIBC, n=250 (comparison of combinations, not a competitor)",
+   "status": "Recruiting",
+   "readout": "Primary completion 2028-06-30",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06545955"
+  },
+  {
+   "trial": "SHR-1501 Phase 3 (NCT07424287)",
+   "comparison": "SHR-1501 plus BCG versus investigator-selected chemotherapy (epirubicin, pirarubicin, gemcitabine, hydroxycamptothecin or mitomycin), BCG-unresponsive NMIBC, n=236 (Chinese-sponsor agent)",
+   "status": "Recruiting",
+   "readout": "Primary completion 2030-06",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07424287"
+  },
+  {
+   "trial": "BCG plus gemcitabine (NCT07000084)",
+   "comparison": "BCG alone versus BCG plus gemcitabine, NMIBC (population not confirmed), n=330 (add-on design)",
+   "status": "Registry status not rechecked",
+   "readout": "Primary completion 2028-06-05",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07000084"
+  },
+  {
+   "trial": "BCG plus mitomycin (NCT06462001)",
+   "comparison": "BCG alone versus BCG plus mitomycin C, NMIBC (population not confirmed), n=500 (add-on design)",
+   "status": "Registry status not rechecked",
+   "readout": "Primary completion 2026-12-01",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06462001"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "CGON",
+   "assetId": "cretostimogene-bcg-unresponsive-nmibc",
+   "drug": "cretostimogene grenadenorepvec (BCG-unresponsive)",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Safety: no Grade 3 or higher treatment-related events and no treatment-related discontinuations (n=112, Lancet Oncology abstract), versus 24% serious adverse reactions and 7% discontinuation for Inlexzo; the 12-month complete response of 46.4% is a company figure not in the abstract and is not like-for-like with Inlexzo's 35 of 83 treated (about 42%) with a response lasting 12 months or longer.",
+   "against": "TAR-200 (Inlexzo): 82% complete response at any time versus 75% (83/110).",
+   "proofEvent": "No head-to-head is registered, so proof depends on the 12-month Cohort P data at SUO (4 Dec 2026), BLA completion before end of March 2027 and the FDA label and launch against Inlexzo, which has been on the market since Sep 2025.",
+   "proofDate": "2026-12-04",
+   "proofDateLabel": "SUO poster 4 Dec 2026; BLA completion by end Mar 2027; approval not before late 2027 (estimate)",
+   "whatWouldDisprove": "A 12-month complete response that stays near the 38% re-analysis figure while Inlexzo's durability holds, an FDA inspection or manufacturing delay, or a label that matches Inlexzo's safety profile."
+  },
+  {
+   "ticker": "CGON",
+   "assetId": "cretostimogene-intermediate-risk-nmibc",
+   "drug": "cretostimogene grenadenorepvec (intermediate-risk)",
+   "status": "Possible candidate",
+   "evidenceGrade": "No comparative data",
+   "edge": "Randomized open-label Phase 3 (n=367) recurrence-free survival hazard ratio 0.32 (95% CI 0.23 to 0.45; p<0.0001) versus surveillance, with no Grade 3 or higher treatment-related events (company topline); the control is no treatment, so there is no comparison with any active drug.",
+   "against": "Intravesical mitomycin or gemcitabine (off label) and Zusduri chemoablation; later, TAR-210 (MoonRISe-1) and nadofaragene (ABLE-32 versus observation).",
+   "proofEvent": "Full PIVOT-006 data at SUO (absolute recurrence-free rates, events, results by post-operative chemotherapy use), then the second BLA in Q2 2027; a chemotherapy-controlled trial or indirect comparison would be needed to move this to Leading candidate, and none is registered.",
+   "proofDate": "2026-12-02",
+   "proofDateLabel": "SUO late-breaking podium 2 Dec 2026; second BLA Q2 2027",
+   "whatWouldDisprove": "Full data showing a small absolute benefit, no benefit in low-grade or chemotherapy-treated patients, or fading separation from surveillance past 17 months; a TAR-210 win over chemotherapy in 2028 would also challenge it."
+  },
+  {
+   "ticker": "CGON",
+   "assetId": "cretostimogene-bcg-naive-exposed-nmibc",
+   "drug": "cretostimogene grenadenorepvec (BCG-naive or exposed)",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Single-arm complete response 83.7% in BCG-naive carcinoma in situ (41/49) and 85.7% with gemcitabine (24/28; median follow-up 6.6 months), with no Grade 3 or higher treatment-related events; these are company figures.",
+   "against": "BCG alone, which is the control for Imfinzi plus BCG (POTOMAC hazard ratio 0.68) and Anktiva plus BCG (QUILT-2.005, positive, no numbers).",
+   "proofEvent": "Cohort CX 12-month data at SUO, Cohort B (BCG-exposed) data, and registration of a randomized Phase 3 against BCG or chemotherapy; no such trial is registered on ClinicalTrials.gov (CORE-008 NCT06567743 is a 325-patient Phase 2, all arms experimental).",
+   "proofDate": "2026-12-04",
+   "proofDateLabel": "SUO late-breaking podium 4 Dec 2026 (data only; a randomized readout is years away)",
+   "whatWouldDisprove": "A 12-month complete response or event-free survival that falls well below the early figures, or no randomized design being started while Anktiva and Imfinzi build BCG-naive labels."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "Anktiva (nogapendekin alfa inbakicept) plus BCG",
+   "company": "ImmunityBio",
+   "why": "Randomized QUILT-2.005 (n about 370) beat BCG alone in BCG-naive carcinoma in situ (company release 9 Nov 2026, no numbers yet); sBLA planned by end-2026, and the label already covers BCG-unresponsive carcinoma in situ (62% complete response) and papillary-only disease."
+  },
+  {
+   "drug": "TAR-210 (erdafitinib intravesical system)",
+   "company": "Johnson & Johnson",
+   "why": "Randomized Phase 3 programs against intravesical chemotherapy in intermediate-risk (MoonRISe-1, n=641, Jun 2028) and high-risk disease (MoonRISe-3, n=220, Apr 2028); oral erdafitinib beat chemotherapy in the small THOR-2 cohort (hazard ratio 0.28, 49 versus 24 patients); FGFR-altered tumors only per the class record."
+  },
+  {
+   "drug": "Imfinzi (durvalumab) plus BCG",
+   "company": "AstraZeneca",
+   "why": "Approved 28 May 2026 for BCG-naive high-risk disease on a large Phase 3 (disease-free survival hazard ratio 0.68), the only controlled approved add-on to BCG, though with 21% Grade 3 to 4 treatment-related events."
+  },
+  {
+   "drug": "Zusduri (UGN-102) and UGN-103",
+   "company": "UroGen Pharma",
+   "why": "Approved chemoablation for recurrent low-grade intermediate-risk disease (78% complete response at 3 months, $68.0 million Q3 2026 sales); UGN-103 has a 14 Jun 2027 FDA action date."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Class record: nmibc.json (fact-checked, 25 Nov 2026)",
+   "url": "",
+   "date": "2026-11-25"
+  },
+  {
+   "name": "ClinicalTrials.gov: cretostimogene studies (BOND-003, PIVOT-006, CORE-008; none has an active comparator)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=cretostimogene&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: PIVOT-006 NCT06111235 (randomized versus observation, primary completion 2026-11, no posted results)",
+   "url": "https://clinicaltrials.gov/study/NCT06111235",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: nadofaragene studies (NCT06929286, NCT06545955, NCT06510374)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=nadofaragene&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: TAR-200 studies (SunRISe-3, SunRISe-5)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=TAR-200&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: N-803 bladder studies (NCT02138734 as QUILT-2.005, inferred)",
+   "url": "https://clinicaltrials.gov/study/NCT02138734",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: NMIBC randomized active-comparator search",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=non-muscle+invasive+bladder+cancer&pageSize=100",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: SunRISe-3 NCT05714202",
+   "url": "https://clinicaltrials.gov/study/NCT05714202",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: BRIDGE NCT05538663",
+   "url": "https://clinicaltrials.gov/study/NCT05538663",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: THOR-2 NCT04172675 (posted results)",
+   "url": "https://clinicaltrials.gov/study/NCT04172675",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: MoonRISe-1 NCT06319820",
+   "url": "https://clinicaltrials.gov/study/NCT06319820",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: SHR-1501 versus chemotherapy NCT07424287",
+   "url": "https://clinicaltrials.gov/study/NCT07424287",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "CG Oncology: PIVOT-006 topline release (not opened by the skeptic review; figures from the class record)",
+   "url": "https://www.stocktitan.net/news/CGON/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-pmd320fjow5c.html",
+   "date": "2026-11-16"
+  },
+  {
+   "name": "ImmunityBio: QUILT-2.005 met primary endpoint (not opened by the skeptic review)",
+   "url": "https://www.stocktitan.net/news/IBRX/immunity-bio-announces-anktiva-plus-bcg-meets-primary-endpoint-in-912nnt005svb.html",
+   "date": "2026-11-09"
+  },
+  {
+   "name": "PubMed: BOND-003 Cohort C, Lancet Oncology 2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42508433/",
+   "date": "2026-07-27"
+  },
+  {
+   "name": "PubMed: POTOMAC, Lancet 2025",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41115436/",
+   "date": "2025-10-01"
+  },
+  {
+   "name": "PubMed: CREST sasanlimab plus BCG, Nature Medicine 2025",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40450141/",
+   "date": "2025-08"
+  },
+  {
+   "name": "PubMed: network meta-analysis of intravesical therapy in intermediate-risk NMIBC (PMID 33762203; chemotherapy with versus without maintenance, no observation arm, no cretostimogene)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33762203/",
+   "date": "2022-03"
+  },
+  {
+   "name": "DailyMed: INLEXZO label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb",
+   "date": "2026-10-29"
+  }
+ ],
+ "notes": "Skeptic review of 26 Nov 2026: the only tracked rating above Possible candidate (cretostimogene, intermediate-risk, Leading candidate) was downgraded to Possible candidate, because its randomized evidence is open-label, topline-only, and against surveillance, not against any active drug, and no chemotherapy-controlled or indirect comparison exists. No randomized trial in this class compares cretostimogene with another active drug: PIVOT-006 is registered as versus observation, and BOND-003 and CORE-008 are single-arm. A PubMed search for network meta-analyses or matching-adjusted comparisons covering cretostimogene, nadofaragene, TAR-200 or N-803 returned 0 results; the one intermediate-risk network meta-analysis found (PMID 33762203) compares chemotherapy with and without maintenance and BCG, not these drugs or observation. Every cross-drug efficacy comparison is therefore cross-trial between single-arm studies with different follow-up and review methods. The 42% versus 46.4% durability comparison is not like-for-like: Inlexzo's 42% is 35 of 83 treated patients with a response lasting 12 months or longer (label), while the 46.4% cretostimogene 12-month complete response is a company figure not in the Lancet Oncology abstract. PIVOT-006 and QUILT-2.005 figures come from company releases hosted on a third-party site that I did not open; PIVOT-006 registry primary completion is 2026-11 with no posted results. QUILT-2.005 is mapped to NCT02138734 (Phase 1/2, 369 enrolled, BCG alone as active comparator), a probable but not explicit match. Registry oddities: BOND-003 lists enrollment of 190 and primary completion 2030-06-16, and a separate cretostimogene Phase 2 (NCT07283835, n=16, BCG-unresponsive) is not in the class record. THOR-2 results are small and for oral erdafitinib, not TAR-210. CREST was corrected to the Nature Medicine publication (n=1,055 randomized, event-free survival hazard ratio 0.68); US filing status is unconfirmed. Add-on designs (POTOMAC, CREST, QUILT-2.005, KEYNOTE-676, BCG plus gemcitabine or mitomycin) compare a drug plus BCG against BCG, which is a randomized active control but not a head-to-head between two competing drugs. Other randomized registrations from the same search, listed only by arm structure and not individually verified, include Verity-BCG NCT05037279, disitamab vedotin plus BCG versus BCG NCT07207824, Alpha1H plus chemotherapy versus chemotherapy NCT07804056 and submucosal versus intravesical gemcitabine NCT07198451. Proof dates are best estimates; approval timing for cretostimogene is an estimate.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "cretostimogene grenadenorepvec (intermediate-risk)",
+   "was": "Leading candidate; evidenceGrade Cross-trial comparison",
+   "now": "Possible candidate; evidenceGrade No comparative data",
+   "reason": "PIVOT-006 (NCT06111235) is registered and described as randomized versus observation only; it has no active-drug arm and its hazard ratio of 0.32 is not a comparison with the drug to beat or with chemotherapy. Data are an open-label company topline (registry shows no posted results), no indirect comparison exists (PubMed search returned 0 hits), and a cross-trial gap against POTOMAC's 0.68 is not like-for-like."
+  },
+  {
+   "drug": "cretostimogene (intermediate-risk) score row",
+   "was": "efficacy 4",
+   "now": "efficacy 3",
+   "reason": "Efficacy against surveillance cannot be ranked against active-drug results in the class; note rewritten to say there is no active-drug comparator. Evidence kept at 4 (one large Phase 3)."
+  },
+  {
+   "drug": "cretostimogene (BCG-unresponsive)",
+   "was": "Edge and score note presented 46.4% 12-month complete response as if established and as close to Inlexzo's 42%",
+   "now": "Edge and note label 46.4% as a company figure absent from the Lancet Oncology abstract and say the 42% Inlexzo figure is a different measure; complete response quoted as 75% (83/110) per the abstract",
+   "reason": "The abstract I fetched reports 75% (95% CI 66.3 to 83.2), no Grade 3 to 4 events and no discontinuations, but does not state 12-month complete response; Inlexzo's 35/83 is responders lasting 12 months or longer, not 12-month complete response. Rating stays Possible candidate."
+  },
+  {
+   "drug": "CREST (NCT04165317) head-to-head entry",
+   "was": "n=1,068, result 'about 32% lower risk' from a search-result summary, readout AUA 2025, source PubMed 40450141",
+   "now": "n=1,055 randomized, Nature Medicine Aug 2025, event-free survival hazard ratio 0.68 (95% CI 0.49 to 0.94), 36-month event-free survival 82.1% versus 74.8%",
+   "reason": "Corrected from the PubMed abstract; the earlier entry used an unverified summary."
+  },
+  {
+   "drug": "QUILT-2.005 head-to-head entry",
+   "was": "Source was a third-party news reader; n=370; registry id presented as established",
+   "now": "Source changed to ClinicalTrials.gov NCT02138734 (Phase 1/2, 369 enrolled, BCG alone as active comparator, primary completion 2026-09-30); mapping flagged as inferred",
+   "reason": "Registry page does not explicitly name the trial QUILT-2.005; the company result (no numbers) was not opened."
+  },
+  {
+   "drug": "THOR-2 (NCT04172675) head-to-head entry",
+   "was": "Population 'FGFR-altered high-risk NMIBC recurring after BCG, n=107 across cohorts'; comparator gemcitabine or mitomycin C",
+   "now": "Cohort 1 population is high-risk papillary-only NMIBC after BCG; comparator includes hyperthermic mitomycin C; Cohorts 2 and 3 are single-arm; medians not estimable versus 11.6 months added",
+   "reason": "Corrected against the registry record (the FGFR label was not on the page I read)."
+  },
+  {
+   "drug": "SunRISe-5 and MoonRISe-1 head-to-head entries",
+   "was": "SunRISe-5 'about Nov 2030'; MoonRISe-1 'FGFR-altered' stated as fact",
+   "now": "SunRISe-5 primary completion 2030-11-27; MoonRISe-1 FGFR status marked as per class record, not seen in registry fields",
+   "reason": "Date made exact from the registry; FGFR status not confirmed in the fields I read."
+  },
+  {
+   "drug": "Head-to-head list",
+   "was": "12 entries",
+   "now": "17 entries: added NCT06545955 (nadofaragene combinations), NCT07424287 (SHR-1501 plus BCG versus chemotherapy, n=236), NCT07000084 (BCG plus gemcitabine versus BCG, n=330) and NCT06462001 (BCG plus mitomycin versus BCG, n=500); NCT06929286 population marked unconfirmed",
+   "reason": "These randomized active-arm trials were in the registry search but missing from the list; further ones are named in notes."
+  },
+  {
+   "drug": "Notes and sources",
+   "was": "Said PubMed found nothing relevant and cited the HIVEC network meta-analysis; cited CREST from a search summary",
+   "now": "Search rerun (0 hits for cretostimogene, nadofaragene, TAR-200 or N-803 network or matching-adjusted analyses); intermediate-risk network meta-analysis PMID 33762203 described accurately; added sources fetched this review; third-party-hosted releases marked as not opened",
+   "reason": "Keeps unverified claims labelled and records what the skeptic check actually found."
+  }
+ ]
+}

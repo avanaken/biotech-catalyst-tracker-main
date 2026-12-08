@@ -1,0 +1,813 @@
+{
+ "ticker": "DYN",
+ "name": "Dyne Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Waltham, Massachusetts",
+ "website": "https://www.dyne-tx.com",
+ "status": "independent",
+ "statusNote": "Independent and listed on Nasdaq. No acquisition, merger or tender offer appears in SEC filings or press releases through 25 Nov 2026; the latest 8-Ks are the 5 Nov 2026 results and the 29 Sep 2026 data release, and the latest press release (24 Nov 2026) announces a Piper Sandler fireside chat on 1 Dec 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Dyne develops muscle-targeted oligonucleotide conjugates (FORCE platform: a transferrin receptor 1 antibody fragment linked to an oligonucleotide) for Duchenne muscular dystrophy (DMD), myotonic dystrophy type 1 (DM1) and facioscapulohumeral muscular dystrophy (FSHD).",
+ "whyOnList": "Two binary events land in Q1 2027: the FDA decision on z-rostudirsen for exon 51 DMD on 21 Jan 2027 (priority review; management says the FDA does not expect an advisory committee) and topline data from the 71-patient registrational cohort of z-basivarsen in DM1. DM1 is the larger market, and the shares closed down more than 16% on 8 Sep 2026 (31% lower premarket) when Novartis's del-desiran missed the same primary endpoint, video hand opening time, so the readout can move the stock 30% or more either way. A DM1 filing (Q3 2027) and a possible DM1 decision in H1 2028 also fall inside the window.",
+ "therapeuticAreas": [
+  "Neuromuscular",
+  "Rare genetic disease"
+ ],
+ "market": {
+  "price": 17.74,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 3324,
+  "sharesBasicM": 187.39,
+  "sharesDilutedM": 193.9,
+  "sharesNote": "Basic = 187,386,963 common shares outstanding at 30 Oct 2026 (10-Q cover), which includes the 21,045,000 shares sold in July 2026 at $20.50 (net proceeds $404.9M, already in 30 Sep cash). Diluted adds 4.17M unvested restricted stock units and about 2.3M net shares from 13.78M options (weighted average exercise price $18.04; treasury method estimate: intrinsic value was $29.0M at the 30 Sep close of $16.11, which I scale to about $41M at $17.74). The 10-Q anti-dilutive table lists only options and restricted stock units: no pre-funded warrants or convertible notes. No shares were sold under the $300M at-the-market program in the first nine months of 2026 and no financing has been announced since quarter end. Small inducement grants made after 30 Sep are not included.",
+  "cashUSDm": 1134.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 225.4,
+  "debtNote": "Hercules Capital term loans: $200.0M principal outstanding (tranches of $100M in June 2025, $50M in Dec 2025, $50M in June 2026). Floating rate of prime plus 2.45% with a 7.50% prime floor (effective rate 11.4% in Q3 2026), interest-only to 1 Jul 2029, maturity 1 Jul 2030, plus a 5.5% end-of-term charge ($11.0M, not in the debt figure). Up to $200M more is available ($125M on milestones, $75M at lender discretion). A minimum cash covenant of 40% of outstanding principal starts 1 Jul 2027 but is not tested while market capitalization exceeds $1.65B; a minimum revenue covenant starts nine months after a first approval if principal exceeds $100M. Debt also includes $25.4M of vendor financing at 5% fixed, due within 12 months. Lease liabilities of about $18.9M are excluded.",
+  "quarterlyOpexUSDm": 197.1,
+  "runwayGuidance": "Cash, cash equivalents and marketable securities as of September 30, 2026 will be sufficient to fund operations into the second quarter of 2028 (management says this excludes z-rostudirsen revenue).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 34.33,
+  "analystRatingSummary": "17 analysts: 12 Strong Buy, 3 Buy, 1 Hold, 1 Sell; mean target $34.33, median $36, range $10 to $50, per stockanalysis.com (data updated 12 Nov 2026)"
+ },
+ "otherAssetsUSDm": 115,
+ "otherAssetsNote": "Risk-weighted value of a rare pediatric disease priority review voucher. Z-rostudirsen holds the FDA Rare Pediatric Disease designation and the FDA page (current 29 Apr 2026) says vouchers can be awarded through 30 Sep 2029. Assumes a sale value of about $150M (my assumption, recent sale prices unverified) x 78% approval probability. The company has not confirmed voucher eligibility in any release or filing section read.",
+ "thesis": {
+  "bull": [
+   "FDA approves z-rostudirsen on 21 Jan 2027 on dystrophin (2.87% of normal unadjusted and 5.46% adjusted for muscle content, versus about 0.3% unadjusted for weekly eteplirsen in a cross-trial comparison) and Dyne takes most of the roughly 1,600-patient US exon 51 segment with monthly dosing priced near eteplirsen's roughly $1M per year.",
+   "The ACHIEVE registrational cohort (71 patients, randomized 3:1) hits on video hand opening time at 6 months with supportive splicing and function trends; earlier cohorts showed a 3.6 second gain versus placebo against a 3.5 second standard deviation of change.",
+   "FDA accepts hand opening time as an intermediate clinical endpoint and grants DM1 accelerated approval in H1 2028 into a US population of 30,000 to 40,000 with no approved disease-modifying drug; Novartis took a $1.9B impairment on del-desiran and expects to need another Phase 3.",
+   "An exon 51 approval validates the platform for four more exon programs (44, 45, 53, 55) that management says could triple the DMD addressable market, plus FSHD.",
+   "With Avidity inside Novartis, Dyne is the last independent late-stage muscle-delivery platform and a plausible acquisition target after a clean Q1 2027."
+  ],
+  "bear": [
+   "The DM1 cohort misses or is equivocal: Novartis's 159-patient Phase 3 failed on the same endpoint, Oppenheimer estimates placebo variability could cut power to 55%, the placebo arm has only about 18 patients and the September 2026 update gave no p-values.",
+   "Even with a hit, management says FDA has acknowledged that hand opening time is an incomplete measure; accelerated approval may need function trends that a 6-month, 71-patient study cannot show, pushing approval to the HARMONIA Phase 3 (primary completion July 2028).",
+   "FDA issues a complete response for z-rostudirsen: the package is a 32-patient cohort with a surrogate endpoint and post hoc functional p-values, the product is a first-of-kind conjugate made by contract manufacturers, and the agency rejected Capricor's DMD therapy on 20 Nov 2026 for insufficient evidence of effectiveness.",
+   "Exon 51 alone is small (about 1,600 US patients; Sarepta's three exon-skipping drugs together sold $240M in Q3 2026) and launch pace depends on payer coverage; 2027 revenue consensus is about $54M.",
+   "Operating expenses are $197M per quarter against $1.13B of cash and $225M of debt; runway ends in Q2 2028 before product revenue, so an equity raise in 2027 is likely."
+  ],
+  "keyDebate": "Will the 71-patient ACHIEVE registrational cohort show a statistically significant hand opening time benefit with enough supporting splicing and function data for FDA to grant accelerated approval in DM1, given that Novartis's del-desiran failed on the same endpoint?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-21",
+   "windowEnd": "2027-01-21",
+   "dateLabel": "21 Jan 2027",
+   "certainty": "fixed",
+   "event": "FDA decision (PDUFA target date) on the z-rostudirsen BLA for accelerated approval in DMD amenable to exon 51 skipping",
+   "assetId": "z-rostudirsen-dmd-exon-51",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 78,
+   "winLooksLike": "Accelerated approval on time with a label covering ambulant and non-ambulant exon 51 patients, dystrophin data and ideally functional data in the clinical studies section, no boxed warning, and a priority review voucher.",
+   "sourceUrl": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-doxj5yqtxvyj.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Topline data from the ACHIEVE registrational expansion cohort of z-basivarsen in DM1 (n=71, 6.8 mg/kg every 8 weeks vs placebo, 3:1; primary endpoint video hand opening time at 6 months)",
+   "assetId": "z-basivarsen-dm1",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Statistically significant hand opening time improvement versus placebo of about 3 seconds or more, significant splicing correction, favorable trends on 5 times sit-to-stand, 10-meter walk/run and strength, and no related serious adverse events.",
+   "sourceUrl": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-doxj5yqtxvyj.html"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "US commercial launch of z-rostudirsen and price announcement, if approved on schedule",
+   "assetId": "z-rostudirsen-dmd-exon-51",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 72,
+   "winLooksLike": "Drug shipping within weeks of approval, list price near the roughly $1M per year eteplirsen benchmark, and early payer policies without step edits through eteplirsen.",
+   "sourceUrl": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-doxj5yqtxvyj.html"
+  },
+  {
+   "date": "2027-05-06",
+   "windowEnd": "2027-05-14",
+   "dateLabel": "May 2027 (Q1 2027 results, estimate)",
+   "certainty": "estimated",
+   "event": "First z-rostudirsen sales print with Q1 2027 results (partial quarter) and early start-form and coverage metrics",
+   "assetId": "z-rostudirsen-dmd-exon-51",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Patient start forms on track for 75 to 100 treated patients by year end 2027, ahead of the roughly $50M to $54M 2027 revenue consensus.",
+   "sourceUrl": "https://stockanalysis.com/stocks/dyn/transcripts/669256-jefferies-global-healthcare-conference-2026/"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "2027 after DM1 data (estimate)",
+   "certainty": "estimated",
+   "event": "Likely equity or debt financing to extend runway beyond Q2 2028; up to $200M of Hercules tranches remain undrawn",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Capital raised after positive DM1 data at a higher share price, or milestone tranches drawn from Hercules, funding operations through the DM1 launch.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1818794/000181879426000012/R16.htm"
+  },
+  {
+   "date": "2027-08-04",
+   "windowEnd": "2027-08-13",
+   "dateLabel": "Aug 2027 (Q2 2027 results, estimate)",
+   "certainty": "estimated",
+   "event": "First full quarter of z-rostudirsen sales",
+   "assetId": "z-rostudirsen-dmd-exon-51",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Quarterly net sales of $15M or more with clear switching from eteplirsen and payer coverage at most of the roughly 100 centers that treat 80% of patients.",
+   "sourceUrl": "https://stockanalysis.com/stocks/dyn/transcripts/801020-jefferies-global-healthcare-conference/"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027",
+   "certainty": "guided",
+   "event": "BLA submission for US accelerated approval of z-basivarsen in DM1 (conditional on supportive registrational cohort data)",
+   "assetId": "z-basivarsen-dm1",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Submission on schedule with a request for priority review, after a pre-BLA meeting in which FDA accepts hand opening time as the basis for accelerated approval.",
+   "sourceUrl": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-doxj5yqtxvyj.html"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimate; management expects to share more in the coming year)",
+   "certainty": "estimated",
+   "event": "First patient dosed in the DYNE-302 Phase 1 study in FSHD and timeline for first biomarker data",
+   "assetId": "dyne-302-fshd",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Dosing underway in the placebo-controlled multiple ascending dose study with first DUX4 biomarker data scheduled for 2028.",
+   "sourceUrl": "https://stockanalysis.com/stocks/dyn/transcripts/801020-jefferies-global-healthcare-conference/"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (estimate)",
+   "certainty": "estimated",
+   "event": "FDA feedback on a basket trial for DMD exons 44, 45, 53 and 55 and first clinical trial filing; management plans the FDA discussion after the exon 51 decision",
+   "assetId": "dmd-other-exons-44-45-53-55",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "FDA agrees to a single basket trial with dystrophin as the accelerated approval endpoint and Dyne files to start dosing by early 2028.",
+   "sourceUrl": "https://stockanalysis.com/stocks/dyn/transcripts/745853-morgan-stanley-24th-annual-global-healthcare-conference/"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "Q4 2027 (estimate, about 60 days after submission)",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance of the z-basivarsen BLA, priority review decision and PDUFA date",
+   "assetId": "z-basivarsen-dm1",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 48,
+   "winLooksLike": "BLA accepted with priority review, a PDUFA date in H1 2028 and no advisory committee planned.",
+   "sourceUrl": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-doxj5yqtxvyj.html"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (launch guided if priority review; decision date not set)",
+   "certainty": "estimated",
+   "event": "FDA decision on z-basivarsen accelerated approval in DM1 and potential US launch",
+   "assetId": "z-basivarsen-dm1",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 42,
+   "winLooksLike": "Accelerated approval for adults with DM1 without a restrictive label, and launch through the field team that sells z-rostudirsen.",
+   "sourceUrl": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-doxj5yqtxvyj.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "z-basivarsen-dm1",
+   "drug": "zeleciment basivarsen",
+   "brand": "",
+   "codes": "DYNE-101; z-basivarsen",
+   "indication": "Myotonic dystrophy type 1 (DM1)",
+   "modality": "antisense oligonucleotide",
+   "target": "DMPK RNA (delivered via transferrin receptor 1)",
+   "mechanism": "An antibody fragment that binds transferrin receptor 1 carries an antisense oligonucleotide into muscle, where it degrades toxic nuclear DMPK RNA and corrects mis-splicing.",
+   "stage": "Phase 3",
+   "stageDetail": "The 71-patient registrational expansion cohort of the Phase 1/2 ACHIEVE trial completed enrollment in June 2026; topline data are guided for Q1 2027 and a BLA for accelerated approval for Q3 2027. The confirmatory Phase 3 HARMONIA trial (n=150) began dosing in July 2026.",
+   "designations": "FDA Breakthrough Therapy, Fast Track, Orphan Drug; EMA and Japan orphan designations",
+   "rights": "Wholly owned worldwide; management says Europe and Japan are unpartnered. The 2025 10-K sections read disclose no royalty on this program; a December 2025 cross-license with Avidity carried no monetary consideration.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned rare-disease guide of 65% less about 5 points because management expects gross margins like an antibody-drug conjugate: 65 - 5 = 60. No partner share and no licensor royalty found.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "My estimate; no published consensus peak found. US: about 35,000 patients (the 10-K cites about 40,000; management said 30,000 or more in Sept 2026) x 18% treated at peak x $300K net price = about $1.9B. Ex-US about $0.6B at lower prices (the 10-K cites over 55,000 patients in the European Union; Europe and Japan need HARMONIA). Assumes at least one competitor reaches market.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "Later of 12-year US biologic exclusivity (to about 2040.5 from a mid-2028 approval) and patents. The 2025 10-K lists issued US patents for the DM1 program expiring in 2039, 2042 and 2043 and FORCE platform patents expiring in 2042, before any extension. I use 2042; which patent covers the commercial product was not verified.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 42,
+   "posBaseRatePct": 55,
+   "posRationale": "Base rate for a registrational-stage program is about 50 to 58%. Up: earlier cohorts showed a 3.6 second hand opening time gain versus placebo against a 3.5 second standard deviation of change, and PepGen's Nov 2026 data (3.9 seconds at 10 mg/kg, n=6) show the endpoint responds to deeper splicing correction. Down: Novartis's 159-patient Phase 3 missed on the same endpoint, the cohort's blinded baseline standard deviation is 6.0 seconds, the placebo arm is about 18 patients, Oppenheimer puts power near 55%, and my own check gives 37 to 87% power across true effects of 2 to 3.6 seconds. I use 55% for a positive readout x about 75% that FDA approves on that package = 42%; a later approval through HARMONIA is possible but not counted.",
+   "keyTrial": "ACHIEVE (NCT05481879), Phase 1/2, 127 enrolled; registrational expansion cohort n=71 randomized 3:1 to 6.8 mg/kg IV every 8 weeks or placebo, double-blind; primary endpoint change in middle finger video hand opening time at 6 months. Confirmatory HARMONIA (NCT07486934), Phase 3, n=150, 1:1 vs placebo, primary 5 times sit-to-stand at Week 49, primary completion July 2028.",
+   "efficacy": "Pooled multiple ascending dose cohorts (n=25 to 26; only 8 received 6.8 mg/kg for the full 12 months): hand opening time improved 3.2 seconds at 6 months from an 8.2 second baseline versus 0.4 seconds worsening on placebo (n=14), a 3.6 second difference. At 12 months versus baseline: 5 times sit-to-stand improved 1.2 seconds, 10-meter walk/run 0.3 seconds, quantitative muscle testing 4.8% of predicted and the patient-reported health index 25.2%. Management cites about 20% splicing correction at 5.4 and 6.8 mg/kg. No p-values reported.",
+   "safety": "No related serious treatment-emergent adverse events among participants enrolled in the multiple ascending dose portion (safety data as of 20 Apr 2026). Discontinuation and overall adverse event rates were not disclosed in the latest release. No clinical hold on this program.",
+   "evidenceGaps": "Placebo-controlled data at the registrational dose come from one small cohort; 12-month function data compare with baseline and natural history, not placebo; no p-values; powering assumptions unpublished; no FDA agreement on the accelerated approval endpoint has been disclosed, and management says FDA called hand opening time an incomplete measure; the registrational cohort's baseline is 8.3 seconds with a 6.0 second standard deviation.",
+   "nextCatalyst": "Topline data from the ACHIEVE registrational expansion cohort, Q1 2027",
+   "competition": "No disease-modifying DM1 drug is approved. Novartis's del-desiran (from Avidity) missed the primary endpoint of its 159-patient Phase 3 HARBOR trial in Sept 2026; Novartis took a $1.9B impairment and expects to need another Phase 3. PepGen's PGN-EDODM1 showed 46.5% splicing correction and a 3.9 second hand opening time gain at 10 mg/kg (n=6) in Nov 2026 but remains under a US partial clinical hold; Vertex's VX-670 and Sarepta's SRP-1003 are in Phase 1/2.",
+   "categoryName": "Myotonic dystrophy type 1: DMPK-targeting oligonucleotides",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "del-desiran (Novartis/Avidity), PGN-EDODM1 (PepGen), VX-670 (Vertex/Entrada), SRP-1003 (Sarepta/Arrowhead), SAR446268 gene therapy (Sanofi), ATX-01 (ARTHEx), tideglusib (AMO Pharma)",
+   "risks": [
+    "Registrational cohort misses on hand opening time, as Novartis's Phase 3 did",
+    "FDA declines accelerated approval on an intermediate endpoint and requires HARMONIA",
+    "PepGen shows deeper splicing correction at higher doses",
+    "Financing needed before the DM1 launch"
+   ],
+   "sources": [
+    {
+     "name": "Dyne press release: additional one-year ACHIEVE data and registrational cohort baseline",
+     "date": "2026.09.29",
+     "url": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-announces-additional-one-year-clinical-data-from-qfweq70rep1j.html"
+    },
+    {
+     "name": "Dyne Q3 2026 results press release",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-doxj5yqtxvyj.html"
+    },
+    {
+     "name": "Dyne press release: enrollment complete in ACHIEVE registrational cohort",
+     "date": "2026.06.03",
+     "url": "https://finviz.com/news/359213/dyne-therapeutics-announces-completion-of-enrollment-in-registrational-expansion-cohort-of-achieve-trial-of-z-basivarsen-for-myotonic-dystrophy-type-1-dm1"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07486934 (HARMONIA); NCT05481879 (ACHIEVE) also checked",
+     "date": "2026.11.19",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07486934"
+    },
+    {
+     "name": "Cantor Fitzgerald conference transcript (3:1 randomization, splicing, Novartis read-through)",
+     "date": "2026.09.11",
+     "url": "https://stockanalysis.com/stocks/dyn/transcripts/745851-12th-annual-cantor-fitzgerald-global-healthcare-conference/"
+    },
+    {
+     "name": "Jefferies conference transcript (FDA called hand opening time an incomplete measure; 40,000 US patients)",
+     "date": "2026.06.03",
+     "url": "https://stockanalysis.com/stocks/dyn/transcripts/669256-jefferies-global-healthcare-conference-2026/"
+    },
+    {
+     "name": "InvestorsHub via finviz: Novartis DM1 drug misses primary endpoint in Phase III HARBOR",
+     "date": "2026.09.08",
+     "url": "https://finviz.com/news/389336/novartis-dm1-drug-misses-primary-endpoint-in-phase-iii-trial"
+    },
+    {
+     "name": "BioPharma Dive via Yahoo: Novartis writes off part of Avidity deal ($1.9B impairment)",
+     "date": "2026.10.28",
+     "url": "https://finance.yahoo.com/healthcare/articles/lilly-shuffles-business-structure-novartis-132700836.html"
+    },
+    {
+     "name": "The Fly via TipRanks: Oppenheimer downgrade on hand opening time variability",
+     "date": "2026.10.28",
+     "url": "https://www.tipranks.com/news/the-fly/oppenheimer-downgrades-dyne-therapeutics-as-vhot-uncertainty-reduces-confidence-thefly-news"
+    },
+    {
+     "name": "PepGen press release: FREEDOM2-DM1 10 mg/kg results",
+     "date": "2026.11.10",
+     "url": "https://www.stocktitan.net/news/PEPG/pep-gen-announces-positive-phase-2-freedom2-dm1-10-mg-kg-results-o9z23ucemor9.html"
+    },
+    {
+     "name": "Dyne 2025 Form 10-K (patent expiries, prevalence, licenses, competition)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1818794/000119312526084178/dyn-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-rostudirsen-dmd-exon-51",
+   "drug": "zeleciment rostudirsen",
+   "brand": "",
+   "codes": "DYNE-251; z-rostudirsen",
+   "indication": "Duchenne muscular dystrophy amenable to exon 51 skipping",
+   "modality": "antisense oligonucleotide",
+   "target": "Dystrophin pre-mRNA exon 51 (delivered via transferrin receptor 1)",
+   "mechanism": "An antibody fragment that binds transferrin receptor 1 delivers a phosphorodiamidate morpholino oligomer into muscle to skip exon 51 and restore production of a shortened, functional dystrophin.",
+   "stage": "Filed",
+   "stageDetail": "BLA for accelerated approval submitted in May 2026 and accepted with priority review on 20 Jul 2026; PDUFA target date 21 Jan 2027. Management says the FDA acceptance letter indicated no advisory committee is expected. Confirmatory Phase 3 FORZETTO started in May 2026.",
+   "designations": "FDA Breakthrough Therapy, Fast Track, Rare Pediatric Disease, Orphan Drug; priority review; EMA and Japan orphan designations",
+   "rights": "Wholly owned worldwide; management says the assets are unpartnered. The 2025 10-K sections read disclose no royalty on this program.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned rare-disease guide of 65% less about 5 points for conjugate cost of goods (management expects gross margins like an antibody-drug conjugate once expensed launch inventory is used): 65 - 5 = 60. No partner and no licensor royalty found.",
+   "peakSalesUSDm": 850,
+   "peakSalesBasis": "My estimate; no published consensus peak found. US: about 1,600 exon 51 patients (management; 13% of about 12,000 US DMD patients in the 10-K) x 50% share x $800K net price = about $640M (weekly eteplirsen lists near $1M per year and treats about 500). Ex-US about $210M, later and at lower prices because Europe and Japan need the Phase 3.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.2,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "Later of 12-year US biologic exclusivity (to January 2039 from a January 2027 approval) and patents. The 2025 10-K lists issued US patents for the DMD program expiring in 2039 and 2042 and FORCE platform patents expiring in 2042, before any extension. I use 2042; which patent covers the commercial product was not verified.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 78,
+   "posApprovalPct": 78,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed applications are approved about 90% of the time. Up: four exon-skipping drugs were approved on lower dystrophin, the pivotal cohort was placebo-controlled and hit its primary endpoint (p<0.0001), the drug has Breakthrough status and priority review, and management says FDA does not expect an advisory committee. Down: the package is a 32-patient cohort on a surrogate with post hoc nominal function p-values, this is the first conjugate of its kind and is made by contract manufacturers (inspection status undisclosed), and FDA rejected Capricor's DMD therapy for insufficient effectiveness evidence on 20 Nov 2026. Net 78%.",
+   "keyTrial": "DELIVER (NCT05524883), Phase 1/2, n=86; registrational expansion cohort n=32 boys aged 4 to 16, 24 on 20 mg/kg IV every 4 weeks and 8 on placebo, double-blind; primary endpoint change in dystrophin at 6 months. Confirmatory FORZETTO (NCT07608432), Phase 3, n=90, randomized vs placebo for 72 weeks (ratio unverified), primary rise from floor velocity, primary completion Dec 2030.",
+   "efficacy": "Dystrophin at 6 months reached 5.46% of normal adjusted for muscle content (primary endpoint, p<0.0001) and 2.87% unadjusted (prespecified nominal p<0.0001), versus about 0.3% unadjusted for eteplirsen in a cross-trial comparison. Time to rise velocity and 10-meter walk/run velocity improved versus pooled DELIVER placebo (post hoc nominal p<0.05; 21 drug vs 18 placebo); North Star, stride velocity, upper limb and lung function measures favored drug without p-values. Open-label cohorts kept gains from baseline on all six measures through 18 to 24 months; no numbers published.",
+   "safety": "86 participants followed up to 36 months, about 1,441 doses and 113 patient-years (data cut 19 Aug 2025). Most related events were mild or moderate; fever and headache were most common. No related serious events in the registrational cohort; two extension participants had related serious malaise or fever, recovered and continued dosing. In 2024 two participants on 40 mg/kg every 4 weeks had three serious events judged potentially related, including hemolysis with acute kidney injury; both recovered and all participants moved to 20 mg/kg. FDA held the original IND and lifted the hold in July 2022. Discontinuation rate not reported.",
+   "evidenceGaps": "Functional comparisons are post hoc against pooled placebo and the study was not powered for them; numerical function changes were not published; long-term cohorts mostly started at lower doses; the confirmatory Phase 3 reads out around 2030; manufacturing inspection status undisclosed.",
+   "nextCatalyst": "FDA decision, 21 Jan 2027",
+   "competition": "Sarepta's weekly eteplirsen (Exondys 51) is the only approved exon 51 skipper, with about 500 US patients; Sarepta's three exon-skipping drugs together sold $240.3M in Q3 2026. Z-rostudirsen showed roughly ten times the unadjusted dystrophin with monthly dosing in a cross-trial comparison. BioMarin's BMN 351 is in an 18-patient Phase 1/2 with an open-label extension; Sarepta's gene therapy Elevidys carries a boxed warning for acute liver injury and failure, is limited to ambulatory patients aged 4 and older, and sold $83.5M in Q3 2026.",
+   "categoryName": "Duchenne muscular dystrophy: exon 51 skipping",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "eteplirsen/Exondys 51 (Sarepta), BMN 351 (BioMarin), delandistrogene moxeparvovec/Elevidys (Sarepta), givinostat/Duvyzat (Italfarmaco), vamorolone/Agamree (Catalyst/Santhera), deramiocel (Capricor)",
+   "risks": [
+    "Complete response letter on efficacy evidence or manufacturing",
+    "Slow first-year uptake limited by payer coverage",
+    "Small segment: about 1,600 US patients",
+    "Europe and Japan need the Phase 3, which completes in 2030"
+   ],
+   "sources": [
+    {
+     "name": "Dyne press release: positive topline DELIVER registrational cohort results",
+     "date": "2025.12.08",
+     "url": "https://finviz.com/news/248060/dyne-therapeutics-announces-positive-topline-results-from-phase-12-deliver-trial-of-z-rostudirsen-in-duchenne-muscular-dystrophy-dmd"
+    },
+    {
+     "name": "Dyne press release: FDA acceptance of BLA with priority review, PDUFA 21 Jan 2027",
+     "date": "2026.07.20",
+     "url": "https://finviz.com/news/369820/dyne-therapeutics-announces-us-fda-acceptance-of-biologics-license-application-bla-for-z-rostudirsen-in-exon-51-duchenne-muscular-dystrophy-dmd"
+    },
+    {
+     "name": "Dyne press release: BLA submission (opened by first analyst)",
+     "date": "2026.05.26",
+     "url": "https://finviz.com/news/356859/dyne-therapeutics-announces-submission-of-biologics-license-application-bla-to-us-fda-for-z-rostudirsen-in-exon-51-duchenne-muscular-dystrophy-dmd"
+    },
+    {
+     "name": "Jefferies conference transcript (launch, label, pricing, patient numbers)",
+     "date": "2026.11.16",
+     "url": "https://stockanalysis.com/stocks/dyn/transcripts/801020-jefferies-global-healthcare-conference/"
+    },
+    {
+     "name": "Morgan Stanley conference transcript (acceptance letter: no advisory committee expected)",
+     "date": "2026.09.14",
+     "url": "https://stockanalysis.com/stocks/dyn/transcripts/745853-morgan-stanley-24th-annual-global-healthcare-conference/"
+    },
+    {
+     "name": "Dyne study update call transcript (serious events at 40 mg/kg, dose reduced to 20 mg/kg)",
+     "date": "2024.09.03",
+     "url": "https://stockanalysis.com/stocks/dyn/transcripts/227441-study-update/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07608432 (FORZETTO); NCT05524883 (DELIVER) also checked",
+     "date": "2026.05.27",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07608432"
+    },
+    {
+     "name": "Sarepta press release index: Q3 2026 results",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/SRPT/"
+    },
+    {
+     "name": "Capricor press release index: complete response letter for deramiocel",
+     "date": "2026.11.20",
+     "url": "https://www.stocktitan.net/news/CAPR/"
+    },
+    {
+     "name": "DailyMed: Elevidys label (boxed warning, indication)",
+     "date": "2026.11.19",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=elevidys"
+    },
+    {
+     "name": "Dyne 2025 Form 10-K (patent expiries, US patient numbers, 2022 clinical hold)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1818794/000119312526084178/dyn-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "dmd-other-exons-44-45-53-55",
+   "drug": "DYNE-244, DYNE-245, DYNE-253, DYNE-255",
+   "brand": "",
+   "codes": "DYNE-244; DYNE-245; DYNE-253; DYNE-255",
+   "indication": "Duchenne muscular dystrophy amenable to skipping of exons 44, 45, 53 or 55",
+   "modality": "antisense oligonucleotide",
+   "target": "Dystrophin pre-mRNA exons 44, 45, 53, 55 (delivered via transferrin receptor 1)",
+   "mechanism": "The same antibody fragment and linker as z-rostudirsen carry exon-specific morpholino oligomers into muscle to restore dystrophin production.",
+   "stage": "Preclinical",
+   "stageDetail": "Four candidates are advancing into IND-enabling studies (Sept 2026 release); Dyne funded toxicology and manufacturing work in 2026 and plans to discuss a basket trial (four active arms, one placebo) with FDA after the exon 51 decision. No clinical trial filing date guided.",
+   "designations": "None disclosed",
+   "rights": "Wholly owned worldwide.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Same as z-rostudirsen: 65% rare-disease guide less 5 points for conjugate cost of goods = 60. Shares the exon 51 commercial team.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate. Management says the four candidates could triple the DMD addressable market, which implies about 3,200 US patients on top of 1,600 for exon 51. One Sept 2026 transcript line says the four exons cover 39% of boys (about 4,700 patients); that conflicts with 'triple', so I read 39% as the total including exon 51. 3,200 x 30% share x $800K net = about $770M, plus a small ex-US contribution, less competition in exons 44, 45 and 53.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed 2031 approval, which runs past the 2042 FORCE platform patents listed in the 2025 10-K. Candidate-specific patents not verified.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 8,
+   "posRationale": "Preclinical programs reach approval about 5 to 8% of the time. These reuse the delivery system, linker, chemistry and surrogate endpoint of z-rostudirsen, so an exon 51 approval (78%) would remove most platform and regulatory risk. Remaining risks are exon-specific potency, safety at dose, FDA acceptance of a basket design, competitors already marketed or filed in exons 44, 45 and 53, and funding with no filing date guided. I assign 15% across the group, about twice the base rate.",
+   "keyTrial": "None yet. Planned basket trial with four active arms and one placebo, design to be discussed with FDA after the exon 51 decision.",
+   "efficacy": "Preclinical only. In vitro exon skipping for all four candidates and in vivo exon skipping and dystrophin for DYNE-253 in a mouse model were presented on 25 Sep 2026; the release gave no numbers.",
+   "safety": "No human data.",
+   "evidenceGaps": "No human dosing, no agreed regulatory path, no timeline.",
+   "nextCatalyst": "FDA feedback on the basket trial and first clinical filing, estimated H2 2027",
+   "competition": "Sarepta sells casimersen (exon 45) and golodirsen (exon 53) and Nippon Shinyaku sells viltolarsen (exon 53). Novartis's del-zota (exon 44, from Avidity) is filed for accelerated approval with priority review and has a 70-patient Phase 3 recruiting; no approval was listed by FDA as of 24 Nov 2026. Wave's WVE-N531 (exon 53) and Entrada's ENTR-601-44 and ENTR-601-45 are in Phase 1/2, all ahead of Dyne.",
+   "categoryName": "Duchenne muscular dystrophy: exon 44, 45 and 53 skipping",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "casimersen/Amondys 45 (Sarepta), golodirsen/Vyondys 53 (Sarepta), viltolarsen/Viltepso (Nippon Shinyaku), del-zota (Novartis/Avidity), WVE-N531 (Wave), ENTR-601-44 and ENTR-601-45 (Entrada)",
+   "risks": [
+    "Preclinical; no clinical timeline",
+    "Depends on exon 51 approval and FDA accepting a basket design",
+    "Competitors marketed or filed in exons 44, 45 and 53",
+    "Needs funding beyond current runway"
+   ],
+   "sources": [
+    {
+     "name": "Dyne press release: preclinical data for four DMD candidates at the Neuromuscular Study Group meeting",
+     "date": "2026.09.03",
+     "url": "https://finviz.com/news/388533/dyne-therapeutics-to-present-preclinical-data-for-multiple-development-candidates-for-duchenne-muscular-dystrophy-dmd-at-27th-annual-nmsg-scientific-meeting"
+    },
+    {
+     "name": "Morgan Stanley conference transcript (basket trial plan, 39% of boys)",
+     "date": "2026.09.14",
+     "url": "https://stockanalysis.com/stocks/dyn/transcripts/745853-morgan-stanley-24th-annual-global-healthcare-conference/"
+    },
+    {
+     "name": "Baird conference transcript (basket trial could triple the market)",
+     "date": "2026.09.15",
+     "url": "https://stockanalysis.com/stocks/dyn/transcripts/746079-2026-global-healthcare-conference/"
+    },
+    {
+     "name": "ClinicalTrials.gov: del-zota (AOC 1044) studies including Phase 3 NCT07587242",
+     "date": "2026.11.10",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=AOC+1044&pageSize=8"
+    },
+    {
+     "name": "FDA novel drug approvals 2026 (no del-zota approval listed)",
+     "date": "2026.11.24",
+     "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+     "name": "Dyne pipeline page",
+     "url": "https://www.dyne-tx.com/pipeline/"
+    }
+   ]
+  },
+  {
+   "id": "dyne-302-fshd",
+   "drug": "DYNE-302",
+   "brand": "",
+   "codes": "DYNE-302",
+   "indication": "Facioscapulohumeral muscular dystrophy (FSHD)",
+   "modality": "siRNA",
+   "target": "DUX4 mRNA (delivered via transferrin receptor 1)",
+   "mechanism": "An antibody fragment that binds transferrin receptor 1 delivers a small interfering RNA into muscle to reduce aberrant DUX4 expression.",
+   "stage": "Phase 1",
+   "stageDetail": "FDA cleared the investigational new drug application in July 2026. No patient had been dosed as of the 16 Nov 2026 Jefferies conference and no ClinicalTrials.gov record exists; management does not expect data in 2027.",
+   "designations": "None disclosed",
+   "rights": "Wholly owned worldwide. Oligonucleotide patents are exclusively licensed from the University of Mons: low single-digit royalty on net sales and milestones up to EUR 400,000 for the first product; the licensed patents expire in 2031.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "65% rare-disease guide less 5 points for conjugate cost of goods less about 2 points for the low single-digit University of Mons royalty: 65 - 5 - 2 = 58. No partner.",
+   "peakSalesUSDm": 1300,
+   "peakSalesBasis": "My estimate. The 2025 10-K puts US prevalence at 15,000 to 40,000; midpoint 27,500 x 12% treated x $300K net = about $1.0B, plus about $0.3B ex-US (20,000 to 50,000 patients in the European Union), as a later entrant behind Novartis's del-brax.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044.5,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed 2032 approval; the licensed University of Mons patents expire in 2031 and the FORCE platform patents in 2042.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 12,
+   "posRationale": "Neurology Phase 1 programs reach approval about 6% of the time, roughly 12% for rare genetic targets. The target has clinical support (management cites about 50% reduction of the DUX4 gene signature with Novartis's del-brax) and the delivery system has human data in two diseases, but no patient has been dosed, the approval endpoint is unsettled and Dyne intends to seek traditional approval. 10%.",
+   "keyTrial": "Planned Phase 1 randomized, placebo-controlled, double-blind multiple ascending dose study in ambulatory adults; primary endpoint safety and tolerability; pharmacodynamic measures include the muscle DUX4 transcriptome and plasma KHDC1L. Size not disclosed.",
+   "efficacy": "No clinical data. The company describes durable DUX4 suppression in preclinical in vivo models.",
+   "safety": "No human data.",
+   "evidenceGaps": "No human dosing; biomarker to function link unproven; no timeline for data.",
+   "nextCatalyst": "First patient dosed and program update, estimated 2027; first data not expected before 2028",
+   "competition": "No approved FSHD therapy. Novartis's del-brax (from Avidity) is in a 200-patient Phase 3 with primary completion in May 2028, and Novartis plans to discuss next steps with FDA on its biomarker data. Sarepta's SRP-1001 (from Arrowhead) and Epicrispr's EPI-321 are in Phase 1/2.",
+   "categoryName": "Facioscapulohumeral muscular dystrophy: DUX4-targeting therapies",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "del-brax (Novartis/Avidity), SRP-1001/ARO-DUX4 (Sarepta/Arrowhead), EPI-321 (Epicrispr Biotechnologies), RO7204239 anti-myostatin (Roche)",
+   "risks": [
+    "First patient not yet dosed",
+    "Years behind Novartis's del-brax, which is in Phase 3",
+    "Approval endpoint for FSHD not established"
+   ],
+   "sources": [
+    {
+     "name": "Dyne Q2 2026 results press release (IND clearance and Phase 1 design)",
+     "date": "2026.07.29",
+     "url": "https://finviz.com/news/374554/dyne-therapeutics-reports-second-quarter-2026-financial-results-and-recent-business-highlights"
+    },
+    {
+     "name": "Jefferies conference transcript (IND cleared, moving toward the clinic)",
+     "date": "2026.11.16",
+     "url": "https://stockanalysis.com/stocks/dyn/transcripts/801020-jefferies-global-healthcare-conference/"
+    },
+    {
+     "name": "Cantor Fitzgerald conference transcript (data unlikely in 2027)",
+     "date": "2026.09.11",
+     "url": "https://stockanalysis.com/stocks/dyn/transcripts/745851-12th-annual-cantor-fitzgerald-global-healthcare-conference/"
+    },
+    {
+     "name": "Dyne 2025 Form 10-K (University of Mons license, FSHD prevalence, competitors)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1818794/000119312526084178/dyn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov: del-brax (AOC 1020) Phase 3 NCT07038200",
+     "date": "2026.07.27",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=AOC+1020&pageSize=8"
+    },
+    {
+     "name": "Dyne pipeline page",
+     "url": "https://www.dyne-tx.com/pipeline/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818794/000181879426000012/dyn-20260930.htm"
+  },
+  {
+   "name": "Third quarter 2026 results press release",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-doxj5yqtxvyj.html"
+  },
+  {
+   "name": "10-Q Note 7, Debt (Hercules terms, covenants, vendor financing)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818794/000181879426000012/R16.htm"
+  },
+  {
+   "name": "10-Q Note 8, Stockholders' Equity (options, restricted stock units, July 2026 offering, at-the-market program)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818794/000181879426000012/R17.htm"
+  },
+  {
+   "name": "10-Q anti-dilutive securities table",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818794/000181879426000012/R20.htm"
+  },
+  {
+   "name": "Form 10-K for 2025",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818794/000119312526084178/dyn-20251231.htm"
+  },
+  {
+   "name": "SEC EDGAR 8-K list (latest 8-Ks: 5 Nov and 29 Sep 2026)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=DYN&type=8-K&dateb=&owner=include&count=20"
+  },
+  {
+   "name": "Press release index (latest item 24 Nov 2026: Piper Sandler fireside chat on 1 Dec 2026)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/DYN/"
+  },
+  {
+   "name": "Jefferies Global Healthcare Conference transcript (most recent management commentary; corporate deck not retrievable)",
+   "date": "2026.11.16",
+   "url": "https://stockanalysis.com/stocks/dyn/transcripts/801020-jefferies-global-healthcare-conference/"
+  },
+  {
+   "name": "stockanalysis.com analyst forecast page",
+   "date": "2026.11.12",
+   "url": "https://stockanalysis.com/stocks/dyn/forecast/"
+  },
+  {
+   "name": "stockanalysis.com statistics and price history pages",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/dyn/statistics/"
+  },
+  {
+   "name": "FDA: Rare Pediatric Disease designation and priority review voucher programs",
+   "date": "2026.04.29",
+   "url": "https://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/rare-pediatric-disease-designation-and-priority-review-voucher-programs"
+  },
+  {
+   "name": "Prospectus supplement (424B5) for the July 2026 offering (opened by first analyst)",
+   "date": "2026.07.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818794/000119312526312576/d98164d424b5.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov: Dyne-sponsored studies",
+   "date": "2026.11.19",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Dyne+Therapeutics&pageSize=30"
+  },
+  {
+   "name": "10-Q Note 1 (liquidity: 12-month sufficiency, no substantial-doubt language, need for substantial additional equity funding)",
+   "date": "2026-11-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818794/000181879426000012/R10.htm"
+  },
+  {
+   "name": "10-Q cash flow statement (nine-month operating cash use $452.7M)",
+   "date": "2026-11-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818794/000181879426000012/R7.htm"
+  },
+  {
+   "name": "SEC EDGAR 8-K list (no filing after 5 Nov 2026)",
+   "date": "2026-11-05",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1818794&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "name": "Stock Titan 8-K page (June 2026 Hercules amendment; 22 Jun 2026 director appointment, no officer departure)",
+   "date": "2026-06-22",
+   "url": "https://www.stocktitan.net/sec-filings/DYN/8-k.html"
+  },
+  {
+   "name": "Stock Titan SEC filings (16 Nov 2026 Form 4 tax-withholding sales, Wellington 13G; no 8-K after 5 Nov)",
+   "date": "2026-11-16",
+   "url": "https://www.stocktitan.net/sec-filings/DYN/"
+  },
+  {
+   "name": "Jefferies Global Healthcare Conference transcript (FDA acknowledged hand opening time is an incomplete measure of DM1)",
+   "date": "2026-06-03",
+   "url": "https://stockanalysis.com/stocks/dyn/transcripts/669256-jefferies-global-healthcare-conference-2026/"
+  },
+  {
+   "name": "stockanalysis.com DYN quote page ($17.93 on 27 Nov 2026, previous close $17.74; Oppenheimer, JPMorgan and other target cuts)",
+   "date": "2026-11-27",
+   "url": "https://stockanalysis.com/stocks/dyn/"
+  },
+  {
+   "name": "The Fly via TipRanks: Oppenheimer downgrade to Perform, target $15 from $40, power near 55%",
+   "date": "2026-10-28",
+   "url": "https://www.tipranks.com/news/the-fly/oppenheimer-downgrades-dyne-therapeutics-as-vhot-uncertainty-reduces-confidence-thefly-news"
+  },
+  {
+   "name": "InvestorsHub via finviz: Novartis del-desiran misses hand opening time endpoint in Phase 3 HARBOR (about 150 patients)",
+   "date": "2026-09-08",
+   "url": "https://finviz.com/news/389336/novartis-dm1-drug-misses-primary-endpoint-in-phase-iii-trial"
+  },
+  {
+   "name": "BioPharma Dive via Yahoo: Novartis $1.9B Avidity impairment; executives assume another Phase 3",
+   "date": "2026-10-28",
+   "url": "https://finance.yahoo.com/healthcare/articles/lilly-shuffles-business-structure-novartis-132700836.html"
+  },
+  {
+   "name": "Capricor press release index (20 Nov 2026 complete response letter, insufficient evidence of effectiveness)",
+   "date": "2026-11-20",
+   "url": "https://www.stocktitan.net/news/CAPR/"
+  },
+  {
+   "name": "Parent Project Muscular Dystrophy: del-zota BLA accepted with priority review, no PDUFA date stated",
+   "date": "2026-09-08",
+   "url": "https://www.parentprojectmd.org/?p=29061"
+  },
+  {
+   "name": "Pharmaceutical Executive: Ultragenyx to sell rare pediatric disease priority review voucher for $210M; program expected to sunset after 30 Sep 2029",
+   "date": "2026-10-08",
+   "url": "https://www.pharmexec.com/view/ultragenyx-sell-rare-pediatric-disease-priority-review-voucher-210-million"
+  }
+ ],
+ "researchNotes": "Model check: the corrected inputs should give roughly $23 to $24 per diluted share against the $17.74 price, a gap of about 30 to 35%, inside the 50% band. The model omits pre-profit commercial and overhead spend (operating expenses run $197M per quarter), the post-approval confirmatory trials FORZETTO and HARMONIA, and dilution from a likely 2027 raise, so the true figure is lower. The market also appears to weight DM1 below my 42% after the Novartis miss (Oppenheimer's target is $15).\nChanges that moved value: exclusivity end dates now use the 2042 platform patents from the 10-K instead of 12-year biologic exclusivity alone (raises DMD and DM1 value by about 12% and 6%); DM1 probabilities cut from 60/45 to 55/42; other-exon peak sales cut from $1,200M to $800M and probability from 20% to 15%; FSHD margin cut 2 points for the University of Mons royalty.\nUnverified: (1) Priority review voucher eligibility is inferred from the Rare Pediatric Disease designation and the FDA program page; the company has not stated it, and the $150M sale value is my assumption. (2) Which patents cover the commercial products; 12-year biologic exclusivity is the floor (January 2039 for DMD, about 2040.5 for DM1). (3) The p-value and effect size of Novartis's HARBOR miss have not been published. (4) No FDA agreement that hand opening time supports accelerated approval has been disclosed; the only statement is management's June 2026 remark that FDA called it an incomplete measure. (5) Powering assumptions for the DM1 cohort are unpublished; my power range is a back-of-envelope calculation. (6) FDA decision date and status of Novartis's del-zota BLA (exon 44): filed with priority review per a Sept 2026 report, not on FDA's approval list as of 24 Nov 2026. (7) FORZETTO randomization ratio and manufacturing inspection status. (8) The investor relations site returned an access error, so the corporate deck was not opened; transcripts were used. (9) Peak sales for all lines are my estimates; the only consensus found is $54M of revenue for 2027 on stockanalysis.com. (10) WVE-N531 regulatory status.\nConflicts: the share move on 8 Sep 2026 is reported as 31% premarket (finviz headline), about 21% intraday (Proactive) and more than 16% at the close (Stocktwits via Yahoo); the closing figure is used. DM1 US prevalence is about 40,000 in the 10-K and 30,000 or more in Sept 2026 management remarks; I used 35,000. Management said both that the four other exons cover 39% of boys and that they would triple the addressable market; I used triple. Short interest is 13.0% of shares on stockanalysis.com and 15.6% of float on finviz. finviz shows 14 analysts and stockanalysis.com 17 for the same $34.33 mean target; stockanalysis.com used. The 10-K (March 2026) dated the minimum cash covenant from 1 Jan 2027; the June 2026 amendment moved it to 1 Jul 2027 (10-Q used).\nLeft out of asset lines: DYNE-401 for Pompe disease (preclinical, no timeline) and central nervous system platform work. HARMONIA (primary completion July 2028) and FORZETTO (Dec 2030) read out after the window; first DYNE-302 data are unlikely before 2028. No company data event is guided for December 2026; the only scheduled item is a Piper Sandler fireside chat on 1 Dec 2026. Competitor events that could move the stock but are not listed as catalysts: PepGen 5 mg/kg and extension data in Jan 2027 and 12.5 mg/kg data in H1 2027, full HARBOR data from Novartis, an FDA decision on del-zota, and Vertex VX-670 Phase 1/2 data (primary completion Feb 2027).",
+ "_verified": true,
+ "valueCase": {
+  "whyCheap": "Part of the 30% gap is the model, not the market: it charges no corporate overhead (G&A was $35.3M in Q3, about $141M a year, and rising with launch hiring) and no early research, and my estimate is that this alone removes roughly $0.7B to $1.2B of present value against a $1.04B gap. The market-side reason is DM1: Novartis's roughly 150-patient del-desiran Phase 3 missed on the same primary endpoint (video hand opening time) on 8 Sep 2026, Oppenheimer cut to Perform with a $15 target on 28 Oct on power near 55% for Dyne's 71-patient cohort, and JPMorgan is at Underweight with a $10 target. It is not a distress price: the Q3 10-Q has no substantial-doubt language, says cash covers at least 12 months (management guides into Q2 2028), the $300M ATM was unused in 2026 and there are no subsequent events, but the 10-Q also says the company will need substantial additional equity funding, so a 2027 raise overhangs the stock alongside a binary FDA decision on 21 Jan 2027 on a 32-patient surrogate-endpoint package, days after FDA's 20 Nov 2026 complete response letter to Capricor for insufficient evidence of effectiveness.",
+  "marketFears": [
+   "The 71-patient DM1 cohort misses or is equivocal on hand opening time, as Novartis's did, and even a hit may not be enough for accelerated approval because management said in June 2026 that FDA acknowledged hand opening time is an incomplete measure of DM1",
+   "A complete response letter on z-rostudirsen (dystrophin surrogate, post hoc function p-values, first-of-kind conjugate made by contract manufacturers, Capricor read-across)",
+   "Dilution: a 2027 raise of about $400M to $500M, possibly at a low price after a DM1 miss, to fund $197M of quarterly operating expenses before product revenue covers them",
+   "Small first launch: exon 51 is about 1,600 US patients against one weekly competitor, with 2027 revenue consensus near $54M"
+  ],
+  "closesGap": [
+   {
+    "event": "Piper Sandler fireside chat (management tone on DM1 and FDA; no data event guided)",
+    "date": "2026-12-01"
+   },
+   {
+    "event": "FDA decision (PDUFA) on z-rostudirsen accelerated approval for exon 51 DMD; label, boxed warning or not, and priority review voucher",
+    "date": "2027-01-21"
+   },
+   {
+    "event": "Competitor read-through: PepGen DM1 5 mg/kg and extension data (January 2027, per the record) and FDA action on Novartis's del-zota exon 44 BLA (accepted with priority review, announced 8 Sep 2026; no PDUFA date disclosed, standard priority timing points to about Q1 2027)",
+    "date": ""
+   },
+   {
+    "event": "Q4 2026 results and 10-K: first view of 2027 operating expense and G&A guidance and the cash runway (date estimated from the 2 Mar 2026 10-K)",
+    "date": "2027-03-02"
+   },
+   {
+    "event": "Topline from the 71-patient ACHIEVE registrational DM1 cohort (guided Q1 2027; end of guided window); the single biggest swing for the stock",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "US launch of z-rostudirsen and list price (guided Q1 2027 if approved on time)",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "Q1 2027 results with first partial-quarter z-rostudirsen sales (estimated)",
+    "date": "2027-05-06"
+   },
+   {
+    "event": "Equity raise or milestone-based Hercules draw to extend runway beyond Q2 2028 (likely 2027; the 2024 universal shelf, filed 5 Mar 2024, would normally need replacing by about March 2027)",
+    "date": ""
+   },
+   {
+    "event": "Hercules minimum cash covenant begins (40% of principal, about $80M; not tested while market cap exceeds $1.65B)",
+    "date": "2027-07-01"
+   },
+   {
+    "event": "Q2 2027 results: first full quarter of z-rostudirsen sales (estimated)",
+    "date": "2027-08-04"
+   },
+   {
+    "event": "z-basivarsen DM1 BLA submission for accelerated approval (guided Q3 2027)",
+    "date": "2027-08-15"
+   },
+   {
+    "event": "Hercules minimum revenue covenant starts nine months after the first approval (about October 2027 if approved 21 Jan 2027); thresholds not disclosed in the debt note; not tested if cash covers obligations or market cap exceeds $1.65B with cash at least 50%",
+    "date": "2027-10-21"
+   },
+   {
+    "event": "FDA filing acceptance, priority review decision and PDUFA date for z-basivarsen (estimated)",
+    "date": "2027-10-31"
+   },
+   {
+    "event": "FDA decision on z-basivarsen accelerated approval in DM1 and launch (guided H1 2028 if priority review; PDUFA date not set)",
+    "date": "2028-04-30"
+   }
+  ],
+  "trapRisks": [
+   "Overhead the model omits: G&A ran $35.3M in Q3 (about $141M a year, rising as the company hires: inducement grants went to 14, 16 and 17 new employees in Sep, Oct and Nov) plus undisclosed early research (Pompe, CNS, platform). My estimate is that charging G&A plus about $40M to $60M a year of early research for 5 to 10 years at 10% takes about $0.7B to $1.2B of present value ($3.5 to $6.4 per share), which is 65% to over 100% of the $1.04B gap; some launch G&A may already sit inside the 60% margin, so this is a range, not a point",
+   "Dilution at a low price: a $400M to $500M raise at $17.74 issues 22.5M to 28M shares, 12% to 15% of the 193.9M diluted count; if the model's value were right the per-share cost would be only about $0.6, but a raise after a DM1 miss would be priced lower and cost more",
+   "DM1 at 42% approval probability may be generous after the Novartis miss, the roughly 18-patient placebo arm and 55% power; DM1 is the largest line by risk-weighted peak sales (about $1.05B of about $2.0B across the four lines)",
+   "Approval on an intermediate or surrogate endpoint leaves the value exposed to confirmatory trials (FORZETTO primary completion Dec 2030, HARMONIA July 2028) and to payers; exon 51 launch pace is unproven",
+   "The $115M priority review voucher is an assumption: the company has not confirmed eligibility in any release or filing I read, the program is expected to sunset after 30 Sep 2029, and recent sales were far above the record's $150M (Ultragenyx $210M on 7 Oct 2026), so the value is more likely understated than overstated, worth perhaps $0.2 to $0.4 per share more if eligible",
+   "Senior secured Hercules loan ($200M drawn, 11.4% effective rate, first lien on substantially all assets including IP, material-adverse-effect default clause, 5.5% end-of-term charge) ranks ahead of shareholders"
+  ],
+  "financing": "Cash and securities were $1,134M at 30 Sep 2026 against Q3 operating expenses of $197.1M (R&D $161.7M, G&A $35.3M), about 5.8 quarters at that rate; nine-month operating cash use was $452.7M (about $151M a quarter, or about 7.5 quarters), and management guides to \"into Q2 2028\" (about 7 quarters), excluding z-rostudirsen revenue. The 10-Q has no substantial-doubt language and says cash is sufficient for at least 12 months, but also that the company will need substantial additional funding through equity offerings. Debt is $225.4M ($200.0M Hercules at 11.4%, interest-only to 1 Jul 2029, maturity 1 Jul 2030, no principal due before 2029; plus $25.4M vendor financing due within 12 months). The next need is a 2027 equity raise, most likely after the Q1 2027 DM1 data and the 2024 shelf's March 2027 renewal; no ATM sales were made in 2026 ($300M program), the July 2026 offering sold 21.0M shares at $20.50 (above today's price), up to $125M of Hercules tranches depend on milestones and $75M is at lender discretion. A $400M to $500M raise at $17.74 would add about 12% to 15% to the share count; a raise after good data at a higher price would be less dilutive, one after a DM1 miss would be worse.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "After charging about $141M a year of G&A and early research for 5 to 10 years ($0.7B to $1.2B, $3.5 to $6.4 per share), the model's $23.1 falls to roughly $16.7 to $19.6, and a likely 2027 raise at this price takes about another $0.6, so the value ends at or within about 10% of the $17.74 price. The DM1 probability of 42% also looks full after Novartis's miss on the same endpoint, and nothing in the 10-Q (no going-concern language, ATM unused, no covenant binding) says the stock is cheap for a distress reason."
+ },
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "z-basivarsen (DYNE-101) in DM1",
+  "reason": "Most of the risk-weighted value sits in DM1 (about half of risk-weighted peak sales), where the only placebo-controlled data are a small pooled cohort (placebo n=14, no p-values) and Novartis's roughly 150-patient Phase 3 just missed on the same endpoint. Z-rostudirsen is the nearer asset with a placebo-controlled dystrophin hit (p<0.0001), but approval would rest on a surrogate with post hoc function results in a segment of about 1,600 US patients with eteplirsen already marketed, and the exon 44/45/53/55 and FSHD programs are preclinical or not yet dosed, so no leg meets the Franchise or Solid definitions.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "Novartis/Avidity, now the DM1, FSHD and exon 44 competitor: executives assume del-desiran needs another Phase 3, but del-zota was accepted with priority review ahead of Dyne's follow-on exon programs and del-brax is in Phase 3 in FSHD",
+   "Regulatory and payer skepticism of accelerated approval on dystrophin or hand opening time (FDA's 20 Nov 2026 Capricor complete response letter; HARMONIA and FORZETTO confirmatory trials reading out 2028 to 2030 could fail or not confirm benefit)",
+   "Platform safety and manufacturing: transferrin receptor conjugates carried hemolysis and kidney injury at 40 mg/kg in 2024, the product is made by contract manufacturers with inspection status undisclosed, and patent coverage beyond 12-year biologic exclusivity (2039 for DMD, about 2040.5 for DM1) was not verified"
+  ],
+  "checked": true
+ },
+ "_valueCaseDate": "2026-11-28",
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 190,
+  "annualBasis": "G&A was $35.3M in Q3 2026, about $141M a year (10-Q figures in the record; the record's own account of the price uses the same number and says it is rising with launch hiring), plus about $50M a year of Pompe (DYNE-401), CNS and platform research that belongs to none of the four modelled drugs (the record gives $40M to $60M and does not disclose it). The record reports only R&D and G&A, so pre-launch selling cost is assumed to sit inside G&A; the R&D above the $363M the model charges is mostly confirmatory trials (FORZETTO, HARMONIA) of the listed drugs and is not added.",
+  "untilYear": 2030.5,
+  "untilBasis": "The modelled DM1 launch is 2028.5, plus two years; z-rostudirsen alone (peak $850M at a 60% margin is about $510M) cannot cover a cost base of about $788M a year, and consensus 2027 revenue is only about $54M.",
+  "raiseUSDm": 1280,
+  "raiseBasis": "Cash burn about $700M a year (guidance of 'into Q2 2028' on $1,134M implies about $700M; nine-month actual was $604M) x 3.75 years from 30 Sep 2026 to 2030.5 = $2,625M, plus $236M of debt falling due ($200M Hercules by 1 Jul 2030, $25.4M vendor financing, $11M end-of-term charge) = $2,861M; less $1,134M cash less about $450M of risk-weighted z-rostudirsen revenue (consensus $54M in 2027, 75 to 100 patients by year end 2027, then about 160 patients a year at $800K, x 0.9 for cost of goods x 78% approval) = about $1,280M, or about 72M shares (37% of the diluted count) at $17.74. This is well above the $400M to $500M 2027 raise the record expects, which only extends the runway; DM1 revenue after 2028.5 is left out because the record gives none and a DM1 launch also raises costs.",
+  "_checkNote": "The annual cost ($190M) and the 2030.5 date hold up against the record. The raise changes: the colleague's own arithmetic gives about $1,260M and recomputing from 30 Sep 2026 gives about $1,280M, not the $1,200M taken; the $450M rostudirsen offset is supportable (it reproduces from the consensus and patient-count anchors)."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "z-basivarsen-dm1",
+  "drug": "zeleciment basivarsen",
+  "indication": "Myotonic dystrophy type 1 (DM1)",
+  "evidence": "ACHIEVE (NCT05481879) Phase 1/2: pooled multiple-ascending-dose cohorts (n=25 to 26, only 8 on 6.8 mg/kg for the full 12 months) versus placebo (n=14) showed video hand opening time improving 3.2 seconds at 6 months versus 0.4 seconds worse on placebo, a 3.6 second difference against a 3.5 second standard deviation of change; no p-values reported. The registrational 71-patient cohort (3:1, about 18 on placebo) has not read out, and 12-month function data are against baseline, not placebo.",
+  "vsStandard": "No disease-modifying DM1 drug is approved. Novartis's del-desiran missed the primary endpoint (same hand opening time) in its 159-patient Phase 3 in Sept 2026; PepGen's PGN-EDODM1 showed 3.9 seconds at 10 mg/kg (n=6) but is under a US partial clinical hold. Dyne's 3.6 seconds is a small-cohort result and the registrational cohort's baseline standard deviation is 6.0 seconds, so Oppenheimer puts power near 55%.",
+  "mechanism": "Not validated in DM1: no approved drug exists, and the record cites no human-genetics validation. Del-desiran, in the same DMPK-targeting oligonucleotide category, just failed its Phase 3; the support is about 20% splicing correction at 5.4 and 6.8 mg/kg, a biomarker that PepGen's 46.5% at 10 mg/kg suggests may be dose-dependent but which no trial has tied to function.",
+  "path": "FDA Breakthrough Therapy, Fast Track and Orphan designations. A BLA for accelerated approval is guided for Q3 2027, but no FDA agreement on the accelerated-approval endpoint is disclosed and management said FDA called hand opening time an incomplete measure; the confirmatory Phase 3 HARMONIA (n=150, primary 5 times sit-to-stand at Week 49, completion July 2028) began dosing in July 2026.",
+  "risk": "The registrational cohort misses on hand opening time, as Novartis's Phase 3 did, or FDA declines accelerated approval on an intermediate endpoint and requires HARMONIA.",
+  "provesIt": {
+   "event": "Topline data from the 71-patient ACHIEVE registrational expansion cohort (primary endpoint hand opening time at 6 months), guided for Q1 2027; the record puts the chance of a good result at 55%",
+   "date": "2027-02-15"
+  },
+  "_checkNote": "The grade of Early signal holds: no randomized controlled trial has met a primary endpoint, the effect comes from small pooled cohorts with no p-values, the mechanism is not validated, and FDA has not agreed the accelerated-approval endpoint. I only corrected the mechanism text, which called del-desiran \"same class, antibody-oligonucleotide\" (the record gives only a DMPK-targeting oligonucleotide category) and overstated splicing correction as the \"only\" supporting biomarker."
+ }
+}

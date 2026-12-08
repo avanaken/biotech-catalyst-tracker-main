@@ -1,0 +1,459 @@
+{
+ "ticker": "GENB",
+ "name": "Generate Biomedicines, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Somerville, Massachusetts",
+ "website": "https://www.generatebiomedicines.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The EDGAR filing list (latest 8-K and 10-Q on 2026-11-12) and the stocktitan.net press-release list (latest item 2026-11-12, none 2026-11-13 to 2026-11-30) show none. Flagship Pioneering is the founding holder; the IPO lock-up on about 103M shares ended in late August 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Generate uses AI protein design to build antibody drugs, led by GB-0895, a twice-yearly anti-TSLP antibody in two Phase 3 severe asthma trials, with early oncology programs and partnerships with Novartis, Amgen and Zealand Pharma.",
+ "whyOnList": "Does not screen as cheap: at $11.31 the $1,460M market cap is about 3.4x cash of $434M, with a Phase 3 asthma antibody that has no efficacy data yet and no readout before 2029. The next 18 months turn on a COPD development decision, a likely equity raise before cash runs out in 1H 2028, and enrollment progress in the two SOLAIRIA trials.",
+ "therapeuticAreas": [
+  "Respiratory",
+  "Oncology",
+  "AI-designed biologics"
+ ],
+ "market": {
+  "price": 11.31,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1460.1,
+  "sharesBasicM": 129.097,
+  "sharesDilutedM": 137.8,
+  "sharesNote": "Basic = 129,096,666 common shares (10-Q cover, as of 2026-10-29; 129,021,869 at 2026-09-30). This is after the IPO (closed 2026-03-02: 25,000,000 shares at $16.00, net proceeds about $369.3M; all preferred converted into 69,333,244 common shares) so no further IPO proceeds are pending. No pre-funded warrants (the only warrant was exercised cashless in March 2026) and no restricted stock units are shown in the 10-Q. Options outstanding 23,573,887 at 2026-09-30. Treasury method at $11.31: the 5,688,254 options granted in 2026 carry a weighted-average exercise price of $15.52 and are treated as out of the money; the remaining 17,885,633 older options have a weighted-average price of about $5.78 (derived: 20,422,301 x $5.91 + 5,688,254 x $15.52 - 1,485,245 x $5.71 - 1,051,423 x $8.34 = $191.7M; less $88.3M for 2026 grants = $103.4M over 17.886M) giving 17.886M x (1 - 5.78/11.31) = 8.75M net new shares. Diluted = 129.097 + 8.75 = 137.8M. Approximation: individual strike prices are not tabulated, so a few older options above $11.31 are counted as in the money; the effect is small. 7.28M shares remain available for grant under the 2026 plan and are not counted. Cash: $404.2M at 2026-09-30 ($140.4M cash and equivalents plus $263.9M marketable securities) plus the $30.0M Zealand upfront received in October 2026 = $434.2M; the company's runway guidance counts the upfront the same way. No financing has closed since 2026-09-30, so no new shares are missing from the counts. SECOND CHECK of the option arithmetic: the 10-Q table shows 23,573,887 options outstanding at a $8.13 weighted-average price (13,647,155 exercisable at $5.41), with 5,688,254 granted in 2026 at $15.52 and 1,485,245 exercised at $5.71; no pre-funded warrants and no outstanding RSUs found. Cash note: the Zealand $30.0M upfront was received in October 2026 after the 30 Sep balance sheet and is added to cash because the 10-Q liquidity section and the company's runway guidance count it; the filing text opened does not say whether any of it is refundable, and the collaboration research obligations mean it will be recognised as revenue over time, so it is cash in hand but not future profit. Deferred revenue on the 30 Sep balance sheet is $7.9M (all current).",
+  "cashUSDm": 434.2,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 18.4,
+  "debtNote": "No bank debt, convertible notes or royalty financing: the 10-Q balance sheet shows none. The $18.4M is finance-lease liabilities for lab equipment ($12.5M current plus $5.9M non-current at 2026-09-30), included because they are borrowing-like. Operating lease liabilities of $57.0M ($10.8M current plus $46.1M non-current) are excluded as operating costs; stockanalysis.com shows 'total debt' of $75.3M, which is operating plus finance leases (the seed's $75M).",
+  "quarterlyOpexUSDm": 95.7,
+  "runwayGuidance": "Cash, equivalents and marketable securities of $404.2M at 2026-09-30, together with the $30.0M Zealand upfront received in October 2026, are expected to fund the current operating plan into the first half of 2028; the company expects to require additional capital (Q3 2026 release and 10-Q, 2026-11-12). The earlier substantial-doubt-about-going-concern language was removed after the IPO.",
+  "ltmRevenueUSDm": 21.1,
+  "consensusPriceTargetUSD": 26.8,
+  "analystRatingSummary": "5 analysts polled by S&P Global: 3 Strong Buy, 2 Buy, 0 Hold; mean target $26.80, median $27, range $21 to $30 (stockanalysis.com, 2026-11-30). Latest: Morgan Stanley $22 to $21 (2026-11-18), H.C. Wainwright $25 to $30 (2026-11-13), Piper Sandler $26 (2026-10-14), Guggenheim $30 (2026-06-25), Goldman Sachs $26 (2026-04-10)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None valued. The Zealand upfront of $30M is already in cash. The collaborations with Amgen (up to $370M per program, six targets) and Novartis (up to $1.0B across programs) are at research stage with all milestones constrained and about $8M of revenue left to recognize; Zealand milestones (up to nearly $1.2B, of which up to $35M are early preclinical) and the oncology programs GB-4362 and GB-5267 (Phase 1) are too early to value with discipline, so they are upside not in the model.",
+ "thesis": {
+  "bull": [
+   "GB-0895 is aimed at the one validated, label-broad mechanism in severe asthma (TSLP, proven by Tezspire, which AstraZeneca reports growing 45% to 66% a year) and would cut dosing from every 4 weeks to every 26 weeks, which could help adherence and persistence in a market of about $9B growing to about $13B by 2034.",
+   "Controlled Phase 1 data show a 98-day half-life, dose-proportional PK, sustained eosinophil, FeNO, IL-5 and IL-13 suppression for six months at 300 mg and low immunogenicity; FDA reviewed the dose rationale and the Phase 3 design uses the agreed exacerbation endpoint.",
+   "Cash of about $434M including the Zealand upfront funds operations into the first half of 2028 with no bank debt, and Zealand (up to nearly $1.2B in milestones plus royalties), Novartis (up to $1.0B) and Amgen (up to $370M per program) show the AI platform is being paid for by partners.",
+   "The company is uniquely exposed to a possible COPD expansion in the roughly 70% of patients with eosinophils below 300 cells/uL who have no biologic option, if a Phase 2 or 3 reads out well."
+  ],
+  "bear": [
+   "There is no clinical efficacy data for GB-0895: no Phase 2, no exacerbation or lung-function data, and a twice-yearly interval inferred from PK and biomarker modelling; both SOLAIRIA trials must succeed and neither reads out until about 2029.",
+   "The company burned $95.8M of operating expenses in Q3 2026 (R&D $82.3M, up from $62.2M a year earlier) and guides to cash into only 1H 2028, so it must raise equity or sign a partner about a year before pivotal data, probably below the $16 IPO price.",
+   "GB-0895 would launch around 2031 behind Tezspire and faster long-acting rivals (verekitug in Phase 2 with 24-week dosing and 39% to 56% exacerbation cuts; SKB378 already in Phase 3), and the Phase 1b COPD FeNO effect matched placebo.",
+   "The stock has fallen from a $22.67 high on 2026-08-25 (lock-up on about 103M shares ended that week) to $11.31, below the $16 IPO price; other value rests on an unproven AI-platform thesis with revenue of only about $21M a year, falling as Amgen and Novartis obligations finish."
+  ],
+  "keyDebate": "Will a twice-yearly dose of GB-0895, designed by PK modelling and never tested for exacerbations, match Tezspire's efficacy in both SOLAIRIA trials, and can Generate fund the roughly two years to topline without a financing that takes much of the value?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-12",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mar 2027 (est.)",
+   "certainty": "estimated",
+   "event": "FY2026 results and business update: company statement on GB-0895 COPD development path after FDA talks, SOLAIRIA enrollment status and the cash-runway guidance (currently into 1H 2028)",
+   "assetId": "gb-0895-copd",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "The company says it will take GB-0895 into a COPD Phase 2 or 3 with a funded plan, SOLAIRIA enrollment is on schedule and the runway guidance is kept or extended.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526456921/ck0002100782-ex99_1.htm"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "May to Jun 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Full Phase 1 and Phase 1b dataset for GB-0895 (NCT07116889 estimated completion May 2027), possibly at the ATS conference; first controlled biomarker and safety data through 18 months",
+   "assetId": "gb-0895-copd",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Durable biomarker suppression and no new safety signal in COPD and asthma at both 300 mg and 600 mg, with PK matching the 98-day half-life.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07116889"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Jun 2027 (est.)",
+   "certainty": "estimated",
+   "event": "GB-4362 (MMAE payload neutralizer with enfortumab vedotin and pembrolizumab) Phase 1 primary completion (NCT07484022, estimated June 2027); possible first safety and dose-escalation update",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Dose escalation completes without dose-limiting toxicity and shows less MMAE-related neuropathy and rash than historical enfortumab vedotin data.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07484022"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Aug 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Read-across: verekitug (Upstream Bio, anti-TSLP receptor) COPD Phase 2 primary completion (NCT06981078, n=481, estimated Aug 2027); a positive or negative result would shift the odds for a GB-0895 COPD program",
+   "assetId": "gb-0895-copd",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Verekitug shows a clear exacerbation or lung-function benefit in COPD, including patients with lower eosinophils.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06981078"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "H2 2027 to Q1 2028 (est.)",
+   "certainty": "estimated",
+   "event": "Equity or partnership financing: the company says cash plus Zealand upfront funds operations only into 1H 2028 and it expects to need more capital; a raise is likely before SOLAIRIA data in 2029",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "A raise or partnership of $200M or more at or above the current price, or a non-dilutive deal that extends the runway beyond the SOLAIRIA readout.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526456890/ck0002100782-20260930.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027 to Q1 2028 (est.)",
+   "certainty": "estimated",
+   "event": "SOLAIRIA-1 and SOLAIRIA-2 completion of enrollment (inferred: primary completion Dec 2028 and Jan 2029 with a 52-week treatment period); company update at FY2027 results",
+   "assetId": "gb-0895-severe-asthma",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Both trials report full enrollment of about 786 patients each on time, with balanced eosinophil strata.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07276724"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "H1 2028 (est.)",
+   "certainty": "estimated",
+   "event": "Zealand early preclinical milestone payments (up to $35M within about $1.2B total) and possible option exercise for a third program; timing not disclosed",
+   "assetId": "",
+   "type": "Partnership milestone",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Zealand pays a milestone or exercises its option, showing the multispecific obesity programs are advancing.",
+   "sourceUrl": "https://www.stocktitan.net/news/GENB/generate-biomedicines-and-zealand-pharma-enter-collaboration-and-iygm0ugi3n9v.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "gb-0895-severe-asthma",
+   "drug": "GB-0895",
+   "brand": "none (not approved)",
+   "codes": "GB-0895",
+   "indication": "Severe uncontrolled asthma in adults and adolescents (age 12 and over), add-on therapy",
+   "modality": "monoclonal antibody (biologic)",
+   "target": "Thymic stromal lymphopoietin (TSLP)",
+   "mechanism": "A long-acting anti-TSLP antibody engineered with AI for tighter TSLP binding (106 femtomolar affinity) and a long half-life (about 98 days) so one 300 mg injection every 26 weeks could match the TSLP blockade of Tezspire 210 mg every 4 weeks.",
+   "stage": "Phase 3",
+   "stageDetail": "Two replicate global Phase 3 trials, SOLAIRIA-1 (NCT07276724, first patient 2025-12-03) and SOLAIRIA-2 (NCT07359846, first patient 2026-01-20), are recruiting; the company says both are ongoing (Q3 release, 2026-11-12). ClinicalTrials.gov estimates primary completion Dec 2028 (SOLAIRIA-1) and Jan 2029 (SOLAIRIA-2). The company gives no readout guidance.",
+   "designations": "None announced (no Fast Track or similar found for GB-0895). FDA held a Model-Informed Drug Development meeting and an end-of-Phase 1 meeting; the prospectus says the Phase 3 program and the 300 mg every-26-weeks regimen were discussed with FDA, EMA and UK regulators.",
+   "rights": "Generate owns worldwide rights and has no partner for GB-0895. It owes low single-digit percentage royalties to Flagship Pioneering (in-licensed foundational TSLP antibody patent families) and a low single-digit royalty to Lonza on net sales (gene-expression licence). The Zealand, Amgen and Novartis collaborations do not cover GB-0895.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Wholly owned specialty or large-salesforce biologic benchmark 50 (confirmed 42 after rechecking: Flagship and Lonza royalties are both described as low single-digit in the prospectus, rates undisclosed) (between specialty 60-70 and primary care 40-55: allergists and pulmonologists, but a large global market and a crowded class). Less about 4 points for the Flagship and Lonza royalties (low single digit each; undisclosed, assumed 2 to 2.5 each) and about 4 points because ex-US sales are likely to be partnered or sold through a licensee = 42. No partner economics exist today; this is an assumption.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "Own estimate, no consensus found (stockanalysis.com shows 2026 to 2028 revenue of about $24M, which is collaboration revenue). The prospectus puts 2024 severe-asthma biologic sales at about $9B, rising to about $13B by 2034, with 15% to 25% of eligible patients on a biologic. Tezspire, the only anti-TSLP on the market, was reported by AstraZeneca at $390M in Q2 2026 (up 45%) and about $429M in Q3 2026 (up 51%, per Zacks; AstraZeneca's own revenue line excludes Amgen's US product sales), so the class already sells about $1.7B a year on that line alone. A launch about 2031, behind Tezspire, depemokimab and other long-acting rivals (verekitug, SKB378), with no clinical efficacy data yet, supports about 9% of a $13B to $14B market = about $1.2B, below Tezspire's current AstraZeneca-line run-rate. Reduced from $1.5B.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.0,
+   "yearsToPeak": 6,
+   "loeYear": 2043.0,
+   "loeBasis": "Composition-of-matter patent family expected to expire in 2043 before any term extension (prospectus, as of 2026-01-30); 12-year US biologic exclusivity from an assumed approval around late 2030 also ends about 2042.9. Timeline: SOLAIRIA-1 primary completion Dec 2028 and SOLAIRIA-2 Jan 2029 (ClinicalTrials.gov estimates) means topline about Q1 to Q2 2029, BLA about Q4 2029, approval about Q4 2030, launch about 2031.0. The seed's 2029 launch and 2041 loss of exclusivity were too early.",
+   "remainingDevCostUSDm": 550,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 55,
+   "posRationale": "Base 55 for a Phase 3 asset (BIO 50-58). Up: tezepelumab already proved TSLP blockade cuts exacerbations in an all-comer severe-asthma label, so the mechanism is validated; the Phase 1 placebo-controlled study shows target engagement, a 98-day half-life and low immunogenicity; FDA has seen the dose-selection package. Down: there is no controlled clinical-efficacy data for GB-0895 (no Phase 2; exacerbations were never measured), which the rules place in the 35-50 range for a Phase 3 after weak or no controlled data; the every-26-weeks interval rests on PK and biomarker modelling; two replicate trials must both succeed; and the pivotal batch moves to a new prefilled-syringe presentation. Net: 55% that both trials meet the primary endpoint and 50% cumulative approval after a filing or manufacturing setback. Reduced from 55%.",
+   "keyTrial": "SOLAIRIA-1 (NCT07276724) and SOLAIRIA-2 (NCT07359846): replicate Phase 3, randomized, triple-blind, placebo-controlled, about 786 patients each, 2:1 GB-0895 300 mg or placebo as one subcutaneous injection at Week 0 and Week 26 on top of standard care, 52-week treatment period; primary endpoint annualized asthma exacerbation rate over 52 weeks; key secondary: the same endpoint in patients with blood eosinophils below 300 cells/uL; other secondaries: FEV1, AQLQ, ACQ-6, time to first exacerbation. Adults 18 to 80 with FEV1 below 80% predicted and at least two steroid-treated exacerbations in the prior year; adolescents 12 and over included.",
+   "efficacy": "No clinical-efficacy data yet. Phase 1 (GB-0895-101, NCT07116889, double-blind, placebo-controlled, 96 asthma patients with eosinophils at least 150 cells/uL; Part A single dose 10 to 1200 mg n=80, Part B 300 or 600 mg every 12 weeks x2 n=16): mean terminal half-life about 98 days, dose-proportional PK; blood eosinophils fell from Week 4 at all doses versus placebo, with larger falls at 300 mg and above; FeNO, IL-5 and IL-13 showed durable reductions at 300 mg through Month 6 (company charts; the prospectus gives no numeric percentages for asthma). ERS 2026 (Sept 2026): a single 300 mg dose gave maximal biomarker suppression and kept biomarkers reduced for at least six months. Company PK/PD model: 300 mg every 26 weeks gives lung TSLP suppression comparable to Tezspire 210 mg every 4 weeks. Phase 1b COPD (n=40, 20 per dose, 3:1 active to placebo): preliminary eosinophil about 50% and IL-5 and IL-13 about 50% below baseline at Month 3; FeNO about 20% below baseline but a similar fall on placebo.",
+   "safety": "Phase 1 SAD (n=80): treatment-emergent events in 74 (92.5%), mostly nasopharyngitis, headache and rhinitis; three serious events, all judged unrelated (asthma exacerbation from influenza, ankle fracture, anaphylaxis to metamizole); treatment-related events in 10 (12.5%), all Grade 1 injection-site reactions; no deaths, no discontinuations. MAD (n=16): all events Grade 1 to 2, treatment-related in 4 (25%); no serious events. Anti-drug antibodies in 7 of 69 evaluable (mostly transient) with no effect on half-life. Data cutoff Nov 2025; the company's ERS 2026 update reported no new safety concerns (stated generally).",
+   "evidenceGaps": "No exacerbation or FEV1 data in patients; the Phase 1 biomarker data are small-n and mostly in mild-to-moderate asthma; no Phase 2; every-26-weeks efficacy is inferred from modelling and has no head-to-head versus Tezspire; the pivotal presentation switches from vial to prefilled syringe by protocol amendment; no company guidance on topline timing. Efficacy in low-eosinophil patients (the company's stated edge) is untested clinically.",
+   "nextCatalyst": "No readout inside the window. SOLAIRIA enrollment completion (estimated late 2027) and topline (estimated Q1 to Q2 2029; ClinicalTrials.gov primary completion Dec 2028 and Jan 2029, both estimated, 786 patients each, last updated Nov 2026). The company states it does not plan to guide data timing.",
+   "competition": "Tezspire (tezepelumab, Amgen and AstraZeneca) is the only approved anti-TSLP and the only severe-asthma biologic without a phenotype limit; AstraZeneca reported Tezspire revenue of $390M in Q2 2026 (up 45%), about $429M in Q3 2026 (up 51%, per Zacks) and $361M in Q4 2025 (up 66%) and positive Phase 3 data in eosinophilic esophagitis, with Q4 dosing (210 mg every 4 weeks) that GB-0895 would cut to twice a year. Other long-acting TSLP programs are ahead or alongside: verekitug (Upstream Bio, anti-TSLP receptor) Phase 2 VALIANT n=478 cut annualized exacerbations 39% to 56% (placebo rate about 1.52; 87% in eosinophils at least 300) on 100 mg every 12 weeks and 100 or 400 mg every 24 weeks, but no significant effect below 150 eosinophils; SKB378/WIN378 (Kelun-Biotech, Windward Bio) showed up to 256 mL placebo-adjusted FEV1 gain with a 75-day half-life in an interim Phase 2 and has started a Phase 3 of two twice-yearly doses. Dupilumab, mepolizumab, benralizumab and omalizumab are established; GB-0895 has no head-to-head data and would be roughly 5 to 6 years behind Tezspire. Verekitug has no Phase 3 registered on ClinicalTrials.gov as of 2026-11-30 and runs a 481-patient COPD Phase 2 (NCT06981078, primary completion Aug 2027).",
+   "categoryName": "Severe asthma: long-acting anti-TSLP and other biologics",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Tezspire/tezepelumab (Amgen, AstraZeneca; every 4 weeks); verekitug (Upstream Bio; every 12 to 24 weeks, Phase 2); SKB378/WIN378 (Kelun-Biotech, Windward Bio; twice yearly, Phase 3 started); Dupixent/dupilumab (Sanofi, Regeneron); Nucala/mepolizumab (GSK); Fasenra/benralizumab (AstraZeneca); Xolair/omalizumab (Genentech, Novartis)",
+   "risks": [
+    "No clinical-efficacy evidence yet: both Phase 3 trials must show a significant exacerbation reduction on twice-yearly dosing that rests on modelling",
+    "Late entrant: launch about 2031 behind Tezspire and other long-acting anti-TSLP rivals (verekitug, SKB378) that are ahead in development",
+    "Funding: cash runs into the first half of 2028, about a year before topline, so at least one equity raise is needed before data",
+    "Manufacturing and device: the Phase 3 supply moves to a 1,000 L to 2,000 L scale-up and a prefilled-syringe presentation, with an autoinjector to follow"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results press release (8-K Ex. 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526456921/ck0002100782-ex99_1.htm",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "IPO prospectus (424B4): Phase 1 data, SOLAIRIA design, regulatory strategy, patents, licences",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526083190/generate_bio_424b4.htm",
+     "date": "2026.02.27"
+    },
+    {
+     "name": "ClinicalTrials.gov SOLAIRIA-1 NCT07276724",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07276724",
+     "date": "2026.11.30"
+    },
+    {
+     "name": "ClinicalTrials.gov SOLAIRIA-2 NCT07359846",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07359846",
+     "date": "2026.11.30"
+    },
+    {
+     "name": "ClinicalTrials.gov GB-0895 Phase 1 NCT07116889",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07116889",
+     "date": "2026.11.30"
+    },
+    {
+     "name": "AstraZeneca 9M and Q3 2026 results (Tezspire context)",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-10-30-astrazeneca-results-9m-and-q3-2026",
+     "date": "2026.10.30"
+    },
+    {
+     "name": "Kelun-Biotech / Windward SKB378 Phase 2 and Phase 3 start (BioSpectrum Asia)",
+     "url": "https://biospectrumasia.com/news/35/28342/kelun-biotech-partner-advances-ultra-long-acting-asthma-antibody-into-phase-iii.html",
+     "date": "2026.09.09"
+    },
+    {
+     "name": "Verekitug Phase 2 VALIANT at ERS 2026 (HCPLive)",
+     "url": "https://www.hcplive.com/view/verekitug-reduces-asthma-exacerbations-up-to-87-with-michael-wechsler-md",
+     "date": "2026.09.11"
+    },
+    {
+     "name": "Zacks: AstraZeneca Q3 2026 results, Tezspire $429M (secondary source; AstraZeneca release table not retrievable)",
+     "url": "https://www.zacks.com/stock/news/3019736/azn-q3-earnings-beat-estimates,-oncology-drugs-drive-sales-growth",
+     "date": "2026.10.30"
+    }
+   ]
+  },
+  {
+   "id": "gb-0895-copd",
+   "drug": "GB-0895",
+   "brand": "none (not approved)",
+   "codes": "GB-0895",
+   "indication": "Chronic obstructive pulmonary disease with elevated blood eosinophils (moderate-to-severe)",
+   "modality": "monoclonal antibody (biologic)",
+   "target": "Thymic stromal lymphopoietin (TSLP)",
+   "mechanism": "Same long-acting anti-TSLP antibody as in asthma, aimed at the exacerbation-prone COPD population, including the roughly 70% of patients with eosinophils below 300 cells/uL who have no approved biologic.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1b Part C of NCT07116889 (n=40, 300 mg and 600 mg, 3:1 versus placebo) is complete in dosing and reported at ERS 2026; ClinicalTrials.gov lists the study as active, not recruiting, with estimated completion May 2027. The company has not decided to run a Phase 2 or Phase 3; it planned FDA talks in 2026 and says a decision on COPD development is pending.",
+   "designations": "None.",
+   "rights": "Generate owns worldwide rights; same Flagship and Lonza royalties as the asthma line.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Same economics as the asthma line (50 less about 4 for royalties and about 4 for ex-US partnering = 42).",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Own estimate, incremental to asthma and conditional on success: the prospectus says about 3.0 million biologic-eligible COPD patients in 2024 with under 1% treated; about 0.9% worldwide penetration at about $30,000 net per year = about $0.8B. Dupilumab (approved Sept 2024) and mepolizumab (May 2025) are the only COPD biologics. Reduced from $1.0B because eosinophil-low COPD is untested and the Phase 1b FeNO effect matched placebo.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034.0,
+   "yearsToPeak": 6,
+   "loeYear": 2043.0,
+   "loeBasis": "Same molecule and patent family as asthma (2043 before extension; 12-year exclusivity from the first approval, about 2042.9). Launch assumes a Phase 3 starting 2027 to 2028, 52-week exacerbation trials reading out about 2031 to 2032 and approval about 2033.",
+   "remainingDevCostUSDm": 500,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 8,
+   "posRationale": "Base 8 (respiratory, Phase 1 to approval); 6 after weighing the points below (was 7). Up: asthma biomarker data are replicated in COPD (eosinophils about 50% and IL-5 and IL-13 about 50% lower; six-month activity), and the mechanism has a Phase 2a signal. Down: there is no efficacy data in COPD, the tezepelumab COURSE Phase 2a missed its overall endpoint (17% numerical reduction, nominal 37% in eosinophils at least 150), the Phase 1b FeNO fall matched placebo, a development decision and funding are still open, and success is correlated with the asthma program. Next catalyst probability 40% = that the company and FDA align on a Phase 2 or 3 path and the company funds it inside the window.",
+   "keyTrial": "GB-0895-101 Part C (NCT07116889): Phase 1b, randomized 3:1 GB-0895 to placebo, double-blind, 40 adults aged 40 to 80 with moderate-to-severe COPD and eosinophils at least 200 cells/uL; 300 mg or 600 mg single dose (20 per cohort); primary endpoint safety.",
+   "efficacy": "ERS 2026: a single dose reduced inflammatory biomarkers for at least six months, with comparable suppression at 300 mg and 600 mg (company release, no numbers). Prospectus preliminary data as of 2026-01-15: eosinophils about 50% below baseline at Month 3, IL-5 and IL-13 about 50% below, FeNO about 20% below with a similar fall on placebo. No clinical outcome data.",
+   "safety": "No COPD-specific safety numbers published; the company reports the antibody was generally well tolerated in Phase 1. Unverified for the COPD cohort.",
+   "evidenceGaps": "No exacerbation, FEV1 or symptom data; no Phase 2; the final COPD dataset and the regulatory path are not public; the study completes about May 2027 per ClinicalTrials.gov.",
+   "nextCatalyst": "Company decision and FDA feedback on a COPD development path, likely with FY2026 results (about March 2027) or the full Phase 1b data (study completion estimated May 2027).",
+   "competition": "Dupixent (dupilumab) and Nucala (mepolizumab) are approved only for COPD with raised eosinophils. Tezspire (tezepelumab) is in Phase 3 (EMBARK, NCT06883305, about 990 patients, started Mar 2025) after a Phase 2a COURSE miss on the overall endpoint; its primary completion is estimated Mar 2029 (ClinicalTrials.gov), so it reads out around the same time as SOLAIRIA and would set the bar for any GB-0895 COPD Phase 3. Verekitug has a 481-patient COPD Phase 2 (NCT06981078) with primary completion Aug 2027. Several other agents (for example tozorakimab, an IL-33 antibody) are in COPD Phase 3.",
+   "categoryName": "COPD: biologics for exacerbation-prone patients",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Dupixent/dupilumab (Sanofi, Regeneron); Nucala/mepolizumab (GSK); tezepelumab (Amgen, AstraZeneca; Phase 3 EMBARK); tozorakimab (AstraZeneca; Phase 3)",
+   "risks": [
+    "No efficacy data and no decision to start a Phase 2 or 3",
+    "A COPD Phase 3 costs hundreds of millions of dollars the company cannot fund without a partner or new equity",
+    "Tezspire reads out first and may not repeat the Phase 2a signal"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results press release (8-K Ex. 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526456921/ck0002100782-ex99_1.htm",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "IPO prospectus (424B4): COPD Phase 1b design and preliminary data",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526083190/generate_bio_424b4.htm",
+     "date": "2026.02.27"
+    },
+    {
+     "name": "ClinicalTrials.gov GB-0895 Phase 1 NCT07116889",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07116889",
+     "date": "2026.11.30"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Q3 2026 results press release (8-K Ex. 99.1): financials, Zealand, ERS data, runway",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526456921/ck0002100782-ex99_1.htm",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "Form 10-Q for the quarter ended Sept 30, 2026 (cover shares, balance sheet, options, leases, subsequent events)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526456890/ck0002100782-20260930.htm",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "IPO prospectus, final 424B4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526083190/generate_bio_424b4.htm",
+   "date": "2026.02.27"
+  },
+  {
+   "name": "Zealand collaboration press release (stocktitan.net copy)",
+   "url": "https://www.stocktitan.net/news/GENB/generate-biomedicines-and-zealand-pharma-enter-collaboration-and-iygm0ugi3n9v.html",
+   "date": "2026.10.13"
+  },
+  {
+   "name": "Company investor site (press release list; no event or readout guidance)",
+   "url": "https://investors.generatebiomedicines.com",
+   "date": "2026.11.30"
+  },
+  {
+   "name": "stockanalysis.com GENB price history (25 Nov close $11.31; since-IPO high and low)",
+   "url": "https://stockanalysis.com/stocks/genb/history/",
+   "date": "2026.11.30"
+  },
+  {
+   "name": "stockanalysis.com GENB statistics",
+   "url": "https://stockanalysis.com/stocks/genb/statistics/",
+   "date": "2026.11.30"
+  },
+  {
+   "name": "stockanalysis.com GENB analyst forecast",
+   "url": "https://stockanalysis.com/stocks/genb/forecast/",
+   "date": "2026.11.30"
+  },
+  {
+   "name": "ClinicalTrials.gov SOLAIRIA-1 NCT07276724",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07276724",
+   "date": "2026.11.30"
+  },
+  {
+   "name": "ClinicalTrials.gov SOLAIRIA-2 NCT07359846",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07359846",
+   "date": "2026.11.30"
+  },
+  {
+   "name": "ClinicalTrials.gov GB-0895 Phase 1 NCT07116889",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07116889",
+   "date": "2026.11.30"
+  },
+  {
+   "name": "ClinicalTrials.gov GB-4362 NCT07484022",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07484022",
+   "date": "2026.11.30"
+  },
+  {
+   "name": "ClinicalTrials.gov GB-5267 NCT07489287",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07489287",
+   "date": "2026.11.30"
+  },
+  {
+   "name": "AstraZeneca 9M and Q3 2026 results",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-10-30-astrazeneca-results-9m-and-q3-2026",
+   "date": "2026.10.30"
+  },
+  {
+   "name": "SKB378/WIN378 interim Phase 2 (BioSpectrum Asia)",
+   "url": "https://biospectrumasia.com/news/35/28342/kelun-biotech-partner-advances-ultra-long-acting-asthma-antibody-into-phase-iii.html",
+   "date": "2026.09.09"
+  },
+  {
+   "name": "Verekitug Phase 2 VALIANT (HCPLive)",
+   "url": "https://www.hcplive.com/view/verekitug-reduces-asthma-exacerbations-up-to-87-with-michael-wechsler-md",
+   "date": "2026.09.11"
+  },
+  {
+   "name": "stockanalysis.com GENB price history API (high 22.67 on 2026-08-25, low 9.40 on 2026-11-20; rows start 2026-06-01)",
+   "url": "https://stockanalysis.com/api/symbol/s/genb/history?type=full",
+   "date": "2026.11.30"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION (pages opened): Q3 2026 press release and 10-Q (EDGAR, filed 2026-11-12): cover share count (129,096,666 at 2026-10-29), balance sheet (cash $140.4M, marketable securities $263.9M, finance leases $18.4M, operating leases $57.0M, no borrowings), option table (23,573,887 outstanding; 2026 grants 5,688,254 at $15.52), IPO note (closed 2026-03-02, 25.0M shares at $16.00, net $369.3M), runway wording, Zealand subsequent event, Amgen and Novartis terms. IPO prospectus 424B4 (2026-02-27): GB-0895 Phase 1 design, safety and PK numbers, SOLAIRIA design, regulatory strategy, patents (composition family expiring 2043), Flagship and Lonza royalties (low single digit each), COPD Phase 1b preliminary data, no-guidance statement on readout timing. ClinicalTrials.gov API: NCT07276724, NCT07359846, NCT07116889, NCT07484022, NCT07489287. stockanalysis.com history API and pages: close on 2026-11-25 = $11.31 (confirmed, up 3.67%), since-IPO intraday high $22.67 (2026-08-25) and low $9.40 (2026-11-20); the stock has traded less than 52 weeks (IPO 2026-02-27 at $16.00, first close $12.65), so the 52-week range is the since-IPO range. Analyst table and revenue estimates from stockanalysis.com forecast page. Competitor facts from AstraZeneca Q3 2026 release, BioSpectrum Asia (2026-09-09) and HCPLive (2026-09-11).\n\nWHERE THE SEED WAS WRONG OR UNVERIFIED: (1) Debt $75M: not borrowings; it is operating leases ($57.0M) plus finance leases ($18.4M) from the stockanalysis.com total. I carried only the $18.4M finance leases as debt. (2) Quarterly burn $55M: that is the Q3 fall in cash and securities ($457.4M to $404.2M = $53.2M), not operating expense; Q3 operating expense was $95.8M (R&D $82.3M plus G&A $13.5M) and the net loss $87.7M, including $8.1M of stock compensation. Cash fell less than the loss partly because of working-capital timing and option-exercise proceeds; I used $95.8M as the reported figure. (3) Cash $404M at 2026-09-30 is right, but the $30M Zealand upfront was received in October; I added it (cash $434.2M) because the company's own runway guidance counts it. (4) Zealand: not an asthma or respiratory deal. It covers two initial multispecific protein programs for obesity and metabolic disease (option for a third) with Generate leading research to lead-candidate selection and Zealand then owning development and worldwide commercialization; $30M upfront (paid), up to $35M of early preclinical milestones within nearly $1.2B of total milestones (the release does not say whether the $35M is inside the $1.2B), and tiered royalties on worldwide net sales; royalty rates, cost sharing and third-program terms are not disclosed. It does not touch GB-0895. (5) COPD is Phase 1b (placebo-controlled, n=40, biomarkers and safety only), not Phase 2, and the company has not decided to proceed. (6) The seed's 2029 launch and 2041 loss of exclusivity were too early: SOLAIRIA primary completion is Dec 2028 and Jan 2029 (ClinicalTrials.gov estimates), so topline about Q1 to Q2 2029 and launch about 2031; the patent family runs to 2043. The seed's 'Phase 3 data ~2028' is not supported, and the seed catalyst date of 2027-03-15 had no event behind it. (7) Peak sales $1.8B in the seed was above what I can support; I used $1.5B. (8) Posted 65% approval was above my 55% because GB-0895 has no controlled efficacy data. (9) Shares 129.1M is right (129,096,666).\n\nCOULD NOT VERIFY: (a) Timing of SOLAIRIA topline: the company explicitly declines to guide readout timing (prospectus), so 2029 is my inference from ClinicalTrials.gov; I found no enrollment numbers. (b) Whether Amgen/Novartis programs include any clinical-stage candidate, the Zealand royalty tiers and cost terms, and any royalty rates owed to Flagship and Lonza beyond 'low single digit'; I assumed 2 to 2.5 points each. (c) Numeric Phase 1 asthma effect sizes (percent changes in eosinophils, FeNO, IL-5 and IL-13) appear only as charts in the prospectus, and the ERS 2026 posters were not opened (only the company's summary); no direct source for the cause of the November drop from $14.18 (2026-11-09) to $9.54 (2026-11-20): the Q3 loss per share of $0.68 versus a $0.50 to $0.55 consensus and target cuts are possible causes but unconfirmed; the August fall from $20.38 to $16.14 coincided with the lock-up on about 103M shares ending (press report, not opened in full). (d) Tezspire total global sales: AstraZeneca's $390M (Q2 2026) excludes Amgen's US product sales; I did not find the combined figure. (e) Whether any Tezspire COPD Phase 3 (EMBARK, about 990 patients, started Mar 2025) data will arrive inside the window. (f) Fast Track or other designations for GB-0895: none found. (g) Options counted by an aggregate average exercise price, not strike-by-strike; RSUs: none found in the 10-Q.\n\nPROGRAMS LEFT OUT OF THE MODEL: GB-4362 (MMAE payload-neutralizing antibody given with enfortumab vedotin and pembrolizumab in advanced urothelial cancer; Phase 1, NCT07484022, n about 37, second cohort enrolling, Fast Track 2026-01-23, primary completion est. June 2027); GB-5267 (IL-18-armored autologous MUC16 CAR T for platinum-resistant ovarian cancer, Phase 1 with Roswell Park, NCT07489287, n about 33, first patient dosed Oct 2026, primary completion est. Aug 2028); GB-0669 and GB-7624 (Phase 1 healthy-volunteer studies, GB-0669 complete); preclinical immunology and oncology programs; Anthropic research collaboration (no disclosed economics); Amgen (up to $370M per program: $160M development and regulatory plus $210M commercial; six targets; tiered royalties mid-single digit to low tens percent; $1.0M left to recognize) and Novartis (up to $1.0B across programs; royalties mid-single digit to low tens percent; $7.0M left to recognize). Collaboration revenue is ending (Q3 revenue $4.2M versus $9.6M a year earlier), so ltmRevenue of about $21M overstates the run-rate.\n\nVALUE VERSUS PRICE: the model value is below the price. Asthma line rNPV is about $344M at a 12% discount rate (peak $1.5B, 42% margin, launch 2031, 55% approval, $550M remaining development cost); the COPD line is slightly negative; equity = $344M - $30M + $434M cash - $18M debt = $730M, or $5.30 per diluted share against $11.31. The market pays about $1.0B for the pipeline. Sensitivity run through the same model: peak sales of $3.0B at 55% approval gives $10.96 per share (about the price); $4.5B gives $16.62; $1.5B at 85% approval gives $8.39. So the price needs about double my peak sales, and the $26.80 analyst mean needs peak sales well above $4.5B. I did not tilt the inputs toward either. The model does not charge platform R&D, G&A or the cost of a raise (about $350M a year of spending outside the asthma program is not in the asset lines), so the true gap is wider, not narrower; Zealand, Novartis and Amgen milestones and the oncology programs are upside not in the model.\n\nREMAINING-COST BASIS: $550M is my estimate: Q3 R&D of $82.3M is mostly SOLAIRIA; about 2.2 years to primary completion plus BLA, CMC scale-up to 2,000 L, prefilled syringe and device work. Not company guidance.\n\nMODEL CHECK: at the 25 Nov 2026 close of $11.31 the model gives equity value $730M = $5.30 per diluted share (137.8M shares), a gap of -53% to the price; gb-0895-severe-asthma (Phase 3) rNPV $344M ($2.50 per share, peak $1,500M, 55% approval, launch 2031, 12% discount rate) and gb-0895-copd (Phase 1) rNPV -$30M (-$0.22 per share, peak $1,000M, 7% approval); cash $434.2M less debt $18.4M; the market pays about $1,044M for the pipeline.\n\nSECOND CHECK. CONFIRMED against pages opened now: 10-Q (filed 2026-11-12) cover 129,096,666 shares at 2026-10-29; cash $140.35M plus securities $263.86M = $404.2M; no borrowings; finance leases $18.39M; operating leases $56.95M; deferred revenue $7.9M; options 23,573,887 at $8.13 (13,647,155 exercisable at $5.41); Zealand deal signed 2026-10-08 with $30.0M upfront received in October; runway wording 'into the first half of 2028' (10-Q liquidity section and Q3 release); Q3 R&D $82.3M, G&A $13.5M, net loss $87.7M; SOLAIRIA-1 (NCT07276724, first patient 2025-12-03, primary completion Dec 2028) and SOLAIRIA-2 (NCT07359846, first patient 2026-01-20, primary completion Jan 2029), each 786 patients estimated, triple-masked randomized placebo-controlled, primary endpoint annualized asthma exacerbation rate, key secondary same endpoint with eosinophils below 300 (ClinicalTrials.gov); Phase 1/1b NCT07116889 completion May 2027; 25 Nov close $11.31 and since-IPO low $9.40 (2026-11-20) and high $22.67 (2026-08-25); analyst targets (5 analysts, mean $26.80). Flagship and Lonza royalties are both low single-digit in the prospectus. CHANGED: (1) quarterly operating expense 95.8 to 95.7 (the 10-Q total is $95,727K). (2) GB-0895 asthma peak sales $1,500M to $1,200M (Tezspire's AstraZeneca-line sales are about $429M a quarter in Q3 2026 per Zacks, so $1.5B for a late fourth or fifth entrant with no efficacy data was generous). (3) Asthma approval probability 55% to 50% and next-event probability 60% to 55% (no controlled efficacy data; the rules put Phase 3 after weak or no Phase 2 at 35-50). (4) COPD peak $1,000M to $800M, approval 7% to 6%, remaining cost $350M to $500M (a Phase 2 plus two 52-week Phase 3 trials will not fit in $350M). (5) COPD competition text: Tezspire's COPD Phase 3 EMBARK (NCT06883305, n=990) has estimated primary completion Mar 2029, not years before SOLAIRIA as the earlier text said. (6) Added catalyst: verekitug COPD Phase 2 primary completion Aug 2027 (NCT06981078). Unchanged: margin 42%, launch 2031.0, loss of exclusivity 2043.0 (patent family 2043; 12-year biologic exclusivity from approval about late 2030 ends about 2042.9), remaining asthma cost $550M, cash $434.2M, debt $18.4M (finance leases only; operating leases of $57.0M are treated as operating costs), diluted shares 137.8M, basic 129.097M. NOT VERIFIED: the Zealand upfront's refundability and revenue treatment (the filing text opened gives no detail), Zealand royalty tiers, Flagship and Lonza exact rates (assumed 2 to 2.5 points each), strike-by-strike option data (aggregate method used), RSUs (none found), the Tezspire Q3 2026 figure (secondary source only; Amgen's US sales not found), Mar to May 2026 prices (history rows begin 2026-06-01; IPO-day range was $13.47 to $15.32 and a March 9 price of $12.18 per a web search, so the since-IPO high and low are from June onward), and SOLAIRIA enrollment progress. The $550M asthma development cost is my estimate, not guidance. MODEL READ-OUT AFTER CHANGES (earlier $5.30 per share and -53% no longer apply): equity $482M = $3.50 per diluted share (137.8M shares) versus $11.31, a gap of -69%; asthma line rNPV $131M ($0.95 per share), COPD line -$65M (-$0.47 per share); cash $434.2M less debt $18.4M; the market pays about $1,044M for the pipeline. Sensitivity is large: the earlier $1.5B peak and 55% approval gave $5.30. I did not push inputs toward the price or the $26.80 analyst target.",
+ "_verified": true,
+ "valueCase": {
+  "whyCheap": "It is not cheap. At $11.31 the stock is down 29% from the $16.00 IPO price and 50% from the $22.67 high of 2026-08-25, after the lock-up on about 103M shares ended in late August and the Q3 loss of $0.68 a share came in worse than expected (the second reason is an unconfirmed inference). The market cap of $1,460M is paying about $1,044M for a pipeline whose only Phase 3 asset, GB-0895, has no efficacy data and no topline before about 2029.",
+  "marketFears": [
+   "Twice-yearly dosing rests on PK modelling, with no exacerbation data in patients",
+   "A late entrant behind Tezspire and faster long-acting anti-TSLP rivals (verekitug, SKB378)",
+   "An equity raise before 2029 data, likely below the $16.00 IPO price",
+   "Collaboration revenue is shrinking (Q3 $4.2M versus $9.6M) while quarterly operating expenses reached $95.7M"
+  ],
+  "closesGap": [
+   {
+    "event": "FY2026 results: COPD development decision, SOLAIRIA enrollment status and runway guidance (estimated)",
+    "date": "2027-03-12"
+   },
+   {
+    "event": "Full Phase 1 and Phase 1b GB-0895 dataset, possibly at ATS (estimated)",
+    "date": "2027-05-31"
+   },
+   {
+    "event": "Verekitug COPD Phase 2 primary completion, read-across for TSLP in COPD (estimated)",
+    "date": "2027-08-31"
+   },
+   {
+    "event": "Equity or partnership financing, likely before SOLAIRIA data (estimated)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "SOLAIRIA-1 and SOLAIRIA-2 topline (inferred from ClinicalTrials.gov primary completion Dec 2028 and Jan 2029; the company does not guide timing)",
+    "date": "2029-03-31"
+   }
+  ],
+  "trapRisks": [
+   "A raise of $300M or more at or below $11 would take about a fifth or more of the company before data",
+   "Both SOLAIRIA trials must succeed; one miss removes most of the asthma value",
+   "Cash is spent on platform research, G&A and oncology programs that the model does not charge to the asthma line",
+   "Zealand, Amgen and Novartis milestones are large on paper but depend on partners advancing early programs",
+   "Launch slips past 2031 as a late entrant, cutting years of exclusivity before the 2043 patent"
+  ],
+  "financing": "Cash and securities of $404.2M at 2026-09-30 plus the $30.0M Zealand upfront received in October give $434.2M, against $18.4M of finance leases and no borrowings. Q3 operating expenses were $95.7M (R&D $82.3M, G&A $13.5M) against $4.2M of revenue, so cash lasts about 5 to 6 quarters at that rate; management guides to the first half of 2028 and says it expects to require additional capital. The next raise is likely in late 2027 or early 2028, before SOLAIRIA data: $300M at $11.31 would be about 26.5M shares (20% of basic shares), or 31.6M shares (24%) at $9.50.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model values the equity at $482M, or $3.50 per diluted share, against $11.31, a gap of -69%. GB-0895 in severe asthma is worth $131M ($0.95 a share) at a 50% approval chance, a $1.2B peak and a 2031 launch, and the COPD line is worth -$65M; cash of $434.2M less $18.4M of debt carries the rest. The market pays about $1,044M for the pipeline, so the price needs far larger peak sales or higher approval odds than the evidence supports, and the model does not yet charge platform R&D, G&A or the dilution of the next raise."
+ },
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "GB-0895",
+  "reason": "The value rests on GB-0895, a twice-yearly anti-TSLP antibody in two Phase 3 severe asthma trials that has no efficacy data in patients: no Phase 2, no exacerbation or lung-function results, and the 26-week interval is inferred from half-life (about 98 days) and biomarker modelling. The partnered assets with Amgen, Novartis and Zealand and the Phase 1 oncology programs are too early to carry value, and revenue is only about $21M over the last twelve months and falling as collaboration work ends.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "Both SOLAIRIA trials must meet the exacerbation endpoint on a twice-yearly dosing interval that has never been tested for exacerbation reduction in patients, and neither reads out until about Q1 to Q2 2029; one miss removes most of the asthma value.",
+   "A late launch around 2031 behind Tezspire (AstraZeneca-reported sales growing 45% to 66% a year) and long-acting rivals such as verekitug (Phase 2 data showing 39% to 56% exacerbation cuts) and SKB378 (Phase 3 started) could cap peak sales near the company's own $1.2B estimate and shorten the useful life before the 2043 patent.",
+   "Cash of about $434M runs only into the first half of 2028, about a year before pivotal data, so an equity raise, probably below the $16 IPO price, is likely; the COPD expansion is unproven (the Phase 1b FeNO fall was similar on placebo)."
+  ],
+  "checked": true
+ },
+ "pipelinePromise": {
+  "date": "2026-11-30",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "gb-0895-severe-asthma",
+  "drug": "GB-0895",
+  "indication": "Severe uncontrolled asthma in adults and adolescents (age 12 and over), add-on therapy",
+  "evidence": "There is no controlled efficacy evidence in asthma. The only controlled data are a double-blind, placebo-controlled Phase 1 (96 asthma patients) showing a 98-day half-life, dose-proportional exposure and eosinophil, FeNO, IL-5 and IL-13 suppression lasting about six months at 300 mg, which are biomarker results with no exacerbation or FEV1 data.",
+  "vsStandard": "Tezspire (the only approved anti-TSLP) is dosed 210 mg every 4 weeks with proven exacerbation reduction; GB-0895 would be dosed 300 mg every 26 weeks, and a company model says lung TSLP suppression would be comparable, but there is no head-to-head or clinical efficacy data. Verekitug's Phase 2 cut exacerbations 39% to 56% on 12- to 24-week dosing, and GB-0895 would reach market about 5 to 6 years after Tezspire.",
+  "mechanism": "TSLP blockade is validated in severe asthma by the approved drug Tezspire (tezepelumab), which has an all-comer label; the mechanism is not in doubt, but the twice-yearly interval for GB-0895 is untested for clinical efficacy.",
+  "path": "Two replicate randomized, triple-blind, placebo-controlled Phase 3 trials, SOLAIRIA-1 and SOLAIRIA-2 (about 786 patients each, 2:1, annualized exacerbation rate over 52 weeks), are recruiting. The Phase 3 program and the 300 mg every-26-weeks regimen were discussed with FDA, EMA and UK regulators, but no BLA is filed and no expedited designation has been announced.",
+  "risk": "Both pivotal trials must succeed on an exacerbation endpoint with a dosing interval inferred from modelling, and a failure to show Tezspire-like efficacy at every-26-weeks dosing would sink the program.",
+  "provesIt": {
+   "event": "SOLAIRIA-1 and SOLAIRIA-2 topline results, estimated from ClinicalTrials.gov primary completion dates of Dec 2028 and Jan 2029 (the company gives no timing guidance).",
+   "date": "2029-03-31"
+  },
+  "_checkNote": "Both grades kept (Unproven; Early signal) because the record shows no patient efficacy data and only biomarker data from placebo-controlled Phase 1. Corrected the claim that verekitug is in Phase 3 (the record shows Phase 2 only; only SKB378 has started Phase 3), reworded 'never tested in patients' to untested for exacerbation efficacy, changed 'FDA reviewed the dose rationale' to the record's 'discussed with regulators', and described revenue as last-twelve-months and falling.}"
+ }
+}

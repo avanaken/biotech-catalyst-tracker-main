@@ -1,0 +1,850 @@
+{
+ "ticker": "VSTM",
+ "name": "Verastem, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Needham, Massachusetts",
+ "website": "https://www.verastem.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. Checked: 10-Q (filed 2026-11-05), 8-Ks through 2026-11-19, the EDGAR filing list (S-3ASR shelf filed 2026-11-05, no deal filings) and the stocktitan and finviz headline lists through 2026-11-19. CEO Dan Paterson retires Jan 1 2027; Michael Bailey (board member since May 2026, ex-AVEO CEO) succeeds him.",
+ "profile": "commercial_stage",
+ "oneLiner": "Verastem Oncology sells Avmapki Fakzynja Co-Pack for KRAS-mutated recurrent low-grade serous ovarian cancer and is developing VS-7375, an oral KRAS G12D inhibitor, in pancreatic, lung and colorectal cancer.",
+ "whyOnList": "The next 18 months hold VS-7375 data in pancreatic cancer (early 2027 to Q2 2027), the first-line pancreatic Phase 3 start (by Dec 2026), the Avmapki RAMP 301 confirmatory Phase 3 readout (mid-2027) and lung and colorectal Phase 2 data (2H 2027). It screened cheap on a first-pass model (+19% to $9.18 a share, and a $17.22 mean analyst target), but after correcting the share count the model value is about $7.8 against the $7.73 price, so it does not screen cheap on closer look.",
+ "therapeuticAreas": [
+  "Oncology",
+  "KRAS-targeted therapy",
+  "Gynecologic oncology"
+ ],
+ "market": {
+  "price": 7.73,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 974.1,
+  "sharesBasicM": 126.015,
+  "sharesDilutedM": 139.5,
+  "sharesNote": "Basic = 126,014,804 common shares on the 10-Q cover at Nov 2 2026. That count already includes the 30,937,500 shares sold at $8.00 in the October offering and the 312,503 pre-funded warrants from that offering, which were all exercised on Oct 14 (10-Q subsequent events note). Diluted adds 9.727M older pre-funded warrants still outstanding at Sep 30 2026 (3.87M from the Nov 2025 offering plus 5.857M from the April 2025 placement, $0.0001 exercise price; 10-Q capital stock note), 3.554M RSUs, and about 0.2M net shares from in-the-money options (3.249M options at an $8.65 average strike, above the $7.73 price; the strike distribution is not disclosed, so 0.2M is my estimate). No convertible notes or other warrants exist. Cash = $172.8M at Sep 30 2026 plus $234.7M net proceeds of the October offering (disclosed in the 10-Q; gross $250.0M). Cash after Sep 30 operating burn is not captured. The draft omitted 9.4M pre-funded warrants and wrongly added 0.31M that were already in the basic count.",
+  "cashUSDm": 407.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 125,
+  "debtNote": "Face value of Oberland notes: $75.0M Initial Notes (issued Jan 2025; interest at the greater of Term SOFR or 4.29% plus 3.71%, capped at 9.75%; 1% of the first $100M of annual net sales; principal due $37.5M in Jan 2031 and $37.5M in Jan 2032) plus $50.0M Revenue Notes (issued Aug 28 2026; 4.5% revenue payment; matures Jun 30 2033). Both are non-convertible and secured on substantially all assets. The agreement has no financial covenants. Contractual repayment amounts exceed face (Initial Notes 135% to 195% of principal; Revenue Notes 135% to 185% of the funded amount, less payments made). An optional $25M tranche is available to May 15 2027 only if prior-quarter net sales reach $40M. Excludes $6.4M vendor financing. The 10-Q carrying value (fair value) is $119.4M.",
+  "quarterlyOpexUSDm": 99.2,
+  "runwayGuidance": "Management: cash, equivalents and investments of $172.8M plus the October offering fund the operating plan into 1H 2028, including three pivotal Phase 3 trials (pancreatic, colorectal, lung). The 10-Q says the October raise alleviated the substantial doubt about going concern disclosed at June 30 2026.",
+  "ltmRevenueUSDm": 100.3,
+  "consensusPriceTargetUSD": 17.22,
+  "analystRatingSummary": "9 Strong Buy, 1 Buy, 0 Hold on 10 analysts per stockanalysis.com (Nov 2026); finviz shows 11 Buy, 1 Hold on 12 analysts; mean target $17.22, median $18, range $12 to $24."
+ },
+ "otherAssetsUSDm": 10,
+ "otherAssetsNote": "COPIKTRA (duvelisib) was sold to Secura Bio in 2020. Verastem received a $15.0M milestone in July 2026 when cumulative worldwide net sales reached $200M, and can still receive $25.0M at $300M cumulative sales plus low double-digit royalties on annual net sales above $100M in the US, EU and UK (10-Q; Verastem passes on 50% of sublicense income from some licensees, and the 10-Q treats all further payments as fully constrained). The $10M value is my estimate (probability-weighted, discounted); Secura's sales run-rate is not disclosed.",
+ "thesis": {
+  "bull": [
+   "Avmapki holds its run-rate of about $96M (Q3 net product revenue $24.0M) and RAMP 301 (mid-2027) shows a PFS benefit, which would convert the accelerated approval and could widen the label beyond KRAS-mutated disease.",
+   "VS-7375 repeats its October response rates (50% second-line and 41% second-line-plus confirmed ORR at 900 mg in pancreatic cancer) in the 185-patient randomized Phase 2 TARGET-D 201 (Q2 2027) with the same tolerability (2% AE discontinuation).",
+   "The FDA-aligned, chemo-free first-line pancreatic Phase 3 (TARGET-D 301; PFS and ORR dual primary endpoints) opens by December 2026, and VS-7375's tolerability against daraxonrasib (dermatologic toxicity 86% on its label versus 2 rash cases of grade 2 or lower on VS-7375) wins share.",
+   "Lung and colorectal Phase 2 data in 2H 2027 support accelerated-approval filings in a third and fourth indication.",
+   "The October raise removes near-term financing risk until about 1H 2028, and a CEO with launch experience (Bailey led the Fotivda launch at AVEO) improves Avmapki persistence."
+  ],
+  "bear": [
+   "Daraxonrasib (Revolution Medicines) was FDA-approved Aug 26 2026 for previously treated metastatic pancreatic cancer (overall survival 13.2 versus 6.7 months in the RASolute 302 results cited in the Oct 15 2026 European filing release), was approved in the EU on Nov 16 2026, and reported $197.6M of Q3 sales. Incyte's G12D inhibitor is in a 588-patient first-line Phase 3 (primary completion Sep 2028). VS-7375 arrives third or fourth.",
+   "Avmapki net product revenue slipped to $24.0M in Q3 from $25.1M in Q2, and management now guides to a more gradual ramp because treatment persistence is episodic.",
+   "Cash of about $408M funds roughly five quarters at the Q3 net loss of $74.7M, and burn rises as three Phase 3s start. The 1H 2028 runway guide needs average burn of about $58M to $68M a quarter. Another raise is likely in 2027, and the $25M debt tranche needs $40M of quarterly sales that Avmapki has not reached.",
+   "VS-7375 data are small, single-arm and short (median follow-up 4 to 6 months). Phase 3 results are years away (TARGET-D 301 primary completion March 2029), and the FDA may want randomized evidence even for second-line filings now that an overall-survival-proven drug is approved."
+  ],
+  "keyDebate": "Can a third-to-market, well-tolerated G12D inhibitor take meaningful share in pancreatic cancer against an approved daraxonrasib and a Phase 3 Incyte compound, and will Avmapki hold its run-rate long enough to fund it without heavy dilution?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-05",
+   "windowEnd": "2026-12-05",
+   "dateLabel": "5 Dec 2026",
+   "certainty": "fixed",
+   "event": "VS-7375 late-breaking oral at IASLC/ASCO North America lung conference: updated TARGET-D 101 data in previously treated KRAS G12D NSCLC (OA01, 2:45 to 4:15 pm MST); trial-in-progress poster for TARGET-D 202 the same day",
+   "assetId": "vs-7375-nsclc",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Confirmed ORR stays at or above about 40% in 2L+ NSCLC with a larger n than 23, six-month PFS near 70% and few discontinuations.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-announces-late-breaking-oral-presentation-of-vs-jm46w3nq6clx.html"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year-end 2026",
+   "certainty": "guided",
+   "event": "TARGET-D 301 first-line pancreatic Phase 3 (n=354, three arms, PFS and ORR dual primary endpoints) opens; ClinicalTrials.gov lists an estimated Dec 2 2026 start and 'not yet recruiting'",
+   "assetId": "vs-7375-pancreatic",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Trial opens on schedule with sites active and first patient dosed in Q1 2027.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07963059"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year-end 2026",
+   "certainty": "guided",
+   "event": "Enrolment completes in the Phase 2 trials TARGET-D 201 (pancreatic, n=185) and TARGET-D 203 (colorectal, n=150)",
+   "assetId": "vs-7375-pancreatic",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Both trials announce full enrolment by year-end, which keeps the Q2 2027 and 2H 2027 data dates.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926123386/tm2628982d2_ex99-1.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Before year-end 2026",
+   "certainty": "guided",
+   "event": "FDA meeting on Phase 3 design for first-line NSCLC (TARGET-D 302); outcome likely disclosed in January 2027",
+   "assetId": "vs-7375-nsclc",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "FDA agrees a Phase 3 design (PFS, chemo-immunotherapy combination) similar to the pancreatic alignment.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Before year-end 2026",
+   "certainty": "guided",
+   "event": "FDA meeting on Phase 3 design for first-line colorectal cancer (TARGET-D 303); outcome likely disclosed in January 2027",
+   "assetId": "vs-7375-colorectal",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "FDA agrees a randomized first-line design with anti-EGFR combination and a PFS endpoint.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-01-01",
+   "dateLabel": "1 Jan 2027",
+   "certainty": "fixed",
+   "event": "Michael Bailey becomes President and CEO; Dan Paterson retires from the role",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 100,
+   "winLooksLike": "Orderly handover with no change to the VS-7375 timelines or the runway guide.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926130192/tm2630284d1_8k.htm"
+  },
+  {
+   "date": "2027-02-07",
+   "windowEnd": "2027-02-07",
+   "dateLabel": "7 Feb 2027",
+   "certainty": "fixed",
+   "event": "FDA decision (PDUFA date) on the NDA for the Avmapki Fakzynja Co-Pack blister-pack presentation (priority review; NDA accepted Oct 14 2026)",
+   "assetId": "avmapki-fakzynja-lgsoc",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Approval on or before Feb 7 2027; this is a presentation change (no refrigeration), not a new indication.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926123386/tm2628982d2_ex99-1.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-04-15",
+   "dateLabel": "Early 2027",
+   "certainty": "guided",
+   "event": "Initial TARGET-D 101 data for VS-7375 600 mg plus cetuximab in pancreatic cancer, for a medical meeting (Oct 14 release said by year-end 2026; Nov 5 release says early 2027)",
+   "assetId": "vs-7375-pancreatic",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Confirmed ORR of 40% or more with the chemo-free cetuximab combination and no new overlapping toxicity.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Mature TARGET-D 101 colorectal data: VS-7375 900 mg plus anti-EGFR in third-line-plus mCRC (October data: 33% ORR, n=6)",
+   "assetId": "vs-7375-colorectal",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "ORR of 30% or more in at least 15 patients on 900 mg with responses lasting beyond 6 months.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2027-03-05",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early March 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results: Avmapki net product revenue after the Q3 dip, and cash after the offering (date inferred from the Mar 4 2026 10-K filing date)",
+   "assetId": "avmapki-fakzynja-lgsoc",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Q4 net product revenue of $26M or more (growth versus $24.0M in Q3) with a rising new-patient-start count.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "First patient enrolled in the first-line NSCLC Phase 3 (TARGET-D 302)",
+   "assetId": "vs-7375-nsclc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Trial opens by June 2027 after an agreed FDA design, which keeps the funded plan on track.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "First patient enrolled in the first-line colorectal Phase 3 (TARGET-D 303)",
+   "assetId": "vs-7375-colorectal",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Trial opens by June 2027 after an agreed FDA design.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-05-31",
+   "dateLabel": "Early Q2 2027",
+   "certainty": "guided",
+   "event": "Initial first-line pancreatic data for VS-7375 plus gemcitabine/nab-paclitaxel (Oct 14 release said Q1 2027; Nov 5 release says early Q2 2027)",
+   "assetId": "vs-7375-pancreatic",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Confirmed ORR near the 60.7% that daraxonrasib plus gemcitabine/nab-paclitaxel reached (n=61, median PFS 12.8 months) with tolerable myelosuppression.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2027-05-07",
+   "windowEnd": "2027-05-15",
+   "dateLabel": "Early May 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2027 results and Avmapki sales print; May 15 2027 is the last date to draw the optional $25M Oberland Revenue Notes tranche (needs $40M prior-quarter net sales)",
+   "assetId": "avmapki-fakzynja-lgsoc",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Net product revenue of $27M or more and new-patient starts recovering.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926123305/R17.htm"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "certainty": "guided",
+   "event": "Initial TARGET-D 201 Phase 2 data in pancreatic cancer (n=185 planned; randomized, with monotherapy and cetuximab arms in second line and first line; ORR by blinded review is the primary endpoint; registration-directed)",
+   "assetId": "vs-7375-pancreatic",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Confirmed ORR of 35% or more in at least 50 second-line patients at 900 mg, six-month PFS near 65%, AE discontinuation under 5%.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2027-07-15",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "RAMP 301 topline: Phase 3 of avutometinib plus defactinib versus investigator's-choice chemotherapy or hormonal therapy in recurrent LGSOC (primary endpoint PFS by blinded review; ClinicalTrials.gov still shows primary completion Oct 15 2028, so the readout is likely event-driven)",
+   "assetId": "avmapki-fakzynja-lgsoc",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Statistically significant PFS benefit with a hazard ratio near 0.5, which supports full approval and a wider label.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2027-08-06",
+   "windowEnd": "2027-08-14",
+   "dateLabel": "Early Aug 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q2 2027 results and Avmapki sales print (date inferred from the Aug 6 2026 release)",
+   "assetId": "avmapki-fakzynja-lgsoc",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Net product revenue of $28M or more, showing growth resumed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926092216/tm2622452d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "Initial TARGET-D 202 Phase 2 data in second-line KRAS G12D NSCLC (n=105 planned; enrolment completes Q2 2027)",
+   "assetId": "vs-7375-nsclc",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Confirmed ORR of 35% or more in at least 40 patients after platinum and anti-PD(L)1, supporting an accelerated-approval filing.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "Initial TARGET-D 203 Phase 2 data in second-line colorectal cancer (n=150 planned)",
+   "assetId": "vs-7375-colorectal",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Confirmed ORR of 30% or more with anti-EGFR combination in second-line colorectal cancer.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2027-11-05",
+   "windowEnd": "2027-11-12",
+   "dateLabel": "Early Nov 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q3 2027 results and Avmapki sales print (date inferred from the Nov 5 2026 release)",
+   "assetId": "avmapki-fakzynja-lgsoc",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Net product revenue of $30M or more.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-01-31",
+   "dateLabel": "Q4 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Possible supplemental NDA for full approval and label expansion of Avmapki Fakzynja after a positive RAMP 301 (my inference; the company has not guided a filing date)",
+   "assetId": "avmapki-fakzynja-lgsoc",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Filing accepted with priority review and a label that is not limited to KRAS-mutated disease.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2028-03-05",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Early March 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results: Avmapki annual sales and cash against the 1H 2028 runway guide",
+   "assetId": "avmapki-fakzynja-lgsoc",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Cash runway extended beyond 1H 2028 by financing or revenue growth, with no going-concern language.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "1H 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Possible NDA submission for second-line KRAS G12D NSCLC on TARGET-D 202 data (my inference; not guided). Management says cash funds operations only into 1H 2028, so a financing is likely before this date",
+   "assetId": "vs-7375-nsclc",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "NDA accepted with priority review, supported by Fast Track designation (June 2026) for post-chemo-immunotherapy NSCLC.",
+   "sourceUrl": "https://www.stocktitan.net/news/VSTM/vs-7375-demonstrates-robust-anti-tumor-activity-across-advanced-kras-ddyz2obb9ht1.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "avmapki-fakzynja-lgsoc",
+   "drug": "avutometinib + defactinib",
+   "brand": "Avmapki Fakzynja Co-Pack",
+   "codes": "VS-6766 (avutometinib); defactinib (VS-6063)",
+   "indication": "KRAS-mutated recurrent low-grade serous ovarian cancer (LGSOC) after prior systemic therapy",
+   "modality": "small molecule",
+   "target": "RAF/MEK (avutometinib) and FAK (defactinib)",
+   "mechanism": "Avutometinib blocks RAF and MEK together and defactinib blocks focal adhesion kinase, which limits the feedback escape that weakens MEK inhibitors alone.",
+   "stage": "Approved",
+   "stageDetail": "FDA accelerated approval May 8 2025 for KRAS-mutated recurrent LGSOC; blister-pack NDA under priority review with a PDUFA date of Feb 7 2027; confirmatory RAMP 301 topline guided mid-2027.",
+   "designations": "Accelerated approval (tumor response and duration of response); priority review for the blister-pack NDA. Breakthrough Therapy and Orphan Drug designations: unverified.",
+   "rights": "Wholly owned by Verastem worldwide. Pays licensor royalties: Pfizer (defactinib; 'high single- to mid-double-digit' percent of net sales per the 10-Q, plus up to $2.0M development and up to $110.0M regulatory and sales milestones still owed), Chugai and a third party (avutometinib and patent-family licenses; rates undisclosed). Oberland takes 1% of the first $100M of annual net sales (Initial Notes) plus a 4.5% revenue payment on the $50M Revenue Notes.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned oncology 60% operating margin per guide, less licensor royalties (Pfizer, Chugai and a third party; rates partly undisclosed, I assume about 10% of sales in total) = about 50% of end-market sales. Oberland's revenue payments are treated as debt service, not margin. Remaining Pfizer milestones (up to $112M) are not modelled.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "Run-rate $96M (Q3 2026 net product revenue $24.0M times four; Q2 was $25.1M and Q1 $18.7M per the Aug 2026 results deck), growing to about $250M with a possible all-comers label after RAMP 301 and some ex-US sales. Company sizes US LGSOC prevalence at 6,000 to 8,000 with about 33% KRAS-mutant. Analyst total-revenue consensus (stockanalysis, Nov 2026) is $107.7M for 2026 (includes the $15.0M COPIKTRA milestone) and $144.6M for 2027; the 2028 figure ($203.6M in the draft) is behind a paywall and unverified. The first-pass seed used $350M; cut because sales have stalled since Q2.",
+   "currentAnnualSalesUSDm": 96,
+   "launchYear": 2025.4,
+   "yearsToPeak": 4,
+   "loeYear": 2038,
+   "loeBasis": "Orange Book-listed patents per the Nov 2026 corporate deck and 10-K: avutometinib compound expires Feb 2027 and defactinib compound Apr 2028 (extended to Aug 2034); avutometinib dosing patent Oct 2038 and avutometinib-plus-defactinib combination dosing patent Sep 2040; polymorph Dec 2042. I use 2038 as a middle estimate because the 2034 compound dates and any Paragraph IV challenge could bring generics earlier. New-chemical-entity exclusivity alone ends about May 2030.",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, so approval is 100. The live risk is the RAMP 301 confirmatory trial (next catalyst 65%): the Phase 2 KRAS-mutant median PFS of 19.6 months and 44% ORR are strong, but a randomized miss could put the accelerated approval at risk. The RAMP 301 title does not restrict enrolment to KRAS-mutant disease (eligibility criteria not read), and KRAS wild-type patients had a median PFS of 12.7 months in RAMP 201. Remaining spend ($30M) is my estimate of RAMP 301 and label-expansion cost still ahead.",
+   "keyTrial": "RAMP 201 (ENGOT-OV60/GOG-3052; NCT04625270), Phase 2, single-arm, n=115 treated (58 KRAS-mutant, 57 wild-type in the two-year paper; 57 KRAS-mutant patients in the label). Confirmatory RAMP 301 (NCT06072781), Phase 3, n=270 planned, versus investigator's choice of pegylated liposomal doxorubicin, paclitaxel, letrozole or anastrozole; primary endpoint PFS by blinded review.",
+   "efficacy": "Label (n=57, KRAS-mutated): confirmed ORR 44% (95% CI 31 to 58%), complete response 3.5%, duration of response 3.3 to 31.1 months. Two-year follow-up (Gynecol Oncol, Oct 2026): median PFS 19.6 months KRAS-mutant (95% CI 11.1 to 36.6) and 12.7 months wild-type; median duration of response 31.1 months KRAS-mutant and 12.0 months wild-type.",
+   "safety": "Label (n=57): serious adverse reactions 32%, fatal adverse reactions 3.6% (intestinal obstruction and perforation, 1.8% each), permanent discontinuation 14%, dose interruption 84%, dose reduction 44%. Common events: nausea 74%, rash 72%, fatigue 72%, diarrhea 68%, vitreoretinal disorders 37%, visual impairment 35%, CPK increase 82%. Warnings: ocular toxicities, serious skin toxicities, hepatotoxicity, rhabdomyolysis, embryo-fetal toxicity. No boxed warning.",
+   "evidenceGaps": "No randomized data yet; the label is limited to KRAS-mutated disease on single-arm response data. Heavy dose-interruption and reduction rates may limit persistence, which management itself calls episodic.",
+   "nextCatalyst": "Blister-pack FDA decision Feb 7 2027; RAMP 301 topline, mid-2027 (guided).",
+   "competition": "No other targeted product is approved for recurrent LGSOC; patients otherwise get chemotherapy or hormonal therapy, which form the RAMP 301 comparator. MEK inhibitors such as trametinib are used off-label (not verified this session). The market is small, so the product competes mainly with inertia in a rare tumor and with its own tolerability profile.",
+   "categoryName": "KRAS-mutated recurrent low-grade serous ovarian cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Pegylated liposomal doxorubicin (generic), weekly paclitaxel (generic), letrozole (generic), anastrozole (generic), trametinib (Novartis, off-label MEK inhibitor)",
+   "risks": [
+    "Sales slipped from $25.1M in Q2 to $24.0M in Q3 2026 and treatment persistence is episodic",
+    "RAMP 301 miss or delayed readout (ClinicalTrials.gov primary completion Oct 2028 versus guided mid-2027)",
+    "Accelerated-approval status and a 14% discontinuation rate",
+    "Undisclosed licensor royalties could be higher than assumed"
+   ],
+   "sources": [
+    {
+     "name": "Verastem Q3 2026 results press release",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+    },
+    {
+     "name": "Verastem corporate presentation, Nov 2026 (8-K Ex. 99.1: PDUFA date, patents, market size)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926123386/tm2628982d2_ex99-1.htm"
+    },
+    {
+     "name": "Verastem Q2 2026 results deck (8-K Ex. 99.1: quarterly Avmapki sales, Oberland terms)",
+     "date": "2026.08.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926092216/tm2622452d1_ex99-1.htm"
+    },
+    {
+     "name": "Avmapki Fakzynja Co-Pack FDA label (DailyMed)",
+     "date": "2025.05.23",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65889527-1406-45df-8a85-e2690dcf427d"
+    },
+    {
+     "name": "Gynecologic Oncology two-year RAMP 201 follow-up (PubMed 42748602)",
+     "date": "2026.09.16",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42748602"
+    },
+    {
+     "name": "ClinicalTrials.gov RAMP 301 (NCT06072781)",
+     "date": "2026.11.02",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06072781"
+    },
+    {
+     "name": "Verastem 10-Q Q3 2026 (license note R25)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926123305/R25.htm"
+    },
+    {
+     "name": "Verastem 10-K FY2025 (patent expiry dates)",
+     "date": "2026.03.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926023444/vstm-20251231x10k.htm"
+    }
+   ]
+  },
+  {
+   "id": "vs-7375-pancreatic",
+   "drug": "VS-7375",
+   "brand": "",
+   "codes": "GFH375 (GenFleet code; unverified); TARGET-D 101/201/301",
+   "indication": "KRAS G12D-mutated metastatic pancreatic ductal adenocarcinoma (first-line and second-line)",
+   "modality": "small molecule",
+   "target": "KRAS G12D",
+   "mechanism": "Oral inhibitor that binds KRAS G12D in both its ON (GTP-bound) and OFF (GDP-bound) states, blocking RAS signalling.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2 TARGET-D 101 data reported Oct 14 2026 (cutoff Oct 7); randomized Phase 2 TARGET-D 201 (n=185; first patient Jun 16 2026) completes enrolment by end of 2026 with initial data in Q2 2027; FDA-aligned Phase 3 TARGET-D 301 (first-line, n=354) is due to open by Dec 2026 (ClinicalTrials.gov: not yet recruiting, estimated start Dec 2 2026).",
+   "designations": "FDA Fast Track (July 2025) for first-line and previously treated KRAS G12D PDAC.",
+   "rights": "Verastem holds exclusive development and commercial rights outside China under the GenFleet license (Aug 2023; amended Jul 2026); the exact Greater China definition is unverified. Owes GenFleet up to $398.5M in remaining milestones across VS-7375 and the second program ($98.5M development/commercial, $300.0M sales) and mid- to high-single-digit royalties on net sales.",
+   "econType": "mixed",
+   "netMarginPct": 50,
+   "econNote": "US (about 70% of sales) at 60% oncology margin less about 7% GenFleet royalty = 53%; ex-US (about 30%) at about 40% after partner or build-out costs and royalty. Blended 0.7 x 53 + 0.3 x 40 = 49, rounded to 50, which also absorbs amortised GenFleet milestones.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Company corporate deck (Nov 2026) sizes the US treated G12D PDAC population at about 29,000 a year. I assume a 12% US share at about $200,000 net revenue per treated patient (about $700M) plus about $300M ex-US, for about $1.0B. The first-pass seed used $2,500M and the draft $1,200M; the draft's own inputs (25,000 patients x 20% x $240,000) only reach $1.2B if every patient pays the US price. Cut because daraxonrasib (approved Aug 26 2026, $197.6M Q3 sales) and Incyte's G12D inhibitor reach the market first.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.2,
+   "yearsToPeak": 6,
+   "loeYear": 2042.6,
+   "loeBasis": "10-K: VS-7375 composition-of-matter applications (pending, not granted) would expire Aug 2042 and Sep 2043; patent term extension could add time (up to 5 years, capped at 14 years after approval). New-chemical-entity exclusivity from a 2030 approval ends about 2035 and does not bind.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate 15% (Phase 2 to approval, all indications; oncology alone is lower). Doubled to 30% for a biomarker-selected target with class precedent (daraxonrasib approved with an overall-survival benefit in PDAC) and a 41 to 50% ORR in second-line PDAC. Held back by n=22, 6.4 months median follow-up and the need to win a randomized, open-label Phase 3 against a rapidly improving standard of care. Next catalyst (65%) is the TARGET-D 201 Phase 2 readout.",
+   "keyTrial": "TARGET-D 101 (NCT07020221), Phase 1/2, open-label, n=616 planned across tumor types; pancreatic 900 mg monotherapy cohort n=22 mITT. TARGET-D 201 (NCT07644559): Phase 2, randomized, n=185, three arms (VS-7375 alone, plus cetuximab second-line, plus cetuximab first-line), primary endpoint ORR by blinded review. Pivotal TARGET-D 301 (NCT07963059): Phase 3, open-label, n=354, VS-7375 plus cetuximab or plus gemcitabine/nab-paclitaxel versus investigator's choice of gemcitabine/nab-paclitaxel or mFOLFIRINOX; PFS and ORR dual primary endpoints.",
+   "efficacy": "900 mg QD (n=22, 2L+): confirmed ORR 41% (9/22, 2 complete responses), 50% (4/8) in 2L, 36% (5/14) in 3L/4L; DCR 86%; 6-month PFS 67%, 6-month OS 80%; 16 of 22 still on treatment. CA19-9 fell more than 50% in 15 of 17; 7 of 12 evaluable had complete KRAS G12D ctDNA clearance. 600 mg (n=27): 8 responses (4 confirmed).",
+   "safety": "900 mg QD (n=48): AE discontinuation 2%, grade 3 treatment-related AEs 10%, mostly low-grade nausea, vomiting and diarrhea; relative dose intensity 97%; no mucositis, two rash cases of grade 2 or lower, no clinically meaningful cytopenias or liver abnormalities. 1200 mg is still being evaluated. No clinical hold or boxed warning found.",
+   "evidenceGaps": "Single-arm, small, short follow-up; no OS or median PFS. No data for the chemo-free cetuximab combination (due early 2027) or the first-line gemcitabine/nab-paclitaxel combination (early Q2 2027). Cross-trial comparison with daraxonrasib (60.7% ORR, median PFS 12.8 months first-line, n=61, 18.3 months follow-up) cannot be made.",
+   "nextCatalyst": "Initial TARGET-D 201 Phase 2 data, Q2 2027; TARGET-D 301 Phase 3 opens by Dec 31 2026.",
+   "competition": "Daraxonrasib (Rasonque, Revolution Medicines) has been FDA-approved since Aug 26 2026 for metastatic PDAC after at least one prior therapy (overall survival 13.2 versus 6.7 months in RASolute 302 per the Oct 2026 CHMP release), was approved in the EU on Nov 16 2026, and holds Breakthrough designation with gemcitabine/nab-paclitaxel in first line (RASolute 303 US enrolment complete). Revolution's zoldonrasib (G12D) is in first-line Phase 3 trials (RASolute 305 and 309), and Incyte's INCB161734 (G12D) is in the 588-patient first-line Phase 3 DAWN-303 (started Apr 9 2026, primary completion Sep 15 2028). VS-7375's pitch is tolerability (daraxonrasib label dermatologic toxicity 86%, versus no stomatitis and 2 low-grade rash cases) and a chemo-free cetuximab arm.",
+   "categoryName": "KRAS G12D-mutant pancreatic cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Daraxonrasib/Rasonque (Revolution Medicines, approved 2L), zoldonrasib (Revolution Medicines, Phase 3 1L), INCB161734 (Incyte, Phase 3 1L), gemcitabine plus nab-paclitaxel (generic standard), mFOLFIRINOX (generic standard)",
+   "risks": [
+    "Third or fourth to market behind an approved, survival-proven daraxonrasib",
+    "Durability and Phase 3 results are years away (TARGET-D 301 primary completion Mar 2029)",
+    "FDA could require overall survival rather than PFS and ORR, or randomized data for any second-line filing",
+    "Phase 3 and Phase 2 spending needs more capital before data"
+   ],
+   "sources": [
+    {
+     "name": "VS-7375 TARGET-D 101 data press release",
+     "date": "2026.10.14",
+     "url": "https://www.stocktitan.net/news/VSTM/vs-7375-demonstrates-robust-anti-tumor-activity-across-advanced-kras-ddyz2obb9ht1.html"
+    },
+    {
+     "name": "ClinicalTrials.gov TARGET-D 301 (NCT07963059)",
+     "date": "2026.11.27",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07963059"
+    },
+    {
+     "name": "ClinicalTrials.gov TARGET-D 201 (NCT07644559)",
+     "date": "2026.11.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07644559"
+    },
+    {
+     "name": "Verastem corporate presentation, Nov 2026 (market size, timelines)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926123386/tm2628982d2_ex99-1.htm"
+    },
+    {
+     "name": "Revolution Medicines Q3 2026 results (daraxonrasib approval and sales, RASolute 303, zoldonrasib)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-reports-third-quarter-2026-financial-results-i7oe494slqyu.html"
+    },
+    {
+     "name": "Revolution Medicines first-line PDAC data and EU status (ENA 2026)",
+     "date": "2026.11.19",
+     "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-presents-updated-phase-1-2-data-for-rasonque-e3r3gax7hr6x.html"
+    },
+    {
+     "name": "Revolution Medicines headline list (CHMP opinion with RASolute 302 overall survival)",
+     "date": "2026.10.15",
+     "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-rasonque-tm-daraxonrasib-receives-positive-chmp-0su9hd07aflb.html"
+    },
+    {
+     "name": "Incyte ESMO 2026 GI portfolio release (DAWN-303)",
+     "date": "2026.10.26",
+     "url": "https://www.stocktitan.net/news/INCY/incyte-highlights-new-data-advancing-its-gastrointestinal-cancer-llxl05dkypzt.html"
+    },
+    {
+     "name": "ClinicalTrials.gov DAWN-303 (NCT07522073)",
+     "date": "2026.11.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07522073"
+    },
+    {
+     "name": "Verastem 10-Q license note (GenFleet terms)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926123305/R25.htm"
+    },
+    {
+     "name": "Verastem 10-K FY2025 (patent expiry dates)",
+     "date": "2026.03.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926023444/vstm-20251231x10k.htm"
+    }
+   ]
+  },
+  {
+   "id": "vs-7375-nsclc",
+   "drug": "VS-7375",
+   "brand": "",
+   "codes": "TARGET-D 101/202/302",
+   "indication": "KRAS G12D-mutated non-small cell lung cancer (second-line after chemo-immunotherapy, then first-line combination)",
+   "modality": "small molecule",
+   "target": "KRAS G12D",
+   "mechanism": "Oral ON/OFF KRAS G12D inhibitor that blocks RAS signalling in both nucleotide states.",
+   "stage": "Phase 2",
+   "stageDetail": "Registration-directed single-arm Phase 2 TARGET-D 202 (NCT07659782, n=105) dosed first patient Jul 22 2026, enrolment completes Q2 2027, data 2H 2027; first-line Phase 3 TARGET-D 302 design pending an FDA meeting before year-end 2026, first patient 1H 2027.",
+   "designations": "FDA Fast Track (June 2026) for KRAS G12D NSCLC after platinum chemotherapy and anti-PD(L)1 therapy.",
+   "rights": "Same as the pancreatic line: Verastem has exclusive rights outside China (exact definition unverified); GenFleet receives milestones (up to $398.5M in total across programs) and mid- to high-single-digit royalties.",
+   "econType": "mixed",
+   "netMarginPct": 50,
+   "econNote": "US about 70% at 60% less about 7% royalty = 53%; ex-US about 30% at about 40%. Blend 49, rounded to 50.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Company deck (Nov 2026): G12D is about 5% of NSCLC and the US treated population is about 10,000 a year. I assume a 15% US share at about $200,000 per treated patient (about $300M) plus about $200M ex-US and first-line expansion, for about $500M. Draft used $700M, which its own inputs (17,000 patients x 15 to 20% x $200,000, all at US price) do not reach once ex-US pricing is applied. No published consensus for this line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.6,
+   "yearsToPeak": 6,
+   "loeYear": 2042.6,
+   "loeBasis": "10-K: VS-7375 composition-of-matter applications (pending) would expire Aug 2042 and Sep 2043; patent term extension may add time. Not granted yet.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate 15%. Raised to 25% for a validated oncogene class and a 43% confirmed ORR (10/23) with 72% six-month PFS and Fast Track. Held back by n=23, 4.4 months median follow-up, no FDA agreement disclosed that single-arm data can support accelerated approval, no agreed first-line Phase 3 design, and Revolution Medicines' competing programs. Stage kept at Phase 2 because TARGET-D 202 is single-arm and FDA acceptance of it as pivotal is not disclosed. Next catalyst (60%) is the TARGET-D 202 readout.",
+   "keyTrial": "TARGET-D 202 (NCT07659782): Phase 2, open-label, n=105 planned, 2L G12D NSCLC, registration-directed, primary completion Jun 2027 (estimated). Supporting cohort: TARGET-D 101 NSCLC 600 mg monotherapy n=23.",
+   "efficacy": "600 mg QD 2L+ (n=23, median follow-up 4.4 months): confirmed ORR 43% (10/23), 6-month PFS 72%, 17 of 23 on treatment; ctDNA cleared in 5 of 5 evaluable. First-line triplet with carboplatin/pemetrexed/pembrolizumab (n=8): ORR 75% (6/8). Updated data due Dec 5 2026.",
+   "safety": "Pooled 900 mg monotherapy safety shows 2% AE discontinuation and 10% grade 3 treatment-related AEs; the NSCLC triplet cohort (n=9) showed GI rates comparable to monotherapy. NSCLC monotherapy is dosed at 600 mg; 900 mg is being tested in TARGET-D 202. No clinical hold found.",
+   "evidenceGaps": "Very small cohorts, no randomized data, no median PFS or OS. The 900 mg dose in lung is untested at scale. No agreed first-line Phase 3 design yet.",
+   "nextCatalyst": "Late-breaking oral at IASLC/ASCO lung conference, Dec 5 2026; TARGET-D 202 initial data 2H 2027.",
+   "competition": "Revolution Medicines' zoldonrasib (G12D) began a first-line NSCLC Phase 3 with pembrolizumab and chemotherapy (RASolve 308) in Oct 2026, ahead of VS-7375. Daraxonrasib is investigational in NSCLC but NCCN-listed; its Phase 3 RASolve 301 in previously treated RAS-mutant NSCLC reads out in 2027 and would compete directly in second line. G12C drugs (Lilly's olomorasib, Genentech's divarasib, Merck's calderasib) target a different mutation (not verified this session).",
+   "categoryName": "KRAS G12D-mutant non-small cell lung cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Zoldonrasib (Revolution Medicines, Phase 3 1L), daraxonrasib (Revolution Medicines, Phase 3 previously treated NSCLC), pembrolizumab plus platinum chemotherapy (Merck, standard 1L), docetaxel (generic, standard 2L)",
+   "risks": [
+    "Small first-line signals (n=8) may not hold in randomized trials",
+    "Zoldonrasib is further ahead in first-line G12D NSCLC and daraxonrasib reads out in second-line NSCLC in 2027",
+    "No FDA-agreed Phase 3 design yet, and no disclosed FDA agreement that TARGET-D 202 can support accelerated approval",
+    "G12D is only about 5% of NSCLC, capping the market"
+   ],
+   "sources": [
+    {
+     "name": "VS-7375 TARGET-D 101 data press release",
+     "date": "2026.10.14",
+     "url": "https://www.stocktitan.net/news/VSTM/vs-7375-demonstrates-robust-anti-tumor-activity-across-advanced-kras-ddyz2obb9ht1.html"
+    },
+    {
+     "name": "VS-7375 IASLC/ASCO late-breaking oral announcement",
+     "date": "2026.11.18",
+     "url": "https://www.stocktitan.net/news/VSTM/verastem-oncology-announces-late-breaking-oral-presentation-of-vs-jm46w3nq6clx.html"
+    },
+    {
+     "name": "ClinicalTrials.gov VS-7375 studies list (NCT07659782)",
+     "date": "2026.11.27",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VS-7375&pageSize=20"
+    },
+    {
+     "name": "Verastem corporate presentation, Nov 2026 (market size, timelines)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926123386/tm2628982d2_ex99-1.htm"
+    },
+    {
+     "name": "Revolution Medicines Q3 2026 results (RASolve 301, 307, 308)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-reports-third-quarter-2026-financial-results-i7oe494slqyu.html"
+    },
+    {
+     "name": "Revolution Medicines zoldonrasib Phase 3 RASolve 308 start",
+     "date": "2026.10.20",
+     "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-begins-treating-patients-in-phase-3-ra-solve-zxoirqqoi4nu.html"
+    }
+   ]
+  },
+  {
+   "id": "vs-7375-colorectal",
+   "drug": "VS-7375",
+   "brand": "",
+   "codes": "TARGET-D 101/203/303",
+   "indication": "KRAS G12D-mutated metastatic colorectal cancer (with anti-EGFR therapy)",
+   "modality": "small molecule",
+   "target": "KRAS G12D",
+   "mechanism": "Oral ON/OFF KRAS G12D inhibitor combined with anti-EGFR antibody to block feedback reactivation of the pathway in colorectal tumors.",
+   "stage": "Phase 2",
+   "stageDetail": "Registration-directed Phase 2 TARGET-D 203 (NCT07659795, n=150) dosed first patient Jul 28 2026, enrolment completes by end of 2026, initial data 2H 2027; first-line Phase 3 TARGET-D 303 design pending an FDA meeting before year-end 2026, first patient 1H 2027.",
+   "designations": "None found for colorectal.",
+   "rights": "Same as other VS-7375 lines: ex-China rights from GenFleet (exact definition unverified) with milestones and mid- to high-single-digit royalties.",
+   "econType": "mixed",
+   "netMarginPct": 50,
+   "econNote": "US about 70% at 60% less about 7% royalty = 53%; ex-US about 30% at about 40%. Blend 49, rounded to 50.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "Company deck (Nov 2026): G12D is about 15% of colorectal cancer and the US treated population is about 22,000 a year. I assume an 8% US share at about $150,000 per treated patient (about $260M) plus about $90M ex-US, for about $350M. Draft used $400M; cut because anti-EGFR therapy contributes activity and the evidence is the thinnest of the three lines. No published consensus.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2042.6,
+   "loeBasis": "10-K: VS-7375 composition-of-matter applications (pending) would expire Aug 2042 and Sep 2043; patent term extension may add time. Not granted yet.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate 15%. Raised modestly for a biomarker-selected target but held at 20% because the evidence is the thinnest of the three lines: ORR 33% (2 of 6, 1 confirmed) on 900 mg plus anti-EGFR, 4 responses in 24 on 600 mg, and anti-EGFR already contributes activity in colorectal cancer. Next catalyst (55%) is the mature mCRC cohort in Q1 2027.",
+   "keyTrial": "TARGET-D 203 (NCT07659795): Phase 2, open-label, n=150 planned, 2L G12D colorectal with anti-EGFR, primary completion Jun 2027 (estimated). Supporting cohort: TARGET-D 101 colorectal 900 mg plus anti-EGFR n=6, 600 mg n=24.",
+   "efficacy": "900 mg plus anti-EGFR, 3L+ (n=6, median follow-up 6.1 months): ORR 33% (2/6; 1 confirmed, 1 unconfirmed), 5 of 6 on treatment. 600 mg plus anti-EGFR (n=24): 4 objective responses (3 confirmed), 14 of 24 on treatment.",
+   "safety": "No overlapping toxicity with anti-EGFR therapy reported; rash consistent with cetuximab's known profile. Colorectal-specific discontinuation rates not given. No clinical hold found.",
+   "evidenceGaps": "Only 6 evaluable patients at the go-forward 900 mg dose; no control arm to separate VS-7375 from cetuximab's own activity.",
+   "nextCatalyst": "Mature TARGET-D 101 colorectal data, Q1 2027; FDA meeting on first-line design before year-end 2026.",
+   "competition": "Incyte's INCB161734 has a collaboration with Genmab in colorectal cancer and a Phase 3 (DAWN-302, previously treated mCRC) expected to start in 1H 2027. Revolution Medicines runs RAS(ON) programs in colorectal cancer (not verified in detail). Standard care is chemotherapy with anti-EGFR or anti-VEGF antibodies.",
+   "categoryName": "KRAS G12D-mutant colorectal cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "INCB161734 (Incyte, with Genmab collaboration), daraxonrasib (Revolution Medicines), zoldonrasib (Revolution Medicines), cetuximab (Eli Lilly/Merck KGaA, anti-EGFR), panitumumab (Amgen, anti-EGFR)",
+   "risks": [
+    "Only 6 patients at the chosen dose",
+    "Anti-EGFR antibody may drive most of the response",
+    "Smallest and least-evidenced of the three lines",
+    "Fully dependent on additional capital"
+   ],
+   "sources": [
+    {
+     "name": "VS-7375 TARGET-D 101 data press release",
+     "date": "2026.10.14",
+     "url": "https://www.stocktitan.net/news/VSTM/vs-7375-demonstrates-robust-anti-tumor-activity-across-advanced-kras-ddyz2obb9ht1.html"
+    },
+    {
+     "name": "Verastem Q3 2026 results press release",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+    },
+    {
+     "name": "ClinicalTrials.gov VS-7375 studies list (NCT07659795)",
+     "date": "2026.11.27",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VS-7375&pageSize=20"
+    },
+    {
+     "name": "Verastem corporate presentation, Nov 2026 (market size, timelines)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926123386/tm2628982d2_ex99-1.htm"
+    },
+    {
+     "name": "Incyte ESMO 2026 GI portfolio release (DAWN-302, Genmab collaboration)",
+     "date": "2026.10.26",
+     "url": "https://www.stocktitan.net/news/INCY/incyte-highlights-new-data-advancing-its-gastrointestinal-cancer-llxl05dkypzt.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Verastem Form 10-Q for the quarter ended Sep 30 2026 (cover, balance sheet R2, debt R17, capital stock R22, options and RSUs R23, subsequent events R28)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926123305/vstm-20260930x10q.htm"
+  },
+  {
+   "name": "Verastem Q3 2026 financial results press release",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/VSTM/verastem-oncology-reports-third-quarter-2026-financial-results-and-n4cdt828gtpz.html"
+  },
+  {
+   "name": "Verastem corporate presentation, Nov 2026 (8-K Ex. 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926123386/tm2628982d2_ex99-1.htm"
+  },
+  {
+   "name": "Verastem Q2 2026 results deck (8-K Ex. 99.1)",
+   "date": "2026.08.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926092216/tm2622452d1_ex99-1.htm"
+  },
+  {
+   "name": "Pricing of $250M common stock and pre-funded warrant offering",
+   "date": "2026.10.14",
+   "url": "https://www.stocktitan.net/news/VSTM/verastem-oncology-announces-pricing-of-250-million-offering-of-ryb8rygdp2zl.html"
+  },
+  {
+   "name": "Planned CEO transition press release",
+   "date": "2026.10.14",
+   "url": "https://www.stocktitan.net/news/VSTM/verastem-oncology-announces-planned-chief-executive-officer-r7ha6kqaofqb.html"
+  },
+  {
+   "name": "Form 8-K on CEO transition and Bailey consulting agreement",
+   "date": "2026.11.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926130192/tm2630284d1_8k.htm"
+  },
+  {
+   "name": "SEC submissions index (S-3ASR shelf filed 2026-11-05)",
+   "date": "2026.11.28",
+   "url": "https://data.sec.gov/submissions/CIK0001526119.json"
+  },
+  {
+   "name": "stockanalysis.com VSTM statistics (shares, TTM revenue, short interest)",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/vstm/statistics/"
+  },
+  {
+   "name": "stockanalysis.com VSTM forecast (analyst targets and estimates)",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/vstm/forecast/"
+  },
+  {
+   "name": "finviz VSTM quote page (analyst count, headline list)",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=VSTM"
+  },
+  {
+   "name": "Yahoo Finance: VSTM best day since Nov 2025 (analyst target changes)",
+   "date": "2026.10.15",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/vstm-stock-clocks-best-day-210012414.html"
+  }
+ ],
+ "researchNotes": "MODEL READ-OUT. The harness read-out on the draft inputs was $9.18 per diluted share (130.7M shares) against $7.73. I corrected the diluted count to 139.5M (the draft omitted 9.4M pre-funded warrants), cash to $407.5M, Avmapki loeYear to 2038, and cut peak sales on the three VS-7375 lines (pancreatic 1,200 to 1,000; lung 700 to 500; colorectal 400 to 350). Scaling the harness rNPVs (not rerun): Avmapki about $560M, pancreatic about $210M, lung about $46M, colorectal about -$17M, sum about $800M; plus cash $407.5M, less debt $125M, plus other assets $10M = about $1,090M, or about $7.8 per diluted share versus $7.73. The colleague's own model gave $9.64; I do not rely on it. Not modelled: unallocated corporate costs, the second GenFleet program, remaining Pfizer milestones (up to $112M), debt repayment multiples above face, and the roughly $300M of new equity the plan will need before 2028 (about 22% to 27% dilution at $8 to $10). The $17.22 mean analyst target implies about $2.4B of equity; I cannot reproduce it and suspect analysts assume higher VS-7375 peak sales and approval odds. I did not move inputs toward the target or the price.\n\nCONFLICTS. (a) Timing: the Oct 14 release put TARGET-D 101 cetuximab (PDAC) and mature colorectal data by year-end 2026 and first-line gemcitabine/nab-paclitaxel data in Q1 2027; the Nov 5 release says early 2027, Q1 2027 and early Q2 2027. I use Nov 5 (later). The Nov 2026 deck's slide 7 text extraction is jumbled and seems to place several readouts in 2H 2027; I follow the Nov 5 press release. (b) RAMP 301: management guides topline mid-2027; ClinicalTrials.gov lists primary completion Oct 15 2028 (estimated), so the readout is probably event-driven; this is my inference. (c) Analysts: stockanalysis shows 10 analysts (9 Strong Buy, 1 Buy); finviz shows 12 (11 Buy, 1 Hold). I cite both. (d) The draft's claim that Q3 net product revenue 'fell from about $25.1M, derived' is now confirmed: the Aug 2026 deck reports Q2 $25.1M (Q1 $18.7M, Q4 2025 $17.5M); the Nov deck says demand 'held steady after significant Q2 growth'.\n\nUNVERIFIED. Analyst 2028 to 2032 revenue consensus (paywalled); GFH375 as the GenFleet code; the Greater China territory definition (the 10-Q uses 'Territory' and 'Retained Territory'); Breakthrough and Orphan designations for Avmapki; Pfizer, Chugai and third-party royalty rates beyond the disclosed ranges; options net dilution (0.2M estimate); pre-funded warrant count after Sep 30 (a few older warrants may have been exercised: the cover count rose 0.3M more than the offering explains); trametinib off-label use; competitor G12C programs; the S-3ASR contents (only the filing date and accession number were seen); a first-pass claim of a $10.79 share price high and consensus figures for Q3 ($26.1M revenue, $0.44 loss per share), which I could not find in any fetched source and removed. Operating cash burn after Sep 30 is not in the cash figure.\n\nCHANGES VERSUS THE DRAFT. Net offering proceeds are disclosed ($234.7M, 10-Q note 21), not an estimate; the 10-Q says the ATM sales of 3.84M shares ($28.8M net) were in the nine months, not only Q3, and the August 2025 ATM prospectus was terminated on Oct 14 2026. Debt confirmed at $125M face; added no-covenant and maturity terms.\n\nPROGRAMS LEFT OUT. Avmapki and defactinib investigator studies in other tumors, the Japan LGSOC data and the Europe and Japan filing plans (no dates given); the second GenFleet program (Phase 1a decision pending; a third program was discontinued for technical futility); COPIKTRA royalties beyond the $10M estimate. Company investor site (investors.verastem.com) does not resolve and verastem.com/investors returned 404; the Nov 2026 deck was read through the SEC 8-K exhibit.",
+ "valueCase": {
+  "whyCheap": "The shares trade at $7.73, below the $8.00 price of the $250M offering sold on Oct 14 2026, after a 20% one-day gain on VS-7375 data on Oct 15. The market is weighing a sequential dip in Avmapki sales ($25.1M in Q2 to $24.0M in Q3, with management guiding to a more gradual ramp), daraxonrasib's approval and $197.6M of Q3 sales in pancreatic cancer, and a heavy spending plan: Q3 operating expenses were $99.2M and the company disclosed going-concern doubt at June 30 that the October raise removed. Short interest is about 16% of shares outstanding.",
+  "marketFears": [
+   "VS-7375 arrives third or fourth in G12D pancreatic cancer behind an approved, survival-proven daraxonrasib and a Phase 3 Incyte compound",
+   "Avmapki sales have stalled near $24M to $25M a quarter and treatment persistence is episodic",
+   "Cash of about $408M covers roughly five quarters at the Q3 loss rate, so another large raise is expected in 2027 to early 2028",
+   "Phase 3 data for VS-7375 are not due until 2029 and early cohorts are small and short"
+  ],
+  "closesGap": [
+   {
+    "event": "VS-7375 NSCLC update at IASLC/ASCO North America lung conference",
+    "date": "2026-12-05"
+   },
+   {
+    "event": "TARGET-D 301 first-line pancreatic Phase 3 opens",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "Avmapki blister-pack FDA decision (PDUFA date)",
+    "date": "2027-02-07"
+   },
+   {
+    "event": "Q4 2026 results: Avmapki sales print and first update under the new CEO",
+    "date": "2027-03-05"
+   },
+   {
+    "event": "Initial first-line pancreatic data for VS-7375 plus gemcitabine/nab-paclitaxel",
+    "date": "2027-04-30"
+   },
+   {
+    "event": "TARGET-D 201 pancreatic Phase 2 data",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "RAMP 301 topline in LGSOC",
+    "date": "2027-07-15"
+   },
+   {
+    "event": "TARGET-D 202 NSCLC and TARGET-D 203 colorectal Phase 2 data",
+    "date": "2027-10-01"
+   }
+  ],
+  "trapRisks": [
+   "A 2027 equity raise of $250M to $350M at $8 to $10 would add about 18% to 31% to the diluted share count before pivotal data",
+   "RAMP 301 failing would cut the largest rNPV line (about 70% of modelled pipeline value) and put the accelerated approval at risk",
+   "Cash is spent on three simultaneous Phase 3 trials and a second GenFleet program ahead of any proof of durability",
+   "Oberland notes carry 135% to 195% repayment multiples and a revenue payment, and are secured on substantially all assets, so debt claims exceed the $125M face value"
+  ],
+  "financing": "About 5.4 quarters of runway at the Q3 net loss of $74.7M ($407.5M cash), against management's guide of 'into 1H 2028' (about 7 quarters), which needs average burn of $58M to $68M a quarter; burn will rise as three Phase 3s start. Next financing likely on 2027 data (TARGET-D 201 or RAMP 301). A $300M raise at $8 to $10 would be 30M to 37.5M new shares, about 22% to 27% dilution on 139.5M diluted shares. The optional $25M Revenue Notes tranche needs $40M of prior-quarter net sales, which Avmapki has not reached. An automatic shelf (S-3ASR) was filed Nov 5 2026; the August 2025 ATM prospectus was terminated Oct 14 2026.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "After counting the 9.7M outstanding pre-funded warrants, diluted shares are 139.5M and my inputs give a model value of about $7.8 a share against the $7.73 price. The first-pass gap of 19% came from an undercounted share base and peak-sales numbers that did not follow from their own inputs, and a 2027 equity raise would dilute further."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "VS-7375",
+  "reason": "Most of the long-term value rests on VS-7375, an oral KRAS G12D inhibitor with only small single-arm Phase 2 data (n=22 in pancreatic, n=23 in lung, 6 in colorectal), with approval odds of 30%, 25% and 20% in the record, and it would arrive behind the approved daraxonrasib (Aug 2026, overall survival 13.2 vs 6.7 months) and Incyte's Phase 3 G12D compound. The approved Avmapki Fakzynja Co-Pack has exclusivity to 2038 but is a small LGSOC market (peak sales $250M), its quarterly sales slipped from $25.1M to $24.0M, and its accelerated approval still depends on the RAMP 301 confirmatory trial.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "Daraxonrasib is already approved in the US and EU for pancreatic cancer with an overall survival benefit, and Revolution Medicines' zoldonrasib is ahead of VS-7375 in lung cancer, so VS-7375 may never win meaningful share as a later G12D entrant.",
+   "Incyte's G12D inhibitor (588-patient first-line pancreatic Phase 3, primary completion Sep 2028) and its colorectal Phase 3 (expected start 1H 2027) could set the standard of care before VS-7375 has any controlled data.",
+   "A RAMP 301 miss or a slow Avmapki ramp could put the accelerated approval and funding at risk; cash of about $408M against $125M of debt covers roughly five quarters at current burn, which points to further dilution."
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 100,
+  "annualBasis": "The record gives only total operating expenses ($99.2M a quarter, about $397M a year) and no split of general and administrative expense from research, so I take the residual: $397M less the $48M a year the model's 50% Avmapki margin on $96M of sales already covers, less the $232M a year of VS-7375 development the model charges, less about $15M a year for the $30M of Avmapki development (RAMP 301) that the model also charges, which leaves about $102M, rounded to $100M. This is the G&A, the second GenFleet program and other unallocated research, with no recurring income to offset it (COPIKTRA payments are fully constrained, only a $10M one-off value). Cross-check: the Q3 net loss of $74.7M is about the $99.2M of opex less $24.0M of sales. Management's guided burn of $58M to $68M a quarter is below the Q3 loss, so cash overhead may be lower than this; I did not cut further because stock compensation is not in the record.",
+  "untilYear": 2032.2,
+  "untilBasis": "The lead drug VS-7375 in pancreatic cancer is modelled to launch in 2030.2, plus two years; Avmapki's profit of $48M a year (rising to at most $125M) does not cover overhead plus development, there is no partner payment, and management guides funding only into 1H 2028, so nothing supports an earlier date.",
+  "raiseUSDm": 600,
+  "raiseBasis": "From today (2026.9) to 2032.2 (5.3 years): overhead $100M a year is about $530M; development the model charges is $780M ($300M, $250M and $200M for the three VS-7375 lines, plus $30M for Avmapki); Oberland principal of $75M falls due Jan 2031 and Jan 2032, with about $37M of interest, about $45M to $50M of revenue-note payments and 1% royalty, and about $25M extra for the minimum 135% repayment multiple on the Initial Notes. Less Avmapki profit of about $490M to $565M (50% of sales rising from $96M to the model's $250M peak by 2029.4 to 2031.4, where the stall at $24M to $25M a quarter argues for the slower path) and cash of $407.5M less about $40M burned since 30 Sep (the cash figure excludes it), the raise is about $570M to $640M, so about $600M, roughly 78M shares at $7.73 (56% of 139.5M diluted). Check against guidance: the model's development plus $100M overhead burns about $70M to $75M a quarter, above the guided $58M to $68M, so cash lasts about 5 to 6 quarters, consistent with 'into 1H 2028' and the record's expected 2027 raise.",
+  "_checkNote": "The colleague's $115M missed that the model also charges $30M of Avmapki development already inside the opex, so I cut it to $100M. The raise rises from $550M to about $600M because I added the burn since 30 Sep (about $40M), the Oberland repayment multiple (about $25M) and the Avmapki sales path that the record's flat quarters support."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "vs-7375-pancreatic",
+  "drug": "VS-7375",
+  "indication": "KRAS G12D-mutated metastatic pancreatic ductal adenocarcinoma (first-line and second-line)",
+  "evidence": "There is no controlled evidence yet. The case rests on open-label, single-arm Phase 1/2 TARGET-D 101 (900 mg, n=22 pancreatic, median follow-up 6.4 months): confirmed ORR 41% (9/22, 2 complete responses), 50% (4/8) in second line, 36% (5/14) in third and fourth line, 6-month PFS 67%, with no median PFS or OS. The randomized Phase 2 TARGET-D 201 (n=185, primary endpoint ORR by blinded review) has not read out, and its three arms (VS-7375 alone, plus cetuximab second-line, plus cetuximab first-line) include no standard-of-care comparator.",
+  "vsStandard": "Daraxonrasib, approved since 26 Aug 2026 in previously treated pancreatic cancer, showed overall survival of 13.2 vs 6.7 months in RASolute 302, and 60.7% ORR with median PFS 12.8 months in first line (n=61); no cross-trial comparison can be made with VS-7375's n=22 data. VS-7375's pitch is tolerability: in the 900 mg group (n=48, all tumor types) 2% adverse-event discontinuation and 10% grade 3 treatment-related events, against 86% dermatologic toxicity on the daraxonrasib label.",
+  "mechanism": "Validated only at class level: daraxonrasib, a RAS inhibitor, is approved in pancreatic cancer with an overall-survival benefit, but the record lists no approved G12D-selective drug (zoldonrasib and Incyte's INCB161734 are in Phase 3) and no controlled data for VS-7375 itself; the record cites no human-genetics validation.",
+  "path": "The record says FDA has aligned on the first-line Phase 3 TARGET-D 301 (open-label, n=354, PFS and ORR dual primary endpoints), due to open by 31 Dec 2026 (ClinicalTrials.gov: not yet recruiting), and VS-7375 has Fast Track (July 2025); nothing is filed, and FDA could still ask for overall survival or randomized data for a second-line filing.",
+  "risk": "VS-7375 would arrive third or fourth behind an approved, survival-proven daraxonrasib and Revolution's and Incyte's G12D drugs (Incyte's 588-patient Phase 3 completes Sep 2028), so a small single-arm response rate may not win a randomized, open-label Phase 3.",
+  "provesIt": {
+   "event": "Initial TARGET-D 201 randomized Phase 2 data in pancreatic cancer (ORR by blinded review); a response rate near the single-arm 41% to 50% would strengthen the case, but with no standard-of-care arm it would still be an uncontrolled-style comparison and not by itself reach Strong signal",
+   "date": "2027-05-15"
+  },
+  "_checkNote": "The grade stands at Early signal: the evidence is single-arm n=22, the Phase 2 has not read out, and no G12D drug is approved. I corrected text only: TARGET-D 201 has no standard-of-care control arm (so its readout alone would not clearly reach Strong signal), the 2% and 10% safety figures come from n=48 across tumor types, the mechanism line now says only that the record lists no approved G12D drug, and Phase 3 alignment is marked as the record's statement."
+ }
+}

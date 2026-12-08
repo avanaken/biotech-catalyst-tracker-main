@@ -1,0 +1,517 @@
+{
+ "ticker": "NKTR",
+ "name": "Nektar Therapeutics",
+ "exchange": "Nasdaq",
+ "hq": "San Francisco, California",
+ "website": "https://www.nektar.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer appears in the SEC 8-K list (latest filing 2026-11-13) or the Stock Titan headline list through 2026-11-25. Still listed on Nasdaq under NKTR.",
+ "profile": "clinical_stage",
+ "oneLiner": "Nektar develops rezpegaldesleukin, a once-every-two-weeks regulatory T-cell (Treg) stimulating IL-2 biologic, now in Phase 3 for atopic dermatitis and about to start Phase 3 in alopecia areata.",
+ "whyOnList": "The stock sits at $32.62, down 70% from the $109 high, and cash of $953M is 85% of the $1.12B market cap, so the market pays about $0.2B for the pipeline. The next 18 months hold no decisive data: the alopecia areata Phase 3 start (December 2026), Lilly post-trial rulings and financing are the dated events, and ZENITH AD topline falls in summer 2028, after the window.",
+ "therapeuticAreas": [
+  "Immunology and inflammation",
+  "Dermatology"
+ ],
+ "market": {
+  "price": 32.62,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1116.1,
+  "sharesBasicM": 34.215,
+  "sharesDilutedM": 34.7,
+  "sharesNote": "Basic 34,214,683 shares at 2026-11-06 per the 10-Q cover (x $32.62 = $1,116M). No pre-funded warrants remain: all warrants from the Feb 2026 offering were exercised by 30 Jun 2026 (10-Q Notes 1 and 6), and there are no convertible notes. Diluted adds an estimated 0.5M for in-the-money options and RSUs by the treasury method (unverified estimate): the 10-Q reports 2.51M potentially dilutive options, RSUs and PSUs in Q3 2026 but the strike table was not in the pages opened, and the colleague's 10-K reading (not re-verified) put 2.46M options at a $59.34 average strike at 31 Dec 2025, so most are out of the money. No financing is known after 30 Sep 2026; the $150M May 2026 at-the-market program had 0 shares sold at 30 Sep, and the earlier programs are exhausted.",
+  "cashUSDm": 952.9,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 54.8,
+  "debtNote": "Carrying value of the liability from the 2020 sale of future royalties to Healthcare Royalty (non-cash; repaid from about $9.4M a quarter of royalty revenue that Nektar books but does not receive; 44% imputed interest; face value not disclosed in pages opened). Operating leases are excluded: stockanalysis.com shows total debt of $128.7M because it adds leases (difference of about $73.9M). No bank debt or convertible notes.",
+  "quarterlyOpexUSDm": 67.2,
+  "runwayGuidance": "Nov 13 2026 8-K (Item 7.01): the $952.9M balance should \"extend its cash runway into the third quarter of 2028\", past the initial ZENITH AD readouts expected in summer 2028 (same wording as the Aug 2026 release). No year-end cash guidance.",
+  "ltmRevenueUSDm": 52.2,
+  "consensusPriceTargetUSD": 131.92,
+  "analystRatingSummary": "15 analysts: 10 Strong Buy, 1 Buy, 4 Hold, 0 Sell; mean target $131.92 (median $149.50, range $40 to $192) per stockanalysis.com, updated 2026-11-16. Finviz shows 16 analysts and a $130.18 mean target on 2026-11-25. Wedbush cut its target from $50 to $40 on 2026-11-13."
+ },
+ "otherAssetsUSDm": 45,
+ "otherAssetsNote": "Lilly litigation: on 2026-09-24 a jury awarded Nektar $90M plus court-set interest for breach of the implied covenant of good faith in the rezpegaldesleukin license. Nothing is recorded on the balance sheet and the verdict is subject to post-trial motions and appeal, so I count 50% of $90M ($45M) and nothing for interest. Excluded: up to $40M of UCB dapirolizumab pegol approval milestones plus low-single-digit royalties (UCB's second Phase 3 completes about May 2028 per ClinicalTrials.gov, so approval falls after the window) and the Gannet BioChem stake (book value $0.8M).",
+ "thesis": {
+  "bull": [
+   "ZENITH AD (three Phase 3 trials, 1,530 patients) repeats the Phase 2b effect (-30 point placebo-adjusted EASI at Week 16, p<0.0001) on its Week 24 IGA 0/1 endpoint, and the Q4W and Q12W maintenance arms hold response to Week 52.",
+   "Monthly or quarterly maintenance dosing (EASI-100 rising to 22% on Q4W and 18% on Q12W by Week 52 in re-randomized patients) would give rezpeg a durability edge over twice-monthly or biweekly incumbents.",
+   "Treg biology could also work in alopecia areata (850-patient Phase 3 starts Dec 2026) and type 1 diabetes, options a $1.1B market cap does not price.",
+   "Net cash of about $0.9B against a $1.1B market cap leaves an enterprise value of about $0.2B, so a clean Phase 3 would re-rate the stock sharply.",
+   "A Lilly judgment of $90M plus interest would add cash without dilution."
+  ],
+  "bear": [
+   "The alopecia areata Phase 2b missed its primary endpoint (SALT -28% and -30% vs -11% placebo, p=0.186 and 0.121); significance came only after excluding four patients, and the durability claim rests on eight patients.",
+   "Injection-site reactions hit 70% of treated atopic dermatitis patients vs 4% on placebo, and the -30 point placebo-adjusted EASI effect is not clearly better than approved biologics, so label and uptake may be modest.",
+   "Cash burn is accelerating (Q3 operating costs $67M vs $43M a year earlier) and runway ends in Q3 2028, so a large equity raise or partner deal is likely around the data at any share price.",
+   "Nektar had 63 employees at end-2025 and no commercial infrastructure; a 2031 launch into Dupixent, Ebglyss, Adbry, Nemluvio and JAK inhibitors needs either heavy spending or a partner that takes most of the profit.",
+   "A securities class action over REZOLVE-AA disclosures is pending, short interest is about 19% of shares, and first Phase 3 data are 18 months away."
+  ],
+  "keyDebate": "Does rezpegaldesleukin's durability and Treg mechanism give it a real place in a crowded atopic dermatitis market, or is a -30 point placebo-adjusted EASI effect with 70% injection-site reactions a me-too result that needs another $500M or more of dilution to reach launch?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-01",
+   "windowEnd": "2026-12-03",
+   "dateLabel": "1 and 3 Dec 2026",
+   "certainty": "fixed",
+   "event": "Fireside chats at the Piper Sandler (1 Dec, 12:30 pm ET) and Citi (3 Dec, 10:20 am ET) healthcare conferences; likely commentary on Phase 3 enrollment, partnering and Lilly.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Specific enrollment progress and a clear commercial strategy (own US launch or partner) without new financing signals.",
+   "sourceUrl": "https://www.stocktitan.net/news/NKTR/nektar-therapeutics-to-present-at-two-investor-conferences-in-1upgr8mzmyzl.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Dec 2026",
+   "certainty": "guided",
+   "event": "Start of the global Phase 3 ZENITH AA trial in severe-to-very-severe alopecia areata (about 850 patients, SALT <=20 at Week 52 primary endpoint), moved up from early 2027 (\"on track to begin in December, earlier than previously planned\").",
+   "assetId": "rezpegaldesleukin-alopecia-areata",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "First patient dosed in December 2026 with the 52-week SALT <=20 endpoint and Q2W 24 ug/kg dose unchanged.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/906709/000121390026118964/ea031199801ex99-1.htm"
+  },
+  {
+   "date": "2027-03-11",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Mar 2027",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and full-year 2026 results and 10-K (the 2025 10-K was filed 13 Mar 2026): year-end cash, burn and any change to runway guidance.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Year-end cash of about $890M or more and runway still guided past the summer 2028 Phase 3 data.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/906709/000119312526104547/nktr-20251231.htm"
+  },
+  {
+   "date": "2027-05-13",
+   "windowEnd": "2027-05-13",
+   "dateLabel": "May 2027",
+   "certainty": "estimated",
+   "event": "First-quarter 2027 results (Nektar reported Q1 2026 on 7 May and Q3 2026 on 12 Nov, both Thursdays); cash, burn and Phase 3 enrollment updates.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Cash decline in line with the roughly $120M to $135M a quarter implied by runway guidance and no new financing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/906709/000121390026118964/ea031199801ex99-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (timing not guided)",
+   "certainty": "estimated",
+   "event": "Court rulings on Lilly post-trial motions and interest, and any Lilly appeal, on the $90M jury award for breach of the implied covenant of good faith.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Judgment entered for at least $90M plus interest and upheld on post-trial motions; cash received or an appeal bond posted.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/906709/000121390026103215/ea0306370-8k_nektar.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (timing not guided)",
+   "certainty": "estimated",
+   "event": "Ruling on Nektar's October 2026 motion to dismiss the Schramke securities class action about REZOLVE-AA disclosures.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Complaint dismissed or narrowed with no settlement charge.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/906709/000119312526458868/R17.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Initial data from the TrialNet-sponsored Phase 2 of rezpegaldesleukin in new-onset Stage 3 type 1 diabetes (66 patients; ClinicalTrials.gov lists primary completion 25 May 2028, so slippage is possible).",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 30,
+   "winLooksLike": "Preservation of C-peptide vs placebo with a clean safety profile, supporting a registrational study.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/906709/000121390026105453/ea030730601ex99-2.htm"
+  },
+  {
+   "date": "2027-08-12",
+   "windowEnd": "2027-08-12",
+   "dateLabel": "Aug 2027",
+   "certainty": "estimated",
+   "event": "Second-quarter 2027 results: cash, burn, Phase 3 enrollment status and any change in readout timing.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Enrollment on track for summer 2028 topline and runway guidance unchanged.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/906709/000121390026089137/ea030192901ex99-1.htm"
+  },
+  {
+   "date": "2027-11-11",
+   "windowEnd": "2027-11-11",
+   "dateLabel": "Nov 2027",
+   "certainty": "estimated",
+   "event": "Third-quarter 2027 results: cash after another year of Phase 3 spending and any financing plan ahead of the 2028 readouts.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Cash above about $550M with runway still past the Phase 3 data.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/906709/000121390026118964/ea031199801ex99-1.htm"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "H1 2028",
+   "certainty": "estimated",
+   "event": "Equity raise, at-the-market sales or a commercial partner deal to fund the period to launch; runway guidance ends in Q3 2028, and a $150M at-the-market program (May 2026) is unused.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A partner upfront or raise of $300M or more at a premium to the prevailing share price, or a partnership that keeps most US economics.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/906709/000121390026089137/ea030192901ex99-1.htm"
+  },
+  {
+   "date": "2028-03-09",
+   "windowEnd": "2028-03-15",
+   "dateLabel": "Mar 2028",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and full-year 2027 results and 10-K: year-end cash and runway versus the summer 2028 readout.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Year-end 2027 cash that still funds operations past the Phase 3 readouts without a distressed raise.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/906709/000119312526104547/nktr-20251231.htm"
+  },
+  {
+   "date": "2028-05-11",
+   "windowEnd": "2028-05-11",
+   "dateLabel": "May 2028",
+   "certainty": "estimated",
+   "event": "First-quarter 2028 results, weeks before the ZENITH AD topline: cash, enrollment completion and any timing update for the summer 2028 readout.",
+   "assetId": "rezpegaldesleukin-atopic-dermatitis",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Readout still guided for summer 2028 and cash still covering the period past it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/906709/000121390026118964/ea031199801ex99-1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "rezpegaldesleukin-atopic-dermatitis",
+   "drug": "rezpegaldesleukin",
+   "brand": "none",
+   "codes": "NKTR-358; REZPEG; LY3471851 (Lilly code)",
+   "indication": "Moderate-to-severe atopic dermatitis (age 12+)",
+   "modality": "protein or enzyme",
+   "target": "IL-2 receptor (IL-2Rab), preferential Treg expansion",
+   "mechanism": "Polyethylene-glycol-conjugated IL-2 that preferentially expands and activates regulatory T cells to dampen multiple inflammatory pathways.",
+   "stage": "Phase 3",
+   "stageDetail": "Three Phase 3 ZENITH AD trials of 510 patients each are recruiting: AD-1 (NCT07690371, started 2026-06-29), AD-2 (NCT07711418, started 2026-08-07) and AD-3 in biologic- or JAK-inhibitor-experienced patients (NCT07954349, ClinicalTrials.gov start 2026-09-25, company says initiated October 2026); topline guided for mid-2028 (summer 2028) and first BLA for 2029.",
+   "designations": "FDA Fast Track (announced 11 Feb 2025)",
+   "rights": "Nektar owns full worldwide rights; Lilly gave notice of at-will termination of its 2017 license in April 2023 and Nektar regained all rights. No royalty to Lilly is described in the 10-K or 10-Q pages opened (not confirmed in the license text).",
+   "econType": "mixed",
+   "netMarginPct": 35,
+   "econNote": "Nektar has not said whether it will launch itself. Assumed US (65% of sales) self-commercialised at 45% operating margin plus ex-US (35%) licensed at a 15% royalty: 0.65 x 45 + 0.35 x 15 = 34.5, rounded to 35. A wholly owned global launch would be about 45 to 50, and a full US partner about 20 to 25.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "About 6% of the company's own $34.1B 2032 G7 atopic dermatitis market projection (deck of 1 Oct 2026; 2025 market $17.9B, so the projection nearly doubles), or about 11% of the 2025 market. Cut from $2.5B in the draft: a late fifth or sixth entrant with a -30 point placebo-adjusted EASI effect and 70% injection-site reactions needs to beat analogs such as Adbry and Nemluvio, and peak sits near 2037. No verified consensus peak: stockanalysis.com shows only 2027 revenue of $51M (royalty revenue) and locks later years.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2042.8,
+   "loeBasis": "Biologic regulatory exclusivity of 12 years from an expected approval in H2 2030 (BLA filed 2029, 12-month standard review). Patent expiry dates were not found in the 10-K pages opened (unverified); composition patents may expire earlier, so exclusivity could be shorter.",
+   "remainingDevCostUSDm": 650,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 62,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 58,
+   "posRationale": "Phase 3 to approval base is about 55-60 for immunology. Positive: a 393-patient controlled Phase 2b hit its primary endpoint with p<0.0001 and a dose-response, and Fast Track is granted. Negative: the Phase 3 US primary endpoint (IGA 0/1 with at least a 2-point gain at Week 24) differs from the Phase 2b endpoint (EASI percent change at Week 16), the placebo-adjusted effect is moderate, and a novel mechanism has no approved precedent. Topline 62%, approval 55% after BLA and manufacturing risk.",
+   "keyTrial": "ZENITH AD-1/AD-2/AD-3, Phase 3, 3 x 510 patients, randomized double-blind placebo-controlled; rezpeg every 2 weeks vs placebo to Week 24 (US primary: IGA 0/1 with at least 2-point gain; ex-US co-primaries: IGA 0/1 and EASI-75), then re-randomization of responders to Q4W, Q12W or placebo maintenance to Week 52.",
+   "efficacy": "Phase 2b REZOLVE-AD (n=393 analysed, Lancet, 22 Aug 2026): Week 16 EASI change -61% (24 ug/kg Q2W), -58% (18 ug/kg Q2W) and -53% (24 ug/kg Q4W) vs -31% placebo; placebo-adjusted -30 points (95% CI -41.3 to -18.0, p<0.0001), -27 (p<0.0001) and -22 (p=0.0002). Week 52 maintenance in re-randomized patients: EASI-100 rose from 4% to 22% on Q4W and from 9% to 18% on Q12W (no p-values or arm sizes reported).",
+   "safety": "Injection-site reactions 70% vs 4% placebo (mostly mild to moderate), eosinophilia 8% vs 3%, arthralgia 5% vs 1%; no excess serious adverse events and no deaths in the Lancet abstract (induction period). Management reports 1.4% adverse-event discontinuation over 52 weeks in rezpeg-exposed patients (investor deck, not split by indication); no clinical hold found.",
+   "evidenceGaps": "No Week 16 EASI-75 or IGA 0/1 percentages were in sources opened, so the Phase 3 endpoint response rate is unverified. No head-to-head data. Maintenance data come from re-randomized responders only. 70% injection-site reactions could limit uptake. Patent expiries unverified.",
+   "nextCatalyst": "ZENITH AD topline guided for mid-2028 (summer 2028; ClinicalTrials.gov primary completion May to July 2028), just after the 31 May 2028 window; first BLA 2029.",
+   "competition": "Dupixent (Sanofi/Regeneron), Ebglyss (Lilly/Almirall), Adbry (LEO Pharma), Nemluvio (Galderma) and oral JAK inhibitors Rinvoq and Cibinqo are on the market. Amlitelimab (Sanofi, 3 Phase 3 trials completed, 2 more ongoing to 2027) and rocatinlimab (Amgen, 7 Phase 3 trials completed) target OX40 pathways, and Apogee's APG777 is in Phase 2. Rezpeg's differentiator is the Treg mechanism and Q4W/Q12W maintenance; its -30 point placebo-adjusted EASI effect and 70% injection-site reaction rate are not clearly better.",
+   "categoryName": "Atopic dermatitis: biologics and JAK inhibitors",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Dupixent (Sanofi/Regeneron), Ebglyss (Lilly/Almirall), Adbry (LEO Pharma), Nemluvio (Galderma), Rinvoq (AbbVie), Cibinqo (Pfizer), amlitelimab (Sanofi), rocatinlimab (Amgen/Kyowa Kirin), APG777 (Apogee)",
+   "risks": [
+    "Phase 3 endpoint differs from Phase 2b and the placebo-adjusted effect is moderate",
+    "High injection-site reaction rate may weaken the label and uptake",
+    "Crowded market with entrenched Dupixent and new oral and OX40 competitors",
+    "Company may need a partner or large raise to launch, shrinking shareholder economics"
+   ],
+   "sources": [
+    {
+     "name": "Nektar Q3 2026 results release (Stock Titan copy)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/NKTR/nektar-therapeutics-announces-third-quarter-2026-financial-67x9iw9panoz.html"
+    },
+    {
+     "name": "Lancet REZOLVE-AD abstract via PubMed efetch",
+     "date": "2026.08.22",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42823602,42628554,41969750,41884322"
+    },
+    {
+     "name": "ClinicalTrials.gov ZENITH AD-1 NCT07690371 (endpoints, last updated 2026-10-21)",
+     "date": "2026.11.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07690371"
+    },
+    {
+     "name": "ClinicalTrials.gov rezpegaldesleukin study list (AD-2, AD-3)",
+     "date": "2026.11.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=rezpegaldesleukin&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentInfo,StartDate,PrimaryCompletionDate,CompletionDate,Condition"
+    },
+    {
+     "name": "Nektar EADV investor presentation (8-K exhibit 99.2; market sizes, safety)",
+     "date": "2026.10.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/906709/000121390026105453/ea030730601ex99-2.htm"
+    },
+    {
+     "name": "Nektar Form 10-K 2025 (Fast Track, Lilly termination)",
+     "date": "2026.03.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/906709/000119312526104547/nktr-20251231.htm"
+    },
+    {
+     "name": "DailyMed Ebglyss and Nemluvio labels (competitor approval check)",
+     "date": "2026.11.26",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lebrikizumab"
+    }
+   ]
+  },
+  {
+   "id": "rezpegaldesleukin-alopecia-areata",
+   "drug": "rezpegaldesleukin",
+   "brand": "none",
+   "codes": "NKTR-358; REZPEG",
+   "indication": "Severe-to-very-severe alopecia areata",
+   "modality": "protein or enzyme",
+   "target": "IL-2 receptor (IL-2Rab), preferential Treg expansion",
+   "mechanism": "Same Treg-expanding IL-2 conjugate, aimed at restoring immune tolerance in hair follicles.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2b REZOLVE-AA (n=92 mITT) missed its Week 36 primary endpoint (topline 16 Dec 2025); the single registrational Phase 3 ZENITH AA (about 850 patients) is guided to start in December 2026 and is not yet registered on ClinicalTrials.gov.",
+   "designations": "FDA Fast Track (announced 29 Jul 2025)",
+   "rights": "Nektar owns full worldwide rights; same drug and exclusivity as atopic dermatitis.",
+   "econType": "mixed",
+   "netMarginPct": 35,
+   "econNote": "Same blend as atopic dermatitis: 0.65 x 45 (US self-commercialised) + 0.35 x 15 (ex-US royalty) = 34.5, rounded to 35. Margin assumed equal because the same salesforce and partners would handle both.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "About 12% of the company's own $5.2B 2033 G7 alopecia areata projection (deck of 1 Oct 2026; 2025 market $0.2B, so the projection is a 26-fold rise and likely aggressive). Cut from $1.0B in the draft because Litfulo, Olumiant and Leqselvi set the efficacy bar, rezpeg's Phase 2b missed its primary endpoint, and a single oral-JAK-competitive launch sits behind the atopic dermatitis launch. Peak sales shown here are not additive to the atopic dermatitis line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.8,
+   "yearsToPeak": 5,
+   "loeYear": 2042.8,
+   "loeBasis": "Shared with the atopic dermatitis line: 12 years of biologic exclusivity from the first approval (expected H2 2030). Patent expiries unverified.",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 27,
+   "posBaseRatePct": 15,
+   "posRationale": "Phase 2 to approval base is about 15; a Phase 3 after a weak Phase 2 typically runs 35-50 but this Phase 2b missed its primary and the Phase 3 relies on one registrational trial. REZOLVE-AA missed (p=0.186 and 0.121; placebo-adjusted SALT improvement 17 and 19 points) and reached p=0.049 and 0.042 only after excluding four patients. Positive: Fast Track, validated drug in atopic dermatitis, and deepening responses off treatment in a handful of patients. Topline 30%, approval 27% after filing risk.",
+   "keyTrial": "ZENITH AA, Phase 3, about 850 patients (planned), 24 ug/kg Q2W vs placebo for 52 weeks, primary endpoint SALT <=20 at Week 52 (not yet registered on ClinicalTrials.gov).",
+   "efficacy": "REZOLVE-AA Phase 2b: Week 36 mean SALT change -28.2% (24 ug/kg) and -30.3% (18 ug/kg) vs -11.2% placebo, p=0.186 and 0.121 (missed). Excluding four patients with eligibility violations: -29.6% and -30.4% vs -5.7%, p=0.049 and 0.042. Weeks 36-52 new SALT <=20 responders: 29% (n=14) and 31% (n=13) vs none on placebo (no p-value; placebo n of 4 inferred). Off treatment, 6/8 (75%) held SALT <=20 at 4 months and 5/8 (63%) at 6 months.",
+   "safety": "Management reports 1.4% adverse-event discontinuation over 52 weeks and no discontinuations for injection-site reactions; the deck cites no JAK-type lab monitoring. Injection-site reactions are the main event across the program. No clinical hold found.",
+   "evidenceGaps": "Primary endpoint missed in the intent-to-treat analysis; benefit claims rest on a post hoc exclusion, a 31-patient extension of selected responders and 8 off-treatment patients. A cumulative Week 52 SALT <=20 rate versus placebo was not in sources opened (draft figure of 27.6% vs 6.7% removed as unverified). Cross-trial comparisons with baricitinib are not head-to-head. Phase 3 not yet registered.",
+   "nextCatalyst": "ZENITH AA Phase 3 start in December 2026 (guided); pivotal data not before 2029 (estimate).",
+   "competition": "JAK inhibitors Olumiant (Lilly), Litfulo (Pfizer) and Leqselvi (Sun Pharma) are approved for severe alopecia areata (Litfulo and Leqselvi labels confirmed on DailyMed) and set the efficacy bar. Rezpeg would compete on safety (no JAK boxed warning or lab monitoring) and durability, but no data show it matches JAK-class response rates.",
+   "categoryName": "Alopecia areata: JAK inhibitors and novel mechanisms",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Olumiant (baricitinib, Lilly), Litfulo (ritlecitinib, Pfizer), Leqselvi (deuruxolitinib, Sun Pharma)",
+   "risks": [
+    "Phase 3 may repeat the missed primary endpoint seen in Phase 2b",
+    "Efficacy below approved JAK inhibitors limits pricing and share",
+    "Securities class action centres on REZOLVE-AA disclosures",
+    "Phase 3 spend of about $220M competes with the atopic dermatitis launch for cash"
+   ],
+   "sources": [
+    {
+     "name": "Nektar EADV investor presentation (8-K exhibit 99.2)",
+     "date": "2026.10.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/906709/000121390026105453/ea030730601ex99-2.htm"
+    },
+    {
+     "name": "Nektar EADV press release (8-K exhibit 99.1)",
+     "date": "2026.10.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/906709/000121390026105453/ea030730601ex99-1.htm"
+    },
+    {
+     "name": "Nektar Form 10-K 2025 (REZOLVE-AA topline of 16 Dec 2025)",
+     "date": "2026.03.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/906709/000119312526104547/nktr-20251231.htm"
+    },
+    {
+     "name": "Nektar Q3 2026 results release (Phase 3 start Dec 2026)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/906709/000121390026118964/ea031199801ex99-1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov REZOLVE-AA NCT06340360 (no Phase 3 AA record found)",
+     "date": "2026.11.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=alopecia+areata&query.intr=rezpegaldesleukin+OR+NKTR-358&pageSize=10&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentInfo,StartDate,PrimaryCompletionDate"
+    },
+    {
+     "name": "DailyMed Leqselvi label (competitor approval check)",
+     "date": "2026.11.26",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=deuruxolitinib"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for quarter ended 30 Sep 2026",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/906709/000119312526458868/nktr-20260930.htm"
+  },
+  {
+   "name": "Third quarter 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/906709/000121390026118964/ea031199801ex99-1.htm"
+  },
+  {
+   "name": "Form 8-K Item 7.01 reaffirming runway into Q3 2028",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/906709/000121390026119146/ea0312139-8k_nektar.htm"
+  },
+  {
+   "name": "EADV Congress investor presentation (8-K exhibit 99.2, latest corporate deck found)",
+   "date": "2026.10.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/906709/000121390026105453/ea030730601ex99-2.htm"
+  },
+  {
+   "name": "Second quarter 2026 results release (runway guidance)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/906709/000121390026089137/ea030192901ex99-1.htm"
+  },
+  {
+   "name": "Form 8-K, Lilly jury verdict",
+   "date": "2026.09.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/906709/000121390026103215/ea0306370-8k_nektar.htm"
+  },
+  {
+   "name": "Form 10-K 2025",
+   "date": "2026.03.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/906709/000119312526104547/nktr-20251231.htm"
+  },
+  {
+   "name": "Stock Titan NKTR press-release list",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/NKTR/"
+  },
+  {
+   "name": "stockanalysis.com NKTR forecast",
+   "date": "2026.11.18",
+   "url": "https://stockanalysis.com/stocks/nktr/forecast/"
+  },
+  {
+   "name": "stockanalysis.com NKTR statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/nktr/statistics/"
+  },
+  {
+   "name": "Finviz NKTR quote and headlines",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=NKTR"
+  },
+  {
+   "name": "Stocktwits article on the 1 Oct 2026 selloff (secondary)",
+   "date": "2026.10.01",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nktr-stock-eyes-worst-day-in-over-3-years-on-rezpeg-data-william-blair-still-sees-a-durability-edge/cZD0hlzRB0g"
+  }
+ ],
+ "researchNotes": "MODEL CHECK: my corrected inputs (AD peak $2.0B, launch 2031.0; AA peak $0.6B, approval 27%) rescale the draft read-out to roughly $446M pipeline rNPV (AD about $410M, AA about $35M), or about $1.39B equity value and about $40 per diluted share (+23% vs $32.62). I did not rerun the model; this is a hand rescale of its read-out. Two things the model leaves out lower that: (1) corporate overhead, G&A of about $25M a quarter net of about $38M a year interest income, roughly $200-300M through 2030, which takes value to about $33; (2) the model weights development cost by approval probability, but about $450M of AD spend and most AA spend occurs before the readouts whatever the result, which cuts another $150-250M, to about $27. So fair value is about $27-40 against a $32.62 price: no clear mispricing. Analyst targets of $130 need peak sales near $4B+, 50%+ margins and 70%+ probability, which I could not support.\n\nWHAT I CHANGED FROM THE DRAFT: AD peak $2.5B to $2.0B and launch 2030.8 to 2031.0 (a first BLA in 2029 with a 12-month review points to approval H2 2030); AA peak $1.0B to $0.6B and approval 35% to 27% (Phase 2b missed its primary); removed the unverified 27.6% vs 6.7% Week 52 AA figure; corrected the runway text (the 13 Nov 8-K reaffirmed runway into Q3 2028, the draft said no guidance in November); removed an unverified UBS initiation; Phase 3 start dates and the Phase 3 AD endpoint wording; added quarterly results dates; T1D readout window set to all of 2027. The draft's own hand calculation (about $33.6) did not match its model read-out ($47.81) because the draft assumed $600M risk-weighted development cost while the model uses about $234M for AD; I explain this above.\n\nCONFLICTS: ZENITH AA start is 'early 2027' in the 1 Oct 2026 release and 'December, earlier than previously planned' in the 12 Nov 2026 release; I use December 2026 (later, company primary source). ClinicalTrials.gov lists AD-3 start 2026-09-25 while the company says October 2026; trivial. Finviz shows enterprise value of $630M and stockanalysis $292M; my own figure is about $0.2B (market cap less cash plus royalty liability) and excludes leases. Finviz counts 16 analysts, stockanalysis 15. Stocktwits says Nektar sought about $1B from Lilly and that Lilly plans to challenge the verdict (secondary, unverified); the 8-K and 10-Q confirm only $90M plus interest on the implied covenant claim, subject to post-trial motions and appeal.\n\nUNVERIFIED: (1) William Blair (via Stocktwits, 1 Oct 2026) cites an atopic dermatitis data update in Q1 2027; no company source, so not listed as a catalyst. (2) Patent expiry for rezpeg; LOE rests on 12-year biologic exclusivity. (3) Week 16 EASI-75 and IGA 0/1 rates from Phase 2b AD. (4) Option strikes at 30 Sep 2026; the 0.5M diluted-share add is an estimate. (5) Consensus peak sales for either line. (6) Approval status of Dupixent, Adbry, Rinvoq, Cibinqo and Olumiant is from memory; Ebglyss, Nemluvio, Leqselvi and Litfulo labels were confirmed on DailyMed. (7) That UCB's Phase 3 NCT06617325 (450 patients, primary completion 2028-05-31) is the dapirolizumab pegol confirmatory trial: ClinicalTrials.gov title not read. (8) Licence terms with Lilly (no royalty owed).\n\nVERIFIED THIS SESSION: share count (10-Q cover 34,214,683 at 2026-11-06), cash $952.9M, royalty liability $54.8M, Q3 operating costs $67.2M, LTM revenue $52.2M (FY2025 $55.2M less 9M 2025 $33.4M plus 9M 2026 $30.4M), 52-week range $30.13-$109.00, April 2026 offering at $92 (4,062,500 shares, $350.4M net), May 2026 $150M ATM unused, Lilly verdict and class action terms, no going-concern language in the 10-K and none found in the 10-Q pages opened (the 10-Q liquidity section was cut off in the fetch, so it is unconfirmed there).\n\nLEFT OUT: type 1 diabetes Phase 2 (TrialNet-sponsored, 66 patients, funded outside Nektar; approval probability under 10%); NKTR-0165 (TNFR2 agonist, Biolojic licence with up to $18M+$35M development milestones payable by Nektar), NKTR-0166 bispecific, NKTR-422 (PEG-CSF1), NKTR-255 (IL-15, seeking a partner); all preclinical or no near-term path. The 1 Oct 2026 22.39% one-day drop (about $54 close) followed AA durability data resting on 8 patients; the company has not stated a cause. ZENITH AD topline (June to August 2028) falls after the 31 May 2028 window, so no decisive catalyst is listed inside it.",
+ "valueCase": {
+  "whyCheap": "Net cash is about $0.9B against a $1.12B market cap, so the market pays about $0.2B for the pipeline. The stock fell 70% from $109 after the missed alopecia areata primary endpoint (Dec 2025), a 22% one-day drop on 1 Oct 2026 on alopecia durability data from 8 patients, a spending ramp (Q3 operating costs $67M vs $43M) and a 70% injection-site reaction rate; short interest is about 19% of shares, and the first Phase 3 data are 18 months away.",
+  "marketFears": [
+   "The Phase 3 atopic dermatitis result (placebo-adjusted EASI about -30) is no better than approved biologics, with 70% injection-site reactions limiting uptake",
+   "The alopecia areata trial that missed its primary endpoint fails again in Phase 3 and consumes $220M",
+   "A large dilutive raise or low-value partnership is needed before or around the summer 2028 data because runway ends in Q3 2028",
+   "The Lilly $90M award is reversed or reduced, and the class action adds legal cost"
+  ],
+  "closesGap": [
+   {
+    "event": "ZENITH AA Phase 3 start (first patient dosed)",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "FY2026 results: cash, burn and runway update",
+    "date": "2027-03-11"
+   },
+   {
+    "event": "Lilly post-trial rulings and appeal on the $90M award",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Equity raise or partner deal to fund launch",
+    "date": "2028-02-15"
+   },
+   {
+    "event": "ZENITH AD Phase 3 topline (guided summer 2028, after the window)",
+    "date": "2028-07-15"
+   }
+  ],
+  "trapRisks": [
+   "Fair value of about $27-40 a share on my inputs brackets the $32.62 price, so there is no cushion if Phase 3 effect size is modest",
+   "A raise of $500M at around $33 would add about 15M shares (a 44% increase), diluting any gain even if the drug works",
+   "A launch partner could keep most of the profit, lowering the 35% margin",
+   "Corporate overhead of $200-300M through 2030 is not in the model and reduces the value shareholders receive",
+   "Cash spent on the preclinical TNFR2 and bispecific programs (Biolojic milestones up to $53M) or new indications"
+  ],
+  "financing": "Cash of $953M is guided to last into Q3 2028, about 7 to 8 quarters from 30 Sep 2026, which implies an average burn of roughly $120M to $135M a quarter against the $70.5M Q3 cash decline (13 quarters at that pace). Next financing is likely H1 2028 or on the Phase 3 data: $150M of at-the-market capacity is unused, and a $500M raise at $33 would add about 15M shares (44% of 34.2M basic).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "My corrected inputs give about $37 a share before corporate overhead and about $24-30 after overhead and committed pre-readout spend, against a $32.62 price, so the pipeline is already priced at or above its risk-adjusted value. The 85% cash cover is real but burn is rising, and the $130 analyst targets need peak sales and probabilities well above standard assumptions."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "rezpegaldesleukin (atopic dermatitis)",
+  "reason": "Rezpegaldesleukin is a Treg-expanding IL-2 biologic with no approved precedent for its mechanism; its only controlled proof is a 393-patient Phase 2b in atopic dermatitis (-30 point placebo-adjusted EASI, p<0.0001, 70% vs 4% injection-site reactions), a moderate effect the record says is not clearly better than approved biologics, with the Phase 3 endpoint (Week 24 IGA 0/1) different from the Phase 2b endpoint (Week 16 EASI) and no Week 16 EASI-75 or IGA 0/1 rates verified, while the three Phase 3 trials (1,530 patients) read out only in summer 2028 and approval is rated 55% in a crowded market (peak $2.0B). Exclusivity rests on an expected 12-year biologic term to about 2042 (patent expiries unverified), Nektar's roughly 35% share of sales is an assumption that falls to 20-25% with a US partner, and the second leg is weak because the alopecia areata Phase 2b missed its primary endpoint (approval 27%, peak $0.6B).",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "Phase 3 may confirm only a moderate effect with 70% injection-site reactions, not clearly better than Dupixent, Ebglyss, Adbry, Nemluvio, Rinvoq and Cibinqo or the OX40 drugs amlitelimab and rocatinlimab, so uptake and pricing could stay modest",
+   "Nektar has 63 employees and no commercial infrastructure, and cash runs only into Q3 2028, so launch needs a large dilutive raise or a partner that keeps most of the profit, cutting the 35% economics toward 20-25%",
+   "Exclusivity depends on 12-year biologic exclusivity from an expected H2 2030 approval with patent expiries unverified, and a Phase 3 miss, or a repeat of the alopecia areata miss, would leave a single asset with no second leg"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 165,
+  "annualBasis": "G&A about $100M (record's own estimate of about $25M a quarter in the research notes; the record gives no G&A/R&D split of the $67.2M Q3 opex). Plus about $40M for research on no modelled drug: the TNFR2, bispecific, NKTR-255 and NKTR-422 programs and Biolojic milestones up to $53M (LEFT OUT note), supported by runway guidance (about $120-135M net burn a quarter) implying more spend than the $203M a year the model charges for rezpeg. Plus about $25M a year for the pre-launch commercial build ($150M assumed, none in the record, spread to 2033; 63 employees, no commercial infrastructure). Interest income (about $38M) and booked royalty revenue (about $9.4M a quarter, paid to Healthcare Royalty) are not netted.",
+  "untilYear": 2033,
+  "untilBasis": "Modelled AD launch 2031.0 plus two years: no sales or partner payments before then, and the stepped launch margins (40/60/80%) only reach 80% in 2033.",
+  "raiseUSDm": 750,
+  "raiseBasis": "Need to 2033 (6.25 years from 30 Sep 2026): development $870M + G&A $625M + other research about $250M + launch build about $150M = about $1,895M. Less cash $953M, Lilly $45M, risk-weighted 2031-32 launch margin about $103M ($187M x 55%) and about $55M of interest on the falling cash balance = about $740M, rounded to $750M (about 23M shares at $33). It fits guidance: $953M at about $127M a quarter net burn runs out in Q3 2028, and the record's $500M raise around the readout covers only part of the need to 2033.",
+  "_checkNote": "G&A of $100M and the 2033 self-funding year stand, but the estimate was too low: it added no research outside the two rezpeg programs although runway guidance implies spend above what the model charges, and it left the launch build out of the annual cost while putting it in the raise. Raising both lifts the annual cost to $165M and the raise to $750M."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "rezpegaldesleukin-atopic-dermatitis",
+  "drug": "rezpegaldesleukin",
+  "indication": "Moderate-to-severe atopic dermatitis (age 12+)",
+  "evidence": "Phase 2b REZOLVE-AD: randomized, double-blind, placebo-controlled, 393 patients analysed, published in the Lancet 22 Aug 2026. Primary endpoint (Week 16 EASI change) was met: -61% on 24 ug/kg every 2 weeks (Q2W) vs -31% on placebo, placebo-adjusted -30 points (95% CI -41.3 to -18.0, p<0.0001), with a dose response. There is no Phase 3 result yet.",
+  "vsStandard": "The record calls the -30 point placebo-adjusted EASI effect moderate and not clearly better than Dupixent, Ebglyss, Adbry, Nemluvio, Rinvoq or Cibinqo. There is no head-to-head data and the Week 16 EASI-75 and IGA 0/1 rates are not in the record, so no like-for-like comparison is possible. Differentiators are Q4W/Q12W maintenance (Week 52 EASI-100 22% on Q4W, 18% on Q12W, re-randomized responders only, no p-values or arm sizes) against 70% injection-site reactions vs 4% on placebo.",
+  "mechanism": "Not validated in this disease: the record says a Treg-expanding IL-2 has no approved precedent, and it cites no human-genetics support. The only support is the single Phase 2b.",
+  "path": "Three Phase 3 ZENITH AD trials (3 x 510 patients) are recruiting, with Fast Track (Feb 2025) and a first BLA guided for 2029. The record shows no regulator agreement on the pivotal design or package, and the Phase 3 primary (Week 24 IGA 0/1 with a 2-point gain) differs from the Phase 2b endpoint (Week 16 EASI).",
+  "risk": "The Phase 3 trials may show only a moderate effect on the new IGA 0/1 endpoint, which would leave a drug with 70% injection-site reactions in a crowded market.",
+  "provesIt": {
+   "event": "ZENITH AD Phase 3 topline (company guides summer 2028; the record's timeline dates it 15 July 2028). A clear IGA 0/1 win with a filing the regulator accepts would move the grade to Proven in a controlled trial, and a miss to Contested.",
+   "date": "2028-07-15"
+  },
+  "_checkNote": "Early signal holds. The only controlled data are one Phase 2b with a moderate effect and no EASI-75 or IGA 0/1 rates, the mechanism has no approved-drug or genetic validation in the record, and no regulator agreement on the Phase 3 design is recorded. There is no pivotal miss or regulatory dispute that would justify Contested. All numbers match the record, so I only tightened wording: the risk field names one risk, and provesIt notes that a win also needs an accepted filing."
+ }
+}

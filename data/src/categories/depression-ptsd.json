@@ -1,0 +1,842 @@
+{
+ "id": "depression-ptsd",
+ "name": "Depression and PTSD: psychedelics and other new mechanisms",
+ "area": "Psychiatry",
+ "definition": "Treatment-resistant depression (TRD, major depression that fails at least two antidepressants), major depressive disorder (MDD) and post-traumatic stress disorder (PTSD) in adults. The class covers branded new-mechanism drugs and the psychedelic and other pipeline agents that aim to displace or add to generic antidepressants.",
+ "epidemiology": "US: NIMH estimates 21.0 million adults (8.3%) had a major depressive episode in 2021, and 61.0% of them received treatment. About 30% of treated patients do not remit after two or more antidepressants, implying 3 to 4 million with TRD (STAR*D figure from memory, unverified). NIMH puts past-year PTSD at 3.6% of US adults (2001-2003 survey data), roughly 9 million people today (derived); other major markets were not researched.",
+ "standardOfCare": "MDD starts with generic SSRIs or SNRIs, then switching or augmentation with an atypical antipsychotic (Rexulti, Vraylar, Caplyta) or newer oral agents (Auvelity, Exxua). TRD patients can move to Spravato (esketamine nasal spray) in a certified clinic with at least 2 hours of monitoring per session, or to electroconvulsive and magnetic stimulation. For PTSD only sertraline and paroxetine are approved, alongside trauma-focused psychotherapy; the FDA rejected MDMA-assisted therapy in Aug 2024 and rejected Rexulti plus sertraline on 20 Sep 2025.",
+ "standardOfCareShort": "Generic SSRIs, Spravato, Auvelity, Caplyta",
+ "marketSize": "Spravato sales rose 36% in Q3 2026 (J&J gave no dollar figure in its prepared remarks); Q2 2026 was $584M, about $2.3B annualised. Auvelity sold $207.6M in Q3 2026 (up 53%, about $0.83B annualised). Caplyta, which carries an adjunctive MDD label, reached $1B in the first nine months of 2026 across all indications; Zurzuvae is limited to postpartum depression, and no psychedelic or PTSD-specific brand is yet marketed.",
+ "unmetNeed": "Placebo-adjusted gains on current labels are 3.9 to 4.9 MADRS points with an oral antidepressant background, and roughly one third of patients do not remit (from memory, unverified). TRD patients lack a short-course option, since Spravato needs repeated clinic visits, and PTSD has had no new drug approval in more than 20 years.",
+ "drugs": [
+  {
+   "drug": "psilocybin (COMP360) - TRD",
+   "brand": "COMP360",
+   "company": "Compass Pathways plc",
+   "ticker": "CMPS",
+   "tracked": true,
+   "trackedTicker": "CMPS",
+   "mechanism": "Psilocybin converts to psilocin, a serotonin 5-HT2A receptor agonist.",
+   "modality": "Small molecule, oral",
+   "status": "Filed",
+   "statusDetail": "NDA completed 9 Nov 2026 under a Commissioner's National Priority Voucher (1-2 month target review); no FDA acceptance, advisory committee or action date reported as of 26 Nov 2026. Company guides to launch in H1 2027 after approval; psilocybin is Schedule I and needs DEA rescheduling.",
+   "dosing": "25 mg oral in one monitored multi-hour session with psychological support; COMP006 gave two doses three weeks apart.",
+   "keyTrial": "COMP005 (Phase 3, n=258, 25 mg vs placebo, 2:1) and COMP006 (Phase 3, n=581, 25 mg vs 10 mg vs 1 mg); primary endpoint MADRS change at week 6.",
+   "efficacy": "COMP005: 25 mg beat placebo by 3.6 MADRS points at week 6 (95% CI -5.7 to -1.5, p<0.001). COMP006: 25 mg beat 1 mg by 3.8 points at week 6 and 2.9 at week 9; the company says the effect held to week 26, but durability data past the blinded period are open label.",
+   "safety": "COMP006 to week 26 (25 mg, n=296): any adverse event 94.6% vs 86.7% on 1 mg; serious events 5.7% vs 6.3%; nausea 44.9%, headache 39.9%, anxiety 28.0%, visual hallucination 17.2%. Serious suicidal ideation 1.4% vs 2.8% on 1 mg; one suspected suicide (0.3%) judged unrelated; Jefferies expects a boxed warning and a REMS.",
+   "differentiation": "One or two supervised sessions replace weeks of clinic visits, but the placebo-adjusted effect is no larger than Spravato or Auvelity.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://www.stocktitan.net/news/CMPS/"
+  },
+  {
+   "drug": "psilocybin (COMP360) - PTSD",
+   "brand": "COMP360",
+   "company": "Compass Pathways plc",
+   "ticker": "CMPS",
+   "tracked": true,
+   "trackedTicker": "CMPS",
+   "mechanism": "Psilocybin converts to psilocin, a serotonin 5-HT2A receptor agonist.",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "Phase 2b/3 Redefine (NCT07570654) started 14 Sep 2026 and is recruiting at 20 sites; primary completion estimated Nov 2028, outside this tracker's window.",
+   "dosing": "25 mg or 10 mg oral doses in monitored sessions with psychological support, versus 1 mg.",
+   "keyTrial": "Redefine (COMP202): Phase 2b/3, n=300 planned, 25 mg or 10 mg vs 1 mg, primary endpoint CAPS-5 change at week 8 (25 mg vs 1 mg), with an open-label extension.",
+   "efficacy": "Open-label Phase 2 (n=22, single 25 mg dose, baseline CAPS-5 47.5): CAPS-5 fell 29.9 points at week 4 and 29.5 at week 12; remission (CAPS-5 of 20 or less) 63.6% and 54.5%. No control arm, so no p-value.",
+   "safety": "No serious adverse events and no withdrawals in 22 patients; headache 50%, nausea 36%, crying 27%, fatigue 27% (company figures; the ClinicalTrials.gov table lists headache at 27%); two suicidal ideation events resolved.",
+   "differentiation": "The only psychedelic in PTSD with a 1 mg active-control design, but no controlled data yet.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07570654"
+  },
+  {
+   "drug": "azetukalner",
+   "brand": "",
+   "company": "Xenon Pharmaceuticals Inc.",
+   "ticker": "XENE",
+   "tracked": true,
+   "trackedTicker": "XENE",
+   "mechanism": "Opens Kv7.2/7.3 (KCNQ2/3) potassium channels in reward circuits.",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "X-NOVA2 topline guided for December 2026 (moved up from Q1 2027 in the 9 Nov Q3 report; no topline release on the Xenon page as of 26 Nov); new enrolment in the depression and bipolar depression studies has been voluntarily paused since 17 Sep 2026 over neuropsychiatric adverse events.",
+   "dosing": "20 mg once daily with food.",
+   "keyTrial": "X-NOVA2 (NCT06775379): Phase 3, n=357 enrolled of 450 planned, 20 mg monotherapy vs placebo for 6 weeks, primary endpoint HAM-D17 change at week 6.",
+   "efficacy": "Phase 2 X-NOVA (n=168): MADRS difference at week 6 was -3.04 points (p=0.14, primary missed); HAM-D17 -13.3 vs -10.2 (p=0.04, exploratory). No Phase 3 data yet.",
+   "safety": "Xenon cites neuropsychiatric events in Phase 3 depression and bipolar studies, not seen in Phase 2; one press report names confusion, somnolence, ataxia and rare psychosis. Rates are not disclosed and dosing changes are under evaluation.",
+   "differentiation": "A once-daily pill with a new mechanism and a proposed anhedonia effect, now carrying an undisclosed tolerability question.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://www.stocktitan.net/news/XENE/"
+  },
+  {
+   "drug": "DT120 (LSD, orally disintegrating tablet) - MDD",
+   "brand": "",
+   "company": "Definium Therapeutics, Inc. (formerly MindMed)",
+   "ticker": "DFTX",
+   "tracked": true,
+   "trackedTicker": "DFTX",
+   "mechanism": "Lysergide (LSD), a serotonin 5-HT2A receptor agonist psychedelic.",
+   "modality": "Small molecule, orally disintegrating tablet",
+   "status": "Phase 3",
+   "statusDetail": "Emerge was positive on 22 Jun 2026 and the FDA granted Breakthrough Therapy designation in MDD (Q3 release). The second pivotal study Ascend (NCT07592689, about 165 patients) is recruiting with topline guided for 2027 (registry primary completion Sep 2027); the company guides an NDA filing to 1H 2027 without naming the indication in its Q3 release, and trade press reports generalised anxiety disorder first.",
+   "dosing": "Single 100 ug tablet dissolved on the tongue in a monitored session; in Emerge the mean time to meet discharge criteria was 5.8 hours (median 5.1) and all patients met them by hour 8. Part B is a 40-week open-label extension with redosing by symptom severity.",
+   "keyTrial": "Emerge (NCT06941844): Phase 3, n=149 (75 DT120, 74 placebo), MDD, single 100 ug dose vs placebo at 20 US sites, primary endpoint MADRS change at week 6; antidepressant taper and psychotherapy rules were not confirmed in the release (unverified).",
+   "efficacy": "MADRS fell 13.3 vs 5.2 points, an 8.1-point placebo-adjusted gap at week 6 (p<0.0001, Cohen's d 0.83); gaps were 14.2 at week 1 and 7.3 at week 12 (both p<0.0001). Response (50% reduction) 35% vs 7% and remission (MADRS 12 or less) 24% vs 3% at week 6.",
+   "safety": "Company topline: no serious adverse events, no suicidality signal and low, similar discontinuation between arms (no numbers given); 99% of adverse events were mild to moderate and mostly occurred on dosing day. Arm-level rates of individual events were not published, and no peer-reviewed paper exists yet.",
+   "differentiation": "The largest placebo-adjusted MADRS gap of any drug with Phase 3 depression data on a cross-trial basis, from a single oral dose, but from one 149-patient trial.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://ir.definiumtx.com/news-events/press-releases/detail/232"
+  },
+  {
+   "drug": "DT120 (LSD, orally disintegrating tablet) - PTSD",
+   "brand": "",
+   "company": "Definium Therapeutics, Inc. (formerly MindMed)",
+   "ticker": "DFTX",
+   "tracked": true,
+   "trackedTicker": "DFTX",
+   "mechanism": "Lysergide (LSD), a serotonin 5-HT2A receptor agonist psychedelic.",
+   "modality": "Small molecule, orally disintegrating tablet",
+   "status": "Phase 3",
+   "statusDetail": "Planned, not started: Phase 3 Haven is guided to begin in 2027 (about 200 patients); no patient dosed and no sponsor record on ClinicalTrials.gov as of 26 Nov 2026.",
+   "dosing": "Single 100 ug tablet in a monitored session (as in the MDD and generalised anxiety trials).",
+   "keyTrial": "Haven (planned Phase 3): about 200 patients, 1:1 DT120 100 ug vs placebo, 12-week double-blind plus 40-week extension, primary endpoint CAPS-5 change at week 8.",
+   "efficacy": "No PTSD efficacy data. MDD result (8.1-point MADRS gap) does not transfer to PTSD.",
+   "safety": "No PTSD-specific safety data; see the MDD line for tolerability in Emerge.",
+   "differentiation": "A one-dose psychedelic with a positive Phase 3 in MDD, but no PTSD Phase 2 and a later start than methylone or Compass.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://ir.definiumtx.com/news-events/press-releases/detail/259/definium-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
+  },
+  {
+   "drug": "esketamine",
+   "brand": "Spravato",
+   "company": "Johnson & Johnson",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "NMDA receptor antagonist (S-enantiomer of ketamine).",
+   "modality": "Small molecule, nasal spray",
+   "status": "Approved",
+   "statusDetail": "Approved 2019 for TRD; the current label (updated 22 Sep 2026) covers TRD as monotherapy or with an oral antidepressant, and MDD with acute suicidal ideation or behavior.",
+   "dosing": "56 or 84 mg nasal twice weekly in weeks 1-4, weekly in weeks 5-8, then every 2 weeks or weekly, with at least 2 hours of monitoring per session in a certified REMS setting.",
+   "keyTrial": "Label Study 1: TRD, 4 weeks, Spravato plus a new oral antidepressant vs placebo plus oral antidepressant; Study 3 monotherapy (day 28); Study 2 relapse prevention.",
+   "efficacy": "MADRS change at week 4 was -19.8 vs -15.8, a 4.0-point gap (95% CI -7.3 to -0.6) with an oral antidepressant; monotherapy gaps at day 28 were 5.1 points (56 mg) and 6.8 points (84 mg). Relapse hazard ratio 0.49 in stable remitters and 0.30 in stable responders; in ESCAPE-TRD remission at week 8 was about 27% vs 18% on quetiapine XR (from memory, unverified).",
+   "safety": "Label, TRD plus oral antidepressant: dissociation 41% vs 9%, dizziness 29% vs 8%, nausea 28% vs 9%, sedation 23% vs 9%, blood pressure increase 10% vs 3%. Discontinuation for adverse reactions 4.6% vs 1.4% (adults under 65; 6.2% vs 3.6% in MDD with suicidal ideation); boxed warning (sedation, dissociation, respiratory depression, abuse, suicidality) and REMS.",
+   "differentiation": "The only branded TRD drug with fast onset and a maintenance data set, at the cost of clinic-based dosing.",
+   "annualSalesUSDm": 2336,
+   "salesYear": "Q2 2026 annualised ($584M quarter per Compass company record); Q3 2026 up 36% year on year, dollar figure not published in J&J remarks",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed"
+  },
+  {
+   "drug": "dextromethorphan-bupropion",
+   "brand": "Auvelity",
+   "company": "Axsome Therapeutics",
+   "ticker": "AXSM",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "NMDA receptor antagonist and sigma-1 agonist (dextromethorphan) with CYP2D6 inhibition and norepinephrine-dopamine reuptake inhibition (bupropion).",
+   "modality": "Small molecule, oral tablet",
+   "status": "Approved",
+   "statusDetail": "Approved Aug 2022 for MDD; label (revised Aug 2026) also covers agitation associated with Alzheimer's dementia, launched June 2026. Generic litigation was not checked.",
+   "dosing": "45 mg/105 mg once daily, then twice daily from day 4, at least 8 hours apart; no clinic visit.",
+   "keyTrial": "Label Study 1 (GEMINI): MDD, 6 weeks, vs placebo (n=156 vs 162 in the primary analysis); Study 2 vs bupropion SR.",
+   "efficacy": "MADRS change at week 6 was -15.9 vs -12.1, a 3.9-point gap (95% CI -6.4 to -1.4), also significant at weeks 1 and 2. In Study 2 the label reports no numeric gap and states only that dextromethorphan contributes to the effect versus bupropion alone.",
+   "safety": "Label, MDD: dizziness 16% vs 6%, headache 8% vs 4%, diarrhea 7% vs 3%, somnolence 7% vs 3%, dry mouth 6% vs 2%, sexual dysfunction 6% vs 0%, hyperhidrosis 5% vs 0%. Discontinuation for adverse reactions 4% vs 0%; boxed warning for suicidality in young people (standard antidepressant class warning).",
+   "differentiation": "An oral once-or-twice-daily pill with no clinic visit and a 53% year-on-year sales increase in Q3 2026.",
+   "annualSalesUSDm": 830,
+   "salesYear": "Q3 2026 annualised (US$207.6M quarter)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=dcefda7c-9a68-278e-e053-2995a90aec79&type=display"
+  },
+  {
+   "drug": "lumateperone",
+   "brand": "Caplyta",
+   "company": "Johnson & Johnson (via Intra-Cellular Therapies)",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Serotonin 5-HT2A antagonist with dopamine receptor modulation (atypical antipsychotic).",
+   "modality": "Small molecule, oral capsule",
+   "status": "Approved",
+   "statusDetail": "Initial US approval 2019 (schizophrenia); adjunctive MDD indication added Nov 2025 per the label's change history (label revised Apr 2026).",
+   "dosing": "42 mg once daily with antidepressant therapy; no clinic visit.",
+   "keyTrial": "Label Studies 6 and 7: adjunctive MDD, 6 weeks, Caplyta 42 mg plus antidepressant vs placebo plus antidepressant (n=239 vs 242 and 232 vs 237).",
+   "efficacy": "MADRS change at week 6 favoured Caplyta by 4.9 points (95% CI -6.38 to -3.44) in Study 6 and 4.5 points (95% CI -6.03 to -3.02) in Study 7.",
+   "safety": "Pooled adjunctive MDD trials (n=483 vs 481): headache 19% vs 13%, dizziness 17% vs 5%, dry mouth 13% vs 3%, somnolence 12% vs 2%, nausea 9% vs 4%, fatigue 8% vs 2%. No single reaction led to discontinuation above 2%; boxed warnings for mortality in elderly dementia-related psychosis and for suicidal thoughts in young people.",
+   "differentiation": "Label MADRS gaps (4.5 to 4.9) are larger than Auvelity's and Spravato's with an oral antidepressant, and Caplyta is the adjunctive benchmark for azetukalner and HLP003; Spravato monotherapy gaps (5.1 to 6.8) are larger still on a cross-trial basis.",
+   "annualSalesUSDm": 1333,
+   "salesYear": "9M 2026 annualised (J&J: $1B year to date, all indications; derived, so a floor)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db730b06-6351-47fd-8183-e61e61bbead5&type=display"
+  },
+  {
+   "drug": "midomafetamine (MDMA-assisted therapy)",
+   "brand": "",
+   "company": "Resilient Pharmaceuticals (formerly Lykos Therapeutics)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Releases serotonin, norepinephrine and dopamine; used with manualised psychotherapy.",
+   "modality": "Small molecule, oral, combined with psychotherapy",
+   "status": "Filed",
+   "statusDetail": "Complete response letter Aug 2024; Psychedelic Alpha reported a resubmission about 9 Aug 2026 without a new Phase 3 trial. Neither the company nor the FDA has confirmed the filing or its acceptance, so this status rests on one trade report.",
+   "dosing": "Three full-day MDMA sessions about four weeks apart with preparatory and integration therapy.",
+   "keyTrial": "MAPP1 (n=90) and MAPP2 (n=104), Phase 3, MDMA vs placebo with identical therapy, CAPS-5 primary endpoint.",
+   "efficacy": "MAPP2: CAPS-5 change -23.7 vs -14.8 (8.9-point gap derived from the means, p<0.001, d=0.7). MAPP1 completers: -24.4 vs -13.9 (10.5 points derived, p<0.0001, d=0.91).",
+   "safety": "MAPP2: severe treatment-emergent events 9.4% vs 3.9%; no deaths or serious events. The 2024 FDA letter asked for more on durability, safety characterisation and functional unblinding.",
+   "differentiation": "The largest controlled PTSD effect on file, but with functional unblinding and a prior rejection.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://healingmaps.com/mdma-ptsd-nda-resubmitted-fda-resilient/"
+  },
+  {
+   "drug": "psilocybin (Usona, PSIL201)",
+   "brand": "",
+   "company": "Usona Institute",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Serotonin 5-HT2A receptor agonist.",
+   "modality": "Small molecule, oral",
+   "status": "Filed",
+   "statusDetail": "Psychedelic Alpha reported the NDA complete on 2 Nov 2026 under a national priority voucher (24 Apr 2026); a citizen petition filed 17 Nov lists it among pending applications, but Usona declined to comment and FDA acceptance is unconfirmed.",
+   "dosing": "Single 25 mg oral dose with psychosocial support.",
+   "keyTrial": "uAspire (NCT06308653): Phase 3, n=238, MDD, 25 mg vs 5 mg vs placebo, primary endpoint MADRS change at day 43; primary completion 5 Jan 2026.",
+   "efficacy": "No Phase 3 results published; the registry (updated 24 Nov 2026) shows no posted results.",
+   "safety": "No Phase 3 safety data published.",
+   "differentiation": "A non-profit with a possible MDD label broader than TRD, reportedly filed on a single Phase 3 with no public data.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06308653"
+  },
+  {
+   "drug": "HLP003 (deuterated psilocin analog)",
+   "brand": "",
+   "company": "Helus Pharma (formerly Cybin)",
+   "ticker": "HELP",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Deuterated psilocin analog; serotonin 5-HT2A receptor agonist.",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "APPROACH read out 16 Nov 2026; second pivotal study EMBRACE (NCT06793397, n=330 planned) due 4Q 2027 per the company (registry primary completion Jun 2027); marketing application targeted for 2028. Breakthrough Therapy Designation.",
+   "dosing": "Two dosing sessions about three weeks apart with psychological support in EMBRACE (8 mg or 16 mg); the APPROACH regimen was not confirmed.",
+   "keyTrial": "APPROACH: Phase 3, n=223, adjunctive MDD, HLP003 vs placebo, primary endpoint MADRS at week 6.",
+   "efficacy": "MADRS fell 19.5 vs 11.9 points, a 7.6-point placebo-adjusted gap at week 6 (p<0.0001); gaps of 5.0 at day 2 and 7.0 at week 12 (company topline, full data not published).",
+   "safety": "Mostly mild-to-moderate dosing-day events; three treatment-related serious adverse events; no new safety signals reported by the company.",
+   "differentiation": "A 7.6-point gap in adjunctive MDD, close to DT120's 8.1 in monotherapy MDD and about double the approved drugs on a cross-trial basis, but with three treatment-related serious events.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://www.stocktitan.net/news/HELP/"
+  },
+  {
+   "drug": "methylone (TSND-201)",
+   "brand": "",
+   "company": "Otsuka Pharmaceutical (acquired Transcend Therapeutics)",
+   "ticker": "OTSKY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Serotonin-norepinephrine-dopamine releaser and reuptake inhibitor (entactogen).",
+   "modality": "Small molecule, oral capsule",
+   "status": "Phase 3",
+   "statusDetail": "EMPOWER-1 (NCT07456696) started 2 Apr 2026; primary completion estimated Dec 2027. National priority voucher (Apr 2026); Otsuka completed the Transcend acquisition on 15 Jun 2026.",
+   "dosing": "Oral capsules once weekly for 4 weeks at one of two dose levels, no extended therapy session.",
+   "keyTrial": "EMPOWER-1: Phase 3, n=300 planned, two dose levels vs placebo (1:1:1), primary endpoint CAPS-5 change up to week 12.",
+   "efficacy": "No Phase 3 data yet.",
+   "safety": "No Phase 3 safety data yet.",
+   "differentiation": "A short-acting, capsule-based PTSD option without a long therapy session, and the PTSD pipeline leader by timing.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07456696"
+  },
+  {
+   "drug": "liafensine",
+   "company": "Denovo Biopharma LLC",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Oral antidepressant candidate developed with a DGM4 genotype biomarker to select responders (registry title: biomarker-guided TRD study); pharmacological class not confirmed on a page opened today.",
+   "modality": "Small molecule, oral",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2b ENLIGHTEN (NCT05113771) completed 5 Mar 2024; results posted to ClinicalTrials.gov on 15 May 2025 (record last updated that day, so older than one year). A ClinicalTrials.gov query run on 27 Nov 2026 returns no other liafensine study, so no Phase 3 registration was found. A web search surfaced only a June 2025 company description of the drug as Phase 3-ready; current development status is unconfirmed from a page dated within the last year. The company's pages dated 3 Jun 2026 describe it as Phase 3 stage, but no Phase 3 trial is registered as of 27 Nov 2026.",
+   "dosing": "1 mg or 2 mg once daily for 6 weeks.",
+   "keyTrial": "ENLIGHTEN (NCT05113771): Phase 2b, randomised 1:1:1, placebo-controlled, biomarker-guided; 197 randomised adults with TRD (65 on 1 mg, 65 on 2 mg, 67 on placebo; 196 dosed); primary analysis in DGM4-positive patients, MADRS change to Day 42.",
+   "efficacy": "In DGM4-positive patients, MADRS change was -15.4 (1 mg) and -15.5 (2 mg) vs -11.0 on placebo at Day 42; pooled liafensine (123) vs placebo (63) LS mean difference -4.4 (95% CI -7.6 to -1.3, p=0.0056). Per-dose differences and the all-comer result were not posted.",
+   "safety": "Any other adverse event 36/65 (1 mg), 37/64 (2 mg), 38/67 (placebo); serious events 0, 3 and 2; one death on 2 mg. Serious events on 2 mg included ankle, hip and rib fractures and a spontaneous abortion.",
+   "differentiation": "Once-daily oral pill with no session or monitoring, and a genetic biomarker (DGM4) to enrich responders; the 4.4-point gap is in the biomarker-selected subgroup only, so it does not apply to unselected TRD.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05113771",
+   "_phase2Sweep": true
+  },
+  {
+   "drug": "CLE-100 (oral esketamine)",
+   "company": "Clexio Biosciences Ltd.",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Oral formulation of esketamine, an NMDA receptor antagonist (registry title: CLE-100 (oral esketamine)).",
+   "modality": "Small molecule, oral tablet",
+   "status": "Phase 2",
+   "statusDetail": "Two Phase 2 trials are complete: CLEO (NCT04103892, completed Oct 2022, results posted 24 Sep 2025) and SOLEO (NCT06340958, completed 25 Nov 2025, results posted 23 Jun 2026). No Phase 3 registration or current sponsor plan was found or verified.",
+   "dosing": "One tablet once daily for 4 weeks as an add-on to the current antidepressant; tablet strength not stated in the registry.",
+   "keyTrial": "SOLEO (NCT06340958): Phase 2, randomised, parallel, placebo-controlled, adjunctive, adults with MDD and inadequate response to at least 2 antidepressants in the current episode (MADRS 24 or higher); 99 patients (50 CLE-100, 49 placebo); primary endpoint MADRS change at Day 29.",
+   "efficacy": "SOLEO MADRS LS mean difference vs placebo -2.96 (95% CI -7.01 to 1.09, p=0.15, primary endpoint missed; -11.66 vs -8.70). In the earlier CLEO trial (Part B, n=70 vs 55) the primary difference was -1.26 (95% CI -4.60 to 2.09, p=0.46, missed).",
+   "safety": "SOLEO: other adverse events in 20/50 vs 4/49; nausea 9/50 vs 0/49, dizziness 9/50 vs 2/49, headache 6 vs 1, dissociation 5/50 vs 1/49; one serious event (increased transaminases) on CLE-100 vs none on placebo.",
+   "differentiation": "At-home oral esketamine that would avoid the Spravato clinic and monitoring requirement, but both Phase 2 trials missed their primary endpoint and the gap does not reach the drug to beat.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06340958",
+   "_phase2Sweep": true
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted change in MADRS total score at the primary endpoint (points, day 28 to week 6)",
+   "unit": "points",
+   "higherIsBetter": true,
+   "caveat": "Populations differ (TRD vs MDD, monotherapy vs adjunctive), timepoints run from day 28 to week 6, and psychedelic trials risk functional unblinding. DT120 and HLP003 are company toplines (no peer-reviewed paper); DT120 comes from one 149-patient trial. The Caplyta value averages two label studies (4.9 and 4.5); Spravato is shown with an oral antidepressant (monotherapy gaps were 5.1 and 6.8); the azetukalner value is a Phase 2 result that missed its primary endpoint. COMP006 (3.8 vs 1 mg) is excluded because its control is active. Liafensine (biomarker-positive patients only) and CLE-100 were added by the Phase 2 sweep; GH001 is left out because its only placebo-controlled figure is at day 8.",
+   "values": [
+    {
+     "drug": "DT120 (LSD, orally disintegrating tablet) - MDD",
+     "value": 8.1,
+     "note": "Emerge Phase 3, MDD, single 100 ug dose, week 6, n=149, company topline"
+    },
+    {
+     "drug": "HLP003 (deuterated psilocin analog)",
+     "value": 7.6,
+     "note": "APPROACH Phase 3, adjunctive MDD, week 6, n=223, company topline"
+    },
+    {
+     "drug": "lumateperone",
+     "value": 4.7,
+     "note": "Label Studies 6 and 7, adjunctive MDD, week 6; mean of 4.9 and 4.5"
+    },
+    {
+     "drug": "esketamine",
+     "value": 4,
+     "note": "Label Study 1, TRD plus oral antidepressant, day 28"
+    },
+    {
+     "drug": "dextromethorphan-bupropion",
+     "value": 3.9,
+     "note": "Label Study 1 (GEMINI), MDD, week 6"
+    },
+    {
+     "drug": "psilocybin (COMP360) - TRD",
+     "value": 3.6,
+     "note": "COMP005, TRD, single 25 mg dose vs placebo, week 6"
+    },
+    {
+     "drug": "azetukalner",
+     "value": 3.04,
+     "note": "Phase 2 X-NOVA, 20 mg, week 6, p=0.14 (primary missed)"
+    },
+    {
+     "drug": "liafensine",
+     "value": 4.4,
+     "note": "Phase 2b ENLIGHTEN, week 6, biomarker-positive (DGM4) patients only, 123 vs 63 placebo, doses pooled; no result for all patients",
+     "_phase2Sweep": true
+    },
+    {
+     "drug": "CLE-100 (oral esketamine)",
+     "value": 2.96,
+     "note": "Phase 2 SOLEO, n=99 (50 vs 49), Day 29; primary endpoint missed (p=0.15)",
+     "_phase2Sweep": true
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "CMPS",
+   "assetId": "comp360-treatment-resistant-depression",
+   "drug": "psilocybin (COMP360) - TRD",
+   "verdict": "Comparable",
+   "summary": "COMP360 has two positive Phase 3 trials and a completed NDA with a priority voucher, so it is among the first two psychedelics at the FDA alongside Usona's reported filing. Its 3.6-point placebo-adjusted MADRS gap is similar to Spravato (4.0) and Auvelity (3.9) and well below DT120's 8.1 in MDD, and its main edge, fewer treatment sessions, depends on durability that is so far open label beyond week 26.",
+   "efficacyVs": "3.6 points at week 6 (COMP005) vs 4.0 for Spravato at day 28, 3.9 for Auvelity and 4.5 to 4.9 for adjunctive Caplyta at week 6; DT120 (8.1) and HLP003 (7.6) are company toplines in MDD populations, not TRD. Durability past week 26 is open label, and 58% of the COMP006 25 mg arm was retreated.",
+   "safetyVs": "Hallucination 17.2%, nausea 44.9% and anxiety 28.0%, with serious events 5.7% vs 6.3% on 1 mg; analysts expect a boxed warning and REMS. Spravato already carries a boxed warning, a REMS and 41% dissociation, so the safety burden looks similar rather than worse; DT120 reported no serious events in Emerge, but without arm-level rates.",
+   "convenienceVs": "One or two multi-hour supervised sessions per course versus Spravato's twice-weekly first month of 2-hour visits and then weekly or biweekly dosing, and versus a daily pill for Auvelity. Clinic capacity and monitoring still apply, and DT120's single-session tablet is comparable in format.",
+   "timingAndCommercial": "The voucher targets a decision 1-2 months after the 9 Nov 2026 submission, but no acceptance is reported; Compass guides to launch in H1 2027 after DEA rescheduling. Spravato sales grew 36% in Q3 2026, which shows clinic-based demand; Usona's reported single-trial MDD NDA could reach the market alongside Compass with a broader label, Definium plans its first LSD NDA for 1H 2027, and Compass sells alone with no partner.",
+   "whatWouldChangeView": "A label limited by REMS or boxed-warning terms, a Usona approval with an MDD label, COMP006 52-week data, a price benchmark, a head-to-head against Spravato, or a replicated 8-point DT120 effect in Ascend would move the view up or down."
+  },
+  {
+   "ticker": "CMPS",
+   "assetId": "comp360-ptsd",
+   "drug": "psilocybin (COMP360) - PTSD",
+   "verdict": "Too early to call",
+   "summary": "The only data are an open-label Phase 2 in 22 patients, so there is nothing controlled to compare with MDMA, methylone or brexpiprazole plus sertraline. Redefine is registration-enabling but completes in Nov 2028, behind methylone EMPOWER-1 (Dec 2027) and the MDMA resubmission.",
+   "efficacyVs": "Open-label CAPS-5 fell 29.9 points at week 4, larger than the 8.9-point controlled gap for MDMA in MAPP2 (-23.7 vs -14.8), but the two are not comparable because the Phase 2 has no control arm.",
+   "safetyVs": "No serious events in 22 patients, against severe events in 9.4% of MDMA patients in MAPP2; the sample is too small to rank.",
+   "convenienceVs": "Oral 25 mg sessions are shorter than the three full-day MDMA sessions, but methylone is a once-weekly capsule with no extended session.",
+   "timingAndCommercial": "Compass would be third or later to a psychedelic or entactogen PTSD label. Only sertraline and paroxetine are approved today, so a first-in-class win still matters; DT120 in PTSD starts later still (Haven planned for 2027).",
+   "whatWouldChangeView": "A positive controlled Redefine readout (Nov 2028 primary completion), MDMA approval, or a positive EMPOWER-1 readout that resets the efficacy bar."
+  },
+  {
+   "ticker": "XENE",
+   "assetId": "azetukalner-mdd",
+   "drug": "azetukalner",
+   "verdict": "Behind",
+   "summary": "Azetukalner has no positive primary endpoint in depression, a 3.04-point Phase 2 MADRS gap below Spravato (4.0), Auvelity (3.9), Caplyta (4.5 to 4.9) and DT120 (8.1), and an unexplained neuropsychiatric safety pause. The cross-trial comparison is weak because the Phase 2 enrolled 168 patients, so X-NOVA2 in December 2026 decides the call.",
+   "efficacyVs": "Phase 2 MADRS gap of 3.04 points at week 6 (p=0.14) is below the approved drugs' 3.9 to 4.9 points and far below the 7.6 to 8.1 points reported for HLP003 and DT120, and the HAM-D17 benefit (p=0.04) was exploratory.",
+   "safetyVs": "Xenon paused new enrolment over neuropsychiatric events (confusion, somnolence, ataxia and rare psychosis per one press report) with no rates disclosed; Auvelity's discontinuation rate is 4% and Spravato's 4.6%, so a higher rate would remove the tolerability edge over atypical antipsychotics.",
+   "convenienceVs": "Once-daily oral dosing with food is as easy as Auvelity and far easier than Spravato's clinic visits.",
+   "timingAndCommercial": "Even with a positive December topline, an MDD filing is unlikely before 2028, long after Auvelity (2022), Exxua and Caplyta adjunct are established, and Neurocrine's osavampator and J&J's seltorexant read out in 2027. Xenon owns worldwide rights, and its first NDA is for focal seizures (submitted Sep 2026).",
+   "whatWouldChangeView": "A clean positive X-NOVA2 readout with adverse-event rates in line with Auvelity would lift it to Comparable; a failed trial or a high psychiatric-event rate would end the depression program."
+  },
+  {
+   "ticker": "DFTX",
+   "assetId": "dt120-mdd",
+   "drug": "DT120 (LSD, orally disintegrating tablet) - MDD",
+   "verdict": "Differentiated",
+   "summary": "DT120 reported the largest placebo-adjusted MADRS gap of any depression drug with Phase 3 data (8.1 points at week 6 after one dose) and a clean topline safety statement, but it rests on one 149-patient company-reported trial. Ascend (2027) and an NDA guided for 1H 2027 decide whether it becomes the efficacy leader.",
+   "efficacyVs": "8.1 points vs 3.6 for COMP360 (COMP005), 4.0 for Spravato, 3.9 for Auvelity, 4.5 to 4.9 for Caplyta and 7.6 for HLP003 (company topline), but Emerge was monotherapy in MDD, not TRD or adjunctive. The gap narrowed from 14.2 at week 1 to 7.3 at week 12, 24% reached remission, and functional unblinding is a risk that Ascend's 50 ug control arm is meant to reduce.",
+   "safetyVs": "No serious adverse events, no suicidality signal and similar discontinuation between arms in Part A, with 99% of events mild to moderate and mostly on dosing day; against COMP360's 17.2% hallucinations and Spravato's boxed warning. Arm-level event rates are unpublished and the FDA has not said what REMS or label terms apply to LSD, so the safety comparison is incomplete.",
+   "convenienceVs": "One tablet in a single supervised session (mean 5.8 hours to discharge criteria, all cleared by hour 8) versus Spravato's repeated 2-hour clinic visits and a daily pill for Auvelity. COMP360's session length was not verified here, so a head-to-head on chair time is open.",
+   "timingAndCommercial": "The NDA is guided for 1H 2027 without a named indication in the company release (trade press says generalised anxiety disorder first), behind Compass (filed 9 Nov 2026 with a priority voucher) and Usona in MDD. It holds Breakthrough Therapy designation in MDD, $1.05B of cash funds operations into 2030, and Definium owns worldwide rights with no partner.",
+   "whatWouldChangeView": "Ascend replicating an effect near 8 points against a 50 ug control, arm-level adverse event data, whether MDD or generalised anxiety goes into the first NDA, the REMS terms set for COMP360 and Usona, or a failed Ascend would move the verdict."
+  },
+  {
+   "ticker": "DFTX",
+   "assetId": "dt120-ptsd",
+   "drug": "DT120 (LSD, orally disintegrating tablet) - PTSD",
+   "verdict": "Too early to call",
+   "summary": "There is no PTSD efficacy or safety data, no Phase 2 and no started Phase 3, so nothing can be compared with MDMA or methylone. Haven is planned for 2027, which puts a readout well behind EMPOWER-1 and Redefine.",
+   "efficacyVs": "No data. The controlled PTSD benchmarks are MDMA at 8.9 CAPS-5 points (MAPP2) and brexpiprazole plus sertraline at 5.6 (JAMA Psychiatry trial; the FDA issued a complete response letter on 20 Sep 2025); DT120's MDD result does not transfer.",
+   "safetyVs": "No PTSD safety data. Emerge in MDD reported no serious events, but trauma populations were not studied.",
+   "convenienceVs": "A single tablet and one session would be simpler than MDMA's three full-day sessions and comparable to COMP360, while methylone is a weekly capsule with no extended session.",
+   "timingAndCommercial": "Haven has not started (2027 start guided, 200 patients, CAPS-5 at week 8), so a PTSD label is unlikely before 2029. Only sertraline and paroxetine are approved, and the cash position funds the program into 2030.",
+   "whatWouldChangeView": "Haven starting on schedule, an MDMA approval that sets the PTSD psychedelic template, or a positive EMPOWER-1 or Redefine readout that raises the bar."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-15",
+   "dateLabel": "Q4 2026",
+   "company": "AtaiBeckley (Eli Lilly acquisition announced 16 Jul 2026, close expected Q3 2026; closing not confirmed in pages read)",
+   "drug": "VLS-01 (buccal DMT)",
+   "event": "Phase 2b Elumina topline in TRD (n=156, last patient dosed 6 Jul 2026), with a Phase 3 MDD program planned.",
+   "whyItMatters": "A positive short-session psychedelic result would add a shorter-duration TRD competitor to COMP360 and DT120."
+  },
+  {
+   "date": "2026-12-30",
+   "dateLabel": "Dec 2026 (primary completion, estimate)",
+   "company": "Johnson & Johnson",
+   "drug": "seltorexant",
+   "event": "Estimated primary completion of Phase 3 adjunctive MDD study NCT06559306 (n=752, MADRS at day 43); a second Phase 3 (NCT07573176) runs to 2028; no filing found.",
+   "whyItMatters": "A selective orexin antagonist for MDD with insomnia would compete for the adjunctive niche that azetukalner targets."
+  },
+  {
+   "date": "2027-01-31",
+   "dateLabel": "Dec 2026 to Q1 2027 (estimate)",
+   "company": "Usona Institute",
+   "drug": "psilocybin (Usona, PSIL201)",
+   "event": "FDA acceptance and action on the psilocybin MDD NDA reported complete on 2 Nov 2026; a citizen petition filed 17 Nov lists it among pending applications, but neither Usona nor the FDA has confirmed. The date is an estimate, not an FDA-stated action date.",
+   "whyItMatters": "A first psilocybin approval with a broader MDD label would take first-mover status and pricing leverage from Compass's TRD label and set the template for DT120's MDD filing."
+  },
+  {
+   "date": "2027-02-09",
+   "dateLabel": "About Feb 2027 (estimate)",
+   "company": "Resilient Pharmaceuticals",
+   "drug": "midomafetamine (MDMA-assisted therapy)",
+   "event": "FDA acceptance and action on the MDMA PTSD resubmission reported about 9 Aug 2026; a 6-month clock would end about Feb 2027 if accepted as a class 2 resubmission (assumption; acceptance not confirmed).",
+   "whyItMatters": "An approval would set the first psychedelic-assisted PTSD label and REMS template, ahead of COMP360 and DT120 in PTSD."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "company": "GH Research",
+   "drug": "GH001 (inhaled mebufotenin, 5-MeO-DMT)",
+   "event": "End-of-Phase 2 meeting with the FDA, with pivotal TRD trials to follow (earlier 2026 pivotal start target dropped in the 13 Nov update); Phase 2b showed a 15.5-point placebo-adjusted MADRS gap at day 8 (company).",
+   "whyItMatters": "A pivotal TRD program for a minutes-long psychedelic session would add a faster-session rival to COMP360 and DT120."
+  },
+  {
+   "date": "2027-07-31",
+   "dateLabel": "Jul 2027 (primary completion, estimate)",
+   "company": "Neurocrine Biosciences",
+   "drug": "osavampator (AMPA potentiator)",
+   "event": "Phase 3 adjunctive MDD study NCT06963021 (n=200, MADRS at day 56) reaches primary completion; Neurocrine guides to Phase 3 depression readouts in 2027.",
+   "whyItMatters": "A positive oral adjunctive MDD result would compete directly with azetukalner and HLP003 for the adjunctive niche."
+  },
+  {
+   "date": "2027-12-15",
+   "dateLabel": "Q4 2027",
+   "company": "Helus Pharma",
+   "drug": "HLP003 (deuterated psilocin analog)",
+   "event": "Second pivotal study EMBRACE (n=330) readout guided for 4Q 2027 (the registry lists primary completion Jun 2027), with an NDA targeted for 2028.",
+   "whyItMatters": "Confirming the 7.6-point gap would put HLP003 level with DT120 as the efficacy leader among psychedelics in MDD."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "Dec 2027 (primary completion, estimate)",
+   "company": "Otsuka Pharmaceutical",
+   "drug": "methylone (TSND-201)",
+   "event": "EMPOWER-1 Phase 3 primary completion in PTSD (n=300, CAPS-5 up to week 12), nearly a year before Compass's Redefine.",
+   "whyItMatters": "A positive capsule-based result would put a second novel PTSD option ahead of COMP360 and DT120 in PTSD."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Compass Pathways press release index (NDA completion 9 Nov 2026, conference notices to 19 Nov)",
+   "date": "2026.11.19",
+   "url": "https://www.stocktitan.net/news/CMPS/"
+  },
+  {
+   "name": "Xenon Pharmaceuticals press release index (pause, X-NOVA2 timing, Q3 report 9 Nov)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/XENE/"
+  },
+  {
+   "name": "Definium Therapeutics press release index (Panorama, Emerge, NDA timing)",
+   "date": "2026.11.23",
+   "url": "https://www.stocktitan.net/news/DFTX/"
+  },
+  {
+   "name": "Definium: positive topline Phase 3 Emerge study of DT120 ODT in MDD",
+   "date": "2026.06.22",
+   "url": "https://ir.definiumtx.com/news-events/press-releases/detail/232"
+  },
+  {
+   "name": "Definium: topline Phase 3 data in GAD and MDD at NEI Fall Congress (study designs)",
+   "date": "2026.11.04",
+   "url": "https://ir.definiumtx.com/news-events/press-releases/detail/257/definium-therapeutics-presents-topline-phase-3-data-for-dt120-odt-in-generalized-anxiety-disorder-and-major-depressive-disorder-at-2026-nei-fall-congress"
+  },
+  {
+   "name": "Definium: third quarter 2026 results (NDA 1H 2027, Haven 2027, BTD in MDD, cash $1.05B)",
+   "date": "2026.11.09",
+   "url": "https://ir.definiumtx.com/news-events/press-releases/detail/259/definium-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
+  },
+  {
+   "name": "Healio on Emerge: improvements in depression persist through 12 weeks with one dose of lysergide",
+   "date": "2026.07.09",
+   "url": "https://www.healio.com/news/psychiatry/20260709/improvements-in-depression-persist-through-12-weeks-with-one-dose-of-lysergide"
+  },
+  {
+   "name": "ClinicalTrials.gov DT120 study list (Ascend NCT07592689)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=DT120&pageSize=20"
+  },
+  {
+   "name": "Axsome press release index (Auvelity Q3 2026 sales)",
+   "date": "2026.11.19",
+   "url": "https://www.stocktitan.net/news/AXSM/"
+  },
+  {
+   "name": "Helus Pharma press release index (HLP003 APPROACH topline)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/HELP/"
+  },
+  {
+   "name": "AtaiBeckley press release index (BPL-003, VLS-01, Lilly acquisition)",
+   "date": "2026.07.16",
+   "url": "https://www.stocktitan.net/news/ATAI/"
+  },
+  {
+   "name": "GH Research press release index (GH001 timeline, Q3 2026)",
+   "date": "2026.11.13",
+   "url": "https://www.stocktitan.net/news/GHRS/"
+  },
+  {
+   "name": "Neurocrine Biosciences press release index (osavampator Phase 3 timing)",
+   "date": "2026.11.02",
+   "url": "https://www.stocktitan.net/news/NBIX/"
+  },
+  {
+   "name": "Neumora press release index (navacaprant discontinued)",
+   "date": "2026.06.15",
+   "url": "https://www.stocktitan.net/news/NMRA/"
+  },
+  {
+   "name": "J&J Q3 2026 CEO and CFO prepared remarks (Spravato up 36%, Caplyta $1B year to date)",
+   "date": "2026.10.13",
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-q3-2026-earnings-ceo-and-cfo-prepared-remarks/"
+  },
+  {
+   "name": "SPRAVATO prescribing information, DailyMed",
+   "date": "2026.09.22",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed"
+  },
+  {
+   "name": "AUVELITY prescribing information, DailyMed",
+   "date": "2026.08.17",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=dcefda7c-9a68-278e-e053-2995a90aec79&type=display"
+  },
+  {
+   "name": "CAPLYTA prescribing information, DailyMed",
+   "date": "2026.04.30",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db730b06-6351-47fd-8183-e61e61bbead5&type=display"
+  },
+  {
+   "name": "ZURZUVAE label, DailyMed (postpartum depression only)",
+   "date": "2026.11.19",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=zuranolone"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06308653 (Usona uAspire)",
+   "date": "2026.11.24",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06308653"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07570654 (COMP360 PTSD Redefine)",
+   "date": "2026.11.12",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07570654"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07456696 (methylone EMPOWER-1)",
+   "date": "2026.09.17",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07456696"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06941844 (DT120 Emerge, MDD)",
+   "date": "2026.08.28",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06941844"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06793397 (HLP003/CYB003 EMBRACE)",
+   "date": "2026.11.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06793397"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06963021 (osavampator adjunctive MDD)",
+   "date": "2026.11.19",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06963021"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06559306 (seltorexant adjunctive MDD with insomnia symptoms)",
+   "date": "2026.11.03",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06559306"
+  },
+  {
+   "name": "Mitchell et al, MDMA-assisted therapy for PTSD, Nat Med 2023 (MAPP2), PubMed 37709999",
+   "date": "2023.09.14",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37709999/"
+  },
+  {
+   "name": "Mitchell et al, MDMA-assisted therapy for PTSD, Nat Med 2021 (MAPP1), PubMed 33972795",
+   "date": "2021.05.10",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33972795/"
+  },
+  {
+   "name": "Brexpiprazole plus sertraline in PTSD, JAMA Psychiatry, PubMed 39693081",
+   "date": "2024.12.19",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39693081/"
+  },
+  {
+   "name": "Otsuka news release list (Transcend acquisition completed 15 Jun 2026; brexpiprazole PTSD complete response letter 20 Sep 2025)",
+   "date": "2026.06.15",
+   "url": "https://www.otsuka.co.jp/en/company/newsreleases/"
+  },
+  {
+   "name": "Healing Maps on the MDMA resubmission by Resilient",
+   "date": "2026.08.10",
+   "url": "https://healingmaps.com/mdma-ptsd-nda-resubmitted-fda-resilient/"
+  },
+  {
+   "name": "Drug Discovery Trends on Compass filing and rivals",
+   "date": "2026.11.09",
+   "url": "https://www.drugdiscoverytrends.com/psychedelic-pioneer-compass-files-for-fda-approval-as-rivals-close-in/"
+  },
+  {
+   "name": "Psychedelic Alpha on FDA priority vouchers for Otsuka, Compass and Usona",
+   "date": "2026.04.24",
+   "url": "https://psychedelicalpha.com/news/breaking-fda-awards-priority-review-vouchers-to-otsuka-compass-and-usona"
+  },
+  {
+   "name": "Psychedelic Alpha on the citizen petition against Usona's psilocybin application",
+   "date": "2026.11.22",
+   "url": "https://psychedelicalpha.com/news/similarly-situated-anonymous-citizen-petition-takes-aim-at-usonas-psilocybin-application/"
+  },
+  {
+   "name": "NIMH major depression statistics (2021 data)",
+   "url": "https://www.nimh.nih.gov/health/statistics/major-depression"
+  },
+  {
+   "name": "NIMH PTSD statistics",
+   "url": "https://www.nimh.nih.gov/health/statistics/post-traumatic-stress-disorder-ptsd"
+  },
+  {
+   "name": "JAMA Psychiatry GH001 vs placebo in TRD (PubMed 41879760)",
+   "date": "2026.06.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41879760&rettype=abstract&retmode=text"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05800860 (GH001 Phase 2b)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05800860"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05113771 (liafensine ENLIGHTEN)",
+   "date": "2025.05.15",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05113771"
+  },
+  {
+   "name": "ClinicalTrials.gov liafensine search",
+   "date": "2026.11.27",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=liafensine&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06309277 (blixeprodil)",
+   "date": "2026.05.08",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06309277"
+  },
+  {
+   "name": "Gilgamesh blixeprodil Phase 2a press release (BioSpace)",
+   "date": "2026.01.06",
+   "url": "https://www.biospace.com/press-releases/gilgamesh-pharma-announces-positive-topline-phase-2a-results-for-blixeprodil-gm-1020-in-major-depressive-disorder"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06340958 (CLE-100 SOLEO)",
+   "date": "2026.06.23",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06340958"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04103892 (CLE-100 CLEO)",
+   "date": "2025.10.14",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04103892"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03866174 (Usona psilocybin Phase 2, niacin active comparator; value dropped)",
+   "date": "2026.04.22",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03866174"
+  },
+  {
+   "name": "BPL-003 JAMA Phase 2b abstract (PubMed 42931733)",
+   "date": "2026.10.26",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42931733&rettype=abstract&retmode=text"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05870540 (BPL-003 Phase 2b)",
+   "date": "2026.09.10",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05870540"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06236880 (bretisilocin GM-2505 Phase 2a)",
+   "date": "2026.10.19",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06236880"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06280235 (BI 1569912)",
+   "date": "2026.03.27",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06280235"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06558344 (BI 1569912)",
+   "date": "2026.05.22",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06558344"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06342310 (RE104 postpartum)",
+   "date": "2026.05.14",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06342310"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07002034 (RE104 adjustment disorder)",
+   "date": "2026.11.10",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07002034"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05203341 (osavampator SAVITRI)",
+   "date": "2025.01.15",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05203341"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06524830 (VLS-01 Elumina)",
+   "date": "2026.10.30",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06524830"
+  },
+  {
+   "name": "DailyMed SPRAVATO label (Study 1, drug to beat)",
+   "date": "2026.09.24",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/d81a6a79-a74a-44b7-822c-0dfa3036eaed.xml"
+  }
+ ],
+ "researchNotes": "Verified 26 Nov 2026 against labels, registry records, PubMed abstracts and company pages. Label numbers for Spravato, Auvelity and Caplyta were read from DailyMed; Emerge numbers from the 22 Jun 2026 release. Cohen's d of 0.83 for Emerge comes from the company record and was not in the release text read. Still unverified: STAR*D non-remission share, ESCAPE-TRD remission (about 27% vs 18% at week 8), the Compass COMP005/COMP006 figures (taken from the company record, not re-read in a release), Emerge antidepressant-taper and psychotherapy rules, and whether the second brexpiprazole PTSD trial failed (the JAMA paper read describes one trial with a 5.59-point CAPS-5 gap; the draft's 'one positive, one failed' claim was not confirmed). Usona's NDA rests on trade press and a citizen petition, and the MDMA resubmission on one Psychedelic Alpha report; the Feb 2027 MDMA date is a 6-month clock estimate. The Lilly-AtaiBeckley close is expected Q3 2026 but not confirmed in pages read. Cross-trial caveats: MADRS gaps mix TRD and MDD, monotherapy and adjunctive designs, and day 28 vs week 6 timepoints; psychedelic trials use low-dose or active controls and risk functional unblinding; HLP003 and DT120 are toplines only. The tolerability metric stays out: only Spravato (4.6%), Auvelity (4%) and DT120 (no numbers given) have discontinuation figures, and Caplyta's label gives only a per-reaction ceiling, so chronic dosing, single-dose and different populations make them non-comparable. The record holds 12 drug rows, the maximum, so no further companies could be added. Left out: brexpiprazole plus sertraline in PTSD (FDA complete response letter 20 Sep 2025; dropped as a row to stay within 12 rows, still cited in standard of care and the PTSD assessments), BPL-003 (Lilly's intranasal 5-MeO-DMT; trade press says Phase 3 activities began Q2 2026 but no Phase 3 record was found), GH001 (end-of-Phase 2 meeting Q1 2027, kept as a catalyst), osavampator and seltorexant (kept as catalysts), sertraline and paroxetine (generic, in standard of care), Exxua, Rexulti and Vraylar adjunctive MDD, Zurzuvae (postpartum only), NRx's ketamine and NRX-101, and navacaprant (Neumora discontinued it on 15 Jun 2026 after both KOASTAL studies failed). Caplyta also has a Nov 2026 bipolar mania filing, which is outside this class.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [
+   "liafensine",
+   "CLE-100 (oral esketamine)"
+  ],
+  "valuesAdded": [
+   {
+    "drug": "liafensine",
+    "metric": "Placebo-adjusted change in MADRS total score at the primary endpoint (points, day 28 to week 6)",
+    "value": 4.4,
+    "detail": "Phase 2b ENLIGHTEN (NCT05113771), TRD, 1 mg and 2 mg pooled, once daily, primary endpoint Day 42 (week 6); DGM4-positive patients only (123 liafensine vs 63 placebo); MMRM LS mean difference -4.4 (95% CI -7.6 to -1.3), p=0.0056; registry-posted, no peer-reviewed paper opened. Third check, 27 Nov 2026: confirmed (registry and JAMA Psychiatry). The result is for biomarker-positive patients only; no result for all patients is posted, and no Phase 3 is registered although the company describes the drug as Phase 3 stage.",
+    "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05113771"
+   },
+   {
+    "drug": "CLE-100 (oral esketamine)",
+    "metric": "Placebo-adjusted change in MADRS total score at the primary endpoint (points, day 28 to week 6)",
+    "value": 2.96,
+    "detail": "Phase 2 SOLEO (NCT06340958), adjunctive MDD with inadequate response to at least 2 antidepressants, once-daily oral tablet (strength not stated), primary endpoint Day 29, n=99 (50 vs 49); LS mean difference -2.96 (95% CI -7.01 to 1.09), p=0.15, primary endpoint missed; registry-posted. The earlier CLEO trial (NCT04103892, Part B n=125) gave -1.26.",
+    "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06340958"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "blixeprodil (GM-1020)",
+    "company": "Gilgamesh Pharmaceuticals (private)",
+    "stage": "Phase 2a complete (registry results posted 8 May 2026; topline release 6 Jan 2026); company plans late-stage studies, none registered",
+    "why": "NCT06309277 (n=46, 140 mg single dose Part A crossover; Part B 140 or 210 mg twice weekly, no placebo arm): the registry primary endpoint is adverse-event incidence; MADRS is only secondary. Part A Period 1 placebo-adjusted MADRS was -6.3 at 24 hours (p=0.006) and -5.1 at Day 8 (press-release p=0.076, not significant; n=24 vs 19). Not the primary-endpoint MADRS measure at day 28 to week 6, so no value is filed."
+   },
+   {
+    "drug": "BPL-003 (intranasal mebufotenin)",
+    "company": "AtaiBeckley",
+    "stage": "Phase 2b complete (JAMA, online 26 Oct 2026); Phase 3 start not verified",
+    "why": "Phase 2b (NCT05870540, n=193) control was a 0.3 mg low-dose comparator, not placebo: MADRS difference vs 0.3 mg at Day 29 was -5.3 (12 mg) and -6.2 (8 mg), so not placebo-adjusted; no value filed (same exclusion as COMP006)."
+   },
+   {
+    "drug": "bretisilocin (GM-2505)",
+    "company": "Gilgamesh Pharmaceuticals (AbbVie ownership not re-verified)",
+    "stage": "Phase 2a complete (NCT06236880, registry updated 19 Oct 2026, no results posted)",
+    "why": "Phase 2a (n=126) compares dose levels including a very low dose active comparator, not placebo, with MADRS at 29 days; no results posted, so no number."
+   },
+   {
+    "drug": "RE104",
+    "company": "Reunion Neuroscience",
+    "stage": "Phase 2 (postpartum depression NCT06342310 completed; adjustment disorder NCT07002034 recruiting)",
+    "why": "Comparator is a 1.5 mg active low dose vs 30 mg, primary MADRS at Day 7, postpartum or adjustment disorder populations; no results posted, so no number."
+   },
+   {
+    "drug": "BI 1569912",
+    "company": "Boehringer Ingelheim",
+    "stage": "Phase 2, two placebo-controlled 6-week trials complete with results posted (NCT06280235, NCT06558344)",
+    "why": "Same MADRS week 6 endpoint, but the posted results give six per-dose estimates across two trials with a flat dose-response and no consistent direction (drug minus placebo: 5 mg +4.2 [worse] and -3.3; 10 mg +0.1 and -0.3; 20 mg -0.4 and +0.3), so no single placebo-adjusted value is representative; none filed."
+   },
+   {
+    "drug": "osavampator (NBI-1065845)",
+    "company": "Neurocrine Biosciences",
+    "stage": "Phase 2 SAVITRI complete (registry); later-stage status not re-verified",
+    "why": "SAVITRI (NCT05203341, n=183, MADRS Day 28) is completed but has no posted results and no number on any page opened."
+   },
+   {
+    "drug": "VLS-01 (DMT buccal film)",
+    "company": "AtaiBeckley",
+    "stage": "Phase 2b Elumina (NCT06524830, n=142) completed; primary completion 30 Jul 2026",
+    "why": "Placebo-controlled MADRS Day 29 trial finished but no results posted in the registry and no topline found."
+   },
+   {
+    "drug": "GH001 (inhaled mebufotenin, 5-MeO-DMT)",
+    "company": "GH Research PLC",
+    "stage": "Phase 2",
+    "why": "Phase 2b (81 patients): 15.5 MADRS points better than placebo at day 8, after a single dosing day. The class measure is taken at day 28 to week 6, and GH001's placebo-controlled period ended at day 8, so there is no figure to set beside esketamine's 4.0. The pivotal trials are planned with a week 4 endpoint."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "blixeprodil (GM-1020)",
+    "why": "Value 5.1 dropped and drug moved to notComparable. Registry primary endpoint for NCT06309277 is adverse-event incidence; MADRS is secondary. The Day 8 placebo-adjusted -5.1 is not significant (press release p=0.076), the registry posts only per-arm LS means for Day 8 (the difference is not posted), and Day 8 is not the day 28 to week 6 primary-endpoint measure the metric requires. When in doubt, drop."
+   },
+   {
+    "drug": "psilocybin (Usona, PSIL201) - valuesForExisting 12.3",
+    "why": "Number confirmed on the registry (NCT03866174, Day 43 central-rater MADRS, difference -12.3, 95% CI -17.5 to -7.2, n=51 vs 53), but the control is niacin 100 mg, which the registry labels an active comparator. The class metric is placebo-adjusted and the class record already excludes COMP006 because its control is active, so the value is not clearly the same measure. It is also a Phase 2 result for a drug whose filing rests on Phase 3 uAspire. Dropped; no value filed."
+   }
+  ],
+  "notes": "Benchmark is the existing class metric (placebo-adjusted MADRS at the primary endpoint, drug to beat esketamine 4.0, re-read on the Spravato label; the 15% line is about 3.4). Every kept number was re-read today from the registry record or PubMed abstract: GH001 15.5 (Day 8 primary), liafensine 4.4 (Day 42 primary, DGM4-positive subgroup only), CLE-100 2.96 (Day 29 primary, missed). Cleaning changes from the draft: (1) blixeprodil value 5.1 removed and moved to not comparable, because registry primary is safety, MADRS Day 8 is secondary and non-significant (p=0.076), and the Day 8 difference is not posted on the registry; (2) the Usona psilocybin value 12.3 for the existing row was dropped because the control is niacin, which the registry labels ACTIVE_COMPARATOR, and the class metric already excludes active-control results (COMP006); (3) unverified company claims removed from GH001 (73% remission at 6 months, about 11-minute psychoactive experience, 99% discharge-ready, about 1 hour session) and from CLE-100 (post hoc subset, CLEO safety), plus the unopened bretisilocin search-snippet numbers and the unverified liafensine triple-reuptake mechanism; (4) BI 1569912 reasoning corrected (same endpoint, but no representative per-dose value; 20 mg figures corrected to -0.4 and +0.3); (5) AtaiBeckley, Neurocrine and RE104 query sources not opened were replaced with registry records. Caveats: the liafensine registry record is more than a year old and its current development status could not be confirmed from a page dated within the last year (the one allowed web search found only a June 2025 company statement); Gilgamesh, Clexio and AbbVie ownership or later-stage plans were not verified."
+ }
+}

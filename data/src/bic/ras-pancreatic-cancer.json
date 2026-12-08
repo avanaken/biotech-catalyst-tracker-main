@@ -1,0 +1,368 @@
+{
+ "id": "ras-pancreatic-cancer",
+ "drugToBeat": {
+  "drug": "daraxonrasib (RASONQUE)",
+  "company": "Revolution Medicines, Inc.",
+  "why": "It is the only approved RAS inhibitor in pancreatic cancer and the only one with randomized survival data: median overall survival 13.2 versus 6.7 months (hazard ratio 0.40) against investigator's choice chemotherapy in the open-label RASolute 302 (n=500), FDA approved 26 Aug 2026."
+ },
+ "incumbentFlaw": "Skin, mouth and gut toxicity is frequent and well above chemotherapy: rash 87% vs 9% (Grade 3-4 13% vs 0%), stomatitis 56% vs 19% (12% vs 3%), diarrhea 67% vs 44% (7% vs 8%), with 69% dose interruptions, 37% dose reductions, one fatal GI perforation and one fatal interstitial lung disease case (label, n=241 vs 214 treated). Benefit is less certain in G12R (hazard ratio 0.61, interval 0.29-1.30), RAS Q61 and RAS-unidentified tumors, and follow-up is short (8.5 months median); the subgroup and follow-up figures come from the company ESMO release and are not in the label.",
+ "scores": [
+  {
+   "drug": "daraxonrasib (second line)",
+   "company": "Revolution Medicines",
+   "tracked": true,
+   "efficacy": 5,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "RASolute 302 (n=500, open-label): OS 13.2 vs 6.7 months, hazard ratio 0.40; 2.9% permanent discontinuation but rash 87% vs 9% and stomatitis 56% vs 19% for chemotherapy."
+  },
+  {
+   "drug": "daraxonrasib (first line, with GnP)",
+   "company": "Revolution Medicines",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 2,
+   "note": "Single-arm Phase 1/2 (n=61): confirmed response 60.7%, median PFS 12.8 months; earlier cut had Grade 3+ anemia 33% and 15% stopped chemotherapy (unverified this session)."
+  },
+  {
+   "drug": "zoldonrasib",
+   "company": "Revolution Medicines",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "First-line G12D Phase 1/2: response 82% with mFOLFIRINOX (n=41) and 61% with GnP (n=40); Grade 3+ events 61-80% with chemotherapy (company figures, not re-fetched)."
+  },
+  {
+   "drug": "NALIRIFOX (Onivyde)",
+   "company": "Ipsen",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 1,
+   "convenience": 1,
+   "evidence": 4,
+   "note": "NAPOLI 3 (n=770): OS 11.1 vs 9.2 months vs GnP (hazard ratio 0.84); boxed warning, Grade 3-4 diarrhea 22%, discontinuation 17%."
+  },
+  {
+   "drug": "gemcitabine + nab-paclitaxel",
+   "company": "Bristol Myers Squibb",
+   "tracked": false,
+   "efficacy": 1,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "MPACT (n=861): OS 8.5 vs 6.7 months vs gemcitabine; Grade 3+ neutropenia 38%, neuropathy 17%, boxed warning."
+  },
+  {
+   "drug": "ERAS-0015",
+   "company": "Erasca",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 1,
+   "note": "Phase 1, 25 mostly third-line patients: confirmed response 44%; no discontinuations at 32 mg (n=54) but one fatal pneumonitis at 24 mg."
+  },
+  {
+   "drug": "INCB161734",
+   "company": "Incyte",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 1,
+   "note": "Phase 1 first line: response 89% or 81% with mFOLFIRINOX (n=27), 69% or 58% with GnP (n=26); diarrhea 65-68%, mostly Grade 1-2."
+  },
+  {
+   "drug": "VS-7375 (GFH375)",
+   "company": "Verastem / GenFleet",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "Phase 1/2, 22 previously treated patients: confirmed response 41%, 6-month PFS 67%; pooled Grade 3 events 10%, discontinuation 2%."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "NAPOLI 3 (NCT04083235)",
+   "comparison": "NALIRIFOX versus gemcitabine plus nab-paclitaxel, first-line metastatic pancreatic cancer, n=770",
+   "status": "Completed, published",
+   "readout": "2023 (Lancet, Sep 2023)",
+   "result": "Median OS 11.1 vs 9.2 months, hazard ratio 0.84 (95% CI 0.71-0.99, label; 0.83 in the paper); PFS 7.4 vs 5.6 months; Grade 3-4 diarrhea 22% vs 5%.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/37708904/"
+  },
+  {
+   "trial": "PRODIGE 4/ACCORD 11 (NCT00112658)",
+   "comparison": "FOLFIRINOX versus gemcitabine, first-line metastatic pancreatic cancer in fit patients, n=342",
+   "status": "Completed, published",
+   "readout": "2011 (NEJM, May 2011)",
+   "result": "Median OS 11.1 vs 6.8 months, hazard ratio 0.57 (95% CI 0.45-0.73); PFS 6.4 vs 3.3 months; response rate 31.6% vs 9.4%; more toxicity with FOLFIRINOX (febrile neutropenia 5.4%).",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/21561347/"
+  },
+  {
+   "trial": "RASolute 302 (NCT06625320)",
+   "comparison": "Daraxonrasib versus investigator's choice chemotherapy (mFOLFIRINOX, gemcitabine plus nab-paclitaxel, liposomal irinotecan with 5-FU/leucovorin, or FOLFOX), previously treated metastatic disease, open-label, n=500",
+   "status": "Primary analysis reported; active, not recruiting",
+   "readout": "Reported 2026 (registry primary completion June 2026; follow-up and data cutoff per company release, not confirmed in label)",
+   "result": "Median OS 13.2 vs 6.7 months, hazard ratio 0.40 (0.30-0.53); PFS 7.2 vs 3.6 months (hazard ratio 0.49); response 30% vs 11%; primary endpoints were PFS and OS in the RAS G12 population (n=459: OS 13.2 vs 6.6 months, hazard ratio 0.40). Comparator-level hazard ratios (0.32 vs liposomal irinotecan, 0.45 vs GnP) are exploratory, from the company release, and were not re-verified.",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a65923-d072-4dac-8620-8eabbf8c3641"
+  },
+  {
+   "trial": "RASolute 303 (NCT07491445)",
+   "comparison": "Daraxonrasib alone (arm A) versus gemcitabine plus nab-paclitaxel (arm C), and daraxonrasib plus GnP (arm B) versus GnP, first line, n=900 (estimated). Only the monotherapy arm is a direct active-versus-active comparison; the combination arm is an add-on design.",
+   "status": "Recruiting",
+   "readout": "Primary completion estimated April 2028 (registry; no company guidance)",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07491445"
+  },
+  {
+   "trial": "RASolute 309 (NCT07805954)",
+   "comparison": "Zoldonrasib plus daraxonrasib versus gemcitabine plus nab-paclitaxel, first-line KRAS G12D, open-label, n=400 (estimated)",
+   "status": "Recruiting (start 28 Aug 2026)",
+   "readout": "Primary completion estimated March 2029",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07805954"
+  },
+  {
+   "trial": "GFH375 China Phase 3 (NCT07262567)",
+   "comparison": "GFH375 (VS-7375) versus investigator's choice chemotherapy (AG, liposomal irinotecan with 5-FU/LV, or S-1), previously treated KRAS G12D metastatic disease, open-label, n=320 (estimated)",
+   "status": "Recruiting (start 4 Dec 2025)",
+   "readout": "Primary completion estimated June 2027",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07262567"
+  },
+  {
+   "trial": "DN022150 Phase 3 (NCT07689539)",
+   "comparison": "DN022150 (Jiangxi Kvvit, weekly intravenous) versus investigator's choice of liposomal irinotecan with 5-FU/LV, AG, or S-1, previously treated KRAS G12D advanced pancreatic cancer, open-label, n=360 (estimated)",
+   "status": "Not yet recruiting (start estimated Sep 2026)",
+   "readout": "Primary completion estimated July 2028",
+   "result": "Not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07689539"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "RVMD",
+   "assetId": "daraxonrasib-2l-pancreatic",
+   "drug": "daraxonrasib (RASONQUE), second line",
+   "status": "Leading candidate",
+   "evidenceGrade": "Head-to-head trial",
+   "edge": "Beat chemotherapy (investigator's choice) in one open-label randomized Phase 3 (n=500): OS 13.2 vs 6.7 months, hazard ratio 0.40, with 2.9% permanent discontinuation. The comparator was chemotherapy, not another RAS inhibitor, and rash (87% vs 9%) and stomatitis (56% vs 19%) are a clear safety cost.",
+   "against": "Investigator's choice chemotherapy (liposomal irinotecan with 5-FU, GnP, FOLFIRINOX/FOLFOX). It is itself the drug to beat, but no challenger has yet tried to beat it in a randomized trial, and no trial compares it with another RAS inhibitor.",
+   "proofEvent": "First randomized data for a rival in the same setting: the China GFH375 Phase 3 versus chemotherapy (registry estimate June 2027) allows only a cross-trial comparison; no registered trial tests a rival directly against daraxonrasib in second line.",
+   "proofDate": "2027-06-30",
+   "proofDateLabel": "June 2027 (registry estimate, GFH375 versus chemotherapy, not versus daraxonrasib)",
+   "whatWouldDisprove": "A randomized second-line trial where a G12D or pan-RAS rival matches its survival with less rash and stomatitis, or real-world discontinuation well above 2.9%. Best in class (proven) would need a challenger that tries and fails to beat it."
+  },
+  {
+   "ticker": "RVMD",
+   "assetId": "daraxonrasib-1l-pancreatic",
+   "drug": "daraxonrasib (RASONQUE), first line",
+   "status": "Too early to tell",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Single-arm Phase 1/2 with GnP (n=61): confirmed response 60.7%, median PFS 12.8 months, versus 5.5 months for GnP in MPACT and 7.4 months for NALIRIFOX in NAPOLI 3; no randomized first-line data.",
+   "against": "Gemcitabine plus nab-paclitaxel (the control in RASolute 303), and NALIRIFOX or FOLFIRINOX as first-line standards.",
+   "proofEvent": "RASolute 303 (n=900) overall survival and PFS readout; global enrollment completes H1 2027.",
+   "proofDate": "2028-04-30",
+   "proofDateLabel": "Primary completion April 2028 (registry estimate, no guided readout)",
+   "whatWouldDisprove": "A non-significant OS or PFS result for the combination arm versus GnP, or a gain diluted by control-arm crossover."
+  },
+  {
+   "ticker": "RVMD",
+   "assetId": "zoldonrasib-g12d-pancreatic",
+   "drug": "zoldonrasib",
+   "status": "Too early to tell",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "First-line G12D Phase 1/2 response of 82% with mFOLFIRINOX (n=41) and 61% with GnP (n=40), against 23% to 42% response in the chemotherapy phase 3 trials; no PFS or survival data.",
+   "against": "Daraxonrasib (including with chemotherapy) and the first-line chemotherapy standards; the same-class rivals are INCB161734 and setidegrasib in G12D.",
+   "proofEvent": "RASolute 305 (placebo-controlled add-on to chemotherapy, n=670) and RASolute 309 (with daraxonrasib vs GnP, n=400) readouts.",
+   "proofDate": "2028-12-30",
+   "proofDateLabel": "RASolute 305 primary completion, 30 Dec 2028 (registry estimate)",
+   "whatWouldDisprove": "No PFS or OS gain over placebo plus chemotherapy in RASolute 305, or evidence that the zoldonrasib-daraxonrasib doublet does no better than daraxonrasib plus chemotherapy."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "ERAS-0015",
+   "company": "Erasca",
+   "why": "Oral pan-RAS glue with a 44% confirmed response rate in 25 mostly third-line pancreatic patients and 69% in 13 G12D or G12V patients; no discontinuations at 32 mg (n=54) but one fatal pneumonitis at 24 mg; first-line Phase 3 guided for H1 2027."
+  },
+  {
+   "drug": "INCB161734",
+   "company": "Incyte",
+   "why": "Oral G12D inhibitor with Phase 1 first-line response of 89% or 81% with mFOLFIRINOX and low discontinuation (1 of 53); placebo-controlled DAWN-303 (n=588) has the earliest guided topline, 2028."
+  },
+  {
+   "drug": "VS-7375 (GFH375)",
+   "company": "Verastem / GenFleet",
+   "why": "Oral G12D inhibitor with 41% response (9/22) and 2% discontinuation; the China Phase 3 (n=320, June 2027 estimate) would give the first randomized data for a G12D oral inhibitor versus chemotherapy."
+  },
+  {
+   "drug": "atebimetinib",
+   "company": "Immuneering",
+   "why": "MEK inhibitor not limited to specific RAS mutations; single-arm first-line median OS of 17.3 months, but the randomized MAPKeeper 301 (n=570) against GnP only reads out around mid-2028."
+  }
+ ],
+ "sources": [
+  {
+   "name": "RASONQUE US prescribing information (DailyMed)",
+   "date": "2026-11-23",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a65923-d072-4dac-8620-8eabbf8c3641"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06625320 (RASolute 302)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06625320"
+  },
+  {
+   "name": "Revolution Medicines RASolute 302 overall survival subgroups (ESMO 2026; not re-verified)",
+   "date": "2026-10-23",
+   "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-presents-overall-survival-data-for-rasonquetm-c9oplyfw94l9.html"
+  },
+  {
+   "name": "Revolution Medicines first-line Phase 1/2 update (not re-verified)",
+   "date": "2026-11-19",
+   "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-presents-updated-phase-1-2-data-for-rasonque-e3r3gax7hr6x.html"
+  },
+  {
+   "name": "ClinicalTrials.gov daraxonrasib intervention search",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=daraxonrasib&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07805954 (RASolute 309)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07805954"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07491445 (RASolute 303)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07491445"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07621718 (RASolute 305)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07621718"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07262567 (GFH375 China Phase 3)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07262567"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07689539 (DN022150 Phase 3)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07689539"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07562152 (MAPKeeper 301)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07562152"
+  },
+  {
+   "name": "ClinicalTrials.gov pancreatic cancer RAS inhibitor Phase 3 listing",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=pancreatic+cancer&query.intr=KRAS+G12D+OR+RAS+inhibitor+OR+pan-RAS+OR+daraxonrasib+OR+zoldonrasib&filter.advanced=AREA[Phase]PHASE3&pageSize=40"
+  },
+  {
+   "name": "Wainberg et al., NAPOLI 3, Lancet (PubMed)",
+   "date": "2023-09-12",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37708904/"
+  },
+  {
+   "name": "Conroy et al., FOLFIRINOX versus gemcitabine, NEJM (PubMed)",
+   "date": "2011-05-12",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21561347/"
+  },
+  {
+   "name": "Systematic review and meta-analysis of pooled proportions, KRAS-targeted therapy in pancreatic cancer, Am J Clin Oncol (PubMed)",
+   "date": "2026-10-20",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42956271/"
+  },
+  {
+   "name": "Bayesian network meta-analysis of first-line chemotherapy in pancreatic cancer, Lancet Oncology (PubMed; not re-fetched)",
+   "date": "2024-12",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39542008/"
+  },
+  {
+   "name": "ONIVYDE US prescribing information (DailyMed)",
+   "date": "2025-03-05",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8b58efa-1820-48a4-b70d-62918fc4abfc"
+  },
+  {
+   "name": "ABRAXANE US prescribing information (DailyMed)",
+   "date": "2022-10-31",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24d10449-2936-4cd3-b7db-a7683db721e4"
+  }
+ ],
+ "notes": "No randomized trial compares two RAS inhibitors, and no matching-adjusted or network meta-analysis including a RAS inhibitor was found (PubMed search for RAS inhibitor, pancreatic and network or indirect comparison returned 0 records). The closest item is a 2026 pooled-proportions meta-analysis of 15 single-arm cohorts (507 patients) that groups response by mechanism (pan-RAS(ON) 26.6%, G12D-selective 31.0%, combinations 60.5%); it is not a formal indirect comparison. The Lancet Oncology 2024 network meta-analysis covers first-line chemotherapy only and was not re-fetched. The second-line daraxonrasib rating was lowered from Best in class (proven) to Leading candidate: daraxonrasib is the drug to beat, its only randomized win is against chemotherapy in one open-label trial, no challenger has yet tried and failed to beat it, and it carries a clear skin and mouth toxicity cost versus chemotherapy (label: rash 87% vs 9%, stomatitis 56% vs 19%). The label does not report median follow-up or OS by KRAS variant; the G12R hazard ratio 0.61, the 8.5-month follow-up, the exploratory comparator hazard ratios (0.32, 0.45, 0.46) and the 43.6% vs 57.5% Grade 3+ treatment-related event rates come from company releases and were not re-verified. All efficacy comparisons across RAS drugs are cross-trial: different lines, controls and populations, with single-arm cohorts of 8 to 61 patients and unconfirmed responses mixed into some figures (Tango, Incyte). The headToHead list holds trials that compare different active drugs; placebo-controlled add-on trials (RASolute 305, setidegrasib NCT07409272, DAWN-303, HRS-4642 NCT07232875, DN022150 first line NCT07656376) and open-label add-on designs (MAPKeeper 301, NCT07562152, atebimetinib plus modified GnP versus GnP; the combination arm of RASolute 303; MPACT, nab-paclitaxel added to gemcitabine) are excluded. PRODIGE 4 is included as the one older trial of two different active regimens. RASolute 302 is listed on ClinicalTrials.gov with primary completion June 2026 and status active, not recruiting. NCT07689539 and NCT07262567 are registry-only (no results). The best-in-class question applies to second line only; first line is open until RASolute 303.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "daraxonrasib (RASONQUE), second line",
+   "was": "Best in class (proven)",
+   "now": "Leading candidate",
+   "reason": "Definition not met: it is itself the drug to beat, its randomized win is against chemotherapy in a single open-label trial, no challenger has tried and failed to beat it, and the label shows a clear toxicity cost versus chemotherapy (rash 87% vs 9%, stomatitis 56% vs 19%); the lower Grade 3+ event rate is an unverified company figure."
+  },
+  {
+   "drug": "daraxonrasib (RASONQUE), second line",
+   "was": "proofEvent: first quarter of sales plus any challenger randomized data; proofDate 2027-02-25",
+   "now": "proofEvent: first randomized rival data (GFH375 China Phase 3, cross-trial only); proofDate 2027-06-30",
+   "reason": "Quarterly sales do not prove clinical superiority; no registered trial tests a rival directly against daraxonrasib."
+  },
+  {
+   "drug": "daraxonrasib second line (edge, against, whatWouldDisprove, incumbentFlaw, score note)",
+   "was": "Claimed no safety cost implicitly; no comparator toxicity rates",
+   "now": "Added label comparator rates (rash 9%, stomatitis 19%, diarrhea 44% in chemotherapy arm) and flagged G12R, follow-up and Grade 3+ comparisons as company-only figures",
+   "reason": "Check against the RASONQUE label: comparator rates are in the label, while G12R subgroup, median follow-up and 43.6% vs 57.5% are not."
+  },
+  {
+   "drug": "MAPKeeper 301 (NCT07562152)",
+   "was": "Listed as a head-to-head trial",
+   "now": "Removed from headToHead (explained in notes)",
+   "reason": "It adds atebimetinib to modified GnP versus GnP, an add-on design like the placebo-controlled trials already excluded, not a direct comparison of two different active drugs."
+  },
+  {
+   "drug": "DN022150 Phase 3 (NCT07689539)",
+   "was": "Comparator not specified; details unverified",
+   "now": "Versus investigator's choice of liposomal irinotecan with 5-FU/LV, AG, or S-1; weekly intravenous; open-label; start Sep 2026 estimated; primary completion July 2028",
+   "reason": "Registry record fetched and read."
+  },
+  {
+   "drug": "GFH375 China Phase 3 (NCT07262567)",
+   "was": "Second-line KRAS G12D",
+   "now": "Previously treated (at least one prior fluorouracil- or gemcitabine-based therapy); open-label",
+   "reason": "The registry does not specify second line."
+  },
+  {
+   "drug": "PRODIGE 4/ACCORD 11 (NCT00112658)",
+   "was": "Missing from headToHead",
+   "now": "Added: FOLFIRINOX vs gemcitabine, n=342, OS 11.1 vs 6.8 months, hazard ratio 0.57",
+   "reason": "Randomized comparison of two different active regimens, verified from the PubMed abstract."
+  },
+  {
+   "drug": "RASolute 302 (NCT06625320)",
+   "was": "Source was the registry record; exploratory hazard ratios and 8.5-month follow-up presented as fact",
+   "now": "Source is the label; added that primary endpoints are in the RAS G12 population (n=459, OS hazard ratio 0.40) and flagged exploratory comparator hazard ratios and follow-up as company figures not re-verified",
+   "reason": "The label and registry do not report them."
+  },
+  {
+   "drug": "RASolute 303 (NCT07491445)",
+   "was": "Described as both arms versus GnP",
+   "now": "Clarified that only the monotherapy arm is direct active-versus-active; the combination arm is an add-on design",
+   "reason": "Arm structure confirmed in the registry record."
+  },
+  {
+   "drug": "sources and notes",
+   "was": "No record of the meta-analysis search; Lancet Oncology network meta-analysis cited as found",
+   "now": "Added pooled-proportions meta-analysis (PMID 42956271), NCT06625320, NCT07689539 and PRODIGE 4 sources; noted the network meta-analysis was not re-fetched and the RAS inhibitor network search returned 0 records",
+   "reason": "Record of the indirect-evidence check."
+  }
+ ]
+}

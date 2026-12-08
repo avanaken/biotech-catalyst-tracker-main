@@ -1,0 +1,933 @@
+{
+ "ticker": "SUPN",
+ "name": "Supernus, Inc.",
+ "exchange": "Nasdaq Global Market",
+ "hq": "Rockville, Maryland",
+ "website": "https://www.supernus.com",
+ "status": "independent",
+ "statusNote": "All-stock merger of Indivior Pharmaceuticals, Inc. and Supernus Pharmaceuticals, Inc. closed 2 Nov 2026 (merger release and 8-K). Indivior was the legal acquirer and was renamed Supernus, Inc. (CIK 1625297); Supernus Pharmaceuticals became a wholly owned subsidiary and is the accounting acquirer (reverse acquisition per the Indivior 10-Q). The stock trades as SUPN on Nasdaq from 3 Nov 2026. No further deal is pending.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Specialty CNS drugmaker formed on 2 Nov 2026 by the Indivior and Supernus merger, selling Sublocade (opioid use disorder), Qelbree (ADHD), Zurzuvae (postpartum depression), Gocovri and Onapgo (Parkinson's disease).",
+ "whyOnList": "The stock screens cheap on multiples, not on asset value: BofA puts it at 5.5x its 2027 EBITDA estimate against peers at 8-14x, after a merger that created a company with about $2.2B of pro forma revenue and a $125M annual cost-synergy target. The next 18 months bring first combined 2027 guidance (February 2027), five quarterly prints, the Onapgo second-supplier decision (mid-2027) and the SPN-817 epilepsy readout (2028). The model value is about 20-25% below the share price, so the case rests on synergies and a re-rating, not on mispriced assets.",
+ "therapeuticAreas": [
+  "Opioid use disorder",
+  "Psychiatry (ADHD, depression)",
+  "Neurology (Parkinson's disease, epilepsy)"
+ ],
+ "market": {
+  "price": 30.59,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 6354.3,
+  "sharesBasicM": 207.72,
+  "sharesDilutedM": 216.5,
+  "sharesNote": "Basic 207.72M = 118.04M legacy Indivior shares (10-Q cover, 9 Oct 2026) + about 89.69M issued to legacy Supernus holders (58,235,716 shares on the Supernus 10-Q cover, 27 Oct 2026, x 1.5401 exchange ratio); this matches stockanalysis.com (207.72M). finviz shows 124.77M, which is stale. Any Indivior buybacks or award vesting between 9 Oct and 2 Nov are not disclosed. Diluted adds about 5.0M Indivior award shares (the $1,000M special dividend at $8.13 per share covers about 123.0M shares; the 10-Q lists 5.4M service and performance awards) and about 3.8M Supernus roll-over awards by the treasury method at $30.59 (6.64M options at a $35.22 pre-exchange strike become 10.2M options at about $22.87 and give about 2.6M new shares; 0.81M RSUs and PSUs give 1.2M). Cross-check: the 56.5%/43.5% fully diluted split implies about 217.7M. The $500M converts are out of the money and excluded. Cash 341.5 = Indivior cash and long-term investments 332 + Supernus cash and marketable securities 359.5 at 30 Sep 2026, plus the $650M term loan, less the $1,000M special dividend. Not included: transaction fees, Q4 cash flow, buybacks since 30 Sep, and the $95M Subutex France/Germany sale (agreed 19 Oct, not closed).",
+  "cashUSDm": 341.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 1150,
+  "debtNote": "$500M of 0.625% convertible senior notes due 15 March 2031 at face, plus the $650M Citibank senior secured term loan drawn 2 Nov 2026 (Term SOFR + 2.25% initially, 2.00-2.75% later by leverage; maturity and amortization not disclosed). The converts now convert at 30.9355 shares per $1,000 (about $32.33 per share, 8-K of 3 Nov 2026), above the $30.59 price, so they are treated as debt and their shares are excluded from sharesDilutedM. Settlement is cash up to principal. Not included: up to $201M of undiscounted Sage CVR payments (carried at $0.2M on the 30 Sep balance sheet; see researchNotes) and about $56M of opioid settlement accruals (colleague figure, not re-checked).",
+  "quarterlyOpexUSDm": 381.6,
+  "runwayGuidance": "No runway guidance; the company is cash generative (Indivior nine-month operating cash flow $317M). Combined-company 2027 guidance is expected in February 2027 (Earnings Whispers); the 2026 standalone guides lapsed at closing.",
+  "ltmRevenueUSDm": 2230,
+  "consensusPriceTargetUSD": 54.13,
+  "analystRatingSummary": "6 Strong Buy, 2 Buy, 0 Hold (8 analysts); mean target $54.13, median $50, range $45-$87 per stockanalysis.com, Nov 2026. finviz shows a $47.75 mean across 10 analysts; Bank of America initiated at Buy with a $47 target (8x 2028 EBITDA) on 9 Nov 2026."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "No royalty interests, listed stakes or priority review vouchers identified. Shionogi pays royalties and milestones on zuranolone in Japan, Taiwan and South Korea; this is small and folded into the Zurzuvae line.",
+ "thesis": {
+  "bull": [
+   "Sublocade keeps growing at 15-20% (Q3 2026 US dispense units +17%, total revenue +22% to $267M, 2026 guide $1,010-1,050M versus $856M in 2025) while only 17% of US people with opioid use disorder received medication in 2024.",
+   "The $125M annual cost-synergy target is met or beaten, and BofA's 2027 EBITDA estimate of $1.2B (consensus $1.1B, versus $888M pro forma at announcement) is reached.",
+   "Qelbree (+12%), Zurzuvae (US sales about +53%) and Onapgo (+151%) growth offsets Gocovri and legacy erosion and diversifies away from Sublocade.",
+   "Net leverage below 1x (BofA: about 0.8x net) lets the company repay the term loan and buy back stock, and the multiple re-rates from 5.5x toward the 8-14x peer range."
+  ],
+  "bear": [
+   "Sublocade, about 44% of pro forma revenue, has formulation patents expiring June 2031 to January 2032 and faces Brixadi, so the cash flow is exposed from about 2032; later granted patents to 2035 and 2038 have unreviewed claims.",
+   "The Suboxone Film dental MDL (about 22,098 plaintiffs) and other litigation could produce a large settlement; bellwether trials start no earlier than end Q1 2028 and no loss estimate is made.",
+   "Qelbree faces eight generic filer groups; the FDA stay lapses 2 Oct 2028 and a loss on the 2033 and 2035 patents would remove about $360M of high-margin sales early.",
+   "Integration of two companies with different salesforces, the new $650M term loan and heavy Sublocade dependence leave little margin for a growth miss; the pipeline is thin (Indivior has no active pipeline work and SPN-817 is the main program)."
+  ],
+  "keyDebate": "Does Sublocade grow long enough, and does the dental litigation stay small enough, for about 5.5x EBITDA to be a fair price for a business facing a 2031-2032 formulation-patent cliff?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-01",
+   "windowEnd": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "certainty": "fixed",
+   "event": "CEO Jack Khattar fireside chat at the Piper Sandler 38th Annual Healthcare Conference, 3:00 p.m. ET (a Jefferies London chat on 16 Nov has already happened)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Management reiterates synergy timing and Sublocade momentum and gives color on 2027 capital allocation (debt paydown versus buybacks versus business development).",
+   "sourceUrl": "https://www.stocktitan.net/news/SUPN/supernus-inc-to-participate-in-the-piper-sandler-38th-annual-vfigpeasiixk.html"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end 2026",
+   "certainty": "guided",
+   "event": "Start of the Phase 1 single and multiple ascending dose study of SPN-443 (ADHD) in healthy adults",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First subject dosed by 31 Dec 2026; no data expected in the window.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001356576/000135657626000050/ex991earningsrelease.htm"
+  },
+  {
+   "date": "2027-01-25",
+   "windowEnd": "2027-01-25",
+   "dateLabel": "25 Jan 2027",
+   "certainty": "guided",
+   "event": "Trial start in the Sage Chemical antitrust case over APOKYN (D. Del., 22-cv-1302; pretrial conference 15 Jan 2027; date per the FY2025 10-K, current status after the Sept 2026 dispositive hearing not verified)",
+   "assetId": "legacy-supernus-brands",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Case dismissed, settled for a small amount or won at trial with no material liability.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000011/supn-20251231.htm"
+  },
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Feb to early Mar 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with first combined-company 2027 guidance (guided for February), a synergy update and any Zurzuvae CVR threshold news ($250M and $300M US net sales tranches)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "2027 guidance at or above consensus (stockanalysis revenue about $2.45B; BofA EBITDA $1.2B versus consensus $1.1B), Sublocade growth of 10% or more and a clear path to the $125M synergies.",
+   "sourceUrl": "https://finviz.com/news/412330/supernus-ends-its-standalone-era-with-a-big-beat-and-higher-guidance-but-the-indivior-merger-now-drives-the-story"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "estimated",
+   "event": "Closing of the $95M sale of the Subutex tablet business in France and Germany (agreed 19 Oct 2026; 90% payable at closing; regulatory approvals expected H1 2027)",
+   "assetId": "suboxone-film-legacy-indivior",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Deal closes and adds about $85M of cash with limited loss of recurring sales.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1625297/000162828026068013/indv-20260930.htm"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: first full quarter of combined results, Sublocade and Qelbree sales (date inferred from past filing dates, not announced)",
+   "assetId": "sublocade-opioid-use-disorder",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Sublocade net revenue above $280M, guidance reiterated or raised, term loan paydown begun.",
+   "sourceUrl": "https://www.stocktitan.net/news/INDV/indivior-reports-third-quarter-2026-financial-bf50w5a9x5rn.html"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By mid-2027",
+   "certainty": "guided",
+   "event": "FDA decision on the Onapgo supplemental NDA adding a second supplier (submitted Oct 2026)",
+   "assetId": "onapgo-parkinsons-motor-fluctuations",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Approval by mid-2027 that lifts the 2026 supply constraint and allows Onapgo sales to pass a $100M annual run-rate in 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001356576/000135657626000050/ex991earningsrelease.htm"
+  },
+  {
+   "date": "2027-08-04",
+   "windowEnd": "2027-08-11",
+   "dateLabel": "Early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results and any guidance change (date inferred from past filing dates, not announced)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Revenue and adjusted EBITDA on or above guidance, synergy run-rate above $60M.",
+   "sourceUrl": "https://www.stocktitan.net/news/INDV/indivior-reports-second-quarter-2026-financial-results-and-raises-hbsixjkl7k0t.html"
+  },
+  {
+   "date": "2027-11-03",
+   "windowEnd": "2027-11-10",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results (date inferred from past filing dates, not announced)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Sublocade growth holds near or above 12% and net debt falls below $700M.",
+   "sourceUrl": "https://www.stocktitan.net/news/INDV/indivior-reports-third-quarter-2026-financial-bf50w5a9x5rn.html"
+  },
+  {
+   "date": "2027-11-17",
+   "windowEnd": "2027-11-17",
+   "dateLabel": "17 Nov 2027",
+   "certainty": "guided",
+   "event": "Discovery closes in the consolidated Qelbree patent case (In re Viloxazine, D.N.J., 25-cv-12183, per the 18 Dec 2025 scheduling order); no trial date is set and the FDA stay runs to 2 Oct 2028",
+   "assetId": "qelbree-adhd",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Trial date set with no early settlement allowing generic entry before 2033.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000011/supn-20251231.htm"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Dec 2027",
+   "certainty": "guided",
+   "event": "Settlements permit the first Xadago generic from December 2027 (or earlier in some circumstances)",
+   "assetId": "legacy-supernus-brands",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "No generic launch before December 2027 and slow generic uptake on a brand of about $10M a year.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000011/supn-20251231.htm"
+  },
+  {
+   "date": "2028-02-26",
+   "windowEnd": "2028-03-05",
+   "dateLabel": "Late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results with 2028 guidance (date inferred from past filing dates, not announced)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "2028 guidance showing mid-single-digit or better revenue growth and net leverage below 0.5x.",
+   "sourceUrl": "https://finviz.com/news/412330/supernus-ends-its-standalone-era-with-a-big-beat-and-higher-guidance-but-the-indivior-merger-now-drives-the-story"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Q1-Q2 2028 at the earliest",
+   "certainty": "estimated",
+   "event": "Earliest bellwether trial in the Suboxone Film dental litigation MDL No. 3092 (about 22,098 plaintiffs; the company says none before end Q1 2028)",
+   "assetId": "suboxone-film-legacy-indivior",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Trial delayed, dismissed or resolved with a settlement the company funds from cash flow in under one year of EBITDA.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1625297/000162828026068013/indv-20260930.htm"
+  },
+  {
+   "date": "2028-04-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (trade press, no company window)",
+   "certainty": "estimated",
+   "event": "Topline results from RENAISSANCE 2, the SPN-817 Phase 2b trial in focal onset seizures (ClinicalTrials.gov still shows primary completion Aug 2027; Earnings Whispers says the readout slipped from 2027 to 2028 on slow enrollment)",
+   "assetId": "spn-817-focal-epilepsy",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "Placebo-adjusted reduction in 28-day seizure frequency of 20 percentage points or more at 3-4 mg twice daily with p<0.05.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06798896"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-11",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results (date inferred from past filing dates, not announced)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Sublocade, Qelbree and Zurzuvae growth in line with guidance and no litigation reserve increase.",
+   "sourceUrl": "https://www.stocktitan.net/news/INDV/indivior-reports-third-quarter-2026-financial-bf50w5a9x5rn.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "sublocade-opioid-use-disorder",
+   "drug": "buprenorphine extended-release injection",
+   "brand": "SUBLOCADE",
+   "codes": "RBP-6000",
+   "indication": "Moderate to severe opioid use disorder",
+   "modality": "small molecule",
+   "target": "Mu-opioid receptor (partial agonist)",
+   "mechanism": "Monthly subcutaneous injection that forms a depot and releases buprenorphine, a mu-opioid partial agonist, over four weeks.",
+   "stage": "Approved",
+   "stageDetail": "Marketed since 2018; Q3 2026 total net revenue $267M (+22%), US $252M (+24%); FDA approved label changes on 24 Feb 2025 adding rapid initiation and more injection sites; 2026 standalone guidance $1,010-1,050M versus $856M in 2025.",
+   "designations": "None identified",
+   "rights": "Wholly owned by the combined company (formerly Indivior) worldwide; no royalty to technology licensors found in the 10-K excerpts opened (unverified).",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Indivior standalone GAAP operating income was $180M on $356M revenue in Q3 2026 (51%) and $477M on $1,016M for nine months (47%), with R&D now near zero; Sublocade is about 75% of that revenue, so 50% is used. No royalty deducted (none found). Colleague draft used 55% from a wrong $195M operating income. Roughly 0.50 x 0.79 after tax.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "2026 guide $1,010-1,050M (+20%); Q3 US dispense units +17%; assume growth fades to high single digits, reaching about $1.5B around 2031. No consensus product forecast found. Only 17% of the 4.8M Americans with opioid use disorder received medication in 2024.",
+   "currentAnnualSalesUSDm": 1068,
+   "launchYear": 2018.1,
+   "yearsToPeak": 14,
+   "loeYear": 2033,
+   "loeBasis": "Nine US patents expire June 2031 to January 2032 (Indivior 10-K critical-patent table). The same table lists granted patents to November 2035 (11,000,520; 11,839,611) and June 2038 (10,646,484) whose claims were not reviewed, and no generic filer is disclosed. 2033.0 is an assumption between the 2032 core expiry and the later patents; each year of difference moves value by roughly $0.3B. yearsToPeak 14 is calibrated so the S-curve matches the current $1.07B run-rate.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed product.",
+   "keyTrial": "Phase 3 placebo-controlled trial (Lancet 2019), 36 US centres, 4:4:1:1 randomisation after a buprenorphine-naloxone film run-in; 504 treated (300/300 mg n=201, 300/100 mg n=203, placebo n=100).",
+   "efficacy": "Mean opioid abstinence from weeks 5 to 24 was 41.3% (300/300 mg) and 42.7% (300/100 mg) versus 5.0% on placebo, p<0.0001 for both. Commercially, Q3 2026 US dispense units rose 17%, Q2 2026 new patient starts hit a record 32,816 and over 583,000 US patients have been prescribed it.",
+   "safety": "Boxed warning: serious harm or death if injected intravenously (the depot forms a solid mass and can cause thromboembolic events including pulmonary emboli); available only through the Sublocade REMS program. In the Phase 3 trial the most common events were headache, constipation, nausea and injection-site pruritus (each 6-9%).",
+   "evidenceGaps": "No head-to-head data against Brixadi; net price and Medicaid exposure after 2026 gross-to-net gains are unknown; no consensus long-range forecast was found; claims of the 2035 and 2038 patents not reviewed.",
+   "nextCatalyst": "Q4 2026 results with first combined 2027 guidance, February 2027 (estimated)",
+   "competition": "Brixadi (Braeburn and Camurus, approved 2023) is the only other long-acting injectable buprenorphine in the US; Vivitrol (naltrexone) and generic sublingual buprenorphine films also compete. Brixadi sales were not retrieved (Camurus site blocked).",
+   "categoryName": "Opioid use disorder: long-acting injectable buprenorphine",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Brixadi (Braeburn/Camurus), Vivitrol (Alkermes), Zubsolv (Orexo), generic buprenorphine/naloxone films (multiple), methadone (generic)",
+   "risks": [
+    "Core formulation patents expire June 2031 to January 2032",
+    "Brixadi share gains and payer pricing pressure",
+    "Growth slows below the 15-20% pace now in the guide",
+    "Dental MDL and other Suboxone litigation draw cash"
+   ],
+   "sources": [
+    {
+     "name": "Indivior Q3 2026 results press release",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/INDV/indivior-reports-third-quarter-2026-financial-bf50w5a9x5rn.html"
+    },
+    {
+     "name": "Indivior 10-K FY2025 (patents, label, patients, 2025 sales)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162828026012237/indv-20251231.htm"
+    },
+    {
+     "name": "Indivior Q2 2026 results press release (guidance, volumes)",
+     "date": "2026.08.03",
+     "url": "https://www.stocktitan.net/news/INDV/indivior-reports-second-quarter-2026-financial-results-and-raises-hbsixjkl7k0t.html"
+    },
+    {
+     "name": "Indivior 10-Q Q3 2026 (income statement)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162828026068013/indv-20260930.htm"
+    },
+    {
+     "name": "Haight et al., Lancet 2019 (PubMed 30792007)",
+     "date": "2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30792007/"
+    },
+    {
+     "name": "DailyMed SUBLOCADE label (boxed warning)",
+     "date": "2026.11.28",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6189fb21-9432-45f8-8481-0bfaf3ccde95"
+    }
+   ]
+  },
+  {
+   "id": "qelbree-adhd",
+   "drug": "viloxazine extended-release",
+   "brand": "QELBREE",
+   "codes": "SPN-812",
+   "indication": "Attention deficit hyperactivity disorder (ADHD) in children, adolescents and adults",
+   "modality": "small molecule",
+   "target": "Norepinephrine transporter",
+   "mechanism": "Non-stimulant selective norepinephrine reuptake inhibitor taken once daily as an extended-release capsule.",
+   "stage": "Approved",
+   "stageDetail": "Approved April 2021 and marketed since 2021; Q3 2026 net sales $90.8M (+12%); the 5-year new chemical entity exclusivity ended April 2026.",
+   "designations": "None",
+   "rights": "Wholly owned by the combined company (legacy Supernus), US; ex-US rights not verified.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned primary-care style drug with consumer advertising; gross margin above 90% less SG&A of about 40% at maturity gives about 50%. Legacy Supernus runs an adjusted operating margin of only about 19% in 2026 (guide $160-180M on $875-900M revenue) because of launch spend, so 50% is a steady-state figure. No licensor royalty identified.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Q3 2026 run-rate $363M growing 12%; assume growth slows to mid single digits by 2030, peaking near $600M. No consensus product forecast found.",
+   "currentAnnualSalesUSDm": 363,
+   "launchYear": 2021.4,
+   "yearsToPeak": 10,
+   "loeYear": 2033.1,
+   "loeBasis": "Colleague's Orange Book dates (7 Feb 2033, 2 Apr 2035, 4 Sep 2029) were not re-verified; the 10-K confirms three issued formulation patents and pending families that could expire 2029 to 2035. Eight generic filer groups sent Paragraph IV notices (May to Nov 2025); the FDA approval stay runs to 2 Oct 2028 and no trial date is set (10-K). The earliest of the 2033 patents is used.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed product.",
+   "keyTrial": "Pivotal Phase 3 trials in children, adolescents and adults behind the 2021 and 2022 approvals (n and design not re-checked: unverified).",
+   "efficacy": "Commercial: Q3 2026 net sales +12%; IQVIA prescriptions +18% and 'number one prescribed branded non-stimulant' are company claims not re-verified.",
+   "safety": "Boxed warning for suicidal thoughts and behaviors (higher rates than placebo in ADHD patients; monitor all patients); label also warns of increases in blood pressure and heart rate (colleague text, not re-checked).",
+   "evidenceGaps": "Outcome of the patent case is unknown; adult share gains after the Chloe Kim campaign are untested; pivotal trial data not re-checked.",
+   "nextCatalyst": "Discovery closes 17 Nov 2027 in the Qelbree patent case; Q4 2026 results February 2027",
+   "competition": "Competes with generic atomoxetine and guanfacine and clonidine extended-release, and with the much larger stimulant class. Otsuka's centanafadine is a late-stage rival (status not verified).",
+   "categoryName": "ADHD: non-stimulants",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "atomoxetine generics (Lilly Strattera), guanfacine ER generics (Intuniv), clonidine ER generics (Kapvay), centanafadine (Otsuka, late stage), stimulant generics (Vyvanse, Concerta)",
+   "risks": [
+    "Generic entry from Oct 2028 if the patents are invalidated",
+    "Adult growth slows as the non-stimulant share saturates",
+    "Stimulant shortages reverse and take patients back"
+   ],
+   "sources": [
+    {
+     "name": "Supernus 10-K FY2025 (ANDA litigation, exclusivity)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000011/supn-20251231.htm"
+    },
+    {
+     "name": "Supernus Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001356576/000135657626000050/ex991earningsrelease.htm"
+    },
+    {
+     "name": "DailyMed QELBREE label (boxed warning)",
+     "date": "2026.11.28",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a"
+    }
+   ]
+  },
+  {
+   "id": "zurzuvae-postpartum-depression",
+   "drug": "zuranolone",
+   "brand": "ZURZUVAE",
+   "codes": "SAGE-217",
+   "indication": "Postpartum depression (US); major depressive disorder approved in Japan",
+   "modality": "small molecule",
+   "target": "GABA-A receptor",
+   "mechanism": "Oral neuroactive steroid that positively modulates GABA-A receptors, taken for 14 days.",
+   "stage": "Approved",
+   "stageDetail": "US launch late 2023; Q3 2026 collaboration revenue $41.7M, which the 10-Q defines as 50% of US net revenue (about $83M a quarter); Q3 2025 held only two months of Supernus ownership, so the +107% is not like for like, and company-reported US sales growth was about 53%; Japan approval for MDD (Shionogi) per colleague, not re-verified; Canadian private plans cover it from Nov 2026.",
+   "designations": "None identified",
+   "rights": "Supernus (via Sage, acquired 31 Jul 2025) shares US operating profit and loss 50/50 with Biogen, which books sales. Biogen holds ex-US rights except Japan, South Korea and Taiwan (Shionogi); Supernus receives royalties on Biogen's ex-US sales (rate not re-verified; colleague said high-teens to low-twenties percent) plus Shionogi milestones.",
+   "econType": "profit_share",
+   "netMarginPct": 30,
+   "econNote": "50% of a US operating margin of about 60% = 30% of US sales; ex-US royalties of about 20% on roughly 11% of sales; blended about 30% of worldwide sales. Royalties owed by Supernus on Zurzuvae were not found.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "US net revenue run-rate $334M (collaboration revenue $41.7M x 2 x 4; the 10-Q does not give Biogen's figure) growing about 50%; assume US reaches about $800M by 2031 plus about $100M ex-US. First-pass estimate of $1.0B judged generous. No consensus found.",
+   "currentAnnualSalesUSDm": 334,
+   "launchYear": 2024,
+   "yearsToPeak": 7,
+   "loeYear": 2037.6,
+   "loeBasis": "Five US patents expire 2034 to 2037 before extension (10-K), licensed from Sage; patent term extension is capped at 14 years from the Aug 2023 approval, which gives about 2037.6 as an upper bound; which patent carries the extension was not verified.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed product.",
+   "keyTrial": "SKYLARK, Phase 3 (Am J Psychiatry 2023), 1:1 zuranolone 50 mg/day versus placebo for 14 days, n=196 (98 per arm), primary endpoint HAM-D change at day 15.",
+   "efficacy": "Day 15 HAM-D change was -15.6 on zuranolone versus -11.6 on placebo, a difference of -4.0 (95% CI -6.3 to -1.7); benefit was also reported at days 3, 28 and 45. Commercially, Q3 2026 collaboration revenue was $41.7M and over 43,000 patients have been treated (Earnings Whispers).",
+   "safety": "Boxed warning for impaired ability to drive or do other hazardous activities (no driving for at least 12 hours after each dose during the 14-day course). In SKYLARK, somnolence, dizziness and sedation occurred in 10% or more; no loss of consciousness or increased suicidal behavior was reported; 13.3% did not complete the 45-day study (not split by arm).",
+   "evidenceGaps": "Biogen does not break out ex-US sales; the cost split and any royalties owed by Supernus are undisclosed; the Sage CVR is carried at $0.2M although sales appear to exceed its thresholds, which is unexplained; US MDD status not verified.",
+   "nextCatalyst": "Q4 2026 results February 2027 (Biogen Q4 print about early Feb 2027)",
+   "competition": "Brexanolone (Zulresso, infusion) and off-label SSRIs are the alternatives in postpartum depression; no other oral drug is approved for it. An oral competitor would need its own Phase 3.",
+   "categoryName": "Postpartum depression",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Zulresso/brexanolone (Sage/Biogen), generic SSRIs (off-label), esketamine/Spravato (J&J, MDD)",
+   "risks": [
+    "Slower than expected uptake outside high-risk mothers",
+    "Biogen controls commercial spend and reporting",
+    "Sage CVR payments of up to $201M undiscounted",
+    "Patent term extension smaller than assumed"
+   ],
+   "sources": [
+    {
+     "name": "Supernus Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001356576/000135657626000050/ex991earningsrelease.htm"
+    },
+    {
+     "name": "Supernus 10-Q Q3 2026 (CVR, collaboration terms)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000051/supn-20260930.htm"
+    },
+    {
+     "name": "Supernus 10-K FY2025 (Biogen, patents)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000011/supn-20251231.htm"
+    },
+    {
+     "name": "Deligiannidis et al., Am J Psychiatry 2023 (PubMed 37491938)",
+     "date": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37491938/"
+    },
+    {
+     "name": "DailyMed ZURZUVAE label (boxed warning)",
+     "date": "2026.11.28",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29"
+    },
+    {
+     "name": "Earnings Whispers via finviz (patients treated, US sales growth)",
+     "date": "2026.10.29",
+     "url": "https://finviz.com/news/412330/supernus-ends-its-standalone-era-with-a-big-beat-and-higher-guidance-but-the-indivior-merger-now-drives-the-story"
+    }
+   ]
+  },
+  {
+   "id": "gocovri-parkinsons-dyskinesia",
+   "drug": "amantadine extended-release capsules",
+   "brand": "GOCOVRI",
+   "codes": "ADS-5102",
+   "indication": "Dyskinesia and OFF episodes in Parkinson's disease patients on levodopa",
+   "modality": "small molecule",
+   "target": "NMDA receptor (antagonist)",
+   "mechanism": "Extended-release amantadine given once daily at bedtime that reduces involuntary movements.",
+   "stage": "Approved",
+   "stageDetail": "Marketed since late 2017; Q3 2026 net sales $42.6M (+4%).",
+   "designations": "None identified",
+   "rights": "Wholly owned by the combined company (legacy Supernus), US; patents owned by Adamas Operations and licensed to Supernus since Q1 2022 (10-K).",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned specialty drug with a small neurology salesforce; 60% in the 60-70 guide range. The licence from Adamas may carry a royalty that was not found, so no royalty is deducted.",
+   "peakSalesUSDm": 175,
+   "peakSalesBasis": "Q3 2026 run-rate $170M, growth about 4%; already near its peak.",
+   "currentAnnualSalesUSDm": 170,
+   "launchYear": 2017.9,
+   "yearsToPeak": 8,
+   "loeYear": 2029.5,
+   "loeBasis": "Settlement agreements allow generic sales from June 2029, or sooner under certain conditions (10-K and 10-Q); 13 US patents expire 2028 to 2038.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed product.",
+   "keyTrial": "EASE LID Phase 3 behind the 2017 approval (not re-checked: unverified).",
+   "efficacy": "Commercial: net sales +4% year on year in Q3 2026.",
+   "safety": "Not re-checked (unverified).",
+   "evidenceGaps": "Pace of erosion after June 2029 generic entry; licence royalty to Adamas not found.",
+   "nextCatalyst": "Q4 2026 results February 2027",
+   "competition": "Competes with immediate-release amantadine, levodopa adjuncts and device-aided therapies for advanced Parkinson's disease.",
+   "categoryName": "Parkinson's disease: dyskinesia and OFF-time adjuncts",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Ongentys/opicapone (Neurocrine), Nourianz/istradefylline (Kyowa Kirin), Xadago/safinamide (Supernus), Crexont (Amneal), Vyalev (AbbVie), amantadine IR generics",
+   "risks": [
+    "Generic entry from June 2029 or earlier",
+    "Share loss to newer levodopa products"
+   ],
+   "sources": [
+    {
+     "name": "Supernus 10-Q Q3 2026",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000051/supn-20260930.htm"
+    },
+    {
+     "name": "Supernus Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001356576/000135657626000050/ex991earningsrelease.htm"
+    },
+    {
+     "name": "Supernus 10-K FY2025 (patents, settlement)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000011/supn-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "onapgo-parkinsons-motor-fluctuations",
+   "drug": "apomorphine hydrochloride continuous subcutaneous infusion",
+   "brand": "ONAPGO",
+   "codes": "SPN-830",
+   "indication": "Motor fluctuations in advanced Parkinson's disease",
+   "modality": "small molecule",
+   "target": "Dopamine D1/D2 receptors (agonist)",
+   "mechanism": "Wearable pump that delivers apomorphine, a dopamine agonist, under the skin throughout the day.",
+   "stage": "Approved",
+   "stageDetail": "Approved Feb 2025, launched April 2025; Q3 2026 net sales $17.1M (+151%; 2026 guide $60-65M); FDA recognized seven-year orphan exclusivity (21 Oct 2026); sNDA for a second supplier submitted Oct 2026, approval expected by mid-2027; new patient initiations paused for supply and resumed Feb 2026.",
+   "designations": "Orphan drug exclusivity (7 years)",
+   "rights": "Wholly owned by the combined company, US; made in Europe by a licensing partner (Britannia) and packaged by a US contract manufacturer; Supernus pays Britannia a royalty on US net sales adjusted for product costs (rate not disclosed).",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned specialty drug at 60-65% less a royalty to Britannia (rate undisclosed, assumed about 5-8% of sales) gives about 55%.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "About 5,000 treated advanced-PD patients x about $60,000 net price = $300M (assumption); Q3 run-rate $68M, enrollment forms level at about 400-425 per quarter, supply constrained until the second supplier is approved. First-pass figure of $350M judged generous.",
+   "currentAnnualSalesUSDm": 68,
+   "launchYear": 2025.3,
+   "yearsToPeak": 5,
+   "loeYear": 2032.1,
+   "loeBasis": "Seven-year orphan exclusivity from the Feb 2025 approval runs to Feb 2032; the 10-K lists no Onapgo patents, so no later protection is assumed.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed; the pending event is a supplemental approval for a second supplier, which the FDA rarely refuses when inspections are clean.",
+   "keyTrial": "TOLEDO, Phase 3 (Lancet Neurol 2018), 12-week double-blind apomorphine infusion versus placebo, 23 European hospitals, n=107 randomised.",
+   "efficacy": "Daily OFF time fell 2.47 hours on apomorphine versus 0.58 hours on placebo, a difference of -1.89 hours (95% CI -3.16 to -0.62), p=0.0025. Commercially, Q3 2026 net sales were $17.1M versus $6.8M a year ago.",
+   "safety": "TOLEDO reported no unexpected safety signals; six apomorphine patients withdrew for treatment-related adverse events. Infusion-site reactions are the known class issue. Full label warnings not re-checked (unverified).",
+   "evidenceGaps": "Supply constraints in 2026 capped growth; durability and persistence data are not disclosed; Britannia royalty rate unknown.",
+   "nextCatalyst": "FDA decision on second-supplier sNDA, by mid-2027",
+   "competition": "AbbVie's Vyalev (foscarbidopa/foslevodopa) and Duopa, Amneal's Crexont and deep brain stimulation compete for advanced Parkinson's patients; Onapgo is the only apomorphine infusion approved in the US.",
+   "categoryName": "Advanced Parkinson's disease: infusion therapies",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Vyalev/foscarbidopa-foslevodopa (AbbVie), Duopa (AbbVie), Crexont (Amneal), Apokyn/apomorphine injection (Supernus), Inbrija (Merz)",
+   "risks": [
+    "Second supplier approval slips",
+    "Share loss to Vyalev",
+    "Royalty rate higher than assumed"
+   ],
+   "sources": [
+    {
+     "name": "Supernus Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001356576/000135657626000050/ex991earningsrelease.htm"
+    },
+    {
+     "name": "Supernus orphan exclusivity announcement (via finviz headline list)",
+     "date": "2026.10.21",
+     "url": "https://finviz.com/news/406065/supernus-announces-orphan-drug-exclusivity-for-onapgo-apomorphine-hcl"
+    },
+    {
+     "name": "Supernus 10-K FY2025 (Britannia royalty)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000011/supn-20251231.htm"
+    },
+    {
+     "name": "Katzenschlager et al., Lancet Neurol 2018, TOLEDO (PubMed 30055903)",
+     "date": "2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30055903/"
+    }
+   ]
+  },
+  {
+   "id": "suboxone-film-legacy-indivior",
+   "drug": "buprenorphine/naloxone sublingual film and other legacy Indivior products",
+   "brand": "SUBOXONE Film, PERSERIS",
+   "codes": "",
+   "indication": "Opioid use disorder (sublingual film) and schizophrenia (Perseris)",
+   "modality": "small molecule",
+   "target": "Mu-opioid receptor (partial agonist)",
+   "mechanism": "Daily sublingual buprenorphine/naloxone film; Perseris is a monthly risperidone injection that Indivior stopped promoting in July 2024.",
+   "stage": "Approved",
+   "stageDetail": "Marketed; Q3 2026 US sublingual and other $53M, Perseris $2M, rest of world ex-Sublocade about $33M (rest of world $48M less $15M Sublocade); the $95M Subutex France/Germany sale will remove part of the rest-of-world sales.",
+   "designations": "None",
+   "rights": "Wholly owned by the combined company worldwide.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Mature, lightly promoted products with high gross margin; 45% sits below the 47-51% Indivior group operating margin to allow for generic pricing and rebates and a share of overhead.",
+   "peakSalesUSDm": 352,
+   "peakSalesBasis": "Q3 2026 run-rate of $88M x 4 = $352M (US sublingual and other + Perseris + rest of world excluding Sublocade); US sublingual and other was $53M versus $51M a year ago, flat. Treated as already at peak; the Subutex sale is not deducted (size within the line not disclosed).",
+   "currentAnnualSalesUSDm": 352,
+   "launchYear": 2010,
+   "yearsToPeak": 1,
+   "loeYear": 2028,
+   "loeBasis": "Generics already on the market; sales are flat today, so erosion is modeled from 2028 as payers and prescribers move to Sublocade and generics (assumption).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed products.",
+   "keyTrial": "Not applicable (established products).",
+   "efficacy": "Suboxone Film category share averaged 14.2% in 2025 (10-K); sales flat in 2026.",
+   "safety": "Not applicable beyond litigation: about 1,925 dental cases covering about 22,098 plaintiffs are consolidated in MDL No. 3092 (as of 23 Oct 2026); the earliest bellwether trial is end Q1 2028 and no loss estimate can be made.",
+   "evidenceGaps": "Dental MDL exposure cannot be sized; cannibalisation by Sublocade is not disclosed.",
+   "nextCatalyst": "Earliest dental MDL bellwether trial, end Q1 2028 or later",
+   "competition": "Generic buprenorphine/naloxone films plus Zubsolv and the long-acting injectables.",
+   "categoryName": "Opioid use disorder: sublingual buprenorphine/naloxone",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "generic buprenorphine/naloxone films (multiple), Zubsolv (Orexo), Sublocade (Indivior), Brixadi (Braeburn/Camurus), Vivitrol (Alkermes)",
+   "risks": [
+    "Dental MDL settlement or verdict",
+    "Generic and Sublocade cannibalisation",
+    "False Claims Act best-price case (colleague item, not re-checked)"
+   ],
+   "sources": [
+    {
+     "name": "Indivior 10-Q Q3 2026 (litigation, Subutex sale)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162828026068013/indv-20260930.htm"
+    },
+    {
+     "name": "Indivior Q3 2026 results press release",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/INDV/indivior-reports-third-quarter-2026-financial-bf50w5a9x5rn.html"
+    },
+    {
+     "name": "Indivior 10-K FY2025 (category share, Perseris)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162828026012237/indv-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "legacy-supernus-brands",
+   "drug": "oxcarbazepine XR, topiramate XR, apomorphine injection, safinamide, rimabotulinumtoxinB and other legacy brands",
+   "brand": "OXTELLAR XR, TROKENDI XR, APOKYN, XADAGO, MYOBLOC",
+   "codes": "",
+   "indication": "Epilepsy, migraine prevention, Parkinson's OFF episodes, cervical dystonia, chronic sialorrhea",
+   "modality": "small molecule",
+   "target": "Multiple",
+   "mechanism": "Established neurology brands: sodium channel and GABA modulators, dopamine agonist, MAO-B inhibitor and a botulinum toxin.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026 sales: Oxtellar XR $8.0M (-34%), Trokendi XR $10.2M, Apokyn $6.5M (-38%), other (Xadago, Myobloc, Osmolex ER) $3.4M (-52%); total $28.1M a quarter, shrinking; $54.9M Apokyn impairment in Q2 2026.",
+   "designations": "None",
+   "rights": "Wholly owned by legacy Supernus, US; Xadago licensed from Zambon (royalty rising to as high as the mid-teens percent; up to $30.0M sales milestones); Apokyn royalty to Britannia (rate undisclosed).",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Mature products with generics on market; 40% after royalties to Zambon and Britannia and low promotion.",
+   "peakSalesUSDm": 112,
+   "peakSalesBasis": "Q3 2026 run-rate $28.1M x 4 = $112M; already past peak.",
+   "currentAnnualSalesUSDm": 112,
+   "launchYear": 2010,
+   "yearsToPeak": 1,
+   "loeYear": 2027.9,
+   "loeBasis": "Settlements permit Xadago generics from December 2027 (10-K); Oxtellar XR and Trokendi XR generic dates per colleague (Sep 2024 and Jan 2023), not re-verified.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed products.",
+   "keyTrial": "Not applicable.",
+   "efficacy": "Q3 2026 Oxtellar XR sales fell 34% and Apokyn fell 38% year on year.",
+   "safety": "Not applicable.",
+   "evidenceGaps": "Whether the Sage Chemical antitrust trial (25 Jan 2027 per the 10-K) produces a liability.",
+   "nextCatalyst": "Sage Chemical antitrust trial on Apokyn, 25 Jan 2027 (status unverified)",
+   "competition": "Generics already compete in each category.",
+   "categoryName": "Legacy epilepsy and Parkinson's brands",
+   "categoryArea": "Neurology",
+   "categoryComparators": "generic oxcarbazepine XR, generic topiramate XR, Xadago generics (from Dec 2027), Botox and Dysport (cervical dystonia)",
+   "risks": [
+    "Faster erosion after Xadago generics",
+    "Antitrust liability in Sage Chemical case"
+   ],
+   "sources": [
+    {
+     "name": "Supernus Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001356576/000135657626000050/ex991earningsrelease.htm"
+    },
+    {
+     "name": "Supernus 10-Q Q3 2026 (impairment)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000051/supn-20260930.htm"
+    },
+    {
+     "name": "Supernus 10-K FY2025 (Sage Chemical trial date, Xadago)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000011/supn-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "spn-817-focal-epilepsy",
+   "drug": "SPN-817 (huperzine A, extended-release)",
+   "brand": "",
+   "codes": "SPN-817",
+   "indication": "Adjunctive treatment of treatment-resistant focal onset seizures",
+   "modality": "small molecule",
+   "target": "Acetylcholinesterase",
+   "mechanism": "Novel synthetic form of huperzine A, a potent acetylcholinesterase inhibitor, developed for anticonvulsant activity and tested at 3-4 mg twice daily.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2b RENAISSANCE 2 (NCT06798896) recruiting since 30 Dec 2024; ClinicalTrials.gov (updated 30 Sep 2026) shows primary completion Aug 2027, while trade press reports the readout slipped to 2028 on slow enrollment.",
+   "designations": "None identified",
+   "rights": "Wholly owned by the combined company worldwide.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned specialty neurology drug; 50% reflects a broader salesforce in a crowded market.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Adjunctive focal epilepsy is a $3B+ category with new entrants such as cenobamate, but generics set the price; 500 reflects a 10% share of a resistant-patient niche (assumption; no consensus found).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "Two US patents cover extended-release formulations; expiry dates not found (unverified); 2040 assumed.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 10,
+   "posRationale": "Neurology Phase 1 to approval is about 6%, Phase 2 about 10-15%. Earlier human work exists (open-label Phase 2 NCT05518578, n=60, and an open-label extension NCT07141329, n=100) but no efficacy results were found, so no uplift; a high placebo response in focal epilepsy and a 2:1 randomised design are neutral.",
+   "keyTrial": "RENAISSANCE 2, Phase 2b, n=216 per ClinicalTrials.gov (about 258 per the company), 2:1 SPN-817 to placebo, adjunctive to 1-4 anti-seizure drugs, 14-week maintenance, primary endpoint percent change in 28-day seizure frequency; 63 sites in 5 countries.",
+   "efficacy": "No Phase 2b data. No earlier efficacy results found.",
+   "safety": "No safety data in sources opened. Of 63 trial sites, one is terminated and two are suspended (ClinicalTrials.gov).",
+   "evidenceGaps": "Human efficacy proof of concept is unverified; dose response is untested; Phase 3 design and FDA feedback not disclosed.",
+   "nextCatalyst": "Phase 2b topline, H1 2028 (estimated; ClinicalTrials.gov primary completion Aug 2027 conflicts with trade press)",
+   "competition": "Crowded: cenobamate (SK Life Science), brivaracetam, lacosamide generics and azetukalner (Xenon, late stage). SPN-817 has no head-to-head data.",
+   "categoryName": "Focal onset seizures: adjunctive therapy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Xcopri/cenobamate (SK Life Science), Briviact/brivaracetam (UCB), Vimpat/lacosamide generics (UCB), azetukalner (Xenon, late stage), Fycompa/perampanel (Eisai)",
+   "risks": [
+    "Phase 2b misses; placebo response in epilepsy is high",
+    "Further enrollment delay beyond 2028",
+    "Phase 3 program of about $150M for a niche launch"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06798896 (retrieved)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06798896"
+    },
+    {
+     "name": "Supernus Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001356576/000135657626000050/ex991earningsrelease.htm"
+    },
+    {
+     "name": "Earnings Whispers via finviz (readout slipped to 2028)",
+     "date": "2026.10.29",
+     "url": "https://finviz.com/news/412330/supernus-ends-its-standalone-era-with-a-big-beat-and-higher-guidance-but-the-indivior-merger-now-drives-the-story"
+    },
+    {
+     "name": "Supernus 10-K FY2025 (SPN-817 description)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000011/supn-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Supernus, Inc. (formerly Indivior) 10-Q for Q3 2026",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162828026068013/indv-20260930.htm"
+  },
+  {
+   "name": "Supernus Pharmaceuticals 10-Q for Q3 2026",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000051/supn-20260930.htm"
+  },
+  {
+   "name": "Supernus Pharmaceuticals Q3 2026 results (Ex. 99.1)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001356576/000135657626000050/ex991earningsrelease.htm"
+  },
+  {
+   "name": "Indivior Q3 2026 results press release",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/INDV/indivior-reports-third-quarter-2026-financial-bf50w5a9x5rn.html"
+  },
+  {
+   "name": "Merger completion 8-K (credit agreement, officers)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625297/000110465926121013/tm2628720d1_8k.htm"
+  },
+  {
+   "name": "Merger completion press release",
+   "date": "2026.11.02",
+   "url": "https://www.stocktitan.net/news/SUPN/supernus-and-indivior-complete-merger-creating-a-diversified-cns-fj0i5pzbg92j.html"
+  },
+  {
+   "name": "8-K convertible note rate adjustment",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162529726000030/indv-20261103.htm"
+  },
+  {
+   "name": "Merger announcement press release (pro forma figures, $125M synergies)",
+   "date": "2026.08.03",
+   "url": "https://www.stocktitan.net/news/SUPN/supernus-pharmaceuticals-and-indivior-pharmaceuticals-to-merge-vdr4avcwb963.html"
+  },
+  {
+   "name": "Joint proxy statement/prospectus 424B3 (share counts; not re-opened by the second analyst)",
+   "date": "2026.09.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625297/000110465926107070/tm2623753-6_424b3.htm"
+  },
+  {
+   "name": "stockanalysis.com SUPN statistics",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/supn/statistics/"
+  },
+  {
+   "name": "stockanalysis.com SUPN price history",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/supn/history/"
+  },
+  {
+   "name": "stockanalysis.com SUPN forecast",
+   "date": "2026.11.20",
+   "url": "https://stockanalysis.com/stocks/supn/forecast/"
+  },
+  {
+   "name": "finviz SUPN quote page (statistics, headlines)",
+   "date": "2026.11.28",
+   "url": "https://finviz.com/quote.ashx?t=SUPN"
+  },
+  {
+   "name": "Bank of America initiation (Yahoo Finance)",
+   "date": "2026.11.09",
+   "url": "https://finance.yahoo.com/healthcare/articles/supernus-undervalued-indivior-merger-says-184500799.html"
+  },
+  {
+   "name": "Piper Sandler conference announcement",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/SUPN/supernus-inc-to-participate-in-the-piper-sandler-38th-annual-vfigpeasiixk.html"
+  },
+  {
+   "name": "StockTitan SUPN SEC filings list (auditor change 8-K of 24 Nov 2026, Form 4s)",
+   "date": "2026.11.28",
+   "url": "https://www.stocktitan.net/sec-filings/SUPN/"
+  },
+  {
+   "name": "Indivior 10-K FY2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162828026012237/indv-20251231.htm"
+  },
+  {
+   "name": "Supernus 10-K FY2025",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356576/000135657626000011/supn-20251231.htm"
+  }
+ ],
+ "researchNotes": "STRUCTURE: The SUPN ticker now belongs to the former Indivior (CIK 1625297), the legal acquirer; Supernus Pharmaceuticals is the accounting acquirer. Aggregators (stockanalysis cash $305M, debt $501M, TTM revenue $1.37B) show legacy Indivior only and were not used for the combined balance sheet. A new auditor (KPMG, previously Supernus Pharmaceuticals' auditor) replaced PwC effective 20 Nov 2026 (8-K, no disagreements reported); this follows from the reverse acquisition and is not a red flag by itself.\n\nPRICE MOVE: The stock fell from $36.28 (2 Nov) to $28.15 (3 Nov), a drop of $8.13 that equals the special dividend, so it is not a market sell-off. It has since risen to $30.59 (+8.7% from 28.15; about +6.7% including the dividend). The colleague's claim that the stock 'fell from the $40s' was wrong and is removed.\n\nCONFLICTS: (1) Shares: stockanalysis 207.72M versus finviz 124.77M; 207.72M is confirmed by the Indivior 10-Q cover (118.04M) plus 58.24M Supernus shares x 1.5401. finviz short float of 13% uses the stale count; on the correct count short interest is 15.9M shares, about 7.7% (stockanalysis). (2) Analyst targets: stockanalysis $54.13 mean (8 analysts, range $45-87) versus finviz $47.75 and BofA $47; stockanalysis is used because the tracker needs one number, but one $87 target lifts it. (3) 52-week range: finviz 21.48-33.22 and Earnings Whispers cite different bases (pre- and post-dividend, legacy tickers); not used. (4) BofA 2027 consensus revenue $1.9B versus stockanalysis $2.45B: the first likely covers legacy Indivior only. (5) Synergy claim: $125M annual cost synergies is confirmed in the announcement release and the Q3 Supernus release; the completion release gives no figure. The colleague's line that management 'met or beat a $200M target in the Sage deal' is not in any source opened and was removed.\n\nCOLLEAGUE ERRORS FIXED: Indivior Q3 operating income is $180M (not $195M) and 9M is $477M (47% margin); Sublocade margin cut from 55 to 50 and legacy Suboxone from 50 to 45. Quarterly opex was understated (361.6 implied by the wrong $195M) and is now 381.6 (Supernus $205.6M + Indivior $176M of cost of sales and operating expenses). The 'Sublocade LOE 2032' basis wrongly said later patents were mostly applications; the 10-K table lists granted patents to Nov 2035 and June 2038, so LOE is moved to 2033.0 as an assumption. Qelbree and Zurzuvae safety text now cite the boxed warnings. Onapgo trial text 'TOLEDO-style' replaced by TOLEDO results. Net leverage 0.7x and EBITDA $1.1B+ restated against BofA (net about 0.8x; 2027 EBITDA $1.2B versus consensus $1.1B). The Zurzuvae +107% collaboration revenue growth compares with a Q3 2025 that held only two months of Supernus ownership (acquired 31 Jul 2025).\n\nMODEL READ-OUT: The draft inputs gave $5,054M equity, $23.34 per diluted share, 24% below the $30.59 price. The colleague's own check claimed $6.8B and $31.4 per share, which the read-out does not support. After my changes (Sublocade margin 50 and LOE 2033.0, Suboxone margin 45) I estimate by scaling, not by rerunning the model, line values of about $2.6B Sublocade, $1.05B Qelbree, $1.3B Zurzuvae, $0.24B Gocovri, $0.44B Onapgo, $0.21B Suboxone legacy and $0.06B legacy brands, about $5.9B in total, or equity of about $5.1B and $23-24 per diluted share, about 22-25% below the price. The gap is inside the 50% band, so no input was forced toward the price. Not modeled: the $125M synergy target (about $0.5B or about $2 per share after costs to achieve), merger transaction costs, the dental MDL, the Sage CVR and the $95M Subutex proceeds. Even with synergies the model value stays below the price.\n\nSAGE CVR: Up to $201M undiscounted remains (tranches at $250M, $300M and $375M of US annual Zurzuvae net sales through 2027, 2028 and 2030). The 30 Sep balance sheet carries the liability at $0.2M. Implied 2026 US net revenue (collaboration revenue x 2) is about $290-300M, which looks above the first thresholds, so the carrying value and the run-rate do not reconcile. The CVR sales definition was not found; the $201M is left out of debt and flagged as a risk.\n\nUNVERIFIED: LTM revenue $2,230M = Indivior $1,374M (Q4 2025 $358M + 9M 2026 $1,016M; 9M confirmed in the 10-Q, Q4 2025 colleague figure) + Supernus about $858M (Q3 2026 $226.8M confirmed; Q4 2025 about $205M estimated). Earnings dates after Q4 2026 are inferred from last year's filing dates (Indivior 10-K 26 Feb 2026, Supernus 10-K 2 Mar 2026); only 'February' for combined 2027 guidance comes from Earnings Whispers. Term loan maturity and amortization undisclosed. Marketed-drug pivotal data for Qelbree, Gocovri and Onapgo safety were not re-checked. Qelbree Orange Book dates were not re-verified. Zurzuvae US sales growth (+53%) and patients treated (43,000) come from Earnings Whispers, not Biogen's release (not retrievable). Corporate presentation not found (supernus.com and ir.supernus.com returned 403). Brixadi sales not retrieved. Sage Chemical trial date is from the March 2026 10-K and could have moved after the 18 Sep 2026 dispositive hearing. The 424B3 was not re-opened.\n\nPROGRAMS LEFT OUT: SPN-820 (NV-5138): Phase 2b in treatment-resistant depression failed in Feb 2025 (colleague, not re-checked); a follow-on Phase 2b of about 200 adults with MDD (2400 mg twice weekly) is ongoing with no readout timing (Q3 release). SPN-443 (ADHD): Phase 1 start by end 2026. Indivior has no active pipeline work (colleague, 10-Q language). Zurzuvae in US major depressive disorder: status not found.",
+ "valueCase": {
+  "whyCheap": "The headline drop from $36.28 to $28.15 on 3 Nov was the $8.13 special dividend, and the stock has since recovered to $30.59, so the market has not sold it off. It still trades at about 5.5x BofA's 2027 EBITDA against peers at 8-14x because Sublocade (about 44% of pro forma revenue) faces formulation-patent expiry in 2031-2032, the Suboxone dental MDL (about 22,098 plaintiffs) is unsized, and the company just added $1.15B of debt in a merger with unproven synergies. Short interest is about 7.7% of shares (15.9M, up from 9.5M a month earlier).",
+  "marketFears": [
+   "Sublocade loses core formulation patent protection June 2031 to January 2032 while Brixadi takes share",
+   "Dental MDL settlement or trial loss that cannot yet be sized",
+   "Integration of two salesforces and $125M of synergies that may not arrive",
+   "Qelbree generic entry after the FDA stay lapses on 2 Oct 2028"
+  ],
+  "closesGap": [
+   {
+    "event": "Q4 2026 results with first combined 2027 guidance",
+    "date": "2027-02-26"
+   },
+   {
+    "event": "Q1 2027 results: Sublocade above $280M and first synergy evidence",
+    "date": "2027-05-05"
+   },
+   {
+    "event": "FDA decision on Onapgo second supplier",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Qelbree patent case: discovery closes, trial date set",
+    "date": "2027-11-17"
+   },
+   {
+    "event": "Q4 2027 results with 2028 guidance and leverage",
+    "date": "2028-02-26"
+   },
+   {
+    "event": "Earliest dental MDL bellwether trial",
+    "date": "2028-03-31"
+   },
+   {
+    "event": "SPN-817 Phase 2b topline",
+    "date": "2028-04-15"
+   }
+  ],
+  "trapRisks": [
+   "Dental MDL or other litigation takes several hundred million dollars of cash",
+   "Sublocade peaks below $1.5B or erodes before 2033, cutting part of its roughly $2.6B model value",
+   "Cash is spent on new business development, or the Citibank term loan (SOFR + 2.0-2.75%) costs more than the synergies save",
+   "Up to $201M of Sage CVR payments and merger costs reduce cash",
+   "Convertible notes dilute shareholders above about $32.33 per share"
+  ],
+  "financing": "Cash runway is not a constraint: the company is cash generative (Indivior nine-month operating cash flow $317M; Supernus guided $160-180M adjusted operating earnings for 2026). Cash is about $341M against $1,150M of debt, about 0.8x net leverage on BofA's EBITDA estimate; the $500M converts mature March 2031 and the term loan maturity is undisclosed. No equity raise is needed; a stock-funded deal at $30.59 would be dilutive, and $100M of the legacy Indivior buyback authorisation remained at 30 Sep (status after closing not verified).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The corrected inputs put model equity value at about $5.1B ($23-24 per diluted share), about 22-25% below the $30.59 price, because Sublocade's profit stream ends near 2033 and Zurzuvae and Qelbree carry margins and patent risk. The low EBITDA multiple reflects that cliff, so upside rests on synergies and a longer Sublocade tail rather than mispriced assets."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Sublocade (buprenorphine extended-release injection)",
+  "reason": "Sublocade is approved ($1,068M of sales, $1.5B peak estimate, about 50% pre-tax profit kept) but it is about 44% of pro forma revenue, its formulation patents expire June 2031 to January 2032 (the record's loss-of-exclusivity year is 2033, and the later 2035 and 2038 patents have unreviewed claims), and Brixadi is a direct rival. The second legs do not offset this: Qelbree (about $363M, 2033 exclusivity) faces eight generic filer groups, only Zurzuvae reaches 2037 and the company keeps about 30% of it, and the only pipeline asset (SPN-817) is Phase 2 with no efficacy data, so most of the revenue base loses exclusivity inside a ten-year hold.",
+  "exclusivityThrough": "2033",
+  "threats": [
+   "Sublocade formulation patents expire June 2031 to January 2032, so the roughly 44% of revenue that is the main cash flow is exposed to generics from about 2032, and the later 2035 and 2038 patents have unreviewed claims",
+   "Brixadi, the only other long-acting injectable buprenorphine, plus Vivitrol and generic films, compete for opioid use disorder patients and cap Sublocade's growth before the cliff",
+   "Qelbree loses its FDA stay on 2 Oct 2028 against eight generic filer groups (a loss on the 2033 and 2035 patents would remove about $360M of sales early), and the Suboxone dental MDL (about 22,098 plaintiffs) is unsized while the company carries $1.15B of debt"
+  ],
+  "checked": true
+ }
+}

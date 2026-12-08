@@ -1,0 +1,199 @@
+{
+ "id": "autism-spectrum-disorder",
+ "drugToBeat": {
+  "drug": "risperidone (Risperdal and generics)",
+  "company": "Johnson & Johnson (Janssen); many generics",
+  "why": "No drug is approved for core autism symptoms, so the bar is the approved irritability standard with the largest effect: risperidone beat placebo by 7.89 ABC-I points (95% CI -9.37 to -6.42) in the 2025 Cochrane network meta-analysis, versus 6.26 for aripiprazole."
+ },
+ "incumbentFlaw": "Risperidone treats irritability only, not social communication or repetitive behaviours, and its tolerability is poor: sedation 63% vs 15% on placebo, increased appetite 44% vs 15%, fatigue 31% vs 9%, parkinsonism 8% vs 1% in the label autism trials. Antipsychotics as a class also raised the risk of large weight gain (RR 2.40, 95% CI 1.25 to 4.60; very low certainty) in the Cochrane analysis.",
+ "scores": [
+  {
+   "drug": "risperidone",
+   "company": "Johnson & Johnson (generic)",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 1,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "Cochrane network meta-analysis: -7.89 ABC-I points vs placebo (13 studies, 906 patients, low certainty); sedation 63% vs 15% and parkinsonism 8% vs 1% in label trials."
+  },
+  {
+   "drug": "aripiprazole",
+   "company": "Otsuka (generic)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "Placebo-adjusted ABC-I -7.9 (flexible dose) and -4.0 to -6.0 (fixed doses) at 8 weeks; weight gain of 7% or more in 26.3% vs 7.1%, extrapyramidal events 18% vs 2%; 16-week maintenance trial did not establish efficacy."
+  },
+  {
+   "drug": "R(-)-MDMA (DT402)",
+   "company": "Definium Therapeutics",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 2,
+   "note": "Open-label, single-arm, single 200 mg dose in 5 adults; primary endpoint is an 11-point patient-rated effect scale, no numbers published, and no controlled data exist."
+  },
+  {
+   "drug": "zolmitriptan bilayer IR/ER (ML-004)",
+   "company": "MapLight Therapeutics",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "Randomised Phase 2 (n=161) missed its social-communication endpoint; the irritability signal is a prespecified subgroup of 20 adolescents (-9.58 ABC-I points, nominal p=0.013)."
+  },
+  {
+   "drug": "lumateperone (Caplyta)",
+   "company": "Johnson & Johnson (Intra-Cellular)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 1,
+   "note": "Two placebo-controlled Phase 3 trials in adolescent irritability (planned n=160 each, ABC-I at week 6) have not read out; primary completion Jun 2027; scores for efficacy and safety are assumptions from adult labels, not ASD data."
+  },
+  {
+   "drug": "balovaptan",
+   "company": "Roche",
+   "tracked": false,
+   "efficacy": 1,
+   "safety": 5,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "Phase 3 V1aduct (322 adults) stopped for futility: Vineland-II interim difference -1.84 points (95% CI -5.15 to 1.48); adverse events 60% vs 66% on placebo."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "BAART, NCT01333072 (Medical University of South Carolina)",
+   "comparison": "Risperidone (max 2.5 mg/day) vs aripiprazole (max 15 mg/day), children with autism, 10 weeks, primary endpoint ABC-I",
+   "status": "Completed Aug 2015; results posted Sep 2018; 61 randomised (30 vs 31)",
+   "readout": "Posted 26 Sep 2018",
+   "result": "Registry reports 10-week ABC-I values of 12.7 (SD 3.0, n=24) for risperidone vs 14.1 (SD 3.5, n=27) for aripiprazole, a 1.4-point gap in favour of risperidone; whether this is a score or a change from baseline, and any significance test, was not confirmed and is unverified.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT01333072"
+  },
+  {
+   "trial": "Pragmatic weight-gain trial, NCT04903353 (Vanderbilt University Medical Center)",
+   "comparison": "Risperidone vs aripiprazole, children with autism, primary endpoint weight change at 3 months",
+   "status": "Completed 1 Dec 2025; n=30; registry lists two active-comparator arms of patients prescribed each drug, randomisation not confirmed",
+   "readout": "Not yet reported (no results posted at last check)",
+   "result": "not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04903353"
+  },
+  {
+   "trial": "Oxidative stress trial, NCT05868720 (AIIMS Bhubaneswar)",
+   "comparison": "Risperidone 1 mg/day vs aripiprazole 2 mg/day, ASD, 6 weeks, primary endpoint serum glutathione (not a symptom scale)",
+   "status": "Status unknown; last verified May 2023; estimated n=42",
+   "readout": "Estimated completion Mar 2025; no results found",
+   "result": "not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05868720"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "DFTX",
+   "assetId": "dt402-asd",
+   "drug": "R(-)-MDMA (DT402)",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Only candidate aimed at core social engagement and rigidity rather than irritability, with a possibly cleaner profile than the 63% sedation seen on risperidone; the company reports gains in 5 adults but no numbers, and no control arm exists.",
+   "against": "risperidone (the approved irritability standard); no approved drug exists for core symptoms, so the realistic first test is any controlled benefit on a validated social scale",
+   "proofEvent": "Controlled multiple-dose Phase 2 on a validated social-communication measure (for example SRS-2 or Vineland) with cardiovascular safety data",
+   "proofDate": "",
+   "proofDateLabel": "Multiple-dose Phase 2 start expected 2027 (company); controlled readout undated, probably 2028 or later",
+   "whatWouldDisprove": "A placebo-controlled study with no separation from placebo on a validated social-communication scale (the pattern of balovaptan, oxytocin and bumetanide), or a cardiovascular or abuse-liability signal that rules out multi-day dosing."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "lumateperone (Caplyta)",
+   "company": "Johnson & Johnson (Intra-Cellular)",
+   "why": "Two placebo-controlled Phase 3 trials in adolescent ASD irritability (NCT06706674, NCT06690398; 21 mg and 42 mg vs placebo, ABC-I at week 6) complete Jun 2027; the claim is lower metabolic and movement liability than risperidone, but there is no ASD data and no active comparator."
+  },
+  {
+   "drug": "xanomeline-trospium (Cobenfy)",
+   "company": "Bristol-Myers Squibb",
+   "why": "First non-dopamine-blocking mechanism in late-stage ASD irritability; two Phase 3 trials (NCT07284745, NCT07285798, planned n=176 each) started Oct 2026 with primary completion Aug 2029, so proof is years away."
+  },
+  {
+   "drug": "zolmitriptan bilayer IR/ER (ML-004)",
+   "company": "MapLight Therapeutics",
+   "why": "Missed its primary social-communication endpoint in Phase 2 IRIS (Jun 2026); now pursuing adolescent irritability on a 20-patient subgroup signal (effect size 1.33, nominal p=0.013) with no antipsychotic-type side effects reported, pending an End-of-Phase 2 meeting."
+  },
+  {
+   "drug": "NTI164 (CBDA-dominant cannabis extract)",
+   "company": "Fenix Innovation Group with Neurotech International",
+   "why": "Phase 3 (NCT07257939, planned n=200, ages 6-21) started Nov 2026 with a Vineland-3 adaptive-behaviour primary endpoint at week 16, but there is no reviewed controlled efficacy data and primary completion is Jul 2029."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Class record: autism-spectrum-disorder.json (fact-checked, 2026-11-26)",
+   "url": "",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07303907: DT402 Phase 2a (single arm, n=5, 200 mg, completed 16 Sep 2026)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07303907",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT01333072: BAART risperidone vs aripiprazole",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT01333072",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04903353: pragmatic weight-gain trial, risperidone vs aripiprazole",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04903353",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05868720: risperidone vs aripiprazole, oxidative stress",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05868720",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06706674: lumateperone Phase 3 in ASD irritability",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06706674",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "Cochrane Database Syst Rev 2025: atypical antipsychotics for ASD, network meta-analysis (PMID 40396498)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40396498",
+   "date": "2025-05-21"
+  },
+  {
+   "name": "J Psychopharmacol 2025: network meta-analysis of agitation treatments in ASD or intellectual disability (PMID 39690490)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39690490",
+   "date": "2024-12"
+  },
+  {
+   "name": "DailyMed: Risperdal label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/7e117c7e-02fc-4343-92a1-230061dfc5e0.xml",
+   "date": "2026-10-26"
+  },
+  {
+   "name": "DailyMed: Abilify label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/c040bd1d-45b7-49f2-93ea-aed7220b30ac.xml",
+   "date": "2025-02-03"
+  },
+  {
+   "name": "Lancet Psychiatry: balovaptan V1aduct Phase 3 (PMID 35151410)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=35151410",
+   "date": "2022-03-01"
+  },
+  {
+   "name": "MapLight press release: ML-004 IRIS topline (via Finviz)",
+   "url": "https://finviz.com/news/362944/maplight-announces-topline-results-from-phase-2-iris-study-for-ml-004-in-autism-spectrum-disorder",
+   "date": "2026-06-22"
+  }
+ ],
+ "notes": "Verdict: no tracked drug is best in class or a leading candidate; DFTX (DT402) is too early to tell. It has 5 open-label patients and no control arm, and the class has had no positive controlled core-symptom trial (balovaptan, oxytocin and bumetanide all failed). Head-to-head evidence in this class is limited to risperidone vs aripiprazole irritability studies: BAART is small (61 randomised), one pragmatic 30-patient weight-gain study has no posted results, and the third trial uses a biomarker endpoint. The Cochrane network meta-analysis (-7.89 vs -6.26 ABC-I points vs placebo, low certainty) is an indirect comparison and is why risperidone is named drug to beat; the aripiprazole figure there differs from the label figures of -4.0 to -7.9 because it pools studies. Caveats: irritability trials (ABC-I) and core-symptom trials (Vineland, SRS-2, ABI) measure different things, so DT402 cannot be compared with risperidone on efficacy; the BAART 12.7 vs 14.1 values are as shown on the registry and the metric definition was not confirmed; the DT402 registry primary endpoint is a patient-rated effect scale, not a validated ASD measure; DT402 next-study timing (2027) comes from the company pipeline page cited in the class record and the registry does not mention it; NCT04903353 randomisation is unconfirmed. Not fetched this session: DailyMed labels and company releases were taken from the class record. No active-comparator arm was found in the lumateperone Phase 3 (placebo and two doses).",
+ "_challenged": false,
+ "_changes": []
+}

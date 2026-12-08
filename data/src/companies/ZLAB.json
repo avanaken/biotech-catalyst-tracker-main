@@ -1,0 +1,863 @@
+{
+ "ticker": "ZLAB",
+ "name": "Zai Lab Limited",
+ "exchange": "Nasdaq (ADS: ZLAB); also listed in Hong Kong (9688)",
+ "hq": "Shanghai, China (US office in Cambridge, Massachusetts)",
+ "website": "https://www.zailaboratory.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found: SEC 8-K list runs to 2026-11-05 plus the 2026-10-23 private placement 8-K; stocktitan headlines end 2026-11-13. Insider ownership 7.1% and short float 7.1% per finviz; stockanalysis shows 1.96% and 6.73% (conflict).",
+ "profile": "commercial_stage",
+ "oneLiner": "Shanghai-based biopharma that sells in-licensed medicines in China (about $430M annualised product revenue) and is developing zocilurtatug pelitecan (zoci), a DLL3-targeting antibody-drug conjugate (ADC), for a first US launch targeted for 2028.",
+ "whyOnList": "The screen flagged ZLAB because the $34.21 mean analyst target is 48% above the $23.07 price. On closer look the model value is about $18 per ADS, below the price, so it does not screen as cheap. The 18-month case rests on the 1H 2027 epNEC (extrapulmonary neuroendocrine carcinoma) topline, a 2027 US accelerated-approval filing, the 2H 2027 DLLEVATE interim and the first China reimbursement quarters for KarXT and VYVGART Hytrulo.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Autoimmune and neuromuscular",
+  "Psychiatry"
+ ],
+ "market": {
+  "price": 23.07,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 2855.5,
+  "sharesBasicM": 123.78,
+  "sharesDilutedM": 127.5,
+  "sharesNote": "ADS equivalents (1 ADS = 10 ordinary shares). The 10-Q cover and S-3 table give 1,124,448,350 ordinary shares at 2026-10-31 (112.44M ADS), nearly unchanged from 1,124,322,530 at 2026-09-30, so that count appears to exclude the 11.34M ADSs (113.4M ordinary shares) sold in the PIPE (private investment in public equity) that closed 2026-10-27. Basic = 112.44 + 11.34 = 123.78M (medium confidence; if the cover already included the PIPE, basic would be 112.44M). Stockanalysis and finviz show 124.84M, close to issued shares including treasury. Diluted adds 22.09M unvested restricted shares (2.21M ADS) and about 1.5M ADS of net in-the-money options (69.45M options = 6.95M ADS; exercise prices not found, estimate). No convertible notes or pre-funded warrants.",
+  "cashUSDm": 800.9,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 252.4,
+  "debtNote": "Short-term bank working-capital loans in mainland China at 2026-09-30 (weighted-average rate 2.35%, generally one-year terms, rolled); no convertible notes or long-term debt. Excludes about $15M of lease liabilities (stockanalysis total debt $267.5M includes them) and $101.1M restricted cash.",
+  "quarterlyOpexUSDm": 119.9,
+  "runwayGuidance": "No numeric runway or profitability date in the Q3 2026 release; management expects 'a return to meaningful growth in 2027'. Liquidity section of the 10-Q could not be retrieved (going-concern language unverified).",
+  "ltmRevenueUSDm": 441.7,
+  "consensusPriceTargetUSD": 34.21,
+  "analystRatingSummary": "9 Strong Buy, 2 Buy, 1 Hold (12 analysts); mean target $34.21, median $34.75, range $24.25 to $56 per stockanalysis.com, 24 Nov 2026 (finviz mean $35.90)"
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Early pipeline (ZL-1503 IL-13/IL-31Ra bispecific, ZL-6201 LRRC15 ADC, ZL-1311 MUC17/CD3, ZL-1222 PD-1/IL-12, elegrobart in thyroid eye disease) is left out of value. $100.0M current restricted cash (secures the Bank of China standby letter of credit facility) is excluded from cash.",
+ "thesis": {
+  "bull": [
+   "Zoci reaches the US in 2028 via accelerated approval in epNEC, then expands into 2L and 1L small cell lung cancer (SCLC); 1L doublet showed 81.8% confirmed response rate in 33 patients (investigator-assessed).",
+   "China revenue returns to growth in 2027 as KarXT and VYVGART Hytrulo start reimbursed (NRDL, National Reimbursement Drug List) volumes on 2027-01-01 and new efgartigimod indications are filed.",
+   "About $800M of cash after the $241M net PIPE, which at our estimated $60-65M quarterly burn is about three years (management gives no runway).",
+   "Large specialist investors (TCGX, RTW, RA Capital, Wellington) bought $250M at $22.04, close to the current price."
+  ],
+  "bear": [
+   "China product revenue fell 7% year on year in Q3 2026 (11% at constant currency); management gives no numeric guidance or profit date.",
+   "Zejula fell 24% on generic olaparib procurement, VYVGART fell 13% on an NRDL renewal price adjustment and OPTUNE fell 38%; the new KarXT and Hytrulo NRDL prices are undisclosed.",
+   "Zoci's 1L Phase 3 (530 patients, overall survival endpoint) completes around mid-2030, so most zoci value sits behind a long, costly and uncertain trial.",
+   "The 11.34M PIPE ADSs are registered for resale (S-3ASR), which can cap the stock near $22."
+  ],
+  "keyDebate": "Can the China base stop shrinking in 2027 while zoci turns a 40% epNEC response rate and early SCLC data into US sales from 2028?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year-end 2026",
+   "certainty": "guided",
+   "event": "Start of global Phase 3 of zoci plus a PD-L1 inhibitor in 1L extensive-stage SCLC (NCT07796100; ClinicalTrials.gov start estimated 2026-12-31)",
+   "assetId": "zocilurtatug-sclc-1l",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "First patient dosed by year-end 2026 in the 530-patient trial with overall survival as primary endpoint.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-third-quarter-2026-financial-results-and-recent-2y7f9cnepri0.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year-end 2026",
+   "certainty": "guided",
+   "event": "US IND (investigational new drug application) for ZL-1311 (MUC17/CD3 T-cell engager)",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "IND filed or cleared in 2026, keeping the 1H 2027 global Phase 1 start on track.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-third-quarter-2026-financial-results-and-recent-2y7f9cnepri0.html"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-01-01",
+   "dateLabel": "1 Jan 2027",
+   "certainty": "fixed",
+   "event": "2026 NRDL takes effect: first-time reimbursement for KarXT and VYVGART Hytrulo; NUZYRA, QINLOCK and AUGTYRO renewed",
+   "assetId": "karxt-schizophrenia-china",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Volume growth that outruns the undisclosed NRDL price cuts, visible in Q1 2027 sales.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-first-time-inclusion-of-kar-xt-and-vyvgart-hytrulo-634man01ervk.html"
+  },
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb to early Mar 2027",
+   "certainty": "estimated",
+   "event": "Q4 and FY2026 results (FY2025 results came 2026-02-26; no numeric guidance was given for 2026)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Q4 revenue above Q3's $108.2M and a numeric 2027 outlook or profit-timing target; consensus 2027 revenue is $536M.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-fourth-quarter-and-full-year-2025-financial-wflbdlzzmzvm.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "Topline from the zoci Phase 2 expansion cohort in previously treated epNEC (enrollment complete); basis for the planned US accelerated-approval BLA",
+   "assetId": "zocilurtatug-epnec",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Confirmed objective response rate near 40% or higher in the full cohort, median duration of response above 6 months, blinded review consistent with investigator data, and no new ILD or hematologic signal.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/zai-lab-presents-updated-clinical-data-demonstrating-zocilurtatug-8oz5ea1dbddk.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "DLLEVATE (2L+ SCLC Phase 3) enrollment completion",
+   "assetId": "zocilurtatug-sclc-2l",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Enrollment closes on time, including enough post-tarlatamab patients, which sets up the 2H 2027 interim.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-second-quarter-2026-financial-results-and-recent-6ktgfhgmc6dc.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "ZL-1503 Part B data in atopic dermatitis patients, ZL-6201 dose-escalation topline and ZL-1311 global Phase 1 start",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Dose-dependent pharmacology and clean safety for ZL-1503 in patients and responses at tolerable doses for ZL-6201, supporting partnering interest.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/zai-lab-presents-positive-first-in-human-data-for-zl-1503-a-novel-il-0ndjung5g4xe.html"
+  },
+  {
+   "date": "2027-05-06",
+   "windowEnd": "2027-05-07",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: first quarter with NRDL volumes for KarXT and VYVGART Hytrulo (Q1 2026 was reported 2026-05-07)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Year-on-year product revenue growth, KarXT above $5M a quarter, VYVGART above its Q3 2026 level of $24.1M.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "China sBLA filings for efgartigimod in myositis, seronegative gMG and ocular MG; first sBLA acceptances may follow",
+   "assetId": "efgartigimod-myasthenia-gravis-greater-china",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "All three filings submitted in 2027 and accepted by China's CDE (Center for Drug Evaluation).",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-third-quarter-2026-financial-results-and-recent-2y7f9cnepri0.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Elegrobart (subcutaneous anti-IGF-1R, thyroid eye disease) China Phase 3 topline",
+   "assetId": "",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Statistically significant proptosis response versus placebo in China.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-third-quarter-2026-financial-results-and-recent-2y7f9cnepri0.html"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-06",
+   "dateLabel": "Early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Sequential growth continues for a second NRDL quarter and cash stays above $700M.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (start guided)",
+   "certainty": "guided",
+   "event": "Start of global Phase 3 of zoci monotherapy as 1L maintenance in epNEC (the confirmatory trial for accelerated approval)",
+   "assetId": "zocilurtatug-epnec",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "First patient dosed before or around the BLA filing, which the FDA will want for an accelerated approval.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/zai-lab-presents-updated-clinical-data-demonstrating-zocilurtatug-8oz5ea1dbddk.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "BLA submission to the FDA for accelerated approval of zoci in previously treated epNEC (company says 'potential US accelerated approval submission' in 2027 after the 1H topline)",
+   "assetId": "zocilurtatug-epnec",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "BLA submitted by year-end 2027 and accepted with priority review, which keeps a 2028 launch alive (decision would fall about mid-2028, after this tracker's horizon).",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-third-quarter-2026-financial-results-and-recent-2y7f9cnepri0.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "DLLEVATE potential interim analysis (about 200 patients per a third-party summary of the Q3 call; confirmed ORR by blinded review) of zoci versus topotecan or amrubicin in relapsed SCLC",
+   "assetId": "zocilurtatug-sclc-2l",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Confirmed response rate well above chemotherapy (our bar: 50% or more versus about 20-25%) with no early overall-survival detriment, enough to support an accelerated-approval filing.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-third-quarter-2026-financial-results-and-recent-2y7f9cnepri0.html"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-05",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Full-year revenue tracking above 2026 and a narrower operating loss than the $63.0M reported in Q3 2026.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/"
+  },
+  {
+   "date": "2028-02-24",
+   "windowEnd": "2028-03-05",
+   "dateLabel": "Late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and FY2027 results with 2028 guidance",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "2027 revenue at or above the $536M consensus and a dated profitability target.",
+   "sourceUrl": "https://stockanalysis.com/stocks/zlab/forecast/"
+  },
+  {
+   "date": "2028-03-01",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Late 2027 to 1H 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "BLA submission for zoci in relapsed SCLC based on the DLLEVATE interim (our inference; the company has not dated it)",
+   "assetId": "zocilurtatug-sclc-2l",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "FDA agrees response-rate data support accelerated approval and accepts the file.",
+   "sourceUrl": "https://finviz.com/news/417184/zai-labs-zoci-data-outshine-a-stalling-china-business-as-losses-widen-and-revenue-growth-slows"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-07",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Continued year-on-year growth and cash above $600M ahead of the zoci launch.",
+   "sourceUrl": "https://www.stocktitan.net/news/ZLAB/"
+  }
+ ],
+ "assets": [
+  {
+   "id": "zocilurtatug-epnec",
+   "drug": "zocilurtatug pelitecan (zoci)",
+   "brand": "",
+   "codes": "ZL-1310",
+   "indication": "Previously treated extrapulmonary neuroendocrine carcinoma (epNEC), US accelerated approval",
+   "modality": "antibody-drug conjugate",
+   "target": "DLL3",
+   "mechanism": "DLL3-targeting antibody linked to a topoisomerase-inhibitor payload; activity was seen across DLL3 expression levels, including low or absent.",
+   "stage": "Phase 3",
+   "stageDetail": "Registrational single-arm Phase 2 expansion cohort (NCT06885281) is fully enrolled; topline guided for 1H 2027, then a potential US accelerated-approval BLA in 2027 based on FDA feedback (no formal FDA agreement disclosed). An FDA decision would fall about mid-2028.",
+   "designations": "FDA Fast Track for epNEC (2026-05-11); FDA Orphan Drug Designation for neuroendocrine carcinomas (2026-08-03); EMA orphan designation for pulmonary NECs (2026-06-16)",
+   "rights": "Zai Lab develops zoci under a licence from MediLink Therapeutics and told Amgen it retains full ownership; it may owe up to $584.0M of milestones and tiered royalties from high-single to low-teen percent (Q3 2026 10-Q). Territory wording ('licensed territory') and the licence date are unverified.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned oncology about 60% pre-tax margin, less MediLink royalty of about 10% of sales = 50%. No partner economics assumed.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "Estimate: 4,000-5,000 US previously treated epNEC patients a year x 35% share x about $90k net per course = about $140M, grossed up about 1.7x for ex-US. No analyst figure found. Not double counted with SCLC lines.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.7,
+   "yearsToPeak": 5,
+   "loeYear": 2040.7,
+   "loeBasis": "12 years of biologic exclusivity from an assumed mid-2028 approval; patent expiry not verified.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 15,
+   "posRationale": "Start from the 15% Phase 2-to-approval base rate (oncology is lower, about 5% from Phase 1). Raised for no approved therapy in the setting, a 40% response rate in 60 patients, low grade 3+ related toxicity and FDA-supported single-arm path. Held at 55% because the median response lasts 5.6 months, results are investigator-assessed with no blinded review published, and the FDA has not publicly agreed to the filing package.",
+   "keyTrial": "NCT06885281, Phase 1b/2, 166 planned, single-arm, zoci 1.6 mg/kg every 3 weeks in selected solid tumours (neuroendocrine carcinomas); Phase 2 primary endpoint confirmed ORR by blinded independent review; ClinicalTrials.gov primary completion Aug 2027.",
+   "efficacy": "Investigator-assessed confirmed ORR 40.0% (24/60; 95% CI 27.6-53.5%), disease control 55.0%, median duration of response 5.6 months (95% CI 3.0-9.3); 6 of 18 responders with 6+ months possible follow-up were still responding or had 6+ month responses. GEP-NEC ORR 35.9% (14/39), other epNEC 47.6% (10/21). PFS not reported.",
+   "safety": "133 patients: grade 3+ treatment-related events 12.8%; grade 3+ events of any cause 29.3% (anemia 5.3%, neutropenia 3.8%); 0.8% treatment-related discontinuation; grade 2 interstitial lung disease (ILD) 1.5% (2 patients), none grade 3+; no treatment-related deaths.",
+   "evidenceGaps": "No PFS or overall survival, no randomised data, no blinded-review results, 60-patient primary cohort; FDA has not confirmed the final package or label.",
+   "nextCatalyst": "Phase 2 expansion topline, 1H 2027 (guided); BLA in 2027 (estimated)",
+   "competition": "No approved therapy specific to previously treated extrapulmonary NEC; care uses off-label chemotherapy. Tarlatamab (Amgen) and obrixtamig (Boehringer Ingelheim) are DLL3 agents; both partners run combination studies with zoci in SCLC. Their NEC programs are unverified.",
+   "categoryName": "Extrapulmonary neuroendocrine carcinoma (previously treated)",
+   "categoryArea": "Oncology",
+   "categoryComparators": "tarlatamab (Amgen), obrixtamig (Boehringer Ingelheim), topotecan, irinotecan-based chemotherapy (FOLFIRI)",
+   "risks": [
+    "Full-cohort response rate falls below the 40% seen in 60 patients",
+    "FDA asks for randomised confirmatory data before accepting the filing",
+    "Short response duration limits uptake and the label"
+   ],
+   "sources": [
+    {
+     "name": "Zai Lab zoci epNEC data release",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/ZLAB/zai-lab-presents-updated-clinical-data-demonstrating-zocilurtatug-8oz5ea1dbddk.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06885281",
+     "date": "2026.08.21",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06885281"
+    },
+    {
+     "name": "Zai Lab FDA Fast Track release (epNEC)",
+     "date": "2026.05.11",
+     "url": "https://www.stocktitan.net/news/ZLAB/zai-lab-receives-u-s-fda-fast-track-designation-for-zocilurtatug-8e0julxr7fri.html"
+    },
+    {
+     "name": "Zai Lab FDA orphan designation release",
+     "date": "2026.08.03",
+     "url": "https://www.stocktitan.net/news/ZLAB/u-s-fda-grants-orphan-drug-designation-to-zai-lab-s-dll3-targeting-faoircfvaqwk.html"
+    },
+    {
+     "name": "Zai Lab 10-Q for Q3 2026 (MediLink terms)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070521/zlab-20260930.htm"
+    }
+   ]
+  },
+  {
+   "id": "zocilurtatug-sclc-2l",
+   "drug": "zocilurtatug pelitecan (zoci)",
+   "brand": "",
+   "codes": "ZL-1310",
+   "indication": "Previously treated small cell lung cancer (2L and later), global",
+   "modality": "antibody-drug conjugate",
+   "target": "DLL3",
+   "mechanism": "DLL3-targeting antibody linked to a topoisomerase-inhibitor payload.",
+   "stage": "Phase 3",
+   "stageDetail": "DLLEVATE (NCT07218146) started 2025-11-30 and is recruiting; enrollment completion guided for 1H 2027 and a potential interim analysis (about 200 patients per third-party call summary) for 2H 2027, with a possible US accelerated-approval filing after it.",
+   "designations": "FDA Fast Track (May 2025) and Orphan Drug Designation for SCLC",
+   "rights": "Zai Lab develops zoci under the MediLink licence (up to $584.0M milestones, tiered royalties high-single to low-teen percent). Amgen (with tarlatamab) and Boehringer Ingelheim (with obrixtamig) run combination studies; Zai Lab keeps full ownership of zoci; no commercial partner.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned oncology about 60% less MediLink royalty of about 10% = 50%.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "Estimate: about 12,000 US patients a year treated 2L or later x 25-30% share x about $90k net per course = about $290M, grossed up about 1.7x for ex-US. Set below the 1L line because tarlatamab already holds this setting and 1L success would cannibalise it. No analyst figure found; unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.2,
+   "yearsToPeak": 5,
+   "loeYear": 2040.7,
+   "loeBasis": "12 years of biologic exclusivity from the first zoci approval (assumed mid-2028); patent expiry not verified.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 50,
+   "posRationale": "Start from the 50% Phase 3 base rate. Phase 1 data (intracranial ORR 53.7%, grade 3+ related events 19.9%) are encouraging and Fast Track exists, but the Phase 3 is randomised against chemotherapy in a setting where tarlatamab is approved, the interim depends on enrolling enough post-tarlatamab patients, and systemic response data were not found. No uplift.",
+   "keyTrial": "DLLEVATE (NCT07218146), Phase 3, 480 planned, randomised, zoci versus investigator's choice of topotecan or amrubicin in relapsed SCLC; dual primary endpoints confirmed ORR by blinded review and overall survival; primary completion estimated 2028-06.",
+   "efficacy": "No randomised data. Phase 1 in previously treated ES-SCLC (n=136, 36% with brain metastases, median follow-up 7.9 months): intracranial ORR 53.7% (22/41, 7 complete responses); 62.5% (10/16) at 1.6 mg/kg. Systemic ORR not reported in the release opened.",
+   "safety": "Phase 1 (n=136): grade 3+ treatment-related events 19.9% (16.4% at 1.6 mg/kg); neutropenia 9.6%, anemia 8.8%, thrombocytopenia 3.7%. Pooled epNEC safety (n=133): ILD 1.5%, grade 2 only. Hematologic toxicity is the main risk.",
+   "evidenceGaps": "No randomised or overall-survival data; systemic ORR in 2L SCLC not found; interim rules and FDA acceptance of response rate for accelerated approval are not public.",
+   "nextCatalyst": "DLLEVATE enrollment completion 1H 2027; potential interim analysis 2H 2027 (guided)",
+   "competition": "Tarlatamab (Imdelltra, Amgen) is approved for ES-SCLC after platinum chemotherapy (boxed warning for cytokine release syndrome and neurotoxicity; label revised 2026-09). Topotecan and lurbinectedin are chemotherapy options; ifinatamab deruxtecan and other DLL3 or B7-H3 agents are in late-stage trials. Zoci is positioned on tolerability and intracranial activity, with no cytokine release syndrome expected from an ADC.",
+   "categoryName": "Small cell lung cancer: second line and later",
+   "categoryArea": "Oncology",
+   "categoryComparators": "tarlatamab (Amgen), lurbinectedin (Jazz), topotecan, obrixtamig (Boehringer Ingelheim), ifinatamab deruxtecan (Daiichi Sankyo/Merck)",
+   "risks": [
+    "Interim response rate does not clearly beat chemotherapy or tarlatamab",
+    "Interim needs enough post-tarlatamab patients, which could delay it",
+    "Overall survival endpoint pushes full approval to 2028 or later"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07218146 (DLLEVATE)",
+     "date": "2026.10.16",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07218146"
+    },
+    {
+     "name": "Zai Lab zoci 2L SCLC intracranial data release",
+     "date": "2026.04.17",
+     "url": "https://www.stocktitan.net/news/ZLAB/zai-lab-presents-new-data-demonstrating-zocilurtatug-pelitecan-zoci-fzkmty23xjwq.html"
+    },
+    {
+     "name": "Zai Lab Q3 2026 results",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-third-quarter-2026-financial-results-and-recent-2y7f9cnepri0.html"
+    },
+    {
+     "name": "Earnings Whispers Q3 2026 review (interim of about 200 patients; third-party)",
+     "date": "2026.11.05",
+     "url": "https://finviz.com/news/417184/zai-labs-zoci-data-outshine-a-stalling-china-business-as-losses-widen-and-revenue-growth-slows"
+    },
+    {
+     "name": "DailyMed IMDELLTRA label",
+     "date": "2026.09.11",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=imdelltra"
+    }
+   ]
+  },
+  {
+   "id": "zocilurtatug-sclc-1l",
+   "drug": "zocilurtatug pelitecan (zoci)",
+   "brand": "",
+   "codes": "ZL-1310",
+   "indication": "First-line extensive-stage small cell lung cancer (zoci plus a PD-L1 inhibitor)",
+   "modality": "antibody-drug conjugate",
+   "target": "DLL3",
+   "mechanism": "DLL3-targeting ADC combined with atezolizumab or durvalumab to replace platinum chemotherapy in the first-line backbone.",
+   "stage": "Phase 3",
+   "stageDetail": "Global Phase 3 (NCT07796100, 530 patients) is not yet recruiting; ClinicalTrials.gov lists an estimated start of 2026-12-31 and primary completion 2030-06-30.",
+   "designations": "FDA Fast Track (May 2025) and Orphan Drug Designation for SCLC",
+   "rights": "Zai Lab develops zoci under the MediLink licence; Amgen and Boehringer Ingelheim run combination studies only.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned oncology about 60% less MediLink royalty of about 10% = 50%. A partner deal for ex-US would trade margin for lower development cost.",
+   "peakSalesUSDm": 1400,
+   "peakSalesBasis": "Estimate: about 20,000 US 1L ES-SCLC patients a year x 30% share x about $120k net per course = about $720M, grossed up about 1.8x for ex-US. Partly displaces the 2L line; no analyst figure found; unverified.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.8,
+   "yearsToPeak": 6,
+   "loeYear": 2040.7,
+   "loeBasis": "12 years of biologic exclusivity from the first zoci approval (assumed mid-2028); the 1L launch falls late in that window, which limits peak years.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 50,
+   "posRationale": "Start from the 50% Phase 3 base rate and cut to 35%: the only human data are a 33-patient investigator-assessed Phase 1b with 15 patients past six months, the primary endpoint is overall survival against an active chemotherapy plus immunotherapy standard, and the trial has not started.",
+   "keyTrial": "NCT07796100, Phase 3, 530 planned, randomised open-label, zoci plus atezolizumab or durvalumab versus platinum-etoposide plus atezolizumab (then atezolizumab plus lurbinectedin maintenance) or durvalumab; primary endpoint overall survival.",
+   "efficacy": "Phase 1b doublet (zoci 1.6 mg/kg plus atezolizumab, n=33): investigator-assessed confirmed ORR 81.8% (27/33; 95% CI 64.5-93.0%), 6-month PFS 81.9%; among 15 patients with 6+ months follow-up, median PFS not reached at 10 months. Triplet with carboplatin (n=13): ORR 92.3%, median PFS 8.4 months.",
+   "safety": "Doublet: grade 3+ related events 9.1%, grade 3+ events of any cause 21.2%, no related discontinuations, one grade 1 ILD; anemia 48.5% and neutropenia 27.3% (all grades). Triplet: grade 3+ events 76.9%.",
+   "evidenceGaps": "Small, early, investigator-assessed dataset; no randomised comparison (comparison with chemotherapy plus immunotherapy is indirect); Phase 3 not yet dosing.",
+   "nextCatalyst": "Phase 3 first patient dosed by year-end 2026 (guided); overall-survival data not expected before 2030",
+   "competition": "The first-line standard is platinum, etoposide and atezolizumab or durvalumab, with lurbinectedin maintenance. Tarlatamab and other DLL3 or B7-H3 agents are moving toward first line, so zoci would be one of several options.",
+   "categoryName": "Small cell lung cancer: first-line extensive stage",
+   "categoryArea": "Oncology",
+   "categoryComparators": "atezolizumab plus chemotherapy (Roche), durvalumab plus chemotherapy (AstraZeneca), lurbinectedin (Jazz), tarlatamab (Amgen), obrixtamig (Boehringer Ingelheim), ifinatamab deruxtecan (Daiichi Sankyo/Merck)",
+   "risks": [
+    "Overall survival benefit over chemotherapy plus immunotherapy is smaller than the Phase 1b response rate implies",
+    "Tarlatamab and other agents reach first line first",
+    "About $300M of trial cost delays profit to the 2030s"
+   ],
+   "sources": [
+    {
+     "name": "Zai Lab zoci 1L ES-SCLC ESMO 2026 data",
+     "date": "2026.10.23",
+     "url": "https://www.stocktitan.net/news/ZLAB/zai-lab-s-zocilurtatug-pelitecan-zoci-formerly-zl-1310-demonstrates-liqmezjkdlk7.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07796100",
+     "date": "2026.08.31",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07796100"
+    }
+   ]
+  },
+  {
+   "id": "efgartigimod-myasthenia-gravis-greater-china",
+   "drug": "efgartigimod alfa (intravenous) and efgartigimod alfa with hyaluronidase (subcutaneous)",
+   "brand": "VYVGART / VYVGART Hytrulo",
+   "codes": "ARGX-113",
+   "indication": "Generalized myasthenia gravis and other autoimmune indications (Greater China)",
+   "modality": "protein or enzyme",
+   "target": "Neonatal Fc receptor (FcRn)",
+   "mechanism": "Fc fragment that blocks FcRn recycling, lowering pathogenic IgG autoantibody levels.",
+   "stage": "Approved",
+   "stageDetail": "Marketed in China for gMG; Hytrulo is added to the NRDL for the first time effective 2027-01-01. ALKIVIA in myositis was positive (2026-08-17); China sBLAs for myositis, seronegative gMG and ocular MG are planned for 2027.",
+   "designations": "None found for China",
+   "rights": "Zai Lab holds exclusive Greater China rights from argenx and partnered in ALKIVIA; royalty and transfer-price terms are not disclosed in the filings read.",
+   "econType": "mixed",
+   "netMarginPct": 30,
+   "econNote": "Zai Lab books all China sales but pays argenx for product and royalties, plus China selling costs. About 30% pre-tax of end-market sales assumed at scale; terms not found.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Estimate, trimmed from $450M: run-rate $96M (Q3 2026 $24.1M x 4, down 13% year on year) rising with Hytrulo NRDL volume and three new indications, about 4x current. No consensus found; NRDL prices undisclosed; ALKIVIA missed significance in the dermatomyositis subgroup.",
+   "currentAnnualSalesUSDm": 96,
+   "launchYear": 2023.6,
+   "yearsToPeak": 8,
+   "loeYear": 2034,
+   "loeBasis": "Unverified assumption of argenx patent family expiry in the early-to-mid 2030s (12 years of US biologic exclusivity alone ends about 2033). Launch date also unverified.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed; the risk is in sales, not approval. Pending sBLAs (about 85% each) are valued inside the peak sales estimate.",
+   "keyTrial": "ALKIVIA (argenx and Zai Lab), Phase 2/3, 264 enrolled (175 in the Phase 3 portion), efgartigimod PH20 SC weekly versus placebo in autoimmune myositis.",
+   "efficacy": "ALKIVIA met its primary endpoint, mean Total Improvement Score at week 52: 47.95 vs 32.56 (+15.4 points, p=0.0011) in the combined population; IMNM p=0.0048; dermatomyositis +14.5 points, p=0.1093 (not significant). The Sjogren's Phase 3 (UNITY) was discontinued for futility (per the Q3 release; date not verified).",
+   "safety": "No new safety issue in the filings read; infections and injection-site reactions are the known class risks.",
+   "evidenceGaps": "Hytrulo NRDL price and new-indication prices undisclosed; no VYVGART sales guidance; royalty terms not found.",
+   "nextCatalyst": "NRDL effective 2027-01-01; Q1 2027 sales print (early May 2027, estimated)",
+   "competition": "Other FcRn blockers (rozanolixizumab from UCB, nipocalimab from J&J, batoclimab) and complement inhibitors compete in gMG; local players are developing alternatives. VYVGART holds the first-mover position and the only reimbursed SC formulation so far (to be confirmed after 2027-01-01).",
+   "categoryName": "Myasthenia gravis: FcRn inhibitors",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "rozanolixizumab (UCB), nipocalimab (Johnson & Johnson), efgartigimod (argenx), batoclimab (Immunovant), eculizumab (AstraZeneca/Alexion), ravulizumab (AstraZeneca/Alexion)",
+   "risks": [
+    "NRDL price cut larger than the volume uplift",
+    "New China FcRn competition",
+    "Growth depends on 2027 sBLAs"
+   ],
+   "sources": [
+    {
+     "name": "Zai Lab 10-Q for Q3 2026 (product revenue and MD&A)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070521/zlab-20260930.htm"
+    },
+    {
+     "name": "Zai Lab NRDL release",
+     "date": "2026.11.13",
+     "url": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-first-time-inclusion-of-kar-xt-and-vyvgart-hytrulo-634man01ervk.html"
+    },
+    {
+     "name": "Zai Lab and argenx ALKIVIA topline release",
+     "date": "2026.08.17",
+     "url": "https://www.stocktitan.net/news/ARGX/zai-lab-and-argenx-announce-positive-topline-results-from-phase-3-d3ihabrul5ij.html"
+    }
+   ]
+  },
+  {
+   "id": "karxt-schizophrenia-china",
+   "drug": "xanomeline and trospium chloride",
+   "brand": "KarXT (COBENFY in the US)",
+   "codes": "KarXT",
+   "indication": "Schizophrenia in adults (Greater China)",
+   "modality": "small molecule",
+   "target": "M1 and M4 muscarinic receptors",
+   "mechanism": "Preferential M1/M4 muscarinic agonist (xanomeline) paired with a peripheral antagonist (trospium) to limit side effects.",
+   "stage": "Approved",
+   "stageDetail": "Approved by China's NMPA 2025-12-23; launched June 2026 (Q3 2026 sales $2.0M); first-time NRDL listing effective 2027-01-01.",
+   "designations": "None found",
+   "rights": "Zai Lab holds exclusive Greater China rights from Karuna Therapeutics (now Bristol Myers Squibb); the 10-Q says the product is purchased from partners, and royalty and milestone terms were not found.",
+   "econType": "mixed",
+   "netMarginPct": 30,
+   "econNote": "Zai Lab books all China sales, buys product and pays royalties (rates not found), and carries psychiatry selling costs; about 30% pre-tax of end-market sales assumed.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "Estimate, trimmed from $350M: about 4.5M treated schizophrenia patients in China (unverified) x 3% share x about $1,900 net annual NRDL price (unverified) = about $255M. Branded drug against cheap generic antipsychotics, so 4% share was too high.",
+   "currentAnnualSalesUSDm": 8,
+   "launchYear": 2026.5,
+   "yearsToPeak": 7,
+   "loeYear": 2038,
+   "loeBasis": "Unverified; assumed from the licensor patent estate and data protection.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and launched; the uncertainty is uptake and the undisclosed NRDL price, valued in peak sales.",
+   "keyTrial": "China Phase 3 ZL-2701-001 (Beijing Anding Hospital) plus the three global EMERGENT studies; numbers not published in the release.",
+   "efficacy": "The company says the China Phase 3 improved positive, negative and cognitive symptoms with less weight gain, hyperprolactinemia and extrapyramidal symptoms; no numeric results found.",
+   "safety": "Cholinergic effects (nausea, vomiting, constipation) are the known class issues; not re-verified.",
+   "evidenceGaps": "NRDL price and launch trajectory unknown; Q3 2026 sales were only $2.0M.",
+   "nextCatalyst": "NRDL effective 2027-01-01; Q1 2027 sales print (early May 2027, estimated)",
+   "competition": "China schizophrenia care relies on generic and branded atypical antipsychotics. No other muscarinic agonist is approved in China; other muscarinic programs exist but were not verified.",
+   "categoryName": "Schizophrenia: muscarinic agonists",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "xanomeline-trospium (Bristol Myers Squibb, US), olanzapine, risperidone, paliperidone (Johnson & Johnson), aripiprazole (Otsuka)",
+   "risks": [
+    "NRDL price too low for profitable uptake",
+    "Slow psychiatrist adoption versus cheap generics",
+    "Royalty burden compresses margin"
+   ],
+   "sources": [
+    {
+     "name": "Zai Lab China approval of COBENFY release",
+     "date": "2025.12.23",
+     "url": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-approval-of-cobenfy-xanomeline-and-trospium-d3a9ukolj8nt.html"
+    },
+    {
+     "name": "Zai Lab 10-Q for Q3 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070521/zlab-20260930.htm"
+    },
+    {
+     "name": "Zai Lab NRDL release",
+     "date": "2026.11.13",
+     "url": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-first-time-inclusion-of-kar-xt-and-vyvgart-hytrulo-634man01ervk.html"
+    }
+   ]
+  },
+  {
+   "id": "zejula-china",
+   "drug": "niraparib",
+   "brand": "ZEJULA",
+   "codes": "",
+   "indication": "Ovarian cancer maintenance (Greater China)",
+   "modality": "small molecule",
+   "target": "PARP1/2",
+   "mechanism": "PARP inhibitor that traps PARP on damaged DNA in homologous-recombination-deficient tumour cells.",
+   "stage": "Approved",
+   "stageDetail": "Marketed in China; Q3 2026 sales $32.3M, down 24% year on year (29% for nine months) after volume-based procurement for generic olaparib shifted hospital use.",
+   "designations": "None",
+   "rights": "Zai Lab holds Greater China rights under a licence from GSK; royalty rates not found.",
+   "econType": "mixed",
+   "netMarginPct": 20,
+   "econNote": "Zai Lab books China sales net of GSK royalties and selling costs; about 20% pre-tax assumed for a declining brand (trimmed from 25%).",
+   "peakSalesUSDm": 85,
+   "peakSalesBasis": "Decline case: run-rate $129M (Q3 2026 $32.3M x 4) falling 15-20% a year gives about $105M in 2027 and about $62M in 2030; $85M is the average over 2027-2030 and the model holds it flat. Draft's $110M assumed no decline.",
+   "currentAnnualSalesUSDm": 129,
+   "launchYear": 2020,
+   "yearsToPeak": 1,
+   "loeYear": 2030,
+   "loeBasis": "Unverified assumption; erosion from generic olaparib procurement is already underway.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed; no approval risk. The issue is how fast generic PARP procurement erodes sales.",
+   "keyTrial": "Not applicable (marketed).",
+   "efficacy": "Q3 2026 sales $32.3M versus $42.4M a year earlier (-24%).",
+   "safety": "Known PARP class risks (hematologic toxicity); no change noted.",
+   "evidenceGaps": "No Zejula-specific guidance; generic niraparib timing in China unknown.",
+   "nextCatalyst": "Q4 2026 results, late Feb to early Mar 2027",
+   "competition": "Generic and branded olaparib (AstraZeneca) and local PARP inhibitors have taken hospital volume.",
+   "categoryName": "PARP inhibitors in ovarian cancer (China)",
+   "categoryArea": "Oncology",
+   "categoryComparators": "olaparib (AstraZeneca), generic olaparib, fuzuloparib (Hengrui), pamiparib (BeiGene), niraparib (GSK)",
+   "risks": [
+    "Erosion faster than 20% a year",
+    "Generic niraparib entry",
+    "Further price cuts at NRDL renewal"
+   ],
+   "sources": [
+    {
+     "name": "Zai Lab 10-Q for Q3 2026 (product revenue and MD&A)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070521/zlab-20260930.htm"
+    }
+   ]
+  },
+  {
+   "id": "anti-infectives-china",
+   "drug": "omadacycline and sulbactam-durlobactam",
+   "brand": "NUZYRA and XACDURO",
+   "codes": "",
+   "indication": "Community-acquired bacterial pneumonia, skin infections and carbapenem-resistant Acinetobacter infections (Greater China)",
+   "modality": "small molecule",
+   "target": "Bacterial ribosome (omadacycline); penicillin-binding proteins and beta-lactamase (sulbactam-durlobactam)",
+   "mechanism": "A tetracycline (omadacycline) and a beta-lactam plus beta-lactamase inhibitor (sulbactam-durlobactam) for resistant bacterial infections.",
+   "stage": "Approved",
+   "stageDetail": "Both marketed in China; NUZYRA renewed on the NRDL effective 2027-01-01. Q3 2026 sales: NUZYRA $21.1M (+37%), XACDURO $8.4M (+31%, partly supply-constrained).",
+   "designations": "None found",
+   "rights": "Zai Lab holds Greater China rights from Paratek (omadacycline) and Innoviva (sulbactam-durlobactam); royalties not found.",
+   "econType": "mixed",
+   "netMarginPct": 25,
+   "econNote": "Zai Lab books China sales net of tiered licensor royalties and hospital selling costs; about 25% pre-tax assumed.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "Estimate: run-rate $118M (Q3 2026 $29.5M x 4) growing about 30% a year, about 2x on wider coverage and penetration; no consensus found.",
+   "currentAnnualSalesUSDm": 118,
+   "launchYear": 2022,
+   "yearsToPeak": 5,
+   "loeYear": 2033,
+   "loeBasis": "Unverified assumption based on licensor patent estates.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed; no approval risk.",
+   "keyTrial": "Not applicable (marketed).",
+   "efficacy": "Q3 2026 growth came from higher market coverage and penetration (10-Q MD&A).",
+   "safety": "Known tetracycline and beta-lactam class effects; nothing new in the filings read.",
+   "evidenceGaps": "Royalty rates and patent expiries not verified; launch year approximate.",
+   "nextCatalyst": "Q4 2026 results, late Feb to early Mar 2027",
+   "competition": "Generic tetracyclines, tigecycline and cephalosporins compete with omadacycline; polymyxins and tigecycline combinations for Acinetobacter.",
+   "categoryName": "Hospital anti-infectives in China: resistant bacteria",
+   "categoryArea": "Infectious disease and vaccines",
+   "categoryComparators": "omadacycline (Paratek), sulbactam-durlobactam (Innoviva), tigecycline (Pfizer), polymyxin B, cefiderocol (Shionogi)",
+   "risks": [
+    "Hospital antibiotic stewardship limits volume",
+    "NRDL price cuts at renewal",
+    "Local competitors and generics"
+   ],
+   "sources": [
+    {
+     "name": "Zai Lab 10-Q for Q3 2026 (product revenue and MD&A)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070521/zlab-20260930.htm"
+    },
+    {
+     "name": "Zai Lab NRDL release",
+     "date": "2026.11.13",
+     "url": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-first-time-inclusion-of-kar-xt-and-vyvgart-hytrulo-634man01ervk.html"
+    }
+   ]
+  },
+  {
+   "id": "other-oncology-china",
+   "drug": "ripretinib, repotrectinib, Tumor Treating Fields device, tisotumab vedotin",
+   "brand": "QINLOCK, AUGTYRO, OPTUNE, TIVDAK",
+   "codes": "",
+   "indication": "GIST, ROS1 NSCLC and NTRK solid tumours, glioblastoma, cervical cancer (Greater China)",
+   "modality": "other",
+   "target": "Multiple (KIT/PDGFRA, ROS1/NTRK, tumour treating fields, tissue factor)",
+   "mechanism": "Four in-licensed oncology products: two kinase inhibitors, a TTFields device and a tissue-factor ADC.",
+   "stage": "Approved",
+   "stageDetail": "All marketed in China. Q3 2026 sales: QINLOCK $8.8M (-1%), AUGTYRO $2.8M (+68%), OPTUNE $7.8M (-38% on glioblastoma competition); TIVDAK approved 2026-06-08 with no separate sales line yet. QINLOCK and AUGTYRO renewed on the NRDL from 2027-01-01.",
+   "designations": "None found",
+   "rights": "Zai Lab holds Greater China rights from Deciphera/Ono (QINLOCK), BMS (AUGTYRO), Novocure (OPTUNE) and Seagen/Pfizer (TIVDAK); for TIVDAK it may owe up to $248.0M of milestones and royalties of mid-teens to low-twenties percent.",
+   "econType": "mixed",
+   "netMarginPct": 25,
+   "econNote": "Zai Lab books China sales net of royalties (up to low-twenties on TIVDAK) and selling costs; about 25% pre-tax assumed.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "Estimate, trimmed from $220M: run-rate $78M (Q3 2026 $19.5M x 4) with AUGTYRO and TIVDAK growing and OPTUNE shrinking; no consensus found.",
+   "currentAnnualSalesUSDm": 78,
+   "launchYear": 2021.5,
+   "yearsToPeak": 7,
+   "loeYear": 2033,
+   "loeBasis": "Unverified blend of small-molecule patents and device protection.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed; no approval risk.",
+   "keyTrial": "Not applicable (marketed).",
+   "efficacy": "QINLOCK flat, AUGTYRO up 68% to $2.8M, OPTUNE down 38% to $7.8M year on year in Q3 2026.",
+   "safety": "No new safety issue in the filings read.",
+   "evidenceGaps": "Royalty and patent terms not verified; TIVDAK launch sales unreported.",
+   "nextCatalyst": "Q4 2026 results, late Feb to early Mar 2027",
+   "competition": "Domestic kinase inhibitors and global ADCs compete; OPTUNE faces competing glioblastoma options.",
+   "categoryName": "China in-licensed oncology portfolio",
+   "categoryArea": "Oncology",
+   "categoryComparators": "ripretinib (Deciphera/Ono), repotrectinib (BMS), crizotinib (Pfizer), entrectinib (Roche), tisotumab vedotin (Pfizer/Genmab)",
+   "risks": [
+    "OPTUNE decline continues",
+    "NRDL price cuts at renewal",
+    "TIVDAK royalties and milestones reduce margin"
+   ],
+   "sources": [
+    {
+     "name": "Zai Lab 10-Q for Q3 2026 (product revenue, Notes 6 and 14)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070521/zlab-20260930.htm"
+    },
+    {
+     "name": "Zai Lab China NMPA TIVDAK approval release",
+     "date": "2026.06.08",
+     "url": "https://www.stocktitan.net/news/ZLAB/zai-lab-receives-china-nmpa-approval-of-tivdak-tisotumab-vedotin-for-mentag1uz6o3.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zai Lab Form 10-Q for the quarter ended 2026-09-30",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026070521/zlab-20260930.htm"
+  },
+  {
+   "name": "Zai Lab Q3 2026 financial results and corporate updates",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-third-quarter-2026-financial-results-and-recent-2y7f9cnepri0.html"
+  },
+  {
+   "name": "Zai Lab $250M private placement",
+   "date": "2026.10.22",
+   "url": "https://www.stocktitan.net/news/ZLAB/zai-lab-announces-250-million-private-aayzyp0pbolf.html"
+  },
+  {
+   "name": "Zai Lab Form S-3ASR resale registration for the PIPE ADSs",
+   "date": "2026.11.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026075713/zailab-draftsx3nov2026.htm"
+  },
+  {
+   "name": "Stockanalysis forecast page (targets, ratings)",
+   "date": "2026.11.24",
+   "url": "https://stockanalysis.com/stocks/zlab/forecast/"
+  },
+  {
+   "name": "Finviz ZLAB quote and headline list",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=ZLAB"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION: 10-Q cover and balance sheet, Q2 and Q3 releases, PIPE release, S-3ASR ownership table, NRDL, ALKIVIA, epNEC, 1L and 2L SCLC releases, ClinicalTrials.gov (NCT06885281, NCT07218146, NCT07796100), stockanalysis, finviz, DailyMed (Imdelltra label; no ifinatamab label), Vertex page. Not opened: IR site (403), 10-K, corporate deck, the 2026-05-21 leadership release, any liquidity section of the 10-Q (the excerpt ended before it), so going-concern, covenant and ATM language is unverified. The automatic shelf (S-3ASR) implies well-known seasoned issuer status.\n\nSHARE COUNT: the 10-Q cover and S-3 both give 1,124,448,350 ordinary shares at 2026-10-31, nearly unchanged from 1,124,322,530 at 2026-09-30, so the 11.34M PIPE ADSs appear not to be in it; I added them (123.78M). Vendors show 124.84M. If the cover did include the PIPE, basic is 112.44M and market cap about $2,594M; per-share value would then be about $20 on 116M diluted. Medium confidence.\n\nCASH: $800.9M = $549.7M cash + $10.0M short-term investments + $241.2M net PIPE. Excludes $100.0M current and $1.1M non-current restricted cash. Debt $252.4M is China bank loans (draft's $60M seed was wrong). Q3 cash, restricted cash and investments fell $57.8M ($717.5M to $659.7M). Nine-month operating cash use of $133.2M is from the draft and not re-verified.\n\nMODEL READ-OUT: the draft inputs produced $20.72 per diluted ADS (-10% versus price), not the $23.4 the draft text claimed. After my input changes (epNEC approval probability 60 to 55 and launch 2028.7; efgartigimod peak 450 to 400 and LOE 2034; KarXT peak 350 to 250; Zejula peak 110 to 85 and margin 25 to 20; other oncology peak 220 to 200) I estimate about $18.3 per diluted ADS (about $18.9 on basic) by scaling the harness line values; treat as approximate, about 15% model error. That is about 20% below the price. It also omits unallocated R&D on the left-out pipeline (about $50M a quarter beyond zoci) and any PIPE-resale overhang, so true value is lower. The $34.21 analyst target (finviz $35.90) is not reproduced; no analyst peak-sales or out-year consensus found (stockanalysis 2027 revenue $536M, 2026 $435M; 2028+ behind paywall). Draft's 2028-2032 consensus figures are unverified and I did not use them.\n\nCONFLICTS: insider ownership 7.1% (finviz) vs 1.96% (stockanalysis). 2L SCLC interim size (about 200 patients) comes from a third-party call summary, not the company. Q2 release tied the 2027 US filing to the DLLEVATE interim while the Q3 release tied it to the epNEC topline; I treat epNEC as the first filing and DLLEVATE as a second. Zoci FDA decision on epNEC (about June-July 2028 if filed 2H 2027 with priority review) is outside the 31 May 2028 horizon and is not listed.\n\nUNVERIFIED: option exercise prices (1.5M ADS net in-the-money is an estimate); argenx, Karuna/BMS, GSK, Paratek, Innoviva, Novocure royalties; all non-zoci loeYear values; MediLink territory and licence date; VYVGART China launch date; China treated-patient and price assumptions for KarXT; zoci peak sales (bottom-up, no analyst figure); JPM 2027 presentation date.\n\nLEFT OUT: ZL-1503 (first-in-human data 2026-11-13: 48 healthy volunteers, at least 90% pSTAT6 inhibition at 200-1,000 mg, half-life 40-50 days), ZL-6201, ZL-1311, ZL-1222, elegrobart (licensed from Zenas; up to $117.0M milestones, mid-teen royalties per 10-Q Note 12), Graves' disease efgartigimod trial (2027), povetacicept (Vertex PDUFA extended to no later than 2027-02-28 per Vertex page 2026-11-25; Zai Lab rights not found, no catalyst listed).",
+ "valueCase": {
+  "whyCheap": "The stock is not cheap on this model: about $18 per ADS of value against a $23.07 price; only the $34.21 mean analyst target makes it look cheap. The price sits near the $22.04 PIPE level because China product revenue fell 7% in Q3 2026, management gives no numeric 2027 guidance or profit date, and the 11.34M new ADSs are registered for resale.",
+  "marketFears": [
+   "China revenue keeps shrinking: Zejula -24%, VYVGART -13%, OPTUNE -38% in Q3 2026 against only a 2% sequential gain",
+   "KarXT and VYVGART Hytrulo NRDL prices are undisclosed and may cut price more than volume gains",
+   "Further equity raises after $250M at $22.04 in October, with Phase 3 costs rising",
+   "Zoci's 40% epNEC response rate with 5.6-month duration may not support a durable label, and the 1L Phase 3 reads out about 2030"
+  ],
+  "closesGap": [
+   {
+    "event": "NRDL takes effect for KarXT and VYVGART Hytrulo",
+    "date": "2027-01-01"
+   },
+   {
+    "event": "Q4 and FY2026 results",
+    "date": "2027-02-26"
+   },
+   {
+    "event": "Zoci epNEC Phase 2 expansion topline",
+    "date": "2027-04-01"
+   },
+   {
+    "event": "Q1 2027 results: first NRDL quarter",
+    "date": "2027-05-06"
+   },
+   {
+    "event": "epNEC BLA submission to the FDA",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "DLLEVATE potential interim analysis in relapsed SCLC",
+    "date": "2027-10-01"
+   }
+  ],
+  "trapRisks": [
+   "VYVGART and KarXT China peaks come in below $400M and $250M",
+   "1L Phase 3 delays zoci cash flow past 2031 and needs about $300M more, risking another raise at a low price",
+   "A partner deal or buyout could hand zoci value to the partner rather than shareholders",
+   "PIPE holders resell into the registered shelf, capping the stock near $22 for months",
+   "Unallocated R&D on early pipeline (about $50M a quarter beyond zoci) is not in the model value"
+  ],
+  "financing": "Runway is about 12 quarters: $800.9M of cash at an estimated $60-65M quarterly burn once Phase 3 spending rises (Q3 cash and investments fell $57.8M). The $252.4M bank loans roll annually and $100M of cash is restricted against letters of credit. Next equity need is likely 2029, around the zoci launch; a $250M raise at $23 would add about 10.8M ADSs, about 8.8% dilution.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The corrected inputs give about $18 per diluted ADS, about 20% below the $23.07 price, before unallocated pipeline R&D."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "zocilurtatug pelitecan (zoci), a DLL3-targeting ADC",
+  "reason": "Most of the long-term value rests on zoci, which has only a 60-patient single-arm epNEC readout (40% response rate), early Phase 1 data in SCLC, and a first-line Phase 3 that has not started and will not finish until about mid-2030, so none of it has controlled proof. The marketed China base is shrinking (product revenue down 7% in Q3 2026; Zejula down 24%, VYVGART down 13%, OPTUNE down 38%), and its drugs are in-licensed, with exclusivity ending between 2030 and 2038 and margins of only 20-30%.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "Tarlatamab (Amgen) is approved in SCLC and is moving to first line, and Boehringer's obrixtamig is also a DLL3 agent, so zoci may arrive as one of several DLL3 options, and the 1L Phase 3 overall-survival readout is not expected until about mid-2030.",
+   "China in-licensed products keep eroding through volume-based procurement and NRDL repricing (generic olaparib hitting Zejula, VYVGART and OPTUNE price cuts, undisclosed KarXT and Hytrulo prices) while management gives no numeric guidance or profit date.",
+   "Zai Lab depends on licensors such as argenx and GSK for its China products, with only 20-30% pre-tax margins and roughly 10% of zoci sales owed to MediLink, so the economics it keeps are limited and cash burn continues ($119.9M quarterly operating expenses against $800.9M cash and $252.4M debt)."
+  ],
+  "checked": true
+ }
+}

@@ -1,0 +1,753 @@
+{
+ "ticker": "ACAD",
+ "name": "ACADIA Pharmaceuticals Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Diego, California",
+ "website": "https://www.acadia.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The SEC submissions index shows no 8-K after 2026-11-04 (latest filings: 10-Q 2026-11-05, Schedule 13G 2026-11-10), and StockTitan and finviz headlines through 2026-11-17 show only the Kyorin distribution deal and data releases. Checked 2026-11-28.",
+ "profile": "profitable_commercial",
+ "oneLiner": "ACADIA sells the only FDA-approved drugs for Parkinson's disease psychosis (Nuplazid) and Rett syndrome (Daybue), and is developing remlifanserin for Alzheimer's and Lewy body dementia psychosis.",
+ "whyOnList": "The stock trades at 41% below its 52-week high after the 24 Sep 2026 Alzheimer's psychosis Phase 2 miss, with enterprise value of about $2.2B (1.8x trailing revenue of $1.2B) after $976M of cash and no debt. The next 18 months hold 2027 guidance in late February, a Federal Circuit ruling on the Nuplazid 34 mg capsule patent (H1 2027, argued 9 Nov 2026), and the Phase 3 remlifanserin Alzheimer's psychosis readout (about Q2 2028, not guided by Acadia). My model gives about $25 a share against $18.31, but that depends on operating margin rising from 21% in Q3 2026.",
+ "therapeuticAreas": [
+  "Neurology",
+  "Rare disease",
+  "Psychiatry"
+ ],
+ "market": {
+  "price": 18.31,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 3164.5,
+  "sharesBasicM": 172.83,
+  "sharesDilutedM": 174.8,
+  "sharesNote": "Basic: 172,828,972 common shares on the Q3 2026 10-Q cover as of 2026-10-28 (single share class, no ADRs); 18.31 x 172.829 = $3,164.5M. Diluted is an estimate: basic plus about 2.0M net shares from RSUs, performance units and in-the-money options by the treasury method at $18.31. Support: GAAP Q3 2026 dilutive equity awards were 2.86M at a higher average price and 7.6M awards were anti-dilutive; the 10-K showed 14.7M options at a $23.91 weighted exercise price (mostly out of the money now). No warrants, pre-funded warrants, convertibles, shelf takedowns or at-the-market program appear in the 10-Q. Cash is the 2026-09-30 balance with no equity financing since. Two non-financing items since quarter end roughly offset: the $30M Kyorin upfront (announced 2026-11-16, receipt date not stated) and the $35.0M Neuren milestone, which is already accrued as a liability and is payable within 60 days of the first EU sale of Daybu in October 2026.",
+  "cashUSDm": 976.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, convertibles or royalty financing in the 10-Q. stockanalysis.com shows total debt of $71.85M, which equals operating lease liabilities ($14.5M current, $57.3M long-term), so it is excluded. Letters of credit of $3.4M are fully cash-secured. The $35.0M Neuren milestone accrual is an operating liability, not debt, and is netted against the Kyorin upfront in cash.",
+  "quarterlyOpexUSDm": 270.6,
+  "runwayGuidance": "No going-concern language found. The 10-Q says the company has funded operations from product revenue, equity sales and interest income, and that cash used will vary with commercial spend, remlifanserin development and business development. The company generated $146.3M of operating cash flow in the first nine months of 2026.",
+  "ltmRevenueUSDm": 1202.3,
+  "consensusPriceTargetUSD": 30.21,
+  "analystRatingSummary": "20 analysts: 10 Strong Buy, 4 Buy, 5 Hold, 0 Sell, 1 Strong Sell; mean target $30.21, median $33, range $16 to $38 per stockanalysis.com (updated 2026-11-18). finviz shows the same $30.21 mean."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. The Daybue rare pediatric disease priority review voucher was sold in 2024 for $146.5M net (10-Q). Acadia holds the global licence to Neuren's NNZ-2591 (ercanetide) for Rett and Fragile X syndromes (Neuren may receive up to $831.3M in development and sales milestones; royalties match trofinetide), but no development status or timeline was found in the filings read, so it carries no value here.",
+ "thesis": {
+  "bull": [
+   "Nuplazid keeps growing (Q3 2026 net sales $202.2M, up 14%) and the Federal Circuit affirms the district court on the '721 formulation patent, protecting the 34 mg capsule to February 2038 (Zydus may launch a 34 mg tablet from 1 April 2032 under a settlement).",
+   "Daybue compounds: Q3 sales $140.1M, up 39%, helped by Daybue Stix; Germany launch in October 2026, Japan filing planned for 2027 with launch possible in 2028, and a weight-banded dosing patent allowed in September 2026 (not yet issued) that would run to March 2041.",
+   "Operating margin widens from 21% in Q3 as R&D falls (2026 R&D guidance cut to $325-340M from $355-380M) while revenue grows about 13% in 2027 (consensus $1.45B against 2026 guidance of $1.265-1.295B).",
+   "Net cash of $976M (about $5.65 a share) and no debt leave an enterprise value near $2.2B, under 3x annualised Nuplazid sales alone.",
+   "Remlifanserin 60 mg showed a dose effect in RADIANT Phase 2 (CGI-S effect size 0.37, nominal p=0.0077) with placebo-like safety, and no drug is approved for Alzheimer's psychosis."
+  ],
+  "bear": [
+   "The Federal Circuit reverses on the '721 patent and generic entry comes in October 2030, cutting about $0.2B (roughly $1.2 a share) from my value and ending growth in Acadia's largest product.",
+   "Acadia expects Nuplazid to face a Medicare negotiated price from 2029 (phased in over 2029 and 2030 as a specified small manufacturer); CMS publishes the selection list around 1 February 2027.",
+   "Daybue faces one-time gene therapies (Taysha TSHA-102 and Neurogene NGN-401, both in pivotal trials) and a UCB fenfluramine Phase 3 (started July 2026); diarrhea occurred in 80.6% of trofinetide patients in the Phase 3 and 19% of patients withdrew for adverse events in the label's pooled data.",
+   "Remlifanserin Phase 3 may fail: the Phase 2 missed its primary endpoint (p=0.0603, effect size 0.26), the two Phase 3 studies must both work, and Bristol Myers Squibb's Cobenfy is in Phase 3 for the same indication.",
+   "SG&A is about 53% of 2026 revenue guidance and R&D about 26%, so trailing operating income is only $122M; the head of R&D retired on 23 Oct 2026 with no successor named, and Acadia lists business development as a use of cash, so cash flow may be spent rather than returned."
+  ],
+  "keyDebate": "Will Nuplazid's patent hold and Daybue keep growing, so that operating margin rises from about 21% toward 40% as pipeline spending falls, or will Acadia keep reinvesting the cash flow in pipeline and deals?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-01",
+   "windowEnd": "2027-02-01",
+   "dateLabel": "~1 Feb 2027",
+   "certainty": "estimated",
+   "event": "CMS publishes the list of drugs selected for 2029 Medicare price negotiation. Acadia says it expects Nuplazid to be subject to a negotiated price in 2029 (10-Q: small-manufacturer phase-in in 2029 and 2030).",
+   "assetId": "nuplazid-parkinsons-psychosis",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 25,
+   "winLooksLike": "Nuplazid is not on the list (the favourable outcome, which I put at about 25% because Acadia expects the price in 2029), or it is selected with the small-manufacturer phase-in intact. The 1 Feb 2027 date is the statutory deadline from memory; the CMS page fetched did not state it (unverified).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447794/acad-20260930.htm"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-02-25",
+   "dateLabel": "late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with 2027 revenue, R&D and SG&A guidance (2025 results were released on 25 Feb 2026).",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "2027 revenue guidance at or above the $1.45B consensus, SG&A growth below revenue growth, Daybue Q4 sales above $140M.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001070494.json"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Federal Circuit decision on the appeal by MSN and Aurobindo of the District of Delaware judgment upholding the '721 patent (34 mg Nuplazid capsule). Oral argument was 9 Nov 2026; Acadia expects a ruling in H1 2027.",
+   "assetId": "nuplazid-parkinsons-psychosis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Judgment affirmed, so the '721 patent protects the 34 mg capsule to February 2038 instead of protection ending in October 2030 (Zydus's settled 34 mg tablet entry on 1 April 2032 applies either way).",
+   "sourceUrl": "https://www.stocktitan.net/news/ACAD/acadia-pharmaceuticals-comments-on-federal-circuit-oral-argument-in-bnpd47ypdqjk.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Competitor read-through: Taysha (TSHA-102 Rett gene therapy) expects six-month pivotal interim results and FDA feedback on the BLA pathway in H1 2027 (Q3 2026 release, 12 Nov 2026).",
+   "assetId": "daybue-rett-syndrome",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Interim data show modest or delayed benefit, or FDA asks for more data, leaving Daybue as the only approved Rett drug through 2028.",
+   "sourceUrl": "https://www.stocktitan.net/news/TSHA/"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-05",
+   "dateLabel": "early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results (Q1 2026 results were on 6 May).",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Nuplazid growth of 8% or more and Daybue above $150M, including the first full quarter of German sales.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001070494.json"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Regulatory filing for trofinetide in Japan (Q3 2026 release: filing planned for 2027, launch possible in 2028; Kyorin leads commercialization and related regulatory activities).",
+   "assetId": "daybue-rett-syndrome",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Filing made in 2027 on the Phase 3 data that the company calls consistent with LAVENDER.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447276/acad-ex99_1.htm"
+  },
+  {
+   "date": "2027-08-04",
+   "windowEnd": "2027-08-04",
+   "dateLabel": "early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results (Q2 2026 results were on 4 Aug).",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Revenue on track for 2027 guidance and operating margin above 20%.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001070494.json"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "Phase 2 NORLIGHT topline for ACP-211 in major depressive disorder (153 patients, MADRS at day 28; ClinicalTrials.gov primary completion Aug 2027; the 10-K had guided Q2 to Q3 2027, now H2 2027).",
+   "assetId": "acp-211-major-depression",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 20,
+   "winLooksLike": "Statistically significant MADRS improvement over placebo at one of the two doses (300 mg or 600 mg twice weekly) with a tolerability profile that supports Phase 3.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447276/acad-ex99_1.htm"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "Competitor read-through: Neurogene expects topline from the 25-patient pivotal Embolden trial of NGN-401 gene therapy in Rett syndrome in H2 2027 (success threshold 9 of 25 responders).",
+   "assetId": "daybue-rett-syndrome",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Embolden misses the 9-of-25 threshold or shows a response rate that does not displace Daybue.",
+   "sourceUrl": "https://www.stocktitan.net/news/NGNE/"
+  },
+  {
+   "date": "2027-11-03",
+   "windowEnd": "2027-11-03",
+   "dateLabel": "early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results (Q3 2026 results were on 4 Nov).",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Revenue growth above 10% and operating margin above 25%.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001070494.json"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 2027",
+   "certainty": "guided",
+   "event": "Phase 2 ILLUMERA topline for remlifanserin in Lewy body dementia psychosis (Acadia guides Q4 2027; ClinicalTrials.gov NCT07029581 lists primary completion Feb 2028, 180 patients, SAPS-LBDP at week 6).",
+   "assetId": "remlifanserin-lewy-body-psychosis",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "Significant improvement on SAPS-LBDP at the dose chosen for Phase 3, with no motor worsening.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447794/acad-20260930.htm"
+  },
+  {
+   "date": "2028-01-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028 (not guided)",
+   "certainty": "estimated",
+   "event": "Competitor read-through: Bristol Myers Squibb Cobenfy (KarXT) acute-efficacy Phase 3 studies in Alzheimer's psychosis. ClinicalTrials.gov primary completion is 2027-11-19 for ADEPT-2 (NCT06126224, 500 patients) and ADEPT-4 (NCT06585787, 406 patients), and 2028-02-21 for ADEPT-5; BMS has not disclosed topline timing.",
+   "assetId": "remlifanserin-alzheimers-psychosis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Cobenfy fails to separate from placebo or is delayed, leaving remlifanserin first or alone in Alzheimer's psychosis (a clear Cobenfy win would tighten the market and raise the bar for remlifanserin).",
+   "sourceUrl": "https://www.stocktitan.net/news/BMY/bristol-myers-squibb-presents-first-clinical-data-from-two-phase-3-tuffrrpz5d2n.html"
+  },
+  {
+   "date": "2028-02-24",
+   "windowEnd": "2028-02-24",
+   "dateLabel": "late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results with 2028 guidance.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "2027 revenue near or above the $1.45B consensus and 2028 guidance implying a rising operating margin.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001070494.json"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Q2 2028 (not guided)",
+   "certainty": "estimated",
+   "event": "Topline from the two Phase 3 studies of remlifanserin 60 mg in Alzheimer's disease psychosis. Acadia has not guided a date; ClinicalTrials.gov lists primary completion of Jan 2028 (1,074 patients across the Phase 2 and 3 portions), and the amendment to drop the 30 mg arm could delay it.",
+   "assetId": "remlifanserin-alzheimers-psychosis",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Both studies (or one with strong supportive evidence) beat placebo on SAPS-H+D at week 6 with an effect size of about 0.3 or more and placebo-like safety.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06159673"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-04",
+   "dateLabel": "early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Revenue growth above 8% and operating margin on a rising path.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001070494.json"
+  }
+ ],
+ "assets": [
+  {
+   "id": "nuplazid-parkinsons-psychosis",
+   "drug": "pimavanserin",
+   "brand": "Nuplazid",
+   "codes": "ACP-103",
+   "indication": "Hallucinations and delusions associated with Parkinson's disease psychosis",
+   "modality": "small molecule",
+   "target": "5-HT2A receptor",
+   "mechanism": "Selective serotonin inverse agonist and antagonist that preferentially targets 5-HT2A receptors, with no appreciable binding to dopamine, histamine, muscarinic or adrenergic receptors.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved April 2016; launched May 2016. Q3 2026 net sales were $202.2M (up 14% GAAP, 12% adjusted); 2026 guidance is $760-775M (narrowed from $760-790M).",
+   "designations": "None current. Label carries a boxed warning for increased mortality in elderly patients with dementia-related psychosis.",
+   "rights": "Acadia owns worldwide rights and sells in the US only.",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "Wholly owned specialty drug, guide 60-65 before shared costs. Company Q3 2026 SG&A was 46% of revenue and cost of product sales 10% (including Neuren royalties on Daybue); company operating margin before R&D was about 43% in Q3 (71.7 + 76.3 R&D, over 342.3 revenue is 43%). Steady state: cost of sales about 4%, field and marketing about 28%, allocated corporate overhead about 14%, unallocated lifecycle and early-pipeline R&D about 6% gives about 48. No royalty is owed. Lowered from 52 in the draft because the model does not otherwise charge about $100M a year of R&D that sits outside the asset lines.",
+   "peakSalesUSDm": 850,
+   "peakSalesBasis": "2026 guidance midpoint $767.5M and Q3 annualised $809M (up 14% year on year). 2027 total-company consensus of $1.45B implies about $0.8-0.85B for Nuplazid if Daybue is about $0.6-0.65B (my split; no published Nuplazid-only consensus found). Peak of $850M embeds a haircut for a Medicare negotiated price from 2029, which Acadia expects (10-Q and 9 Nov 2026 release) because the model cannot step sales down.",
+   "currentAnnualSalesUSDm": 809,
+   "launchYear": 2016.4,
+   "yearsToPeak": 11,
+   "loeYear": 2031.7,
+   "loeBasis": "Probability-weighted: 65% the Federal Circuit affirms and the first 34 mg generic is Zydus's tablet on 1 April 2032 (2032.25), 35% it reverses and the 34 mg capsule loses protection in October 2030 (2030.8; composition-of-matter patent plus pediatric exclusivity per the 9 Nov 2026 release). If the '721 patent holds, Hetero and Zydus capsule entry is February 2038 and Zydus 10 mg tablet entry is September 2036, all subject to earlier-launch triggers. Whether an AB-rated 34 mg tablet can substitute for the capsule is unverified; if not, LOE would be later (upside).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed. The next event is the patent appeal, not an approval: the district court ruled for Acadia after a bench trial and the Federal Circuit usually defers to such fact findings, so I put the affirm probability at 65%. The panel is three judges and a ruling needs a 2-1 majority.",
+   "keyTrial": "Pivotal Phase 3 (Cummings et al., Lancet 2014): n=199 randomised (95 pimavanserin and 90 placebo in the primary analysis), 6 weeks, pimavanserin 40 mg a day vs placebo 1:1, primary endpoint SAPS-PD.",
+   "efficacy": "SAPS-PD change -5.79 vs -2.73 on placebo; difference -3.06 (95% CI -4.91 to -1.20), p=0.001, Cohen's d 0.50.",
+   "safety": "Boxed warning: increased mortality in elderly dementia-related psychosis patients (label: about 4.5% vs 2.6% over a typical 10-week trial in 17 placebo-controlled trials). Label warns that the drug prolongs the QT interval (mean QTc rise about 5-8 msec at 34 mg; no torsade de pointes reported). Peripheral edema 7% vs 2% and confusional state 6% vs 3% on 34 mg in 6-week trials. In the pivotal trial 10 pimavanserin patients stopped for adverse events vs 2 on placebo, with no worsening of motor function.",
+   "evidenceGaps": "The pivotal trial lasted 6 weeks. Label is limited to Parkinson's disease psychosis; the broader dementia-related psychosis claim is not approved. No head-to-head data against generic off-label antipsychotics.",
+   "nextCatalyst": "Federal Circuit ruling on the '721 patent expected H1 2027 (best estimate 2027-03-31); CMS Medicare selection list around 2027-02-01.",
+   "competition": "No other drug is approved for Parkinson's disease psychosis; physicians also use generic off-label quetiapine and clozapine. Generic pimavanserin is the main threat, set by the patent outcomes above.",
+   "categoryName": "Parkinson's disease psychosis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Nuplazid (Acadia), quetiapine (generic, off-label), clozapine (generic, off-label), risperidone (generic, off-label), olanzapine (generic, off-label)",
+   "risks": [
+    "Federal Circuit reverses and the 34 mg capsule loses protection in October 2030",
+    "Medicare negotiated price from 2029 (phased in 2029-2030) cuts net price",
+    "Growth slows from 14% in Q3 once the 2026 comparison base rises",
+    "Boxed warning and QT label limit use in frail patients"
+   ],
+   "sources": [
+    {
+     "name": "ACADIA Form 10-Q for the quarter ended 2026-09-30 (legal proceedings, Zydus settlements, IRA)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447794/acad-20260930.htm"
+    },
+    {
+     "name": "ACADIA comments on Federal Circuit oral argument (press release via StockTitan)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/ACAD/acadia-pharmaceuticals-comments-on-federal-circuit-oral-argument-in-bnpd47ypdqjk.html"
+    },
+    {
+     "name": "ACADIA Q3 2026 results and guidance (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447276/acad-ex99_1.htm"
+    },
+    {
+     "name": "ACADIA Form 10-K for 2025 (patent expiries)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526072519/acad-20251231.htm"
+    },
+    {
+     "name": "Cummings et al., Lancet 2014, pimavanserin in Parkinson's disease psychosis (PubMed 24183563)",
+     "date": "2014.01.01",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24183563/"
+    },
+    {
+     "name": "NUPLAZID label on DailyMed (boxed warning, QT warning; updated June 2026)",
+     "date": "2026.06.18",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e6bea44-57d6-4bac-9328-46e1ee59f83b"
+    }
+   ]
+  },
+  {
+   "id": "daybue-rett-syndrome",
+   "drug": "trofinetide",
+   "brand": "Daybue, Daybue Stix (US); Daybu (EU)",
+   "codes": "NNZ-2566",
+   "indication": "Rett syndrome",
+   "modality": "small molecule",
+   "target": "Unknown (synthetic analogue of glycine-proline-glutamate)",
+   "mechanism": "Synthetic version of the naturally occurring tripeptide glycine-proline-glutamate; the mechanism by which it works in Rett syndrome is unknown.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved March 2023 (Daybue Stix added December 2025, broad launch April 2026); also approved in Canada (Oct 2024), Israel (Dec 2025) and the EU (Daybu, 24 Aug 2026, first commercial sale in Germany Oct 2026). Q3 2026 sales $140.1M, up 39%; 2026 guidance raised to $505-520M from $480-510M.",
+   "designations": "US orphan drug and Fast Track (10-K); EU orphan designation. The rare pediatric disease priority review voucher was received and sold in 2024. Orphan exclusivity expiry not stated in the filings (seven years from March 2023 approval would be about March 2030, my inference).",
+   "rights": "Acadia holds North American rights (Neuren licence, 2018) and, since July 2023, rights outside North America. Kyorin distributes Daybue Stix in Japan (16 Nov 2026 deal: $30M upfront, undisclosed regulatory and sales milestones and a share of Japan net sales).",
+   "econType": "owned",
+   "netMarginPct": 46,
+   "econNote": "Wholly owned rare disease drug, guide 60-70 before royalty, less the Neuren royalty. The 10-Q segment note shows Q3 2026 license fees and royalties of $19.4M on Daybue sales of $140.1M, or 13.8% (13.1% for nine months), under tiered, escalating, double-digit North America royalties; ex-North America royalties are mid-teens to low-twenties percent. I assume 16% at steady state. 100 - 16 royalty - 5 cost of sales - 15 selling and patient services - 10 allocated overhead - 4 post-marketing studies - 4 unallocated lifecycle and early-pipeline R&D gives about 46. Japan sales are shared with Kyorin, which lowers the Japan margin; ignored as small. Acadia may also owe Neuren up to $426.3M of ex-North America commercial milestones (not modelled).",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "2026 guidance midpoint $512.5M; Q3 annualised $560M; 2027 consensus total revenue of $1.45B implies Daybue near $600-650M. Peak assumes US growth to about $650M plus EU and Japan near $150M, haircut for gene therapy competition. US prevalence is 6,000-9,000 and EU 9,000-12,000 per the 10-K. No Daybue-only consensus found.",
+   "currentAnnualSalesUSDm": 560,
+   "launchYear": 2023.3,
+   "yearsToPeak": 5,
+   "loeYear": 2037,
+   "loeBasis": "The Rett use patent runs to July 2036 per the 10-Q and the 25 Sep 2026 release (10-K: 2032 before extension). A weight-banded dosing patent (application 17/590,496) was allowed in September 2026 and is expected to run to 28 March 2041 including pediatric exclusivity, but it has not issued and is untested. I use 2037.0, which is the July 2036 date plus a small weight for the 2041 patent holding against generics.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed in the US, Canada, Israel and the EU. Japan approval is a separate low-value step and depends on a 2027 filing.",
+   "keyTrial": "LAVENDER (NCT04181723): Phase 3, n=187 (93 trofinetide, 94 placebo), 12 weeks, females with Rett syndrome, co-primary RSBQ and CGI-I.",
+   "efficacy": "RSBQ change -4.9 vs -1.7 on placebo (p=0.0175, Cohen's d 0.37); CGI-I 3.5 vs 3.8 (p=0.0030, effect size 0.47). In the 40-week open-label extension LILAC (n=154) RSBQ change from LAVENDER baseline was -7.3 at week 40.",
+   "safety": "Diarrhea in 80.6% of trofinetide patients vs 19.1% on placebo in LAVENDER (label table: 82% vs 20%); in the 40-week extension diarrhea was 74.7% and caused the most withdrawals (21.4%). Label: 12% lost more than 7% of body weight vs 4% on placebo, vomiting 29% vs 12% with an aspiration warning, 19% withdrew for adverse reactions (15% for diarrhea). No clinical hold.",
+   "evidenceGaps": "Controlled data last 12 weeks; long-term benefit rests on uncontrolled extensions. Effect size is modest. Japan Phase 3 results are described as consistent with LAVENDER but no numbers are published.",
+   "nextCatalyst": "Q4 2026 results and 2027 guidance, late Feb 2027; Taysha TSHA-102 pivotal interim in H1 2027 is the competitor event to watch.",
+   "competition": "Daybue is the only approved Rett syndrome drug. Taysha (TSHA-102 AAV9 gene therapy, six-month pivotal interim in H1 2027) and Neurogene (NGN-401, 25-patient Embolden pivotal topline in H2 2027) are in pivotal trials, and UCB started a 200-patient fenfluramine Phase 3 in July 2026 (primary completion Feb 2029); a one-time gene therapy would pressure new-patient share from about 2028.",
+   "categoryName": "Rett syndrome",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Daybue (Acadia), TSHA-102 (Taysha Gene Therapies), NGN-401 (Neurogene), fenfluramine (UCB), vorinostat RVL-001 (Unravel Bio and Vanderbilt; unverified this session)",
+   "risks": [
+    "Gene therapy approval or strong pivotal data around 2027-2028",
+    "Tolerability (diarrhea, weight loss) limits persistence and new starts",
+    "Dosing patent to 2041 is unissued; the use patent expires July 2036",
+    "Neuren royalty rises with sales tiers"
+   ],
+   "sources": [
+    {
+     "name": "ACADIA Q3 2026 results and guidance (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447276/acad-ex99_1.htm"
+    },
+    {
+     "name": "ACADIA Form 10-Q for the quarter ended 2026-09-30 (Neuren terms, royalties segment note, patents)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447794/acad-20260930.htm"
+    },
+    {
+     "name": "Kyorin Japan distribution agreement for Daybue Stix (press release via StockTitan)",
+     "date": "2026.11.16",
+     "url": "https://www.stocktitan.net/news/ACAD/acadia-pharmaceuticals-enters-exclusive-distribution-agreement-with-rphop73vmd17.html"
+    },
+    {
+     "name": "Neul et al., Nature Medicine 2023, LAVENDER Phase 3 (PubMed 37291210)",
+     "date": "2023.06.01",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37291210/"
+    },
+    {
+     "name": "Trofinetide 40-week extension LILAC, Med 2024 (PubMed 38917793)",
+     "date": "2024.01.01",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38917793/"
+    },
+    {
+     "name": "Weight-banded dosing patent allowance (press release via StockTitan)",
+     "date": "2026.09.28",
+     "url": "https://www.stocktitan.net/news/ACAD/acadia-pharmaceuticals-announces-allowance-of-u-s-patent-covering-byydt3i3qqzp.html"
+    },
+    {
+     "name": "DAYBUE label on DailyMed (warnings, adverse reaction table; updated Sept 2026)",
+     "date": "2026.09.04",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67e6f2d9-21f6-466f-9def-826c6a4b8257"
+    },
+    {
+     "name": "Taysha corporate update with TSHA-102 pivotal timing (StockTitan index)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/TSHA/"
+    },
+    {
+     "name": "Neurogene Q3 2026 update with NGN-401 Embolden timing (StockTitan index)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/NGNE/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07503444, UCB fenfluramine Phase 3 in Rett syndrome",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=fenfluramine&query.cond=Rett&pageSize=5"
+    }
+   ]
+  },
+  {
+   "id": "remlifanserin-alzheimers-psychosis",
+   "drug": "remlifanserin",
+   "brand": "none",
+   "codes": "ACP-204",
+   "indication": "Hallucinations and delusions associated with Alzheimer's disease psychosis",
+   "modality": "small molecule",
+   "target": "5-HT2A receptor",
+   "mechanism": "Highly selective 5-HT2A inverse agonist designed to allow higher dosing than pimavanserin with less QT prolongation risk.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 2 portion of RADIANT missed its primary endpoint on 24 Sep 2026 (p=0.0603); full data were shown at CTAD on 17 Nov 2026. Two Phase 3 studies continue enrolling at 60 mg once daily with the 30 mg arm removed; ClinicalTrials.gov (updated 2026-11-05) lists primary completion Jan 2028.",
+   "designations": "FDA Fast Track (July 2026).",
+   "rights": "Acadia discovered it and owns worldwide rights; no partner.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned, large-prescriber psychiatry or neurology drug with an existing sales force: guide 40-55, lower end for nursing-home and caregiver-heavy selling plus allocated overhead. No royalty owed that I found.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "About 825,000 US patients treated for Alzheimer's psychosis (10-K: 800,000-850,000, about two-thirds on off-label antipsychotics) x 6% penetration x about $20,000 net price per year = about $1.0B. Low penetration reflects the 0.26 effect size, cheap generic off-label antipsychotics, Medicare price pressure and a possible Cobenfy launch. No analyst estimate found; the price is my assumption.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.8,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "The composition-of-matter patent expires in 2038 before any extension (10-K). I assume about three years of patent term extension to 2041; extension is uncertain. New chemical entity exclusivity would end about 2034.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 50,
+   "posRationale": "Phase 3 base rate about 50%. Cut because the Phase 2 missed its primary endpoint (effect size 0.26, p=0.0603), support rests on a nominal secondary (CGI-S p=0.0077), the 30 mg arm showed little effect, and FDA is likely to want two positive trials. Offsets: dose response, a validated 5-HT2A class (Nuplazid) and Phase 3 trials sized from the Phase 2 data. Back of envelope: each Phase 3 of roughly 380 patients (my estimate) has about 55-70% power at a true effect size of 0.2-0.26. Falls in the 35-50 range for Phase 3 after a weak Phase 2.",
+   "keyTrial": "RADIANT (NCT06159673): Phase 2/3 master protocol, 1,074 patients planned, 6-week randomised double-blind placebo-controlled treatment, primary endpoint SAPS-H+D change at week 6; 60 mg and 30 mg once daily vs placebo (30 mg being dropped from Phase 3).",
+   "efficacy": "Phase 2, 60 mg vs placebo: SAPS-H+D -12.6 vs -10.4 (difference 2.2, effect size 0.26, p=0.0603, missed); CGI-S-ADP -1.3 vs -0.9 (effect size 0.37, p=0.0077 nominal); CGI-I improved or very much improved in 44.0% vs 31.8%; NPI psychosis -7.3 vs -5.9 (effect size 0.29, p=0.0385 nominal). 30 mg showed minimal effect.",
+   "safety": "60 mg vs placebo: adverse events 36.8% vs 41.7%, serious 1.6% vs 2.6%, discontinuation for adverse events 2.4% vs 2.6%; no deaths on remlifanserin; no QTcF above 480 msec or rise above 60 msec; no motor (ESRS-A) or cognitive (MMSE) worsening vs placebo.",
+   "evidenceGaps": "Primary endpoint missed; Phase 2 sample size not disclosed in the releases read; no data in the population and dose that Phase 3 will test; no multiplicity adjustment stated for the secondary p-values; unclear whether FDA accepts SAPS-H+D and CGI-S as the approval package.",
+   "nextCatalyst": "Phase 3 topline, estimated Q2 2028 (best estimate 2028-04-30; not guided by Acadia).",
+   "competition": "No drug is approved for Alzheimer's disease psychosis; use is off-label generic antipsychotics with a mortality boxed warning. Bristol Myers Squibb's Cobenfy (KarXT) is in several Phase 3 studies in Alzheimer's psychosis (ADEPT-2 and ADEPT-4 primary completion Nov 2027, ADEPT-5 Feb 2028) and released open-label data on 18 Nov 2026; remlifanserin's pitch is no motor or cognitive worsening, but its effect size is well below pimavanserin's 0.50 in Parkinson's disease psychosis.",
+   "categoryName": "Alzheimer's disease psychosis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Cobenfy KarXT (Bristol Myers Squibb, Phase 3), quetiapine (generic, off-label), risperidone (generic, off-label), aripiprazole (generic, off-label), olanzapine (generic, off-label)",
+   "risks": [
+    "Phase 3 fails to repeat the 60 mg signal",
+    "FDA requires two positive trials and a more convincing effect size",
+    "Protocol amendment delays the readout beyond mid-2028",
+    "Cobenfy reaches the market first or shows a larger effect"
+   ],
+   "sources": [
+    {
+     "name": "Phase 3 enabling topline results from Phase 2 RADIANT (8-K Exhibit 99.1)",
+     "date": "2026.09.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526401157/d168737dex991.htm"
+    },
+    {
+     "name": "Additional RADIANT Phase 2 results at CTAD (press release via StockTitan)",
+     "date": "2026.11.17",
+     "url": "https://www.stocktitan.net/news/ACAD/acadia-pharmaceuticals-presents-additional-phase-2-radiant-study-h80dyqgvi7cp.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06159673 (record updated 2026-11-05)",
+     "date": "2026.11.05",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06159673"
+    },
+    {
+     "name": "ACADIA Form 10-K for 2025 (patient numbers, remlifanserin patent expiry 2038)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526072519/acad-20251231.htm"
+    },
+    {
+     "name": "Bristol Myers Squibb first Phase 3 ADEPT data (press release via StockTitan)",
+     "date": "2026.11.18",
+     "url": "https://www.stocktitan.net/news/BMY/bristol-myers-squibb-presents-first-clinical-data-from-two-phase-3-tuffrrpz5d2n.html"
+    }
+   ]
+  },
+  {
+   "id": "remlifanserin-lewy-body-psychosis",
+   "drug": "remlifanserin",
+   "brand": "none",
+   "codes": "ACP-204",
+   "indication": "Hallucinations and delusions associated with Lewy body dementia psychosis",
+   "modality": "small molecule",
+   "target": "5-HT2A receptor",
+   "mechanism": "Highly selective 5-HT2A inverse agonist, the same mechanism as pimavanserin, which is approved for Parkinson's disease psychosis.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 ILLUMERA started Aug 2025 per ClinicalTrials.gov (the 10-Q says September 2025); 180 patients planned; Acadia guides a readout in Q4 2027; ClinicalTrials.gov lists primary completion Feb 2028.",
+   "designations": "FDA Fast Track (August 2026).",
+   "rights": "Acadia owns worldwide rights.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Same economics as the Alzheimer's line: wholly owned, existing sales force, guide 40-55, taken at 45 after allocated overhead.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "About 200,000 US patients treated with antipsychotics for Lewy body dementia psychosis (10-K) x 10% penetration x about $20,000 net price = $400M. Assumption; no analyst estimate found. Kept separate from the Alzheimer's line because the populations differ.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "Same composition-of-matter patent as the Alzheimer's line (expires 2038 before extension per the 10-K); 2041 assumes about three years of extension, which is unconfirmed.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 13,
+   "posRationale": "Phase 2 base rate in neurology and psychiatry about 10-13%. Raised slightly because pimavanserin is approved in the closely related Parkinson's disease psychosis. Held down because the trial has about 60 patients per arm: at the 0.26 effect size seen in Alzheimer's psychosis, power is roughly 20%, and the Alzheimer's Phase 2 missed its primary endpoint. Lowered from the draft's 35% and 15%.",
+   "keyTrial": "ILLUMERA (NCT07029581): Phase 2, 180 patients planned, remlifanserin 30 mg or 60 mg once daily vs placebo, primary endpoint SAPS-LBDP at week 6.",
+   "efficacy": "No data yet.",
+   "safety": "No data yet in this indication; Alzheimer's Phase 2 safety at 60 mg was similar to placebo.",
+   "evidenceGaps": "No efficacy data; small trial; unclear regulatory path; the Alzheimer's Phase 3 outcome will colour how this readout is read.",
+   "nextCatalyst": "Phase 2 topline, Q4 2027 (best estimate 2027-11-15).",
+   "competition": "No approved therapy for Lewy body dementia psychosis. Nuplazid is approved only for Parkinson's disease psychosis, and clinicians use generic off-label antipsychotics.",
+   "categoryName": "Lewy body dementia psychosis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "pimavanserin (Acadia, approved only for Parkinson's disease psychosis), quetiapine (generic, off-label), clozapine (generic, off-label), rivastigmine (generic, cognitive symptoms)",
+   "risks": [
+    "Phase 2 shows no separation from placebo",
+    "Trial timing slips into 2028 (ClinicalTrials.gov date)",
+    "Small market and need for a Phase 3"
+   ],
+   "sources": [
+    {
+     "name": "ACADIA Form 10-Q for the quarter ended 2026-09-30 (pipeline overview)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447794/acad-20260930.htm"
+    },
+    {
+     "name": "ACADIA Q3 2026 results (Q4 2027 LBDP guidance, Fast Track)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447276/acad-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07029581 (record updated 2026-11-04)",
+     "date": "2026.11.04",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07029581"
+    },
+    {
+     "name": "ACADIA Form 10-K for 2025 (patient numbers, patent expiry)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526072519/acad-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "acp-211-major-depression",
+   "drug": "ACP-211",
+   "brand": "none",
+   "codes": "ACP-211",
+   "indication": "Major depressive disorder with inadequate antidepressant response, including treatment-resistant depression",
+   "modality": "small molecule",
+   "target": "Not disclosed in the filings read",
+   "mechanism": "Selectively deuterated R-norketamine (a ketamine metabolite) being tested in major depressive disorder and treatment-resistant depression; the 10-K does not describe the mechanism.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 NORLIGHT monotherapy study started 14 Nov 2025 (153 patients planned, 300 mg or 600 mg twice weekly vs placebo, MADRS at day 28); topline guided for H2 2027; ClinicalTrials.gov lists primary completion Aug 2027.",
+   "designations": "None found.",
+   "rights": "Acadia owns worldwide rights.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Wholly owned large-salesforce psychiatric drug: guide 40-55, taken at 40 because a primary-care-scale launch would need more selling spend than the existing neuro sales force.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Assumption only: a share of a very large depression market, in the range of Spravato-type sales. No analyst estimate or Acadia market sizing found; low confidence.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2038,
+   "loeBasis": "The composition-of-matter patent expires in 2035 before extension (10-K). I assume about three years of extension to 2038; the draft's 2042 had no support.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 20,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 10,
+   "posRationale": "Psychiatry Phase 2 to approval about 10%; depression trials have high placebo response, and this is a first-in-class mechanism with no human efficacy data I could verify. Phase 2 success set at 20%, below the 20-35% range for programs with human proof of concept.",
+   "keyTrial": "NORLIGHT (NCT07284667): Phase 2, 153 patients planned, ACP-211 300 mg or 600 mg orally twice weekly vs placebo in major depressive disorder with inadequate response to antidepressants, primary endpoint MADRS at day 28.",
+   "efficacy": "No data yet.",
+   "safety": "No data found.",
+   "evidenceGaps": "No efficacy data; mechanism not described; Phase 3 design and dose unknown.",
+   "nextCatalyst": "Phase 2 topline in H2 2027 (best estimate 2027-09-30).",
+   "competition": "Crowded market of generic antidepressants plus branded options such as Spravato (Johnson & Johnson) and Auvelity (Axsome; not verified this session). Johnson & Johnson's seltorexant has a completed Phase 3 and a new Phase 3 monotherapy study recruiting (primary completion Aug 2028 per ClinicalTrials.gov).",
+   "categoryName": "Major depressive disorder: rapid-acting agents",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Spravato esketamine (Johnson & Johnson), Auvelity (Axsome), generic SSRIs and SNRIs, seltorexant (Johnson & Johnson, Phase 3)",
+   "risks": [
+    "High placebo response in depression trials",
+    "Unproven mechanism",
+    "Large Phase 3 programme needed, about $350M",
+    "Patent expires 2035 before extension, leaving a short exclusivity tail after a 2032 launch"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07284667 (record updated 2026-11-05)",
+     "date": "2026.11.05",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07284667"
+    },
+    {
+     "name": "ACADIA Form 10-Q for the quarter ended 2026-09-30",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447794/acad-20260930.htm"
+    },
+    {
+     "name": "ACADIA Form 10-K for 2025 (ACP-211 description and patent expiry)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526072519/acad-20251231.htm"
+    },
+    {
+     "name": "ACADIA Q3 2026 results (H2 2027 ACP-211 readout)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447276/acad-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov seltorexant studies (search)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=seltorexant&pageSize=10"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "ACADIA Form 10-Q for the quarter ended 2026-09-30 (cover: 172,828,972 shares at 2026-10-28)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447794/acad-20260930.htm"
+  },
+  {
+   "name": "ACADIA Q3 2026 results press release (8-K Exhibit 99.1)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447276/acad-ex99_1.htm"
+  },
+  {
+   "name": "ACADIA Form 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526072519/acad-20251231.htm"
+  },
+  {
+   "name": "ACADIA investor relations page (Q3 2026 corporate presentation PDF linked; not opened)",
+   "date": "2026.11.28",
+   "url": "https://ir.acadia.com/"
+  },
+  {
+   "name": "SEC EDGAR submissions index for ACADIA (filing dates; latest filing 2026-11-10)",
+   "date": "2026.11.28",
+   "url": "https://data.sec.gov/submissions/CIK0001070494.json"
+  },
+  {
+   "name": "stockanalysis.com statistics",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/acad/statistics/"
+  },
+  {
+   "name": "stockanalysis.com analyst forecast (updated 2026-11-18)",
+   "date": "2026.11.18",
+   "url": "https://stockanalysis.com/stocks/acad/forecast/"
+  },
+  {
+   "name": "stockanalysis.com quarterly financials and price history",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/acad/financials/?p=quarterly"
+  },
+  {
+   "name": "finviz quote and headline list for ACAD",
+   "date": "2026.11.28",
+   "url": "https://finviz.com/quote.ashx?t=ACAD"
+  },
+  {
+   "name": "StockTitan ACAD press release index",
+   "date": "2026.11.28",
+   "url": "https://www.stocktitan.net/news/ACAD/"
+  },
+  {
+   "name": "ACADIA 8-K, executive departure (head of R&D, Item 5.02)",
+   "date": "2026.10.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526430596/acad-20261023.htm"
+  }
+ ],
+ "researchNotes": "VALUATION CHECK. The draft inputs gave $27.23 a share (+49%). I changed these inputs: Nuplazid margin 52 to 48 and yearsToPeak 10 to 11; Daybue margin 50 to 46; ACP-211 LOE 2042 to 2038 and probabilities 25/6 to 20/5; Lewy body probabilities 35/15 to 30/12. Rescaling the draft model outputs with my own rough re-implementation (not the tracker's model, so figures are approximate) gives Nuplazid about $1.41B, Daybue about $1.98B, remlifanserin Alzheimer's $0.18B, Lewy body about -$0.02B, ACP-211 about -$0.09B, pipeline about $3.47B plus cash $0.98B, equity about $4.45B, or about $25 a share on 174.8M diluted shares (+39% vs $18.31; analyst mean target $30.21). The gap is inside the 50% check and survives my checks. Main reasons it stays: reported Q3 operating margin is 21% (company margin before R&D about 43%), but the line margins assume steady-state margins of 46-48% after allocated overhead, so the result depends on SG&A growing slower than sales; and the model charges nothing for early-pipeline R&D (ACP-711, ACP-271, ercanetide) beyond the 4-6 points I moved into the margins. A larger charge (about $100M a year capitalised) would cut value to roughly $21-22. Sales growth of 14% (Nuplazid) and 39% (Daybue) is real in the reported numbers; Daybue's 39% includes the Stix launch.\n\nCORRECTIONS TO THE DRAFT. (1) Neuren royalty: the draft derived 17% from 'cost of sales of $35.1M implies about 18% of Daybue sales', which was wrong; the 10-Q segment note shows royalties of $19.4M on $140.1M, or 13.8% (cost of product sales excluding royalties was $15.7M, 4.6% of total revenue). Steady-state 16% kept as a tiering assumption. (2) The 24 Sep 2026 fall was 12.8% on the day ($25.43 to $22.18) and 18.7% over two days ($20.68 on 25 Sep) per stockanalysis.com history; the draft's 'about 19% on the day' was wrong. (3) 'Down 26% over 52 weeks' could not be verified and was removed. (4) The draft's LILAC claim of an 11.8-point RSBQ fall at week 104 is not in the cited abstract (week 40 is -7.3) and was removed; 21.4% is diarrhea-related withdrawal. (5) ACP-211 and remlifanserin patents: the 10-K gives composition-of-matter expiries of 2035 and 2038 before extension, so 2042 for ACP-211 was unsupported. (6) Daybue use patent runs to July 2036 per the 10-Q; 'early 2036' in the draft was the amortisation life. (7) The Federal Circuit swing is not 'from 2038 to October 2030' because Zydus can launch a 34 mg tablet on 1 April 2032 under a 29 Sep 2026 settlement; I downgraded the catalyst from high to medium (about $1.2 a share, 6% of price) and moved the date to 2027-03-31 inside the H1 2027 window. (8) CMS: the 10-Q says 2029 is the earliest year Nuplazid could face a negotiated price, but the 9 Nov 2026 release says Acadia expects a negotiated price in 2029, so selection is likely and the draft's 45% for a favourable outcome was cut to 25% and importance to low. (9) The head of R&D's retirement was announced 27 Apr 2026 (8-K 1 May); the departure on 23 Oct was planned, not a surprise. (10) Daybue Neuren milestone of $35.0M is accrued but unpaid at 30 Sep and is offset against the $30M Kyorin upfront. (11) The draft omitted Bristol Myers Squibb's Cobenfy Phase 3 program in Alzheimer's psychosis and several competitor and results dates; added. (12) EV to revenue is 1.8x, not 1.7x; 2027 revenue growth on consensus is about 13%, not 12%.\n\nCONFLICTS BETWEEN SOURCES. Shares: 10-Q cover 172.83M (used) vs finviz and stockanalysis 172.79M. Price: tracker $18.31 (kept) vs $18.35 at 27 Nov. ILLUMERA start: ClinicalTrials.gov 6 Aug 2025 (actual) vs 10-Q 'September 2025'; I used the company guidance for the readout (Q4 2027) over the ClinicalTrials.gov primary completion (Feb 2028). ACP-211 readout: 10-K guided Q2 to Q3 2027, Q3 2026 release says H2 2027 (later). ACP-711 Phase 2 start: 10-K said Q4 2026 or Q1 2027, 10-Q says 2027 (later). Analyst count: stockanalysis 20 (used) vs finviz about 12 per the draft (not rechecked); mean target $30.21 matches. The company 10-Q describes Daybue's patent extension as an amortisation change to March 2041; the 28 Sep 2026 release makes clear the patent is allowed but not issued, so I did not count it in full.\n\nUNVERIFIED. CMS selection list date (statutory 1 Feb 2027 from memory; CMS page fetched did not state it) and whether Nuplazid will be selected; whether a Zydus 34 mg tablet can replace the capsule; Neuren royalty tiers (rate not disclosed); Kyorin milestone and share terms; Daybue orphan exclusivity expiry; patent term extension for remlifanserin and ACP-211 (assumed three years); Phase 3 patient numbers (about 380 per study is my subtraction of an assumed 318-patient Phase 2 from 1,074); Phase 3 topline timing; Nuplazid-only consensus; ACP-211 mechanism; Axsome Auvelity and Spravato status; the Q3 2026 corporate presentation PDF and the earnings call were not opened. The Q3 results release and 10-Q were read through direct SEC downloads because the page converter truncated the 10-Q. No events were found that are guided for December 2026.\n\nLEFT OUT. ACP-711 (essential tremor GABA-A alpha-3 modulator licensed from Saniona; Phase 2 start 2027) and ACP-271 (GPR88 agonist, Phase 1 started Q1 2026): too early. NNZ-2591 (ercanetide, Neuren; up to $831.3M milestones): licence held, status not found. ACP-101 (Prader-Willi): Phase 3 failed Sep 2025 per the 10-K. Litigation: a 2021 securities class action over the dementia-related psychosis sNDA is in pretrial (joint status report filed 29 Sep 2026, no accrual), a 2024 opt-out suit has a case conference on 12 Jan 2027, and a derivative settlement was preliminarily approved 24 Aug 2026; none is quantified. Management: the head of R&D role is vacant and a replacement is being identified.",
+ "valueCase": {
+  "whyCheap": "The shares fell 12.8% on 24 Sep 2026 (18.7% over two days) after the Alzheimer's psychosis Phase 2 missed its primary endpoint, and sit 41% below the $30.96 52-week high. The market also prices the Nuplazid patent appeal (generic entry as early as October 2030 on a loss), a Medicare negotiated price from 2029, and thin reported profit: Q3 operating margin was 21% and trailing operating income $122M on $1.2B revenue, because SG&A is about 53% of 2026 revenue guidance and R&D is $325-340M. Enterprise value is about $2.2B ($3,164.5M market cap less $976.4M cash).",
+  "marketFears": [
+   "The Federal Circuit reverses on the '721 patent and the 34 mg capsule loses protection in October 2030",
+   "Nuplazid growth slows and Medicare negotiation cuts its net price from 2029",
+   "Gene therapies (Taysha, Neurogene) take Rett patients from Daybue after 2028",
+   "Remlifanserin Phase 3 fails and management keeps spending on R&D and acquisitions instead of expanding margin"
+  ],
+  "closesGap": [
+   {
+    "event": "CMS 2029 negotiation drug list: is Nuplazid selected",
+    "date": "2027-02-01"
+   },
+   {
+    "event": "Q4 2026 results and 2027 guidance (revenue vs $1.45B consensus, margin direction)",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "Federal Circuit decision on the Nuplazid '721 patent",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "ACP-211 depression Phase 2 topline",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Remlifanserin Lewy body dementia psychosis Phase 2 topline",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "Remlifanserin Alzheimer's psychosis Phase 3 topline (estimated, not guided)",
+    "date": "2028-04-30"
+   }
+  ],
+  "trapRisks": [
+   "Cash flow goes to pipeline and business development (the 10-Q lists strategic business development as a use of cash) rather than margin expansion or buybacks",
+   "Federal Circuit reverses, ending Nuplazid growth in 2030",
+   "Daybue growth stalls under gene therapy competition, as it supplies most of the growth in my model",
+   "Unallocated R&D of about $100M a year keeps reported margins near 20%",
+   "Securities class action over the 2021 dementia-related psychosis filing is unresolved and unaccrued"
+  ],
+  "financing": "Cash of $976.4M against quarterly operating costs of $270.6M is about 3.6 quarters of costs even with zero revenue, and the company is cash generative ($146.3M operating cash flow in 9M 2026) with no debt, convertible, warrant or at-the-market program found. A $35.0M Neuren milestone falls due by early December 2026, largely offset by the $30M Kyorin upfront. No financing need in the next 18 months; dilution comes from stock compensation of about 1-2% a year. The remaining Alzheimer's psychosis Phase 3 cost (about $250M) is covered by product cash flow.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "A skeptical challenge put the value at about $21 a share, about 14% above the price, not $25.41. Acadia's selling and research costs run well above what the model charges, so the model's margins are too high. Most of the 39% gap is that margin assumption, not a market mistake."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Nuplazid (pimavanserin)",
+  "reason": "Nuplazid is the largest product ($809M of roughly $1.37B in marketed sales, about 59%) and it loses exclusivity in 2031.7, before 2032, with generic entry possible in October 2030 if the Federal Circuit reverses the '721 ruling (the record gives only 65% odds it affirms) and a Medicare negotiated price from 2029; the company keeps only about 48% of its sales as pre-tax profit. The long-lived leg, Daybue (exclusivity to 2037), is a $560M single-indication rare-disease drug facing pivotal-stage one-time gene therapies and a tolerability burden, and the pipeline offers no replacement (remlifanserin Alzheimer's Phase 2 missed its primary endpoint at 30% approval odds, ACP-211 has no human efficacy data).",
+  "exclusivityThrough": "2031",
+  "threats": [
+   "Federal Circuit reverses the Nuplazid '721 patent ruling (35% risk), allowing generic pimavanserin from October 2030; even on an affirm, exclusivity ends around 2031.7, and Medicare negotiated pricing starts in 2029 on the largest product",
+   "One-time Rett gene therapies (Taysha TSHA-102 with H1 2027 pivotal interim, Neurogene NGN-401 with H2 2027 topline) and UCB's fenfluramine Phase 3 could displace Daybue, the only asset with exclusivity to 2037, which also has tolerability limits (80.6% diarrhea, 19% adverse-event withdrawals)",
+   "No credible successor: remlifanserin missed its Alzheimer's psychosis Phase 2 primary endpoint (30% approval odds, Cobenfy in competing Phase 3s), ACP-211 faces a crowded depression market, and with SG&A near 53% of revenue the company may keep spending on deals instead of replacing the marketed drugs"
+  ],
+  "checked": true
+ },
+ "_challenged": true
+}

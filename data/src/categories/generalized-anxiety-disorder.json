@@ -1,0 +1,541 @@
+{
+ "id": "generalized-anxiety-disorder",
+ "name": "Generalized anxiety disorder",
+ "area": "Psychiatry",
+ "definition": "Generalized anxiety disorder (GAD) is a chronic condition of excessive, hard-to-control worry about everyday matters, with restlessness, fatigue, poor concentration, irritability, muscle tension or sleep disturbance, lasting at least 6 months. The class covers adults with moderate to severe GAD, the population in the pivotal trials.",
+ "epidemiology": "In the US, 2.7% of adults have GAD in a given year and 5.7% over a lifetime (NIMH, 2001-2003 survey); Wikipedia cites about 3.1%, roughly 9.5 million adults. Europe is about 2% a year, and women are diagnosed about twice as often as men. Among US adults with past-year GAD, 44.6% have moderate and 32.3% serious impairment (NIMH); the share diagnosed and treated was not found.",
+ "standardOfCare": "First-line treatment is a generic selective serotonin reuptake inhibitor (SSRI: escitalopram or paroxetine, both FDA-approved for GAD; sertraline is used off-label) or serotonin-norepinephrine reuptake inhibitor (SNRI: duloxetine, venlafaxine XR), often with cognitive behavioral therapy. Second-line and add-on options are buspirone, pregabalin (approved for GAD in Europe, used off-label in the US) and, for short-term use only, benzodiazepines such as alprazolam. No new mechanism has been approved for GAD in decades.",
+ "standardOfCareShort": "Generic SSRIs, SNRIs, buspirone, benzodiazepines, pregabalin",
+ "marketSize": "The US market is dominated by low-priced generics, so no GAD-specific sales figure exists. In 2025 Viatris reported worldwide sales (all indications) of Lyrica $487.0M, Effexor $257.7M, Zoloft $254.9M and Xanax $139.9M; Lexapro and Cymbalta brand sales were not found.",
+ "unmetNeed": "Approved drugs show a placebo-adjusted gain of only about 2.5 to 3 points on the Hamilton Anxiety Rating Scale (HAM-A) in network meta-analysis, take weeks to work, and cause sexual dysfunction, nausea or withdrawal problems. Benzodiazepines carry dependence risk, and many patients stay symptomatic.",
+ "drugs": [
+  {
+   "drug": "lysergide (DT120)",
+   "brand": "DT120 ODT (investigational)",
+   "company": "Definium Therapeutics, Inc. (formerly MindMed)",
+   "ticker": "DFTX",
+   "tracked": true,
+   "trackedTicker": "DFTX",
+   "mechanism": "Serotonin 5-HT2A receptor agonist (classic psychedelic)",
+   "modality": "Small molecule, orally disintegrating tablet (Catalent Zydis)",
+   "status": "Phase 3",
+   "statusDetail": "Both Phase 3 trials positive (Voyage 12 Aug 2026, Panorama 14 Sep 2026); pre-NDA meeting scheduled Q4 2026 with no outcome disclosed as of 25 Nov 2026; NDA filing guided for H1 2027. Lysergide is Schedule I and needs DEA rescheduling before launch.",
+   "dosing": "Single 100 µg oral dose under clinician monitoring (5 to 8 hour session); the extension parts allow up to four additional 100 µg doses based on symptom severity.",
+   "keyTrial": "Voyage (Phase 3, n=214, 100 µg vs placebo, 1:1) and Panorama (Phase 3, n=245, 100 µg vs 50 µg control vs placebo, 2:1:2); both 12-week double-blind, adults with HAM-A of at least 20, primary endpoint HAM-A change at week 12.",
+   "efficacy": "Voyage: HAM-A -11.6 vs -6.2, difference -5.4 (p<0.0001, Cohen's d 0.81); response 43% vs 16%, remission 14% vs 4%. Panorama: -9.8 vs -4.7, difference -5.1 (p<0.0001, d 0.64); response 32% vs 14%, remission 15% vs 4%; the unpowered 50 µg arm beat placebo by 3.6 points at week 12.",
+   "safety": "Panorama adverse events 94.8% (100 µg), 96.1% (50 µg) vs 62.9% placebo, mostly on dosing day at 100 µg: illusion 68%, nausea 37%, headache 24%; discontinuations 10.4% vs 10.3% (cause not specified). No drug-related serious adverse events and no suicidality signal reported in the double-blind parts; no blinded data past week 12.",
+   "differentiation": "Largest effect size reported in GAD (0.64 to 0.81 vs about 0.36 to 0.38 for SSRIs and SNRIs per the company) from one dose, with FDA Breakthrough Therapy designation, at the cost of a monitored session and Schedule I status.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-announces-positive-topline-results-from-phase-nj36j48dsdc3.html"
+  },
+  {
+   "drug": "escitalopram",
+   "brand": "Lexapro (generic widely available)",
+   "company": "AbbVie (Allergan) / Lundbeck; generic",
+   "ticker": "ABBV",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective serotonin reuptake inhibitor (SSRI)",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA-approved for GAD in adults in 2003 (year from memory, unverified); label now also covers ages 7 and up; generic.",
+   "dosing": "10 mg once daily, up to 20 mg once daily; dose steps at least 1 week apart in adults.",
+   "keyTrial": "Placebo-controlled GAD trials in adults (label adverse-event pool: 429 on escitalopram 10 to 20 mg/day vs 427 on placebo); trial count and duration not retrieved (the 8-week, three-trial design is from memory, unverified).",
+   "efficacy": "Beat placebo on HAM-A in the label trials; network meta-analysis (89 trials) places the placebo-adjusted HAM-A difference at -2.45 points (95% credible interval -3.27 to -1.63).",
+   "safety": "In GAD trials 8% stopped for adverse events vs 4% on placebo; nausea 18% vs 8%, somnolence 13% vs 7%, insomnia 12% vs 6%, fatigue 8% vs 2%, ejaculation disorder in men 14% vs 2%. Boxed warning for suicidal thoughts in young people.",
+   "differentiation": "Most widely used first-line SSRI for GAD, with a modest effect and weeks to onset.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not separately disclosed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13bb8267-1cab-43e5-acae-55a4d957630a"
+  },
+  {
+   "drug": "duloxetine",
+   "brand": "Cymbalta (generic widely available)",
+   "company": "Eli Lilly; generic",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Serotonin-norepinephrine reuptake inhibitor (SNRI)",
+   "modality": "Small molecule, oral delayed-release capsule",
+   "status": "Approved",
+   "statusDetail": "FDA-approved for adult GAD in 2007 (year from memory, unverified); generic.",
+   "dosing": "60 mg once daily (30 mg start allowed for 1 week); maintenance range 60 to 120 mg once daily.",
+   "keyTrial": "Three short-term placebo-controlled adult trials plus one maintenance trial per the label; sizes and durations (about 9 to 10 weeks, roughly 160 to 175 per arm) are from memory (unverified).",
+   "efficacy": "Beat placebo on HAM-A in the label trials; network meta-analysis puts the placebo-adjusted HAM-A difference at -3.13 points (95% credible interval -4.13 to -2.13), the largest of the first-line drugs.",
+   "safety": "In GAD trials 13.8% (126/910) stopped for adverse events vs 5.3% (35/665) on placebo (nausea 3.3% vs 0.5%). Pooled depression and GAD rates of nausea 24% vs 8%, dry mouth 14% vs 6%, constipation 9% vs 4% and somnolence 9% vs 3% are from memory (unverified). Boxed warning for suicidal thoughts in young people.",
+   "differentiation": "Slightly larger meta-analytic effect than escitalopram, with higher dropout and a useful role when pain coexists.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not separately disclosed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=059d730b-4294-47e1-8399-4cb8c468cee8"
+  },
+  {
+   "drug": "venlafaxine XR",
+   "brand": "Effexor XR (generic widely available)",
+   "company": "Viatris; generic",
+   "ticker": "VTRS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Serotonin-norepinephrine reuptake inhibitor (SNRI)",
+   "modality": "Small molecule, oral extended-release capsule",
+   "status": "Approved",
+   "statusDetail": "FDA-approved for GAD in 1999 (year from memory, unverified); generic.",
+   "dosing": "75 mg once daily (37.5 mg start allowed for 4 to 7 days), up to 225 mg once daily, with increases at least 4 days apart.",
+   "keyTrial": "Label GAD program of placebo-controlled trials in adults (1,381 patients on Effexor XR in the GAD safety database); individual trial sizes not retrieved.",
+   "efficacy": "Network meta-analysis puts the placebo-adjusted HAM-A difference at -2.69 points (95% credible interval -3.50 to -1.89).",
+   "safety": "Pooled all-indication data: 12% stopped for adverse events vs 4% on placebo; nausea 30.0% vs 11.8%, sweating 11.4% vs 2.9%, abnormal ejaculation in men 9.9% vs 0.5%. Sustained hypertension in 0.5% (5 of 1,011) of GAD patients; boxed warning for suicidal thoughts in young people.",
+   "differentiation": "Dose-dependent blood pressure rise and harder discontinuation than SSRIs make it a second-step choice.",
+   "annualSalesUSDm": 257.7,
+   "salesYear": "2025 (Effexor brand, all indications, Viatris)",
+   "sourceUrl": "https://www.biospace.com/press-releases/viatris-reports-fourth-quarter-and-full-year-2025-financial-results"
+  },
+  {
+   "drug": "pregabalin",
+   "brand": "Lyrica",
+   "company": "Viatris (Pfizer originator)",
+   "ticker": "VTRS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Alpha-2-delta calcium channel ligand",
+   "modality": "Small molecule, oral",
+   "status": "Discontinued",
+   "statusDetail": "Not FDA-approved for GAD (used off-label in the US; US GAD development ended, from memory, unverified); approved for GAD in adults in the EU (Lyrica authorised 2004, GAD indication from 2006, year unverified).",
+   "dosing": "150 to 600 mg per day in 2 or 3 divided doses (EU label; the label's maximum is 600 mg/day).",
+   "keyTrial": "Multiple 4 to 8 week placebo-controlled trials in Europe; individual sizes not retrieved.",
+   "efficacy": "Network meta-analysis puts the placebo-adjusted HAM-A difference at -2.79 points (95% credible interval -3.69 to -1.91).",
+   "safety": "Dizziness and somnolence are the most common events, each in more than 1 in 10 patients (EU label); weight gain; misuse risk is lower than with benzodiazepines (unverified).",
+   "differentiation": "Fast onset and no sexual side effects, but sedation, and available only off-label in the US.",
+   "annualSalesUSDm": 487,
+   "salesYear": "2025 (Lyrica, all indications, mostly pain, Viatris)",
+   "sourceUrl": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrica"
+  },
+  {
+   "drug": "buspirone",
+   "brand": "Buspar (generic only)",
+   "company": "Generic (multiple)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Serotonin 5-HT1A partial agonist",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA-approved for anxiety disorders in 1986 (year from memory, unverified); generic.",
+   "dosing": "15 mg per day in two doses, raised by 5 mg every 2 to 3 days; usual 20 to 30 mg per day, maximum 60 mg per day.",
+   "keyTrial": "Premarketing 4-week placebo-controlled trials in outpatients with GAD-like anxiety; label adverse-event pool n=477 vs placebo n=464.",
+   "efficacy": "Effective in short controlled trials per the label, but the label states benefit beyond 3 to 4 weeks is not demonstrated in controlled trials; no HAM-A difference retrieved (unverified).",
+   "safety": "Dizziness 12% vs 3%, nausea 8% vs 5%, headache 6% vs 3%, nervousness 5% vs 1%; about 10% of 2,200 anxious patients stopped for adverse events. No boxed warning; no dependence.",
+   "differentiation": "Non-sedating and non-addictive, but slow, with a weaker evidence base than SSRIs.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Generic, not reported",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3da22999-f5fb-49fd-acde-c3006598e985"
+  },
+  {
+   "drug": "alprazolam",
+   "brand": "Xanax (generic widely available; Xanax XR is not labelled for GAD)",
+   "company": "Viatris / Pfizer (Pharmacia & Upjohn); generic",
+   "ticker": "VTRS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "GABA-A receptor positive allosteric modulator (benzodiazepine)",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA-approved for acute treatment of adult GAD (Xanax, anxiety indication 1981; GAD wording and year unverified); generic.",
+   "dosing": "0.25 to 0.5 mg three times daily, adjusted every 3 to 4 days, maximum 4 mg per day; slow taper required.",
+   "keyTrial": "4-week placebo-controlled GAD trials (doses up to 4 mg/day); label safety pool n=565 vs placebo n=505.",
+   "efficacy": "Works within days; network meta-analysis calls benzodiazepines effective but gives no HAM-A figure in the abstract (unverified).",
+   "safety": "Drowsiness 41% vs 22%. Boxed warning for opioid co-use (profound sedation, respiratory depression, coma, death), abuse, misuse and addiction, and dependence with withdrawal reactions.",
+   "differentiation": "Fastest relief of any option, limited to short-term use by dependence and withdrawal risk.",
+   "annualSalesUSDm": 139.9,
+   "salesYear": "2025 (Xanax brand, all indications, Viatris)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=388e249d-b9b6-44c3-9f8f-880eced0239f"
+  },
+  {
+   "drug": "ITI-1284 (deulumateperone, JNJ-99245354)",
+   "brand": "Investigational",
+   "company": "Johnson & Johnson (via Intra-Cellular Therapies)",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Deuterated analog of lumateperone (serotonin and dopamine receptor modulator)",
+   "modality": "Small molecule, sublingual orally disintegrating tablet",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 add-on trial (NCT07856420) began 29 Sep 2026 with primary completion est. Sep 2030; a Phase 3 open-label 52-week safety study (NCT07807865) began 3 Sep 2026; Phase 2 add-on trial completes Mar 2027 and Phase 2 monotherapy trial Oct 2027.",
+   "dosing": "10 mg or 20 mg sublingual once daily in the Phase 2 trials; Phase 3 dose amounts are not stated on ClinicalTrials.gov.",
+   "keyTrial": "Phase 2 monotherapy (NCT06701903, n=570 planned, 10 or 20 mg vs placebo); Phase 2 add-on (NCT06480383, n=705 planned); Phase 3 add-on in inadequate responders (NCT07856420, n=705 planned, two doses vs placebo); all primary endpoints are HAM-A change at week 6.",
+   "efficacy": "No efficacy data published; no results posted on ClinicalTrials.gov.",
+   "safety": "No data published for ITI-1284 in GAD; the parent drug lumateperone is an antipsychotic with sedation and metabolic monitoring (unverified).",
+   "differentiation": "Chronic daily pill from a large sponsor with monotherapy and add-on programs, positioned as a conventional alternative to psychedelics.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07856420"
+  },
+  {
+   "drug": "ulotaront (SEP-363856)",
+   "brand": "Investigational",
+   "company": "Otsuka (exclusive worldwide rights; originated with Sumitomo Pharma)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Trace amine-associated receptor 1 (TAAR1) agonist with 5-HT1A agonism; no D2 blockade",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 program began 28 Jul 2026 (NCT07759128) after a Phase 2/3 trial (NCT05729373, n=434) finished Sep 2025 with no posted results; earliest primary completion Oct 2028 (NCT07767903).",
+   "dosing": "50 mg or 75 mg once daily (75 mg after 3 days at 50 mg) for 8 weeks.",
+   "keyTrial": "NCT07759128 (Phase 3, n=576 planned, 50 mg and 75 mg vs placebo, HAM-A change at week 8, primary completion Dec 2028); NCT07767903 (n=384, fixed dose vs placebo); NCT07786454 (long-term safety, n=1,120).",
+   "efficacy": "No GAD efficacy data public. In schizophrenia the Phase 3 trials failed to beat placebo in 2023.",
+   "safety": "No GAD safety data public; early schizophrenia trials reported somnolence, agitation, nausea and diarrhea (unverified).",
+   "differentiation": "Non-dopaminergic oral drug with a novel target, but the schizophrenia failure and no disclosed GAD data leave it unproven.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07759128"
+  },
+  {
+   "drug": "HLP004 (formerly CYB004)",
+   "brand": "Investigational",
+   "company": "Helus Pharma (formerly Cybin)",
+   "ticker": "HELP",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Deuterated dimethyltryptamine (DMT), a short-acting serotonergic psychedelic (unverified)",
+   "modality": "Small molecule",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 monotherapy study guided to start Q1 2027 (Helus fiscal Q2 2027 release, 16 Nov 2026).",
+   "dosing": "Two 30 mg administrations (route not confirmed).",
+   "keyTrial": "Planned Phase 2 vs inactive placebo; no ClinicalTrials.gov record found.",
+   "efficacy": "No controlled GAD data in the sources reviewed.",
+   "safety": "No controlled GAD data in the sources reviewed.",
+   "differentiation": "A shorter psychedelic session than lysergide is the pitch (unverified), but it is at least 2 years behind DT120.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/HELP/"
+  },
+  {
+   "drug": "RE104 (luvesilocin)",
+   "brand": "Investigational",
+   "company": "Reunion Neuroscience",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Prodrug of 4-HO-DiPT, a non-selective serotonin receptor agonist including 5-HT2A (psychedelic)",
+   "modality": "Small molecule, subcutaneous injection",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 started 20 Apr 2026; primary completion est. Jul 2027.",
+   "dosing": "30 mg subcutaneous injection: one dose (Part A) or two doses 3 weeks apart (Part B).",
+   "keyTrial": "NCT07489651 (Phase 2, n=160 planned, 30 mg vs saline placebo; primary endpoint HAM-A change at week 4).",
+   "efficacy": "No GAD data; the drug is also in other indications (postpartum depression), where no efficacy numbers were retrieved.",
+   "safety": "Short psychedelic experience (mean about 3.6 hours at 30 mg in a single-ascending-dose study); no GAD safety data.",
+   "differentiation": "A session of roughly 3 to 4 hours is shorter than DT120's, but the drug has only Phase 2 evidence.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07489651"
+  },
+  {
+   "drug": "ABBV-932",
+   "brand": "Investigational",
+   "company": "AbbVie",
+   "ticker": "ABBV",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Not disclosed in the sources reviewed",
+   "modality": "Small molecule, oral capsule",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 add-on trial (started 29 Apr 2025) has primary completion est. Nov 2026; no results yet.",
+   "dosing": "Two fixed doses (amounts not disclosed) once daily, added to an antidepressant.",
+   "keyTrial": "NCT06846320 (Phase 2, n=315 planned, two doses vs placebo added to an antidepressant; primary endpoints adverse events up to about 10 weeks and HAM-A change at about week 6).",
+   "efficacy": "No data public.",
+   "safety": "No data public.",
+   "differentiation": "Add-on for patients who fail first-line drugs, a different setting from DT120's monotherapy trials.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06846320"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted HAM-A reduction at end of controlled treatment (points)",
+   "unit": "points",
+   "higherIsBetter": true,
+   "caveat": "DT120 numbers come from single 12-week trials; the other drugs are network meta-analysis means over 89 trials (1994 to 2017) of mostly 4 to 12 weeks, with different baselines and rater practices. Psychedelic trials are hard to blind, which can inflate the gap.",
+   "values": [
+    {
+     "drug": "lysergide (DT120)",
+     "value": 5.4,
+     "note": "Voyage, 100 µg, week 12 (Panorama 5.1)"
+    },
+    {
+     "drug": "duloxetine",
+     "value": 3.13,
+     "note": "Network meta-analysis mean difference, Lancet 2019"
+    },
+    {
+     "drug": "pregabalin",
+     "value": 2.79,
+     "note": "Network meta-analysis mean difference, Lancet 2019"
+    },
+    {
+     "drug": "venlafaxine XR",
+     "value": 2.69,
+     "note": "Network meta-analysis mean difference, Lancet 2019"
+    },
+    {
+     "drug": "escitalopram",
+     "value": 2.45,
+     "note": "Network meta-analysis mean difference, Lancet 2019"
+    }
+   ]
+  },
+  {
+   "name": "Discontinuation due to adverse events in drug arm (% of patients)",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Definitions differ. Escitalopram and duloxetine are GAD-only label pools (placebo 4% and 5.3%); venlafaxine XR is pooled across all indications (placebo 4%); buspirone is a premarketing pool of anxious patients with no placebo comparator. DT120 is left out because its 10.4% discontinuation rate (placebo 10.3%, 12 weeks) does not state the cause.",
+   "values": [
+    {
+     "drug": "escitalopram",
+     "value": 8,
+     "note": "GAD placebo-controlled trials, label"
+    },
+    {
+     "drug": "buspirone",
+     "value": 10,
+     "note": "About 10% of 2,200 anxious patients, 3 to 4 week trials, no placebo"
+    },
+    {
+     "drug": "venlafaxine XR",
+     "value": 12,
+     "note": "Short-term trials, all indications, label"
+    },
+    {
+     "drug": "duloxetine",
+     "value": 13.8,
+     "note": "GAD placebo-controlled trials, label"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "DFTX",
+   "assetId": "dt120-gad",
+   "drug": "lysergide (DT120)",
+   "verdict": "Differentiated",
+   "summary": "Two positive Phase 3 trials show a 5.1 to 5.4 point placebo-adjusted HAM-A gain at week 12, about twice the 2.5 to 3.1 points that approved drugs show in meta-analysis. The efficacy edge is large, but it comes with a monitored 5 to 8 hour session, near-universal adverse events on dosing day and Schedule I status, so it fits a defined niche rather than replacing daily generics.",
+   "efficacyVs": "Effect size of 0.64 to 0.81 against about 0.36 to 0.38 for SSRIs and SNRIs (company cross-trial comparison), and response of 32% to 43% vs 14% to 16% on placebo. Caveats: functional unblinding is not quantified, the 50 µg arm beat placebo by 3.6 points (dose response or expectancy), and there is no blinded data past week 12.",
+   "safetyVs": "Adverse events are far more frequent (94.8% vs 62.9% placebo in Panorama) but concentrated on dosing day (illusion 68%, nausea 37%, headache 24%); discontinuations match placebo (10.4% vs 10.3%) and no drug-related serious events or suicidality signal were reported in blinded phases. This avoids the chronic sexual dysfunction, withdrawal and benzodiazepine dependence problems, but 52-week safety and Voyage adverse-event rates are unpublished.",
+   "convenienceVs": "One dose replaces daily pills, but each dose needs 5 to 8 hours of clinic monitoring, and about three quarters of extension patients on DT120 had at least one retreatment by week 28 (read from deck charts, interim). Generics cost pennies and need no supervision, so site capacity and reimbursement will limit uptake.",
+   "timingAndCommercial": "NDA is guided for H1 2027 after a Q4 2026 pre-NDA meeting (outcome undisclosed), which points to approval in 2028 more likely than 2027 (our estimate). The nearest competing new mechanisms (ITI-1284, ulotaront) have no efficacy data and Phase 3 readouts in 2028 to 2030, while other psychedelics (HLP004, RE104) are Phase 2; Compass's psilocybin NDA in depression (completed 9 Nov 2026, launch targeted H1 2027) will set the DEA and reimbursement precedent. Definium owns worldwide rights and held about $1.05 billion in cash at 30 Sep 2026, guided to last into 2030.",
+   "whatWouldChangeView": "An FDA request for another trial, a REMS or session-length requirement that limits access, or 52-week data showing waning benefit would move the view toward Comparable. Blinded retention data past week 12 with durable remission and few retreatments, plus a clear DEA rescheduling path, would move it toward Best-in-class potential."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027 (estimate)",
+   "company": "AbbVie",
+   "drug": "ABBV-932",
+   "event": "Phase 2 add-on trial in GAD (n=315) reaches primary completion Nov 2026; topline could follow in H1 2027.",
+   "whyItMatters": "First look at a new oral add-on mechanism for inadequate responders; a positive result would give a non-psychedelic option beside DT120."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027 (company guidance)",
+   "company": "Helus Pharma",
+   "drug": "HLP004",
+   "event": "Phase 2 GAD monotherapy study guided to start (two 30 mg administrations vs inactive placebo).",
+   "whyItMatters": "Sets the clock for a second psychedelic competitor, though readout is unlikely before 2028."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "H1 2027 (company guidance; no FDA action date disclosed)",
+   "company": "Compass Pathways",
+   "drug": "COMP360 (psilocybin)",
+   "event": "Launch targeted for H1 2027 in treatment-resistant depression, subject to FDA approval, after NDA completion on 9 Nov 2026; no acceptance or action date is public.",
+   "whyItMatters": "First psychedelic approval would set the DEA rescheduling, REMS and session-reimbursement path that DT120 would follow."
+  },
+  {
+   "date": "2027-03-16",
+   "dateLabel": "Mar 2027 primary completion; topline mid-2027 (estimate)",
+   "company": "Johnson & Johnson (Intra-Cellular)",
+   "drug": "ITI-1284",
+   "event": "Phase 2 add-on trial (n=705) reaches primary completion 16 Mar 2027; topline could follow mid-2027.",
+   "whyItMatters": "First efficacy data for the best-funded non-psychedelic novel agent, already in Phase 3."
+  },
+  {
+   "date": "2027-09-30",
+   "dateLabel": "Q3 2027 (estimate)",
+   "company": "Reunion Neuroscience",
+   "drug": "RE104",
+   "event": "Phase 2 GAD trial (n=160) reaches primary completion Jul 2027.",
+   "whyItMatters": "A shorter, injected psychedelic session would test whether DT120's 5 to 8 hour monitoring is a commercial weakness."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "Late 2027 / early 2028 (estimate)",
+   "company": "Johnson & Johnson (Intra-Cellular)",
+   "drug": "ITI-1284",
+   "event": "Phase 2 monotherapy trial (n=570) reaches primary completion 14 Oct 2027; topline expected around year-end.",
+   "whyItMatters": "A positive monotherapy result would put a daily pill with a new mechanism in direct competition with DT120 from about 2030."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Definium (DFTX) Panorama topline release, 14 Sep 2026",
+   "date": "2026.09.14",
+   "url": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-announces-positive-topline-results-from-phase-nj36j48dsdc3.html"
+  },
+  {
+   "name": "Definium NEI Fall Congress release, 4 Nov 2026 (trial designs)",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-presents-topline-phase-3-data-for-dt120-odt-in-3upf8ax817n8.html"
+  },
+  {
+   "name": "Definium Q3 2026 results, 9 Nov 2026",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/DFTX/definium-therapeutics-reports-third-quarter-2026-financial-results-pwtjq1u1upyw.html"
+  },
+  {
+   "name": "Psychiatric Times / HCPLive coverage of Voyage topline, 12 Aug 2026 (surfaced by search; page not opened)",
+   "date": "2026.08.12",
+   "url": "https://www.psychiatrictimes.com/view/dt120-lysergide-shows-rapid-lasting-relief-for-generalized-anxiety-in-phase-3-trial"
+  },
+  {
+   "name": "MM120 Phase 2b in GAD, JAMA 2025 (PubMed 40906494)",
+   "date": "2025.09.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40906494/"
+  },
+  {
+   "name": "Pharmacological treatments for GAD: systematic review and network meta-analysis, Lancet 2019 (PubMed 30712879)",
+   "date": "2019.04.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30712879/"
+  },
+  {
+   "name": "Lexapro label, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13bb8267-1cab-43e5-acae-55a4d957630a"
+  },
+  {
+   "name": "Cymbalta label, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=059d730b-4294-47e1-8399-4cb8c468cee8"
+  },
+  {
+   "name": "Effexor XR label, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
+  },
+  {
+   "name": "Xanax label, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=388e249d-b9b6-44c3-9f8f-880eced0239f"
+  },
+  {
+   "name": "Buspirone label (Accord), DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3da22999-f5fb-49fd-acde-c3006598e985"
+  },
+  {
+   "name": "EMA: Lyrica EPAR (GAD indication, dosing, adverse reactions)",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrica"
+  },
+  {
+   "name": "Viatris fourth-quarter and full-year 2025 results (Lyrica, Effexor, Zoloft, Xanax sales)",
+   "date": "2026.02.26",
+   "url": "https://www.biospace.com/press-releases/viatris-reports-fourth-quarter-and-full-year-2025-financial-results"
+  },
+  {
+   "name": "NIMH: Generalized anxiety disorder statistics",
+   "url": "https://www.nimh.nih.gov/health/statistics/generalized-anxiety-disorder"
+  },
+  {
+   "name": "ClinicalTrials.gov: ITI-1284 Phase 2 monotherapy NCT06701903",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06701903"
+  },
+  {
+   "name": "ClinicalTrials.gov: ITI-1284 Phase 2 add-on NCT06480383",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06480383"
+  },
+  {
+   "name": "ClinicalTrials.gov: JNJ-99245354 Phase 3 add-on NCT07856420",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07856420"
+  },
+  {
+   "name": "ClinicalTrials.gov: ITI-1284 Phase 3 long-term safety NCT07807865",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07807865"
+  },
+  {
+   "name": "ClinicalTrials.gov: ulotaront Phase 3 NCT07759128",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07759128"
+  },
+  {
+   "name": "ClinicalTrials.gov: ulotaront Phase 2/3 NCT05729373",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05729373"
+  },
+  {
+   "name": "ClinicalTrials.gov: ABBV-932 Phase 2 NCT06846320",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06846320"
+  },
+  {
+   "name": "ClinicalTrials.gov: RE104 Phase 2 NCT07489651",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07489651"
+  },
+  {
+   "name": "Helus Pharma (HELP) news, fiscal Q2 2027 release 16 Nov 2026",
+   "date": "2026.11.16",
+   "url": "https://www.stocktitan.net/news/HELP/"
+  },
+  {
+   "name": "Compass Pathways (CMPS) news: COMP360 NDA completed 9 Nov 2026",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/CMPS/"
+  },
+  {
+   "name": "Otsuka news releases (ulotaront rights, Mar 2024)",
+   "url": "https://www.otsuka.co.jp/en/company/newsreleases/"
+  },
+  {
+   "name": "Wikipedia: Generalized anxiety disorder",
+   "url": "https://en.wikipedia.org/wiki/Generalized_anxiety_disorder"
+  },
+  {
+   "name": "Wikipedia: Ulotaront",
+   "url": "https://en.wikipedia.org/wiki/Ulotaront"
+  },
+  {
+   "name": "Wikipedia: RE104",
+   "url": "https://en.wikipedia.org/wiki/RE104"
+  }
+ ],
+ "researchNotes": "Verified this session: DT120 Panorama figures against the company release; Voyage headline figures (-11.6 vs -6.2, response 43% vs 16%, remission 14% vs 4%) against a search summary of trade press, with the primary Voyage release not opened; label numbers for escitalopram, duloxetine (discontinuation), venlafaxine XR, alprazolam and buspirone; network meta-analysis HAM-A figures against the PubMed abstract; Viatris 2025 sales; ClinicalTrials.gov records for all pipeline drugs. Unverified: all FDA approval years (from memory), duloxetine trial sizes and pooled adverse-event rates, pregabalin GAD year and US history, HLP004 identity and route, ITI-1284 safety, and the extension retreatment share. The JAMA 2025 abstract reports only the week 4 effect (100 µg -5.0), so the draft's Phase 2b week 12 figure of 7.7 was dropped from the metric note as company-reported and not confirmed. Cross-trial caveats: approved-drug effects are network meta-analysis means over mostly 4 to 12 week trials, while DT120 numbers are single-dose 12-week trials with likely functional unblinding; the 10.4% DT120 discontinuation rate is not shown to be adverse-event driven. Brand sales for Lexapro and Cymbalta were not found, so annualSalesUSDm is 0 (not separately disclosed); Lyrica, Effexor and Xanax are all-indication Viatris sales and overstate GAD revenue. Pregabalin is labelled Discontinued only because it is not US-approved for GAD; it is approved for GAD in the EU. Left out: paroxetine (FDA-approved for GAD and named by the company, but same class as escitalopram and the table is kept to 12 drugs), sertraline (off-label), quetiapine (meta-analysis -3.60 points but poorly tolerated, off-label), crisugabalin (Anhui, Phase 2, China, primary completion Jan 2027), buagafuran (Beijing Union, two Phase 3 trials, China, primary completion Jun 2026), SYT-510 (Phase 2a, n=24), academic psilocybin and cannabidiol trials, and a Mexican digital therapeutic.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": false,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "ENX-102 (selective GABA-A alpha2,3,5 positive allosteric modulator)",
+    "company": "Engrail Therapeutics",
+    "stage": "Phase 2 completed (ENCALM NCT05749055, n=252, 2 mg vs placebo, primary HAM-A at week 4, primary completion 2025-09-18; plus dose-response safety study NCT06653296, n=38)",
+    "why": "No results posted on ClinicalTrials.gov and no topline found in the one web search; no HAM-A number to file."
+   },
+   {
+    "drug": "CYB004 (DMT analog; Helus/Cybin HLP004, already in class table)",
+    "company": "Cybin / Helus Pharma",
+    "stage": "Phase 2a completed (NCT06051721, n=36, full-dose vs low-dose, 2 sessions 3 weeks apart, primary HAM-A change through Day 364)",
+    "why": "No results posted; comparator is low-dose CYB004, not placebo, and company releases through 16 Nov 2026 give no efficacy numbers. Table entry already lists it as Phase 2 with a new placebo-controlled study planned for Q1 2027."
+   },
+   {
+    "drug": "Aviandr (CD-008-0045)",
+    "company": "ChemRar Research and Development Institute (Russia)",
+    "stage": "Phase 2 published (PMID 34656876, 2021, n=129, 40 mg or 60 mg vs placebo, 8 weeks); Phase 3 NCT04598867 (n=200) listed with unknown status",
+    "why": "Only reports percent of patients with HAM-A decrease (53.7%, 47.7% vs 16.3% placebo), not placebo-adjusted points or AE-discontinuation rates; the abstract gives no mean change in points."
+   },
+   {
+    "drug": "PF-06372865 (GABA-A modulator)",
+    "company": "Pfizer",
+    "stage": "Phase 2 adjunctive trial, terminated early (PMID 30531477, 2019, n=90 of 384 planned)",
+    "why": "Neither dose (2.5 mg or 7.5 mg twice daily) beat placebo at week 4; abstract gives no numeric HAM-A values and the program looks inactive."
+   }
+  ],
+  "dropped": [],
+  "notes": "I read the class and best-in-class records (drug to beat: escitalopram, benchmark 2.45 placebo-adjusted HAM-A points and 8% AE discontinuation, so no newMetric was needed), then searched ClinicalTrials.gov for GAD Phase 1 to 3 drug studies (2017 to 2026), used one web search for ENX-102 and several PubMed queries. No unapproved Phase 2 drug outside the table has reported a placebo-adjusted HAM-A difference in points or an AE-discontinuation rate in a source I could open, so additions is empty; none of the table's unapproved drugs (ITI-1284, ulotaront, RE104, ABBV-932, HLP004) has posted results either. Gaps: ENX-102 ENCALM (n=252) and ulotaront Phase 2/3 (n=434) have completed with no public numbers and could read out any time; the Engrail site returned 404 and the PubMed search was not exhaustive (a long result list was only partly read); Chinese and Russian programs (Aviandr, crisugabalin, buagafuran) were not checked for full-text point data. Troriluzole (Phase 3, results posted) and toludesvenlafaxine (Phase 3) were out of scope as Phase 3 programs."
+ }
+}

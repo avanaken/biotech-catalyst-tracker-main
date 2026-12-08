@@ -1,0 +1,624 @@
+{
+ "ticker": "LQDA",
+ "name": "Liquidia Corporation",
+ "exchange": "Nasdaq",
+ "hq": "Morrisville, North Carolina",
+ "website": "https://www.liquidia.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. Stocktitan's Liquidia press-release list ends 10 Nov 2026, the finviz headline list runs to 27 Nov 2026 with no deal, and the latest 8-K (18 Nov 2026) reports only a promotion of the General Counsel to Chief Strategy Officer. The Sanofi/Insmed deal of 24 Nov 2026 ($175 per share, about $41.0B) concerns a competitor.",
+ "profile": "commercial_stage",
+ "oneLiner": "Liquidia sells Yutrepia, an inhaled dry-powder form of treprostinil for pulmonary arterial hypertension, and is developing L606, a twice-daily liposomal treprostinil for nebulizers.",
+ "whyOnList": "The stock fell 57% on 30 Sep 2026 after a court upheld a United Therapeutics patent on PH-ILD, hit $22.31 on 1 Oct, then rebounded after the 13 Oct settlement; it now sits 40% below its $93.61 high and 15% below the $66.13 mean target. The next 18 months test whether Yutrepia keeps growing as a PAH-only drug: Q4 sales in early March 2027, 2027 guidance (expected in January, unverified) and the FDA label change. On our inputs the model value is below the price, so it does not screen cheap.",
+ "therapeuticAreas": [
+  "Pulmonary arterial hypertension",
+  "Pulmonary hypertension with ILD",
+  "Inhaled therapeutics"
+ ],
+ "market": {
+  "price": 56.28,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 5071.2,
+  "sharesBasicM": 90.106,
+  "sharesDilutedM": 100.2,
+  "sharesNote": "Basic: 90,106,442 shares on the 10-Q cover as of 28 Oct 2026 (single class; stockanalysis shows 89.73M from the 30 Sep balance sheet). Diluted adds about 5.8M net option shares (7.71M options were excluded from Q3 EPS as anti-dilutive; weighted-average strike not found, assumed about $14, unverified) plus 4.28M RSUs. No warrants, convertibles or pre-funded warrants found. Cash is the 30 Sep 2026 balance; no equity financing found since. The $380.7M net settlement outflow is carried in otherAssetsUSDm, not in cash.",
+  "cashUSDm": 396.1,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 192.9,
+  "debtNote": "HealthCare Royalty Partners IV revenue-interest financing: carrying value $162.1M and Level 3 fair value $192.9M at 30 Sep 2026 (10-Q Note 2, discount rate 7.1% to 7.5%); face value and total contractual payments are not disclosed. HCR has funded $175.0M in total, payments are fixed and quarterly through about 2033. Fair value used as the economic claim. Stockanalysis shows $168.8M total debt including leases. Minimum cash covenant rose from $15.0M to $45.0M on 13 Oct 2026; $105.4M of cash was restricted at 23 Oct 2026 as collateral for $145.4M of letters of credit backing the UTC installments.",
+  "quarterlyOpexUSDm": 99.1,
+  "runwayGuidance": "10-Q: \"We believe we will have sufficient unrestricted cash and cash equivalents to meet our financial obligations\" for at least 12 months, including settlement payments and covenants; no going-concern language. 13 Oct 2026 release: the company expects to fund the payments from Yutrepia sales and cash on hand and does not expect to need additional financing.",
+  "ltmRevenueUSDm": 621.9,
+  "consensusPriceTargetUSD": 66.13,
+  "analystRatingSummary": "5 Strong Buy, 1 Buy, 2 Hold, 0 Sell (8 analysts per S&P via stockanalysis.com); mean target $66.13, median $66.50, low $40, high $87, Nov 2026. Finviz shows 11 analysts and a $66.12 target."
+ },
+ "otherAssetsUSDm": -380.7,
+ "otherAssetsNote": "Net United Therapeutics settlement and related antitrust payments, unpaid at 30 Sep 2026: $185.0M paid to UTC on 19 Oct, $60.3M paid in October to Sandoz ($21.75M), Henderson ($19.05M) and PBM ($19.45M), less $10.0M received from UTC on 16 Oct, plus $145.4M due in two $72.7M installments on 31 Jan and 30 Apr 2027. Cash of $396.1M is before these payments. Cash generated since 30 Sep (Q3 adjusted EBITDA was $140.5M) and the tax shield on the $735.1M accumulated deficit are not valued.",
+ "thesis": {
+  "bull": [
+   "Yutrepia sales rose 31% sequentially to $222.7M in Q3 2026 with adjusted EBITDA of $140.5M (62% of revenue), and no royalty to United Therapeutics is disclosed in the settlement.",
+   "PAH was over 70% of September referrals, referral-to-start conversion stayed above 87% and prescribers reached about 1,300, so growth may not depend on PH-ILD.",
+   "The six UTC cases are to be dismissed with prejudice after the first payment, Liquidia will not appeal, and management says it can fund the $380.7M of payments from sales and cash without new equity.",
+   "2027 guidance and Q4 sales above the roughly $229M the Street implies could move the stock toward the $66 mean target."
+  ],
+  "bear": [
+   "The settlement removes PH-ILD from the label, October referrals ran only just above 75% of the Q3 daily pace, and consensus 2027 revenue of $954M implies roughly flat quarterly sales near $238M; a $1B 2027 target was reportedly retired (secondary source, unverified).",
+   "The settlement does not extend to non-PAH indications or new treprostinil products, so L606 in PH-ILD faces the '327 patent (adjusted expiry 3 Feb 2042) and UTC may assert patents against other programs.",
+   "After $380.7M of settlement payments little cash remains: $105.4M is restricted, the covenant minimum is $45M, and R&D is rising (Q3 $25.3M versus $9.3M a year earlier).",
+   "Competition is building: Tyvaso DPI grew 13% year on year, oral ralinepag has a 24 Jun 2027 FDA action date, Insmed's TPIP is in Phase 3 under a pending Sanofi takeover, and Gossamer submitted a seralutinib NDA in Sep 2026."
+  ],
+  "keyDebate": "Can Yutrepia keep growing past about $1B a year as a PAH-only drug, or does the loss of PH-ILD flatten sales near the current run-rate?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "SPRINT study (Yutrepia, pulmonary vascular resistance endpoint) initiation",
+   "assetId": "yutrepia-pah",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "First patient dosed in Q4 2026 as guided, starting a Phase 4 data package that supports PAH positioning.",
+   "sourceUrl": "https://www.stocktitan.net/news/LQDA/liquidia-corporation-reports-third-quarter-2026-financial-c00qvogsjufw.html"
+  },
+  {
+   "date": "2027-01-11",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Early Jan 2027",
+   "certainty": "estimated",
+   "event": "Formal 2027 financial guidance (deferred from the Q3 call per a secondary report; not in the Q3 press release; date unverified)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "2027 revenue guide at or above the roughly $954M consensus with operating margin above 50% and R&D spending contained.",
+   "sourceUrl": "https://finviz.com/news/420327/liquidias-record-yutrepia-quarter-is-overshadowed-by-a-settlement-that-narrows-the-label-to-pah-uses-most-of-its-cash-and-ends-the-1b-target"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "31 Jan 2027",
+   "certainty": "fixed",
+   "event": "First $72.7M settlement installment due to United Therapeutics",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 98,
+   "winLooksLike": "Paid on time with unrestricted cash staying well above the $45M covenant.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819576/000110465926115672/tm2627557d1_8k.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "1Q 2027",
+   "certainty": "guided",
+   "event": "RE-WARM Phase 2a (Yutrepia in Raynaud's with systemic sclerosis, n about 75, open-label) primary completion; data release timing not guided",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "At least 80% of patients complete the 21-day course at a dose they tolerate (the primary endpoint), with a trend toward fewer Raynaud's attacks supporting a Phase 3 plan.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07748000"
+  },
+  {
+   "date": "2027-03-04",
+   "windowEnd": "2027-03-11",
+   "dateLabel": "Early Mar 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results: first sales print after the PH-ILD label narrowing (Q4 2025 results came on 5 Mar 2026)",
+   "assetId": "yutrepia-pah",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Q4 Yutrepia sales above $240M (about 8% sequential growth or better, versus about $229M implied by consensus) with referrals recovered to the Q3 pace.",
+   "sourceUrl": "https://finviz.com/news/330451/liquidia-corporation-reports-fourth-quarter-and-full-year-2025-financial-results-and-provides-business-update"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "estimated",
+   "event": "FDA action on the Prior Approval Supplement removing PH-ILD from the Yutrepia label (a condition for the mutual releases with United Therapeutics to take effect); timing not guided",
+   "assetId": "yutrepia-pah",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Supplement approved with the PAH indication intact and no change to PAH dosing or access.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819576/000110465926115672/tm2627557d1_8k.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "30 Apr 2027",
+   "certainty": "fixed",
+   "event": "Second $72.7M settlement installment due to United Therapeutics",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 98,
+   "winLooksLike": "Paid from cash flow; all payment obligations then discharged.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819576/000110465926115672/tm2627557d1_8k.htm"
+  },
+  {
+   "date": "2027-05-11",
+   "windowEnd": "2027-05-14",
+   "dateLabel": "Mid May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results (Q1 2026 was reported 11 May 2026)",
+   "assetId": "yutrepia-pah",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Sequential sales growth continues (Q1 above Q4), the settlement is fully paid and cash is building again.",
+   "sourceUrl": "https://finviz.com/news/352759/liquidia-corporation-reports-first-quarter-2026-financial-results"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "2Q 2027",
+   "certainty": "guided",
+   "event": "LTI-403 Phase 4 study (n=20, switch from oral selexipag to Yutrepia, NCT07759804) primary completion",
+   "assetId": "yutrepia-pah",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Most switched patients tolerate and stay on Yutrepia, supporting use after oral therapy.",
+   "sourceUrl": "https://www.stocktitan.net/news/LQDA/liquidia-corporation-reports-third-quarter-2026-financial-c00qvogsjufw.html"
+  },
+  {
+   "date": "2027-06-24",
+   "windowEnd": "2027-06-24",
+   "dateLabel": "24 Jun 2027",
+   "certainty": "fixed",
+   "event": "FDA action date for oral ralinepag in PAH (United Therapeutics; competitor event)",
+   "assetId": "yutrepia-pah",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "A competitor approval is the base case; a good outcome for Liquidia is no visible slowdown in Yutrepia starts afterward.",
+   "sourceUrl": "https://www.stocktitan.net/news/UTHR/united-therapeutics-announces-buydown-of-ralinepag-ris0awui4jjy.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "AMPLIFY-PAH (L606 pivotal in PAH) enrollment starts",
+   "assetId": "l606-pah",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Protocol agreed with FDA and first patient dosed in 2027, keeping a 2029 primary completion.",
+   "sourceUrl": "https://www.stocktitan.net/news/LQDA/liquidia-corporation-reports-third-quarter-2026-financial-c00qvogsjufw.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "EASY-PAH (Yutrepia registry) initiation",
+   "assetId": "yutrepia-pah",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Registry starts as guided and begins collecting real-world PAH outcomes.",
+   "sourceUrl": "https://www.stocktitan.net/news/LQDA/liquidia-corporation-reports-third-quarter-2026-financial-c00qvogsjufw.html"
+  },
+  {
+   "date": "2027-08-11",
+   "windowEnd": "2027-08-14",
+   "dateLabel": "Mid Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results (Q2 2026 was reported 12 Aug 2026)",
+   "assetId": "yutrepia-pah",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Yutrepia sales above $270M a quarter with adjusted EBITDA margin near 60%.",
+   "sourceUrl": "https://www.stocktitan.net/news/LQDA/liquidia-corporation-reports-second-quarter-2026-financial-yx0qdiid8bq0.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "L606 pivotal study in pulmonary hypertension with COPD (PH-COPD) initiation",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Study starts on schedule without a United Therapeutics patent challenge.",
+   "sourceUrl": "https://www.stocktitan.net/news/LQDA/liquidia-corporation-reports-third-quarter-2026-financial-c00qvogsjufw.html"
+  },
+  {
+   "date": "2027-11-09",
+   "windowEnd": "2027-11-12",
+   "dateLabel": "Early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results (Q3 2026 was reported 10 Nov 2026)",
+   "assetId": "yutrepia-pah",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Run-rate sales near or above $1.1B with R&D spend in line with guidance.",
+   "sourceUrl": "https://www.stocktitan.net/news/LQDA/liquidia-corporation-reports-third-quarter-2026-financial-c00qvogsjufw.html"
+  },
+  {
+   "date": "2028-03-07",
+   "windowEnd": "2028-03-14",
+   "dateLabel": "Early Mar 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results",
+   "assetId": "yutrepia-pah",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Full-year 2027 revenue at or above guidance and a 2028 guide implying growth of at least 10%.",
+   "sourceUrl": "https://finviz.com/news/330451/liquidia-corporation-reports-fourth-quarter-and-full-year-2025-financial-results-and-provides-business-update"
+  },
+  {
+   "date": "2028-05-10",
+   "windowEnd": "2028-05-15",
+   "dateLabel": "Mid May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results",
+   "assetId": "yutrepia-pah",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Continued sequential growth against rising inhaled and oral competition.",
+   "sourceUrl": "https://finviz.com/news/352759/liquidia-corporation-reports-first-quarter-2026-financial-results"
+  }
+ ],
+ "assets": [
+  {
+   "id": "yutrepia-pah",
+   "drug": "treprostinil inhalation powder",
+   "brand": "Yutrepia",
+   "codes": "LIQ861",
+   "indication": "Pulmonary arterial hypertension (WHO Group 1)",
+   "modality": "small molecule",
+   "target": "Prostacyclin (IP) receptor",
+   "mechanism": "Dry-powder inhaled prostacyclin analogue that dilates pulmonary arteries and inhibits platelet aggregation, dosed 4 times daily by a capsule inhaler.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved in May 2025 and launched in June 2025 for PAH and PH-ILD (label revised 6/2025); under the 13 Oct 2026 settlement Liquidia filed a Prior Approval Supplement to remove PH-ILD and no longer promotes it. Q3 2026 net sales $222.7M.",
+   "designations": "Fast Track for Raynaud's phenomenon with systemic sclerosis (3 Sep 2026, separate indication); no PAH designation found",
+   "rights": "Wholly owned by Liquidia worldwide; sold in the US. Royalties are owed to the University of North Carolina (low single-digit percent of net sales) and Vectura (mid single-digit percent), per the FY2025 10-K. No license to United Therapeutics patents and no royalty to United Therapeutics is disclosed in the settlement.",
+   "econType": "owned",
+   "netMarginPct": 65,
+   "econNote": "Wholly owned specialty drug. Q3 2026: gross margin 94% (after the UNC and Vectura royalties, which sit in cost of sales), SG&A 26% of revenue, R&D 11%, GAAP operating margin before the litigation charge 56%, adjusted EBITDA margin 62%. At $1.3B of sales, SG&A near 23% and lifecycle R&D near 5% give about 66%; 65 used. HCR payments are treated as debt, not margin.",
+   "peakSalesUSDm": 1300,
+   "peakSalesBasis": "Q3 2026 run-rate is $891M. Stockanalysis consensus (Nov 2026) shows 2026 revenue $759.6M and 2027 $953.9M, which implies roughly flat quarterly sales near $238M after the PH-ILD removal. The seed's consensus of $1.04B in 2028 and $1.43B in 2032 is paywalled and unverified. My rough PAH-only base is about $0.6B annualised (PAH-diagnosis share of referrals, over 60% cumulative and over 70% in September, applied to $891M). Peak set at $1.3B, below the unverified $1.43B, reached about 2030.",
+   "currentAnnualSalesUSDm": 891,
+   "launchYear": 2025.45,
+   "yearsToPeak": 4.5,
+   "loeYear": 2037,
+   "loeBasis": "Longest-lived of 16 issued Yutrepia patents expires 2037 (FY2025 10-K); treprostinil is not a new chemical entity so no 5-year exclusivity. The seed's 2039 could not be verified. UTC's '327 PH-ILD method patent runs to about 2042 but concerns PH-ILD, not PAH.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved for PAH, so approval risk is nil. The next catalyst (Q4 2026 sales and 2027 guidance) is scored at 55% for meeting or beating consensus of about $229M, given record October shipments but a referral rate only just above 75% of the Q3 pace.",
+   "keyTrial": "INSPIRE, Phase 3, open-label, n=121 PAH (55 switching from Tyvaso, 66 add-on), up to 2 months follow-up, no comparator. Approval relied on the efficacy of nebulized treprostinil (TRIUMPH I, n=235, placebo-controlled).",
+   "efficacy": "INSPIRE was a tolerability and transition study, not a controlled efficacy trial. The label cites TRIUMPH I for treprostinil: placebo-corrected median peak 6-minute walk distance +20 m at week 12 (p<0.001). Company-reported net product sales: $90.1M Q4 2025, $129.9M Q1, $170.4M Q2, $222.7M Q3 2026; about 5,900 prescriptions and over 5,000 patients started by 31 Jul 2026.",
+   "safety": "INSPIRE adverse events (transition / add-on): cough 27% / 55%, headache 25% / 27%, throat irritation 9% / 21%, dizziness 11% / 11%. Warnings: symptomatic hypotension, bleeding risk, bronchospasm in patients with asthma or COPD, CYP2C8 interactions. A single-centre case series (n=22, Cureus, Aug 2026) reportedly found airway adverse events in 36%; I did not open it (unverified). Discontinuation rates not found.",
+   "evidenceGaps": "No controlled Yutrepia efficacy trial and no head-to-head trial against Tyvaso DPI. Real-world tolerability rests on small series. SPRINT, LTI-403 and EASY-PAH Phase 4 data are pending.",
+   "nextCatalyst": "2027 financial guidance, expected early January 2027 (secondary report, unverified); Q4 2026 results early March 2027.",
+   "competition": "Tyvaso and Tyvaso DPI (United Therapeutics) sold $503.8M in Q3 2026 (DPI +13% year on year, nebulized -12%); UTC says competing therapies hurt its sales. Yutrepia holds about 31% of combined Yutrepia and Tyvaso sales ($222.7M of $726.5M, my calculation). Oral ralinepag has a 24 Jun 2027 FDA action date, Insmed's TPIP (Sanofi to acquire) is in Phase 3, and Gossamer's seralutinib NDA was submitted in Sep 2026.",
+   "categoryName": "Pulmonary arterial hypertension: inhaled prostacyclins",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Tyvaso and Tyvaso DPI (United Therapeutics), Remodulin (United Therapeutics), Orenitram (United Therapeutics), Uptravi (Johnson & Johnson), Winrevair (Merck), ralinepag (United Therapeutics; FDA action 24 Jun 2027), TPIP (Insmed/Sanofi; Phase 3), seralutinib (Gossamer Bio; NDA submitted Sep 2026)",
+   "risks": [
+    "United Therapeutics could assert other patents against PAH use; the settlement covers only the listed cases and releases take effect only after payment, dismissals and FDA approval of the label change.",
+    "Growth stalls near $1B once the PH-ILD referral stream is gone.",
+    "Price or gross-to-net pressure from Tyvaso DPI, oral ralinepag and later TPIP."
+   ],
+   "sources": [
+    {
+     "name": "Liquidia 10-Q, quarter ended 30 Sep 2026",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819576/000110465926124752/lqda-20260930x10q.htm"
+    },
+    {
+     "name": "Liquidia Q3 2026 results press release",
+     "date": "2026.11.10",
+     "url": "https://www.stocktitan.net/news/LQDA/liquidia-corporation-reports-third-quarter-2026-financial-c00qvogsjufw.html"
+    },
+    {
+     "name": "Liquidia 8-K on UTC settlement",
+     "date": "2026.10.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819576/000110465926115672/tm2627557d1_8k.htm"
+    },
+    {
+     "name": "Liquidia FY2025 10-K (patents, royalties)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819576/000110465926023804/lqda-20251231x10k.htm"
+    },
+    {
+     "name": "Yutrepia prescribing information (DailyMed)",
+     "date": "2025.09.08",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e8f6d534-115c-440e-bdbb-b443a29bb468"
+    },
+    {
+     "name": "United Therapeutics Q3 2026 results",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/UTHR/united-therapeutics-corporation-reports-third-quarter-2026-financial-oxkl9k2xo0vu.html"
+    },
+    {
+     "name": "Earnings Whispers via Finviz: Q3 recap, $1B target retired (secondary)",
+     "date": "2026.11.10",
+     "url": "https://finviz.com/news/420327/liquidias-record-yutrepia-quarter-is-overshadowed-by-a-settlement-that-narrows-the-label-to-pah-uses-most-of-its-cash-and-ends-the-1b-target"
+    },
+    {
+     "name": "Stockanalysis.com LQDA forecast",
+     "date": "2026.11.28",
+     "url": "https://stockanalysis.com/stocks/lqda/forecast/"
+    },
+    {
+     "name": "Gossamer Bio headlines (seralutinib NDA)",
+     "date": "2026.11.28",
+     "url": "https://www.stocktitan.net/news/GOSS/"
+    }
+   ]
+  },
+  {
+   "id": "l606-pah",
+   "drug": "liposomal treprostinil inhalation suspension",
+   "brand": "",
+   "codes": "L606",
+   "indication": "Pulmonary arterial hypertension (nebulized, twice daily)",
+   "modality": "small molecule",
+   "target": "Prostacyclin (IP) receptor",
+   "mechanism": "Extended-release liposomal treprostinil given twice daily by a next-generation nebulizer, aiming to replace the four-times-daily nebulized Tyvaso regimen.",
+   "stage": "Phase 3",
+   "stageDetail": "Pivotal AMPLIFY-PAH is planned: enrollment start expected 2027, primary completion 2029 (Q3 2026 release); it is not on ClinicalTrials.gov. An open-label Phase 3 safety study (NCT04691154, n=28) finished primary completion on 20 Mar 2025.",
+   "designations": "None found",
+   "rights": "Licensed from Pharmosa Biopharm for the Liquidia territory; Liquidia develops and would sell it. Pharmosa terms (FY2025 10-K): two tiers of low double-digit royalties on net sales; development milestones up to $37.75M and sales milestones up to $185M (North America) and $150M (outside North America) payable by Liquidia.",
+   "econType": "owned",
+   "netMarginPct": 53,
+   "econNote": "Wholly owned specialty drug would earn about 65 (Yutrepia analog); minus about 12 points of Pharmosa royalty (low double-digit, tiers not disclosed, my estimate of the midpoint) gives 53. Sales partly cannibalise Yutrepia, so peak is set on incremental sales only.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "Nebulized Tyvaso sold $125.3M in Q3 2026 (about $500M annualised, falling 12% a year), which would be roughly $260M in total by 2031 if the decline continues. Assuming about half is PAH ($130M) and L606 also draws some new nebulizer-preferring patients, net of Yutrepia cannibalisation, peak is $150M (draft had $250M, more than the whole PAH nebulizer segment).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "L606 patent expiry not found; assumed about 11 years after launch for a new formulation. Unverified.",
+   "remainingDevCostUSDm": 105,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate is about 55%. The mechanism is validated by approved treprostinil, but the only L606 data are open-label safety (n=28), the pivotal trial has not started and its design is unpublished, which puts approval in the 35-50% range for a Phase 3 after weak or open-label earlier data. The readout is outside the 18-month window.",
+   "keyTrial": "AMPLIFY-PAH, planned pivotal Phase 3, design not published. Prior study: NCT04691154, Phase 3 open-label safety, n=28, switch from Tyvaso or prostacyclin-naive PAH, single arm.",
+   "efficacy": "No efficacy data for L606 in PAH. The only completed work is a Phase 1 single-ascending-dose study (NCT04041648, n=52) and the open-label safety study, which has posted no results.",
+   "safety": "No safety results posted. Class effects of inhaled treprostinil: cough, headache, throat irritation, hypotension, bleeding risk.",
+   "evidenceGaps": "No controlled efficacy data, no published pivotal design, FDA endpoint agreement not disclosed.",
+   "nextCatalyst": "AMPLIFY-PAH enrollment start, 2027; primary completion 2029 (outside the 18-month window).",
+   "competition": "Nebulized Tyvaso is shrinking as patients move to Tyvaso DPI and Yutrepia, so the nebulizer niche is small and declining. L606 competes with Liquidia's own Yutrepia, Tyvaso DPI and, later, once-daily TPIP.",
+   "categoryName": "Pulmonary arterial hypertension: inhaled prostacyclins",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Tyvaso and Tyvaso DPI (United Therapeutics), Yutrepia (Liquidia), TPIP (Insmed/Sanofi; Phase 3), inhaled ralinepag (United Therapeutics; planned), Orenitram (United Therapeutics), Uptravi (Johnson & Johnson), Winrevair (Merck)",
+   "risks": [
+    "Limited incremental market because Yutrepia already serves the same patients and nebulizer use is falling.",
+    "United Therapeutics may assert patents against new treprostinil products; the settlement does not cover them.",
+    "Pivotal trial not yet started; launch not before about 2031."
+   ],
+   "sources": [
+    {
+     "name": "Liquidia Q3 2026 results press release (pipeline timelines)",
+     "date": "2026.11.10",
+     "url": "https://www.stocktitan.net/news/LQDA/liquidia-corporation-reports-third-quarter-2026-financial-c00qvogsjufw.html"
+    },
+    {
+     "name": "ClinicalTrials.gov L606 studies",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=L606&pageSize=20&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,StartDate,Condition"
+    },
+    {
+     "name": "Liquidia FY2025 10-K (Pharmosa license terms)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819576/000110465926023804/lqda-20251231x10k.htm"
+    },
+    {
+     "name": "United Therapeutics Q3 2026 results (Tyvaso sales)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/UTHR/united-therapeutics-corporation-reports-third-quarter-2026-financial-oxkl9k2xo0vu.html"
+    }
+   ]
+  },
+  {
+   "id": "l606-ph-ild",
+   "drug": "liposomal treprostinil inhalation suspension",
+   "brand": "",
+   "codes": "L606",
+   "indication": "Pulmonary hypertension associated with interstitial lung disease (PH-ILD, WHO Group 3)",
+   "modality": "small molecule",
+   "target": "Prostacyclin (IP) receptor",
+   "mechanism": "Extended-release liposomal treprostinil given twice daily by a next-generation nebulizer.",
+   "stage": "Phase 3",
+   "stageDetail": "Re-Spire (NCT07285655) started 23 Apr 2026 and is recruiting; enrollment completion expected 2028, primary completion July 2029, study completion December 2031.",
+   "designations": "None found",
+   "rights": "Licensed from Pharmosa Biopharm for the Liquidia territory; Liquidia would sell it. United Therapeutics holds the '327 PH-ILD method patent, which a court held valid and infringed by Yutrepia (claims 1 and 14); Liquidia agreed not to appeal.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "Wholly owned margin would be about 53 (65 less about 12 points of Pharmosa royalty), cut to 30 because the '327 claims on inhaled treprostinil for PH-ILD (adjusted expiry 3 Feb 2042) likely require a licence or settlement payment to United Therapeutics. This haircut is my assumption, not a disclosed term.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "Tyvaso totals about $2.0B a year with the PH-ILD share undisclosed; assumes PH-ILD is roughly 40% (about $0.8B) and L606 takes about 30%, net of cannibalisation, with once-daily TPIP and inhaled ralinepag as later competitors (draft had $300M).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.2,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "L606 patent expiry not found; assumed about 11 years after launch. UTC '327 patent shows an adjusted expiry of 3 Feb 2042 on Google Patents (not a legal conclusion).",
+   "remainingDevCostUSDm": 160,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 58,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate about 55%. Re-Spire is placebo-controlled with the same 16-week 6MWD endpoint that Tyvaso met in INCREASE (+21 m, p=0.004), which supports 58% for the readout. Approval is set at 50% for the lack of controlled L606 data and the 30-month-stay and injunction risk from the '327 patent; the commercial patent haircut is in the margin.",
+   "keyTrial": "Re-Spire, Phase 3, randomized, quadruple-masked, placebo-controlled, n=344 (estimated), 43 sites in 12 countries; primary endpoint change in 6-minute walk distance at 16 weeks.",
+   "efficacy": "No L606 efficacy data yet. Benchmark: nebulized treprostinil in INCREASE (n=326) gave a placebo-corrected median 6MWD gain of +21 m at week 16 (p=0.004) and clinical worsening of 22.7% vs 33.1% (HR 0.61).",
+   "safety": "No L606 PH-ILD safety results posted. Class effects: cough, headache, throat irritation, hypotension, bleeding risk.",
+   "evidenceGaps": "No controlled L606 data; the 16-week design may not show the long-term benefit of an extended-release product; the patent position against the '327 claims is unresolved and the settlement does not cover new treprostinil products.",
+   "nextCatalyst": "Re-Spire enrollment completion in 2028 (guided, date not given); primary completion July 2029, outside the window.",
+   "competition": "Tyvaso and Tyvaso DPI are the approved PH-ILD treatments and United Therapeutics owns the patent that blocked Yutrepia in this indication. Insmed's TPIP (PALM-ILD, Phase 3 begun) and inhaled ralinepag are in development.",
+   "categoryName": "PH-ILD: inhaled prostacyclins",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Tyvaso and Tyvaso DPI (United Therapeutics), TPIP (Insmed/Sanofi; Phase 3), inhaled ralinepag (United Therapeutics; planned), Yutrepia (Liquidia; PH-ILD being removed from label)",
+   "risks": [
+    "United Therapeutics '327 patent claims (inhaled treprostinil for PH-ILD) to about 2042 may block or tax a launch.",
+    "Phase 3 may miss on 6MWD; data not until mid-2029.",
+    "Spend of about $160M with commercial launch not before 2031."
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07285655 (Re-Spire)",
+     "date": "2026.10.14",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07285655"
+    },
+    {
+     "name": "Liquidia press release on '327 ruling",
+     "date": "2026.09.30",
+     "url": "https://www.stocktitan.net/news/LQDA/liquidia-provides-update-on-hatch-waxman-litigation-tied-to-327-mwttw8wopacb.html"
+    },
+    {
+     "name": "Liquidia global settlement press release",
+     "date": "2026.10.13",
+     "url": "https://www.stocktitan.net/news/LQDA/liquidia-announces-global-settlement-resolving-all-4a7bxn3uqotv.html"
+    },
+    {
+     "name": "Google Patents US11826327B2",
+     "date": "2023.11.28",
+     "url": "https://patents.google.com/patent/US11826327B2/en"
+    },
+    {
+     "name": "Yutrepia prescribing information (INCREASE benchmark)",
+     "date": "2025.09.08",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e8f6d534-115c-440e-bdbb-b443a29bb468"
+    },
+    {
+     "name": "Insmed headlines (Sanofi deal, TPIP PALM program)",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/INSM/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Liquidia 10-Q for quarter ended 30 Sep 2026",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819576/000110465926124752/lqda-20260930x10q.htm"
+  },
+  {
+   "name": "Liquidia Q3 2026 financial results press release",
+   "date": "2026.11.10",
+   "url": "https://www.stocktitan.net/news/LQDA/liquidia-corporation-reports-third-quarter-2026-financial-c00qvogsjufw.html"
+  },
+  {
+   "name": "Liquidia global settlement press release",
+   "date": "2026.10.13",
+   "url": "https://www.stocktitan.net/news/LQDA/liquidia-announces-global-settlement-resolving-all-pending-4a7bxn3uqotv.html"
+  },
+  {
+   "name": "Liquidia 8-K on settlement (Items 1.01, 1.02)",
+   "date": "2026.10.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819576/000110465926115672/tm2627557d1_8k.htm"
+  },
+  {
+   "name": "Liquidia 8-K, officer appointment (Item 5.02)",
+   "date": "2026.11.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819576/000110465926129745/tm2630088d1_8k.htm"
+  },
+  {
+   "name": "Liquidia Q2 2026 results press release",
+   "date": "2026.08.12",
+   "url": "https://www.stocktitan.net/news/LQDA/liquidia-corporation-reports-second-quarter-2026-financial-yx0qdiid8bq0.html"
+  },
+  {
+   "name": "Liquidia FY2025 10-K",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819576/000110465926023804/lqda-20251231x10k.htm"
+  },
+  {
+   "name": "Stockanalysis.com LQDA statistics",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/lqda/statistics/"
+  },
+  {
+   "name": "Stockanalysis.com LQDA forecast",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/lqda/forecast/"
+  },
+  {
+   "name": "Finviz LQDA quote and headline list",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=LQDA"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07748000 (RE-WARM)",
+   "date": "2026.08.07",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07748000"
+  }
+ ],
+ "researchNotes": "Access: investors.liquidia.com and liquidia.com/investors returned 403, so no corporate deck was reviewed. The 10-Q was read in two truncated passes; the option table, ATM disclosure, Note 11 (HCR) and Note 13 (royalties) were not seen. EDGAR S-3 and 424B list pages returned errors, so the March 2026 shelf mentioned in the draft and any ATM use are unverified; no equity offering appeared in the finviz or stocktitan headline lists for 2026.\n\nVerified this session: Q3 figures (product sales $222.7M, adjusted EBITDA $140.5M, cash $396.1M), 10-Q cover share count (90,106,442 at 28 Oct 2026), HCR fair value $192.9M and carrying value $162.1M, settlement terms and payment schedule, Re-Spire and RE-WARM designs on ClinicalTrials.gov, UTC Q3 sales, ralinepag 24 Jun 2027 action date, Sanofi/Insmed deal (24 Nov 2026), 52-week range $22.31 to $93.61, 18.2% short interest. Corrected from the 10-K: Pharmosa royalties are low double-digit (two tiers), UNC low single-digit, Vectura mid single-digit.\n\nSource conflicts: UTC payment is $175.0M net in the 8-K and press release and $185.0M gross in the 10-Q (the $10.0M difference was paid back by UTC on 16 Oct); both reconcile to $380.7M total. Analyst count 8 (stockanalysis) versus 11 (finviz). Shares 90.11M (10-Q cover) versus 89.73M (30 Sep balance sheet); the cover figure is used. The Q3 press release says October referrals were above 75% of the Q3 daily average; the Earnings Whispers piece says about 75%.\n\nUnverified: the $1B 2027 revenue target and its retirement (appears only in the secondary Earnings Whispers piece and not in the Q2, Q3 or Q4 2025 releases), the January 2027 guidance date, option weighted-average strike (assumed $14), L606 patent expiry, Yutrepia single-centre case series, UNC, Vectura and Pharmosa exact royalty rates, the 2028 ($1.04B) and 2032 ($1.43B) consensus from the seed, and timing of FDA action on the PAS. The draft claims that PH-ILD was about half of new scripts, that R&D doubles in H2 2026, and that two customers account for 91% of gross sales could not be found in any page I opened and were removed or softened.\n\nPrograms left out: Yutrepia in Raynaud's with systemic sclerosis (Fast Track Sep 2026; RE-WARM Phase 2a, n=75, open-label, primary endpoint tolerability; ClinicalTrials.gov still shows not yet recruiting while the company says the first patient is enrolled) and L606 in PH-COPD (pivotal start H2 2027), both near-zero value. NCT06129240 (Yutrepia open-label PH-ILD, n=80, to Jul 2027) is moot after the label change. Competitor events not listed as catalysts: Sanofi/Insmed close (H1 2027) and Gossamer's seralutinib NDA filing decision (date not given). Re-Spire enrollment completion (2028, undated) is outside the window by best estimate.\n\nModel check. I changed peak sales for L606 PAH (250 to 150) and PH-ILD (300 to 250), the L606 PAH margin (55 to 53), probabilities and development costs. Scaling the draft read-out, Yutrepia is still about $4.0B, L606 PAH about $0.03B and L606 PH-ILD slightly negative, so equity value is about $3.8B, or about $38 per diluted share (100.2M): roughly 32% below the $56.28 price. I did not rerun the model, so treat this as an estimate. The gap sits inside the 50% threshold and is partly explained by items the model does not value: the $735M accumulated deficit (tax shield), cash generated since 30 Sep (about $2 to $3 per share combined), a Yutrepia ramp faster than the S-curve, and a Street peak above $1.4B at a margin near 70%. I kept the $1.3B peak rather than lift it: PAH-only sales are about $0.6B today by my rough estimate and consensus 2027 revenue implies a plateau near $238M a quarter.",
+ "valueCase": {
+  "whyCheap": "It does not screen cheap on our numbers. The stock fell 57% on 30 Sep 2026 when a Delaware court upheld United Therapeutics' PH-ILD patent and hit $22.31 on 1 Oct, then rose about 150% after the 13 Oct settlement kept Yutrepia on the market for PAH. Remaining drags are the narrower label, a reportedly retired $1B 2027 target, a settlement that uses most of the $396M cash, and short interest of 18% of shares (27% of float).",
+  "marketFears": [
+   "PH-ILD was a large part of the patient base (PAH was 60% to 70% of referrals), so losing it could flatten sales near the $891M run-rate; October referrals ran just above 75% of the Q3 daily pace.",
+   "No 2027 guidance until January, and the $1B revenue target was reportedly dropped.",
+   "United Therapeutics holds a '327 patent to about 2042 and the settlement does not extend to new treprostinil products, putting L606 in PH-ILD and non-PAH uses at risk.",
+   "Settlement payments of $380.7M run to April 2027 while R&D is rising and competition from Tyvaso DPI, ralinepag and TPIP builds."
+  ],
+  "closesGap": [
+   {
+    "event": "2027 financial guidance (expected early January per secondary report, unverified)",
+    "date": "2027-01-11"
+   },
+   {
+    "event": "Q4 2026 results: first Yutrepia sales print since the PH-ILD label narrowing",
+    "date": "2027-03-04"
+   },
+   {
+    "event": "FDA action on the PH-ILD label removal supplement (timing not guided)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Final $72.7M settlement installment; all UTC payments complete",
+    "date": "2027-04-30"
+   },
+   {
+    "event": "Q1 2027 results: confirms sequential growth and cash rebuild",
+    "date": "2027-05-11"
+   },
+   {
+    "event": "FDA action date for oral ralinepag in PAH (competitor)",
+    "date": "2027-06-24"
+   }
+  ],
+  "trapRisks": [
+   "United Therapeutics asserts other patents against PAH use of Yutrepia; the settlement covers only listed cases, and releases take effect only after payments, dismissals and FDA approval of the label change.",
+   "PAH-only sales plateau near $1B while SG&A and R&D keep rising, so margins fall short of 65%.",
+   "Competition from Tyvaso DPI, oral ralinepag, Insmed's TPIP (Phase 3, Sanofi to acquire) and seralutinib squeezes share and net price.",
+   "Cash is spent on L606 and new-indication trials rather than returned, and an equity raise becomes needed if sales disappoint."
+  ],
+  "financing": "Cash of $396.1M at 30 Sep less $380.7M of settlement payments leaves about $15M before operating cash flow, which was $279.9M over the nine months to 30 Sep 2026 (Q3 adjusted EBITDA $140.5M). Management says no new funding is needed; the only lender is HCR (fixed quarterly payments to about 2033, $45M minimum cash). Runway is not a constraint at the current burn and no dilutive financing is expected at $56.28 unless sales fall sharply; ATM and shelf status are unverified.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "Our model value is about $38 per diluted share, roughly 32% below the $56.28 price, after counting the $380.7M settlement and a $1.3B PAH-only peak. The price already reflects a successful PAH-only franchise and needs sales above our peak or a tax and cash-flow credit to be justified."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Yutrepia (treprostinil inhalation powder)",
+  "reason": "Yutrepia is approved for PAH, wholly owned with about 65% of sales kept as pre-tax profit, runs at about $891M of sales and has exclusivity to 2037, so it is a real long-lived asset, but it fails Franchise because it is a second-to-market inhaled treprostinil holding only about 31% of combined Yutrepia and Tyvaso sales ($222.7M of $726.5M) against United Therapeutics, and because no second leg exists yet. The settlement took PH-ILD off the label and leaves the '327 patent (adjusted expiry 3 Feb 2042) over L606 in PH-ILD, while L606 itself is only a Phase 3 candidate with open-label safety data (n=28) and 45-50% approval odds; it falls short of Short-lived because the drug is growing, exclusivity runs well past 2032 and the economics are not shared with a partner.",
+  "exclusivityThrough": "2037",
+  "threats": [
+   "Single-product dependence in a PAH-only label: with PH-ILD excluded, sales may flatten near the current run-rate (consensus 2027 revenue about $954M, roughly $238M a quarter) as referrals slow to just above 75% of the Q3 pace.",
+   "United Therapeutics' '327 patent (to 2042) and its Tyvaso DPI franchise (+13% year on year) block expansion into PH-ILD and non-PAH uses, and UTC may assert patents against L606 or other treprostinil programs, undermining the only second leg.",
+   "Later competition from once-daily TPIP (Insmed, PALM-ILD Phase 3 begun) and inhaled ralinepag, plus a thin cash cushion after $380.7M of settlement payments ($105.4M restricted, $45M covenant minimum) and rising R&D, could squeeze funding for the L606 pipeline."
+  ],
+  "checked": true
+ }
+}

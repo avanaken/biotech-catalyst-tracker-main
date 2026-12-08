@@ -1,0 +1,533 @@
+{
+ "ticker": "OMER",
+ "name": "Omeros Corporation",
+ "exchange": "Nasdaq",
+ "hq": "Seattle, Washington",
+ "website": "https://www.omeros.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The SEC submissions feed (data.sec.gov, fetched 2026-11-28) shows the latest filings as the Q3 10-Q and results 8-K on 2026-11-16, a Form 4 and the CEO option-grant 8-K (Item 5.02) on 2026-10-30, and Form 144 sale notices in Aug-Sep 2026. Stock Titan's press-release list through 2026-11-16 shows no deal news. The 2026-10-30 option grant (500,000 options, $17.88 strike, $25-$40 price hurdles) is compensation, not a deal.",
+ "profile": "commercial_stage",
+ "oneLiner": "Omeros is a Seattle biopharma company that sells YARTEMLEA, the first FDA-approved treatment for stem cell transplant-associated thrombotic microangiopathy (TA-TMA), and holds milestone and royalty rights on Novo Nordisk's zaltenibart plus OMIDRIA royalties from 2032.",
+ "whyOnList": "The stock fell about 17% at the 17 Nov 2026 close (21% intraday) after Q3 results and sits 47% below the $27.50 analyst mean target. The model puts YARTEMLEA plus Novo royalties and milestones at about $17 per diluted share, about 16% above the $14.66 price. Quarterly YARTEMLEA sales, first 2027 guidance and Novo's Phase 3 start (up to $100M of near-term milestones) could move the stock over the next 18 months.",
+ "therapeuticAreas": [
+  "Hematology",
+  "Transplant complications",
+  "Complement disease"
+ ],
+ "market": {
+  "price": 14.66,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1091.6,
+  "sharesBasicM": 74.46,
+  "sharesDilutedM": 88.77,
+  "sharesNote": "Basic: 74,463,571 common shares at 2026-11-11 per the Q3 2026 10-Q cover (74,225,198 at 2026-09-30 on the balance sheet). Diluted adds 6.53M shares from the 2029 convertible notes ($40.322M principal x 161.81 shares per $1,000; conversion price about $6.18, deep in the money) and 7.78M net option shares by the plain treasury method at $14.66 (16,846,215 options outstanding at 2026-09-30, weighted average strike $7.89, so 16.846M x (1 - 7.89/14.66)). The GAAP method that also counts $30.7M of unrecognized compensation as proceeds would give about 5.7M; the draft's 6.7M matched neither and was replaced. No pre-funded warrants appear in the 10-Q; RSU count not found (unverified). The 500,000 CEO performance options (strike $17.88, hurdles $25-$40) are out of the money and excluded. No financing since quarter end; the $150M at-the-market program is unused (zero shares issued in 2026).",
+  "cashUSDm": 95.25,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "The 2029 Notes ($40.322M principal, 9.5%, due 2029-06-15) are deep in the money and their 6.53M shares are in sharesDilutedM, so they are left out of debt. Also excluded: the $153.0M OMIDRIA royalty obligation to DRI Healthcare, which has no recourse to Omeros's other assets and is repaid only from U.S. OMIDRIA royalties through 2031-12-31 (offset by a $113.6M contract royalty asset on the same cash flows; the two net to no equity claim in this model). The 2026 Notes were repaid at maturity on 2026-02-15 and the term loan on 2025-11-25. Lease liabilities of $8.9M ignored. Contingent termination fees under service contracts total $45.7M (payable only if Omeros cancels work) and are not counted.",
+  "quarterlyOpexUSDm": 31.4,
+  "runwayGuidance": "No numeric runway or financial guidance. Q3 2026 operating cash flow was +$13.3M (second positive quarter); the CEO said guidance would likely start 'at some point in 2027'. The Q4 2025 release targeted positive cash flow in 2027, already reached on an operating basis. No going-concern note appears in the 10-Q's financial statement notes; the MD&A liquidity section was not read in full (unverified).",
+  "ltmRevenueUSDm": 74.4,
+  "consensusPriceTargetUSD": 27.5,
+  "analystRatingSummary": "Stockanalysis.com (2026-11-27): 3 analysts (2 Strong Buy, 1 Hold), mean target $27.50, range $22 to $33. Finviz (2026-11-27): 11 analysts (5 Buy, 3 Hold, 3 Sell), same $27.50 mean target. The sources conflict on analyst count; a $22 low target is hard to square with 3 Sell ratings, so the stockanalysis count looks more internally consistent."
+ },
+ "otherAssetsUSDm": 25,
+ "otherAssetsNote": "Estimate of OMIDRIA royalties after DRI is paid off. Omeros receives all global OMIDRIA royalties from 2032-01-01 (10-Q Note 8). Q4 2025 U.S. royalties were $9.2M on $30.7M of U.S. net sales (about 30% rate) and 2026 U.S. royalties run near $35M a year. I assume about 2 years of tail royalties after 2031, after tax and discounted at 9%, about $25M. OMIDRIA patent expiry and the tail length are unverified. The $8.0M to $27.5M DRI-related milestone (U.S. net sales of $181M or more over four consecutive quarters before 2028) is excluded because management does not expect it.",
+ "thesis": {
+  "bull": [
+   "YARTEMLEA net sales rose from $9.9M (Q1) to $28.5M (Q2) to $35.9M (Q3 2026), Q3 operating income was +$4.5M, and Medicare NTAP of up to $287,079 per eligible inpatient case started 2026-10-01 (many transplant centers were not yet aware of it, per the CEO).",
+   "AstraZeneca's ravulizumab failed its adult and adolescent TA-TMA Phase 3 (event-free survival at week 26 of 55.7% vs 47.5% on placebo, p=0.64; day-100 overall survival 58.9% vs 63.2%), so no C5 inhibitor adult label is likely and YARTEMLEA stays the only approved option.",
+   "Novo Nordisk owns zaltenibart development; Omeros can receive up to $100M of near-term milestones, up to $410M more in development and approval milestones, up to $1.3B of sales milestones and tiered royalties of high single digits to high teens.",
+   "Management repurchased $30.5M of 2029 Notes (convertible shares down from 11.4M to 6.5M) and about 843,000 shares, with $90.1M of the $100M buyback authorization left and no equity raise in 2026.",
+   "OMIDRIA royalties revert to Omeros from 2032, and ARDS and pediatric-prevention YARTEMLEA studies, OMS527 and OMS1029 add optionality."
+  ],
+  "bear": [
+   "Single-product concentration: all product revenue is one hospital-administered drug approved on single-arm data (n=28), with 7% fatal adverse reactions and 36% serious infections on the label.",
+   "Growth is slowing (Q3 +26% quarter on quarter versus +190% in Q2) and gross-to-net rose from about 11% to 14.0% on 340B purchases; management declined to guide Q4 or 2027.",
+   "The European Medicines Agency's committee (CHMP) rejected the EU application twice (June and 16 Oct 2026) and Omeros is ending EU compassionate use; AstraZeneca plans a pediatric TA-TMA filing for Ultomiris.",
+   "Dilution and overhang: about 14M net new shares exist from notes and options (6.5M from notes, 7.8M net options), short interest is about 20% of float, and Omeros still spends about $16M a quarter on R&D for early programs.",
+   "Reported positive operating cash flow is flattered by OMIDRIA royalty cash that passes through to DRI; after $14.5M of principal paid to DRI, nine-month cash flow was about -$12M."
+  ],
+  "keyDebate": "Can YARTEMLEA keep growing past about $200M a year in the U.S. against 340B discounting and a pediatric C5 competitor, or is the Q3 slowdown the start of a plateau near $150M to $250M?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-01-01",
+   "dateLabel": "1 Jan 2027",
+   "certainty": "fixed",
+   "event": "Medicare outpatient reimbursement for 340B-acquired YARTEMLEA takes effect",
+   "assetId": "yartemlea-ta-tma",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Gross-to-net stays near or below 14% in Q1 2027 as 340B hospitals reorder at the higher outpatient rate.",
+   "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
+  },
+  {
+   "date": "2027-01-30",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late 2026 or early 2027",
+   "certainty": "guided",
+   "event": "Start of YARTEMLEA studies in hyperinflammatory ARDS and pediatric TA-TMA prevention (open-label, single-arm, about 50-60 patients each, pending ethics approval)",
+   "assetId": "yartemlea-ta-tma",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Both studies open and enrolling by end of Q1 2027 (the Q2 release had guided enrollment by year-end 2026, so this is already a slip); no label expansion is modeled.",
+   "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "OMS527 (cocaine use disorder, NIDA-funded) enrollment begins after an FDA-requested nonclinical study; slipped from year-end 2026",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "First patient enrolled in Q1 2027 without another slip.",
+   "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
+  },
+  {
+   "date": "2027-03-16",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results: fourth quarter YARTEMLEA net sales and gross-to-net (FY2025 results came on 2026-03-31; filer status may bring the date forward)",
+   "assetId": "yartemlea-ta-tma",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Net sales of $42M or more (up 17%+ on Q3's $35.9M), gross-to-net at or below 15%, positive operating cash flow. The stockanalysis 2026 mean of $124.3M implies about $50M for Q4, a high bar.",
+   "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-fourth-quarter-and-year-end-2025-g36vleg49vms.html"
+  },
+  {
+   "date": "2027-05-14",
+   "windowEnd": "2027-05-14",
+   "dateLabel": "Mid May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results (date inferred from the 2026-05-13 pattern)",
+   "assetId": "yartemlea-ta-tma",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Net sales of $50M or more as NTAP and outpatient reimbursement start to flow.",
+   "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-first-quarter-2026-financial-cff1mh034o44.html"
+  },
+  {
+   "date": "2027-06-20",
+   "windowEnd": "2027-06-20",
+   "dateLabel": "20 Jun 2027",
+   "certainty": "fixed",
+   "event": "2029 Notes first become redeemable at par by Omeros if the stock closes above 130% of the $6.18 conversion price (about $8.03) on 20 of 30 trading days; holders would convert, removing the 9.5% interest cost",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Omeros calls the notes and holders convert into the 6.5M shares already counted in diluted shares.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/omer20260930_10q.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Novo Nordisk starts the zaltenibart Phase 3 in PNH (Novo says it is on track, no date given); Omeros may receive part of up to $100M near-term milestones (trigger not disclosed). No Novo trial is registered on ClinicalTrials.gov as of 2026-11-28",
+   "assetId": "zaltenibart-pnh",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Phase 3 registered and first patient dosed by mid-2027 and a milestone payment booked in the same or next quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/R7.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "First YARTEMLEA revenue guidance (CEO said guidance would likely come 'at some point in 2027')",
+   "assetId": "yartemlea-ta-tma",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Full-year 2027 net sales guidance at or above $200M, in line with the stockanalysis 2027 revenue mean of $206M.",
+   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/omer-stock-eyes-worst-day-171223749.html"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated)",
+   "certainty": "estimated",
+   "event": "AstraZeneca files Ultomiris for pediatric TA-TMA (AstraZeneca said it plans to file after a pediatric Phase 3; submission date not found)",
+   "assetId": "yartemlea-ta-tma",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Filing limited to children with no adult indication sought, so YARTEMLEA keeps adult use and part of pediatric use. The pediatric Phase 3 (NCT04557735) was single-arm, n=41, TMA response 7/41 by week 26.",
+   "sourceUrl": "https://finance.yahoo.com/m/ad531222-db1e-30a5-8abd-2d3a0da59e5f/astrazeneca%27s-rare-disease.html"
+  },
+  {
+   "date": "2027-08-12",
+   "windowEnd": "2027-08-12",
+   "dateLabel": "Mid Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results (date inferred from the 2026-08-12 pattern)",
+   "assetId": "yartemlea-ta-tma",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Net sales of $55M or more and positive operating cash flow.",
+   "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-second-quarter-2026-financial-234ooq94o9gq.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-11-15",
+   "dateLabel": "Mid Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results (date inferred from the 2026-11-16 pattern)",
+   "assetId": "yartemlea-ta-tma",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Net sales of $60M or more, showing growth continues past the first full year.",
+   "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Late 2027",
+   "certainty": "guided",
+   "event": "OncotoX-AML (OMS805) first-in-human Phase 1b targeted to start",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "First patient dosed by year-end 2027.",
+   "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
+  },
+  {
+   "date": "2028-03-16",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "March 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results: 2027 net sales versus the $206M stockanalysis revenue mean",
+   "assetId": "yartemlea-ta-tma",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "2027 net sales of $206M or more and 2028 guidance showing continued growth.",
+   "sourceUrl": "https://stockanalysis.com/stocks/omer/forecast/"
+  },
+  {
+   "date": "2028-05-15",
+   "windowEnd": "2028-05-15",
+   "dateLabel": "Mid May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results",
+   "assetId": "yartemlea-ta-tma",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Net sales above Q4 2027 with stable gross-to-net.",
+   "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-first-quarter-2026-financial-cff1mh034o44.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "yartemlea-ta-tma",
+   "drug": "narsoplimab-wuug",
+   "brand": "YARTEMLEA",
+   "codes": "OMS721; BLA 761152",
+   "indication": "Hematopoietic stem cell transplant-associated thrombotic microangiopathy (TA-TMA), U.S., adults and children aged 2+",
+   "modality": "antibody",
+   "target": "MASP-2 (lectin pathway)",
+   "mechanism": "Fully human monoclonal antibody that blocks MASP-2 and the lectin pathway of complement, leaving the classical pathway intact.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 2025-12-23; U.S. sales began January 2026; Q3 2026 net sales $35.9M (+26% on Q2). EU application received a negative CHMP opinion in June 2026, upheld on re-examination 2026-10-16; Omeros will end EU compassionate use and pursue named-patient access.",
+   "designations": "FDA Breakthrough Therapy and Orphan Drug designations; EMA Orphan Drug designation; no Boxed Warning or REMS; CMS permanent J-code from 2026-07-01; Medicare NTAP from 2026-10-01",
+   "rights": "Wholly owned by Omeros worldwide; sold by Omeros's own U.S. field force. Omeros owes very low single-digit royalties to licensors ($0.4M in Q3 2026). Omeros plans to license EU rights to a third party if EU approval is later granted.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned rare disease drug (guide 60-70, bottom of range). Q3 cost of product sales was $0.8M on $35.9M net (2.3%, includes licensor royalties of $0.4M). At $450M peak I assume about $95M SG&A (21%) and about 15% for medical affairs, post-marketing and lifecycle studies, leaving about 60% pre-tax. Unallocated early-pipeline R&D and corporate cost (about $50M a year) is not in this margin.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "My estimate, U.S. only (no EU value): about 1,200 treated U.S. patients a year (about 9,000 U.S. allogeneic transplants, around 13% treated; both unverified) x about $380K net per course. Cross-checks: Q3 annualized run-rate $144M; stockanalysis revenue means of $124.3M for 2026 and $206.4M for 2027 (company-wide, which is all YARTEMLEA); no verified consensus beyond 2027.",
+   "currentAnnualSalesUSDm": 143.7,
+   "launchYear": 2026.04,
+   "yearsToPeak": 5,
+   "loeYear": 2037.98,
+   "loeBasis": "12 years of biologic reference-product exclusivity from the 2025-12-23 approval. Patent expiry not verified.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved by the FDA for this indication. Commercial risk (growth, gross-to-net, competition) sits in the peak sales input, not in the approval probability.",
+   "keyTrial": "Pivotal TA-TMA study (HSCT-TMA cohort of ClinicalTrials.gov NCT02222545): Phase 2, single-arm, open-label, n=28 adults (24 at 4 mg/kg weekly, 4 at 370 mg weekly), plus an expanded access program (n=221; 19 evaluable for response); no randomized comparator",
+   "efficacy": "TMA response 17/28 (61%; 95% CI 40.6-78.5); 100-day survival 73.4% (95% CI 52.2-86.4). Expanded access: response 13/19 (68%), 100-day survival 74% (48-88). The registry shows median overall survival of 274 days and 16 of 28 deaths on follow-up. Versus a registry external control (Blood Advances 2026), mortality hazard ratio 0.25 (0.19-0.34; n=28 vs 111) in the trial and 0.38 (0.28-0.51) in the expanded access program.",
+   "safety": "Serious infections in 36% (10/28); serious adverse reactions 61%; fatal adverse reactions 7%. Most common reactions: hemorrhage 43%; diarrhea, viral infection, neutropenia and fever 36% each; vomiting 32%; sepsis 25%. No Boxed Warning, REMS or contraindications.",
+   "evidenceGaps": "No randomized trial; efficacy rests on a 28-patient single-arm study and registry external controls. The CHMP twice declined to approve and asked for external expert review of patient-level data. Real-world durability and repeat-dosing data are not published.",
+   "nextCatalyst": "Medicare outpatient reimbursement for 340B-acquired YARTEMLEA on 2027-01-01; Q4 and full-year 2026 results around March 2027",
+   "competition": "No other approved TA-TMA drug in the U.S. Eculizumab, ravulizumab and defibrotide are used off label. Ravulizumab failed its adult and adolescent Phase 3 (NCT04543591, n=148; event-free survival 55.7% vs 47.5%, p=0.64); its single-arm pediatric Phase 3 (NCT04557735, n=41) had TMA response 7/41 and 52-week survival 73.4%, and AstraZeneca says it showed a significant survival benefit and plans to file for children. Pegcetacoplan (12-patient pilot, completed Dec 2024) and iptacopan (investigator-run Phase 2, recruiting) are early; nomacopan's Phase 3 was terminated for business reasons.",
+   "categoryName": "Transplant-associated thrombotic microangiopathy (TA-TMA)",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Ultomiris/ravulizumab (AstraZeneca; adult Phase 3 failed, pediatric filing planned), Soliris/eculizumab (AstraZeneca, off label), Empaveli/pegcetacoplan (Sobi, Phase 2 pilot completed), Fabhalta/iptacopan (Novartis, investigator Phase 2), defibrotide (Jazz, off label), nomacopan (Akari, Phase 3 terminated)",
+   "risks": [
+    "Growth plateau: Q3 net sales growth slowed to +26% and gross-to-net rose to 14.0% on 340B purchases",
+    "AstraZeneca pediatric filing could take pediatric share",
+    "Single-arm label evidence invites payer pushback and EU-style scrutiny",
+    "Serious infection risk (36% serious infections, 7% fatal reactions) could prompt label changes"
+   ],
+   "sources": [
+    {
+     "name": "Omeros Q3 2026 results press release (Stock Titan copy)",
+     "date": "2026.11.16",
+     "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
+    },
+    {
+     "name": "FDA approval press release for YARTEMLEA",
+     "date": "2025.12.24",
+     "url": "https://www.stocktitan.net/news/OMER/fda-approves-omeros-yartemlea-first-and-only-therapy-indicated-for-j4utpkgq2hfw.html"
+    },
+    {
+     "name": "DailyMed YARTEMLEA label (BLA761152; accessed 2026-11-28)",
+     "date": "2026.11.28",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f8ff990a-0d2e-433f-9615-b9b097448991"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT02222545 (OMS721 TMA Phase 2, results posted)",
+     "date": "2024.08.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT02222545"
+    },
+    {
+     "name": "Matsui et al., Blood Advances: narsoplimab vs external control (PubMed 41071950)",
+     "date": "2026.01.13",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41071950"
+    },
+    {
+     "name": "CMS NTAP press release",
+     "date": "2026.08.03",
+     "url": "https://www.stocktitan.net/news/OMER/cms-grants-new-technology-add-on-payment-ntap-status-to-7zyitxkex4y0.html"
+    },
+    {
+     "name": "CHMP negative opinion after re-examination",
+     "date": "2026.10.16",
+     "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-receives-chmp-negative-opinion-following-re-8ibwm0mg961h.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04543591 ravulizumab TMA after HSCT, adults (results posted)",
+     "date": "2026.11.04",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT04543591"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04557735 ravulizumab pediatric HSCT-TMA (results posted)",
+     "date": "2026.01.12",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ravulizumab&query.cond=transplant+thrombotic+microangiopathy&pageSize=10"
+    },
+    {
+     "name": "Stocktwits via Yahoo: AstraZeneca rare disease setback and pediatric plans",
+     "date": "2026.07.27",
+     "url": "https://finance.yahoo.com/m/ad531222-db1e-30a5-8abd-2d3a0da59e5f/astrazeneca%27s-rare-disease.html"
+    }
+   ]
+  },
+  {
+   "id": "zaltenibart-pnh",
+   "drug": "zaltenibart",
+   "brand": "",
+   "codes": "OMS906",
+   "indication": "Paroxysmal nocturnal hemoglobinuria (PNH)",
+   "modality": "antibody",
+   "target": "MASP-3 (alternative complement pathway)",
+   "mechanism": "Antibody that blocks MASP-3 to prevent activation of the alternative complement pathway, aimed at both intravascular and extravascular hemolysis.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 switch-over study completed (NCT05972967, n=12) with a long-term extension (NCT06298955, active, 25 estimated). Novo Nordisk, which closed the purchase on 2025-11-25, says it is on track to start Phase 3; no Novo Phase 3 is registered on ClinicalTrials.gov as of 2026-11-28. The C3 glomerulopathy Phase 2 (NCT06209736) was terminated in April 2026 after 3 patients.",
+   "designations": "FDA Rare Pediatric Disease designation for C3 glomerulopathy (October 2024); PNH designations not verified",
+   "rights": "Novo Nordisk owns exclusive global rights in all indications. Omeros receives milestones and tiered royalties on net sales and keeps its unrelated MASP-3 small-molecule program; the Q4 2025 release also mentions milestones tied to certain related antibodies (terms unverified).",
+   "econType": "royalty",
+   "netMarginPct": 12,
+   "econNote": "Royalty only: tiered from high single digits to high teens on annual global net sales, subject to reductions. I use a 12% blend at about $1.0B of sales: $1,000M x 12% = $120M royalty. No licensor royalties owed by Omeros found. Milestones: up to $100M near-term plus $410M development and approval (both counted in milestonesUSDm); $1.3B of sales-based milestones are excluded because thresholds are undisclosed.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate, no consensus found: about 2,900 treated PNH patients worldwide (about 20% of roughly 14,000 treated; both unverified) x about $350K net a year. Novo sells; PNH only (the C3G option is not counted). The first-pass seed used $2,000M, which I judged too high for a late IV entrant against oral and subcutaneous competitors; $1.0B is still at the generous end.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.6,
+   "yearsToPeak": 6,
+   "loeYear": 2043.6,
+   "loeBasis": "12 years of biologic exclusivity from an assumed mid-2031 approval; compound patent expiry not verified.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 510,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 30,
+   "posRationale": "Base rate about 30% from Phase 2 (hematology likelihood of approval from Phase 1 is 24%). I cut it to 25% for a 12-patient uncontrolled Phase 2, an unproven MASP-3 target, a head-to-head superiority design versus C5 inhibitors and a Phase 3 that has not started. Up for a validated complement setting, a Novo-funded program and regulator-agreed design (per Omeros in March 2025). The next catalyst is Novo starting Phase 3 (80%).",
+   "keyTrial": "Phase 2 switch-over study NCT05972967: n=12 PNH patients with sub-optimal response to ravulizumab, adjunctive then monotherapy; Phase 1 NCT05889299 n=15; Phase 3 PNH program (two trials, zaltenibart 8 mg/kg IV every 8 weeks vs eculizumab or ravulizumab, designs agreed with FDA and EU regulators per Omeros in March 2025) not registered under Novo",
+   "efficacy": "Company reported 'sustained clinically meaningful improvements' in hemoglobin and absolute reticulocyte count in patients with extravascular hemolysis on ravulizumab, with more than 98% alternative pathway suppression at 8 mg/kg. The December 2024 press release gives no numeric hemoglobin, n or p-value data; the ASH abstracts were not opened.",
+   "safety": "Company says monotherapy was well tolerated with no safety signals of concern; no numeric adverse event data found.",
+   "evidenceGaps": "Twelve-patient uncontrolled Phase 2; no numeric efficacy in sources opened; superiority over C5 inhibitors unproven; Novo's Phase 3 design, size and timing not disclosed. Omeros's own pre-deal timeline (Phase 3 data for filing in Q4 2026) is superseded and has not been met.",
+   "nextCatalyst": "Novo Phase 3 start and possible milestone, estimated 2027 (window to 2027-12-31)",
+   "competition": "PNH is served by C5 inhibitors (eculizumab and biosimilars, ravulizumab, crovalimab) and proximal inhibitors (iptacopan, pegcetacoplan, danicopan). Zaltenibart's pitch is control of both intravascular and extravascular hemolysis with dosing every 8 weeks. The competitor list is from background knowledge, not fetched this session.",
+   "categoryName": "PNH: complement inhibitors",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Ultomiris/ravulizumab (AstraZeneca), Soliris/eculizumab (AstraZeneca), Piasky/crovalimab (Roche), Fabhalta/iptacopan (Novartis), Empaveli/pegcetacoplan (Sobi, Apellis), Voydeya/danicopan (AstraZeneca)",
+   "risks": [
+    "Phase 3 start slips or Novo deprioritizes the program",
+    "Phase 3 fails to show superiority over C5 inhibitors",
+    "Royalty tiers and milestone triggers are undisclosed, so value could be below the 12% blend",
+    "Late entry (launch about 2031) into a crowded, genericizing PNH market"
+   ],
+   "sources": [
+    {
+     "name": "Omeros 10-Q Q3 2026, Note 1 (Novo agreement terms)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/R7.htm"
+    },
+    {
+     "name": "Omeros Q4 2025 results (Novo milestone and royalty terms)",
+     "date": "2026.03.31",
+     "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-fourth-quarter-and-year-end-2025-g36vleg49vms.html"
+    },
+    {
+     "name": "Omeros closing of Novo asset purchase and license agreement",
+     "date": "2025.12.01",
+     "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-announces-closing-of-asset-purchase-and-license-ef7dj802m4js.html"
+    },
+    {
+     "name": "Omeros ASH 2024 zaltenibart Phase 2 press release",
+     "date": "2024.12.10",
+     "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-announces-presentation-of-positive-zaltenibart-g60zftv2yfby.html"
+    },
+    {
+     "name": "Omeros Phase 3 PNH program update (pre-Novo)",
+     "date": "2025.03.21",
+     "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-provides-update-of-ongoing-zaltenibart-phase-3-as5j9frcbru5.html"
+    },
+    {
+     "name": "ClinicalTrials.gov zaltenibart / OMS906 studies",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=OMS906&pageSize=20"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Omeros Form 10-Q for quarter ended 2026-09-30 (cover, balance sheet, notes)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/omer20260930_10q.htm"
+  },
+  {
+   "name": "Omeros 10-Q XBRL balance sheet (R2) and option activity (R64)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/R64.htm"
+  },
+  {
+   "name": "Omeros Q3 2026 financial results press release",
+   "date": "2026.11.16",
+   "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
+  },
+  {
+   "name": "Omeros Q2 2026 financial results press release",
+   "date": "2026.08.12",
+   "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-second-quarter-2026-financial-234ooq94o9gq.html"
+  },
+  {
+   "name": "Omeros Q1 2026 financial results press release",
+   "date": "2026.05.13",
+   "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-first-quarter-2026-financial-cff1mh034o44.html"
+  },
+  {
+   "name": "Omeros Form 8-K, CEO performance option grant",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1285819/000155278126000531/e26432_omer-8k.htm"
+  },
+  {
+   "name": "SEC submissions feed for Omeros (CIK 1285819)",
+   "date": "2026.11.28",
+   "url": "https://data.sec.gov/submissions/CIK0001285819.json"
+  },
+  {
+   "name": "Omeros investor relations site (no corporate presentation listed)",
+   "date": "2026.11.28",
+   "url": "https://investor.omeros.com/"
+  },
+  {
+   "name": "Stockanalysis.com statistics page",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/omer/statistics/"
+  },
+  {
+   "name": "Stockanalysis.com forecast page",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/omer/forecast/"
+  },
+  {
+   "name": "Finviz OMER quote page (short interest, analysts, news list)",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=OMER"
+  },
+  {
+   "name": "Stocktwits via Yahoo: OMER worst day in nearly 18 months (CEO guidance comments)",
+   "date": "2026.11.17",
+   "url": "https://finance.yahoo.com/healthcare/articles/omer-stock-eyes-worst-day-171223749.html"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION: basic shares (74,463,571 at 2026-11-11), cash and short-term investments $95.25M, 2029 Notes $40.322M principal (9.5%, redeemable from 2027-06-20 with a 130% price condition), OMIDRIA obligation $153.0M and asset $113.6M, option table (16,846,215 at $7.89; 10,509,597 exercisable at $8.57), Q1-Q3 2026 net sales ($9.9M, $28.5M, $35.9M), cash flow statement, Novo terms, label content and trial numbers, ravulizumab adult and pediatric results on ClinicalTrials.gov, SEC filing list (no deal). The pivotal TA-TMA NCT number is NCT02222545 (HSCT-TMA cohort n=28).\n\nCORRECTIONS TO THE DRAFT: (1) Net option dilution at $14.66 is 7.78M by the plain treasury method, not 6.7M, so diluted shares are 88.77M (was 87.7M). (2) The 21% fall on 2026-11-17 was intraday after the Q3 print (about 17% at the close per Finviz), not a reaction to the 16 Oct EU rejection, which cost 13.8%. (3) ARDS and pediatric-prevention study starts are guided late 2026 or early 2027 and the draft's window omitted December 2026; the Q2 release had guided year-end 2026, so this slipped. (4) Q4 results date widened to March 2027 because Omeros's filer status may bring it earlier than the 2026-03-31 precedent. (5) Zaltenibart probability cut from 30% to 25%. (6) Removed the unverified '1-year survival 50% vs under 20%' claim and the unverified 2028-2032 consensus figures ($295M, $499M, $403M); the stockanalysis 2027 and 2028 detail is paywalled, and only $124.3M (2026) and $206.4M (2027 'next year') are visible. (7) 'Grandfathered MASP-3 antibodies' was not supported; the closing release says Omeros keeps small-molecule MASP-3 rights and the Q4 release mentions milestones on certain related antibodies. (8) Pegcetacoplan, iptacopan and nomacopan competitor status now sourced to ClinicalTrials.gov. (9) Interest on the notes and the 4% dilution figure: a $50M raise at $14.66 is 3.4M shares, 4.6% of basic shares.\n\nMODEL CHECK: the draft's note estimated YARTEMLEA at $0.95B to $1.05B and $14.3 to $15.4 per share from a rule of thumb, but the tracker's model gave YARTEMLEA $1,264M and $17.49 per share, so the note did not match the model. With 88.77M diluted shares and the zaltenibart cut to 25% (rNPV scaled from $150M to about $125M; I did not rerun the model), equity value is about $1,509M, or about $17.0 per share, 16% above $14.66 and well inside the 0.5x-2x band. The model deducts no unallocated early-pipeline R&D (about $16M a quarter) or corporate cost; the draft's estimate of $100M to $200M of present value ($1.1 to $2.3 per share) would bring value to about $15 to $16, near the price. Analyst mean target of $27.50 is above my value because analysts likely assume faster growth and higher peak sales; I did not move inputs toward it.\n\nCASH FLOW QUALITY: positive operating cash flow (+$13.3M in Q3, +$2.9M over nine months) includes $26.0M of OMIDRIA royalty cash that is passed to DRI (principal payments to DRI of $14.5M sit in financing; $11.7M of interest was also remitted). Cash fell from $171.8M at 2025-12-31 to $95.3M mainly from $77.2M of note repayments and $9.9M of buybacks, partly offset by $26.8M of option proceeds. Receivables rose $12.2M in nine months.\n\nCONFLICTS: analyst count (stockanalysis 3 vs Finviz 11; stockanalysis is more consistent with its $22-$33 target range); stockanalysis total debt $193.8M is a balance-sheet figure (note carrying value, embedded derivative and royalty items), not face debt; the Q3 release gives the Q2 non-cash gain as $11.5M in highlights and $11.4M in the table (immaterial); Finviz shares outstanding 74.23M is the 2026-09-30 count, the 10-Q cover (74.46M) is later and used. Q3 GAAP net loss of $57.4M was a $62.0M non-cash derivative loss on the 2029 Notes embedded derivative; nine-month GAAP net income of $11.9M is not operating profit (operating loss $12.8M).\n\nUNVERIFIED: peak-sales patient inputs (9,000 U.S. allogeneic transplants, 13% treated, 14,000 PNH patients, 20% share); narsoplimab and OMIDRIA patent expiry and the OMIDRIA tail length; the near-term $100M milestone trigger and royalty tier thresholds; zaltenibart Phase 2 numbers; PNH competitor list (background knowledge); timing of AstraZeneca's pediatric TA-TMA filing (and whether AstraZeneca's 'significant survival benefit' in the single-arm pediatric trial rests on an external control); RSU count; the 10-Q MD&A liquidity and going-concern text (the main document read was truncated, but no going-concern note appears in the filing's note list); insider sale details (Form 144 filers not identified); Q4 2026 results date; no corporate presentation found on the IR site. No catalysts are guided for December 2026.\n\nLEFT OUT: OMS1029 (long-acting MASP-2 antibody, Phase 2 indication not yet chosen), oral MASP-2 and MASP-3 small molecules, OMS527 (cocaine use disorder, NIDA-funded), OncotoX-AML/OMS805 (Phase 1b late 2027), T-CAT (IND-enabling), narsoplimab in ARDS and pediatric prevention (about 50-60 patients each), pediatric high-risk HSCT-TMA Phase 2 (NCT05855083, 18 estimated) and C3 glomerulopathy for zaltenibart (Phase 2 terminated). None has a credible near-term value path in the model. Contingent service-contract termination fees of $45.7M (10-Q Note 10) are not in debt. The tracker's EDGAR company-search URL returned HTTP 400; filings were read through data.sec.gov and the Archives folder.",
+ "valueCase": {
+  "whyCheap": "The stock is not clearly cheap: model value is about 16% above the price before unmodeled early-pipeline costs, within estimation error. It fell about 17% at the 17 Nov close (21% intraday) after Q3 results, when sequential net sales growth slowed to 26% from 190%, gross-to-net rose to 14.0% from about 11% on 340B purchases, and management declined to guide Q4 or 2027. The 16 Oct EU re-examination rejection (-13.8%), 20% short interest and officer share sales in Aug-Sep at about $18-21 add pressure.",
+  "marketFears": [
+   "Single-product launch plateauing near $150M-$250M a year as 340B discounting rises",
+   "AstraZeneca's pediatric TA-TMA filing taking pediatric share",
+   "Single-arm evidence (n=28) rejected twice in the EU spreading to payers",
+   "Cash going to early-stage pipeline (OMS527, OncotoX, T-CAT) instead of buybacks"
+  ],
+  "closesGap": [
+   {
+    "event": "Medicare outpatient reimbursement for 340B-acquired YARTEMLEA starts",
+    "date": "2027-01-01"
+   },
+   {
+    "event": "Q4 and FY2026 results: fourth quarter YARTEMLEA net sales and gross-to-net",
+    "date": "2027-03-16"
+   },
+   {
+    "event": "Q1 2027 results",
+    "date": "2027-05-14"
+   },
+   {
+    "event": "Novo starts zaltenibart Phase 3 and pays part of up to $100M milestones",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "First 2027 revenue guidance",
+    "date": "2027-07-01"
+   },
+   {
+    "event": "Q2 2027 results",
+    "date": "2027-08-12"
+   }
+  ],
+  "trapRisks": [
+   "Net sales stall near $150M, putting YARTEMLEA value near $500M and the stock below $10",
+   "Zaltenibart Phase 3 delayed or dropped by Novo, removing the near-term $100M and most of the milestone value",
+   "Cash used on new programs (ARDS, OMS1029, OncotoX) instead of returns; the $90.1M buyback authorization is not used",
+   "Dilution from about 14M net new shares (6.5M notes, 7.8M options) and a possible equity raise through the $150M at-the-market program if sales stall"
+  ],
+  "financing": "Cash of $95.3M against about $31M of quarterly costs; operating cash flow was +$13.3M in Q3 and +$2.9M over nine months (about -$12M after $14.5M of principal passed to DRI), so runway is not a binding constraint at current sales. Interest on the remaining $40.3M of 2029 Notes is about $3.8M a year. The $150M ATM went unused in 2026; a $50M raise at $14.66 would add about 3.4M shares (about 4.6% of basic shares). Notes redeemable from 2027-06-20 would convert 6.5M shares already counted in the diluted total.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "On 88.77M diluted shares my inputs give about $17 per share, 16% above the price, but that premium disappears after about $1 to $2 per share of early-pipeline and corporate costs the model does not deduct. The stock is a fair-value launch story that moves with quarterly YARTEMLEA sales, not a clear mispricing."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "narsoplimab-wuug (YARTEMLEA)",
+  "reason": "YARTEMLEA is the first FDA-approved TA-TMA drug with no approved U.S. competitor, exclusivity to about 2037, and economics Omeros mostly keeps (about 60%), but it was approved on single-arm data (n=28) with 7% fatal adverse reactions on the label, and Q3 growth slowed to +26% from +190% as gross-to-net rose to 14%. The second leg, zaltenibart, is a 12-patient uncontrolled Phase 2 asset on an unproven MASP-3 target that Novo Nordisk owns, leaving Omeros only a roughly 12% royalty at 25% approval odds.",
+  "exclusivityThrough": "2037",
+  "threats": [
+   "Growth plateau near $150M to $250M a year as 340B discounting lifts gross-to-net above 14%, with management declining to guide Q4 or 2027",
+   "AstraZeneca's Ultomiris pediatric TA-TMA filing, plus off-label eculizumab and ravulizumab use, eroding the first-mover position",
+   "Safety and evidence risk from single-arm approval data (n=28, 7% fatal adverse reactions), two EU CHMP rejections, and zaltenibart failing to beat C5 inhibitors in PNH"
+  ],
+  "checked": true
+ }
+}

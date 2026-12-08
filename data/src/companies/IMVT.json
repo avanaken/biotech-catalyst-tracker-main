@@ -1,0 +1,558 @@
+{
+ "ticker": "IMVT",
+ "name": "Immunovant, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Durham, North Carolina",
+ "website": "https://www.immunovant.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer appears in SEC filings through 25 Nov 2026 (latest 8-K, 10-Q and automatic shelf all filed 9 Nov 2026). Roivant Sciences owns 54.9% of the common stock (113,327,007 shares, July 2026 proxy), holds all 10,000 Series A preferred shares and is named the controlling stockholder in the 10-Q.",
+ "profile": "clinical_stage",
+ "oneLiner": "Immunovant is a Roivant-controlled, clinical-stage company developing one drug, the weekly subcutaneous antibody IMVT-1402 (imeroprubart) against the neonatal Fc receptor (FcRn), for IgG autoantibody-driven diseases led by Graves' disease.",
+ "whyOnList": "Two potentially registrational Graves' disease trials and the Phase 3 myasthenia gravis trial of IMVT-1402 are all guided to report topline data in calendar 2027, and no FcRn drug is approved for Graves' disease. Before that, an End-of-Phase 2 meeting with the Food and Drug Administration (FDA), guided by end of 2026, decides whether the positive 600 mg result in difficult-to-treat rheumatoid arthritis supports a registrational path. With one molecule, a $7.4B market cap and short interest at 20% of the float (9% of shares outstanding), each readout can move the stock 20% or more.",
+ "therapeuticAreas": [
+  "Autoimmune (FcRn)",
+  "Endocrinology",
+  "Neurology"
+ ],
+ "market": {
+  "price": 35.81,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 7410.8,
+  "sharesBasicM": 206.948,
+  "sharesDilutedM": 215.8,
+  "sharesNote": "Basic: 206,947,758 common shares outstanding on 3 Nov 2026 (10-Q cover); 35.81 x 206.948M = $7,410.8M. Diluted 215.8M adds 4.30M shares from 7.94M options at a $16.41 weighted-average exercise price (treasury method at $35.81), 4.61M restricted stock units (3.71M unvested plus 0.90M vested but not settled at 30 Sep 2026, per the 10-Q reserve table) and 10,000 shares from Roivant's Series A preferred. Up to 0.16M shares issued between 30 Sep and 3 Nov may overlap with those awards, so the sum of 215.86M is rounded down. Excluded: 0.23M performance stock units (vesting not deemed probable) and 0.07M capped value appreciation rights. No financing since 30 Sep 2026: the $150M at-the-market program with Leerink is unused and EDGAR shows no prospectus supplement after the automatic shelf filed 9 Nov 2026.",
+  "cashUSDm": 722.3,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No debt, convertible notes or royalty financing on the 30 Sep 2026 balance sheet (total liabilities $104.0M, all payables and accruals). Not counted as debt: $42.5M of accrued non-cancelable costs from discontinuing batoclimab and up to $420.0M of remaining contingent regulatory and sales milestones payable to HanAll ($32.5M paid to date).",
+  "quarterlyOpexUSDm": 104.2,
+  "runwayGuidance": "Cash of $722.3M at 30 Sep 2026 provides runway to the potential commercial launch of IMVT-1402 in Graves' disease, based on the current operating plan (9 Nov 2026 release and 10-Q). The 10-Q adds that expanded development plans under evaluation are outside that plan and that runway guidance will be updated if they are finalized.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 48.63,
+  "analystRatingSummary": "17 analysts: 11 Strong Buy, 2 Buy, 4 Hold, 0 Sell; mean target $48.63 (median $48, range $33 to $62) per stockanalysis.com, updated 13 Nov 2026. Finviz shows $47.80."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. Batoclimab was discontinued in all indications after two Phase 3 thyroid eye disease trials failed in April 2026, and Immunovant is discussing a return of rights with HanAll. The Sjogren's disease and cutaneous lupus programs carry no value in this record.",
+ "thesis": {
+  "bull": [
+   "Both Graves' disease trials show a large gap to placebo at Week 26 (normal thyroid hormones and TSH, off antithyroid drugs), confirming in controlled trials the 80% hormone response (20 of 25) and off-drug durability (17 of 21) seen with batoclimab in an open-label study.",
+   "IMVT-1402 reaches a Graves' disease filing 6 to 12 months ahead of argenx's efgartigimod and Biohaven's BHV-1300, whose Phase 3 trials started in June 2026 and list primary completion in June and January 2028.",
+   "The myasthenia gravis Phase 3 shows 600 mg beating 300 mg and matching batoclimab's 5.6-point MG-ADL improvement, supporting the claim that deeper IgG reduction gives better outcomes.",
+   "The FDA accepts the randomized-withdrawal rheumatoid arthritis trial as one of two adequate studies, opening a US population the company sizes at about 85,000.",
+   "Roivant, with $4.2B of cash and a 54.9% stake, offers to buy the minority at a premium after positive Graves' data (speculative; no proposal has been disclosed)."
+  ],
+  "bear": [
+   "The Graves' evidence is a 25-patient open-label study of a different antibody; the pivotal endpoint also requires normal TSH and no antithyroid drug at Week 26 against placebo, and the FDA has not publicly agreed that the two Phase 2b trials are registrational.",
+   "FcRn blockade failed three times in 2026 (batoclimab in thyroid eye disease, IMVT-1402 in cutaneous lupus, efgartigimod in Sjogren's disease), and in rheumatoid arthritis only 600 mg beat placebo while 300 mg did not and both secondary endpoints missed.",
+   "Myasthenia gravis and chronic inflammatory demyelinating polyneuropathy (CIDP) are crowded: Vyvgart, Rystiggo, Imaavy and complement inhibitors will be entrenched before a 2029 to 2030 launch.",
+   "Cash of $722M against operating cash burn of $208M in the last six months lasts to about mid-2028, before a Graves' approval, so an equity raise is likely; an automatic shelf was filed on 9 Nov 2026.",
+   "Roivant control limits minority influence, HanAll takes a tiered mid-single-digit to mid-teens royalty plus up to $420M of milestones, and the 10-Q flags a possible dispute with HanAll over batoclimab."
+  ],
+  "keyDebate": "Does deep IgG lowering with 600 mg weekly IMVT-1402 make enough hard-to-control Graves' patients euthyroid and off antithyroid drugs at Week 26 in placebo-controlled trials to support a first-in-class approval and a multi-billion-dollar market?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-09",
+   "windowEnd": "2026-12-09",
+   "dateLabel": "9 Dec 2026",
+   "certainty": "fixed",
+   "event": "Roivant Investor Day (New York City and virtual); possible detail on IMVT-1402 enrollment, readout timing within 2027 and the rheumatoid arthritis plan",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Quarter-level timing for the Graves' and myasthenia gravis readouts, confirmation that Graves' enrollment is complete or close, and no slip in 2027 guidance.",
+   "sourceUrl": "https://www.stocktitan.net/news/ROIV/roivant-reports-financial-results-for-the-second-quarter-ended-txpdjarnffdg.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "End-of-Phase 2 meeting with the FDA on the registrational path for IMVT-1402 in difficult-to-treat rheumatoid arthritis, including a second potentially registrational trial (the meeting is not public; see the February 2027 results entry for disclosure)",
+   "assetId": "imvt-1402-d2t-ra",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "FDA accepts the completed randomized-withdrawal trial as one of two adequate studies and agrees to a single additional trial at 600 mg with an ACR-based primary endpoint.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000122/imvt-20260930.htm"
+  },
+  {
+   "date": "2027-02-08",
+   "windowEnd": "2027-02-15",
+   "dateLabel": "Feb 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Fiscal Q3 results (prior year: 6 Feb 2026): likely first disclosure of FDA feedback, the go-forward plan and funding for difficult-to-treat rheumatoid arthritis",
+   "assetId": "imvt-1402-d2t-ra",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A defined second registrational trial with a start date, no requirement to repeat the first study, and runway guidance that still reaches the Graves' launch.",
+   "sourceUrl": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-kmh12vpb7km1.html"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Topline from the 26-week Graves' disease trial of IMVT-1402 (NCT07018323, n=210; 600 mg, 300 mg, placebo); ClinicalTrials.gov lists primary completion in May 2027",
+   "assetId": "imvt-1402-graves-disease",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 68,
+   "winLooksLike": "600 mg beats placebo on the share of patients euthyroid and off antithyroid drugs at Week 26 by 30 points or more, with a dose response over 300 mg and no albumin, lipid or infection signal.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07018323"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Topline from the 52-week Graves' disease trial of IMVT-1402 (NCT06727604, n=240; Week 26 primary endpoint, Week 52 key secondary, remission follow-up)",
+   "assetId": "imvt-1402-graves-disease",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 68,
+   "winLooksLike": "A statistically significant Week 26 result that matches the first trial, giving two positive controlled studies for a biologics license application, with early evidence of off-treatment remission.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06727604"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Topline from the Phase 3 trial of IMVT-1402 in generalized myasthenia gravis (NCT07039916, n=231; 600 mg, 300 mg, placebo); ClinicalTrials.gov lists primary completion in December 2027, so a slip into Q1 2028 is possible",
+   "assetId": "imvt-1402-myasthenia-gravis",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "MG-ADL improvement at Week 12 at least 2 points better than placebo on 600 mg, minimal symptom expression in 40% or more of patients, and a visible advantage of 600 mg over 300 mg.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07039916"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (est.)",
+   "certainty": "estimated",
+   "event": "Biologics license application submission for IMVT-1402 in Graves' disease, if both trials are positive (the company has not guided a filing date)",
+   "assetId": "imvt-1402-graves-disease",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Submission in H1 2028 on the two trials without an FDA request for a further study, setting up a 2029 approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000122/imvt-20260930.htm"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (Aug 2026 guidance; not repeated in Nov 2026)",
+   "certainty": "estimated",
+   "event": "Topline from the fully enrolled Phase 2b trial of IMVT-1402 in Sjogren's disease (NCT06979531, n=180); the company says further development is unlikely",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 30,
+   "winLooksLike": "A statistically significant improvement in clinESSDAI at Week 24 on 600 mg, which would reopen an indication the company has set aside.",
+   "sourceUrl": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-ct7bev0riqb8.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "imvt-1402-graves-disease",
+   "drug": "imeroprubart",
+   "brand": "",
+   "codes": "IMVT-1402",
+   "indication": "Graves' disease in adults who remain hyperthyroid despite antithyroid drugs",
+   "modality": "antibody",
+   "target": "Neonatal Fc receptor (FcRn)",
+   "mechanism": "Blocks FcRn so that IgG, including the TSH-receptor autoantibodies that drive Graves' disease, is degraded instead of recycled.",
+   "stage": "Phase 3",
+   "stageDetail": "Two potentially registrational trials (registered as Phase 2b; started Dec 2024 and Jun 2025) were both recruiting per ClinicalTrials.gov records updated 25 Aug and 30 Oct 2026; the company guides topline from both in calendar 2027 and says registrational status depends on future FDA alignment.",
+   "designations": "None disclosed in the 10-K and 10-Q sections reviewed",
+   "rights": "Immunovant holds exclusive rights from HanAll Biopharma in the US, Canada, Mexico, EU, UK, Switzerland, Middle East, North Africa and Latin America; HanAll keeps the rest of the world.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "63% steady-state margin for a wholly owned specialty biologic sold to endocrinologists, less about 11% average HanAll royalty (tiered mid-single digits to mid-teens) = 52%. Up to $420M of HanAll regulatory and sales milestones across all indications are not in the margin.",
+   "peakSalesUSDm": 3200,
+   "peakSalesBasis": "Immunovant's licensed territories only. US: about 22,000 patient-years at peak, roughly 6% of the 330,000 prevalent relapsed, uncontrolled or intolerant patients plus part of 20,000 new second-line patients a year (company claims analysis), at about $120,000 net per year = $2.6B; plus about $0.6B from Europe and other licensed territories. Net price is assumed below neurology FcRn pricing because of the larger population. Unverified against consensus: no published product forecast was found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "US patent covering the antibody (jointly owned with HanAll, issued 12 Mar 2024) may expire in 2043 before any adjustment or extension (10-K); 12-year biologic exclusivity from a 2029 approval would run to 2041, and patent term extension is capped at 14 years after approval.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 68,
+   "posApprovalPct": 58,
+   "posBaseRatePct": 55,
+   "posRationale": "Above the 35 to 50% range for a Phase 3 after an open-label Phase 2 because the endpoint is an objective lab measure, FcRn blockade lowers the causal antibody, the batoclimab effect was large (20 of 25 responders at Week 12; 17 of 21 still responding six months off drug) and thyroid hormone normalization recurred in the hyperthyroid subset of the failed thyroid eye disease trials. Held below 70% because the proof of concept was 25 patients on a different antibody, the primary endpoint also requires normal TSH and no antithyroid drug at Week 26, FDA alignment on registration is not disclosed, and the class failed in three other diseases in 2026.",
+   "keyTrial": "NCT07018323: Phase 2b, n=210, randomized 1:1:1 to 600 mg, 300 mg or placebo weekly subcutaneous for 26 weeks. NCT06727604: Phase 2b, n=240, randomized 1:1:1 to 600 mg for 52 weeks, 600 mg for 26 weeks then placebo for antibody responders or continued 600 mg for non-responders, or placebo, with 52 weeks of off-treatment follow-up. Primary endpoint in both: share of patients euthyroid (T3, T4 and TSH normal) and off antithyroid drugs at Week 26.",
+   "efficacy": "No IMVT-1402 efficacy data in Graves' disease yet. Batoclimab open-label Phase 2 (n=25): 20/25 responders (T3 and T4 at or below the upper limit of normal without raising the antithyroid dose) at Week 12 on 680 mg, 18/25 at Week 24 after step-down to 340 mg, 17/21 six months off treatment, and 8 of those 17 off all antithyroid drugs; no control arm or p-value. IMVT-1402 lowered IgG 74% at 600 mg and 63% at 300 mg after four weekly doses in Phase 1.",
+   "safety": "IMVT-1402 Phase 1 showed no or minimal albumin and LDL cholesterol changes, similar to placebo. In the randomized period of the rheumatoid arthritis trial, adverse events occurred in 22.5% on 600 mg, 28.6% on 300 mg and 30.8% on placebo, with no serious events, no Grade 3 or higher events and no discontinuations for adverse events; infections, injection-site and hypersensitivity events occurred in 15.0%, 25.7% and 20.5%. No clinical hold is disclosed in the filings reviewed.",
+   "evidenceGaps": "No placebo-controlled data for any FcRn blocker in Graves' disease, no IMVT-1402 data in the indication, unknown placebo rate on the strict endpoint, and no long-term safety data at 600 mg weekly for 52 weeks. Durability of remission rests on 21 patients.",
+   "nextCatalyst": "Topline from the 26-week Graves' disease trial, guided for calendar 2027 (estimated Q3 2027; ClinicalTrials.gov primary completion May 2027)",
+   "competition": "No FcRn drug is approved for Graves' disease; standard care is methimazole, radioactive iodine or surgery. argenx started two Phase 3 trials of efgartigimod PH20 in June 2026 (n=230 each, primary completion June 2028) and Biohaven started a Phase 3 of the IgG degrader BHV-1300 (n=300, primary completion January 2028), both on the same endpoint, so IMVT-1402 leads by 6 to 12 months. Phase 2 programs include Yarrow YB-101 (n=232, December 2027), Biogen felzartamab and Sanofi rilzabrutinib.",
+   "categoryName": "Graves' disease: FcRn blockers and IgG-lowering agents",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "methimazole (generic), propylthiouracil (generic), radioactive iodine, efgartigimod PH20 (argenx), BHV-1300 (Biohaven), YB-101 (Yarrow Bioscience), felzartamab (Biogen), rilzabrutinib (Sanofi)",
+   "risks": [
+    "Placebo-controlled trials miss or show a smaller effect than the 25-patient open-label batoclimab study",
+    "FDA does not accept the two Phase 2b trials as registrational or asks for more safety exposure",
+    "Payers restrict a high-priced biologic behind cheap antithyroid drugs and ablation",
+    "argenx and Biohaven arrive within 6 to 12 months with competing data"
+   ],
+   "sources": [
+    {
+     "name": "Immunovant corporate presentation, November 2026",
+     "date": "2026.11.09",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_41b3b74370fa18144b37a0db7929c2c5/immunovant/db/934/9472/pdf/IMVT_Master_Deck_November_2026_vFFF.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07018323 (Graves' 26-week trial)",
+     "date": "2026.10.30",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07018323"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06727604 (Graves' 52-week trial)",
+     "date": "2026.08.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06727604"
+    },
+    {
+     "name": "Immunovant press release: six-month treatment-free remission data in Graves' disease",
+     "date": "2025.09.03",
+     "url": "https://www.immunovant.com/investors/news-events/press-releases/detail/75/immunovant-unveils-durability-and-treatment-free-six-month"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07596849 (argenx efgartigimod Graves' Phase 3)",
+     "date": "2026.11.03",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07596849"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07661056 (Biohaven BHV-1300 Graves' Phase 3)",
+     "date": "2026.11.12",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07661056"
+    },
+    {
+     "name": "ClinicalTrials.gov search: Graves' disease trials of efgartigimod, felzartamab, rilzabrutinib and batoclimab",
+     "date": "2026.11.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Graves%20Disease&query.intr=efgartigimod%20OR%20felzartamab%20OR%20rilzabrutinib%20OR%20nipocalimab%20OR%20batoclimab&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,StartDate,LeadSponsorName,InterventionName"
+    },
+    {
+     "name": "Immunovant Form 10-K for fiscal year ended 31 Mar 2026 (patents, HanAll terms, Phase 1 data)",
+     "date": "2026.05.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000064/imvt-20260331.htm"
+    },
+    {
+     "name": "Immunovant press release: batoclimab Phase 3 results in thyroid eye disease",
+     "date": "2026.04.02",
+     "url": "https://www.stocktitan.net/news/IMVT/immunovant-announces-phase-3-study-results-for-batoclimab-in-thyroid-bionj8z0p9sm.html"
+    }
+   ]
+  },
+  {
+   "id": "imvt-1402-myasthenia-gravis",
+   "drug": "imeroprubart",
+   "brand": "",
+   "codes": "IMVT-1402",
+   "indication": "Generalized myasthenia gravis (antibody-positive)",
+   "modality": "antibody",
+   "target": "Neonatal Fc receptor (FcRn)",
+   "mechanism": "Blocks FcRn to lower IgG, including the acetylcholine-receptor and MuSK autoantibodies that impair neuromuscular transmission.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 trial NCT07039916 (n=231, started May 2025) is recruiting at 87 sites; topline is guided for calendar 2027 and ClinicalTrials.gov (updated 13 Nov 2026) lists primary completion in December 2027.",
+   "designations": "None disclosed in the 10-K and 10-Q sections reviewed",
+   "rights": "Immunovant holds exclusive rights from HanAll Biopharma in the US, Canada, Mexico, EU, UK, Switzerland, Middle East, North Africa and Latin America; HanAll keeps the rest of the world.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "60% margin for a wholly owned neurology biologic in a contested market, less about 10% average HanAll royalty = 50%.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Company sizes the US addressable population at 20,000 to 35,000. As the fourth FcRn blocker launching around 2029 to 2030, about 3,500 US patients at roughly $230,000 net per year = $0.8B, plus $0.2B from other licensed territories. Global anti-FcRn sales exceeded $4.3B in 2025 per the company deck. Unverified against consensus.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.8,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "US patent covering the antibody may expire in 2043 before any adjustment or extension (10-K); 12-year biologic exclusivity runs from first approval.",
+   "remainingDevCostUSDm": 170,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 55,
+   "posRationale": "Three FcRn blockers are approved in this disease on the MG-ADL endpoint, each on a single Phase 3, and the predecessor batoclimab met its Phase 3 primary endpoint (680 mg: 5.6-point improvement versus 3.6 on placebo). The trial repeats that design with a molecule that gave the same 74% IgG reduction at 600 mg in Phase 1. Approval is discounted for reliance on one trial, a possible slip into 2028 and undisclosed FDA alignment.",
+   "keyTrial": "NCT07039916, Phase 3, n=231, randomized 1:1:1 to 600 mg, 300 mg or placebo weekly subcutaneous for 12 weeks, then active treatment for 14 and 52 weeks; primary endpoint is change in MG-ADL from baseline to Week 12 in antibody-positive patients.",
+   "efficacy": "No IMVT-1402 data in this indication yet. Batoclimab Phase 3 (acetylcholine-receptor-positive patients, Week 12): MG-ADL improved 5.6 points on 680 mg and 4.7 on 340 mg versus 3.6 on placebo (release table: p<=0.001 for 680 mg, p<0.05 for 340 mg); minimal symptom expression 42%, 31% and 7%; mean IgG reduction 74% and 64%.",
+   "safety": "The batoclimab Phase 3 release described safety as consistent with earlier studies and gave no numbers. IMVT-1402 showed no or minimal albumin and LDL changes in Phase 1 and no serious events, Grade 3 or higher events or discontinuations in the randomized period of the rheumatoid arthritis trial.",
+   "evidenceGaps": "No head-to-head data against approved FcRn blockers; the best-in-class claim rests on cross-trial comparison. Whether 600 mg separates from 300 mg on clinical outcomes is untested for IMVT-1402 in this disease.",
+   "nextCatalyst": "Phase 3 topline guided for calendar 2027 (primary completion December 2027 per ClinicalTrials.gov; slip into Q1 2028 possible)",
+   "competition": "Vyvgart and Vyvgart Hytrulo (argenx), Rystiggo (UCB) and Imaavy (nipocalimab, Johnson & Johnson) are approved FcRn blockers; complement inhibitors Soliris, Ultomiris and Zilbrysq and the CD19 antibody Uplizna also compete. IMVT-1402 would arrive several years later and must win on depth of response and a weekly autoinjector.",
+   "categoryName": "Generalized myasthenia gravis: FcRn blockers",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Vyvgart/Vyvgart Hytrulo (efgartigimod, argenx), Rystiggo (rozanolixizumab, UCB), Imaavy (nipocalimab, Johnson & Johnson), Soliris (eculizumab, AstraZeneca), Ultomiris (ravulizumab, AstraZeneca), Zilbrysq (zilucoplan, UCB), Uplizna (inebilizumab, Amgen)",
+   "risks": [
+    "Late entry against three approved FcRn blockers with established access",
+    "600 mg fails to show a clear advantage over 300 mg or over approved drugs",
+    "Single pivotal trial; readout could slip into 2028",
+    "Price pressure in the FcRn class by 2030"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07039916 (IMVT-1402 myasthenia gravis Phase 3)",
+     "date": "2026.11.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07039916"
+    },
+    {
+     "name": "Immunovant press release: batoclimab myasthenia gravis Phase 3 and CIDP Phase 2b results",
+     "date": "2025.03.19",
+     "url": "https://www.immunovant.com/investors/news-events/press-releases/detail/71/immunovant-announces-positive-results-for-batoclimab"
+    },
+    {
+     "name": "Immunovant corporate presentation, November 2026",
+     "date": "2026.11.09",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_41b3b74370fa18144b37a0db7929c2c5/immunovant/db/934/9472/pdf/IMVT_Master_Deck_November_2026_vFFF.pdf"
+    },
+    {
+     "name": "DailyMed: Imaavy (nipocalimab-aahu) label",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=nipocalimab"
+    }
+   ]
+  },
+  {
+   "id": "imvt-1402-cidp",
+   "drug": "imeroprubart",
+   "brand": "",
+   "codes": "IMVT-1402",
+   "indication": "Chronic inflammatory demyelinating polyneuropathy (CIDP)",
+   "modality": "antibody",
+   "target": "Neonatal Fc receptor (FcRn)",
+   "mechanism": "Blocks FcRn to lower pathogenic IgG that demyelinates peripheral nerves.",
+   "stage": "Phase 3",
+   "stageDetail": "Potentially registrational Phase 2b trial NCT07032662 (n=162, started March 2025) is recruiting; topline is guided for calendar 2028 and ClinicalTrials.gov (updated 13 Nov 2026) lists primary completion in August 2028.",
+   "designations": "None disclosed in the 10-K and 10-Q sections reviewed",
+   "rights": "Immunovant holds exclusive rights from HanAll Biopharma in the US, Canada, Mexico, EU, UK, Switzerland, Middle East, North Africa and Latin America; HanAll keeps the rest of the world.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "60% margin for a wholly owned neurology biologic, less about 10% average HanAll royalty = 50%.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Company sizes the US addressable population at about 16,000 (58,000 patients, about 30% inadequately controlled). About 2,300 US patients at roughly $250,000 net per year = $0.57B, plus $0.13B from other licensed territories, as a later entrant behind Vyvgart Hytrulo and immunoglobulin. Unverified against consensus.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.4,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "US patent covering the antibody may expire in 2043 before any adjustment or extension (10-K); 12-year biologic exclusivity runs from first approval.",
+   "remainingDevCostUSDm": 170,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 62,
+   "posApprovalPct": 52,
+   "posBaseRatePct": 55,
+   "posRationale": "Efgartigimod is approved in CIDP on a single trial, which validates the mechanism, and batoclimab's open-label run-in showed an 84% response in patients with 70% or greater IgG reduction versus 44% with less. The pivotal trial uses a new placebo-controlled relapse-free design without a washout, has no controlled predecessor data, tests one dose and may need a second study, so the estimate sits near the base rate.",
+   "keyTrial": "NCT07032662, Phase 2b, n=162, randomized 2:1 to 600 mg weekly subcutaneous or placebo for 24 weeks, then a 52-week open-label extension; primary endpoint is the share of patients remaining relapse-free (no worsening of 1 point or more on adjusted INCAT) by Week 24.",
+   "efficacy": "No IMVT-1402 data in this indication yet. Batoclimab Phase 2b open-label run-in (n=73 pooled, Week 12): adjusted INCAT improved 1.8 points on average and 84% of patients with IgG reduction of 70% or more responded, versus 44% with less; randomized-period data were not reported.",
+   "safety": "No indication-specific safety data for IMVT-1402. Data to date show no serious events in the randomized period of the rheumatoid arthritis trial and no or minimal albumin or LDL effect in Phase 1.",
+   "evidenceGaps": "No placebo-controlled CIDP data for batoclimab or IMVT-1402; the trial design differs from the ADHERE design used for efgartigimod; only one dose is tested.",
+   "nextCatalyst": "Topline guided for calendar 2028 (primary completion August 2028 per ClinicalTrials.gov), likely after the 31 May 2028 tracker horizon",
+   "competition": "Vyvgart Hytrulo (argenx) is approved and immunoglobulin remains standard care. Sanofi's riliprubart, argenx's empasiprubart, Dianthus's DNTH103 and Johnson & Johnson's nipocalimab are in late-stage development (competitor status not re-checked this session), so IMVT-1402 would be one of several new options by 2030.",
+   "categoryName": "CIDP: FcRn blockers and complement inhibitors",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Vyvgart Hytrulo (efgartigimod, argenx), intravenous and subcutaneous immunoglobulin (CSL, Takeda, Grifols), riliprubart (Sanofi), empasiprubart (argenx), DNTH103 (Dianthus), nipocalimab (Johnson & Johnson)",
+   "risks": [
+    "Novel trial design with no controlled precedent for this molecule",
+    "Readout not until 2028 and launch not before 2030",
+    "Complement inhibitors and Vyvgart Hytrulo set a high bar by then"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07032662 (IMVT-1402 CIDP trial)",
+     "date": "2026.11.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07032662"
+    },
+    {
+     "name": "Immunovant press release: batoclimab myasthenia gravis Phase 3 and CIDP Phase 2b results",
+     "date": "2025.03.19",
+     "url": "https://www.immunovant.com/investors/news-events/press-releases/detail/71/immunovant-announces-positive-results-for-batoclimab"
+    },
+    {
+     "name": "Immunovant corporate presentation, November 2026",
+     "date": "2026.11.09",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_41b3b74370fa18144b37a0db7929c2c5/immunovant/db/934/9472/pdf/IMVT_Master_Deck_November_2026_vFFF.pdf"
+    }
+   ]
+  },
+  {
+   "id": "imvt-1402-d2t-ra",
+   "drug": "imeroprubart",
+   "brand": "",
+   "codes": "IMVT-1402",
+   "indication": "ACPA-positive difficult-to-treat rheumatoid arthritis after failure of two or more advanced therapy mechanisms",
+   "modality": "antibody",
+   "target": "Neonatal Fc receptor (FcRn)",
+   "mechanism": "Blocks FcRn to lower IgG autoantibodies such as anti-citrullinated protein antibodies (ACPA) and their immune complexes.",
+   "stage": "Phase 2",
+   "stageDetail": "The Phase 2b randomized-withdrawal trial, which the company calls potentially registrational, met its primary endpoint at 600 mg but not at 300 mg (announced 9 Nov 2026). An End-of-Phase 2 meeting with the FDA is planned by end of 2026; no second registrational trial has started, and expanded development plans are outside the current operating plan.",
+   "designations": "None disclosed in the 10-K and 10-Q sections reviewed",
+   "rights": "Immunovant holds exclusive rights from HanAll Biopharma in the US, Canada, Mexico, EU, UK, Switzerland, Middle East, North Africa and Latin America; HanAll keeps the rest of the world.",
+   "econType": "owned",
+   "netMarginPct": 47,
+   "econNote": "58% margin for a wholly owned biologic needing a rheumatology sales force, less about 11% average HanAll royalty = 47%.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Company sizes the US target at about 85,000 patients (820,000 on advanced therapies x 15% failing two or more mechanisms x 70% ACPA-positive). About 8,500 patients (10%) at roughly $90,000 net per year = $0.77B US, plus $0.23B from other licensed territories. Net price is assumed well below neurology FcRn pricing. Unverified against consensus.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.2,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "US patent covering the antibody may expire in 2043 before any adjustment or extension (10-K); 12-year biologic exclusivity runs from first approval.",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 15,
+   "posRationale": "The 600 mg dose met the randomized-withdrawal primary endpoint (92.5% versus 75.6%, p=0.0139) in fourth-line patients, but 300 mg matched placebo, both secondary endpoints missed, three in four placebo patients kept their response and the open-label lead-in has no control. Johnson & Johnson's nipocalimab missed its Phase 2a primary endpoint in rheumatoid arthritis. Approval needs at least one more placebo-controlled trial that is neither agreed with the FDA nor funded: about 60% that the program proceeds x 50% trial success x 90% approval = about 25%.",
+   "keyTrial": "NCT06754462, Phase 2b: 170 patients received open-label 600 mg weekly for 16 weeks (165 in the efficacy population); 118 ACR20 responders at Weeks 14 and 16 were randomized 1:1:1 to 600 mg, 300 mg or placebo for 12 weeks (117 analysed: 40, 36 and 41); primary endpoint was maintenance of ACR20 response at Week 28.",
+   "efficacy": "Week 28 ACR20: 92.5% on 600 mg versus 75.6% on placebo (p=0.0139); 300 mg 75.0% (p=0.94). Exploratory ACR50 80.0% versus 56.1% (nominal p=0.0117) and ACR70 52.5% versus 36.6% (nominal p=0.17). Secondary CDAI and SDAI changes favored 600 mg but were not significant (p=0.11 and p=0.13). Open-label Week 16 (n=165): ACR20 72.7%, ACR50 54.5%, ACR70 35.8%.",
+   "safety": "Randomized period (safety population 40, 35 and 39): adverse events in 22.5% on 600 mg, 28.6% on 300 mg and 30.8% on placebo; infections, injection-site and hypersensitivity events in 15.0%, 25.7% and 20.5%; no serious events, no Grade 3 or higher events and no discontinuations for adverse events. The deck says open-label safety was generally comparable; no numbers were given.",
+   "evidenceGaps": "No placebo-controlled induction data, a short 12-week randomized period, arms of about 40, no IgG or autoantibody data disclosed, no open-label safety numbers and no radiographic data.",
+   "nextCatalyst": "End-of-Phase 2 meeting with the FDA guided by end of 2026; outcome likely disclosed with fiscal Q3 results in February 2027 (estimated)",
+   "competition": "No drug is approved specifically for difficult-to-treat rheumatoid arthritis; patients cycle through TNF, IL-6, JAK, CD20 and CD80/86 agents. Johnson & Johnson's nipocalimab missed the primary endpoint of its 53-patient Phase 2a IRIS-RA trial, with larger effects in patients with high ACPA. IMVT-1402 is the first FcRn blocker with a positive primary endpoint in this group.",
+   "categoryName": "Difficult-to-treat rheumatoid arthritis: later-line biologics",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Rinvoq (upadacitinib, AbbVie), Xeljanz (tofacitinib, Pfizer), Olumiant (baricitinib, Lilly), Actemra (tocilizumab, Roche), Kevzara (sarilumab, Sanofi), Orencia (abatacept, Bristol Myers Squibb), rituximab (Roche and biosimilars), nipocalimab (Johnson & Johnson)",
+   "risks": [
+    "FDA rejects the randomized-withdrawal trial as registrational evidence",
+    "Second trial is unfunded and would add two to three years",
+    "Only the 600 mg dose worked and both secondary endpoints missed",
+    "Rheumatology payers resist FcRn-level pricing"
+   ],
+   "sources": [
+    {
+     "name": "Immunovant press release: results for quarter ended 30 Sep 2026 and rheumatoid arthritis Period 2 data",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-kmh12vpb7km1.html"
+    },
+    {
+     "name": "Immunovant Form 10-Q for quarter ended 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000122/imvt-20260930.htm"
+    },
+    {
+     "name": "Immunovant press release: fiscal 2026 results and rheumatoid arthritis Period 1 data",
+     "date": "2026.05.20",
+     "url": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-f849ekbhodny.html"
+    },
+    {
+     "name": "Immunovant corporate presentation, November 2026 (disposition, safety table)",
+     "date": "2026.11.09",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_41b3b74370fa18144b37a0db7929c2c5/immunovant/db/934/9472/pdf/IMVT_Master_Deck_November_2026_vFFF.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06754462 (IMVT-1402 rheumatoid arthritis trial)",
+     "date": "2026.04.22",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06754462"
+    },
+    {
+     "name": "PubMed 38942592: nipocalimab Phase 2a IRIS-RA, RMD Open",
+     "date": "2024.06.28",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38942592"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Immunovant Form 10-Q for quarter ended 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000122/imvt-20260930.htm"
+  },
+  {
+   "name": "Immunovant press release: corporate updates and results for quarter ended 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-kmh12vpb7km1.html"
+  },
+  {
+   "name": "Immunovant corporate presentation, November 2026",
+   "date": "2026.11.09",
+   "url": "https://d1io3yog0oux5.cloudfront.net/_41b3b74370fa18144b37a0db7929c2c5/immunovant/db/934/9472/pdf/IMVT_Master_Deck_November_2026_vFFF.pdf"
+  },
+  {
+   "name": "Immunovant Form 10-K for fiscal year ended 31 Mar 2026",
+   "date": "2026.05.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000064/imvt-20260331.htm"
+  },
+  {
+   "name": "Immunovant definitive proxy statement (Roivant ownership 54.9%)",
+   "date": "2026.07.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000092/imvt-20260721.htm"
+  },
+  {
+   "name": "SEC EDGAR filing index for Immunovant (no filings after 9 Nov 2026)",
+   "date": "2026.11.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001764013&type=&dateb=&owner=exclude&count=40"
+  },
+  {
+   "name": "Roivant press release: results for quarter ended 30 Sep 2026 (Investor Day 9 Dec 2026)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/ROIV/roivant-reports-financial-results-for-the-second-quarter-ended-txpdjarnffdg.html"
+  },
+  {
+   "name": "Immunovant press release: results for quarter ended 30 Jun 2026 (CIDP and Sjogren's topline guided for 2028)",
+   "date": "2026.08.06",
+   "url": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-ct7bev0riqb8.html"
+  },
+  {
+   "name": "Immunovant press release: batoclimab Phase 3 results in thyroid eye disease",
+   "date": "2026.04.02",
+   "url": "https://www.stocktitan.net/news/IMVT/immunovant-announces-phase-3-study-results-for-batoclimab-in-thyroid-bionj8z0p9sm.html"
+  },
+  {
+   "name": "Immunovant press release: IMVT-1402 cutaneous lupus proof-of-concept results",
+   "date": "2026.09.23",
+   "url": "https://www.stocktitan.net/news/IMVT/immunovant-announces-topline-results-from-proof-of-concept-study-of-cxwqlvi7ruiu.html"
+  },
+  {
+   "name": "Immunovant press release: pricing of $550M common stock financing at $21.00",
+   "date": "2025.12.11",
+   "url": "https://www.immunovant.com/investors/news-events/press-releases/detail/78/immunovant-announces-pricing-of-550-million-common-stock"
+  },
+  {
+   "name": "ClinicalTrials.gov: all IMVT-1402 studies",
+   "date": "2026.11.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=IMVT-1402&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,CompletionDate,StartDate,Condition,LastUpdatePostDate"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06979531 (IMVT-1402 Sjogren's disease Phase 2b)",
+   "date": "2026.09.10",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06979531"
+  },
+  {
+   "name": "stockanalysis.com IMVT analyst forecast",
+   "date": "2026.11.13",
+   "url": "https://stockanalysis.com/stocks/imvt/forecast/"
+  },
+  {
+   "name": "stockanalysis.com IMVT statistics (shares, short interest, cash)",
+   "date": "2026.11.26",
+   "url": "https://stockanalysis.com/stocks/imvt/statistics/"
+  },
+  {
+   "name": "Finviz IMVT quote page (headlines, target price, short float)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=IMVT"
+  },
+  {
+   "name": "Yahoo Finance / Stocktwits: IMVT and ROIV slide after argenx Sjogren's trial stop",
+   "date": "2026.10.08",
+   "url": "https://finance.yahoo.com/news/imvt-roiv-stocks-slide-argenx-173332870.html"
+  }
+ ],
+ "researchNotes": "Verified this session against pages I fetched: the 10-Q for the quarter ended 30 Sep 2026 (cover count 206,947,758 shares on 3 Nov 2026; cash $722.3M; no debt; option, RSU and reserve tables; HanAll terms; unused $150M at-the-market program; Durham, NC address), the 9 Nov 2026 results release, the November 2026 corporate deck (text extracted from the PDF), the FY2026 10-K (Phase 1 data, licensed territory, 2043 patent expiry), the July 2026 proxy (Roivant 113,327,007 shares, 54.9%), EDGAR's filing index (nothing filed after the 8-K, 10-Q and automatic shelf of 9 Nov 2026; no prospectus supplement, tender-offer or merger filing), Roivant's 9 Nov 2026 release, and ClinicalTrials.gov records for every IMVT-1402 trial and the argenx and Biohaven Graves' trials.\n\nTiming conflicts: the company guides only calendar 2027 for both Graves' trials and myasthenia gravis and calendar 2028 for CIDP. ClinicalTrials.gov lists primary completion of May 2027 for the 26-week Graves' trial (still recruiting on 30 Oct 2026, so a mid-2027 readout looks tight), June 2028 for the 52-week Graves' trial (later than its Week 26 primary endpoint implies; probably reflects follow-up), December 2027 for myasthenia gravis (a slip into Q1 2028 is possible), August 2028 for CIDP and July 2028 for Sjogren's disease. Company guidance is the more credible source for topline timing; the registry is the better guide to slip risk. Catalyst dates inside 2027 are estimates within the guided window. The 10-Q says the End-of-Phase 2 meeting is planned by end of 2026 and the release says FDA discussions later this year; a secondary report of the earnings call cited by the first analyst (late 2026 or early 2027) was not re-opened and is unverified. CIDP topline is not listed as a catalyst because its best-estimate date falls after 31 May 2028. The Sjogren's entry is an estimate: the 2028 guidance dates from August 2026 and was not repeated in November, and the trial is fully enrolled with a Week 24 primary endpoint, so data could arrive earlier than the registry date suggests.\n\nUnverified: all peak sales figures are patient x penetration x price builds from company epidemiology and cover Immunovant's licensed territories only; no published consensus product forecast was found (stockanalysis shows only a $34.35M next-year revenue line, and a consensus-estimates database query timed out). The filing date, launch years and remaining development costs are estimates; the company has given none. No FDA feedback on the Graves' endpoint or on the registrational status of any trial is disclosed; the deck says this depends on future alignment. Designations and clinical-hold history are stated only as not disclosed in the sections of the 10-K and 10-Q that I read. The mechanics of Roivant's board control through the Series A preferred were not re-checked. CIDP competitor stages were not re-checked. Analyst targets differ slightly by source ($48.63 from 17 analysts on stockanalysis, $47.80 on Finviz).\n\nLeft out of asset lines: Sjogren's disease (fully enrolled Phase 2b, n=180; company says advancement is unlikely after argenx stopped its efgartigimod trial at an interim analysis in October 2026), cutaneous lupus (57 patients, missed the primary endpoint, development to stop, September 2026) and batoclimab (two Phase 3 thyroid eye disease trials failed in April 2026; discontinued in all indications; $42.5M of contractual costs accrued; talks with HanAll on returning rights, and the 10-Q flags a possible dispute). ClinicalTrials.gov also lists argenx's two efgartigimod thyroid eye disease Phase 3 trials as terminated (reason not checked). Up to $420M of HanAll milestones are not modelled. Other items: Chief Technology Officer Jay Stout retires around 4 Dec 2026; six-month operating cash burn was $207.6M, so cash lasts to about mid-2028 and a raise after Graves' data is probable, which the model does not include.\n\nValuation check: my inputs give risk-adjusted pipeline value of about $3.9B (Graves' about $2.5B, myasthenia gravis about $1.0B, CIDP about $0.35B, rheumatoid arthritis under $0.1B) plus $0.72B cash, or about $4.6B and roughly $21 per diluted share against $35.81 (about 40% below) and a $48.63 mean target. The gap is inside the 50% band and I found no input error that closes it. The market appears to assume a larger Graves' market (above $4B to $5B peak), higher odds of success, value for further FcRn indications and a possible buyout of the minority by Roivant. I kept my estimates.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "IMVT-1402 (imeroprubart) in Graves' disease",
+  "reason": "IMVT-1402 has no controlled efficacy data in its lead Graves' disease indication (two trials registered as Phase 2b read out in 2027, 58% approval odds, FDA has not agreed they are registrational), so the case rests on a 25-patient open-label study of a different antibody (batoclimab), and the only controlled IMVT-1402 result, in rheumatoid arthritis, is weak (only 600 mg beat placebo, both secondary endpoints missed). The market could be large (peak sales about $3.2B, no FcRn drug approved in Graves', patent to 2043, about 52% net margin after HanAll royalties), but it is a single molecule from a company with no revenue, Roivant holds 54.9%, and FcRn blockade failed three times in 2026 (batoclimab in thyroid eye disease, IMVT-1402 in cutaneous lupus, argenx's efgartigimod in Sjogren's).",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "Placebo-controlled Graves' trials show a smaller effect than the open-label batoclimab data, or the FDA does not accept the Phase 2b trials as registrational, leaving a single-molecule company with nothing else to fall back on",
+   "argenx (efgartigimod) and Biohaven (BHV-1300) reach Graves' within 6 to 12 months, and later entry against three approved FcRn drugs in myasthenia gravis plus payer pushback against cheap antithyroid drugs cap pricing and share",
+   "Cash of $722M lasts only to about mid-2028, before any approval, so dilutive equity raises are likely; Roivant control limits minority influence, and HanAll takes a royalty of up to mid-teens plus up to $420M of milestones with a possible dispute over batoclimab"
+  ],
+  "checked": true
+ }
+}

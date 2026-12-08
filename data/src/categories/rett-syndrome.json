@@ -1,0 +1,372 @@
+{
+ "id": "rett-syndrome",
+ "name": "Rett syndrome",
+ "area": "Rare genetic disease",
+ "definition": "Rett syndrome is a rare neurodevelopmental disorder, almost always in girls, caused in about 90% of cases by loss-of-function mutations in the X-linked MECP2 gene. After 6 to 18 months of apparently normal development, children lose speech and hand use and develop stereotyped hand movements, breathing irregularities, seizures and motor impairment.",
+ "epidemiology": "Wikipedia gives a frequency of about 1 in 8,500 females, while Acadia cites 1 in 10,000 to 15,000 female births. Roughly 6,000 to 9,000 people live with the diagnosis in the US (unverified, from memory of company estimates). Acadia does not disclose patient numbers on Daybue; worldwide net sales of $391M in 2025 imply a treated population in the low thousands (analyst inference).",
+ "standardOfCare": "Trofinetide (Daybue, Acadia) is the only approved disease-specific therapy: a twice-daily oral solution or powder (Daybue Stix, approved December 2025), approved in the US in March 2023 for ages 2 and older and in the EU in August 2026 (brand Daybu) for ages 5 and older. It treats symptoms and does not restore MeCP2 function. Everything else is supportive: anti-seizure drugs, physical and occupational therapy, feeding and orthopedic care, and treatment of breathing and sleep problems.",
+ "standardOfCareShort": "Trofinetide (Daybue) plus supportive care",
+ "marketSize": "Daybue is the whole approved market: worldwide net sales were $348M in 2024 and $391M in 2025, with 2026 guidance raised to $505M to $520M (from $460M to $490M in February and $480M to $510M earlier in the year) and $140M in Q3 2026 alone, up 39% from $101M. Daybue is the only approved Rett drug, so class sales equal Daybue sales.",
+ "unmetNeed": "Trofinetide gives a modest average benefit (3.2 points on the RSBQ versus placebo at 12 weeks), causes diarrhea in 82% of patients and led 19% of trial patients to stop treatment because of adverse reactions. No approved therapy addresses the underlying MECP2 deficit, and none has shown durable multi-domain gains such as regained hand use or speech in a controlled study.",
+ "drugs": [
+  {
+   "drug": "TSHA-102",
+   "brand": "",
+   "company": "Taysha Gene Therapies, Inc.",
+   "ticker": "TSHA",
+   "tracked": true,
+   "trackedTicker": "TSHA",
+   "mechanism": "Self-complementary AAV9 vector delivering a miniMECP2 transgene under the miRARE regulatory element, designed to limit MeCP2 over-expression cell by cell",
+   "modality": "Gene therapy (intrathecal AAV9)",
+   "status": "Phase 3",
+   "statusDetail": "REVEAL pivotal dosing finished in June 2026 (n=17) and ASPIRE (ages 2 to under 4, n=4) by August 2026; the process performance qualification manufacturing campaign was complete by 12 Nov 2026. FDA feedback on the CMC Type B meeting is due Q1 2027; six-month interim topline and FDA feedback on the BLA pathway are guided for 1H 2027; no BLA date guided.",
+   "dosing": "Single lumbar intrathecal dose, 1x10^15 vector genomes (high dose); one-time",
+   "keyTrial": "REVEAL pivotal (Part B of NCT05606614): n=17 females aged 6 to under 22 in the developmental plateau stage, single-arm, open-label, each patient as her own control, no concurrent comparator",
+   "efficacy": "No pivotal data yet. The primary endpoint is the share of patients gaining or regaining at least 1 of 28 developmental milestones at Week 52 (natural-history null 6.7%, success threshold 33%, which requires 6 of 17). REVEAL Part A (n=12, company-reported): milestone response 75% (9/12) at 3 months, 83% (10/12) at 6 months and 100% (12/12) at 12 months; Revised Motor Behavior Assessment change -10.3 at 12 months versus about -0.6 in natural history.",
+   "safety": "33 patients dosed across three trials; the company reports no severe treatment-related serious adverse events or dose-limiting toxicities at the November 2026 cutoff. One pivotal patient had a Grade 2 treatment-related serious event of peripheral sensory neuropathy about six weeks after dosing (recovery status reported inconsistently). Part A related events were mild to moderate: elevated liver enzymes 33%, raised cerebrospinal fluid protein 25%, fever 25%; no clinical hold.",
+   "differentiation": "Least invasive route (lumbar intrathecal rather than brain injection) among the MECP2 gene therapies, with the earliest-completed pivotal cohort and the longest follow-up (30 months).",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://www.stocktitan.net/news/TSHA/taysha-gene-therapies-reports-third-quarter-2026-financial-results-1cern3pvtyba.html"
+  },
+  {
+   "drug": "trofinetide",
+   "brand": "Daybue",
+   "company": "Acadia Pharmaceuticals Inc.",
+   "ticker": "ACAD",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Synthetic analog of the N-terminal tripeptide of insulin-like growth factor 1 (glycine-proline-glutamate); symptomatic, does not correct MECP2",
+   "modality": "Small molecule (oral solution and powder)",
+   "status": "Approved",
+   "statusDetail": "US approval March 2023 (ages 2 and older, adults included); Daybue Stix powder approved 12 Dec 2025; EU approval announced 24 Aug 2026 (ages 5 and older, brand Daybu, launched in Germany October 2026). Japan filing planned 2027 and potential 2028 launch, with Kyorin signed as distributor on 16 Nov 2026 ($30M upfront); a US weight-banded dosing patent was allowed in September 2026 and would extend protection to March 2041 once issued.",
+   "dosing": "Oral or by G-tube, twice daily, weight-banded from 5,000 mg (9 to under 12 kg) to 12,000 mg (50 kg and above); chronic",
+   "keyTrial": "LAVENDER (NCT04181723): n=187 females aged 5 to 20 with typical Rett syndrome and a MECP2 mutation, 12-week randomized, double-blind, placebo-controlled (trofinetide 93, placebo 94)",
+   "efficacy": "RSBQ (Rett Syndrome Behaviour Questionnaire) change -4.9 versus -1.7 for placebo, difference -3.2 (95% CI -5.7 to -0.6, p=0.018, Cohen's d 0.37). CGI-I (Clinical Global Impression of Improvement) at week 12 3.5 versus 3.8, difference -0.3 (95% CI -0.5 to -0.1, p=0.003); communication composite (CSBS-DP-IT Social) change -0.1 versus -1.1 (p=0.006, as published).",
+   "safety": "Diarrhea 82% versus 20% on placebo in the label (80.6% versus 19.1% in the publication); vomiting 29% versus 12%. Discontinuation due to adverse reactions 19% (diarrhea 15%); weight loss over 7% in 12% versus 4%. No boxed warning.",
+   "differentiation": "Only approved Rett therapy in the US and EU and a convenient oral drug with more than three years of commercial experience, but it is symptomatic, has a modest placebo-adjusted effect and a heavy gastrointestinal burden.",
+   "annualSalesUSDm": 391,
+   "salesYear": "2025",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67e6f2d9-21f6-466f-9def-826c6a4b8257"
+  },
+  {
+   "drug": "NGN-401",
+   "brand": "",
+   "company": "Neurogene Inc.",
+   "ticker": "NGNE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAV9 vector with a single-stranded, full-length human MECP2 transgene using a regulated (EXACT) expression cassette",
+   "modality": "Gene therapy (intracerebroventricular AAV9)",
+   "status": "Phase 3",
+   "statusDetail": "Registrational Embolden trial fully dosed (25 patients, all in the primary analysis); topline guided for 2H 2027; process performance qualification runs on track to finish by year-end 2026. BLA date not guided. Breakthrough Therapy, RMAT, Fast Track, Orphan, Rare Pediatric Disease and START Pilot Program designations.",
+   "dosing": "Single intracerebroventricular injection under general anesthesia, 1x10^15 vector genomes; one-time",
+   "keyTrial": "Embolden (NCT05898620): single-arm, open-label, baseline-controlled pivotal study in females aged 3 and older, 25 dosed; a responder has CGI-I of 3 or better plus at least 1 of 28 milestones at 52 weeks, scored by blinded central raters; success needs 9 of 25 (36%)",
+   "efficacy": "No pivotal data yet. Phase 1/2 (n=10 at 1E15 vg, cutoff 16 Jun 2026, company-reported): all 10 improved on CGI-I and gained at least one milestone, 47 milestones in total (4.7 per patient), 7 of 10 gained at least two milestones across at least two core domains, and gains continued through 30 months.",
+   "safety": "The company describes 1E15 vg as generally well tolerated in 35 patients (Phase 1/2 plus Embolden), with no procedure-related adverse events among the 10 Phase 1/2 patients. The 3E15 vg pediatric arm is marked discontinued on ClinicalTrials.gov; the company record and my recollection of a November 2024 company disclosure say a patient at that dose died after a hyperinflammatory reaction (unverified, not in the releases read).",
+   "differentiation": "Closest gene-therapy rival, with Breakthrough designation and a regulated-expression design, but it needs a brain injection and its 52-week topline lands in 2H 2027, after TSHA-102's six-month interim in 1H 2027.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://www.stocktitan.net/news/NGNE/neurogene-reports-third-quarter-2026-financial-results-and-yvapty2xibny.html"
+  },
+  {
+   "drug": "NA-921",
+   "brand": "Bionetide",
+   "company": "Biomed Industries, Inc.",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral small molecule that Biomed says crosses into the brain and promotes neuronal growth and survival; target not disclosed in sources read",
+   "modality": "Small molecule (oral solution)",
+   "status": "Phase 3",
+   "statusDetail": "Phase 2/3 (NCT06849973, n=187) completed January 2025 with company-reported results and none posted on ClinicalTrials.gov; confirmatory Phase 3 NCT06840496 (n=210, 14 US and 4 Australian sites) is listed as recruiting, with an estimated start of 30 Sep 2026 and primary completion estimated 30 Sep 2027 (record last verified March 2026).",
+   "dosing": "Oral solution 20 to 40 mL by body weight, twice daily by mouth or G-tube, 12 weeks in trial",
+   "keyTrial": "NCT06840496 (Phase 3): n=210 females aged 5 to 20, 12-week randomized, double-blind, placebo-controlled; co-primary RSBQ and CGI-I",
+   "efficacy": "Phase 2/3 (company press release, not peer reviewed, more than 180 patients): RSBQ improved by 5.5 points versus under 2 points on placebo; CGI-I at week 12 3.6 versus 3.83. No p-values or between-group difference were reported in the source read.",
+   "safety": "Company reports no discontinuations for side effects, diarrhea in 14% and vomiting in 8%, compared informally with Daybue trial rates of 82% and 29% rather than with the study's own placebo arm. No independent safety data.",
+   "differentiation": "If the company-reported effect and lower diarrhea hold up, it is a direct oral rival to Daybue; it does not address the cause of the disease.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06840496"
+  },
+  {
+   "drug": "fenfluramine",
+   "brand": "Fintepla",
+   "company": "UCB S.A.",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Serotonin-releasing agent and sigma-1 receptor modulator, approved for Dravet and Lennox-Gastaut seizures",
+   "modality": "Small molecule (oral solution)",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 NCT07503444 started 14 Jul 2026 (46 sites in 13 countries including 8 US); primary completion estimated 6 Feb 2029.",
+   "dosing": "Oral solution; Rett dose and titration not disclosed in the registry record",
+   "keyTrial": "NCT07503444: n=200 aged 5 to 35, typical Rett with MECP2 mutation, 14-week double-blind placebo-controlled period then 52-week open-label extension; co-primary RSBQ and CGIC at week 14",
+   "efficacy": "No Rett efficacy data are public.",
+   "safety": "The approved Fintepla label carries a boxed warning for valvular heart disease and pulmonary arterial hypertension, with echocardiograms before, during and after treatment and a restricted REMS (risk evaluation and mitigation strategy) program. The Rett trial monitors QTcF, valvular heart disease and pulmonary hypertension by echocardiogram; no Rett safety data yet.",
+   "differentiation": "Large pharma sponsor with an approved CNS drug that may add seizure and behavior benefit, but cardiac monitoring is a burden and data are about two years away.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07503444"
+  },
+  {
+   "drug": "NTI164",
+   "brand": "",
+   "company": "Fenix Innovation Group (subsidiary of Neurotech International)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Full-spectrum medicinal cannabis extract with under 0.3% THC",
+   "modality": "Plant-derived extract (oral)",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2/3 crossover study NCT07257978 (n=40) not yet recruiting; start estimated 1 Jul 2027, primary completion estimated 1 Oct 2028.",
+   "dosing": "Oral, twice daily, up to 20 mg/kg per day in the Phase 1/2 study",
+   "keyTrial": "NCT07257978: n=40 females aged 4 to 25, randomized, double-blind, placebo-controlled crossover, primary endpoint RSBQ at week 12 and 28",
+   "efficacy": "Open-label Phase 1/2 (n=11 in the publication, 14 per company (unverified); no placebo): caregivers and clinicians reported significant improvement versus baseline, but the source read gave no numbers. Company figures of a 13.4-point RSBQ fall and a CGI-I change of -0.3 are unverified and not comparable with placebo-controlled data.",
+   "safety": "Phase 1/2 adverse events included decreased appetite, regurgitation and vomiting (one patient each) and one serious allergic reaction judged related, leading to withdrawal.",
+   "differentiation": "Low-cost cannabinoid approach with the thinnest evidence in the class; no controlled data and a start date more than six months away.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07257978"
+  }
+ ],
+ "metrics": [],
+ "trackedAssessments": [
+  {
+   "ticker": "TSHA",
+   "assetId": "tsha-102-rett-syndrome",
+   "drug": "TSHA-102",
+   "verdict": "Too early to call",
+   "summary": "TSHA-102 has the most advanced disease-modifying package in Rett syndrome: a fully dosed 17-patient pivotal cohort, a completed manufacturing qualification campaign and 30 months of follow-up in Part A. Every efficacy number so far is single-arm and company-reported with no concurrent control, so it cannot yet be ranked against Daybue or NGN-401. The six-month pivotal interim in 1H 2027 is the point at which the verdict can change.",
+   "efficacyVs": "Versus trofinetide the measures differ and cannot be compared: Daybue shows a 3.2-point RSBQ gain over placebo at 12 weeks, while TSHA-102 Part A shows milestone gains in 12 of 12 patients at 12 months (n=12, uncontrolled) and a large Revised Motor Behavior Assessment shift against natural history. Versus NGN-401, both report baseline-controlled milestone data (NGN-401 4.7 milestones per patient, n=10, versus TSHA-102 about 2.6 per patient at 12 months or later, n=12), but ages, follow-up and scoring differ; the pivotal bars are 6 of 17 (33% threshold) and 9 of 25 (36%).",
+   "safetyVs": "No severe treatment-related serious events or dose-limiting toxicities in 33 patients, but one Grade 2 sensory neuropathy case, 33% liver enzyme elevation and 25% raised cerebrospinal fluid protein in Part A. The dose is about eight times the intrathecal AAV9 dose in Itvisma (1.2x10^14 vg), whose label carries a boxed liver injury warning and a peripheral sensory neuropathy warning, so liver and dorsal root ganglion safety is open. Daybue's burden is chronic diarrhea (82%) and 19% discontinuation, a different and better-characterized risk.",
+   "convenienceVs": "One lumbar intrathecal injection versus a brain injection under general anesthesia for NGN-401 and twice-daily weight-banded dosing for life with Daybue. Gene therapy needs steroids around dosing and liver monitoring, and cannot be withdrawn if safety problems emerge years later.",
+   "timingAndCommercial": "Taysha holds worldwide rights with no partner (Astellas's option expired in October 2025) and $422.8M cash at 30 Sep 2026, guided into 2H 2028. A six-month filing could put it one to two quarters ahead of NGN-401 (company view), but that lead disappears if the FDA requires 12-month data; no BLA date is guided. Daybue is entrenched at $505M to $520M in 2026 sales, and Taysha's own view is that it can be used alongside gene therapy, a point no study has tested, so payers will judge TSHA-102 on cost per milestone gained.",
+   "whatWouldChangeView": "Toward Best-in-class: the six-month REVEAL interim clears the 33% bar by a wide margin with clean safety, and the FDA accepts it for filing. Toward Behind or Comparable: a result near 6 of 17, a liver or sensory neuropathy signal at 1x10^15 vg, a requirement for 12-month data or a randomized control, or NGN-401 reporting a cleaner 25-patient result in 2H 2027."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "company": "Neurogene",
+   "drug": "NGN-401",
+   "event": "Complete the process performance qualification (PPQ) manufacturing campaign that supports a BLA.",
+   "whyItMatters": "Shows how close the closest gene-therapy rival is to a filing; Taysha completed its own campaign by 12 Nov 2026."
+  },
+  {
+   "date": "2027-02-25",
+   "dateLabel": "Late Feb 2027 (est.)",
+   "company": "Acadia Pharmaceuticals",
+   "drug": "trofinetide (Daybue)",
+   "event": "Full-year 2026 results and 2027 Daybue guidance, with first European launch data after the German launch in October 2026.",
+   "whyItMatters": "Sets the size of the market gene therapy would enter and shows whether Daybue growth is accelerating or saturating."
+  },
+  {
+   "date": "2027-03-12",
+   "dateLabel": "March 2027 (est.)",
+   "company": "Generic filers",
+   "drug": "trofinetide (Daybue)",
+   "event": "Earliest date a generic applicant could file an abbreviated application with a patent challenge, four years after the March 2023 approval (inferred from standard new chemical entity rules, not company disclosure; unverified).",
+   "whyItMatters": "Starts the clock on possible generic competition, but approval is likely blocked until about March 2030 by seven-year orphan drug exclusivity (inferred, unverified) and by patents that Acadia says run to 2036, or March 2041 if the dosing patent issues."
+  },
+  {
+   "date": "2027-07-01",
+   "dateLabel": "Mid-2027 (est.)",
+   "company": "Fenix Innovation Group",
+   "drug": "NTI164",
+   "event": "Planned start of the Phase 2/3 placebo-controlled crossover study (n=40).",
+   "whyItMatters": "Low near-term threat; first controlled cannabinoid data would not arrive before late 2028."
+  },
+  {
+   "date": "2027-09-30",
+   "dateLabel": "Sep 2027 (est.)",
+   "company": "Biomed Industries",
+   "drug": "NA-921 (Bionetide)",
+   "event": "Primary completion of the 210-patient Phase 3 (NCT06840496); topline could follow in Q4 2027. The registry start date of 30 Sep 2026 was an estimate last verified in March 2026, so slippage is possible.",
+   "whyItMatters": "A confirmed RSBQ benefit with less diarrhea than Daybue would create a second oral standard of care and pressure Daybue pricing."
+  },
+  {
+   "date": "2027-10-01",
+   "dateLabel": "2H 2027",
+   "company": "Neurogene",
+   "drug": "NGN-401",
+   "event": "Embolden registrational topline (25 patients, success at 9 responders, 52-week endpoint).",
+   "whyItMatters": "First pivotal read on the other MECP2 gene therapy; a clean result would close the timing gap with TSHA-102 and support a brain-injection route."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "By end of 2027",
+   "company": "Acadia Pharmaceuticals / Kyorin",
+   "drug": "trofinetide (Daybue STIX)",
+   "event": "Planned Japan regulatory filing after a Japanese Phase 3 consistent with LAVENDER; potential 2028 launch. Kyorin signed as Japan distributor on 16 Nov 2026.",
+   "whyItMatters": "Extends Daybue's ex-US reach and its cash generation, which funds defense of the oral market."
+  }
+ ],
+ "sources": [
+  {
+   "name": "DailyMed: Daybue (trofinetide) label, sections 2, 5, 6, 14 (page updated 4 Sep 2026; prescribing information revised 3/2026)",
+   "date": "2026.09.04",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67e6f2d9-21f6-466f-9def-826c6a4b8257"
+  },
+  {
+   "name": "Neul et al., Nature Medicine: trofinetide phase 3 (LAVENDER), PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37291210/"
+  },
+  {
+   "name": "DailyMed: Itvisma (intrathecal onasemnogene abeparvovec) label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab2e1c6c-4f95-4243-9296-1734e0a30591"
+  },
+  {
+   "name": "DailyMed: Fintepla (fenfluramine) label, boxed warning and REMS",
+   "date": "2026.10.22",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e88f360e-33ad-4cd6-b2de-5ef885857c5d"
+  },
+  {
+   "name": "Acadia Q3 2026 financial results",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/ACAD/acadia-pharmaceuticals-reports-third-quarter-2026-financial-kd34jh7bompu.html"
+  },
+  {
+   "name": "Acadia: European Commission approves Daybu (trofinetide)",
+   "date": "2026.08.24",
+   "url": "https://www.stocktitan.net/news/ACAD/european-commission-approves-daybu-trofinetide-as-the-first-and-only-1u0xy951w6q0.html"
+  },
+  {
+   "name": "Acadia: Kyorin distribution agreement for Daybue STIX in Japan",
+   "date": "2026.11.16",
+   "url": "https://www.stocktitan.net/news/ACAD/acadia-pharmaceuticals-enters-exclusive-distribution-agreement-with-rphop73vmd17.html"
+  },
+  {
+   "name": "Acadia: patent allowance for weight-banded dosing",
+   "date": "2026.09.28",
+   "url": "https://www.stocktitan.net/news/ACAD/acadia-pharmaceuticals-announces-allowance-of-u-s-patent-covering-byydt3i3qqzp.html"
+  },
+  {
+   "name": "Acadia Q4 and full-year 2025 results (Daybue $391M)",
+   "date": "2026.02.25",
+   "url": "https://www.stocktitan.net/news/ACAD/acadia-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-v8u66ou55lby.html"
+  },
+  {
+   "name": "Taysha Q3 2026 financial results",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/TSHA/taysha-gene-therapies-reports-third-quarter-2026-financial-results-1cern3pvtyba.html"
+  },
+  {
+   "name": "Taysha Q2 2026 financial results",
+   "date": "2026.08.11",
+   "url": "https://www.stocktitan.net/news/TSHA/taysha-gene-therapies-reports-second-quarter-2026-financial-results-v57b1hz164lu.html"
+  },
+  {
+   "name": "Taysha IRSF 2026 presentations",
+   "date": "2026.06.25",
+   "url": "https://www.stocktitan.net/news/TSHA/taysha-gene-therapies-announces-multiple-presentations-highlighting-mumajeqwcu1g.html"
+  },
+  {
+   "name": "Neurogene Q3 2026 financial results",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/NGNE/neurogene-reports-third-quarter-2026-financial-results-and-yvapty2xibny.html"
+  },
+  {
+   "name": "Neurogene Q2 2026 financial results (Phase 1/2 data)",
+   "date": "2026.08.11",
+   "url": "https://www.stocktitan.net/news/NGNE/neurogene-reports-second-quarter-2026-financial-results-and-xlbbfdns2sb9.html"
+  },
+  {
+   "name": "Neurogene ESGCT 2026 data release",
+   "date": "2026.10.27",
+   "url": "https://www.stocktitan.net/news/NGNE/neurogene-presents-new-data-at-esgct-congress-that-reinforce-key-w7ka7horxc7c.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05898620 (Embolden, NGN-401)",
+   "url": "https://clinicaltrials.gov/study/NCT05898620"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05606614 and NCT07480564 (TSHA-102 REVEAL pivotal and ASPIRE)",
+   "url": "https://clinicaltrials.gov/study/NCT05606614"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07503444 (fenfluramine Phase 3 in Rett)",
+   "date": "2026.11.17",
+   "url": "https://clinicaltrials.gov/study/NCT07503444"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06840496 (NA-921 Phase 3)",
+   "date": "2026.03.27",
+   "url": "https://clinicaltrials.gov/study/NCT06840496"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06849973 (NA-921 Phase 2/3)",
+   "date": "2025.02.27",
+   "url": "https://clinicaltrials.gov/study/NCT06849973"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07257978 (NTI164 Phase 2/3)",
+   "date": "2026.09.09",
+   "url": "https://clinicaltrials.gov/study/NCT07257978"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04304482 (blarcamesine Rett Phase 2/3, completed 2023, no results posted)",
+   "url": "https://clinicaltrials.gov/study/NCT04304482"
+  },
+  {
+   "name": "Rett Syndrome News: NA-921 shows potential for Rett, with fewer side effects than Daybue",
+   "date": "2025.03.05",
+   "url": "https://rettsyndromenews.com/news/na-921-shows-potential-rett-fewer-side-effects-daybue/"
+  },
+  {
+   "name": "Rett Syndrome News: cannabis-based oil (NTI164) in Rett syndrome",
+   "date": "2025.07.30",
+   "url": "https://rettsyndromenews.com/news/cannabis-based-oil-eases-symptoms-rett-syndrome-girls/"
+  },
+  {
+   "name": "Wikipedia: Trofinetide (approval dates, Daybue Stix)",
+   "url": "https://en.wikipedia.org/wiki/Trofinetide"
+  },
+  {
+   "name": "Wikipedia: Rett syndrome (epidemiology orientation)",
+   "url": "https://en.wikipedia.org/wiki/Rett_syndrome"
+  }
+ ],
+ "researchNotes": "Checked against sources opened 26 Nov 2026: Daybue label, LAVENDER abstract (via PubMed efetch), Acadia, Taysha and Neurogene releases, Fintepla and Itvisma labels, and ClinicalTrials.gov records. TSHA-102 Part A numbers (n=12 milestone and Revised Motor Behavior Assessment figures, liver, CSF and fever rates, the Grade 2 neuropathy case) come from the company record and were not visible in the releases I opened, so treat them as company-reported and not independently re-confirmed. The NGN-401 patient death at 3E15 vg is not in any release read; the registry shows only that arm as discontinued, and my November 2024 recollection is unverified. ClinicalTrials.gov lists 33 estimated patients for Embolden while the company says 25 dosed; 25 is used. Metrics are left out: only trofinetide (-3.2 points, peer reviewed) and NA-921 (company-reported, no p-value or placebo-adjusted figure) have placebo-controlled RSBQ data, NTI164 is open-label, fenfluramine has no data, and both gene therapies use milestone endpoints against baseline. NA-921 data are a company press release relayed by trade press; the Phase 3 start date was still an estimate in a record last verified March 2026. Generic timing (NCE-1 filing March 2027, orphan exclusivity to about March 2030) is inferred from FDA rules and was not confirmed in an Acadia filing; patent dates (July 2036, March 2041 with pediatric exclusivity) are company statements. Daybue Stix approval date (12 Dec 2025) is taken from Acadia release summaries, not the FDA letter. Left out: Anavex blarcamesine (Phase 2/3 NCT04304482, n=92, completed 2023, no results posted; outcome not verified), Ionis ION440 (MECP2 duplication syndrome, a different disease), early or academic studies (Guangzhou intrathecal AAV-MECP2 Early Phase 1, Unravel vorinostat Phase 1, antioxidant cocktail, mirtazapine, lamivudine).",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "RSBQ total score, change from baseline at week 12, placebo-adjusted: -3.2 points (RSBQ total score, 0 to 90; difference in LS-mean change, drug minus placebo) (Trofinetide (Daybue), LAVENDER Phase 3 (NCT04181723), 12 weeks, twice-daily weight-banded oral dosing, 187 females aged 5 to 20 randomized (trofinetide 93, placebo 94; 91 and 93 in the posted RSBQ analysis). RSBQ total score LS-mean change -4.9 (SE 0.94) on trofinetide versus -1.7 (SE 0.90) on placebo; LS-mean difference -3.2 (95% CI -5.7 to -0.6, p=0.018) in the DailyMed label, versus -3.1 (SE 1.30, p=0.0175, Cohen's d 0.37) in the Nature Medicine paper and on ClinicalTrials.gov. The -3.2 is kept for consistency with the class record and the label.)",
+  "notComparable": [
+   {
+    "drug": "NA-921 (Bionetide)",
+    "company": "Biomed Industries, Inc.",
+    "stage": "Phase 2/3 NCT06849973 (completed Jan 2025; registry n=187, company release n=173: 86 NA-921, 87 placebo), 12 weeks, twice-daily oral solution 20 to 40 mL by weight; confirmatory Phase 3 NCT06840496 (n=210) recruiting with an estimated start of 30 Sep 2026 in a record last verified March 2026",
+    "why": "The 16 Jul 2026 company release (not peer reviewed, no results posted on ClinicalTrials.gov) reports only the two arm LS-mean changes (-5.5 vs -1.6, p=0.001), not a placebo-adjusted difference. A difference computed from rounded arm means is not a number any source states (for trofinetide the same subtraction gives -3.2 whereas the paper's difference is -3.1), and the release is internally inconsistent with the registry and earlier coverage (173 vs 187 patients, 24% vs 14% diarrhea, 35.7% Daybue discontinuation vs 19% in the label), so no value is filed."
+   },
+   {
+    "drug": "blarcamesine (ANAVEX 2-73)",
+    "company": "Anavex Life Sciences",
+    "stage": "Phase 2/3 pediatric NCT04304482 (n=92, ages 5 to 17, completed, no results posted); adult Phase 3 NCT03941444 (n=33, ages 18 to 45, completed, no results posted); adult Phase 2 NCT03758924 (n=31, completed, no results posted)",
+    "why": "The 2024 Global Genes report says the pediatric study missed its CGI-I primary endpoint and showed improvement on RSBQ, but no placebo-adjusted RSBQ number appears in any page opened, and no results are posted on ClinicalTrials.gov."
+   },
+   {
+    "drug": "lamivudine",
+    "company": "Universidade Estadual do Ceara (investigator-sponsored)",
+    "stage": "Phase 2 NCT07640503 (n=10), registry start 5 Nov 2025, enrolling by invitation, primary completion estimated June 2027",
+    "why": "No results reported; the registered outcomes (RARS and RSBQ at weeks 24 and 52 versus baseline) describe a baseline-controlled design, not a placebo-adjusted RSBQ difference."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "NA-921",
+    "why": "Value -3.9 (RSBQ week 12, placebo-adjusted) dropped: the 16 Jul 2026 company release gives only arm LS means (-5.5 vs -1.6, p=0.001), so -3.9 is the draft's own subtraction of rounded means, not a stated figure (the same subtraction for trofinetide gives -3.2 while the paper's difference is -3.1). The release is unreviewed and conflicts with the registry and earlier coverage (173 vs 187 patients, 24% vs 14% diarrhea, 35.7% Daybue discontinuation vs 19% in the label), and gives no dose."
+   },
+   {
+    "drug": "leriglitazone",
+    "why": "notComparable entry dropped: the Phase 2a TREE study in Rett could not be found on ClinicalTrials.gov (leriglitazone searches returned only adrenoleukodystrophy and Friedreich ataxia studies), so the stage and status in the draft could not be confirmed."
+   }
+  ],
+  "notes": "Class record has no metrics; the draft's metric is kept (RSBQ total score, week 12, placebo-adjusted, the co-primary endpoint of LAVENDER). Checked: the LAVENDER arm LS means (-4.9 vs -1.7), CI (-5.7 to -0.6) and p-value are confirmed in the label, paper and registry, but the paper and ClinicalTrials.gov give the difference as -3.1 while the label gives -3.2; the draft wrongly said -3.2 came from the publication and cited the PubMed abstract, which states only the two means. -3.2 is retained to match the class record and the label, with the discrepancy flagged. The NA-921 value of -3.9 was dropped: the company release states only the arm means, the difference is the draft's own subtraction, and the release conflicts with the registry and earlier coverage; it is a company press release with no peer review and no dose in the release. The lamivudine start date was wrong in the draft (registry shows 5 Nov 2025, not April 2026). The leriglitazone TREE entry was dropped because no Rett record for it could be found on ClinicalTrials.gov. The Rett Syndrome News, IRSF, Anavex quarterly and ClinicalTrials.gov list-page sources were removed from the list because they were not opened in this check. No additions: no unapproved Phase 2 drug has a confirmable placebo-adjusted RSBQ week-12 number, and no new drugs were added."
+ }
+}

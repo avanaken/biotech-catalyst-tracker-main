@@ -1,0 +1,399 @@
+{
+ "id": "retinal-vascular-disease",
+ "drugToBeat": {
+  "drug": "aflibercept 2 mg (Eylea)",
+  "company": "Regeneron (ex-US: Bayer)",
+  "why": "It is the approved reference standard with the strongest data (VIEW1/2, VIVID/VISTA, COPERNICUS/GALILEO) and the active comparator in nearly every pivotal trial in the class, including DAYBREAK and ALTO; its durable successors Eylea HD (US Q3 sales $699M, +62%) and Vabysmo set the dosing bar a challenger must also clear."
+ },
+ "incumbentFlaw": "Aflibercept 2 mg needs an injection every 8 weeks after three monthly loads (about 6 to 7 visits a year), and every 4 weeks in RVO. It is also losing price and share: US Eylea 2 mg sales fell 41% to $400M in Q3 2026 as Eylea HD, Vabysmo (up to every 16 weeks) and biosimilars (Pavblu $300M, +41%, on an 18% lower net price) take volume. Its efficacy is not the weak point: no drug has beaten it on vision in a randomized trial (aflibercept 2 mg was +7.6 letters in DAYBREAK, +7.0 in PULSAR).",
+ "scores": [
+  {
+   "drug": "aflibercept 2 mg (Eylea)",
+   "company": "Regeneron",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 2,
+   "evidence": 5,
+   "note": "+7.6 letters in DAYBREAK every 8 weeks; the comparator that no challenger has beaten on vision, but it needs injections every 8 weeks."
+  },
+  {
+   "drug": "aflibercept 8 mg (Eylea HD)",
+   "company": "Regeneron",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "PULSAR: +6.1 letters at every 12 weeks and +5.9 at every 16 weeks versus +7.0 for 2 mg, non-inferior on a 4-letter margin; label allows every 20 weeks after one year."
+  },
+  {
+   "drug": "faricimab (Vabysmo)",
+   "company": "Roche",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "TENAYA/LUCERNE: +5.8 and +6.6 letters versus +5.1 and +6.6 for aflibercept; 45% on every 16 weeks at week 48 (label)."
+  },
+  {
+   "drug": "tarcocimab tedromer (Zenkuda), wet AMD",
+   "company": "Kodiak Sciences",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "DAYBREAK: +7.2 versus +7.6 letters (non-inferior, margin undisclosed), 54% on six-month dosing, 0% inflammation; mean injection count and year-2 data unpublished."
+  },
+  {
+   "drug": "tarcocimab tedromer (Zenkuda), RVO",
+   "company": "Kodiak Sciences",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "BEACON (older formulation): +13.0 versus +15.5 letters, difference -2.5 (95% CI -4.24 to -0.71); serious adverse events 12.7% versus 8.1%."
+  },
+  {
+   "drug": "tarcocimab tedromer (Zenkuda), DR",
+   "company": "Kodiak Sciences",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "GLOW2 versus sham: 62.5% versus 3.3% with 2-step DRSS gain at week 48, five injections in year 1; no vision benefit shown."
+  },
+  {
+   "drug": "tabirafusp tedromer (KSI-501), DME",
+   "company": "Kodiak Sciences",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "No DME data; in wet AMD DAYBREAK it gave +6.3 versus +7.6 letters with 0.4% inflammation; ALTO (n=910) has primary completion est. Aug 2028."
+  },
+  {
+   "drug": "axitinib implant (Axpaxli)",
+   "company": "Ocular Therapeutix",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "SOL-1: 74.1% versus 55.8% kept vision (loss under 15 letters) at week 36 against a single aflibercept dose; mean letters not disclosed; SOL-R is the regimen-matched test."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "DAYBREAK (NCT06556368)",
+   "comparison": "Tarcocimab tedromer 5 mg (every 4 to 24 weeks) and tabirafusp tedromer 5 mg versus aflibercept 2 mg every 8 weeks, treatment-naive wet AMD, n=667",
+   "status": "Primary completion 2026-09-02 (registry); topline released 28 Sep 2026; no registry results posted",
+   "readout": "Sep 2026 (topline); full data not yet published",
+   "result": "Tarcocimab +7.2 versus +7.6 letters for aflibercept at week 48 (non-inferiority p=0.0007, margin undisclosed); tabirafusp +6.3 (p=0.0036). Neither beat aflibercept on vision; 54% on tarcocimab were at six-month dosing.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06556368"
+  },
+  {
+   "trial": "BEACON (NCT04592419)",
+   "comparison": "Tarcocimab tedromer versus aflibercept 2 mg, RVO macular edema, n=568",
+   "status": "Completed (primary completion June 2022, older formulation)",
+   "readout": "Completed",
+   "result": "Week 24: +13.0 versus +15.5 letters, difference -2.5 (95% CI -4.24 to -0.71); non-inferior within 4.5 letters; serious adverse events 12.7% versus 8.1%.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04592419"
+  },
+  {
+   "trial": "ALTO (NCT07734844)",
+   "comparison": "Tabirafusp tedromer (every 8 weeks or every 4 to 24 weeks) versus aflibercept 2 mg every 8 weeks, DME, n=910 estimated",
+   "status": "Recruiting (started 3 Aug 2026)",
+   "readout": "Primary completion est. 31 Aug 2028",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07734844"
+  },
+  {
+   "trial": "PULSAR, PHOTON, QUASAR (registry ids not checked this session)",
+   "comparison": "Aflibercept 8 mg versus aflibercept 2 mg: wet AMD (n=1,009), DME/DR (n=658), RVO (n=892)",
+   "status": "Completed",
+   "readout": "Completed; PULSAR 96-week post hoc published",
+   "result": "PULSAR week 48: +6.1 (every 12 weeks) and +5.9 (every 16 weeks) versus +7.0 letters, non-inferior on a 4-letter margin; QUASAR week 36: +17.0 and +17.9 versus +17.1.",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86d8848b-111b-4da9-8957-7cccef1b8f66"
+  },
+  {
+   "trial": "TENAYA (NCT03823287) and LUCERNE (NCT03823300)",
+   "comparison": "Faricimab versus aflibercept 2 mg, wet AMD, about 670 each",
+   "status": "Completed",
+   "readout": "Completed (primary completion Oct 2020)",
+   "result": "Average of weeks 40, 44, 48: +5.8 and +6.6 versus +5.1 and +6.6 letters; non-inferior; 45% on every 16 weeks at week 48.",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04cc9ef7-c02a-4e92-a655-0062674e8487"
+  },
+  {
+   "trial": "YOSEMITE (NCT03622580) and RHINE (NCT03622593)",
+   "comparison": "Faricimab versus aflibercept 2 mg, DME, about 940 each",
+   "status": "Completed",
+   "readout": "Completed (primary completion Oct 2020)",
+   "result": "Year 1: +10.7 to +11.8 letters versus +10.3 to +10.9 (from the pivotal publications, unverified on the label); non-inferior.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03622580"
+  },
+  {
+   "trial": "BALATON and COMINO (COMINO NCT04740931)",
+   "comparison": "Faricimab versus aflibercept 2 mg, RVO macular edema",
+   "status": "Completed (COMINO enrolled 729)",
+   "readout": "Completed (primary completion Aug 2022)",
+   "result": "Week 24: +16.9 versus +17.3 to +17.5 letters; non-inferior.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04740931"
+  },
+  {
+   "trial": "VIEW1 and VIEW2 (registry ids not checked)",
+   "comparison": "Aflibercept 2 mg versus ranibizumab, wet AMD, about 1,200 each",
+   "status": "Completed",
+   "readout": "Completed",
+   "result": "Week 52: +7.9 and +8.9 versus +8.1 and +9.4 letters; non-inferior.",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f96cfd69-da34-41ee-90a9-610a4655cd1c"
+  },
+  {
+   "trial": "SOL-1 (NCT06223958)",
+   "comparison": "Axitinib implant (Axpaxli) versus one aflibercept 2 mg dose after two loads, treatment-naive wet AMD, n=344",
+   "status": "Primary completion 2026-04-29 (registry); week 52 data released Feb 2026",
+   "readout": "Feb 2026 (topline)",
+   "result": "Vision maintained (loss under 15 letters) 74.1% versus 55.8% at week 36 (p=0.0006) and 65.9% versus 44.2% at week 52; mean letter change not reported; lenient endpoint against a single dose.",
+   "sourceUrl": "https://www.biospace.com/press-releases/ocular-therapeutix-reports-positive-results-from-landmark-sol-1-phase-3-superiority-trial-in-wet-amd"
+  },
+  {
+   "trial": "SOL-R (NCT06495918)",
+   "comparison": "Axitinib implant every 24 weeks versus aflibercept 2 mg every 8 weeks, with a third arm of aflibercept 8 mg every 24 weeks for masking, wet AMD",
+   "status": "Active, not recruiting; registry n=825 estimated, Ocular release says 631 randomized (company record says 640); registry primary completion 2027-01-08",
+   "readout": "Q1 2028 per Ocular Q3 2026 release (earlier guidance Q1 2027); primary endpoint timing differs between sources",
+   "result": "Not yet reported; non-inferiority margin -4.5 letters versus aflibercept 2 mg.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06495918"
+  },
+  {
+   "trial": "LUGANO and LUCIA (LUCIA NCT06683742)",
+   "comparison": "Vorolanib insert (Duravyu) every 24 weeks versus aflibercept 2 mg every 8 weeks, wet AMD, n=432 and 475",
+   "status": "Completed primary analyses; wet AMD trials being ended early",
+   "readout": "LUGANO 17 Aug 2026; LUCIA 19 Oct 2026",
+   "result": "Non-inferiority not established in either trial (letter values not disclosed); treatment burden down 42% and 38%.",
+   "sourceUrl": "https://www.stocktitan.net/news/EYPT/eye-point-announces-topline-results-from-lucia-the-second-pivotal-pya6z125y3nc.html"
+  },
+  {
+   "trial": "ASCENT (NCT05407636) and ATMOSPHERE (NCT04704921)",
+   "comparison": "ABBV-RGX-314 gene therapy (two doses) versus aflibercept 2 mg every 8 weeks (ASCENT, n=735) or monthly ranibizumab (ATMOSPHERE, n=671), wet AMD",
+   "status": "ASCENT primary completion 2026-10-20 (actual); topline pending",
+   "readout": "Q4 2026 guided",
+   "result": "Not yet reported; ASCENT tests non-inferiority on BCVA at week 54.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05407636"
+  },
+  {
+   "trial": "ARTEMIS (NCT06856577) and AQUARIUS (NCT07482176)",
+   "comparison": "Ixo-vec single injection versus aflibercept 2 mg every 8 weeks, wet AMD, n=311 and 534",
+   "status": "ARTEMIS active, not recruiting; AQUARIUS recruiting",
+   "readout": "ARTEMIS primary completion est. 22 Dec 2026, topline guided Q1 2027; AQUARIUS est. Nov 2027",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06856577"
+  },
+  {
+   "trial": "4FRONT-1 and 4FRONT-2 (4FRONT-2 NCT07064759)",
+   "comparison": "4D-150 single injection versus aflibercept 2 mg, wet AMD, n=523 and 531",
+   "status": "Recruiting or enrolled; 4FRONT-2 registry n=480 estimated",
+   "readout": "4FRONT-1 Q2 2027; 4FRONT-2 H2 2027",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07064759"
+  },
+  {
+   "trial": "BRUNELLO, remigromig (NCT06571045)",
+   "comparison": "Remigromig (EYE103) low and high dose versus ranibizumab 0.5 mg, DME, n=984",
+   "status": "Active, not recruiting; primary completion 2026-07-14 (actual); second trial due Jan 2027",
+   "readout": "Topline not yet seen as of 25 Nov 2026",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06571045"
+  },
+  {
+   "trial": "COMO (NCT07449936) and CAPRI",
+   "comparison": "Vorolanib insert (Duravyu) versus aflibercept 2 mg, DME, over 550 patients combined",
+   "status": "COMO active, not recruiting; primary completion est. Oct 2027",
+   "readout": "Early Q4 2027",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07449936"
+  },
+  {
+   "trial": "IBI302 (NCT05972473 wet AMD; NCT06908876 DME)",
+   "comparison": "IBI302 versus aflibercept in wet AMD (n=600, est. primary completion Feb 2027); IBI302 versus faricimab in DME (n=150, est. Dec 2026)",
+   "status": "Active, not recruiting",
+   "readout": "Dec 2026 to Feb 2027 (registry estimates)",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06908876"
+  },
+  {
+   "trial": "MK-8748 Phase 3 programme (NCT07496567, NCT07705555, NCT07705607, NCT07951515)",
+   "comparison": "Merck MK-8748 versus aflibercept in wet AMD, DME and RVO, 960 to 1,188 patients each",
+   "status": "Recruiting or not yet recruiting",
+   "readout": "Primary completion est. Jul 2028 to Nov 2029",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07496567"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "KOD",
+   "assetId": "zenkuda-wet-amd",
+   "drug": "tarcocimab tedromer (Zenkuda), wet AMD",
+   "status": "Possible candidate",
+   "evidenceGrade": "Head-to-head trial",
+   "edge": "Durability: 54% of patients reached six-month dosing in DAYBREAK versus 45% on every 16 weeks for Vabysmo (label), with 0% intraocular inflammation and vision matching aflibercept (+7.2 versus +7.6 letters).",
+   "against": "aflibercept 2 mg (Eylea); the durable bar is Eylea HD and Vabysmo",
+   "proofEvent": "FDA decision on the three-indication BLA (not yet announced as submitted), plus disclosure of the non-inferiority margin, mean injection count and year-2 durability. DAYBREAK shows parity on vision, not a win, and no trial compares it with Eylea HD or Vabysmo.",
+   "proofDate": "2027-12-15",
+   "proofDateLabel": "FDA decision estimated Dec 2027",
+   "whatWouldDisprove": "Published injection counts close to Eylea HD or Vabysmo (about 6 to 7 per year), a wide non-inferiority margin, an FDA request for more data, or loss of the six-month share in year 2."
+  },
+  {
+   "ticker": "KOD",
+   "assetId": "zenkuda-diabetic-retinopathy",
+   "drug": "tarcocimab tedromer (Zenkuda), diabetic retinopathy",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Lightest regimen with Phase 3 data (five injections in year 1, then every six months); GLOW2 62.5% versus 3.3% sham with 2-step DRSS gain and 85% fewer sight-threatening events.",
+   "against": "aflibercept 2 mg (Eylea, DR label; PANORAMA 65.2% on every 16 weeks, 79.9% on every 8 weeks versus 15.0% sham)",
+   "proofEvent": "FDA decision on the DR indication in the same BLA, then two-year data or payer coverage; Axpaxli's HELIOS-3 (annual implant, registry est. Mar 2027) is the competing test.",
+   "proofDate": "2027-12-15",
+   "proofDateLabel": "FDA decision estimated Dec 2027",
+   "whatWouldDisprove": "No vision benefit (a Nov 2026 meta-analysis found +0.87 letters at 1 year, judged not meaningful) leaves DR undertreated; a HELIOS-3 win for a once-a-year implant or an FDA label without a clear clinical benefit would end the claim."
+  },
+  {
+   "ticker": "KOD",
+   "assetId": "ksi-501-dme",
+   "drug": "tabirafusp tedromer (KSI-501), diabetic macular edema",
+   "status": "Too early to tell",
+   "evidenceGrade": "Mechanism only",
+   "edge": "Only IL-6 plus VEGF bispecific in late-stage retina; the bet is added benefit in inflammatory DME, but no DME efficacy data exist and wet AMD showed +6.3 versus +7.6 letters for aflibercept.",
+   "against": "aflibercept 2 mg (Eylea); DME bar is Vabysmo and Eylea HD (about +10 to +12 letters at year 1)",
+   "proofEvent": "ALTO (NCT07734844, n=910) topline: BCVA change at week 52 versus aflibercept 2 mg, tested for non-inferiority then superiority.",
+   "proofDate": "2028-08-31",
+   "proofDateLabel": "ALTO primary completion est. Aug 2028; topline later",
+   "whatWouldDisprove": "ALTO showing only non-inferiority or fewer letters than aflibercept, so IL-6 blockade adds nothing over VEGF blockade.",
+   "note": ""
+  },
+  {
+   "ticker": "KOD",
+   "assetId": "zenkuda-rvo",
+   "drug": "tarcocimab tedromer (Zenkuda), retinal vein occlusion",
+   "status": "Not a candidate",
+   "evidenceGrade": "Head-to-head trial",
+   "edge": "Fewer injections in year 1 (78% got five or fewer doses), but BEACON on the older formulation gave 2.5 fewer letters than aflibercept (+13.0 versus +15.5).",
+   "against": "aflibercept 2 mg (Eylea); Eylea HD and Vabysmo already hold RVO labels with gaps of -0.1 to +0.8 and -0.4 to -0.6 letters",
+   "proofEvent": "A repeat RVO study on the commercial formulation matching aflibercept letters (none registered or dated), or FDA's view of RVO in the Dec 2027 BLA decision.",
+   "proofDate": "",
+   "proofDateLabel": "No dated event; BLA decision est. Dec 2027",
+   "whatWouldDisprove": "Already shown: the week 24 difference of -2.5 letters (95% CI -4.24 to -0.71) is statistically worse than aflibercept, with serious adverse events of 12.7% versus 8.1%."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "aflibercept 8 mg (Eylea HD)",
+   "company": "Regeneron",
+   "why": "The incumbent durable option: three Phase 3 wins versus 2 mg (PULSAR, PHOTON, QUASAR), a label in all four indications, every 12 to 16 weeks dosing (every 20 weeks after one year) and US Q3 2026 sales of $699M (+62%). An indirect network meta-analysis found fewer injections than faricimab over 2 years with no BCVA difference."
+  },
+  {
+   "drug": "faricimab (Vabysmo)",
+   "company": "Roche",
+   "why": "Largest-selling brand in the class (about CHF 4.3B annualised) with up to every 16 weeks dosing and a different mechanism (VEGF-A plus Ang-2); a matching-adjusted comparison showed a larger 12-week retinal thickness drop than aflibercept 8 mg (-17 micrometres), but no vision difference and no direct trial."
+  },
+  {
+   "drug": "axitinib implant (Axpaxli)",
+   "company": "Ocular Therapeutix",
+   "why": "First TKI depot with a positive Phase 3 (SOL-1: 74.1% versus 55.8% vision maintained at week 36) and six-month dosing; NDA planned Q4 2026, but SOL-1 used a lenient endpoint against a single aflibercept dose, and SOL-R (Q1 2028) is the regimen-matched test."
+  },
+  {
+   "drug": "surabgene lomparvovec (ABBV-RGX-314)",
+   "company": "AbbVie / REGENXBIO",
+   "why": "One-time subretinal gene therapy with two pivotal trials versus aflibercept and ranibizumab (ASCENT primary completion 20 Oct 2026, ATMOSPHERE Dec 2026); a non-inferior result with no repeat injections would beat every injectable on burden, at the cost of surgery."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov: DAYBREAK (NCT06556368)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06556368"
+  },
+  {
+   "name": "ClinicalTrials.gov: ALTO (NCT07734844)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07734844"
+  },
+  {
+   "name": "ClinicalTrials.gov: SOL-R, OTX-TKI versus aflibercept 2 mg and 8 mg (NCT06495918)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06495918"
+  },
+  {
+   "name": "ClinicalTrials.gov: remigromig versus ranibizumab, DME (NCT06571045)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06571045"
+  },
+  {
+   "name": "ClinicalTrials.gov: ASCENT, ABBV-RGX-314 (NCT05407636)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05407636"
+  },
+  {
+   "name": "ClinicalTrials.gov: faricimab studies listing (no aflibercept 8 mg arm found)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=faricimab"
+  },
+  {
+   "name": "ClinicalTrials.gov: aflibercept macular disease studies listing",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=aflibercept&query.cond=macular"
+  },
+  {
+   "name": "Kodiak Sciences news index (DAYBREAK topline 28 Sep 2026, Q3 results 12 Nov 2026)",
+   "date": "2026-11-12",
+   "url": "https://www.stocktitan.net/news/KOD/"
+  },
+  {
+   "name": "Ocular Therapeutix SOL-1 topline release (includes SOL-R design)",
+   "date": "2026-02-17",
+   "url": "https://www.biospace.com/press-releases/ocular-therapeutix-reports-positive-results-from-landmark-sol-1-phase-3-superiority-trial-in-wet-amd"
+  },
+  {
+   "name": "PubMed 42332210: Summary of aflibercept 8 mg versus faricimab treat-and-extend network meta-analysis",
+   "date": "2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42332210/"
+  },
+  {
+   "name": "PubMed 42139166: Matching-adjusted comparison of faricimab and aflibercept 8 mg",
+   "date": "2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42139166/"
+  },
+  {
+   "name": "PubMed 43072646: Anti-VEGF for NPDR systematic review and meta-analysis",
+   "date": "2026-11-23",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43072646/"
+  },
+  {
+   "name": "EYLEA HD prescribing information (DailyMed)",
+   "date": "2026-04-10",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86d8848b-111b-4da9-8957-7cccef1b8f66"
+  },
+  {
+   "name": "VABYSMO prescribing information (DailyMed)",
+   "date": "2026-04-22",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04cc9ef7-c02a-4e92-a655-0062674e8487"
+  },
+  {
+   "name": "EYLEA prescribing information (DailyMed)",
+   "date": "2026-07-07",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f96cfd69-da34-41ee-90a9-610a4655cd1c"
+  },
+  {
+   "name": "EyePoint LUCIA topline release",
+   "date": "2026-10-19",
+   "url": "https://www.stocktitan.net/news/EYPT/eye-point-announces-topline-results-from-lucia-the-second-pivotal-pya6z125y3nc.html"
+  }
+ ],
+ "notes": "No tracked drug is best in class. No randomized trial compares two branded durable agents directly: the registry shows no faricimab versus aflibercept 8 mg trial, and no trial pits tarcocimab or tabirafusp against Eylea HD or Vabysmo. Every pivotal trial uses aflibercept 2 mg as comparator, so all comparisons between durable drugs are cross-trial or indirect, and the one indirect network meta-analysis (Friedman 2025, Ophthalmol Ther) found fewer injections for aflibercept 8 mg than faricimab with no BCVA difference; its numbers were not retrievable and tarcocimab is not in it. DAYBREAK registry record has no posted results and no stated margin, and the letter values (+7.2, +6.3, +7.6) come from the class record, not a primary release I could open; injection counts are undisclosed, so the six-month claim is unverified against Eylea HD and Vabysmo. Kodiak's BLA was not confirmed as submitted as of 25 Nov 2026. SOL-R sizes and timing conflict across sources (registry n=825 with an aflibercept 8 mg arm and week 48 primary endpoint; Ocular release n=631 and week 56; class record n=640 and week 40, topline Q1 2028); treat as unverified. Registry tables for trials I did not open individually (MK-8748, IBI302, 4FRONT-2, COMO) were read in summary, so enrollment and dates are indicative; registry ids for PULSAR, PHOTON, QUASAR, VIEW, BALATON, LUGANO, CAPRI and 4FRONT-1 were not checked. Drug to beat is aflibercept 2 mg because it is the comparator in all head-to-head trials; if the tracker prefers the durable bar, use Eylea HD, which would make Zenkuda's durability edge smaller. Score rows for the tarcocimab indications are separate because RVO, DR and wet AMD profiles differ.",
+ "_challenged": false,
+ "_changes": []
+}

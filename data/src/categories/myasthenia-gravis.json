@@ -1,0 +1,625 @@
+{
+ "id": "myasthenia-gravis",
+ "name": "Myasthenia gravis (generalized and ocular)",
+ "area": "Immunology and inflammation",
+ "definition": "Myasthenia gravis (MG) is an autoimmune disease in which antibodies, mostly against the acetylcholine receptor (AChR) or muscle-specific kinase (MuSK), block nerve-to-muscle signaling and cause fluctuating weakness. Generalized MG (gMG) affects eye, bulbar, limb and respiratory muscles; ocular MG (oMG) is confined to the eyelids and eye muscles (ptosis, double vision).",
+ "epidemiology": "Roughly 60,000 to 80,000 people in the US and a similar number in Europe have diagnosed MG; most eventually generalize and perhaps 15% stay ocular-only (patient-group and company estimates, unverified). About 80% of gMG patients are AChR antibody positive and 5 to 8% MuSK positive, with the rest seronegative; roughly 10 to 15% are refractory to conventional therapy (unverified).",
+ "standardOfCare": "First-line care is pyridostigmine plus corticosteroids, with azathioprine or mycophenolate as steroid-sparing agents, thymectomy in suitable AChR-positive patients, and intravenous immunoglobulin (IVIG) or plasma exchange for crises. Targeted add-ons are now used earlier: neonatal Fc receptor (FcRn) blockers (efgartigimod, rozanolixizumab, nipocalimab), C5 complement inhibitors (eculizumab, ravulizumab, zilucoplan, and new in November 2026 gefurulimab and cemdisiran) and the CD19 antibody inebilizumab. No targeted drug is approved for ocular-only MG; efgartigimod has a supplemental biologics license application (sBLA) in review.",
+ "standardOfCareShort": "Vyvgart, Ultomiris, Soliris, Rystiggo, Imaavy, Uplizna",
+ "marketSize": "Efgartigimod (Vyvgart and Vyvgart Hytrulo) had net sales of $4,534m in the first nine months of 2026 ($1,721m in Q3, up 54%), covering MG and chronic inflammatory demyelinating polyneuropathy (CIDP). Uplizna had $451m in Q3 2026 across all indications; UCB's Rystiggo and Zilbrysq had EUR 192m and EUR 139m in H1 2026; Ultomiris ($4,016m) and Soliris ($1,076m) in 9M 2026 are carried over from the prior version and were not re-verified (unverified). The MG-only split is not disclosed for most products.",
+ "unmetNeed": "Placebo-adjusted gains on the MG-ADL (Myasthenia Gravis Activities of Daily Living) score for approved drugs are only 1.5 to 2.6 points in controlled trials, many patients plateau short of minimal symptom expression, and complement drugs carry a meningococcal boxed warning. There is no approved targeted therapy for ocular MG and little head-to-head evidence between mechanisms.",
+ "drugs": [
+  {
+   "drug": "telitacicept",
+   "brand": "Tai'ai (China); none in the US",
+   "company": "Vor Biopharma (RemeGen in Greater China)",
+   "ticker": "VOR",
+   "tracked": true,
+   "trackedTicker": "VOR",
+   "mechanism": "TACI-Fc fusion protein that neutralizes BAFF and APRIL, reducing autoreactive B cells, plasma cells and autoantibodies",
+   "modality": "Fusion protein",
+   "status": "Phase 3",
+   "statusDetail": "Approved in China for AChR-positive gMG in May 2025; global Phase 3 UPSTREAM MG fully enrolled (191 patients, 8 Sep 2026), topline 24-week data H1 2027 (ClinicalTrials.gov primary completion March 2027); ocular Phase 3 first patient H1 2027",
+   "dosing": "Subcutaneous, weekly (240 mg in the China Phase 3; UPSTREAM dose not listed in the registry)",
+   "keyTrial": "China Phase 3 (n=114, AChR+ gMG, 240 mg weekly vs placebo, 24 weeks); UPSTREAM MG (NCT06456580, n=191, AChR or MuSK positive, vs placebo, primary endpoint MG-ADL change at week 24, 15 countries) ongoing",
+   "efficacy": "China Phase 3 at week 24: MG-ADL change -5.74 vs -0.91 for placebo (difference 4.83, p<0.001); Quantitative Myasthenia Gravis (QMG) score -8.66 vs -2.27; MG-ADL responders (3 points or more) 98.1% vs 12.0%. At week 48, continuously treated patients were at -7.5 MG-ADL; there are no non-Chinese controlled data, and the trial has no journal publication (company-reported).",
+   "safety": "China Phase 3: any adverse event 86.0% vs 82.5% placebo, infections 45.6% vs 59.6%, serious adverse events 7.0% vs 10.5%, no new signals through 48 weeks. In other indications injection-site reactions reached 56.0% vs 18.9% (IgA nephropathy, TELIGAN) and reduced IgG was seen in 15.6% vs 1.2% (lupus); no clinical holds found.",
+   "differentiation": "A dual BAFF and APRIL blocker acting on B cells and plasma cells, with the largest placebo-adjusted MG-ADL gain reported in the class, though from one China-only trial with a very low placebo response.",
+   "annualSalesUSDm": 0,
+   "salesYear": "No US sales; China sales not verified",
+   "sourceUrl": "https://www.stocktitan.net/news/VOR/"
+  },
+  {
+   "drug": "efgartigimod alfa",
+   "brand": "Vyvgart (IV), Vyvgart Hytrulo (SC)",
+   "company": "argenx",
+   "ticker": "ARGX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "FcRn blocker (human IgG1 Fc fragment) that lowers IgG and pathogenic autoantibodies",
+   "modality": "Antibody Fc fragment",
+   "status": "Approved",
+   "statusDetail": "Approved 2021 (IV) and 2023 (SC) per the labels; FDA expanded both to all adult gMG regardless of antibody status on 8 May 2026 (argenx release); ocular MG sBLA submitted with no decision date disclosed; pediatric gMG PDUFA Feb 2027",
+   "dosing": "IV 10 mg/kg weekly for 4 weeks per cycle, or SC 1,000 to 1,008 mg weekly for 4 weeks per cycle (prefilled syringe for self-injection); later cycles by clinical evaluation",
+   "keyTrial": "ADAPT (NCT03669588, n=167, 129 AChR+, IV vs placebo, 26 weeks); ADAPT SERON (NCT06298552, n=119, AChR-negative); ADAPT OCULUS (NCT06558279, n=141, ocular MG, SC vs placebo, primary endpoint at day 29)",
+   "efficacy": "ADAPT cycle 1 in AChR+ patients: MG-ADL responders 67.7% vs 29.7% and QMG responders 63.1% vs 14.1% (both p<0.0001, label). Seronegative gMG: MG-ADL difference -1.46 at week 4 (p=0.0068, label). Ocular MG: primary endpoint (patient-reported Myasthenia Gravis Impairment Index, MGII, ocular score at day 29) met with p=0.012; the values -4.04 vs -1.99 (difference 2.05) from the draft could not be confirmed (unverified).",
+   "safety": "ADAPT publication: adverse events 77% vs 84% placebo, serious 5% vs 8%, discontinuation 4% in each arm; label: respiratory infection 33% vs 29%, headache 32% vs 29%, urinary tract infection 10% vs 5%. SC injection-site reactions 38%. No boxed warning; IgG lowering requires infection vigilance.",
+   "differentiation": "The class leader with the broadest label (all adult gMG), self-injection and the only targeted drug with positive ocular MG Phase 3 data.",
+   "annualSalesUSDm": 6045,
+   "salesYear": "9M 2026 annualised ($4,534m; MG and CIDP combined; Q3 2026 alone $1,721m)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7104d9e5-9910-47f5-9a93-741ac50f43b6"
+  },
+  {
+   "drug": "rozanolixizumab",
+   "brand": "Rystiggo",
+   "company": "UCB",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "FcRn blocker (humanized IgG4 antibody)",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "Approved 2023 (label; month June from memory, unverified) for AChR+ or MuSK+ gMG; ocular MG Phase 3 (NCT07463521, n=120) primary completion Dec 2028, topline guided for 2029",
+   "dosing": "Weekly subcutaneous infusion for 6 weeks (420 to 840 mg by weight), cycles repeated no sooner than 63 days apart",
+   "keyTrial": "MycarinG (NCT03971422, n=200, AChR+ or MuSK+, 7 mg/kg or 10 mg/kg vs placebo, day 43)",
+   "efficacy": "MG-ADL change at day 43: -3.4 at both doses vs -0.8 placebo (difference -2.6, p<0.001); QMG difference -3.5 (7 mg/kg) and -4.8 (10 mg/kg).",
+   "safety": "Headache 44% vs 19%, diarrhea 20% vs 13%, pyrexia 17% vs 2%, hypersensitivity 11% vs 5%; across 196 treated patients serious infections 4%, 6 discontinuations for infection, 3 pneumonia deaths and one aseptic meningitis case in a gMG patient. No boxed warning.",
+   "differentiation": "Largest placebo-adjusted MG-ADL gain among approved agents and covers MuSK, but it is measured at day 43 rather than 6 months and the 6-week cycle carries a headache burden.",
+   "annualSalesUSDm": 442,
+   "salesYear": "H1 2026 annualised (EUR 192m x2, converted at about 1.15 USD/EUR, assumed rate)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3c0eb8c2-c042-4954-b451-3baa77f5e6d1"
+  },
+  {
+   "drug": "nipocalimab",
+   "brand": "Imaavy",
+   "company": "Johnson & Johnson",
+   "ticker": "JNJ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "FcRn blocker (high-affinity IgG1 antibody)",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "Approved 2025 (label; April from memory, unverified); label covers AChR+ or MuSK+ gMG in adults and patients 12 and older; open-label head-to-head Phase 3b vs efgartigimod (IgG endpoint) primary completion 28 Sep 2027",
+   "dosing": "IV 30 mg/kg once, then 15 mg/kg two weeks later and every 2 weeks",
+   "keyTrial": "Vivacity-MG3 (NCT04951622, n=196 randomized, AChR+, MuSK+ and LRP4+ eligible, vs placebo, mean of weeks 22 and 24)",
+   "efficacy": "MG-ADL mean change -4.7 vs -3.3 placebo (difference -1.5, p=0.002); QMG -4.9 vs -2.1 (difference -2.8, p<0.001).",
+   "safety": "Peripheral edema 12% vs 2%; respiratory tract infection 18% vs 13%; serious infections 7% across study and extension (n=186), with 1% discontinuing for infection. No boxed warning.",
+   "differentiation": "The only FcRn blocker approved down to age 12 for gMG, with a fixed every-2-week IV schedule, but the smallest placebo-adjusted MG-ADL gain in the class on a cross-trial basis.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Marketed; sales not found in sources read (0 is a placeholder, not a reported figure)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8886274c-f2b2-48af-85c1-2f90bfe304b8"
+  },
+  {
+   "drug": "eculizumab",
+   "brand": "Soliris",
+   "company": "AstraZeneca (Alexion)",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "C5 complement inhibitor",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "Approved for AChR+ gMG in adults and children 6 and older (2017 from memory, unverified); sales declining on conversion to Ultomiris and biosimilars",
+   "dosing": "IV 900 mg weekly for 4 weeks, 1,200 mg at week 5, then 1,200 mg every 2 weeks",
+   "keyTrial": "REGAIN (ECU-MG-301, n=125, refractory AChR+ gMG, 62 eculizumab vs 63 placebo, 26 weeks)",
+   "efficacy": "The pre-specified worst-rank MG-ADL primary analysis missed (p=0.0698, publication). Label repeated-measures analysis: MG-ADL change -4.2 vs -2.3 (difference -1.9, p=0.006); QMG -4.6 vs -1.6 (difference -3.0, p=0.001).",
+   "safety": "Boxed warning for meningococcal infection with a Risk Evaluation and Mitigation Strategy (REMS) and vaccination; in REGAIN no deaths or meningococcal infections, headache and upper respiratory infection 16% vs 19% each, MG exacerbation 10% vs 24%. Label adverse-reaction rates for musculoskeletal pain were not re-read (unverified).",
+   "differentiation": "The original complement inhibitor in MG with the longest follow-up, now losing share to Ultomiris and facing biosimilar pressure.",
+   "annualSalesUSDm": 1435,
+   "salesYear": "9M 2026 annualised ($1,076m, down 25%; all indications; not re-verified this round, unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722"
+  },
+  {
+   "drug": "ravulizumab",
+   "brand": "Ultomiris",
+   "company": "AstraZeneca (Alexion)",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Long-acting C5 complement inhibitor",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "Approved for AChR+ gMG (April 2022 from memory, unverified; the label shows 2018 initial approval for other indications)",
+   "dosing": "IV loading dose, then 3,000 to 3,600 mg every 8 weeks by weight",
+   "keyTrial": "CHAMPION-MG (ALXN1210-MG-306, NCT03920293, n=175, AChR+ gMG, 86 ravulizumab vs 89 placebo, 26 weeks)",
+   "efficacy": "MG-ADL change -3.1 vs -1.4 (difference -1.6, p<0.001); QMG -2.8 vs -0.8 (difference -2.0, p<0.001) (label section 14).",
+   "safety": "Boxed warning for meningococcal infection with REMS; serious adverse reactions 23% vs 16%, serious infections at least 9% vs 4%, one fatal COVID-19 pneumonia; diarrhea and upper respiratory infection were the most frequent reactions at 10% or more.",
+   "differentiation": "Every-8-week IV dosing is the least frequent IV schedule among approved agents, but the MG-ADL gain over placebo is modest and the label requires meningococcal vaccination.",
+   "annualSalesUSDm": 5355,
+   "salesYear": "9M 2026 annualised ($4,016m; all indications; not re-verified this round, unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9a590d9-0217-43c7-908d-e62a71279791"
+  },
+  {
+   "drug": "zilucoplan",
+   "brand": "Zilbrysq",
+   "company": "UCB",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "C5 complement inhibitor (macrocyclic peptide)",
+   "modality": "Peptide",
+   "status": "Approved",
+   "statusDetail": "Approved 2023 for AChR+ gMG (label; October from memory, unverified)",
+   "dosing": "Subcutaneous, once daily self-injection (16.6 to 32.4 mg by weight)",
+   "keyTrial": "RAISE (NCT04115293, n=174, AChR+ gMG, vs placebo, 12 weeks)",
+   "efficacy": "MG-ADL change -4.39 vs -2.30 at week 12 (difference -2.09, p<0.001); QMG difference -2.94; MG-ADL responders 73.1% vs 46.1%.",
+   "safety": "Boxed warning for meningococcal infection with REMS; injection-site reactions 29% vs 16%, upper respiratory infection 14% vs 7%, diarrhea 11% vs 2%, lipase increase 7% vs 0%; pancreatic events 3.3% and morphea 5% in the extension.",
+   "differentiation": "The first self-injected C5 inhibitor, with fast onset, but daily dosing and a short 12-week pivotal study.",
+   "annualSalesUSDm": 320,
+   "salesYear": "H1 2026 annualised (EUR 139m x2, converted at about 1.15 USD/EUR, assumed rate)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f1d53d6-e495-4a3a-8bb9-680a15d25034"
+  },
+  {
+   "drug": "inebilizumab",
+   "brand": "Uplizna",
+   "company": "Amgen",
+   "ticker": "AMGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-CD19 B-cell depleting antibody",
+   "modality": "Monoclonal antibody",
+   "status": "Approved",
+   "statusDetail": "Approved for AChR+ or MuSK+ gMG in December 2025 (Wikipedia citing an Amgen release; not confirmed on a page opened here); initial US approval 2020 for other indications",
+   "dosing": "IV 300 mg on day 1 and day 15, then every 6 months, with steroid and antihistamine premedication",
+   "keyTrial": "MINT (NCT04524273, n=238, AChR+ about 80% and MuSK+ about 20%, vs placebo, 26 weeks)",
+   "efficacy": "MG-ADL change -4.2 vs -2.2 (difference -1.9, p<0.0001); QMG -4.8 vs -2.3 (difference -2.5, p=0.0002); MuSK+ subgroup (n=48) MG-ADL difference -2.2 (p=0.0297) but QMG difference -2.3 not significant.",
+   "safety": "Headache 15% vs 7%, infusion reactions 10% vs 6%; IgG below normal in 29% vs 8% at week 26; label warns of hypogammaglobulinemia, serious infections, progressive multifocal leukoencephalopathy and hepatitis B reactivation.",
+   "differentiation": "The least frequent maintenance dosing in the class (twice yearly) and a B-cell mechanism with MuSK data, the closest mechanistic comparator to telitacicept.",
+   "annualSalesUSDm": 1804,
+   "salesYear": "Q3 2026 annualised ($451m, up 191% from $155m; all indications including NMOSD and IgG4-related disease)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=834db232-afb0-4dcf-93e0-009ce8245c20"
+  },
+  {
+   "drug": "gefurulimab",
+   "brand": "Klygefa",
+   "company": "AstraZeneca (Alexion)",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Bispecific nanobody binding C5 and serum albumin (long-acting C5 inhibitor)",
+   "modality": "Nanobody",
+   "status": "Approved",
+   "statusDetail": "FDA approved November 2026 (FDA novel approvals list dated 18 Nov 2026; label published 23 Nov 2026) for AChR+ gMG; Japan Sep 2026 and EU Nov 2026 per Wikipedia (not confirmed on a primary page)",
+   "dosing": "Subcutaneous once weekly self-injection: under 80 kg 600 mg loading then 300 mg weekly; 80 kg or more 900 mg loading then 600 mg weekly",
+   "keyTrial": "PREVAIL (NCT05556096, n=260, AChR+ gMG, 131 gefurulimab vs 129 placebo, 26 weeks)",
+   "efficacy": "MG-ADL change -4.2 vs -2.6 (difference -1.6, p<0.001); QMG -4.5 vs -2.4 (difference -2.1, p<0.001); MG-ADL responders 65.5% vs 52.2% (p=0.037).",
+   "safety": "Boxed warning for meningococcal infection with REMS; injection-site reactions 12% vs 3%, back pain 8% vs 2%; across study and extension (n=253) two fatal infections (dengue, dental-source sepsis) and three serious diverticulitis cases, two with abscess, leading to intestinal perforation.",
+   "differentiation": "Weekly self-injected C5 inhibitor, but it ties ravulizumab for the smallest placebo-adjusted gain among the complement drugs and carries the same boxed warning.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Approved Nov 2026; no sales reported yet",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97c5f200-b851-4d03-ad33-1ecd15089f0f"
+  },
+  {
+   "drug": "cemdisiran",
+   "brand": "Livsayis",
+   "company": "Regeneron",
+   "ticker": "REGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "C5-directed small interfering RNA (GalNAc-conjugated) that lowers liver production of C5",
+   "modality": "siRNA",
+   "status": "Approved",
+   "statusDetail": "FDA approved 18 Nov 2026 (Regeneron release) for AChR+ gMG; EU decision expected H2 2027",
+   "dosing": "Subcutaneous 567 mg once every 3 months, given by a healthcare provider",
+   "keyTrial": "NIMBLE (NCT05070858, 284 randomized across arms; 64 cemdisiran vs 59 placebo in the primary analysis, AChR+ gMG, 24 weeks)",
+   "efficacy": "MG-ADL change -4.5 vs -2.2 (difference -2.3, p=0.0005); QMG -4.2 vs -1.5 (difference -2.8, p=0.0015); MG-ADL responders 76.6% vs 44.1%.",
+   "safety": "Boxed warning for meningococcal infection with REMS; injection-site reactions 8% vs 3%, viral infections 6% vs 4%; serious infections 5% including one fatal infection across study and extension.",
+   "differentiation": "Every-3-month clinic dosing and the largest placebo-adjusted MG-ADL gain among approved drugs measured at 24 to 26 weeks, but it needs clinic administration and carries the complement boxed warning.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Approved Nov 2026; no sales reported yet",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=122beaf9-5add-45ae-9a2e-457af1a7dddf"
+  },
+  {
+   "drug": "imeroprubart (IMVT-1402)",
+   "brand": "",
+   "company": "Immunovant",
+   "ticker": "IMVT",
+   "tracked": true,
+   "trackedTicker": "IMVT",
+   "mechanism": "FcRn blocker (next-generation antibody) that lowers IgG, including AChR and MuSK autoantibodies",
+   "modality": "Monoclonal antibody",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 NCT07039916 recruiting (93 listed sites in 15 countries, 87 recruiting and 6 US sites withdrawn; start May 2025); topline guided for calendar 2027, ClinicalTrials.gov primary completion December 2027 (record updated 13 Nov 2026)",
+   "dosing": "Subcutaneous, once weekly (two doses, 600 mg and 300 mg per the company record; the registry lists only Dose 1 and Dose 2); 12-week placebo-controlled period, then 14 and 52 weeks of active treatment",
+   "keyTrial": "NCT07039916 (n=231 planned, mild to severe antibody-positive gMG, 600 mg or 300 mg weekly vs placebo, randomized 1:1:1, primary endpoint MG-ADL change at week 12)",
+   "efficacy": "No imeroprubart data in MG yet. Read-across from batoclimab (same target, now discontinued) Phase 3 in AChR+ gMG at week 12, as given in the company record and not re-checked: MG-ADL -5.6 on 680 mg and -4.7 on 340 mg vs -3.6 placebo, minimal symptom expression 42%, 31% and 7%, IgG reduction 74% and 64%. In rheumatoid arthritis, 600 mg met the primary endpoint (ACR20 92.5% vs 75.6% at week 28, p=0.0139) and 300 mg did not (p=0.94, per the draft).",
+   "safety": "No MG safety data. In the rheumatoid arthritis trial Period 2 there were no serious adverse events, no Grade 3 or higher events and no adverse-event discontinuations in any arm; Phase 1 showed no or minimal albumin and LDL change (company-reported). The batoclimab Phase 3 release gave no safety numbers.",
+   "differentiation": "A weekly SC FcRn blocker pitched as free of the albumin and cholesterol effects seen with batoclimab, entering as the fourth FcRn option with no MG efficacy data yet to show an edge.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07039916"
+  },
+  {
+   "drug": "Descartes-08",
+   "brand": "",
+   "company": "Cartesian Therapeutics",
+   "ticker": "RNAC",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Autologous mRNA-engineered anti-BCMA CAR T-cell therapy that depletes plasma cells without gene integration",
+   "modality": "Cell therapy",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 AURORA fully enrolled (128 patients); topline Q1 2027 (registry primary completion 30 Dec 2026); BLA filing planned mid-2027",
+   "dosing": "Leukapheresis then infusions (dose and schedule not stated in the registry; about 6 weekly infusions without lymphodepletion per company materials, unverified)",
+   "keyTrial": "AURORA (NCT06799247, n=128, AChR-antibody-positive gMG, vs placebo, primary endpoint MG-ADL responders at month 4)",
+   "efficacy": "No Phase 3 data yet. In a 5-patient retreatment cohort, MG-ADL fell 6.6 points from baseline at month 12 (uncontrolled).",
+   "safety": "No serious adverse events reported in the retreatment cohort (n=5); Phase 3 safety not yet reported.",
+   "differentiation": "A short-course cell therapy aiming for durable remission, the only non-chronic-dosing approach near filing.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06799247"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted change in MG-ADL at the primary endpoint (points, weeks 22 to 26)",
+   "unit": "points",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial comparison limited to trials with a 22 to 26 week primary timepoint; rozanolixizumab (day 43, 2.6 points) and zilucoplan (week 12, 2.09 points) are omitted because their timepoints are much earlier, and efgartigimod because no placebo-adjusted MG-ADL difference was found. Imeroprubart has no MG data and the batoclimab week-12 read-across is too early to plot. The telitacicept trial was China-only, unpublished, with a very low placebo response (-0.91); eculizumab enrolled refractory patients and its figure is the label repeated-measures analysis after the worst-rank primary analysis missed; MuSK patients are included in some trials.",
+   "values": [
+    {
+     "drug": "telitacicept",
+     "value": 4.83,
+     "note": "China Phase 3, n=114, 240 mg weekly, week 24 (-5.74 vs -0.91), company-reported"
+    },
+    {
+     "drug": "cemdisiran",
+     "value": 2.3,
+     "note": "NIMBLE, week 24 (-4.5 vs -2.2), label"
+    },
+    {
+     "drug": "eculizumab",
+     "value": 1.9,
+     "note": "REGAIN, week 26 (-4.2 vs -2.3), refractory patients, label repeated-measures analysis"
+    },
+    {
+     "drug": "inebilizumab",
+     "value": 1.9,
+     "note": "MINT, week 26 (-4.2 vs -2.2), AChR+ and MuSK+, label"
+    },
+    {
+     "drug": "gefurulimab",
+     "value": 1.6,
+     "note": "PREVAIL, week 26 (-4.2 vs -2.6), label"
+    },
+    {
+     "drug": "ravulizumab",
+     "value": 1.6,
+     "note": "CHAMPION-MG, week 26 (-3.1 vs -1.4), label"
+    },
+    {
+     "drug": "nipocalimab",
+     "value": 1.5,
+     "note": "Vivacity-MG3, mean of weeks 22 and 24 (-4.7 vs -3.3), label"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "VOR",
+   "assetId": "telitacicept-generalized-myasthenia-gravis",
+   "drug": "telitacicept",
+   "verdict": "Differentiated",
+   "summary": "The China Phase 3 showed a 4.83-point MG-ADL gain over placebo, about double the best placebo-adjusted gain at 24 to 26 weeks among approved drugs (2.3 for cemdisiran), with serious adverse events no higher than placebo. That is one 114-patient, China-only, unpublished trial with a very low placebo response, so UPSTREAM MG (n=191, topline H1 2027) must confirm it in Western patients before the profile can be called best in class.",
+   "efficacyVs": "-5.74 vs -0.91 at week 24 (difference 4.83) against 1.5 to 2.3 for approved drugs at 22 to 26 weeks; QMG difference 6.4 vs 2.0 to 4.8 for FcRn and complement agents. Cross-trial caution: placebo change was -0.91 here against -1.4 to -3.3 in competitor trials at similar timepoints.",
+   "safetyVs": "Adverse events 86.0% vs 82.5% and serious events 7.0% vs 10.5% for placebo; no boxed warning, unlike the five complement drugs. Injection-site reactions (56.0% vs 18.9% in IgA nephropathy) and reduced IgG are the monitoring points, and the B-cell agent Uplizna carries hypogammaglobulinemia and infection warnings.",
+   "convenienceVs": "Weekly self-injection matches Vyvgart Hytrulo (weekly in 4-week cycles) and Klygefa (weekly), and beats Zilbrysq (daily); it is less convenient than Uplizna (twice yearly) or Livsayis (every 3 months, clinic-given). Speed of onset against FcRn blockers is not characterized in the sources read.",
+   "timingAndCommercial": "Topline H1 2027, so a US filing around late 2027 to 2028 and launch roughly 2028 to 2029 (estimate), after nine targeted MG drugs are approved and about a year ahead of imeroprubart's Phase 3 readout. Vyvgart already runs at about $6bn a year (MG and CIDP), and Vor relies on RemeGen for supply, carries all ex-China costs, and reported $481.6m cash at 30 Sep 2026 with runway into early 2029; the 12 Nov 2026 license amendment added RemeGen's long-acting BAFF and APRIL candidate RC298 (China filing anticipated H1 2027) for about $56m upfront.",
+   "whatWouldChangeView": "A UPSTREAM MG MG-ADL gain over placebo of about 3 points or more with a Western placebo response would confirm the profile and support Best-in-class potential; under 2.5 points or new infection, hypogammaglobulinemia or injection-reaction signals would move it to Comparable."
+  },
+  {
+   "ticker": "VOR",
+   "assetId": "telitacicept-ocular-myasthenia-gravis",
+   "drug": "telitacicept",
+   "verdict": "Too early to call",
+   "summary": "There are no controlled ocular data for telitacicept; the case rests on its gMG results and small retrospective Chinese series. Efgartigimod already has a positive Phase 3 (141 patients) and a filing in review, so it should lead by about three years (estimate).",
+   "efficacyVs": "Efgartigimod met its primary ocular endpoint (MGII ocular score at day 29, p=0.012); telitacicept has no controlled ocular result, and the RemeGen China Phase 3 (n=120, MGII ocular score at week 24) is the first test, with primary completion listed 31 Dec 2026. Retrospective series published in 2026 report minimal symptom expression in 68.4% of 19 patients at 6 months and a 3.0-point median MG-ADL fall in 12 refractory patients at week 12.",
+   "safetyVs": "No ocular-specific controlled data; the gMG safety profile (serious events 7.0% vs 10.5%) is similar to efgartigimod's in its gMG trial, and the small ocular series reported no serious adverse events. Treating a milder, eye-limited disease raises the bar on infection and immunoglobulin risk.",
+   "convenienceVs": "Weekly SC self-injection against Vyvgart Hytrulo prefilled syringe (weekly, 4-week cycles, with an autoinjector expected H2 2027); a continuous B-cell and plasma-cell therapy for an ocular-only patient is a harder risk-benefit sell than cycled FcRn dosing.",
+   "timingAndCommercial": "UPSTREAM oMG is not yet registered and first patient dosing is guided for H1 2027, so a US ocular label is unlikely before about 2030 (estimate). UCB has a 120-patient rozanolixizumab ocular Phase 3 with primary completion Dec 2028, and generic pyridostigmine, steroids and immunosuppressants set a low cost anchor.",
+   "whatWouldChangeView": "A positive RemeGen China ocular Phase 3 (possible 2027) and FDA agreement on a registrational ocular endpoint would move it to Differentiated; a miss or an FDA demand for a long trial would move it to Behind."
+  },
+  {
+   "ticker": "IMVT",
+   "assetId": "imvt-1402-myasthenia-gravis",
+   "drug": "imeroprubart (IMVT-1402)",
+   "verdict": "Too early to call",
+   "summary": "Imeroprubart has no controlled MG data; its Phase 3 (n=231, 600 mg or 300 mg weekly vs placebo, MG-ADL at week 12) reads out in calendar 2027, after telitacicept and after three FcRn drugs are on the market. The only same-target read-across is batoclimab, which gained 2.0 MG-ADL points over placebo at week 12 on its high dose, in line with the approved FcRn class rather than ahead of it.",
+   "efficacyVs": "Batoclimab Phase 3 week 12: -5.6 (680 mg) and -4.7 (340 mg) vs -3.6 placebo, a 2.0 and 1.1 point gain, against rozanolixizumab 2.6 at day 43 and nipocalimab 1.5 at weeks 22 to 24 (different timepoints and populations). In rheumatoid arthritis only the 600 mg dose beat placebo (ACR20 92.5% vs 75.6%) while 300 mg did not, so the lower MG dose may underperform.",
+   "safetyVs": "No MG safety data. Rheumatoid arthritis Period 2 showed no serious adverse events, no Grade 3 or higher events and no adverse-event discontinuations, and Phase 1 showed minimal albumin and LDL change; approved FcRn blockers carry no boxed warning, so the bar is to match that with deeper IgG lowering. The cutaneous lupus trial missed its primary endpoint on 23 Sep 2026 and Immunovant stopped that program.",
+   "convenienceVs": "Weekly SC self-injection matches Vyvgart Hytrulo (weekly in 4-week cycles, autoinjector expected H2 2027) and beats Rystiggo (weekly SC infusion for 6 weeks) and Imaavy (IV every 2 weeks); continuous weekly dosing without off-cycle periods is the potential edge. No autoinjector plan is disclosed in the sources read.",
+   "timingAndCommercial": "Phase 3 primary completion is December 2027, so topline falls in late 2027 or Q1 2028 and a US launch is unlikely before about 2029 (estimate), as the fourth FcRn entrant against Vyvgart at about $6bn a year. Immunovant held $722.3m cash at 30 Sep 2026 (down from $797.8m in June), Graves' disease and MG data are both guided for 2027, and HanAll keeps rights outside Immunovant's territories.",
+   "whatWouldChangeView": "A week-12 MG-ADL gain over placebo of 2.5 points or more on 600 mg, a high MG-ADL 0 or 1 rate and clean albumin and LDL data would move it to Differentiated; a gain under 2 points, no separation of 300 mg or a safety signal would move it to Comparable or Behind. A head-to-head or switch study against Vyvgart Hytrulo would be a stronger test than cross-trial comparison."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-02-28",
+   "dateLabel": "Feb 2027 (PDUFA)",
+   "company": "argenx",
+   "drug": "efgartigimod alfa",
+   "event": "FDA decision on Vyvgart and Vyvgart Hytrulo in pediatric gMG (priority review; exact day not disclosed)",
+   "whyItMatters": "Extends the leader's label to children; little direct effect on telitacicept or imeroprubart but strengthens the franchise before their data."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "company": "Cartesian Therapeutics",
+   "drug": "Descartes-08",
+   "event": "Phase 3 AURORA topline (n=128, AChR+ gMG, MG-ADL responders at month 4); BLA planned mid-2027",
+   "whyItMatters": "A positive result creates a short-course cell therapy option and sets the efficacy bar that chronic therapies, including telitacicept and imeroprubart, will be compared with."
+  },
+  {
+   "date": "2027-04-30",
+   "dateLabel": "Apr 2027 (primary completion)",
+   "company": "Novartis",
+   "drug": "iptacopan",
+   "event": "Phase 3 gMG primary completion (n=146, oral, MG-ADL change at month 6); readout likely 2027",
+   "whyItMatters": "An oral complement factor B inhibitor would be the first tablet in a class of injections and infusions."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "Mid-2027 (estimate)",
+   "company": "Kyverna Therapeutics",
+   "drug": "KYV-101 (miv-cel)",
+   "event": "Company guides completion of enrollment in the KYSA-6 Phase 2/3 anti-CD19 CAR-T gMG trial (n=66, open-label vs standard of care, MG-ADL and QMG at week 24) by mid-2027; the registry's Sep 2027 primary completion looks too early, so data likely 2028",
+   "whyItMatters": "A second cell-therapy route to deep B-cell depletion that would compete with chronic B-cell agents like telitacicept in refractory patients; Kyverna's first BLA (stiff person syndrome) was completed 12 Nov 2026, which tests the platform's regulatory path."
+  },
+  {
+   "date": "2027-07-31",
+   "dateLabel": "Mid-2027 (estimate)",
+   "company": "argenx",
+   "drug": "efgartigimod alfa",
+   "event": "Possible FDA decision on the Vyvgart ocular MG sBLA (submitted; no PDUFA date disclosed, timing inferred from a standard review)",
+   "whyItMatters": "First targeted ocular MG label; sets the endpoint precedent (MGII ocular score) for telitacicept's UPSTREAM oMG and UCB's rozanolixizumab trial."
+  },
+  {
+   "date": "2027-09-28",
+   "dateLabel": "Sep 2027 (primary completion)",
+   "company": "Johnson & Johnson",
+   "drug": "nipocalimab",
+   "event": "Open-label head-to-head Phase 3b vs efgartigimod in gMG (n=115, mean percent IgG change over weeks 8 to 12) primary completion",
+   "whyItMatters": "First direct FcRn comparison; an IgG win would support Imaavy pricing and switching, and sets the IgG-lowering benchmark imeroprubart must beat, but gives no clinical efficacy comparison."
+  },
+  {
+   "date": "2027-10-01",
+   "dateLabel": "H2 2027",
+   "company": "argenx",
+   "drug": "efgartigimod alfa",
+   "event": "Vyvgart Hytrulo autoinjector launch for all approved indications",
+   "whyItMatters": "Removes the convenience gap for self-injection, the main advantage a weekly SC drug like telitacicept or imeroprubart would claim."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "CY2027",
+   "company": "Immunovant (tracked: IMVT)",
+   "drug": "imeroprubart (IMVT-1402)",
+   "event": "Potentially registrational Phase 3 gMG data (n=231, MG-ADL at week 12; ClinicalTrials.gov primary completion Dec 2027)",
+   "whyItMatters": "Tracked-drug readout for IMVT and a read-across for telitacicept: a weekly SC FcRn blocker reading out after UPSTREAM; strong data would add a fourth FcRn option in the same weekly SC slot."
+  }
+ ],
+ "sources": [
+  {
+   "name": "KLYGEFA (gefurulimab) US prescribing information, DailyMed",
+   "date": "2026.11.23",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97c5f200-b851-4d03-ad33-1ecd15089f0f"
+  },
+  {
+   "name": "LIVSAYIS (cemdisiran) US prescribing information, DailyMed",
+   "date": "2026.11.23",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=122beaf9-5add-45ae-9a2e-457af1a7dddf"
+  },
+  {
+   "name": "VYVGART HYTRULO US prescribing information, DailyMed",
+   "date": "2026.11.23",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7104d9e5-9910-47f5-9a93-741ac50f43b6"
+  },
+  {
+   "name": "VYVGART (efgartigimod alfa-fcab) US prescribing information, DailyMed",
+   "date": "2026.11.23",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8aefc8e3-26d6-4ff6-aab9-a7542927e084"
+  },
+  {
+   "name": "IMAAVY (nipocalimab-aahu) US prescribing information, DailyMed",
+   "date": "2026.08.26",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8886274c-f2b2-48af-85c1-2f90bfe304b8"
+  },
+  {
+   "name": "RYSTIGGO (rozanolixizumab) US prescribing information, DailyMed",
+   "date": "2026.10.26",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3c0eb8c2-c042-4954-b451-3baa77f5e6d1"
+  },
+  {
+   "name": "ZILBRYSQ (zilucoplan) US prescribing information, DailyMed",
+   "date": "2026.02.05",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f1d53d6-e495-4a3a-8bb9-680a15d25034"
+  },
+  {
+   "name": "ULTOMIRIS (ravulizumab) US prescribing information, DailyMed",
+   "date": "2026.11.04",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9a590d9-0217-43c7-908d-e62a71279791"
+  },
+  {
+   "name": "SOLIRIS (eculizumab) US prescribing information, DailyMed",
+   "date": "2026.07.13",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722"
+  },
+  {
+   "name": "UPLIZNA (inebilizumab) US prescribing information, DailyMed",
+   "date": "2026.09.29",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=834db232-afb0-4dcf-93e0-009ce8245c20"
+  },
+  {
+   "name": "PREVAIL Phase 3 of gefurulimab in gMG, JAMA Neurology (PMID 42507440)",
+   "date": "2026.09.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42507440"
+  },
+  {
+   "name": "ADAPT Phase 3 of efgartigimod in gMG, Lancet Neurology (PMID 34146511)",
+   "date": "2021.07.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=34146511"
+  },
+  {
+   "name": "REGAIN eculizumab in refractory gMG, Lancet Neurology 2017 (PMID 29066163)",
+   "date": "2017.12.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=29066163"
+  },
+  {
+   "name": "Telitacicept phase 2 open-label study in gMG, European Journal of Neurology (PMID 38726639)",
+   "date": "2024.08.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38726639"
+  },
+  {
+   "name": "Telitacicept real-world ocular MG and myasthenic crisis case series, PubMed (2026)",
+   "date": "2026.10.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=43036551,42853026,42850995,42756105"
+  },
+  {
+   "name": "Batoclimab Phase III post hoc analysis in AChR+ gMG (China, NCT05039190), Neurology and Therapy (PMID 42867600)",
+   "date": "2026.10.13",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42867600"
+  },
+  {
+   "name": "ClinicalTrials.gov: gMG Phase 3 studies listing",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=myasthenia+gravis&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION&filter.advanced=AREA[Phase]PHASE3&pageSize=60"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06456580 UPSTREAM MG (telitacicept)",
+   "date": "2026.10.15",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06456580"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07249632 telitacicept ocular MG China Phase 3",
+   "date": "2026.04.09",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07249632"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06558279 ADAPT OCULUS (efgartigimod, ocular MG)",
+   "date": "2026.07.02",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06558279"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07217587 nipocalimab vs efgartigimod Phase 3b",
+   "date": "2026.11.03",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07217587"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07039916 IMVT-1402 (imeroprubart) gMG Phase 3",
+   "date": "2026.11.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07039916"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06799247 Descartes-08 AURORA Phase 3",
+   "date": "2026.09.01",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06799247"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06517758 iptacopan gMG Phase 3",
+   "date": "2026.08.12",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06517758"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06193889 KYSA-6 KYV-101 gMG Phase 2/3",
+   "date": "2026.07.29",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06193889"
+  },
+  {
+   "name": "Vor Bio press release index (UPSTREAM MG enrollment, Q3 2026, RemeGen RC298 amendment)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/VOR/"
+  },
+  {
+   "name": "Immunovant press release index (RA Phase 2 results, CLE miss, batoclimab discontinuation, MG timing, cash)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/IMVT/"
+  },
+  {
+   "name": "argenx Q3 2026 results (Vyvgart sales, ocular sBLA, pediatric PDUFA, autoinjector)",
+   "date": "2026.10.22",
+   "url": "https://www.stocktitan.net/news/ARGX/argenx-reports-third-quarter-2026-financial-results-and-provides-ywgpdhnqi5ef.html"
+  },
+  {
+   "name": "argenx AAN 2026 release (ADAPT OCULUS primary endpoint met, p=0.012; sBLA plan)",
+   "date": "2026.04.18",
+   "url": "https://www.stocktitan.net/news/ARGX/argenx-brings-neuromuscular-leadership-to-aan-2026-with-new-data-5zqsa6794bf7.html"
+  },
+  {
+   "name": "argenx release: FDA approval expanding Vyvgart and Vyvgart Hytrulo to all adult gMG",
+   "date": "2026.05.08",
+   "url": "https://www.stocktitan.net/news/ARGX/argenx-announces-u-s-fda-approval-expanding-vyvgart-and-vyvgart-xe0w70qc2xb4.html"
+  },
+  {
+   "name": "argenx AANEM and MGFA data release",
+   "date": "2026.09.29",
+   "url": "https://www.stocktitan.net/news/ARGX/argenx-presents-new-data-at-aanem-and-mgfa-scientific-session-o5m7xjmdovhm.html"
+  },
+  {
+   "name": "Regeneron press release index (Livsayis FDA approval 18 Nov 2026)",
+   "date": "2026.11.18",
+   "url": "https://www.stocktitan.net/news/REGN/"
+  },
+  {
+   "name": "Amgen Q3 2026 results (Uplizna sales)",
+   "date": "2026.11.03",
+   "url": "https://www.stocktitan.net/news/AMGN/amgen-reports-third-quarter-2026-financial-fa0bllbsq9fh.html"
+  },
+  {
+   "name": "UCB investor page (Rystiggo and Zilbrysq H1 2026 net sales; rozanolixizumab ocular topline 2029)",
+   "date": "2026.11.25",
+   "url": "https://www.ucb.com/investors"
+  },
+  {
+   "name": "Kyverna press release index (KYSA-6 enrollment timing, SPS BLA completed 12 Nov 2026)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/KYTX/"
+  },
+  {
+   "name": "Wikipedia: Inebilizumab (gMG approval month)",
+   "date": "2026.11.25",
+   "url": "https://en.wikipedia.org/wiki/Inebilizumab"
+  },
+  {
+   "name": "Wikipedia: Gefurulimab (approval dates)",
+   "date": "2026.11.25",
+   "url": "https://en.wikipedia.org/wiki/Gefurulimab"
+  },
+  {
+   "name": "Cartesian Therapeutics press release index (Descartes-08 AURORA timing, retreatment data)",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/RNAC/"
+  }
+ ],
+ "researchNotes": "Second-analyst check on 25 Nov 2026 against primary pages. Re-verified against DailyMed labels: efgartigimod (IV and SC), rozanolixizumab, nipocalimab, ravulizumab (now confirmed in section 14), zilucoplan, inebilizumab, gefurulimab, cemdisiran and eculizumab (efficacy confirmed, label safety table not reached). Re-verified on ClinicalTrials.gov: UPSTREAM MG, imeroprubart (93 listed sites, 87 recruiting), ADAPT OCULUS (n=141, day 29 primary endpoint), Phase 3b nipocalimab vs efgartigimod, AURORA, KYSA-6 and the RemeGen ocular trial. Still unverified: telitacicept China Phase 3 numbers (company-reported, unpublished); ADAPT OCULUS MGII values of -4.04 vs -1.99 (only p=0.012 and n=141 confirmed; the Euronext source page returned empty); batoclimab Phase 3 MG numbers (taken from the company record); the 300 mg RA result details; Ultomiris and Soliris 9M 2026 sales (the AstraZeneca results PDF could not be read here); Imaavy sales (not found); approval months for Vyvgart IV, Rystiggo, Imaavy, Soliris, Ultomiris gMG and Zilbrysq (labels confirm only the year, which matches memory); Uplizna gMG approval month (Wikipedia citing an Amgen release, not opened); gefurulimab Japan and EU approvals (Wikipedia); epidemiology; Descartes-08 regimen. Metric 2 (serious adverse events) was removed because only two drugs had a like-for-like definition. Cross-trial caveats: placebo MG-ADL change ranged from -0.91 (telitacicept) to -3.3 (nipocalimab); batoclimab was measured at week 12. Left out to keep the table to 12 drugs: iptacopan (Novartis, oral, Phase 3, primary completion Apr 2027; kept as a catalyst), claseprubart (Dianthus, Phase 3 EMERGE NCT07647510, n=195, primary completion Dec 2028), KYV-101 (Kyverna, Phase 2/3), cladribine (Merck KGaA, Aug 2028), empasiprubart (argenx, Phase 2), batoclimab (discontinued by Immunovant in 2026 after thyroid eye disease failures), B007 (China-only), and generic pyridostigmine, steroids, azathioprine and mycophenolate. UCB's rozanolixizumab ocular Phase 3 (topline 2029) and Dianthus's Phase 3 fall after the 31 May 2028 catalyst window.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "MG-ADL responder rate, first treatment cycle (percent of active-arm patients with a 2-point or greater MG-ADL improvement sustained for 4 or more consecutive weeks): 67.7 percent of patients (efgartigimod IV 10 mg/kg weekly x4, ADAPT Phase 3 (NCT03669588), AChR+ population, 44 of 65 responders vs 19 of 64 on placebo (29.7%), odds ratio 4.95 (95% CI 2.21 to 11.53), p<0.0001; posted result 67.7%, published in Lancet Neurology as 68% (PMID 34146511))",
+  "notComparable": [
+   {
+    "drug": "claseprubart (DNTH103)",
+    "company": "Dianthus Therapeutics",
+    "stage": "Phase 3 (EMERGE, NCT07647510, recruiting, started 29 Jun 2026, n=195 planned, registry primary completion Dec 2028, company guides topline 2H 2028); Phase 2 MaGic randomized placebo-controlled, NCT06282159, n=65 AChR+, completed primary endpoint, no posted results",
+    "why": "The AAN 2026 abstract reports MG-ADL change at week 13 (300 mg Q2W -4.6, 600 mg Q2W -5.4, placebo -2.8, so placebo-adjusted 1.8 and 2.6 by subtraction) and minimal symptom expression (37%, 27% vs 14%), but no sustained 2-point MG-ADL responder rate, so no value is given on the cycle-1 responder metric. The week-13 change also does not match the weeks 22 to 26 placebo-adjusted metric already in the class record. It is now a Phase 3 drug, not a Phase 2 drug."
+   },
+   {
+    "drug": "miv-cel (KYV-101)",
+    "company": "Kyverna Therapeutics",
+    "stage": "Phase 2/3 (KYSA-6, NCT06193889, recruiting; Phase 2 part open-label single-arm, 7 gMG patients; company expects to enroll the gMG Phase 3 part in mid-2027)",
+    "why": "The 24 Sep 2026 company release says all 7 patients had clinically meaningful MG-ADL and QMG improvement at week 24, but gives no responder rate under the sustained 2-point definition and no change value, and the Phase 2 part has no control arm."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "TAK-079 (mezagitamab)",
+    "why": "Current MG development status could not be confirmed from any page dated within the last year (registry record last updated Jun 2023, completed Phase 2 NCT04159805, n=36). The posted numbers also use a different measure (MG-ADL change at single visits, 2-point reduction at single visits rather than sustained 4 weeks) and the active arms were not clearly better than placebo, so no value is reportable. Dropped from notComparable."
+   }
+  ],
+  "notes": "Second-analyst check on 27 Nov 2026. Confirmed on the ClinicalTrials.gov posted results and the PubMed abstract: the ADAPT cycle-1 sustained MG-ADL responder rate (67.7% vs 29.7% in AChR+ patients, n=65 and 64, odds ratio 4.95), the endpoint definition (2 or more points for 4 or more consecutive weeks, baseline up to day 63) and the dose (10 mg/kg IV weekly x4). The draft's metric framing, the 38.0-point gap and the 67.9% vs 37.3% overall figures are correct. The existing class metric (placebo-adjusted MG-ADL change, weeks 22 to 26) still has no efgartigimod value, so no Phase 2 value could be filed there either. additions and valuesForExisting stay empty because no Phase 2 drug was found that reports the sustained-responder definition; the class-wide ClinicalTrials.gov list of Phase 2 MG trials with posted results returned only older or approved or terminated programs (efgartigimod Phase 2, rozanolixizumab, zilucoplan, nipocalimab, batoclimab, M281, CFZ533, ALXN2050, TAK-079, IVIG). Corrections to the draft: claseprubart is already in Phase 3 and its EMERGE topline is company guidance (registry primary completion Dec 2028); the KYV-101 gMG Phase 3 part is not yet enrolling (company guides mid-2027), and the registry still lists the study as recruiting Phase 2/3; the NeurologyLive source was not opened and was removed (the 1.8 and 2.6 placebo-adjusted figures are derived by subtraction from the AAN abstract values). TAK-079 (mezagitamab) was dropped because no page dated within the last year confirms its current MG development status; its registry record is dated 2023. Not checked: NMD670, empasiprubart, CAR-T Phase 1/2 programs, Descartes-08 Phase 2b responder definitions, and Chinese-sponsor Phase 2 programs. The telitacicept 98.1% responder figure uses a 3-point threshold and is company-reported, so it was not filed. A placebo-adjusted MG-ADL value for efgartigimod would be needed to benchmark claseprubart's week-13 gain (1.8 to 2.6)."
+ }
+}

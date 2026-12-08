@@ -1,0 +1,676 @@
+{
+ "ticker": "NRIX",
+ "name": "Nurix Therapeutics Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Brisbane, California",
+ "website": "https://www.nurixtx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found as of 28 Nov 2026. EDGAR filings through 16 Nov 2026 are 13G/As, Forms 4 and 144, and the 3 Nov 8-K on Sanofi; press releases through 11 Nov show no deal. The Roche collaboration on bexobrutideg (not an acquisition) closed 21 Jul 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Nurix is a Brisbane, California biotech that builds oral targeted protein degraders; its lead drug, bexobrutideg, is a BTK degrader for chronic lymphocytic leukemia (CLL) that it co-develops with Roche.",
+ "whyOnList": "Screens as cheap because the shares fell 38 percent on 4 Nov 2026 after Sanofi ended its STAT6 degrader, leaving a 1.61bn market cap against 1.06bn of cash and a mean analyst target of 33.50. The next 18 months hold the ASH bexobrutideg update (13 Dec 2026), BeOne's potential tacabrutideg filing (mid-2027) and the pivotal CLL-201 response data (about Q1-Q2 2028). On corrected inputs the model value is about 13 dollars a share, below the 14.76 price, so the cheap flag does not hold up.",
+ "therapeuticAreas": [
+  "Oncology (CLL)",
+  "Immunology",
+  "Targeted protein degradation"
+ ],
+ "market": {
+  "price": 14.76,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1612.5,
+  "sharesBasicM": 109.25,
+  "sharesDilutedM": 116.9,
+  "sharesNote": "Basic: 109,249,814 common shares at 30 Sep 2026 (10-Q cover); 14.76 x 109.25 = 1,612.5. Diluted adds 2.87M remaining 2022 pre-funded warrants (2,869,440 at 31 Aug 2026; the 2024 series is fully exercised), 2.77M RSUs (2,765,459), and an estimated 2.0M net shares from in-the-money options (12,919,811 outstanding at a 16.12 weighted-average strike; I assumed about 45 percent are in the money at about a 10 dollar average strike, treasury method at 14.76). No convertibles. The option split is my estimate; Q3 weighted diluted was 116.15M at a higher average share price. ESPP shares not counted. No shares were issued after 30 Sep that I could find; 300M of at-the-market capacity is unused.",
+  "cashUSDm": 1063.1,
+  "cashDate": "2026-08-31",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, convertibles or royalty financing on the 31 Aug 2026 balance sheet. Operating lease liabilities of 65.3M (shown as 'total debt' on stockanalysis.com) are excluded. Deferred collaboration funding of 45.6M is a non-cash liability and is excluded.",
+  "quarterlyOpexUSDm": 113.6,
+  "runwayGuidance": "Cash, cash equivalents and marketable securities expected to fund operations 'into the second half of 2029' (Q3 2026 release, unchanged after the 3 Nov 2026 Sanofi announcement). The 10-Q states resources are sufficient for at least 12 months and that substantial additional funding is needed to reach commercialization.",
+  "ltmRevenueUSDm": 701.9,
+  "consensusPriceTargetUSD": 33.5,
+  "analystRatingSummary": "14 analysts: 8 Strong Buy, 5 Buy, 1 Hold, 0 Sell; mean target 33.50, median 34.50, range 20 to 41 (stockanalysis.com, 27 Nov 2026). Finviz shows 13 Buy, 1 Hold, mean 33.77."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Set to 0. Partnered discovery work (Gilead up to about 1.3bn of payments as of 31 May 2026, Pfizer up to 3.4bn, remaining Sanofi programs) has option value but is early and unquantified. The asset lines also carry no platform R&D or G&A (G&A was 34.4M in Q3 including one-time Roche costs), which likely exceeds that option value, so 0 is not conservative.",
+ "thesis": {
+  "bull": [
+   "Pivotal single-arm Phase 2 CLL-201 (n=100) targets an accelerated approval filing in 2028, and BeOne's tacabrutideg met its pivotal Phase 2 response endpoint in the same class, so a response-rate path looks usable.",
+   "Phase 1a data are strong for a heavily pretreated group: ORR 83.0 percent and median PFS 22.1 months at 22.4 months follow-up, with 5.6 percent AE discontinuations across 142 patients.",
+   "Roche funds 60 percent of development and brings global reach; 700M is already in the bank, and up to about 1.6bn of further payments (870M excluding ex-US sales milestones) is available.",
+   "Cash of 1.06bn covers about 12 quarters, so no near-term dilution is required, and the shares trade at about 1.5x cash."
+  ],
+  "bear": [
+   "BeOne's tacabrutideg is about 1.5 years ahead: its pivotal Phase 2 met its response endpoint, a filing is potentially planned for mid-2027, and its 500-patient Phase 3 versus pirtobrutinib (NCT06973187) has an estimated primary completion of April 2028 versus October 2029 for Nurix's CLL-306.",
+   "The CLL-201 label would cover only patients exposed to covalent BTK inhibitors, non-covalent BTK inhibitors and BCL2 inhibitors, and only 27 percent of Phase 1a patients had a prior non-covalent BTK inhibitor, so efficacy in that group is unproven. The broad post-covalent label depends on an open-label Phase 3 against pirtobrutinib that completes around Oct 2029.",
+   "Nurix keeps 50 percent of US profit and a low-to-high-teens royalty ex-US, so a 1.5bn-sales drug yields about 375M of Nurix pre-tax profit at maturity; the Sanofi STAT6 termination shows partnered value can vanish without notice.",
+   "Net burn of roughly 85-90M a quarter (CLL-306 cost share, immunology Phase 2s, NX-1607) will require new equity before launch revenue; a 300M at-the-market program is already registered."
+  ],
+  "keyDebate": "Can bexobrutideg win enough of CLL against BeOne's earlier-filing tacabrutideg and entrenched pirtobrutinib to be worth more than the roughly 450M of risk-weighted pipeline value that the share price needs on top of 1.06bn of cash?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-02",
+   "windowEnd": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "certainty": "fixed",
+   "event": "Management fireside chat at the Piper Sandler Annual Healthcare Conference (3:30 PM ET, webcast)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Management repeats 'into 2H 2029' runway and gives dated targets for CLL-201 data and the accelerated approval filing; any new financing comment is the risk.",
+   "sourceUrl": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-to-participate-in-upcoming-investor-79yq60m1kws6.html"
+  },
+  {
+   "date": "2026-12-13",
+   "windowEnd": "2026-12-13",
+   "dateLabel": "13 Dec 2026",
+   "certainty": "fixed",
+   "event": "ASH 2026 poster (Session 642, Hall F, 6:00-8:00 PM): new and updated bexobrutideg Phase 1a/1b data in R/R CLL/SLL with prior covalent BTK inhibitor exposure, plus BTKi-naive, treatment-naive and high-risk analyses",
+   "assetId": "bexobrutideg-rr-cll",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "ORR at or above 80 percent in covalent-BTKi-exposed patients, median PFS holding at or above 22 months, AE discontinuations below about 8 percent, and grade 3+ neutropenia and infection rates disclosed and no worse than pirtobrutinib's label (grade 3-4 neutrophil decrease 26 percent); durable responses in the BCL2-naive and BTKi-naive cohorts.",
+   "sourceUrl": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-to-present-new-and-updated-data-from-ongoing-1j4gf6801253.html"
+  },
+  {
+   "date": "2026-12-13",
+   "windowEnd": "2026-12-15",
+   "dateLabel": "12-15 Dec 2026",
+   "certainty": "guided",
+   "event": "BeOne presents six tacabrutideg (BGB-16673) abstracts at ASH 2026 (BeOne gave no session times in its Q3 release); may show the numbers behind its pivotal Phase 2 that met its response endpoint",
+   "assetId": "bexobrutideg-rr-cll",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For Nurix, a good outcome is competitor response and safety numbers no better than bexobrutideg's Phase 1a (ORR 83 percent, PFS 22.1 months). Cross-trial comparison is imprecise because populations differ.",
+   "sourceUrl": "https://www.stocktitan.net/news/ONC/be-one-medicines-announces-third-quarter-2026-financial-results-and-34asauw3ozva.html"
+  },
+  {
+   "date": "2027-01-28",
+   "windowEnd": "2027-02-15",
+   "dateLabel": "Late Jan 2027",
+   "certainty": "estimated",
+   "event": "FY2026 results and 10-K (fiscal year ends 30 Nov); first guidance on 2027 spend, milestone timing and CLL-201 filing path. Last year's results 8-K was filed 28 Jan 2026.",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Runway guidance of 'into 2H 2029' reaffirmed, a stated target date for the CLL-201 data and accelerated approval filing, and Roche cost sharing keeping net burn under about 90M a quarter.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NRIX&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "BeOne lists a potential tacabrutideg submission for R/R CLL based on its pivotal Phase 2 as mid-2027 (Q3 2026 release); sets the bar and timeline for BTK degrader approval",
+   "assetId": "bexobrutideg-rr-cll",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "For Nurix, a slip or a narrow label for tacabrutideg would extend bexobrutideg's lead time; a clean filing validates the response-rate route for CLL-201.",
+   "sourceUrl": "https://www.stocktitan.net/news/ONC/be-one-medicines-announces-third-quarter-2026-financial-results-and-34asauw3ozva.html"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "estimated",
+   "event": "Start of Roche-Nurix Phase 2 trials of bexobrutideg in chronic spontaneous urticaria (CSU) and multiple sclerosis (planning underway per Q2 2026 release; no start dates given in the Q2 or Q3 releases)",
+   "assetId": "bexobrutideg-csu-ms",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "First patient dosed in a randomized CSU Phase 2 with a clear primary endpoint (weekly urticaria activity score) and Roche funding 60 percent of cost.",
+   "sourceUrl": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-reports-second-quarter-2026-financial-results-and-h4xzed3pl7h9.html"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "estimated",
+   "event": "First efficacy data from NX-1607 Phase 1b expansion cohorts (MSS colorectal, NSCLC, mCRPC, melanoma; about 30 patients each; first patients dosed Sep 2026). My estimate; Nurix has not guided timing.",
+   "assetId": "nx-1607-cbl-b-solid-tumors",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 25,
+   "winLooksLike": "Confirmed responses (ORR above 15 percent) in a checkpoint-resistant cohort, enough to justify a partner deal or a randomized study.",
+   "sourceUrl": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-reports-third-quarter-2026-financial-results-and-n5zklsk1p6gt.html"
+  },
+  {
+   "date": "2027-12-11",
+   "windowEnd": "2027-12-14",
+   "dateLabel": "ASH 2027 (Dec 2027)",
+   "certainty": "estimated",
+   "event": "Expected bexobrutideg updates at ASH 2027, possibly first venetoclax-combination (NX-5948-203) safety and response data and longer follow-up in earlier-line cohorts. Meeting dates are unverified (ASH page opened lists only 2025 and 2026); presentation is my inference.",
+   "assetId": "bexobrutideg-cll-combinations",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "High rate of undetectable MRD or complete response with venetoclax plus bexobrutideg with no new neutropenia or infection signal.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07520006"
+  },
+  {
+   "date": "2028-03-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q1-Q2 2028",
+   "certainty": "estimated",
+   "event": "DAYBreak CLL-201 pivotal Phase 2 ORR readout (ClinicalTrials.gov primary completion est. Jan 2028, record updated 16 Nov 2026); would set the timing of the accelerated approval submission. Company has not guided a date.",
+   "assetId": "bexobrutideg-rr-cll",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "IRC-assessed ORR (excluding PR-L) in patients exposed to covalent BTKi, non-covalent BTKi and BCL2i that compares well with pirtobrutinib's 72 percent ORR in BTKi plus BCL2i-exposed patients (label, n=108), with duration data; FDA's bar for CLL-201 is not disclosed.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07221500"
+  },
+  {
+   "date": "2028-05-01",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q2 2028 (est.)",
+   "certainty": "estimated",
+   "event": "BeOne tacabrutideg Phase 3 primary completions on ClinicalTrials.gov: NCT06973187 versus pirtobrutinib (n=500, 17 Apr 2028) and NCT06846671 versus investigator's choice in BTKi- and BCL2i-exposed CLL (n=250, 15 May 2028). Topline may follow after this window.",
+   "assetId": "bexobrutideg-rr-cll",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "For Nurix, a tacabrutideg win over pirtobrutinib raises the odds that the CLL-306 design succeeds but also brings an earlier, stronger competitor; a miss would cast doubt on the class.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=BGB-16673&pageSize=20&fields=NCTId,BriefTitle,Phase,OverallStatus,EnrollmentInfo,PrimaryCompletionDate,Condition,StartDate"
+  }
+ ],
+ "assets": [
+  {
+   "id": "bexobrutideg-rr-cll",
+   "drug": "bexobrutideg",
+   "brand": "",
+   "codes": "NX-5948",
+   "indication": "Relapsed or refractory chronic lymphocytic leukemia / small lymphocytic lymphoma (after BTK inhibitor)",
+   "modality": "small molecule",
+   "target": "BTK (Bruton's tyrosine kinase), wild-type and mutant",
+   "mechanism": "Oral heterobifunctional degrader that tags BTK for destruction by the cereblon E3 ligase, removing the protein rather than blocking its kinase site, so it also acts on BTK resistance mutants.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 DAYBreak CLL-306 vs pirtobrutinib started 3 Aug 2026 (n=620 est.); pivotal single-arm Phase 2 DAYBreak CLL-201 (n=100 est.) recruiting since 15 Oct 2025, primary completion est. Jan 2028, designed per the Q3 2026 release to support a potential accelerated approval submission; CLL-201 requires prior covalent BTKi, non-covalent BTKi and BCL2i.",
+   "designations": "None found in sources opened.",
+   "rights": "Nurix and Roche co-develop worldwide (Roche pays 60 percent, Nurix 40 percent of development cost, subject to exceptions). They co-commercialize in the US and share US profits and losses 50/50; Roche commercializes ex-US and pays Nurix tiered royalties from the low teens to the high teens. Roche paid 700M upfront and up to about 1.6bn more is possible (290M development, 280M regulatory, 300M ex-US launch, 710M ex-US sales milestones).",
+   "econType": "mixed",
+   "netMarginPct": 25,
+   "econNote": "Assume the US is 65 percent of worldwide sales. US: Nurix gets 50 percent of operating profit at about 60 percent margin = 30 percent of US sales. Ex-US: royalty of about 15 percent (midpoint of low-teens to high-teens). Blend: 0.65 x 30 + 0.35 x 15 = 24.75, rounded to 25. No third-party licensor royalty found in the 10-Q text opened.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate; no published consensus found (analyst models paywalled). About 20,000 patients a year in the US, EU and Japan start therapy after a covalent BTK inhibitor x 22 percent peak share x about 2 years on drug x about 170,000 dollars blended net annual price = about 1.5bn. Share cut from the draft's 30 percent because BeOne's degrader is ahead and pirtobrutinib is approved in this setting. The first accelerated label would cover only the smaller triple-exposed group. Excludes earlier-line combinations (separate line).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Composition-of-matter patent family assumed to run to about 2040-41 (not verified against a patent filing); no patent term extension assumed, although one could add years. Small-molecule NCE exclusivity (5 years) ends earlier.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 400,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 50,
+   "posRationale": "Base rate 50 percent for a Phase 3 oncology drug. The next decisive event is the CLL-201 single-arm ORR, likely positive (80): Phase 1a ORR was 83 percent with 22.1-month median PFS, and BeOne's tacabrutideg met its pivotal Phase 2 ORR endpoint, which supports the class. The cumulative figure (60) is below that because FDA acceptance of a single-arm filing is unconfirmed, the target group is triple-exposed (only 27 percent of Phase 1a patients had prior non-covalent BTKi), and the broad label depends on beating pirtobrutinib in open-label CLL-306 while BeOne is ahead.",
+   "keyTrial": "DAYBreak CLL-306 (NCT07516093), Phase 3, n=620 planned, randomized 1:1, open-label, bexobrutideg 600 mg vs pirtobrutinib in R/R CLL/SLL after a covalent BTKi; dual primary endpoints IRC-assessed PFS (up to about 3.5 years) and ORR excluding PR-L (up to about 2.5 years); primary completion est. Oct 2029. Pivotal DAYBreak CLL-201 (NCT07221500), Phase 2 single-arm, n=100, after covalent BTKi, non-covalent BTKi and BCL2 inhibitor; primary endpoint IRC ORR excluding PR-L. Phase 1a/1b NX-5948-301 (NCT05131022, n=572 est.).",
+   "efficacy": "Phase 1a (48 enrolled, median 4 prior lines, 97.9 percent prior BTKi, 27.1 percent prior non-covalent BTKi, 83.3 percent prior BCL2i, 38.3 percent BTK-mutant, 44.7 percent TP53-mutant): ORR 83.0 percent (95% CI 69.2-92.4; 2 complete responses, 1 nodal partial response, 36 partial responses), median PFS 22.1 months (95% CI 14.0-NR), median follow-up 22.4 months (cutoff 1 Jan 2026). Phase 1b BCL2i-naive cohort: ORR 92.9 percent (13 of 14 evaluable, 19 enrolled; 95% CI 66.1-99.8), 5.2 months follow-up. BTKi-naive cohort: ORR 84.2 percent (16 of 19 evaluable, 20 enrolled; 95% CI 60.4-96.6), 4.9 months follow-up. No p-values (single-arm).",
+   "safety": "Across 142 Phase 1a/1b CLL patients (cutoff 1 Jan 2026): no dose-limiting toxicities, no treatment-related Grade 5 events, 5.6 percent discontinued for adverse events. Common events: purpura/contusion, neutropenia, petechiae, diarrhea, fatigue. Grade 3+ event rates, neutropenia grade and dose-reduction rates were not disclosed. No clinical hold or warning found in sources opened.",
+   "evidenceGaps": "No randomized data; Grade 3+ neutropenia and infection rates not disclosed; Phase 1b cohorts are small with short follow-up; no direct comparison with pirtobrutinib; no efficacy data yet in the triple-exposed CLL-201 population; CLL-306 is open-label; Cancer Discovery (Jul 2026, cited in the draft, not re-opened) reportedly describes BTK A428D pan-resistance to BTK inhibitors and degraders.",
+   "nextCatalyst": "ASH poster 13 Dec 2026 (Phase 1a/1b update); CLL-201 ORR readout est. Q1-Q2 2028.",
+   "competition": "Pirtobrutinib (Lilly) is approved for previously treated CLL/SLL after a covalent BTKi (BRUIN CLL-321: median PFS 11.2 vs 8.7 months, HR 0.58, p=0.0105) and for untreated CLL without 17p deletion; its label also carries a single-arm cohort after BTKi plus BCL2i (n=108, ORR 72 percent, median duration of response 12.2 months). BeOne's tacabrutideg is ahead: its pivotal Phase 2 met its response endpoint (no figures released), a submission is listed for mid-2027, and its Phase 3 vs pirtobrutinib (NCT06973187) has a primary completion estimate of April 2028 (Nurix: Oct 2029); a second BeOne Phase 3 (NCT06846671, BTKi- and BCL2i-exposed) is estimated May 2028. No head-to-head data exist.",
+   "categoryName": "R/R CLL/SLL after BTK inhibitor: BTK degraders and non-covalent BTK inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "pirtobrutinib/Jaypirca (Lilly), tacabrutideg/BGB-16673 (BeOne), zanubrutinib/Brukinsa (BeOne), acalabrutinib/Calquence (AstraZeneca), ibrutinib/Imbruvica (AbbVie, J&J), venetoclax/Venclexta (AbbVie, Roche), sonrotoclax/Beqalzi (BeOne)",
+   "risks": [
+    "BeOne reaches market first with tacabrutideg and takes the degrader slot",
+    "CLL-306 fails to beat pirtobrutinib on PFS or ORR in an open-label design",
+    "FDA does not accept CLL-201 single-arm ORR for accelerated approval, or the triple-exposed label is too small to matter",
+    "Neutropenia or infection rates at 600 mg turn out worse than disclosed"
+   ],
+   "sources": [
+    {
+     "name": "Nurix press release: Phase 1a/b data to be reported at EHA 2026",
+     "date": "2026.06.11",
+     "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-to-report-updated-phase-1a-b-results-for-btk-urkq5yvjbu35.html"
+    },
+    {
+     "name": "Nurix Q3 2026 results and corporate update",
+     "date": "2026.10.12",
+     "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-reports-third-quarter-2026-financial-results-and-n5zklsk1p6gt.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07516093 (CLL-306)",
+     "date": "2026.08.31",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07516093"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07221500 (CLL-201)",
+     "date": "2026.11.16",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07221500"
+    },
+    {
+     "name": "Nurix press release: ASH 2026 presentation",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-to-present-new-and-updated-data-from-ongoing-1j4gf6801253.html"
+    },
+    {
+     "name": "Nurix Form 10-Q (quarter ended 31 Aug 2026), Roche terms",
+     "date": "2026.10.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000049/nrix-20260831.htm"
+    },
+    {
+     "name": "BeOne Q3 2026 results (tacabrutideg)",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/ONC/be-one-medicines-announces-third-quarter-2026-financial-results-and-34asauw3ozva.html"
+    },
+    {
+     "name": "ClinicalTrials.gov BGB-16673 studies list (NCT06973187, NCT06846671, NCT06970743)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=BGB-16673&pageSize=20&fields=NCTId,BriefTitle,Phase,OverallStatus,EnrollmentInfo,PrimaryCompletionDate,Condition,StartDate"
+    },
+    {
+     "name": "DailyMed Jaypirca (pirtobrutinib) label",
+     "date": "2026.10.02",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bd551845-0878-49a4-860f-839b83f6b801"
+    },
+    {
+     "name": "Nurix press release: HSR clearance, Roche collaboration closed",
+     "date": "2026.07.21",
+     "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-announces-hsr-clearance-of-global-collaboration-47svu00setlg.html"
+    }
+   ]
+  },
+  {
+   "id": "bexobrutideg-cll-combinations",
+   "drug": "bexobrutideg",
+   "brand": "",
+   "codes": "NX-5948",
+   "indication": "CLL/SLL earlier lines and fixed-duration combinations with venetoclax (plus anti-CD20)",
+   "modality": "small molecule",
+   "target": "BTK (Bruton's tyrosine kinase)",
+   "mechanism": "Same oral BTK degrader paired with the BCL2 inhibitor venetoclax, with or without rituximab or obinutuzumab, to give deep, fixed-duration responses and suppress BTK-mutant clones.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1b/2 NX-5948-203 (NCT07520006, n=150 est.) started 30 Sep 2026; first patient enrolled announced 7 Oct 2026, initial cohort bexobrutideg plus venetoclax; monotherapy cohorts in BTKi-naive and BCL2i-naive patients reported ORR 84-93 percent with under 6 months follow-up.",
+   "designations": "None found in sources opened.",
+   "rights": "Same Roche collaboration: 40/60 development cost split, US profits shared 50/50, ex-US royalties.",
+   "econType": "mixed",
+   "netMarginPct": 25,
+   "econNote": "Same blend as the R/R CLL line: 0.65 x 30 + 0.35 x 15 = 24.75, rounded to 25.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate, unverified inputs: about 55,000 CLL patients a year start treatment in the US, EU and Japan x about 5.5 percent share for a degrader-venetoclax regimen x about 340,000 dollars per fixed-duration course = about 1.0bn. Share cut from the draft's 8 percent (1.5bn) because the R/R pool is already in the first line and BTKi-plus-venetoclax regimens and BeOne's tacabrutideg-plus-sonrotoclax compete here.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Same composition-of-matter patent estimate as the R/R line (about 2040-41; unverified); no extension assumed.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 250,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 24,
+   "posRationale": "Base rate 24 percent (hematology from Phase 1, per the task's table). Adjusted down to 15 because no combination data exist, the pivotal program is not yet designed, CLL is a cancer where the oncology base rate is far lower, and BeOne's degrader-plus-BCL2 combinations have a head start; strong monotherapy activity prevents a lower figure. Next event is first combination data, 60 percent likely to be clean.",
+   "keyTrial": "NX-5948-203 (NCT07520006), Phase 1b/2, n=150 est., open-label, arms: bexobrutideg + venetoclax, + rituximab, + obinutuzumab; primary endpoint treatment-emergent adverse events; no comparator; primary completion est. May 2033.",
+   "efficacy": "No combination data yet. Monotherapy cohorts: BCL2i-naive ORR 92.9 percent (13 of 14 evaluable, 5.2 months follow-up); BTKi-naive ORR 84.2 percent (16 of 19 evaluable, 4.9 months).",
+   "safety": "No combination safety data. Monotherapy safety as in the R/R line (n=142, 5.6 percent AE discontinuations). Venetoclax adds tumor lysis and neutropenia risk.",
+   "evidenceGaps": "No combination data, no MRD data, no randomized evidence against BTKi plus venetoclax, no pivotal design announced; Nurix gave no data timing.",
+   "nextCatalyst": "First NX-5948-203 data est. ASH 2027 (Dec 2027, my inference); pivotal combination trials not dated.",
+   "competition": "Approved BTKi plus venetoclax regimens (acalabrutinib plus venetoclax, ibrutinib plus venetoclax) and venetoclax-obinutuzumab set the standard (from background knowledge, not opened). BeOne is testing tacabrutideg plus sonrotoclax in treatment-naive CLL (Phase 2 NCT07508995 recruiting since Aug 2026, NCT06849713, NCT07887061 not yet recruiting).",
+   "categoryName": "Frontline and early-line CLL: fixed-duration BTK plus BCL2 combinations",
+   "categoryArea": "Oncology",
+   "categoryComparators": "acalabrutinib + venetoclax (AstraZeneca, AbbVie), zanubrutinib/Brukinsa (BeOne), sonrotoclax/Beqalzi (BeOne), ibrutinib + venetoclax (AbbVie, J&J), venetoclax + obinutuzumab (AbbVie, Roche), tacabrutideg + sonrotoclax (BeOne), pirtobrutinib/Jaypirca (Lilly)",
+   "risks": [
+    "Entrenched, well-tolerated BTKi regimens leave little room for a degrader in early lines",
+    "Combination toxicity (neutropenia, infection) with venetoclax",
+    "Peak sales overlap with the R/R line if physicians use bexobrutideg earlier"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07520006 (NX-5948-203)",
+     "date": "2026.11.16",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07520006"
+    },
+    {
+     "name": "Nurix press release: first patient enrolled in Phase 1b/2 combination study",
+     "date": "2026.10.07",
+     "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-announces-first-patient-enrolled-in-phase-1b-2-mp9y2dqeay0f.html"
+    },
+    {
+     "name": "Nurix press release: Phase 1a/b data and cohorts",
+     "date": "2026.06.11",
+     "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-to-report-updated-phase-1a-b-results-for-btk-urkq5yvjbu35.html"
+    },
+    {
+     "name": "ClinicalTrials.gov BGB-16673 studies list",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=BGB-16673&pageSize=20&fields=NCTId,BriefTitle,Phase,OverallStatus,EnrollmentInfo,PrimaryCompletionDate,Condition,StartDate"
+    }
+   ]
+  },
+  {
+   "id": "bexobrutideg-csu-ms",
+   "drug": "bexobrutideg",
+   "brand": "",
+   "codes": "NX-5948",
+   "indication": "Chronic spontaneous urticaria (CSU); multiple sclerosis planned but not valued",
+   "modality": "small molecule",
+   "target": "BTK (Bruton's tyrosine kinase)",
+   "mechanism": "Same degrader aimed at BTK in mast cells and basophils (CSU), with a new tablet formulation.",
+   "stage": "Phase 1",
+   "stageDetail": "Healthy-volunteer SAD/MAD tablet study (NCT06717269, n=223) completed 1 May 2026; Phase 2 trials in CSU and MS are planned with no start dates given (Q2 and Q3 2026 releases).",
+   "designations": "None found.",
+   "rights": "Same Roche collaboration terms (40/60 cost split, 50/50 US profit, ex-US royalty).",
+   "econType": "mixed",
+   "netMarginPct": 20,
+   "econNote": "Immunology market with a large salesforce: US operating margin about 45 percent, Nurix's 50 percent share = about 23 percent of US sales. Ex-US royalty about 15 percent. Blend: 0.65 x 23 + 0.35 x 15 = 20.2, rounded to 20 (draft used 25, which applied the oncology margin).",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate, no published figure found: CSU patients inadequately controlled on antihistamines in the US, EU and Japan (about 400,000 eligible) x 15 percent share x about 14,000 dollars net per year = about 0.8bn. MS excluded (no MS program started and no MS data in sources opened); draft had 1.0bn including MS.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Same patent estimate as the oncology lines (about 2040-41; unverified); approval would come 2033 or later, so exclusivity is short unless a patent extension applies.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 220,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 11,
+   "posRationale": "Base rate 11 percent for autoimmune from Phase 1. Adjusted to 6 because there is no patient data yet (only preclinical assays and healthy-volunteer BTK degradation reported without numbers), CSU already has an approved oral BTK inhibitor (remibrutinib), and no Phase 2 has started.",
+   "keyTrial": "None started in patients. Healthy-volunteer SAD/MAD tablet study NCT06717269 (completed, n=223).",
+   "efficacy": "No patient efficacy data. Healthy volunteers: company describes 'virtually complete BTK degradation' in blood and skin, with no percentages given. Preclinical: about 25-fold greater potency than remibrutinib in mast cell and basophil degranulation assays (company claim, SID 2026 release).",
+   "safety": "No immunology safety data beyond a general statement that the healthy-volunteer profile 'to date' supports further development; oncology safety profile applies (5.6 percent AE discontinuation in 142 CLL patients).",
+   "evidenceGaps": "No CSU or MS patient data; no Phase 2 start dates; healthy-volunteer degradation and safety numbers not disclosed; long-term safety of BTK degradation in non-cancer patients unknown.",
+   "nextCatalyst": "Phase 2 CSU and MS trial starts est. 2027 (no date guided).",
+   "competition": "Remibrutinib (Rhapsido, Novartis) is FDA-approved for CSU and symptomatic dermographism in adults who remain symptomatic on antihistamines (DailyMed label, updated Nov 2026). Omalizumab and dupilumab are also used in CSU (background knowledge, not opened). BeOne's tacabrutideg is in a CSU Phase 1 (NCT07005713, primary completion est. 30 Nov 2026). MS BTK programs were not checked.",
+   "categoryName": "Chronic spontaneous urticaria: oral BTK inhibitors and degraders",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "remibrutinib/Rhapsido (Novartis), omalizumab/Xolair (Novartis, Genentech), dupilumab/Dupixent (Sanofi, Regeneron), rilzabrutinib (Sanofi), tacabrutideg (BeOne, Phase 1 in CSU)",
+   "risks": [
+    "No patient proof of concept",
+    "Approved BTK inhibitor and biologics already serve CSU",
+    "Roche may deprioritize if CLL consumes resources"
+   ],
+   "sources": [
+    {
+     "name": "Nurix press release: SID 2026 preclinical and Phase 1 data",
+     "date": "2026.05.14",
+     "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-presents-new-preclinical-and-phase-1-ca0gr8c0coab.html"
+    },
+    {
+     "name": "Nurix Q2 2026 results (Phase 2 CSU/MS planning)",
+     "date": "2026.07.09",
+     "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-reports-second-quarter-2026-financial-results-and-h4xzed3pl7h9.html"
+    },
+    {
+     "name": "Nurix press release: Roche collaboration",
+     "date": "2026.06.08",
+     "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-announces-global-collaboration-with-roche-to-co-xf2dld0hce3m.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NX-5948 studies list (NCT06717269)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=NX-5948&pageSize=20&fields=NCTId,BriefTitle,Phase,OverallStatus,EnrollmentInfo,PrimaryCompletionDate,Condition,StartDate"
+    },
+    {
+     "name": "DailyMed Rhapsido (remibrutinib) label",
+     "date": "2026.11.16",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5e89bff-6ced-4165-acc5-fb13136b3a3d"
+    }
+   ]
+  },
+  {
+   "id": "gs-6791-irak4-degrader",
+   "drug": "GS-6791 (IRAK4 degrader)",
+   "brand": "",
+   "codes": "GS-6791, NX-0479",
+   "indication": "Not disclosed (immune-mediated inflammatory disease assumed; unverified)",
+   "modality": "small molecule",
+   "target": "IRAK4",
+   "mechanism": "Oral degrader of IRAK4, a kinase and scaffold in Toll-like receptor and IL-1 signaling, discovered by Nurix and licensed to Gilead.",
+   "stage": "Phase 1",
+   "stageDetail": "First-in-human Phase 1 in healthy volunteers under Gilead (Q3 2026 release); no ClinicalTrials.gov record found for GS-6791.",
+   "designations": "None found.",
+   "rights": "Gilead licensed it under the 2019 collaboration, the first program Gilead licensed. Nurix holds an option for 50/50 US profit sharing on up to two programs (reduced milestones if exercised) and otherwise receives milestones and tiered royalties (mid-single digit to low teens) on net sales.",
+   "econType": "royalty",
+   "netMarginPct": 9,
+   "econNote": "Royalty-only case: mid-single-digit to low-teens royalty, average about 9 percent. The US co-profit option is not valued because exercise terms are unknown.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Placeholder, my estimate: oral inflammation drug in an undisclosed indication with no human patient data; cut from the draft's 1.5bn. Speculative.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Assumes about 10 years of exclusivity after a 2033 launch; not verified against any patent.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 200,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 11,
+   "posRationale": "Base rate 11 percent for immunology from Phase 1; reduced to 5 because the study is in healthy volunteers, no indication or human data are public, and degrader safety in chronic inflammation is unproven.",
+   "keyTrial": "Not public (healthy-volunteer first-in-human study).",
+   "efficacy": "No public data.",
+   "safety": "No public data.",
+   "evidenceGaps": "Indication, dose, any biomarker data and Gilead's development plans are undisclosed. The 200M milestone figure is my allocation of Gilead's up to about 1.3bn total (as of 31 May 2026) and is unverified.",
+   "nextCatalyst": "No dated event; Gilead decision on advancing after Phase 1 (undated).",
+   "competition": "Other IRAK4 degraders and kinase inhibitors are in inflammatory disease development, for example Kymera and Sanofi's KT-474; its current status was not verified in this session.",
+   "categoryName": "IRAK4 degraders in inflammatory disease",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "KT-474 (Kymera, Sanofi; status unverified), IL-1 and IL-17 biologics as standard of care (various)",
+   "risks": [
+    "Gilead may drop the program without notice, as Sanofi did with STAT6",
+    "No disclosed indication or data",
+    "Royalty-only economics cap Nurix's share"
+   ],
+   "sources": [
+    {
+     "name": "Nurix press release: Gilead research term extension and GS-6791",
+     "date": "2026.10.05",
+     "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-announces-second-research-term-extension-for-zq5bb9a9yq9w.html"
+    },
+    {
+     "name": "Nurix Q3 2026 results",
+     "date": "2026.10.12",
+     "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-reports-third-quarter-2026-financial-results-and-n5zklsk1p6gt.html"
+    },
+    {
+     "name": "ClinicalTrials.gov search for GS-6791 (no studies returned)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=GS-6791&pageSize=5&fields=NCTId,BriefTitle,Phase,OverallStatus,EnrollmentInfo,PrimaryCompletionDate,Condition,StartDate"
+    }
+   ]
+  },
+  {
+   "id": "nx-1607-cbl-b-solid-tumors",
+   "drug": "NX-1607",
+   "brand": "",
+   "codes": "NX-1607",
+   "indication": "Advanced solid tumors (MSS colorectal, NSCLC, mCRPC, melanoma), alone and with pembrolizumab",
+   "modality": "small molecule",
+   "target": "CBL-B (E3 ubiquitin ligase)",
+   "mechanism": "Oral inhibitor of CBL-B, a negative regulator of T-cell and NK-cell activation, intended to lift the brake on immune attack on tumors.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1b monotherapy expansion cohorts (about 30 patients each in four tumor types) and a Phase 1a pembrolizumab combination cohort; first patients dosed Sep 2026. Dose escalation (NCT05107674, n=345 est.) has completed enrollment.",
+   "designations": "None found.",
+   "rights": "Wholly owned by Nurix.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned oncology: 55-65 per guide; used 55, the low end, because the drug is unproven and would likely need a partner. No licensor royalty found.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Placeholder, my estimate: a checkpoint-inhibitor add-on in MSS colorectal cancer and NSCLC; no efficacy data to anchor it.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Estimate only; composition-of-matter patent expiry not verified.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 25,
+   "posApprovalPct": 4,
+   "posBaseRatePct": 5,
+   "posRationale": "Base rate 5 percent for oncology from Phase 1. Slightly below the base rate because dose escalation has produced no public efficacy signal and checkpoint add-ons in cold tumors have a poor record. The remaining cost of 150M covers expansion and a randomized Phase 2 only; Nurix would likely partner before a pivotal trial.",
+   "keyTrial": "NX-1607-101 (NCT05107674), Phase 1/1b, n=345 estimated, open-label dose escalation and expansion, no comparator; dose-escalation primary completion est. 31 Aug 2026.",
+   "efficacy": "Not disclosed in the sources opened. Management reviewed dose-escalation data before choosing expansion cohorts (Q2 2026 release).",
+   "safety": "Not disclosed in the sources opened.",
+   "evidenceGaps": "No public response rates; unknown whether activity is above checkpoint inhibitors alone; biomarker strategy not public.",
+   "nextCatalyst": "Phase 1b expansion data, est. H2 2027 (not guided).",
+   "competition": "Checkpoint inhibitors (pembrolizumab, nivolumab) are the backbone; no CBL-B inhibitor is approved (background knowledge, not verified). MSS colorectal cancer has little immunotherapy benefit, so any response would be notable.",
+   "categoryName": "CBL-B inhibitors in solid tumors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "pembrolizumab/Keytruda (Merck), nivolumab/Opdivo (Bristol Myers Squibb), other CBL-B and E3 ligase programs (early stage; not verified)",
+   "risks": [
+    "No disclosed efficacy",
+    "Cold tumors resistant to immunotherapy",
+    "Cash needed for expansion with no partner"
+   ],
+   "sources": [
+    {
+     "name": "Nurix Q3 2026 results (NX-1607 expansion cohorts)",
+     "date": "2026.10.12",
+     "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-reports-third-quarter-2026-financial-results-and-n5zklsk1p6gt.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05107674",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=NX-1607&pageSize=10&fields=NCTId,BriefTitle,Phase,OverallStatus,EnrollmentInfo,PrimaryCompletionDate,Condition,StartDate"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Nurix Form 10-Q, quarter ended 31 Aug 2026 (cover: 109,249,814 shares at 30 Sep 2026; Brisbane HQ); filing date not confirmed, results 8-K filed 13 Oct 2026",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000049/nrix-20260831.htm"
+  },
+  {
+   "name": "Nurix Q3 2026 financial results and corporate update",
+   "date": "2026.10.12",
+   "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-reports-third-quarter-2026-financial-results-and-n5zklsk1p6gt.html"
+  },
+  {
+   "name": "Nurix Form 8-K: Sanofi discontinues STAT6 degrader SAR448272",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000055/nrix-20261103.htm"
+  },
+  {
+   "name": "Nurix press release: Sanofi decision (with Argus price-move data)",
+   "date": "2026.11.03",
+   "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-announces-sanofi-s-decision-to-discontinue-3yon79xmhab7.html"
+  },
+  {
+   "name": "Nurix press release: Roche global collaboration for bexobrutideg",
+   "date": "2026.06.08",
+   "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-announces-global-collaboration-with-roche-to-co-xf2dld0hce3m.html"
+  },
+  {
+   "name": "Nurix press release: HSR clearance, Roche collaboration closed",
+   "date": "2026.07.21",
+   "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-announces-hsr-clearance-of-global-collaboration-47svu00setlg.html"
+  },
+  {
+   "name": "Nurix press release: investor conferences (UBS 17 Nov, Jefferies 18 Nov, Piper Sandler 2 Dec)",
+   "date": "2026.11.10",
+   "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-to-participate-in-upcoming-investor-79yq60m1kws6.html"
+  },
+  {
+   "name": "Nurix press release: Arati V. Rao named chief medical officer",
+   "date": "2026.11.11",
+   "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-appoints-arati-v-rao-m-d-as-chief-medical-ornj1ckrahzb.html"
+  },
+  {
+   "name": "stockanalysis.com NRIX forecast (analyst ratings and targets)",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/nrix/forecast/"
+  },
+  {
+   "name": "stockanalysis.com NRIX statistics (shares, short interest, TTM revenue)",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/nrix/statistics/"
+  },
+  {
+   "name": "stockanalysis.com NRIX quarterly balance sheet",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/financials/nrix/balance-sheet/?p=quarterly"
+  },
+  {
+   "name": "Finviz NRIX quote page (price, short float, news list)",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=NRIX"
+  },
+  {
+   "name": "SEC EDGAR 8-K list for Nurix",
+   "date": "2026.11.28",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NRIX&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "name": "SEC EDGAR submissions for Nurix (business address, recent filings to 16 Nov 2026)",
+   "date": "2026.11.28",
+   "url": "https://data.sec.gov/submissions/CIK0001549595.json"
+  },
+  {
+   "name": "Nurix press release: Pfizer 7M milestone",
+   "date": "2026.09.29",
+   "url": "https://www.stocktitan.net/news/NRIX/nurix-therapeutics-announces-achievement-of-7-million-milestone-3r1bguu6gyyk.html"
+  },
+  {
+   "name": "Kymera press release: KT-621 BROADEN2 Phase 2b result (context for STAT6 class)",
+   "date": "2026.11.23",
+   "url": "https://www.stocktitan.net/news/KYMR/kymera-therapeutics-announces-positive-results-from-broaden2-phase-sm0j4uvbsgpl.html"
+  }
+ ],
+ "researchNotes": "Opened this session: 10-Q (cover, balance sheet, equity awards, warrants, ATM, Roche and Sanofi notes), Q2 and Q3 releases, 8-K on Sanofi and the Sanofi press release, ASH and EHA releases, Roche, HSR, Gilead, Pfizer releases, ClinicalTrials.gov records for CLL-306, CLL-201, NX-5948-203, the NX-5948, NX-1607 and BGB-16673 lists, DailyMed labels for Jaypirca and Rhapsido, BeOne Q3 release and news list, SEC submissions and 8-K lists, stockanalysis and finviz pages.\n\nUnverified or not found: (1) Nurix corporate deck: ir.nurixtx.com returned 403. (2) Composition-of-matter patent expiry for all lines (2041 and 2043 are estimates); patent term extension could add years. (3) Jaypirca sales (Lilly pages not opened), so no sales analog is used. (4) Published peak-sales consensus (paywalled; only FY2026 revenue estimate 744.8M is public). All peak sales, remaining development costs (250/120/150/150M), milestone allocation (400/250/220/200M; 710M of ex-US sales milestones excluded) and the option split in diluted shares are my estimates. (5) KT-474 status, MS BTK programs, omalizumab/dupilumab CSU status and CBL-B competitors come from background knowledge. (6) ASH 2027 dates (the ASH page opened lists only 2025 and 2026), CLL-201 readout timing and the accelerated approval filing date (est. mid to late 2028) are inferences from ClinicalTrials.gov dates. (7) 10-Q filing date not confirmed. (8) Cash after 31 Aug 2026 is not reported; post-quarter items are small (Gilead 10M fee, Pfizer 7M milestone, 8M lease allowance) against about 85-90M of quarterly net burn. (9) The 46 percent one-month fall and 28.23 52-week high in the draft could not be confirmed and were removed. (10) Cancer Discovery BTK A428D pan-resistance report was not re-opened.\n\nConflicts: the 4 Nov drop is reported as 28.4 percent (Finviz headline) and 38.23 percent (Argus data on StockTitan); the 38.23 percent close-to-close figure is used. Short interest is 18.28 percent of float on Finviz and 21.81 percent on stockanalysis; stated as 18 to 22 percent. Finviz and stockanalysis share counts (109.20M, 109.25M) agree with the 10-Q. stockanalysis lists 'total debt' of 65.3M, which is operating leases; excluded. The Roche release says up to 2.3bn in total payments; the 10-Q breaks this into 700M upfront plus about 1.6bn. Reported Q3 net income (549.8M) comes from 653.2M of one-time Roche license revenue; TTM revenue 701.9M includes it, underlying TTM about 49M.\n\nChanges from the draft that affect value: HQ corrected to Brisbane; R/R CLL peak 2.0bn to 1.5bn (share 30 to 22 percent), launch 2029.3 to 2029.5, approval probability 55 to 60; combinations peak 1.5bn to 1.0bn; CSU/MS peak 1.0bn to 0.8bn and margin 25 to 20; GS-6791 peak 1.5bn to 1.0bn, launch 2033, approval 6 to 5; NX-1607 launch 2033.5. I could not rerun the model; scaling the draft read-out gives pipeline rNPV of about 450M (R/R CLL about 430M, combinations about 20M, CSU/MS about -13M, GS-6791 about 9M, NX-1607 about 1M), equity value about 1.51bn, or about 12.9 dollars per diluted share versus 14.76 (about -12 percent). Platform R&D and G&A are not charged in the asset lines, so true value is likely lower. The draft's pirtobrutinib 'accelerated approval' precedent was not supported: the Jaypirca label shows accelerated approval only for mantle cell lymphoma, with CLL now a regular indication.\n\nValuation gap versus analysts: the mean target of 33.50 implies about 3.9bn and I could not reproduce it; analysts likely assume higher peak sales, higher probabilities, an earlier launch and no overhead. Not forced toward the target.\n\nContext: Kymera's STAT6 degrader KT-621 reported positive Phase 2b atopic dermatitis results on 23 Nov 2026 and Kymera raised 1.75bn, so the STAT6 class is not discredited; Sanofi gave no reason for ending SAR448272. Nurix named a new chief medical officer on 11 Nov 2026 (predecessor not stated). Insider Form 144 filings on 3 Nov and Forms 4 on 4 Nov were not opened.\n\nPrograms left out: STAT6 degrader SAR448272 (terminated 3 Nov 2026; remaining Sanofi programs are preclinical and valued at 0); zelebrudomide NX-2127 (development discontinued); Pfizer degrader-antibody conjugates (research stage); Gilead oncology research program (term extended two years for a 10M fee); other discovery. BeOne competitor timing: if tacabrutideg is filed mid-2027 an FDA decision would fall near or after May 2028, so it is not listed as a dated catalyst.",
+ "valueCase": {
+  "whyCheap": "The shares fell 38.2 percent on 4 Nov 2026 (6.9 times average volume) after Sanofi ended the Phase 1 STAT6 degrader SAR448272 without giving a reason; Nurix expects no further milestones or royalties on it, and the drop showed partners can end Nurix programs without notice. The market cap of 1.61bn is only 1.5 times cash of 1.06bn, and 18 to 22 percent of the float is sold short. The remaining value rests mainly on bexobrutideg, whose Phase 3 reads out around 2029 and which trails BeOne's tacabrutideg.",
+  "marketFears": [
+   "Partners can drop programs without explanation (Sanofi STAT6), so Gilead and Pfizer milestones may also be worth little",
+   "BeOne's tacabrutideg reaches market first (potential filing mid-2027) and takes the BTK-degrader slot in CLL",
+   "The open-label Phase 3 against pirtobrutinib may fail, with no Nurix revenue for years",
+   "Cash of 1.06bn is committed to a roughly 12-quarter plan, so more equity will be needed before launch"
+  ],
+  "closesGap": [
+   {
+    "event": "ASH 2026 bexobrutideg poster (Phase 1a/1b update) and BeOne tacabrutideg abstracts",
+    "date": "2026-12-13"
+   },
+   {
+    "event": "FY2026 results and 10-K with 2027 spend and filing timing",
+    "date": "2027-01-28"
+   },
+   {
+    "event": "BeOne tacabrutideg R/R CLL submission to FDA (potential, mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "First NX-1607 Phase 1b expansion data (est.)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "ASH 2027 bexobrutideg updates including first venetoclax-combination data (est., dates unverified)",
+    "date": "2027-12-11"
+   },
+   {
+    "event": "DAYBreak CLL-201 pivotal Phase 2 ORR readout (est.)",
+    "date": "2028-03-15"
+   }
+  ],
+  "trapRisks": [
+   "Roche's 60 percent funding and 50/50 US profit share cap what shareholders receive: a 1.5bn-sales drug yields about 375M of Nurix pre-tax profit",
+   "If BeOne launches first and wins, bexobrutideg peak sales could fall well below the 1.5bn modelled",
+   "Unallocated platform R&D, G&A and NX-1607 spend (about 100M a year or more) are not in the asset lines and drain the cash that supports the price",
+   "A raise at a low price: 300M through the existing at-the-market program at 14.76 would issue about 20M shares, 18.6 percent of the basic count"
+  ],
+  "financing": "About 12 quarters of runway at an estimated 85-90M net quarterly burn (1,063M cash at 31 Aug 2026; management guides 'into 2H 2029'). No financing is needed before 2028; a 300M at-the-market program with Piper Sandler had full capacity left at 31 Aug 2026. Likely next raise is 2028 to 2029 around CLL-201 data or the filing; at 14.76, 300M issues about 20M shares (about 18.6 percent of basic).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "My corrected inputs give about 1.51bn of equity value, or about 12.9 dollars per diluted share, below the 14.76 price, before charging unallocated overhead. Net cash is about 9.1 dollars per diluted share, so the market pays about 5.7 dollars for a pipeline I value at about 3.8 dollars."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "bexobrutideg",
+  "reason": "Bexobrutideg, a BTK degrader for relapsed or refractory CLL, has only single-arm Phase 1a data (83% ORR, 22.1-month median PFS), and its controlled Phase 3 (CLL-306) does not complete until about October 2029, so no pivotal trial is positive yet. Nurix keeps only about 25% of sales as pre-tax profit because Roche co-develops it, BeOne's tacabrutideg is roughly 1.5 years ahead, and every other asset is Phase 1 with 4-15% approval odds or is partnered.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "BeOne's tacabrutideg met its pivotal Phase 2 endpoint, may file around mid-2027, and its 500-patient Phase 3 versus pirtobrutinib reads out around April 2028, about 1.5 years before Nurix's CLL-306, so it could take the post-covalent BTK inhibitor CLL market first",
+   "Only 27% of Phase 1a patients had a prior non-covalent BTK inhibitor, so efficacy after pirtobrutinib is unproven, and the entrenched pirtobrutinib (Lilly) has a controlled Phase 3 result (HR 0.58) and a label for untreated CLL",
+   "Partners can end Nurix programs without notice, as Sanofi did with the STAT6 degrader SAR448272, and Roche holds about half the bexobrutideg economics, so the earlier-line and immunology expansion is Phase 1 with 6-15% approval odds"
+  ],
+  "checked": true
+ }
+}

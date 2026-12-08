@@ -1,0 +1,246 @@
+{
+ "id": "prostate-cancer-mcrpc",
+ "drugToBeat": {
+  "drug": "lutetium Lu 177 vipivotide tetraxetan (Pluvicto)",
+  "company": "Novartis",
+  "why": "It is the only drug with randomized wins in both post-ARPI settings (PSMAfore rPFS HR 0.41; VISION OS HR 0.62) and the class's fastest-growing product (USD 1,967m in 9M 2026), and it sits in the same post-ARPI population gedatolisib targets."
+ },
+ "incumbentFlaw": "The post-ARPI effect is modest in absolute terms: PSMAfore median rPFS was 9.3 months versus 5.6 on ARPI switch, and OS was not significantly better (24.5 vs 23.1 months, HR 0.91, with crossover). It works only in PSMA-PET-positive patients and carries dry mouth in 61%, Grade 3-4 lymphopenia in 27% and radiation and renal warnings.",
+ "scores": [
+  {
+   "drug": "lutetium Lu 177 vipivotide tetraxetan",
+   "company": "Novartis",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 5,
+   "note": "PSMAfore rPFS HR 0.41 and VISION OS HR 0.62; 6% discontinued for adverse reactions but PSMA PET selection and radiation precautions are needed."
+  },
+  {
+   "drug": "gedatolisib + darolutamide",
+   "company": "Celcuity",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 2,
+   "note": "Single-arm n=45: rPFS 9.1 months post-enzalutamide (n=18) and 15.7 post-abiraterone (n=22); Grade 3 related events 20%; weekly IV 3 of 4 weeks until progression."
+  },
+  {
+   "drug": "talazoparib + enzalutamide",
+   "company": "Pfizer",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 2,
+   "convenience": 5,
+   "evidence": 5,
+   "note": "HRR-deficient first-line rPFS 30.7 vs 12.3 months and OS HR 0.62, but Grade 3+ anemia 43-49% and an HRR-only label; not like-for-like with post-ARPI patients."
+  },
+  {
+   "drug": "olaparib",
+   "company": "AstraZeneca / Merck",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "PROfound cohort A rPFS 7.4 vs 3.6 months (HR 0.34) and OS HR 0.69 against ARPI switch; 16% discontinued for adverse reactions in PROpel."
+  },
+  {
+   "drug": "cabazitaxel",
+   "company": "Sanofi",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 1,
+   "convenience": 2,
+   "evidence": 5,
+   "note": "CARD rPFS 8.0 vs 3.7 months (HR 0.54) and OS HR 0.64 versus ARPI switch; boxed warning and Grade 3-4 neutropenia 45% with G-CSF."
+  },
+  {
+   "drug": "niraparib/abiraterone",
+   "company": "Johnson & Johnson",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "BRCA-mutated first-line rPFS 16.6 vs 10.9 months (HR 0.53); OS HR 0.79 with interval crossing 1; one pill daily."
+  },
+  {
+   "drug": "opevesostat",
+   "company": "Merck",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 1,
+   "note": "No controlled data; two Phase 3 trials vs ARPI switch on OS (n about 1,314 and 1,310); needs lifelong steroid replacement."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "PSMAfore (NCT04689828)",
+   "comparison": "Pluvicto vs change of ARPI (abiraterone or enzalutamide), PSMA-positive mCRPC after one ARPI, taxane-naive, n=468",
+   "status": "Completed",
+   "readout": "Reported (rPFS final analysis 2023; OS later)",
+   "result": "rPFS 9.3 vs 5.6 months (HR 0.41); OS 24.5 vs 23.1 months (HR 0.91, not significant, with crossover). Figures from the class record; registry result not re-fetched.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04689828"
+  },
+  {
+   "trial": "SPLASH (NCT04647526)",
+   "comparison": "177Lu-PNT2002 vs abiraterone or enzalutamide, PSMA-positive mCRPC after one ARPI, n=455",
+   "status": "Active, not recruiting; primary completion 2023-11-01",
+   "readout": "rPFS posted January 2026; OS posting anticipated March 2029",
+   "result": "rPFS 9.5 vs 6.0 months (HR 0.71, 0.55 to 0.92, p=0.0088); ORR 32% vs 8%; OS not yet reported.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04647526"
+  },
+  {
+   "trial": "ECLIPSE (NCT05204927)",
+   "comparison": "177Lu-PSMA-I&T (Curium) vs abiraterone or enzalutamide, PSMA-positive mCRPC after an ARPI, n=439",
+   "status": "Active, not recruiting; primary completion 2024-08-02",
+   "readout": "Primary rPFS completed; no registry results posted",
+   "result": "Not reported in the registry; the class record says the rPFS endpoint was met in 2024 (not re-verified here).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05204927"
+  },
+  {
+   "trial": "CARD (NCT02485691)",
+   "comparison": "Cabazitaxel vs abiraterone or enzalutamide, mCRPC after docetaxel and one ARPI, n=255",
+   "status": "Completed",
+   "readout": "Reported",
+   "result": "rPFS 8.0 vs 3.7 months (HR 0.54, 0.40 to 0.73); OS 13.6 vs 11.0 months (HR 0.64).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT02485691"
+  },
+  {
+   "trial": "PROfound (NCT02987543)",
+   "comparison": "Olaparib vs enzalutamide or abiraterone, HRR-mutated mCRPC after an ARPI, n=387",
+   "status": "Completed",
+   "readout": "Reported",
+   "result": "Cohort A rPFS 7.4 vs 3.6 months (HR 0.34); OS 19.1 vs 14.7 months (HR 0.69), per the class record.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT02987543"
+  },
+  {
+   "trial": "TheraP (NCT03392428)",
+   "comparison": "177Lu-PSMA-617 vs cabazitaxel, PSMA-positive mCRPC after docetaxel, randomized Phase 2, n=201 (ANZUP)",
+   "status": "Completed",
+   "readout": "Primary analysis 2021; OS follow-up published 2024",
+   "result": "Primary endpoint was PSA50 response (published as higher with the radioligand; primary figure not retrieved here, unverified). Crossover-adjusted OS HR 0.92 to 0.97 (CIs include 1) per JAMA Netw Open 2024 (PMID 39287944).",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/39287944/"
+  },
+  {
+   "trial": "OMAHA-004, MK-5684-004 (NCT06136650)",
+   "comparison": "Opevesostat plus steroid replacement vs abiraterone or enzalutamide, mCRPC after one ARPI, n about 1,314",
+   "status": "Recruiting; started 2023-12-18",
+   "readout": "Primary completion estimated 2028-05-10; primary endpoint OS",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06136650"
+  },
+  {
+   "trial": "OMAHA-003, MK-5684-003 (NCT06136624)",
+   "comparison": "Opevesostat vs abiraterone or enzalutamide, mCRPC after ARPI and taxane, n about 1,310",
+   "status": "Recruiting",
+   "readout": "Primary completion estimated 2028-11-30; primary endpoints OS by AR ligand-binding-domain mutation status",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06136624"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "CELC",
+   "assetId": "gedatolisib-mcrpc",
+   "drug": "gedatolisib (with darolutamide)",
+   "status": "Too early to tell",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Single-arm rPFS of 9.1 months post-enzalutamide (n=18) and 15.7 months post-abiraterone (n=22) against 5.6 months for the ARPI-switch control in PSMAfore; Grade 3 related events 20% and no treatment-related discontinuations in 45 patients.",
+   "against": "Pluvicto (lutetium Lu 177 vipivotide tetraxetan)",
+   "proofEvent": "Randomized Phase 2 dose-selection study versus an active control showing an rPFS gain of 3 months or more; start guided for H1 2027, efficacy readout undated. The registry lists CELC-G-201 primary completion as January 2028 (estimated).",
+   "proofDate": "2028-01-31",
+   "proofDateLabel": "Jan 2028 (registry estimate for CELC-G-201 primary completion; randomized Phase 2 readout undated)",
+   "whatWouldDisprove": "A randomized rPFS gain under 3 months over an ARPI switch or Pluvicto, Grade 3 rash and stomatitis above 25% in 100 or more patients, or a negative class read-across from a Phase 3 PI3K/AKT failure."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "olaparib (Lynparza)",
+   "company": "AstraZeneca / Merck",
+   "why": "Won head-to-head against ARPI switch in PROfound (rPFS HR 0.34, OS HR 0.69) in HRR-mutated patients, but only for the biomarker-positive minority."
+  },
+  {
+   "drug": "talazoparib plus enzalutamide (Talzenna)",
+   "company": "Pfizer",
+   "why": "Largest effect in the class in HRR-deficient first-line disease (rPFS 30.7 vs 12.3 months, OS HR 0.62), at a cost of 43-49% Grade 3+ anemia; biomarker-limited."
+  },
+  {
+   "drug": "opevesostat",
+   "company": "Merck",
+   "why": "Two Phase 3 trials versus ARPI switch on overall survival (primary completion May and November 2028, estimated); a win would reset the post-ARPI benchmark."
+  },
+  {
+   "drug": "177Lu-PNT2002 (SPLASH) and 177Lu-PSMA-I&T (ECLIPSE)",
+   "company": "Eli Lilly (POINT) and Curium",
+   "why": "Both beat ARPI switch on rPFS (SPLASH HR 0.71) but with smaller effect than PSMAfore; competitors to Pluvicto rather than a threat to its lead."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov NCT06190899, CELC-G-201 gedatolisib plus darolutamide",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06190899",
+   "date": "2026-04"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06136650, OMAHA-004 opevesostat",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06136650",
+   "date": "2026-10"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06136624, OMAHA-003 opevesostat",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06136624"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04647526, SPLASH 177Lu-PNT2002 (posted results)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04647526"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05204927, ECLIPSE 177Lu-PSMA-I&T",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05204927"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03392428, TheraP",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03392428"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT02485691, CARD cabazitaxel",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT02485691"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT02987543, PROfound olaparib",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT02987543"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05348577, CAPItello-280",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05348577"
+  },
+  {
+   "name": "AstraZeneca, Update on CAPItello-280 Phase III trial (discontinued)",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2025/update-on-capitello-280-phase-iii-trial.html",
+   "date": "2025-04-29"
+  },
+  {
+   "name": "JAMA Network Open 2024, Lu-177 PSMA vs comparator treatments and survival in mCRPC (TheraP, PMID 39287944)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39287944/",
+   "date": "2024-09"
+  },
+  {
+   "name": "Pluvicto prescribing information (DailyMed)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14908037-2892-4d98-a053-253ce35afb1a",
+   "date": "2026-08-12"
+  },
+  {
+   "name": "Class record: prostate-cancer-mcrpc.json (fact-checked, 25 Nov 2026)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06190899"
+  }
+ ],
+ "notes": "Gedatolisib has no controlled efficacy data, so it is \"Too early to tell\". Its only comparison is cross-trial: single-arm n=45 against PSMAfore's ARPI-switch control. No gedatolisib head-to-head exists. PubMed searches for a mCRPC network meta-analysis returned nothing, so no indirect comparison was found. Correction to the class record: capivasertib CAPItello-280 was stopped on 29 April 2025 after the data monitoring committee judged it unlikely to meet rPFS and OS endpoints (AstraZeneca release); the registry's March 2026 primary completion is stale and the competitor catalyst dated 2027-06-30 should be dropped. This is a negative read-across for PI3K/AKT-pathway combinations, though gedatolisib is a pan-PI3K/mTOR agent paired with an AR inhibitor, not an AKT inhibitor plus chemotherapy. The registry entry for CELC-G-201 lists a Phase 2 arm at a single recommended dose and no active comparator; the randomized Phase 2 is company guidance (H1 2027) and not yet registered in the record read. Head-to-head list excludes add-on trials against placebo (TALAPRO-2, PROpel, MAGNITUDE, CAPItello-280) and VISION (versus best standard of care). Not retrieved: ECLIPSE results, TheraP primary PSA50 figures, PSMAfore registry numbers (taken from the class record). Cross-trial caveats: rPFS values mix post-ARPI, first-line and biomarker-selected populations, and PSMAfore OS was confounded by crossover. Celcuity press release site returned 403, so the ESMO data are from the class record only.",
+ "_challenged": false,
+ "_changes": []
+}

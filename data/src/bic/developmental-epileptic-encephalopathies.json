@@ -1,0 +1,242 @@
+{
+ "id": "developmental-epileptic-encephalopathies",
+ "drugToBeat": {
+  "drug": "fenfluramine (Fintepla)",
+  "company": "UCB",
+  "why": "It has the largest controlled seizure effect among approved DEE drugs (Dravet median -74.9% vs -19.2% on placebo), with Dravet and LGS labels, about $480M of 2025 sales, and top ranking in network meta-analyses; Epidiolex has larger sales (about $1.1B annualised) but a smaller effect."
+ },
+ "incumbentFlaw": "Boxed warning for valvular heart disease and pulmonary arterial hypertension, with echocardiograms before, during and after treatment under a REMS; 13% discontinued for adverse reactions in Dravet vs 6% on placebo. In LGS the effect is much smaller (drop seizures median -23.7% vs -8.7%), it needs twice-daily dosing, and it does not treat the underlying gene defect or development.",
+ "scores": [
+  {
+   "drug": "fenfluramine (Fintepla)",
+   "company": "UCB",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 5,
+   "note": "Dravet Study 1 median -74.9% vs -19.2% on placebo; cardiac boxed warning, echocardiogram REMS, twice-daily oral solution."
+  },
+  {
+   "drug": "cannabidiol (Epidiolex)",
+   "company": "Jazz Pharmaceuticals",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 5,
+   "note": "Dravet median -39% vs -13%, LGS drop seizures -44% vs -22%; ALT above 3x normal in 13% vs 1%, discontinuation 11.8% vs 1.3%; no boxed warning."
+  },
+  {
+   "drug": "stiripentol (Diacomit)",
+   "company": "Biocodex",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 2,
+   "note": "Responders 71% vs 5% and 67% vs 9% in two small trials (n=41 and n=23) with clobazam; somnolence 67%, blood counts every 6 months, must be combined with clobazam."
+  },
+  {
+   "drug": "relutrigine (SCN2A/SCN8A)",
+   "company": "Praxis Precision Medicines",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 3,
+   "note": "EMBOLD Cohort 2: 53% placebo-adjusted motor seizure reduction (28 vs 25 patients, stopped at interim); no drug-related serious adverse events; oral once daily."
+  },
+  {
+   "drug": "elsunersen (SCN2A)",
+   "company": "Praxis Precision Medicines",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 1,
+   "evidence": 2,
+   "note": "77% placebo-adjusted reduction from 7 treated vs 2 sham patients (95% CI 33 to 92); registrational EMBRAVE3 is single-arm; intrathecal every 4 weeks."
+  },
+  {
+   "drug": "zorevunersen (Dravet)",
+   "company": "Stoke Therapeutics",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 2,
+   "note": "No controlled data until EMPEROR (Q3 2027); open-label median convulsive seizure reductions 58.82% to 90.91%; CSF protein elevated in 45% to 94% depending on cut; post-lumbar puncture syndrome 25%."
+  },
+  {
+   "drug": "bexicaserin",
+   "company": "Lundbeck",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 2,
+   "evidence": 3,
+   "note": "PACIFIC Phase 1b/2: median -53.3% vs -20.8% (35 vs 9 patients); designed to avoid 5-HT2B valve risk; three-times-daily; Phase 3 readouts due around year-end 2026."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "NCT01405053 (Eisai, rufinamide in LGS ages 1 to under 4)",
+   "comparison": "Rufinamide vs investigator-chosen other approved antiseizure drug, add-on, LGS, 37 patients, open-label randomized",
+   "status": "Completed (results posted 2019)",
+   "readout": "Primary completion 2015-11-02",
+   "result": "Primary endpoint was behaviour (Child Behavior Checklist T-score), not seizures: 55.7 (n=15) vs 54.8 (n=4) at Week 106, difference 2.6, 95% CI -10.5 to 15.7, p=0.69. Comparator is an unspecified pooled drug, not a named competitor, and none of the drugs in this tracker was tested.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT01405053"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "PRAX",
+   "assetId": "relutrigine-scn2a-scn8a-dee",
+   "drug": "relutrigine",
+   "status": "Possible candidate",
+   "evidenceGrade": "No comparative data",
+   "edge": "Only drug with randomized placebo-controlled data in SCN2A and SCN8A gain-of-function epilepsy (53% placebo-adjusted motor seizure reduction, 28 vs 25 patients, p<0.0002 vs interim boundary of 0.04), where nothing is approved; oral once daily with no known cardiac or liver monitoring.",
+   "against": "Fenfluramine (drug to beat); in this gene-defined population the real comparator is off-label sodium channel blockers (phenytoin, carbamazepine, lacosamide), which have no controlled data.",
+   "proofEvent": "FDA action on the SCN2A/SCN8A NDA (priority review, major amendment extended the date from 27 Sep).",
+   "proofDate": "2026-12-27",
+   "proofDateLabel": "FDA action date 27 Dec 2026",
+   "whatWouldDisprove": "A complete response letter, or a label restricted by the small interim-stopped cohort; a durable effect well below 53% in the extension or real-world use would also weaken it."
+  },
+  {
+   "ticker": "PRAX",
+   "assetId": "relutrigine-broad-dee",
+   "drug": "relutrigine",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "No controlled efficacy data outside SCN2A and SCN8A; EMERALD (about 200 patients, 1.0 or 1.5 mg/kg/day vs placebo, ages 2 to 65) is the first large test, with once-daily oral dosing as the convenience claim.",
+   "against": "Fenfluramine and cannabidiol (approved in Dravet and LGS) and bexicaserin (DEEp OCEAN, 367 patients, reads out at a similar time).",
+   "proofEvent": "EMERALD Phase 3 topline in broad DEEs (primary endpoint: change in monthly motor seizures over 16 weeks).",
+   "proofDate": "2026-12-31",
+   "proofDateLabel": "Q4 2026 (company guidance)",
+   "whatWouldDisprove": "A miss on motor seizures, or a win driven only by SCN2A and SCN8A patients; sodium channel blockers can worsen Dravet seizures, so a poor result in SCN1A patients would also limit a broad label."
+  },
+  {
+   "ticker": "PRAX",
+   "assetId": "elsunersen-scn2a-dee",
+   "drug": "elsunersen",
+   "status": "Possible candidate",
+   "evidenceGrade": "No comparative data",
+   "edge": "77% placebo-adjusted seizure reduction (95% CI 33 to 92) in EMBRAVE Part A, with 71% having a reduction above 50%; a disease-modifying antisense approach for early-onset SCN2A DEE with Breakthrough designation and no approved rival.",
+   "against": "Fenfluramine (drug to beat) and, within SCN2A, Praxis's own oral relutrigine, which has more controlled data (n=53 vs 9).",
+   "proofEvent": "EMBRAVE3 single-arm registrational topline (about 40 patients, 24 weeks), then NDA.",
+   "proofDate": "2027-12-31",
+   "proofDateLabel": "2027 (company guidance, no quarter given; date is an estimate)",
+   "whatWouldDisprove": "A median seizure reduction well below 50% in EMBRAVE3, or an intrathecal safety signal such as the CSF protein or procedure effects seen with zorevunersen."
+  },
+  {
+   "ticker": "STOK",
+   "assetId": "zorevunersen-dravet-syndrome",
+   "drug": "zorevunersen",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Only SCN1A-targeted drug in Phase 3; open-label median convulsive seizure reductions of 58.82% to 90.91% on top of standard drugs (n=81, NEJM 2026) plus claimed adaptive-behaviour gains, a developmental benefit no approved drug has shown.",
+   "against": "Fenfluramine (Dravet median -74.9% vs -19.2% on placebo), which is controlled, whereas zorevunersen data are uncontrolled and exposed to regression to the mean.",
+   "proofEvent": "EMPEROR Phase 3 topline (sham-controlled, 162 patients, primary endpoint log change in major motor seizures at Week 28; key secondaries seizure durability and a Vineland-3 composite at Week 52).",
+   "proofDate": "2027-09-30",
+   "proofDateLabel": "Q3 2027 (company guidance); long-term open-label data at AES 4 to 8 Dec 2026 come first",
+   "whatWouldDisprove": "A non-significant EMPEROR result on seizures, or a durable CSF or nervous-system safety signal (elevated CSF protein in up to about 94% by company count, post-lumbar puncture syndrome 25%)."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "cannabidiol (Epidiolex)",
+   "company": "Jazz Pharmaceuticals",
+   "why": "Market leader by sales (about $1.1B annualised) with the broadest label (Dravet, LGS, tuberous sclerosis) and no boxed warning, but network meta-analysis gives OR 0.20 for seizure response vs fenfluramine in Dravet (95% CI 0.07 to 0.54); it is the incumbent to beat on share, not efficacy. Oral capsule decision 16 Apr 2027 and a 120-patient DEE Phase 3 (NCT07723976) are ahead."
+  },
+  {
+   "drug": "bexicaserin",
+   "company": "Lundbeck",
+   "why": "Oral 5-HT2C agonist designed to avoid fenfluramine's valve risk, with Phase 1b/2 median -53.3% vs -20.8% (35 vs 9 patients) and Breakthrough designation; DEEp OCEAN (367 patients) reads out end Q4 2026 or Q1 2027 and DEEp SEA (Dravet, 108 patients) has primary completion 31 Dec 2026, so it is the nearest rival for a broad DEE label."
+  },
+  {
+   "drug": "stiripentol (Diacomit)",
+   "company": "Biocodex",
+   "why": "Ranked top in some Dravet network meta-analyses (Seizure 2024; Epilepsia Open 2024, risk difference vs fenfluramine 1% for 50% response, 95% CI -20% to 22%), but those rest on 64 randomized patients, one analysis was funded by Biocodex, and it needs clobazam plus blood counts."
+  },
+  {
+   "drug": "clemizole (EPX-100)",
+   "company": "Epygenix / Harmony Biosciences",
+   "why": "Oral Dravet and LGS add-on with about 50% median seizure reduction in uncontrolled extension data; ARGUS (150 patients) and LIGHTHOUSE (260 patients) were still enrolling on 24 Nov 2026, with controlled data in 2027 to 2028."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Praxis Q3 2026 results release (relutrigine action date, EMERALD timing, EMBOLD data)",
+   "date": "2026-11-09",
+   "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-corporate-update-and-reports-3ii9bw6am0kw.html"
+  },
+  {
+   "name": "Stoke Therapeutics news index (EMPEROR timing)",
+   "date": "2026-11-24",
+   "url": "https://www.stocktitan.net/news/STOK/"
+  },
+  {
+   "name": "ClinicalTrials.gov: relutrigine, zorevunersen, elsunersen studies (no active-comparator arms)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=relutrigine+OR+PRAX-562+OR+zorevunersen+OR+elsunersen&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov: bexicaserin, clemizole, carisbamate studies",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=bexicaserin+OR+clemizole+OR+EPX-100+OR+carisbamate&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov: fenfluramine epilepsy studies (placebo-controlled only)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Epilepsy&query.intr=fenfluramine&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT01405053 rufinamide vs other AED in LGS (ages 1 to under 4)",
+   "date": "2019-08-06",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT01405053"
+  },
+  {
+   "name": "PubMed: Pharmacotherapy for Dravet Syndrome network meta-analysis, Drugs 2023 (CBD vs fenfluramine OR 0.20)",
+   "date": "2023",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38277848,37695433,37536151,36301414"
+  },
+  {
+   "name": "PubMed: Stiripentol, cannabidiol and fenfluramine network meta-analysis, Epilepsia Open 2024 (Biocodex-funded); Seizure 2024 network meta-analysis; Frontiers in Pharmacology 2025 LGS network meta-analysis",
+   "date": "2024",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40078280,39612634,38427284,38354598"
+  },
+  {
+   "name": "DailyMed Fintepla label",
+   "date": "2026-10-22",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e88f360e-33ad-4cd6-b2de-5ef885857c5d"
+  },
+  {
+   "name": "DailyMed Epidiolex label",
+   "date": "2026-05-29",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bf27097-4870-43fb-94f0-f3d0871d1eec"
+  },
+  {
+   "name": "Lagae et al, Lancet 2019, fenfluramine in Dravet syndrome",
+   "date": "2019-12-17",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31862249/"
+  },
+  {
+   "name": "Laux et al, NEJM 2026, zorevunersen in Dravet syndrome",
+   "date": "2026-03-05",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41780062/"
+  },
+  {
+   "name": "Lundbeck: last patient randomized in DEEp OCEAN",
+   "date": "2026-07-20",
+   "url": "https://news.cision.com/h--lundbeck-a-s/r/lundbeck-announces-last-patient-randomized-in-deep-ocean--a-large-phase-iii-trial-in-developmental-a,c4375992"
+  },
+  {
+   "name": "Jazz Q3 2026 results (Epidiolex sales, capsule action date)",
+   "date": "2026-11-02",
+   "url": "https://www.stocktitan.net/news/JAZZ/jazz-pharmaceuticals-announces-third-quarter-2026-financial-l8jg6lznyqs4.html"
+  }
+ ],
+ "notes": "No randomized head-to-head trial of two named active drugs exists in this class. Registry searches (Dravet, LGS, fenfluramine, relutrigine, zorevunersen, elsunersen, bexicaserin, clemizole, carisbamate) found only placebo or sham comparators; the single active-vs-active DEE-class record is NCT01405053 (rufinamide vs unspecified other drug in LGS, behaviour endpoint, n=37, not seizure efficacy), listed for completeness. Indirect evidence exists only for approved drugs in Dravet: network meta-analyses rank fenfluramine above cannabidiol (OR 0.20 for CBD vs fenfluramine seizure response) and show stiripentol comparable to fenfluramine, but the stiripentol results rest on 64 randomized patients and two analyses were Biocodex-funded; no network meta-analysis includes any tracked drug. Tracked drugs have no comparison with the drug to beat: relutrigine (SCN2A/SCN8A) and elsunersen (SCN2A) were studied in gene-defined populations where fenfluramine was not tested, and zorevunersen has only open-label data until EMPEROR. Fenfluramine's 55.7-point placebo difference and relutrigine's 53% placebo-adjusted figure use different statistics, syndromes and seizure types, so they cannot be ranked. Unverified: the fenfluramine Study 2 and 3 sizes, Fintepla 2025 sales, zorevunersen CSF protein rates above 50 mg/dL, the company claim of no advisory committee and a closed inspection for relutrigine (from the company record; not opened here), the EMBOLD and EMBRAVE numbers beyond the 86% extension figure, and dates for EMBRAVE3 topline (guided only as 2027). Full texts of the network meta-analyses were not opened, so only abstract-level numbers are quoted. Proof dates for relutrigine EMERALD (Q4 2026), EMPEROR (Q3 2027) and EMBRAVE3 are quarter-end estimates from company guidance.",
+ "_challenged": false,
+ "_changes": []
+}

@@ -1,0 +1,731 @@
+{
+ "ticker": "ANIP",
+ "name": "ANI Pharmaceuticals, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Princeton, New Jersey",
+ "website": "https://www.anipharmaceuticals.com",
+ "status": "independent",
+ "statusNote": "ANI is the acquirer, not a target. On 5 Nov 2026 it announced a recommended cash offer for Egetis Therapeutics AB (SEK 11.25 per share; about SEK 5.6 billion or $560M including the convertible and warrants; about $434M enterprise value after a $190M priority review voucher sale). The acceptance period was guided to run from about 20 Nov to about 18 Dec 2026 and closing to late 2026 or early 2027; I could not confirm that the offer document has been published or that the period has started. The record values ANI before the deal.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Specialty and generic drug maker whose growth comes from Purified Cortrophin Gel (repository corticotropin, ACTH), the ILUVIEN eye implant and a portfolio of about 138 generic product families.",
+ "whyOnList": "Screens cheap at about 7.3x 2026 guided adjusted EPS ($9.37-9.71) and about $205M of trailing free cash flow against a $1.58B market cap, with the price near the bottom of its $67.14-$87.76 52-week range. The next 18 months test whether the Cortrophin gout expansion restores growth after two guidance cuts: first 2027 guidance (likely mid-Jan 2027), FY2026 results (about 26 Feb 2027) and the Egetis close are the nearest moves.",
+ "therapeuticAreas": [
+  "Rare disease and inflammation",
+  "Ophthalmology",
+  "Generics"
+ ],
+ "market": {
+  "price": 69.67,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1583.6,
+  "sharesBasicM": 22.73,
+  "sharesDilutedM": 23,
+  "sharesNote": "Basic = 22,718,931 common plus 10,864 Class C shares on the 10-Q cover (29 Oct 2026). The cover count includes unvested restricted stock awards: the balance sheet shows 22,890,380 shares outstanding at 30 Sep 2026, while Q3 weighted-average basic shares were 21.21M (stockanalysis shows 21.18M; Finviz shows 22.89M, the 30 Sep balance-sheet count). Diluted adds about 0.3M for PSUs, RSUs and in-the-money options; this is an estimate because the 10-Q option and award tables could not be retrieved (Q3 weighted diluted less basic was 0.46M). The 2.25% convertible notes (conversion price $74.11, 13.4929 shares per $1,000; principal settled in cash, excess in cash or shares; capped calls to $114.02) are out of the money at $69.67 and add no shares. Cash is the 30 Sep balance and is not reduced for the $12.5M of buybacks from 1 Oct to 2 Nov 2026, although those shares are already out of the cover count; pro forma cash would be about $408M. No equity financing since quarter end.",
+  "cashUSDm": 420.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 616.9,
+  "debtNote": "$316.25M 2.25% convertible senior notes due 1 Sep 2029 (out of the money, so kept in debt at face) plus $300.6M outstanding on the 2024 Term Loan A (matures 16 Sep 2029). The $75M revolver had $74.9M available. Excludes the unfunded Egetis bridge facility of up to $676M (364 days; refinances the term loan and part of Egetis debt).",
+  "quarterlyOpexUSDm": 238.4,
+  "runwayGuidance": "No runway guidance: profitable, with $198.8M operating cash flow in the first nine months of 2026 and no going-concern language found in the 10-K or the 10-Q text retrieved. Management will fund Egetis with cash plus a JPMorgan bridge (presentation: up to $300M; 8-K credit agreement: up to $676M including refinancing of the existing term loan).",
+  "ltmRevenueUSDm": 1041,
+  "consensusPriceTargetUSD": 103.38,
+  "analystRatingSummary": "6 Buy (3 Strong Buy, 3 Buy), 2 Hold, 0 Sell (8 analysts); mean target $103.38, range $85-$121, per stockanalysis.com (targets as of 6 Nov 2026). Finviz shows 9 Buy and 4 Hold across 13 analysts with the same mean target."
+ },
+ "otherAssetsUSDm": 15.6,
+ "otherAssetsNote": "Investment in equity securities of $15.6M at 30 Sep 2026 ($9.1M at 31 Dec 2025); the 10-K ties the equity gains to a CG Oncology holding. Marked to market at quarter end; post-quarter price unverified. Cash excludes this amount. No priority review vouchers (the Egetis voucher is not ANI's).",
+ "thesis": {
+  "bull": [
+   "Cortrophin keeps growing at 35-40% as the 180-rep gout team and the expanded specialty pharmacy network clear the fulfilment bottleneck; management says new gout cases doubled quarter on quarter in Q3 and gout prescribers rose about 67%.",
+   "Q4 implied Cortrophin revenue of $149-169M (guidance less $330.9M for nine months) would show Q3 was a conversion miss rather than a demand miss.",
+   "Generics deliver 15 or more launches a year (16 so far in 2026) and offset price erosion, holding about $430M of sales and cash generation of about $200M a year.",
+   "Egetis adds EMCITATE (peak above $300M per ANI; patent into mid-2045) and about $190M of voucher proceeds; about $205M of trailing free cash flow gives room to bring net leverage back down from the 2.7x pro forma level (my inference; no leverage target is stated).",
+   "Buybacks ($20M done of a $100M program) and a 7x earnings multiple leave room to re-rate once guidance stops falling."
+  ],
+  "bear": [
+   "Cortrophin guidance has been cut twice (from $540-575M to $520-540M in Aug and $480-500M in Nov), the Q3 result missed the low end of the quarter guide, and analysts flagged softer IQVIA prescription data, so volume rather than pharmacy capacity may be the limit.",
+   "The Merck royalty on Cortrophin rises to the high 20s percent in 2026 and the 30% range near $1B of sales, which caps the margin gain from scale.",
+   "Egetis takes net leverage from 0.7x to about 2.7x, is dilutive to adjusted EPS in year 1, and the bridge must be refinanced within 364 days of funding; EMCITATE's US price of about $950,000 versus about $200,000 in Europe invites pricing scrutiny.",
+   "Acthar (Keenova) sets the price reference and generic steroids, colchicine and Ilaris compete in gout flares, where payer coverage for Cortrophin is unproven at scale.",
+   "Customer concentration (53% of 2025 revenue from three customers) and generic price erosion could drag base profits."
+  ],
+  "keyDebate": "Is Cortrophin a $750M-peak product delayed by specialty pharmacy logistics, or a $500M-600M product that has already reached most of its demand?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-01",
+   "windowEnd": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "certainty": "fixed",
+   "event": "Piper Sandler Healthcare Conference fireside chat (12:30 pm ET), first management commentary on Q4 Cortrophin and Egetis after the Q3 call",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Management reiterates the $480-500M Cortrophin guide and reports record new gout cases and faster time to first fill.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-to-present-at-upcoming-december-investor-vyccaahjsx1v.html"
+  },
+  {
+   "date": "2026-12-18",
+   "windowEnd": "2026-12-18",
+   "dateLabel": "about 18 Dec 2026",
+   "certainty": "guided",
+   "event": "Egetis offer acceptance period ends (guided to start about 20 Nov; start not confirmed); the result shows whether holders of 90% of shares accept",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Acceptance at or above 90%, or ANI declares the offer unconditional at a lower level; 42.2% of shares are already committed, the Egetis board backs the offer, and Egetis shares traded at SEK 11.06 against the SEK 11.25 offer.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-announces-offer-to-acquire-egetis-therapeutics-h8h2p6no9y38.html"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "mid-Jan 2027",
+   "certainty": "estimated",
+   "event": "Preliminary FY2026 results and first 2027 guidance, timed to the J.P. Morgan Healthcare Conference (ANI issued preliminary 2025 results and 2026 guidance on 12 Jan 2026)",
+   "assetId": "cortrophin-gel-inflammatory-conditions",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Q4 Cortrophin revenue of at least $149M (low end of the implied range), 2027 revenue guidance near or above the roughly $1.22B consensus, and adjusted EPS guidance of about $10 or more even after Egetis dilution.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-highlights-significant-growth-in-2025-provides-3foul2nr0f2s.html"
+  },
+  {
+   "date": "2027-01-21",
+   "windowEnd": "2027-01-21",
+   "dateLabel": "21 Jan 2027",
+   "certainty": "fixed",
+   "event": "SYNCHRONICITY encore podium talk at Hawaiian Eye and Retina 2027 (ILUVIEN in uveitis)",
+   "assetId": "iluvien-dme-niu-ps",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Repeats the 24-month results (79.6% of eyes with no recurrence) with no new safety signal; no new financial data expected.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-announces-new-fluocinolone-acetonide-gsqudxybhioq.html"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "late 2026 to Q1 2027",
+   "certainty": "guided",
+   "event": "Egetis offer declared unconditional and settled after competition and foreign investment clearances; bridge facility funds. Irrevocables lapse if not unconditional by 31 Mar 2027.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Closing by Q1 2027 with all clearances, adding EMCITATE (US launch Oct 2026) and about $190M of voucher proceeds.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1023024/000110465926123446/tm2628706d1_8k.htm"
+  },
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-03-02",
+   "dateLabel": "late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 and FY2026 results and 10-K (last year's equivalent report was 27 Feb); first Egetis contribution and bridge detail if closed",
+   "assetId": "cortrophin-gel-inflammatory-conditions",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Q4 Cortrophin revenue of at least $150M, confirmation of the January 2027 guidance, and Q1 2027 commentary showing gout conversion improving.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-third-quarter-2026-financial-igwx8sgime8b.html"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "estimated",
+   "event": "Permanent financing replaces the 364-day Egetis bridge (term loan, notes or other); size and any equity component set leverage and dilution",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Bridge termed out with debt only, net leverage heading below 2.5x by end 2027 and no equity issuance near $70.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1023024/000110465926123446/tm2628706d1_8k.htm"
+  },
+  {
+   "date": "2027-05-07",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: first full quarter with the expanded specialty pharmacy network; first Egetis contribution if closed (Q1 2026 results came on 8 May)",
+   "assetId": "cortrophin-gel-inflammatory-conditions",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Cortrophin revenue of at least $105M, up 40% or more on the $75.1M Q1 2026 base despite Q1 insurance re-verification seasonality, and no guidance cut.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-first-quarter-2026-financial-results-and-py4fyo5girno.html"
+  },
+  {
+   "date": "2027-08-06",
+   "windowEnd": "2027-08-11",
+   "dateLabel": "early Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: second test of gout conversion and Cortrophin run-rate (Q2 2026 results came on 7 Aug)",
+   "assetId": "cortrophin-gel-inflammatory-conditions",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Cortrophin quarterly revenue of at least $150M (up 28% or more on $117.1M) and 2027 guidance held or raised.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-record-second-quarter-2026-financial-b2t0s3xib7g5.html"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "estimated",
+   "event": "Delaware Supreme Court decision on ANI's appeal against the CG Oncology unjust-enrichment rulings (timing is an inference; ANI said on 16 Jul 2026 it intends to appeal and seeks a 5% royalty on cretostimogene)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 20,
+   "winLooksLike": "Court reverses and remands, restoring a claim to a royalty on CG Oncology's cretostimogene; this is not in the value model.",
+   "sourceUrl": "https://finviz.com/news/369375/ani-pharmaceuticals-announces-intent-to-appeal-rulings-in-cg-oncology-matter"
+  },
+  {
+   "date": "2027-11-05",
+   "windowEnd": "2027-11-10",
+   "dateLabel": "early Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results",
+   "assetId": "cortrophin-gel-inflammatory-conditions",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Cortrophin revenue of at least $160M (up 15% or more on $138.7M) with adjusted EBITDA margin holding despite the rising Merck royalty.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-third-quarter-2026-financial-igwx8sgime8b.html"
+  },
+  {
+   "date": "2028-02-25",
+   "windowEnd": "2028-03-01",
+   "dateLabel": "late Feb 2028",
+   "certainty": "estimated",
+   "event": "FY2027 results and 2028 guidance (preliminary figures may come in mid-Jan 2028)",
+   "assetId": "cortrophin-gel-inflammatory-conditions",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "FY2027 Cortrophin revenue of $600M or more (about 22% growth on the 2026 guide midpoint) and 2028 guidance in line with consensus (2028 consensus unverified; paywalled).",
+   "sourceUrl": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-third-quarter-2026-financial-igwx8sgime8b.html"
+  },
+  {
+   "date": "2028-05-05",
+   "windowEnd": "2028-05-10",
+   "dateLabel": "early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results",
+   "assetId": "cortrophin-gel-inflammatory-conditions",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Cortrophin growth of 15% or more year on year with generics holding about $105M a quarter.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-third-quarter-2026-financial-igwx8sgime8b.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "cortrophin-gel-inflammatory-conditions",
+   "drug": "Repository corticotropin (ACTH)",
+   "brand": "Purified Cortrophin Gel",
+   "codes": "none",
+   "indication": "Chronic autoimmune and inflammatory disorders (MS exacerbations, rheumatoid arthritis, nephrotic syndrome, sarcoidosis, ophthalmic) and acute gouty arthritis flares",
+   "modality": "peptide",
+   "target": "Melanocortin receptors (ACTH)",
+   "mechanism": "Purified animal-derived ACTH that stimulates adrenal cortisol release and melanocortin receptor signalling to suppress inflammation.",
+   "stage": "Approved",
+   "stageDetail": "Marketed since early 2022 after the 29 Oct 2021 sNDA approval (exact launch date unverified); prefilled syringe approved 28 Feb 2025; Q3 2026 revenue $138.7M; Rare Disease sales force expanded from about 120 to about 180 reps in Q2 2026 to target gout flares; label updated Oct 2026.",
+   "designations": "None found",
+   "rights": "Wholly owned by ANI worldwide (NDAs acquired from Merck in Jan 2016); ANI pays Merck a perpetual tiered royalty, blended at about 10% in 2023, the upper teens in 2024, the low 20s in 2025, the high 20s expected in 2026, and the 30% range if annual sales approach $1B.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "100% owned, so the margin applies to all end-market sales. Estimate: gross margin about 64% after the high-20s Merck royalty (company adjusted gross margin is 60.3-61.0%; Cortrophin is above average, my estimate), less about 27% selling and specialty pharmacy cost at scale, less 3% R&D, less about 4% allocated corporate overhead and stock compensation = about 30%. Calibration: at 2026 guided sales the four line margins sum to about $255M, against guided adjusted EBITDA of $290-300M less about $44M of stock compensation (about $251M). The draft's 34% overstated this.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "Judgement. 2027 consensus total revenue is about $1.22B (stockanalysis, 8 analysts); less about $440M generics, $90M ILUVIEN and $80M brands and royalties leaves about $610M for Cortrophin in 2027, with growth slowing to about $750M by 2030. Cross-check: ACTH market about $1.0B in 2025 and $1.3B in 2026e (Cortrophin plus Acthar guidance, company deck); about 285,000 addressable gout patients and 500,000 flares. The draft's $800M rested on 2030-2032 consensus figures that could not be verified; I cut it after two guidance cuts and softer prescription data.",
+   "currentAnnualSalesUSDm": 555,
+   "launchYear": 2022.1,
+   "yearsToPeak": 8,
+   "loeYear": 2043.9,
+   "loeBasis": "Five Orange Book patents expire in late 2043 per the Nov 2026 corporate presentation; no earlier regulatory exclusivity found. The 10-K says ANI owns six US patents; formulation patent challenges are possible and there is no biologic-style exclusivity.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed since 2022, so approval probability is 100. Commercial risk (specialty pharmacy conversion, payer pressure, Acthar competition) is carried in peak sales and years to peak, not in probability.",
+   "keyTrial": "No new pivotal trial; sold on the 2021 sNDA label. Acute gouty arthritis is an existing label indication (confirmed on the Oct 2026 DailyMed label). Evidence tracked: gout launch metrics from the Q3 2026 call.",
+   "efficacy": "Q3 2026 revenue $138.7M, up 36.1% year on year and 18% on Q2 ($117.1M); nine-month revenue $330.9M (Q1 $75.1M). Management reports that gout new patient cases doubled quarter on quarter and gout prescribers rose about 67% in Q3. Q3 missed the $143-153M quarter guide given on the Q2 call (per Earnings Whispers); full-year guide cut to $480-500M.",
+   "safety": "Label (DailyMed, updated Oct 2026) carries no boxed warning. Contraindications include intravenous use, scleroderma, osteoporosis, systemic fungal infections, ocular herpes simplex, recent surgery, peptic ulcer, congestive heart failure, hypertension, primary adrenocortical insufficiency and porcine protein sensitivity. Warnings cover masking of other diseases, immunogenicity, ophthalmic effects, infections, raised blood pressure with salt and water retention and hypokalemia, and vaccination. No clinical hold or recall found in the sources opened.",
+   "evidenceGaps": "Management has not explained why softer public prescription data and a slower enrollment-to-fill conversion have not yet turned into revenue. No randomised gout data for Cortrophin; payer coverage for gout is unproven at scale.",
+   "nextCatalyst": "Preliminary FY2026 results and first 2027 guidance, likely mid-Jan 2027 (implied Q4 Cortrophin revenue $149-169M); full results about 26 Feb 2027.",
+   "competition": "Acthar Gel (Keenova) is the only direct ACTH competitor and the main reference price; the ACTH market reached about $1.0B in 2025 and is guided to $1.3B in 2026. In gout, ANI competes with cheap generic steroids, NSAIDs, colchicine and biologics such as Ilaris, and wins where patients fail or cannot take them.",
+   "categoryName": "ACTH and refractory inflammatory flares",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Acthar Gel (Keenova), Purified Cortrophin Gel (ANI), generic methylprednisolone and prednisone, colchicine, Ilaris (Novartis), Humira (AbbVie)",
+   "risks": [
+    "A third guidance cut or a flat Q4 would show demand, not logistics, is the limit.",
+    "The Merck royalty rises toward 30% of sales and erodes margin.",
+    "Payer pushback or Acthar price cuts cap net price in gout.",
+    "Customer concentration: three customers were 22%, 17% and 14% of 2025 revenue."
+   ],
+   "sources": [
+    {
+     "name": "ANI Q3 2026 results press release",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-third-quarter-2026-financial-igwx8sgime8b.html"
+    },
+    {
+     "name": "ANI Q2 2026 results press release (guide cut to $520-540M; gout launch)",
+     "date": "2026.08.07",
+     "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-record-second-quarter-2026-financial-b2t0s3xib7g5.html"
+    },
+    {
+     "name": "ANI corporate presentation (Form 8-K exhibit 99.1)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000082/anicorporatepresentation.htm"
+    },
+    {
+     "name": "ANI Form 10-K FY2025 (Merck royalty, patents, customers)",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000014/anip-20251231.htm"
+    },
+    {
+     "name": "DailyMed: Purified Cortrophin Gel label",
+     "date": "2026.10.05",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f27544ee-a0e2-4d84-b193-1c9efdf9e34c"
+    },
+    {
+     "name": "Earnings Whispers via Finviz: second Cortrophin guidance cut, gout metrics",
+     "date": "2026.11.05",
+     "url": "https://finviz.com/news/417230/ani-pharmaceuticals-beats-on-diversified-strength-but-a-second-cortrophin-guidance-cut-overshadows-the-egetis-deal"
+    }
+   ]
+  },
+  {
+   "id": "generics-portfolio",
+   "drug": "Generic pharmaceutical portfolio (about 138 product families)",
+   "brand": "ANI Generics, Novitium",
+   "codes": "none",
+   "indication": "Generic oral, injectable and complex products across many indications",
+   "modality": "small molecule",
+   "target": "Various",
+   "mechanism": "Generic versions of off-patent drugs, with growth from at least 15 new launches a year offsetting price erosion on older products.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026 generics revenue $104.5M (+10.7%); 16 launches through 5 Nov 2026 (duloxetine delayed-release capsules launched 19 Oct 2026; everolimus tablets for oral suspension approved 23 Sep 2026).",
+   "designations": "None",
+   "rights": "Wholly owned; the deck lists site FDA inspection status as VAI (latest inspections Dec 2024 and Jul 2026) on one slide and VAI or NAI on another.",
+   "econType": "owned",
+   "netMarginPct": 12,
+   "econNote": "Wholly owned. Generics gross margin is below the 61% company average; assume about 38-42% gross margin, less about 8% R&D and 12-14% selling, plant and allocated overhead = about 12% operating margin. Lowered from the draft's 15% in the margin calibration to company-wide adjusted EBITDA less stock compensation.",
+   "peakSalesUSDm": 440,
+   "peakSalesBasis": "Run-rate of $434M (Q3 generics $104.5M plus other generic revenue $4.0M, times 4) held flat: new launches offset erosion. Generics revenue was $210M (2022), $269M (2023), $301M (2024) and $384M (2025), so flat is conservative against recent growth.",
+   "currentAnnualSalesUSDm": 434,
+   "launchYear": 2010,
+   "yearsToPeak": 1,
+   "loeYear": 2034,
+   "loeBasis": "Portfolio of rolling products, so no single LOE; the model uses a 2034 horizon after which erosion starts. The largest product is expected to be under 10% of 2026 generics revenue.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed portfolio; approval probability is 100. Launch-rate and pricing risk sit in the flat peak sales assumption.",
+   "keyTrial": "Not applicable (marketed generics).",
+   "efficacy": "Not applicable. Revenue $210M (2022), $269M (2023), $301M (2024), $384M (2025); Q3 2026 $104.5M.",
+   "safety": "Ranitidine exit in 2019 after NDMA findings leaves litigation referenced in the 10-K; the 10-Q XBRL tags Novitium state court personal injury cases (detail not retrievable). Four products (EEMT, opium tincture, thyroid tablets, hyoscyamine) are sold without approved applications and were under 10% of 2025 revenue. About 26% of Sep 2026 raw material purchases came from one domestic supplier, and a single API source is qualified for most products.",
+   "evidenceGaps": "Pending ANDA count and per-product pricing are not disclosed; 10-K Note 17 litigation detail was not retrievable.",
+   "nextCatalyst": "FY2026 results about 26 Feb 2027 (the 15-launch target for 2026 is already met at 16).",
+   "competition": "Crowded: ANI reports a number 2 position in complex generic (CGT) filings; competition is other US generic makers and buyer consolidation.",
+   "categoryName": "US specialty and complex generics",
+   "categoryArea": "Other",
+   "categoryComparators": "Teva, Viatris, Amneal Pharmaceuticals, Hikma, Lupin, Zydus, Sun Pharma, Dr. Reddy's",
+   "risks": [
+    "Price erosion and buyer consolidation.",
+    "Customer concentration: three customers were 22%, 17% and 14% of 2025 total revenue.",
+    "Product liability and ranitidine-era litigation."
+   ],
+   "sources": [
+    {
+     "name": "ANI Q3 2026 results press release",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-third-quarter-2026-financial-igwx8sgime8b.html"
+    },
+    {
+     "name": "ANI corporate presentation (Form 8-K exhibit 99.1)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000082/anicorporatepresentation.htm"
+    },
+    {
+     "name": "ANI everolimus tablets approval release",
+     "date": "2026.09.23",
+     "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-announces-the-fda-approval-of-everolimus-tablets-19l3mrow6mcn.html"
+    },
+    {
+     "name": "ANI Form 10-K FY2025 (customers, ranitidine, unapproved products)",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000014/anip-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "iluvien-dme-niu-ps",
+   "drug": "Fluocinolone acetonide intravitreal implant 0.18 mg",
+   "brand": "ILUVIEN",
+   "codes": "none",
+   "indication": "Diabetic macular edema (DME) and chronic non-infectious posterior segment uveitis (NIU-PS)",
+   "modality": "small molecule",
+   "target": "Glucocorticoid receptor",
+   "mechanism": "Sustained-release corticosteroid implant that delivers fluocinolone for up to 36 months to reduce retinal inflammation and edema.",
+   "stage": "Approved",
+   "stageDetail": "Approved for DME in 2014; label expanded to NIU-PS in Mar 2025 (the FDA consolidated two bioequivalent strengths); Phase 4 SYNCHRONICITY (NIU-PS) reported 6-month topline on 13 Jul 2026 and 24-month data at AAO on 9 Oct 2026; Q3 2026 revenue $22.3M (+34%).",
+   "designations": "None",
+   "rights": "Wholly owned by ANI via the Alimera acquisition (16 Sep 2024); patent rights licensed from EyePoint, to which ANI owes 30% of annual US net sales above thresholds (starting at $70M in 2025) from 2025 to 2028. Ocumension holds rights in China and parts of Asia.",
+   "econType": "owned",
+   "netMarginPct": 25,
+   "econNote": "Wholly owned. Estimate: about 85% gross margin, less about 45% selling and medical cost, less about 15% allocated overhead and R&D = about 25%. The EyePoint royalty is not deducted: no payment was due in 2025 because the threshold was not met, and the 10-K carried the 2026-2028 payments at zero fair value. Lowered from 28% in the margin calibration.",
+   "peakSalesUSDm": 105,
+   "peakSalesBasis": "2026 guidance $80-85M (+7-14%) plus modest NIU-PS growth: the deck cites under 5,000 US patient starts a year per indication. Q3 annualised is $89M but quarterly sales are lumpy. The seed's $220M assumed upside that sales do not show.",
+   "currentAnnualSalesUSDm": 89,
+   "launchYear": 2015,
+   "yearsToPeak": 4,
+   "loeYear": 2029,
+   "loeBasis": "The 10-K lists one US patent expiring in Aug 2027 and a licensed YUTIQ injector patent expiring in Jan 2028; no generic implant is known. I assume erosion starts in 2029 because a generic needs a complex implant application. This is a judgement, not a sourced date.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in both indications; approval probability is 100.",
+   "keyTrial": "SYNCHRONICITY, Phase 4, open-label, single-arm, n=108 (NCT05322070), 24-month follow-up in NIU-PS; no comparator.",
+   "efficacy": "Month 6 co-primary endpoints met: best corrected visual acuity +3.6 letters (62.5 to 65.8; p=0.0077) and central subfield thickness -157.5 microns (p<0.0001), both nominal. Month 24: +5.5 letters, -171.2 microns, 79.6% of eyes (86 of 108) with no inflammation recurrence, macular edema resolution 48.2%.",
+   "safety": "Treatment-related adverse events 29% (31 of 108); ocular hypertension 6%, cataract 5%, reduced visual acuity 5%; intraocular pressure of 25 mmHg or more in 17.6%, 35 mmHg or more in 4.6%; IOP-lowering medication in 29.6%; cataract surgery in 14.8% of eyes; laser or surgical pressure intervention in 7.4%.",
+   "evidenceGaps": "Single-arm and open-label with descriptive statistics and nominal p-values, so payers and ophthalmologists have no randomised comparison against Humira or Ozurdex.",
+   "nextCatalyst": "Encore SYNCHRONICITY talk at Hawaiian Eye and Retina, 21 Jan 2027; sales visible in preliminary FY2026 results (mid-Jan 2027).",
+   "competition": "In DME, anti-VEGF injections are first line and ILUVIEN serves patients who respond poorly. In uveitis it competes with Ozurdex, Retisert, Xipere and Humira.",
+   "categoryName": "Intravitreal corticosteroid implants (DME and posterior uveitis)",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Ozurdex (AbbVie), Retisert (Bausch + Lomb), Xipere (Bausch + Clearside), Humira (AbbVie), Eylea (Regeneron), Vabysmo (Roche)",
+   "risks": [
+    "Expiry of the US patent in Aug 2027 opens the door to a generic implant.",
+    "The EyePoint royalty of 30% above threshold could start to bite through 2028 if US sales pass the threshold.",
+    "International shipment timing makes quarterly sales lumpy."
+   ],
+   "sources": [
+    {
+     "name": "ANI SYNCHRONICITY results press release",
+     "date": "2026.10.12",
+     "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-announces-positive-phase-4-open-label-single-arm-t2imhqyqfpqj.html"
+    },
+    {
+     "name": "ANI AAO and Hawaiian Eye and Retina presentation release",
+     "date": "2026.09.30",
+     "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-announces-new-fluocinolone-acetonide-gsqudxybhioq.html"
+    },
+    {
+     "name": "ANI Q3 2026 results press release",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-third-quarter-2026-financial-igwx8sgime8b.html"
+    },
+    {
+     "name": "ANI Form 10-K FY2025 (patents, EyePoint royalty)",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000014/anip-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "brands-harmony-royalties",
+   "drug": "Legacy brands and Harmony pitolisant royalties",
+   "brand": "Various brands; Harmony Agreement (Jan 2026)",
+   "codes": "none",
+   "indication": "Legacy branded products and royalties on pitolisant-based products",
+   "modality": "small molecule",
+   "target": "Various",
+   "mechanism": "Cash-generating legacy brands plus a low single-digit royalty on Harmony Biosciences' pitolisant products under a Jan 2026 IP license.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026 brands revenue $10.0M (-6.5%) and Harmony revenue $11.5M ($9.5M royalties plus $2.0M development milestones, the last under the agreement); $15.0M upfront received in Q1 2026.",
+   "designations": "None",
+   "rights": "ANI owns the brands. Under the Jan 2026 license (Novitium to Harmony) ANI receives low single-digit royalties on pitolisant-based product sales plus $15M upfront and $10M of development milestones, all received; the agreement term is not stated.",
+   "econType": "mixed",
+   "netMarginPct": 45,
+   "econNote": "Mixed, blended on ANI-booked revenue rather than end-market sales: brands about 35% margin on about $40M a year, royalties about 90% on about $38M a year, giving about 60% before overhead; I use 45% for corporate overhead and the unknown royalty term. Royalties of $9.5M a quarter against Harmony's WAKIX run-rate of about $1.0B a year imply about 3.5% (my inference).",
+   "peakSalesUSDm": 80,
+   "peakSalesBasis": "Recurring run-rate of $78M a year (brands $10.0M plus Harmony royalties $9.5M in Q3, times 4, excluding one-off milestones) held roughly flat: brand erosion offsets royalty growth. Revenue booked by ANI, not worldwide end-market sales.",
+   "currentAnnualSalesUSDm": 78,
+   "launchYear": 2020,
+   "yearsToPeak": 1,
+   "loeYear": 2030,
+   "loeBasis": "Unverified: the royalty term, pitolisant patent expiry and generic entry dates were not retrievable. I use 2030 as a conservative assumed horizon (the draft used 2032).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed and contracted income; approval probability is 100. Duration of the royalty is the real uncertainty.",
+   "keyTrial": "Not applicable.",
+   "efficacy": "Not applicable. Harmony royalties were $25.7M in the first nine months of 2026 ($9.7M in Q2, $9.5M in Q3). Brand royalties and other revenue of $50.7M in the same period equals $25.7M of royalties plus the $15.0M upfront and $10.0M of milestones.",
+   "safety": "Not applicable.",
+   "evidenceGaps": "Royalty rate, term and Harmony patent litigation status were not retrievable; the 10-Q XBRL tags a Harmony patent litigation item that could not be read.",
+   "nextCatalyst": "Preliminary FY2026 results mid-Jan 2027; FY2026 results about 26 Feb 2027.",
+   "competition": "Brands face generic erosion; the Harmony royalty depends on pitolisant sales (Harmony guides WAKIX net revenue to $1.0-1.04B in 2026) and its patent position.",
+   "categoryName": "Legacy brands and royalty income",
+   "categoryArea": "Other",
+   "categoryComparators": "Not a comparable drug category",
+   "risks": [
+    "Royalty stream may end with patent loss or settlement terms.",
+    "Legacy brands decline about 5-7% a year."
+   ],
+   "sources": [
+    {
+     "name": "ANI Q3 2026 results press release",
+     "date": "2026.11.05",
+     "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-third-quarter-2026-financial-igwx8sgime8b.html"
+    },
+    {
+     "name": "ANI Q1 2026 results press release (Harmony upfront and royalty terms)",
+     "date": "2026.05.08",
+     "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-first-quarter-2026-financial-results-and-py4fyo5girno.html"
+    },
+    {
+     "name": "ANI corporate presentation (Harmony Agreement summary)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000082/anicorporatepresentation.htm"
+    },
+    {
+     "name": "Harmony Biosciences news list (WAKIX 2026 guidance)",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/HRMY/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "ANI Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000078/anip-20260930.htm"
+  },
+  {
+   "name": "ANI Q3 2026 financial results press release",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-third-quarter-2026-financial-igwx8sgime8b.html"
+  },
+  {
+   "name": "ANI corporate presentation (Form 8-K filed 16 Nov 2026)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000082/anicorporatepresentation.htm"
+  },
+  {
+   "name": "ANI offer to acquire Egetis Therapeutics",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-announces-offer-to-acquire-egetis-therapeutics-h8h2p6no9y38.html"
+  },
+  {
+   "name": "ANI Form 8-K: Senior Bridge Facility and Egetis offer",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1023024/000110465926123446/tm2628706d1_8k.htm"
+  },
+  {
+   "name": "ANI Form 10-K FY2025",
+   "date": "2026.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000014/anip-20251231.htm"
+  },
+  {
+   "name": "ANI initial 2026 guidance release",
+   "date": "2026.01.12",
+   "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-highlights-significant-growth-in-2025-provides-3foul2nr0f2s.html"
+  },
+  {
+   "name": "ANI EDGAR 8-K filing list",
+   "date": "2026.11.28",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ANIP&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "name": "stockanalysis.com ANIP statistics",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/anip/statistics/"
+  },
+  {
+   "name": "stockanalysis.com ANIP forecast (analyst targets)",
+   "date": "2026.11.06",
+   "url": "https://stockanalysis.com/stocks/anip/forecast/"
+  },
+  {
+   "name": "Finviz ANIP quote and headlines",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=ANIP"
+  }
+ ],
+ "researchNotes": "MODEL CHECK: I re-ran the draft inputs through an approximate replica of the model (calibrated to the draft read-out of $1,936M, $297M, $58M and $154M by line) and got about $78 per diluted share (23.0M) on the corrected inputs, 13% above $69.67 and well below the draft's $98 and the $103 analyst mean. Corrections that cut value: Cortrophin margin 34% to 30%, peak $800M to $750M; generics margin 15% to 12%; ILUVIEN margin 28% to 25%; brands and royalties peak $85M to $80M, margin 50% to 45%, LOE 2032 to 2030. The model taxes at 21% while ANI guides a 27-29% GAAP rate (26% non-GAAP); at 27% the value would be about 9% lower, near $71, so the model value is close to the price. Back-solving, the $69.67 price implies a Cortrophin peak of about $650M on these margins (the draft said $450M, which did not follow from its own inputs); a $500M peak gives about $55 per share. I did not force the model toward the price or the target. DRAFT ERRORS FIXED: (1) the 'one customer was 26% of Q3 revenue' claim was wrong; 26% is the share of raw material purchases from one domestic supplier in the 10-Q, and the verified revenue concentration is three customers at 22%, 17% and 14% of 2025 revenue; (2) the draft's 'balance sheet 21.35M' share count is wrong, the 30 Sep balance sheet shows 22,890,380 outstanding; (3) the Q1 2027 test of 'at least $155M, growth of 35% or more on Q1 2026' was arithmetically inconsistent with the $75.1M Q1 2026 base, and the Q2 to FY2027 benchmarks were too high against about $610M implied 2027 Cortrophin revenue; (4) the first 2027 guidance should arrive in mid-Jan 2027 (ANI gave 2026 guidance on 12 Jan 2026 and final results on 27 Feb 2026), not late Feb; (5) YUTIQ is not a separate ANI product line (labelling was consolidated into ILUVIEN in 2025); (6) the 'about $280M of annual free cash flow' claim is unsupported (trailing FCF is $205M); (7) ILUVIEN NIU-PS label date is Mar 2025 per the 10-K; (8) Cortrophin modality is a peptide, not a protein; (9) the draft's Harmony run-rate included $2.0M of non-recurring milestones. UNVERIFIED: Cortrophin gross margin and selling cost split; option and RSU tables (10-Q text retrieved was truncated, so diluted shares are an estimate); subsequent events and liquidity discussion of the 10-Q; whether the Egetis offer document was published and the acceptance period started (the Egetis and offer pages gave no timetable); Harmony royalty term and pitolisant patent expiry; the Harmony patent litigation XBRL item; 2028 and later consensus (paywalled; the seed's $1,294M, $1,430M and $1,523M could not be checked); Ocumension sales milestones of up to $89.0M mentioned in the 10-K (direction and timing unclear, set to 0); post-quarter value of the CG Oncology stake; exact Cortrophin launch date; the preliminary-results and JPM 2027 dates. SOURCE CONFLICTS: share count 22.73M (10-Q cover, used) versus 21.18M (stockanalysis, weighted average) versus 22.89M (Finviz, 30 Sep balance sheet); the deck says up to $300M of bridge debt while the 8-K credit agreement says up to $676M (8-K used, more credible); the Q3 release prints the offer value as '$5601 million' and enterprise value as '$4341 million', typos for about $560M and $434M; the deck lists the sites as VAI on one slide and VAI or NAI on another. OTHER FINDINGS: ANI changed auditor from EisnerAmper to Ernst & Young on 1 Apr 2026 with no disagreements or reportable events and no reason stated; director Shanmugam resigned from the board on 23 Aug 2026 while remaining Head of R&D; Henry Gosebruch joined the board. No going-concern language in the 10-K; 10-Q liquidity text not retrieved. LEFT OUT: Egetis and EMCITATE (tiratricol, MCT8 deficiency; EU approval 12 Feb 2025, US approval 28 Sep 2026, US launch Oct 2026; peak above $300M per ANI, patent to mid-2045); the deal is not closed, so I value ANI without it and without the bridge debt. At about $434M net enterprise value it is roughly value neutral on my numbers but takes net leverage from 0.7x to about 2.7x and dilutes year-1 adjusted EPS. Also left out: the CG Oncology claim (ANI lost post-trial motions on 16 Jul 2026 and intends to appeal; it seeks a 5% royalty on cretostimogene) and minor generics pipeline. Opex of $238.4M is reported total operating expenses including $111.5M of cost of sales; excluding cost of sales it is $126.9M (R&D $13.0M, SG&A $94.9M, D&A $19.6M, less a $0.5M contingent consideration benefit).",
+ "valueCase": {
+  "whyCheap": "Cortrophin guidance was cut twice in three months (from $540-575M to $520-540M in Aug and $480-500M on 5 Nov) and Q3 revenue of $138.7M missed the quarter guide of $143-153M, while analysts flagged softer prescription data. A debt-funded Egetis bid that lifts net leverage from 0.7x to about 2.7x and dilutes year-1 EPS added to the worry; the price of $69.67 sits 21% below the 52-week high of $87.76 and short interest is about 14-15% of shares.",
+  "marketFears": [
+   "Cortrophin demand, not specialty pharmacy capacity, is the limit and growth falls well below 40%.",
+   "The Merck royalty (high 20s percent now, 30% range near $1B) and Acthar price competition cap Cortrophin margins.",
+   "Egetis leverage (about 2.7x net), a 364-day bridge to refinance, and pricing scrutiny of a roughly $950,000 US EMCITATE price for a one-product rare disease asset.",
+   "Generic price erosion and customer concentration (53% of 2025 revenue from three customers)."
+  ],
+  "closesGap": [
+   {
+    "event": "Egetis offer acceptance period ends and offer declared unconditional",
+    "date": "2026-12-18"
+   },
+   {
+    "event": "Preliminary FY2026 results and first 2027 guidance (Q4 Cortrophin implied $149-169M)",
+    "date": "2027-01-12"
+   },
+   {
+    "event": "Q4 and FY2026 results and 10-K",
+    "date": "2027-02-26"
+   },
+   {
+    "event": "Permanent financing of the Egetis bridge announced",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "Q1 2027 results: Cortrophin growth after network expansion",
+    "date": "2027-05-07"
+   },
+   {
+    "event": "Q2 2027 results: second gout conversion test",
+    "date": "2027-08-06"
+   },
+   {
+    "event": "FY2027 results and 2028 guidance",
+    "date": "2028-02-25"
+   }
+  ],
+  "trapRisks": [
+   "Cortrophin plateaus near $500-600M, below the roughly $650M the current price implies on these inputs, leaving the stock fairly valued or overvalued.",
+   "Cash goes into acquisitions rather than buybacks (Egetis, then more rare-disease deals) and an equity raise near $70 would dilute holders (each $100M is about 1.4M shares, 6%).",
+   "The real tax rate of 27-29% and stock compensation (about $44M a year) are higher than the model's 21% tax and allocated overhead; the 21% tax alone overstates value by about 9%.",
+   "Patent loss on ILUVIEN (Aug 2027) and an unknown end date for the Harmony royalty remove small but high-margin income."
+  ],
+  "financing": "ANI is not cash constrained: $420.8M cash, about $205M trailing free cash flow, $74.9M of undrawn revolver and no going-concern language found. For Egetis it will draw a bridge of up to $676M (364 days, SOFR plus 2.75%, secured on substantially all assets once funded) that also refinances the $300.6M term loan, so permanent debt financing is needed within about a year of closing; a debt-only take-out is dilution-free, while equity at about $70 would add roughly 6% to the share count per $100M. Runway in quarters is not applicable because the company generates cash.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "On corrected inputs the model value is about $78 per diluted share, 13% above $69.67, and it falls to about the price at ANI's 27-29% GAAP tax rate. Two Cortrophin guidance cuts and the jump to 2.7x leverage explain most of the discount."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Purified Cortrophin Gel (repository corticotropin, ACTH)",
+  "reason": "Cortrophin is an approved, wholly owned product with about $555M of sales now, a $750M peak estimate and exclusivity to 2043, in an ACTH market of about $1.0B growing toward $1.3B; the company keeps about 30% pre-tax after a Merck royalty that rises to the high 20s percent. The weakness is concentration: it is a single product whose 2026 guidance was cut twice, Acthar (Keenova) sets the reference price, and ILUVIEN (LOE 2029) and the roughly 138-family generic portfolio (12% margin, crowded) are weak second legs.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "Cortrophin demand may have plateaued (guidance cut twice, softer prescription data), and the Merck royalty rising toward 30% caps the margin gain from scale",
+   "Acthar (Keenova) price competition and payer pressure on ACTH, plus cheap steroid, NSAID and biologic alternatives in indications such as gout",
+   "Leverage rising from 0.7x to about 2.7x for the Egetis deal with a bridge to refinance within 364 days, and pricing scrutiny of EMCITATE; ILUVIEN loses exclusivity in 2029 and the generic book faces buyer consolidation and price erosion"
+  ],
+  "checked": true
+ },
+ "gapCase": {
+  "date": "2026-11-29",
+  "rank": 4,
+  "of": 12,
+  "ranks": {
+   "payoff": 8,
+   "timing": 4,
+   "regret": 4
+  },
+  "reasons": {
+   "payoff": "The Q1 2027 Cortrophin print at 42% good ($69) versus 58% bad ($54) gives an expected $60.30, -13.4% on $69.67, because the good case is no higher than the price.",
+   "timing": "The Q1 2027 Cortrophin print (about 7 May 2027, $105M hurdle, 42% good) settles most of the cause with no equity needed, but it is sales evidence on an estimated date and the roughly $9.5 structural part equals the whole $9.16 gap, so a good print only confirms $69.",
+   "regret": "A Q1 2027 Cortrophin miss leaves about $54 against $69.67 (about -22%) in a business with about $205M of free cash flow and no equity need, held back by the Egetis bridge lifting net leverage to about 2.7x."
+  },
+  "cause": "Cortrophin demand missed guidance twice in three months (Q3 revenue $138.7M against a $143-153M guide), and the debt-funded Egetis bid that lifts net leverage from 0.7x to about 2.7x adds to the worry, so the market will not pay for the model's $750M peak until quarterly sales show it.",
+  "causeType": "launch execution",
+  "structuralPart": "About $9.5 per share of the model's $78.83 is not settled by any dated event, roughly the whole $9.16 gap to the price. (1) Tax: the model uses 21% but ANI guides a 27-29% GAAP rate (Q3 was 28.3%, nine months 29.3%). At 27% on the $1,994M drug sum the value falls about $6.6 per share, and at 28.5% about $8.2. Because the current amortisation shield (about $78M a year of D&A) offsets part of this until it runs off, I charge about $6. (2) Overhead and research: the record's margins already take out R&D, allocated overhead and stock compensation, calibrated to guided adjusted EBITDA less about $44M of stock compensation, so I charge only about $2 for corporate cost the margins miss. The $276M of kept margin against about $210M of annualised GAAP operating income is mostly D&A (about $78M a year), not uncharged overhead. (3) Dilution allowance about $1.1 and ILUVIEN's Aug 2027 patent expiry (the model has 2029) about $0.4. The Merck royalty is already inside Cortrophin's 30% margin.",
+  "valueAfterCosts": 69.3,
+  "valueAfterCostsBasis": "78.83 - 6.0 (tax at 27-29% instead of 21%, less the amortisation shield) - 2.0 (corporate cost the margins miss) - 1.1 (25% chance of an equity piece of about 6%) - 0.4 (ILUVIEN patent expiry in 2027 against 2029 in the model) = 69.3, against a price of $69.67.",
+  "events": [
+   {
+    "event": "Preliminary FY2026 results and first 2027 guidance (J.P. Morgan Healthcare Conference week; not yet announced)",
+    "date": "2027-01-13",
+    "dateBasis": "estimate",
+    "goodOutcome": "Q4 Cortrophin revenue of at least $149M (low end of the implied range), 2027 revenue guidance near or above the roughly $1.22B consensus and adjusted EPS guidance of about $10 or more, with Egetis in or out. Values start from the base of $69.3 at a $750M peak and move about $9.5 per $100M of peak (the record's $500M peak gives about $55 and $750M gives $78.83 before costs): good = peak about $780M, bad = Q4 below $149M and a weak 2027 guide, peak about $630M. Q4 is already over, so this event settles only part of the cause.",
+    "probGoodPct": 52,
+    "valueIfGood": 72,
+    "valueIfBad": 58,
+    "settles": "part of it"
+   },
+   {
+    "event": "Q1 2027 results: first full quarter with the expanded specialty pharmacy network",
+    "date": "2027-05-07",
+    "dateBasis": "estimate",
+    "goodOutcome": "Cortrophin revenue of at least $105M (up 40% or more on the $75.1M Q1 2026 base) despite Q1 insurance re-verification seasonality, and no guidance cut. Q4 2025 was about $111.7M and Q1 2026 fell 33% from it, so the same fall from a $149-159M Q4 2026 gives about $100-107M and the hurdle sits at the central case. Good = peak about $750M confirmed, bad = Cortrophin well under $100M and a third cut, peak about $580M.",
+    "probGoodPct": 42,
+    "valueIfGood": 69,
+    "valueIfBad": 54,
+    "settles": "most of it"
+   },
+   {
+    "event": "Q2 2027 results: second test of gout conversion and the Cortrophin run-rate",
+    "date": "2027-08-06",
+    "dateBasis": "estimate",
+    "goodOutcome": "Cortrophin quarterly revenue of at least $150M (up 28% or more on $117.1M) with 2027 guidance held or raised. Good = peak about $760M, bad = peak about $580M. This is correlated with the Q1 outcome, so it is not an independent draw.",
+    "probGoodPct": 45,
+    "valueIfGood": 70,
+    "valueIfBad": 54,
+    "settles": "part of it"
+   },
+   {
+    "event": "FY2027 results and 2028 guidance",
+    "date": "2028-02-25",
+    "dateBasis": "estimate",
+    "goodOutcome": "FY2027 Cortrophin revenue of $600M or more (about 22% growth on the 2026 guide midpoint) and 2028 guidance in line with consensus (2028 consensus unverified). Good = peak about $780M, bad = Cortrophin plateaus near $500-550M, peak about $550M.",
+    "probGoodPct": 45,
+    "valueIfGood": 72,
+    "valueIfBad": 52,
+    "settles": "part of it"
+   }
+  ],
+  "decisiveEvent": 1,
+  "financingBefore": "ANI needs no equity to run the business: $420.8M cash, about $205M trailing free cash flow and $74.9M undrawn revolver. For Egetis (about $560M gross offer) it will draw a bridge of up to $676M (364 days, SOFR plus 2.75%, secured on funding) that also refinances the $300.6M term loan, lifting net leverage from 0.7x to about 2.7x. The company says closing is late 2026 or early 2027, so the bridge is likely drawn before the Q1 2027 results, and it must be termed out within 364 days of funding, by about end 2027 at the latest. The record puts the take-out at 70% debt-only, in the window 15 Mar to 30 Jun 2027 (an estimate, not a company statement). Equity near $70 would add about 6% to the share count per $100M. The base case adds no shares before the decisive event, and I carry about 1.5% of probability-weighted dilution in the value after costs.",
+  "dilutionPct": 0,
+  "resolved12Pct": 28,
+  "resolved24Pct": 42,
+  "newsSince": "No filing or news since 25 Nov 2026 that changes the case. The latest 8-K on EDGAR is dated 16 Nov 2026 and the Stock Titan news list ends 19 Nov (listings opened 29 Nov). The close on 27 Nov 2026 was $70.47, up 1.1% from the $69.67 used on this page, with no change to the model. The next dated item is the Piper Sandler chat on 1 Dec 2026; the Egetis acceptance period (about 20 Nov to 18 Dec) is unchanged.",
+  "objection": "After costs the model gives about $69, which is the price, so there is no clear gap for a good print to close. A good outcome is mostly the consensus case (2027 revenue about $1.22B, Q4 Cortrophin $149M or more) and lifts the value only to about $69-72, while a miss takes it to $52-58, so the first event's odds-weighted value is below the price. The Egetis bridge and 2.7x leverage also clear on their own timetable (offer about 18 Dec, term-out by about mid-2027), not on the Cortrophin prints.",
+  "sources": [
+   {
+    "name": "ANI Q3 2026 results release (Stock Titan): Cortrophin $138.7M, guidance cut to $480-500M, GAAP tax 27-29%, operating income $52.4M, D&A $19.6M",
+    "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-reports-third-quarter-2026-financial-igwx8sgime8b.html"
+   },
+   {
+    "name": "ANI Form 10-Q for the quarter ended 30 Sep 2026 (D&A, stock compensation, tax, nine-month Cortrophin $330.9M)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000078/anip-20260930.htm"
+   },
+   {
+    "name": "ANI Form 8-K, Senior Bridge Facility (up to $676M, 364 days, SOFR plus 2.75%)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1023024/000110465926123446/tm2628706d1_8k.htm"
+   },
+   {
+    "name": "ANI corporate presentation, 8-K filed 16 Nov 2026 (closing late 2026 or early 2027, 2.7x pro forma leverage, no 2027 outlook)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000082/anicorporatepresentation.htm"
+   },
+   {
+    "name": "ANI EDGAR 8-K filing list (latest 16 Nov 2026; Q1 and Q2 2026 results filed 8 May and 7 Aug 2026)",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ANIP&type=8-K&dateb=&owner=include&count=10"
+   },
+   {
+    "name": "ANIP company news list (Stock Titan), newest item 19 Nov 2026",
+    "url": "https://www.stocktitan.net/news/ANIP/"
+   },
+   {
+    "name": "ANI Egetis offer release (Stock Titan): acceptance period about 20 Nov to 18 Dec, 90% condition, 42% undertakings",
+    "url": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-announces-offer-to-acquire-egetis-therapeutics-h8h2p6no9y38.html"
+   },
+   {
+    "name": "stockanalysis.com ANIP price history (closes to 27 Nov 2026)",
+    "url": "https://stockanalysis.com/stocks/anip/history/"
+   },
+   {
+    "name": "stockanalysis.com ANIP forecast: targets $85-$121, 2027 consensus revenue $1.22B and EPS $10.20",
+    "url": "https://stockanalysis.com/stocks/anip/forecast/"
+   },
+   {
+    "name": "stockanalysis.com ANIP statistics: short interest 15.5% of float, forward P/E 7.46",
+    "url": "https://stockanalysis.com/stocks/anip/statistics/"
+   }
+  ],
+  "_editorNote": "Moved three results dates off Sundays to the Fridays that match ANI's filing pattern, cut the cost deduction from $15.4 to $9.5 per share (overhead and stock compensation are already inside the record's margins, and most of the $66M gap is D&A; tax set at about $6 after the amortisation shield), and took the lower odds (42/45/45% on the later events, 28/42% resolved) and a more modest value on a good outcome, with the odds-weighted check added to the objection."
+ }
+}

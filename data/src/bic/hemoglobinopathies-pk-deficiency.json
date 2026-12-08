@@ -1,0 +1,209 @@
+{
+ "id": "hemoglobinopathies-pk-deficiency",
+ "drugToBeat": {
+  "drug": "luspatercept (Reblozyl)",
+  "company": "Bristol Myers Squibb",
+  "why": "It is the approved standard for transfusion-dependent beta-thalassemia since 2019, with the largest sales in the class ($2,040 million in the first nine months of 2026, including myelodysplastic syndromes) and a 336-patient Phase 3 (BELIEVE)."
+ },
+ "incumbentFlaw": "Only 21.0% of BELIEVE patients had a transfusion cut of 33% or more versus 4.5% on placebo (weeks 13-24), and a 50% or greater cut was seen in 7.1% versus 1.8% at weeks 13-24 and 10.3% versus 0.9% at weeks 37-48. It is a subcutaneous injection every 3 weeks, is not labeled for non-transfusion-dependent or alpha-thalassemia, and carries thromboembolic events (3.6%) and bone pain (20% versus 8%).",
+ "scores": [
+  {
+   "drug": "luspatercept",
+   "company": "Bristol Myers Squibb",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "BELIEVE (n=336): 21.0% versus 4.5% had a transfusion cut of 33% or more; injection every 3 weeks, no boxed warning."
+  },
+  {
+   "drug": "mitapivat (thalassemia)",
+   "company": "Agios Pharmaceuticals",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "Two placebo-controlled Phase 3 trials (ENERGIZE n=194, ENERGIZE-T n=258); 30.4% versus 12.6% with a 50% transfusion cut in TDT, but a boxed liver warning with REMS and liver tests every 4 weeks for 24 weeks."
+  },
+  {
+   "drug": "mitapivat (sickle cell disease)",
+   "company": "Agios Pharmaceuticals",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "RISE UP (n=207): hemoglobin response 41% versus 3% but pain crises 2.6 versus 3.1 per year (p=0.1213, co-primary missed); serious adverse events 20% versus 29%."
+  },
+  {
+   "drug": "mitapivat (PK deficiency)",
+   "company": "Agios Pharmaceuticals",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "ACTIVATE (n=80): hemoglobin response 40% versus 0%; only approved disease-modifying drug, warnings for hemolysis on abrupt stopping and liver injury, no REMS."
+  },
+  {
+   "drug": "etavopivat",
+   "company": "Novo Nordisk",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 3,
+   "note": "HIBISCUS topline: crisis rate down 27% and hemoglobin response 48.7% versus 7.2%, once daily; no p-values or adverse event rates published, so safety and evidence scores are provisional."
+  },
+  {
+   "drug": "exagamglogene autotemcel (Casgevy)",
+   "company": "Vertex / CRISPR Therapeutics",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "Single-arm: 93.5% (29/31) free of severe pain crises in sickle cell and 91.4% (32/35) transfusion-independent in thalassemia, but busulfan conditioning causes grade 3/4 mucositis in 71% to 86%."
+  }
+ ],
+ "headToHead": [],
+ "candidates": [
+  {
+   "ticker": "AGIO",
+   "assetId": "mitapivat-thalassemia",
+   "drug": "mitapivat (thalassemia)",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Oral twice-daily tablet versus a 3-weekly injection, and the only approved drug for non-transfusion-dependent and alpha-thalassemia (42.3% versus 1.6% hemoglobin response). In transfusion-dependent disease, 30.4% versus 12.6% had a 50% transfusion cut (18-point gap) versus 21.0% versus 4.5% for luspatercept at a 33% threshold (16.5 points).",
+   "against": "luspatercept",
+   "proofEvent": "Agios Q4 2026 results with launch and persistence metrics (about 75% on therapy at 6 months so far); no head-to-head trial is registered. Luspatercept alpha-thalassemia Phase 2 (NCT05664737) completes 16 Jul 2027.",
+   "proofDate": "2027-02-15",
+   "proofDateLabel": "Mid-Feb 2027 (estimate)",
+   "whatWouldDisprove": "New liver injury cases beyond the 5 reported, weak 12-month persistence, or luspatercept data in alpha-thalassemia or non-transfusion-dependent disease that removes mitapivat's label advantage."
+  },
+  {
+   "ticker": "AGIO",
+   "assetId": "mitapivat-sickle-cell",
+   "drug": "mitapivat (sickle cell disease)",
+   "status": "Not a candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Likely first oral pyruvate kinase activator to reach sickle cell patients (FDA decision 1 Feb 2027, months ahead of etavopivat) and a 41% versus 3% hemoglobin response, but the pain-crisis co-primary was missed (2.6 versus 3.1 per year, p=0.1213).",
+   "against": "etavopivat, with hydroxyurea as the current first-line standard",
+   "proofEvent": "FDA decision on the accelerated-approval sNDA, including whether a REMS is required; confirmation then depends on REIGNITE (transfusion-free endpoint, primary completion Aug 2029).",
+   "proofDate": "2027-02-01",
+   "proofDateLabel": "1 Feb 2027 (PDUFA goal date)",
+   "whatWouldDisprove": "A complete response letter or a REMS requirement, full HIBISCUS data confirming etavopivat's crisis benefit with a clean safety profile, or a failed REIGNITE."
+  },
+  {
+   "ticker": "AGIO",
+   "assetId": "mitapivat-pk-deficiency",
+   "drug": "mitapivat (PK deficiency)",
+   "status": "Not a candidate",
+   "evidenceGrade": "No comparative data",
+   "edge": "Sole approved disease-modifying drug for adult PK deficiency (40% versus 0% sustained hemoglobin rise of 1.5 g/dL or more, n=80), but the market is ultra-rare and it has no competitor to beat or be compared with.",
+   "against": "transfusion and splenectomy (no randomized comparison exists)",
+   "proofEvent": "No dated proof event; a pediatric label expansion or a gene therapy entering pivotal testing would be the signals (Rocket RP-L301 Phase 2 is listed as suspended).",
+   "proofDate": "",
+   "proofDateLabel": "No dated event",
+   "whatWouldDisprove": "A competing disease-modifying PK deficiency drug with better data, or loss of the label to safety (hepatocellular injury or rebound hemolysis); it is not a claim to the best drug across the class."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "etavopivat",
+   "company": "Novo Nordisk",
+   "why": "Once-daily oral pyruvate kinase activator that reported a 27% lower pain-crisis rate and 48.7% versus 7.2% hemoglobin response in the Phase 3 HIBISCUS portion; NDA submitted Nov 2026 and a second Phase 3 (HIBISCUS 2, n=510) completes 27 Aug 2027. Topline only, no p-values or adverse event rates."
+  },
+  {
+   "drug": "exagamglogene autotemcel (Casgevy)",
+   "company": "Vertex / CRISPR Therapeutics",
+   "why": "Strongest efficacy in the class: 93.5% free of severe pain crises (sickle cell) and 91.4% transfusion-independent (thalassemia) in single-arm trials, labeled from age 2; limited by busulfan conditioning, with serious adverse reactions in 33% to 45%."
+  },
+  {
+   "drug": "risto-cel (BEAM-101)",
+   "company": "Beam Therapeutics",
+   "why": "Base-edited one-time sickle cell therapy; Nov 2026 topline met freedom from severe pain crises for 12 months in the single-arm BEACON study, updated data at ASH 12 Dec 2026 and BLA planned around year-end 2026 (company statements, not independently verified)."
+  },
+  {
+   "drug": "hydroxyurea",
+   "company": "Generic (Siklos: Theravia)",
+   "why": "Decades of use as first-line sickle cell therapy at low cost; ESCORT-HU patients with at least one vaso-occlusive episode fell from 63.8% to 38.4%, and new sickle cell drugs are mostly tested on top of it."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Class record: AQVESME (mitapivat) FDA label, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d4e2654-1636-0d01-e063-6394a90af303",
+   "date": "2026-08-31"
+  },
+  {
+   "name": "REBLOZYL (luspatercept) FDA label, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8",
+   "date": "2026-10-20"
+  },
+  {
+   "name": "PYRUKYND (mitapivat) FDA label, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ccee896-e313-4c6c-9674-b4746ada0a90",
+   "date": "2026-07-06"
+  },
+  {
+   "name": "RISE UP, The Lancet 2026 (PubMed 42913682)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42913682",
+   "date": "2026-10-24"
+  },
+  {
+   "name": "Novo Nordisk: etavopivat submitted to FDA and EMA",
+   "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=920485",
+   "date": "2026-11-13"
+  },
+  {
+   "name": "ClinicalTrials.gov: etavopivat studies (HIBISCUS 2 NCT06612268, HIBISCUS 3 NCT05953584)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=etavopivat&pageSize=30"
+  },
+  {
+   "name": "ClinicalTrials.gov: HIBISCUS NCT04624659",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04624659"
+  },
+  {
+   "name": "ClinicalTrials.gov: mitapivat in thalassemia (ENERGIZE, ENERGIZE-Kids)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=mitapivat&query.cond=thalassemia&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov: mitapivat in sickle cell (RISE UP, REIGNITE NCT07656415)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=mitapivat&query.cond=sickle+cell&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov: luspatercept thalassemia studies (BELIEVE NCT02604433)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=luspatercept&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov: pyruvate kinase deficiency studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=pyruvate+kinase+deficiency&pageSize=20"
+  },
+  {
+   "name": "Crizanlizumab and comparators in adults with SCD, network meta-analysis, BMJ Open 2020 (PubMed 32948541)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=32948541",
+   "date": "2020"
+  },
+  {
+   "name": "CASGEVY FDA label, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c3e12ad-e2fe-4d3f-a630-ea7364d9e846",
+   "date": "2026-07-07"
+  },
+  {
+   "name": "BMS Q3 2026 results (SEC 8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/a2026q3ex991-filing.htm",
+   "date": "2026-10-29"
+  },
+  {
+   "name": "Agios Q3 2026 results (SEC 8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000129/agio-110526xfyxex991earnin.htm",
+   "date": "2026-11-05"
+  }
+ ],
+ "notes": "No randomized head-to-head trial between two active drugs exists in this class: ClinicalTrials.gov queries for etavopivat, mitapivat and luspatercept (plus a PK deficiency query) showed only placebo, single-arm or dose-comparison designs. HIBISCUS 3 (NCT05953584) is non-randomized, with hydroxyurea as background, not a comparator. PubMed network meta-analysis searches found no indirect comparison covering mitapivat, etavopivat or luspatercept (thalassemia query returned 0 hits; the sickle cell hits were older analyses of hydroxyurea, crizanlizumab and supplements). The drug to beat is chosen class-wide by sales and Phase 3 size; in sickle cell the practical comparators are hydroxyurea and etavopivat, and in PK deficiency mitapivat is itself the only approved drug. Cross-trial caveats: BELIEVE used a 33% transfusion cut over weeks 13-24, ENERGIZE-T a 50% cut over any 12 weeks within 48 weeks, so the two response rates are not like-for-like; hemoglobin response definitions and windows differ across RISE UP and HIBISCUS. Etavopivat figures are unpublished topline from Novo; the Novo release does not label the endpoints co-primary or give p-values, although the registry lists both as primary outcomes. HIBISCUS size is inconsistent across sources: 385 in the class record's Phase 3 portion, about 440 aged 12 and older in Novo's release, 450 estimated in the registry. Novo's submission date is given as 12 Nov in the release and 12-13 Nov in the class record. Beam risto-cel details are from the class record and company statements, not re-verified here. The proof dates for mitapivat in thalassemia (mid-Feb 2027) is an estimate based on Agios' usual Q4 reporting timing.",
+ "_challenged": false,
+ "_changes": []
+}

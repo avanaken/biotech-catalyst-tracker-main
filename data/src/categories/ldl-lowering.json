@@ -1,0 +1,760 @@
+{
+ "id": "ldl-lowering",
+ "name": "LDL cholesterol lowering beyond statins (including homozygous FH)",
+ "area": "Cardiovascular",
+ "definition": "Adults with elevated LDL cholesterol (LDL-C) who need more lowering than a statin gives: those with atherosclerotic cardiovascular disease (ASCVD), heterozygous familial hypercholesterolemia (HeFH), statin intolerance, and the rare group with homozygous familial hypercholesterolemia (HoFH), who have severely raised LDL-C from birth because of two defective LDL-receptor pathway genes.",
+ "epidemiology": "Roughly 1 in 250 people have HeFH (about 1.3 million in the US, about 30 million worldwide) and roughly 1 in 300,000 have HoFH; large shares of ASCVD patients stay above LDL-C goal on statins alone (all figures from memory, unverified in this session). Use of non-statin drugs is still low: the PCSK9 antibodies reach only a small fraction of eligible patients.",
+ "standardOfCare": "First line is a high-intensity statin, then generic ezetimibe (about 20% extra LDL-C lowering). Patients still above goal, or statin-intolerant, move to bempedoic acid (Nexletol, Nexlizet), a PCSK9 antibody (Repatha, Praluent, Lerochol) or twice-yearly inclisiran (Leqvio), and since July 2026 to the oral PCSK9 inhibitor Lipfendra. In HoFH, patients add evinacumab (monthly infusion) or lomitapide (oral, liver-toxic, REMS-restricted), and some use PCSK9 antibodies or LDL apheresis.",
+ "standardOfCareShort": "Statins, ezetimibe, PCSK9 drugs, inclisiran, bempedoic acid",
+ "marketSize": "Repatha sold $1,085M in Q3 2026 (about $4.3B annualised; US $666M). Praluent sold $260.9M worldwide in Q3 2026 (US $81.5M; ex-US $179.4M booked by Sanofi), about $1.0B annualised. Leqvio sold $1,198M in 2025, Evkeeza US sales were $55M in Q3 2026 and Esperion's US bempedoic acid revenue was $159.6M in 2025, so the branded non-statin class is about $7B a year, led by PCSK9 antibodies and inclisiran; Lipfendra sales are not yet reported.",
+ "unmetNeed": "Most patients still miss LDL-C goals, and a pill that matches injectable potency and proves outcomes benefit would widen use. In HoFH, patients with null LDL-receptor alleles respond poorly to PCSK9 drugs, and the options are a monthly infusion or a toxic oral drug.",
+ "drugs": [
+  {
+   "drug": "obicetrapib",
+   "brand": "Ubeslo (monotherapy) and Evlarco (with ezetimibe), EU only",
+   "company": "NewAmsterdam Pharma (Menarini holds European rights)",
+   "ticker": "NAMS",
+   "tracked": true,
+   "trackedTicker": "NAMS",
+   "mechanism": "Cholesteryl ester transfer protein (CETP) inhibitor",
+   "modality": "Small molecule, oral",
+   "status": "Phase 3",
+   "statusDetail": "No US NDA filed as of 25 Nov 2026 (company records; the 4 Nov release does not mention one). EU approved 21 Sep 2026; Menarini planned a German launch by year-end 2026 (company records say launched Nov 2026, not confirmed on a primary page). PREVAIL interim data cut-off Q4 2026, DSMB recommendation Q1 2027; RUBENS topline around year-end 2026.",
+   "dosing": "10 mg tablet once daily, with or without ezetimibe 10 mg in a fixed-dose combination",
+   "keyTrial": "PREVAIL (NCT05202509): n=9,541, ASCVD with LDL-C of 55 mg/dL or higher on maximally tolerated therapy, obicetrapib 10 mg vs placebo 1:1, 4-point MACE (major adverse cardiovascular events). LDL-C trials: BROADWAY n=2,530 (2:1), BROOKLYN n=354 (HeFH), TANDEM n=407.",
+   "efficacy": "BROADWAY day 84: LDL-C -29.9% vs +2.7% on placebo, a difference of -32.6 points (95% CI -35.8 to -29.5; company record, primary paper not opened). TANDEM day 84: fixed-dose combination -48.6% vs placebo. Exploratory 1-year MACE in BROADWAY: HR 0.79 (95% CI 0.54-1.15).",
+   "safety": "Pooled BROADWAY and BROOKLYN, 365 days (n=2,880): adverse events 60.2% vs 62.0%, discontinuation for adverse events 4.1% vs 5.3% (PubMed 42395092). BROADWAY: ALT or AST above 3x ULN 0.6% vs 0.9%; new-onset diabetes or worsening glycemic control 35.1% vs 40.1%; stroke numerically higher (14 [0.8%] vs 5 [0.6%], HR 1.39, CI 0.50-3.86). TANDEM adverse events 51% vs 37%, serious events 3% vs 4%; PREVAIL DSMB has met 12 times with no safety flag (management, 18 Nov 2026).",
+   "differentiation": "A once-daily pill with no fasting requirement that also lowers Lp(a) and ApoB, with the first CETP outcomes readout in over a decade due from PREVAIL.",
+   "annualSalesUSDm": 0,
+   "salesYear": "No sales reported (EU launch Nov 2026)",
+   "sourceUrl": "https://www.stocktitan.net/news/NAMS/new-amsterdam-pharma-provides-corporate-update-and-reports-third-eo202m8swsoo.html"
+  },
+  {
+   "drug": "zodasiran",
+   "brand": "",
+   "company": "Arrowhead Pharmaceuticals",
+   "ticker": "ARWR",
+   "tracked": true,
+   "trackedTicker": "ARWR",
+   "mechanism": "Silences ANGPTL3 (angiopoietin-like protein 3), lowering LDL-C independent of the LDL receptor",
+   "modality": "siRNA (small interfering RNA), subcutaneous",
+   "status": "Phase 3",
+   "statusDetail": "YOSEMITE fully enrolled (70 patients, 27 Jul 2026); topline H2 2027 (ClinicalTrials.gov primary completion 20 Aug 2027), filing to follow.",
+   "dosing": "200 mg subcutaneous every 3 months (ClinicalTrials.gov lists five doses in the 12-month randomized period; company records say four)",
+   "keyTrial": "YOSEMITE (NCT07037771): n=70, HoFH ages 12 and older, 2:1 zodasiran vs placebo, double-blind, on maximally tolerated therapy; primary endpoint LDL-C change at month 12.",
+   "efficacy": "Phase 2 GATEWAY (open label, n=18, 9 per dose, doses at day 1 and month 3): LDL-C -35.7% (200 mg) and -39.9% (300 mg) at month 6; pooled -40.7% over a further 12 months; -55.8% in patients also on a PCSK9 inhibitor. No placebo-controlled data yet.",
+   "safety": "GATEWAY: adverse events in 6 of 9 patients (67%) in each dose group (nasopharyngitis, dizziness, upper respiratory infection); no discontinuations, no drug-related severe adverse events, no deaths. Extension stopped early for business reasons; 18 patients cannot size rare events.",
+   "differentiation": "Quarterly subcutaneous injection in HoFH versus a monthly infusion (evinacumab) or a daily toxic pill (lomitapide).",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07037771"
+  },
+  {
+   "drug": "ARO-DIMER-PA",
+   "brand": "",
+   "company": "Arrowhead Pharmaceuticals",
+   "ticker": "ARWR",
+   "tracked": true,
+   "trackedTicker": "ARWR",
+   "mechanism": "Dual siRNA silencing PCSK9 and APOC3 to lower LDL-C and triglycerides",
+   "modality": "siRNA, subcutaneous",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1/2a interim single-dose data 15 Sep and 7 Nov 2026 (AHA); multiple-dose part ongoing, no timeline given by the company (draft estimate of 2027 kept as an assumption).",
+   "dosing": "Single subcutaneous doses of 25 to 400 mg tested; schedule not set",
+   "keyTrial": "ARO-DIMER-PA-1001 (NCT07223658): Phase 1/2a, up to 78 adults with mixed hyperlipidemia; interim 21 treated, 10 placebo.",
+   "efficacy": "Single dose, change from baseline across dose levels: LDL-C down 26 to 65% (mean), triglycerides down 56 to 78% (median), ApoB down 32 to 66% (mean). Not placebo-adjusted.",
+   "safety": "Injection-site erythema in 20 of 21 treated and none on placebo; one Grade 3 syncope at 400 mg; hyperglycemia in 3; one aminotransferase rise at 200 mg; no serious adverse events or deaths.",
+   "differentiation": "One injection aimed at both LDL-C and triglycerides, but LDL-C lowering is in the range of existing PCSK9 drugs.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-presents-plozasiran-data-highlighting-c5d134mvr527.html"
+  },
+  {
+   "drug": "enlicitide",
+   "brand": "Lipfendra",
+   "company": "Merck",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PCSK9 inhibitor (macrocyclic peptide)",
+   "modality": "Oral peptide tablet",
+   "status": "Approved",
+   "statusDetail": "FDA approved 16 Jul 2026 (Merck release; FDA announcement 17 Jul), reviewed under a priority voucher. CORALreef Outcomes (NCT06008756, over 14,500 enrolled) primary completion Nov 2029.",
+   "dosing": "20 mg tablet once daily on an empty stomach in the morning with water, black coffee or plain tea; wait 30 minutes before food",
+   "keyTrial": "CORALreef Lipids (NCT05952856, n=2,904, ASCVD or high risk, vs placebo, 52 weeks) and CORALreef HeFH (NCT05952869, n=303, vs placebo), both on maximally tolerated statin.",
+   "efficacy": "LDL-C vs placebo at week 24: -56% (95% CI -61 to -51) in Lipids (baseline 96 mg/dL) and -59% (-66 to -53) in HeFH (baseline 119 mg/dL). Non-HDL-C -53% and ApoB -50% in Lipids.",
+   "safety": "Similar to placebo in Lipids. HeFH: diarrhea 7% vs 2%, dizziness 9% vs 4%. Discontinuation for adverse reactions similar to placebo (rates not in the label text opened). No boxed warning in the label text opened.",
+   "differentiation": "First oral PCSK9 inhibitor, matching injectable-class LDL-C lowering, but it must be taken fasting and has no outcomes data until about 2029.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Launched Jul 2026; not reported (absent from Merck's Q3 2026 release)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=100ec543-fbd0-44fc-b740-db9cdff39145"
+  },
+  {
+   "drug": "AZD0780 (laroprovstat)",
+   "brand": "",
+   "company": "AstraZeneca",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PCSK9 inhibitor",
+   "modality": "Oral small molecule",
+   "status": "Phase 3",
+   "statusDetail": "AZURE-LDL (NCT07000123) and AZURE-HeFH (NCT07000136) primary completion Jan 2027, data early 2027; AZURE-Outcomes (NCT07000357, n=15,100) primary completion Oct 2029; fixed-dose combination with rosuvastatin in Phase 3 (primary completion 2027).",
+   "dosing": "Once-daily tablet; Phase 2 doses 1 to 30 mg, Phase 3 dose not disclosed (ClinicalTrials.gov shows a placeholder); fasting requirement not established",
+   "keyTrial": "Phase 2 PURSUIT (JACC 2025): n=428 on background statins, 12 weeks, vs placebo. Phase 3 AZURE-LDL n=3,103 and AZURE-HeFH n=473, 12-week LDL-C endpoint vs placebo.",
+   "efficacy": "PURSUIT week 12, placebo-corrected LDL-C: -35.3% (1 mg), -37.9% (3 mg), -45.2% (10 mg), -50.7% (30 mg; 95% CI -59.0 to -42.4).",
+   "safety": "PURSUIT adverse events 38.2% vs 32.6% on placebo. Phase 3 safety not yet reported.",
+   "differentiation": "Second oral PCSK9 inhibitor, with Phase 3 LDL-C data due early 2027 and an outcomes trial (n=15,100) completing about a month before Merck's.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07000123"
+  },
+  {
+   "drug": "evolocumab",
+   "brand": "Repatha",
+   "company": "Amgen",
+   "ticker": "AMGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PCSK9 monoclonal antibody",
+   "modality": "Antibody, subcutaneous",
+   "status": "Approved",
+   "statusDetail": "Approved 2015; label revised Oct 2026 and now carries the VESALIUS-CV primary-prevention data (adults without prior MI or stroke).",
+   "dosing": "140 mg every 2 weeks or 420 mg monthly; HoFH 420 mg monthly, up to every 2 weeks; ages 10 and older for HeFH and HoFH",
+   "keyTrial": "FOURIER (n=27,564 (unverified), ASCVD, vs placebo); VESALIUS-CV (n=12,257, no prior MI or stroke, median 4.6 years); LAPLACE-2, DESCARTES, TESLA (HoFH).",
+   "efficacy": "LDL-C vs placebo: -71% (140 mg every 2 weeks) and -63% (monthly) at week 12 in LAPLACE-2; -55% at week 52 in DESCARTES; HoFH (TESLA) -31% at week 12. FOURIER MACE HR 0.85 (0.79-0.92); VESALIUS-CV 3-point MACE HR 0.75 (0.65-0.86) and all-cause mortality HR 0.80 (0.70-0.91, nominal).",
+   "safety": "Nasopharyngitis 10.5% vs 9.6%, injection-site reactions 5.7% vs 5.0% (52-week trial); discontinuation for adverse reactions 2.2% vs 1%. Label warns of hypersensitivity reactions including angioedema (rates not confirmed).",
+   "differentiation": "The class leader with two outcomes trials, a VESALIUS-CV mortality signal and the largest label, but injectable and narrowly reimbursed.",
+   "annualSalesUSDm": 4340,
+   "salesYear": "Q3 2026 ($1,085M, US $666M) annualised",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e"
+  },
+  {
+   "drug": "alirocumab",
+   "brand": "Praluent",
+   "company": "Regeneron (Sanofi ex-US)",
+   "ticker": "REGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PCSK9 monoclonal antibody",
+   "modality": "Antibody, subcutaneous",
+   "status": "Approved",
+   "statusDetail": "Approved 2015; label revised Oct 2025 (DailyMed page updated Jul 2026).",
+   "dosing": "75 mg every 2 weeks or 300 mg every 4 weeks, adjusted to 150 mg every 2 weeks if needed; HoFH 150 mg every 2 weeks",
+   "keyTrial": "ODYSSEY OUTCOMES (post-ACS, median 33 months); ODYSSEY LONG TERM, COMBO I, HoFH (n=69: 45 vs 24).",
+   "efficacy": "LDL-C vs placebo at week 24: -58% (LONG TERM, 150 mg every 2 weeks), -43% (COMBO I). HoFH: -36% at week 12 (95% CI -51 to -20), with minimal response in two-null-allele patients (unverified). ODYSSEY OUTCOMES MACE HR 0.85 (0.78-0.93).",
+   "safety": "Injection-site reactions 7% vs 5%; myalgia 4% vs 3%. Discontinuation for adverse reactions 5.3% vs 5.1%; allergic reactions leading to discontinuation 0.6% vs 0.2%.",
+   "differentiation": "Second PCSK9 antibody with an outcomes benefit in post-ACS patients, but smaller than Repatha.",
+   "annualSalesUSDm": 1044,
+   "salesYear": "Q3 2026 worldwide ($260.9M; US $81.5M, ex-US $179.4M booked by Sanofi) annualised",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7bcfbac2-e8ac-4569-8edc-bcde3b1fd172"
+  },
+  {
+   "drug": "inclisiran",
+   "brand": "Leqvio",
+   "company": "Novartis",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "siRNA against PCSK9 synthesis",
+   "modality": "siRNA, subcutaneous (clinic-administered)",
+   "status": "Approved",
+   "statusDetail": "Approved Dec 2021; first-line monotherapy label Jul 2025; label revised Aug 2026. ORION-4 primary completion Oct 2026 (no results posted); V2P primary completion May 2027.",
+   "dosing": "284 mg at day 0, month 3, then every 6 months",
+   "keyTrial": "ORION-10 and ORION-11 (ASCVD or risk equivalent, vs placebo), ORION-9 (HeFH); ORION-4 n=16,124; V2P n=17,004.",
+   "efficacy": "LDL-C vs placebo at day 510: -52% (95% CI -56 to -49, ORION-10), -50% (ORION-11), -48% (HeFH, ORION-9). Pediatric HoFH (9 treated, 4 placebo) at day 330: -33% (CI -80 to 13), not powered.",
+   "safety": "Injection-site reactions 8% vs 2%; arthralgia 5% vs 4%; bronchitis 4% vs 3%. Discontinuation for adverse reactions 2.5% vs 1.9%.",
+   "differentiation": "Two doses a year give an adherence advantage; no outcomes data yet.",
+   "annualSalesUSDm": 1198,
+   "salesYear": "2025",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44"
+  },
+  {
+   "drug": "bempedoic acid",
+   "brand": "Nexletol; Nexlizet (with ezetimibe)",
+   "company": "Esperion (Daiichi Sankyo in Europe)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "ATP-citrate lyase inhibitor",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "Approved 2020; Nexlizet label revised Jan 2026. Esperion agreed on 1 May 2026 to be acquired by ARCHIMED ($3.16 per share plus a contingent value right of up to $100M); closing not confirmed (Form 15 deregistration filed 23 Jul 2026). Seven generic filers settled, no US entry before 19 Apr 2040; MSN and Sandoz litigation continues.",
+   "dosing": "Nexlizet 180 mg bempedoic acid/10 mg ezetimibe tablet once daily, with or without food",
+   "keyTrial": "CLEAR Outcomes (n=13,970, statin-intolerant, median 3.4 years); Nexlizet 12-week trial.",
+   "efficacy": "Nexlizet LDL-C vs placebo at week 12: -38% (95% CI -47 to -30). CLEAR Outcomes 4-point MACE HR 0.87 (0.79-0.96); 3-point MACE HR 0.85 (0.76-0.96).",
+   "safety": "Hyperuricemia 3.5% vs 1.1% in LDL-C trials and 16% vs 8% in the outcomes trial; gout 1.5% vs 0.4% (3.2% vs 2.2%); tendon rupture 0.5% vs 0% (1.2% vs 0.9%). Discontinuation for adverse reactions 11% vs 8% in bempedoic acid LDL-C trials, 8% vs 5% in the Nexlizet 12-week trial, 11% vs 10% in the outcomes trial.",
+   "differentiation": "Only oral non-statin with an outcomes label, but the weakest LDL-C lowering of the branded options.",
+   "annualSalesUSDm": 160,
+   "salesYear": "2025 (Esperion US net product revenue, $159.6M; ex-US royalties excluded)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3fa2108c-0300-47b8-9d34-f762af7c93c6"
+  },
+  {
+   "drug": "lerodalcibep",
+   "brand": "Lerochol (US); Lyrokaul (EU)",
+   "company": "LIB Therapeutics",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PCSK9 inhibitor (binding protein fusion)",
+   "modality": "Fusion protein, subcutaneous",
+   "status": "Approved",
+   "statusDetail": "FDA approved Dec 2025; EU positive opinion Jul 2026 and authorised Sep 2026 per Wikipedia only (not confirmed on a primary page).",
+   "dosing": "300 mg once monthly (1.2 mL prefilled syringe); refrigerated, but may stay at room temperature for up to 3 months",
+   "keyTrial": "Trials 1 and 2 (NCT04797247, NCT04806893; 52 weeks; n=1,844 combined) and Trial 3 (NCT04797104; HeFH; 24 weeks; n=478), all vs placebo.",
+   "efficacy": "LDL-C vs placebo at week 52: -55% (95% CI -59 to -51) and -50% (-54 to -45) in Trials 1 and 2; -59% (-66 to -52) at week 24 in HeFH.",
+   "safety": "Injection-site reactions 12% vs 5% (pooled 52-week trials) and 18% vs 3% in HeFH; discontinuation for adverse reactions 4% vs 4%. No outcomes data.",
+   "differentiation": "A monthly, small-volume PCSK9 injection with some room-temperature allowance, but from a small company with no outcomes data.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Sales not reported (private company)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=422f8b04-6ce8-4e64-a0a9-0ccc9a4a5860"
+  },
+  {
+   "drug": "evinacumab",
+   "brand": "Evkeeza",
+   "company": "Regeneron (Ultragenyx ex-US)",
+   "ticker": "REGN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "ANGPTL3 monoclonal antibody",
+   "modality": "Antibody, intravenous",
+   "status": "Approved",
+   "statusDetail": "Approved 2021 for HoFH; label now ages 1 and older (updated Sep 2025).",
+   "dosing": "15 mg/kg intravenous over 60 minutes every 4 weeks",
+   "keyTrial": "ELIPSE-HoFH: n=65 (43 evinacumab, 22 placebo), ages 12 and older, 24 weeks.",
+   "efficacy": "LDL-C at week 24: -47% vs +2% on placebo, a difference of -49% (95% CI -65 to -33). Ages 5-11 (n=14, uncontrolled): -48%.",
+   "safety": "Pooled nasopharyngitis 16% vs 13%, dizziness 6% vs 0%; infusion reactions 7% vs 4%. Serious hypersensitivity including anaphylaxis warned; 2 discontinuations (1 anaphylaxis).",
+   "differentiation": "The only controlled HoFH benchmark and works regardless of LDL-receptor status, but needs a monthly infusion.",
+   "annualSalesUSDm": 220,
+   "salesYear": "Q3 2026 US net sales ($55M) annualised; ex-US not disclosed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73412138-6d8f-4ea6-bb72-a740190470ff"
+  },
+  {
+   "drug": "lomitapide",
+   "brand": "Juxtapid",
+   "company": "Chiesi (previously Amryt)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Microsomal triglyceride transfer protein (MTP) inhibitor",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "Approved 2012 for HoFH (adults and children 2 and older); label revised Feb 2026; restricted by REMS (risk evaluation and mitigation strategy).",
+   "dosing": "Once-daily capsule, titrated 5 to 60 mg in adults; taken without food at least 2 hours after the evening meal, with vitamin E and fatty-acid supplements",
+   "keyTrial": "Pivotal single-arm, open-label Phase 3 in adult HoFH, n=29, 78 weeks (LDL-C read at week 26).",
+   "efficacy": "LDL-C at week 26: mean -40% and median -50% from baseline (no placebo arm).",
+   "safety": "Boxed warning for hepatotoxicity (transaminase rises, hepatic steatosis); ALT or AST at least 3x ULN in 34% of adults; GI reactions 93% of adults.",
+   "differentiation": "Oral option for HoFH, but liver and GI toxicity and REMS limit use.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Sales not found",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61a0be9d-ee58-43e0-b5cb-141011835081"
+  },
+  {
+   "drug": "SHR-1918",
+   "company": "Beijing Suncadia Pharmaceuticals (Jiangsu Hengrui group)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "Anti-ANGPTL3 (angiopoietin-like protein 3) monoclonal antibody that lowers LDL-C independent of the LDL receptor pathway targeted by PCSK9 drugs.",
+   "modality": "Monoclonal antibody, subcutaneous",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 in hyperlipidemia (NCT07230730, n=900 estimated, started 13 Jan 2026, primary completion Oct 2027 estimated) is recruiting (registry updated 10 Sep 2026); a Phase 3 in HoFH (NCT06723652, n=55, primary endpoint LDL-C change at week 12) is completed with no results posted (registry updated 15 Dec 2025); a Phase 3 in hypertriglyceridemia (NCT07349615, n=367) is active, not recruiting (updated 20 Oct 2026); a Phase 2/3 on top of statin plus PCSK9 inhibitor (NCT07404553, n=126 estimated) is recruiting (updated 16 Jun 2026). No approval or filing was seen on the pages opened. Only Phase 2 results in the target population are published (JACC Asia, Oct 2026).",
+   "dosing": "600 mg or 1,200 mg subcutaneously every 12 weeks (Phase 2, two doses over 24 weeks); Phase 3 registry entries list only low-dose and high-dose arms without stating the doses",
+   "keyTrial": "NCT06471218 Phase 2: randomized, double-blind, placebo-controlled, n=44 (14 on 600 mg, 16 on 1,200 mg, 14 placebo; 2:1 after statin run-in) in adults with hyperlipidemia not at LDL-C goal; primary endpoint percent change in calculated LDL-C from baseline to week 24.",
+   "efficacy": "Week 24 LDL-C change from baseline -20.8% (600 mg), -25.1% (1,200 mg) vs -2.2% on placebo; placebo-adjusted -18.6% (95% CI -29.5 to -7.6) and -22.9% (95% CI -33.7 to -12.1). Triglycerides placebo-adjusted -48.6% and -57.6%.",
+   "safety": "The abstract reports no adverse event or discontinuation data; ClinicalTrials.gov has no posted results for NCT06471218, so the discontinuation metric cannot be filled.",
+   "differentiation": "Quarterly dosing of an ANGPTL3 antibody with a large triglyceride effect, but LDL-C lowering of about 23% is far below PCSK9 benchmarks.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42714362&rettype=abstract&retmode=text",
+   "_phase2Sweep": true
+  },
+  {
+   "drug": "solbinsiran (LY3561774)",
+   "company": "Eli Lilly",
+   "ticker": "LLY",
+   "tracked": false,
+   "trackedTicker": "",
+   "brand": "",
+   "mechanism": "GalNAc-conjugated siRNA that silences hepatic ANGPTL3 (angiopoietin-like protein 3), lowering triglycerides and LDL-C.",
+   "modality": "siRNA, subcutaneous",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 in mixed dyslipidemia (NCT05256654) completed (primary completion 4 Mar 2024) with results posted on ClinicalTrials.gov (posted 17 Mar 2025); Phase 2 in severe hypertriglyceridemia (NCT07269210, Lilly, n=60 estimated, started 8 Dec 2025, primary completion Mar 2027) is recruiting, registry updated 24 Nov 2026. No Phase 3 registration found on ClinicalTrials.gov (only NCT04644809 Phase 1, NCT05256654 and NCT07269210 are listed).",
+   "dosing": "100, 400 or 800 mg subcutaneously on day 0 and day 90; follow-up to day 360",
+   "keyTrial": "NCT05256654 Phase 2: randomized, double-blind, placebo-controlled, n=205 adults with mixed dyslipidemia (triglycerides 150 to 499 mg/dL, LDL-C 70 mg/dL or higher, on a stable moderate or high-intensity statin; 30, 58 and 59 on 100, 400 and 800 mg; 58 placebo); primary endpoint ApoB at day 180.",
+   "efficacy": "Day 180 LDL-C (direct) placebo-adjusted -16.8% (95% CI -26.0 to -6.4) at 400 mg, -12.1% (95% CI -21.9 to -1.1) at 800 mg and -1.3% at 100 mg (placebo -8.7%, 400 mg -24.0% change from baseline); ANGPTL3 -69.8% and triglycerides -50.3% net at 400 mg. Primary ApoB endpoint: -14.3% net at 400 mg (95% CI -23.6 to -3.9).",
+   "safety": "Serious adverse events 3 of 58 (400 mg) vs 5 of 57 on placebo; no deaths; one participant on 400 mg left the study for an adverse event. HDL-C fell 16.4 points net at 400 mg.",
+   "differentiation": "Twice-yearly siRNA aimed at triglycerides and ApoB; LDL-C effect is small, so it is not a PCSK9 competitor.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05256654",
+   "_phase2Sweep": true
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-corrected LDL-C change at the primary endpoint (week 12 to 24), adults on background lipid therapy",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Cross-trial comparison with no head-to-head data. Timepoints (week 12 or 24), doses (best-case arms), baseline LDL-C and background therapy differ; AZD0780 is Phase 2; bempedoic acid is the Nexlizet combination with ezetimibe. Inclisiran (day 510) and lerodalcibep (week 52) are left out because their timepoints differ; obicetrapib with ezetimibe was -48.6% in TANDEM. SHR-1918, solbinsiran and zodasiran were added by the Phase 2 sweep from Phase 2 trials in which LDL cholesterol was mostly a secondary endpoint.",
+   "values": [
+    {
+     "drug": "evolocumab",
+     "value": -71,
+     "note": "LAPLACE-2, 140 mg every 2 weeks, week 12 (label); -63 for 420 mg monthly"
+    },
+    {
+     "drug": "alirocumab",
+     "value": -58,
+     "note": "ODYSSEY LONG TERM, 150 mg every 2 weeks, week 24 (label); -43 in COMBO I"
+    },
+    {
+     "drug": "enlicitide",
+     "value": -56,
+     "note": "CORALreef Lipids, week 24 (label); -59 in HeFH"
+    },
+    {
+     "drug": "AZD0780 (laroprovstat)",
+     "value": -50.7,
+     "note": "Phase 2 PURSUIT, 30 mg, week 12 (JACC 2025)"
+    },
+    {
+     "drug": "bempedoic acid",
+     "value": -38,
+     "note": "Nexlizet (with ezetimibe) trial, week 12 (label)"
+    },
+    {
+     "drug": "obicetrapib",
+     "value": -32.6,
+     "note": "BROADWAY, 10 mg alone, day 84 (company record)"
+    },
+    {
+     "drug": "SHR-1918",
+     "value": -22.9,
+     "note": "Phase 2 NCT06471218, 1,200 mg every 12 weeks, week 24, n=16 vs 14 placebo; patients not at goal on a statin",
+     "_phase2Sweep": true
+    },
+    {
+     "drug": "solbinsiran (LY3561774)",
+     "value": -16.8,
+     "note": "Phase 2 NCT05256654, 400 mg on day 0 and day 90, day 180, n=58 vs 57 placebo; mixed dyslipidemia, secondary endpoint",
+     "_phase2Sweep": true
+    },
+    {
+     "drug": "zodasiran",
+     "value": -20.2,
+     "note": "ARCHES-2 Phase 2, 200 mg on day 1 and week 12, week 24, 49 vs 47 placebo; mixed dyslipidemia, secondary endpoint",
+     "_phase2Sweep": true
+    }
+   ]
+  },
+  {
+   "name": "Discontinuation due to adverse events, drug arm",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Trials differ in length (12 to 52 weeks), population and reporting. Rates come from US labels (pooled trials) except obicetrapib (pooled BROADWAY and BROOKLYN, 365 days, from a journal abstract). Placebo rates are in the notes. No rate was found for enlicitide, AZD0780 or the tracked siRNAs.",
+   "values": [
+    {
+     "drug": "evolocumab",
+     "value": 2.2,
+     "note": "Label, 52-week trial; placebo 1.0"
+    },
+    {
+     "drug": "inclisiran",
+     "value": 2.5,
+     "note": "Label, pooled adult trials; placebo 1.9"
+    },
+    {
+     "drug": "lerodalcibep",
+     "value": 4,
+     "note": "Label, trials 1 and 2 pooled, 52 weeks; placebo 4"
+    },
+    {
+     "drug": "obicetrapib",
+     "value": 4.1,
+     "note": "Pooled phase 3 (n=2,880), 365 days; placebo 5.3 (PubMed 42395092)"
+    },
+    {
+     "drug": "alirocumab",
+     "value": 5.3,
+     "note": "Label, pooled trials; placebo 5.1"
+    },
+    {
+     "drug": "bempedoic acid",
+     "value": 11,
+     "note": "Label, bempedoic acid LDL-C trials; placebo 8 (11 vs 10 in CLEAR Outcomes)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "NAMS",
+   "assetId": "obicetrapib-us-row-ldl-cv-risk",
+   "drug": "obicetrapib",
+   "verdict": "Behind",
+   "summary": "Obicetrapib lowers LDL-C about 33 points alone and about 49% with ezetimibe, well below the oral PCSK9 inhibitor Lipfendra (-56% to -59%) and the injectables, and no US NDA has been filed. Its US case rests on PREVAIL: an interim DSMB recommendation in Q1 2027 and, if it continues, completion around end-2027, about two years before Merck's and AstraZeneca's outcomes trials.",
+   "efficacyVs": "Weaker on LDL-C than enlicitide (-56%), evolocumab (-71% at week 12), alirocumab (-58%) and inclisiran (-52%); the ezetimibe combination (-48.6%) is close to inclisiran but below the oral PCSK9 class. These are cross-trial comparisons, since no head-to-head exists. It also lowers Lp(a) and ApoB.",
+   "safetyVs": "Pooled adverse events and discontinuations matched placebo (4.1% vs 5.3% discontinuation), with no blood pressure signal of the kind that sank earlier CETP drugs; the open point is a numeric stroke imbalance in BROADWAY (14 vs 5, HR 1.39, wide CI). Enlicitide's flagged events are diarrhea and dizziness, so neither has a clear tolerability edge.",
+   "convenienceVs": "A small tablet taken with or without food, without the fasting window Lipfendra requires, and with no injections, monitoring or REMS.",
+   "timingAndCommercial": "It would reach the US after bempedoic acid, inclisiran and Lipfendra, with NewAmsterdam planning to commercialise alone on $643.1M cash at 30 Sep 2026 and a $109.6M nine-month operating cash burn. Injectable PCSK9 antibodies are reimbursed narrowly, so payer access will depend on outcomes data.",
+   "whatWouldChangeView": "A positive PREVAIL interim result or clean DSMB continuation with an FDA filing path would move this to Differentiated or Best-in-class potential; a futility or stroke signal, or an FDA requirement for the full outcomes trial before filing, would keep it Behind."
+  },
+  {
+   "ticker": "NAMS",
+   "assetId": "obicetrapib-europe-menarini",
+   "drug": "obicetrapib",
+   "verdict": "Differentiated",
+   "summary": "Obicetrapib is approved in the EU (21 Sep 2026) as a single daily pill, and its fixed-dose combination lowered LDL-C 48.6% versus placebo, about 10 points more than bempedoic acid with ezetimibe (-38%) in separate trials. The call rests on this cross-trial gap and a cleaner tolerability profile, and NewAmsterdam earns royalties and the remaining EUR 817M of milestones, so economics depend on Menarini's execution.",
+   "efficacyVs": "Combination -48.6% vs placebo at day 84 (TANDEM) against -38% for Nexlizet at week 12; alone, -32.6 points, which is below the bempedoic acid/ezetimibe combination. MEDICI (NCT07614958, n=426, primary completion Jan 2027) compares obicetrapib 10 mg with bempedoic acid 180 mg, both as single agents, not the combinations.",
+   "safetyVs": "Pooled discontinuation for adverse events was 4.1% vs 5.3% on placebo, but TANDEM adverse events were 51% vs 37% (serious events 3% vs 4%), so the combination is not placebo-like. Bempedoic acid carries gout, hyperuricemia and tendon-rupture warnings that obicetrapib does not.",
+   "convenienceVs": "Once-daily pill versus inclisiran's twice-yearly clinic injection or monthly to biweekly PCSK9 antibodies; the combination is one pill.",
+   "timingAndCommercial": "Menarini planned a German launch by year-end 2026 (company records say launched Nov 2026) and a UK launch in 2027; no sales yet and price and reimbursement are undisclosed. Competitors include Daiichi Sankyo's bempedoic acid, Novartis's Leqvio and the narrowly reimbursed PCSK9 antibodies; enlicitide is not yet EU-approved to our knowledge (unverified).",
+   "whatWouldChangeView": "MEDICI showing a clear edge over bempedoic acid, and the first German reimbursement terms, would strengthen the view; a poor price or reimbursement outcome, or EU approval of enlicitide, would weaken it."
+  },
+  {
+   "ticker": "ARWR",
+   "assetId": "zodasiran-hofh",
+   "drug": "zodasiran",
+   "verdict": "Too early to call",
+   "summary": "Zodasiran has only open-label Phase 2 HoFH data (n=18, LDL-C -36% to -40%), so it cannot yet be compared with evinacumab's controlled -49% vs placebo. The placebo-controlled YOSEMITE (n=70) reads out in H2 2027.",
+   "efficacyVs": "Phase 2 LDL-C -35.7% to -39.9% at month 6 from baseline, versus evinacumab -47% from baseline (-49% placebo-adjusted) and lomitapide -40% mean from baseline. The ANGPTL3 pathway does not depend on the LDL receptor, and response was larger (-55.8%) on top of a PCSK9 inhibitor. These are cross-trial, small-sample numbers.",
+   "safetyVs": "No discontinuations, drug-related severe events or deaths in GATEWAY; adverse events 67%, mostly mild infections. Evinacumab carries an anaphylaxis warning and lomitapide a boxed liver warning, so a clean profile would be an advantage, but 18 patients cannot show it.",
+   "convenienceVs": "About four to five subcutaneous doses a year versus evinacumab's monthly 60-minute infusion and lomitapide's daily pill with REMS, supplements and liver monitoring.",
+   "timingAndCommercial": "Evinacumab has sold since 2021 (US $55M in Q3 2026, label from age 1); zodasiran would launch in 2028 at the earliest. HoFH is a very small market; Visirna's China Phase 3 (VSA003) is a parallel ANGPTL3 effort, while Lilly's solbinsiran is in Phase 2 for severe hypertriglyceridemia, not HoFH.",
+   "whatWouldChangeView": "YOSEMITE LDL-C reduction at or above about 45% vs placebo with clean safety would move this to Differentiated; a result near 30% or liver or injection-site problems would move it to Behind."
+  },
+  {
+   "ticker": "ARWR",
+   "assetId": "aro-dimer-pa-mixed-hyperlipidemia",
+   "drug": "ARO-DIMER-PA",
+   "verdict": "Too early to call",
+   "summary": "ARO-DIMER-PA has single-dose Phase 1/2a data only: LDL-C down 26% to 65% and triglycerides down 56% to 78% from baseline, with no multiple-dose or placebo-adjusted results. The LDL-C effect sits inside the range of existing PCSK9 drugs, so its case depends on the triglyceride benefit.",
+   "efficacyVs": "Mean maximal LDL-C reduction of 54% after one dose is similar in size to enlicitide (-56%) and inclisiran (-52%) but not comparable (single dose, not placebo-adjusted, small n). No outcomes plan has been disclosed.",
+   "safetyVs": "Injection-site erythema in 20 of 21 treated subjects, one Grade 3 syncope at 400 mg, hyperglycemia in 3 and one aminotransferase rise; post-results coverage cited immune-related events and open dose selection.",
+   "convenienceVs": "A single injection that could cover LDL-C and triglycerides, compared with inclisiran twice a year plus a separate APOC3 drug, but the dosing interval is not yet known.",
+   "timingAndCommercial": "Phase 1/2a with multiple-dose data not yet scheduled; entry would be after Lipfendra, AZD0780 and an inclisiran outcomes readout, with wholly owned rights and Arrowhead's own plozasiran covering triglycerides.",
+   "whatWouldChangeView": "Multiple-dose data showing steady LDL-C lowering of 50% or more with durable triglyceride lowering and low injection-site reactions would move it toward Differentiated; dose-limiting tolerability would move it to Behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-02-03",
+   "dateLabel": "Early Feb 2027 (estimated)",
+   "company": "Merck",
+   "drug": "enlicitide (Lipfendra)",
+   "event": "Q4 2026 results, likely the first Lipfendra sales line (the Q3 2026 release did not report one); date estimated from Merck's usual calendar.",
+   "whyItMatters": "Shows how fast an oral PCSK9 pill with a fasting requirement takes share, which sets the bar for obicetrapib's US launch."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Early 2027 (company guidance; primary completion Jan 2027)",
+   "company": "AstraZeneca",
+   "drug": "AZD0780 (laroprovstat)",
+   "event": "Phase 3 AZURE-LDL (n=3,103) and AZURE-HeFH (n=473) 12-week LDL-C data.",
+   "whyItMatters": "Will show whether a second oral PCSK9 inhibitor matches Lipfendra's -56% to -59% and whether it needs fasting."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "2027 (estimated; primary completion Oct 2026)",
+   "company": "Novartis",
+   "drug": "inclisiran (Leqvio)",
+   "event": "ORION-4 outcomes trial (n=16,124) readout; no results posted yet.",
+   "whyItMatters": "A positive result would add an outcomes label to the twice-yearly injection and raise the bar for obicetrapib's outcomes pitch."
+  },
+  {
+   "date": "2027-09-30",
+   "dateLabel": "H2 2027 (estimated; primary completion May 2027)",
+   "company": "Novartis",
+   "drug": "inclisiran (Leqvio)",
+   "event": "V2P (VICTORION-2 PREVENT, n=17,004) 3-point MACE readout in established CVD.",
+   "whyItMatters": "Second inclisiran outcomes result; arrives around when PREVAIL completes if the trial continues."
+  },
+  {
+   "date": "2028-03-21",
+   "dateLabel": "Mar 2028 (primary completion)",
+   "company": "Novartis",
+   "drug": "inclisiran (Leqvio)",
+   "event": "ORION-19 (NCT06597006) in children aged 2 to under 12 with HoFH, n=9, primary completion.",
+   "whyItMatters": "Extends Leqvio's HoFH use to younger children, a small flank on zodasiran's adolescent plans."
+  }
+ ],
+ "sources": [
+  {
+   "name": "LIPFENDRA (enlicitide) prescribing information, DailyMed",
+   "date": "2026.10.30",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=100ec543-fbd0-44fc-b740-db9cdff39145"
+  },
+  {
+   "name": "Merck press release: FDA approves Lipfendra",
+   "date": "2026.07.16",
+   "url": "https://www.merck.com/news/mercks-lipfendra-enlicitide-is-the-first-and-only-once-daily-oral-pcsk9-inhibitor-approved-by-the-u-s-fda-to-reduce-ldl-c-in-adults-with-hypercholesterolemia/"
+  },
+  {
+   "name": "FDA press announcement: first oral PCSK9 inhibitor",
+   "date": "2026.07.17",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-pcsk9-inhibitor-lower-ldl-cholesterol-adults-high-cholesterol"
+  },
+  {
+   "name": "LEROCHOL (lerodalcibep) prescribing information, DailyMed",
+   "date": "2026.07.28",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=422f8b04-6ce8-4e64-a0a9-0ccc9a4a5860"
+  },
+  {
+   "name": "LEQVIO (inclisiran) prescribing information, DailyMed",
+   "date": "2026.08.19",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44"
+  },
+  {
+   "name": "PRALUENT (alirocumab) prescribing information, DailyMed",
+   "date": "2026.07.16",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7bcfbac2-e8ac-4569-8edc-bcde3b1fd172"
+  },
+  {
+   "name": "REPATHA (evolocumab) prescribing information, DailyMed",
+   "date": "2026.10.12",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e"
+  },
+  {
+   "name": "NEXLIZET (bempedoic acid and ezetimibe) prescribing information, DailyMed",
+   "date": "2026.06.25",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3fa2108c-0300-47b8-9d34-f762af7c93c6"
+  },
+  {
+   "name": "EVKEEZA (evinacumab) prescribing information, DailyMed",
+   "date": "2025.09.25",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73412138-6d8f-4ea6-bb72-a740190470ff"
+  },
+  {
+   "name": "JUXTAPID (lomitapide) prescribing information, DailyMed",
+   "date": "2026.03.30",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61a0be9d-ee58-43e0-b5cb-141011835081"
+  },
+  {
+   "name": "PURSUIT: oral PCSK9 inhibitor AZD0780 Phase 2 (JACC), via PubMed",
+   "date": "2025.01.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40167413/"
+  },
+  {
+   "name": "GATEWAY: zodasiran in HoFH (Lancet Diabetes Endocrinol 2026;14(2)), via PubMed",
+   "date": "2026.02.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41422812/"
+  },
+  {
+   "name": "VESALIUS-CV mortality analysis (Circulation), via PubMed",
+   "date": "2026.08.31",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42670293/"
+  },
+  {
+   "name": "Obicetrapib pooled phase 3 safety analysis (Am J Prev Cardiol 2026), via PubMed",
+   "date": "2026.01.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42395092/"
+  },
+  {
+   "name": "NewAmsterdam Pharma Q3 2026 corporate update",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/NAMS/new-amsterdam-pharma-provides-corporate-update-and-reports-third-eo202m8swsoo.html"
+  },
+  {
+   "name": "NewAmsterdam and Menarini: European Commission approval of Ubeslo and Evlarco",
+   "date": "2026.09.21",
+   "url": "https://www.stocktitan.net/news/NAMS/new-amsterdam-pharma-and-menarini-group-receive-european-commission-ryoxb7p4b26o.html"
+  },
+  {
+   "name": "Arrowhead AHA release incl. ARO-DIMER-PA interim data",
+   "date": "2026.11.07",
+   "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-presents-plozasiran-data-highlighting-c5d134mvr527.html"
+  },
+  {
+   "name": "Amgen third quarter 2026 results (Repatha sales)",
+   "date": "2026.11.03",
+   "url": "https://www.stocktitan.net/news/AMGN/amgen-reports-third-quarter-2026-financial-fa0bllbsq9fh.html"
+  },
+  {
+   "name": "Regeneron third quarter 2026 results (Praluent and Evkeeza sales)",
+   "date": "2026.10.30",
+   "url": "https://www.stocktitan.net/news/REGN/regeneron-reports-third-quarter-2026-financial-and-operating-bp0y0cpwqk56.html"
+  },
+  {
+   "name": "Novartis product sales (Leqvio full year 2025)",
+   "date": "2026.01.01",
+   "url": "https://www.novartis.com/Investors/financial-data/product-sales"
+  },
+  {
+   "name": "Esperion fourth quarter and full year 2025 results",
+   "date": "2026.03.10",
+   "url": "https://www.stocktitan.net/news/ESPR/esperion-reports-fourth-quarter-and-full-year-2025-financial-results-p0znmdmly1mb.html"
+  },
+  {
+   "name": "Esperion to be acquired by ARCHIMED",
+   "date": "2026.05.01",
+   "url": "https://www.stocktitan.net/news/ESPR/esperion-to-be-acquired-by-ieter4vduymx.html"
+  },
+  {
+   "name": "Esperion settlement with seventh generic filer",
+   "date": "2026.11.10",
+   "url": "https://www.stocktitan.net/news/ESPR/esperion-reaches-settlement-agreement-with-seventh-anda-filer-not-to-kfhui3aohbqv.html"
+  },
+  {
+   "name": "ClinicalTrials.gov: AZURE-LDL NCT07000123",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07000123"
+  },
+  {
+   "name": "ClinicalTrials.gov: AZURE-HeFH NCT07000136",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07000136"
+  },
+  {
+   "name": "ClinicalTrials.gov: AZURE-Outcomes NCT07000357",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07000357"
+  },
+  {
+   "name": "ClinicalTrials.gov: ORION-4 NCT03705234",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03705234"
+  },
+  {
+   "name": "ClinicalTrials.gov: V2P NCT05030428",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05030428"
+  },
+  {
+   "name": "ClinicalTrials.gov: ORION-19 NCT06597006",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06597006"
+  },
+  {
+   "name": "ClinicalTrials.gov: MEDICI NCT07614958",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07614958"
+  },
+  {
+   "name": "ClinicalTrials.gov: YOSEMITE NCT07037771",
+   "date": "2026.11.26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07037771"
+  },
+  {
+   "name": "Wikipedia: Lerodalcibep (orientation only)",
+   "date": "2026.11.26",
+   "url": "https://en.wikipedia.org/wiki/Lerodalcibep"
+  },
+  {
+   "name": "PubMed PMID 42714362, SHR-1918 Phase 2 (JACC Asia 2026, epub 9 Sep)",
+   "date": "2026.09.09",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42714362&rettype=abstract&retmode=text"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06471218, SHR-1918 Phase 2 record (primary endpoint calculated LDL-C week 24)",
+   "date": "2026.02.05",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06471218"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07230730, SHR-1918 Phase 3 hyperlipidemia",
+   "date": "2026.09.10",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07230730"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06723652, SHR-1918 Phase 3 HoFH (completed, no results)",
+   "date": "2025.12.15",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06723652"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07349615, SHR-1918 Phase 3 hypertriglyceridemia",
+   "date": "2026.10.20",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07349615"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07404553, SHR-1918 Phase 2/3 on statin plus PCSK9 inhibitor",
+   "date": "2026.06.16",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07404553"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05256654, solbinsiran Phase 2 with posted results",
+   "date": "2025.03.17",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05256654"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07269210, solbinsiran Phase 2 severe hypertriglyceridemia (current status)",
+   "date": "2026.11.24",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07269210"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04832971, zodasiran ARCHES-2 Phase 2 with posted results",
+   "date": "2025.12.03",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04832971"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04164888, CIVI 007 Phase 2a with posted results",
+   "date": "2025.02.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04164888"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04992065, NNC0385-0434 Phase 2 with posted results (excluded drug)",
+   "date": "2025.06.08",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04992065"
+  },
+  {
+   "name": "PubMed PMID 42099491, oral PCSK9 review (Eur Heart J Suppl 2026), states NNC0385-0434 has been discontinued",
+   "date": "2026.03.11",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42099491&rettype=abstract&retmode=text"
+  },
+  {
+   "name": "PubMed PMID 42837061, oral PCSK9 network meta-analysis (Endocrine 2026)",
+   "date": "2026.10.06",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42837061&rettype=abstract&retmode=text"
+  }
+ ],
+ "researchNotes": "Confirmed against primary pages this session: all label numbers for enlicitide, evolocumab, alirocumab, inclisiran, bempedoic acid, lerodalcibep, evinacumab and lomitapide; PURSUIT and GATEWAY abstracts; VESALIUS-CV mortality HR; Q3 2026 sales for Repatha, Praluent and Evkeeza; ClinicalTrials.gov dates for AZURE, ORION-4, V2P, MEDICI, YOSEMITE. Not independently confirmed: obicetrapib BROADWAY, TANDEM and PREVAIL figures (company records; the NEJM and Lancet primary papers were not opened), the 12-meeting DSMB statement, the Nov 2026 German launch (the 4 Nov release says planned by year-end), no US NDA (absent from the releases opened), Evkeeza ex-US sales, the zodasiran dose count (ClinicalTrials.gov five, company four), epidemiology figures, FOURIER n, alirocumab two-null-allele response, Lerochol EU authorisation (Wikipedia only), and the ARO-DIMER-PA multiple-dose timeline (none given by the company). The Esperion ARCHIMED close is unconfirmed (Form 15-12G dated 23 Jul 2026, no completion 8-K seen). Cross-trial caveats: LDL-C comparisons use different timepoints, doses, populations and baselines; Phase 2 AZD0780 and uncontrolled HoFH numbers are not comparable with placebo-controlled data. Sales: Repatha and Evkeeza are Q3 2026 annualised (Evkeeza US only), Praluent is Q3 2026 worldwide annualised, Leqvio is full year 2025, Esperion is 2025 US product revenue; a value of 0 for enlicitide, lerodalcibep and lomitapide means not reported, not unmarketed. Not found: Leqvio 2026 quarterly sales, Lipfendra sales, CORALreef AddOn numbers (claim removed). Left out: ezetimibe (generic standard of care, covered in text; the table is kept to 12 drugs), Lp(a) agents as out of scope, solbinsiran (Phase 2 in hypertriglyceridemia), gene editors (VERVE-102 Phase 2, primary completion 2028) and Chinese agents (VSA003, SHR-1918, SYH2053, SYH2070, EDP167) as early or China-only; failed CETP drugs are not given entries (torcetrapib harmed patients, dalcetrapib and evacetrapib failed on outcomes, anacetrapib cut MACE about 9% in REVEAL and was never filed; all from memory, unverified). Metric 2 omits enlicitide, AZD0780 and the siRNAs for lack of a like-for-like rate.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [
+   "SHR-1918",
+   "solbinsiran (LY3561774)"
+  ],
+  "valuesAdded": [
+   {
+    "drug": "SHR-1918",
+    "metric": "Placebo-corrected LDL-C change at the primary endpoint (week 12 to 24), adults on background lipid therapy",
+    "value": -22.9,
+    "detail": "NCT06471218, Phase 2, randomized double-blind, 1,200 mg every 12 weeks, week 24 (the primary endpoint, calculated LDL-C), n=16 vs 14 placebo (44 total); placebo-adjusted between-group difference as published (JACC Asia 2026, PMID 42714362, 95% CI -33.7 to -12.1). Patients were not at LDL-C goal after a statin run-in; -18.6 at 600 mg (n=14).",
+    "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42714362&rettype=abstract&retmode=text"
+   },
+   {
+    "drug": "solbinsiran (LY3561774)",
+    "metric": "Placebo-corrected LDL-C change at the primary endpoint (week 12 to 24), adults on background lipid therapy",
+    "value": -16.8,
+    "detail": "NCT05256654, Phase 2, randomized double-blind, 400 mg on day 0 and day 90, day 180 (about week 26, 90 days after the second dose; a secondary endpoint, the primary being ApoB), n=58 vs 57 evaluable placebo (205 total); net difference (LS mean, MMRM) for direct LDL-C posted on ClinicalTrials.gov, 95% CI -26.0 to -6.4. Population is mixed dyslipidemia with triglycerides 150 to 499 mg/dL on a stable moderate or high-intensity statin; the timepoint is later than week 12 to 24 and the placebo group itself fell 8.7%.",
+    "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05256654"
+   },
+   {
+    "drug": "zodasiran",
+    "metric": "Placebo-corrected LDL-C change at the primary endpoint (week 12 to 24), adults on background lipid therapy",
+    "value": -20.2,
+    "detail": "ARCHES-2, NCT04832971 (registered as Phase 2), randomized double-blind, 200 mg on day 1 and week 12, week 24, 51 randomized per arm (204 total; LDL-C analysed in 49 on 200 mg vs 47 placebo, observed cases); placebo-adjusted difference (MMRM, 95% CI -32.8 to -7.5) for LDL-C by ultracentrifugation, a secondary endpoint (primary was triglycerides), in mixed dyslipidemia (triglycerides 150 to 499 mg/dL) on stable optimal statin therapy; placebo +5.0%, 200 mg -15.1% from baseline; -16.0 at 50 mg, -9.3 at 100 mg (not significant).",
+    "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04832971"
+   }
+  ],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "CIVI 007",
+    "company": "Civi Biopharma",
+    "stage": "Phase 2a (NCT04164888), completed June 2020, n=49",
+    "why": "Randomized subcutaneous PCSK9 inhibitor trial on background statins; ClinicalTrials.gov posts LDL-C as median percent change from baseline at days 29, 57 and 85 per arm, not as a placebo-adjusted difference (placebo itself moved -0.9% to -10.9%), and converting would be an estimate. Registry last updated 13 Feb 2025 and no current development status was found, so no value is given."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "NNC0385-0434 (Novo Nordisk)",
+    "why": "Not filed by the colleague but the only candidate near evolocumab; excluded because a 2026 review (PMID 42099491, Mar 2026) states the program has been discontinued, and its registry page (NCT04992065, last updated Jun 2025) is older than a year and gives no current status. Its -61.83% (100 mg, week 12) was confirmed on ClinicalTrials.gov but is not reported."
+   }
+  ],
+  "notes": "Second-analyst check, 27 Nov 2026: every number in the draft was reopened on ClinicalTrials.gov or PubMed and matched (SHR-1918 -22.9 and -18.6; solbinsiran -16.8, -12.1, -1.3, ApoB -14.3, ANGPTL3 -69.8, triglycerides -50.3, HDL -16.4; zodasiran -20.2, -16.0, -9.3). Corrections: ARCHES-2 is registered as Phase 2 (not 2b) and LDL-C was analysed in 49 (200 mg) vs 47 placebo, with 52 in the 200 mg safety set; solbinsiran evaluable placebo is 57 (58 randomized); the solbinsiran and ARCHES-2 LDL-C values are secondary endpoints (primary ApoB and triglycerides) and solbinsiran's is day 180, later than the week 12 to 24 window; the SHR-1918 primary endpoint is calculated LDL-C; background therapy is now confirmed (stable statin in both siRNA trials, statin run-in for SHR-1918); CIVI 007 does post timepoints (days 29, 57, 85) but only as medians from baseline, not placebo-adjusted; SHR-1918 Phase 3 doses are not stated on the registry. All three filed values are far below evolocumab's -71 (a 15% band would be about -60.4), so none is competitive. The only Phase 2 value near that band, NNC0385-0434 (Novo Nordisk oral PCSK9 peptide, -61.83% placebo-corrected at 100 mg, week 12, NCT04992065, n=51 on 100 mg), is left out because a Mar 2026 review (PMID 42099491, abstract) says the program has been discontinued; that is one secondary source and the registry page is dated Jun 2025. SYH2053, SAL003 and VERVE-102 were not checked by this second pass and no values are filed for them. The discontinuation metric is mostly absent for Phase 2 drugs, and the two discontinuation values filed are study withdrawals from posted participant-flow tables, not label rates. No newMetric is proposed."
+ }
+}

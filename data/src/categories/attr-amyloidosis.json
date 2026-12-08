@@ -1,0 +1,537 @@
+{
+ "id": "attr-amyloidosis",
+ "name": "Transthyretin amyloidosis (cardiomyopathy and polyneuropathy)",
+ "area": "Cardiovascular",
+ "definition": "Transthyretin (TTR) amyloidosis is a progressive disease in which misfolded TTR protein forms amyloid fibrils that damage the heart (cardiomyopathy, ATTR-CM, wild-type or variant) or the peripheral nerves (hereditary polyneuropathy, ATTRv-PN). The class covers adults with either form.",
+ "epidemiology": "ATTR-CM is under-diagnosed: published estimates run to several hundred thousand patients across the US and Europe, with only a minority diagnosed (unverified). About 3-4% of Black Americans carry the V122I variant (unverified). ATTRv-PN is rarer, roughly 40,000-50,000 patients worldwide (unverified). Alnylam reports more than 14,000 patients treated with Amvuttra worldwide as of 9 November 2026.",
+ "standardOfCare": "In ATTR-CM, patients receive a TTR stabilizer (tafamidis, the incumbent since 2019, or acoramidis since late 2024) or the siRNA (small interfering RNA) silencer vutrisiran (approved for ATTR-CM in March 2025), plus heart-failure supportive care. Eplontersen missed its ATTR-CM outcomes trial in 2026; benefit reached only nominal significance in patients not on a stabilizer. In ATTRv-PN, patients receive a silencer: vutrisiran every 3 months, eplontersen monthly or patisiran by infusion every 3 weeks.",
+ "standardOfCareShort": "Tafamidis, acoramidis, vutrisiran; eplontersen in polyneuropathy",
+ "marketSize": "Roughly $12B on a mixed basis: tafamidis (Pfizer) nearly $6.4B in 2025; Amvuttra $1.13B in Q3 2026 (about $4.5B annualised; Alnylam reiterated 2026 TTR revenue guidance of $4.2-4.5B on 29 Oct 2026); US Attruby $253M in Q3 2026 (about $1.0B annualised, excluding Bayer's European sales); Wainua $68M in Q3 2026 (global).",
+ "unmetNeed": "No drug has shown regression of established cardiac amyloid with an outcome benefit, and the added value of silencing on top of a stabilizer is unsettled (eplontersen showed none, while a HELIOS-B subgroup analysis suggests some). Amyloid depleters (ALXN2220, coramitug) and one-time gene editing (nex-z) are the next tests, with outcome readouts from late 2027 onward.",
+ "drugs": [
+  {
+   "drug": "tafamidis",
+   "brand": "Vyndamax (Vyndaqel in some markets)",
+   "company": "Pfizer",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral TTR tetramer stabilizer (binds the thyroxine site).",
+   "modality": "small molecule",
+   "status": "Approved",
+   "statusDetail": "US approval 2019 for ATTR-CM; effective US patent expiry is now 1 June 2031 after April 2026 settlements with Dexcel, Hikma and Cipla, subject to a pending Apotex case.",
+   "dosing": "Oral, 61 mg once daily (Vyndamax) or 80 mg once daily as four 20 mg capsules (Vyndaqel).",
+   "keyTrial": "ATTR-ACT (NCT01994889), Phase 3, n=441, ATTR-CM, tafamidis 20 or 80 mg versus placebo for 30 months.",
+   "efficacy": "All-cause mortality 29.5% versus 42.9% (HR 0.70, 95% CI 0.51-0.96); cardiovascular hospitalizations 0.48 versus 0.70 per year (relative risk ratio 0.68). Six-minute walk distance +76 m and KCCQ-OS (Kansas City Cardiomyopathy Questionnaire Overall Summary) +14 points at month 30 (label, pooled doses).",
+   "safety": "Adverse events similar to placebo; discontinuation for adverse events 7% (80 mg), 6% (20 mg) and 6% placebo. No boxed warning on the label as read; specific adverse reaction rates are not given in the label text reviewed.",
+   "differentiation": "Incumbent with the longest outcome record and a once-daily oral dose, with patent protection settled out to mid-2031.",
+   "annualSalesUSDm": 6400,
+   "salesYear": "2025 (worldwide, nearly $6.4B per BioPharma Dive; Q3 2026 Vyndaqel family revenue rose $193M, 12% operationally)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b4121ee-a733-4456-a917-be2603477839"
+  },
+  {
+   "drug": "acoramidis",
+   "brand": "Attruby (US); Beyonttra (EU, Japan and other markets)",
+   "company": "BridgeBio Pharma",
+   "ticker": "BBIO",
+   "tracked": true,
+   "trackedTicker": "BBIO",
+   "mechanism": "Oral TTR stabilizer that mimics the protective T119M variant and gives near-complete stabilization.",
+   "modality": "small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA approved 22 Nov 2024 for ATTR-CM; label revised June 2026; Q4 2026 sales possibly previewed around 11 Jan 2027 with full results around 23 Feb 2027 (both estimated).",
+   "dosing": "Oral, 712 mg (two 356 mg tablets, equal to the 800 mg acoramidis hydrochloride trial dose) twice daily.",
+   "keyTrial": "ATTRibute-CM (NCT03860935), Phase 3, n=632 randomized 2:1 (NEJM; 611 in the label analysis, with eGFR at least 30), ATTR-CM, versus placebo for 30 months.",
+   "efficacy": "NEJM primary hierarchical win ratio 1.8 (95% CI 1.4-2.2; p<0.001); label analysis (n=611): death or cardiovascular hospitalization HR 0.645 (95% CI 0.500-0.832), all-cause mortality 19% versus 26%. Six-minute walk +40 m and KCCQ-OS +10 points versus placebo at month 30; first heart-failure event HR 0.55 (sponsor release).",
+   "safety": "Diarrhea 11.6% versus 7.6% and upper abdominal pain 5.5% versus 1.4%; discontinuation for adverse events 9.3% versus 8.5%; serious adverse events 54.6% versus 64.9% (NEJM). Serum creatinine rises about 0.2 mg/dL early and stabilizes (unverified this session); no boxed warning.",
+   "differentiation": "Oral stabilizer with early heart-failure benefit and observational data favouring it over tafamidis, but no head-to-head trial.",
+   "annualSalesUSDm": 1013,
+   "salesYear": "Q3 2026 US net revenue of $253.2M annualised; Bayer books European sales (BridgeBio royalty $20.5M in Q3)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=913552ef-875d-4cb7-bf05-a7d20a394c38"
+  },
+  {
+   "drug": "vutrisiran",
+   "brand": "Amvuttra",
+   "company": "Alnylam Pharmaceuticals",
+   "ticker": "ALNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Subcutaneous siRNA that silences liver TTR production (83% serum TTR reduction at steady state in polyneuropathy).",
+   "modality": "siRNA (GalNAc-conjugated)",
+   "status": "Approved",
+   "statusDetail": "FDA approved for ATTRv-PN in June 2022 and for ATTR-CM in March 2025; five-year HELIOS-B data presented 9 Nov 2026.",
+   "dosing": "Subcutaneous, 25 mg once every 3 months, given by a healthcare professional.",
+   "keyTrial": "HELIOS-B (NCT04153149), Phase 3, n=654, ATTR-CM, versus placebo, up to 36-42 months; HELIOS-A (n=122 on vutrisiran) in polyneuropathy versus an external placebo.",
+   "efficacy": "Death or recurrent cardiovascular events HR 0.72 overall (95% CI 0.55-0.93) and 0.67 in monotherapy (0.49-0.93); all-cause mortality HR 0.69 overall (0.49-0.98) on the label. Six-minute walk +22 m and KCCQ-OS +6 points at month 30 (label, overall); five-year open-label analysis (sponsor, 9 Nov 2026) composite HR 0.589 overall. In ATTRv-PN, mNIS+7 (modified Neuropathy Impairment Score +7) difference -17.0 versus external placebo at month 9.",
+   "safety": "HELIOS-B serious adverse events 62% versus 67% placebo, with no new safety signals through 60 months (sponsor). Lowers vitamin A (supplement needed); in HELIOS-A, serious atrioventricular (AV) block 1.6%, pain in extremity 15%, arthralgia 11%; no boxed warning.",
+   "differentiation": "Only silencer with randomized outcome data in ATTR-CM, dosed four times a year and approved in both cardiomyopathy and polyneuropathy.",
+   "annualSalesUSDm": 4522,
+   "salesYear": "Q3 2026 revenue of $1,130M annualised (cardiomyopathy and polyneuropathy)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8db0facb-81b6-4006-9239-27dc6409c5d3"
+  },
+  {
+   "drug": "eplontersen",
+   "brand": "Wainua (US); Wainzua (EU)",
+   "company": "Ionis Pharmaceuticals / AstraZeneca",
+   "ticker": "IONS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Subcutaneous ligand-conjugated antisense oligonucleotide that reduces TTR production (81% serum TTR reduction at week 35).",
+   "modality": "antisense oligonucleotide",
+   "status": "Approved",
+   "statusDetail": "FDA approved for ATTRv-PN in December 2023; the ATTR-CM outcomes trial missed its primary endpoint (ESC and NEJM, August 2026) and Ionis' Q3 2026 release mentions no ATTR-CM filing.",
+   "dosing": "Subcutaneous, 45 mg once monthly (autoinjector).",
+   "keyTrial": "CARDIO-TTRansform (NCT04136171), Phase 3, n=1,432, ATTR-CM, versus placebo for 140 weeks; NEURO-TTRansform, ATTRv-PN, 144 on eplontersen in the label safety set (168 randomized in total, unverified), compared with an external placebo.",
+   "efficacy": "ATTR-CM: death or recurrent cardiovascular events rate ratio 0.89 (95% CI 0.73-1.09; p=0.28). Without a baseline stabilizer the benefit was nominally significant (0.71, 0.54-0.93, unverified, from press coverage) and on a stabilizer it was absent (1.14, 0.85-1.53, unverified); 57% were on a stabilizer at baseline. ATTRv-PN: mNIS+7 difference -9.0 and Norfolk QoL-DN (quality of life in diabetic neuropathy) -11.8 versus external placebo at week 35.",
+   "safety": "CARDIO-TTRansform serious adverse events 57.8% versus 59.4% placebo. In ATTRv-PN, vitamin A decreased 15%, vomiting 9%, proteinuria 8%, injection site reactions 7%, serious AV block 2%; vitamin A supplementation required.",
+   "differentiation": "Monthly self-injected silencer in polyneuropathy, but the cardiomyopathy outcome trial showed no benefit in patients already on a stabilizer.",
+   "annualSalesUSDm": 272,
+   "salesYear": "Q3 2026 global sales of $68M annualised (polyneuropathy)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7dcb847-71dd-4fff-82d0-d43a465fc096"
+  },
+  {
+   "drug": "patisiran",
+   "brand": "Onpattro",
+   "company": "Alnylam Pharmaceuticals",
+   "ticker": "ALNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Lipid-nanoparticle siRNA that silences liver TTR production.",
+   "modality": "siRNA (lipid nanoparticle)",
+   "status": "Approved",
+   "statusDetail": "FDA approved for ATTRv-PN in August 2018; not approved for ATTR-CM; sales falling as patients move to Amvuttra (Q3 2026 down 50%).",
+   "dosing": "Intravenous infusion over about 80 minutes every 3 weeks (0.3 mg/kg, or 30 mg at 100 kg or more) with steroid, antihistamine and acetaminophen premedication.",
+   "keyTrial": "APOLLO (NCT01960348), Phase 3, n=225, ATTRv-PN, patisiran versus placebo 2:1 for 18 months.",
+   "efficacy": "mNIS+7 change -6.0 versus +28.0 on placebo (difference -34.0, 95% CI -39.9 to -28.1) and Norfolk QoL-DN difference -21.1 at month 18.",
+   "safety": "Infusion-related reactions 19% versus 9% placebo; upper respiratory infections 29% versus 21%; serious AV block 2.7%. No boxed warning.",
+   "differentiation": "First approved silencer with a randomized placebo-controlled polyneuropathy trial, now overtaken by subcutaneous options.",
+   "annualSalesUSDm": 78,
+   "salesYear": "Q3 2026 revenue of $19.6M annualised",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e87ec36f-b4b4-49d4-aea4-d4ffb09b0970"
+  },
+  {
+   "drug": "nexiguran ziclumeran (ATTR-CM)",
+   "brand": "",
+   "company": "Intellia Therapeutics (partner Regeneron)",
+   "ticker": "NTLA",
+   "tracked": true,
+   "trackedTicker": "NTLA",
+   "mechanism": "One-time CRISPR/Cas9 knockout of the TTR gene in the liver, giving about 90% lasting TTR reduction.",
+   "modality": "in vivo gene editing (lipid nanoparticle)",
+   "status": "Phase 3",
+   "statusDetail": "MAGNITUDE is recruiting again after the FDA lifted the clinical hold (announced 2 Mar 2026); last public count was over 650 of about 1,200 patients (Jan and Aug 2026), no data timing is guided and no readout is expected before 2029 (estimate; ClinicalTrials.gov lists primary completion December 2027).",
+   "dosing": "Single 55 mg intravenous infusion.",
+   "keyTrial": "MAGNITUDE (NCT06128629), Phase 3, planned n=1,200, ATTR-CM, randomized 2:1 versus placebo, event-driven with at least 18 months of follow-up.",
+   "efficacy": "No controlled efficacy data. Phase 1 (n=36, NEJM 2024): serum TTR down 90% at 12 months, NT-proBNP (N-terminal pro-B-type natriuretic peptide) ratio 1.02, six-minute walk +5 m median, 92% of patients with improved or stable NYHA (New York Heart Association) class.",
+   "safety": "Phase 1: infusion reactions in 5 of 36, transient liver enzyme rises in 2, serious adverse events in 14 (mostly ATTR-CM related). One MAGNITUDE patient had Grade 4 liver injury and died on 5 Nov 2025 (investigator-reported cause: septic shock from a perforated duodenal ulcer), which led to the hold; the amended protocol adds liver monitoring and exclusions, and sites now receive HLA genotype results.",
+   "differentiation": "One-time dose with deeper and lasting knockdown, against a liver safety history that chronic drugs do not carry.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06128629"
+  },
+  {
+   "drug": "nexiguran ziclumeran (ATTRv-PN)",
+   "brand": "",
+   "company": "Intellia Therapeutics (partner Regeneron)",
+   "ticker": "NTLA",
+   "tracked": true,
+   "trackedTicker": "NTLA",
+   "mechanism": "One-time CRISPR/Cas9 knockout of the TTR gene in the liver.",
+   "modality": "in vivo gene editing (lipid nanoparticle)",
+   "status": "Phase 3",
+   "statusDetail": "MAGNITUDE-2 enrollment completed 4 Nov 2026 (67 patients per ClinicalTrials.gov); topline around mid-2028 (estimate), no date guided; the registry lists July 2027 primary completion, which does not fit an 18-month endpoint.",
+   "dosing": "Single 55 mg intravenous infusion.",
+   "keyTrial": "MAGNITUDE-2 (NCT06672237), Phase 3, n=67, ATTRv-PN, randomized 1:1 versus placebo; primary endpoints mNIS+7 at month 18 and serum TTR at day 29; optional blinded crossover.",
+   "efficacy": "No controlled data. Phase 1 (n=36, open label, NEJM 2025): serum TTR down 90% at day 28 and 92% through month 24, mean mNIS+7 change -8.5, and disability stage stable or improved in 31 of 33 patients at month 24.",
+   "safety": "Phase 1: infusion-related reactions in 21 of 36, serious adverse events in 11, one death from cardiac amyloidosis. The cardiomyopathy liver death led to a roughly three-month hold on this trial, lifted 27 Jan 2026.",
+   "differentiation": "Single dose with lifelong effect against silencers that already reach about 80% knockdown, so the case rests on convenience and lifetime cost.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06672237"
+  },
+  {
+   "drug": "nucresiran",
+   "brand": "",
+   "company": "Alnylam Pharmaceuticals",
+   "ticker": "ALNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Next-generation subcutaneous siRNA that silences liver TTR production.",
+   "modality": "siRNA",
+   "status": "Phase 3",
+   "statusDetail": "TRITON-CM enrolling (target raised from 1,750 to about 2,250 with enrichment for early-stage disease; primary completion May 2030); TRITON-PN primary completion 27 Dec 2027 (estimated); ATTR-CM launch guided by 2030.",
+   "dosing": "Subcutaneous, 300 mg once every 6 months.",
+   "keyTrial": "TRITON-CM (NCT07052903), Phase 3, n=2,250 planned, ATTR-CM, versus placebo; TRITON-PN (NCT07223203), n=125, open label, randomized to nucresiran or vutrisiran.",
+   "efficacy": "No efficacy data seen this session. TRITON-CM primary endpoint is death plus recurrent cardiovascular events; TRITON-PN compares month 9 mNIS+7 with the APOLLO placebo.",
+   "safety": "No clinical safety data located this session.",
+   "differentiation": "Twice-yearly dosing, extending Alnylam's franchise beyond vutrisiran's quarterly dose.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07052903"
+  },
+  {
+   "drug": "ALXN2220",
+   "brand": "",
+   "company": "AstraZeneca (Alexion), licensed from Neurimmune",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Antibody that binds misfolded TTR and triggers macrophage clearance of existing amyloid.",
+   "modality": "monoclonal antibody (depleter)",
+   "status": "Phase 3",
+   "statusDetail": "DepleTTR-CM fully enrolled (1,182); primary completion 6 Dec 2027 (estimated), study completion April 2028.",
+   "dosing": "Weight-based intravenous infusion every 4 weeks for at least 30 months, up to 48 months (mg/kg not stated in the registry).",
+   "keyTrial": "DepleTTR-CM (NCT06183931), Phase 3, n=1,182, ATTR-CM, versus placebo; primary endpoint all-cause mortality plus cardiovascular events.",
+   "efficacy": "Phase 1 (as NI006; review, unverified detail): above 10 mg/kg it reduced cardiac tracer uptake and extracellular volume versus placebo at 4 and 12 months and lowered NT-proBNP and troponin T. No controlled outcome data.",
+   "safety": "Phase 1 doses of 0.3 to 60 mg/kg monthly were tolerated (review, unverified); Phase 3 safety data are not public.",
+   "differentiation": "First depleter to reach a Phase 3 outcome readout, aimed at removing existing amyloid, with a 326-patient Phase 2 add-on trial alongside eplontersen (primary completion February 2029).",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06183931"
+  },
+  {
+   "drug": "coramitug",
+   "brand": "",
+   "company": "Novo Nordisk",
+   "ticker": "NVO",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Humanized antibody that targets misfolded TTR and drives amyloid clearance.",
+   "modality": "monoclonal antibody (depleter)",
+   "status": "Phase 3",
+   "statusDetail": "CLEOPATTRA started 2 Oct 2025; primary completion 29 Jun 2029 (estimated).",
+   "dosing": "Intravenous infusion every 4 weeks (Phase 2: 10 or 60 mg/kg for 52 weeks); Phase 3 dose not stated in the registry.",
+   "keyTrial": "CLEOPATTRA (NCT07207811), Phase 3, n=1,280, ATTR-CM, versus placebo, primary endpoint cardiovascular death plus recurrent cardiovascular events; Phase 2 (NCT05442047), n=104.",
+   "efficacy": "Phase 2 (Circulation 2026): NT-proBNP down 48% versus placebo at 60 mg/kg at week 52 (95% CI -65% to -22%; p=0.0017); no significant six-minute walk difference at either dose; 90% of patients were on background therapy, 84% of them tafamidis.",
+   "safety": "Described as well tolerated in Phase 2; specific adverse event rates not reported in the abstract.",
+   "differentiation": "Depleter with a biomarker signal on top of tafamidis, but no functional benefit at 52 weeks and an outcome readout about three years away.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07207811"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted change in six-minute walk distance at month 30 (ATTR-CM pivotal trials)",
+   "unit": "m",
+   "higherIsBetter": true,
+   "caveat": "Same endpoint and timepoint, but different populations and eras: ATTR-ACT (tafamidis) had a steeper placebo decline (-131 m) and no background silencers, while about 40% of HELIOS-B patients were on tafamidis. Tafamidis is a pooled 20 and 80 mg dose, label analyses differ from the NEJM papers, and there is no head-to-head trial. Eplontersen is omitted because no six-minute walk figure was retrieved.",
+   "values": [
+    {
+     "drug": "tafamidis",
+     "value": 76,
+     "note": "ATTR-ACT label, pooled doses, treatment difference 76 m (95% CI 58-94), month 30"
+    },
+    {
+     "drug": "acoramidis",
+     "value": 40,
+     "note": "ATTRibute-CM label, LS mean difference 40 m (95% CI 21-58), month 30"
+    },
+    {
+     "drug": "vutrisiran",
+     "value": 22,
+     "note": "HELIOS-B label, overall population, 22 m (95% CI 8-35), month 30 (NEJM reports 26.5 m)"
+    }
+   ]
+  },
+  {
+   "name": "Serious adverse event rate, active arm minus placebo arm, in the ATTR-CM pivotal trial",
+   "unit": "percentage points",
+   "higherIsBetter": false,
+   "caveat": "Serious adverse events are mostly heart-failure progression, so negative values partly reflect efficacy, and follow-up differs (30 months, up to 42 months, 140 weeks). Absolute rates: acoramidis 54.6% versus 64.9%, vutrisiran 62% versus 67%, eplontersen 57.8% versus 59.4%. Tafamidis is omitted because no comparable figure was retrieved.",
+   "values": [
+    {
+     "drug": "acoramidis",
+     "value": -10.3,
+     "note": "ATTRibute-CM, 54.6% versus 64.9%, 30 months (NEJM)"
+    },
+    {
+     "drug": "vutrisiran",
+     "value": -5,
+     "note": "HELIOS-B, 62% versus 67%, up to 42 months (NEJM)"
+    },
+    {
+     "drug": "eplontersen",
+     "value": -1.6,
+     "note": "CARDIO-TTRansform, 57.8% versus 59.4%, 140 weeks (NEJM)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "BBIO",
+   "assetId": "acoramidis-attr-cm",
+   "drug": "acoramidis",
+   "verdict": "Comparable",
+   "summary": "Attruby has a positive placebo-controlled outcome trial and reached about a $1B annualised US run rate within two years, but it enters a market led by tafamidis and increasingly by Amvuttra. Quarterly US revenue grew $30.8M to $253.2M in Q3 2026, and no randomized trial shows it beats either rival.",
+   "efficacyVs": "Death or cardiovascular hospitalization HR 0.645 (ATTRibute-CM) sits next to vutrisiran's composite HR 0.72 and tafamidis's mortality HR 0.70, a gap that cross-trial differences in endpoint and follow-up make unreliable. Observational comparisons with tafamidis are sponsor-reported (claims data: 34% fewer clinical worsening events; Epic COSMOS composite HR 0.82 in the company record, unverified), and death alone was not significant.",
+   "safetyVs": "Mild gastrointestinal effects (diarrhea 11.6%), discontinuation 9.3% versus 8.5% on placebo, and an early creatinine rise. This is comparable to tafamidis and avoids the vitamin A supplementation required with silencers.",
+   "convenienceVs": "Oral tablets twice daily versus tafamidis once daily and Amvuttra by injection every 3 months; no infusion or injection, but a heavier pill schedule.",
+   "timingAndCommercial": "Second oral stabilizer to market (late 2024) behind a $6B-plus incumbent whose US patent is settled to mid-2031. Gains come from first-line starts in newly diagnosed patients; Bayer paid a $75M sales milestone in Q3 2026 and royalties in Europe, Alexion pays royalties in Japan.",
+   "whatWouldChangeView": "A randomized or well-matched head-to-head against tafamidis or vutrisiran showing a mortality gain would move it to Differentiated, as would a positive ACT-EARLY outcome in pre-symptomatic carriers (registry primary completion October 2031). Positive ALXN2220 or coramitug outcome data in stabilizer-treated patients (2028 and later) would raise competitive pressure."
+  },
+  {
+   "ticker": "NTLA",
+   "assetId": "nex-z-attr-cm",
+   "drug": "nexiguran ziclumeran (ATTR-CM)",
+   "verdict": "Too early to call",
+   "summary": "Nex-z has no controlled efficacy data in cardiomyopathy; MAGNITUDE restarted in 2026 after a liver-injury death and hold. Phase 1 showed about 90% TTR knockdown with flat NT-proBNP and walk distance, which shows only that disease did not worsen over 12 months in 36 open-label patients.",
+   "efficacyVs": "Knockdown (90%) is at least as deep as silencers, but only vutrisiran, acoramidis and tafamidis have randomized outcome data. Eplontersen's miss and vutrisiran's win (including a tafamidis co-treatment subgroup signal) leave open whether deeper TTR lowering adds benefit on a stabilizer.",
+   "safetyVs": "Carries a Grade 4 liver event and a death in the Phase 3 program, which chronic drugs do not have; HLA-C*05:01 carriers (about 12% of roughly 600 samples) had the largest transaminase rises. The label may need genotype screening and liver monitoring.",
+   "convenienceVs": "One 55 mg infusion versus daily oral, twice-daily oral or injections every 1 to 6 months, which is a clear convenience advantage if safety holds.",
+   "timingAndCommercial": "Last to market by years: no readout expected before 2029 (estimate) while Amvuttra, Attruby and tafamidis expand, and nucresiran and the depleters read out first. Regeneron shares about 25% of costs and profits; Intellia cash of $615M funds operations at least into 2028, and its near-term focus is lonvo-z (FDA target date 10 Mar 2027).",
+   "whatWouldChangeView": "MAGNITUDE enrollment, design or timing changes in early 2027, the full HLA-C*05:01 dataset, and any FDA genotype requirement. Outcome data showing a mortality benefit or an advantage on a stabilizer background would move it to Differentiated."
+  },
+  {
+   "ticker": "NTLA",
+   "assetId": "nex-z-attrv-pn",
+   "drug": "nexiguran ziclumeran (ATTRv-PN)",
+   "verdict": "Too early to call",
+   "summary": "MAGNITUDE-2 is fully enrolled (67 patients) but reads out around mid-2028 (estimate), so there is no controlled data. Phase 1 (n=36) shows about 90% TTR reduction and stable neuropathy scores, which matches what Amvuttra, Wainua and Onpattro already deliver.",
+   "efficacyVs": "Phase 1 mNIS+7 change of -8.5 over a mean 27 months is an open-label figure that cannot be compared with Amvuttra (-17.0 versus external placebo at month 9) or Wainua (-9.0 at week 35).",
+   "safetyVs": "Phase 1 had infusion reactions in 21 of 36 patients and serious events in 11, plus the program-level liver death; silencers have long records with vitamin A and AV block warnings.",
+   "convenienceVs": "A single infusion replaces monthly or quarterly injections for life, but is irreversible, with no way to stop treatment if a safety problem appears.",
+   "timingAndCommercial": "Entering a market with three approved silencers, with nucresiran (every 6 months, TRITON-PN primary completion December 2027, estimated) likely arriving first. Payer value rests on lifetime cost against annual silencer pricing.",
+   "whatWouldChangeView": "MAGNITUDE-2 showing a clear neuropathy benefit with a clean liver profile would support Differentiated on convenience; another liver event or an mNIS+7 result no better than silencers would move it to Behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-02-03",
+   "dateLabel": "Early Feb 2027 (estimated)",
+   "company": "Pfizer",
+   "drug": "tafamidis (Vyndaqel family)",
+   "event": "Q4 and full-year 2026 results with Vyndaqel family revenue; Pfizer expects US Vyndamax revenue to stay relatively stable from 2028 through mid-2031.",
+   "whyItMatters": "Shows how fast the incumbent grows against Attruby and Amvuttra and whether the market is still expanding."
+  },
+  {
+   "date": "2027-02-12",
+   "dateLabel": "Feb 2027 (company says February; day estimated)",
+   "company": "Alnylam",
+   "drug": "vutrisiran (Amvuttra)",
+   "event": "Q4 and full-year 2026 results and the first 2027 TTR revenue view (2026 TTR guidance of $4.2-4.5B was reiterated on 29 Oct 2026).",
+   "whyItMatters": "Sets Amvuttra's share trajectory in ATTR-CM, the main competitor for new patient starts."
+  },
+  {
+   "date": "2027-05-30",
+   "dateLabel": "May 2027 (registry date)",
+   "company": "Novo Nordisk",
+   "drug": "coramitug",
+   "event": "Phase 1 PET/CT study (NCT07448623, n=14) of coramitug distribution and amyloid deposit effects reaches primary completion.",
+   "whyItMatters": "Early imaging evidence on whether depleters clear existing cardiac amyloid."
+  },
+  {
+   "date": "2027-12-06",
+   "dateLabel": "Dec 2027 primary completion; topline 1H 2028 (estimated)",
+   "company": "AstraZeneca (Alexion)",
+   "drug": "ALXN2220",
+   "event": "DepleTTR-CM (n=1,182) reaches primary completion; topline is likely in the first half of 2028 (study completion April 2028 per registry; no sponsor guidance).",
+   "whyItMatters": "First depleter outcome trial: a win in a population mostly on stabilizers would reshape ATTR-CM standard of care and threaten gene editing's niche."
+  },
+  {
+   "date": "2027-12-27",
+   "dateLabel": "Dec 2027 primary completion; topline early 2028 (estimated)",
+   "company": "Alnylam",
+   "drug": "nucresiran (TRITON-PN)",
+   "event": "TRITON-PN (n=125, open label against vutrisiran) reaches primary completion on month 9 mNIS+7 versus the APOLLO placebo; topline and filing preparation could follow in early 2028.",
+   "whyItMatters": "Twice-yearly silencer data set the bar in polyneuropathy that nex-z must beat on convenience, and may arrive before MAGNITUDE-2 (mid-2028 estimate)."
+  },
+  {
+   "date": "2028-02-29",
+   "dateLabel": "Feb 2028 (registry date)",
+   "company": "Novo Nordisk",
+   "drug": "coramitug",
+   "event": "Phase 2 long-term extension (NCT06260709, n=88) reaches primary completion.",
+   "whyItMatters": "Longer-term safety and biomarker data for a depleter before the CLEOPATTRA outcome readout in 2029."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ATTRUBY (acoramidis) prescribing information, DailyMed (revised June 2026)",
+   "date": "2026.06.29",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=913552ef-875d-4cb7-bf05-a7d20a394c38"
+  },
+  {
+   "name": "AMVUTTRA (vutrisiran) prescribing information, DailyMed",
+   "date": "2025.11.06",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8db0facb-81b6-4006-9239-27dc6409c5d3"
+  },
+  {
+   "name": "VYNDAQEL / VYNDAMAX prescribing information, DailyMed",
+   "date": "2026.05.12",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b4121ee-a733-4456-a917-be2603477839"
+  },
+  {
+   "name": "WAINUA (eplontersen) prescribing information, DailyMed",
+   "date": "2026.04.15",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7dcb847-71dd-4fff-82d0-d43a465fc096"
+  },
+  {
+   "name": "ONPATTRO (patisiran) prescribing information, DailyMed",
+   "date": "2025.09.08",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e87ec36f-b4b4-49d4-aea4-d4ffb09b0970"
+  },
+  {
+   "name": "Alnylam third quarter 2026 financial results",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/ALNY/alnylam-pharmaceuticals-reports-third-quarter-2026-financial-results-545mf3n38ot8.html"
+  },
+  {
+   "name": "Alnylam five-year HELIOS-B data",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/ALNY/alnylam-announces-five-year-helios-b-data-demonstrating-sustained-g8h2y32sribz.html"
+  },
+  {
+   "name": "Ionis third quarter 2026 financial results",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+  },
+  {
+   "name": "Pfizer third quarter 2026 results",
+   "date": "2026.11.03",
+   "url": "https://www.stocktitan.net/news/PFE/pfizer-reports-strong-third-quarter-2026-results-and-raises-2026-btucxs2u3y10.html"
+  },
+  {
+   "name": "Pfizer press release: three VYNDAMAX patent settlements",
+   "date": "2026.04.28",
+   "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-reaches-three-settlement-agreements-vyndamax"
+  },
+  {
+   "name": "BioPharma Dive: Pfizer Vyndamax settlements (2025 tafamidis sales)",
+   "date": "2026.04.28",
+   "url": "https://www.biopharmadive.com/news/pfizer-tafamidis-vyndamax-settlement-generic-patents-ttr-cardiomyopathy/818705/"
+  },
+  {
+   "name": "BridgeBio third quarter 2026 financial results",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/BBIO/bridge-bio-reports-third-quarter-2026-financial-results-and-dbfdq39hqm3u.html"
+  },
+  {
+   "name": "BridgeBio: acoramidis heart-failure and real-world analyses",
+   "date": "2026.11.17",
+   "url": "https://www.stocktitan.net/news/BBIO/acoramidis-was-associated-with-lower-risk-of-worsening-heart-failure-0ki1ikzf2lta.html"
+  },
+  {
+   "name": "Intellia third quarter 2026 results",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/NTLA/intellia-therapeutics-announces-third-quarter-2026-financial-results-0lw7d0llcqp3.html"
+  },
+  {
+   "name": "Intellia completes MAGNITUDE-2 enrollment",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/NTLA/intellia-therapeutics-completes-enrollment-in-phase-3-magnitude-2-nuxx46jjq4vs.html"
+  },
+  {
+   "name": "ESC press release: eplontersen CARDIO-TTRansform",
+   "date": "2026.08.28",
+   "url": "https://www.escardio.org/news/press/press-releases/eplontersen-trial-did-not-meet-its-primary-endpoint-in-transthyretin-mediated-amyloid-cardiomyopathy/"
+  },
+  {
+   "name": "CARDIO-TTRansform, N Engl J Med 2026 (PubMed 42663301)",
+   "date": "2026.08.28",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42663301"
+  },
+  {
+   "name": "ATTR-ACT tafamidis, N Engl J Med 2018 (PubMed 30145929; not re-opened this session)",
+   "date": "2018.09.13",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=30145929"
+  },
+  {
+   "name": "ATTRibute-CM acoramidis, N Engl J Med 2024 (PubMed 38197816)",
+   "date": "2024.01.11",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38197816"
+  },
+  {
+   "name": "HELIOS-B vutrisiran, N Engl J Med (PubMed 39213194)",
+   "date": "2024.08.30",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39213194"
+  },
+  {
+   "name": "Nex-z in ATTR-CM Phase 1, N Engl J Med 2024 (PubMed 39555828)",
+   "date": "2024.11.16",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39555828"
+  },
+  {
+   "name": "Nex-z in ATTRv-PN Phase 1, N Engl J Med 2025 (PubMed 41002250)",
+   "date": "",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41002250"
+  },
+  {
+   "name": "Coramitug Phase 2, Circulation 2026 (PubMed 41212997)",
+   "date": "2026.01.27",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41212997"
+  },
+  {
+   "name": "ALXN2220 (NI006) review, Cardiol Rev 2025 (PubMed 40262023; colleague's source, not re-opened)",
+   "date": "2025.04.22",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40262023"
+  },
+  {
+   "name": "ClinicalTrials.gov DepleTTR-CM (NCT06183931)",
+   "date": "2026.10.22",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06183931"
+  },
+  {
+   "name": "ClinicalTrials.gov TRITON-CM (NCT07052903)",
+   "date": "2026.11.17",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07052903"
+  },
+  {
+   "name": "ClinicalTrials.gov TRITON-PN (NCT07223203)",
+   "date": "2026.11.18",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07223203"
+  },
+  {
+   "name": "ClinicalTrials.gov CLEOPATTRA (NCT07207811)",
+   "date": "2026.10.21",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07207811"
+  },
+  {
+   "name": "ClinicalTrials.gov MAGNITUDE (NCT06128629)",
+   "date": "2026.11.04",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06128629"
+  },
+  {
+   "name": "ClinicalTrials.gov MAGNITUDE-2 (NCT06672237)",
+   "date": "2026.11.05",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06672237"
+  },
+  {
+   "name": "ClinicalTrials.gov HELIOS-B results (NCT04153149)",
+   "date": "",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04153149"
+  }
+ ],
+ "researchNotes": "Confirmed against labels and registry records this session: all five DailyMed labels, TRITON-CM, TRITON-PN, DepleTTR-CM, CLEOPATTRA, MAGNITUDE and MAGNITUDE-2 records, and the NEJM abstracts for CARDIO-TTRansform, ATTRibute-CM, HELIOS-B, both nex-z Phase 1 papers and the coramitug Phase 2 paper. Not confirmed: epidemiology counts (from memory); eplontersen stabilizer-subgroup ratios (0.71 and 1.14, from secondary coverage; the ESC release confirms only the direction); the Epic COSMOS composite HR 0.82 for acoramidis versus tafamidis (company record; the 17 Nov 2026 release reports 27% lower cardiovascular hospitalization risk and 34% fewer worsening events in claims data); ALXN2220 Phase 1 detail (review, not re-opened); the NEURO-TTRansform randomized n=168; the ATTR-ACT PubMed abstract (rate-limited), although its figures match the tafamidis label. Cross-trial caveats: the label and NEJM report different n and CIs for ATTRibute-CM (611 versus 632) and HELIOS-B (654 versus 655; mortality HR 0.69 versus 0.65), and the NEJM and ESC records give different mean ages for CARDIO-TTRansform, so age is omitted. Alnylam's Q3 release reiterates 2026 TTR guidance of $4.2-4.5B; it does not say low end, so that wording was removed. The Q3 2026 Vyndaqel family revenue figure was not stated in Pfizer's release. ClinicalTrials.gov dates for MAGNITUDE (December 2027) and MAGNITUDE-2 (July 2027) look early for the endpoints, so the company-record estimates (2029 and mid-2028) are kept. Catalyst dates marked estimated are inferred, not guided. Left out: inotersen (Tegsedi, not re-checked), diflunisal (off-label), patisiran in ATTR-CM (FDA rejected the filing in 2023; not re-checked), the Pfizer-Apotex case (no date) and the ACT-EARLY readout (registry primary completion October 2031, outside the window).",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "ALXN2220 (re-treatment study)",
+    "company": "AstraZeneca (Alexion) / Neurimmune",
+    "stage": "Phase 2 (NCT07213583, single arm, n=35 planned, active not recruiting; main program DepleTTR-CM NCT06183931 is Phase 3, n=1,182, primary completion 6 Dec 2027 estimated)",
+    "why": "Primary endpoints are cardiac MRI extracellular volume and heart retention on scintigraphy at week 48; no walk-distance endpoint and no results posted, so no value is given."
+   },
+   {
+    "drug": "coramitug",
+    "company": "Novo Nordisk",
+    "stage": "Phase 3",
+    "why": "Phase 2 (35 patients on 60 mg/kg against 35 on placebo): 13.45 m better than placebo at week 52, not significant. The class measure is at month 30, and a walk-distance gap widens with time, so a one-year figure cannot be read against it."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "AT-02 (zamubafusp alfa), notComparable entry",
+    "why": "Registry NCT05951049 is a single-arm open-label extension in subjects with AL amyloidosis (inclusion requires confirmed AL amyloidosis), not ATTR-CM; it is not in the class record, has no posted results and no walk-distance number, so it does not belong in this class's comparability list."
+   }
+  ],
+  "notes": "No web searches used; all pages fetched directly. The only Phase 2 efficacy number on the class metric is coramitug (60 mg/kg, week 52, +13.45 m), re-confirmed in the PMC full text; it is far outside the 15% band around tafamidis's 76 m (ATTR-ACT label Table 4 and registry MMRM result 75.68 m, 95% CI 57.56-93.80), so no drug is added. Two corrections to the draft: the Phase 2 trial identifier is NN6019-4940 (NNC6019-0001 is the compound code), and the 0 m imputation covers death, cardiovascular hospitalization and urgent heart-failure visits and differs from the ATTR-ACT mixed-model analysis. Other Phase 2 programs have no walk-distance result: the ALXN2220 re-treatment study (week 48 MRI and scintigraphy endpoints), eplontersen plus ALXN2220 NCT07608354 (primary endpoint peak VO2, no results), and YOLT-201 NCT06539208 (Phase 1/2a, safety endpoint, status unknown since 2024). The draft's AT-02 entry was dropped because NCT05951049 enrolls AL amyloidosis patients, not ATTR. No company press releases or conference abstracts were searched, and the serious adverse event metric was not assessed for Phase 2 data."
+ }
+}

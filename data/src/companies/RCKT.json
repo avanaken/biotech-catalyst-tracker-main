@@ -1,0 +1,586 @@
+{
+ "ticker": "RCKT",
+ "name": "Rocket Pharmaceuticals Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Cranbury, New Jersey",
+ "website": "https://www.rocketpharma.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The 8-K list through the Q3 results filing (2026.11.12) shows only results, financing, FDA-alignment and executive-agreement filings, and the news headlines through 2026.11.25 show none. The 2026.08.27 8-K adopted a severance and change-in-control program for executives.",
+ "profile": "clinical_stage",
+ "oneLiner": "Rocket develops AAV and lentiviral gene therapies for rare genetic diseases, led by RP-A501 for Danon disease and the newly approved, not yet revenue-generating Kresladi for severe LAD-I (leukocyte adhesion deficiency-I).",
+ "whyOnList": "Market cap of $271M is about equal to $279M of cash, and $35M of Hercules debt leaves enterprise value near $27M, so the market gives the pipeline little value. Dated tests in the next 18 months are completion of RP-A501 pivotal dosing without a safety event (mid-2027), FDA direction on an RP-A601 pivotal design (timing no longer guided) and first Kresladi revenue (2027, unguided). The RP-A501 topline (mid-2028) falls just after the window.",
+ "therapeuticAreas": [
+  "Rare genetic disease",
+  "Cardiovascular gene therapy",
+  "Hematology"
+ ],
+ "market": {
+  "price": 2.43,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 271.33,
+  "sharesBasicM": 111.66,
+  "sharesDilutedM": 118.4,
+  "sharesNote": "Basic = 111,660,283 common shares on the 10-Q cover at 2026-11-06 (111,386,536 at 2026-09-30). Diluted adds 3,526,955 pre-funded warrants at $0.01 (3,126,955 sold 2023 plus 400,000 sold 2024, RTW-affiliated funds, 10-Q warrants note), about 3.2M for 6,330,744 unvested RSUs (my estimate: midpoint between zero, which a strict treasury calculation gives at $2.43 because $38.3M of unrecognized compensation exceeds the RSU value, and all 6.33M) and about 0.05M in-the-money options. Excluded as out of the money: Hercules warrants for up to 1,755,852 shares at $2.99 (409,699 exercisable now), 12,756,129 options (average strike $15.50) and 1,210,987 legacy warrants at $22.51-$57.11. No convertible notes. The $100M Cantor at-the-market program had issued 0 shares at 2026-09-30. Cash is the 2026-09-30 balance: cash $95.5M plus investments $174.0M current and $9.9M non-current; it excludes $1.3M restricted cash and already includes the $35M Hercules advance funded at closing (loan agreement dated 2026-09-30). No later financing found in the 8-K list through 2026.11.12 or headlines through 2026.11.25; shares rose 0.27M from Sep 30 to Nov 6, consistent with RSU vesting.",
+  "cashUSDm": 279.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 35,
+  "debtNote": "Hercules term loan at face ($35.0M funded 2026-09-30; carrying value $30.4M net of discount). Rate is the greater of 9.15% or WSJ Prime plus 2.40%; maturity 2030-10-01; interest-only to 2029-04-01; end-of-term charge of $2.1M accrues on top of face. Excludes about $24.6M of lease liabilities (finance $21.3M, operating $3.3M), which stockanalysis.com includes to show $55.0M of debt. Up to $115M more is available only on conditions.",
+  "quarterlyOpexUSDm": 51,
+  "runwayGuidance": "Cash expected to fund operations into Q3 2028; additional Hercules borrowings could extend this into 2029, subject to borrowing conditions and timing of draws (10-Q and Q3 release, 2026.11.12).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 8.31,
+  "analystRatingSummary": "14 analysts: 6 Strong Buy, 1 Buy, 6 Hold, 1 Sell; mean target $8.31, median $9.50, range $2.75-$15 per stockanalysis.com, Nov 2026 (finviz mean $8.61)"
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. The rare pediatric disease priority review voucher was sold for $180M gross (announced 2026.04.28, closed 2026.06.12) and the proceeds are already in cash.",
+ "thesis": {
+  "bull": [
+   "The recalibrated RP-A501 dose (3.8e13 GC/kg) with rituximab, sirolimus and steroids repeats the earlier efficacy (company-reported: 6 of 6 Phase 1 patients with LAMP2 expression and a 10% or greater LVMI fall at about 12 months) without TMA or capillary leak in the 9 remaining pivotal patients.",
+   "FDA confirmed continued dosing at the lower dose and the co-primary endpoints are intended to support accelerated approval (RMAT and fast track held), so a mid-2028 topline could support a BLA in late 2028; FDA has not promised accelerated approval.",
+   "Cash of $279M plus Hercules draws funds operations into Q3 2028, past dosing completion, so the first equity raise can follow de-risking events.",
+   "Kresladi is approved and its priority review voucher is already sold for $180M, which removes one financing need and adds a first revenue line in 2027.",
+   "Enterprise value is only about $27M against a $600M peak-sales RP-A501 case, so a modest success probability would support a higher price."
+  ],
+  "bear": [
+   "One patient died of capillary leak syndrome in the original-dose Phase 2 (FDA hold May to Aug 2025) and another had grade 4 TMA in Phase 1; any further TMA, capillary leak or death in the 9 remaining patients would likely trigger another hold and cut RP-A501 value to near zero.",
+   "The dose is 43% below the 6.7e13 GC/kg used in Phase 2 cohorts 1-3, and efficacy at 3.8e13 GC/kg has not been reported for any patient.",
+   "Cash lasts about 7 quarters while the key readout is about 19 months away; a $100M raise at $2.43 would add about 41M shares (roughly 35% of diluted shares).",
+   "Kresladi is ultra-rare (single-digit to low double-digit patients a year) and will not offset about $165M of annual cash burn; the model also omits about $72M a year of corporate G&A.",
+   "Hercules covenant requires qualified cash of 55% of debt from 2027-07-01 (suspended above $600M market cap) and 75% if the Danon program is held or terminated; the loan carries a first lien on substantially all assets including intellectual property."
+  ],
+  "keyDebate": "Will the lower-dose RP-A501 regimen show at least 7 of 12 co-primary responders without another serious safety event, and can Rocket fund the wait to mid-2028 without a deeply dilutive raise?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-01",
+   "windowEnd": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "certainty": "fixed",
+   "event": "CEO fireside chat at the Evercore Healthcare Conference (Miami, 9:35 a.m. ET); any update on RP-A501 dosing pace, Kresladi onboarding or financing",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Management reiterates mid-2027 dosing completion and the Q3 2028 runway with no new safety event or financing.",
+   "sourceUrl": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-to-participate-in-the-9th-annual-evercore-s9j3dedciyxp.html"
+  },
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "2H 2026 guided in Q2; no timing in Q3",
+   "certainty": "estimated",
+   "event": "FDA feedback on a pivotal study design for RP-A601 (PKP2-ACM). The Q2 2026 release guided an update for 2H 2026; the Q3 release dropped the timing and says only 'continued FDA engagement'. Best estimate is disclosure with FY2026 results.",
+   "assetId": "rp-a601-pkp2-acm",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "FDA agrees to a single-arm pivotal study using a biomarker or arrhythmia surrogate endpoint, starting in 2027, funded inside current runway.",
+   "sourceUrl": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-reports-second-quarter-2026-financial-results-eykatwqk0bcw.html"
+  },
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with 2027 milestones; first read on Kresladi patient onboarding and runway guidance (prior year reported 2026-02-26)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Runway guidance holds at Q3 2028 or longer, a first Kresladi patient is scheduled, no new RP-A501 safety event.",
+   "sourceUrl": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-9eib5y6v4uf9.html"
+  },
+  {
+   "date": "2027-05-07",
+   "windowEnd": "2027-05-15",
+   "dateLabel": "early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results (Q1 2026 results came 2026-05-07): RP-A501 dosing count, Kresladi first patient status, runway",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Most of the 9 remaining RP-A501 patients dosed with no TMA or capillary leak; first Kresladi cell collection under way.",
+   "sourceUrl": "https://finviz.com/quote.ashx?t=RCKT"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-15",
+   "dateLabel": "mid-2027",
+   "certainty": "guided",
+   "event": "Completion of dosing of all 12 pivotal RP-A501 patients (9 still to dose; 'by mid-2027' repeated in the Q3 2026 release), with safety follow-up",
+   "assetId": "rp-a501-danon-disease",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "All 12 patients dosed with no thrombotic microangiopathy, capillary leak syndrome, death or clinical hold.",
+   "sourceUrl": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-announces-fda-alignment-on-path-to-complete-xo2rqrp4wnyp.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-07-01",
+   "dateLabel": "1 Jul 2027",
+   "certainty": "fixed",
+   "event": "Hercules minimum qualified-cash covenant starts (55% of debt; suspended at $600M or more market cap; 75% if the Danon program is held; start moves to 2028-07-01 after $150M of net equity proceeds)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Rocket stays in compliance with ample headroom ($35M debt needs about $19M qualified cash).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1281895/000119312526458320/R20.htm"
+  },
+  {
+   "date": "2027-08-10",
+   "windowEnd": "2027-11-15",
+   "dateLabel": "Q2-Q3 2027 results",
+   "certainty": "estimated",
+   "event": "First Kresladi patient treated and first product revenue reported. The company gave no timing for a first patient or revenue; two treatment centers were activated and ready to onboard as of 2026-11-12, and cell collection, manufacturing and conditioning take months.",
+   "assetId": "kresladi-lad-i",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "First revenue booked by the Q2 2027 report (due about 2027-08-10) and at least 2 patients in the treatment-center pipeline.",
+   "sourceUrl": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-reports-third-quarter-2026-financial-results-iwfbt0amz19g.html"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "estimated",
+   "event": "First patient dosed in a pivotal RP-A601 trial if FDA agrees a design (my inference; not guided; Lexeo guides its competing pivotal start for 2H 2027)",
+   "assetId": "rp-a601-pkp2-acm",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Pivotal trial starts in 2027 with funding that does not shorten the Q3 2028 runway.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05885412"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028",
+   "certainty": "estimated",
+   "event": "Equity raise likely after dosing completion to fund the BLA and launch (runway ends Q3 2028; my inference; Hercules draws and a $100M at-the-market program are the alternatives)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Raise at or above $3 per share, or non-dilutive or partner money, rather than a discounted offering of more than 30% of shares.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1281895/000119312526458320/R55.htm"
+  },
+  {
+   "date": "2028-02-25",
+   "windowEnd": "2028-03-15",
+   "dateLabel": "late Feb 2028",
+   "certainty": "estimated",
+   "event": "FY2027 Form 10-K: with cash only into Q3 2028 (under 12 months from filing) the auditor may flag substantial doubt about going concern unless runway extends; the 2026-09-30 10-Q liquidity note has no such language",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "10-K has no going-concern paragraph, which needs runway into 2029 via financing or Hercules draws.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1281895/000119312526458320/R11.htm"
+  },
+  {
+   "date": "2028-05-07",
+   "windowEnd": "2028-05-15",
+   "dateLabel": "early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results, weeks before the guided mid-2028 RP-A501 topline; runway update with about 2 quarters of cash left on current guidance",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Topline date confirmed, financing already done or runway extended into 2029.",
+   "sourceUrl": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-reports-third-quarter-2026-financial-results-iwfbt0amz19g.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "rp-a501-danon-disease",
+   "drug": "RP-A501",
+   "brand": "none",
+   "codes": "RP-A501; AAV9.LAMP2B",
+   "indication": "Danon disease (LAMP2 deficiency cardiomyopathy) in males",
+   "modality": "gene therapy",
+   "target": "LAMP2B gene replacement",
+   "mechanism": "A single intravenous AAV9 vector delivers a working LAMP2B gene to heart and muscle cells to restore autophagy.",
+   "stage": "Phase 3",
+   "stageDetail": "Pivotal Phase 2 (NCT06092034, cohort 4, 12 male patients) at 3.8e13 GC/kg; 3 patients dosed under the modified protocol, FDA aligned 2026.09.15 on continued dosing, dosing completion guided by mid-2027, topline mid-2028 (ClinicalTrials.gov primary completion June 2028).",
+   "designations": "US: RMAT, Fast Track, Rare Pediatric Disease, Orphan Drug. EU: ATMP and PRIME (Rocket releases 2026.08.03 and 2026.10.07).",
+   "rights": "Wholly owned worldwide by Rocket; licensor royalty terms not verified (payments to licensors across all programs were only $2.4M in the nine months to 2026-09-30, per colleague's 10-Q reading).",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Gene therapy guide 35-50; ultra-rare cardiac product needing inpatient dosing, a 3-drug immunomodulation regimen and long follow-up. No material royalty identified. 45% x $600M = $270M pre-tax operating profit at peak.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "About 170 patients a year x $3.5M assumed net price (price unverified). Implies about 1,700 patients treated over 10 years, about 20% of the 8,000-10,000 US and EU patients estimated by Goldman (2024.04.02). Company models 10,000-11,000 US patients including about 4,000 males. Goldman's risk-adjusted peak was $1.3B (Wedbush about $1B, not opened), both before the 2025 death and dose cut, so $600M is a post-event cut. No current consensus found; the $741M-for-2032 figure in the seed notes is unverified. Low confidence.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 5,
+   "loeYear": 2041.7,
+   "loeBasis": "12 years of biologic exclusivity from an assumed mid-to-late 2029 approval (topline mid-2028, BLA late 2028, priority review about 8 months); patent expiry not checked.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 50,
+   "posRationale": "Base rate 50% (Phase 3 to approval); rare, biomarker-selected disease, RMAT and FDA alignment on endpoints support it, as do company-reported LAMP2 expression and LVMI falls in Phase 1. Cut for a death and a 3-month hold at the earlier dose, a 43% lower dose with no efficacy data, an open-label 12-patient single-arm design and reliance on FDA accepting surrogate endpoints for accelerated approval. Next decisive event is the mid-2028 topline (needs 7 of 12 on both endpoints); approval 40% after BLA review risk.",
+   "keyTrial": "NCT06092034: pivotal Phase 2, single-arm, open-label, 12 males 8 or older (cohort 4; 18 patients planned across all cohorts), single IV dose 3.8e13 GC/kg with rituximab, sirolimus and steroids; no comparator.",
+   "efficacy": "Phase 1 (n=7, NEJM 2025): LAMP2 expressed in the 6 patients with normal baseline LVEF; LVMI reduced or stable. Company reports all 6 had LAMP2 and a 10% or greater LVMI fall at about 12 months, and LVMI below baseline in 5 of 6 at 3-7 years. Original-dose Phase 2 (6.7e13 GC/kg): 3 of 4 patients with longitudinal assessments had a 10% or greater LVMI fall. Pivotal success needs at least 7 of 12 with LAMP2 grade 1 or higher and an LVMI fall of 10% or more at 12 months.",
+   "safety": "Phase 1 (NEJM): one grade 4 complement-mediated TMA, three grade 3 steroid-related myopathy flares, and one patient with baseline LV dysfunction who needed a heart transplant 5 months after dosing; all 7 alive at 24-54 months. Original-dose Phase 2: a patient died after capillary leak syndrome (a C3 complement inhibitor added to the regimen was suspected), FDA clinical hold May 2025, lifted 2025.08.20 with a lower dose and the C3 inhibitor dropped. First 3 modified-protocol patients: no TMA or capillary leak after at least 4 weeks; preliminary.",
+   "evidenceGaps": "No efficacy data at 3.8e13 GC/kg; Phase 1 doses not stated in the abstract (unverified); 12-month data for the 9 remaining patients arrive in 2028; durability beyond 7 years untested; uptake limited by regimen burden and exclusion of patients with baseline LV dysfunction.",
+   "nextCatalyst": "Completion of pivotal dosing, mid-2027; topline mid-2028 (outside the window).",
+   "competition": "No approved disease-modifying Danon therapy; standard care is heart failure drugs, defibrillators and transplant. A ClinicalTrials.gov search (2026.11.26) found no other interventional Danon gene therapy trial; the other Danon studies are natural history studies.",
+   "categoryName": "Danon disease gene therapy",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "No approved Danon disease therapy; no other Danon gene therapy found on ClinicalTrials.gov (searched 2026.11.26)",
+   "risks": [
+    "Another TMA, capillary leak or death in the 9 remaining patients",
+    "Lower dose fails the 7-of-12 co-primary bar",
+    "FDA declines accelerated approval on surrogate endpoints",
+    "Financing before topline at a low price"
+   ],
+   "sources": [
+    {
+     "name": "Rocket: FDA alignment on pivotal Phase 2 of RP-A501",
+     "url": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-announces-fda-alignment-on-path-to-complete-xo2rqrp4wnyp.html",
+     "date": "2026.09.15"
+    },
+    {
+     "name": "Rocket: pivotal design and updated clinical findings after investor webinar",
+     "url": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-highlights-fda-aligned-pivotal-phase-2-trial-b04ebe11qttl.html",
+     "date": "2026.10.07"
+    },
+    {
+     "name": "Rocket: positive safety update from first three modified-protocol patients",
+     "url": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-announces-positive-clinical-safety-update-99oo012u02ee.html",
+     "date": "2026.08.03"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06092034",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06092034",
+     "date": "2026.10.06"
+    },
+    {
+     "name": "BioPharma Dive: FDA lifts hold on Rocket Danon trial",
+     "url": "https://www.biopharmadive.com/news/rocket-fda-lift-hold-danon-gene-therapy-trial/758117/",
+     "date": "2025.08.20"
+    },
+    {
+     "name": "PubMed: Greenberg, NEJM Phase 1 AAV9.LAMP2B in Danon disease",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39556016",
+     "date": "2025.03.06"
+    },
+    {
+     "name": "Goldman initiation (Investing.com)",
+     "url": "https://www.investing.com/news/company-news/goldman-starts-rocket-pharma-stock-coverage-with-focus-on-gene-therapy-93CH-3361000?ampMode=1",
+     "date": "2024.04.02"
+    }
+   ]
+  },
+  {
+   "id": "kresladi-lad-i",
+   "drug": "marnetegragene autotemcel",
+   "brand": "Kresladi",
+   "codes": "RP-L201",
+   "indication": "Severe leukocyte adhesion deficiency-I (LAD-I) in pediatric patients without an HLA-matched sibling donor",
+   "modality": "gene therapy",
+   "target": "ITGB2 (CD18) gene replacement",
+   "mechanism": "Patient blood stem cells are modified with a lentiviral vector carrying a working ITGB2 gene and reinfused after conditioning.",
+   "stage": "Approved",
+   "stageDetail": "FDA accelerated approval dated 2026.03.26 (FDA page; Rocket announced it 2026.03.27); commercial readiness 2026.10.01 with two qualified treatment centers ready to onboard patients; no product revenue yet (10-Q).",
+   "designations": "Rare pediatric disease designation (voucher granted at approval and sold); accelerated approval based on CD18 and CD11a expression, pending confirmation of clinical benefit. Orphan and RMAT status not confirmed.",
+   "rights": "Wholly owned worldwide by Rocket; licensor royalties not verified.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Cell and gene therapy guide 35-50; at about 10 patients a year fixed commercial and manufacturing costs weigh, so 40%. 40% x $40M = $16M pre-tax profit at peak.",
+   "peakSalesUSDm": 40,
+   "peakSalesBasis": "About 10 patients a year worldwide x $3.5M assumed price (price not disclosed). US incidence is 1 in 100,000-200,000 births with about two-thirds severe (company); no ex-US plans or approval found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.4,
+   "yearsToPeak": 4,
+   "loeYear": 2038.2,
+   "loeBasis": "12 years of biologic exclusivity from approval on 2026.03.26.",
+   "remainingDevCostUSDm": 5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Already approved. Next catalyst is first product revenue; the company gave no timing, and patient identification, cell collection, manufacturing and conditioning take months, so 65% that revenue is booked by the Q2 2027 report.",
+   "keyTrial": "RP-L201-0318 (NCT03812263): Phase 1/2, open-label, single-arm, n=9 pediatric patients; no comparator.",
+   "efficacy": "Label: neutrophil CD18 expression median 54% at month 12 (range 20-87%) and 50% at month 24 (range 16-82%) in 7 evaluable patients; CD11a median 45% at month 12 (range 18-75%) in all 9; both sustained through at least month 42. Approval rests on these surrogate markers.",
+   "safety": "Serious adverse reactions in 4 of 9 patients (44%). Common reactions: mucositis 89% (56% grade 3 or higher), upper respiratory infection 89%, febrile neutropenia 67%, viral infection 78%; all patients had low hemoglobin, platelets and neutrophils. Warnings: serious infections, veno-occlusive disease, neutrophil engraftment failure, delayed platelet engraftment, insertional oncogenesis (monitoring at least 15 years), hypersensitivity. No boxed warning in the label text opened.",
+   "evidenceGaps": "Clinical benefit unconfirmed (registry and long-term follow-up required); the label cites only CD18 and CD11a surrogates; price and uptake unknown.",
+   "nextCatalyst": "First patient treated and first revenue, estimated Q2-Q3 2027 (not guided).",
+   "competition": "Matched-donor allogeneic stem cell transplant is the standard; no other approved LAD-I gene therapy found. Market is limited by rarity and by patients who die or transplant before they can be treated.",
+   "categoryName": "Severe LAD-I",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Allogeneic hematopoietic stem cell transplant (standard of care); no other approved LAD-I therapy found",
+   "risks": [
+    "Fewer patients than modelled",
+    "Confirmatory data fail to verify clinical benefit",
+    "Conditioning toxicity limits adoption"
+   ],
+   "sources": [
+    {
+     "name": "FDA: Kresladi approval page (approval letter dated 2026.03.26, STN 125806)",
+     "url": "https://www.fda.gov/vaccines-blood-biologics/kresladi",
+     "date": "2026.03.26"
+    },
+    {
+     "name": "Rocket: FDA approval of Kresladi (StockTitan)",
+     "url": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-announces-fda-approval-of-kresladitm-for-y4i0xohvr6uw.html",
+     "date": "2026.03.27"
+    },
+    {
+     "name": "DailyMed: Kresladi label (version 3)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97db9c3c-20c2-4dad-890c-bc821805421f",
+     "date": "2026.07.06"
+    },
+    {
+     "name": "Rocket Q3 2026 results",
+     "url": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-reports-third-quarter-2026-financial-results-iwfbt0amz19g.html",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03812263 and NCT06282432 (listing)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Leukocyte+Adhesion+Deficiency&query.spons=Rocket&pageSize=10",
+     "date": "2025.12.18"
+    }
+   ]
+  },
+  {
+   "id": "rp-a601-pkp2-acm",
+   "drug": "RP-A601",
+   "brand": "none",
+   "codes": "RP-A601; AAVrh.74-PKP2a",
+   "indication": "PKP2 variant-mediated arrhythmogenic cardiomyopathy (PKP2-ACM)",
+   "modality": "gene therapy",
+   "target": "PKP2 (plakophilin-2) gene replacement",
+   "mechanism": "An AAVrh.74 vector delivers a working PKP2a gene to heart cells to restore desmosome function and reduce arrhythmia.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 dose escalation (NCT05885412, 9 patients estimated, primary completion Sept 2028 estimated) open and enrolling; FDA discussions on the next stage including a pivotal study continue. The 2H 2026 update guided in the Q2 release was not repeated in the Q3 release.",
+   "designations": "unverified (none found in Rocket releases or website opened)",
+   "rights": "Wholly owned worldwide by Rocket.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Gene therapy guide 35-50; larger cardiac population than Danon but same regimen burden. 45% x $400M = $180M pre-tax profit at peak.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate: about 100 patients a year x $4M. Competitors put US PKP2-ACM at about 60,000 (Lexeo) to more than 70,000 (Tenaya) people; the treatable high-arrhythmia-risk subset is assumed at 10-20%. Cut from $500M because Rocket would be the third PKP2 gene therapy to market behind two programs with positive interim data and RMAT status. Low confidence.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2043.5,
+   "loeBasis": "12 years of biologic exclusivity from an assumed mid-2031 approval.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 10,
+   "posRationale": "Phase 1 base rate for cardiovascular is 5%; rare, genetically defined disease roughly doubles it to 10%. Cut to 8% for no quantified efficacy, no agreed pivotal design after about a year of FDA discussions and Rocket's gene-therapy safety record. Next catalyst is FDA agreement on a pivotal design (60%); Lexeo reports FDA openness to a heartbeat-count surrogate, which helps.",
+   "keyTrial": "NCT05885412: Phase 1 dose-escalation, open-label, about 9 patients, safety primary endpoint at 12 months, no comparator.",
+   "efficacy": "Company reports higher PKP2 protein expression, improved desmosomal localization and directional improvements in arrhythmia measures and right ventricular function; no numbers disclosed in the sources opened.",
+   "safety": "Not detailed in the sources opened; no hold reported.",
+   "evidenceGaps": "No quantified efficacy or safety data; pivotal design and endpoints not agreed with FDA; durability unknown.",
+   "nextCatalyst": "FDA feedback on pivotal design; guided 2H 2026 in the Q2 release, no timing in the Q3 release; best estimate by late Feb 2027.",
+   "competition": "Lexeo's LX2020 (Phase 1/2, 10 dosed) reported interim data on 2026.11.16 with an 80% mean NSVT (non-sustained ventricular tachycardia) reduction at high dose in 7 patients, RMAT, orphan and fast track status, and a pivotal start guided for 2H 2027. Tenaya's TN-401 (Phase 1b/2, up to 15 patients) received RMAT on 2026.09.14. No approved disease-modifying treatment.",
+   "categoryName": "PKP2-associated arrhythmogenic cardiomyopathy",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "No approved disease-modifying therapy; Lexeo LX2020 (Phase 1/2), Tenaya TN-401 (Phase 1b/2)",
+   "risks": [
+    "Phase 1 data may not support a pivotal trial",
+    "Gene-therapy safety signal like RP-A501",
+    "Funding competes with RP-A501 for cash",
+    "Two competitors are ahead with positive interim data"
+   ],
+   "sources": [
+    {
+     "name": "Rocket Q3 2026 results",
+     "url": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-reports-third-quarter-2026-financial-results-iwfbt0amz19g.html",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "Rocket Q2 2026 results",
+     "url": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-reports-second-quarter-2026-financial-results-eykatwqk0bcw.html",
+     "date": "2026.08.10"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05885412",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05885412",
+     "date": "2026.04.16"
+    },
+    {
+     "name": "Lexeo: interim LX2020 data and regulatory update",
+     "url": "https://www.stocktitan.net/news/LXEO/lexeo-therapeutics-announces-positive-interim-phase-i-ii-data-and-wtmvqdglf6lx.html",
+     "date": "2026.11.16"
+    },
+    {
+     "name": "Tenaya: RMAT designation for TN-401",
+     "url": "https://www.stocktitan.net/news/TNYA/tenaya-therapeutics-granted-u-s-fda-regenerative-medicine-advanced-bh88fj8za8em.html",
+     "date": "2026.09.14"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, notes R11, R19, R20, R55-R59, R70)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1281895/000119312526458320/rckt-20260930.htm",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "Rocket Q3 2026 results press release (StockTitan)",
+   "url": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-reports-third-quarter-2026-financial-results-iwfbt0amz19g.html",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "Rocket Q2 2026 results press release (StockTitan)",
+   "url": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-reports-second-quarter-2026-financial-results-eykatwqk0bcw.html",
+   "date": "2026.08.10"
+  },
+  {
+   "name": "Rocket Q4 and full-year 2025 results press release (StockTitan)",
+   "url": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-9eib5y6v4uf9.html",
+   "date": "2026.02.26"
+  },
+  {
+   "name": "Hercules credit facility press release (StockTitan)",
+   "url": "https://www.stocktitan.net/news/HTGC/rocket-pharmaceuticals-secures-strategic-credit-facility-for-up-to-ztmojs7lfjct.html",
+   "date": "2026.10.06"
+  },
+  {
+   "name": "10-Q loan agreement note R20 (Hercules terms and covenants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1281895/000119312526458320/R20.htm",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "10-Q warrants note R19 (pre-funded and other warrants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1281895/000119312526458320/R19.htm",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "Rocket: Evercore conference participation (1 Dec 2026)",
+   "url": "https://www.stocktitan.net/news/RCKT/rocket-pharmaceuticals-to-participate-in-the-9th-annual-evercore-s9j3dedciyxp.html",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "Form 8-K, severance and change-in-control program (event 2026-08-21)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1281895/000114036126034689/ef20081170_8k.htm",
+   "date": "2026.08.27"
+  },
+  {
+   "name": "Form 8-K, principal accounting officer change",
+   "url": "https://www.sec.gov/Archives/edgar/data/1281895/000114036126026982/ef20077135_8k.htm",
+   "date": "2026.06.30"
+  },
+  {
+   "name": "StockAnalysis RCKT statistics",
+   "url": "https://stockanalysis.com/stocks/rckt/statistics/",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "StockAnalysis RCKT forecast",
+   "url": "https://stockanalysis.com/stocks/rckt/forecast/",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "Finviz RCKT quote page",
+   "url": "https://finviz.com/quote.ashx?t=RCKT",
+   "date": "2026.11.25"
+  },
+  {
+   "name": "Stocktwits: Needham upgrade after FDA alignment",
+   "url": "https://stocktwits.com/news-articles/markets/equity/rckt-stock-jumps-needham-upgrade-fda-hurdle-clear-on-danon-disease/cZtY0TMRB2H",
+   "date": "2026.09.16"
+  },
+  {
+   "name": "Rocket corporate website (HQ, platforms)",
+   "url": "https://www.rocketpharma.com",
+   "date": "2026.11.26"
+  }
+ ],
+ "researchNotes": "SEED CORRECTIONS (colleague's, confirmed): the seed's P(approval) of 20% for RP-A501 and 65% margin, $800M peak and $350M cost were replaced (40%, 45%, $600M, $250M); Kresladi peak cut from $100M to $40M; RP-A601 dev cost cut from $250M to $150M. Cash ($279.4M), Hercules ($35M face), basic shares, pre-funded warrants (3,526,955) and legacy warrants (1,210,987) all re-checked against the 10-Q and match. The seed's $6.08 per share value is not supported.\nSECOND-PASS INPUT CHANGES: RP-A501 launch 2029.8 to 2030.0 and LOE 2041.5 to 2041.7 (topline mid-2028, BLA late 2028, 8-month priority review puts approval in H2 2029); Kresladi launch 2027.2 to 2027.4 and first-revenue probability 80% to 65% (no timing guidance in the Q3 release); RP-A601 peak $500M to $400M and next-catalyst probability 65% to 60% (Lexeo and Tenaya are ahead with positive interim data and RMAT); RP-A501 dosing-completion probability 70% to 60% (9 patients to dose without a TMA or capillary leak event; the series has 1 death and 1 grade 4 TMA in 13 prior patients).\nMODEL CHECK (my arithmetic, scaling the harness read-out of $404M and $3.41 per share for the draft inputs; the new inputs were not re-run): RP-A501 value if approved falls from $568M to about $556M, so rNPV about $95M; Kresladi about $57M; RP-A601 about $0 to -$5M. Pipeline about $150M + cash $279M - debt $35M = about $390M, or about $3.30 per diluted share against $2.43 (+36%) and 1.4x market cap. The model has no line for corporate G&A ($54.3M in nine months, about $72M a year); $150-200M of it before an RP-A501 launch would take value to or below the price, and RP-A701 spend is also unvalued. The gap is inside the 50% band and is not closed by the model; the colleague's earlier $330M figure was a hand estimate, not the harness model.\nCONFLICTS: stockanalysis.com shows debt $55.0M (includes $24.6M of leases) and cash $269.5M (excludes $9.9M of non-current investments); the 10-Q gives $35.0M Hercules face and $279.4M total; used the 10-Q. Finviz shares 111.39M is the 2026-09-30 count; stockanalysis and the cover show 111.66M (used). Analyst data differ: stockanalysis 14 analysts, mean $8.31 (used); finviz mean $8.61; Stocktwits/Koyfin (2026.09.16) mean $8.84 with 2 Sells. Kresladi approval: FDA page dates the approval letter 2026.03.26, Rocket's release is 2026.03.27 (the draft used the later date); FDA is the more credible. Runway guidance was 'into Q2 2028' in the Q2 release and 'into Q3 2028' in the Q3 release after the Hercules draw. The Q3 press release says the $35M was received after quarter end, but the 10-Q loan note (agreement dated 2026-09-30, $35.0M non-current debt at 2026-09-30) shows it funded at closing; used the 10-Q. Danon death: Applied Clinical Trials (search snippet) says capillary leak syndrome, Barchart (snippet) says acute systemic infection; BioPharma Dive (opened) says capillary leak with a C3 complement inhibitor suspected; used BioPharma Dive.\nUNVERIFIED: Kresladi price and ex-US plans; RP-A601 designations and prevalence in Rocket's own words; patent expiries and licensor royalty rates; Phase 1 NEJM dose levels; an earlier 2021 hold on the Danon program (search snippet only); reason for CEO and General Counsel share sales near $2.18-$2.25 in mid-November 2026 (finviz; Form 4s not opened, may be tax withholding); the cause of the fall from about $3.60 (2026.09.16, implied by the Needham article) to $2.43 (my inference: financing overhang, topline slipping to mid-2028, short interest 14.8%). The earlier note that Q3 EPS of $0.43 missed an expected $0.41 was not sourced and is dropped. The corporate deck PDF could not be read, so no deck figure is used. Principal accounting officer resigned effective 2026.07.07 and was replaced 2026.07.08 (8-K).\nLEFT OUT: RP-A701 (BAG3 dilated cardiomyopathy; Phase 1 NCT07137338, 8 patients estimated, primary completion June 2029; dosing started; EU orphan designation 2026.10.20; no efficacy data) and legacy programs (Fanconi anemia RP-L102, pyruvate kinase deficiency), which the Q3 release and website do not describe; their status is not re-verified. RP-A501 topline (mid-2028; ClinicalTrials.gov primary completion June 2028) is after the 31 May 2028 window and is not in the catalyst list. No dated first-12-month readout for the first three modified-protocol patients was found. Out-year consensus revenue is paywalled on stockanalysis (2027 average about $11M); no consensus peak sales found.",
+ "valueCase": {
+  "whyCheap": "Market cap ($271M) is about cash ($279M), and enterprise value is about $27M after $35M of Hercules debt. The only large asset, RP-A501, had a death and an FDA hold in 2025, now runs at a dose 43% below the original with no efficacy data, and reads out in mid-2028 when cash runs out (Q3 2028). Burn is about $41M a quarter, so the market also prices a dilutive raise at a low price; short interest is 14.8% of shares and the stock fell from about $3.60 on 2026.09.16.",
+  "marketFears": [
+   "Another TMA, capillary leak or death among the 9 patients still to be dosed",
+   "Lower dose fails the 7-of-12 co-primary bar",
+   "Equity raise at $2-3 before the 2028 topline (about 7 quarters of cash)",
+   "Kresladi sales of only a handful of patients a year"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA feedback on a pivotal RP-A601 design (timing no longer guided)",
+    "date": "2027-02-26"
+   },
+   {
+    "event": "Completion of RP-A501 pivotal dosing with clean safety",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "First Kresladi patient treated and revenue reported",
+    "date": "2027-08-10"
+   },
+   {
+    "event": "Equity raise or Hercules draws to extend runway",
+    "date": "2028-02-15"
+   },
+   {
+    "event": "FY2027 10-K going-concern assessment",
+    "date": "2028-02-25"
+   }
+  ],
+  "trapRisks": [
+   "A new safety event sends RP-A501 to a hold and value to near zero",
+   "Raising $100M at $2.43 adds about 41M shares (about 35% of diluted shares)",
+   "Cash burn on RP-A601 and RP-A701 before RP-A501 de-risks",
+   "Unmodelled corporate G&A of about $72M a year consumes most of the modelled value",
+   "Hercules first lien on all assets, a 75% cash covenant if the Danon program is held, and mandatory prepayment on a change of control"
+  ],
+  "financing": "Cash $279.4M against $124.1M of operating cash use in nine months ($41.4M a quarter) gives about 6.7 quarters, in line with guidance into Q3 2028. Hercules has funded $35M; $20M more is available through 2027-06-30 and $15M through 2027-09-30, $30M after positive RP-A501 data supporting a BLA, and $50M with lender committee approval. A $100M raise at $2.43 would add about 41M shares, roughly 35% of 118M diluted; the $100M Cantor at-the-market program is unused.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "Model value is about $390M ($3.30 per diluted share), 36% above the price, but that excludes about $150-200M of corporate G&A to launch, which puts value at or below the $271M market cap. The low price reflects a real safety record, a long path to data and thin runway, not a mispricing."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "RP-A501 (Danon disease AAV9 gene therapy)",
+  "reason": "RP-A501 is in a single-arm, open-label, 12-patient pivotal Phase 2 at a dose 43% below the original with no efficacy data at that dose, after one death and one grade 4 TMA; its 40% approval probability and $600M peak sales rest on small uncontrolled data and on FDA accepting surrogate endpoints for accelerated approval, while approved Kresladi is ultra-rare (about $40M peak, accelerated approval on surrogates) and RP-A601 is Phase 1 behind two PKP2 competitors. Rocket owns all three assets worldwide with 40-45% margins and no identified partner, and the assumed 12-year biologic exclusivity runs to about 2041 for RP-A501 but only if approval comes in 2029.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "Another TMA, capillary leak or death among the 9 remaining RP-A501 patients, or failure of the 7-of-12 co-primary responder bar at the lower dose, would trigger a hold or failure and leave little value",
+   "FDA declining accelerated approval on surrogate endpoints, plus the heavy three-drug immunomodulation and inpatient regimen limiting uptake in an uncertain patient market",
+   "Thin funding: cash lasts into Q3 2028, about when RP-A501 reads out, forcing a dilutive raise under a Hercules first lien on all assets including IP, while Lexeo and Tenaya lead RP-A601 and weaken the second leg"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 90,
+  "annualBasis": "General and administrative expense was $54.3M in the nine months to 2026-09-30, about $72M a year (research notes). Opex is $51M a quarter ($204M a year), so research is about $132M against about $120M a year the model charges for the three drugs (RP-A501 $80.6M, RP-A601 $29.4M, Kresladi $10M); I keep $15-18M a year for RP-A701, legacy programs and manufacturing that belong to no modelled drug. No separate pre-launch selling figure is in the record and Kresladi's fixed costs are covered by its 40% margin, so none is added.",
+  "untilYear": 2032,
+  "untilBasis": "The model launches RP-A501 in 2030.0 (topline mid-2028, approval H2 2029) and the record shows no partner or collaboration income, so launch plus two years is 2032.0, by which the stepped launch margins roughly cover G&A, other research and RP-A601.",
+  "raiseUSDm": 350,
+  "raiseBasis": "Cash use is $41.4M a quarter ($165.6M a year): 2026-09-30 to 2030.0 is 3.25 years = $538M; from 2030.0 to 2032.0 RP-A501 development ($80.6M a year) has ended, so 2 years at $85M = $170M (a flat rate to 2032 would double count it); plus the $35M Hercules loan and $2.1M end charge due 2030-10 = about $745M. Less cash $279M, less about $86M RP-A501 launch-year margin and about $40M Kresladi margin = about $340-370M, so about $350M, or about 144M shares at $2.43 (about 120% of the 118M diluted count); this is consistent with guidance: $279M at $41.4M a quarter is 6.7 quarters, into Q3 2028, and the up-to-$115M of conditional Hercules draws would reduce it but are not counted.",
+  "_checkNote": "The annual cost ($90M) and the 2032.0 self-funding year hold up against the record, but the raise was too high: it charged RP-A501's $80.6M a year of development through 2032 although the model ends that spending at the 2030 launch, and Kresladi margin was understated (about $40M, not $15M). Corrected raise is about $350M, not $520M."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "rp-a501-danon-disease",
+  "drug": "RP-A501",
+  "indication": "Danon disease (LAMP2 deficiency cardiomyopathy) in males",
+  "evidence": "No randomized or controlled data exist: the pivotal study (NCT06092034, cohort 4) is single-arm and open-label in 12 males aged 8 or older, with success defined as at least 7 of 12 showing LAMP2 grade 1 or higher and an LVMI fall of 10% or more at 12 months. The only efficacy is Phase 1 (n=7, NEJM 2025; company says 6 of 6 with LAMP2 and a 10% or greater LVMI fall at about 12 months, the 6 being those with normal baseline LVEF, while the seventh needed a heart transplant) and 3 of 4 with a 10% or greater LVMI fall at the original 6.7e13 GC/kg dose; there is no efficacy data at the current 3.8e13 GC/kg dose.",
+  "vsStandard": "There is no approved disease-modifying Danon therapy, so the comparison is heart failure drugs, defibrillators and transplant; no head-to-head or natural-history comparison is quoted in the record, and no other Danon gene therapy trial was found (ClinicalTrials.gov, 2026-11-26).",
+  "mechanism": "Human genetics supports it, as Danon disease is caused by LAMP2 deficiency, which this AAV9 vector replaces, but no approved drug has validated LAMP2B gene replacement and the dose that worked is not the dose now being tested.",
+  "path": "FDA aligned on 2026-09-15 on continued dosing of the pivotal Phase 2, whose co-primary endpoints (LAMP2 and LVMI) are intended to support accelerated approval, with RMAT, Fast Track, Rare Pediatric Disease and Orphan designations; FDA has not promised accelerated approval, and the 2025 hold was lifted only with a 43% lower dose and the C3 inhibitor dropped.",
+  "risk": "A new TMA, capillary leak or death among the 9 patients still to be dosed (the series already has 1 death and 1 grade 4 TMA in 13 prior patients) would likely bring another hold, and the lower dose could also fail the 7-of-12 bar.",
+  "provesIt": {
+   "event": "Completion of dosing of all 12 pivotal patients with no TMA, capillary leak, death or hold (guided by mid-2027, 60% chance of a good outcome); the efficacy topline follows in mid-2028 and would decide the grade",
+   "date": "2027-06-30"
+  },
+  "_checkNote": "Early signal stands: the only pivotal study is single-arm and open-label with no efficacy at the current dose, and nothing in the record (no failed pivotal, no refusal, hold lifted) supports Contested or a higher grade. I only sharpened wording: the 6-of-6 Phase 1 figure excludes the transplanted seventh patient, and the accelerated-approval intent applies to the co-primary endpoints, with the 2025 hold lifted by dose cut and C3 inhibitor removal."
+ }
+}

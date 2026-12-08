@@ -1,0 +1,410 @@
+{
+ "id": "hypertension-aldosterone",
+ "name": "Uncontrolled and resistant hypertension: aldosterone synthase inhibitors",
+ "area": "Cardiovascular",
+ "definition": "Adults whose blood pressure stays above goal (about 130/80 mmHg or higher) despite two or more antihypertensive drugs, including treatment-resistant hypertension on three or more drugs including a diuretic. The class adds a fourth-line agent, most often by blocking aldosterone, to a regimen of an ACE inhibitor or ARB, a calcium channel blocker and a diuretic.",
+ "epidemiology": "About 119.9 million US adults (48.1%) have hypertension and 22.5% (about 27 million) have it controlled, per CDC using NHANES 2017 to March 2020 data. Treatment-resistant hypertension affects an estimated 10-15% of treated patients and primary aldosteronism 5-10% of hypertensive patients (both from memory, unverified); global prevalence is about 1.4 billion people (unverified).",
+ "standardOfCare": "Patients start with an ACE inhibitor or ARB plus a calcium channel blocker and a thiazide-like diuretic. For resistant disease guidelines add generic spironolactone as the fourth drug (PATHWAY-2 showed it beats placebo, doxazosin and bisoprolol), with eplerenone for those who cannot tolerate its endocrine side effects. Baxdrostat (Baxfendy, FDA approval 15 May 2026) is the first aldosterone synthase inhibitor approved, and aprocitentan (Tryvio, 2024) is a later-line option.",
+ "standardOfCareShort": "Spironolactone; Baxfendy; Tryvio",
+ "marketSize": "The branded class is just forming. Baxfendy (AstraZeneca) sold $9M in Q3 2026, its first full quarter (about $36M annualised), at a $10,950 list price a year; both figures come from the Mineralys company record and were not confirmed against AstraZeneca's results. Tryvio sales were not confirmed in this research, and generic spironolactone has no meaningful branded sales.",
+ "unmetNeed": "Most treated patients remain above goal, and spironolactone is limited by gynecomastia, hyperkalemia and low use in practice. Patients need an add-on that lowers pressure by around 10 mmHg with simple monitoring, and no agent has shown cardiovascular outcome benefit in this population.",
+ "drugs": [
+  {
+   "drug": "lorundrostat",
+   "brand": "",
+   "company": "Mineralys Therapeutics, Inc.",
+   "ticker": "MLYS",
+   "tracked": true,
+   "trackedTicker": "MLYS",
+   "mechanism": "Selective aldosterone synthase (CYP11B2) inhibitor; lowers aldosterone production",
+   "modality": "Small molecule, oral",
+   "status": "Filed",
+   "statusDetail": "NDA submitted 22 December 2025 and accepted 9 March 2026; FDA decision (PDUFA target date) 22 December 2026. The 4 November 2026 10-Q says no advisory committee is currently anticipated, and the CEO said on 10 November 2026 that label discussions were under way.",
+   "dosing": "Oral, once daily; 50 mg, with optional escalation to 100 mg at week 6 in one Launch-HTN arm",
+   "keyTrial": "Launch-HTN (Phase 3, n=1,083, uncontrolled or resistant hypertension on 2-5 drugs, vs placebo, 12 weeks); Advance-HTN (Phase 2 pivotal, n=285, 24-hour ambulatory); Transform-HTN open-label extension",
+   "efficacy": "Launch-HTN primary endpoint: automated office systolic BP fell 16.9 vs 7.9 mmHg on placebo at week 6 (difference -9.1 mmHg, 95% CI -13.3 to -4.9, P<0.001); the company reports a week 12 difference of -11.6 mmHg and 46% below 130 mmHg (company data, not independently confirmed). Advance-HTN: 24-hour systolic -7.9 mmHg vs placebo at week 12. Transform-HTN extension: -17.8 mmHg from baseline at week 48 (uncontrolled, no placebo).",
+   "safety": "Launch-HTN: potassium above 6.0 mmol/L at scheduled visits in 1.1% (50 mg) and 1.5% (50-100 mg), confirmed on repeat in 0.6% and 1.1%; serious adverse events 2.2% and 0.7% vs 3.0% placebo; 0.37% stopped for hyperkalemia. Advance-HTN potassium above 6.0 in 5.3% and 7.4% vs none on placebo. In the 48-week extension 5.9% stopped for adverse events (1.6% for hyperkalemia). Hyponatremia and early eGFR decline also occur; not yet approved, so no label or boxed warning exists.",
+   "differentiation": "Blood pressure effect similar to baxdrostat with low hyperkalemia rates in Launch-HTN, but it would reach the market about seven months after Baxfendy if approved on 22 December 2026, and Mineralys has no large partner.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/MLYS/"
+  },
+  {
+   "drug": "baxdrostat",
+   "brand": "Baxfendy",
+   "company": "AstraZeneca PLC",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective aldosterone synthase (CYP11B2) inhibitor",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved 15 May 2026 (first aldosterone synthase inhibitor). EU: CHMP positive opinion in November 2026 per Wikipedia; European Commission decision pending.",
+   "dosing": "Oral, 2 mg once daily; 1 mg once daily for patients at risk of hyperkalemia or hyponatremia",
+   "keyTrial": "BaxHTN (Phase 3, n=794 treated, uncontrolled or resistant hypertension on 2+ drugs, vs placebo, 12 weeks); Bax24 (Phase 3, n=217, resistant hypertension on 3+ drugs including a diuretic, 24-hour ambulatory, 12 weeks)",
+   "efficacy": "BaxHTN week 12 seated systolic BP: 2 mg -15.7 mmHg vs -5.8 mmHg on placebo (placebo-adjusted -9.8 mmHg, 95% CI -12.6 to -7.0); 1 mg -8.7 mmHg placebo-adjusted (95% CI -11.5 to -5.8). Bax24 24-hour ambulatory systolic: -16.6 vs -2.6 mmHg on placebo, placebo-adjusted -14.0 mmHg (95% CI -17.2 to -10.8).",
+   "safety": "Pooled 12-week label data: hyperkalemia 10.2% (2 mg) and 6.6% (1 mg) vs 2.5% placebo; hypotension 3.6% vs 0.5%; hyponatremia 3.2% vs 0.9%. Potassium above 6.0 mmol/L in 3.0% (2 mg) vs 0.4% placebo in BaxHTN; hyperkalemia led to permanent discontinuation in 1.8% on 2 mg. No boxed warning; potassium and sodium checks before and during treatment; safety and efficacy not established when starting below eGFR 45.",
+   "differentiation": "First to market with AstraZeneca's larger salesforce, a 26-hour half-life and a CKD, primary aldosteronism and heart failure prevention program.",
+   "annualSalesUSDm": 36,
+   "salesYear": "Q3 2026 annualised ($9M in first full quarter, per Mineralys company record; unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1fc1ee7-facc-4099-b3db-a4c1daeaa4be"
+  },
+  {
+   "drug": "vicadrostat",
+   "brand": "",
+   "company": "Boehringer Ingelheim",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Aldosterone synthase inhibitor (BI 690517), developed with empagliflozin",
+   "modality": "Small molecule, oral (given with empagliflozin)",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 outcome trials only: EASi-KIDNEY (primary completion 31 December 2026), EASi-HF Preserved (22 May 2028) and EASi-PROTKT in type 2 diabetes with hypertension and cardiovascular disease (December 2029). No stand-alone hypertension registration trial found.",
+   "dosing": "Oral, once daily, combined with empagliflozin (dose not verified)",
+   "keyTrial": "EASi-KIDNEY (Phase 3, n=8,371, chronic kidney disease, vicadrostat plus empagliflozin vs placebo plus empagliflozin); EASi-PROTKT (Phase 3, n=11,800, type 2 diabetes with hypertension and cardiovascular disease)",
+   "efficacy": "No controlled blood pressure efficacy data verified in this session for a hypertension population (unverified). Development targets kidney and heart outcomes.",
+   "safety": "No verified rates from this session; hyperkalemia and hyponatremia are expected class effects (unverified).",
+   "differentiation": "Positioned as a cardio-renal outcomes drug with an SGLT2 inhibitor that may blunt hyperkalemia, not as a blood pressure add-on.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06531824"
+  },
+  {
+   "drug": "spironolactone",
+   "brand": "Aldactone (generic available)",
+   "company": "Pfizer (brand); many generic makers",
+   "ticker": "PFE",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Non-selective mineralocorticoid receptor antagonist",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "Marketed for decades; generic. Guideline-recommended fourth-line drug in resistant hypertension (label status for resistant disease not checked in this session).",
+   "dosing": "Oral, once or twice daily; 25-50 mg typical add-on dose in resistant hypertension (from memory, unverified)",
+   "keyTrial": "PATHWAY-2 (n=335, crossover, resistant hypertension vs placebo, doxazosin and bisoprolol)",
+   "efficacy": "Home systolic BP 8.70 mmHg lower than placebo (95% CI -9.72 to -7.69), 4.03 mmHg lower than doxazosin and 4.48 mmHg lower than bisoprolol (all P<0.0001).",
+   "safety": "Serum potassium above 6.0 mmol/L on one occasion in 6 of 285 (2.1%) on treatment. Gynecomastia and breast tenderness in men, menstrual irregularity, and hyperkalemia with ACE inhibitors or ARBs and CKD are known effects (from memory, unverified).",
+   "differentiation": "Costs a few dollars a month and shows similar blood pressure lowering to the new aldosterone synthase inhibitors in cross-trial comparison, so the new drugs must justify a large price premium.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Generic, hypertension sales not split (0 is a placeholder)",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=26414968"
+  },
+  {
+   "drug": "aprocitentan",
+   "brand": "Tryvio",
+   "company": "Idorsia Pharmaceuticals Ltd",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Dual endothelin receptor antagonist (ETA/ETB)",
+   "modality": "Small molecule, oral",
+   "status": "Approved",
+   "statusDetail": "FDA approved March 2024 (EU as Jeraygo, June 2024; both dates from memory). On 29 October 2026 Idorsia announced a partnership with investors for a targeted specialist launch.",
+   "dosing": "Oral, 12.5 mg once daily",
+   "keyTrial": "PRECISION (Phase 3, n=730, resistant hypertension on 3+ drugs, vs placebo; 4-week randomised phase, then a long-term phase and a 4-week withdrawal)",
+   "efficacy": "Week 4 office systolic BP -3.8 mmHg vs placebo on 12.5 mg (97.5% CI -6.8 to -0.8) and -3.7 mmHg on 25 mg; 24-hour ambulatory systolic about -4.2 mmHg (12.5 mg) and -5.9 mmHg (25 mg) (from memory, unverified).",
+   "safety": "Edema or fluid retention 9.1% (12.5 mg) vs 2.1% placebo on the label, 18% on 25 mg in PRECISION; anemia 3.7% vs 0%. Boxed warning for embryo-fetal toxicity; liver-test monitoring is part of the label (not confirmed in this session).",
+   "differentiation": "Different mechanism that works regardless of aldosterone status, but with less than half the blood pressure effect of aldosterone-targeted drugs in cross-trial comparison and a boxed pregnancy warning.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Marketed; net sales not confirmed (0 is a placeholder)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfe7a2ee-612c-4aba-834a-d68e6b59a0a6"
+  },
+  {
+   "drug": "zilebesiran",
+   "brand": "",
+   "company": "Alnylam Pharmaceuticals with Roche",
+   "ticker": "ALNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Small interfering RNA that silences hepatic angiotensinogen",
+   "modality": "siRNA, subcutaneous",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 ZENITH cardiovascular outcomes trial (n=11,000) recruiting since 6 September 2025; primary completion 23 September 2030 (estimated), so outcomes data are not expected before late 2030.",
+   "dosing": "Subcutaneous injection, 300 mg once every 6 months in ZENITH (KARDIA-3 used a single dose)",
+   "keyTrial": "KARDIA-3 (Phase 2, n=270 with eGFR 45 or higher, hypertension on 2-4 drugs with high cardiovascular risk, vs placebo); ZENITH (Phase 3 outcomes, vs placebo)",
+   "efficacy": "KARDIA-3 month 3 office systolic BP: -5.0 mmHg vs placebo on 300 mg (95% CI -9.9 to -0.2) and -3.3 mmHg on 600 mg; not significant after multiplicity adjustment. Month 6 office systolic -3.9 mmHg (300 mg); 24-hour ambulatory systolic at month 6 -5.5 mmHg (300 mg) and -7.4 mmHg (600 mg).",
+   "safety": "Hypotension, hyperkalemia and kidney dysfunction occurred, mostly mild or moderate and transient; serious adverse events 3.8% with zilebesiran vs 4.5% placebo. Per-arm rates and discontinuations were not reported in the source used.",
+   "differentiation": "Twice-yearly injection that removes daily-adherence risk, tested in a large outcomes trial; effect on blood pressure so far is smaller than the oral aldosterone synthase inhibitors.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.escardio.org/The-ESC/Press-Office/Press-releases/KARDIA-3-trial-examines-blood-pressure-lowering-effects-of-zilebesiran-in-hypertensive-patients-at-high-cardiovascular-risk"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted change in seated or office systolic blood pressure at week 12 to month 3",
+   "unit": "mmHg",
+   "higherIsBetter": true,
+   "caveat": "Different populations and methods: seated clinic BP (baxdrostat), automated office BP (lorundrostat, company-reported week 12 value that includes a dose-escalation arm), and a Phase 2 single-dose siRNA (zilebesiran). Spironolactone (home BP, crossover) and aprocitentan (week 4) are left out as not comparable; no head-to-head data exist.",
+   "values": [
+    {
+     "drug": "lorundrostat",
+     "value": 11.6,
+     "note": "Launch-HTN week 12, company-reported (week 6 primary endpoint was -9.1 mmHg); unverified"
+    },
+    {
+     "drug": "baxdrostat",
+     "value": 9.8,
+     "note": "BaxHTN 2 mg, week 12 seated systolic (label and NEJM)"
+    },
+    {
+     "drug": "zilebesiran",
+     "value": 5,
+     "note": "KARDIA-3 Phase 2 300 mg, month 3 office systolic; missed significance after multiplicity adjustment"
+    }
+   ]
+  },
+  {
+   "name": "Patients with serum potassium above 6.0 mmol/L during treatment",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Definitions and exposure differ: scheduled visit (lorundrostat, 12 weeks), reported value (baxdrostat, 12 weeks), single occasion in a crossover design (spironolactone, 6-week cycles). Background ACE inhibitor or ARB use and kidney function differ, and Advance-HTN showed 5.3% for lorundrostat, so the ranking is directional only.",
+   "values": [
+    {
+     "drug": "lorundrostat",
+     "value": 1.1,
+     "note": "Launch-HTN 50 mg, 12 weeks (0.6% confirmed on repeat); Advance-HTN 5.3%"
+    },
+    {
+     "drug": "spironolactone",
+     "value": 2.1,
+     "note": "PATHWAY-2, 6 of 285, single occasion"
+    },
+    {
+     "drug": "baxdrostat",
+     "value": 3,
+     "note": "BaxHTN 2 mg, 12 weeks (placebo 0.4%)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "MLYS",
+   "assetId": "lorundrostat-hypertension",
+   "drug": "lorundrostat",
+   "verdict": "Comparable",
+   "summary": "Lorundrostat shows a blood pressure effect in the same range as baxdrostat and lower reported hyperkalemia in Launch-HTN, but it would reach the market about seven months after Baxfendy against a far larger salesforce. The data support a plausible approval on 22 December 2026, and commercial success depends on label terms and on a partner or launch execution.",
+   "efficacyVs": "Placebo-adjusted -9.1 mmHg at week 6 (company-reported -11.6 mmHg at week 12) vs baxdrostat -9.8 mmHg at week 12 and spironolactone -8.7 mmHg on home BP; the three overlap given different methods. Advance-HTN 24-hour ambulatory effect (-7.9 mmHg) is smaller than Bax24 (-14.0 mmHg), though the populations and regimens differ.",
+   "safetyVs": "Potassium above 6.0 mmol/L in 1.1% in Launch-HTN vs 3.0% for baxdrostat 2 mg and a 10.2% hyperkalemia adverse event rate on the Baxfendy label, but Advance-HTN showed 5.3% and the definitions differ. In the 48-week extension 5.9% stopped for adverse events; no label exists yet.",
+   "convenienceVs": "Once-daily oral like Baxfendy and spironolactone. The company cites a shorter half-life than baxdrostat's 26 hours, which could allow faster reversal of hyperkalemia (lorundrostat figure not verified); potassium and sodium monitoring will probably be required on its label too.",
+   "timingAndCommercial": "Baxfendy launched in Q2 2026 at a $10,950 annual list price and, per the Mineralys company record, sold $9M in Q3 2026 with about 12,000 patient starts (unverified). Mineralys owns worldwide rights after the Tanabe buyout, has $624.7M cash into 2028, and has no commercial partner, so it must build a primary-care-facing salesforce or find one. ICER's final report is due 30 November 2026; the company record says ICER rated both drugs 'promising but inconclusive' against generic spironolactone, which I could not confirm.",
+   "whatWouldChangeView": "A label with no potassium-monitoring burden or with eGFR-below-45 data would lift the view to Differentiated; a restrictive label, a delay past 22 December 2026, or a Baxfendy CKD or outcomes win would lower it. A commercial partner or acquirer would reduce execution risk."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "company": "ICER (assesses AstraZeneca and Mineralys)",
+   "drug": "baxdrostat and lorundrostat",
+   "event": "Final Evidence Report and Meeting Summary on baxdrostat and lorundrostat after the 29 October 2026 Midwest CEPAC meeting.",
+   "whyItMatters": "Sets the payer view of price against generic spironolactone ahead of the lorundrostat FDA decision."
+  },
+  {
+   "date": "2027-01-20",
+   "dateLabel": "About Jan 2027 (estimate)",
+   "company": "AstraZeneca",
+   "drug": "baxdrostat (Baxfendy)",
+   "event": "European Commission decision following the November 2026 CHMP positive opinion.",
+   "whyItMatters": "Gives Baxfendy an ex-US launch that lorundrostat cannot match, since Mineralys says it will not launch outside the US alone."
+  },
+  {
+   "date": "2027-02-10",
+   "dateLabel": "Feb 2027 (estimate)",
+   "company": "AstraZeneca",
+   "drug": "baxdrostat (Baxfendy)",
+   "event": "FY2026 results with first full launch-year Baxfendy sales and Q4 trajectory.",
+   "whyItMatters": "Shows whether the $9M Q3 2026 start accelerates and sets the benchmark for lorundrostat's launch."
+  },
+  {
+   "date": "2027-02-25",
+   "dateLabel": "25 Feb 2027",
+   "company": "Idorsia",
+   "drug": "aprocitentan (Tryvio)",
+   "event": "FY2026 results with Tryvio sales after the targeted specialist launch partnership.",
+   "whyItMatters": "Indicates how much room exists for a later-line, non-aldosterone add-on."
+  },
+  {
+   "date": "2027-04-30",
+   "dateLabel": "H1 2027 (estimate after 31 Dec 2026 primary completion)",
+   "company": "Boehringer Ingelheim",
+   "drug": "vicadrostat with empagliflozin",
+   "event": "EASi-KIDNEY Phase 3 (n=8,371) readout.",
+   "whyItMatters": "First large outcomes and hyperkalemia dataset for a second aldosterone synthase inhibitor with an SGLT2 inhibitor; a safety or benefit signal reads across to lorundrostat."
+  },
+  {
+   "date": "2027-07-27",
+   "dateLabel": "Primary completion 27 Jul 2027",
+   "company": "AstraZeneca",
+   "drug": "baxdrostat",
+   "event": "BaxPA Phase 3 primary aldosteronism trial (NCT07007793, n=212) primary completion.",
+   "whyItMatters": "Could add a primary aldosteronism indication that lorundrostat does not pursue."
+  },
+  {
+   "date": "2028-02-24",
+   "dateLabel": "Primary completion 24 Feb 2028",
+   "company": "AstraZeneca",
+   "drug": "baxdrostat plus dapagliflozin",
+   "event": "Phase 3 CKD with high blood pressure trial (NCT06268873, n=2,554, eGFR change primary endpoint) primary completion.",
+   "whyItMatters": "A kidney progression win would extend baxdrostat into CKD, where lorundrostat has only a 59-patient crossover trial."
+  },
+  {
+   "date": "2028-05-22",
+   "dateLabel": "Primary completion 22 May 2028",
+   "company": "Boehringer Ingelheim",
+   "drug": "vicadrostat with empagliflozin",
+   "event": "EASi-HF Preserved Phase 3 heart failure trial (NCT06424288, n=6,712) primary completion.",
+   "whyItMatters": "A heart failure outcome benefit would favor aldosterone synthase inhibitor use with an SGLT2 inhibitor and raise the bar for add-on blood pressure agents."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Baxfendy (baxdrostat) FDA label, DailyMed (revised 8/2026)",
+   "date": "2026.08.07",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1fc1ee7-facc-4099-b3db-a4c1daeaa4be"
+  },
+  {
+   "name": "FDA Novel Drug Approvals for 2026 (Baxfendy 15 May 2026)",
+   "date": "2026.05.15",
+   "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+  },
+  {
+   "name": "AstraZeneca press release, Baxfendy US approval",
+   "date": "2026.05.18",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/Baxdrostat-MNR-2026.html"
+  },
+  {
+   "name": "BaxHTN, NEJM 2025 (PubMed 40888730)",
+   "date": "2025.08.30",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40888730"
+  },
+  {
+   "name": "Bax24, Lancet 2026 (PubMed 41794437)",
+   "date": "2026.03.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41794437"
+  },
+  {
+   "name": "Launch-HTN lorundrostat, JAMA (PubMed 40587141)",
+   "date": "2025.06.30",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=40587141"
+  },
+  {
+   "name": "Mineralys press release index (Stock Titan): Q3 results 4 Nov 2026, Transform-HTN 8 Nov 2026, PDUFA 22 Dec 2026",
+   "date": "2026.11.08",
+   "url": "https://www.stocktitan.net/news/MLYS/"
+  },
+  {
+   "name": "ClinicalTrials.gov lorundrostat studies",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=lorundrostat&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov baxdrostat studies",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=baxdrostat&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov BaxPA NCT07007793",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07007793"
+  },
+  {
+   "name": "ClinicalTrials.gov baxdrostat CKD NCT06268873",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06268873"
+  },
+  {
+   "name": "ClinicalTrials.gov EASi-KIDNEY NCT06531824",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06531824"
+  },
+  {
+   "name": "ClinicalTrials.gov EASi-HF Preserved NCT06424288",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06424288"
+  },
+  {
+   "name": "ClinicalTrials.gov vicadrostat studies (incl. EASi-PROTKT NCT07064473)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=vicadrostat&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov zilebesiran ZENITH NCT07181109",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07181109"
+  },
+  {
+   "name": "Tryvio (aprocitentan) FDA label, DailyMed (revised 8/2026)",
+   "date": "2026.08.20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfe7a2ee-612c-4aba-834a-d68e6b59a0a6"
+  },
+  {
+   "name": "PRECISION aprocitentan, Lancet 2022 (PubMed 36356632)",
+   "date": "2022.11.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=36356632"
+  },
+  {
+   "name": "Idorsia investor news page (TRYVIO/JERAYGO partnership 29 Oct 2026; FY2026 results 25 Feb 2027)",
+   "date": "2026.11.04",
+   "url": "https://www.idorsia.com/investors/news-and-events"
+  },
+  {
+   "name": "PATHWAY-2 spironolactone, Lancet 2015 (PubMed 26414968)",
+   "date": "2015.09.21",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=26414968"
+  },
+  {
+   "name": "ESC press release, KARDIA-3 zilebesiran",
+   "date": "2025.08.30",
+   "url": "https://www.escardio.org/The-ESC/Press-Office/Press-releases/KARDIA-3-trial-examines-blood-pressure-lowering-effects-of-zilebesiran-in-hypertensive-patients-at-high-cardiovascular-risk"
+  },
+  {
+   "name": "ICER assessment page, baxdrostat and lorundrostat for hypertension",
+   "date": "2026.10.29",
+   "url": "https://icer.org/assessment/hypertension-2026/"
+  },
+  {
+   "name": "CDC high blood pressure facts and statistics",
+   "date": "2026.11.25",
+   "url": "https://www.cdc.gov/high-blood-pressure/data-research/facts-stats/index.html"
+  },
+  {
+   "name": "Wikipedia: Baxdrostat (CHMP opinion November 2026)",
+   "date": "2026.11.25",
+   "url": "https://en.wikipedia.org/wiki/Baxdrostat"
+  }
+ ],
+ "researchNotes": "Confirmed this session: Baxfendy FDA approval 15 May 2026 and all label figures (dosing, adverse reaction rates, -9.8 and -8.7 mmHg, 26-hour half-life, eGFR 45 statement); BaxHTN and Bax24 abstracts; Launch-HTN week 6 result and discontinuations; the lorundrostat PDUFA date of 22 December 2026, 4 Nov 2026 Q3 release and 8 Nov 2026 Transform-HTN release (-17.8 mmHg at week 48); Tryvio boxed warning, edema and anemia rates and the week 4 result; PATHWAY-2 and KARDIA-3 figures; vicadrostat, BaxPA, baxdrostat CKD and ZENITH trial records. Not confirmed: Baxfendy Q3 2026 sales ($9M), 12,000 patient starts and the $10,950 list price (AstraZeneca's Q3 PDF could not be read and a search found no sales figure; they come from the Mineralys company record); lorundrostat week 12 (-11.6 mmHg), Advance-HTN and Transform-HTN details beyond the press headline; lorundrostat half-life; Tryvio net sales, approval dates and 24-hour ambulatory and liver-monitoring details; the ICER 'promising but inconclusive' rating (ICER page shows only the 29 Oct 2026 meeting and 30 Nov 2026 final report); the EC decision timing. Cross-trial caveats: blood pressure methods and timepoints differ, potassium definitions differ, so both metrics are directional only. Left out: eplerenone (generic, no verified data), finerenone (no hypertension indication found), dexfadrostat (Damian Pharma; only a completed 35-patient Phase 2 in primary aldosteronism), Chinese entrants (Salubris SAL0140 Phase 2 n=252, Zhejiang Yangli VB19055 Phase 2 n=240, Qilu QLS1410 Phase 1), and CSPC's Chinese generic-style aprocitentan Phase 3, none of which affect the US read. A search summary (not opened) cited Visible Alpha consensus of about $1.3B Baxfendy sales in 2029; it is not used in the record.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": false,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "XXB750 (NPR-1 agonist antibody)",
+    "company": "Novartis",
+    "stage": "Phase 2 (NCT05562934, n=189, resistant hypertension, completed; results posted 24 Oct 2025, JACC 2026)",
+    "why": "Neutral result on 24-hour ambulatory SBP at week 12 (a different endpoint from seated/office SBP); potassium reported only as hyperkalemia adverse events (non-serious, 0-2 patients per arm), not serum K above 6.0."
+   },
+   {
+    "drug": "tonlamarsen (angiotensinogen antisense)",
+    "company": "Kardigan, Inc.",
+    "stage": "Phase 2 (KARDINAL, NCT06864104, 198 randomized, uncontrolled hypertension on 2-5 drugs, JACC 2026)",
+    "why": "Office SBP compared monthly dosing vs a single dose, not vs placebo (difference -0.1 mmHg, no added BP effect); abstract reports no potassium data."
+   },
+   {
+    "drug": "zilebesiran (already in class table)",
+    "company": "Alnylam with Roche",
+    "stage": "Phase 2 (KARDIA-2, NCT05103332, n=663; KARDIA-3, NCT06272487, n=375) and Phase 3 outcomes",
+    "why": "No serum K above 6.0 figure: KARDIA-2 reports hyperkalemia adverse events (5.5% vs 1.8% placebo), a different measure; KARDIA-3 has no posted results on the registry."
+   }
+  ],
+  "dropped": [],
+  "notes": "The drug to beat is spironolactone, which carries a value only on the potassium above 6.0 mmol/L metric (2.1%, PATHWAY-2); the SBP metric has no spironolactone value, so no new benchmark was needed and none was filed. I searched ClinicalTrials.gov and PubMed for Phase 2 aldosterone synthase inhibitors and other novel antihypertensives, plus one web search, and found no unapproved Phase 2 drug outside the class table with a serum potassium above 6.0 figure, so additions is empty. The Chinese aldosterone synthase inhibitors (Salubris SAL0140 NCT07654140, Zhejiang Yangli VB19055 NCT07833098, Qilu QLS1410 NCT07489612 and NCT07927556, InnovStone SYH2072 NCT07911735) are registered Phase 2 trials that are recruiting or not yet recruiting with no results, and vicadrostat has no hypertension Phase 2 data; XXB750 and tonlamarsen were tested only on different endpoints."
+ }
+}

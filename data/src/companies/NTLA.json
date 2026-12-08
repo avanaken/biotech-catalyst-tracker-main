@@ -1,0 +1,673 @@
+{
+ "ticker": "NTLA",
+ "name": "Intellia Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Cambridge, Massachusetts",
+ "website": "https://www.intelliatx.com",
+ "status": "independent",
+ "statusNote": "Independent and listed on Nasdaq. The SEC filing list through 20 Nov 2026 shows no merger, tender-offer or proxy filing; the latest items are an S-3ASR shelf renewal (20 Nov 2026), an 8-K/A refiling the lonvo-z investor deck under Item 7.01 (13 Nov 2026) and a Schedule 13G (10 Nov 2026).",
+ "profile": "clinical_stage",
+ "oneLiner": "Intellia develops one-time in vivo CRISPR gene-editing medicines delivered to the liver by lipid nanoparticle, led by lonvo-z for hereditary angioedema (under FDA review) and nex-z for transthyretin amyloidosis (Phase 3, with Regeneron).",
+ "whyOnList": "The FDA decision on lonvo-z for hereditary angioedema (HAE) is due 10 Mar 2027 under priority review with no advisory committee currently planned; approval would make it the first in vivo CRISPR therapy on the market. The company plans a Q1 2027 US launch, so the price, first patients treated, payer coverage and the first four quarters of sales all fall inside the 18-month window. With a $1.45B market cap, $615M of cash and 31.6% of shares outstanding sold short, the decision and the early launch read are large relative to the equity value.",
+ "therapeuticAreas": [
+  "Hereditary angioedema",
+  "Transthyretin amyloidosis",
+  "In vivo gene editing"
+ ],
+ "market": {
+  "price": 10.31,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1447.1,
+  "sharesBasicM": 140.36,
+  "sharesDilutedM": 146.7,
+  "sharesNote": "Basic: 140,358,512 common shares outstanding at 30 Oct 2026 (Q3 2026 10-Q cover; the S-3ASR filed 20 Nov 2026 repeats the figure). Diluted adds 6.30M unvested restricted stock units counted in full (5.22M service-based, 0.71M market-based, 0.35M performance units vesting 1 Jan 2027 at 0% to 200%). The 5.70M options carry a $36.57 weighted average exercise price (2026 grants at $13.68) and are out of the money at $10.31, so they add about zero by the treasury method. No pre-funded warrants or convertible notes. No equity raised since quarter end: the S-3ASR states 28,925,501 shares issued under the Jefferies at-the-market program through 18 Nov 2026, the same cumulative count as at 30 Sep 2026, with $368.5M of capacity left. Cash at 30 Sep 2026 already includes the $75M OrbiMed term loan drawn 4 Sep 2026 and the April 2026 follow-on (19.26M shares at $10.75, $194.6M net).",
+  "cashUSDm": 614.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 75,
+  "debtNote": "$75M initial term loan under the OrbiMed senior secured facility of up to $400M (matures 4 Sep 2031; interest at the greater of 3.00% or one-month SOFR, plus 6.15%; effective rate 11.1%; carrying value $73.7M; $3.56M exit fee on top). Undrawn at the company's option: $75M if the FDA approves lonvo-z by a set date, three $40M loans on lonvo-z revenue targets, $30M on an equity-raise target, plus an uncommitted $100M. Covenants: $50M minimum liquidity until approval, then a revenue target, a market-cap threshold or cash equal to principal. Operating lease liabilities of $156.4M are excluded; stockanalysis.com's $230M total debt includes them.",
+  "quarterlyOpexUSDm": 129.5,
+  "runwayGuidance": "Existing cash is \"expected to fund its operations at least into 2028\"; the guidance excludes lonvo-z revenue and further term loan draws (Q3 2026 release, 5 Nov 2026).",
+  "ltmRevenueUSDm": 52.9,
+  "consensusPriceTargetUSD": 22.78,
+  "analystRatingSummary": "20 analysts: 9 Strong Buy, 1 Buy, 6 Hold, 2 Sell, 2 Strong Sell; mean target $22.78, median $15.50, range $8 to $61, per stockanalysis.com, Nov 2026. Finviz shows 13 analysts (4 Buy, 5 Hold, 4 Sell) with a $22.53 mean. Recent calls: J.P. Morgan reiterated Sell and moved its target from $8 to $9 (9 Nov 2026); Barclays initiated at Underweight, $8 (6 Oct 2026); Wolfe cut to Underperform, $9 (16 Jul 2026)."
+ },
+ "otherAssetsUSDm": 8,
+ "otherAssetsNote": "Listed equity stake in Kyverna Therapeutics carried at $8.0M fair value at 30 Sep 2026 (10-Q Note 8). Private stakes (SparingVision at $3.5M carrying value; AvenCell, written down by $7.9M in Q3 2026) and any economics on Regeneron's Factor 9 program are not valued.",
+ "thesis": {
+  "bull": [
+   "The FDA approves lonvo-z by 10 Mar 2027 with a label free of heavy monitoring requirements, making it the first in vivo CRISPR therapy and opening a further $75M OrbiMed loan tranche.",
+   "The launch follows the company timeline: first patients treated in months 3 to 6 after approval, most commercial lives covered by months 6 to 9, and the treatment-center network fully active by month 12.",
+   "Durability holds: at least 90% of 32 Phase 1/2 patients were attack-free in each month after year one through up to four years and all were off long-term prophylaxis, which supports a one-time price against about $641K a year of prophylaxis cost.",
+   "HLA-C*05:01 genotyping turns the nex-z liver signal into a screenable risk, and the fully enrolled MAGNITUDE-2 trial (67 patients) reads out on the neuropathy score that patisiran, inotersen, vutrisiran and eplontersen all won on.",
+   "Cash of $615M plus up to $225M of milestone-gated loan tranches and an uncommitted $100M carries the company through the first year of launch without a forced equity raise."
+  ],
+  "bear": [
+   "Uptake of an irreversible gene edit is slow in a market with effective chronic options (Takhzyro, Andembry, Dawnzera, Orladeyo) and an oral bradykinin blocker (deucrictibant) that posted an 83% attack reduction in Phase 3 in September 2026.",
+   "The safety database is small (93 patients at 50 mg, mean follow-up 7.6 months), so the FDA could add monitoring, narrow the label or delay; the nex-z liver death colors how prescribers and payers view the platform.",
+   "The cardiomyopathy opportunity, the largest part of nex-z, weakened after eplontersen missed CARDIO-TTRansform in a population 81% on stabilizers; MAGNITUDE runs about 80% stabilizer background, has no readout guidance and the last public count was just over 650 of about 1,200 patients.",
+   "Quarterly operating expenses of $129.5M against $7.2M of collaboration revenue (the Regeneron technology collaboration ended April 2026) mean continued reliance on the at-the-market program ($368.5M capacity) and on loan tranches gated by approval, revenue and equity-raise targets.",
+   "Sentiment is poor: 31.6% of shares outstanding are sold short, the stock fell 9.8% on Q3 results (5 Nov), 7.5% on the launch-readiness event (12 Nov) and 8.1% the day after, and 4 of 20 analysts rate it Sell."
+  ],
+  "keyDebate": "How many HAE patients who are already well controlled on chronic prophylaxis will choose a one-time, irreversible gene edit, and how quickly will payers and treatment centers let them get it?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-08",
+   "windowEnd": "2026-12-09",
+   "dateLabel": "7-9 Dec 2026",
+   "certainty": "fixed",
+   "event": "23rd Global Cardiovascular Clinical Trialists Forum (Washington, D.C.): Intellia participation listed in the Q3 release; possible nex-z cardiomyopathy discussion",
+   "assetId": "nex-z-attr-cm",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Any detail on MAGNITUDE enrollment pace, HLA genotyping or trial design after the CARDIO-TTRansform miss, with no new liver safety events.",
+   "sourceUrl": "https://www.stocktitan.net/news/NTLA/intellia-therapeutics-announces-third-quarter-2026-financial-results-0lw7d0llcqp3.html"
+  },
+  {
+   "date": "2027-01-11",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "Early Jan 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "2027 strategic priorities and milestone guidance, expected around the J.P. Morgan Healthcare Conference (the 2026 priorities and corporate deck were filed on 9 Jan 2026); first likely venue for MAGNITUDE-2 topline timing and any MAGNITUDE design change",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A dated MAGNITUDE-2 topline window, a MAGNITUDE enrollment count and completion target, launch-readiness detail for lonvo-z, and runway still at least into 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526008307/d15047dex991.htm"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results (2025 results came on 26 Feb 2026): year-end cash, 2027 spending and runway, two weeks before the lonvo-z FDA decision",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Year-end cash near $500M with no at-the-market selling below the current price, runway held at least into 2028, and no change to the 10 Mar 2027 action date.",
+   "sourceUrl": "https://finviz.com/news/323083/intellia-therapeutics-announces-fourth-quarter-and-full-year-2025-financial-results-and-business-updates"
+  },
+  {
+   "date": "2027-03-10",
+   "windowEnd": "2027-03-10",
+   "dateLabel": "10 Mar 2027",
+   "certainty": "fixed",
+   "event": "FDA decision (PDUFA target action date) on the lonvo-z BLA for hereditary angioedema; priority review, no advisory committee currently planned",
+   "assetId": "lonvo-z-hae",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "On-time approval for patients 16 and older with Type I or II HAE, no boxed warning, and liver or long-term monitoring requirements that an outpatient allergy practice can manage.",
+   "sourceUrl": "https://finviz.com/news/389506/intellia-therapeutics-announces-fda-acceptance-of-biologics-license-application-with-priority-review-for-lonvoguran-ziclumeran-lonvo-z-for-hereditary-angioedema-hae"
+  },
+  {
+   "date": "2027-03-22",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "US commercial launch of lonvo-z and price announcement, contingent on approval (company guides a Q1 2027 launch)",
+   "assetId": "lonvo-z-hae",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Launch within weeks of approval, a one-time price that payers accept against about $641K a year of prophylaxis cost, and a named network of authorized treatment centers.",
+   "sourceUrl": "https://www.stocktitan.net/news/NTLA/intellia-therapeutics-announces-third-quarter-2026-financial-results-0lw7d0llcqp3.html"
+  },
+  {
+   "date": "2027-05-06",
+   "windowEnd": "2027-05-14",
+   "dateLabel": "Early May 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: first launch metrics for lonvo-z (prescriptions written, treatment centers activated, early payer policies)",
+   "assetId": "lonvo-z-hae",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Dozens of prescriptions in the first weeks, exception-based approvals already granted, and no label-driven bottleneck at treatment centers.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-13",
+   "dateLabel": "Early Aug 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: first lonvo-z revenue possible (company timeline puts first patients treated in months 3 to 6 after approval)",
+   "assetId": "lonvo-z-hae",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "First patients infused and revenue booked, first written commercial coverage policies, and a growing queue of referred patients.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-12",
+   "dateLabel": "Early Nov 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: first full quarter of lonvo-z sales and payer coverage status (company expects most commercial lives covered by months 6 to 9)",
+   "assetId": "lonvo-z-hae",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Quarterly sales that put 2027 on track for the roughly $90M of product revenue implied by the $119M consensus total, most commercial lives covered, and the first revenue-linked OrbiMed tranche in reach.",
+   "sourceUrl": "https://stockanalysis.com/stocks/ntla/forecast/"
+  },
+  {
+   "date": "2028-02-24",
+   "windowEnd": "2028-03-03",
+   "dateLabel": "Late Feb 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results: first-year lonvo-z sales, 2028 outlook and runway update",
+   "assetId": "lonvo-z-hae",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Sequential growth in patients treated, no safety surprises in commercial use, and runway extended beyond 2028 without a large equity raise.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-12",
+   "dateLabel": "Early May 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Q1 2028 results: month-12 launch read for lonvo-z (company timeline has the treatment network fully activated by months 9 to 12)",
+   "assetId": "lonvo-z-hae",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "A run-rate above 100 patients a year, broad coverage with one-time authorization, and demand from patients on long-term prophylaxis, not only from on-demand users.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm"
+  },
+  {
+   "date": "2028-07-31",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Mid-2028 (estimated; likely just after the tracker window)",
+   "certainty": "estimated",
+   "event": "Topline data from Phase 3 MAGNITUDE-2 of nex-z in hereditary ATTR polyneuropathy (primary endpoint at month 18; enrollment completion announced 4 Nov 2026). The company has given no readout date; ClinicalTrials.gov lists a July 2027 primary completion that does not fit an 18-month endpoint.",
+   "assetId": "nex-z-attrv-pn",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "Statistically significant benefit on the modified neuropathy impairment score at month 18 versus placebo, serum TTR reduction near 90% at day 29, and no Grade 4 liver events in genotyped patients.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06672237"
+  }
+ ],
+ "assets": [
+  {
+   "id": "lonvo-z-hae",
+   "drug": "lonvoguran ziclumeran (lonvo-z)",
+   "brand": "",
+   "codes": "NTLA-2002",
+   "indication": "Prevention of attacks in hereditary angioedema (HAE) Type I or II, patients 16 and older",
+   "modality": "gene editing",
+   "target": "KLKB1 (plasma prekallikrein)",
+   "mechanism": "A one-time intravenous lipid nanoparticle delivers CRISPR/Cas9 to the liver to knock out the KLKB1 gene, permanently lowering plasma kallikrein and bradykinin.",
+   "stage": "Filed",
+   "stageDetail": "Rolling BLA started April 2026; the company announced FDA acceptance with priority review on 8 Sep 2026. The PDUFA date is 10 Mar 2027, the FDA is not currently planning an advisory committee, and the company plans a Q1 2027 US launch.",
+   "designations": "FDA Orphan Drug, Regenerative Medicine Advanced Therapy (RMAT) and Priority Review; EMA PRIME; European Commission Orphan Drug; UK MHRA Innovation Passport",
+   "rights": "Wholly owned worldwide by Intellia. The 2025 10-K says late-stage products may use commercial partners outside the US; no partner or ex-US filing timeline is disclosed.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "US (about 80% of peak sales): rare-disease guide of 65%, less 5 points for treatment-center support and low-volume lipid nanoparticle manufacturing, less 5 points allowance for licensor royalties (rates not found; unverified) = 55%. Ex-US (about 20%): assumed partnered at about a 25% royalty equivalent (BioCryst's European navenibart license pays 18% to 30%). Blend: 0.8 x 55% + 0.2 x 25% = 49%, rounded to 50%.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Patients x price, my estimate; no published consensus peak found. About 7,500 treated US patients (company deck), 65% on long-term prophylaxis. Assume about 200 US patients treated a year at peak (2.7% of the treated pool a year) at a $2.4M net one-time price (about four years of the $641K annual prophylaxis cost) = $480M, plus about $120M ex-US at lower prices. Price is undisclosed; consensus total company revenue for 2027 is $119M (stockanalysis.com).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.4,
+   "yearsToPeak": 5,
+   "loeYear": 2039.2,
+   "loeBasis": "12 years of US biologic reference product exclusivity from an expected March 2027 approval; the 10-K says wholly owned patents, if issued, expire no earlier than 2037. Orphan exclusivity (7 years) ends earlier.",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 85,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed-to-approval base rate is about 90%. The pivotal trial was randomized and placebo-controlled with an 87% attack reduction, all key secondaries met and no serious adverse events in the active arm; review is priority with RMAT and no advisory committee planned. I take 5 points off for a first in vivo CRISPR product with a small safety database (93 patients, mean follow-up 7.6 months), manufacturing review risk for a new modality, and the liver death in the sister nex-z program.",
+   "keyTrial": "HAELO (NCT06634420), Phase 3, n=80 (52 lonvo-z, 28 placebo), randomized 2:1, double-blind, single 50 mg infusion versus placebo, primary endpoint monthly attack rate over weeks 5 to 28; 71% were on long-term prophylaxis at entry.",
+   "efficacy": "Mean monthly attack rate 0.26 versus 2.10 on placebo, an 87% reduction (95% CI 78% to 93%; p<0.0001 per company, P<0.001 in the New England Journal of Medicine). 62% versus 11% were attack-free and therapy-free over the six-month period (p<0.0001); the quality-of-life score improved 17 points more than placebo. In Phase 1/2, at least 90% of 32 patients were attack-free in each month after year one through up to four years and all were off prophylaxis.",
+   "safety": "No serious or Grade 3 or higher adverse events in the HAELO lonvo-z arm (any adverse event: 92% versus 86% on placebo). Across 93 patients at 50 mg: infusion-related reactions 55%, headache 19%, fatigue 18%; two serious events (pulmonary embolism at 12 months in a patient with risk factors; perforated appendicitis at 22 months, judged unrelated). Dosing needs steroid and antihistamine premedication and a 4-hour infusion; no hold was reported on the Phase 3 program.",
+   "evidenceGaps": "Mean follow-up is 7.6 months and only 32 patients have multi-year data, so durability beyond four years and rare late risks of a permanent edit are untested. Liver enzyme data were not in the releases, deck or abstract opened. No head-to-head data against current prophylaxis; the 81% reduction versus prior prophylaxis is a within-patient comparison in 35 patients.",
+   "nextCatalyst": "FDA decision, PDUFA date 10 Mar 2027",
+   "competition": "Chronic prophylaxis is crowded: Takhzyro, Andembry, C1-inhibitor products, Orladeyo ($175M in Q3 2026) and Dawnzera ($37M in Q3 2026, $110M to $120M guided for 2026). Pharvaris's oral deucrictibant posted an 83% attack reduction in Phase 3 in Sept 2026 with a US prevention filing planned for H1 2027; BioCryst expects pivotal navenibart results in Q3 2027. Lonvo-z matches the best attack reduction and is the only one-time option, but it is irreversible and needs an infusion center.",
+   "categoryName": "Hereditary angioedema: long-term prophylaxis",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Takhzyro (lanadelumab, Takeda), Andembry (garadacimab, CSL), Dawnzera (donidalorsen, Ionis), Orladeyo (berotralstat, BioCryst), Haegarda (C1-inhibitor, CSL), Cinryze (C1-inhibitor, Takeda), deucrictibant XR (Pharvaris), navenibart (BioCryst), ADX-324 (ADARx)",
+   "risks": [
+    "Slow uptake of an irreversible edit among patients well controlled on chronic therapy",
+    "Label, monitoring or manufacturing issues at the FDA for a first-in-class product",
+    "Payer pushback on a multi-million-dollar one-time price; coverage may take longer than the 6 to 9 months the company expects",
+    "Late safety findings from long-term follow-up"
+   ],
+   "sources": [
+    {
+     "name": "Intellia: FDA acceptance of lonvo-z BLA with priority review (press release)",
+     "date": "2026.09.08",
+     "url": "https://finviz.com/news/389506/intellia-therapeutics-announces-fda-acceptance-of-biologics-license-application-with-priority-review-for-lonvoguran-ziclumeran-lonvo-z-for-hereditary-angioedema-hae"
+    },
+    {
+     "name": "Intellia investor event deck, Readying Lonvo-z for Patients with HAE (8-K/A Exhibit 99.1, filed 13 Nov 2026)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm"
+    },
+    {
+     "name": "HAELO trial, New England Journal of Medicine 2026;395:1471 (PubMed 42294842)",
+     "date": "2026.06.13",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=42294842"
+    },
+    {
+     "name": "Intellia: additional positive Phase 3 results for lonvo-z (press release)",
+     "date": "2026.06.13",
+     "url": "https://finviz.com/news/361524/intellia-therapeutics-reports-additional-positive-phase-3-results-for-lonvoguran-ziclumeran-lonvo-z-in-patients-with-hereditary-angioedema"
+    },
+    {
+     "name": "Intellia: additional lonvo-z data at ACAAI 2026 (press release)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/NTLA/intellia-therapeutics-presents-additional-positive-clinical-and-tl6wwcvzni5o.html"
+    },
+    {
+     "name": "ClinicalTrials.gov lonvo-z studies (HAELO NCT06634420)",
+     "date": "2026.10.08",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=NTLA-2002&pageSize=20"
+    },
+    {
+     "name": "Pharvaris Q3 2026 results (CHAPTER-3 data, filing plans, 23 Apr 2027 action date for on-demand use)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/PHVS/pharvaris-reports-third-quarter-2026-financial-results-and-provides-kys1vznacslm.html"
+    },
+    {
+     "name": "Ionis Q3 2026 results (Dawnzera sales)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+    },
+    {
+     "name": "BioCryst news index (Orladeyo Q3 2026 sales, navenibart timing and European license terms)",
+     "date": "2026.11.13",
+     "url": "https://www.stocktitan.net/news/BCRX/"
+    }
+   ]
+  },
+  {
+   "id": "nex-z-attr-cm",
+   "drug": "nexiguran ziclumeran (nex-z)",
+   "brand": "",
+   "codes": "NTLA-2001",
+   "indication": "Transthyretin amyloidosis with cardiomyopathy (ATTR-CM)",
+   "modality": "gene editing",
+   "target": "TTR (transthyretin)",
+   "mechanism": "A one-time intravenous lipid nanoparticle delivers CRISPR/Cas9 to the liver to knock out the TTR gene, giving a deep and potentially lifelong drop in serum transthyretin.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 MAGNITUDE is recruiting again after the FDA lifted its clinical hold (imposed 29 Oct 2025; lift announced 2 Mar 2026). The last public count was more than 650 of about 1,200 planned patients, a figure first given in Jan 2026 and repeated in Aug 2026; the Q3 2026 release cites progress without a number, and no data timing is guided.",
+   "designations": "FDA Orphan Drug and RMAT; European Commission Orphan Drug (the company boilerplate does not tie these to one indication)",
+   "rights": "Intellia leads development and commercialization worldwide; Regeneron shares about 25% of development costs and commercial profits and holds a US co-promotion option.",
+   "econType": "profit_share",
+   "netMarginPct": 38,
+   "econNote": "Large cardiology-adjacent launch with an authorized-center model: about 50% steady-state operating margin on worldwide sales, times Intellia's 75% share of profit (Regeneron takes about 25%) = about 38%. Licensor royalties not disclosed in pages opened.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate; no current consensus found. The silencer market is large (Alnylam's Amvuttra sold $1.9B in H1 2026). Assume about 1,250 patients treated a year worldwide at about $1.2M net one-time price. Set below older multi-billion estimates for the HLA-related liver risk, an elderly population and the weaker case for silencers on top of stabilizers.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed approval around the start of 2031; company patents expire no earlier than 2037.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 33,
+   "posApprovalPct": 27,
+   "posBaseRatePct": 50,
+   "posRationale": "Phase 3 base rate is about 50%. TTR lowering is validated in cardiomyopathy by vutrisiran's HELIOS-B, and nex-z lowers TTR by about 90%. I cut to 33% because eplontersen missed CARDIO-TTRansform in a population 81% on stabilizers (29% versus 32% event rate; only the monotherapy subgroup was nominally significant) and MAGNITUDE runs about 80% stabilizer background, the program went from open-label Phase 1 straight to Phase 3, and a patient died after Grade 4 liver injury. Approval at 27% adds benefit-risk scrutiny of a permanent edit in elderly patients.",
+   "keyTrial": "MAGNITUDE (NCT06128629), Phase 3, planned n=1,200, randomized 2:1, double-blind, single 55 mg infusion versus placebo, event-driven composite of cardiovascular death and cardiovascular events with at least 18 months of follow-up.",
+   "efficacy": "No controlled efficacy data yet. In the Phase 1 polyneuropathy cohort (n=36) serum TTR fell 90% at day 28 and 92% through month 24. Phase 1 cardiomyopathy cohort results were not re-verified this session.",
+   "safety": "One MAGNITUDE patient had Grade 4 liver transaminases and raised bilirubin in Oct 2025 and died on 5 Nov 2025 (investigator-reported cause: septic shock from a perforated duodenal ulcer). The FDA held both Phase 3 trials from 29 Oct 2025; the amended protocol adds liver monitoring, short-term steroid guidance and exclusions for liver abnormalities, recent cardiovascular instability and ejection fraction below 25%. Carriers of HLA-C*05:01 (about 12% of roughly 600 samples) had the highest transaminase rises; sites now receive genotyping results.",
+   "evidenceGaps": "No randomized outcome data; the HLA dataset is not yet presented in full; unclear whether the FDA will require genotype exclusion on a label; current enrollment, pace after the hold and any design change after CARDIO-TTRansform are undisclosed.",
+   "nextCatalyst": "2027 priorities in early Jan 2027 (estimated) may bring a MAGNITUDE enrollment, design and timing update; no readout expected before 2029 on my estimate",
+   "competition": "Stabilizers tafamidis and acoramidis are standard, and Alnylam's vutrisiran is the approved silencer with outcome data. Eplontersen missed its cardiomyopathy outcome trial (topline July 2026), and depleter antibodies from AstraZeneca and Novo Nordisk are in Phase 3. Nex-z offers one dose and deeper knockdown but carries a liver safety history the chronic drugs do not.",
+   "categoryName": "ATTR cardiomyopathy: TTR silencers, stabilizers and depleters",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Vyndaqel/Vyndamax (tafamidis, Pfizer), Attruby (acoramidis, BridgeBio), Amvuttra (vutrisiran, Alnylam), nucresiran (Alnylam), Wainua (eplontersen, Ionis/AstraZeneca), ALXN2220 (AstraZeneca), coramitug (Novo Nordisk)",
+   "risks": [
+    "Outcome trial fails on a high-stabilizer background, as eplontersen did",
+    "Further serious liver events or a new clinical hold",
+    "Slow enrollment pushes the readout past 2029 and raises cost",
+    "Label restricted by HLA genotype"
+   ],
+   "sources": [
+    {
+     "name": "Intellia 8-K: FDA lifts MAGNITUDE clinical hold; protocol changes",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526084309/d101756d8k.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06128629 (MAGNITUDE)",
+     "date": "2026.11.04",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06128629"
+    },
+    {
+     "name": "Intellia 2025 Form 10-K (hold, death, Regeneron terms)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526076550/ntla-20251231.htm"
+    },
+    {
+     "name": "Intellia corporate overview, Jan 2026 (more than 650 enrolled; 8-K Exhibit 99.1)",
+     "date": "2026.01.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526008307/d15047dex991.htm"
+    },
+    {
+     "name": "Intellia Q2 2026 earnings call highlights (GuruFocus via Yahoo Finance)",
+     "date": "2026.08.06",
+     "url": "https://finance.yahoo.com/healthcare/articles/intellia-therapeutics-inc-ntla-q2-190337746.html"
+    },
+    {
+     "name": "BioPharma Dive: AstraZeneca, Ionis data spark debate about RNA drugs in ATTR-CM",
+     "date": "2026.08.28",
+     "url": "https://finance.yahoo.com/m/16dfdb18-3419-355b-aaf9-a6d80dc10ec6/astrazeneca%2C-ionis-data-spark.html"
+    },
+    {
+     "name": "BioPharma Dive item on Intellia HLA liver finding",
+     "date": "2026.08.07",
+     "url": "https://finance.yahoo.com/m/916aa283-1a58-3575-bada-0e332c6c462d/%E2%80%98significant%E2%80%99-demand-for.html"
+    },
+    {
+     "name": "10-Q Note 7 Collaborations (Regeneron ATTR reimbursements; XBRL view)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R16.htm"
+    }
+   ]
+  },
+  {
+   "id": "nex-z-attrv-pn",
+   "drug": "nexiguran ziclumeran (nex-z)",
+   "brand": "",
+   "codes": "NTLA-2001",
+   "indication": "Hereditary transthyretin amyloidosis with polyneuropathy (ATTRv-PN)",
+   "modality": "gene editing",
+   "target": "TTR (transthyretin)",
+   "mechanism": "A one-time intravenous lipid nanoparticle delivers CRISPR/Cas9 to the liver to knock out the TTR gene, giving a deep and potentially lifelong drop in serum transthyretin.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 MAGNITUDE-2 completed enrollment (announced 4 Nov 2026; 67 patients per ClinicalTrials.gov, against a target raised from about 50 to about 60 when the FDA lifted the hold on 27 Jan 2026). The primary neuropathy endpoint is at month 18 and no topline date is guided.",
+   "designations": "FDA Orphan Drug and RMAT; European Commission Orphan Drug (the company boilerplate does not tie these to one indication)",
+   "rights": "Intellia leads development and commercialization worldwide; Regeneron shares about 25% of development costs and commercial profits and holds a US co-promotion option.",
+   "econType": "profit_share",
+   "netMarginPct": 41,
+   "econNote": "Rare-disease one-time therapy at about 55% steady-state operating margin on worldwide sales, times Intellia's 75% share of profit (Regeneron takes about 25%) = about 41%. Licensor royalties not disclosed in pages opened.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate; no consensus found. Small, well-served population: assume about 100 patients treated a year worldwide at about $2M net one-time price. Kept separate from the cardiomyopathy line to avoid double counting mixed-phenotype patients.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed approval around the end of 2029 (last patient reaches month 18 about May 2028, topline mid-2028, BLA in H1 2029); company patents expire no earlier than 2037.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate is about 55%. Trial success looks likely (80%): four TTR silencers have won on the same neuropathy score, and nex-z cut TTR 90% with a mean score change of -8.5 in open-label Phase 1. I hold approval at 55% because the FDA must weigh a permanent edit with a Grade 4 liver event and HLA-linked enzyme rises against safe chronic silencers, on a database of about 33 treated Phase 3 patients plus Phase 1.",
+   "keyTrial": "MAGNITUDE-2 (NCT06672237), Phase 3, n=67, randomized 1:1, double-blind, single 55 mg infusion versus placebo; primary endpoints are change in modified neuropathy impairment score (mNIS+7) at month 18 and serum TTR at day 29; optional blinded crossover after month 18.",
+   "efficacy": "Phase 1 (n=36, open label, mean follow-up 27 months): serum TTR down 90% at day 28 and 92% through month 24; mean mNIS+7 change of -8.5 from baseline; disability stage stable or improved in 31 of 33 assessed patients at month 24 (New England Journal of Medicine, Oct 2025). No Phase 3 efficacy data yet.",
+   "safety": "Phase 1: infusion-related reactions in 21 of 36 patients, serious adverse events in 11, one death from cardiac amyloidosis. Program-level: Grade 4 liver injury and death of one cardiomyopathy patient in Oct-Nov 2025 led to a three-month hold on this trial; the amended protocol adds liver monitoring and steroid guidance, and sites now receive HLA genotyping results.",
+   "evidenceGaps": "No placebo-controlled efficacy data; small Phase 3 safety database; full HLA-C*05:01 analysis unpublished; topline timing not guided (ClinicalTrials.gov lists a July 2027 primary completion, verified Oct 2026, which does not fit an 18-month endpoint with enrollment ending in late 2026).",
+   "nextCatalyst": "MAGNITUDE-2 topline, mid-2028 (estimated; 18 months after the last patients enrolled in about Oct 2026, plus analysis time)",
+   "competition": "Amvuttra, Wainua and Onpattro already deliver about 80% or greater TTR knockdown with clean safety records in polyneuropathy. Nex-z offers a single dose and slightly deeper knockdown, so its case rests on convenience and lifetime cost, not on better efficacy.",
+   "categoryName": "Hereditary ATTR polyneuropathy: TTR silencers",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Amvuttra (vutrisiran, Alnylam), Onpattro (patisiran, Alnylam), Wainua (eplontersen, Ionis/AstraZeneca), Tegsedi (inotersen, Ionis), nucresiran (Alnylam), tafamidis (Pfizer, ex-US)",
+   "risks": [
+    "FDA benefit-risk view of liver toxicity where safe chronic silencers exist",
+    "Small market with entrenched competitors limits uptake",
+    "Readout timing unguided and may slip past mid-2028",
+    "Label restricted by HLA genotype"
+   ],
+   "sources": [
+    {
+     "name": "Intellia: MAGNITUDE-2 enrollment complete (press release)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/NTLA/intellia-therapeutics-completes-enrollment-in-phase-3-magnitude-2-nuxx46jjq4vs.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06672237 (MAGNITUDE-2)",
+     "date": "2026.11.05",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06672237"
+    },
+    {
+     "name": "Nex-z Phase 1 in ATTRv-PN, New England Journal of Medicine 2025;393:1375 (PubMed 41002250)",
+     "date": "2025.09.25",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=41002250"
+    },
+    {
+     "name": "Intellia: FDA lifts MAGNITUDE-2 clinical hold (press release)",
+     "date": "2026.01.27",
+     "url": "https://finviz.com/news/288111/intellia-therapeutics-announces-fda-lift-of-clinical-hold-on-magnitude-2-phase-3-clinical-trial-in-attrv-pn"
+    },
+    {
+     "name": "Intellia 2025 Form 10-K (Regeneron 25% cost and profit share)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526076550/ntla-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Intellia Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/ntla-20260930.htm"
+  },
+  {
+   "name": "Intellia Q3 2026 financial results and business updates (press release)",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/NTLA/intellia-therapeutics-announces-third-quarter-2026-financial-results-0lw7d0llcqp3.html"
+  },
+  {
+   "name": "Intellia investor event deck, Readying Lonvo-z for Patients with HAE (8-K/A Exhibit 99.1; latest company presentation opened)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm"
+  },
+  {
+   "name": "Intellia Form S-3ASR (shares outstanding, at-the-market usage through 18 Nov 2026)",
+   "date": "2026.11.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526470525/d150437ds3asr.htm"
+  },
+  {
+   "name": "10-Q Note 10 Debt (XBRL view)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R19.htm"
+  },
+  {
+   "name": "10-Q Note 11 Stock-Based Compensation (XBRL view)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R20.htm"
+  },
+  {
+   "name": "10-Q Note 13 Stockholders' Equity (XBRL view)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R22.htm"
+  },
+  {
+   "name": "10-Q Note 8 Investments and Other Assets (XBRL view)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R17.htm"
+  },
+  {
+   "name": "Intellia Q2 2026 financial results (press release)",
+   "date": "2026.08.06",
+   "url": "https://finviz.com/news/378374/intellia-therapeutics-announces-second-quarter-2026-financial-results-and-business-updates"
+  },
+  {
+   "name": "Intellia Q1 2026 financial results (press release)",
+   "date": "2026.05.11",
+   "url": "https://finviz.com/news/352806/intellia-therapeutics-announces-first-quarter-2026-financial-results-and-business-updates"
+  },
+  {
+   "name": "Intellia Q4 and full-year 2025 results (press release)",
+   "date": "2026.02.26",
+   "url": "https://finviz.com/news/323083/intellia-therapeutics-announces-fourth-quarter-and-full-year-2025-financial-results-and-business-updates"
+  },
+  {
+   "name": "Intellia 2025 Form 10-K",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526076550/ntla-20251231.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Intellia (CIK 1652130)",
+   "date": "2026.11.20",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652130&type=&dateb=&owner=exclude&count=40"
+  },
+  {
+   "name": "StockAnalysis NTLA statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/ntla/statistics/"
+  },
+  {
+   "name": "StockAnalysis NTLA analyst forecast",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/ntla/forecast/"
+  },
+  {
+   "name": "StockAnalysis NTLA price history",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/ntla/history/"
+  },
+  {
+   "name": "Finviz NTLA quote page (headline list, rating changes)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=NTLA"
+  },
+  {
+   "name": "10-Q Note 14 Segment information: R&D by nex-z, lonvo-z and other programs, G&A",
+   "date": "2026-11-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R23.htm"
+  },
+  {
+   "name": "10-Q cash flow statement (operating cash burn, restricted cash)",
+   "date": "2026-11-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R7.htm"
+  },
+  {
+   "name": "Intellia news list (StockTitan): releases 2 Oct to 12 Nov 2026, none after 12 Nov",
+   "date": "2026-11-28",
+   "url": "https://www.stocktitan.net/news/NTLA/"
+  },
+  {
+   "name": "SEC EDGAR 8-K list for Intellia: latest 8-K/A 13 Nov 2026, nothing later",
+   "date": "2026-11-28",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652130&type=8-K&dateb=&owner=exclude&count=20"
+  },
+  {
+   "name": "Bass, Berry and Sims event page (search result only, not opened): J.P. Morgan Healthcare Conference 11 to 14 Jan 2027",
+   "date": "2026-11-28",
+   "url": "https://bassberry.com/events/bbs-connect-at-45th-annual-j-p-morgan-healthcare-conference/"
+  }
+ ],
+ "researchNotes": "Model check: the draft inputs gave $12.53 per diluted share. My one material input change (lonvo-z margin 55% to 50% for partnered ex-US sales) plus a 0.2-year later polyneuropathy launch brings that to about $11.9, roughly 15% above the $10.31 price: lonvo-z about $935M risk-adjusted, nex-z cardiomyopathy about $163M, polyneuropathy about $95M, plus $615M cash, less $75M debt, plus $8M other. The gap is inside the 50% band and I did not tune inputs to the price. The model does not charge platform and corporate spending outside the three lines (operating expenses run about $518M a year), which is why the market sits below the sum; the $22.78 mean target is pulled up by a few high targets (median $15.50).\n\nUnverified or estimated: (1) Lonvo-z price is undisclosed; the $2.4M net price, 200 US patients a year and $120M ex-US are my assumptions, and no published consensus peak was found. (2) Royalties owed to CRISPR licensors were not found (the 10-K text opened describes the Caribou license without rates); I allow 5 margin points. (3) Ex-US partnering for lonvo-z is my assumption based on the 10-K statement that late-stage products may use partners outside the US. (4) All results dates and the early-January priorities update are estimated from 2026 timing; the J.P. Morgan conference date was not checked. (5) Phase 1 cardiomyopathy-cohort data for nex-z, HAELO liver enzyme data, and the litigation items in the draft (BlueAllele patent suit, derivative suit) were not re-verified; the 10-K risk factors also cite a securities class action (Gonzalez) over NTLA-3001. The 10-Q management discussion did not load, so covenant thresholds and dates are not known. (6) AstraZeneca and Novo Nordisk depleter stages are from memory.\n\nConflicts: ClinicalTrials.gov lists primary completion of July 2027 for MAGNITUDE-2 (record verified Oct 2026) and Dec 2027 for MAGNITUDE (verified Mar 2026), which would put both readouts inside the window. I rate the company's silence plus the arithmetic as more credible: MAGNITUDE-2 has an 18-month endpoint and enrolled its last patients in about Oct 2026 (47 were in before the Oct 2025 hold), so full topline is mid-2028 at the earliest; MAGNITUDE's last public count was just over half of 1,200 and management said in Aug 2026 it might change size or follow-up after reviewing CARDIO-TTRansform. Launch timing is \"Q1 2027\" in the Q3 release versus \"first half of 2027\" earlier; I use the later wording. HLA sample count is \"nearly 600\" (BioPharma Dive) versus \"600+\" (call summary). Short interest is 31.6% of shares outstanding (stockanalysis.com) versus 32.9% of float (Finviz). stockanalysis.com total debt of $230M includes $156M of operating leases.\n\nLeft out of asset lines: Regeneron's Factor 9 program for hemophilia B (the co-development agreement with Intellia ended Sept 2024; any remaining milestone or royalty terms were not verified), the hemophilia A agreement (no material spend), AvenCell, Kyverna and ONK cell therapy licenses, and research programs. Contingent payments to Rewrite Therapeutics ($100M on a regulatory approval milestone, per the 10-K) are not modeled. Competitor events to track: FDA action date for Pharvaris's on-demand deucrictibant, 23 Apr 2027; Pharvaris prevention filing, H1 2027; BioCryst pivotal navenibart results, Q3 2027.",
+ "_verified": true,
+ "valueCase": {
+  "whyCheap": "The real reason is mostly arithmetic, not neglect: enterprise value is about $0.9B ($1.45B market cap, less $615M cash and securities, plus $75M debt), roughly the $935M the model gives lonvo-z alone, and the model charges nothing for the roughly $390M a year of non-drug-tied spending (Q3: $51.7M other R&D plus $46.1M G&A, 10-Q Note 14), so the market is netting nex-z against a large burn. On top of that sit a financing overhang (28.9M shares already sold through the at-the-market program, $368.5M of capacity left, a $75M secured term loan, about 5 to 6.5 quarters of cash), safety and uptake doubts for an irreversible edit (the Oct 2025 nex-z Grade 4 liver event and trial hold, a 93-patient lonvo-z database, an undisclosed price), and the eplontersen miss in ATTR cardiomyopathy. The stock fell 9.8% on Q3 results on 5 Nov (G&A $46.1M, net loss $127.5M), 7.8% on 10 Nov and 7.5% after the 12 Nov launch event (no price or treatment-center count given), and 32.9% of the float is short (Finviz, 27 Nov).",
+  "marketFears": [
+   "Slow uptake and payer resistance for an irreversible one-time edit in patients already well controlled on chronic drugs, with the price still undisclosed before the 10 Mar 2027 FDA date",
+   "A narrow label, added liver or long-term monitoring, or delay for the first in vivo CRISPR product, on a safety database of 93 patients at 50 mg (mean follow-up 7.6 months) and a sister-program Grade 4 liver event that ended in death",
+   "The largest nex-z opportunity (cardiomyopathy, MAGNITUDE) is worth little: eplontersen missed on a stabilizer background, enrollment was last given as just over 650 of 1,200 with no timing guided, and the HLA-linked liver signal needs genotyping",
+   "Repeated equity raising at a low price: $129.5M of quarterly operating expense against $7.2M of revenue, $368.5M of at-the-market capacity, and loan tranches tied to approval, revenue and an equity-raise target"
+  ],
+  "closesGap": [
+   {
+    "event": "2027 priorities and milestone guidance around the J.P. Morgan Healthcare Conference (11 to 14 Jan 2027 per a third-party event page; Intellia's own slot is not confirmed): MAGNITUDE and MAGNITUDE-2 timing, launch readiness, runway",
+    "date": "2027-01-11"
+   },
+   {
+    "event": "Q4 and full-year 2026 results and 10-K: year-end cash (about $500M to $510M at the Q3 burn), 2027 spending, runway and any at-the-market sales (date estimated from the 26 Feb 2026 precedent)",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "FDA decision on the lonvo-z BLA (PDUFA target date, priority review, no advisory committee currently planned): label, monitoring requirements, and whether the $75M OrbiMed approval tranche opens",
+    "date": "2027-03-10"
+   },
+   {
+    "event": "US launch of lonvo-z and price announcement (company guides Q1 2027, contingent on approval; the exact day is the record's estimate); the price against about $641K a year of prophylaxis is the key datum",
+    "date": "2027-03-22"
+   },
+   {
+    "event": "FDA action on Pharvaris deucrictibant for on-demand HAE use, the first oral bradykinin-blocker decision, with a prevention filing planned for H1 2027 (date from the record's Pharvaris Q3 source)",
+    "date": "2027-04-23"
+   },
+   {
+    "event": "Q1 2027 results: first launch metrics (prescriptions, treatment centers, early payer policies) (date estimated)",
+    "date": "2027-05-06"
+   },
+   {
+    "event": "Q2 2027 results: first lonvo-z revenue possible and first commercial coverage policies (date estimated)",
+    "date": "2027-08-05"
+   },
+   {
+    "event": "BioCryst navenibart pivotal results (company guides Q3 2027; no day given), a competing twice-yearly or quarterly HAE prophylactic",
+    "date": ""
+   },
+   {
+    "event": "Q3 2027 results: first full quarter of sales against the roughly $90M product revenue implied by 2027 consensus, payer coverage, and any revenue-linked loan tranche (date estimated)",
+    "date": "2027-11-04"
+   },
+   {
+    "event": "Q4 and full-year 2027 results: first-year sales, 2028 outlook, runway and any equity raise (date estimated)",
+    "date": "2028-02-24"
+   },
+   {
+    "event": "Q1 2028 results: month-12 launch read and treatment-network status (date estimated)",
+    "date": "2028-05-04"
+   }
+  ],
+  "trapRisks": [
+   "Overhead and early research are not in the model: non-drug-tied spending runs about $97.8M a quarter (about $391M a year, about $334M excluding stock compensation) against $320M of remaining development cost across the three asset lines, so a single year of that spending ($2.3 to $2.7 per diluted share) exceeds the whole $224M ($1.53 a share) gap to the price, and the model would stay below the price even if half of it were really launch cost already netted in the margins",
+   "Dilution at a low price: the full $368.5M at-the-market capacity is about 36M shares (25% of the 140.4M outstanding) at $10.31, a $500M cumulative raise to reach self-funding is about 48M shares (35%), and the company already issued about 22M shares in 2026 (April follow-on at $10.75, 2.6M at-the-market shares at $13.21)",
+   "Lonvo-z inputs are the record author's own estimates: the one-time price ($2.4M net), 200 US patients a year and $120M ex-US at peak are unverified, the price is undisclosed, and licensor royalty rates were not found",
+   "Cash spent on nex-z cardiomyopathy: about $250M of development cost remains on a 27%-probability asset, and a $100M Rewrite Therapeutics approval milestone is noted in the record but is not modelled and could not be found in the 10-K text I opened",
+   "Secured lender has a first lien on substantially all assets including IP, a $50M minimum-liquidity covenant until approval (afterwards a revenue target, a market-cap threshold or cash equal to the $75M principal), negative covenants on licensing and asset sales, and a change-of-control default; this ranks debt ahead of shareholders and complicates any sale or ex-US partnering",
+   "Open legal items: the BlueAllele patent infringement suit (filed 8 Jul 2024, status not found) and a securities class action and derivative suit noted in the record but not re-verified"
+  ],
+  "financing": "At 30 Sep 2026 cash and securities were $614.8M (including $15.4M restricted cash) against a nine-month operating cash burn of $285.9M (about $95M a quarter) and Q3 operating expense of $129.5M (about $115M excluding $14.4M of stock compensation), rising with the launch; that is about 6.5 quarters at the nine-month average and 5.5 at the Q3 rate, so roughly Q1 to Q2 2028, and about 5 to 6 quarters once the $50M minimum liquidity is held back. The company guides runway at least into 2028 excluding lonvo-z revenue and further loan draws, no going-concern language appeared in the 10-Q notes or the S-3ASR I could open (the 10-Q MD&A text did not load), and the $75M loan matures in Sept 2031 with no convertible notes, so the next need is an equity raise in 2027 around approval and the launch ramp, backed by a $75M approval tranche, $30M tied to an equity raise, and $368.5M of at-the-market capacity. At $10.31 a $250M raise is about 24M shares (17%) and the full at-the-market capacity about 36M (25%); funding through to self-funding would likely take more than one raise, and an approval-day offering at a higher price is the main way to soften that.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The 15% model premium ($11.84 against $10.31, about $224M) is smaller than one year of the roughly $390M of non-drug-tied spending the model leaves out, and the company needs likely 17% to 25% more shares to fund it, so after overhead the model value is below the price. The enterprise value of about $0.9B already equals the risk-adjusted lonvo-z value, which itself rests on an undisclosed price and estimated volumes."
+ },
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "lonvoguran ziclumeran (lonvo-z) for hereditary angioedema",
+  "reason": "Lonvo-z is wholly owned and has a positive randomized, placebo-controlled Phase 3 (HAELO, 87% attack reduction, no serious or Grade 3 or higher adverse events in the active arm, at least 90% of 32 Phase 1/2 patients attack-free each month after year one through up to four years) with priority review and a 10 Mar 2027 FDA date, and the record puts biologic exclusivity near 2039 (not yet approved, so not yet an approved asset). It is not a Franchise because it is a single product in a modest, crowded market (peak $600M on the record's own estimate, an undisclosed price, an irreversible edit) and the second leg, nex-z, has no controlled data and a liver-safety history; it stays above Unproven because the anchor has controlled Phase 3 proof.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "Slow uptake and payer pushback on an irreversible edit against oral and injectable chronic options, including Pharvaris deucrictibant (on-demand FDA action 23 Apr 2027, prevention filing H1 2027) and BioCryst navenibart (pivotal results Q3 2027)",
+   "Platform safety: a liver event or late risk of a permanent edit in lonvo-z or nex-z could trigger a label restriction, clinical hold or loss of prescriber and payer trust across the programs",
+   "Cost and control of the franchise: licensor royalty rates are undisclosed, nex-z profits are shared 25% with Regeneron, a secured lender holds a first lien on the IP, and a funding shortfall could force dilution or disadvantageous partnering of the ex-US rights"
+  ],
+  "checked": true
+ },
+ "_valueCaseDate": "2026-11-28",
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 350,
+  "annualBasis": "Q3 2026 G&A $46.1M plus other R&D $51.7M (10-Q Note 14, via the record's own account of the price) is $97.8M a quarter, about $391M a year. The remaining lonvo-z and nex-z R&D is about $31.7M a quarter (129.5 less 97.8), about $127M a year, which matches the $134M a year the model already charges, so nothing is double counted. I take off only the non-drug share of the $14.4M quarterly stock compensation (about 76%, assuming it falls pro rata), leaving about $348M, rounded to $350M. Launch selling is assumed to sit inside G&A, and no income is offset because the Regeneron collaboration revenue ended in April 2026.",
+  "untilYear": 2029.4,
+  "untilBasis": "The modelled lonvo-z launch is 2027.4 plus two years; the record gives no date for self-funding (only 'about $500M to reach self-funding', which fits this date), so I keep the rule, although lonvo-z margin at that date is only about $100M a year against more than $350M of overhead, so this date is a floor.",
+  "raiseUSDm": 600,
+  "raiseBasis": "Cash opex of ($129.5M less $14.4M stock compensation) x 4 = $460M a year for 2.65 years from 30 Sep 2026 is about $1,220M, plus about $22M of loan interest (11.1% on $75M), less about $66M of lonvo-z margin (60M of sales in year 1 at 20%, 180M in year 2 at 30%), less $615M cash, gives about $561M; adding the $50M minimum-liquidity covenant gives about $610M, rounded to $600M (about 58M shares, 41% of basic, at $10.31). Checks against guidance: $615M at $460M a year lasts to about early 2028, matching 'at least into 2028'; the $75M loan falls due in 2031 and the milestone-gated loan tranches are debt and are not counted; opex is flat though the record says it is rising with the launch, so the risk is on the high side.",
+  "_checkNote": "The colleague's $335M stripped all $57M of stock compensation from the non-drug spend although about a quarter of it belongs to the drugs, so the annual figure rises to about $350M. The raise rises to about $600M because it left out the $50M minimum-liquidity floor, while the self-funding year (2029.4), the 2.65-year horizon and the arithmetic otherwise hold up against the record."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "lonvo-z-hae",
+  "drug": "lonvoguran ziclumeran (lonvo-z)",
+  "indication": "Prevention of attacks in hereditary angioedema (HAE) Type I or II, patients 16 and older",
+  "evidence": "HAELO (NCT06634420) was a randomized 2:1, double-blind, placebo-controlled Phase 3 in 80 patients with HAE Type I or II (52 lonvo-z, 28 placebo; 71% on long-term prophylaxis at entry): the primary endpoint, monthly attack rate over weeks 5 to 28, was 0.26 versus 2.10, an 87% reduction (95% CI 78% to 93%, P<0.001 in the NEJM), and the BLA is the filing built on this pivotal trial. 62% versus 11% were attack-free and therapy-free over the six months (p<0.0001).",
+  "vsStandard": "Lonvo-z matches the best attack reduction in the class (Pharvaris's oral deucrictibant had 83% in Phase 3, Sept 2026) and is the only one-time option, but there is no head-to-head data; the 81% reduction versus prior prophylaxis is a within-patient comparison in 35 patients, and mean follow-up is only 7.6 months.",
+  "mechanism": "The record does not state that an approved drug or human genetics has validated KLKB1 (plasma prekallikrein) knockout in HAE; it lists approved HAE prophylactics (Takhzyro, Andembry, Dawnzera, Orladeyo) as comparators without naming their targets. The mechanism is in effect validated by the HAELO result itself, since lonvo-z permanently lowers plasma kallikrein and bradykinin in the liver.",
+  "path": "Filed: rolling BLA begun April 2026, accepted with priority review on 8 Sep 2026; PDUFA date 10 Mar 2027, FDA not currently planning an advisory committee; FDA Orphan, RMAT, EMA PRIME and UK Innovation Passport designations; company plans a Q1 2027 US launch. The record shows no explicit FDA agreement on the package beyond acceptance and priority review.",
+  "risk": "A first in vivo CRISPR product with a safety database of only 93 patients (mean follow-up 7.6 months) and no liver enzyme data in the sources opened could get a narrow label, added monitoring or a manufacturing-related delay, with the Grade 4 liver event and death in the sister nex-z program colouring the review.",
+  "provesIt": {
+   "event": "FDA decision (PDUFA target action date) on the lonvo-z BLA for HAE: approval would confirm the grade, a complete response letter or a restrictive label would lower it.",
+   "date": "2027-03-10"
+  },
+  "_checkNote": "The grade stands: HAELO is a randomized, double-blind Phase 3 that met its primary endpoint (87% reduction, 80 patients) and the BLA is filed with priority review, so every condition for the top grade is met. I corrected text only: the record does not say an approved drug or genetics validates the mechanism, no agreement on the package beyond acceptance is recorded, and the advisory committee is \"not currently planned\"."
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "id": "pulmonary-arterial-hypertension",
+ "drugToBeat": {
+  "drug": "sotatercept (Winrevair)",
+  "company": "Merck & Co",
+  "why": "It is the only PAH drug with three placebo-controlled trials showing large effects (STELLAR walk distance +41 m, ZENITH and HYPERION clinical-worsening hazard ratios of 0.24), and it is the class sales leader at $694M in Q3 2026."
+ },
+ "incumbentFlaw": "Winrevair is a subcutaneous injection every 3 weeks with hemoglobin and platelet checks before each of the first 5 doses, and it carries bleeding signals: epistaxis 22.1% vs 1.9% and above-normal hemoglobin 53% vs 14% in STELLAR, and GI bleeding 11.6% vs 0% in ZENITH. Its efficacy is also only shown as add-on therapy in WHO class II to IV patients, and its US new-patient starts slipped from more than 1,800 to about 1,600 in Q3 2026.",
+ "scores": [
+  {
+   "drug": "sotatercept (Winrevair)",
+   "company": "Merck & Co",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 5,
+   "note": "STELLAR 6MWD +41 m; ZENITH and HYPERION hazard ratios 0.24; epistaxis 22% and an every-3-weeks injection with blood checks."
+  },
+  {
+   "drug": "ralinepag",
+   "company": "United Therapeutics",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "ADVANCE OUTCOMES clinical worsening hazard ratio 0.45, 6MWD +20.4 m, once-daily oral, but 19% vs 3% adverse-event discontinuation."
+  },
+  {
+   "drug": "treprostinil (inhaled, Tyvaso)",
+   "company": "United Therapeutics",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "TRIUMPH I 6MWD +20 m at 12 weeks; INCREASE (PH-ILD) clinical worsening hazard ratio 0.61; four inhalation sessions a day and cough in 54%."
+  },
+  {
+   "drug": "treprostinil (oral, Orenitram)",
+   "company": "United Therapeutics",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "FREEDOM-EV hazard ratio 0.75 driven by progression only; no 6MWD benefit in the 16-week studies; 19% vs 4% discontinuation; two or three doses a day with food."
+  },
+  {
+   "drug": "treprostinil (injection, Remodulin)",
+   "company": "United Therapeutics",
+   "tracked": true,
+   "efficacy": 1,
+   "safety": 1,
+   "convenience": 1,
+   "evidence": 3,
+   "note": "Registration median 6MWD +10 m vs 0, not conventionally significant; infusion site pain 85%; continuous pump infusion."
+  },
+  {
+   "drug": "selexipag (Uptravi)",
+   "company": "Johnson & Johnson",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "GRIPHON (n=1,156) hazard ratio 0.60 and 6MWD +12 m; twice-daily oral with weekly titration; generics arriving."
+  },
+  {
+   "drug": "treprostinil palmitil inhalation powder (TPIP, Insmed)",
+   "company": "Insmed",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "Phase 2b (n=102) 6MWD +35.5 m and PVR -35% at week 16; once-daily inhaled; Phase 3 reads out no earlier than late 2028."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "A DUE (registry id not verified this session)",
+   "comparison": "Macitentan-tadalafil single pill (Opsynvi) vs macitentan alone vs tadalafil alone, PAH, n=187",
+   "status": "Completed",
+   "readout": "Reported; basis of the March 2024 approval",
+   "result": "Pulmonary vascular resistance fell 29% more than macitentan alone and 28% more than tadalafil alone (both p<0.0001); the label reports no walk-distance or clinical worsening result.",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6945b183-18d3-40de-afd1-c88e33cc1a63"
+  },
+  {
+   "trial": "PHoenix (NCT05825417)",
+   "comparison": "Selexipag vs riociguat in a randomized 2x2 crossover (Part 1), with a single-arm sotatercept extension (Part 2); PAH, n=70 planned, open-label, Sheffield Teaching Hospitals",
+   "status": "Active, not recruiting",
+   "readout": "Primary completion Jan 2028 (estimated)",
+   "result": "Not yet reported. Primary endpoint is right ventricular stroke volume by MRI; sotatercept is not randomized against another drug.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05825417"
+  },
+  {
+   "trial": "NCT07713914",
+   "comparison": "Adding a prostacyclin-pathway drug (inhaled iloprost or selexipag) vs sildenafil dose optimization on background ERA plus sildenafil; PAH, n=196 planned, open-label, University of Sao Paulo",
+   "status": "Recruiting",
+   "readout": "Primary completion Jul 2028 (estimated)",
+   "result": "Not yet reported. Primary endpoint is improvement in COMPERA 2.0 risk category; this is a strategy comparison, not a comparison of two branded competitors.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07713914"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "UTHR",
+   "assetId": "ralinepag-pah",
+   "drug": "ralinepag",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Clinical worsening hazard ratio 0.45 vs 0.60 for selexipag (GRIPHON) and 0.75 for Orenitram, as a once-daily oral with no injection or blood tests; it would be the best oral prostacyclin-pathway drug if approved, but not the best drug in the class.",
+   "against": "sotatercept (Winrevair), whose hazard ratios of 0.16 to 0.24 and walk distance +41 m vs +20.4 m are larger; also selexipag among orals",
+   "proofEvent": "FDA decision on the NDA, which is clouded by the Official Action Indicated status of the API supplier, then launch uptake and label language against Winrevair and generic selexipag.",
+   "proofDate": "2027-06-24",
+   "proofDateLabel": "24 Jun 2027 (PDUFA date)",
+   "whatWouldDisprove": "A complete response letter tied to manufacturing, a label limited to a narrow group, or mortality or hospitalization data that favor placebo; no head-to-head trial against selexipag or sotatercept is registered, so efficacy superiority cannot be proven in the window."
+  },
+  {
+   "ticker": "UTHR",
+   "assetId": "tyvaso-pah-ph-ild",
+   "drug": "treprostinil (inhaled)",
+   "status": "Not a candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "In PAH its walk-distance gain (+20 m at 12 weeks, TRIUMPH I, pre-combination era) is half of Winrevair's +41 m and it has no PAH outcome trial; its real strength is PH-ILD, where it is the only drug with a placebo-controlled trial (INCREASE, clinical worsening hazard ratio 0.61).",
+   "against": "sotatercept (Winrevair) in PAH; no active competitor in PH-ILD yet",
+   "proofEvent": "PH-ILD standing is tested when TPIP (PALM-ILD) and L606 (Re-Spire) read out; the nearer signal is Q4 2026 sales showing how much PH-ILD volume returns after Yutrepia's label removal.",
+   "proofDate": "2028-12-31",
+   "proofDateLabel": "Dec 2028 (PALM-ILD primary completion per registry)",
+   "whatWouldDisprove": "A once-daily inhaled prostacyclin (TPIP) or L606 beating INCREASE-level results in a placebo-controlled PH-ILD trial, or Winrevair-first regimens shrinking inhaled prostacyclin use in PAH."
+  },
+  {
+   "ticker": "UTHR",
+   "assetId": "orenitram-pah",
+   "drug": "treprostinil (oral, extended release)",
+   "status": "Not a candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "No efficacy edge: hazard ratio 0.75 driven by disease progression alone, with no change in hospitalization or mortality, and the 16-week studies on background therapy showed no walk-distance benefit; it competes on being an oral treprostinil.",
+   "against": "sotatercept (Winrevair); also behind selexipag (0.60) and ralinepag (0.45) on cross-trial hazard ratios",
+   "proofEvent": "Generic oral treprostinil entry (Actavis) in the same month as the ralinepag FDA decision.",
+   "proofDate": "2027-06-01",
+   "proofDateLabel": "Jun 2027 (per company record, unverified)",
+   "whatWouldDisprove": "Already disproved on the cross-trial data; only a head-to-head win over selexipag or ralinepag, which is not planned, would reopen it."
+  },
+  {
+   "ticker": "UTHR",
+   "assetId": "remodulin-pah",
+   "drug": "treprostinil (injection)",
+   "status": "Not a candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Parenteral standard for high-risk patients and a generic price floor; registration data show a non-significant +10 m median walk change vs 0 on placebo.",
+   "against": "sotatercept (Winrevair), which showed a death, transplant or hospitalization hazard ratio of 0.24 in the high-risk ZENITH population where Remodulin is used",
+   "proofEvent": "Quarterly sales and real-world data on whether Winrevair-first regimens reduce escalation to parenteral therapy (Q4 2026 results).",
+   "proofDate": "2027-02-26",
+   "proofDateLabel": "Late Feb 2027 (estimated)",
+   "whatWouldDisprove": "Accelerating generic price erosion or evidence that fewer patients escalate to infusion once sotatercept is used earlier."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "selexipag (Uptravi)",
+   "company": "Johnson & Johnson",
+   "why": "Largest oral outcome trial (GRIPHON, n=1,156, hazard ratio 0.60) and an oral option with a published indirect analysis; a Cureus indirect analysis using reconstructed patient data put sotatercept ahead of it (hazard ratio 0.45, unreliable method), and US generics are now at hand."
+  },
+  {
+   "drug": "treprostinil palmitil inhalation powder (TPIP)",
+   "company": "Insmed (Sanofi acquisition announced 24 Nov 2026)",
+   "why": "Once-daily inhaled prostacyclin with a Phase 2b walk gain of +35.5 m and PVR -35%, now in Phase 3 (PALM-PAH, PALM-ILD) with a very large owner; no readout before late 2028."
+  },
+  {
+   "drug": "macitentan-tadalafil (Opsynvi)",
+   "company": "Johnson & Johnson",
+   "why": "Only head-to-head-style active-controlled trial in the class (A DUE) shows lower PVR than either component, and the once-daily single pill is the base layer for initial therapy; it has no walk-distance or outcome claim and a boxed embryo-fetal warning."
+  },
+  {
+   "drug": "seralutinib",
+   "company": "Gossamer Bio",
+   "why": "Inhaled anti-proliferative with a different mechanism, but PROSERA missed its primary endpoint (+13.3 m, p=0.032 vs a 0.025 threshold) and the FDA has not yet accepted the filing."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Winrevair prescribing information (DailyMed)",
+   "date": "2026-10-08",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21693ee2-cd23-4137-ac67-066bb3a4a9b7"
+  },
+  {
+   "name": "Opsynvi prescribing information, A DUE (DailyMed)",
+   "date": "2025-04-14",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6945b183-18d3-40de-afd1-c88e33cc1a63"
+  },
+  {
+   "name": "PHoenix, NCT05825417 (ClinicalTrials.gov)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05825417"
+  },
+  {
+   "name": "Triple therapy vs sildenafil optimization, NCT07713914 (ClinicalTrials.gov)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07713914"
+  },
+  {
+   "name": "LIQ861 transition from selexipag, NCT07759804 (single-arm, ClinicalTrials.gov)",
+   "date": "2026-11-26",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07759804"
+  },
+  {
+   "name": "Sotatercept vs selexipag indirect comparison from reconstructed patient data, Cureus (PubMed)",
+   "date": "2026-02-19",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41727799"
+  },
+  {
+   "name": "Prostacyclin therapies network meta-analysis, Frontiers in Medicine (PubMed)",
+   "date": "2025-10-13",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41158465"
+  },
+  {
+   "name": "Ralinepag ADVANCE OUTCOMES, The Lancet (PubMed abstract)",
+   "date": "2026-07-28",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42520828"
+  },
+  {
+   "name": "United Therapeutics: ralinepag NDA accepted, PDUFA 24 Jun 2027",
+   "date": "2026-08-24",
+   "url": "https://finviz.com/news/384895/united-therapeutics-ralinepag-nda-accepted-by-fda-with-june-2027-decision-date"
+  },
+  {
+   "name": "Tyvaso DPI prescribing information (DailyMed)",
+   "date": "2025-11-20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ddc3d400-bcb3-4b09-aae2-0768b10a5b0f"
+  },
+  {
+   "name": "Orenitram prescribing information (DailyMed)",
+   "date": "2024-11-20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ed2003a-c801-411e-831e-d06079bb0d7c"
+  },
+  {
+   "name": "Remodulin prescribing information (DailyMed)",
+   "date": "2026-07-20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6c80bb38-e8db-4138-9f0d-dbbf9c673185"
+  },
+  {
+   "name": "Uptravi prescribing information (DailyMed)",
+   "date": "2026-06-01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7a23b87-f892-4e2c-8e2e-ebf841220f90"
+  },
+  {
+   "name": "Insmed TPIP Phase 2b topline results in PAH",
+   "date": "2025-06-10",
+   "url": "https://investor.insmed.com/2025-06-10-Insmed-Announces-Positive-Topline-Results-from-Phase-2b-Study-of-Treprostinil-Palmitil-Inhalation-Powder-TPIP-as-Once-Daily-Therapy-in-Patients-with-Pulmonary-Arterial-Hypertension"
+  },
+  {
+   "name": "Gossamer Bio Q3 2026 results and seralutinib NDA status",
+   "date": "2026-11-10",
+   "url": "https://finviz.com/news/420483/gossamer-bio-announces-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "Class record: pulmonary-arterial-hypertension.json (fact-checked, 2026-11-25)",
+   "date": "2026-11-25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=pulmonary+arterial+hypertension&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&query.term=AREA[Phase]PHASE3&pageSize=40"
+  }
+ ],
+ "notes": "No randomized head-to-head trial between two competing branded PAH drugs exists or is registered on ClinicalTrials.gov (searches on sotatercept, selexipag, ralinepag, treprostinil and active-comparator arms); no tracked drug has been tested against Winrevair, so every comparison with the drug to beat is cross-trial. The only direct comparisons are A DUE (combination vs its own components) and two small investigator-led Phase 4 trials reading out 2028. Cross-trial caveats: STELLAR, ADVANCE OUTCOMES, GRIPHON and FREEDOM-EV differ in background therapy, follow-up and event definitions (ADVANCE counts prostacyclin initiation as clinical worsening); TRIUMPH I and Remodulin data predate combination therapy; Tyvaso is a median at peak. Indirect evidence is thin: a Cureus analysis of reconstructed patient data reports sotatercept vs selexipag hazard ratio 0.45 (95% CI 0.29 to 0.70) but excludes ZENITH, and the placebo-hazard figures as relayed in the fetched abstract are internally inconsistent, so treat it as unverified and low quality. The Frontiers in Medicine network meta-analysis (32 studies) covers prostacyclins only and ranks selexipag best on clinical worsening (risk ratio 0.62); it excludes ralinepag and sotatercept. No published network meta-analysis including ralinepag was found. Unverified this session: A DUE registry id, the COMMODITIES trial (NCT07245680, tadalafil plus ambrisentan vs monotherapy, primary completion 2029; strategy trial, not scored as a head-to-head), selexipag discontinuation rate, Orenitram generic dates, and the ralinepag supplier status (company record). Scores are judgments within this class and the evidence-grade labels use the stated definitions strictly.",
+ "_challenged": false,
+ "_changes": []
+}

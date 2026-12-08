@@ -1,0 +1,270 @@
+{
+ "id": "lgmd2i-r9",
+ "name": "Limb-girdle muscular dystrophy 2I/R9",
+ "area": "Neuromuscular",
+ "definition": "LGMD2I/R9 is a recessive muscular dystrophy caused by mutations in the FKRP gene, which impairs glycosylation of alpha-dystroglycan and causes progressive hip and shoulder girdle weakness, loss of walking, respiratory decline and cardiomyopathy. The class covers FKRP-targeted drugs and other limb-girdle programs that inform the comparison.",
+ "epidemiology": "BridgeBio estimates about 7,000 people in the US and Europe have LGMD2I/R9 or other addressable alpha-dystroglycanopathies. It has identified about 500 genetically confirmed US patients and says 2,000 to 3,000 more US patients still need diagnosis. All limb-girdle dystrophies together affect roughly 2 to 10 per 100,000 people (Wikipedia, unverified against a primary source).",
+ "standardOfCare": "Until 23 Nov 2026 no drug was approved for any limb-girdle muscular dystrophy, and care was supportive: physiotherapy, bracing and mobility aids, respiratory support, and cardiac monitoring and heart-failure treatment. Welgemda (ribitol) is now the first approved therapy for LGMD2I/R9 in patients weighing at least 30 kg. FKRP gene therapies are in Phase 1 or Phase 1/2.",
+ "standardOfCareShort": "Welgemda (ribitol) approved; supportive care otherwise",
+ "marketSize": "No LGMD drug had sales before Welgemda launched in Nov 2026, so current class sales are zero. The list price is about $983,500 a year (BioPharma Dive); analysts expect peak sales above $1 billion, and T.D. Cowen estimates up to $1.5 billion globally.",
+ "unmetNeed": "Welgemda has only 12 months of controlled data, no data in patients under 12 or under 30 kg, and an untested payer path at about $1 million a year. Patients with other LGMD subtypes and those who need a one-time fix still have no approved option.",
+ "drugs": [
+  {
+   "drug": "ribitol",
+   "brand": "Welgemda",
+   "company": "BridgeBio Pharma, Inc. (via ML Bio Solutions)",
+   "ticker": "BBIO",
+   "tracked": true,
+   "trackedTicker": "BBIO",
+   "mechanism": "Oral substrate for the FKRP glycosylation pathway; drives residual mutant FKRP activity and restores alpha-dystroglycan glycosylation (FDA says the mechanism is not fully known)",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "FDA traditional approval 23 Nov 2026 (PDUFA was 27 Nov 2026) with a Rare Pediatric Disease Priority Review Voucher; immediate US launch; EMA filing planned 1H 2028",
+   "dosing": "Oral granules mixed in water, twice daily; FORTIFY used 9 g or 12 g twice daily by body weight (label dosing unverified)",
+   "keyTrial": "FORTIFY (NCT05775848), Phase 3, n=112, ages 12-60, genetically confirmed LGMD2I/R9, randomized 2:1 versus placebo",
+   "efficacy": "At 12 months versus placebo: 100-meter timed test 0.27 m/s faster (p<0.0001); forced vital capacity 4.89 points of predicted better (p=0.0071); North Star score 2.6 points better (nominal p=0.0001); creatine kinase down 82%. The primary endpoint (North Star at 36 months) reads out in late 2027 or early 2028.",
+   "safety": "Diarrhea was the most common reaction with no severe or serious cases; stomach pain, nausea, joint pain, indigestion, flu and flatulence also listed (rates not disclosed). No discontinuations for adverse reactions; label warnings not verified because the label was not on DailyMed on 25 Nov 2026.",
+   "differentiation": "First and only approved LGMD therapy, an oral drug with placebo-controlled functional, respiratory and biomarker benefit.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026 (launch)",
+   "sourceUrl": "https://www.stocktitan.net/news/BBIO/welgemda-tm-bbp-418-ribitol-receives-traditional-approval-as-the-3xtwxicnldfl.html"
+  },
+  {
+   "drug": "AB-1003 (formerly LION-101)",
+   "brand": "",
+   "company": "AskBio (Bayer)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAV vector delivering a functional FKRP gene to muscle",
+   "modality": "AAV gene therapy",
+   "status": "Phase 2",
+   "statusDetail": "Phase 1/2 (NCT05230459) active, not recruiting; primary completion Dec 2028 (estimated); no efficacy data disclosed in sources checked",
+   "dosing": "Single intravenous infusion (dose levels not disclosed)",
+   "keyTrial": "NCT05230459, Phase 1/2, n=9 adults with LGMD2I/R9, randomized placebo-controlled dose escalation then adaptive Part 2",
+   "efficacy": "No efficacy results posted or found.",
+   "safety": "Primary endpoint is safety over 52 weeks; no safety results posted or found.",
+   "differentiation": "One-time systemic FKRP replacement from a large sponsor, but far behind Welgemda and unproven in efficacy.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05230459"
+  },
+  {
+   "drug": "ATA-100 (formerly GNT0006)",
+   "brand": "",
+   "company": "Atamyo Therapeutics",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAV9 vector carrying the FKRP gene",
+   "modality": "AAV9 gene therapy",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1/2-style dose-escalation (NCT05224505) completed primary phase Feb 2025; long-term follow-up to Sep 2029; no results posted",
+   "dosing": "Single intravenous infusion at 9.0E+12 or 2.7E+13 vg/kg",
+   "keyTrial": "NCT05224505, Phase 1, n=6 ambulatory patients aged 16 and over, open-label dose escalation, no comparator",
+   "efficacy": "No efficacy results posted or found in sources opened.",
+   "safety": "Primary endpoint is safety through 12 months; no results posted. Patients with AAV9 antibodies or cardiomyopathy were excluded.",
+   "differentiation": "The first FKRP gene therapy in the clinic, but excludes AAV9-antibody-positive patients and cardiomyopathy.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05224505"
+  },
+  {
+   "drug": "bidridistrogene xeboparvovec (SRP-9003)",
+   "brand": "",
+   "company": "Sarepta Therapeutics, Inc.",
+   "ticker": "SRPT",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAVrh74 vector delivering the beta-sarcoglycan gene (LGMD2E/R4, a different subtype; read-across for gene therapy safety and regulation)",
+   "modality": "AAV gene therapy",
+   "status": "Phase 3",
+   "statusDetail": "EMERGENE Phase 3 (NCT06246513) primary completion Mar 2025; no BLA submission confirmed as of Nov 2026; BioSpace reported a clinical hold on Sarepta LGMD programs from Jul 2025, current status unverified",
+   "dosing": "Single intravenous infusion plus prophylactic oral glucocorticoid",
+   "keyTrial": "EMERGENE (NCT06246513), Phase 3, n=17, ambulatory and non-ambulatory LGMD2E/R4, open-label single arm",
+   "efficacy": "Beta-sarcoglycan expression at day 60 increased 43.4% in ambulatory and 23.9% in non-ambulatory patients (primary endpoint met per BioSpace, Oct 2025; unit unverified).",
+   "safety": "More than 40% of patients had adverse events suggestive of acute liver injury, none judged related to treatment per BioSpace (Oct 2025).",
+   "differentiation": "The most advanced limb-girdle gene therapy, but for LGMD2E, not FKRP, and regulatory timing is unclear.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://www.biospace.com/drug-development/sareptas-not-done-with-gene-therapy-yet-as-lgmd-asset-yields-promising-data"
+  },
+  {
+   "drug": "ATA-200",
+   "brand": "",
+   "company": "Atamyo Therapeutics",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAV vector delivering the gamma-sarcoglycan gene (LGMDR5/2C; a different subtype)",
+   "modality": "AAV gene therapy",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1 (NCT05973630) dosed a fourth patient Feb 2026; primary completion 30 Oct 2026; company reports promising early results without published numbers",
+   "dosing": "Single intravenous infusion",
+   "keyTrial": "NCT05973630, Phase 1, n=4, LGMDR5, open-label",
+   "efficacy": "No numbers disclosed in sources opened.",
+   "safety": "No data disclosed in sources opened.",
+   "differentiation": "Informs how Atamyo's platform performs, but does not compete in FKRP disease.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05973630"
+  }
+ ],
+ "metrics": [],
+ "trackedAssessments": [
+  {
+   "ticker": "BBIO",
+   "assetId": "ribitol-lgmd2i-r9",
+   "drug": "ribitol (Welgemda)",
+   "verdict": "Differentiated",
+   "summary": "Welgemda is the first and only approved limb-girdle therapy, with placebo-controlled gains in walking speed, lung function and North Star score at 12 months. Gene therapies for FKRP disease are in early trials with no efficacy data, so competition is years away. The open questions are 36-month durability, use in children, and payer coverage at about $983,500 a year.",
+   "efficacyVs": "No approved competitor exists. Versus placebo, 100-meter timed test was 0.27 m/s faster and forced vital capacity about 5 points better at 12 months; gene therapies have no efficacy readouts, and SRP-9003 (LGMD2E) is not comparable.",
+   "safetyVs": "Oral dosing with mostly mild gastrointestinal events and no discontinuations for adverse reactions, versus gene therapies that carry AAV risks such as liver injury (over 40% with liver-injury-type events in Sarepta's EMERGENE). Label warnings not yet verified.",
+   "convenienceVs": "Twice-daily oral solution mixed in water, taken for life, versus one-time intravenous gene therapy that needs AAV antibody screening and steroids.",
+   "timingAndCommercial": "It launches with no competitor and a priority review voucher that BridgeBio can sell. BridgeBio has about 500 identified US patients and targets 100 on therapy by end-2027; analysts model over $1 billion in peak sales, and the first sales print is expected about 23 Feb 2027.",
+   "whatWouldChangeView": "A weak 36-month North Star result (late 2027 or early 2028), restrictive payer coverage, a safety signal in the final label, or positive efficacy from an FKRP gene therapy would lower the rating."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-06-30",
+   "dateLabel": "2027 (estimated)",
+   "company": "Sarepta Therapeutics",
+   "drug": "bidridistrogene xeboparvovec (SRP-9003)",
+   "event": "Possible BLA filing or clarity on FDA clinical hold and regulatory path for LGMD2E/R4; no date announced.",
+   "whyItMatters": "A first gene therapy approval for any limb-girdle subtype would set the regulatory template for FKRP gene therapies."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "1H 2027 (estimated)",
+   "company": "Atamyo Therapeutics",
+   "drug": "ATA-100",
+   "event": "Further dose-escalation or long-term follow-up data in LGMDR9 (study follow-up runs to Sep 2029); timing not announced.",
+   "whyItMatters": "First human efficacy signal for an FKRP gene therapy would test Welgemda's position among patients wanting a one-time treatment."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "2027 (estimated)",
+   "company": "Atamyo Therapeutics",
+   "drug": "ATA-200",
+   "event": "Follow-up data from the LGMDR5 Phase 1 (primary completion 30 Oct 2026).",
+   "whyItMatters": "Shows whether Atamyo's platform delivers clinical benefit, which affects confidence in its FKRP program."
+  },
+  {
+   "date": "2027-11-30",
+   "dateLabel": "Nov 2027 (estimated)",
+   "company": "Peking University First Hospital",
+   "drug": "BBM-L101",
+   "event": "Primary completion of Phase 1 in LGMD2D/R3 (NCT07874516).",
+   "whyItMatters": "Adds read-across on gene therapy in limb-girdle disease, but not in FKRP."
+  },
+  {
+   "date": "2028-05-31",
+   "dateLabel": "By May 2028",
+   "company": "AskBio (Bayer)",
+   "drug": "AB-1003",
+   "event": "Part 2 of the Phase 1/2 could start; the record lists primary completion Dec 2028 and no data are public.",
+   "whyItMatters": "The best-funded FKRP gene therapy rival would first show efficacy after 2028, leaving Welgemda uncontested through the forecast window."
+  }
+ ],
+ "sources": [
+  {
+   "name": "BridgeBio press release: Welgemda receives traditional approval",
+   "date": "2026.11.23",
+   "url": "https://www.stocktitan.net/news/BBIO/welgemda-tm-bbp-418-ribitol-receives-traditional-approval-as-the-3xtwxicnldfl.html"
+  },
+  {
+   "name": "BioPharma Dive: FDA approves BridgeBio muscular dystrophy drug",
+   "date": "2026.11.23",
+   "url": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/"
+  },
+  {
+   "name": "ClinicalTrials.gov FORTIFY NCT05775848",
+   "date": "2026.09.09",
+   "url": "https://clinicaltrials.gov/study/NCT05775848"
+  },
+  {
+   "name": "BridgeBio press release: FDA acceptance and priority review of NDA",
+   "date": "2026.05.27",
+   "url": "https://www.stocktitan.net/news/BBIO/bridge-bio-announces-fda-acceptance-and-priority-review-of-nda-for-x5hkoyh8ngpe.html"
+  },
+  {
+   "name": "BridgeBio press release: BBP-418 cardiac results",
+   "date": "2026.10.05",
+   "url": "https://www.stocktitan.net/news/BBIO/bbp-418-demonstrates-potential-to-be-disease-modifying-therapy-jz9k96r5fp3i.html"
+  },
+  {
+   "name": "BridgeBio J.P. Morgan 2026 update (2.6-point North Star benefit)",
+   "date": "2026.01.12",
+   "url": "https://www.stocktitan.net/news/BBIO/bridge-bio-announces-commercial-progress-program-updates-and-2026-kp79gf6kbs6h.html"
+  },
+  {
+   "name": "ClinicalTrials.gov AB-1003 NCT05230459",
+   "date": "2026.08.26",
+   "url": "https://clinicaltrials.gov/study/NCT05230459"
+  },
+  {
+   "name": "ClinicalTrials.gov ATA-100 NCT05224505",
+   "date": "2025.10.01",
+   "url": "https://clinicaltrials.gov/study/NCT05224505"
+  },
+  {
+   "name": "ClinicalTrials.gov SRP-9003 EMERGENE NCT06246513",
+   "date": "2026.03.02",
+   "url": "https://clinicaltrials.gov/study/NCT06246513"
+  },
+  {
+   "name": "BioSpace: Sarepta LGMD asset yields promising data",
+   "date": "2025.10.15",
+   "url": "https://www.biospace.com/drug-development/sareptas-not-done-with-gene-therapy-yet-as-lgmd-asset-yields-promising-data"
+  },
+  {
+   "name": "Atamyo Therapeutics site (ATA-200 status)",
+   "date": "2026.05.01",
+   "url": "https://www.atamyo.com/"
+  },
+  {
+   "name": "Ribitol first-in-human pharmacokinetics study, Clin Pharmacol Drug Dev (PMID 42530151)",
+   "date": "2026.01.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42530151/"
+  }
+ ],
+ "researchNotes": "Welgemda figures come from the company record and the 23 Nov 2026 press release; the label was not on DailyMed (searches for ribitol and Welgemda returned nothing), so warnings, label dosing and adverse-event rates are unverified. The 9 g or 12 g twice daily dosing is from ClinicalTrials.gov, not the label, and weight cutoffs were not found. The press release gives forced vital capacity benefit as 4.89 points; the company record says about 5. FORTIFY enrolled ages 12-60 while the label covers adults and children weighing at least 30 kg. No like-for-like metric exists for at least 3 drugs (competitors are Phase 1 or in different subtypes), so metrics are left empty. SRP-9003 current regulatory status after the July 2025 hold is unverified; the BioSpace figures are from Oct 2025 and the beta-sarcoglycan unit is unclear. Sarepta Q1-Q3 2026 releases did not mention LGMD. ATA-100 and AB-1003 have no public efficacy numbers in sources opened; AskBio parent ticker left blank. Catalyst dates for Sarepta, Atamyo and AskBio are placeholders for undated events. Left out: SRP-9004 and other Sarepta LGMD programs (status unverified), BBM-L101 beyond a catalyst, and corticosteroids (off-label, no controlled FKRP data). Sales are zero because Welgemda launched after approval on 23 Nov 2026.",
+ "_verified": false,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "Change from baseline in North Star Assessment for Limb-girdle Muscular Dystrophy (NSAD) total score, placebo-adjusted: 2.6 points (NSAD total score, higher = better function) (Ribitol (Welgemda, BBP-418), FORTIFY Phase 3, NCT05775848: 2.6-point NSAD benefit relative to placebo at 12 months (interim analysis; company release 12 Jan 2026; 9 g or 12 g twice daily by body weight per registry; analysed n not disclosed, 112 enrolled, randomized 2:1). FDA traditional approval 23 Nov 2026.)",
+  "notComparable": [
+   {
+    "drug": "PF-06252616 (domagrozumab, anti-myostatin)",
+    "company": "Kennedy Krieger Institute (lead sponsor), Pfizer collaborator",
+    "stage": "Phase 1b/2 open-label, n=19 LGMD2I, completed Jan 2019 (NCT02841267)",
+    "why": "No NSAD or North Star measure in the record; open-label non-randomized dose cohorts (5, 20 and 40 mg/kg IV) with no placebo arm; posted results are 10-meter walk/run time in seconds, FVC in liters, 2-minute walk distance, TUG and MRC strength, all different endpoints."
+   },
+   {
+    "drug": "Prednisone, weekly (WSiMD)",
+    "company": "Northwestern University",
+    "stage": "Phase 2 open-label single-arm, n=20 (limb-girdle and Becker), completed Mar 2022 (NCT04054375)",
+    "why": "NSAD is a secondary outcome and is the Northstar Assessment for Dysferlinopathy (a different instrument). Posted result is an absolute mean of 18.4 at baseline and 18.6 at 6 months (n=16 analysed), with no placebo arm, no change score, mixed LGMD subtypes, and a generic off-label steroid at 1 mg/kg or 0.75 mg/kg weekly."
+   },
+   {
+    "drug": "SRP-9004 (patidistrogene bexoparvovec)",
+    "company": "Sarepta Therapeutics",
+    "stage": "Phase 1/2, n=6 LGMD2D, completed Mar 2019 (NCT01976091)",
+    "why": "Different subtype (LGMD2D); open-label dose cohorts with no placebo; posted results are safety and 6-minute walk change in a few patients (-66.0 m, 2 analysed, and +29.0 m, 1 analysed), no NSAD."
+   },
+   {
+    "drug": "ATYR1940",
+    "company": "aTyr Pharma",
+    "stage": "Phase 1/2 in LGMD2B and FSHD, n=18, completed Oct 2016 (NCT02579239)",
+    "why": "Different LGMD subtype (LGMD2B, not FKRP); open-label dose escalation with no placebo-control group (a single placebo lead-in infusion only); posted results are safety and percent change in manual muscle testing at week 14, no NSAD."
+   }
+  ],
+  "dropped": [],
+  "notes": "No metric in the class record carried a drug-to-beat value, so NSAD total score versus placebo at 12 months is set as the benchmark (ribitol 2.6 points; NSAD is the FORTIFY primary-endpoint instrument, although the registry primary is at 36 months). The 100-meter timed test (0.27 m/s) and FVC (about 5 points of predicted, confirmed as a roughly 5% difference in the approval release) are alternative ribitol measures not used as the benchmark. Re-checked now: the 2.6-point figure, 12-month timepoint, interim label and absence of a p-value and n in the 12 Jan 2026 release; the nominal-significance wording in the 23 Nov 2026 approval release; FORTIFY registry design (Phase 3, 2:1, 112 enrolled, 9 g or 12 g twice daily, ages 12-60, over 30 kg, primary NSAD at 36 months, last update 9 Sep 2026). Edits from the draft: metric name aligned with the registry and release wording; 'placebo-adjusted' flagged as implied by 'relative to placebo'; prednisone NSAD identified as the dysferlinopathy version and the unverified 19 LGMD / 1 Becker split and 'not an active program' claim removed; SRP-9004 walk-test detail corrected; ATYR1940 posted results now opened (no NSAD); the class and PubMed search source entries and unverified dates were removed because they were not opened in this check. No Phase 2 drug with a placebo-controlled NSAD result was found among the checked records, and the BBP-418 Phase 2 (NCT04800874) is the drug to beat itself, so there are no additions or values for existing drugs. The AB-1003 and ATA-100 gene therapies have no efficacy data per the class record and were not re-opened."
+ }
+}

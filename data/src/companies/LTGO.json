@@ -1,0 +1,450 @@
+{
+ "ticker": "LTGO",
+ "name": "Latigo Biotherapeutics Inc.",
+ "exchange": "Nasdaq Global Select Market",
+ "hq": "Thousand Oaks, California",
+ "website": "https://latigobio.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found: the stocktitan.net and finviz.com headline lists (latest items 23-24 Nov 2026) and the SEC filing index (latest 8-K 5 Nov 2026, Items 2.02, 5.02, 9.01) show none. IPO priced 6 Aug 2026 at $18.00 and began trading 7 Aug. Todd N. Smith replaced Nima Farzan as CEO on 5 Nov 2026; Farzan stays as strategic advisor through 2027.",
+ "profile": "clinical_stage",
+ "oneLiner": "Clinical-stage company developing oral non-opioid pain drugs that block the NaV1.8 sodium channel, led by onzotrigine in Phase 3 for acute postoperative pain.",
+ "whyOnList": "The stock trades at $13.73, 24% below the $18.00 IPO price, with $401M of cash against a $910M market cap (enterprise value about $509M), and four Buy-rated analysts average a $52.25 target. The decisive events are the 2H 2027 toplines for the Phase 3 bunionectomy trial, the open-label safety trial and the LTG-321 Phase 2 osteoarthritis trial, then a likely new drug application (NDA) in 1H 2028. On corrected inputs the model value (about $10 a share) sits below the price, so the cheap screen does not hold up.",
+ "therapeuticAreas": [
+  "Pain",
+  "Neurology"
+ ],
+ "market": {
+  "price": 13.73,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 910.3,
+  "sharesBasicM": 66.3,
+  "sharesDilutedM": 73.6,
+  "sharesNote": "Basic: 66,299,347 common shares at 2 Nov 2026 per the Q3 10-Q cover (includes the full 22.08M-share IPO with greenshoe and 41.16M shares from preferred conversion). Diluted adds about 7.3M by the treasury method at $13.73: about 9.62M options at a $3.51 average strike (9,852,834 at 31 Mar 2026 per the 424B4, less 227,989 exercised in 2026) give about 7.16M, and 240,107 options at $8.16 give about 0.10M. The 533,013 IPO-date options at $18.00 are out of the money and excluded. Post-IPO grants, RSUs and the exact 30 Sep 2026 option balance were not retrievable (the 10-Q text fetched was truncated before the equity note), so the diluted count is an estimate. No pre-funded warrants were found, and the 2026 convertible notes already converted into 1,957,755 shares at the IPO. No financing since quarter end; cash is the 30 Sep 2026 balance sheet figure.",
+  "cashUSDm": 401.2,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "The 2026 convertible notes (net proceeds $34.8M) converted into 1,957,755 shares at the IPO, so no balance remains. The $1.19M that stockanalysis.com labels total debt is an operating lease liability ($0.705M current, $0.483M non-current), not borrowings, so debt is 0. No shelf registration or at-the-market program found in the SEC filing index.",
+  "quarterlyOpexUSDm": 22.9,
+  "runwayGuidance": "Management expects cash to fund current operating plans into 2029 (Q3 2026 press release, 5 Nov 2026). The 10-Q says the prior going-concern doubt has been alleviated and cash covers at least 12 months.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 52.25,
+  "analystRatingSummary": "4 Buy/Outperform (Goldman Sachs $73, Jefferies $50, Guggenheim $50, Leerink $36), 0 Hold, 0 Sell; mean target $52.25, median $50, per stockanalysis.com, Nov 2026"
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "No royalty interests, listed stakes or priority review vouchers. The preclinical next-generation NaV1.8 inhibitor LTG-418 is left out of value.",
+ "thesis": {
+  "bull": [
+   "The abdominoplasty Phase 2b (NEJM, 30 Jul 2026) and an approved class drug (Journavx, suzetrigine) support the mechanism; a Phase 3 on the same endpoint (SPID48 vs placebo, abdominoplasty difference +62.08, p<0.001) would likely be positive.",
+   "The FDA said, per the 424B4, that the abdominoplasty trial may count as one of two pivotal trials, so the bunionectomy trial plus a safety study could support an NDA in 1H 2028 and an approval around 2029.",
+   "Onzotrigine beat hydrocodone/acetaminophen numerically on pain (SPID48 185 vs 164) with 52% of patients needing no rescue opioid; the Phase 3 adds a more potent oxycodone/acetaminophen arm, and an opioid-sparing claim would differentiate it in a very large postoperative market.",
+   "$401M cash funds the Phase 3 program and the filing into 2029 with no debt, so no financing is needed before the 2H 2027 data.",
+   "Journavx revenue was $58.3M in Q3 2026 (3x the $19.6M in Q3 2025) on over 750,000 prescriptions, and Vertex expects gross-to-net to normalize to the mid-50% range by mid-2027, which would show the class can sell."
+  ],
+  "bear": [
+   "Journavx sales conversion is weak: Q3 gross-to-net ran about 76-78% per Latigo management, Vertex called sequential revenue only slightly better than flat and said the Street is disappointed. A second NaV1.8 entrant in 2029 faces the same payer drag.",
+   "The bunionectomy Phase 3 is powered against placebo only; the 80-patient oxycodone/acetaminophen arm cannot support a superiority claim, so a win on placebo may leave little commercial differentiation.",
+   "LTG-321 has no efficacy data in patients and the class record in chronic pain is thin (Vertex's diabetic neuropathy Phase 2 showed about a 2-point pain score drop with no placebo arm); placebo response in osteoarthritis pain is high.",
+   "The CEO was replaced three weeks ago with no stated reason, 43.1M shares carry registration rights against a free float of 21.6-29.5M, and the 180-day lock-up expires in early February 2027.",
+   "The third-molar Phase 2 (250 patients, with a suzetrigine arm) finished Aug 2025 and its results were not in the prospectus or any release read."
+  ],
+  "keyDebate": "Can a second NaV1.8 pill that beats placebo and matches an opioid in a 48-hour trial earn a large share of postoperative pain when the first one is still struggling to convert prescriptions into net revenue?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "2H 2026 (guided; start not yet announced)",
+   "certainty": "guided",
+   "event": "Onzotrigine single-arm open-label Phase 3 safety trial starts (Q3 release, 5 Nov 2026: on track to initiate; the bunionectomy trial started 23 Nov 2026).",
+   "assetId": "onzotrigine-acute-pain",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Initiation announced by year end, building the safety database needed for the NDA.",
+   "sourceUrl": "https://www.stocktitan.net/news/LTGO/latigo-biotherapeutics-reports-third-quarter-2026-financial-results-ezleo2kbl8fw.html"
+  },
+  {
+   "date": "2026-12-24",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "4-24 Dec 2026 (registry dates)",
+   "certainty": "estimated",
+   "event": "LTG-321 itraconazole drug-interaction study (28 healthy volunteers) runs 4-24 Dec 2026 per ClinicalTrials.gov NCT07915947 (not yet recruiting on 28 Nov); the company may not announce the result separately.",
+   "assetId": "ltg-321-knee-osteoarthritis-pain",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "No clinically meaningful rise in LTG-321 exposure, so no CYP3A4 contraindication (Journavx carries one).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07915947"
+  },
+  {
+   "date": "2027-02-02",
+   "windowEnd": "2027-02-03",
+   "dateLabel": "About 2-3 Feb 2027 (180 days after the Aug 2026 prospectus)",
+   "certainty": "guided",
+   "event": "IPO lock-up expiry: directors, officers and substantially all holders agreed not to sell for 180 days after the prospectus date (Goldman Sachs, Jefferies and Leerink may release early). 43.1M shares carry registration rights against a free float of 21.6-29.5M.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Pre-IPO holders (Westlake, Foresite, 5AM, Blue Owl) hold their shares and the stock absorbs the supply without a sharp drop.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526340329/d38775d424b4.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "Mid-2027 (Vertex guidance; Vertex IR said 1H 2027 at the UBS conference)",
+   "certainty": "guided",
+   "event": "Read-through: Vertex reports two 12-week Phase 3 suzetrigine trials in diabetic peripheral neuropathy (placebo-controlled, one with a pregabalin arm), the first large chronic-pain test of a NaV1.8 inhibitor; VX-993 Phase 2 in the same disease also reads out mid-2027.",
+   "assetId": "ltg-321-knee-osteoarthritis-pain",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Statistically significant pain score reduction vs placebo at 12 weeks, showing NaV1.8 blockade works in chronic pain.",
+   "sourceUrl": "https://www.stocktitan.net/news/VRTX/vertex-reports-third-quarter-2026-financial-tr6cum559bql.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "Onzotrigine Phase 3 bunionectomy topline (about 480 patients; onzotrigine 200 vs oxycodone/acetaminophen 80 vs placebo 200; primary endpoint SPID48 vs placebo; powered against placebo only).",
+   "assetId": "onzotrigine-acute-pain",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "SPID48 vs placebo at p<0.05 with an effect similar to abdominoplasty (about +60 points on the time-weighted sum), numerical parity or better vs oxycodone/acetaminophen, and clean safety.",
+   "sourceUrl": "https://www.stocktitan.net/news/LTGO/latigo-biotherapeutics-initiates-phase-3-bunionectomy-trial-of-qy76dvhd0zay.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "Onzotrigine open-label Phase 3 safety trial topline (company guided 2H 2027 for both Phase 3 trials; size and duration not disclosed).",
+   "assetId": "onzotrigine-acute-pain",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Adverse event and discontinuation rates in line with the Phase 2b (no new signal beyond pyrexia and presyncope) and enough exposure for NDA filing.",
+   "sourceUrl": "https://www.stocktitan.net/news/LTGO/latigo-biotherapeutics-reports-second-quarter-2026-financial-results-k86axrlprj0r.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "LTG-321 Phase 2 knee osteoarthritis topline (about 120 patients, within-patient crossover, once daily, vs placebo).",
+   "assetId": "ltg-321-knee-osteoarthritis-pain",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "Clear, statistically significant pain reduction vs placebo (roughly 1 point or more on a 0-10 scale) with a tolerable profile, supporting a Phase 3 start.",
+   "sourceUrl": "https://www.stocktitan.net/news/LTGO/latigo-biotherapeutics-reports-third-quarter-2026-financial-results-ezleo2kbl8fw.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "After the 2H 2027 readouts (estimated)",
+   "certainty": "estimated",
+   "event": "Equity raise or partnership to fund a larger commercial build: management said at the Guggenheim conference (10 Nov 2026) it would consider fundraising after the osteoarthritis and bunionectomy readouts.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "A raise priced at or above $13.73 after positive Phase 3 data, with limited discount.",
+   "sourceUrl": "https://stockanalysis.com/stocks/ltgo/transcripts/795729-3rd-annual-guggenheim-healthcare-innovation-conference/"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "1H 2028 (estimated; no company guidance)",
+   "certainty": "estimated",
+   "event": "Onzotrigine NDA submission (inferred from 2H 2027 toplines plus NDA-enabling studies; management gave no filing date at the Jefferies or Guggenheim conferences).",
+   "assetId": "onzotrigine-acute-pain",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "NDA submitted with the abdominoplasty and bunionectomy trials as the two pivotal studies and the open-label safety database.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526340329/d38775d424b4.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "onzotrigine-acute-pain",
+   "drug": "onzotrigine",
+   "brand": "none yet",
+   "codes": "LTG-001",
+   "indication": "Moderate-to-severe acute postoperative pain",
+   "modality": "small molecule",
+   "target": "NaV1.8 (voltage-gated sodium channel)",
+   "mechanism": "Oral selective NaV1.8 inhibitor that blocks pain signalling in peripheral pain-sensing neurons without opioid receptor activity.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 bunionectomy trial (about 480 patients) started 23 Nov 2026 with topline guided for 2H 2027; a single-arm open-label Phase 3 safety trial is guided to start in 2H 2026 with topline also 2H 2027.",
+   "designations": "FDA Fast Track for acute pain (granted 18 Feb 2025, per the 424B4)",
+   "rights": "Wholly owned worldwide; in-licensed from the Lieber Institute for Brain Development (royalties on net sales: tiered low- to mid-single-digit percent for a sole product, low-single-digit for a joint product; low-double-digit share of sublicensing income). No sales force yet; management is building a commercial team and did not discuss partnering.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Wholly owned primary-care-scale drug: 45% pre-tax operating margin on worldwide end-market sales (guide 40-55; heavy gross-to-net drag seen with Journavx) minus about 3 points for the Lieber royalty (low- to mid-single-digit range, midpoint used; which tier applies to onzotrigine is not disclosed) = 42.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate: about 4 million US courses a year at about $200 net per course. The net price is anchored on Journavx: Q3 2026 revenue $58.3M on over 750,000 prescriptions is about $78 net per script at a 76-78% gross-to-net discount, and Vertex expects gross-to-net to normalize to the mid-50% range by mid-2027 (about $200 net on a $450 14-day list price). Management cites about 250 million pain scripts and 80 million US adults with osteoarthritis or acute pain. Journavx ran at about $233M annualised in Q3 2026, 21 months after launch. The draft used $250 net per course (above Journavx's realised and normalised net) for $1.0B; no consensus peak estimate was found (stockanalysis.com estimates are paywalled).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 7,
+   "loeYear": 2042,
+   "loeBasis": "Unverified. Patent expiry is not disclosed in the 424B4 text read. Assumed composition-of-matter filing about 2021-22 (20-year term to 2041-42); patent term extension is capped at 14 years from approval (about 2043 for a 2029 approval). A new chemical entity also gets 5 years of exclusivity to about 2034, so the patent governs.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 55,
+   "posRationale": "Base 55% for Phase 3 to approval. Adjusted up: the mechanism is validated by an approved drug, the Phase 3 uses the same SPID48 endpoint as a strong controlled Phase 2b, and the FDA said abdominoplasty may count as one of two pivotal trials. Adjusted down: a different surgical model (bunionectomy), the undisclosed third-molar Phase 2, the May-Nov 2024 clinical hold, and a first-time sponsor NDA. 70% x about 93% for safety database and filing x about 92% for review = about 60.",
+   "keyTrial": "Phase 3 bunionectomy (not yet on ClinicalTrials.gov): randomized, double-blind, placebo- and active-controlled, n about 480 (onzotrigine 200 at 450 mg load then 300 mg every 12 hours; oxycodone/acetaminophen 5/325 mg every 6 hours 80; placebo 200), 48-hour treatment then 14 days of safety follow-up, primary endpoint SPID48 vs placebo, powered against placebo only. Supporting trial: Phase 2b abdominoplasty NCT07102459, n=343, 1:1:1:1 to high dose, low dose, hydrocodone/acetaminophen 5/325 mg, placebo.",
+   "efficacy": "Abdominoplasty Phase 2b (NEJM 395:454-464, 30 Jul 2026): SPID48 least-squares means 185.30 high dose, 161.05 low dose, 164.08 hydrocodone/acetaminophen, 123.22 placebo; difference vs placebo +62.08 high dose (p<0.001), +37.82 low dose (p=0.003), +40.86 hydrocodone/acetaminophen (p not stated in the abstract). No rescue opioid in 52% vs 22% on placebo (p<0.001); rescue use 11.00 vs 18.35 morphine milligram equivalents (p=0.01). At 24 hours, 36% of high-dose patients had over 70% pain reduction vs 24% on hydrocodone and 13% on placebo (exploratory, Q3 release).",
+   "safety": "Abdominoplasty high dose vs placebo: pyrexia 7% vs 2% and presyncope 6% vs 1%; discontinuation rates were not reported in the abstract and were not retrieved elsewhere. The FDA said, per the 424B4, that no further clinical or nonclinical studies are currently required on dependency risk. The IND was on clinical hold from May to Nov 2024 for insufficient nonclinical data.",
+   "evidenceGaps": "Third-molar Phase 2 (NCT06774625, n=250, includes a suzetrigine arm, primary endpoint SPID 0-12) completed Aug 2025 with no results posted or disclosed. High-dose vs hydrocodone superiority was not reported as tested. No data beyond 48 hours; long-term safety rests on the open-label trial. The Phase 3 oxycodone arm (80 patients) is not powered for comparison. Patent expiry unverified.",
+   "nextCatalyst": "Phase 3 bunionectomy topline, 2H 2027 (about 1 Oct 2027 as the window midpoint); open-label safety trial start in December 2026.",
+   "competition": "Vertex's Journavx (suzetrigine) is the only approved NaV1.8 drug and the main rival; Latigo management positions onzotrigine on faster onset and no drug-drug interactions. Generic opioid combinations, NSAIDs and long-acting local anesthetics (Exparel, Zynrelef) hold most postoperative use. Vertex also has VX-993 in Phase 2 for diabetic neuropathy and NaV1.7 programs in preclinical work.",
+   "categoryName": "Acute postoperative pain: non-opioid oral analgesics",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Journavx (suzetrigine, Vertex), hydrocodone/acetaminophen (generic), oxycodone/acetaminophen (generic), ibuprofen and ketorolac (generic NSAIDs), Exparel (bupivacaine liposome, Pacira), Zynrelef (bupivacaine/meloxicam, Heron), tramadol (generic)",
+   "risks": [
+    "Phase 3 wins on placebo but does not separate from oxycodone/acetaminophen, leaving weak differentiation.",
+    "Payer coverage and gross-to-net drag cap net price, as seen with Journavx.",
+    "The NDA needs a sufficient safety database from a sponsor with no prior filing; third-party manufacturing and CMC could slip the date.",
+    "Launch needs a sales force or partner not yet in place, so launch could cost more or yield less than modelled."
+   ],
+   "sources": [
+    {
+     "name": "Phase 3 bunionectomy initiation press release",
+     "url": "https://www.stocktitan.net/news/LTGO/latigo-biotherapeutics-initiates-phase-3-bunionectomy-trial-of-qy76dvhd0zay.html",
+     "date": "2026.11.23"
+    },
+    {
+     "name": "Latigo Q3 2026 results press release (open-label trial, oxycodone arm, runway)",
+     "url": "https://www.stocktitan.net/news/LTGO/latigo-biotherapeutics-reports-third-quarter-2026-financial-results-ezleo2kbl8fw.html",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "NEJM: Phase 2b Trial of a NaV1.8 Inhibitor for Acute Pain (PubMed 42526026)",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42526026",
+     "date": "2026.07.30"
+    },
+    {
+     "name": "Latigo 424B4 prospectus (FDA interactions, Lieber license, Fast Track, clinical hold, lock-up)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526340329/d38775d424b4.htm",
+     "date": "2026.08.07"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06774625 (third molar)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06774625",
+     "date": "2026.05.22"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07102459 (abdominoplasty)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07102459",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "Vertex Q3 2026 results (Journavx revenue, DPN timing)",
+     "url": "https://www.stocktitan.net/news/VRTX/vertex-reports-third-quarter-2026-financial-tr6cum559bql.html",
+     "date": "2026.11.02"
+    },
+    {
+     "name": "Latigo Jefferies conference transcript (oxycodone arm powering, gross-to-net)",
+     "url": "https://stockanalysis.com/stocks/ltgo/transcripts/795756-jefferies-global-healthcare-conference/",
+     "date": "2026.11.16"
+    }
+   ]
+  },
+  {
+   "id": "ltg-321-knee-osteoarthritis-pain",
+   "drug": "LTG-321",
+   "brand": "none yet",
+   "codes": "LTG-321",
+   "indication": "Chronic musculoskeletal pain, starting with knee osteoarthritis",
+   "modality": "small molecule",
+   "target": "NaV1.8 (voltage-gated sodium channel)",
+   "mechanism": "Oral once-daily selective NaV1.8 inhibitor aimed at chronic peripheral pain.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 (about 120 patients, within-patient crossover, placebo-controlled) enrolling at sites in Denmark per the Q2 release; topline guided for 2H 2027; no efficacy data yet.",
+   "designations": "None disclosed",
+   "rights": "Wholly owned worldwide; Lieber Institute license terms as for onzotrigine (rates unverified for this compound).",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Same basis as onzotrigine: 45% operating margin on worldwide end-market sales for a wholly owned primary-care-scale drug minus about 3 points for the Lieber royalty = 42.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "My estimate: about 400,000 treated US patients (about 1% of 33 million adults with osteoarthritis) at about $3,000 net a year, a chronic price well below Journavx's daily-dosing price. Discounted from the first-pass $1.5B because generic NSAIDs, duloxetine and injections cap price and NaV1.8 has no proven chronic-pain efficacy. No consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 7,
+   "loeYear": 2044,
+   "loeBasis": "Unverified. Assumes a composition-of-matter filing about 2023-24 (20-year term to 2043-44); patent expiry was not found in the filings read.",
+   "remainingDevCostUSDm": 280,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posRationale": "Base about 10% for Phase 2 to approval in neurology and pain. No efficacy data yet, high placebo response in osteoarthritis pain, and the only chronic-pain data for the class (Vertex diabetic neuropathy Phase 2, about 2 points on the pain scale with no placebo arm) are modest; the acute-pain precedent only partly transfers. A within-patient crossover design raises the odds of detecting an effect, so Phase 2 success is set at 35%.",
+   "keyTrial": "Phase 2 knee osteoarthritis (not on ClinicalTrials.gov as of 28 Nov 2026): randomized, double-blind, placebo-controlled, within-patient crossover, n about 120, once-daily dosing, sites in Denmark.",
+   "efficacy": "No efficacy data reported. Phase 1 single and multiple ascending dose study (NCT07110610, 112 healthy participants) completed Mar 2026; management cited about 95% target-site inhibition in preclinical work.",
+   "safety": "No safety data disclosed beyond Phase 1 completion; a drug-interaction study with itraconazole is registered to run 4-24 Dec 2026.",
+   "evidenceGaps": "No efficacy in patients, no dose-response, no chronic-dosing safety, no Phase 3 plan, and no ClinicalTrials.gov registration of the Phase 2.",
+   "nextCatalyst": "Phase 2 knee osteoarthritis topline, 2H 2027 (about 1 Oct 2027); Vertex diabetic neuropathy Phase 3 read-through mid-2027.",
+   "competition": "Knee osteoarthritis pain is treated with generic NSAIDs, duloxetine (Cymbalta, Eli Lilly) and intra-articular steroids (Zilretta, Pacira); tanezumab (Pfizer/Eli Lilly) did not win FDA approval. No NaV1.8 drug is approved for chronic pain; Vertex's diabetic neuropathy Phase 3 reads out mid-2027.",
+   "categoryName": "Osteoarthritis pain: chronic non-opioid analgesics",
+   "categoryArea": "Neurology",
+   "categoryComparators": "NSAIDs (generic: celecoxib, naproxen), duloxetine (Cymbalta, Eli Lilly), Zilretta (triamcinolone ER, Pacira), suzetrigine (Journavx, Vertex; diabetic neuropathy Phase 3, not osteoarthritis), tanezumab (Pfizer/Eli Lilly; not approved), lorecivivint (Biosplice)",
+   "risks": [
+    "Placebo response masks drug effect in osteoarthritis pain.",
+    "NaV1.8 may not work in chronic pain with central components.",
+    "A Phase 3 chronic-dosing program is costly (about $250M+) for a company of 66 employees (unverified headcount)."
+   ],
+   "sources": [
+    {
+     "name": "Latigo Q3 2026 results press release (LTG-321 status)",
+     "url": "https://www.stocktitan.net/news/LTGO/latigo-biotherapeutics-reports-third-quarter-2026-financial-results-ezleo2kbl8fw.html",
+     "date": "2026.11.05"
+    },
+    {
+     "name": "Latigo Q2 2026 results press release (Denmark sites, 120 patients)",
+     "url": "https://www.stocktitan.net/news/LTGO/latigo-biotherapeutics-reports-second-quarter-2026-financial-results-k86axrlprj0r.html",
+     "date": "2026.09.03"
+    },
+    {
+     "name": "ClinicalTrials.gov LTG-321 studies (NCT07110610, NCT07915947)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Latigo&pageSize=30",
+     "date": "2026.11.28"
+    },
+    {
+     "name": "Vertex UBS conference transcript (DPN Phase 3 timing, placebo caution)",
+     "url": "https://stockanalysis.com/stocks/vrtx/transcripts/795516-ubs-global-biopharma-conference-2026/",
+     "date": "2026.11.16"
+    },
+    {
+     "name": "Latigo Guggenheim conference transcript (LTG-321 plans, financing)",
+     "url": "https://stockanalysis.com/stocks/ltgo/transcripts/795729-3rd-annual-guggenheim-healthcare-innovation-conference/",
+     "date": "2026.11.10"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q, quarter ended 30 Sep 2026 (cover, balance sheet, liquidity)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526448582/ltgo-20260930.htm",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "Latigo Q3 2026 results press release",
+   "url": "https://www.stocktitan.net/news/LTGO/latigo-biotherapeutics-reports-third-quarter-2026-financial-results-ezleo2kbl8fw.html",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "CEO transition press release",
+   "url": "https://www.stocktitan.net/news/LTGO/latigo-biotherapeutics-announces-ceo-transition-to-support-the-ooa26y0j62sv.html",
+   "date": "2026.11.05"
+  },
+  {
+   "name": "IPO pricing press release ($18.00, 19.2M shares)",
+   "url": "https://www.stocktitan.net/news/LTGO/latigo-biotherapeutics-announces-pricing-of-upsized-345-6-million-7sblcu2gsiqd.html",
+   "date": "2026.08.06"
+  },
+  {
+   "name": "Latigo 424B4 prospectus",
+   "url": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526340329/d38775d424b4.htm",
+   "date": "2026.08.07"
+  },
+  {
+   "name": "Latigo Q2 2026 results press release",
+   "url": "https://www.stocktitan.net/news/LTGO/latigo-biotherapeutics-reports-second-quarter-2026-financial-results-k86axrlprj0r.html",
+   "date": "2026.09.03"
+  },
+  {
+   "name": "Evercore conference announcement (fireside chat 30 Nov 2026)",
+   "url": "https://www.stocktitan.net/news/LTGO/latigo-biotherapeutics-to-participate-in-the-9th-annual-evercore-9ffhel493pjg.html",
+   "date": "2026.11.24"
+  },
+  {
+   "name": "stockanalysis.com LTGO analyst forecast",
+   "url": "https://stockanalysis.com/stocks/ltgo/forecast/",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "finviz.com LTGO quote and headlines",
+   "url": "https://finviz.com/quote.ashx?t=LTGO",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "stockanalysis.com LTGO statistics",
+   "url": "https://stockanalysis.com/stocks/ltgo/statistics/",
+   "date": "2026.11.27"
+  },
+  {
+   "name": "SEC EDGAR filings index (CIK 0002056611)",
+   "url": "https://data.sec.gov/submissions/CIK0002056611.json",
+   "date": "2026.11.28"
+  }
+ ],
+ "researchNotes": "VALUATION CHECK. Corrected inputs give onzotrigine about $0.37B rNPV (peak $0.8B, 42% margin, launch 2029.5, 60% approval, 12% discount rate) and LTG-321 about -$0.02B (10% x about $0.6B present value, less its risk-weighted $280M development spend). Equity value is about $0.75B including $401M cash and no debt, or about $10.2 per diluted share (73.6M) against $13.73, about 26% below the price. This is my hand scaling of the harness read-out (draft model: $12.01 a share), not a rerun. The model ignores corporate overhead (G&A $5.4M a quarter and rising with launch preparation), which would lower value further.\n\nCHANGES FROM THE DRAFT. Peak sales $1.0B became $0.8B because the draft's $250 net per course was above Journavx's realised net (about $78 a script in Q3 2026) and its normalised net (about $200). Phase 3 success 75% became 70% and approval 63% became 60% (new surgical model, undisclosed third-molar Phase 2, 2024 hold). Launch 2029.4 became 2029.5 (a standard 12-month NDA review from an April 2028 filing). Added the open-label safety trial topline (2H 2027) and a post-readout financing event. The lock-up is now confirmed at 180 days after the prospectus date. The draft's 'Journavx roughly flat' was wrong against the reported $58.3M in Q3 2026 vs $19.6M a year earlier; 'five weeks' since the CEO change was three weeks. Removed the unsupported '27 million procedures a year' and '52 vs 83 minutes to relief' claims.\n\nANALYST GAP NOT CLOSED. Four analysts rate the stock Buy/Outperform with a mean target of $52.25 (range $36-73), about $3.8B on 73.6M shares. My model cannot get there without a peak near $3B or more for onzotrigine and a higher probability. Analyst models are paywalled. Goldman Sachs, Jefferies and Leerink are named as lock-up release banks in the 424B4, so three of the four targets are underwriter initiations (Guggenheim's role is unconfirmed); underwriter coverage tends to be optimistic.\n\nUNVERIFIED OR NOT FOUND. (1) Patent expiry dates and loss of exclusivity for both drugs. (2) Option, RSU and warrant counts at 30 Sep 2026 (the 10-Q text fetched was truncated at the accounting policies); diluted shares rest on the 424B4 option table. (3) Lieber royalty tier that applies to onzotrigine (sole product low-to-mid single digit, joint product low single digit). (4) Third-molar Phase 2 (NCT06774625) results, never disclosed. (5) Phase 3 bunionectomy and LTG-321 Phase 2 are not on ClinicalTrials.gov. (6) Full Phase 2b adverse event and discontinuation rates; the NEJM abstract omits discontinuations. (7) Why Nima Farzan left. (8) NDA timing; management gave none at the Jefferies (16 Nov) or Guggenheim (10 Nov) conferences. (9) Whether the open-label safety trial has started and its size. (10) The 18 Nov 2026 Form 4s and 13G filings were seen in the filing index but not opened. (11) The company IR site (investors.latigobio.com) returned 403 and the corporate deck was not read. (12) Vertex IP, including Journavx consensus peak sales, not found.\n\nSOURCE CONFLICTS. Float: 21.6M (stockanalysis.com) vs 29.5M (finviz.com) vs 53.8M (a stocktitan sidebar); I treat 21.6-29.5M as the range. Cash: $401.24M (10-Q cash and equivalents) vs $401.41M (press release, includes $0.17M restricted cash); I used $401.2M. IPO size: $345.6M gross at pricing (19.2M shares) vs $397.4M with the greenshoe (22.08M shares); the 10-Q gives $364.4M net. Debt: stockanalysis.com shows $1.19M, a lease liability. Journavx Q3 sequential growth: stocktitan's Vertex summary implies +18% quarter on quarter, Vertex IR at the UBS conference said only slightly better than flat; Vertex's own release figures ($58.3M Q3, $136.9M nine months) are the credible source. Vertex diabetic neuropathy results: mid-2027 (release) vs 1H 2027 (UBS conference); the release is used. Stock price: $13.59 on 27 Nov 2026 per finviz; the record uses the fixed $13.73.\n\nPROGRAMS LEFT OUT. LTG-418 (next-generation NaV1.8 inhibitor, preclinical with 14-day non-GLP toxicology), neuropathic-pain discovery work, an intravenous onzotrigine formulation, and LTG-305 (a Phase 1 compound, NCT06554574, completed Jun 2025, not described in any release). Value for these is zero here.\n\nSECURITY NOTE. Every status, date and number was re-checked against pages opened this session except items listed as unverified.",
+ "valueCase": {
+  "whyCheap": "The stock fell from a $25.93 post-IPO high to $13.73, 24% below the $18.00 IPO price, as Journavx sales conversion disappointed (gross-to-net 76-78% in Q3, with Vertex acknowledging Street disappointment), the Phase 2 edge over hydrocodone was numerical only (SPID48 185 vs 164), and the CEO was replaced on 5 Nov 2026 (stock fell 7.3% that day, with volatility halts on 4 and 5 Nov). A small float with 43.1M shares carrying registration rights and a lock-up expiring in early February 2027 adds supply pressure. Enterprise value of about $509M is above my model value for the two programs, so the price is not obviously low.",
+  "marketFears": [
+   "Journavx shows a second NaV1.8 pill struggles to convert prescriptions into net revenue because of payer limits and gross-to-net (Vertex expects normalisation by mid-2027).",
+   "Phase 3 beats placebo but not clearly an opioid, so there is no premium price or label.",
+   "A new CEO three weeks ago, no reason given, and no commercial organisation ahead of a 2029 launch.",
+   "Lock-up expiry in early February 2027 releasing pre-IPO shares into a small float."
+  ],
+  "closesGap": [
+   {
+    "event": "IPO lock-up expiry (180 days after the prospectus)",
+    "date": "2027-02-02"
+   },
+   {
+    "event": "Vertex suzetrigine diabetic neuropathy Phase 3 readouts (chronic-pain read-through)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Onzotrigine Phase 3 bunionectomy topline",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "Onzotrigine open-label safety trial topline",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "LTG-321 Phase 2 knee osteoarthritis topline",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "Likely equity raise or partnership after the readouts (estimated)",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "Onzotrigine NDA submission (estimated)",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "Journavx-like payer friction could hold onzotrigine peak sales near $500M, cutting model value by about 40%.",
+   "Dilution: management said it would consider a raise after the 2H 2027 readouts; a $200M raise at $13.73 would add about 14.6M shares (about 20% of diluted shares).",
+   "Partnering a US launch would transfer a large share of the 42% margin, lowering value.",
+   "Cash spent on a chronic-pain Phase 3 program with 10% approval probability and on discovery programs rather than on the lead asset."
+  ],
+  "financing": "Cash of $401M against about $22.6M a quarter of operating cash use (nine months $67.9M) covers about 17 quarters at the current burn, but management guides only to 'into 2029' (about 9-10 quarters from 30 Sep 2026), implying spending of about $40M a quarter as Phase 3 and launch preparation ramp. No debt, shelf or at-the-market program was found. The next financing is likely after the 2H 2027 readouts; at $13.73 a $200M raise would be about 20% dilutive. Only existing securities are in the diluted count of 73.6M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "With 73.6M diluted shares, a 42% margin after the Lieber royalty, $0.8B peak sales and a 60% approval probability, model equity value is about $0.73B ($9.9 a share) against a $910M market cap. The low price versus the IPO reflects weak Journavx sales and Phase 3 risk, not an overlooked asset."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "onzotrigine",
+  "reason": "Onzotrigine is a wholly owned oral NaV1.8 drug with a strong controlled Phase 2b (n=343, NEJM; SPID48 +62 vs placebo, p<0.001, on the same endpoint as the Phase 3), a mechanism validated by approved Journavx, a 60% approval probability, $800M peak sales, a 42% pre-tax profit share and a 2042 loss of exclusivity that is an unverified assumption. The Phase 3 started only on 23 Nov 2026 with topline in 2H 2027, so there is no pivotal proof, it is a second entrant behind a first drug whose net revenue is weak, the edge over hydrocodone was numerical only, and the second leg LTG-321 has no efficacy data and a 10% approval probability.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "Journavx incumbency and heavy payer gross-to-net discounting (76-78%, normalizing only to about the mid-50% range) could hold a 2029 second entrant to low net revenue, with launch also requiring a sales force or partner not yet in place",
+   "The bunionectomy Phase 3 is powered against placebo only, with an 80-patient oxycodone/acetaminophen arm that cannot support superiority, so a win may leave little differentiation from generic opioid combinations, NSAIDs and long-acting local anesthetics",
+   "The 2042 loss of exclusivity is unverified (patent expiry not found in filings; new-chemical-entity exclusivity only guarantees about 2034), and LTG-321 for chronic pain has no efficacy data and faces high osteoarthritis placebo response, leaving the company dependent on one acute-pain drug"
+  ],
+  "checked": true
+ }
+}

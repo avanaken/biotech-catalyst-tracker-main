@@ -1,0 +1,228 @@
+{
+ "id": "systemic-mastocytosis",
+ "drugToBeat": {
+  "drug": "avapritinib (Ayvakit)",
+  "company": "Sanofi (acquired Blueprint Medicines, 2025)",
+  "why": "It is the only approved KIT inhibitor for indolent SM (PIONEER, n=212, randomized versus placebo) and an approved advanced SM drug with a 57% complete or partial response rate and 38.3 months median duration of response, with Q3 2026 sales of EUR 203M."
+ },
+ "incumbentFlaw": "In advanced SM, avapritinib 200 mg carries edema in 79% of patients, intracranial hemorrhage in 3.8%, 10% permanent discontinuation and 68% dose reductions. In indolent SM, symptom benefit is modest: 25% reached a 50% symptom reduction versus 10% on placebo, and only 53.9% reached a 50% tryptase reduction.",
+ "scores": [
+  {
+   "drug": "avapritinib (indolent SM)",
+   "company": "Sanofi",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 3,
+   "note": "PIONEER randomized Phase 2: symptom score difference -5.69 versus placebo, 25% vs 10% with 50% symptom reduction; 0.7% stopped at 24 weeks and 3% for treatment-related events over 40 months, no boxed warning, no intracranial hemorrhage in 246 patients."
+  },
+  {
+   "drug": "avapritinib (advanced SM)",
+   "company": "Sanofi",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "Single-arm EXPLORER and PATHFINDER (n=53 in label): 57% complete or partial response, median duration 38.3 months; edema 79%, intracranial hemorrhage 3.8%, 68% dose reductions."
+  },
+  {
+   "drug": "bezuclastinib (non-advanced SM)",
+   "company": "Cogent Biosciences",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "SUMMIT randomized Phase 2: week 24 symptom change -24.3 vs -15.4 (MS2D2, different scale from PIONEER), 87.4% vs 0% with 50% tryptase reduction; ALT/AST elevation 22.0% (grade 3 or higher 5.9%), 5.9% stopped for liver enzymes, hair color change 69.5%. Efficacy is 3 because the symptom gap versus avapritinib is not shown to be larger; only tryptase depth is."
+  },
+  {
+   "drug": "bezuclastinib (advanced SM)",
+   "company": "Cogent Biosciences",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "APEX single-arm (n=81): 57% complete or partial response by modified IWG-MRT-ECNM, 12-month overall survival 87%; neutropenia 31%, thrombocytopenia 25%, two grade 3 liver events; bleeding and overall grade 3 or higher totals not disclosed, so safety 3 is a neutral placeholder; no duration of response yet."
+  },
+  {
+   "drug": "midostaurin (advanced SM)",
+   "company": "Novartis",
+   "tracked": false,
+   "efficacy": 1,
+   "safety": 1,
+   "convenience": 2,
+   "evidence": 2,
+   "note": "Label response 21% (17% on modified IWG-MRT-ECNM re-analysis); nausea 82%, 21% discontinued for adverse reactions, interstitial lung disease warning; 100 mg twice daily with food."
+  }
+ ],
+ "headToHead": [],
+ "candidates": [
+  {
+   "ticker": "COGT",
+   "assetId": "bezuclastinib-nonadvsm",
+   "drug": "bezuclastinib (non-advanced SM)",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Deeper tryptase reduction: 87.4% of SUMMIT patients had a 50% or more reduction versus 53.9% in PIONEER, but tryptase is a biomarker, not the main endpoint. On symptoms the gap is small and not like-for-like: placebo-adjusted -8.9 MS2D2 points versus -5.69 ISM-SAF points on different scales, or about 14 versus 12 points of baseline (calculated), and 50% responder gaps of about 16 versus 15 points (34.3% vs 18.1% against 25% vs 10%; SUMMIT figures from the company record, unverified).",
+   "against": "avapritinib (Ayvakit) in indolent SM",
+   "proofEvent": "FDA decision on the non-advanced SM NDA, with the label's liver warning and monitoring wording as the real test; ASH 2026 first data from the avapritinib-to-bezuclastinib switch sub-study (patient number not stated in the Q3 release; the class record says about 30) in mid-December.",
+   "proofDate": "2026-12-30",
+   "proofDateLabel": "PDUFA date, 30 Dec 2026",
+   "whatWouldDisprove": "A complete response letter, or an SM label with a boxed hepatotoxicity warning and mandatory serial liver testing (the GIST label already has one, with ALT/AST rises in 43% on the combination), would end the safety-parity case; no response in the ASH switch cohort would also weaken it. A randomized head-to-head is not planned, so the symptom edge stays unproven."
+  },
+  {
+   "ticker": "COGT",
+   "assetId": "bezuclastinib-advsm",
+   "drug": "bezuclastinib (advanced SM)",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Response equal to avapritinib (57% vs 57% complete or partial response, separate single-arm trials) and far above midostaurin's 17%; any edge is a possible safety one, because no intracranial bleeding has been reported, but total grade 3 or higher rates and bleeding events are not disclosed.",
+   "against": "avapritinib (Ayvakit) in advanced SM",
+   "proofEvent": "FDA decision on the advanced SM NDA, with full APEX duration of response, bleeding and grade 3 or higher safety data likely at EHA in June 2027.",
+   "proofDate": "2027-06-29",
+   "proofDateLabel": "PDUFA date, 29 Jun 2027",
+   "whatWouldDisprove": "Full APEX data showing grade 3 or higher toxicity or bleeding comparable to avapritinib, a median duration of response well below avapritinib's 38.3 months, or early progression would end the claim."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "elenestinib (BLU-263)",
+   "company": "Sanofi",
+   "why": "Highly selective KIT D816V inhibitor designed for lower brain penetration than avapritinib, which could address its edema and cognitive effects; HARBOR (n=534 planned) has no efficacy data seen and primary completion in Sep 2032, and the advanced SM Phase 1 was terminated."
+  },
+  {
+   "drug": "masitinib",
+   "company": "AB Science",
+   "why": "Oral non-D816V-selective kinase inhibitor with a Phase 3 in severe indolent or smoldering SM (NCT04333108, n=140 planned), but the registry shows no update since May 2023 and a passed completion date, so the claim is weak and unverified."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov: bezuclastinib studies (SUMMIT NCT05186753, APEX NCT04996875, GIST and expanded access studies; only active comparator is sunitinib in the GIST Peak study)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=bezuclastinib&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: SUMMIT NCT05186753 (placebo comparator arms only; dose in mg not listed)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05186753",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: avapritinib mastocytosis studies (PIONEER, PATHFINDER, EXPLORER, NCT04695431)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=avapritinib&query.cond=mastocytosis&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: randomized systemic mastocytosis studies (no active-comparator arm found in first 100,000 characters)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=systemic+mastocytosis&query.term=AREA[DesignAllocation]RANDOMIZED&pageSize=40",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: midostaurin mastocytosis studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=midostaurin&query.cond=mastocytosis&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: elenestinib studies (HARBOR NCT04910685, NCT05609942)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=elenestinib&pageSize=10",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "Future Oncology 2022: unanchored matching-adjusted comparison of avapritinib versus midostaurin in advanced SM (PMID 35114819)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35114819/",
+   "date": "2022"
+  },
+  {
+   "name": "Expert Opinion on Investigational Drugs: Targeted KIT inhibitors in SM (review; no head-to-head or bezuclastinib-versus-avapritinib comparison in abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43007045/",
+   "date": "2026-11-10"
+  },
+  {
+   "name": "Blood: Revised Mutation-Adjusted Risk Score (MARS-R) in advanced SM on KIT inhibitors (PMID 43071607)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43071607/",
+   "date": "2026-11-23"
+  },
+  {
+   "name": "AYVAKIT (avapritinib) FDA label, DailyMed (revised 20 Oct 2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=645c887c-8cd4-4623-8da9-ac223d71a8b9&type=display",
+   "date": "2026-10-20"
+  },
+  {
+   "name": "RYDAPT (midostaurin) FDA label, DailyMed (revised Jun 2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=11fa3fc9-6776-49a6-b1c1-653f627c3e58&type=display",
+   "date": "2026-06-08"
+  },
+  {
+   "name": "Cogent: SUMMIT Part 2 topline results (SEC 8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312525157390/d92808dex991.htm",
+   "date": "2025-07-07"
+  },
+  {
+   "name": "Cogent: detailed APEX pivotal data at EHA 2026",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-detailed-data-from-apex-pivotal-trial-3oipoqud7hnr.html",
+   "date": "2026-06-12"
+  },
+  {
+   "name": "Cogent: FDA acceptance of non-advanced SM NDA",
+   "url": "https://www.biospace.com/press-releases/cogent-biosciences-announces-fda-acceptance-of-new-drug-application-for-bezuclastinib-in-patients-with-nonadvanced-systemic-mastocytosis-nonadvsm",
+   "date": "2026-03-16"
+  },
+  {
+   "name": "Cogent: FDA acceptance of advanced SM NDA",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-acceptance-of-new-drug-application-puivgqb26usj.html",
+   "date": "2026-09-15"
+  },
+  {
+   "name": "Cogent: FDA approval and launch of Ekitna in GIST (boxed hepatotoxicity warning, ALT/AST rise 43% with sunitinib)",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-approval-and-launch-of-ekitnatm-rn5ctmy1xyo6.html",
+   "date": "2026-11-24"
+  },
+  {
+   "name": "Cogent Q3 2026 results (PDUFA dates, ASH 2026 switch sub-study, cash)",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-reports-recent-business-highlights-and-third-gt1esw1geo5o.html",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "Sanofi Q3 2026 results, Form 6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000112140426000009/pressreleaseq32026english.htm",
+   "date": "2026-10-30"
+  }
+ ],
+ "notes": "No randomized trial compares two active drugs in systemic mastocytosis, completed or ongoing: SUMMIT, PIONEER and HARBOR are all placebo-controlled, and APEX, PATHFINDER, EXPLORER and the midostaurin studies are single-arm (registry searches on bezuclastinib, avapritinib, midostaurin and elenestinib, 26 Nov 2026; the randomized-study search was read only in its first 100,000 of about 1 million characters, so a missed study cannot be fully excluded). Indirect evidence exists only for avapritinib versus midostaurin: a 2022 unanchored matching-adjusted comparison in Future Oncology (overall survival hazard ratio 0.44, 95% CI 0.25-0.76; response odds ratio 4.06, 95% CI 3.09-5.33; complete remission odds ratio 9.56, 95% CI 0.97-93.81, not significant) and a retrospective pooled analysis in Blood (23 Nov 2026) linking avapritinib to better survival after risk-score adjustment (no numbers in the abstract). NCT04695431 compared avapritinib with an external control group, not a randomized arm. There is no indirect comparison of bezuclastinib with avapritinib, and a Nov 2026 review abstract reports none, so all bezuclastinib-versus-avapritinib claims are cross-trial. Rating change: bezuclastinib in non-advanced SM was downgraded from Leading candidate to Possible candidate because its only large gap is tryptase depth (a biomarker), the symptom gap is small, the scales differ, SUMMIT also enrolled smoldering SM while PIONEER enrolled indolent SM only, and its safety is worse (liver enzyme rises, 5.9% versus 0.7% early discontinuation). Cross-trial caveats: SUMMIT used the MS2D2 symptom scale and PIONEER used ISM-SAF, so symptom gaps (-8.9 vs -5.69 points) are not comparable, and the baseline-percentage figures are our calculation; APEX's 65% response includes clinical improvement while the 57% figures for both drugs exclude it, and avapritinib's 57% comes from a 53-patient label population with 11.6 months median follow-up versus APEX's 68 evaluable patients. The 34.3% vs 18.1% SUMMIT symptom responder rates are from the company record and were not in the releases opened (only p=0.0142 was). Unverified: SUMMIT dose in mg (not in the registry or releases), SUMMIT arm sizes (not in the SEC release), the size of the ASH switch cohort, masitinib's current status, midostaurin sales, and any BLU-808 or other KIT inhibitor in SM (none found in the registry search). The elenestinib score row was removed because no efficacy or safety data exist to score. Proof dates are PDUFA dates, not guaranteed outcomes.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "bezuclastinib (non-advanced SM)",
+   "was": "Leading candidate",
+   "now": "Possible candidate",
+   "reason": "No head-to-head or indirect comparison exists. The only large gap versus avapritinib is 50% tryptase reduction (87.4% vs 53.9%), a biomarker, not the main endpoint. Symptom gaps are small and not like-for-like (MS2D2 vs ISM-SAF scales; about 14 vs 12 points of baseline; responder gaps about 16 vs 15 points, SUMMIT figures unverified), the populations differ (SUMMIT includes smoldering SM), and safety is worse (ALT/AST elevation 22.0%, 5.9% discontinued for it vs 0.7% on avapritinib at 24 weeks; the GIST label has a boxed hepatotoxicity warning). That fails the Leading candidate test of a consistent efficacy advantage or a clear safety advantage."
+  },
+  {
+   "drug": "bezuclastinib (non-advanced SM)",
+   "was": "efficacy score 4",
+   "now": "efficacy score 3",
+   "reason": "The evidence does not show a main-endpoint (symptom) advantage over avapritinib, so it is scored typical for the class, level with avapritinib in indolent SM."
+  },
+  {
+   "drug": "bezuclastinib (non-advanced SM)",
+   "was": "edge: placebo-adjusted gain of about 14 vs about 12 points of baseline presented as a supporting advantage; proofEvent stated 'about 30 patients' for the ASH switch cohort",
+   "now": "Edge restated as tryptase depth only, with the symptom gap labelled small and not like-for-like; switch-cohort size marked unverified",
+   "reason": "The registry and the Cogent Q3 release do not give the switch cohort size, and the 34.3% vs 18.1% responder rates are not in any release opened."
+  },
+  {
+   "drug": "elenestinib (indolent SM) score row",
+   "was": "Scored row with efficacy 3, safety 3, convenience 4, evidence 1",
+   "now": "Row removed from scores; elenestinib stays in otherContenders",
+   "reason": "The row's 3s were placeholders with no efficacy or safety data behind them, so the scores were unsupported."
+  },
+  {
+   "drug": "headToHead and notes",
+   "was": "No head-to-head trials; avapritinib versus midostaurin comparison cited without the complete remission result",
+   "now": "No head-to-head trials confirmed (SUMMIT, PIONEER, HARBOR placebo-controlled; the only ACTIVE_COMPARATOR in bezuclastinib studies is sunitinib in GIST); notes add the complete remission odds ratio 9.56 (95% CI 0.97-93.81, not significant), the unanchored MAIC design, and the limits of the registry search",
+   "reason": "Verified against ClinicalTrials.gov and PubMed 35114819; corrects an omission that overstated the strength of the indirect comparison."
+  }
+ ]
+}

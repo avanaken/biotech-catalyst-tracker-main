@@ -1,0 +1,225 @@
+{
+ "id": "attr-amyloidosis",
+ "drugToBeat": {
+  "drug": "tafamidis (Vyndamax / Vyndaqel)",
+  "company": "Pfizer",
+  "why": "The approved standard since 2019 with the longest placebo-controlled outcome record (ATTR-ACT mortality HR 0.70) and the largest sales, nearly $6.4B in 2025, which is why each ATTR-CM challenger is measured against it."
+ },
+ "incumbentFlaw": "ATTR-ACT still showed 29.5% all-cause mortality at 30 months on tafamidis versus 42.9% on placebo, so nearly one in three treated patients died, and the mortality gain (HR 0.70, upper CI 0.96) was only just significant. Cross-trial and observational comparisons point to somewhat better event reduction with acoramidis and vutrisiran, though none is randomized, and its US patent now runs only to 1 June 2031.",
+ "scores": [
+  {
+   "drug": "tafamidis",
+   "company": "Pfizer",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 5,
+   "convenience": 5,
+   "evidence": 4,
+   "note": "ATTR-ACT (n=441): mortality HR 0.70, six-minute walk +76 m, adverse events similar to placebo, one oral dose daily."
+  },
+  {
+   "drug": "acoramidis (ATTR-CM)",
+   "company": "BridgeBio Pharma",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "ATTRibute-CM (n=632): death or CV hospitalization HR 0.645, six-minute walk +40 m, diarrhea 11.6% versus 7.6%, oral twice daily; no head-to-head trial."
+  },
+  {
+   "drug": "vutrisiran",
+   "company": "Alnylam Pharmaceuticals",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "HELIOS-B (n=654): composite HR 0.72, mortality HR 0.69, six-minute walk +22 m; quarterly injection, vitamin A supplement needed."
+  },
+  {
+   "drug": "eplontersen",
+   "company": "Ionis Pharmaceuticals / AstraZeneca",
+   "tracked": false,
+   "efficacy": 1,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "CARDIO-TTRansform (n=1,432) missed its primary endpoint (rate ratio 0.89, p=0.28) and showed no benefit on a stabilizer; approved only in polyneuropathy."
+  },
+  {
+   "drug": "nexiguran ziclumeran (nex-z)",
+   "company": "Intellia Therapeutics",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 1,
+   "convenience": 5,
+   "evidence": 2,
+   "note": "Phase 1 only (n=36 per indication, open label): about 90% TTR knockdown, one-time dose, but a Grade 4 liver injury and death in Phase 3 in 2025; efficacy score is a placeholder for unproven benefit."
+  },
+  {
+   "drug": "nucresiran",
+   "company": "Alnylam Pharmaceuticals",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 5,
+   "evidence": 1,
+   "note": "Twice-yearly siRNA; Phase 3 TRITON-CM enrolling and no clinical data seen, so efficacy and safety scores are neutral placeholders."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "NEURO-TTRansform (NCT04136184)",
+   "comparison": "Eplontersen versus inotersen, hereditary ATTR polyneuropathy, randomized open label, n=168 (144 eplontersen, 24 inotersen).",
+   "status": "Completed; results posted December 2024",
+   "readout": "Primary completion 11 April 2023",
+   "result": "No eplontersen versus inotersen efficacy comparison was planned or reported; all primary comparisons were against an external placebo group, with inotersen as a small reference arm.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04136184"
+  },
+  {
+   "trial": "TRITON-PN (NCT07223203)",
+   "comparison": "Nucresiran every 6 months versus vutrisiran every 3 months, hereditary ATTR polyneuropathy, randomized open label, n=125.",
+   "status": "Recruiting",
+   "readout": "Primary completion 27 December 2027 (estimated)",
+   "result": "Not yet reported; the primary endpoint is month 9 mNIS+7 against the APOLLO external placebo, not against the vutrisiran arm, so it is not a powered head-to-head.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07223203"
+  },
+  {
+   "trial": "HELIOS-A (NCT03759379)",
+   "comparison": "Vutrisiran versus a patisiran reference arm, hereditary ATTR polyneuropathy.",
+   "status": "Completed",
+   "readout": "Primary completion 10 November 2020",
+   "result": "The registry shows a patisiran active-comparator arm, but this session did not confirm randomization or a formal comparison; efficacy was judged against the APOLLO placebo, so treat as a reference arm only (unverified).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03759379"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "BBIO",
+   "assetId": "acoramidis-attr-cm",
+   "drug": "acoramidis",
+   "status": "Possible candidate",
+   "evidenceGrade": "Indirect comparison",
+   "edge": "Anchored matching-adjusted comparison versus tafamidis 80 mg (30 months): cardiovascular hospitalization risk ratio 0.66 (95% CI 0.46-0.95); mortality HR 0.72 (0.41-1.26) was not significant. A TriNetX trial emulation gave 42-month mortality relative risk 0.78 (0.60-0.99), and claims data show fewer worsening events.",
+   "against": "tafamidis (Pfizer), with vutrisiran as the second rival",
+   "proofEvent": "No randomized head-to-head is registered. The nearest dated check is Q4 2026 US Attruby sales and share against tafamidis and Amvuttra (a commercial metric, not an efficacy test); ACT-EARLY in carriers (primary completion October 2031) is a different population.",
+   "proofDate": "2027-02-23",
+   "proofDateLabel": "Full Q4 2026 results about 23 Feb 2027 (estimated); preview about 11 Jan 2027",
+   "whatWouldDisprove": "A randomized or well-matched prospective comparison showing no mortality or hospitalization advantage over tafamidis or vutrisiran, or Attruby US revenue stalling while Amvuttra keeps taking new starts."
+  },
+  {
+   "ticker": "NTLA",
+   "assetId": "nex-z-attr-cm",
+   "drug": "nexiguran ziclumeran (ATTR-CM)",
+   "status": "Too early to tell",
+   "evidenceGrade": "Mechanism only",
+   "edge": "One 55 mg infusion with about 90% TTR knockdown at 12 months in Phase 1 (n=36), against daily or twice-daily pills and injections every 1 to 6 months. No controlled efficacy data exist.",
+   "against": "tafamidis (Pfizer); the approved silencer vutrisiran sets the bar for deeper TTR lowering",
+   "proofEvent": "MAGNITUDE (NCT06128629, n about 1,200) outcome readout; no timing is guided and the company-record estimate is 2029 or later, while the registry lists December 2027 primary completion.",
+   "proofDate": "",
+   "proofDateLabel": "2029 or later (estimate; no company guidance; registry says December 2027)",
+   "whatWouldDisprove": "A MAGNITUDE result with no event reduction versus placebo (as eplontersen showed on a stabilizer), or another serious liver event, ends the claim."
+  },
+  {
+   "ticker": "NTLA",
+   "assetId": "nex-z-attrv-pn",
+   "drug": "nexiguran ziclumeran (ATTRv-PN)",
+   "status": "Too early to tell",
+   "evidenceGrade": "Mechanism only",
+   "edge": "A single dose with 90-92% TTR reduction through month 24 and mean mNIS+7 change of -8.5 in open-label Phase 1 (n=36), which matches rather than beats silencers.",
+   "against": "vutrisiran (Alnylam), the quarterly silencer; nucresiran is the next rival",
+   "proofEvent": "MAGNITUDE-2 (NCT06672237, n=67, randomized 1:1 versus placebo) topline on mNIS+7 at month 18; enrollment finished 4 November 2026 and no date is guided.",
+   "proofDate": "2028-06-30",
+   "proofDateLabel": "Mid-2028 (estimate; registry lists July 2027, which does not fit an 18-month endpoint)",
+   "whatWouldDisprove": "An mNIS+7 benefit no better than placebo-controlled silencer results, or another liver event, would leave only a convenience argument that safety could undo."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "vutrisiran (Amvuttra)",
+   "company": "Alnylam Pharmaceuticals",
+   "why": "Only silencer with randomized ATTR-CM outcome data (HELIOS-B composite HR 0.72, mortality HR 0.69) and a $1.13B Q3 2026 quarter; Canada's drug agency review reports indirect comparisons favouring it over tafamidis on deaths and events but not proven more effective."
+  },
+  {
+   "drug": "nucresiran",
+   "company": "Alnylam Pharmaceuticals",
+   "why": "Twice-yearly siRNA with TRITON-CM (about 2,250 patients, primary completion May 2030) and TRITON-PN (primary completion December 2027); a dosing edge over vutrisiran only if outcomes match."
+  },
+  {
+   "drug": "ALXN2220",
+   "company": "AstraZeneca (Alexion)",
+   "why": "First amyloid depleter with a Phase 3 outcome trial (DepleTTR-CM, n=1,182, primary completion 6 December 2027); a win on top of stabilizers would address regression, which no current drug does."
+  },
+  {
+   "drug": "coramitug",
+   "company": "Novo Nordisk",
+   "why": "Depleter with a Phase 2 NT-proBNP fall of 48% versus placebo at 60 mg/kg on mostly tafamidis background, but no walk-distance benefit at 52 weeks and CLEOPATTRA (n=1,280) reads out around mid-2029."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov: acoramidis study search (no active-comparator arm naming a competing drug)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=acoramidis&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: tafamidis study search (no head-to-head found)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=tafamidis&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov: vutrisiran study search",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=vutrisiran&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NEURO-TTRansform (NCT04136184)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04136184",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov TRITON-PN (NCT07223203)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07223203",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov HELIOS-A (NCT03759379)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03759379",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "Masri et al., anchored MAIC acoramidis versus tafamidis, Eur Heart J Open 2026 (PubMed 43054496)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=43054496",
+   "date": "2026"
+  },
+  {
+   "name": "Debonnaire et al., ReplicATTR trial emulation, J Comp Eff Res 2026 (PubMed 42734113)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42734113",
+   "date": "2026"
+  },
+  {
+   "name": "Canada's Drug Agency vutrisiran reimbursement recommendation SR0904 (NBK622173)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK622173/",
+   "date": "2026-02"
+  },
+  {
+   "name": "Duarte et al., network meta-analysis in hATTR polyneuropathy, Eur J Neurol 2026 (PubMed 42266139)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42266139",
+   "date": "2026"
+  },
+  {
+   "name": "BridgeBio: acoramidis real-world analyses release (company-issued)",
+   "url": "https://www.stocktitan.net/news/BBIO/acoramidis-was-associated-with-lower-risk-of-worsening-heart-failure-0ki1ikzf2lta.html",
+   "date": "2026-11-17"
+  },
+  {
+   "name": "Fact-checked class record (attr-amyloidosis.json) and DailyMed labels for Vyndamax, Attruby, Amvuttra",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=913552ef-875d-4cb7-bf05-a7d20a394c38",
+   "date": "2026-06-29"
+  }
+ ],
+ "notes": "No randomized head-to-head trial exists in ATTR-CM: none of the 30-study registry searches for tafamidis, acoramidis or vutrisiran shows an active-comparator arm naming a rival, and a 2026 review states that no head-to-head trial has compared stabilizers with silencers. In polyneuropathy, the only active-versus-active designs are NEURO-TTRansform (eplontersen versus inotersen reference arm, no efficacy comparison) and TRITON-PN (nucresiran versus vutrisiran, primary endpoint against an external placebo). HELIOS-A randomization was not confirmed. The eplontersen plus ALXN2220 trial (NCT07608354) is an add-on versus placebo design, not a head-to-head.\\n\\nAcoramidis evidence is indirect and mostly company-linked: the MAIC (effective n=298, mortality not significant), the TriNetX emulation (authors call it hypothesis-generating) and the claims and Epic COSMOS analyses (the 17 Nov 2026 release says 27% lower cardiovascular hospitalization and 34% fewer worsening events versus tafamidis; the earlier record cited an Epic composite HR 0.82, which is unverified). Sponsor involvement in the MAIC and emulation was not checked. Cross-trial caveats: six-minute walk favours tafamidis (+76 m versus +40 m acoramidis versus +22 m vutrisiran) but ATTR-ACT had a steeper placebo decline and no background therapy; HELIOS-B had about 40% on tafamidis; label and NEJM figures differ for ATTRibute-CM and HELIOS-B. Eplontersen's stabilizer-subgroup ratios (0.71 and 1.14) come from press coverage. PubMed ids to titles for items 1 to 4 were read in returned order and not individually cross-checked; part of one search page was not read. Nex-z proof dates are estimates, not company guidance. Scores for nucresiran and nex-z efficacy are placeholders because no controlled data exist.\"",
+ "_challenged": false,
+ "_changes": []
+}

@@ -1,0 +1,240 @@
+{
+ "id": "hypertriglyceridemia",
+ "drugToBeat": {
+  "drug": "olezarsen (Tryngolza)",
+  "company": "Ionis Pharmaceuticals (Sobi ex-US)",
+  "why": "It is the only drug in the class whose US severe hypertriglyceridemia label includes reducing acute pancreatitis risk (adjudicated pancreatitis 0.7% vs 4.8%, rate ratio 0.15, a secondary endpoint), plus an FCS label and an EU sHTG approval, so it has the strongest approved data package."
+ },
+ "incumbentFlaw": "Dosing is monthly, and the sHTG label carries liver testing advice (enzymes at 3 times the upper limit or more in 7% on 80 mg vs 3% on placebo), a dose-dependent hepatic fat rise, LDL-C increases of 37-62% over placebo, platelet falls of 6-10% on average, and 5% discontinuation vs 2%. Commercially it has launched slowly: Q3 2026 sales were $9M and 2026 guidance was cut to about $50M from $100-110M.",
+ "scores": [
+  {
+   "drug": "olezarsen (Tryngolza)",
+   "company": "Ionis Pharmaceuticals",
+   "tracked": false,
+   "efficacy": 5,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "Placebo-adjusted triglycerides -63% (CORE) and -49% (CORE2) on 50 mg at month 6, -72% and -55% on 80 mg, with adjudicated pancreatitis rate ratio 0.15; liver, LDL-C, platelet and glucose findings on the label."
+  },
+  {
+   "drug": "plozasiran (Redemplo)",
+   "company": "Arrowhead Pharmaceuticals",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 4,
+   "convenience": 5,
+   "evidence": 5,
+   "note": "SHASTA-3/4 (n=446 and 311) placebo-adjusted median -45 and -47 points at month 12, pancreatitis rate ratio 0.22, quarterly dosing; worsening glycemic control 14.3% vs 8.7%, no sHTG label yet, and the absence of a liver signal is not confirmed in the abstract or release."
+  },
+  {
+   "drug": "fenofibrate (generic)",
+   "company": "AbbVie (Tricor) and generics",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "Mean triglycerides -54.5% vs +7.2% on placebo in 92 patients over 8 weeks, but LDL-C rises 45% and the label warns of liver, muscle, gallbladder and renal effects."
+  },
+  {
+   "drug": "icosapent ethyl (Vascepa)",
+   "company": "Amarin",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "Placebo-adjusted -33% in 151 patients at 12 weeks with no LDL-C rise; REDUCE-IT adds atrial fibrillation 3% vs 2% and serious bleeding 3% vs 2%."
+  },
+  {
+   "drug": "omega-3-acid ethyl esters (Lovaza)",
+   "company": "Waylis Therapeutics and generics",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "Median difference -51.6% in 84 patients, but LDL-C rises about 49 points and the label warns of recurrent atrial fibrillation."
+  },
+  {
+   "drug": "pegozafermin",
+   "company": "Roche (89bio)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 2,
+   "evidence": 3,
+   "note": "Phase 2 placebo-adjusted median -43.7% at 8 weeks, weekly injection, ENTRUST Phase 3 (n=369) complete since Jul 2025 but unreported."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "NCT02189252 (Epanova vs Lovaza crossover)",
+   "comparison": "Epanova (omega-3 carboxylic acids) 2 g or 4 g vs Lovaza (omega-3-acid ethyl esters) 4 g, adults with triglycerides of 500 mg/dL or more and prior triglyceride pancreatitis, Phase 1 open-label randomized crossover",
+   "status": "Completed",
+   "readout": "Primary completion July 2015",
+   "result": "Bioavailability study, not an efficacy trial: 30 enrolled, 15 randomized; EPA plus DHA AUC0-24 geometric mean ratio for Epanova 4 g vs Lovaza 4 g was 160% (95% CI 64.7% to 395.8%, p=0.27) and Cmax ratio 194% (p=0.051); PK population was 6, 6 and 12 patients per group. Not informative for triglyceride lowering.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT02189252"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "ARWR",
+   "assetId": "plozasiran-shtg",
+   "drug": "plozasiran (Redemplo), severe hypertriglyceridemia",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Dosing every 3 months vs every 4 weeks, with two Phase 3 trials (n=446, 311) showing placebo-adjusted median -45 and -47 points at month 12 and pancreatitis rate ratio 0.22 (olezarsen 0.15). Efficacy is not shown to be equal: olezarsen's placebo-adjusted mean is -49% to -72% at month 6, a different statistic and timepoint, and no indirect comparison covers sHTG.",
+   "against": "olezarsen (Tryngolza)",
+   "proofEvent": "FDA decision on the sHTG supplemental NDA under the STAR pilot, then the label wording (pancreatitis claim, glucose language) and early US launch metrics against Tryngolza.",
+   "proofDate": "2027-05-02",
+   "proofDateLabel": "About May 2027 (goal date not disclosed; estimated from a 2 Nov 2026 submission)",
+   "whatWouldDisprove": "A glycemic warning or narrow label, a pancreatitis claim absent from the label, or Q2-Q3 2027 share well below Tryngolza would end the case; so would a head-to-head or matched comparison showing a clearly smaller triglyceride effect."
+  },
+  {
+   "ticker": "ARWR",
+   "assetId": "plozasiran-fcs",
+   "drug": "plozasiran (Redemplo), familial chylomicronemia syndrome",
+   "status": "Possible candidate",
+   "evidenceGrade": "Indirect comparison",
+   "edge": "Quarterly dosing; PALISADE median triglycerides -58.7% vs placebo and pancreatitis 8% vs 20%, vs olezarsen -43% placebo-adjusted at month 6 and pancreatitis 5% vs 30%. A 2026 matching-adjusted indirect comparison found no significant difference (triglycerides mean difference -15.5%, 95% CI -76.2 to 45.2; pancreatitis relative risk 0.70, CI 0.07 to 6.66).",
+   "against": "olezarsen (Tryngolza)",
+   "proofEvent": "Redemplo FCS sales and share of new starts in the transition-period report, plus any real-world hyperglycemia or pancreatitis data from the 36-month extension.",
+   "proofDate": "2027-02-25",
+   "proofDateLabel": "Feb 2027 (estimated)",
+   "whatWouldDisprove": "Sales staying near the derived $12M annualised run rate, or real-world hyperglycemia and pancreatitis breakthrough events above trial rates (hyperglycemia was 20% vs 8% in PALISADE)."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "olezarsen (Tryngolza), the incumbent",
+   "company": "Ionis Pharmaceuticals",
+   "why": "Largest triglyceride effect among the APOC3 drugs in network meta-analysis (80 mg every 4 weeks, mean difference -63.3%, ranked highest), the only US sHTG pancreatitis claim, and CORE-OLE long-term extension (n=885) completing Mar 2027."
+  },
+  {
+   "drug": "ION775 (siRNA)",
+   "company": "Ionis Pharmaceuticals",
+   "why": "Ionis's own follow-on APOC3 program could match plozasiran's dosing interval; Phase 2 in sHTG (NCT07604974, n=72) completes Sep 2027, with no efficacy data public."
+  },
+  {
+   "drug": "solbinsiran",
+   "company": "Eli Lilly",
+   "why": "ANGPTL3 siRNA that may lower triglycerides and LDL-C together, where APOC3 drugs raise LDL-C; Phase 2 in sHTG (NCT07269210, n=60) completes Mar 2027, no sHTG data yet."
+  },
+  {
+   "drug": "pegozafermin",
+   "company": "Roche (89bio)",
+   "why": "Weekly FGF21 analog with Phase 2 placebo-adjusted median -43.7% and possible liver fat benefit; the Phase 3 ENTRUST readout (n=369) is overdue against Q1 2026 guidance and still unreported."
+  }
+ ],
+ "sources": [
+  {
+   "name": "REDEMPLO (plozasiran) prescribing information, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fd37993-f85a-4af1-8bbe-133299f226ed"
+  },
+  {
+   "name": "TRYNGOLZA (olezarsen) prescribing information with sHTG indication, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f51aa8e-8475-8cf9-e063-6394a90a6848"
+  },
+  {
+   "name": "Plozasiran for Severe Hypertriglyceridemia and Risk of Pancreatitis, N Engl J Med 2026;395:1805",
+   "date": "2026-11-05",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42981569/"
+  },
+  {
+   "name": "Olezarsen for Managing Severe Hypertriglyceridemia and Pancreatitis Risk, N Engl J Med 2026;394:429",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41211918/"
+  },
+  {
+   "name": "Apolipoprotein C-III inhibitors in hypertriglyceridemia: network meta-analysis, Diabetes Obes Metab 2026",
+   "date": "2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41917770/"
+  },
+  {
+   "name": "Antisense oligonucleotides in hypertriglyceridemia: network meta-analysis, Lipids Health Dis 2025",
+   "date": "2025",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40119340/"
+  },
+  {
+   "name": "Olezarsen vs plozasiran for FCS, matching-adjusted indirect comparison, J Clin Lipidol 2026",
+   "date": "2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42185139/"
+  },
+  {
+   "name": "Olezarsen versus volanesorsen in FCS, matching-adjusted indirect comparison, J Comp Eff Res 2026",
+   "date": "2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42319369/"
+  },
+  {
+   "name": "ClinicalTrials.gov ENTRUST pegozafermin NCT05852431",
+   "url": "https://clinicaltrials.gov/study/NCT05852431"
+  },
+  {
+   "name": "ClinicalTrials.gov Epanova vs Lovaza crossover NCT02189252",
+   "url": "https://clinicaltrials.gov/study/NCT02189252"
+  },
+  {
+   "name": "ClinicalTrials.gov MAT9001 vs icosapent ethyl crossover NCT04177680",
+   "url": "https://clinicaltrials.gov/study/NCT04177680"
+  },
+  {
+   "name": "ClinicalTrials.gov solbinsiran sHTG NCT07269210",
+   "url": "https://clinicaltrials.gov/study/NCT07269210"
+  },
+  {
+   "name": "ClinicalTrials.gov ION775 Phase 2 NCT07604974",
+   "url": "https://clinicaltrials.gov/study/NCT07604974"
+  },
+  {
+   "name": "Ionis third quarter 2026 results (Tryngolza sales and guidance)",
+   "date": "2026-11-09",
+   "url": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+  },
+  {
+   "name": "Arrowhead fiscal 2026 results (sNDA, prescriptions, pipeline)",
+   "date": "2026-11-12",
+   "url": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-494prhwqjnhq.html"
+  }
+ ],
+ "notes": "No randomized head-to-head efficacy trial exists between any two drugs for sHTG or FCS. ClinicalTrials.gov records for plozasiran (9 studies) and olezarsen (11 studies) show no active-comparator arm; all are placebo-controlled or single-arm. The only active-versus-active randomized record in sHTG is the Phase 1 Epanova vs Lovaza bioavailability crossover (NCT02189252). Outside the sHTG range, NCT04177680 randomized 100 adults with triglycerides 150-499 mg/dL to MAT9001 vs icosapent ethyl in a crossover (median -20.9% vs -18.3% at day 28, no formal test posted). NCT00973271 (DCCR vs fenofibric acid in very high triglycerides) was withdrawn with 0 enrolled. NCT01229566 (AKR-963, 240, status unknown) was not checked for a comparator (unverified); registry searches returned long lists read only in part, so a small trial could be missed. Indirect evidence: a 2026 matching-adjusted indirect comparison of olezarsen vs plozasiran in FCS (PMID 42185139) found no significant differences (triglycerides mean difference -15.5%, 95% CI -76.2 to 45.2; direction not confirmed from the abstract); there is none in sHTG. The 2026 network meta-analysis (15 trials, 3,934 patients) ranks olezarsen 80 mg highest for triglycerides (mean difference -63.26%, 95% CI -70.04 to -56.47) and reports a class pancreatitis hazard ratio of 0.16 (0.07 to 0.33); it was read as an abstract only. Cross-trial caveats: plozasiran reports median placebo-adjusted differences in percentage points at month 12 and olezarsen mean placebo-adjusted change at month 6, baselines and thresholds differ, and older drugs come from 8 to 16 week trials of 84 to 151 patients. Plozasiran's pancreatitis rate ratio 0.22 (P=0.008) rests on about 18 events; the NEJM abstract gives no confidence interval, so the 0.07 to 0.67 interval previously recorded is unverified. The Arrowhead release states no liver enzyme, LDL-C, discontinuation or MRI liver fat results for SHASTA-3/4, so the earlier claims of no liver or liver fat signal and 1.4% vs 0.8% discontinuation are unverified. The olezarsen label also notes fasting glucose and HbA1c increases. The Leading candidate rating for plozasiran in sHTG was downgraded because no indirect comparison or like-for-like cross-trial gap supports it; its case rests on dosing interval. The 2 Nov 2026 sNDA date, the roughly May 2027 decision and the $12M Redemplo run rate remain unverified (the release says only 'recently submitted' and gives no goal date). ARWR is the only tracked ticker, so olezarsen, pegozafermin, solbinsiran and ION775 are not tracked.",
+ "_challenged": true,
+ "_changes": [
+  {
+   "drug": "plozasiran (Redemplo), sHTG",
+   "was": "Leading candidate",
+   "now": "Possible candidate",
+   "reason": "No indirect comparison covers sHTG and the cross-trial efficacy numbers are not like-for-like (median points at month 12 vs mean percent at month 6) and are numerically lower than olezarsen; the claimed no-liver-signal safety edge is not stated in the NEJM abstract or Arrowhead release; the sHTG label is pending and the edge is mainly dosing interval."
+  },
+  {
+   "drug": "plozasiran (Redemplo), FCS",
+   "was": "Cross-trial comparison",
+   "now": "Indirect comparison",
+   "reason": "A 2026 matching-adjusted indirect comparison of olezarsen vs plozasiran in FCS exists (PMID 42185139) and found no significant differences (triglycerides mean difference -15.5%, 95% CI -76.2 to 45.2); the earlier note that no study compared them was wrong. Status stays Possible candidate."
+  },
+  {
+   "drug": "plozasiran (Redemplo), score row",
+   "was": "evidence 4",
+   "now": "evidence 5",
+   "reason": "Two large sHTG Phase 3 trials (n=446, 311) plus a Phase 3 FCS trial, the same basis on which olezarsen is scored 5; the safety note was also reworded because the no-liver-signal claim is unverified."
+  },
+  {
+   "drug": "headToHead NCT02189252",
+   "was": "15 patients randomized, Epanova 4 g vs Lovaza 4 g AUC only",
+   "now": "Phase 1 PK crossover, 30 enrolled and 15 randomized, adds 2 g Epanova arm, Cmax ratio 194% (p=0.051) and per-group PK sizes",
+   "reason": "Registry record shows it is a bioavailability study with a small PK population, not an efficacy trial."
+  },
+  {
+   "drug": "olezarsen incumbentFlaw and drugToBeat",
+   "was": "Flaw omitted LDL-C rise; pancreatitis claim stated without endpoint type",
+   "now": "Adds LDL-C +37 to +62% vs placebo and notes pancreatitis is a secondary endpoint",
+   "reason": "Verified against the Tryngolza label on DailyMed."
+  },
+  {
+   "drug": "notes",
+   "was": "None of the analyses reports an olezarsen vs plozasiran comparison; plozasiran pancreatitis CI 0.07 to 0.67 and no liver or liver fat signal stated as fact",
+   "now": "Corrected to cite the FCS indirect comparison; CI, liver and discontinuation claims marked unverified; added NCT04177680 and NCT00973271 details",
+   "reason": "Primary pages checked: PubMed 42185139, NEJM abstract, Arrowhead release and ClinicalTrials.gov records."
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "id": "kidney-xenotransplantation",
+ "name": "Kidney xenotransplantation and organ alternatives",
+ "area": "Nephrology",
+ "definition": "End-stage renal disease (ESRD, also called kidney failure) is the point at which the kidneys can no longer sustain life without dialysis or a transplant. The class covers gene-edited pig kidneys in clinical trials, set against dialysis and human-donor transplantation, and the drugs that make allotransplants possible.",
+ "epidemiology": "More than 808,000 people in the US live with kidney failure, 68% on dialysis and 32% with a transplant (NIDDK). Over 90,000 people are on the US kidney waitlist and about 12 die waiting each day (National Kidney Foundation); DaVita cites about 557,000 US dialysis patients. Worldwide, about 95,000 kidney transplants were done in 2018, roughly 36% from living donors.",
+ "standardOfCare": "Hemodialysis, usually three sessions of 3 to 4 hours a week, is the default and the bridge to transplant. A human-donor kidney (deceased or living) is the best treatment, followed by lifelong immunosuppression, typically tacrolimus-based, or belatacept in EBV-seropositive patients. Waits average about 3 to 5 years, and highly sensitized patients (cPRA 99.9% or higher) often cannot find a compatible kidney.",
+ "standardOfCareShort": "Hemodialysis; donor kidney with tacrolimus or belatacept",
+ "marketSize": "No xenotransplant product is approved, so class sales are zero in 2026. The adjacent dialysis market is large: DaVita alone reported 2025 revenue of $13.65 billion, and US Medicare spent $52.3 billion on kidney failure in 2021. United Therapeutics, owner of UKidney, reported 2025 revenue of $3.18 billion, almost all from pulmonary hypertension drugs.",
+ "unmetNeed": "Donor kidneys are too scarce, and dialysis carries high mortality and poor quality of life. A scalable, off-the-shelf organ that lasts years in a human would open transplant to the many patients who never reach the top of the list, but no pig kidney has yet shown function beyond about one year in a living recipient.",
+ "drugs": [
+  {
+   "drug": "UKidney (10-gene-edited pig kidney)",
+   "brand": "UKidney",
+   "company": "United Therapeutics Corporation (Revivicor)",
+   "ticker": "UTHR",
+   "tracked": true,
+   "trackedTicker": "UTHR",
+   "mechanism": "Pig kidney with 10 edits (4 pig genes knocked out, 6 human genes added) to reduce rejection and improve compatibility",
+   "modality": "Gene-edited xenograft (organ replacement)",
+   "status": "Phase 1",
+   "statusDetail": "EXPAND (combined Phase 1/2/3) started 29 Oct 2025; sixth transplant of first cohort expected by end of 2026, data to FDA about 12 weeks later, FDA feedback estimated Q2 2027",
+   "dosing": "One-time surgical transplant plus lifelong immunosuppression (regimen not disclosed)",
+   "keyTrial": "EXPAND (NCT06878560): up to 50 patients, ages 40-70 (55-70 per company), on hemodialysis 6+ months, open-label single-arm, no comparator; first cohort of 6 at NYU Langone and Northwestern",
+   "efficacy": "No EXPAND data released. Compassionate-use recipient Towana Looney (Nov 2024) kept the kidney about 130 days (unverified) before removal. Primary endpoints are participant and kidney survival at 24 weeks.",
+   "safety": "No EXPAND safety data released. The Looney kidney was removed in April 2025 after complications from an unrelated infection. Endpoints include zoonotic infection, opportunistic infection and proteinuria.",
+   "differentiation": "Largest-scale pig-organ manufacturing (three pathogen-free facilities) and a registrational design, but the shortest documented human graft survival of the three pig kidneys.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06878560"
+  },
+  {
+   "drug": "UThymoKidney (GGTA1-knockout pig kidney with thymus tissue)",
+   "brand": "UThymoKidney",
+   "company": "United Therapeutics Corporation (Revivicor)",
+   "ticker": "UTHR",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Pig kidney with one edit (alpha-gal inactivated) plus porcine thymic tissue to train the recipient immune system to accept the organ",
+   "modality": "Gene-edited xenograft with thymic tissue",
+   "status": "Phase 1",
+   "statusDetail": "EXTEND (combined Phase 1/2/3) first transplant announced 20 Nov 2026 at NYU Langone; 12-week wait before the second transplant, then review of first six",
+   "dosing": "One-time surgical transplant plus lifelong immunosuppression",
+   "keyTrial": "EXTEND (NCT07224763): up to 50 patients, ages 50-70, hemodialysis 6+ months, open-label single-arm, no comparator",
+   "efficacy": "No trial data. Earlier compassionate-use recipient Lisa Pisano (April 2024, with a heart pump) had her kidney removed after about 47 days (unverified) and died in July 2024.",
+   "safety": "No trial data. Endpoints include zoonotic and opportunistic infection, proteinuria and all-cause mortality.",
+   "differentiation": "Tests whether thymic tissue can induce tolerance with fewer edits; sits in the same company as UKidney.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07224763"
+  },
+  {
+   "drug": "EGEN-2784 (69-edit pig kidney)",
+   "brand": "EGEN-2784",
+   "company": "eGenesis (private)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Pig kidney with three glycan antigens eliminated, seven human transgenes inserted and endogenous retroviruses inactivated",
+   "modality": "Gene-edited xenograft (organ replacement)",
+   "status": "Phase 1",
+   "statusDetail": "FDA cleared the RESTORE Phase 1/2/3 trial (33 patients, ages 50-70, on the human-kidney waitlist); start expected Q1 2027; six patients treated so far under expanded access",
+   "dosing": "One-time surgical transplant plus lifelong immunosuppression (tegoprubart is part of the regimen in at least one recipient)",
+   "keyTrial": "Expanded access at Massachusetts General Hospital (n=6, no comparator); RESTORE planned n=33, single-arm",
+   "efficacy": "Longest function in any living recipient: Molly Falco, transplanted 22 Nov 2025, was off dialysis at one year. Tim Andrews reached 271 days before removal and then received a human kidney; two patients have moved on to human kidneys.",
+   "safety": "Adverse events not reported by the company. A published case showed T-cell-mediated rejection within a week, reversed with stronger immunosuppression (Nature Medicine, Jan 2026). Andrews' graft was removed for rejection.",
+   "differentiation": "Strongest human graft durability to date and a registrational trial about to start, but no controlled data and a private company.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant"
+  },
+  {
+   "drug": "Tegoprubart",
+   "brand": "",
+   "company": "Eledon Pharmaceuticals",
+   "ticker": "ELDN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-CD40 ligand monoclonal antibody that replaces tacrolimus to prevent rejection",
+   "modality": "Monoclonal antibody",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2 BESTOW complete; Phase 3 LEGACY (about 600 patients) planned to start Q4 2026; FDA Fast Track granted Sept 2026",
+   "dosing": "IV infusion, 20 mg/kg over 1 hour in BESTOW, on top of rATG induction, steroids and mycophenolate",
+   "keyTrial": "BESTOW (NCT05983770): n=127, de novo kidney transplant, tegoprubart vs tacrolimus",
+   "efficacy": "12-month eGFR 69 vs 66 mL/min/1.73m2 (n=51 vs 56), not statistically significant. Extension data: eGFR 71 vs 58 at month 24 (smaller arms, not the randomized endpoint).",
+   "safety": "Biopsy-proven acute rejection 20.6% vs 14.1% with tacrolimus in the first year; none after month 6 in the tegoprubart arm vs seven with tacrolimus. Serious adverse events were comparable.",
+   "differentiation": "Not a competing organ but the leading new anti-rejection drug and part of the eGenesis xenotransplant regimen.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05983770"
+  },
+  {
+   "drug": "Imlifidase",
+   "brand": "Idefirix (EU)",
+   "company": "Hansa Biopharma",
+   "ticker": "HNSA",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "IgG-cleaving enzyme (IdeS) that removes donor-specific antibodies before transplant",
+   "modality": "Recombinant enzyme",
+   "status": "Filed",
+   "statusDetail": "FDA BLA (accelerated pathway) accepted Feb 2026; PDUFA action date 19 Dec 2026",
+   "dosing": "Single IV dose of 0.25 mg/kg about 24 hours before transplant; a second dose is allowed",
+   "keyTrial": "ConfIdeS (NCT04935177): n=64, cPRA 99.9% or higher with positive crossmatch, randomized 1:1 vs best available treatment or waitlist",
+   "efficacy": "12-month eGFR 51.5 vs 19.3 mL/min/1.73m2 (difference 32.2, p<0.0001; non-transplanted patients count as zero); dialysis independence also favored imlifidase (p=0.0007).",
+   "safety": "No new safety signals reported. Earlier Phase 2 pool (n=39): antibody-mediated rejection in 38%. European post-authorization study (n=50): 92% graft survival, 98% patient survival at one year.",
+   "differentiation": "Targets the same highly sensitized patients most likely to enter xenotransplant trials; approval would give them a human-kidney option.",
+   "annualSalesUSDm": 8,
+   "salesYear": "9M 2026 (80.7 MSEK, converted at about 10 SEK per USD)",
+   "sourceUrl": "https://news.cision.com/hansa-biopharma-ab/r/imlifidase-successfully-meets-primary-endpoint-in-pivotal-us-phase-3-confides-trial-in-kidney-transp,c4239397"
+  },
+  {
+   "drug": "Belatacept",
+   "brand": "Nulojix",
+   "company": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective T-cell costimulation blocker (CTLA-4 Ig fusion protein)",
+   "modality": "Fusion protein",
+   "status": "Approved",
+   "statusDetail": "US approval 2011 for kidney transplant rejection prophylaxis in EBV-seropositive adults",
+   "dosing": "IV over 30 minutes: 10 mg/kg on days 1 and 5 and weeks 2, 4, 8, 12, then 5 mg/kg every 4 weeks",
+   "keyTrial": "BENEFIT (label Study 1): about 450 patients, belatacept recommended regimen vs cyclosporine",
+   "efficacy": "Patient and graft survival at 12 months 96.5% vs 93.2% with cyclosporine; kidney function advantage over calcineurin inhibitors (figures not confirmed in this session).",
+   "safety": "Biopsy-proven acute rejection 19.9% vs 10.4% at 12 months; post-transplant lymphoproliferative disorder (PTLD) about 1.1% vs 0.2%. Boxed warning for PTLD, other malignancies and serious infections; EBV-seropositive patients only.",
+   "differentiation": "Calcineurin-inhibitor-free option that preserves kidney function but needs monthly infusions.",
+   "annualSalesUSDm": 0,
+   "salesYear": "not disclosed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c16ac648-d5d2-9f7d-8637-e2328572754e"
+  },
+  {
+   "drug": "Deceased-donor kidney allotransplant",
+   "brand": "",
+   "company": "Transplant centers (OPTN network)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Human donor kidney replacing the failed organ, with lifelong immunosuppression",
+   "modality": "Human organ transplant",
+   "status": "Approved",
+   "statusDetail": "Established standard of care; supply limited by donor availability",
+   "dosing": "One-time surgery, then daily oral immunosuppression (usually tacrolimus, mycophenolate, steroid)",
+   "keyTrial": "US registry data (SRTR/OPTN); no single pivotal trial",
+   "efficacy": "10-year patient survival for deceased-donor recipients rose to 66.9% (2008-2011 cohort); recipients live about 10 to 15 years longer than comparable dialysis patients. One-year graft survival is about 93-96% in the belatacept label trial arms.",
+   "safety": "Rejection, infections, cancer and drug toxicity; wait of about 3 to 5 years, and highly sensitized patients may never get a match.",
+   "differentiation": "The benchmark any xenograft must beat on durability, limited only by organ supply.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kidney_transplantation"
+  },
+  {
+   "drug": "Maintenance hemodialysis",
+   "brand": "",
+   "company": "DaVita, Fresenius Medical Care and others",
+   "ticker": "DVA",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Machine filtration of blood to replace kidney function",
+   "modality": "Dialysis (procedure)",
+   "status": "Approved",
+   "statusDetail": "Default therapy for kidney failure",
+   "dosing": "In-center or home, typically three sessions a week of 3 to 4 hours",
+   "keyTrial": "US registry data (USRDS); no pivotal trial",
+   "efficacy": "Keeps patients alive but five-year survival after starting dialysis is roughly 40% (unverified); quality of life is poor versus transplant.",
+   "safety": "Cardiovascular mortality, infection, vascular access problems and fluid and electrolyte shifts.",
+   "differentiation": "Universally available today and the fallback if a xenograft fails, as it has been for every pig-kidney recipient whose graft was removed.",
+   "annualSalesUSDm": 13653,
+   "salesYear": "2025 (DaVita revenue only; Fresenius not captured)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/DaVita"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Longest documented kidney function in a living human recipient, per product (days)",
+   "unit": "days",
+   "higherIsBetter": true,
+   "caveat": "Single-patient compassionate-use or expanded-access cases, not trial endpoints. Different recipients, immunosuppression regimens and reasons for graft removal. The EGEN-2784 patient was still off dialysis at 365 days.",
+   "values": [
+    {
+     "drug": "EGEN-2784 (69-edit pig kidney)",
+     "value": 365,
+     "note": "Molly Falco, transplanted 22 Nov 2025, still functioning at one year (company release 23 Nov 2026); second-longest case Andrews 271 days"
+    },
+    {
+     "drug": "UKidney (10-gene-edited pig kidney)",
+     "value": 130,
+     "note": "Towana Looney, Nov 2024 to April 2025, kidney removed (unverified day count)"
+    },
+    {
+     "drug": "UThymoKidney (GGTA1-knockout pig kidney with thymus tissue)",
+     "value": 47,
+     "note": "Lisa Pisano, April to May 2024, kidney removed (unverified day count)"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "UTHR",
+   "assetId": "ukidney-esrd",
+   "drug": "UKidney (10 gene-edited pig kidney)",
+   "verdict": "Too early to call",
+   "summary": "UKidney has no controlled efficacy data: EXPAND started 29 Oct 2025 and the company has released no outcomes, and its only living-recipient history is a roughly 130-day graft (unverified). eGenesis has a longer documented graft (one year) and an FDA-cleared registrational trial about to start. UKidney's edge is manufacturing scale and a head start in the registrational pathway.",
+   "efficacyVs": "No head-to-head data. The one compassionate-use UKidney case lasted about 130 days (unverified) against one year for EGEN-2784 (Falco) and 271 days for another EGEN-2784 patient; human kidneys and dialysis remain the benchmarks. 24-week participant and graft survival in the first six EXPAND patients will be the first real read.",
+   "safetyVs": "No safety data released. Pig-kidney recipients face rejection, infection under heavy immunosuppression and a theoretical zoonotic risk; every graft that failed so far returned the patient to dialysis. EGEN-2784 has reported a rapid T-cell rejection that was reversed, with no pooled adverse event data for either program.",
+   "convenienceVs": "One-time surgery plus lifelong immunosuppression, versus three dialysis sessions a week; patients must live within 3 hours of NYU Langone or Northwestern and be CMV and EBV seropositive. Donor-organ supply is not a constraint, unlike human kidneys, and the 12-week wait between the first two transplants limits near-term pace.",
+   "timingAndCommercial": "Sixth EXPAND transplant expected by end of 2026, FDA data review about 12 weeks later, then a protocol amendment to enlarge the study and add centers; FDA feedback estimated Q2 2027. eGenesis plans RESTORE (n=33) in Q1 2027, so the two are on similar clocks. Three pathogen-free facilities (Virginia, Minnesota, Houston) give UTHR a manufacturing lead, but kidney xenotransplant adds no revenue before about 2029-2030 and UTHR is driven by Tyvaso sales (Q3 2026 revenue $832.5 million).",
+   "whatWouldChangeView": "Positive: all six EXPAND patients alive with functioning grafts past 24 weeks, with FDA agreement to expand. Negative: early graft loss or a death in the first cohort, a zoonotic infection, or a hold from the independent data committee."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-19",
+   "dateLabel": "19 Dec 2026",
+   "company": "Hansa Biopharma",
+   "drug": "Imlifidase",
+   "event": "FDA action date (PDUFA) on the BLA for desensitization of highly sensitized kidney transplant candidates",
+   "whyItMatters": "An approval gives the hardest-to-match patients a human-kidney route, narrowing the group that most needs a xenograft."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "company": "Eledon Pharmaceuticals",
+   "drug": "Tegoprubart",
+   "event": "Planned start of Phase 3 LEGACY (about 600 patients, tegoprubart vs tacrolimus)",
+   "whyItMatters": "A stronger anti-rejection drug would improve allotransplant durability and may also underpin xenotransplant regimens."
+  },
+  {
+   "date": "2027-02-12",
+   "dateLabel": "About Feb 2027",
+   "company": "United Therapeutics",
+   "drug": "UThymoKidney",
+   "event": "Earliest second EXTEND transplant, 12 weeks after the first on 20 Nov 2026 (estimate)",
+   "whyItMatters": "Shows whether the thymus-based approach keeps pace with the UKidney program."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "company": "eGenesis",
+   "drug": "EGEN-2784",
+   "event": "Planned start of the RESTORE Phase 1/2/3 trial (33 patients, ages 50-70, waitlisted)",
+   "whyItMatters": "The main direct competitor to UKidney enters its registrational study with the longest documented pig-kidney function."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "company": "Eledon Pharmaceuticals",
+   "drug": "Tegoprubart",
+   "event": "Cash runway guidance ends (Q2 2027); financing or partnering expected before Phase 3 progresses",
+   "whyItMatters": "Funding of the leading tegoprubart program, used in the eGenesis xenotransplant regimen, affects both xenotransplant and allotransplant competition."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "2027 (estimate)",
+   "company": "eGenesis",
+   "drug": "EGEN-2784",
+   "event": "First RESTORE patients reach 24-week endpoints (estimate, assumes Q1 2027 start)",
+   "whyItMatters": "The first controlled-design pig-kidney readout outside United Therapeutics, setting the bar on graft and patient survival."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov: EXPAND (NCT06878560)",
+   "date": "2026.03.27",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06878560"
+  },
+  {
+   "name": "ClinicalTrials.gov: EXTEND (NCT07224763)",
+   "date": "2026.09.09",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07224763"
+  },
+  {
+   "name": "United Therapeutics: first EXTEND transplant (via StockTitan)",
+   "date": "2026.11.20",
+   "url": "https://www.stocktitan.net/news/UTHR/united-therapeutics-corporation-announces-first-transplant-in-extend-ziekosxey3rc.html"
+  },
+  {
+   "name": "United Therapeutics: Houston xenograft facility (via StockTitan)",
+   "date": "2026.10.20",
+   "url": "https://www.stocktitan.net/news/UTHR/united-therapeutics-expands-organ-manufacturing-capabilities-with-k5hbfxz7c29r.html"
+  },
+  {
+   "name": "MedPath: first EXPAND transplant",
+   "date": "2025.11.03",
+   "url": "https://trial.medpath.com/news/fdc402a8f00f01ef/united-therapeutics-achieves-first-clinical-xenotransplantation-with-genetically-modified-pig-kidney-in-expand-trial"
+  },
+  {
+   "name": "NYU Langone: first gene-edited pig kidney clinical trial begins",
+   "date": "2025.11.03",
+   "url": "https://nyulangone.org/news/first-gene-edited-pig-kidney-transplant-clinical-trial-begins-nyu-langone-health"
+  },
+  {
+   "name": "eGenesis and Mass General Brigham: first patient past one year of dialysis independence",
+   "date": "2026.11.23",
+   "url": "https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant"
+  },
+  {
+   "name": "eGenesis: clinical update on EGEN-2784 expanded access",
+   "date": "2026.09.03",
+   "url": "https://egenesisbio.com/news-media/press-releases/egenesis-announces-clinical-update-in-ongoing-expanded-access-study-of-egen-2784-in-patients-with-kidney-failure"
+  },
+  {
+   "name": "Nature Medicine: immune profiling in a living recipient of a gene-edited pig kidney (PubMed 41507576)",
+   "date": "2026.01.08",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41507576"
+  },
+  {
+   "name": "Eledon: BESTOW topline results",
+   "date": "2025.11.06",
+   "url": "https://ir.eledon.com/node/10891"
+  },
+  {
+   "name": "Eledon press releases (tegoprubart, BESTOW extension, Phase 3 plans)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/ELDN/"
+  },
+  {
+   "name": "ClinicalTrials.gov: BESTOW (NCT05983770)",
+   "date": "2026.07.22",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05983770"
+  },
+  {
+   "name": "ClinicalTrials.gov: tegoprubart studies including Phase 3 (NCT07835581)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=tegoprubart&pageSize=10"
+  },
+  {
+   "name": "Hansa Biopharma: ConfIdeS Phase 3 topline",
+   "date": "2025.09.24",
+   "url": "https://news.cision.com/hansa-biopharma-ab/r/imlifidase-successfully-meets-primary-endpoint-in-pivotal-us-phase-3-confides-trial-in-kidney-transp,c4239397"
+  },
+  {
+   "name": "ClinicalTrials.gov: ConfIdeS (NCT04935177)",
+   "date": "2025.06.20",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04935177"
+  },
+  {
+   "name": "Hansa Biopharma: Q3 2026 results",
+   "date": "2026.11.11",
+   "url": "https://www.stocktitan.net/news/HNSA/hansa-biopharma-reports-third-quarter-and-interim-year-to-date-2026-gttjwdyzytm3.html"
+  },
+  {
+   "name": "Hansa Biopharma press releases (FDA PDUFA 19 Dec 2026)",
+   "date": "2026.10.23",
+   "url": "https://www.stocktitan.net/news/HNSA/"
+  },
+  {
+   "name": "Hansa Biopharma: Phase 2 imlifidase 3-year outcomes, Am J Transplant (PubMed 34236770)",
+   "date": "2021.07.19",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=34236770"
+  },
+  {
+   "name": "DailyMed: Nulojix (belatacept) label",
+   "date": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c16ac648-d5d2-9f7d-8637-e2328572754e"
+  },
+  {
+   "name": "NIDDK: kidney disease statistics",
+   "date": "",
+   "url": "https://www.niddk.nih.gov/health-information/health-statistics/kidney-disease"
+  },
+  {
+   "name": "National Kidney Foundation: pig kidney transplants explained",
+   "date": "2026.04.01",
+   "url": "https://www.kidney.org/news-stories/pig-kidney-transplants-humans-xenotransplantation-explained-experts"
+  },
+  {
+   "name": "Wikipedia: DaVita (2025 revenue and patients)",
+   "date": "",
+   "url": "https://en.wikipedia.org/wiki/DaVita"
+  },
+  {
+   "name": "Wikipedia: Kidney transplantation",
+   "date": "",
+   "url": "https://en.wikipedia.org/wiki/Kidney_transplantation"
+  },
+  {
+   "name": "Wikipedia: United Therapeutics (2025 revenue)",
+   "date": "",
+   "url": "https://en.wikipedia.org/wiki/United_Therapeutics"
+  },
+  {
+   "name": "United Therapeutics press releases (Q3 2026 results, via StockTitan)",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/UTHR/"
+  }
+ ],
+ "researchNotes": "The company record's UKidney figures were consistent with sources. Differences found: ClinicalTrials.gov lists EXPAND as Phase 1/2 with eligibility ages 40-70 and sites NYU Langone and Northwestern, while company and NYU releases say Phase 1/2/3 and ages 55-70, and an NKF page names NYU and Mass General; I used the registry. No count of EXPAND transplants performed is public, so the sixth-transplant date and FDA timeline rest on the company record. Unverified: the 130-day Looney and 47-day Pisano graft durations (from memory; sources confirm only Nov 2024 to April 2025 and removal for infection complications, and April 2024 to death in July 2024), roughly 40% five-year dialysis survival, belatacept GFR figures, and the Hansa sales conversion at about 10 SEK per USD. Belatacept sales are not disclosed by BMS in what I fetched, so 0 means not reported, not zero sales. The DaVita figure is one dialysis provider, not the market; Fresenius 2025 revenue was not found. ConfIdeS eGFR comparison counts non-transplanted patients as zero, so it overstates the per-patient gap, and the control arm was heterogeneous. BESTOW 12-month numbers come from a search summary of the company release and trade press, not a primary page fetched. Chinese programs (for example ClonOrgan at Xijing Hospital, a 6-gene-edited kidney functioning more than 200 days in 2025) were left out of the drug table because they are not US trials and I found no 2026 status. Results of the ConfIdeS presentation at ATC June 2026 were not found. Metric 2 (tolerability) was omitted because no like-for-like safety number exists for UKidney. The one efficacy metric uses single patients and is directional only.",
+ "_verified": false
+}

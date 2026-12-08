@@ -1,0 +1,386 @@
+{
+ "id": "systemic-mastocytosis",
+ "name": "Systemic mastocytosis: KIT D816V inhibitors",
+ "area": "Hematology",
+ "definition": "Systemic mastocytosis (SM) is a clonal mast cell neoplasm, driven by the KIT D816V mutation in about 95% of cases (unverified), that infiltrates bone marrow and other organs. The class covers non-advanced SM (indolent and smoldering, with symptoms from mast cell mediator release) and advanced SM (aggressive SM, SM with an associated hematologic neoplasm, mast cell leukemia), where organ damage and reduced survival occur.",
+ "epidemiology": "SM is an orphan disease with no firm incidence or prevalence figure; indolent SM makes up more than 90% of systemic cases (unverified) and advanced SM is a small minority. A Danish registry estimate of about 10 cases per 100,000 people (unverified, from memory) is the figure most often cited, and a November 2026 review notes diagnostic delays approaching 7 years, so many patients are undiagnosed. I did not find a sourced count of diagnosed or drug-treated patients for the US, EU or Japan.",
+ "standardOfCare": "Non-advanced SM is managed with supportive care (H1 and H2 antihistamines, cromolyn, leukotriene blockers, epinephrine for anaphylaxis); avapritinib 25 mg once daily is the only approved KIT inhibitor for indolent SM, and bezuclastinib has an FDA decision due 30 Dec 2026. Advanced SM is treated with avapritinib 200 mg once daily or midostaurin 100 mg twice daily; imatinib covers rare KIT D816V-negative cases, and some patients go to transplant.",
+ "standardOfCareShort": "Ayvakit; midostaurin; antihistamines and cromolyn",
+ "marketSize": "Sanofi reported Ayvakit sales of EUR 203M in Q3 2026 (US EUR 178M) and EUR 570M for the first nine months; Sanofi's market pro-forma Q3 figure was USD 234M, about USD 0.9B annualised across all indications (the SM share is not split out). Blueprint reported USD 479M for 2024. Midostaurin SM sales are not split out in any source I could open.",
+ "unmetNeed": "Ayvakit is the only approved KIT inhibitor for indolent SM, so patients who cannot tolerate edema or cognitive effects have no approved alternative. Symptom response is partial: only 25% of PIONEER patients reached a 50% symptom reduction at week 24 (10% on placebo), and no approved drug is shown to eradicate the clone.",
+ "drugs": [
+  {
+   "drug": "bezuclastinib (non-advanced SM)",
+   "brand": "Not yet named for SM (Ekitna is the GIST brand, approved 24 Nov 2026)",
+   "company": "Cogent Biosciences",
+   "ticker": "COGT",
+   "tracked": true,
+   "trackedTicker": "COGT",
+   "mechanism": "Selective type I KIT inhibitor targeting D816V and other exon 17 mutations, sparing PDGFR alpha and FLT3.",
+   "modality": "Small molecule",
+   "status": "Filed",
+   "statusDetail": "NDA accepted 16 Mar 2026; PDUFA date 30 Dec 2026, no advisory committee planned and no review issues identified at acceptance.",
+   "dosing": "Oral tablet, once daily (100 mg per HCPLive only; the registry and company releases do not state the dose).",
+   "keyTrial": "SUMMIT Part 2 (NCT05186753), randomized 2:1 double-blind registrational Phase 2, n=178 or 179 (118 or 119 bezuclastinib, 60 placebo; sources differ) in indolent or smoldering SM, plus best supportive care in both arms, 24 weeks then open-label.",
+   "efficacy": "Week 24 MS2D2 total symptom score change -24.3 (-43%) vs -15.4 (-29%), placebo-adjusted -8.9 points (p=0.0002). At least 50% symptom reduction 34.3% vs 18.1% (company record; not in the releases I opened); at least 50% tryptase reduction 87.4% vs 0% (p<0.0001).",
+   "safety": "ALT/AST elevation 22.0% vs 6.6% (grade 3 or higher 5.9% vs 0%); 5.9% stopped for treatment-related events by week 24, all liver enzyme rises that resolved. Hair color change 69.5% vs 5.0%, altered taste 23.7%, nausea 22.0%; serious adverse events 4.2% vs 5.0%; the GIST label carries a boxed hepatotoxicity warning.",
+   "differentiation": "Deeper tryptase reduction than Ayvakit in separate trials and no intracranial bleeding or cognitive signal in the releases, at the cost of liver enzyme elevations and frequent hair color change.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed in SM",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1622229/000119312525157390/d92808dex991.htm"
+  },
+  {
+   "drug": "bezuclastinib (advanced SM)",
+   "brand": "Not yet named for SM",
+   "company": "Cogent Biosciences",
+   "ticker": "COGT",
+   "tracked": true,
+   "trackedTicker": "COGT",
+   "mechanism": "Selective type I KIT D816V inhibitor.",
+   "modality": "Small molecule",
+   "status": "Filed",
+   "statusDetail": "NDA submitted 30 Jun 2026, accepted 15 Sep 2026; PDUFA date 29 Jun 2027, no advisory committee planned.",
+   "dosing": "Oral, 150 mg once daily.",
+   "keyTrial": "APEX Part 2 (NCT04996875), registrational single-arm Phase 2, n=81 treated (57 SM with associated hematologic neoplasm, 11 aggressive SM, 13 mast cell leukemia); data cutoff 31 Mar 2026.",
+   "efficacy": "Response by modified IWG-MRT-ECNM (International Working Group-Myeloproliferative Neoplasms Research and Treatment-European Competence Network on Mastocytosis) criteria: 65% including clinical improvement in 68 evaluable patients, and 57% complete remission, complete remission with partial hematologic recovery, or partial remission. 12-month progression-free survival 79%, overall survival 87%; at least 50% tryptase reduction 89%; duration of response not reported.",
+   "safety": "Treatment-related neutropenia 31%, hair color change 31%, altered taste 28%, thrombocytopenia 25%, ALT/AST elevation 21% (two grade 3, one discontinuation). Overall grade 3 or higher rates, discontinuation rate, deaths and bleeding are not in the releases; dose reductions or discontinuations were called infrequent.",
+   "differentiation": "Complete or partial response rate equal to Ayvakit's 57% across separate single-arm trials, so the case rests on tolerability and the absence of a reported intracranial bleeding signal, which single-arm data cannot yet prove.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed in SM",
+   "sourceUrl": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-detailed-data-from-apex-pivotal-trial-3oipoqud7hnr.html"
+  },
+  {
+   "drug": "avapritinib (indolent SM)",
+   "brand": "Ayvakit",
+   "company": "Sanofi (acquired Blueprint Medicines, 2025)",
+   "ticker": "SNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Type I KIT and PDGFRA inhibitor active against D816V.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved for indolent SM in May 2023; label revised 20 Oct 2026 to add a 50 mg dose after 6 months.",
+   "dosing": "Oral, 25 mg once daily; may increase to 50 mg once daily after at least 6 months if clinically indicated. Not recommended if platelets are below 50 x 10^9/L.",
+   "keyTrial": "PIONEER Part 2 (NCT03731260), randomized double-blind Phase 2, n=212 (141 avapritinib 25 mg, 71 placebo), plus best supportive care.",
+   "efficacy": "Week 24 ISM-SAF (Indolent Systemic Mastocytosis Symptom Assessment Form) total symptom score change -15.33 vs -9.64 (difference -5.69, 95% CI -10.16 to -1.23, p=0.012). At least 50% symptom reduction 25% vs 10%; at least 50% tryptase reduction 53.9% vs 0%; at least 50% KIT D816V allele reduction 67.8% vs 6.3%.",
+   "safety": "Eye edema 13% vs 7%, dizziness 13%, peripheral edema 12% vs 6%, flushing 11% vs 4%; cognitive adverse reactions 7.8% vs 7.0%; no intracranial hemorrhage in 246 ISM patients; 0.7% (1 patient) discontinued at 24 weeks. Over a median 40 months, 3% (7 of 226) stopped for treatment-related events (JACI 2026); no boxed warning.",
+   "differentiation": "Only approved KIT inhibitor for indolent SM, with about 3 years of safety follow-up and a flexible 25 mg or 50 mg dose.",
+   "annualSalesUSDm": 936,
+   "salesYear": "Q3 2026 annualised (Sanofi market pro-forma USD 234M x 4); all indications, SM share not split",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=645c887c-8cd4-4623-8da9-ac223d71a8b9&type=display"
+  },
+  {
+   "drug": "avapritinib (advanced SM)",
+   "brand": "Ayvakit",
+   "company": "Sanofi (acquired Blueprint Medicines, 2025)",
+   "ticker": "SNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Type I KIT and PDGFRA inhibitor active against D816V.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved for advanced SM in June 2021.",
+   "dosing": "Oral, 200 mg once daily. Not recommended if platelets are below 50 x 10^9/L.",
+   "keyTrial": "EXPLORER (Phase 1) and PATHFINDER (Phase 2), single-arm, 53 evaluable patients in the label efficacy population.",
+   "efficacy": "Overall response (complete remission, complete remission with partial hematologic recovery, or partial remission) 57% (95% CI 42-70): aggressive SM 100% (n=2), SM with associated hematologic neoplasm 58% (n=40), mast cell leukemia 45% (n=11). Median time to response 2.1 months; median duration of response 38.3 months; median follow-up 11.6 months.",
+   "safety": "Edema 79% (5% grade 3 or higher); intracranial hemorrhage 2.9% across 749 GIST and advanced SM patients (permanent discontinuation required; 3.8% in advanced SM at 200 mg). 10% permanently discontinued for adverse reactions, 68% needed dose reductions; cognitive effects 28% in advanced SM (33% across indications).",
+   "differentiation": "Longest follow-up in advanced SM, and a retrospective pooled analysis in Blood (online 23 Nov 2026) linked avapritinib to better overall survival than midostaurin after risk-score adjustment.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Included in the indolent SM row (sales are not split by indication)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=645c887c-8cd4-4623-8da9-ac223d71a8b9&type=display"
+  },
+  {
+   "drug": "midostaurin",
+   "brand": "Rydapt",
+   "company": "Novartis",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Multi-kinase inhibitor (KIT, FLT3, PKC and others) with activity against KIT D816V.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved for advanced SM in 2017 (year from memory, unverified; the current label, revised Jun 2026, lists the indication).",
+   "dosing": "Oral, 100 mg twice daily with food.",
+   "keyTrial": "Study 2 (n=116), open-label single-arm, advanced SM; Study 3 (n=26).",
+   "efficacy": "Label response (modified Valent criteria, complete plus incomplete remission, 6 cycles) 21% (95% CI 13-31) in 89 evaluable patients. Post hoc modified IWG-MRT-ECNM analysis: 17% (19 of 115; 95% CI 10-25; 2% complete, 15% partial remission); median duration of response not reached.",
+   "safety": "Nausea 82%, vomiting 68%, diarrhea 54%, edema 40%; grade 3 or higher lymphopenia 42%, anemia 38%, thrombocytopenia 27%; 21% discontinued for adverse reactions. Warnings include interstitial lung disease and pneumonitis (some fatal); QT monitoring is in the dosing section, with no dedicated QT warning.",
+   "differentiation": "First approved advanced SM drug, but a lower response rate and more gastrointestinal and hematologic toxicity than the newer KIT D816V-selective agents in separate trials.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Marketed (AML and advanced SM) but sales not found in sources opened; 0 is a placeholder",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=11fa3fc9-6776-49a6-b1c1-653f627c3e58&type=display"
+  },
+  {
+   "drug": "elenestinib",
+   "brand": "",
+   "company": "Sanofi (acquired Blueprint Medicines, 2025)",
+   "ticker": "SNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Highly selective KIT D816V inhibitor (BLU-263), designed to have lower brain penetration than avapritinib.",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "HARBOR Phase 2/3 recruiting; registry primary completion 30 Sep 2032; no filing date set.",
+   "dosing": "Oral, once daily (dose in mg not stated in the registry).",
+   "keyTrial": "HARBOR (NCT04910685), randomized double-blind Phase 2/3 versus placebo plus symptom-directed therapy, n=534 planned, indolent SM; smoldering SM and avapritinib-pretreated cohorts included.",
+   "efficacy": "No controlled efficacy data in the sources I opened. Primary endpoints are ISM-SAF total symptom score change at week 13 (Part 1) and week 49 (Part 2).",
+   "safety": "No safety data in the sources I opened.",
+   "differentiation": "Sanofi's follow-on to Ayvakit in indolent SM; a 2032 primary completion places it years behind bezuclastinib.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04910685"
+  },
+  {
+   "drug": "masitinib",
+   "brand": "Masivet/Kinavet (veterinary); none in SM",
+   "company": "AB Science",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral tyrosine kinase inhibitor (KIT wild-type and LYN/FYN), not selective for D816V.",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "Confirmatory Phase 3 (NCT04333108) shows status unknown: last registry update May 2023 and estimated primary completion Dec 2024 has passed; no US filing found.",
+   "dosing": "Oral, weight-based daily dosing (unverified).",
+   "keyTrial": "NCT04333108, Phase 3, n=140 estimated, severe indolent or smoldering SM unresponsive to symptomatic therapy; an earlier Phase 3 (NCT00814073, n=135) completed in Nov 2015.",
+   "efficacy": "No current data opened; the earlier Phase 3 reported 18.7% vs 7.4% response on handicap symptoms (unverified, from memory).",
+   "safety": "Not verified in this session.",
+   "differentiation": "Non-D816V-selective option for symptomatic patients; a US filing looks unlikely given the registry status.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed in SM",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=masitinib&query.cond=mastocytosis&pageSize=10"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Advanced SM response rate: complete remission, complete remission with partial hematologic recovery, or partial remission (modified IWG-MRT-ECNM)",
+   "unit": "%",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial comparison of single-arm studies with different sizes, follow-up and evaluable populations, with no head-to-head data. Clinical improvement is excluded from all three values; midostaurin's figure is a post hoc re-analysis at 6 cycles in a pre-2017 population (41% previously treated), and bezuclastinib's follow-up is shorter than avapritinib's duration data.",
+   "values": [
+    {
+     "drug": "bezuclastinib (advanced SM)",
+     "value": 57,
+     "note": "APEX, best response in 68 evaluable patients, 150 mg daily, cutoff 31 Mar 2026"
+    },
+    {
+     "drug": "avapritinib (advanced SM)",
+     "value": 57,
+     "note": "Ayvakit label, n=53, EXPLORER and PATHFINDER, median follow-up 11.6 months"
+    },
+    {
+     "drug": "midostaurin",
+     "value": 17,
+     "note": "Rydapt label, post hoc modified IWG-MRT-ECNM, 19 of 115 at 6 cycles"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "COGT",
+   "assetId": "bezuclastinib-nonadvsm",
+   "drug": "bezuclastinib (non-advanced SM)",
+   "verdict": "Differentiated",
+   "summary": "SUMMIT shows a placebo-controlled symptom benefit and a much deeper tryptase response than Ayvakit's PIONEER, but the symptom gap is modest on a baseline-adjusted view and the liver enzyme signal is a cost. There is no head-to-head test, and the 30 Dec 2026 FDA decision is the key event.",
+   "efficacyVs": "Placebo-adjusted symptom change was -8.9 points on MS2D2 (SUMMIT) versus -5.69 on ISM-SAF (PIONEER), but the scales differ; as a share of baseline, bezuclastinib gained about 14 points over placebo (-43% vs -29%) and avapritinib about 12 (-31% vs -19%, my calculation). At least 50% tryptase reduction was 87.4% vs 53.9%.",
+   "safetyVs": "Bezuclastinib adds ALT/AST elevation (22.0%, grade 3 or higher 5.9%, 5.9% discontinuation) and hair color change (69.5%); Ayvakit's ISM label shows edema and flushing, with 0.7% discontinuation and no intracranial hemorrhage in 246 ISM patients. The GIST label's boxed hepatotoxicity warning (ALT/AST rise 43% with sunitinib) may carry into the SM label.",
+   "convenienceVs": "Both are oral once-daily tablets; Ayvakit offers 25 mg with a 50 mg step-up, while bezuclastinib will likely need baseline and serial liver tests. Cogent has not disclosed the SM dose, price or label wording.",
+   "timingAndCommercial": "Cogent has no partner and a commercial team in place after the Ekitna GIST approval of 24 Nov 2026; cash was USD 791.1M at 30 Sep 2026, funded into late 2028. Sanofi can defend with Ayvakit's established base (USD 234M market pro-forma in Q3 2026), the new 50 mg option and about 3 years of safety follow-up.",
+   "whatWouldChangeView": "A label without a liver boxed warning, or ASH 2026 switch data showing responses in avapritinib-treated patients, would support Best-in-class potential. A restrictive liver monitoring requirement or a complete response letter would move the view to Comparable or Behind."
+  },
+  {
+   "ticker": "COGT",
+   "assetId": "bezuclastinib-advsm",
+   "drug": "bezuclastinib (advanced SM)",
+   "verdict": "Comparable",
+   "summary": "APEX shows a 57% complete or partial response rate (65% counting clinical improvement), equal to Ayvakit's 57% across separate single-arm trials, with no duration of response or mature survival yet. Differentiation depends on tolerability, which the releases do not quantify.",
+   "efficacyVs": "Response of 57% (complete, partial or complete with partial hematologic recovery) vs 57% for avapritinib and 17% for midostaurin (post hoc, 6 cycles); 12-month progression-free survival 79% and overall survival 87%. Avapritinib has a median duration of response of 38.3 months, and bezuclastinib has none reported.",
+   "safetyVs": "Neutropenia 31%, thrombocytopenia 25% and ALT/AST elevation 21% are treatment-related; overall grade 3 or higher rates, deaths and bleeding were not disclosed. Avapritinib carries edema (79%) and intracranial hemorrhage (3.8% in advanced SM at 200 mg), so a clean bleeding record would be the main edge.",
+   "convenienceVs": "150 mg once daily oral, versus avapritinib 200 mg once daily and midostaurin 100 mg twice daily with food. Liver, neutrophil and platelet monitoring is likely.",
+   "timingAndCommercial": "PDUFA 29 Jun 2027 puts it about six years behind Ayvakit and ten behind midostaurin in advanced SM. The population is small, so the filing matters more for label breadth and physician familiarity than for sales.",
+   "whatWouldChangeView": "Full APEX safety, duration of response and overall survival data showing lower bleeding and cytopenia rates than avapritinib would move this to Differentiated. A high grade 3 or higher toxicity rate or early progression would move it to Behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-12",
+   "dateLabel": "ASH, 12-15 Dec 2026, New Orleans",
+   "company": "Cogent Biosciences",
+   "drug": "bezuclastinib (avapritinib switch cohort)",
+   "event": "First clinical results from the SUMMIT sub-study of about 30 patients switched from avapritinib to bezuclastinib, plus skin and neurocognitive symptom posters.",
+   "whyItMatters": "Tests whether bezuclastinib works in avapritinib-treated patients, the Ayvakit-experienced group that Sanofi defends."
+  },
+  {
+   "date": "2027-01-28",
+   "dateLabel": "28 Jan 2027",
+   "company": "Sanofi",
+   "drug": "avapritinib",
+   "event": "Q4 and full-year 2026 results with Ayvakit sales (Q3 2026 was EUR 203M, up 46% at constant rates).",
+   "whyItMatters": "Shows the Ayvakit growth rate going into bezuclastinib's launch."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Mar 2027 (registry estimate)",
+   "company": "H. Lee Moffitt Cancer Center",
+   "drug": "avapritinib with decitabine",
+   "event": "Primary completion of the Phase 1 study (NCT06327685, n=34) in SM with associated hematologic neoplasm.",
+   "whyItMatters": "First data on an avapritinib combination in the advanced SM subgroup where bezuclastinib has its APEX filing."
+  },
+  {
+   "date": "2027-06-11",
+   "dateLabel": "EHA 2027, Jun 2027 (dates unverified)",
+   "company": "Sanofi and Cogent",
+   "drug": "avapritinib; bezuclastinib",
+   "event": "Likely venue for updated APEX and Ayvakit advanced SM data ahead of the 29 Jun 2027 PDUFA date.",
+   "whyItMatters": "Gives cross-trial comparison points on response duration and survival before the advanced SM decision."
+  },
+  {
+   "date": "2027-06-23",
+   "dateLabel": "23 Jun 2027 (registry estimate)",
+   "company": "Sanofi (Blueprint)",
+   "drug": "avapritinib",
+   "event": "Primary completion of PIONEER (NCT03731260), the long-term indolent SM study.",
+   "whyItMatters": "Delivers longer Ayvakit durability and safety follow-up that payers and physicians will compare with bezuclastinib's 48-week data."
+  }
+ ],
+ "sources": [
+  {
+   "name": "AYVAKIT (avapritinib) FDA label, DailyMed (revised 20 Oct 2026)",
+   "date": "2026.10.20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=645c887c-8cd4-4623-8da9-ac223d71a8b9&type=display"
+  },
+  {
+   "name": "RYDAPT (midostaurin) FDA label, DailyMed (revised Jun 2026)",
+   "date": "2026.06.08",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=11fa3fc9-6776-49a6-b1c1-653f627c3e58&type=display"
+  },
+  {
+   "name": "Sanofi Q3 2026 results, Form 6-K (Ayvakit EUR 203M Q3, EUR 570M nine months, USD 234M pro-forma)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000112140426000009/pressreleaseq32026english.htm"
+  },
+  {
+   "name": "Sanofi investor calendar (Q4 and FY2026 results on 28 Jan 2027)",
+   "url": "https://www.sanofi.com/en/investors/financial-results-and-events"
+  },
+  {
+   "name": "Cogent Biosciences Q3 2026 results",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-reports-recent-business-highlights-and-third-gt1esw1geo5o.html"
+  },
+  {
+   "name": "Cogent Biosciences Q2 2026 results",
+   "date": "2026.08.10",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-reports-recent-business-highlights-and-second-s1js9oi81uk0.html"
+  },
+  {
+   "name": "Cogent: detailed APEX pivotal data at EHA 2026",
+   "date": "2026.06.12",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-detailed-data-from-apex-pivotal-trial-3oipoqud7hnr.html"
+  },
+  {
+   "name": "Cogent: FDA acceptance of AdvSM NDA",
+   "date": "2026.09.15",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-acceptance-of-new-drug-application-puivgqb26usj.html"
+  },
+  {
+   "name": "Cogent: FDA acceptance of NonAdvSM NDA",
+   "date": "2026.03.16",
+   "url": "https://www.biospace.com/press-releases/cogent-biosciences-announces-fda-acceptance-of-new-drug-application-for-bezuclastinib-in-patients-with-nonadvanced-systemic-mastocytosis-nonadvsm"
+  },
+  {
+   "name": "HCPLive: FDA accepts bezuclastinib NDA in non-advanced SM (2:1, 100 mg, n=179)",
+   "date": "2026.03.16",
+   "url": "https://www.hcplive.com/view/fda-accepts-nda-bezuclastinib-non-advanced-systemic-mastocytosis"
+  },
+  {
+   "name": "Cogent: SUMMIT Part 2 topline results (SEC 8-K exhibit 99.1)",
+   "date": "2025.07.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312525157390/d92808dex991.htm"
+  },
+  {
+   "name": "Cogent: FDA approval and launch of Ekitna in GIST",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-approval-and-launch-of-ekitnatm-rn5ctmy1xyo6.html"
+  },
+  {
+   "name": "ClinicalTrials.gov: SUMMIT NCT05186753",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05186753"
+  },
+  {
+   "name": "ClinicalTrials.gov: APEX NCT04996875",
+   "date": "2026.09.15",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04996875"
+  },
+  {
+   "name": "ClinicalTrials.gov: HARBOR NCT04910685",
+   "date": "2026.11.24",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04910685"
+  },
+  {
+   "name": "ClinicalTrials.gov: systemic mastocytosis trial search (PIONEER, SUMMIT, APEX, HARBOR, avapritinib studies)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=systemic+mastocytosis&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION&pageSize=60"
+  },
+  {
+   "name": "ClinicalTrials.gov: masitinib mastocytosis studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=masitinib&query.cond=mastocytosis&pageSize=10"
+  },
+  {
+   "name": "JACI: Avapritinib long-term disease control in indolent SM over 3 years",
+   "date": "2026.04.14",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41985569/"
+  },
+  {
+   "name": "Blood: Revised Mutation-Adjusted Risk Score (MARS-R) in advanced SM on KIT inhibitors",
+   "date": "2026.11.23",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43071607/"
+  },
+  {
+   "name": "Expert Opinion on Investigational Drugs: Targeted KIT inhibitors in SM (review)",
+   "date": "2026.11.10",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43007045/"
+  },
+  {
+   "name": "Blueprint Medicines news index (Ayvakit 2024 revenue USD 479M)",
+   "date": "2025.02.13",
+   "url": "https://www.stocktitan.net/news/BPMC/"
+  },
+  {
+   "name": "Wikipedia: Avapritinib (FDA approval dates, orientation only)",
+   "url": "https://en.wikipedia.org/wiki/Avapritinib"
+  }
+ ],
+ "researchNotes": "Unverified: SM prevalence (about 10 per 100,000), KIT D816V share (about 95%), indolent share (over 90%), midostaurin's advanced SM approval year (2017) and sales, masitinib's earlier Phase 3 result and dosing. The 34.3% vs 18.1% (at least 50% symptom reduction) and 65.4% vs 38.6% (at least 30%) SUMMIT rates come from the company record and were not found in any release I opened; the SEC topline gives only p=0.0142 and p=0.0004. SUMMIT n differs by source (178 per the company record, 179 per HCPLive), and the 100 mg dose appears only in HCPLive. Ayvakit sales are converted using Sanofi's own USD pro-forma figure, not an assumed exchange rate; the nine-month EUR 570M growth of 329% reflects the Blueprint acquisition and is not organic. Cross-trial caveats: MS2D2 and ISM-SAF scales differ, and APEX's 65% includes clinical improvement while Ayvakit's label and midostaurin's re-analysis do not. Left out: imatinib (KIT D816V-negative niche), cromolyn and antihistamines (generic supportive care), cladribine and interferon (rarely used), BLU-808 and other anti-KIT agents (no SM Phase 2 or 3 registry trials found), and elenestinib's terminated advanced SM Phase 1. A second tolerability metric was dropped because only two drugs per setting had comparable discontinuation data.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": false,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "brentuximab vedotin",
+    "company": "Stanford University (Jason Gotlib; collaborator Seagen)",
+    "stage": "Phase 2 completed Sep 2017 (NCT01807598, n=10, CD30-positive advanced SM or mast cell leukemia)",
+    "why": "Reported 0 of 9 evaluable responders, but on CR+PR+clinical improvement by 2013 consensus criteria, not the class measure (CR/CRh/PR by modified IWG-MRT-ECNM, clinical improvement excluded); no study activity since 2017"
+   },
+   {
+    "drug": "ibrutinib",
+    "company": "Stanford University (Jason Gotlib)",
+    "stage": "Phase 2 terminated for slow accrual (NCT02415608, n=4, advanced SM)",
+    "why": "Terminated program; 0 of 4 responders on a registry overall response definition that does not state the modified IWG-MRT-ECNM CR/CRh/PR criteria; n=4 too small"
+   },
+   {
+    "drug": "elenestinib (BLU-263) in advanced SM",
+    "company": "Sanofi (Blueprint Medicines)",
+    "stage": "Phase 1/2 terminated Mar 2025 (NCT05609942, n=9 actual)",
+    "why": "Terminated for strategic priorities; registry lists overall response rate as a planned outcome but posts no results, so no value"
+   }
+  ],
+  "dropped": [],
+  "notes": "The only class metric with a drug-to-beat value is advanced SM response (CR, CRh or PR by modified IWG-MRT-ECNM; avapritinib 57%), so no newMetric was set. I read the ClinicalTrials.gov registry for Phase 1/2 studies in SM, advanced SM, mast cell leukemia and SM-AHN, three posted-result records, and a PubMed listing for 2025-2026, plus one web search; I found no sponsor outside the class table with an active, unapproved Phase 2 program that reports results on this measure. Every other advanced SM Phase 2 hit was historical (brentuximab, ibrutinib), terminated (elenestinib) or an approved or already-tabled drug; the non-advanced SM metrics carry no drug-to-beat value, so nothing was filed there. Gaps: Chinese-registry trials (ChiCTR) and conference abstracts were not searched, the PubMed pass saw only the 15 newest of 68 matches and only titles, and masitinib has no advanced SM efficacy data."
+ }
+}

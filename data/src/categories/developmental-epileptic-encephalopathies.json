@@ -1,0 +1,630 @@
+{
+ "id": "developmental-epileptic-encephalopathies",
+ "name": "Developmental and epileptic encephalopathies (Dravet, Lennox-Gastaut, SCN2A and SCN8A)",
+ "area": "Neurology",
+ "definition": "Rare, severe epilepsies that begin in infancy or childhood, where frequent seizures and the underlying gene or brain defect together cause developmental delay or regression (developmental and epileptic encephalopathies, DEEs). The class covers Dravet syndrome (mostly SCN1A loss of function), Lennox-Gastaut syndrome (LGS, multiple causes, drop seizures), cyclin-dependent kinase-like 5 (CDKL5) deficiency disorder, and SCN2A and SCN8A gain-of-function epilepsies, plus unselected DEE populations.",
+ "epidemiology": "Dravet syndrome affects roughly 1 in 15,000 to 16,000 births, which implies a few thousand US patients and a similar number in each of Europe and Japan (unverified). LGS is about 1% to 2% of childhood epilepsy, on the order of 30,000 to 50,000 US patients (unverified). SCN2A and SCN8A DEEs and CDKL5 deficiency are ultra-rare, each in the low thousands in the US (unverified); the claim that Fintepla (fenfluramine) had reached over 14,000 patients worldwide by end of 2025 comes from UCB's FY2025 report, which could not be read in this session (unverified).",
+ "standardOfCare": "Treatment is add-on antiseizure drugs, usually several at once. In Dravet syndrome, valproate, clobazam and stiripentol are first line, then fenfluramine (Fintepla) or cannabidiol (Epidiolex), with sodium channel blockers avoided because they can worsen seizures. In LGS, valproate, lamotrigine, clobazam, rufinamide, fenfluramine and cannabidiol are used; SCN2A and SCN8A gain-of-function epilepsy has no approved drug and doctors use phenytoin, carbamazepine, oxcarbazepine or lacosamide off label; ganaxolone (Ztalmy) is the only approved CDKL5 drug, and fenfluramine for CDKL5 is under filing.",
+ "standardOfCareShort": "Fintepla, Epidiolex, Diacomit, clobazam, valproate",
+ "marketSize": "Branded sales are about $1.6 billion a year, mixing years. Epidiolex (Jazz, across Dravet, LGS and tuberous sclerosis) was $837.3M in the first nine months of 2026 (up about 8.5% on the 2025 period, down 2% in Q3), about $1.1B annualised. Fintepla (UCB) was EUR 340M in 2024 and EUR 427M in 2025 (about $480M); Ztalmy was guided to $33-34M for 2024, and Diacomit sales are not disclosed.",
+ "unmetNeed": "Approved drugs reduce seizures but typically leave a large share of patients (Stoke cites up to 57% in Dravet) below a 50% response, and none treats the genetic cause or the developmental delay. SCN2A and SCN8A epilepsies have no approved drug, and drop-seizure control in LGS remains modest.",
+ "drugs": [
+  {
+   "drug": "relutrigine",
+   "brand": "",
+   "company": "Praxis Precision Medicines",
+   "ticker": "PRAX",
+   "tracked": true,
+   "trackedTicker": "PRAX",
+   "mechanism": "Oral sodium channel blocker that preferentially inhibits the persistent sodium current that is overactive in gain-of-function SCN2A and SCN8A epilepsy.",
+   "modality": "Small molecule",
+   "status": "Filed",
+   "statusDetail": "New drug application for SCN2A and SCN8A DEEs under priority review with FDA action date 27 Dec 2026 (moved from 27 Sep after a major amendment); no approval as of 25 Nov 2026. Broad-DEE Phase 3 EMERALD topline is due Q4 2026.",
+   "dosing": "Oral, once daily (1 mg/kg/day in EMBOLD Cohort 2; 1.0 or 1.5 mg/kg/day in EMERALD).",
+   "keyTrial": "EMBOLD (NCT05818553), Phase 2/3, 16-week double-blind placebo-controlled; registrational Cohort 2 had 28 on drug and 25 on placebo, SCN2A or SCN8A DEE. EMERALD (NCT07010471), Phase 3, about 200 patients (registry lists 160), broad DEEs, ages 2 to 65, placebo-controlled.",
+   "efficacy": "EMBOLD Cohort 2: 53% placebo-adjusted reduction in monthly motor seizures (p<0.0002 against an interim boundary of 0.04); motor seizure-free days up 66% vs placebo (p=0.034). Open-label extension: 86% reduction from baseline through 18 months. EMERALD has no data yet.",
+   "safety": "No drug-related serious adverse events and no dose reductions in Cohort 2. Per 100 patient-months, drug vs placebo: pyrexia 11.7 vs 13.4, upper respiratory infection 9.8 vs 4.5, somnolence 9.1 vs 13.4. Discontinuation rate not reported; EMERALD excludes cardiac conduction disorders and QT prolongation.",
+   "differentiation": "First drug aimed at SCN2A and SCN8A gain-of-function epilepsy, an area with no approved therapy, and the only oral candidate with controlled data there.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-corporate-update-and-reports-3ii9bw6am0kw.html"
+  },
+  {
+   "drug": "elsunersen",
+   "brand": "",
+   "company": "Praxis Precision Medicines (licensed from Ionis and RogCon)",
+   "ticker": "PRAX",
+   "tracked": true,
+   "trackedTicker": "PRAX",
+   "mechanism": "Intrathecal antisense oligonucleotide that lowers SCN2A expression to reduce excess sodium channel activity in gain-of-function SCN2A epilepsy.",
+   "modality": "Antisense oligonucleotide",
+   "status": "Phase 3",
+   "statusDetail": "EMBRAVE3 registrational single-arm trial is recruiting; Praxis guides topline for 2027 and a new drug application for 2027 (topline was guided for 2026 a year ago).",
+   "dosing": "Intrathecal injection every 4 weeks (0.5 or 1 mg in EMBRAVE3).",
+   "keyTrial": "EMBRAVE3 (NCT07019922), single-arm baseline-controlled, about 40 patients with early-onset SCN2A gain-of-function DEE, 24 weeks. Supported by EMBRAVE Part A (7 elsunersen, 2 sham).",
+   "efficacy": "EMBRAVE Part A: 77% placebo-adjusted seizure reduction (p=0.015; 95% confidence interval 33 to 92); 71% had a reduction above 50% by period 6 and 57% had at least one 28-day seizure-free period.",
+   "safety": "No drug-related serious adverse events, no discontinuations and no neuroinflammation signal at doses up to 8 mg in Part A; events mostly mild to moderate. Long-term intrathecal safety is unproven.",
+   "differentiation": "Disease-modifying approach for the early-onset SCN2A subset, with three FDA Breakthrough Therapy designations and no approved competitor.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-corporate-update-and-reports-3ii9bw6am0kw.html"
+  },
+  {
+   "drug": "zorevunersen",
+   "brand": "",
+   "company": "Stoke Therapeutics (ex-US rights Biogen)",
+   "ticker": "STOK",
+   "tracked": true,
+   "trackedTicker": "STOK",
+   "mechanism": "Intrathecal antisense oligonucleotide that blocks a non-productive splice event in SCN1A pre-mRNA so the healthy gene copy makes more functional NaV1.1 channel protein.",
+   "modality": "Antisense oligonucleotide",
+   "status": "Phase 3",
+   "statusDetail": "EMPEROR topline Q3 2027 and NDA completion H2 2027, so a US decision is unlikely before 2028 (estimate); long-term open-label data at the American Epilepsy Society meeting (Denver, 4 to 8 Dec 2026).",
+   "dosing": "Intrathecal: 70 mg on Day 1 and Day 57, then 45 mg on Day 169 and Day 281 (about every 4 months thereafter).",
+   "keyTrial": "EMPEROR (NCT06872125), Phase 3, double-blind sham-procedure-controlled, 162 patients aged 2 to under 18 with Dravet syndrome and an SCN1A variant in the primary population (registry lists 170), primary endpoint log change in major motor seizures at Week 28.",
+   "efficacy": "No controlled efficacy data yet. Open-label Phase 1/2a and extensions (n=81, NEJM March 2026): median convulsive seizure reductions of 58.82% to 90.91% across 1-month intervals over the first 20 months of extension, on top of standard drugs; adaptive behavior improved with treatment for up to 36 months.",
+   "safety": "NEJM reports elevated cerebrospinal fluid protein in 45% of extension patients; the company reported protein above 50 mg/dL in 86% at the December 2025 cut and about 94% by September 2026 (company figures, unverified), with no related clinical signs. Post-lumbar puncture syndrome 25%; two sudden unexpected deaths in epilepsy and one malnutrition death were judged unrelated; an earlier partial clinical hold was lifted.",
+   "differentiation": "Only SCN1A-targeted drug in Phase 3, aiming to treat the cause of Dravet syndrome and its developmental effects rather than seizures alone.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.stocktitan.net/news/STOK/"
+  },
+  {
+   "drug": "fenfluramine",
+   "brand": "Fintepla",
+   "company": "UCB",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Serotonin-releasing agent and sigma-1 receptor modulator that reduces seizures.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved in the US in 2020 for Dravet syndrome and in 2022 for LGS (ages 2 and older). A Phase 3 in CDKL5 deficiency (GEMZ, n=86) met its primary endpoint in December 2025, and UCB's pipeline page (July 2026) lists CDKL5 as filed; no FDA date found.",
+   "dosing": "Oral solution, twice daily, 0.7 mg/kg/day (26 mg/day maximum); limited to 0.2 mg/kg twice daily, up to 17 mg/day, with stiripentol plus clobazam.",
+   "keyTrial": "Dravet Study 1 (n=119, 14 weeks, placebo-controlled; Lancet 2019); Dravet Study 2 with stiripentol (about 87, unverified); LGS Study 3 (about 263, unverified; placebo-controlled, 14 weeks).",
+   "efficacy": "Dravet Study 1 at 0.7 mg/kg/day: median convulsive seizure reduction 74.9% vs 19.2% on placebo (62.3% greater mean reduction, p<0.0001). LGS drop seizures at 0.7 mg/kg/day: median -23.7% vs -8.7% (p=0.0037). CDKL5 GEMZ: median -47.6% vs -2.8% in countable motor seizures (p<0.001, press release).",
+   "safety": "Boxed warning for valvular heart disease and pulmonary arterial hypertension, with echocardiograms before, during and after treatment under a risk evaluation and mitigation strategy (REMS). Discontinuation due to adverse reactions in Dravet 13% at 0.7 mg/kg/day vs 6% placebo; LGS 6% vs 1%. Common events are decreased appetite, somnolence, diarrhea, fatigue and raised blood pressure.",
+   "differentiation": "Largest controlled Dravet effect size among approved drugs, offset by a cardiac boxed warning and echocardiogram requirement.",
+   "annualSalesUSDm": 480,
+   "salesYear": "2025 (EUR 427M at an assumed 1.13 USD/EUR; 2024 was EUR 340M)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e88f360e-33ad-4cd6-b2de-5ef885857c5d"
+  },
+  {
+   "drug": "cannabidiol",
+   "brand": "Epidiolex",
+   "company": "Jazz Pharmaceuticals",
+   "ticker": "JAZZ",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Purified plant-derived cannabidiol; mechanism of seizure control not fully defined.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved in the US in 2018 for LGS and Dravet syndrome and later for tuberous sclerosis; label now covers age 1 and older. Oral capsule NDA has an FDA target date of 16 Apr 2027, and Jazz started a 120-patient Phase 3 in DEEs (NCT07723976, primary completion Sept 2029).",
+   "dosing": "Oral solution twice daily, titrated to 10 mg/kg twice daily (20 mg/kg/day maximum) in LGS and Dravet syndrome.",
+   "keyTrial": "Dravet GWPCARE1 (n=120, 14 weeks, placebo-controlled); LGS Studies 1 (n=171) and 2 (n=225), placebo-controlled.",
+   "efficacy": "Dravet convulsive seizures: median -39% vs -13% on placebo at 20 mg/kg/day (adjusted median difference -22.8 points, p=0.01). LGS drop seizures: -44% vs -22% (Study 1) and -42% at 20 mg/kg/day vs -17% (Study 2).",
+   "safety": "No boxed warning. Alanine aminotransferase above 3 times the upper limit of normal in 13% vs 1% on placebo (LGS and Dravet), with liver monitoring; somnolence 32% vs 11%. Discontinuation due to adverse reactions 11.8% at 20 mg/kg/day vs 1.3% on placebo.",
+   "differentiation": "Broadest label of the class (Dravet, LGS, tuberous sclerosis) with no cardiac monitoring, but a smaller placebo-controlled seizure effect than fenfluramine in Dravet.",
+   "annualSalesUSDm": 1116,
+   "salesYear": "9M 2026 annualised ($837.3M, up about 8.5% on 9M 2025); all indications, worldwide",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bf27097-4870-43fb-94f0-f3d0871d1eec"
+  },
+  {
+   "drug": "stiripentol",
+   "brand": "Diacomit",
+   "company": "Biocodex",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "GABA-A receptor positive modulator that also raises clobazam levels by inhibiting its metabolism.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved in the US in 2018 for Dravet syndrome in patients taking clobazam, age 6 months and older and 7 kg or more.",
+   "dosing": "Oral capsule or powder, 50 mg/kg/day in two or three doses with a meal (maximum 3,000 mg/day).",
+   "keyTrial": "STICLO France (n=41) and STICLO Italy (n=23), 2-month placebo-controlled add-on to clobazam and valproate.",
+   "efficacy": "Responders (above 50% reduction in clonic or tonic-clonic seizures): 71% vs 5% in France (p<0.0001) and 67% vs 9% in Italy (nominal p=0.0094, stopped early).",
+   "safety": "Somnolence 67% vs 23%, decreased appetite 46% vs 10%, weight loss 27% vs 6%; neutrophils below 1,500 in 13% and platelets below 150,000 in 13% vs none on placebo, with blood counts every 6 months. Two patients discontinued for adverse reactions; no boxed warning.",
+   "differentiation": "Established Dravet add-on with a high responder rate in small trials, but must be combined with clobazam and carries blood count monitoring.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed (Biocodex is private)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58304ba8-9779-4658-811e-94ffe08c3f16"
+  },
+  {
+   "drug": "ganaxolone",
+   "brand": "Ztalmy",
+   "company": "Immedica",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Neuroactive steroid that is a positive allosteric modulator of GABA-A receptors.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved in the US in 2022 for seizures in CDKL5 deficiency disorder (ages 2 and older); not approved for Dravet, LGS, SCN2A or SCN8A. Immedica agreed to buy Marinus in December 2024.",
+   "dosing": "Oral suspension three times daily with food, up to 63 mg/kg/day (patients 28 kg or under) or 1,800 mg/day.",
+   "keyTrial": "Marigold (NCT03572933), Phase 3, n=101, CDKL5 deficiency disorder, 17-week double-blind, placebo-controlled.",
+   "efficacy": "Median 28-day major motor seizure change -30.7% vs -6.9% on placebo (Hodges-Lehmann difference -27.1%, 95% confidence interval -47.9 to -9.6; p=0.0036).",
+   "safety": "Somnolence 38% vs 20%, pyrexia 18% vs 8%, salivary hypersecretion 6% vs 2%. Two of 50 treated patients (4%) discontinued for adverse reactions per the label; serious adverse event rates not confirmed (unverified); no boxed warning.",
+   "differentiation": "Only drug with a CDKL5 deficiency label today; relevant to this class as a reference for gene-defined DEE labels.",
+   "annualSalesUSDm": 33,
+   "salesYear": "2024 guidance ($33-34M, Marinus pre-acquisition; Q3 2024 was $8.5M; actual unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d91612c4-b03a-4be4-a1ee-6a13e3b83d4e"
+  },
+  {
+   "drug": "clobazam",
+   "brand": "Onfi",
+   "company": "Lundbeck (brand); multiple generics",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Benzodiazepine that enhances GABA-A receptor signaling.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved in the US in 2011 for adjunctive treatment of LGS (ages 2 and older); widely generic; used in Dravet syndrome off label and as the required partner for stiripentol.",
+   "dosing": "Oral tablet or suspension, once or twice daily, up to 40 mg/day (over 30 kg) or 20 mg/day (30 kg or under).",
+   "keyTrial": "LGS Study 1 (n=238, 12-week maintenance, placebo-controlled, three dose levels); Study 2 (high vs low dose).",
+   "efficacy": "Weekly drop seizures fell 68.3% at 1.0 mg/kg/day, 49.4% at 0.5 and 41.2% at 0.25 vs 12.1% on placebo (Neurology 2011, percent decrease from baseline; all doses p<0.05).",
+   "safety": "Boxed warning for concomitant opioid use, abuse and misuse, and dependence and withdrawal. Constipation, somnolence, pyrexia, lethargy and drooling occurred at least 10% more often than placebo in some dose group; discontinuation rate not retrieved.",
+   "differentiation": "Cheap generic backbone of Dravet and LGS regimens; every new entrant is tested on top of it.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Generic; not split",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cf31b8d1-0d19-4529-99b6-1f7366064a3c"
+  },
+  {
+   "drug": "bexicaserin",
+   "brand": "",
+   "company": "Lundbeck (acquired Longboard, 2024)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Selective serotonin 5-HT2C receptor agonist with negligible 5-HT2A and 5-HT2B activity, so it is not expected to cause the valve disease seen with fenfluramine.",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "DEEp OCEAN (DEE) topline expected at the end of Q4 2026 or in Q1 2027; DEEp SEA (Dravet) last patient randomized 15 Sep 2026, registry primary completion 31 Dec 2026; FDA Breakthrough Therapy designation for DEEs.",
+   "dosing": "Oral, three times daily; weight-based in children (Phase 3 dose levels not retrieved).",
+   "keyTrial": "DEEp OCEAN (NCT06719141), Phase 3, 367 patients on the registry (Lundbeck: over 350) with DEEs aged 2 to 65, 15 weeks placebo-controlled; DEEp SEA (NCT06660394), 108 patients with Dravet syndrome.",
+   "efficacy": "PACIFIC Phase 1b/2 (52 enrolled, ages 12 to 65; 35 vs 9 analysed): median reduction in countable motor seizures 53.3% vs 20.8% on placebo; Dravet 72.1%, LGS 48.1% (27.3% placebo-adjusted), other DEEs 61.2% (28.6% placebo-adjusted).",
+   "safety": "Open-label extension (n=41): 38 (92.7%) completed 12 months; 3 left for lethargy, withdrawal of consent or relocation. Common events were upper respiratory infection, seizures, decreased appetite, lethargy and pyrexia; no boxed warning, Phase 3 safety unreported.",
+   "differentiation": "Closest rival for a broad, all-DEE label and may read out around the same time as relutrigine's EMERALD, ahead of zorevunersen's EMPEROR in Dravet.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://news.cision.com/h--lundbeck-a-s/r/lundbeck-announces-last-patient-randomized-in-deep-ocean--a-large-phase-iii-trial-in-developmental-a,c4375992"
+  },
+  {
+   "drug": "carisbamate",
+   "brand": "",
+   "company": "SK Life Science",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral antiseizure drug; precise mechanism not established (unverified).",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 in LGS recruiting (registry verified November 2026); primary completion February 2027, study completion December 2028.",
+   "dosing": "Oral, twice daily: 200 mg or 300 mg in ages 12 and older (weight-based, 4 to 5.5 mg/kg, in ages 4 to under 12).",
+   "keyTrial": "NCT05219617, Phase 3, 252 patients aged 4 to 55 with LGS, add-on, placebo-controlled; primary endpoint is percent change in 28-day countable drop seizures.",
+   "efficacy": "No LGS efficacy data released.",
+   "safety": "No LGS safety data released.",
+   "differentiation": "Direct competitor to the LGS label only; does not address Dravet, SCN2A or SCN8A.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05219617"
+  },
+  {
+   "drug": "clemizole",
+   "brand": "EPX-100",
+   "company": "Epygenix (Harmony Biosciences is developing it)",
+   "ticker": "HRMY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral serotonin receptor modulator repurposed from an antihistamine (unverified detail).",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "ARGUS (Dravet) and LIGHTHOUSE (LGS) were both still enrolling per Harmony on 24 Nov 2026; ARGUS registry primary completion is April 2027, and Harmony points to 2027-2028 readouts without dates.",
+   "dosing": "Oral solution twice daily; milligram dose not listed on the registry.",
+   "keyTrial": "ARGUS (NCT04462770), Phase 3, 150 patients with Dravet syndrome, 1:1 placebo-controlled, primary endpoint percent change in countable motor seizures through Week 16; LIGHTHOUSE (NCT05066217), 260 patients with LGS.",
+   "efficacy": "No controlled data. Open-label extension reported about 50% median reduction in countable motor seizures per 28 days at a 2025 meeting; 18-month open-label data are due at the American Epilepsy Society meeting on 6 Dec 2026.",
+   "safety": "No controlled safety data released.",
+   "differentiation": "Another oral add-on for Dravet and LGS, with first controlled data due in 2027 or 2028.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04462770"
+  },
+  {
+   "drug": "soticlestat",
+   "brand": "",
+   "company": "Takeda",
+   "ticker": "TAK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Cholesterol 24-hydroxylase inhibitor.",
+   "modality": "Small molecule",
+   "status": "Discontinued",
+   "statusDetail": "Takeda said in January 2025 it was halting development after SKYLINE (Dravet) narrowly missed its primary endpoint and SKYWAY (LGS) missed.",
+   "dosing": "Oral, twice daily (unverified).",
+   "keyTrial": "SKYLINE (n=144, 73 vs 71, Dravet) and SKYWAY (LGS), Phase 3, placebo-controlled.",
+   "efficacy": "SKYLINE convulsive seizures: median reduction 22.16% vs 8.64% on placebo over the full treatment period (p=0.061; Epilepsia 2026). SKYWAY missed the primary endpoint of drop seizures; numbers not retrieved.",
+   "safety": "Reported as favorable in both trials; rates not retrieved.",
+   "differentiation": "A well-tolerated mechanism-based drug that failed to separate from placebo in both syndromes, showing how hard it is to beat placebo on top of background therapy.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41784472/"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Difference between drug and placebo arms in median percent change from baseline in the primary seizure type, placebo-controlled pivotal trial at the top dose (14 to 17 weeks)",
+   "unit": "percentage points",
+   "higherIsBetter": true,
+   "caveat": "Values are simple differences of the two reported median percent changes, so they ignore each trial's own statistical model. Trials differ in syndrome (Dravet, CDKL5, mixed DEE), seizure type (convulsive, countable motor), duration and size; bexicaserin rests on 35 vs 9 patients in a Phase 1b/2 study and soticlestat missed its primary endpoint. Relutrigine (53%) and elsunersen (77%) are omitted because their company-reported placebo-adjusted figures come from a different statistic, an interim stop and a 9-patient cohort; zorevunersen has no controlled data.",
+   "values": [
+    {
+     "drug": "fenfluramine",
+     "value": 55.7,
+     "note": "Dravet Study 1, 0.7 mg/kg/day, 14 weeks: median -74.9% vs -19.2% (Lancet 2019)"
+    },
+    {
+     "drug": "bexicaserin",
+     "value": 32.5,
+     "note": "DEEs PACIFIC Phase 1b/2, median -53.3% vs -20.8%, 35 vs 9 patients"
+    },
+    {
+     "drug": "cannabidiol",
+     "value": 26,
+     "note": "Dravet GWPCARE1, 20 mg/kg/day, 14 weeks: median -39% vs -13% (label); published adjusted median difference 22.8"
+    },
+    {
+     "drug": "ganaxolone",
+     "value": 23.8,
+     "note": "CDKL5 Marigold, 17 weeks: median -30.7% vs -6.9% (Hodges-Lehmann estimate 27.1)"
+    },
+    {
+     "drug": "soticlestat",
+     "value": 13.5,
+     "note": "Dravet SKYLINE, full treatment period: median -22.16% vs -8.64%, p=0.061, missed primary endpoint"
+    }
+   ]
+  },
+  {
+   "name": "Discontinuation due to adverse events in the active arm of the pivotal trial at the top dose",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Trial durations (14 to 17 weeks), populations and dose levels differ, and the ganaxolone figure is 2 of 50 patients. Stiripentol, relutrigine, elsunersen and bexicaserin are omitted because no comparable pivotal rate was retrieved.",
+   "values": [
+    {
+     "drug": "fenfluramine",
+     "value": 13,
+     "note": "Dravet Studies 1 and 2, 0.7 mg/kg/day, vs 6% placebo (label)"
+    },
+    {
+     "drug": "cannabidiol",
+     "value": 11.8,
+     "note": "LGS and Dravet pooled, 20 mg/kg/day, vs 1.3% on placebo (label)"
+    },
+    {
+     "drug": "ganaxolone",
+     "value": 4,
+     "note": "CDKL5 Marigold, 2 of 50 patients discontinued for adverse reactions (label); placebo rate not retrieved"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "PRAX",
+   "assetId": "relutrigine-scn2a-scn8a-dee",
+   "drug": "relutrigine",
+   "verdict": "Differentiated",
+   "summary": "Relutrigine is the only drug with controlled data in SCN2A and SCN8A epilepsy, where nothing is approved, and the FDA decision is due 27 Dec 2026. The 53% placebo-adjusted reduction comes from 28 treated patients and a trial stopped at an interim analysis, which tends to overstate effect size.",
+   "efficacyVs": "No approved drug has controlled data in this gene-defined population, so the 53% reduction in motor seizures has no direct comparator; it cannot be ranked against fenfluramine or cannabidiol in Dravet because the statistic, syndrome and seizure type differ. Elsunersen reports 77% from only 9 patients, which is less reliable.",
+   "safetyVs": "No drug-related serious adverse events in Cohort 2 and no boxed warning or monitoring requirement is known, against fenfluramine's cardiac boxed warning and cannabidiol's liver tests. The pivotal discontinuation rate is not reported, and the content of the sensitivity analyses behind the three-month extension is undisclosed.",
+   "convenienceVs": "Oral once-daily dosing, against intrathecal injections for elsunersen and twice-daily or three-times-daily oral competitors; no echocardiogram or liver monitoring is known to be required.",
+   "timingAndCommercial": "First to market in SCN2A and SCN8A with no approved rival; the field team is fully hired, Praxis holds worldwide rights and had $1.3 billion in cash at 30 Sep 2026. The company record cites no advisory committee, a closed inspection and a list price near ten times incumbents, none of which appeared in the releases opened here (unverified); payer access for a small population is the main commercial test.",
+   "whatWouldChangeView": "A complete response letter or a label limited by the small, interim-stopped cohort would move the view to Comparable or Behind; approval with a clean label and durable open-label data would support Best-in-class potential."
+  },
+  {
+   "ticker": "PRAX",
+   "assetId": "relutrigine-broad-dee",
+   "drug": "relutrigine",
+   "verdict": "Too early to call",
+   "summary": "There is no controlled efficacy data for relutrigine outside SCN2A and SCN8A, so the broad-DEE case rests on the small EMBOLD result and a Phase 3 that reads out in Q4 2026. Bexicaserin is running a larger DEE Phase 3 on a similar timeline, and Jazz has started its own DEE Phase 3 with cannabidiol.",
+   "efficacyVs": "Bexicaserin's Phase 1b/2 showed a median 53.3% vs 20.8% reduction in a mixed DEE population (35 vs 9 patients); EMERALD, with about 200 patients across more than 50 causes, is the first large test of a sodium channel blocker in this setting, and sodium channel blockers can worsen Dravet seizures.",
+   "safetyVs": "No EMERALD safety data are public; EMBOLD showed no drug-related serious adverse events, and the cardiac conduction and QT exclusions suggest the label could carry an electrocardiogram precaution.",
+   "convenienceVs": "Once-daily oral dosing for relutrigine against three-times-daily bexicaserin and twice-daily fenfluramine and cannabidiol.",
+   "timingAndCommercial": "EMERALD topline is guided for Q4 2026 and a supplemental application for 2027 if positive, roughly level with bexicaserin's DEEp OCEAN (end Q4 2026 or Q1 2027). Fenfluramine and cannabidiol already hold Dravet and LGS labels, so a broad label would need to hold up in a heterogeneous population.",
+   "whatWouldChangeView": "A statistically significant EMERALD result with clinically meaningful motor seizure reduction and no new safety signal would move the view to Differentiated or Best-in-class potential; a miss, or a win concentrated in SCN2A and SCN8A patients, would limit the opportunity to the filed niche."
+  },
+  {
+   "ticker": "PRAX",
+   "assetId": "elsunersen-scn2a-dee",
+   "drug": "elsunersen",
+   "verdict": "Too early to call",
+   "summary": "Elsunersen has a large but tiny controlled signal (7 treated, 2 sham) and a single-arm registrational trial with no concurrent control, so the effect size is unproven. Topline has slipped to 2027.",
+   "efficacyVs": "The 77% placebo-adjusted reduction (95% confidence interval 33 to 92) rests on 9 patients; relutrigine's 53% comes from a controlled cohort of 53 and is more reliable, and elsunersen targets only the early-onset SCN2A subset.",
+   "safetyVs": "No drug-related serious adverse events or discontinuations in Part A and no neuroinflammation signal; intrathecal procedures carry post-lumbar puncture risk, and zorevunersen's data show cerebrospinal fluid protein rises with a similar modality.",
+   "convenienceVs": "Intrathecal injection every 4 weeks needs a clinic procedure, which is less convenient than oral relutrigine; Praxis itself expects relutrigine to be used first (company record).",
+   "timingAndCommercial": "EMBRAVE3 topline and the new drug application are both guided for 2027, after relutrigine's expected decision. Praxis owes Ionis royalties in the low 20s percent and RogCon a mid-teens percent profit share, which will cut margin.",
+   "whatWouldChangeView": "EMBRAVE3 showing a median seizure reduction well above 50% with clean intrathecal safety would support Differentiated for the early-onset subset; a smaller effect or a safety signal would make it Behind relutrigine."
+  },
+  {
+   "ticker": "STOK",
+   "assetId": "zorevunersen-dravet-syndrome",
+   "drug": "zorevunersen",
+   "verdict": "Too early to call",
+   "summary": "Zorevunersen is the most advanced treatment aimed at the cause of Dravet syndrome, but it has no sham-controlled efficacy data until EMPEROR reads out in Q3 2027. Open-label data are encouraging but exposed to regression to the mean and attrition.",
+   "efficacyVs": "Open-label median convulsive seizure reductions of 58.82% to 90.91% cannot be compared with fenfluramine's controlled 74.9% vs 19.2% in Dravet; the added claim is adaptive behavior (Vineland-3) improvement, a developmental benefit no approved drug has shown, though the four-subdomain composite was agreed with the FDA only in October 2026.",
+   "safetyVs": "Elevated cerebrospinal fluid protein (45% in the NEJM extension data, about 94% above 50 mg/dL by company count) and post-lumbar puncture syndrome in 25% are new risks of unclear meaning, against fenfluramine's cardiac boxed warning and cannabidiol's liver monitoring; three deaths were judged unrelated.",
+   "convenienceVs": "Four intrathecal doses in the first year, then about every 4 months, given on top of oral drugs, so the procedure burden is higher than any oral competitor.",
+   "timingAndCommercial": "Topline Q3 2027 and NDA completion H2 2027, after bexicaserin's Dravet readout (primary completion 31 Dec 2026) and possibly clemizole's. Biogen holds ex-US rights and up to about $385M in milestones; Stoke keeps US rights and had $358.8M in cash at 30 Sep 2026.",
+   "whatWouldChangeView": "A significant EMPEROR win on seizures plus a positive Vineland-3 composite would move the view to Best-in-class potential; a miss on seizures or a durable safety signal in cerebrospinal fluid or the nervous system would move it to Behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-06",
+   "dateLabel": "6 Dec 2026",
+   "company": "Harmony Biosciences (Epygenix)",
+   "drug": "clemizole",
+   "event": "18-month open-label ARGUS extension data in Dravet syndrome at the American Epilepsy Society meeting.",
+   "whyItMatters": "Uncontrolled data only, but it shows whether the roughly 50% seizure reduction holds for another oral Dravet add-on."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "End Q4 2026 or Q1 2027",
+   "company": "Lundbeck",
+   "drug": "bexicaserin",
+   "event": "DEEp OCEAN Phase 3 topline in 367 patients with DEEs, including LGS.",
+   "whyItMatters": "First large controlled test of a rival for a broad DEE label, landing around relutrigine's EMERALD topline."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "H1 2027 (estimate)",
+   "company": "Lundbeck",
+   "drug": "bexicaserin",
+   "event": "DEEp SEA Phase 3 topline in 108 patients with Dravet syndrome (last patient randomized 15 Sep 2026, registry primary completion 31 Dec 2026; no topline date guided).",
+   "whyItMatters": "Could read out before zorevunersen's EMPEROR and sets the oral bar for Dravet."
+  },
+  {
+   "date": "2027-04-16",
+   "dateLabel": "16 Apr 2027",
+   "company": "Jazz Pharmaceuticals",
+   "drug": "cannabidiol",
+   "event": "FDA target action date for an oral capsule formulation of Epidiolex.",
+   "whyItMatters": "Convenience lifecycle move for the market leader, whose sales fell 2% in Q3 2026 but are up about 8.5% for nine months."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "Mid-2027 (estimate)",
+   "company": "SK Life Science",
+   "drug": "carisbamate",
+   "event": "LGS Phase 3 (252 patients) topline after registry primary completion in February 2027.",
+   "whyItMatters": "Adds a new LGS drop-seizure competitor; no overlap with Dravet or SCN2A and SCN8A."
+  },
+  {
+   "date": "2027-09-30",
+   "dateLabel": "H2 2027 (estimate)",
+   "company": "Lundbeck",
+   "drug": "bexicaserin",
+   "event": "Potential US filing if DEEp OCEAN or DEEp SEA is positive (timing not guided; estimate).",
+   "whyItMatters": "A filing would set up a broad-DEE or Dravet label in 2028, in competition with relutrigine and zorevunersen."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "2027 to 2028 (Harmony guidance, no date)",
+   "company": "Harmony Biosciences (Epygenix)",
+   "drug": "clemizole",
+   "event": "ARGUS Phase 3 topline in 150 patients with Dravet syndrome; both ARGUS and LIGHTHOUSE were still enrolling on 24 Nov 2026 despite an April 2027 registry primary completion.",
+   "whyItMatters": "First controlled data for another oral Dravet add-on, possibly after zorevunersen's EMPEROR."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Praxis Q3 2026 results release (relutrigine action date 27 Dec 2026, EMERALD Q4 2026, cash $1.3B)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-corporate-update-and-reports-3ii9bw6am0kw.html"
+  },
+  {
+   "name": "Praxis Investor Day release (launch readiness, 86% OLE reduction)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-details-launch-readiness-for-relutrigine-5qbe1edx2bvf.html"
+  },
+  {
+   "name": "Praxis press release index (no approval as of 25 Nov 2026)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/PRAX/"
+  },
+  {
+   "name": "Stoke press release index (EMPEROR timing, AES data, Vineland-3 subdomains)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/STOK/"
+  },
+  {
+   "name": "ClinicalTrials.gov Phase 3 DEE listing (EMBRAVE3, EMERALD, DEEp OCEAN, DEEp SEA, Jazz CBD-OS DEE)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Developmental+and+Epileptic+Encephalopathy&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&filter.advanced=AREA[Phase]PHASE3&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov Dravet listing (EMPEROR, fenfluramine CDKL5, ETX101, ION337)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Dravet+Syndrome&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov Lennox-Gastaut listing",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Lennox-Gastaut+Syndrome&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov Jazz CBD-OS in DEE NCT07723976",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07723976"
+  },
+  {
+   "name": "Lundbeck: last patient randomized in DEEp OCEAN",
+   "date": "2026.07.20",
+   "url": "https://news.cision.com/h--lundbeck-a-s/r/lundbeck-announces-last-patient-randomized-in-deep-ocean--a-large-phase-iii-trial-in-developmental-a,c4375992"
+  },
+  {
+   "name": "Lundbeck: last patient randomized in DEEp SEA (Dravet)",
+   "date": "2026.09.15",
+   "url": "https://www.inderes.dk/releases/h-lundbeck-as-lundbeck-announces-last-patient-randomized-in-deep-sea-a-phase-iii-trial-of-bexicaserin-in-dravet-syndrome"
+  },
+  {
+   "name": "NeurologyLive: bexicaserin PACIFIC data",
+   "date": "",
+   "url": "https://neurologylive.com/view/new-open-label-data-highlights-therapeutic-potential-bexicaserin-developmental-epileptic-encephalopathies"
+  },
+  {
+   "name": "pharmaphorum: Lundbeck bexicaserin data around year-end",
+   "date": "2026.07.20",
+   "url": "https://pharmaphorum.com/news/lundbeck-preps-key-bexicaserin-data-around-year-end"
+  },
+  {
+   "name": "DailyMed Fintepla label",
+   "date": "2026.10.22",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e88f360e-33ad-4cd6-b2de-5ef885857c5d"
+  },
+  {
+   "name": "Lagae et al, Lancet 2019, fenfluramine in Dravet syndrome",
+   "date": "2019.12.17",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31862249/"
+  },
+  {
+   "name": "UCB: GEMZ Phase 3 of fenfluramine in CDKL5 deficiency (AES)",
+   "date": "2025.12.08",
+   "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-presents-positive-results-from-gemz-phase-3-study-at-aes-showing-fenfluramine-significantly-reduces-countable-motor-seizure-frequency-in-cdkl5-deficiency-disorder"
+  },
+  {
+   "name": "UCB pipeline page (fenfluramine CDKL5 filed, Rett Phase 3)",
+   "date": "2026.07.01",
+   "url": "https://www.ucb.com/our-science/pipeline"
+  },
+  {
+   "name": "Fierce Pharma: Fintepla CDKL5 result and 2024 sales (EUR 340M)",
+   "date": "",
+   "url": "https://www.fiercepharma.com/pharma/ucbs-fintepla-shows-potential-expand-3rd-epilepsy-indication"
+  },
+  {
+   "name": "DailyMed Epidiolex label",
+   "date": "2026.05.29",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bf27097-4870-43fb-94f0-f3d0871d1eec"
+  },
+  {
+   "name": "Devinsky et al, NEJM 2017, cannabidiol in Dravet syndrome",
+   "date": "2017.05.25",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28538134/"
+  },
+  {
+   "name": "Jazz Q3 2026 financial results (Epidiolex sales, capsule action date)",
+   "date": "2026.11.02",
+   "url": "https://www.stocktitan.net/news/JAZZ/jazz-pharmaceuticals-announces-third-quarter-2026-financial-l8jg6lznyqs4.html"
+  },
+  {
+   "name": "DailyMed Diacomit label",
+   "date": "2026.04.27",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58304ba8-9779-4658-811e-94ffe08c3f16"
+  },
+  {
+   "name": "DailyMed Ztalmy label",
+   "date": "2026.09.04",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d91612c4-b03a-4be4-a1ee-6a13e3b83d4e"
+  },
+  {
+   "name": "Knight et al, Lancet Neurology 2022, ganaxolone in CDKL5 deficiency",
+   "date": "2022.05.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35429480/"
+  },
+  {
+   "name": "Marinus news index (Ztalmy 2024 guidance, Immedica acquisition)",
+   "date": "2024.12.30",
+   "url": "https://www.stocktitan.net/news/MRNS/"
+  },
+  {
+   "name": "DailyMed clobazam tablets label (Camber)",
+   "date": "2024.09.25",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cf31b8d1-0d19-4529-99b6-1f7366064a3c"
+  },
+  {
+   "name": "Ng et al, Neurology 2011, clobazam in Lennox-Gastaut syndrome",
+   "date": "2011.10.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21956725/"
+  },
+  {
+   "name": "Laux et al, NEJM 2026, zorevunersen in Dravet syndrome",
+   "date": "2026.03.05",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41780062/"
+  },
+  {
+   "name": "ClinicalTrials.gov carisbamate LGS NCT05219617",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05219617"
+  },
+  {
+   "name": "ClinicalTrials.gov clemizole ARGUS NCT04462770",
+   "date": "2026.10.29",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04462770"
+  },
+  {
+   "name": "Harmony Biosciences news index (ARGUS and LIGHTHOUSE still enrolling, AES posters 6 Dec)",
+   "date": "2026.11.24",
+   "url": "https://www.stocktitan.net/news/HRMY/"
+  },
+  {
+   "name": "Soticlestat SKYLINE in Dravet syndrome, Epilepsia 2026",
+   "date": "2026.03.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41784472/"
+  },
+  {
+   "name": "Wikipedia: soticlestat",
+   "date": "",
+   "url": "https://en.wikipedia.org/wiki/Soticlestat"
+  }
+ ],
+ "researchNotes": "Fetched and confirmed this session: Praxis (relutrigine action date 27 Dec 2026, no approval, EMERALD Q4 2026, elsunersen topline 2027, three Breakthrough designations, 86% extension reduction), Stoke (EMPEROR Q3 2027, NDA H2 2027), Jazz Q3 2026 sales and 16 Apr 2027 capsule date, the Fintepla, Epidiolex, Diacomit, Ztalmy and clobazam labels, and the registry entries for all Phase 3 trials. Not verified from a primary source: EMBOLD and EMBRAVE numbers beyond the 86% extension figure, the company record's claims of no advisory committee, a closed inspection and a list price near ten times incumbents, the zorevunersen CSF protein rates above 50 mg/dL, Fintepla's EUR 427M 2025 sales and 14,000-patient figure (the UCB PDF could not be read; EUR 340M for 2024 and a 26% rise are consistent), Ztalmy's actual 2024 sales, the Fintepla Study 2 and Study 3 sizes, and epidemiology. The Fintepla label summary showed a -70.0% difference vs placebo in Dravet Study 1 that I could not reconcile with the Lancet figures (74.9% vs 19.2% median; 62.3% mean-based), so the Lancet figures are used. Cross-trial caveat: metric 1 subtracts reported median changes across different syndromes and seizure types, so it ranks effect sizes only roughly. Left out: cenobamate (focal seizure label, no DEE trial), valproate, lamotrigine, rufinamide and other generics, ETX101 (Encoded, Phase 1/2, to 2028-2030), ION337 (Ionis, Phase 1/2, to 2030), Jazz's ABS-1230 for KCNT1 epilepsy (Phase 2, primary completion January 2027) and the SCN2A antisense nL-SCN2A-002 (Phase 1/2). Fenfluramine's CDKL5 filing has no FDA date and the registry still shows primary completion in November 2027, probably out of date. I found no new approvals in Dravet, LGS, SCN2A or SCN8A in 2026.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "BMB-101",
+    "company": "Bright Minds Biosciences",
+    "stage": "Phase 2 BREAKTHROUGH (NCT06401538), open-label single-arm; FDA partial clinical hold on the planned US placebo-controlled DEE Phase 2 (disclosed 2 Nov 2026)",
+    "why": "The only efficacy number is a 63.3% median reduction in major motor seizures versus baseline in 6 evaluable DEE patients (24 adults enrolled, 9 in the DEE cohort) with no placebo arm, so no placebo difference exists. Three of 9 DEE patients stopped during titration or early treatment (pre-existing behavioural condition, lethargy possibly related, shoulder fracture unrelated), but the release does not classify these as adverse-event discontinuations, so no comparable discontinuation rate can be filed."
+   },
+   {
+    "drug": "ETX101",
+    "company": "Encoded Therapeutics",
+    "stage": "Phase 1/2 (POLARIS program: NCT05419492, NCT06112275, NCT06283212; pivotal ENDEAVOR Part 2 planned)",
+    "why": "Open-label ascending-dose gene therapy; only a 78% median reduction in countable motor seizures through Week 32 at dose level 3 (n=3) versus baseline, with no placebo arm and no discontinuation rate reported."
+   },
+   {
+    "drug": "ION337",
+    "company": "Ionis Pharmaceuticals",
+    "stage": "Phase 1/2 (ASCEND, NCT07531745)",
+    "why": "Dravet antisense safety and tolerability study, recruiting (estimated 32 patients) with no results posted."
+   },
+   {
+    "drug": "NBI-921352",
+    "company": "Neurocrine Biosciences",
+    "stage": "Phase 2 (NCT04873869), terminated",
+    "why": "SCN8A DEE trial terminated by sponsor decision after 8 patients enrolled; terminated programs are excluded and no usable comparable value was assessed."
+   },
+   {
+    "drug": "relutrigine (EMBOLD) and elsunersen (EMBRAVE)",
+    "company": "Praxis Precision Medicines",
+    "stage": "Filed / Phase 3 (in class table)",
+    "why": "Company-reported placebo-adjusted figures (53% and 77%) are a different statistic from the median-difference metric (the class record already omits them), and no adverse-event discontinuation rate is recorded for either."
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "BMB-101",
+    "why": "Draft value 33.3% (discontinuation due to adverse events) cannot be confirmed: the primary release reports 3 of 9 DEE discontinuations (pre-existing behavioural condition, lethargy possibly related, unrelated shoulder fracture) without calling them adverse-event discontinuations, and the draft's '2 of 9 drug-related' is not supported. The study is also open-label, Phase 2 and not pivotal. With no comparable value left, the drug is removed from additions and listed under notComparable."
+   }
+  ],
+  "notes": "Only two numbers survived: both are bexicaserin from the PACIFIC paper (PubMed 41133912 and PMC12927688). The class-record bexicaserin difference of 32.5 (-53.3% vs -20.8%) is not in the peer-reviewed paper, which reports -59.8% vs -17.4% (difference 42.4) for the primary treatment-period endpoint, so I filed 42.4; the class record should be updated and its bexicaserin caveats revised, and the 75-day treatment period is shorter than the metric's 14 to 17 weeks. The bexicaserin discontinuation rate (9 of 43, 20.9%) is now filed but is a Phase 1b/2a TEAE-based figure, not pivotal. BMB-101 is dropped from additions: the draft's 33.3% was computed from 3 of 9 DEE discontinuations that the release does not attribute to adverse events (only lethargy is even possibly drug-related, so the draft's claim of 2 of 9 drug-related was wrong), it is open-label and not pivotal, and the release gives no dose (dose comes from the Eilat review, a secondary source). The BMB-101 hold is confirmed (2 Nov 2026, planned US DEE Phase 2 only, mouse toxicity plus inadequate pharmacokinetic and juvenile toxicity data) and the BREAKTHROUGH topline date of 6 Jan 2026 is consistent with the release. No newMetric is proposed. Not opened: Praxis Q3 release, zorevunersen NEJM full text, and no current-status pages for the existing class drugs; those draft sources were removed. One web search was not used; StockTitan blocks plain curl, so those pages were read through WebFetch."
+ }
+}

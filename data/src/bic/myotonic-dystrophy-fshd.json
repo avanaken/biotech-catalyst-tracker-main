@@ -1,0 +1,220 @@
+{
+ "id": "myotonic-dystrophy-fshd",
+ "drugToBeat": {
+  "drug": "delpacibart etedesiran (del-desiran)",
+  "company": "Novartis (acquired Avidity)",
+  "why": "No drug is approved in DM1 or FSHD, and del-desiran is the best-validated DM1 program: the only Phase 3 to read out (HARBOR, n=159), plus a NEJM-published Phase 1/2 (MARINA, n=38). For FSHD the benchmark is Novartis's del-brax, the only Phase 3 program there."
+ },
+ "incumbentFlaw": "HARBOR missed its primary endpoint (video hand opening time at 54 weeks) with no statistically significant benefit over placebo, and Novartis booked a $1.9B partial impairment on 27 Oct 2026. Safety history includes two severe serious adverse events in MARINA and an FDA partial hold from Sept 2022 to Oct 2024.",
+ "scores": [
+  {
+   "drug": "del-desiran",
+   "company": "Novartis (Avidity)",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 4,
+   "note": "One large Phase 3 (n=159) that missed vHOT; MARINA showed quantitative muscle testing +3.84 vs -1.01 on placebo at day 183, but two severe serious events and a past FDA hold."
+  },
+  {
+   "drug": "zeleciment basivarsen",
+   "company": "Dyne Therapeutics",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "vHOT improved 3.2 s vs 0.4 s worse on placebo (n=14) at 6 months in pooled dose cohorts; no related serious events reported; IV every 8 weeks; no p-values."
+  },
+  {
+   "drug": "DYNE-302",
+   "company": "Dyne Therapeutics",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 1,
+   "note": "No patient dosed as of 16 Nov 2026; efficacy and safety scored 2 as placeholders for no human data; IV schedule not disclosed."
+  },
+  {
+   "drug": "SRP-1003",
+   "company": "Sarepta (from Arrowhead)",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 2,
+   "note": "Randomized Phase 1/2a (n=78) with an IV and a subcutaneous arm; no human numbers or functional data seen; safety reported as clean but unverified."
+  },
+  {
+   "drug": "SRP-1001",
+   "company": "Sarepta (from Arrowhead)",
+   "tracked": true,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "FSHD1 Phase 1/2 (n=60) with IV dosing; DUX4 knockdown claims not opened; no functional data."
+  },
+  {
+   "drug": "PGN-EDODM1",
+   "company": "PepGen",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 2,
+   "note": "At 10 mg/kg (6 on drug, 2 placebo) vHOT improved 3.9 s vs 0.2 s and splicing correction was 46.5%; US partial hold since 4 Mar 2026; IV every 4 weeks for four doses."
+  },
+  {
+   "drug": "delpacibart braxlosiran (del-brax)",
+   "company": "Novartis (Avidity)",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "FSHD biomarker cohort met its primary (blood cDUX) and creatine kinase endpoints in June 2026 with no numbers released; Phase 3 FORTITUDE-3 (n=200) reads out in 2028; IV every 6 weeks."
+  }
+ ],
+ "headToHead": [],
+ "candidates": [
+  {
+   "ticker": "DYN",
+   "assetId": "z-basivarsen-dm1",
+   "drug": "zeleciment basivarsen",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Placebo-controlled vHOT gain of 3.6 s at 6 months (3.2 s better vs 0.4 s worse on placebo, n=14) in pooled cohorts, no related serious events reported, IV every 8 weeks, and the only DM1 Phase 3 enrolling (HARMONIA, n=150).",
+   "against": "del-desiran (Novartis), which missed vHOT in Phase 3; PepGen's PGN-EDODM1 is the closest DM1 rival",
+   "proofEvent": "ACHIEVE registrational expansion cohort topline (n=71, 3:1 vs placebo, primary vHOT at 6 months), then the BLA for accelerated approval guided for Q3 2027.",
+   "proofDate": "2027-03-31",
+   "proofDateLabel": "Q1 2027 (company guidance)",
+   "whatWouldDisprove": "A statistically non-significant placebo-adjusted vHOT result in the 71-patient cohort, as in HARBOR, or FDA requiring a functional primary such as HARMONIA's sit-to-stand before filing."
+  },
+  {
+   "ticker": "DYN",
+   "assetId": "dyne-302-fshd",
+   "drug": "DYNE-302",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "Same TfR1 platform as z-basivarsen delivering a DUX4 siRNA; preclinical DUX4 suppression only, no human data and no dosed patient as of 16 Nov 2026.",
+   "against": "del-brax (Novartis), already in Phase 3 (FORTITUDE-3, n=200)",
+   "proofEvent": "First-in-human randomized placebo-controlled study showing muscle DUX4 and plasma KHDC1L suppression that matches or beats del-brax; first dosing guided for 2027, data not before 2028.",
+   "proofDate": "",
+   "proofDateLabel": "2028 or later (not guided)",
+   "whatWouldDisprove": "DUX4 biomarker suppression clearly below del-brax's, a safety signal carried over from the TfR1 platform, or FDA approving del-brax on KHDC1L alone before DYNE-302 reaches Phase 2."
+  },
+  {
+   "ticker": "ARWR",
+   "assetId": "sarepta-muscle-sirna-dm1-fshd",
+   "drug": "SRP-1003 and SRP-1001",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "SRP-1003 is the only DM1 program with a subcutaneous arm and a non-TfR1 route (avb6 integrin); preclinical DMPK RNA down up to about 80% in patient-derived muscle cells. No human functional data seen.",
+   "against": "del-desiran in DM1 and del-brax in FSHD",
+   "proofEvent": "Multiple-dose data for both programs guided for Q4 2026 (DMPK or DUX4 knockdown, vHOT and splicing in DM1), with Sarepta already preparing Phase 3 supply.",
+   "proofDate": "2026-12-31",
+   "proofDateLabel": "Q4 2026 (company guidance)",
+   "whatWouldDisprove": "Shallow knockdown or no vHOT or splicing gain versus placebo, a safety signal (including the reported cardiac event if it proves related), or Sarepta ending a program on its 30-day termination right."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "PGN-EDODM1",
+   "company": "PepGen",
+   "why": "At 10 mg/kg, splicing correction was 46.5% vs 6.8% pooled placebo and vHOT improved 3.9 s vs 0.2 s, the highest splicing figure reported in DM1, but from 6 treated patients, 2 placebo, and under a US partial hold since 4 Mar 2026."
+  },
+  {
+   "drug": "del-brax (delpacibart braxlosiran)",
+   "company": "Novartis (Avidity)",
+   "why": "Only FSHD drug in Phase 3 (FORTITUDE-3, n=200, QMT at Week 78, completion May 2028) with a met biomarker primary in June 2026 and an FDA-agreed accelerated route per Avidity; the benchmark for DYNE-302 and SRP-1001."
+  },
+  {
+   "drug": "VX-670",
+   "company": "Vertex (from Entrada)",
+   "why": "Big-pharma peptide-oligonucleotide conjugate in a Phase 1/2 (GALILEO, n=47) with interim results guided for late 2026 to early 2027; no human data released yet."
+  },
+  {
+   "drug": "mexiletine PR",
+   "company": "Lupin",
+   "why": "Once-daily oral Phase 3 in DM1 and DM2 (NCT06523400, primary handgrip relaxation time at 26 weeks, completion June 2027) could take the first approved myotonia label, but it is symptomatic only."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov DM1 randomized-trial search (checked for active-comparator arms)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=myotonic+dystrophy&query.term=AREA[DesignAllocation]RANDOMIZED&pageSize=40",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov FSHD study search (first 40 results)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=facioscapulohumeral+muscular+dystrophy&pageSize=40",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov PGN-EDODM1 intervention search",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=PGN-EDODM1&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov HARMONIA NCT07486934",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07486934",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov FORTITUDE-3 NCT07038200",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07038200",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov Lupin mexiletine PR NCT06523400",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06523400",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "Novartis HARBOR update",
+   "url": "https://www.novartis.com/news/media-releases/novartis-provides-update-delpacibart-etedesiran-del-desiran-phase-iii-harbor-study-treatment-myotonic-dystrophy-type-1-dm1.md",
+   "date": "2026-09-08"
+  },
+  {
+   "name": "Dyne Q3 2026 results (stocktitan copy)",
+   "url": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-doxj5yqtxvyj.html",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "Dyne ACHIEVE one-year data release (stocktitan copy)",
+   "url": "https://www.stocktitan.net/news/DYN/dyne-therapeutics-announces-additional-one-year-clinical-data-from-qfweq70rep1j.html",
+   "date": "2026-09-29"
+  },
+  {
+   "name": "PepGen FREEDOM2-DM1 10 mg/kg results (stocktitan copy)",
+   "url": "https://www.stocktitan.net/news/PEPG/pep-gen-announces-positive-phase-2-freedom2-dm1-10-mg-kg-results-o9z23ucemor9.html",
+   "date": "2026-11-10"
+  },
+  {
+   "name": "Sarepta Q3 2026 results (stocktitan copy)",
+   "url": "https://www.stocktitan.net/news/SRPT/sarepta-therapeutics-announces-third-quarter-2026-financial-results-3sehontfe4lj.html",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "pharmaphorum: del-brax FORTITUDE biomarker win",
+   "url": "https://pharmaphorum.com/news/novartis-gets-win-another-avidity-muscular-dystrophy-aoc",
+   "date": "2026-06-11"
+  },
+  {
+   "name": "NEJM MARINA del-desiran Phase 1/2, PubMed 41707138",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41707138",
+   "date": "2026-01-01"
+  },
+  {
+   "name": "Losmapimod REACH Phase 3, PubMed 41649965",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41649965",
+   "date": "2026-01-01"
+  }
+ ],
+ "notes": "No head-to-head or indirect comparison exists in this class. ClinicalTrials.gov searches (DM1 randomized trials, 39 studies; FSHD, first 40 studies with more pages unread; PGN-EDODM1 by intervention) found no trial with an active drug comparator against another RNA drug. Lupin's mexiletine PR trial labels its own drug arm \"active comparator\" but is mexiletine vs placebo. Two PubMed searches for network meta-analysis or indirect comparison in myotonic dystrophy returned zero results. I did not run per-drug intervention searches for the other tracked drugs. Drug to beat: del-desiran was chosen for DM1 because it is the best-validated program even though it failed; in FSHD the benchmark is del-brax, so the FSHD candidates are scored against it. Cross-trial caveats: all DM1 efficacy comparisons use vHOT with different timepoints and tiny placebo groups (Dyne n=14 pooled, PepGen n=2), HARBOR numbers were not released, splicing assays differ, and Dyne reports no p-values. Dyne's 12-month function data are versus baseline, not placebo. FDA agreement on a vHOT-based accelerated endpoint for z-basivarsen is not disclosed (the Q3 release is silent; management reportedly called vHOT incomplete). The registry lists HARMONIA at 45 sites in 12 countries, versus over 35 sites in the class record. Unverified: Sarepta's March 2026 human data and the cardiac events, Dyne's about 20% splicing figure, PepGen's 5 mg/kg result, Vertex's interim timing. Evidence scores for DYNE-302 and the Sarepta drugs reflect absence of human functional data, not poor results.",
+ "_challenged": false,
+ "_changes": []
+}

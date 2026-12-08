@@ -1,0 +1,380 @@
+{
+ "id": "uveitic-macular-edema",
+ "name": "Macular edema secondary to inflammation (uveitic)",
+ "area": "Ophthalmology",
+ "definition": "Swelling of the central retina (macula) caused by non-infectious uveitis, the main cause of vision loss in uveitis. Patients have intermediate, posterior or panuveitis, or inflammatory edema after surgery, with raised central subfield thickness and reduced visual acuity.",
+ "epidemiology": "Non-infectious uveitis affects roughly 100 to 150 per 100,000 people in the US, and macular edema develops in about one third of uveitis eyes (unverified, drawn from the general literature, not a source fetched in this session). No fetched source gives a treated-patient count; the US addressable pool is plausibly tens of thousands of patients with active center-involved edema.",
+ "standardOfCare": "First line is local corticosteroid: periocular or intravitreal triamcinolone (off label), the dexamethasone implant (Ozurdex), the fluocinolone implant (Yutiq, indicated for posterior uveitis) or suprachoroidal triamcinolone (Xipere, the only US label that names uveitic macular edema). Patients with bilateral or chronic disease also receive systemic immunosuppression, mainly adalimumab (Humira and biosimilars) or methotrexate. All local steroids carry cataract and raised eye pressure risk, and no intravitreal biologic is approved.",
+ "standardOfCareShort": "Steroid implants/injections (Ozurdex, Xipere, Yutiq); adalimumab",
+ "marketSize": "No source fetched splits sales for this indication. Humira (all indications, including uveitis) booked $2,127M in the first nine months of 2026 (about $2.8B annualised, down 35% year on year from biosimilar erosion). Ozurdex, Yutiq and Xipere sales are not broken out in the filings and releases checked (unverified, likely each well under $500M).",
+ "unmetNeed": "Steroids clear the edema but cause cataract and pressure rises in a large minority of eyes, and the effect wears off in months. A steroid-free, repeatable biologic that restores vision without those risks has not yet been approved.",
+ "drugs": [
+  {
+   "drug": "tabirafusp alfa (KSI-101)",
+   "brand": "",
+   "company": "Kodiak Sciences",
+   "ticker": "KOD",
+   "tracked": true,
+   "trackedTicker": "KOD",
+   "mechanism": "Bispecific protein that inhibits interleukin-6 and traps VEGF to restore the blood-retinal barrier",
+   "modality": "Bispecific antibody protein (IL-6 / VEGF), 100 mg/mL",
+   "status": "Phase 3",
+   "statusDetail": "PEAK Pivotal Analysis 1 (first 300 patients) topline due December 2026; Pivotal Analysis 2 topline guided for Q2 2027; company says an application is possible in Q2 2027 if data are positive.",
+   "dosing": "Intravitreal 5 mg or 10 mg monthly for six doses, then individualized",
+   "keyTrial": "PEAK (NCT06990399, n=600) and PINNACLE (NCT06996080, n=300): randomized, double-masked, sham-controlled Phase 3 in macular edema secondary to inflammation; primary endpoint mean BCVA change averaged over weeks 20 and 24",
+   "efficacy": "No controlled data. Open-label Phase 1b APEX (MESI cohort n=41): 62% (5 mg) and 54% (10 mg) gained three lines at week 24; 96% of eyes fluid-free at week 16 and 80% at week 24.",
+   "safety": "Described as well tolerated; no adverse event rates or intraocular inflammation rates released. No clinical hold disclosed.",
+   "differentiation": "Only candidate that blocks both IL-6 and VEGF, studied in a broader population (central subfield thickness from 320 microns) than the steroid labels.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=KSI-101"
+  },
+  {
+   "drug": "vamikibart",
+   "brand": "",
+   "company": "Roche (Genentech)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Anti-interleukin-6 monoclonal antibody",
+   "modality": "Monoclonal antibody",
+   "status": "Filed",
+   "statusDetail": "FDA accepted the BLA; decision expected by July 2027 (a trade page lists 31 July 2027). Filed dose not stated in sources fetched (Kodiak's CEO says 0.25 mg, unverified). EU, China and Japan filings also accepted.",
+   "dosing": "Intravitreal 0.25 mg or 1 mg every 4 weeks for four visits, then as-needed from week 20 (about 30% of eligible patients needed retreatment)",
+   "keyTrial": "MEERKAT (NCT05642312, n=245) and SANDCAT (NCT05642325, n=256): randomized, double-masked, sham-controlled 52-week Phase 3 in uveitic macular edema",
+   "efficacy": "Week 16 gain of at least 15 letters, 0.25 mg vs 1 mg vs sham: MEERKAT 26.1% / 43.2% / 6.3% (p=.0008, p<.0001); SANDCAT 34.0% / 24.2% / 13.3% (p=.0019 nominal, p=.1487 for 1 mg), so SANDCAT missed its formal primary. Mean BCVA change at week 16 was +9.6 to +11.9 letters (0.25 mg) vs +3.5 to +5.0 (sham); central subfield thickness fell 188 to 210 microns vs 44 to 59.",
+   "safety": "Low rates of serious ocular adverse events and intraocular inflammation, no occlusive retinal vasculitis, no new signals during as-needed dosing at 52 weeks; percentages not published in sources fetched.",
+   "differentiation": "Steroid-free anti-IL-6 with a filed BLA and a likely first-to-market biologic position, but with a split pivotal readout.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://www.ophthalmologytimes.com/view/aao-2026-vamikibart-shows-sustained-gains-in-uveitic-macular-edema-as-fda-accepts-bla"
+  },
+  {
+   "drug": "triamcinolone acetonide suprachoroidal",
+   "brand": "Xipere",
+   "company": "Bausch + Lomb (Clearside Biomedical licensor)",
+   "ticker": "BLCO",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Corticosteroid",
+   "modality": "Small molecule suspension, suprachoroidal injection",
+   "status": "Approved",
+   "statusDetail": "FDA approved 2021 for macular edema associated with uveitis; label updated 2025.",
+   "dosing": "4 mg (0.1 mL) suprachoroidal injection with a microinjector; repeat interval not stated in the label text fetched",
+   "keyTrial": "PEACHTREE (n=160: 96 Xipere, 64 sham), 24 weeks, sham-controlled, non-infectious uveitis with macular edema",
+   "efficacy": "47% gained at least 15 letters at week 24 vs 16% sham (difference 31%, 95% CI 15% to 46%, p<0.01). Post hoc, mean BCVA gain 12 to 16 letters and central subfield thickness fell 120 to 189 microns across uveitis subtypes.",
+   "safety": "Increased eye pressure 14% vs 14% (non-acute) and 6% vs 0% (acute), eye pain 12% vs 0%, cataract 7% vs 4%. No boxed warning.",
+   "differentiation": "Only US-approved product with a label naming uveitic macular edema; office-based injection with a short duration of effect.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ea6ad429-967f-4f75-a33d-e06f849bee80"
+  },
+  {
+   "drug": "dexamethasone intravitreal implant",
+   "brand": "Ozurdex",
+   "company": "AbbVie (Allergan)",
+   "ticker": "ABBV",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Corticosteroid",
+   "modality": "Biodegradable intravitreal implant, 0.7 mg",
+   "status": "Approved",
+   "statusDetail": "Approved for non-infectious posterior segment uveitis (about 2010, unverified); label updated March 2026. Generic dexamethasone implants not confirmed.",
+   "dosing": "Single 0.7 mg intravitreal implant; retreatment at physician discretion (in diabetic edema no sooner than 6 months)",
+   "keyTrial": "Uveitis study, n=153, sham-controlled, vitreous haze endpoint at week 8 (per-arm sizes not stated); not a macular edema trial",
+   "efficacy": "Vitreous haze score 0 at week 8: 47% vs 12% sham; three-line BCVA gain 43% vs 7%.",
+   "safety": "Pooled label table (two RVO studies and one uveitis study): increased eye pressure 25% vs 2%, ocular hypertension 5% vs 1%, cataract 5% vs 2%. No boxed warning; eye pressure and endophthalmitis monitoring required.",
+   "differentiation": "Widest use in practice for uveitic edema (label covers uveitis but not edema specifically) with an implant lasting about 3 to 6 months.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not broken out by AbbVie",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f"
+  },
+  {
+   "drug": "fluocinolone acetonide intravitreal implant 0.18 mg",
+   "brand": "Yutiq",
+   "company": "ANI Pharmaceuticals (via Alimera)",
+   "ticker": "ANIP",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Corticosteroid",
+   "modality": "Non-biodegradable intravitreal implant releasing drug for 36 months",
+   "status": "Approved",
+   "statusDetail": "Approved 2018 for chronic non-infectious posterior uveitis (year unverified); label updated February 2026. Does not name macular edema as an indication.",
+   "dosing": "Single 0.18 mg intravitreal implant, effective up to 36 months",
+   "keyTrial": "Two sham-controlled studies (n=129 and n=153), endpoint uveitis recurrence at 6 months",
+   "efficacy": "Recurrence at 6 months 18% vs 79% (study 1) and 22% vs 54% (study 2); at 12 months 28% vs 86% and 33% vs 60%. Macular edema reported as an adverse event in 11% vs 35% of sham eyes.",
+   "safety": "Cataract in phakic eyes 56% vs 23%; eye pressure rise of 10 mmHg or more 22% vs 12%; above 30 mmHg 12% vs 3%; pressure surgery 2% vs 2%. No boxed warning.",
+   "differentiation": "Longest duration of effect (up to 3 years) for recurrence control, at the highest cataract cost.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not disclosed",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f270cad8-ed82-4969-b785-831a1910bfa6"
+  },
+  {
+   "drug": "adalimumab",
+   "brand": "Humira",
+   "company": "AbbVie",
+   "ticker": "ABBV",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Tumor necrosis factor alpha inhibitor",
+   "modality": "Monoclonal antibody, subcutaneous",
+   "status": "Approved",
+   "statusDetail": "Approved for non-infectious intermediate, posterior and panuveitis in 2016 (year unverified); label revised December 2025. Biosimilars on market. Not a macular edema label.",
+   "dosing": "80 mg subcutaneous loading dose, then 40 mg every other week",
+   "keyTrial": "VISUAL I (active uveitis, n=217, unverified) and VISUAL II (inactive uveitis on steroids, n=229, placebo-controlled); endpoint time to treatment failure",
+   "efficacy": "VISUAL II: treatment failure hazard ratio 0.57 (95% CI 0.39 to 0.84), failure in 39% vs 55%, median time to failure over 18 months vs 8.3 months. VISUAL I: hazard ratio about 0.50 (unverified). Not tested for macular edema resolution.",
+   "safety": "Boxed warning for serious infections and malignancy. In VISUAL II, arthralgia 23% vs 11%, nasopharyngitis 16% vs 17%, headache 15% vs 15%.",
+   "differentiation": "Systemic steroid-sparing standard for chronic uveitis, controlling disease in both eyes but not targeted at the macula.",
+   "annualSalesUSDm": 2836,
+   "salesYear": "2026 (nine months $2,127M, annualised; all indications, uveitis not split)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=608d4f0d-b19f-46d3-749a-7159aa5f933d"
+  },
+  {
+   "drug": "OCS-01 (dexamethasone eye drops)",
+   "brand": "",
+   "company": "Oculis (drug owner, unverified); investigator-sponsored study",
+   "ticker": "OCS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Corticosteroid",
+   "modality": "Topical eye drops (cyclodextrin dexamethasone)",
+   "status": "Phase 2",
+   "statusDetail": "Investigator-sponsored Phase 2 (NCT05608837, n=28 actual) in uveitis-related and post-surgical macular edema, primary completion October 2026; no results seen.",
+   "dosing": "Topical eye drops (regimen not verified)",
+   "keyTrial": "NCT05608837, small open or single-arm Phase 2 (design not verified)",
+   "efficacy": "No results available in sources fetched.",
+   "safety": "No data in sources fetched.",
+   "differentiation": "Non-invasive steroid option; evidence in this indication is limited to a 28-patient investigator study.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05608837"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted share of patients gaining 15 or more letters (percentage points)",
+   "unit": "% points",
+   "higherIsBetter": true,
+   "caveat": "Different endpoints and timepoints: Xipere at week 24 (PEACHTREE), vamikibart 0.25 mg at week 16 (mean of MEERKAT 19.8 and SANDCAT 20.7 points, computed here), Ozurdex a three-line gain at week 8 in a pooled posterior uveitis population (not an edema trial). Vamikibart retreated as needed; steroids differ in duration. Tabirafusp alfa has no controlled data and is excluded.",
+   "values": [
+    {
+     "drug": "triamcinolone acetonide suprachoroidal",
+     "value": 31,
+     "note": "PEACHTREE week 24: 47% vs 16% sham"
+    },
+    {
+     "drug": "vamikibart",
+     "value": 20.3,
+     "note": "0.25 mg week 16: MEERKAT 26.1% vs 6.3%, SANDCAT 34.0% vs 13.3% (SANDCAT formal primary missed)"
+    },
+    {
+     "drug": "dexamethasone intravitreal implant",
+     "value": 36,
+     "note": "Uveitis study week 8, three-line gain 43% vs 7%; not edema-specific"
+    }
+   ]
+  },
+  {
+   "name": "Eyes with raised intraocular pressure on drug (percent, label pivotal studies)",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "Definitions and follow-up differ: Xipere is the sum of acute (6%) and non-acute (14%) increases over 24 weeks, Ozurdex is pooled across RVO and uveitis studies, Yutiq is a rise of 10 mmHg or more over a longer follow-up. Vamikibart and tabirafusp alfa have no published rate.",
+   "values": [
+    {
+     "drug": "triamcinolone acetonide suprachoroidal",
+     "value": 20,
+     "note": "PEACHTREE: 6% acute plus 14% non-acute (control 14% non-acute)"
+    },
+    {
+     "drug": "dexamethasone intravitreal implant",
+     "value": 25,
+     "note": "Pooled label table, increased IOP 25% vs 2% sham"
+    },
+    {
+     "drug": "fluocinolone acetonide intravitreal implant 0.18 mg",
+     "value": 22,
+     "note": "IOP rise of 10 mmHg or more, 22% vs 12% sham"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "KOD",
+   "assetId": "ksi-101-mesi",
+   "drug": "tabirafusp alfa (KSI-101)",
+   "verdict": "Too early to call",
+   "summary": "No randomized data exist yet, so the case rests on a 41-patient open-label study showing fast fluid clearance and about 54% to 62% three-line gainers at 24 weeks. The first controlled readout (PEAK Pivotal Analysis 1) is due in December 2026 and sets the standing against steroids and Roche's vamikibart.",
+   "efficacyVs": "Open-label APEX gains look at least as large as Xipere (47% gaining 15 letters) and vamikibart 0.25 mg (26% to 34% at week 16), but cross-trial comparison of uncontrolled data is not reliable. The sham response in PEAK (CEO hopes single digits, against 6% to 13% for vamikibart's sham) is the key unknown.",
+   "safetyVs": "No adverse event rates released. The theoretical advantage is no cataract or pressure signal versus steroids (cataract 7% to 56%, pressure rise 14% to 25%), and the risk to watch is intraocular inflammation, the known issue for intravitreal biologics.",
+   "convenienceVs": "Monthly intravitreal injections for six doses then individualized, more burdensome than a single steroid implant lasting months to years and than vamikibart's as-needed phase after four doses, but cleaner than systemic adalimumab.",
+   "timingAndCommercial": "Vamikibart has a July 2027 FDA decision date, so KSI-101 would enter second at the earliest; Kodiak guides to a possible application in Q2 2027. Kodiak owns worldwide rights without a disclosed royalty on this asset, but its cash ($125.9M at Q2 plus about $69M raised after quarter-end) is small against pivotal costs in two indications.",
+   "whatWouldChangeView": "A PEAK Pivotal Analysis 1 result with mean gains above 10 letters, responders above 50% and single-digit sham response, plus clean intraocular inflammation rates, would move this to Best-in-class potential. A sham-like or SANDCAT-style miss would move it to Behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-01-31",
+   "dateLabel": "Around January 2027",
+   "company": "Nantes University Hospital",
+   "drug": "fluocinolone acetonide implant (Yutiq class)",
+   "event": "Primary completion of an investigator study (n=100 estimated) on relapse frequency in non-infectious posterior uveitis",
+   "whyItMatters": "Real-world data on long-acting steroid implants could strengthen the steroid standard that KSI-101 must beat; low impact."
+  },
+  {
+   "date": "2027-06-01",
+   "dateLabel": "Around June 2027",
+   "company": "Assistance Publique - Hopitaux de Paris",
+   "drug": "adalimumab vs mycophenolate",
+   "event": "Primary completion of Phase 3 in corticosteroid-dependent uveitis (n=120 estimated)",
+   "whyItMatters": "Defines the systemic steroid-sparing standard alongside local therapy; low impact on macular edema."
+  },
+  {
+   "date": "2027-07-31",
+   "dateLabel": "July 2027 (FDA decision; trade page lists 31 July)",
+   "company": "Roche (Genentech)",
+   "drug": "vamikibart",
+   "event": "FDA decision on the BLA for uveitic macular edema",
+   "whyItMatters": "First approval of an intravitreal biologic would set the label, price and clinical benchmark for KSI-101 and could make the split SANDCAT and MEERKAT result the regulatory template."
+  },
+  {
+   "date": "2027-09-30",
+   "dateLabel": "2H 2027 (estimate)",
+   "company": "Roche (Genentech)",
+   "drug": "vamikibart",
+   "event": "Possible approvals in the EU, Japan and China (filings accepted; dates not found)",
+   "whyItMatters": "Ex-US launches would give Roche a head start in markets where Kodiak has no partner."
+  },
+  {
+   "date": "2027-10-31",
+   "dateLabel": "Late 2027 (estimate)",
+   "company": "Roche (Genentech)",
+   "drug": "vamikibart",
+   "event": "US launch and first real-world dosing and pricing data after approval",
+   "whyItMatters": "Sets the as-needed dosing and payer reference price (about 30% retreatment) that KSI-101's monthly regimen will be compared with."
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "Late 2026",
+   "company": "Quan Dong Nguyen (Oculis drug, unverified)",
+   "drug": "OCS-01 eye drops",
+   "event": "Possible readout of the 28-patient Phase 2 in uveitis-related macular edema (primary completion October 2026)",
+   "whyItMatters": "A positive topical steroid result would add a non-invasive option, though the study is small and investigator-run."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov vamikibart studies (MEERKAT NCT05642312, SANDCAT NCT05642325)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=vamikibart&pageSize=20"
+  },
+  {
+   "name": "Ophthalmology Times: AAO 2026 vamikibart sustained gains, FDA accepts BLA",
+   "date": "",
+   "url": "https://www.ophthalmologytimes.com/view/aao-2026-vamikibart-shows-sustained-gains-in-uveitic-macular-edema-as-fda-accepts-bla"
+  },
+  {
+   "name": "Retinal Physician: FDA accepts vamikibart BLA for uveitic macular edema",
+   "date": "",
+   "url": "https://retinalphysician.com/issues/2026/aao-retina-subspecialty-day/fda-accepts-vamikibart-bla-for-uveitic-macular-edema/"
+  },
+  {
+   "name": "Eyes on Eyecare Glance: Roche reports Phase 3 data on steroid-free therapy for UME",
+   "date": "2026.10.16",
+   "url": "https://glance.eyesoneyecare.com/stories/2026-10-16/roche-reports-phase-3-data-on-steroid-free-therapy-for-ume-management/"
+  },
+  {
+   "name": "Kodiak Sciences press release index (Stock Titan)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/KOD/"
+  },
+  {
+   "name": "ClinicalTrials.gov KSI-101 (PEAK NCT06990399, PINNACLE NCT06996080)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=KSI-101&pageSize=10"
+  },
+  {
+   "name": "Ophthalmology Times: APEX Phase 1b results of KSI-101",
+   "date": "2026.02.07",
+   "url": "https://www.ophthalmologytimes.com/view/results-of-the-apex-phase-1b-clinical-study-of-ksi-101-for-macular-edema"
+  },
+  {
+   "name": "DailyMed: Ozurdex label",
+   "date": "2026.03.11",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f"
+  },
+  {
+   "name": "DailyMed: Xipere label",
+   "date": "2025.11.17",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ea6ad429-967f-4f75-a33d-e06f849bee80"
+  },
+  {
+   "name": "DailyMed: Yutiq label",
+   "date": "2026.02.19",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f270cad8-ed82-4969-b785-831a1910bfa6"
+  },
+  {
+   "name": "DailyMed: Humira label",
+   "date": "2025.12.23",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=608d4f0d-b19f-46d3-749a-7159aa5f933d"
+  },
+  {
+   "name": "PubMed 27542302: VISUAL II adalimumab in inactive non-infectious uveitis (Lancet 2016)",
+   "date": "2016.09.10",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=27542302"
+  },
+  {
+   "name": "PubMed 38194432: PEACHTREE post hoc by uveitis subtype",
+   "date": "2024.01.08",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38194432"
+  },
+  {
+   "name": "AbbVie Q3 2026 results (Humira revenue)",
+   "date": "2026.10.30",
+   "url": "https://www.stocktitan.net/news/ABBV/abb-vie-reports-third-quarter-2026-financial-skpozn8jekev.html"
+  },
+  {
+   "name": "ClinicalTrials.gov uveitic macular edema pipeline search",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular+edema&query.term=uveitis&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING&pageSize=40"
+  }
+ ],
+ "researchNotes": "Confirmed against fetched pages: vamikibart BLA accepted with FDA decision by July 2027 (a trade page lists 31 July 2027), week 16 results for both trials, and the tracked-drug facts (PEAK and PINNACLE recruiting, topline December 2026). One discrepancy in the company record: Kodiak says PEAK Pivotal Analysis 2 topline is Q2 2027, while ClinicalTrials.gov shows PEAK primary completion April 2027 and PINNACLE February 2027; the Q3 release said an application is possible in Q2 2027. APEX results were presented at the Angiogenesis meeting in February 2026 (a search found no AAO 2026 APEX data), and the company record's 'about 10 letters by week 4' was not confirmed; the sources show 54% to 62% three-line gainers at week 24. Unverified items: which vamikibart dose was filed, vamikibart 52-week numbers and p-values (trade press gave none), Humira VISUAL I numbers (drafted from memory), approval years for Ozurdex, Yutiq and Humira uveitis, uveitis epidemiology, OCS-01 ownership and design, and all sales for Ozurdex, Yutiq and Xipere (not broken out in sources checked). Humira sales are total, not uveitis. Metric 1 compares different endpoints and timepoints (and Ozurdex is not an edema trial); vamikibart 20.3 is a simple mean of two trials computed here. Left out: Iluvien (US label is diabetic edema, not uveitis), Retisert (older fluocinolone implant, no current data), off-label intravitreal or periocular triamcinolone and methotrexate (no label or recent pivotal), tocilizumab and other IL-6 agents (no registered Phase 2/3 uveitic edema program found), and failed or discontinued competitors (none found that informs read-across beyond SANDCAT). The Phase 2 and 3 search of ClinicalTrials.gov found no other industry-sponsored uveitic macular edema program. This class record covers the competitors identified for this class (Roche, Bausch + Lomb, AbbVie, ANI, Oculis, Kodiak).",
+ "_verified": false,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": false,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "OCS-01 (dexamethasone eye drops), LEOPARD NCT05608837",
+    "company": "Investigator-sponsored (Quan Dong Nguyen); Oculis drug",
+    "stage": "Phase 2 (n=28, active not recruiting)",
+    "why": "Already in class table; no results posted yet (primary completion Oct 2026)"
+   },
+   {
+    "drug": "LIMO study, ranibizumab (NCT01564108)",
+    "company": "Moorfields Eye Hospital",
+    "stage": "Phase 2, completed 2014",
+    "why": "Off-patent anti-VEGF, n=10, no results posted; not a pipeline drug and no 15-letter responder figure"
+   },
+   {
+    "drug": "Interleukin-6 inhibitor vamikibart Phase 1 DOVETAIL",
+    "company": "Roche (Genentech)",
+    "stage": "Phase 1 (n=37), drug already Filed and in class table",
+    "why": "Reports mean BCVA change only (+9.9 letters at week 12), not a 15-letter responder rate or pressure rate"
+   },
+   {
+    "drug": "Sarilumab, tocilizumab, filgotinib, izokibep, brepocitinib (non-infectious uveitis Phase 2)",
+    "company": "Sanofi, Gilead, ACELYRIN, Priovant and others",
+    "stage": "Phase 2, systemic or non-edema uveitis trials",
+    "why": "Endpoints are vitreous haze or treatment failure, not macular edema letter gain or IOP"
+   }
+  ],
+  "dropped": [],
+  "notes": "Both class metrics (placebo-adjusted 15-letter responders; IOP rise rate) carry a value for the drug to beat (Ozurdex), so no new metric was set. I searched ClinicalTrials.gov for Phase 2 and Phase 1/2 uveitic or inflammatory macular edema studies (completed, ongoing, with results), systemic Phase 2 uveitis agents, PubMed for 2025-2026 Phase 2 uveitic macular edema reports, and one web search; no new Phase 2 drug with reported results on either metric was found. The only unapproved Phase 2 candidate not already tracked is none; OCS-01 has no posted results yet, tabirafusp alfa's open-label APEX figures are absolute not placebo-adjusted and so were not filed, and the Phase 2 completed trials found are old, tiny ranibizumab, microplasmin, methotrexate or interferon studies or the approved CLS-TA, not pipeline drugs. Gaps: company press releases (stocktitan) and conference abstracts for early Chinese or investigator-led programs were not checked within the search limit."
+ }
+}

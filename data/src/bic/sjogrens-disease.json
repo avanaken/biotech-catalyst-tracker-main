@@ -1,0 +1,164 @@
+{
+ "id": "sjogrens-disease",
+ "drugToBeat": {
+  "drug": "ianalumab",
+  "company": "Novartis",
+  "why": "No targeted drug is approved in the US or EU, and ianalumab is the most advanced and best-validated program: two positive Phase 3 trials (NEPTUNUS-1 and -2, 779 patients, NEJM 2026), FDA Breakthrough designation and global filings planned from early 2026 (no FDA acceptance or label confirmed as of 26 Nov 2026)."
+ },
+ "incumbentFlaw": "The effect is small: placebo-adjusted ESSDAI of -1.3 (95% CI -2.6 to 0.0, p=0.0496) and -1.0 (95% CI -2.0 to 0.0, p=0.04) at week 48, with no significant gain in ESSDAI response, ESSPRI or symptom diary scores. Dosing is a monthly subcutaneous injection, and injection-related reactions were more common than on placebo.",
+ "scores": [
+  {
+   "drug": "ianalumab",
+   "company": "Novartis",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "Two Phase 3 trials hit ESSDAI by a hair (-1.3 and -1.0 placebo-adjusted, CI upper bound 0.0) with no symptom gain; monthly subcutaneous dosing."
+  },
+  {
+   "drug": "telitacicept",
+   "company": "Vor Biopharma (ex-Greater China); RemeGen (Greater China)",
+   "tracked": true,
+   "efficacy": 5,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "China Phase 3 (n=381): ESSDAI -4.6 vs -0.4 at week 48 (160 mg weekly); no non-Chinese data, no full publication and no disclosed adverse-event rates."
+  },
+  {
+   "drug": "dazodalibep",
+   "company": "Amgen",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "Phase 3 OASIZ-301 (n=648): ESSDAI -1.8 vs placebo, ESSPRI dryness -1.17 on the 4-week regimen; intravenous infusion; serious adverse events balanced with placebo."
+  },
+  {
+   "drug": "nipocalimab",
+   "company": "Johnson & Johnson",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 3,
+   "evidence": 3,
+   "note": "Phase 2 DAHLIAS (n=163): clinESSDAI -2.65 vs placebo at week 24 on intravenous 15 mg/kg; response-rate gain not significant; Phase 3 is subcutaneous."
+  },
+  {
+   "drug": "iscalimab",
+   "company": "Novartis",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "Phase 2b: ESSDAI -3.0 (150 mg) and -2.9 (600 mg) vs placebo but -1.4 at 300 mg; no Phase 3 registered; 5 of 44 stopped for adverse events at 600 mg."
+  }
+ ],
+ "headToHead": [],
+ "candidates": [
+  {
+   "ticker": "VOR",
+   "assetId": "telitacicept-sjogrens-disease",
+   "drug": "telitacicept",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Largest effect reported in the class: China Phase 3 placebo-adjusted ESSDAI about -4.2 at week 48 (160 mg; -4.6 vs -0.4) and 71.8% vs 19.3% ESSDAI responders at week 24, against -1.0 to -1.3 for ianalumab and -1.8 for dazodalibep. A Nov 2026 network meta-analysis (week 24, placebo-controlled trials) found telitacicept the only agent with a significant ESSPRI gain.",
+   "against": "ianalumab (Novartis)",
+   "proofEvent": "UPSTREAM SjD (NCT07404865) global Phase 3 topline: 250 patients, weekly subcutaneous telitacicept vs placebo, ESSDAI change at week 48; primary completion December 2028. Interim: full publication of the China Phase 3 with adverse-event rates (undated).",
+   "proofDate": "2029-03-31",
+   "proofDateLabel": "Q1 2029 (estimate)",
+   "whatWouldDisprove": "A placebo-adjusted ESSDAI gain in UPSTREAM SjD of about 2 points or less, or a placebo response near dazodalibep's -3.8, would erase the lead; so would a US safety signal (infections, low immunoglobulins) or FDA refusing to rely on China data. Competitors would also be 2 to 4 years ahead to market."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "dazodalibep",
+   "company": "Amgen",
+   "why": "Only agent with Phase 3 gains on both ESSDAI (-1.8 placebo-adjusted) and dryness (ESSPRI -1.17) in a 648-patient trial, with a 12-week dosing option; weaker points are intravenous dosing and an OASIZ-303 symptom-dominant readout still pending."
+  },
+  {
+   "drug": "deucravacitinib",
+   "company": "Bristol Myers Squibb",
+   "why": "Only oral agent in Phase 3; POETYK SjS-1 (n=774, ESSDAI at week 52) reached primary completion 18 Nov 2026 with topline not yet announced, so an oral drug with comparable effect would win on convenience."
+  },
+  {
+   "drug": "nipocalimab",
+   "company": "Johnson & Johnson",
+   "why": "Phase 2 clinESSDAI -2.65 vs placebo at 15 mg/kg; DAFFODIL Phase 3 (n=655, subcutaneous) reads out after February 2027, but efgartigimod's futility stop in Oct 2026 weighs on the FcRn mechanism."
+  },
+  {
+   "drug": "iscalimab",
+   "company": "Novartis",
+   "why": "Phase 2b ESSDAI -3.0 vs placebo at 150 mg, comparable to telitacicept's gap, but the 300 mg dose missed, symptoms did not improve and no Phase 3 is registered."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Network meta-analysis of biologics and targeted synthetics in moderate-to-severe Sjogren disease (Autoimmunity Reviews, 21 RCTs, 18 agents), via PubMed E-utilities",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43072470/",
+   "date": "2026-11-23"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07404865: telitacicept global Phase 3 UPSTREAM SjD",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07404865",
+   "date": "2026-08"
+  },
+  {
+   "name": "Vor Bio 8-K exhibit: NMPA approval of telitacicept in Sjogren's disease",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817229/000119312526261661/vor-ex99_2.htm",
+   "date": "2026-06-08"
+  },
+  {
+   "name": "Vor Bio press release index (Q3 2026 results: enrollment continues in UPSTREAM SjD)",
+   "url": "https://www.stocktitan.net/news/VOR/",
+   "date": "2026-10-30"
+  },
+  {
+   "name": "Amgen: positive Phase 3 OASIZ-301 for dazodalibep (StockTitan copy)",
+   "url": "https://www.stocktitan.net/news/AMGN/amgen-announces-positive-phase-3-results-for-dazodalibep-in-sjogren-jcs4zxik4yna.html",
+   "date": "2026-11-11"
+  },
+  {
+   "name": "Novartis: ianalumab FDA Breakthrough Therapy designation",
+   "url": "https://www.novartis.com/news/media-releases/novartis-ianalumab-receives-fda-breakthrough-therapy-designation-sjogrens-disease",
+   "date": "2026-01-16"
+  },
+  {
+   "name": "NEJM 2026: Ianalumab for Sjogren's disease (NEPTUNUS-1 and -2), PubMed record",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42906087/",
+   "date": "2026-10-22"
+  },
+  {
+   "name": "ClinicalTrials.gov Sjogren's Phase 2 and 3 listing (checked for active-comparator arms)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Sjogren&filter.advanced=AREA[Phase](PHASE2 OR PHASE3)&pageSize=60",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov ianalumab Sjogren's studies (placebo comparators only)",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ianalumab&query.cond=Sjogren&pageSize=30",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "DailyMed SPL search for ianalumab (0 labels)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?drug_name=ianalumab",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04968912 results (nipocalimab DAHLIAS Phase 2)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04968912?fields=ResultsSection",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03905525 results (iscalimab Phase 2b)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03905525?fields=ResultsSection",
+   "date": "2026-11-26"
+  }
+ ],
+ "notes": "No randomized head-to-head trial between two targeted or biologic drugs exists in Sjogren's disease, completed or ongoing: a ClinicalTrials.gov scan of Phase 2 and 3 studies and of ianalumab studies found only placebo comparators for ianalumab, telitacicept, dazodalibep, nipocalimab, deucravacitinib, IMVT-1402 and sibeprenlimab. The only active-vs-active Sjogren's trials found are small topical or off-label studies (for example tacrolimus vs cyclosporine eye drops NCT03865888; tacrolimus vs hydroxychloroquine NCT05678335, unknown status), which are irrelevant to this class screen. The Nov 2026 network meta-analysis (Autoimmunity Reviews, 21 RCTs, 18 agents, ESSDAI change at week 24 vs placebo) found significant ESSDAI gains for telitacicept 80 and 160 mg, iscalimab, remibrutinib, low-dose IL-2 and nipocalimab 15 mg/kg, and a significant ESSPRI gain only for telitacicept; I read the abstract only, it reports no ranking, and I could not confirm whether the ianalumab and dazodalibep Phase 3 trials were included (search date cutoff was 9 Jan 2026, before both were published). The authors themselves warn that transitivity is uncertain and that most agents rest on a single trial. Telitacicept's China Phase 3 figures (n=381, ESSDAI -4.4/-3.0 vs -0.6 at week 24, 71.8% vs 19.3% responders) come from the class record and could not be confirmed in a primary source: Vor's 8 Jun 2026 release gives no numbers, says the data were reported by RemeGen and not independently verified by Vor, and describes week 24 as the primary endpoint. The -4.2 placebo-adjusted figure is a subtraction, and the placebo arm moved only -0.4 to -0.6 versus -3.8 in the dazodalibep trial, so some of the gap likely reflects population and trial conduct rather than drug effect. Telitacicept is rated Possible, not Leading, because the data are single-country, unpublished and without disclosed safety rates, and the global trial reads out about 2 to 4 years after the US competitors. The proof date of 2029-03-31 is my estimate from the December 2028 primary completion; Vor has given no readout guidance and its Q3 2026 release does not mention FDA agreement on one global trial. The UPSTREAM SjD registry record lists no dose. Ianalumab as drug to beat is a judgment: dazodalibep has the larger and more clinically useful Phase 3 effect but is one trial with full data not yet public, and no FDA acceptance or PDUFA date was confirmed for either. Scores are within-class judgments, with telitacicept's evidence score (4) assuming the China Phase 3 holds up. PubMed and ClinicalTrials.gov pages were read directly.",
+ "_challenged": false,
+ "_changes": []
+}

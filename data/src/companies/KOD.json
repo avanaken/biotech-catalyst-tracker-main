@@ -1,0 +1,702 @@
+{
+ "ticker": "KOD",
+ "name": "Kodiak Sciences Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Palo Alto, California",
+ "website": "https://kodiak.com",
+ "status": "independent",
+ "statusNote": "Independent and listed on Nasdaq as KOD. The latest 8-K is the 12 Nov 2026 results filing; the only later EDGAR filings are two Schedule 13G/A amendments on 16 Nov 2026. No merger, tender offer or acquisition appears in EDGAR or in the press-release index through 25 Nov 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Kodiak is a pre-commercial retina company developing intravitreal biologics, led by the long-acting anti-VEGF conjugate Zenkuda (tarcocimab tedromer), the IL-6/VEGF bispecific KSI-101 (tabirafusp alfa) and its conjugated sibling KSI-501 (tabirafusp tedromer).",
+ "whyOnList": "Three stock-moving events fall inside the window: the first KSI-101 pivotal readout (PEAK, December 2026), the three-indication Zenkuda biologics license application (BLA) guided for year-end 2026 with an FDA decision likely around end-2027, and the second KSI-101 pivotal readout in Q2 2027. The stock rose 178% on 28 Sep 2026 (from $32.35 to $89.92) on the DAYBREAK data and now carries a $7.2B market cap against $158M of pro forma cash and a going-concern warning, so the December readout and the size and price of the follow-on raise both matter.",
+ "therapeuticAreas": [
+  "Ophthalmology (retina)",
+  "Ocular inflammation"
+ ],
+ "market": {
+  "price": 110.38,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 7218,
+  "sharesBasicM": 65.396,
+  "sharesDilutedM": 80.2,
+  "sharesNote": "Basic = 65,395,553 common shares at 9 Nov 2026 (10-Q cover). That is 64,306,981 at 30 Sep 2026 plus 700,000 shares sold after quarter end under the $350M at-the-market (ATM) program (net proceeds $68.9M, about $100 per share gross; $280.4M of capacity left) plus about 0.39M from option exercises. Diluted adds about 14.6M net shares by the treasury method at $110.38 on roughly 21.9M options (22,266,668 at 30 Sep 2026 at a $36.09 weighted-average exercise price, less about 0.39M exercised since) and 0.14M unvested restricted shares. The pool includes 2021 long-term performance incentive plan options whose vesting terms I could not open, so 80.2M is an upper-end estimate. No pre-funded warrants or convertibles. Cash = $88.7M at 30 Sep 2026 plus $68.9M ATM net proceeds.",
+  "cashUSDm": 157.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 100,
+  "debtNote": "$100M liability from the December 2019 sale of future royalties to Baker Bros. Advisors (funded 4 Feb 2020): a capped 4.5% royalty on tarcocimab net sales that ends once Baker has received 4.5 times the $100M funded ($450M implied). There is no repayment obligation other than royalties, and Kodiak may repurchase the royalty for 4.5 times funding less amounts paid. Carried at $100M with no imputed interest. No term loans or convertibles. Operating lease liabilities of $46.6M are excluded.",
+  "quarterlyOpexUSDm": 67.1,
+  "runwayGuidance": "Management: \"We expect that our current cash and cash equivalents will support our current and planned operations into 2027.\" The 10-Q states substantial doubt about the ability to continue as a going concern. The CEO said on 17 Nov 2026 that a \"more traditional financing\" to fund about 18 months would follow the PEAK readout.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 130.17,
+  "analystRatingSummary": "5 Strong Buy, 1 Buy, 1 Hold (7 analysts); mean target $130.17, median $129.50, range $103 to $150, per stockanalysis.com, Nov 2026"
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No royalty interests, listed equity stakes or priority review vouchers. The co-owned conjugate manufacturing facility in Visp, Switzerland (with Lonza) supports the pipeline and is not valued separately.",
+ "assets": [
+  {
+   "id": "zenkuda-wet-amd",
+   "drug": "tarcocimab tedromer",
+   "brand": "Zenkuda",
+   "codes": "KSI-301",
+   "indication": "Neovascular (wet) age-related macular degeneration (wet AMD)",
+   "modality": "antibody",
+   "target": "VEGF-A",
+   "mechanism": "Anti-VEGF antibody conjugated to a phosphorylcholine biopolymer to extend ocular half-life (19.8 days per the DAYBREAK call), given after four monthly loading doses at intervals of 4 to 24 weeks.",
+   "stage": "Phase 3",
+   "stageDetail": "DAYBREAK met its one-year non-inferiority endpoint on 28 Sep 2026 (p=0.0007); a single BLA covering wet AMD, diabetic retinopathy and retinal vein occlusion is guided for submission by year-end 2026 and had not been announced as submitted by 25 Nov 2026.",
+   "designations": "None disclosed in sources reviewed",
+   "rights": "Kodiak owns worldwide rights and plans its own US commercial build. Baker Bros. Advisors holds a 4.5% royalty on tarcocimab net sales capped at 4.5 times the $100M funded ($450M).",
+   "econType": "owned",
+   "netMarginPct": 51,
+   "econNote": "US 75% of sales x 60% operating margin (retina buy-and-bill, contested by Regeneron and Roche) = 45.0; ex-US 25% x 30% (own sales or partner-equivalent economics) = 7.5; total 52.5. Less about 1.3 points for the part of the capped Baker Bros. royalty not already covered by the $100M debt line = 51. No ex-US partner exists.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Own build; no published consensus found. Branded anti-VEGF class is about $15B worldwide (management and UBS analyst, Nov 2026), of which wet AMD is roughly 55% (about $8B). Assumes about 18% value share = $1.5B (US about $1.0B, ex-US about $0.5B). Analog: Eylea HD reached $1.08B of global quarterly sales in Q3 2026, three years after launch, mostly by converting Regeneron's own Eylea base, which Kodiak lacks. Excludes the DR and RVO lines.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.2,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed approval around December 2027. Patent expiries unverified.",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 82,
+   "posApprovalPct": 80,
+   "posBaseRatePct": 55,
+   "posRationale": "Pivotal trials are complete, so the starting point sits between the 55% Phase 3 base rate and the 90% filed rate. Moves up for a validated mechanism, two positive wet AMD studies (DAYBREAK, DAYLIGHT) and the CEO's statement that FDA agreed in writing that one more Phase 3 on the commercial formulation bridges older studies and that three indications can go in one filing. Held to 80% by the 2022 DAZZLE failure, 3.3% inflammation in DAYLIGHT, the cataract imbalance in the failed DME trials, undisclosed non-inferiority margin, and a first commercial inspection of a novel conjugate process. First-cycle approval odds are about 70%.",
+   "keyTrial": "DAYBREAK (NCT06556368), Phase 3, n=667 randomized 1:1:1 (about 222 per arm): Zenkuda 5 mg with four monthly loads then individualized dosing every 4 to 24 weeks, versus aflibercept 2 mg every 8 weeks after three loads, in treatment-naive wet AMD; non-inferiority in best-corrected visual acuity (BCVA) at one year (week 48). Supportive: DAYLIGHT (n=557, monthly dosing, older formulation).",
+   "efficacy": "DAYBREAK: BCVA +7.2 letters for Zenkuda versus +7.6 for aflibercept, non-inferiority p=0.0007 (margin and confidence interval not disclosed). 54% of Zenkuda patients were on six-month dosing, about 30% on 12 to 20 weeks and 15 to 17% on 4 to 8 weeks; central subfield thickness fell 132 versus 138 microns. DAYLIGHT: monthly Zenkuda was non-inferior to aflibercept every 8 weeks. DAZZLE (n=559, 12 to 20 week dosing) failed in 2022.",
+   "safety": "DAYBREAK: 0% intraocular inflammation, no occlusive vasculitis or endophthalmitis, cataract 0.5% versus 0.9% for aflibercept. Older-formulation studies were worse: intraocular inflammation 3.3% versus 0.4% in DAYLIGHT and 1.3% versus 0.2% in the failed DME trials GLEAM and GLIMMER, where cataract events ran 19% versus 9%. No clinical holds disclosed.",
+   "evidenceGaps": "Non-inferiority margin, confidence intervals, mean injection count and year-2 durability are not public. Only DAYBREAK and GLOW2 used the commercial formulation. No head-to-head against Eylea HD or Vabysmo.",
+   "nextCatalyst": "BLA submission guided by year-end 2026; FDA decision estimated December 2027 (no goal date yet).",
+   "competition": "Eylea HD (Regeneron; US sales $699M in Q3 2026, up 62%) and Vabysmo (Roche) hold the durable branded segment, and aflibercept biosimilars are entering at discounts. Zenkuda's claim is six-month dosing in 54% of patients with aflibercept-like onset, but it launches late from a company with no salesforce. Ocular Therapeutix plans an Axpaxli filing in Q4 2026 after SOL-1 met its endpoint in February 2026; EyePoint's Duravyu missed both wet AMD Phase 3 trials (LUGANO, LUCIA) in 2026.",
+   "categoryName": "Wet AMD: intravitreal anti-VEGF agents",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Eylea and Eylea HD (aflibercept; Regeneron/Bayer), Vabysmo (faricimab; Roche), Lucentis and Susvimo (ranibizumab; Roche), Beovu (brolucizumab; Novartis), Pavblu and other aflibercept biosimilars (Amgen and others), off-label bevacizumab, Axpaxli (axitinib implant; Ocular Therapeutix), 4D-150 (4D Molecular Therapeutics), ABBV-RGX-314 (AbbVie/Regenxbio)",
+   "risks": [
+    "Complete response letter on manufacturing or inspection of the conjugate facility",
+    "Label carries inflammation or cataract warnings from older-formulation trials",
+    "Small-company launch against Regeneron and Roche contracting, plus biosimilar step edits",
+    "No diabetic macular edema label, which limits single-agent adoption by practices"
+   ],
+   "sources": [
+    {
+     "name": "Kodiak press release: DAYBREAK topline results",
+     "date": "2026.09.28",
+     "url": "https://www.stocktitan.net/news/KOD/zenkuda-and-tabirafusp-ted-meet-primary-endpoints-in-pivotal-c66jozvn169u.html"
+    },
+    {
+     "name": "DAYBREAK topline call transcript",
+     "date": "2026.09.28",
+     "url": "https://stockanalysis.com/stocks/kod/transcripts/759665-study-result/"
+    },
+    {
+     "name": "BioPharma Dive: Kodiak skyrockets on positive study data",
+     "date": "2026.09.28",
+     "url": "https://finance.yahoo.com/healthcare/articles/kodiak-skyrockets-positive-study-data-161100423.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06556368 (DAYBREAK)",
+     "date": "2026.11.05",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06556368"
+    },
+    {
+     "name": "Kodiak 8-K: GLEAM, GLIMMER and DAYLIGHT results",
+     "date": "2023.07.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1468748/000095017023033933/kod-20230724.htm"
+    },
+    {
+     "name": "Jefferies Global Healthcare Conference (London) transcript",
+     "date": "2026.11.16",
+     "url": "https://stockanalysis.com/stocks/kod/transcripts/801017-jefferies-global-healthcare-conference/"
+    },
+    {
+     "name": "Regeneron Q3 2026 results (Eylea HD sales)",
+     "date": "2026.10.30",
+     "url": "https://www.stocktitan.net/news/REGN/regeneron-reports-third-quarter-2026-financial-and-operating-bp0y0cpwqk56.html"
+    },
+    {
+     "name": "Ocular Therapeutix Q3 2026 results (Axpaxli status)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-reports-third-quarter-2026-financial-results-c991p0sx5ftv.html"
+    },
+    {
+     "name": "EyePoint news index (LUGANO and LUCIA results)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/EYPT/"
+    }
+   ]
+  },
+  {
+   "id": "ksi-101-mesi",
+   "drug": "tabirafusp alfa",
+   "brand": "",
+   "codes": "KSI-101",
+   "indication": "Macular edema secondary to inflammation (MESI), including uveitic macular edema",
+   "modality": "bispecific antibody",
+   "target": "IL-6 and VEGF",
+   "mechanism": "High-strength (100 mg/mL) unconjugated bispecific protein that inhibits interleukin-6 and traps VEGF to restore the blood-retinal barrier.",
+   "stage": "Phase 3",
+   "stageDetail": "PEAK (n=600) and PINNACLE (n=300) are recruiting; the first 300 PEAK patients (Pivotal Analysis 1) are fully enrolled with topline due December 2026, the second 600-patient cohort is guided to finish enrolling in Q4 2026, and its topline (Pivotal Analysis 2) is guided for Q2 2027.",
+   "designations": "None disclosed in sources reviewed",
+   "rights": "Kodiak owns worldwide rights; no royalty burden identified (the Baker Bros. royalty covers tarcocimab only).",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "US 80% of sales x 65% operating margin (specialty retina and uveitis call point) = 52.0; ex-US 20% x 30% (own sales or partner-equivalent economics) = 6.0; total 58. No royalties owed.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Own build; no consensus found. Management cites more than 150,000 addressable US patients. Assumes 25% penetration (about 37,500 patients) at about $20,000 net per patient-year (six monthly doses then as-needed at about $3,000 per injection, my price assumption) = $750M US, plus $250M ex-US.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 5,
+   "loeYear": 2040.3,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed approval in the first half of 2028. Patent expiries unverified.",
+   "remainingDevCostUSDm": 90,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 50,
+   "posRationale": "Phase 3 follows an open-label Phase 1b (APEX, about 54 patients), which normally implies 35 to 50%. Adjusted up for a large effect size (more than half of patients gained 15 or more letters), monthly high-dose treatment, a sham comparator, a continuous BCVA endpoint, and partial class validation from Roche's anti-IL-6 vamikibart. Adjusted down for no controlled data, sham-arm improvement that hurt vamikibart, and vamikibart's split Phase 3 record. Approval also needs the second analysis, which adds milder PINNACLE patients, and a clean review: 65% x about 85% x about 90% = about 50%.",
+   "keyTrial": "PEAK (NCT06990399, n=600; central subfield thickness 400 microns or more, BCVA 25 to 70 letters) and PINNACLE (NCT06996080, n=300; 320 to under 400 microns): randomized, double-masked, sham-controlled Phase 3 superiority studies of KSI-101 5 mg and 10 mg monthly for six doses then individualized. Primary endpoint is mean BCVA change from day 1 to the average of weeks 20 and 24. Pivotal Analysis 1 = PEAK patients 1 to 300; Pivotal Analysis 2 = PEAK 301 to 600 plus PINNACLE 1 to 300.",
+   "efficacy": "No controlled data yet. APEX Phase 1b (open label, about 41 US and 13 Asian patients at 2.5, 5 and 10 mg): more than half gained at least 15 letters, top doses gained about 10 letters by week 4, more than 90% had fluid resolution by week 8, and top doses reached 20/25 vision by week 20. The CEO hopes PEAK shows mean gains above 10 letters and a responder rate above 50% with single-digit sham response.",
+   "safety": "APEX was described as well tolerated; no adverse event rates have been released. No clinical holds disclosed.",
+   "evidenceGaps": "No randomized data, no APEX adverse event table, no durability data beyond 24 weeks, and no disclosed FDA position on a single-study filing or on priority review.",
+   "nextCatalyst": "PEAK Pivotal Analysis 1 topline, December 2026 (CEO: before Christmas).",
+   "competition": "No intravitreal biologic is approved for MESI; current care is steroids (Ozurdex, Yutiq, Xipere, triamcinolone) with cataract and pressure side effects, plus systemic adalimumab for uveitis. Roche's anti-IL-6 vamikibart completed two Phase 3 trials in uveitic macular edema (SANDCAT, n=256; MEERKAT, n=245), described by the UBS analyst as one positive and one negative; Kodiak's CEO says Roche filed the 0.25 mg dose with a July 2027 FDA goal date (unverified), which would put it on the market first. KSI-101 adds VEGF trapping and a broader population.",
+   "categoryName": "Macular edema secondary to inflammation (uveitic and post-surgical)",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "vamikibart (Roche), Ozurdex (dexamethasone implant; AbbVie), Yutiq and Iluvien (fluocinolone implants; ANI/Alimera), Xipere (suprachoroidal triamcinolone; Bausch + Lomb), Humira (adalimumab; AbbVie), intravitreal or periocular triamcinolone",
+   "risks": [
+    "High sham response blunts the treatment difference, as happened to vamikibart",
+    "Second pivotal analysis includes milder PINNACLE patients with less room to improve",
+    "Approval inside the window needs an April 2027 filing or priority review; otherwise it lands mid-2028 or later",
+    "Vamikibart may reach the market about a year earlier, and payers may require steroid failure first"
+   ],
+   "sources": [
+    {
+     "name": "Kodiak Q3 2026 results press release",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
+    },
+    {
+     "name": "Kodiak press release: PEAK first cohort enrollment complete",
+     "date": "2026.08.06",
+     "url": "https://www.stocktitan.net/news/KOD/kodiak-sciences-completes-enrollment-in-first-pivotal-cohort-in-the-k3lnwu7uvpmh.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06990399 (PEAK)",
+     "date": "2026.05.18",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06990399"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06996080 (PINNACLE)",
+     "date": "2026.05.18",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06996080"
+    },
+    {
+     "name": "UBS Global Biopharma Conference transcript",
+     "date": "2026.11.17",
+     "url": "https://stockanalysis.com/stocks/kod/transcripts/801026-ubs-global-biopharma-conference-2026/"
+    },
+    {
+     "name": "Jefferies Global Healthcare Conference transcript (APEX patient numbers)",
+     "date": "2026.06.04",
+     "url": "https://stockanalysis.com/stocks/kod/transcripts/682686-jefferies-global-healthcare-conference-2026/"
+    },
+    {
+     "name": "JAMA Ophthalmology: vamikibart DOVETAIL Phase 1 (PubMed 41954903)",
+     "date": "2026.05.01",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41954903"
+    },
+    {
+     "name": "ClinicalTrials.gov vamikibart study list (SANDCAT, MEERKAT)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=vamikibart&pageSize=20&fields=NCTId,BriefTitle,Acronym,OverallStatus,EnrollmentCount,PrimaryCompletionDate,CompletionDate,Phase,Condition,HasResults"
+    }
+   ]
+  },
+  {
+   "id": "zenkuda-diabetic-retinopathy",
+   "drug": "tarcocimab tedromer",
+   "brand": "Zenkuda",
+   "codes": "KSI-301",
+   "indication": "Diabetic retinopathy (DR; non-proliferative disease without center-involving macular edema)",
+   "modality": "antibody",
+   "target": "VEGF-A",
+   "mechanism": "Long-acting anti-VEGF antibody biopolymer conjugate dosed every six months after loading to regress retinopathy and prevent sight-threatening complications.",
+   "stage": "Phase 3",
+   "stageDetail": "GLOW1 (2023) and GLOW2 (26 Mar 2026) both met primary and key secondary endpoints; the indication is part of the three-indication BLA guided for submission by year-end 2026.",
+   "designations": "None disclosed in sources reviewed",
+   "rights": "Kodiak owns worldwide rights. Baker Bros. Advisors holds a 4.5% royalty on tarcocimab net sales capped at $450M.",
+   "econType": "owned",
+   "netMarginPct": 51,
+   "econNote": "Same arithmetic as the wet AMD line: US 75% x 60% + ex-US 25% x 30% = 52.5, less about 1.3 points for the capped Baker Bros. royalty = 51.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "Own build; no consensus found. Assumes about 40,000 treated US patients (my estimate of about 4% of roughly 1M with moderately severe to severe non-proliferative disease; patient count unverified), 1.5 eyes per patient, about 2.2 doses a year at about $3,000 = about $400M, plus $50M ex-US. Ocular Therapeutix says fewer than 1% of 6.4M US non-proliferative patients are treated today. Bull case at 10% penetration is about $1B.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.2,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed approval around December 2027. Patent expiries unverified.",
+   "remainingDevCostUSDm": 5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 82,
+   "posApprovalPct": 80,
+   "posBaseRatePct": 55,
+   "posRationale": "Two sham-controlled superiority trials with very large effects on an FDA-accepted endpoint (two-step severity improvement) put the clinical case well above the 55% base rate. The discount to a clean-filing 90% reflects shared BLA risks: first inspection of the conjugate manufacturing process, GLOW1 run on the older formulation, and the cataract signal from the DME trials in diabetic eyes.",
+   "keyTrial": "GLOW2 (NCT06270836), Phase 3, n=255 (130 Zenkuda, 125 sham), Zenkuda 5 mg at baseline, weeks 4, 8, 20 and 44 versus sham; primary endpoint two-step or greater improvement on the Diabetic Retinopathy Severity Scale (DRSS) at week 48. GLOW1 (NCT05066230), n=253, same design without the week 4 dose.",
+   "efficacy": "GLOW2: 62.5% versus 3.3% achieved two-step DRSS improvement (p<0.0001); three-step improvement 13.7% versus 0% (p<0.0001); sight-threatening complications 2.4% versus 15.8% (85% risk reduction, p=0.0001). GLOW1: 41.1% versus 1.4% (p<0.0001) and complications 2.3% versus 21.0% (89% reduction). All Zenkuda patients ended on six-month dosing.",
+   "safety": "GLOW2: no intraocular inflammation or vasculitis; cataract 2.3% versus 1.6% for sham. GLOW1 safety table not re-verified in this session.",
+   "evidenceGaps": "No vision benefit shown. A November 2026 meta-analysis of four trials (1,228 patients, including tarcocimab) found anti-VEGF therapy improves severity scores without a clinically meaningful acuity gain. Two-year data and real-world adherence are unknown.",
+   "nextCatalyst": "BLA submission guided by year-end 2026; FDA decision estimated December 2027.",
+   "competition": "Eylea and Susvimo carry diabetic retinopathy labels but are rarely used before macular edema develops because of injection burden and the lack of a vision benefit. Zenkuda's two maintenance doses a year is the lightest injectable regimen with Phase 3 data. Ocular Therapeutix is enrolling HELIOS-3 (about 620 patients) for Axpaxli dosed every 12 months.",
+   "categoryName": "Diabetic retinopathy without macular edema",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Eylea and Eylea HD (aflibercept; Regeneron), Lucentis (ranibizumab; Roche), Susvimo (ranibizumab port delivery; Roche), Axpaxli (axitinib implant; Ocular Therapeutix), panretinal laser photocoagulation",
+   "risks": [
+    "Retina specialists keep observing rather than treating early disease",
+    "Payer coverage for preventive injections without a vision benefit",
+    "Shared BLA manufacturing and safety review risk"
+   ],
+   "sources": [
+    {
+     "name": "Kodiak GLOW2 topline press release (8-K exhibit 99.1)",
+     "date": "2026.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526127041/d283186dex991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov tarcocimab study list (GLOW1, GLOW2 enrollment)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=KSI-301&pageSize=20&fields=NCTId,BriefTitle,Acronym,OverallStatus,EnrollmentCount,PrimaryCompletionDate,CompletionDate,Phase,Condition,HasResults"
+    },
+    {
+     "name": "Survey of Ophthalmology meta-analysis of anti-VEGF in non-proliferative DR (PubMed 43072646)",
+     "date": "2026.11.23",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=43072646"
+    },
+    {
+     "name": "Ocular Therapeutix Q3 2026 results (HELIOS-3)",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-reports-third-quarter-2026-financial-results-c991p0sx5ftv.html"
+    },
+    {
+     "name": "Kodiak pipeline page",
+     "url": "https://kodiak.com/our-pipeline/"
+    }
+   ]
+  },
+  {
+   "id": "ksi-501-dme",
+   "drug": "tabirafusp tedromer",
+   "brand": "",
+   "codes": "KSI-501",
+   "indication": "Diabetic macular edema (DME)",
+   "modality": "bispecific antibody",
+   "target": "IL-6 and VEGF",
+   "mechanism": "Anti-IL-6 antibody fused to a VEGF trap and conjugated to Kodiak's biopolymer for extended ocular exposure.",
+   "stage": "Phase 3",
+   "stageDetail": "ALTO Phase 3 in DME (n=910) started on 3 Aug 2026, is recruiting and has an estimated primary completion of 31 Aug 2028. In wet AMD, KSI-501 met non-inferiority in DAYBREAK on 28 Sep 2026 without an advantage over aflibercept, so DME is the lead path.",
+   "designations": "None disclosed in sources reviewed",
+   "rights": "Kodiak owns worldwide rights; no royalty burden identified.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "US 70% of sales x 58% operating margin = 40.6; ex-US 30% x 30% (own sales or partner-equivalent economics) = 9.0; total about 50. No royalties owed.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Own build, blended across outcomes given approval: about 35% chance of a superiority label worth about $1.8B and 65% chance of a non-inferiority label worth about $350M in a DME market of roughly $4.5B (my estimate). No consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 6,
+   "loeYear": 2042.3,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed approval in the first half of 2030. Patent expiries unverified.",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 50,
+   "posRationale": "Below the 50% Phase 3 base rate for approval. KSI-501 has no controlled DME data, trailed aflibercept numerically in wet AMD (+6.3 versus +7.6 letters), its sister conjugate tarcocimab failed two DME trials with a cataract imbalance, and only one DME Phase 3 is running. Support comes from a validated VEGF component, six loading doses, a fixed every-8-week arm, and no cataract events in DAYBREAK.",
+   "keyTrial": "ALTO (NCT07734844), Phase 3, n=910 randomized 5:3:5 to KSI-501 5 mg every 8 weeks, KSI-501 5 mg individualized every 4 to 24 weeks (both after six monthly loads), or aflibercept 2 mg every 8 weeks after five loads; primary endpoint is BCVA change at year 1 (average of weeks 48 and 52 per the company; week 52 on ClinicalTrials.gov), tested for non-inferiority then superiority.",
+   "efficacy": "No DME Phase 3 data yet. DAYBREAK wet AMD (average of weeks 40, 44 and 48): +6.3 letters versus +7.6 for aflibercept, non-inferiority p=0.0036; anatomical key secondary endpoint p<0.0001.",
+   "safety": "DAYBREAK: intraocular inflammation 0.4% (one case), no vasculitis or endophthalmitis, no cataract events versus 0.9% for aflibercept.",
+   "evidenceGaps": "No controlled DME efficacy data, no evidence yet that IL-6 inhibition adds to VEGF blockade, and no stated registrational path in wet AMD beyond planned post-hoc subgroup analyses.",
+   "nextCatalyst": "ALTO enrollment completion, estimated second half of 2027; topline after August 2028, outside the tracker window.",
+   "competition": "Eylea HD and Vabysmo lead branded DME, with biosimilar aflibercept and steroid implants behind them. KSI-501 needs superiority on vision or retinopathy severity to matter commercially. EyePoint's Duravyu has two fully enrolled DME Phase 3 trials (COMO, CAPRI) with topline due early Q4 2027.",
+   "categoryName": "Diabetic macular edema",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Eylea and Eylea HD (aflibercept; Regeneron/Bayer), Vabysmo (faricimab; Roche), Lucentis and Susvimo (ranibizumab; Roche), Ozurdex (AbbVie), Iluvien (ANI/Alimera), Duravyu (vorolanib insert; EyePoint), aflibercept biosimilars, off-label bevacizumab",
+   "risks": [
+    "ALTO shows non-inferiority only, leaving a late undifferentiated entrant",
+    "Cataract or inflammation signal recurs with conjugate dosing in diabetic eyes",
+    "Single DME study may not support approval",
+    "Trial cost of roughly $200M on a thin balance sheet"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07734844 (ALTO)",
+     "date": "2026.11.03",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07734844"
+    },
+    {
+     "name": "Kodiak press release: DAYBREAK topline results and ALTO design",
+     "date": "2026.09.28",
+     "url": "https://www.stocktitan.net/news/KOD/zenkuda-and-tabirafusp-ted-meet-primary-endpoints-in-pivotal-c66jozvn169u.html"
+    },
+    {
+     "name": "DAYBREAK topline call transcript",
+     "date": "2026.09.28",
+     "url": "https://stockanalysis.com/stocks/kod/transcripts/759665-study-result/"
+    },
+    {
+     "name": "Jefferies Global Healthcare Conference (London) transcript",
+     "date": "2026.11.16",
+     "url": "https://stockanalysis.com/stocks/kod/transcripts/801017-jefferies-global-healthcare-conference/"
+    },
+    {
+     "name": "EyePoint news index (COMO and CAPRI timing)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/EYPT/"
+    }
+   ]
+  },
+  {
+   "id": "zenkuda-rvo",
+   "drug": "tarcocimab tedromer",
+   "brand": "Zenkuda",
+   "codes": "KSI-301",
+   "indication": "Macular edema following retinal vein occlusion (RVO)",
+   "modality": "antibody",
+   "target": "VEGF-A",
+   "mechanism": "Long-acting anti-VEGF antibody biopolymer conjugate.",
+   "stage": "Phase 3",
+   "stageDetail": "BEACON Phase 3 met its non-inferiority primary endpoint (primary completion June 2022, older formulation); RVO is the third indication in the BLA guided for submission by year-end 2026.",
+   "designations": "None disclosed in sources reviewed",
+   "rights": "Kodiak owns worldwide rights. Baker Bros. Advisors holds a 4.5% royalty on tarcocimab net sales capped at $450M.",
+   "econType": "owned",
+   "netMarginPct": 51,
+   "econNote": "Same arithmetic as the wet AMD line: US 75% x 60% + ex-US 25% x 30% = 52.5, less about 1.3 points for the capped Baker Bros. royalty = 51.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "Own build: RVO at about 10 to 12% of the $15B anti-VEGF class (about $1.6B) and about 12% share. Management puts RVO nearer 20% of Eylea sales, which would lift this to about $350M; I keep the lower figure because BEACON trailed monthly aflibercept by 2.5 letters.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.2,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "12 years of US biologic exclusivity from an assumed approval around December 2027. Patent expiries unverified.",
+   "remainingDevCostUSDm": 5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 55,
+   "posRationale": "Above the Phase 3 base rate because the mechanism is validated and BEACON met non-inferiority, but below the other Zenkuda indications. RVO rests on a single study run with the older formulation, and the all-RVO difference of -2.5 letters had a confidence interval that excluded zero, so FDA could approve the BLA without this indication.",
+   "keyTrial": "BEACON (NCT04592419), Phase 3, n=568 (284 per arm): Zenkuda 5 mg at day 1, week 4, then every 8 weeks versus aflibercept 2 mg every 4 weeks through week 20, then individualized dosing in both arms to week 44; non-inferiority in BCVA change at week 24 with a 4.5-letter margin.",
+   "efficacy": "Week 24 BCVA, all RVO: +13.0 letters for Zenkuda versus +15.5 for aflibercept, difference -2.5 (95.02% confidence interval -4.24 to -0.71), non-inferiority p=0.0243. Branch RVO: +14.2 versus +15.6, difference -1.4 (-3.11 to 0.30), p=0.0004. In the second six months nearly half of Zenkuda patients needed no treatment; 78% received five or fewer doses in the year versus 93% of aflibercept patients receiving six or more.",
+   "safety": "BEACON serious adverse events: 36 of 284 (12.7%) on Zenkuda versus 23 of 284 (8.1%) on aflibercept, including one serious vitritis case on Zenkuda. Full ocular adverse event rates not reviewed; see the wet AMD line for the program-level inflammation and cataract history.",
+   "evidenceGaps": "Single study on the pre-change formulation; statistically lower letter gain than monthly aflibercept in all RVO, though inside the margin; ocular inflammation and cataract rates not re-verified.",
+   "nextCatalyst": "BLA submission guided by year-end 2026; FDA decision estimated December 2027.",
+   "competition": "Eylea, Eylea HD, Vabysmo and Lucentis are approved, with bevacizumab and biosimilars widely used. Zenkuda's edge is fewer doses in year one, offset by slightly lower vision gains than monthly aflibercept in BEACON.",
+   "categoryName": "Retinal vein occlusion macular edema",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Eylea and Eylea HD (aflibercept; Regeneron/Bayer), Vabysmo (faricimab; Roche), Lucentis (ranibizumab; Roche), Ozurdex (dexamethasone implant; AbbVie), aflibercept and ranibizumab biosimilars, off-label bevacizumab",
+   "risks": [
+    "FDA excludes RVO from the first approval because of the single older-formulation study",
+    "Small indication with heavy generic and biosimilar use",
+    "Shared BLA manufacturing risk"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT04592419 (BEACON) posted results",
+     "date": "2024.06.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT04592419?fields=NCTId,EnrollmentCount,ArmGroupLabel,ArmGroupDescription,PrimaryOutcomeMeasure,PrimaryOutcomeTimeFrame,OutcomeMeasuresModule,AdverseEventsModule,LastUpdatePostDate,ResultsFirstPostDate"
+    },
+    {
+     "name": "Kodiak pipeline page (BEACON dosing summary)",
+     "url": "https://kodiak.com/our-pipeline/"
+    },
+    {
+     "name": "Kodiak Q2 2026 results press release",
+     "date": "2026.08.13",
+     "url": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-second-7hbg59eyr5ve.html"
+    },
+    {
+     "name": "Kodiak Q3 2026 results press release",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
+    },
+    {
+     "name": "Jefferies Global Healthcare Conference transcript (RVO market share comment)",
+     "date": "2026.06.04",
+     "url": "https://stockanalysis.com/stocks/kod/transcripts/682686-jefferies-global-healthcare-conference-2026/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-12-17",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "December 2026 (CEO: before Christmas)",
+   "certainty": "guided",
+   "event": "KSI-101 PEAK Pivotal Analysis 1 topline (first 300 patients, primary endpoint at the average of weeks 20 and 24) in macular edema secondary to inflammation",
+   "assetId": "ksi-101-mesi",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Both doses beat sham on mean BCVA change by roughly 8 letters or more, at least 50% of treated patients gain 15 letters with sham in single digits to low teens, and no inflammation or vasculitis signal.",
+   "sourceUrl": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Enrollment completion of the second KSI-101 pivotal cohort (600 patients across PEAK and PINNACLE)",
+   "assetId": "ksi-101-mesi",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Company confirms full enrollment by 31 Dec 2026, which keeps the Q2 2027 topline on schedule.",
+   "sourceUrl": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
+  },
+  {
+   "date": "2026-12-20",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026 (by year end)",
+   "certainty": "guided",
+   "event": "Zenkuda three-indication BLA submission (wet AMD, diabetic retinopathy, retinal vein occlusion)",
+   "assetId": "zenkuda-wet-amd",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Company confirms a complete BLA was submitted by 31 Dec 2026 covering all three indications.",
+   "sourceUrl": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "After PEAK readout (est. Dec 2026 to Q1 2027)",
+   "certainty": "estimated",
+   "event": "Follow-on equity financing to fund about 18 months of operations and launch preparation",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "A raise of $400M or more priced near the market that removes the going-concern language and funds the Zenkuda launch.",
+   "sourceUrl": "https://stockanalysis.com/stocks/kod/transcripts/801026-ubs-global-biopharma-conference-2026/"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (est.)",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance of the Zenkuda BLA and disclosure of the goal date",
+   "assetId": "zenkuda-wet-amd",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 88,
+   "winLooksLike": "FDA accepts the BLA for all three indications with a goal date in or before December 2027 and no advisory committee planned.",
+   "sourceUrl": "https://stockanalysis.com/stocks/kod/transcripts/801017-jefferies-global-healthcare-conference/"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (CEO: May or June)",
+   "certainty": "guided",
+   "event": "KSI-101 Pivotal Analysis 2 topline (PEAK patients 301 to 600 plus PINNACLE, 600 patients)",
+   "assetId": "ksi-101-mesi",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 58,
+   "winLooksLike": "Replicates Pivotal Analysis 1 on BCVA in both studies, including the milder PINNACLE population, with a clean safety table.",
+   "sourceUrl": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "certainty": "guided",
+   "event": "KSI-101 BLA submission, contingent on successful first Phase 3 results (the CEO said an April 2027 filing on a single study is possible; otherwise mid-2027 with the second analysis)",
+   "assetId": "ksi-101-mesi",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "BLA submitted by 30 Jun 2027 with a priority review request.",
+   "sourceUrl": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027 (est.)",
+   "certainty": "estimated",
+   "event": "FDA filing acceptance of the KSI-101 BLA and review classification (priority or standard)",
+   "assetId": "ksi-101-mesi",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Acceptance with priority review, which puts the goal date in early 2028 as management hopes.",
+   "sourceUrl": "https://stockanalysis.com/stocks/kod/transcripts/801017-jefferies-global-healthcare-conference/"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (est.)",
+   "certainty": "estimated",
+   "event": "ALTO Phase 3 enrollment completion for KSI-501 in diabetic macular edema (910 patients)",
+   "assetId": "ksi-501-dme",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Full enrollment by late 2027, keeping the August 2028 primary completion date.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07734844"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (est.)",
+   "certainty": "estimated",
+   "event": "DAYBREAK year-2 results for Zenkuda and KSI-501 in wet AMD (study completion listed as August 2027)",
+   "assetId": "zenkuda-wet-amd",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Vision gains hold through year 2, at least half of Zenkuda patients stay on six-month dosing, and inflammation stays near zero.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06556368"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 2027 (est.; no goal date yet)",
+   "certainty": "estimated",
+   "event": "FDA decision on the Zenkuda BLA (standard 12-month review from a December 2026 submission; management hopes for approval by end-2027)",
+   "assetId": "zenkuda-wet-amd",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "First-cycle approval in all three indications with dosing from monthly to every 24 weeks and no boxed or unusual inflammation or cataract warning.",
+   "sourceUrl": "https://stockanalysis.com/stocks/kod/transcripts/801017-jefferies-global-healthcare-conference/"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028 (est.)",
+   "certainty": "estimated",
+   "event": "Zenkuda US commercial launch",
+   "assetId": "zenkuda-wet-amd",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Product available within a quarter of approval, a permanent J-code timeline, and a price at or above Eylea HD per dose.",
+   "sourceUrl": "https://stockanalysis.com/stocks/kod/transcripts/801026-ubs-global-biopharma-conference-2026/"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (est.; management says early 2028)",
+   "certainty": "estimated",
+   "event": "FDA decision on the KSI-101 BLA (early 2028 needs an April 2027 filing or priority review; a standard review of a June 2027 filing lands around June 2028, beyond the tracker window)",
+   "assetId": "ksi-101-mesi",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Approval with a broad MESI label matching the studied population.",
+   "sourceUrl": "https://stockanalysis.com/stocks/kod/transcripts/801017-jefferies-global-healthcare-conference/"
+  },
+  {
+   "date": "2028-05-10",
+   "windowEnd": "2028-05-15",
+   "dateLabel": "May 2028 (est.)",
+   "certainty": "estimated",
+   "event": "First Zenkuda sales print with Q1 2028 results",
+   "assetId": "zenkuda-wet-amd",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "First-quarter net sales and account metrics ahead of the early Eylea HD launch curve, with reorders from large retina practices.",
+   "sourceUrl": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
+  }
+ ],
+ "thesis": {
+  "bull": [
+   "PEAK reads out positive in December 2026 and the second analysis confirms it in Q2 2027, opening a market with no approved intravitreal biologic and more than 150,000 addressable US patients by management's count.",
+   "FDA approves Zenkuda in all three indications around end-2027 with a flexible monthly to six-month label and no inflammation or cataract warning.",
+   "Six-month dosing in 54% of wet AMD patients and in all diabetic retinopathy patients wins share from Eylea HD and Vabysmo and expands early diabetic retinopathy treatment.",
+   "A post-PEAK raise at a high price funds the launch, and an ex-US partner or acquirer steps in; Kodiak owns global rights to three late-stage assets.",
+   "ALTO shows KSI-501 beats aflibercept in diabetic macular edema, giving the franchise a fourth indication."
+  ],
+  "bear": [
+   "PEAK misses or shows a high sham response; Roche's vamikibart had one positive and one negative Phase 3 in a similar population.",
+   "The BLA draws a complete response letter on conjugate manufacturing, or the label carries the 3.3% inflammation and cataract history from older-formulation trials.",
+   "Pro forma cash of $158M against $130M of operating cash burn in the first nine months of 2026 forces a large raise, and about 22M options already add roughly 15M net shares at this price.",
+   "Zenkuda launches late from a company with no salesforce and no diabetic macular edema label, against Regeneron and Roche contracting and discounted biosimilars; BEACON trailed monthly aflibercept by 2.5 letters in RVO.",
+   "Kodiak has failed pivotal trials before (DAZZLE, GLEAM, GLIMMER), and the DAYBREAK margin and confidence intervals are still undisclosed."
+  ],
+  "keyDebate": "Can a small company turn Zenkuda's six-month durability into multi-billion-dollar sales against Eylea HD and Vabysmo, or does the $7.2B market value already assume a Vabysmo-scale launch plus a clean KSI-101 win?"
+ },
+ "sources": [
+  {
+   "name": "Kodiak Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458399/kod-20260930.htm"
+  },
+  {
+   "name": "Kodiak Q3 2026 results press release (StockTitan copy)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
+  },
+  {
+   "name": "Kodiak Q3 2026 results press release (PR Newswire)",
+   "date": "2026.11.12",
+   "url": "https://www.prnewswire.com/news-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results-302938390.html"
+  },
+  {
+   "name": "10-Q subsequent events detail (ATM sales)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458399/R36.htm"
+  },
+  {
+   "name": "10-Q stock option activity table",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458399/R29.htm"
+  },
+  {
+   "name": "Form 10-K FY2025 note: liability related to sale of future royalties",
+   "date": "2026.03.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526134887/R25.htm"
+  },
+  {
+   "name": "Form S-3ASR with $350M distribution agreement prospectus",
+   "date": "2026.10.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526426854/d143488ds3asr.htm"
+  },
+  {
+   "name": "EDGAR filing index for Kodiak (all forms)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001468748&type=&dateb=&owner=include&count=40"
+  },
+  {
+   "name": "Kodiak pipeline page (stands in for the corporate deck, which could not be fetched)",
+   "url": "https://kodiak.com/our-pipeline/"
+  },
+  {
+   "name": "stockanalysis.com KOD forecast (analyst targets)",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/kod/forecast/"
+  },
+  {
+   "name": "stockanalysis.com KOD price history",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/kod/history/"
+  },
+  {
+   "name": "Kodiak press-release index",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/KOD/"
+  }
+ ],
+ "researchNotes": "Model check: with the corrected inputs I estimate about $3.6B of risk-adjusted asset value (Zenkuda wet AMD about $1.85B, diabetic retinopathy $0.56B, RVO $0.2B, KSI-101 $0.85B, KSI-501 $0.15B) plus $158M cash less the $100M royalty liability, about $3.7B or roughly $46 per diluted share, about 58% below the $110.38 price. I checked share count, cash, debt, worldwide versus company sales, margins and launch timing. The one input error was the margin basis: the draft assumed a hypothetical ex-US partner paying a 20% royalty, which no source supports; I moved all lines to wholly owned economics (51 to 58%). The gap survives. To close it the market must assume Zenkuda peak sales near $4B to $5B across indications (a Vabysmo-scale launch), KSI-101 near $2B, a lower discount rate, or a takeout premium. The stock closed at $32.35 on 25 Sep 2026, the last session before DAYBREAK. Sell-side targets run $103 to $150 (stockanalysis.com); I found no published peak-sales consensus. A positive PEAK would lift my KSI-101 approval odds to about 75% and add roughly $5 per share, which still leaves a wide gap. The model also ignores dilution from the coming raise.\nUnverified: (1) BLA status: no submission announced by 25 Nov 2026; guidance is year-end 2026. No FDA goal date exists; the December 2027 decision date is my inference from a standard 12-month review. (2) The CEO's statement that Roche filed vamikibart 0.25 mg with a July 2027 FDA goal date; Roche and Genentech pipeline pages did not load the detail. SANDCAT and MEERKAT are listed as completed on ClinicalTrials.gov with no posted results; the one-positive, one-negative description comes from the UBS analyst. (3) FDA written agreement on formulation bridging and a single three-indication filing rests on CEO remarks at Jefferies on 16 Nov 2026, not an FDA document. (4) Patent expiries; loss-of-exclusivity years use 12-year biologic exclusivity. (5) Vesting terms of the 2021 long-term performance incentive plan options; the diluted count treats all options as exercisable. (6) Peak sales and remaining development costs are my builds. (7) The 1M US patient figure in the diabetic retinopathy build and the $4.5B DME market size. (8) Vabysmo sales and label details come from management and analyst comments at UBS, not Roche filings. (9) BEACON ocular inflammation and cataract rates and the GLOW1 safety table.\nConflicts: DAYBREAK size is 667 on ClinicalTrials.gov, 444 and 447 per pairwise comparison on the company site, and 225 per arm on the call; these agree at about 222 to 225 per arm. The KSI-501 DAYBREAK endpoint is week 48 on ClinicalTrials.gov and the average of weeks 40, 44 and 48 in the press release; the ALTO endpoint is week 52 on ClinicalTrials.gov and the average of weeks 48 and 52 in the press release. The press releases are more specific and I use them. BioPharma Dive (28 Sep 2026) says Kodiak expects to file KSI-501 in late 2027, while the CEO said on 16 Nov 2026 that the third BLA is \"maybe 2028\" and the Q3 release gives no date; I use the CEO. GLEAM and GLIMMER sizes are 460 and 457 in the 2023 8-K and 460 and 459 on ClinicalTrials.gov. Share counts differ by source (finviz 64.31M, stockanalysis 65.26M, 10-Q cover 65.40M); the 10-Q cover is used. Finviz shows a different analyst count from stockanalysis; stockanalysis is used. stockanalysis lists $46.6M of total debt, which is operating leases, not borrowings.\nRoyalty treatment: the Baker Bros. obligation is $100M in debt plus about a 1.3 point margin haircut on Zenkuda lines for the rest of the $450M cap, to avoid double counting.\nKSI-101 filing path: the Q3 release ties a Q2 2027 BLA to the first Phase 3 results. The CEO said on 16 Nov 2026 that Kodiak could file in April 2027 on a single study, or wait and file mid-2027 with 48-week safety from the first cohort plus the second analysis. No FDA position is disclosed.\nLeft out: KSI-501 in wet AMD (non-inferior, numerically behind aflibercept, post-hoc subgroup work planned, no stated registrational path), triplet conjugate programs and other preclinical work. Tarcocimab has no DME path after GLEAM and GLIMMER failed in 2023. The vamikibart FDA decision is not listed as a catalyst because the date is unverified.\nOther context: finviz lists Baker Bros. Advisors (a director-affiliated holder and the royalty counterparty) buying about 247,000 shares at $98.51 on 4 to 5 Nov 2026, and the CFO selling 30,000 shares at $90.01 on 21 Oct 2026.\nAccess notes: ir.kodiak.com returned 403, so no corporate deck was opened; the EDGAR full-text 10-Q was truncated by the fetcher, so equity figures come from the filing's XBRL detail pages.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Zenkuda (tarcocimab tedromer, KSI-301)",
+  "reason": "Zenkuda has positive Phase 3 data in three indications (DAYBREAK non-inferior to aflibercept in wet AMD at +7.2 vs +7.6 letters with 54% on six-month dosing, GLOW1 and GLOW2 beating sham in diabetic retinopathy, and a non-inferior but numerically lower BEACON in RVO), but the BLA is not yet submitted and the 2040 exclusivity is an assumed 12-year biologic term from a December 2027 approval with patents unverified. It is a late entrant in a roughly $15B anti-VEGF class against Eylea HD, Vabysmo and discounted biosimilars (modeled peak about $1.5B in wet AMD), though Kodiak owns worldwide rights and keeps about 51% of sales after the capped 4.5% Baker Bros. royalty, and the second leg KSI-101 has no controlled data until PEAK reads out in December 2026.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "Regeneron (Eylea HD) and Roche (Vabysmo) contracting power plus discounted aflibercept biosimilars could cap share for a first-time launcher with no salesforce, since DAYBREAK shows only non-inferiority to aflibercept 2 mg and there is no head-to-head against Eylea HD or Vabysmo",
+   "A complete response letter or restrictive label from the first FDA inspection of the novel conjugate manufacturing process, or inflammation and cataract warnings carried over from the older-formulation trials (3.3% inflammation in DAYLIGHT, cataract imbalance in the failed DME trials)",
+   "Longer-acting entrants (Ocular Therapeutix Axpaxli, with a Q4 2026 filing plan and a 12-month diabetic retinopathy trial, and gene therapies 4D-150 and ABBV-RGX-314) could undercut the six-month dosing advantage, while the KSI-101 second leg may fail to replicate, with Roche's vamikibart possibly reaching market first"
+  ],
+  "checked": true
+ }
+}

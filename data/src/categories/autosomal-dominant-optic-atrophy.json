@@ -1,0 +1,244 @@
+{
+ "id": "autosomal-dominant-optic-atrophy",
+ "name": "Autosomal dominant optic atrophy",
+ "area": "Ophthalmology",
+ "definition": "Autosomal dominant optic atrophy (ADOA) is an inherited optic nerve disease, caused in 65% to 90% of cases by variants in one copy of the OPA1 gene, that slowly destroys retinal ganglion cells. Vision loss usually starts in childhood, begins in the central field and does not recover.",
+ "epidemiology": "Prevalence is about 1 in 35,000 (Yu-Wai-Man 2010, cited by PYC Therapeutics) to 1 in 25,000 (Stoke Therapeutics), and as high as 1 in 10,000 in Denmark. That implies roughly 10,000 to 14,000 patients in the US (analyst arithmetic on a population of about 340 million, unverified); diagnosed and treated counts are not published. Median onset is about age 7, and PYC cites patients often reaching legal blindness around age 50, while Stoke cites up to 46% registered legally blind.",
+ "standardOfCare": "No therapy is approved for ADOA in the US or EU. Care is supportive: low-vision aids, genetic counselling and family screening, and monitoring by an eye specialist. Some specialists prescribe idebenone off-label, based on small uncontrolled studies.",
+ "standardOfCareShort": "None approved; off-label idebenone, low-vision care",
+ "marketSize": "No approved drug, so class sales are $0 (2026). The addressable market is an ultra-rare disease with an estimated 10,000 to 14,000 US patients; no sales forecast was found in a primary source.",
+ "unmetNeed": "Every patient lacks a disease-modifying treatment, and vision loss is progressive and irreversible. The field needs a therapy that raises OPA1 protein early enough to preserve retinal ganglion cells, and a validated regulatory endpoint (visual acuity and retinal imaging are the candidates).",
+ "drugs": [
+  {
+   "drug": "STK-002",
+   "brand": "",
+   "company": "Stoke Therapeutics",
+   "ticker": "STOK",
+   "tracked": true,
+   "trackedTicker": "STOK",
+   "mechanism": "Antisense oligonucleotide acting on OPA1 pre-mRNA to raise OPA1 protein output from the healthy gene copy (targeted augmentation of nuclear gene output).",
+   "modality": "Antisense oligonucleotide (intravitreal injection per ISRCTN record)",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1 OSPREY dosed its first patient in Feb 2026; cohorts 1 and 2 fully dosed, cohort 3 dosing due to finish by end 2026, cohort 4 to start early 2027; initial safety and efficacy data guided for H1 2027. FDA orphan drug designation.",
+   "dosing": "Single intravitreal injection into the affected eye in OSPREY (ISRCTN record); dose levels and interval not disclosed.",
+   "keyTrial": "OSPREY (ISRCTN41725621): Phase 1, open-label, single ascending dose, ages 6 to 55 with OPA1-confirmed ADOA, 8 sites in UK, Germany, Denmark, Italy, Austria; registry target 54 participants, cohort 1 n=3; no comparator.",
+   "efficacy": "No clinical efficacy data. Preclinical work showed dose-dependent increases in retinal exposure, target engagement and OPA1 protein, and better mitochondrial function in patient-derived cells (no numbers disclosed).",
+   "safety": "No serious or severe safety events reported in cohort 1 (n=3) as of Aug 2026; no later detail disclosed. Cohort 4 depends on ongoing safety review.",
+   "differentiation": "Wholly owned antisense approach with FDA orphan status, backed by $358.8 million cash (30 Sep 2026) that funds operations into early 2028, but about 16 months behind PYC-001 into patients.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://www.stocktitan.net/news/BIIB/stoke-therapeutics-announces-third-quarter-2026-financial-results-ignf18z1lqyf.html"
+  },
+  {
+   "drug": "PYC-001",
+   "brand": "",
+   "company": "PYC Therapeutics (ASX: PYC)",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Peptide-conjugated oligonucleotide that raises OPA1 RNA and protein in retinal ganglion cells to correct OPA1 haploinsufficiency.",
+   "modality": "Cell-penetrating peptide-conjugated oligonucleotide (intravitreal)",
+   "status": "Phase 2",
+   "statusDetail": "Phase 1 Sundew (single dose) active, not recruiting; Phase 1/2 Myrtle (repeat dose) recruiting. Company plans a global registrational trial in 2027, subject to proof of concept and regulators. Phase 2 listed because Myrtle is registered as Phase 1/2 with efficacy readouts.",
+   "dosing": "Intravitreal injection every 8 or 12 weeks (cohorts at 10, 30 and 60 ug; single 60 ug dose cleared by safety committee Apr 2026); company plans to test intervals beyond 4 months.",
+   "keyTrial": "Sundew (NCT06461286): Phase 1, open-label, single ascending dose, n=18 planned, started Oct 2024. Myrtle (NCT06970106): Phase 1/2, open-label, randomized to dose and interval, n=24 planned, started Sep 2025, no placebo.",
+   "efficacy": "Company reports (21 Jul 2026, via secondary summary) that 11 evaluable Myrtle patients (of 15 enrolled; at least 10 ug, baseline low-contrast acuity below 50 letters, data to 30 Jun 2026) showed clinically meaningful gains in low-contrast visual acuity and lower flavoprotein fluorescence (mitochondrial stress); no numeric values published in sources opened (unverified).",
+   "safety": "No treatment-related serious adverse events reported to date, including repeat dosing (company statement, 21 Jul 2026); no event rates or discontinuation data published in sources opened.",
+   "differentiation": "Furthest advanced OPA1-raising therapy with the only human efficacy signals reported so far, though from small, uncontrolled cohorts.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06970106"
+  },
+  {
+   "drug": "Nicotinamide (vitamin B3)",
+   "brand": "",
+   "company": "University Hospital, Angers",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "NAD+ precursor intended to support retinal ganglion cell energy metabolism and mitochondrial function.",
+   "modality": "Small molecule (oral supplement)",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2/3 NICOPA1-TOL (NCT06007391) active, not recruiting; primary completion estimated Sep 2026; no results posted as of 25 Nov 2026.",
+   "dosing": "3 g per day orally.",
+   "keyTrial": "NICOPA1-TOL (NCT06007391): Phase 2/3, single-arm, open-label, n=25 planned, OPA1 ADOA, no comparator; primary outcome at 6 months.",
+   "efficacy": "No efficacy data. The registered primary outcome is the number of patients with neurologic or ophthalmologic adverse events at 6 months (measured by photopic negative response and OCT), so the trial is not designed to show benefit.",
+   "safety": "No results posted; tolerability is the primary question at 3 g per day.",
+   "differentiation": "Cheap, oral and available now, but unproven and academic; could be used alongside RNA drugs.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06007391"
+  },
+  {
+   "drug": "Idebenone",
+   "brand": "Raxone",
+   "company": "Chiesi Group (Raxone); off-label use in ADOA",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Synthetic short-chain quinone antioxidant that shuttles electrons from complex I to complex III, bypassing the complex I defect.",
+   "modality": "Small molecule (oral)",
+   "status": "Phase 2",
+   "statusDetail": "Not approved for ADOA anywhere. Raxone is approved in the EU for Leber hereditary optic neuropathy (approval year not confirmed in pages opened); ADOA use is off-label, supported by small investigator studies.",
+   "dosing": "900 mg per day orally (investigator Phase 2 dose), typically in divided doses.",
+   "keyTrial": "Valentin 2023 (Neuro-Ophthalmology): prospective Phase 2, n=16 OPA1 ADOA, 12 months, no control arm. Romagnoli 2020: observational cohort of treated versus untreated off-label patients.",
+   "efficacy": "Small visual acuity gains in Valentin 2023 (right eye p=0.0027, left eye p=0.0111, better eye p=0.0152; effect size not in abstract); authors cannot exclude placebo effect or natural variation. Romagnoli 2020 found idebenone-treated patients more likely to stabilize or recover acuity (no effect size in abstract).",
+   "safety": "Not reported in the abstracts opened; generally well tolerated in LHON (unverified).",
+   "differentiation": "The only drug already used in ADOA clinics, but with weak, uncontrolled evidence and no sponsor pursuing an ADOA label.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38130806/"
+  },
+  {
+   "drug": "Lenadogene nolparvovec (GS010)",
+   "brand": "Lumevoq",
+   "company": "GenSight Biologics",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "AAV2 gene therapy delivering a functional ND4 gene to retinal ganglion cells in Leber hereditary optic neuropathy (LHON); mitochondrial optic neuropathy read-across, not studied in ADOA.",
+   "modality": "AAV gene therapy (intravitreal)",
+   "status": "Phase 2",
+   "statusDetail": "Not in ADOA. In LHON, Phase 3 trials are complete and a Phase 2 two-dose bilateral study (NCT07303296, n=14) is recruiting with projected completion Jun 2028; regulatory status in 2026 not confirmed.",
+   "dosing": "Intravitreal injection into both eyes (one-time).",
+   "keyTrial": "REFLECT (NCT03293524): Phase 3, n=98, bilateral intravitreal GS010 in ND4 LHON, completed 2024.",
+   "efficacy": "Not reviewed for this record; LHON efficacy numbers were not confirmed in the pages opened (unverified).",
+   "safety": "Not reviewed for this record (unverified).",
+   "differentiation": "Shows that an intravitreal genetic medicine can be run through a Phase 3 program in a rare mitochondrial optic neuropathy, which informs endpoints and regulatory path for ADOA.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=lenadogene+nolparvovec&pageSize=10"
+  }
+ ],
+ "metrics": [],
+ "trackedAssessments": [
+  {
+   "ticker": "STOK",
+   "assetId": "stk-002-adoa",
+   "drug": "STK-002",
+   "verdict": "Too early to call",
+   "summary": "STK-002 has no human efficacy data and only early safety data from three patients, so it cannot yet be ranked. PYC-001 is about 16 months ahead and has already reported company-described visual acuity signals, while STK-002's first efficacy readout (cohorts 3 and 4) is guided for H1 2027.",
+   "efficacyVs": "No clinical efficacy for STK-002. PYC-001 reports clinically meaningful low-contrast acuity gains in 11 evaluable patients, but without published numbers, controls or a placebo; idebenone shows small gains in a 16-patient uncontrolled study. All comparisons are cross-study and uncontrolled.",
+   "safetyVs": "Cohort 1 (n=3) had no serious or severe events as of Aug 2026. PYC-001 reports no treatment-related serious adverse events across single and repeat doses, with larger exposure; oral nicotinamide and idebenone have longer human use. No head-to-head or rate-level data exist.",
+   "convenienceVs": "Intravitreal dosing (ISRCTN record) with interval undefined. PYC-001 uses injections every 8 to 12 weeks and is testing intervals beyond 4 months; oral idebenone (900 mg per day) and nicotinamide (3 g per day) need no injection but are unproven or weakly supported.",
+   "timingAndCommercial": "Second RNA entrant: PYC-001 began Phase 1 in Oct 2024 and plans a registrational trial in 2027, while STK-002 first dosed in Feb 2026. Stoke owns STK-002 outright, holds FDA orphan status, and reports $358.8 million cash funding operations into early 2028, but ADOA is a small market and Stoke's Dravet program is its main value driver. With no approved drug, the first approved product sets pricing; entry order matters less than a clean registrational endpoint.",
+   "whatWouldChangeView": "Positive: H1 2027 OSPREY data showing OPA1 protein or mitochondrial function gains with visual acuity or retinal structure stabilization at an acceptable safety profile, and a defined registrational endpoint. Negative: ocular inflammation or dose-limiting events, no functional signal at therapeutic dose levels, or PYC-001 numerically confirming acuity gains in a controlled registrational design before STK-002 reports."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-03-31",
+   "dateLabel": "H1 2027 (estimate)",
+   "company": "University Hospital, Angers",
+   "drug": "Nicotinamide",
+   "event": "Possible first results from NICOPA1-TOL (primary completion Sep 2026, no results posted as of 25 Nov 2026).",
+   "whyItMatters": "Sets the safety and tolerability bar for an oral NAD+ approach, but the primary outcome is adverse events, so it cannot show efficacy."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "Throughout 2026 and 2027",
+   "company": "PYC Therapeutics",
+   "drug": "PYC-001",
+   "event": "Further safety and efficacy outcomes from Myrtle repeat-dose cohorts (10, 30 and 60 ug) with extended dosing intervals; company guided to presenting data throughout 2026 and 2027.",
+   "whyItMatters": "Larger, longer data from the lead competitor will set the efficacy bar that OSPREY data from cohorts 3 and 4 will be compared against."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "H1 2027 (estimate)",
+   "company": "PYC Therapeutics",
+   "drug": "PYC-001",
+   "event": "Protocol amendment and regulatory alignment on dosing intervals beyond 4 months and on registrational trial design.",
+   "whyItMatters": "A longer interval would reduce injection burden and set the convenience benchmark for STK-002."
+  },
+  {
+   "date": "2027-09-30",
+   "dateLabel": "2027 (estimate)",
+   "company": "PYC Therapeutics",
+   "drug": "PYC-001",
+   "event": "Planned start of a global registrational trial supporting a New Drug Application (company plan, subject to proof of concept).",
+   "whyItMatters": "Defines the first regulatory endpoint and timeline for an OPA1-raising drug, likely making PYC-001 the first to file."
+  },
+  {
+   "date": "2028-03-31",
+   "dateLabel": "H1 2028 (estimate)",
+   "company": "PYC Therapeutics",
+   "drug": "PYC-001",
+   "event": "Possible interim registrational data or open-label extension update (timing not guided; analyst estimate).",
+   "whyItMatters": "Would test whether PYC-001's early acuity signals hold in a larger, controlled setting, before STK-002 has a registrational plan."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov NCT06970106 (PYC-001 Myrtle)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06970106"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06461286 (PYC-001 Sundew)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06461286"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06007391 (nicotinamide, Angers)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06007391"
+  },
+  {
+   "name": "ISRCTN41725621 (STK-002 OSPREY registry record)",
+   "date": "2026.07.10",
+   "url": "https://www.isrctn.com/ISRCTN41725621"
+  },
+  {
+   "name": "Stoke Therapeutics AAO 2026 data release (via StockTitan)",
+   "date": "2026.10.12",
+   "url": "https://www.stocktitan.net/news/STOK/stoke-therapeutics-presents-data-supporting-the-disease-modifying-wmp11uil2h32.html"
+  },
+  {
+   "name": "Stoke Therapeutics Q3 2026 results (via StockTitan)",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/BIIB/stoke-therapeutics-announces-third-quarter-2026-financial-results-ignf18z1lqyf.html"
+  },
+  {
+   "name": "PYC Therapeutics ASX announcement: safety review approves multi-dose study",
+   "date": "2026.04.15",
+   "url": "https://bulletin.webull.com/qbd/announcement/20260415/499501730/2cca442b536540f562746a3cd01b6558.pdf"
+  },
+  {
+   "name": "PYC Therapeutics ASX announcement: ADOA data at NOSA 2026",
+   "date": "2026.09.03",
+   "url": "https://bulletin.webull.com/qbd/announcement/20260903/499501730/a9e83ec3710d8fe26e647984954194ff.pdf"
+  },
+  {
+   "name": "Kalkine Media summary of PYC 21 Jul 2026 ASX announcement",
+   "date": "2026.07.21",
+   "url": "https://kalkinemedia.com/au/news/announcements/pyc-therapeutics-shows-lasting-opa1-gene-expression-in-primates-and-vision-improvement-in-adoa-patients-with-pyc-001"
+  },
+  {
+   "name": "Biotech Dispatch: PYC launches global repeat-dose ADOA trial",
+   "date": "2025.10.21",
+   "url": "https://biotechdispatch.com.au/news/pyc-therapeutics-launches-global-repeat-dose-trial-for-potential-first-in-class-adoa-treatment"
+  },
+  {
+   "name": "PYC Therapeutics ADOA program page",
+   "date": "",
+   "url": "https://pyctx.com/autosomal-dominant-optic-atrophy/"
+  },
+  {
+   "name": "Valentin et al. 2023, idebenone Phase 2 in OPA1 ADOA (PubMed 38130806)",
+   "date": "2023.12.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38130806/"
+  },
+  {
+   "name": "Romagnoli et al. 2020, idebenone in OPA1 ADOA (PubMed 32243103)",
+   "date": "2020.04.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32243103/"
+  },
+  {
+   "name": "ClinicalTrials.gov search: lenadogene nolparvovec (GS010)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=lenadogene+nolparvovec&pageSize=10"
+  }
+ ],
+ "researchNotes": "Company-record figures for STK-002 were accepted and matched where checked: Q3 2026 release confirms cohorts 1-2 dosed, cohort 3 due end 2026, cohort 4 early 2027, data H1 2027, FDA orphan designation, cash $358.8M. New finding: the ISRCTN record (updated 10 Jul 2026) states a single intravitreal injection into the affected eye, a registry target of 54 participants (Part A adults, four dose groups plus up to two optional; Part B ages 6 to under 18), and recruitment to Jun 2028; this resolves the route gap in the company record, though the record's sponsor field was not in the extract so the link to Stoke relies on the company record. Dose levels remain undisclosed. PYC-001 efficacy comes from a secondary summary (Kalkine) of the 21 Jul 2026 ASX announcement; the ASX PDF and NOSA slides could not be read, so no LCVA or flavoprotein fluorescence values are known and all efficacy statements are company-reported (unverified). PYC is ASX-listed only, so the ticker field is empty. The Myrtle record lists n=24 and also describes regimens inconsistently (up to 12 doses versus three per cohort). PYC-001 status is set to Phase 2 because Myrtle is registered as Phase 1/2 with efficacy outputs; strictly it is Phase 1/2. No numeric metrics are given: no like-for-like efficacy or tolerability numbers exist for at least 3 drugs (all human data are uncontrolled, no numbers published for PYC-001, none for STK-002). Lenadogene nolparvovec is LHON, not ADOA, and was included only as a mitochondrial optic neuropathy read-across; its efficacy, safety and regulatory status were not verified. Raxone's EU LHON approval year was not confirmed. Left out: transcorneal electrical stimulation (older device trials), a MitoLbNOX mouse study (preclinical), and natural history studies (NCT07729982 LMU Munich, NCT06140329 PYC). Epidemiology: PYC cites 1 in 35,000, Stoke 1 in 25,000, Wikipedia 1 in 50,000 incidence; US patient count is analyst arithmetic. PubMed and ClinicalTrials.gov were read directly.",
+ "_verified": false
+}

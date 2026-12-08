@@ -1,0 +1,493 @@
+{
+ "ticker": "ABVX",
+ "name": "Abivax SA (ADR)",
+ "exchange": "Nasdaq (ADS); Euronext Paris (ordinary shares)",
+ "hq": "Paris, France",
+ "website": "https://www.abivax.com",
+ "status": "independent",
+ "statusNote": "Independent and listed on Nasdaq and Euronext Paris as of 25 Nov 2026; no acquisition, merger or tender offer announced. La Lettre reported on 12 Jan 2026 that Eli Lilly was prepared to pay about EUR 15 billion, but no formal offer had reached the board. On 10 Jul 2026 the CEO said the $920 million raise lets Abivax launch in the US without a large-pharma partner.",
+ "profile": "clinical_stage",
+ "oneLiner": "French clinical-stage immunology company whose value rests on obefazimod, a once-daily oral microRNA-124 (miR-124) enhancer that has completed Phase 3 in ulcerative colitis and is in Phase 2b in Crohn's disease.",
+ "whyOnList": "Abivax guides to a US New Drug Application (NDA) for obefazimod in ulcerative colitis by year-end 2026 (reaffirmed 24 Nov 2026), which puts FDA acceptance (about Q1 2027), a possible advisory committee and a first FDA decision (about Q4 2027, my estimate) inside the window, plus Crohn's Phase 2b data in mid-2027. The stock trades 44% below its 52-week high after malignancy cases at the 50 mg dose (June 2026) and a Scorpion Capital short report (20 Nov 2026), so dose, label and review outcome can move it sharply either way. About $1.3 billion of cash funds a solo US launch, and reported big-pharma interest keeps a takeover possible.",
+ "therapeuticAreas": [
+  "Gastroenterology",
+  "Immunology and inflammation"
+ ],
+ "market": {
+  "price": 84.05,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 7327,
+  "sharesBasicM": 87.177,
+  "sharesDilutedM": 95.43,
+  "sharesNote": "One American Depositary Share (ADS) = one ordinary share. Basic = 79,817,069 ordinary shares at 30 Jun 2026 (H1 2026 6-K share capital note; includes 403,347 shares issued 7 May 2026 for the royalty-certificate repurchase and 877,310 from free-share vesting and warrant exercises in H1) + 7,360,000 ADSs issued 6 Jul 2026 (full option) = 87,177,069. Abivax is a foreign private issuer and files no 10-Q. Diluted adds 7,806,132 unvested free shares (AGA, zero strike) at 30 Jun 2026 plus 71,171 granted in July and September 2026, about 0.20M net shares from 260,804 BSA warrants (EUR 16.26 weighted strike as of 31 Mar 2026) and about 0.18M net from 205,139 BCE founder warrants (EUR 10.20) by the treasury method at $84.05 = about 95.43M. No pre-funded warrants or convertible notes outstanding. Cash = EUR 402.4M of cash, equivalents and short-term investments at 30 Jun 2026 (about $459.7M) plus $874.1M net proceeds of the offering closed 6 Jul 2026; burn since 30 Jun is not deducted (H1 2026 operating cash outflow was EUR 102.5M) because Q3 results are not yet published. Finviz shows a $7.36B market cap, which implies about 87.6M shares, about 0.4M above my count (possibly later free-share vesting, unverified); Finviz and stockanalysis.com still display the pre-offering 79.82M count.",
+  "cashUSDm": 1334,
+  "cashDate": "2026-06-30",
+  "debtUSDm": 1.4,
+  "debtNote": "Borrowings, notes and derivative instruments were EUR 1.2M at 30 Jun 2026 (H1 2026 release). Abivax repaid all structured debt in Q4 2025, and it repurchased and cancelled the royalty certificates (2% of obefazimod net sales, capped at EUR 172M) on 7 May 2026 for $90M ($45M cash plus 403,347 shares). No convertible notes are outstanding.",
+  "quarterlyOpexUSDm": 97,
+  "runwayGuidance": "Cash of EUR 402.4M at 30 Jun 2026 plus EUR 767.1M net proceeds of the July 2026 offering \"provides a projected cash runway into Q4 2029 based on current operating assumptions\" (H1 2026 release, 21 Sep 2026).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 163.58,
+  "analystRatingSummary": "12 analysts: 8 Strong Buy, 4 Buy, 0 Hold, 0 Sell; mean target $163.58 (median $164, range $142-$181; targets last updated 21 Oct 2026, before the short report) per stockanalysis.com, Nov 2026. Finviz shows a $158.43 mean target."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No royalty interests, listed equity stakes or priority review vouchers identified.",
+ "thesis": {
+  "bull": [
+   "FDA approves obefazimod in ulcerative colitis on a first-cycle review around end-2027 with both 25 mg and 50 mg doses and malignancy language no stronger than a precaution on skin monitoring.",
+   "Efficacy holds up as the differentiator: 44-week clinical remission of about 51% versus 10.4% on placebo for a once-daily oral, which would support use before biologics if the label carries no boxed warning.",
+   "ENHANCE-CD shows a dose response in Crohn's disease in mid-2027, opening a second large market.",
+   "About $1.3 billion of cash funds a solo US launch into Q4 2029, which removes financing overhang and strengthens the company's hand in any takeover talks (a EUR 15 billion Lilly approach was reported in January 2026)."
+  ],
+  "bear": [
+   "The 50 mg dose carried a non-skin malignancy rate of 0.91 per 100 patient-years in Phase 3 maintenance, against zero on placebo and 25 mg (background 0.30-0.70), and more skin cancers than placebo; FDA could convene an advisory committee, restrict the dose, add a prominent warning or ask for more exposure.",
+   "The 25 mg dose missed the primary endpoint in ABTECT-2 induction (p=0.1034), so a label built around 50 mg induction rests on the dose with the safety question.",
+   "The mechanism (miR-124 enhancement) has no approved precedent, and the Scorpion Capital report (20 Nov 2026) alleges lipophilicity, photosafety, mechanism-reproducibility and trial-site issues that FDA reviewers may probe.",
+   "A solo launch against AbbVie, Johnson & Johnson, Lilly and Takeda is expensive; oral interleukin-23 (icotrokinra) and TL1A antibodies could reach the market within two to three years of obefazimod.",
+   "No PDUFA date exists yet, and the method-of-use patents expire in 2035 before any extension; a slipped submission or a second review cycle shortens an already limited exclusivity period."
+  ],
+  "keyDebate": "Will FDA approve obefazimod with a label clean enough (dose and malignancy language) for broad use before biologics, or will the 50 mg cancer imbalance force restrictions that cap it as a later-line drug?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-11-30",
+   "windowEnd": "2026-12-03",
+   "dateLabel": "30 Nov to 3 Dec 2026",
+   "certainty": "fixed",
+   "event": "Investor fireside chats at LifeSci Capital (30 Nov, 4:00 p.m. ET), Evercore ISI (2 Dec) and Piper Sandler (3 Dec): first management forums since the Scorpion Capital report, on which Abivax said it expects to provide further updates",
+   "assetId": "obefazimod-ulcerative-colitis",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Specific answers on photosafety, lipophilicity, skin-cancer adjudication and trial sites in China, with NDA timing held at year-end 2026.",
+   "sourceUrl": "https://www.stocktitan.net/news/ABVX/abivax-announces-additional-investor-fireside-chat-as-obefazimod-095cdem79539.html"
+  },
+  {
+   "date": "2026-12-14",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Mid-Dec 2026 (estimated)",
+   "certainty": "estimated",
+   "event": "Third-quarter 2026 financial results and business update (14 Dec 2026 in the January 2026 calendar; the half-year date in that calendar later moved by a week, so unconfirmed)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "NDA timing reaffirmed or submission confirmed; cash above EUR 1.05 billion; runway into Q4 2029 unchanged.",
+   "sourceUrl": "https://finviz.com/news/269918/abivax-provides-2026-corporate-outlook"
+  },
+  {
+   "date": "2026-12-21",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year-end 2026",
+   "certainty": "guided",
+   "event": "NDA submission to FDA for obefazimod in moderately to severely active ulcerative colitis",
+   "assetId": "obefazimod-ulcerative-colitis",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Submission announced by 31 Dec 2026 covering induction and maintenance, with the proposed doses disclosed.",
+   "sourceUrl": "https://www.stocktitan.net/news/ABVX/abivax-announces-additional-investor-fireside-chat-as-obefazimod-095cdem79539.html"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year-end 2026",
+   "certainty": "guided",
+   "event": "Preclinical data supporting the choice of an obefazimod combination agent (by end-2026) and selection of a follow-on miR-124 compound (in 2026)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "A named combination partner mechanism and a development plan with a first clinical start date.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000027/abvx-20260630.htm"
+  },
+  {
+   "date": "2027-03-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "FDA acceptance of the obefazimod NDA for filing, with the Prescription Drug User Fee Act (PDUFA) date, review class and advisory committee plans disclosed (about 60-74 days after submission)",
+   "assetId": "obefazimod-ulcerative-colitis",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "NDA accepted with no filing review issues, a PDUFA date in 2027 and no advisory committee planned.",
+   "sourceUrl": "https://www.stocktitan.net/news/ABVX/abivax-announces-positive-pre-nda-interaction-with-the-fda-for-ps3c6iaumcky.html"
+  },
+  {
+   "date": "2027-03-22",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mar 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results, 20-F and 2027 outlook (prior year: 23 Mar 2026)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Launch spending plan consistent with a runway into Q4 2029; ENHANCE-CD timing held at mid-2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001956827/000195682726000027/a6-kpressreleaseq22026fina.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "ENHANCE-CD Phase 2b 12-week induction topline for obefazimod in Crohn's disease (212 planned; 12.5, 25 and 50 mg versus placebo)",
+   "assetId": "obefazimod-crohns-disease",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Statistically significant Crohn's Disease Activity Index reduction versus placebo at one or more doses with a dose response, supportive endoscopic data and no new malignancy cases.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001956827/000195682726000027/a6-kpressreleaseq22026fina.htm"
+  },
+  {
+   "date": "2027-09-15",
+   "windowEnd": "2027-11-15",
+   "dateLabel": "Q3-Q4 2027 (estimated, if convened)",
+   "certainty": "estimated",
+   "event": "Possible FDA advisory committee on obefazimod (first-in-class mechanism and the 50 mg malignancy imbalance make one plausible; none announced)",
+   "assetId": "obefazimod-ulcerative-colitis",
+   "type": "Advisory committee",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "No committee convened, or a clear majority voting that benefits outweigh risks for both doses.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1956827/000119312526288752/d110874dex991.htm"
+  },
+  {
+   "date": "2027-12-27",
+   "windowEnd": "2028-01-31",
+   "dateLabel": "Q4 2027 (estimated; no PDUFA date yet)",
+   "certainty": "estimated",
+   "event": "FDA decision on obefazimod in ulcerative colitis (standard review: 10 months from the 60-day filing date of a late-December 2026 submission)",
+   "assetId": "obefazimod-ulcerative-colitis",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Approval for induction and maintenance with 25 mg and 50 mg doses, no boxed warning and no requirement to fail a biologic first.",
+   "sourceUrl": "https://www.stocktitan.net/news/ABVX/abivax-announces-additional-investor-fireside-chat-as-obefazimod-095cdem79539.html"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "US commercial launch of obefazimod in ulcerative colitis, assuming first-cycle approval around end-2027",
+   "assetId": "obefazimod-ulcerative-colitis",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Product available within 6-8 weeks of approval, list price in line with branded oral competitors and early payer coverage without biologic step edits.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1956827/000119312526294491/d111359d424b5.htm"
+  },
+  {
+   "date": "2028-05-22",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Late May 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "First-quarter 2028 results with the first obefazimod sales print, if launch occurs in Q1 2028 (Q1 2026 results came on 22 May 2026)",
+   "assetId": "obefazimod-ulcerative-colitis",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "First partial-quarter net sales and new-patient starts at or above consensus, with payer coverage progress disclosed.",
+   "sourceUrl": "https://finviz.com/news/356694/abivax-presents-first-quarter-2026-financial-results-and-reports-three-year-interim-data-from-study-108-a-phase-2a2b-open-label-extension-trial-of-obefazimod-following-dose-de-escalation-in-patients-with-ulcerative-colitis"
+  }
+ ],
+ "assets": [
+  {
+   "id": "obefazimod-ulcerative-colitis",
+   "drug": "obefazimod",
+   "brand": "",
+   "codes": "ABX464",
+   "indication": "Moderately to severely active ulcerative colitis (induction and maintenance)",
+   "modality": "small molecule",
+   "target": "microRNA-124 (miR-124) expression",
+   "mechanism": "Once-daily oral small molecule that raises expression of miR-124, a microRNA that dampens several inflammatory cytokine pathways.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 program complete: ABTECT-1 and ABTECT-2 induction (22 Jul 2025), 44-week maintenance (1 Jun 2026) and maintenance Part 2 (29 Jun 2026), with 44-week data presented at UEG Week on 19-20 Oct 2026. Abivax announced pre-NDA alignment with FDA on 30 Jul 2026; the NDA is guided for submission by year-end 2026 and had not been announced as of 25 Nov 2026.",
+   "designations": "None disclosed in the filings and releases opened.",
+   "rights": "Abivax holds worldwide rights and plans to commercialise in the US itself. The compound is licensed from CNRS, University of Montpellier and Institut Curie (exclusive licence, 4 Dec 2008) with low single-digit royalties on net sales per the fiscal 2025 20-F; exact rate undisclosed. Ex-US commercial plans not disclosed.",
+   "econType": "owned",
+   "netMarginPct": 47,
+   "econNote": "US about 75% of sales at a 55% operating margin (large-salesforce gastroenterology launch) plus ex-US 25% at about 30% (partner or lower-priced own sales) = 48.75%, less an assumed 2% academic licensor royalty (20-F says low single-digit; exact rate undisclosed) = about 47%. The 2% royalty certificates were repurchased and cancelled on 7 May 2026.",
+   "peakSalesUSDm": 4000,
+   "peakSalesBasis": "My estimate, not consensus (no published consensus figure was accessible): about 19% of the worldwide ulcerative colitis market that third-party forecasts cited by Abivax put at $21.2 billion in 2032. Cross-check: about 60,000 US patients at about $50,000 net per year = $3.0 billion US plus $1.0 billion ex-US.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.2,
+   "yearsToPeak": 6,
+   "loeYear": 2039,
+   "loeBasis": "Abivax's F-1/A (Oct 2023) states composition-of-matter patents expire in 2030 and method-of-use patents in 2035, and that it expects to apply for US patent term extension (up to five years, capped at 14 years after approval). 2035 plus about four years of extension gives about 2039 (my estimate; extension not granted). Later polymorph or formulation patents are unverified. Five-year new chemical entity exclusivity would end about 2032-2033.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 58,
+   "posRationale": "Base rate from Phase 3 is about 58% and about 90% once filed. Up: both induction trials hit at 50 mg (p<=0.0001), maintenance hit at both doses with a 39-40 point remission delta, and FDA aligned on NDA content in July 2026. Down: the NDA is not yet filed, 25 mg missed ABTECT-2 induction (p=0.1034), 50 mg shows a non-skin malignancy rate of 0.91 per 100 patient-years in Phase 3 maintenance against zero on placebo and 25 mg, skin cancers were also more frequent, the mechanism has no approved precedent and an advisory committee is plausible. Net 75%, between the ranges for a clean filing (85-95) and a contested one (40-70); label quality is the larger uncertainty.",
+   "keyTrial": "ABTECT program, Phase 3, randomised, double-blind, placebo-controlled. ABTECT-1 (NCT05507203; 639 enrolled, 636 analysed) and ABTECT-2 (NCT05507216; n=636): 8-week induction, obefazimod 50 mg or 25 mg once daily versus placebo (2:1:1). ABTECT maintenance (NCT05535946; 1,116 enrolled): 580 induction responders re-randomised to 25 mg, 50 mg or placebo for 44 weeks; Part 2 followed induction non-responders on open-label drug.",
+   "efficacy": "Week 8 clinical remission: ABTECT-1 21.7% (50 mg) and 23.8% (25 mg) versus 2.5% placebo (both p<0.0001); ABTECT-2 19.8% (50 mg, p=0.0001) and 11.3% (25 mg, p=0.1034, missed) versus 6.3%; pooled 50 mg placebo-adjusted 16.4%. Week 44 clinical remission: 50.8% (25 mg) and 51.3% (50 mg) versus 10.4% placebo (both p<0.0001); endoscopic remission 41.5% and 47.7% versus 9.9%; steroid-free remission 45.1% and 47.7% versus 9.9%.",
+   "safety": "Induction (pooled): headache 24.1% (50 mg) and 16% (25 mg) versus 6% placebo; nausea 7.2%, 5.0% and 1.3%; one prostate cancer at 50 mg. Maintenance Part 1 (50 mg, 25 mg, placebo): any adverse event 71.8%, 58.0%, 50.0%; serious events 5.6%, 2.6%, 4.2%; discontinuations for adverse events 4.6%, 2.6%, 6.8%; no deaths. At 50 mg there were prostate cancer, breast cancer and colonic dysplasia (one each) and four non-melanoma skin cancers, versus one skin cancer each on 25 mg and placebo; Part 2 added two non-skin malignancies (both 50 mg) and four skin cancers (two per dose). Non-skin malignancy rate per 100 patient-years in Phase 3 maintenance: 0.91 at 50 mg, 0.00 at 25 mg and placebo (background 0.30-0.70); integrated program 0.64 at 50 mg and 0.35 all active over 1,704 patient-years. Skin cancer rate in Phase 3 maintenance: 1.37 (50 mg), 1.09 (25 mg), 0.68 (placebo). No clinical hold disclosed.",
+   "evidenceGaps": "Doses proposed in the NDA are undisclosed. No head-to-head data, limited exposure beyond 44 weeks at 50 mg in Phase 3, and the cancer imbalance rests on small counts. The mechanism in humans is incompletely characterised, and no regulator has yet assessed the short seller's photosafety, lipophilicity and site-quality claims.",
+   "nextCatalyst": "NDA submission to FDA by year-end 2026 (guided).",
+   "competition": "Oral competitors are the Janus kinase (JAK) inhibitors Rinvoq and Xeljanz (boxed warnings) and the sphingosine-1-phosphate (S1P) modulators Zeposia and Velsipity; biologics include Entyvio, Skyrizi, Tremfya and Omvoh. Obefazimod's 44-week remission delta of about 40 points is high for the class on a cross-trial basis, and an October 2026 network meta-analysis ranked upadacitinib first for induction overall, with obefazimod and upadacitinib highest in patients new to advanced therapy. Next entrants are the oral interleukin-23 (IL-23) blocker icotrokinra (Phase 3, primary completion January 2028) and the TL1A antibodies tulisokibart, afimkibart and duvakitug (Phase 3, primary completions from August 2026 to 2028).",
+   "categoryName": "Ulcerative colitis: advanced therapies (moderate to severe)",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "Rinvoq (upadacitinib, AbbVie), Xeljanz (tofacitinib, Pfizer), Zeposia (ozanimod, Bristol Myers Squibb), Velsipity (etrasimod, Pfizer), Entyvio (vedolizumab, Takeda), Skyrizi (risankizumab, AbbVie), Tremfya (guselkumab, Johnson & Johnson), Omvoh (mirikizumab, Eli Lilly), icotrokinra (Johnson & Johnson), tulisokibart (Merck)",
+   "risks": [
+    "FDA restricts the dose, adds a malignancy warning or asks for more exposure after the 50 mg imbalance",
+    "25 mg missed one induction trial, limiting a low-dose label",
+    "Solo US launch against large incumbents and incoming oral IL-23 and TL1A drugs",
+    "Method-of-use patents expire in 2035 before any extension; later patents unverified"
+   ],
+   "sources": [
+    {
+     "name": "Abivax 6-K: ABTECT maintenance topline press release",
+     "date": "2026.06.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001956827/000119312526252360/d98688dex991.htm"
+    },
+    {
+     "name": "Abivax 6-K: ABTECT maintenance Part 2 results and exposure-adjusted malignancy rates",
+     "date": "2026.06.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1956827/000119312526288752/d110874dex991.htm"
+    },
+    {
+     "name": "Abivax 6-K: ABTECT-1 and ABTECT-2 induction topline press release",
+     "date": "2025.07.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1956827/000119312525162671/d56921dex991.htm"
+    },
+    {
+     "name": "Abivax: late-breaking 8-week ABTECT results with updated safety data (headache, nausea)",
+     "date": "2025.10.05",
+     "url": "https://finviz.com/news/184024/abivax-announces-late-breaking-presentation-of-8-week-abtect-trial-results-with-updated-safety-data"
+    },
+    {
+     "name": "Abivax: positive pre-NDA interaction with the FDA",
+     "date": "2026.07.30",
+     "url": "https://www.stocktitan.net/news/ABVX/abivax-announces-positive-pre-nda-interaction-with-the-fda-for-ps3c6iaumcky.html"
+    },
+    {
+     "name": "Abivax: additional investor fireside chat release (NDA by year-end 2026)",
+     "date": "2026.11.24",
+     "url": "https://www.stocktitan.net/news/ABVX/abivax-announces-additional-investor-fireside-chat-as-obefazimod-095cdem79539.html"
+    },
+    {
+     "name": "Abivax: UEG Week 2026 presentations (ABTECT maintenance 44-week orals)",
+     "date": "2026.09.30",
+     "url": "https://www.stocktitan.net/news/ABVX/abivax-to-present-data-on-obefazimod-at-united-european-ppzfuuf58lz0.html"
+    },
+    {
+     "name": "Yahoo Finance / Investing.com: Scorpion Capital report on obefazimod safety",
+     "date": "2026.11.20",
+     "url": "https://finance.yahoo.com/healthcare/articles/abivax-stock-tumbles-scorpion-capital-172926283.html"
+    },
+    {
+     "name": "ClinicalTrials.gov: obefazimod studies (ABTECT-1, ABTECT-2, ABTECT maintenance enrolment and status)",
+     "date": "2026.11.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=obefazimod&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate,Condition,StartDate"
+    },
+    {
+     "name": "Abivax F-1/A (patent expiry risk factor: composition 2030, methods of use 2035; royalty certificate terms)",
+     "date": "2023.10.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1956827/000119312523258642/d609070df1a.htm"
+    },
+    {
+     "name": "Abivax 20-F fiscal 2025, note on off-balance sheet commitments (licence royalties)",
+     "date": "2026.03.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000012/R32.htm"
+    },
+    {
+     "name": "Abivax 2026 corporate outlook (market size statements)",
+     "date": "2026.01.07",
+     "url": "https://finviz.com/news/269918/abivax-provides-2026-corporate-outlook"
+    },
+    {
+     "name": "PubMed 42838315: network meta-analysis of induction therapies for ulcerative colitis (Clin Gastroenterol Hepatol)",
+     "date": "2026.10.06",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42838315,42777529,40417999"
+    }
+   ]
+  },
+  {
+   "id": "obefazimod-crohns-disease",
+   "drug": "obefazimod",
+   "brand": "",
+   "codes": "ABX464",
+   "indication": "Moderately to severely active Crohn's disease",
+   "modality": "small molecule",
+   "target": "microRNA-124 (miR-124) expression",
+   "mechanism": "Once-daily oral small molecule that raises expression of miR-124, a microRNA that dampens several inflammatory cytokine pathways.",
+   "stage": "Phase 2",
+   "stageDetail": "ENHANCE-CD Phase 2b is recruiting (started October 2024; 212 patients planned); 12-week induction topline is guided for mid-2027, moved from Q4 2026 on 1 Jun 2026.",
+   "designations": "None disclosed in the filings and releases opened.",
+   "rights": "Abivax holds worldwide rights; licensed from CNRS, University of Montpellier and Institut Curie with low single-digit royalties on net sales (exact rate undisclosed).",
+   "econType": "owned",
+   "netMarginPct": 47,
+   "econNote": "Same structure as the ulcerative colitis line: US 75% at 55% plus ex-US 25% at 30% = 48.75%, less an assumed 2% licensor royalty (20-F says low single-digit) = about 47%.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: about 9% of a worldwide Crohn's market of $16-17 billion (Abivax F-1/A: $16.3 billion in 2022, $16.6 billion estimated for 2028). With a 2033 launch and exclusivity ending about 2039, the modelled ramp is cut off before it reaches this peak.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2039,
+   "loeBasis": "Same patent estate as the ulcerative colitis line: method-of-use patents expire in 2035 per the F-1/A (Oct 2023), plus about four years of assumed US patent term extension (not granted); later patents unverified.",
+   "remainingDevCostUSDm": 380,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 22,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate from Phase 2 is about 15%, lower for gastroenterology. Up: the drug works in ulcerative colitis, and most antibody classes that work there also work in Crohn's. Down: no controlled Crohn's data yet, S1P modulators and tofacitinib failed to translate, the trial splits 212 patients across four arms, and the readout slipped from Q4 2026 to mid-2027. I put a positive Phase 2b at 45% and cumulative approval at 22%, because a Phase 3 program and filing would still follow.",
+   "keyTrial": "ENHANCE-CD (NCT06456593), Phase 2b, 212 planned, randomised double-blind, obefazimod 12.5 mg, 25 mg or 50 mg once daily versus placebo; 12-week induction, maintenance to week 52 and a long-term extension.",
+   "efficacy": "No Crohn's efficacy data reported yet. Primary endpoint is change from baseline in Crohn's Disease Activity Index at week 12; endoscopic response and remission are secondary.",
+   "safety": "No Crohn's-specific safety data reported; see the ulcerative colitis line for headache, nausea and the 50 mg malignancy imbalance.",
+   "evidenceGaps": "No human proof of concept in Crohn's disease. Dose, endoscopic effect and Phase 3 design are all open until the mid-2027 readout.",
+   "nextCatalyst": "ENHANCE-CD Phase 2b induction topline, mid-2027 (guided).",
+   "competition": "Crohn's disease is led by IL-23 antibodies (Skyrizi, Tremfya, Omvoh), Entyvio, Stelara and its biosimilars, with the JAK inhibitor Rinvoq as the only approved oral advanced therapy. TL1A antibodies and oral icotrokinra are in late-stage development and would launch before obefazimod. Obefazimod would need Rinvoq-like efficacy without the boxed warning to win share.",
+   "categoryName": "Crohn's disease: advanced therapies (moderate to severe)",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "Skyrizi (risankizumab, AbbVie), Rinvoq (upadacitinib, AbbVie), Tremfya (guselkumab, Johnson & Johnson), Omvoh (mirikizumab, Eli Lilly), Entyvio (vedolizumab, Takeda), Stelara (ustekinumab, Johnson & Johnson), tulisokibart (Merck), duvakitug (Sanofi/Teva), icotrokinra (Johnson & Johnson)",
+   "risks": [
+    "No controlled Crohn's data; ulcerative colitis efficacy may not translate",
+    "Small four-arm Phase 2b limits statistical power per dose",
+    "Launch about 2033 leaves roughly six years before exclusivity ends about 2039",
+    "Any dose or label restriction in ulcerative colitis carries over"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06456593 (ENHANCE-CD)",
+     "date": "2026.04.27",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06456593"
+    },
+    {
+     "name": "Abivax H1 2026 results press release (ENHANCE-CD topline mid-2027)",
+     "date": "2026.09.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001956827/000195682726000027/a6-kpressreleaseq22026fina.htm"
+    },
+    {
+     "name": "Abivax Q1 2026 results (ENHANCE-CD then guided for Q4 2026)",
+     "date": "2026.05.22",
+     "url": "https://finviz.com/news/356694/abivax-presents-first-quarter-2026-financial-results-and-reports-three-year-interim-data-from-study-108-a-phase-2a2b-open-label-extension-trial-of-obefazimod-following-dose-de-escalation-in-patients-with-ulcerative-colitis"
+    },
+    {
+     "name": "Abivax 6-K: ABTECT maintenance topline press release (ENHANCE-CD moved to mid-2027)",
+     "date": "2026.06.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001956827/000119312526252360/d98688dex991.htm"
+    },
+    {
+     "name": "Abivax F-1/A (IBD market size, patient counts, patent expiry)",
+     "date": "2023.10.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1956827/000119312523258642/d609070df1a.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Abivax 6-K: H1 2026 interim financial report (period to 30 Jun 2026; no 10-Q, foreign private issuer)",
+   "date": "2026.09.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000027/abvx-20260630.htm"
+  },
+  {
+   "name": "Abivax H1 2026 6-K, share capital note (79,817,069 shares at 30 Jun 2026)",
+   "date": "2026.09.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000027/R68.htm"
+  },
+  {
+   "name": "Abivax H1 2026 6-K, free share (AGA) reconciliation and subsequent events",
+   "date": "2026.09.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000027/R73.htm"
+  },
+  {
+   "name": "Abivax H1 2026 results and business update press release (6-K exhibit 99.1)",
+   "date": "2026.09.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001956827/000195682726000027/a6-kpressreleaseq22026fina.htm"
+  },
+  {
+   "name": "Abivax 424B5 prospectus supplement, $920M ADS offering (share counts, awards, capitalisation)",
+   "date": "2026.07.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956827/000119312526294491/d111359d424b5.htm"
+  },
+  {
+   "name": "Abivax: closing of $920 million public offering",
+   "date": "2026.07.06",
+   "url": "https://www.stocktitan.net/news/ABVX/abivax-announces-closing-of-920-million-public-cxns0l3ugrli.html"
+  },
+  {
+   "name": "Abivax Form 20-F for fiscal 2025 (cover: 78,536,412 shares at 31 Dec 2025; business section not readable)",
+   "date": "2026.03.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000012/abvx-20251231.htm"
+  },
+  {
+   "name": "Abivax statement on short seller report",
+   "date": "2026.11.20",
+   "url": "https://www.stocktitan.net/news/ABVX/abivax-statement-on-short-seller-2uu5sbhbni79.html"
+  },
+  {
+   "name": "Abivax: participation in fall investor conferences",
+   "date": "2026.11.02",
+   "url": "https://www.stocktitan.net/news/ABVX/abivax-to-participate-in-upcoming-fall-investor-960aes9tvrgu.html"
+  },
+  {
+   "name": "Abivax Q1 2026 results and Study 108 three-year data",
+   "date": "2026.05.22",
+   "url": "https://finviz.com/news/356694/abivax-presents-first-quarter-2026-financial-results-and-reports-three-year-interim-data-from-study-108-a-phase-2a2b-open-label-extension-trial-of-obefazimod-following-dose-de-escalation-in-patients-with-ulcerative-colitis"
+  },
+  {
+   "name": "SEC EDGAR filing index for Abivax (latest filings: 13G/A 16 Nov 2026; last 6-K 21 Sep 2026)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1956827&type=&dateb=&owner=include&count=40"
+  },
+  {
+   "name": "TCG Crossover Schedule 13G/A (uses 86,094,535 shares, excluding the underwriters' option)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839947/000119312526464028/0001193125-26-464028.txt"
+  },
+  {
+   "name": "stockanalysis.com ABVX forecast (analyst ratings and targets)",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/abvx/forecast/"
+  },
+  {
+   "name": "stockanalysis.com ABVX statistics",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/abvx/statistics/"
+  },
+  {
+   "name": "Finviz ABVX quote page (headline list, key statistics)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=ABVX"
+  },
+  {
+   "name": "Yahoo Finance / Investing.com: La Lettre report of Eli Lilly takeover interest",
+   "date": "2026.01.12",
+   "url": "https://finance.yahoo.com/news/abivax-shares-surge-report-flags-111400639.html"
+  },
+  {
+   "name": "Yahoo Finance / Quartz: CEO says $920M raise funds a US launch without big pharma",
+   "date": "2026.07.10",
+   "url": "https://finance.yahoo.com/m/aec6bc2f-fe4a-3890-8e36-2970a58adbc2/abivax-ceo-says-%24920m-raise.html"
+  },
+  {
+   "name": "Yahoo Finance: Abivax shares rise after rejecting short-seller claims",
+   "date": "2026.11.23",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/abivax-stock-surges-rejecting-short-090553122.html"
+  },
+  {
+   "name": "ClinicalTrials.gov: Phase 3 ulcerative colitis trials of TL1A antibodies and icotrokinra",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=ulcerative+colitis&query.intr=tulisokibart+OR+duvakitug+OR+afimkibart+OR+icotrokinra&filter.advanced=AREA[Phase]PHASE3&pageSize=20&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName"
+  }
+ ],
+ "researchNotes": "Filing basis: Abivax is a foreign private issuer (20-F and 6-K, IFRS, euros); there is no 10-Q. Figures converted at about 1.14 USD/EUR. Latest balance sheet is 30 Jun 2026; Q3 2026 results are not yet published (last 6-K on EDGAR is 21 Sep 2026), so pro forma cash of $1,334M overstates today's balance by about five months of burn (H1 2026 operating cash outflow was EUR 102.5M). Q2 2026 operating expenses were EUR 85.3M (R&D 58.3, G&A 24.1, sales and marketing 2.9). Revenue is zero: the EUR 2.5M of H1 2026 operating income is research tax credit (EUR 2.1M) and depositary fees (EUR 0.4M); stockanalysis.com reports this as $5.33M of trailing revenue.\nShare count: the draft used the 31 Mar 2026 pro forma count (87,054,535). The H1 2026 6-K gives 79,817,069 shares at 30 Jun 2026, so post-offering basic is 87,177,069. Finviz's $7.36B market cap implies about 87.6M; the 0.4M difference is unexplained (possibly free-share vesting since June). A TCG Crossover 13G/A (16 Nov 2026) uses 86,094,535, which excludes the underwriters' option. Monthly share declarations on the investor site could not be opened (HTTP 403).\nUnverified: (1) Patent life beyond 2035. The F-1/A (Oct 2023) risk factors give 2030 for composition of matter and 2035 for methods of use; loeYear 2039 assumes about four years of US patent term extension. The 20-F business section and any polymorph patents could not be read. (2) Exact licensor royalty: the 20-F note says low single-digit; I assumed 2%. (3) No PDUFA date exists; Q1 2027 acceptance, the advisory committee, the Q4 2027 decision and the Q1 2028 launch are my inferences from a standard review of a late-December 2026 submission. (4) Doses to be filed, European or Japanese filing plans and ex-US commercial strategy are not disclosed in anything opened. (5) Regulatory designations: none found. (6) The 14 Dec 2026 Q3 results date comes from the January 2026 calendar. (7) Scorpion Capital's claims were read only through news summaries; Abivax called them inaccurate and said it expects to provide further updates (no date). (8) No published consensus peak sales figure was accessible; peak sales are my estimates. (9) The latest corporate presentation could not be opened (investor site returned 403). (10) Readout status of competitor Phase 3 trials (tulisokibart primary completion Aug 2026, afimkibart Oct 2026) was not checked.\nConflicts: ClinicalTrials.gov still lists December 2026 primary completion for ENHANCE-CD (last updated 27 Apr 2026); company guidance of mid-2027 (June and September 2026) is newer and used. ClinicalTrials.gov lists 639 enrolled in ABTECT-1; the company's efficacy tables analyse 636. Consensus target: $163.58 (stockanalysis) versus $158.43 (Finviz).\nLeft out: obefazimod combination therapy (preclinical), follow-on miR-124 compounds (research), a paediatric minitablet Phase 1 (NCT07453784, recruiting) and legacy programs (ABX196, terminated licence; rheumatoid arthritis Phase 2a).\nModel check: with these inputs ulcerative colitis rNPV is about $3.6B (peak $4.0B, 47% margin, launch 2028.2, 75% probability), Crohn's is about zero because a 2033 launch leaves about six years before exclusivity ends, and net cash is $1.33B, giving about $4.9B or roughly $52 per diluted share, about 38% below the $84.05 price. The gap closes if ulcerative colitis peak sales are nearer $6B, if patents run well past 2039, at a 9-10% discount rate, or if a takeover premium is priced in (EUR 15B was reported in January 2026). I kept my inputs.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "obefazimod (ulcerative colitis)",
+  "reason": "Obefazimod has completed randomized, placebo-controlled Phase 3 in ulcerative colitis (week-44 clinical remission about 51% vs 10.4% on placebo, p<0.0001 at both doses, though the 25 mg dose missed ABTECT-2 induction at p=0.1034) with an NDA guided by end-2026, in a market third-party forecasts size at about $21 billion by 2032, and Abivax holds worldwide rights and keeps about 47% of sales after a low single-digit academic royalty. It earns Solid rather than Franchise because it is a single drug in a crowded class (Rinvoq, Skyrizi, Entyvio, Zeposia, with oral IL-23 and TL1A drugs coming), exclusivity to an estimated 2039 depends on method-of-use patents expiring in 2035 plus an ungranted extension, the 50 mg dose has a non-skin malignancy imbalance (0.91 vs 0.00 per 100 patient-years on placebo), and the Crohn's second leg is only an unproven Phase 2b with about 22% approval odds.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "FDA restricts the 50 mg dose, adds a malignancy warning or convenes an advisory committee after the non-skin cancer imbalance (0.91 vs 0.00 per 100 patient-years), capping obefazimod as a later-line drug while the 25 mg dose missed ABTECT-2 induction (p=0.1034)",
+   "Oral IL-23 (icotrokinra) and TL1A antibodies (tulisokibart, afimkibart, duvakitug) could reach the market within two to three years, on top of entrenched Rinvoq, Skyrizi and Entyvio, squeezing a solo US launch against large incumbents",
+   "Thin patent life: method-of-use patents expire in 2035 and the 2039 date assumes a US term extension not yet granted (composition-of-matter 2030, new chemical entity exclusivity about 2032-2033), while a failed or weak Crohn's Phase 2b (mid-2027) leaves no second indication to extend the franchise"
+  ],
+  "checked": true
+ }
+}

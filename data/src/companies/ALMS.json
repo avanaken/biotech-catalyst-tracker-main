@@ -1,0 +1,510 @@
+{
+ "ticker": "ALMS",
+ "name": "Alumis Inc.",
+ "exchange": "Nasdaq",
+ "hq": "South San Francisco, California",
+ "website": "https://www.alumis.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The SEC EDGAR filing list (opened 2026-12-06; latest filings are the 10-Q and Q3 8-K of 2026-11-12, then Forms 4 and 13G/A), and the StockTitan ALMS news list (newest item 2026-11-12) show no deal. The ACELYRIN merger closed 2025-05-21 and Alumis was the acquirer. A Climb Bio lawsuit (Delaware Superior Court, filed 2025-12-31) concerns milestones owed to Alumis, not the company's ownership.",
+ "profile": "clinical_stage",
+ "oneLiner": "Alumis is a South San Francisco immunology company whose lead drug, envudeucitinib (envu, ESK-001), an oral twice-daily TYK2 inhibitor, has completed two positive Phase 3 psoriasis trials with a US NDA guided for the fourth quarter of 2026.",
+ "whyOnList": "At $4.54 the stock is down 86% from its 52-week high of $31.35 and the $589M market cap is 1.4x cash of $431M, but the model values the pipeline at $228M for psoriasis against the $158M the market pays above cash, so it is roughly fairly priced rather than cheap. The next 18 months turn on the psoriasis NDA submission (guided Q4 2026) and acceptance (about Q1 2027), the zasocitinib decision (Q1 2027), the FDA decision (about Q4 2027) and the launch raise.",
+ "therapeuticAreas": [
+  "Immunology",
+  "Dermatology",
+  "Lupus"
+ ],
+ "market": {
+  "price": 4.54,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 589.4,
+  "sharesBasicM": 129.821,
+  "sharesDilutedM": 133.7,
+  "sharesNote": "Basic = 129,820,970 voting common shares and zero non-voting shares at 2026-11-05 (10-Q cover; 129,680,481 at 2026-09-30). Market cap = $4.54 x 129.821M = $589.4M. No pre-funded warrants and no other warrants were found: the 10-Q anti-dilution table lists only options, RSUs, ESPP and early-exercised shares, and the text has no hits for 'pre-funded' or 'warrants', so market cap with pre-funded warrants counted is the same $589.4M. Diluted adds (10-Q Note 14, 2026-09-30): RSUs 2,605,582 (no strike, counted in full) + ESPP 105,557 + net options by the treasury method. Options outstanding 21,203,723; the strike distribution is not in the 10-Q, and the weighted average exercise price of $8.69 at 2025-12-31 (10-K equity plan table, all plans) says most are above $4.54. ESTIMATE: about 2.5M options with strike near $2 (legacy Alumis and some ACELYRIN-converted grants) give about 1.4M net, rounded to 1.2M after allowing for strikes between $2 and $4.54. Diluted = 129.82 + 2.61 + 0.11 + 1.2 = 133.7M. Market cap on the diluted count = $607M. Excluded: out-of-the-money options and 1,880,680 performance options at $10.19 (2024 plan). The $300M Cantor at-the-market program (signed 2026-03-18) had no sales as of the 10-Q date, and the 2026-01-07 offering (20,297,500 shares at $17.00 including the full over-allotment, net $324.4M) is already in the basic count. SECOND CHECK: cover count of 129,820,970 at 2026-11-05 re-opened and confirmed; the 10-Q has no hits for 'pre-funded'; the strike distribution of the 21.2M options is not in the 10-Q, so the 1.2M net option shares remain an estimate.",
+  "cashUSDm": 431.3,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, convertible notes or royalty financing on the 2026-09-30 balance sheet (total liabilities $110.3M: payables $8.9M, R&D accruals $40.2M, other accruals $18.3M, deferred revenue $6.9M, operating leases $35.3M, other $0.6M). The $35M sometimes shown as debt is the operating lease liability ($5.0M current + $30.3M non-current = $35.3M), which is left out of debt by the tracker's definition. Contingent payments not on the balance sheet: FronThera (up to $50M of approval milestones still unpaid, of $120M total; $60M already paid) and Pierre Fabre (lonigutamab: up to $100.5M development and regulatory milestones, $390M commercial milestones, high single-digit to low-teen royalties).",
+  "quarterlyOpexUSDm": 101.0,
+  "runwayGuidance": "Q3 2026 release (2026-11-12): cash, equivalents and marketable securities of $431.3M are 'sufficient to fund operating expenses and capital expenditure requirements into the fourth quarter of 2027'. The 10-Q (2026-11-12) goes further: this cash 'will not be sufficient to meet our operating and capital requirements for at least 12 months' from issuance and 'there is substantial doubt about our ability to continue as a going concern'; management may raise equity, debt or partnership capital, or scale back development. Cash use: operating cash outflow was $248.2M in the nine months to 2026-09-30 (about $83M a quarter); Q3 operating expenses were $101.0M including stock compensation. Cash lasts about 5 quarters at that rate, so a raise of roughly $400M or more is needed to fund a launch from late 2027 to break-even.",
+  "ltmRevenueUSDm": 7.2,
+  "consensusPriceTargetUSD": 25.38,
+  "analystRatingSummary": "10 analysts (S&P Global via stockanalysis.com, page dated 2026-12-04): 8 Strong Buy, 1 Buy, 1 Hold; mean target $25.38, median $26.5, range $9 to $46. Recent changes: Wells Fargo $25 to $18 (2026-11-13), H.C. Wainwright $15 to $9 (2026-11-13), Leerink reiterated $26 (2026-11-16), Guggenheim Hold (2026-11-13). The mean still includes stale targets."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Lonigutamab (IGF-1R antibody for thyroid eye disease, from ACELYRIN) is under 'strategic alternatives' since May 2026 and its IPR&D was written down by $41.8M to a $9.1M carrying value; Pierre Fabre milestones and royalties would burden any buyer. Alumis also claims up to $157.5M of milestones plus royalties from Climb Bio (budoprutug, ex-ACELYRIN), including an unpaid $3.0M milestone, but Climb Bio is suing for a declaration that nothing is owed; no value is taken. No priority review voucher or listed stake found.",
+ "thesis": {
+  "bull": [
+   "Two randomized Phase 3 trials (ONWARD1 n=912, ONWARD2 n=862; NCT06586112, NCT06588738) met both co-primary endpoints, PASI 75 (pooled 74%) and sPGA 0/1 (59%) at Week 16 with p<0.0001 versus placebo, and beat apremilast on all PASI endpoints at Week 24; 48-week ONWARD3 data show PASI 100 of 54% among 773 continuously treated patients.",
+   "TYK2 inhibition for psoriasis is validated by an approved drug (Sotyktu), and the company reports a clean safety profile with no new signals.",
+   "The NDA is guided for Q4 2026 and the filing is the only company-controlled step to a US approval about Q4 2027, with two positive pivotal trials and an apremilast-controlled design that regulators and payers know.",
+   "Japan is partnered (Kaken: $20M paid up front, up to $36M of regulatory and option payments, up to JPY 15.5bn of commercial milestones and low-double-digit to twenties royalties) and the company keeps US and Europe.",
+   "At $4.54 the market cap is about $158M above cash, so a clean NDA acceptance and a funded launch could re-rate the stock sharply."
+  ],
+  "bear": [
+   "The 10-Q carries substantial-doubt going-concern language: $431.3M of cash against about $83M a quarter of operating cash use (9 months to Sept 2026: $248.2M) and guidance only into Q4 2027, before any launch spending; a raise of $300M or more at about $4.5 would add 65M or more shares (50% or more of the basic count).",
+   "Envu would be the fifth oral option after apremilast (Otezla), Sotyktu (2022), Icotyde (icotrokinra, approved 2026-03-18, once daily peptide) and Takeda's once-daily zasocitinib (NDA accepted with Priority Review, FDA goal date Q1 2027, about nine months before envu); envu is dosed twice daily and its efficacy is not clearly better than zasocitinib's Phase 3 numbers.",
+   "The LUMUS Phase 2b in lupus (n=408) missed its primary endpoint overall (2026-09-01) and the stock fell about 55% that day; only an unquantified interferon-high subgroup looked positive, and BMS headlines on 2026-11-25 describe 'mixed' Phase 3 Sotyktu lupus results.",
+   "No product revenue, a lean commercial organization, and a $41.8M lonigutamab write-down show how little the ACELYRIN merger added beyond cash.",
+   "A late fifth oral entrant, twice daily, with no sales force, may reach only a few hundred million dollars a year (Sotyktu consensus about $299M in 2026, four years after launch), so most of the model value depends on a dilutive raise at a low price."
+  ],
+  "keyDebate": "Can Alumis file and win approval for a twice-daily TYK2 inhibitor that launches after Icotyde and zasocitinib, and fund the launch without diluting existing holders by half?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Submit the NDA for envudeucitinib in moderate-to-severe plaque psoriasis (10-Q and Q3 release of 2026-11-12: 'on track' for Q4 2026; not announced as submitted as of 2026-12-06)",
+   "assetId": "envudeucitinib-plaque-psoriasis",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 92,
+   "winLooksLike": "NDA submitted by 2026-12-31 with the full ONWARD1, ONWARD2 and ONWARD3 data, the TQTc study and no new safety package requested; a slip into 2027 would be a negative.",
+   "sourceUrl": "https://www.stocktitan.net/news/ALMS/alumis-reports-third-quarter-2026-financial-results-and-highlights-5u8bl9s1mxhj.html"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Two-year safety and efficacy data from the Phase 2 open-label extension (NCT05739435) in psoriasis (Q3 release)",
+   "assetId": "envudeucitinib-plaque-psoriasis",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Sustained responses at two years with no new safety signals, particularly no rise in infections, laboratory abnormalities or serious events.",
+   "sourceUrl": "https://www.stocktitan.net/news/ALMS/alumis-reports-third-quarter-2026-financial-results-and-highlights-5u8bl9s1mxhj.html"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Late Feb to mid-Mar 2027 (est.)",
+   "certainty": "estimated",
+   "event": "FDA filing decision (day 60) on the envudeucitinib NDA and announcement of acceptance, review type and goal date (not guided by the company; date inferred from a December 2026 submission)",
+   "assetId": "envudeucitinib-plaque-psoriasis",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 95,
+   "winLooksLike": "NDA accepted without a refuse-to-file letter, with a standard-review goal date about 12 months after submission and no advisory committee planned.",
+   "sourceUrl": "https://www.stocktitan.net/news/ALMS/alumis-reports-third-quarter-2026-financial-results-and-highlights-5u8bl9s1mxhj.html"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (mid-March per press)",
+   "certainty": "guided",
+   "event": "FDA decision on Takeda's zasocitinib (once-daily oral TYK2, Priority Review, goal date Q1 2027): sets the label, price and launch benchmark that envu must follow about nine months later",
+   "assetId": "envudeucitinib-plaque-psoriasis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Zasocitinib approved without a boxed warning and with a price near Sotyktu's; a restrictive label or a delay would help envu.",
+   "sourceUrl": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"
+  },
+  {
+   "date": "2027-03-18",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H1 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Equity raise or partnership to fund the launch (cash guided only into Q4 2027; going-concern language; $300M Cantor ATM unused; FY2026 10-K due about 2027-03-18 will repeat the going-concern assessment)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "At least $400M raised after NDA acceptance at or above about $5 a share, or a non-dilutive ex-US partnership that removes the going-concern doubt; at $4.54 a $400M raise is about 88M shares (68% of basic).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1847367/000184736726000024/alms-20260930x10q.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H1 to H2 2027 (est.)",
+   "certainty": "estimated",
+   "event": "End-of-Phase 2 FDA interaction and decision whether to commit to a Phase 3 of envudeucitinib in interferon-high SLE (company: 'end-of-Phase 2 regulatory interactions' and 'evaluate development options'; no Phase 3 is committed)",
+   "assetId": "envudeucitinib-sle-ifn-high",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "FDA agrees a biomarker-selected Phase 3 design and a partner funds it; a decision not to proceed would end the lupus line.",
+   "sourceUrl": "https://www.stocktitan.net/news/ALMS/alumis-reports-third-quarter-2026-financial-results-and-highlights-5u8bl9s1mxhj.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Start of the A-005 (CNS-penetrant TYK2) Phase 2 biomarker trial in Parkinson's disease; no efficacy readout in the window",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Trial starts on schedule without consuming cash needed for the psoriasis launch.",
+   "sourceUrl": "https://www.stocktitan.net/news/ALMS/alumis-reports-third-quarter-2026-financial-results-and-highlights-5u8bl9s1mxhj.html"
+  },
+  {
+   "date": "2027-12-20",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027 to Q1 2028 (est.)",
+   "certainty": "estimated",
+   "event": "FDA action on the envudeucitinib NDA (standard review is about 12 months from a December 2026 submission; a 3-month extension is possible)",
+   "assetId": "envudeucitinib-plaque-psoriasis",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "Approval for adults with moderate-to-severe plaque psoriasis without a boxed warning or a REMS, with a label comparable to Sotyktu's and a twice-daily dose accepted.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1847367/000184736726000024/alms-20260930x10q.htm"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q1 to Q2 2028 (est.)",
+   "certainty": "estimated",
+   "event": "US launch of envudeucitinib and first quarterly sales print (about one quarter after approval)",
+   "assetId": "envudeucitinib-plaque-psoriasis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Launch on time with broad payer access and a first-quarter script trend at or above Sotyktu's first year.",
+   "sourceUrl": "https://www.stocktitan.net/news/ALMS/alumis-reports-third-quarter-2026-financial-results-and-highlights-5u8bl9s1mxhj.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "envudeucitinib-plaque-psoriasis",
+   "drug": "envudeucitinib",
+   "brand": "none (not approved)",
+   "codes": "ESK-001; envu",
+   "indication": "Moderate-to-severe plaque psoriasis in adults",
+   "modality": "small molecule",
+   "target": "TYK2 (tyrosine kinase 2), selective for the pseudokinase JH2 domain",
+   "mechanism": "An oral selective TYK2 inhibitor that blocks IL-23, IL-12 and type I interferon signalling, designed for higher target inhibition than deucravacitinib.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 ONWARD1 and ONWARD2 completed (topline 2026-01-06, full data 2026-03-28). The NDA has not been announced as submitted or accepted as of 2026-12-06; the company says it is on track to submit in Q4 2026 (Q3 release and 10-Q, 2026-11-12). No FDA action date exists yet. ONWARD3 long-term extension (NCT06846541, n=1,680) is ongoing with 48-week data reported 2026-08-10.",
+   "designations": "None found (no fast track, breakthrough or priority-review designation in the 10-K, 10-Q or releases).",
+   "rights": "Alumis owns envu worldwide except Japan (dermatology), where Kaken Pharmaceutical holds exclusive development and commercial rights under a March 2025 agreement: $20M upfront (received), $20M towards global development costs through 2026 and a share of dermatology costs after, up to $36M of regulatory milestones and field-expansion option payments, up to JPY 15.5bn of commercial milestones and tiered royalties from the low double digits into the twenties. Alumis may owe FronThera up to $50M of approval milestones (of $120M total, $60M already paid). Composition-of-matter patent family expires 2039 before extensions.",
+   "econType": "mixed",
+   "netMarginPct": 30,
+   "econNote": "Alumis plans to commercialize in the US, EU and APAC 'either alone or with partners' (10-K) and has no sales force yet (10-Q: no fully established marketing or sales organization). Assumed split of end-market sales: US about 65% owned at about 40% pre-tax margin (benchmark 40-55 for a large-salesforce product, at the low end because a new entrant must build or rent a dermatology field force, pay heavy psoriasis rebates and run DTC); ex-US ex-Japan about 25% at about 15% (partner or royalty assumed, none signed); Japan about 10% at about 18% (Kaken pays Alumis a low-double-digit to twenties royalty, less costs). Blend: 0.65 x 40 + 0.25 x 15 + 0.10 x 18 = 31.6, rounded down to 30. Kaken is a licensee that pays Alumis, so it lowers the share of sales kept only by moving Japan to a royalty. No royalty owed to a licensor on envu sales was found in the 10-Q; the FronThera approval milestone (up to $50M, due on first US or certain other approval) is charged in remaining development cost.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Own estimate, lowered from $1,000M. Analogs: Sotyktu (BMS), the first TYK2 inhibitor, launched 2022; Visible Alpha consensus quoted by S&P Global (May 2026) is about $299M of 2026 psoriasis sales, i.e. roughly $0.3bn four years after launch (a Q3 2026 figure of about $100M a quarter reported by one secondary summary could not be confirmed; BMS has also said uptake was challenging). Icotyde (J&J, approved 2026-03-18) is forecast at about $243M in 2026 rising to about $1.6bn in 2028 by the same source; J&J has not yet reported Icotyde sales (it said it will start reporting next year). Zasocitinib (Takeda, once daily) has an NDA accepted with Priority Review and a Q1 2027 decision. Envu would launch about 2028.25 as the fifth oral option behind Otezla, Sotyktu, Icotyde and zasocitinib, twice daily, from a company with no sales force. Sotyktu's path shows a TYK2 oral sells a few hundred million dollars a year in four years; a later entrant with a favourable 48-week profile but a dosing disadvantage could reach about 5% of a roughly $12bn worldwide advanced-systemic psoriasis market, about $600M, with partner and Japan sales included. This is a judgment, not a sourced figure.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.25,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Composition-of-matter family expires in 2039 (10-K, before term adjustment or extension); up to five years of Hatch-Waxman extension, capped at 14 years from an approval around Dec 2027 (about Dec 2041), is assumed to add about 2 years; new-chemical-entity exclusivity from approval ends about Dec 2032 and is earlier. 2041 is an estimate, not a company statement.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 20,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 85,
+   "posBaseRatePct": 58,
+   "posRationale": "Base 58 for a Phase 3 asset (autoimmune, BIO/Informa). Up: two replicate randomized trials hit both co-primary endpoints at p<0.0001 and beat apremilast; the mechanism has an approved precedent (Sotyktu) and safety shows no new signals; a QTc study was completed; durable 48-week responses. Down: the NDA is not yet submitted (nothing announced as of 2026-12-06, EDGAR shows no filing since 2026-11-12); twice-daily dosing; releases give pooled figures with no discontinuation data; label safety data are not yet public. 85% is the bottom of the 85-95 range for a clean filing because submission and acceptance are still ahead; posNextCatalyst is 90 because the next decisive event is acceptance.",
+   "keyTrial": "ONWARD1 (NCT06586112, n=912) and ONWARD2 (NCT06588738, n=862): two parallel Phase 3 trials, global, randomized 2:1:1 to envudeucitinib 40 mg twice daily, placebo or apremilast, 24-week double-blind, more than 1,700 patients together; co-primary endpoints PASI 75 and sPGA 0/1 at Week 16 versus placebo.",
+   "efficacy": "Topline (2026-01-06), pooled: Week 16 PASI 75 74% and sPGA 0/1 59%, p<0.0001 versus placebo in each trial; superior to apremilast on all PASI endpoints at Week 24 (p<0.0001); Week 24 PASI 90 about 65% and PASI 100 above 40%. Full data (2026-03-28), ONWARD1 / ONWARD2: Week 16 PASI 90 59.9% / 53.1% vs placebo 4.8% / 4.3%; PASI 100 29.4% / 27.7% vs 0.9% / 0.9%; Week 24 PASI 90 68.0% / 62.1% and PASI 100 41.0% / 39.5%. ONWARD3 (2026-08-10), 773 continuously treated patients at Week 48 (non-responder imputation): PASI 90 75%, PASI 100 54%; integrated analysis of 890 patients: PASI 90 66%, PASI 100 47%. For comparison zasocitinib (Takeda, LATITUDE 3001 / 3002, Week 16): PASI 75 76% / 71%, sPGA 0/1 71% / 69%, PASI 90 61% / 52%, PASI 100 33% / 25%, once daily. Icotrokinra (ICONIC-ADVANCE head-to-head versus Sotyktu, pooled, Week 16): about 70% IGA 0/1 and 55% PASI 90.",
+   "safety": "Per the company, safety was consistent with Phase 2 and the long-term extension with no new signals; most common adverse events were headache, nasopharyngitis, upper respiratory tract infection and acne; most mild to moderate and transient. No percentages for adverse events, serious events, discontinuations or laboratory changes are in the releases opened. The 10-K notes class warnings on Sotyktu (hypersensitivity, infection, tuberculosis, malignancy, rhabdomyolysis and a JAK-class warning in the label).",
+   "evidenceGaps": "No per-arm response rates for placebo or apremilast at Week 16 in the releases opened; no AE, serious AE or discontinuation rates; no head-to-head against Sotyktu; no data on patients previously treated with biologics; twice-daily adherence data; pricing and label are unknown; the NDA submission has not been announced.",
+   "nextCatalyst": "NDA submission guided for Q4 2026 (by 2026-12-31), then FDA acceptance about late Feb to mid-Mar 2027 and an FDA decision about Q4 2027 (inferred).",
+   "competition": "Envu must displace apremilast (Otezla), Sotyktu (BMS, once daily, consensus about $299M of 2026 psoriasis sales four years after launch), Icotyde (J&J oral IL-23 receptor peptide, approved 2026-03-18, once daily, 200 mg, about 70% IGA 0/1 and 55% PASI 90 at Week 16 and superior to Sotyktu head to head; forecast about $1.6bn in 2028, no reported sales yet) and Takeda's once-daily zasocitinib (NDA accepted 2026-09-14 with Priority Review, decision Q1 2027; Week 16 PASI 75 76% and 71%), as well as injectable IL-17 and IL-23 biologics. Envu's pooled Week 16 PASI 75 (74%) is similar to zasocitinib's, its Week 48 PASI 100 (54%) is a differentiator but comes from a long-term extension, and twice-daily dosing is a disadvantage against three once-daily rivals that reach the market earlier.",
+   "categoryName": "Plaque psoriasis: oral systemic therapies",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Apremilast/Otezla (Amgen); deucravacitinib/Sotyktu (Bristol Myers Squibb); icotrokinra/Icotyde (Johnson & Johnson, approved 2026-03-18); zasocitinib (Takeda, NDA accepted, goal date Q1 2027); IL-17 and IL-23 injectables as the alternative line",
+   "risks": [
+    "NDA slips past Q4 2026 or the FDA asks for more safety data (lab abnormalities, QTc, infections) for a twice-daily regimen",
+    "Late entry behind Sotyktu, Icotyde and zasocitinib limits share and net price",
+    "Going-concern doubt forces a large, low-priced equity raise or a weak partnership before launch",
+    "Launch spending by a company with no commercial experience"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/ALMS/alumis-reports-third-quarter-2026-financial-results-and-highlights-5u8bl9s1mxhj.html",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1847367/000184736726000024/alms-20260930x10q.htm",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "ONWARD1 and ONWARD2 topline press release",
+     "url": "https://www.stocktitan.net/news/ALMS/alumis-envudeucitinib-delivers-leading-skin-clearance-among-next-vrgzpuetyg28.html",
+     "date": "2026.01.06"
+    },
+    {
+     "name": "ONWARD full-data press release",
+     "url": "https://www.stocktitan.net/news/ALMS/alumis-envudeucitinib-delivers-early-and-robust-improvements-in-skin-5c0e7rji1ebq.html",
+     "date": "2026.03.28"
+    },
+    {
+     "name": "ONWARD3 long-term data press release",
+     "url": "https://www.stocktitan.net/news/ALMS/envudeucitinib-long-term-data-positioned-to-set-a-new-standard-for-x4gquzbnxia4.html",
+     "date": "2026.08.10"
+    },
+    {
+     "name": "Takeda zasocitinib NDA acceptance release",
+     "url": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/",
+     "date": "2026.09.14"
+    },
+    {
+     "name": "J&J Icotyde approval release",
+     "url": "https://www.jnj.com/media-center/press-releases/fda-approval-of-icotyde-icotrokinra-ushers-in-new-era-for-first-line-systemic-treatment-of-plaque-psoriasis-with-a-targeted-oral-peptide",
+     "date": "2026.03.18"
+    },
+    {
+     "name": "ClinicalTrials.gov, Alumis ESK-001 studies",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Alumis&query.term=ESK-001",
+     "date": "2026.12.06"
+    },
+    {
+     "name": "S&P Global: Icotyde forecast to reach $1.6B by 2028 (Sotyktu 2026 consensus $299M)",
+     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/05/icotyde-forecast-to-reach-usd1-6b-by-2028-as-jnj-builds-psoriasis-franchise",
+     "date": "2026.05.25"
+    }
+   ]
+  },
+  {
+   "id": "envudeucitinib-sle-ifn-high",
+   "drug": "envudeucitinib",
+   "brand": "none (not approved)",
+   "codes": "ESK-001; envu",
+   "indication": "Systemic lupus erythematosus, interferon-gene-signature-high patients",
+   "modality": "small molecule",
+   "target": "TYK2",
+   "mechanism": "Oral TYK2 inhibition blocks type I interferon signalling, which drives disease in interferon-high lupus patients.",
+   "stage": "Phase 2",
+   "stageDetail": "LUMUS Phase 2b Part A (NCT05966480, n=408) failed its primary BICLA endpoint and key secondary endpoints in the overall population (2026-09-01). The company plans 'end-of-Phase 2 regulatory interactions' and to 'evaluate development options' (Q3 release, 2026-11-12); the release's forward-looking statements mention plans to engage regulators on Phase 3 in SLE. No Phase 3 is announced, designed or funded.",
+   "designations": "None found.",
+   "rights": "Wholly owned by Alumis; Kaken's Japan rights cover dermatology, with an option for rheumatology (a material right in the Kaken contract), which could include lupus in Japan.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "Specialty rheumatology drug, partly ex-US partnered; same blend as psoriasis (30) because a rheumatology field force would be a separate build.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Own estimate, lowered from $600M: a biomarker-selected SLE niche (IFN-high patients only) next to Benlysta and Saphnelo, with an unquantified subgroup signal. Applies only if a Phase 3 were run and succeeded.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Same composition-of-matter family (expires 2039 plus an assumed extension to 2041); a lupus approval around 2034 would have less exclusivity left than the model gives, so 2041 is generous. Not a company statement.",
+   "remainingDevCostUSDm": 15,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 3,
+   "posBaseRatePct": 11,
+   "posRationale": "Base 11 for autoimmune from Phase 1. Down sharply: the pivotal-size Phase 2b missed overall; the only positive signal is a prespecified subgroup with no published numbers; BMS reported 'mixed' Phase 3 lupus results for Sotyktu (headline of 2026-11-25, not opened). 3% is for approval; 45% is for FDA alignment on a Phase 3. Cost is charged only for what is planned, the end-of-Phase 2 interactions and analyses (about $15M). The company has not committed to a Phase 3 (about $350M if it did); if it does, the cost and the odds must be re-run, and with going-concern doubt it would most likely need a partner.",
+   "keyTrial": "LUMUS Part A (NCT05966480), Phase 2b, n=408, global, randomized, double-blind, placebo-controlled, autoantibody-positive moderately-to-severely active SLE, three envudeucitinib doses versus placebo, primary endpoint BICLA at Week 48.",
+   "efficacy": "Overall: primary BICLA and key secondary endpoints not met (no numbers given). Prespecified IFNGS-high subgroup (commercially available assay): 'robust clinical responses' on BICLA, CLASI-50, SRI-4 and LLDAS, no numbers or p-values given. IFNGS-high patients were under-represented. Pharmacodynamic suppression was dose-dependent and maximal at 40 mg twice daily.",
+   "safety": "Generally well tolerated with no new safety signals; no AE rates reported.",
+   "evidenceGaps": "No numerical subgroup results, no confidence intervals, no multiplicity control for the subgroup; no Phase 3 design; Part B status not opened.",
+   "nextCatalyst": "End-of-Phase 2 FDA interaction and decision on whether to commit to a Phase 3, H1 to H2 2027 (estimated).",
+   "competition": "Approved SLE biologics Benlysta (belimumab, GSK) and Saphnelo (anifrolumab, AstraZeneca) already target the interferon pathway; Sotyktu (BMS, TYK2) is in Phase 3 lupus with mixed results reported 2026-11-25 (headline only). Envu's lupus path is later and uncertain.",
+   "categoryName": "Systemic lupus erythematosus: interferon-pathway therapies",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Belimumab/Benlysta (GSK); anifrolumab/Saphnelo (AstraZeneca); deucravacitinib/Sotyktu (Bristol Myers Squibb, Phase 3 mixed per headline); obinutuzumab (Roche, lupus nephritis)",
+   "risks": [
+    "Phase 3 is not funded and may never start",
+    "Subgroup finding may not replicate",
+    "Going-concern doubt competes with lupus spending for the same cash"
+   ],
+   "sources": [
+    {
+     "name": "LUMUS Phase 2b topline press release",
+     "url": "https://www.stocktitan.net/news/ALMS/alumis-announces-topline-results-from-envudeucitinib-phase-2b-trial-nlnpg69qkvf7.html",
+     "date": "2026.09.01"
+    },
+    {
+     "name": "Q3 2026 results press release",
+     "url": "https://www.stocktitan.net/news/ALMS/alumis-reports-third-quarter-2026-financial-results-and-highlights-5u8bl9s1mxhj.html",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1847367/000184736726000024/alms-20260930x10q.htm",
+     "date": "2026.11.12"
+    },
+    {
+     "name": "ClinicalTrials.gov, Alumis ESK-001 studies (NCT05966480)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Alumis&query.term=ESK-001",
+     "date": "2026.12.06"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Q3 2026 financial results and highlights (press release, StockTitan)",
+   "url": "https://www.stocktitan.net/news/ALMS/alumis-reports-third-quarter-2026-financial-results-and-highlights-5u8bl9s1mxhj.html",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "Form 10-Q, quarter ended 2026-09-30 (cover, balance sheet, going concern, Notes 3, 8, 10, 14)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847367/000184736726000024/alms-20260930x10q.htm",
+   "date": "2026.11.12"
+  },
+  {
+   "name": "Form 10-K for 2025 (patents, equity plan table, commercial plans)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847367/000184736726000006/alms-20251231x10k.htm",
+   "date": "2026.03.19"
+  },
+  {
+   "name": "SEC EDGAR submissions list for Alumis (CIK 1847367), checked for financings and 8-Ks",
+   "url": "https://data.sec.gov/submissions/CIK0001847367.json",
+   "date": "2026.12.06"
+  },
+  {
+   "name": "Phase 3 topline press release (ONWARD1 and ONWARD2)",
+   "url": "https://www.stocktitan.net/news/ALMS/alumis-envudeucitinib-delivers-leading-skin-clearance-among-next-vrgzpuetyg28.html",
+   "date": "2026.01.06"
+  },
+  {
+   "name": "ONWARD full-data press release",
+   "url": "https://www.stocktitan.net/news/ALMS/alumis-envudeucitinib-delivers-early-and-robust-improvements-in-skin-5c0e7rji1ebq.html",
+   "date": "2026.03.28"
+  },
+  {
+   "name": "ONWARD3 long-term data press release",
+   "url": "https://www.stocktitan.net/news/ALMS/envudeucitinib-long-term-data-positioned-to-set-a-new-standard-for-x4gquzbnxia4.html",
+   "date": "2026.08.10"
+  },
+  {
+   "name": "LUMUS Phase 2b topline press release",
+   "url": "https://www.stocktitan.net/news/ALMS/alumis-announces-topline-results-from-envudeucitinib-phase-2b-trial-nlnpg69qkvf7.html",
+   "date": "2026.09.01"
+  },
+  {
+   "name": "Takeda zasocitinib NDA acceptance (Priority Review)",
+   "url": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/",
+   "date": "2026.09.14"
+  },
+  {
+   "name": "J&J Icotyde approval press release",
+   "url": "https://www.jnj.com/media-center/press-releases/fda-approval-of-icotyde-icotrokinra-ushers-in-new-era-for-first-line-systemic-treatment-of-plaque-psoriasis-with-a-targeted-oral-peptide",
+   "date": "2026.03.18"
+  },
+  {
+   "name": "stockanalysis.com ALMS price history (25 Nov close 4.54)",
+   "url": "https://stockanalysis.com/stocks/alms/history/",
+   "date": "2026.12.06"
+  },
+  {
+   "name": "stockanalysis.com ALMS quote page (52-week range 3.935 to 31.35)",
+   "url": "https://stockanalysis.com/stocks/alms/",
+   "date": "2026.12.06"
+  },
+  {
+   "name": "stockanalysis.com ALMS analyst forecast page",
+   "url": "https://stockanalysis.com/stocks/alms/forecast/",
+   "date": "2026.12.04"
+  },
+  {
+   "name": "StockTitan ALMS news list",
+   "url": "https://www.stocktitan.net/news/ALMS/",
+   "date": "2026.12.06"
+  },
+  {
+   "name": "ClinicalTrials.gov API, Alumis studies",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Alumis&query.term=ESK-001",
+   "date": "2026.12.06"
+  },
+  {
+   "name": "BioPharma Dive / web search summary of the LUMUS stock reaction (about 55% fall, analyst target cuts)",
+   "url": "https://www.biopharmadive.com/news/alumis-lupus-tyk2-inhibitor-lumus-study-failure/829286/",
+   "date": "2026.09.01"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION (pages opened 2026-12-06): Q3 2026 release; full Form 10-Q (cover share count, balance sheet, going-concern note, anti-dilution table, ACELYRIN merger, Kaken, Pierre Fabre, FronThera, Climb Bio, ATM and subsequent text); 10-K patents, equity plan table and commercial plan; the EDGAR filing list (no financing after the January 2026 offering, no 8-K after 2026-11-12); ONWARD, ONWARD3 and LUMUS releases; Takeda zasocitinib and J&J Icotyde releases; ClinicalTrials.gov studies; stockanalysis.com price history, quote and forecast pages. WHERE THE SEED WAS WRONG OR INCOMPLETE: (1) The going-concern warning is real, not a secondary-source rumor: the 10-Q states substantial doubt, although the release says cash lasts into Q4 2027. (2) 'Debt $35M' is the operating lease liability ($35.3M); there is no borrowing. (3) 'Burn about $80M' is R&D only; Q3 operating expenses were $101.0M (R&D $80.8M, G&A $20.2M) and operating cash use was about $83M a quarter. (4) The seed's PASI 100 of 54% is the Week 48 ONWARD3 figure for continuously treated patients, not a Phase 3 Week 16 figure (that was 29.4% and 27.7%). (5) The seed's peak sales of $1,500M and approval probability of 75% were too generous or too low respectively; peak is set at $1,000M and approval at 88% on the PROB guidance. (6) The Q4 2026 NDA had not been announced as submitted as of 2026-12-06. (7) Price: close on 2026-11-25 per the history page is $4.54 (seed $4.535); 52-week range $3.935 low (2026-11-20 intraday) to $31.35 high; the stock fell about 55% on 2026-09-01 (lupus) and drifted from $7.10 on 2026-09-25 to $4.54 on 2026-11-25 as the 10-Q's going-concern language and analyst cuts (Wells Fargo, H.C. Wainwright, 2026-11-13) followed the Q3 report; no single new event was found for the move, so the reason is partly inference. After the snapshot: close $4.29 on 2026-12-04 (-11.55% in one day; reason not found). PROGRAMS LEFT OUT: A-005 (CNS-penetrant TYK2; Phase 1 done, Phase 2 Parkinson's biomarker trial planned 2027, no efficacy data); lonigutamab (strategic alternatives since May 2026; IPR&D written down $41.8M; Pierre Fabre owed milestones up to $100.5M plus $390M commercial and high single-digit to low-teen royalties); the Phase 2 uveitis study NCT05953688 (terminated, n=36); budoprutug milestones from Climb Bio (disputed, up to $157.5M). ACELYRIN merger (closed 2025-05-21): 48,653,549 Alumis shares issued at an exchange ratio of 0.4814, options exercisable into 4,712,186 shares and 1,323,905 RSUs assumed; fair value of net assets $426.0M against consideration of $238.1M gave a $187.9M bargain-purchase gain. Public offering 2026-01-09: 20,297,500 shares at $17.00, net $324.4M. NOT VERIFIED: (a) Sotyktu's Q3 2026 sales of about $100M and the 25% growth (Zacks snippet and BMS call transcript; the BMS release would not open), and the icotrokinra consensus ($243M 2026, about $1.6bn 2028; S&P Global snippet); no J&J reported Icotyde sales; (b) the option strike distribution for the treasury-method count (estimated about 1.2M net shares); (c) the NDA submission, the FDA filing outcome, review clock and price, none of which exist yet; the FDA goal date of about Q4 2027 is my inference from a December 2026 submission; (d) per-arm Phase 3 response rates for placebo and apremilast, AE and discontinuation rates; (e) the BMS Sotyktu lupus Phase 3 'mixed' headline of 2026-11-25 was seen only as a headline; (f) which share of the Kaken $36M relates to psoriasis (milestonesUSDm 20 is a guess); (g) Kaken royalty split, the FronThera link to envu (assumed from 'technology acquired'). VALUATION GAP: the model value is dominated by the psoriasis line; the gap to the price is explained mainly by the going-concern and dilution overhang, which the model does not charge (it counts only existing shares), and by the crowded oral psoriasis field. MODEL CHECK: try_record.sh with price 4.54, 52-week high 31.35, low 3.935 built clean; equity value $1,223M = $9.15 per diluted share (133.7M) against the $4.54 price, a gap of +101%; psoriasis line rNPV $880M ($6.58 a share, peak $1,000M, 88% approval, 12% discount rate), lupus line rNPV -$89M (-$0.66 a share, 5% approval, $350M development cost); cash $431.3M, debt 0. The model counts only existing shares, so it does not charge the dilution that a $300M-plus launch raise at about $4.5 would cause (about 65M new shares): on 200M shares the value would be nearer $6.5 a share. The gap is therefore largely the financing overhang, not an assets-versus-price mismatch. SECOND CHECK. Confirmed from pages opened 2026-12-06: price close 4.54 on 2026-11-25 and 2026-11-24, 52-week range 3.935 to 31.35 (stockanalysis.com history and quote pages); cover share count 129,820,970 at 2026-11-05 and no pre-funded warrants (10-Q); cash $431.3M, no borrowings, going-concern substantial doubt, ATM $300M unused, January 2026 offering of 20,297,500 shares at $17.00 net $324.4M (10-Q); Q3 operating expenses $101.0M, R&D $80.8M, G&A $20.2M, nine-month operating cash use $248.2M; runway 'into the fourth quarter of 2027'; NDA still 'on track' for Q4 2026 and not announced as submitted or accepted (Q3 release; EDGAR shows no filing after 2026-11-12; StockTitan shows no later item); no Phase 3 lupus commitment (Q3 release: 'end-of-Phase 2 regulatory interactions' and 'evaluate development options'); FronThera $60M paid and up to $50M of approval milestones unpaid; Kaken pays Alumis (up to JPY 15.5bn of commercial milestones and low-double-digit to twenties royalties); zasocitinib NDA accepted 2026-09-14 with Priority Review, Q1 2027 decision, Week 16 results as stated; Icotyde approved 2026-03-18 for adults and adolescents 12 and over, once daily 200 mg. CHANGED: psoriasis peakSalesUSDm 1,000 to 600 (Sotyktu consensus about $299M in 2026 four years after launch, a fifth, twice-daily entrant with no sales force); psoriasis netMarginPct 40 to 30 (US margin 50 to 40, ex-US 20 to 15, Japan 20 to 18; field force to be built or rented, rebates); launchYear 2028.1 to 2028.25; remainingDevCostUSDm 200 to 250 (adds the $50M FronThera approval milestone); posApprovalPct 88 to 85 (not yet submitted); lupus remainingDevCostUSDm 350 to 15 (only end-of-Phase 2 work is planned; no Phase 3 committed), peak 600 to 400, margin 40 to 30, launchYear 2033 to 2034, posApprovalPct 5 to 3; added the Phase 3-cost caveat to the lupus rationale; competition text now states Icotyde and zasocitinib facts; runwayGuidance extended with burn and raise size; added valueCase. MODEL READ-OUT: first draft inputs gave $9.15 per diluted share (+101%); corrected inputs give $4.92 (+8%), psoriasis rNPV $228M, lupus -$1M. The model does not charge corporate G&A, the pre-launch build or the dilution from the launch raise. NOT VERIFIED: Sotyktu's Q3 2026 sales (the figure of about $100M a quarter came from a secondary summary; BMS release pages gave no product table) and the S&P/Visible Alpha consensus figures (seen as a search snippet); Icotyde sales (none reported); option strike distribution (1.2M net option shares is an estimate); any royalty owed on envu sales beyond FronThera milestones; LOE 2041 (an estimate); the cause of the 2026-12-04 fall of about 12% to 4.29; the BMS Sotyktu lupus Phase 3 'mixed' headline; the 55% fall on 2026-09-01 (press); the split of the Kaken $36M milestones (milestonesUSDm 20 is a guess); the FDA goal date (inferred).",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The stock fell from a 52-week high of $31.35 to $4.54 after the LUMUS lupus Phase 2b missed its primary endpoint on 2026-09-01 (about 55% fall that day), then drifted lower as the Q3 10-Q (2026-11-12) carried substantial-doubt going-concern language, two brokers cut targets on 2026-11-13, and Icotyde and zasocitinib moved ahead of envudeucitinib in a field where the first TYK2 drug has sold a few hundred million dollars a year. The market cap of $589M is only $158M above cash of $431M, and the model's pipeline value of $228M (psoriasis $228M, lupus -$1M) is above that, giving $4.92 per diluted share, +8% against the price, before overhead the model does not charge.",
+  "marketFears": [
+   "Envu is the fifth oral psoriasis option, twice daily, behind Otezla, Sotyktu, Icotyde (approved 2026-03-18) and zasocitinib (decision Q1 2027), so share and price may be small",
+   "A going-concern warning with cash lasting only about 5 quarters, so a large raise at a low price before launch",
+   "A first launch with no sales force, so slow uptake and high selling costs",
+   "The lupus miss ends the second indication and the subgroup signal does not replicate",
+   "The NDA slips beyond Q4 2026 or the FDA asks for more safety data"
+  ],
+  "closesGap": [
+   {
+    "event": "NDA submission for plaque psoriasis (guided Q4 2026; not announced as of 2026-12-06)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "Two-year Phase 2 open-label extension data (guided Q4 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "FDA filing decision on the NDA: acceptance, review type and goal date (estimated)",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "FDA decision on Takeda's zasocitinib, which sets label and price (guided Q1 2027)",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "FY2026 10-K (going-concern assessment) and equity raise or partnership to fund launch (estimated)",
+    "date": "2027-03-18"
+   },
+   {
+    "event": "End-of-Phase 2 FDA meeting and decision on a lupus Phase 3 (estimated H1 to H2 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA action on the envudeucitinib NDA (inferred from a December 2026 submission and standard review)",
+    "date": "2027-12-20"
+   },
+   {
+    "event": "US launch and first quarterly sales (estimated)",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "A raise of $400M at $4.54 would be about 88M new shares, about 68% of the 129.8M basic shares, so holders receive well under the model's $4.92 per share",
+   "Peak sales of $600M may still be too high if envu reaches only the few hundred million dollars Sotyktu reached four years after launch; at 40% less the psoriasis line is worth far less",
+   "Corporate G&A (about $20M a quarter), the pre-launch commercial build and any lupus Phase 3 (about $350M if committed) are not in the asset values and would reduce them",
+   "A weak partnership or a distressed raise if the NDA is delayed or the FDA asks for more data",
+   "Pierre Fabre milestones (up to $100.5M plus $390M commercial) and the Climb Bio dispute weigh on any sale of lonigutamab, and the FronThera approval milestone (up to $50M) falls due on first approval"
+  ],
+  "financing": "Cash, equivalents and marketable securities were $431.3M at 2026-09-30 with no borrowings (the $35.3M of operating lease liability is excluded). Q3 operating expenses were $101.0M (R&D $80.8M, G&A $20.2M) and operating cash use was $248.2M in nine months, about $83M a quarter, so cash covers about 5 quarters. The company guides cash 'into the fourth quarter of 2027', but the 10-Q says cash will not cover 12 months and states substantial doubt about going concern. A launch from about 2028 needs roughly $400M or more on top (launch spending plus continued R&D); at $4.54 that is about 88M shares, about 68% of basic shares. A $300M Cantor at-the-market program (signed 2026-03-18) has had no sales; $300M at $4.54 would be about 66M shares (51% of basic). No later financing appears on EDGAR after the January 2026 offering.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $658M, or $4.92 per diluted share (133.7M shares), against the $4.54 price, a gap of +8%, and the market pays $158M for the pipeline above cash against $228M of psoriasis rNPV in the model. That small gap is inside the error of a $600M peak sales estimate and leaves out about $20M a quarter of G&A, the pre-launch build and a roughly 51% to 68% dilution from the raise a launch needs, so the value per existing share is probably below the price."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "envudeucitinib (ESK-001), oral twice-daily TYK2 inhibitor, moderate-to-severe plaque psoriasis",
+  "reason": "Two randomized Phase 3 trials (ONWARD1 n=912, ONWARD2 n=862) met both co-primary endpoints at Week 16 (pooled PASI 75 74%, sPGA 0/1 59%, p<0.0001 versus placebo) and beat apremilast, and Alumis keeps all rights outside Japan, with the composition-of-matter patent running to 2039 and an estimated 2041 with extension. But it would be the fifth oral psoriasis option, twice daily and not clearly better than once-daily rivals, a late entrant in a crowded class, and after the lupus Phase 2b miss it is effectively a single product with a peak-sales estimate of only about $600M (our own judgment, not a company figure).",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "Once-daily rivals Icotyde (approved 2026-03-18) and Takeda's zasocitinib (FDA decision Q1 2027) reach the market first and limit share and price; Sotyktu is expected to sell only about $299M in 2026, four years after launch",
+   "Going-concern doubt and a launch raise of $400M or more at about $4.5 a share would add about 88M shares (68% of the basic count) and could force a weak partnership",
+   "The lupus Phase 2b missed overall and no second indication is funded, so value rests on one psoriasis label, and new-chemical-entity exclusivity from approval ends about 2032"
+  ],
+  "checked": true
+ },
+ "pipelinePromise": {
+  "date": "2026-12-06",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "envudeucitinib-plaque-psoriasis",
+  "drug": "envudeucitinib",
+  "indication": "Moderate-to-severe plaque psoriasis",
+  "evidence": "ONWARD1 and ONWARD2 were randomized Phase 3 trials (n=912 and n=862; 2:1:1 to envudeucitinib 40 mg twice daily, placebo or apremilast) that met both co-primary endpoints at Week 16 with p<0.0001 versus placebo: pooled PASI 75 74% and sPGA 0/1 59%, with Week 16 PASI 90 of 59.9% and 53.1% versus 4.8% and 4.3% on placebo.",
+  "vsStandard": "It beat apremilast on all PASI endpoints at Week 24 (p<0.0001), and its Week 16 PASI 75 of 74% is similar to zasocitinib's 76% and 71%. There is no head-to-head against Sotyktu or Icotyde; Icotyde showed about 55% PASI 90 at Week 16 in its own head-to-head against Sotyktu.",
+  "mechanism": "TYK2 inhibition is validated in psoriasis by the approved drug Sotyktu (deucravacitinib).",
+  "path": "The NDA is guided for submission in Q4 2026 and had not been announced as submitted as of 2026-12-06; the FDA decision is estimated for about Q4 2027 to Q1 2028 (inferred), and no designation such as priority review has been granted.",
+  "risk": "The NDA could slip or the FDA could ask for more safety data for a twice-daily regimen, since adverse event, serious event and discontinuation rates are not yet public, and the company's going-concern doubt could delay or weaken the launch.",
+  "provesIt": {
+   "event": "Alumis submits the envudeucitinib NDA for moderate-to-severe plaque psoriasis (guided for Q4 2026), with FDA acceptance estimated for about late February to mid-March 2027",
+   "date": "2026-12-31"
+  },
+  "_checkNote": "Downgraded long-term assets from Solid to Short-lived: it is a late fifth oral entrant in a crowded class, twice daily, with several weaknesses rather than one. Corrected the peak-sales attribution (our estimate, not the company's), Sotyktu's $299M (2026 consensus), the Icotyde comparison wording and the decision timing; kept the promise grade."
+ },
+ "spending": {
+  "date": "2026-12-06",
+  "checked": true,
+  "annualUSDm": 160,
+  "annualBasis": "Q3 2026 general and administrative expense was $20.2M, about $81M a year, and R&D was $80.8M (10-Q). The model already charges $250M for psoriasis and $15M for lupus development, and the record does not split the rest of R&D, so about $60M a year is assumed for research outside those two lines (A-005, lonigutamab, platform work). Pre-launch selling cost is assumed at about $50M a year from now to the 2028.25 launch (about $68M in all, or about $20M a year spread to 2030.25); after launch selling cost is already covered by the 30% share of sales kept, so it is not charged again. Total about $81M + $60M + $20M = $160M a year.",
+  "untilYear": 2030.25,
+  "untilBasis": "The lead drug is modelled to launch at 2028.25, and two years of sales are needed before they cover corporate cost, so the cost is charged to 2030.25; the company's own guidance (cash only into Q4 2027, approval about Q4 2027) is consistent with that launch date.",
+  "raiseUSDm": 315,
+  "raiseBasis": "From 2026-09-30 to 2030.25 (3.5 years) the cash need is about $265M of drug development cost already charged plus about $560M of unmodelled cost ($160M x 3.5), or about $825M, less about $80M the record supports (about $20M of Kaken milestones, itself a guess, and about $60M of early launch contribution), leaving about $745M against $431M of cash and no debt (the $35M lease is not borrowing), so a raise near $315M. This fits cash lasting about five quarters at about $83M a quarter, the going-concern warning and the $300M at-the-market program; at $4.54 it is about 69M new shares, about 53% of the basic count."
+ }
+}

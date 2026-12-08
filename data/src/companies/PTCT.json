@@ -1,0 +1,976 @@
+{
+ "ticker": "PTCT",
+ "name": "PTC Therapeutics Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Warren, New Jersey",
+ "website": "https://www.ptcbio.com",
+ "status": "independent",
+ "statusNote": "No takeover proposal, tender offer or merger found in the EDGAR 8-K list (latest 2026-11-03), the stocktitan and finviz headline lists, or the 10-Q (no material subsequent events). The board authorized a $500M share repurchase on 2026-11-03 (no purchases reported). PTC closed the ST-920 asset purchase from Sangamo on 2026-09-17.",
+ "profile": "commercial_stage",
+ "oneLiner": "Rare-disease drugmaker selling Sephience (phenylketonuria), legacy Duchenne products and a gene therapy for AADC deficiency, with votoplam (Huntington's disease) partnered to Novartis and a Fabry gene therapy (ST-920) in a rolling FDA filing.",
+ "whyOnList": "The stock at $62.05 is 38% below the $100.47 mean analyst target and 32% below its 52-week high of $90.87, after a 7% drop on the Q3 print and several 2026 guidance raises. The next 18 months test whether Sephience keeps growing past its $728M run-rate (Q4 results in Feb 2027, European pricing in H1 2027), whether the FDA accepts and approves the ST-920 Fabry filing (decision about Q3 2027), and whether the FDA will accept an accelerated path for votoplam (Type C meeting, Q1 2027).",
+ "therapeuticAreas": [
+  "Rare metabolic disease",
+  "Neurology",
+  "Neuromuscular"
+ ],
+ "market": {
+  "price": 62.05,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 5183.9,
+  "sharesBasicM": 83.544,
+  "sharesDilutedM": 88.7,
+  "sharesNote": "Basic 83,544,284 common shares from the 10-Q cover (as of 2026-10-27); single class, no ADRs, no pre-funded warrants. Diluted = basic + about 1.7M net option shares + 3.47M unvested RSUs counted in full = 88.7M. Options (10-Q Note 9): 6,553,774 outstanding at a $47.61 average strike; 875,727 are anti-dilutive per Note 8 and treated as out of the money (assumed strike about $76, in line with the 827,789 options granted in 2026 at $75.87), leaving about 5.68M in the money at about $43 average strike, or 1.7M net shares by the treasury method at $62.05. 3,469,659 RSUs (including satisfied PSUs) counted in full; 115,625 market-condition PSUs excluded. The $550M 2031 convertible (9.3042 shares per $1,000, about $107.48, 5.12M shares) is out of the money and excluded. Cash is the 2026-09-30 balance: no financing since, the $500M buyback has no reported purchases, and the $125M at-the-market program (Cantor, RBC) has $93.0M left with no shares sold in 2025 or 2026. The $111M ST-920 payment (closed 2026-09-17) is already deducted. Any buyback after 2026-10-27 is not captured.",
+  "cashUSDm": 2127.9,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 550,
+  "debtNote": "Debt is the $550.0M 0% convertible senior notes due 2031 (issued June 2026; carrying value $536.3M). They stay in debt because the conversion price of about $107.48 is far above $62.05. The $2,305.6M liability for sale of future royalties (Royalty Pharma owns the Evrysdi royalties; effective interest rate 11.0%) is excluded: the 10-Q shows it falling by non-cash royalty revenue that PTC passes through ($199.6M in 9M 2026), and Evrysdi royalties get no asset value, so counting it would penalise the same stream twice. Recourse terms were not found. Operating leases of about $99M (colleague figure, not re-verified) are excluded. The 1.5% 2026 convertibles were fully settled by 2026-09-15 (carrying value zero).",
+  "quarterlyOpexUSDm": 332.7,
+  "runwayGuidance": "10-Q: product sales, Novartis milestone payments and existing cash and marketable securities are expected to fund operations for at least the next 12 months; no going-concern doubt stated. CEO: on track for cash flow breakeven in 2026. Q3 operating expenses of $332.7M include $111.0M of acquired in-process R&D for ST-920.",
+  "ltmRevenueUSDm": 1155.6,
+  "consensusPriceTargetUSD": 100.47,
+  "analystRatingSummary": "15 analysts: 9 Strong Buy, 4 Buy, 2 Hold, 0 Sell; mean target $100.47, median $98, range $62 to $137 (stockanalysis.com, Nov 2026). Finviz shows 11 Buy and 3 Hold across 14 analysts with the same mean target."
+ },
+ "otherAssetsUSDm": 60,
+ "otherAssetsNote": "Estimate, about $60M. PTC kept a potential $150M Roche milestone payable if single-year Evrysdi sales reach $2.5B (PTC Q4 2025 release; currency and test not verified): valued at about 40% probability, discounted, about $50M, plus about $10M for up to three $20M Royalty Pharma payments (royalties above $347M in 2027, $363M in 2028, $379M in 2029; 9M 2026 royalties were $199.6M, so these are unlikely early). Evrysdi royalties themselves (about $279M LTM) belong to Royalty Pharma and carry no value. The first-pass $600M of other value is unsupported. Tegsedi and Waylivra Latin America rights sit in 'other products' ($5.9M in Q3).",
+ "thesis": {
+  "bull": [
+   "Sephience reaches the $1.5B modelled peak or the $2B+ management cites: 2,000+ patients and $182M in Q3 2026 after about 14 months, 58,000 diagnosed patients worldwide, superior Phe lowering versus sapropterin in AMPLIPHY, IP into 2039.",
+   "Ex-US rollout lifts Sephience beyond the US: Japan sales began in Q1 2026, ex-US revenue was $37M in Q3, and pricing for France, Italy and Spain is due in H1 2027 (Germany not final).",
+   "The FDA accepts the ST-920 rolling BLA on a 52-week eGFR slope and approves in 2027, giving PTC a second rare-disease launch at a $111M upfront cost.",
+   "Votoplam keeps its biomarker and cUHDRS signal into INVEST-HD (primary completion April 2030), or the FDA allows accelerated approval, pulling forward Novartis milestones (about $1.85B remaining) and a 40% US profit share.",
+   "Cash of $2.1B against $550M of 0% convertibles due 2031, 2026 cash flow breakeven guidance and a $500M buyback authorization (about 9.6% of market cap)."
+  ],
+  "bear": [
+   "US Sephience growth is past its acceleration phase: management calls it steady, durable growth, cumulative discontinuations rose to about 20% from single digits, and Q4 product revenue is guided to $220M to $250M versus $276M in Q3.",
+   "Legacy revenue is falling: Emflaza fell to $25.1M in Q3 2026 from $35.2M a year earlier on generics, and Translarna lost its EU authorization with the US NDA withdrawn; Q3's $48.5M included a Russian government order and management expects no Russia or Brazil orders in Q4.",
+   "Reported revenue overstates cash: about $279M of LTM revenue is Evrysdi royalty that goes to Royalty Pharma, and LTM GAAP net loss is $106M (Q3 loss $51.7M).",
+   "ST-920 rests on an uncontrolled 33-patient study whose eGFR slope confidence intervals include zero; the BLA is not complete, the companion diagnostic is in PMA review and no review date exists.",
+   "Votoplam's 52% slowing claim comes from 24 treated patients against a propensity-weighted external control, Huntington's disease has a long record of failed disease-modifying trials, and PTC receives only about 15% of sales on the model."
+  ],
+  "keyDebate": "Does Sephience keep compounding toward $1.5B or more of annual sales once US growth normalises and Europe is priced, or does it plateau near $1B while Emflaza, Translarna and the lost Evrysdi stream shrink the rest of the business?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-01",
+   "windowEnd": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "certainty": "fixed",
+   "event": "PTC presents at the Citi 2026 Global Healthcare Conference (9:40 a.m. ET, webcast)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Management repeats 2026 cash flow breakeven, the Q4 ST-920 filing timeline and Sephience momentum without new caution.",
+   "sourceUrl": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-to-participate-in-upcoming-investor-7z9kpqb79z1i.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "PTC completes the rolling BLA submission for ST-920 (Fabry gene therapy) for accelerated approval; priority review requested",
+   "assetId": "st-920-fabry",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "Submission completed by year end with the CMC module in and no FDA request for new data.",
+   "sourceUrl": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-third-quarter-2kmv00k4wcju.html"
+  },
+  {
+   "date": "2027-01-29",
+   "windowEnd": "2027-02-05",
+   "dateLabel": "Late Jan to early Feb 2027",
+   "certainty": "estimated",
+   "event": "Roche reports full-year 2026 Evrysdi sales; PTC gets a $150M milestone if a single year reaches $2.5B (Roche date and currency of the test not verified; 9M 2026 sales about CHF 1,470M)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Evrysdi 2026 sales at or above the milestone threshold, triggering $150M to PTC.",
+   "sourceUrl": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-fourth-7ifksc2ll7hc.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Type C FDA meeting on votoplam Phase 2 data and a possible accelerated approval path (moved from 2H 2026 to Q1 2027 because of FDA scheduling)",
+   "assetId": "votoplam-huntingtons",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "FDA says huntingtin lowering plus cUHDRS data can support an accelerated approval filing, or accepts an INVEST-HD interim as the basis.",
+   "sourceUrl": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-third-quarter-2kmv00k4wcju.html"
+  },
+  {
+   "date": "2027-02-20",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Feb to Mar 2027",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the ST-920 BLA (acceptance and priority review), about 60 days after submission is complete",
+   "assetId": "st-920-fabry",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "BLA accepted with priority review and a PDUFA date in Q3 2027, no advisory committee.",
+   "sourceUrl": "https://www.stocktitan.net/news/PTCT/ptc-completes-acquisition-of-st-920-fabry-disease-gene-h7y270uhbz6t.html"
+  },
+  {
+   "date": "2027-02-22",
+   "windowEnd": "2027-02-26",
+   "dateLabel": "Late Feb 2027",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results and 2027 guidance (Q4 2025 results came 2026-02-19; the 2027 date is not announced)",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Q4 product revenue at or above the top of the implied $220M to $250M range, Sephience above $190M, cash flow breakeven confirmed and 2027 revenue guidance at or above the $1.43B consensus (seed-note figure, not re-verified).",
+   "sourceUrl": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-fourth-7ifksc2ll7hc.html"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Sephience pricing decisions in France, Italy and Spain (moved to H1 2027); German price still not final",
+   "assetId": "sepiapterin-pku",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Reimbursement at prices close to the German level, so ex-US sales grow beyond the $37M Q3 run-rate.",
+   "sourceUrl": "https://finviz.com/news/412360/ptc-therapeutics-crushes-estimates-and-lifts-guidance-again-as-sephience-scales-but-implied-q4-step-down-and-slower-us-growth-temper-the-beat"
+  },
+  {
+   "date": "2027-05-01",
+   "windowEnd": "2027-05-01",
+   "dateLabel": "1 May 2027",
+   "certainty": "fixed",
+   "event": "Competitor: FDA target action date for uniQure's AMT-130 gene therapy in Huntington's disease (accelerated approval BLA, priority review; advisory committee tentatively planned)",
+   "assetId": "votoplam-huntingtons",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "For PTC, a complete response letter keeps votoplam the lead disease-modifying candidate; an approval sets an accelerated approval precedent for Huntington's data against external controls.",
+   "sourceUrl": "https://www.stocktitan.net/news/QURE/"
+  },
+  {
+   "date": "2027-05-06",
+   "windowEnd": "2027-05-07",
+   "dateLabel": "Early May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: Sephience sales and patient count (Q1 2026 results came 2026-05-07)",
+   "assetId": "sepiapterin-pku",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Sephience Q1 revenue above $195M with patients above 2,300 and discontinuations flat.",
+   "sourceUrl": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-first-quarter-8snqxym4zggn.html"
+  },
+  {
+   "date": "2027-07-29",
+   "windowEnd": "2027-07-30",
+   "dateLabel": "Late Jul 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results (Q2 2026 results came 2026-07-30)",
+   "assetId": "sepiapterin-pku",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Sephience above $210M with ex-US above $50M.",
+   "sourceUrl": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-second-q9mkyt115ixp.html"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027",
+   "certainty": "estimated",
+   "event": "FDA decision on the ST-920 BLA (accelerated approval): assumes submission complete in Dec 2026 and 8-month priority review; PDUFA date not disclosed. Approval triggers an $80M milestone to Sangamo",
+   "assetId": "st-920-fabry",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Accelerated approval on the STAAR eGFR slope with no controlled confirmatory trial required up front and a label not limited to a narrow antibody-negative group.",
+   "sourceUrl": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-third-quarter-2kmv00k4wcju.html"
+  },
+  {
+   "date": "2027-10-28",
+   "windowEnd": "2027-10-29",
+   "dateLabel": "Late Oct 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results (Q3 2026 results came 2026-10-29)",
+   "assetId": "sepiapterin-pku",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Sephience above $225M and ST-920 launch plans on track.",
+   "sourceUrl": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-third-quarter-2kmv00k4wcju.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 2027",
+   "certainty": "estimated",
+   "event": "First commercial ST-920 treatments and sales, if approved (approval date plus about one quarter)",
+   "assetId": "st-920-fabry",
+   "type": "Launch",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "First infusions in Q4 2027 and a clear count of treatment centres and eligible antibody-negative patients.",
+   "sourceUrl": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-third-quarter-2kmv00k4wcju.html"
+  },
+  {
+   "date": "2028-02-24",
+   "windowEnd": "2028-02-25",
+   "dateLabel": "Late Feb 2028",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2027 results and 2028 guidance",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "2027 total revenue near or above the $1.43B consensus (seed-note figure) and 2028 guidance toward the $1.6B consensus (seed-note figure).",
+   "sourceUrl": "https://stockanalysis.com/stocks/ptct/forecast/"
+  },
+  {
+   "date": "2028-05-04",
+   "windowEnd": "2028-05-05",
+   "dateLabel": "Early May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results",
+   "assetId": "sepiapterin-pku",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Sephience above $250M a quarter (about $1B annualised).",
+   "sourceUrl": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-first-quarter-8snqxym4zggn.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "sepiapterin-pku",
+   "drug": "sepiapterin",
+   "brand": "Sephience",
+   "codes": "PTC923",
+   "indication": "Phenylketonuria (PKU): US label is sepiapterin-responsive PKU, age 1 month and older; EU and Japan labels cover all ages and severities",
+   "modality": "small molecule",
+   "target": "Phenylalanine hydroxylase (PAH) via BH4 cofactor pathway",
+   "mechanism": "Oral precursor of the PAH cofactor tetrahydrobiopterin (BH4) that also acts as a pharmacological chaperone.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the EC (June 2025), FDA (July 2025; label revised April 2026), Japan (2025.12.22) and Brazil (Feb 2026); Q3 2026 revenue $181.9M (US $144.8M, ex-US $37.1M), up over 20% from Q2, with 2,000+ patients on therapy at 2026-09-30.",
+   "designations": "Unverified: neither the Japan press release nor the DailyMed label states orphan or other designations.",
+   "rights": "PTC owns worldwide rights. It owes former Censa holders net-sales milestones ($30.0M and $50.0M already triggered in 2026; further about $90M payments at aggregate net sales of $3.0B to $11.0B per the 10-Q) and small royalties ($4.1M accrued in 9M 2026).",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned rare-disease drug: guide 60-70%. I take 60%: about 20% of Q3 sales were ex-US at lower prices, and royalties and Censa milestones take about 2 points (royalties about 0.9% of sales, $4.1M on $458M; remaining milestones of about $80M plus up to about $450M spread over cumulative sales). 60% pre-tax operating margin on worldwide sales.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Patients x net price: about 4,100 patients (about 7% of 58,000 diagnosed worldwide, company figure) at a blended net price near $365K a year (Q3 revenue of $182M x 4 over 2,000 patients) gives about $1.5B. The US label is limited to sepiapterin-responsive patients (66% responded in the label's open-label part), which the first-pass 10% of all 58,000 ignored. Management cites $2B+; seed-note consensus total revenue of $1.99B in 2030 and $2.39B in 2032 could not be re-verified (stockanalysis hides 2027+). First-pass $1,700M lowered to $1,500M.",
+   "currentAnnualSalesUSDm": 727.5,
+   "launchYear": 2025.6,
+   "yearsToPeak": 5,
+   "loeYear": 2039,
+   "loeBasis": "Company presentation (2026.10.29): intellectual property runs into 2039. New chemical entity exclusivity from the July 2025 approval would end about July 2030, earlier than the patents (assumption, not verified). Patent numbers not verified.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US, EU and Japan and selling at a $728M run-rate; no approval risk. Commercial risk is carried in peak sales.",
+   "keyTrial": "APHENITY (NCT05099640, Phase 3): part 1 open-label n=157, part 2 double-blind placebo-controlled n=98 randomised (49 versus 49), 6 weeks. AMPLIPHY (Phase 3 crossover versus sapropterin); patient number not verified.",
+   "efficacy": "APHENITY part 2: adjusted mean blood Phe change -415.8 umol/L versus -19.9 on placebo at weeks 5-6 (-62.8% versus +1.4%); 66% of part 1 patients had a Phe fall of 30% or more (US label). AMPLIPHY: Phe fell 437.0 umol/L versus 256.6 on BH4 (70.3% greater reduction, p<0.0001); 69% reached the age-adjusted protein recommended daily allowance (company presentation, 2026.10.29).",
+   "safety": "US label (revised 2026.04): warnings for increased bleeding, hypophenylalaninemia (5% of children, none of adults) and a levodopa interaction; no contraindications. Common adverse reactions at 7% or less: diarrhea and headache 7%, abdominal pain 5%. Cumulative commercial discontinuations about 20% by Q3 2026 per management.",
+   "evidenceGaps": "Persistence: discontinuations rose from single digits to about 20% in a year. Ex-US prices unknown until Germany, France, Italy and Spain finalise. No head-to-head data against Palynziq; AMPLIPHY patient numbers not retrieved.",
+   "nextCatalyst": "Q4 and full-year 2026 results, late Feb 2027 (estimated 2027-02-22); Q4 product revenue across all products implied at $220M to $250M.",
+   "competition": "Palynziq (BioMarin, injectable) and sapropterin (Kuvan and generics) are the standard of care, with diet as the main comparator. Otsuka's oral repinatrabit (JNT-517) is in Phase 3 (NCT06971731, n=120, primary completion March 2028 estimated; ClinicalTrials.gov).",
+   "categoryName": "Phenylketonuria",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Palynziq (BioMarin), Kuvan/sapropterin (BioMarin and generics), Javygtor (Cycle Pharmaceuticals), repinatrabit/JNT-517 (Otsuka), Sephience (PTC)",
+   "risks": [
+    "US growth normalising: management calls it steady growth, with Q4 product revenue guided below Q3.",
+    "Rising discontinuations (about 20% cumulative).",
+    "Low prices or delays in European reimbursement (Germany not final, France, Italy and Spain slipped to H1 2027).",
+    "Generic sapropterin and Otsuka's oral Phase 3 candidate cap pricing."
+   ],
+   "sources": [
+    {
+     "name": "PTC Q3 2026 results press release",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-third-quarter-2kmv00k4wcju.html"
+    },
+    {
+     "name": "PTC corporate presentation (8-K Ex. 99.2)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120200/tmb-ex99d2.htm"
+    },
+    {
+     "name": "Sephience DailyMed label (PTC)",
+     "date": "2026.04.28",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32ac719c-49f0-4105-9c46-18c19583a5c2"
+    },
+    {
+     "name": "10-Q commitments note (Censa terms)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120223/R14.htm"
+    },
+    {
+     "name": "Sephience Japan approval press release",
+     "date": "2025.12.22",
+     "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-announces-approval-of-sephience-tm-sepiapterin-for-6cad9u40a18n.html"
+    },
+    {
+     "name": "Earnings Whispers on Q3 print (Q4 step-down, discontinuations, pricing timing)",
+     "date": "2026.10.29",
+     "url": "https://finviz.com/news/412360/ptc-therapeutics-crushes-estimates-and-lifts-guidance-again-as-sephience-scales-but-implied-q4-step-down-and-slower-us-growth-temper-the-beat"
+    },
+    {
+     "name": "ClinicalTrials.gov JNT-517 studies (Otsuka)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=JNT-517&pageSize=10&fields=NCTId,BriefTitle,Phase,OverallStatus,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName"
+    }
+   ]
+  },
+  {
+   "id": "votoplam-huntingtons",
+   "drug": "votoplam",
+   "brand": "",
+   "codes": "PTC518",
+   "indication": "Huntington's disease (early symptomatic)",
+   "modality": "small molecule",
+   "target": "HTT pre-mRNA splicing (lowers huntingtin protein)",
+   "mechanism": "Oral splicing modifier that lowers total huntingtin (tHTT) protein in blood and brain.",
+   "stage": "Phase 3",
+   "stageDetail": "Novartis-sponsored Phase 3 INVEST-HD (NCT07326709, n=770 estimated, 3:2 votoplam 10 mg versus placebo, primary endpoint cUHDRS at Month 36) started 2026-03-24, primary completion 2030-04-02 (estimated); first patient dosed triggered a $50M milestone recorded in Q2 2026.",
+   "designations": "Unverified.",
+   "rights": "Licensed to Novartis (closed Jan 2025): Novartis develops, manufactures and sells. PTC gets a 40% share of US profits and losses, tiered double-digit royalties on ex-US sales and up to $1.9B of milestones ($50M received, about $1.85B left).",
+   "econType": "mixed",
+   "netMarginPct": 15,
+   "econNote": "Assume US is 60% of sales. Novartis US operating margin about 45%, so PTC's 40% share is 18% of US sales. Ex-US royalty assumed 12% (tiers not disclosed). Blend: 0.6 x 18% + 0.4 x 12% = 15.6%, rounded to 15%.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Own estimate, no consensus found: about 12,000 treated early-stage patients (roughly 40,000 early symptomatic patients across the US, EU and Japan x 30% penetration) x $125K net price. Worldwide end-market sales booked by Novartis.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Carried from the draft; patent expiry not verified (a patent-term extension could add years).",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 1850,
+   "posNextCatalystPct": 42,
+   "posApprovalPct": 38,
+   "posBaseRatePct": 50,
+   "posRationale": "Phase 3 base rate about 50%. Adjusted down: efficacy evidence is an external propensity-weighted comparison (24 patients on 10 mg versus 73 natural-history controls, no p-values) and Huntington's disease has a poor record of failed disease-modifying trials. Adjusted up: dose-dependent tHTT lowering, NfL below baseline, oral dosing and Novartis funding a 770-patient trial. A biomarker accelerated approval is possible but not assumed.",
+   "keyTrial": "INVEST-HD, Phase 3, n=770, randomized 3:2 votoplam 10 mg versus placebo, early symptomatic HD, primary endpoint cUHDRS change at Month 36 (NCT07326709; 117 sites in 27 countries per ClinicalTrials.gov).",
+   "efficacy": "PIVOT-HD Phase 2 (n=159, NCT05358717) met its blood tHTT lowering endpoint at Week 12. At Month 24 in Stage 2, cUHDRS progression was 52% slower at 10 mg (n=24) and 28% slower at 5 mg (n=21) versus 73 propensity-weighted natural-history controls; NfL stayed below baseline. No p-values reported.",
+   "safety": "No new adverse event signals at 24 months at either dose or stage and no treatment-related NfL increases (company, 2026.04.28). Event rates were not disclosed.",
+   "evidenceGaps": "Clinical benefit rests on a small external-control comparison with no concurrent placebo; Stage 3 showed only potential signals with no numbers. FDA view on accelerated approval is unknown until the Q1 2027 Type C meeting.",
+   "nextCatalyst": "Type C FDA meeting on Phase 2 data and accelerated approval path, Q1 2027 (guided); INVEST-HD primary completion April 2030 (estimated).",
+   "competition": "uniQure's AMT-130 gene therapy has a 1 May 2027 FDA action date (BLA accepted with priority review) after its 48-month primary cUHDRS endpoint missed significance (p=0.144, 12 patients). Roche's tominersen (GENERATION HD2 Phase 2 completed May 2026, results not retrieved), Skyhawk's oral SKY-0515 (Phase 2/3, n=120, primary completion May 2027) and Prilenia's pridopidine (Phase 3, n=400) are other late-stage candidates; Ingrezza and Austedo treat chorea only. Votoplam is the most advanced oral huntingtin-lowering drug, with Skyhawk's oral candidate close behind.",
+   "categoryName": "Huntington's disease: disease-modifying therapies",
+   "categoryArea": "Neurology",
+   "categoryComparators": "AMT-130 (uniQure), tominersen (Roche), SKY-0515 (Skyhawk), WVE-003 (Wave), pridopidine (Prilenia), Ingrezza (Neurocrine), Austedo (Teva)",
+   "risks": [
+    "INVEST-HD misses on cUHDRS at Month 36 (decision around 2030).",
+    "FDA rejects accelerated approval on tHTT data in Q1 2027.",
+    "PTC's cut is small (about 15% of sales on the model); the split of the $1.85B milestones between development and sales is not disclosed.",
+    "Loss-of-exclusivity year (2041) is unverified."
+   ],
+   "sources": [
+    {
+     "name": "PIVOT-HD Month 24 results press release",
+     "date": "2026.04.28",
+     "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-reports-positive-topline-results-from-month-24-b614epk69yl1.html"
+    },
+    {
+     "name": "Novartis license and collaboration press release (40/60 US profit share)",
+     "date": "2024.12.02",
+     "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-enters-into-a-global-license-and-collaboration-wzx74qk5k1q6.html"
+    },
+    {
+     "name": "10-Q revenue recognition note (milestones received, Roche terms)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120223/R19.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov INVEST-HD NCT07326709",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07326709"
+    },
+    {
+     "name": "PTC corporate presentation (cohort sizes)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120200/tmb-ex99d2.htm"
+    },
+    {
+     "name": "uniQure headlines (AMT-130 BLA, 1 May 2027 action date)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/QURE/"
+    }
+   ]
+  },
+  {
+   "id": "st-920-fabry",
+   "drug": "isaralgagene civaparvovec",
+   "brand": "",
+   "codes": "ST-920",
+   "indication": "Fabry disease (adults)",
+   "modality": "gene therapy",
+   "target": "GLA gene (alpha-galactosidase A) via AAV2/6",
+   "mechanism": "One-time AAV gene therapy that delivers a working GLA gene so the liver and other tissues make the missing alpha-galactosidase A enzyme.",
+   "stage": "Phase 3",
+   "stageDetail": "Rolling BLA for accelerated approval in progress (nonclinical and clinical modules in); PTC expects to complete the CMC module and the filing in Q4 2026, with potential approval and launch in 2027. Asset closed 2026-09-17 from Sangamo's bankruptcy auction. Registrational-type data come from the completed Phase 1/2 STAAR study (NCT04046224).",
+   "designations": "FDA Orphan, Fast Track and RMAT; EMA orphan and PRIME eligibility; UK ILAP. Priority review requested, not yet granted.",
+   "rights": "PTC owns it worldwide after the asset purchase from Sangamo and owes up to $100M in contingent milestones ($80M on accelerated approval, $20M on full approval). Companion antibody diagnostic is in FDA device (PMA) review.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Wholly owned gene therapy: guide 35-50%. I take 40% because manufacturing cost is high and one-time therapies need specialist centres. No royalties beyond the milestones counted in remaining cost. 40% pre-tax of worldwide sales.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "Own estimate, no consensus found: about 180 patients a year x about $2.5M one-time net price. Context: about 11,000 affected people in the US (company); eligibility is limited by the antibody screen; Fabry treatments are a market of more than $2B a year (BioPharma Dive, 2026.08.13, not re-opened).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.9,
+   "yearsToPeak": 5,
+   "loeYear": 2039.6,
+   "loeBasis": "12 years of biologic exclusivity from an assumed August 2027 approval; patents not reviewed.",
+   "remainingDevCostUSDm": 130,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed-to-approval base rate about 90%. Adjusted down to 55% for a contested dataset: an uncontrolled 33-patient study whose eGFR slope confidence intervals include zero, an incomplete BLA (CMC module pending) and a companion diagnostic still in PMA review. Up: FDA reiterated in October 2025 that the 52-week eGFR slope may serve as the primary basis for accelerated approval. The next catalyst figure (90%) is for the BLA filing acceptance.",
+   "keyTrial": "STAAR (NCT04046224), Phase 1/2, open-label dose-escalation plus expansion cohorts, 36 enrolled and 33 dosed, followed 52 weeks; completed 2025-04-10.",
+   "efficacy": "Annualised eGFR slope +1.965 mL/min/1.73m2 per year at 52 weeks (95% CI -0.153 to 4.083, n=32) and +1.747 at 104 weeks (95% CI -0.106 to 3.601, n=19); no comparator, no p-value. Enzyme activity stayed elevated for up to 4.5 years in the longest-treated patient (Sangamo, 2026.03.30).",
+   "safety": "All 33 dosed patients had at least one treatment-emergent adverse event; related events occurred in 23 of 26 expansion-cohort patients and none in the dose-escalation groups; 4 patients had serious events (ClinicalTrials.gov; one sepsis case in the 1.58e13 vg/kg cohort); no discontinuations. The colleague's stroke cases and no-death statement were not re-verified. No routine immunosuppression required (company).",
+   "evidenceGaps": "No control arm; confidence intervals include zero; the 104-week data covers 19 patients; serious event details and relatedness not retrieved; the FDA has not confirmed a review date; STAAR dose levels differ between sections of the ClinicalTrials.gov record.",
+   "nextCatalyst": "Complete the BLA in Q4 2026; FDA filing decision about Feb 2027; FDA action about Q3 2027 (estimated).",
+   "competition": "Enzyme replacement (Fabrazyme from Sanofi, Elfabrio from Chiesi and Protalix) and the oral chaperone Galafold (Amicus) hold the market. Venglustat (Sanofi) has Phase 3 trials with primary completions in 2025 and 2026 (results not retrieved); gene therapies 4D-310 (4D Molecular) and AMT-191 (uniQure) are in Phase 1/2 (ClinicalTrials.gov). Approved-drug competitor list from memory, unverified.",
+   "categoryName": "Fabry disease",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Fabrazyme (Sanofi), Elfabrio (Chiesi/Protalix), Galafold (Amicus), Replagal (Takeda), venglustat (Sanofi), 4D-310 (4D Molecular), AMT-191 (uniQure)",
+   "risks": [
+    "FDA declines accelerated approval on eGFR slope or asks for a controlled trial.",
+    "Small treatable population after antibody screening; slow centre uptake.",
+    "Companion diagnostic delay holds up launch.",
+    "CMC module completion and manufacturing readiness."
+   ],
+   "sources": [
+    {
+     "name": "PTC ST-920 acquisition press release",
+     "date": "2026.08.12",
+     "url": "https://www.stocktitan.net/news/PTCT/ptc-to-expand-rare-disease-portfolio-with-acquisition-of-bla-stage-jewzdkupp9d1.html"
+    },
+    {
+     "name": "PTC completes ST-920 acquisition",
+     "date": "2026.09.21",
+     "url": "https://www.stocktitan.net/news/PTCT/ptc-completes-acquisition-of-st-920-fabry-disease-gene-h7y270uhbz6t.html"
+    },
+    {
+     "name": "10-Q Note 3 Acquisitions (closing 2026-09-17, terms)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120223/R10.htm"
+    },
+    {
+     "name": "Sangamo Q4 2025 results (STAAR eGFR data, FDA position, companion diagnostic)",
+     "date": "2026.03.30",
+     "url": "https://www.stocktitan.net/news/SGMO/sangamo-therapeutics-reports-recent-business-highlights-and-fourth-q8szwy6mfz5o.html"
+    },
+    {
+     "name": "ClinicalTrials.gov STAAR NCT04046224",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT04046224"
+    },
+    {
+     "name": "PTC Q3 2026 results press release",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-third-quarter-2kmv00k4wcju.html"
+    }
+   ]
+  },
+  {
+   "id": "vatiquinone-friedreich-ataxia",
+   "drug": "vatiquinone",
+   "brand": "",
+   "codes": "PTC743, EPI-743",
+   "indication": "Friedreich's ataxia (age 7 and older)",
+   "modality": "small molecule",
+   "target": "15-lipoxygenase (ferroptosis pathway)",
+   "mechanism": "Oral inhibitor of 15-lipoxygenase meant to reduce oxidative stress and ferroptosis in neurons.",
+   "stage": "Phase 3",
+   "stageDetail": "FDA issued a complete response letter in August 2025 (NDA submitted Dec 2024, accepted Feb 2025) after the 72-week MOVE-FA trial missed its primary endpoint. PROVE-FA, an open-label study with a matched FACOMS natural-history control (about 120 patients aged 7 to 21; primary endpoint mFARS change at 24 months), began in Q3 2026 to support NDA resubmission.",
+   "designations": "Unverified (orphan status not re-checked).",
+   "rights": "PTC owns worldwide rights. It owes BioElectron up to $200M of contingent milestones, none achieved (10-Q Note 11; payable in cash or stock).",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned rare-disease drug, guide 60-70%; I take 60% for a smaller ataxia market with a branded competitor already on sale. The up to $200M BioElectron milestones are not in the margin or remaining cost; if paid they would erase most of the line's value. 60% pre-tax of worldwide sales.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "Own estimate: roughly 5,000 US and 6,000 EU/Japan patients, about 12% on therapy at about $250K net, set below Biogen's Skyclarys because vatiquinone's benefit is unproven in a controlled trial. No consensus found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.2,
+   "yearsToPeak": 5,
+   "loeYear": 2037.9,
+   "loeBasis": "New chemical entity exclusivity 5 years plus orphan exclusivity 7 years from an assumed late-2030 approval; patents not verified.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 50,
+   "posRationale": "Phase 3 base rate about 50%. Cut to 25% because the randomized MOVE-FA missed its primary endpoint, the FDA already rejected the filing, and the new study is open-label against an external natural-history control that the FDA said in December 2025 could suffice. Up slightly: the long-term extension shows a consistent mFARS benefit versus FACOMS controls.",
+   "keyTrial": "PROVE-FA, Phase 3 open-label, n about 120 aged 7 to 21, matched FACOMS natural-history control, primary endpoint mFARS change at 24 months. Prior trial: MOVE-FA (NCT05515536, Phase 3, n=130, placebo-controlled).",
+   "efficacy": "MOVE-FA (72 weeks) missed the primary total mFARS endpoint; the upright stability subscore showed 42% slowing (p=0.021). Long-term extension versus FACOMS controls: 4.8-point mFARS benefit at 2 years and 50% slowing at 3 years (both p<0.0001).",
+   "safety": "No clinical hold or boxed warning found in the 10-Q or presentation; adverse event rates were not retrieved (unverified).",
+   "evidenceGaps": "No positive randomized primary endpoint; the FDA has not agreed that an open-label external-control design is sufficient; data not expected before about 2028-2029.",
+   "nextCatalyst": "PROVE-FA enrolment update; 24-month data not before about H2 2028 (outside the catalyst window).",
+   "competition": "Biogen's Skyclarys (omaveloxolone) is the approved FA drug (from memory, unverified). Larimar's nomlabofusp has a Phase 3 (NCT07778836, n=150, primary completion July 2029 estimated); Design Therapeutics' DT-216P2 is earlier (from memory). Vatiquinone has weaker controlled evidence than Skyclarys.",
+   "categoryName": "Friedreich's ataxia",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Skyclarys (Biogen), nomlabofusp (Larimar), DT-216P2 (Design Therapeutics), vatiquinone (PTC)",
+   "risks": [
+    "FDA rejects an external-control design after the CRL.",
+    "PROVE-FA shows no benefit versus natural history.",
+    "Skyclarys entrenched before a launch in about 2031.",
+    "Cash cost of about $80M plus up to $200M of BioElectron milestones, with no revenue before 2031."
+   ],
+   "sources": [
+    {
+     "name": "PTC corporate presentation (MOVE-FA and PROVE-FA)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120200/tmb-ex99d2.htm"
+    },
+    {
+     "name": "10-Q company note (CRL August 2025, PROVE-FA)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120223/R8.htm"
+    },
+    {
+     "name": "10-Q Note 11 commitments (BioElectron milestones)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120223/R14.htm"
+    },
+    {
+     "name": "PTC Q4 2025 results (December 2025 Type C meeting)",
+     "date": "2026.02.19",
+     "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-fourth-7ifksc2ll7hc.html"
+    },
+    {
+     "name": "ClinicalTrials.gov vatiquinone studies",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=vatiquinone&pageSize=20"
+    }
+   ]
+  },
+  {
+   "id": "kebilidi-aadc-deficiency",
+   "drug": "eladocagene exuparvovec",
+   "brand": "Kebilidi (US), Upstaza (EU)",
+   "codes": "PTC-AADC",
+   "indication": "AADC deficiency",
+   "modality": "gene therapy",
+   "target": "DDC gene (aromatic L-amino acid decarboxylase)",
+   "mechanism": "One-time AAV gene therapy infused into the brain that restores AADC enzyme and dopamine production.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the EEA (July 2022), UK (Nov 2022) and US (Nov 2024, accelerated approval; label updated June 2026). Q3 2026 revenue $14.6M (US $4.0M, ex-US $10.6M); 9M 2026 $35.3M versus $36.3M a year earlier.",
+   "designations": "Orphan; US accelerated approval. The priority review voucher PTC sold for $150M in 2024 is a colleague figure, not re-verified.",
+   "rights": "Wholly owned by PTC worldwide. 10-Q: up to $50M of remaining Agilis sales milestones (company views as remote) and royalties on Upstaza/Kebilidi revenue at an undisclosed rate; the 2% to 6% Agilis royalty in the 10-Q applies to the FA and Angelman products, not Kebilidi.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Gene therapy guide 35-50%; I take 42% for the tiny patient pool, neurosurgical centre costs and an undisclosed royalty. Pre-tax of worldwide sales.",
+   "peakSalesUSDm": 80,
+   "peakSalesBasis": "Own estimate: 9M 2026 annualised is about $47M and flat year on year despite the US launch; assume about $80M as more countries open. No consensus found. First-pass $120M lowered.",
+   "currentAnnualSalesUSDm": 58.2,
+   "launchYear": 2024.9,
+   "yearsToPeak": 5,
+   "loeYear": 2036.9,
+   "loeBasis": "12 years of biologic exclusivity from the November 2024 US approval. launchYear is the US launch; EU sales began earlier (date unverified).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US, EU and UK; no approval risk. The US accelerated approval may require confirmatory data, a continuing-approval risk not modelled.",
+   "keyTrial": "Study 1 (NCT04903288): single-arm open-label, 13 children (median age 2.8 years) versus 43 untreated natural-history patients (US label).",
+   "efficacy": "At Week 48, 8 of 12 assessed patients (67%) achieved a new gross motor milestone versus none of 43 natural-history patients (US label).",
+   "safety": "US label warnings: procedural complications (respiratory and cardiac arrest within 24 hours of neurosurgery, CSF leak, intracranial bleeding, infection) and dyskinesia (77% of patients, all within 3 months, 2 hospitalised). Other common reactions: pyrexia 38%, hypotension 31%, anemia 31%. No boxed warning found.",
+   "evidenceGaps": "Tiny uncontrolled dataset; confirmatory trial may be required for the US accelerated approval; US uptake is small ($4.0M in Q3).",
+   "nextCatalyst": "No dated event; revenue shown in each quarterly print.",
+   "competition": "No approved competing gene therapy; patients otherwise use symptomatic dopamine-pathway drugs. The market is only a few hundred diagnosed patients (colleague estimate, unverified).",
+   "categoryName": "AADC deficiency",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Kebilidi/Upstaza (PTC); no other approved disease-modifying therapy",
+   "risks": [
+    "Very small patient pool and lumpy quarterly sales.",
+    "Revenue flat to down year on year (Q3 $14.6M versus $15.7M).",
+    "Possible confirmatory-study requirement in the US."
+   ],
+   "sources": [
+    {
+     "name": "10-Q net product revenue by product",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120223/R65.htm"
+    },
+    {
+     "name": "10-Q company note (approvals)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120223/R8.htm"
+    },
+    {
+     "name": "10-Q Note 11 commitments (Agilis terms)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120223/R14.htm"
+    },
+    {
+     "name": "Kebilidi DailyMed label",
+     "date": "2026.06.18",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d6a6401-c6b5-4f29-af11-67707d249482"
+    }
+   ]
+  },
+  {
+   "id": "translarna-nmdmd",
+   "drug": "ataluren",
+   "brand": "Translarna",
+   "codes": "PTC124",
+   "indication": "Nonsense mutation Duchenne muscular dystrophy",
+   "modality": "small molecule",
+   "target": "Ribosomal readthrough of premature stop codons",
+   "mechanism": "Oral drug that lets ribosomes read through nonsense mutations so some full-length dystrophin is made.",
+   "stage": "Approved",
+   "stageDetail": "Not FDA-approved: US NDA resubmission withdrawn 2026-02-12. The EC did not renew the EEA conditional authorization (March 2025), with country-level access continuing; approvals remain in some non-EEA countries. Q3 2026 revenue $48.5M (including a Russian government purchase order), 9M 2026 $149.7M, all international.",
+   "designations": "None current.",
+   "rights": "PTC owns it; sold ex-US through national access programs and non-EEA approvals. The 10-Q notes royalty obligations on Translarna revenue (rate not disclosed).",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned, mature product with government and named-patient pricing; 55% pre-tax of worldwide sales, below the 60-70% rare-disease guide because of distributor and tender discounts and an undisclosed royalty.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "Forward-looking normalised level, below the reported Q3 run-rate of $194M and the 9M 2026 annualised $200M: Q4 2025 was $39.0M (x4 = $156M) and management expects no Russia or Brazil orders in Q4 2026. The historical peak was higher ($321M in 2024).",
+   "currentAnnualSalesUSDm": 194,
+   "launchYear": 2014.9,
+   "yearsToPeak": 1,
+   "loeYear": 2027.5,
+   "loeBasis": "No patent cliff; assumption that the EU authorization loss and country-by-country access closures run sales off by 2027 to 2028. Not a US exclusivity date, as there is no US sale.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Still sold in approved or access territories; no new approval sought. Revenue risk is carried in the erosion assumption.",
+   "keyTrial": "Study 041, Phase 3 randomized, n=359 (colleague figure, not re-verified); not the basis for any current approval decision.",
+   "efficacy": "The FDA said in February 2026 that the NDA data were unlikely to meet its threshold of substantial evidence of effectiveness (PTC press release, 2026.02.12).",
+   "safety": "Not reviewed this session.",
+   "evidenceGaps": "Efficacy never confirmed in a controlled trial accepted by the FDA or the EC; US filing withdrawn.",
+   "nextCatalyst": "No dated event; watch quarterly sales as access programs close.",
+   "competition": "Duchenne treatments have moved to gene therapy (Elevidys), exon skippers and steroid alternatives (Agamree, Duvyzat), so ataluren has lost its pricing basis in the EU (competitor list from memory, unverified).",
+   "categoryName": "Duchenne muscular dystrophy: nonsense mutation read-through",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Elevidys (Sarepta), Agamree (Santhera/Catalyst), Duvyzat (Italfarmaco), Emflaza (PTC), exon-skipping drugs (Sarepta, NS Pharma)",
+   "risks": [
+    "EU access programs end faster than modelled.",
+    "One-off government orders fade (Q3 included a Russian order).",
+    "Sales-allowance adjustments (Q4 2025 had a $98.6M life-to-date French allowance)."
+   ],
+   "sources": [
+    {
+     "name": "PTC Translarna regulatory update",
+     "date": "2026.02.12",
+     "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-regulatory-update-on-translarna-e6hyyefpp1cy.html"
+    },
+    {
+     "name": "10-Q net product revenue by product",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120223/R65.htm"
+    },
+    {
+     "name": "PTC Q4 2025 results press release",
+     "date": "2026.02.19",
+     "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-fourth-7ifksc2ll7hc.html"
+    }
+   ]
+  },
+  {
+   "id": "emflaza-dmd",
+   "drug": "deflazacort",
+   "brand": "Emflaza",
+   "codes": "",
+   "indication": "Duchenne muscular dystrophy (age 2 and older)",
+   "modality": "small molecule",
+   "target": "Glucocorticoid receptor",
+   "mechanism": "Oral corticosteroid that slows muscle weakness in Duchenne muscular dystrophy.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the US; generic competition ongoing, with a new generic cutting prices in Q4 2026 (management). Q3 2026 revenue $25.1M versus $35.2M a year earlier; 9M 2026 $71.2M.",
+   "designations": "None current.",
+   "rights": "Wholly owned by PTC; US only. The 10-Q notes royalty obligations on Emflaza revenue (rate not disclosed).",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Mature wholly owned product facing generics: 50% pre-tax of worldwide (US) sales.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "Q3 2026 revenue of $25.1M x 4 = $100M, itself falling year on year (Q1 $21.5M, Q2 $24.6M, Q3 $25.1M versus $119.3M in 9M 2025 against $71.2M in 9M 2026); management flags sharp Q4 price erosion.",
+   "currentAnnualSalesUSDm": 100.4,
+   "launchYear": 2017.1,
+   "yearsToPeak": 1,
+   "loeYear": 2026,
+   "loeBasis": "US exclusivity has already ended and generics are on the market (exact generic entry date not found).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and on sale; the risk is erosion, modelled through loeYear.",
+   "keyTrial": "Not applicable (marketed since 2017).",
+   "efficacy": "Not applicable.",
+   "safety": "Not reviewed this session.",
+   "evidenceGaps": "Pace of price erosion from the newest generic.",
+   "nextCatalyst": "Q4 2026 results, late Feb 2027, will show the effect of the new generic.",
+   "competition": "Generic deflazacort is on the market. Branded alternatives include Agamree (vamorolone) and Duvyzat (givinostat), and Elevidys gene therapy.",
+   "categoryName": "Duchenne muscular dystrophy: corticosteroids",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Generic deflazacort, Agamree (Santhera/Catalyst), Duvyzat (Italfarmaco), prednisone, Elevidys (Sarepta)",
+   "risks": [
+    "Generic price erosion deeper than the Q3 run-rate.",
+    "Patient switching to newer DMD drugs."
+   ],
+   "sources": [
+    {
+     "name": "10-Q net product revenue by product",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120223/R65.htm"
+    },
+    {
+     "name": "Earnings Whispers on Q3 print (new Emflaza generic)",
+     "date": "2026.10.29",
+     "url": "https://finviz.com/news/412360/ptc-therapeutics-crushes-estimates-and-lifts-guidance-again-as-sephience-scales-but-implied-q4-step-down-and-slower-us-growth-temper-the-beat"
+    },
+    {
+     "name": "PTC Q2 2026 results press release",
+     "date": "2026.07.30",
+     "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-second-q9mkyt115ixp.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PTC 10-Q for quarter ended 2026-09-30 (cover share count, balance sheet, debt, option and RSU notes)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120223/tmb-20260930x10q.htm"
+  },
+  {
+   "name": "PTC Q3 2026 results press release",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-third-quarter-2kmv00k4wcju.html"
+  },
+  {
+   "name": "PTC corporate presentation (8-K Exhibit 99.2)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120200/tmb-ex99d2.htm"
+  },
+  {
+   "name": "PTC $500M share repurchase authorization (8-K Exhibit 99.1)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926121713/tmb-ex99d1.htm"
+  },
+  {
+   "name": "PTC Q4 and full-year 2025 results press release (Evrysdi royalty sale terms)",
+   "date": "2026.02.19",
+   "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-fourth-7ifksc2ll7hc.html"
+  },
+  {
+   "name": "PTC Q2 2026 results press release",
+   "date": "2026.07.30",
+   "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-second-q9mkyt115ixp.html"
+  },
+  {
+   "name": "Stockanalysis.com PTCT forecast and statistics",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/ptct/forecast/"
+  },
+  {
+   "name": "Finviz PTCT quote and headlines",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=PTCT"
+  }
+ ],
+ "researchNotes": "VALUATION CHECK. With the corrected inputs I estimate line-item rNPV at about $5.3B (Sephience about $4.4B, votoplam $0.37B, ST-920 $0.28B, Kebilidi $0.18B, Translarna $0.08B, vatiquinone and Emflaza $0.03B), plus cash $2.13B, less converts $0.55B, plus $0.06B other, giving about $7.0B or about $78 per diluted share against $62.05 (about +26%) and the $100.47 analyst mean. The model ignores unallocated R&D (non-GAAP R&D plus SG&A is $680M to $720M a year; the early pipeline PTC612, PTC844 and PTC303 has no revenue line): capitalising about $200M a year for 12 years removes about $1.0B, or about $11 per share, leaving about $67 (about +8%). I did not close the gap to the analyst target: analysts likely assume faster Sephience growth than my $1.5B peak, a lower discount rate, or a different treatment of the Royalty Pharma liability.\n\nFIRST-PASS AND DRAFT CORRECTIONS. (1) Sephience peak lowered from $1,700M to $1,500M and margin from 62% to 60% after finding the US label limits use to sepiapterin-responsive PKU (66% responded in part 1) and the Censa milestone and royalty burden. (2) The draft said no at-the-market program exists; the 10-Q shows a $125M program with $93.0M available and no sales in 2025 or 2026. (3) The draft said Roche milestone retention was unverified; PTC kept a potential $150M tied to $2.5B of single-year Evrysdi sales, so other assets go from $0 to about $60M. (4) Kebilidi royalty of 2% to 6% was misattributed (it applies to Agilis FA and Angelman products); peak lowered to $80M because 9M sales are flat. (5) Vatiquinone carries up to $200M of BioElectron milestones, missing from the draft. (6) Unsupported statements removed: CBER turnover, 'only oral huntingtin-lowering drug in Phase 3' (Skyhawk's oral SKY-0515 is Phase 2/3), and 'two guidance raises'. (7) Diluted shares recomputed from 10-Q option data: 88.7M. (8) Catalysts: added Citi conference (2026-12-01) and the Roche Evrysdi milestone test; H1 2027 pricing date moved to the window midpoint; earnings events cut from high to medium importance (observed earnings-day moves 7% to 14%). First-pass peaks for Sephience and Kebilidi were too generous.\n\nREVENUE QUALITY. LTM revenue of $1,155.6M (9M 2026 $990.9M plus Q4 2025 $164.7M) includes about $279M of Evrysdi royalty passed to Royalty Pharma and $51M of Novartis milestones. FY2026 guidance: total revenue $1.29B to $1.32B, product revenue $960M to $990M, implying Q4 product revenue of $220M to $250M versus $276M in Q3. 9M 2026 GAAP net income was $29.0M but LTM net loss is $106M, so the profile stays commercial_stage.\n\nUNVERIFIED OR ESTIMATED. Sephience designations and patent detail; NCE exclusivity date; AMPLIPHY patient numbers; votoplam loss-of-exclusivity year, US share (60%), Novartis US margin (45%), ex-US royalty (12%), Phase 3 cost share ($80M) and the development versus sales split of the $1.9B milestones; ST-920 PDUFA date (my Q3 2027 estimate assumes completion in Dec 2026 and an 8-month review), serious-event details and peak sales; vatiquinone orphan status and adverse event rates; Kebilidi priority review voucher sale and an unexplained $535.0M 'priority review voucher' value in the 10-Q commitments table; Translarna Study 041 size; seed-note consensus revenue ($1.43B 2027, $1.6B 2028, $1.99B 2030, $2.39B 2032; stockanalysis hides 2027+); nine-month operating cash flow of +$44.8M and leases of about $99M (colleague figures); Evrysdi $2.5B threshold currency and Roche reporting date; earnings dates for 2027 and 2028; whether any shares were repurchased after 2026-10-27; competitor lists beyond those on ClinicalTrials.gov.\n\nCONFLICTS. INVEST-HD: PTC's presentation says a planned efficacy and futility interim analysis exists (no date); ClinicalTrials.gov lists a data monitoring committee only, and I rely on it for catalysts. INVEST-HD countries: 27 (ClinicalTrials.gov) versus more than 30 (presentation). Analyst count: 15 (stockanalysis) versus 14 (finviz). Stockanalysis shows a -9.28% quarter-on-quarter share change that the 10-Q does not support (shares rose to 83.5M from 81.5M at year end); ignored. Price: finviz 62.13 on 2026-11-27 versus the fixed 62.05 on 2026-11-25. 52-week range is $56.18 to $90.87 (finviz).\n\nLEFT OUT. Evrysdi (royalties sold), Tegsedi and Waylivra (Latin America rights, $5.9M of 'other products' in Q3), PTC612 (oral NLRP3 inhibitor, Phase 1), PTC844 (DHODH inhibitor, Phase 2a started Q3 2026), PTC303 (MSH3 splicing modifier, clinic in 2027), utreloxastat and undisclosed early programs. Large insider selling and 9.5% short interest are noted by finviz and stockanalysis but not tested.",
+ "valueCase": {
+  "whyCheap": "The stock fell from a $90.87 high to $62.05 as Sephience moved from fast launch to steady US growth (cumulative discontinuations about 20%), Q4 product revenue is guided to $220M to $250M from $276M in Q3, and Emflaza and Translarna are shrinking. Q3 also showed a $51.7M GAAP net loss (a $111M ST-920 in-process R&D charge and a $19.3M debt extinguishment loss), and headline screens show $2.94B of debt because they count the $2.3B Royalty Pharma liability.",
+  "marketFears": [
+   "Sephience peaks near $1B rather than $1.5B or more because US growth is slowing, discontinuations are rising and European prices are not set.",
+   "Legacy DMD revenue (Emflaza, Translarna) keeps dropping and 2027 total revenue misses the $1.43B consensus (seed-note figure).",
+   "A gene therapy with an uncontrolled dataset (ST-920) is rejected or delayed by the FDA after a $111M purchase.",
+   "Huntington's value is small to PTC (about 15% of sales) and rests on an external-control comparison."
+  ],
+  "closesGap": [
+   {
+    "event": "ST-920 BLA submission completed",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "Type C FDA meeting on votoplam accelerated approval",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "ST-920 BLA accepted with priority review",
+    "date": "2027-02-20"
+   },
+   {
+    "event": "Q4 2026 results and 2027 guidance (Sephience trajectory)",
+    "date": "2027-02-22"
+   },
+   {
+    "event": "European pricing for Sephience in France, Italy and Spain",
+    "date": "2027-04-01"
+   },
+   {
+    "event": "uniQure AMT-130 FDA decision (Huntington's read-through)",
+    "date": "2027-05-01"
+   },
+   {
+    "event": "Q1 2027 results",
+    "date": "2027-05-06"
+   },
+   {
+    "event": "Q2 2027 results",
+    "date": "2027-07-29"
+   },
+   {
+    "event": "ST-920 FDA decision",
+    "date": "2027-08-15"
+   }
+  ],
+  "trapRisks": [
+   "Sephience plateaus near $1B: against the $1.5B modelled peak that removes about $1.5B of value, about $17 per share.",
+   "Unallocated R&D and SG&A of about $700M a year (non-GAAP) is not in the line-item model and would remove about $11 a share if the early pipeline keeps being funded.",
+   "Remaining Censa milestones (about $80M plus about $90M per $2B of cumulative net sales above $3B) and up to $200M of BioElectron vatiquinone milestones add costs not fully in the model.",
+   "Equity overhang: 6.55M options and 3.47M unvested RSUs (about 12% of basic shares) and $93M of unused at-the-market capacity; the Royalty Pharma claim sits ahead of equity on Evrysdi cash.",
+   "Votoplam's $1.85B of milestones may be mostly sales-based and distant; the model counts them at the 38% approval probability."
+  ],
+  "financing": "Cash of $2,127.9M against quarterly operating expenses of $332.7M ($221.7M excluding the one-off $111M ST-920 charge): about 6 quarters at zero revenue, or about 10 quarters ex-charge, and far longer at breakeven. Nine-month operating cash flow was +$44.8M (not re-verified); breakeven is guided for 2026. No financing need is visible: the only debt is $550M of 0% converts due June 2031 (conversion price about $107.48, so no near-term share issuance). A $125M at-the-market program has $93.0M left and has not been used in 2025 or 2026, and no going-concern language appears in the 10-Q. A $500M buyback is authorized with no purchases reported; share count creep comes from stock compensation (1.34M RSUs and 0.83M options granted in 9M 2026).",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "My line-item value of about $78 a share is 26% above $62.05 and falls to about $67 once unallocated R&D is deducted, so the discount to the $100 analyst target is mostly explained by slower Sephience growth, fading legacy revenue and the lost Evrysdi stream. It becomes mispriced only if Sephience clears $1.5B and the FDA approves ST-920."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "sepiapterin (Sephience)",
+  "reason": "Sephience is an approved oral PKU drug in the US, EU and Japan at a $727.5M run-rate, with exclusivity to 2039 and about 60% of sales kept as pre-tax profit, but it is effectively a single product in a market with Palynziq and sapropterin generics, and US growth has slowed (about 20% cumulative discontinuations, management calling growth steady). The second legs are weak: votoplam is Novartis-partnered with about 15% economics on an externally controlled dataset, ST-920 rests on an uncontrolled 33-patient study, vatiquinone failed its randomized trial, and Emflaza and Translarna are eroding on generics and a lost EU authorization.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "Otsuka's oral repinatrabit (JNT-517) in Phase 3 plus entrenched Palynziq and sapropterin generics could cap Sephience share and pricing in PKU",
+   "Concentration in one product: legacy Duchenne revenue (Emflaza generics, Translarna EU loss) is shrinking and about $279M of LTM revenue is Evrysdi royalty that goes to Royalty Pharma, leaving Sephience to carry the company",
+   "Pipeline value is contested: votoplam's evidence is an external-control comparison in a field with a poor Huntington's record and only ~15% economics to PTC, and ST-920 faces an uncontrolled dataset, an incomplete BLA and competition from enzyme replacement and Galafold"
+  ],
+  "checked": true
+ },
+ "gapCase": {
+  "date": "2026-11-29",
+  "rank": 8,
+  "of": 12,
+  "ranks": {
+   "payoff": 9,
+   "timing": 10,
+   "regret": 3
+  },
+  "reasons": {
+   "payoff": "The Q4 2026 results at 40% good ($58.4) versus 60% bad ($49.9) give an expected $53.30, -14.1% on $62.05, and the Q1 2027 print is worse at an expected $48.2 (-22%), since even the good value is below the price.",
+   "timing": "The $19.9 structural charge exceeds the whole $17.34 gap, and the named decisive event (Q4 results about 25 Feb 2027) settles little because no print before Nov 2027 can show the $1.5B Sephience peak.",
+   "regret": "A weak Q4 print leaves about $49.9 against $62.05 (about -20%) with $2,127.9M of cash, no financing need and a $500M buyback, though a second weak quarter would take it to $41.4 and the after-cost value of $58.4 is already below the price."
+  },
+  "cause": "The model's $79.39 leaves out about $20 a share of overhead, research and stock-compensation costs, and the one dated question left is whether Sephience (82% of drug value) reaches the modelled $1.5B peak as US growth slows (about 20% cumulative discontinuations per the record; Q4 product revenue implied at $220M-$250M against $276M in Q3).",
+  "causeType": "launch execution",
+  "structuralPart": "About $19.9 a share, more than the whole $17.34 gap, is structural and no dated event settles it: unallocated R&D and overhead about $15.0 (an assumed $200M a year for 12 years at 10.5%: annuity factor 6.65 x $200M = $1,330M / 88.7M shares; after the 21% tax the model applies to profits that is about $1.05B, or about $11.8 a share, close to the record's own $1.0B), stock compensation about $3.0 (about $94M a year, not in non-GAAP costs), Censa milestones about $1.5 (the $80M fixed part is $0.90, and sales-based tranches add more), and the expected $80M Sangamo milestone about $0.41. The $200M and the Censa and stock-compensation figures are assumptions, so the range is about $55 to $67 a share. The Royalty Pharma claim on Evrysdi cash is already out of the model.",
+  "valueAfterCosts": 58.4,
+  "valueAfterCostsBasis": "$79.39 model - $14.99 unallocated R&D ($200M a year, 12 years, 10.5%) - $3.00 stock compensation - $1.50 Censa milestones - $0.41 expected Sangamo milestone (45% x $0.90) - $0.56 ST-920 approval chance cut from 55% to 45% - $0.55 votoplam approval chance cut from 38% to 33% = $58.4, about 6% below $62.05; no equity raise assumed.",
+  "events": [
+   {
+    "event": "Q4 and full-year 2026 results and 2027 guidance (Sephience trajectory)",
+    "date": "2027-02-25",
+    "dateBasis": "estimate",
+    "goodOutcome": "Q4 product revenue at or above $250M (the top of the range implied by full-year guidance of $960M-$990M, not company guidance for the quarter), Sephience above $190M (Q3 was $181.9M), 2026 cash-flow breakeven confirmed and 2027 revenue guidance at or above the $1.43B consensus. This is close to what is already expected, so on the model it adds nothing; a 29 Oct guidance raise was followed by a 7% fall.",
+    "probGoodPct": 40,
+    "valueIfGood": 58.4,
+    "valueIfBad": 49.9,
+    "settles": "little of it"
+   },
+   {
+    "event": "FDA Type C meeting on votoplam Phase 2 data and a possible accelerated approval path",
+    "date": "2027-03-08",
+    "dateBasis": "estimate",
+    "goodOutcome": "FDA says huntingtin lowering plus cUHDRS data can support an accelerated approval filing, or accepts an INVEST-HD interim as the basis. The company guides only to Q1 2027 (already moved once from 2H 2026), and the outcome may be disclosed only after FDA minutes arrive, in April or with Q1 results. A good outcome adds about $2.5 and a bad one costs about $1.0, because a meeting only decides whether a filing route exists and the model's +6.76/-4.90 swing treats it as proof of approval.",
+    "probGoodPct": 30,
+    "valueIfGood": 60.9,
+    "valueIfBad": 57.4,
+    "settles": "little of it"
+   },
+   {
+    "event": "Q1 2027 results (Sephience sales and patient count)",
+    "date": "2027-05-06",
+    "dateBasis": "estimate",
+    "goodOutcome": "Sephience Q1 revenue above $195M with patients above 2,300 and flat discontinuations, plus French, Italian and Spanish prices near the German level by then. A good print only holds the model value, since the $195M level is about a $0.8B run-rate. A second weak print confirming a plateau near $1B removes the full $17 the record puts on that.",
+    "probGoodPct": 40,
+    "valueIfGood": 58.4,
+    "valueIfBad": 41.4,
+    "settles": "part of it"
+   },
+   {
+    "event": "FDA decision on the ST-920 BLA (accelerated approval, Fabry gene therapy)",
+    "date": "2027-09-07",
+    "dateBasis": "estimate",
+    "goodOutcome": "Accelerated approval on the STAAR eGFR slope with a label not limited to a narrow antibody-negative group and no controlled confirmatory trial required up front, which triggers an $80M Sangamo milestone (about $0.90 a share; a further $20M is due on full approval). Approval is worth about +$2.6 after the milestone and a complete response letter about -$2.2. The PDUFA date is not disclosed: the window runs from 2027-08-15 to 2027-09-30 and assumes the BLA is complete in Q4 2026 and priority review. Standard review would put the decision near Dec 2027, after the 30 Nov 2027 horizon. A companion-diagnostic filing and manufacturing review are additional risks.",
+    "probGoodPct": 45,
+    "valueIfGood": 61,
+    "valueIfBad": 56.2,
+    "settles": "little of it"
+   }
+  ],
+  "decisiveEvent": 0,
+  "financingBefore": "None needed before the Q4 results in Feb 2027. Cash and marketable securities are $2,127.9M ($508.9M cash plus $1,619.0M securities) against $332.7M of quarterly operating expenses ($221.7M excluding the one-off $111M ST-920 charge), about 6 quarters at zero revenue. Nine-month operating cash flow was +$44.76M (verified in the 10-Q) and breakeven is guided for 2026. The only debt is $550M of 0% converts due June 2031 (conversion price about $107.48). The $125M at-the-market program has $93M left and was unused in 2025 and 2026 (not re-checked in the 10-Q), and a $500M buyback was authorized on 2026-11-03. Share creep is stock compensation only, which is charged in the value above.",
+  "dilutionPct": 0,
+  "resolved12Pct": 20,
+  "resolved24Pct": 30,
+  "newsSince": "None found after 25 Nov 2026. The SEC 8-K list and the Stock Titan news list (both opened 2026-11-29) end at the 2026-11-03 buyback, so the ST-920 BLA completion and any financing are not yet announced. The next dated item is the Citi conference presentation on 2026-12-01. The close on 2026-11-27 was $62.13.",
+  "objection": "After the costs the model leaves out, a share is worth about $58, below the $62.05 price, and that rests on an assumed $200M a year of unallocated R&D. The one lever worth real money, the $1.5B Sephience peak, cannot be proven by any dated event before Nov 2027, because even the good prints in the record only reach a run-rate near $0.9B-$1.0B.",
+  "sources": [
+   {
+    "name": "PTC Q3 2026 results release (Sephience $181.9M, FY guidance, ST-920 BLA Q4 2026, Type C meeting Q1 2027)",
+    "url": "https://www.stocktitan.net/news/PTCT/ptc-therapeutics-provides-corporate-update-and-reports-third-quarter-2kmv00k4wcju.html"
+   },
+   {
+    "name": "Stock Titan PTCT news list (opened 2026-11-29; newest item 2026-11-03)",
+    "url": "https://www.stocktitan.net/news/PTCT/"
+   },
+   {
+    "name": "PTC 10-Q for quarter ended 2026-09-30 (operating cash flow $44,760K, cash, securities, stock compensation, Royalty Pharma liability)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120223/tmb-20260930x10q.htm"
+   },
+   {
+    "name": "PTC corporate presentation, 8-K Exhibit 99.2 (FY2026 product revenue $960M-$990M, non-GAAP opex $680M-$720M, GAAP R&D plus SG&A $775M-$815M)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120200/tmb-ex99d2.htm"
+   },
+   {
+    "name": "EDGAR 8-K list for PTC (opened 2026-11-29; no 8-K after 2026-11-03)",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1070081&type=8-K&dateb=&owner=include&count=10"
+   },
+   {
+    "name": "PTC $500M share repurchase authorization, 8-K Exhibit 99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926121713/tmb-ex99d1.htm"
+   },
+   {
+    "name": "PTC ST-920 acquisition release, 8-K Exhibit 99.1 (12 Aug 2026; only CMC module remains)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001070081/000110465926095424/tmb-20260812xex99d1.htm"
+   },
+   {
+    "name": "BioPharma Dive on the Sangamo Chapter 11 sale ($111M upfront, $80M on accelerated approval, $20M on full approval)",
+    "url": "https://www.biopharmadive.com/news/ptc-sangamo-fabry-gene-therapy-bankruptcy-sale-lilly/827767/"
+   },
+   {
+    "name": "Sangamo release of 9 Mar 2026 (companion diagnostic PMA submitted to CDRH)",
+    "url": "https://finviz.com/news/333527/sangamo-therapeutics-advances-rolling-submission-of-bla-to-us-fda-for-st-920-in-fabry-disease"
+   },
+   {
+    "name": "Stockanalysis.com PTCT forecast (consensus 2026 revenue $1.32B, 2027 $1.43B, mean target $100.47)",
+    "url": "https://stockanalysis.com/stocks/ptct/forecast/"
+   },
+   {
+    "name": "Stockanalysis.com PTCT price history (7% fall after the 29 Oct guidance raise; buyback pop given back)",
+    "url": "https://stockanalysis.com/stocks/ptct/history/"
+   }
+  ],
+  "_editorNote": "Cut the value after costs from $67.2 to $58.4 by discounting the R&D charge, charging stock compensation, raising the Censa figure and lowering the ST-920 and votoplam approval odds; corrected the Q4 \"guidance\" to implied, moved the Q4 date to a Thursday (2027-02-25), re-based the event values and odds (Q4 and Q1 results 40%, Type C 30%, ST-920 45%), cut the 12 and 24 month resolution odds to 20% and 30%, and noted the ST-920 decision may fall after the 30 Nov 2027 horizon if review is standard. Left out the Evrysdi $150M test (40% chance, about +$1.0 net) to stay within four events."
+ }
+}

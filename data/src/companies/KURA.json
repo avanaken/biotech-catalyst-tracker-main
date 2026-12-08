@@ -1,0 +1,716 @@
+{
+ "ticker": "KURA",
+ "name": "Kura Oncology Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Diego, California",
+ "website": "https://www.kuraoncology.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. The Stock Titan and Finviz headline lists end on 2026-11-13 and the EDGAR filing list through 2026-11-19 shows only a Form D, Forms 4 and 144 and the 10-Q, S-3ASR and 8-K of 10 Nov. Oberland Capital's 9 Nov 2026 package (term loan, US Komzifti royalty, up to $25M of equity, $5M bought so far) is financing, not control.",
+ "profile": "commercial_stage",
+ "oneLiner": "San Diego oncology company that sells Komzifti (ziftomenib), an oral menin inhibitor for relapsed or refractory NPM1-mutated acute myeloid leukemia (AML), is running a Phase 3 in newly diagnosed AML (KOMET-017), and has an early-stage farnesyltransferase inhibitor, darlifarnib.",
+ "whyOnList": "Screens cheap because enterprise value is about $0.29B ($773M market cap less $535M pro forma cash plus $50M debt) while Komzifti sales grew 57% and 53% in the last two quarters and the frontline Phase 3 (KOMET-017) reports initial topline in 2028. Near-term movers are the ASH data on 12-15 December 2026, quarterly Komzifti sales from March 2027 and darlifarnib randomized data in 2H 2027. The stock fell 23% on 4 November 2026 with no company news and sits in the lower quarter of its 52-week range.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Hematology"
+ ],
+ "market": {
+  "price": 8.35,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 772.9,
+  "sharesBasicM": 92.566,
+  "sharesDilutedM": 95.1,
+  "sharesNote": "Basic = 91,878,694 shares on the 10-Q cover (6 Nov 2026) plus 687,758 shares sold to Oberland affiliate TPC Investments III at $7.27 on 9 Nov 2026 (10-Q Note 13); TPC may buy up to $25.0M in total, and the remaining ~$20M is not counted. Diluted adds about 0.5M in-the-money options and about 2.0M RSUs, both estimated: the FY2025 10-K shows 15,789,007 options and 1,461,879 unvested RSUs at 31 Dec 2025, most options are out of the money (the draft's $14.35 average strike was not re-verified), and the 10-Q gives no 2026 counts. The 10-Q lists 23.66M anti-dilutive equivalents in all, which include out-of-the-money options. Excluded: PSUs (2,286,667 shares not probable to vest), 26,078 Hercules warrants at $14.38 and out-of-the-money options. No pre-funded warrants or convertible notes. Cash = $492.1M at 30 Sep 2026 (cash $57.9M plus short-term investments $434.2M) plus about $43.4M net of the 9 Nov financing: $50.0M Oberland loan plus $5.0M equity, less about $11.6M to settle Hercules (principal, end-of-term charge, interest, legal fees). Loan fees and any original issue discount are not disclosed and are not deducted; the draw is described as $50M before fees. Cash burned since 30 Sep (about $68M a quarter) is not deducted.",
+  "cashUSDm": 535.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 50,
+  "debtNote": "Oberland term loan, $50.0M drawn 9 Nov 2026 at face value (matures 2033-11-09; floating rate SOFR with a 3.75% floor plus 3.20%, capped at 8.95%; half of interest paid in kind for the first 12 quarters). Hercules loan ($9.8M on the 30 Sep balance sheet) was repaid and terminated. Up to $225.0M more is available in tranches through 2028-12-31, some tied to positive Phase 3 ziftomenib data, and is not counted. Not counted: operating leases ($16.0M liability) and the single-digit US Komzifti net-sales royalty to Oberland from 1 Oct 2028, capped at 20% of funded principal, with a repurchase obligation if the period ends in 2036.",
+  "quarterlyOpexUSDm": 97.5,
+  "runwayGuidance": "Based on the current operating plan, financial resources should support operations beyond the anticipated initial topline results from the Phase 3 KOMET-017 study in 2028 (Q3 2026 release). The Q2 release tied this to about $180M of anticipated Kyowa Kirin milestone payments; no payment timing is given.",
+  "ltmRevenueUSDm": 79.3,
+  "consensusPriceTargetUSD": 31.62,
+  "analystRatingSummary": "16 analysts: 12 Strong Buy, 3 Buy, 1 Hold; mean target $31.62, median $28, range $15 to $76 (stockanalysis.com, Nov 2026). Finviz shows 10 Buy, 5 Hold of 15 with the same mean target."
+ },
+ "otherAssetsUSDm": 34.9,
+ "otherAssetsNote": "Kura's 49.2% as-converted stake in Caspian Therapeutics (diabetes menin inhibitor KO-7246), deconsolidated 8 Sep 2026: retained common stock (10.01M shares) was measured at $30.6M estimated fair value, plus Series A preferred bought for $4.3M. Book value is lower: the 10-Q carries the common at zero at 30 Sep after an equal loss, and the preferred at $4.3M. Private, illiquid and valued by the company, not by a market price.",
+ "thesis": {
+  "bull": [
+   "Komzifti keeps compounding: $5.8M, $9.1M, then $13.9M of net sales in Q1 to Q3 2026, with a majority of new patient starts in the R/R NPM1-mutated menin inhibitor class, and could reach about $350M worldwide.",
+   "KOMET-017, two placebo-controlled Phase 3 studies of ziftomenib with ven/aza or 7+3 in about 1,300 newly diagnosed patients, guides initial topline in 2028, ahead of the revumenib and bleximenib frontline Phase 3s (primary completion 2029 to 2030), and could turn a $350M drug into a roughly $1.4B franchise.",
+   "Phase 1b frontline data are strong: with 7+3, NPM1-mutated CRc 96% and 12-month overall survival 94%, with Grade 3 differentiation syndrome in 4%.",
+   "Cash of about $535M pro forma, up to $225M of further Oberland tranches and about $180M of anticipated Kyowa Kirin milestones fund the company to the 2028 readout on management's plan.",
+   "Darlifarnib is an option: FDA alignment on a single-arm registrational study in HRAS-mutant salivary gland cancer, and early ORRs of 67% in pancreatic and 50% in NSCLC with adagrasib."
+  ],
+  "bear": [
+   "Komzifti sells about a quarter of Revuforj ($13.9M versus $60.7M in Q3 2026) a year after launch, and the boxed differentiation syndrome warning, QTc monitoring and 21% discontinuation in the label limit community use.",
+   "Kura books US sales but splits US profit 50/50 with Kyowa Kirin, so it keeps about 28 cents of pre-tax profit per worldwide sales dollar.",
+   "KOMET-017 needs overall survival (ven/aza study) and event-free survival (7+3 study) wins against strong standards of care, final completion is not until November 2031, and an early CR readout may not support launch.",
+   "Operating cash use is about $68M a quarter (Q3 operating expenses $97.5M); Kura sold 2.56M shares through the ATM at $12.64 in Q3, the 10 Nov amendment removed the ATM's $150M cap and a new automatic shelf was filed, so equity sales at today's price are likely.",
+   "Darlifarnib has no randomized efficacy evidence and no disease-specific data in salivary gland cancer; the ccRCC registrational study is not planned until 2028."
+  ],
+  "keyDebate": "Will KOMET-017 show survival or event-free-survival benefit for ziftomenib in frontline AML, and can Komzifti close the gap to Revuforj before the 2028 readout without a dilutive raise?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "dateLabel": "12 Dec 2026",
+   "certainty": "fixed",
+   "event": "ASH 2026 oral #66 (10:45 a.m. CST, New Orleans): KOMET-008, ziftomenib plus gilteritinib in relapsed/refractory NPM1/FLT3 co-mutated AML, first results",
+   "assetId": "ziftomenib-rr-npm1m-aml",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Composite CR above 50% with no new differentiation syndrome or QTc signal at full doses of both drugs.",
+   "sourceUrl": "https://www.stocktitan.net/news/KURA/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-o0nfaseq8zsu.html"
+  },
+  {
+   "date": "2026-12-14",
+   "windowEnd": "2026-12-15",
+   "dateLabel": "14-15 Dec 2026",
+   "certainty": "fixed",
+   "event": "ASH 2026: KOMET-007 oral #902 on 14 Dec (3:00 p.m. CST; ziftomenib plus quizartinib and 7+3 in NPM1/FLT3-ITD AML) and poster #5192 (long-term ziftomenib plus ven/aza), then the investor webcast on 15 Dec at 8:30 a.m. ET",
+   "assetId": "ziftomenib-newly-diagnosed-aml",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "CR/CRc of 90% or more and MRD-negativity above 70% in the FLT3-ITD triplet, durable ven/aza responses, and Grade 3 differentiation syndrome at or below the 4% seen with 7+3.",
+   "sourceUrl": "https://www.stocktitan.net/news/KURA/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-o0nfaseq8zsu.html"
+  },
+  {
+   "date": "2026-12-14",
+   "windowEnd": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "certainty": "fixed",
+   "event": "Competitor: Syndax ASH investor event (19 Revuforj and Niktimvo abstracts accepted, 7 oral); Syndax also guided Q4 2026 frontline revumenib data (BEAT AML, SAVE, intensive chemotherapy)",
+   "assetId": "ziftomenib-newly-diagnosed-aml",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Revumenib frontline combination data no better than ziftomenib's on remission depth and tolerability; a stronger set would raise the bar for KOMET-017.",
+   "sourceUrl": "https://www.stocktitan.net/news/SNDX/syndax-reports-third-quarter-2026-financial-results-and-provides-8h6dl8mw8vtt.html"
+  },
+  {
+   "date": "2027-03-04",
+   "windowEnd": "2027-03-12",
+   "dateLabel": "early Mar 2027",
+   "certainty": "estimated",
+   "event": "Q4 2026 results, first full-year Komzifti sales and 2027 guidance (FY2025 results came 5 Mar 2026)",
+   "assetId": "ziftomenib-rr-npm1m-aml",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Q4 2026 net product revenue of $18M or more (up 30% sequentially) and 2027 collaboration revenue guidance held at $90M to $110M.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=KURA&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "Start of the registrational single-arm study of darlifarnib in HRAS-mutant salivary gland cancer (about 40 patients, FDA alignment on design); FIT-001 randomized Phase 1b enrollment completion in ccRCC and the start of the darlifarnib plus daraxonrasib pancreatic Phase 1 are guided to the same half",
+   "assetId": "darlifarnib-hras-salivary-gland-cancer",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patient dosed by 30 Jun 2027; the company has not given a data timing, so watch for an enrollment-pace update.",
+   "sourceUrl": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-third-quarter-2026-financial-results-and-uto3g0c308vu.html"
+  },
+  {
+   "date": "2027-05-11",
+   "windowEnd": "2027-05-14",
+   "dateLabel": "mid May 2027",
+   "certainty": "estimated",
+   "event": "Q1 2027 results: Komzifti sales and new patient starts (Q1 2026 results came 12 May 2026)",
+   "assetId": "ziftomenib-rr-npm1m-aml",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Net product revenue of $21M or more with new patient starts above 190.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=KURA&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "date": "2027-08-10",
+   "windowEnd": "2027-08-14",
+   "dateLabel": "mid Aug 2027",
+   "certainty": "estimated",
+   "event": "Q2 2027 results: Komzifti sales, about 18 months after launch (Q2 2026 results came 12 Aug 2026)",
+   "assetId": "ziftomenib-rr-npm1m-aml",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Net product revenue of $25M or more (annualised $100M), showing the launch is not plateauing.",
+   "sourceUrl": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-second-quarter-2026-financial-afoyfysnf2rs.html"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "First randomized data from FIT-001 Phase 1b: darlifarnib plus cabozantinib versus cabozantinib alone in cabozantinib-naive ccRCC; preliminary darlifarnib plus daraxonrasib data in KRAS-mutant pancreatic cancer are guided to the same half",
+   "assetId": "darlifarnib-ccrcc-cabozantinib",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Clear PFS or ORR advantage over cabozantinib alone (single-arm benchmark: ORR 33-50%, median PFS 13 months) and a chosen Phase 3 dose.",
+   "sourceUrl": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-third-quarter-2026-financial-results-and-uto3g0c308vu.html"
+  },
+  {
+   "date": "2027-11-09",
+   "windowEnd": "2027-11-14",
+   "dateLabel": "mid Nov 2027",
+   "certainty": "estimated",
+   "event": "Q3 2027 results: Komzifti sales and cash position (Q3 2026 results came 10 Nov 2026)",
+   "assetId": "ziftomenib-rr-npm1m-aml",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Net product revenue of $29M or more and cash above $350M including Kyowa Kirin milestones received.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=KURA&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2027-2028 (timing not disclosed)",
+   "certainty": "estimated",
+   "event": "About $180M of anticipated Kyowa Kirin collaboration milestone payments (triggers and timing not disclosed; the company counts them in its runway to the 2028 readout)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Receipt of the full $180M on a schedule that keeps the runway beyond the KOMET-017 topline without a discounted equity raise.",
+   "sourceUrl": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-third-quarter-2026-financial-results-and-uto3g0c308vu.html"
+  },
+  {
+   "date": "2028-03-03",
+   "windowEnd": "2028-03-10",
+   "dateLabel": "early Mar 2028",
+   "certainty": "estimated",
+   "event": "Q4 2027 results: full-year 2027 Komzifti sales, cash and runway update",
+   "assetId": "ziftomenib-rr-npm1m-aml",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Full-year 2027 product revenue of about $110M or more (consensus total revenue of $201M less $90M to $110M collaboration guidance implies $90M to $110M) and runway confirmed beyond the KOMET-017 topline.",
+   "sourceUrl": "https://stockanalysis.com/stocks/kura/forecast/"
+  },
+  {
+   "date": "2028-05-09",
+   "windowEnd": "2028-05-15",
+   "dateLabel": "mid May 2028",
+   "certainty": "estimated",
+   "event": "Q1 2028 results: Komzifti sales and KOMET-017 readout timing update",
+   "assetId": "ziftomenib-rr-npm1m-aml",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Net product revenue above $40M and a narrowed KOMET-017 topline window.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=KURA&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "date": "2028-07-01",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028",
+   "certainty": "guided",
+   "event": "KOMET-017 initial topline results: two Phase 3 placebo-controlled studies of ziftomenib with ven/aza (primary overall survival, CR dual primary in the US) and with 7+3 (event-free survival, MRD-negative CR dual primary in the US). The company gave only the year; the midpoint falls after the 31 May 2028 window",
+   "assetId": "ziftomenib-newly-diagnosed-aml",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Statistically significant CR and MRD-negative CR gains over placebo with ven/aza or 7+3, a survival or EFS trend in the right direction, and no excess early mortality or differentiation syndrome.",
+   "sourceUrl": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-third-quarter-2026-financial-results-and-uto3g0c308vu.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ziftomenib-rr-npm1m-aml",
+   "drug": "ziftomenib",
+   "brand": "Komzifti",
+   "codes": "KO-539; NDA220305",
+   "indication": "Relapsed or refractory NPM1-mutated acute myeloid leukemia (AML)",
+   "modality": "small molecule",
+   "target": "Menin-KMT2A interaction",
+   "mechanism": "Oral menin inhibitor that blocks the menin-KMT2A complex, switching off HOX/MEIS1 leukemia gene programs and driving differentiation of NPM1-mutated blasts.",
+   "stage": "Approved",
+   "stageDetail": "FDA-approved 13 Nov 2025 for adults with R/R AML with a susceptible NPM1 mutation and no satisfactory alternative; Q3 2026 net sales $13.9M (up 53% sequentially) from about 150 new patient starts and more than 420 prescriptions.",
+   "designations": "Breakthrough Therapy, Fast Track and Orphan Drug designations, plus Priority Review at approval (FY2025 10-K).",
+   "rights": "Kura owns ziftomenib and books US sales; US profit and loss are shared 50/50 with Kyowa Kirin. Kyowa Kirin holds ex-US rights in AML and other blood cancers and pays Kura tiered double-digit royalties; it also holds an option to expand its field to GIST and other solid tumors ($228M of further payments). Kura owes the University of Michigan low-single-digit royalties plus a share of sublicense income.",
+   "econType": "mixed",
+   "netMarginPct": 28,
+   "econNote": "Assume 85% of sales are US and 15% ex-US. US: Kura keeps 50% of a roughly 65% operating margin = 32.5%, less about 2% for University of Michigan royalties and sublicense share = 30.5%. Ex-US: about 15% tiered royalty (rate not disclosed) less about 1.5% = 13.5%. Blend: 0.85 x 30.5 + 0.15 x 13.5 = 28% of worldwide sales. The Oberland royalty (single digit, capped at 20% of principal funded) is financing and is not deducted here.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "Analyst-built estimate, not a published consensus. About 3,000 US patients a year reach relapsed or refractory NPM1-mutated AML (about 21,000 US AML cases at roughly 30% NPM1 mutation; assumption). Revuforj already runs at about $243M a year across NPM1 and KMT2A. A class US R/R market of about $650M with Komzifti at 45% gives about $300M, plus about $50M of Kyowa Kirin ex-US sales. Consensus total revenue for 2027 of about $201M (stockanalysis, Nov 2026) is consistent with a path to this level.",
+   "currentAnnualSalesUSDm": 55.6,
+   "launchYear": 2025.9,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Estimate, unverified. Five-year NCE exclusivity to 13 Nov 2030 and orphan exclusivity to about Nov 2032 follow from the approval date. Eight Orange Book patents, two with a 16 Jul 2044 base expiry. Patent term extension is applied for on two patents; the composition patent expiry is not stated in the 10-K, so I assume it extends to the 14-year cap (Nov 2039).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 90,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved; the open question is sales uptake, not approval.",
+   "keyTrial": "KOMET-001 (NCT04067336), Phase 1/2, n=112 R/R NPM1-mutated AML, single arm, open label, 600 mg daily; no comparator.",
+   "efficacy": "CR plus CRh 21.4% (24/112; 95% CI 14.2 to 30.2), CR 17.0%, CRh 4.5%; median duration of CR/CRh 5.0 months (95% CI 1.9 to 8.1); median time to response 2.7 months; 21.2% (14 of 66) of transfusion-dependent patients became transfusion independent. Median follow-up 4.2 months.",
+   "safety": "Boxed warning for fatal differentiation syndrome: 26% any grade, 13% Grade 3, 2 fatal cases. Serious adverse reactions 79%, fatal adverse reactions 4%, permanent discontinuation 21%, dose interruption 54%, median exposure 2.2 months. QT prolongation 12% (8% Grade 3); ECG required before start (do not start if QTcF above 480 msec) and at least weekly for 4 weeks. Infection 52% (38% Grade 3/4), hemorrhage 38%, febrile neutropenia 22%, transaminase rise 21%. Embryo-fetal toxicity warning with contraception for 6 months (females) or 3 months (males) after the last dose.",
+   "evidenceGaps": "No randomized data in R/R disease; short follow-up and short median response duration (5.0 months); no head-to-head versus Revuforj; the label requires ECG monitoring and a WBC below 25 x 10^9/L before starting.",
+   "nextCatalyst": "ASH oral on ziftomenib plus gilteritinib (KOMET-008), 12 Dec 2026; Q4 2026 results with the first full year of sales, about 4 Mar 2027 (estimated).",
+   "competition": "Revuforj (revumenib, Syndax) is approved in R/R NPM1-mutated and KMT2A-rearranged leukemia and sold $60.7M in Q3 2026, up 11% sequentially. Kura says Komzifti holds a majority of new patient starts in R/R NPM1-mutated AML, but total sales are about 23% of Revuforj's. Bleximenib (J&J) is in a Phase 1/2 (cAMeLot-1, primary completion 2028-12) in acute leukemia; enzomenib (Sumitomo) is an earlier-stage menin inhibitor (status not checked this session).",
+   "categoryName": "NPM1-mutated relapsed/refractory AML: menin inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Revuforj/revumenib (Syndax), bleximenib (Johnson & Johnson), enzomenib/DSP-5336 (Sumitomo Pharma), Xospata/gilteritinib (Astellas), Venclexta/venetoclax (AbbVie), Tibsovo/ivosidenib (Servier)",
+   "risks": [
+    "Launch trails Revuforj four to one on sales; community uptake slowed by the boxed warning and ECG monitoring.",
+    "Frontline menin use from 2029 or later shrinks the R/R pool.",
+    "Short response duration of 5.0 months limits time on therapy."
+   ],
+   "sources": [
+    {
+     "name": "KOMZIFTI US prescribing information (DailyMed)",
+     "date": "2025.12.09",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b650f696-3391-4274-8b55-a5f5e9d04769"
+    },
+    {
+     "name": "Kura Q3 2026 results press release (Stock Titan copy)",
+     "date": "2026.11.10",
+     "url": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-third-quarter-2026-financial-results-and-uto3g0c308vu.html"
+    },
+    {
+     "name": "Kura 10-Q for Sep 30 2026, Kyowa Kirin note (R17)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455455/R17.htm"
+    },
+    {
+     "name": "Syndax Q3 2026 results (Revuforj sales)",
+     "date": "2026.11.02",
+     "url": "https://www.stocktitan.net/news/SNDX/syndax-reports-third-quarter-2026-financial-results-and-provides-8h6dl8mw8vtt.html"
+    },
+    {
+     "name": "Kura FY2025 10-K (patents, designations)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526092567/kura-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov bleximenib listing",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=bleximenib&pageSize=10"
+    }
+   ]
+  },
+  {
+   "id": "ziftomenib-newly-diagnosed-aml",
+   "drug": "ziftomenib",
+   "brand": "Komzifti",
+   "codes": "KO-539",
+   "indication": "Newly diagnosed NPM1-mutated or KMT2A-rearranged AML, in combination with venetoclax/azacitidine or 7+3 chemotherapy (KOMET-017)",
+   "modality": "small molecule",
+   "target": "Menin-KMT2A interaction",
+   "mechanism": "Same oral menin inhibitor, added to standard frontline backbones to deepen remission and prevent relapse.",
+   "stage": "Phase 3",
+   "stageDetail": "KOMET-017 (NCT07007312) started 26 Sep 2025 and is recruiting about 1,300 patients; the company guides initial topline in 2028 and ClinicalTrials.gov lists primary completion in November 2031.",
+   "designations": "None specific to frontline found in the sources opened.",
+   "rights": "Same as the R/R line: Kura books US sales and shares profit 50/50 with Kyowa Kirin; Kura funds the initial development plan and splits other US development costs 50/50; Kyowa Kirin owns ex-US rights and pays double-digit royalties.",
+   "econType": "mixed",
+   "netMarginPct": 23,
+   "econNote": "Assume 55% US and 45% ex-US sales in frontline (larger EU and Japan use). US: 50% x 65% = 32.5% less 2% = 30.5%. Ex-US royalty about 15% less 1.5% = 13.5%. Blend: 0.55 x 30.5 + 0.45 x 13.5 = 22.9%, rounded to 23% of worldwide sales.",
+   "peakSalesUSDm": 1100,
+   "peakSalesBasis": "Analyst-built estimate, not a published figure. About 6,300 US NPM1-mutated plus about 1,000 KMT2A-rearranged AML cases a year, and a similar number in EU5 plus Japan, about 14,000 in all (assumption). Menin inhibitor use in 50% for an average of about 10 months at about $27k net a month gives about $1.9B for the class; ziftomenib at about 55% share is about $1.1B. Does not overlap with the R/R line. Long-range consensus revenue was not accessible (stockanalysis shows only 2026 and 2027).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "Estimate, unverified; same patents as the R/R line (composition patent with extension to about Nov 2039, later patents to 2044 base). Orphan exclusivity may not extend to a frontline use.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 500,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 55,
+   "posRationale": "Start from about 55% for Phase 3 oncology. Add for a validated mechanism (Revuforj approved in R/R) and strong Phase 1b data (with 7+3, NPM1-mutated CRc 96%, MRD-negative CRc 85% locally, 12-month survival 94%). Subtract because the Phase 1b data are open label and uncontrolled, and the trials are large, placebo-controlled and need overall survival (ven/aza study) or event-free survival (7+3 study) wins against standards that already give high remission rates. Approval is below the 60% readout probability for regulatory and label risk, including the chance that an early CR readout does not support a US filing.",
+   "keyTrial": "KOMET-017 (NCT07007312), two randomized, double-blind Phase 3 studies under one protocol, n about 1,300: non-intensive (ven/aza plus ziftomenib or placebo; primary overall survival, CR for the US) and intensive (7+3 plus ziftomenib or placebo, with ziftomenib or placebo maintenance; primary event-free survival, MRD-negative CR for the US).",
+   "efficacy": "No Phase 3 data. KOMET-007 Phase 1b with 7+3 (cut 10 Apr 2026): NPM1-mutated n=49 (600 mg), CRc 96%, ORR 98%, MRD-negative CRc 85% locally and 79% (31 of 39 responders, below 0.1%) centrally; KMT2A-rearranged (about 50 patients) CRc 90%; 12-month overall survival 94% (NPM1-mutated) and 71% (KMT2A-rearranged).",
+   "safety": "With 7+3: Grade 3 differentiation syndrome 4%, Grade 3 QTc prolongation 3% (none ziftomenib-related), no Grade 4 events of either, 60-day mortality 2% in NPM1-mutated. The monotherapy label carries a boxed warning for differentiation syndrome.",
+   "evidenceGaps": "Phase 1b is single-arm and small; the placebo-controlled CR and MRD gain over 7+3 and ven/aza is unproven; no survival data from a randomized trial; ven/aza tolerability in older patients is unreported in the sources opened.",
+   "nextCatalyst": "ASH 2026 KOMET-007 oral and poster on 14 Dec 2026 and investor webcast 15 Dec; KOMET-017 initial topline in 2028.",
+   "competition": "Revumenib is in two frontline Phase 3s: REVEAL-ND with intensive chemo (NCT07211958, n=468, primary completion 2029-06) and a ven/aza study (NCT06652438, n=448, 2029-12; likely Syndax's EVOLVE-2). Bleximenib has a Phase 3 with ven/aza (NCT06852222, n=600, 2029-06) and one with intensive chemo (NCT07223814, n=875, 2030-06). KOMET-017 is the largest and the first to guide topline.",
+   "categoryName": "Newly diagnosed NPM1-mutated/KMT2A-rearranged AML: menin inhibitor combinations",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Revuforj/revumenib (Syndax), bleximenib (Johnson & Johnson), enzomenib (Sumitomo Pharma), Venclexta/venetoclax plus azacitidine (AbbVie/Genentech), 7+3 chemotherapy, Vanflyta/quizartinib (Daiichi Sankyo), midostaurin (Novartis)",
+   "risks": [
+    "Phase 3 may miss overall survival or event-free survival against strong standards of care.",
+    "Early topline may be a CR readout that does not support launch without survival data; final completion is November 2031.",
+    "Differentiation syndrome and QTc effects may limit use with ven/aza in older, unfit patients."
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07007312 (KOMET-017)",
+     "date": "2026.11.12",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07007312"
+    },
+    {
+     "name": "Kura and Kyowa Kirin KOMET-007 7+3 data release (EHA 2026)",
+     "date": "2026.06.11",
+     "url": "https://www.stocktitan.net/news/KURA/kura-oncology-and-kyowa-kirin-report-encouraging-long-term-results-cee47zcuhv7j.html"
+    },
+    {
+     "name": "Kura Q3 2026 results press release (KOMET-017 2028 topline)",
+     "date": "2026.11.10",
+     "url": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-third-quarter-2026-financial-results-and-uto3g0c308vu.html"
+    },
+    {
+     "name": "ClinicalTrials.gov revumenib frontline Phase 3 listing",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=revumenib&query.term=newly+diagnosed&pageSize=10"
+    },
+    {
+     "name": "ClinicalTrials.gov bleximenib listing",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=bleximenib&pageSize=10"
+    }
+   ]
+  },
+  {
+   "id": "darlifarnib-ccrcc-cabozantinib",
+   "drug": "darlifarnib",
+   "brand": "",
+   "codes": "KO-2806",
+   "indication": "Cabozantinib-naive clear cell renal cell carcinoma (ccRCC), with cabozantinib",
+   "modality": "small molecule",
+   "target": "Farnesyltransferase",
+   "mechanism": "Next-generation farnesyltransferase inhibitor that blocks RAS-pathway signalling and deepens responses to targeted drugs such as cabozantinib.",
+   "stage": "Phase 1",
+   "stageDetail": "FIT-001 (NCT06026410, Phase 1a/1b) reported Phase 1a data in 34 evaluable cabozantinib-naive patients; the randomized Phase 1b versus cabozantinib alone completes enrollment in 1H 2027 with initial data in 2H 2027; a registrational study is planned for 2028.",
+   "designations": "None announced in the sources opened.",
+   "rights": "Wholly owned by Kura; granted composition-of-matter patents (expiry not stated in the 10-K).",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Wholly owned oncology combination: 55%, at the low end of the 55-65 guide because it is sold with a third-party drug; the sources show no third-party royalty obligations.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "About 24,000 second-line-plus ccRCC patients a year in the US and EU5 (assumption); 20% use darlifarnib for a year at about $85k blended net price gives about $400M. Not a published estimate.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "Estimate, unverified: composition patents filed about 2022; expiry not stated in the 10-K.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 5,
+   "posRationale": "Oncology Phase 1 base rate is about 5%. Add for a clear single-arm signal (ORR 33-50%, median PFS 13 months in cabozantinib-naive patients) and a randomized Phase 1b coming. Subtract because the benchmark is cross-trial, the add-on benefit is unproven and neutropenia needed management. The next catalyst (randomized Phase 1b data) is 45%; approval is 10%.",
+   "keyTrial": "FIT-001 (NCT06026410) Phase 1a/1b, up to 300 patients across solid tumors; Phase 1b randomizes darlifarnib plus cabozantinib against cabozantinib alone in refractory cabozantinib-naive ccRCC.",
+   "efficacy": "Phase 1a (KCRS, 27 Jul 2026): ORR 33% to 50% across dose levels in 34 cabozantinib-naive patients; median PFS 13 months pooled; median response duration not estimable at most doses; more than half still on treatment. Cabozantinib-exposed ccRCC (Q2 2026 release): ORR 44%, disease control rate 94%.",
+   "safety": "Reported as manageable and consistent with the single agents, including at full-dose cabozantinib; neutropenia was managed with dose interruption, reduction and supportive care (72 RCC patients in the safety set). No rates disclosed.",
+   "evidenceGaps": "No randomized data yet; single-arm benchmark against historical cabozantinib results; no neutropenia rates or confidence intervals disclosed; no designations; Phase 3 design and endpoints not defined.",
+   "nextCatalyst": "FIT-001 randomized Phase 1b initial data, 2H 2027 (company guidance).",
+   "competition": "Second-line ccRCC is crowded with cabozantinib-based, axitinib-based and PD-1 combinations and the HIF-2 alpha inhibitor belzutifan. Darlifarnib would have to show a clear PFS advantage over cabozantinib alone.",
+   "categoryName": "Clear cell renal cell carcinoma: second-line targeted combinations",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Cabometyx/cabozantinib (Exelixis), Inlyta/axitinib (Pfizer), Lenvima/lenvatinib (Eisai), Welireg/belzutifan (Merck), Opdivo (Bristol Myers Squibb), Keytruda (Merck)",
+   "risks": [
+    "Neutropenia limits dose and combination duration.",
+    "Add-on benefit over cabozantinib alone may not clear a Phase 3 bar.",
+    "A large Phase 3 needs funding and may require a partner."
+   ],
+   "sources": [
+    {
+     "name": "Kura darlifarnib plus cabozantinib release (KCRS 2026)",
+     "date": "2026.07.27",
+     "url": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-durable-clinical-activity-of-darlifarnib-plus-yifufkq7avz8.html"
+    },
+    {
+     "name": "Kura Q2 2026 results press release (cabozantinib-exposed data)",
+     "date": "2026.08.12",
+     "url": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-second-quarter-2026-financial-afoyfysnf2rs.html"
+    },
+    {
+     "name": "Kura Q3 2026 results press release",
+     "date": "2026.11.10",
+     "url": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-third-quarter-2026-financial-results-and-uto3g0c308vu.html"
+    },
+    {
+     "name": "ClinicalTrials.gov darlifarnib listing (NCT06026410)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=darlifarnib&pageSize=20"
+    }
+   ]
+  },
+  {
+   "id": "darlifarnib-hras-salivary-gland-cancer",
+   "drug": "darlifarnib",
+   "brand": "",
+   "codes": "KO-2806",
+   "indication": "HRAS-mutant salivary gland cancer (monotherapy)",
+   "modality": "small molecule",
+   "target": "Farnesyltransferase (HRAS prenylation)",
+   "mechanism": "Blocks farnesylation, which HRAS needs to attach to the cell membrane and signal.",
+   "stage": "Phase 1",
+   "stageDetail": "No disease-specific data disclosed. FDA alignment reached on the design of a single-arm registrational monotherapy study of about 40 patients; study start targeted for 1H 2027 (Q3 2026 release).",
+   "designations": "None announced in the sources opened.",
+   "rights": "Wholly owned by Kura.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Wholly owned rare-disease oncology drug: 60%, midpoint of the 55-65 oncology guide; no third-party royalties found.",
+   "peakSalesUSDm": 50,
+   "peakSalesBasis": "Assumption: about 600 treatable HRAS-mutant recurrent or metastatic salivary gland patients a year in the US and EU5 at about $170k a year net and 45% penetration gives about $46M; I use $50M. No published estimate. The first-pass seed assumed head and neck cancer at $400M; the current program is salivary gland.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.3,
+   "yearsToPeak": 4,
+   "loeYear": 2042,
+   "loeBasis": "Estimate, unverified: composition patents filed about 2022; expiry not stated in the 10-K.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 5,
+   "posRationale": "Oncology Phase 1 base rate is about 5%. Double for a biomarker-selected target and add for FDA alignment on a single-arm path. Cap at 15% because the release shows no efficacy data, response endpoint or designation for darlifarnib in HRAS-mutant salivary gland cancer. The next decisive event is the registrational readout, which the company has not timed.",
+   "keyTrial": "Planned registrational single-arm study, n about 40, HRAS-mutant salivary gland cancer; no comparator; not yet started.",
+   "efficacy": "No disease-specific data disclosed. Phase 1 solid-tumor data exist in other settings (see ccRCC and KRAS lines).",
+   "safety": "Not reported for this setting; neutropenia was managed with dose changes in the RCC combination.",
+   "evidenceGaps": "No disease-specific efficacy or safety data; the response-rate threshold the FDA will accept is not disclosed; patient numbers are small and enrollment may be slow.",
+   "nextCatalyst": "Registrational study start, 1H 2027 (company guidance); data timing not guided.",
+   "competition": "No HRAS-targeted drug is approved in salivary gland cancer. Treatment relies on chemotherapy, androgen-pathway therapy, HER2-directed drugs and tumor-agnostic NTRK or RET inhibitors for the small subsets that carry those targets.",
+   "categoryName": "HRAS-mutant salivary gland cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Enhertu/trastuzumab deruxtecan (Daiichi Sankyo/AstraZeneca, HER2+), Vitrakvi/larotrectinib (Bayer, NTRK), Retevmo/selpercatinib (Eli Lilly, RET), androgen deprivation therapy",
+   "risks": [
+    "No disease-specific efficacy data disclosed.",
+    "Very small market limits value even if approved.",
+    "Single-arm trial may not meet the FDA response benchmark."
+   ],
+   "sources": [
+    {
+     "name": "Kura Q3 2026 results press release (salivary gland registrational study)",
+     "date": "2026.11.10",
+     "url": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-third-quarter-2026-financial-results-and-uto3g0c308vu.html"
+    },
+    {
+     "name": "ClinicalTrials.gov darlifarnib listing (NCT06026410)",
+     "date": "2026.11.28",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=darlifarnib&pageSize=20"
+    }
+   ]
+  },
+  {
+   "id": "darlifarnib-kras-mutant-combinations",
+   "drug": "darlifarnib",
+   "brand": "",
+   "codes": "KO-2806",
+   "indication": "KRAS-mutant pancreatic cancer and non-small cell lung cancer, with KRAS inhibitors (adagrasib in KRAS G12C tumors; daraxonrasib in pancreatic cancer)",
+   "modality": "small molecule",
+   "target": "Farnesyltransferase",
+   "mechanism": "Added to KRAS inhibitors to delay resistance and deepen responses by blocking the RAS-membrane localization pathway.",
+   "stage": "Phase 1",
+   "stageDetail": "FIT-001 combination with adagrasib reported 26 evaluable patients at the 25 Mar 2026 cut; a Phase 1 with daraxonrasib in second-line-plus KRAS-mutant pancreatic cancer starts 1H 2027 with preliminary data in 2H 2027.",
+   "designations": "None announced in the sources opened.",
+   "rights": "Wholly owned by Kura. Adagrasib (Mirati, a Bristol Myers Squibb company) and daraxonrasib (Revolution Medicines) are third-party drugs; no Kura payment obligation was found in the sources opened.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned oncology sold in combination with a partner's KRAS inhibitor: 50%, below the 55-65 guide for the dependence on a third-party drug.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Assumption: pancreatic and NSCLC patients on KRAS inhibitors in the US and EU5 at 20% add-on use and about $90k a year net. A Mizuho estimate cited by BioSpace (27 May 2026) puts the opportunity near $2B; I did not accept it.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "Estimate, unverified: composition patents filed about 2022.",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 5,
+   "posRationale": "Oncology Phase 1 base rate is about 5%. Early ORRs are encouraging (67% pancreatic, 50% NSCLC, tumor shrinkage in 77% of 26 patients) but small, uncontrolled and dependent on other companies' drugs; I keep approval at the base rate.",
+   "keyTrial": "FIT-001 (NCT06026410), Phase 1, darlifarnib 3, 5 or 8 mg on days 1-7 and 15-21 plus adagrasib 400 mg twice daily; 30 patients enrolled, 26 evaluable (KRAS G12C pancreatic, NSCLC, colorectal).",
+   "efficacy": "Tumor shrinkage 77% (20/26) overall and 94% (15/16) in KRAS-inhibitor-naive patients; confirmed ORR 67% in pancreatic, 50% in NSCLC, 29% in KRAS-inhibitor-naive colorectal; median follow-up 6.7 to 8.9 months; 37% still on treatment at the 25 Mar 2026 cut.",
+   "safety": "Described as well tolerated with a manageable safety profile; no adverse event rates disclosed. The 8 mg darlifarnib dose will not advance in this combination.",
+   "evidenceGaps": "No adverse event rates; no comparison with adagrasib alone; response durability unknown; dependence on partner drug supply and development.",
+   "nextCatalyst": "Preliminary darlifarnib plus daraxonrasib pancreatic data, 2H 2027 (company guidance).",
+   "competition": "KRAS inhibitors are advancing rapidly on their own, including in the first-line setting; the add-on benefit must beat what these drugs achieve alone or in other combinations.",
+   "categoryName": "KRAS-mutant pancreatic cancer and NSCLC: KRAS inhibitor combinations",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Krazati/adagrasib (Bristol Myers Squibb), daraxonrasib (Revolution Medicines), Lumakras/sotorasib (Amgen), divarasib (Roche), olomorasib (Eli Lilly)",
+   "risks": [
+    "Uncontrolled early data may not hold up in randomized trials.",
+    "Depends on partners' KRAS inhibitors and their own competition.",
+    "Phase 3 would be expensive; funding from Kura's own balance sheet is uncertain."
+   ],
+   "sources": [
+    {
+     "name": "Kura darlifarnib plus adagrasib release (ASCO 2026)",
+     "date": "2026.05.26",
+     "url": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-strong-clinical-activity-and-safety-with-5uxbutx2nj29.html"
+    },
+    {
+     "name": "Kura Q2 2026 results press release",
+     "date": "2026.08.12",
+     "url": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-second-quarter-2026-financial-afoyfysnf2rs.html"
+    },
+    {
+     "name": "Kura Q3 2026 results press release (daraxonrasib study start 1H 2027)",
+     "date": "2026.11.10",
+     "url": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-third-quarter-2026-financial-results-and-uto3g0c308vu.html"
+    },
+    {
+     "name": "BioSpace on darlifarnib plus Krazati ($2B Mizuho estimate, not opened this session)",
+     "date": "2026.05.27",
+     "url": "https://www.biospace.com/drug-development/kuras-encouraging-cancer-drug-data-could-unlock-2b-market-opportunity"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Kura Oncology 10-Q for quarter ended 30 Sep 2026 (cover, balance sheet; Notes 3, 5, 9, 10, 13 via R pages)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455455/kura-20260930.htm"
+  },
+  {
+   "name": "Kura 10-Q Note 13, Subsequent Events (Oberland, Hercules payoff, TPC equity)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455455/R21.htm"
+  },
+  {
+   "name": "Kura 10-Q Note 10, Stockholders' Equity (ATM, shelf, warrants)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455455/R18.htm"
+  },
+  {
+   "name": "Kura 10-Q Notes 3 and 5, Caspian investment",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455455/R13.htm"
+  },
+  {
+   "name": "Kura Q3 2026 financial results and corporate update (press release)",
+   "date": "2026.11.10",
+   "url": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-third-quarter-2026-financial-results-and-uto3g0c308vu.html"
+  },
+  {
+   "name": "Kura Q2 2026 financial results (press release)",
+   "date": "2026.08.12",
+   "url": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-second-quarter-2026-financial-afoyfysnf2rs.html"
+  },
+  {
+   "name": "Kura FY2025 10-K (patents, designations, equity awards)",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526092567/kura-20251231.htm"
+  },
+  {
+   "name": "Kura and Kyowa Kirin ASH 2026 announcement",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/KURA/kura-oncology-and-kyowa-kirin-to-present-first-ziftomenib-flt3-o0nfaseq8zsu.html"
+  },
+  {
+   "name": "SEC EDGAR filing list for KURA (8-K and S-3 types)",
+   "date": "2026.11.28",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=KURA&type=8-K&dateb=&owner=include&count=10"
+  },
+  {
+   "name": "Stock Titan KURA press-release index",
+   "date": "2026.11.28",
+   "url": "https://www.stocktitan.net/news/KURA/"
+  },
+  {
+   "name": "stockanalysis.com KURA statistics",
+   "date": "2026.11.27",
+   "url": "https://stockanalysis.com/stocks/kura/statistics/"
+  },
+  {
+   "name": "stockanalysis.com KURA forecast (analyst targets)",
+   "date": "2026.11.28",
+   "url": "https://stockanalysis.com/stocks/kura/forecast/"
+  },
+  {
+   "name": "Finviz KURA quote page",
+   "date": "2026.11.27",
+   "url": "https://finviz.com/quote.ashx?t=KURA"
+  },
+  {
+   "name": "Caspian Therapeutics and Kura KO-7246 strategy release (not re-opened)",
+   "date": "2026.10.13",
+   "url": "https://www.stocktitan.net/news/KURA/caspian-therapeutics-and-kura-oncology-outline-ko-7246-development-adus5ruuer91.html"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION: 10-Q cover shares (91,878,694 at 6 Nov 2026), balance sheet, Oberland loan and Hercules payoff (Note 13), ATM and shelf (Note 10), Kyowa Kirin terms (Note 9), Caspian accounting (Notes 3 and 5), PSU and anti-dilutive counts, Q3 and Q2 releases, ASH schedule, EDGAR filing list, Komzifti label, KOMET-017 and competitor trial records on ClinicalTrials.gov, Syndax Q3 sales, analyst targets.\n\nCORRECTIONS TO THE DRAFT: (1) Caspian: the draft said the stake is 'carried at about $30.6M'; the 10-Q shows $30.6M was the fair value of the common stock at deconsolidation, carried at zero at 30 Sep after an equal equity-method loss, plus $4.3M of Series A preferred. I use $34.9M (fair value plus cost) and flag it as company-estimated and illiquid. (2) The ASH KOMET-008 oral is in R/R AML, so it moves to the R/R line; the Syndax event bears on frontline. (3) Darlifarnib stage: FIT-001 is a Phase 1 trial on ClinicalTrials.gov (primary completion Jan 2027); the ccRCC and salivary gland lines were labelled Phase 2 and are now Phase 1. The salivary gland study is planned, not started, and the Q3 release shows no efficacy data, so approval falls from 30% to 15% and next-catalyst from 40% to 30%, peak sales from $100M to $50M (the draft's own arithmetic gave $46M), launch from 2029.9 to 2030.3, and the draft's 'data in 2H 2028' (not guided) is removed. (4) ccRCC launch moves from 2031.5 to 2032.5 because the registrational study only starts in 2028; KRAS launch from 2032.5 to 2033. (5) Frontline launch moves from 2029.7 to 2030.0: topline is guided only to 'in 2028' and a 10-month review follows a filing. (6) Kyowa Kirin $180M milestones: certainty changed from guided to estimated, since no timing is given. (7) Commercial-update thresholds were above consensus (2027 consensus total revenue about $201M less $90M to $110M collaboration implies $90M to $110M of product sales); they now track $110M for 2027. (8) Added label items missing from the draft: embryo-fetal toxicity warning, hemorrhage 38%, QTcF above 480 msec start restriction, 2.2 month median exposure. (9) Syndax ASH event: 19 abstracts (7 oral) per the Syndax release, not 14; the unverified time is removed. (10) Competitor frontline trials: removed unverified 'HOVON' labels; added NCT07223814. (11) Darlifarnib KRAS data are KRAS G12C with adagrasib; the line is relabelled. (12) ccRCC 'cabozantinib-exposed responded less' removed: exposed-disease ORR was 44%, inside the 33-50% naive range.\n\nCONFIRMED UNCHANGED: share counts (basic 92.566M = cover plus TPC shares; market cap 8.35 x 92.566 = 772.9), cash $535.5M, debt $50M, opex $97.5M, LTM revenue $79.3M, Komzifti margin and peak sales, frontline peak and probabilities, ticker, exchange, independence.\n\nUNVERIFIED OR ESTIMATED: cause of the 23% fall on 4 Nov 2026 (no company news; it fell on the day the ASH abstract titles were released and two days after Syndax's Q3 results; the draft's $9.79 pre-drop close was not re-checked). Option and RSU counts after 31 Dec 2025 and the ITM option estimate (the 10-Q gives none). Composition-of-matter patent expiry for ziftomenib (not stated; 2040 assumed) and darlifarnib (2042 assumed). Which Kyowa Kirin milestones make up the $180M and the split between lines (verified total remaining: up to $693.0M in the current field). Long-range consensus revenue (stockanalysis shows only 2026 and 2027). Analyst rating counts conflict: stockanalysis 12 Strong Buy, 3 Buy, 1 Hold versus Finviz 10 Buy, 5 Hold; stockanalysis (S&P Global data) is more detailed. Peak sales for all lines are my builds, not published consensus. Form D filed 18 Nov and insider Forms 4 and 144 filed 16-19 Nov were not opened; they may relate to the TPC placement and insider sales. Kyowa Kirin ex-US filings (Japan, EU) were not found and are not modelled. The Q3 release does not mention the ATM or shelf; the 10-Q and EDGAR (S-3ASR filed 10 Nov 2026) confirm them.\n\nPROGRAMS LEFT OUT: ziftomenib plus imatinib in GIST (KOMET-015), pediatric studies (PedAL oral at ASH on 13 Dec 2026), post-transplant maintenance, MEIS1-associated AML, and KO-7246 (diabetes), which sits inside Caspian (counted in other assets). Tipifarnib is not discussed in any source opened.\n\nMODEL CHECK: with my edits the draft model read-out becomes about $0.61B of pipeline rNPV (R/R $518M, frontline about $200M, ccRCC about -$48M, salivary about -$5M, KRAS about -$54M; approximate, not re-run), plus $535.5M cash, less $50M debt, plus $34.9M other assets, about $1.13B or about $11.9 per diluted share (95.1M) against $8.35 (+42%) and a $31.62 analyst mean. The gap sits inside the 50% band. Not in the model: pre-launch commercial losses (Q3 SG&A $30.2M against sales of $13.9M), unallocated corporate costs and the Oberland royalty and interest, which I estimate reduce value by $100M to $200M ($1 to $2 a share), and the roughly 19% dilution from a $150M raise at $8.35. Net of those the model value is roughly $9.5 to $11 a share, so the discount to value is small and mostly reflects the market's lower frontline probability (price implies about 30%). The first-pass seed was too generous on darlifarnib in head and neck and on frontline peak sales; both were already cut.",
+ "valueCase": {
+  "whyCheap": "The stock fell 23% on 4 Nov 2026 (about $9.79 to about $7.2 by 6 Nov; pre-drop close not re-checked) with no company news, and trades in the lower quarter of its 52-week range of $6.75 to $13.90. Komzifti sells about a quarter of Revuforj ($13.9M versus $60.7M in Q3), the label carries a boxed warning and 21% discontinuation, and Kura keeps only half of US profit. Cash burn is about $68M a quarter, the 10 Nov ATM amendment removed its $150M cap, a new automatic shelf was filed, an Oberland loan was drawn and 2026 collaboration revenue guidance was cut to $40M to $45M, which points to more financing.",
+  "marketFears": [
+   "Komzifti stalls below Revuforj and never reaches $350M.",
+   "KOMET-017 fails on survival or event-free survival, or the 2028 readout is only a remission readout that does not support launch.",
+   "The company raises equity at a low price before the 2028 readout (ATM without a cap, S-3ASR filed 10 Nov 2026).",
+   "Oberland debt, which adds interest and a US royalty from Oct 2028, narrows the value left for shareholders."
+  ],
+  "closesGap": [
+   {
+    "event": "ASH 2026 KOMET-007 and KOMET-008 data plus investor webcast (15 Dec) and the Syndax ASH event (14 Dec)",
+    "date": "2026-12-14"
+   },
+   {
+    "event": "Q4 2026 results: first full-year Komzifti sales and 2027 guidance",
+    "date": "2027-03-04"
+   },
+   {
+    "event": "Q2 2027 results: Komzifti sales trajectory after 18 months on the market",
+    "date": "2027-08-10"
+   },
+   {
+    "event": "FIT-001 randomized darlifarnib plus cabozantinib data (2H 2027)",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "KOMET-017 initial topline (2028, midpoint estimate)",
+    "date": "2028-07-01"
+   }
+  ],
+  "trapRisks": [
+   "Equity sold at $7 to $9 to fund the burn dilutes holders by 10% to 20% before the 2028 readout.",
+   "Frontline may need survival data that arrives only after 2031, delaying launch and cutting present value by about 11% a year of delay.",
+   "Kura carries early commercial losses (SG&A of $30.2M a quarter against sales of $13.9M), half the shared development costs and the Oberland interest and royalty, none of which are in the peak margins.",
+   "Darlifarnib spending, a large RCC Phase 3 and Caspian support could absorb cash without a partner.",
+   "A take-under before the readout would crystallize little of the frontline value."
+  ],
+  "financing": "Pro forma cash of about $535M against operating cash use of about $68M a quarter gives about 8 quarters (to about end 2028) before milestones; with the anticipated $180M of Kyowa Kirin payments about 10 to 11 quarters, which is why management says it reaches the 2028 topline. Next financing: an ATM raise under the new automatic shelf, further TPC equity (up to about $20M more) or Oberland tranches (up to $225M more through 2028, some tied to positive KOMET-017 data). Raising $150M at $8.35 would issue about 18M shares, or about 19% of basic shares.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "The price reflects a real launch gap to Revuforj, a 50/50 profit split, a high cash burn with financing overhang, and a binary 2028 frontline readout. My model value is about $11.9 a share before $1 to $2 of unmodelled costs, against $8.35; that gap is inside the uncertainty of the frontline probability and the Komzifti peak."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ziftomenib (Komzifti)",
+  "reason": "Komzifti is approved in R/R NPM1-mutated AML with exclusivity to 2040, but it is the second menin inhibitor to market (Q3 2026 sales $13.9M versus $60.7M for Revuforj, with a third menin inhibitor in Phase 3), peak sales are put at only $350M, and Kyowa Kirin's 50/50 US profit split leaves Kura about 28% of pre-tax profit per sales dollar. The larger value lever is frontline AML (peak $1.1B, 50% approval probability), which rests on open-label uncontrolled Phase 1b data with a Phase 3 readout around 2028, and darlifarnib is only Phase 1, so the value rests mostly on assets without controlled proof and Solid's single clear weakness is not met.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "Revuforj (Syndax) is the first mover, outsells Komzifti about 4 to 1, and is running two frontline Phase 3s (REVEAL-ND and a ven/aza study); bleximenib is also in a frontline Phase 3 with ven/aza, so the menin class is getting crowded and could cap Komzifti's frontline share and pricing.",
+   "KOMET-017 may fail to show overall survival or event-free survival benefit against strong standards of care, and an early CR readout may not support launch; the boxed differentiation syndrome warning, QTc monitoring and 21% discontinuation also limit community use.",
+   "Cash burn of about $68M a quarter, the removal of the ATM's $150M cap, a new shelf and an Oberland loan imply ongoing dilution or debt, while the 50/50 US profit split with Kyowa Kirin caps what shareholders keep even if sales grow."
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-11-29",
+  "checked": true,
+  "annualUSDm": 110,
+  "annualBasis": "The record gives Q3 SG&A $30.2M of $97.5M opex, so R&D is about $67.3M a quarter ($269M a year) and SG&A $121M. The model charges $203M a year of listed-drug development, leaving about $66M of R&D that belongs to none of the listed drugs (ziftomenib R/R lifecycle, KOMET-007/008, GIST, pediatrics). SG&A of $121M plus that $66M, less $40M of cost the 28% margin on $55.6M of sales already charges, gives about $147M, less about $40-45M of signed Kyowa Kirin collaboration revenue (2026 guide) gives about $105M (about $125M if the margin covers only the roughly $20M of true selling cost). Top-down cross-check: $272M cash use less the model's $187M net charge is $85M, plus about $20M of interest income already netted in the burn, gives about $105M; I take $110M.",
+  "untilYear": 2032,
+  "untilBasis": "Frontline launch is modelled for 2030.0, plus two years gives 2032.0; Komzifti's peak margin of about $98M a year does not cover the unmodelled cost plus development, and the record's runway guidance stops at the 2028 topline, so nothing supports an earlier date.",
+  "raiseUSDm": 175,
+  "raiseBasis": "Cash need from 1 Oct 2026 to 2032 (21 quarters): Q4 2026 $68M, then net burn of about $205M, $195M, $180M (plus about $30M of frontline pre-launch build), $115M and $85M for 2027-2031 (frontline development $250M to 2030, darlifarnib at about half the model's $122M a year, $110M unmodelled cost, less 28% of Komzifti sales of $110M rising to $340M, less interest), about $845M, plus about $30M for 2029 pre-launch selling and about $15M of Oberland interest and US royalty, about $890M. Less $536M cash and the $180M Kyowa Kirin milestones (counted once; the 2027 collaboration guide of $90-110M is not added on top) gives about $175M, or about 21M shares (23% of basic shares). No debt falls due before 2032 (Oberland matures Nov 2033); the guidance covers only to the 2028 topline (about 10 to 11 quarters at a flat $68M with milestones), and the raise would rise sharply if darlifarnib is funded in full.",
+  "_checkNote": "The G&A-only bottom-up left out about $66M of R&D that belongs to none of the listed drugs, and the margin on current sales covers only about $20-40M of cost, so I raised the annual figure from $100M to $110M. The raise goes from $150M to $175M because the colleague's burn path omits pre-launch selling for 2029-31 and the Oberland interest and royalty, and risks double-counting the 2027 collaboration guide with the $180M milestones; 2032 stands."
+ },
+ "pipelinePromise": {
+  "date": "2026-11-29",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "ziftomenib-newly-diagnosed-aml",
+  "drug": "ziftomenib",
+  "indication": "Newly diagnosed NPM1-mutated or KMT2A-rearranged AML, in combination with venetoclax/azacitidine or 7+3 chemotherapy (KOMET-017)",
+  "evidence": "There is no randomized or controlled data in frontline AML. The case rests on the open-label, single-arm Phase 1b KOMET-007 with 7+3 (cut 10 Apr 2026): NPM1-mutated n=49 (600 mg) CRc 96%, MRD-negative CRc 85% locally (79% centrally), 12-month overall survival 94%; KMT2A-rearranged (about 50 patients) CRc 90%, 12-month survival 71%.",
+  "vsStandard": "The record gives no controlled comparison and no numbers for 7+3 or ven/aza, only that these standards already give high remission rates, so the placebo-controlled gain in CR, MRD, event-free survival or overall survival over them is unproven; KOMET-017 is the largest and first to guide topline among the menin-inhibitor frontline Phase 3s (revumenib and bleximenib have two each, with primary completion 2029 to 2030).",
+  "mechanism": "Validated in relapsed or refractory AML by approved Revuforj (revumenib) and by Komzifti itself (approved 13 Nov 2025), but not yet in newly diagnosed AML, where no menin inhibitor has shown a randomized benefit.",
+  "path": "KOMET-017 (NCT07007312, about 1,300 patients, two placebo-controlled Phase 3 studies) started 26 Sep 2025 and is recruiting; the record lists CR as a US dual primary alongside survival but states no FDA agreement on the package, and no frontline designation is found.",
+  "risk": "The Phase 3 may miss overall survival or event-free survival against strong standards of care, or the 2028 topline may be only a remission readout that does not support launch without survival data (primary completion November 2031).",
+  "provesIt": {
+   "event": "KOMET-017 initial topline results (guided for 2028, year only; the 14 Dec 2026 ASH KOMET-007 data are still non-randomized and would not change the grade)",
+   "date": "2028-07-01"
+  },
+  "_checkNote": "The grade holds at Early signal: the only data are open-label single-arm Phase 1b, there is no controlled result, and the frontline mechanism is unvalidated and the pivotal design has no recorded FDA agreement. I corrected wording the record does not support: \"final completion\" in the risk field is primary completion in November 2031, \"three menin inhibitors\" in vsStandard is now stated as the two competitors' trials, and path now notes the CR dual primary but no stated FDA agreement."
+ }
+}

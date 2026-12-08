@@ -1,0 +1,514 @@
+{
+ "ticker": "AGEN",
+ "name": "Agenus Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Lexington, Massachusetts",
+ "website": "https://www.agenusbio.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger or tender offer found. EDGAR filing list (checked 2026-12-07) shows the Q3 10-Q and results 8-K (2026-11-05), a board-change 8-K (2026-11-23, Lead Director Thomas Harrison died 2026-11-17), a resale S-3 (2026-09-11) and 13G ownership filings. Commodore Capital led the July 2026 private placement and gets two board seats. Management says it is 'in active discussions with potential strategic and financial partners' on out-licensing, asset sales, project financing and other alternatives (10-Q Note A); no deal is announced.",
+ "profile": "clinical_stage",
+ "oneLiner": "Agenus develops botensilimab (BOT, an anti-CTLA-4 antibody) with balstilimab (BAL, an anti-PD-1 antibody) in microsatellite-stable colorectal cancer, now centred on the not-yet-started Phase 3 ROBBIN neoadjuvant colon trial; it has early-access sales in France and conditional authorizations in Armenia but no FDA or EMA approval.",
+ "whyOnList": "At $5.97 the market cap is $270M on basic shares ($398M with 21.4M pre-funded warrants counted) against $86.9M of cash, $64.7M of debt and preferred claims and going-concern doubt; management guides cash through Q3 2027 only. The next 18 months hold the first ROBBIN patient dosed (Q1 2027), the 60-patient milestone that starts a 30-day expiry clock on $85M of Series A warrants (Q2 2027) and the interim pathologic response read that does the same for $170M of Series B warrants (H2 2027): financing events as much as data events.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Colorectal cancer",
+  "Immuno-oncology"
+ ],
+ "market": {
+  "price": 5.97,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 270.1,
+  "sharesBasicM": 45.247,
+  "sharesDilutedM": 80.1,
+  "sharesNote": "Basic = 45,246,510 common shares (10-Q cover, 2026-11-03; 45,208,556 at 2026-09-30). Price x basic = 5.97 x 45.247 = $270.1M. Not in the cover count: 21,409,212 pre-funded warrants from the July 2026 placement (exercise price $0.01, no expiry, none exercised at 2026-09-30; Note N), which are counted as shares in the diluted figure (basic plus pre-funded = 66.656M, market cap $397.9M on that basis). Diluted 80.1M by the treasury method at $5.97: 45.247 basic + 21.409 pre-funded + 6.907 Series A warrants (21,144,277 at $4.02: 21.144 x (1 - 4.02/5.97)) + 5.321 Series B warrants (33,797,214 at $5.03: 33.797 x (1 - 5.03/5.97)) + 0.101 note-holder warrants (221,525 at $3.25: 97,500 + 67,500 + 56,525 per Note G; 0.2215 x (1 - 3.25/5.97)) + about 1.1M net from options (estimate: 12,382,097 options outstanding at a weighted average $6.03; the 2,054,413 repriced options at $4.47 (1,498,024) and $2.98 (556,389) give 0.376 + 0.279 = 0.655M; about 6.7M of the 8.63M granted in 2026 at a weighted $5.79 add roughly 0.4M; the CEO's 1,971,500 market-condition options need a price of 3x to 8x $7.78 and are excluded; legacy options of about 1.7M at high strikes are out of the money; the strike table is not in the filing, so this is a judgment) + 0.035 non-vested shares = 80.1M. Not counted: Ligand warrant (867,052 at $7.50 after the January 2026 repricing, out of the money), Series A-1 preferred (convertible into about 17,000 shares at $1,897.20). Full exercise of the Series A and B warrants would add 54.9M shares and $255M of cash (the treasury method here credits only the part funded by the strike). Series A expires 30 days after disclosure of 60 patients dosed in ROBBIN; Series B expires 30 days after disclosure of pathologic response data for 50 patients, and also the day after Series A expires unless the holder has exercised that Series A in full (10-Q Note N). At-the-market: B. Riley program covers up to 20.6M shares on a $300M shelf; 3.9M shares sold for $15.1M in the nine months, none in Q3. Medpace returned 1,318,084 shares in January 2026; Zydus affiliate Zynext bought 2,133,333 shares in January 2026.",
+  "cashUSDm": 86.9,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 64.7,
+  "debtNote": "Claims ahead of common shareholders at 2026-09-30 (10-Q balance sheet, Notes G, H, N): (1) Notes payable, principal $30.2M: promissory note to Ocean 1181 LLC $24.75M (maturity extended on 2026-08-12 from 2026-11-30 to 2029-11-30 for a $0.2M fee; the 10-Q says most scheduled debt service is secured by real estate), 2015 senior subordinated notes $5.09M (maturity 2027-01-18, extended from 2026-06-20; note holders also hold 221,525 warrants at $3.25), debentures $0.15M, other $0.21M. (2) Series A-1 convertible preferred, 31,620 shares, liquidation value $34.5M: ranks senior to common in a liquidation, redeemable by the company at face value plus accrued dividends (about $0.2M a year), not by the holder; convertible into only about 17,000 shares, so it is counted as a claim of $34.5M. Total debtUSDm = 30.197 + 34.480 = $64.7M. NOT COUNTED: operating lease liabilities $9.7M ($0.95M current, $8.73M non-current), left out under the tracker's definition of debt (rent is an operating cost). SOLD ROYALTIES, $237.9M carrying value ($118.5M current, $119.5M non-current; $238.9M before $0.9M of costs), not counted as debt and the sold streams not counted as assets: (a) HCR bought 100% of the GSK royalties on vaccines containing QS-21 for $190M in 2018 (effective rate 24.3%); GSK pays HCR directly, Agenus receives none of it, and the liability reduces only as GSK royalties are paid to HCR ($82.7M of non-cash royalty revenue in nine months, no cash to Agenus). (b) Ligand bought, for $75M in 2024 (effective rate 21.0%), 31.875% of milestones and 18.75% of royalties under the BMS, UroGen, Gilead, Merck and Incyte licences, and a 2.625% synthetic royalty on worldwide BOT and BAL net sales. The 10-Q and 10-K describe both as sales of future royalty and milestone streams repaid only out of those streams; neither discloses a put option, buy-back right, minimum payment or guarantee, and the 10-Q does not describe recourse to Agenus cash. Ligand released liens on some assets in January 2026 in exchange for repricing its warrant. Treating the $237.9M as debt would require also valuing the sold streams as assets, which nets to about zero for common holders, so both are left out. What does reduce the value of BOT+BAL: the Ligand 2.625% synthetic royalty on worldwide sales (may rise by 1 point on certain events; reduced above a sales threshold; all Ligand payments halve after a return hurdle) and a low- to mid-single-digit royalty owed to the Ludwig Institute on all net sales (2025 10-K); both are deducted in the asset margins. Full terms of the Ligand and HCR agreements (exhibits) were not read: whether either has a buy-back or minimum payment is unverified. OTHER: accounts payable $46.7M and accrued liabilities $31.8M are working capital (payables fell $36.3M in 2026 as Zydus and placement cash paid old balances). Zydus contract asset $32.0M is a credit usable only for Zydus clinical supply, not cash. Going concern: Note A and MD&A state that substantial doubt exists about continuing as a going concern for at least one year after issuance.",
+  "quarterlyOpexUSDm": 20.1,
+  "runwayGuidance": "10-Q Note A and MD&A: cash 'together with the net proceeds of the Private Placement, are expected to fund our operations and capital expenditure requirements through the third quarter of 2027, assuming no exercise of the Series A or Series B Warrants'; 'if all such warrants are exercised for cash, the Company expects these resources to fund operations through year-end 2031'. The company also says advancing registration and commercialization 'will require additional capital', that it is in active discussions on out-licensing, asset sales, project financing and other alternatives, and that 'substantial doubt exists' about going concern. Q3 2026 operating expenses were $20.1M (R&D $11.6M, G&A $8.4M) with $6.1M of early-access revenue; nine-month operating cash flow was -$87.2M including a $36.3M fall in payables and a $15.2M rise in receivables. ROBBIN will raise spend from this level.",
+  "ltmRevenueUSDm": 133.9,
+  "consensusPriceTargetUSD": 27,
+  "analystRatingSummary": "3 analysts, consensus Strong Buy, mean target $27.00 (stockanalysis.com quote page, checked 2026-12-07); individual brokers not identified."
+ },
+ "otherAssetsUSDm": 24.1,
+ "otherAssetsNote": "$24.1M = MiNK Therapeutics stake about $16.5M + Zydus escrow $7.6M. MiNK (Nasdaq: INKT): Agenus owned about 43% at 2026-09-30, carried at fair value $27.3M when INKT closed $12.55; at the 2026-11-25 close of $7.56 the same shares (about 2.18M, inferred from 27.3 / 12.55) are worth about $16.5M (INKT closed $9.07 on 2026-12-04). Not counted: $16.3M 'due from related party' owed by MiNK (MiNK has $7.9M of current assets and negative equity, collectability doubtful), the $7.6M escrow is counted because it is releasable about 12 months after the 2026-01-15 closing 'in accordance with predefined parameters', and the $32.0M Zydus 'contract asset', which is a credit for future clinical supply (up to $50M over 36 months, restricted and usable only to pay Zydus), not cash. Early-access receivables ($17.1M, of which management expects $11.8M more net of rebates) are working capital set against $78.5M of payables and accruals. Sold royalty streams (GSK QS-21 to HCR; shares of BMS, UroGen, Gilead, Merck and Incyte partner payments to Ligand) carry no value to common shareholders. Zydus owes Agenus a 5% royalty on BOT+BAL net sales in India and Sri Lanka (value not modelled). SaponiQx (majority-owned adjuvant business, non-controlling interest -$6.8M) carries no value in the record. Also not counted: up to about $49.4M of potential Merck milestones that remain after the Ligand and XOMA sales (10-K; low probability, unmodelled).",
+ "thesis": {
+  "bull": [
+   "ROBBIN is a wholly owned, FDA-aligned Phase 3 (n=850, event-free survival primary, design agreed with the FDA on population, regimen, control arm, endpoint and interim plan) in a large setting: high-risk Stage II/III MSS colon cancer treated with a short course (one BOT dose and three BAL doses) before surgery.",
+   "Neoadjuvant Phase 2 signal: UNICORN (n=14 per cohort, Nature Medicine 2026) gave 36% major and 29% pathologic complete response in MSS/pMMR with BOT+BAL, with no recurrence at 19.2 months median follow-up; in dMMR, NEOASIS and UNICORN gave 72% to 93% pathologic complete response.",
+   "Metastatic MSS colorectal Phase 1b (n=123, no active liver metastases) has median overall survival 21.2 months, 21% confirmed response and 3-year survival about 33%, against roughly 10 to 14 months historically for later-line regimens; this is real clinical activity in a cancer where checkpoint drugs normally fail.",
+   "Financing optionality is large and linked to milestones: Series A ($4.02, 21.1M shares, $85M) and Series B ($5.03, 33.8M shares, $170M) warrants expire 30 days after the 60-patient dosing and 50-patient response disclosures (Series B also lapses when Series A does, unless exercised), so a share price above the strikes forces up to $255M of cash into the company; the July investors include Commodore, RA Capital, TCGX, Invus and Ligand.",
+   "Early-access sales (France AAC, named-patient programs) produce about $6M a quarter, and Armenia's conditional authorizations (Botvymo and Evamplix, effective 2026-10-02) are the first marketing authorizations anywhere."
+  ],
+  "bear": [
+   "Going-concern doubt is stated in the 10-Q (Note A), runway without warrant exercise ends in Q3 2027, and ROBBIN alone (850 patients, EFS readouts 2H 2029 and 2H 2030, registry primary completion 2032-01) needs far more than the $86.9M on hand. Warrants are at holders' discretion.",
+   "The FDA said in July 2025 that the metastatic data 'does not appear to meet the standard of reasonably likely to predict benefit' and asked for a randomized trial. BATTMAN, the randomized metastatic Phase 3 run by the Canadian Cancer Trials Group, was terminated in July 2026 after 21 patients because Agenus stopped paying; no randomized metastatic trial is now running.",
+   "$64.7M of debt and preferred claims (promissory note, 2015 notes, $34.5M preferred), $238M of non-cash sold-royalty liabilities that give Agenus nothing, and 2.625% (Ligand) plus a Ludwig royalty on all BOT+BAL sales; 2026 profit came from asset sales (Zydus gain $40.4M) and non-cash royalty revenue, not operations.",
+   "Neoadjuvant pathologic response in 14 patients is a weak surrogate for event-free survival in a Stage II/III population cured by surgery and chemotherapy in most cases; a short course of a CTLA-4 antibody carries immune toxicity (97% of 34 long-term survivors with colitis resolved, but immune-mediated events were more frequent in long-term survivors) in patients who are not metastatic.",
+   "Governance and execution: a securities class action dismissed in March 2026 is on appeal to the First Circuit; the SEC closed its investigation in May 2026; one board seat is vacant after the Lead Director's death; clinical supply depends on Zydus-run plants that Agenus sold."
+  ],
+  "keyDebate": "Can Agenus fund ROBBIN to a 2029-2030 event-free-survival readout (the $255M of warrants only pay if the shares trade above $4.02 and $5.03 when the milestones hit), and if it does, does a 14-patient pathologic response signal turn into an event-free-survival win in MSS colon cancer?"
+ },
+ "assets": [
+  {
+   "id": "bot-bal-neoadjuvant-mss-colon-robbin",
+   "drug": "botensilimab plus balstilimab",
+   "brand": "none (not approved)",
+   "codes": "AGEN1181 (BOT) + AGEN2034 (BAL)",
+   "indication": "Previously untreated high-risk Stage II (cT4N0M0) or Stage III (cT1-4N+M0) MSS/pMMR colon cancer, short-course neoadjuvant before surgery (ROBBIN)",
+   "modality": "antibody combination (two monoclonal antibodies)",
+   "target": "CTLA-4 (BOT) and PD-1 (BAL)",
+   "mechanism": "Antibody combination blocking CTLA-4 and PD-1, short course before surgery",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 registered on ClinicalTrials.gov 2026-11-25 (NCT07958080): not yet recruiting, estimated start 2027-01, sponsor Agenus alone, no collaborators. Company guidance (10-Q, Q3 release): first patient dosed Q1 2027, 60 patients dosed Q2 2027, interim pathologic response H2 2027 (Q4 2027 in the release text), interim EFS analysis 2H 2029, final EFS 2H 2030. The registry shows primary completion 2032-01 and study completion 2033-12, later than the company's final EFS guidance. No patient has been dosed.",
+   "designations": "None found in the sources opened.",
+   "rights": "Agenus owns BOT and BAL worldwide outside India and Sri Lanka, where Zydus has an exclusive licence for a 5% royalty on net sales (to the later of patent expiry or 10 years after first sale in a country). Ligand owns a 2.625% synthetic royalty on worldwide net sales of BOT and BAL (may rise 1 point on certain events; reduced above a sales threshold and halved after a return hurdle). Agenus sponsors and pays for ROBBIN (registry: no collaborators; funded by the July 2026 placement and any warrant exercise). A low- to mid-single-digit royalty on all net sales is owed to the Ludwig Institute (2025 10-K). Clinical supply partly comes from Zydus (up to $50M of supply credits). BAP Pharma is the French early-access partner. Agenus sold its manufacturing plants to Zydus in January 2026 but kept committed capacity.",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "Wholly owned oncology benchmark 55-65%; set at 55 for a first launch that must build a US oncology sales force. Less 2.625% Ligand synthetic royalty on worldwide sales (could be 3.6% if the 1-point increase is triggered) and about 4% Ludwig royalty (low- to mid-single digit; exact rate not disclosed) = 55 - 2.6 - 4 = about 48%. The 5% Zydus royalty in India and Sri Lanka is income and ignored. The sold HCR/Ligand partner streams do not touch BOT+BAL sales.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Own estimate; no sell-side figure found. Company estimate: 38,000 US patients a year with high-risk Stage II/III MSS colon cancer and a US opportunity above $7B (10-Q; company figure, not independent). At 20% peak penetration of 38,000 and about $100,000 net price for a four-dose course = $760M US; add about $100M from Europe and Japan at lower prices and share = about $800M after rounding. Penetration is held at 20% because the evidence is pathologic response in cohorts of 14 and the comparator is surgery plus chemotherapy that cures most patients. Not double counted with the metastatic line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.0,
+   "yearsToPeak": 6,
+   "loeYear": 2045.0,
+   "loeBasis": "Biologic: 12 years of US regulatory exclusivity from an assumed approval in about 2033 gives 2045; basic patents expire 2037 for botensilimab and balstilimab (2025 10-K table, before any term extension). Later of the two used.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 48,
+   "posRationale": "Base 48 (oncology Phase 3 to approval, BIO/Informa 2011-2020 about 48%; colorectal immunotherapy in MSS disease has a poor record). Rules give 35-50% for a Phase 3 after an open-label Phase 2 once that trial is running; this trial has not dosed a patient and its supporting evidence is two non-randomized Phase 2 studies with 14 patients per MSS cohort, so the odds are set at 30, five points under the bottom of that range (unstarted, unfunded to readout, unvalidated surrogate). Down: pathologic response is not a validated surrogate for event-free survival in MSS colon cancer and the comparator already cures most patients; no randomized neoadjuvant data; CTLA-4 plus PD-1 combinations have failed in MSS colorectal cancer elsewhere; the FDA told the company it did not see the metastatic Phase 1b/2 data as reasonably likely to predict benefit (July 2024 and July 2025 meetings, company releases) and the randomized metastatic trial run on that feedback has ended after 21 patients; funding to a 2030 readout is not in place (the model does not charge for that separately). Up: the design reflects FDA feedback on population, regimen, control arm, endpoint and interim plan (10-Q, company account only; no minutes seen), activity in the metastatic setting is real, and EFS review is blinded. Next catalyst 50: interim pathologic response in 50 to 100 patients near the 36% major and 29% complete response of UNICORN (small cohorts tend to overstate).",
+   "keyTrial": "ROBBIN (NCT07958080), Phase 3, randomized 1:1, open-label (central EFS review blinded), n=850 planned; BOT 75 mg once plus BAL 240 mg on Days 1, 15 and 29, then surgery and guideline-directed adjuvant chemotherapy or surveillance, versus surgery and standard care alone; primary endpoint event-free survival through month 60; sponsor Agenus.",
+   "efficacy": "UNICORN Phase 2 (Nature Medicine, Agenus release 2026-11-02; 56 patients in four non-randomized cohorts of 14; data cut 2026-02-09): MSS/pMMR BOT+BAL 36% major pathologic response, 29% pathologic complete response, 71% overall pathologic response; BOT alone 0% major response (43% partial regression); dMMR BOT+BAL 100% major and 93% complete response; 12-month EFS 100% in both combination cohorts; no recurrence at median follow-up of 19.2 months (pMMR) and 16.7 months (dMMR). NEOASIS (NKI, ESMO 2026; n=18 dMMR): 83% major and 72% complete pathologic response, 16 of 18 recurrence-free at 15 months. Metastatic context, C-800-01 Phase 1b (n=123 MSS CRC without active liver metastases): median OS 21.2 months, confirmed ORR 21%, 2-year OS 41%.",
+   "safety": "UNICORN: all 56 patients reached surgery, 98% on schedule, one 10-day delay for Grade 3 hyperthyroidism, Grade 3 or 4 immune-related events in 2%. NEOASIS: one Grade 3 colitis, one early surgery on Day 41 for bowel obstruction. In the metastatic study no treatment-related deaths; immune-mediated diarrhea or colitis common (97% of 34 long-term survivors with it resolved, median 13 days, steroids or TNF inhibitor).",
+   "evidenceGaps": "No randomized neoadjuvant data; pathologic response is not a validated surrogate for EFS in MSS colon cancer; no MSS neoadjuvant patient has 3 years of follow-up (median 19.2 to 32.2 months); patient numbers per cohort are 14; the registry shows primary completion 2032-01 against company guidance of final EFS in 2H 2030; the pCR-to-EFS link and the size of benefit needed for FDA approval are not disclosed; the FDA's written alignment is described by the company only (no FDA minutes seen).",
+   "nextCatalyst": "ROBBIN first patient dosed (Q1 2027, guided); 60 patients dosed (Q2 2027, Series A warrant trigger); interim pathologic response (H2 2027, Series B warrant trigger).",
+   "competition": "No approved neoadjuvant therapy for MSS colon cancer: standard care is surgery then adjuvant fluoropyrimidine-oxaliplatin chemotherapy for high-risk Stage II and Stage III. Checkpoint inhibitors are used before surgery in dMMR colon cancer only (about 15% of cases), which Agenus's dMMR data would also address but is not modelled as a separate line. Competing companies' MSS neoadjuvant programs were not searched for (unverified).",
+   "categoryName": "Neoadjuvant and adjuvant MSS colon cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Surgery plus adjuvant FOLFOX/CAPOX (standard of care); nivolumab plus ipilimumab and pembrolizumab neoadjuvant in dMMR (investigator studies, Bristol Myers Squibb and Merck); no approved MSS-specific neoadjuvant drug",
+   "risks": [
+    "Pathologic response in 14 patients may not translate into event-free survival over surgery plus chemotherapy",
+    "Funding: runway ends Q3 2027 without warrant exercise and the trial reads out in 2029-2030",
+    "Immune toxicity from a short CTLA-4 course in patients who might be cured by surgery alone",
+    "Registry primary completion 2032-01 is later than the company's 2H 2030 final EFS"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07958080 (ROBBIN)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07958080",
+     "date": "2026-11-25"
+    },
+    {
+     "name": "Agenus UNICORN Nature Medicine release",
+     "url": "https://www.stocktitan.net/news/AGEN/agenus-announces-nature-medicine-publication-of-multicenter-unicorn-rkjs0tnxm4yl.html",
+     "date": "2026-11-02"
+    },
+    {
+     "name": "Agenus NEOASIS (ESMO 2026) release",
+     "url": "https://www.stocktitan.net/news/AGEN/agenus-reports-72-of-patients-with-locally-advanced-d-mmr-colon-lbi6820jxmui.html",
+     "date": "2026-10-25"
+    },
+    {
+     "name": "Agenus Q3 2026 results press release (StockTitan copy)",
+     "url": "https://www.stocktitan.net/news/AGEN/agenus-reports-third-quarter-2026-results-highlighted-by-first-mh2rrvdnkvb0.html",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Agenus private placement of up to $340M (July 2026), via oncodaily",
+     "url": "https://oncodaily.com/voices/agenus-542168",
+     "date": "2026-07-13"
+    },
+    {
+     "name": "Form 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, Notes A, F, G, H, N, R, S; XBRL R-pages R9-R76)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526449984/agen-20260930.htm",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Form 10-K for 2025 (patent table, Ludwig royalty, Ligand terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526108632/agen-20251231.htm",
+     "date": "2026-03-16"
+    }
+   ]
+  },
+  {
+   "id": "bot-bal-refractory-mss-crc-metastatic",
+   "drug": "botensilimab plus balstilimab",
+   "brand": "Botvymo (BOT) and Evamplix (BAL), Armenia only",
+   "codes": "AGEN1181 + AGEN2034",
+   "indication": "Previously treated metastatic MSS/pMMR colorectal cancer without active liver metastases (post-chemotherapy; BOT+BAL versus best supportive care)",
+   "modality": "antibody combination (two monoclonal antibodies)",
+   "target": "CTLA-4 (BOT) and PD-1 (BAL)",
+   "mechanism": "Antibody combination blocking CTLA-4 and PD-1, intravenous",
+   "stage": "Phase 2",
+   "stageDetail": "No FDA or EMA approval and no running randomized trial. The Phase 3 BATTMAN (NCT07152821; sponsor Canadian Cancer Trials Group; Agenus, AGITG and UNICANCER collaborators; n=800 planned, 21 enrolled) started 2026-03-31 and was terminated 2026-07-13: registry reason 'Pharmaceutical Sponsor discontinued trial financial support'; the 10-Q says Agenus discontinued support in favour of neoadjuvant ROBBIN. Armenia's Ministry of Health granted conditional one-year marketing authorizations (effective 2026-10-02, announced 2026-10-08; pricing and reimbursement not disclosed). Paid early access (France AAC, named-patient programs) gave net revenue of $4.6M, $6.4M and $6.1M in Q1 to Q3 2026 ($17.0M in nine months; $3.5M of Q3 lowered by estimated rebates). Agenus will evaluate other Eurasian Economic Union countries. Stage is Phase 2 because the FDA has not approved this indication and no randomized trial is running.",
+   "designations": "None found in the sources opened.",
+   "rights": "Same as the neoadjuvant line: Agenus owns BOT and BAL outside India and Sri Lanka (Zydus, 5% royalty); Ligand 2.625% synthetic royalty; BAP Pharma runs the French AAC and named-patient access programs for Agenus. A low- to mid-single-digit royalty on net sales is owed to the Ludwig Institute (2025 10-K).",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "As for the neoadjuvant line: 55% less 2.625% Ligand synthetic royalty and about 4% Ludwig royalty = about 48%.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "Own estimate; no sell-side figure found. About 14,000 US third-line patients a year without active liver metastases (own estimate of 20,000 third-line patients x 70%, not sourced) at 25% peak share and about $110,000 net price = $385M, less a haircut for a label limited to that subset, plus small ex-US sales = about $350M. Cross-check: the closest approved analogue, fruquintinib (Fruzaqla, Takeda), recorded 55.1 billion yen (about $370M) of revenue in the year to March 2026 (single aggregator source; not verified against Takeda's report). Regorafenib and trifluridine-tipiracil sales were not found. The earlier $600M was cut because there is no randomized trial.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.0,
+   "yearsToPeak": 5,
+   "loeYear": 2045.0,
+   "loeBasis": "Biologic: 12 years of US exclusivity from an assumed approval in about 2033 (a new randomized trial must first be run); basic patents 2037 (2025 10-K).",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 20,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 12,
+   "posRationale": "Base 12 (oncology Phase 2 to approval, about 9-15%). Cut to 6: the FDA said in July 2024 it advised against accelerated approval and in July 2025 (company release, secondary summaries) that the Phase 1b/2 effect does not appear to meet the standard of reasonably likely to predict benefit, and it wants a randomized trial; the only randomized trial, BATTMAN, was stopped after 21 patients when Agenus stopped paying and no replacement is announced or funded (about $200M, not in hand). Median OS of 21.2 months is from a single-arm study and a retrospective long-term-survivor analysis. Up: large activity against 10-14 months historically, the same drug as the neoadjuvant line, and a non-US regulator could take the package (Armenia has, with no read-across to the US). Next catalyst 20: an additional authorization in the Eurasian Economic Union or an FDA path announcement in 2027.",
+   "keyTrial": "BATTMAN (NCT07152821), Phase 3, randomized open-label, BOT 75 mg every 6 weeks x4 plus BAL 450 mg every 3 weeks plus best supportive care versus best supportive care, primary endpoint overall survival; sponsor Canadian Cancer Trials Group with Agenus, AGITG and UNICANCER; started 2026-03-31, terminated 2026-07-13 with 21 patients. Supporting data: C-800-01 Phase 1b (n=123 MSS CRC without active liver metastases); Agenus also sponsors a single-arm Phase 2 in colorectal cancer, NCT05608044 (n=234, active not recruiting; design not read).",
+   "efficacy": "C-800-01 Phase 1b/ Phase 2 (Agenus ESMO Asia release 2026-12-05; SITC 2026-11-06; 123 patients, MSS CRC without active liver metastases): confirmed ORR 21% (26/123), median OS 21.2 months, 2-year OS 41%, 3-year OS about 33%; 63 of 123 (51%) lived 18 months or more; 35% of those had a confirmed response including three complete responses; 24% were alive off all therapy. Pooled ESMO 2025 analysis: 17% ORR, 17.2 months median OS, 39% 2-year OS. Historical comparator quoted by the company: 10-14 months median OS for later-line regimens. Primary endpoint of the study was safety; the long-term survivor analysis is retrospective and post hoc.",
+   "safety": "No treatment-related deaths in the long-term survivor analysis. Immune-mediated diarrhea or colitis the most frequent event (97% of 34 resolved in a median of 13 days with corticosteroids and TNF-alpha therapy); immune-mediated events were more frequent in long-term survivors. Full grade 3 or 4 rates for the 123-patient cohort were not in the releases opened.",
+   "evidenceGaps": "No randomized evidence; ORR and OS come from single-arm, heavily selected (no active liver metastases) cohorts; FDA considers the effect not reasonably likely to predict benefit; the nature of the 'conditional' Armenian authorization (data package, price, revenue) is not disclosed; early-access revenue is volatile (reduction of $3.5M in Q3 from rebates, release text) and is not guided; no BLA or MAA filing is announced.",
+   "nextCatalyst": "Additional authorizations in Eurasian Economic Union countries and any FDA or EMA regulatory interaction (2027, no date); early-access revenue prints with each quarterly report.",
+   "competition": "Third-line MSS metastatic colorectal cancer is served by regorafenib/Stivarga (Bayer), trifluridine-tipiracil/Lonsurf (Taiho, Servier) with or without bevacizumab and fruquintinib/Fruzaqla (Takeda/HUTCHMED), whose label survival gains are a few months. Fruquintinib's reported revenue is about $370M a year (aggregator figure for the year to March 2026, not verified). A drug with 21 months median OS in a selected group would displace them if confirmed, but there is no randomized evidence.",
+   "categoryName": "Third-line metastatic MSS colorectal cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Regorafenib/Stivarga (Bayer); trifluridine-tipiracil/Lonsurf (Taiho, Servier); fruquintinib/Fruzaqla (Takeda, HUTCHMED); best supportive care",
+   "risks": [
+    "FDA has said it wants a randomized trial and the only one (BATTMAN) was terminated for lack of funding",
+    "Single-arm, selected-population data",
+    "A new Phase 3 needs about $200M that Agenus does not have",
+    "Early-access revenue is not guided and can reverse (rebates, French pricing)"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07152821 (BATTMAN, CCTG; terminated)",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07152821",
+     "date": "2026-07-16"
+    },
+    {
+     "name": "FDA feedback July 2025 on BOT/BAL (search summary of Agenus release and Citeline)",
+     "url": "https://www.businesswire.com/news/home/20250707995319/en",
+     "date": "2025-07-07"
+    },
+    {
+     "name": "Agenus SITC 2026 long-term survivor analysis release",
+     "url": "https://www.stocktitan.net/news/AGEN/agenus-reports-more-than-half-of-patients-with-refractory-mss-sp8prudu2yj8.html",
+     "date": "2026-11-06"
+    },
+    {
+     "name": "Agenus ESMO Asia 2026 five-tumour BOT+BAL release",
+     "url": "https://www.stocktitan.net/news/AGEN/agenus-reports-long-term-survival-and-broad-clinical-activity-with-97p91g9nskb5.html",
+     "date": "2026-12-05"
+    },
+    {
+     "name": "Armenia grants first BOT+BAL marketing authorizations",
+     "url": "https://www.stocktitan.net/news/AGEN/armenia-grants-first-marketing-authorizations-for-agenus-bot-bal-in-40s2a17ofhay.html",
+     "date": "2026-10-08"
+    },
+    {
+     "name": "Agenus Q3 2026 results press release (StockTitan copy)",
+     "url": "https://www.stocktitan.net/news/AGEN/agenus-reports-third-quarter-2026-results-highlighted-by-first-mh2rrvdnkvb0.html",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Agenus private placement of up to $340M (July 2026), via oncodaily",
+     "url": "https://oncodaily.com/voices/agenus-542168",
+     "date": "2026-07-13"
+    },
+    {
+     "name": "Form 10-K for 2025 (patent table, Ludwig royalty, Ligand terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526108632/agen-20251231.htm",
+     "date": "2026-03-16"
+    },
+    {
+     "name": "FDA feedback July 2024 on BOT/BAL (TargetedOnc, same-day report)",
+     "url": "https://targetedonc.com/view/phase-3-trials-of-botensilimab-balstilimab-move-forward-despite-fda-s-approval-setback",
+     "date": "2024-07-18"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Jan 2027",
+   "certainty": "estimated",
+   "event": "Release of $7.5M Zydus escrow (twelve months after the 2026-01-15 closing) and maturity of the $5.09M 2015 subordinated notes on 2027-01-18",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "Escrow released in full and notes repaid or extended without new dilution.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526449984/agen-20260930.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "ROBBIN Phase 3 first patient dosed (company guidance: Q1 2027)",
+   "assetId": "bot-bal-neoadjuvant-mss-colon-robbin",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "First patient dosed on schedule, starting work toward the 60-patient Series A warrant trigger.",
+   "sourceUrl": "https://www.stocktitan.net/news/AGEN/agenus-reports-third-quarter-2026-results-highlighted-by-first-mh2rrvdnkvb0.html"
+  },
+  {
+   "date": "2027-03-16",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mar 2027 (estimate)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results and 10-K: early-access revenue, year-end cash, whether going-concern language remains",
+   "assetId": "bot-bal-refractory-mss-crc-metastatic",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Early-access revenue at or above $6M a quarter and cash consistent with the Q3 2027 runway guide with no going-concern paragraph.",
+   "sourceUrl": "https://www.stocktitan.net/news/AGEN/agenus-reports-third-quarter-2026-results-highlighted-by-first-mh2rrvdnkvb0.html"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "certainty": "guided",
+   "event": "ROBBIN: 60 patients dosed (Series A warrant milestone); Series A warrants (21.1M at $4.02, $85.0M) expire 30 days after the public disclosure",
+   "assetId": "bot-bal-neoadjuvant-mss-colon-robbin",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Disclosure made while the shares trade well above $4.02 so that holders exercise and $85M arrives.",
+   "sourceUrl": "https://www.stocktitan.net/news/AGEN/agenus-reports-third-quarter-2026-results-highlighted-by-first-mh2rrvdnkvb0.html"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (estimate)",
+   "certainty": "estimated",
+   "event": "First Circuit decision on the appeal of the March 2026 dismissal of the securities class action (oral argument not yet scheduled as of the 10-Q)",
+   "assetId": "",
+   "type": "Court ruling",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Dismissal affirmed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526449984/agen-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (no date)",
+   "certainty": "estimated",
+   "event": "Further BOT+BAL marketing authorizations (Eurasian Economic Union countries) or any FDA/EMA submission announced",
+   "assetId": "bot-bal-refractory-mss-crc-metastatic",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 30,
+   "winLooksLike": "Authorizations or a submission accepted for the metastatic MSS indication outside Armenia with disclosed pricing and revenue.",
+   "sourceUrl": "https://www.stocktitan.net/news/AGEN/agenus-reports-third-quarter-2026-results-highlighted-by-first-mh2rrvdnkvb0.html"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027",
+   "certainty": "estimated",
+   "event": "End of cash runway guided by management without warrant exercise (10-Q: operations funded 'through the third quarter of 2027')",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": null,
+   "winLooksLike": "Series A and B exercises or a partnership/financing extend runway before this date.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526449984/agen-20260930.htm"
+  },
+  {
+   "date": "2027-10-02",
+   "windowEnd": "2027-10-02",
+   "dateLabel": "Oct 2027 (estimate)",
+   "certainty": "estimated",
+   "event": "Armenia's one-year conditional BOT+BAL authorizations (effective 2026-10-02) come up for renewal on an annual clinical update",
+   "assetId": "bot-bal-refractory-mss-crc-metastatic",
+   "type": "Regulatory decision",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Renewal with disclosed pricing or revenue.",
+   "sourceUrl": "https://www.stocktitan.net/news/AGEN/armenia-grants-first-marketing-authorizations-for-agenus-bot-bal-in-40s2a17ofhay.html"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (Q4 2027 in release text)",
+   "certainty": "guided",
+   "event": "ROBBIN interim pathologic response in at least 50 patients (company text also says first 100 patients in Q4 2027); Series B warrants (33.8M at $5.03, $170M) expire 30 days after disclosure, or the day after Series A expires unless that Series A is fully exercised",
+   "assetId": "bot-bal-neoadjuvant-mss-colon-robbin",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Major pathologic response near the 36% and pathologic complete response near the 29% seen in UNICORN's MSS cohort, with no excess surgical delays.",
+   "sourceUrl": "https://www.stocktitan.net/news/AGEN/agenus-reports-third-quarter-2026-results-highlighted-by-first-mh2rrvdnkvb0.html"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 2026-09-30 (cover, balance sheet, Notes A, F, G, H, N, R, S; XBRL R-pages R9-R76)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526449984/agen-20260930.htm",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "Agenus Q3 2026 results press release (StockTitan copy)",
+   "url": "https://www.stocktitan.net/news/AGEN/agenus-reports-third-quarter-2026-results-highlighted-by-first-mh2rrvdnkvb0.html",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "Agenus private placement of up to $340M (July 2026), via oncodaily",
+   "url": "https://oncodaily.com/voices/agenus-542168",
+   "date": "2026-07-13"
+  },
+  {
+   "name": "Agenus closing of Zydus collaboration, 15 Jan 2026 (BusinessWire, via search summary)",
+   "url": "https://www.businesswire.com/news/home/20260115092151/en",
+   "date": "2026-01-15"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07958080 (ROBBIN)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07958080",
+   "date": "2026-11-25"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07152821 (BATTMAN, CCTG; terminated)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07152821",
+   "date": "2026-07-16"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05205330 (vorbipiprant/CR6086 plus balstilimab, sponsor Rottapharm)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05205330",
+   "date": "2025-10-29"
+  },
+  {
+   "name": "FDA feedback July 2025 on BOT/BAL (search summary of Agenus release and Citeline)",
+   "url": "https://www.businesswire.com/news/home/20250707995319/en",
+   "date": "2025-07-07"
+  },
+  {
+   "name": "Agenus SITC 2026 long-term survivor analysis release",
+   "url": "https://www.stocktitan.net/news/AGEN/agenus-reports-more-than-half-of-patients-with-refractory-mss-sp8prudu2yj8.html",
+   "date": "2026-11-06"
+  },
+  {
+   "name": "Agenus ESMO Asia 2026 five-tumour BOT+BAL release",
+   "url": "https://www.stocktitan.net/news/AGEN/agenus-reports-long-term-survival-and-broad-clinical-activity-with-97p91g9nskb5.html",
+   "date": "2026-12-05"
+  },
+  {
+   "name": "Agenus NEOASIS (ESMO 2026) release",
+   "url": "https://www.stocktitan.net/news/AGEN/agenus-reports-72-of-patients-with-locally-advanced-d-mmr-colon-lbi6820jxmui.html",
+   "date": "2026-10-25"
+  },
+  {
+   "name": "Agenus UNICORN Nature Medicine release",
+   "url": "https://www.stocktitan.net/news/AGEN/agenus-announces-nature-medicine-publication-of-multicenter-unicorn-rkjs0tnxm4yl.html",
+   "date": "2026-11-02"
+  },
+  {
+   "name": "Armenia grants first BOT+BAL marketing authorizations",
+   "url": "https://www.stocktitan.net/news/AGEN/armenia-grants-first-marketing-authorizations-for-agenus-bot-bal-in-40s2a17ofhay.html",
+   "date": "2026-10-08"
+  },
+  {
+   "name": "StockAnalysis AGEN price history (25 Nov 2026 close 5.97) and quote page (52-week range 2.71 to 10.31; 3 analysts, target $27)",
+   "url": "https://stockanalysis.com/stocks/agen/history/",
+   "date": "2026-12-07"
+  },
+  {
+   "name": "StockAnalysis MiNK (INKT) price history and quote",
+   "url": "https://stockanalysis.com/stocks/inkt/history/",
+   "date": "2026-12-07"
+  },
+  {
+   "name": "SEC XBRL company facts for Agenus (cross-check of balance sheet items)",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001098972.json",
+   "date": "2026-12-07"
+  },
+  {
+   "name": "Form 8-K, board change (director death), filed 2026-11-23",
+   "url": "https://www.stocktitan.net/sec-filings/AGEN/8-k-agenus-inc-reports-material-event-fc569b5d541a.html",
+   "date": "2026-11-23"
+  },
+  {
+   "name": "Form S-3 resale registration, 217,775 warrants at $3.25 (StockTitan summary)",
+   "url": "https://www.stocktitan.net/sec-filings/AGEN/s-3-agenus-inc-shelf-registration-statement-72d9ddbe10b3.html",
+   "date": "2026-09-11"
+  }
+ ],
+ "researchNotes": "VERIFIED THIS SESSION: Q3 2026 10-Q (2026-11-05) through SEC XBRL R-pages (R2-R76: balance sheet, income statement, Notes A, F, G, H, N, R, S, option and warrant tables, revenue disaggregation, subsequent events) and SEC XBRL company-facts; Q3 results press release (StockTitan copy); July 2026 placement terms (10-Q Note N and oncodaily reprint of the release); Zydus terms (10-Q Note R and BusinessWire summary); ClinicalTrials.gov records for ROBBIN NCT07958080, BATTMAN NCT07152821, NCT05205330 and the full Agenus sponsor list; SITC, ESMO and ESMO Asia releases; FDA July 2025 feedback (secondary summary); StockAnalysis price pages. SEED CORRECTIONS: (1) The seed's lead asset 'BATTMAN Phase 3' no longer exists: BATTMAN (CCTG-sponsored, n=800 planned) was terminated 2026-07-13 after 21 patients because Agenus ended financial support. (2) The seed's $39.5M of debt is wrong: debt principal is $30.2M, but with the $34.5M Series A-1 preferred liquidation value and $9.7M of leases claims ahead of shareholders are $74.4M; $237.9M of non-cash royalty liability is separate and excluded (see debtNote). (3) Seed share count 45.3M excludes 21.4M pre-funded warrants, 21.1M Series A warrants ($4.02) and 33.8M Series B warrants ($5.03) issued in July 2026; the seed's $270M market cap is on basic shares only ($398M with pre-funded warrants). (4) Seed's 'runway through 2031' needs full exercise of $255M of discretionary warrants; the 10-Q says Q3 2027 without them and flags substantial doubt about going concern. (5) Seed's quarterly burn $26M versus operating expenses of $20.1M in Q3 (R&D $11.6M, G&A $8.4M); operating cash flow was -$87.2M for nine months mostly because payables were paid down by $36M. (6) Seed's ROBBIN 'Phase 2' is a Phase 3 (850 patients, EFS primary) per ClinicalTrials.gov and the company; seed peak sales of $1,200M and $1,500M and approval odds of 40% and 20% were not supported by a source and were replaced. ARMENIA: the 'first marketing authorizations' are conditional one-year authorizations from Armenia's Ministry of Health for Botvymo and Evamplix in previously treated MSS metastatic colorectal cancer without active liver metastases, granted 2026-10-08; no revenue is separated for Armenia. Early-access revenue is $6.1M in Q3 ($6.4M Q2, $4.6M Q1; $17.0M nine months), mostly French AAC (fully reimbursed hospital access, partner BAP Pharma) and named-patient programs; $5.9M cash received in Q3 and $11.8M more expected net of rebates; a $3.5M reduction in Q3 revenue was recorded. ZYDUS: sale of the Emeryville and Berkeley plants closed 2026-01-15; total consideration $111.3M accounting value, $91.0M cash received before $5.8M expenses and $7.5M twelve-month escrow (including $16.0M for 2,133,333 shares at $7.50 to Zynext, a Zydus affiliate); up to $50M additional consideration is clinical-supply credit usable only to pay Zydus over 36 months, not cash ($40M recognised as contract asset, $32.0M at 2026-09-30 after supply delivered); Zydus holds exclusive India and Sri Lanka rights to BOT and BAL for a 5% royalty. REGISTRY ROW (part B): CR6086/vorbipiprant (Rottapharm Biotech, NCT05205330, Phase 1/2, active not recruiting, 107 planned patients, primary completion 2026-12) is tested with balstilimab; Agenus is a collaborator on the registry record. Nothing in the 10-Q notes (searched all XBRL R-pages) mentions a licence, royalty, milestone or equity interest, so I found no Agenus economic interest beyond supplying balstilimab; not modelled. LEFT OUT OF THE ASSET LIST (no registrational path or economics found): dMMR/MSI-H colon neoadjuvant (NEOASIS n=18, UNICORN: investigator-led), pancreatic, sarcoma, ovarian, NSCLC and HCC cohorts in C-800-01 (ESMO Asia 2026), preclinical and other antibodies (zalifrelimab, AGEN1571 and others; Phase 1 completed), MiNK cell therapy (43% stake counted in otherAssets), SaponiQx adjuvant business (majority-owned; QS-21 royalties from GSK are sold to HCR). Many registry records list BOT and BAL as investigator-sponsored; those are not Agenus-funded. SHARE PRICE: 25 Nov 2026 close $5.97 confirmed on stockanalysis.com history; 52-week range $2.71 to $10.31 per its quote page (checked 2026-12-07); price since: $6.27 on Nov 30, $7.59 on Dec 4. COULD NOT VERIFY: (a) 10-Q text outside the XBRL R-pages (MD&A, risk factors, patents, the exact Series A-1 preferred terms and dividend, the strike distribution of the 12.4M options, so the 1.5M option dilution is an estimate); the EDGAR filing document URLs returned errors from this environment so I used the R-pages and company facts; (b) the FDA's July 2025 feedback was read in secondary summaries of the company release and Citeline, not the minutes; (c) current sales of regorafenib, trifluridine-tipiracil and fruquintinib (searches returned no figures), US incidence assumptions behind peak sales (not re-sourced), BOT/BAL patent expiry dates, and the analyst targets (three brokers, names not seen). Early-access terms (price per patient) and the nature of the Armenian conditional authorization data package were not disclosed. VALUATION GAP: the model value is far below the price because the pipeline is one drug with a Phase 3 that reads out in 2030 and a metastatic line without a funded trial; the market pays about $233M for the pipeline on basic shares (about $360M with pre-funded warrants), and the 54.9M warrants would bring in $255M of cash that the per-share figure does not credit (adding it to equity and the share count at full exercise would raise value per share to roughly $2.8). The royalty liability is excluded from debt (see debtNote); counting it would take equity below zero. The metastatic line has a slightly negative rNPV from its $200M of unspent Phase 3 cost; flooring it at zero would add about $5M. Build warning left in place: diluted shares (80.5M) are 1.78x basic (45.2M) because 21.4M pre-funded and 54.9M in-the-money warrants were issued in July 2026; counting them is correct, so I did not change it. MODEL CHECK: model value $1.90 per diluted share ($153M equity on 80.5M shares) versus the $5.97 price, a gap of -68%; ROBBIN neoadjuvant rNPV $122M ($1.51 a share, peak $1,000M, approval 35%), refractory metastatic line rNPV -$5M (-$0.06 a share, peak $600M, approval 10%), plus cash $86.9M, debt-like claims $74.4M and other assets $24.1M. SECOND CHECK. CONFIRMED against the filing text itself (10-Q for 2026-09-30 and 10-K for 2025 opened from sec.gov): basic shares 45,246,510 (cover, 2026-11-03); 21,409,212 pre-funded warrants at $0.01; Series A 21,144,277 at $4.02 and Series B 33,797,214 at $5.03 with the expiry triggers in Note N; options 12,382,097 at $6.03 and the repricing of 2,054,413 options; cash $66.9M plus $20.0M of short-term investments; notes principal $30.2M; Series A-1 liquidation value $34,480K; sold-royalty liability $237.9M; going-concern doubt and Q3 2027 runway wording; ROBBIN sponsor (Agenus alone), 850 patients, not yet recruiting, estimated start 2027-01 and primary completion 2032-01 on ClinicalTrials.gov; BATTMAN terminated 2026-07-13 after 21 patients (CCTG sponsor, Agenus support withdrawn); Armenia authorizations are conditional, one-year; early-access revenue $4.6M, $6.4M and $6.1M by quarter in 2026 (10-Q $6.078M; the release rounds to $6.0M); 25 Nov 2026 close $5.97 and INKT $7.56; 52-week range $2.71-$10.31 (quote page of 2026-12-07). CHANGED: debtUSDm 74.4 to 64.7 (operating leases of $9.7M removed under the tracker's debt definition); sharesDilutedM 80.5 to 80.1 (options 1.5M to 1.1M with the CEO's market-condition tranche excluded; note-holder warrants 217,775 to 221,525); ROBBIN posApprovalPct 35 to 30, posNextCatalystPct 55 to 50, peakSalesUSDm 1000 to 800, launchYear 2031.5 to 2033.0 (registry primary completion 2032-01), loeYear 2043.5 to 2045.0, netMarginPct 52 to 48 (adds a Ludwig royalty of low- to mid-single digits that the first pass omitted, 10-K); metastatic line peak 600 to 350, posApprovalPct 10 to 6, posNextCatalystPct 15 to 20, launch 2032 to 2033, LOE 2044 to 2045, margin 52 to 48; Armenia grant date 2026-10-08 to effective 2026-10-02 (announced 10-08); Series B expiry rule corrected (it also lapses when Series A lapses unless Series A is exercised in full); catalyst dates and a new Armenia renewal event added. SOLD ROYALTIES: kept out of debt because the 10-Q and 10-K describe them as repaid only from the sold streams and disclose no put, buy-back, minimum payment or guarantee; the only part that touches BOT+BAL is Ligand's 2.625% synthetic royalty, which is in the margin. MODEL READ-OUT now: equity -$36M, -$0.45 per diluted share, gap -108%, ROBBIN -$41M, metastatic line -$41M; the first pass had $1.90 (-68%). The model does not charge corporate G&A and gives no credit for the $255M of warrant cash. REMAINS UNVERIFIED: the Ligand and HCR agreements themselves (exhibits not read, so buy-back and minimum-payment terms are inferred from the notes); strike distribution of options (1.1M net is an estimate); Ludwig's exact rate; FDA's July 2025 wording (secondary summaries; July 2024 feedback read in a trade report; no minutes); regorafenib and Lonsurf sales and the single-source Fruzaqla figure; US incidence behind the peak sales; analyst targets (three brokers, names not seen); whether Agenus has any interest in vorbipiprant (CR6086, Rottapharm sponsor; nothing in the filings, not modelled); 52-week range is as of 2026-12-07, not 25 Nov.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model: the market cap is $270M on basic shares ($398M counting the 21.4M pre-funded warrants) against $86.9M of cash, $64.7M of debt and preferred claims, and the model puts the two BOT+BAL lines at about -$41M each. What the price is paying for is a win in ROBBIN, a Phase 3 that has not dosed a patient and reads out in 2029-2030, plus $255M of warrants that only arrive if the shares stay above $4.02 and $5.03 when the 60-patient and 50-patient milestones are announced. The stock sits between a 52-week low of $2.71 and a high of $10.31 because the company has going-concern doubt, cash only through Q3 2027, and a randomized metastatic trial (BATTMAN) that ended after 21 patients when Agenus stopped paying.",
+  "marketFears": [
+   "Going-concern doubt and cash only through Q3 2027 (without warrant exercise) against a 850-patient Phase 3 that reads out in 2029-2030",
+   "Pathologic response in cohorts of 14 patients may not turn into event-free survival over surgery plus chemotherapy, and the FDA has said the metastatic data do not meet its standard",
+   "BATTMAN, the randomized metastatic trial, was terminated after 21 patients when Agenus stopped funding it, leaving no path to US approval in that setting",
+   "$34.5M of preferred and $30.2M of notes sit ahead of common holders, and a further $237.9M of royalty liabilities pays out sold income",
+   "Dilution: 21.1M Series A and 33.8M Series B warrants are 121% of basic shares if exercised"
+  ],
+  "closesGap": [
+   {
+    "event": "ROBBIN first patient dosed (company guidance Q1 2027)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "Q4 and full-year 2026 results and 10-K: going-concern wording, early-access revenue, year-end cash (estimate)",
+    "date": "2027-03-16"
+   },
+   {
+    "event": "ROBBIN 60 patients dosed: starts the 30-day expiry of $85M of Series A warrants at $4.02 (guided Q2 2027)",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "End of the cash runway guided without warrant exercise",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "ROBBIN interim pathologic response in at least 50 patients: starts the expiry of $170M of Series B warrants at $5.03 (guided H2 2027)",
+    "date": "2027-11-15"
+   }
+  ],
+  "trapRisks": [
+   "The 30% approval odds on ROBBIN may still be too high for a neoadjuvant trial whose surrogate (pathologic response) is unvalidated in MSS colon cancer; the model values the line at -$41M including $350M of remaining cost",
+   "The $255M of warrants are optional: if the shares sit below $4.02 when the 60-patient milestone is announced, Series A lapses unexercised and the company must raise on worse terms or sell the asset",
+   "A raise or warrant exercise adds up to 54.9M shares (121% of 45.2M basic), so value per existing share is diluted even if ROBBIN works",
+   "The royalties owed to Ligand (2.625%, possibly 3.6%) and Ludwig (low- to mid-single digit) cut the share of BOT+BAL sales kept to about 48% of the 55% oncology benchmark margin, and the sold HCR and Ligand streams ($237.9M carrying value) return nothing to common holders",
+   "Spending on the metastatic line, G&A and the cost of a launch are not all in the asset values; the model charges the metastatic line $200M for a path with 6% odds and no funded trial"
+  ],
+  "financing": "Cash and short-term investments were $86.9M at 2026-09-30 (cash $66.9M plus $20.0M of short-term investments), with a further $7.6M Zydus escrow due about 12 months after the 2026-01-15 closing and $11.8M of early-access receivables expected net of rebates; against that, payables and accruals were $78.5M. Q3 operating expenses were $20.1M (R&D $11.6M, G&A $8.4M) offset by $6.1M of early-access revenue; nine-month operating cash flow was -$87.2M, helped down by a $36.3M fall in payables. Management guides cash through Q3 2027, about 4 quarters, if no Series A or B warrant is exercised (about 5 years if all $255M is exercised). ROBBIN will lift spending from the Q3 level. The first financing event is the Series A warrant at $4.02 (21.1M shares, $85.0M), triggered when 60 patients are dosed (guided Q2 2027): at $5.97 it is in the money and would add 47% to the basic share count. $64.7M of notes and preferred plus the $5.09M 2015 notes due 2027-01-18 sit ahead of common holders. A B. Riley ATM program (up to 20.6M shares) sold 3.9M shares for $15.1M in 2026, none in Q3.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is -$36M, or -$0.45 per diluted share (80.1M shares), against the $5.97 price, a gap of -108%; the market pays $224M for the pipeline on basic shares while the model puts ROBBIN at -$41M and the metastatic line at -$41M. Cash of $86.9M less $64.7M of debt and preferred plus $24.1M of other assets does not cover $350M of remaining ROBBIN cost at 30% approval odds, and full warrant exercise would lift the figure only to about $1.8 a share. The price is paying for a ROBBIN win and for the warrants being exercised; neither is in the model's odds."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Botensilimab plus balstilimab (ROBBIN neoadjuvant MSS colon cancer)",
+  "reason": "Nearly all the value rests on one antibody pair whose neoadjuvant support is two non-randomized Phase 2 studies with 14 patients per MSS cohort, and the randomized Phase 3 (ROBBIN, 850 patients) has not dosed a patient; the FDA said the metastatic data do not appear reasonably likely to predict benefit, and the one randomized metastatic trial (BATTMAN) ended after 21 patients when Agenus stopped paying. If it works the economics are mostly Agenus's (owned outside India and Sri Lanka, about 48% net margin after a 2.625% Ligand royalty and a Ludwig royalty, peak sales of about $800M on our own estimate), but the company has going-concern doubt, $86.9M of cash and a runway to Q3 2027 without warrant exercise.",
+  "exclusivityThrough": "2045",
+  "threats": [
+   "Pathologic response in small cohorts may not become event-free survival over surgery plus chemotherapy, which already cures most Stage II/III patients",
+   "Funding: runway ends Q3 2027 without warrant exercise, while ROBBIN reads out only in 2029-2030, so dilution or asset sales may give away the economics",
+   "Immune toxicity from a CTLA-4 course in patients who might be cured by surgery alone, and no approved neoadjuvant benchmark in MSS disease to anchor the label"
+  ],
+  "checked": true
+ },
+ "pipelinePromise": {
+  "date": "2026-12-07",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "bot-bal-neoadjuvant-mss-colon-robbin",
+  "drug": "botensilimab plus balstilimab",
+  "indication": "MSS colon cancer, short course before surgery (ROBBIN Phase 3)",
+  "evidence": "There is no controlled evidence in this indication. The best data are the UNICORN non-randomized Phase 2 (56 patients, four cohorts of 14): in MSS/pMMR colon cancer, BOT+BAL gave 36% major and 29% complete pathologic response with no recurrence at 19.2 months median follow-up.",
+  "vsStandard": "The standard is surgery then adjuvant chemotherapy; no neoadjuvant drug is approved for MSS colon cancer, and ROBBIN compares BOT+BAL plus surgery with surgery and standard care alone. Event-free survival data against that standard do not exist yet.",
+  "mechanism": "No approved drug or human genetic evidence has validated this approach in MSS colon cancer, where checkpoint drugs normally fail. Pre-surgery use is supported only in the dMMR subset (about 15% of cases), by investigator studies.",
+  "path": "ROBBIN (NCT07958080) was registered 2026-11-25 as a 1:1 randomized Phase 3 of 850 patients with event-free survival as the primary endpoint; the company says the FDA agreed the design, but only the company describes this and no FDA minutes were seen. First patient dosing is guided for Q1 2027; no BLA is filed.",
+  "risk": "Pathologic response from 14-patient cohorts may not turn into an event-free survival win, and the company may run out of money (cash only to Q3 2027 without warrant exercise) before the 2029-2030 readouts.",
+  "provesIt": {
+   "event": "ROBBIN interim pathologic response in at least 50 patients (company guidance H2 2027); a result near the 36% major and 29% complete response seen in UNICORN would support the signal, though it is still not a survival result.",
+   "date": "2027-10-15"
+  },
+  "_checkNote": "Both grades kept (Unproven; Early signal) since the record does not meet any lower grade's conditions. Tightened wording: ownership 'outside India and Sri Lanka', peak sales marked as own estimate, FDA wording, and the provesIt event text."
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "id": "pulmonary-fibrosis",
+ "drugToBeat": {
+  "drug": "nintedanib (Ofev)",
+  "company": "Boehringer Ingelheim",
+  "why": "It has the largest share (USD 4.3 billion in 2025 sales), the only approval across IPF, systemic sclerosis ILD and progressive fibrosing ILD, and a decade of Phase 3 and real-world data."
+ },
+ "incumbentFlaw": "It slows but does not stop FVC loss (placebo-adjusted difference 94 to 125 mL a year in IPF, 107 mL in INBUILD), and it is hard to tolerate: diarrhea in 62% vs 18% on placebo, liver enzyme rises in 14% vs 3%, and 21% stopping for adverse reactions vs 15%. Liver tests are required at baseline and regularly in the first 3 months.",
+ "scores": [
+  {
+   "drug": "nintedanib (Ofev)",
+   "company": "Boehringer Ingelheim",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 5,
+   "note": "IPF FVC difference of 94 to 125 mL (INPULSIS) and 107 mL in PPF (INBUILD); diarrhea 62%, 21% stop for adverse reactions, liver tests needed."
+  },
+  {
+   "drug": "pirfenidone (Esbriet and generics)",
+   "company": "Roche; generics",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 2,
+   "evidence": 4,
+   "note": "193 mL difference in ASCEND but one of two 72-week studies was negative; three-times-daily dosing, rash 30%, photosensitivity 9%, monthly liver tests for 6 months."
+  },
+  {
+   "drug": "nerandomilast (Jascayd)",
+   "company": "Boehringer Ingelheim",
+   "tracked": false,
+   "efficacy": 2,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 5,
+   "note": "64 mL (IPF) and 65 mL (PPF) FVC difference in two Phase 3 trials, but the key composite missed in both; diarrhea 42%, 15% stop for adverse reactions; twice-daily oral, no liver monitoring."
+  },
+  {
+   "drug": "treprostinil inhaled (Tyvaso) in IPF",
+   "company": "United Therapeutics",
+   "tracked": true,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 1,
+   "evidence": 5,
+   "note": "+111.8 mL pooled FVC and clinical worsening hazard ratio 0.69 in two Phase 3 trials, mostly on top of antifibrotics; cough about 50%, 34 to 41% stop for any reason, four nebulizer sessions a day."
+  },
+  {
+   "drug": "treprostinil inhaled (Tyvaso) in PPF",
+   "company": "United Therapeutics",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 1,
+   "evidence": 2,
+   "note": "No PPF efficacy data; TETON-PPF (n=754) reads out H2 2027, so the efficacy score is an extrapolation from IPF, not a result."
+  },
+  {
+   "drug": "admilparant",
+   "company": "Bristol Myers Squibb",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "ALOFT-IPF (n=1,255) hit its primary endpoint at 60 mg, but 120 mg missed and no effect size is released; BMS reports low adverse-event discontinuation (no rates); oral twice daily."
+  },
+  {
+   "drug": "deupirfenidone (LYT-100)",
+   "company": "PureTech",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 2,
+   "evidence": 3,
+   "note": "ELEVATE-IPF Phase 2b: 825 mg +91.0 mL vs placebo at 26 weeks (95% CI 12.2 to 169.7); still three times daily; the only Phase 3 designed to beat an approved drug head to head."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "SURPASS-IPF (NCT07284602)",
+   "comparison": "Deupirfenidone 825 mg three times daily vs pirfenidone 801 mg three times daily, IPF, randomized double-blind, superiority design, n=1,100 planned",
+   "status": "Phase 3, recruiting (started 2026-06-26)",
+   "readout": "Primary completion estimated November 2029",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07284602"
+  },
+  {
+   "trial": "ELEVATE-IPF (NCT05321420)",
+   "comparison": "Deupirfenidone 550 mg or 825 mg three times daily vs pirfenidone 801 mg three times daily vs placebo, IPF, 26 weeks, 257 randomized",
+   "status": "Phase 2b, completed; published AJRCCM 2026",
+   "readout": "Published August 2026",
+   "result": "Primary endpoint was combined deupirfenidone vs placebo, not vs pirfenidone: +62.3 mL (95% credible interval -6.1 to 115.7); 825 mg arm +91.0 mL vs placebo (95% CI 12.2 to 169.7). The pirfenidone arm's FVC result was not in the abstract I opened (unverified); on-treatment at end 68.3% on pirfenidone vs 78.1% on 825 mg.",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42085224"
+  },
+  {
+   "trial": "PROGRESSION (NCT03939520)",
+   "comparison": "In IPF patients progressing on one antifibrotic: add the other (pirfenidone plus nintedanib) vs switch to the other vs continue, open-label, 24 weeks, n=279",
+   "status": "Phase 4, completed 2026-01-09",
+   "readout": "No results posted as of the 2026-02-09 registry update",
+   "result": "Not yet reported",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03939520"
+  },
+  {
+   "trial": "HEC585 confirmatory study (NCT07082842)",
+   "comparison": "HEC585 once daily vs placebo, with an open-label pirfenidone three-times-daily active control, IPF, n=472 planned (HEC585 identity and mechanism not verified)",
+   "status": "Phase 3, recruiting (started 2025-10-27)",
+   "readout": "Primary completion estimated January 2031",
+   "result": "Not yet reported; the Phase 2 (NCT05060822, n=270) also had a pirfenidone arm and finished primary completion in July 2025, results not seen",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07082842"
+  },
+  {
+   "trial": "Pirfenidone vs nintedanib after COVID-19 pneumonia (NCT04856111)",
+   "comparison": "Pirfenidone vs nintedanib in post-COVID fibrotic lung disease, n=48, single center in India",
+   "status": "Phase 4, status unknown, primary completion 2022-11-30",
+   "readout": "No results seen",
+   "result": "Not reported in the registry; too small and off-indication to inform IPF or PPF",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04856111"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "UTHR",
+   "assetId": "tyvaso-ipf",
+   "drug": "treprostinil (inhaled), Tyvaso, IPF",
+   "status": "Possible candidate",
+   "evidenceGrade": "Cross-trial comparison",
+   "edge": "Two Phase 3 trials (n=1,191) gave +111.8 mL pooled FVC at 52 weeks (95% CI 79.7 to 144.0) with clinical worsening hazard ratio 0.69 and acute exacerbation hazard ratio 0.52, measured mostly on top of antifibrotics (about 76%); no liver monitoring. The FVC gap to nerandomilast (+64 mL) is 48 mL but the gap to nintedanib (about 110 mL) is nil.",
+   "against": "Nintedanib (Ofev); nerandomilast (Jascayd) is the newest comparator",
+   "proofEvent": "FDA decision on the supplemental NDA (standard review), including whether the label carries the clinical worsening benefit; first US launch uptake with four daily nebulizer sessions would follow",
+   "proofDate": "2027-04-26",
+   "proofDateLabel": "FDA action date (company presentation)",
+   "whatWouldDisprove": "A narrow or delayed label, persistence in launch well below the 59 to 66% trial completion rate, or an oral competitor such as admilparant showing a placebo-adjusted FVC gain above about 110 mL with twice-daily dosing. Survival was not significant (hazard ratio 0.70, p=0.086), so no mortality claim yet."
+  },
+  {
+   "ticker": "UTHR",
+   "assetId": "tyvaso-ppf",
+   "drug": "treprostinil (inhaled), Tyvaso, PPF",
+   "status": "Too early to tell",
+   "evidenceGrade": "No comparative data",
+   "edge": "No controlled PPF data; the only support is the pooled IPF result of +111.8 mL. TETON-PPF (NCT05943535, 754 enrolled per company, 698 in registry) is placebo-controlled with FVC at 52 weeks as the primary endpoint.",
+   "against": "Nintedanib (+107 mL in INBUILD) and nerandomilast (+65 mL in FIBRONEER-ILD)",
+   "proofEvent": "TETON-PPF topline FVC result at 52 weeks; BMS admilparant ALOFT-PPF reads out first (early 2027 per BMS)",
+   "proofDate": "2027-12-31",
+   "proofDateLabel": "H2 2027 (company guidance; registry primary completion Nov 2027)",
+   "whatWouldDisprove": "A placebo-adjusted FVC gain below about 60 mL or a miss on the primary endpoint; a gain of 80 mL or more with a clinical worsening benefit would move it to a possible candidate."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "nerandomilast (Jascayd)",
+   "company": "Boehringer Ingelheim",
+   "why": "Approved in both IPF (October 2025) and PPF (December 2025), oral twice daily, no liver monitoring and usable alone or with nintedanib, with uptake reported above Ofev's launch. Its FVC effect (64 to 65 mL) is the smallest of the approved drugs and the key composite missed in both trials."
+  },
+  {
+   "drug": "admilparant",
+   "company": "Bristol Myers Squibb",
+   "why": "Oral LPA1 antagonist whose 1,255-patient ALOFT-IPF hit its primary FVC endpoint at 60 mg (120 mg missed); ALOFT-PPF reads out early 2027. No effect size or tolerability rates are public, so the claim rests on a press release."
+  },
+  {
+   "drug": "deupirfenidone (LYT-100)",
+   "company": "PureTech",
+   "why": "Deuterated pirfenidone with a 1,100-patient head-to-head superiority Phase 3 against pirfenidone (SURPASS-IPF, primary completion November 2029); Phase 2b showed +91.0 mL vs placebo at 26 weeks for 825 mg. Still three times daily and years from a result."
+  },
+  {
+   "drug": "rentosertib",
+   "company": "Insilico Medicine",
+   "why": "Ranked second on FVC (standardized difference 0.63) in a 2026 network meta-analysis, but that rests on one Phase 2a (n=71, 12 weeks); Phase 3 (n=320) began September 2026 and completes in October 2029."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov: SURPASS-IPF, deupirfenidone vs pirfenidone (NCT07284602)",
+   "date": "2026",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07284602"
+  },
+  {
+   "name": "PubMed: ELEVATE-IPF Phase 2b, deupirfenidone vs pirfenidone vs placebo (AJRCCM 2026)",
+   "date": "2026-08",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42085224"
+  },
+  {
+   "name": "ClinicalTrials.gov: PROGRESSION, switch vs add-on antifibrotic (NCT03939520)",
+   "date": "2026-02-09",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03939520"
+  },
+  {
+   "name": "ClinicalTrials.gov: HEC585 confirmatory study with pirfenidone control (NCT07082842)",
+   "date": "2026",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07082842"
+  },
+  {
+   "name": "ClinicalTrials.gov: pirfenidone vs nintedanib after COVID-19 (NCT04856111)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04856111"
+  },
+  {
+   "name": "PubMed: network meta-analysis of IPF pharmacotherapies, BMC Pulmonary Medicine 2026",
+   "date": "2026-05-11",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42115887"
+  },
+  {
+   "name": "ClinicalTrials.gov: TETON-PPF (NCT05943535)",
+   "date": "2026",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05943535"
+  },
+  {
+   "name": "ClinicalTrials.gov: admilparant studies (ALOFT-IPF NCT06003426, no active-comparator arm)",
+   "date": "2026",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=admilparant+OR+BMS-986278&pageSize=15"
+  },
+  {
+   "name": "ClinicalTrials.gov: nerandomilast studies (no active-comparator arm)",
+   "date": "2026",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=nerandomilast&pageSize=30"
+  },
+  {
+   "name": "PubMed: TETON-1 and pooled results, NEJM 2026",
+   "date": "2026-05-18",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42149993"
+  },
+  {
+   "name": "DailyMed: Ofev (nintedanib) label",
+   "date": "2025-11-20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=da1c9f37-779e-4682-816f-93d0faa4cfc9"
+  },
+  {
+   "name": "DailyMed: Jascayd (nerandomilast) label",
+   "date": "2026-08-14",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa1b14c6-957f-d326-5099-911bfe33e391"
+  },
+  {
+   "name": "BMS: ALOFT-IPF met primary endpoint",
+   "date": "2026-10-12",
+   "url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx"
+  }
+ ],
+ "notes": "No randomized trial in this class has reported a direct win of one approved or late-stage drug over another. The only active-comparator trials involve pirfenidone (deupirfenidone, HEC585) or the nintedanib/pirfenidone switch and add-on study; none includes Tyvaso, nerandomilast or admilparant as a comparator, and the nerandomilast and admilparant registry records list no active-comparator arms. My search for a network or matching-adjusted comparison of inhaled treprostinil with nintedanib or nerandomilast found none. The one 2026 network meta-analysis found (BMC Pulm Med, 35 reports, 8,983 patients) ranked nintedanib at a standardized difference of 0.50 and rentosertib at 0.63, with low to very low certainty, and its abstract does not mention treprostinil (whether TETON was included is unverified). Cross-trial caveats on Tyvaso: TETON reports differences in median FVC change while INPULSIS, ASCEND and FIBRONEER report adjusted means; TETON and FIBRONEER-IPF allowed 76 to 78% background antifibrotics while the older trials mostly enrolled untreated patients; TETON's clinical worsening composite differs from FIBRONEER's exacerbation, hospitalization or death composite, and Tyvaso's add-on effect is not directly comparable with monotherapy effects. So the Tyvaso call is Possible candidate, not Leading: its FVC effect equals nintedanib's, the edge over nerandomilast is cross-trial, and the burden (nebulizer four times daily, cough) is the heaviest in the class. Unverified or open: HEC585 identity and Phase 2 results; ELEVATE-IPF pirfenidone-arm FVC; admilparant effect size and tolerability rates; Tyvaso IPF price and launch persistence; discrepancies between registry and company dates for TETON-PPF (698 vs 754 patients, November 2027 vs H2 2027) and ALOFT-PPF. Pirfenidone's 193 mL (ASCEND) is the largest single-trial difference but a pooled view with CAPACITY is smaller and one CAPACITY study was negative.",
+ "_challenged": false,
+ "_changes": []
+}

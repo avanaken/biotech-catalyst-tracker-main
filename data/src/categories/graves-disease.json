@@ -1,0 +1,469 @@
+{
+ "id": "graves-disease",
+ "name": "Graves' disease",
+ "area": "Metabolic and endocrine",
+ "definition": "Graves' disease is an autoimmune disorder in which autoantibodies to the thyroid-stimulating hormone (TSH) receptor overstimulate the thyroid and cause hyperthyroidism. This record covers adults who are hyperthyroid or remain hyperthyroid despite antithyroid drugs; thyroid eye disease is context only.",
+ "epidemiology": "The US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) says nearly 1 in 100 Americans have Graves' disease and that it causes about 4 in 5 US cases of hyperthyroidism. Wikipedia gives lower figures (0.5% of men, 3% of women; 50-80% of US hyperthyroidism) and about 7.5 times more cases in women. Treated-patient counts and ex-US prevalence were not found in any source reviewed.",
+ "standardOfCare": "First-line treatment is a beta-blocker for symptoms plus methimazole (propylthiouracil only in first-trimester pregnancy or methimazole intolerance), usually for 12-24 months. Recurrence after stopping is about 40-50% (Wikipedia) and was 53% within 48 months after a conventional 18-24 month course in one randomized trial; radioactive iodine (hypothyroidism in up to 80% per Wikipedia, 95% in one Cochrane-reviewed trial) or thyroidectomy (lifelong levothyroxine) follows. No approved drug targets the autoantibody, and none is approved for patients who stay hyperthyroid despite antithyroid drugs.",
+ "standardOfCareShort": "Methimazole, radioactive iodine, thyroidectomy",
+ "marketSize": "No branded Graves' disease product is marketed, and sales of generic methimazole, propylthiouracil and radioactive iodine are not reported separately in any source reviewed. The revenue pool depends on pricing of the first FcRn or autoantibody-targeted launch, which we estimate no earlier than 2028-2029.",
+ "unmetNeed": "About half of patients relapse after a standard antithyroid course, and the definitive options (radioactive iodine, surgery) trade hyperthyroidism for lifelong hypothyroidism, with radioactive iodine linked to worse eye disease. No therapy aims at durable, drug-free remission by removing the TSH-receptor autoantibodies.",
+ "drugs": [
+  {
+   "drug": "imeroprubart (IMVT-1402)",
+   "brand": "",
+   "company": "Immunovant, Inc.",
+   "ticker": "IMVT",
+   "tracked": true,
+   "trackedTicker": "IMVT",
+   "mechanism": "Blocks the neonatal Fc receptor (FcRn) so IgG, including TSH-receptor autoantibodies, is degraded instead of recycled.",
+   "modality": "Monoclonal antibody (anti-FcRn)",
+   "status": "Phase 3",
+   "statusDetail": "Two placebo-controlled trials (registered as Phase 2; NCT06727604 started Dec 2024, NCT07018323 started June 2025) are recruiting; topline guided for calendar 2027 and registrational status depends on FDA alignment. A long-term extension (NCT07286006, n=372) is enrolling by invitation.",
+   "dosing": "Subcutaneous, weekly (600 mg or 300 mg) for 26 or 52 weeks.",
+   "keyTrial": "NCT07018323: n=210, two doses vs placebo for 26 weeks (600 mg and 300 mg per the company record). NCT06727604: n=240, 52 weeks of drug vs 26 weeks then placebo vs placebo, plus 52 weeks off-treatment follow-up. Adults hyperthyroid despite antithyroid drugs.",
+   "efficacy": "No Graves' disease efficacy data yet; the primary endpoint in both trials is euthyroid and off antithyroid drugs at Week 26. Phase 1 IgG reduction was 74% at 600 mg and 63% at 300 mg after four weekly doses (company record, unverified). The related drug batoclimab normalized thyroid hormones in 68.8% at Week 24 in an open-label study with no placebo arm.",
+   "safety": "Per the company record (not independently opened): Phase 1 showed no or minimal albumin and LDL cholesterol changes. In the rheumatoid arthritis trial, adverse events were 22.5% (600 mg), 28.6% (300 mg) and 30.8% (placebo), with no serious events and no adverse-event discontinuations. No long-term safety data at 600 mg weekly for 52 weeks.",
+   "differentiation": "First FcRn blocker with placebo-controlled Graves' trials under way, and the company reports it avoids the albumin and LDL cholesterol effects seen with batoclimab.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07018323"
+  },
+  {
+   "drug": "methimazole",
+   "brand": "Tapazole (generic tablets)",
+   "company": "Multiple generic manufacturers",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Inhibits thyroid peroxidase, blocking thyroid hormone synthesis; does not act on the autoantibody.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved in the US in the 1950s (unverified); generic label current (DailyMed updated 10 March 2026).",
+   "dosing": "Oral; 15-60 mg per day to start in three divided doses, 5-15 mg per day maintenance, typically for 12-24 months.",
+   "keyTrial": "Azizi 2019: n=258 randomized after 18-24 months of methimazole to long-term therapy or stopping; 48-month follow-up. Homsanit 2001: n=71 newly diagnosed, methimazole 15 mg vs propylthiouracil 150 mg for 12 weeks.",
+   "efficacy": "Hyperthyroidism recurred within 48 months in 53% (65/123) after a conventional 18-24 month course versus 15% (18/119) with long-term therapy. In Homsanit, 77.1% on 15 mg had total T3 and T4 below the upper limit of normal at 12 weeks (a laboratory proxy, not strict euthyroidism).",
+   "safety": "Agranulocytosis 0.20% at 15 mg per day and 0.47% at 30 mg per day in a 27,784-patient Japanese cohort (Endocrine Journal 2024). The label warns of agranulocytosis, liver toxicity, vasculitis and first-trimester birth defects; no boxed warning.",
+   "differentiation": "Cheap, oral and effective at controlling hormones, but about half of patients relapse once it is stopped.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not reported (generic)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b25e346-11b6-44ed-89f9-ab927232ac19"
+  },
+  {
+   "drug": "propylthiouracil",
+   "brand": "Generic tablets",
+   "company": "Multiple generic manufacturers",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Inhibits thyroid peroxidase and blocks peripheral conversion of T4 to T3.",
+   "modality": "Small molecule",
+   "status": "Approved",
+   "statusDetail": "Approved in the US in the 1940s (unverified); the label reserves it for methimazole intolerance, with first-trimester pregnancy as the preferred use.",
+   "dosing": "Oral; 300 mg per day in three divided doses to start, 100-150 mg per day maintenance.",
+   "keyTrial": "Homsanit 2001: n=71 newly diagnosed adults, propylthiouracil 150 mg once daily vs methimazole 15 mg, 12 weeks; no pivotal trial in the label.",
+   "efficacy": "19.4% had total T3 and T4 below the upper limit of normal at 12 weeks on 150 mg versus 77.1% on methimazole 15 mg (laboratory proxy, one small trial, cross-dose caveat).",
+   "safety": "Boxed warning for severe liver injury and acute liver failure, including fatal cases and transplants. Agranulocytosis about 0.2-0.5% per label (0.81% at 300 mg per day in the 2024 Japanese cohort).",
+   "differentiation": "Second-line only because of the liver boxed warning; preferred in the first trimester when an antithyroid drug is needed.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not reported (generic)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=804fa92a-a5ba-4be0-aa44-a40a2e89fde6"
+  },
+  {
+   "drug": "radioactive iodine (sodium iodide I-131)",
+   "brand": "Generic oral I-131",
+   "company": "Multiple radiopharmacies",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Thyroid tissue takes up I-131 and the radiation destroys thyroid cells, ending hormone overproduction.",
+   "modality": "Radiopharmaceutical",
+   "status": "Approved",
+   "statusDetail": "In use since the 1940s-1950s (unverified); no DailyMed label was reviewed.",
+   "dosing": "Single oral dose; repeat if hyperthyroidism persists.",
+   "keyTrial": "Cochrane 2016 review: 2 randomized trials, n=425 adults (204 radioiodine, 221 methimazole).",
+   "efficacy": "Relapse risk ratio 0.20 versus methimazole (95% CI 0.01-2.66, I2 91%, very low-quality evidence, not statistically significant). Hypothyroidism developed in 39 of 41 patients (95%) in one trial versus none with methimazole.",
+   "safety": "Graves' ophthalmopathy developed or worsened in 38% (76/202) versus 19% (40/215) with methimazole (RR 1.94, 95% CI 1.40-2.70). Contraindicated in pregnancy; usually causes permanent hypothyroidism needing lifelong levothyroxine.",
+   "differentiation": "Definitive single-visit option, at the cost of near-universal hypothyroidism and eye-disease risk.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not reported (generic)",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26891370/"
+  },
+  {
+   "drug": "efgartigimod alfa and hyaluronidase-qvfc (PH20 SC)",
+   "brand": "Vyvgart Hytrulo (approved in other indications)",
+   "company": "argenx SE",
+   "ticker": "ARGX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Blocks FcRn so IgG, including TSH-receptor autoantibodies, is degraded.",
+   "modality": "Antibody Fc fragment (anti-FcRn) with hyaluronidase",
+   "status": "Phase 3",
+   "statusDetail": "Two Phase 3 VitaliThy trials (NCT07596849 and NCT07570316) started 10 June 2026; both list primary completion June 2028 (estimated), after the 31 May 2028 catalyst window.",
+   "dosing": "Subcutaneous prefilled syringe; Graves' dose and schedule not disclosed on the registry.",
+   "keyTrial": "VitaliThy, NCT07596849 and NCT07570316: each n=230 planned, placebo-controlled (Part A double-blind, Part B, Part C open-label), adults on methimazole or carbimazole for at least 3 months with TSH below 0.1 mIU/L and TRAb at or above the upper limit of normal.",
+   "efficacy": "No Graves' disease efficacy data. Primary endpoint is euthyroid (free T3, free T4, TSH normal) and off antithyroid drugs at Week 24 in Part A, the same construct as the Immunovant trials. Both Phase 3 thyroid eye disease trials were stopped after a pre-planned interim analysis in December 2025 (BioSpace; no numbers released).",
+   "safety": "No Graves' data. Safety in other indications (injection-site reactions, infections) was not re-checked in this session (unverified).",
+   "differentiation": "Marketed FcRn franchise with commercial infrastructure and $3.7 billion of cash and financial assets (30 September 2026), the deepest balance sheet of the late-stage entrants.",
+   "annualSalesUSDm": 6884,
+   "salesYear": "Q3 2026 annualised (product net sales $1,721 million x 4), all indications",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07596849"
+  },
+  {
+   "drug": "BHV-1300",
+   "brand": "",
+   "company": "Biohaven Ltd.",
+   "ticker": "BHVN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Binds circulating IgG (IgG1, IgG2, IgG4; IgG3 spared), including TSH-receptor autoantibodies, and delivers it to liver cells through the asialoglycoprotein receptor for lysosomal degradation (company description).",
+   "modality": "Small-molecule IgG degrader (company description), subcutaneous autoinjector",
+   "status": "Phase 3",
+   "statusDetail": "Pivotal trial NCT07661056 started June 2026 and is enrolling at more than 55 US and Canadian sites; primary completion January 2028 (estimated). An open-label 52-week safety study (NCT07901244, n=356) is listed as not yet recruiting.",
+   "dosing": "Subcutaneous autoinjector, weekly (1000 mg in Phase 1b; Phase 3 dose not disclosed).",
+   "keyTrial": "NCT07661056: Phase 3, n=300, randomized 2:1 to BHV-1300 or placebo; primary endpoint is normal total T3, free T4 and TSH and off antithyroid drugs at Week 26.",
+   "efficacy": "Phase 1b (company-reported, sample size not stated): about 80% mean reduction in anti-TSH-receptor IgG1 by Week 12, with free T4 and free T3 normalizing at medians of 3 and 5 weeks. No placebo-controlled data.",
+   "safety": "Company says Phase 1 platform data (nearly 200 recipients of its degraders) showed mostly mild events; no BHV-1300-specific rates were disclosed. The company claims it avoids FcRn class effects on cholesterol and albumin, which is not shown by trial data.",
+   "differentiation": "Direct competitor starting about 12 months after imeroprubart with an identical Week 26 endpoint; mechanism is an oral-class small-molecule degrader given by autoinjector rather than an FcRn antibody.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07661056"
+  },
+  {
+   "drug": "YB-101 (GS-098 / GenSci098)",
+   "brand": "",
+   "company": "Yarrow Bioscience, Inc.",
+   "ticker": "YARW",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Blocks the TSH receptor directly so autoantibodies cannot overstimulate it.",
+   "modality": "Monoclonal antibody (anti-TSH receptor)",
+   "status": "Phase 2",
+   "statusDetail": "Phase 2a/2b DIRECTION-GD (NCT07682896) is recruiting; Phase 2a topline 2H 2027, Phase 2b start 1H 2028; FDA Fast Track; cash $268.9 million (30 September 2026) guided into 2030.",
+   "dosing": "Subcutaneous; dose and interval not disclosed (to be set from Phase 2a).",
+   "keyTrial": "NCT07682896: placebo-controlled, n=232 planned (Phase 2a 32 patients in four cohorts, then about 200 in Phase 2b), Graves' disease with or without thyroid eye disease; endpoints run through 24 weeks.",
+   "efficacy": "No Graves' disease data. Phase 1 single-dose data in thyroid eye disease were described by the company as dose-dependent proof of mechanism (no numbers; unverified).",
+   "safety": "No data in Graves' disease; Phase 1 safety described as favorable by the company (no numbers; unverified).",
+   "differentiation": "Only TSH-receptor blocker in a randomized Graves' trial; acts on the receptor without lowering total IgG, so it could be combined with or follow an FcRn blocker.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07682896"
+  },
+  {
+   "drug": "felzartamab",
+   "brand": "",
+   "company": "Biogen Inc.",
+   "ticker": "BIIB",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Depletes CD38-expressing plasma cells that make autoantibodies (CD38 target from prior knowledge, not confirmed this session).",
+   "modality": "Monoclonal antibody (anti-CD38)",
+   "status": "Phase 2",
+   "statusDetail": "GRAVITATE (NCT07722546) started 30 July 2026; primary completion 31 January 2028 (estimated).",
+   "dosing": "Intravenous, multiple doses; dose and interval not disclosed.",
+   "keyTrial": "NCT07722546: Phase 2, n=60, randomized, double-blind, placebo-controlled, adults 18-75 with Graves' disease.",
+   "efficacy": "No Graves' data. Primary endpoint is euthyroid and off antithyroid drugs at Week 24.",
+   "safety": "No Graves' data; infusion reactions are a class concern (unverified).",
+   "differentiation": "Targets the antibody-producing cell, which could give longer remission than removing IgG, but it is intravenous and unproven.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07722546"
+  },
+  {
+   "drug": "rilzabrutinib",
+   "brand": "",
+   "company": "Sanofi",
+   "ticker": "SNY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Inhibits Bruton's tyrosine kinase (BTK) in B cells and other immune cells (target from prior knowledge, not confirmed this session).",
+   "modality": "Oral small molecule",
+   "status": "Phase 2",
+   "statusDetail": "Open-label Phase 2 (NCT06984627, started 2 September 2025) is active, not recruiting; primary completion 11 February 2027 (estimated).",
+   "dosing": "Oral tablets, two dose levels (amounts not disclosed).",
+   "keyTrial": "NCT06984627: open-label, n=33, two dose arms, no placebo; primary endpoint is percent change in free T4 at Week 16.",
+   "efficacy": "No results reported.",
+   "safety": "No Graves' data reported.",
+   "differentiation": "Only oral immunomodulator in the class, but the endpoint is hormone change rather than drug-free remission and there is no control arm.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed in Graves' disease",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06984627"
+  },
+  {
+   "drug": "batoclimab",
+   "brand": "",
+   "company": "Immunovant, Inc. / HanAll Biopharma",
+   "ticker": "IMVT",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Blocks FcRn so IgG is degraded.",
+   "modality": "Monoclonal antibody (anti-FcRn)",
+   "status": "Discontinued",
+   "statusDetail": "Both Phase 3 thyroid eye disease studies missed their primary endpoint (2 April 2026); Immunovant reported development discontinued with fiscal year results on 20 May 2026.",
+   "dosing": "Subcutaneous weekly, 680 mg for 12 weeks then 340 mg for 12 weeks in the Graves' study.",
+   "keyTrial": "NCT05907668: open-label single-arm proof of concept, n=32 enrolled (25 completed), no control arm.",
+   "efficacy": "Normalized free T3 and free T4 without raising the antithyroid dose in 68.8% (95% CI 50.0-83.9) at Week 24, with missing data counted as non-response; off antithyroid drugs with normal or low hormones in 31.3% (95% CI 16.1-50.0). In the hyperthyroid subset of the thyroid eye disease trials, hormone normalization was similar (company statement, no numbers).",
+   "safety": "Serious adverse events in 3 of 32 (cholelithiasis, amaurosis fugax, endocrine ophthalmopathy); 1 discontinuation for an adverse event. Lowers albumin and raises LDL cholesterol, the reason IMVT-1402 was developed (from prior knowledge, unverified).",
+   "differentiation": "Read-across only: the sole human Graves' data for an FcRn blocker, and the source of the response and durability expectations for imeroprubart.",
+   "annualSalesUSDm": 0,
+   "salesYear": "Not marketed",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05907668"
+  }
+ ],
+ "metrics": [],
+ "trackedAssessments": [
+  {
+   "ticker": "IMVT",
+   "assetId": "imvt-1402-graves-disease",
+   "drug": "imeroprubart (IMVT-1402)",
+   "verdict": "Too early to call",
+   "summary": "Imeroprubart has no efficacy data in Graves' disease, so any view rests on open-label batoclimab results and Phase 1 pharmacology. It is the first placebo-controlled FcRn program expected to read out (guided for 2027), but that readout will also set the placebo rate that later entrants on the same endpoint are judged against.",
+   "efficacyVs": "No controlled data against anyone. Batoclimab, the same mechanism, normalized hormones in 68.8% of 32 patients at Week 24 but only 31.3% were off antithyroid drugs, and FcRn blockade failed in two Phase 3 thyroid eye disease trials (batoclimab) and was stopped at interim analysis for efgartigimod. The placebo rate on the strict euthyroid, off-drug endpoint will decide the read.",
+   "safetyVs": "Company-reported Phase 1 and rheumatoid arthritis data (not independently opened) show no albumin or LDL cholesterol signal and no serious events, which would be better than batoclimab. Methimazole carries agranulocytosis and liver risks and radioactive iodine carries eye-disease and hypothyroidism risks, but imeroprubart has no long-term safety data at 600 mg weekly for 52 weeks.",
+   "convenienceVs": "Weekly subcutaneous injection is heavier than a daily methimazole tablet but avoids the lifelong hypothyroidism of radioactive iodine or surgery. BHV-1300 is also a weekly autoinjector, efgartigimod comes as a prefilled syringe, and felzartamab is intravenous.",
+   "timingAndCommercial": "Immunovant guides topline to calendar 2027; the 26-week trial (NCT07018323) lists primary completion May 2027, while NCT06727604 lists June 2028 for its 52-week design, so the 2027 date likely refers to Week 26 data. That is about 8 months before BHV-1300 (January 2028) and 13 months before efgartigimod (June 2028), though YB-101's 32-patient Phase 2a could report in 2H 2027. Cash was $722.3 million at 30 September 2026, guided to last to a potential launch; generic pricing makes payer reaction untested.",
+   "whatWouldChangeView": "A statistically significant Week 26 euthyroid, off-drug rate over placebo with clean 600 mg safety would move it to Differentiated or Best-in-class potential. A placebo rate near batoclimab's open-label response, a miss at 300 mg only, or earlier competitor data would move it to Comparable or Behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-02-11",
+   "dateLabel": "Primary completion 11 Feb 2027; results timing not announced",
+   "company": "Sanofi",
+   "drug": "rilzabrutinib",
+   "event": "Open-label Phase 2 Graves' trial (n=33) completes its primary endpoint of free T4 change at Week 16.",
+   "whyItMatters": "First read on an oral BTK inhibitor; a clear hormone effect would add a non-injectable rival, though without a control arm it is weak evidence."
+  },
+  {
+   "date": "2027-11-15",
+   "dateLabel": "2H 2027",
+   "company": "Yarrow Bioscience",
+   "drug": "YB-101",
+   "event": "Phase 2a topline from DIRECTION-GD (32 patients, placebo-controlled; euthyroid and off antithyroid drugs through 24 weeks).",
+   "whyItMatters": "Could be the first placebo-controlled Graves' data for a new drug, possibly close to imeroprubart's own readout, and tests TSH-receptor blockade as an alternative to lowering IgG."
+  },
+  {
+   "date": "2027-11-15",
+   "dateLabel": "2H 2027",
+   "company": "Changchun GeneScience (partner of Yarrow)",
+   "drug": "GenSci098 (YB-101)",
+   "event": "Phase 1 multiple-ascending-dose data in thyroid eye disease in China.",
+   "whyItMatters": "First multi-dose safety and activity read for the TSH-receptor antibody, informing dose selection for Graves' disease."
+  },
+  {
+   "date": "2028-01-31",
+   "dateLabel": "Primary completion Jan 2028; topline likely Q1 2028",
+   "company": "Biohaven",
+   "drug": "BHV-1300",
+   "event": "Topline from the pivotal Phase 3 (n=300, 2:1 vs placebo) on euthyroid, off antithyroid drugs at Week 26.",
+   "whyItMatters": "Most direct competitor on the same endpoint and design; a clean win would narrow imeroprubart's lead. Biohaven had $164.0 million at 30 September 2026 but also an $80 million Ono upfront and a pending SK Biopharmaceuticals deal ($350 million at closing, conditions open), so funding is a watch item rather than a certain risk."
+  },
+  {
+   "date": "2028-01-31",
+   "dateLabel": "Primary completion 31 Jan 2028",
+   "company": "Biogen",
+   "drug": "felzartamab",
+   "event": "Phase 2 GRAVITATE (n=60) primary completion; euthyroid and off antithyroid drugs at Week 24.",
+   "whyItMatters": "Tests depleting antibody-producing plasma cells; longer-lasting remission than FcRn blockers would challenge the chronic-dosing model."
+  },
+  {
+   "date": "2028-03-31",
+   "dateLabel": "1H 2028",
+   "company": "Yarrow Bioscience",
+   "drug": "YB-101",
+   "event": "Phase 2b dose-finding part (about 200 patients) expected to start enrolling.",
+   "whyItMatters": "Shows whether a TSH-receptor blocker reaches pivotal development within about a year of imeroprubart's data."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ClinicalTrials.gov NCT07018323 (IMVT-1402 Graves', 26 weeks)",
+   "date": "2026.10.30",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07018323"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06727604 (IMVT-1402 Graves', 52 weeks)",
+   "date": "2026.08.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06727604"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07286006 (IMVT-1402 long-term extension)",
+   "date": "2026.09.29",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07286006"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07596849 (argenx VitaliThy Phase 3)",
+   "date": "2026.11.03",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07596849"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07570316 (argenx VitaliThy Phase 3, second trial)",
+   "date": "2026.11.03",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07570316"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07661056 (Biohaven BHV-1300 Phase 3)",
+   "date": "2026.11.12",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07661056"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07901244 (BHV-1300 open-label Phase 2/3)",
+   "date": "2026.10.28",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07901244"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07682896 (Yarrow YB-101)",
+   "date": "2026.10.30",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07682896"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07722546 (Biogen felzartamab GRAVITATE)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07722546"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06984627 (Sanofi rilzabrutinib Phase 2)",
+   "date": "2026.11.20",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06984627"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07305818 (Merida MER511 Phase 1)",
+   "date": "2026.10.29",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07305818"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05907668 (batoclimab Graves' proof of concept, results posted)",
+   "date": "2026.08.13",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05907668"
+  },
+  {
+   "name": "Immunovant Q2 FY2026 results (quarter ended 30 September 2026)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-kmh12vpb7km1.html"
+  },
+  {
+   "name": "Immunovant batoclimab Phase 3 thyroid eye disease results",
+   "date": "2026.04.02",
+   "url": "https://www.stocktitan.net/news/IMVT/immunovant-announces-phase-3-study-results-for-batoclimab-in-thyroid-bionj8z0p9sm.html"
+  },
+  {
+   "name": "Immunovant press release index (batoclimab discontinuation 20 May 2026)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/IMVT/"
+  },
+  {
+   "name": "Biohaven Graves' disease Phase 3 update",
+   "date": "2026.11.05",
+   "url": "https://www.stocktitan.net/news/BHVN/biohaven-drives-new-research-in-graves-disease-phase-3-pivotal-trial-w0gje9kzm7a2.html"
+  },
+  {
+   "name": "Biohaven press release index (Q3 2026 results, Ono and SK Biopharmaceuticals deals)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/BHVN/"
+  },
+  {
+   "name": "Yarrow Bioscience Q3 2026 results",
+   "date": "2026.11.12",
+   "url": "https://finviz.com/news/421535/yarrow-bioscience-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "argenx Q3 2026 financial results",
+   "date": "2026.10.22",
+   "url": "https://www.stocktitan.net/news/ARGX/argenx-reports-third-quarter-2026-financial-results-and-provides-ywgpdhnqi5ef.html"
+  },
+  {
+   "name": "BioSpace, efgartigimod thyroid eye disease Phase 3 stopped",
+   "date": "2025.12.15",
+   "url": "https://www.biospace.com/drug-development/argenyxs-vyvgart-flops-phase-iii-thyroid-eye-disease-test-raising-risk-for-ongoing-trials"
+  },
+  {
+   "name": "DailyMed methimazole tablets label (Chartwell)",
+   "date": "2026.03.10",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b25e346-11b6-44ed-89f9-ab927232ac19"
+  },
+  {
+   "name": "DailyMed propylthiouracil tablets label (Teva)",
+   "date": "2025.11.17",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=804fa92a-a5ba-4be0-aa44-a40a2e89fde6"
+  },
+  {
+   "name": "Azizi et al., long-term methimazole randomized trial, Thyroid",
+   "date": "2019.09.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31310160/"
+  },
+  {
+   "name": "Homsanit et al., methimazole vs propylthiouracil, Clin Endocrinol",
+   "date": "2001.04.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11298092/"
+  },
+  {
+   "name": "Ma et al., radioiodine versus antithyroid medications, Cochrane review",
+   "date": "2016.02.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26891370/"
+  },
+  {
+   "name": "Dose-dependent agranulocytosis with methimazole and propylthiouracil, Endocrine Journal",
+   "date": "2024.01.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38710619/"
+  },
+  {
+   "name": "NIDDK, Graves' disease",
+   "date": "2026.11.25",
+   "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/graves-disease"
+  },
+  {
+   "name": "Wikipedia, Graves' disease (orientation only)",
+   "date": "2026.11.25",
+   "url": "https://en.wikipedia.org/wiki/Graves%27_disease"
+  }
+ ],
+ "researchNotes": "(1) Batoclimab: ClinicalTrials.gov results (NCT05907668) show n=32 enrolled and 25 completed, 68.8% at Week 24; the company record's 18/25 at Week 24 matches the completer count but not the registry percentage, so the figures are not fully reconciled. Batoclimab discontinuation (20 May 2026) rests on the Immunovant release index, not the full release. (2) argenx has two Phase 3 Graves' trials (NCT07596849 and NCT07570316, each n=230, same dates), confirming the company record; the draft's claim of only one was wrong. (3) NCT06727604 lists primary completion June 2028 (52-week design) while NCT07018323 lists May 2027; the 2027 topline guidance likely refers to the Week 26 analysis, which was not confirmed by the company. (4) Immunovant's 9 Nov 2026 release calls the trials potentially registrational and names no trial IDs. (5) Unverified: approval years of marketed drugs, I-131 label, imeroprubart Phase 1 and rheumatoid arthritis figures (from the company record only), efgartigimod safety, mechanisms of felzartamab and rilzabrutinib, YB-101 Phase 1 results, ex-US epidemiology. Efgartigimod sales are Q3 2026 product net sales of $1,721 million times four, all indications (nine-month sales $4,534 million). (6) Metrics left empty: no like-for-like efficacy or tolerability number exists for 3 drugs; the batoclimab figure is open-label and the antithyroid figures use different, lab-proxy endpoints. (7) Left out of the drugs table: thyroidectomy (a procedure); Phase 1 or earlier programs (Merida MER511, Regeneron REGN24493 TSH-receptor blocker with primary completion 2030, GenSci098 in Graves' NCT07286656, Candid, CAR-T); Biohaven's open-label BHV-1300 Phase 2/3 safety study; and thyroid eye disease drugs (veligrotug was reported approved for thyroid eye disease on 26 June 2026 per a search snippet, not opened). Nipocalimab has no Graves' trial on ClinicalTrials.gov. No approval for Graves' disease itself was found. Efgartigimod's primary completion (June 2028) falls just after the catalyst window. The two PubMed reviews cited in the draft (42559692, 41684304) could not be opened and were dropped. One of one search used.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": true,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "Thyroid hormones normalized at Week 12 (% of patients, total T3 and total T4 both at or below ULN): 77.1 % of patients (Methimazole 15 mg once daily for 12 weeks, newly diagnosed Graves' disease, prospective randomized comparison versus propylthiouracil 150 mg once daily (Homsanit 2001, Clin Endocrinol 54:385-90; 71 patients in total, per-arm numbers not stated in the abstract; no registry id): 77.1% had both serum total T3 and total T4 below the upper limit of normal at the end of the 12-week study (versus 19.4% on propylthiouracil); 31.4% on methimazole became hypothyroid. Not a registrational trial; methimazole has no pivotal trial in its label. Confirmed against the PubMed abstract on 2026-11-27.)",
+  "notComparable": [
+   {
+    "drug": "iscalimab (CFZ533)",
+    "company": "Novartis",
+    "stage": "Phase 2, open-label single-arm, n=15 (13 in the Week 12 analysis set), 10 mg/kg IV, completed April 2017 (NCT02713256); no later Graves' trial found, so current program status is not confirmed",
+    "why": "Registry reports at Week 12 (n=13) total T3 at or below ULN in 38.5% and free T4 at or below ULN in 30.8% as separate single-hormone measures (the draft's 'free T4 30.8%, T3 38.5% n=13' is confirmed; TSH normal in 0/13); the paper (Kahaly 2020) reports euthyroidism without rescue antithyroid drug in 7/15 (47%) with no stated timepoint in the abstract. No combined total T3 plus total T4 at or below ULN value exists, so no value is given."
+   },
+   {
+    "drug": "BHV-1300",
+    "company": "Biohaven",
+    "stage": "Phase 1b data (sample size not stated), 1000 mg SC weekly; now in Phase 3 (NCT07661056, enrolling per 5 Nov 2026 release)",
+    "why": "Company release (5 Nov 2026) reports only about 80% mean reduction in anti-TSHR IgG1 by Week 12 and median time to free T4 and free T3 normalization (3 and 5 weeks), with no percentage of patients normalized and no total T3/T4 data"
+   },
+   {
+    "drug": "rilzabrutinib",
+    "company": "Sanofi",
+    "stage": "Phase 2 open-label, randomized to two oral dose arms, n=33 (NCT06984627), active, not recruiting (registry updated 20 Nov 2026)",
+    "why": "No results posted; primary endpoint is percent change from baseline in free T4 at Week 16, a different measure"
+   }
+  ],
+  "dropped": [
+   {
+    "drug": "ATX-GD-59 (Apitope)",
+    "why": "Phase 1 (NCT02973802), not Phase 2; completed Feb 2018 so status is not from a page within the last year; results report only mean percent changes in free T3/T4 and TSH, no percentage normalized, so no comparable value exists."
+   },
+   {
+    "drug": "K1-70 (AV7 Limited)",
+    "why": "Phase 1 (NCT02904330), not Phase 2; completed April 2021, registry last updated May 2021, so current status cannot be confirmed from a page within the last year; no results posted."
+   },
+   {
+    "drug": "WP1302 (Worg Biotherapeutics)",
+    "why": "Registry (NCT06240455) was last updated May 2025, more than a year ago, and shows Suspended ('not feasible to recruit suitable subjects') with an estimated March 2026 start that has passed; current status cannot be confirmed; no results and the primary endpoint (relapse rate up to 42 weeks) is a different measure."
+   },
+   {
+    "drug": "ClinicalTrials.gov Graves disease Phase 2 listing (41 studies), source entry",
+    "why": "Draft cited it but it was not opened in this check; removed from sources."
+   }
+  ],
+  "notes": "The class record had no metrics, so the benchmark is 12-week thyroid hormone normalization (methimazole 77.1%, confirmed in the Homsanit PubMed abstract) because the late-stage euthyroid-and-off-ATD endpoint has no methimazole value. No Phase 2 or earlier drug has a reported number on this exact measure, so additions and valuesForExisting are empty. Iscalimab's registry shows single-hormone Week 12 percentages (total T3 38.5%, free T4 30.8%, n=13) that cannot be combined into the metric. BHV-1300 reports medians in weeks only; rilzabrutinib has no results; imeroprubart, efgartigimod, YB-101 and felzartamab have no results yet (Immunovant guides topline to calendar 2027). Batoclimab is discontinued per the class record and is excluded. ATX-GD-59, K1-70 and WP1302 were removed from the draft's list because they are Phase 1 or have registry status pages too old to confirm current status. Not searched: Chinese registries (ChiCTR), conference posters, ex-US trials not mirrored on ClinicalTrials.gov. No web search was used."
+ }
+}

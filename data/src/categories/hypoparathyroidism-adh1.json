@@ -1,0 +1,431 @@
+{
+ "id": "hypoparathyroidism-adh1",
+ "name": "Hypoparathyroidism and autosomal dominant hypocalcemia type 1",
+ "area": "Metabolic and endocrine",
+ "definition": "Chronic hypoparathyroidism is a deficiency of parathyroid hormone (PTH) that causes low blood calcium and high urine calcium, most often after neck surgery. Autosomal dominant hypocalcemia type 1 (ADH1) is a genetic form caused by an overactive calcium-sensing receptor (CASR) that suppresses PTH and wastes calcium in the urine.",
+ "epidemiology": "Chronic hypoparathyroidism affects over 200,000 people in the US and EU combined (AstraZeneca and BridgeBio figures) and about 70,000 in the US (National Organization for Rare Disorders estimate); roughly 75% of cases follow neck surgery and about 80% of patients are women. Ascendis reported more than 5,300 unique US patient enrollments on Yorvipath by end 2025. For ADH1, BridgeBio reported nearly 2,000 US diagnoses of autosomal dominant hypocalcemia since October 2023 in claims data (May 2026 release, not split by subtype) and more than 600 genetically confirmed patients identified by its own program (Q3 2026); the draft's 25,000 carrier estimate was not confirmed (unverified).",
+ "standardOfCare": "Most chronic hypoparathyroidism patients take oral calcium and active vitamin D (calcitriol or alfacalcidol), which raise blood calcium but increase urine calcium and the risk of kidney stones, calcification and lower kidney function. Since August 2024 the daily PTH prodrug Yorvipath (palopegteriparatide) is the approved hormone replacement, and Takeda stopped making Natpara (PTH 1-84) at the end of 2024. ADH1 patients get the same calcium and vitamin D regimen, which worsens hypercalciuria, and no drug is approved for ADH1.",
+ "standardOfCareShort": "Calcium, active vitamin D, Yorvipath (PTH prodrug)",
+ "marketSize": "Yorvipath is the only branded product with meaningful sales: EUR 477 million in 2025 (first full year), EUR 740 million in the first nine months of 2026, and EUR 291 million in Q3 2026, up 103% year on year (Ascendis). Conventional calcium and vitamin D are generic, Natpara is withdrawn, and ADH1 has no approved drug.",
+ "unmetNeed": "Hormone replacement is a daily injection, and about 31% of Yorvipath patients in the pivotal trial still missed the strict composite target at Week 26. Nothing treats the cause of ADH1. An oral option that normalizes both blood and urine calcium would fill the ADH1 gap and could reach hypoparathyroidism patients who decline injections.",
+ "drugs": [
+  {
+   "drug": "encaleret (ADH1)",
+   "brand": "",
+   "company": "BridgeBio Pharma (Calcilytix)",
+   "ticker": "BBIO",
+   "tracked": true,
+   "trackedTicker": "BBIO",
+   "mechanism": "Oral negative allosteric modulator of the calcium-sensing receptor (CASR) that corrects the overactive receptor in ADH1, raising PTH and blood calcium and lowering urine calcium.",
+   "modality": "Small molecule",
+   "status": "Filed",
+   "statusDetail": "NDA submitted 12 May 2026 and accepted (announced 22 Jul 2026); FDA action date (PDUFA) 8 May 2027 with no advisory committee planned, and the Q3 2026 release lists Priority Review. An EU application is under review with approval guided for 2H 2027.",
+   "dosing": "Oral film-coated tablet, dose adjusted to calcium levels (exact dose not published in sources opened)",
+   "keyTrial": "CALIBRATE (NCT05680818), Phase 3, n=67, ADH1 patients 16 years and older, randomized open-label versus standard of care (calcium and/or active vitamin D), 24 weeks",
+   "efficacy": "76% on encaleret had both serum and 24-hour urine calcium in range at Week 24 versus 4.4% of the same patients on conventional therapy at Week 4 (primary, p<0.0001) and 19% in the standard-of-care arm at Week 24 (p<0.0001). PTH was restored in 91.1% versus 0% on standard of care (the 10-K cites 7%), and eGFR rose 11 versus 3 mL/min/1.73 m2 (p<0.05, ASN Kidney Week 2026).",
+   "safety": "No patient stopped encaleret and serious adverse events were few and similar between arms (company release). No adverse event table, QTc data or long-term safety data are published in sources opened.",
+   "differentiation": "First targeted ADH1 therapy; it treats the receptor defect rather than adding calcium and vitamin D that raise urine calcium.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000033/bbio-20260930xex991.htm"
+  },
+  {
+   "drug": "encaleret (chronic hypoparathyroidism)",
+   "brand": "",
+   "company": "BridgeBio Pharma (Calcilytix)",
+   "ticker": "BBIO",
+   "tracked": true,
+   "trackedTicker": "BBIO",
+   "mechanism": "Blocks the kidney calcium-sensing receptor so the kidney retains calcium, raising blood calcium and lowering urine calcium without relying on PTH.",
+   "modality": "Small molecule",
+   "status": "Phase 3",
+   "statusDetail": "RECLAIM-HP started 31 Aug 2026 and dosed its first patient (announced Oct 2026); topline guided for early 2028.",
+   "dosing": "Oral; dosing schedule not stated in sources opened",
+   "keyTrial": "RECLAIM-HP (NCT07805356), Phase 3, about 160 adults and adolescents with chronic hypoparathyroidism, randomized 3:1 double-blind versus placebo, 24 weeks; primary endpoint is the share with both blood and 24-hour urine calcium in target range",
+   "efficacy": "Phase 2 open-label study in 10 adults with post-surgical hypoparathyroidism over 5 days: urine calcium fell from 405 to 180 mg/day (p=0.0005) and blood calcium rose from 8.5 to 9.2 mg/dL at 48 hours (p=0.002); 80% normalized both measures within 5 days (10-K, per the company record).",
+   "safety": "No serious adverse events in the Phase 2 study; one patient had transient mild hypercalcemia and headache. No controlled data and nothing beyond 5 days.",
+   "differentiation": "Only oral agent in late development that aims to normalize both blood and urine calcium; it does not replace the missing hormone.",
+   "annualSalesUSDm": 0,
+   "salesYear": "2026",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000009/bbio-20251231.htm"
+  },
+  {
+   "drug": "palopegteriparatide",
+   "brand": "Yorvipath",
+   "company": "Ascendis Pharma",
+   "ticker": "ASND",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Long-acting prodrug of PTH(1-34) that releases active PTH continuously over 24 hours; replaces the missing hormone.",
+   "modality": "Peptide prodrug (PEGylated PTH)",
+   "status": "Approved",
+   "statusDetail": "FDA approved August 2024 for adults with hypoparathyroidism (EU approved November 2023); label updated Oct 2026 (hypersensitivity warning added Aug 2026). Adolescent and above-30 mcg/day Phase 3 trials are ongoing.",
+   "dosing": "Once-daily subcutaneous pen injection, 6 to 30 mcg/day (start 18 mcg), titrated in 3 mcg steps no more often than every 7 days; serum calcium checked 7 to 10 days after the first dose and after any dose change.",
+   "keyTrial": "PaTHway (NCT04701203), Phase 3, n=82 adults (19 to 78 years), randomized 3:1 double-blind versus placebo (both on conventional therapy), 26 weeks, then open-label extension",
+   "efficacy": "68.9% (42/61) met the Week 26 composite (normal calcium, no active vitamin D, calcium at or below 600 mg/day, dose at or below 30 mcg) versus 4.8% (1/21) on placebo, a 64.2-point difference (95% CI 49.5 to 78.8); 95.1% were free of active vitamin D. The label reports 39.3% (24/61) responders at Weeks 52 and 78 on its strict definition, while the journal analysis (looser definition) gave 81% (63/78) at Week 52 with 24-hour urine calcium falling from 376 to 195 mg/day.",
+   "safety": "Versus placebo over 26 weeks: injection site reactions 39% vs 5%, vasodilatory symptoms 28% vs 0%, headache 21% vs 10%, hypercalcemia 8% vs 0%; albumin-corrected calcium above 10.6 mg/dL occurred in 54.1% vs 9.5%. No boxed warning; warnings cover hypersensitivity, hypercalcemia, hypocalcemia on abrupt stop, osteosarcoma (not recommended in at-risk patients), orthostatic hypotension and digoxin toxicity; 78 of 82 patients completed Week 52.",
+   "differentiation": "The only branded PTH replacement now marketed, with up to 5 years of data and a pooled analysis (139 patients) showing sustained kidney function gains.",
+   "annualSalesUSDm": 1134,
+   "salesYear": "2026 (9M annualised, FX assumed)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1fa23fd-c434-443e-9a17-5750578c8602"
+  },
+  {
+   "drug": "eneboparatide",
+   "brand": "",
+   "company": "AstraZeneca (Alexion), from Amolyt",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PTH1 receptor agonist (also active at PTH2R) designed for prolonged receptor signaling.",
+   "modality": "Peptide",
+   "status": "Phase 3",
+   "statusDetail": "CALYPSO met its primary endpoint (topline Mar 2025, full 24-week data 12 May 2026); 52-week data and study completion estimated June 2027; no filing date announced. FDA Fast Track and orphan designations.",
+   "dosing": "Once-daily subcutaneous injection, 20 mcg start, titrated in 10 mcg steps at least 7 days apart to a maximum of 100 mcg",
+   "keyTrial": "CALYPSO (NCT05778071), Phase 3, n=202 adults with chronic hypoparathyroidism (200 in the primary analysis), randomized 2:1 double-blind versus placebo, 24 weeks, then open-label extension",
+   "efficacy": "31.1% (41/132) met the Week 24 composite (normal albumin-adjusted calcium, no active vitamin D, calcium at or below 600 mg/day, held 4 weeks on a fixed dose) versus 5.9% (4/68) on placebo (p=0.0001). Among patients with high urine calcium at baseline, 56.6% (43/76) normalized it versus 20% (9/45) on placebo.",
+   "safety": "AstraZeneca reported balanced treatment-emergent adverse events through Week 24 and a consistent profile through Week 52, and immunogenicity (anti-drug antibodies) in most treated patients that reduced the effect in some. Event rates, discontinuation rates and antibody incidence were not disclosed (unverified).",
+   "differentiation": "Daily PTH agonist from a large sponsor, but its Week 24 placebo-adjusted response (25 points) is well below Yorvipath's (64 points), with endpoint timing and dose rules that differ.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://www.astrazeneca.com/media-centre/press-releases/2026/eneboparatide-normalised-serum-calcium-and-achieved-independence-from-supplements-in-31-1-percent-of-adults-with-HypoPT-in-CALYPSO-Phase-iii-trial.html"
+  },
+  {
+   "drug": "canvuparatide",
+   "brand": "",
+   "company": "MBX Biosciences",
+   "ticker": "MBX",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Once-weekly PTH(1-34) prodrug that converts to the active peptide by temperature- and pH-controlled cyclization (formerly MBX 2109).",
+   "modality": "Peptide prodrug",
+   "status": "Phase 3",
+   "statusDetail": "Phase 3 oPTimize first patient dosed 27 Aug 2026; primary completion estimated January 2028; no filing date given.",
+   "dosing": "Once-weekly subcutaneous injection (600 mcg in Phase 3)",
+   "keyTrial": "oPTimize (NCT07699471), Phase 3, about 160 adults, randomized 3:1 (120 vs 40) double-blind versus placebo, 26 weeks, then 78-week open-label extension (Phase 2 Avail: n=64, 48 on drug and 16 on placebo, 12 weeks)",
+   "efficacy": "Phase 2 Week 12: 63% (30/48) met the composite of normal calcium, no active vitamin D and calcium at or below 600 mg/day versus 31% (5/16) on placebo (p=0.042). In the open-label extension 57% (31/54) were responders at one year, with eGFR up 5.3 mL/min/1.73 m2.",
+   "safety": "One-year open-label data (n=60): any adverse event 80%, serious 8.3% (none treatment-related), discontinuation for adverse events 5.0%, hypocalcemia 20%, hypercalcemia 11.7%, injection site reactions 10%.",
+   "differentiation": "Weekly dosing could ease the daily injection burden, but the Phase 2 effect over placebo was 32 points in a 16-patient placebo arm and there are no Phase 3 data yet.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526268477/mbx-ex99_1.htm"
+  },
+  {
+   "drug": "SEP-479",
+   "brand": "",
+   "company": "Septerna",
+   "ticker": "SEPN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral small-molecule PTH1 receptor agonist.",
+   "modality": "Small molecule",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1 single and multiple ascending dose study in healthy volunteers is ongoing (multiple dosing extended to 14 days); data guided for 1Q 2027.",
+   "dosing": "Oral once daily (company cites an elimination half-life of about 3 to 4 days)",
+   "keyTrial": "Phase 1 SAD/MAD in healthy volunteers (no patient data)",
+   "efficacy": "No efficacy data in patients.",
+   "safety": "No safety data released in sources opened.",
+   "differentiation": "Would be the first oral PTH receptor agonist, but is years behind the injectables.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://www.stocktitan.net/news/SEPN/"
+  },
+  {
+   "drug": "calcium plus active vitamin D (calcitriol, alfacalcidol)",
+   "brand": "generic",
+   "company": "Generic",
+   "ticker": "",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Oral calcium and active vitamin D raise blood calcium without replacing PTH and increase calcium excretion in urine.",
+   "modality": "Small molecule supplements",
+   "status": "Approved",
+   "statusDetail": "Long-standing standard of care in hypoparathyroidism and ADH1; not approved specifically for either disease.",
+   "dosing": "Oral, several doses daily (baseline elemental calcium averaged 1,839 mg/day in PaTHway)",
+   "keyTrial": "Placebo arms of PaTHway (n=21) and CALYPSO (n=68); standard-of-care arm of CALIBRATE (ADH1)",
+   "efficacy": "Only 4.8% (PaTHway, Week 26) and 5.9% (CALYPSO, Week 24) of patients on conventional therapy met the composite target; in ADH1, 19% had both blood and urine calcium in range at Week 24.",
+   "safety": "Hypercalciuria, kidney stones, kidney calcification and lower kidney function with long-term use; calcium swings between low and high (rates unverified).",
+   "differentiation": "Cheap and familiar, but it does not normalize urine calcium or restore PTH.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a (generic, not split)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1fa23fd-c434-443e-9a17-5750578c8602"
+  },
+  {
+   "drug": "parathyroid hormone 1-84",
+   "brand": "Natpara",
+   "company": "Takeda",
+   "ticker": "TAK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Recombinant full-length human PTH 1-84 replacement.",
+   "modality": "Recombinant protein",
+   "status": "Discontinued",
+   "statusDetail": "FDA approved January 2015; Takeda announced in 2022 that it would stop worldwide manufacturing at the end of 2024.",
+   "dosing": "Once-daily subcutaneous injection (cartridge pen)",
+   "keyTrial": "REPLACE (NCT00732615 not opened; PubMed 24622413), Phase 3, n=134 randomized (90 drug, 44 placebo), 24 weeks",
+   "efficacy": "53% (48/90) versus 2% (1/44) met the primary endpoint of at least 50% reduction in calcium and active vitamin D with calcium kept in range at Week 24 (publication abstract; a different endpoint from the newer composite).",
+   "safety": "Boxed warning for osteosarcoma and a restricted-access program (from memory, unverified); 2019 US recall over rubber particles in the cartridge.",
+   "differentiation": "The first PTH replacement; its withdrawal left a gap that Yorvipath filled and shows how hard daily peptide manufacturing can be.",
+   "annualSalesUSDm": 0,
+   "salesYear": "n/a",
+   "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=24622413"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Placebo-adjusted difference in composite responder rate (normal calcium, no active vitamin D, oral calcium at or below 600 mg/day) at the primary timepoint",
+   "unit": "percentage points",
+   "higherIsBetter": true,
+   "caveat": "Timepoints differ (Week 12 for canvuparatide, Week 24 for eneboparatide, Week 26 for palopegteriparatide), and canvuparatide is a Phase 2 result with only 16 placebo patients. Definitions also differ in detail (Yorvipath adds a dose cap of 30 mcg and no dose increase; eneboparatide requires 4 weeks on a fixed dose). Encaleret is not shown because its endpoints (blood plus urine calcium in range) are different.",
+   "values": [
+    {
+     "drug": "palopegteriparatide",
+     "value": 64.2,
+     "note": "PaTHway Week 26: 68.9% vs 4.8% placebo (label, 95% CI 49.5 to 78.8)"
+    },
+    {
+     "drug": "canvuparatide",
+     "value": 32,
+     "note": "Phase 2 Avail Week 12: 63% (30/48) vs 31% (5/16) placebo, p=0.042"
+    },
+    {
+     "drug": "eneboparatide",
+     "value": 25.2,
+     "note": "CALYPSO Week 24: 31.1% (41/132) vs 5.9% (4/68) placebo, p=0.0001"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "BBIO",
+   "assetId": "encaleret-adh1",
+   "drug": "encaleret",
+   "verdict": "Differentiated",
+   "summary": "Encaleret is the first targeted drug for ADH1 and beat standard of care in a randomized Phase 3, with an FDA decision due 8 May 2027. The trial is open-label, small (n=67) and 24 weeks long, so durability and kidney outcomes are unproven. It is rated Differentiated rather than best-in-class because no other drug is approved or studied in ADH1 to compare against.",
+   "efficacyVs": "76% reached target blood and urine calcium at Week 24 versus 19% on standard of care, PTH was restored in 91% versus 0%, and eGFR rose 11 versus 3 mL/min/1.73 m2. No other drug has controlled ADH1 data; PTH injections such as Yorvipath are not approved or studied in ADH1.",
+   "safetyVs": "No patient stopped encaleret and serious events were similar between arms, but no adverse event table, QTc data or long-term safety data are public. Conventional calcium and vitamin D carry a known risk of worsening urine calcium and kidney damage.",
+   "convenienceVs": "Oral tablets with dose adjustment to calcium levels replace multiple daily calcium and vitamin D doses and need no injections, though calcium monitoring is likely.",
+   "timingAndCommercial": "It would launch with no approved competitor in ADH1, with an EU decision guided for 2H 2027 and a fully deployed US field team. More than 600 genetically confirmed patients are identified, so the pool is small and diagnosis is the bottleneck. The company lists Priority Review, but a PDUFA date 12 months after the May 2026 submission looks like a standard clock (unverified).",
+   "whatWouldChangeView": "An FDA complete response or a restrictive label, a published adverse event table showing a QTc or calcium safety issue, or kidney function data that fail to hold up beyond 24 weeks would lower the view; a peer-reviewed paper confirming the open-label results would raise it."
+  },
+  {
+   "ticker": "BBIO",
+   "assetId": "encaleret-chronic-hypoparathyroidism",
+   "drug": "encaleret",
+   "verdict": "Too early to call",
+   "summary": "The only data are a 5-day open-label study in 10 post-surgical patients; the Phase 3 RECLAIM-HP reads out in early 2028. Yorvipath is entrenched and growing, and canvuparatide and eneboparatide have controlled data first.",
+   "efficacyVs": "Urine calcium fell from 405 to 180 mg/day and 80% normalized blood and urine calcium within 5 days, but there are no controlled data and no measure of independence from conventional therapy. Yorvipath had a 64-point placebo-adjusted composite gain at Week 26, and RECLAIM-HP uses a different primary endpoint (blood plus urine calcium in range), so the two will not compare directly.",
+   "safetyVs": "One patient had transient mild hypercalcemia and headache with no serious events, but only 10 patients were followed for 5 days. Yorvipath has up to 5 years of data but carries injection site reactions, vasodilatory symptoms and hypercalcemia.",
+   "convenienceVs": "Oral dosing is an advantage over daily Yorvipath or weekly canvuparatide injections; the drug does not replace PTH, so bone and symptom effects are unknown.",
+   "timingAndCommercial": "Topline in early 2028 puts a launch in 2029 at the earliest, behind Yorvipath (launched 2024, EUR 740 million in 9M 2026) and probably canvuparatide. Payers will compare it with a drug that is already first-line.",
+   "whatWouldChangeView": "A RECLAIM-HP result that is clearly positive on blood and urine calcium and also shows independence from active vitamin D or symptom benefit would move it to Differentiated; a weak or neutral placebo-controlled result would make it Behind."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2027-02-11",
+   "dateLabel": "Feb 2027 (estimate, based on 2026 reporting date)",
+   "company": "Ascendis Pharma",
+   "drug": "Yorvipath (palopegteriparatide)",
+   "event": "Full-year 2026 results with Yorvipath revenue; date not yet announced.",
+   "whyItMatters": "Shows how fast the incumbent is growing before encaleret reaches hypoparathyroidism patients."
+  },
+  {
+   "date": "2027-03-31",
+   "dateLabel": "1Q 2027 (company guidance)",
+   "company": "Septerna",
+   "drug": "SEP-479",
+   "event": "Phase 1 single and multiple ascending dose data in healthy volunteers for the oral PTH1R agonist.",
+   "whyItMatters": "First look at whether an oral PTH replacement is feasible, which would challenge encaleret's oral positioning."
+  },
+  {
+   "date": "2027-05-31",
+   "dateLabel": "May 2027 (ClinicalTrials.gov primary completion)",
+   "company": "Extend Biosciences",
+   "drug": "EXT608",
+   "event": "Phase 2 primary completion in adults with hypoparathyroidism (NCT06988670, n=35).",
+   "whyItMatters": "Another long-acting PTH approach, but small and early; low near-term impact."
+  },
+  {
+   "date": "2027-06-16",
+   "dateLabel": "Jun 2027 (ClinicalTrials.gov estimate)",
+   "company": "AstraZeneca (Alexion)",
+   "drug": "eneboparatide",
+   "event": "CALYPSO study completion with 52-week and extension data; no filing plan disclosed.",
+   "whyItMatters": "A filing would add a second daily PTH agonist, though the 31.1% Week 24 response and immunogenicity weaken its case against Yorvipath."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "Jun 2027 (ClinicalTrials.gov estimate)",
+   "company": "Ascendis Pharma",
+   "drug": "Yorvipath (palopegteriparatide)",
+   "event": "Primary completion of the Phase 3 PaTHway60 study of doses above 30 mcg/day (NCT07081997, n=36).",
+   "whyItMatters": "A higher dose ceiling could raise the share of patients reaching the composite target and widen the efficacy gap."
+  },
+  {
+   "date": "2027-08-31",
+   "dateLabel": "Aug 2027 (ClinicalTrials.gov estimate)",
+   "company": "Ascendis Pharma",
+   "drug": "Yorvipath (palopegteriparatide)",
+   "event": "Primary completion of the Phase 3 adolescent study (NCT07706764, n=12).",
+   "whyItMatters": "Label expansion to adolescents would overlap with the RECLAIM-HP population (adults and adolescents)."
+  },
+  {
+   "date": "2028-03-31",
+   "dateLabel": "1Q 2028 (estimate; primary completion Jan 2028)",
+   "company": "MBX Biosciences",
+   "drug": "canvuparatide",
+   "event": "Phase 3 oPTimize 26-week topline versus placebo (about 160 patients).",
+   "whyItMatters": "Reads out about the same time as RECLAIM-HP and would set the weekly-injection benchmark for hypoparathyroidism; a clean result puts a filing and 2029 launch in play."
+  }
+ ],
+ "sources": [
+  {
+   "name": "YORVIPATH prescribing information (DailyMed, revised 10/2026)",
+   "date": "2026.11.03",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1fa23fd-c434-443e-9a17-5750578c8602"
+  },
+  {
+   "name": "Ascendis Pharma Q3 2026 results (6-K exhibit 99.1)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612042/000119312526456989/d80569dex991.htm"
+  },
+  {
+   "name": "Ascendis Pharma Q4 and full-year 2025 results (6-K exhibit 99.1)",
+   "date": "2026.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612042/000119312526046736/d73635dex991.htm"
+  },
+  {
+   "name": "Ascendis press release index (kidney data Oct 2026)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/ASND/"
+  },
+  {
+   "name": "BridgeBio Q3 2026 results (8-K exhibit 99.1)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000033/bbio-20260930xex991.htm"
+  },
+  {
+   "name": "BridgeBio encaleret NDA submission and CALIBRATE data release (8-K exhibit 99.1)",
+   "date": "2026.05.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743881/000114036126021036/ef20073370_ex99-1.htm"
+  },
+  {
+   "name": "BridgeBio NDA acceptance release (8-K exhibit 99.1)",
+   "date": "2026.07.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743881/000114036126029291/ef20078442_ex99-1.htm"
+  },
+  {
+   "name": "BridgeBio 2025 annual report (10-K)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000009/bbio-20251231.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05680818 (CALIBRATE)",
+   "date": "2026.07.29",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05680818"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05778071 (CALYPSO, eneboparatide)",
+   "date": "2025.09.29",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05778071"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07699471 (canvuparatide Phase 3)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07699471"
+  },
+  {
+   "name": "AstraZeneca CALYPSO Phase 3 press release",
+   "date": "2026.05.12",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/eneboparatide-normalised-serum-calcium-and-achieved-independence-from-supplements-in-31-1-percent-of-adults-with-HypoPT-in-CALYPSO-Phase-iii-trial.html"
+  },
+  {
+   "name": "MBX Biosciences Avail Phase 2 and one-year data release (8-K exhibit 99.1)",
+   "date": "2026.06.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526268477/mbx-ex99_1.htm"
+  },
+  {
+   "name": "MBX Biosciences Avail Phase 2 and one-year data presentation (8-K exhibit 99.2)",
+   "date": "2026.06.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526268477/mbx-ex99_2.htm"
+  },
+  {
+   "name": "MBX Biosciences press release index (Phase 3 start, Q3 2026)",
+   "date": "2026.11.25",
+   "url": "https://www.stocktitan.net/news/MBX/"
+  },
+  {
+   "name": "PharmExec: eneboparatide Phase 3 topline and epidemiology",
+   "date": "2025.03.18",
+   "url": "https://pharmexec.com/view/phase-iii-trial-data-show-eneboparatide-normalizes-serum-calcium-levels-chronic-hypoparathyroidism"
+  },
+  {
+   "name": "PaTHway 52-week results, J Clin Endocrinol Metab (PubMed 39376010)",
+   "date": "2024.10.08",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=39376010"
+  },
+  {
+   "name": "REPLACE trial of rhPTH(1-84), Lancet Diabetes Endocrinol (PubMed 24622413)",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=24622413"
+  },
+  {
+   "name": "Septerna news (SEP-479 Phase 1, Q3 2026)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/SEPN/"
+  },
+  {
+   "name": "ClinicalTrials.gov hypoparathyroidism studies in Phase 1 to 3",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=hypoparathyroidism&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION&pageSize=100"
+  },
+  {
+   "name": "Wikipedia: Parathyroid hormone (Natpara approval and discontinuation)",
+   "date": "2026.11.25",
+   "url": "https://en.wikipedia.org/wiki/Parathyroid_hormone"
+  },
+  {
+   "name": "Wikipedia: Palopegteriparatide (approval dates)",
+   "date": "2026.10.05",
+   "url": "https://en.wikipedia.org/wiki/Palopegteriparatide"
+  }
+ ],
+ "researchNotes": "Verified this session against the Yorvipath label, Ascendis and BridgeBio releases, the AstraZeneca CALYPSO release, MBX filings, ClinicalTrials.gov and PubMed. Unverified: Yorvipath USD sales (EUR 986 million annualised from 9M 2026 at an assumed 1.15 USD per EUR); the Natpara boxed warning (from memory); the 80% encaleret Phase 2 normalization and Phase 2 details (taken from the company record, not re-opened in the 10-K); the 25,000 ADH1 carrier estimate; eneboparatide adverse event rates and antibody incidence. Priority Review for encaleret appears in the Q3 2026 release but not in the 22 Jul acceptance release, and the 8 May 2027 date fits a standard 12-month clock. The responder definitions in the metric differ slightly across trials, and the canvuparatide placebo arm has only 16 patients. A tolerability metric was dropped because only canvuparatide had a published discontinuation rate. No Phase 2 or 3 competitor beyond those listed was found on ClinicalTrials.gov. Left out: off-label teriparatide, AMOR-1 (oral calcium carbonate, Phase 2, primary completion Dec 2026), parathyroid allotransplant studies, and registries, because they have no competing efficacy data. No eneboparatide filing status was found.",
+ "_verified": true,
+ "_phase2Sweep": {
+  "date": "2026-11-27",
+  "checked": false,
+  "added": [],
+  "valuesAdded": [],
+  "newMetric": "",
+  "benchmarkOnly": "",
+  "notComparable": [
+   {
+    "drug": "EXT608",
+    "company": "Extend Biosciences",
+    "stage": "Phase 2 (NCT06988670), recruiting; est. n=35, randomized, triple-masked vs placebo, primary completion est. May 2027",
+    "why": "No results posted on ClinicalTrials.gov; primary endpoint is safety and tolerability; no reported efficacy number found"
+   },
+   {
+    "drug": "XH-02 (mRNA PTH)",
+    "company": "Peking Union Medical College Hospital",
+    "stage": "Phase 1/2 and Phase 2 (NCT07530705, NCT07540286), non-randomized, both suspended (State Council Decree 818)",
+    "why": "No results posted; primary endpoint is adverse events; no composite responder data"
+   },
+   {
+    "drug": "EB612 (oral PTH 1-34)",
+    "company": "Entera Bio",
+    "stage": "Phase 2 (NCT03516773, n=20, completed 2018 to 2019) and pilot NCT02152228 (n=20)",
+    "why": "No results posted; pharmacokinetic and pharmacodynamic study with no composite responder endpoint"
+   },
+   {
+    "drug": "AMOR-1 (amorphous calcium carbonate)",
+    "company": "Amorphical",
+    "stage": "Phase 2 (NCT06547151, n=62), active, not recruiting",
+    "why": "Not reported yet (primary completion est. Dec 2026) and a calcium salt endpoint, not a PTH composite"
+   }
+  ],
+  "dropped": [],
+  "notes": "I scanned all Phase 1 and Phase 2 hypoparathyroidism studies on ClinicalTrials.gov, opened the EXT608 and XH-02 records, ran one web search, and re-read the canvuparatide Avail release. The drug to beat (Yorvipath, 64.2-point placebo-adjusted composite gap) is the only benchmarked metric. The Phase 2 drugs with a number on it are already in the class table (canvuparatide, 32 points; eneboparatide, 25.2 points in Phase 3). No new drug has reported efficacy on that composite, so additions and new values are empty. EXT608 and XH-02 have no posted results (PubMed and sponsor sites gave nothing, and the Extend site was unreachable), and the oral PTH and calcium-salt studies use different endpoints. One caution on the existing canvuparatide value: the Avail release gives the supplement threshold as less than 600 mg/day in one place and above 600 mg/day in another, which looks like a typo; the registry (NCT06465108) was not checked."
+ }
+}

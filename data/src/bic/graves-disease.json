@@ -1,0 +1,223 @@
+{
+ "id": "graves-disease",
+ "drugToBeat": {
+  "drug": "methimazole (generic)",
+  "company": "Multiple generic manufacturers",
+  "why": "It is the first-line drug for Graves' disease and is used for 12-24 months in most patients, with propylthiouracil reserved for first-trimester pregnancy or methimazole intolerance; no branded or targeted drug is approved."
+ },
+ "incumbentFlaw": "Methimazole controls hormones but does not remove the autoantibody: hyperthyroidism recurred within 48 months in 53% (65/123) of patients after a conventional 18-24 month course (Azizi 2019), and no drug is approved for patients who stay hyperthyroid on it. The label also warns of agranulocytosis (0.20% at 15 mg per day and 0.47% at 30 mg per day in a 27,784-patient Japanese cohort), liver toxicity and first-trimester birth defects.",
+ "scores": [
+  {
+   "drug": "methimazole",
+   "company": "Generic",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 4,
+   "evidence": 4,
+   "note": "Recurrence 53% at 48 months after an 18-24 month course versus 15% with long-term therapy (Azizi 2019, n=258); agranulocytosis 0.20-0.47%, no boxed warning."
+  },
+  {
+   "drug": "radioactive iodine (I-131)",
+   "company": "Generic",
+   "tracked": false,
+   "efficacy": 4,
+   "safety": 2,
+   "convenience": 4,
+   "evidence": 3,
+   "note": "Relapse risk ratio 0.20 versus methimazole (not significant, very low quality), but hypothyroidism in 95% in one trial and eye disease 38% versus 19% (RR 1.94)."
+  },
+  {
+   "drug": "imeroprubart (IMVT-1402)",
+   "company": "Immunovant",
+   "tracked": true,
+   "efficacy": 3,
+   "safety": 4,
+   "convenience": 3,
+   "evidence": 1,
+   "note": "No Graves' efficacy data; two placebo-controlled trials (n=210 and n=240) recruiting; company-reported rheumatoid arthritis adverse events 22.5-28.6% versus 30.8% placebo, no albumin or LDL signal (not independently opened)."
+  },
+  {
+   "drug": "batoclimab (discontinued, read-across)",
+   "company": "Immunovant / HanAll",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 2,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "Open-label n=32: hormones normalized in 68.8% at Week 24 but only 31.3% off antithyroid drugs; 3 serious events; albumin and LDL effects."
+  },
+  {
+   "drug": "BHV-1300",
+   "company": "Biohaven",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 2,
+   "note": "Company-reported Phase 1b: about 80% mean reduction in anti-TSH-receptor IgG1 by Week 12; Phase 3 (n=300, 2:1 vs placebo) primary completion January 2028; no Graves' safety rates disclosed."
+  },
+  {
+   "drug": "efgartigimod PH20 SC",
+   "company": "argenx",
+   "tracked": false,
+   "efficacy": 3,
+   "safety": 3,
+   "convenience": 3,
+   "evidence": 1,
+   "note": "No Graves' data; two Phase 3 trials (n=230 each) started June 2026, primary completion June 2028; both thyroid eye disease Phase 3 trials stopped at interim analysis in December 2025."
+  }
+ ],
+ "headToHead": [
+  {
+   "trial": "Tallstedt 1992 (Thyroid Study Group, NEJM) and Traisk 2009 (JCEM), pooled in Cochrane CD010094; no registry id",
+   "comparison": "Radioiodine versus methimazole, adults with Graves' disease",
+   "status": "Completed",
+   "readout": "Published 1992 and 2009; Cochrane review 2016",
+   "result": "Relapse RR 0.20 (95% CI 0.01-2.66, I2 91%, very low quality, not significant); hypothyroidism 39/41 (95%) with radioiodine versus 0% with methimazole in one trial; new or worse eye disease 38% (76/202) versus 19% (40/215), RR 1.94 (95% CI 1.40-2.70).",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26891370/"
+  },
+  {
+   "trial": "Swedish randomized trial, quality-of-life follow-up (Eur J Endocrinol 2010); no registry id",
+   "comparison": "Antithyroid drugs (n=145) versus radioiodine (n=163), adults with Graves' disease, 48-month follow-up",
+   "status": "Completed",
+   "readout": "Published 2010; probably the same cohort as Traisk 2009 (unverified)",
+   "result": "Thyroid eye disease in 75 radioiodine patients versus 40 on drugs (P<0.0009); quality of life similar between arms. Remission rates not reported in the abstract.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/20660002/"
+  },
+  {
+   "trial": "Homsanit 2001, Clin Endocrinol (no registry id)",
+   "comparison": "Methimazole 15 mg versus propylthiouracil 150 mg once daily, 71 newly diagnosed adults, 12 weeks",
+   "status": "Completed",
+   "readout": "Published 2001",
+   "result": "Total T3 and T4 at or below the upper limit of normal in 77.1% on methimazole versus 19.4% on propylthiouracil (laboratory proxy; different dose intensity).",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11298092/"
+  },
+  {
+   "trial": "NCT05118542",
+   "comparison": "Propylthiouracil versus methimazole, effect on an early atherosclerosis marker, n=36 (actual)",
+   "status": "Completed (primary completion 2020-06-01)",
+   "readout": "Completed June 2020",
+   "result": "Results not reported on the registry page reviewed; efficacy on hyperthyroidism not the primary question (unverified).",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05118542"
+  },
+  {
+   "trial": "Trials 2018;19:495 protocol (registry id not confirmed)",
+   "comparison": "Total thyroidectomy versus thionamide antithyroid drugs in moderate-to-severe Graves' ophthalmopathy, planned n=60, 1-year follow-up",
+   "status": "Protocol published 2018; current status unverified",
+   "readout": "Unverified",
+   "result": "Not yet reported in anything reviewed; outcomes are eye-disease measures, not hormone remission.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/30219088/"
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "IMVT",
+   "assetId": "imvt-1402-graves-disease",
+   "drug": "imeroprubart (IMVT-1402)",
+   "status": "Too early to tell",
+   "evidenceGrade": "Mechanism only",
+   "edge": "Aims at drug-free remission by lowering IgG including TSH-receptor antibodies (74% IgG reduction at 600 mg in Phase 1), versus a 53% relapse rate at 48 months after a standard methimazole course; first placebo-controlled FcRn Graves' readout, about 8 months ahead of BHV-1300.",
+   "against": "methimazole (generic)",
+   "proofEvent": "Topline from the 26-week placebo-controlled trial NCT07018323 (n=210): share euthyroid and off antithyroid drugs at Week 26. Both trials are add-on designs in patients still hyperthyroid on drugs, so they will not test it head to head against methimazole.",
+   "proofDate": "2027-08-15",
+   "proofDateLabel": "Calendar 2027 per company; estimated Q3 2027; registry primary completion May 2027",
+   "whatWouldDisprove": "A Week 26 euthyroid, off-drug rate not significantly above placebo at 600 mg, a placebo rate close to batoclimab's open-label 31.3% off-drug rate, or a competitor (BHV-1300, YB-101 Phase 2a) showing clearly higher rates on the same endpoint."
+  }
+ ],
+ "otherContenders": [
+  {
+   "drug": "BHV-1300",
+   "company": "Biohaven",
+   "why": "Pivotal Phase 3 NCT07661056 (n=300, 2:1 vs placebo) has the same Week 26 euthyroid, off-drug endpoint, primary completion January 2028; Phase 1b showed about 80% anti-TSH-receptor IgG1 reduction by Week 12, but no placebo-controlled data or disclosed safety rates."
+  },
+  {
+   "drug": "efgartigimod alfa and hyaluronidase-qvfc",
+   "company": "argenx",
+   "why": "Two Phase 3 VitaliThy trials (n=230 each, primary completion June 2028) and the deepest balance sheet ($3.7 billion), but no Graves' data and both thyroid eye disease Phase 3 trials were stopped at interim analysis in December 2025."
+  },
+  {
+   "drug": "YB-101",
+   "company": "Yarrow Bioscience",
+   "why": "Only TSH-receptor blocking antibody in a randomized Graves' trial (NCT07682896, n=232 placebo-controlled); acts on the receptor without lowering total IgG; Phase 2a topline 2H 2027, FDA Fast Track."
+  },
+  {
+   "drug": "felzartamab",
+   "company": "Biogen",
+   "why": "Anti-CD38 antibody that targets antibody-producing plasma cells, which could give longer remission than FcRn blockade; GRAVITATE (NCT07722546, n=60, Phase 2) primary completion January 2028; intravenous and unproven."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Class record graves-disease.json (fact-checked, 25 Nov 2026)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07018323",
+   "date": "2026-10-30"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07018323 (IMVT-1402, 26 weeks; placebo comparator only)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07018323",
+   "date": "2026-10-30"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07661056 (BHV-1300 Phase 3; placebo comparator only)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07661056",
+   "date": "2026-11-12"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07596849 (efgartigimod VitaliThy; placebo comparator only)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07596849",
+   "date": "2026-11-03"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07682896 (YB-101 DIRECTION-GD; placebo comparator only)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07682896"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05907668 (batoclimab Graves' results)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05907668",
+   "date": "2026-08-13"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05118542 (PTU vs methimazole, atherosclerosis marker)",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05118542"
+  },
+  {
+   "name": "Ma et al., Cochrane review, radioiodine vs antithyroid drugs",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26891370/",
+   "date": "2016-02"
+  },
+  {
+   "name": "Network meta-analysis of four Graves' treatments, Exp Clin Endocrinol Diabetes (PMID 25988881)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25988881/",
+   "date": "2015-05"
+  },
+  {
+   "name": "Quality-of-life follow-up, antithyroid drugs vs radioiodine, Eur J Endocrinol (PMID 20660002)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20660002/",
+   "date": "2010"
+  },
+  {
+   "name": "Homsanit et al., methimazole vs propylthiouracil",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11298092/",
+   "date": "2001-04"
+  },
+  {
+   "name": "Azizi et al., long-term methimazole randomized trial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31310160/",
+   "date": "2019-09"
+  },
+  {
+   "name": "Immunovant Q2 FY2026 results",
+   "url": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-kmh12vpb7km1.html",
+   "date": "2026-11-09"
+  },
+  {
+   "name": "DailyMed methimazole tablets label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b25e346-11b6-44ed-89f9-ab927232ac19",
+   "date": "2026-03-10"
+  }
+ ],
+ "notes": "No randomized trial compares two active drugs among the new entrants: the registry records for imeroprubart, BHV-1300, efgartigimod and YB-101 show only placebo comparators, with antithyroid drugs as background therapy. The only active-versus-active randomized data are old trials of radioiodine versus antithyroid drugs and methimazole versus propylthiouracil (small, open-label, laboratory-proxy endpoints). The imeroprubart trials enroll patients still hyperthyroid on antithyroid drugs, so a win versus placebo shows add-on benefit, not superiority to methimazole; no approved drug exists in that population. Cross-trial caveats: batoclimab 68.8% is open-label, n=32, missing data counted as non-response; antithyroid figures use lab-proxy endpoints and different populations (newly diagnosed versus refractory). The 2015 network meta-analysis (4 trials, radioiodine ranked first for recurrence, antithyroid drugs and surgery better than radioiodine for eye disease) gave no numeric effect sizes in the abstract. Imeroprubart Phase 1 and rheumatoid arthritis figures come from the company record and were not independently opened; the topline date is the analyst's estimate (company says calendar 2027; registry NCT07018323 primary completion May 2027, NCT06727604 June 2028). Not counted as head-to-head: Azizi 2019 (long-term versus stopped methimazole, one drug), NCT05461820 (two methimazole regimens, n=240, estimated completion Dec 2023, status unverified), NCT01269749 (pediatric radioiodine versus drugs, n=19, arms untyped), total versus subtotal thyroidectomy trials. Query pages from ClinicalTrials.gov were truncated at 100,000 characters, so the registry scan may miss trials. Approval years, efgartigimod safety and YB-101 Phase 1 data remain unverified.",
+ "_challenged": false,
+ "_changes": []
+}

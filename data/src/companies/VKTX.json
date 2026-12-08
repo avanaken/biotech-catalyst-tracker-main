@@ -1,0 +1,631 @@
+{
+ "ticker": "VKTX",
+ "name": "Viking Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Diego, California",
+ "website": "https://vikingtherapeutics.com",
+ "status": "independent",
+ "statusNote": "Independent and listed on Nasdaq. No deal announced as of 25 Nov 2026: the SEC filing index shows no 8-K after the 28 Oct 2026 results and no merger filings. The Betaville blog reported unconfirmed takeover talk on 13 Nov 2026 with no buyer named; the stock gave back the gain on 16 Nov.",
+ "profile": "clinical_stage",
+ "oneLiner": "Viking is a clinical-stage metabolic drug developer whose value rests on VK2735, a wholly owned dual agonist of the glucagon-like peptide-1 (GLP-1) and glucose-dependent insulinotropic polypeptide (GIP) receptors in Phase 3 for obesity as a weekly injection and a daily tablet.",
+ "whyOnList": "VANQUISH-1 and VANQUISH-2, the two 78-week Phase 3 trials of weekly injectable VK2735 (about 5,500 patients), are guided to report in H2 2027 and set both standalone value and takeover interest for a company with a $4.0B market cap and $3.3B enterprise value. Before then, 2027 brings injection-to-tablet maintenance data, first human data for the amylin drug VK3019 and the extension start; a New Drug Application (NDA) could follow in H1 2028 (my estimate, not guided).",
+ "therapeuticAreas": [
+  "Obesity",
+  "Metabolic disease",
+  "MASH"
+ ],
+ "market": {
+  "price": 31.38,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 4001.6,
+  "sharesBasicM": 127.52,
+  "sharesDilutedM": 131.6,
+  "sharesNote": "Basic: 127,522,189 common shares at 15 Oct 2026 (10-Q cover). This includes 9,035,714 shares sold at $35.00 in the offering that closed 25 Sep 2026 and 1,476,600 shares sold under the at-the-market (ATM) program between 29 Jul and 30 Sep 2026; $449.8M of ATM capacity remains and sales after 15 Oct are unverified. Diluted adds 1,416,477 unvested restricted stock units (10-Q table) and about 2.7M net shares from 6,105,240 options (weighted average exercise price $18.24, $96M intrinsic value at 30 Sep 2026; treasury method at $31.38, estimated because the 1.4M options granted in 2026 at $33.52 are out of the money). The 5,098,514 shares under the 2.00% convertible notes are excluded because the $50.75 conversion price is above the share price; the notes sit in debt. No warrants or pre-funded warrants. Cash of $959.8M at 30 Sep 2026 already includes $547.5M of net proceeds from the September stock ($296.9M) and note ($250.6M) offerings; the 10-Q reports no subsequent events.",
+  "cashUSDm": 959.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 258.75,
+  "debtNote": "$258.75M face of 2.00% convertible senior notes due 15 Oct 2032, issued 25 Sep 2026 (carrying value $250.7M). Conversion rate 19.7044 shares per $1,000, about $50.75 per share, a 45% premium to the $35.00 offering price; out of the money at $31.38, so included in debt at face and excluded from diluted shares. No capped call appears in the 8-K or the 10-Q note. Callable from 22 Oct 2029 if the stock exceeds 130% of the conversion price; holders can put the notes at par on a fundamental change.",
+  "quarterlyOpexUSDm": 187.1,
+  "runwayGuidance": "No runway length given. The Q3 2026 release (28 Oct 2026) says $960M \"provides the company with the runway to execute multiple Phase 3 trials.\" Press coverage of the call quotes the CFO guiding to average cash use of \"around $100 million per quarter\" with variation (second-hand); actual operating cash burn was $377M in the first nine months of 2026 and Q3 operating expense was $187M.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 95.32,
+  "analystRatingSummary": "21 analysts: 14 Strong Buy, 5 Buy, 2 Hold, 0 Sell; mean target $95.32, median $95, high $125, low $34 (stockanalysis.com, data updated 17 Nov 2026). Finviz shows $97."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No royalty interests, equity stakes or priority review vouchers. VK0214 (X-linked adrenoleukodystrophy, Phase 1b complete) and VK5211 (selective androgen receptor modulator, Phase 2 complete) are held for partnering and carry no value here.",
+ "thesis": {
+  "bull": [
+   "VANQUISH-1 shows 20% or more weight loss at 17.5 mg after 78 weeks with adverse-event discontinuations at or below 10%, in line with tirzepatide. The maintenance study showed 17.8% at week 21 (n=118) and 21.7% at week 33 (n=13) on weekly 17.5 mg with no plateau.",
+   "Every-other-week and monthly maintenance dosing retained 83% to 97% and 82% to 90% of week-21 weight loss over 12 weeks versus 61% on placebo, with gastrointestinal event rates close to placebo, and the same molecule is in Phase 3 as a tablet.",
+   "VK2735 carries no disclosed royalty, and CordenPharma agreements reserve multiple metric tons of active ingredient, 100 million autoinjectors and over one billion tablets a year, which removes a supply question for an acquirer.",
+   "Clean Phase 3 data would make Viking a takeover candidate for large companies without an obesity franchise; $960M of cash covers the period to the H2 2027 readouts.",
+   "Oral VK2735 (Phase 3 SUNRISE, data guided for 2028) is positioned by the company as the first oral dual GLP-1/GIP agonist and shares the injection's safety database."
+  ],
+  "bear": [
+   "Late entry: the CEO put launch about 2.5 years out in October 2026 (about Q2 2029), behind Zepbound, Wegovy, Foundayo and oral Wegovy and probably CagriSema, retatrutide, MariTide and Pfizer's berobenatide, while prices fall (Lilly's US realized prices fell 7% in Q3 2026, mainly Zepbound; Foundayo self-pay starts at $149 a month).",
+   "Tolerability over 78 weeks is untested. The 13-week Phase 2 showed nausea in 63% and vomiting in 29% of patients at 15 mg, the 21-week induction showed vomiting in 27%, and the oral Phase 2 had 20% to 38% treatment discontinuation; high dropout would cut the treatment-regimen weight-loss number.",
+   "Cash burn is rising: Q3 2026 operating expense was $187M, up 90% year on year, so $960M lasts about five to seven quarters. Viking sold 10.5M shares in Q3 2026, has $449.8M of ATM capacity open, and a standalone launch needs more capital.",
+   "Topline could slip into early 2028: VANQUISH-2 closed enrollment on 26 Mar 2026, so its last 78-week visit falls about 23 Sep 2027, and the company guides only to H2 2027.",
+   "Class safety overhang: on 9 Nov 2026 the FDA ordered label warnings for a rare optic nerve injury (non-arteritic anterior ischemic optic neuropathy, NAION) on Mounjaro, Zepbound, Ozempic, Wegovy and Foundayo, and any new signal in a 5,500-patient database lands on a single-asset company."
+  ],
+  "keyDebate": "Will 78-week VANQUISH data show tirzepatide-level weight loss (20% or more) with tolerability good enough for a sixth-or-later injectable entrant launching in 2029 to win share or attract a buyer?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-02",
+   "windowEnd": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "certainty": "fixed",
+   "event": "Piper Sandler Healthcare Conference fireside chat, New York, 2:00 pm ET, webcast; possible commentary on VANQUISH timing and VK3019 Phase 1 progress",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Management reaffirms VANQUISH data in H2 2027 and gives a first indication of NDA timing.",
+   "sourceUrl": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-to-participate-at-upcoming-investor-43ihtsc9pceh.html"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "VK3019 (amylin and calcitonin receptor agonist) Phase 1 single ascending dose study completes; the company has not said when it will disclose the first human data",
+   "assetId": "vk3019-obesity",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Clean safety, a half-life that supports weekly dosing and dose-dependent weight change after a single dose, clearing the way for the multiple-dose study in Q1 2027.",
+   "sourceUrl": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-reports-third-quarter-2026-financial-results-and-w044r3vjovrm.html"
+  },
+  {
+   "date": "2027-01-12",
+   "windowEnd": "2027-01-14",
+   "dateLabel": "11-14 Jan 2027",
+   "certainty": "guided",
+   "event": "J.P. Morgan Healthcare Conference, San Francisco; presentation slot not yet announced; 2027 milestone guidance",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A narrower VANQUISH topline window inside H2 2027, an NDA timeline, and no increase in spending guidance.",
+   "sourceUrl": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-reports-third-quarter-2026-financial-results-and-w044r3vjovrm.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "VANQUISH extension studies start (up to 52 more weeks, placebo patients included; the VANQUISH-1 extension adds every-other-week and monthly dosing); results guided for 2028",
+   "assetId": "vk2735-sc-obesity",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patients roll over on schedule with high opt-in, a sign of good retention through week 78.",
+   "sourceUrl": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-reports-third-quarter-2026-financial-results-and-w044r3vjovrm.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "VK3019 4-week multiple ascending dose Phase 1 study starts (Q3 2026 release says Q1 2027; the November 2026 deck says 2027)",
+   "assetId": "vk3019-obesity",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Study starts on time, which implies single-dose data supported weekly dosing.",
+   "sourceUrl": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-reports-third-quarter-2026-financial-results-and-w044r3vjovrm.html"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "SUNRISE-1 and SUNRISE-2 oral VK2735 Phase 3 enrollment completes (560 patients each); inferred from registry primary completion of July and October 2028 less 68 weeks of dosing",
+   "assetId": "vk2735-oral-obesity",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Both trials fully enrolled by mid-2027, keeping topline data in 2028.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=VK2735&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,StartDate,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "VK2735 maintenance study Part 2 results: 21 weeks of weekly injections, then daily oral tablets, every-other-week or monthly injections, or placebo to week 33 (about 195 patients)",
+   "assetId": "vk2735-oral-obesity",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Daily oral maintenance retains 80% or more of week-21 weight loss versus about 61% on placebo, with gastrointestinal event rates near placebo after the switch.",
+   "sourceUrl": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-announces-initiation-of-vk2735-oral-maintenance-mumestg2hzkc.html"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "VANQUISH-1 Phase 3 topline: weekly subcutaneous VK2735 7.5, 12.5 and 17.5 mg versus placebo for 78 weeks in about 4,500 adults with obesity and no type 2 diabetes",
+   "assetId": "vk2735-sc-obesity",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Mean weight loss of 20% or more at 17.5 mg on the treatment-regimen estimand, adverse-event discontinuations at or below 10%, vomiting under 20%, no new safety signal. Statistical significance alone is about 95% likely; 65% is the chance of clearing this competitive bar.",
+   "sourceUrl": "https://ir.vikingtherapeutics.com/corporatepresentation"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "VK3019 multiple ascending dose data and go/no-go decision; on the Q2 2026 call the CEO said the decision needs these data, likely in 2027",
+   "assetId": "vk3019-obesity",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Placebo-adjusted weight loss of 3% to 4% or more after 4 weekly doses with mild gastrointestinal effects, supporting Phase 2 alone and in combination with VK2735.",
+   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-inc-vktx-q2-050322777.html"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "VANQUISH-2 Phase 3 topline: weekly subcutaneous VK2735 versus placebo for 78 weeks in about 1,000 adults with type 2 diabetes and obesity or overweight; the company has not said whether it reports with VANQUISH-1",
+   "assetId": "vk2735-sc-obesity",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Weight loss of 14% or more at 17.5 mg, a clear reduction in glycated hemoglobin (not a registered outcome but screened at 7% to 11%), and discontinuation rates in line with VANQUISH-1. Enrollment closed 26 Mar 2026, so the last week-78 visit is about 23 Sep 2027 and slippage into early 2028 is possible.",
+   "sourceUrl": "https://finviz.com/news/340167/viking-therapeutics-announces-completion-of-enrollment-in-phase-3-vanquish-2-trial-of-vk2735"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "NDA submission for subcutaneous VK2735 in chronic weight management; not guided, inferred from the CEO's 28 Oct 2026 comment that launch is about 2.5 years away",
+   "assetId": "vk2735-sc-obesity",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "NDA submitted by mid-2028 with both VANQUISH trials and the autoinjector presentation, setting up an FDA decision in H1 2029.",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/vktx-stock-slides-overnight-q3-014032384.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "vk2735-sc-obesity",
+   "drug": "VK2735 (subcutaneous)",
+   "brand": "",
+   "codes": "VK2735",
+   "indication": "Chronic weight management in adults with obesity or overweight, with or without type 2 diabetes",
+   "modality": "peptide",
+   "target": "GLP-1 receptor and GIP receptor",
+   "mechanism": "A dual agonist peptide of the GLP-1 and GIP receptors, the same class as tirzepatide, with a 170 to 253 hour half-life that supports weekly or less frequent dosing.",
+   "stage": "Phase 3",
+   "stageDetail": "VANQUISH-1 (more than 4,500 patients, enrollment completed Nov 2025) and VANQUISH-2 (about 1,000 patients with type 2 diabetes, enrollment completed Mar 2026) are fully enrolled and ongoing. The Q3 2026 release says the trials complete in 2027 and the November 2026 deck says data in H2 2027; extension studies start in Q1 2027.",
+   "designations": "None disclosed",
+   "rights": "Viking owns worldwide rights. The program started in-house in 2019 and VK2735 is not among the Ligand-licensed programs in the 10-K; no royalty is disclosed. CordenPharma supplies active ingredient and fill/finish under March 2025 agreements.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Wholly owned primary-care drug: guide range 40 to 55. Use 40, the bottom, for falling obesity net prices, peptide and autoinjector cost of goods, and either a first salesforce or a partner split outside the US. Royalties owed: 0 disclosed. 40 - 0 = 40.",
+   "peakSalesUSDm": 3500,
+   "peakSalesBasis": "Own estimate; no published consensus peak figure found. $150B 2035 obesity market (Morgan Stanley figure in Viking's deck) x about 2.3% share for a sixth-or-later injectable launching in 2029 (the McKinsey order-of-entry table in the same deck gives 8% for fifth and 2% for sixth or later) = about $3.5B worldwide. Includes type 2 diabetes patients with obesity and maintenance regimens; excludes the tablet.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.4,
+   "yearsToPeak": 7,
+   "loeYear": 2043,
+   "loeBasis": "The 10-K lists a GLP-1 agonist patent family (13 issued, 113 pending) with nominal terms of 2042 to 2045 and does not tie it to VK2735 by name. Assume 2042 plus patent term extension, which is capped at 14 years after a 2029 approval, giving 2043. Five-year new chemical entity exclusivity would end about 2034.",
+   "remainingDevCostUSDm": 650,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 88,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 55,
+   "posRationale": "Base rate for Phase 3 is 50% to 58%. Adjust up: tirzepatide validates the mechanism, the 13-week Phase 2 hit the same endpoint at every dose (p<0.0001), 21-week and 33-week data show deepening loss, and Phase 3 repeats the design with slower titration. 88% is the chance of a statistically positive, approvable VANQUISH-1 readout; 75% for approval takes off for 78-week safety in a 5,500-patient database, a first NDA with a contract manufacturer and autoinjector, and class label risk. The chance of also clearing the competitive bar (20% or more with low dropout) is about 65% and sits on the catalyst line.",
+   "keyTrial": "VANQUISH-1 (NCT07104500), Phase 3, about 4,500 adults with obesity, or overweight plus a comorbidity, and no type 2 diabetes; randomized, double-blind; weekly 7.5, 12.5 or 17.5 mg versus placebo for 78 weeks; primary endpoint percent change in body weight. VANQUISH-2 (NCT07104383) uses the same design in about 1,000 adults with type 2 diabetes (registry estimate 1,100).",
+   "efficacy": "Phase 2 VENTURE (n=176 enrolled, 13 weeks): weight loss of 9.1% to 14.7% versus 1.7% on placebo; 13.1% placebo-adjusted at 15 mg, p<0.0001, no plateau. Maintenance study Part 1 (about 180 patients): 17.8% loss at week 21 on 17.5 mg weekly (n=118, p<0.0001) and 21.7% at week 33 with continued weekly dosing (n=13); switching to every-other-week or monthly dosing retained 90% and 85% of week-21 loss (pooled) versus 61% on placebo.",
+   "safety": "VENTURE: nausea in 43% of treated patients (63% at 15 mg, none severe) and vomiting in 18% (29% at 15 mg) with 3-week titration steps. Maintenance study induction (n=166): 13% stopped treatment early, 1% for an adverse event; nausea 42%, vomiting 27%; maintenance-phase gastrointestinal rates were close to placebo. No clinical hold disclosed. On 9 Nov 2026 the FDA ordered NAION warnings on marketed GLP-1 labels.",
+   "evidenceGaps": "No data beyond 33 weeks and only 13 patients at 33 weeks on weekly 17.5 mg. No Phase 3 tolerability, no data in type 2 diabetes, no cardiovascular outcomes, no head-to-head data. Monthly dosing evidence is a 12-week exploratory readout that the CEO expects to file later as a supplement.",
+   "nextCatalyst": "VANQUISH-1 Phase 3 topline, H2 2027 (November 2026 deck; registry primary completion 1 Jul 2027)",
+   "competition": "Zepbound (tirzepatide, Lilly) and Wegovy (semaglutide, Novo Nordisk) dominate; Mounjaro and Zepbound together sold $16.1B in Q3 2026. CagriSema (Novo guides a US launch in early 2027 subject to approval), retatrutide (Lilly, Phase 3), MariTide (Amgen, monthly, Phase 3) and berobenatide (Pfizer, weekly and monthly, Phase 3) should reach the market before or alongside VK2735. VK2735 looks tirzepatide-like on early weight loss; its claimed difference is less frequent maintenance dosing and a same-molecule tablet.",
+   "categoryName": "Obesity: injectable incretins",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Zepbound/tirzepatide (Eli Lilly), Wegovy/semaglutide (Novo Nordisk), CagriSema/cagrilintide+semaglutide (Novo Nordisk), retatrutide (Eli Lilly), MariTide/maridebart cafraglutide (Amgen), berobenatide/PF-08653944 (Pfizer), survodutide (Boehringer Ingelheim/Zealand), ribupatide (Kailera/Hengrui), Saxenda/liraglutide (Novo Nordisk)",
+   "risks": [
+    "78-week tolerability or dropout worse than tirzepatide",
+    "Launch in 2029 as a late entrant into falling net prices",
+    "Commercial organisation only now being built; a standalone launch needs more capital",
+    "Topline slips into early 2028 or NDA timing is later than inferred"
+   ],
+   "sources": [
+    {
+     "name": "Viking Q3 2026 results press release (via StockTitan)",
+     "date": "2026.10.28",
+     "url": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-reports-third-quarter-2026-financial-results-and-w044r3vjovrm.html"
+    },
+    {
+     "name": "Viking corporate presentation, November 2026 (PDF read in full; day of posting not stated)",
+     "date": "2026.11.01",
+     "url": "https://ir.vikingtherapeutics.com/corporatepresentation"
+    },
+    {
+     "name": "Maintenance study Part 1 topline press release (via Finviz)",
+     "date": "2026.09.22",
+     "url": "https://finviz.com/news/394115/viking-therapeutics-announces-positive-topline-results-from-maintenance-study-of-glp-1gip-agonist-vk2735-demonstrating-the-promise-of-multiple-maintenance-dosing-regimens"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07104500 (VANQUISH-1)",
+     "date": "2025.11.24",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07104500"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07104383 (VANQUISH-2)",
+     "date": "2026.04.07",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07104383"
+    },
+    {
+     "name": "VANQUISH-2 enrollment completion press release (via Finviz)",
+     "date": "2026.03.26",
+     "url": "https://finviz.com/news/340167/viking-therapeutics-announces-completion-of-enrollment-in-phase-3-vanquish-2-trial-of-vk2735"
+    },
+    {
+     "name": "VENTURE Phase 2 publication, Obesity (PubMed 41508550)",
+     "date": "2026.01.08",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41508550"
+    },
+    {
+     "name": "Stocktwits/Yahoo: Q3 call coverage, CEO says about 2.5 years to potential launch",
+     "date": "2026.10.28",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/vktx-stock-slides-overnight-q3-014032384.html"
+    },
+    {
+     "name": "Viking 10-K for 2025 (Ligand license scope, patent families, CordenPharma capacity)",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526046876/vktx-20251231.htm"
+    },
+    {
+     "name": "Lilly Q3 2026 results press release (Mounjaro, Zepbound, Foundayo sales; realized prices)",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/LLY/lilly-reports-third-quarter-2026-financial-results-raises-full-year-6pqpbpd0gw14.html"
+    },
+    {
+     "name": "Novo Nordisk Q3 2026 results press release (CagriSema US launch timing)",
+     "date": "2026.11.04",
+     "url": "https://www.stocktitan.net/news/NVO/novo-raises-full-year-outlook-on-continued-glp-1-momentum-with-third-pkn6ybrl9otd.html"
+    }
+   ]
+  },
+  {
+   "id": "vk2735-oral-obesity",
+   "drug": "VK2735 (oral tablet)",
+   "brand": "",
+   "codes": "VK2735",
+   "indication": "Chronic weight management in adults with obesity or overweight, with or without type 2 diabetes (daily tablet; also maintenance after injection)",
+   "modality": "peptide",
+   "target": "GLP-1 receptor and GIP receptor",
+   "mechanism": "The same dual GLP-1/GIP agonist peptide as the injection, formulated as a once-daily tablet.",
+   "stage": "Phase 3",
+   "stageDetail": "SUNRISE-1 and SUNRISE-2 (560 patients each; 27.5, 35 or 55 mg daily versus placebo for 68 weeks) were initiated in October 2026 and are recruiting. The November 2026 deck guides to data in 2028; the registry shows primary completion in July and October 2028.",
+   "designations": "None disclosed",
+   "rights": "Viking owns worldwide rights; no licensor royalty disclosed. The CordenPharma agreement covers capacity of more than one billion tablets a year.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "Wholly owned primary-care drug: guide range 40 to 55. Use 35, below the range, because the tablet needs about 22 times the peptide per patient-week of the injection (55 mg daily versus 17.5 mg weekly) and oral obesity pills already sell at low cash prices (Foundayo from $149 a month). Royalties owed: 0. 35 - 0 = 35.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Own estimate; no published consensus found. About 1% of a $150B 2035 obesity market, or roughly 3% to 4% of an oral segment assumed at 25% to 30% of the market, as the third or fourth branded oral after oral Wegovy and Foundayo. Excludes injection sales.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.6,
+   "yearsToPeak": 7,
+   "loeYear": 2043,
+   "loeBasis": "Same GLP-1 agonist patent family as the injection (nominal terms 2042 to 2045 per the 10-K); 2043 assumed. Formulation patents could run later; unverified.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 55,
+   "posRationale": "Base rate for Phase 3 is 50% to 58%. Up for a validated mechanism, the same molecule as the injection, and a 13-week Phase 2 in which every dose from 30 mg beat placebo (p<0.0001). Down because Phase 3 doses (27.5 to 55 mg) sit at the low end of the Phase 2 range, where 13-week loss was 7.0% to 8.7% and treatment discontinuation ran 20% to 28%, and because approval also depends on the injectable program's safety database.",
+   "keyTrial": "SUNRISE-1 (NCT07868835) and SUNRISE-2 (NCT07868939, type 2 diabetes), Phase 3, 560 adults each; randomized, double-blind; daily 27.5, 35 or 55 mg versus placebo for 68 weeks, titrated from 10 mg; primary endpoint percent change in body weight. Prior: VENTURE-Oral Phase 2 (NCT06828055, n=280, 13 weeks, placebo-controlled).",
+   "efficacy": "VENTURE-Oral, 13 weeks: weight loss of 7.0% at 30 mg, 8.7% at 60 mg, 11.1% at 90 mg and 12.2% at 120 mg versus 1.3% on placebo (10.9% placebo-adjusted at 120 mg; p<0.0001 for 30 mg and above); 80% of patients at 120 mg lost 10% or more versus 5% on placebo. A cohort stepped down from 90 mg to 30 mg kept losing weight to week 13 (9.2%).",
+   "safety": "VENTURE-Oral: early treatment discontinuation of 20% at 30 mg, 28% at 60 mg, 25% at 90 mg and 38% at 120 mg versus 18% on placebo; vomiting 15% to 35% versus 10%; nausea 56% at 30 mg and 53% at 60 mg versus 48% on placebo; 98% of drug-related events mild or moderate and 0% to 3% left the study for a drug-related event. Phase 3 starts at 10 mg and titrates more slowly.",
+   "evidenceGaps": "No data beyond 13 weeks and none at the exact Phase 3 doses, which are below those that produced double-digit loss in Phase 2. No data in type 2 diabetes. Tablet cost of goods at commercial scale is undisclosed.",
+   "nextCatalyst": "Maintenance study Part 2 (injection-to-tablet switch) results, guided for 2027 (about Q3 by my estimate); SUNRISE Phase 3 data guided for 2028, after this tracker window",
+   "competition": "Oral Wegovy (semaglutide 25 mg, Novo Nordisk; DKK 5.4B of Q3 2026 sales) and Foundayo (orforglipron, Lilly; approved 2026, $184M of Q3 2026 sales) are on the market, with small-molecule pills from Structure, Roche, AstraZeneca and Pfizer behind them (stages from memory, unverified). Viking positions oral VK2735 as the first oral dual GLP-1/GIP agonist, but it is a peptide with a heavy drug load per tablet and showed more dropout than placebo in Phase 2.",
+   "categoryName": "Obesity: oral incretins",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Oral Wegovy/semaglutide 25 mg (Novo Nordisk), Foundayo/orforglipron (Eli Lilly), aleniglipron (Structure Therapeutics), CT-996 (Roche), elecoglipron/AZD5004 (AstraZeneca), oral amycretin (Novo Nordisk)",
+   "risks": [
+    "68-week weight loss at 27.5 to 55 mg trails approved pills",
+    "Gastrointestinal dropout as seen in Phase 2",
+    "Tablet cost of goods and low oral pricing squeeze margin",
+    "Readout falls after May 2028, so no pivotal data inside the window"
+   ],
+   "sources": [
+    {
+     "name": "SUNRISE Phase 3 initiation press release (via StockTitan)",
+     "date": "2026.10.14",
+     "url": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-announces-initiation-of-vk2735-oral-phase-3-xliho4plrwei.html"
+    },
+    {
+     "name": "VENTURE-Oral data at ECO 2026 press release (via Finviz)",
+     "date": "2026.05.12",
+     "url": "https://finviz.com/news/353280/viking-therapeutics-presents-data-from-its-13-week-phase-2-venture-oral-dosing-trial-of-vk2735-at-european-congress-on-obesity-eco-2026"
+    },
+    {
+     "name": "Viking corporate presentation, November 2026 (oral safety tables, SUNRISE design, data expected 2028)",
+     "date": "2026.11.01",
+     "url": "https://ir.vikingtherapeutics.com/corporatepresentation"
+    },
+    {
+     "name": "ClinicalTrials.gov VK2735 study list (SUNRISE dates)",
+     "date": "2026.11.16",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VK2735&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,StartDate,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate"
+    },
+    {
+     "name": "Oral maintenance (Part 2) study initiation press release (via StockTitan)",
+     "date": "2026.10.06",
+     "url": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-announces-initiation-of-vk2735-oral-maintenance-mumestg2hzkc.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07838740 (maintenance study, Parts 1 and 2)",
+     "date": "2026.09.24",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07838740"
+    },
+    {
+     "name": "DailyMed: Foundayo (orforglipron) label, initial US approval 2026",
+     "date": "2026.07.29",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=orforglipron"
+    },
+    {
+     "name": "Lilly Q3 2026 results press release (Foundayo sales)",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/LLY/lilly-reports-third-quarter-2026-financial-results-raises-full-year-6pqpbpd0gw14.html"
+    }
+   ]
+  },
+  {
+   "id": "vk3019-obesity",
+   "drug": "VK3019",
+   "brand": "",
+   "codes": "VK3019",
+   "indication": "Obesity (alone or in combination with VK2735)",
+   "modality": "peptide",
+   "target": "Amylin receptor and calcitonin receptor",
+   "mechanism": "A dual amylin and calcitonin receptor agonist (DACRA) peptide that slows gastric emptying and raises satiety, given by subcutaneous injection.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 single ascending dose study was announced 24 Jun 2026 (registry start 6 Jul 2026) and is guided to complete later in Q4 2026; a 4-week multiple ascending dose study is planned for Q1 2027.",
+   "designations": "None disclosed",
+   "rights": "Viking owns worldwide rights; the 10-K describes the program as internally developed and discloses no licensor royalty.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Wholly owned primary-care drug: guide range 40 to 55; use 40 for the same pricing and cost-of-goods reasons as VK2735. Royalties owed: 0. 40 - 0 = 40.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Own estimate: about 1% of a $150B 2035 obesity market for a late-entry amylin agent used alone or with VK2735. No analyst estimates found. Low confidence.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 7,
+   "loeYear": 2045,
+   "loeBasis": "The 10-K lists the DACRA patent family (4 pending, none issued) with a nominal term of 2045.",
+   "remainingDevCostUSDm": 450,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate for metabolic Phase 1 is about 15%. Amylin agonism is validated by cagrilintide in Phase 3, and VK3019 beat cagrilintide on single-dose weight change in primates (10.0% versus 6.5% at day 7). Cut to 10% because there are no human data yet, the primate half-life was shorter than cagrilintide's (3.6 versus 5.0 days), and several larger companies are years ahead.",
+   "keyTrial": "NCT07846033, Phase 1 single ascending dose study; 56 adults (registry estimate) with body mass index of 27 to under 40 and no comorbidities; randomized, double-blind, placebo-controlled; seven single subcutaneous dose levels. Endpoints: safety, tolerability, pharmacokinetics, exploratory weight change.",
+   "efficacy": "No human efficacy data. Preclinical: Viking's DACRAs cut body weight by up to 8% at 72 hours in rats; VK3019 produced a 10.0% weight change at day 7 after a single dose in primates versus 6.5% for cagrilintide.",
+   "safety": "No human safety data disclosed.",
+   "evidenceGaps": "All human data are pending: pharmacokinetics, tolerability, weight loss, and any combination data with VK2735.",
+   "nextCatalyst": "Single ascending dose study completes Q4 2026 (data timing not guided); multiple ascending dose start Q1 2027, data likely H2 2027",
+   "competition": "Novo Nordisk leads with cagrilintide (Phase 3 alone and in CagriSema) and amycretin; Lilly plans Phase 3 of eloralintide plus tirzepatide from Q4 2026, and Zealand/Roche's petrelintide, AbbVie's ABBV-295 and Pfizer's MET-233i are in mid-stage trials (stages from memory, unverified). VK3019 is behind all of them, so its main use is as a combination partner for VK2735.",
+   "categoryName": "Obesity: amylin agonists",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "cagrilintide and CagriSema (Novo Nordisk), amycretin (Novo Nordisk), eloralintide (Eli Lilly), petrelintide (Zealand Pharma/Roche), ABBV-295 (AbbVie), MET-233i (Pfizer)",
+   "risks": [
+    "No human data yet",
+    "Years behind Novo, Lilly and Roche in the amylin class",
+    "Development cost competes with VK2735 launch spending"
+   ],
+   "sources": [
+    {
+     "name": "VK3019 Phase 1 initiation press release (via Finviz)",
+     "date": "2026.06.24",
+     "url": "https://finviz.com/news/363619/viking-therapeutics-announces-initiation-of-phase-1-study-to-evaluate-novel-amylin-receptor-agonist-vk3019-in-healthy-adults"
+    },
+    {
+     "name": "ClinicalTrials.gov VK3019 search (NCT07846033)",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VK3019&pageSize=10"
+    },
+    {
+     "name": "Viking Q3 2026 results press release (via Finviz)",
+     "date": "2026.10.28",
+     "url": "https://finviz.com/news/410487/viking-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "Viking corporate presentation, November 2026 (primate data, next steps)",
+     "date": "2026.11.01",
+     "url": "https://ir.vikingtherapeutics.com/corporatepresentation"
+    },
+    {
+     "name": "GuruFocus/Yahoo: Q2 2026 call highlights (go/no-go needs multiple-dose data, likely 2027)",
+     "date": "2026.07.30",
+     "url": "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-inc-vktx-q2-050322777.html"
+    }
+   ]
+  },
+  {
+   "id": "vk2809-mash",
+   "drug": "VK2809",
+   "brand": "",
+   "codes": "VK2809",
+   "indication": "Metabolic dysfunction-associated steatohepatitis (MASH) with fibrosis",
+   "modality": "small molecule",
+   "target": "Thyroid hormone receptor beta",
+   "mechanism": "An oral, liver-targeted thyroid hormone receptor beta agonist that lowers liver fat and atherogenic lipids.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2b VOYAGE is complete and met its primary endpoint; Viking has no Phase 3 plan and the November 2026 deck says partnering discussions are ongoing, with no timeline.",
+   "designations": "None disclosed",
+   "rights": "Licensed worldwide from Ligand Pharmaceuticals (Master License Agreement). Viking owes Ligand low-to-middle single-digit royalties, up to $75M of development and regulatory milestones per indication (up to three indications) and up to $150M of sales milestones.",
+   "econType": "royalty",
+   "netMarginPct": 10,
+   "econNote": "Assumes an out-license at a 14% average royalty to Viking less about 4% owed to Ligand (low-to-middle single digits): 14 - 4 = 10. No partner exists, so the rate is an assumption.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Own estimate for a second thyroid hormone receptor beta agonist behind Rezdiffra in MASH, competing with incretins: roughly a quarter to a third of a class assumed at $4B to $5B. No consensus found. Low confidence.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "The 10-K lists the thyroid receptor beta agonist patent family (44 issued, 92 pending) with nominal terms of 2026 to 2045; 2040 assumes later formulation and use patents plus extension. Unverified.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 25,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate for Phase 2 is about 15%. Rezdiffra's approval validates the mechanism and the Phase 2b hit liver fat and 52-week histology endpoints, which would argue for 25% to 30%. Cut to 10% because the program has had no partner or Phase 3 plan since the 2024 data and Viking has put its capital into obesity. The next decisive event is a partnering deal, which I put at 25% within the window.",
+   "keyTrial": "VOYAGE, Phase 2b, 52-week randomized, double-blind, placebo-controlled trial in biopsy-confirmed MASH with fibrosis; target enrollment about 340 across five arms; primary endpoint change in liver fat at week 12, histology at week 52. Completed 2024.",
+   "efficacy": "VOYAGE met its primary endpoint (liver fat reduction versus placebo at week 12). At week 52, MASH resolution without worsening of fibrosis was 63% to 75% versus 29% on placebo, and fibrosis improvement of at least one stage without worsening of MASH was 44% to 57% versus 34% (51% pooled, p=0.03).",
+   "safety": "Gastrointestinal adverse events were similar to placebo in VOYAGE per the September 2026 prospectus. No hold disclosed. Discontinuation rates not verified.",
+   "evidenceGaps": "No Phase 3 trial, no partner and no registrational plan. Enrolled patient number and per-dose detail were not in the pages opened.",
+   "nextCatalyst": "Partnering deal; no date guided",
+   "competition": "Rezdiffra (resmetirom, Madrigal) is the approved drug in the same class, and Wegovy also carries a MASH indication. Fibroblast growth factor 21 analogs efruxifermin (Novo Nordisk) and pegozafermin (Roche) are in Phase 3 (from memory, unverified), so a VK2809 partner would launch into a crowded field.",
+   "categoryName": "MASH: thyroid hormone receptor beta agonists and other liver-directed agents",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "Rezdiffra/resmetirom (Madrigal), Wegovy/semaglutide (Novo Nordisk), efruxifermin (Novo Nordisk/Akero), pegozafermin (Roche/89bio), survodutide (Boehringer Ingelheim), lanifibranor (Inventiva), tirzepatide (Eli Lilly)",
+   "risks": [
+    "No partner more than two years after the Phase 2b data",
+    "Incretins take share of the MASH market",
+    "Ligand royalties and milestones reduce deal economics"
+   ],
+   "sources": [
+    {
+     "name": "Viking corporate presentation, November 2026 (pipeline status: partnering discussions ongoing)",
+     "date": "2026.11.01",
+     "url": "https://ir.vikingtherapeutics.com/corporatepresentation"
+    },
+    {
+     "name": "Prospectus supplement for convertible notes (program summaries, VOYAGE results)",
+     "date": "2026.09.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526401385/vktx-20260925.htm"
+    },
+    {
+     "name": "Viking 10-K for 2025 (Ligand license terms, VOYAGE results, patent table)",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526046876/vktx-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 10-Q for the quarter ended 30 Sep 2026 (cover, balance sheet, cash flow)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526436432/vktx-20260930.htm"
+  },
+  {
+   "name": "10-Q note: potentially dilutive securities (options, restricted stock units, note shares)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526436432/R28.htm"
+  },
+  {
+   "name": "10-Q note: stockholders' equity (September offering, ATM sales and capacity, buyback)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526436432/R13.htm"
+  },
+  {
+   "name": "10-Q note: convertible senior notes",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526436432/R17.htm"
+  },
+  {
+   "name": "10-Q note: stock option activity",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526436432/R42.htm"
+  },
+  {
+   "name": "SEC filing index for Viking (latest filings through 5 Nov 2026; no 8-K after 28 Oct)",
+   "date": "2026.11.05",
+   "url": "https://data.sec.gov/submissions/CIK0001607678.json"
+  },
+  {
+   "name": "Form 8-K on the common stock and convertible notes offerings",
+   "date": "2026.09.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526405580/vktx-20260923.htm"
+  },
+  {
+   "name": "Q3 2026 results press release (via StockTitan)",
+   "date": "2026.10.28",
+   "url": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-reports-third-quarter-2026-financial-results-and-w044r3vjovrm.html"
+  },
+  {
+   "name": "Corporate presentation, November 2026 (IR page; PDF read in full; day of posting not stated)",
+   "date": "2026.11.01",
+   "url": "https://ir.vikingtherapeutics.com/corporatepresentation"
+  },
+  {
+   "name": "Closing of offerings with full option exercise (via StockTitan)",
+   "date": "2026.09.28",
+   "url": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-announces-closing-of-concurrent-upsized-qywvxebfh3ta.html"
+  },
+  {
+   "name": "Investor conference schedule press release (via StockTitan)",
+   "date": "2026.11.03",
+   "url": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-to-participate-at-upcoming-investor-43ihtsc9pceh.html"
+  },
+  {
+   "name": "ObesityWeek 2026 data press release (via StockTitan)",
+   "date": "2026.11.15",
+   "url": "https://www.stocktitan.net/news/VKTX/viking-therapeutics-highlights-clinical-data-from-vk2735-obesity-8sinl8ba03sx.html"
+  },
+  {
+   "name": "stockanalysis.com analyst forecast (targets and ratings)",
+   "date": "2026.11.17",
+   "url": "https://stockanalysis.com/stocks/vktx/forecast/"
+  },
+  {
+   "name": "stockanalysis.com statistics and quarterly balance sheet",
+   "date": "2026.11.25",
+   "url": "https://stockanalysis.com/stocks/vktx/statistics/"
+  },
+  {
+   "name": "Finviz quote page (price, shares, target, headline list)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/quote.ashx?t=VKTX"
+  },
+  {
+   "name": "Stocktwits/Yahoo: takeover speculation (Betaville) and reversal",
+   "date": "2026.11.16",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/vktx-stock-gives-back-buyout-185058183.html"
+  },
+  {
+   "name": "Yahoo: FDA orders NAION warnings on GLP-1 labels",
+   "date": "2026.11.10",
+   "url": "https://finance.yahoo.com/healthcare/articles/fda-ordered-glp-1-vision-124102417.html"
+  },
+  {
+   "name": "Yahoo/TIKR: analyst targets and 2028 revenue consensus",
+   "date": "2026.10.08",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-predicts-316-upside-viking-170958065.html"
+  },
+  {
+   "name": "ClinicalTrials.gov Phase 3 obesity competitor list (retatrutide, MariTide, berobenatide, CagriSema), accessed 25 Nov 2026",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=obesity&query.intr=maridebart+OR+retatrutide+OR+PF-08653944+OR+cagrilintide&filter.advanced=AREA[Phase]PHASE3&pageSize=40&fields=NCTId,BriefTitle,OverallStatus,PrimaryCompletionDate,LeadSponsorName"
+  }
+ ],
+ "researchNotes": "Valuation: with the corrected inputs the model gives about $2.7B of pipeline rNPV (injectable VK2735 about $2.3B, tablet about $0.4B, VK3019 and VK2809 about zero); adding $960M cash and subtracting $259M of notes gives about $3.4B, or about $26 per diluted share against $31.38 (about 17% below). I found no input error that closes the gap and left it open: the market likely prices takeover optionality (Betaville report of 13 Nov 2026, unconfirmed) and a larger share than my 3.3% combined share of a $150B market. The $95.32 mean target implies about $12.5B of equity. No published consensus peak sales figure was found, so both VK2735 peak estimates are my own share-of-market arithmetic. TIKR (via Yahoo, 8 Oct 2026) cites 15 analysts at $162M of 2028 revenue, which implies a 2028 launch and conflicts with the CEO's 28 Oct 2026 comment of 2.5 years to potential launch (about Q2 2029); I used 2029.4.\nTiming: the Q3 release says VANQUISH will be completed in 2027 and the November 2026 deck says data expected 2H27; I used H2 2027. The registry shows 1 Jul 2027 primary completion for both trials, but VANQUISH-2 closed enrollment on 26 Mar 2026, so week 78 falls about 23 Sep 2027 and the registry date for that trial looks stale. The company has not said whether the two trials report together. NDA timing (H1 2028) is my inference; no FDA decision falls inside the window. Maintenance Part 2: Part 1 took 44 weeks from start to topline, and the same lag from 6 Oct 2026 gives mid-August 2027.\nSource conflicts: (1) VK3019 Phase 1 entry criterion is body mass index of 30 or more in the June 2026 release but 27 or more in the registry and the Q3 release; I used the registry. (2) The registry record for the maintenance study (updated 24 Sep 2026) still lists a weekly oral arm; a company correction to the 6 Oct release says Part 2 tests daily oral dosing only; I used the company. (3) VK3019 multiple-dose start is Q1 2027 in the Q3 release and 2027 in the deck. (4) The deck shows cash of $960.0M against $959.8M on the balance sheet. (5) The 17.5 mg induction arm is n=118 for efficacy and n=121 for safety. (6) Registry enrollment for VANQUISH-2 is 1,100 against about 1,000 in company releases. (7) Finviz shows a $97 target and 16 Buy, 3 Hold; I used stockanalysis.com. (8) The 8-K and 10-Q date the offering closing and note issuance at 25 Sep 2026; the closing press release is dated 28 Sep.\nUnverified: the 10-Q liquidity discussion (the filing text was only partly readable, so equity, note and award figures come from its XBRL note pages); ATM sales after 15 Oct 2026; remarks at the UBS (17 Nov) and Jefferies (18 Nov) fireside chats; CordenPharma prepayment amounts (payable 2026 to 2028, credited against orders); the link between the GLP-1 patent family and VK2735; VK2809 patent expiry; VENTURE discontinuation rates; the CagriSema filing date and retatrutide filing status; stages of small-molecule oral competitors, non-Novo and non-Lilly amylin drugs and the Phase 3 fibroblast growth factor 21 analogs (from memory). The CFO's $100M per quarter cash-use comment is second-hand and sits below actual burn ($377M in nine months).\nLeft out: VK0214 and VK5211 (partnering only); routine quarterly results (Q4 2026 results, about February 2027, could carry VK3019 single-dose data and 2027 guidance); competitor events (MariTide Phase 3 in type 2 diabetes, registry primary completion January 2027; CagriSema US launch guided for early 2027; Pfizer weekly MET-097 Phase 3 primary completion September 2027); VANQUISH extension results and SUNRISE data (both 2028, after the window). Viking also has an unused $500M buyback authorization dated 30 Jul 2026.",
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "VK2735 (subcutaneous GLP-1/GIP dual agonist)",
+  "reason": "VK2735 is wholly owned (no disclosed royalty; the record uses a 40% net margin), but its only proof is small, short placebo-controlled Phase 2 data (VENTURE n=176, 13.1% placebo-adjusted at 15 mg at 13 weeks; maintenance study 17.8% at week 21 with n=13 at week 33), while the two 78-week Phase 3 trials (VANQUISH-1 and -2, fully enrolled, data H2 2027) have not read out and 78-week tolerability is untested. It would launch around Q2 2029 as a sixth-or-later entrant in tirzepatide's own class in a $150B market with falling net prices (peak sales about $3.5B, roughly 2.3% share), its 2043 exclusivity is an assumption (the patent family is not tied to VK2735 by name; five-year NCE exclusivity would end about 2034), and there is no independent second leg: the tablet is the same molecule (Phase 3, data 2028, 60% approval), VK3019 is Phase 1 with no human data, and VK2809 is Phase 2 with no partner and a 10% net margin.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "Late entry behind Zepbound, Wegovy, Foundayo, oral Wegovy, CagriSema, retatrutide, MariTide and Pfizer's berobenatide while net prices fall (Lilly's realized US prices down 7%, Foundayo from $149 a month), which could cap VK2735 at about 2% share with no clear differentiation beyond less frequent maintenance dosing.",
+   "78-week Phase 3 tolerability or dropout worse than tirzepatide (63% nausea and 29% vomiting at 15 mg in Phase 2), or a class safety signal such as the NAION label warnings, landing on a single-asset company that has no other late-stage asset to absorb it.",
+   "The 2043 loss-of-exclusivity date is an assumption (patent family not tied to VK2735 in the 10-K; NCE exclusivity would end about 2034), and a standalone launch on $960M of cash with $187M of quarterly opex needs more capital, forcing dilution or a low-value partnering of ex-US rights."
+  ],
+  "checked": true
+ }
+}

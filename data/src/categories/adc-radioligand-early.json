@@ -1,0 +1,576 @@
+{
+ "id": "adc-radioligand-early",
+ "name": "Next-generation antibody-drug conjugates and radioligands (early clinical)",
+ "area": "Oncology",
+ "definition": "Four first-in-human Immunome assets: a ROR1-targeted antibody-drug conjugate (ADC) for relapsed or refractory B-cell non-Hodgkin lymphoma, two topoisomerase 1 (TOP1) ADCs against undisclosed targets in advanced solid tumors, and a lutetium-177 radioligand aimed at fibroblast activation protein (FAP) in solid tumors. All are Phase 1 and compete against approved ADCs, bispecifics and radioligands plus later-stage ROR1 and FAP programs.",
+ "epidemiology": "US diffuse large B-cell lymphoma (DLBCL) is roughly 25,000 new cases a year, and about 30 to 40 percent of patients relapse or are refractory after first-line R-CHOP (approximate, from memory, unverified). The solid tumors targeted (colorectal, lung, breast, neuroendocrine, FAP-expressing carcinomas) account for several hundred thousand US patients a year, so addressable numbers depend on the undisclosed targets and FAP imaging selection.",
+ "standardOfCare": "In relapsed or refractory large B-cell lymphoma, patients receive CAR-T or transplant when eligible, then Polivy plus bendamustine-rituximab, Zynlonta, or the CD20xCD3 bispecifics Epkinly and Columvi after two or more lines. In solid tumors, TOP1 ADCs (Enhertu, Datroway, Trodelvy) are standards in breast and lung cancer, and Pluvicto and Lutathera are the approved radioligands in prostate and neuroendocrine cancer. No FAP-targeted radioligand is approved.",
+ "standardOfCareShort": "Polivy, Epkinly, Enhertu, Datroway, Pluvicto, Lutathera",
+ "marketSize": "Leading approved comparators sold about US$11 billion worldwide in 2025: Enhertu about $4.4 billion (secondary source, unverified), Pluvicto $1,994 million, Polivy CHF 1,470 million (about $1.8 billion), Trodelvy $1,397 million, Lutathera $816 million, Epkinly $468 million. The tracked assets have no sales.",
+ "unmetNeed": "Lymphoma patients who relapse after CAR-T or bispecifics need an agent with a higher complete response rate and durable remissions without neuropathy or cytokine release syndrome. In solid tumors, patients progressing on TROP2 and HER2 ADCs need new targets and payloads that overcome resistance, and no FAP radioligand has shown pivotal efficacy.",
+ "drugs": [
+  {
+   "drug": "IM-1021",
+   "brand": "",
+   "company": "Immunome",
+   "ticker": "IMNM",
+   "tracked": true,
+   "trackedTicker": "IMNM",
+   "mechanism": "ROR1 antibody linked to HC74, a TOP1 inhibitor payload designed to resist efflux pumps and kill neighboring cells",
+   "modality": "Antibody-drug conjugate",
+   "status": "Phase 1",
+   "statusDetail": "Phase 1 dose optimization (NCT06823167, 190 planned); first-in-human data poster at ASH on 14 Dec 2026",
+   "dosing": "Intravenous; two dose regimens randomized 1:1 in expansion, schedule not disclosed",
+   "keyTrial": "IM-1021-101 (NCT06823167): Phase 1, open-label, n=190 planned, B-cell lymphoma and solid tumors, no comparator",
+   "efficacy": "B-cell non-Hodgkin lymphoma ORR 53% (10 of 19 evaluable; 5 complete, 5 partial), DLBCL ORR 64% (7 of 11), after a median of four prior lines (data cutoff 26 Jun 2026). No duration of response reported.",
+   "safety": "Among 25 lymphoma patients, 92% had treatment-emergent adverse events and 52% had Grade 3 or higher, mostly neutropenia (44%); no Grade 5 events. Interstitial lung disease and discontinuation rates not disclosed.",
+   "differentiation": "Efflux-resistant TOP1 payload on a ROR1 antibody, with early responses in heavily pretreated patients, many after T-cell redirecting therapy.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/IMNM/immunome-to-present-initial-first-in-human-clinical-data-for-im-1021-cf2y2h3k7itd.html"
+  },
+  {
+   "drug": "IM-1617",
+   "brand": "",
+   "company": "Immunome",
+   "ticker": "IMNM",
+   "tracked": true,
+   "trackedTicker": "IMNM",
+   "mechanism": "ADC against an undisclosed receptor tyrosine kinase, carrying the HC74 TOP1 inhibitor payload",
+   "modality": "Antibody-drug conjugate",
+   "status": "Phase 1",
+   "statusDetail": "First patient dosed June 2026 (NCT07578571, 200 planned, primary completion January 2029); first data estimated H1 2028 (not guided)",
+   "dosing": "Intravenous; schedule not disclosed",
+   "keyTrial": "NCT07578571: Phase 1, open-label, n=200 planned, advanced colorectal, non-small cell lung and breast cancer, no comparator",
+   "efficacy": "No clinical data. In xenograft models a single 2.5 mg/kg dose outperformed benchmark ADCs, including in a datopotamab deruxtecan-resistant lung model (company deck).",
+   "safety": "No clinical safety data disclosed.",
+   "differentiation": "Novel target and efflux-resistant payload, both unproven in patients.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/IMNM/immunome-reports-third-quarter-2026-financial-results-and-provides-gp0ojlyj63h9.html"
+  },
+  {
+   "drug": "177Lu-IM-3050",
+   "brand": "",
+   "company": "Immunome",
+   "ticker": "IMNM",
+   "tracked": true,
+   "trackedTicker": "IMNM",
+   "mechanism": "Small-molecule FAP ligand with an albumin-binding domain that delivers lutetium-177 to cancer-associated fibroblasts",
+   "modality": "Radioligand",
+   "status": "Phase 1",
+   "statusDetail": "First patient dosed July 2026 (NCT07505771, 105 planned, primary completion December 2029); first dosimetry and safety data not guided, likely 2028",
+   "dosing": "Intravenous radioligand cycles; schedule not disclosed",
+   "keyTrial": "NCT07505771: Phase 1, open-label, n=105 planned, dose escalation and expansion with dosimetry in FAP-expressing solid tumors, no comparator",
+   "efficacy": "No clinical data. Single doses produced tumor regression in the U87MG mouse model (company deck).",
+   "safety": "No clinical safety data disclosed.",
+   "differentiation": "Albumin binder is meant to extend blood residence and tumor retention versus earlier FAP ligands; unproven in humans.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/IMNM/immunome-reports-third-quarter-2026-financial-results-and-provides-gp0ojlyj63h9.html"
+  },
+  {
+   "drug": "IM-1340",
+   "brand": "",
+   "company": "Immunome",
+   "ticker": "IMNM",
+   "tracked": true,
+   "trackedTicker": "IMNM",
+   "mechanism": "ADC against an undisclosed target expressed in neuroendocrine tumors and other carcinomas, carrying the HC74 TOP1 inhibitor payload",
+   "modality": "Antibody-drug conjugate",
+   "status": "Phase 1",
+   "statusDetail": "IND cleared 30 Sep 2026; Phase 1 (NCT07890246, 200 planned) first dosing guided by year-end 2026",
+   "dosing": "Intravenous; schedule not disclosed",
+   "keyTrial": "NCT07890246: Phase 1, open-label, n=200 planned, neuroendocrine, small cell and non-small cell lung, colorectal, no comparator",
+   "efficacy": "No clinical data. A 5 mg/kg dose outperformed ABBV-400 and datopotamab deruxtecan in one xenograft model (company deck).",
+   "safety": "No clinical safety data disclosed.",
+   "differentiation": "Potential first-in-class target in neuroendocrine and small cell tumors; no same-target competitor per the company.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.stocktitan.net/news/IMNM/"
+  },
+  {
+   "drug": "zilovertamab vedotin",
+   "brand": "",
+   "company": "Merck",
+   "ticker": "MRK",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "ROR1 antibody linked to monomethyl auristatin E (MMAE), a microtubule inhibitor",
+   "modality": "Antibody-drug conjugate",
+   "status": "Phase 3",
+   "statusDetail": "waveLINE-003 Phase 2/3 primary completion 24 Sep 2027; first-line waveLINE-010 Phase 3 (n=1,046) primary completion Jul 2029",
+   "dosing": "Intravenous every 3 weeks, 1.75 mg/kg with R-GemOx for up to 6 cycles, with G-CSF prophylaxis",
+   "keyTrial": "waveLINE-003 (NCT05139017): Phase 2/3, n=290 planned, relapsed or refractory DLBCL, zilovertamab vedotin plus R-GemOx versus R-GemOx",
+   "efficacy": "Dose-confirmation cohort at 1.75 mg/kg plus R-GemOx: ORR 56.3% and complete response 50% (n=16), median duration of response 8.7 months (ASCO 2025, company data). Phase 3 results not yet reported.",
+   "safety": "Across all doses (n=40), treatment-related adverse events 98% and Grade 3 or higher 63%; one treatment-related sepsis death at the highest dose. Neuropathy and discontinuation rates not reported.",
+   "differentiation": "The closest same-target competitor and the benchmark IM-1021 must beat, with a vedotin payload and a Phase 3 head start of roughly three years.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://www.merck.com/news/mercks-investigational-zilovertamab-vedotin-at-1-75-mg-kg-dose-plus-standard-of-care-showed-promising-antitumor-activity-including-complete-response-rate-in-patients-with-relapsed-refractor/"
+  },
+  {
+   "drug": "polatuzumab vedotin",
+   "brand": "Polivy",
+   "company": "Roche",
+   "ticker": "RHHBY",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "CD79b antibody linked to MMAE",
+   "modality": "Antibody-drug conjugate",
+   "status": "Approved",
+   "statusDetail": "US accelerated approval 2019 (relapsed or refractory DLBCL with bendamustine-rituximab); first-line with R-CHP 2023",
+   "dosing": "Intravenous every 3 weeks for 6 cycles",
+   "keyTrial": "GO29365: randomized Phase 1b/2, n=40 per arm, relapsed or refractory DLBCL, Polivy plus bendamustine-rituximab versus bendamustine-rituximab; POLARIX (n=879) in first line",
+   "efficacy": "GO29365: complete response 40% versus 18% and best overall response 63% versus 25% (ORR 45% versus 18% at end of treatment). POLARIX: progression-free survival hazard ratio 0.73 versus R-CHOP, overall survival not different (HR 0.94).",
+   "safety": "GO29365: peripheral neuropathy 40% (Grade 3 or higher 0%), neutropenia Grade 3 or higher 42%, permanent discontinuation of all treatment 31%. No boxed warning.",
+   "differentiation": "Established earlier-line standard and the main comparator for any new CD79b, ROR1 or CD19 ADC.",
+   "annualSalesUSDm": 1760,
+   "salesYear": "2025 (CHF 1,470 million, converted at about 1.20 USD per CHF)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20a16ab2-f338-4abb-9dcd-254bd949a2bc"
+  },
+  {
+   "drug": "loncastuximab tesirine",
+   "brand": "Zynlonta",
+   "company": "ADC Therapeutics",
+   "ticker": "ADCT",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "CD19 antibody linked to a pyrrolobenzodiazepine dimer (SG3199), a DNA cross-linking agent",
+   "modality": "Antibody-drug conjugate",
+   "status": "Approved",
+   "statusDetail": "US accelerated approval 2021 for third-line and later large B-cell lymphoma; LOTIS-5 filing path under review after FDA benefit-risk concerns (Aug 2026)",
+   "dosing": "Intravenous every 3 weeks: 0.15 mg/kg for 2 cycles, then 0.075 mg/kg",
+   "keyTrial": "LOTIS-2 (NCT03589469): single-arm, n=145, relapsed or refractory DLBCL after two or more lines; LOTIS-5 Phase 3 (n=420) with rituximab versus R-GemOx",
+   "efficacy": "LOTIS-2: ORR 48.3%, complete response 24.1%, median duration of response 10.3 months. LOTIS-5: median progression-free survival 6.14 versus 4.73 months with no overall survival difference (company abstract, Nov 2026).",
+   "safety": "Serious adverse reactions 28%, permanent discontinuation 19%, fatal reactions 1%. Grade 3-4 neutrophils decreased 30%, GGT increased 21%, platelets 17%; edema and effusion warnings. No boxed warning.",
+   "differentiation": "CD19-directed option usable after CD20 bispecifics, but with a modest response rate and a stalled label expansion.",
+   "annualSalesUSDm": 84,
+   "salesYear": "Q3 2026 net sales of $21.0 million, annualised",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af54af12-3edf-4301-8bc5-0446bc813c1d"
+  },
+  {
+   "drug": "epcoritamab",
+   "brand": "Epkinly",
+   "company": "AbbVie and Genmab",
+   "ticker": "GMAB",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "CD20xCD3 bispecific T-cell engager",
+   "modality": "Bispecific antibody",
+   "status": "Approved",
+   "statusDetail": "US accelerated approval 2023 for third-line and later DLBCL; EPCORE DLBCL-1 missed its US overall survival endpoint (Jul 2026); EPCORE DLBCL-4 first data at ASH Dec 2026",
+   "dosing": "Subcutaneous with step-up: weekly then every 2 weeks then monthly, 48 mg full dose",
+   "keyTrial": "EPCORE NHL-1: single-arm, n=157 (148 evaluable), relapsed or refractory large B-cell lymphoma after two or more lines",
+   "efficacy": "ORR 61% (90 of 148), complete response 38%, median duration of response 15.6 months (label).",
+   "safety": "Boxed warning for cytokine release syndrome (CRS) and neurotoxicity (ICANS). CRS 51% (Grade 3: 2.5%), ICANS 6% (one fatal), serious infections 15%, permanent discontinuation 3.8%.",
+   "differentiation": "Off-the-shelf subcutaneous bispecific with the largest 3L+ lymphoma uptake, but CRS monitoring and ongoing dosing are required.",
+   "annualSalesUSDm": 468,
+   "salesYear": "2025 (global, Genmab report)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7836711-b677-412d-bf2d-0f7c8444103a"
+  },
+  {
+   "drug": "trastuzumab deruxtecan",
+   "brand": "Enhertu",
+   "company": "AstraZeneca and Daiichi Sankyo",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "HER2 antibody linked to deruxtecan, a TOP1 inhibitor payload",
+   "modality": "Antibody-drug conjugate",
+   "status": "Approved",
+   "statusDetail": "US approval 2019; label now covers HER2-positive, HER2-low and ultralow breast cancer (including first-line with pertuzumab and early breast cancer), HER2-mutant NSCLC, gastric and HER2 IHC 3+ solid tumors (label rev. 5/2026)",
+   "dosing": "Intravenous 5.4 mg/kg every 3 weeks (6.4 mg/kg in gastric cancer)",
+   "keyTrial": "DESTINY-Breast04 (n=557, HER2-low metastatic breast cancer versus physician's chemotherapy) and DESTINY-Breast09 (first line with pertuzumab)",
+   "efficacy": "DESTINY-Breast04: median progression-free survival 9.9 versus 5.1 months (HR 0.51), overall survival 23.4 versus 16.8 months (unverified, from memory). Label also supports first-line, early breast and tumor-agnostic use.",
+   "safety": "Boxed warning for interstitial lung disease (ILD) and embryo-fetal toxicity. ILD 12% on 5.4 mg/kg monotherapy with 0.9% fatal; permanently stop for Grade 2 or higher ILD.",
+   "differentiation": "The TOP1 ADC class leader and the benchmark that IM-1617 and IM-1340 xenograft claims are measured against.",
+   "annualSalesUSDm": 4400,
+   "salesYear": "2025 (global, secondary source, unverified; AstraZeneca-reported sales were about $2.78 billion)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6"
+  },
+  {
+   "drug": "datopotamab deruxtecan",
+   "brand": "Datroway",
+   "company": "AstraZeneca and Daiichi Sankyo",
+   "ticker": "AZN",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "TROP2 antibody linked to deruxtecan, a TOP1 inhibitor payload",
+   "modality": "Antibody-drug conjugate",
+   "status": "Approved",
+   "statusDetail": "US approval 2025 in HR-positive/HER2-negative breast cancer and EGFR-mutated NSCLC (accelerated); triple-negative breast cancer indication added by label rev. 5/2026",
+   "dosing": "Intravenous 6 mg/kg every 3 weeks",
+   "keyTrial": "TROPION-Breast01: randomized Phase 3, about 732 patients (unverified), HR-positive/HER2-negative breast cancer after chemotherapy, versus investigator's chemotherapy",
+   "efficacy": "Median progression-free survival 6.9 versus 4.9 months (HR 0.63), overall survival 18.6 versus 18.3 months (HR 1.01), ORR 36% versus 23% (label).",
+   "safety": "Stomatitis 63% (Grade 3: 8%), ocular events 38%, ILD 3.0% in breast cancer and 7% in NSCLC (ILD discontinuation 1.2% and 4.1%). No boxed warning.",
+   "differentiation": "Newest approved TROP2 TOP1 ADC, with a distinct stomatitis and ocular profile; the resistance benchmark cited for IM-1617.",
+   "annualSalesUSDm": 205,
+   "salesYear": "FY2025 Q3 (JPY 31.6 billion, period basis unclear, unverified)",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2950227c-6230-4ca4-a135-46e44d9424a0"
+  },
+  {
+   "drug": "lutetium Lu 177 vipivotide tetraxetan",
+   "brand": "Pluvicto",
+   "company": "Novartis",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "PSMA-targeted lutetium-177 radioligand",
+   "modality": "Radioligand",
+   "status": "Approved",
+   "statusDetail": "US approval 2022 (post-taxane); expanded 2025 (pre-taxane) and July 2026 (with androgen receptor pathway inhibitor in hormone-sensitive disease)",
+   "dosing": "Intravenous 7.4 GBq every 6 weeks for up to 6 doses",
+   "keyTrial": "VISION (post-taxane, versus best standard of care) and PSMAfore (pre-taxane, versus ARPI change); PSMA-positive metastatic prostate cancer",
+   "efficacy": "VISION overall survival 15.3 versus 11.3 months (HR 0.62). PSMAfore radiographic progression-free survival 9.3 versus 5.6 months (HR 0.41), overall survival HR 0.91 (not significant).",
+   "safety": "Dry mouth 61% (PSMAfore), nausea 35%, hemoglobin decrease 68%; warnings for myelosuppression and renal toxicity. Discontinuation 6% (PSMAfore), 12% (VISION), 8% (PSMAddition).",
+   "differentiation": "The approved benchmark for a solid tumor radioligand, with a proven commercial model that FAP programs would need to match.",
+   "annualSalesUSDm": 1994,
+   "salesYear": "2025",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14908037-2892-4d98-a053-253ce35afb1a"
+  },
+  {
+   "drug": "177Lu-FAP-2286",
+   "brand": "",
+   "company": "Novartis",
+   "ticker": "NVS",
+   "tracked": false,
+   "trackedTicker": "",
+   "mechanism": "Cyclic peptide FAP binder carrying lutetium-177",
+   "modality": "Radioligand",
+   "status": "Phase 2",
+   "statusDetail": "LuMIERE Phase 1/2 (NCT04939610, n=222) recruiting; primary completion 31 Dec 2027",
+   "dosing": "Intravenous every 6 weeks for up to 6 doses in Phase 1 (3.7 to 9.25 GBq); every 4 weeks in Phase 2; patients selected by 68Ga-FAP-2286 PET",
+   "keyTrial": "LuMIERE (NCT04939610): Phase 1/2, open-label, n=222 planned, pancreatic, lung and breast cancer, no randomized comparator",
+   "efficacy": "Phase 1 published in Clinical Cancer Research 2026 (results not retrieved). A 22-patient retrospective pancreatic cancer series reported disease control 40.9% and median overall survival 127 days.",
+   "safety": "In the retrospective pancreatic series: bone marrow suppression 18.2%, hepatotoxicity 27.3%, Grade 3 hematologic toxicity 9.1%, no Grade 4 events.",
+   "differentiation": "The lead FAP radioligand and the most advanced direct comparator for IM-3050, with a large partner behind it.",
+   "annualSalesUSDm": 0,
+   "salesYear": "",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04939610"
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Objective response rate in relapsed or refractory DLBCL (best response)",
+   "unit": "%",
+   "higherIsBetter": true,
+   "caveat": "Cross-trial: IM-1021 is a Phase 1 cohort of 11 DLBCL patients with a June 2026 cutoff, zilovertamab vedotin is 16 patients combined with R-GemOx, and the rest are registrational cohorts of 40 to 148 patients. Polivy is combined with bendamustine-rituximab and its end-of-treatment ORR was 45%. Prior therapy mix differs and IM-1021 has no duration data.",
+   "values": [
+    {
+     "drug": "IM-1021",
+     "value": 64,
+     "note": "DLBCL subset 7 of 11, median 4 prior lines; all B-NHL 53% (10 of 19)"
+    },
+    {
+     "drug": "zilovertamab vedotin",
+     "value": 56.3,
+     "note": "waveLINE-003 dose confirmation, 1.75 mg/kg plus R-GemOx, n=16, ASCO 2025"
+    },
+    {
+     "drug": "polatuzumab vedotin",
+     "value": 63,
+     "note": "GO29365 randomized cohort with bendamustine-rituximab, best overall response, n=40"
+    },
+    {
+     "drug": "loncastuximab tesirine",
+     "value": 48.3,
+     "note": "LOTIS-2, n=145, third line and later"
+    },
+    {
+     "drug": "epcoritamab",
+     "value": 61,
+     "note": "EPCORE NHL-1, n=148 evaluable, third line and later"
+    }
+   ]
+  },
+  {
+   "name": "Grade 3 or higher neutropenia in lymphoma ADC trials",
+   "unit": "%",
+   "higherIsBetter": false,
+   "caveat": "IM-1021 is a treatment-emergent adverse event rate in 25 patients; Polivy is Grade 3 or higher in combination with bendamustine-rituximab; Zynlonta is a Grade 3-4 laboratory abnormality. Dosing, G-CSF use and follow-up differ.",
+   "values": [
+    {
+     "drug": "IM-1021",
+     "value": 44,
+     "note": "Phase 1, 25 B-cell lymphoma patients, Grade 3 or higher TEAE"
+    },
+    {
+     "drug": "polatuzumab vedotin",
+     "value": 42,
+     "note": "GO29365, Polivy plus bendamustine-rituximab, Grade 3 or higher"
+    },
+    {
+     "drug": "loncastuximab tesirine",
+     "value": 30,
+     "note": "LOTIS-2, n=145, Grade 3-4 neutrophils decreased"
+    }
+   ]
+  }
+ ],
+ "trackedAssessments": [
+  {
+   "ticker": "IMNM",
+   "assetId": "im-1021-b-cell-lymphoma",
+   "drug": "IM-1021",
+   "verdict": "Too early to call",
+   "summary": "IM-1021 produced a 53% response rate (64% in DLBCL) in fewer than 20 evaluable patients, with a 26% complete response rate in a heavily pretreated group. That is in the range of approved bispecifics and the zilovertamab vedotin combination, but the data are uncontrolled and lack duration of response, so no ranking is possible before the ASH update on 14 Dec 2026.",
+   "efficacyVs": "ORR 64% in DLBCL (n=11) compares with Epkinly 61%, zilovertamab vedotin plus R-GemOx 56%, Zynlonta 48%; complete response is about 26-27% versus 38% (Epkinly), 50% (zilovertamab vedotin, n=16) and 24% (Zynlonta). Cross-trial, tiny samples.",
+   "safetyVs": "Grade 3 or higher neutropenia of 44% is similar to Polivy combinations (42%) and above Zynlonta (30%); overall Grade 3 or higher events 52% with no Grade 5 events. ILD and discontinuation are undisclosed, and zilovertamab vedotin's Grade 3 or higher treatment-related rate is 63% at the doses tested.",
+   "convenienceVs": "Intravenous ADC; schedule and recommended dose are not disclosed. Bispecifics add step-up dosing and CRS monitoring, while IM-1021 would avoid CRS if it behaves like other ADCs.",
+   "timingAndCommercial": "Zilovertamab vedotin (Merck) is about three to four years ahead, with Phase 3 data from waveLINE-003 expected around late 2027 and a first-line Phase 3 running. Immunome owns all rights and held $461.6 million at 30 Sep 2026, guided to last into 2028, which is short for a pivotal program without a partner.",
+   "whatWouldChangeView": "Duration of response above about 12 months, a complete response rate near 40 to 50% in a larger DLBCL cohort, no ILD signal, and a defined recommended dose would move it toward Differentiated. A Phase 3 win for zilovertamab vedotin would lift the bar and weaken the ROR1 differentiation case."
+  },
+  {
+   "ticker": "IMNM",
+   "assetId": "im-1617-solid-tumors",
+   "drug": "IM-1617",
+   "verdict": "Too early to call",
+   "summary": "IM-1617 has no human data; dosing began in June 2026 and first data are not expected before about H1 2028. The case rests on an undisclosed target and a payload that resists efflux pumps, tested only in xenografts.",
+   "efficacyVs": "No clinical efficacy. Benchmarks are Enhertu (progression-free survival 9.9 versus 5.1 months, HER2-low breast, unverified) and Datroway (6.9 versus 4.9 months, HR-positive breast, HR 0.63 in the label), so a first dataset will need to show responses in ADC-pretreated patients to matter.",
+   "safetyVs": "No clinical safety. TOP1 ADCs carry ILD (Enhertu 12% with a boxed warning, Datroway 3% in breast) and Trodelvy carries boxed neutropenia (Grade 3-4 48%) and diarrhea; any new TOP1 ADC will be judged against these.",
+   "convenienceVs": "Dosing schedule undisclosed; the incumbents dose intravenously every 3 weeks (Enhertu and Datroway), which sets the expectation.",
+   "timingAndCommercial": "Entry would be late: Enhertu, Datroway and Trodelvy are marketed, and Merck's sacituzumab tirumotecan and AbbVie's telisotuzumab adizutecan are in Phase 3. A 200-patient Phase 1 with primary completion in January 2029 puts any approval well past 2030, and Immunome's cash runway guidance ends in 2028.",
+   "whatWouldChangeView": "Disclosure of the target plus responses in patients who progressed on a TROP2 or HER2 ADC with a lower ILD rate would be needed to move off Too early to call. A partnership with a large pharma company would improve execution odds."
+  },
+  {
+   "ticker": "IMNM",
+   "assetId": "im-3050-fap-solid-tumors",
+   "drug": "177Lu-IM-3050",
+   "verdict": "Too early to call",
+   "summary": "177Lu-IM-3050 entered the clinic in July 2026 with no human dosimetry or efficacy data. FAP radioligands have not yet shown pivotal-grade benefit, so the class remains unproven for every developer.",
+   "efficacyVs": "No clinical efficacy. The nearest comparator, Novartis's 177Lu-FAP-2286, has only Phase 1 and small retrospective data (disease control 40.9%, median overall survival 127 days in 22 pancreatic patients), and Lilly's PNT6555 Phase 1 was terminated.",
+   "safetyVs": "No clinical safety. Approved radioligands set the bar: Pluvicto has dry mouth 61%, myelosuppression and renal warnings, and Lutathera has myelodysplastic syndrome or leukemia in about 2%.",
+   "convenienceVs": "Dosing schedule undisclosed. Pluvicto is given every 6 weeks for up to 6 doses and Lutathera every 8 weeks for 4; an albumin-binding design may allow fewer or lower doses, but this is unshown.",
+   "timingAndCommercial": "Novartis's FAP-2286 Phase 1/2 (n=222) reads out by late 2027, ahead of IM-3050's expected 2028 first data. Immunome pays a royalty to Purdue Research Foundation and flags third-party FAP patents as a freedom-to-operate risk; Bristol Myers Squibb's OncoFAP deal ($350 million upfront per Immunome, not independently confirmed) shows large-company interest in the target.",
+   "whatWouldChangeView": "High and durable tumor uptake on dosimetry with acceptable bone marrow and kidney exposure, then objective responses in FAP-selected tumors, would make it Differentiated. A negative LuMIERE Phase 2 would weaken the target rationale for the whole class."
+  },
+  {
+   "ticker": "IMNM",
+   "assetId": "im-1340-solid-tumors",
+   "drug": "IM-1340",
+   "verdict": "Too early to call",
+   "summary": "IM-1340 cleared its IND on 30 Sep 2026 and has not dosed a patient; first data are likely 2028 or later. The target is undisclosed and the efficacy claim rests on one xenograft comparison.",
+   "efficacyVs": "No clinical efficacy. In neuroendocrine and small cell lung cancer the competitors are Merck and Daiichi Sankyo's ifinatamab deruxtecan (Phase 3 in relapsed small cell lung cancer, primary completion Jan 2028) and Amgen's tarlatamab, so IM-1340 would need responses after those agents.",
+   "safetyVs": "No clinical safety. Comparators include ILD risk with deruxtecan ADCs (Datroway 3% to 7%) and CRS risk with DLL3 T-cell engagers.",
+   "convenienceVs": "Dosing schedule undisclosed; the incumbent ADCs are intravenous every 3 weeks, while tarlatamab is an intravenous T-cell engager with step-up dosing.",
+   "timingAndCommercial": "Phase 1 (n=200 planned) is the earliest of the four assets and will reach data after Immunome's guided cash runway into 2028. With I-DXd in Phase 3 and no same-target competitor identified, any advantage would depend on a unique target and tolerability.",
+   "whatWouldChangeView": "Target disclosure with strong expression in neuroendocrine tumors, then early responses in patients who progressed on I-DXd or tarlatamab, would change the view. A delay in first dosing past Q1 2027 would signal execution risk."
+  }
+ ],
+ "competitorCatalysts": [
+  {
+   "date": "2026-12-13",
+   "dateLabel": "ASH, 12-15 Dec 2026",
+   "company": "ADC Therapeutics",
+   "drug": "loncastuximab tesirine",
+   "event": "Full LOTIS-5 Phase 3 data (n=420): median progression-free survival 6.14 versus 4.73 months with R-GemOx, no overall survival difference.",
+   "whyItMatters": "Sets the progression-free survival bar for a CD19 ADC combination in second-line DLBCL, but the FDA has raised benefit-risk concerns and no filing is planned yet."
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "ASH oral, 12-15 Dec 2026",
+   "company": "Genmab and AbbVie",
+   "drug": "epcoritamab",
+   "event": "First primary results of Phase 3 EPCORE DLBCL-4, epcoritamab plus lenalidomide versus R-GemOx in relapsed or refractory DLBCL.",
+   "whyItMatters": "A positive result would move a bispecific into earlier relapse, raising the efficacy bar and lowering the share available to later-line ADCs like IM-1021."
+  },
+  {
+   "date": "2027-09-24",
+   "dateLabel": "Primary completion Sep 2027",
+   "company": "Merck",
+   "drug": "zilovertamab vedotin",
+   "event": "waveLINE-003 Phase 2/3 primary completion (n=290; zilovertamab vedotin plus R-GemOx versus R-GemOx; endpoints progression-free survival and overall survival).",
+   "whyItMatters": "First randomized test of ROR1-targeted ADC benefit; a win validates the target and sets the standard IM-1021 must beat, a failure removes the closest comparator."
+  },
+  {
+   "date": "2027-08-31",
+   "dateLabel": "Primary completion Aug 2027",
+   "company": "AbbVie",
+   "drug": "telisotuzumab adizutecan",
+   "event": "Phase 2 (NCT06614192) in refractory colorectal cancer with high c-Met expression completes primary data collection.",
+   "whyItMatters": "A TOP1 ADC (ABBV-400) that IM-1340 and IM-1617 are benchmarked against in colorectal and lung xenografts; response data would reset expectations for any new TOP1 ADC (event date is a registry estimate)."
+  },
+  {
+   "date": "2027-12-13",
+   "dateLabel": "Primary completion Dec 2027",
+   "company": "Merck",
+   "drug": "zilovertamab vedotin",
+   "event": "waveLINE-011 Phase 2 (n=594) completes: zilovertamab vedotin plus R-CHP versus Polivy plus R-CHP in untreated DLBCL.",
+   "whyItMatters": "Head-to-head comparison against the approved vedotin ADC; shapes where ROR1 ADCs fit in first line and sets safety expectations for ROR1 payloads."
+  },
+  {
+   "date": "2027-12-31",
+   "dateLabel": "Primary completion Dec 2027",
+   "company": "Novartis",
+   "drug": "177Lu-FAP-2286",
+   "event": "LuMIERE Phase 1/2 (n=222) primary completion; objective response rate is the Phase 2 primary endpoint.",
+   "whyItMatters": "The first controlled-size read on whether FAP radioligands produce responses; it will likely precede any IM-3050 data by about a year."
+  },
+  {
+   "date": "2028-01-30",
+   "dateLabel": "Primary completion Jan 2028",
+   "company": "Daiichi Sankyo and Merck",
+   "drug": "ifinatamab deruxtecan",
+   "event": "Phase 3 (n=540) versus physician's choice in relapsed small cell lung cancer completes primary data collection.",
+   "whyItMatters": "A B7-H3 TOP1 ADC is the main rival for IM-1340 in small cell lung and neuroendocrine tumors; positive data would make it the standard a new ADC must follow."
+  },
+  {
+   "date": "2027-06-30",
+   "dateLabel": "H1 2027 (estimate)",
+   "company": "Merck and Kelun",
+   "drug": "sacituzumab tirumotecan",
+   "event": "Possible first US regulatory filing after TroFuse-015 met its overall survival endpoint in gastroesophageal adenocarcinoma (20 Nov 2026); filing timing is not announced.",
+   "whyItMatters": "Another TROP2 TOP1 ADC reaching the market would add to the crowded class that IM-1617 would enter, with more than ten Phase 3 trials already running."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Immunome: first-in-human IM-1021 data at ASH 2026",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/IMNM/immunome-to-present-initial-first-in-human-clinical-data-for-im-1021-cf2y2h3k7itd.html"
+  },
+  {
+   "name": "Immunome third quarter 2026 results and business update",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/IMNM/immunome-reports-third-quarter-2026-financial-results-and-provides-gp0ojlyj63h9.html"
+  },
+  {
+   "name": "Immunome press release index (IM-1340 IND clearance 30 Sep 2026)",
+   "date": "2026.11.18",
+   "url": "https://www.stocktitan.net/news/IMNM/"
+  },
+  {
+   "name": "Merck: zilovertamab vedotin 1.75 mg/kg plus R-GemOx, ASCO 2025 abstract 7005",
+   "date": "2025.05.30",
+   "url": "https://www.merck.com/news/mercks-investigational-zilovertamab-vedotin-at-1-75-mg-kg-dose-plus-standard-of-care-showed-promising-antitumor-activity-including-complete-response-rate-in-patients-with-relapsed-refractor/"
+  },
+  {
+   "name": "ClinicalTrials.gov: zilovertamab vedotin study list",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=zilovertamab+vedotin&pageSize=20"
+  },
+  {
+   "name": "ClinicalTrials.gov: waveLINE-003 NCT05139017",
+   "date": "2026.11.23",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05139017"
+  },
+  {
+   "name": "ClinicalTrials.gov: waveLINE-004 NCT05144841",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05144841"
+  },
+  {
+   "name": "DailyMed: Polivy label",
+   "date": "2026.08.24",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20a16ab2-f338-4abb-9dcd-254bd949a2bc"
+  },
+  {
+   "name": "DailyMed: Zynlonta label",
+   "date": "2026.11.11",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af54af12-3edf-4301-8bc5-0446bc813c1d"
+  },
+  {
+   "name": "DailyMed: Epkinly label",
+   "date": "2026.06.22",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7836711-b677-412d-bf2d-0f7c8444103a"
+  },
+  {
+   "name": "DailyMed: Columvi label",
+   "date": "2026.06.25",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3516e753-f064-4d30-9bd5-e3f2e143f75d"
+  },
+  {
+   "name": "DailyMed: Enhertu label",
+   "date": "2026.05.15",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6"
+  },
+  {
+   "name": "DailyMed: Datroway label",
+   "date": "2026.05.27",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2950227c-6230-4ca4-a135-46e44d9424a0"
+  },
+  {
+   "name": "DailyMed: Trodelvy label",
+   "date": "2026.06.24",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=57a597d2-03f0-472e-b148-016d7169169d"
+  },
+  {
+   "name": "DailyMed: Pluvicto label",
+   "date": "2026.08.12",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14908037-2892-4d98-a053-253ce35afb1a"
+  },
+  {
+   "name": "DailyMed: Lutathera label",
+   "date": "2026.01.15",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72d1a024-00b7-418a-b36e-b2cb48f2ab55"
+  },
+  {
+   "name": "Novartis full-year 2025 product sales",
+   "date": "2026.02.04",
+   "url": "https://www.novartis.com/Investors/financial-data/product-sales"
+  },
+  {
+   "name": "Roche investor update, full-year 2025 (Polivy sales)",
+   "date": "2026.01.29",
+   "url": "https://www.roche.com/investors/updates/inv-update-2026-01-29"
+  },
+  {
+   "name": "Gilead fourth quarter and full-year 2025 results (Trodelvy sales)",
+   "date": "2026.02.10",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results"
+  },
+  {
+   "name": "Genmab Form 20-F FY2025 (Epkinly sales)",
+   "date": "2026.02.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000014/gmab-20251231.htm"
+  },
+  {
+   "name": "ADC Therapeutics news index (Zynlonta sales, LOTIS-5)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/ADCT/"
+  },
+  {
+   "name": "Genmab news index (EPCORE DLBCL-1, DLBCL-4 at ASH)",
+   "date": "2026.11.04",
+   "url": "https://www.stocktitan.net/news/GMAB/"
+  },
+  {
+   "name": "Merck news index (sacituzumab tirumotecan TroFuse-015)",
+   "date": "2026.11.20",
+   "url": "https://www.stocktitan.net/news/MRK/"
+  },
+  {
+   "name": "FDA novel drug approvals 2026",
+   "date": "2026.11.25",
+   "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+  },
+  {
+   "name": "ClinicalTrials.gov: ifinatamab deruxtecan study list",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ifinatamab+deruxtecan&pageSize=15"
+  },
+  {
+   "name": "ClinicalTrials.gov: telisotuzumab adizutecan study list",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=telisotuzumab+adizutecan&pageSize=15"
+  },
+  {
+   "name": "ClinicalTrials.gov: LuMIERE 177Lu-FAP-2286 NCT04939610",
+   "date": "2026.07.24",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04939610"
+  },
+  {
+   "name": "ClinicalTrials.gov: FAP radioligand study list",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.term=FAP+lutetium+OR+fibroblast+activation+protein+radioligand&pageSize=40"
+  },
+  {
+   "name": "ClinicalTrials.gov: CS5001 study",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=CS5001&pageSize=10"
+  }
+ ],
+ "researchNotes": "All tracked-drug figures are as given in the 25 Nov 2026 company record; the Immunome ASH release and Q3 release fetched in this session match them, and no contradicting primary source was found. IM-1021 DLBCL complete response rate of 27% (3 of 11) and B-NHL 26% (5 of 19) are my arithmetic from the stated counts. Zilovertamab vedotin efficacy comes only from the company's ASCO 2025 release (n=16 at 1.75 mg/kg, small and early); waveLINE-004 monotherapy results are not posted and no peer-reviewed clinical efficacy paper was found. The company record calls waveLINE-003 Phase 3; the registry lists it as Phase 2/3. Unverified or approximate: US DLBCL incidence and relapse rates (memory); Enhertu sales of about $4.4 billion (secondary source; AstraZeneca-booked sales were reported near $2.78 billion); Datroway sales (JPY 31.6 billion from a secondary summary, period unclear); Zynlonta annualised from Q3 2026 net sales of $21.0 million; Polivy converted from CHF 1,470 million at an assumed 1.20 USD per CHF; DESTINY-Breast04 and TROPION-Breast01 enrollment and Enhertu progression-free and overall survival figures (memory); Datroway's 2025 approval timing (memory, TNBC indication confirmed on the 2026 label). Leading competitors left out of the 12-entry table to stay within the cap: Columvi (label: ORR 56%, complete response 43%, median duration of response 18.4 months, CRS 70%, boxed warning, 3L+ only in the US; sales not found, Roche top-20 table omits it), Trodelvy (2025 sales $1,397 million, boxed neutropenia and diarrhea, first-line TNBC indications added), Lutathera (2025 sales $816 million, NETTER-1 progression-free survival HR 0.21), ifinatamab deruxtecan (no US label on DailyMed; Phase 3 in relapsed small cell lung cancer), sacituzumab tirumotecan, telisotuzumab adizutecan, izalontamab brengitecan (mostly China-based Phase 3 trials), and CStone's CS5001 (Phase 1, suspended, NCT05279300). Other FAP programs: Lilly's PNT6555 Phase 1 terminated (n=20); Lilly LY4337713 Phase 1 recruiting; Philochem's OncoFAP and 3B Pharmaceuticals' 3BP-3940 have no therapeutic registry entries found, and the Bristol Myers Squibb $350 million upfront figure rests on Immunome's company record and was not independently confirmed. EPCORE DLBCL-1 missed its sole US primary endpoint (overall survival) in July 2026. Daiichi Sankyo and AstraZeneca results pages could not be read directly.",
+ "_verified": false
+}
