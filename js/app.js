@@ -260,6 +260,9 @@
   // ownMove: the next change of route was made here (a click), not by the terminal's Back or Forward. seenScroll: how far each route was
   // scrolled when it was left, so Back and Forward can return there (the frame has no history entries of its own for the browser to use).
   var ownMove = false, seenScroll = {};
+  // The list a company page was opened from, when it was the value screen or the catalyst tab: the page's link back and its lit tab
+  // follow it. From anywhere else, or on a direct link, a company page belongs to the Companies list.
+  var listFrom = null;
   function routeKey(hash) { return hash === '' || hash === '#' || hash === '#/' ? '#/companies' : hash; }
   function go(hash) {
     if (!EMBEDDED) { location.hash = hash; return; }
@@ -332,7 +335,132 @@
     if (LIVE.on && LIVE.source) el.title = 'Live prices: ' + LIVE.source; else el.removeAttribute('title');
   }
 
-  // ---------- companies: ranked list ----------
+  // ---------- companies: every researched company, by upside (the home page) ----------
+  // Every company in COMPANIES has a full research record with each of its drugs valued, so each has an rNPV per share. The list is
+  // sorted by that value against the price, with the two harsher readings beside it (README, "Stress test and value after costs").
+  var homeSort = { key: 'upside', dir: -1 };
+  var homeFind = '';   // what is typed in the search box; kept while the page is open, so sorting or opening a company and coming back does not clear it
+  function homeCols() {   // built on demand: the tips and helpers it names are defined further down
+    return [
+      { key: 'name', label: 'Company', get: function (r) { return r.c.name.toLowerCase(); } },
+      { key: 'mcap', label: 'Market cap', cls: 'r', get: function (r) { return r.mcap; } },
+      { key: 'price', label: 'Price', cls: 'r', get: function (r) { return r.price; } },
+      { key: 'value', label: 'rNPV / share', cls: 'r', tip: 'Sum of risk-adjusted asset values plus net cash, per diluted share. Open a company to see and edit the inputs.', get: function (r) { return r.val.perShare; } },
+      { key: 'upside', label: 'vs price', cls: 'r', tip: 'rNPV per share against the share price. A model output, not a price target.', get: function (r) { return r.val.upside; } },
+      { key: 'costs', label: 'After costs', cls: 'r', tip: COSTS_TIP, get: function (r) { var k = afterCosts(r.val); return k ? k.upside : null; } },
+      { key: 'stress', label: 'Stress test', cls: 'r', tip: STRESS_TIP, get: function (r) { var st = r.val.stress; return st && isNum(st.upside) ? st.upside : null; } },
+      { key: 'lead', label: 'Value rests on', tip: 'The drug with the largest value in the model, and its share of the value of all the drugs.', get: function (r) { return r.lead ? r.lead.drug.toLowerCase() : null; } },
+      { key: 'next', label: 'Next major catalyst', tip: 'The next high-importance event still ahead.', get: function (r) { return r.next ? (r.next.date || '9999') : null; } }
+    ];
+  }
+  function viewCompanies() {
+    var root = h('div');
+    var rows = deepRows();   // every company with a model value, at live prices where there are any, with this browser's edits
+    var nAssets = COMPANIES.reduce(function (s, c) { return s + (c.assets || []).length; }, 0);
+    var nBelow = rows.filter(function (r) { return r.val.upside > 0; }).length, nOwn = COMPANIES.length - RANKED.length;
+    root.appendChild(h('div', { class: 'page-head' },
+      h('h1', { text: 'All ' + rows.length + ' researched companies, by upside to rNPV' }),
+      h('span', { class: 'sub', text: nAssets + ' drug programs valued · ' + nBelow + ' companies priced below rNPV' })));
+    if (!rows.length) { root.appendChild(h('p', { class: 'empty', text: 'No company data loaded yet.' })); return mount(root, 'companies'); }
+    root.appendChild(h('p', { class: 'prose', text: 'Every company with a full research record, each of its drugs valued, sorted by rNPV per share against the share price. After costs and Stress test are two harsher readings of the same gap; click a column heading to sort by it.' + (nOwn ? ' A positive gap is common here and is not a signal by itself: ' + nOwn + ' of these companies were added because they looked cheap.' : '') }));
+    if (rows.length < COMPANIES.length) root.appendChild(h('p', { class: 'note', text: (COMPANIES.length - rows.length) + ' tracked companies have no model value at these prices and are not listed.' }));
+    var cols = homeCols(), col = cols.filter(function (c) { return c.key === homeSort.key; })[0] || cols[4];
+    rows.sort(function (a, b) {
+      var x = col.get(a), y = col.get(b);
+      if (x == null && y == null) return 0;
+      if (x == null) return 1;
+      if (y == null) return -1;
+      return (x < y ? -1 : x > y ? 1 : 0) * homeSort.dir;
+    });
+    var thead = h('tr', null, h('th', { class: 'rank', scope: 'col', text: '#' }));
+    cols.forEach(function (c) {
+      var on = homeSort.key === c.key;
+      var th = h('th', { class: 'sortable ' + (c.cls || ''), scope: 'col', tabindex: '0', 'data-fk': 'home:' + c.key, 'aria-sort': on ? (homeSort.dir > 0 ? 'ascending' : 'descending') : null },
+        c.tip ? h('span', { class: 'has-tip', 'data-tip': c.tip, text: c.label }) : c.label,
+        h('span', { class: 'arrow', text: on ? (homeSort.dir > 0 ? '↑' : '↓') : '' }));
+      var act = function () {
+        if (on) homeSort.dir = -homeSort.dir;
+        else { homeSort.key = c.key; homeSort.dir = (c.key === 'name' || c.key === 'lead' || c.key === 'next') ? 1 : -1; }
+        rerender(viewCompanies);
+      };
+      th.addEventListener('click', act);
+      th.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); act(); } });
+      thead.appendChild(th);
+    });
+    var tbody = h('tbody'), items = [];
+    rows.forEach(function (r, i) {
+      var c = r.c, areas = c.therapeuticAreas || [];
+      var hit = h('div', { class: 'l2 hit', hidden: true });   // names what a search matched, when it is not in the two lines above it
+      var tr = clickable(h('tr', null,
+        h('td', { class: 'rank num', text: i + 1 }),
+        h('td', null,
+          h('div', { class: 'l1' }, c.name, ' ', h('span', { class: 'tick muted', text: c.ticker })),
+          h('div', { class: 'l2', text: areas.slice(0, 2).map(function (x) { return clip(x, 30); }).join(' · ') + (hasEdits(c.ticker) ? ' · edited' : '') }),
+          hit),
+        h('td', { class: 'r num', text: fmtM(r.mcap) }),
+        h('td', { class: 'r num', text: fmtPrice(r.price) }),
+        h('td', { class: 'r num', text: fmtPrice(r.val.perShare) }),
+        h('td', { class: 'r' }, delta(r.val.upside)),
+        h('td', { class: 'r' }, costsCell(r.val)),
+        h('td', { class: 'r' }, stressCell(r.val)),
+        h('td', { class: 'lead' }, r.lead ? [h('div', { class: 'l1', text: clip(r.lead.drug, 30) }), h('div', { class: 'l2', title: r.lead.indication, text: shortIndication(r.lead.indication) + (isNum(r.leadShare) ? ' · ' + fmtPct(r.leadShare * 100) + ' of drug value' : '') })] : '–'),
+        h('td', { class: 'when' }, r.next ? [h('div', { class: 'l1 nowrap' }, importanceDot(r.next.importance), splitLabel(r.next).main), h('div', { class: 'l2', title: r.next.event, text: clip(r.next.event, 90) })] : h('span', { class: 'muted', text: 'None dated' }))),
+        '#/company/' + encodeURIComponent(c.ticker));
+      tbody.appendChild(tr);
+      items.push({
+        tr: tr, hit: hit, c: c,
+        shown: (c.name + ' ' + c.ticker + ' ' + areas.slice(0, 2).join(' ')).toLowerCase(),   // what the row already shows
+        more: (c.assets || []).map(function (a) { return { label: clip(a.drug, 30) + ' · ' + shortIndication(a.indication), hay: [a.drug, a.brand, a.codes, a.indication, a.target].filter(Boolean).join(' ').toLowerCase() }; })
+          .concat(areas.slice(2).map(function (x) { return { label: x, hay: x.toLowerCase() }; }))
+      });
+    });
+    // The search box hides the rows that do not match and leaves the rest where they are, so # stays a company's place in the full list.
+    var wrap = h('div', { class: 'table-wrap' }, h('table', { class: 'grid' }, h('thead', null, thead), tbody));
+    var count = h('span', { class: 'muted', 'aria-live': 'polite' }), none = h('p', { class: 'note', hidden: true });
+    var find = h('input', { class: 'reg-find', type: 'search', value: homeFind, placeholder: 'Company, ticker, drug or disease', 'aria-label': 'Find a company', 'data-fk': 'home-find' });
+    var only = null;   // the one company a search leaves, when it leaves one: Enter opens it
+    var applyFind = function () {
+      var terms = homeFind.trim().toLowerCase().split(/\s+/).filter(Boolean), n = 0;
+      items.forEach(function (it) {
+        var why = null;
+        var ok = terms.every(function (t) {
+          if (it.shown.indexOf(t) >= 0) return true;
+          var m = it.more.filter(function (x) { return x.hay.indexOf(t) >= 0; })[0];
+          if (m && !why) why = m.label;
+          return !!m;
+        });
+        it.tr.hidden = !ok;
+        it.hit.hidden = !(ok && why);
+        it.hit.textContent = ok && why ? 'Match: ' + why : '';
+        if (ok) { n++; only = it; }
+      });
+      if (n !== 1 || !terms.length) only = null;
+      count.textContent = terms.length ? n + ' of ' + items.length + ' companies' : '';
+      wrap.hidden = n === 0;
+      none.hidden = n > 0;
+      if (n > 0) return;
+      var fp = (VALUE.firstPass || []).filter(function (r) { var s = ((r.name || '') + ' ' + r.ticker).toLowerCase(); return !r.deep && terms.every(function (t) { return s.indexOf(t) >= 0; }); });
+      none.textContent = 'No researched company matches “' + homeFind.trim() + '”. ';
+      if (fp.length) {
+        none.appendChild(document.createTextNode('The first-pass list on the '));
+        none.appendChild(h('a', { href: '#/value', text: 'Value screen' }));
+        none.appendChild(document.createTextNode(' has ' + fp.slice(0, 3).map(function (r) { return r.name + ' (' + r.ticker + ')'; }).join(', ') + (fp.length > 3 ? ' and ' + (fp.length - 3) + ' more' : '') + ': a quick model value, not full research.'));
+      } else none.appendChild(document.createTextNode('The first-pass list on the Value screen has no match either, so the tracker does not cover it.'));
+    };
+    find.addEventListener('input', function () { homeFind = find.value; applyFind(); });
+    find.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && only) go('#/company/' + encodeURIComponent(only.c.ticker));
+      else if (e.key === 'Escape' && homeFind) { e.preventDefault(); find.value = homeFind = ''; applyFind(); }
+    });
+    root.appendChild(h('div', { class: 'bar' }, h('label', null, h('span', { class: 'ctl-label', text: 'Find a company' }), find), count));
+    root.appendChild(none);
+    root.appendChild(wrap);
+    applyFind();
+    root.appendChild(h('p', { class: 'note', text: 'rNPV per share is the risk-adjusted value of the drugs plus net cash, per diluted share: this tracker\'s model estimate from the inputs on each company page. The gap to the price is a model output, not a price target, and the Value screen tab gives the reason behind each price. After costs takes off the spending the model leaves out; a dash there means the record has no cost estimate. The stress test cuts the odds of approval and the commercial value of every drug. Figures use live prices when they are available, and your edits on company pages. It is research for discussion, not investment advice.' }));
+    mount(root, 'companies');
+  }
+
+  // ---------- catalyst tab: ranked list ----------
   var sortState = { key: 'rank', dir: 1 };
   var subView = 'list';
   var calFilter = { importance: 'major', type: 'all', passed: false };
@@ -362,7 +490,7 @@
     { key: 'ncat', label: 'Catalysts', cls: 'r', tip: 'High and medium importance events still ahead, through ' + fmtDate(META.windowEnd) + '.', get: function (r) { return r.nCat; } }
   ];
 
-  function viewCompanies(sub) {
+  function viewCatalyst(sub) {
     if (sub === 'calendar' || sub === 'list') subView = sub;
     var root = h('div');
     var nAssets = RANKED.reduce(function (s, c) { return s + (c.assets || []).length; }, 0);
@@ -370,13 +498,13 @@
       h('h1', { text: subView === 'calendar' ? 'Catalyst calendar' : 'Top ' + RANKED.length + ' catalyst-driven biotech stocks' }),
       h('span', { class: 'sub', text: nAssets + ' drug programs valued · ' + CATEGORIES.length + ' therapeutic classes compared · catalysts through ' + fmtDate(META.windowEnd) })));
     var seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'View' },
-      h('button', { type: 'button', 'aria-pressed': String(subView === 'list'), text: 'Ranked list', onclick: function () { if (subView !== 'list') go('#/companies/list'); } }),
-      h('button', { type: 'button', 'aria-pressed': String(subView === 'calendar'), text: 'Catalyst calendar', onclick: function () { if (subView !== 'calendar') go('#/companies/calendar'); } }));
+      h('button', { type: 'button', 'aria-pressed': String(subView === 'list'), text: 'Ranked list', onclick: function () { if (subView !== 'list') go('#/catalyst/list'); } }),
+      h('button', { type: 'button', 'aria-pressed': String(subView === 'calendar'), text: 'Catalyst calendar', onclick: function () { if (subView !== 'calendar') go('#/catalyst/calendar'); } }));
     var bar = h('div', { class: 'bar' }, seg);
     root.appendChild(bar);
-    if (!RANKED.length) { root.appendChild(h('p', { class: 'empty', text: 'No company data loaded yet.' })); return mount(root, 'companies'); }
+    if (!RANKED.length) { root.appendChild(h('p', { class: 'empty', text: 'No company data loaded yet.' })); return mount(root, 'catalyst'); }
     if (subView === 'calendar') buildCalendar(root, bar); else buildRanked(root);
-    mount(root, 'companies');
+    mount(root, 'catalyst');
   }
 
   function buildRanked(root) {
@@ -397,7 +525,7 @@
       var act = function () {
         if (sortState.key === c.key) sortState.dir = -sortState.dir;
         else { sortState.key = c.key; sortState.dir = (c.key === 'rank' || c.key === 'name' || c.key === 'next' || c.key === 'lead') ? 1 : -1; }
-        rerender(function () { viewCompanies('list'); });
+        rerender(function () { viewCatalyst('list'); });
       };
       th.addEventListener('click', act);
       th.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); act(); } });
@@ -425,7 +553,7 @@
     root.appendChild(h('p', { class: 'note', text: 'Ranked by catalyst significance: size of the event against market value, probability of success, how soon and how many, and standing against competing drugs. rNPV per share is this tracker\'s model estimate from the inputs on each company page. It is research for discussion, not investment advice.' }));
   }
 
-  // ---------- companies: catalyst calendar ----------
+  // ---------- catalyst tab: catalyst calendar ----------
   function typeGroup(t) {
     var s = String(t || '').toLowerCase();
     if (/pdufa|fda|approval|decision|adcomm|advisory/.test(s)) return 'fda';
@@ -436,7 +564,7 @@
     function segOf(label, key, opts) {
       var s = h('div', { class: 'seg', role: 'group', 'aria-label': label });
       opts.forEach(function (o) {
-        s.appendChild(h('button', { type: 'button', 'data-fk': 'cal:' + key + ':' + o[0], 'aria-pressed': String(calFilter[key] === o[0]), text: o[1], onclick: function () { calFilter[key] = o[0]; rerender(function () { viewCompanies('calendar'); }); } }));
+        s.appendChild(h('button', { type: 'button', 'data-fk': 'cal:' + key + ':' + o[0], 'aria-pressed': String(calFilter[key] === o[0]), text: o[1], onclick: function () { calFilter[key] = o[0]; rerender(function () { viewCatalyst('calendar'); }); } }));
       });
       return h('span', null, h('span', { class: 'ctl-label', text: label }), s);
     }
@@ -503,7 +631,8 @@
     var eff = withLive(c), m = eff.market, val = valuationOf(c), e = editsOf(ticker);
     var baseRate = RNPV.discountRateFor(c) * 100;
     var root = h('div');
-    root.appendChild(c.list === 'value' ? h('a', { class: 'crumb', href: '#/value', text: '← Value screen' }) : h('a', { class: 'crumb', href: '#/companies/list', text: '← All companies' }));
+    var from = listFrom || { href: '#/companies', text: '← All companies', tab: 'companies' };
+    root.appendChild(h('a', { class: 'crumb', href: from.href, text: from.text }));
     root.appendChild(h('div', { class: 'page-head' },
       h('h1', null, c.name, ' ', h('span', { class: 'tick muted', text: c.ticker })),
       h('span', { class: 'sub', text: [(c.rank != null ? 'Rank ' + c.rank : 'Value screen'), c.exchange, c.hq].filter(has).join(' · ') })));
@@ -662,7 +791,7 @@
       var at = location.hash;
       setTimeout(function () { if (location.hash === at) rerender(function () { viewCompany(ticker); }); }, 0);
     }
-    mount(root, c.list === 'value' ? 'value' : 'companies');
+    mount(root, from.tab);
     charts.push(BTCharts.valuation(chartEl, (c.assets || []).map(function (a) {
       var v = val.byId[a.id];
       return { label: a.drug + ' · ' + a.indication, rnpv: Math.round(v.rNPV), unrisked: Math.round(v.unriskedNPV) };
@@ -1243,7 +1372,7 @@
       h('h1', { text: 'Value screen: priced below rNPV' }),
       h('span', { class: 'sub', text: below.length + ' of ' + deep.length + ' researched companies are priced below the model value' + (fpAllRows.length ? ' · first pass covered ' + (fpAllRows.length + out.length) + ' companies' : '') })));
     var nRankedBelow = RANKED.filter(function (c) { var u = valuationOf(c).upside; return isNum(u) && u > 0; }).length;
-    root.appendChild(h('p', { class: 'prose', text: 'The Companies tab ranks by catalysts. This tab ranks by price against value: rNPV per share (the risk-adjusted value of the drugs plus net cash) against the share price. On the catalyst list ' + nRankedBelow + ' of ' + RANKED.length + ' companies are priced below the model value. The companies added here were picked because they looked cheap, so a positive gap is the norm on this tab and not a signal by itself: read the order and the reasons, not the level. A low price usually has a reason, and the last columns say what it is.' }));
+    root.appendChild(h('p', { class: 'prose', text: 'The Catalyst tab ranks by catalysts, and the Companies tab lists every researched company by its gap to the model value: rNPV per share (the risk-adjusted value of the drugs plus net cash) against the share price. This tab asks what is behind that gap. On the catalyst list ' + nRankedBelow + ' of ' + RANKED.length + ' companies are priced below the model value. The companies added here were picked because they looked cheap, so a positive gap is the norm on this tab and not a signal by itself: read the order and the reasons, not the level. A low price usually has a reason, and the last columns say what it is.' }));
 
     // --- pipeline promise: companies with much of their value in unapproved drugs, the lead drug graded, and the price against the value after spending
     var pipeRows = deep.filter(function (r) { return r.c.pipelinePromise && r.c.spending; });   // a company graded outside the cut has no spending estimate and stays off this list
@@ -2229,8 +2358,15 @@
     // address (quote refreshes) leave rows the way the reader set them.
     var arrived = route.lastHash !== location.hash;
     route.lastHash = location.hash;
+    var oldCalendar = parts[0] === 'companies' && parts[1] === 'calendar';   // the calendar's address before the catalyst list had its own tab
+    if (parts[0] !== 'company') {
+      listFrom = parts[0] === 'value' ? { href: '#/value', text: '← Value screen', tab: 'value' }
+        : parts[0] === 'catalyst' || oldCalendar ? { href: '#/catalyst' + (parts[1] === 'calendar' ? '/calendar' : ''), text: parts[1] === 'calendar' ? '← Catalyst calendar' : '← Catalyst list', tab: 'catalyst' }
+        : null;
+    }
     switch (parts[0]) {
       case 'company': viewCompany(parts[1], arrived ? parts[2] : null); break;
+      case 'catalyst': viewCatalyst(parts[1]); break;
       case 'categories': viewCategories(parts[1]); break;
       case 'category': viewCategory(parts[1]); break;
       case 'value': viewValue(); break;
@@ -2240,7 +2376,7 @@
       case 'weekly': viewWeekly(); break;
       case 'judgment': viewJudgment(); break;
       case 'method': viewMethod(); break;
-      default: viewCompanies(parts[1]);
+      default: if (oldCalendar) viewCatalyst('calendar'); else viewCompanies();
     }
     // Arrived by the terminal's Back or Forward, not by a click here: return to where this view was left.
     var back = EMBEDDED && arrived && !ownMove ? seenScroll[routeKey(location.hash)] : null;
