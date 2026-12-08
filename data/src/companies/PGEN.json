@@ -507,5 +507,17 @@
    "Thin balance sheet and weak evidence base: $51M cash against $100M Pharmakon debt, $96.5M of receivables (99% from one wholesaler on 127-day terms) and nine-month operating cash flow of -$49.8M, while the single-arm 35-patient trial weakens the EU case and any payer defense."
   ],
   "checked": true
+ },
+ "spending": {
+  "date": "2026-12-08",
+  "checked": true,
+  "annualUSDm": 0,
+  "annualBasis": "No uncharged spending is found. Q3 2026 at an annual rate: revenue $296.6M and operating costs $142.0M including cost of products, an operating profit of $154.6M (52% of revenue). At today's sales the model credits $105M of pre-tax profit, because it gives a drug in its first full year three-fifths of its full 60% margin, and charges $9.5M a year of development at its own risk weight ($21M before the weight), so it has the company earning $96M, about $59M a year less than it reports. At the model's later sales ($344M in 2027, $600M at peak) its margin leaves at least $34M a year more room for costs than today's cost base needs in every year to 2031, with that base flat or growing 3% a year. Stock compensation is counted in these costs; leaving it out would only widen the room. The risk here is to sales, not to costs: the record's reasons for the low price are a competitor and slowing growth.",
+  "untilYear": 2026.9,
+  "untilBasis": "Nothing is charged, so the date is the valuation date.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Cash is only $51.0M against a $100M loan, but operating cash flow was +$11.9M in Q3 and a $96.5M receivable is due to convert to cash; no raise is scheduled and a $25M loan tranche is available to 29 Jun 2027. If collections slip, a $100M raise at $4.69 would add about 21M shares (6% of basic shares); it is not counted.",
+  "_method": "Worked out on 2026-12-08 by the rule in README, \"Stress test and value after costs\": the gap between operating costs, with stock compensation counted, and what the model charges, followed along the model's own sales with the cost base flat and growing 3% a year, midpoint taken. A skeptic checked it the same day; what changed is in _checkNote.",
+  "_checkNote": "I checked the Q3 release (revenue $74.1M, costs $35.5M, operating income $38.65M, no one-off items) and rebuilt the sum from the engine. Stock pay is in those costs. The company earns $59M a year more than the model credits after its development charge. The model's margin leaves at least $34M a year of room to 2031. Zero, 2026.9 and no raise stand, as in the first version. Only the yearly figures and the development charge ($9.5M after the risk weight, not $21M) changed. Main doubt: sales, not costs."
  }
 }

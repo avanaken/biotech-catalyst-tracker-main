@@ -822,5 +822,17 @@
    "The owned products fail to scale: Furoscix flat at about $22M a quarter against Lasix ONYU and IV furosemide, Afrezza losing ground to injected analogs and pumps with exclusivity ending 2032, and V-Go shrinking"
   ],
   "checked": true
+ },
+ "spending": {
+  "date": "2026-12-08",
+  "checked": true,
+  "annualUSDm": 172,
+  "annualBasis": "Q3 2026 at an annual rate: revenue $407.5M and operating costs $416.2M including cost of sales, an operating loss of about $9M a year; SG&A alone is $61.4M a quarter after the Furoscix purchase. The costs include $20.6M a year of amortization of acquired intangibles, which is left out, and are net of a $1.6M currency gain; without those two items costs are $397.2M and the operating profit is $10M. They also include $25.8M a year of stock compensation, which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). At today's sales the model credits $246M of pre-tax profit ($182M from Tyvaso DPI royalties and supply, $36M Furoscix, $27M Afrezza) and charges $22M a year of development at its own risk weight ($41M before the weight), so it has the company earning $224M: about $213M a year is not charged. Along the model's own sales the gap falls to $99M a year by 2031 with the cost base flat (present value $639M) and to $139M with costs growing 3% a year ($718M). $172M a year is the level amount with the midpoint present value, about $677M or $1.96 a share. Without stock compensation the figure is $146M a year (about $575M, $1.66 a share).",
+  "untilYear": 2031.9,
+  "untilBasis": "The gap is still open after five years in both cases, so the charge stops at the five-year limit used for these estimates; the Tyvaso DPI income is modelled to 2042.",
+  "raiseUSDm": 140,
+  "raiseBasis": "Cash was $96.6M against a $40M minimum in the loan terms, with about $19.5M of underlying cash use in Q3. The record puts the next financing need in 2027 and expects dilution of 5% to 15%, which is $75M to $200M on the 321.6M basic shares; the midpoint, about $140M, is used here. It lists a $50M loan commitment, the at-the-market program and a placement without ranking them. The $325M term loan falls due on 6 Aug 2030, inside the period, and is not in the raise: the model already deducts the debt and a refinancing is likelier than new shares.",
+  "_method": "Worked out on 2026-12-08 by the rule in README, \"Stress test and value after costs\": the gap between operating costs, with stock compensation counted, and what the model charges, followed along the model's own sales with the cost base flat and growing 3% a year, midpoint taken. A skeptic checked it the same day; what changed is in _checkNote.",
+  "_checkNote": "I rebuilt the figure from the engine, the Q3 release and the 10-Q, counting stock pay. Every number checks. The first version was $173M. Two corrections offset. The model charges $22M a year for nintedanib after its risk weight, not $41M, which adds $19M. Leaving out $20.6M of amortization and adding back a $1.6M currency gain takes $20M off. The result is $172M. Main doubt: the $325M loan due Aug 2030 is assumed refinanced, not repaid with new shares."
  }
 }

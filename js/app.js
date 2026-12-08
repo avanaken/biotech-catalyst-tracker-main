@@ -541,16 +541,19 @@
         h('td', null, h('div', { class: 'l1', text: a.drug }), h('div', { class: 'l2', text: a.indication })),
         h('td', { class: 'r num', text: fmtM(v.rNPV) }),
         h('td', { class: 'r num', text: fmtPrice(v.perShare) }),
-        h('td', { class: 'r num', text: fmtPct(v.shareOfPipeline * 100) })));
+        h('td', { class: 'r num', text: fmtPct(v.shareOfPipeline * 100) }),
+        h('td', { class: 'r num', text: fmtM(v.stressRNPV) })));
     });
-    function line(label, usd, cls, per) {
-      sotp.appendChild(h('tr', { class: cls || 'sub' }, h('td', { text: label }), h('td', { class: 'r num', text: fmtM(usd) }), h('td', { class: 'r num', text: per === false ? '' : fmtPrice(isNum(usd) && (m.sharesDilutedM || m.sharesBasicM) ? usd / (m.sharesDilutedM || m.sharesBasicM) : null) }), h('td')));
+    // stressUsd: the same line under the stress test (cash, debt and other assets do not change)
+    function line(label, usd, cls, per, stressUsd) {
+      sotp.appendChild(h('tr', { class: cls || 'sub' }, h('td', { text: label }), h('td', { class: 'r num', text: fmtM(usd) }), h('td', { class: 'r num', text: per === false ? '' : fmtPrice(isNum(usd) && (m.sharesDilutedM || m.sharesBasicM) ? usd / (m.sharesDilutedM || m.sharesBasicM) : null) }), h('td'),
+        h('td', { class: 'r num', text: fmtM(stressUsd === undefined ? usd : stressUsd) })));
     }
-    line('Pipeline rNPV', val.pipelineRNPV, 'total');
+    line('Pipeline rNPV', val.pipelineRNPV, 'total', undefined, val.stress.pipelineRNPV);
     line('Plus cash and investments', m.cashUSDm || 0);
     if (m.debtUSDm) line('Less debt', -m.debtUSDm);
     if (val.otherAssets) line('Plus other assets', val.otherAssets);
-    line('Equity value', val.equityValue, 'total');
+    line('Equity value', val.equityValue, 'total', undefined, val.stress.equityValue);
     var chartEl = h('div', { class: 'chart' });
     var rateIn = h('input', { class: 'cell-in narrow' + (e.discountRatePct != null ? ' edited' : ''), type: 'number', min: '4', max: '25', step: '0.5', value: (val.discountRate * 100).toFixed(1), 'aria-label': 'Discount rate, percent', 'data-fk': 'rate' });
     rateIn.addEventListener('change', function () {
@@ -573,9 +576,11 @@
         resetBtn),
       h('div', { class: 'cols wide-left' },
         h('div', { class: 'table-wrap' }, h('table', { class: 'grid' },
-          h('thead', null, h('tr', null, h('th', { text: 'Asset' }), h('th', { class: 'r', text: 'rNPV' }), h('th', { class: 'r', text: 'Per share' }), h('th', { class: 'r', text: 'Share of pipeline' }))), sotp)),
+          h('thead', null, h('tr', null, h('th', { text: 'Asset' }), h('th', { class: 'r', text: 'rNPV' }), h('th', { class: 'r', text: 'Per share' }), h('th', { class: 'r', text: 'Share of pipeline' }),
+            h('th', { class: 'r' }, tipSpan('Stress test', 'The same drug on harsher inputs: odds of approval cut by a third if it is not yet approved, commercial value cut by a quarter, and nothing counted before Phase 3.')))), sotp)),
         chartEl),
       null));
+    add(root, stressSection(c, val, m.price));
 
     // pipeline
     var ptb = h('tbody');
@@ -1007,7 +1012,8 @@
       h('p', { text: 'Second round (28 Nov 2026): the first round researched the 20 cheapest-looking companies. The second asked a narrower question: which companies trade below or near their rNPV and own assets worth holding for ten years. Of the first-pass companies not yet researched, those whose quick model value was no more than 10% below the price went to three judges, who each scored every one from 1 to 5: on long-term asset quality, on whether the discount survives a hard look, and on staying power (cash, debt and dilution). The scores are on the first-pass table as a quick read. They come from first-pass notes and the judges\' own knowledge, not from research. The companies scoring 3 or better on assets were ordered by asset score, then by the judges\' vote, and the first 48 were researched in depth, in two tranches of 24, with a second analyst check, the same way as the first round. Of the seven others that scored 3 or better, six have not been researched; the seventh, DBV Technologies, was researched on request. Thirteen companies in all were researched on request: Generate Biomedicines on 30 Nov 2026, although its quick model value was below the price; Olema Oncology on 1 Dec 2026, although the judges had scored its assets 2 of 5; Alumis, DBV Technologies, Atea and Vanda on 6 Dec 2026, after a scan of trial results found a positive late-stage trial at each; and Allogene, Agenus, Rigel, Cullinan, ORIC, Benitec and Monte Rosa on 7 Dec 2026, after the registry scan listed a drug with a new mechanism at each (at Agenus as a partner on another sponsor\'s trial, and at Cullinan a drug the company had already stopped). The catalyst-list companies priced below the model, or with a model value no more than 10% below the price, got the same account of their price; the rest of the catalyst list is priced further above the model and is marked as such. Every "Mispriced on the evidence" read from the second round was then challenged by two skeptics, one on what shareholders receive after overhead and dilution and one on the inputs, and none survived both. All four came from the first tranche; the second tranche produced none. Before the second tranche was published, every figure quoted in a write-up was checked against the value this page computes from the same record, and 50 were corrected in 35 write-ups.' }),
       h('p', { text: 'Long-term assets: a researched company can be graded as a ten-year holding, whatever its price. Franchise: an approved or pivotal-proven drug that is first or best in a large or growing market, with exclusivity to 2035 or later, economics the company mostly keeps and a second leg. Solid: a real long-lived asset with one clear weakness (a single product, a crowded class, a partner holding about half, or strong Phase 2 data awaiting Phase 3). Unproven: the value rests mostly on assets without controlled proof. Short-lived: the main asset loses exclusivity before 2032, is shrinking, is a me-too, or mostly belongs to a partner. The grade is a judgment from the research record, checked by a second reviewer told to downgrade when in doubt. The list at the top of the Value tab shows the companies graded Franchise or Solid that are priced below the model value or within 10% above it. It is a place to start reading, not a recommendation.' }),
       h('p', { text: 'Gap-closing ranking (29 Nov 2026): the companies read as cheap for a reason whose assets grade Solid were taken one step further. For each, an analyst set out the reason for the low price, the dated events that would settle it, the odds of each, what a share would be worth on the model after a good and a bad outcome, and the money the company needs first, and checked for news since the research. Two skeptics challenged each case, one on the dates and odds and one on whether a good outcome would in fact close the gap, and an editor kept the more cautious figure wherever they differed, so the value after costs is the lowest of three estimates and in places includes a cut to an input the skeptics could not support (each case says how it was reached). Three judges then ranked the companies, each on a different question: the probability-weighted payoff, how soon and how cleanly the question is settled, and which would be least regretted if the event disappoints. The order shown adds the three ranks. The odds and values are judgments made by a research model on the lighter setting, the values rest on this page\'s model, and a company can rank first and still lose money.' }),
-      h('p', { text: 'Pipeline cut (29 Nov 2026): a different question from the asset grade, which favours approved drugs. The companies priced below the model value with a quarter or more of their drug value in drugs not yet approved were taken, and two things were done for each from its research record. First, the spending the drug-by-drug model leaves out was estimated: general and administrative expense, research that belongs to none of the modelled drugs and pre-launch selling cost, as a yearly figure charged until the company can fund itself, and the shares it will probably have to sell before then. The page charges that spending at the company\'s discount rate, before tax, and issues the new shares at the share price; the result is the value after spending. Second, the lead unapproved drug was graded on its evidence. Proven in a controlled trial: a randomized, controlled trial met its primary endpoint with a meaningful effect and the filing rests on it. Strong signal: a controlled Phase 2, or a registrational single-arm study where the regulator accepts one, showed a clear effect on the pivotal endpoint, the mechanism is validated by an approved drug or by human genetics, and a pivotal trial is running with an agreed design. Early signal: the case rests on open-label, small or biomarker-only data, a mixed Phase 2, a mechanism not yet validated in the disease, or a pivotal design not yet agreed. Contested: a pivotal trial missed or gave a mixed result, the regulator has refused or disputed the package, or a safety problem threatens the label. A skeptic checked each estimate and each grade. The list shows the companies priced below the value after spending whose lead drug grades in the top two. The grade is read from the research record and not from a fresh comparison with competing drugs, and the spending estimate is the largest source of error in the value.' }))));
+      h('p', { text: 'Pipeline cut (29 Nov 2026): a different question from the asset grade, which favours approved drugs. The companies priced below the model value with a quarter or more of their drug value in drugs not yet approved were taken, and two things were done for each from its research record. First, the spending the drug-by-drug model leaves out was estimated: general and administrative expense, research that belongs to none of the modelled drugs and pre-launch selling cost, as a yearly figure charged until the company can fund itself, and the shares it will probably have to sell before then. The page charges that spending at the company\'s discount rate, before tax, and issues the new shares at the share price; the result is the value after spending. Second, the lead unapproved drug was graded on its evidence. Proven in a controlled trial: a randomized, controlled trial met its primary endpoint with a meaningful effect and the filing rests on it. Strong signal: a controlled Phase 2, or a registrational single-arm study where the regulator accepts one, showed a clear effect on the pivotal endpoint, the mechanism is validated by an approved drug or by human genetics, and a pivotal trial is running with an agreed design. Early signal: the case rests on open-label, small or biomarker-only data, a mixed Phase 2, a mechanism not yet validated in the disease, or a pivotal design not yet agreed. Contested: a pivotal trial missed or gave a mixed result, the regulator has refused or disputed the package, or a safety problem threatens the label. A skeptic checked each estimate and each grade. The list shows the companies priced below the value after spending whose lead drug grades in the top two. The grade is read from the research record and not from a fresh comparison with competing drugs, and the spending estimate is the largest source of error in the value.' }),
+      h('p', { text: 'Stress test and value after costs (8 Dec 2026): two harsher readings sit beside the gap on the Value tab and on each company page. After costs takes off the spending the model leaves out and adds the shares the company will probably have to sell; it comes from the spending estimate in the record or, where there is none, from the value a gap-closing case worked out by hand. The stress test cuts the odds of approval by a third for every drug not yet approved, cuts the commercial value of every drug by a quarter and counts nothing for a drug before Phase 3, neither its value nor its development cost; cash and debt are unchanged. With both applied, the development the model sets against the dropped drugs is taken off as well: the company still pays for it and no cost estimate covers it. Thirteen companies with drugs on the market had no cost estimate and were given one on 8 Dec 2026: the gap between the company\'s operating result and what the model credits at today\'s sales, with development taken as the model charges it and stock compensation counted as a cost, followed along the model\'s own sales with costs flat and with costs growing 3% a year, the midpoint taken, charged until the gap closes and for five years at most. Where the record already stated a larger figure for the same costs and a skeptic could support it, the record\'s figure was kept. Four second analysts checked the thirteen against the records and the quarterly filings the same day; nine estimates changed, four were kept, and all thirteen are marked as checked. Limits: the spending is charged before tax; stock compensation is charged at today\'s expense as a stand-in for the awards still to be made, which is too little where a company grants more than that (Arcutis granted about twice it in 2026) and too much where it grants less, and each of the thirteen says what it would be without it; for the thirteen the estimate assumes the cost base does not fall when a development programme ends; a gap-case figure is fixed at its date and can already include cuts to inputs, so the stress test on top of it counts some cuts twice; the stress factors are round numbers, not estimates; and a company that passes both readings by less than 10% is at the line, not clear of it.' }))));
     var mw = MECH.weights || {};
     root.appendChild(section('New mechanisms', null, h('div', { class: 'prose' },
       h('p', { text: 'A separate question from value: which drugs on the tracker work in a way no approved medicine does, and how interesting is the mechanism. A drug is listed when it is not yet approved and fits one of four kinds. A new kind of medicine: none of its type is approved. A new target: no approved medicine acts on it. A known target hit in a new way: for example destroying a protein that approved drugs only block, hitting one subtype or one mutant form, or switching on what others switch off. A proven mechanism in a new disease: the mechanism is approved elsewhere and nothing of its kind is approved in this disease. Approved means approved by the FDA or, where a search found it, by the regulator in China, Europe or Japan. A drug that is itself approved abroad but not in the US stays on the list if it is the first of its kind. Left out: follow-on drugs in an approved class, new formulations, new ways of delivering an approved mechanism in the same disease, and drugs whose target the company has not disclosed.' }),
@@ -1031,7 +1037,7 @@
   // value screen's own deep dives), valued live like any company page; and the first pass over the wider universe (BT.value), a quick
   // model from one analyst pass with no second check.
   var VALUE_CLASS = { 'Mispriced on the evidence': 'v-best', 'Cheap for a reason': 'v-comp', 'Value trap risk': 'v-behind', 'Not cheap on closer look': 'v-early' };
-  var valueState = { all: false, fpKey: 'gap', fpDir: -1, fpAll: false, open: {} };
+  var valueState = { show: 'below', fpKey: 'gap', fpDir: -1, fpAll: false, open: {} };   // show: below | costs | stress | all (the cut of the researched table)
   function fmtNetPct(x) { return isNum(x) ? (x < 0 ? '−' : '') + Math.abs(x * 100).toFixed(0) + '%' : '–'; }   // a fraction of market cap, with a true minus
   function valueTag(v) { return v ? h('span', { class: 'tag ' + (VALUE_CLASS[v] || 'v-early'), text: v }) : h('span', { class: 'muted', text: '–' }); }
   // The second read on a researched company: its assets graded as a ten-year holding, whatever the share price.
@@ -1128,6 +1134,63 @@
   function promiseTag(p) { return p ? h('span', { class: 'tag ' + (PROMISE_CLASS[p.grade] || 'v-early'), title: p.evidence, text: p.grade }) : h('span', { class: 'muted', text: 'not graded' }); }
   function fmtUntil(y) { if (!isNum(y)) return ''; var k = y - Math.floor(y); return (k < 0.25 ? 'early ' : k < 0.75 ? 'mid-' : 'late ') + Math.floor(y); }
   function afterSpending(val) { return val && val.spending && isNum(val.spending.upsideAfter) ? val.spending.upsideAfter : null; }
+  // Value after costs and the stress test (README, "Stress test and value after costs"). Both are worked out by the engine: after costs
+  // from the record's spending estimate, or from the figure a gap-closing case arrived at when the record has no spending estimate.
+  var COSTS_FROM = {
+    spending: 'From the spending estimate in the record: the yearly spending the model leaves out, charged until the company can fund itself, and the shares it will probably have to sell.',
+    gapCase: 'From the gap-closing case, which worked the costs out by hand. Fixed at the date of the case.'
+  };
+  var STRESS_TIP = 'The model value on harsher inputs: odds of approval cut by a third for every drug not yet approved, the commercial value of every drug cut by a quarter, and nothing counted for a drug before Phase 3. Cash, debt and other assets are unchanged. Below it, the same test with the costs charged as well.';
+  var COSTS_TIP = 'The model value less the spending the drug-by-drug model leaves out (overhead, research outside the listed drugs, selling cost ahead of a launch), with the shares the company will probably have to sell. Shown where the record has an estimate. Below it, the value per share.';
+  function afterCosts(val) { return val && val.afterCosts && isNum(val.afterCosts.upside) ? val.afterCosts : null; }
+  function costsCell(val) {
+    var k = afterCosts(val);
+    if (!k) return h('span', { class: 'muted', title: 'The record has no cost estimate.', text: '–' });
+    return [delta(k.upside), h('div', { class: 'l2 nowrap', title: COSTS_FROM[k.basis], text: fmtPrice(k.perShare) + ' a share' })];
+  }
+  function stressCell(val) {
+    var st = val && val.stress;
+    if (!st || !isNum(st.upside)) return h('span', { class: 'muted', text: '–' });
+    return [delta(st.upside), h('div', { class: 'l2 nowrap', text: isNum(st.upsideAfterCosts) ? fmtSignedPct(st.upsideAfterCosts * 100) + ' after costs' : 'costs not estimated' })];
+  }
+  // Company page: the model value, the value after costs, the stress test, and the stress test after costs, one under the other.
+  function stressSection(c, val, price) {
+    var st = val.stress, k = afterCosts(val), sp = val.spending, sIn = c.spending;
+    if (!st || !isNum(st.perShare)) return null;
+    var cut = Math.round((1 - st.oddsFactor) * 100), hair = Math.round((1 - st.valueFactor) * 100);
+    var noSpend = !!(sp && sIn && k && k.basis === 'spending' && !(sp.pv > 0) && !(sp.raise > 0));   // the record looked and found nothing to charge
+    var costsHow = !k ? 'The record has no cost estimate.'
+      : noSpend ? 'Nothing: the record finds no spending the model leaves out, and no new shares.'
+      : k.basis === 'spending' ? fmtM(sIn.annualUSDm) + ' a year to ' + fmtUntil(sIn.untilYear) + ', which is ' + fmtM(sp.pv) + ' in today\'s money' + (sp.raise > 0 ? ', and ' + fmtM(sp.raise) + ' of new shares sold at the share price (about ' + fmtPct(sp.dilution * 100) + ' more shares)' : ', and no new shares') + '.'
+      : 'The value after costs from the gap-closing case above, fixed at the date of the case.';
+    // The stress test drops the drugs before Phase 3 with their development cost. The company still pays that cost and no cost estimate
+    // covers it, so the reading with costs takes it off too (the engine's stress.droppedDevelopment).
+    var dropped = st.droppedDevelopment > 0.05 ? fmtM(st.droppedDevelopment) : null;
+    var droppedHow = dropped ? ' It also takes off the ' + dropped + ' of development the model sets against the drugs before ' + st.firstStage + ': this reading gives those drugs no value, but the company still pays for them.' : '';
+    var bothHow = !k ? 'The record has no cost estimate.'
+      : noSpend ? (dropped ? 'There is no spending to charge, but the ' + dropped + ' of development the model sets against the drugs before ' + st.firstStage + ' is taken off: this reading gives those drugs no value, but the company still pays for them.' : 'The same as the stress test: there is no spending to charge.')
+      : (k.basis === 'spending' ? 'The stress test with the same spending charged and the same new shares.' : 'The stress test less the same amount per share that the gap-closing case takes off.') + droppedHow;
+    function row(label, per, how) {
+      return h('tr', null, h('td', { text: label }), h('td', { class: 'r num', text: fmtPrice(per) }),
+        h('td', { class: 'r' }, isNum(per) && price > 0 ? delta(per / price - 1) : h('span', { class: 'muted', text: '–' })), h('td', { class: 'why', text: how }));
+    }
+    var sec = section('After costs and under a stress test', 'Two harsher readings of the same model, each against the share price of ' + fmtPrice(price) + '. They test how much of the gap rests on spending the model leaves out and on generous inputs. Neither is a forecast.',
+      h('div', { class: 'table-wrap' }, h('table', { class: 'grid' },
+        h('thead', null, h('tr', null, h('th', { text: 'Reading' }), h('th', { class: 'r', text: 'Per share' }), h('th', { class: 'r', text: 'vs price' }), h('th', { text: 'What it takes off' }))),
+        h('tbody', null,
+          row('Model value (rNPV)', val.perShare, 'Nothing: the sum of the parts above.'),
+          row('After costs', k ? k.perShare : null, costsHow),
+          row('Stress test', st.perShare, 'Odds of approval cut by ' + (cut === 33 ? 'a third' : cut + '%') + ' for every drug not yet approved, the commercial value of every drug cut by ' + (hair === 25 ? 'a quarter' : hair + '%') + ', and nothing counted for a drug before ' + st.firstStage + '. The drugs fall from ' + fmtM(val.pipelineRNPV) + ' to ' + fmtM(st.pipelineRNPV) + '; cash, debt and other assets are unchanged.'),
+          row('Stress test, after costs', st.perShareAfterCosts, bothHow)))));
+    // The three inputs behind the spending estimate, where the Pipeline promise section above does not already set them out.
+    if (sp && sIn && !c.pipelinePromise) add(sec, h('div', { class: 'vc-block' }, h('h3', { text: 'Spending the model does not charge' }), kv([
+      ['Left out each year', (noSpend ? 'Nothing. ' : fmtM(sIn.annualUSDm) + ' a year. ') + sIn.annualBasis],
+      ['Charged until', (noSpend ? '' : fmtUntil(sIn.untilYear) + '. ') + sIn.untilBasis],
+      ['Shares to be sold', (sp.raise > 0 ? fmtM(sp.raise) + ', about ' + fmtPct(sp.dilution * 100) + ' more shares at this price. ' : 'None assumed. ') + sIn.raiseBasis]]),
+      h('p', { class: 'note', text: 'Estimated from the research record' + (sIn.date ? ' on ' + fmtDate(sIn.date) : '') + (sIn.checked ? ' and checked by a skeptic.' : '. It has not had a second check.') })));
+    else if (sp && sIn) add(sec, h('p', { class: 'note', text: 'The three inputs behind the costs are set out under Pipeline promise above.' }));
+    return sec;
+  }
   function promiseSection(c) {
     var p = c.pipelinePromise, val = valuationOf(c), sp = val.spending, sIn = c.spending;
     var sec = section('Pipeline promise', 'The lead unapproved drug graded on its evidence' + (sp && sIn ? ', and what a share is worth after the spending the model leaves out' : '') + '. Judgments' + (p.date ? ' of ' + fmtDate(p.date) : '') + ' from the research record, each checked by a skeptic.',
@@ -1298,11 +1361,21 @@
     }
 
     // --- researched in depth
-    var rows = valueState.all ? deep : below;
+    // Three cuts of the same table: priced below the model value, still below it after costs, and still below it under the stress test.
+    function byUp(get) { return function (a, b) { return get(b) - get(a); }; }
+    var belowCosts = below.filter(function (r) { var k = afterCosts(r.val); return k && k.upside > 0; }).sort(byUp(function (r) { return r.val.afterCosts.upside; }));
+    var belowStress = below.filter(function (r) { return r.val.stress.upside > 0; }).sort(byUp(function (r) { return r.val.stress.upside; }));
+    var belowBoth = below.filter(function (r) { return isNum(r.val.stress.upsideAfterCosts) && r.val.stress.upsideAfterCosts > 0; }).sort(byUp(function (r) { return r.val.stress.upsideAfterCosts; }));
+    var noCosts = below.filter(function (r) { return !afterCosts(r.val); }).length;
+    var CUTS = { below: below, costs: belowCosts, stress: belowStress, all: deep };
+    var rows = CUTS[valueState.show] || below;
     var sec = section('Researched in depth', 'Full records with a second analyst check: the ' + RANKED.length + ' companies on the catalyst list' + (nOwn ? ' and ' + nOwn + ' added by this screen' : '') + '. Figures use live prices when they are available, and your edits on company pages. The model does not charge corporate overhead or early research spending; where that removes the gap, the read says so.');
+    function names(list) { return list.map(function (r) { return r.c.ticker + ' (' + fmtSignedPct(r.val.stress.upsideAfterCosts * 100) + ')'; }).join(', '); }
+    var thin = belowBoth.length && belowBoth.every(function (r) { return r.val.stress.upsideAfterCosts < 0.1; });
+    if (below.length) sec.appendChild(h('p', { class: 'prose', text: 'Two harsher readings sit beside the gap. After costs takes off the spending the model leaves out and adds the shares the company will probably have to sell, where the record has an estimate. The stress test cuts the odds of approval by a third for every drug not yet approved and the commercial value of every drug by a quarter, and counts nothing for a drug before Phase 3. Of the ' + below.length + ' companies priced below rNPV, ' + belowCosts.length + (belowCosts.length === 1 ? ' stays' : ' stay') + ' below it after costs' + (noCosts ? ' (' + noCosts + (noCosts === 1 ? ' has' : ' have') + ' no cost estimate)' : '') + ' and ' + belowStress.length + ' under the stress test. With both applied, and the development of the dropped drugs still charged, ' + (belowBoth.length ? belowBoth.length + (belowBoth.length === 1 ? ' does' : ' do') + (belowBoth.length <= 12 ? ': ' + names(belowBoth) : '') : 'none does') + '.' + (thin ? ' A margin under 10% is inside the error of a cost estimate, so read ' + (belowBoth.length === 1 ? 'it' : 'these') + ' as at the line, not clear of it.' : '') }));
+    function cutBtn(key, label, n) { return h('button', { type: 'button', 'aria-pressed': String((CUTS[valueState.show] ? valueState.show : 'below') === key), 'data-fk': 'value:' + key, text: label + ' (' + n + ')', onclick: function () { valueState.show = key; rerender(viewValue); } }); }
     sec.appendChild(h('div', { class: 'bar' }, h('div', { class: 'seg', role: 'group', 'aria-label': 'Which companies' },
-      h('button', { type: 'button', 'aria-pressed': String(!valueState.all), 'data-fk': 'value:below', text: 'Below rNPV (' + below.length + ')', onclick: function () { valueState.all = false; rerender(viewValue); } }),
-      h('button', { type: 'button', 'aria-pressed': String(valueState.all), 'data-fk': 'value:all', text: 'All researched (' + deep.length + ')', onclick: function () { valueState.all = true; rerender(viewValue); } }))));
+      cutBtn('below', 'Below rNPV', below.length), cutBtn('costs', 'Below after costs', belowCosts.length), cutBtn('stress', 'Below under the stress test', belowStress.length), cutBtn('all', 'All researched', deep.length))));
     var tbody = h('tbody');
     rows.forEach(function (r, i) {
       var c = r.c, vc = c.valueCase;
@@ -1314,7 +1387,9 @@
           h('div', { class: 'l2', text: (c.list === 'value' ? 'Added by the value screen' : 'Catalyst list #' + c.rank) + (hasEdits(c.ticker) ? ' · edited' : '') })),
         h('td', { class: 'r num', text: fmtPrice(r.price) }),
         h('td', { class: 'r num', text: fmtPrice(r.val.perShare) }),
-        h('td', { class: 'r' }, delta(r.val.upside), afterSpending(r.val) != null ? h('div', { class: 'l2', text: fmtSignedPct(afterSpending(r.val) * 100) + ' after spending' }) : null),
+        h('td', { class: 'r' }, delta(r.val.upside)),
+        h('td', { class: 'r' }, costsCell(r.val)),
+        h('td', { class: 'r' }, stressCell(r.val)),
         h('td', { class: 'r num', text: fmtNetPct(r.netCashPct) }),
         h('td', { class: 'lead' }, r.lead ? [h('div', { class: 'l1', text: clip(r.lead.drug, 30) }), h('div', { class: 'l2', title: r.lead.indication, text: shortIndication(r.lead.indication) + (isNum(r.leadShare) ? ' · ' + fmtPct(r.leadShare * 100) + ' of drug value' : '') })] : '–'),
         h('td', null, assetTag(c.longTermAssets), has(assetLine(c.longTermAssets)) ? h('div', { class: 'l2', title: assetLine(c.longTermAssets), text: assetLine(c.longTermAssets, 30) }) : null),
@@ -1323,11 +1398,18 @@
         h('td', { class: 'when' }, r.next ? [h('div', { class: 'l1 nowrap' }, importanceDot(r.next.importance), splitLabel(r.next).main), h('div', { class: 'l2', title: r.next.event, text: clip(r.next.event, 70) })] : h('span', { class: 'muted', text: '–' })));
       tbody.appendChild(clickable(tr, '#/company/' + encodeURIComponent(c.ticker)));
     });
-    var head = h('tr', null, ['#', 'Company', 'Price', 'rNPV / share', 'vs price', 'Net cash', 'Value rests on', 'Long-term assets', 'Why it is priced here', 'Read', 'Next major catalyst'].map(function (t, i) {
-      return h('th', { scope: 'col', class: i === 0 ? 'rank' : (i >= 2 && i <= 5 ? 'r' : '') }, i === 5 ? h('span', { class: 'has-tip', 'data-tip': 'Cash less debt, as a share of market cap.', text: t }) : i === 7 ? h('span', { class: 'has-tip', 'data-tip': 'The assets graded as a ten-year holding, whatever the share price: Franchise, Solid, Unproven or Short-lived. The Method tab defines each.', text: t }) : i === 9 ? h('span', { class: 'has-tip', 'data-tip': 'The value screen\'s read after a deep dive. It judges the gap after corporate overhead and early research spending, which the "vs price" figure does not include. Catalyst-list companies priced more than 10% above the model were not given one.', text: t }) : t);
+    var head = h('tr', null, [
+      { t: '#', cls: 'rank' }, { t: 'Company' }, { t: 'Price', cls: 'r' }, { t: 'rNPV / share', cls: 'r' }, { t: 'vs price', cls: 'r' },
+      { t: 'After costs', cls: 'r', tip: COSTS_TIP }, { t: 'Stress test', cls: 'r', tip: STRESS_TIP },
+      { t: 'Net cash', cls: 'r', tip: 'Cash less debt, as a share of market cap.' }, { t: 'Value rests on' },
+      { t: 'Long-term assets', tip: 'The assets graded as a ten-year holding, whatever the share price: Franchise, Solid, Unproven or Short-lived. The Method tab defines each.' },
+      { t: 'Why it is priced here' },
+      { t: 'Read', tip: 'The value screen\'s read after a deep dive. It judges the gap after corporate overhead and early research spending, which the "vs price" figure does not include. Catalyst-list companies priced more than 10% above the model were not given one.' },
+      { t: 'Next major catalyst' }].map(function (k) {
+      return h('th', { scope: 'col', class: k.cls || '' }, k.tip ? h('span', { class: 'has-tip', 'data-tip': k.tip, text: k.t }) : k.t);
     }));
     if (rows.length) sec.appendChild(h('div', { class: 'table-wrap' }, h('table', { class: 'grid' }, h('thead', null, head), tbody)));
-    else sec.appendChild(h('p', { class: 'empty', text: 'No researched company is priced below the model value at these prices.' }));
+    else sec.appendChild(h('p', { class: 'empty', text: valueState.show === 'costs' ? 'No researched company is priced below its value after costs at these prices.' : valueState.show === 'stress' ? 'No researched company is priced below its stress-test value at these prices.' : 'No researched company is priced below the model value at these prices.' }));
     var chartEl = below.length > 1 ? h('div', { class: 'chart' }) : null;
     if (chartEl) sec.appendChild(chartEl);
     root.appendChild(sec);

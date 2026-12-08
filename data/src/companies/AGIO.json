@@ -894,5 +894,17 @@
   ],
   "checked": true
  },
- "_valueCaseDate": "2026-11-28"
+ "_valueCaseDate": "2026-11-28",
+ "spending": {
+  "date": "2026-12-08",
+  "checked": true,
+  "annualUSDm": 253,
+  "annualBasis": "Q3 2026 at an annual rate: revenue $221.5M and operating costs $530M including cost of sales, an operating loss of $309M a year ($77M a quarter). The costs include $66.7M a year of stock compensation, which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). At today's sales the model credits $69M a year of pre-tax profit on the two marketed uses and charges $125M of development in the next twelve months at its own risk weights ($70M to finish sickle cell and $55M on three earlier drugs; $174M before the weights), so it has the company losing $56M a year: about $253M a year is not charged. Along the model's own sales the gap rises to $274M in 2028, once the model has finished charging sickle cell, and falls to $187M a year by 2031 with the cost base flat (present value $942M); with costs growing 3% a year it is $293M in 2028 and $244M in 2031 ($1,053M). $253M a year is the level amount with the midpoint present value, about $996M or $15.96 a share. Without stock compensation the figure is $184M a year (about $724M, $11.61 a share). The record's own figures are $4 to $6 a share for overhead and early research through 2028 plus $8 to $11 for launch years, the second worked out without the model's stepped launch margin; this estimate covers both.",
+  "untilYear": 2031.9,
+  "untilBasis": "The gap is still open after five years in both cases, so the charge stops at the five-year limit used for these estimates; mitapivat's exclusivity is modelled to 2038.9. The cost base is held at the Q3 level or grown: the savings expected in 2027 from cutting over 100 R&D roles, the end of direct spending on tebapivat ($5.9M in Q3, still 96% of the first-half rate) and the 2028 non-GAAP profit goal are not assumed. Had the tebapivat spending stopped at the valuation date, the figure would be about $229M a year; the 10-Q also expects selling costs to rise, which is not assumed either.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Cash and securities were $907.0M at 30 Sep 2026 with no debt. On consensus losses cash is near $600M to $650M at the end of 2027, so the record sees no need to sell shares if the 2028 profit goal holds; it names an opportunistic raise of about $250M after a sickle cell approval as possible, which is not counted.",
+  "_method": "Worked out on 2026-12-08 by the rule in README, \"Stress test and value after costs\": the gap between operating costs, with stock compensation counted, and what the model charges, followed along the model's own sales with the cost base flat and growing 3% a year, midpoint taken. A skeptic checked it the same day; what changed is in _checkNote.",
+  "_checkNote": "I rebuilt the figure from the engine, the Q3 release and the 10-Q, counting stock pay. Every number checks. The first version was $166M. It counted sickle cell's $70M of development as charged every year; the model charges it once. It ignored the model's risk weights on three early drugs. It used a 10% cost of sales, not the reported 4.6%. Corrected: $253M. Main doubt: costs stay at the Q3 level, though R&D cuts are announced and the 10-Q expects selling costs to rise."
+ }
 }

@@ -703,5 +703,17 @@
   ],
   "checked": true
  },
- "_challenged": true
+ "_challenged": true,
+ "spending": {
+  "date": "2026-12-08",
+  "checked": true,
+  "annualUSDm": 58,
+  "annualBasis": "Q3 2026 at an annual rate: revenue $356M and costs of $323M (R&D $26.0M, SG&A $47.2M and cost of revenue $7.5M a quarter), an operating profit of $33M. The costs include $25.0M a year of share-based compensation ($6.2M in Q3), which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). The record also set the Zusduri margin with share-based pay inside SG&A. At today's sales the model credits $147M of pre-tax profit and charges $31M a year of development, so it has the company earning $115M: about $82M a year is not charged. Along the model's own sales the gap is $89M in 2027, $86M in 2028 and $34M in 2029 and closes in 2030 with the cost base flat (present value $192M), or $94M, $99M, $55M, $24M and $47M a year from 2027 to 2031 with costs growing 3% a year ($267M). $58M a year is the level amount with the midpoint present value, about $228M or $4.24 a share. Without share-based compensation the figure is $52M a year to the start of 2030 (about $139M, $2.58 a share). Q3 was the dearest quarter of 2026: operating expenses were $67.1M in Q1, $65.8M in Q2 and $73.2M in Q3, R&D included the UGN-103 filing fee, and the full-year guide of $260M to $270M implies at most $64.0M in Q4. On the nine-month average the figure would be $42M a year (about $165M), so on that count the estimate is high. Against that, the Phase 3 in high-risk disease that the model charges at $20M a year had not started, so its cost is not yet in the base; with it added the figure would be $79M a year (about $311M). The record's own skeptic counted 'about $285M of spending and working capital'; it is not used because the record does not split it and receivables alone rose $84M in nine months of 2026.",
+  "untilYear": 2031.9,
+  "untilBasis": "The gap closes in 2030 with the cost base flat, when the model's sales leave room in the margins for today's cost base, and is still open at the five-year limit with costs growing 3% a year, so the charge runs to the limit. Without share-based compensation it closes in 2030 in both cases.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Cash was $90.5M and the Q3 operating cash burn $15.2M, about five to six quarters. The record names the $50M second loan tranche (request by 30 Jun 2027) or at-the-market sales as possible next steps, in no order. No share sale is assumed; $50M of shares at $28.91 would add about 3.5% of basic shares (3.2% of the diluted count the engine uses).",
+  "_method": "Worked out on 2026-12-08 by the rule in README, \"Stress test and value after costs\": the gap between operating costs, with stock compensation counted, and what the model charges, followed along the model's own sales with the cost base flat and growing 3% a year, midpoint taken. The first version used the record's $285M; a skeptic checked it the same day and could not confirm that as a cost figure. What changed is in _checkNote.",
+  "_checkNote": "I checked the figures against the releases and the 10-Q and rebuilt the path from the engine, counting share pay. The first version charged $72M a year from the record's $285M. That mixes spending with working capital and gives no split. I used the rule's figure, with development charged as the engine does: $58M a year to late 2031. My main doubt is the cost base. Q3 was the dearest quarter of 2026 and guidance implies less in Q4. The unstarted high-risk Phase 3 would add to it."
+ }
 }

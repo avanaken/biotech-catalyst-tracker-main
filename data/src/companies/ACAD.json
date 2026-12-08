@@ -749,5 +749,17 @@
   ],
   "checked": true
  },
- "_challenged": true
+ "_challenged": true,
+ "spending": {
+  "date": "2026-12-08",
+  "checked": true,
+  "annualUSDm": 207,
+  "annualBasis": "Q3 2026 at an annual rate: revenue $1,369M and operating costs $1,082M, an operating profit of $287M (21% of revenue). The costs include $70M a year of stock compensation, which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). At today's sales the model credits $646M of pre-tax profit and charges $127M of development in the next twelve months at its own risk weights ($178M before the weights), so it has the company earning $519M: about $232M a year is not charged. Along the model's own sales the gap narrows to $137M in 2028 and widens again to $219M a year in 2030 and 2031 with the cost base flat, once the model has finished charging the Alzheimer's psychosis trial (present value $703M); with costs growing 3% a year it is $176M in 2028 and $333M in 2031 ($923M). $207M a year to Nuplazid's loss of exclusivity is the level amount with the midpoint present value, about $814M or $4.66 a share. Without stock compensation the figure is $135M a year (about $531M, $3.04 a share). The record's own skeptic put the value at about $21 a share against the model's $25.41 because selling and research costs run well above what the model charges; that is $4.41 a share, about $771M or $196M a year, which the first version used and which this estimate now exceeds by about 6%. The record's note gives the range as roughly $21 to $22, from a charge of about $100M a year capitalised. The figure assumes the cost base stays level when the Alzheimer's psychosis trial ends in late 2029; if it fell by that trial's cost, the figure would be $177M a year (about $696M). Q3 had the lowest selling and research costs of 2026 so far ($235.5M against $244.9M a quarter in the first half): with SG&A and R&D at the 2026 guidance midpoints ($675M and $332.5M) the figure would be $275M a year (about $1,081M), so the estimate is more likely low than high.",
+  "untilYear": 2031.7,
+  "untilBasis": "To the end of Nuplazid's exclusivity as modelled (2031.7); it is the largest product ($809M of $1,369M of sales) and the gap does not close before then in either case. The charge stops there, although Nuplazid's margin carries corporate overhead of about 14% of its sales ($113M a year) that loses its cover when generics arrive.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Cash of $976.4M, no debt and $146.3M of operating cash flow in nine months of 2026; the record sees no financing need in the next 18 months.",
+  "_method": "Worked out on 2026-12-08 by the rule in README, \"Stress test and value after costs\": the gap between operating costs, with stock compensation counted, and what the model charges, followed along the model's own sales with the cost base flat and growing 3% a year, midpoint taken. The first version used the figure the record's own skeptic implies ($196M a year), which the rule's figure exceeds once stock compensation is counted. A skeptic checked it the same day; what changed is in _checkNote.",
+  "_checkNote": "I rebuilt the figure from the Q3 release and the engine, counting stock pay. Every number checks. The first version used $196M a year, the top of the record's own range of $21 to $22 a share. The rule now gives $207M, because development is charged as the engine charges it and stops with the Alzheimer's trial in late 2029. The two agree within 6%. Main doubt: whether costs stay level once that trial ends. If they fall with it, the figure is $177M. At 2026 guidance it is $275M."
+ }
 }

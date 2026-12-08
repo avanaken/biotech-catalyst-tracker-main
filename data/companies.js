@@ -14484,7 +14484,16 @@ window.BT.companies = [
    ]
   },
   "gapCase": null,
-  "spending": null,
+  "spending": {
+   "date": "2026-12-08",
+   "checked": true,
+   "annualUSDm": 253,
+   "annualBasis": "Q3 2026 at an annual rate: revenue $221.5M and operating costs $530M including cost of sales, an operating loss of $309M a year ($77M a quarter). The costs include $66.7M a year of stock compensation, which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). At today's sales the model credits $69M a year of pre-tax profit on the two marketed uses and charges $125M of development in the next twelve months at its own risk weights ($70M to finish sickle cell and $55M on three earlier drugs; $174M before the weights), so it has the company losing $56M a year: about $253M a year is not charged. Along the model's own sales the gap rises to $274M in 2028, once the model has finished charging sickle cell, and falls to $187M a year by 2031 with the cost base flat (present value $942M); with costs growing 3% a year it is $293M in 2028 and $244M in 2031 ($1,053M). $253M a year is the level amount with the midpoint present value, about $996M or $15.96 a share. Without stock compensation the figure is $184M a year (about $724M, $11.61 a share). The record's own figures are $4 to $6 a share for overhead and early research through 2028 plus $8 to $11 for launch years, the second worked out without the model's stepped launch margin; this estimate covers both.",
+   "untilYear": 2031.9,
+   "untilBasis": "The gap is still open after five years in both cases, so the charge stops at the five-year limit used for these estimates; mitapivat's exclusivity is modelled to 2038.9. The cost base is held at the Q3 level or grown: the savings expected in 2027 from cutting over 100 R&D roles, the end of direct spending on tebapivat ($5.9M in Q3, still 96% of the first-half rate) and the 2028 non-GAAP profit goal are not assumed. Had the tebapivat spending stopped at the valuation date, the figure would be about $229M a year; the 10-Q also expects selling costs to rise, which is not assumed either.",
+   "raiseUSDm": 0,
+   "raiseBasis": "Cash and securities were $907.0M at 30 Sep 2026 with no debt. On consensus losses cash is near $600M to $650M at the end of 2027, so the record sees no need to sell shares if the 2028 profit goal holds; it names an opportunistic raise of about $250M after a sickle cell approval as possible, which is not counted."
+  },
   "pipelinePromise": null,
   "ticker": "AGIO",
   "name": "Agios Pharmaceuticals, Inc.",
@@ -16378,7 +16387,16 @@ window.BT.companies = [
    ]
   },
   "gapCase": null,
-  "spending": null,
+  "spending": {
+   "date": "2026-12-08",
+   "checked": true,
+   "annualUSDm": 250,
+   "annualBasis": "The record's own estimate is used: $200M to $300M a year of corporate overhead and early research the model does not charge, for five to eight years, $25 to $52 a share and about $35 at the center. $250M a year to mid-2032 has a present value of about $1,087M, $35.13 a share. It counts stock compensation as a cost, as the reported cost lines do. Cross-check by the rule on Q3 2026 at an annual rate: revenue $1,725M and operating costs $1,501M including cost of sales, an operating profit of $224M ($380M before $156M a year of stock compensation). At today's sales the model credits $718M of pre-tax profit and charges $170M of development in the next twelve months at its own risk weights ($273M before the weights), so it has the company earning about $547M: about $323M a year is not charged today, $168M without stock compensation. Held flat or grown 3% a year against the model's fast-rising sales, that cost base is covered by 2030 at the latest, and the present value is about $589M ($19 a share), or $277M without stock compensation ($9). Costs at a company whose sales are growing this fast are unlikely to stay flat: selling cost grew 27% in the year to Q3 2026 and the company expects it to keep rising. On the record's own cost structure (SG&A rising with sales to 39% of peak sales, other costs flat) the gap is worth about $1,399M over five years ($45 a share), or $786M without stock compensation ($25), and about $862M ($28) if that 39% also has to cover research. The record's figure lies between the two readings and above the rule's, so it is kept. It is the same as SG&A growing about 9.5% a year, or about 15% a year if stock compensation is left out. Not in the figure: licence payments, $79M in nine months of 2026.",
+   "untilYear": 2032.6,
+   "untilBasis": "5.7 years from the valuation date, inside the record's five to eight years, chosen so that $250M a year gives the record's central $35 a share.",
+   "raiseUSDm": 0,
+   "raiseBasis": "Cash and securities were $961M at 30 Sep 2026 against a $350M term loan due 2030, and operating cash use was $23.6M in nine months; the record sees no near-term need."
+  },
   "pipelinePromise": null,
   "ticker": "MDGL",
   "name": "Madrigal Pharmaceuticals, Inc.",
@@ -21556,7 +21574,16 @@ window.BT.companies = [
    ]
   },
   "gapCase": null,
-  "spending": null,
+  "spending": {
+   "date": "2026-12-08",
+   "checked": true,
+   "annualUSDm": 207,
+   "annualBasis": "Q3 2026 at an annual rate: revenue $1,369M and operating costs $1,082M, an operating profit of $287M (21% of revenue). The costs include $70M a year of stock compensation, which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). At today's sales the model credits $646M of pre-tax profit and charges $127M of development in the next twelve months at its own risk weights ($178M before the weights), so it has the company earning $519M: about $232M a year is not charged. Along the model's own sales the gap narrows to $137M in 2028 and widens again to $219M a year in 2030 and 2031 with the cost base flat, once the model has finished charging the Alzheimer's psychosis trial (present value $703M); with costs growing 3% a year it is $176M in 2028 and $333M in 2031 ($923M). $207M a year to Nuplazid's loss of exclusivity is the level amount with the midpoint present value, about $814M or $4.66 a share. Without stock compensation the figure is $135M a year (about $531M, $3.04 a share). The record's own skeptic put the value at about $21 a share against the model's $25.41 because selling and research costs run well above what the model charges; that is $4.41 a share, about $771M or $196M a year, which the first version used and which this estimate now exceeds by about 6%. The record's note gives the range as roughly $21 to $22, from a charge of about $100M a year capitalised. The figure assumes the cost base stays level when the Alzheimer's psychosis trial ends in late 2029; if it fell by that trial's cost, the figure would be $177M a year (about $696M). Q3 had the lowest selling and research costs of 2026 so far ($235.5M against $244.9M a quarter in the first half): with SG&A and R&D at the 2026 guidance midpoints ($675M and $332.5M) the figure would be $275M a year (about $1,081M), so the estimate is more likely low than high.",
+   "untilYear": 2031.7,
+   "untilBasis": "To the end of Nuplazid's exclusivity as modelled (2031.7); it is the largest product ($809M of $1,369M of sales) and the gap does not close before then in either case. The charge stops there, although Nuplazid's margin carries corporate overhead of about 14% of its sales ($113M a year) that loses its cover when generics arrive.",
+   "raiseUSDm": 0,
+   "raiseBasis": "Cash of $976.4M, no debt and $146.3M of operating cash flow in nine months of 2026; the record sees no financing need in the next 18 months."
+  },
   "pipelinePromise": null,
   "ticker": "ACAD",
   "name": "ACADIA Pharmaceuticals Inc.",
@@ -27519,7 +27546,16 @@ window.BT.companies = [
    ]
   },
   "gapCase": null,
-  "spending": null,
+  "spending": {
+   "date": "2026-12-08",
+   "checked": true,
+   "annualUSDm": 165,
+   "annualBasis": "Q3 2026 at an annual rate: revenue $576M and operating costs $538M including cost of sales, an operating profit of $38M; SG&A is $99.6M a quarter, 69% of sales, and management has pushed operating leverage out to late 2027 or 2028. The costs include $49.4M a year of stock compensation ($12.4M in Q3), which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). At today's sales the model credits $317M of pre-tax profit (a 55% margin) and charges $38M a year of development at its own risk weights ($79M before the weights), so it has the company earning $279M: about $241M a year is not charged. Along the model's own sales the gap falls to $44M a year in 2031 with the cost base flat (present value $606M) and to $106M with costs growing 3% a year ($734M). $165M a year is the level amount with the midpoint present value, about $670M or $4.73 a share. Without stock compensation the figure is $114M a year (about $463M, $3.27 a share). A Phase 3 that began on 30 October is barely in Q3 costs; if none of it is, the figure is $175M a year (about $711M). Awards granted in the first nine months of 2026 were worth $101M at grant, against $49.4M a year of stock compensation expensed, so this part of the cost base is more likely to rise than fall; charged at that grant pace the figure would be about $219M a year (about $890M).",
+   "untilYear": 2031.9,
+   "untilBasis": "Five years, the limit used for these estimates: the gap is still open in 2031 in both cases, at $44M a year with the cost base flat and $106M with costs growing 3% a year. Zoryve's exclusivity is modelled to 2039. The model's 2027 sales ($619M) are below the Q4 2026 run-rate that guidance implies ($624M to $664M), so the gap may narrow sooner than this; against that, there is no 2027 cost guidance and management has deferred operating leverage.",
+   "raiseUSDm": 0,
+   "raiseBasis": "Operating cash flow is positive ($18.9M in Q3 2026, $33.8M for nine months) and cash is $259.8M against about $119M of debt and notes; the record sees no need. The $200M at-the-market program is the only financing tool in view and is not counted."
+  },
   "pipelinePromise": null,
   "ticker": "ARQT",
   "name": "Arcutis Biotherapeutics Inc.",
@@ -37785,7 +37821,16 @@ window.BT.companies = [
    ]
   },
   "gapCase": null,
-  "spending": null,
+  "spending": {
+   "date": "2026-12-08",
+   "checked": true,
+   "annualUSDm": 100,
+   "annualBasis": "The record's own figure is used: about $100M a year of early-pipeline research and corporate cost outside the drug lines (the antibody conjugate platform, HMPL-760, the surufatinib pancreatic trial), which it capitalizes at about $400M. $100M a year to 2032 has that present value ($400M, $2.27 per ADS) and takes the model's $14.29 per ADS to about $12.02; the record's own $12.3 started from its hand value of $14.6. Research outside the modelled drugs alone runs at about $119M a year (first-half R&D of $78.8M doubled, less the $38.8M the model charges), and the company plans to accelerate it. Cross-check by the rule: first-half 2026 operating expenses were $277.4M (cost of revenue $152.2M, R&D $78.8M, selling and administrative $46.5M) and the trailing operating loss is about $35M a year. The half-year itself shows a $0.9M operating profit, which includes an $18.1M one-off milestone from Lilly; without it the loss is about $34M a year. These costs include share-based compensation, which was $15.3M in 2025; the half-year figure is not in the release. At today's sales the model credits $126M of pre-tax profit and charges $39M of development in the next twelve months, so it has the company earning $87M: about $122M a year is not charged today, about $107M without share-based compensation. Along the model's own sales the gap falls to $43M a year by 2031 with the cost base flat (present value $338M) and to $73M with research and selling costs growing 3% a year ($397M), midpoint $367M; without share-based compensation the midpoint is $307M. The record's larger figure is kept.",
+   "untilYear": 2032,
+   "untilBasis": "5.1 years from the valuation date, the period over which $100M a year has the record's $400M present value (the record gives no period); fruquintinib's exclusivity is modelled to 2032.",
+   "raiseUSDm": 0,
+   "raiseBasis": "Cash is about $1,485M against $94.5M of bank debt and first-half 2026 operating cash flow was +$12.2M; the record sees no need to sell shares."
+  },
   "pipelinePromise": null,
   "ticker": "HCM",
   "name": "HUTCHMED (China) Limited",
@@ -41067,7 +41112,16 @@ window.BT.companies = [
    ]
   },
   "gapCase": null,
-  "spending": null,
+  "spending": {
+   "date": "2026-12-08",
+   "checked": true,
+   "annualUSDm": 41,
+   "annualBasis": "Q3 2026 at an annual rate: revenue $438M (gross royalties $58.1M, product sales $49.4M and licence and other revenue $2.0M a quarter) and costs of $229M (cost of products sold $15.0M, SG&A $37.0M and R&D $5.2M a quarter), an operating profit of about $209M a year. That is before $10.2M a quarter of amortization of acquired rights and capitalised fees, which is left out; reported income from operations after it was $42.2M in Q3 and $131.2M in nine months. The costs include $14.7M a year of stock compensation, which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). At today's sales the model credits $285M a year of pre-tax profit ($209M of it GSK royalties) and charges $35M of development in all, within the next twelve months ($10M Xacduro, $20M Zevtera, $5M Xerava), so it has the company earning $250M: about $40M a year is not charged. It comes from SG&A of $37M a quarter against $49M of product sales; the split between head office and the hospital business is not disclosed. SG&A rose each quarter of 2026 ($32.4M, $34.6M, $37.0M), so on that count the estimate is more likely low than high; each further $1M a quarter adds about $4M a year. Along the model's own sales, with cost of sales at 25% of added Xacduro, Giapreza and Xerava sales (50% for Zevtera, 15% for Nuzolvence) and the cost base flat, the gap is $44M in 2027, when the model still charges $28M of the $35M, $52M in 2028 once it has finished, and $18M a year by 2030 (present value $125M); with costs growing 3% a year it is $46M, $59M and $35M ($157M). $41M a year is the level amount with the midpoint present value, about $142M or $1.97 a share. Without stock compensation the figure is $26M a year (about $90M, $1.25 a share). Stock compensation is rising: $11.0M in the first nine months of 2026 against $6.9M a year earlier. The 10-Q has no table of awards granted to set against that expense; at twice the Q3 rate the figure would be $56M a year (about $193M). Not included: cash put into Armata and other holdings. The record names $55M in Q2 2026 and $100M or more for Armata's Phase 3 as a risk; these are investments, not running costs. The value of $21 to $22 a share from the record's own skeptic also assumes the royalties end about 2029, which is a model input and not a cost.",
+   "untilYear": 2031,
+   "untilBasis": "To the end of the GSK royalties as modelled (2031), the largest source of profit. The gap narrows after 2028 as Xacduro, Giapreza and Nuzolvence grow: by 2030 it is $18M a year with the cost base flat and $35M a year with costs growing 3%.",
+   "raiseUSDm": 0,
+   "raiseBasis": "Cash of $581M covers the $261M convertible due 2028 and nine-month operating cash flow was +$129M, so the record assumes no share sale; funding Armata would use Innoviva's cash."
+  },
   "pipelinePromise": null,
   "ticker": "INVA",
   "name": "Innoviva, Inc.",
@@ -50189,7 +50243,16 @@ window.BT.companies = [
    ]
   },
   "gapCase": null,
-  "spending": null,
+  "spending": {
+   "date": "2026-12-08",
+   "checked": true,
+   "annualUSDm": 172,
+   "annualBasis": "Q3 2026 at an annual rate: revenue $407.5M and operating costs $416.2M including cost of sales, an operating loss of about $9M a year; SG&A alone is $61.4M a quarter after the Furoscix purchase. The costs include $20.6M a year of amortization of acquired intangibles, which is left out, and are net of a $1.6M currency gain; without those two items costs are $397.2M and the operating profit is $10M. They also include $25.8M a year of stock compensation, which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). At today's sales the model credits $246M of pre-tax profit ($182M from Tyvaso DPI royalties and supply, $36M Furoscix, $27M Afrezza) and charges $22M a year of development at its own risk weight ($41M before the weight), so it has the company earning $224M: about $213M a year is not charged. Along the model's own sales the gap falls to $99M a year by 2031 with the cost base flat (present value $639M) and to $139M with costs growing 3% a year ($718M). $172M a year is the level amount with the midpoint present value, about $677M or $1.96 a share. Without stock compensation the figure is $146M a year (about $575M, $1.66 a share).",
+   "untilYear": 2031.9,
+   "untilBasis": "The gap is still open after five years in both cases, so the charge stops at the five-year limit used for these estimates; the Tyvaso DPI income is modelled to 2042.",
+   "raiseUSDm": 140,
+   "raiseBasis": "Cash was $96.6M against a $40M minimum in the loan terms, with about $19.5M of underlying cash use in Q3. The record puts the next financing need in 2027 and expects dilution of 5% to 15%, which is $75M to $200M on the 321.6M basic shares; the midpoint, about $140M, is used here. It lists a $50M loan commitment, the at-the-market program and a placement without ranking them. The $325M term loan falls due on 6 Aug 2030, inside the period, and is not in the raise: the model already deducts the debt and a refinancing is likelier than new shares."
+  },
   "pipelinePromise": null,
   "ticker": "MNKD",
   "name": "MannKind Corporation",
@@ -54723,7 +54786,16 @@ window.BT.companies = [
    ]
   },
   "gapCase": null,
-  "spending": null,
+  "spending": {
+   "date": "2026-12-08",
+   "checked": true,
+   "annualUSDm": 50,
+   "annualBasis": "The record's own figure is used: about $50M a year of research and corporate cost outside the Yartemlea margin (all R&D is $16.1M a quarter, part of it Yartemlea studies the margin allows for), which the record's draft valued at $100M to $200M and its verdict carries as $1 to $2 a share. $50M a year to mid-2030 has a present value of about $151M, $1.70 a share, the middle of that range. It counts stock compensation as a cost, as the reported cost lines do. Cross-check by the rule on Q3 2026 at an annual rate: revenue $143.7M and operating costs $125.7M, an operating profit of $18M ($30M before $12M a year of stock compensation). The model credits only $34.5M at today's sales because it gives a launch-year drug 40% of its full margin, so the gap today is about $16M a year, $4.5M without stock compensation, and with the cost base flat or growing 3% a year it closes between 2028 and 2030 (present value about $19M, or $4M without stock compensation). That low figure needs selling cost to stay near today's level while sales triple. If R&D and SG&A instead rise in line with sales to the cost structure the record's margin note assumes at peak, the gap is $16M now, $24M in 2027, $29M in 2028 and $43M to $52M a year from 2029, worth about $145M over five years, or $98M without stock compensation ($4.5M now, $12M in 2027, $17M in 2028, $31M to $40M a year from 2029), so the record's larger figure is kept. $50M a year from today overstates 2027 and 2028, when the stepped launch margin leaves room for most of it, and stopping in mid-2030 leaves out later years; the two roughly offset. With costs growing 10% a year the figure would be about $81M, or $23M without stock compensation, so this is the upper half of the range.",
+   "untilYear": 2030.5,
+   "untilBasis": "Mid-2030 is where $50M a year reaches the middle of the record's $100M to $200M range. On the record's own cost structure the gap is still about $43M a year in 2031 ($31M without stock compensation), so the same value can be stated as $37M a year to the five-year limit.",
+   "raiseUSDm": 0,
+   "raiseBasis": "Cash was $95.3M, operating cash flow was +$13.3M in Q3 (+$2.9M over nine months, and about -$12M after $14.5M of OMIDRIA principal passed to DRI), and the $150M at-the-market program went unused in 2026; the record treats runway as no constraint at current sales."
+  },
   "pipelinePromise": null,
   "ticker": "OMER",
   "name": "Omeros Corporation",
@@ -55925,7 +55997,16 @@ window.BT.companies = [
    ]
   },
   "gapCase": null,
-  "spending": null,
+  "spending": {
+   "date": "2026-12-08",
+   "checked": true,
+   "annualUSDm": 0,
+   "annualBasis": "No uncharged spending is found. Q3 2026 at an annual rate: revenue $296.6M and operating costs $142.0M including cost of products, an operating profit of $154.6M (52% of revenue). At today's sales the model credits $105M of pre-tax profit, because it gives a drug in its first full year three-fifths of its full 60% margin, and charges $9.5M a year of development at its own risk weight ($21M before the weight), so it has the company earning $96M, about $59M a year less than it reports. At the model's later sales ($344M in 2027, $600M at peak) its margin leaves at least $34M a year more room for costs than today's cost base needs in every year to 2031, with that base flat or growing 3% a year. Stock compensation is counted in these costs; leaving it out would only widen the room. The risk here is to sales, not to costs: the record's reasons for the low price are a competitor and slowing growth.",
+   "untilYear": 2026.9,
+   "untilBasis": "Nothing is charged, so the date is the valuation date.",
+   "raiseUSDm": 0,
+   "raiseBasis": "Cash is only $51.0M against a $100M loan, but operating cash flow was +$11.9M in Q3 and a $96.5M receivable is due to convert to cash; no raise is scheduled and a $25M loan tranche is available to 29 Jun 2027. If collections slip, a $100M raise at $4.69 would add about 21M shares (6% of basic shares); it is not counted."
+  },
   "pipelinePromise": null,
   "ticker": "PGEN",
   "name": "Precigen, Inc.",
@@ -57321,7 +57402,16 @@ window.BT.companies = [
    ]
   },
   "gapCase": null,
-  "spending": null,
+  "spending": {
+   "date": "2026-12-08",
+   "checked": true,
+   "annualUSDm": 62,
+   "annualBasis": "Q3 2026 at an annual rate: revenue $338.9M and costs of about $339M (operating expenses $66.4M a quarter plus cost of revenue of $18.4M, 21.7% of sales), an operating result of about zero; the nine-month operating loss was $19.5M. The costs include $23.7M a year of stock compensation ($5.9M in Q3), which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). At today's sales the model credits $153M of pre-tax profit (a 45% margin) and charges $23M a year of development ($13M on as-needed dosing in non-erosive reflux disease and $10M on eosinophilic esophagitis, whose Phase 2 cost carries a risk weight of 67.5%), so it has the company earning $130M: all of it, about $130M a year, is not charged. Along the model's own sales the gap is $106M in 2027 and $50M in 2028 and closes in 2029 with the cost base flat (present value $155M), or $111M, $62M and $8M with costs growing 3% a year, closing in 2030 ($176M). $62M a year to the start of 2030 is the level amount with the midpoint present value, about $165M or $1.86 a share. Without stock compensation the gap closes in 2029 in both cases and the figure is $62M a year to the start of 2029 (about $117M, $1.32 a share). The 10% revenue interest is not part of this; the model counts it as debt.",
+   "untilYear": 2030,
+   "untilBasis": "The gap closes in 2029 with the cost base flat and in 2030 with costs growing 3% a year, when the model's sales leave room in the 45% margin for today's cost base. That depends on sales growing as modelled; the record notes that 2026 guidance was cut. The estimate is more likely low than high: the model's own margin assumes operating costs of about $330M at peak sales against $242M a year today excluding stock compensation ($266M with it); if they rose with sales to that level, the present value would be about $207M.",
+   "raiseUSDm": 100,
+   "raiseBasis": "The record expects a refinancing or a share sale in 2027 to 2028: $184.6M of cash against a $119.3M covenant hold that rises in 2027 and 2028, $52.5M of loan repayments in 2028, a revenue-interest top-up the record estimates at about $135M by 31 Dec 2028 and a loan due 1 Feb 2029. Its example is $100M of shares, about 17.7M at $5.645 (22% of basic shares), which is used here. Management says in the Q3 release that cash and operating cash flow will cover all debt without new debt or equity, and the record allows for a refinancing in place of shares, so the sale may not happen; in the engine the sale adds 13 cents to the value after costs and 63 cents to the stress reading, because the shares are sold at $5.645, above both."
+  },
   "pipelinePromise": null,
   "ticker": "PHAT",
   "name": "Phathom Pharmaceuticals Inc.",
@@ -65057,7 +65147,16 @@ window.BT.companies = [
    ]
   },
   "gapCase": null,
-  "spending": null,
+  "spending": {
+   "date": "2026-12-08",
+   "checked": true,
+   "annualUSDm": 152,
+   "annualBasis": "Q3 2026 at an annual rate, with Alkeus, bought 26 days before the quarter ended, left out of both sides. Revenue is $778M. Operating costs are $797M including cost of sales and excluding the $632.2M charge for acquired research, $26.9M of other one-off Alkeus costs and a $1.6M gain on contingent consideration. From that comes out the rest of what the quarter holds for Alkeus, $5.0M of running costs ($20M a year) and $11.5M of stock awards tied to the purchase ($46M a year), which leaves $731M and an operating profit of about $47M. The other $62.9M a year of stock compensation is in those costs, which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). On the model's side the gildeuretinol charge is left out as well: the quarter holds 26 days of its costs while the model charges it $59.5M a year, and $81M of its $256M budget is milestones and awards, not running cost. At today's sales the model credits $428M of pre-tax profit (a 55% margin) and charges $36M a year of development on the other three programmes at its own risk weights ($68M before the weights), so it has the company earning $392M: about $345M a year is not charged. Along the model's own sales the gap is $298M in 2027, $189M in 2028 and $66M in 2029 and closes in 2030 with the cost base flat (present value $527M), or $309M, $220M, $117M, $50M and $60M a year from 2027 to 2031 with costs growing 3% a year ($672M). $152M a year is the level amount with the midpoint present value, about $598M or $10.82 a share. Without stock compensation the gap is closed by 2030 in both cases and the figure is $148M a year to the start of 2030 (about $395M, $7.14 a share). Awards granted in the first nine months of 2026 were worth about $64M at grant, about level with the $62.9M a year expensed outside Alkeus; the options in that sum are valued by the skeptic, because the 10-Q gives only the inputs. The Alkeus awards still to be expensed ($39.9M) come due only on approval and first sale; if awards did recur at the Q3 rate the figure would be $196M a year (about $771M). Guidance reported second-hand points to Q4 costs well above the Q3 rate (SG&A of $150M to $165M and R&D of $42M to $57M, with a full quarter of Alkeus); at its midpoint, with gildeuretinol charged at its $175M running cost, the figure would be about $270M a year (about $1,063M) with nothing taken out, or about $222M (about $874M) if Q4 holds Alkeus awards at their Q3 amount and they are left out as above. Under the 10-Q the remaining Alkeus awards are expensed only once approval or first sale is probable, so Q4 probably holds none and the higher figure is the likelier; the estimate is more likely low than high. The record's own remark, 'perhaps $100-200M of present value', has no arithmetic behind it.",
+   "untilYear": 2031.9,
+   "untilBasis": "The gap closes in 2030 with the cost base flat, when the model's sales leave room in the 55% margin for today's cost base, and is still open at the five-year limit with costs growing 3% a year, so the charge runs to the limit; Xdemvy's exclusivity is modelled to 2038. Without stock compensation the gap is closed by 2030 in both cases.",
+   "raiseUSDm": 0,
+   "raiseBasis": "Cash and securities were $309.6M against a $75M term loan, and the Q3 operating loss was about $30M before the acquired-research charge and about $5M without the other one-off Alkeus costs, so cover is not a constraint; the record sees no need near term. A $150M to $200M raise for the gildeuretinol Phase 3 is named as possible and is not counted."
+  },
   "pipelinePromise": null,
   "ticker": "TARS",
   "name": "Tarsus Pharmaceuticals Inc.",
@@ -68302,7 +68401,16 @@ window.BT.companies = [
    ]
   },
   "gapCase": null,
-  "spending": null,
+  "spending": {
+   "date": "2026-12-08",
+   "checked": true,
+   "annualUSDm": 58,
+   "annualBasis": "Q3 2026 at an annual rate: revenue $356M and costs of $323M (R&D $26.0M, SG&A $47.2M and cost of revenue $7.5M a quarter), an operating profit of $33M. The costs include $25.0M a year of share-based compensation ($6.2M in Q3), which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). The record also set the Zusduri margin with share-based pay inside SG&A. At today's sales the model credits $147M of pre-tax profit and charges $31M a year of development, so it has the company earning $115M: about $82M a year is not charged. Along the model's own sales the gap is $89M in 2027, $86M in 2028 and $34M in 2029 and closes in 2030 with the cost base flat (present value $192M), or $94M, $99M, $55M, $24M and $47M a year from 2027 to 2031 with costs growing 3% a year ($267M). $58M a year is the level amount with the midpoint present value, about $228M or $4.24 a share. Without share-based compensation the figure is $52M a year to the start of 2030 (about $139M, $2.58 a share). Q3 was the dearest quarter of 2026: operating expenses were $67.1M in Q1, $65.8M in Q2 and $73.2M in Q3, R&D included the UGN-103 filing fee, and the full-year guide of $260M to $270M implies at most $64.0M in Q4. On the nine-month average the figure would be $42M a year (about $165M), so on that count the estimate is high. Against that, the Phase 3 in high-risk disease that the model charges at $20M a year had not started, so its cost is not yet in the base; with it added the figure would be $79M a year (about $311M). The record's own skeptic counted 'about $285M of spending and working capital'; it is not used because the record does not split it and receivables alone rose $84M in nine months of 2026.",
+   "untilYear": 2031.9,
+   "untilBasis": "The gap closes in 2030 with the cost base flat, when the model's sales leave room in the margins for today's cost base, and is still open at the five-year limit with costs growing 3% a year, so the charge runs to the limit. Without share-based compensation it closes in 2030 in both cases.",
+   "raiseUSDm": 0,
+   "raiseBasis": "Cash was $90.5M and the Q3 operating cash burn $15.2M, about five to six quarters. The record names the $50M second loan tranche (request by 30 Jun 2027) or at-the-market sales as possible next steps, in no order. No share sale is assumed; $50M of shares at $28.91 would add about 3.5% of basic shares (3.2% of the diluted count the engine uses)."
+  },
   "pipelinePromise": null,
   "ticker": "URGN",
   "name": "UroGen Pharma Ltd.",
@@ -74938,7 +75046,16 @@ window.BT.companies = [
    ]
   },
   "gapCase": null,
-  "spending": null,
+  "spending": {
+   "date": "2026-12-08",
+   "checked": true,
+   "annualUSDm": 14,
+   "annualBasis": "Two parts. First, the running gap, about $40M of present value. Q3 2026 at an annual rate: revenue $151.0M and operating income $46.3M. The costs include $10.7M a year of stock compensation, which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). They also include $1.3M a year of amortization of the $6.0M approval milestone paid to XOMA, which stays in, as licence amortization does in the other estimates; without it the figure would be $13M a year (about $53M). The revenue includes $14.4M a year of early-access reimbursement in France and a few territories outside Europe, which the model gives no value and which is assumed to stop from 2027 after the final negative CHMP opinion of 13 Nov 2026 (it was $3.6M in Q3; the company's 13 Nov release says current patients are still supplied, and with that revenue kept the running gap is only about $6M). At today's sales the model credits $60M of pre-tax profit (Miplyffa at four-fifths of its full 55% margin) and charges $17.5M of development in the next twelve months, so it has the company earning $43M against a profit of $46.3M: nothing is uncharged today. A gap opens in 2027, when the full margin applies and the early-access revenue is gone. On the record's own cost assumption (SG&A rising from $76.5M to the $90M its margin note uses as Miplyffa reaches $250M of sales) it is $20M in 2027, $12M in 2028 and $1M in 2029 and closes in 2030 with the rest of the cost base flat (present value $30M, net of a $1M surplus in December 2026), or $22M in 2027, $16M in 2028 and $6M to $9M a year from 2029 if the cost base, nearly all SG&A, also grows 3% a year ($50M). Second, two liabilities that are in neither the model's debt nor its costs: a $14.8M reserve for early-access rebates the company expects to repay in France (its estimate at 30 Sep 2026) and a $1.7M contingent value right, $16.5M together at face value. They belong in the model's debt and are charged here until they are there. $14M a year to the five-year limit has the present value of both parts, about $57M or $0.92 a share; the two cases give $46M and $66M in all ($0.75 and $1.08 a share). Without stock compensation the running gap is $8M to $12M of present value and the total about $27M ($0.44 a share). Stock compensation was level with a year earlier ($8.7M against $8.4M for nine months); the 10-Q has no table of awards granted to set against it. The record's own allowance of about $75M is not used: the record lists it as an unresolved estimate, the Miplyffa margin already carries the company's SG&A, and $75M would need costs to grow about 10% a year with no early-access revenue.",
+   "untilYear": 2031.9,
+   "untilBasis": "The running gap closes in 2030 with the rest of the cost base flat and is still open at the five-year limit if it grows 3% a year, so the charge runs to the limit. The two liabilities are charged in the same period at face value; the 10-Q gives no payment date for the rebate reserve, and the long-term rebate liability on its balance sheet is the same $14.8M. Miplyffa's exclusivity is modelled to 2033.",
+   "raiseUSDm": 0,
+   "raiseBasis": "Cash and investments were $270.9M at 30 Sep 2026 with no debt, and nine-month operating cash flow was +$33.2M; the record finds no financing need, though it notes that the Q3 release dropped the phrase about independence from the capital markets. The $75M at-the-market program was unused."
+  },
   "pipelinePromise": null,
   "ticker": "ZVRA",
   "name": "Zevra Therapeutics, Inc.",

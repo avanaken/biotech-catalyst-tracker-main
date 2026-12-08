@@ -12,6 +12,15 @@
  *   rNPV          = P(approval) x (PV of profits + PV of partner milestones)
  *                   - risk-weighted PV of remaining development cost
  * Company sum-of-parts = sum of asset rNPVs + cash - debt + other assets.
+ *
+ * Two harsher readings of the same sum, per company (README, "Stress test and value after costs"):
+ *   after costs   = the sum less the spending the drug-by-drug model leaves out, with the shares
+ *                   the company will probably have to sell (company.spending, or the figure
+ *                   researched in a gap-closing case)
+ *   stress test   = odds of approval cut by a third for drugs not yet approved, the commercial
+ *                   value of every drug cut by a quarter, nothing for a drug before Phase 3
+ *   both together = the stress test less the same costs, and less the development the sum sets
+ *                   against the drugs before Phase 3 (dropped with them, but still paid)
  */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory();
@@ -128,6 +137,16 @@
     return clamp(num(a.pos && a.pos.approvalPct) / 100, 0, 1);
   }
 
+  // Stress test: the same sum of the parts on harsher inputs. Odds of approval are cut by a third for a drug not yet approved, the
+  // commercial value of every drug (profits and partner milestones) by a quarter, and a drug before Phase 3 counts for nothing:
+  // neither its value nor its remaining development cost. Cash, debt and other assets are left as they are.
+  var STRESS = { oddsFactor: 2 / 3, valueFactor: 0.75, firstStage: 'Phase 3' };
+  function stressedRNPV(stage, v, s) {
+    if (STAGES.indexOf(stage) < STAGES.indexOf(s.firstStage)) return 0;
+    var loa = stage === 'Approved' ? 1 : clamp(v.loa * s.oddsFactor, 0, 1);
+    return loa * s.valueFactor * (v.pvCommercial + v.pvMilestones) - devRiskWeight(stage, loa) * v.pvDevCost;
+  }
+
   function valueAsset(a, opts) {
     var o = Object.assign({}, DEFAULTS, opts || {});
     var r = num(o.discountRate, 0.12);
@@ -206,6 +225,7 @@
 
   // opts.discountRate (decimal) overrides the company rate.
   // opts.overrides = { [assetId]: { peakSalesUSDm, approvalPct, nextCatalystPct } }
+  // opts.stress = { oddsFactor, valueFactor, firstStage } replaces any of the stress-test settings.
   function valueCompany(company, opts) {
     var o = opts || {};
     var r = o.discountRate != null ? o.discountRate : discountRateFor(company);
@@ -260,6 +280,33 @@
         dilution: newShares / shares, equityAfter: equityAfter, perShareAfter: perShareAfter, upsideAfter: price ? perShareAfter / price - 1 : null
       };
     }
+    // Value after costs: from the spending inputs when the record has them, so that it moves with the model; otherwise the figure a
+    // gap-closing case worked out by hand (company.gapCase.valueAfterCosts, fixed at the date of the case). Null when the record has neither.
+    var gc = company.gapCase, vac = gc && gc.valueAfterCosts != null && isFinite(Number(gc.valueAfterCosts)) ? Number(gc.valueAfterCosts) : null;
+    var costs = null;
+    if (sp) costs = { basis: 'spending', perShare: sp.perShareAfter };
+    else if (vac != null && perShare != null) costs = { basis: 'gapCase', perShare: vac };
+    if (costs) costs.upside = price ? costs.perShare / price - 1 : null;
+    // Stress test on the same assets, and the same test with the costs charged as well: the spending inputs are applied to the stressed
+    // equity; a gap-case figure is carried over as the same deduction per share; both also lose the development of the dropped drugs.
+    var S = Object.assign({}, STRESS, o.stress || {});
+    assets.forEach(function (v, i) { v.stressRNPV = stressedRNPV(company.assets[i].stage, v, S); });
+    var sPipeline = assets.reduce(function (s, v) { return s + v.stressRNPV; }, 0);
+    var sEquity = sPipeline + cash - debt + other;
+    var sPerShare = shares ? sEquity / shares : null;
+    // Development the sum sets against the drugs the stress test drops, at the sum's own risk weight. A cost estimate leaves modelled
+    // development to the model, so once those drugs are dropped nothing charges it. The company still pays for it, so the reading with
+    // costs takes it off as well. The stress test on its own is unchanged.
+    var sFirst = STAGES.indexOf(S.firstStage);
+    var sDropped = assets.reduce(function (s, v, i) { return s + (STAGES.indexOf(company.assets[i].stage) < sFirst ? v.devRiskWeight * v.pvDevCost : 0); }, 0);
+    var sAfter = null;
+    if (sPerShare != null && costs) sAfter = sp ? (sEquity - sp.pv + sp.raise - sDropped) / (shares + sp.newShares) : sPerShare - (perShare - vac) - sDropped / shares;
+    var stress = {
+      oddsFactor: S.oddsFactor, valueFactor: S.valueFactor, firstStage: S.firstStage,
+      pipelineRNPV: sPipeline, equityValue: sEquity, perShare: sPerShare, upside: price && sPerShare != null ? sPerShare / price - 1 : null,
+      droppedDevelopment: sDropped, // charged only in the reading with costs
+      perShareAfterCosts: sAfter, upsideAfterCosts: price && sAfter != null ? sAfter / price - 1 : null
+    };
     return {
       discountRate: r,
       assets: assets,
@@ -273,12 +320,15 @@
       unriskedPerShare: shares ? (unrisked + cash - debt + other) / shares : null,
       upside: price && perShare != null ? perShare / price - 1 : null,
       spending: sp, // value after the spending the model leaves out; null unless the record estimates it
+      afterCosts: costs, // { basis: 'spending' | 'gapCase', perShare, upside }; null when the record has no cost estimate
+      stress: stress, // the stress test, and the stress test with the costs charged (null fields when there is no cost estimate)
       impliedByMarket: num(m.marketCapUSDm) ? num(m.marketCapUSDm) - (cash - debt) - other : null // what the market pays for the pipeline
     };
   }
 
   return {
     DEFAULTS: DEFAULTS,
+    STRESS: STRESS,
     STAGES: STAGES,
     DISCOUNT_BY_PROFILE: DISCOUNT_BY_PROFILE,
     salesInYear: salesInYear,
