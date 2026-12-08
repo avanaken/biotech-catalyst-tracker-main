@@ -865,5 +865,17 @@
    "Savolitinib plus osimertinib (2034 exclusivity) faces amivantamab regimens and datopotamab deruxtecan regardless of MET status, plus MET antibody-drug conjugates in development; the SAMETA miss, the Tazverik withdrawal and the CEO's unexplained leave add execution and governance risk to a China-centred pipeline."
   ],
   "checked": true
+ },
+ "spending": {
+  "date": "2026-12-08",
+  "checked": true,
+  "annualUSDm": 100,
+  "annualBasis": "The record's own figure is used: about $100M a year of early-pipeline research and corporate cost outside the drug lines (the antibody conjugate platform, HMPL-760, the surufatinib pancreatic trial), which it capitalizes at about $400M. $100M a year to 2032 has that present value ($400M, $2.27 per ADS) and takes the model's $14.29 per ADS to about $12.02; the record's own $12.3 started from its hand value of $14.6. Research outside the modelled drugs alone runs at about $119M a year (first-half R&D of $78.8M doubled, less the $38.8M the model charges), and the company plans to accelerate it. Cross-check by the rule: first-half 2026 operating expenses were $277.4M (cost of revenue $152.2M, R&D $78.8M, selling and administrative $46.5M) and the trailing operating loss is about $35M a year. The half-year itself shows a $0.9M operating profit, which includes an $18.1M one-off milestone from Lilly; without it the loss is about $34M a year. These costs include share-based compensation, which was $15.3M in 2025; the half-year figure is not in the release. At today's sales the model credits $126M of pre-tax profit and charges $39M of development in the next twelve months, so it has the company earning $87M: about $122M a year is not charged today, about $107M without share-based compensation. Along the model's own sales the gap falls to $43M a year by 2031 with the cost base flat (present value $338M) and to $73M with research and selling costs growing 3% a year ($397M), midpoint $367M; without share-based compensation the midpoint is $307M. The record's larger figure is kept.",
+  "untilYear": 2032,
+  "untilBasis": "5.1 years from the valuation date, the period over which $100M a year has the record's $400M present value (the record gives no period); fruquintinib's exclusivity is modelled to 2032.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Cash is about $1,485M against $94.5M of bank debt and first-half 2026 operating cash flow was +$12.2M; the record sees no need to sell shares.",
+  "_method": "Written on 2026-12-08 from the cost figure the record itself states, which is larger than the figure the rule in README, \"Stress test and value after costs\" gives; the rule's figure is kept in the text as a cross-check. A skeptic checked it the same day; what changed is in _checkNote.",
+  "_checkNote": "I traced the record's $100M a year and $400M and rebuilt the cross-check from the interim release and the engine. Every number checks. The first version was the same and it stands: the record's $400M is larger than the rule's $367M with share-based pay counted. The cross-check rose from $295M because the model charges the savolitinib filing cost for one year, not five. Main doubts: the record gives no period for its $400M, the half-year's profit rests on an $18.1M Lilly milestone, and I could not find half-year share-based pay."
  }
 }

@@ -586,5 +586,17 @@
    "No real second leg: ARQ-234 is Phase 1 at 5% approval odds, vitiligo is Phase 2 at 12%, and a failed atopic dermatitis 0.3% Phase 3 would leave a single-product company reliant on the $200M ATM and its dilution"
   ],
   "checked": true
+ },
+ "spending": {
+  "date": "2026-12-08",
+  "checked": true,
+  "annualUSDm": 165,
+  "annualBasis": "Q3 2026 at an annual rate: revenue $576M and operating costs $538M including cost of sales, an operating profit of $38M; SG&A is $99.6M a quarter, 69% of sales, and management has pushed operating leverage out to late 2027 or 2028. The costs include $49.4M a year of stock compensation ($12.4M in Q3), which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). At today's sales the model credits $317M of pre-tax profit (a 55% margin) and charges $38M a year of development at its own risk weights ($79M before the weights), so it has the company earning $279M: about $241M a year is not charged. Along the model's own sales the gap falls to $44M a year in 2031 with the cost base flat (present value $606M) and to $106M with costs growing 3% a year ($734M). $165M a year is the level amount with the midpoint present value, about $670M or $4.73 a share. Without stock compensation the figure is $114M a year (about $463M, $3.27 a share). A Phase 3 that began on 30 October is barely in Q3 costs; if none of it is, the figure is $175M a year (about $711M). Awards granted in the first nine months of 2026 were worth $101M at grant, against $49.4M a year of stock compensation expensed, so this part of the cost base is more likely to rise than fall; charged at that grant pace the figure would be about $219M a year (about $890M).",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, the limit used for these estimates: the gap is still open in 2031 in both cases, at $44M a year with the cost base flat and $106M with costs growing 3% a year. Zoryve's exclusivity is modelled to 2039. The model's 2027 sales ($619M) are below the Q4 2026 run-rate that guidance implies ($624M to $664M), so the gap may narrow sooner than this; against that, there is no 2027 cost guidance and management has deferred operating leverage.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Operating cash flow is positive ($18.9M in Q3 2026, $33.8M for nine months) and cash is $259.8M against about $119M of debt and notes; the record sees no need. The $200M at-the-market program is the only financing tool in view and is not counted.",
+  "_method": "Worked out on 2026-12-08 by the rule in README, \"Stress test and value after costs\": the gap between operating costs, with stock compensation counted, and what the model charges, followed along the model's own sales with the cost base flat and growing 3% a year, midpoint taken. A skeptic checked it the same day; what changed is in _checkNote.",
+  "_checkNote": "I checked the Q3 release and the 10-Q and rebuilt the path from the engine, counting stock pay. Every number checks. The first version was $116M a year. It had the model charging $79M a year of development. The engine charges $38M after its risk weights. Corrected, it is $165M. Main doubts: no 2027 cost guidance exists, a Phase 3 begun on 30 October is barely in Q3 costs, and awards granted in 2026 are worth about twice the yearly stock pay charged."
  }
 }
