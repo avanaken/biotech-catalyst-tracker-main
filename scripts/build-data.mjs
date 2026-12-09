@@ -10,7 +10,7 @@
  *   data/src/ai/drugs.json             AI-designed drugs owned by companies outside that list, each with a quick model of the drug (optional)
  *
  *   -> data/companies.js, data/categories.js, data/meta.js, data/changes.js, data/judgment.js, data/mechanisms.js, data/registry.js,
- *      data/events.js, data/ai.js   (plain scripts, so index.html works when opened straight from disk as well as from the local server)
+ *      data/targets.js, data/events.js, data/ai.js   (plain scripts, so index.html works when opened straight from disk as well as from the local server)
  *
  * Usage: node scripts/build-data.mjs [--src <dir>] [--strict] [--export <file.json>]
  * --export writes every researched company, bench included, with model values to a JSON file
@@ -797,6 +797,38 @@ function buildRegistry() {
 }
 const registry = buildRegistry();
 
+// ---------- target evidence (data/src/targets.json, written by scripts/target-scan.mjs) ----------
+// For each tracked drug that is not yet approved: the gene whose product it acts on, what human genetics says about that gene in the drug's own
+// disease, the approved medicines on the same gene and the other drugs on it; trial results due at other companies on those genes; and a list of
+// drugs at other companies whose gene has genetic support. Nothing here feeds a valuation. A missing result gives an empty view; an unreadable one an empty view and a warning; a drug that has
+// left the tracker or has since been approved is left out without a word. None of these is an error, so the scan can never stop a daily build.
+function buildTargets() {
+  const empty = { asOf: '', openTargets: '', registry: '', sources: {}, counts: {}, drugs: [], targets: {}, due: [], leads: [] };
+  const file = path.join(src, 'targets.json');
+  if (!fs.existsSync(file)) return empty;
+  let raw;
+  try { raw = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { warn('targets', `could not be read (${e.message}): the target evidence view is left empty`); return empty; }
+  if (!raw || typeof raw !== 'object' || !Array.isArray(raw.drugs)) { warn('targets', 'has no list of drugs: the target evidence view is left empty'); return empty; }
+  const live = new Map();
+  for (const c of companies) for (const a of c.assets) live.set(c.ticker + ':' + a.id, a);
+  const LEVELS = ['strong', 'supported', 'broader', 'weak', 'none', 'na'];
+  const open = (id) => live.has(id) && live.get(id).stage !== 'Approved';       // still on the tracker and not yet approved
+  const drugs = raw.drugs.filter((d) => d && live.has(d.id) && live.get(d.id).stage !== 'Approved' && d.genetics && LEVELS.includes(d.genetics.level) && Array.isArray(d.targets));
+  const targets = {};
+  for (const [s, t] of Object.entries(raw.targets || {})) {
+    if (!t || typeof t !== 'object') continue;
+    const tracked = [].concat(t.tracked || []).filter((id) => live.has(id) && live.get(id).stage !== 'Approved');
+    if (tracked.length) targets[s] = { ...t, tracked, outside: [].concat(t.outside || []), known: [].concat(t.known || []), genetic: [].concat(t.genetic || []) };
+  }
+  return { asOf: isISO(str(raw.asOf)) ? str(raw.asOf) : '', openTargets: str(raw.openTargets), registry: isISO(str(raw.registry)) ? str(raw.registry) : '', sources: raw.sources && typeof raw.sources === 'object' ? raw.sources : {},
+    counts: raw.counts && typeof raw.counts === 'object' ? raw.counts : {}, drugs, targets,
+    due: [].concat(raw.due || []).filter((e) => e && isISO(str(e.pcd).length === 7 ? str(e.pcd) + '-01' : str(e.pcd)) && str(e.name))
+      .map((e) => ({ ...e, genes: [].concat(e.genes || []).filter((g) => targets[g]), to: [].concat(e.to || []).filter(open), same: [].concat(e.same || []).filter(open), unp: [].concat(e.unp || []).filter(open), few: [].concat(e.few || []).filter(open) }))
+      .filter((e) => e.genes.length && e.to.length),
+    leads: [].concat(raw.leads || []).filter((l) => l && str(l.name) && str(l.gene)) };
+}
+const targetEvidence = buildTargets();
+
 // ---------- event briefs (data/src/events/<id>.json) ----------
 // One file per meeting: the companies with the most riding on it, in the order the brief ranks them, and the drugs most watched there
 // whoever owns them. The order and each tier are judgments written into the file with their reasons; the page adds the tracker's own
@@ -1111,4 +1143,11 @@ fs.writeFileSync(path.join(out, 'ai.js'), `${banner}window.BT = window.BT || {};
 // one drug to a line, so a new scan changes only the lines of the drugs that changed
 const { drugs: registryDrugs, ...registryHead } = registry;
 fs.writeFileSync(path.join(out, 'registry.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.registry = ${JSON.stringify(registryHead, null, 1).replace(/\n}$/, '')},\n "drugs": [${registryDrugs.length ? '\n' + registryDrugs.map((d) => '  ' + JSON.stringify(d)).join(',\n') + '\n ' : ''}]\n};\n`);
+// one drug, one gene and one lead to a line, so a new scan changes only the lines that changed
+{
+  const { drugs: tDrugs, targets: tGenes, due: tDue, leads: tLeads, ...tHead } = targetEvidence;
+  const rows = (arr) => '[' + (arr.length ? '\n' + arr.map((x) => '  ' + JSON.stringify(x)).join(',\n') + '\n ' : '') + ']';
+  const genes = Object.keys(tGenes).sort();
+  fs.writeFileSync(path.join(out, 'targets.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.targets = ${JSON.stringify(tHead, null, 1).replace(/\n}$/, '')},\n "drugs": ${rows(tDrugs)},\n "targets": {${genes.length ? '\n' + genes.map((k) => '  ' + JSON.stringify(k) + ': ' + JSON.stringify(tGenes[k])).join(',\n') + '\n ' : ''}},\n "due": ${rows(tDue)},\n "leads": ${rows(tLeads)}\n};\n`);
+}
 console.log(`\nBuilt ${meta.counts.companies} companies, ${meta.counts.assets} assets, ${meta.counts.categories} categories from ${src}${errors.length ? ' (with errors: see above)' : ''}`);
