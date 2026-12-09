@@ -1,0 +1,737 @@
+{
+ "ticker": "PRLD",
+ "name": "Prelude Therapeutics Incorporated",
+ "exchange": "Nasdaq",
+ "hq": "Wilmington, Delaware",
+ "website": "https://preludetx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer or strategic review found. Incyte holds an exclusive option to buy the JAK2 V617F programme (PRT12396 and its back-ups), not the company; the option runs to February 2027 and can be extended by up to three months, and had not been exercised at 16 Nov 2026. Incyte bought 6,250,000 non-voting shares in November 2025, equal to 7.8% of the 80.07M shares outstanding at 11 Nov 2026 (6.1% of the 103.26M basic-equivalent count, warrants included), and became a related party; whether it still holds them is not shown. The 13D filings of OrbiMed (16%) and Baker Bros. (15.5%) state investment purposes. EDGAR shows no 8-K, offering or Item 1.01 filing after the Q3 results of 16 Nov 2026 (read 9 Dec 2026). The SMARCA2 degraders were paused in November 2025, and Pathos returned PRT811 in the first quarter of 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Prelude develops two pills that no person had received before 2026: PRT12396, a JAK2 V617F mutant-selective inhibitor for polycythemia vera and myelofibrosis that Incyte can buy for $100M by about February 2027, and PRT13722, a wholly owned KAT6A degrader for hormone-receptor-positive breast cancer which began enrolling patients in the fourth quarter of 2026.",
+ "whyOnList": "Researched on request on 9 Dec 2026 as one of the fourteen companies that have a drug on the New mechanisms tab's registry scan (PRT13722, a KAT6A degrader) and had only a quick model, whose value ($2.08 a share) was 54% below the price. At $4.52 the market cap is $467M ($491M on the diluted count), about $327M above cash of $140M, for two drugs with no human data and an option that Incyte decides on by about February 2027. The model values the drug lines at -$19M (PRT12396 $11M, PRT13722 -$29M) and the expected Incyte payments at $61M, which with cash gives $1.68 per diluted share (-63%), $0.70 after overhead and the raise a 2033 launch needs. Even with Incyte certain to exercise the model gives $2.52; the price needs a much larger PRT13722 than any KAT6 drug has shown a basis for.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Hematology"
+ ],
+ "market": {
+  "price": 4.52,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 466.7,
+  "sharesBasicM": 103.262,
+  "sharesDilutedM": 108.64,
+  "sharesNote": "Basic, counting the pre-funded warrants as shares: 80,070,666 shares of voting and non-voting common stock at 11 Nov 2026 (10-Q cover) + 23,191,440 pre-funded warrants at 30 Sep 2026, exercisable at $0.0001 = 103,262,106; $4.52 x 103.262M = $466.7M. The two classes trade as one economic unit: non-voting shares (14,728,135 at 30 Sep 2026) convert 1:1 into voting shares at the holder's notice, subject to a 9.99% ownership cap; the shares trade directly on Nasdaq, not as depositary shares. The Q3 basic weighted count (103,091,149) already includes the warrants. No shares issued after the cover date were found (EDGAR list read 9 Dec 2026). The April 2026 offering (20,270,266 securities at $4.44 a share and $4.4399 a warrant, about $90.0M gross) is split in the 8-K and the 13D/As as 18,018,014 shares and 2,252,252 warrants, and in the 10-Q as 16,611,014 shares and 3,659,252 warrants; I use the 10-Q, which reports what was issued and agrees with the warrant total (19,532,188 at 31 Dec 2025 + 3,659,252 = 23,191,440). Diluted, by the treasury-stock method at $4.52 from the 10-Q's option table by exercise price: $0.31 to $2.09, 4,548,294 options at $1.39 average = 3,149,618 net shares; $2.10 to $4.56, 4,322,850 at $2.63 = 1,807,555 net (this range straddles $4.52 and the filing does not split it, so counting all of it at its average slightly overstates); the two higher ranges ($5.49 and $18.26 averages) are out of the money. Plus 396,517 time-vested stock units in full and 23,627 purchase-plan shares. No performance units are described. 103,262,106 + 4,957,173 + 396,517 + 23,627 = 108,639,423, about 108.64M. At the mean analyst target of $8.80 the count is about 112.34M (the third range adds 1,800,370 net shares; options in the top range priced between $7.51 and $8.80, if any, are not counted because the filing gives only the range); at the 8 Dec 2026 close of $3.76 it is about 107.85M.",
+  "cashUSDm": 140.0,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported, not pro forma: cash and cash equivalents of $23.4M and marketable securities of $116.6M at 30 Sep 2026 (10-Q balance sheet) = $140.0M. Left out: $2.7M of restricted cash, which secures the letter of credit for the Wilmington lease and is not free to spend (the company's own $142.7M includes it). No financing or large receipt after 30 Sep 2026 was found, so nothing is added. The $100M Incyte exercise fee is not in cash; its expected value is in other assets. Deferred revenue of $19.6M ($16.6M Incyte, $3.0M AbCellera) is cash already received and already in the $140.0M; the revenue recognised from it ($15.9M in nine months of 2026) brought in no new cash. The cash spent between 30 Sep and the 25 Nov price date (about $10M at the Q3 rate) is not deducted, as in the other records.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, royalty financing or contingent consideration (10-Q); the finance lease was repaid in 2025. Left out by the tracker's definition: operating lease liabilities of $17.6M (about 81,000 sq ft in Wilmington to May 2037, $36.5M of undiscounted payments, part sublet to November 2027), which is the $18M of debt the quick first-pass model showed. Deferred revenue of $19.6M is not debt: it is money already received for work whose cost is in the spending.",
+  "quarterlyOpexUSDm": 19.9,
+  "runwayGuidance": "Q3 2026 release (16 Nov 2026): cash, equivalents, restricted cash and marketable securities of $142.7M fund operations into the second quarter of 2028; the sentence carries no condition and does not mention the Incyte exercise fee (in November 2025 the company said an exercise could extend the runway into the third quarter of 2028). The 10-Q's going-concern note says at least twelve months. No dollar guidance for 2026 or 2027 spending. Operating cash use was $51.0M in nine months of 2026 ($21.7M, $15.6M, $13.8M by quarter) against a net loss of $36.9M, because all $15.9M of 2026 revenue came from deferred revenue. Q3 2026 operating expenses were $19.9M (R&D $14.8M, G&A $5.1M), including $2.0M of stock compensation. Shelf capacity of $310M (expiring May 2027) and an unused $25M at-the-market programme.",
+  "ltmRevenueUSDm": 21.6,
+  "consensusPriceTargetUSD": 8.8,
+  "analystRatingSummary": "Five analysts (S&P Global data on stockanalysis.com, updated 19 Nov 2026): consensus Strong Buy (3 Strong Buy, 2 Buy); mean target $8.80, median $8.00, range $6 to $12. Latest: Jefferies Buy $8 (19 Nov 2026), H.C. Wainwright Buy $8 (18 Nov 2026), J.P. Morgan initiated Buy $12 (17 Sep 2026), D. Boral Capital initiated Buy $9 (4 May 2026), Citizens JMP Buy, $3 to $6 (11 Mar 2026). Consensus revenue $21.2M for 2026 and about $36.5M for 2027, all of it recognition of partner money; no published peak-sales estimate for either drug was found. Other aggregators (undated, secondary) range from $5.80 to $8.50."
+ },
+ "otherAssetsUSDm": 61,
+ "otherAssetsNote": "$61M, before tax: the expected value of the Incyte option payments that do not depend on approval, entered here and not in the PRT12396 line, so that the engine does not weight them by the approval odds (they are counted once). (1) The $100M exercise fee, stated in the agreement: 45% chance of exercise (my judgment, reasons in the PRT12396 line) x $100M = $45M, discounted about 0.3 years at 12% (the decision falls about February 2027, or May 2027 with the extension) = $43.5M. (2) The clinical milestones that would follow exercise: the 8-K states up to $775M of clinical and regulatory milestones and does not split them or give a schedule. I assume $175M is clinical (not disclosed) and weight it stage by stage: about $75M at the start of registrational trials about mid-2028 (50% given exercise) and about $100M at positive pivotal data about 2032 (13% given exercise, the approval odds given exercise divided by about 90% for the filing), discounted at 12%: 0.45 x (0.50 x $75M x 0.834 + 0.13 x $100M x 0.561) = 0.45 x ($31.3M + $7.3M) = $17.4M. $43.5M + $17.4M = $60.9M, about $61M. The other $600M, assumed regulatory (approvals in two diseases and in several regions), is in the PRT12396 line's milestones, which the engine weights by the 5% approval odds and times at launch and peak. If Incyte declines, all three are worth nothing in this record. Not counted: AbCellera's customary milestones and single-digit royalties under the October 2025 licence (amounts not disclosed); the $3.0M of AbCellera deferred revenue, already in cash; Pathos (PRT811 returned in Q1 2026); the Lilly supply agreement (no economics disclosed); no value for the degrader platform as such. Tax: federal tax losses of $432.6M and state losses of $320.8M at 31 Dec 2025 (federal losses from 2036; post-2017 losses indefinite), federal research credits of $28.2M, and a full valuation allowance of $211.9M; no Section 382 analysis has been done. The tracker taxes every drug's profit at 21% and does not value tax losses, so they are unvalued upside; they would shelter the exercise fee, which is why it is entered before tax.",
+ "thesis": {
+  "bull": [
+   "Incyte, which sells the leading JAK inhibitor (Jakafi, guided to $3.22B to $3.27B of US sales in 2026), paid $35M in cash and bought $25M of stock at $4.00 a share (0.5% above that day's close) for an option on PRT12396; exercise brings $100M and up to $775M of milestones and a single-digit royalty, with Incyte paying for all development after that.",
+   "Incyte's own JAK2 V617F-selective inhibitor, INCB160058, stopped recruiting at 37 patients (registry status active, not recruiting; its trial is in patients already treated with a JAK inhibitor, a different group from PRT12396's) and was absent from its Q3 2026 release and, on a secondary copy, from its ASH 2026 programme, which shows only a preclinical next-generation compound; Lilly agreed in April 2026 to pay up to $2.3B, including milestones, for Ajax, whose type II JAK2 inhibitor shrank the spleen by 35% or more at some point in 70% of 23 patients after an earlier JAK inhibitor.",
+   "The KAT6 class works in people: Pfizer's KAT6A/B inhibitor with fulvestrant gave a 30.2% response rate and 10.7 months without progression in 43 patients after a CDK4/6 inhibitor and is in a 400-patient Phase 3. PRT13722 degrades KAT6A selectively, which Prelude says spared blood counts in animals, and Lilly supplies abemaciclib and imlunestrant for the combination cohorts.",
+   "Both drugs were discovered in house: nothing is owed to licensors. $140M of cash, no debt, runway into the second quarter of 2028 on the company's guidance, and specialist holders (OrbiMed 16%, Baker Bros. 15.5%, RA Capital 9.99%); OrbiMed and Baker Bros. bought in the April 2026 offering."
+  ],
+  "bear": [
+   "No person had received either drug before 2026 and no human data exist: PRT12396's Phase 1 began on 29 Apr 2026, and PRT13722's began enrolling in the fourth quarter of 2026 (the registry's 16 Nov 2026 start is an estimate). Incyte decides on the option with less than a year of dose escalation, most likely without efficacy data.",
+   "Incyte has its own V617F-selective compounds, including a next-generation one to be presented at ASH 2026, so it may not need PRT12396; if it declines, Prelude keeps a programme the best-placed buyer has passed on, and must pay for it.",
+   "If Incyte exercises, Prelude keeps only a single-digit royalty and milestones, which on 5% approval odds are worth little today; the shares rose 150% on 3 Nov 2025, when the agreement was made, and fell 56% the next day.",
+   "PRT13722 would be at least third in its class: Pfizer is in Phase 3 and Olema's OP-3136 reported human data in 2026; a selective KAT6A degrader has to show that it keeps the activity of a dual KAT6A/B inhibitor while avoiding its neutropenia (44% grade 3 or worse) and taste disturbance (84%).",
+   "The cost base (about $80M a year of expenses, $55M to $68M of cash use) runs out of cash in 2028 on the company's own guidance, five years before any launch; on this record's costs about $490M of new equity is needed by 2035, about 105% of the basic share count even at $4.52; the tracker counts it at the model value of $1.68 a share, which is below the price, about 292M new shares.",
+   "No patent on either drug has been granted as far as the research found; no orphan, fast track or other designation; nothing agreed with the FDA on a registration path."
+  ],
+  "keyDebate": "Does Incyte buy PRT12396 by about February 2027, and does that make the company worth more than its cash? The model counts a 45% chance of exercise ($43.5M expected), the milestones and a 6% royalty on 5% approval odds, and gives PRT13722 a $350M peak at 5% odds; together with cash that is $1.68 a share. The price of $4.52 needs far more: even certain exercise gives $2.52, and PRT13722 would need about $10.4B of peak sales on its 5% odds."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-09",
+   "windowEnd": "2026-12-11",
+   "dateLabel": "8-11 Dec 2026 (SABCS)",
+   "certainty": "fixed",
+   "event": "PRT13722 updated preclinical data and a trials-in-progress poster for the Phase 1/1b at the San Antonio Breast Cancer Symposium (no human data)",
+   "assetId": "prt13722-kat6a-hr-pos-breast-cancer",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Preclinical data showing activity with fulvestrant, abemaciclib and imlunestrant in resistant and ESR1-mutant models and blood counts spared against a KAT6A/B inhibitor, with numbers.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/prld-ex99_1.htm"
+  },
+  {
+   "date": "2026-12-13",
+   "windowEnd": "2026-12-15",
+   "dateLabel": "12-15 Dec 2026 (ASH)",
+   "certainty": "fixed",
+   "event": "PRT12396 Phase 1 trials-in-progress poster at the ASH annual meeting (no clinical results); Incyte presents its preclinical next-generation JAK2 V617F-selective inhibitor INCB203954 at the same meeting",
+   "assetId": "prt12396-jak2-v617f-mpn",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Enrolment progress in both polycythemia vera and myelofibrosis cohorts across the 27 sites; nothing from Incyte suggesting its own compound is ahead.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/prld-ex99_1.htm"
+  },
+  {
+   "date": "2026-12-14",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Dec 2026 (ASH poster guided; nomination by year end)",
+   "certainty": "guided",
+   "event": "Preclinical data on the mutant-calreticulin degrader antibody conjugate at ASH and nomination of a development candidate by year end (no line in the model)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "A named candidate with activity in CALR-mutant models and a stated route to an IND, with its cost and any AbCellera cost-sharing disclosed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/prld-ex99_2.htm"
+  },
+  {
+   "date": "2027-02-03",
+   "windowEnd": "2027-05-05",
+   "dateLabel": "Feb 2027, extendable to about May 2027 (guided)",
+   "certainty": "guided",
+   "event": "Incyte's decision on its option to buy the JAK2 V617F programme: exercise pays $100M, then up to $775M of milestones and a single-digit royalty; the option period is 15 months from 3 Nov 2025 and can be tolled by up to three months",
+   "assetId": "prt12396-jak2-v617f-mpn",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Exercise, with Incyte naming PRT12396 as its lead V617F-selective drug and a plan for registrational trials; the model counts 45%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/prld-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-10",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early to mid March 2027 (estimated from the 2026 date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results with the 10-K: cash, runway, and the cost by programme",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Runway still into the second quarter of 2028 or later, and the Incyte decision or its extension disclosed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526099424/prld-ex99_1.htm"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-05-31",
+   "dateLabel": "May 2027 (shelf expiry stated in the 10-Q)",
+   "certainty": "fixed",
+   "event": "The $400M 2024 shelf (with $310M unused) expires; a new shelf would be needed for the raise the cash schedule implies",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "A new shelf filed and effective before expiry.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462062/prld-20260930.htm"
+  },
+  {
+   "date": "2027-07-22",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "22 Jul 2027 (registry primary completion as carried in the tracker's Olema record; estimated); results later",
+   "certainty": "estimated",
+   "event": "Primary completion of Pfizer's KATSIS-1, the 400-patient Phase 3 of prifetrastat (KAT6A/B inhibitor) with fulvestrant after a CDK4/6 inhibitor, the lead drug in PRT13722's class",
+   "assetId": "prt13722-kat6a-hr-pos-breast-cancer",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "A positive KATSIS-1 would confirm the class in a randomized trial and set the tolerability bar PRT13722 must beat; a failure or a class safety problem would weigh on PRT13722.",
+   "sourceUrl": "https://www.cancernetwork.com/view/104-katsis-1-randomized-phase-3-trial-evaluating-kat6-inhibitor-pf-07248144-prifetrastat-plus-fulvestrant-in-hr-her2-advanced-metastatic-breast-cancer-after-progression-on-cdk4-6-inhibitor-based-therapy"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; the second half is my estimate)",
+   "certainty": "guided",
+   "event": "PRT12396 early Phase 1 data in polycythemia vera and myelofibrosis (dose escalation; safety, blood counts, haematocrit control, spleen and allele burden)",
+   "assetId": "prt12396-jak2-v617f-mpn",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Dose-dependent falls in JAK2 V617F allele burden and haematocrit control without the anaemia and low platelets ruxolitinib causes, with no dose-limiting toxicity at active doses.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/prld-ex99_2.htm"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided)",
+   "certainty": "guided",
+   "event": "PRT13722 initial proof-of-concept data: monotherapy dose escalation and first fulvestrant combination cohorts",
+   "assetId": "prt13722-kat6a-hr-pos-breast-cancer",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Confirmed responses with fulvestrant near or above the 30% Pfizer reported, with grade 3 or worse neutropenia well below 44% and less taste disturbance.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/prld-ex99_1.htm"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Late 2027 to mid-2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise (the company guides cash into the second quarter of 2028; this record assumes about $490M of new equity by 2035)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Money raised after positive data at a price above today, or the need reduced by the Incyte fee or a partner for PRT13722.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462062/prld-20260930.htm"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "April 2028 (registry primary completion; estimated)",
+   "certainty": "estimated",
+   "event": "PRT12396 Phase 1 primary completion; expansion cohorts in polycythemia vera and myelofibrosis to inform the registration path",
+   "assetId": "prt12396-jak2-v617f-mpn",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Durable complete haematologic responses in polycythemia vera at 24 weeks and molecular responses, with a registrational design announced by Incyte or Prelude.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07469891"
+  }
+ ],
+ "assets": [
+  {
+   "id": "prt12396-jak2-v617f-mpn",
+   "drug": "PRT12396",
+   "brand": "none yet",
+   "codes": "PRT12396",
+   "indication": "JAK2 V617F-positive myeloproliferative neoplasms: high-risk polycythemia vera and intermediate- or high-risk myelofibrosis, not previously treated with a JAK inhibitor (on Incyte option terms)",
+   "modality": "small molecule",
+   "target": "JAK2 V617F (JH2 pseudokinase domain)",
+   "mechanism": "An oral, allosteric inhibitor that binds the JH2 pseudokinase domain of JAK2 and is designed to act only on the V617F mutant, the driver in about 95% of polycythemia vera and about 55% of myelofibrosis. Today's JAK inhibitors (ruxolitinib) block normal JAK2 as well, which causes anaemia and low platelets and limits the dose; sparing normal JAK2 is meant to allow doses that shrink the mutant clone. Taken as a capsule twice daily.",
+   "stage": "Phase 1",
+   "stageDetail": "First-in-human Phase 1 (NCT07469891): started 29 Apr 2026, recruiting at 27 sites in the US, Australia, France, Italy and Spain, about 100 patients, dose escalation in parallel polycythemia vera and myelofibrosis arms, then expansion; registry primary completion April 2028. No human data as of 16 Nov 2026; the first-dosing date was not disclosed. The company guides to early Phase 1 data in 2027 and shows expansion cohorts in 2027 and 2028 to inform the registration path (illustrative schema). Incyte's option decision is due about February 2027 (up to about May 2027 with the extension). Launch build (my estimate; nothing agreed with the FDA): escalation and expansion to the registry's primary completion in April 2028; registrational trials, run by Incyte if it exercises, starting about mid-2028 (a myelofibrosis trial on spleen volume at week 24 and a polycythemia vera trial on haematocrit control, each of a few hundred patients, about three years to readout); filing about the end of 2031 and a standard review, approval about the end of 2032; launch modelled at 2033.0. Lilly's AJ1-11095 is about a year or more ahead.",
+   "designations": "None disclosed (no orphan, fast track or breakthrough designation named in the 10-K, the IND release or the Q3 2026 release); the 10-K says only that Prelude may apply for orphan designation.",
+   "rights": "Prelude, subject to Incyte's exclusive option (3 Nov 2025) to buy the whole JAK2 V617F programme, including back-up candidates, under a pre-agreed asset purchase agreement: $35M paid up front and $25M of stock bought at $4.00; $100M on exercise; up to $775M of clinical and regulatory milestones (no schedule disclosed); single-digit royalties on worldwide net sales. Incyte would own the programme and pay for its development; until then Prelude develops it at its own cost. If the option lapses, Prelude keeps everything. Discovered in house; nothing owed to others.",
+   "econType": "royalty",
+   "netMarginPct": 6,
+   "econNote": "Modelled on the option's terms: Incyte develops and sells worldwide and Prelude receives a single-digit royalty. The rate and any tiers are not disclosed; The filing gives no rate, tiers or term, only \"single digit royalties\"; I assume 6%, the middle of single digits, with nothing owed to others because the compounds were designed in house. The value at 3% and 12% is given in the sensitivities. The royalty term is not disclosed and is assumed to last to the loss of exclusivity used here. The exercise fee and the clinical milestones are in other assets ($61M); the $600M I assume to be regulatory milestones sits in this line's milestones. If Incyte declines, this record counts nothing for the programme: Prelude would keep it and have to pay for it alone, and a refusal by the company that knows the field best is itself evidence against it.",
+   "peakSalesUSDm": 850,
+   "peakSalesBasis": "My estimate, worldwide end-market sales by Incyte in the peak year if approved; no published estimate found. United States, polycythemia vera: about 100,000 patients, the count in the tracker's Agios record (not a figure Prelude gives); a 2025 JAMA review gives about 65,000, BioPharma Dive about 150,000 diagnosed, and 45 to 57 per 100,000 in 2008-2010 health-plan data (Mehta 2014, cited by Mesa et al.), which on about 335M people is 150,000 to 190,000. x 95% with V617F (company; the JAMA review says more than 95%) = 95,000 x 90% tested by the 2030s (my assumption; a registry found only about half had been tested, seen in a search summary) = 85,500 x 60% at high risk and needing a drug to lower blood counts (age 60 or older or a prior clot; my assumption) = 51,300 x 25% given a targeted oral JAK2-class drug rather than hydroxyurea, interferon or Mimrylo at peak = 12,800 x 20% on PRT12396 (behind Lilly's AJ1-11095, Incyte's own compounds and Jakafi, which may be generic by then) = about 2,560. Myelofibrosis: 4 to 6 per 100,000 (Mehta via Mesa et al.), about 17,000 US patients on a population of about 340M (my assumption) x 55% with V617F = 9,350 x 90% tested = 8,400 x 70% on JAK therapy = 5,900 x 25% on PRT12396 = about 1,470. Together about 4,030 patients x 85% of a year on drug (a chronic therapy with stops) = about 3,430 patient-years x about $170,000 net a year (Mimrylo lists at about $218,000 a year; Jakafi's list price is about $211,000 a year on a 2025 figure seen in a search summary, not opened; about 20% off list) = about $583M. Outside the US: European incidence is similar to that of the US (EU review, seen in a search summary) and Europe and Japan together have about 1.7 times the US population; at 70% of US uptake and about 40% of the US price, about 1,630 US-price patient-years = about $280M. Total about $860M, rounded to $850M. Check against Jakafi: $3.22B to $3.27B of US sales at about $170,000 net is about 19,000 patient-years, so the US figure here is about 18% of Jakafi's volume. No patient is counted twice: polycythemia vera and myelofibrosis are separate counts, and patients with ET are left out (Incyte's own trial includes them). Range: about $0.4B (used only after another JAK inhibitor) to about $3B (a disease-modifying successor that replaces ruxolitinib in V617F patients). Upside case (second check): on 150,000 US patients the same steps give about $1.0B, at which the model value would be $1.69 a share and $0.71 after costs; not entered, because it raises the value on medium-to-low confidence.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.0,
+   "yearsToPeak": 6,
+   "loeYear": 2045.4,
+   "loeBasis": "No patent on PRT12396 is granted as far as the research found, and the company does not say which application covers it. Two published Prelude families claim JAK2 inhibitors: WO2025240835 (filed 16 May 2025) and US20260258014 (filed 10 Dec 2025). Twenty years from the earlier filing gives about May 2045 (2045.4), with no patent term extension assumed, the tracker's convention (Nurix, Relay). New-chemical-entity exclusivity (five years from approval) ends earlier. Medicare price-setting: polycythemia vera and myelofibrosis are each rare diseases (under 200,000 US patients), and the 2025 law excludes a drug designated and approved only for one or more rare diseases, so a label limited to them would stay outside negotiation; no orphan designation has been granted yet, and a later non-orphan use would start the clock. On exercise the programme's patents would pass to Incyte; the royalty term is not disclosed.",
+   "remainingDevCostUSDm": 15,
+   "milestonesUSDm": 600,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 10,
+   "posRationale": "Three separate judgments. (a) Exercise, 45%. For it: Incyte paid $60M for the option ($35M cash and $25M of stock at $4.00, 0.5% above that day's close) and bought shares equal to 7.8% of the 80.07M now outstanding (6.1% counting warrants; whether it still holds them is not shown); its own V617F-selective inhibitor INCB160058 stopped recruiting at 37 patients (ClinicalTrials.gov, active, not recruiting, primary completion October 2028; its trial is in patients already treated with a JAK inhibitor, unlike PRT12396's) and was absent from its Q3 2026 release and, on a secondary copy, from its ASH 2026 programme; Jakafi is its largest product; and Lilly's agreement to pay up to $2.3B, including milestones, for Ajax shows the race to succeed ruxolitinib. Against it: Incyte is presenting a next-generation V617F-selective compound of its own (INCB203954, preclinical) at ASH, which gives it an alternative; it decides on an IND package and less than a year of dose escalation, probably without efficacy data; and the option is cheap to let lapse after the $60M already spent. I put it at a little under even. (b) Approval given exercise, 12%. Base rate 10%, the general Phase 1 rate, not the 5% the tracker uses for Phase 1 solid tumours (Immunome, Immunocore, Nurix, Kura, Oric), because this is a blood cancer with established registration endpoints (second check; the first draft used 5). Up: JAK2 is a validated target in these diseases (ruxolitinib), the registrational endpoints are established (spleen volume, haematocrit control), a rival in the class (AJ1-11095, a type II JAK2 inhibitor, not mutant-selective) has early activity in people, and Incyte would run the trials. Down: no human data; mutant selectivity is unproven in people, and Incyte stopping enrolment in its own selective inhibitor without showing data is a caution; two diseases and two trials. So 12%, above the tracker's 7% for Olema's OP-3136 (which has human safety data in a validated class) because the disease endpoints are easier, and below its 20% for Agios's AG-236 in polycythemia vera (human pharmacology data). (c) If Incyte declines: worth nothing in this record (the cautious reading). Approval = 45% x 12% = 5.4%, entered as 5 (the odds reviewer's 6%, low confidence, would raise the value and is not taken). The next event is Incyte's decision at 45%, which the engine displays and does not use as a gate: only the approval odds enter the value. The approval odds given exercise are 5/45 = 11%, consistent with (b). Remaining cost to Prelude, $15M (my estimate): the 10-Q's JAK2 V617F line ran at $2.4M a quarter plus staff, so about $6M to $8M to the decision in February to May 2027, and if Incyte declines about $12M more to finish escalation and expansion by April 2028, weighted at 55%, about $7M; after exercise Incyte pays for everything. The engine weights the whole $15M by its development weight (26%), so the near-certain $7M before the decision is mostly not charged, about $0.05 a share.",
+   "keyTrial": "NCT07469891: open-label, multicentre Phase 1, about 100 adults with JAK2 V617F-positive high-risk polycythemia vera or intermediate-1, intermediate-2 or high-risk myelofibrosis and no prior systemic therapy for the disease; part 1 dose escalation to the maximum tolerated or recommended dose, part 2 expansion. Primary endpoints dose-limiting toxicity in cycle 1 and adverse events; secondary endpoints complete or partial haematologic response and haematocrit control without phlebotomy in polycythemia vera, spleen response, haemoglobin, platelets and transfusion independence in myelofibrosis, symptom scores and pharmacokinetics.",
+   "efficacy": "No human data. Preclinical only (company materials): selective inhibition of V617F-driven signalling. The class reference is Lilly's AJ1-11095 (EHA 2026, 23 myelofibrosis patients after a type I JAK inhibitor): best spleen volume reduction of 35% or more at any time in 70%, symptom score halved in 70% at week 12, allele burden reduced in 21 of 23.",
+   "safety": "No human data. The thesis is that sparing normal JAK2 avoids the cytopenias of ruxolitinib, whose label lists anaemia in 96% (34% grade 3) and low platelets in 70% of myelofibrosis patients, and anaemia in 72% of polycythemia vera patients. AJ1-11095, which is not mutant-selective, caused anaemia in 65% (52% grade 3 or worse), taste disturbance in 48% and dose reductions in 57%.",
+   "evidenceGaps": "No human data, doses or first-dosing date. No published data from any V617F-selective inhibitor in people; the reason Incyte stopped recruiting INCB160058 is not known. No statement from Incyte on its intentions. The royalty rate, the milestone schedule and the royalty term are not disclosed. No granted patent and no designation. US patient counts differ threefold between sources (65,000 to 150,000 for polycythemia vera); no named-source count for Europe or Japan, and no Jakafi net price or split of Jakafi sales by disease in the fact files.",
+   "nextCatalyst": "Incyte's option decision, February 2027 (up to about May 2027 with the extension); early Phase 1 data in 2027.",
+   "competition": "Jakafi (ruxolitinib, Incyte; Jakavi outside the US through Novartis) is the standard JAK inhibitor, with $2.40B of US sales in nine months of 2026, and a longer-acting form (Jakafi XR) launched in Q2 2026. In polycythemia vera, Mimrylo (rusfertide, Takeda and Protagonist; weekly injection) was approved in August 2026 and Besremi (ropeginterferon) is approved. Lilly's AJ1-11095 (Lilly agreed to buy Ajax for up to $2.3B, including milestones) has myelofibrosis data and plans in high-risk polycythemia vera and JAK-naive myelofibrosis, about a year or more ahead. Incyte's own INCB160058 (Phase 1, not recruiting) and preclinical INCB203954 target the same mutation. For CALR-mutant patients, Incyte's antibody INCA033989 is in Phase 3.",
+   "categoryName": "Myeloproliferative neoplasms (JAK2 V617F)",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Jakafi (ruxolitinib), AJ1-11095 (Lilly), INCB160058 and INCB203954 (Incyte), Mimrylo (rusfertide), Besremi (ropeginterferon alfa-2b), hydroxyurea.",
+   "risks": [
+    "Incyte lets the option lapse, leaving Prelude with a programme the leading company in the field has declined, and its cost",
+    "Mutant selectivity does not give clinical benefit beyond ruxolitinib, or the doses needed are not tolerated",
+    "Lilly's AJ1-11095 and Incyte's own compounds reach the same patients first",
+    "After exercise Prelude depends on Incyte's priorities; a royalty at the low end of single digits"
+   ],
+   "sources": [
+    {
+     "name": "Prelude 8-K: Incyte option agreement, stock purchase and SMARCA2 pause",
+     "date": "2025.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1678660/000092963825004115/a8k.htm"
+    },
+    {
+     "name": "Prelude release: exclusive option agreement with Incyte (8-K exhibit 99.1)",
+     "date": "2025.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1678660/000092963825004115/exhibit99-1.htm"
+    },
+    {
+     "name": "Prelude 10-Q, Q3 2026, note 9: Incyte option and AbCellera agreements (XBRL page R18)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462062/R18.htm"
+    },
+    {
+     "name": "Prelude Q3 2026 results press release (8-K exhibit)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/prld-ex99_1.htm"
+    },
+    {
+     "name": "Prelude corporate presentation, November 2026 (8-K exhibit)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/prld-ex99_2.htm"
+    },
+    {
+     "name": "Prelude 10-K for 2025",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526099428/prld-20251231.htm"
+    },
+    {
+     "name": "Prelude release: FDA clears the IND for PRT12396 (8-K exhibit)",
+     "date": "2026.02.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526034564/prld-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07469891 (PRT12396 Phase 1)",
+     "date": "2026.12.08",
+     "url": "https://clinicaltrials.gov/study/NCT07469891"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06313593 (Incyte INCB160058 Phase 1; read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06313593"
+    },
+    {
+     "name": "Incyte Q3 2026 results release (BioSpace copy of Business Wire; secondary copy)",
+     "date": "2026.10.29",
+     "url": "https://biospace.com/press-releases/incyte-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+    },
+    {
+     "name": "Incyte ASH 2026 abstracts preview (Investing News copy; secondary copy)",
+     "date": "2026.11.04",
+     "url": "https://investingnews.com/incyte-to-present-new-data-highlighting-progress-across-its-hematology-portfolio-at-ash-2026-2678477427/"
+    },
+    {
+     "name": "OncLive: AJ1-11095 Phase 1 results at EHA 2026",
+     "date": "2026.06.13",
+     "url": "https://www.onclive.com/view/aj1-11095-shows-spleen-responses-and-symptom-improvement-in-post-type-i-jak-inhibitor-myelofibrosis"
+    },
+    {
+     "name": "BioPharma Dive: Lilly to acquire Ajax Therapeutics (seen in a search summary)",
+     "date": "2026.04.27",
+     "url": "https://biopharmadive.com/news/lilly-ajax-deal-acquire-jak-myelofibrosis-drug/818523"
+    },
+    {
+     "name": "BioPharma Dive: FDA approves Mimrylo (rusfertide) in polycythemia vera",
+     "date": "2026.08.31",
+     "url": "https://www.biopharmadive.com/news/fda-approve-mimrylo-takeda-protagonist-polycythemia-vera/829153/"
+    },
+    {
+     "name": "Jakafi (ruxolitinib) US prescribing information, DailyMed (revised 7/2026)",
+     "date": "2026.07.01",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b"
+    },
+    {
+     "name": "Mesa et al., MPN burden in the US (prevalence per 100,000, citing Mehta 2014), BMC Cancer",
+     "date": "2016.02.27",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4769833"
+    },
+    {
+     "name": "Tremblay et al., Diagnosis and treatment of polycythemia vera: a review, JAMA (PubMed abstract)",
+     "date": "2025.01.14",
+     "url": "https://doi.org/10.1001/jama.2024.20377"
+    },
+    {
+     "name": "Jones Day: Congress expands orphan-drug exemptions from Medicare price negotiation",
+     "date": "2025.07.01",
+     "url": "https://www.jonesday.com/ja/insights/2025/07/congress-expands-orphan-drug-exemptions-from-medicare-price-negotiations"
+    },
+    {
+     "name": "Google Patents: published Prelude applications on KAT6 and JAK2 compounds (search run 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://patents.google.com/"
+    }
+   ]
+  },
+  {
+   "id": "prt13722-kat6a-hr-pos-breast-cancer",
+   "drug": "PRT13722",
+   "brand": "none yet",
+   "codes": "PRT13722",
+   "indication": "Hormone-receptor-positive, HER2-negative advanced breast cancer after a CDK4/6 inhibitor, with fulvestrant, abemaciclib or imlunestrant",
+   "modality": "small molecule",
+   "target": "KAT6A",
+   "mechanism": "An oral, once-daily degrader that marks the histone acetyltransferase KAT6A for destruction, selectively over its sister enzyme KAT6B (more than 1,000-fold, per the 10-K). KAT6A amplification and activity drive estrogen-receptor signalling in breast cancer; Pfizer's KAT6A/B inhibitor has shown that blocking the pair works in people. Degrading KAT6A alone is meant to keep the anti-tumour effect and spare the blood counts. No approved medicine works this way.",
+   "stage": "Phase 1",
+   "stageDetail": "First-in-human Phase 1/1b (NCT07905001): IND clearance announced 10 Sep 2026, first posted 29 Oct 2026, enrolment begun in the fourth quarter of 2026 (company; the registry's start date of 16 Nov 2026 is an estimate), recruiting at four US sites, up to about 240 patients; monotherapy escalation and backfill, then combinations with fulvestrant, with abemaciclib and fulvestrant, and with imlunestrant, then expansion; registry primary completion 31 Oct 2028. No human data. Initial proof-of-concept data are guided for the second half of 2027. Launch build (my estimate; nothing agreed with the FDA): proof-of-concept data late 2027 and expansion and dose-optimisation data in 2028 (registry primary completion October 2028); a randomized Phase 3 of about 400 patients after a CDK4/6 inhibitor, like Pfizer's KATSIS-1, starting about mid-2029, with progression-free survival read out about mid-2032; filing late 2032 and a standard review, approval late 2033; launch modelled at 2033.75, about 1.25 years after the 2032.5 the tracker uses for Olema's OP-3136.",
+   "designations": "None disclosed.",
+   "rights": "Wholly owned worldwide; designed in house, nothing owed to others. Lilly supplies abemaciclib (Verzenio) and imlunestrant (Inluriyo) for the combination cohorts under a clinical supply agreement of October 2026 (no economic terms disclosed); Prelude keeps all rights.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned, no royalties owed. I assume Prelude sells it in the US and licenses it elsewhere: US sales (about two-thirds) at 55%, the tracker's level for an owned oncology pill sold by a small company, = 36.7 points; sales outside the US (about one-third) through a licensee at about 25% of end-market sales = 8.3 points; total 45%. Against the tracker's breast cancer lines: Olema's OP-3136 50% (owned everywhere, less an 8% royalty), Celcuity 46%, Relay's zovegalisib 42%. No partner exists; this is an assumption.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "My estimate; no published figure. The market file found no breast cancer patient counts by line, so the counts come from the tracker's own records: about 37,000 US patients a year treated second-line after a CDK4/6 inhibitor (Celcuity record, company figure; Olema's record uses about 30,000). KAT6 drugs need no marker. x 30% given a KAT6-class drug at peak in the second half of the 2030s (Pfizer's prifetrastat would be first, and oral SERDs, PI3K/AKT drugs and everolimus compete) = 11,100 x 20% on PRT13722, the third KAT6 drug to market after Pfizer and Olema = about 2,220 patients x about $90,000 net a course (about 10 months on drug, the median progression-free survival with Pfizer's drug, at about $9,000 a month; in line with the $80,000 of the tracker's Olema line for the same target. The commercial reviewer would use about $110,000, which gives about $420M of peak sales and a model value of $1.70 a share, $0.71 after costs; no price source was opened for it, so it is not taken) = about $200M in the US; plus 50% for Europe and Japan (the convention of the Olema line) = $100M; plus about $50M for use in later lines or with a CDK4/6 inhibitor earlier = about $350M. Against comparable drugs: Lilly's Inluriyo, an oral SERD for a marker-selected group, sold $183M in nine months of 2026, its first full year. The figure is below the Olema line's $500M because PRT13722 arrives at least a year after OP-3136 with no human data; a selective degrader that clearly avoids the neutropenia of the dual inhibitor could take more.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.75,
+   "yearsToPeak": 6,
+   "loeYear": 2044.0,
+   "loeBasis": "No patent on PRT13722 is granted as far as the research found, and the company does not say which application covers it. Published Prelude KAT6 families were filed on 16 Jun 2023 (one with a ubiquitin-ligase binding moiety, the degrader form), 8 Nov 2024, 19 Dec 2025, 11 Feb 2026 and 23 Apr 2026, which would expire from June 2043 to April 2046 if granted. I take 2044.0, between the first two families, with no patent term extension, the tracker's convention (Nurix, Relay). Medicare can set a price for a pill from the ninth year after approval: on approval about late 2033 that is about 2042, before the patent date, because breast cancer is not a rare disease. With exclusivity two years shorter (2042) the model value is $1.66 a share and $0.69 after costs (both lines shortened together).",
+   "remainingDevCostUSDm": 230,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 5,
+   "posRationale": "The tracker starts Phase 1 cancer lines at 5 (Immunome, Immunocore, Nurix, Kura, Oric). Up: the class works in people (Pfizer's KAT6A/B inhibitor with fulvestrant gave a 30.2% response rate and 10.7 months of median progression-free survival in 43 CDK4/6-pretreated patients and is in a 400-patient Phase 3), hormone-receptor-positive breast cancer has well-defined registrational endpoints, and Lilly supplies the combination partners. Down: no human data at all; whether degrading KAT6A alone keeps the effect of blocking both enzymes is untested; it is at least third in its class, so it must show better tolerability (Pfizer's drug: grade 3 or worse neutropenia 44%, taste disturbance 84%) to win a place; and Prelude would fund a randomized Phase 3. I put approval at 5%, the tracker's Phase 1 solid-tumour base with nothing added (second check; the first draft had 6%): no person had received a selective KAT6A degrader before this trial, it is third in its class, and the tracker gives Olema's OP-3136 for the same target 7% with human safety data; peers at the same stage: Oric's enozertinib in exon 20 (6%), Nurix's NX-1607 (4%). Next event, initial proof-of-concept data in the second half of 2027: 45% that they show confirmed responses with acceptable blood counts; approval given that is about 11%, and 45% x 11% = 5%. The line is negative at 5% (-$29M) because the engine charges a share of the $230M development cost; with approval certain it would be +$59M (profits worth $215M against $156M of development, both discounted), so it is kept. Remaining cost $230M (my estimate, from the number of patients): the rest of the Phase 1/1b, about 240 patients at about $200,000 each = $48M; dose optimisation or a randomized Phase 2 part, about 100 patients = $20M; a Phase 3 of about 400 patients at about $300,000 each with progression-free and overall survival follow-up = $120M; manufacturing, toxicology, clinical pharmacology and the filing about $40M; total about $228M. That is at the low end for a 400-patient global Phase 3: the tracker's Olema line carries $300M for a programme that includes its own Phase 1b/2.",
+   "keyTrial": "NCT07905001: open-label, non-randomised, multicentre Phase 1/1b in locally advanced or metastatic HR+/HER2- breast cancer after standard therapy (no prior KAT6 drug); Part 1 monotherapy escalation and backfill; Part 2 combination escalation with fulvestrant (2A), abemaciclib plus fulvestrant (2B) and imlunestrant (2C); Part 3 expansion of each combination. Primary endpoints dose-limiting toxicity and adverse events, and investigator-assessed response rate in the backfill and expansion parts.",
+   "efficacy": "No human data. Preclinical (AACR 2026): durable complete regressions in HR+/HER2- xenografts at well-tolerated low doses, synergy with endocrine therapy, CDK4/6 and PI3K-alpha inhibitors, activity in ESR1-mutant and resistant models. The bar in people is Pfizer's Phase 1: 30.2% response rate (95% CI 17.2% to 46.1%) and 10.7 months of median progression-free survival with fulvestrant in 43 CDK4/6-pretreated patients (21.7% second line, 40.0% third line or later).",
+   "safety": "No human data. Prelude reports a better blood-count profile than Pfizer's prifetrastat in animals, without figures. In Pfizer's Phase 1 (fulvestrant arm) treatment-related taste disturbance occurred in 83.7% (none grade 3) and neutropenia in 65.1% (44.2% grade 3 or worse); 7% stopped for side effects.",
+   "evidenceGaps": "No human data or doses. No KAT6A-selective drug has been tested in people. No breast cancer patient counts by line in the fact files (the tracker's own counts are used). Which patent family covers the molecule is not disclosed and none is granted. No FDA interaction beyond the IND; no designation. Olema's OP-3136 efficacy figures were not verified in the market file.",
+   "nextCatalyst": "Updated preclinical data at SABCS, 8-11 Dec 2026; initial proof-of-concept data in the second half of 2027.",
+   "competition": "Pfizer's prifetrastat (PF-07248144, KAT6A/B inhibitor) is in the 400-patient Phase 3 KATSIS-1 with fulvestrant against everolimus and endocrine therapy after a CDK4/6 inhibitor. Olema's OP-3136 (KAT6 inhibitor, with Aurigene) reported first Phase 1 data at ASCO 2026 and presents combination data at SABCS (poster dated 9 Dec 2026; the result is not in the fact files) (tracker line: Phase 1, peak $500M, 7% approval, launch 2032.5). Approved after a CDK4/6 inhibitor: oral SERDs (elacestrant, imlunestrant), capivasertib, alpelisib and everolimus with endocrine therapy; gedatolisib and others are coming.",
+   "categoryName": "HR+/HER2- breast cancer after CDK4/6 inhibitors (KAT6)",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Prifetrastat (Pfizer, Phase 3), OP-3136 (Olema, Phase 1), Inluriyo (imlunestrant), Orserdu (elacestrant), Truqap (capivasertib), everolimus with endocrine therapy.",
+   "risks": [
+    "Degrading KAT6A alone loses the activity of blocking both KAT6A and KAT6B",
+    "Pfizer's Phase 3 fails or shows a safety problem for the class",
+    "Third to market behind Pfizer and Olema, with no clear tolerability edge",
+    "Prelude cannot fund a randomized Phase 3 without a partner or a large raise"
+   ],
+   "sources": [
+    {
+     "name": "Prelude Q3 2026 results press release (8-K exhibit)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/prld-ex99_1.htm"
+    },
+    {
+     "name": "Prelude corporate presentation, November 2026 (8-K exhibit)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/prld-ex99_2.htm"
+    },
+    {
+     "name": "Prelude 10-K for 2025",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526099428/prld-20251231.htm"
+    },
+    {
+     "name": "Prelude release: FDA clears the IND for PRT13722 (8-K exhibit)",
+     "date": "2026.09.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526387232/prld-ex99_1.htm"
+    },
+    {
+     "name": "Prelude 8-K: PRT13722 preclinical data at AACR 2026",
+     "date": "2026.04.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526162620/d135229d8k.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07905001 (PRT13722 Phase 1/1b)",
+     "date": "2026.11.30",
+     "url": "https://clinicaltrials.gov/study/NCT07905001"
+    },
+    {
+     "name": "Mukohara et al., PF-07248144 (KAT6A/B inhibitor) Phase 1, Nature Medicine",
+     "date": "2024.06.01",
+     "url": "https://doi.org/10.1038/s41591-024-03060-0"
+    },
+    {
+     "name": "Trials-in-progress abstract: KATSIS-1, Phase 3 of prifetrastat (PF-07248144) with fulvestrant (CancerNetwork; date not captured)",
+     "date": "2026.12.09",
+     "url": "https://www.cancernetwork.com/view/104-katsis-1-randomized-phase-3-trial-evaluating-kat6-inhibitor-pf-07248144-prifetrastat-plus-fulvestrant-in-hr-her2-advanced-metastatic-breast-cancer-after-progression-on-cdk4-6-inhibitor-based-therapy"
+    },
+    {
+     "name": "Lilly Q3 2026 results release (Finviz copy; Inluriyo sales; secondary copy)",
+     "date": "2026.10.29",
+     "url": "https://finviz.com/news/411197/lilly-reports-third-quarter-2026-financial-results-raises-full-year-guidance-and-highlights-regulatory-progress-across-the-portfolio"
+    },
+    {
+     "name": "Google Patents: published Prelude applications on KAT6 and JAK2 compounds (search run 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://patents.google.com/"
+    },
+    {
+     "name": "Prelude pipeline page (undated, read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://preludetx.com/pipeline/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Prelude 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462062/prld-20260930.htm"
+  },
+  {
+   "name": "Prelude 10-Q, Q3 2026, note 9: Incyte option and AbCellera agreements (XBRL page R18)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462062/R18.htm"
+  },
+  {
+   "name": "Prelude Q3 2026 results press release (8-K exhibit)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/prld-ex99_1.htm"
+  },
+  {
+   "name": "Prelude corporate presentation, November 2026 (8-K exhibit)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/prld-ex99_2.htm"
+  },
+  {
+   "name": "Prelude 10-K for 2025",
+   "date": "2026.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526099428/prld-20251231.htm"
+  },
+  {
+   "name": "Prelude 10-K for 2025: research cost by programme (XBRL page R52)",
+   "date": "2026.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526099428/R52.htm"
+  },
+  {
+   "name": "Prelude 10-K for 2025: income taxes note (XBRL page R23)",
+   "date": "2026.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526099428/R23.htm"
+  },
+  {
+   "name": "Prelude 2025 results press release (8-K exhibit)",
+   "date": "2026.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526099424/prld-ex99_1.htm"
+  },
+  {
+   "name": "Prelude Q1 2026 results press release (8-K exhibit)",
+   "date": "2026.05.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526218162/prld-ex99_1.htm"
+  },
+  {
+   "name": "Prelude Q2 2026 results press release (8-K exhibit)",
+   "date": "2026.08.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526343469/prld-ex99_1.htm"
+  },
+  {
+   "name": "Prelude 8-K: Incyte option agreement, stock purchase and SMARCA2 pause",
+   "date": "2025.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000092963825004115/a8k.htm"
+  },
+  {
+   "name": "Prelude release: exclusive option agreement with Incyte (8-K exhibit 99.1)",
+   "date": "2025.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000092963825004115/exhibit99-1.htm"
+  },
+  {
+   "name": "Prelude release: strategic update and SMARCA2 pause (8-K exhibit 99.2)",
+   "date": "2025.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000092963825004115/exhibit99-2.htm"
+  },
+  {
+   "name": "Prelude 8-K: April 2026 underwritten offering",
+   "date": "2026.04.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526164510/d131537d8k.htm"
+  },
+  {
+   "name": "Prelude release: FDA clears the IND for PRT12396 (8-K exhibit)",
+   "date": "2026.02.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526034564/prld-ex99_1.htm"
+  },
+  {
+   "name": "Prelude release: FDA clears the IND for PRT13722 (8-K exhibit)",
+   "date": "2026.09.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526387232/prld-ex99_1.htm"
+  },
+  {
+   "name": "Prelude 8-K: PRT13722 preclinical data at AACR 2026",
+   "date": "2026.04.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526162620/d135229d8k.htm"
+  },
+  {
+   "name": "Prelude pipeline page (undated, read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://preludetx.com/pipeline/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07469891 (PRT12396 Phase 1)",
+   "date": "2026.12.08",
+   "url": "https://clinicaltrials.gov/study/NCT07469891"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07905001 (PRT13722 Phase 1/1b)",
+   "date": "2026.11.30",
+   "url": "https://clinicaltrials.gov/study/NCT07905001"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06313593 (Incyte INCB160058 Phase 1; read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06313593"
+  },
+  {
+   "name": "Trials-in-progress abstract: KATSIS-1, Phase 3 of prifetrastat (PF-07248144) with fulvestrant (CancerNetwork; date not captured)",
+   "date": "2026.12.09",
+   "url": "https://www.cancernetwork.com/view/104-katsis-1-randomized-phase-3-trial-evaluating-kat6-inhibitor-pf-07248144-prifetrastat-plus-fulvestrant-in-hr-her2-advanced-metastatic-breast-cancer-after-progression-on-cdk4-6-inhibitor-based-therapy"
+  },
+  {
+   "name": "Mukohara et al., PF-07248144 (KAT6A/B inhibitor) Phase 1, Nature Medicine",
+   "date": "2024.06.01",
+   "url": "https://doi.org/10.1038/s41591-024-03060-0"
+  },
+  {
+   "name": "Jakafi (ruxolitinib) US prescribing information, DailyMed (revised 7/2026)",
+   "date": "2026.07.01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b"
+  },
+  {
+   "name": "Incyte Q3 2026 results release (BioSpace copy of Business Wire; secondary copy)",
+   "date": "2026.10.29",
+   "url": "https://biospace.com/press-releases/incyte-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "Incyte ASH 2026 abstracts preview (Investing News copy; secondary copy)",
+   "date": "2026.11.04",
+   "url": "https://investingnews.com/incyte-to-present-new-data-highlighting-progress-across-its-hematology-portfolio-at-ash-2026-2678477427/"
+  },
+  {
+   "name": "BioPharma Dive: FDA approves Mimrylo (rusfertide) in polycythemia vera",
+   "date": "2026.08.31",
+   "url": "https://www.biopharmadive.com/news/fda-approve-mimrylo-takeda-protagonist-polycythemia-vera/829153/"
+  },
+  {
+   "name": "OncLive: AJ1-11095 Phase 1 results at EHA 2026",
+   "date": "2026.06.13",
+   "url": "https://www.onclive.com/view/aj1-11095-shows-spleen-responses-and-symptom-improvement-in-post-type-i-jak-inhibitor-myelofibrosis"
+  },
+  {
+   "name": "BioPharma Dive: Lilly to acquire Ajax Therapeutics (seen in a search summary)",
+   "date": "2026.04.27",
+   "url": "https://biopharmadive.com/news/lilly-ajax-deal-acquire-jak-myelofibrosis-drug/818523"
+  },
+  {
+   "name": "Mesa et al., MPN burden in the US (prevalence per 100,000, citing Mehta 2014), BMC Cancer",
+   "date": "2016.02.27",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4769833"
+  },
+  {
+   "name": "Tremblay et al., Diagnosis and treatment of polycythemia vera: a review, JAMA (PubMed abstract)",
+   "date": "2025.01.14",
+   "url": "https://doi.org/10.1001/jama.2024.20377"
+  },
+  {
+   "name": "Jones Day: Congress expands orphan-drug exemptions from Medicare price negotiation",
+   "date": "2025.07.01",
+   "url": "https://www.jonesday.com/ja/insights/2025/07/congress-expands-orphan-drug-exemptions-from-medicare-price-negotiations"
+  },
+  {
+   "name": "Lilly Q3 2026 results release (Finviz copy; Inluriyo sales; secondary copy)",
+   "date": "2026.10.29",
+   "url": "https://finviz.com/news/411197/lilly-reports-third-quarter-2026-financial-results-raises-full-year-guidance-and-highlights-regulatory-progress-across-the-portfolio"
+  },
+  {
+   "name": "Google Patents: published Prelude applications on KAT6 and JAK2 compounds (search run 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://patents.google.com/"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data)",
+   "date": "2026.11.19",
+   "url": "https://stockanalysis.com/stocks/prld/forecast/"
+  },
+  {
+   "name": "RTTNews: Prelude shares jump on the day of the Incyte agreement",
+   "date": "2025.11.04",
+   "url": "https://www.rttnews.com/3590066/prelude-therapeutics-spikes-can-the-pipeline-keep-up.aspx"
+  },
+  {
+   "name": "SEC EDGAR filing list for Prelude (submissions API, read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0001678660.json"
+  },
+  {
+   "name": "Schedule 13D/A (OrbiMed), April 2026 offering",
+   "date": "2026.04.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000094787126000463/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Schedule 13D/A (Baker Bros. Advisors), April 2026 offering",
+   "date": "2026.04.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1678660/000110465926046848/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Yahoo Finance daily price history for PRLD, Nov 2025 to Dec 2026 (secondary price source; read by the second check)",
+   "date": "2026.12.09",
+   "url": "https://finance.yahoo.com/quote/PRLD/history/"
+  },
+  {
+   "name": "ClinicalTrials.gov API record for NCT07905001 (start date 16 Nov 2026 marked estimated; read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07905001"
+  }
+ ],
+ "researchNotes": "Researched on request on 9 Dec 2026 from three fact files (finances; drugs, trials and patents; market and competitors) compiled that day from SEC filings, company releases and presentations, ClinicalTrials.gov, DailyMed, PubMed and rivals' releases, plus four web searches of my own (US patient counts, Jakafi's price, the status of Incyte's INCB160058, which I then read on ClinicalTrials.gov, and European patient counts). Secondary copies of releases and aggregator pages are marked as such in the source list. Model check (engine run on the final inputs, valuation date 2026.9, discount rate 12%, tax 21%; new shares of the raise counted at the lower of the share price and the model value per share): PRT12396 $11M, PRT13722 -$29M; drugs -$19M; plus cash $140M and other assets $61M = equity $182M; $1.68 per diluted share (108.64M), -63% against $4.52. After costs $0.70 (-85%; spending with a present value of $391M over 8.85 years and a $490M raise, counted at the model value of $1.68 a share because it is below the price: 291.8M new shares); stress test $1.85 (-59%), which drops both lines because neither has reached Phase 3; stress test after costs $0.64 (-86%, taking off $43M of dropped development). At the 8 Dec 2026 close of $3.76 (107.85M diluted shares): $1.69 (-55%), after costs $0.71 (-81%), stress test $1.86 (-50%) and $0.65 (-83%). Sensitivities (model value, then after costs, with the raise held at $490M): Incyte certain to exercise (fee $96.7M, clinical milestones $38.6M, approval 12%) $2.52 and $1.23; Incyte declines (nothing for the programme) $1.01 and $0.35; PRT12396 approval 10 points higher (15%) $1.90 and $0.84, or 0% $1.57 and $0.64; PRT13722 approval 10 points higher (15%) $1.57 and $0.64, lower (0%) $1.73 and $0.73, because at these odds the engine charges more of the development cost as the odds rise than the extra profit is worth; both launches a year later $1.67 and $0.64 (spending to 2036.75); PRT13722 margin 37% $1.66 and $0.69, 53% $1.70 and $0.71; exclusivity two years shorter on both lines $1.66 and $0.69; PRT13722 peak half ($175M) $1.63 and $0.67, double ($700M) $1.78 and $0.76; PRT12396 peak half ($425M) $1.66 and $0.69; royalty 3% $1.66 and $0.69, 12% $1.72 and $0.73; PRT13722 line at zero $1.95 and $0.86; PRT12396 line at zero (other assets kept) $1.58 and $0.65; spending without stock compensation ($62.8M) after costs $0.80; no raise at all -$1.92 after costs. Break-even: the model value equals $4.52 only if PRT13722's peak is about $10.4B on its 5% odds (about $23.1B for the value after costs, and about $26.6B for the mean target of $8.80 on 112.34M shares); no PRT12396 peak does it on a royalty (even $40B gives $3.54). With Incyte certain to exercise and 40% approval odds on both drugs the model gives $2.78. Choices: one royalty line for PRT12396 on the option's terms, with the exercise fee and the assumed clinical milestones in other assets and the assumed regulatory milestones in the line, so nothing is counted twice; nothing for the branch in which Incyte declines; a PRT13722 line because the class has human results, the tracker has patient counts and the trial and guidance give a timeline, held below the Olema OP-3136 line on odds, timing and peak; no line for the mutant-calreticulin conjugate (development candidate to be named by year end; Incyte's antibody INCA033989 is already in Phase 3 for the same patients), the paused SMARCA2 degraders (PRT3789 gave 4 confirmed partial responses in 26 evaluable lung and oesophageal patients in 2024; all trials ended by January 2026; the company would develop them only with a partner) or the payload licences to AbCellera ($6.5M and $6.0M upfronts, already received; milestones and royalties not disclosed); their costs are in the spending. Stock compensation counted as a cost; tax losses not valued. Where the files disagree: the April 2026 offering split (10-Q used); US polycythemia vera counts (65,000 to 150,000; the 100,000 of the tracker's Agios record used); the 2025 release's runway sentence (body text used); the option end date (company February 2027 with a possible three-month extension; the 15-month arithmetic gives about 3 Feb 2027). Evidence gaps that matter: no human data for either drug; no granted patent and no statement of which application covers each drug; the Incyte royalty rate, milestone schedule and royalty term; Incyte's intentions and the reason it stopped recruiting INCB160058; breast cancer and European MPN patient counts by named source; Jakafi's net price and sales by disease; the cost-sharing with AbCellera on the conjugates; 2026 headcount. Share moves: up 150% to $3.98 on 3 Nov 2025, the day of the Incyte agreement, then down 56% to $1.76 the next day and to $1.19 by 7 Nov (secondary price source); up 29% on 24 Nov 2026 and down 10% and 9% on 7 and 8 Dec 2026 with no news found.\n\nSecond check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, finances and arithmetic. Changes: the yearly cost block raised from $60M to $70M, because the half of general research cost left to the two drugs is not carried by their lines (PRT13722's $230M is built per patient and weighted by the engine, PRT12396's line carries $15M), less about $2M a year for the next-generation JAK2 compounds that pass to Incyte on exercise; the raise rebuilt from the same cash schedule at the higher figure, $490M in place of $410M, with the $7.2M of stock compensation in the block left out because it uses no cash and the Incyte fee left out because it is Incyte's choice; PRT12396's base rate raised from 5% to 10%, the general Phase 1 rate, because a blood cancer with established registration endpoints should not start from the solid-tumour rate (its approval odds stay 5%: 45% that Incyte exercises times about 12%); PRT13722's approval odds cut from 6% to 5% and its next-event odds from 50% to 45%, the Phase 1 solid-tumour base with nothing added, because no person had received a selective KAT6A degrader and it is third in its class (the tracker gives Olema's drug for the same target 7% with human safety data). Corrected: the registry's 16 Nov 2026 start for PRT13722 is an estimate, and the company says only that enrolment began in the fourth quarter of 2026; the first draft put the share moves in the wrong order: the jump to $3.98 on 3 Nov 2025 reversed the next day ($1.76 on 4 Nov, $1.19 on 7 Nov; secondary price source); Incyte's $4.00 a share was 0.5% above that day's close, not a premium; Olema presents its combination data at the December breast cancer meeting (poster dated 9 Dec 2026) and no result is in the files; Incyte's INCB160058 trial is in patients already treated with a JAK inhibitor, and its absence from Incyte's ASH programme rests on a secondary copy; Lilly agreed to pay up to $2.3B for Ajax, including milestones; Incyte's stake equals 7.8% of the 80.07M shares outstanding at 11 Nov 2026 (6.1% with warrants), and that it still holds it is not shown; the runway sentence carries no condition about the Incyte fee; the US polycythemia vera count of 100,000 is the figure in the tracker's Agios record, not a company figure; the 6% royalty is the middle of \"single digit\", not a sourced common level. Added: the primary completion of Pfizer's KATSIS-1 (22 Jul 2027) as an event for PRT13722. Both reviewers kept the grades (Unproven; Early signal) and the read (Not cheap on closer look): even certain exercise leaves the value well below the price. The first draft's values were $1.67 a share (-63%), $1.28 after costs, $1.85 in the stress test and $1.15 after costs, with the new shares counted at the price; on the engine as it stands since 9 Dec 2026, which counts them at the model value when that is lower, its inputs give $0.72 and $0.65 after costs. The final values are $1.68 (-63%), $0.70 after costs (-85%), $1.85 (-59%) and $0.64 (-86%). Not taken, because each raises the value on low or medium-to-low confidence or without a source opened: PRT12396 peak sales of $1.0B on a US prevalence of 45 to 57 per 100,000 (150,000 to 190,000 patients; $1.69 and $0.71 after costs); a PRT13722 price of about $110,000 a course and a $420M peak ($1.70 and $0.71); PRT12396 approval odds of 6% ($1.70 and $0.72); the commercial reviewer's $65M a year and $455M raise, lower than the $70M taken (his changes together give $1.71 and $0.74). Kept by both reviewers: the 6% royalty, the $600M of milestones in the line and $61M in other assets (each payment counted once), the 45% chance of exercise, the launches, exclusivity dates, margins and development costs ($230M for PRT13722 is at the low end for a 400-patient global Phase 3; the Olema record carries $300M), the share count, cash and debt; about $7M of near-certain PRT12396 cost before Incyte decides is weighted by the engine, about $0.05 a share. New since the draft: nothing material; EDGAR shows no Prelude filing after 16 Nov 2026 (odds reviewer, 9 Dec 2026), and the PRT12396 registry entry was updated on 8 Dec 2026 with its dates unchanged. Checked again when the changes were applied: the Incyte 8-K of 4 Nov 2025 (option entered 3 Nov 2025; $35M cash; 6,250,000 shares at $4.00; $100M on exercise; up to $775M of clinical and regulatory milestones, not split; single-digit royalties; option to the later of 30 days after the IND-ready package or 15 months, tolling capped at three months); the Q3 2026 10-Q (80,070,666 shares at 11 Nov 2026; cash $23.4M and securities $116.6M; restricted cash $2.7M; deferred revenue $19.6M; liabilities $51.3M; no borrowings); the Q3 release (enrolment in PRT13722's Phase 1 began in Q4 2026; runway into the second quarter of 2028 with no condition; proof-of-concept data in the second half of 2027); and the two registry entries (NCT07469891: start 29 Apr 2026 actual, primary completion April 2028 estimated; NCT07905001: start 16 Nov 2026 estimated, primary completion 31 Oct 2028 estimated). Not re-checked: the price history (secondary source only); Incyte's ASH programme (secondary copy); the US prevalence figures; Olema's breast cancer meeting poster; the KATSIS-1 date, taken from the tracker's Olema record.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $4.52 the market cap is $467M on 103.26M shares (warrants counted), $491M diluted, and cash is $140.0M with no debt, so the market pays about $327M for two drugs that no person had received before 2026 and an option that Incyte decides on by about February 2027. The Incyte agreement lifted the shares 150% to $3.98 on 3 Nov 2025, a move that reversed the next day ($1.76 on 4 Nov and $1.19 on 7 Nov; secondary price source). From a low close of $1.345 on 2 Dec 2025 they then more than tripled, through the April 2026 offering at $4.44 and the two IND clearances; they rose 29% on 24 Nov 2026 with no news found and fell to $3.76 by 8 Dec. The model values the drug lines at -$19M (PRT12396 $11M on a 6% royalty and 5% approval odds; PRT13722 -$29M at 5% odds, where the development the engine charges outweighs the expected profit) and the expected Incyte payments that do not need approval at $61M; with cash that is $182M, or $1.68 per diluted share, -63% against the price. After the spending the model does not charge and the raise a 2033 launch needs it is $0.70 (-85%), with the new shares counted at the model value because it is below the price. Even with Incyte certain to exercise, the model gives $2.52. The five analysts' mean target of $8.80 would need about $27B of peak sales for PRT13722 on its odds.",
+  "marketFears": [
+   "Incyte lets the option lapse in February to May 2027, having its own next-generation compound",
+   "No human data for either drug until 2027",
+   "If Incyte exercises, Prelude keeps only a single-digit royalty and milestones",
+   "PRT13722 is at least third among KAT6 drugs, behind Pfizer's Phase 3",
+   "Cash lasts into the second quarter of 2028, so a raise comes before any data are mature"
+  ],
+  "closesGap": [
+   {
+    "event": "Incyte's option decision (guided February 2027, extendable to about May 2027)",
+    "date": "2027-02-03"
+   },
+   {
+    "event": "PRT12396 early Phase 1 data (guided 2027; second half my estimate)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "PRT13722 initial proof-of-concept data (guided second half of 2027)",
+    "date": "2027-10-15"
+   },
+   {
+    "event": "Equity raise (my estimate)",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "PRT12396 Phase 1 primary completion and expansion data (registry April 2028)",
+    "date": "2028-04-30"
+   }
+  ],
+  "trapRisks": [
+   "The risk here is the reverse of a trap: the price is above the model value and rests on the option and on early-stage enthusiasm; if Incyte declines, the model value falls to $1.01 a share.",
+   "Incyte exercises but the royalty is at the low end of single digits: at 3% the model value is $1.66.",
+   "A raise of about $490M by 2035 on this record's costs (108M shares even at $4.52, 105% of the basic count; the tracker counts about 292M at the model value of $1.68), and more shares at a lower price; the first is likely in 2027 or 2028.",
+   "PRT13722 shows that degrading KAT6A alone is not enough, or Pfizer's Phase 3 shows a problem for the class.",
+   "The conjugate programme and discovery keep the cost base near $70M a year outside the two lines whatever the data show."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $140.0M at 30 Sep 2026 (plus $2.7M restricted), with no debt. Operating cash use was $51.0M in nine months (falling from $21.7M to $13.8M a quarter); Q3 expenses were $19.9M including $2.0M of stock compensation. The company guides cash into the second quarter of 2028; the sentence carries no condition and does not mention the Incyte fee. It raised about $90M gross in April 2026 at $4.44 (net about $85.4M) and has $310M of shelf (expiring May 2027) and a $25M at-the-market programme unused. On this record's costs (about $70M a year outside the two lines, $62.8M of it in cash, and the lines' development at the model's weight) the money runs out about August 2028 and the shortfall to the end of 2035 is about $488M; at full development cost it is about $670M. I assume $490M of new equity, which the tracker counts at the model value of $1.68 a share because it is below the price (about 292M shares); the $100M exercise fee, if paid, would cut the need to about $390M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $182M, or $1.68 per diluted share (108.64M shares), against $4.52, a gap of -63%; after about $70M a year of overhead, discovery and pre-launch cost to the end of 2035 and a $490M raise, counted at the model value because it is below the price, it is $0.70 (-85%), and the stress test gives $1.85 (-59%) and $0.64 (-86%) after costs. The market pays about $327M above cash; the model finds $42M (the drug lines at -$19M and the Incyte payments at $61M). The price is out of reach of the odds alone: Incyte certain to exercise gives $2.52, and 40% approval odds on both drugs with certain exercise give $2.78; it needs PRT13722 to be a drug of about $10.4B a year on its 5% odds, against $350M modelled and $500M for the Olema line ahead of it. At $3.76 the gaps are -55% and -81%. The read would change with human data that lift the odds well above Phase 1 rates: PRT12396 showing molecular responses without cytopenias, or PRT13722 showing responses with clearly better blood counts than Pfizer's drug."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "PRT12396, JAK2 V617F mutant-selective inhibitor, polycythemia vera and myelofibrosis (Incyte option); PRT13722, KAT6A degrader, breast cancer",
+  "reason": "Neither drug has human data: both entered Phase 1 in 2026. PRT12396 targets a validated driver in a franchise Jakafi shows to be worth more than $3B a year, but if Incyte buys it Prelude keeps only a single-digit royalty and milestones, and if Incyte declines Prelude keeps a programme the best-placed buyer passed on. PRT13722 is wholly owned and long-lived if it works (applications to about 2043 to 2046, none granted), but it is at least third in its class. Graded Unproven rather than Short-lived because the programmes would have exclusivity into the 2040s; Short-lived would fit if the value comes to rest mainly in a partner's hands, as it would on exercise.",
+  "exclusivityThrough": "2044",
+  "threats": [
+   "Incyte declines the option, or exercises and keeps the value, leaving Prelude a single-digit royalty",
+   "Selective KAT6A degradation or mutant-selective JAK2 inhibition fails to beat the less selective drugs already ahead (Pfizer, Lilly's AJ1-11095)",
+   "About $490M of new equity needed before a launch, 105% of the basic share count even at $4.52"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both reviewers: neither drug has human data, no patent is granted, and on exercise Prelude keeps only a single-digit royalty. The check corrected the order of the share moves around the Incyte agreement and the description of Incyte's stake, and raised the new equity needed before a launch from about $410M to about $490M."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 70,
+  "annualBasis": "The company gives no cost guidance, so this is built from the Q3 2026 10-Q at four times the quarter, on a cash basis apart from stock compensation, which counts as a cost as expensed. G&A: $5.1M in Q3 = $20.3M a year, of which $4.4M is stock compensation. Research outside the two modelled lines, from the 10-Q's table of research cost by programme: discovery $0.5M and other (the SMARCA2 wind-down and older programmes) $0.1M in Q3 = $2.5M a year. General research costs including personnel were $10.7M in Q3 = $42.6M a year, which the company does not split by programme. Half ($21.3M, including about $1.8M of stock compensation) is put here, for discovery chemistry and biology, the mutant-calreticulin conjugate and the degrader payloads. The first draft left the other half to the two drugs, but their lines do not carry it: PRT13722's $230M is built per patient and weighted by the engine, and PRT12396's line carries only $15M, so $10M to $15M a year of fixed research staff is charged nowhere; $12.0M is added (about $1.0M of it stock compensation; second check). The next-generation JAK2 compounds pass to Incyte on exercise, so about $2M a year (my estimate) is taken off. Added as before: the conjugate's move towards an IND once a candidate is named at the end of 2026, about $10M a year (my estimate; AbCellera leads manufacturing under the 2023 collaboration, and the cost-sharing is not disclosed); and selling cost before launch, about $50M in 2032 and 2033 (my estimate), about $6M a year spread over the 8.85 years to the end of 2035. Total $20.3M + $2.5M + $21.3M + $12.0M + $10M + $6M - $2M = $70.1M, entered as $70M (the first draft had $60M; the reviewers proposed $65M and $70M). Without stock compensation ($7.2M) it is about $62.8M, which gives $0.80 after costs instead of $0.70. Check against today: Q3 expenses at an annual rate are $79.6M, and cash used in operations was $13.8M in Q3 and $51.0M in nine months. The company's runway, into the second quarter of 2028 from $142.7M at 30 Sep 2026, implies about $85M to $90M a year of cash use; this figure in cash ($62.8M) plus the two lines as the model charges them comes to about $75M in 2027, and with the lines at full cost to about $110M, so the guidance sits between the two. Not in this figure: the development of the two modelled drugs, and selling cost after launch, which the tracker leaves to the margin.",
+  "untilYear": 2035.75,
+  "untilBasis": "PRT13722, the only line Prelude would sell, is modelled to launch at 2033.75, and the tracker charges corporate cost for two years after a first launch, so the cost runs to 2035.75, 8.85 years from the valuation date. PRT12396 would be sold by Incyte and brings only a royalty. Modelled sales of PRT13722 if approved are small by then (about $15M in 2034 and $72M in 2035 on the schedule), so the drug would not carry this cost by that date; the rule's date is kept. The company's own runway, into the second quarter of 2028, ends more than five years before that launch.",
+  "raiseUSDm": 490,
+  "raiseBasis": "Followed year by year from 30 Sep 2026 to 2035.75 (my arithmetic, rebuilt by the second check). Start: $140.0M of cash and securities; no committed funding (the shelf and at-the-market programme are capacity, not money). Out each year: the spending above in cash, $62.8M a year (the $7.2M of stock compensation in the $70M is left out, because it uses no cash); PRT13722's development as the model charges it, 25.6% of $230M = $58.9M spread evenly to 2033.75, about $8.4M a year; PRT12396's as the model charges it, 25.6% of $15M = $3.8M in 2027. In: no contracted inflow can be dated; the $100M exercise fee is Incyte's choice and is already valued in other assets at 45%, so it is not counted here; the AbCellera and Incyte deferred revenue is already in cash; interest on the cash ($7.0M in nine months of 2026) is not counted, by convention. Cash at each year end: $122M (2026), $47M (2027), -$24M (2028), -$95M (2029), -$167M (2030), -$238M (2031), -$309M (2032), -$378M (2033), -$441M (2034), -$488M (2035.75); on this schedule the cash runs out about August 2028. The shortfall is about $488M; I take $490M. The tracker counts the new shares at the model value of $1.68 a share, because that is below the share price of $4.52: about 291.8M new shares, 2.7 times today's diluted count (108.4M at $4.52). Because each share is sold at the model value ($1.68), which is above the value after costs ($0.70), a raise adds more per new share than the existing shares are worth after costs: a smaller raise lowers the figure after costs and a larger one lifts it. With no raise at all it is -$1.92 (equity of $182M less $391M of spending, over 108.64M shares), so the raise is entered at the shortfall and not above it. If Incyte exercises, the $100M fee cuts the shortfall to about $388M; a $390M raise gives $0.53 after costs. At full development cost (the lines unweighted) the shortfall is about $670M, which gives $0.91.",
+  "_checkNote": "The second check found the first draft's $60M a year too low: the half of general research cost it left to the two drugs is not carried by their lines, so $12M of fixed research staff is added and about $2M for JAK2 compounds that pass to Incyte on exercise is taken off, giving $70M. The raise was rebuilt from a cash schedule that leaves out stock compensation and interest: a shortfall of about $488M, entered as $490M, leaving out the Incyte fee. Since 9 Dec 2026 the tracker counts the new shares at the model value ($1.68), so a larger raise lifts the figure after costs; with the fee the raise would be $390M and the figure $0.53."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "prt12396-jak2-v617f-mpn",
+  "drug": "PRT12396",
+  "indication": "JAK2 V617F-positive polycythemia vera and myelofibrosis",
+  "evidence": "No human data: the Phase 1 began on 29 Apr 2026 and no results had been reported by 16 Nov 2026. The case rests on preclinical selectivity for the mutant, a target validated by ruxolitinib, early activity in people for a less selective rival (AJ1-11095) and Incyte's $60M payment for an option. Early signal is the lowest grade that fits a programme without a failed or disputed trial, and it is at the bottom of that grade.",
+  "vsStandard": "No comparison possible. The standard, ruxolitinib, controls spleen size and symptoms but causes anaemia in 96% and low platelets in 70% of myelofibrosis patients (label); hydroxyurea and interferon are used first in high-risk polycythemia vera, and Mimrylo controls haematocrit without phlebotomy in about 77% against 33% on placebo. PRT12396 has to show allele-burden reduction and blood counts that ruxolitinib cannot give.",
+  "mechanism": "The pathway is validated (JAK2 inhibition by ruxolitinib); selective inhibition of the V617F mutant through the JH2 pseudokinase domain is not yet validated in people, and Incyte's own selective inhibitor stopped recruiting at 37 patients without published data, in a trial of patients already treated with a JAK inhibitor, a different group from PRT12396's.",
+  "path": "Not agreed. Dose escalation in 2026 and 2027, expansion in 2027 and 2028 to inform the registration path; if Incyte exercises it would run registrational trials in myelofibrosis and polycythemia vera, which I assume start about mid-2028, for a launch about 2033. No designation.",
+  "risk": "Incyte declines the option on dose-escalation data, or mutant selectivity does not translate into benefit in people.",
+  "provesIt": {
+   "event": "Incyte's option decision (February to May 2027), then early Phase 1 data in 2027",
+   "date": "2027-02-03"
+  },
+  "_checkNote": "Kept at Early signal, at the bottom of the grade, by both reviewers: there are no human data, and the case rests on a validated pathway, preclinical selectivity and Incyte's $60M for the option. The check added that Incyte's own selective inhibitor is in a JAK-pretreated population unlike PRT12396's, so the two are not directly comparable, and marked its absence from Incyte's ASH programme as resting on a secondary copy. The grade turns on Incyte's decision and the first Phase 1 data in 2027."
+ }
+}

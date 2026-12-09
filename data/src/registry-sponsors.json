@@ -1,0 +1,12 @@
+{
+ "about": "Sponsor names on ClinicalTrials.gov that belong to a company on the tracker or the first-pass list but do not match its name. Read by scripts/build-data.mjs for the New mechanisms page. Added 9 Dec 2026: three subsidiaries of companies with a full record (Immatics, Ascendis, Recursion's Exscientia), two operating subsidiaries of companies with a quick model (Bicycle, Zymeworks), and Galecto Biotech AB, the Swedish subsidiary of the company that was renamed Damora Therapeutics in November 2025.",
+ "also": {
+  "IMTX": ["Immatics Biotechnologies GmbH"],
+  "ASND": ["Ascendis Pharma Oncology Division A/S"],
+  "RXRX": ["Exscientia AI Ltd., a wholly owned subsidiary of Recursion Pharmaceuticals, Inc."],
+  "BCYC": ["BicycleTx Limited"],
+  "ZYME": ["Zymeworks BC Inc."],
+  "DMRA": ["Galecto Biotech AB"]
+ },
+ "not": []
+}

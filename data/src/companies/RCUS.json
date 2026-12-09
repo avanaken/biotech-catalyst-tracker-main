@@ -1,0 +1,944 @@
+{
+ "ticker": "RCUS",
+ "name": "Arcus Biosciences, Inc.",
+ "exchange": "NYSE",
+ "hq": "Hayward, California",
+ "website": "https://arcusbio.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, strategic review, activist or takeover approach found (EDGAR filing list read 9 Dec 2026; no activist Schedule 13D; a web search that day found none). Gilead Sciences holds 31,424,760 shares (Schedule 13D/A for an event of 5 Aug 2026), 21.8% of the 29 Oct 2026 count, but no longer has any right in casdatifan: its casdatifan option lapsed in February 2025, it declined the $100M continuation payment in April 2026, its option period ended on 14 Jul 2026 and its three directors left the board on 5 Aug 2026. Gilead keeps licences to domvanalimab, AB308, zimberelimab and quemliclustat, none of which has a running pivotal trial, and time-limited options on AB801, AB598, the oral TNF programme and one oncology research programme. Taiho holds casdatifan and the older drugs in Japan and certain other Asian countries (not China). The chief operating officer resigned effective 30 Mar 2026; no change of chief executive found.",
+ "profile": "clinical_stage",
+ "oneLiner": "Arcus develops casdatifan, an oral HIF-2a inhibitor for clear cell kidney cancer, in a Phase 3 trial with cabozantinib after immunotherapy (PEAK-1, readout about mid-2028) and a first-line Phase 3 with nivolumab and ipilimumab that is about to start; its other late-stage drugs (domvanalimab, quemliclustat) failed in 2025 and 2026.",
+ "whyOnList": "Researched on 9 Dec 2026 to replace the first-pass row on the value screen, which carried a Gilead profit share, $223M of debt and $2.5B of peak sales for PEAK-1 that the filings do not support. At $17.84 the market cap is $2.57B and the market pays about $1.74B above cash net of debt for casdatifan and the early immunology programmes. The model values the drugs at -$115M (second-line kidney cancer $67M, Taiho's territory $17M, first-line kidney cancer -$200M because its committed Phase 3 is charged in full against a 15% chance) and the shares at $4.77 (-73% against the price), or $1.71 after the costs the drug lines leave out and the raise they imply. The price equals the model value only if casdatifan reaches about $4.1B of peak sales in second-line use alone, against the $500M modelled, so the price rests on first-line success that the model weights at 15% after Merck's first-line triplet failed.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Immunology"
+ ],
+ "market": {
+  "price": 17.84,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 2568.8,
+  "sharesBasicM": 143.99,
+  "sharesDilutedM": 149.6,
+  "sharesNote": "Basic: 143,990,614 shares at 29 Oct 2026 (Q3 10-Q cover); $17.84 x 143.99M = $2,569M. The cover count includes the October 2026 offering: 127,333,376 shares at 30 Jul 2026 plus the 16,428,572 offering shares (closed 23 Oct 2026, 8-K) = 143,761,948, and the remaining 228,666 are equity-plan issuance (my arithmetic). No shares issued after 29 Oct 2026 were found; the at-the-market agreement barred sales until 30 days after 21 Oct 2026. One class of common stock, not ADSs; no warrants, pre-funded warrants, convertibles or performance units found. Diluted: RSUs 4,342,257 (4,297,977 at 30 Jun 2026 plus 44,280 granted after, October 2026 prospectus supplement) added in full; ESPP about 0.3M (30 Sep 2026) added in full; options 17,483,825 (17,395,615 at 30 Jun 2026 at a weighted $20.19 plus 88,210 granted later at $28.18, a weighted $20.24) add nothing as one block at $17.84. That understates dilution because the filings give no price ranges and some options are well below the price: the 3.4M granted in 2025 at a weighted $12.75 would add about 0.97M shares by the treasury method (3.4M x (1 - 12.75/17.84)) if all were still outstanding. Diluted = 143.99 + 4.34 + 0.30 + about 0.97 = about 149.6M, the more dilutive reading. At the mean analyst target of $39.25 the option block adds 8.47M net shares (17.48M x $20.24 = $353.9M of proceeds buys back 9.02M shares), for about 157.1M.",
+  "cashUSDm": 963.7,
+  "cashDate": "2026-09-30",
+  "cashNote": "Step 1, reported: cash and cash equivalents $151M plus marketable securities $479M current and $64M non-current = $694M at 30 Sep 2026 (Q3 10-Q balance sheet). Step 2, pro forma: plus the net proceeds of the October 2026 offering, about $269.7M (16,428,572 shares at $17.50 including the underwriters' option, underwriters paid $16.45 a share; closed 23 Oct 2026), whose shares are already in the 29 Oct 2026 cover count = $963.7M. Not added: restricted cash of $3M, which secures lease letters of credit; the $18M receivable from Taiho, of which the $15M casdatifan milestone due in the first quarter of 2027 is counted once, as a dated receipt that offsets the PEAK-1 development cost in the second-line line (Taiho's clinical milestones are booked as advance cost-sharing for the global study); any cash spent from 1 Oct to the 25 Nov 2026 price date (about $90M at the Q3 operating cash use of $88M a quarter), which the model does not deduct, as in the other records.",
+  "debtUSDm": 135,
+  "debtNote": "Hercules term loan: $100M of principal drawn, carried at $102M at 30 Sep 2026 (paid-in-kind interest added); cash interest the greater of 10.45% or prime plus 1.95%, effective rate about 13%; interest only to 1 Sep 2028, then 25 monthly instalments to maturity on 1 Sep 2030; a 9% end-of-term charge; repayments of $15M in 2028, $46M in 2029 and $49M in 2030, $110M in all with paid-in-kind interest and the charge (10-K schedule at 31 Dec 2025). Counted at the $102M carrying value. Undrawn: $50M on a BLA/NDA-enabling clinical milestone, $50M on approval and $50M at the lender's discretion; minimum-cash covenants start 1 Jul 2027. Also counted, $33M: the liabilities to AstraZeneca under the PACIFIC-8 arrangement at 30 Sep 2026, including $18M of milestones fully accrued in other non-current liabilities; they arise from the domvanalimab trial with durvalumab that was stopped in the third quarter of 2026 under a termination amendment, are owed for a programme with no future value, and so behave like debt; the payment dates are not disclosed (the $18M sits in non-current liabilities, so after 30 Sep 2027 at the earliest). Total $102M + $33M = $135M. Not counted: the $21M liability from the 2021 sale to BVF of future royalties on the 'BVF Program', an inflammatory-disease research programme Arcus discontinued in the first quarter of 2025; no product will carry the royalty, the 10-K puts its fair value at an immaterial amount and books it down at a negative 6.1% imputed rate, so no cash is expected to be paid. Deferred revenue ($48M), the Taiho advance cost-sharing liability ($32M, settled by work Arcus does, not cash) and operating leases ($99M at 31 Dec 2025) are left out by the tracker's definition.",
+  "quarterlyOpexUSDm": 140,
+  "runwayGuidance": "Q3 2026 release and 10-Q (4 Nov 2026): cash is expected to fund operations into 2029, counting the $288M gross raised in October 2026; before the raise every 2026 statement said until at least the second half of 2028, and the 5 May and 5 Aug 2026 releases guided to about $600M at the end of 2026. The 23 Nov 2026 8-K on the PRISM-1 stop says nothing about cash, so the runway has not been restated since the pancreatic trial stopped. R&D guidance moved from a meaningful decrease in 2026 (25 Feb 2026) to remaining relatively consistent in the near term (4 Nov 2026). No 2027 spending guidance. Operating cash use was $138M, $119M and $88M in the first three quarters of 2026 ($345M) and $482M in 2025.",
+  "ltmRevenueUSDm": 67,
+  "consensusPriceTargetUSD": 39.25,
+  "analystRatingSummary": "15 analysts (stockanalysis.com forecast page, data updated 24 Nov 2026): consensus Strong Buy (12 Strong Buy, 1 Buy, 2 Hold, 0 Sell); mean target $39.25, median $43, range $23 to $47. Actions on 23 and 24 Nov 2026 after the PRISM-1 stop: Leerink Buy, $49 to $41; Citi Buy, $50 to $47; Bank of America Hold, $28 to $24; William Blair Buy; LifeSci Capital Buy, $46. Consensus 2026 revenue $72.57M; later years behind a paywall. No named analyst peak-sales figure for casdatifan was found; the first-pass row's consensus revenue of $1.8B for 2032 is unverified. Revenue in the nine months of 2026 was $67M, nearly all from Gilead and Taiho collaboration accounting; it ends with the Gilead option period."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. The tracker gives no value to a technology platform as such. Contracted partner payments: the only dated one, Taiho's $15M casdatifan milestone due in the first quarter of 2027, is counted once as an offset to PEAK-1 development cost (second-line line), not here. Gilead's remaining options (AB801, AB598 at $150M each if exercised after a clinical milestone; the TNF programme at $45M or $150M; an oncology research programme at $60M or $150M) and up to $500M of domvanalimab approval milestones are not counted: none can be dated or weighted on the evidence, and domvanalimab's Phase 3 trials have all stopped. Taiho's remaining milestones on the older drugs (up to $130M clinical and regulatory and $145M commercial for each) are not counted for the same reason. Not valued: AB102 (MRGPRX2, Phase 1 in healthy volunteers since July 2026, no results) and the preclinical immunology programmes (TNFR1, CCR6, CD89, STAT6, CD40L); their cost is in the spending. Tax: federal net operating losses of $170M, state losses of $49M, federal research credits of $59M, state $25M and foreign $3M at 31 Dec 2025 (gross deferred tax assets $425M against a $412M valuation allowance; 10-K tax note); the engine taxes every drug's profit at 21% and does not value tax losses or credits, so they are unvalued upside. No royalty interests, listed stakes or priority review vouchers found.",
+ "thesis": {
+  "bull": [
+   "Casdatifan works in the same way as Merck's belzutifan, which the FDA approved with lenvatinib in PEAK-1's patients (after immunotherapy) on 24 Sep 2026 after a randomized, open-label Phase 3 that replaced cabozantinib rather than adding to it (progression-free survival 14.6 against 10.6 months on cabozantinib, hazard ratio 0.74); the class sold $716M in 2025 and $776M in nine months of 2026, so the mechanism, the endpoint and the market are established.",
+   "In its own single-arm studies casdatifan with cabozantinib gave confirmed responses in 44% and a median of 14.5 months without progression in 43 patients after immunotherapy (16.5 months in those who had had a TKI), and alone it gave 36% confirmed responses, 13.0 months and a median survival of about 35 months in 121 heavily pretreated patients with 28 months of follow-up; against belzutifan's own trial those later-line figures are higher, though not compared head to head.",
+   "PEAK-1 is a 720-patient double-blind trial against cabozantinib plus placebo, close to fully enrolled, with a registry primary completion in April 2028; adding a HIF-2a drug to a TKI after immunotherapy has already worked once in a randomized trial.",
+   "Arcus now owns casdatifan everywhere except Taiho's territory, with no profit share; Taiho exercised its option for $15M and owes a $30M clinical milestone triggered in the second quarter of 2026 ($15M received in the third quarter, $15M due in the first quarter of 2027), and would pay royalties from high single digits to mid-teens on its sales.",
+   "Cash of about $964M after the October 2026 raise; the company says it lasts into 2029, past the PEAK-1 readout."
+  ],
+  "bear": [
+   "Merck is about three years ahead in second line with an approved HIF-2a combination, and is also approved after surgery with pembrolizumab (12 Jun 2026) and in late line; its zanzalintinib combinations (LITESPARK-033 and -034) are in Phase 3. Casdatifan would arrive about 2029 with a different partner drug and no head-to-head data, and its partner drug cabozantinib goes generic in the US from 2030 to 2031.",
+   "The first-line case, which carries most of the company's own sales framing, has been hurt by Merck's LITESPARK-012: adding belzutifan to pembrolizumab and lenvatinib missed both progression-free and overall survival in April 2026, with more patients stopping for side effects (51.6% against 36.2%). AstraZeneca dropped the Phase 3 part of its casdatifan combination with volrustomig after immune side effects, and the casdatifan triplet with ipilimumab has shown grade 3 immune events, including one case of myositis, myocarditis and myasthenia gravis.",
+   "Anaemia (95% of patients on casdatifan alone, grade 3 or worse related anaemia 47%) and low oxygen (21%, grade 3 or worse 11%) are on-target effects that need monitoring and transfusion or dose changes; they are class effects, and casdatifan's figures give it no edge over belzutifan's label (grade 3 or worse anaemia 47% on casdatifan alone against 20% to 29% for the nearest measures on the Welireg label; grade 3 or worse low oxygen 14% with cabozantinib against 10% to 12%; the definitions differ, so the comparison is rough) in a market Merck already serves.",
+   "Three Phase 3 failures in a year (STAR-221 in December 2025, STAR-121 in April 2026, PRISM-1 in November 2026) and the stop of PACIFIC-8 leave casdatifan as the only late-stage drug, while the cost base (about $560M a year of R&D and G&A at the Q3 2026 rate) still carried 601 full-time staff at 31 Dec 2025 (the latest count) and six immunology programmes.",
+   "On the model's costs Arcus needs about $1.4B more than it has before casdatifan's sales could carry the company, about 78.5M shares at today's price, and it has raised equity three times since February 2025 ($150M at $11.00, $288M at $18.25, $288M at $17.50)."
+  ],
+  "keyDebate": "Is casdatifan a second HIF-2a drug that takes a share of the second-line market Merck has opened (about $0.5B at peak on the model) and perhaps a first-line triplet with nivolumab and ipilimumab, or the backbone of kidney cancer treatment in every line, as the company's $5B-plus framing implies? The price needs about $4.1B of second-line sales, or a first-line win the model weights at 15% after Merck's first-line triplet failed."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-20",
+   "windowEnd": "2026-12-20",
+   "dateLabel": "About 20 Dec 2026 (my arithmetic: 60 days from 21 Oct 2026)",
+   "certainty": "estimated",
+   "event": "Lock-up from the October 2026 offering ends; the at-the-market programme (about $200M of capacity, my inference) is already usable",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "No sizable at-the-market sales at or below $17.50 before the year-end results.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1724521/000119312526428916/d117931d424b5.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q4 2026 (company); March 2027 (registry)",
+   "certainty": "guided",
+   "event": "First patient in PEAK-20, the first-line Phase 3 of casdatifan with nivolumab and ipilimumab against nivolumab and ipilimumab (660 patients; the company guides the fourth quarter of 2026, the registry lists a March 2027 start and still showed not yet recruiting on 9 Dec 2026)",
+   "assetId": "casdatifan-1l-ccrcc",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Started by the end of the first quarter of 2027, with the design and any FDA feedback on it described.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07961603"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026 (guided)",
+   "certainty": "guided",
+   "event": "New ARC-20 cohorts start (casdatifan with ivonescimab in first line; randomized casdatifan with tivozanib against tivozanib after belzutifan), and the casdatifan arms of the BMS (pumitamig) and Pfizer (tivunatamig) studies open",
+   "assetId": "casdatifan-1l-ccrcc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "All four open on time; early data guided for 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001724521/000172452126000056/a2026q38kexhibit991.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "December 2026 (registry primary completion)",
+   "certainty": "estimated",
+   "event": "AB102 (MRGPRX2) single and multiple ascending dose study in 130 healthy volunteers completes (NCT07662057); no date guided for results",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Clean safety and a half-life that supports once-daily dosing, with a dose chosen for the chronic hives study.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07662057"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Two to three months after 4 Nov 2026 (guided)",
+   "certainty": "guided",
+   "event": "PEAK-1 enrolment complete (720 patients; casdatifan with cabozantinib against placebo with cabozantinib after immunotherapy)",
+   "assetId": "casdatifan-2l-ccrcc",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Enrolment announced complete by the year-end results, with the readout guided to the first half of 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001724521/000172452126000056/a2026q38kexhibit991.htm"
+  },
+  {
+   "date": "2027-01-29",
+   "windowEnd": "2027-01-29",
+   "dateLabel": "29 Jan 2027 (registry primary completion)",
+   "certainty": "estimated",
+   "event": "AstraZeneca's eVOLVE-RCC02 (volrustomig with or without casdatifan, cut to a nine-patient Phase 1b) reaches primary completion",
+   "assetId": "casdatifan-1l-ccrcc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A disclosed reason for the stop that points to the volrustomig dose rather than to casdatifan.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07000149"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated from the 25 Feb 2026 date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results: the first cash runway and spending statement since PRISM-1 stopped, 2027 plans and the PEAK-1 readout timing",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Runway extended past 2029 by cuts to the cost base after PRISM-1 and domvanalimab, with R&D guided below the 2026 level.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000007/a2025q48kexhibit991.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (contractual, 10-Q)",
+   "certainty": "guided",
+   "event": "Taiho pays the second $15M of the $30M casdatifan clinical milestone triggered by PEAK-1 enrolment in Japan (counted once, as an offset to PEAK-1 development cost)",
+   "assetId": "casdatifan-taiho-territory",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Received in the quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000058/rcus-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (guided; moved from Q4 2026)",
+   "certainty": "guided",
+   "event": "ARC-20 cohort of casdatifan with an anti-PD-1 antibody and axitinib starts, to support a planned Phase 3 (PEAK-21)",
+   "assetId": "casdatifan-1l-ccrcc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Started in the half, with PEAK-21 given a start date.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001724521/000172452126000056/a2026q38kexhibit991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided in the Q2 2026 release)",
+   "certainty": "guided",
+   "event": "AB102 proof-of-concept study in chronic spontaneous urticaria begins",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "A placebo-controlled design with a clear dose; the two rival MRGPRX2 drugs (EVO756, EP262) failed in this disease, so a change of lead disease would also be informative.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000042/a2026q28kexhibit991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; date within the year not given)",
+   "certainty": "guided",
+   "event": "More mature progression-free and overall survival for first-line casdatifan with zimberelimab, with and without ipilimumab, and first data from the ivonescimab cohort",
+   "assetId": "casdatifan-1l-ccrcc",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "12-month progression-free survival held near 69% in the doublet as follow-up matures, a median above 18 months in sight, and immune side effects in the triplet no worse than nivolumab with ipilimumab alone.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001724521/000172452126000056/a2026q38kexhibit991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided)",
+   "certainty": "guided",
+   "event": "More mature overall survival for the second-line casdatifan and cabozantinib cohort (43 patients; 18-month survival 77% at the September 2026 cut-off)",
+   "assetId": "casdatifan-2l-ccrcc",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Median overall survival not reached or above 30 months, and the median time without progression held at about 14 months or more.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001724521/000172452126000056/a2026q38kexhibit991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided)",
+   "certainty": "guided",
+   "event": "Early data from the randomized ARC-20 cohort of casdatifan with tivozanib against tivozanib after belzutifan, and clinic entry of the oral TNF inhibitor (CCR6 and CD89 possibly in 2027; STAT6 and CD40L candidates ready for IND)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Activity after belzutifan in the randomized cohort, and the TNF programme in the clinic so that Gilead's option can be decided.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001724521/000172452126000056/a2026q38kexhibit991.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-07-01",
+   "dateLabel": "1 Jul 2027 (loan terms)",
+   "certainty": "fixed",
+   "event": "Hercules loan covenants start to apply (minimum cash of half the funded amount if market capitalisation falls below a threshold not disclosed)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "No covenant test bites; cash stays far above $50M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000009/rcus-20251231.htm"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Late 2027 to 2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Further equity raise, a regional partnership for casdatifan or more borrowing (the model's cash need is about $1.4B to 2032.0; cash lasts into 2029 on the company's guidance)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Money raised after a positive PEAK-1 readout at a price above today's, or a partner outside the US paying a large sum up front.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000058/rcus-20260930.htm"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Primary completion April 2028 (registry); topline about mid-2028 (my estimate; data guided to 2028 on the Q3 call, secondary)",
+   "certainty": "estimated",
+   "event": "PEAK-1 topline: progression-free survival by blinded central review for casdatifan with cabozantinib against placebo with cabozantinib",
+   "assetId": "casdatifan-2l-ccrcc",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "A hazard ratio of 0.70 or better (LITESPARK-011 gave 0.74 for belzutifan with lenvatinib against cabozantinib), a median near 15 months or more against about 10.5 months, and no adverse trend in overall survival.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07011719"
+  }
+ ],
+ "assets": [
+  {
+   "id": "casdatifan-2l-ccrcc",
+   "drug": "casdatifan",
+   "brand": "none yet",
+   "codes": "AB521",
+   "indication": "Advanced clear cell renal cell carcinoma after an anti-PD-(L)1 drug, with cabozantinib (second line; some later-line use)",
+   "modality": "small molecule (oral)",
+   "target": "HIF-2a",
+   "mechanism": "An oral pill taken once a day (100 mg) that blocks HIF-2a, the transcription factor that drives clear cell kidney tumours when the VHL gene is lost, as it is in nearly all of them. The same target as Merck's approved belzutifan; it also suppresses erythropoietin, which causes anaemia.",
+   "stage": "Phase 3",
+   "stageDetail": "PEAK-1 (NCT07011719): randomized 2:1, double-blind, casdatifan 100 mg with cabozantinib against placebo with cabozantinib, 720 patients, started 8 Sep 2025, 212 sites including Japan. The company said on 4 Nov 2026 that enrolment would complete in the next two to three months; the registry gives primary completion in April 2028 and study completion in December 2030; a call summary (secondary) puts the data in 2028. No filing date given, no designation, and no statement found that the FDA has agreed the design or that one trial is enough.",
+   "designations": "None found (orphan, fast track, breakthrough) in the 10-K, the 10-Qs or the 2026 releases; the FDA orphan database was not queried directly.",
+   "rights": "Designed by Arcus and wholly owned except in Japan and certain other Asian countries (not China), licensed to Taiho (option exercised Q4 2025). Gilead's casdatifan option lapsed in February 2025 and no profit share exists. No licensor royalty or milestone on casdatifan was found in the filings. Arcus bears the cost of the global trials.",
+   "econType": "owned",
+   "netMarginPct": 47,
+   "econNote": "My estimate. Arcus has no partner outside Taiho's territory, so I model it selling in the US itself (about 72% of the peak build) at 57%, within the tracker's range for an owned cancer drug sold by a small specialist field force to oncologists and urologists who already prescribe the class, plus sales outside the US and Taiho's territory (about 28%: Europe, China, the rest) at about 25%, through a partner or at lower prices since Arcus has no sales organisation there: 0.72 x 57 + 0.28 x 25 = 48.0, entered as 47% because this would be Arcus's first launch. No licensor royalty is owed on casdatifan; Taiho's royalties to Arcus are in a separate line. The patient's cabozantinib is bought from Exelixis by payers, not by Arcus, so it does not touch the margin. The tracker's Relay record uses 42% (US sales with a licensee outside the US and a 2.5-point royalty), Celcuity's 46% (worldwide own sales less a Pfizer royalty) and Olema's 50% to 55%; this sits between them because Arcus owes no royalty.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate, built from patients; not consensus. US: about 80,450 kidney cancers in 2026 (American Cancer Society), about 70% clear cell = about 56,300. About 15% are metastatic at diagnosis (SEER 2016-2022) and some localized and regional cases relapse; I take about 30% reaching advanced disease (my assumption) = about 17,000 a year, of whom about 85% start first-line drug treatment = about 14,500. In a US database of 8,534 patients 48.4% went on to second line (JAMA Netw Open 2025) = about 7,000; about 85% have had a PD-(L)1 drug first = about 6,000; about 20% had cabozantinib with nivolumab first and are not candidates for a cabozantinib regimen (my assumption) = about 4,800 eligible. Belzutifan with pembrolizumab after surgery (approved 12 Jun 2026) means that some patients who relapse into second line will already have had a HIF-2a drug, which PEAK-1 excludes; I take about 8% off for that (my assumption) = about 4,400. HIF-2a drugs with a TKI used in about half of second-line patients once casdatifan is available (belzutifan with lenvatinib was approved only in September 2026; my assumption) = about 2,200, of whom casdatifan takes about 35% as the second entrant about three years later with no safety edge = about 770 starts, plus about 25% for later-line patients who have not had a HIF-2a drug = about 960 starts a year. Time on drug about 1.3 years (median 14.5 months without progression in 43 single-arm patients; belzutifan with lenvatinib was given for a median of 16.8 months) = about 1,250 patient-years, at about $280,000 net a year = about $350M. The price is the low end: Welireg launched at a list price of $26,400 a month, about $317,000 a year, in 2021, and a state price disclosure read by the second check implies about $290,000 to $350,000 net a year today. Outside the US and Taiho's territory: Europe's five largest markets have about as many kidney cancers as the US (about 62,000 in 2022 against 71,759) at about half the price and slower access, plus China and others; I add 40% of US sales, about $140M, which rests on the belzutifan precedent of growing ex-US uptake rather than on a disclosed split. Total about $490M, entered as $500M. Why 35% of the class: casdatifan would be added to cabozantinib, the most used second-line drug and PEAK-1's own control, in a placebo-controlled trial, and the cabozantinib generic from 2030 to 2031 makes the regimen cheaper to payers; against that, Merck has the label, about three years' head start, the adjuvant and late-line uses and two zanzalintinib trials, and casdatifan's safety gives it no edge: grade 3 or worse treatment-related anaemia was 47% on casdatifan alone against 29% for grade 3 decreased haemoglobin on belzutifan alone and 20% for grade 3 events or transfusion with lenvatinib on the Welireg label, and grade 3 or worse low oxygen was 14% with cabozantinib against 10% to 12% on the label (different definitions, so the comparison is rough). The single-arm efficacy figures (44% confirmed responses, 14.5 months) are close to belzutifan with lenvatinib (53%, 14.6 months) but come from 43 patients without a control arm and cannot be set against a randomized trial without that caveat. Hard evidence: belzutifan sold $716M in 2025 and $776M in nine months of 2026, but almost all of that comes from late-line kidney cancer, VHL disease and use after surgery, because its second-line combination was approved only on 24 Sep 2026; those sales do not anchor a second-line figure and I do not set this one against them. Range: $0.3B (a narrow PFS win, hazard ratio about 0.8, with Merck entrenched) to $1.0B (a clear win with a survival trend, the class in 60% of patients and casdatifan in half). The company's framing (a $2B-plus second-line opportunity and about $5B across lines within a $5B to $10B market, Investor Day 20 Oct 2026 and a February 2026 summary, both secondary) describes a market, not this drug's sales, and is not used. The first-pass row's $2.5B had no source. This tracker's Kura record assumes about 24,000 second-line-plus patients a year in the US and EU5 and its Allogene record about 3,500 US candidates after immunotherapy and a TKI; my figures (about 7,000 US second-line and about 3,400 third-line patients a year, about twice that with EU5) are consistent with both.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.0,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "The 10-K gives only a portfolio range: issued and pending patents projected to expire between 2036 and 2045 before any extension. The research file found US 11,407,712 (Arcus; HIF-2a tetralin and tetrahydroquinoline compounds; priority March 2020; adjusted expiry 18 Mar 2041 on Google Patents); that it claims casdatifan is an inference from the assignee, target and dates, not confirmed from the claims. A patent term extension of up to five years, capped at 14 years from approval, could reach about 2043 to 2046; five years of new chemical entity exclusivity from approval would end about 2035.0. Medicare: a pill approved about 2030.0 can be selected seven years later and carry a negotiated price from about the ninth year, about 2039.0, before the patent; the EPIC Act has not passed. I set loss of exclusivity at 2041, the inferred compound patent date without extension, as a middle course between an extension and a Medicare price on part of US sales from about 2039.0. With exclusivity two years shorter (2039) on every line the value is $4.38 a share ($1.49 after costs). Upside not taken: the second check, from a secondary source for the patent, reads the term with an extension as running to about 2043; with 2043 on every line the value is $5.08 ($1.89 after costs). Timeline: enrolment complete about February 2027 (guided); registry primary completion April 2028 and topline about mid-2028 (my estimate); filing about the end of 2028 (my estimate; no date given); approval about the end of 2029 on a standard review of a new drug, ten months from the 60-day filing date and so about twelve months from submission, or earlier on a priority review, which no designation makes likely = launch 2030.0 in the model. Nothing here has been agreed with the FDA as far as the filings show.",
+   "remainingDevCostUSDm": 235,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 52,
+   "posBaseRatePct": 48,
+   "posRationale": "Base 48%, the figure the tracker's peer records use for a cancer drug in Phase 3 (CELC 48, BCAX 48, RLAY 48, ORIC 47, IMRX 45); the rules file's generic Phase 3 rate is about 60%. Up 3 points: the mechanism has worked in a randomized Phase 3 in the same patients, LITESPARK-011, where belzutifan with lenvatinib beat cabozantinib on progression-free survival (hazard ratio 0.74) and was approved on 24 Sep 2026, and belzutifan is approved in two other kidney cancer settings; that trial did not test PEAK-1's design, though: it was open-label and replaced the kinase inhibitor rather than adding to cabozantinib, and it showed no significant survival gain. Up 3 points: PEAK-1 is double-blind and placebo-controlled, adds casdatifan to the same drug the control arm gets, uses blinded central review, and the control is well characterised (10.4 to 10.8 months in CONTACT-03 and LITESPARK-011). Up 3 points: activity is consistent across cohorts on confirmed responses (44% with cabozantinib in 43 patients; 36% alone in 121 heavily pretreated patients with 28 months of follow-up and a median of 13.0 months without progression). Down 2 points: no controlled data of its own; the combination evidence is 43 single-arm patients with a 21-month follow-up. Down 3 points: no FDA agreement on the design or on one trial being enough has been disclosed, no designation, a first filing by Arcus, and a cabozantinib-alone comparator that may look dated beside an approved HIF-2a combination by the time of review. Net 52%: a positive PEAK-1 readout, the next decisive event, at 60%, then approval at about 87% (60% x 87% = 52%); 87% rather than the top of the rules' range because nothing has been agreed with the FDA, the control is cabozantinib alone and the rival's trial showed no significant survival gain. Where it sits: above Relay's 48% for zovegalisib (open-label, against an active drug, no class win in the same design) and Bicara's 45% for ficerafusp alfa, below Olema's 58% for its ESR1-mutant line (a controlled trial of its own). The risk of a win too small to change practice is carried in the peak, not here.",
+   "keyTrial": "PEAK-1 (NCT07011719): Phase 3, randomized 2:1, double-blind; casdatifan 100 mg once daily with cabozantinib against placebo with cabozantinib in advanced clear cell RCC after an anti-PD-(L)1 drug in the most recent regimen and no more than one earlier metastatic regimen; prior HIF-2a inhibitor or cabozantinib excluded; 720 patients; primary endpoint progression-free survival by blinded central review (about 33 months); secondary overall survival (about 64 months), response, duration, safety and kidney cancer symptoms. Supporting: ARC-20 (NCT05536141), the Phase 1/1b dose-escalation and expansion study (512 patients planned).",
+   "efficacy": "ARC-20, data cut-off 4 Sep 2026 (Investor Day 20 Oct 2026; single arm, not randomized). Casdatifan with cabozantinib after immunotherapy, 43 patients for efficacy, median follow-up 21.3 months: confirmed response 44%, disease control 95%, primary progression 5%, median progression-free survival 14.5 months (16.5 months in those who had had a TKI), median overall survival not reached, 18-month survival 77%. Casdatifan alone in late line, 121 patients pooled from four dose cohorts (52% with three or more earlier treatments), median follow-up 28 months: confirmed response 36% (95% CI 26% to 45%), median progression-free survival 13.0 months, median overall survival 34.7 months, 24-month survival 67%. Comparators in their own trials: cabozantinib after immunotherapy 10.4 to 10.8 months and 36% to 41% response (CONTACT-03); belzutifan with lenvatinib 14.6 months and 53% response against cabozantinib's 10.6 months and 40% (LITESPARK-011, 747 patients); belzutifan alone in late line 21.9% response (LITESPARK-005). A Nature paper (July 2026) linked suppression of erythropoietin to response.",
+   "safety": "With cabozantinib (44 patients): treatment-related grade 3 or worse events 77%; anaemia 52%; grade 3 or worse casdatifan-related low oxygen 14%; no grade 4 or 5 casdatifan-related events; 9.1% stopped casdatifan for side effects. Alone (127 patients): grade 3 or worse events 71%; anaemia in 95% (grade 3 or worse treatment-related anaemia 47%); low oxygen 21% (grade 3 or worse treatment-related 11%); casdatifan-related serious events 9%. Side by side with belzutifan's label (Welireg, revised November 2026): decreased haemoglobin in 88% alone, grade 3 in 29% (LITESPARK-005), and grade 3 anaemia events or transfusion in 20% with lenvatinib (LITESPARK-011); hypoxia grade 3 in 10% alone and grade 3 or 4 in 12% with lenvatinib. The ARC-20 figures count treatment-related events in small single-arm cohorts and the label counts laboratory values or all events in randomized trials, so the two are not like for like, but nothing in them gives casdatifan an edge: its grade 3 or worse anaemia alone is higher and its low oxygen with cabozantinib slightly higher. Commercially, prescribers will monitor haemoglobin and oxygen and some patients will need transfusion or dose changes. Belzutifan's label also carries a boxed warning for harm to the foetus; whether casdatifan's would is not known. No clinical hold found.",
+   "evidenceGaps": "No randomized data. Dose reductions and interruptions not reported; discontinuation reported only for the cabozantinib cohort. No FDA agreement, designation or filing date disclosed. The PEAK-1 statistical plan (assumed hazard ratio, power, interim analyses) not disclosed. The casdatifan patent's claims were not read. US list and net prices for Welireg and Cabometyx in 2026 not found in a primary source (a state price disclosure read by the second check implies about $290,000 to $350,000 net a year for Welireg); the number of second-line patients by region comes from my build, not a named source.",
+   "nextCatalyst": "PEAK-1 enrolment complete about February 2027; more mature overall survival for the cabozantinib cohort in 2027; PEAK-1 topline about mid-2028 (registry primary completion April 2028).",
+   "competition": "Merck's belzutifan (Welireg) is approved with lenvatinib after a PD-(L)1 drug (24 Sep 2026), alone after a PD-(L)1 drug and a VEGF TKI (December 2023), with pembrolizumab after surgery (12 Jun 2026) and in VHL disease; Merck and Exelixis run LITESPARK-033 (zanzalintinib with belzutifan against cabozantinib after adjuvant immunotherapy) and LITESPARK-034 (with belzutifan against belzutifan with placebo). Cabozantinib (Exelixis; Ipsen and Takeda outside the US) sold $2.1B in the US in 2025 and goes generic from 15 Jan 2030 at the earliest. Behind casdatifan: NiKang's imdatifan (22% response in 120 patients; its registry trials terminated), Hansoh's HS-10516 (Phase 1); stopped: Novartis's DFF332 and Arrowhead's ARO-HIF2. Tivozanib (Fotivda) sells in late line.",
+   "categoryName": "Clear cell renal cell carcinoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Welireg (belzutifan, alone and with lenvatinib or pembrolizumab), Cabometyx (cabozantinib), Lenvima (lenvatinib), Fotivda (tivozanib), everolimus, zanzalintinib (Exelixis, Phase 3 with belzutifan), imdatifan (NiKang), HS-10516 (Hansoh).",
+   "risks": [
+    "PEAK-1 wins with a hazard ratio near 0.8 or a survival trend against, too little to move prescribers from an approved HIF-2a combination",
+    "Merck's head start, adjuvant use (patients relapsing after belzutifan are less likely to get a second HIF-2a drug) and zanzalintinib combinations shrink the group left for casdatifan",
+    "The FDA questions the relevance of a cabozantinib-alone control once a HIF-2a combination is the standard, or the filing slips",
+    "Anaemia and low oxygen limit use in older or frail patients",
+    "A first launch by a company whose cash lasts into 2029 on its own guidance"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07011719 (PEAK-1)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07011719"
+    },
+    {
+     "name": "Arcus Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001724521/000172452126000056/a2026q38kexhibit991.htm"
+    },
+    {
+     "name": "Arcus release: new ARC-20 data at the casdatifan investor event (Finviz copy; secondary)",
+     "date": "2026.10.20",
+     "url": "https://finviz.com/news/404599/arcus-presents-new-data-from-arc-20-that-demonstrate-the-opportunity-for-casdatifan-to-become-a-foundational-treatment-across-all-lines-of-therapy-in-kidney-cancer"
+    },
+    {
+     "name": "Targeted Oncology: casdatifan ARC-20 safety and efficacy by line (secondary)",
+     "date": "2026.10.20",
+     "url": "https://www.targetedonc.com/view/casdatifan-ab521-multiple-treatment-lines-ccrcc-arc-20"
+    },
+    {
+     "name": "Targeted Oncology: FDA approves belzutifan with lenvatinib (LITESPARK-011 final results; secondary)",
+     "date": "2026.09.24",
+     "url": "https://www.targetedonc.com/view/fda-approves-belzutifan-lenvatinib-advanced-ccrcc"
+    },
+    {
+     "name": "Welireg (belzutifan) label, DailyMed (revised 11/2026)",
+     "date": "2026.11.01",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13e15ee0-d679-4fa9-9430-e2e2170474da"
+    },
+    {
+     "name": "Merck Q4 and full-year 2025 results (Welireg sales)",
+     "date": "2026.02.03",
+     "url": "https://www.msd.com/news/merck-co-inc-rahway-n-j-usa-announces-fourth-quarter-and-full-year-2025-financial-results-highlights-progress-advancing-broad-diverse-pipeline/"
+    },
+    {
+     "name": "Merck Q3 2026 results (Welireg sales; Earnings Whispers copy, secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.earningswhispers.com/article/MRK/2610298599"
+    },
+    {
+     "name": "Exelixis Q3 2026 results (Cabometyx sales, generic entry dates, LITESPARK-033 and -034)",
+     "date": "2026.10.29",
+     "url": "https://biospace.com/press-releases/exelixis-announces-third-quarter-2026-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "Pal et al., CONTACT-03, Lancet 2023",
+     "date": "2023.07.01",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11017728"
+    },
+    {
+     "name": "Line-of-therapy patterns in US metastatic ccRCC, JAMA Netw Open 2025;8(3):e251201",
+     "date": "2025.03.20",
+     "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2831749"
+    },
+    {
+     "name": "American Cancer Society: kidney cancer key statistics (revised 2 Nov 2026)",
+     "date": "2026.11.02",
+     "url": "https://www.cancer.org/cancer/types/kidney-cancer/about/key-statistics.html"
+    },
+    {
+     "name": "SEER Cancer Stat Facts: kidney and renal pelvis cancer (read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://seer.cancer.gov/statfacts/html/kidrp.html"
+    },
+    {
+     "name": "World Cancer Research Fund: kidney cancer statistics by country, 2022 (read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://www.wcrf.org/preventing-cancer/cancer-statistics/kidney-cancer-statistics/"
+    },
+    {
+     "name": "Quartr summary of the Arcus Investor Day (company opportunity framing; secondary)",
+     "date": "2026.10.20",
+     "url": "https://quartr.com/events/arcus-biosciences-inc-rcus-investor-day-2026_Fk6vf6Ws"
+    },
+    {
+     "name": "Google Patents: US 11,407,712 B2 (HIF-2a inhibitors, Arcus)",
+     "date": "2026.12.09",
+     "url": "https://patents.google.com/patent/US11407712B2/en"
+    },
+    {
+     "name": "Arcus 10-K for 2025",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000009/rcus-20251231.htm"
+    },
+    {
+     "name": "FDA: belzutifan with lenvatinib approved for advanced RCC after a PD-(L)1 inhibitor",
+     "date": "2026.09.24",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-combination-lenvatinib-advanced-renal-cell-carcinoma-clear-cell-component"
+    },
+    {
+     "name": "FDA: belzutifan with pembrolizumab approved for adjuvant treatment of RCC",
+     "date": "2026.06.12",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-pembrolizumab-adjuvant-treatment-renal-cell-carcinoma"
+    }
+   ]
+  },
+  {
+   "id": "casdatifan-1l-ccrcc",
+   "drug": "casdatifan",
+   "brand": "none yet",
+   "codes": "AB521",
+   "indication": "Previously untreated advanced clear cell renal cell carcinoma, with nivolumab and ipilimumab (first line)",
+   "modality": "small molecule (oral)",
+   "target": "HIF-2a",
+   "mechanism": "The same HIF-2a pill, added to the nivolumab and ipilimumab immunotherapy doublet.",
+   "stage": "Phase 3",
+   "stageDetail": "PEAK-20 (NCT07961603): Phase 3, randomized 1:1, open-label, casdatifan 100 mg with nivolumab and ipilimumab against nivolumab and ipilimumab, 660 patients, primary endpoint progression-free survival by blinded central review (about 32 months), overall survival secondary (about 86 months). The registry still showed the trial as not yet recruiting on 9 Dec 2026: the company guides a start in the fourth quarter of 2026, the registry lists March 2027 and primary completion in November 2029. The line is staged as Phase 3 in the model although no patient has been enrolled: the company has committed to the trial, it is registered, and no result stands between today and its cost being spent, so its cost is charged in full rather than weighted by the odds, as a Phase 2 line would be. The probability of approval is not rebased for that: it stays at 15%, built from the Phase 2 evidence below. Staged as Phase 2 instead, the line would be worth -$69M and the shares $5.65 ($2.24 after costs), against -$200M and $4.77. Evidence today: ARC-20 first-line cohorts with zimberelimab (Arcus's anti-PD-1), with and without ipilimumab. A second first-line Phase 3 (PEAK-21, with an anti-PD-1 and axitinib) is planned with no date; its feeder cohort starts in the first half of 2027.",
+   "designations": "None found.",
+   "rights": "As for the second-line line: wholly owned outside Taiho's territory. Nivolumab and ipilimumab are Bristol Myers Squibb's; no supply or cost terms for PEAK-20 were found. The $375M development cost assumes the comparator drugs are supplied or paid for outside Arcus's own trial budget; if Arcus must buy nivolumab and ipilimumab for both arms it is too low. Zimberelimab, used in ARC-20, is licensed from WuXi Biologics (royalties high single digits to low teens on zimberelimab sales; none on casdatifan).",
+   "econType": "owned",
+   "netMarginPct": 47,
+   "econNote": "The same 47% as the second-line line, where the build-up is given (US sales by Arcus at 57%, sales outside the US and Taiho's territory at about 25%, no licensor royalty on casdatifan). The same field force would sell both uses, so the added sales could earn more; I have not counted that.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "My estimate of the sales this line adds if PEAK-20 succeeds, net of the second-line use it would replace. US: about 14,500 patients a year start first-line treatment for advanced clear cell disease (the build in the second-line line). After April 2018 60.2% of first-line patients got an immunotherapy combination (JAMA Netw Open 2025); I take about 25% of first-line patients on nivolumab with ipilimumab, the doublet PEAK-20 adds to (my assumption; no split found) = about 3,600. If the triplet wins, I assume it takes about 35% of that group (my assumption, cautious because Merck's first-line triplet failed and the triplet has shown grade 3 immune events) = about 1,270, plus about 30 starts from the immunotherapy-TKI regimens = about 1,300 starts a year, 9% of first-line patients, against the company's aim of HIF-2a use in more than half. Time on casdatifan about 1.5 years (nivolumab with ipilimumab gives a median of about a year without progression; the doublet cohort's 12-month figure was 69%) at about $280,000 net = about $546M. Less the second-line use these patients would otherwise have had: about 48% reach second line, about 80% would be eligible and about 17% would get casdatifan there (the second-line build: 770 of about 4,400) = about 85 starts at 1.3 years = about $31M. US net about $515M; outside the US and Taiho's territory 40% more (as in second line), about $206M. Total about $721M, entered as $700M. A patient treated with casdatifan in first line is not counted again in second line: the second-line line is built on all second-line patients, and this line subtracts the second-line use it would displace. PEAK-21 is not counted. Range: $0.3B (a narrow win confined to part of the nivolumab-ipilimumab group) to $1.5B (a clear win that also displaces immunotherapy-TKI regimens). The company's first-line framing ($4B-plus opportunity, Investor Day 20 Oct 2026, secondary; '$3 billion or more' on the February 2026 call, secondary) is a market description, not an estimate of this drug's sales.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "Same molecule and patents as the second-line line: the inferred compound patent expires 18 Mar 2041 before any extension; the Medicare price clock starts at the first casdatifan approval (about 2030.0), so a negotiated price could apply from about 2039.0 whatever the date of this use. Timeline, my estimate: PEAK-20 starts about the first quarter of 2027 (registry March 2027); enrolment of 660 about two years; registry primary completion November 2029; topline about early 2030; supplemental filing about mid-2030; approval about the first half of 2031 on a standard ten-month review of a supplement; 2031.5 in the model to allow for registry dates that usually slip. Five years to peak because the drug, the sales force and the reimbursement would already be in place.",
+   "remainingDevCostUSDm": 375,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% (rnpv-daily-prompt.md): the evidence today is Phase 2 evidence, since PEAK-20 has not enrolled a patient. The line is staged as Phase 3 in the model only so that the committed trial's cost is charged in full; the probability is not rebased to a Phase 3 rate. Up 5 points: the target is validated in kidney cancer, including with immunotherapy after surgery (belzutifan with pembrolizumab, disease-free survival hazard ratio 0.72, approved June 2026). Up 3 points: casdatifan with zimberelimab gave 50% confirmed responses and 69% of patients free of progression at 12 months in 30 first-line patients, against the company's historical benchmark of about 50% for nivolumab with ipilimumab, and the PEAK-20 control (about a year without progression) is easier to beat on that endpoint than pembrolizumab with lenvatinib (23.7 months). Down 8 points: the only randomized test of adding a HIF-2a drug in first line failed: in LITESPARK-012 (1,688 patients) belzutifan added to pembrolizumab and lenvatinib missed both progression-free and overall survival (20.8 against 23.7 months), with more patients stopping for side effects (51.6% against 36.2%). Down 5 points: immune toxicity with CTLA-4 blockade: AstraZeneca dropped the Phase 3 part of eVOLVE-RCC02 (casdatifan with volrustomig, a PD-1 and CTLA-4 bispecific) after possible immune-mediated events, and the casdatifan triplet with ipilimumab has shown grade 3 hepatitis, colitis and one case of myositis, myocarditis and myasthenia gravis in 31 patients. Down 5 points: the triplet PEAK-20 will test has three months of follow-up and no response or progression-free figure, the doublet evidence uses zimberelimab not nivolumab and is uncontrolled, and the Phase 3 is open-label. Net 15%. Peers: the tracker's Relay record puts its unstarted first-line breast cancer Phase 3 at 18% on uncontrolled later-line evidence with no class failure; this sits lower because of LITESPARK-012. Next decisive event: the 2027 ARC-20 first-line update (mature doublet and triplet progression-free survival and triplet safety), which I put at 60% to come out well, with approval after a good update at about 25% (60% x 25% = 15%). If approval were certain the line would be worth about $303M (present value of profits $592M against $289M of development); it is negative on the model (-$200M) because the committed Phase 3 is charged in full against a 15% chance of approval.",
+   "keyTrial": "PEAK-20 (NCT07961603): Phase 3, randomized 1:1, open-label; casdatifan 100 mg with nivolumab and ipilimumab against nivolumab and ipilimumab in previously untreated advanced clear cell RCC; patients with resting oxygen saturation below 92% excluded; 660 patients; primary endpoint progression-free survival by blinded central review. Supporting: ARC-20 first-line cohorts (casdatifan with zimberelimab, n=30; with zimberelimab and ipilimumab, n=31).",
+   "efficacy": "ARC-20, cut-off 4 Sep 2026, single arm. Casdatifan with zimberelimab (30 patients, median follow-up 11.5 months): confirmed response 50% (including two confirmed after the cut-off), primary progression 6.7%, 86% free of progression at 6 months and 69% at 12 months. With zimberelimab and ipilimumab (31 enrolled, 24 scanned, median follow-up 3.0 months): primary progression 1 of 24; no response figure. Company benchmarks from other trials: pembrolizumab alone 36% confirmed response and 38% free of progression at 12 months; nivolumab with ipilimumab 39% and 50%. Nivolumab with ipilimumab in CheckMate 214: response 39.1%, survival hazard ratio 0.72 against sunitinib at eight years.",
+   "safety": "Doublet: no unexpected safety signals (no figures). Triplet: grade 3 or worse immune-mediated hepatitis (3 patients), colitis (2) and one patient with myositis, myocarditis and myasthenia gravis; no grade 5 events; the 10-Q calls these consistent with nivolumab and ipilimumab. eVOLVE-RCC02 was paused for possible immune-mediated events and its Phase 3 part dropped. The class anaemia and low oxygen apply; PEAK-20 excludes patients with low resting oxygen.",
+   "evidenceGaps": "No randomized data and no triplet efficacy. No FDA agreement on PEAK-20 disclosed; no comparator drug supply terms; the reason AstraZeneca dropped the Phase 3 part of eVOLVE-RCC02 is not stated. No split of first-line patients by regimen from a named source.",
+   "nextCatalyst": "PEAK-20 first patient (company Q4 2026, registry March 2027); mature ARC-20 first-line data in 2027; PEAK-20 topline about early 2030 on the registry date.",
+   "competition": "First line is held by immunotherapy combinations: pembrolizumab with lenvatinib (CLEAR: 23.9 months without progression), nivolumab with cabozantinib (16.6 months), pembrolizumab with axitinib and nivolumab with ipilimumab. Merck's LITESPARK-012 failed to improve on pembrolizumab with lenvatinib by adding belzutifan; LITESPARK-033 tests zanzalintinib with belzutifan after adjuvant immunotherapy. PD-1 and VEGF bispecifics (ivonescimab, pumitamig, tivunatamig) are being combined with casdatifan in other sponsors' trials, not tested against it.",
+   "categoryName": "Clear cell renal cell carcinoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Opdivo plus Yervoy (nivolumab and ipilimumab), Keytruda plus Lenvima, Opdivo plus Cabometyx, Keytruda plus Inlyta, belzutifan (LITESPARK-012 failed in first line), ivonescimab, pumitamig, tivunatamig.",
+   "risks": [
+    "PEAK-20 repeats LITESPARK-012: added toxicity without a progression-free gain",
+    "Immune side effects with ipilimumab are worse in the triplet, as in AstraZeneca's combination",
+    "Immunotherapy-TKI regimens keep most first-line patients, so a win reaches only the nivolumab-ipilimumab group",
+    "Arcus cannot fund PEAK-20 and PEAK-1 without a large raise or a partner"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07961603 (PEAK-20)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07961603"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07000149 (eVOLVE-RCC02)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07000149"
+    },
+    {
+     "name": "Arcus Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001724521/000172452126000056/a2026q38kexhibit991.htm"
+    },
+    {
+     "name": "Arcus 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000058/rcus-20260930.htm"
+    },
+    {
+     "name": "Targeted Oncology: casdatifan ARC-20 safety and efficacy by line (secondary)",
+     "date": "2026.10.20",
+     "url": "https://www.targetedonc.com/view/casdatifan-ab521-multiple-treatment-lines-ccrcc-arc-20"
+    },
+    {
+     "name": "Urology Times: casdatifan activity across settings and first-line benchmarks",
+     "date": "2026.10.20",
+     "url": "https://www.urologytimes.com/view/casdatifan-shows-activity-across-treatment-settings-in-advanced-ccrcc"
+    },
+    {
+     "name": "Urology Times: LITESPARK-012 misses both primary endpoints",
+     "date": "2026.04.21",
+     "url": "https://www.urologytimes.com/view/litespark-012-trial-misses-dual-primary-end-points-in-advanced-ccrcc"
+    },
+    {
+     "name": "OncoDaily: LITESPARK-012 at ESMO 2026 (secondary)",
+     "date": "2026.10.18",
+     "url": "https://oncodaily.com/genitourinary-oncology/litespark-012"
+    },
+    {
+     "name": "FDA: belzutifan with pembrolizumab approved for adjuvant treatment of RCC",
+     "date": "2026.06.12",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-pembrolizumab-adjuvant-treatment-renal-cell-carcinoma"
+    },
+    {
+     "name": "CheckMate 214 eight-year follow-up (PubMed)",
+     "date": "2024.08.01",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39098455/"
+    },
+    {
+     "name": "Line-of-therapy patterns in US metastatic ccRCC, JAMA Netw Open 2025;8(3):e251201",
+     "date": "2025.03.20",
+     "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2831749"
+    }
+   ]
+  },
+  {
+   "id": "casdatifan-taiho-territory",
+   "drug": "casdatifan",
+   "brand": "none yet",
+   "codes": "AB521",
+   "indication": "Second-line clear cell renal cell carcinoma in Japan and certain other Asian countries (not China), sold by Taiho",
+   "modality": "small molecule (oral)",
+   "target": "HIF-2a",
+   "mechanism": "The same drug; Taiho holds the licence in its territory; it has paid Arcus an option fee and owes a clinical milestone, and would pay royalties on its sales.",
+   "stage": "Phase 3",
+   "stageDetail": "Japan is in PEAK-1 (enrolment there triggered a $30M clinical milestone in the second quarter of 2026: $15M received in the third quarter, $15M due in the first quarter of 2027). Taiho exercised its casdatifan option in the fourth quarter of 2025 for $15M under a Second Amendment. No Japanese filing date or regulatory statement found; I assume a filing on the PEAK-1 data about a year after the US.",
+   "designations": "None found.",
+   "rights": "Taiho holds casdatifan in Japan and certain other Asian territories excluding China; Taiho funds development in its territory, while Arcus leads global development and bears the global study costs. Taiho's clinical milestones are booked as advance cost-sharing (a $32M liability at 30 Sep 2026).",
+   "econType": "royalty",
+   "netMarginPct": 9,
+   "econNote": "Royalty line. The filings give tiered royalties from high single digits to mid-teens on Taiho's sales; the tiers are not disclosed. At the modelled peak of about $67M a year Taiho would most likely sit in the first tier, so I assume 9%. No licensor royalty on casdatifan is owed out of it. At half the rate (4.5%) the value is $4.75 a share and at twice (18%) $4.81, against $4.77. Milestones still to come: up to $172M clinical and regulatory and up to $145M commercial under the Second Amendment (whether the $30M already triggered counts against the $172M is not stated, so I take about $142M as left); the filings give no split by event, so I count $60M (my assumption: about $50M on filings and approvals in second line in the US and Japan, and $10M on a first commercial threshold), weighted by this line's odds. The first-line and other milestones are not counted. The $15M due in the first quarter of 2027 is not in this line: it offsets the PEAK-1 development cost in the second-line line.",
+   "peakSalesUSDm": 67,
+   "peakSalesBasis": "My estimate of Taiho's end-market sales in second line. Japan had 21,207 kidney cancers in 2022 against 71,759 in the US (WCRF), about 30%; with the same treatment pattern and casdatifan share as in the US build and prices about half of US prices, the first build gave Japan about $437M x 0.30 x 0.5 = about $66M, plus about 20% for Korea, Taiwan and the other Asian countries in Taiho's territory = about $80M on the earlier $600M second-line peak; scaled in proportion to the $500M second-line peak, $80M x 500 / 600 = about $67M. Belzutifan's international uptake, including Japan, is growing (Merck, Q3 2026), but no country split was found. First-line sales in Taiho's territory are not counted.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.0,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "Assumed to match the US: the Japanese patent family was not researched; Japan grants eight years of re-examination exclusivity to a new drug, which would run to about 2039.0 from a 2031.0 approval (my inference from the general rule, not a source in the files). Launch about a year after the US, on the PEAK-1 data.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 60,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 49,
+   "posBaseRatePct": 48,
+   "posRationale": "The second-line line's 52%, which rests on the same PEAK-1 readout (base 48% as for the peer cancer records CELC, BCAX and RLAY, up for a class result in the same patients, a double-blind design and consistent single-arm activity, down for no controlled data and no disclosed FDA agreement), times about 95% for a Japanese approval on a global trial with Japanese patients = about 49%. Next decisive event: the PEAK-1 readout, at 60%, as in the second-line line; approval after a positive readout is then about 87% x 95% = about 82% (60% x 82% = 49%).",
+   "keyTrial": "PEAK-1 (NCT07011719), with Japanese sites; see the second-line line.",
+   "efficacy": "As for the second-line line (ARC-20; no Japan-specific data reported).",
+   "safety": "As for the second-line line.",
+   "evidenceGaps": "Royalty tiers and milestone events not disclosed; Taiho's own plans for casdatifan not found; Japanese patent expiry not researched.",
+   "nextCatalyst": "Taiho's $15M payment in the first quarter of 2027 (counted in the second-line line); PEAK-1 topline about mid-2028.",
+   "competition": "Belzutifan is sold in Japan by Merck (MSD), whose Q3 2026 release cites international launch uptake including Japan. Cabozantinib is sold in Japan by Takeda.",
+   "categoryName": "Clear cell renal cell carcinoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Welireg (belzutifan), Cabometyx (cabozantinib, Takeda in Japan), Lenvima (lenvatinib).",
+   "risks": [
+    "PEAK-1 fails, which ends this line as well",
+    "Japanese prices and Merck's earlier launch keep sales below the first royalty tier's assumed level"
+   ],
+   "sources": [
+    {
+     "name": "Arcus 10-Q for the quarter ended 30 Sep 2026 (Taiho note)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000058/rcus-20260930.htm"
+    },
+    {
+     "name": "Arcus 10-K for 2025 (Taiho agreement)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000009/rcus-20251231.htm"
+    },
+    {
+     "name": "Arcus Q2 2026 results release (8-K exhibit)",
+     "date": "2026.08.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000042/a2026q28kexhibit991.htm"
+    },
+    {
+     "name": "World Cancer Research Fund: kidney cancer statistics by country, 2022 (read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://www.wcrf.org/preventing-cancer/cancer-statistics/kidney-cancer-statistics/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Arcus 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000058/rcus-20260930.htm"
+  },
+  {
+   "name": "Arcus Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000056/a2026q38kexhibit991.htm"
+  },
+  {
+   "name": "Arcus Q2 2026 results release (8-K exhibit)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000042/a2026q28kexhibit991.htm"
+  },
+  {
+   "name": "Arcus Q1 2026 results release (8-K exhibit)",
+   "date": "2026.05.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000032/a2026q18kexhibit991.htm"
+  },
+  {
+   "name": "Arcus Q4 and full-year 2025 results release (8-K exhibit)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000007/a2025q48kexhibit991.htm"
+  },
+  {
+   "name": "Arcus 10-K for 2025",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000009/rcus-20251231.htm"
+  },
+  {
+   "name": "Arcus 10-K for 2025, note on the BVF royalty liability (R25)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000009/R25.htm"
+  },
+  {
+   "name": "Arcus 10-K for 2025, income tax note (R57)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000009/R57.htm"
+  },
+  {
+   "name": "Arcus 10-Q Q3 2026, potentially dilutive securities (R44)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000058/R44.htm"
+  },
+  {
+   "name": "October 2026 offering prospectus supplement (424B5)",
+   "date": "2026.10.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000119312526428916/d117931d424b5.htm"
+  },
+  {
+   "name": "8-K: October 2026 offering closed",
+   "date": "2026.10.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000050/rcus-20261021.htm"
+  },
+  {
+   "name": "8-K: STAR-121 stopped; Gilead declines the continuation payment; casdatifan rights",
+   "date": "2026.04.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000021/rcus-20260420.htm"
+  },
+  {
+   "name": "8-K: PRISM-1 stopped",
+   "date": "2026.11.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000061/rcus-20261123.htm"
+  },
+  {
+   "name": "8-K: STAR-221 stopped",
+   "date": "2025.12.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452125000120/rcus-20251212.htm"
+  },
+  {
+   "name": "Arcus release: PRISM-1 update (Finviz copy; secondary)",
+   "date": "2026.11.23",
+   "url": "https://finviz.com/news/426208/arcus-provides-update-on-phase-3-prism-1-study-of-quemliclustat-in-metastatic-pancreatic-cancer"
+  },
+  {
+   "name": "OncLive: STAR-221 to be discontinued (secondary)",
+   "date": "2025.12.12",
+   "url": "https://www.onclive.com/view/phase-3-star-221-study-of-first-line-domvanalimab-zimberelimab-plus-chemo-in-upper-gi-cancers-to-be-discontinued"
+  },
+  {
+   "name": "Gilead Schedule 13D/A No. 7",
+   "date": "2026.08.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000110465926092737/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Arcus proxy statement (DEF 14A)",
+   "date": "2026.04.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000025/rcus-20260421.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for Arcus (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001724521.json"
+  },
+  {
+   "name": "SEC EDGAR filing list for Arcus (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0001724521.json"
+  },
+  {
+   "name": "Arcus pipeline page (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://arcusbio.com/our-science/pipeline/"
+  },
+  {
+   "name": "Arcus release: new ARC-20 data at the casdatifan investor event (Finviz copy; secondary)",
+   "date": "2026.10.20",
+   "url": "https://finviz.com/news/404599/arcus-presents-new-data-from-arc-20-that-demonstrate-the-opportunity-for-casdatifan-to-become-a-foundational-treatment-across-all-lines-of-therapy-in-kidney-cancer"
+  },
+  {
+   "name": "Targeted Oncology: casdatifan ARC-20 safety and efficacy by line (secondary)",
+   "date": "2026.10.20",
+   "url": "https://www.targetedonc.com/view/casdatifan-ab521-multiple-treatment-lines-ccrcc-arc-20"
+  },
+  {
+   "name": "Urology Times: casdatifan activity across settings and first-line benchmarks",
+   "date": "2026.10.20",
+   "url": "https://www.urologytimes.com/view/casdatifan-shows-activity-across-treatment-settings-in-advanced-ccrcc"
+  },
+  {
+   "name": "Q4 2025 earnings call transcript (Motley Fool; secondary)",
+   "date": "2026.02.25",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/02/25/arcus-rcus-q4-2025-earnings-call-transcript"
+  },
+  {
+   "name": "Quartr summary of the Q3 2026 call (data timing; secondary)",
+   "date": "2026.11.04",
+   "url": "https://quartr.com/events/arcus-biosciences-inc-rcus-q3-2026_Fk6vf9LB"
+  },
+  {
+   "name": "Quartr summary of the Arcus Investor Day (company opportunity framing; secondary)",
+   "date": "2026.10.20",
+   "url": "https://quartr.com/events/arcus-biosciences-inc-rcus-investor-day-2026_Fk6vf6Ws"
+  },
+  {
+   "name": "BriefGlance summary of the FY2025 release ('$5B' casdatifan framing; secondary, unverified)",
+   "date": "2026.02.25",
+   "url": "https://briefglance.com/companies/arcus-biosciences-inc/pulses/49437"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07011719 (PEAK-1)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07011719"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07961603 (PEAK-20)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07961603"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05536141 (ARC-20)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT05536141"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07000149 (eVOLVE-RCC02)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07000149"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07662057 (AB102 first-in-human)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07662057"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06608927 (PRISM-1)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06608927"
+  },
+  {
+   "name": "Welireg (belzutifan) label, DailyMed (revised 11/2026)",
+   "date": "2026.11.01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13e15ee0-d679-4fa9-9430-e2e2170474da"
+  },
+  {
+   "name": "Targeted Oncology: FDA approves belzutifan with lenvatinib (LITESPARK-011 final results; secondary)",
+   "date": "2026.09.24",
+   "url": "https://www.targetedonc.com/view/fda-approves-belzutifan-lenvatinib-advanced-ccrcc"
+  },
+  {
+   "name": "FDA: belzutifan with pembrolizumab approved for adjuvant treatment of RCC",
+   "date": "2026.06.12",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-pembrolizumab-adjuvant-treatment-renal-cell-carcinoma"
+  },
+  {
+   "name": "Urology Times: LITESPARK-012 misses both primary endpoints",
+   "date": "2026.04.21",
+   "url": "https://www.urologytimes.com/view/litespark-012-trial-misses-dual-primary-end-points-in-advanced-ccrcc"
+  },
+  {
+   "name": "OncoDaily: LITESPARK-012 at ESMO 2026 (secondary)",
+   "date": "2026.10.18",
+   "url": "https://oncodaily.com/genitourinary-oncology/litespark-012"
+  },
+  {
+   "name": "Choueiri et al., LITESPARK-005 (belzutifan against everolimus), NEJM 2024",
+   "date": "2024.08.22",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39167807/"
+  },
+  {
+   "name": "Pal et al., CONTACT-03, Lancet 2023",
+   "date": "2023.07.01",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11017728"
+  },
+  {
+   "name": "Merck Q4 and full-year 2024 results (Welireg sales)",
+   "date": "2025.02.04",
+   "url": "https://www.merck.com/news/merck-announces-fourth-quarter-and-full-year-2024-financial-results/"
+  },
+  {
+   "name": "Merck Q4 and full-year 2025 results (Welireg sales)",
+   "date": "2026.02.03",
+   "url": "https://www.msd.com/news/merck-co-inc-rahway-n-j-usa-announces-fourth-quarter-and-full-year-2025-financial-results-highlights-progress-advancing-broad-diverse-pipeline/"
+  },
+  {
+   "name": "Merck Q3 2026 results (Welireg sales; Earnings Whispers copy, secondary)",
+   "date": "2026.10.29",
+   "url": "https://www.earningswhispers.com/article/MRK/2610298599"
+  },
+  {
+   "name": "Exelixis Q3 2026 results (Cabometyx sales, generic entry dates, LITESPARK-033 and -034)",
+   "date": "2026.10.29",
+   "url": "https://biospace.com/press-releases/exelixis-announces-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "name": "Line-of-therapy patterns in US metastatic ccRCC, JAMA Netw Open 2025;8(3):e251201",
+   "date": "2025.03.20",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2831749"
+  },
+  {
+   "name": "American Cancer Society: kidney cancer key statistics (revised 2 Nov 2026)",
+   "date": "2026.11.02",
+   "url": "https://www.cancer.org/cancer/types/kidney-cancer/about/key-statistics.html"
+  },
+  {
+   "name": "SEER Cancer Stat Facts: kidney and renal pelvis cancer (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://seer.cancer.gov/statfacts/html/kidrp.html"
+  },
+  {
+   "name": "World Cancer Research Fund: kidney cancer statistics by country, 2022 (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://www.wcrf.org/preventing-cancer/cancer-statistics/kidney-cancer-statistics/"
+  },
+  {
+   "name": "Google Patents: US 11,407,712 B2 (HIF-2a inhibitors, Arcus)",
+   "date": "2026.12.09",
+   "url": "https://patents.google.com/patent/US11407712B2/en"
+  },
+  {
+   "name": "KFF: Medicare negotiation timing and the 2025 orphan-drug change",
+   "date": "2025.10.20",
+   "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+  },
+  {
+   "name": "Clinical Trials Arena: Evommune ends EVO756 in chronic spontaneous urticaria",
+   "date": "2026.06.29",
+   "url": "https://www.clinicaltrialsarena.com/news/evommune-terminates-oral-drugs-development-in-csu/"
+  },
+  {
+   "name": "EMJ Reviews: EP262 fails to beat placebo in chronic hives (secondary)",
+   "date": "2026.06.01",
+   "url": "https://www.emjreviews.com/allergy-immunology/news/chronic-hives-drug-fails-to-beat-placebo/"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com)",
+   "date": "2026.11.24",
+   "url": "https://stockanalysis.com/stocks/rcus/forecast/"
+  },
+  {
+   "name": "pharmaphorum: Arcus stops the pancreatic cancer trial (share reaction)",
+   "date": "2026.11.23",
+   "url": "https://pharmaphorum.com/news/arcus-strikes-out-pancreatic-cancer-drug-trial"
+  },
+  {
+   "name": "FDA: belzutifan with lenvatinib approved for advanced RCC after a PD-(L)1 inhibitor",
+   "date": "2026.09.24",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-combination-lenvatinib-advanced-renal-cell-carcinoma-clear-cell-component"
+  }
+ ],
+ "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances; drugs, trials and patents; market and competitors) compiled that day from SEC filings and the XBRL company facts, company releases (some read through secondary copies, marked so in the source list), ClinicalTrials.gov, the Welireg label, Merck and Exelixis reports and published trials; the BVF note of the 10-K was opened again by the writer. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): second-line casdatifan $67M (79% of the positive drug value), Taiho's territory $17M (21%), first-line casdatifan -$200M ($303M if approval were certain: $592M of discounted profit against $289M of development, which the model charges in full because the committed Phase 3 is staged as Phase 3); drugs -$115M; plus cash $963.7M less debt $135M = equity $713M; $4.77 per diluted share (149.6M), -73% against $17.84. After costs $1.71 (-90%; present value of the spending $1,356M, raise $1,400M = 293.6M new shares counted at the model value of $4.77, which is below the price); stress test $3.53 (-80%); stress test after costs $1.29 (-93%). At the 8 Dec 2026 close of $18.31 the model value is -74% and the value after costs $1.71 (the new shares are counted at the model value, so the higher price does not change it). Sensitivities (second-line peak changes carry the Taiho line's peak in proportion): the price equals the model value at about $4.1B of second-line peak sales, and the value after costs at about $6.6B; the mean analyst target of $39.25 needs about $10.0B on this model (at 149.6M shares; the count at that price would be about 157.1M). Second-line peak at half ($250M): $3.86; at $2.0B (the company's second-line framing, which is not a sales estimate): $10.19 ($5.47 after costs). Second-line approval odds 10 points higher (62%, Taiho 59%): $5.13; 10 points lower (42%, Taiho 40%): $4.41. PEAK-1 certain to succeed (approval 87%, Taiho 83%): $6.04 ($2.49 after costs); PEAK-1 failing (second line and Taiho at 0, first line cut to 5%): $2.49 ($0.58 after costs). Launch one year later (second line and Taiho): $4.52; all lines a year later: $4.52. Margin 8 points higher on both owned lines (55%): $5.17; 8 points lower (39%): $4.37. First-line line at zero with its cost dropped: $6.11; at zero odds with its cost kept: $4.18; first-line approval certain: $8.13; first-line line staged as Phase 2 (its cost weighted by the odds): $5.65 ($2.24 after costs). Taiho line at zero: $4.65; royalty at 4.5%: $4.75; at 18%: $4.81. Exclusivity two years shorter (2039) on all lines: $4.38 ($1.49 after costs); to about 2043 on all lines: $5.08 ($1.89 after costs). Spending without stock compensation ($300M a year): $2.15 after costs. Because the new shares are counted at the model value of $4.77, above the value after costs before any raise, a larger raise would raise, not lower, the value after costs, and a smaller one lowers it; that is arithmetic, not a sign that more dilution is good. Choices that follow the tracker's conventions: oncology Phase 3 base of 48% as in the peer records; the first-line Phase 3 that has not enrolled a patient staged as Phase 3 so that its committed cost is charged in full, with its probability left on the Phase 2 evidence; stock compensation counted as a cost in the yearly spending, and the raise built on a cash basis; tax losses not valued; cash at 30 Sep 2026 plus the October raise, not reduced for spending to the price date. Not modelled, and why. AB102 (oral MRGPRX2 antagonist, on the tracker's New mechanisms list): in a 130-person healthy-volunteer study in the Netherlands since 9 Jul 2026 (registry primary completion December 2026), no human data, internally discovered and now wholly owned (Gilead's option expired in May 2026 per the 10-Q; the April 8-K had said Gilead kept it); a chronic spontaneous urticaria proof-of-concept study is guided for mid-2027. The two other MRGPRX2 drugs tested in that disease failed: Evommune's EVO756 missed its Phase 2b endpoint (160 patients; June 2026) and EP262 showed no difference from placebo (113 patients). With no human data, no patient-group size in the files and a failed class in the lead disease, there is no basis for a peak or a timeline, so it has no line; its cost is in the spending and its events in the catalyst list. Domvanalimab (Fc-silent anti-TIGIT antibody, licensed to Gilead): every Phase 3 has stopped (STAR-221 for futility in December 2025, STAR-121 in April 2026, PACIFIC-8 in August 2026) and the remaining studies are winding down; up to $500M of Gilead approval milestones are left on paper only. Quemliclustat (oral CD73 inhibitor): PRISM-1 in first-line pancreatic cancer (about 650 patients) stopped on 23 Nov 2026 after an interim analysis did not reach the survival boundary, with similar results on every endpoint; investigator-led trials continue; no line. Zimberelimab (anti-PD-1, licensed from WuXi Biologics, over 2,600 patients treated) is now used only as the PD-1 partner in casdatifan cohorts; it has no registrational path of its own (in STAR-121 it performed in line with pembrolizumab on survival, an exploratory endpoint). Etrumadenant was returned by Gilead in 2025 and is off the pipeline. AB598 (anti-CD39, Phase 1 to September 2027) and AB801 (AXL, Phase 1 completed April 2026) are off the pipeline page; Gilead holds options on both. The immunology programmes besides AB102 (oral TNFR1-selective inhibitor, clinic 2027 with a Gilead option; CCR6 and CD89, possible clinic 2027; STAT6 and CD40L, IND-ready candidates in 2027) are preclinical and in the spending; the earlier Gilead-funded inflammation options lapsed in May 2025 and July 2026. The late-line casdatifan programme (randomized ARC-20 cohort with tivozanib against tivozanib after belzutifan; a registrational trial planned with no date) has no line: no date, no design and no company sales figure beyond a '$1B-plus' framing; its cost is in the spending and some later-line use is in the second-line peak. Where the files disagree or leave gaps: the market file's Investor Day summary has Gilead keeping an AB102 option and the 10-Q says it expired (I follow the 10-Q); PEAK-1 enrolment 'fully enrolled' on a call summary against the release's 'two to three months' (I follow the release); the OncLive count of 30 patients in the cabozantinib cohort against the company's 43 (I follow the company); PEAK-20's start (company Q4 2026, registry March 2027); whether the $30M Taiho milestone counts against the $172M cap. Not found, and it matters: any FDA agreement on PEAK-1 or PEAK-20; a filing date; designations; the casdatifan patent's claims; 2026 list and net prices of Welireg and Cabometyx; second-line patient numbers by region from a named source (the build uses incidence, stage and line attrition); a sell-side peak-sales figure for casdatifan (the first pass's consensus revenue of $1.8B for 2032 is unverified); 2027 spending guidance and a runway statement after PRISM-1; option price ranges; PACIFIC-8 payment dates; Taiho royalty tiers and milestone events. Other tracker records: the Kura record assumes about 24,000 second-line-plus clear cell patients a year in the US and EU5 and the Allogene record about 3,500 US patients after immunotherapy and a TKI; this record's build (about 7,000 US second-line and 3,400 third-line patients) is consistent with both. The Summit record lists the casdatifan and ivonescimab cohort as a low-importance event; no figure there conflicts.\n\nSecond check, 9 Dec 2026: two independent reviewers went through the draft, one on the commercial case and one on odds, timing, costs and facts; the lead took the more cautious figure where they differed and required an opened source for any change that raises the value. Changes: second-line peak sales cut from $600M to $500M, because the 40% share of the class was an assumption, casdatifan's safety gives it no edge over belzutifan and use of belzutifan after surgery shrinks the pool of second-line patients who have not had a drug of the class, which the build now counts (the $280,000 net price is kept and called the low end); first-line peak cut from $1.0B to $700M, because the share of first line on nivolumab with ipilimumab and the triplet's uptake were assumptions and Merck's own first-line triplet failed; the first-line line staged as Phase 3 in place of Phase 2, because the company has committed to PEAK-20, it is on the registry and no result stands before its cost is spent, so the cost is now charged in full (the probability stays at 15% and is not rebased; the next event stays the 2027 ARC-20 update at 60%, as the draft defined it); second-line approval odds cut from 55% to 52% (60% for the readout times 87% for approval after it, in place of 92%, the top of the rules' range, which does not fit a first filing with nothing agreed with the FDA, a cabozantinib-alone control and a class rival with no significant survival gain); the Taiho line's odds from 52% to 49% (52% x 95%) and its peak from $80M to $67M (scaled with the second-line peak); second-line launch moved from 2029.75 to 2030.0 to match the draft's own timeline (filing about the end of 2028 and a twelve-month review), Taiho's to 2031.0 and the end of the cost block to 2032.0; the raise rebuilt on a cash basis from $1,490M to $1,400M. Corrected: the draft said Taiho had already paid $30M of milestones, when $30M was triggered, $15M was received in the third quarter of 2026 and $15M is due in the first quarter of 2027, and that Taiho pays royalties, when it would pay them on future sales; it set the second-line peak against belzutifan's sales run rate, when those sales come almost entirely from later lines, VHL disease and use after surgery because the second-line combination was approved only on 24 Sep 2026; it called casdatifan's safety a wash against belzutifan, when the grade 3 or worse anaemia and low-oxygen figures are higher (with different definitions); it gave the head count without its date (601 at 31 Dec 2025); it described the rival's second-line trial as this exact design, when it was open-label and replaced the kinase inhibitor rather than adding to cabozantinib; its launch sentence did not add up; and its raise counted about $59M of inflows (launch profit and Taiho milestones that are not contracted) that the drug lines already carry, and counted stock compensation as cash. Both reviewers kept the grades (long-term assets Unproven, pipeline promise Early signal) and the read, Not cheap on closer look. The first draft's values were $6.53 a share (-63%), $3.07 after costs, $5.47 on the stress test and $2.23 on both (its inputs run on the engine as it stands); the final values are $4.77 (-73%), $1.71, $3.53 and $1.29. Staging the first-line line as Phase 3 is the largest single change ($5.65 with it as Phase 2 on the final inputs). The inputs were set from the evidence and not tuned toward the price. The value after costs counts the $1,400M raise at the model value of $4.77, far below the price, which makes about 293.6M new shares and a value after costs of $1.71. The raise is more than half of today's market value (54.5% of the basic count at $17.84): a holder today would own about two thirds of the company after it at that price, and far less if it were sold nearer the model value. Not taken: a longer exclusivity, to about 2043 with a patent term extension, which rests on a secondary source for the patent ($5.08 a share, $1.89 after costs; kept as upside); the odds reviewer's raise of about $1,290M, which also netted interest income against the need, while the tracker's Relay and IAM records leave interest income out ($1.54 after costs at $1,290M). Margins (47%, 47% and a 9% royalty), development costs of $235M and $375M, $350M a year of spending and no other assets were kept by both reviewers. New since the draft: nothing material on EDGAR (only officer share forms on 3 and 4 Dec 2026); the PEAK-20 registry entry is unchanged. Checked again when the changes were applied: the PEAK-20 registry entry (NCT07961603: not yet recruiting on 9 Dec 2026, start March 2027, primary completion November 2029, 660 patients); the Taiho note of the Q3 2026 10-Q ($30M obligated in the second quarter of 2026, $15M received in the third quarter, $15M due in the first quarter of 2027; up to $172M clinical and regulatory and $145M commercial milestones; royalties from high single digits to mid-teens); the Welireg label revised November 2026 (grade 3 decreased haemoglobin 29% alone, grade 3 anaemia events or transfusion 20% with lenvatinib, grade 3 hypoxia 10% alone and grade 3 or 4 12% with lenvatinib); the FDA's approvals of belzutifan with pembrolizumab after surgery on 12 Jun 2026 (disease-free survival hazard ratio 0.72) and with lenvatinib on 24 Sep 2026 (14.6 against 10.6 months, survival not significant). Not re-checked: the state price disclosure behind the $290,000 to $350,000 net range (read by the commercial reviewer, undated); the casdatifan patent's claims and the 2043 term; the patient-flow assumptions in both peak builds, which have no named source; PEAK-1's statistical plan, which is not published. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $3.32 to $1.71 and the stress test after costs from $2.51 to $1.29. No input changed.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $17.84 the market value is $2.57B; less cash of $963.7M (after the October 2026 raise) net of $135M of debt and debt-like items, the market pays about $1.74B for casdatifan and the early immunology programmes. The shares fell 20% on 21 Oct 2026, the day after the ARC-20 investor event and before the $17.50 offering was announced, and are 44% below the 52-week intraday high of $31.735 after three Phase 3 failures in a year and Merck's second-line approval in September 2026. The model puts the drugs at -$115M (second-line casdatifan $67M, Taiho's territory $17M, first-line casdatifan -$200M because a committed Phase 3 is charged in full against a 15% chance), which with net cash gives $4.77 per diluted share, -73% against the price, and $1.71 after the costs the drug lines leave out. The price equals the model value only at about $4.1B of second-line peak sales, against $500M modelled. The mean analyst target of $39.25 would need about $10.0B on this model, so analysts are paying for first-line success and the company's $5B-plus framing.",
+  "marketFears": [
+   "Merck's belzutifan is approved in second line, after surgery and in late line, about three years ahead of casdatifan",
+   "Merck's own first-line triplet failed (LITESPARK-012), which undercuts the first-line case that carries most of the company's sales framing",
+   "Immune side effects in combinations with CTLA-4 blockade: AstraZeneca dropped its Phase 3 combination with casdatifan",
+   "Three Phase 3 failures in a year leave one late-stage drug",
+   "Another large raise: cash lasts into 2029 on guidance, before casdatifan could carry the company",
+   "Cabozantinib, the partner drug, goes generic from 2030, and a Medicare price could apply from about 2039"
+  ],
+  "closesGap": [
+   {
+    "event": "PEAK-1 enrolment complete (guided within two to three months of 4 Nov 2026)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "Year-end results: first runway and spending statement after PRISM-1 (estimated)",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "Mature first-line ARC-20 data, doublet and triplet (guided 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Financing (estimated)",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "PEAK-1 topline (registry primary completion April 2028; topline about mid-2028, my estimate)",
+    "date": "2028-04-30"
+   }
+  ],
+  "trapRisks": [
+   "PEAK-1 fails: the model value falls to $2.49 a share and $0.58 after costs.",
+   "PEAK-1 wins narrowly and Merck's head start holds casdatifan to about $250M: $3.86 a share.",
+   "The cost base does not fall after PRISM-1 and domvanalimab: the model already charges $350M a year outside the drug lines to 2032.0 and a raise of about $1.4B, which it counts at the model value as about 293.6M shares; at $17.84 it would be about 78.5M shares, 54.5% of the basic count.",
+   "PEAK-20 repeats LITESPARK-012, ending the first-line case the price leans on.",
+   "A Medicare price from about 2039 or generic entry before 2041: with exclusivity two years shorter the value is $4.38."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $694M at 30 Sep 2026; the October 2026 offering (16,428,572 shares at $17.50) added about $269.7M net, for about $963.7M pro forma. Debt is the $100M Hercules term loan (carried at $102M; repayments of $110M in 2028 to 2030), with $150M undrawn but tied to milestones, approval or the lender's consent; $33M is owed to AstraZeneca on the stopped PACIFIC-8 trial. Operating cash use was $345M in nine months of 2026; R&D and G&A ran at about $140M a quarter in Q3, including about $16M of stock compensation. The company guides cash into 2029 and has not restated that since PRISM-1 stopped. About $200M of at-the-market capacity remains (my inference). On the model's costs (about $508M a year in 2027 to 2029 including the two Phase 3 trials) the cash need to 2032.0 is about $1.4B more than the company has, counted in cash; a positive PEAK-1 readout in 2028 would likely precede the raise, at a price I cannot know, and a regional partner for casdatifan outside the US is an alternative the company has not discussed.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $713M, or $4.77 per diluted share, against $17.84, a gap of -73%; after $350M a year of costs the drug lines leave out to 2032.0 and a $1,400M raise counted at the model value it is $1.71 (-90%), the stress test gives $3.53 (-80%) and both together $1.29 (-93%). The market pays about $1.74B for the drugs; the model finds -$115M, because the committed first-line Phase 3 is charged in full against a 15% chance. Even with PEAK-1 certain to succeed the value is $6.04 ($2.49 after costs), and with first-line approval certain as well as the second-line odds it is $8.13. The price needs about $4.1B of second-line peak sales, or first-line success that Merck's failed triplet makes less likely. At the 8 Dec 2026 close of $18.31 the gaps are -74% and -91%. This is a judgment on the evidence, not advice."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "casdatifan (AB521), oral HIF-2a inhibitor, clear cell renal cell carcinoma",
+  "reason": "Casdatifan has no controlled data of its own: its case rests on single-arm results (44% confirmed responses and 14.5 months without progression in 43 patients with cabozantinib; 36% and 13.0 months alone in 121) and on a mechanism Merck has proved in randomized trials. It is wholly owned outside Taiho's territory, with exclusivity probably to about 2041 (an inference from a patent whose claims were not read) and a Medicare price possible from about 2039, but it would be the second drug of its class, about three years behind an approved competitor in its lead setting, and the first-line case has been weakened by Merck's failed triplet and AstraZeneca's stopped combination. Nothing else in the pipeline has human efficacy data. Graded Unproven until PEAK-1 reads out.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "Belzutifan with lenvatinib, approved in second line in September 2026, and Merck's zanzalintinib combinations",
+   "A failed or narrow PEAK-1, or a PEAK-20 that repeats LITESPARK-012",
+   "A raise of about $1.4B on the model's costs before casdatifan could carry the company"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both reviewers: casdatifan has no controlled data of its own and would be the second drug of its class, about three years behind. The check corrected the safety comparison (no edge over belzutifan on anaemia or low oxygen) and moved the Medicare date to about 2039 with the later launch; exclusivity stays at 2041, with about 2043 noted as upside on a secondary source."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 350,
+  "annualBasis": "General and administrative cost: $23M in Q3 2026, about $92M a year, including about $28M a year of stock compensation (Q3 $7M; the Q1 figure held a separation payment). Research that belongs to no modelled line, my estimates from the company's split of R&D by kind (Q3 2026: late-stage programmes $54M, early-stage and preclinical $17M, compensation and personnel $44M, other $14M, partner reimbursements -$12M): R&D staff and facilities not charged to the two casdatifan lines, about $150M a year (personnel $176M and other costs $56M a year at the Q3 rate, less about $60M a year carried in the lines' fully loaded development cost and about $20M of assumed savings after PRISM-1 and domvanalimab; includes about $22M of R&D stock compensation); external research outside the lines, about $73M a year (AB102 and its chronic hives study, the TNF, CCR6 and CD89 programmes entering the clinic in 2027 and the STAT6 and CD40L candidates, about $50M; the late-line casdatifan programme with tivozanib and other ARC-20, clinical pharmacology and investigator-study support not tied to the two lines, about $20M; AB598 and AB801 tails, about $3M); wind-down of PRISM-1 and domvanalimab beyond what is accrued and the $33M owed to AstraZeneca, about $40M, about $8M a year spread to 2032.0. Selling cost before launch: about $40M in 2028 and $90M in 2029 before the modelled launch, about $130M (no budget given), about $25M a year over the 5.1 years to 2032.0. Total about $92M + $150M + $73M + $8M + $25M = $348M a year, entered as $350M. After launch the margin carries selling cost. The figure contains about $50M a year of stock compensation (about $28M in G&A and $22M in research); without it the figure is about $300M and the value after costs $2.15 rather than $1.71. Check against the company's pace: R&D and G&A ran at about $560M a year in Q3 2026 ($140M a quarter); less about $64M a year that the stopped trials save (PRISM-1 about $48M, domvanalimab about $16M net of Gilead's reimbursement), plus about $50M as PEAK-20 ramps, the pace going forward is about $546M. The model charges $350M here plus the two lines' development ($235M over 3.1 years, about $76M a year, and $375M over 4.6 years, about $82M a year) = about $508M a year in 2027 to 2029, about $38M below that pace; the gap is my assumption that streamlining (named by the company, not quantified) trims staff after the stops, and is within the error of these estimates. Interest expense on the loan (about $12M a year booked, about $8.5M of it in cash) and interest income (about $31M a year at the 2026 rate, falling as cash is spent) are left out of this figure; the loan's cash interest is in the raise.",
+  "untilYear": 2032.0,
+  "untilBasis": "The lead line, second-line casdatifan, is modelled to launch at 2030.0 (PEAK-1 readout about mid-2028, filing about the end of 2028, a standard review of about twelve months from submission), and the tracker charges corporate cost to two years after a first launch: 2032.0. Modelled second-line sales are about $10M in 2030 and $78M in 2031 before probability, so the company would still not cover its costs then on these inputs; PEAK-20 runs past that date.",
+  "raiseUSDm": 1400,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to 2032.0 (5.25 years), on a cash basis, my estimates: start with $963.7M ($694M reported plus about $269.7M of October 2026 net proceeds). Out: the yearly spending without its stock compensation, $350M less about $50M = $300M a year x 5.25 = $1,575M; development the model charges, in full rather than risk-weighted because the company pays it while the trials run: second line $235M (after Taiho's $15M due in the first quarter of 2027, a contracted, dated receipt, which offsets it) and first line $375M = $610M; the $33M owed to AstraZeneca and $110M of Hercules repayments in 2028 to 2030 = $143M; the loan's cash interest, about $25M (about 8.45% in cash on about $100M to September 2028, then on a falling balance to September 2030); capital spending about $2M a year = about $10M; $2,363M in all. In: nothing beyond the Taiho receipt already netted, because only contracted inflows that can be dated count and none other is in sight; launch profit before 2032.0 and Taiho's later milestones and royalties are already in the drug lines and are not counted again. Shortfall $2,363M - $963.7M = $1,399M, entered as $1,400M (rounded to $10M), or 78.5M new shares at $17.84 (54.5% of the 143.99M basic). The tracker counts the new shares at the model value of $4.77 a share, because that is below the share price: 293.6M new shares, 196% more than today's diluted count. Interest income (about $31M a year now, falling as cash is spent) is left out, as the tracker's Relay and IAM records leave it out; counted, it would cut the need by very roughly $50M to $100M (my estimate). Undrawn loan tranches tied to milestones and approval ($100M) could cover part of the need. On an even spread of the development cost the cash runs out about the fourth quarter of 2028, a little before the company's into-2029 guidance. With the new shares counted at the model value the value after costs is $1.71, and a smaller raise lowers it. The raise is more than half of today's market value, so a holder today would own about two thirds of the company after it at $17.84, and much less if it were sold nearer the model value. A raise after a positive PEAK-1 readout would likely be at a different price, which I cannot know; the tracker uses the lower of today's price and the model value.",
+  "_checkNote": "Both reviewers kept $350M a year; the check moved the end of the block to 2032.0 with the later second-line launch and rebuilt the raise on a cash basis, from $1,490M to $1,400M. The rebuild leaves out stock compensation (about $50M a year), counts the loan's cash interest, removes about $59M of launch profit and uncontracted Taiho payments that the drug lines already carry, and leaves out interest income as the Relay and IAM records do. The value after costs counts the new shares at the model value of $4.77, which gives about $1.71."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "casdatifan-2l-ccrcc",
+  "drug": "casdatifan",
+  "indication": "Advanced clear cell renal cell carcinoma after an anti-PD-(L)1 drug, with cabozantinib (second line)",
+  "evidence": "Single-arm Phase 1/1b data only (ARC-20, cut-off 4 Sep 2026): with cabozantinib, 44% confirmed responses and a median of 14.5 months without progression in 43 patients after immunotherapy; alone in late line, 36% confirmed responses, 13.0 months and a median survival of 34.7 months in 121 patients followed for a median of 28 months.",
+  "vsStandard": "No randomized or head-to-head data. In its own randomized trial belzutifan with lenvatinib gave 14.6 months and 53% responses against 10.6 months and 40% on cabozantinib (LITESPARK-011); casdatifan with cabozantinib's 14.5 months and 44% in 43 single-arm patients are level with that, not ahead, and cannot be compared without that caveat. In late line casdatifan's figures sit above belzutifan's own trial (36% against 22% response).",
+  "mechanism": "Validated by an approved drug: Merck's belzutifan, against the same target, improved progression-free survival in randomized trials in second line with a TKI and after surgery with pembrolizumab, and is approved in late line. Adding it to first-line immunotherapy with a TKI failed (LITESPARK-012).",
+  "path": "PEAK-1, a 720-patient double-blind Phase 3 against cabozantinib with placebo, is close to fully enrolled, with registry primary completion in April 2028. No FDA agreement on the design, no designation and no filing date have been disclosed, which is why the grade is Early signal rather than Strong signal: the tracker's definition needs a controlled Phase 2 or an accepted registrational single-arm study and an agreed pivotal design.",
+  "risk": "A positive PEAK-1 that is not clearly better than the approved belzutifan combination, against a cabozantinib-alone control the FDA may by then see as dated; anaemia and low oxygen as class effects.",
+  "provesIt": {
+   "event": "PEAK-1 topline progression-free survival (registry primary completion April 2028; topline about mid-2028)",
+   "date": "2028-04-30"
+  },
+  "_checkNote": "Kept at Early signal by both reviewers: the evidence is single-arm, PEAK-1 has no disclosed FDA agreement, and the rival's randomized trial validates the target but not PEAK-1's design, which adds casdatifan to cabozantinib rather than replacing it. The check found no safety edge over belzutifan. PEAK-1's topline about mid-2028 decides the grade."
+ }
+}

@@ -1,0 +1,1045 @@
+{
+ "asOf": "2026-12-09",
+ "notes": [
+  "Found on 9 Dec 2026 by one research pass (about 30 searches plus trial-registry and PubMed lookups); the stage of each drug still in development was checked again the same day when its model was written. This is what that pass found and could support, not a census: a drug can be missing because its owner never said how it was designed.",
+  "A drug is listed when a paper, a filing or a company release says AI, machine learning or computational design had a part in designing it, in finding its use, or in choosing each patient's product, and a company outside the list above owns or co-develops it. Companies that present themselves as AI platforms are left out as owners and appear only as the originator.",
+  "\"Paper or filing\" means a published paper or an SEC filing describes what the method did for this drug. \"Company statement\" means a release or presentation says so without describing the method. \"Not re-checked\" means the claim was not opened again in this pass.",
+  "Physics-based simulation is computation, not machine learning, and is kept in its own group, as it is in the scores above.",
+  "The rNPV is a quick model of the drug alone: one analyst pass with no second check, so read it as rough. It is the value of the whole drug to everyone with a share in it (owner, partner and the company that designed it, together). It is not divided between them and is set against no share price. Each is discounted at the rate the tracker uses for the kind of company that carries the drug: 9% for a profitable company, 10.5% for one that sells drugs at a loss and 12% for one still in trials.",
+  "A value below zero means that, on these inputs, the development still to be paid for outweighs the profits weighted by the odds. That is usual for a drug in Phase 1 or 2 when the whole cost of reaching approval is set against it, and it says nothing about whether the science is good.",
+  "Large companies have named almost no AI-designed drug of their own in human trials. The pass found none named at AstraZeneca, GSK, Sanofi, Pfizer, Novartis, Roche, Johnson & Johnson, Amgen, Bristol Myers Squibb, Bayer, Boehringer Ingelheim, Merck KGaA, Novo Nordisk, AbbVie, Gilead, Vertex, Regeneron, Daiichi Sankyo or Eisai. Astellas and Chugai each named one, and both were dropped."
+ ],
+ "leftOut": [
+  {
+   "name": "Navacaprant (Neumora)",
+   "why": "Often listed as AI-discovered, but the molecule came from academic chemists and was licensed in; the machine learning at the company it came through was for choosing patients, not for design. It also failed its Phase 3 trials in June 2026."
+  },
+  {
+   "name": "Rilvegostomig (AstraZeneca, one arm from Compugen)",
+   "why": "Compugen ties its computational platform to finding targets in general terms, not to this drug."
+  },
+  {
+   "name": "MRT-6160 (Novartis, from Monte Rosa)",
+   "why": "Monte Rosa's AI wording is general text about its platform, not a claim about this molecule."
+  },
+  {
+   "name": "Anzutresgene autoleucel (Immatics)",
+   "why": "The AI claim is about the company's target-finding pipeline in general; no claim specific to this drug was found."
+  },
+  {
+   "name": "Igalmi and BXCL701 (BioXcel)",
+   "why": "BioXcel presented itself as an AI-platform company, so it is outside this section; Igalmi is also an old molecule in a new form."
+  },
+  {
+   "name": "HXN-1002 and HXN-1003 (Sanofi, from Earendil Labs)",
+   "why": "Antibodies from an AI platform licensed in April 2025; no trial in people was found."
+  },
+  {
+   "name": "Bamlanivimab and bebtelovimab (Lilly, from AbCellera)",
+   "why": "Not re-checked. Their emergency authorisations were revoked in 2022, and AbCellera's machine-learning part in finding these patient-derived antibodies looks like marketing."
+  },
+  {
+   "name": "DSP-0038 (Sumitomo, from Exscientia)",
+   "why": "Phase 1 was announced in May 2021; no later status was found."
+  },
+  {
+   "name": "NX-13 (AbbVie, from Landos)",
+   "why": "Its Phase 2 trial was terminated, and the AI claim of the company it came from was not opened."
+  },
+  {
+   "name": "Zanidatamab (Jazz and Zymeworks), NL-201 (Neoleukin, now Neurogene), SKYCovione (SK bioscience), firsocostat (Gilead, from Nimbus)",
+   "why": "Candidates for the computation group that were not re-checked in this pass."
+  },
+  {
+   "name": "LP-100 (Allarity)",
+   "why": "AI was used to select patients, not to design the drug or find its use."
+  },
+  {
+   "name": "Drugs owned by AI-platform start-ups (BigHat, Signet, Hygtia, Pharos iBio, SOM Biotech)",
+   "why": "Outside this section: their owners are AI companies."
+  }
+ ],
+ "drugs": [
+  {
+   "id": "baricitinib-covid-19",
+   "name": "Baricitinib (Olumiant) in COVID-19",
+   "code": "",
+   "owner": "Eli Lilly",
+   "ownerListing": "LLY, NYSE",
+   "originator": "BenevolentAI (the use); Incyte (the molecule)",
+   "group": "AI or machine learning",
+   "status": "Approved",
+   "what": "A pill that blocks the JAK1 and JAK2 enzymes, first approved for rheumatoid arthritis",
+   "disease": "Adults in hospital with COVID-19",
+   "latest": "The FDA approved the COVID-19 use in May 2022 (the date is from a secondary review), and the US label still carries it.",
+   "aiKind": "Found a new use",
+   "aiRole": "BenevolentAI's knowledge graph, a machine-built map of published biomedical findings, picked baricitinib in early 2020 as a drug that might both calm the inflammation of COVID-19 and hinder the virus from entering cells.",
+   "evidence": "Paper or filing",
+   "evidenceNote": "A letter in The Lancet in February 2020, written by BenevolentAI's scientists, describes the search.",
+   "caveat": "The AI found the use. The molecule was designed conventionally years earlier.",
+   "sources": [
+    {
+     "name": "The Lancet: baricitinib as a potential treatment for 2019-nCoV acute respiratory disease",
+     "date": "2020-02",
+     "url": "https://doi.org/10.1016/S0140-6736(20)30304-4"
+    },
+    {
+     "name": "IntuitionLabs: AI-discovered drugs in clinical trials (secondary review)",
+     "date": "2026-12-03",
+     "url": "https://intuitionlabs.ai/articles/ai-discovered-drugs-clinical-trials-2026"
+    },
+    {
+     "name": "SEC EDGAR full-text search: Lilly 10-K/10-Q filings, June 2025 to Dec 2026, Olumiant + COVID-19 (one hit, the 2025 10-K filed 12 Feb 2026)",
+     "date": "2026-12-09",
+     "url": "https://efts.sec.gov/LATEST/search-index?q=%22Olumiant%22%20%22COVID-19%22&ciks=0000059478&forms=10-K,10-Q"
+    },
+    {
+     "name": "OpenCapital: Lilly Olumiant revenue series, marked discontinued after Q4 2024 (secondary)",
+     "date": "2026-12-09",
+     "url": "https://www.opencapital.sh/stocks/LLY/metrics/lly_segment_olumiant_revenues"
+    }
+   ],
+   "noModel": "No model: Lilly does not report Olumiant's sales by use, and no figure for the COVID-19 use was found for 2025 or 2026, so the sales of this use cannot be set. The whole product is not valued here, because the AI found only this use."
+  },
+  {
+   "id": "intismeran-autogene",
+   "name": "Intismeran autogene",
+   "code": "mRNA-4157 / V940",
+   "owner": "Moderna and Merck",
+   "ownerListing": "MRNA, Nasdaq; MRK, NYSE",
+   "originator": "Moderna, in-house",
+   "group": "AI or machine learning",
+   "status": "Phase 3",
+   "what": "An mRNA treatment made for each patient from the mutations in that patient's tumour, given with pembrolizumab (Keytruda)",
+   "disease": "Melanoma at high risk of returning after surgery; Phase 3 trials also in lung cancer",
+   "latest": "The Phase 3 melanoma trial met its goals at an interim analysis (top line 19 Aug 2026): the risk of recurrence or death was 42% lower than with pembrolizumab alone (hazard ratio 0.58, full data October 2026). Moderna aimed to file by the end of 2026; no filing was confirmed by 9 Dec 2026.",
+   "aiKind": "Chooses each patient's targets",
+   "aiRole": "An in-house algorithm ranks the mutations in each patient's tumour by how likely they are to draw an immune response and picks up to 34 of them for that patient's mRNA.",
+   "evidence": "Paper or filing",
+   "evidenceNote": "Moderna's annual report for 2025 calls it a machine-learning based algorithm, and the Phase 2 paper in The Lancet (January 2024) describes the selection in its appendix. Moderna's results releases do not use the word AI.",
+   "caveat": "The algorithm chooses the content of each patient's product; it did not design one molecule. The trials test the whole product and do not isolate what the algorithm adds.",
+   "sources": [
+    {
+     "name": "Moderna Form 10-K for 2025",
+     "date": "2026-02-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm"
+    },
+    {
+     "name": "The Lancet: Phase 2b trial of mRNA-4157 with pembrolizumab in resected melanoma (PubMed record)",
+     "date": "2024-01",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38246194/"
+    },
+    {
+     "name": "Moderna: Phase 3 top-line result",
+     "date": "2026-08-19",
+     "url": "https://www.modernatx.com/ir-insights-phase-3-intesmeran"
+    },
+    {
+     "name": "Zacks: filing timing (secondary)",
+     "date": "2026-Q4",
+     "url": "https://zacks.com/stock/news/3026694/can-moderna-s-first-cancer-therapy-win-fda-approval-in-2027"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05933577 (INTerpath-001, Merck sponsor, Moderna collaborator; active, not recruiting)",
+     "date": "2026-12-09",
+     "url": "https://clinicaltrials.gov/study/NCT05933577"
+    },
+    {
+     "name": "BioPharma Dive: market reaction and analyst estimates after the Phase 3 top line",
+     "date": "2026-08-20",
+     "url": "https://www.biopharmadive.com/news/moderna-merck-intismeran-melanoma-vaccine-stock-reaction/828332/"
+    }
+   ],
+   "model": {
+    "indication": "Adjuvant treatment, with pembrolizumab, of high-risk melanoma (stage IIB to IV) after complete surgical removal",
+    "stage": "Phase 3",
+    "stageNote": "the Phase 3 result is positive, but no application was confirmed as submitted by 9 Dec 2026, so it is not yet counted as filed",
+    "modality": "biologic",
+    "peakSalesUSDm": 2200,
+    "peakSalesBasis": "My estimate: about 15,000 US patients a year eligible x 50% share x about $175k net per course = $1.3B, plus about 25,000 in Europe, Japan and elsewhere x 35% x about $90k = $0.8B. Between Leerink's $1.4B for 2032 (still ramping) and GlobalData's over $1B by 2031, and below William Blair's $5.4B (Aug 2026, BioPharma Dive), which the article ties to Moderna's half and which looks to include optimism on price. Lung cancer (Phase 3 INTerpath-002 adjuvant and -009 in non-small cell lung cancer) could add more than melanoma if positive; not counted.",
+    "currentAnnualSalesUSDm": 0,
+    "launchYear": 2028.0,
+    "yearsToPeak": 6,
+    "loeYear": 2040,
+    "loeBasis": "not found: biologic, launch + 12 assumed (12-year US biologic exclusivity from approval)",
+    "netMarginPct": 35,
+    "marginBasis": "Each patient's product is sequenced, designed and made individually: Jefferies (Aug 2026, as reported) puts gross margin at about 50 to 75% against about 90% for antibodies; I assume about 30% of sales goes to making it, with co-promotion through Merck's existing melanoma oncology field force",
+    "posApprovalPct": 82,
+    "posReason": "Base 85 for a positive pivotal Phase 3 with similar grade 3+ side effects in both arms; -3 for immature overall survival, no separation of the arms in the first six months and a novel individualised manufacturing process for review.",
+    "remainingDevCostUSDm": 60,
+    "devCostBasis": "Filing preparation, completing INTerpath-001 follow-up and manufacturing validation for melanoma; lung trials excluded",
+    "ownerProfile": "commercial_stage",
+    "whoGetsIt": "Moderna and Merck share costs and profits equally (Moderna 10-K for 2025, as recorded in the tracker's notes of 8 Dec 2026); Merck paid $200M upfront in 2016 and a $250M option fee in October 2022; co-promotion planned in the US with Merck leading elsewhere (Moderna analyst day, Nov 2026). Moderna designed it in-house, so no third-party designer royalty. Discount rate set by Moderna, which sells at a loss; Merck is profitable.",
+    "notConfirmed": "Whether the BLA has been submitted by 9 Dec 2026; price; patent expiry; size of the eligible population (my estimate); whether the William Blair figure is total or Moderna's half. The filing target (year-end 2026, approval hoped for in 2027) comes from search-result summaries of Zacks and STAT; the Zacks page itself would not load. The 50/50 cost and profit share is taken from the tracker's notes of 8 Dec 2026 on Moderna's 2025 annual report, not re-opened today.",
+    "confidence": "low"
+   }
+  },
+  {
+   "id": "ulotaront",
+   "name": "Ulotaront",
+   "code": "SEP-363856",
+   "owner": "Otsuka",
+   "ownerListing": "4578, Tokyo",
+   "originator": "Sunovion (Sumitomo Pharma) with PsychoGenics",
+   "group": "AI or machine learning",
+   "status": "Phase 3",
+   "what": "A pill that acts on the TAAR1 receptor and does not block the dopamine D2 receptor, as today's antipsychotics do",
+   "disease": "Generalised anxiety disorder; also studied in schizophrenia and as an add-on in depression",
+   "latest": "Two Phase 3 trials in generalised anxiety disorder began in July and August 2026. A Phase 3 schizophrenia trial was completed in October 2026 and no result was found. Two earlier Phase 3 schizophrenia trials failed in July 2023.",
+   "aiKind": "Picked by a machine-read screen",
+   "aiRole": "The compound was picked with PsychoGenics' SmartCube, which films mice given a compound and uses computer vision and machine learning to match their behaviour to that produced by known classes of drug. The screen chose the compound by its effect, with no target in mind.",
+   "evidence": "Company statement",
+   "evidenceNote": "Descriptions by Sumitomo and PsychoGenics, reported in the trade press.",
+   "caveat": "The machine learning read the animals' behaviour; it did not design the molecule.",
+   "sources": [
+    {
+     "name": "MedCity News: Sumitomo's AI-discovered schizophrenia drug in two trials",
+     "date": "2023-07",
+     "url": "https://medcitynews.com/2023/07/sumitomo-schizophrenia-ai-drug-discovery-in-two-clinical-trial/"
+    },
+    {
+     "name": "Otsuka: Otsuka and Sumitomo revise their licence agreement",
+     "date": "",
+     "url": "https://otsuka-us.com/news/otsuka-and-sumitomo-revise-license-agreement"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07759128 (Phase 3, generalised anxiety disorder)",
+     "date": "2026",
+     "url": "https://clinicaltrials.gov/study/NCT07759128"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07767903 (Phase 3, generalised anxiety disorder)",
+     "date": "2026",
+     "url": "https://clinicaltrials.gov/study/NCT07767903"
+    },
+    {
+     "name": "Google Patents: US 8,710,245 (multicyclic compounds, Sunovion and PsychoGenics)",
+     "date": "2014",
+     "url": "https://patents.google.com/patent/US8710245B2/en"
+    }
+   ],
+   "model": {
+    "indication": "Generalised anxiety disorder in adults, as a once-daily pill",
+    "stage": "Phase 3",
+    "modality": "small molecule",
+    "peakSalesUSDm": 500,
+    "peakSalesBasis": "My estimate. Otsuka cites about 7.5M US adults with GAD; the market is held by cheap generics (SSRIs, SNRIs, buspirone) and the tracker's GAD category finds no GAD-specific sales figure. About 100,000 US patients on a branded non-generic pill at about $5,000 net a year is $500M, with little outside the US. Schizophrenia (two failed Phase 3s, a third unreported) and adjunct depression (Phase 2/3 completed, no Phase 3 started) are not counted.",
+    "currentAnnualSalesUSDm": 0,
+    "launchYear": 2030.5,
+    "yearsToPeak": 6,
+    "loeYear": 2035.5,
+    "loeBasis": "The compound family patent US 8,710,245 (Sunovion and PsychoGenics, priority Dec 2009) shows an adjusted expiry of 14 May 2031 on Google Patents, before launch; whether its claims cover ulotaront was not confirmed. I take five years of new-chemical-entity exclusivity from an approval about mid-2030 (2035.5). A patent term extension, which could reach about 2036, is not assumed; later formulation or use patents were not checked.",
+    "netMarginPct": 50,
+    "marginBasis": "Broad psychiatry and primary-care launch needing a large sales force against generics",
+    "posApprovalPct": 40,
+    "posReason": "Base 55 for Phase 3 before data; -15 because the drug failed two Phase 3s in schizophrenia with a high placebo response, GAD trials also carry high placebo responses, and no GAD efficacy data are public (Otsuka did move to Phase 3 after the completed Phase 2/3, which is mild support).",
+    "remainingDevCostUSDm": 150,
+    "devCostBasis": "Two Phase 3s of 960 patients plus a 1,120-patient safety study and filing",
+    "ownerProfile": "profitable_commercial",
+    "whoGetsIt": "Otsuka holds exclusive worldwide rights and pays all study costs from Jan 2024 under the revised licence with Sumitomo Pharma (release dated 15 Mar 2024): up to $30M of milestones across ulotaront and SEP-380135, no upfront, and royalties on sales at undisclosed rates. PsychoGenics, whose SmartCube screen picked the compound and which is a listed patent assignee, has terms that are not disclosed.",
+    "notConfirmed": "Any GAD, adjunct-depression or 2026 schizophrenia result; whether US 8,710,245 claims ulotaront and any later patents; the royalty rates; PsychoGenics' economics.",
+    "confidence": "low"
+   }
+  },
+  {
+   "id": "autogene-cevumeran",
+   "name": "Autogene cevumeran",
+   "code": "BNT122 / RO7198457",
+   "owner": "Roche, with BioNTech",
+   "ownerListing": "ROG, SIX; BNTX, Nasdaq",
+   "originator": "BioNTech",
+   "group": "AI or machine learning",
+   "status": "Phase 2",
+   "what": "An mRNA treatment made for each patient from the mutations in that patient's tumour",
+   "disease": "Pancreatic cancer after surgery",
+   "latest": "The Phase 2 bowel-cancer trial was ended in August 2026 after its safety board flagged a numerical imbalance in deaths. The Phase 2 pancreatic-cancer trial finished enrolling in August 2026 and continues, with its main result due in August 2030.",
+   "aiKind": "Chooses each patient's targets",
+   "aiRole": "A computational pipeline reads the DNA of the patient's tumour and normal tissue and selects up to 20 mutations for that patient's mRNA.",
+   "evidence": "Paper or filing",
+   "evidenceNote": "The Phase 1 paper in Nature (May 2023) describes the selection.",
+   "caveat": "BioNTech is on the list above; the drug is here because Roche co-develops it. Whether the selection uses machine learning or fixed scoring rules is described mainly in secondary sources.",
+   "sources": [
+    {
+     "name": "Nature: personalized RNA neoantigen vaccines stimulate T cells in pancreatic cancer",
+     "date": "2023-05",
+     "url": "https://doi.org/10.1038/s41586-023-06063-y"
+    },
+    {
+     "name": "CancerNetwork: autogene cevumeran trial terminated in resected colorectal cancer",
+     "date": "2026-08-31",
+     "url": "https://www.cancernetwork.com/view/autogene-cevumeran-trial-terminated-in-resected-colorectal-cancer"
+    },
+    {
+     "name": "BioNTech third-quarter 2026 presentation (Form 6-K)",
+     "date": "2026-11-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001776985/000177698526000080/a99120261103_bntxq32026pre.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05968326 (IMCODE003) and other autogene cevumeran records",
+     "date": "2026-12-09",
+     "url": "https://clinicaltrials.gov/study/NCT05968326"
+    },
+    {
+     "name": "PharmExec: BioNTech terminates Phase II colorectal trial of autogene cevumeran; pancreatic trial continues",
+     "date": "2026-08-31",
+     "url": "https://www.pharmexec.com/view/biontech-terminates-phase-ii-clinical-trial-cevumeran"
+    },
+    {
+     "name": "SEC EDGAR full-text search: BioNTech 6-K filings of 3 Nov 2026 matching autogene cevumeran with royalties and 1 January 2027",
+     "date": "2026-12-09",
+     "url": "https://efts.sec.gov/LATEST/search-index?q=%22autogene%20cevumeran%22%20royalties&ciks=0001776985"
+    }
+   ],
+   "model": {
+    "indication": "Adjuvant treatment of pancreatic ductal adenocarcinoma after surgery, with atezolizumab and mFOLFIRINOX chemotherapy",
+    "stage": "Phase 2",
+    "modality": "biologic",
+    "peakSalesUSDm": 700,
+    "peakSalesBasis": "My estimate: about 6,000 US patients a year resected and fit for mFOLFIRINOX x 40% share x about $150k per course = $360M, plus about 14,000 in Europe, Japan and elsewhere x 30% x about $80k = $340M. Bladder cancer (Phase 2, 62 patients) not counted.",
+    "currentAnnualSalesUSDm": 0,
+    "launchYear": 2031.5,
+    "yearsToPeak": 6,
+    "loeYear": 2043,
+    "loeBasis": "not found: biologic, launch + 12 assumed",
+    "netMarginPct": 35,
+    "marginBasis": "Made individually for each patient from tumour sequencing; I assume about 30% of sales goes to making it, sold by Roche's oncology force in a modest-size market",
+    "posApprovalPct": 15,
+    "posReason": "Base 20 for Phase 2; -5 because the colorectal Phase 2 was stopped in 2026 with a numerical survival imbalance and the pancreatic signal rests on a 16-patient Phase 1, with the registered randomised trial not reading out until about 2030.",
+    "remainingDevCostUSDm": 250,
+    "devCostBasis": "Completing the 260-patient randomised Phase 2 to 2030 and likely a confirmatory study and individualised manufacturing scale-up",
+    "ownerProfile": "profitable_commercial",
+    "whoGetsIt": "Developed by Genentech/Roche with BioNTech under a 2016 collaboration (an equal cost and profit share to date, as commonly reported; the agreement was not re-opened). BioNTech's Q3 2026 filings (6-K, 3 Nov 2026) mention autogene cevumeran together with royalties and 1 January 2027; per press summaries BioNTech exercised an option so that from 1 Jan 2027 Roche/Genentech bears future development costs and BioNTech receives tiered royalties. Royalty rates not disclosed. BioNTech designed it (its own neoantigen pipeline); no third-party designer.",
+    "notConfirmed": "The royalty switch is confirmed only by an EDGAR full-text match of BioNTech's Q3 2026 6-K filings and by search summaries; the filings themselves refused automated access (HTTP 403). Royalty rates, price, eligible patient numbers (my estimate) and patent expiry not found. Whether IMCODE003 can support approval on its own is not known.",
+    "confidence": "low"
+   }
+  },
+  {
+   "id": "tg4050",
+   "name": "TG4050",
+   "code": "",
+   "owner": "Transgene",
+   "ownerListing": "TNG, Euronext Paris",
+   "originator": "Transgene with NEC",
+   "group": "AI or machine learning",
+   "status": "Phase 2",
+   "what": "A vaccine made for each patient from the mutations in that patient's tumour, carried by a modified vaccinia virus",
+   "disease": "Head and neck cancer not caused by HPV, after surgery",
+   "latest": "The Phase 2 part of the trial was fully randomised on 13 Apr 2026, and two-year results are expected by the end of the first quarter of 2028. The randomised Phase 1 part was published in August 2026: none of 16 vaccinated patients relapsed, against 3 of 16 controls.",
+   "aiKind": "Chooses each patient's targets",
+   "aiRole": "NEC's prediction system picks up to 30 mutations from each patient's tumour for that patient's vaccine.",
+   "evidence": "Paper or filing",
+   "evidenceNote": "The Phase 1 paper in Nature Communications (August 2026), with NEC's scientists among the authors.",
+   "caveat": "The system chooses the content of each patient's product; it did not design one molecule.",
+   "sources": [
+    {
+     "name": "Nature Communications: randomised Phase 1 trial of TG4050",
+     "date": "2026-08-17",
+     "url": "https://doi.org/10.1038/s41467-026-76667-1"
+    },
+    {
+     "name": "Transgene: patient randomisation completed in the Phase 2 part",
+     "date": "2026-04-13",
+     "url": "https://live.euronext.com/en/products/equities/company-news/2026-04-13-transgene-completes-patient-randomization-phase-2-part"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04183166 (TG4050 Phase 1/2 in head and neck cancer)",
+     "date": "2026-12-09",
+     "url": "https://clinicaltrials.gov/study/NCT04183166"
+    },
+    {
+     "name": "Nature Communications: randomised Phase 1 trial of TG4050 (PubMed record, DOI 10.1038/s41467-026-76667-1)",
+     "date": "2026-08-17",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42744798/"
+    }
+   ],
+   "model": {
+    "indication": "Adjuvant vaccine after surgery and standard adjuvant therapy in locoregionally advanced head and neck squamous cell cancer (HPV-negative)",
+    "stage": "Phase 1",
+    "stageNote": "valued as a Phase 1 drug, because the Phase 2 part of its Phase 1/2 trial has not reported; results are due by the end of the first quarter of 2028",
+    "modality": "biologic",
+    "peakSalesUSDm": 600,
+    "peakSalesBasis": "My estimate: about 10,000 US patients a year with resected HPV-negative locally advanced disease x 30% share x about $120k per course = $360M, plus about 25,000 in Europe, Japan and elsewhere x 15% x about $60k = $225M; rounded to $600M. Pembrolizumab's move into the perioperative setting may shrink or change the eligible group.",
+    "currentAnnualSalesUSDm": 0,
+    "launchYear": 2033.0,
+    "yearsToPeak": 6,
+    "loeYear": 2045,
+    "loeBasis": "not found: biologic, launch + 12 assumed",
+    "netMarginPct": 35,
+    "marginBasis": "Viral-vector vaccine made individually for each patient from tumour sequencing; I assume about 30% of sales goes to making it, through a partner's oncology force",
+    "posApprovalPct": 12,
+    "posReason": "Base 10 for Phase 1; +2 for the randomised Phase 1 signal (0 of 16 vaccinated patients relapsed against 3 of 16 controls at a median 30 months, Nature Communications Aug 2026), which is small and not powered for efficacy.",
+    "remainingDevCostUSDm": 300,
+    "devCostBasis": "Finishing the Phase 2 part, then a randomised pivotal trial and individualised manufacturing scale-up; Transgene's funding is said to last to early 2028, so a partner or new money is needed",
+    "ownerProfile": "clinical_stage",
+    "whoGetsIt": "Transgene owns it and has no commercial partner. NEC Bio (which selects the neoantigens) licensed its platform to Transgene in April 2026 for a EUR 2.5M access fee in Transgene shares plus EUR 2.5M in cash through early 2028 (search summaries of the NEC and Transgene releases); any royalty or milestones to NEC not disclosed.",
+    "notConfirmed": "The NEC and Transgene releases and the Q1 2026 update refused automated access (HTTP 403) or returned no text; their terms and dates are from search summaries. Price, eligible patients (my estimate), patents, and any royalty to NEC not found.",
+    "confidence": "low"
+   }
+  },
+  {
+   "id": "imneskibart",
+   "name": "Imneskibart",
+   "code": "AU-007",
+   "owner": "Aulos Bioscience",
+   "ownerListing": "private",
+   "originator": "Biolojic Design",
+   "group": "AI or machine learning",
+   "status": "Phase 2",
+   "what": "An antibody that binds the immune signal interleukin-2 so that it stops feeding the immune system's suppressor cells and still activates its killer cells",
+   "disease": "Melanoma and lung cancer that no longer respond to checkpoint inhibitors",
+   "latest": "Updated Phase 2 data at the SITC meeting in November 2026 (cut-off 18 Sep 2026): 5 of 18 patients with melanoma that had stopped responding to two checkpoint drugs responded (28%), and 3 of 14 with lung adenocarcinoma (21%). The trial is no longer recruiting, and no registrational trial has been confirmed as started.",
+   "aiKind": "Designed the antibody",
+   "aiRole": "Biolojic's AI platform designed the antibody to block interleukin-2 from binding one of its receptors (CD25) while leaving its signal through the other two intact.",
+   "evidence": "Company statement",
+   "evidenceNote": "Aulos's releases since 2021.",
+   "caveat": "",
+   "sources": [
+    {
+     "name": "Aulos Bioscience: Phase 2 melanoma data at ASCO 2026",
+     "date": "2026-05",
+     "url": "https://www.biospace.com/press-releases/aulos-bioscience-reports-positive-phase-2-data-for-imneskibart-in-doublet-checkpoint-inhibitor-refractory-metastatic-melanoma-at-2026-asco-annual-meeting"
+    },
+    {
+     "name": "Aulos Bioscience release on AU-007",
+     "date": "2022-03-21",
+     "url": "https://www.businesswire.com/news/home/20220321005078/en"
+    },
+    {
+     "name": "Targeted Oncology: imneskibart activity in checkpoint-refractory melanoma and lung cancer (SITC 2026)",
+     "date": "2026-11-09",
+     "url": "https://www.targetedonc.com/view/imneskibart-activity-ici-refractory-melanoma-nsclc"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05267626",
+     "date": "2026",
+     "url": "https://clinicaltrials.gov/study/NCT05267626"
+    }
+   ],
+   "model": {
+    "indication": "Advanced melanoma that has progressed on checkpoint inhibitors, with low-dose IL-2 and nivolumab (lung adenocarcinoma folded into peak sales)",
+    "stage": "Phase 2",
+    "stageNote": "",
+    "modality": "biologic",
+    "peakSalesUSDm": 400,
+    "peakSalesBasis": "My estimate. Melanoma after checkpoint drugs: several thousand US patients a year, of whom about 10% at about $200,000 a year of treatment gives about $150M to $200M, plus Europe; checkpoint-refractory lung adenocarcinoma, a larger pool with weaker data, adds perhaps $150M. The response rates (about 28% in melanoma) sit near those of the cell therapy lifileucel in a similar setting, with an off-the-shelf antibody, but single-arm and small.",
+    "currentAnnualSalesUSDm": 0,
+    "launchYear": 2031.5,
+    "yearsToPeak": 6,
+    "loeYear": 2043.5,
+    "loeBasis": "not found: launch + 12 for a biologic assumed",
+    "netMarginPct": 60,
+    "marginBasis": "Specialty oncology antibody sold to cancer centres; given with aldesleukin bought from its owner",
+    "posApprovalPct": 15,
+    "posReason": "Base 20 for Phase 2; -5 because all data are single-arm from cohorts of 14 to 20 patients with no randomised trial yet, and engineered IL-2 approaches have failed in Phase 3 before.",
+    "remainingDevCostUSDm": 220,
+    "devCostBasis": "A randomised registrational trial not yet started, plus manufacturing scale-up",
+    "ownerProfile": "clinical_stage",
+    "whoGetsIt": "Aulos Bioscience (private, founded by Biolojic Design and Apple Tree Partners) owns it; no licensee or partner found. Biolojic's share (equity, royalty or milestones) is not disclosed.",
+    "notConfirmed": "Whether a registrational or randomised trial has started (the CEO spoke of one in the second half of 2026); Aulos's funding; Biolojic's terms; patent dates.",
+    "confidence": "low"
+   }
+  },
+  {
+   "id": "men2312",
+   "name": "MEN2312",
+   "code": "ISM5043",
+   "owner": "Menarini, through Stemline Therapeutics",
+   "ownerListing": "private",
+   "originator": "Insilico Medicine",
+   "group": "AI or machine learning",
+   "status": "Phase 1",
+   "what": "A pill that blocks the KAT6 enzyme",
+   "disease": "Breast cancer driven by the oestrogen receptor; blood cancers",
+   "latest": "A Phase 1 trial in breast cancer, alone and with elacestrant, has been recruiting since October 2024. A Phase 1/2 trial in blood cancers was registered to start in October 2026.",
+   "aiKind": "Designed the molecule",
+   "aiRole": "Generated and optimised with Insilico's generative chemistry software.",
+   "evidence": "Company statement",
+   "evidenceNote": "Insilico's own account.",
+   "caveat": "",
+   "sources": [
+    {
+     "name": "Insilico Medicine: KAT6 programme page",
+     "date": "",
+     "url": "https://insilico.com/interactive/drugs/kat6"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06638307 (Phase 1, breast cancer)",
+     "date": "2024",
+     "url": "https://clinicaltrials.gov/study/NCT06638307"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07873827 (Phase 1/2, blood cancers)",
+     "date": "2026",
+     "url": "https://clinicaltrials.gov/study/NCT07873827"
+    },
+    {
+     "name": "Insilico and Menarini: global licence for KAT6 inhibitor (EurekAlert release)",
+     "date": "2024-01-04",
+     "url": "https://www.eurekalert.org/news-releases/1030298"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07062965 (Pfizer PF-07248144 Phase 3)",
+     "date": "2025-08-05",
+     "url": "https://clinicaltrials.gov/study/NCT07062965"
+    }
+   ],
+   "model": {
+    "indication": "Oestrogen-receptor-positive, HER2-negative advanced breast cancer after a CDK4/6 inhibitor, with endocrine therapy (elacestrant or fulvestrant)",
+    "stage": "Phase 1",
+    "modality": "small molecule",
+    "peakSalesUSDm": 500,
+    "peakSalesBasis": "My estimate. Class: Pfizer's prifetrastat (PF-07248144), the most advanced KAT6 inhibitor, is in a 400-patient Phase 3 with fulvestrant after a CDK4/6 inhibitor (NCT07062965, started Aug 2025, primary completion Jul 2027), so it could launch about 2028-29; no published peak-sales estimate found. Olema's OP-3136 and BeOne's BG-75202 are in Phase 1 alongside MEN2312, and Chinese entrants (e.g. KC1086) are coming. MEN2312 is about four to five years behind Pfizer. Build: about 35,000 US patients a year treated after a CDK4/6 inhibitor x about 25% on a KAT6 regimen if the class works x about 18% of that for MEN2312 (a late follower, helped by Menarini pairing it with its own elacestrant) = about 1,600 patients x about 10 months x about $20,000 a month net = about $320M US; rest of world about 55% of US = about $180M; total about $500M. The blood-cancer use has no data and is not counted.",
+    "currentAnnualSalesUSDm": 0,
+    "launchYear": 2032.8,
+    "yearsToPeak": 6,
+    "loeYear": 2042.8,
+    "loeBasis": "not found: launch + 10 assumed (composition patent not located; licensed from Insilico in Jan 2024, molecule disclosed about then, so a filing around 2022 would give a similar date)",
+    "netMarginPct": 45,
+    "marginBasis": "Crowded large-pharma market (Pfizer, Lilly, AstraZeneca, Novartis) and much of the sales outside the US; Menarini already has a US breast cancer sales force for Orserdu",
+    "posApprovalPct": 10,
+    "posReason": "Base 10; +1 because Pfizer's KAT6 inhibitor reached Phase 3 on response data with fulvestrant, supporting the target; -1 because no MEN2312 data have been reported and it must differentiate from a first-to-market Pfizer drug.",
+    "remainingDevCostUSDm": 300,
+    "devCostBasis": "Phase 1 to approval in a large breast cancer indication, including a randomised Phase 3 of several hundred patients",
+    "ownerProfile": "profitable_commercial",
+    "whoGetsIt": "Menarini (through Stemline) holds exclusive worldwide rights and would sell it. Insilico received $12M up front in Jan 2024 and is eligible for development, regulatory and commercial milestones that take the deal above $500M in all, plus royalties of up to double digits (rates not disclosed).",
+    "notConfirmed": "Any MEN2312 clinical data; the patent expiry; Menarini's own profit (private company, assumed profitable); any published peak-sales estimate for the KAT6 class; the royalty rates.",
+    "confidence": "low"
+   }
+  },
+  {
+   "id": "men2501",
+   "name": "MEN2501",
+   "code": "ISM9682",
+   "owner": "Menarini, through Stemline Therapeutics",
+   "ownerListing": "private",
+   "originator": "Insilico Medicine",
+   "group": "AI or machine learning",
+   "status": "Phase 1",
+   "what": "A pill that blocks the KIF18A motor protein, which some tumour cells need in order to divide",
+   "disease": "Ovarian cancer that no longer responds to platinum chemotherapy",
+   "latest": "The first patient was dosed in a Phase 1 trial that started in January 2026; Insilico reported a milestone payment for it in February 2026.",
+   "aiKind": "Designed the molecule",
+   "aiRole": "A small molecule designed with Insilico's generative AI.",
+   "evidence": "Company statement",
+   "evidenceNote": "Insilico's release.",
+   "caveat": "",
+   "sources": [
+    {
+     "name": "Insilico Medicine: first patient dosed, milestone achieved",
+     "date": "2026-02",
+     "url": "https://www.eurekalert.org/news-releases/1114913"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07226427 (Phase 1)",
+     "date": "2026",
+     "url": "https://clinicaltrials.gov/study/NCT07226427"
+    },
+    {
+     "name": "Insilico and Menarini: second licence, $20M up front, over $550M",
+     "date": "2025-01-10",
+     "url": "https://www.eurekalert.org/news-releases/1070072"
+    },
+    {
+     "name": "Clinical Trials Arena: Volastra VLS-1488 first-in-human data (ASCO 2025)",
+     "date": "2025-05-23",
+     "url": "https://clinicaltrialsarena.com/news/asco25-volastra-first-in-human-data-kif18a-inhibitor"
+    }
+   ],
+   "model": {
+    "indication": "Platinum-resistant ovarian cancer, as a single agent",
+    "stage": "Phase 1",
+    "modality": "small molecule",
+    "peakSalesUSDm": 250,
+    "peakSalesBasis": "My estimate. Class: no KIF18A inhibitor has passed Phase 1/2 and none has a published peak-sales estimate. Most advanced: Volastra's VLS-1488 (Phase 1/2 NCT05902988 since Oct 2023; 3 partial responses in 17 evaluable ovarian patients at ASCO 2025; Fast Track Oct 2024) and Volastra's sovilnesib (ex-Amgen, Phase 1b in ovarian cancer, primary completion Nov 2027); then Accent's ATX-295 (Phase 1/2 since Mar 2025), Genhouse's GH2616, and Iambic's IAM217 (Phase 1/2, not yet recruiting); GenSci's GenSci122 trial was terminated in 2026. MEN2501 is about two years behind the leaders. Build: about 12,000 US patients a year treated for platinum-resistant disease x about 30% on a KIF18A drug if the class works x about 30% for MEN2501 among four or more entrants = about 1,100 patients x about 6 months x about $22,000 a month net = about $140M US; rest of world about 60% of US = about $90M; total about $230M, rounded to $250M. Other chromosomally unstable tumours (breast, lung) have no data and are not counted.",
+    "currentAnnualSalesUSDm": 0,
+    "launchYear": 2033.0,
+    "yearsToPeak": 6,
+    "loeYear": 2043.0,
+    "loeBasis": "not found: launch + 10 assumed",
+    "netMarginPct": 50,
+    "marginBasis": "Specialty oncology pill sold to gynaecologic oncologists, with a large share of sales outside the US",
+    "posApprovalPct": 9,
+    "posReason": "Base 10; -1 because the KIF18A class is unproven, with modest single-agent responses so far, one rival trial terminated and Amgen having out-licensed its own drug.",
+    "remainingDevCostUSDm": 250,
+    "devCostBasis": "Phase 1 to approval in a mid-sized oncology indication with one randomised pivotal trial",
+    "ownerProfile": "profitable_commercial",
+    "whoGetsIt": "Menarini (through Stemline) holds the licence and would sell it. Insilico has received $3M (IND clearance, Jul 2025) and $5M (first patient dosed, Feb 2026); Insilico says the combined value of its agreements exceeds $550M with tiered royalties. A Jan 2025 Stemline-Insilico deal for an unnamed preclinical solid-tumour drug ($20M up front, over $550M in all) matches but does not name this drug. Royalty rates not disclosed.",
+    "notConfirmed": "That the Jan 2025 deal is the MEN2501 licence; any clinical data for MEN2501; the patent expiry; Menarini's profitability (private, assumed profitable); 2026 data or pivotal plans for VLS-1488.",
+    "confidence": "low"
+   }
+  },
+  {
+   "id": "xl309",
+   "name": "XL309",
+   "code": "ISM3091",
+   "owner": "Exelixis",
+   "ownerListing": "EXEL, Nasdaq",
+   "originator": "Insilico Medicine",
+   "group": "AI or machine learning",
+   "status": "Phase 1",
+   "what": "A pill that blocks the USP1 enzyme, part of the cell's DNA-repair machinery",
+   "disease": "Advanced solid tumours, alone and with olaparib",
+   "latest": "The Phase 1 trial is active and no longer recruiting. Exelixis named it among its four Phase 1 drugs on its call of 5 May 2026. Its results release for the third quarter of 2026 does not mention the drug.",
+   "aiKind": "Designed the molecule",
+   "aiRole": "A small molecule designed with Insilico's generative AI.",
+   "evidence": "Company statement",
+   "evidenceNote": "The licence release of September 2023 calls it AI-discovered.",
+   "caveat": "",
+   "sources": [
+    {
+     "name": "Exelixis and Insilico Medicine: licence agreement for ISM3091",
+     "date": "2023-09-12",
+     "url": "https://www.businesswire.com/news/home/20230912041846/en/"
+    },
+    {
+     "name": "Exelixis first-quarter 2026 call (transcript)",
+     "date": "2026-05-05",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/05/05/exelixis-exel-q1-2026-earnings-transcript/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05932862 (Phase 1)",
+     "date": "",
+     "url": "https://clinicaltrials.gov/study/NCT05932862"
+    },
+    {
+     "name": "Exelixis third-quarter 2026 results (BioSpace copy of release)",
+     "date": "2026-10-29",
+     "url": "https://biospace.com/press-releases/exelixis-announces-third-quarter-2026-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06065059 (Tango TNG348, terminated for safety)",
+     "date": "2024-08-13",
+     "url": "https://clinicaltrials.gov/study/NCT06065059"
+    }
+   ],
+   "model": {
+    "indication": "BRCA-mutated or otherwise DNA-repair-deficient solid tumours (ovarian, breast, prostate), with a PARP inhibitor such as olaparib, including tumours that have stopped responding to a PARP inhibitor",
+    "stage": "Phase 1",
+    "modality": "small molecule",
+    "peakSalesUSDm": 450,
+    "peakSalesBasis": "My estimate. Class: no USP1 inhibitor has passed Phase 1 and none has a published peak-sales estimate. Roche's RO7623066 (KSQ-4279) finished its Phase 1 (NCT05240898, completed Nov 2025) with no later trial on the registry; Tango's TNG348 trial was terminated for safety in 2024; Simcere's SIM0501 trial was terminated in 2025-26 for a change of strategy; Haisco's HSK39775 is in Phase 1/2 in China. XL309's 429-patient Phase 1 makes it one of the two most advanced, level with Roche rather than behind. Build: about 9,000 US patients a year with BRCA or HRD ovarian, breast or prostate cancer treated with or after a PARP inhibitor and eligible for a combination x about 25% share if the combination works = about 2,250 patients x about 7 months x about $20,000 a month net = about $315M US; rest of world about 45% of US = about $140M; total about $450M.",
+    "currentAnnualSalesUSDm": 0,
+    "launchYear": 2032.5,
+    "yearsToPeak": 6,
+    "loeYear": 2042.5,
+    "loeBasis": "not found: launch + 10 assumed",
+    "netMarginPct": 50,
+    "marginBasis": "Exelixis has a US oncology sales force (Cabometyx), but this is a combination add-on across three tumour types with a sizeable share outside the US",
+    "posApprovalPct": 8,
+    "posReason": "Base 10; -2 because the USP1 class has no clinical efficacy shown yet, one rival was stopped for safety and another dropped, and Roche has not advanced its drug past Phase 1.",
+    "remainingDevCostUSDm": 300,
+    "devCostBasis": "Phase 1 to approval with randomised combination trials, likely in more than one tumour type",
+    "ownerProfile": "profitable_commercial",
+    "whoGetsIt": "Exelixis holds an exclusive worldwide licence from Insilico (Sep 2023) and would sell it; it reported GAAP net income of $218.1M for Q3 2026. Insilico is owed an up-front payment, milestones and royalties under the licence; the amounts could not be confirmed from a source opened today. Olaparib is AstraZeneca and Merck's product, sold separately.",
+    "notConfirmed": "The licence terms (up-front, milestones, royalty rates); any XL309 clinical data; which tumour type Exelixis would take forward; the patent expiry.",
+    "confidence": "low"
+   }
+  },
+  {
+   "id": "pep08",
+   "name": "PEP08",
+   "code": "",
+   "owner": "PharmaEngine",
+   "ownerListing": "4162, Taipei Exchange",
+   "originator": "PharmaEngine with XtalPi",
+   "group": "AI or machine learning",
+   "status": "Phase 1",
+   "what": "A pill that blocks the PRMT5 enzyme only in tumour cells that have lost the MTAP gene",
+   "disease": "Solid tumours missing the MTAP gene",
+   "latest": "A Phase 1 trial has been recruiting in Australia and Taiwan since August 2025; XtalPi later reported an enrolment milestone.",
+   "aiKind": "Designed the molecule",
+   "aiRole": "The candidate was chosen after rounds of optimisation on XtalPi's platform, which combines physics-based calculation with AI models of potency and of how the body handles the drug.",
+   "evidence": "Company statement",
+   "evidenceNote": "XtalPi's releases.",
+   "caveat": "",
+   "sources": [
+    {
+     "name": "XtalPi: PEP08 receives clinical trial approvals",
+     "date": "2025-09-09",
+     "url": "https://www.prnewswire.com/apac/news-releases/xtalpi-ai-drug-discovery-collaboration-reaches-milestone-as-pharmaengines-novel-prmt5-inhibitor-pep08-receives-clinical-trial-approvals-302550877.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06973863 (Phase 1)",
+     "date": "2025",
+     "url": "https://clinicaltrials.gov/study/NCT06973863"
+    },
+    {
+     "name": "XtalPi: PEP08 reaches enrolment milestone",
+     "date": "2026-05-04",
+     "url": "https://en.xtalpi.com/xtalpi-enabled-pharmaengine-pep08-achieves-enrollment-milestone-with-second-synthetic-lethality-program-underway/"
+    },
+    {
+     "name": "StockAnalysis: PharmaEngine quarterly financials",
+     "date": "2026-12-09",
+     "url": "https://stockanalysis.com/quote/tpex/4162/financials/?p=quarterly"
+    }
+   ],
+   "model": {
+    "indication": "Solid tumours missing the MTAP gene (mainly lung and pancreatic cancer), as a single agent or in combination, after standard treatment",
+    "stage": "Phase 1",
+    "modality": "small molecule",
+    "peakSalesUSDm": 300,
+    "peakSalesBasis": "My estimate, using the tracker's class figures. Class (MTA-cooperative PRMT5 inhibitors, none approved): BMS's navlimetostat is in a Phase 2/3 in first-line MTAP-deleted pancreatic cancer begun Oct 2025; Tango's vopimetostat with daraxonrasib plans a Phase 3 from H1 2027, valued in the tracker (the tracker's Tango record) at $500M peak in first-line pancreatic cancer alone, against Wolfe Research's $2.6B worldwide; IDEAYA's IDE892 entered Phase 1 in Mar 2026 (the tracker's IDEAYA record); Amgen stopped AMG 193 in Apr 2026. PEP08 is about four to five years behind BMS and Tango and level with IDE892, with no partner drug and a 40-patient trial in two countries. If the class reaches about $3B to $4B across pancreatic, lung and other MTAP-deleted tumours, a fifth entrant taking about 8% to 10% gives about $300M; the claimed brain penetration (company preclinical data) could give a niche in brain tumours, not counted.",
+    "currentAnnualSalesUSDm": 0,
+    "launchYear": 2032.5,
+    "yearsToPeak": 6,
+    "loeYear": 2042.5,
+    "loeBasis": "not found: launch + 10 assumed (PharmaEngine's PRMT5 patent applications were reported in 2025; the filing date was not confirmed)",
+    "netMarginPct": 45,
+    "marginBasis": "Likely sold by a larger licensee against BMS and Tango, with a large share of sales outside the US; same as the tracker's 45% for vopimetostat",
+    "posApprovalPct": 10,
+    "posReason": "Base 10; +1 because the class has strong response data (vopimetostat) and a BMS Phase 2/3; -1 because PEP08 has no clinical data, is a late entrant, and Amgen stopped its class drug.",
+    "remainingDevCostUSDm": 300,
+    "devCostBasis": "Phase 1 to approval in a common solid tumour with a randomised pivotal trial, likely paid by a future licensee",
+    "ownerProfile": "profitable_commercial",
+    "whoGetsIt": "PharmaEngine owns it; it is profitable on Onivyde income (operating income of TWD 116M to 149M in each of the last four quarters) and seeks out-licensing deals, so a future licensee would likely sell it. XtalPi, which co-discovered it, receives milestone payments under a milestone-sharing arrangement; amounts and any royalty are not disclosed.",
+    "notConfirmed": "The XtalPi terms; whether dose escalation is complete or any data exist; the patent expiry; which tumour type will lead; any licensee.",
+    "confidence": "low"
+   }
+  },
+  {
+   "id": "dsp-2342",
+   "name": "DSP-2342",
+   "code": "",
+   "owner": "Sumitomo Pharma",
+   "ownerListing": "4506, Tokyo",
+   "originator": "Exscientia (now part of Recursion)",
+   "group": "AI or machine learning",
+   "status": "Phase 1",
+   "what": "A pill that blocks two serotonin receptors (5-HT2A and 5-HT7)",
+   "disease": "Psychiatric disorders",
+   "latest": "Sumitomo's pipeline of 30 Oct 2026 still lists it in Phase 1, with the use to be determined. The only planned study is a single-dose brain-imaging study in 20 people with schizophrenia at a US university, due to start in January 2027.",
+   "aiKind": "Designed the molecule",
+   "aiRole": "Designed with Exscientia's AI design platform.",
+   "evidence": "Company statement",
+   "evidenceNote": "Exscientia's release of May 2023.",
+   "caveat": "",
+   "trackerTickers": [
+    "RXRX"
+   ],
+   "sources": [
+    {
+     "name": "Exscientia: DSP-2342 to enter Phase 1",
+     "date": "2023-05-15",
+     "url": "https://www.businesswire.com/news/home/20230515005508/en"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07850102 (imaging study, schizophrenia)",
+     "date": "",
+     "url": "https://clinicaltrials.gov/study/NCT07850102"
+    },
+    {
+     "name": "Sumitomo Pharma: development pipeline (as of 30 Oct 2026)",
+     "date": "2026-10-30",
+     "url": "https://d145j8vag8dpyh.cloudfront.net/rd/pipeline_new-medicine/pipeline.html"
+    }
+   ],
+   "noModel": "No model: its owner has not chosen a disease to develop it for and no trial of its effect is registered, so there is no market to size."
+  },
+  {
+   "id": "asp5502",
+   "name": "ASP5502",
+   "code": "",
+   "owner": "Astellas",
+   "ownerListing": "4503, Tokyo",
+   "originator": "Astellas, in-house",
+   "group": "AI or machine learning",
+   "status": "Stopped",
+   "what": "A pill that blocks the STING protein",
+   "disease": "Primary Sjögren's disease",
+   "latest": "Phase 1 began in September 2024 (116 enrolled). Astellas dropped it in April 2025, with its annual results, as a business decision.",
+   "aiKind": "Designed the molecule",
+   "aiRole": "Astellas's own AI for designing molecules and predicting how the body handles them, trained on its compound data and run with laboratory robots; the optimisation took about seven months.",
+   "evidence": "Company statement",
+   "evidenceNote": "Astellas, with details in the Japanese trade press.",
+   "caveat": "",
+   "sources": [
+    {
+     "name": "Fierce Biotech: Astellas axes early Sjögren's trial",
+     "date": "2025-04",
+     "url": "https://www.fiercebiotech.com/biotech/astellas-axes-early-sjogrens-trial-latest-setback-autoimmune-disease-community"
+    },
+    {
+     "name": "MONOist: Astellas's AI-designed compound (in Japanese)",
+     "date": "2024-10-28",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2410/28/news080.html"
+    }
+   ]
+  },
+  {
+   "id": "bry10",
+   "name": "BRY10",
+   "code": "",
+   "owner": "Chugai",
+   "ownerListing": "4519, Tokyo",
+   "originator": "Chugai, in-house",
+   "group": "AI or machine learning",
+   "status": "Stopped",
+   "what": "An antibody whose target was not disclosed",
+   "disease": "A chronic disease (not named)",
+   "latest": "Phase 1 in healthy volunteers in Japan. Chugai disclosed on 29 Jan 2026 that it had dropped it.",
+   "aiKind": "Designed the antibody",
+   "aiRole": "The first antibody in trials optimised with Chugai's machine-learning antibody platform (MALEXA).",
+   "evidence": "Company statement",
+   "evidenceNote": "",
+   "caveat": "",
+   "sources": [
+    {
+     "name": "Fierce Biotech: Chugai drops its only AI-assisted antibody",
+     "date": "2026-01",
+     "url": "https://www.fiercebiotech.com/biotech/chugai-drops-only-ai-assisted-antibody-pipeline-still-has-high-hopes-technology"
+    }
+   ]
+  },
+  {
+   "id": "exs4318",
+   "name": "EXS4318",
+   "code": "",
+   "owner": "Bristol Myers Squibb",
+   "ownerListing": "BMY, NYSE",
+   "originator": "Exscientia (now part of Recursion)",
+   "group": "AI or machine learning",
+   "status": "Stopped",
+   "what": "A pill that blocks the PKC-theta enzyme",
+   "disease": "Immune diseases",
+   "latest": "Phase 1 began in early 2023. A secondary source reports that Bristol Myers Squibb dropped it in October 2025; no company statement was found.",
+   "aiKind": "Designed the molecule",
+   "aiRole": "A small molecule designed with Exscientia's AI.",
+   "evidence": "Company statement",
+   "evidenceNote": "The design claim is Exscientia's; the stop rests on a secondary source alone.",
+   "caveat": "",
+   "trackerTickers": [
+    "RXRX"
+   ],
+   "sources": [
+    {
+     "name": "Exscientia: EXS4318 enters Phase 1",
+     "date": "2023-02-01",
+     "url": "https://www.businesswire.com/news/home/20230201006024/en/"
+    },
+    {
+     "name": "IntuitionLabs: AI-discovered drugs in clinical trials (secondary review)",
+     "date": "2026-12-03",
+     "url": "https://intuitionlabs.ai/articles/ai-discovered-drugs-clinical-trials-2026"
+    }
+   ]
+  },
+  {
+   "id": "dsp-1181",
+   "name": "DSP-1181",
+   "code": "",
+   "owner": "Sumitomo Pharma",
+   "ownerListing": "4506, Tokyo",
+   "originator": "Exscientia (now part of Recursion)",
+   "group": "AI or machine learning",
+   "status": "Stopped",
+   "what": "A pill that activates the serotonin 5-HT1A receptor",
+   "disease": "Obsessive-compulsive disorder",
+   "latest": "Phase 1 began in January 2020; stopped in 2022.",
+   "aiKind": "Designed the molecule",
+   "aiRole": "The first molecule presented as AI-designed to enter human trials.",
+   "evidence": "Company statement",
+   "evidenceNote": "",
+   "caveat": "",
+   "trackerTickers": [
+    "RXRX"
+   ],
+   "sources": [
+    {
+     "name": "Frontiers in Pharmacology: review of AI-designed drugs",
+     "date": "2026-07",
+     "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1870527/full"
+    }
+   ]
+  },
+  {
+   "id": "lirafugratinib",
+   "name": "Lirafugratinib (Lyrfigtu)",
+   "code": "RLY-4008",
+   "owner": "Elevar Therapeutics",
+   "ownerListing": "owned by HLB: 028300, KOSDAQ",
+   "originator": "Relay Therapeutics, with D. E. Shaw Research",
+   "group": "Computation, not clearly machine learning",
+   "status": "Approved",
+   "what": "A pill that blocks the FGFR2 enzyme and largely spares its close relative FGFR1",
+   "disease": "Bile-duct cancer with an FGFR2 fusion, after earlier treatment",
+   "latest": "Approved by the FDA on 23 Sep 2026. Its owner expected it to be on sale in the United States in the fourth quarter of 2026; no first sales have been reported.",
+   "aiKind": "Simulation guided the design",
+   "aiRole": "Long computer simulations of how the two proteins move showed that one loop moves differently in FGFR2 than in FGFR1, and the molecule was designed to exploit the difference.",
+   "evidence": "Paper or filing",
+   "evidenceNote": "A paper in PNAS (February 2024).",
+   "caveat": "Relay describes its platform as including machine learning, but the paper credits physics-based simulation.",
+   "trackerTickers": [
+    "RLAY"
+   ],
+   "sources": [
+    {
+     "name": "PNAS: discovery of lirafugratinib (RLY-4008)",
+     "date": "2024-02",
+     "url": "https://doi.org/10.1073/pnas.2317756121"
+    },
+    {
+     "name": "FDA: approval of lirafugratinib",
+     "date": "2026-09",
+     "url": "https://fda.gov/drugs/resources-information-approved-drugs/fda-approves-lirafugratinib-previously-treated-unresectable-locally-advanced-or-metastatic"
+    },
+    {
+     "name": "Targeted Oncology: lirafugratinib added to NCCN guidelines; Q4 2026 US availability",
+     "date": "2026-11-05",
+     "url": "https://www.targetedonc.com/view/lirafugratinib-nccn-guidelines-fgfr2-cholangiocarcinoma"
+    }
+   ],
+   "model": {
+    "indication": "Previously treated, unresectable or metastatic bile-duct cancer (cholangiocarcinoma) with an FGFR2 fusion or rearrangement",
+    "stage": "Approved",
+    "modality": "small molecule",
+    "peakSalesUSDm": 100,
+    "peakSalesBasis": "Same sales path as the tracker's Relay record (the tracker's estimate, checked 9 Dec 2026): about half of a small second-line FGFR2 market, held down by Pemazyre's flat sales of about $87M a year (2025) and by Elevar's lack of a launch record; EU sales included after approval. Other FGFR2-altered tumours (Phase 2 ReFocus202) not counted.",
+    "currentAnnualSalesUSDm": 0,
+    "launchYear": 2026.9,
+    "yearsToPeak": 5,
+    "loeYear": 2040.4,
+    "loeBasis": "As the tracker's Relay record: Orange Book US 11,780,845 (drug substance and product) to 12 May 2040; a later patent runs to Nov 2041 and NCE exclusivity to Sep 2031.",
+    "netMarginPct": 55,
+    "marginBasis": "Rare cancer sold by a small field force, but a first-time seller building US infrastructure for about $100M of sales, so below the 65 guide",
+    "posApprovalPct": 100,
+    "posReason": "Base 100; regular (not accelerated) FDA approval in this use on 23 Sep 2026.",
+    "remainingDevCostUSDm": 0,
+    "devCostBasis": "Approved; the post-marketing dose-comparison trial is small and counted as a sales-period cost",
+    "ownerProfile": "commercial_stage",
+    "whoGetsIt": "Elevar Therapeutics (US subsidiary of the Korean group HLB) holds worldwide rights and sells it. Relay received $18.7M so far and can earn up to $485M more in regulatory and sales milestones plus tiered royalties up to the low teens (Relay 10-Q for Q3 2026 and the Dec 2024 release, as recorded in the tracker's Relay record). D. E. Shaw Research, which ran the simulations, takes a low- to high-single-digit share of what Relay receives and was owed $4.8M on approval.",
+    "notConfirmed": "Whether US sales have started (Q4 2026 launch guided, no first sale reported); the EU filing date and outcome; HLB group profitability (taken as not profitable, so commercial_stage); royalty tiers and milestone triggers.",
+    "confidence": "medium"
+   }
+  },
+  {
+   "id": "zasocitinib",
+   "name": "Zasocitinib",
+   "code": "TAK-279",
+   "owner": "Takeda",
+   "ownerListing": "4502, Tokyo; TAK, NYSE",
+   "originator": "Nimbus Therapeutics (private), with Schrödinger",
+   "group": "Computation, not clearly machine learning",
+   "status": "Filed",
+   "what": "A once-daily pill that blocks the TYK2 enzyme at its regulatory site",
+   "disease": "Plaque psoriasis; psoriatic arthritis",
+   "latest": "The FDA accepted the application with priority review on 14 Sep 2026 and a decision is due in the first quarter of 2027. The European application has also been accepted.",
+   "aiKind": "Simulation guided the design",
+   "aiRole": "The core of the molecule was found and improved with physics-based calculations of how tightly candidate molecules bind the target.",
+   "evidence": "Paper or filing",
+   "evidenceNote": "A paper in the Journal of Medicinal Chemistry (July 2023).",
+   "caveat": "Takeda's release does not mention the method.",
+   "sources": [
+    {
+     "name": "Journal of Medicinal Chemistry: discovery of TAK-279 (PubMed record)",
+     "date": "2023-07",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37427891/"
+    },
+    {
+     "name": "Takeda: FDA priority review for zasocitinib in psoriasis",
+     "date": "2026-09-14",
+     "url": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"
+    },
+    {
+     "name": "Takeda shareholder letter 2026",
+     "date": "2026",
+     "url": "https://takeda.com/investors/events/shareholder-letter-2026/"
+    },
+    {
+     "name": "BioSpace: Takeda's $4B Nimbus bet pays off with Phase 3 psoriasis data",
+     "date": "2025-12-19",
+     "url": "https://www.biospace.com/drug-development/takedas-4b-nimbus-bet-pays-off-with-best-in-class-phase-iii-plaque-psoriasis-data"
+    }
+   ],
+   "model": {
+    "indication": "Moderate-to-severe plaque psoriasis in adults (psoriatic arthritis folded into peak sales)",
+    "stage": "Filed",
+    "modality": "small molecule",
+    "peakSalesUSDm": 2000,
+    "peakSalesBasis": "My estimate. Takeda gives an unadjusted peak range of $3B to $6B for psoriasis and psoriatic arthritis (JPM 2025, seen only as a search summary of Fierce Pharma). Haircut to below the low end because the first TYK2 pill, Sotyktu, sells only about $300M a year four years after launch (the tracker's Alumis record) and the oral field now holds Otezla, Sotyktu and J&J's Icotyde (approved Mar 2026), with envudeucitinib following. In its favour: once daily, about 30% PASI 100 and over half PASI 90 in two Phase 3s of over 1,800 patients that beat Otezla (BioSpace, Dec 2025), a reported head-to-head win over Sotyktu, and Takeda's large immunology sales force. About $1.5B psoriasis plus about $0.5B psoriatic arthritis.",
+    "currentAnnualSalesUSDm": 0,
+    "launchYear": 2027.3,
+    "yearsToPeak": 6,
+    "loeYear": 2037.3,
+    "loeBasis": "not found: no Orange Book listing before approval and no patent date confirmed in this pass; launch + 10 assumed. The composition family dates from Nimbus's work of about 2017 to 2018, so the true date may be similar or later with a term extension.",
+    "netMarginPct": 50,
+    "marginBasis": "Primary-care-scale dermatology launch with a large sales force, heavy rebating against biologics and orals, much of the sales outside the US",
+    "posApprovalPct": 90,
+    "posReason": "Base 85 for a filed drug; +5 for two positive Phase 3s against placebo and an active comparator, priority review and a validated mechanism (Sotyktu).",
+    "remainingDevCostUSDm": 100,
+    "devCostBasis": "About 30 to approval in psoriasis plus about 70 to finish the two psoriatic arthritis Phase 3s folded into the peak",
+    "ownerProfile": "profitable_commercial",
+    "whoGetsIt": "Takeda owns it outright and sells it; it bought Nimbus Lakshmi (the zasocitinib subsidiary) for about $4B in cash at the end of 2022 (BioSpace). Further sales-based payments to Nimbus's former holders (reported at signing as up to $2B on high annual sales thresholds) were not confirmed in this pass. Schrödinger held Nimbus equity and has no royalty that I found.",
+    "notConfirmed": "Takeda's $3B to $6B peak range (search summary only; the Fierce pages returned 403); the patent expiry; the Nimbus milestone terms; the head-to-head result against Sotyktu (release title seen in search, not opened); psoriatic arthritis readout timing.",
+    "confidence": "medium"
+   }
+  },
+  {
+   "id": "ivx-a12",
+   "name": "IVX-A12",
+   "code": "",
+   "owner": "AstraZeneca",
+   "ownerListing": "AZN, London and Nasdaq",
+   "originator": "Icosavax (bought by AstraZeneca in 2024), with particle technology from the University of Washington",
+   "group": "Computation, not clearly machine learning",
+   "status": "Phase 3",
+   "what": "A vaccine against two respiratory viruses, RSV and hMPV, built on a virus-like particle",
+   "disease": "Adults aged 60 and over",
+   "latest": "A worldwide Phase 3 trial against placebo in about 30,000 adults aged 60 and over, begun in late 2024, is measuring chest infections caused by either virus; no result was found. In a head-to-head Phase 2 trial published in November 2026, RSV antibodies rose 3.4-fold after IVX-A12 and 6.5-fold after GSK's vaccine.",
+   "aiKind": "Designed the vaccine particle",
+   "aiRole": "The protein particles that display the vaccine's antigens were designed by computer, with technology from the University of Washington's Institute for Protein Design.",
+   "evidence": "Paper or filing",
+   "evidenceNote": "The owner's own Phase 2a paper in the journal Vaccine (March 2026) describes the vaccine as two virus-like particles computationally designed to raise immune responses against the two viruses. It does not say which software was used.",
+   "caveat": "Protein design by computer; no machine-learning claim was found. AstraZeneca made no statement on the programme in 2026 that the research found.",
+   "sources": [
+    {
+     "name": "Japan Registry of Clinical Trials jRCT2031240264",
+     "date": "",
+     "url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031240264"
+    },
+    {
+     "name": "AstraZeneca Form 6-K on the Icosavax acquisition",
+     "date": "2023-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465923125420/tm2332587d1_6k.htm"
+    },
+    {
+     "name": "Vaccine: Phase 2a trial of IVX-A12 in adults aged 60 to 85 (describes the particles as computationally designed)",
+     "date": "2026-03-04",
+     "url": "https://doi.org/10.1016/j.vaccine.2026.128345"
+    },
+    {
+     "name": "UK Health Research Authority: GEMINI D8610C00001 Phase 3 research summary",
+     "date": "2024-10-18",
+     "url": "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/gemini-d8610c00001/"
+    },
+    {
+     "name": "Journal of Infectious Diseases: Phase 2 trial of IVX-A12 against GSK's RSV vaccine",
+     "date": "2026-11-03",
+     "url": "https://doi.org/10.1093/infdis/jiag531"
+    }
+   ],
+   "model": {
+    "indication": "Prevention of RSV and hMPV lower respiratory tract disease in adults aged 60 and over",
+    "stage": "Phase 3",
+    "modality": "biologic",
+    "peakSalesUSDm": 900,
+    "peakSalesBasis": "My estimate: about a quarter of an older-adult RSV vaccine market of roughly $3B to $4B worldwide. The first pass took about 40% of it ($1.5B), on the strength of also covering hMPV, for which no vaccine is approved. The share was cut on review: it would be the fourth vaccine to arrive, behind three approved ones; its rise in RSV antibodies was about half that of GSK's vaccine head to head (3.4-fold against 6.5-fold for RSV A); and narrow US recommendations have held the market back.",
+    "currentAnnualSalesUSDm": 0,
+    "launchYear": 2029.7,
+    "yearsToPeak": 6,
+    "loeYear": 2041,
+    "loeBasis": "not found: biologic, launch + 12 assumed",
+    "netMarginPct": 45,
+    "marginBasis": "Adult vaccine against large incumbents (GSK, Pfizer, Moderna), much of the sales outside the US, protein manufacture of two particles",
+    "posApprovalPct": 45,
+    "posReason": "Base 55 for Phase 3 before data; -10 because RSV antibody rises were about half those of an approved vaccine head to head, there is no accepted correlate of protection for hMPV, and AstraZeneca has said nothing on the programme in 2026.",
+    "remainingDevCostUSDm": 150,
+    "devCostBasis": "Finishing the 30,000-person two-season efficacy trial, filing and manufacturing scale-up",
+    "ownerProfile": "profitable_commercial",
+    "whoGetsIt": "AstraZeneca owns it outright after buying Icosavax (closed 2024) for about $0.8B upfront plus a contingent value right of up to $5.00 a share (about $0.3B in total) payable on an unnamed regulatory milestone and a sales milestone (AstraZeneca release, 12 Dec 2023). Any royalty to the University of Washington for the particle technology: not disclosed.",
+    "notConfirmed": "Whether the Phase 3 is still running in 2026 or has read out; AstraZeneca's FY2025 20-F mentions Icosavax alongside the word impairment in an EDGAR full-text match, but the filing could not be read (EDGAR refused access, HTTP 403), so whether the Icosavax assets were written down is not known. The jRCT record would not load (HTTP 503). Market size, price and patent dates not found. The size of the market is an estimate with no source opened for it.",
+    "confidence": "low"
+   }
+  }
+ ]
+}

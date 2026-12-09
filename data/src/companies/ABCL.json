@@ -1,0 +1,1343 @@
+{
+ "ticker": "ABCL",
+ "name": "AbCellera Biologics Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Vancouver, British Columbia, Canada",
+ "website": "https://www.abcellera.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. AbCellera's EDGAR file (checked 8 Dec 2026) holds no Schedule 13D, tender-offer schedule or merger proxy; the latest filing is a Form 4 of 16 Nov 2026. The founder, who is chief executive and chair, holds about 17.2% through a holding company (19.7% with options, Schedule 13G/A of 13 Nov 2026), directors and officers together 28.4% with options (proxy, 1 Apr 2026) and Baker Bros. 10.8% (Schedule 13G/A, holdings at 30 Apr 2026). The government funding agreements need Canada's consent before anyone acquires 20% or more of the votes, and a change of control above 25% triggers provisions of the headquarters joint venture's mortgage. No other company holds rights in ABCL635, and management has not said whether it will sell the drug alone or with a partner. The auditor changes from KPMG to Ernst & Young for fiscal 2026. One civil claim (British Columbia, 2022) is open, with no reserve.",
+ "profile": "clinical_stage",
+ "oneLiner": "AbCellera, a Vancouver antibody-discovery company turned drug developer, owns ABCL635, an injected antibody against the NK3 receptor intended as a monthly treatment for menopausal hot flashes: one 600 mg dose cut moderate-to-severe hot flashes by 5.3 a day more than placebo at week 4 in 92 women (10 Aug 2026), and late-stage trials are planned for 2027.",
+ "whyOnList": "Researched on request on 8 Dec 2026; a named company, not a pick of the value screen. At $10.59 (25 Nov 2026) the market cap is $3.49B, about $2.73B above cash of $764M, for one antibody with four weeks of placebo-controlled data in 92 women, no US IND disclosed and no agreed Phase 3 design; the shares have about tripled in 2026. The model values the two ABCL635 uses at less than nothing together (-$80M: at these odds the profit is smaller than the development cost charged) and the shares at $1.83 (-83% against the price), a little under net cash and other assets, or $0.46 after seven years of overhead and research and an $850M raise. On the model's other inputs the price would need peak sales of about $17B, against $0.5B modelled and $2.3B to $2.5B in the highest published forecasts, so the price rests on odds, timing and a discount rate that this model does not share. The next 18 months turn on the 12-week and repeat-dose data (early 2027), the regulators' view of the dose and the pivotal design, and the start of the pivotal trials in 2027.",
+ "therapeuticAreas": [
+  "Women's health",
+  "Endocrinology",
+  "Antibody discovery"
+ ],
+ "market": {
+  "price": 10.59,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 3491.9,
+  "sharesBasicM": 329.74,
+  "sharesDilutedM": 377.9,
+  "sharesNote": "Basic: 326,617,896 common shares at 4 Nov 2026 (10-Q cover; 326,332,641 at 30 Sep 2026), plus 50,000 from the chief financial officer's option exercise on 13 Nov 2026 (Form 4), plus 3,076,926 pre-funded warrants sold in the August 2026 offering (exercise price $0.00001, none exercised, counted as shares) = 329,744,822, about 329.74M; $10.59 x 329.74M = $3,492M. There are no other warrants. Diluted adds options and restricted stock units by the treasury method at $10.59. The company gives two plan averages and no table by exercise price: 20,086,208 Pre-IPO Plan options at $1.19 and 44,099,319 2020 Plan options at $6.58 at 30 Sep 2026. One average for the 2020 Plan understates dilution, because grants of 2020 to 2022 at $11.91 to $20.00 sit above the share price and would cancel part of the cheaper ones, so the plan is rebuilt by grant year from the 10-K and 10-Q grant tables: about 34.35M options granted from 2023 to 2026 at an average of about $4.21 add about 20.69M net shares, and about 9.75M older options at about $14.92 add none. The Pre-IPO options add about 17.78M net shares after the 50,000 exercised, and 9,718,679 restricted stock units count in full. Diluted = 329.74 + 17.78 + 20.69 + 9.72 = about 377.9M (my arithmetic). The two plan averages alone give 373.9M; every option and unit with no offset gives 403.6M and would bring in about $314M. Not counted: 34.0M shares available for future grants; awards ran at 6.6% of the share count in 2025 and 4.7% in the first nine months of 2026.",
+  "cashUSDm": 764.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 37,
+  "debtNote": "No bank or bond borrowings on the 30 Sep 2026 balance sheet. Counted, $37M: the 2023 federal contribution's balance of $78.3M, which the balance sheet shows as repayable and which is due from 2033 over 15 years. It is not only the repayable part of that agreement: note 13 of the 10-Q presents its conditionally repayable amounts as repayable too, because the company judges the repayment conditions probable. The balance is 75% of the CAD $148.3M claimed so far, about $36.5M repayable and about $41.7M conditionally repayable at up to 1.4 times the grant, so up to about $95M could fall due. In equal instalments, discounted at 6%, the rate the company uses for its leases, the $78.3M is worth about $37M today and the $95M about $45M (my estimates; $19M at 12%, $78.3M undiscounted); counting $45M would take $0.02 off the value per share. The balance grows by 75% of each further claim, and CAD $76.7M of the CAD $225.0M commitment is still to be claimed. Not counted: (1) conditionally repayable contributions of $98.2M on the balance sheet (2020 federal agreement $74.3M, British Columbia $23.9M). Repayment depends on revenue thresholds, as a percentage of revenue over up to 15 years, and the company judges it not probable; the ceilings are CAD $116.9M ($88.5M) under the 2020 agreement and up to CAD $64.0M ($48.0M) to British Columbia from 2032. The conditional part of the 2023 federal agreement, CAD $90.0M ($66.7M) when fully drawn and repayable at up to 1.4 times the grant, is not in this group: what has been claimed of it is inside the $78.3M above. A commercial success of ABCL635 is what would make these fall due, so they are a claim on the good outcome that the model does not charge; counting all $176.5M of repayable and conditionally repayable balances would take $0.37 off the value per share. (2) Non-repayable contributions of $12.0M. (3) The guarantee, capped at CAD $42.0M ($29.5M) and matched by the partner, of the mortgage of the 50%-owned joint venture that owns the headquarters building (balance $58.4M, secured on the building): a contingent claim with property behind it. (4) Operating lease liabilities of $133.8M, which statistics pages show as debt of about $134M: left out by the tracker's definition; payments of about $14M to $15M a year are in operating costs. (5) Purchase commitments of $12.2M (31 Dec 2025) and deferred revenue of $83.1M, which is work owed to Jazz and Vertex, not cash to repay. The funding agreements carry commitments on Canadian spending and headcount and a cross-default; a breach could require repayment.",
+  "quarterlyOpexUSDm": 64,
+  "runwayGuidance": "10-Q of 9 Nov 2026: available liquidity will cover working capital and capital spending for at least the next 36 months. That liquidity is the release's 'over $890M': $764.4M of cash and marketable securities, $27.0M of restricted cash and about $103M of government funding not yet received (CAD $146.8M, paid only against qualifying spending; $24.4M of it is already a receivable). Only the $764.4M is counted here. No dollar guidance on revenue, costs or cash use. Operating cash flow was +$19.3M in the nine months to 30 Sep 2026 only because of $84.0M of upfronts from Jazz and Vertex and $36.0M of patent-settlement cash; without them it was about -$100.7M (about $34M a quarter), and that still included tax refunds that are running out. Investor-relations staff described operating cash use of about $120M to $130M a year in March 2026 (press report).",
+  "ltmRevenueUSDm": 67.9,
+  "consensusPriceTargetUSD": 18.69,
+  "analystRatingSummary": "13 analysts (stockanalysis.com, 24 Nov 2026): consensus Strong Buy; mean target $18.69, median $18, range $14 to $30. Latest named targets: JonesTrading $25 (24 Nov), Lake Street $19 (18 Nov), Piper Sandler $20 (16 Nov), UBS $18 (12 Nov), Stifel $14 and Goldman Sachs $14, the latter a Hold (both 10 Nov); Cantor $20 and JPMorgan $17; Truist's $30 was reported in August. Public.com shows a mean of $16.10 from 10 analysts. Consensus revenue is $31.6M for 2026 and $36.0M for 2027; figures of $149M for 2030 and $654M for 2032 appear on aggregator pages and could not be verified. Short interest was 27.0M shares, 10.6% of the float (Finviz, 8 Dec 2026)."
+ },
+ "otherAssetsUSDm": 45,
+ "otherAssetsNote": "Counted, $45M, all my estimates and kept small. (1) $25M for the payment Jazz owes when its third T-cell engager programme starts: $28.0M, which Jazz committed to start within 12 months of 17 Jun 2026, taken at 90%; the cost of doing the work is in the spending line. (2) $20M for milestones and royalties on partners' programmes. At 30 Sep 2026 there were 34 partner-led programmes with downstream participation (44 at the start of the year), three in the clinic (one human Phase 1 molecule at Teva and two animal-health molecules) and 31 preclinical, with a mean royalty of 3.3% across 104 programmes (2.4% in contracts of 2015 to 2019, 4.2% in those of 2020 to 2025); twelve antibodies from its work are in the clinic, counting its own two and seven made by licensees of the Trianni mouse; milestone receipts were $1.5M, $1.5M and $1.0M in 2023 to 2025 and nil in 2026. A partner drug reaching $500M of sales would pay about $16.5M a year, worth about $25M to $35M today after tax and discounting at 12% from a launch in the mid-2030s; at a 10% chance for the Phase 1 molecule and about 3% for each preclinical programme that is about $27M (0.10 x 35 + 31 x 0.03 x 25), cut to $20M because partners keep dropping programmes and the University of British Columbia is owed a low double-digit share of sublicensing revenue. The Jazz terms (up to $792.0M per programme in option fees and milestones, royalties from mid-single digits to low double digits) are for programmes still in discovery and are inside this figure; Vertex paid $28.0M upfront in July 2026 of a fixed $30.8M and pays all research cost, and its milestones and royalties are undisclosed, as are Bruker's royalty on Beacon products (after the $36.0M settlement collected in the first half of 2026) and the terms of the January 2025 AbbVie agreement. Not counted: deferred revenue of $83.1M (the cash is already in the bank figure and the work is still owed); restricted cash of $27.0M (purpose not disclosed); about $103M of government funding still to be claimed (it reimburses spending and is set against capital spending in the spending arithmetic); the $38.3M loan receivable from the joint-venture partner (tied to a construction loan maturing in February 2027 on a building the company intends to leave, and dropped from the company's own liquidity figure during 2026); non-marketable equity securities of $26.4M (written down by $6.1M in Q2 2026); joint-venture equity of $63.8M (the two buildings the company leases); taxes receivable of $11.0M. Counting the restricted cash, the loan and the securities ($92M) would add $0.24 a share. No value is given to the discovery platform, the clinical manufacturing plant (property and equipment $410.1M), ABCL992, the preclinical programmes or tax losses, and none to ABCL575, whose Phase 1 reported on 9 Nov 2026 and which the company does not plan to develop further.",
+ "thesis": {
+  "bull": [
+   "The Phase 2 part showed the largest placebo-adjusted effect reported for the class: 5.3 fewer moderate-to-severe hot flashes a day than placebo at week 4 after one 600 mg injection (8.8 against 3.5, p<0.001), against 2.1 to 2.6 for Veozah and 3.0 to 3.3 for Lynkuet in their pivotal trials, each in its own trial; 37% of women had no moderate-to-severe ones left against 2%.",
+   "The target is validated: two NK3-blocking pills are approved and seven of the eight Phase 3 trials in the class that were opened for this record met their endpoints. Halved, the effect would still be 2.65 a day, inside the approved range, and the placebo response (33%) was the class norm.",
+   "The profile the company aims for is a monthly self-injection without liver monitoring: no liver or gastrointestinal signal in 88 people dosed, with one mild, transient transaminase rise on drug and one on placebo. Veozah carries a boxed warning with liver tests before starting, monthly for three months and at months 6 and 9.",
+   "ABCL635 is wholly owned, with no licence or royalty found on it; the company has $764M of cash, no borrowings and sold $200M of stock at $9.75 in August 2026.",
+   "Women on endocrine therapy for breast cancer cannot take hormones; another NK3 drug has a positive Phase 3 trial (OASIS 4) and an EU label in that use, and AbCellera plans trials in hot flashes caused by cancer treatment in 2027.",
+   "The discovery business still brings cash: $84.0M of upfronts from Jazz and Vertex in 2026, a further $28.0M due from Jazz, and 34 partner programmes with milestone and royalty rights."
+  ],
+  "bear": [
+   "The evidence is one dose, four weeks and 46 women per arm, from top-line results with no confidence intervals. There are no repeat-dose efficacy data: the Phase 1 part gave up to three monthly doses to postmenopausal women with or without symptoms and reported no hot-flash results, and the chief medical officer does not expect one dose to last 12 weeks (third-quarter call, transcript copy).",
+   "No US IND has been disclosed (the 10-Q says only that the company may submit one), and there is no agreed pivotal design or dose, a 600 mg dose that today would take two injections (my arithmetic from a concentration given only in secondary summaries), a device still in development and a first-ever BLA. A year of safety follow-up fixes the earliest filing, so a launch before 2032 needs everything to go right.",
+   "The class has sold far below its makers' forecasts: Veozah's US sales were $290M in the twelve months to September 2026 and flat year on year in the latest quarter, after a first-year forecast cut from $375M to $50M and a peak range halved in 2024; Bayer does not yet report Lynkuet's sales, which puts them below EUR 132M for the first nine months of 2026 (my inference from its list of its 15 largest products); a prescription-data tracker estimates 19,107 patient starts from launch to 30 Jun 2026 (Veeva, a projection, secondary), and Medicaid prescriptions for the two pills together rose only about 7% from Q4 2025 to Q2 2026.",
+   "Hormone therapy is taking patients back: monthly prescriptions rose 141% from July 2023 to June 2026 and the boxed warnings are being removed. Medicare spent about $135 per user of generic estradiol in 2024 against $2,784 per user of Veozah (spending in the year, not the cost of a full year's treatment).",
+   "An injection is not self-evidently preferred: in migraine prevention the daily pill, which entered three years after the injected antibodies, outsells any one of them but has only about 30% of the class (together the antibodies sell more than twice as much), and the makers of the two NK3 pills blame access and demand, not daily dosing, for slow sales.",
+   "At $3.49B the market already pays about $2.7B above cash, five to six times what the two NK3 pills fetched upfront when they were bought at the same stage (EUR 500M in 2017 and $425M in 2020).",
+   "The company spends about $200M a year on overhead and a discovery engine that the model gives no value (about $237M a year in the model once the selling cost before launch is spread in), and on these inputs needs about $850M of new equity by 2034."
+  ],
+  "keyDebate": "Whether an effect of 5.3 hot flashes a day, seen four weeks after one injection in 46 women, survives monthly dosing in a pivotal programme of about 1,500 women, and whether a third-to-market injection can then enlarge a class whose first drug has so far sold a fifth to a third of the peak range its maker guided, a range already halved (the second maker reports no sales). The market says yes to both and pays $2.72B for the pipeline. The model, at a 35% chance of approval, $500M of peak sales, a 2032 launch and a 12% discount rate, values the two uses at less than nothing (-$80M: the profit at those odds is smaller than the trial cost charged) and the shares at $1.83; even $2.3B of peak sales at 60% odds gives $3.53."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-09",
+   "windowEnd": "2026-12-09",
+   "dateLabel": "9 Dec 2026 (San Antonio Breast Cancer Symposium)",
+   "certainty": "fixed",
+   "event": "Poster P1-4-30 at the San Antonio Breast Cancer Symposium (12:30 to 2:00 p.m. CT): Phase 1/2 data for ABCL635, with the first-week response and women over 65; nothing had been released as of 8 Dec 2026",
+   "assetId": "abcl635-vasomotor-symptoms-menopause",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "The week 1 to week 4 curves as already shown, a consistent effect in older women and no new safety finding. No woman with cancer has been dosed, so the poster cannot show efficacy in the breast-cancer use; a first word on that trial's design would be a bonus.",
+   "sourceUrl": "https://investors.abcellera.com/news/news-releases/2026/AbCellera-Announces-Presentation-of-Phase-12-Data-for-ABCL635-at-SABCS-2026/default.aspx"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027 (company guidance, slide 9 of the third-quarter deck); with the year-end results in late February is my inference",
+   "certainty": "guided",
+   "event": "Twelve-week data from the placebo-controlled Phase 2 part of ABCL635 and data from the open-label second dose (the registry gives February 2027 for study completion)",
+   "assetId": "abcl635-vasomotor-symptoms-menopause",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "After the single dose the effect fades no faster than a 24-day half-life implies and is still at least 2 hot flashes a day better than placebo at week 8, the size the two labels call clinically meaningful; a second 600 mg dose restores the week 4 effect; no anti-drug antibodies that blunt it and no liver signal; and the data support one dose and interval for Phase 3.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000058/a2026q3businessupdatenov.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (a summary of the Piper Sandler conference of 1 Dec 2026 says early 2027; not a filing)",
+   "certainty": "estimated",
+   "event": "End-of-Phase 2 meetings with the FDA, EMA and Health Canada and disclosure of the pivotal design for ABCL635: dose, interval, number of trials, and whether a US bridging or dose-ranging study must come first (on the call of 9 Nov 2026 management said only that design detail would come in the coming months)",
+   "assetId": "abcl635-vasomotor-symptoms-menopause",
+   "type": "Regulatory meeting",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Two 12-week placebo-controlled trials and a 52-week safety study accepted on the Canadian Phase 1/2 data, with no extra US study before Phase 3, a regimen that fits one injection, and nothing new asked on liver or bone safety.",
+   "sourceUrl": "https://quartr.com/events/abcellera-biologics-inc-abcl-piper-sandler-38th-annual-healthcare-conference_3gd5ifVN"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 per the 10-K and January 2026 deck (the third-quarter documents give no timing)",
+   "certainty": "guided",
+   "event": "Clinical trial applications and Phase 1/2 starts for ABCL688 and ABCL386, two preclinical antibodies that the model does not value",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Both enter the clinic on time at a cost that does not delay ABCL635; neither can add value to this record before first data in patients.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000003/corporateoverviewjanuary.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Astellas fiscal 2027 (April 2027 to March 2028), per its slides of 4 Nov 2026; the registry's primary completion was 25 Jun 2026 and no results are posted",
+   "certainty": "estimated",
+   "event": "Results of Astellas's HIGHLIGHT 1 trial of fezolinetant in women with hot flashes on endocrine therapy for breast cancer",
+   "assetId": "abcl635-hot-flashes-endocrine-therapy",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "A second positive trial of an NK3 blocker in this use confirms the mechanism for the breast-cancer line; it would also put two labelled pills ahead of ABCL635.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06440967"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Any time to May 2028 (my inference; no decision announced)",
+   "certainty": "estimated",
+   "event": "A partnership for ABCL635 (a licence outside the United States or shared selling in the United States) or a further equity raise to pay for Phase 3; management has said it weighs an independent launch alongside a partnership (summary of the Piper Sandler conference, 1 Dec 2026)",
+   "assetId": "abcl635-vasomotor-symptoms-menopause",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A licence outside the United States with an upfront payment, or a US partner that shares selling cost while AbCellera keeps most of the US profit; equity sold at or above the $9.75 of August 2026.",
+   "sourceUrl": "https://quartr.com/events/abcellera-biologics-inc-abcl-piper-sandler-38th-annual-healthcare-conference_3gd5ifVN"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (my inference from the priority review Bayer reported in September 2026)",
+   "certainty": "estimated",
+   "event": "FDA decision on Bayer's Lynkuet (elinzanetant) for hot flashes caused by endocrine therapy for breast cancer, the first US label in that use",
+   "assetId": "abcl635-hot-flashes-endocrine-therapy",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Approval on OASIS 4 alone would show that the FDA accepts one 52-week trial of about 470 women for this use, the path AbCellera would follow. It would also give Lynkuet the labelled use five to six years before ABCL635 could have it.",
+   "sourceUrl": "https://reports.bayer.com/quarterly-statement-q3-2026/en/key-events.html"
+  },
+  {
+   "date": "2027-02-22",
+   "windowEnd": "2027-02-26",
+   "dateLabel": "Late February 2027 (my inference: the 2025 10-K was filed on 24 Feb 2026)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and full-year 2026 results and 10-K: the 2027 spending plan, the first cost figures for Phase 3 and any guidance on cash use",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "A stated Phase 3 budget and liquidity guidance that still covers the pivotal programme to its read-out, with research spending on the other programmes held or cut.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000059/abcl-20260930.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (my inference; the 10-Q says only that the company may submit an IND)",
+   "certainty": "estimated",
+   "event": "US IND for ABCL635 cleared and the pivotal trials registered on ClinicalTrials.gov",
+   "assetId": "abcl635-vasomotor-symptoms-menopause",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "An IND cleared without a request to repeat Phase 1/2 work in the US, and registry entries that show the dose, the comparator and trial sizes close to the 1,400 to 2,900 women of the two earlier programmes.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000059/abcl-20260930.htm"
+  },
+  {
+   "date": "2027-06-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (company guidance); mid-2027 per conference summaries, subject to regulators and manufacturing readiness",
+   "certainty": "guided",
+   "event": "First woman dosed in the late-stage programme of ABCL635 in menopausal hot flashes",
+   "assetId": "abcl635-vasomotor-symptoms-menopause",
+   "type": "Trial start",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Dosing starts by the third quarter of 2027 in two placebo-controlled trials of about 1,500 women in all, with endpoints at weeks 4 and 12 and a 52-week extension, using a prefilled syringe or autoinjector. A start in 2028 would move the modelled 2032 launch by about a year.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000058/q32026earningspressrelease.htm"
+  },
+  {
+   "date": "2027-06-17",
+   "windowEnd": "2027-06-17",
+   "dateLabel": "By 17 Jun 2027 (contract term)",
+   "certainty": "guided",
+   "event": "Jazz starts its third T-cell engager programme with AbCellera and pays $28.0M",
+   "assetId": "",
+   "type": "Partnership milestone",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "The $28.0M is received on time; a new discovery deal with an upfront payment would show the partnership business still wins work while the company's own spending moves to ABCL635.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000035/pressreleaseabcellera202.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "2027 (company guidance for trials in cancer-treatment hot flashes); the window to May 2028 is my allowance",
+   "certainty": "guided",
+   "event": "A controlled trial of ABCL635 in women with hot flashes caused by endocrine therapy for breast cancer is registered and starts dosing (no trial is registered and no patient with cancer has been dosed as of 8 Dec 2026)",
+   "assetId": "abcl635-hot-flashes-endocrine-therapy",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "A registered placebo-controlled trial of about 450 to 500 women with a 52-week follow-up, as OASIS 4 was, agreed with the FDA as enough for a supplement; a small Phase 2 first would push the use beyond the modelled 2033.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000059/abcl-20260930.htm"
+  },
+  {
+   "date": "2027-09-01",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "Autumn 2027 (my inference from the 2026 meeting dates of 1 Oct and 22 Oct)",
+   "certainty": "estimated",
+   "event": "Full 12-week Phase 2 data for ABCL635 at a menopause society meeting, with confidence intervals and the anti-drug antibody results",
+   "assetId": "abcl635-vasomotor-symptoms-menopause",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Peer-reviewed or meeting data that match the top-line figures, with confidence intervals that exclude an effect below 2 a day at week 4 and no loss of effect in women who developed antibodies to the drug.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07118891"
+  }
+ ],
+ "assets": [
+  {
+   "id": "abcl635-vasomotor-symptoms-menopause",
+   "drug": "ABCL635",
+   "brand": "none yet",
+   "codes": "ABCL635",
+   "indication": "Moderate to severe vasomotor symptoms (hot flashes) due to menopause",
+   "modality": "antibody",
+   "target": "Neurokinin 3 receptor (NK3R)",
+   "mechanism": "Blocks the NK3 receptor on the neurons of the hypothalamus (KNDy neurons) that set off hot flashes when oestrogen falls. Two daily pills act on the same receptor; ABCL635 is the first antibody against it in the clinic and the first clinical programme from the company's GPCR and ion-channel platform. The company's explanation of how an antibody reaches the target is that these neurons sit in a part of the hypothalamus outside the blood-brain barrier; hormone suppression in 11 men in Phase 1 showed target engagement (charts only). It does not block NK1R. Half-life about 24 days, given under the skin.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2 trial ABCL635-101 (NCT07118891, 13 sites in Canada, started 23 Jun 2025). Parts A and B in 56 healthy volunteers are complete. Part C, the placebo-controlled Phase 2 part in 92 women, gave week 4 data on 10 Aug 2026 (top-line results at a cut-off of 30 Jul 2026; the release says the study met its primary efficacy endpoints) and continues through its 12 blinded weeks and an open-label second dose; 12-week data are guided for early 2027 and the registry gives February 2027 for completion. No US IND has been disclosed (the 10-Q says the company may submit one to start Phase 3 in the United States), and there is no registered Phase 3 trial and no chosen dose or interval for Phase 3. The company guides to a late-stage start in 2027. Launch timing is my inference: with a first Phase 3 patient about July 2027 and the 52 weeks of safety follow-up the FDA asks for, the last visit falls about January 2030, a filing about mid-2030 and approval about mid-2031 at the pace of the two earlier programmes (46 months for Astellas, which used a priority review voucher, and 50 for Bayer from first Phase 3 patient to approval; 50 months from July 2027 is September 2031). With no US IND disclosed, no chosen regimen and a device and commercial supply still to be readied, about half a year is added and 2032 is entered as the first year of sales. Seven years to peak follows Veozah's slow, straight-line growth.",
+   "designations": "None found: the 10-K, the 10-Q and the 2026 releases name no fast track, breakthrough therapy or other designation for ABCL635. The Q3 2026 deck says the company is working with the FDA through its model-informed drug development programme.",
+   "rights": "Wholly owned worldwide. The 10-K calls it the first internal asset from the company's own GPCR and ion-channel work; no licence or royalty owed on it was found in the filings read. No partner, option or out-licence. Management has said at investor conferences that it weighs an independent launch alongside a partnership and has announced no decision. The company's own clinical manufacturing plant in Vancouver has been in service since December 2025; no plan for commercial-scale supply has been disclosed, and conference summaries call manufacturing readiness the step that sets the pace.",
+   "econType": "mixed",
+   "netMarginPct": 30,
+   "econNote": "My assumption, since no decision has been announced: AbCellera pays for the pivotal programme, sells in the United States itself and licenses the rest of the world for a royalty. Management has said it weighs a partnership; a US co-promotion partner would take a share of the profit and share the cost of Phase 3, and neither is modelled here. United States: the first draft took 40% of sales at a net price of $4,500 a patient-year, after cost of goods, device and distribution of about 12% (300 to 600 mg a month is 3.6 to 7.2 grams of antibody a year), selling and marketing of about 38% at peak (gynaecologists and primary-care doctors plus consumer advertising; promoting Veozah raised Astellas's selling costs by about JPY 30bn in nine months of 2023, and its chief executive hoped in April 2024 for a profit on it only around fiscal 2025, the product's third year) and other costs of about 10%. The second check judged that to be the margin of a company that sells alone and loses nothing in the launch years, and too high for a drug in a women's-health market that is partly paid for in cash, where sellers have earned less; with revenue per treated woman now put at about $2,500 a year instead of $3,600, the antibody, the device and the sales force also weigh more on each dollar of sales. The reviewer takes about 34% in the United States and keeps the 15% royalty elsewhere, which on the new sales split is 0.90 x 34% + 0.10 x 15% = 32.1%. Entered: 30% (37% in the first draft), the figure the reviewer proposed for this structure and the top of the 15% to 30% range it had set before reading the draft; it corresponds to about 32% in the United States (0.90 x 32% + 0.10 x 15% = 30.3%). The reviewer's own central figure is about 22%, for a launch shared with a partner, which is not the structure modelled. At 32% the model value would be $1.85 a share instead of $1.83, at 22% $1.76. The entered figure is below the 60% to 70% the README gives for an owned specialty drug and just below the 32% to 42% this tracker uses for primary-care launches by first-time sellers. The partner outside the United States is assumed to pay for its own filings and to pay $60M of upfront and milestone payments (in milestonesUSDm; my assumption, about 13% of the $425M and EUR 500M paid upfront for the two NK3 pills at the same stage). Not charged, a sensitivity: the engine credits this use with about $47M of profit in 2032 to 2034 (sales x margin x 40%, 60% and 80%), while the selling cost above, in place from launch (38% of $450M of peak US sales, about $171M a year), would give a loss of about $326M; discounted, after tax and at the 35% odds the difference is about $50M, or $0.13 a share ($0.19 on the first draft's inputs). The tracker leaves selling cost after launch to the margin, as its Celldex and Helus records do, so it is not charged. The reverse choice, a worldwide licence, is valued in the research notes as a sensitivity, on terms that are the second check's assumptions; no licence exists. With the partner paying for Phase 3, a 12% royalty with $300M of upfront and milestone payments gives $2.18 a share ($0.50 after costs) and a 15% royalty with $400M gives $2.24 ($0.54), against $1.83 ($0.46) here. They are higher before and after costs because on the final inputs this use is itself worth less than nothing when AbCellera pays for Phase 3 (-$69M): the model says a self-funded Phase 3 does not pay.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate after the second check: about $500M worldwide in 2039, $450M in the United States and $50M elsewhere (the first draft had $750M, $650M and $100M; the commercial reviewer's range is $350M to $750M). United States, bottom up. (1) Women treated with a prescription. The FDA counted about 2M women on hormone therapy in 2020, and in a US records study hormones were 70.4% of prescriptions for hot flashes (DePree 2023), so about 2.8M women were treated by prescription then (2.0 / 0.704), about 0.8M of them with a non-hormonal drug. Hormone dispensing has since risen 141% (July 2023 to June 2026), so I take about 4M women on hormones and 4.8M treated today, and about 6M by the late 2030s. The company's own figures (12M women with moderate to severe symptoms, more than 6M seeking treatment, 1.2M unsuited to hormones, a $6B market at $5,000) are management estimates that its prospectus says were not independently verified; its January 2026 deck elsewhere gives 6M women and a market above $2B. (2) Share on a non-hormonal drug: 17%, down from 29.6% in 2016 to 2019. The rebound in hormone use is the main change in this market: guidance and payers put hormones first, the boxed warnings are being removed, and Medicare's 2024 spending per user of generic estradiol was about a twentieth of its spending per user of Veozah ($135 against $2,784; spending in the year, not the cost of a year's treatment). That leaves about 1.0M women. (3) Share of those on an NK3 drug: 45%, against Astellas's statement that Veozah has 14% to 15% of the non-hormonal market, the rest being antidepressants and other off-label drugs. (4) ABCL635's share of NK3 patients: 40%, as the third entrant six to eight years after the pills. That share is above the one precedent in the fact files and has to rest on a larger effect and a cleaner liver profile, not on the format. In migraine prevention the daily pill (Qulipta, $1,036M in 2025), which entered three years after the antibodies, outsells any one of them but has only about 30% of the class: the injected and infused antibodies together sell more than twice as much (Ajovy $673M and Vyepti DKK 4,476M, about $0.68B, in 2025; Emgality $678M and Aimovig $323M on 2023 figures, the latest in the fact files). A sponsored study found that 71% to 85% preferred the pill, and the company's own survey found only that more than half would choose a monthly injection at equal efficacy. (5) Time on drug and (6) net price, taken together as revenue per treated woman: about $2,500 a year. The first draft took 0.8 of a year on drug at a net price of $4,500 a patient-year, $3,600 per woman. The second check ran that chain on today's market: 4.8M women treated x 17% x Veozah's 14% to 15% of the non-hormonal market is about 118,000 women, which at $3,600 would be about $425M, against the $290M Veozah sold in the United States. The chain overstates today's sales by about 45%, and the revenue per woman that fits them is about $2,450; Medicare's gross spending per Veozah user was $2,784 in 2024 (157 tablets each, 0.43 of a year, in a year of fast growth). Persistence in the class is poor (20.5% of Veozah starters had a second order within 28 to 90 days in records data, which understates it) and a monthly injection may hold patients better or worse; neither maker discloses a net price (Veozah's cash price is $6,934 a year, the company's finance chief assumes $5,000 and ICER's benchmark is $2,000 to $2,600). Arithmetic: 6.0M x 17% x 45% x 40% = about 184,000 women x $2,500 = $460M, taken as $450M. Generic pills weigh on the peak years as well and are not cut for separately. Veozah's listed patents expire on 4 Apr 2031 and 28 Mar 2034 and its exclusivity on 12 May 2028; the patent term extension applied for would run to 12 May 2037 at most (28 Mar 2034 plus the 1,141 days sought, which is also 14 years from approval; the reviewer's arithmetic from the Federal Register notice). Lynkuet's substance patent expires on 15 Sep 2027 before any extension, its later listed patents in 2036, 2039 and 2045, and its exclusivity on 24 Oct 2030. Both pills can therefore be generic before the modelled peak of 2039 to 2043, and payers could then put a branded antibody behind generic NK3 pills as well as hormones; that is one reason the range reaches down to $350M. Outside the United States about $50M, not the first draft's $100M: Veozah earns 13% to 17% of its sales there and prices are a fraction of the US price (England lists the pill at GBP 582 a year). Check against what the class has sold. Veozah sold $290M in the United States in the twelve months to September 2026, three and a half years after launch and flat on a year earlier in the latest quarter, after a first-year forecast cut from $375M to $50M and a peak range halved to JPY 150bn to 250bn ($1.0B to $1.7B), of which the latest twelve months are 22% to 36%; Lynkuet's sales are not reported (a prescription-data tracker estimates 19,107 patient starts from launch to 30 Jun 2026: Veeva, a projection, secondary), and Medicaid prescriptions for the two pills together rose only about 7% from Q4 2025 to Q2 2026. My figures imply a US class of about $1.1B (about 460,000 women), about four times Veozah's US sales today, with ABCL635 taking 40% of it. The estimate therefore still assumes the class is enlarged, largely by ABCL635 itself, and its US part is about one and a half times what the best-selling drug in the class sells today. Scenario check: the first draft's scenarios (30% x $1.5B if Phase 3 repeats a clearly larger effect and no liver tests are required, 45% x $0.6B, and 25% x $0.25B if the effect shrinks to that of the pills) gave $0.78B; the commercial reviewer's own, set before it read the draft, were about $0.12B, $0.45B to $0.475B and $1.25B, about $0.5B weighted. Published forecasts, all from press reports that could not be checked against the analysts' notes: BMO $2.3B worldwide at peak, not risk-adjusted (10 Aug 2026); JonesTrading about $2.5B; Truist $1.1B risk-adjusted; Stifel, before the data, $1.4B for US menopausal use. Mine is about a fifth of the two highest because they assume a market several times what two approved pills have opened in three and a half years, while hormone therapy is taking patients back, effects in this class have shrunk between Phase 2 and Phase 3, and no launch analogue in the fact files reached $2.3B to $2.5B within five or six years. Sales to women past the menopause who have had breast cancer are inside this figure; what a separate label for hot flashes caused by endocrine therapy would add is the second line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 7,
+   "loeYear": 2044,
+   "loeBasis": "No patent has issued. One pending international (PCT) family covers anti-NK3R antibodies and their use in vasomotor symptoms and would expire in October 2044 if granted. US biologic exclusivity runs 12 years from first approval, to late 2043 on an approval in late 2031, and a patent term extension of up to five years is possible. 2044 is entered, with biosimilar erosion after it. ABCL992, a longer-acting successor in IND-enabling studies since Q3 2026, is the company's own plan for the years after and is not valued.",
+   "remainingDevCostUSDm": 290,
+   "milestonesUSDm": 60,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 25,
+   "posRationale": "Rule (scripts/rnpv-daily-prompt.md and the README): the Phase 2 base rate is about 25%, and a positive placebo-controlled Phase 2 on the pivotal endpoint lifts it about halfway to the Phase 3 base rate of 60%, to about 42% (+17). Adjustments, mine: +3 because the target is validated by two approved drugs, seven of the eight Phase 3 trials in the class opened for this record met their endpoints, the placebo response (33% at week 4) was the class norm, and the effect would still be in the approved range if halved (5.3 to 2.65 a day; fezolinetant's fell from about 5 in Phase 2a to 2.1 to 2.6 in Phase 3). -4 for thin evidence: one dose, four weeks, 46 women per arm, top-line results without confidence intervals, no repeat-dose efficacy data (the Phase 1 part gave up to three monthly doses to women with or without symptoms and reported no hot-flash results), and a week 12 comparison still to be made against a placebo response that keeps growing (37% to 43% at week 12 in the class). -3 for the path: no US IND disclosed, a warning in the 10-Q that the FDA may ask for bridging work or a repeat of Phase 1/2 work in the United States, no agreed dose or design, a device and commercial-scale supply not ready, and a first BLA. -3 for what a year of dosing in more than a thousand women has to show with only 88 people exposed so far: that antibodies against the drug (seen in 1 of 42 in Phase 1) do not blunt it, that the liver warnings of the pills do not apply to an antibody, which is plausible but unproven, and that deeper and longer blockade of NK3 has no effect the pills did not show. Whether an antibody reaches the target at all was the open question before the data; the separation at week 1 (2.6 a day) and the hormone suppression in men answer it for a single dose. Result: 25 + 17 + 3 - 4 - 3 - 3 = 35%, at the top of this tracker's range for Phase 2 drugs (its second-highest Phase 2 figure). Next catalyst: the 12-week and second-dose data guided for early 2027, 75% that they come out well (a fade no faster than the half-life implies, a second dose that restores the effect, no antibody or liver problem, a usable Phase 3 dose). The chance is high because efficacy at week 4 is already shown; it is not higher because one dose was not designed to last 12 weeks, so the read will be on the shape of the fade and on the repeat dose.",
+   "keyTrial": "ABCL635-101 (NCT07118891), a Phase 1/2 trial at 13 Canadian sites. Part A: 40 healthy volunteers, single doses of 30 to 900 mg. Part B: 16 healthy postmenopausal women, 300 mg or 600 mg, three doses four weeks apart (12 on drug). Part C, the Phase 2 part: 92 postmenopausal women with at least 50 moderate to severe hot flashes a week, one 600 mg injection (n=46) or placebo (n=46), double-blind for 12 weeks, then an optional open-label 600 mg dose and 12 more weeks. The registry lists safety as the only primary outcome; the efficacy measures reported are those the FDA uses for the class (frequency and severity at weeks 4 and 12).",
+   "efficacy": "Week 4, released 10 Aug 2026: daily moderate to severe hot flashes fell by 8.8 on ABCL635 against 3.5 on placebo, a difference of 5.3 (p<0.001), or 83% against 33%, from baselines of 10.6 and 9.8. Severity fell 1.4 points against 0.3 (difference 1.1, p<0.001). The difference was 2.6 at week 1 and 4.9 and 5.1 at weeks 2 and 3. At week 4, 37% of women had no moderate-to-severe hot flashes against 2%, and 87.0% against 32.6% had a reduction of more than 50%; 84% against 27% rated themselves much or moderately better, and sleep and the vasomotor domain of the menopause quality-of-life scale improved. For comparison, each in its own trials: Veozah 2.1 to 2.6 fewer a day than placebo at weeks 4 and 12, Lynkuet 3.0 to 3.3. The figures are top-line results without confidence intervals (the release says the study met its primary efficacy endpoints and does not call the analysis interim), shown at two menopause meetings in October 2026 and not peer reviewed. Nothing after week 4 has been reported.",
+   "safety": "To week 4 in Part C: any adverse event in 67.4% on drug against 52.2% on placebo; none serious, severe or leading to discontinuation on drug. Headache 28.2% against 13.0%, fatigue 13.0% against 6.5%, injection-site reaction 8.7% against 6.5%. One mild, transient transaminase rise on drug (AST 92, ALT 66) and one on placebo (ALT 121); no liver or gastrointestinal signal. Phase 1: no serious events; antibodies against the drug in 1 of 42 (2%). In all 88 people have received ABCL635, none for longer than three monthly doses. Class background: Veozah has a boxed warning for liver injury (transaminases above three times the upper limit in 2.3% against 0.9%, and serious cases after marketing within 40 days of starting) with tests before starting, monthly for three months and at months 6 and 9. Lynkuet has no boxed warning but needs a liver test before starting and at three months, warns of daytime impairment (nervous-system effects in 11.9% against 3.5% on placebo) and has carried a seizure warning since August 2026. AbCellera has said liver enzymes will still be monitored in its later trials (call summary).",
+   "evidenceGaps": "No data beyond four weeks and no efficacy data on repeat dosing (Part B gave three monthly doses to healthy postmenopausal women with or without symptoms and reported no hot-flash results); only one dose level (600 mg) tested in patients; no confidence intervals and no peer review; 92% to 93% of the women were White and every site was in Canada. Not known: the Phase 3 dose and interval, whether 300 mg (one 2 mL injection, by my arithmetic from a concentration given only in secondary summaries) is enough, the effect of antibodies against the drug over a year, endometrial safety over 52 weeks (which the FDA asks for), and whether the FDA will accept the Canadian Phase 1/2 data without more work in the United States. There is no head-to-head comparison with either pill.",
+   "nextCatalyst": "12-week placebo-controlled data and open-label second-dose data, guided for early 2027; then the regulators' view of the pivotal design (first half of 2027, per call and conference summaries) and the late-stage start guided for 2027.",
+   "competition": "Veozah (fezolinetant, Astellas, approved 12 May 2023): US sales of $290M in the twelve months to September 2026; boxed liver warning; listed patents expire on 4 Apr 2031 and 28 Mar 2034 and exclusivity on 12 May 2028, and a patent term extension has been applied for that would run to 12 May 2037 at most. Lynkuet (elinzanetant, Bayer; US approval 24 Oct 2025, EU 17 Nov 2025 including hot flashes from endocrine therapy): sales not reported, with an estimated 19,107 patient starts from launch to 30 Jun 2026 (Veeva tracker, a projection, secondary) and Medicaid prescriptions at 4.3% of Veozah's in Q2 2026 (the two pills' Medicaid prescriptions together rose about 7% from Q4 2025 to Q2 2026); Bayer guided to more than EUR 1bn at peak in 2020; its substance patent expires on 15 Sep 2027 before any extension, its later listed patents in 2036, 2039 and 2045, and its exclusivity on 24 Oct 2030. Hormone therapy is the first-line treatment and is growing fast, and antidepressants and other off-label drugs hold most of the non-hormonal market. Others: asimadoline in Phase 2 (primary completion 31 Oct 2027), fezolinetant filed in Japan and China, and no other NK3 antibody on the registry. By a 2032 launch the two pills will have been on the market for six to nine years, and one or both can be generic before ABCL635's modelled peak in 2039, so payers could require a generic NK3 pill before a branded antibody.",
+   "categoryName": "NK3 receptor blockers for menopausal hot flashes",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Veozah (fezolinetant, Astellas, daily pill), Lynkuet (elinzanetant, Bayer, daily pill, NK1 and NK3), menopausal hormone therapy, off-label antidepressants, asimadoline (Phase 2).",
+   "risks": [
+    "The 12-week and repeat-dose data show a fast fade, antibodies against the drug, or the need for a higher or more frequent dose than one injection a month",
+    "The FDA asks for a bridging or dose-ranging study in the United States before Phase 3, which would move the launch to 2033 or later",
+    "The effect shrinks in Phase 3, as it did for both pills, to a size that does not justify an injection over a pill",
+    "A liver warning or monitoring is applied to the whole class, antibody included, or a year of dosing brings a new safety finding",
+    "Hormone therapy keeps taking patients and payers require it first, so the non-hormonal pool stays small",
+    "Two competing pills, their rebates and, from the 2030s, generic copies of them push revenue per treated woman below the $2,500 a year assumed",
+    "Supply and device: 600 mg would take two injections today (my arithmetic from a concentration given only in secondary summaries), and commercial-scale manufacturing has not been shown",
+    "About $850M of new equity is needed by 2034 on these inputs, or a partnership that gives up part of the economics"
+   ],
+   "sources": [
+    {
+     "name": "AbCellera release: ABCL635 Phase 2 top-line results (8-K exhibit)",
+     "date": "2026.08.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000053/a2026-08x10abcl635phase2.htm"
+    },
+    {
+     "name": "AbCellera ABCL635 Phase 2 clinical update deck (8-K exhibit)",
+     "date": "2026.08.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000053/abcl635phase2clinicalupd.htm"
+    },
+    {
+     "name": "AbCellera poster P-92 at The Menopause Society meeting: ABCL635 Phase 1/2",
+     "date": "2026.10.22",
+     "url": "https://cdn.prod.website-files.com/67e406136fae74782c76079b/6ad69102fb64cd2dba179b81_POS1643%20-%20TMS%20ABCL635%20Ph1_2%20poster.pdf"
+    },
+    {
+     "name": "AbCellera oral presentation slides, International Menopause Society meeting: ABCL635",
+     "date": "2026.10.01",
+     "url": "https://cdn.prod.website-files.com/67e406136fae74782c76079b/6abd7bda20d13c453447792a_AbCellera%20-%20ABCL635%20-%20IMS%202026%20-%2030Sep26%20FINAL.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07118891: ABCL635-101 Phase 1/2 trial (record updated 27 Oct 2026)",
+     "date": "2026.10.27",
+     "url": "https://clinicaltrials.gov/study/NCT07118891"
+    },
+    {
+     "name": "AbCellera 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000059/abcl-20260930.htm"
+    },
+    {
+     "name": "AbCellera Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000058/q32026earningspressrelease.htm"
+    },
+    {
+     "name": "AbCellera Q3 2026 business update deck (8-K exhibit)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000058/a2026q3businessupdatenov.htm"
+    },
+    {
+     "name": "AbCellera 10-K for 2025 (ABCL635 origin, patents, manufacturing)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000012/abcl-20251231.htm"
+    },
+    {
+     "name": "AbCellera final prospectus supplement (market estimates and their caveat)",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000119312526349333/d112521d424b5.htm"
+    },
+    {
+     "name": "AbCellera Q3 2026 earnings call transcript, Webull copy (secondary: Phase 3 plans, dose volume, device)",
+     "date": "2026.11.09",
+     "url": "https://www.webull.com/news/15898193504432128"
+    },
+    {
+     "name": "Quartr summary of AbCellera at the UBS Global Biopharma Conference (secondary)",
+     "date": "2026.11.17",
+     "url": "https://quartr.com/events/abcellera-biologics-inc-abcl-ubs-global-biopharma-conference-2026_3gd5ir9P"
+    },
+    {
+     "name": "Quartr summary of AbCellera at the Piper Sandler healthcare conference (secondary)",
+     "date": "2026.12.01",
+     "url": "https://quartr.com/events/abcellera-biologics-inc-abcl-piper-sandler-38th-annual-healthcare-conference_3gd5ifVN"
+    },
+    {
+     "name": "Veozah (fezolinetant) US prescribing information, DailyMed",
+     "date": "2026.03.06",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cae9f798-24f9-4580-a4fc-e6c710cbda3c"
+    },
+    {
+     "name": "Lynkuet (elinzanetant) US prescribing information, DailyMed",
+     "date": "2026.08.04",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f42884ff-7dff-419c-8a0c-affe2ed73818"
+    },
+    {
+     "name": "FDA drug safety communication: liver injury with Veozah (updated 16 Dec 2024)",
+     "date": "2024.12.16",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due"
+    },
+    {
+     "name": "FDA draft guidance: estrogen and estrogen/progestin drug products to treat vasomotor symptoms (trial requirements)",
+     "date": "2003.01",
+     "url": "https://www.fda.gov/media/71359/download"
+    },
+    {
+     "name": "SKYLIGHT 1, fezolinetant Phase 3 (Lancet)",
+     "date": "2023",
+     "url": "https://doi.org/10.1016/S0140-6736(23)00085-5"
+    },
+    {
+     "name": "Fezolinetant Phase 2a trial (J Clin Endocrinol Metab)",
+     "date": "2019",
+     "url": "https://doi.org/10.1210/jc.2019-00677"
+    },
+    {
+     "name": "OASIS 1 and 2, elinzanetant Phase 3 (JAMA)",
+     "date": "2024",
+     "url": "https://doi.org/10.1001/jama.2024.14618"
+    },
+    {
+     "name": "MOONLIGHT 1, fezolinetant Phase 3 in East Asia (the one failed class trial)",
+     "date": "2024",
+     "url": "https://doi.org/10.1177/03000605241247684"
+    },
+    {
+     "name": "Astellas Q2 FY2026 supplementary documents (Veozah sales by region)",
+     "date": "2026.11.04",
+     "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/2q2026_sup_en.pdf"
+    },
+    {
+     "name": "Astellas Q3 FY2023 earnings call script (first-year Veozah forecast cut)",
+     "date": "2024.02.05",
+     "url": "https://www.astellas.com/content/dam/astellas-com/global/en/documents/financial-results/earnings-call-script-q3-2023.pdf"
+    },
+    {
+     "name": "Astellas FY2023 earnings call script (Veozah peak range halved)",
+     "date": "2024.04.25",
+     "url": "https://www.astellas.com/content/dam/astellas-com/global/en/documents/financial-results/earnings-call-script-q4-2023.pdf"
+    },
+    {
+     "name": "Astellas Q3 FY2025 earnings call script (share of the non-hormonal market, coverage)",
+     "date": "2026.02.04",
+     "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/3q2025_script_en.pdf"
+    },
+    {
+     "name": "Bayer Q3 2026 quarterly statement, Pharmaceuticals",
+     "date": "2026.11.03",
+     "url": "https://reports.bayer.com/quarterly-statement-q3-2026/en/business-development-by-division/pharmaceuticals.html"
+    },
+    {
+     "name": "DePree et al., treatment patterns in US women with vasomotor symptoms (Menopause)",
+     "date": "2023",
+     "url": "https://doi.org/10.1097/GME.0000000000002095"
+    },
+    {
+     "name": "Drug Topics report of a JAMA research letter on menopausal hormone therapy dispensing (secondary)",
+     "date": "2026.12.03",
+     "url": "https://www.drugtopics.com/view/menopause-hormone-therapy-dispensing-more-than-doubles-since-2023"
+    },
+    {
+     "name": "FDA announcement: labelling changes for menopausal hormone therapy products",
+     "date": "2026.02.12",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-labeling-changes-menopausal-hormone-therapy-products"
+    },
+    {
+     "name": "Real-world fezolinetant use in US records data (Menopause 2026)",
+     "date": "2026",
+     "url": "https://doi.org/10.1097/GME.0000000000002703"
+    },
+    {
+     "name": "ICER final evidence report announcement on fezolinetant (price benchmark)",
+     "date": "2023.01.23",
+     "url": "https://icer.org/news-insights/press-releases/icer-publishes-final-evidence-report-on-fezolinetant-for-vasomotor-symptoms-associated-with-menopause/"
+    },
+    {
+     "name": "drugs.com price guide for Veozah (cash price, read 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://www.drugs.com/price-guide/veozah"
+    },
+    {
+     "name": "CMS Medicare Part D spending by drug, Veozah (queried 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://data.cms.gov/data-api/v1/dataset/7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b/data?keyword=Veozah"
+    },
+    {
+     "name": "AbbVie full-year 2025 results (Qulipta sales)",
+     "date": "2026.02.04",
+     "url": "https://news.abbvie.com/2026-02-04-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2025-Financial-Results"
+    },
+    {
+     "name": "Preference study of oral and injected migraine preventives (Headache 2025, sponsored)",
+     "date": "2025",
+     "url": "https://doi.org/10.1111/head.14974"
+    },
+    {
+     "name": "Fierce Biotech on the ABCL635 Phase 2 data, with BMO's peak sales figure (secondary)",
+     "date": "2026.08.10",
+     "url": "https://www.fiercebiotech.com/biotech/abcellera-data-top-most-aggressive-upside-scenario-putting-astellas-and-bayer-notice"
+    },
+    {
+     "name": "Investing.com on Goldman Sachs coverage, with Truist's figures (secondary)",
+     "date": "2026.09.24",
+     "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-resumes-abcellera-stock-coverage-with-neutral-rating-93CH-4914896"
+    },
+    {
+     "name": "BioPharma Dive on Astellas's purchase of Ogeda (deal terms)",
+     "date": "2017.04.03",
+     "url": "https://www.biopharmadive.com/news/astellas-ogeda-womens-health-deal/439595"
+    },
+    {
+     "name": "RTE on Bayer's purchase of KaNDy Therapeutics (deal terms)",
+     "date": "2020.08.11",
+     "url": "https://www.rte.ie/news/business/2020/0811/1158494-bayer-buys-uk-based-biotech-kandy-therapeutics"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity for Veozah, NDA 216578 (read 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216578&Appl_type=N"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity for Lynkuet, NDA 219469 (read 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=219469&Appl_type=N"
+    },
+    {
+     "name": "Federal Register notice on the regulatory review period for Veozah (patent term extension applied for)",
+     "date": "2024.12.30",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-30/html/2024-31269.htm"
+    },
+    {
+     "name": "Astellas release: FDA accepts the fezolinetant application (priority review voucher used)",
+     "date": "2022.08.18",
+     "url": "https://newsroom.astellas.com/2022-08-18-U-S-FDA-Accepts-Astellas-New-Drug-Application-for-Fezolinetant"
+    },
+    {
+     "name": "Teva full-year 2025 results release, copy on Finviz (secondary host; Ajovy sales)",
+     "date": "2026.01.28",
+     "url": "https://finviz.com/news/289673/teva-innovative-portfolio-and-consistent-execution-of-pivot-to-growth-strategy-deliver-third-consecutive-year-of-growth-pipeline-positioned-to-unlock-significant-value-potential"
+    },
+    {
+     "name": "Lundbeck full-year 2025 results release (Vyepti sales)",
+     "date": "2026.02.04",
+     "url": "https://news.cision.com/h--lundbeck-a-s/r/record-2025-performance-with-revenue-up-13--cer-and-adjusted-ebitda-up-24--cer-positions-lundbeck-fo,c4302217"
+    },
+    {
+     "name": "Veeva Compass brand performance tracker, novel therapy launches, data to 30 Jun 2026 (secondary; projected patient starts for Lynkuet)",
+     "date": "2026.06.30",
+     "url": "https://www.veeva.com/resources/compass-brand-performance-tracker-q2-2026-novel-therapy-launches/"
+    }
+   ]
+  },
+  {
+   "id": "abcl635-hot-flashes-endocrine-therapy",
+   "drug": "ABCL635",
+   "brand": "none yet",
+   "codes": "ABCL635",
+   "indication": "Hot flashes caused by endocrine therapy for breast cancer",
+   "modality": "antibody",
+   "target": "Neurokinin 3 receptor (NK3R)",
+   "mechanism": "The same antibody and mechanism as the menopausal line. Tamoxifen, aromatase inhibitors and ovarian suppression remove oestrogen's effect and set off the same hot flashes through the same neurons; hormone therapy, the usual first treatment, is contraindicated in these women.",
+   "stage": "Phase 1",
+   "stageDetail": "Not yet in a trial of its own: no woman with cancer has been dosed and no trial is registered (checked 8 Dec 2026). The company's pipeline page shows the breast-cancer and prostate-cancer uses at Phase 1 on the strength of the healthy-volunteer and menopausal data, which is why Phase 1 is entered here. The 10-Q says trials in hot flashes caused by hormone-suppressing cancer treatment are expected in 2027; the January 2026 deck called them Phase 2 studies. The use has its own line because the class shows a separate trial path to a label of its own (OASIS 4 as a separate Phase 3 trial of elinzanetant, the EU label that followed, the US supplement under priority review and Astellas's HIGHLIGHT 1 trial) and because the company says it will run trials in it; until a trial is registered that is a judgment, and after the second check the line takes $11M ($0.03 a share) off the model value, because at 20% odds its profit is smaller than the cost of its trial.",
+   "designations": "None found.",
+   "rights": "Wholly owned worldwide, as for the menopausal line.",
+   "econType": "mixed",
+   "netMarginPct": 30,
+   "econNote": "Same assumption as the menopausal line: sold in the United States by the same field force, with breast-cancer specialists added, and licensed elsewhere for a 15% royalty; 30% of end-market sales after the second check (37% in the first draft; see the menopausal line). No separate upfront or milestone payments are assumed for this use.",
+   "peakSalesUSDm": 75,
+   "peakSalesBasis": "My estimate, and a thin one: the number of US women on adjuvant endocrine therapy was not found in the fact files, so this is not a patient count. It is sized from the class instead. In a US records study, 20.5% of 9,853 women starting fezolinetant (May 2023 to December 2024) had a breast-cancer diagnosis, so that group is about a quarter the size of the rest (20.5 / 79.5); a quarter of the menopausal line's $500M is about $130M. Part of that group is past the menopause and is already inside the main line, and the second check found the quarter itself weak: it rests on one hospital-records network and counts any breast-cancer diagnosis, not women on endocrine therapy, and no trial of ABCL635 in this use is registered. So $75M is entered as what a separate label would add ($150M in the first draft, when the main line was $750M): women made menopausal by treatment, prescribing by cancer specialists and firmer coverage. For: hormone therapy is contraindicated, so the rebound in hormone use does not touch this group; hot flashes affect 32.5% to 82.9% of women on endocrine therapy and only 26% to 34% of those affected are treated. Against: Lynkuet already has the labelled use in the EU and its US supplement is under priority review, and Astellas has a Phase 3 trial of Veozah (HIGHLIGHT 1), so one or two pills will have had the label for five to six years. Stifel's figure of $0.8B for US oncology use, in a press report from before the Phase 2 data, is about ten times mine; its basis could not be checked. The prostate-cancer use is not valued: no trial, no data, and summaries of company remarks say it may start with a Phase 2.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "The same molecule and the same clock as the menopausal line: the 12-year US biologic exclusivity runs from the first approval of ABCL635, and the pending patent family would expire in October 2044 if granted. A later launch in this use therefore has fewer protected years.",
+   "remainingDevCostUSDm": 45,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 10,
+   "posRationale": "Rule (scripts/rnpv-daily-prompt.md): the Phase 1 base rate is about 10%. This use has no clinical data of its own, but it is the same molecule and mechanism as the menopausal line, and the mechanism has worked in this population for another drug (OASIS 4: 3.5 fewer hot flashes a day than placebo at week 4; EU label). It is therefore built from the lead: 35% (the lead is approved) x 70% (the company runs and finishes a pivotal trial in this use, which it has not yet designed) x 85% (that trial is positive, given that the drug works in menopausal women) x 95% (the supplement is approved) = 20%. That is 10 points above the base rate, inside the rule's limit of 25 points for an adjustment. Next catalyst: a registered, controlled trial in women on endocrine therapy that starts dosing by 31 May 2028; 60%, because the company guides to trials in 2027 but has shown no design, has disclosed no US IND and must first settle the dose in the main programme.",
+   "keyTrial": "None of its own. The precedent is OASIS 4 (elinzanetant; 474 women on endocrine therapy for breast cancer, randomised 2:1, 52 weeks), which led to the EU label and to the US supplement now under priority review. Summaries of company remarks at investor conferences say the breast-cancer use could go straight to a late-stage trial of that kind and that the prostate-cancer use may need a Phase 2 first.",
+   "efficacy": "No data in this population. In menopausal women one 600 mg dose cut hot flashes by 5.3 a day more than placebo at week 4. In OASIS 4, elinzanetant cut them by 6.5 against 3.0 a day at week 4 (difference 3.5) and by 7.8 against 4.2 at week 12.",
+   "safety": "No data in women with cancer or in women taking tamoxifen or an aromatase inhibitor. The menopausal line gives the record of the 88 people dosed so far.",
+   "evidenceGaps": "Everything specific to the use: efficacy on top of endocrine therapy, a 52-week safety record in women with cancer, the dose, and the design the FDA would accept. The poster at the San Antonio meeting on 9 Dec 2026 reports the existing Phase 1/2 data, not data in women with cancer.",
+   "nextCatalyst": "The FDA's decision on Lynkuet's supplement for this use (first half of 2027, my inference), then the registration and start of AbCellera's own trial, guided for 2027.",
+   "competition": "Lynkuet: EU label including this use (17 Nov 2025) and a US supplement under priority review since September 2026 (Bayer's Q3 statement). Veozah: the HIGHLIGHT 1 trial (NCT06440967) reached primary completion on 25 Jun 2026 with no results posted; Astellas's slides of 4 Nov 2026 put the readout in its fiscal 2027 (April 2027 to March 2028). Antidepressants and other off-label drugs are what most treated women receive today.",
+   "categoryName": "NK3 receptor blockers for hot flashes caused by cancer treatment",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Lynkuet (elinzanetant, Bayer; EU label, US supplement under review), Veozah (fezolinetant, Astellas; Phase 3), off-label antidepressants.",
+   "risks": [
+    "The use depends wholly on the menopausal programme: a failure or delay there ends or delays it",
+    "No trial has been designed or registered, and the company may choose a small Phase 2 first",
+    "Lynkuet, and perhaps Veozah, will have had the labelled use for five to six years before ABCL635 could",
+    "The line's peak sales rest on a share of class use, not on a patient count",
+    "A 52-week safety requirement in women with cancer adds cost and time"
+   ],
+   "sources": [
+    {
+     "name": "AbCellera 10-Q for the quarter ended 30 Sep 2026 (trials in cancer-treatment hot flashes expected in 2027)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000059/abcl-20260930.htm"
+    },
+    {
+     "name": "AbCellera Q3 2026 business update deck (8-K exhibit)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000058/a2026q3businessupdatenov.htm"
+    },
+    {
+     "name": "AbCellera January 2026 corporate overview deck (8-K exhibit)",
+     "date": "2026.01.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000003/corporateoverviewjanuary.htm"
+    },
+    {
+     "name": "AbCellera pipeline page for ABCL635 (opened 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://www.abcellera.com/pipeline/abcl635"
+    },
+    {
+     "name": "AbCellera release announcing the poster at the San Antonio Breast Cancer Symposium",
+     "date": "2026.11.25",
+     "url": "https://investors.abcellera.com/news/news-releases/2026/AbCellera-Announces-Presentation-of-Phase-12-Data-for-ABCL635-at-SABCS-2026/default.aspx"
+    },
+    {
+     "name": "OASIS 4, elinzanetant in women on endocrine therapy for breast cancer (N Engl J Med)",
+     "date": "2025",
+     "url": "https://doi.org/10.1056/NEJMoa2415566"
+    },
+    {
+     "name": "EMA page for Lynkuet (updated 11 Sep 2026)",
+     "date": "2026.09.11",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lynkuet"
+    },
+    {
+     "name": "Bayer Q3 2026 quarterly statement, key events (priority review of the US supplement)",
+     "date": "2026.11.03",
+     "url": "https://reports.bayer.com/quarterly-statement-q3-2026/en/key-events.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06440967: HIGHLIGHT 1, fezolinetant in women on endocrine therapy (read 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://clinicaltrials.gov/study/NCT06440967"
+    },
+    {
+     "name": "Real-world fezolinetant use in US records data (Menopause 2026; share of starters with a breast-cancer diagnosis)",
+     "date": "2026",
+     "url": "https://doi.org/10.1097/GME.0000000000002703"
+    },
+    {
+     "name": "Investing.com on Stifel's target and market estimates (secondary)",
+     "date": "2026.05.12",
+     "url": "https://www.investing.com/news/analyst-ratings/stifel-raises-abcellera-stock-price-target-on-trial-data-strength-93CH-4680250"
+    },
+    {
+     "name": "Quartr summary of AbCellera at the Jefferies healthcare conference (secondary)",
+     "date": "2026.11.16",
+     "url": "https://quartr.com/events/abcellera-biologics-inc-abcl-jefferies-global-healthcare-conference_3gd5i89l"
+    },
+    {
+     "name": "Astellas Q2 FY2026 results presentation (HIGHLIGHT 1 readout in fiscal 2027)",
+     "date": "2026.11.04",
+     "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/2q2026_pre_en.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "AbCellera 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000059/abcl-20260930.htm"
+  },
+  {
+   "name": "AbCellera Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000058/q32026earningspressrelease.htm"
+  },
+  {
+   "name": "AbCellera Q3 2026 business update deck (8-K exhibit)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000058/a2026q3businessupdatenov.htm"
+  },
+  {
+   "name": "AbCellera 10-K for 2025",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000012/abcl-20251231.htm"
+  },
+  {
+   "name": "AbCellera full-year 2025 results release (8-K exhibit)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000010/a2025earningspressrelease.htm"
+  },
+  {
+   "name": "AbCellera 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000046/abcl-20260630.htm"
+  },
+  {
+   "name": "AbCellera Q2 2026 results release (8-K exhibit)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000044/q22026earningspressrelease.htm"
+  },
+  {
+   "name": "AbCellera 10-Q for the quarter ended 31 Mar 2026",
+   "date": "2026.05.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000028/abcl-20260331.htm"
+  },
+  {
+   "name": "AbCellera Q1 2026 results release (8-K exhibit)",
+   "date": "2026.05.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000027/q12026earningspressrelease.htm"
+  },
+  {
+   "name": "AbCellera Q1 2026 business update slides (8-K exhibit)",
+   "date": "2026.05.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000027/a2026q1fybusinessupdatem.htm"
+  },
+  {
+   "name": "AbCellera release: ABCL635 Phase 2 top-line results (8-K exhibit)",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000053/a2026-08x10abcl635phase2.htm"
+  },
+  {
+   "name": "AbCellera ABCL635 Phase 2 clinical update deck (8-K exhibit)",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000053/abcl635phase2clinicalupd.htm"
+  },
+  {
+   "name": "AbCellera final prospectus supplement for the August 2026 offering (424B5)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000119312526349333/d112521d424b5.htm"
+  },
+  {
+   "name": "AbCellera 8-K on the underwriting agreement for the August 2026 offering",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000119312526349353/d20959d8k.htm"
+  },
+  {
+   "name": "AbCellera automatic shelf registration (Form S-3ASR)",
+   "date": "2025.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000119312525039391/d918547ds3asr.htm"
+  },
+  {
+   "name": "AbCellera release on the Jazz collaboration (8-K exhibit)",
+   "date": "2026.06.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000035/pressreleaseabcellera202.htm"
+  },
+  {
+   "name": "AbCellera release on the Vertex collaboration (8-K exhibit)",
+   "date": "2026.07.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000039/abcellera-announcesxcoll.htm"
+  },
+  {
+   "name": "AbCellera January 2026 corporate overview deck (8-K exhibit)",
+   "date": "2026.01.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000003/corporateoverviewjanuary.htm"
+  },
+  {
+   "name": "AbCellera definitive proxy statement (holders at 1 Apr 2026)",
+   "date": "2026.04.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000020/abcl-20260429.htm"
+  },
+  {
+   "name": "Schedule 13G/A filed by the founder's holding company",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000119312526460670/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "Schedule 13G/A filed by Baker Bros. Advisors",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703057/000110465926057139/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "SEC EDGAR filing index for AbCellera (Form 4s and filing dates; checked 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://data.sec.gov/submissions/CIK0001703057.json"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07118891: ABCL635-101 Phase 1/2 trial (record updated 27 Oct 2026)",
+   "date": "2026.10.27",
+   "url": "https://clinicaltrials.gov/study/NCT07118891"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07108894: ABCL575 Phase 1 trial (record updated 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://clinicaltrials.gov/study/NCT07108894"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06440967: HIGHLIGHT 1, fezolinetant in women on endocrine therapy (read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://clinicaltrials.gov/study/NCT06440967"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07042516: asimadoline Phase 2 trial (read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://clinicaltrials.gov/study/NCT07042516"
+  },
+  {
+   "name": "AbCellera poster P-92 at The Menopause Society meeting: ABCL635 Phase 1/2",
+   "date": "2026.10.22",
+   "url": "https://cdn.prod.website-files.com/67e406136fae74782c76079b/6ad69102fb64cd2dba179b81_POS1643%20-%20TMS%20ABCL635%20Ph1_2%20poster.pdf"
+  },
+  {
+   "name": "AbCellera oral presentation slides, International Menopause Society meeting: ABCL635",
+   "date": "2026.10.01",
+   "url": "https://cdn.prod.website-files.com/67e406136fae74782c76079b/6abd7bda20d13c453447792a_AbCellera%20-%20ABCL635%20-%20IMS%202026%20-%2030Sep26%20FINAL.pdf"
+  },
+  {
+   "name": "AbCellera release announcing the poster at the San Antonio Breast Cancer Symposium",
+   "date": "2026.11.25",
+   "url": "https://investors.abcellera.com/news/news-releases/2026/AbCellera-Announces-Presentation-of-Phase-12-Data-for-ABCL635-at-SABCS-2026/default.aspx"
+  },
+  {
+   "name": "AbCellera release: first patients dosed in the Phase 2 part of the ABCL635 trial",
+   "date": "2026.01.12",
+   "url": "https://investors.abcellera.com/news/news-releases/2026/AbCellera-Announces-First-Patients-Dosed-in-Phase-2-Portion-of-its-Phase-12-Clinical-Trial-of-ABCL635-for-the-Treatment-of-Vasomotor-Symptoms-Due-to-Menopause/default.aspx"
+  },
+  {
+   "name": "AbCellera Q1 2025 earnings call summary (company document)",
+   "date": "2025.05.08",
+   "url": "https://s21.q4cdn.com/223776925/files/doc_events/2025/05/1/Q1-2025-Earnings-Call-Summary.pdf"
+  },
+  {
+   "name": "AbCellera pipeline page for ABCL635 (opened 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://www.abcellera.com/pipeline/abcl635"
+  },
+  {
+   "name": "AbCellera news page (checked 8 Dec 2026; nothing after 26 Nov 2026)",
+   "date": "2026.12.08",
+   "url": "https://www.abcellera.com/news"
+  },
+  {
+   "name": "AbCellera Q3 2026 earnings call transcript, Webull copy (secondary)",
+   "date": "2026.11.09",
+   "url": "https://www.webull.com/news/15898193504432128"
+  },
+  {
+   "name": "AbCellera Q2 2026 earnings call transcript, Motley Fool (secondary; call of 5 Aug 2026)",
+   "date": "2026.08.12",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/08/12/abcellera-abcl-q2-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Quartr summary of AbCellera at the UBS Global Biopharma Conference (secondary)",
+   "date": "2026.11.17",
+   "url": "https://quartr.com/events/abcellera-biologics-inc-abcl-ubs-global-biopharma-conference-2026_3gd5ir9P"
+  },
+  {
+   "name": "Quartr summary of AbCellera at the Jefferies healthcare conference (secondary)",
+   "date": "2026.11.16",
+   "url": "https://quartr.com/events/abcellera-biologics-inc-abcl-jefferies-global-healthcare-conference_3gd5i89l"
+  },
+  {
+   "name": "Quartr summary of AbCellera at the Piper Sandler healthcare conference (secondary)",
+   "date": "2026.12.01",
+   "url": "https://quartr.com/events/abcellera-biologics-inc-abcl-piper-sandler-38th-annual-healthcare-conference_3gd5ifVN"
+  },
+  {
+   "name": "MarketBeat via Yahoo Finance on an investor forum (secondary; operating cash use)",
+   "date": "2026.03.18",
+   "url": "https://finance.yahoo.com/sectors/healthcare/articles/abcellera-biologics-eyes-integrated-biotech-232032402.html"
+  },
+  {
+   "name": "MarketBeat via Yahoo Finance on the finance chief's remarks (secondary)",
+   "date": "2026.04.24",
+   "url": "https://finance.yahoo.com/sectors/healthcare/articles/abcellera-biologics-pivots-house-pipeline-124317088.html"
+  },
+  {
+   "name": "OncoDaily on the San Antonio poster (secondary)",
+   "date": "2026.11.28",
+   "url": "https://oncodaily.com/breast-oncology/abcellera-hot-flash-642692"
+  },
+  {
+   "name": "stockanalysis.com analyst forecast page for ABCL (secondary)",
+   "date": "2026.11.24",
+   "url": "https://stockanalysis.com/stocks/abcl/forecast/"
+  },
+  {
+   "name": "stockanalysis.com analyst ratings page for ABCL (secondary)",
+   "date": "2026.11.24",
+   "url": "https://stockanalysis.com/stocks/abcl/ratings/"
+  },
+  {
+   "name": "Public.com price target page for ABCL (secondary)",
+   "date": "2026.12.08",
+   "url": "https://public.com/stocks/abcl/forecast-price-target"
+  },
+  {
+   "name": "Finviz quote page for ABCL (secondary; short interest, statistics)",
+   "date": "2026.12.08",
+   "url": "https://finviz.com/quote.ashx?t=ABCL&p=d"
+  },
+  {
+   "name": "Yahoo Finance analysis page for ABCL (secondary; consensus revenue)",
+   "date": "2026.12.08",
+   "url": "https://finance.yahoo.com/quote/ABCL/analysis"
+  },
+  {
+   "name": "Fierce Biotech on the ABCL635 Phase 2 data, with BMO's peak sales figure (secondary)",
+   "date": "2026.08.10",
+   "url": "https://www.fiercebiotech.com/biotech/abcellera-data-top-most-aggressive-upside-scenario-putting-astellas-and-bayer-notice"
+  },
+  {
+   "name": "BioSpace on the ABCL635 Phase 2 data (secondary)",
+   "date": "2026.08.11",
+   "url": "https://www.biospace.com/drug-development/abcelleras-menopause-medicine-sets-new-efficacy-bar-for-hot-flashes"
+  },
+  {
+   "name": "Investing.com on Stifel's target and market estimates (secondary)",
+   "date": "2026.05.12",
+   "url": "https://www.investing.com/news/analyst-ratings/stifel-raises-abcellera-stock-price-target-on-trial-data-strength-93CH-4680250"
+  },
+  {
+   "name": "Investing.com on Goldman Sachs coverage, with Truist's figures (secondary)",
+   "date": "2026.09.24",
+   "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-resumes-abcellera-stock-coverage-with-neutral-rating-93CH-4914896"
+  },
+  {
+   "name": "StocksToTrade on the share price move of 25 Aug 2026 (secondary)",
+   "date": "2026.08.25",
+   "url": "https://stockstotrade.com/news/abcellera-biologics-inc-abcl-news-2026_08_25/"
+  },
+  {
+   "name": "IBTimes Australia on the share price after the trial results (secondary)",
+   "date": "2026.08.26",
+   "url": "https://www.ibtimes.com.au/abcellera-biologics-stock-soars-menopause-drug-trial-results-1874559"
+  },
+  {
+   "name": "Stocktwits on the 52-week high (secondary)",
+   "date": "2026.09.29",
+   "url": "https://stocktwits.com/news-articles/markets/equity/why-did-iova-abcl-crwd-stocks-surge-to-52-week-highs-today/cZMntgrRBWY"
+  },
+  {
+   "name": "Veozah (fezolinetant) US prescribing information, DailyMed",
+   "date": "2026.03.06",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cae9f798-24f9-4580-a4fc-e6c710cbda3c"
+  },
+  {
+   "name": "Lynkuet (elinzanetant) US prescribing information, DailyMed",
+   "date": "2026.08.04",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f42884ff-7dff-419c-8a0c-affe2ed73818"
+  },
+  {
+   "name": "FDA drug safety communication: liver injury with Veozah (updated 16 Dec 2024)",
+   "date": "2024.12.16",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due"
+  },
+  {
+   "name": "FDA approval announcement for Veozah",
+   "date": "2023.05.12",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-drug-treat-moderate-severe-hot-flashes-caused-menopause"
+  },
+  {
+   "name": "FDA Drug Trials Snapshot for Lynkuet (approval 24 Oct 2025)",
+   "date": "2025.10.24",
+   "url": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-lynkuet"
+  },
+  {
+   "name": "FDA draft guidance: estrogen and estrogen/progestin drug products to treat vasomotor symptoms",
+   "date": "2003.01",
+   "url": "https://www.fda.gov/media/71359/download"
+  },
+  {
+   "name": "EMA page for Lynkuet (updated 11 Sep 2026)",
+   "date": "2026.09.11",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lynkuet"
+  },
+  {
+   "name": "HHS and FDA announcement on removing boxed warnings from menopausal hormone therapy",
+   "date": "2025.11.10",
+   "url": "https://www.fda.gov/news-events/press-announcements/hhs-advances-womens-health-removes-misleading-fda-warnings-hormone-replacement-therapy"
+  },
+  {
+   "name": "FDA announcement: labelling changes for menopausal hormone therapy products",
+   "date": "2026.02.12",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-labeling-changes-menopausal-hormone-therapy-products"
+  },
+  {
+   "name": "NICE technology appraisal TA1143, fezolinetant: recommendation",
+   "date": "2026.03.31",
+   "url": "https://www.nice.org.uk/guidance/ta1143/chapter/1-Recommendation"
+  },
+  {
+   "name": "ICER final evidence report announcement on fezolinetant",
+   "date": "2023.01.23",
+   "url": "https://icer.org/news-insights/press-releases/icer-publishes-final-evidence-report-on-fezolinetant-for-vasomotor-symptoms-associated-with-menopause/"
+  },
+  {
+   "name": "CMS Medicare Part D spending by drug, Veozah (queried 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://data.cms.gov/data-api/v1/dataset/7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b/data?keyword=Veozah"
+  },
+  {
+   "name": "Medicaid State Drug Utilization Data (files updated 24 Nov 2026)",
+   "date": "2026.11.24",
+   "url": "https://www.medicaid.gov/medicaid/prescription-drugs/state-drug-utilization-data"
+  },
+  {
+   "name": "CDC NCHS Data Brief 539 (hormone therapy use)",
+   "date": "2025.08",
+   "url": "https://www.cdc.gov/nchs/products/databriefs/db539.htm"
+  },
+  {
+   "name": "drugs.com price guide for Veozah (read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://www.drugs.com/price-guide/veozah"
+  },
+  {
+   "name": "drugs.com price guide for Lynkuet (read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://www.drugs.com/price-guide/lynkuet"
+  },
+  {
+   "name": "Drug Topics report of a JAMA research letter on menopausal hormone therapy dispensing (secondary)",
+   "date": "2026.12.03",
+   "url": "https://www.drugtopics.com/view/menopause-hormone-therapy-dispensing-more-than-doubles-since-2023"
+  },
+  {
+   "name": "Morga et al., systematic review (J Clin Med 2025)",
+   "date": "2025",
+   "url": "https://doi.org/10.3390/jcm14082601"
+  },
+  {
+   "name": "Astellas financial results library (index of the documents below)",
+   "date": "2026.11.04",
+   "url": "https://www.astellas.com/en/investors/financial-results-library"
+  },
+  {
+   "name": "Astellas FY2023 supplementary documents",
+   "date": "2024.04.25",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/documents/financial-results/supplementary-documents-(fy2023)-q4-2023.pdf"
+  },
+  {
+   "name": "Astellas FY2024 supplementary documents",
+   "date": "2025.04.25",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/documents/financial-results/supplementary-documents-q4-fy2024-en.pdf"
+  },
+  {
+   "name": "Astellas FY2025 supplementary documents",
+   "date": "2026.04.27",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/4q2025_sup_en.pdf"
+  },
+  {
+   "name": "Astellas Q2 FY2026 supplementary documents (Veozah sales by region)",
+   "date": "2026.11.04",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/2q2026_sup_en.pdf"
+  },
+  {
+   "name": "Astellas Q1 FY2023 earnings call script",
+   "date": "2023.08.01",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/documents/financial-results/earnings-call-script-q1-2023.pdf"
+  },
+  {
+   "name": "Astellas Q2 FY2023 earnings call script",
+   "date": "2023.11.01",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/documents/financial-results/earnings-call-script-q2-2023.pdf"
+  },
+  {
+   "name": "Astellas Q3 FY2023 earnings call script (first-year Veozah forecast cut)",
+   "date": "2024.02.05",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/documents/financial-results/earnings-call-script-q3-2023.pdf"
+  },
+  {
+   "name": "Astellas FY2023 earnings call script (Veozah peak range halved)",
+   "date": "2024.04.25",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/documents/financial-results/earnings-call-script-q4-2023.pdf"
+  },
+  {
+   "name": "Astellas Q1 FY2024 earnings call script",
+   "date": "2024.08.01",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/documents/financial-results/earnings-call-script-q1-2024.pdf"
+  },
+  {
+   "name": "Astellas Q2 FY2025 earnings call script",
+   "date": "2025.10.30",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/documents/financial-results/2q2025_script_en.pdf"
+  },
+  {
+   "name": "Astellas Q3 FY2025 earnings call script (share of the non-hormonal market, coverage)",
+   "date": "2026.02.04",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/3q2025_script_en.pdf"
+  },
+  {
+   "name": "Astellas FY2025 earnings call script",
+   "date": "2026.04.27",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/4q2025_script_en.pdf"
+  },
+  {
+   "name": "Astellas FY2025 results presentation",
+   "date": "2026.04.27",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/4q2025_pre_en.pdf"
+  },
+  {
+   "name": "Astellas Q2 FY2026 earnings call script",
+   "date": "2026.11.04",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/2q2026_script_en.pdf"
+  },
+  {
+   "name": "Astellas Q2 FY2026 results presentation",
+   "date": "2026.11.04",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/2q2026_pre_en.pdf"
+  },
+  {
+   "name": "Astellas corporate strategic plan presentation",
+   "date": "2026.05.26",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/Investors-Meeting/astellas_csp2026_presentation_20260526_en.pdf"
+  },
+  {
+   "name": "Bayer Q3 2026 quarterly statement, Pharmaceuticals",
+   "date": "2026.11.03",
+   "url": "https://reports.bayer.com/quarterly-statement-q3-2026/en/business-development-by-division/pharmaceuticals.html"
+  },
+  {
+   "name": "Bayer Q3 2026 quarterly statement, key events (priority review of the Lynkuet supplement)",
+   "date": "2026.11.03",
+   "url": "https://reports.bayer.com/quarterly-statement-q3-2026/en/key-events.html"
+  },
+  {
+   "name": "Investing.com transcript of Bayer's Q3 2026 media call (secondary)",
+   "date": "2026.11.03",
+   "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-bayer-q3-2026-misses-eps-but-lifts-outlook-93CH-4951827"
+  },
+  {
+   "name": "Fierce Pharma on the US approval of Lynkuet (secondary)",
+   "date": "2025.10.24",
+   "url": "https://www.fiercepharma.com/pharma/fda-nod-bayers-lynkuet-enters-limited-us-market-nonhormonal-menopause-symptom-meds"
+  },
+  {
+   "name": "RTE on Bayer's purchase of KaNDy Therapeutics (deal terms)",
+   "date": "2020.08.11",
+   "url": "https://www.rte.ie/news/business/2020/0811/1158494-bayer-buys-uk-based-biotech-kandy-therapeutics"
+  },
+  {
+   "name": "BioPharma Dive on Astellas's purchase of Ogeda (deal terms)",
+   "date": "2017.04.03",
+   "url": "https://www.biopharmadive.com/news/astellas-ogeda-womens-health-deal/439595"
+  },
+  {
+   "name": "SKYLIGHT 1, fezolinetant Phase 3 (Lancet)",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/S0140-6736(23)00085-5"
+  },
+  {
+   "name": "SKYLIGHT 2, fezolinetant Phase 3 (J Clin Endocrinol Metab)",
+   "date": "2023",
+   "url": "https://doi.org/10.1210/clinem/dgad058"
+  },
+  {
+   "name": "SKYLIGHT 4, fezolinetant 52-week safety (Obstet Gynecol)",
+   "date": "2023",
+   "url": "https://doi.org/10.1097/AOG.0000000000005114"
+  },
+  {
+   "name": "Fezolinetant Phase 2b trial (Menopause)",
+   "date": "2020",
+   "url": "https://doi.org/10.1097/GME.0000000000001510"
+  },
+  {
+   "name": "Fezolinetant Phase 2a trial (J Clin Endocrinol Metab)",
+   "date": "2019",
+   "url": "https://doi.org/10.1210/jc.2019-00677"
+  },
+  {
+   "name": "OASIS 1 and 2, elinzanetant Phase 3 (JAMA)",
+   "date": "2024",
+   "url": "https://doi.org/10.1001/jama.2024.14618"
+  },
+  {
+   "name": "OASIS 3, elinzanetant 52-week trial (JAMA Intern Med)",
+   "date": "2025",
+   "url": "https://doi.org/10.1001/jamainternmed.2025.4421"
+  },
+  {
+   "name": "OASIS 4, elinzanetant in women on endocrine therapy for breast cancer (N Engl J Med)",
+   "date": "2025",
+   "url": "https://doi.org/10.1056/NEJMoa2415566"
+  },
+  {
+   "name": "SWITCH-1, elinzanetant Phase 2b (Menopause)",
+   "date": "2023",
+   "url": "https://doi.org/10.1097/GME.0000000000002138"
+  },
+  {
+   "name": "Review of liver safety of elinzanetant (Drug Safety)",
+   "date": "2026",
+   "url": "https://doi.org/10.1007/s40264-026-01663-9"
+  },
+  {
+   "name": "MOONLIGHT 1, fezolinetant Phase 3 in East Asia",
+   "date": "2024",
+   "url": "https://doi.org/10.1177/03000605241247684"
+  },
+  {
+   "name": "MLE4901, an earlier NK3 antagonist, Phase 2 (Lancet)",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/S0140-6736(17)30823-1"
+  },
+  {
+   "name": "Nappi et al., prevalence and treatment of vasomotor symptoms (Menopause)",
+   "date": "2021",
+   "url": "https://doi.org/10.1097/GME.0000000000001793"
+  },
+  {
+   "name": "Todorova et al., survey of treatment seeking in seven countries, the paper the company cites (Menopause)",
+   "date": "2023",
+   "url": "https://doi.org/10.1097/GME.0000000000002265"
+  },
+  {
+   "name": "Stute et al., treatment of women under care for vasomotor symptoms (Maturitas)",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.maturitas.2022.06.008"
+  },
+  {
+   "name": "DePree et al., treatment patterns in US women with vasomotor symptoms (Menopause)",
+   "date": "2023",
+   "url": "https://doi.org/10.1097/GME.0000000000002095"
+  },
+  {
+   "name": "Yang and Toriola, menopausal hormone therapy use in the United States (JAMA Health Forum)",
+   "date": "2024",
+   "url": "https://doi.org/10.1001/jamahealthforum.2024.3128"
+  },
+  {
+   "name": "Real-world fezolinetant use in US records data (Menopause 2026)",
+   "date": "2026",
+   "url": "https://doi.org/10.1097/GME.0000000000002703"
+  },
+  {
+   "name": "Preference study of oral and injected migraine preventives (Headache 2025, sponsored)",
+   "date": "2025",
+   "url": "https://doi.org/10.1111/head.14974"
+  },
+  {
+   "name": "DAPS trial of preference for a twice-yearly injection in osteoporosis",
+   "date": "2012",
+   "url": "https://doi.org/10.1007/s00198-011-1780-1"
+  },
+  {
+   "name": "AbbVie full-year 2025 results (Qulipta sales)",
+   "date": "2026.02.04",
+   "url": "https://news.abbvie.com/2026-02-04-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2025-Financial-Results"
+  },
+  {
+   "name": "AbbVie full-year 2021 results (Orilissa sales)",
+   "date": "2022.02.02",
+   "url": "https://news.abbvie.com/2022-02-02-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2021-Financial-Results"
+  },
+  {
+   "name": "Amgen full-year 2023 results (Aimovig sales)",
+   "date": "2024.02.06",
+   "url": "https://www.amgen.com/newsroom/press-releases/2024/02/amgen-reports-fourth-quarter-and-full-year-2023-financial-results"
+  },
+  {
+   "name": "Lilly Q4 2023 results (Emgality sales)",
+   "date": "2024.02.06",
+   "url": "https://lilly.mediaroom.com/2024-02-06-Lilly-Reports-Strong-Fourth-Quarter-2023-Financial-Results-and-Provides-2024-Guidance"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity for Veozah, NDA 216578 (read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216578&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity for Lynkuet, NDA 219469 (read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=219469&Appl_type=N"
+  },
+  {
+   "name": "Federal Register notice on the regulatory review period for Veozah (patent term extension applied for)",
+   "date": "2024.12.30",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-30/html/2024-31269.htm"
+  },
+  {
+   "name": "Astellas release: FDA accepts the fezolinetant application (priority review voucher used)",
+   "date": "2022.08.18",
+   "url": "https://newsroom.astellas.com/2022-08-18-U-S-FDA-Accepts-Astellas-New-Drug-Application-for-Fezolinetant"
+  },
+  {
+   "name": "Teva full-year 2025 results release, copy on Finviz (secondary host; Ajovy sales)",
+   "date": "2026.01.28",
+   "url": "https://finviz.com/news/289673/teva-innovative-portfolio-and-consistent-execution-of-pivot-to-growth-strategy-deliver-third-consecutive-year-of-growth-pipeline-positioned-to-unlock-significant-value-potential"
+  },
+  {
+   "name": "Lundbeck full-year 2025 results release (Vyepti sales)",
+   "date": "2026.02.04",
+   "url": "https://news.cision.com/h--lundbeck-a-s/r/record-2025-performance-with-revenue-up-13--cer-and-adjusted-ebitda-up-24--cer-positions-lundbeck-fo,c4302217"
+  },
+  {
+   "name": "Veeva Compass brand performance tracker, novel therapy launches, data to 30 Jun 2026 (secondary; projected patient starts for Lynkuet)",
+   "date": "2026.06.30",
+   "url": "https://www.veeva.com/resources/compass-brand-performance-tracker-q2-2026-novel-therapy-launches/"
+  }
+ ],
+ "researchNotes": "Researched on request on 8 Dec 2026 from three fact files (financials, pipeline, market) compiled that day from AbCellera's SEC filings, releases and decks, ClinicalTrials.gov, the labels and regulators' pages for the two approved NK3 drugs, Astellas's and Bayer's results documents, published papers and press reports; secondary sources are marked in the source list. The company's news page was checked on 8 Dec 2026 and showed nothing after 26 Nov 2026; the San Antonio poster is due on 9 Dec 2026 and is not in this record. The record's price is the $10.59 close of 25 Nov 2026; later closes were $10.82 (27 Nov), $11.22 (30 Nov), $11.67 (1 Dec), $12.22 (2 Dec), $12.13 (3 Dec), $12.47 (4 Dec), $11.41 (7 Dec) and $11.29 (8 Dec). The 52-week range is $2.74 to $15.02 intraday and $2.78 (5 Feb 2026) to $14.82 on closes.\n\nModel check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%). ABCL635 in menopausal hot flashes: $282M of after-tax profit and $19M of licence payments in today's money if approved, $301M; at 35%, less development cost with a present value of $217M weighted 0.805, rNPV -$69M (-$0.18 a share). ABCL635 in hot flashes caused by endocrine therapy: $39M if approved; at 20%, less $32M of development cost weighted 0.575, rNPV -$11M (-$0.03 a share). Pipeline -$80M + net cash $727M ($764.4M less $37M) + other assets $45M = equity $692M, or $1.83 a share on 377.9M diluted shares, -82.7% against $10.59; the market pays $2,720M for the pipeline. After costs: present value of spending $1,156M over 7.10 years, raise $850M (464.0M new shares, counted at the model value of $1.83), $0.46 a share, -95.7%. Stress test (odds x 2/3, commercial value x 0.75, drugs before Phase 3 count for nothing): $2.04, -80.7%; after costs $0.32, -96.9%, with $193M of dropped development. The stress test is above the model value because both uses are worth less than nothing on these inputs and the stress test sets them, and their development cost, at nil. At $11.41 (7 Dec) the gaps are -83.9% and -96.0% and the market pays $2,990M; at $11.29 (8 Dec) -83.8% and -95.9% and $2,950M. Modelled sales of the lead before the odds: $7M in 2032, $59M in 2033, $146M in 2034, $250M in 2035, $354M in 2036, $441M in 2037, $493M in 2038 and $500M from 2039 to 2043, then biosimilar erosion from 2044. The profit the model credits to the two uses, before tax and before the odds, is about $1M in 2032, $11M in 2033, $37M in 2034, $82M in 2035, $120M in 2036, $151M in 2037, $170M in 2038 and $173M a year from 2039 to 2043.\n\nSensitivities (one input changed at a time; value per share, then value after costs; none of them is the base case). Peak sales of the lead: $290M, Veozah's US sales today, $1.72 and $0.40; $350M, the low end of the second check's range, $1.75 and $0.41; $360M, about Veozah's worldwide sales (JPY 54.3bn at about 150 yen to the dollar, my conversion), $1.76 and $0.42; $750M, the first draft's figure and the top of the range, $1.96 and $0.54; $1.0B $2.09 and $0.62; $1.5B $2.35 and $0.79; $2.3B (BMO's figure) $2.77 and $1.08; $2.5B (JonesTrading's) $2.88 and $1.16; $5B $4.18 and $2.19. The lead's own value is nil at about $850M of peak sales, or at about 72% approval odds on $500M. The model value equals the $10.59 price at about $17.3B of peak sales and the value after costs at about $23.1B; the $18.69 mean target needs about $32.8B. Approval odds of the lead: 25% gives $1.83 and $0.46, 45% $1.84 and $0.46, 60% $1.92 and $0.51; the odds move the value little here because the engine also charges less of the development cost when they are lower. Launch a year later (2033, exclusivity to 2045): $1.83 and $0.46, or $0.34 after costs if overhead is charged for a year longer as well. Exclusivity to 2046 on both uses: $1.86 and $0.47. Margin on both uses: 22% gives $1.76 and $0.42, 32% $1.85 and $0.47, 37% (the first draft's) $1.90 and $0.50, 45% $1.97 and $0.54. Development cost of the lead: $220M gives $1.94 and $0.53, $400M $1.66 and $0.36. Five years to peak: $1.87 and $0.48. The breast-cancer use at the first draft's $150M: $1.85 and $0.47; without that line: $1.86 and $0.48; with it folded into the lead at $575M: $1.90 and $0.50. Licensed out worldwide instead, on terms that are the second check's assumptions (no licence exists): the partner pays for Phase 3, so that AbCellera's own remaining cost is $40M for the lead and nil for the second use, there is no pre-launch selling cost, so spending is $202M a year, and the raise is $450M. A 12% royalty with $300M of upfront and milestone payments gives $2.18 and $0.50; a 15% royalty with $400M gives $2.24 and $0.54; the first draft's case, 18% with $600M, gives $2.33 and $0.60; with spending and the raise left as in the base case the three give $0.68, $0.71 and $0.77 after costs. All three are above the base case before and after costs because the lead is worth less than nothing when AbCellera pays for Phase 3 itself (-$69M): on these inputs the model says a self-funded Phase 3 does not pay. For comparison, the two NK3 pills were bought outright after Phase 2 for EUR 500M upfront plus up to EUR 300M (Ogeda, 2017) and $425M upfront plus up to $450M of development and more than $100M of sales milestones (KaNDy, 2020). Launch-year selling cost, which the model does not charge: the engine credits the lead with about $47M of profit in 2032 to 2034, while the selling cost in the margin note (38% of $450M of peak US sales, about $171M a year, in place from launch) would give a loss of about $326M; discounted, after tax and at the odds the difference is about $50M, or $0.13 a share, which would give $1.70 and $0.38 (on the first draft's inputs it was about $0.19). Combinations: $2.3B at 60% odds $3.53 and $1.66; with a 45% margin as well $4.56 and $2.51; $2.5B plus $800M in the breast-cancer use at 60% and 40% odds and a 45% margin $5.42 and $3.26; $2.3B at 90% odds, as if Phase 3 had already succeeded, $4.57 and $2.52. Discount rate (the tracker fixes 12% for this profile): 10% gives $1.88, 8% $1.96, and 8% with $2.3B at 60% odds $4.76. Spending: $217M a year gives $0.57 after costs, $189M (stock compensation left out) $0.74, $202M (no pre-launch selling cost) $0.66, charging to 2036 $0.23, a $500M raise $0.06, a $1,200M raise $0.71 and no raise -$1.23. Balance sheet: other assets at nil $1.71; adding the $92M of restricted cash, loan receivable and securities $2.08; debt at nil $1.93; debt at $45M, the 1.4 factor on the conditional part of the 2023 contribution, $1.81 and $0.45; debt at the undiscounted $78M $1.72; diluted shares of 373.9M $1.85 and of 403.6M $1.72.\n\nWhat the market is paying for. The $2.72B paid for the pipeline is more than the lead would be worth on this engine if approval were certain today and peak sales were $2.3B (about $1.3B before development cost). No sales forecast in the fact files reaches the price at a 12% rate and a 2032 launch, so the price implies a buyer's lower discount rate and cost base, a much faster path than the two earlier programmes took, or value in the discovery platform, the plant and the partner portfolio that this record sets at $45M.\n\nChoices that follow the tracker's conventions. Profile clinical_stage, 12%. Cash is the 30 Sep 2026 balance; about $20M more will have been spent by the 25 Nov 2026 price date, which the model does not deduct (the same treatment as the other records), and nothing has been raised since. Leases are left out of debt. Selling cost after launch is left to the margin, with the engine's reduced margin in the first three years. Stock compensation is counted as an expense. Tax losses are not valued. The engine pays half of the assumed $60M of licence payments at launch and half at peak, weighted by the approval odds. The discovery platform, the plant and unmodelled programmes carry no value, but their running cost is charged in full to 2034, which is why the value after costs is less than half the model value. The tracker counts the assumed raise at the model value of $1.83 a share, not at a price almost six times that, so the value after costs assumes about 464M new shares; the raise still adds to the per-share figure rather than diluting it, because the shares are counted at more than the value after costs.\n\nDevelopment cost, my estimates. The lead's $290M: about 1,600 women in the pivotal programme (summaries of company remarks say about 1,500; Bayer treated 1,420 and Astellas 2,852) at about $65,000 each = $104M; clinical supply, validation at commercial scale and the autoinjector $80M; the US IND, the BLA and an allowance for a bridging or dose-ranging study if the FDA asks for one $30M; the rest of the Phase 1/2 trial $6M; and the company's own clinical, regulatory and manufacturing staff at about $15M a year for 4.7 years, $70M, which is taken out of the spending line so that it is not counted twice. The breast-cancer line's $45M: one trial of about 475 women followed for 52 weeks, as OASIS 4 was, at $65,000 each = $31M, plus supply, staff and the supplemental filing, $14M. External clinical cost for ABCL635 and ABCL575 together was $13.0M in the first nine months of 2026 and about $17.0M to date, so both figures are many times anything the company has yet spent on a trial; it has given no Phase 3 budget.\n\nWhere the fact files disagree or leave a gap, and the reading taken. Market size: the company gives both a market above $2B (6M women) and one of $6B (12M women, 1.2M unsuited to hormones); neither is used, and the peak is built from prescriptions. Analyst targets: $18.69 from 13 analysts on one site and $16.10 from 10 on another; $18.69 is used. Timing: filings say only that late-stage work starts in 2027; mid-2027, about 1,500 women, end-of-Phase 2 meetings in early 2027 and manufacturing as the pace-setting step come from call and conference summaries, so the launch year adds about half a year to the pace of the two earlier programmes. Stage of the cancer-treatment uses: the website shows Phase 1, the January 2026 deck spoke of Phase 2 studies and summaries say the breast-cancer use could go straight to a late-stage trial; Phase 1 and 20% are entered. Liquidity: the company's figure changed definition during 2026 (loan receivables out, restricted cash in); only balance-sheet cash and marketable securities are counted. The Q3 2026 deck's financial slides carry Q2 labels, so the 10-Q is used. The fall in taxes receivable on the balance sheet could not be reconciled with the cash-flow statement; tax recoveries are assumed to stop. Lynkuet's sales are not reported; that they were below EUR 132M in the first nine months of 2026 is inferred from its absence from Bayer's list of its 15 largest products; a prescription-data tracker estimates 19,107 patient starts to 30 Jun 2026 (Veeva, a projection). Net proceeds of the August 2026 offering are $188.8M in the 10-Q and about $187.0M in the 8-K; the difference does not affect the cash figure. Revenue: the $67.9M of the twelve months to 30 Sep 2026 (ltmRevenueUSDm) includes the one-off $36.0M patent settlement booked in Q4 2025; revenue in the first nine months of 2026 was $23.0M. HIGHLIGHT 1: the market file put Astellas's readout in its fiscal 2026; its slides of 4 Nov 2026 put it in fiscal 2027, which the catalyst now uses.\n\nNot found, and it matters. Any FDA feedback, a US IND, or the Phase 3 dose, design and budget. A plan for commercial-scale supply and the device. A decision on partnering. Net prices of the two pills and persistence on them at 12 months. The number of US women on adjuvant endocrine therapy. A table of options by exercise price. The purpose of the $25.0M of restricted cash. Research cost by programme. The financial terms of the Vertex and AbbVie agreements and the size of Bruker's royalty. Whether the listed patents of the two pills will stand until they expire, and so the year generic copies arrive (the expiry dates themselves were found by the second check and are in the peak sales basis). The analysts' notes behind the published peak sales figures.\n\nUnresolved. Whether ABCL635 will be sold by AbCellera or licensed: the licence case is worth more before and after costs on this engine, and neither comes to a quarter of the price. Whether the discovery engine's cost should be charged in full to 2034: by the tracker's rule it is, but a company that concentrated on ABCL635 could cut it. How much of the revenue-linked government contributions a commercial success would make repayable. Whether the breast-cancer use deserves its own line before a trial is registered: it takes $11M ($0.03 a share) off here, so the choice does not move the result.\n\nSecond check, 8 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: peak sales of the lead cut from $750M to $500M ($450M in the United States and $50M elsewhere), because the first draft's own chain, run on today's market, gives Veozah about $425M against the $290M it sold, so revenue per treated woman is put at about $2,500 a year in place of $3,600 (Medicare's gross spending per Veozah user was $2,784 in 2024), because both pills can be generic before the 2039 peak, because a 40% share of the class is above the migraine precedent, and because prices outside the United States support about $50M, not $100M; the reviewer rated this medium confidence, with a range of $350M to $750M ($1.75 to $1.96 a share). Peak sales of the breast-cancer use cut from $150M to $75M (low confidence), because the quarter it was built on rests on one hospital-records network that counts any breast-cancer diagnosis and no trial of ABCL635 in that use is registered. Margin on both uses cut from 37% to 30% (medium confidence), because the first draft's 40% in the United States was the margin of a company selling alone with no launch-year losses, and sellers of women's-health drugs that are partly paid for in cash have earned less. No other input changed. The raise stays at $850M: the funding gap rebuilt on the lower sales is about $870M, or about $815M with interest on the cash, both within $50M of it. Corrected: the first draft said that in migraine prevention the daily pill outsells the monthly injected antibodies, which is true only one against one (with Ajovy and Vyepti in 2025 and Emgality and Aimovig on 2023 figures the antibodies sell more than twice Qulipta's $1,036M, and the pill, which entered three years late, has about 30%); it held $750M flat from 2039 to 2043 and listed the pills' patent dates as not found, when Veozah's listed patents expire in 2031 and 2034 (May 2037 at most with the extension applied for) and Lynkuet's substance patent in September 2027 before any extension, so payers can put a branded antibody behind generic NK3 pills in its peak years, which the peak basis, the competition text and the threats now say; it had the US launch made by AbCellera itself or with a co-promotion partner, when a co-promoter would take a share of the profit and share Phase 3 and neither is modelled; Lynkuet's sales are still not reported, and the record now gives the 19,107 estimated patient starts to 30 Jun 2026 and the rise of about 7% in Medicaid prescriptions for the two pills from Q4 2025 to Q2 2026; it called the $78.3M counted as debt the repayable part of the 2023 federal contribution and said none of the conditional amounts was in the $37M, when the 10-Q presents that agreement's conditional amounts as repayable, so the balance is about $36.5M repayable and $41.7M conditional at up to 1.4 times, up to about $95M (present value $37M to $45M), and grows with each claim; it said overhead is charged until sales cover it, when the end year follows the launch-plus-two rule and the profit credited (about $37M in 2034, $82M in 2035 and $173M a year at peak; about $65M and $139M for the lead in 2034 and 2035 on the first draft's inputs) never covers about $202M a year and covers the $154M paid in cash only from 2038; it called the week 4 results a company-labelled interim analysis, when the release is headed as positive top-line results, says the study met its primary efficacy endpoints and uses the word interim only in its forward-looking statements; 37% of women had no moderate-to-severe hot flashes, not none at all, and the 87.0% is for a reduction of more than 50%; it said the monthly regimen had never been given to a woman with hot flashes, when the Phase 1 part gave up to three monthly doses to women with or without symptoms, so what is missing is repeat-dose efficacy data; the $240M a year of overhead and discovery is about $202M today, the rest being selling cost before launch that is still to come; two inferences were stated as fact, that there is no US IND (none is disclosed, and the 10-Q says the company may submit one) and that 600 mg takes two injections (my arithmetic on a concentration from secondary summaries); seven of eight class trials is seven of the eight the pipeline file opened; a fifth to a third of what its makers guided is one maker against a range it had already halved; $135 against $2,784 is Medicare's 2024 spending per user, not a year's cost; the remarks on the timing of the regulatory meetings and on partnering come from the Piper Sandler summary, not the pages first linked; the HIGHLIGHT 1 readout is in Astellas's fiscal 2027, the 2027 timing for ABCL688 and ABCL386 is from the 10-K and the January 2026 deck, and early 2027 for the 12-week data is on slide 9 of the third-quarter deck; revenue of $67.9M in the last twelve months includes the one-off $36.0M settlement; and two figures were a cent out ($92M of uncounted assets is $0.24 a share, and counting all $176.5M of contributions takes $0.37 off). The odds reviewer changed no valuation input. It rebuilt the 35% (base 25, +15 for a positive controlled result on the pivotal endpoint at one dose level to week 4, +4 for a validated class, -3.5 for thin evidence, -3 for the path and -2.5 for the year of exposure still to come), noted that a bottom-up chain gives 48% and that 35% is the tracker's second-highest Phase 2 figure, found the cash, both share counts, the launch years and the model figures right or defensible, and set the $290M development cost beside the tracker's RAPP ($300M), ABVX ($380M) and NKTR ($220M) records. It kept the grades Unproven and Early signal (the drug fails Strong signal on one clause: no pivotal trial is running with an agreed design), and both reviewers kept the read, Not cheap on closer look. The first draft's model value was $2.08 a share, $0.61 after costs, $2.04 in the stress test and $0.35 in the stress test after costs (its inputs run on the engine as it stands); the final figures are $1.83, $0.46, $2.04 and $0.32. On its own the cut to the lead's peak sales gives $1.92, the cut to the second use $2.06 and the margin $1.98. Not taken: a worldwide licence as the base case, because no licence exists and its terms would be assumptions ($2.18 and $0.50 after costs at 12% with $300M, $2.24 and $0.54 at 15% with $400M); the commercial reviewer's own margin of about 22%, which is for a launch shared with a partner ($1.76 and $0.42); charging the launch-year selling cost, which the tracker leaves to the margin ($1.70 and $0.38); charging overhead to the start of 2036, because the README rule is launch plus two years ($0.23 after costs); the odds reviewer's bottom-up 48% (45% gives $1.84 and $0.46); a raise of $810M net of interest, because the gap is within $50M of $850M ($0.42 after costs); debt at $45M for the 1.4 factor ($1.81 and $0.45); exclusivity to 2045 or 2046 with a patent term extension ($1.86 and $0.47 at 2046); and folding the breast-cancer use into the lead ($1.90 and $0.50). New since the draft: nothing. The company's news page shows nothing after 26 Nov 2026, the last EDGAR filing is of 16 Nov 2026, no new trial is registered and the San Antonio poster of 9 Dec 2026 is not out. Checked again when the changes were applied (8 Dec 2026), and all held: the Orange Book entries for Veozah and Lynkuet (the patent and exclusivity dates above); the Federal Register notice of 30 Dec 2024 (a review period of 2,573 days and extensions of 616, 1,064 or 1,141 days sought; 28 Mar 2034 plus 1,141 days is 12 May 2037); note 13 of the 10-Q ($78.3M shown as repayable under the 2023 federal agreement, conditional amounts presented as repayable because repayment is judged probable, up to 1.4 times the grant from 2033 over 15 years, CAD $76.7M still to be claimed) and the 10-Q's sentence that the company may submit an IND; the release of 10 Aug 2026 (positive top-line results, primary efficacy endpoints met, interim only in the forward-looking statements) and slide 12 of its deck (reductions of 100% and of more than 50% in moderate-to-severe frequency: 37.0% against 2.2% and 87.0% against 32.6%); the registry entry of the Phase 1/2 trial (Part B: up to three doses in healthy postmenopausal women with or without symptoms); slide 9 of the third-quarter deck (12-week and open-label data in early 2027, no timing for ABCL688 or ABCL386); Medicare's $2,784 per Veozah user in 2024; Ajovy's $673M and Vyepti's DKK 4,476M in 2025; the 19,107 estimated Lynkuet starts; and the priority review voucher in Astellas's release of 18 Aug 2022. Not re-checked: the 10-K, the two meeting posters and the call and conference summaries; Astellas's PDFs, which the reviewers read through a cached text layer and which hold the slides behind the HIGHLIGHT 1 timing; net prices, persistence at 12 months and Lynkuet's sales, none of which is disclosed; the university licence's definition of sublicensing revenue; the Medicaid files behind the 7%; the Emgality and Aimovig figures, which are for 2023; and the concentration behind the two-injection arithmetic, which no company slide states. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $0.84 to $0.46 and the stress test after costs from $0.60 to $0.32. No input changed.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model: the shares trade at almost six times the model value. They closed 2025 at $3.42, rose 35% to $9.34 on the Phase 2 data of 10 Aug 2026, reached a 52-week high of $15.02 and closed at $10.59 on 25 Nov 2026 ($11.29 on 8 Dec); the company sold $200M of stock at $9.75 two days after the data. At $10.59 the market cap is $3.49B, and the market pays $2.72B for the pipeline after net cash of $727M and $45M of other assets. The model values ABCL635 at less than nothing in both uses, -$69M in menopausal hot flashes and -$11M in hot flashes caused by breast-cancer treatment: a drug with $500M of peak sales from 2032 is worth about $0.3B today if it is approved, and a 35% chance of that is less than the part of the pivotal programme's cost that the model charges. That leaves $1.83 a share, below the $2.04 of net cash and other assets. The mean analyst target of $18.69 would need peak sales of about $32.8B on the model's other inputs, which no forecast approaches.",
+  "marketFears": [
+   "The 12-week data show the effect of one dose fading faster than a monthly regimen needs, or antibodies against the drug",
+   "The FDA wants a bridging or dose-ranging study in the United States before Phase 3, so the 2027 start slips",
+   "The class stays small: Veozah's US sales were flat year on year in the latest quarter and hormone prescriptions have risen 141% in three years",
+   "An injection (two of them at 600 mg today, by my arithmetic from a secondary figure) against daily pills, the first of which is now covered for about 80% of commercially insured lives",
+   "More stock: $200M was sold in August 2026 and a Phase 3 programme, a launch and a cost base of about $200M a year are still to be paid for",
+   "Short interest of 27.0M shares, 10.6% of the float"
+  ],
+  "closesGap": [
+   {
+    "event": "12-week and second-dose Phase 2 data for ABCL635 (guided for early 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Class sales: Astellas's full-year results (late April 2027, my inference) and any first sales figure for Lynkuet from Bayer",
+    "date": "2027-04-30"
+   },
+   {
+    "event": "Pivotal design and dose agreed with the FDA, EMA and Health Canada, with no extra study before Phase 3 (first half of 2027, per call and conference summaries)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Late-stage programme starts dosing (guided for 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "A partnership that brings an upfront payment and moves Phase 3 or selling cost to a partner (no decision announced)",
+    "date": "2028-05-31"
+   },
+   {
+    "event": "First Phase 3 results at week 12 (my inference: 2029; nothing before 31 May 2028)",
+    "date": "2029-06-30"
+   }
+  ],
+  "trapRisks": [
+   "The price already pays $2.72B for one Phase 2 drug, so good 12-week data may change little while a weak read would leave about $2 a share of cash under the shares",
+   "On these inputs about $850M of new equity is needed by 2034, and the company spends about $200M a year on overhead and research that the model does not value whatever happens to ABCL635",
+   "The class economics: two approved pills with large companies behind them have sold a fraction of their forecasts, and hormone therapy is cheap and growing",
+   "A buyer needs Canada's consent to pass 20% of the votes, and the founder holds about 17%, so a takeover at a premium is harder than for most companies of this size",
+   "More than $200M of government contributions could become repayable if the company succeeds commercially (ceilings of $88.5M and $48.0M that depend on revenue, and $66.7M under the 2023 federal agreement at up to 1.4 times). Only the 2023 agreement's balance of $78.3M is counted as debt, at a present value of $37M; it already holds about $41.7M of that agreement's conditional part, could cost up to about $95M (about $45M today) and grows with each further claim",
+   "Published sales forecasts of $2.3B to $2.5B come from press reports of analysts' notes and sit far above what the class has sold; none of them supports the price on this model"
+  ],
+  "financing": "Cash and marketable securities were $764.4M at 30 Sep 2026 with no borrowings; restricted cash of $27.0M and about $103M of unclaimed government funding are on top and not counted. The company raised $200.0M gross ($188.8M net) in August 2026 at $9.75 (17.4M shares and 3.1M pre-funded warrants), has an automatic shelf registration from February 2025 and no at-the-market programme that the fact files found. Q3 2026 operating expenses were $64.0M (R&D $43.5M, SG&A $13.6M, depreciation and amortisation $6.8M), including $11.7M of stock compensation. The company says its liquidity covers at least 36 months from November 2026; that horizon ends in November 2029, before the filing modelled for 2030, and it is given before any budget for a pivotal programme that I put at about $290M, a breast-cancer trial or a launch. On these inputs it needs about $850M of new equity by the start of 2034, or a partner's money. It also names financing backed by its offices and plant as a possible source.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $692M, or $1.83 per diluted share (377.9M shares), against the $10.59 price, a gap of -83%; after $237M a year of overhead, research outside the drug and pre-launch cost to the start of 2034 and an $850M raise it is $0.46 (-96%), and the stress test gives $2.04 (-81%), or $0.32 after costs. The stress test is the higher figure because, after the second check cut the peak sales and the margin, both uses of ABCL635 are worth less than nothing on the model (-$69M and -$11M: at 35% and 20% odds the profit is smaller than the trial cost charged), and the stress test counts drugs before Phase 3 as nil. The price equals the model value only at about $17.3B of peak sales in menopausal hot flashes and the value after costs at about $23.1B, against $500M modelled; the highest published forecast, about $2.5B, gives $2.88. At the 8 Dec 2026 close of $11.29 the gap is -83.8%, and -95.9% after costs. Giving the drug Phase 3 odds does not close it: $2.3B of peak sales at a 60% chance of approval gives $3.53, and at 90% $4.57. So no published sales forecast explains the price at this model's discount rate and timing; the price implies a buyer who would value the drug at a far lower rate and without AbCellera's overhead, or value in the discovery platform that the model sets at nil. Both NK3 pills were bought at this stage for $425M and EUR 500M upfront, a fifth to a sixth of what the market pays here. The shares are not cheap on any input I can defend; the read would change only with Phase 3 data and class sales several times today's."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ABCL635, anti-NK3R antibody, menopausal hot flashes",
+  "reason": "The value rests on one antibody whose controlled evidence is four weeks after a single dose in 92 women. It is wholly owned, its target is validated by two approved pills, and if approved it would be protected to about 2044 by biologic exclusivity and by a patent family that is still only pending. But there are no repeat-dose efficacy data (the Phase 1 part gave up to three monthly doses to women with or without symptoms and reported no hot-flash results), the pivotal programme has not been designed, the first drug of the class it would join has sold a fifth to a third of the peak range its maker guided, a range already halved, and both pills of that class can be generic before ABCL635's modelled peak. The discovery platform and the partner portfolio earn little today (milestones of $1.0M to $1.5M a year in 2023 to 2025, and partner programmes down from 44 to 34 in nine months), and the core licensed platform patents start to expire in July 2031. Graded Unproven: the value rests mostly on an asset without controlled proof at the dose and duration that would be sold.",
+  "exclusivityThrough": "2044",
+  "threats": [
+   "The 12-week or Phase 3 data show a smaller or shorter effect than week 4 did, as happened to both pills between Phase 2 and Phase 3",
+   "Hormone therapy, cheap and with its boxed warnings being removed, keeps the non-hormonal market small, and two pills with large companies behind them are six to nine years ahead",
+   "No patent has issued on ABCL635, and the company must fund a pivotal programme, a first BLA and a first launch while spending about $200M a year elsewhere",
+   "Both NK3 pills can be generic before ABCL635's modelled peak in 2039 (Veozah's listed patents run to 2031 and 2034, or May 2037 at most with the extension applied for; Lynkuet's substance patent to September 2027 before any extension, with later patents to 2036, 2039 and 2045), so payers could put a branded antibody behind generic NK3 pills"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by the second check: the value rests on one antibody with four weeks of controlled data after a single dose, no repeat-dose efficacy data and no agreed pivotal design. The reason and the threats now say that the first drug of the class has sold a fifth to a third of a peak range its maker had already halved, and that both NK3 pills can be generic before ABCL635's modelled peak. Exclusivity through 2044 was kept; 2045 or 2046 is possible with a patent term extension and would add about $0.02 a share."
+ },
+ "spending": {
+  "date": "2026-12-08",
+  "checked": true,
+  "annualUSDm": 237,
+  "annualBasis": "Built from the underlying costs of the first nine months of 2026, annualised, not from reported cash flow, which was flattered by $84.0M of upfronts, $36.0M of settlement cash and tax refunds. SG&A was $39.8M in nine months, about $53M a year (compensation $26.1M; legal, software and other $13.7M), including about $22M a year of stock compensation. R&D was $136.2M; taking out $13.0M of external clinical cost leaves $123.1M, about $164M a year (compensation $67.6M, preclinical and discovery $22.2M and unallocated internal cost $33.3M in nine months). The company does not track cost by candidate, so about $15M a year of that staff cost is moved to ABCL635 (it is inside the drug's $290M) and about $149M is kept as research that belongs to neither modelled use: ABCL575, ABCL992, ABCL688, ABCL386, the discovery programmes and the work done for partners. Selling, market access and medical affairs before launch, beyond today's SG&A: about $25M in 2029, $60M in 2030 and $165M in 2031 (my estimate; the company gives no budget), $250M in all, or about $35M a year spread over the 7.1 years to the start of 2034. Total about $53M + $149M + $35M = $237M a year. Stock compensation ($48.9M in the twelve months to 30 Sep 2026) is counted as an expense. Not netted: research fees (about $30M a year, most of it the release of $83.1M of deferred revenue whose cash is already in the bank figure), interest income (about $27M a year), government grants in other income ($11.8M in nine months) and income tax recoveries, which fell from $31.2M in 2025 to $2.1M in Q3 2026 as loss carry-backs ran out and are assumed to stop. Depreciation ($20.6M in nine months) is left out as non-cash, and capital spending is dealt with in the raise. Netting $20M a year of new research fees would add $0.11 a share to the value after costs.",
+  "untilYear": 2034,
+  "untilBasis": "The lead use is modelled to launch at the start of 2032, and the tracker's rule charges corporate cost to the lead drug's modelled launch plus two years, so the cost is charged to the start of 2034. That end year is the rule, not the year in which sales cover the cost. On these inputs modelled sales of the lead are about $7M in 2032, $59M in 2033 and $146M in 2034, and the profit the model credits to the two uses if both are approved, before tax and before the odds, is about $1M in 2032, $11M in 2033, $37M in 2034, $82M in 2035, $120M in 2036 and $173M a year at the peak from 2039. It therefore never covers the roughly $202M a year of overhead and research, and first covers the part of it paid in cash (about $154M a year, without stock compensation) in 2038. Charging to the start of 2036 instead would take the value after costs from $0.46 to $0.23 a share. The company's only guidance, at least 36 months of liquidity from November 2026, ends about two years before the modelled launch.",
+  "raiseUSDm": 850,
+  "raiseBasis": "From 30 Sep 2026 to the start of 2034 is 7.25 years. Cash need on these inputs: the costs above less stock compensation, which is paid in shares ($237M - $48M = $189M a year), x 7.25 = about $1,370M; development of the two modelled uses, $290M + $45M = $335M; about $1,705M in all. Capital spending is small now that the plant is in service ($7.6M in nine months of 2026, about $10M a year, about $73M to 2034) and is set against the roughly $103M of government funding still to be claimed, which reimburses qualifying spending; neither is counted. Against the need: cash of $764.4M, the $28.0M Jazz payment, about $30M of the assumed licence payments outside the United States by launch and about $12M of early launch contribution (about $20M on the first draft's sales), which leaves a gap of about $870M. Set out year by year the gap is the same, and the cash runs out during 2030; if the cash earns today's rate of about 3.5% while it lasts (about $52M, which the tracker's Nektar and Vir records net in the same way) the gap is about $815M. Both figures are within $50M of the first draft's $850M, so the second check kept it. I assume $850M of equity: more than four times the $200M sold in August 2026 and about 80M shares at $10.59, 24% of the basic count. The tracker counts the new shares at the model value of $1.83 a share, because that is below the share price: about 464.0M new shares, 123% more than today's diluted count. A partner's upfront payment or borrowing against the property could reduce it, and a failure of ABCL635 would end most of the need along with the value. A larger raise would not be the cautious assumption here: with the model value above the value after costs, each extra dollar raised at the model value lifts the per-share figure ($0.06 with $500M, $0.71 with $1,200M).",
+  "_checkNote": "The odds reviewer found the spending figures right or defensible and put the funding gap at about $860M, or $810M if interest on the cash is netted as the Nektar and Vir records do; rebuilt year by year on the lower sales it is about $870M, or about $815M with interest, both within $50M of the $850M raise, which is kept along with $237M a year to the start of 2034. Corrected: the end year follows the tracker's launch-plus-two rule and is not the year sales cover the cost; on these inputs the profit credited, about $173M a year at peak, never covers the roughly $202M a year of overhead and research. Given as sensitivities and not taken: charging to the start of 2036 ($0.23 after costs) and the launch-year selling cost that the margin does not hold (about $0.13 a share)."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-08",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "abcl635-vasomotor-symptoms-menopause",
+  "drug": "ABCL635",
+  "indication": "Moderate to severe vasomotor symptoms (hot flashes) due to menopause",
+  "evidence": "One randomised, double-blind, placebo-controlled Phase 2 part (n=92): a single 600 mg injection cut moderate to severe hot flashes by 5.3 a day more than placebo at week 4 (8.8 against 3.5, p<0.001) and severity by 1.1 points more (p<0.001), with 37% of women free of moderate-to-severe hot flashes against 2%. These are top-line results without confidence intervals (the release says the study met its primary efficacy endpoints), and nothing after week 4 has been reported.",
+  "vsStandard": "No head-to-head trial. Each in its own trials: Veozah 2.1 to 2.6 fewer hot flashes a day than placebo and Lynkuet 3.0 to 3.3, in Phase 3 at weeks 4 and 12; fezolinetant showed about 5 in its small Phase 2a before falling to that range in Phase 3. Hormone therapy remains the first-line standard in the guidance and is far cheaper; no comparison with ABCL635 exists. On liver safety the antibody has shown no signal in 88 people, against a boxed warning for Veozah.",
+  "mechanism": "Validated by two approved drugs: blocking the NK3 receptor reduces hot flashes, and seven of the eight Phase 3 trials in the class opened for this record met their endpoints. What is new is doing it with an antibody; the effect at week 1 and the hormone suppression in men show that a single dose reaches the target.",
+  "path": "Not agreed. The FDA's standard for the class is four co-primary endpoints (frequency and severity at weeks 4 and 12) in two placebo-controlled Phase 3 trials plus 52-week safety data. AbCellera has disclosed no US IND (the 10-Q says it may submit one), has not chosen a dose or interval and has not registered a Phase 3 trial; it guides to a late-stage start in 2027, and summaries of its remarks point to end-of-Phase 2 meetings in early 2027 and about 1,500 women in two trials. A filing about mid-2030 and an approval in the second half of 2031 are inferred from the two earlier programmes (46 months, with a priority review voucher, and 50 months from first Phase 3 patient to approval).",
+  "risk": "The regimen that would be sold has no efficacy data: one dose is not expected to last 12 weeks, the only repeat dosing so far (up to three monthly doses in the Phase 1 part, in women with or without symptoms) produced no hot-flash results, and effects in this class have shrunk from Phase 2 to Phase 3. The commercial risk is as large as the clinical one, given what the two approved pills have sold.",
+  "provesIt": {
+   "event": "12-week and second-dose Phase 2 data (guided for early 2027), then the first Phase 3 results at week 12, which cannot come before 31 May 2028",
+   "date": "2027-03-31"
+  },
+  "_checkNote": "Kept at Early signal by the second check: the Phase 2 part is a positive, placebo-controlled result on the pivotal endpoint, but the drug fails Strong signal on one clause, because no pivotal trial is running with an agreed design. The reviewer rebuilt the 35% approval odds from the base rate and kept them (a bottom-up chain gives 48%); it is the second-highest figure the tracker gives a Phase 2 drug. Corrected in the text: the results are top-line, not a labelled interim analysis; 37% of women had no moderate-to-severe hot flashes, not none at all; and the Phase 1 part gave up to three monthly doses to women with or without symptoms, so what is missing is repeat-dose efficacy data."
+ }
+}

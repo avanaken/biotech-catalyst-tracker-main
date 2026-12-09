@@ -1,0 +1,741 @@
+{
+ "ticker": "TNGX",
+ "name": "Tango Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Boston, Massachusetts",
+ "website": "https://www.tangotx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found (EDGAR filing list and web search, 9 Dec 2026). The only Schedule 13D filer is the founding investor Third Rock Ventures (4.74% at 6 Feb 2026); the largest holders file 13Gs (FMR 15.0% at 30 Oct 2026, RTW 9.3%). The company listed in August 2021 through a merger with a SPAC. Management has turned over: the founding chief executive retired on 8 Jan 2026 and a board member became chief executive, a new chief financial officer started on 15 Apr 2026, the former chief executive left the board as executive chair on 3 Aug 2026, and a chief commercialization officer was appointed by August 2026. On 22 Oct 2026 the board narrowed the company to its PRMT5 drugs and cut about 14% of staff, mostly in research.",
+ "profile": "clinical_stage",
+ "oneLiner": "Tango develops vopimetostat, a pill that blocks the enzyme PRMT5 only in cancer cells that have lost the MTAP gene; with Revolution Medicines' approved RAS drug daraxonrasib it shrank tumours in 18 of 22 previously treated patients with MTAP-deleted pancreatic cancer (19 of the 22 at the dose taken forward), and a randomized Phase 3 in first-line patients is planned for the first half of 2027.",
+ "whyOnList": "Researched on 9 Dec 2026 because the tracker's New mechanisms list names five drugs tied to Tango: vopimetostat (listed twice, under its name and its code TNG462), TNG456, TNG260 and Servier's MAT2A inhibitor S095035, which is tested with vopimetostat. At $25.00 the market cap is $4.24B on 169.46M shares, about $3.26B above cash of $977.5M with no debt, for one combination that has not yet started its pivotal trial. The model gives that combination less than nothing (-$46M) at the odds of a drug whose Phase 3 has not begun, so the shares are worth $4.90 on the model (-80%) and $1.37 after overhead and the raise a launch needs. The price needs about $17.2B of peak sales in first-line pancreatic cancer at these odds, against $500M modelled. The next 18 months turn on lung data and TNG456 data in January 2027, the start of the Phase 3 with a supply of daraxonrasib, and any FDA view on second-line use; the Phase 3 itself would not read out before about late 2029.",
+ "therapeuticAreas": [
+  "Oncology"
+ ],
+ "market": {
+  "price": 25.0,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 4236.4,
+  "sharesBasicM": 169.46,
+  "sharesDilutedM": 189.87,
+  "sharesNote": "Basic: 169,455,160 shares of common stock at 2 Nov 2026 (cover of the Q3 2026 10-Q); no shares issued since were found in filings (the director granted an option over 30,844 shares and 7,584 RSUs on 2 Dec 2026 holds no shares yet), so 169.46M; $25.00 x 169.46M = $4,236M. Including the pre-funded warrants the market value is $4,363M. Diluted adds in full the 5,059,853 pre-funded warrants (exercise price $0.001; 3,226,458 from October 2025 and 1,833,395 from June 2026, all unexercised at 30 Sep 2026) and the 1,918,758 unvested RSUs, and adds the 22,121,252 options (weighted average exercise price $9.82) by the treasury-stock method at $25.00: proceeds $217.2M buy back 8.69M shares, so 13.43M net. Diluted = 169.46 + 5.06 + 1.92 + 13.43 = 189.87M. No performance units, convertible notes or preferred stock are disclosed. Pooling the options at one average price overstates dilution a little, because options granted in 2026 (average $14.84) include some above $25; the company does not give options by price range. At the mean analyst target of $48.20 the options add 17.61M net shares and the diluted count is 194.05M. Not counted: the $400.0M at-the-market programme (unused through 30 Sep 2026; sales after that date not known) and 8.48M shares available for grant. The June 2026 offering sold 21.17M shares and 1.83M pre-funded warrants at $30.00, above today's $25.00 price.",
+  "cashUSDm": 977.5,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported: cash and cash equivalents $86.8M plus marketable securities $890.7M (Treasury bills, agency bonds, corporate debt) = $977.5M at 30 Sep 2026 (Q3 2026 10-Q). No pro forma adjustment: no financing, at-the-market sale or large payment after 30 Sep 2026 was found. Left out: $2.1M of restricted cash held as a deposit for the Boston lease. About two months of spending (roughly $45M of operating cash use) fell between 30 Sep and the 25 Nov 2026 price date; the model does not deduct it, as in the other records.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, royalty financing or contingent consideration (Q3 2026 10-Q). Total liabilities $53.3M at 30 Sep 2026: payables $1.7M, accrued expenses $20.5M and operating lease liabilities $31.2M (lease to 31 Jan 2033), which the tracker leaves out of debt. No deferred revenue: the last $53.8M from Gilead was recognised in Q3 2025. Nothing is owed to licensors: the filings describe no in-licence, royalty or milestone obligation (the Medivir licence ended in February 2026).",
+  "quarterlyOpexUSDm": 78.1,
+  "runwayGuidance": "Until May 2026 the company guided cash to last into 2028. After the June 2026 raise it stopped naming a year: the Q2 and Q3 2026 releases say cash is expected to fund the current operating plan, the October 2026 investor deck says the $1.0B at 30 Jun 2026 supports late-stage pancreatic development and ongoing work, and the Q3 10-Q says cash lasts at least twelve months from the filing date. No spending guidance is given. Operating cash use was $44.4M, $38.9M and $37.1M in the three quarters of 2026 ($120.4M in nine months, helped by $13.1M of interest income) and $138.9M in 2025. Operating expense was $78.1M in Q3 2026 (R&D $48.9M, G&A $29.2M), of which $24.9M was stock compensation, swollen by award changes for two departed executives.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 48.2,
+  "analystRatingSummary": "12 analysts (S&P Global data on stockanalysis.com, 8 Dec 2026): 10 Strong Buy, 1 Buy, 1 Hold; mean target $48.20, median $46.50, range $24 to $68. Latest named: Stifel Buy $55 (7 Dec 2026), Canaccord Buy $46 (17 Nov), H.C. Wainwright Buy $67 (10 Nov, from $68), Guggenheim Buy $35 (10 Nov). Other aggregators give means of $43 to $47 (search summaries only). Published peak sales: Wolfe Research $2.6B worldwide for vopimetostat (raised from $1.9B, 8 Jun 2026, secondary aggregator); a Visible Alpha consensus of about $1.1B of risk-adjusted revenue by 2031 with a 2028 launch (S&P Global, June 2026; seen only in a search snippet, unverified)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Gilead: the FY2024 10-K says Gilead has licensed four Tango programmes and that Tango had received $38.2M of licence fees by the end of 2024 (second check, read at the filing); the FY2025 10-K note itemises only two of the licences, those that carried fees in June 2023 ($5.0M) and June 2024 ($12.0M). Four programmes are licensed. Each can earn up to $300.0M of clinical, regulatory and commercial milestones and royalties in the first decile on sales outside the US; the targets, stages and Gilead's plans are not disclosed, nothing is receivable and no milestone has an amount or a date, and nothing has been received since 2024, so nothing is counted. Sesame Therapeutics (related party): up to $25.9M of milestones and low single-digit royalties on a non-exclusive licence of preclinical know-how; too early and too small to value; the equity stake is carried at $0.5M. No value is given to the discovery platform as such, in line with the tracker's rule. Drugs without a line, their costs carried in the spending: vopimetostat in lung cancer and other MTAP-deleted tumours (lung data due January 2027), vopimetostat with zoldonrasib or Erasca's ERAS-0015, and TNG456 (first data January 2027). Tax: federal net operating losses of $287.0M ($284.2M indefinite), state losses of $302.5M, federal research credits of $26.1M and state research credits of $12.7M at 31 Dec 2025, under a full valuation allowance, with ownership changes in 2017 and 2020 under Section 382 (10-K). The engine taxes every drug's profit at 21% and does not value tax losses or credits, so they are unvalued upside, as in the RIGL and ZVRA records. No royalty interests, listed stakes or priority review vouchers found.",
+ "thesis": {
+  "bull": [
+   "With daraxonrasib, vopimetostat shrank tumours in 18 of 22 evaluable patients with MTAP-deleted pancreatic cancer (19 of the 22 at the 200 mg dose taken forward, 3 at 250 mg), 13 of them in third line (11 confirmed at the 20 Aug 2026 cut; the company says the other 7 were confirmed later), with disease control in all 22 and 88% free of progression at nine months; daraxonrasib alone gave a 31.6% response rate in its Phase 3 and vopimetostat alone 25% in second line.",
+   "The partner drug is already approved (Rasonque, 26 Aug 2026) on a survival benefit with a hazard ratio of 0.40 and sold $197.6M in its first five weeks, so oncologists will know half of the regimen; a trade report of the poster (not the company's release) says 100 mg of daraxonrasib with vopimetostat gave about the exposure of 300 mg alone.",
+   "MTA-cooperative PRMT5 inhibition kills only MTAP-deleted cells, which spares normal blood cells: vopimetostat alone had no Grade 4 or 5 side effects and no discontinuations, and with daraxonrasib no patient stopped for side effects at the chosen dose.",
+   "Wholly owned worldwide, with no royalties owed, $977.5M of cash and no debt; a composition-of-matter patent family that runs to about July 2041 before any extension; Fast Track, and orphan designation in pancreatic cancer (FY2025 10-K).",
+   "More shots on goal from the same pill: lung cancer data and a lung strategy in January 2027, a 49% response rate in a 13-tumour cohort, combinations with zoldonrasib (54% confirmed) and Erasca's ERAS-0015, and TNG456 for brain tumours."
+  ],
+  "bear": [
+   "All the combination evidence comes from 22 efficacy-evaluable patients in an uncontrolled cohort with a median follow-up of 7.1 months, 3 of them at the 250 mg dose that was not taken forward; 11 of the 18 responses (11 of the 22 patients) were confirmed at the data cut, and the response rate fell from 92% (11 of 12) in June to 82% as patients were added.",
+   "The Phase 3 in first-line patients has not started and is not on the registry (checked 9 Dec 2026); its size is not disclosed; the FDA discussed the design but the company does not say it agreed; and the 10-Q says there is no assurance Tango can get enough daraxonrasib, which another company owns, on its timeline.",
+   "Bristol Myers Squibb is ahead in the same patients: the registry lists navlimetostat with chemotherapy in first-line MTAP-deleted pancreatic cancer (Phase 2/3, started October 2025, primary completion May 2029) as active and no longer recruiting, with an enrolment of 470 that may still be an estimate; my inference is that it is about a year and a half ahead. BMS also tests navlimetostat with daraxonrasib. Revolution Medicines' own first-line trials of daraxonrasib may make it the standard before Tango's trial reads out.",
+   "Side effects add up: 40% Grade 3 treatment-related events and 20% dose reductions at the chosen dose, and the higher dose was not tolerated (3 dose-limiting toxicities in 2 of 4 patients).",
+   "The company says about 40% of pancreatic cancers carry the deletion, but independent sequencing series find 21.7% to 28%, and only about 51% to 62% of US metastatic patients are tested by sequencing.",
+   "A second branded pill taken with a drug listed at $39,800 a month will meet price resistance, and vopimetostat alone has not shown enough in pancreatic cancer for the company to keep its monotherapy pivotal plan, dropped in May 2026."
+  ],
+  "keyDebate": "Is vopimetostat with daraxonrasib a new first-line standard in MTAP-deleted pancreatic cancer that also opens lung and other tumours (the analysts' $2.6B or more), or one of several PRMT5 options in a quarter of pancreatic cancers, behind BMS and dependent on a rival's drug (about $0.5B)? The model takes the second at the odds of a trial not yet started; the price needs about $17.2B of peak sales at those odds."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "January 2027 (guided)",
+   "certainty": "guided",
+   "event": "Vopimetostat monotherapy data in previously treated MTAP-deleted lung cancer (41 patients enrolled) and the company's lung development strategy",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A confirmed response rate of 25% or more with durable responses (near BMS's 29% for navlimetostat in 35 patients) and a lung plan with a registrational path that does not start behind BMS's 590-patient first-line trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526452635/tngx-ex99_1.htm"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "January 2027 (guided)",
+   "certainty": "guided",
+   "event": "First data for TNG456, the brain-penetrant PRMT5 inhibitor, alone and with abemaciclib in lung cancer, glioblastoma and other MTAP-deleted tumours (registry primary completion 31 Mar 2027)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Confirmed responses in MTAP-deleted glioblastoma, where TNG908 failed for lack of brain exposure, with brain exposure shown and tolerable side effects.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526452635/tngx-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-05",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Early March 2027 (estimated from the 5 Mar 2026 date last year)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and 10-K: cash, any runway statement, Phase 3 timing and daraxonrasib supply",
+   "assetId": "vopimetostat-daraxonrasib-1l-mtap-pdac",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "A runway year restated, the Phase 3 size given and a supply agreement for daraxonrasib announced or confirmed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526092535/tngx-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (Revolution Medicines guidance)",
+   "certainty": "guided",
+   "event": "Revolution Medicines completes global enrolment of RASolute 303, daraxonrasib alone or with chemotherapy in first-line pancreatic cancer, which could set the first-line standard before Tango's trial reads out",
+   "assetId": "vopimetostat-daraxonrasib-1l-mtap-pdac",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "For Tango, neutral to good: a first-line approval of daraxonrasib makes it familiar in first line, though Tango's chemotherapy comparator could look dated.",
+   "sourceUrl": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Start, with daraxonrasib supply agreed, of the global randomized Phase 3 of vopimetostat 200 mg with daraxonrasib 100 mg against standard chemotherapy in first-line MTAP-deleted pancreatic cancer (dual primary endpoints response rate and progression-free survival; overall survival key secondary)",
+   "assetId": "vopimetostat-daraxonrasib-1l-mtap-pdac",
+   "type": "Trial start",
+   "importance": "high",
+   "winLooksLike": "First patient dosed by mid-2027 (not on the registry as of 9 Dec 2026), a registry record with the size and sites, and a statement that daraxonrasib supply is secured for the whole trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526429423/d151613dex991.htm"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Start of a Phase 1/2 of vopimetostat with pan-RAS inhibitors in second-line pancreatic cancer without the MTAP deletion (about 25 patients)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Started on time; any activity in MTAP-normal tumours would widen the drug's reach beyond the deleted quarter of patients.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526452635/tngx-ex99_1.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "30 Apr 2027 (registry start date)",
+   "certainty": "estimated",
+   "event": "Dana-Farber's investigator-sponsored Phase 1 of TNG462 (vopimetostat) with lorlatinib in MTAP-deleted ALK-positive lung cancer (TAP-ALK, 30 patients) is due to start",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Started on the registry date.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07938463"
+  },
+  {
+   "date": "2027-05-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Registry completion 1 May 2027; results not guided",
+   "certainty": "estimated",
+   "event": "Servier's Phase 1/2 of the MAT2A inhibitor S095035 alone and with TNG462 (vopimetostat) in biliary, gastroesophageal and pancreatic cancer completes (61 patients enrolled)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Published responses with the MAT2A combination and no eye toxicity, which would support a further use for vopimetostat.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06188702"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate; the company gives no date)",
+   "certainty": "estimated",
+   "event": "Outcome of the company's discussion with regulators on an approval of the combination in second-line MTAP-deleted pancreatic cancer (the release says only that it will discuss the possibility; accelerated approval was the chief executive's word, not the company's written plan)",
+   "assetId": "vopimetostat-daraxonrasib-1l-mtap-pdac",
+   "type": "Regulatory meeting",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "An agreed path to a second-line filing on the single-arm data with confirmatory evidence from the Phase 3; this is not in the model and would add little, because the study excludes patients who have had a RAS inhibitor.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526452635/tngx-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Registry primary completion June 2027; next data not guided",
+   "certainty": "estimated",
+   "event": "Primary completion of the Phase 1/2 of vopimetostat with daraxonrasib or zoldonrasib (NCT06922591); a longer follow-up of the 22 pancreatic patients, with median progression-free survival, could follow at a 2027 meeting",
+   "assetId": "vopimetostat-daraxonrasib-1l-mtap-pdac",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "winLooksLike": "A median progression-free survival of 10 months or more in second and third line, the response rate holding near 80% in a larger cohort, and data in the few first-line patients.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06922591"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2029-06-30",
+   "dateLabel": "2028 to mid-2029 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise or at-the-market sales before the Phase 3 reads out (I assume $290M of new equity before the launch; $400M of at-the-market capacity is in place)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Money raised after positive lung or Phase 3 news at a price above today's, or a partnership outside the US that pays up front.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526452634/tngx-20260930.htm"
+  },
+  {
+   "date": "2029-12-31",
+   "windowEnd": "2030-06-30",
+   "dateLabel": "Late 2029 to mid-2030 (my estimate; the trial has not started)",
+   "certainty": "estimated",
+   "event": "Primary readout of the first-line Phase 3 of vopimetostat with daraxonrasib against chemotherapy (response rate and progression-free survival): the line's next decisive event",
+   "assetId": "vopimetostat-daraxonrasib-1l-mtap-pdac",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 28,
+   "winLooksLike": "Both primary endpoints met with a clear progression-free survival gain over chemotherapy and a trend in overall survival; the model gives 28% for this and 88% for approval after it (28% x 88% = 25%).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526429423/d151613dex991.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "vopimetostat-daraxonrasib-1l-mtap-pdac",
+   "drug": "vopimetostat (with daraxonrasib)",
+   "brand": "none yet",
+   "codes": "TNG462",
+   "indication": "First-line metastatic pancreatic ductal adenocarcinoma with MTAP deletion, in combination with daraxonrasib (Rasonque, Revolution Medicines)",
+   "modality": "small molecule",
+   "target": "PRMT5 (MTA-cooperative) in MTAP-deleted cells; partner drug targets RAS(ON)",
+   "mechanism": "Cells that have lost the MTAP gene build up a metabolite, MTA, that partly blocks the enzyme PRMT5. Vopimetostat binds PRMT5 only when MTA is bound, so it shuts the enzyme down in the cancer cells and largely spares normal cells. Daraxonrasib blocks the active form of mutant and normal RAS, which drives more than 90% of MTAP-deleted pancreatic cancers. Tango sells only vopimetostat; daraxonrasib is a separate product of Revolution Medicines. A pill taken once a day.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2 (NCT06922591, open label, single arm, 183 patients planned, recruiting; primary completion June 2027). At the 20 Aug 2026 cut, 22 previously treated pancreatic patients were evaluable for efficacy, 19 of them at the 200 mg dose taken forward and 3 at 250 mg. The company plans, following interactions with the FDA, a global randomized Phase 3 of vopimetostat 200 mg with daraxonrasib 100 mg once daily against standard chemotherapy in first-line MTAP-deleted pancreatic cancer, with dual primary endpoints of response rate and progression-free survival and overall survival as key secondary, to start in the first half of 2027. It is not on the registry (checked 9 Dec 2026) and has not started; its size is not disclosed (a secondary source gives 484 patients); the company does not say the FDA agreed the design or that one trial suffices. The 10-Q says there is no assurance of daraxonrasib supply on the anticipated timeline. The company also intends to discuss with regulators the possibility of an approval in second line (accelerated approval was the chief executive's word). The stage is taken as it stands today: Phase 2.",
+   "designations": "Fast Track (2023) for previously treated MTAP-deleted solid tumours (10-K). Orphan drug designation in pancreatic cancer (granted November 2024 per the FY2024 release of 27 Feb 2025, and listed in the FY2025 10-K, which the second check read) and in soft tissue sarcoma. No breakthrough therapy designation found.",
+   "rights": "Wholly owned worldwide; discovered in-house, covered by Tango's own PRMT5 patent families, with no royalty or milestone owed to anyone. Daraxonrasib is owned by Revolution Medicines, which supplies it free for the Phase 1/2 under a non-exclusive clinical trial collaboration and supply agreement in which each company keeps its own commercial rights; supply for the Phase 3 is not secured. A WuXi AppTec affiliate is the sole supplier of the active ingredient for clinical material.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Tango would sell vopimetostat itself in the US (it appointed a chief commercialization officer in 2026); no plan for other countries is stated, so I assume a partner or distributor there. US about 78% of sales at a 55% margin, the tracker's figure for a wholly owned oncology pill (IMRX 55%, ORIC 55%, OLMA 50% to 55%), plus outside the US about 22% at about 25% (a partner's royalty or a distributor's margin) = 0.78 x 55 + 0.22 x 25 = about 48%. No royalties are owed. I use 45%: a first launch by a company that has never sold a drug, competing for the same oncologists as BMS and Revolution Medicines, and a second branded pill whose price is held down by the first; that is close to CELC (46%) and above RLAY (42%) and IAM (44%), which rest on similar first launches. The engine steps the margin up over the first three years.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate, worldwide sales of vopimetostat only, if approved. US: about 30,000 patients a year treated in first line for metastatic disease (the tracker's RVMD record, from 67,530 US diagnoses expected in 2026) x 25% with the MTAP deletion (the middle of the independent sequencing series: 21.7% Foundation Medicine US, 24% BostonGene, 28.0% in 8,834 Japanese patients; the company's ~40% is above every one of them) x 65% tested (51.2% of US metastatic patients diagnosed 2018 to 2022 got sequencing, rising to 62.2% for 2022 diagnoses; a first-line drug that needs the result should lift that a little) = about 4,900 patients. Share: about 55% if vopimetostat with daraxonrasib is the only PRMT5 regimen; about 35% if BMS's navlimetostat with chemotherapy, whose Phase 2/3 began in October 2025 and is listed on the registry as no longer recruiting with an enrolment of 470 (possibly still an estimate), is approved first (I put that at 70%, as by my inference it is about a year and a half ahead), and part of the rest goes to daraxonrasib with chemotherapy and zoldonrasib combinations from Revolution Medicines' own first-line trials: 0.7 x 35 + 0.3 x 55 = 41%, so 40%, about 1,950 patients a year. Time on drug about 12 months (the RVMD record's first-line figure; 88% were free of progression at nine months in later lines, but 40% had Grade 3 events and 20% dose cuts). Net price about $17,000 a month, about $204,000 a year: daraxonrasib lists at $39,800 a month, about $29,000 net (RVMD record, 20% to 30% gross-to-net), and a second branded pill taken with it can in my view hold perhaps 55% to 65% of that, given that the pair would cost about $46,000 a month and vopimetostat has no survival result of its own. US: 1,950 x $204,000 = about $400M. Outside the US: about 112,000 diagnoses a year in Japan, Germany, France, Italy and the UK (2022), about 50,000 treated in first line at the US ratio, x 25% x 40% tested x 30% share = about 1,500 patients at about $72,000 a year (about 35% of the US price) = about $110M. Total about $510M, so $500M. Not counted twice: the trial-failure risk is in the probability; BMS's lead and Revolution Medicines' own first-line drugs are in the share. Second-line use is not counted. The combination study does not take patients who have already had a RAS-targeted drug (registry entry NCT06922591, arms with daraxonrasib or zoldonrasib, checked 9 Dec 2026), and once daraxonrasib is used in first line, which the tracker's RVMD record has from about 2029, most second-line patients will have had one; an approval in second line on an enlarged cohort would give at best a few years of sales of perhaps $100M to $170M (the odds checker's estimate), then shrinking. Lung and other tumours have no line. High case, not taken: the commercial checker put the peak at $600M on a net price of $20,000 a month, from the $19,750 monthly list price at launch of another company's KRAS pill; a list price at launch does not establish a net price for an add-on pill, so the $17,000 stays. At $600M the value would be $5.02 a share ($1.47 after costs). Range: about $250M (navlimetostat first and a 25% share) to about $900M (the only PRMT5 regimen, testing at 80%). With the company's 40% deletion rate the same build gives about $810M. Published figures: Wolfe Research's $2.6B worldwide would need more than five times this build, for instance most MTAP-deleted pancreatic patients in all lines plus lung cancer at full price; the Visible Alpha figure of about $1.1B by 2031 (unverified snippet) is risk-adjusted and assumed a 2028 launch, before the plan moved to a first-line trial; the quick first-pass row's $3.1B for 2032 could not be verified by anyone and is not used. Comparable sales: Rasonque sold $197.6M in its first five weeks (including stocking and early-access transfers) in a population about six times this one at a higher price.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.0,
+   "yearsToPeak": 5,
+   "loeYear": 2041.6,
+   "loeBasis": "The 10-K's first PRMT5 patent family has four granted US patents expiring no earlier than 2041; the company does not say which family covers vopimetostat, but a vendor listing ties it to WO2022026892 (filed 30 Jul 2021), whose US member US11999727B2 is estimated to expire on 30 Jul 2041 (my inference that this is the composition-of-matter patent). Statutory expiry is taken as about 2041.6. A patent term extension could add up to about three years (to about 2044.5; the value would then be $5.00 a share, $1.45 after costs), but the 10-K says there is no guarantee and the tracker assumes none (as in the NRIX and RLAY records). Five years of new chemical entity exclusivity and seven years of orphan exclusivity in pancreatic cancer would end before 2041; in Europe 8 plus 2 years of data and market protection or 10 years of orphan exclusivity from about 2031 run to about 2041. Medicare: a pill can be selected seven years after approval and a negotiated price applies from the ninth year, about 2040, about a year and a half before the patent; a drug approved only for orphan uses may now be exempt (company's description of the 2025 law), but a lung approval would end that. With exclusivity two years shorter (2039.6) the value is $4.81 a share ($1.29 after costs). Timeline to launch, moved by the second check from mid-2030 to the start of 2031: Phase 3 start in the first half of 2027 (guided; not on the registry as of 9 Dec 2026); about 480 patients enrolled; a progression-free survival readout in about late 2029; filing about the turn of 2030; priority review about eight months; launch about the start of 2031. For comparison, BMS's 470-patient first-line trial runs from October 2025 to a primary completion in May 2029 on the registry, about three and a half years, so a trial starting in 2027 that is read out, filed and approved by mid-2030 would be quick. None of these steps is agreed with the FDA.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 28,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is 25% (the tracker's rules); the stage is taken as it stands today because the pivotal trial has not started. The second check cut the draft's 30% to 25%: 30% would have put the line at the top of the tracker's Phase 2 cancer lines, and ORIC's enozertinib, whose registrational design is aligned with the FDA after an end-of-Phase 1 meeting, carries 25%. Adjustments from the 25% base: up 8 points for 18 responses in 22 patients with disease control in all, against 31.6% for daraxonrasib alone in its Phase 3 and 25% for vopimetostat alone in second line, with a partner drug approved on a survival benefit; down 1 because only 11 of the 18 responses were confirmed at the cut (the company states the other 7 were confirmed later); down 1 because 3 of the 22 were at the 250 mg dose that was not tolerated, so the chosen dose rests on 19; down 2 because Tango has no assured supply of daraxonrasib, which another company owns (10-Q); down 2 because the Phase 3 is not on the registry, its size is not disclosed and the FDA is not said to have agreed the design; down 1 for the move to first line, where only two patients have been treated and chemotherapy responds better; down 1 because the Phase 3 compares with chemotherapy, and by the time it reads out daraxonrasib may itself be a first-line standard, which can change what the result means for prescribers and for the FDA (and, my inference, a trial against chemotherapy does not isolate what vopimetostat adds). 25 + 8 - 1 - 1 - 2 - 2 - 1 - 1 = 25%. Next decisive event: the Phase 3 trial's primary readout, at 28%; approval after a positive readout 88%; 28% x 88% = 25%. The trial start with supply agreed is a dated event in the catalyst list without a probability of its own. Peers: Relay's front-line zovegalisib line (RLAY) carries 18% with a pivotal trial not yet started and data from a later line; Immuneering's atebimetinib (IMRX) carries 36% in a first-line pancreatic Phase 3 that is running after a single-arm Phase 2; ORIC's enozertinib carries 25% in Phase 2 with its design aligned with the FDA. BMS's lead is counted in the peak, not here. At 25% the line is worth -$46M because the engine charges the $300M trial cost at a 68% weight; it breaks even at about 52% odds and is worth $219M if approval were certain.",
+   "keyTrial": "Phase 1/2 TNG462-C102 (NCT06922591): open label, single-arm arms of vopimetostat with daraxonrasib, zoldonrasib, mFOLFIRINOX or gemcitabine and nab-paclitaxel in MTAP-deleted, RAS-mutant pancreatic or lung cancer after standard therapy; 183 patients planned; primary endpoints safety and dose (Phase 1) and response at 12 weeks (Phase 2); started 31 May 2025. Planned Phase 3: global, randomized 1:1, vopimetostat 200 mg plus daraxonrasib 100 mg once daily against standard chemotherapy in untreated metastatic MTAP-deleted pancreatic cancer; dual primary endpoints response rate and progression-free survival; overall survival key secondary; start first half of 2027; size not disclosed.",
+   "efficacy": "Daraxonrasib combination, 20 Aug 2026 cut (ESMO 2026): 29 pancreatic patients treated, 22 evaluable (first dose at least 14 weeks before the cut; 19 at the 200 mg dose taken forward, 3 at 250 mg), 13 of them in third line; median follow-up 7.1 months. Response rate 82% (18 of 22): 11 confirmed partial responses and 7 unconfirmed at the cut, which the company says were all confirmed afterwards; disease control 100%; median progression-free survival not reached; 88% free of progression at nine months (company release); a trade report of the poster gives 88.4% at six months (95% CI 60.3% to 97.1%), a figure the company's release does not give. By line: second line 85.7% (n=7), third line 84.6% (n=13), first line n=2. Earlier cut (28 May 2026): 11 of 12 (9 of 11 confirmed). Lung cancer with the same combination: 4 of 5 confirmed. Zoldonrasib combination in KRAS G12D pancreatic cancer: 54% confirmed (19 of 35), 61% free of progression at nine months. Vopimetostat alone (1 Sep 2025 cut): 15% in all pancreatic patients (n=39), 25% in second line with a median progression-free survival of 7.2 months; whether those responses were confirmed is not stated.",
+   "safety": "At the chosen dose (vopimetostat 200 mg with daraxonrasib 100 mg; 25 patients): any treatment-related event 76%, Grade 3 40%, no Grade 4 or 5, no dose-limiting toxicity, no discontinuation for side effects, interruptions 40%, dose reductions 20%; stomatitis 48%, rash 44%, diarrhoea 28%; Grade 3 anaemia 12% and thrombocytopenia 8%. At 250 mg (4 patients) 3 dose-limiting toxicities in 2 patients (Grade 3 rash; Grade 3 stomatitis with fatigue). Serious adverse events not reported. Daraxonrasib alone had 1.2% discontinuations for treatment-related events in its Phase 3. Vopimetostat alone: nausea 26%, anaemia 20%, fatigue 19%, Grade 3 anaemia 13%, no Grade 4 or 5, no discontinuations.",
+   "evidenceGaps": "No randomized data; median progression-free survival and overall survival not reached or not reported; only two first-line patients; confirmed responses after the cut stated by the company, not shown; no serious adverse event counts; Phase 3 size, registry record (none on 9 Dec 2026), FDA agreement and daraxonrasib supply all missing; only 19 evaluable patients at the chosen dose; no NDA date; which patent claims vopimetostat not stated; the companion test (sequencing or MTAP staining) not named; no price or reimbursement evidence for a second pill on top of daraxonrasib.",
+   "nextCatalyst": "Next decisive event: the Phase 3 primary readout, about late 2029 at the earliest (28%; approval after a positive readout 88%; 28% x 88% = 25%). Before it, dated events without a probability of their own: the Phase 3 start with daraxonrasib supply in the first half of 2027 (not on the registry as of 9 Dec 2026), any FDA view on a second-line filing, and longer follow-up of the Phase 1/2 cohort in 2027.",
+   "competition": "BMS's navlimetostat (an MTA-cooperative PRMT5 inhibitor from Mirati) with gemcitabine and nab-paclitaxel against chemotherapy alone in first-line MTAP-deleted pancreatic cancer (NCT07076121, started October 2025, active and no longer recruiting, enrolment 470 on the registry, possibly still an estimate, primary completion May 2029), and with daraxonrasib in the Phase 2 MountainTap-5. Revolution Medicines' own first-line trials: daraxonrasib alone or with chemotherapy (RASolute 303, enrolment complete in the first half of 2027) and zoldonrasib with daraxonrasib in G12D disease (RASolute 309). Earlier: IDEAYA's IDE892 with its MAT2A inhibitor IDE397 (Phase 1), Gilead's GS-5319 and GS-2426, Bayer's BAY 3713372 and about seven Chinese PRMT5 drugs in Phase 1; Erasca's pan-RAS ERAS-0015 plans its own first-line Phase 3. Stopped: Amgen's AMG 193 (April 2026), BeOne's BG-89894, Servier's AG-270. Today's first-line standards are FOLFIRINOX, NALIRIFOX (survival 11.1 months) and gemcitabine with nab-paclitaxel (8.5 months).",
+   "categoryName": "MTAP-deleted pancreatic cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Navlimetostat (BMS, Phase 2/3 with chemotherapy), Rasonque (daraxonrasib, approved second line; first-line Phase 3), zoldonrasib (Revolution Medicines, Phase 3 in G12D), ERAS-0015 (Erasca), IDE892 with IDE397 (IDEAYA, Phase 1), FOLFIRINOX, NALIRIFOX, gemcitabine with nab-paclitaxel.",
+   "risks": [
+    "The Phase 3 does not start in 2027 because Revolution Medicines does not supply enough daraxonrasib, or supplies it on terms that change the economics",
+    "The randomized trial shows a smaller benefit than the single-arm cohort, or the FDA asks for evidence of what vopimetostat adds to daraxonrasib",
+    "BMS's navlimetostat is approved first in the same patients and takes most of them",
+    "Payers resist a second branded pill on top of daraxonrasib, holding the price well below my $17,000 a month",
+    "Fewer patients carry the deletion or are tested than the company says"
+   ],
+   "sources": [
+    {
+     "name": "Tango ESMO 2026 combination data release (8-K exhibit)",
+     "date": "2026.10.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526429423/d151613dex991.htm"
+    },
+    {
+     "name": "Tango 8-K: ESMO data, reprioritisation and workforce cut",
+     "date": "2026.10.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526429423/d151613d8k.htm"
+    },
+    {
+     "name": "Tango initial combination data release (8-K exhibit)",
+     "date": "2026.06.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526260679/d158334dex991.htm"
+    },
+    {
+     "name": "Tango Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526452635/tngx-ex99_1.htm"
+    },
+    {
+     "name": "Tango 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526452634/tngx-20260930.htm"
+    },
+    {
+     "name": "Tango 10-K for 2025",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526092518/tngx-20251231.htm"
+    },
+    {
+     "name": "Targeted Oncology: vopimetostat plus daraxonrasib ESMO 2026 poster (by-line results, safety, PK)",
+     "date": "2026.10.23",
+     "url": "https://www.targetedonc.com/view/vopimetostat-plus-daraxonrasib-yields-82-orr-in-mtap-deleted-pdac"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06922591 (vopimetostat with RAS inhibitors or chemotherapy)",
+     "date": "2026.11.27",
+     "url": "https://clinicaltrials.gov/study/NCT06922591"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07076121 (navlimetostat with chemotherapy, first-line MTAP-deleted pancreatic cancer)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07076121"
+    },
+    {
+     "name": "RASolute 302: daraxonrasib in previously treated pancreatic cancer, N Engl J Med",
+     "date": "2026.05.31",
+     "url": "https://doi.org/10.1056/NEJMoa2605555"
+    },
+    {
+     "name": "Revolution Medicines Q3 2026 results (secondary copy on Finviz)",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+    },
+    {
+     "name": "Insider Monkey: Rasonque priced at $39,800 per 30-day supply (secondary)",
+     "date": "2026.08.27",
+     "url": "https://www.insidermonkey.com/blog/revolution-med-rvmd-priced-rasonque-at-39800-per-30-day-supply-can-access-match-the-clinical-breakthrough-1825700/"
+    },
+    {
+     "name": "Ngoi et al., MTAP loss in GI cancers (Foundation Medicine), The Oncologist",
+     "date": "2024.06.03",
+     "url": "https://doi.org/10.1093/oncolo/oyae011"
+    },
+    {
+     "name": "Matsumoto et al., MTAP deletion in 8,834 Japanese pancreatic cancers, Pancreatology",
+     "date": "2026.07.18",
+     "url": "https://doi.org/10.1016/j.pan.2026.07.015"
+    },
+    {
+     "name": "Braganca Xavier et al., MTAP deletion in pancreatic adenocarcinoma (BostonGene), Clin Cancer Res",
+     "date": "2026.09.01",
+     "url": "https://doi.org/10.1158/1078-0432.CCR-26-0344"
+    },
+    {
+     "name": "Trends in NGS use in US cancer patients, JAMA Netw Open",
+     "date": "2026.04.07",
+     "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2847397"
+    },
+    {
+     "name": "Google Patents WO2022026892A1 (Tango PRMT5 compounds)",
+     "date": "2026.12.09",
+     "url": "https://patents.google.com/patent/WO2022026892A1/en"
+    },
+    {
+     "name": "Intellectia: Wolfe Research raises vopimetostat peak-sales estimate (secondary)",
+     "date": "2026.06.08",
+     "url": "https://intellectia.ai/news/stock/tango-therapeutics-raises-drug-sales-estimate-to-26-billion"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Tango 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526452634/tngx-20260930.htm"
+  },
+  {
+   "name": "Tango Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526452635/tngx-ex99_1.htm"
+  },
+  {
+   "name": "Tango 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526343424/tngx-20260630.htm"
+  },
+  {
+   "name": "Tango Q2 2026 results release (8-K exhibit)",
+   "date": "2026.08.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526343434/tngx-ex99_1.htm"
+  },
+  {
+   "name": "Tango 10-Q for the quarter ended 31 Mar 2026",
+   "date": "2026.05.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526221656/tngx-20260331.htm"
+  },
+  {
+   "name": "Tango Q1 2026 results release (8-K exhibit)",
+   "date": "2026.05.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526221677/tngx-ex99_1.htm"
+  },
+  {
+   "name": "Tango 10-K for 2025",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526092518/tngx-20251231.htm"
+  },
+  {
+   "name": "Tango 10-K for 2025, Note 13: Gilead collaboration",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526092518/R13.htm"
+  },
+  {
+   "name": "Tango 10-K for 2025, Note 18: commitments, licences and supply agreements",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526092518/R18.htm"
+  },
+  {
+   "name": "Tango 10-K for 2024 (Gilead licence count)",
+   "date": "2025.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000095017025028353/tngx-20241231.htm"
+  },
+  {
+   "name": "Tango FY2025 results release (8-K exhibit)",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526092535/tngx-ex99_1.htm"
+  },
+  {
+   "name": "Tango FY2024 results release (orphan and Fast Track designations)",
+   "date": "2025.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000095017025028345/tngx-ex99_1.htm"
+  },
+  {
+   "name": "Tango Q3 2025 results release (monotherapy data, TNG260, TNG456 orphan designation)",
+   "date": "2025.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312525263684/tngx-ex99_1.htm"
+  },
+  {
+   "name": "Tango 8-K: CEO transition and JPM 2026 presentation",
+   "date": "2026.01.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526007086/d26323dex992.htm"
+  },
+  {
+   "name": "Tango initial combination data release (8-K exhibit)",
+   "date": "2026.06.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526260679/d158334dex991.htm"
+  },
+  {
+   "name": "Tango ESMO 2026 combination data release (8-K exhibit)",
+   "date": "2026.10.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526429423/d151613dex991.htm"
+  },
+  {
+   "name": "Tango 8-K: ESMO data, reprioritisation and workforce cut",
+   "date": "2026.10.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526429423/d151613d8k.htm"
+  },
+  {
+   "name": "Tango 8-K: director appointment and awards",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526486956/d175912d8k.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for Tango (CIK 1819133)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001819133.json"
+  },
+  {
+   "name": "SEC EDGAR filing list for Tango (checked 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0001819133.json"
+  },
+  {
+   "name": "Tango clinical trials page (TNG260 and TNG908 listed as discontinued)",
+   "date": "2026.12.09",
+   "url": "https://www.tangotx.com/clinical-trials/"
+  },
+  {
+   "name": "OncLive: vopimetostat monotherapy update (secondary)",
+   "date": "2025.10.23",
+   "url": "https://www.onclive.com/view/vopimetostat-demonstrates-early-evidence-of-efficacy-in-mtap-deleted-solid-tumors"
+  },
+  {
+   "name": "Targeted Oncology: vopimetostat plus daraxonrasib ESMO 2026 poster (secondary)",
+   "date": "2026.10.23",
+   "url": "https://www.targetedonc.com/view/vopimetostat-plus-daraxonrasib-yields-82-orr-in-mtap-deleted-pdac"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06922591 (vopimetostat with RAS inhibitors or chemotherapy)",
+   "date": "2026.11.27",
+   "url": "https://clinicaltrials.gov/study/NCT06922591"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05732831 (vopimetostat monotherapy and with pembrolizumab)",
+   "date": "2026.09.08",
+   "url": "https://clinicaltrials.gov/study/NCT05732831"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07897734 (vopimetostat with ERAS-0015)",
+   "date": "2026.10.27",
+   "url": "https://clinicaltrials.gov/study/NCT07897734"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06810544 (TNG456 alone and with abemaciclib)",
+   "date": "2026.10.21",
+   "url": "https://clinicaltrials.gov/study/NCT06810544"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05887492 (TNG260 with pembrolizumab)",
+   "date": "2026.11.17",
+   "url": "https://clinicaltrials.gov/study/NCT05887492"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06188702 (Servier S095035 alone and with TNG462)",
+   "date": "2026.10.13",
+   "url": "https://clinicaltrials.gov/study/NCT06188702"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07938463 (TAP-ALK: TNG462 with lorlatinib, Dana-Farber)",
+   "date": "2026.11.16",
+   "url": "https://clinicaltrials.gov/study/NCT07938463"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07076121 (navlimetostat with chemotherapy, first-line MTAP-deleted pancreatic cancer)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07076121"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07063745 (navlimetostat first-line MTAP-deleted lung cancer)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07063745"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07492680 (MountainTap-5: navlimetostat combinations including daraxonrasib)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07492680"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07277413 (IDEAYA IDE892 with IDE397)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07277413"
+  },
+  {
+   "name": "ASCO Post: navlimetostat in pretreated MTAP-deleted lung cancer (WCLC 2025)",
+   "date": "2025.09.11",
+   "url": "https://ascopost.com/news/september-2025/novel-targeted-agent-under-study-in-mtap-deleted-nsclc/"
+  },
+  {
+   "name": "Motley Fool: Amgen Q1 2026 call transcript (AMG 193 discontinued; secondary)",
+   "date": "2026.04.30",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/amgen-amgn-q1-2026-earnings-transcript/"
+  },
+  {
+   "name": "RASolute 302: daraxonrasib in previously treated pancreatic cancer, N Engl J Med",
+   "date": "2026.05.31",
+   "url": "https://doi.org/10.1056/NEJMoa2605555"
+  },
+  {
+   "name": "AJMC: FDA approves daraxonrasib (Rasonque)",
+   "date": "2026.08.26",
+   "url": "https://www.ajmc.com/view/daraxonrasib-clears-fda-as-first-ras-targeted-pancreatic-cancer-drug"
+  },
+  {
+   "name": "Revolution Medicines Q3 2026 results (secondary copy on Finviz)",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+  },
+  {
+   "name": "Insider Monkey: Rasonque priced at $39,800 per 30-day supply (secondary)",
+   "date": "2026.08.27",
+   "url": "https://www.insidermonkey.com/blog/revolution-med-rvmd-priced-rasonque-at-39800-per-30-day-supply-can-access-match-the-clinical-breakthrough-1825700/"
+  },
+  {
+   "name": "Ngoi et al., MTAP loss in GI cancers (Foundation Medicine), The Oncologist",
+   "date": "2024.06.03",
+   "url": "https://doi.org/10.1093/oncolo/oyae011"
+  },
+  {
+   "name": "Matsumoto et al., MTAP deletion in 8,834 Japanese pancreatic cancers, Pancreatology",
+   "date": "2026.07.18",
+   "url": "https://doi.org/10.1016/j.pan.2026.07.015"
+  },
+  {
+   "name": "Ikushima et al., MTAP deletion across 51,828 Japanese patients (C-CAT), ESMO Open",
+   "date": "2025.03.25",
+   "url": "https://doi.org/10.1016/j.esmoop.2025.104535"
+  },
+  {
+   "name": "Braganca Xavier et al., MTAP deletion in pancreatic adenocarcinoma (BostonGene), Clin Cancer Res",
+   "date": "2026.09.01",
+   "url": "https://doi.org/10.1158/1078-0432.CCR-26-0344"
+  },
+  {
+   "name": "Trends in NGS use in US cancer patients, JAMA Netw Open",
+   "date": "2026.04.07",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2847397"
+  },
+  {
+   "name": "American Cancer Society: pancreatic cancer key statistics 2026",
+   "date": "2026.01.13",
+   "url": "https://www.cancer.org/cancer/types/pancreatic-cancer/about/key-statistics.html"
+  },
+  {
+   "name": "World Cancer Research Fund: pancreatic cancer statistics (2022 cases by country)",
+   "date": "2026.12.09",
+   "url": "https://www.wcrf.org/cancer-trends/pancreatic-cancer-statistics/"
+  },
+  {
+   "name": "Conroy et al., FOLFIRINOX in metastatic pancreatic cancer, N Engl J Med",
+   "date": "2011.05.12",
+   "url": "https://doi.org/10.1056/NEJMoa1011923"
+  },
+  {
+   "name": "Von Hoff et al., MPACT: gemcitabine plus nab-paclitaxel, N Engl J Med",
+   "date": "2013.10.31",
+   "url": "https://doi.org/10.1056/NEJMoa1304369"
+  },
+  {
+   "name": "Wainberg et al., NAPOLI 3: NALIRIFOX, Lancet",
+   "date": "2023.09.11",
+   "url": "https://doi.org/10.1016/S0140-6736(23)01366-1"
+  },
+  {
+   "name": "Google Patents WO2022026892A1 (Tango PRMT5 compounds)",
+   "date": "2026.12.09",
+   "url": "https://patents.google.com/patent/WO2022026892A1/en"
+  },
+  {
+   "name": "Google Patents US11999727B2 (estimated expiry 30 Jul 2041)",
+   "date": "2026.12.09",
+   "url": "https://patents.google.com/patent/US11999727B2/en"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data)",
+   "date": "2026.12.08",
+   "url": "https://stockanalysis.com/stocks/tngx/forecast/"
+  },
+  {
+   "name": "Intellectia: Wolfe Research raises vopimetostat peak-sales estimate (secondary)",
+   "date": "2026.06.08",
+   "url": "https://intellectia.ai/news/stock/tango-therapeutics-raises-drug-sales-estimate-to-26-billion"
+  },
+  {
+   "name": "S&P Global: consensus forecasts for Tango's oncology programme (search snippet only; page refused access)",
+   "date": "2026.06.15",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/06/positive-trial-data-lifts-forecasts-for-tango-therapeutics-oncology-program"
+  },
+  {
+   "name": "BioPharma Dive: Tango combination data and share reaction",
+   "date": "2026.06.08",
+   "url": "https://www.biopharmadive.com/news/tango-pancreatic-cancer-data-vopimetostat-daraxonrasib/822221"
+  },
+  {
+   "name": "IBTimes: Tango shares fall after ESMO update (secondary)",
+   "date": "2026.10.24",
+   "url": "https://ibtimes.com.au/tango-therapeutics-shares-fall-pancreatic-cancer-data-1877298"
+  },
+  {
+   "name": "RTTNews: Tango shares fall 17% after Q1 results (secondary)",
+   "date": "2026.05.15",
+   "url": "https://www.rttnews.com/3652922/tango-therapeutics-shares-fall-17.aspx"
+  },
+  {
+   "name": "BMS 8-K: agreement to acquire Mirati (CVR tied to MRTX1719, now navlimetostat)",
+   "date": "2023.10.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1576263/000119312523253090/d558787d8k.htm"
+  }
+ ],
+ "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances; drugs, trials, regulatory and patents; market and competitors) compiled that day from SEC filings and XBRL data, company releases, ClinicalTrials.gov, PubMed, Google Patents and the tracker's Revolution Medicines record; trade press, aggregator pages and transcripts are secondary and marked so. The session's web-search allowance ran short, so some gaps below could not be closed. This record replaces the quick first-pass row, whose inputs were not reused. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12% for a clinical-stage company, tax 21%): vopimetostat with daraxonrasib in first-line MTAP-deleted pancreatic cancer -$46M (no positive value, so no share of the total); drugs -$46M; plus cash $977.5M = equity $931M; $4.90 per diluted share (189.87M), -80.4% against $25.00. After costs $1.37 (-94.5%; present value of the spending $881M, raise $290M = 59.1M new shares, counted at the model value of $4.90). Stress test $5.15 (-79.4%), higher than the model value because the stress test drops the Phase 2 line together with its cost; stress test after costs $0.91 (-96.4%, with about $160M of development on that line taken off). At the 8 Dec 2026 close of $26.00 the gaps are -81.1% and -94.7%. The build reports the gap as below -75% and asks for a check of the inputs: the inputs were set from the evidence, not toward the price, and the gap is the result. Why the only line is negative: the Phase 3 has not started, so the line carries Phase 2 odds (25%: 28% for the Phase 3 readout x 88% for approval after it) against a $300M trial programme that the engine charges at a 68% weight. With approval certain it is worth $219M, and it breaks even at about 52% odds, so it is positive on its own economics; once the Phase 3 is running and the line is re-staged it would carry Phase 3 odds. Sensitivities (value per share, then after costs): approval 35% or 15%: $4.98 / $1.43 or $4.83 / $1.30; approval certain $6.30 / $2.57; a positive Phase 3 readout (approval 89%) $6.04 / $2.34; Phase 3 fails (0%, with the cost the engine still charges) $4.71 / $1.21; launch a year later (2032.0) $4.85 / $1.32; margin 53% or 37%: $5.01 / $1.46 or $4.80 / $1.28; peak at half ($250M) $4.60 / $1.12; at the commercial checker's $600M $5.02 / $1.47; at $810M (the company's 40% deletion rate) $5.28 / $1.68; at $1.1B (the unverified Visible Alpha figure used as a peak) $5.62 / $1.98; at Wolfe Research's $2.6B $7.43 / $3.58; at the first-pass row's unverified $3.1B $8.03 / $4.13; exclusivity two years shorter (2039.6, about when a Medicare price could apply) $4.81 / $1.29; a term extension to 2044.5 $5.00 / $1.45; development $115M higher if daraxonrasib has to be bought for the trial $4.58 a share; the cost block without stock compensation ($160M a year, same raise) $2.07 after costs. There is no second line, royalty line or partner rate to vary. The $25.00 price equals the model value at about $17.2B of peak sales on this line and the value after costs at about $21.1B; the mean target of $48.20 needs about $37.4B on the 194.05M shares diluted at that price. Each $100M of peak sales is worth about $0.12 a share. Choices: one line only. Vopimetostat in lung cancer and other MTAP-deleted tumours has no line: no lung results have been released (data and a lung strategy are due in January 2027 and are not anticipated here), the 49% response rate in a 13-tumour cohort (41 or 37 patients, the sources differ; confirmation not stated) has no registration plan behind it, and BMS is already in a 590-patient first-line lung Phase 2/3; its cost is in the spending. TNG456 has no line: in Phase 1/2 since May 2025 (Fast Track; orphan designation in malignant glioma), with no data until January 2027; its cost is in the spending. The zoldonrasib and ERAS-0015 combinations have no line (no pivotal plan; ERAS-0015 enrolment began in November 2026). TNG260 (CoREST inhibitor, on the New mechanisms list) has no line: the company deprioritised it in May 2026 for limited clinical benefit, its trial is being shut down and the company's trial page lists it as discontinued, although the registry still shows the trial as active, not recruiting (NCT05887492). TNG462 on the registry is vopimetostat under its code name (NCT05732831 for monotherapy, NCT06922591 for the RAS combinations; the New mechanisms list counts it twice). S095035 is Servier's MAT2A inhibitor, tested alone and with TNG462 in a Servier-sponsored Phase 1/2 (NCT06188702, 61 patients, completion 1 May 2027) in which Tango is listed only as a collaborator; no results and no terms are disclosed, Tango's filings name Servier only as a competitor, and it carries no value here. TNG961 (HBS1L degrader, IND-ready) is not being advanced; TNG908 and TNG348 were stopped in 2024. Gilead's licensed programmes are described under other assets. Patients, for setting this record beside other MTAP records (my figures, with sources): pancreatic cancer, US: 67,530 diagnoses expected in 2026 (American Cancer Society), about 30,000 treated in first line for metastatic disease (the tracker's RVMD record); MTAP deletion 21.7% of pancreatic ductal adenocarcinoma (Foundation Medicine, US), 24% (BostonGene), 28.0% (8,834 Japanese patients) and 18.4% of pancreatic cancers (Japan C-CAT); I use 25%, and the company's ~40% only as a sensitivity; RAS-mutant in more than 90% of MTAP-deleted cases (10-K); sequencing in 51.2% of US metastatic patients diagnosed 2018 to 2022, rising to 62.2% for 2022 diagnoses (JAMA Netw Open 2026); I use 65% in the US and 40% elsewhere. Outside the US: 112,452 pancreatic cancer diagnoses in Japan, Germany, France, Italy and the UK in 2022 (World Cancer Research Fund); EU-27 total not found. Lung cancer (no line): MTAP deletion about 15% of non-small cell lung cancer (company) and 14.3% of lung cancer (C-CAT); sequencing in 61.4% of advanced patients. Glioblastoma (no line): about 7,000 US patients a year in Tango's addressable count, deletion about 45% (company). The Revolution Medicines record's figures (30,000 first-line patients; daraxonrasib at $39,800 list and about $29,000 net a month) are used, not contradicted. Conflicts settled cautiously: the Gilead licence count (four, on the FY2024 10-K statement; the FY2025 note names two fee-bearing licences); orphan designation in pancreatic cancer (in the FY2024 release, and confirmed in the FY2025 10-K by the second check); the TNG260 progression-free survival in five patients (27 weeks in the release, 29 in a summary of the 10-K); the histology-selective cohort size (41 or 37). Remaining development cost, my estimate, since the company gives no split: Phase 3 about 480 patients (a secondary source gives 484) x about $310,000 all-in (global sites, comparator chemotherapy, imaging, survival follow-up) = about $150M; the rest of the Phase 1/2 about $30M; a companion test for the deletion about $15M; manufacturing, validation and the NDA about $45M; staff allocated to the line about $15M a year for about 3.75 years = about $55M (to the first draft's mid-2030 launch; the second check kept the total when it moved the launch to 2031.0); about $300M in all, against vopimetostat's direct spending of $19.7M in Q3 2026, of which only part is pancreatic. If daraxonrasib has to be bought at list for the Phase 3 arm (about 240 patients x 12 months x $39,800), the cost would rise by about $115M (the odds checker's sum); that is not counted, and it is the main way the $300M could be too low (value $4.58 a share). Stock compensation is counted as a cost in the yearly spending and left out of the cash need behind the raise. Cash is the 30 Sep 2026 figure. Share moves: 8 Jun 2026 +53% with the first combination data, followed by the $690M offering at $30.00; 15 May 2026 -17% after the company put its monotherapy pivotal plan under review; 23 Oct 2026 -16% on the ESMO update and the workforce cut (press accounts cite profit-taking and the Phase 3 being more than a year away); 5 Mar 2026 +36% with the FY2025 results and the Erasca supply agreement (ties are inferred from dates). The 52-week range to 25 Nov 2026 is $8.30 to $34.39 (intraday); the shares closed at $26.00 on 8 Dec 2026 (Yahoo daily closes). Not found, and it matters: the Phase 3 size, registry record, FDA agreement and daraxonrasib supply terms; the NDA date; which patent claims vopimetostat; the companion test; confirmed responses after the cut in the company's own data; serious adverse events; spending guidance and post-cut headcount; the cost of the October 2026 cut; the Gilead programmes' targets; Servier's results; sales of comparable pancreatic and lung drugs other than Rasonque's first quarter; any analyst sales estimate from an opened, dated source other than Wolfe's. Second check, 9 Dec 2026: two independent reviewers went through the draft, one on the commercial case and one on odds, timing, costs and facts. Changes: approval odds cut from 30% to 25% (30% would have put the line at the top of the tracker's Phase 2 cancer lines, ORIC's enozertinib, with a registrational design aligned with the FDA, is at 25%, and this trial has no agreed design, no assured supply of the partner drug and only two first-line patients; the adjustment list now sums to 25% from the 25% base and adds the risk that daraxonrasib becomes a first-line standard before a trial against chemotherapy reads out); the next catalyst redefined from the Phase 3 start (75%), which is not a decisive event, to the Phase 3 primary readout at 28%, with 88% for approval after it (28% x 88% = 25%); launch moved from mid-2030 to the start of 2031, because BMS's 470-patient first-line trial takes from October 2025 to May 2029 to its primary completion and the draft's timeline was quick; the cost block's end moved with it from mid-2032 to the start of 2033 (launch plus two years), the yearly $200M kept; and the raise rebuilt on a cash basis from $430M to $290M (stock compensation, about $40M a year inside the $200M, taken out of the cash need; interest income still left out, as in the RLAY and IAM records). Corrected: 11 of the 18 responses were confirmed at the cut, not half; 3 of the 22 patients had the 250 mg dose that was not taken forward, so 19 were at the chosen dose; the exposure claim and the six-month progression-free figure come from a trade report of the poster, not the company, and are now attributed; the rival's 470 patients rest on the registry status and an enrolment that may be an estimate, and its year-and-a-half lead is an inference; accelerated approval in second line was the chief executive's word, while the release says only that the company will discuss an approval; the Gilead count is four licensed programmes on the FY2024 10-K, with $38.2M of licence fees by the end of 2024, of which the FY2025 note itemises two; second line is kept out of the peak for the stronger reason that the combination study excludes patients who have had a RAS inhibitor, which most second-line patients will have once daraxonrasib is used first; the value after costs is no longer presented as helped by the raise, and counts the raise at the model value; and the $2.59 after costs without stock compensation is replaced, because it lowered the yearly cost but kept the raise that counted stock compensation as cash (with the raise cut to match, about $200M, the figure is $2.11 on the draft's inputs; on the final inputs, whose raise is already in cash, it is $2.07). Both reviewers kept the grades (long-term assets Unproven, pipeline promise Early signal) and the read, Not cheap on closer look. The first draft's values were $5.00 a share (-80.0%), $1.99 after costs, $5.15 in the stress test and $1.44 in the stress test after costs; the final values are $4.90 (-80.4%), $1.37, $5.15 and $0.91. The after-costs figure falls most because the smaller raise is counted at the model value, which is well above the value after costs before any raise. Not taken: the commercial checker's $600M peak on a net price of $20,000 a month, because his source is a list price at launch of another company's medicine, which does not establish a net price for an add-on pill ($5.02 a share, $1.47 after costs, given as the high case); a patent term extension to about 2044.5, which the tracker does not assume ($5.00 a share); and buying the partner drug for the trial (about $115M more), named as the main way the development cost is too low but not added. New since the draft: nothing that changes an input; the Phase 3 was still not on the registry on 9 Dec 2026. Checked again when the changes were applied: the 23 Oct 2026 data release (11 confirmed and 7 unconfirmed responses, 19 of the 22 at 200 mg, no exposure claim, no six-month progression-free figure and no use of the word accelerated); the registry entry of the combination study (the arms with a RAS inhibitor exclude prior RAS-targeted therapy); the registry entry of BMS's first-line trial (470, active and not recruiting, October 2025 to May 2029); the FY2025 10-K (orphan designation in pancreatic cancer and soft tissue sarcoma); and the FY2024 10-K (four Gilead programmes licensed, $38.2M of licence fees). Not re-checked: the chief executive's remark on accelerated approval, which rests on the odds checker's reading; the FDA's orphan database, which refused a scripted search; the patent expiry, which is Google Patents' estimate; and the IDEAYA record, which was not available, so the patient figures by tumour are kept above for a later side-by-side. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $1.69 to $1.37 and the stress test after costs from $1.12 to $0.91. No input changed.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The market value of $4,236M (169.46M shares at $25.00) less $977.5M of cash and no debt means the market pays about $3.26B for the drugs ($3.39B with the pre-funded warrants), almost all of it for vopimetostat. The shares rose from a close of $8.86 at the end of 2025 to $32.90 on 15 Jun 2026 on the first combination data (Yahoo closes), and the company sold $690M of stock at $30.00 in June; at $25.00 they are below that offering price. The model values the first-line pancreatic line at -$46M, because the Phase 3 has not started and its cost weighs on a 25% chance of approval (28% for the Phase 3 readout x 88% for approval after it), so the shares are worth $4.90 per diluted share (-80%) and $1.37 after overhead and the raise the launch needs. Even with approval certain the line is worth $219M and the shares $6.30. On these odds the price needs about $17.2B of peak sales, and the mean analyst target of $48.20 about $37.4B; the analysts' case rests on a broader drug (lung, other tumours, later lines, higher odds), for which there are no controlled data yet.",
+  "marketFears": [
+   "The Phase 3 has not started, and Tango has no assured supply of daraxonrasib, a drug owned by another company",
+   "BMS's navlimetostat is ahead in the same first-line patients (about a year and a half, my inference from the registry) and is also being tested with daraxonrasib",
+   "The single-arm data are small (22 patients, 19 at the chosen dose), with 11 of the 18 responses confirmed at the cut, and the response rate fell from 92% to 82%",
+   "Vopimetostat alone was not strong enough in pancreatic cancer to keep the monotherapy pivotal plan",
+   "Management turnover, a 14% staff cut and no runway year since the June 2026 raise",
+   "A second branded pill on top of a $39,800-a-month drug may face price resistance"
+  ],
+  "closesGap": [
+   {
+    "event": "Lung monotherapy data and lung strategy (guided, January 2027)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "TNG456 first data (guided, January 2027)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "Year-end results: cash, Phase 3 size and daraxonrasib supply (estimated)",
+    "date": "2027-03-05"
+   },
+   {
+    "event": "First-line Phase 3 starts with supply secured (guided, first half of 2027)",
+    "date": "2027-04-15"
+   },
+   {
+    "event": "FDA view on a second-line filing (not dated; my estimate 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Longer follow-up of the Phase 1/2 pancreatic cohort (registry primary completion June 2027; data not guided)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "First-line Phase 3 primary readout (my estimate, late 2029 at the earliest; the next decisive event, 28%)",
+    "date": "2029-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Supply of daraxonrasib is not secured and the Phase 3 slips or changes design; a launch a year later (2032.0) takes the value to $4.85 a share ($1.32 after costs).",
+   "BMS's navlimetostat is approved first and takes most first-line MTAP-deleted patients; at half my peak ($250M) the value is $4.60 ($1.12 after costs).",
+   "The Phase 3 fails: the value is $4.71 ($1.21 after costs), with the cash then spent on lung and TNG456.",
+   "A raise of about $290M before the launch (11.6M shares at $25.00, 6.8% of the basic count; the tracker counts it at the model value of $4.90 a share, 59.1M new shares), more if the company keeps spending on lung, TNG456 and new combinations at today's pace or has to buy daraxonrasib for the trial (about $115M).",
+   "The lung data in January 2027 disappoint and the company spends heavily to catch BMS in lung anyway."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $977.5M at 30 Sep 2026, with no debt. Operating cash use was $120.4M in nine months ($37.1M in Q3, after $7.2M of interest income); Q3 operating expense was $78.1M, including $24.9M of stock compensation, much of it from award changes for departed executives. The company raised $690M gross ($651.4M net) at $30.00 in June 2026 and $225M at $8.66 in October 2025, sold $64.4M through the at-the-market programme in Q1 2026, and has $400.0M of at-the-market capacity. It gave no runway year after the raise. On the costs assumed here, in cash (spending of $200M a year less about $40M of stock compensation, to the start of 2033, plus $300M to develop the modelled line, less about $32M of early launch profit), it needs about $1,268M against $977.5M: a gap of about $290M, or 11.6M shares at $25.00 (6.8% of the basic count), probably raised before the readout; the cash lasts to about the end of 2030 on this schedule. The value after costs counts those shares at the model value of $4.90, 59.1M new shares, and is $1.37.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The market pays about $3.26B above cash for the drugs; the model values them at -$46M, so the equity is $931M, or $4.90 per diluted share (189.87M shares), -80% against the $25.00 price. After $200M a year of overhead, unmodelled research and pre-launch selling cost to the start of 2033 and a $290M raise it is $1.37 (-95%), with the new shares counted at the model value; the stress test gives $5.15 (-79%) and $0.91 after costs (-96%). At the 8 Dec 2026 close of $26.00 the gaps are -81% and -95%. With the Phase 3 certain to succeed the value is $6.30; at Wolfe Research's $2.6B peak it is $7.43; at the unverified $3.1B it is $8.03. The price needs about $17.2B of peak sales on this line at these odds (25%: 28% for the Phase 3 readout x 88% for approval after it). The data are striking, the target is real and the company has the cash to start the trial, so this is a read on price, not on the science: the market is paying for a multi-tumour franchise and a high chance of success that 22 uncontrolled patients, a trial not yet started and a partner drug not yet secured do not yet support on this model."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "vopimetostat (TNG462), MTA-cooperative PRMT5 inhibitor, with daraxonrasib in first-line MTAP-deleted pancreatic cancer",
+  "reason": "Vopimetostat is wholly owned, with no royalties owed, patents to about 2041 and a mechanism that spares normal cells, and its combination with an approved RAS drug produced an 82% response rate in 22 previously treated patients (19 at the dose taken forward; 11 of the 18 responses confirmed at the cut). But there is no randomized result, the Phase 3 has not started, the regimen depends on a drug Tango does not own or control, BMS is ahead in the same patients, and the lung and brain-tumour uses have no data yet. Graded Unproven until a randomized trial reads out; a clear Phase 3 win with secured supply would argue for Solid.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "Revolution Medicines does not supply daraxonrasib for the Phase 3, or a later partner drug changes the regimen",
+   "BMS's navlimetostat, with chemotherapy or with daraxonrasib, is approved first in MTAP-deleted pancreatic and lung cancer",
+   "A Medicare negotiated price from about 2040 and no patent term extension, if the composition-of-matter patent is the 2041 family"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both reviewers: there is no randomized result, the Phase 3 has not started and is not on the registry (9 Dec 2026), and the regimen depends on a drug Tango does not own. The second check confirmed orphan designation in pancreatic cancer in the FY2025 10-K and kept exclusivity at about 2041.6 with no term extension assumed (up to about three years is possible). It corrected the description of the data (11 of 18 responses confirmed at the cut; 19 of the 22 patients at the chosen dose) and moved the Medicare price date to about 2040 with the later launch."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 200,
+  "annualBasis": "My estimate; the company gives no cost guidance. General and administrative cost: $10.5M in cash in Q3 2026 ($29.2M less $18.7M of stock compensation, swollen by award changes for two departed executives), about $42M a year, plus about $20M a year of ordinary stock compensation, a midpoint between the first quarter of 2026 ($6.9M, about $28M a year, before the departures) and 2025 ($11.1M) = about $60M, with the commercial head already hired. Research that belongs to no modelled drug: R&D ran at $48.9M in Q3 2026, about $196M a year including $25M of stock compensation. Taken out because the model charges it to the pancreatic line: about $48M a year of vopimetostat's direct pancreatic work (of $79M a year direct) and about $15M a year of staff, leaving about $133M. The October 2026 cut (about 14% of staff, mostly research, and most discovery work) I assume saves about $21M a year: about $8M of research staff, about $7M of discovery spending and about $6M from winding down TNG260. TNG456's growing trial and the lung, ERAS-0015, zoldonrasib and MTAP-normal studies add about $10M. Result about $120M a year (TNG456, vopimetostat outside first-line pancreatic cancer, remaining R&D staff and about $20M of facilities), of which about $20M is stock compensation. Selling cost before launch: about $110M from 2028 to the 2031 launch (my estimate; no budget given), spread over the 6.25 years to 2033.0 = about $18M a year. Total $60M + $120M + $18M = about $198M, entered as $200M a year (the second check kept it). Cross-check: with the pancreatic line's $300M of development spread to its 2031.0 launch (about $71M a year) the modelled total is about $271M a year, against about $256M a year at the Q3 2026 rate without the one-off award charges ($312M less about $56M), plus about $45M a year as the Phase 3 ramps, less the $21M the cut saves. Stock compensation (about $40M a year in this figure) is counted as a cost here, as in the other records, and left out of the cash need behind the raise; with the cost block at $160M a year and the same raise the value after costs would be $2.07 rather than $1.37. The development of the modelled line is charged by the model and is not in this figure.",
+  "untilYear": 2033.0,
+  "untilBasis": "The only modelled line launches at the start of 2031 (Phase 3 start in the first half of 2027, readout about late 2029, filing about the turn of 2030, priority review), and the tracker charges corporate cost for two years after a first launch, until sales cover it: 2033.0. Modelled sales by then are about $14M in 2031 and $108M in 2032, so the company would still not cover its costs on these inputs. The company sells no drug, so the clinical-stage rule applies. The second check moved this from 2032.5 with the launch.",
+  "raiseUSDm": 290,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to 2033.0 (6.25 years), my estimates, rebuilt by the second check on a cash basis. What the yearly $200M contains: general cost of about $60M (about $20M of it stock compensation), research outside the modelled line of about $120M (about $20M of it stock compensation) and pre-launch selling cost of about $18M; so about $40M a year is stock compensation, which is not cash. Start: $977.5M (no debt, no committed inflows: no Gilead milestone has a stated amount or date). Out: spending in cash $160M a year ($200M less $40M of stock compensation) x 6.25 = $1,000M; development of the pancreatic line the model charges, in full because the company pays it while the trial runs, $300M; no committed capital spending found (capital spending was $55K in nine months). In: launch profit before 2033.0 at the engine's stepped margin, counted in full: 2031 $14M x 45% x 0.4 = about $2.5M and 2032 $108M x 45% x 0.6 = about $29.2M, about $32M in all. Need $1,000M + $300M - $32M = $1,268M against $977.5M: a shortfall of about $291M, entered as $290M (rounded to $10M), which would be 11.6M new shares at $25.00 (6.8% of the 169.46M basic). The tracker counts the new shares at the model value of $4.90 a share, because that is below the share price: 59.1M new shares, 31% more than today's diluted count; the first draft had $430M, with stock compensation counted as cash. On this schedule the cash runs out about the end of 2030. Interest income (about $29M a year at the Q3 rate, falling as cash is spent) is not counted, following the RLAY and IAM records, which leave it out (ORIC has no cost block); counting it would lower the raise. If the Phase 3 fails, the pancreatic spending stops and the raise would be smaller; if daraxonrasib has to be bought for the trial, it would be about $115M larger. A larger raise is not the cautious choice here: the shares are counted at the $4.90 model value, well above the value after costs before any raise ($0.26), so each extra dollar raised lifts the per-share figure after costs.",
+  "_checkNote": "The second check kept the $200M a year, which both reviewers found plausible, and said that its $20M of general stock compensation is a midpoint between the 2026 and 2025 rates. It moved the end of the block from mid-2032 to the start of 2033 with the later launch, and rebuilt the raise on a cash basis: the draft counted about $40M a year of stock compensation as cash, so the raise falls from $430M to $290M (interest income still left out, as in the RLAY and IAM records). It replaced the draft's $2.59 without stock compensation, which cut the yearly cost but kept a raise built with stock compensation as cash (with the raise cut to match, about $200M, the figure is $2.11), and states the value after costs with the new shares counted at the model value ($1.37)."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "vopimetostat-daraxonrasib-1l-mtap-pdac",
+  "drug": "vopimetostat (with daraxonrasib)",
+  "indication": "First-line metastatic MTAP-deleted pancreatic ductal adenocarcinoma, with daraxonrasib",
+  "evidence": "In the Phase 1/2 trial (NCT06922591), 18 of 22 evaluable previously treated patients responded (82%; 19 of the 22 at the 200 mg dose taken forward; 11 confirmed at the 20 Aug 2026 cut, the other 7 confirmed later according to the company), all had disease control and 88% were free of progression at nine months, with a median follow-up of 7.1 months. There is no control arm and only two first-line patients.",
+  "vsStandard": "No head-to-head data. Daraxonrasib alone gave a 31.6% response rate and a median of 7.2 months without progression in previously treated patients in its Phase 3, and vopimetostat alone 25% in second line; first-line chemotherapy gives 23% to 32% response rates and 5.5 to 6.4 months without progression in its own trials. The combination's figures are well above these, but across trials, in few patients and in later lines than the planned trial.",
+  "mechanism": "MTA-cooperative PRMT5 inhibition is new: no drug of the class is approved. BMS's Phase 2/3 shows it is taken seriously; Amgen stopped its drug in April 2026 without giving a reason. RAS(ON) inhibition is validated by daraxonrasib's survival benefit.",
+  "path": "A global randomized Phase 3 against chemotherapy in first line, dual primary endpoints response rate and progression-free survival, planned after FDA interactions to start in the first half of 2027; not on the registry (checked 9 Dec 2026), size not disclosed, no statement that the FDA agreed the design, and daraxonrasib supply not assured. Its primary readout, about late 2029 at the earliest, is the next decisive event (28%; approval after it 88%; 28% x 88% = 25%). The company will discuss with regulators an approval in second line (accelerated approval was the chief executive's word), but the study excludes patients who have had a RAS inhibitor. Graded Early signal: the definition of Strong signal needs controlled data or a pivotal trial with an agreed design, and neither exists; a Phase 3 under way with supply secured and longer follow-up holding would argue for Strong signal.",
+  "risk": "The trial depends on a rival company's drug, must show benefit in first line where the evidence is thin, and may not isolate what vopimetostat adds; BMS is ahead, by my inference about a year and a half.",
+  "provesIt": {
+   "event": "First-line Phase 3 primary readout (my estimate, late 2029 at the earliest); before it, the trial start with daraxonrasib supply secured (guided, first half of 2027)",
+   "date": "2029-12-31"
+  },
+  "_checkNote": "Kept at Early signal by both reviewers: the evidence is 22 uncontrolled, previously treated patients, 19 of them at the chosen dose, with 11 of 18 responses confirmed at the cut, and the pivotal trial has not started. The second check redefined the next decisive event as the Phase 3 primary readout (28%, then 88% for approval, 25% in all) in place of the trial start, and confirmed at the registry that the combination study excludes patients who have had a RAS inhibitor, which limits any second-line use."
+ }
+}

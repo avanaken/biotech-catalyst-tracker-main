@@ -1,0 +1,740 @@
+{
+ "ticker": "BLSM",
+ "name": "BlossomHill Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Diego, California",
+ "website": "https://www.bhtherapeutics.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. BlossomHill's shares began trading on the Nasdaq Global Select Market on 7 Aug 2026 (prospectus dated 7 Aug 2026); the offering closed on 10 Aug 2026. The EDGAR filing list read on 9 Dec 2026 shows Schedules 13D from Cormorant (11.79%) and OrbiMed (8.9%), which were holders before the listing, and Schedules 13G; no shelf registration, at-the-market programme or financing since the offering. No other company holds rights in any BlossomHill drug: every programme was discovered in-house and there are no in-licences. The chief medical officer resigned on 3 Dec 2026, effective 6 Jan 2027, to join Eli Lilly (8-K, 7 Dec 2026; the filing gave no new timing for SOLARA-2 or for data); the head of regulatory affairs was promoted to chief development officer and a senior vice president of business development joined. An emerging growth and smaller reporting company.",
+ "profile": "clinical_stage",
+ "oneLiner": "BlossomHill develops BH-30643, an oral EGFR pill designed to work against the C797S mutation that makes lung cancers resistant to osimertinib: 18 of 40 patients responded, 16 of them confirmed (40%), the FDA agreed the dose in October 2026, and a single-arm registrational stage of about 150 patients starts in the first quarter of 2027.",
+ "whyOnList": "Researched on 9 Dec 2026 because its leukaemia drug BH-30236, a CLK inhibitor, is on the New mechanisms tab's registry scan; the record replaces the quick first-pass row. At $14.58 the market cap is $463M, about $238M above cash of $225M, for one lung-cancer pill with single-arm Phase 1 data, a leukaemia pill in dose escalation and a pan-KRAS drug not yet given to a person. The model values BH-30643 in C797S lung cancer at -$43M and BH-30236 at -$18M, which with the cash gives $5.07 per diluted share (-65%), or $2.37 after overhead and the equity a late-2030 launch needs. On independent patient counts the C797S use supports about $130M of peak sales; the price equals the model value only at about $3.1B, and at about $550M even if approval were certain. The next 18 months turn on how long responses last (an update guided for the first half of 2027), the progress of SOLARA-2 and a raise before the cash runs out in the second quarter of 2028.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Haematology"
+ ],
+ "market": {
+  "price": 14.58,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 463.4,
+  "sharesBasicM": 31.78,
+  "sharesDilutedM": 32.41,
+  "sharesNote": "Basic: 31,784,909 shares of common stock at 10 Nov 2026 (cover of the Q3 10-Q), one class, no ADSs; no shares issued since (no S-3, 424B or share-issuing 8-K on EDGAR to 9 Dec 2026). The count includes 200,156 early-exercised shares still subject to repurchase. $14.58 x 31.78M = $463M. No warrants, pre-funded warrants, convertibles, restricted or performance stock units (Q3 10-Q). Diluted adds the 2,832,242 options outstanding at 30 Sep 2026 by the treasury-stock method; the 10-Q gives no average exercise price, so the split is an estimate from the prospectus (my arithmetic): 901,079 older options at about $5.26 (the 31 Dec 2025 average, less exercises and forfeitures) add 576,000 net shares; 386,564 granted before the listing in 2026, taken at $12.78 (the average of the 339,502 granted after 31 Mar 2026; about 47,000 granted in the first quarter are at an unknown price), add 48,000; the 1,544,599 granted at the listing at $16.00 are out of the money. Diluted = 31.78 + 0.62 = 32.41M; with every option counted in full it would be 34.62M. At the mean analyst target of $35.40 the same method gives 1.86M net shares and about 33.65M diluted. The lock-up on holders from before the listing runs through 2 Feb 2027: about 21.27M shares (21,249,872 held before the offering on a converted basis plus 18,805 options exercised in Q3), about 67% of the basic count, may then be sold, less any shares directed-programme buyers already hold freely (my arithmetic; holders that also bought in the offering are not separated).",
+  "cashUSDm": 224.9,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported: cash and cash equivalents of $224.905M at 30 Sep 2026 (Q3 10-Q), of which $220.6M in money market funds; no marketable securities and no restricted cash shown (the $0.9M lease deposit sits in other assets and is left out). No financing or large payment after that date, so no pro forma adjustment: the share count above already includes the 10.52M shares of the August 2026 listing, whose net proceeds of about $151.6M are in the reported cash. About $14M will have been used between 30 Sep and the 25 Nov 2026 price date at the Q3 rate; the model does not deduct it, as in the other records.",
+  "debtUSDm": 0,
+  "debtNote": "No notes, loans, convertible debt, royalty financing or equipment financing at 30 Sep 2026 (Q3 10-Q). The $23.1M that some data pages show as debt is the operating lease liability for the San Diego laboratory (current $1.2M plus non-current $21.9M; remaining payments $37.9M to June 2035), which the tracker leaves out of debt. The $1.9M early-exercise liability is reclassified to equity as shares vest and is not debt. Nothing is owed to licensors, former owners or universities: the drugs were discovered in-house and there are no in-licences (prospectus, Q3 10-Q).",
+  "quarterlyOpexUSDm": 25.5,
+  "runwayGuidance": "Q3 10-Q and Q3 release (12 Nov 2026): cash is expected to fund planned operations into the second quarter of 2028 (the prospectus of 7 Aug 2026 said into the first quarter of 2028). Operating cash use was $66.4M in the nine months to 30 Sep 2026, about $22.2M in Q3; Q3 operating expenses were $25.5M (R&D $21.9M, G&A $3.6M), including $1.2M of stock compensation. No dollar guidance for spending; the filings say expenses will rise. The runway statement implies about $140M a year of net cash use from October 2026 (my arithmetic: $224.9M over about 1.6 years).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 35.4,
+  "analystRatingSummary": "5 analysts (stockanalysis.com, S&P Global and TipRanks data, page dated 8 Dec 2026; secondary): 4 Strong Buy, 1 Buy; mean target $35.40, median $35, range $30 to $40. Named: LifeSci Capital $32 (8 Dec 2026), Guggenheim $40 (19 Nov 2026), H.C. Wainwright $35 (16 Nov 2026), Leerink Partners $40 (21 Sep 2026), J.P. Morgan no target shown (10 Nov 2026); all five were underwriters of the listing. Other aggregators (Chartmill, MarketBeat) seen only in search summaries give $35.00 to $37.49. No published peak-sales figure or revenue forecast was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. BH-501284, an oral pan-KRAS inhibitor, has not been given to a person (IND planned for Q1 2027) and gets no line; its cost is in the spending estimate. BH-501242, a second pan-KRAS compound shown at AACR in April 2026, is not named in later filings. The tracker gives no value to the macrocycle discovery platform as such. The Foundation Medicine companion-diagnostic collaboration (October 2026) has no disclosed terms and brings no payments. Tax: federal net operating losses of about $72.3M (no expiry, usable against 80% of taxable income), state losses of about $23.5M, federal research credits of about $4.8M and state research credits of about $2.6M at 31 Dec 2025 (prospectus); no Section 382 study has been done. The engine taxes every drug's profit at 21% and does not value tax losses or credits, so they are unvalued upside. No royalty interests, listed stakes or priority review vouchers.",
+ "thesis": {
+  "bull": [
+   "No targeted drug is approved for lung cancers that develop the C797S mutation after osimertinib; BH-30643 shrank tumours by at least 30% in 18 of 40 such patients, 16 of them confirmed (40%), in 53% of those not yet given chemotherapy, with disease control in 88% and 63% still on treatment at a median follow-up of 6.9 months.",
+   "Tolerability so far compares well with HS-10504, the C797S pill with the nearest data (dose reductions 42.9%): treatment-related discontinuation 3% and dose reduction 9% across 174 patients at 40 to 60 mg twice daily, and side effects typical of wild-type EGFR blockade (rash, diarrhoea) mostly Grade 1. It is designed to enter the brain, and 53% of the C797S patients had a history of brain metastases.",
+   "The FDA granted Fast Track in August 2026 and agreed 50 mg twice daily as the Phase 2 dose in October 2026; SOLARA-2, about 150 patients with a response-rate endpoint read centrally, starts in the first quarter of 2027 with registrational intent, and Foundation Medicine is building the companion test.",
+   "Wholly owned worldwide with nothing owed to licensors, $225M of cash and no debt; the same pill covers classical, atypical, exon 20 and T790M mutations, with 78% responses in 27 untreated patients, uses the model does not count.",
+   "A second new mechanism (BH-30236, a CLK inhibitor with orphan designation in AML) and a pan-KRAS drug entering the clinic in 2027 give two further options."
+  ],
+  "bear": [
+   "The group is small on independent counts: the mutation was found in blood tests in 6% (7 of 109) of patients progressing on first-line osimertinib in FLAURA, and in FLAURA2's final analysis in 11% after osimertinib alone and 5% after osimertinib with chemotherapy, against the company's 13% and 3,200 US patients a year. On the tracker's count of patients progressing on a third-generation pill I estimate about 680 tested C797S-positive US patients a year, and fewer as first-line combinations spread.",
+   "The response rate does not clearly beat what is approved: amivantamab with chemotherapy gave 64% and 6.3 months without progression in a randomized trial after osimertinib, datopotamab deruxtecan 45% (accelerated approval in June 2025), and HS-10504 (probably Hansoh's; the report does not name the sponsor) reports 50% to 53% and 9.6 months in C797S patients. In patients who had already had chemotherapy BH-30643's rate was 38%.",
+   "No duration of response or progression-free survival has been reported, and the FDA has agreed only the dose, not that a single-arm trial suffices; an accelerated approval would need a confirmatory trial, and Takeda's mobocertinib was withdrawn when its confirmatory trial failed.",
+   "Liver signals: four Grade 4 transaminase rises by 31 Jul 2026 (one serious) and, separately, one patient who stopped treatment for a Grade 3 transaminase rise with Grade 4 bilirubin; treatment-related Grade 3 or worse ALT rises in 7.1% of 196 patients and treatment-related bilirubin rises in 42.5% of the 40 C797S patients (47.4% from any cause across 196), although none met Hy's law.",
+   "The chief medical officer leaves on 6 Jan 2027 as SOLARA-2 starts; the shares fell about a fifth on 7 Dec 2026, the day of both the announcement and updated trial data, and no source gives the cause. Cash lasts into the second quarter of 2028, so a raise is likely before SOLARA-2 reads out, and the active pharmaceutical ingredients of both clinical drugs are made in China."
+  ],
+  "keyDebate": "Is C797S a niche of a few hundred tested US patients a year, in which a 40% confirmed response rate sits level with approved options (my reading, about $130M of worldwide peak sales), or a group of about 3,200 US patients a year with a brain-active, well tolerated pill that later moves into earlier lines (the company's framing)? The model takes the first; the price needs about $3.1B of peak sales on these odds, or about $550M with approval certain."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-14",
+   "windowEnd": "2026-12-14",
+   "dateLabel": "14 Dec 2026 (ASH annual meeting)",
+   "certainty": "fixed",
+   "event": "BH-30236 poster at the ASH annual meeting (publication 5000): target engagement and splicing pharmacodynamics from preclinical and clinical samples; not a new efficacy readout",
+   "assetId": "bh-30236-rr-aml-hr-mds",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Dose-related changes in SRSF splicing in patient samples that line up with the marrow blast reductions, supporting a dose for the expansion.",
+   "sourceUrl": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-announces-upcoming-presentation-bh"
+  },
+  {
+   "date": "2027-01-06",
+   "windowEnd": "2027-01-06",
+   "dateLabel": "6 Jan 2027",
+   "certainty": "fixed",
+   "event": "Chief medical officer leaves for Eli Lilly (resignation effective; he will consult during the transition); search for a successor under way; the 8-K and release gave no new timing for SOLARA-2 or for data",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "A successor with registrational oncology experience named in the first quarter of 2027 and no change to the SOLARA-2 start.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526488908/d181717d8k.htm"
+  },
+  {
+   "date": "2027-02-02",
+   "windowEnd": "2027-02-02",
+   "dateLabel": "2 Feb 2027",
+   "certainty": "fixed",
+   "event": "Lock-up on holders from before the listing ends: about 21.3M shares, about 67% of the basic count (my arithmetic)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "The venture holders (Cormorant, OrbiMed, Vivo) keep their stakes; no block sale below the market.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526458561/blsm-20260930.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "First patient dosed in SOLARA-2, the single-arm registrational Phase 2 part of SOLARA (about 150 patients with C797S after a third-generation EGFR pill, two groups of about 75, 50 mg twice daily, response rate read centrally); not a decisive event",
+   "assetId": "bh-30643-c797s-nsclc",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Dosing starts on time despite the change of chief medical officer, with the registry updated to show the two groups and a target enrolment date.",
+   "sourceUrl": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-announces-outcome-end-phase-1-meeting"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "IND submission for BH-501284, the oral pan-KRAS inhibitor",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "IND cleared within 30 days and first patient dosed in 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526458447/d389211dex991.htm"
+  },
+  {
+   "date": "2027-03-20",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (estimated; first annual report)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and the first 10-K: cash at year end, any spending guidance, and the SOLARA-2 start",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Cash of about $200M at 31 Dec 2026, runway still into the second quarter of 2028 or longer, and a dated plan for the durability update.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526458561/blsm-20260930.htm"
+  },
+  {
+   "date": "2027-06-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (guided; a medical meeting about June is my estimate)",
+   "certainty": "guided",
+   "event": "Updated SOLARA Phase 1 data in C797S-positive patients with the first duration of response and progression-free survival (the next decisive event for the lead line)",
+   "assetId": "bh-30643-c797s-nsclc",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Confirmed response rate of 40% or more in 50 or more patients, median duration of response of at least 7 to 8 months and median progression-free survival of about 9 months or more (level with HS-10504's 9.6 months), with no new Grade 4 liver cases.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526458447/d389211dex991.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (guided; EHA in June is my estimate)",
+   "certainty": "guided",
+   "event": "Updated Phase 1 safety and anti-leukaemic data for BH-30236 alone and with venetoclax in relapsed or refractory AML and higher-risk MDS",
+   "assetId": "bh-30236-rr-aml-hr-mds",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Complete remission (CR or CRh) in 25% or more of 20 or more venetoclax-exposed AML patients on the combination, with durations given, a chosen dose and no new dose-limiting toxicity.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526458561/blsm-20260930.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; no date)",
+   "certainty": "guided",
+   "event": "BH-30236 protocol amendment: myelofibrosis and other myeloproliferative cancers, and a triplet with venetoclax and azacitidine; Phase 1b expansion",
+   "assetId": "bh-30236-rr-aml-hr-mds",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Expansion started at a chosen dose, with an FDA meeting on a registrational design planned.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526340215/d98958d424b4.htm"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided)",
+   "certainty": "guided",
+   "event": "First data from the SOLARA cohort of BH-30643 with carboplatin and pemetrexed, and durability in patients not previously given an EGFR pill (uses the model does not count)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "In untreated classical-mutation patients, confirmed responses near the 78% seen so far with median progression-free survival not reached at a year, and a first-line randomized trial announced with a partner or funding.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526458447/d389211dex991.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "2H 2027 to Q1 2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise or partnership before the cash runs out in the second quarter of 2028 (I assume about $500M of new equity in all before late 2032)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "A partner outside the US paying a large sum up front, or a raise after a good durability update at a price above $14.58.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526458561/blsm-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "bh-30643-c797s-nsclc",
+   "drug": "BH-30643",
+   "brand": "none yet",
+   "codes": "BH-30643",
+   "indication": "Locally advanced or metastatic EGFR-mutant non-small cell lung cancer with the C797S resistance mutation after a third-generation EGFR inhibitor (osimertinib), with or without prior chemotherapy",
+   "modality": "small molecule (oral)",
+   "target": "EGFR (mutant-selective, including C797S and T790M)",
+   "mechanism": "An oral, non-covalent macrocyclic inhibitor of mutant EGFR that the company calls OMNI-EGFR. Because it does not bind covalently to cysteine 797, it still blocks the receptor when C797S removes the anchor that osimertinib needs; it is selective over normal EGFR and HER2 and is designed to enter the brain. Taken twice a day.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1/2 SOLARA (NCT06706076; started January 2025, about 675 patients planned, 43 sites in Asia, Australia and North America). The C797S data come from the Phase 1 escalation and expansion: 40 response-evaluable patients at the WCLC meeting in September 2026 (encore December 2026). The FDA agreed 50 mg twice daily as the Phase 2 dose at an end-of-Phase 1 meeting in October 2026. SOLARA-2, the single-arm Phase 2 part (about 150 patients in two groups of about 75, chemotherapy-naive and chemotherapy-pretreated, response rate by blinded central review), starts in the first quarter of 2027 with registrational intent; the company says it could potentially support an accelerated approval. The stage is entered as Phase 1 because the registrational part has not started and all data are from the Phase 1 portion. The registry shows primary completion on 31 Jan 2029 (estimated) and does not yet describe SOLARA-2.",
+   "designations": "Fast Track (August 2026) for advanced or metastatic EGFR C797S-positive NSCLC after a third-generation EGFR inhibitor. No breakthrough, orphan or priority designation.",
+   "rights": "Wholly owned worldwide; discovered in-house, no in-licence, no royalties or milestones owed to anyone. A companion diagnostic for C797S is being developed with Foundation Medicine (terms not disclosed; my inference is that BlossomHill pays for it). The active ingredient is made by a contract manufacturer in China (prospectus risk factors).",
+   "econType": "owned",
+   "netMarginPct": 32,
+   "econNote": "My estimate. The company has 71 staff, no sales organisation and no partner, and has stated no commercial plan. I assume it sells in the US with a small lung-cancer team and licenses the rest of the world, the basis RLAY's record uses; the alternative of a partner for everything would give a royalty of roughly the mid-teens on all sales and is not modelled. US sales (about 56% of the total on the peak build) at about 45%: the tracker's 55% to 65% for an owned oncology drug assumes sales large enough to carry a field force, and here about $35M a year of selling, medical and market-access cost would sit on about $70M of US sales, plus about 5% cost of goods. Sales outside the US (about 44%) at about 15% through a licensee (royalty and supply margin; the market file gives no royalty rates for the EGFR licences it lists). 0.56 x 45 + 0.44 x 15 = 25.2 + 6.6 = 31.8, entered as 32%. Nothing is owed to licensors. Below ORIC's 51% for enozertinib and RLAY's 42% for zovegalisib, which serve far larger groups of patients. With 8 points more (40%) the value is $5.17 a share and with 8 points less (24%) $4.96.",
+   "peakSalesUSDm": 130,
+   "peakSalesBasis": "My estimate; no published peak-sales figure or revenue forecast was found. US: the tracker's records count about 13,000 US patients a year after osimertinib (SMMT); AVZO's own SEER arithmetic gives about 11,850 who progress on a third-generation pill and are treated again, close to it. ORIC's 25,000 is a count of all EGFR-mutant advanced cases, not of those who progress, so I take 13,000. The commercial reviewer's own build gives 12,000 to 16,000; the company's 3,200 C797S patients assume 13% of about 25,000. Share with C797S: about 6% (7 of 109) in the FLAURA plasma analysis of first-line osimertinib; in FLAURA2's final resistance analysis 11% (16 of 140) on osimertinib alone and 5% (5 of 105) on osimertinib with chemotherapy, in paired blood samples from 245 of 557 patients (poster at the September 2026 World Conference on Lung Cancer, via OncLive; secondary); 10% to 15% in a trade report, 13% by the company. Blood tests miss tumours that shed little DNA, so these are floors; with about half of first-line patients on a combination by the mid-2030s they give about 8% (0.5 x 11% + 0.5 x 5%), and I keep 7%, on the cautious side. Tested at progression: not found for osimertinib; in a German academic series 86% of patients progressing on an earlier EGFR pill were tested for T790M, when the result changed treatment, and community practice tests less, so I take 75% (the Foundation Medicine test would help). 13,000 x 7% x 75% = about 680 tested C797S-positive patients a year. Share given BH-30643 at some point: about 60%, as the only targeted option for the mutation and usable before or after chemotherapy, against amivantamab with chemotherapy (64%, 6.3 months), datopotamab deruxtecan (45%) and later fourth-generation pills = about 410 starts. A 60% share is generous against a regimen with randomised data in these patients (the commercial reviewer would use 50%), but his higher patient count (about 14,000) offsets it, so the peak stands. Time on drug about 0.75 years (63% still on treatment at a median 6.9 months of follow-up; HS-10504 9.6 months without progression) = about 307 patient-years. Price: Lumakras launched at $17,900 a month in 2021 and Krazati at $19,750 ($237,000 a year) in 2022, and Krazati's cash price is now about $23,300 a month; I take about $230,000 a year net for a 2030 launch = about $71M in the US. Outside the US: EGFR mutations are far more common in Asia, but China has its own fourth-generation pills (HS-10504 among eleven developers), and Tagrisso's 2025 sales in Europe and established markets were about 70% of its US sales at lower prices (from the AVZO record), so I add 80% of US sales through a licensee = about $57M. Total about $128M, entered as $130M. Against actual sales: Lumakras, a targeted pill for a mutation in about 13% of lung adenocarcinoma, sold $285M to $363M a year from 2022 to 2025, and Rybrevant with Lazcluze $327M in 2024 and $734M in 2025 across far larger groups; a group about a twentieth the size of KRAS G12C supports a figure well below Lumakras. With the company's count instead: 3,200 x 75% x 60% x 0.75 x $230,000 = about $250M in the US and about $450M worldwide; the value is then $6.11 a share. At half my figure ($65M) it is $4.85. First-line use (78% responses in 27 untreated patients, no randomized data, a trial against osimertinib or its combinations needed), uncommon mutations and brain metastases are upside the model does not count. A first-line line would be added once a randomised first-line trial is agreed with the FDA and funded, by the company or a partner, on durable responses in untreated patients; tested now (peak $1.5B, approval 6%, $300M of development, launch 2034, margin 25%) it would be worth about -$28M and take the value to $4.21 a share. The withdrawal of mobocertinib after its confirmatory trial failed is weighed in the probability, not here.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.8,
+   "yearsToPeak": 5,
+   "loeYear": 2041.9,
+   "loeBasis": "No US patent is granted on BH-30643. Six US applications (three provisional) and about 100 foreign applications would expire from December 2041 to January 2047 if granted, before any adjustment or extension (prospectus, patent position at 1 Jun 2026); I take December 2041 (2041.9), the earliest date, which I infer is the composition family, and follow the tracker's convention of no term extension (NRIX, RLAY), although the company intends to seek one. If no US patent issues, only five years of new chemical entity exclusivity (to about 2035) would protect it; that is an evidence gap. Medicare: a pill approved about late 2030 could be selected for negotiation after seven years and carry a negotiated price from about the ninth year, about 2039 to 2040, before December 2041. I keep 2041.9 because a drug with about $70M of US sales is far below the Part D spending of drugs selected so far, and if it held only an orphan designation for the C797S group it would be excluded under the 2025 law; with exclusivity two years shorter on both drugs the value is $4.99 a share. Timeline, my estimate after the second check: SOLARA-2 first patient Q1 2027 (guided); only 44 C797S patients were enrolled in the Phase 1 from January 2025 to May 2026, so about 150 take about two years, to about early 2029; the response-rate analysis with at least six months of follow-up about mid to late 2029 (the registry's primary completion of 31 Jan 2029 looks early); NDA about late 2029 with rolling review under Fast Track; approval about eight months later on a priority review = launch about 2030.8. The FDA has agreed only the dose; it has not said a single-arm trial suffices. A launch a year later gives $5.09 a share.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 5,
+   "posRationale": "Base rate 5%, the tracker's practice for a Phase 1 solid-tumour line (ANL, AVZO; also NRIX, KURA, ORIC); a general Phase 1 base of 10% would change no value, because the approval figure is set by the chain below. Up: a biomarker-selected group with no approved targeted drug; 18 of 40 responded, 16 of them confirmed (40%), in patients with a median of two earlier treatments, 53% in those without chemotherapy, disease control 88%; only 3% stopped for side effects; the FDA agreed the dose, granted Fast Track and has approved several targeted lung-cancer pills on single-arm response rates. Down: the confirmed rate of 40% (38% in patients who had had chemotherapy) is level with datopotamab deruxtecan's 45%, already approved for these patients, while amivantamab with chemotherapy gave 64% with randomised benefit; no duration of response or progression-free survival has been reported; only the dose is agreed with the FDA, not the endpoint, size or single-arm sufficiency; the FDA refused ivonescimab with chemotherapy in patients after an EGFR pill in November 2026 for want of a survival benefit (complete response letter of 13 Nov 2026, recorded with its source in the tracker's SMMT record); four Grade 4 liver cases (no Hy's law); a confirmatory trial is needed, and Takeda's mobocertinib was withdrawn when its confirmatory trial failed; the chief medical officer leaves as the trial starts. Chain: 60% that the first-half 2027 update on how long responses last comes out well (median duration of response of at least 7 to 8 months and progression-free survival near 9 months), times 55% that SOLARA-2 meets its response-rate bar about 2029 to 2030, times 45% that an accelerated approval is granted and kept = 15%. The 2027 update is the next event; the SOLARA-2 readout is what decides approval. Placement: below the tracker's 25% lines (Verastem's VS-7375, ORIC's enozertinib, IDEAYA's IDE849 in small-cell lung cancer), which have more patients or an agreed registration design; level with IDEAYA's IDE849 in neuroendocrine carcinoma and Kura's darlifarnib in salivary cancer (15% each); well below Nurix's bexobrutideg in relapsed CLL (60%), whose single-arm pivotal trial is running. On these inputs the line is worth -$43M because the risk-weighted development cost exceeds the weighted profit, and with approval certain it would still be worth about -$29M: at a $130M peak the full $150M of development, the confirmatory trial included, costs more than the profit it earns. Because the line is worth less than nothing, and the engine charges more of a Phase 1 line's development as the odds rise toward 40%, the cut from 20% to 15% raises the model value by about $0.26 a share; that is how the engine weights the development cost, not a better outlook. At 30% the line is worth -$67M and at 10% -$35M. The line is kept: the company is paying for the programme, and leaving it out would drop that cost from the model.",
+   "keyTrial": "SOLARA (NCT06706076): global, open-label Phase 1/2 in EGFR- or HER2-mutant advanced NSCLC; Phase 1 escalation (10 to 80 mg twice daily) and expansion cohorts by mutation and treatment history (C797S cohort first), a cohort with carboplatin and pemetrexed, and the Phase 2 part. SOLARA-2: single arm, about 150 patients with C797S after a third-generation EGFR pill, chemotherapy-naive and chemotherapy-pretreated groups of about 75, 50 mg twice daily; primary endpoint response rate by blinded central review; duration of response, progression-free survival, survival and intracranial response secondary.",
+   "efficacy": "C797S-positive after an EGFR pill (WCLC, September 2026; data cut 12 May 2026, follow-up to 10 Aug 2026), n=40: response 45% (18/40; 95% CI 29% to 62%), 16 confirmed and 2 unconfirmed partial responses; disease control 88%; 63% still on treatment; median follow-up 6.9 months; median two prior treatments, 98% prior osimertinib, 53% prior chemotherapy or a conjugate, 53% with a history of brain metastases, 35% with T790M as well. Chemotherapy-naive 53% (10/19), pretreated 38% (8/21) (NACLC encore, 7 Dec 2026). An earlier cut (20 May 2026, 34 evaluable) gave 53% and 42%. C797S cleared from blood DNA in 19 of 22. Untreated classical mutations: 78% (21/27; 16 confirmed) at a median follow-up of about 4.2 months. No duration of response, progression-free survival or intracranial response reported.",
+   "safety": "Across 196 patients (cut 12 May 2026, median exposure 2.8 months): Grade 3 or worse events from any cause 38.3%; rash 47.4%, bilirubin rise 47.4% (Grade 3 or worse 10.7%; mostly unconjugated, attributed to UGT1A1 and OATP1B1 inhibition), diarrhoea 44.4%; treatment-related Grade 3 or worse ALT rise 7.1% (two Grade 4) and AST 4.6%; pneumonitis 1.0% (one Grade 3, one Grade 4); no clinically meaningful QT prolongation; no Grade 5 event. By 31 Jul 2026 two more Grade 4 transaminase rises (one serious) and one discontinuation for Grade 3 transaminitis with Grade 4 bilirubin; none met Hy's law. At 40 to 60 mg twice daily (174 patients) treatment-related dose reductions 9% and discontinuations 3%. Three dose-limiting toxicities in escalation (mucositis at 60 and 80 mg, bilirubin at 80 mg). Wild-type EGFR side effects rise at 60 mg or more.",
+   "evidenceGaps": "No duration of response, progression-free survival, intracranial response or survival in C797S patients. No FDA agreement disclosed beyond the dose: not on the endpoint, the size, single-arm sufficiency or a confirmatory trial. No NDA date. No US patent granted. No independent count of C797S patients, no testing rate at progression after osimertinib, and no price for any comparable drug from a primary source. No statement on regulators outside the US. No peer-reviewed publication. The SOLARA-2 design is not yet on the registry.",
+   "nextCatalyst": "Updated C797S data with the first duration of response in the first half of 2027 (guided); SOLARA-2 first patient in Q1 2027 (guided); SOLARA-2 result about late 2029 (my estimate), the readout that decides approval.",
+   "competition": "Approved after osimertinib, for all patients and not C797S specifically: amivantamab with carboplatin and pemetrexed (Johnson & Johnson; September 2024; MARIPOSA-2: response 64%, median progression-free survival 6.3 months against 4.2 on chemotherapy, hazard ratio 0.48), datopotamab deruxtecan (AstraZeneca and Daiichi Sankyo; accelerated approval 23 Jun 2025 after an EGFR drug and platinum; response 45%, median duration 6.5 months), and platinum-pemetrexed (36%, 4.2 months). Fourth-generation pills: HS-10504 (code suggests Hansoh; Phase 1, 34 patients: response 50.0% (47.1% confirmed), 52.9% at a later cut, median progression-free survival 9.6 months, Grade 3 or worse events 65.7%, dose reductions 42.9%); Black Diamond's silevertinib (Phase 2, FDA feedback on a Phase 3 path in November 2026; no C797S data found); J INTS BIO's JIN-A02 and Bridge's BBT-176 (early); eleven companies in the company's own list, mostly Chinese. Blueprint stopped its two C797S programmes. First-line combinations (osimertinib with chemotherapy; amivantamab with lazertinib) are spreading and leave fewer C797S tumours. Every rival figure is from a different trial.",
+   "categoryName": "EGFR-mutant NSCLC after a third-generation EGFR inhibitor",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Amivantamab with chemotherapy (Johnson & Johnson), datopotamab deruxtecan (AstraZeneca and Daiichi Sankyo), platinum-pemetrexed chemotherapy, HS-10504 (probably Hansoh, Phase 1), silevertinib (Black Diamond, Phase 2), JIN-A02 (J INTS BIO), BBT-176 (Bridge), ivonescimab (Summit; refused by the FDA in this use in November 2026).",
+   "risks": [
+    "Responses prove short, or progression-free survival falls below the 6 to 10 months of the available options",
+    "The FDA asks for a randomized trial before approval because available therapy exists",
+    "The C797S group is smaller than the company's 3,200 a year and shrinks as first-line combinations spread",
+    "A Grade 4 liver case meets Hy's law, or liver monitoring limits use",
+    "A Chinese fourth-generation pill with longer progression-free survival reaches the US first or is licensed to a large company",
+    "A confirmatory trial fails after an accelerated approval, as mobocertinib's did"
+   ],
+   "sources": [
+    {
+     "name": "BlossomHill 8-K exhibit: SOLARA update at the IASLC World Conference on Lung Cancer",
+     "date": "2026.09.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526391328/d168153dex991.htm"
+    },
+    {
+     "name": "BlossomHill release: outcome of the end-of-Phase 1 meeting and SOLARA-2 design",
+     "date": "2026.11.09",
+     "url": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-announces-outcome-end-phase-1-meeting"
+    },
+    {
+     "name": "BlossomHill release: encore SOLARA data at NACLC 2026",
+     "date": "2026.12.07",
+     "url": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-presents-encore-data-ongoing-phase-12"
+    },
+    {
+     "name": "BlossomHill release: FDA Fast Track for BH-30643",
+     "date": "2026.08.18",
+     "url": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-announces-fda-fast-track-designation-bh"
+    },
+    {
+     "name": "BlossomHill release: Foundation Medicine companion diagnostic collaboration",
+     "date": "2026.10.22",
+     "url": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-announces-collaboration-foundation"
+    },
+    {
+     "name": "BlossomHill IPO prospectus (424B4)",
+     "date": "2026.08.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526340215/d98958d424b4.htm"
+    },
+    {
+     "name": "BlossomHill 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526458561/blsm-20260930.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06706076 (SOLARA)",
+     "date": "2026.11.04",
+     "url": "https://clinicaltrials.gov/study/NCT06706076"
+    },
+    {
+     "name": "Chmielecki et al., resistance to first-line osimertinib in FLAURA (plasma analysis), Nature Communications",
+     "date": "2023.02.27",
+     "url": "https://www.nature.com/articles/s41467-023-35961-y"
+    },
+    {
+     "name": "ESMO Asia 2023 abstract 514MO: resistance to first-line osimertinib with or without chemotherapy (FLAURA2)",
+     "date": "2023.12.01",
+     "url": "https://oncologypro.esmo.org/meeting-resources/esmo-asia-congress-2023/acquired-mechanisms-of-resistance-to-first-line-1l-osimertinib-with-or-without-platinum-based-chemotherapy-ct-in-egfr-mutated-egfrm-advanced"
+    },
+    {
+     "name": "Passaro et al., MARIPOSA-2, Annals of Oncology",
+     "date": "2023.10.23",
+     "url": "https://doi.org/10.1016/j.annonc.2023.10.117"
+    },
+    {
+     "name": "FDA: accelerated approval of datopotamab deruxtecan in EGFR-mutated NSCLC",
+     "date": "2025.06.23",
+     "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-datopotamab-deruxtecan-dlnk-egfr-mutated-non-small-cell-lung-cancer"
+    },
+    {
+     "name": "OncLive: HS-10504 in EGFR C797S-mutant NSCLC (secondary source)",
+     "date": "2026.05.05",
+     "url": "https://www.onclive.com/view/hs-10504-shows-promising-activity-in-egfr-c797s-mutant-nsclc-after-tki-resistance"
+    },
+    {
+     "name": "Johnson & Johnson Q4 and full-year 2025 results (Rybrevant sales)",
+     "date": "2026.01.21",
+     "url": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-Q4-and-Full-Year-2025-results/"
+    },
+    {
+     "name": "Amgen Q4 and full-year 2025 results (Lumakras sales)",
+     "date": "2026.02.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+    },
+    {
+     "name": "Takeda update on Exkivity (mobocertinib) withdrawal",
+     "date": "2023.10.02",
+     "url": "https://www.takeda.com/newsroom/newsreleases/2023/takeda-provides-update-on-exkivity-mobocertinib/"
+    },
+    {
+     "name": "Managed Healthcare Executive: Krazati annual list price (Lumakras launch price for comparison)",
+     "date": "2022.12.13",
+     "url": "https://www.managedhealthcareexecutive.com/view/kras-targeted-lung-cancer-drug-carries-237-000-annual-price-tag"
+    },
+    {
+     "name": "Drugs.com: Krazati cash price",
+     "date": "2026.12.09",
+     "url": "https://drugs.com/price-guide/krazati"
+    },
+    {
+     "name": "Real-world sequential targeted therapy in EGFR-mutated lung cancer (T790M testing at progression), Ther Adv Med Oncol",
+     "date": "2021.08.01",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8366107"
+    },
+    {
+     "name": "KFF: key facts about Medicare drug price negotiation",
+     "date": "2026.03.01",
+     "url": "https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/"
+    },
+    {
+     "name": "OncLive: FLAURA2 exploratory analysis at WCLC 2026 (poster P2.237), acquired C797S 11% (16/140) with osimertinib alone and 5% (5/105) with chemotherapy (secondary source)",
+     "date": "2026.09.15",
+     "url": "https://www.onclive.com/view/flaura2-data-show-osimertinib-chemotherapy-benefit-holds-regardless-of-baseline-tp53-status-in-egfr-nsclc"
+    },
+    {
+     "name": "Summit press release: complete response letter for ivonescimab with chemotherapy after an EGFR inhibitor (secondary copy, as cited in the SMMT record)",
+     "date": "2026.11.15",
+     "url": "https://www.stocktitan.net/news/SMMT/summit-therapeutics-provides-update-regarding-ivonescimab-biologics-js92aruwk5qr.html"
+    }
+   ]
+  },
+  {
+   "id": "bh-30236-rr-aml-hr-mds",
+   "drug": "BH-30236",
+   "brand": "none yet",
+   "codes": "BH-30236",
+   "indication": "Relapsed or refractory acute myeloid leukaemia and higher-risk myelodysplastic syndromes, alone and with venetoclax (initial focus on patients venetoclax has failed)",
+   "modality": "small molecule (oral)",
+   "target": "CLK1, CLK2 and CLK4 (also DYRK1A/1B/2, PIM3 and FLT3 at clinical concentrations)",
+   "mechanism": "An oral macrocyclic inhibitor of the CDC-like kinases that control RNA splicing. Blocking them corrects the faulty alternative splicing that leukaemia cells depend on and lowers proteins such as MCL-1 that let them escape venetoclax. No CLK inhibitor is approved. Taken once a day.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1/1b NCT06501196 (started June 2024, 13 US sites, about 170 patients planned): monotherapy escalation (30 patients, 5 to 120 mg) and escalation with venetoclax (18 patients, 20 to 90 mg) reported at EHA in June 2026; no recommended dose yet. Phase 1b expansion, other myeloid cancers and a triplet with venetoclax and azacitidine are planned by protocol amendment in 2027. The registry entry was last updated in September 2025 and its June 2026 primary completion date has passed while it is still listed as recruiting, so it is out of date. No registrational design has been discussed with the FDA.",
+   "designations": "Orphan drug designation for AML (March 2026).",
+   "rights": "Wholly owned worldwide, discovered in-house; no royalties or milestones owed. One issued composition-of-matter patent in Taiwan; US applications pending. Active ingredient made in China.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "My estimate, on the same basis as BH-30643: US sales by a small haematology team (about 71% of the total) at about 38% (selling cost heavy against about $110M of US sales, cost of goods about 5%), and sales outside the US (about 29%) through a licensee at about 15%: 0.71 x 38 + 0.29 x 15 = 27.0 + 4.4 = 31.4, entered as 30%. Nothing is owed to licensors. SNDX uses 50% for Revuforj and KURA 28% for ziftomenib after its partner's share.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate; no published figure. Patient numbers from the tracker's leukaemia records: about 21,000 US AML diagnoses a year (company and KURA), of which KURA counts about 3,000 of about 6,300 NPM1-mutated cases reaching relapsed or refractory disease, so about 10,000 US patients a year with relapsed or refractory AML (my arithmetic, about 48%). Those without a target for a menin, FLT3 or IDH drug, the group a splicing drug with venetoclax would serve first, about 40% = about 4,000. BH-30236 share about 15% (rogocekib is in Phase 1/2, venetoclax and azacitidine combinations and trials compete) = about 600 patients x about 0.35 years on drug (relapsed AML; the two-year Revuforj experience in SNDX) x about $300,000 a year net (SNDX's $300,000 and KURA's about $27,000 a month) = about $63M. Higher-risk MDS after a hypomethylating drug (14,000 US HR-MDS diagnoses a year, company figure from GlobalData; about 3,000 treated after failure, my assumption) x 10% x 0.5 years x $300,000 = about $45M. US about $108M; outside the US about 40% more through a licensee = about $43M. Total about $150M. Revuforj, a new-mechanism oral drug for a molecular subset of relapsed AML, sold $124.8M in its first full year (2025).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.8,
+   "yearsToPeak": 5,
+   "loeYear": 2041.9,
+   "loeBasis": "No US patent is granted; the issued Taiwanese composition patent expires 16 Dec 2041 and the seven pending US applications would expire from December 2041 to January 2047 if granted. I take December 2041 (2041.9), with no extension (tracker convention). Seven years of orphan exclusivity from an approval about late 2031 would run to about 2038 and five years of new chemical entity exclusivity to about 2036, both earlier. A drug approved only for orphan uses is excluded from Medicare negotiation under the 2025 law. Timeline, my estimate (nothing guided): escalation and dose choice 2027, Phase 1b expansion 2027 to 2028, an FDA meeting about late 2028, a single-arm registrational cohort on complete remission about 2029 to 2030, filing about early 2031 and approval about late 2031 = 2031.8.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 4,
+   "posBaseRatePct": 5,
+   "posRationale": "Base rate 5%, the tracker's Phase 1 cancer base (KURA, NRIX, ORIC). Up: responses in 4 of 11 relapsed or refractory AML patients on the combination (36%), including a measurable-residual-disease-negative complete remission in a patient venetoclax had failed, 50% or greater marrow blast reduction in 8 of 15 on the combination, 2 complete remissions in 6 MDS patients on monotherapy, orphan designation, and no clinically significant heart effects. Down: eleven patients is thin, and a 95% confidence interval on 4 of 11 runs from about 11% to 69%; confirmed and unconfirmed responses are not separated and no durations are given; median time on treatment was 1.1 months; Grade 3 or worse treatment-related events in 50% on the combination, serious events possibly related in 18.8%, one dose-limiting toxicity (Grade 3 diarrhoea at 120 mg) and three cases of differentiation syndrome; no dose chosen and no registrational design discussed; a CLK inhibitor from another company (rogocekib) had two treatment-related deaths in solid tumours; the registry entry is out of date. Net 4%, level with Nurix's NX-1607 (4%) and below Kura's darlifarnib combinations (5%). Next decisive event: the first-half 2027 update, 45% to show complete remissions in 25% or more of venetoclax-exposed AML patients with a chosen dose; approval after that about 9%: 45% x 8.9% = 4%. The line is worth -$18M at these odds because the risk-weighted development cost exceeds the weighted profit; with approval certain it would still be worth about -$8M, because $120M of development, a randomised trial with venetoclax included, costs more than the modelled profit. The line is kept: the company is paying for the programme, and leaving it out would drop that cost from the model.",
+   "keyTrial": "NCT06501196: open-label Phase 1/1b in relapsed or refractory AML or higher-risk MDS; Part 1 monotherapy escalation (about 50), Part 2 escalation with venetoclax 400 mg (about 48), Phase 1b expansion (up to 72); primary endpoints dose-limiting toxicity, treatment-related events and composite complete remission in expansion.",
+   "efficacy": "EHA 2026 (cut 10 Apr 2026, efficacy to 20 May 2026): monotherapy, 50% or greater marrow blast reduction in 6 of 21 evaluable (28.6%), complete remission in 2 of 6 MDS patients (one measurable-residual-disease-negative, then transplant), one MDS patient on treatment for more than a year. With venetoclax: blast reduction in 8 of 15 (53.3%); response in 4 of 11 relapsed or refractory AML (36%), including two complete remissions in patients venetoclax had failed. 87% to 89% had had venetoclax before. No complete remission rates by dose, no confirmation and no durations.",
+   "safety": "48 patients: treatment-related events 60.0% on monotherapy (Grade 3 or worse 30.0%; diarrhoea 33.3%, Grade 3 or worse 16.7%) and 55.6% with venetoclax (Grade 3 or worse 50.0%; neutropenia 27.8%, low platelets 27.8%, anaemia 22.2%, all mostly Grade 3 or worse); one dose-limiting toxicity (Grade 3 diarrhoea at 120 mg); differentiation syndrome in 3 (Grade 2); dose reductions 4.2%, discontinuations 2.1%; serious events from any cause 75.0%, possibly related 18.8%. No significant QT or cardiac effect.",
+   "evidenceGaps": "Confirmed response rates, durations and complete remission rates by dose; the recommended dose; any FDA discussion of a registrational design; an up-to-date registry entry; the expansion's start date. No independent count of relapsed AML patients without a target; the patient counts are the tracker's and the company's.",
+   "nextCatalyst": "ASH poster on 14 Dec 2026 (mechanism, not efficacy); updated safety and anti-leukaemic data in the first half of 2027 (guided).",
+   "competition": "No CLK inhibitor is approved. Rogocekib (Chordia; CTX-712) is in a US Phase 1/2 in relapsed AML and MDS (225 patients planned, primary completion June 2028) and cirtuvivint (Biosplice) is in Phase 1. Approved in relapsed AML: gilteritinib (FLT3), ivosidenib and enasidenib (IDH), revumenib and ziftomenib (menin, NPM1 and KMT2A), and azacitidine; venetoclax with azacitidine is the first-line standard for unfit patients, and about a third do not respond.",
+   "categoryName": "Relapsed or refractory AML",
+   "categoryArea": "Oncology (haematology)",
+   "categoryComparators": "Rogocekib (Chordia, CLK, Phase 1/2), cirtuvivint (Biosplice, CLK/DYRK, Phase 1), Revuforj (revumenib, Syndax), Komzifti (ziftomenib, Kura), Xospata (gilteritinib), Tibsovo (ivosidenib), Idhifa (enasidenib), venetoclax with azacitidine.",
+   "risks": [
+    "Responses do not hold up in a larger group, or are short",
+    "Diarrhoea and low blood counts with venetoclax limit the dose",
+    "BlossomHill puts its cash into BH-30643 and slows or partners the programme",
+    "Rogocekib reaches a registrational trial first"
+   ],
+   "sources": [
+    {
+     "name": "BlossomHill release: BH-30236 dose escalation data at EHA 2026",
+     "date": "2026.06.11",
+     "url": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-presents-initial-clinical-data-dose"
+    },
+    {
+     "name": "BlossomHill release: BH-30236 poster at ASH 2026",
+     "date": "2026.11.04",
+     "url": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-announces-upcoming-presentation-bh"
+    },
+    {
+     "name": "BlossomHill IPO prospectus (424B4)",
+     "date": "2026.08.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526340215/d98958d424b4.htm"
+    },
+    {
+     "name": "BlossomHill 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526458561/blsm-20260930.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06501196 (BH-30236 Phase 1/1b)",
+     "date": "2025.09.24",
+     "url": "https://clinicaltrials.gov/study/NCT06501196"
+    },
+    {
+     "name": "Rogocekib (CTX-712) Phase I in solid tumours, Clinical Cancer Research",
+     "date": "2026.08.03",
+     "url": "https://doi.org/10.1158/1078-0432.CCR-25-4896"
+    },
+    {
+     "name": "Syndax full-year 2025 results (Revuforj sales; secondary copy)",
+     "date": "2026.02.26",
+     "url": "https://www.barchart.com/story/news/452261/syndax-reports-fourth-quarter-and-full-year-2025-financial-results-and-provides-business-update"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "BlossomHill 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526458561/blsm-20260930.htm"
+  },
+  {
+   "name": "BlossomHill 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.09.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526395043/blsm-20260630.htm"
+  },
+  {
+   "name": "BlossomHill IPO prospectus (424B4)",
+   "date": "2026.08.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526340215/d98958d424b4.htm"
+  },
+  {
+   "name": "BlossomHill Q3 2026 results press release (8-K exhibit)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526458447/d389211dex991.htm"
+  },
+  {
+   "name": "BlossomHill Q2 2026 results press release (8-K exhibit)",
+   "date": "2026.09.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526395031/d266261dex991.htm"
+  },
+  {
+   "name": "BlossomHill 8-K: chief medical officer resignation and management changes",
+   "date": "2026.12.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526488908/d181717d8k.htm"
+  },
+  {
+   "name": "BlossomHill 8-K exhibit: management changes release",
+   "date": "2026.12.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526488908/d181717dex991.htm"
+  },
+  {
+   "name": "BlossomHill 8-K exhibit: SOLARA update at the IASLC World Conference on Lung Cancer",
+   "date": "2026.09.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526391328/d168153dex991.htm"
+  },
+  {
+   "name": "BlossomHill release: outcome of the end-of-Phase 1 meeting and SOLARA-2 design",
+   "date": "2026.11.09",
+   "url": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-announces-outcome-end-phase-1-meeting"
+  },
+  {
+   "name": "BlossomHill release: encore SOLARA data at NACLC 2026",
+   "date": "2026.12.07",
+   "url": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-presents-encore-data-ongoing-phase-12"
+  },
+  {
+   "name": "BlossomHill release: FDA Fast Track for BH-30643",
+   "date": "2026.08.18",
+   "url": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-announces-fda-fast-track-designation-bh"
+  },
+  {
+   "name": "BlossomHill release: Foundation Medicine companion diagnostic collaboration",
+   "date": "2026.10.22",
+   "url": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-announces-collaboration-foundation"
+  },
+  {
+   "name": "BlossomHill release: BH-30236 dose escalation data at EHA 2026",
+   "date": "2026.06.11",
+   "url": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-presents-initial-clinical-data-dose"
+  },
+  {
+   "name": "BlossomHill release: BH-30236 poster at ASH 2026",
+   "date": "2026.11.04",
+   "url": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-announces-upcoming-presentation-bh"
+  },
+  {
+   "name": "BlossomHill release: pan-KRAS programmes (BH-501284, BH-501242) at AACR 2026",
+   "date": "2026.03.17",
+   "url": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-unveils-new-pan-kras-inhibitor-programs"
+  },
+  {
+   "name": "BlossomHill pipeline page (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://www.bhtherapeutics.com/pipeline"
+  },
+  {
+   "name": "SEC EDGAR filing list for BlossomHill (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0001839970.json"
+  },
+  {
+   "name": "SEC XBRL company facts for BlossomHill (Q2 and Q3 2026 tagged values)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001839970.json"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06706076 (SOLARA)",
+   "date": "2026.11.04",
+   "url": "https://clinicaltrials.gov/study/NCT06706076"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06501196 (BH-30236 Phase 1/1b)",
+   "date": "2025.09.24",
+   "url": "https://clinicaltrials.gov/study/NCT06501196"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com; secondary source)",
+   "date": "2026.12.08",
+   "url": "https://stockanalysis.com/stocks/blsm/forecast/"
+  },
+  {
+   "name": "BlossomHill quote and news list (stockanalysis.com; secondary source)",
+   "date": "2026.12.09",
+   "url": "https://stockanalysis.com/stocks/blsm/"
+  },
+  {
+   "name": "Chmielecki et al., resistance to first-line osimertinib in FLAURA (plasma analysis), Nature Communications",
+   "date": "2023.02.27",
+   "url": "https://www.nature.com/articles/s41467-023-35961-y"
+  },
+  {
+   "name": "ESMO Asia 2023 abstract 514MO: resistance to first-line osimertinib with or without chemotherapy (FLAURA2)",
+   "date": "2023.12.01",
+   "url": "https://oncologypro.esmo.org/meeting-resources/esmo-asia-congress-2023/acquired-mechanisms-of-resistance-to-first-line-1l-osimertinib-with-or-without-platinum-based-chemotherapy-ct-in-egfr-mutated-egfrm-advanced"
+  },
+  {
+   "name": "CancerNetwork: BH-30643 responses in C797S-positive NSCLC (secondary source)",
+   "date": "2026.09.16",
+   "url": "https://www.cancernetwork.com/view/novel-macrocyclic-egfr-tki-shows-responses-in-egfr-c797s-positive-nsclc"
+  },
+  {
+   "name": "Passaro et al., MARIPOSA-2, Annals of Oncology",
+   "date": "2023.10.23",
+   "url": "https://doi.org/10.1016/j.annonc.2023.10.117"
+  },
+  {
+   "name": "FDA: accelerated approval of datopotamab deruxtecan in EGFR-mutated NSCLC",
+   "date": "2025.06.23",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-datopotamab-deruxtecan-dlnk-egfr-mutated-non-small-cell-lung-cancer"
+  },
+  {
+   "name": "OncLive: HS-10504 in EGFR C797S-mutant NSCLC (secondary source)",
+   "date": "2026.05.05",
+   "url": "https://www.onclive.com/view/hs-10504-shows-promising-activity-in-egfr-c797s-mutant-nsclc-after-tki-resistance"
+  },
+  {
+   "name": "Johnson & Johnson Q4 and full-year 2025 results (Rybrevant sales)",
+   "date": "2026.01.21",
+   "url": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-Q4-and-Full-Year-2025-results/"
+  },
+  {
+   "name": "Amgen Q4 and full-year 2023 results (Lumakras sales)",
+   "date": "2024.02.06",
+   "url": "https://www.amgen.com/newsroom/press-releases/2024/02/amgen-reports-fourth-quarter-and-full-year-2023-financial-results"
+  },
+  {
+   "name": "Amgen Q4 and full-year 2025 results (Lumakras sales)",
+   "date": "2026.02.03",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+  },
+  {
+   "name": "Takeda update on Exkivity (mobocertinib) withdrawal",
+   "date": "2023.10.02",
+   "url": "https://www.takeda.com/newsroom/newsreleases/2023/takeda-provides-update-on-exkivity-mobocertinib/"
+  },
+  {
+   "name": "Managed Healthcare Executive: Krazati annual list price (Lumakras launch price for comparison)",
+   "date": "2022.12.13",
+   "url": "https://www.managedhealthcareexecutive.com/view/kras-targeted-lung-cancer-drug-carries-237-000-annual-price-tag"
+  },
+  {
+   "name": "Drugs.com: Krazati cash price",
+   "date": "2026.12.09",
+   "url": "https://drugs.com/price-guide/krazati"
+  },
+  {
+   "name": "Real-world sequential targeted therapy in EGFR-mutated lung cancer (T790M testing at progression), Ther Adv Med Oncol",
+   "date": "2021.08.01",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8366107"
+  },
+  {
+   "name": "KFF: key facts about Medicare drug price negotiation",
+   "date": "2026.03.01",
+   "url": "https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/"
+  },
+  {
+   "name": "Pharmaceutical Technology: Scorpion licenses STX-241 (C797S) and STX-721 to Pierre Fabre (secondary source)",
+   "date": "2023.04.04",
+   "url": "https://www.pharmaceutical-technology.com/news/scorpion-inks-deal-with-pierre-fabre-for-next-gen-egfr-inhibitors"
+  },
+  {
+   "name": "PharmExec: AstraZeneca licenses sunvozertinib from Dizal (secondary source)",
+   "date": "2026.07.14",
+   "url": "https://www.pharmexec.com/view/astrazeneca-license-deal-dizal-chai-discovery-collaboration-novartis-innovent-spero-therapeutics"
+  },
+  {
+   "name": "Rogocekib (CTX-712) Phase I in solid tumours, Clinical Cancer Research",
+   "date": "2026.08.03",
+   "url": "https://doi.org/10.1158/1078-0432.CCR-25-4896"
+  },
+  {
+   "name": "Syndax full-year 2025 results (Revuforj sales; secondary copy)",
+   "date": "2026.02.26",
+   "url": "https://www.barchart.com/story/news/452261/syndax-reports-fourth-quarter-and-full-year-2025-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "Revolution Medicines quote page (daraxonrasib launch and sales; secondary source)",
+   "date": "2026.12.09",
+   "url": "https://stockanalysis.com/stocks/rvmd/"
+  },
+  {
+   "name": "OncLive: FLAURA2 exploratory analysis at WCLC 2026 (poster P2.237), acquired C797S 11% (16/140) with osimertinib alone and 5% (5/105) with chemotherapy (secondary source)",
+   "date": "2026.09.15",
+   "url": "https://www.onclive.com/view/flaura2-data-show-osimertinib-chemotherapy-benefit-holds-regardless-of-baseline-tp53-status-in-egfr-nsclc"
+  },
+  {
+   "name": "Summit press release: complete response letter for ivonescimab with chemotherapy after an EGFR inhibitor (secondary copy, as cited in the SMMT record)",
+   "date": "2026.11.15",
+   "url": "https://www.stocktitan.net/news/SMMT/summit-therapeutics-provides-update-regarding-ivonescimab-biologics-js92aruwk5qr.html"
+  }
+ ],
+ "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances; drugs, trials and patents; market and competitors) compiled that day from the prospectus of 7 Aug 2026, the two 10-Qs, 8-K exhibits, company releases, ClinicalTrials.gov, FDA and company reports of rivals, and PubMed; there is no 10-K yet because the company listed in August 2026. Three web searches in this pass added the testing rate at progression (one German academic series) and the launch prices of Lumakras and Krazati. Secondary sources are marked in the source list. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): BH-30643 in C797S lung cancer -$43M, BH-30236 -$18M; drugs -$61M; plus cash $225M = equity $164M; $5.07 per diluted share (-65% against $14.58). After costs $2.37 (-84%): the present value of the spending is $353M and the $500M raise is counted at the model value of $5.07 a share, about 98.7M new shares. Stress test $6.94 (-52%), which is above the model value because the stress test drops both lines, each worth less than nothing at these odds; stress test after costs $2.25 (-85%). At the 8 Dec 2026 close of $10.80 the model value is -53% and the value after costs $2.37 (-78%; the raise is counted at the model value, so the lower price does not change it). Sensitivities: BH-30643 approval certain $5.49, failing $5.83 (the engine still charges 15% of its development); approval 30% $4.31, 20% $4.81, 10% $5.32 (the engine charges more development as the odds rise toward 40%, and this line is worth less than nothing even with approval certain, so higher odds lower the value); launch a year later $5.09; margin 40% $5.17, 24% $4.96; peak at half ($65M) $4.85; peak on the company's patient count (about $450M) $6.11; BH-30236 at zero $5.62, certain $5.37; exclusivity two years shorter on both drugs $4.99; every option counted in full (34.62M shares) $4.74. The price equals the model value at about $3.1B of BH-30643 peak sales and the value after costs at about $6.4B; with approval certain, at about $550M and $1.05B. At $10.80 the figures are about $1.9B and $5.2B. The mean analyst target of $35.40 needs about $9.5B. No royalty line, so no royalty-rate sensitivity. Choices that follow the tracker's conventions: tax losses not valued; no patent term extension; stock compensation counted as a cost; cash at the 30 Sep 2026 balance sheet without deducting the roughly $14M used before the price date. Patients are counted once: the C797S line counts patients at progression on a third-generation pill, whether BH-30643 is used before or after chemotherapy; first-line and other mutations are not modelled, so they take no patients from it; BH-30236 serves different patients. Risk is counted once: the chance of failure, of a refused single-arm filing and of withdrawal after a failed confirmatory trial is in the 15% approval figure, and the peak assumes approval. Where my figures differ from the tracker's other records: I take the SMMT record's 13,000 US patients after osimertinib, not ORIC's 25,000, which counts all EGFR-mutant advanced cases (the AVZO record makes the same point and gets about 11,850); I take the ORIC record's view of an owned oral EGFR drug but a lower margin (32% against 51%) because the C797S group is too small to carry a field force; the company's 3,200 US C797S patients a year implies about 25,000 progressing patients, consistent with ORIC's figure but about twice SMMT's and AVZO's. The AVZO record also counts datopotamab deruxtecan's 45% response, and the SMMT record the same post-osimertinib comparators, consistent with this record. The RVMD record holds the approved pan-RAS drug daraxonrasib (approved in pancreatic cancer in 2026), which BH-501284 would follow by several years. Remaining development cost, my estimates sized from the trial plans and the second check: BH-30643 in C797S, $150M = SOLARA-2, about 150 patients x about $0.25M each with central review at global sites = about $38M; a randomized confirmatory trial, about 300 patients x $0.25M = $75M, charged in full (the FDA expects it under way at an accelerated approval, and what is spent on it after launch is still the company's); companion diagnostic with Foundation Medicine, commercial-scale manufacture and the NDA about $25M; internal staff on the programme about $12M. BH-30236, $120M = completing escalation about $7M; Phase 1b expansion up to 72 patients x $0.25M = $18M; a registrational cohort of about 120 patients x $0.25M = $30M; manufacture, filing and the start of a confirmatory trial about $25M; internal staff about $10M; and about $30M more because a combination with venetoclax needs a randomised trial to show what each drug adds. The other SOLARA cohorts (untreated patients, chemotherapy combination, other mutations) belong to uses the model does not count and are in the spending estimate. Earlier drugs without a line: BH-501284, an oral non-covalent pan-KRAS inhibitor that spares HRAS and NRAS, in IND-enabling studies with an IND planned for Q1 2027 (external cost $4.4M in nine months of 2026; about $15M of the listing proceeds set aside for it); BH-501242, a backup pan-KRAS compound; and unnamed discovery programmes. Their costs are in the spending estimate. The tracker's first-pass row for BLSM is replaced by this record; its inputs were not used. Not found, and it matters: duration of response and progression-free survival for BH-30643; any FDA agreement beyond the dose; an NDA date; any issued US patent; the share of patients tested at progression on osimertinib; an independent count of C797S patients in the US, Europe and Japan; net prices of any comparable drug; option exercise prices at 30 Sep 2026 (the diluted count is an estimate); dollar guidance for spending; confirmed response rates and durations for BH-30236; the corporate presentation of 12 Nov 2026 (HTTP 403). Unresolved: the company says C797S occurs in about 13% at resistance; FLAURA's plasma analysis gave about 6% and FLAURA2's final analysis 11% and 5% by arm (blood tests, so floors; the FLAURA figure comes from a search summary of the paper, the FLAURA2 figures from OncLive's report of the September 2026 WCLC poster). The chemotherapy split of the 40 patients differs between the prospectus cut (53% and 42% of 34) and the December encore (53% and 38% of 40); I use the later. No source gives the cause of the 7 Dec 2026 fall: the 8-K on the chief medical officer and updated trial data came out the same day. Nor does any source give the cause of the 13% rise on 11 Nov 2026, two days after the 9 Nov release on the FDA meeting and a day before the third-quarter results. Prices: The shares first traded on 7 Aug 2026 in the price data, so the high and low are since listing, not of a full year: intraday high $27.99 and low $11.02 to 25 Nov 2026 (highest close $26.82 on 17 Sep, lowest $12.35 on 5 Nov). Later closes: $15.72 on 27 Nov, $17.08 on 30 Nov, $15.32 on 1 Dec, $15.75 on 2 Dec, $16.05 on 3 Dec, $14.38 on 4 Dec, $11.49 on 7 Dec (-20%, on the day of both the 8-K on the chief medical officer and updated trial data) and $10.80 on 8 Dec. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: development cost of BH-30643 raised from $100M to $150M, because the first draft charged only a third of the $75M confirmatory trial and what is spent on it after launch is still the company's; its approval odds cut from 20% to 15% (0.60 that the 2027 update is good x 0.55 that SOLARA-2 meets its bar x 0.45 that an accelerated approval is granted and kept), because 16 confirmed responses in 40 sit level with an approved conjugate, no duration has been reported, only the dose is agreed and the FDA refused another drug in these patients in November 2026; its launch moved from 2030.2 to 2030.8, because only 44 C797S patients were enrolled from January 2025 to May 2026 and 150 will take about two years; the end of the cost block moved with it from 2032.2 to 2032.8; development cost of BH-30236 raised from $90M to $120M, because a combination with venetoclax needs a randomised trial to show what each drug adds; and the raise rebuilt from $410M to $500M on a cash basis (the added costs and the longer period, with about $30M of stock compensation left out). Corrected: the FLAURA2 shares of patients with C797S are the final analysis (11% after osimertinib alone, 5% with chemotherapy), not the preliminary 12% and 4%; the patient who stopped treatment for Grade 4 bilirubin had a Grade 3 transaminase rise and was not one of the four Grade 4 cases, and the treatment-related bilirubin figure is 42.5% in the 40 C797S patients, not about 45%; the 7 Dec fall came on the day of both the 8-K and updated trial data, and no source gives its cause; the 11 Nov rise had been put down to the FDA meeting by inference only (the third-quarter results came out the next day); the shares first traded on 7 Aug 2026 and the offering closed on 10 Aug; '45% responded' now reads 18 of 40, 16 of them confirmed (40%); the sentence saying the confirmatory trial after launch was charged by no input is gone; and every figure after costs follows the engine's rule of 9 Dec 2026, which counts new shares at the model value when that is below the price. Both reviewers kept the grades (Unproven; Early signal) and the read, Not cheap on closer look: the price is above the value even with approval certain. The commercial reviewer found the 13,000 patients supported (his own build 12,000 to 16,000) and the 60% share generous (he would use 50%), offset by his higher count, so the $130M peak stands. The first draft's values on the engine as it stands are $5.69 a share (-61%), $2.56 after costs, $6.94 under the stress test and $2.34 after costs (the draft printed $4.42 and $4.04 under the earlier rule); the final values are $5.07 (-65%), $2.37 (-84%), $6.94 (-52%) and $2.25 (-85%). The development cost of BH-30643 is the largest change ($5.65 with $100M); the lower odds raise the model value by about $0.26 ($4.81 at 20%), which is how the engine weights the development cost of a line worth less than nothing, not a better outlook. Not taken: a faster ramp of four years (low to medium confidence; $5.10), 5% approval for BH-30236 (low confidence; $5.03), a Phase 1 base of 10% for BH-30643 in place of the tracker's 5% for a solid-tumour line (no change to the value), and a first-line line (the commercial reviewer's test line, peak $1.5B at 6% approval with $300M of development and a 2034 launch, is worth about -$28M and would give $4.21). New since the draft: nothing on EDGAR after the 8-K of 7 Dec 2026, which gave no new timing for SOLARA-2 or for data. Checked again when the changes were applied: the cover and balance sheet of the Q3 10-Q (31,784,909 shares at 10 Nov 2026; cash $224.9M, $220.6M of it in money market funds; no debt or marketable securities; $1.2M of stock compensation in Q3); the release filed with the 8-K of 7 Dec 2026; the registry entry of SOLARA (675 patients, primary completion 31 Jan 2029, primary Phase 2 endpoint response rate by blinded central review, SOLARA-2 not yet described); the final FLAURA2 resistance figures, which hold but come from OncLive's report of a poster at the September 2026 World Conference on Lung Cancer (secondary; the reviewer had cited an ESMO 2025 presentation); and Summit's release on the complete response letter (through the secondary copy the SMMT record cites). Not re-checked: the 44 C797S patients enrolled to May 2026 (the reviewers' reading of the filings); the end-of-Phase 1 release (HTTP 403 to the reviewer); patent office records; the option exercise prices behind the diluted count; the runway into the second quarter of 2028, which is in the results release (the 10-Q says at least twelve months).",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares listed at $16.00 on 7 Aug 2026, rose to a $26.82 close on 17 Sep after the WCLC data, fell back to $12.35 by 5 Nov, rose 13% on 11 Nov, two days after the release on the FDA meeting and a day before the third-quarter results (no source gives the cause), and fell about a fifth to $11.49 on 7 Dec 2026, the day the chief medical officer's departure and updated trial data were both announced ($10.80 on 8 Dec). At $14.58 the market value of $463M is about $238M above cash of $225M with no debt, so the market pays about $238M for the drugs. The model puts them at -$61M (BH-30643 in C797S lung cancer -$43M, BH-30236 -$18M), which with the cash gives $5.07 per diluted share, -65% against the price. On the independent share of patients with the mutation, the C797S use supports about $130M of peak sales, and at that peak its full development costs more than its profit even with approval certain; the price needs about $3.1B of peak sales on these odds, or about $550M if approval were certain, a little more than the company's own count of 3,200 US patients a year gives (about $450M). The five analysts' mean target of $35.40 needs about $9.5B. The market is paying for more than the modelled use: first-line and other EGFR mutations, BH-30236 and the pan-KRAS drug, none of which has controlled data.",
+  "marketFears": [
+   "The chief medical officer leaves on 6 Jan 2027 as the registrational stage starts",
+   "No duration of response yet, and a response rate level with approved options in a crowded field of fourth-generation pills",
+   "The C797S group is small and shrinking as first-line combinations spread",
+   "A raise before the cash runs out in the second quarter of 2028, and about two thirds of the shares free to sell after 2 Feb 2027",
+   "Grade 4 liver enzyme rises and frequent bilirubin rises"
+  ],
+  "closesGap": [
+   {
+    "event": "Updated C797S data with the first duration of response and progression-free survival (guided 1H 2027)",
+    "date": "2027-06-01"
+   },
+   {
+    "event": "BH-30236 updated Phase 1 data (guided 1H 2027)",
+    "date": "2027-06-15"
+   },
+   {
+    "event": "First data with chemotherapy and durability in untreated patients, the first-line case (guided 2H 2027)",
+    "date": "2027-10-15"
+   },
+   {
+    "event": "Financing or a partnership before the runway ends (estimated)",
+    "date": "2027-09-30"
+   }
+  ],
+  "trapRisks": [
+   "Short responses or progression-free survival below about 7 months in the first-half 2027 update would leave little case for a single-arm approval against available therapy.",
+   "A raise of about $500M by late 2032 at or below today's price (about 34.3M shares at $14.58, 108% of the basic count; the model counts the shares at its value of $5.07, about 98.7M).",
+   "The FDA asks for a randomized trial in C797S patients before approval, adding about two years and $75M or more.",
+   "Selling after 2 Feb 2027 by holders from before the listing, who hold about two thirds of the shares.",
+   "A Chinese fourth-generation pill with longer progression-free survival is licensed to a large company and reaches the US first."
+  ],
+  "financing": "Cash was $224.9M at 30 Sep 2026 with no debt, from the August 2026 listing (10.52M shares at $16.00, about $151.6M net) and the Series B. Operating cash use was $66.4M in nine months, about $22M in Q3; Q3 operating expenses were $25.5M, including $1.2M of stock compensation. The company guides cash into the second quarter of 2028, before SOLARA-2 can read out. No shelf registration or at-the-market programme yet. On the costs assumed here the company needs about $500M more than it has before late 2032, entered as a $500M raise; at $14.58 that would be about 34.3M shares (108% of the basic count), and the model counts it at its value of $5.07 a share, about 98.7M shares. A partner outside the US could supply part of it.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $164M, or $5.07 per diluted share (32.41M shares), against the $14.58 price, a gap of -65%; after $82M a year of overhead, research on unmodelled drugs and pre-launch cost to 2032.8 and a $500M raise it is $2.37 (-84%), and the stress test after costs gives $2.25 (-85%). At the 8 Dec 2026 close of $10.80 the gaps are -53% and -78%. Even with BH-30643 certain to be approved the value is $5.49, because at the modelled $130M peak its full development, the confirmatory trial included, costs more than its profit; on the company's own patient count (about $450M of peak sales) it is $6.11. The price equals the model value only at about $3.1B of peak sales in the C797S use against $130M modelled, so the market pays for first-line use, other mutations, the leukaemia drug and the KRAS drug, which have no controlled data. The shares are cheap on this model only if BH-30643 moves into first-line treatment or the company is bought."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "BH-30643, oral mutant-selective EGFR inhibitor, C797S-positive NSCLC after osimertinib",
+  "reason": "The value rests on BH-30643, which has single-arm Phase 1 data in 40 C797S patients (45% response, 40% confirmed) with no duration of response, no controlled data and no FDA agreement beyond the dose. It is wholly owned, but no US patent is granted, the modelled group is a few hundred tested patients a year in the US, and rivals report similar or higher response rates. BH-30236 has 11 evaluable AML patients on the combination and BH-501284 has not been given to a person. Graded Unproven: nothing yet shows controlled proof, and the first-line use that would make it a franchise has no randomized data.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "Responses prove short, or the FDA asks for a randomized trial because approved options exist",
+   "Chinese fourth-generation pills (HS-10504 and others) with longer progression-free survival, and first-line combinations that leave fewer C797S tumours",
+   "No granted US patent, and cash only into the second quarter of 2028, so a large raise or a partnership on weaker terms"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both reviewers: the value rests on single-arm Phase 1 data in 40 patients with no duration of response, no FDA agreement beyond the dose and no granted US patent. The check corrected the response figure to 16 confirmed of 40 (40%) and moved the launch to late 2030; exclusivity is unchanged at December 2041."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 82,
+  "annualBasis": "General and administrative cost: $3.6M in Q3 2026, about $14M a year, including about $1.5M of stock compensation, and rising with the costs of a listed company (nine-month G&A $9.1M against $5.5M a year earlier); I take $17M. Research that belongs to no modelled drug or use, from the 10-Q's split by programme: BH-501284 external cost $1.8M in Q3 (about $7M a year), rising with the IND in Q1 2027 and a Phase 1, about $15M a year (the prospectus sets aside about $15M for it through Phase 1); other programmes and discovery $0.8M a quarter, about $3M a year; SOLARA cohorts outside the C797S line (untreated patients, the chemotherapy combination, other mutations), part of BH-30643's $9.1M of external cost in Q3, about $15M a year (my estimate; the company does not split it); and internal R&D (staff $6.5M and facilities $1.8M a quarter, about $33M a year including about $3M of stock compensation) less about $6M a year I charge to the two modelled lines, about $27M. Research total about $60M. Selling cost before launch: about $5M in 2029 and $20M in 2030 before the late-2030 launch, about $27M, spread over the 5.9 years to 2032.8 = about $5M a year. Total $17M + $60M + $5M = $82M a year. Stock compensation is counted as expensed (about $5M a year at the Q3 rate, $4.7M; the unrecognized $21.6M over 3.4 years points to about $6M); without it the figure is $77M and the value after costs $2.54 rather than $2.37. Check against the company's spending: this figure plus the development the model charges to the two lines, spread evenly to launch (BH-30643 $150M over 3.9 years, about $38M a year; BH-30236 $120M over 4.9 years, about $24M a year), is about $144M a year, against $102M a year of operating expense at the Q3 rate and about $140M a year of net cash use implied by the runway guidance. That is close to the rate the runway implies, and above the Q3 operating rate because SOLARA-2 and the confirmatory trial have not started; interest income (about $6M a year) is not counted. The development of the two modelled lines is charged by the model and is not in this figure.",
+  "untilYear": 2032.8,
+  "untilBasis": "The lead use is modelled to launch at 2030.8 (SOLARA-2 enrolling for about two years from Q1 2027 and reading out about late 2029, filing about late 2029, a priority review), and the tracker charges corporate cost for two years after a first launch: 2032.8. Modelled sales by then are about $7M in 2031 and $35M in 2032 for BH-30643 and about $8M in 2032 for BH-30236, before probability weighting, so on these inputs the company would still not cover its costs at 2032.8; on the modelled peaks it never would without other drugs.",
+  "raiseUSDm": 500,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to 2032.8 (6.05 years), my estimates: start with $224.9M (no committed funding, no capital spending committed: nine-month capital spending was $13,000). Out: the yearly cost less its non-cash stock compensation, $77M x 6.05 = about $466M (about $30M of stock compensation left out); development of the modelled lines in full, because the company pays it while the trials run: BH-30643 $150M, the confirmatory trial included, and BH-30236 $120M = $270M. In: launch profit before 2032.8 at the stepped margin, about $10M before tax; no contracted inflows; interest income left out, by convention. Need $466M + $270M - $10M = $726M against $224.9M: a shortfall of about $501M, entered as $500M (rounded to $10M). At today's price that would be about 34.3M new shares at $14.58 (108% of the 31.78M basic), but the tracker counts the new shares at the model value of $5.07 a share, because it is below the share price: about 98.7M new shares, about three times today's diluted count. Because that model value is still above the value after costs ($2.37), a larger raise still lifts the figure after costs ($600M gives $2.73); that is arithmetic, not a sign that more dilution is good, and the cautious figure is the shortfall itself. With no raise at all (the equity less the spending, over today's shares) the figure would be -$5.82 a share.",
+  "_checkNote": "Both reviewers kept the $82M a year. The check moved the end of the block to 2032.8 with the launch and rebuilt the raise on a cash basis: $77M a year without its non-cash stock compensation, plus the full development of both modelled lines ($150M and $120M), less about $10M of launch profit, against $224.9M of cash, a shortfall of about $500M in place of $410M. Since 9 Dec 2026 the engine counts the new shares at the model value of $5.07, below the price, which makes about 98.7M new shares and a value after costs of $2.37."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "bh-30643-c797s-nsclc",
+  "drug": "BH-30643",
+  "indication": "EGFR C797S-positive NSCLC after a third-generation EGFR inhibitor",
+  "evidence": "Open-label Phase 1 escalation and expansion: 18 of 40 C797S-positive patients responded (95% CI 29% to 62%), 16 of them confirmed (40%), 53% of those not given chemotherapy and 38% of those who had been, with disease control in 88% at a median follow-up of 6.9 months; no duration of response or progression-free survival yet.",
+  "vsStandard": "No head-to-head or controlled data. In other trials after osimertinib, unselected for C797S: amivantamab with chemotherapy 64% response and 6.3 months without progression (randomized), datopotamab deruxtecan 45% (accelerated approval), chemotherapy 36% and 4.2 months; in C797S patients HS-10504 reports 50% to 53% and 9.6 months. BH-30643 is level on response with the conjugate and below the antibody combination; its case is an oral drug, brain activity and few stopping for side effects (3%).",
+  "mechanism": "Inhibiting EGFR is validated by osimertinib and earlier pills; overcoming C797S with a non-covalent inhibitor is shown so far only in single-arm trials (this one and HS-10504), and Blueprint stopped two such programmes.",
+  "path": "Fast Track; the FDA agreed 50 mg twice daily in October 2026; SOLARA-2, single arm, about 150 patients, response rate by central review, starts in Q1 2027 with registrational intent. The FDA has not stated that a single-arm trial suffices, and no confirmatory trial or NDA date is disclosed. Result about late 2029 and approval about late 2030 on my estimate.",
+  "risk": "Short responses, a regulator that wants a randomized trial because approved options exist, liver toxicity (four Grade 4 cases, no Hy's law), and a small, shrinking group of patients.",
+  "provesIt": {
+   "event": "Updated C797S data with the first duration of response and progression-free survival (guided for the first half of 2027)",
+   "date": "2027-06-01"
+  },
+  "_checkNote": "Kept at Early signal by both reviewers: 16 confirmed responses in 40 C797S patients sit level with an approved conjugate, with no duration and no controlled data. The check moved the expected SOLARA-2 result to about late 2029; the first duration data in the first half of 2027 remain the event that would move the grade, and the SOLARA-2 readout is what decides approval."
+ }
+}

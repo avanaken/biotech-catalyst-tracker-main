@@ -4,7 +4,7 @@
  "area": "Hematology",
  "definition": "Systemic mastocytosis (SM) is a clonal mast cell neoplasm, driven by the KIT D816V mutation in about 95% of cases (unverified), that infiltrates bone marrow and other organs. The class covers non-advanced SM (indolent and smoldering, with symptoms from mast cell mediator release) and advanced SM (aggressive SM, SM with an associated hematologic neoplasm, mast cell leukemia), where organ damage and reduced survival occur.",
  "epidemiology": "SM is an orphan disease with no firm incidence or prevalence figure; indolent SM makes up more than 90% of systemic cases (unverified) and advanced SM is a small minority. A Danish registry estimate of about 10 cases per 100,000 people (unverified, from memory) is the figure most often cited, and a November 2026 review notes diagnostic delays approaching 7 years, so many patients are undiagnosed. I did not find a sourced count of diagnosed or drug-treated patients for the US, EU or Japan.",
- "standardOfCare": "Non-advanced SM is managed with supportive care (H1 and H2 antihistamines, cromolyn, leukotriene blockers, epinephrine for anaphylaxis); avapritinib 25 mg once daily is the only approved KIT inhibitor for indolent SM, and bezuclastinib has an FDA decision due 30 Dec 2026. Advanced SM is treated with avapritinib 200 mg once daily or midostaurin 100 mg twice daily; imatinib covers rare KIT D816V-negative cases, and some patients go to transplant.",
+ "standardOfCare": "Non-advanced SM is managed with supportive care (H1 and H2 antihistamines, cromolyn, leukotriene blockers, epinephrine for anaphylaxis); avapritinib 25 mg once daily is the only approved KIT inhibitor for indolent SM, and bezuclastinib is under FDA review for non-advanced SM (Cogent said on 7 Dec 2026 that the FDA will require a REMS and that it expects the 30 Dec 2026 decision date to be extended). Advanced SM is treated with avapritinib 200 mg once daily or midostaurin 100 mg twice daily; imatinib covers rare KIT D816V-negative cases, and some patients go to transplant.",
  "standardOfCareShort": "Ayvakit; midostaurin; antihistamines and cromolyn",
  "marketSize": "Sanofi reported Ayvakit sales of EUR 203M in Q3 2026 (US EUR 178M) and EUR 570M for the first nine months; Sanofi's market pro-forma Q3 figure was USD 234M, about USD 0.9B annualised across all indications (the SM share is not split out). Blueprint reported USD 479M for 2024. Midostaurin SM sales are not split out in any source I could open.",
  "unmetNeed": "Ayvakit is the only approved KIT inhibitor for indolent SM, so patients who cannot tolerate edema or cognitive effects have no approved alternative. Symptom response is partial: only 25% of PIONEER patients reached a 50% symptom reduction at week 24 (10% on placebo), and no approved drug is shown to eradicate the clone.",
@@ -19,12 +19,12 @@
    "mechanism": "Selective type I KIT inhibitor targeting D816V and other exon 17 mutations, sparing PDGFR alpha and FLT3.",
    "modality": "Small molecule",
    "status": "Filed",
-   "statusDetail": "NDA accepted 16 Mar 2026; PDUFA date 30 Dec 2026, no advisory committee planned and no review issues identified at acceptance.",
-   "dosing": "Oral tablet, once daily (100 mg per HCPLive only; the registry and company releases do not state the dose).",
-   "keyTrial": "SUMMIT Part 2 (NCT05186753), randomized 2:1 double-blind registrational Phase 2, n=178 or 179 (118 or 119 bezuclastinib, 60 placebo; sources differ) in indolent or smoldering SM, plus best supportive care in both arms, 24 weeks then open-label.",
+   "statusDetail": "NDA accepted 16 Mar 2026 with a PDUFA date of 30 Dec 2026 and no advisory committee planned. On 7 Dec 2026 Cogent said the FDA will require a REMS with Elements to Assure Safe Use and that it expects the PDUFA date to be extended; no new date given.",
+   "dosing": "Oral tablet, 100 mg once daily in SUMMIT (Boggs and others, Blood, online 30 Nov 2026).",
+   "keyTrial": "SUMMIT Part 2 (NCT05186753), randomized 2:1 double-blind registrational Phase 2, 179 patients (119 on bezuclastinib 100 mg, 60 on placebo; the safety percentages are on 118 treated) in indolent or smoldering SM, plus best supportive care in both arms, 24 weeks then open-label.",
    "efficacy": "Week 24 MS2D2 total symptom score change -24.3 (-43%) vs -15.4 (-29%), placebo-adjusted -8.9 points (p=0.0002). At least 50% symptom reduction 34.3% vs 18.1% (company record; not in the releases I opened); at least 50% tryptase reduction 87.4% vs 0% (p<0.0001).",
-   "safety": "ALT/AST elevation 22.0% vs 6.6% (grade 3 or higher 5.9% vs 0%); 5.9% stopped for treatment-related events by week 24, all liver enzyme rises that resolved. Hair color change 69.5% vs 5.0%, altered taste 23.7%, nausea 22.0%; serious adverse events 4.2% vs 5.0%; the GIST label carries a boxed hepatotoxicity warning.",
-   "differentiation": "Deeper tryptase reduction than Ayvakit in separate trials and no intracranial bleeding or cognitive signal in the releases, at the cost of liver enzyme elevations and frequent hair color change.",
+   "safety": "ALT/AST elevation 22.0% vs 6.6% (grade 3 or higher 5.9% vs 0%); 5.9% stopped for treatment-related events by week 24, all liver enzyme rises that resolved. Hair color change 69.5% vs 5.0%, altered taste 23.7%, nausea 22.0%; serious adverse events 4.2% vs 5.0%; the GIST label carries a boxed hepatotoxicity warning. For non-advanced SM the FDA will require a REMS with Elements to Assure Safe Use, citing the potential for severe liver injury (Cogent, 7 Dec 2026); Cogent reports no Hy's law or other severe liver injury case in SM patients. Adverse events of grade 3 or higher of any kind were 22.0% vs 10.0% (Boggs and others, Blood, online 30 Nov 2026).",
+   "differentiation": "Deeper tryptase reduction than Ayvakit in separate trials and no intracranial bleeding or cognitive signal in the releases, at the cost of liver enzyme elevations, frequent hair color change and a REMS that Ayvakit does not have.",
    "annualSalesUSDm": 0,
    "salesYear": "Not marketed in SM",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1622229/000119312525157390/d92808dex991.htm"
@@ -180,13 +180,13 @@
    "ticker": "COGT",
    "assetId": "bezuclastinib-nonadvsm",
    "drug": "bezuclastinib (non-advanced SM)",
-   "verdict": "Differentiated",
-   "summary": "SUMMIT shows a placebo-controlled symptom benefit and a much deeper tryptase response than Ayvakit's PIONEER, but the symptom gap is modest on a baseline-adjusted view and the liver enzyme signal is a cost. There is no head-to-head test, and the 30 Dec 2026 FDA decision is the key event.",
+   "verdict": "Comparable",
+   "summary": "SUMMIT shows a placebo-controlled symptom benefit and a much deeper tryptase response than Ayvakit's PIONEER, but the symptom gap is modest on a baseline-adjusted view, and the liver enzyme signal now has a regulatory cost: on 7 Dec 2026 Cogent said the FDA will require a REMS with Elements to Assure Safe Use, which Ayvakit does not have, and that the 30 Dec 2026 decision date will slip. There is no head-to-head test. The verdict moved from Differentiated to Comparable on 8 Dec 2026, the change this entry had said a restrictive liver monitoring requirement would bring.",
    "efficacyVs": "Placebo-adjusted symptom change was -8.9 points on MS2D2 (SUMMIT) versus -5.69 on ISM-SAF (PIONEER), but the scales differ; as a share of baseline, bezuclastinib gained about 14 points over placebo (-43% vs -29%) and avapritinib about 12 (-31% vs -19%, my calculation). At least 50% tryptase reduction was 87.4% vs 53.9%.",
-   "safetyVs": "Bezuclastinib adds ALT/AST elevation (22.0%, grade 3 or higher 5.9%, 5.9% discontinuation) and hair color change (69.5%); Ayvakit's ISM label shows edema and flushing, with 0.7% discontinuation and no intracranial hemorrhage in 246 ISM patients. The GIST label's boxed hepatotoxicity warning (ALT/AST rise 43% with sunitinib) may carry into the SM label.",
-   "convenienceVs": "Both are oral once-daily tablets; Ayvakit offers 25 mg with a 50 mg step-up, while bezuclastinib will likely need baseline and serial liver tests. Cogent has not disclosed the SM dose, price or label wording.",
-   "timingAndCommercial": "Cogent has no partner and a commercial team in place after the Ekitna GIST approval of 24 Nov 2026; cash was USD 791.1M at 30 Sep 2026, funded into late 2028. Sanofi can defend with Ayvakit's established base (USD 234M market pro-forma in Q3 2026), the new 50 mg option and about 3 years of safety follow-up.",
-   "whatWouldChangeView": "A label without a liver boxed warning, or ASH 2026 switch data showing responses in avapritinib-treated patients, would support Best-in-class potential. A restrictive liver monitoring requirement or a complete response letter would move the view to Comparable or Behind."
+   "safetyVs": "Bezuclastinib adds ALT/AST elevation (22.0%, grade 3 or higher 5.9%, 5.9% discontinuation) and hair color change (69.5%); Ayvakit's ISM label shows edema and flushing, with 0.7% discontinuation and no intracranial hemorrhage in 246 ISM patients. The GIST label has a boxed hepatotoxicity warning (ALT/AST rise 43% with sunitinib), and for non-advanced SM the FDA will require a REMS with Elements to Assure Safe Use because of the potential for severe liver injury (Cogent, 7 Dec 2026). Cogent reports no Hy's law or other severe liver injury case in SM patients.",
+   "convenienceVs": "Both are oral once-daily tablets. Ayvakit offers 25 mg with a 50 mg step-up and has no REMS; bezuclastinib would be prescribed under a REMS that the FDA wants for prescriber knowledge of, and adherence to, liver tests early in treatment. The REMS design, price and label wording are not public; every liver REMS read on the FDA's site certifies prescribers and pharmacies and enrols patients.",
+   "timingAndCommercial": "Cogent has no partner and a commercial team in place after the Ekitna GIST approval of 24 Nov 2026; cash was USD 791.1M at 30 Sep 2026, funded into late 2028. Sanofi can defend with Ayvakit's established base (USD 234M market pro-forma in Q3 2026), the new 50 mg option and about 3 years of safety follow-up. The FDA decision, due 30 Dec 2026, is expected to be extended with no new date given, which leaves Ayvakit alone in the market for longer.",
+   "whatWouldChangeView": "Responses in avapritinib-treated patients from the switch sub-study (no abstract on the ASH 2026 programme, though Cogent says more clinical data will be shared there; otherwise early 2027), together with a REMS whose documented liver tests stop after a fixed period (the Aqvesme REMS asks for tests every four weeks for 24 weeks), would move the view back to Differentiated. A REMS that makes each refill depend on documented liver tests for as long as the patient is treated (as the Filspari, Turalio and tolvaptan programmes do), or a complete response letter, would move it to Behind. Certified prescribers and pharmacies, patient enrolment and a boxed warning are common to all four liver REMS read on the FDA's site, so they are the base case and not the bad one."
   },
   {
    "ticker": "COGT",
@@ -204,11 +204,11 @@
  "competitorCatalysts": [
   {
    "date": "2026-12-12",
-   "dateLabel": "ASH, 12-15 Dec 2026, New Orleans",
+   "dateLabel": "ASH, 12 and 14 Dec 2026, New Orleans",
    "company": "Cogent Biosciences",
-   "drug": "bezuclastinib (avapritinib switch cohort)",
-   "event": "First clinical results from the SUMMIT sub-study of about 30 patients switched from avapritinib to bezuclastinib, plus skin and neurocognitive symptom posters.",
-   "whyItMatters": "Tests whether bezuclastinib works in avapritinib-treated patients, the Ayvakit-experienced group that Sanofi defends."
+   "drug": "bezuclastinib (SUMMIT extension and APEX posters)",
+   "event": "Five bezuclastinib posters: SUMMIT extension data on bone-marrow mast cells at 72 weeks and on neurocognitive symptoms, symptom burden against a general-population sample, skin lesions and symptoms, and APEX patient-reported outcomes in advanced SM. The sub-study switching patients from avapritinib has no abstract on the programme, though Cogent said on 7 Dec that more clinical data would be shared at the meeting.",
+   "whyItMatters": "Longer follow-up is now read for liver safety, after the FDA said it will require a REMS; the switch data that would test use after Ayvakit are still to come."
   },
   {
    "date": "2027-01-28",
@@ -349,9 +349,29 @@
   {
    "name": "Wikipedia: Avapritinib (FDA approval dates, orientation only)",
    "url": "https://en.wikipedia.org/wiki/Avapritinib"
+  },
+  {
+   "name": "Cogent: FDA update on the review of bezuclastinib in non-advanced SM (REMS required; PDUFA date expected to be extended)",
+   "date": "2026.12.07",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-update-on-ongoing-review-of-ynqwhp4f5drc.html"
+  },
+  {
+   "name": "FDA list of approved REMS (no entry for Ayvakit), read 8 Dec 2026",
+   "date": "2026.12.08",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm"
+  },
+  {
+   "name": "Boggs and others, Bezuclastinib versus placebo in nonadvanced systemic mastocytosis, Blood, online 30 Nov 2026 (abstract on PubMed)",
+   "date": "2026.11.30",
+   "url": "https://doi.org/10.1182/blood.2026035031"
+  },
+  {
+   "name": "FDA REMS page for Aqvesme (a liver REMS; one of four read for design), read 8 Dec 2026",
+   "date": "2026.12.08",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm?event=IndvRemsDetails.page&REMS=452"
   }
  ],
- "researchNotes": "Unverified: SM prevalence (about 10 per 100,000), KIT D816V share (about 95%), indolent share (over 90%), midostaurin's advanced SM approval year (2017) and sales, masitinib's earlier Phase 3 result and dosing. The 34.3% vs 18.1% (at least 50% symptom reduction) and 65.4% vs 38.6% (at least 30%) SUMMIT rates come from the company record and were not found in any release I opened; the SEC topline gives only p=0.0142 and p=0.0004. SUMMIT n differs by source (178 per the company record, 179 per HCPLive), and the 100 mg dose appears only in HCPLive. Ayvakit sales are converted using Sanofi's own USD pro-forma figure, not an assumed exchange rate; the nine-month EUR 570M growth of 329% reflects the Blueprint acquisition and is not organic. Cross-trial caveats: MS2D2 and ISM-SAF scales differ, and APEX's 65% includes clinical improvement while Ayvakit's label and midostaurin's re-analysis do not. Left out: imatinib (KIT D816V-negative niche), cromolyn and antihistamines (generic supportive care), cladribine and interferon (rarely used), BLU-808 and other anti-KIT agents (no SM Phase 2 or 3 registry trials found), and elenestinib's terminated advanced SM Phase 1. A second tolerability metric was dropped because only two drugs per setting had comparable discontinuation data.",
+ "researchNotes": "Unverified: SM prevalence (about 10 per 100,000), KIT D816V share (about 95%), indolent share (over 90%), midostaurin's advanced SM approval year (2017) and sales, masitinib's earlier Phase 3 result and dosing. The 34.3% vs 18.1% (at least 50% symptom reduction) and 65.4% vs 38.6% (at least 30%) SUMMIT rates come from the company record and were not found in any release I opened; the SEC topline gives only p=0.0142 and p=0.0004. SUMMIT randomized 179 patients (119 and 60) at 100 mg per the Blood paper of 30 Nov 2026; the company releases' 178 is the treated group. Ayvakit sales are converted using Sanofi's own USD pro-forma figure, not an assumed exchange rate; the nine-month EUR 570M growth of 329% reflects the Blueprint acquisition and is not organic. Cross-trial caveats: MS2D2 and ISM-SAF scales differ, and APEX's 65% includes clinical improvement while Ayvakit's label and midostaurin's re-analysis do not. Left out: imatinib (KIT D816V-negative niche), cromolyn and antihistamines (generic supportive care), cladribine and interferon (rarely used), BLU-808 and other anti-KIT agents (no SM Phase 2 or 3 registry trials found), and elenestinib's terminated advanced SM Phase 1. A second tolerability metric was dropped because only two drugs per setting had comparable discontinuation data. 8 Dec 2026: updated for Cogent's release of 7 Dec 2026 (the FDA will require a REMS with Elements to Assure Safe Use for bezuclastinib in non-advanced SM; the 30 Dec 2026 decision date is expected to be extended, no new date). The bezuclastinib (non-advanced SM) verdict moved from Differentiated to Comparable under this file's own stated test; a second check the same day kept the change, and the REMS design is not public. The ASH entry was corrected against the meeting programme: five posters, no abstract on the switch sub-study. Second check, 8 Dec 2026: the verdict stays Comparable. The test for a change of view was rewritten, because certified pharmacies and a boxed warning are common to every liver REMS read on the FDA's site (Aqvesme, Filspari, Turalio, tolvaptan); what differs is how long liver tests must be documented. Dose, patient numbers and the rate of grade 3 or higher events were added from the Blood paper.",
  "_verified": true,
  "_phase2Sweep": {
   "date": "2026-11-27",

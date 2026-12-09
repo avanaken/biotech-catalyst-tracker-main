@@ -1,0 +1,925 @@
+{
+ "ticker": "INBX",
+ "name": "Inhibrx Biosciences, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "La Jolla, California",
+ "website": "https://www.inhibrx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, activist or strategic review has been announced, but there has been takeover talk. On 22 Apr 2026 a news agency, citing unnamed people familiar with the matter, reported that three large drug makers (Merck & Co, Merck KGaA and Ono) had shown early interest in ordastobart; people close to the talks thought it could be valued at more than $8 billion if trials confirmed its promise, and the two drugs together at more than $9 billion in a spin-off, against about $1 billion put on it in earlier talks; Inhibrx and Merck declined to comment and the other two did not respond. The shares closed 37% higher that day after touching an intraday high of $155.29. No deal has followed. Since then the head and neck trial was narrowed to a subgroup of 10 against 9 patients, the rival petosemtamab won its Phase 3 trial, and the shares have roughly halved from the April high. The company was spun out of Inhibrx, Inc. on 29 May 2024, the day before Sanofi bought that company for INBRX-101; a Sanofi subsidiary still holds 8.0% of the shares (1,157,926). In 2025 the company sought a transaction for ozekibart; the February 2026 deck said it was on pause and the 10-K (19 Mar 2026) says it is not being actively pursued. The EDGAR filing list since 1 Jan 2025 (checked 9 Dec 2026) holds no Schedule 13D, tender-offer schedule or merger proxy; only passive 13G filers. The Oxford loan's covenants restrict disposals and mergers.",
+ "profile": "clinical_stage",
+ "oneLiner": "Inhibrx Biosciences develops antibodies built from single-domain binders: ozekibart (INBRX-109), a four-armed DR5 agonist that is under FDA review in unresectable or metastatic conventional chondrosarcoma with a decision due by 14 Apr 2027, and ordastobart (INBRX-106), a six-armed OX40 agonist in a Phase 2/3 trial with pembrolizumab in head and neck cancer.",
+ "whyOnList": "Researched on request on 9 Dec 2026: both of its clinical drugs are on the tracker's New mechanisms list (ozekibart, DR5; ordastobart, OX40), and its first-pass row put it on the value screen. At $79.84 the market cap is $1,179M on 14.77M shares, and with $199.5M of cash against $299.75M owed to Oxford (principal and the 9% final fee) the market pays about $1.28B for the drugs. The model values them at -$4M: ozekibart in chondrosarcoma $47M, a first-line colorectal cancer use -$23M and ordastobart in HPV-positive oropharyngeal cancer -$27M. After net debt that is -$5.61 per diluted share. A share cannot be worth less than nothing: the negative figure means the loan and the trials exceed what the model gives the drugs. After overhead and interest it is -$23.05: with the model value below zero no price on the model would sell new shares, so the $580M raise is left out and the equity is worth nothing. Chondrosarcoma is a rare cancer: on my count about 170 US patients a year would start the drug, which supports about $65M of peak sales worldwide against the company's claim of more than $500M, and the price needs about $1.5B. Takeover talk is the main explanation of the gap: in April 2026 a news agency reported early interest in ordastobart from three large drug makers; no deal has followed and the shares have roughly halved since. The next 18 months turn on the FDA decision of 14 Apr 2027 (with Form 483 findings at the manufacturer or manufacturers of the drug substance and the drug product), the colorectal data in the first quarter of 2027, the HexAgon expansion around mid-2027 and a large raise.",
+ "therapeuticAreas": [
+  "Oncology"
+ ],
+ "market": {
+  "price": 79.84,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1179.2,
+  "sharesBasicM": 14.77,
+  "sharesDilutedM": 18.5,
+  "sharesNote": "Basic: 14,769,076 common shares at 6 Nov 2026 (cover of the Q3 10-Q); no sales under the at-the-market programme signed 13 Nov 2026 have been reported, so no shares are added; $79.84 x 14.77M = $1,179M. The 991,849 pre-funded warrants (exercise price $0.0001, from the August 2023 placement) are not in the basic count but count in full in the diluted count; with them the market value is $1,258M. Diluted, by the treasury-stock method at $79.84 (my arithmetic on the finance file's figures): options 3,380,838 at a weighted average of $19.00 at 30 Sep 2026 (S-3ASR). Using that one average would net the 105,000 options granted in 2026 at $110.07 against the rest, so I take them out as out of the money; the remaining 3,275,838 have an implied average of $16.08 ($64,235,922 - $11,557,350 = $52,678,572), which buys back 659,802 shares at $79.84, net 2,616,036. The 60,000 options granted after 30 Sep at $90.53 are out of the money. Lender warrants: 140,741 at $14.21 (net 115,692), 21,518 at $69.71 (net 2,730), 21,457 at $93.21 (none). Diluted = 14,769,076 + 991,849 + 2,616,036 + 115,692 + 2,730 = 18,495,383, about 18.50M. With the single $19.00 average it would be 18.46M. No restricted or performance stock units, employee purchase plan or convertible debt is disclosed. At the mean analyst target of $258.33 every option and warrant is in the money: options 3,440,838 with $69.7M of proceeds net 3,171,154 shares, warrants net 162,424, diluted about 19.09M. The company's September 2026 deck shows 19.7M fully diluted. Not counted: warrants on any Term D draw (2.0% of the amount drawn divided by the exercise price) and the 335,940 shares still available for grant.",
+  "cashUSDm": 199.5,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported: cash and cash equivalents of $199.469M at 30 Sep 2026, with no marketable securities and no restricted cash (Q3 10-Q; XBRL). No pro forma adjustment: no financing has closed since the balance-sheet date, and the $150M at-the-market programme (13 Nov 2026) has reported no sales. Cash was $219.5M on 6 Aug 2026 after the $100M Term C draw (Q2 release). Operating cash use was $34.6M in Q3 2026 and $102.5M in the nine months, so about $25M will have been spent between 30 Sep and the 25 Nov price date; the model does not deduct it, as for the other records. The Oxford loan requires $40.0M of liquidity at all times, so about $160M of the cash is free to spend.",
+  "debtUSDm": 299.75,
+  "debtNote": "The Oxford Finance loan: $275.0M of principal drawn (Term A $100.0M January 2025, Term B $75.0M 18 Mar 2026, Term C $100.0M 15 Jul 2026) plus the final payment fee of 9.0% of principal, $24.75M, which is owed whenever the loan is repaid and so is counted here as well: $299.75M. The carrying amount at 30 Sep 2026 was $276.7M after a $23.0M discount (Q3 10-Q). Interest is 5.61% plus the greater of one-month Term SOFR or 4.34%, about 10% a year in cash (about $27M a year; effective rate with fees and discount 18.2%), charged in the spending; interest only to 1 Feb 2028, then 23 equal monthly payments of principal and interest from 1 Mar 2028 to maturity on 1 Jan 2030; prepayment fee 2% to 5%. Covenants: $40.0M of minimum liquidity at all times, a material-adverse-change default, a first lien on substantially all assets including patents and a pledge of the stake in Poplar Therapeutics. A further $225.0M (Term D) is at the lenders' sole discretion and is not counted. Left out by the tracker's definition: operating leases of $4.7M. There is no deferred revenue. The company had a stockholders' deficit of $85.9M at 30 Sep 2026.",
+  "quarterlyOpexUSDm": 33.7,
+  "runwayGuidance": "The Q3 10-Q (13 Nov 2026) says cash of $199.5M will fund operations for at least the next 12 months, the same words as the 10-K in March 2026; no results release in 2026 gives a runway or cost guidance in figures. The 10-Q expects R&D to rise and pre-commercial spending to be significant. Operating cash use was $102.5M in the nine months to 30 Sep 2026 (Q1 $38.0M, Q2 $29.9M, Q3 $34.6M) and $129.8M in 2025. A $150M at-the-market programme with Stifel and LifeSci Capital and an automatic shelf were filed on 13 Nov 2026; no sales reported.",
+  "ltmRevenueUSDm": 2.0,
+  "consensusPriceTargetUSD": 258.33,
+  "analystRatingSummary": "4 analysts (S&P Global data on stockanalysis.com, page updated 16 Nov 2026; secondary): consensus Buy (3 strong buy, 1 hold); mean target $258.33, median $230, range $220 to $325. Named: Stifel $325 (16 Nov 2026), H.C. Wainwright $220, cut from $245 (16 Nov 2026), LifeSci Capital $230 (8 Sep 2026). Consensus revenue $2.0M for 2026 and $31.95M for 2027; later years not shown. No analyst peak-sales figure by drug was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Partner payments: Pfizer's non-exclusive licence to the 4-1BB single-domain antibody patents (24 Aug 2026) paid $2.0M up front (in cash) and could pay up to $36.5M a product and $109.5M across three products in milestones and royalties of up to 1%, but no milestone is dated and Pfizer's plans are not disclosed, so nothing can be dated or weighted; at an assumed 10% chance of $10M about 2030 it would be worth under $1M. Scithera (31 Mar 2025; $1.3M received; up to $41.25M a target, fully constrained by the company) and Regeneron's options on binders for cell therapy (option fees in the low single-digit millions, no revenue since the $0.2M of extensions in 2024) are the same: no dated amount. Elpiscience works on INBRX-106 (as ES102, my reading of the registry; no filing states the code) and could owe royalties of undisclosed size; the company calls it immaterial. INBRX-101 belongs to Sanofi: the company receives nothing from it, and the $5.00 contingent value right from the 2024 merger is owed by the acquirer to the former parent's holders, not to this company. The equity stake in Poplar Therapeutics has no disclosed value and is pledged to Oxford. Tax: federal operating losses of about $183.1M (no expiry, usable against 80% of taxable income), state losses of $32.8M and research credits carried at $8.2M at 31 Dec 2025; the former parent kept the pre-separation losses. The tracker taxes all profit at 21% and does not value losses, so this is unvalued upside. Not valued, and described in researchNotes: ozekibart in Ewing sarcoma, ordastobart in non-small cell lung cancer and breast cancer, and the unnamed discovery programmes.",
+ "thesis": {
+  "bull": [
+   "Ozekibart is the first drug to beat placebo in a randomised trial in unresectable or metastatic conventional chondrosarcoma: in ChonDRAgon (206 patients, blinded, central review) progression-free survival was 5.52 against 2.66 months, hazard ratio 0.479 (p<0.0001), consistent in IDH-mutant and IDH-wild-type disease. No systemic drug is approved for these patients; the FDA accepted the BLA, having identified no filing review issues at that time, and set a goal date of 14 Apr 2027, with Fast Track and orphan designations.",
+   "The same antibody adds activity to chemotherapy in two other cancers: 32 of 51 evaluable patients with relapsed Ewing sarcoma responded with irinotecan and temozolomide, and 20% of 45 mostly fourth-line colorectal cancer patients responded with FOLFIRI, where the company cites 1% to 6% for today's late-line drugs; the FDA's written feedback in November 2026 left the company believing its first-line colorectal plan is substantially aligned.",
+   "Ordastobart with pembrolizumab doubled the confirmed response rate of pembrolizumab alone in a randomised Phase 2 in first-line head and neck cancer (48.3% against 26.5%), with 13.8% complete responses against none and median progression-free survival of 9.6 against 4.9 months (immature); in the HPV-positive patients 8 of 10 responded against 3 of 9.",
+   "Both drugs are wholly owned with patents to 2036 to 2044, and the company kept the 4-1BB and library patents it can license (Pfizer paid $2.0M in August 2026)."
+  ],
+  "bear": [
+   "The market is small. Chondrosarcoma affects about 1,100 Americans a year and the company itself counts 200 to 400 new patients a year with unresectable or metastatic conventional disease; on my count about 170 a year would start the drug, for about 8 months each, which supports about $65M of peak sales worldwide on my estimate, not the more than $500M the company claims.",
+   "Approval is not settled: Form 483 observations went to the company, to some ChonDRAgon investigators and to the manufacturer or manufacturers of the drug substance and the drug product, and the company says a Complete Response Letter is possible. Deaths from side effects were 3.7% against 1.5% on placebo, one from liver failure led to a partial clinical hold in 2023, and the response rate and survival have never been reported.",
+   "Ordastobart's case narrowed: it caused far more serious side effects than pembrolizumab alone (treatment-related Grade 3 or worse 48.4% against 11.8%; 35.5% stopped against 14.7%), the trial is now limited to HPV-positive patients on a subgroup of 10 against 9, and the Phase 3 planned for Q3 2026 was put off. Petosemtamab won a Phase 3 survival endpoint in the same first-line setting on 28 Oct 2026 whatever the HPV status, and the shares fell 23% that day (a link inferred from the date; no source makes it).",
+   "Every other DR5 and OX40 agonist in the registries has been stopped, among them IGM's aplitabart, which was also tested with FOLFIRI in colorectal cancer.",
+   "The balance sheet is stretched: $199.5M of cash against $299.75M owed to Oxford at about 10% interest, principal payments from March 2028 and maturity on 1 Jan 2030, a $40M liquidity covenant, a stockholders' deficit, runway stated only as at least 12 months, and a new $150M at-the-market programme. On the record's own schedule cash reaches the $40M floor around the second half of 2027, before meaningful sales; on my figures the company needs about $580M of new money before 2031.5."
+  ],
+  "keyDebate": "Is ozekibart a rare-cancer drug worth tens of millions a year in chondrosarcoma with options in Ewing sarcoma and colorectal cancer, or the base of a multi-indication franchise, and is ordastobart worth a takeover? The market pays about $1.28B for the drugs, mainly on the takeover talk reported in April 2026, which has faded without a deal; the model gives them -$4M, and the price would need about $1.5B of peak sales in chondrosarcoma or a colorectal approval treated as near certain and more."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Dec 2026 (registry estimate)",
+   "certainty": "estimated",
+   "event": "ChonDRAgon study completion on the registry (NCT04950075); no new data are promised with it",
+   "assetId": "ozekibart-conventional-chondrosarcoma",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "The company reports the response rate or an overall survival update, with no survival deficit on ozekibart.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT04950075"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "Interim results from the two new colorectal cohorts: ozekibart with FOLFIRI and bevacizumab (2L+, irinotecan-naive, about 30 patients) and with trifluridine/tipiracil and bevacizumab (3L+, about 30)",
+   "assetId": "ozekibart-colorectal-cancer",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Confirmed responses in 30% or more of irinotecan-naive patients and in 15% or more with trifluridine/tipiracil (SUNLIGHT gave 6.1% without ozekibart), no liver toxicity signal, and a first-line trial design named.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm"
+  },
+  {
+   "date": "2027-03-20",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mid to late March 2027 (estimated from the 2026 10-K date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and 10-K: cash, runway statement, any at-the-market sales, launch readiness",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Runway stated beyond 12 months without a going-concern note, launch costs given, at-the-market sales at prices near or above today's.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000006/inbx-20251231.htm"
+  },
+  {
+   "date": "2027-04-14",
+   "windowEnd": "2027-04-14",
+   "dateLabel": "14 Apr 2027 (PDUFA goal date)",
+   "certainty": "fixed",
+   "event": "FDA decision on the ozekibart BLA in unresectable or metastatic conventional chondrosarcoma (the odds shown, 55%, are the chance of approval on the decision date itself; the chance of approval in the end, on the date or after one resubmission, is 72%, the line's next-catalyst and approval figure in the model)",
+   "assetId": "ozekibart-conventional-chondrosarcoma",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Approval for all-comers regardless of IDH status, liver monitoring in warnings rather than a boxed warning or REMS, and no delay from the Form 483 findings at the company, trial sites and the manufacturer or manufacturers of the drug substance and the drug product.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000033/exhibit991-pressreleasebla.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided: around mid-2027)",
+   "certainty": "guided",
+   "event": "First readout of the HexAgon-HN expansion of about 50 patients with first-line HPV-positive oropharyngeal cancer (PD-L1 CPS 1 or more), ordastobart with pembrolizumab against pembrolizumab",
+   "assetId": "ordastobart-hpv-positive-opscc",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "A confirmed response rate at least 25 points above pembrolizumab alone in about 60 HPV-positive patients, fewer discontinuations than the 35.5% seen so far, and a stated FDA view on an accelerated path.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "Initial results of ordastobart with pembrolizumab and platinum chemotherapy before surgery in stage II to IIIB non-small cell lung cancer (cohort F8 of NCT04198766); not modelled",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "A pathological complete response rate clearly above the 18.1% of pembrolizumab with chemotherapy in KEYNOTE-671, with no added surgical delays.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; quarter not given)",
+   "certainty": "guided",
+   "event": "Enrolment completes in the Ewing sarcoma cohorts of ozekibart with irinotecan and temozolomide, and the company discusses the data with the FDA (no date); not modelled",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "An FDA view that a single-arm or small randomised study could support accelerated approval, or an NCCN listing that allows paid use.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000063/exhibit991-pressreleasenov.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Mid-2027 to Q1 2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise (at-the-market sales or an offering) before cash reaches the $40M covenant floor, around the second half of 2027 on the record's own schedule; I assume about $580M of new equity to 2031.5",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Money raised after approval at or above today's price, or a partner outside the US paying a large sum up front.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000061/inbxs-3asrxnovember2026atm.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "FDA alignment on the HexAgon accelerated path and start of the Phase 3 part (about 350 patients in the 10-K's sizing), which the company says follows the expansion readout",
+   "assetId": "ordastobart-hpv-positive-opscc",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Phase 3 open by the end of 2027 with progression-free and overall survival as co-primary endpoints and FDA agreement that the expansion's response rate can support accelerated approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm"
+  },
+  {
+   "date": "2028-02-01",
+   "windowEnd": "2028-02-01",
+   "dateLabel": "1 Feb 2028 (contractual)",
+   "certainty": "fixed",
+   "event": "Interest-only period on the Oxford loan ends; 23 monthly payments of principal and interest (about $13M a month on my arithmetic) run from 1 Mar 2028 to maturity on 1 Jan 2030",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Cash well above the $40M covenant floor, or the loan refinanced on better terms.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm"
+  },
+  {
+   "date": "2028-02-01",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "From Feb 2028 (registry primary completion; rival)",
+   "certainty": "estimated",
+   "event": "Rival readout: Servier's ivosidenib Phase 3 CHONQUER in IDH1-mutant conventional chondrosarcoma (NCT06127407, 156 patients) reaches primary completion",
+   "assetId": "ozekibart-conventional-chondrosarcoma",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For Inhibrx, a weak or delayed ivosidenib result; a clear win would give IDH1-mutant patients, up to about half of the total, an oral alternative from about 2029.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06127407"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (my estimate; the trial is not registered)",
+   "certainty": "estimated",
+   "event": "Start of a first-line metastatic colorectal registrational trial of ozekibart with chemotherapy, on the plan the company says the FDA's written feedback substantially supports",
+   "assetId": "ozekibart-colorectal-cancer",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A randomised trial of about 600 patients registered and funded, alone or with a partner.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ozekibart-conventional-chondrosarcoma",
+   "drug": "ozekibart",
+   "brand": "none yet",
+   "codes": "INBRX-109",
+   "indication": "Unresectable or metastatic conventional chondrosarcoma in adults (grade 2 and 3 in the trial), whatever the IDH status",
+   "modality": "antibody",
+   "target": "DR5 (TRAIL receptor 2)",
+   "mechanism": "A humanised tetravalent antibody built from four single-domain binders to DR5, the death receptor that the natural ligand TRAIL uses to trigger cell death. Clustering four receptors at once is meant to kill tumour cells without needing cross-linking by immune cells, which earlier two-armed DR5 antibodies required and which limited them. Given into a vein at 3 mg/kg every three weeks. Liver injury is the known risk of the mechanism and comes in the first cycle.",
+   "stage": "Filed",
+   "stageDetail": "BLA submitted in April 2026 and accepted on 15 Jun 2026, the FDA having identified no filing review issues at that time; PDUFA goal date 14 Apr 2027. Review type and any advisory committee not stated (a goal date ten months after acceptance points to a standard review, my inference). It rests on one randomised, blinded, placebo-controlled trial (ChonDRAgon, 206 patients, labelled Phase 2 on the registry, registrational in the company's words); no source states that the FDA agreed in advance that one trial would suffice. Pre-approval inspections produced Form 483 observations at the company and some ChonDRAgon investigators (Q2 10-Q) and at the manufacturer or manufacturers of the drug substance and the drug product (Q3 10-Q, whose wording could describe one manufacturer making both). Nothing has been filed outside the US.",
+   "designations": "FDA Fast Track (January 2021) and orphan drug designation (November 2021) for unresectable or metastatic conventional chondrosarcoma; EU orphan designation (August 2022). No breakthrough designation found.",
+   "rights": "Wholly owned worldwide (four solely owned patent families) with an exclusive, royalty-free licence from the former parent to shared intellectual property in this field (Form 10). No royalty or milestone owed to anyone was found. In 2025 the company sought a sale or spin-off of ozekibart; the February 2026 deck put it on pause pending the HexAgon data and the 10-K says it is not being actively pursued. Made by contract manufacturers the company does not name. All assets are pledged to Oxford.",
+   "econType": "owned",
+   "netMarginPct": 38,
+   "econNote": "My assumption: Inhibrx sells it in the US, where it is building a small launch team (Q2 10-Q), and licenses it outside the US, where nothing is filed: no partner exists, and the royalty of about 20% is my assumption (the EU orphan designation would support a partner's filing). On the first draft's build, US sales were about 72.5% of the total ($58M of $80M), at about 45%: a small specialist team calling on sarcoma centres, liver monitoring support and medical affairs cost about $20M a year, a large share of a small drug's sales, plus cost of goods of about 8% for an antibody at 3 mg/kg; that is below the 50% to 55% the tracker uses for cancer drugs with larger sales (OLMA 50, IAM 44, RLAY 42 for a Phase 3 line) and below Denali's 46.75% for a rare-disease launch. Outside the US, about 27.5% of sales, at the 20% royalty. 0.725 x 45 + 0.275 x 20 = 38.1, so 38%. On the second check's build the US is about 58% of sales ($38M of $65M), which gives 0.58 x 45 + 0.42 x 20 = 34.5%; both reviewers kept 38%, within the commercial reviewer's own range of 35% to 45%, and the model keeps it (at 35% the model value is -$5.91 a share). With the royalty at half that rate (10%) the margin is about 34% and the model value -$6.01 a share instead of -$5.61; at twice the rate (40%) about 46% and -$4.81. Margin 8 points lower (30%): -$6.42; 8 points higher (46%): -$4.81. If Inhibrx sold it in Europe itself the margin there would be no higher on these volumes. No royalty is owed to others.",
+   "peakSalesUSDm": 65,
+   "peakSalesBasis": "My estimate, rebuilt from the bottom up by the second check (the first draft had $80M); no independent count by line exists in the fact files and no analyst figure by drug was found. Patients: US chondrosarcoma incidence is about 0.33 per 100,000 a year in SEER (ISPOR 2026 poster, seen in a search summary), about 1,100 a year, and the company's 10-K says about 1,400; about 80% are conventional, about 900 to 1,100 a year. Most conventional tumours are grade 1 and fewer than one in ten of those spread, so I take 15% to 30% of conventional cases to become unresectable or metastatic (my assumption), about 150 to 330 a year, against the company's own 200 to 400 newly diagnosed first-line patients (September 2026 deck, citing SEER and CancerMPact); the first draft took 300 eligible patients a year, the top of the range. About 70% are treated (no approved alternative; ivosidenib is off label for IDH1-mutant tumours only; patients with chronic liver disease were excluded from the trial): about 170 starts a year at steady state (range about 110 to 230). The company also counts 2,000 to 3,000 US patients living with advanced disease, which sits oddly with the 2% five-year survival of 171 unresectable patients in the Rizzoli and Leiden series (van Maldegem 2014) unless many have slow grade 2 disease; I take part of that pool as extra starts in the first years, which shows in the ramp rather than the peak. Time on drug: median progression-free survival 5.52 months; with a hazard ratio of 0.479 against a placebo median of 2.66 months, the mean is about 8 months (2.66 / ln 2 / 0.479), less early stops for liver toxicity, so about 0.7 years (the first draft derived the same 8 months and then used 0.75 years). Price: no drug is approved for the use; comparable rare-tumour drugs list at about $150,000 (Tazverik, epithelioid sarcoma) to about $350,000 to $400,000 a year (Ogsiveo, desmoid tumours: $7,746.58 for 14 tablets in January 2026, at a labelled 150 mg twice a day, the dose being my reading of the label), and the company speaks of ultra-rare oncology pricing. I take about $320,000 a year net. US: 170 x 0.7 x $320,000 = about $38M. Outside the US: Europe and Japan together hold about as many patients; no partner exists, and I assume a licensee sells at about half the US price with slower uptake, about $20M to $30M of end-market sales, $27M here. Total about $65M. Range: low about $35M (150 starts a year, 6 months, $280,000 net, little outside the US); high about $150M (330 starts, 0.9 years, $400,000, $40M outside the US). Years to peak 3, between the first draft's 4 and the commercial reviewer's 2: there is no alternative treatment and a pool of existing patients, and comparable rare-tumour launches reached most of their sales within two to three years, but the only figure behind 2 is the consensus revenue of $31.95M for 2027 on a secondary site, which the model, launching in late 2027, does not reach. Hard evidence: Ogsiveo reached $172M in its first full year in desmoid tumours, with about 1,000 to 1,650 new US patients a year and treatment for years; Tazverik, with about 300 eligible US patients in epithelioid sarcoma, produced only limited revenue (Epizyme reported $15.8M of total revenue in 2020 and $37.4M in 2021 including follicular lymphoma). Chondrosarcoma looks more like the second than the first. The company claims more than $500M worldwide for each sarcoma use (deck slide 42; also in a secondary call summary); a vendor report puts the whole 2025 chondrosarcoma market across seven major markets at about $15M (search summary). My figure differs from the company's because it rests on a few hundred patients a year treated for months, not years. Not counted: paid off-label use in Ewing sarcoma if the company wins an NCCN listing, which it is evaluating.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.75,
+   "yearsToPeak": 3,
+   "loeYear": 2039.3,
+   "loeBasis": "Twelve years of US reference-product exclusivity from a first approval on 14 Apr 2027 runs to April 2039 (2039.3); it belongs to the molecule, so every ozekibart use ends at the same date, and the colorectal line now uses it too (one molecule, one date). If approval comes after a Complete Response Letter, exclusivity starts later as well; the model keeps 2039.3. Orphan exclusivity would run to April 2034. The four patent families expire between 2036 and 2043 (my reading of the filings) before any extension and the filings do not say which is composition of matter, so I rest on the biologic exclusivity; protection from the patents beyond 2039 is upside, and a biosimilar maker may well wait longer for a market this small. With exclusivity two years shorter (2037.3) the model value falls from -$5.61 to -$5.93 a share. Medicare can set a price from the 13th year after approval for a biologic (about 2040), after this date; and under the 2025 law a drug approved only for orphan uses is excluded until a non-orphan approval such as colorectal cancer starts the clock, so negotiation does not bite before exclusivity ends. Launch 2027.75, moved by the second check from 2027.4: that date assumed approval on the goal date, but nearly half the outcomes in the rationale are a delay, and a comparable letter confined to manufacturing at another company was still unresolved seven months later (one reviewer's example, from a secondary source).",
+   "remainingDevCostUSDm": 25,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 72,
+   "posApprovalPct": 72,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate for a filed drug is about 90% under the tracker's rules. The efficacy case is strong for the setting: a randomised, blinded, placebo-controlled trial with central review, hazard ratio 0.479 (95% CI 0.33 to 0.68, p<0.0001), consistent across subgroups, in a disease with no approved systemic drug, Fast Track, orphan status and a BLA accepted with no filing review issues identified at that time. Three adjustments down, each stated. (1) Inspections, -10: Form 483 observations at the company and at some ChonDRAgon investigators, and at the manufacturer or manufacturers of the drug substance and the drug product in pre-approval inspections, with the company itself saying a Complete Response Letter is possible; the tracker's rule after a manufacturing or inspection CRL is 50% to 60%, and a delay is more likely than a refusal. (2) Liver safety, -5: one fatal liver failure led to a partial clinical hold in early 2023, deaths from adverse events were 3.7% against 1.5% on placebo, Grade 3 or worse events 39.0% against 25.4% and treatment-related liver events 11.8% against 4.5%; acute liver failure was seen in 2 of 210 Phase 1 patients. (3) Evidence not reported, -3: neither the response rate nor overall survival has been disclosed (the placebo arm could cross over, which would confound survival), and the FDA increasingly asks for survival data to rule out harm. Result 90 - 10 - 5 - 3 = 72%. Built from outcomes (the second check, in place of the first draft's product of two figures): approval on the goal date about 55%; a Complete Response Letter for manufacturing or inspection reasons about 25%, followed by approval later about four times in five (20 points); a letter on clinical grounds, or a refusal, the rest, about 20%, followed by approval later about one time in five (4 points). That sum, 55 + 20 + 4, is about 79%; I keep the lower 72% from the adjustments above, the more cautious figure, which leaves room for a second letter after a resubmission. How the figures relate: approval on the decision date of 14 Apr 2027 is about 55%, the figure the catalyst list shows for that date; approval in the end is 72%, kept below the outcome sum of about 79% as the more cautious figure; the launch year of 2027.75 rather than the decision date carries the expected delay. The line's next event is the FDA's decision on the application, counting approval on the decision date or after one resubmission, so its next-catalyst figure equals the approval figure, 72%, as in the tracker's other Filed lines (COGT, CGEM, CELC); the first draft's 80% counted a letter confined to manufacturing as a pass while its approval figure was 72%. Peers: Cullinan's zipalertinib (CGEM, filed, 90%) and Celcuity's gedatolisib in PIK3CA-mutant breast cancer (CELC, filed, 92%) carry no inspection or safety imbalance; CG Oncology's cretostimogene (CGON, 82%) is a Phase 3 drug with a strong single-arm package. Mine sits ten or more points below each for the inspection findings and the death imbalance. With approval certain the line is worth $74M and the model value rises to -$4.13 a share; if it fails, -$9.42.",
+   "keyTrial": "ChonDRAgon (NCT04950075): randomised 2:1, blinded, placebo-controlled; 206 patients (137 ozekibart, 69 placebo) with grade 2 or 3 unresectable or metastatic conventional chondrosarcoma at 67 to 68 sites in the US, Australia and Europe; stratified by line of therapy, grade and IDH1/2 status; ozekibart 3 mg/kg every three weeks; primary endpoint progression-free survival by real-time central review (151 events needed). Started September 2021 (the company says June 2021), primary completion 30 Sep 2025, study completion December 2026 (registry).",
+   "efficacy": "Median progression-free survival 5.52 against 2.66 months; stratified hazard ratio 0.479 (95% CI 0.33 to 0.68), p<0.0001; events 94 (68.6%) against 55 (79.7%); disease control 54.0% against 27.5% (p<0.001); benefit consistent in IDH-mutant and IDH-wild-type disease; later decline in pain and physical function (no figures). Response rate and overall survival not reported. Phase 1 chondrosarcoma cohorts: disease control 87.1% (27 of 31), 2 partial responses, median progression-free survival 7.6 months (Subbiah 2023).",
+   "safety": "ChonDRAgon (136 ozekibart, 67 placebo): any adverse event 94.9% against 92.5%; Grade 3 or worse 39.0% against 25.4%; serious 27.9% against 17.9%; treatment-related Grade 3 or worse 10.3% against 1.5%; treatment-related liver events 11.8% against 4.5%; deaths from adverse events 5 (3.7%) against 1 (1.5%), of which one treatment-related (a fatal liver failure early in the trial, before screening for liver risk and closer early monitoring were added); 4 (2.9%) stopped for side effects against none. Most common treatment-related events fatigue, constipation and nausea. Phase 1 (210 patients): acute liver failure in 2 (1%). Novartis's tetravalent DR5 Nanobody TAS266 was stopped after liver enzyme rises in 3 of 4 patients, linked to pre-existing anti-drug antibodies.",
+   "evidenceGaps": "Response rate, overall survival, dose reductions and time on treatment not disclosed. The FDA has not said whether the review is standard or priority, whether an advisory committee is planned, or whether one trial suffices. The content of the Form 483 observations is not public. No count of US patients by line from an independent source; the company's prevalence of 2,000 to 3,000 and its incidence of 200 to 400 have not been reconciled. No price, no launch budget, no partner or filing outside the US.",
+   "nextCatalyst": "FDA decision on the application (PDUFA goal date 14 Apr 2027), counting approval on the decision date or after one resubmission: 72% in the model; approval on the date itself about 55%.",
+   "competition": "No systemic drug is approved for the use. Off-label options (pazopanib, mTOR inhibitors, dasatinib, ivosidenib for IDH1-mutant tumours) have no randomised support; the longest mean progression-free survival in a 50-patient first-line series was 6.7 months with antihormonal therapy. The main rival is Servier's oral ivosidenib: Phase 3 CHONQUER (156 patients, IDH1-mutant only, placebo-controlled) reaches primary completion in February 2028; in Phase 1 it gave median progression-free survival of 5.6 months in 21 patients and 7.4 months with a 23.1% response rate in 13 conventional tumours. IDH1/2 mutations occur in up to 65% of chondrosarcomas, so an approved ivosidenib from about 2029 would take part of the IDH1-mutant patients. Other DR5 agonists (IGM's aplitabart, Genmab's HexaBody-DR5/DR5, AbbVie's eftozanermin alfa) were all terminated.",
+   "categoryName": "Chondrosarcoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "ivosidenib (Tibsovo, Servier; IDH1-mutant, Phase 3), pazopanib, sirolimus and temsirolimus, dasatinib (off label), aplitabart (IGM, DR5, terminated)",
+   "risks": [
+    "A Complete Response Letter for the Form 483 findings at the manufacturer or manufacturers of the drug substance and the drug product, the company or trial sites, delaying launch by a year or more",
+    "A boxed warning, REMS or narrow label for liver toxicity, or an FDA request for survival data",
+    "Fewer patients than the company counts: about 170 starts a year treated for months",
+    "Ivosidenib takes IDH1-mutant patients from about 2029 if CHONQUER succeeds",
+    "A first launch funded by a raise, with the Oxford loan amortising from March 2028"
+   ],
+   "sources": [
+    {
+     "name": "Inhibrx release: FDA accepts ozekibart BLA, PDUFA goal date 14 Apr 2027 (8-K exhibit)",
+     "date": "2026.06.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000033/exhibit991-pressreleasebla.htm"
+    },
+    {
+     "name": "Inhibrx release: ChonDRAgon topline, CRC and Ewing updates (8-K exhibit)",
+     "date": "2025.10.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791925000089/exhibit991-pressreleaseoct.htm"
+    },
+    {
+     "name": "Inhibrx investor presentation, September 2026 (8-K exhibit)",
+     "date": "2026.09.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000050/inhibrxpresentation_sept.htm"
+    },
+    {
+     "name": "Inhibrx Biosciences 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm"
+    },
+    {
+     "name": "Inhibrx Biosciences 10-Q for the quarter ended 30 Jun 2026",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000042/inhibrx-20260630.htm"
+    },
+    {
+     "name": "Inhibrx Biosciences 10-K for 2025",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000006/inbx-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04950075 (ChonDRAgon)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT04950075"
+    },
+    {
+     "name": "Subbiah et al., Phase 1 of INBRX-109, Clin Cancer Res",
+     "date": "2023.08.01",
+     "url": "https://doi.org/10.1158/1078-0432.CCR-23-0974"
+    },
+    {
+     "name": "Form 10 information statement for the spin-off (licence from the former parent; Phase 1 liver safety)",
+     "date": "2024.05.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000110465924058411/tm243190-9_ex99x1.htm"
+    },
+    {
+     "name": "van Maldegem et al., outcome of unresectable conventional central chondrosarcoma, Cancer",
+     "date": "2014.10.15",
+     "url": "https://doi.org/10.1002/cncr.28845"
+    },
+    {
+     "name": "Rock et al., systemic therapy for chondrosarcoma, Curr Treat Options Oncol",
+     "date": "2022.02.01",
+     "url": "https://doi.org/10.1007/s11864-022-00951-7"
+    },
+    {
+     "name": "Tap et al., ivosidenib in IDH1-mutant chondrosarcoma, J Clin Oncol",
+     "date": "2020.05.20",
+     "url": "https://doi.org/10.1200/JCO.19.02492"
+    },
+    {
+     "name": "Tap et al., long-term follow-up of ivosidenib in chondrosarcoma, Clin Cancer Res",
+     "date": "2025.06.03",
+     "url": "https://doi.org/10.1158/1078-0432.CCR-24-4128"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06127407 (ivosidenib CHONQUER Phase 3)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06127407"
+    },
+    {
+     "name": "ISPOR Europe 2026 poster: incidence of malignant chondrosarcoma in the US, SEER 2000-2023 (seen in a search summary)",
+     "date": "2026.11.01",
+     "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2026/poster-session-1-5/the-incidence-mortality-and-survival-of-malignant-chondrosarcoma-in-the-united-states-a-surveillance-epidemiology-and-end-results-seer-2000-2023-database-analysis"
+    },
+    {
+     "name": "SpringWorks Connecticut price disclosure for Ogsiveo (WAC per 14 tablets; seen in a search summary)",
+     "date": "2026.01.01",
+     "url": "https://springworkstx.com/CT/OgsiveoPriceDisclosureForm"
+    },
+    {
+     "name": "SpringWorks 10-K for 2024 (Ogsiveo patients and sales)",
+     "date": "2025.02.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1773427/000177342725000010/swtx-20241231.htm"
+    },
+    {
+     "name": "SpringWorks XBRL company facts (Ogsiveo product revenue by quarter)",
+     "date": "2026.12.09",
+     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001773427.json"
+    },
+    {
+     "name": "Epizyme 10-K for 2021 (Tazverik launch)",
+     "date": "2022.03.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1571498/000095017022002552/epzm-20211231.htm"
+    },
+    {
+     "name": "Quartr summary of the ChonDRAgon results call (US prevalence and $500M+ sales claim; secondary source)",
+     "date": "2025.10.23",
+     "url": "https://quartr.com/events/inhibrx-biosciences-inc-inbx-study-result_F3fVI6O7"
+    },
+    {
+     "name": "KFF FAQ on Medicare drug price negotiation (orphan exclusion after the 2025 law)",
+     "date": "2026.03.11",
+     "url": "https://www.kff.org/medicare/faqs-about-the-inflation-reduction-acts-medicare-drug-price-negotiation-program/"
+    }
+   ]
+  },
+  {
+   "id": "ozekibart-colorectal-cancer",
+   "drug": "ozekibart",
+   "brand": "none yet",
+   "codes": "INBRX-109",
+   "indication": "First-line metastatic colorectal cancer with chemotherapy (the registrational path the FDA's written feedback addressed); later-line use with FOLFIRI or trifluridine/tipiracil and bevacizumab is being tested",
+   "modality": "antibody",
+   "target": "DR5 (TRAIL receptor 2)",
+   "mechanism": "The same tetravalent DR5 agonist; chemotherapy such as irinotecan is thought to raise tumour cells' sensitivity to death-receptor signalling.",
+   "stage": "Phase 2",
+   "stageDetail": "Expansion cohorts of the first-in-human trial (NCT03715933, labelled Phase 1 on the registry; Phase 1/2 in the company's words). With FOLFIRI: 50 treated, 45 evaluable (about 70% fourth line, 80% after irinotecan). Two new cohorts of about 30 each (with FOLFIRI and bevacizumab in irinotecan-naive second line or later; with trifluridine/tipiracil and bevacizumab in third line or later) report in Q1 2027. A Type B meeting set for 12 Nov 2026 was replaced by written feedback: the company believes its first-line registrational plan is substantially aligned with the FDA, and the FDA set out considerations for accelerated approval in fourth line, including the limits of the current data (Q3 10-Q). No first-line trial is registered. I treat it as Phase 2 because the next trial would be pivotal; on the registry it is Phase 1.",
+   "designations": "None found for colorectal cancer.",
+   "rights": "Wholly owned, as for chondrosarcoma; no partner.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Assumes Inhibrx sells in the US and licenses outside it at about 20%; no partner exists and the rate is my assumption, as for chondrosarcoma. US about 81.6% of sales at 55% (the tracker's range for an owned cancer drug in a large market: CELC 46, OLMA 50 to 55, BCAX 60) plus 18.4% at 20% = 48.6%; I use 45% because a first-line colorectal launch needs a full oncology field force that this company does not have and the drug is given with chemotherapy in clinics where large companies compete. No royalty owed.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "My estimate, if a first-line trial wins. The fact files hold no independent count; the company's slide lists 20,000 and 75,000 patients for first and third line without clear mapping. US: about 45,000 patients a year start first-line treatment for metastatic colorectal cancer (my assumption, marked for the check), about 30% of them on an irinotecan regimen (FOLFIRI or FOLFOXIRI), about 13,500; ozekibart added in about 20% of those = 2,700 patients, at about 9 months on drug and about $300,000 a year net (the price assumed for chondrosarcoma; a combination in a large setting may be priced lower) = about $610M. Outside the US through a licensee (none exists; my assumption): about half again the volume at about 45% of the price = about $140M. Total about $750M. Against it: first-line colorectal cancer is crowded and many added drugs have failed; petosemtamab is in Phase 3 in first-line left-sided disease. The company's own figures ($10B+ and $4.5B+) are market sizes, not sales. With approval certain this line would be worth $324M and the model value $13.16 a share; at 8% it is -$23M, because the first-line trial is charged as development while approval is unlikely.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2039.3,
+   "loeBasis": "Biologic exclusivity runs from the first approval of the molecule (about April 2027), so it ends about April 2039 for every use; a later use gets no new period. The second check set this line to 2039.3, the same date as chondrosarcoma (one molecule, one date), in place of the first draft's 2041 for effective protection in this use. The method-of-use and combination patent families run to as late as 2043 and one patent could gain up to five years of extension, capped at 14 years from approval: that is upside (at 2041 the line would be worth -$17M instead of -$23M). Timeline (my estimate, nothing agreed or registered): Q1 2027 interim data, protocol and funding in 2027, a randomised first-line trial of about 600 patients starting in 2028. No trial is registered and such a trial will not read out by mid-2030, so I take a readout in 2031, filing in 2031 and approval about mid-2032 (2032.5), moved by the second check from the first draft's 2031.6.",
+   "remainingDevCostUSDm": 180,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% under the tracker's rules. Up: a response rate of 20% in 45 patients, mostly fourth line, against the 1% to 6% of trifluridine/tipiracil with bevacizumab, regorafenib and fruquintinib that the company cites, with disease control of 87%, median progression-free survival of 5.5 months, responses whatever the RAS status and no significant liver toxicity in patients of whom 68% had liver metastases; FDA written feedback on a first-line plan. Down: the data are single-arm and the responses are not stated to be confirmed (-5); the effect of FOLFIRI itself in this group is not separated out, and IGM's DR5 agonist aplitabart was also tested with FOLFIRI in colorectal cancer before it was dropped (-4); the first-line setting, where chemotherapy alone gives far higher response rates, is not the one tested (-3); no trial is registered or funded and the company has a stockholders' deficit (-3). That gave the first draft about 10%; the second check took 2 more points off, to 8%, because there are no first-line data at all and a first-line trial of about 600 patients starting in 2028 cannot read out by mid-2030. Peers: Celcuity's gedatolisib in prostate cancer (CELC, Phase 2, 12%), Cullinan's CLN-049 (CGEM, Phase 2, 18%) and ORIC's enozertinib (ORIC, Phase 2, 25% on randomised data); mine sits at the low end for single-arm data in an indication the data do not cover. Next catalyst 50%: that the Q1 2027 cohorts show confirmed responses that support a first-line trial. After a good readout approval is about 16% (the first-line trial and its review), so 50% x 16% = 8%; the first draft's sum was 50% x 20% = 10%. A poor readout ends the line.",
+   "keyTrial": "NCT03715933 expansion cohorts: ozekibart 3 mg/kg with FOLFIRI (50 treated); new cohorts C4e (with FOLFIRI and bevacizumab, about 30) and C4f (with trifluridine/tipiracil and bevacizumab, about 30). Registry: 411 patients across all cohorts, primary completion December 2028.",
+   "efficacy": "Cut-off 10 Apr 2026, 45 evaluable: response rate 20% (confirmation not stated), disease control 87%, median progression-free survival 5.5 months, 42% free of progression at 6 months, nearly half of responses lasting more than 6 months. Earlier (Oct 2025, 26 evaluable) 23%.",
+   "safety": "Treatment-related events mostly Grade 1 or 2 diarrhoea, fatigue and nausea; no significant liver toxicity reported despite liver metastases in 68%. No Grade 3 rates or discontinuations published.",
+   "evidenceGaps": "No control arm; confirmed responses, overall survival and Grade 3 rates not reported; no first-line data; no registered first-line trial, sample size or budget; FDA feedback is summarised by the company only.",
+   "nextCatalyst": "Interim results of the two new cohorts in Q1 2027.",
+   "competition": "Late line: trifluridine/tipiracil with bevacizumab, fruquintinib and regorafenib (response rates of 1% to 6% in their trials as quoted by the company). First line: chemotherapy with bevacizumab or anti-EGFR antibodies; Genmab's petosemtamab is in Phase 3 in first-line left-sided disease (LiGeR-CRC1) and in second line (LiGeR-CRC2).",
+   "categoryName": "Metastatic colorectal cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "FOLFIRI or FOLFOX with bevacizumab or cetuximab/panitumumab, trifluridine/tipiracil with bevacizumab, fruquintinib, regorafenib, petosemtamab (Genmab, Phase 3)",
+   "risks": [
+    "The response rate falls once responses must be confirmed or in larger cohorts",
+    "No money for a first-line trial of about 600 patients without a partner or a large raise",
+    "The first-line trial fails, as most additions to first-line chemotherapy have"
+   ],
+   "sources": [
+    {
+     "name": "Inhibrx release: ozekibart plus FOLFIRI in late-line colorectal cancer; BLA submitted (8-K exhibit)",
+     "date": "2026.04.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000010/exhibit991-pressreleaseapr.htm"
+    },
+    {
+     "name": "Inhibrx Biosciences 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm"
+    },
+    {
+     "name": "Inhibrx investor presentation, September 2026 (8-K exhibit)",
+     "date": "2026.09.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000050/inhibrxpresentation_sept.htm"
+    },
+    {
+     "name": "Inhibrx release: ChonDRAgon topline, CRC and Ewing updates (8-K exhibit)",
+     "date": "2025.10.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791925000089/exhibit991-pressreleaseoct.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03715933 (ozekibart Phase 1/2: Ewing and colorectal cohorts)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT03715933"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04553692 (aplitabart, IGM-8444, terminated)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT04553692"
+    },
+    {
+     "name": "IGM Biosciences 10-K for 2024 (aplitabart deprioritised)",
+     "date": "2025.03.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1496323/000095017025034597/igms-20241231.htm"
+    },
+    {
+     "name": "Genmab Q3 2026 interim report (petosemtamab CRC trials; Merus acquisition)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000146/genmabinterimreportq32026.htm"
+    },
+    {
+     "name": "Inhibrx Biosciences 10-K for 2025",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000006/inbx-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "ordastobart-hpv-positive-opscc",
+   "drug": "ordastobart",
+   "brand": "none yet",
+   "codes": "INBRX-106",
+   "indication": "First-line recurrent or metastatic HPV-positive oropharyngeal squamous cell carcinoma with PD-L1 CPS 1 or more, with pembrolizumab",
+   "modality": "antibody",
+   "target": "OX40",
+   "mechanism": "A hexavalent OX40 agonist: six single-domain binders to OX40 on a functional Fc. OX40 is a co-stimulatory receptor on activated T cells; clustering it strongly is meant to expand effector T cells and reduce regulatory T cells, which earlier two-armed OX40 antibodies did too weakly. Given every three weeks at 0.1 mg/kg with pembrolizumab.",
+   "stage": "Phase 2",
+   "stageDetail": "HexAgon-HN (NCT06295731) is a seamless Phase 2/3. The randomised Phase 2 of 68 patients (first-line head and neck cancer, CPS 20 or more, all HPV types) read out on 8 Sep 2026. The company then narrowed the trial to HPV-positive oropharyngeal cancer with CPS 1 or more, is adding about 50 such patients to the Phase 2 (first readout around mid-2027) and put off the Phase 3 planned for Q3 2026 until it has aligned with the FDA; the 10-K says a Phase 3 of about 350 patients may follow. The deck cites a potential accelerated path by the end of 2028 or early 2029 on response rate. Nothing is agreed with the FDA. Registry: 450 patients, primary completion December 2029.",
+   "designations": "None found.",
+   "rights": "Wholly owned (three solely owned patent families, 2037 to 2044). Elpiscience has a research and potential commercialisation arrangement on the molecule (ES102 in its trials, my reading) that could pay royalties of undisclosed size; territory not disclosed; the company calls it immaterial.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Assumes Inhibrx sells in the US (about two thirds of sales) at about 50% and licenses outside it at about 20% (my assumption): 0.667 x 50 + 0.333 x 20 = 40%. The US margin is below BCAX's 60% for a first-line head and neck drug because this company would launch a second oncology drug into community practices with a small field force, and the added drug must be priced next to pembrolizumab. Any Elpiscience territory would lower the share outside the US Inhibrx keeps; not counted.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate, if approved. The company counts about 6,000 US patients a year with first-line recurrent or metastatic HPV-positive head and neck cancer (deck, citing SEER, CDC and Clarivate). This tracker's Bicara record uses about 9,000 US first-line HPV-negative CPS 1+ patients a year; the two figures fit together (about 15,000 to 17,000 first-line patients in all), so I do not contradict it. About 85% have CPS 1 or more (85% in KEYNOTE-048) = about 5,100. Share: about 15% by the mid-2030s, because petosemtamab (Phase 3 survival win in all HPV types, October 2026) will reach the market first, BNT113 targets HPV16-positive disease, the combination stops treatment in a third of patients, and many oncologists add chemotherapy instead. 765 patients at about $150,000 net per course (about 9 months at about $200,000 a year; Bicara's record uses $170,000 a course) = about $115M in the US; outside the US about half the US volume at lower prices, through a licensee (none exists; my assumption), about $55M; and about $30M from use in HPV-positive patients with CPS below 1 or after first line. Total about $200M. The company's $4B+ is a US market size including earlier-stage disease, where it has no trial. With approval certain the line would be worth $100M (model value $1.25 a share); at 10% it is -$27M because the expansion and the Phase 3 are charged as development.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 5,
+   "loeYear": 2041.5,
+   "loeBasis": "The model keeps 2041.5, the first draft's date for twelve years of US reference-product exclusivity from an approval about mid-2029; with approval now modelled about mid-2030 the same rule would give about mid-2042 (the line would be -$26M instead of -$27M), a change neither reviewer proposed. The patent families expire 2037 to 2044 before extension. Timeline: expansion readout mid-2027, FDA alignment and Phase 3 start in late 2027 or 2028. The company points to a potential accelerated path by the end of 2028 or early 2029 on response rate; after the rival's Phase 3 survival result an accelerated approval on response rate is doubtful, and the registry gives the trial's primary completion as December 2029 (NCT06295731, estimated), so the second check moved approval from about mid-2029 (2029.5) to about mid-2030 (2030.5).",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% under the tracker's rules. Up, +5: a randomised comparison against pembrolizumab alone with confirmed responses 48.3% against 26.5%, complete responses 13.8% against none and progression-free survival 9.6 against 4.9 months (immature; 72.4% against 42.8% at 6 months). Down: the comparison is small (29 against 34 evaluable; the confidence intervals overlap) and the new population rests on a subgroup of 10 against 9 (80% against 33%, difference 95% CI -2.7 to 80.3 points), -5; treatment-related Grade 3 or worse events 48.4% against 11.8% and discontinuation 35.5% against 14.7%, -5; the Phase 3 was put off and nothing is agreed with the FDA, -3; petosemtamab's Phase 3 survival win in the same first-line setting whatever the HPV status raises the bar for an accelerated approval on response rate and for the confirmatory trial, -4; every other OX40 agonist in the registries was terminated and the class has never been approved, -3. Result 25 + 5 - 5 - 5 - 3 - 4 - 3 = 10%. Peers: Bicara's ficerafusp alfa (BCAX, Phase 3 in first-line HPV-negative disease, 45%), ORIC's enozertinib (ORIC, Phase 2, 25%) and Cullinan's CLN-049 (CGEM, Phase 2, 18%); mine is below all three because of the narrowed population, the toxicity and the rival's survival win. Next catalyst 45%: that the expansion of about 50 HPV-positive patients shows a response-rate gain of at least 25 points with fewer discontinuations. After a good readout approval is about 22% (an FDA path, the Phase 3 and the review), so 45% x 22% = 10%; a poor readout ends the line.",
+   "keyTrial": "HexAgon-HN (NCT06295731): seamless Phase 2/3, randomised 1:1, ordastobart 0.1 mg/kg plus pembrolizumab 200 mg every three weeks against pembrolizumab (plus placebo in Phase 3); Phase 2 primary endpoint confirmed response rate (investigator), Phase 3 co-primary progression-free and overall survival; now limited to HPV-positive oropharyngeal cancer, CPS 1 or more by central test.",
+   "efficacy": "Cut-off 19 Aug 2026, 63 evaluable (29 against 34): confirmed response 48.3% (95% CI 29.4 to 67.5) against 26.5% (12.9 to 44.4); complete response 13.8% (4) against 0; median progression-free survival 9.6 against 4.9 months (immature); 6-month 72.4% against 42.8%. HPV-positive (10 against 9): 80.0% against 33.3%, complete response 30% against 0, median progression-free survival not reached against 4.6 months. HPV-negative (19 against 25): 31.6% against 24.0%, 7.5 against 5.1 months. The May 2026 interim showed 44.0% against 21.4%. Overall survival not reported.",
+   "safety": "Combination 31, pembrolizumab 34: Grade 3 or worse 58.1% against 47.1%; treatment-related Grade 3 or worse 48.4% against 11.8%; serious 38.7% against 35.3%; Grade 5 none against 2; discontinued 35.5% against 14.7% (10 of 11 for adverse events); maculopapular rash 32.3% (Grade 3+ 9.7%), rash 32.3%, fatigue 29.0%, diarrhoea 29.0%, ALT rise 25.8%, AST rise 22.6%, infusion reactions 22.6%.",
+   "evidenceGaps": "Overall survival, unconfirmed responses, dose reductions and response duration not reported; no data yet in the new HPV-positive CPS 1+ population beyond 19 patients; Phase 3 size and timing not set; no FDA view.",
+   "nextCatalyst": "First readout of the HPV-positive expansion around mid-2027.",
+   "competition": "Pembrolizumab alone or with chemotherapy is standard (KEYNOTE-048: median survival 14.9 against 10.7 months in CPS 20+). Genmab's petosemtamab with pembrolizumab met both co-primary endpoints of its Phase 3 on 28 Oct 2026 (overall survival hazard ratio 0.50) whatever the HPV status, with breakthrough designation. Also in late trials: ficerafusp alfa (Bicara, HPV-negative), zanzalintinib (Exelixis), ivonescimab with ligufalimab (Akeso), amivantamab (J&J) and BNT113 (BioNTech, HPV16-positive). PDS0101's Phase 3 in HPV16-positive disease was terminated after 12 patients.",
+   "categoryName": "First-line head and neck cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "pembrolizumab (Keytruda), petosemtamab (Genmab), ficerafusp alfa (Bicara), zanzalintinib (Exelixis), ivonescimab (Akeso), amivantamab (J&J), BNT113 (BioNTech)",
+   "risks": [
+    "The HPV-positive effect seen in 10 against 9 patients shrinks in the expansion",
+    "The FDA will not grant accelerated approval on response rate now that a drug has shown a survival benefit in the setting",
+    "Toxicity and a 35% discontinuation rate limit use next to pembrolizumab",
+    "The Phase 3 is unfunded"
+   ],
+   "sources": [
+    {
+     "name": "Inhibrx release: HexAgon-HN Phase 2 primary results (8-K exhibit)",
+     "date": "2026.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000047/exhibit991-pressreleasesep.htm"
+    },
+    {
+     "name": "Inhibrx release: HexAgon-HN interim results (8-K exhibit)",
+     "date": "2026.05.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000020/exhibit991-pressreleasemay.htm"
+    },
+    {
+     "name": "Inhibrx investor presentation, September 2026 (8-K exhibit)",
+     "date": "2026.09.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000050/inhibrxpresentation_sept.htm"
+    },
+    {
+     "name": "Inhibrx Biosciences 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm"
+    },
+    {
+     "name": "Inhibrx Biosciences 10-K for 2025",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000006/inbx-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06295731 (HexAgon-HN)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06295731"
+    },
+    {
+     "name": "Burtness et al., KEYNOTE-048, Lancet",
+     "date": "2019.11.23",
+     "url": "https://doi.org/10.1016/S0140-6736(19)32591-7"
+    },
+    {
+     "name": "Genmab release: petosemtamab LiGeR-HN1 Phase 3 topline (6-K exhibit)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000140/gmab_20261028xex99d1.htm"
+    },
+    {
+     "name": "Postel-Vinay et al., GSK3174998 (OX40 agonist) with or without pembrolizumab, J Immunother Cancer",
+     "date": "2023.03.01",
+     "url": "https://doi.org/10.1136/jitc-2022-005301"
+    },
+    {
+     "name": "Yuan et al., review of OX40 agonists, Front Oncol",
+     "date": "2025.12.01",
+     "url": "https://doi.org/10.3389/fonc.2025.1730620"
+    },
+    {
+     "name": "Bicara Therapeutics Q3 2026 results release",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2023658/000162828026071886/bicara-3q26earningspr.htm"
+    },
+    {
+     "name": "SEC correspondence on the Form 10 (Elpiscience arrangement)",
+     "date": "2024.04.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/2007919/000110465924051497/filename1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06623136 (Elpiscience ES102 with toripalimab in NSCLC)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06623136"
+    },
+    {
+     "name": "Reuters report on drug makers' interest in ordastobart (INBRX-106), as carried by KFGO (secondary copy)",
+     "date": "2026.04.22",
+     "url": "https://kfgo.com/?p=1294967"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Inhibrx Biosciences 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm"
+  },
+  {
+   "name": "Inhibrx Biosciences 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000042/inhibrx-20260630.htm"
+  },
+  {
+   "name": "Inhibrx Biosciences 10-K for 2025",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000006/inbx-20251231.htm"
+  },
+  {
+   "name": "Inhibrx Q3 2026 results press release (8-K exhibit)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000057/exhibit99109302026.htm"
+  },
+  {
+   "name": "Form S-3ASR with the $150M at-the-market sales agreement (option and warrant counts)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000061/inbxs-3asrxnovember2026atm.htm"
+  },
+  {
+   "name": "8-K: Oxford loan Second Amendment (Term C, Term D, warrants)",
+   "date": "2026.07.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000037/inhibrx-20260716.htm"
+  },
+  {
+   "name": "Inhibrx release: FDA accepts ozekibart BLA, PDUFA goal date 14 Apr 2027 (8-K exhibit)",
+   "date": "2026.06.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000033/exhibit991-pressreleasebla.htm"
+  },
+  {
+   "name": "Inhibrx release: ChonDRAgon topline, CRC and Ewing updates (8-K exhibit)",
+   "date": "2025.10.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791925000089/exhibit991-pressreleaseoct.htm"
+  },
+  {
+   "name": "Inhibrx investor presentation, September 2026 (8-K exhibit)",
+   "date": "2026.09.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000050/inhibrxpresentation_sept.htm"
+  },
+  {
+   "name": "Inhibrx investor presentation, February 2026 (ozekibart transaction on pause)",
+   "date": "2026.02.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000002/inhibrxpresentation_febr.htm"
+  },
+  {
+   "name": "Inhibrx release: ozekibart plus FOLFIRI in late-line colorectal cancer; BLA submitted (8-K exhibit)",
+   "date": "2026.04.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000010/exhibit991-pressreleaseapr.htm"
+  },
+  {
+   "name": "Inhibrx release: updated ozekibart data in Ewing sarcoma at CTOS 2026 (8-K exhibit)",
+   "date": "2026.11.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000063/exhibit991-pressreleasenov.htm"
+  },
+  {
+   "name": "Inhibrx release: HexAgon-HN Phase 2 primary results (8-K exhibit)",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000047/exhibit991-pressreleasesep.htm"
+  },
+  {
+   "name": "Inhibrx release: HexAgon-HN interim results (8-K exhibit)",
+   "date": "2026.05.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000020/exhibit991-pressreleasemay.htm"
+  },
+  {
+   "name": "Inhibrx release: pipeline enrolment update",
+   "date": "2025.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791925000097/exhibit991-pressreleasedec.htm"
+  },
+  {
+   "name": "Form 10 information statement for the spin-off (licence from the former parent; Phase 1 liver safety)",
+   "date": "2024.05.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000110465924058411/tm243190-9_ex99x1.htm"
+  },
+  {
+   "name": "SEC correspondence on the Form 10 (Elpiscience arrangement)",
+   "date": "2024.04.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007919/000110465924051497/filename1.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for Inhibrx Biosciences (CIK 2007919)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002007919.json"
+  },
+  {
+   "name": "SEC EDGAR filing list for Inhibrx Biosciences (checked 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0002007919.json"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04950075 (ChonDRAgon)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT04950075"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03715933 (ozekibart Phase 1/2: Ewing and colorectal cohorts)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT03715933"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06295731 (HexAgon-HN)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06295731"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04198766 (ordastobart Phase 1/2, including perioperative NSCLC)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT04198766"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06353997 (investigator-sponsored TNBC trial)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06353997"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06623136 (Elpiscience ES102 with toripalimab in NSCLC)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06623136"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06127407 (ivosidenib CHONQUER Phase 3)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06127407"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04553692 (aplitabart, IGM-8444, terminated)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT04553692"
+  },
+  {
+   "name": "Subbiah et al., Phase 1 of INBRX-109, Clin Cancer Res",
+   "date": "2023.08.01",
+   "url": "https://doi.org/10.1158/1078-0432.CCR-23-0974"
+  },
+  {
+   "name": "Tap et al., ivosidenib in IDH1-mutant chondrosarcoma, J Clin Oncol",
+   "date": "2020.05.20",
+   "url": "https://doi.org/10.1200/JCO.19.02492"
+  },
+  {
+   "name": "Tap et al., long-term follow-up of ivosidenib in chondrosarcoma, Clin Cancer Res",
+   "date": "2025.06.03",
+   "url": "https://doi.org/10.1158/1078-0432.CCR-24-4128"
+  },
+  {
+   "name": "van Maldegem et al., outcome of unresectable conventional central chondrosarcoma, Cancer",
+   "date": "2014.10.15",
+   "url": "https://doi.org/10.1002/cncr.28845"
+  },
+  {
+   "name": "Rock et al., systemic therapy for chondrosarcoma, Curr Treat Options Oncol",
+   "date": "2022.02.01",
+   "url": "https://doi.org/10.1007/s11864-022-00951-7"
+  },
+  {
+   "name": "ISPOR Europe 2026 poster: incidence of malignant chondrosarcoma in the US, SEER 2000-2023 (seen in a search summary)",
+   "date": "2026.11.01",
+   "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2026/poster-session-1-5/the-incidence-mortality-and-survival-of-malignant-chondrosarcoma-in-the-united-states-a-surveillance-epidemiology-and-end-results-seer-2000-2023-database-analysis"
+  },
+  {
+   "name": "SpringWorks Connecticut price disclosure for Ogsiveo (WAC per 14 tablets; seen in a search summary)",
+   "date": "2026.01.01",
+   "url": "https://springworkstx.com/CT/OgsiveoPriceDisclosureForm"
+  },
+  {
+   "name": "SpringWorks 10-K for 2024 (Ogsiveo patients and sales)",
+   "date": "2025.02.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1773427/000177342725000010/swtx-20241231.htm"
+  },
+  {
+   "name": "SpringWorks XBRL company facts (Ogsiveo product revenue by quarter)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001773427.json"
+  },
+  {
+   "name": "Epizyme 10-K for 2021 (Tazverik launch)",
+   "date": "2022.03.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571498/000095017022002552/epzm-20211231.htm"
+  },
+  {
+   "name": "Quartr summary of the ChonDRAgon results call (US prevalence and $500M+ sales claim; secondary source)",
+   "date": "2025.10.23",
+   "url": "https://quartr.com/events/inhibrx-biosciences-inc-inbx-study-result_F3fVI6O7"
+  },
+  {
+   "name": "Salah et al., irinotecan and temozolomide in relapsed Ewing sarcoma, Clin Transl Oncol",
+   "date": "2021.01.01",
+   "url": "https://doi.org/10.1007/s12094-020-02466-9"
+  },
+  {
+   "name": "Kurucu et al., irinotecan and temozolomide in Ewing sarcoma, pooled series, Pediatr Hematol Oncol",
+   "date": "2015.01.01",
+   "url": "https://doi.org/10.3109/08880018.2014.954070"
+  },
+  {
+   "name": "Xu et al., randomised Phase 2 of VIT schedules in Ewing sarcoma, Clin Cancer Res",
+   "date": "2023.03.01",
+   "url": "https://doi.org/10.1158/1078-0432.CCR-22-3546"
+  },
+  {
+   "name": "Burtness et al., KEYNOTE-048, Lancet",
+   "date": "2019.11.23",
+   "url": "https://doi.org/10.1016/S0140-6736(19)32591-7"
+  },
+  {
+   "name": "Genmab release: petosemtamab LiGeR-HN1 Phase 3 topline (6-K exhibit)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000140/gmab_20261028xex99d1.htm"
+  },
+  {
+   "name": "Genmab Q3 2026 interim report (petosemtamab CRC trials; Merus acquisition)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000146/genmabinterimreportq32026.htm"
+  },
+  {
+   "name": "Postel-Vinay et al., GSK3174998 (OX40 agonist) with or without pembrolizumab, J Immunother Cancer",
+   "date": "2023.03.01",
+   "url": "https://doi.org/10.1136/jitc-2022-005301"
+  },
+  {
+   "name": "Yuan et al., review of OX40 agonists, Front Oncol",
+   "date": "2025.12.01",
+   "url": "https://doi.org/10.3389/fonc.2025.1730620"
+  },
+  {
+   "name": "KFF FAQ on Medicare drug price negotiation (orphan exclusion after the 2025 law)",
+   "date": "2026.03.11",
+   "url": "https://www.kff.org/medicare/faqs-about-the-inflation-reduction-acts-medicare-drug-price-negotiation-program/"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary source)",
+   "date": "2026.11.16",
+   "url": "https://stockanalysis.com/stocks/inbx/forecast/"
+  },
+  {
+   "name": "Inhibrx share statistics (stockanalysis.com; secondary source)",
+   "date": "2026.12.09",
+   "url": "https://stockanalysis.com/stocks/inbx/"
+  },
+  {
+   "name": "Bicara Therapeutics Q3 2026 results release",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2023658/000162828026071886/bicara-3q26earningspr.htm"
+  },
+  {
+   "name": "IGM Biosciences 10-K for 2024 (aplitabart deprioritised)",
+   "date": "2025.03.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1496323/000095017025034597/igms-20241231.htm"
+  },
+  {
+   "name": "Reuters report on drug makers' interest in ordastobart (INBRX-106), as carried by KFGO (secondary copy)",
+   "date": "2026.04.22",
+   "url": "https://kfgo.com/?p=1294967"
+  }
+ ],
+ "researchNotes": "Researched on request on 9 Dec 2026 from three fact files (finances; drugs, trials and regulatory position; market and competitors) compiled that day from SEC filings (10-K for 2025, the 2026 10-Qs, 8-K exhibits, the S-3ASR), company decks, ClinicalTrials.gov, PubMed and rivals' filings. None of the three researchers could run a web search; I ran four searches for the gaps that matter most (chondrosarcoma incidence, rare-tumour drug prices, published sales estimates), and figures seen only in a search summary are marked so. Model check (engine run on the final inputs after the second check, valuation date 2026.9, discount rate 12%, tax 21%): ozekibart chondrosarcoma $46.7M, ozekibart first-line colorectal cancer -$23.1M, ordastobart HPV-positive oropharyngeal cancer -$27.2M; drugs -$3.6M; plus cash $199.5M less debt $299.75M = equity -$103.8M; -$5.61 per diluted share (18.50M) against $79.84 (-107%). A share cannot be worth less than nothing: the negative figure means the loan and the trials exceed what the model gives the drugs. After costs -$23.05 (-128.9%; spending present value $322.6M; the $580M raise is left out, because with the model value below zero no price on the model would sell the shares, so the value is (equity less the present value of spending) / shares = (-103.8 - 322.6) / 18.50); stress test -$4.80 (-106%); stress test after costs -$28.00 (-135%; dropped development $106.5M). The equity is worth nothing after costs. The build warns that the model value is more than 75% below the price; that is the output, not an input error, and no input was set toward the price. Sensitivities (model value, then after costs): chondrosarcoma approval odds 62% -$6.14 and -$23.58, 82% -$5.08 and -$22.52; approval certain -$4.13 and -$21.57; failure -$9.42 and -$26.86; launch a year later (2028.75) -$6.08 and -$23.52; launch on the goal date (2027.4) -$5.50 and -$22.94; years to peak 2 -$5.39 and -$22.83, 4 -$5.85 and -$23.29; margin 30% -$6.42 and -$23.86, 46% -$4.81 and -$22.25; ex-US royalty at 10% (margin about 34%) -$6.01 and -$23.45, at 40% (about 46%) -$4.81 and -$22.25; chondrosarcoma peak at half ($32.5M) -$7.52 and -$24.96, at the low case ($35M) -$7.37 and -$24.81, at the high case ($150M) -$0.63 and -$18.07, at the company's $500M $19.89 and $13.12; colorectal line at zero -$4.37 and -$21.81; head and neck line at zero -$4.14 and -$21.58; colorectal approval certain (line $324M) $13.16; head and neck approval certain (line $100M) $1.25; exclusivity two years shorter on all lines -$6.51 and -$23.95 (lead line only -$5.93 and -$23.37); debt without the final fee ($275M) -$4.28; spending without stock compensation ($80M) -$21.12 after costs; no raise -$23.05 after costs, the same as the base, since the raise is left out. Each $10M of peak sales in chondrosarcoma is worth about $0.59 a share. The price equals the model value at about $1,522M of chondrosarcoma peak sales and the value after costs at about $1,820M; at the 8 Dec 2026 close of $75.90 the figures are $1,455M and $1,753M, and the gaps -107% and -130% (-$23.05 after costs). The mean analyst target of $258.33 would need about $4,566M (about $4,707M on the 19.09M shares diluted at that price). Lines: five allowed, three used. Ewing sarcoma has no line: ozekibart with irinotecan and temozolomide gave 32 responses in 51 evaluable patients (62.7%, confirmation not stated) and median progression-free survival of 6.0 months, but there is no control arm, independent series put irinotecan and temozolomide alone at 28% to 55% (Salah 2021; Kurucu 2015; Xu 2023) against the 15% to 30% the company quotes, nothing is agreed with the FDA (a discussion is planned, no date), and the relapsed population is a few hundred patients a year in the US (the company gives both 300 and 430 new cases a year), so neither a label path nor a timeline can be set; its cohort cost (about $5M a year) is in the spending. An NCCN listing after a chondrosarcoma approval could bring paid off-label use; not counted. Ordastobart's other uses have no line: the perioperative lung cancer cohort (initial results by mid-2027), the checkpoint-refractory lung cohort (34 patients, no results), the investigator-sponsored triple-negative breast cancer trial (12 patients) and front-line lung studies planned for 2027; their cost is in the spending. Elpiscience's ES102 Phase 2 in lung cancer (30 patients, primary completion February 2027) is, on my reading, the same molecule. INBRX-105 was terminated in 2024 for lack of efficacy; INBRX-101 is Sanofi's and pays the company nothing. No drug not yet given to people is named; the discovery work is in the spending. No patient is counted twice: the colorectal line is first-line only and the head and neck line is HPV-positive oropharyngeal cancer only (the HPV-negative patients are Bicara's population in this tracker), and the risk that ChonDRAgon's evidence is not accepted sits in the approval odds, not in the peak. Where the fact files disagree or are thin: the company's US chondrosarcoma incidence (about 1,400 a year in the 10-K) is above the SEER rate (about 0.33 per 100,000, about 1,100); its prevalence of 2,000 to 3,000 advanced patients does not square with published survival of unresectable disease, and I took the cautious reading; the share of conventional cases that become unresectable or metastatic (15% to 30%) and the first-line colorectal count (about 45,000 US patients a year) are my assumptions, marked for the check, because the market file found no independent counts; the Ogsiveo dose used to annualise its price is from my own knowledge; the ex-US royalty rate of 20% is assumed because there is no partner; ChonDRAgon started in June 2021 (company) or September 2021 (registry); the company's two Ewing incidence figures disagree. Not found, and it matters: the response rate and survival in ChonDRAgon, the content of the Form 483 observations, the review type, a launch budget or price, any partner or filing outside the US, independent patient counts by line, analyst peak sales by drug, the 2025 document that first announced the ozekibart sale, and the cause of the share moves of 25 Aug and 3 Nov 2026. Share-price notes: the shares rose 37% on 22 Apr 2026, the day of the colorectal data and of a news agency's report of takeover interest in ordastobart (see the status note), fell 15% on 12 May after the HexAgon interim (tie inferred from the date), and fell 23% on 28 Oct 2026, the day Genmab reported petosemtamab's Phase 3 win (tie inferred from the date only; no source makes it, and a third-party page's attribution to an earnings miss is wrong, since results came on 13 Nov). After the 25 Nov 2026 price date they closed at $80.08 (27 Nov), $84.81 (30 Nov), $85.51 (1 Dec), $83.89 (2 Dec), $83.90 (3 Dec), $82.97 (4 Dec), $77.21 (7 Dec) and $75.90 (8 Dec); the 52-week range to 25 Nov was $57.30 to $155.29. Short interest is shown as 3.42M shares, 23% of the shares outstanding (secondary, date not shown). The company expects to lose emerging-growth status on 31 Dec 2026. Headcount was 110 at the end of 2025 and has fallen since. Cash is the 30 Sep 2026 figure; about $25M more will have been spent by the price date, which the model does not deduct, as in the other records. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: chondrosarcoma peak sales cut from $80M to $65M (about 170 US starts a year in place of 260, because the first draft took the top of the range of eligible patients when most conventional tumours are grade 1 and rarely spread, and 0.7 years on drug in place of 0.75, which did not match its own 8-month derivation; $320,000 net a year; $20M to $30M outside the US) and its years to peak from 4 to 3; its next-catalyst odds from 80% to 72%, equal to the approval figure as in the tracker's other Filed lines, the next event now being the FDA's decision counting approval on the date or after one resubmission (the first draft's 80% counted a letter as a pass while its approval figure was 72%), and the catalyst list's figure for approval on 14 Apr 2027 itself from 58% to 55%; its launch from 2027.4 to 2027.75, because nearly half the outcomes are a delay; the colorectal launch from 2031.6 to 2032.5 and its approval odds from 10% to 8%, because no trial is registered, a first-line trial starting in 2028 will not read out by mid-2030 and there are no first-line data; ordastobart's launch from 2029.5 to 2030.5, because an accelerated approval on response rate is doubtful after the rival's survival result and the registry gives primary completion in December 2029; the colorectal line's loss of exclusivity from 2041 to 2039.3, the chondrosarcoma date, since one molecule has one date; and the raise from $640M to $580M, rebuilt for the new launch years with stock compensation out of the cash need. Kept: approval odds of 72% for chondrosarcoma (now shown as a sum of outcomes) and 10% for ordastobart, the colorectal and ordastobart peaks, all margins, development costs of $25M, $180M and $120M, no other assets, no Ewing sarcoma line, $90M a year to 2031.5, and the share count, cash and debt, which both reviewers confirmed against the 10-Q. Corrected: the remaining interest on the loan is $67.1M, not $63M; the 10-Q's wording on the Form 483 observations could describe one manufacturer making both the drug substance and the drug product, so the text no longer says both contract manufacturers; the BLA release said the FDA had not identified filing review issues at that time, a qualifier now restored; the tie between the 23% fall of 28 Oct 2026 and the rival's result is an inference from the date; on the record's own schedule cash reaches the $40M covenant floor around the second half of 2027, not in 2028; selling outside the US through a licensee at a 20% royalty is an assumption, with no partner; the first draft did not say that a value below zero means the loan and the trials exceed what the model gives the drugs, nor that the equity is worth nothing after costs (-$23.05 a share before the floor at zero); and it said no acquisition interest was found, when a news agency had reported early interest in ordastobart from three large drug makers on 22 Apr 2026 (see the status note); that talk is the main explanation of what the market pays for the drugs, a model of this kind cannot value it, and it has faded since April. Both reviewers kept the grades (Proven in a controlled trial; Unproven) and the read, Not cheap on closer look. The first draft's model value was -$3.76 a share and -$21.20 after costs, with the stress test at -$4.44 and -$28.14 and the lines at $60.6M, -$3.4M and -$26.6M (its inputs run on the engine as it stands); the final figures are -$5.61 and -$23.05, -$4.80 and -$28.00, and $46.7M, -$23.1M and -$27.2M. Not taken: years to peak of 2 for chondrosarcoma, which the commercial reviewer proposed, because the only figure behind it is a consensus revenue number from a secondary site (it would give -$5.39 and -$22.83). Noted, not changed: the sum of outcomes behind the 72% (55 + 20 + 4) comes to about 79%, and the lower figure is kept; ordastobart's exclusivity stays at mid-2041 although twelve years from a mid-2030 approval would run to mid-2042 (-$5.57 and -$23.01), a change neither reviewer proposed. New since the draft: the market file's top-up of 9 Dec 2026, with the takeover report, Ogsiveo's sales under its new owner, and a third-party page that put the 28 Oct fall down to an earnings miss, which is wrong. Checked again when the changes were applied: the news report of 22 Apr 2026 (interest from Merck & Co, Merck KGaA and Ono at an early stage, the $8 billion and $9 billion figures conditional on trial success, the earlier figure of about $1 billion, two companies declining to comment and two not responding, and other possible bidders named); the Q3 10-Q's wording on the Form 483 observations and its $366.8M of minimum loan payments, with no going-concern statement; the BLA acceptance release, which says no filing review issues had been identified at that time; and the HexAgon-HN registry entry, NCT06295731 (primary completion December 2029, estimated; 450 patients; updated 23 Nov 2026). Not re-checked: the patient counts and prices behind the peaks, which have no independent source; the comparable letter confined to manufacturing that was unresolved seven months later, which comes from a secondary source; the Form 483 observations at the company and trial sites reported in the Q2 10-Q; and the patents' expiry dates. Restated on 9 Dec 2026: the tracker now leaves the raise out when the model value is not above zero (before, it always counted the new shares at the share price). The value after costs moved from $5.96 to -$23.05 and the stress test after costs from $2.41 to -$28.00. No input changed.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The market value is $1,179M on 14.77M shares ($1,258M with the pre-funded warrants); with $199.5M of cash and $299.75M owed to Oxford, the market pays about $1.28B for the drugs. The model gives them -$4M: ozekibart in chondrosarcoma $47M (all of the positive value), first-line colorectal cancer -$23M and ordastobart in HPV-positive oropharyngeal cancer -$27M. With $100M of net debt that is -$104M of equity, -$5.61 per diluted share (-107% against the price). A share cannot be worth less than nothing: the figure means the loan and the trials exceed what the model gives the drugs. Takeover talk is the main explanation of the $1.28B. On 22 Apr 2026 a news agency, citing unnamed people familiar with the matter, reported that three large drug makers (Merck & Co, Merck KGaA and Ono) had shown early interest in ordastobart; people close to the talks thought it could be valued at more than $8 billion if trials confirmed its promise, and the two drugs together at more than $9 billion in a spin-off, against about $1 billion put on it in earlier talks; Inhibrx and Merck declined to comment and the other two did not respond. The shares closed 37% higher that day after touching an intraday high of $155.29. No deal has followed. Since then the head and neck trial was narrowed to a subgroup of 10 against 9 patients, petosemtamab won its Phase 3 (the shares fell 23% on 28 Oct 2026, a link inferred from the date), and the shares have roughly halved from the April high. A model of this kind cannot value a possible bid, and that support has faded since April. On the drugs alone the price would need about $1.5B of peak sales in chondrosarcoma against my $65M; the four analysts' mean target of $258.33 would need about $4.6B on this model.",
+  "marketFears": [
+   "A Complete Response Letter after Form 483 findings at the manufacturer or manufacturers of the drug substance and the drug product, the company and trial sites",
+   "Liver deaths and a boxed warning in a disease with a modest progression-free survival gain and no survival data",
+   "Ordastobart narrowed to a 19-patient subgroup after petosemtamab's Phase 3 survival win",
+   "$299.75M owed to Oxford, amortising from March 2028, against $199.5M of cash and a stockholders' deficit",
+   "A large raise through the new $150M at-the-market programme or an offering",
+   "The takeover interest reported in April 2026 has produced no deal, and the rival's Phase 3 win has narrowed ordastobart's case"
+  ],
+  "closesGap": [
+   {
+    "event": "Colorectal cohort interim data (guided Q1 2027)",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "FDA decision on ozekibart in chondrosarcoma (PDUFA 14 Apr 2027)",
+    "date": "2027-04-14"
+   },
+   {
+    "event": "HexAgon HPV-positive expansion readout (guided around mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA alignment and HexAgon Phase 3 start (estimated)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "First launch sales of ozekibart (estimated, second half of 2027)",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "Oxford amortisation starts (1 Mar 2028) and the raise needed before it (estimated)",
+    "date": "2028-02-01"
+   }
+  ],
+  "trapRisks": [
+   "Chondrosarcoma sells at the low end: at $35M of peak sales the model value is -$7.37 a share and -$24.81 after costs.",
+   "A Complete Response Letter pushes the launch a further year, to 2028.75: -$6.08 a share and -$23.52 after costs, with more interest paid in the meantime.",
+   "The raise comes below today's price or is larger: the value after costs, -$23.05 a share, already leaves the raise out, because the model value is below zero and cash cannot cover both the costs and the loan.",
+   "The colorectal and head and neck lines need about $300M of trials the company cannot fund alone.",
+   "Ivosidenib wins CHONQUER and takes IDH1-mutant patients from about 2029."
+  ],
+  "financing": "Cash was $199.5M at 30 Sep 2026 with no marketable securities, against $275.0M of Oxford principal and a $24.75M final fee; about $160M is above the $40M liquidity covenant. Operating cash use was $34.6M in Q3 2026 and $102.5M in nine months, including cash interest ($12.4M in nine months, rising to about $27M a year after the July draw). The company gives no cost guidance and says only that cash lasts at least 12 months; there is no going-concern statement. It filed an automatic shelf and a $150M at-the-market programme on 13 Nov 2026 (no sales reported); Term D ($225M) is at the lenders' discretion. On the record's own schedule (spending in cash and the development the model charges, no sales) cash reaches the $40M floor around the second half of 2027, about November at the model's risk weights and about September at full development cost, before meaningful sales and before the loan amortises from March 2028. On my figures the company needs about $580M of new money to 2031.5 (schedule in spending.raiseBasis), about 7.3M shares at $79.84, 49% of the basic count. A partner for ozekibart outside the US (none exists) or for a first-line colorectal trial could reduce it. The value after costs leaves the raise out: the model value is below zero, so no price on the model would sell the shares, and after costs the equity is worth nothing.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The market pays about $1.28B for the drugs and the model gives them -$4M, so the equity value is -$104M, -$5.61 per diluted share (18.50M shares) against $79.84 (-107%); a share cannot be worth less than nothing, and the figure means the loan and the trials exceed what the model gives the drugs. After $90M a year of overhead, interest and pre-launch cost to 2031.5 it is -$23.05 (-128.9%), with the $580M raise left out because no price on the model would sell the shares; the stress test gives -$4.80 and -$28.00 after costs. After costs the equity is worth nothing (-$23.05 a share before the floor at zero), so it gives no support to the price. At the 8 Dec 2026 close of $75.90 the gaps are -107% and -130%. Even with chondrosarcoma approval certain the model value is -$4.13, with the company's $500M peak in chondrosarcoma $19.89, and with a first-line colorectal approval treated as certain $13.16. The price equals the model value at about $1.5B of peak sales in chondrosarcoma and the value after costs at about $1.8B. What the market pays rests mainly on the takeover talk of April 2026, which the model cannot value and which has faded without a deal."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ozekibart (INBRX-109), tetravalent DR5 agonist, unresectable or metastatic conventional chondrosarcoma",
+  "reason": "Ozekibart has controlled proof in chondrosarcoma (hazard ratio 0.479 against placebo), is wholly owned and would have US exclusivity to about 2039, but it is not approved, faces inspection findings and a death imbalance, and would serve about 170 new US patients a year for about eight months each, so it carries little of the value the market assigns. The value the price implies rests on uses without controlled proof: colorectal cancer (single-arm, 45 patients) and ordastobart in a 19-patient HPV-positive subgroup of a 68-patient Phase 2. Graded Unproven: the value rests mostly on assets without controlled proof. Solid was tested and does not fit: the one controlled asset is small and has more than one weakness.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "A Complete Response Letter or restrictive liver labelling for ozekibart",
+   "Ivosidenib in IDH1-mutant chondrosarcoma and petosemtamab in first-line head and neck cancer",
+   "Debt service from March 2028 and a raise of about $580M that would add about half to the basic share count"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both reviewers: the only controlled proof is in chondrosarcoma, now modelled at $65M of peak sales and about $47M of value, while what the market pays rests on uses without controlled proof and on takeover talk. Exclusivity for every ozekibart use now ends on the same date, April 2039, with the patents to 2043 as upside."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 90,
+  "annualBasis": "The company gives no cost guidance, so this is built from the Q3 2026 10-Q at the Q3 rate. General and administrative: $7.77M in Q3, about $31M a year, including $7.2M a year of stock compensation and the first market-access and launch costs; I take $32M. Research that belongs to no modelled drug: R&D was $25.97M in Q3, about $104M a year (personnel $31M, clinical trials $35M, contract manufacturing $15M, facilities $10M, other $12M); the company does not track it by programme. I put about $64M a year on the three modelled lines today (ozekibart chondrosarcoma close-out, validation and inspections about $30M, the colorectal cohorts about $10M, HexAgon about $24M; my split) and keep about $40M: the Ewing sarcoma cohorts (about $5M), ordastobart's lung and breast cancer work (about $8M) and discovery, platform and unallocated staff and facilities (about $27M). Interest on the Oxford loan: about $27M a year in cash until February 2028, then falling as the loan amortises to January 2030: $67.1M in all from 30 Sep 2026 (the 10-Q's minimum contractual payments of $366.8M less $275.0M of principal and the $24.75M final fee; the first draft's own year-by-year arithmetic gave $63M), $14.6M a year spread over the 4.6 years to 2031.5. Selling cost before launch beyond today's G&A: about $10M before the ozekibart launch and about $20M before an ordastobart launch, $30M spread over 4.6 years = $6.5M a year. Total 32 + 40 + 14.6 + 6.5 = $93M; I use $90M, as the first draft did and both reviewers kept. Stock compensation, about $9.6M a year in this figure (G&A $7.2M and about $2.4M of the research kept), is counted as expensed; without it the figure is $80M and the value after costs -$21.12 a share instead of -$23.05. The cash need behind the raise leaves it out. Not in this figure: the development the model charges to the three lines ($25M, $180M and $120M) and selling cost after launch, which the margin covers. Check against today: the model charges in 2027 about $90M here plus about $22M for chondrosarcoma (in the nine months to launch), about $15M for colorectal cancer and about $16M for HexAgon at their risk weights, about $145M (about $180M at full cost), against Q3 2026 operating costs of $135M a year plus about $27M of cash interest, $162M. The weighted figure is below today's because the model charges the two Phase 2 lines at their risk weights; at full cost it is above, by the Phase 3 trials not yet started, which the model spreads from today.",
+  "untilYear": 2031.5,
+  "untilBasis": "The rule is the lead drug's modelled launch plus two years: 2029.75 for ozekibart in chondrosarcoma (launch 2027.75 after the second check). This record departs from the rule and charges to 2031.5. That first launch will not fund the company: at its modelled $65M peak it earns about $25M a year before tax against $90M a year of costs, and the loan falls due by January 2030, so I charge to the second modelled launch plus about a year: ordastobart, now 2030.5 (the first draft set 2031.5 as that launch, then 2029.5, plus two years, and the second check kept the date), by which point the colorectal line would be about a year from launch. The company is not self-funding even then on these inputs; costs after 2031.5 are not charged. Charging only to 2029.75 would give -$17.46 a share after costs, because less spending is charged.",
+  "raiseUSDm": 580,
+  "raiseBasis": "Cash schedule from the 30 Sep 2026 cash to 2031.5, over the model's 4.6 years from the price date (the roughly $25M spent between 30 Sep and 25 Nov is not deducted, as in the other records), rebuilt by the second check for the new launch years. What the yearly $90M contains: general and administrative cost $32M (about $7.2M of it stock compensation), research on no modelled drug $40M (about $2.4M of it stock compensation), cash interest on the Oxford loan $14.6M and pre-launch selling cost $6.5M; the $9.6M a year of stock compensation is not cash, so the cash need uses $80.4M a year. Interest income is not counted. Start: cash $199.5M. Out: spending in cash, $80.4M x 4.6 = $369.8M; development the model charges, at its risk weights: chondrosarcoma $25M (all before its 2027.75 launch), colorectal cancer $67.1M ($180M spread evenly to a 2032.5 launch, 82% of it by 2031.5, at a weight of 0.454) and HexAgon $57.6M ($120M, all before its 2030.5 launch, at 0.48) = $149.7M; the Oxford principal and final fee, $299.75M, all due by 1 Jan 2030. In: profit before tax from ozekibart in chondrosarcoma to mid-2031, about $51M if approved, $36.9M weighted at 72%. No contracted partner inflow can be dated (Pfizer, Scithera and Regeneron payments are undated). 369.8 + 149.7 + 299.75 - 36.9 - 199.5 = $582.9M, entered as $580M (rounded to $10M): about 7.26M shares at $79.84, 49% of the basic count and 39% of the diluted. The first draft had $640M, on its own launch years and with stock compensation counted as cash. On the same schedule cash reaches the $40M liquidity floor around the second half of 2027 (about November at the model's weights, about September at full development cost), so the money is needed by then, not only before the amortisation of March 2028. At full development cost rather than the risk-weighted charge, the need is about $730M. The loan is repaid within the horizon and the raise covers it; refinancing it, or a Term D draw at the lenders' discretion, would only move the need. The model's value per share (-$5.61) is below zero, so no price on the model would sell the shares: the tracker leaves the raise out, takes the spending off and adds nothing, and the value after costs is (equity -$103.8M less spending $322.6M) / 18.50M = -$23.05 a share, whatever the size of the raise: the equity is worth nothing.",
+  "_checkNote": "The second check kept $90M a year and the end date of 2031.5, and the basis now says why 2031.5 departs from the rule (the lead launch plus two years, 2029.75). It corrected the remaining contractual interest on the loan to $67.1M from $63M (confirmed against the 10-Q's $366.8M of minimum payments), took the $9.6M a year of stock compensation the figure contains out of the cash need, and rebuilt the raise on the new launch years: $580M in place of $640M, with the sum shown. On the record's own schedule cash reaches the $40M covenant floor around the second half of 2027, not in 2028."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "ozekibart-conventional-chondrosarcoma",
+  "drug": "ozekibart",
+  "indication": "Unresectable or metastatic conventional chondrosarcoma",
+  "evidence": "ChonDRAgon, a randomised, blinded, placebo-controlled trial of 206 patients with central review, met its primary endpoint: median progression-free survival 5.52 against 2.66 months, hazard ratio 0.479 (95% CI 0.33 to 0.68, p<0.0001), with disease control 54.0% against 27.5%, and the BLA rests on it.",
+  "vsStandard": "No drug is approved and no off-label drug has randomised support; first-line off-label therapy gave a longest mean progression-free survival of 6.7 months in a 50-patient series. Ivosidenib gave 5.6 to 7.4 months in single-arm Phase 1 cohorts of IDH1-mutant tumours only.",
+  "mechanism": "DR5 agonism is not validated by any approved drug, and every earlier TRAIL-pathway drug failed or was stopped; this trial is the first controlled proof that the mechanism controls a cancer.",
+  "path": "BLA accepted on 15 Jun 2026, the FDA having identified no filing review issues at that time; PDUFA goal date 14 Apr 2027; Fast Track and orphan designations.",
+  "risk": "Form 483 observations at the manufacturer or manufacturers of the drug substance and the drug product, the company and some trial sites, which the company says could bring a Complete Response Letter; a death imbalance (3.7% against 1.5%) and a fatal liver failure; response rate and survival never reported.",
+  "provesIt": {
+   "event": "FDA decision by the PDUFA goal date",
+   "date": "2027-04-14"
+  },
+  "_checkNote": "Kept at Proven in a controlled trial by both reviewers: ChonDRAgon is a randomised, blinded, placebo-controlled trial that met its primary endpoint, and the BLA rests on it. The check restored the qualifier on the BLA's acceptance (no filing review issues identified at that time) and changed the inspection wording to the manufacturer or manufacturers of the drug substance and the drug product, as the 10-Q's wording allows. The chance of approval on the decision date of 14 Apr 2027 is shown as about 55% in the catalyst list; the line's next event is the FDA's decision counting one resubmission, at 72%, equal to the approval figure."
+ }
+}

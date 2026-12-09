@@ -1,0 +1,68 @@
+{
+ "ticker": "LTRN",
+ "name": "Lantern Pharma Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "medium",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 7.6,
+ "debtUSDm": 0,
+ "sharesBasicM": 17.1,
+ "quarterlyBurnUSDm": 3.3,
+ "revenueTTMUSDm": 0,
+ "assets": [
+  {
+   "name": "LP-300 (Tavocept), with carboplatin and pemetrexed",
+   "indication": "Relapsed advanced lung adenocarcinoma in never-smokers after tyrosine kinase inhibitors, now focused on EGFR exon 21 L858R",
+   "stage": "Phase 2",
+   "modality": "small molecule",
+   "economics": "Wholly owned (licensed from BioNumerik in 2016, acquired 2018); the company cannot fund a pivotal trial alone",
+   "aiOrigin": false,
+   "netMarginPct": 45,
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate: second-line chemotherapy add-on for a subset of EGFR-mutant never-smoker NSCLC after osimertinib; a few thousand US patients a year at specialty pricing, against newer targeted and antibody-drug-conjugate options",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "posApprovalPct": 10,
+   "posReason": "Base 20 (Phase 2); -10 for two earlier BioNumerik Phase 3 trials of the same molecule (lung and breast) that are completed without an approval, a 7-patient lead-in as the only efficacy data (3 of 7 responses), and no money for a randomised trial",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": -2.0,
+ "otherValueNote": "Settlement with a former part-time consultant agreed 20 Nov 2026: $1.0M due within 30 days and $1.0M at the earlier of $10M raised or two years (8-K of 27 Nov 2026).",
+ "thesis": "A Dallas micro-cap that uses its RADR machine-learning platform to choose indications and patients for licensed or acquired cancer molecules; its lead, LP-300, is in a Phase 2 trial in never-smoker lung cancer. The value rests on a small chance for LP-300 and about $7.6M of cash, less a $2.0M legal settlement.",
+ "whyCheap": "The company has a going-concern warning, cash for well under a year, a Nasdaq market-value deficiency notice, a CEO who resigned on 15 Nov 2026 and a new $2.0M settlement obligation; the market value of about $4M is below cash.",
+ "keyRisk": "It may run out of money or lose its Nasdaq listing before any of its drugs produce randomised data.",
+ "nextCatalyst": "Nasdaq deadline of 24 Mar 2027 to restore $35M market value of listed securities; HARMONIC primary completion listed as Dec 2026 on the registry",
+ "nextCatalystDate": "2027-03-24",
+ "unverified": "Share count assumes the 951,000 shares added between 30 Sep (14,935,576) and 9 Nov 2026 (15,886,576 on the cover) came from exercises of the 2.2M September pre-funded warrants; if they were ATM sales the total is about 18.1M. Nasdaq notice terms taken from the 1 Oct 2026 8-K as summarised in the 8 Dec research notes, not re-opened today. No mean analyst target found (stockanalysis forecast page returned 404). LP-300 and LP-184 patent expiry not checked (2040 is a placeholder). No employee count. The 10-Q shows a $1.45M warrant liability, not counted as debt. LP-184 (Phase 1/2, NCT05933265, active not recruiting; no results reported) and LP-284 (Phase 1) are left out: with no efficacy data and no money to run their cleared trials, at standard Phase 1 costs they subtract value in the model.",
+ "sources": [
+  {
+   "name": "Lantern Pharma 10-Q for the quarter ended 30 Sep 2026 (balance sheet, going concern, pre-funded warrants, subsequent events)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226052848/form10-q.htm"
+  },
+  {
+   "name": "Lantern Pharma 8-K of 27 Nov 2026 ($2.0M settlement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226054494/form8-k.htm"
+  },
+  {
+   "name": "Lantern Pharma 8-K of 7 Dec 2026 (annual meeting: authorised shares raised to 50M, warrant issuance approved; no reverse split)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226055616/form8-k.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05456256 (HARMONIC Phase 2, recruiting) and NCT05933265 (LP-184 Phase 1/2)",
+   "url": "https://clinicaltrials.gov/study/NCT05456256"
+  }
+ ],
+ "price": 0.2472,
+ "priceDate": "2026-12-08",
+ "addedOn": "2026-12-09",
+ "marketCapUSDm": 4.2,
+ "country": "United States",
+ "_since25Nov": "",
+ "_notes": "Going concern: the 10-Q says cash on hand will not fund 12 months and there is substantial doubt. Cash and marketable securities $7.63M at 30 Sep 2026, operating outflow $3.3M in Q3 2026, plus $1.0M of the settlement due by about 20 Dec 2026: runway about two quarters. Nasdaq: notice of 25 Sep 2026 under the $35M market value of listed securities rule, deadline 24 Mar 2027; the price is also under $1 now but no bid-price notice is filed yet. The 1 Dec 2026 annual meeting raised authorised shares from 25M to 50M and approved shares for 3,669,725 warrants at $1.09; no reverse split proposal. Shares: 14,935,576 common plus 2,200,000 pre-funded warrants at 30 Sep 2026 = 17.1M (pre-funded counted as shares); market cap $4.2M against a quoted market value of $3.9M, the gap being the pre-funded warrants. Not counted: 8.3M ordinary warrants (exercise $1.09 to $2.575), all out of the money. Financings: $4.4M registered direct in May 2026, $4.0M registered direct closed 30 Sep 2026 (before the balance sheet date, so in cash). CEO resigned 15 Nov 2026; CFO is interim CEO. Lead drug still developed by the company: HARMONIC is recruiting, narrowed to EGFR L858R after a May 2026 FDA meeting. None of its clinical molecules was discovered by RADR; RADR selects indications and patients, so no drug counts as coming from the platform."
+}

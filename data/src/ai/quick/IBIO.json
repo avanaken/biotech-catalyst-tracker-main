@@ -1,0 +1,88 @@
+{
+ "ticker": "IBIO",
+ "name": "iBio, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "medium",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 76.7,
+ "debtUSDm": 0,
+ "sharesBasicM": 151.6,
+ "quarterlyBurnUSDm": 9.4,
+ "revenueTTMUSDm": 1.1,
+ "analystTargetUSD": 5.69,
+ "assets": [
+  {
+   "name": "IBIO-600 (long-acting anti-myostatin antibody)",
+   "indication": "Obesity: weight loss with preservation of muscle, likely alongside incretin drugs",
+   "stage": "Phase 1",
+   "modality": "biologic",
+   "economics": "Licensed in from AstralBio (option exercised Dec 2024); iBio owns development; sublicence fees and milestones owed to AstralBio; most likely partnered before Phase 3",
+   "aiOrigin": true,
+   "netMarginPct": 40,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: a small share of a muscle-preserving add-on segment within a very large obesity market; crowded field (other myostatin and activin antibodies ahead of it), so well below blockbuster analogues",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "posApprovalPct": 9,
+   "posReason": "Base 10; -1 for a crowded class where the company has shown no human efficacy or half-life data yet (single-ascending-dose study, 31 dosed with no stopping safety findings)",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "IBIO-610 (anti-Activin E antibody)",
+   "indication": "Obesity (fat loss with lean-mass preservation)",
+   "stage": "Preclinical",
+   "modality": "biologic",
+   "economics": "Licensed in from AstralBio (April 2025 agreement); up to $28M of milestones payable to AstralBio plus low to mid single-digit sublicence fees",
+   "aiOrigin": true,
+   "netMarginPct": 40,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: same reasoning as IBIO-600; a niche within a very large obesity market against larger competitors",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034,
+   "yearsToPeak": 6,
+   "loeYear": 2046,
+   "posApprovalPct": 5,
+   "posReason": "Base 5 (Preclinical); Phase 1 registered (NCT07890870) to start Dec 2026 but not yet recruiting on 9 Dec 2026; monkey data showed only 2.3% weight loss versus vehicle at week 28",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "",
+ "thesis": "A 23-person San Diego antibody developer that credits its AI antibody-engineering platform (epitope steering, StableHu) for an obesity pipeline led by IBIO-600, an anti-myostatin antibody in a Phase 1 single-ascending-dose study in Australia. The value rests on early obesity antibodies licensed in from AstralBio plus about $77M of cash and securities.",
+ "whyCheap": "Counting its 87M pre-funded warrants the market value is about $99M against $77M of cash, so the market gives the pipeline little: no human efficacy data, a crowded muscle-preservation field, a sub-$1 share price with a Nasdaq deficiency notice and heavy past dilution.",
+ "keyRisk": "IBIO-600 may show no meaningful benefit in people, and the company will need more equity within about two years at a share price below $1.",
+ "nextCatalyst": "IBIO-610 first-in-human dosing (registry start Dec 2026; 10-K said first half of 2027) and IBIO-600 Phase 1 completion (primary completion May 2027 on the registry)",
+ "nextCatalystDate": "2027-05-31",
+ "unverified": "Exact share-plus-pre-funded total after 10 Nov 2026: common rose to about 73.7M before the 1 Dec exchange, and I could not tell whether the extra 3.2M came from pre-funded warrant exercises (no change in the total) or Series H warrant exercises (which would add to it). Series H warrants (about 38.5M warrants outstanding at 30 Sep, up to $22.0M of gross proceeds) not counted; diluted count not computed. AstralBio royalty terms on IBIO-600 not read. Peak sales and margin are my estimates.",
+ "sources": [
+  {
+   "name": "iBio 10-Q for the quarter ended 30 Sep 2026 (balance sheet, pre-funded warrants, liquidity, subsequent events)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1420720/000142072026000036/ibio-20260930x10q.htm"
+  },
+  {
+   "name": "iBio 8-K of 20 Nov 2026 (Nasdaq minimum bid price notice)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1420720/000142072026000038/ibio-20261119x8k.htm"
+  },
+  {
+   "name": "iBio 8-K of 1 Dec 2026 (5M shares exchanged for a pre-funded warrant; 68,658,133 shares outstanding)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1420720/000142072026000041/ibio-20261201x8k.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07487376 (IBIO-600 Phase 1, recruiting) and NCT07890870 (IBIO-610, not yet recruiting)",
+   "url": "https://clinicaltrials.gov/study/NCT07487376"
+  }
+ ],
+ "price": 0.6527,
+ "priceDate": "2026-12-08",
+ "addedOn": "2026-12-09",
+ "marketCapUSDm": 98.9,
+ "country": "United States",
+ "_since25Nov": "",
+ "_notes": "Share count: 64.31M common plus 87.29M pre-funded warrants ($0.001 exercise) outstanding at 30 Sep 2026 = 151.6M; pre-funded exercises since (6.15M to 10 Nov) and the 1 Dec 2026 exchange of 5M common shares for a pre-funded warrant (68,658,133 common outstanding after it) move shares between the two classes without changing the total. That is why the market cap here ($98.9M) is about twice the quoted market value of $46.0M, which counts common shares only. No reverse split yet. Nasdaq minimum bid price deficiency notice received 19 Nov 2026; compliance period to 18 May 2027, a further 180 days possible; the company says it may do a reverse split. Going concern: the 10-Q says earlier substantial doubt 'has been alleviated' and cash covers at least 12 months; at $9.4M a quarter operating outflow, about $77M of cash and securities is roughly two years. No debt. Both clinical-stage antibodies were 'identified by AstralBio using our proprietary technology stack' and licensed in, so both count as drugs from its platform by the company's account. Lead drug is still in development by iBio (Phase 1 recruiting). Revenue TTM is $1.075M of services to an unnamed partner."
+}

@@ -1,0 +1,997 @@
+{
+ "ticker": "SLS",
+ "name": "SELLAS Life Sciences Group, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "New York, New York",
+ "website": "https://www.sellaslifesciences.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. SELLAS's EDGAR file since 1 Jan 2025 (checked 9 Dec 2026) holds no Schedule 13D, tender-offer schedule or merger proxy. An 8-K of 25 Jun 2026 amended the executives' change-of-control severance, which trade sites tied to buyout talk; the filing itself says nothing about any approach. The company lost its arbitration with 3D Medicines, its partner for Greater China, on 24 Jul 2026; that licence remains in force. Insiders filed Form 144 notices on 3 Dec 2026 and Form 4s on 4 Dec 2026 after the offering (not opened). Thirteen full-time employees at 1 Mar 2026; trials and manufacturing are run by contractors.",
+ "profile": "clinical_stage",
+ "oneLiner": "SELLAS develops galinpepimut-S (GPS), a peptide vaccine against the WT1 protein, as maintenance for acute myeloid leukaemia in second remission: its one Phase 3 trial (REGAL, 126 patients) met its survival endpoint on 17 Nov 2026 and a US filing is planned for the first half of 2027. A second drug, SLS009, blocks CDK9 and is in Phase 2 in AML.",
+ "whyOnList": "Researched on request on 9 Dec 2026; SLS009 is on the tracker's New mechanisms list (CDK9) and the first pass held only a quick row. At $12.77 (25 Nov 2026) the market value is $2,773M on 217.13M shares, about $2,476M above pro forma cash of $297M, for one cancer vaccine with a single positive open-label Phase 3 in a small group of patients and a Phase 2 CDK9 inhibitor. The model values GPS at $15M and SLS009 at -$29M, and the shares at $1.23 (-90% against the price), $0.68 after overhead and pre-launch cost (-95%). The price equals the model value only at about $5.0B of peak sales for GPS against the $110M modelled; the shares had risen to $16.70 by 8 Dec 2026.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Hematology"
+ ],
+ "market": {
+  "price": 12.77,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 2772.7,
+  "sharesBasicM": 217.13,
+  "sharesDilutedM": 229.15,
+  "sharesNote": "Basic: 203,859,151 shares at 11 Nov 2026 (cover of the Q3 10-Q, filed 12 Nov 2026), which already holds the about 325,000 warrants exercised after 30 Sep 2026, plus the 11,538,462 shares sold at $13.00 in the offering priced on 18 Nov 2026 and the 1,730,769 shares of the underwriters' option, which the company's release of 20 Nov 2026 says was exercised in full at the closing that day (13,269,231 shares in all, before the 25 Nov price date) = 217,128,382, about 217.13M; $12.77 x 217.13M = $2,773M. One class of stock; no ADSs. Diluted at $12.77 by the treasury method: options 2,651,738 at a weighted $3.21 (proceeds $8.51M buy back 666,568 shares; net 1,985,170; the 10-Q gives no price ranges, so one average is used); warrants class by class, after removing the about 325,000 March 2024 warrants already exercised: 4,064,000 at $2.00, 2,774,000 at $1.41 and 959,000 at a weighted $1.72 (proceeds $13.69M buy back 1,071,952; net 6,725,049); 3,309,510 restricted stock units in full (the 10-Qs head the note 'time-vested RSUs and RSUs with performance conditions' but do not split them, so all are counted). Diluted = 217,128,382 + 1,985,170 + 6,725,049 + 3,309,510 = 229,148,111, about 229.15M. At the mean analyst target of $37.50 the same method gives 217,128,382 + 2,424,749 + 7,431,965 + 3,309,510 = 230,294,606, about 230.29M. Not resolved: the 424B5 gives the warrants a weighted price of $2.07, while the class table gives $1.74 (using $2.07 on all 8.12M would add about 0.08M shares); whether any October 2025 inducement shares are still held in abeyance (13,363,714 were issued at closing, 4,000,000 later, and the 10-Q gives no remainder); no pre-funded warrants or convertibles are outstanding. 18,957,472 shares remain available under the equity plan and a $150M at-the-market programme with TD Cowen is unused.",
+  "cashUSDm": 297.0,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "cashNote": "Reported: cash and cash equivalents of $134.7M at 30 Sep 2026 (no marketable securities); the $0.1M of restricted cash is left out (what it secures is not disclosed). Pro forma: plus about $161.8M of net proceeds from the 13,269,231 shares sold at $13.00 (gross $172.5M, less the $0.78 a share underwriting discount and expenses; the 424B5 gives net of about $140.6M for the base deal and about $161.8M with the option, and the 20 Nov 2026 release confirms the option was taken in full), plus about $0.5M from the about 325,000 warrants exercised after quarter end = about $297.0M. Operating cash use in October and November 2026 ($8.8M in the first quarter of 2026, $7.6M in the second and $5.9M in the third) is not deducted, the same treatment as the other records; it is in the yearly spending charged by the model.",
+  "debtNote": "No borrowings, notes, convertible debt or royalty financing at 30 Sep 2026; total liabilities were $9.3M, all current (payables $2.1M, accruals $6.6M, operating lease $0.6M). The lease on the New York office, which runs to 30 Sep 2027, is left out of debt by the tracker's definition. Owed but not on the balance sheet: to Memorial Sloan Kettering a mid-single-digit royalty on GPS sales and up to $17.4M of milestones (of which $0.5M was paid in 2019), and to GenFleet up to $48.0M of development and regulatory milestones, up to $92.0M of sales milestones and a low-to-high single-digit royalty on SLS009. The royalties are taken off the margins; the milestones are in the drugs' remaining cost.",
+  "quarterlyOpexUSDm": 11.3,
+  "runwayGuidance": "Q3 2026 10-Q (12 Nov 2026): cash is sufficient to fund current planned operations for at least the next twelve months, and the company will need additional funding to reach profitability; the Q3 release says only that the company is well positioned with $134.7M. No guidance on spending or on cash runway in months, and none after the $172.5M offering. Operating cash use was $22.4M in the nine months to 30 Sep 2026 (Q3 $5.9M) and $28.4M in 2025; the nine-month net loss was $28.1M (operating loss $31.2M less $3.1M of interest income).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 37.5,
+  "analystRatingSummary": "Two analysts (S&P Global data on stockanalysis.com, updated 17 Nov 2026): both Buy; mean and median target $37.50, low $35, high $40. The two targets found are Maxim Group's $40 (raised from $30 after REGAL, reported 20 Nov 2026) and A.G.P./Alliance Global Partners' $35 (12 Aug 2026), both from secondary sources. Both firms were lead managers of the November 2026 offering, which J.P. Morgan and TD Cowen led as book-running managers with Mizuho; TD Cowen is also the company's at-the-market agent. The forecast page shows one revenue figure, $54.67M for an unlabelled next year, and EPS of -$0.20 for 2026."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. The 3D Medicines licence for Greater China (December 2020) still carries about $191.5M of possible milestones, including the $13.0M that SELLAS claimed in arbitration, and a high single-digit to low double-digit royalty, but the arbitrator dismissed SELLAS's claims on 24 Jul 2026 and charged it about $1.0M of costs, and no filing shows a payment that is due or can be dated, so none is counted; Greater China is also left out of GPS's peak sales. No priority review voucher is counted: GPS's rare paediatric disease designation (paediatric AML, October 2024) gives a voucher only if the application relies on clinical data from studies in a paediatric population and approval comes before the programme ends on 30 Sep 2029, and REGAL enrolled adults with no paediatric study disclosed; SLS009's designations in paediatric ALL and AML rest on a trial that admits patients from age 12 in two cohorts (one paediatric patient dosed, May 2025), with no paediatric filing planned. Tax: federal losses of about $77.7M and state losses of about $5.0M at 31 Dec 2025, some expiring from 2027 and limited by Section 382 after the 2017 merger; research credits are mentioned but not quantified; the deferred tax asset for losses ($16.7M) carries a full valuation allowance. The tracker taxes all profit at 21% and does not value tax losses, so this is unvalued and small. Not valued for lack of data: GPS in mesothelioma, multiple myeloma and ovarian cancer (all trials completed, no active work), GPS+ (seven WT1 peptides, preclinical), SLS009 in pancreatic and ASXL1-mutant colorectal cancer (preclinical; an academic pancreatic study is being prepared, undated) and in lymphoma (GenFleet's own trials in China). No royalty interests or listed stakes.",
+ "thesis": {
+  "bull": [
+   "REGAL is randomized and met its primary endpoint on overall survival, the hardest endpoint in cancer: median survival 24.0 months on GPS against 14.7 months on investigators' choice of treatment, hazard ratio 0.59, two-sided p = 0.035, at the pre-specified 80th death.",
+   "No drug is approved for maintenance in second remission in patients who cannot have a transplant; the treatment is injections under the skin with mostly mild side effects (chiefly injection-site reactions) and no new safety signals.",
+   "GPS holds orphan and fast-track designations in AML in the US and orphan designation in Europe, and the FDA agreed its potency assay, process validation and stability plan in 2023; the company plans to advance preparations for a BLA submission in the first half of 2027, subject to agreement with the FDA.",
+   "Cash of about $297M after the November 2026 offering and no debt cover the filing, manufacturing validation, a small US launch and the next SLS009 trial on the costs assumed here.",
+   "SLS009 is the most advanced CDK9 inhibitor in AML in the US and Europe after rivals were terminated or suspended; with venetoclax and azacitidine it gave responses in 34% of 59 patients whom venetoclax had failed, and a randomised first-line Phase 2 is half enrolled."
+  ],
+  "bear": [
+   "One open-label trial of 126 patients with a p-value of 0.035 and no confidence interval, deaths per arm or secondary endpoints disclosed. The FDA has agreed nothing on whether one trial suffices; the company speaks only of discussing an 'accelerated filing strategy'.",
+   "The control arm lived 14.7 months against the 8.0 months the design assumed, and investigators chose the control from observation, hypomethylating agents, venetoclax or low-dose cytarabine, so how well the control was treated cannot yet be judged; the 80th death came about ten months later than the company had guided.",
+   "The patient group is small: on my arithmetic about 1,200 US patients a year reach a second remission and do not go to transplant, and REGAL took about three years at about 95 sites to enrol 126. Comparable AML drugs sell $30M to $250M a year.",
+   "SELLAS has 13 employees, single-source contract makers for the peptides, the finished product, GM-CSF and the adjuvant, and has never filed a BLA or sold a drug.",
+   "SLS009's data are single-arm, with complete responses (with or without full count recovery) in only 12 of 59 patients and no durability disclosed, in a class where alvocidib, voruciclib, fadraciclib and enitociclib did not get through.",
+   "The market value of about $2.8B is about ten times what the model credits for cash and drugs together ($282M)."
+  ],
+  "keyDebate": "Will the FDA accept one open-label 126-patient trial with p = 0.035 for approval, and how many patients would use GPS if it does? The model takes 55% for approval and $110M of peak sales from about 1,200 eligible US patients a year; the share price needs about $5.0B of peak sales at that probability."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-14",
+   "windowEnd": "2026-12-14",
+   "dateLabel": "14 Dec 2026 (ASH annual meeting poster)",
+   "certainty": "fixed",
+   "event": "SLS009 Phase 2 poster at ASH 2026 (abstract 5155): 62 patients with relapsed AML after venetoclax, SLS009 with azacitidine and venetoclax; the headline figures were released on 4 Nov 2026",
+   "assetId": "sls009-aml-aza-ven",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Complete responses split from incomplete count recovery, response duration of several months, and grade 3 or worse side effects no higher than azacitidine and venetoclax alone.",
+   "sourceUrl": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-to-Present-Positive-Phase-2-Data-Demonstrating-Encouraging-Response-and-Survival-Outcomes-with-SLS009-Combination-in-High-Risk-AML-at-ASH-2026/default.aspx"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026 (guided; not released by 9 Dec 2026)",
+   "certainty": "guided",
+   "event": "Preliminary topline from the randomised first-line Phase 2 of SLS009 with azacitidine and venetoclax against azacitidine and venetoclax alone (about 80 patients planned, 40 enrolled at 5 Nov 2026; the registry lists side effects and response rate as the primary endpoints)",
+   "assetId": "sls009-aml-aza-ven",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "A clearly higher complete-remission rate than azacitidine and venetoclax alone in the high-risk molecular group, with no added deaths in the first 60 days.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000021/sls-202611128xkexhibit991.htm"
+  },
+  {
+   "date": "2027-01-13",
+   "windowEnd": "2027-01-13",
+   "dateLabel": "13 Jan 2027",
+   "certainty": "fixed",
+   "event": "Presentation at the J.P. Morgan Healthcare Conference",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "A dated plan for the BLA and the outcome of the FDA meeting, and a first word on how GPS would be sold in the US and Europe.",
+   "sourceUrl": "https://www.sellaslifesciences.com/"
+  },
+  {
+   "date": "2027-01-17",
+   "windowEnd": "2027-01-17",
+   "dateLabel": "About 17 Jan 2027 (60 days after 18 Nov 2026; my arithmetic)",
+   "certainty": "estimated",
+   "event": "End of the lock-up on the company, directors and officers after the November offering; the $150M at-the-market programme can be used again",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "No at-the-market sales before the FDA's view of the filing is known.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "Early 2027 (my estimate; the meeting is not dated)",
+   "certainty": "estimated",
+   "event": "Outcome of the FDA meeting on what the company calls an accelerated filing strategy for GPS: whether REGAL alone can support a BLA",
+   "assetId": "gps-aml-cr2-maintenance",
+   "type": "Regulatory",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "The company reports that the FDA agrees a BLA may be submitted on REGAL without a second trial, with a submission date in the first half of 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926128825/tm2629947d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-03-19",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mid to late March 2027 (estimated from the 2026 date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and 10-K: year-end cash, BLA timing, commercial plans",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Cash near $280M, a stated runway, and a plan for selling GPS in the US and a partner search outside it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000003/sls-20251231.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate; the company says only a major medical meeting)",
+   "certainty": "estimated",
+   "event": "Full REGAL results at a medical meeting: confidence interval, deaths and patients per arm, control regimens, leukaemia-free survival, MRD and subgroups",
+   "assetId": "gps-aml-cr2-maintenance",
+   "type": "Medical meeting",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "A 95% confidence interval for the hazard ratio well below 1.0 at its upper end, leukaemia-free survival pointing the same way, a benefit across the stratification groups and active treatment in most control patients.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926128825/tm2629947d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (preparations guided; subject to FDA agreement)",
+   "certainty": "guided",
+   "event": "BLA submission for GPS as maintenance in AML in second or later remission",
+   "assetId": "gps-aml-cr2-maintenance",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Submitted by 30 Jun 2027 with manufacturing validation complete.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926128825/tm2629947d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "About 60 days after submission (estimated)",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the GPS BLA: acceptance, priority or standard review, goal date, advisory committee",
+   "assetId": "gps-aml-cr2-maintenance",
+   "type": "Regulatory",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Accepted with priority review (the fast-track designation allows a rolling submission) and no refuse-to-file issues on chemistry and manufacturing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926128825/tm2629947d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to early 2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Full results of the first-line SLS009 Phase 2 and a decision on a registrational trial",
+   "assetId": "sls009-aml-aza-ven",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "A randomised survival or remission advantage that supports a Phase 3 design agreed with the FDA, and a partner or the cash to run it.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT04588922"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Q1 to Q2 2028 (estimated: 1H 2027 submission plus a priority or standard review)",
+   "certainty": "estimated",
+   "event": "FDA decision on GPS (the odds shown are for approval once the application has been accepted for review; approval is modelled at 55% from today)",
+   "assetId": "gps-aml-cr2-maintenance",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "Full approval for adults in second or later remission who are not candidates for transplant, without a requirement for a new randomised trial before approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926128825/tm2629947d1_ex99-1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "gps-aml-cr2-maintenance",
+   "drug": "galinpepimut-S",
+   "brand": "none yet",
+   "codes": "GPS, SLS-001; 3D189 in China",
+   "indication": "Maintenance in adults with acute myeloid leukaemia in second or later complete remission (including incomplete platelet recovery) who are not candidates for, or cannot have, a stem cell transplant",
+   "modality": "peptide vaccine",
+   "target": "WT1",
+   "mechanism": "Four peptides from the Wilms tumour 1 protein, two of them altered (heteroclitic) to provoke a stronger immune response, injected under the skin with the Montanide adjuvant after GM-CSF given on the two preceding days. It trains T cells to recognise and kill leukaemia cells carrying WT1, which 90% to 95% of AML cells express. Doses every 2 weeks at first, then every 4, 6, 8 and 12 weeks until relapse.",
+   "stage": "Phase 3",
+   "stageDetail": "REGAL (NCT04229979), the only Phase 3, met its primary endpoint at the final analysis after the pre-specified 80th death (topline 17 Nov 2026). Enrolment finished in March 2024 at 126 patients and about 95 sites. Only topline figures are public; the secondary and pre-specified analyses are to be presented at an undated medical meeting. The company plans to meet the FDA to discuss what it calls an accelerated filing strategy and to advance preparations for a BLA submission in the first half of 2027, which the 424B5 says is subject to agreement with the FDA; the release names no regulatory pathway. No SPA, written agreement on single-trial sufficiency or breakthrough designation is disclosed. Stage stays Phase 3 until the BLA is submitted.",
+   "designations": "FDA orphan drug and fast track in AML (also in mesothelioma and multiple myeloma); FDA rare paediatric disease designation for paediatric AML (October 2024); EMA orphan in AML, mesothelioma and multiple myeloma (10-Q).",
+   "rights": "Licensed from Memorial Sloan Kettering (2014, restated 2017): SELLAS owes a mid-single-digit tiered royalty on sales, up to $17.4M of milestones per product ($0.5M paid in 2019) and a $0.1M yearly minimum. SELLAS holds worldwide rights outside Greater China; 3D Medicines holds mainland China, Hong Kong, Macau and Taiwan under a December 2020 licence and said after the arbitration of 24 Jul 2026, which dismissed SELLAS's claims over milestones and diligence, that it will continue to develop GPS there. No partner in the US, Europe or Japan. Peptides (Polypeptide Group) and the freeze-dried product (PCI Pharma Services) are each made by a single contractor; GM-CSF and Montanide are bought on purchase orders from single suppliers with no supply agreement.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "My assumption, cut from 35% to 30% by the second check. SELLAS sells GPS itself in the US and licenses it elsewhere outside Greater China; no plan has been stated, and with 13 employees it has no commercial team today. The first draft built 35% from US sales (about 81% of the total) at 45% and sales outside the US through a partner at a royalty-equivalent of about 20%, less the MSK royalty of about 5% on SELLAS's own sales and about 5% of partner sales: 0.81 x 45 + 0.19 x 20 = 40.3, less 4.1 and 1.0 = about 35%. On the lower peak, about $90M of US sales, a stand-alone haematology sales force, market access and medical affairs (perhaps $40M to $60M a year on the commercial checker's estimate) is a large fixed cost against little revenue, so 5 points come off: 30%. The cost of goods is low (bought-in peptides, adjuvant and GM-CSF); the tracker uses 35% for Rezlidhia in IDH1-mutant AML on a peak of about $75M, sold by a field force that carries other products, 50% for Revuforj and 46% to 50% for other first cancer launches. The MSK milestones are in the remaining cost. Who would sell GPS outside the US is unknown. A US partner instead of a sales force would cut the margin to a royalty of perhaps 15% to 25%.",
+   "peakSalesUSDm": 110,
+   "peakSalesBasis": "My estimate, cut from $200M by the second check on 9 Dec 2026, built from the bottom up; no registry count of these patients was found, so I give a low and a high case. Patients: SEER projects 22,720 new US AML cases in 2026 (median age 70). In the Alberta population series (572 adults, 2013 to 2016), 199 were relapsed or refractory, 30 (5.2% of all cases) reached a second remission after intensive salvage and at least 12 of those were transplanted, leaving about 3.1% of all cases in second remission without a transplant, before remissions after milder salvage, which the paper does not count. In the German OSHO trials (fitter patients, seen in a search summary only) 55% of relapsed patients reached a second remission and two-thirds of those were transplanted, about 18% of relapsed patients, or about 8% of all cases if about 45% relapse after a first remission (my assumption). I take 5.3%: about 1,200 US patients a year (range 3% to 8%, about 680 to 1,820). WT1 is expressed in 90% to 95% of AML and REGAL dropped the WT1 test after its first 20 patients, so no marker cut is made. The best comparison: oral azacitidine (Onureg), the only approved remission maintenance in AML, used in first remission (a larger pool than second remission without transplant) and sold by a large company, had worldwide sales of $124M ($95M in the US) in 2022 and $168M ($117M in the US) in 2023, its third full year (Bristol Myers Squibb's results release of 2 Feb 2024; from 2024 it is reported inside a group of products). At about $250,000 net a year that is about 450 to 500 US patient-years; the first draft assumed 648 (1,200 x 45% x 1.2 years) in a smaller pool, for a product sold by a company of 13 people. Share treated: no drug is approved for this setting and today's options are those of REGAL's control arm (observation, hypomethylating agents, venetoclax, low-dose cytarabine); I assume about a third at peak, as many physicians will keep patients on the venetoclax and azacitidine that won the remission and others will wait for fuller data. Time on treatment: 1.1 years on average (median survival on GPS was 24.0 months; leukaemia-free survival is not disclosed; treatment runs until relapse). Net price: about $200,000 per patient-year, an assumption, not a benchmark. The list price found for Onureg is about $25,400 (at launch) to $28,600 (now) for a 28-day cycle, about $330,000 to $370,000 a year, from search summaries only, and a submitted Canadian price is $19,992 per cycle; GPS is dosed every 2 weeks at first, then every 4, 6, 8 and 12 weeks, so if it is priced per dose the revenue per patient falls after the first year. US: 1,200 x 34% x 1.1 years x $0.2M = about $90M. Europe: about 3.7 cases per 100,000 a year (RARECARE) on about 450M people in the EU and UK (my assumption) = about 16,600 cases, about 880 eligible, 20% share (later launch through a partner and health technology assessment), 1.1 years at about $90,000 (Onureg lists at about £5,867 per seven tablets in the UK) = about $17M; Japan and other markets outside Greater China about $3M (no epidemiology found). Total about $110M. Sales outside the US carry only the FDA's odds in the model: approval in Europe on one open-label trial of 126 patients is a further risk the model does not count separately, and who would sell GPS there is unknown. Greater China belongs to 3D Medicines and is left out. Low case about $40M: about 700 patients x 25% x 1 year x $170,000 = about $30M in the US, plus about $10M outside it; high case about $300M: 1,800 x 45% x 1.3 years x $250,000 = about $260M in the US, plus about $40M outside it. Hard evidence: Onureg as above; Rezlidhia (IDH1-mutant relapsed AML) sold $31.0M in 2025, its third year; Revuforj (menin inhibitor, two marker groups of relapsed acute leukaemia) $124.8M in 2025 and $164.4M in nine months of 2026; Komzifti $28.8M in the first nine months of 2026; Provenge, the one approved cancer vaccine of its kind, peaked at $325M in its third year and then fell. Published figures: GlobalData $143M by 2037 (expiry model; secondary); an unnamed analyst about $200M in the initial niche (search summary only); a Substack model $425M to $605M with unsourced inputs that counts all second remissions in the US and Europe with no transplant cut; the lead of $2.7B consensus for 2030 could not be found in any source and is not used. Mine sits below GlobalData because Onureg, in a larger pool with a large company selling it, reached $168M in its third full year.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.3,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "If GPS is licensed as a biological product, as the company plans (it is a vaccine, which 21 CFR 600.3 lists among biological products; each peptide is below the 40 amino acids that define a protein, so the route is my reading of the company's statement, not FDA confirmation), 12 years of reference-product exclusivity from an approval about April 2028 would run to about 2040.3; I use 2040. The in-licensed US composition patents on the WT1 peptides expire in 2034 and 2035, and could reach about 2039 to 2040 with the five-year term extension the company intends to seek (capped at 14 years from approval); the GPS with anti-PD-1 patent runs to 2037 and the GPS+ applications to 2040 if granted; several older US WT1 patents expire in 2026. US orphan exclusivity would end about 2035. If the FDA treated GPS as a drug under an NDA, the patents with extension would set the date at about the same year. Medicare could set a price for a biologic only from the 13th year after licensure, about 2041, after the date used, and while every approved use is for a rare disease GPS is excluded under the 2025 amendment. With exclusivity two years shorter (2038) the value is $1.21 a share against $1.23. Timeline: the company is preparing a BLA submission for the first half of 2027, subject to agreement with the FDA (I take late Q2), about two months to acceptance, priority review of six months is plausible with fast track (standard would be ten), and a first launch by a company with no sales team: launch about April 2028 (2028.3). The guidance for the 80th death slipped about ten months, so timing risk is real; nothing is agreed with the FDA.",
+   "remainingDevCostUSDm": 48,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 48,
+   "posRationale": "Base rate for a cancer drug in Phase 3 is about 48% (the start used by the CELC, BCAX and ORIC records; the tracker's general rule is about 60%). The tracker's rule after a positive pivotal readout with no safety signal is 85% to 92%; I start from about 88% and take off for the weaknesses the record shows (list rebuilt by the second check). (1) One trial of 126 patients; the FDA usually wants two adequate trials or one very persuasive one, and has agreed nothing on single-trial sufficiency: -10. (2) Open-label, with a control chosen by the investigator that included observation: the control arm lived 14.7 months against the 8.0 months the design assumed (the GPS arm 24.0 against 12.6), so what GPS was compared with cannot be judged until the regimens are disclosed; survival is an objective endpoint, which limits the bias, but post-trial treatments and transplants (said to be few and equal) are not detailed: -5 (the first draft counted this twice, at -5 and -5). (3) Analysis history from the files: an interim at 60 deaths (O'Brien-Fleming boundary, design paper) was reached in December 2024 and the monitoring committee recommended in January 2025 that the trial continue without modification, as did its periodic review in August 2025; the company guided the 80th death for 2025, reported 72 events at 26 Dec 2025 and 78 at 11 May 2026 and reached 80 on 28 Oct 2026, about ten months late; the planned 20 to 25 mainland China patients appear never to have enrolled (my inference from the arbitration); the registry's completion dates were not updated; no change to the endpoint or the analysis plan is disclosed and the company says it stayed blinded: -4. (4) Manufacturing and company readiness: single-source contractors for each component, a first BLA by a 13-person company, a product of peptides, adjuvant and GM-CSF that the FDA has not approved before (its potency assay and validation plan were agreed in 2023): -4. (5) Statistical margin (added by the second check): the design paper sets the final analysis at 80 deaths after one interim look at 60, with an overall one-sided alpha of 0.025; by the odds checker's arithmetic the final threshold is then about 0.044 two-sided, so p = 0.035 clears it narrowly, and the implied 95% confidence interval for the hazard ratio runs from about 0.36 to 0.96; no interval and no survival curves have been published, and the power the paper states does not fit 80 deaths: -10. Dropped by the second check: the first draft's cut of 5 for the words 'accelerated filing strategy', which the release does not tie to any regulatory pathway. Up, already in the 88% starting point: a randomized survival win, clean safety, fast track and orphan designations, no approved alternative, and supportive Phase 2 data in first remission (3-year survival 47.4% in 22 patients). 88 - 10 - 5 - 4 - 4 - 10 = 55%, the same as the first draft's figure. Against peers: CGON's intermediate-risk line (randomized, open-label, hazard ratio 0.32, p<0.0001, not yet filed) is at 78%, and the tracker's frontline AML Phase 3 lines before any readout are at 45% to 50% (KURA ziftomenib 50%, SNDX revumenib 45%); GPS sits between, nearer the unread lines, because its evidence is one small trial at p = 0.035. Next step 70%: that the FDA meeting leads to a BLA submitted on REGAL and accepted for review; approval given acceptance is then about 79%, and 70% x 79% = 55%.",
+   "keyTrial": "REGAL (NCT04229979): global, randomized 1:1, open-label Phase 3; 126 adults with AML in second or later complete remission (including incomplete platelet recovery) after salvage, not eligible for or unable to have an allogeneic transplant; GPS monotherapy against investigator's choice of best available treatment (observation, hypomethylating agents, venetoclax and/or low-dose cytarabine); stratified by CR2 against CRp2, cytogenetic risk, minimal residual disease and length of first remission; primary endpoint overall survival, final analysis at 80 deaths; secondary endpoints leukaemia-free survival, landmark survival rates and MRD. Design (Jamy and Cicic 2025): 90% power for a hazard ratio of 0.636, control median assumed 8.0 months, interim at 60 deaths. Sites in the US, Europe, India and Taiwan; start February 2021.",
+   "efficacy": "REGAL topline (17 Nov 2026): median overall survival 24.0 months on GPS against 14.7 months on best available treatment; hazard ratio 0.59 (a 41% lower risk of death); two-sided p = 0.035; arms balanced on the stratification factors; transplants few and equal between arms. Not disclosed: confidence interval, patients and deaths per arm, leukaemia-free survival, MRD and subgroup results. Earlier: Phase 2 in first remission (22 patients) median disease-free survival 16.9 months, 3-year survival 47.4%; Phase 1 in first and second remission (14 patients) median survival 19.9 months (16.3 in second remission). For context only, QUAZAR (oral azacitidine in first remission, 472 patients, double-blind) gave 24.7 against 14.8 months, a different line, control and size.",
+   "safety": "REGAL: treatment-related adverse events mostly grade 1 or 2, most often local injection-site reactions; no new safety signals; counts of serious events and discontinuations not disclosed. Phase 2 in first remission: injection-site reactions 46%, fatigue 32% and skin hardening 32%, all grade 1 or 2. No high-grade delayed hypersensitivity or anaphylaxis reported so far (10-K). With nivolumab, one dose-limiting event in 11 ovarian patients and two grade 3 or worse events in 10 mesothelioma patients.",
+   "evidenceGaps": "Confidence interval, deaths and patients per arm, which control regimens were given, leukaemia-free survival, MRD, subgroups and discontinuations; the statistical analysis plan (alpha spent at the interim); a peer-reviewed paper. Any FDA view on one trial, on the regulatory pathway, or on the review type. Commercial plans, pricing and a partner outside the US. A registry or published count of US and European patients in second remission without transplant. GPS's dose in the registry record.",
+   "nextCatalyst": "FDA meeting on the filing route (undated, my estimate early 2027); full REGAL data at a medical meeting (undated); preparations for a BLA submission in the first half of 2027, subject to agreement with the FDA.",
+   "competition": "No drug is approved for maintenance in second remission in patients who do not go to transplant, and no WT1 drug is within years of GPS: a WT1 dendritic-cell vaccine is in a randomized Phase 2 in Belgium that the registry lists as active and not recruiting (NCT01686334; no results found), and WT1 T-cell receptor therapies are in Phase 1. In practice GPS competes with continuing venetoclax and azacitidine or a hypomethylating agent, the options of REGAL's control arm, and with transplant where a donor can be found. Oral azacitidine (Onureg, BMS) is approved for maintenance in first remission. Marker-defined drugs for relapsed AML (the menin inhibitors Revuforj and Komzifti, IDH1 and FLT3 inhibitors) treat relapse rather than maintain remission. A Chinese Phase 3 of azacitidine with or without venetoclax as maintenance (788 patients, primary completion 2030) could reshape the setting later.",
+   "categoryName": "AML maintenance in second remission without transplant",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Best available treatment (observation, hypomethylating agents, venetoclax, low-dose cytarabine); Onureg (oral azacitidine, approved in first remission); WT1 dendritic-cell vaccine (academic Phase 2); WT1 T-cell receptor therapies (Phase 1).",
+   "risks": [
+    "The FDA asks for a second randomized trial, or full data show a wide confidence interval or a weak control arm",
+    "The FDA asks for further data, before or after approval, from a trial the company must fund",
+    "Manufacturing or inspection findings at single-source contractors delay approval, or GM-CSF or Montanide supply fails",
+    "Fewer eligible patients than estimated, or physicians keep patients on venetoclax and azacitidine",
+    "A first launch by a 13-person company, or a partnership on weak terms"
+   ],
+   "sources": [
+    {
+     "name": "SELLAS REGAL Phase 3 topline press release (8-K exhibit 99.1)",
+     "date": "2026.11.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926128825/tm2629947d1_ex99-1.htm"
+    },
+    {
+     "name": "SELLAS 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm"
+    },
+    {
+     "name": "SELLAS 10-K for 2025",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000003/sls-20251231.htm"
+    },
+    {
+     "name": "SELLAS 10-K for 2025, licence note (MSK, GenFleet, 3D Medicines)",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000003/R11.htm"
+    },
+    {
+     "name": "Prospectus supplement (424B5) for the November 2026 offering",
+     "date": "2026.11.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04229979 (REGAL; read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT04229979"
+    },
+    {
+     "name": "Jamy and Cicic, REGAL design paper, Future Oncology 2025;21:73-81 (design assumptions, WT1 expression)",
+     "date": "2024.11.28",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11760237/"
+    },
+    {
+     "name": "SELLAS release: REGAL interim analysis at 60 events, continue without modification",
+     "date": "2025.01.23",
+     "url": "https://ir.sellaslifesciences.com/news/News-Details/2025/SELLAS-Life-Sciences-Announces-Positive-Outcome-of-Interim-Analysis-for-its-Pivotal-Phase-3-REGAL-Trial-of-GPS-in-Acute-Myeloid-Leukemia/default.aspx"
+    },
+    {
+     "name": "SELLAS release: REGAL update, 72 events at 26 Dec 2025",
+     "date": "2025.12.29",
+     "url": "https://ir.sellaslifesciences.com/news/News-Details/2025/SELLAS-Life-Sciences-Provides-Update-on-Pivotal-Phase-3-REGAL-Trial-of-Galinpepimut-S-GPS-in-Acute-Myeloid-Leukemia-AML/default.aspx"
+    },
+    {
+     "name": "SELLAS Q1 2026 results release (78 REGAL events)",
+     "date": "2026.05.12",
+     "url": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Reports-First-Quarter-2026-Financial-Results-and-Provides-Corporate-Update/default.aspx"
+    },
+    {
+     "name": "SELLAS release: 80th event reached in REGAL",
+     "date": "2026.10.28",
+     "url": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Reaches-80th-Event-in-Phase-3-REGAL-Trial-of-Galinpepimut-S-GPS-in-Acute-Myeloid-Leukemia/default.aspx"
+    },
+    {
+     "name": "Maslak et al., GPS Phase 2 in AML in first remission, Blood Advances 2018",
+     "date": "2018.01.23",
+     "url": "https://doi.org/10.1182/bloodadvances.2017014175"
+    },
+    {
+     "name": "NCI SEER Cancer Stat Facts: acute myeloid leukemia (read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://seer.cancer.gov/statfacts/html/amyl.html"
+    },
+    {
+     "name": "Brandwein et al., population-based outcomes of relapsed and refractory AML (Alberta), Am J Blood Res 2020",
+     "date": "2020.08.25",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7486485"
+    },
+    {
+     "name": "OSHO trials: second remission and transplant after relapse, Annals of Hematology 2021 (seen in a search summary only)",
+     "date": "2021.06.01",
+     "url": "https://doi.org/10.1007/s00277-021-04565-1"
+    },
+    {
+     "name": "Visser et al., RARECARE incidence of haematological cancers in Europe, Eur J Cancer 2012 (abstract via search summary)",
+     "date": "2012.11.01",
+     "url": "https://m4.ti.ch/fileadmin/DSS/DSP/RCT/pdf/Pubblicazioni/2012/Visser_EJC_novembre2012_ABS.pdf"
+    },
+    {
+     "name": "Wei et al., QUAZAR AML-001 (oral azacitidine maintenance), NEJM 2020",
+     "date": "2020.12.24",
+     "url": "https://doi.org/10.1056/NEJMoa2004444"
+    },
+    {
+     "name": "CADTH reimbursement review of oral azacitidine (submitted price per cycle)",
+     "date": "2021.08.11",
+     "url": "https://canjhealthtechnol.ca/index.php/cjht/article/download/pc0245/350?inline=1"
+    },
+    {
+     "name": "BMS Q4 2025 results (Onureg reported within Other Growth Products)",
+     "date": "2026.02.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm"
+    },
+    {
+     "name": "Syndax Q3 2026 results release (Revuforj sales)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443613/sndx-ex99_1.htm"
+    },
+    {
+     "name": "Rigel Q3 2026 results release (Rezlidhia sales)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000062/rigl-20261105xex991q32026r.htm"
+    },
+    {
+     "name": "Kura Q3 2026 results release (Komzifti sales)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455416/kura-ex99_1.htm"
+    },
+    {
+     "name": "Dendreon 10-K for 2013 (Provenge sales 2011 to 2013)",
+     "date": "2014.02.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1107332/000119312514079705/d650543d10k.htm"
+    },
+    {
+     "name": "GlobalData via Pharmaceutical Technology: GPS revenue estimate (secondary source)",
+     "date": "2026.12.09",
+     "url": "https://www.pharmaceutical-technology.com/data-insights/galinpepimut-s-sellas-life-sciences-group-net-present-value-2/"
+    },
+    {
+     "name": "BioEquityWatch (Substack): GPS sales scenarios (secondary source, inputs unsourced)",
+     "date": "2026.05.22",
+     "url": "https://bioequitywatch.substack.com/p/does-sellas-life-sciences-live-up"
+    },
+    {
+     "name": "8-K: preliminary Q2 cash and outcome of the 3D Medicines arbitration",
+     "date": "2026.07.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926087110/tm2621415d1_8k.htm"
+    },
+    {
+     "name": "BioPharm International: REGAL result and its limits",
+     "date": "2026.11.17",
+     "url": "https://www.biopharminternational.com/view/sellas-cancer-vaccine-galinpepimut-s-overall-survival-phase-3-regal-aml"
+    },
+    {
+     "name": "OncLive: GPS improves overall survival in AML in second or later remission",
+     "date": "2026.11.18",
+     "url": "https://www.onclive.com/view/galinpepimut-s-improves-os-in-aml-in-second-or-later-remission"
+    },
+    {
+     "name": "Memorial Sloan Kettering release on REGAL (licensor's disclosure of financial interest)",
+     "date": "2026.11.17",
+     "url": "https://www.mskcc.org/news-releases/investigational-peptide-vaccine-demonstrates-survival-benefit-in-people-with-acute-myeloid-leukemia"
+    },
+    {
+     "name": "42 U.S.C. 1320f-1 (Medicare negotiation eligibility; read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://www.law.cornell.edu/uscode/text/42/1320f-1"
+    },
+    {
+     "name": "Public Law 119-21, Sec. 71203 (orphan exclusion from Medicare negotiation)",
+     "date": "2025.07.04",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    },
+    {
+     "name": "21 CFR 600.3 (biological product definitions)",
+     "date": "2026.12.09",
+     "url": "https://www.law.cornell.edu/cfr/text/21/600.3"
+    },
+    {
+     "name": "Bristol Myers Squibb fourth-quarter and full-year 2023 results (8-K exhibit 99.1): Onureg sales of $124M (US $95M) in 2022 and $168M (US $117M) in 2023",
+     "date": "2024.02.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427224000020/q42023ex991-filing.htm"
+    }
+   ]
+  },
+  {
+   "id": "sls009-aml-aza-ven",
+   "drug": "tambiciclib",
+   "brand": "none yet",
+   "codes": "SLS009, GFH009",
+   "indication": "AML with azacitidine and venetoclax: newly diagnosed high-risk patients and those whom venetoclax-based treatment has failed",
+   "modality": "small molecule",
+   "target": "CDK9",
+   "mechanism": "A highly selective inhibitor of cyclin-dependent kinase 9, given into a vein twice a week. CDK9 drives transcription of short-lived survival proteins such as MCL1 and MYC; blocking it lowers MCL1, the protein through which AML cells escape venetoclax, so it is given with azacitidine and venetoclax to restore their effect. No CDK9 inhibitor is approved.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2 trial NCT04588922 (160 patients planned, US and China). The Phase 2 in relapsed AML after venetoclax is complete (62 enrolled, 59 evaluable; poster at ASH on 14 Dec 2026). A randomised first-line Phase 2 of about 80 patients (newly diagnosed patients at high risk by molecular profile; the company also describes a group with no response after two cycles of azacitidine and venetoclax, which the registry lists as not yet recruiting) began in March 2026 and had 40 patients at 5 Nov 2026; the company guided preliminary topline for Q4 2026, and none had been released by 9 Dec 2026 (press-release list). The registry entry (updated 3 Sep 2026) lists the trial as randomised and open-label: in the first-line group SLS009 with azacitidine and venetoclax is compared with azacitidine and venetoclax alone, and the primary endpoints are dose-limiting toxicities, side effects and response rate. A European study of about 40 patients is to be sponsored by the IMPACT-AML network (sites guided for Q2 2026; status not found). After an end-of-Phase 2 meeting the FDA recommended a trial including newly diagnosed patients eligible for azacitidine and venetoclax; no registrational design is agreed.",
+   "designations": "FDA orphan drug in AML and PTCL; fast track in relapsed AML and relapsed PTCL; rare paediatric disease designations for paediatric ALL (June 2024) and AML (July 2024); EMA orphan in AML and PTCL.",
+   "rights": "Licensed from GenFleet Therapeutics (Shanghai) in March 2022 for the world outside Greater China: $10.0M paid; SELLAS owes up to $48.0M of development and regulatory milestones across up to three indications, up to $92.0M of sales milestones and a tiered low-to-high single-digit royalty for the later of ten years from first sale or patent expiry. GenFleet supplies the drug and runs its own trials in China (lymphoma). No payment to GenFleet in 2024 or 2025.",
+   "econType": "owned",
+   "netMarginPct": 32,
+   "econNote": "My assumption: SELLAS sells in the US through the field force built for GPS (the same haematology centres) and licenses Europe and Japan. US (about 75% of sales) at 45%, outside the US (25%) at about 20% royalty-equivalent: 0.75 x 45 + 0.25 x 20 = 38.75; less the GenFleet royalty of about 6% (the middle of low-to-high single digits) = 32.75; less about 1 point for the sales milestones that would fall due at this level of sales = about 32%. The $16M of development milestones for one indication is in the remaining cost.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate; no published figure found. The market file has no count of patients treated with azacitidine and venetoclax or of venetoclax failures, so the steps below are my assumptions on the SEER count. US: 22,720 new cases a year; about half (11,400) are older or unfit and start azacitidine and venetoclax; about half of those (5,700) are in the high-risk molecular groups the first-line study enrols (AML with myelodysplasia-related changes, monocytic, Mayo high-risk; in the relapsed study 41% carried ASXL1, 33% RUNX1 and 29% TP53). If a Phase 3 shows benefit as an add-on, about 20% of them (1,140) for about six months = 570 patient-years; in relapse after venetoclax (about 4,500 patients a year fit for more treatment) about 10% for about four months = about 150 patient-years. At about $200,000 net a year (an add-on given intermittently; the tracker's KURA record assumes about $27,000 net a month for a menin inhibitor taken alone, which I discount for an add-on) that is about $144M in the US, plus about 30% more outside the US through a partner at lower prices (about $45M) = about $190M, rounded to $200M. Range $80M (relapse use only) to $500M (a clear first-line survival benefit). Comparable sales: Revuforj $164.4M in nine months of 2026 in two marker groups, Komzifti $28.8M in the first nine months of 2026, Rezlidhia $31.0M in 2025. Rivals by date: menin inhibitors in NPM1 and KMT2A AML (which overlap the monocytic group) are moving to first line with Phase 3 data expected about 2028.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "The in-licensed composition-of-matter patent expires in 2038 in the US and Europe, and could reach about 2043 with a five-year term extension (capped at 14 years from an approval about 2032 = 2046, so the five years bind); the maleate and fumarate salt patents run to 2042 in the US; SELLAS's own applications on use in ASXL1-mutant cancers would run to 2045 if granted. I take 2042, below the extended composition patent because the extension is not certain and the polymorph patents are weaker against generics. Five years of new-chemical-entity exclusivity and seven of orphan exclusivity end before that. Medicare could set a price from the ninth year after approval for a small molecule (about 2041), a year before the date used, but while all its approved uses are rare diseases SLS009 is excluded under the 2025 amendment. With exclusivity two years shorter the value is $1.22 a share against $1.23. Timeline (my estimate): first-line Phase 2 data late 2026 to 2027, a Phase 3 starting about late 2027 and reading out about 2030 to 2031, approval and launch about 2032.",
+   "remainingDevCostUSDm": 110,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate for a cancer drug in Phase 2 is about 15% (CGON and ORIC use 15, CELC 11; the tracker's general Phase 2 figure of about 25% is not cancer-specific). Up, about 3 points: fast track and orphan designations, an end-of-Phase 2 meeting that pointed to a first-line study, a randomised Phase 2 already half enrolled, no dose-limiting toxicities, and median survival of 8.8 months in TP53-mutant patients at the chosen dose against a company benchmark of about 2.5 months. Down, about 6 points: the data are single-arm; only 12 of 59 (20%) reached complete remission with or without full count recovery, the other 8 of the 34% being marrow clearance without recovery, and no durability is disclosed; azacitidine and venetoclax alone give about 40% responses as salvage in a real-world series (not after venetoclax, so not like for like), so the drug's own contribution is not shown; the CDK9 class has a poor record (alvocidib with venetoclax gave 11% complete remissions with frequent grade 3 or worse toxicity, voruciclib's trial was terminated, fadraciclib's suspended, enitociclib's terminated); grade 3 or worse events, serious events and discontinuations are not disclosed; and no registrational design is agreed. Result 12%. Against peers, it sits below CGON's Phase 2 line (30%, a drug with two positive registrational datasets) and near the tracker's early cancer lines with uncontrolled data (CELC's prostate line 12%, RIGL's R289 10%). Next step 45%: that the preliminary first-line data show a clearly higher remission rate than azacitidine and venetoclax alone; approval given that is about 27%, and 45% x 27% = 12%.",
+   "keyTrial": "NCT04588922 (registry updated 3 Sep 2026): Phase 1/2a, open-label, randomised in its first-line part; relapsed AML after venetoclax with SLS009 plus azacitidine and venetoclax (doses 45 mg and 60 mg weekly, 30 mg twice weekly; cohorts by ASXL1 and other myelodysplasia-related mutations); first-line Group 4, newly diagnosed patients less likely to benefit from azacitidine and venetoclax on their molecular profile: SLS009 30 mg twice weekly with azacitidine and venetoclax against azacitidine and venetoclax alone (about 80 patients by the company's account; ratio not given); Group 5, patients with no response after two cycles of azacitidine and venetoclax: not yet recruiting; primary endpoints dose-limiting toxicities, side effects and response rate; secondary response duration, progression-free and overall survival; registry primary completion 30 Dec 2026.",
+   "efficacy": "Relapsed AML after venetoclax (ASH 2026 abstract, 59 evaluable, median age 70, median two prior lines): overall response 34% (12 complete remissions with or without full count recovery, 8 marrow clearances); 38% with myelodysplasia-related changes, 44% monocytic, 36% TP53-mutant. At 30 mg twice weekly: monocytic 54% with median survival 5.8 months; TP53-mutant 57% with median survival 8.8 months, against about 2.5 months historically by the company's benchmark, which could not be traced to a primary source. Earlier cut (July 2025, 54 evaluable): 33% overall, 40% at 30 mg twice weekly, median survival 8.8 months at that dose. Phase 1 monotherapy: marrow blast reductions of 50% to 77% in AML; 5 responses in 34 evaluable lymphoma patients.",
+   "safety": "No dose-limiting toxicities in AML in Phase 1 or Phase 2; one in five lymphoma patients at 100 mg. Non-haematological treatment-related events mostly grade 1 or 2 nausea and diarrhoea; the company reports limited added toxicity and treatment-related deaths without counts. With zanubrutinib in lymphoma, grade 3 or worse events in 55.6% of 9 patients. Trial exclusions point to cardiac, QT, CYP3A4 and bleeding precautions.",
+   "evidenceGaps": "Complete remissions separated from incomplete recovery, response duration, grade 3 or worse and serious events, early deaths, dose reductions and discontinuations; the first-line trial's randomisation ratio and results (the registry gives azacitidine and venetoclax as the control and response rate as the efficacy endpoint, with survival secondary); any data on SLS009's own contribution. The status of the European IMPACT-AML study. A Phase 3 design or FDA agreement.",
+   "nextCatalyst": "ASH poster on 14 Dec 2026; preliminary first-line Phase 2 topline guided for Q4 2026 (not out by 9 Dec 2026).",
+   "competition": "No other CDK9 inhibitor is in late development in AML in the US or Europe: voruciclib (MEI Pharma) was terminated, fadraciclib (Cyclacel) suspended, AZD4573 (AstraZeneca) not advanced in AML, enitociclib and KB-0742 terminated; PRT2527 (Prelude) finished Phase 1 with no data found; QHRD107 (China) is in Phase 2a with venetoclax and azacitidine. In the same patients the competition is by marker: menin inhibitors (Revuforj, Komzifti) in NPM1 and KMT2A AML, moving to first line; IDH1, IDH2 and FLT3 inhibitors; and venetoclax-based salvage.",
+   "categoryName": "AML after or with venetoclax: add-on combinations",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Azacitidine and venetoclax; Revuforj (revumenib) and Komzifti (ziftomenib) in NPM1 and KMT2A AML; Rezlidhia and Tibsovo (IDH1); Xospata (FLT3); QHRD107 (CDK9, China, Phase 2a); voruciclib and fadraciclib (CDK9, stopped).",
+   "risks": [
+    "The first-line randomised Phase 2 shows no clear advantage over azacitidine and venetoclax",
+    "Myelosuppression or infections on the triplet limit use in older patients",
+    "A Phase 3 of several hundred patients that SELLAS must fund or partner",
+    "Menin inhibitors take the monocytic and NPM1 patients in first line first"
+   ],
+   "sources": [
+    {
+     "name": "SELLAS release: SLS009 Phase 2 data to be presented at ASH 2026 (abstract 5155)",
+     "date": "2026.11.04",
+     "url": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-to-Present-Positive-Phase-2-Data-Demonstrating-Encouraging-Response-and-Survival-Outcomes-with-SLS009-Combination-in-High-Risk-AML-at-ASH-2026/default.aspx"
+    },
+    {
+     "name": "SELLAS release: SLS009 data at ASH 2025",
+     "date": "2025.12.07",
+     "url": "https://ir.sellaslifesciences.com/news/News-Details/2025/SELLAS-Life-Sciences-Presents-Positive-Phase-2-Data-of-SLS009-in-Combination-with-AZAVEN-in-RelapsedRefractory-AML-MR-at-ASH-2025/default.aspx"
+    },
+    {
+     "name": "SELLAS release: SLS009 Phase 2 primary endpoints met and FDA guidance on first-line study",
+     "date": "2025.07.15",
+     "url": "https://ir.sellaslifesciences.com/news/News-Details/2025/SELLAS-Meets-All-Primary-Endpoints-in-Phase-2-Trial-of-SLS009-in-rr-AML-and-Receives-FDA-Guidance-to-Advance-into-First-Line-Therapy-Study/default.aspx"
+    },
+    {
+     "name": "SELLAS release: first patient in the first-line SLS009 study",
+     "date": "2026.03.12",
+     "url": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Announces-Enrollment-of-First-Patient-in-Newly-Diagnosed-First-Line-AML-Trial-of-SLS009/default.aspx"
+    },
+    {
+     "name": "SELLAS release: IMPACT-AML agreement for a European SLS009 study",
+     "date": "2026.01.14",
+     "url": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Enters-Agreement-with-IMPACT-AML-to-Expand-SLS009-Clinical-Program-into-Europe/default.aspx"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04588922 (SLS009 Phase 1/2; read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT04588922"
+    },
+    {
+     "name": "SELLAS release: SLS009 with zanubrutinib in DLBCL",
+     "date": "2025.02.20",
+     "url": "https://ir.sellaslifesciences.com/news/News-Details/2025/SELLAS-Announces-Positive-Data-from-Phase-2a-Trial-of-SLS009-in-Combination-with-Zanubrutinib-in-DLBCL/default.aspx"
+    },
+    {
+     "name": "SELLAS 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm"
+    },
+    {
+     "name": "SELLAS Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000021/sls-202611128xkexhibit991.htm"
+    },
+    {
+     "name": "SELLAS 10-K for 2025",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000003/sls-20251231.htm"
+    },
+    {
+     "name": "SELLAS 10-K for 2025, licence note (MSK, GenFleet, 3D Medicines)",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000003/R11.htm"
+    },
+    {
+     "name": "NCI SEER Cancer Stat Facts: acute myeloid leukemia (read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://seer.cancer.gov/statfacts/html/amyl.html"
+    },
+    {
+     "name": "Angotzi et al., venetoclax with HMA as salvage in relapsed AML, Front Oncol 2024",
+     "date": "2024.04.12",
+     "url": "https://doi.org/10.3389/fonc.2024.1370405"
+    },
+    {
+     "name": "Jonas et al., alvocidib with venetoclax in relapsed AML, Hematol Oncol 2023",
+     "date": "2023.05.01",
+     "url": "https://doi.org/10.1002/hon.3159"
+    },
+    {
+     "name": "Davids et al., voruciclib Phase 1, Blood Advances 2025",
+     "date": "2025.02.25",
+     "url": "https://doi.org/10.1182/bloodadvances.2024014633"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03547115 (voruciclib, terminated)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT03547115"
+    },
+    {
+     "name": "Syndax Q3 2026 results release (Revuforj sales)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443613/sndx-ex99_1.htm"
+    },
+    {
+     "name": "Kura Q3 2026 results release (Komzifti sales)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455416/kura-ex99_1.htm"
+    },
+    {
+     "name": "Rigel Q3 2026 results release (Rezlidhia sales)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000062/rigl-20261105xex991q32026r.htm"
+    },
+    {
+     "name": "Stocktwits: A.G.P. target of $35 and the CDK9 race (secondary source)",
+     "date": "2026.08.12",
+     "url": "https://stocktwits.com/news-articles/markets/equity/sellas-sls-009-appears-to-be-leading-the-cdk-9-race-says-alliance-global-analyst-sees-about-200-upside-potential/cZo8JOmRJWQ"
+    },
+    {
+     "name": "42 U.S.C. 1320f-1 (Medicare negotiation eligibility; read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://www.law.cornell.edu/uscode/text/42/1320f-1"
+    },
+    {
+     "name": "Public Law 119-21, Sec. 71203 (orphan exclusion from Medicare negotiation)",
+     "date": "2025.07.04",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "SELLAS REGAL Phase 3 topline press release (8-K exhibit 99.1)",
+   "date": "2026.11.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926128825/tm2629947d1_ex99-1.htm"
+  },
+  {
+   "name": "SELLAS 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm"
+  },
+  {
+   "name": "SELLAS Q3 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000021/sls-202611128xkexhibit991.htm"
+  },
+  {
+   "name": "SELLAS 10-K for 2025",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000003/sls-20251231.htm"
+  },
+  {
+   "name": "SELLAS 10-K for 2025, licence note (MSK, GenFleet, 3D Medicines)",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000003/R11.htm"
+  },
+  {
+   "name": "SELLAS 10-K for 2025, income tax note",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000003/R18.htm"
+  },
+  {
+   "name": "SELLAS 10-Q for the quarter ended 31 Mar 2026",
+   "date": "2026.05.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000008/sls-20260331.htm"
+  },
+  {
+   "name": "SELLAS 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000012/sls-20260630.htm"
+  },
+  {
+   "name": "Prospectus supplement (424B5) for the November 2026 offering",
+   "date": "2026.11.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm"
+  },
+  {
+   "name": "8-K: underwriting agreement for the November 2026 offering",
+   "date": "2026.11.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130331/tm2630303d1_8k.htm"
+  },
+  {
+   "name": "SELLAS release: closing of the offering and full exercise of the underwriters' option (read 9 Dec 2026)",
+   "date": "2026.11.20",
+   "url": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Announces-Closing-of-Underwritten-Public-Offering-and-Full-Exercise-of-the-Underwriters-Option-to-Purchase-Additional-Shares/default.aspx"
+  },
+  {
+   "name": "SELLAS press-release list for 2026 (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://ir.sellaslifesciences.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=1cb807d2-208f-4bc3-9133-6a9ad45ac3b0&pageSize=-1&pageNumber=0&tagList=&includeTags=true&year=2026&excludeSelection=1"
+  },
+  {
+   "name": "8-K: preliminary Q2 cash and outcome of the 3D Medicines arbitration",
+   "date": "2026.07.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926087110/tm2621415d1_8k.htm"
+  },
+  {
+   "name": "8-K: amended executive severance and change-of-control terms",
+   "date": "2026.06.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926077556/tm2618927d1_8k.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for SELLAS (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0001390478.json"
+  },
+  {
+   "name": "SEC XBRL company facts for SELLAS (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001390478.json"
+  },
+  {
+   "name": "SELLAS release: REGAL interim analysis at 60 events, continue without modification",
+   "date": "2025.01.23",
+   "url": "https://ir.sellaslifesciences.com/news/News-Details/2025/SELLAS-Life-Sciences-Announces-Positive-Outcome-of-Interim-Analysis-for-its-Pivotal-Phase-3-REGAL-Trial-of-GPS-in-Acute-Myeloid-Leukemia/default.aspx"
+  },
+  {
+   "name": "SELLAS release: REGAL update, 72 events at 26 Dec 2025",
+   "date": "2025.12.29",
+   "url": "https://ir.sellaslifesciences.com/news/News-Details/2025/SELLAS-Life-Sciences-Provides-Update-on-Pivotal-Phase-3-REGAL-Trial-of-Galinpepimut-S-GPS-in-Acute-Myeloid-Leukemia-AML/default.aspx"
+  },
+  {
+   "name": "SELLAS Q1 2026 results release (78 REGAL events)",
+   "date": "2026.05.12",
+   "url": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Reports-First-Quarter-2026-Financial-Results-and-Provides-Corporate-Update/default.aspx"
+  },
+  {
+   "name": "SELLAS release: 80th event reached in REGAL",
+   "date": "2026.10.28",
+   "url": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Reaches-80th-Event-in-Phase-3-REGAL-Trial-of-Galinpepimut-S-GPS-in-Acute-Myeloid-Leukemia/default.aspx"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04229979 (REGAL; read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT04229979"
+  },
+  {
+   "name": "Jamy and Cicic, REGAL design paper, Future Oncology 2025;21:73-81 (design assumptions, WT1 expression)",
+   "date": "2024.11.28",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11760237/"
+  },
+  {
+   "name": "Maslak et al., GPS Phase 2 in AML in first remission, Blood Advances 2018",
+   "date": "2018.01.23",
+   "url": "https://doi.org/10.1182/bloodadvances.2017014175"
+  },
+  {
+   "name": "SELLAS release: SLS009 Phase 2 data to be presented at ASH 2026 (abstract 5155)",
+   "date": "2026.11.04",
+   "url": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-to-Present-Positive-Phase-2-Data-Demonstrating-Encouraging-Response-and-Survival-Outcomes-with-SLS009-Combination-in-High-Risk-AML-at-ASH-2026/default.aspx"
+  },
+  {
+   "name": "SELLAS release: SLS009 data at ASH 2025",
+   "date": "2025.12.07",
+   "url": "https://ir.sellaslifesciences.com/news/News-Details/2025/SELLAS-Life-Sciences-Presents-Positive-Phase-2-Data-of-SLS009-in-Combination-with-AZAVEN-in-RelapsedRefractory-AML-MR-at-ASH-2025/default.aspx"
+  },
+  {
+   "name": "SELLAS release: SLS009 Phase 2 primary endpoints met and FDA guidance on first-line study",
+   "date": "2025.07.15",
+   "url": "https://ir.sellaslifesciences.com/news/News-Details/2025/SELLAS-Meets-All-Primary-Endpoints-in-Phase-2-Trial-of-SLS009-in-rr-AML-and-Receives-FDA-Guidance-to-Advance-into-First-Line-Therapy-Study/default.aspx"
+  },
+  {
+   "name": "SELLAS release: first patient in the first-line SLS009 study",
+   "date": "2026.03.12",
+   "url": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Announces-Enrollment-of-First-Patient-in-Newly-Diagnosed-First-Line-AML-Trial-of-SLS009/default.aspx"
+  },
+  {
+   "name": "SELLAS release: IMPACT-AML agreement for a European SLS009 study",
+   "date": "2026.01.14",
+   "url": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Enters-Agreement-with-IMPACT-AML-to-Expand-SLS009-Clinical-Program-into-Europe/default.aspx"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04588922 (SLS009 Phase 1/2; read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT04588922"
+  },
+  {
+   "name": "SELLAS release: SLS009 with zanubrutinib in DLBCL",
+   "date": "2025.02.20",
+   "url": "https://ir.sellaslifesciences.com/news/News-Details/2025/SELLAS-Announces-Positive-Data-from-Phase-2a-Trial-of-SLS009-in-Combination-with-Zanubrutinib-in-DLBCL/default.aspx"
+  },
+  {
+   "name": "NCI SEER Cancer Stat Facts: acute myeloid leukemia (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://seer.cancer.gov/statfacts/html/amyl.html"
+  },
+  {
+   "name": "Brandwein et al., population-based outcomes of relapsed and refractory AML (Alberta), Am J Blood Res 2020",
+   "date": "2020.08.25",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7486485"
+  },
+  {
+   "name": "OSHO trials: second remission and transplant after relapse, Annals of Hematology 2021 (seen in a search summary only)",
+   "date": "2021.06.01",
+   "url": "https://doi.org/10.1007/s00277-021-04565-1"
+  },
+  {
+   "name": "Visser et al., RARECARE incidence of haematological cancers in Europe, Eur J Cancer 2012 (abstract via search summary)",
+   "date": "2012.11.01",
+   "url": "https://m4.ti.ch/fileadmin/DSS/DSP/RCT/pdf/Pubblicazioni/2012/Visser_EJC_novembre2012_ABS.pdf"
+  },
+  {
+   "name": "Wei et al., QUAZAR AML-001 (oral azacitidine maintenance), NEJM 2020",
+   "date": "2020.12.24",
+   "url": "https://doi.org/10.1056/NEJMoa2004444"
+  },
+  {
+   "name": "CADTH reimbursement review of oral azacitidine (submitted price per cycle)",
+   "date": "2021.08.11",
+   "url": "https://canjhealthtechnol.ca/index.php/cjht/article/download/pc0245/350?inline=1"
+  },
+  {
+   "name": "BMS Q4 2025 results (Onureg reported within Other Growth Products)",
+   "date": "2026.02.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm"
+  },
+  {
+   "name": "Syndax Q4 2025 results release (Revuforj sales)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526076522/sndx-ex99_1.htm"
+  },
+  {
+   "name": "Syndax Q3 2026 results release (Revuforj sales)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443613/sndx-ex99_1.htm"
+  },
+  {
+   "name": "Rigel Q3 2026 results release (Rezlidhia sales)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000062/rigl-20261105xex991q32026r.htm"
+  },
+  {
+   "name": "Kura Q3 2026 results release (Komzifti sales)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455416/kura-ex99_1.htm"
+  },
+  {
+   "name": "Dendreon 10-K for 2013 (Provenge sales 2011 to 2013)",
+   "date": "2014.02.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1107332/000119312514079705/d650543d10k.htm"
+  },
+  {
+   "name": "GlobalData via Pharmaceutical Technology: GPS revenue estimate (secondary source)",
+   "date": "2026.12.09",
+   "url": "https://www.pharmaceutical-technology.com/data-insights/galinpepimut-s-sellas-life-sciences-group-net-present-value-2/"
+  },
+  {
+   "name": "BioEquityWatch (Substack): GPS sales scenarios (secondary source, inputs unsourced)",
+   "date": "2026.05.22",
+   "url": "https://bioequitywatch.substack.com/p/does-sellas-life-sciences-live-up"
+  },
+  {
+   "name": "Analyst targets and estimates (stockanalysis.com, S&P Global data)",
+   "date": "2026.11.17",
+   "url": "https://stockanalysis.com/stocks/sls/forecast/"
+  },
+  {
+   "name": "Share statistics and short interest (stockanalysis.com; secondary source)",
+   "date": "2026.12.09",
+   "url": "https://stockanalysis.com/stocks/sls/statistics/"
+  },
+  {
+   "name": "finanztrends.de: Maxim raises its target to $40 (secondary source)",
+   "date": "2026.11.20",
+   "url": "https://www.finanztrends.de/news/sellas-life-sciences-aktie-maxim-hebt-kursziel-an/"
+  },
+  {
+   "name": "Stocktwits: A.G.P. target of $35 and the CDK9 race (secondary source)",
+   "date": "2026.08.12",
+   "url": "https://stocktwits.com/news-articles/markets/equity/sellas-sls-009-appears-to-be-leading-the-cdk-9-race-says-alliance-global-analyst-sees-about-200-upside-potential/cZo8JOmRJWQ"
+  },
+  {
+   "name": "BioPharm International: REGAL result and its limits",
+   "date": "2026.11.17",
+   "url": "https://www.biopharminternational.com/view/sellas-cancer-vaccine-galinpepimut-s-overall-survival-phase-3-regal-aml"
+  },
+  {
+   "name": "OncLive: GPS improves overall survival in AML in second or later remission",
+   "date": "2026.11.18",
+   "url": "https://www.onclive.com/view/galinpepimut-s-improves-os-in-aml-in-second-or-later-remission"
+  },
+  {
+   "name": "Memorial Sloan Kettering release on REGAL (licensor's disclosure of financial interest)",
+   "date": "2026.11.17",
+   "url": "https://www.mskcc.org/news-releases/investigational-peptide-vaccine-demonstrates-survival-benefit-in-people-with-acute-myeloid-leukemia"
+  },
+  {
+   "name": "Seeking Alpha (Galzus Research): pre-readout bear case (secondary source)",
+   "date": "2026.05.28",
+   "url": "https://seekingalpha.com/article/4909692-sellas-life-sciences-the-internal-inconsistency-of-an-assumed-positive-regal-readout"
+  },
+  {
+   "name": "TIKR: shares fall 18% on the 80th-event release (secondary source)",
+   "date": "2026.10.28",
+   "url": "https://www.tikr.com/blog/sellas-sinks-18-as-phase-3-leukemia-trial-reaches-critical-milestone-ahead-of-final-data"
+  },
+  {
+   "name": "CMC Markets: share moves in May and June 2026 (secondary source)",
+   "date": "2026.07.08",
+   "url": "https://www.cmcmarkets.com/en-au/opto/sls-stock-sellas-investors-look-for-more-after-542-surge"
+  },
+  {
+   "name": "Stocktwits: buyout speculation after the severance 8-K (secondary source)",
+   "date": "2026.06.26",
+   "url": "https://stocktwits.com/news-articles/markets/equity/sls-short-interest-record-high-sellas-buyout-speculation/cZ1cmtsR7g0"
+  },
+  {
+   "name": "Angotzi et al., venetoclax with HMA as salvage in relapsed AML, Front Oncol 2024",
+   "date": "2024.04.12",
+   "url": "https://doi.org/10.3389/fonc.2024.1370405"
+  },
+  {
+   "name": "Jonas et al., alvocidib with venetoclax in relapsed AML, Hematol Oncol 2023",
+   "date": "2023.05.01",
+   "url": "https://doi.org/10.1002/hon.3159"
+  },
+  {
+   "name": "Davids et al., voruciclib Phase 1, Blood Advances 2025",
+   "date": "2025.02.25",
+   "url": "https://doi.org/10.1182/bloodadvances.2024014633"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03547115 (voruciclib, terminated)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT03547115"
+  },
+  {
+   "name": "42 U.S.C. 1320f-1 (Medicare negotiation eligibility; read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://www.law.cornell.edu/uscode/text/42/1320f-1"
+  },
+  {
+   "name": "Public Law 119-21, Sec. 71203 (orphan exclusion from Medicare negotiation)",
+   "date": "2025.07.04",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+  },
+  {
+   "name": "21 CFR 600.3 (biological product definitions)",
+   "date": "2026.12.09",
+   "url": "https://www.law.cornell.edu/cfr/text/21/600.3"
+  },
+  {
+   "name": "SELLAS home page (J.P. Morgan conference presentation, 13 Jan 2027)",
+   "date": "2026.12.09",
+   "url": "https://www.sellaslifesciences.com/"
+  },
+  {
+   "name": "Bristol Myers Squibb fourth-quarter and full-year 2023 results (8-K exhibit 99.1): Onureg sales of $124M (US $95M) in 2022 and $168M (US $117M) in 2023",
+   "date": "2024.02.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427224000020/q42023ex991-filing.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT01686334 (WT1 dendritic-cell vaccine, randomized Phase 2; active, not recruiting; read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT01686334"
+  }
+ ],
+ "researchNotes": "Researched on request on 9 Dec 2026 from three fact files (finances; trials, regulation and patents; market and competitors) compiled that day from SEC filings, company releases, ClinicalTrials.gov, PubMed, SEER and rivals' filings, plus a top-up of searches on patient numbers, prices, published estimates and share moves. Web search was largely unavailable to the researchers, so secondary sources are few and marked; some figures were seen only in search summaries and are labelled so. I checked the company's press-release list on 9 Dec 2026: the 20 Nov 2026 release reports the offering closed with the underwriters' option of 1,730,769 shares exercised in full (13,269,231 shares, $172.5M gross), which the fact files had left open, so the share count and cash include it; no first-line SLS009 result and no FDA meeting outcome had been released (the only later release, 7 Dec 2026, announces the J.P. Morgan presentation). Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): GPS $15M, SLS009 -$29M; drugs -$15M; plus cash $297M = equity $282M; $1.23 per diluted share (229.15M shares), -90.4% against $12.77. The drugs together are worth less than nothing on these inputs because SLS009's risk-weighted development cost exceeds its risk-weighted sales. After costs $0.68 (-94.7%): the present value of $45M a year to 2030.3 is $127M and no new shares are issued, as no raise is assumed. Stress test $1.23 (-90.4%); stress test after costs $0.50 (-96.1%), which also takes off $42M of development dropped with SLS009. The market pays about $2,476M for the drugs (market value $2,773M on basic shares less $297M of cash), about ten times the equity value the model gives. Sensitivities: the $12.77 price equals the model value at about $5.0B of GPS peak sales and the value after costs at about $5.3B; at the 8 Dec 2026 close of $16.70 the figures are about $6.7B and $7.0B (the value is then -92.6% and -95.9% against the price); the mean analyst target of $37.50 needs about $15.7B (with 230.29M diluted shares at that price), and $15.9B after costs. Each $100M of GPS peak sales is worth about $0.23 a share. GPS certain of approval: $1.44 ($0.89 after costs); GPS failing: $0.97 ($0.42 after costs). Approval 10 points higher or lower: $1.28 or $1.19. Launch a year later: $1.20 ($0.65 after costs, or $0.52 if the spending also runs a year longer). Margin 8 points higher or lower: $1.30 or $1.16. GPS peak at half ($55M): $1.10; at the low case ($40M): $1.07; at GlobalData's $143M: $1.31; at the first draft's $200M: $1.44; at the high case ($300M): $1.68; at the Substack $425M: $1.97; at the unverified $2.7B lead: $7.30 ($6.74 after costs). Exclusivity two years shorter: GPS $1.21, SLS009 $1.22. SLS009 at zero: $1.36 (after costs $0.81), because its expected development cost exceeds its risk-weighted value. SLS009 is negative at 12% approval; with approval certain its value is about +$20M, so it is positive at certainty and the negative line stands, on a peak that is small for a cancer drug needing a Phase 3. Spending without stock compensation (about $37M a year): $0.77 after costs. New shares, where a raise is assumed, are counted at today's price; none is assumed here, so the value after costs is $0.68 however a raise would be priced, and a raise priced at the model value would leave the per-share figure unchanged. A $100M raise at $12.77 would show $1.08 after costs, higher than with no raise, because new shares sold at a price far above the value per share bring in more than they dilute; that is why no raise is assumed when the cash schedule shows none is needed. Choices that follow the tracker's conventions: 12% discount rate; tax losses not valued; the MSK and GenFleet royalties taken off the margins and their milestones put in the remaining costs ($17M in GPS's $48M, $16M in SLS009's $110M); stock compensation counted as a cost. GPS remaining cost of $48M (my estimate): REGAL follow-up and final analyses for 126 patients (about $5M), BLA writing and regulatory work (about $8M), process validation of the peptides and freeze-dried product, stability and launch stock (about $15M; manufacturing cost already rose by $2.2M in 2026 for the BLA), inspection readiness (about $3M) and the MSK milestones still possible (about $17M, all charged as the split by event is not disclosed). A confirmatory or second trial, if the FDA asked for one, is not in it; one of about 150 patients would cost about $40M. SLS009 remaining cost of $110M (my estimate): finishing the 80-patient first-line Phase 2 (about $6M; the European study is sponsored by the network), a Phase 3 of about 300 patients at about $200,000 each (about $60M), drug supply, chemistry and the filing (about $12M), paediatric, QT and interaction studies (about $16M) and GenFleet's development milestones for one indication (about $16M). If the FDA wants a first-line Phase 3 with a survival endpoint of about 400 patients, the cost could be $130M to $150M; at $140M the model value would be $1.18 a share. Not counting a patient twice: GPS treats patients in second remission after relapse, SLS009 treats patients at diagnosis and at relapse with azacitidine and venetoclax; a patient could receive SLS009 at relapse and then GPS in the remission it produced, which is a sequence, not the same treatment year, and each peak counts only its own months on drug. The risk of REGAL failing at the FDA sits in GPS's 55%, not in the peak. Where the files disagree or leave gaps: the warrant weighted price ($2.07 in the 424B5 against $1.74 on the class table; I use the class table); whether October 2025 inducement shares remain in abeyance; the number of performance units; REGAL's statistical plan beyond the design paper (alpha at the interim); the registry's stale completion dates; no count of US or European patients in second remission without transplant (I use two series and give a range); no US price for Onureg beyond a retail quote; no published peak-sales figure from a named broker; the unlabelled $54.67M revenue figure on stockanalysis; and the $2.7B consensus lead, which no source supports. Share moves (secondary sources): +156% to $19.15 on 17 Nov 2026 with the REGAL release; -17% on 19 Nov after the offering at $13.00; -18% on 28 Oct 2026 on the 80th-event release (profit-taking, per TIKR); +25% on 13 May 2026 after 78 events were reported; +18% on 20 May after the chief executive called survival times unexpectedly long at a conference; gains on 25 and 26 Jun 2026 after the severance 8-K prompted buyout talk; short interest was 57.0M shares (26.5% of shares outstanding) on stockanalysis on 9 Dec 2026. The 52-week range to 25 Nov 2026 was $1.39 to $24.89. Not found, and it matters: the FDA's view; the full REGAL data; any commercial or partnering plan; the patient count; a US net price for a comparable maintenance drug; SLS009's first-line data. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, finances, arithmetic and facts. Changes: peak sales of GPS cut from $200M to $110M (the share of the about 1,200 eligible US patients cut from 45% to about a third, time on drug from 1.2 to 1.1 years and net price from $250,000 to $200,000 a patient-year, because oral azacitidine, in a larger first-remission pool and sold by a large company, reached only $168M worldwide in its third full year); its margin from 35% to 30%, because at about $90M of US sales a stand-alone sales force is a large fixed cost; and the yearly spending from $40M to $45M, because neither drug's remaining cost clearly holds the company's own research staff or its clinical and regulatory consultants. GPS's odds stay at 55% and 70%, with the list of cuts rebuilt: the two cuts that both counted the open-label design with an investigator-chosen control are merged, the cut for the words 'accelerated filing strategy' is dropped, and a cut is added for the narrow statistical margin found by the odds checker. The cash schedule was rebuilt on a cash basis without interest income and leaves about $48M at 2030.3, so no raise is assumed; the money set aside for selling before launch, about $50M in all, is light for a company launching alone. Corrected: the market value is about ten times what the model credits for cash and drugs, not fourteen (eight on the first draft's own figures); the SLS009 registry entry lists the first-line study as randomised against azacitidine and venetoclax, with side effects and response rate as primary endpoints and the second first-line group not yet recruiting; the 12 complete remissions of 59 were not described as confirmed; the REGAL release speaks of an 'accelerated filing strategy' and of advancing preparations for a BLA submission in the first half of 2027, not of accelerated approval or a firm submission date; the rival WT1 dendritic-cell trial is active and not recruiting, not finished; Komzifti's $28.8M was for the first nine months of 2026, not its first nine months on the market; quarterly cash use in 2026 ran from $5.9M to $8.8M, not $6M to $8M; Bristol Myers Squibb did report oral azacitidine alone for 2021 to 2023, and the $250,000 price was an assumption, not a benchmark; sales outside the US carry only the FDA's odds, so approval in Europe on one open-label trial is an uncounted risk. Both reviewers kept the read, Not cheap on closer look; the lead then moved the long-term assets grade from Solid to Unproven, because the record shows more than one clear weakness, and kept the pipeline grade at Proven in a controlled trial as a borderline case. The first draft's model value was $1.52 a share (-88%), $1.03 after costs, $1.38 in the stress test and $0.70 in the stress test after costs; the final figures are $1.23 (-90%), $0.68, $1.23 and $0.50. With approval of GPS certain the value would be $1.44, still far below the price. Not taken: the odds checker's 60% for approval and 75% for the next step, because his own finding on the statistical margin adds a risk the first draft did not count; at those odds the value would be $1.26 a share and $0.70 after costs. The commercial checker's proposal to keep the spending at $40M a year: at $40M the value after costs would be $0.74. New since the draft: nothing; the checker found no company release or 8-K after 20 Nov 2026 other than insider filings and the 7 Dec 2026 conference notice. Checked again when the changes were applied: oral azacitidine's sales of $124M ($95M in the US) in 2022 and $168M ($117M) in 2023 in Bristol Myers Squibb's release of 2 Feb 2024; the SLS009 registry entry NCT04588922 (randomised, active control of venetoclax with azacitidine, second first-line group not yet recruiting, primary endpoints dose-limiting toxicities, side effects and response rate); the rival trial NCT01686334 (active, not recruiting); the REGAL release of 17 Nov 2026 (two-sided p = 0.035, no confidence interval, the wording on the filing strategy and the BLA preparations, no mention of accelerated approval); the closing release of 20 Nov 2026 (13,269,231 shares at $13.00 with the option taken in full, $172.5M gross); the ASH release of 4 Nov 2026 (12 complete remissions with or without full count recovery, no word 'confirmed'); and first-quarter 2026 operating cash use of $8.8M in the SEC's XBRL data. Not re-checked: the oral azacitidine list prices, which come from search summaries only; the statistical threshold and confidence interval, which are the odds checker's arithmetic on the design paper, not published figures; the patent and exclusivity dates; Komzifti's sales figure.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares rose from $1.62 at the end of November 2025 to $12.77 on 25 Nov 2026 and $16.70 on 8 Dec 2026, most of it on 17 Nov 2026 when REGAL met its survival endpoint (+156% in a day). At $12.77 the market value is $2,773M and the market pays about $2,476M above cash of $297M for one vaccine in a small group of AML patients and a Phase 2 CDK9 inhibitor. The model puts the drugs at -$15M (GPS $15M, SLS009 -$29M), which with cash gives $1.23 per diluted share, -90% against the price. The price equals the model value only if GPS reaches about $5.0B of peak sales at a 55% chance of approval, against my $110M (range $40M to $300M), GlobalData's $143M by 2037 and oral azacitidine's $168M in its third full year. The two analysts' mean target of $37.50 would need about $15.7B.",
+  "marketFears": [
+   "The FDA asks for a second trial or further data before or after approval",
+   "Full REGAL data show a wide confidence interval, an under-treated control arm or weak leukaemia-free survival",
+   "A small eligible population and a first launch by a 13-person company",
+   "Single-source manufacturing of a three-component product",
+   "SLS009's first-line data disappoint, as CDK9 inhibitors have before",
+   "Selling of shares after the lock-up ends in January 2027, with $150M of at-the-market capacity"
+  ],
+  "closesGap": [
+   {
+    "event": "SLS009 poster at ASH (14 Dec 2026)",
+    "date": "2026-12-14"
+   },
+   {
+    "event": "Preliminary first-line SLS009 Phase 2 topline (guided for Q4 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "J.P. Morgan presentation (13 Jan 2027)",
+    "date": "2027-01-13"
+   },
+   {
+    "event": "Outcome of the FDA meeting on the GPS filing route (undated; my estimate)",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "Full REGAL data at a medical meeting (undated; my estimate)",
+    "date": "2027-06-15"
+   },
+   {
+    "event": "BLA submission (preparations guided for 1H 2027, subject to FDA agreement)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA filing decision and review type (estimated)",
+    "date": "2027-08-31"
+   },
+   {
+    "event": "FDA decision on GPS (estimated)",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "Approval with a narrow label, or a request for a further trial: one of about 150 patients would cost about $40M or more.",
+   "If the FDA asks for a second trial, GPS's value falls toward its development cost: with GPS failing the model gives $0.97 a share and $0.42 after costs.",
+   "The share price rests on peak sales of several billion dollars, which the patient count does not support: even the high case of $300M gives $1.68 a share.",
+   "A raise at a much lower price after a setback would dilute shareholders far more than the model's assumption of none.",
+   "A US partner deal would cut the margin to a royalty."
+  ],
+  "financing": "Cash was $134.7M at 30 Sep 2026 with no debt; the offering closed on 20 Nov 2026 with the option exercised, adding about $161.8M net (13,269,231 shares at $13.00), and post-quarter warrant exercises about $0.5M: about $297M pro forma. Operating cash use was $22.4M in nine months of 2026 and the operating loss $31.2M; Q3 operating expenses were $11.3M (R&D $7.0M, G&A $4.3M, of which $1.9M stock compensation). A $150M at-the-market programme with TD Cowen is unused and about 7.8M warrants at $1.41 to $2.00 could bring in about $13.7M. With 13 employees the company cannot launch a drug alone: the model assumes it builds a small US haematology sales force, paid for by the pre-launch cost in the spending and then by the margin, and licenses GPS elsewhere outside Greater China. On the costs assumed here, counted in cash and without interest income, cash lasts past the modelled launch to 2030.3 with about $48M left, so no raise is assumed; the about $50M set aside for selling before launch is light for a company launching alone, and a second trial, a larger launch or a Phase 3 of SLS009 run sooner would need a raise.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $282M, or $1.23 per diluted share (229.15M shares), against the $12.77 price, a gap of -90%; after $45M a year of overhead and pre-launch cost to 2030.3 and no raise it is $0.68 (-95%), and the stress test gives $1.23 (-90%) and $0.50 after costs (-96%). The market pays about $2,476M above cash for drugs the model values at -$15M. Even GPS certain of approval gives $1.44 (-89%), and the high case of $300M peak sales $1.68; the price needs about $5.0B, about 45 times my estimate from the patient numbers and about 30 times what oral azacitidine sold in its third full year. At the 8 Dec 2026 close of $16.70 the gaps are -93% and -96%. The REGAL result is real, but the shares price a much larger drug than the evidence supports."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "galinpepimut-S (GPS), WT1 peptide vaccine, maintenance in AML in second remission",
+  "reason": "GPS has controlled proof: a randomized Phase 3 met its survival endpoint (24.0 against 14.7 months, hazard ratio 0.59) in a setting with no approved drug, SELLAS holds it outside Greater China, and exclusivity as a biologic would run to about 2040. It is graded Unproven (Solid in the first draft) because it shows more than one clear weakness: the proof is one open-label trial of 126 patients at p = 0.035 that no regulator has reviewed; the market is small (about $110M of peak sales on my estimate); the peptides and the finished product each come from a single contractor; and twelve-year protection rests on this record's own reading that the FDA will license GPS as a biological product. SLS009 is too early to count as a second leg. It would move to Solid if the FDA accepts the filing on REGAL and the full data hold up.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "The FDA does not accept one open-label trial, or asks for further data before or after approval",
+   "A small eligible group that keeps peak sales near $110M, and continued venetoclax and azacitidine as the default maintenance",
+   "Single-source manufacturing and a first launch by a 13-person company"
+  ],
+  "checked": true,
+  "_checkNote": "Moved from Solid to Unproven by the second check: the reason lists several clear weaknesses (one small open-label trial no regulator has reviewed, a small market, single-source manufacturing, and exclusivity that rests on the record's own reading of how the FDA will classify GPS), where Solid allows at most one. Exclusivity through 2040 was confirmed as the record's estimate; the commercial checker kept 2040."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 45,
+  "annualBasis": "Start: the nine-month net loss was $28.1M (operating loss $31.2M less $3.1M of interest income); Q3 operating expenses were $11.3M, about $45M a year, of which R&D $7.0M and G&A $4.3M. G&A: $4.28M in Q3 (including $1.69M of stock compensation) is about $17M a year; a company filing a BLA and preparing a launch needs quality, compliance, finance and IT staff it does not have, so I take about $25M a year by the launch and about $21M on average (my estimate). Research outside the modelled drugs: GPS+ and SLS009 in solid tumours are preclinical, plus the MSK sponsored research (about $0.1M) and the yearly MSK minimum: about $3M a year (my estimate). Selling cost before launch: about $10M in 2027 and $40M in 2028 before and at launch (a small haematology field force, market access, medical affairs, distribution; my estimate, no budget given), about $50M, spread over the 3.4 years to 2030.3 = about $15M a year; that is light for a company launching alone. The first draft totalled about $21M + $3M + $15M = about $39M, rounded to $40M. The second check found that neither drug's remaining cost clearly holds the company's own research staff (about $3M a year) or its clinical and regulatory consultants (about $7M a year at the Q3 rate); GPS's $48M already carries about $8M of BLA writing and regulatory work, which may cover part of the consultants, so about half of that $10M is added: $45M a year. Stock compensation is counted as expensed (about $7.7M a year at the Q3 rate); without it the figure is about $37M and the value after costs $0.77 instead of $0.68. Check against today's spending: the model charges $45M a year here, GPS's $48M over the 1.55 years to its launch (about $31M a year) and SLS009's $110M over the 5.25 years to its launch (about $21M a year), about $97M a year in 2027 against about $45M a year today. The difference is the BLA, process validation and launch stock for GPS, the launch build and an SLS009 Phase 3 that has not started; none of it is in today's run-rate. After launch the tracker leaves selling cost to the model's stepped margin.",
+  "untilYear": 2030.3,
+  "untilBasis": "GPS is modelled to launch in about April 2028 (2028.3), and the tracker charges corporate cost for two years after a first launch, so to 2030.3. Modelled GPS sales are under $1M in 2028, about $16M in 2029 and $45M in 2030 before probability weighting, so the company is not self-funding before then on these inputs. The company gives no runway beyond at least twelve months from November 2026.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 on pro forma cash of $297M, rebuilt by the second check on a cash basis (the spending less about $7.7M a year of stock compensation, $37.3M a year) and without interest income, as the tracker's other records do (my arithmetic): Q4 2026, spending $9.3M + GPS development $7.7M + SLS009 $5.2M = $22.3M, leaving $274.7M; 2027, $37.3M + $31.0M + $21.0M = $89.2M, leaving $185.5M; 2028, $37.3M + $9.3M (GPS to launch) + $21.0M less about $0.1M of GPS contribution = $67.5M, leaving $118.0M; 2029, $37.3M + $21.0M less about $2.9M of GPS pre-tax contribution = $55.4M, leaving $62.6M; 2030 to 2030.3, $11.2M + $6.3M less about $3.3M = $14.2M, leaving about $48M. Total need $132.4M of spending + $48.0M of GPS development + $74.4M of SLS009 development (to 2030.3) - $6.2M of GPS contribution = $248.6M against $297M. No shortfall, so no raise is assumed; if stock compensation were paid in cash as well, about $21M would be left. No capital spending is committed and no partner funding is contracted. The about $50M in the spending for selling before launch is light for a company launching alone; a larger launch, a second GPS trial (about $40M) or an SLS009 partner search that fails would change this, and the $150M at-the-market programme is available. A raise is not the cautious assumption here: new shares are counted at today's price, and at $12.77, far above the value per share, a $100M raise would lift the value after costs from $0.68 to $1.08; priced at the model value it would leave the figure unchanged.",
+  "_checkNote": "The second check raised the yearly figure from $40M to $45M, because neither drug's remaining cost clearly holds the company's research staff or its clinical and regulatory consultants, and kept the end at 2030.3. The cash schedule was rebuilt on a cash basis without interest income on the lower GPS sales: it leaves about $48M at 2030.3, so the raise stays at zero. The reviewers noted that the about $50M for selling before launch is light for a company launching alone; it is stated, not added."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "gps-aml-cr2-maintenance",
+  "drug": "galinpepimut-S",
+  "indication": "Maintenance in AML in second or later remission without transplant",
+  "evidence": "REGAL, a randomized 1:1 open-label Phase 3 in 126 patients, met its primary endpoint of overall survival at the pre-specified 80th death: median 24.0 against 14.7 months, hazard ratio 0.59, two-sided p = 0.035. The planned BLA rests on it. Only topline figures are public, with no confidence interval, deaths per arm or secondary endpoints.",
+  "vsStandard": "Against investigators' choice of observation, hypomethylating agents, venetoclax or low-dose cytarabine, the realistic options in this setting, where no drug is approved. Across trials the medians resemble oral azacitidine's in first remission (24.7 against 14.8 months in QUAZAR, double-blind, 472 patients), a different line and design; no head-to-head comparison exists.",
+  "mechanism": "WT1 is expressed in 90% to 95% of AML and is a well-studied tumour antigen, but no WT1-directed drug is approved and the mechanism has no validation outside REGAL.",
+  "path": "The company plans to meet the FDA to discuss what it calls an accelerated filing strategy and to advance preparations for a BLA submission in the first half of 2027, subject to FDA agreement; no regulatory pathway is named. Fast track and orphan designations; no SPA, no stated agreement on single-trial sufficiency, no breakthrough designation. The FDA agreed the potency assay, process validation and stability plan in 2023.",
+  "risk": "The FDA may ask for a second trial or further data, given one open-label trial of 126 patients at p = 0.035, a control arm that lived far longer than designed and an event count that arrived about ten months late. The grade would fall to Contested if the regulator disputes the package.",
+  "provesIt": {
+   "event": "Outcome of the FDA meeting on the filing route and the full REGAL data at a medical meeting, then the BLA submission planned for 1H 2027, subject to FDA agreement",
+   "date": "2027-02-28"
+  },
+  "_checkNote": "Kept at Proven in a controlled trial by the second check, as a borderline case: REGAL is randomised, met a survival endpoint and carries the filing, but it is one open-label trial whose p-value clears the final threshold only narrowly on the odds checker's arithmetic, with no confidence interval published. It becomes Contested if the FDA disputes the package."
+ }
+}

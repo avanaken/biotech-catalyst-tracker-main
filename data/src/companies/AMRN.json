@@ -1,0 +1,745 @@
+{
+ "ticker": "AMRN",
+ "name": "Amarin Corporation plc",
+ "exchange": "Nasdaq",
+ "hq": "Dublin, Ireland (incorporated in England and Wales)",
+ "website": "https://www.amarincorp.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer or reported approach found. Amarin has been running a strategic review with Barclays as its exclusive financial adviser since at least 8 Jan 2026 (the adviser was named from the 29 Apr 2026 release on); the 28 Oct 2026 release speaks of a clear mandate to maximise shareholder value and gives no timetable. Sarissa Capital, an activist that has filed a Schedule 13D since January 2022, held 6.09% of the ordinary shares at 25 Aug 2026 (down from 7.98% in March 2025), and its latest amendment states no new plan. A $50.0M share repurchase authority approved by shareholders and the UK High Court in 2024 runs to the second quarter of 2029 and has not been used. At the 13 May 2026 annual meeting shareholders rejected the authority to allot shares, the waiver of pre-emption rights, an increase in the share plan and electronic notice of meetings (Form 8-K of 15 May 2026); at the 2025 meeting the authority to allot passed (80.5M votes for, 45.5M against) and only the waiver of pre-emption rights failed (Form 8-K of 15 May 2025). A director resigned on 16 Nov 2026 with no disagreement stated. The EDGAR file to 9 Dec 2026 holds no filing after the 18 Nov 2026 8-K.",
+ "profile": "commercial_stage",
+ "oneLiner": "Amarin sells one medicine, icosapent ethyl (VASCEPA in the US, VAZKEPA in Europe), with no trial of its own: US sales are falling under nine generic copies, Europe is licensed to Recordati and the rest of the world to six partners, and the shares trade below the $323M of cash while a strategic review runs.",
+ "whyOnList": "Researched on request on 9 Dec 2026. At $11.15 per depositary share the market cap is $235M, about $82M below net cash of $317M ($323.4M of cash less a $6.3M litigation provision taken as a payment still to be made; no borrowings), so the market gives the business around the cash a value of minus $82M. The model values the three sales streams at $93M and the shares at $19.00 (+70% against the price), but the general, administrative and research cost the streams must carry is about $61M a year on the tracker's rule, and after it the value is $9.12 (-18%). The question is what the cash is worth after the business that surrounds it: the next year turns on how fast US net price keeps falling, whether the insurers' exclusive contracts are renewed for 2027, what Recordati sells in Europe and what the strategic review does with the cash.",
+ "therapeuticAreas": [
+  "Cardiovascular",
+  "Metabolic"
+ ],
+ "market": {
+  "price": 11.15,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 235.0,
+  "sharesBasicM": 21.07,
+  "sharesDilutedM": 21.58,
+  "sharesNote": "Every share count here is in American depositary shares (ADSs), the unit the $11.15 price refers to: since 11 Apr 2025 each ADS stands for 20 ordinary shares (8-K of 9 Apr 2025; 10-Q cover). Basic: 421,464,785 ordinary shares at 23 Oct 2026 (10-Q cover) / 20 = 21,073,239 ADSs; no shares issued since were found (no filing after 28 Oct 2026 other than the 18 Nov 2026 director 8-K). $11.15 x 21.07M = $235M. Diluted: restricted stock units of 7,335,360 ordinary shares at 30 Sep 2026 added in full (366,768 ADSs). Options cover 28,991,100 ordinary shares (1,449,555 ADSs); the only weighted average exercise price filed is $2.00 per ordinary share at 31 Dec 2025 ($40.00 per ADS), far above the price, and the Q3 2026 earnings note counted 2,887,000 ordinary shares (about 144,000 ADSs) of option dilution. Earnings-per-share dilution is measured at the average price for the period, not the quarter-end price: the third quarter's average was about $15.9 a share (the price of shares withheld for tax in the quarter). The 2025 grants have a strike near $13 a share, above $11.15, and the strike of the January 2026 grants is not disclosed, so option dilution at today's price is probably close to nil and the count below may be about 0.14M (0.6%) too high. I keep the company's figure as the cautious side. Diluted = 21.07 + 0.37 + 0.14 = 21.58M ADSs; at 21.44M, with no option dilution, the model value would be $19.12 a share ($9.18 after costs). At the one analyst's $13 target the count is about 21.6M. No warrants, pre-funded warrants, convertibles or performance units outstanding beyond those in the restricted unit and option totals; the chief executive's 5,000,000 market-condition options (250,000 ADSs) are inside the option total.",
+  "cashUSDm": 323.4,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported at 30 Sep 2026 (10-Q balance sheet): cash and equivalents $156.5M plus short-term investments maturing within a year $166.9M = $323.4M. Restricted cash of $0.2M (pledged for employee credit cards) is left out. No financing since that date. The Hikma settlement, signed on 13 Oct 2026, was expensed in the second quarter; the 10-Q does not say it has been paid, and the only litigation provision left at 30 Sep 2026, $6.3M, equals the second quarter's litigation charge, so it is very probably a payment still to come out of this cash. It is entered as debt (see the debt note), so it is counted once. The company guides to about $330M at 31 Dec 2026 with positive operating cash flow in the fourth quarter (Q3 release); that is guidance, not used. Working capital is not counted either way, as in every record: receivables $111.6M net and inventory $158.9M (raw materials $109.4M) on one side; payables $40.4M and reserves for rebates, chargebacks, discounts, returns and trade allowances of $120.4M (of which $104.9M sits in accrued liabilities and $15.5M is netted against receivables) on the other. The reserves are the cost of US sales already made, settled as rebates fall due, and are set against the receivables from the same sales.",
+  "debtUSDm": 6.3,
+  "debtNote": "No borrowings; $6.3M is a litigation provision taken as a payment still to be made. The 10-Q says the company had no debt outstanding and no indebtedness. The $6.3M is the only litigation provision at 30 Sep 2026 and the same amount as the second quarter's litigation charge, when the Hikma settlement (signed 13 Oct 2026) was expensed; the filing does not tie the provision to a matter or say it was paid. It is a one-off settled claim, neither working capital nor a borrowing, and the spending block leaves litigation charges out, so it is counted once. Total liabilities were $189.7M at 30 Sep 2026: payables $40.4M, accrued and other current liabilities $134.7M (rebate and return reserves $104.9M, a litigation provision of $6.3M, restructuring $0.9M), operating leases $7.6M and other long-term $9.2M. Leases are left out of debt by the tracker's rule and deferred revenue is nil. Not debt and not on the balance sheet: supply purchase commitments of about $39.3M plus $96.0M that applies only if certain suppliers win regulatory approval, with no provision for unused supply (10-Q note 5; in 2023 and 2024 the company booked $39.2M and $36.5M of restructuring charges for supply it did not need); £5.0M (about $6.6M) to the former Laxdale holders on a further European indication; and the three antitrust suits still open, by Dr. Reddy's, Teva and Apotex, all in the District of New Jersey, which seek damages with trebling: motions to end the Teva and Apotex suits early were denied on 2 Feb 2026, and the filings give no trial date and no estimate of exposure, so no amount is set against the cash for them. A named risk, not a number.",
+  "quarterlyOpexUSDm": 18.5,
+  "runwayGuidance": "Q3 release and 10-Q (28 Oct 2026): cash, equivalents and short-term investments of about $330M at the end of 2026, positive operating cash flow in Q4, further operating cost cuts in Q4, remain debt free; the 10-Q says cash will fund projected operations, including the share repurchase if the company proceeds with it, for at least a year. The $70M-a-year restructuring of June 2025 is described as complete. Operating cash flow was +$22.2M in the first nine months of 2026 (+$6.4M, +$6.6M, +$9.2M by quarter). No 2027 guidance has been given.",
+  "ltmRevenueUSDm": 176.1,
+  "consensusPriceTargetUSD": 13.0,
+  "analystRatingSummary": "One analyst on the two consensus pages opened on 9 Dec 2026 (MarketScreener and Investing.com): JPMorgan, Underweight (sell), $13 target, coverage started 21 Aug 2026. Seen only in search summaries and not verified: Goldman Sachs Sell $12 (25 Feb 2026), Leerink Hold $12 (30 Oct 2025) and a four-analyst Hold averaging $15 on Benzinga. MarketScreener's consensus revenue is $183.4M for 2026, $189M for 2027 and $185.1M for 2028, with EBIT of -$34.8M, -$25.4M and -$28.2M; the number of estimates behind those figures is not shown."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax: the 10-K reports combined US and non-US net operating losses of $1.0B that do not expire, plus US federal tax credits of $8.7M and state credits of $3.3M expiring 2026 to 2044, all under a full valuation allowance. The tracker does not value tax losses and the engine taxes every line's profit at 21%; untaxed, the three lines would be worth about $25M more (about $1.14 a share), though the corporate cost the streams carry would use up much of the shelter in practice. Not counted for lack of a dated, weighted basis: Recordati's sales milestones of up to $150M (five tiers, thresholds redacted), Edding's of up to $120M, HLS's of up to $47.5M and CSL Seqirus's of about $10M (see each line); the early EPA research option from Mochida (no programme described); and any value in the European patents beyond March 2031, which is given as a sensitivity on the Europe line. No royalty interests, listed stakes or priority review vouchers.",
+ "thesis": {
+  "bull": [
+   "The shares trade at $11.15 against $323.4M of cash, $15.0 per diluted depositary share, with no borrowings, positive operating cash flow in each of the last four quarters ($22.2M in the first nine months of 2026) and a quarterly profit of $0.2M in Q3 2026, the first in more than two years as reported, after $70M a year of costs came out.",
+   "Europe is growing: Recordati sold EUR 22.9M of VAZKEPA in the first nine months of 2026, in-market demand rose about 68% year on year in Q3, it is launched in only 11 of the 59 licensed countries plus Poland, and Recordati set a target of more than EUR 40M for 2027 in February 2026 (its November release does not repeat it). Regulatory protection runs to March 2031 and the company cites patents to 2039.",
+   "In-market demand across Amarin's whole partner network, Europe included, rose an estimated 55% in Q3 2026; Amarin's product revenue from the partner markets outside the US and Europe rose 29%. Launches in Korea and Singapore are expected in early 2027, and royalties from China and Canada and supply to six partners cost Amarin little to run.",
+   "A strategic review with Barclays, an activist holding 6.09%, an unused $50M buyback authority and a shareholder base that refused in 2026 to let the board issue new shares all point toward the cash being returned or the company sold rather than spent.",
+   "VASCEPA is still the only drug approved in the US to cut cardiovascular events on top of a statin in patients with raised triglycerides (REDUCE-IT, 25% fewer first events), reaffirmed in the 2026 dyslipidemia guideline, and the brand still holds about 47% of US icosapent ethyl prescriptions six years after the first copy."
+  ],
+  "bear": [
+   "US revenue is falling fast: $35.6M, $32.2M and $28.5M in the first three quarters of 2026, down 30% year on year in Q3, on lower net price from a shift in customer mix; branded prescriptions turned down 1% in Q3 and share slipped from about 51% to 47% against nine generic copies. No US exclusivity is left and the last suit that could have limited how the copies are used ended in June and October 2026. The exclusive contracts with insurers and pharmacy benefit managers are confirmed only to the end of 2026: on the third-quarter call (28 Oct 2026) management said it was still waiting for confirmation for 2027, and the finance chief expects price pressure to continue into 2027 (published transcript of the call, a secondary source). Net price fell even with those contracts in place: on the first-quarter 2026 call management expected them to hold net price steady through 2026 (as reported), yet US revenue fell 11% in the third quarter against the second.",
+   "Amarin keeps only a small part of European sales: it supplies Recordati at cost and receives a royalty that tops its revenue up to a redacted share of net sales; on the reported figures the royalty is about 13% to 15% of Recordati's sales, about $1.5M a quarter.",
+   "The business around the cash costs more than it earns on the model: about $62M a year of general, administrative and research cost at the Q3 pace against about $41M of pre-tax profit from the three streams at today's sales, a gap that widens as US sales fall.",
+   "The cash may not reach shareholders: returning it needs distributable reserves and shareholder steps under English company law, the strategic review may end in an acquisition, and the 2024 buyback has not been started.",
+   "Unprovided risks sit beside the cash: three antitrust suits by generic makers seeking trebled damages (no trial date and no estimate of exposure; nothing is set against the cash for them), $39.3M of supply purchase commitments plus $96.0M contingent on supplier approvals, and a history of charges for unused supply ($75.7M in 2023 and 2024).",
+   "A European Patent Office appeal board revoked on 30 Oct 2025 an Amarin patent that is very probably its European patent to June 2033 (EP 3 363 433), which the filings do not mention, so the company's statement of protection to 2039 rests on a patent that has not been tested."
+  ],
+  "keyDebate": "Is Amarin a pile of cash that the review will return, or a shrinking business that spends it? On the model the three streams are worth $93M and the corporate cost they must carry about $213M, so the business uses about $120M of the cash and the value after costs is $9.12 a share, 18% below the price. The value after costs equals the price if that cost is about $48M a year; if the US decline stopped at today's $114M it would be $10.96, still just below the price."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-17",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Mid to late Feb 2027 (estimated from 17 Feb 2026)",
+   "certainty": "estimated",
+   "event": "Recordati's full-year 2026 results: VAZKEPA sales for 2026 and whether the target of more than EUR 40M in 2027, set in February 2026, stands",
+   "assetId": "vazkepa-europe",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "2026 VAZKEPA sales of about EUR 31M or more (EUR 22.9M in nine months plus a fourth quarter like the third) and the 2027 target kept or raised.",
+   "sourceUrl": "https://www.biospace.com/press-releases/recordati-reports-strong-preliminary-full-year-2025-results-revenue-11-8-ebitda1-14-5-adjusted-net-income2-14-5"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated; the 2025 results came on 25 Feb 2026)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results: US revenue, year-end cash against the guided ~$330M, any 2027 guidance, the insurers' contracts for 2027 and news of the strategic review",
+   "assetId": "vascepa-us",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "US product revenue of $26M or more in Q4 (the Q3 pace less no more than about 10%), year-end cash at or above $330M, operating costs down again, the exclusive insurer contracts confirmed for 2027 and a statement on what the review will do with the cash.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/897448/000119312526435081/amrn-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate; no timetable given)",
+   "certainty": "estimated",
+   "event": "Outcome of the strategic review run with Barclays: a sale of the company, a return of cash, a purchase of other assets or no transaction",
+   "assetId": "",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A sale or a return of cash at or above the value per share of the cash net of liabilities; the risk case is cash spent on buying a new business.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/897448/000119312526435081/amrn-ex99_1.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (guided by Arrowhead)",
+   "certainty": "guided",
+   "event": "Arrowhead's plozasiran (Redemplo) could launch in the US for severe hypertriglyceridemia, after olezarsen (Tryngolza) won that label in June 2026",
+   "assetId": "vascepa-us",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "For Amarin, little change: the injectables are priced about ten times higher and reach a small part of the patients with triglycerides of 500 mg/dL or more, a minority of VASCEPA use.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000077/arwr-202611128kex991.htm"
+  },
+  {
+   "date": "2027-04-28",
+   "windowEnd": "2027-05-07",
+   "dateLabel": "Late Apr or early May 2027 (estimated from 29 Apr 2026)",
+   "certainty": "estimated",
+   "event": "First-quarter 2027 results: the first quarter that laps the start of the 2026 price decline",
+   "assetId": "vascepa-us",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "US revenue of about $24M or more and a quarter-on-quarter decline below 10%, with operating cash flow still positive.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/897448/000119312526188935/amrn-ex99_1.htm"
+  },
+  {
+   "date": "2027-05-13",
+   "windowEnd": "2027-05-31",
+   "dateLabel": "May 2027 (estimated from the 13 May 2026 meeting)",
+   "certainty": "estimated",
+   "event": "Annual general meeting: board elections and any renewed resolutions on share allotment, pre-emption or a return of capital",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A resolution that enables a return of cash, or a clear shareholder vote on the review's outcome.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/897448/000119312526224771/amrn-20260513.htm"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-09-25",
+   "dateLabel": "31 May and 25 Sep 2027 (Orange Book dates)",
+   "certainty": "guided",
+   "event": "Two US VASCEPA patents listed in the Orange Book expire (9,700,537 and 9,198,892)",
+   "assetId": "vascepa-us",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "No effect: generics have been sold since November 2020 and after the June 2026 Supreme Court ruling the remaining method patents give no practical protection.",
+   "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=202057&Appl_type=N"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "End of 2027 (10-K) and after",
+   "certainty": "guided",
+   "event": "Canadian data protection for VASCEPA ends; generic filings in Canada become possible (patents there could run into 2039, untested)",
+   "assetId": "vascepa-row",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "No generic filing or launch in Canada announced by mid-2028, so HLS's royalties and supply continue.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/897448/000119312526085818/amrn-20251231.htm"
+  },
+  {
+   "date": "2028-02-16",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "Mid-Feb 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Recordati's full-year 2027 results: whether VAZKEPA passed EUR 40M in 2027",
+   "assetId": "vazkepa-europe",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "2027 VAZKEPA sales above EUR 40M with more countries launched; the model has Europe at about $43M in 2027.",
+   "sourceUrl": "https://www.biospace.com/press-releases/recordati-reports-strong-preliminary-full-year-2025-results-revenue-11-8-ebitda1-14-5-adjusted-net-income2-14-5"
+  },
+  {
+   "date": "2028-02-24",
+   "windowEnd": "2028-03-03",
+   "dateLabel": "Late Feb 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2027 results, if the company is still independent",
+   "assetId": "vascepa-us",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "2027 US revenue of about $93M or more (the model's figure), cash held near $330M and corporate cost below $55M a year.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/897448/000119312526435081/amrn-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "vascepa-us",
+   "drug": "icosapent ethyl",
+   "brand": "VASCEPA",
+   "codes": "none (icosapent ethyl)",
+   "indication": "United States: reducing cardiovascular events on top of a maximally tolerated statin in adults with triglycerides of 150 mg/dL or more and established cardiovascular disease or diabetes with two further risk factors (REDUCE-IT, December 2019), and lowering triglycerides of 500 mg/dL or more (MARINE, July 2012)",
+   "modality": "small molecule",
+   "target": "Triglyceride synthesis and other effects of eicosapentaenoic acid (mechanism not fully established)",
+   "mechanism": "A highly purified ethyl ester of eicosapentaenoic acid (EPA), an omega-3 fatty acid, taken as capsules (4 g a day). It lowers triglycerides; the company describes its other possible mechanisms behind the fall in cardiovascular events as still under study.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the US in July 2012 (MARINE) and December 2019 (REDUCE-IT); sold by Amarin itself, without a field sales force since the 2023 restructuring. Generic copies, labelled only for the MARINE use, have been on sale since November 2020: nine of twelve approved ANDA holders are active (the latest, Xiamen LP, launched in January 2026; Aurobindo was approved in June 2026 and has not launched). No company-sponsored trial is running and no US filing is pending.",
+   "designations": "None relevant; no exclusivity is listed in the Orange Book.",
+   "rights": "Owned by Amarin through its 2004 purchase of Laxdale; the Laxdale milestones for US approvals have been paid. No royalty on VASCEPA sales to a licensor is described in the filings. Supplied by contract manufacturers under purchase commitments (about $39.3M plus $96.0M contingent at 30 Sep 2026).",
+   "econType": "owned",
+   "netMarginPct": 25,
+   "econNote": "Set from the income statement, since Amarin sells in the US itself. Q3 2026: product revenue $36.9M and cost of goods $23.4M. Europe is supplied at cost ($3.7M of revenue at about zero margin) and rest-of-world supply ($4.7M) I take at about 20% gross margin (my assumption; prices are set by contract), which leaves US cost of goods of about $15.9M on $28.5M of sales, a gross margin of about 44%. Selling cost including payroll was $3.1M (MD&A), about 11% of US sales, so the US line kept about 33% before general and administrative cost. Over the past year net price fell about 30% (revenue -30% with branded prescriptions -1%) while cost per unit fell about 20% (my arithmetic from the 43% and 37% gross margins and the company's credit to better API purchase terms), so the margin is shrinking. I use 25% as the average over the modelled decline, about 8 points below today (the commercial reviewer puts today at about 30% to 33% and also takes 25%). At a floor of $20M with a 22% margin the model value is $18.55 ($8.67 after costs); at a floor of $45M, $19.33 ($9.45). No royalty owed. General and administrative cost and research are in the spending block, not here.",
+   "peakSalesUSDm": 30,
+   "peakSalesBasis": "This line is in decline, so the engine's peak field holds the level the sales glide down to, not a peak; no past figure is used. Starting point: Q3 2026 US product revenue of $28.5M x 4 = $114M (currentAnnualSalesUSDm). Reported path: $35.7M, $36.5M, $40.9M and $41.1M in the four quarters of 2025 ($154.1M), then $35.6M, $32.2M and $28.5M in 2026 (down 0%, 12% and 30% on a year earlier). The company expects volumes to stay broadly stable through 2026; the fall is net price, from a shift in customer mix driven by generic competition, and in Q3 branded prescriptions also turned down 1% while share slipped to about 47%. The exclusive contracts with insurers and pharmacy benefit managers are confirmed only to the end of 2026: on the third-quarter call (28 Oct 2026) management said it was still waiting for confirmation for 2027, and the finance chief expects price pressure to continue into 2027 (published transcript of the call, a secondary source). Net price fell even with those contracts in place: on the first-quarter 2026 call management expected them to hold net price steady through 2026 (as reported), yet US revenue fell 11% in the third quarter against the second. The model's fall of about 30% a year allows for that; the commercial reviewer's own path, worked out before reading this record, was about 20% a year, slowing ($90M, $72M, $60M and $50M in 2027 to 2030). The engine takes sales down in a straight line from $114M to $30M at the start of 2030: about $93M in 2027, $72M in 2028, $51M in 2029 and $30M in 2030. Against my estimate of about $122M for 2026 (nine months $96.4M plus a fourth quarter near $26M) that is -24%, -23%, -29% and -41%, about 30% a year on average, close to the latest year-on-year fall and steeper than the 15% of the first nine months. After 2030 the line runs off on the tracker's small-molecule curve. A slower or faster path is given in the sensitivities. Who uses it: the company counts 5 to 15 million US adults meeting the REDUCE-IT criteria and 2 to 3 million with triglycerides of 500 mg/dL or more; at a list price of about $4,200 a year the brand's $114M run-rate is about 30,000 to 50,000 patient-years after rebates (my arithmetic, net price not disclosed), so volume is not the limit: generic substitution is. Vascepa sold $614M at its 2020 peak and $214M in 2025 (total company revenue, XBRL). No published forecast for US VASCEPA was found; MarketScreener's consensus has total revenue of about $189M in 2027 and $185M in 2028, which the three lines here (about $156M in 2027 on the model's end-market basis, with Europe at Recordati's sales rather than Amarin's revenue) sit below.",
+   "currentAnnualSalesUSDm": 114,
+   "launchYear": 2012.5,
+   "yearsToPeak": 17.5,
+   "loeYear": 2031.0,
+   "loeBasis": "US exclusivity is gone: the Orange Book lists no exclusivity, generics have been sold since November 2020, the MARINE patents were held invalid in 2020, and the Supreme Court held on 4 Jun 2026 that Amarin had not stated a claim of induced infringement of the REDUCE-IT method patents; the Hikma case was settled with all patent claims dismissed on 13 Oct 2026. The listed method patents run to 2027, 2030 and 28 Jun 2033 but give no practical protection. The 2031.0 date is not a patent date: it is set so that the engine holds the $30M floor for 2030 and then runs the line off on the small-molecule curve (about $12M in 2031), standing for the end of the brand's commercial life. Medicare price setting does not apply: the program selects drugs without generic competition. With the date two years earlier (2029.0) the value is $18.54 a share.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and sold; the tracker's probability rules (base rates from Phase 1 to filing) do not apply and approval is 100%. The risk is commercial and sits in the decline path and the margin. The next decisive event is the Q4 2026 results (late February 2027): 60% that US revenue holds at $26M or more, the Q3 pace less no more than about 10%; Q3 fell 11.5% on Q2 and the company expects stable volumes.",
+   "keyTrial": "REDUCE-IT (8,179 patients on statins with raised triglycerides and cardiovascular disease or diabetes with risk factors; primary results November 2018; run under a special protocol assessment) and MARINE (triglycerides of 500 mg/dL or more; completed 2010). Supporting: RESPECT-EPA in Japan (independent, 2022).",
+   "efficacy": "REDUCE-IT: 25% relative fall in first major cardiovascular events against a mineral-oil placebo (p<0.001), number needed to treat 21. MARINE: triglycerides 33% lower than placebo at 4 g a day after 12 weeks (p<0.0001). RESPECT-EPA: 21.5% fall in its primary endpoint, of borderline significance. Outcome trials of other triglyceride drugs failed: STRENGTH (omega-3 carboxylic acids) stopped for futility in 2020 and PROMINENT (pemafibrate) showed no benefit (hazard ratio 1.03).",
+   "safety": "US label, REDUCE-IT, drug against placebo: atrial fibrillation or flutter needing hospital 3% against 2%; bleeding 12% against 10%, more with antithrombotics; peripheral oedema 7% against 5%; constipation 5% against 4%; gout 4% against 3%. Meta-analyses of omega-3 trials found more atrial fibrillation (relative risk about 1.25, higher at doses above 1 g a day).",
+   "evidenceGaps": "Net price per prescription and gross-to-net are not disclosed; the share held by each generic and generic prices were not found; the Medicaid share of use is not known (Amarin left the Medicaid rebate program and 340B from 1 Oct 2024); the year-by-year schedule of the $39.3M of purchase commitments was not found; no 2027 guidance.",
+   "nextCatalyst": "Q4 2026 results in late February 2027 (estimated): US revenue, year-end cash and any news from the strategic review.",
+   "competition": "Generic icosapent ethyl from nine active makers (Hikma, Dr. Reddy's, Teva, Apotex, Zydus, Amneal, Epic, Camber and Vitruvias) held about 53% of US prescriptions in Q3 2026; their labels cover only the MARINE use but pharmacies fill any prescription with them. For triglycerides of 500 mg/dL or more, olezarsen (Tryngolza, Ionis) was approved in June 2026 and plozasiran (Redemplo, Arrowhead) is filed for a launch in Q2 2027; both lower triglycerides far more but at list prices around ten times VASCEPA's (Amarin cites $40,000 a year for the latest), and Tryngolza's sales have started slowly ($9M in Q3 2026). This tracker's Ionis and Arrowhead records size that market at about 3M and 3.5M US adults; the 10-K says 2 to 3 million. The injectables matter only for the MARINE use, a minority of VASCEPA prescriptions (share not disclosed). Fenofibrate, Lovaza and their generics have no cardiovascular-outcome label; PCSK9 drugs compete for cardiovascular risk spending.",
+   "categoryName": "Raised triglycerides: cardiovascular risk reduction and severe hypertriglyceridemia",
+   "categoryArea": "Cardiovascular and metabolic",
+   "categoryComparators": "Generic icosapent ethyl (nine active US makers), Tryngolza (olezarsen), Redemplo (plozasiran), fenofibrate, Lovaza (omega-3-acid ethyl esters), PCSK9 antibodies and inclisiran.",
+   "risks": [
+    "Net price keeps falling at the Q3 pace (about 30% a year) while volume also starts to fall, so US sales halve within two years",
+    "The exclusive contracts with insurers and pharmacy benefit managers, confirmed only to the end of 2026, are not renewed for 2027, and price falls faster",
+    "Cost per unit stops falling, so the gross margin on US sales shrinks toward zero before the sales do",
+    "More generic makers launch (Qilu, PharmaObedient and Aurobindo hold approvals)",
+    "A charge for unused supply under the purchase commitments, as in 2023 and 2024",
+    "The antitrust suits by Dr. Reddy's, Teva and Apotex end in damages: the filings give no trial date and no estimate of exposure, and nothing is set against the cash for them"
+   ],
+   "sources": [
+    {
+     "name": "Amarin 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526435082/amrn-20260930.htm"
+    },
+    {
+     "name": "Amarin Q3 2026 results press release (8-K exhibit)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526435081/amrn-ex99_1.htm"
+    },
+    {
+     "name": "Amarin 10-K for 2025",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526085818/amrn-20251231.htm"
+    },
+    {
+     "name": "Amarin Q2 2026 results press release (8-K exhibit)",
+     "date": "2026.07.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526323841/amrn-ex99_1.htm"
+    },
+    {
+     "name": "Amarin Q1 2026 results press release (8-K exhibit)",
+     "date": "2026.04.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526188935/amrn-ex99_1.htm"
+    },
+    {
+     "name": "Amarin Q4 and full-year 2025 results press release (8-K exhibit)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526068511/amrn-ex99_1.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents for NDA 202057 (Vascepa)",
+     "date": "2026.12.09",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=202057&Appl_type=N"
+    },
+    {
+     "name": "Amarin release on the role of VASCEPA among triglyceride treatments (list price)",
+     "date": "2026.06.30",
+     "url": "https://www.globenewswire.com/news-release/2026/06/30/3320122/18362/en/amarin-reaffirms-the-proven-guideline-recommended-role-of-vascepa-icosapent-ethyl-in-an-evolving-triglyceride-treatment-landscape.html"
+    },
+    {
+     "name": "FDA: olezarsen approved to reduce acute pancreatitis risk in severe hypertriglyceridemia",
+     "date": "2026.06.24",
+     "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-treatment-shown-reduce-risk-acute-pancreatitis-adults-severe-hypertriglyceridemia"
+    },
+    {
+     "name": "Arrowhead fiscal 2026 results release (plozasiran sHTG filing and launch timing)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000077/arwr-202611128kex991.htm"
+    },
+    {
+     "name": "Ionis Q3 2026 results release (Tryngolza sales)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126042598/ef20085128_ex99-1.htm"
+    },
+    {
+     "name": "SEC XBRL company facts for Amarin (annual revenue since 2013)",
+     "date": "2026.12.09",
+     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000897448.json"
+    },
+    {
+     "name": "MarketScreener: Amarin consensus revenue and earnings estimates",
+     "date": "2026.12.09",
+     "url": "https://www.marketscreener.com/quote/stock/AMARIN-CORPORATION-PLC-1658813/finances/"
+    },
+    {
+     "name": "Khan et al., omega-3 meta-analysis, EClinicalMedicine",
+     "date": "2021.08.01",
+     "url": "https://doi.org/10.1016/j.eclinm.2021.100997"
+    },
+    {
+     "name": "Gencer et al., omega-3 and atrial fibrillation meta-analysis, Circulation",
+     "date": "2021.12.21",
+     "url": "https://doi.org/10.1161/CIRCULATIONAHA.121.055654"
+    },
+    {
+     "name": "Das Pradhan et al., PROMINENT trial of pemafibrate, NEJM",
+     "date": "2022.11.05",
+     "url": "https://doi.org/10.1056/NEJMoa2210645"
+    }
+   ]
+  },
+  {
+   "id": "vazkepa-europe",
+   "drug": "icosapent ethyl",
+   "brand": "VAZKEPA",
+   "codes": "none (icosapent ethyl)",
+   "indication": "Europe (Recordati's 59 countries): reducing cardiovascular risk in high-risk statin-treated adults with triglycerides above 150 mg/dL (EC approval 26 Mar 2021)",
+   "modality": "small molecule",
+   "target": "Triglyceride synthesis and other effects of eicosapentaenoic acid (mechanism not fully established)",
+   "mechanism": "The same capsule as VASCEPA, sold in Europe by Recordati under licence.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the European Commission on 26 Mar 2021 and in the UK in April 2021. Recordati has held an exclusive licence for 59 countries since June 2025 and sells it in 11 European countries on the company's list (Sweden, Finland, England and Wales, Spain, the Netherlands, Scotland, Greece, Portugal, Italy, Denmark and Austria; fourth-quarter 2025 and first-quarter 2026 releases), plus a private-pay launch in Poland in October 2026. The 10-Q's reimbursement table also shows launches in Slovenia (October 2025) and Romania (May 2026), and Switzerland on individual reimbursement, so the company's count of 11 may lag. Germany and France are not on the reimbursement list.",
+   "designations": "None.",
+   "rights": "Licensed to Recordati (signed 20 Jun 2025): $25.0M upfront, received and booked in 2025; up to $150.0M of sales milestones in five tiers with redacted thresholds, none earned; Amarin supplies finished product at its cost and receives a royalty equal to a redacted share of Recordati's net sales less that supply price, which Amarin must pay back if it turns negative. Royalties run country by country until generic entry; afterwards supply is priced at cost plus a redacted mark-up. A £5.0M payment to the former Laxdale holders falls due only on a further European indication.",
+   "econType": "royalty",
+   "netMarginPct": 14,
+   "econNote": "What Amarin keeps is the royalty, since product is supplied at cost. The share of Recordati's net sales is redacted, so I estimate it from the two companies' reports. First nine months of 2026: Recordati booked EUR 22.9M of VAZKEPA sales, about $26.5M at $1.161 per euro, the average of the European Central Bank's daily reference rates for January to September 2026. Amarin booked $12.1M of product supply to Recordati and $3.4M of royalties from it: together about 58% of Recordati's sales, of which the royalty is about 13%. Q3 alone: EUR 8.8M (about $10.1M at the third quarter's average of $1.151) against $3.7M of supply and $1.5M of royalty, about 51% and 15%. I use 14% as the pre-tax share Amarin keeps; the range is about 10% to 20%, because supply shipments run ahead of or behind sales, the supply price is reset each December and the exchange rates are period averages. Amarin's own cost of managing the supply sits in the spending block. At half (7%) the value is $18.41 a share ($8.53 after costs), at 16% $19.17 ($9.29) and at twice (28%) $20.18 ($10.30). Milestones: none counted. The $150M is spread over five tiers; with sales near EUR 40M in 2027 and the thresholds unknown I cannot date or weight any tier.",
+   "peakSalesUSDm": 70,
+   "peakSalesBasis": "End-market sales by Recordati, my estimate. Today: EUR 8.8M in Q3 2026 x 4 = about EUR 35M a year, about $38.6M at the European Central Bank's reference rate of $1.0935 per euro on 25 Nov 2026, the rate used for every run-rate and target in this record (entered as $38M). Recordati's target, set in its release of 17 Feb 2026 and not repeated in its release of 10 Nov 2026, is more than EUR 40M in 2027 (about $44M), and in-market demand grew about 68% year on year in Q3. Recordati has launched in 11 of 59 licensed countries, most of them since 2023, with Austria (January 2026), Romania (May 2026) and Poland (October 2026, private pay) the latest; Germany and France, the two largest markets, have no reimbursement listed. I assume growth slows from today's pace to about 15% a year by 2029 as the launched countries mature and smaller ones follow, reaching about $70M (about EUR 64M) around 2030: roughly 1.8 times today's run-rate. The count of patients in Europe who meet the label was not found (the company cites about 60 million EU adults with cardiovascular disease), so this rests on the sales path, not a patient build. Range: about $45M (growth stops at the 2027 target) to about $120M (a German or French listing). Against the US: VASCEPA reached $614M in its 2020 peak year, at US prices several times European ones. No published peak estimate for Europe was found.",
+   "currentAnnualSalesUSDm": 38,
+   "launchYear": 2022.2,
+   "yearsToPeak": 7.8,
+   "loeYear": 2031.2,
+   "loeBasis": "EU regulatory protection runs to March 2031 (ten years from the March 2021 approval; the company's April 2024 release gives March 2031). The company says patents protect VAZKEPA in Europe to 2039 (granted April 2024; number not given) and cited that in the Q3 2026 release, but an appeal board of the European Patent Office revoked an Amarin patent on 30 Oct 2025 (T 1956/23, after the proprietor withdrew its agreement to the text), which the filings do not mention. It is very probably the June 2033 patent the company listed in 2024 (EP 3 363 433, upheld by the opposition division in November 2023): the decision concerns application 17206714.2, a method of lowering the risk of a cardiovascular event in patients on a statin, with three opponents, and search results tie that application to EP 3 363 433. The commercial reviewer opened the decision page and the second check opened it again; the link to the patent number rests on search results, so this is medium confidence. The 2039 patent has not been challenged in what was found, and whether anyone has opposed it is not known. It is a method-of-use patent on an old molecule, but it could bite harder than the US patents did: the European label covers only the heart-risk use, so a copy cannot leave the patented use off its label as the US copies did. I take March 2031 (2031.2). With protection to the start of 2039 (2039.0) the value is $20.18 a share ($10.30 after costs; $20.20 to March 2039); to March 2033 (2033.2), $19.39 ($9.51); two years shorter (2029.2), $18.53.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved; the tracker's probability rules do not apply and approval is 100%. Next decisive event: Recordati's full-year 2026 results in February 2027, 70% that 2026 VAZKEPA sales reach about EUR 31M (nine months plus a fourth quarter like the third) with the 2027 target kept.",
+   "keyTrial": "REDUCE-IT, as for the US line; the European label covers high-risk statin-treated adults with triglycerides above 150 mg/dL.",
+   "efficacy": "As for the US line: 25% relative fall in first major cardiovascular events in REDUCE-IT.",
+   "safety": "As for the US line; European labelling also warns of atrial fibrillation and bleeding.",
+   "evidenceGaps": "The share of net sales Amarin receives, the supply price and the milestone thresholds are redacted. The number of patients in Europe who meet the label, prices by country and reimbursement in Germany and France were not found. Recordati's 2025 VAZKEPA figure was seen only in a search summary of a presentation. That the revoked European patent is the June 2033 one rests on search results (medium confidence).",
+   "nextCatalyst": "Recordati's full-year 2026 results, mid to late February 2027 (estimated).",
+   "competition": "In Europe no other drug is approved for cardiovascular risk reduction in the REDUCE-IT population (10-K). European regulators concluded that 1 g a day omega-3 medicines do not work after a heart attack. No generic litigation is pending outside the US. Generic copies could be filed from about March 2029 and sold from March 2031 (my reading of the EU eight-plus-two rule).",
+   "categoryName": "Raised triglycerides: cardiovascular risk reduction and severe hypertriglyceridemia",
+   "categoryArea": "Cardiovascular and metabolic",
+   "categoryComparators": "Statins, ezetimibe, PCSK9 antibodies and inclisiran for cardiovascular risk; fibrates and 1 g omega-3 products for triglycerides.",
+   "risks": [
+    "Growth stalls near Recordati's EUR 40M target because Germany and France do not reimburse it",
+    "The royalty share is lower than estimated or turns negative when supply runs ahead of sales",
+    "Generics enter in 2031 and the 2039 patent does not hold, as Amarin's US patents did not"
+   ],
+   "sources": [
+    {
+     "name": "Amarin 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526435082/amrn-20260930.htm"
+    },
+    {
+     "name": "Amarin Q3 2026 results press release (8-K exhibit)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526435081/amrn-ex99_1.htm"
+    },
+    {
+     "name": "Amarin 10-K for 2025",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526085818/amrn-20251231.htm"
+    },
+    {
+     "name": "Recordati licence and supply agreement (8-K exhibit 10.1, terms partly redacted)",
+     "date": "2025.06.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000095017025089218/amrn-ex10_1.htm"
+    },
+    {
+     "name": "Amarin 8-K: Recordati licence and global restructuring plan",
+     "date": "2025.06.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000095017025089218/amrn-20250620.htm"
+    },
+    {
+     "name": "Recordati nine-month 2026 results release (BioSpace copy)",
+     "date": "2026.11.10",
+     "url": "https://biospace.com/press-releases/recordati-first-nine-months-2026-net-revenue-7-5-ebitda-7-7-adjusted-net-income-6-4"
+    },
+    {
+     "name": "Recordati first-half 2026 results release (BioSpace copy)",
+     "date": "2026.07.28",
+     "url": "https://www.biospace.com/press-releases/recordati-solid-momentum-of-the-group-continues-first-half-2026-net-revenue-6-6-ebitda-8-8-adjusted-net-income-6-7"
+    },
+    {
+     "name": "Recordati preliminary 2025 results release with the 2027 VAZKEPA target (BioSpace copy)",
+     "date": "2026.02.17",
+     "url": "https://www.biospace.com/press-releases/recordati-reports-strong-preliminary-full-year-2025-results-revenue-11-8-ebitda1-14-5-adjusted-net-income2-14-5"
+    },
+    {
+     "name": "Amarin release: VAZKEPA intellectual property in Europe (secondary copy)",
+     "date": "2024.04.03",
+     "url": "https://markets.financialcontent.com/ms.intelvalue/article/gnwcq-2024-4-3-amarin-provides-update-on-vazkepa-icosapent-ethyl-intellectual-property-portfolio-in-europe"
+    },
+    {
+     "name": "EPO Board of Appeal decision T 1956/23 (patent revoked)",
+     "date": "2025.10.30",
+     "url": "https://www.epo.org/en/boards-of-appeal/decisions/t231956eu1"
+    },
+    {
+     "name": "European Central Bank euro reference rates against the US dollar (daily series; 25 Nov 2026 rate and 2026 averages)",
+     "date": "2026.12.09",
+     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    }
+   ]
+  },
+  {
+   "id": "vascepa-row",
+   "drug": "icosapent ethyl",
+   "brand": "VASCEPA (partner markets)",
+   "codes": "none (icosapent ethyl)",
+   "indication": "Partner markets outside the US and Europe: China, Hong Kong and Macau and Taiwan (Edding), Canada (HLS), Australia and New Zealand (CSL Seqirus), the Middle East and North Africa (Biologix), Israel (Neopharm) and South Korea and Southeast Asia (Lotus)",
+   "modality": "small molecule",
+   "target": "Triglyceride synthesis and other effects of eicosapentaenoic acid (mechanism not fully established)",
+   "mechanism": "The same capsule, sold by partners.",
+   "stage": "Approved",
+   "stageDetail": "Approved and sold in Canada (approved December 2019, launched February 2020), the six Gulf and Levant markets (2018 to 2023), Hong Kong and Israel (approved 2023, launched 2024), mainland China (2023) and Australia (2024); approved in South Korea and Singapore (2025) but not yet launched, with launches expected in early 2027 (third-quarter call); registrations under way in Macau, Taiwan and more Middle East and Southeast Asian countries.",
+   "designations": "None.",
+   "rights": "Partnered: Edding pays tiered double-digit royalties rising to the high teens and up to $120.0M of sales milestones and buys supply at defined prices; HLS pays tiered double-digit royalties and up to $47.5M more of sales milestones (a $2.5M milestone, less $2.1M payable back, was booked in June 2026); CSL Seqirus buys supply at the greater of a fixed price or a share of its selling price, with about $10M of milestones left; Biologix is a non-exclusive arrangement in which Amarin books the sales and pays a service fee; Neopharm and Lotus terms are not disclosed.",
+   "econType": "mixed",
+   "netMarginPct": 40,
+   "econNote": "Partner end-market sales are not disclosed, so this line is valued on Amarin's own receipts (supply revenue plus royalties) and the margin is what Amarin keeps of those. First nine months of 2026: product supply $8.8M (Biologix $3.7M, HLS $2.6M, CSL $2.0M and others) and royalties $3.8M (Edding $1.7M, HLS $2.1M) = $12.6M, about $16.9M a year (the HLS milestone is left out). Royalties, about 30% of receipts, cost Amarin nothing to earn; supply, about 70%, I take at about 20% gross margin (my assumption; prices are set by contract and not disclosed), and the Biologix service fee comes off that. 30% + 70% x 20% = 44%, less a few points for the service fee and shipping = 40%. The 40% is therefore a blend over all receipts and agrees with the 20% supply margin used in the US line's margin note; the commercial reviewer puts it at about 45%. Milestones are not counted: thresholds are not disclosed and receipts are small.",
+   "peakSalesUSDm": 22,
+   "peakSalesBasis": "Amarin's receipts, not partner sales. Today about $17M a year ($2.8M, $1.4M and $4.7M of supply in the three quarters of 2026, lumpy because it is product shipments, plus about $1.3M of royalties a quarter). In-market demand across Amarin's whole partner network, Europe included, grew an estimated 55% year on year in Q3 2026; the partner markets' own figure is Amarin's product revenue from them, up 29% (third-quarter release, 28 Oct 2026). Korea and Singapore are expected to launch in early 2027, so I assume receipts reach about $22M in 2028; Canada's data protection ends at the end of 2027 (about 37% of receipts come from HLS), which caps the growth. My estimate; no published figure.",
+   "currentAnnualSalesUSDm": 17,
+   "launchYear": 2018.0,
+   "yearsToPeak": 10,
+   "loeYear": 2030.0,
+   "loeBasis": "A blended date: Canadian data protection ends at the end of 2027, with patents there that could run into 2039 (untested); patents elsewhere expire between 2030 and 2039, and no country-by-country dates were found for China, Australia, the Middle East, Israel or Korea. I take 2030.0, so receipts run off from 2030 on the small-molecule curve. With generic entry two years earlier (2028.0) the value is $18.51 a share.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in these markets; the probability rules do not apply. Next decisive event: whether a generic is filed in Canada after its data protection ends at the end of 2027 (60% that none launches by mid-2028).",
+   "keyTrial": "REDUCE-IT and MARINE as for the US line; Edding ran its own Phase 3 in China (topline November 2020).",
+   "efficacy": "As for the US line.",
+   "safety": "As for the US line.",
+   "evidenceGaps": "Partner end-market sales, supply prices, royalty rates and milestone thresholds by partner, Neopharm and Lotus terms, and per-country patent and data protection dates outside Canada were not found.",
+   "nextCatalyst": "End of Canadian data protection, end of 2027.",
+   "competition": "Amarin says it faces no direct competition in Canada or the Middle East; in China and elsewhere the drug competes with statins, fibrates and cheaper omega-3 products. Generic copies can follow each country's protection end.",
+   "categoryName": "Raised triglycerides: cardiovascular risk reduction and severe hypertriglyceridemia",
+   "categoryArea": "Cardiovascular and metabolic",
+   "categoryComparators": "Statins, fibrates and omega-3 products in each market.",
+   "risks": [
+    "A Canadian generic after 2027 cuts HLS's royalties and supply",
+    "Supply margins are lower than assumed",
+    "Partners order unevenly, so receipts swing from quarter to quarter"
+   ],
+   "sources": [
+    {
+     "name": "Amarin 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526435082/amrn-20260930.htm"
+    },
+    {
+     "name": "Amarin Q3 2026 results press release (8-K exhibit)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526435081/amrn-ex99_1.htm"
+    },
+    {
+     "name": "Amarin 10-K for 2025",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526085818/amrn-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Amarin 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526435082/amrn-20260930.htm"
+  },
+  {
+   "name": "Amarin Q3 2026 results press release (8-K exhibit)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526435081/amrn-ex99_1.htm"
+  },
+  {
+   "name": "Amarin 10-K for 2025",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526085818/amrn-20251231.htm"
+  },
+  {
+   "name": "Amarin Q2 2026 results press release (8-K exhibit)",
+   "date": "2026.07.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526323841/amrn-ex99_1.htm"
+  },
+  {
+   "name": "Amarin Q1 2026 results press release (8-K exhibit)",
+   "date": "2026.04.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526188935/amrn-ex99_1.htm"
+  },
+  {
+   "name": "Amarin Q4 and full-year 2025 results press release (8-K exhibit)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526068511/amrn-ex99_1.htm"
+  },
+  {
+   "name": "Amarin preliminary 2025 results and 2026 priorities (8-K exhibit)",
+   "date": "2026.01.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526006992/amrn-ex99_1.htm"
+  },
+  {
+   "name": "Amarin 8-K: Recordati licence and global restructuring plan",
+   "date": "2025.06.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000095017025089218/amrn-20250620.htm"
+  },
+  {
+   "name": "Recordati licence and supply agreement (8-K exhibit 10.1, terms partly redacted)",
+   "date": "2025.06.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000095017025089218/amrn-ex10_1.htm"
+  },
+  {
+   "name": "Recordati nine-month 2026 results release (BioSpace copy)",
+   "date": "2026.11.10",
+   "url": "https://biospace.com/press-releases/recordati-first-nine-months-2026-net-revenue-7-5-ebitda-7-7-adjusted-net-income-6-4"
+  },
+  {
+   "name": "Recordati first-half 2026 results release (BioSpace copy)",
+   "date": "2026.07.28",
+   "url": "https://www.biospace.com/press-releases/recordati-solid-momentum-of-the-group-continues-first-half-2026-net-revenue-6-6-ebitda-8-8-adjusted-net-income-6-7"
+  },
+  {
+   "name": "Recordati preliminary 2025 results release with the 2027 VAZKEPA target (BioSpace copy)",
+   "date": "2026.02.17",
+   "url": "https://www.biospace.com/press-releases/recordati-reports-strong-preliminary-full-year-2025-results-revenue-11-8-ebitda1-14-5-adjusted-net-income2-14-5"
+  },
+  {
+   "name": "Amarin 8-K: results of the 2026 annual general meeting",
+   "date": "2026.05.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526224771/amrn-20260513.htm"
+  },
+  {
+   "name": "Sarissa Capital Schedule 13D/A, Amendment No. 16",
+   "date": "2026.08.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000089914026000972/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Amarin 8-K: director resignation",
+   "date": "2026.11.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526467256/amrn-20261116.htm"
+  },
+  {
+   "name": "Amarin 2026 proxy statement (DEF 14A)",
+   "date": "2026.04.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526151417/amrn-20260410.htm"
+  },
+  {
+   "name": "Amarin 8-K: change in the ADS ratio to one ADS for 20 ordinary shares",
+   "date": "2025.04.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000095017025052307/amrn-20250409.htm"
+  },
+  {
+   "name": "FDA Orange Book: patents for NDA 202057 (Vascepa)",
+   "date": "2026.12.09",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=202057&Appl_type=N"
+  },
+  {
+   "name": "Amarin release: VAZKEPA intellectual property in Europe (secondary copy)",
+   "date": "2024.04.03",
+   "url": "https://markets.financialcontent.com/ms.intelvalue/article/gnwcq-2024-4-3-amarin-provides-update-on-vazkepa-icosapent-ethyl-intellectual-property-portfolio-in-europe"
+  },
+  {
+   "name": "EPO Board of Appeal decision T 1956/23 (patent revoked)",
+   "date": "2025.10.30",
+   "url": "https://www.epo.org/en/boards-of-appeal/decisions/t231956eu1"
+  },
+  {
+   "name": "Amarin release: University of Leeds Phase 3 EMT2 results",
+   "date": "2026.10.25",
+   "url": "https://investors.amarincorp.com/news-releases/news-release-details/amarin-provides-update-university-leeds-sponsored-phase-3-epa"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03428477 (EMT2)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT03428477"
+  },
+  {
+   "name": "Amarin release on the role of VASCEPA among triglyceride treatments (list price)",
+   "date": "2026.06.30",
+   "url": "https://www.globenewswire.com/news-release/2026/06/30/3320122/18362/en/amarin-reaffirms-the-proven-guideline-recommended-role-of-vascepa-icosapent-ethyl-in-an-evolving-triglyceride-treatment-landscape.html"
+  },
+  {
+   "name": "FDA: olezarsen approved to reduce acute pancreatitis risk in severe hypertriglyceridemia",
+   "date": "2026.06.24",
+   "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-treatment-shown-reduce-risk-acute-pancreatitis-adults-severe-hypertriglyceridemia"
+  },
+  {
+   "name": "Arrowhead fiscal 2026 results release (plozasiran sHTG filing and launch timing)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000077/arwr-202611128kex991.htm"
+  },
+  {
+   "name": "Ionis Q3 2026 results release (Tryngolza sales)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126042598/ef20085128_ex99-1.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for Amarin (annual revenue since 2013)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000897448.json"
+  },
+  {
+   "name": "MarketScreener: Amarin analyst consensus",
+   "date": "2026.12.09",
+   "url": "https://www.marketscreener.com/quote/stock/AMARIN-CORPORATION-PLC-1658813/consensus/"
+  },
+  {
+   "name": "MarketScreener: Amarin consensus revenue and earnings estimates",
+   "date": "2026.12.09",
+   "url": "https://www.marketscreener.com/quote/stock/AMARIN-CORPORATION-PLC-1658813/finances/"
+  },
+  {
+   "name": "Investing.com: Amarin analyst consensus",
+   "date": "2026.12.09",
+   "url": "https://www.investing.com/equities/amarin-consensus-estimates"
+  },
+  {
+   "name": "Equibles: Amarin 13F holders at 30 Sep 2026 (secondary aggregator)",
+   "date": "2026.12.09",
+   "url": "https://equibles.com/stocks/amrn/holdings"
+  },
+  {
+   "name": "European Central Bank euro reference rates against the US dollar (daily series; 25 Nov 2026 rate and 2026 averages)",
+   "date": "2026.12.09",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+  },
+  {
+   "name": "Das Pradhan et al., PROMINENT trial of pemafibrate, NEJM",
+   "date": "2022.11.05",
+   "url": "https://doi.org/10.1056/NEJMoa2210645"
+  },
+  {
+   "name": "Khan et al., omega-3 meta-analysis, EClinicalMedicine",
+   "date": "2021.08.01",
+   "url": "https://doi.org/10.1016/j.eclinm.2021.100997"
+  },
+  {
+   "name": "Gencer et al., omega-3 and atrial fibrillation meta-analysis, Circulation",
+   "date": "2021.12.21",
+   "url": "https://doi.org/10.1161/CIRCULATIONAHA.121.055654"
+  },
+  {
+   "name": "Amarin investor news list (checked 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://investors.amarincorp.com/news-media"
+  },
+  {
+   "name": "Amarin 8-K: results of the 2025 annual general meeting (authority to allot passed; waiver of pre-emption rights failed)",
+   "date": "2025.05.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000095017025072817/amrn-20250513.htm"
+  },
+  {
+   "name": "Amarin 10-Q for Q3 2026, note on commitments and contingencies ($6.3M provision, Hikma settlement, antitrust suits)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/897448/000119312526435082/R13.htm"
+  },
+  {
+   "name": "European Central Bank daily euro reference rate against the US dollar (data API; 2026 averages)",
+   "date": "2026.12.09",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A"
+  }
+ ],
+ "researchNotes": "Researched on request on 9 Dec 2026 from three fact files (finances; drugs, regulation and patents; market and competitors) compiled that day from SEC filings, company and Recordati releases, the FDA Orange Book, an EPO appeal decision, ClinicalTrials.gov and PubMed. Recordati's figures come from BioSpace copies of its releases, and the analyst and holder figures from aggregator pages; both are marked secondary in the sources. Model check (engine run on these inputs, valuation date 2026.9, discount rate 10.5%, tax 21%): US VASCEPA $46M (50% of the drug value), European VAZKEPA royalty $25M (27%), partner markets $21M (23%); drugs $93M; plus cash $323.4M, less the $6.3M litigation provision entered as debt, = equity $410M; $19.00 per diluted depositary share (+70% against $11.15). After costs $9.12 (-18%): $61M a year to 2031.2, present value $213M, no raise (the engine counts the new shares of a raise at the share price or, when lower, at the model value; with no raise assumed the figure is the same either way). Stress test $17.92 (+61%); stress test after costs $8.04 (-28%). Profile: commercial_stage (10.5%), not profitable_commercial: the only profitable quarter is Q3 2026 ($0.2M of net income, helped by $2.4M of interest), after losses of $10.5M and $7.7M in the first two quarters and $38.8M in 2025, and consensus has net losses for 2026 to 2028. Units: every share count is in depositary shares (one for 20 ordinary shares since 11 Apr 2025). US sales the model implies (end-market, $M): 2026 run-rate 114 (Q3 x 4), 2027 93, 2028 72, 2029 51, 2030 30, 2031 12, then a tail. Reported: 35.7, 36.5, 40.9 and 41.1 in the quarters of 2025 (154.1); 35.6, 32.2 and 28.5 in 2026. Against my 2026 estimate of about 122 the modelled decline is 24%, 23%, 29% and 41% a year, about 30% a year on average to 2030. Sensitivities (value per share; after costs in brackets): US margin 17% $18.31 ($8.43), 33% $19.69 ($9.80); US floor of $20M with a 22% margin $18.55 ($8.67); floor $45M $19.33 ($9.45); US decline slower, to a $60M floor in 2030, $19.66 ($9.78); US sales held flat at $114M to 2030 $20.85 ($10.96); faster, to zero by 2029, $17.91 ($8.03); US line at zero $16.85 ($6.97); US run-off two years earlier $18.54 ($8.65). Europe: protection to the start of 2039 $20.18 ($10.30); to March 2033 $19.39 ($9.51); two years shorter $18.53 ($8.65); kept share 7% $18.41 ($8.53), 16% $19.17 ($9.29) and 28% $20.18 ($10.30); peak halved to $35M $18.55 ($8.67); line at zero $17.82 ($7.94). Partner markets at zero $18.02 ($8.14); generic entry from 2028 $18.51 ($8.63). Spending without stock pay ($55M) gives $10.09 after costs; $56M gives $9.93; $45M gives $11.71; $75M gives $6.85; charged to the five-year cap (2031.9) $7.87. With 21.44M diluted shares $19.12 ($9.18). The tracker's usual sensitivities on approval odds and launch timing do not apply: all three lines are approved and on sale. The model value is above the price on every input tested, even with the US line at zero, so there is no US sales level at which the model value equals the price. The value after costs equals the price at about $48M a year of corporate cost; with US sales held flat it comes to $10.96, just below the price (a floor of about $123M, above today's run-rate, would be needed); it reaches the one analyst's $13 target at about $37M a year. No published peak-sales figure exists to test. Wind-down arithmetic (arithmetic on the balance sheet, not a forecast and not the model's value): cash $323.4M plus net receivables $111.6M, less total liabilities $189.7M (which already hold the $6.3M provision and the $104.9M of rebate reserves the receivables pay), the firm purchase commitments $39.3M and my assumed $40M cost of closing the business (severance, contract exits and running costs while it closes, about the size of the $39.6M 2025 restructuring) = about $166M, $7.69 per diluted depositary share. It leaves out inventory of $158.9M at cost on one side and, on the other, the $96.0M of purchases that fall due only if certain suppliers win approval; with those, about $70M or $3.24 a share. (The first draft set the rebate reserves against the cash without the receivables from the same sales and gave $2.52.) What happens to the cash, as far as known: the strategic review with Barclays has no timetable; Sarissa Capital holds 6.09% (13D/A of 27 Aug 2026, no new plan stated); a $50M buyback authority, approved by shareholders and the UK High Court in 2024, runs to the second quarter of 2029 and has not been started; shareholders refused the board authority to allot shares in 2026 (in 2025 it passed and only the waiver of pre-emption rights failed), so a share-funded deal would need a new vote. A company incorporated in England and Wales can pay dividends or buy back shares only from distributable reserves, and Amarin has accumulated losses; the 2024 court step was, on my reading, a reduction of capital to create such reserves, but the filings read do not say how much room it left. The risk is that the review ends in a purchase of another business with the cash. Choices: three lines, one per selling arrangement, so no patient is counted twice: the US line is Amarin's own US sales, the Europe line is Recordati's sales at the share Amarin keeps, and the partner-markets line is Amarin's own receipts. The US line uses the tracker's approach for a brand already in decline (Vanda's Hetlioz): today's run-rate in currentAnnualSalesUSDm and the floor it glides to in peakSalesUSDm, dated so that the path matches the reported fall. Margins: US 25% from the income statement; Europe 14% from Recordati's and Amarin's reported figures; partner markets 40% of receipts. Corporate cost: the cost of goods and selling cost sit in the lines; general and administrative cost, research, regulatory fees and the cost of being listed sit in spending. Tax losses not valued; stock compensation counted as a cost. Not modelled, no line: the investigator-run EMT2 trial of icosapent ethyl in bowel cancer that has spread to the liver (University of Leeds, 418 patients) missed its primary endpoint of progression-free survival on 25 Oct 2026 (hazard ratio 0.89, p=0.329); overall survival, the key secondary endpoint, was better (5-year 62.0% against 45.1%, hazard ratio 0.68, p=0.030), but Amarin has no plan, filing or regulatory contact for that use and says only that it will keep working with the sponsor. The Mochida licence (2018) covers early EPA-based research with no product named; Amarin paid $1.0M in February 2025 and February 2026 to keep its rights. Both costs are in the spending figure through the research line ($16.8M a year at the Q3 pace, mostly staff, regulatory fees and REDUCE-IT analyses). The New mechanisms tab's entry for the company is icosapent ethyl; it is covered by the three lines; the bowel cancer use is described above and carries no pipeline grade. Records in the tracker that use different market figures: Arrowhead's record puts US adults with triglycerides of 500 mg/dL or more at about 3.5 million and Ionis's and the hypertriglyceridemia category's at about 3 million; Amarin's 10-K says 2 to 3 million. Arrowhead's record takes Redemplo's list price at $45,000 where a trade-press summary in the market file says $60,000 (unverified), and Ionis's takes a Tryngolza net price near $20,000 against the $40,000 list price Amarin cites. The category record gives VASCEPA $169M of annual sales, which is all of Amarin's revenue annualised; this record splits it into $114M of US sales, Recordati's European sales and Amarin's partner receipts. None of these changes the inputs here, because the injectables reach only part of the MARINE use. Not found, and it matters: US net price and gross-to-net; generic shares and prices; Recordati's royalty share, supply price and milestone thresholds; the European label population and German and French reimbursement; 2027 guidance; the cost of the 2026 supply renegotiation and the yearly schedule of the purchase commitments; executive change-of-control amounts; the exercise price of the 2026 option grants; a register entry confirming that the revoked European patent is the 2033 one. Euro: the European Central Bank's reference rates are used throughout (the rate and its date are given once, on the Europe line); reported nine-month and third-quarter sales are converted at the averages of its daily rates for those periods ($1.161 and $1.151). Second check, 9 Dec 2026: two independent reviewers went through the record, one on the commercial case and one on odds, timing, grades, finances and facts. Changes: debt from $0 to $6.3M, because the only litigation provision left at 30 Sep 2026 equals the second quarter's litigation charge, when the Hikma settlement was expensed, and the 10-Q does not say it was paid, so it is taken as a payment still to come out of the cash; and the pipeline promise block, graded Contested with no drug attached, removed, because the tracker gives that grade only where a quarter or more of the drug value is in unapproved drugs, Amarin has none, and the comparable records (Innoviva, Supernus, Zevra, ANI, MannKind) carry no such block (the EMT2 facts stay in these notes). No other input changed. Corrected: the cash note said the Hikma settlement was paid in the second quarter, which the filing does not say; the wind-down figure of $2.52 a share set the rebate reserves against the cash without the receivables they are paid from, and is now one figure, $7.69 ($3.24 with the contingent purchases); the US text left out the largest risk to 2027, the insurers' exclusive contracts not yet confirmed for that year, and that net price fell in 2026 despite those contracts; the revoked European patent is now identified as very probably the 2033 one, and the European label's single use is noted against the 2039 patent; the 55% growth is in-market demand across the whole partner network, Europe included, and the partner markets' own figure is a 29% rise in product revenue; at the 2025 meeting the authority to allot shares passed and only the waiver of pre-emption rights failed, and in 2026 electronic notice of meetings also failed; the European countries now follow the company's list of 11, which has Denmark and Austria, not Slovenia and Romania (their launches are noted from the 10-Q's reimbursement table); Canada was approved in December 2019, Hong Kong and Israel in 2023; Recordati's 2027 target is dated to February 2026; the Q3 profit is the first in more than two years, not the first ever; the euro rates now come from the European Central Bank; the option dilution was measured at the quarter's average price, not the quarter-end price; the antitrust text now says what the filings give (three suits in New Jersey, motions to end the Teva and Apotex suits denied on 2 Feb 2026, no trial date, no estimate of exposure, nothing set against the cash). Both reviewers kept the read, Not cheap on closer look, because the value after costs is below the price, and Short-lived for the long-term assets; the commercial reviewer kept the US decline (his own path was slower, about 20% a year), the European royalty share and the partner-market margin. The first draft's model value was $19.29 a share (+73%) and $9.41 after costs (-16%), stress test $18.22 and $8.33 after costs; the final figures are $19.00 (+70%), $9.12 (-18%), $17.92 and $8.04. No raise is assumed, so the engine's rule on pricing new shares does not apply and the figure after costs is the same with or without it. Not taken: charging the cost to the five-year limit (2031.9) in place of 2031.2, because every line here ends by 2031.2 and the tracker stops the charge where the business it credits ends ($7.87 after costs); 21.44M diluted shares, because it raises the value, the reviewer's confidence was below medium and the strikes of the January 2026 grants are unknown ($19.12, $9.18 after costs); and a lower yearly cost (the commercial reviewer's range is $55M to $61M), because the higher figure is the cautious one ($9.93 after costs at $56M). New since the draft: nothing filed after the Form 8-K of 18 Nov 2026 (the SEC's filing list read on 9 Dec 2026); the European Central Bank's rate of 25 Nov 2026 is $1.0935, within 5% of the draft's $1.09, so Europe's run-rate input stays at $38M. Checked again when the changes were applied: the 10-Q's note on commitments and contingencies (the $6.3M provision, not tied to a matter; the Hikma settlement of 13 Oct 2026 expensed in the second quarter with no statement of payment; the antitrust facts); the Form 8-K on the 2026 meeting (allotment, the share plan, the waiver of pre-emption rights and electronic notice failed); the appeal board's decision T 1956/23 (application 17206714.2, the cardiovascular-risk method title, patent revoked after the proprietor withdrew the text; the page gives no patent number); the third-quarter release (US revenue $28.5M against $40.9M, the 55% across the partner network, the 29% partner-market product revenue, the profit described as the first in over two years); Recordati's release of 10 Nov 2026 (EUR 22.854M in nine months, no 2027 target for the drug); the European Central Bank's reference rates; and, in the 10-K, the UK approval announced on 22 Apr 2021 and Edding's Phase 3 topline in November 2020. Not re-checked: the royalty rate and milestone thresholds in the Recordati agreement (redacted); US net price per prescription and the share of prescriptions written for very high triglycerides, so the effect of the new injectable drugs for that use could not be sized; whether anyone has opposed the 2039 European patent; the strikes of the January 2026 options; what the $6.3M provision is for in the filing's own words; whether the 2024 court step created distributable reserves; the timing of Arrowhead's drug; the third-quarter call, read only in a published transcript.",
+ "valueCase": {
+  "whyCheap": "The shares trade below cash. At $11.15 the market cap is $235M against $323.4M of cash, no borrowings and a $6.3M litigation provision taken as debt, so the market gives the business around the net cash of $317M a value of minus $82M: it expects that business to use cash, or doubts the cash will reach shareholders. The model values the three sales streams at $93M (US $46M, Europe $25M, partner markets $21M), which with the net cash gives $19.00 per diluted share, 70% above the price; but those streams must carry about $61M a year of general, administrative, research and listing cost, worth $213M to 2031, and after it the value is $9.12, 18% below the price. On the model the market's minus $82M is close to the cost of running the business on its present scale.",
+  "marketFears": [
+   "US revenue falling about 30% a year on net price, with branded prescriptions now down too and the insurers' exclusive contracts not yet confirmed for 2027",
+   "Amarin keeps only about 14% of what Recordati sells in Europe, so European growth adds little",
+   "Corporate cost of about $60M a year against shrinking profits",
+   "The cash spent on an acquisition rather than returned",
+   "Antitrust damages and unused-supply charges",
+   "Return of capital constrained by English company law and an unfavourable shareholder vote history"
+  ],
+  "closesGap": [
+   {
+    "event": "Recordati's 2026 results and its 2027 target for VAZKEPA (estimated)",
+    "date": "2027-02-17"
+   },
+   {
+    "event": "Amarin's 2026 results: US revenue, year-end cash, cost and review update (estimated)",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "Outcome of the strategic review (no timetable; my estimate)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "First-quarter 2027 results (estimated)",
+    "date": "2027-04-28"
+   },
+   {
+    "event": "Annual general meeting: any return-of-capital or share resolutions (estimated)",
+    "date": "2027-05-13"
+   }
+  ],
+  "trapRisks": [
+   "The review ends in a purchase of another business with the cash; nothing in this model values that.",
+   "Corporate cost is not cut as US sales fall: at $75M a year the value after costs is $6.85 a share.",
+   "US sales fall faster than modelled (to nothing by 2029: $17.91 a share, $8.03 after costs) and the margin shrinks with them.",
+   "A charge for unused supply or damages in the antitrust suits by Dr. Reddy's, Teva and Apotex reduces the cash; the filings give no trial date and no estimate of exposure for the suits.",
+   "On a closure, cash and receivables less every liability, the firm purchase commitments and an assumed $40M closing cost come to about $7.69 a share, and $3.24 if the $96.0M of contingent purchases also fell due (arithmetic on the balance sheet, not a forecast)."
+  ],
+  "financing": "Cash, equivalents and short-term investments were $323.4M at 30 Sep 2026 with no borrowings (a $6.3M litigation provision is counted as debt); the company guides to about $330M at the end of 2026 and has had positive operating cash flow for four quarters ($22.2M in the first nine months of 2026). No raise is expected. At the 2025 meeting shareholders gave the board authority to allot shares but refused the waiver of pre-emption rights; at the 2026 meeting they refused both, so the company cannot sell shares for cash without a new vote, and future staff awards are expected to be paid in cash. A $50M buyback authority to the second quarter of 2029 is unused.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $410M, or $19.00 per diluted depositary share (21.58M), against the $11.15 price, +70%; but after the corporate cost the streams must carry ($61M a year to 2031.2, present value $213M, no raise) it is $9.12, -18%, and the stress test after costs gives $8.04 (-28%). The tracker decides the read after costs, and after costs the shares are not below the model. The streams ($93M) cover less than half the cost of running the company at its Q3 scale, so the discount to cash looks like the market charging for that cost and for the doubt that the cash will be returned, not a mispricing. The value after costs reaches the price only if the yearly cost falls to about $48M; even with US sales held flat it is $10.96, just below. A sale or return of the cash by the strategic review would decide it either way, and none is announced."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "icosapent ethyl (VASCEPA in the US, VAZKEPA in Europe)",
+  "reason": "One medicine with no US exclusivity left: nine generic copies hold about 53% of US prescriptions and US revenue fell 30% year on year in Q3 2026. The growing market is Europe, where it belongs to Recordati and Amarin keeps about 14% of sales, with regulatory protection to March 2031 and a patent to 2039 that is untested, while the 2033 patent was very probably the one revoked on appeal in 2025. Partner markets are small and Canada's data protection ends in 2027. There is no pipeline: the bowel cancer trial missed its primary endpoint and the Mochida research is undescribed. Graded Short-lived, the tracker's grade for a brand in erosion whose growing market belongs to a partner.",
+  "exclusivityThrough": "2031",
+  "threats": [
+   "US net price keeps falling about 30% a year against nine generic makers",
+   "European generics from March 2031 if the 2039 patent does not hold",
+   "Corporate cost and possible deals use the cash before it reaches shareholders"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Short-lived by both reviewers: Europe's protection ends in March 2031, the US line is shrinking under nine generic makers and the growing market belongs to Recordati. The check identified the patent revoked on appeal in 2025 as very probably the June 2033 one and noted that the 2039 patent, untested, would bite harder in Europe than the US patents did because the European label has only the heart-risk use."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 61,
+  "annualBasis": "Where each cost sits: the cost of goods and US selling cost (about $12M a year, including payroll) are in the lines' margins; everything else (general and administrative cost, research including the EMT2 support and the Mochida option, regulatory fees, the cost of being listed) is here. Worked out by the tracker's rule for companies with drugs on the market (README, \"Stress test and value after costs\"), as for Innoviva and Vanda. Q3 2026, with no restructuring or litigation charge in the quarter: operating loss $2.4M, -$9.4M a year. At today's sales the model credits $41M a year of pre-tax profit (US $114M x 25% = $28.5M, Europe $38M x 14% = $5.3M, partner receipts $17M x 40% = $6.8M) and charges no development, so the gap is $41M + $9.4M = about $50.4M a year. (The same figure from the cost side: Q3 operating cost outside selling was $15.5M, $62M a year, less the $11M a year by which the model's margins credit less than the business earned in Q3.) Followed along the model's sales with the cost base flat, the gap grows by the 15-point difference between the US gross margin (about 40%, taking cost per unit to keep falling as it did in the past year) and the line's 25% on each dollar of US sales lost: $53.6M in 2027, $56.7M in 2028, $59.9M in 2029, $63.0M in 2030. With the $74M cost base growing 3% a year: $55.8M, $61.2M, $66.8M and $72.3M. Present values to 2031.2 are $203M and $222M; the level amount with the midpoint ($212M) is about $61M a year. It includes $5.5M a year of stock compensation (Q3 $1.4M); without it the figure is about $55M and the value after costs $10.09, but after the 2026 vote the company expects to pay future awards in cash, so the cash cost will not be lower. The company guided to further cost cuts in the fourth quarter of 2026 but did not size them, which is the main reason the figure could prove high; it gives no 2027 figure. The commercial reviewer's range is $55M to $61M (cash cost outside selling was about $56M a year in the third quarter); the higher figure is kept as the cautious one, and at $56M the value after costs would be $9.93. Reconciliation: in the model's first full year (2027) the lines earn about $37M before tax against $61M of cost, a loss of about $24M, close to MarketScreener's consensus EBIT for 2027 of -$25.4M; the company reports about break-even (Q3 net income $0.2M after $2.4M of interest income, which the model does not credit because the cash is counted at face value) and $22.2M of operating cash flow in nine months, more than its profit because stock pay is not cash and, on my reading, because inventory bought under earlier supply contracts is being drawn down. The $70M a year of restructuring savings is complete and already in the Q3 costs.",
+  "untilYear": 2031.2,
+  "untilBasis": "The tracker's rule for marketed companies: charged until the gap closes, or to the end of exclusivity of the largest marketed line, for five years at most. On the model the gap never closes. The largest line, US VASCEPA, has no exclusivity left and is modelled to reach its floor at the start of 2031; the last protection of any line is Europe's regulatory protection in March 2031. So the cost is charged to 2031.2, inside the five-year limit. The second check considered charging it to that limit (2031.9), since the largest line has no exclusivity left and the rule then names no date, and did not: every line here ends by 2031.2, and charging the cost of a business the model no longer credits would count it twice over; the tracker stops the charge at the end of the lead product's protection with the gap still open at Acadia and Innoviva. At 2031.9 the value after costs would be $7.87. After that the remaining streams are small and are assumed to be run at a cost they can bear, sold or wound up.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Cash schedule: $323.4M at 30 Sep 2026; on the model the lines earn about $37M, $34M, $31M and $21M before tax in 2027 to 2030 against $61M a year of cost, a shortfall of about $120M to $140M by 2031 before interest income and working capital, leaving about $180M or more; the company itself reports positive operating cash flow and guides to about $330M at the end of 2026. Shareholders also refused the authority to allot shares in May 2026 (it had passed in 2025), so a sale of shares would need a new vote. Nothing is added to the share count, so the engine's rule on the price of new shares does not apply and the value after costs is the same with or without it.",
+  "_checkNote": "The second check kept $61M a year to 2031.2 with no raise. It added that the fourth-quarter cost cuts are guided but not sized and that the commercial reviewer's range is $55M to $61M ($9.93 after costs at $56M); it did not take the charge to the five-year limit (2031.9, $7.87), because every line ends by 2031.2. The $6.3M litigation provision is counted as debt, not here, since this block leaves litigation charges out."
+ }
+}

@@ -1,0 +1,1027 @@
+{
+ "ticker": "ORKA",
+ "name": "Oruka Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Menlo Park, California",
+ "website": "https://www.orukatx.com",
+ "status": "independent",
+ "statusNote": "No acquisition approach, merger, tender offer, strategic review or activist found in the filings read or in the SEC filing list to 9 Dec 2026; no 8-K has been filed since the EVERLAST-B results 8-K of 26 Oct 2026. The company became public in August 2024 through a reverse merger with ARCA biopharma. Fairmount Funds holds 19.5% (13D/A, 1 Jul 2026, counting its convertible preferred). A change of control would end the Paragon licence's bowel-disease dosing restrictions on 1 Jun 2028 rather than 2030 for monotherapy.",
+ "profile": "clinical_stage",
+ "oneLiner": "Oruka develops long-acting antibodies for psoriasis from Paragon Therapeutics: ORKA-001, an IL-23p19 antibody, cleared the skin completely in 61% to 64% of patients at Week 16 in two placebo-controlled Phase 2 trials after two doses, and a Phase 3 is planned for the first half of 2027; ORKA-002, an IL-17A/F antibody, reports its first psoriasis results in the first quarter of 2027.",
+ "whyOnList": "Researched on request on 9 Dec 2026. The first pass added Oruka on 8 Dec 2026 (the screener files it outside the drug categories) with a quick model value of $29.30; that figure is not used here. At $106.01 the market value is $8.63B on 81.40M basic-equivalent shares, $7.42B above $1.21B of cash, for a drug with two positive Phase 2 trials and no Phase 3. The model values the drugs at $538M and the shares at $19.75 (-81% against the price), or $13.46 after overhead and the raise the plan needs ($12.77 with no raise). On these inputs the price needs ORKA-001 peak sales of about $21.8B at 45% odds, or about $9.8B with approval certain, against the $2.0B modelled. It is on the tracker's New mechanisms list for ORKA-001.",
+ "therapeuticAreas": [
+  "Immunology",
+  "Dermatology"
+ ],
+ "market": {
+  "price": 106.01,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 8629.6,
+  "sharesBasicM": 81.4,
+  "sharesDilutedM": 88.34,
+  "sharesNote": "Basic-equivalent: 67,822,359 common shares at 31 Oct 2026 (10-Q cover; no later count found in the SEC filing list to 9 Dec 2026) + 5,706,188 pre-funded warrants at 30 Sep 2026 (exercise $0.001 to $0.01) + 94,497 Series B non-voting convertible preferred at about 83.3332:1 = 7,874,739 common = 81,403,286; $106.01 x 81.40M = $8,630M. The common count is a month later than the preferred and warrant counts, so up to 594,787 shares (the rise in common from 30 Sep to 31 Oct, source not stated, and the 10-Q has no subsequent-events note to explain it) may be counted twice if they came from conversions or warrant exercises. If any did, the count is too high by up to 0.6M shares (0.7%); it is kept, which is the cautious side. Diluted by the treasury-stock method at $106.01: 5,204,408 options at a weighted $23.12 (proceeds $120.3M buy back 1,135,043, net 4,069,365) + 2,467,590 employee warrants at $7.80 (net 2,286,030) + 577,850 restricted stock units in full = 88,336,531 (about 88.34M; $9,365M at the price). The 458,486 restricted stock awards are taken to be within issued common (not confirmed). No performance units or convertible debt. The option average nets options above and below the price; no breakdown by exercise price was found. At the mean analyst target of $156.17 the diluted count is 88,759,409. Not ADSs. Not counted: $500M of at-the-market capacity unused at 30 Sep 2026; any sales after that date were not found.",
+  "cashUSDm": 1206.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings at 30 Sep 2026 (reported); a 2024 related-party note was converted into equity in 2024. Total liabilities $33.9M: payables $14.4M, accruals $16.5M, operating leases $2.9M (left out by the tracker's definition). No royalty financing, deferred revenue or contingent consideration. Owed but not on the balance sheet: Paragon milestones of up to $15.0M on ORKA-001, $15.0M on ORKA-002 and $22.0M on ORKA-003; Halozyme milestones of up to $21.5M (development and regulatory) and $150.0M (sales); royalties to Paragon, Halozyme and possibly WuXi. Each is charged once: Paragon's and Halozyme's development and regulatory milestones on modelled drugs are in the lines' remaining cost, and Halozyme's sales milestones in ORKA-001's margin.",
+  "quarterlyOpexUSDm": 62.1,
+  "runwayGuidance": "Q2 2026 release (10 Aug 2026): cash expected to fund operations through an anticipated BLA filing for ORKA-001, with continued ORKA-002 development; no year given. The Q1 2026 release said the same of the April offering's proceeds. The Q3 2026 10-Q (9 Nov 2026) says only at least twelve months and has no subsequent-events note; the Q3 release gives no runway sentence. No dollar guidance for spending; the 10-Q says costs will continue to increase significantly. Operating cash use was $101.0M in the nine months to 30 Sep 2026 ($44.3M in Q3) and $88.2M in 2025.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 156.17,
+  "analystRatingSummary": "13 analysts (S&P Global data on stockanalysis.com, updated 2 Dec 2026): 11 Strong Buy, 2 Buy; mean target $156.17, median $155.50, range $117 to $200. Latest: H.C. Wainwright $120 (2 Dec 2026), LifeSci Capital $189 (25 Nov), UBS $130, Piper Sandler $180 and Guggenheim $200 (10 Nov). Other aggregators show $146.89 to $156.17 (unverified)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax: federal operating losses of $28.2M (no expiry, 80% limit), state losses of $7.5M, federal research credits of $6.7M and state credits of $0.5M at 31 Dec 2025, with no Section 382 study; the tracker taxes all profit at 21% and does not value tax losses or credits. No platform value: the Paragon relationship and the Halozyme formulation licence are counted only through the drugs. Not valued for lack of a basis: ORKA-004 (long-acting TL1A antibody, entering the clinic in 4Q 2026), ORKA-003 (target undisclosed, licensed August 2026), the sequential regimen ORKA-021 (in the 10-K, absent from the August and November 2026 releases), ORKA-001 in bowel disease (no trial; dosing barred until June 2028 in combination and June 2030 alone) and the unnamed second Hypercon target; their cost is in the spending figure. No partner payments are contracted to Oruka. Interest income ($12.2M in Q3 2026) is not counted, as in the other records.",
+ "thesis": {
+  "bull": [
+   "Two placebo-controlled trials agree: complete clearance (PASI 100) at Week 16 in 40 of 63 patients against 1 of 21 on placebo in EVERLAST-A, and in 61% at the same 600 mg dose against 0% in the separate 187-patient EVERLAST-B, with a dose response (43%, 44%, 61%).",
+   "Responses deepened with no further dose: PASI 100 rose to 71% at Week 28 after injections at Weeks 0 and 4 only, and one 600 mg dose kept drug levels above effective troughs for a year in Phase 1 (half-life about 100 days).",
+   "Across trials, complete clearance is above the class leader's: ORKA-001's 61% to 64% at Week 16 against 36%, 51% and 47% for Skyrizi in the three trials in its US label, 10 to 28 points higher, in trials that enrolled different patients years apart.",
+   "No serious adverse event was judged related to the drug in the 271 patients randomized (203 of them given ORKA-001 in the placebo-controlled periods); discontinuation for adverse events was 1% in EVERLAST-B.",
+   "$1.21B of cash, no debt and a guided runway through a BLA filing; a second long-acting antibody (ORKA-002, IL-17A/F) reports in 1Q 2027, and AbbVie paid about $10.9B in 2026 for Apogee, another company built on Paragon antibodies."
+  ],
+  "bear": [
+   "The market value is $8.63B for drugs with no Phase 3, no agreed design and no data beyond Week 28; the claim of dosing once or twice a year rests on drug levels, not on a response held for a year.",
+   "The arms hold 46 to 63 patients, so each rate has an interval of about 12 to 14 points either way, and the comparison with Skyrizi is across trials years apart in different patients.",
+   "It would launch about 2031 as the fourth IL-23p19 antibody, after oral Icotyde, oral TYK2 drugs with copies of Stelara already on the market, and with copies of Skyrizi and Tremfya likely between about 2032 and 2035, during its ramp to peak.",
+   "Skyrizi's $17.6B includes psoriatic arthritis and bowel disease, which ORKA-001 cannot enter before 2028 to 2030 and has no trial for; Sotyktu sold $291M in its third full year.",
+   "A single contract manufacturer, a formulation licensed only in May 2026, royalties to three licensors, and a first launch by a company that has never sold a drug."
+  ],
+  "keyDebate": "Is ORKA-001 a better and less frequent IL-23 antibody that wins a modest share of a crowded market (about $2.0B at peak on the checked estimate), or a new standard that takes a large share of the class and the patients Skyrizi and Tremfya now hold ($7B or more)? On this model the price needs peak sales of about $21.8B at 45% odds of approval, or about $9.8B with approval certain."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-20",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "December 2026",
+   "certainty": "guided",
+   "event": "EVERLAST-A 52-week data for ORKA-001: durability after two doses and the first look at maintenance after the Week 28 re-randomization (guided for December 2026 in the 26 Oct and 9 Nov 2026 releases; not out on 9 Dec 2026)",
+   "assetId": "orka-001-plaque-psoriasis",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Week 28 PASI 100 responders who were re-randomized hold complete clearance to Week 52 in most cases (my threshold: about 70% or more still at PASI 100, and PASI 90 in about 85% or more), including those given no further dose; no new safety finding. This tests the once- or twice-yearly dosing claim, and so the share in the peak, more than the chance of approval.",
+   "sourceUrl": "https://biospace.com/press-releases/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "4Q 2026",
+   "certainty": "guided",
+   "event": "ORKA-004, a long-acting TL1A antibody, enters its first clinical trial (no line in the model)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "First dosing announced and a trial registered, with combination studies with ORKA-001 or ORKA-002 still planned for 2027.",
+   "sourceUrl": "https://biospace.com/press-releases/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "1Q 2027",
+   "certainty": "guided",
+   "event": "ORCA-SURGE Week 16 data: the first patient results for ORKA-002 (171 patients with psoriasis, three doses against placebo)",
+   "assetId": "orka-002-plaque-psoriasis",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "PASI 100 of about 55% or more at the top dose with a clear dose response, oral candidiasis no more frequent than in Bimzelx's trials and no mood signal.",
+   "sourceUrl": "https://biospace.com/press-releases/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "1Q 2027 (rival; from the market file)",
+   "certainty": "estimated",
+   "event": "FDA decision on Takeda's oral TYK2 inhibitor zasocitinib in plaque psoriasis (priority review)",
+   "assetId": "orka-001-plaque-psoriasis",
+   "type": "Competitor",
+   "importance": "low",
+   "winLooksLike": "For Oruka, a label and price that leave injectable antibodies the choice for patients who want complete clearance; an approval is expected and is already in the share assumed.",
+   "sourceUrl": "https://www.hcplive.com/view/fda-priority-review-granted-zasocitinib-moderate-severe-psoriasis"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "1Q 2027 (rival; Incyte's expectation)",
+   "certainty": "estimated",
+   "event": "FDA decision on Incyte's oral JAK1 inhibitor povorcitinib in hidradenitis suppurativa (approved in the EU on 16 Nov 2026)",
+   "assetId": "orka-002-hidradenitis-suppurativa",
+   "type": "Competitor",
+   "importance": "low",
+   "winLooksLike": "For Oruka, a label with JAK warnings that keeps biologics first after adalimumab.",
+   "sourceUrl": "https://www.managedhealthcareexecutive.com/view/povorcitinib-hidradenitis-suppurativa-approval"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027, pending regulators",
+   "certainty": "guided",
+   "event": "ORKA-001 Phase 3 start in moderate-to-severe psoriasis at 600 mg, after talks with regulators (design, size, comparator and maintenance interval not yet disclosed; not a decisive event)",
+   "assetId": "orka-001-plaque-psoriasis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "First patient dosed by June 2027 with a design the company says the FDA agreed: two placebo-controlled trials on PASI 90 and IGA 0/1 or PASI 100, maintenance once or twice a year, about 1,200 to 2,000 patients, so a BLA about the end of 2029 stays possible.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/907654/000121390026112281/ea030959401ex99-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Phase 2 combination studies of ORKA-004 with ORKA-001 or ORKA-002 begin",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Started in 2027 without slowing the ORKA-001 Phase 3; the cost is in the spending figure.",
+   "sourceUrl": "https://biospace.com/press-releases/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027",
+   "certainty": "guided",
+   "event": "EVERLAST-B 52-week data, including the 1:1 re-randomization of Week 28 responders to 600 mg once a year or placebo",
+   "assetId": "orka-001-plaque-psoriasis",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Complete clearance held to Week 52 in clearly more patients on once-yearly 600 mg than on placebo, which would support a once-yearly label in Phase 3.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/907654/000121390026112281/ea030959401ex99-1.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (rival; my estimate from the BLA acceptance)",
+   "certainty": "estimated",
+   "event": "FDA decision on MoonLake's sonelokimab (IL-17A/F nanobody) in hidradenitis suppurativa; AbbVie's lutikizumab filings in hidradenitis are also expected in 2H 2027",
+   "assetId": "orka-002-hidradenitis-suppurativa",
+   "type": "Competitor",
+   "importance": "low",
+   "winLooksLike": "For Oruka, nothing to win: an approval is assumed in the share of the hidradenitis line.",
+   "sourceUrl": "https://www.biopharminternational.com/view/fda-accepts-moonlake-s-bla-for-its-tri-specific-nanobody-hidradenitis-suppurativa-treatment"
+  },
+  {
+   "date": "2028-05-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "May 2028 (rival; registry primary completion)",
+   "certainty": "estimated",
+   "event": "AbbVie's ABBV-547 Phase 1 in healthy volunteers and psoriasis completes (NCT07232004; that this is the long-acting IL-23p19 antibody named in Oruka's 10-K is an inference, the registry does not state the target)",
+   "assetId": "orka-001-plaque-psoriasis",
+   "type": "Competitor",
+   "importance": "low",
+   "winLooksLike": "For Oruka, a slower or less durable profile than ORKA-001's, keeping it about three years ahead of the largest seller in the class.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07232004"
+  },
+  {
+   "date": "2028-11-30",
+   "windowEnd": "2029-03-31",
+   "dateLabel": "About the end of 2028 (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "ORKA-001 Phase 3 topline at Week 16: the decisive event for the lead drug",
+   "assetId": "orka-001-plaque-psoriasis",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Both pivotal trials meet their primary endpoints with PASI 100 near the Phase 2's 60% and no safety signal, and the maintenance arms hold through Week 52.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/907654/000121390026112281/ea030959401ex99-1.htm"
+  },
+  {
+   "date": "2028-12-15",
+   "windowEnd": "2029-03-31",
+   "dateLabel": "About the end of 2028 (my estimate from the registry's October 2028 primary completion)",
+   "certainty": "estimated",
+   "event": "ORCA-SPLASH Week 16 data for ORKA-002 in hidradenitis suppurativa",
+   "assetId": "orka-002-hidradenitis-suppurativa",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "HiSCR75 at least 15 points above placebo with candidiasis in line with the class. The rival sonelokimab cleared that bar in one of its two Phase 3 trials and not the other (MoonLake release, 28 Sep 2025).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07783542"
+  }
+ ],
+ "assets": [
+  {
+   "id": "orka-001-plaque-psoriasis",
+   "drug": "ORKA-001",
+   "brand": "none yet",
+   "codes": "ORKA-001",
+   "indication": "Moderate-to-severe plaque psoriasis in adults",
+   "modality": "antibody",
+   "target": "IL-23p19",
+   "mechanism": "Monoclonal antibody against the p19 subunit of interleukin-23, the target of Skyrizi, Tremfya and Ilumya, engineered for a long half-life (about 100 days in healthy volunteers). Injected under the skin; the company aims at a maintenance dose once or twice a year.",
+   "stage": "Phase 2",
+   "stageDetail": "Two randomized, placebo-controlled Phase 2 trials have read out at Week 16: EVERLAST-A (Phase 2a, 84 patients, 600 mg at Weeks 0 and 4; 27 Apr 2026, Week 28 update 23 Sep 2026) and EVERLAST-B (Phase 2b, 187 patients, three doses; 26 Oct 2026). An open-label extension (NCT07449702, 240 patients, to 2030) is enrolling by invitation. EVERLAST-A 52-week data are guided for December 2026 and were not out on 9 Dec 2026. A Phase 3 at 600 mg is planned for the first half of 2027 'pending' talks with regulators; its design, size, comparator and maintenance interval are not disclosed and nothing has been agreed with the FDA. No BLA date is given; the company says only that cash lasts through an anticipated BLA filing.",
+   "designations": "None found in the 10-K, the 10-Q or the 2026 releases. Psoriasis is not an orphan disease.",
+   "rights": "Exclusive worldwide licence from Paragon Therapeutics (17 Dec 2024), widened on 29 May 2026 to all uses with inflammatory bowel disease dosing barred until 1 Jun 2028 in combination and 1 Jun 2030 alone. Owed to Paragon: up to $22.0M of milestones ($7.0M paid, $15.0M left) and a low single-digit royalty. Halozyme Hypercon formulation licence (May 2026, IL-23p19 in psoriatic disease): $5.0M paid, up to $21.5M of development and regulatory and $150.0M of sales milestones, and a mid single-digit royalty on products that use it. WuXi Biologics cell line: under 1% royalty if a maker other than WuXi produces the commercial drug substance. No partner in any territory; one contract manufacturer is the sole source.",
+   "econType": "owned",
+   "netMarginPct": 38,
+   "econNote": "My estimate. United States about 80% of end-market sales, sold by Oruka itself (it appointed a chief commercial officer in August 2026): per 100 of US sales, cost of goods about 8 (1.2 g of antibody a year at 600 mg twice yearly, plus the formulation), selling, marketing and access about 32 against AbbVie, Johnson & Johnson, UCB and Lilly in dermatology (Arcutis carries 28 at about $1.5B of sales in this tracker; a later entrant pays more), medical affairs and post-approval studies about 7: 53 before what is owed. Owed: Paragon low single-digit royalty, taken as 2.5; Halozyme mid single-digit royalty, taken as 5, on the assumption that the launched product uses Hypercon (not stated by the company; if it does not, the margin would be about 4 points higher on the blend, $20.67 a share); Halozyme sales milestones of up to $150M, about 0.5 of sales spread over the drug's life; WuXi under 1%, taken as 0.5 on the assumption that a second maker is added. 53 - 8.5 = 44.5 in the US. Outside the US about 20%, licensed to a partner (none exists; Oruka has no plan stated) at about 20% of the partner's sales, less the same 8.5 points owed = 11.5. Blend 0.8 x 44.5 + 0.2 x 11.5 = 37.9, rounded to 38. Against the tracker's self-sold lines in the field: MoonLake 42 (after a 13% royalty), Nektar 35, Alumis 30 (with a partner abroad). Paragon's $15.0M of milestones and Halozyme's $21.5M of development milestones are in the remaining cost and Halozyme's sales milestones in this margin, so each is charged once.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "My estimate, cut from $2.5B to $2.0B by the second check on 9 Dec 2026, built from patients, price and time and then set against real sales. Patients: 3.0% of US adults have psoriasis, about 7.55M (NHANES 2011-2014 on 2020 census data); the company says a quarter to a half have moderate or severe disease, and a 2011-2012 claims projection counted 1.7M insured US patients with moderate-to-severe psoriasis, of whom only 346,000 were on treatment. That count is too old to use alone, so I take about 2.0M moderate-to-severe US patients by the mid-2030s, the low end of the company's range, and about 40% of them, about 800,000 patient-years, on a biologic or a targeted oral drug in the peak year (my estimate; the commercial reviewer, working before he read the record, put it at 0.8M to 1.0M). The tracker's own psoriasis record (Alumis) uses a market of roughly $12B a year worldwide for advanced systemic psoriasis drugs, unsourced, which looks low beside the company's figure of about $28B of psoriasis drug sales in 2024 and about $40B by 2032 (10-K) and beside Skyrizi and Tremfya alone selling $22.7B in 2025 across all their uses. Price: the market file found no list or net prices except Tremfya at about $87,000 a year (Optum, March 2026). I assume about 40% of list after rebates, about $35,000 a patient-year, and $33,000 for ORKA-001 as the fourth antibody of its kind buying formulary places, held flat to the peak year. Dosing once or twice a year need not lower that per-year price (the commercial reviewer agrees), so the cut is in the share, not the price. Copies of the leaders: Skyrizi's US reference-product exclusivity runs to April 2031 (12 years from its April 2019 approval) and AbbVie expected its US composition patent to expire in 2033 (10-K for 2020); Tremfya's exclusivity runs to July 2029 and its patents are put at 2032 and 2037 by a secondary patent database. No settlement was found for either. So copies of both probably arrive between about 2032 and 2035, inside ORKA-001's 2031 to 2037 ramp; Stelara's US sales fell 70% in the first nine months of 2026, its second year of copies (J&J Q3 2026 supplement). Share: about 6% of US treated patient-years at peak, about 48,000, in place of the first draft's 7.5%, as the fourth IL-23p19 antibody, launched about 12 years after Skyrizi, into a class whose prices copies will be cutting, against oral Icotyde (approved March 2026), oral TYK2 drugs (zasocitinib due 1Q 2027, envudeucitinib filing) and the IL-17 class; the order of entry is counted here and not again in the odds. For scale, the commercial reviewer puts Bimzelx, a strong recent entrant, at about 3.5% of US treated patients in its fifth year (his conversion of its about EUR 1.2B of worldwide psoriasis sales; the conversion is not sourced). US: 48,000 x $33,000 = about $1.6B. Outside the US: no partner and no plan stated; Europe and Japan at partner prices add about a quarter of US sales (Skyrizi's sales outside the US were 13% of its total in 2025, Tremfya's 32%) = about $0.4B. Total about $2.0B in the peak year, about 2037; the commercial reviewer's own estimate was about $1.9B (5% of 0.8M to 1.0M patients at $33,000, plus 30% outside the US). The first draft's build (7.5%, $2.5B) is the higher case: $21.93 a share, $15.57 after costs. Check against real sales: Skyrizi sold $17.6B in 2025 and Tremfya $5.2B, but both include psoriatic arthritis and bowel disease, which ORKA-001 cannot enter before 2028 to 2030 under its licence and has no trial for; Bimzelx sold about EUR 1.2B in psoriasis in its fifth year (53% of EUR 2.23B); Taltz sells $3.6B across uses after nine years; Sotyktu, an oral with modest efficacy, sold $291M in its third full year, the reminder that a new psoriasis drug is not guaranteed a share. Range (the commercial reviewer's): about $0.9B ($14.96 a share; a fourth entrant with no dosing advantage once the 52-week data are in) to about $3.5B ($26.29; a larger share on clearly better clearance and once-yearly dosing). Published: Guggenheim about $7B worldwide (26 Oct 2026, secondary); BTIG $10.4B, Jefferies $5B to $10B, Barclays about $7B and TD Cowen above $10B were seen only in search summaries and are unverified. I treat about $7B as the bull case, not an input; the quick first-pass model's $4.0B was a fraction of sales that include bowel disease.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Twelve years of US reference-product exclusivity from a first licence assumed at the end of 2030, so about the end of 2042 (2043.0 in the model). The 10-K expects certain patent rights to expire in 2045 before adjustment or extension, but does not say whether any patent has issued and the fact files could not confirm one; the tracker does not count ungranted patents or term extensions. The twelve-year date was confirmed by the second check; no issued patent was found. With 2045 counted on every line the value would be $20.57 a share. Medicare can select a biologic 11 years after licence, about the end of 2041, with a negotiated price about two years later, so the price would apply at or just after the modelled end of exclusivity and is not charged. With exclusivity two years shorter on every line the value is $18.72 a share. Timeline (my estimates, nothing agreed with the FDA): Phase 3 start mid-2027 (guided for the first half of 2027); enrolment about nine months, as both Phase 2 trials enrolled quickly; Week 16 primary endpoint about the end of 2028; maintenance data to Week 52, which a once- or twice-yearly label needs, about mid-2029; BLA about the end of 2029; a standard 12-month review to about the end of 2030; launch at the start of 2031. The 10-K's own general remark that first-in-human to BLA in psoriasis could take as little as six to seven years (first dosing was December 2024) points to a filing about the end of 2030 or later, so 2031 is not cautious.",
+   "remainingDevCostUSDm": 360,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 15,
+   "posRationale": "Base 15, the start the tracker's immunology lines use in Phase 2 (Abivax in Crohn's disease, Monte Rosa, Nektar, TG Therapeutics). The daily rule lifts a line about halfway to the Phase 3 rate (58 in these records) after a good controlled Phase 2: about 37. Up, 8 points: the target is proven by three approved antibodies of the same kind in this disease; the primary endpoint (PASI 100 at Week 16) is the registration endpoint, and two placebo-controlled trials agree (63.5% against 1 of 21 on placebo, and 61% at the same dose against 0% in a second trial run at sites that mostly did not overlap, with a dose response); no serious event was judged related to the drug in the 271 patients randomized. Down, held within the 8: no safety data beyond Week 28 at this exposure and no data at all on a once-yearly schedule; a Phase 3 design not yet agreed with the FDA; a single contract manufacturer; and a formulation (Hypercon) licensed only in May 2026, which may need bridging if Phase 3 or the launch uses it. Result 45. The next decisive event is the Phase 3 topline (both pivotal trials meeting their primary endpoints with no safety signal), which I put at 55%; approval after a positive Phase 3 at about 82% (45 / 55), just below the tracker's 85 to 92 after a positive pivotal readout because this would be the company's first filing with a sole-source maker. Peers: Alumis's envudeucitinib in psoriasis is at 85 with two positive Phase 3 trials and MoonLake's sonelokimab in psoriatic arthritis at 70 with one; ORKA-001 sits 40 and 25 points below them because it has no Phase 3, no agreed design and no long-term safety. Against Phase 2 peers it sits well above Nektar's alopecia line (27) and Abivax in Crohn's disease (22), whose mechanisms are not validated in those diseases. EVERLAST-A's 52-week data (December 2026) and EVERLAST-B's (2H 2027) mainly test the dosing claim, and so the share in the peak, more than the odds. The second check's odds reviewer would put 70 / 55 here ($21.48 a share, $15.13 after costs), on his count that every antibody against IL-23 or IL-17 that entered Phase 3 in psoriasis met its endpoints and was approved. That count was not checked at a source in full, and two exceptions were found: Lilly's mirikizumab (IL-23p19) met its Phase 3 psoriasis endpoints in OASIS-2 in 2020 but Lilly said in April 2021 it would not file in psoriasis, citing a crowded market (BioSpace, secondary); and Abbott withdrew its EU application for briakinumab (IL-12/23) in psoriasis in January 2011, before the review was complete (EMA; the reason and the US filing were not confirmed). The draft's 45 / 55 is kept.",
+   "keyTrial": "EVERLAST-A (NCT07090330, Phase 2a): 84 patients randomized 3:1 to 600 mg at Weeks 0 and 4 or placebo, 26 sites in the US and Canada; primary PASI 100 at Week 16; PASI 100 responders re-randomized at Week 28 (2:1 per the 10-K) to follow the response off drug or with further dosing, to Week 52. EVERLAST-B (NCT07290569, Phase 2b): 187 patients randomized 1:1:1:1 to 37.5 mg once, 300 mg or 600 mg at Weeks 0 and 4, or placebo, 36 sites in the US, Canada, Germany and Spain; primary PASI 100 at Week 16; Week 28 responders re-randomized 1:1 to 600 mg once a year or placebo, others 300 mg every six months, to Week 100. Phase 1 (NCT06698939): 24 healthy volunteers, 300 to 1,200 mg, half-life about 100 days.",
+   "efficacy": "EVERLAST-A Week 16 (non-responder imputation): PASI 100 63.5% (40/63) against 1 of 21 on placebo; PASI 90 83%; IGA 0/1 84%. Week 28 with no dose after Week 4: PASI 100 71.4% (45/63), PASI 90 87.3%, IGA 0/1 84.1%; placebo patients switched to drug reached 40% PASI 100 twelve weeks after dosing. EVERLAST-B Week 16 (placebo, 37.5 mg, 300 mg, 600 mg; about 46 to 47 per arm): PASI 100 0%, 43%, 44%, 61% (600 mg p<0.0001); PASI 90 0%, 70%, 85%, 86%; IGA 0/1 0%, 74%, 85%, 86%; imputation not stated. With 46 to 63 patients per arm the 95% intervals are about plus or minus 12 to 14 points (my arithmetic). Phase 1: after one 600 mg dose, drug levels stayed well above effective trough levels for a full year with sustained IL-23 pathway inhibition.",
+   "safety": "EVERLAST-A to Week 16: no serious adverse events in either arm; any adverse event 51% on drug against 57% on placebo; upper respiratory infection 19% against 14%; no injection-site reactions. Weeks 16 to 28: two serious events (tibial fracture; prostate cancer in a patient with a raised PSA at baseline), neither judged related. EVERLAST-B to Week 16 (all ORKA-001, 140 patients, against placebo): any adverse event 49% against 43%; serious 2% against 4%, none judged related; stopped for an adverse event 1% against 2%; upper respiratory infection 14% against 9%; no injection-site reactions on drug. Anti-drug antibodies had no effect on drug levels, safety or efficacy. Class (Skyrizi label): hypersensitivity, infections, tuberculosis screening, liver injury in bowel disease induction. The company's own risk factor: a long half-life could prolong side effects.",
+   "evidenceGaps": "No data beyond Week 28 and none on a once-yearly maintenance dose; EVERLAST-A 52-week data guided for December 2026 and not out on 9 Dec 2026. PASI 75, imputation in EVERLAST-B and total adverse events from Week 16 to 28 not reported. No Phase 3 design, comparator, size or FDA agreement disclosed. Whether Phase 3 and the launch will use the Hypercon formulation is not stated. No head-to-head trial; the comparison with Skyrizi is across trials run years apart in different patients. The November 2026 corporate deck and the 8-K slide exhibits could not be read.",
+   "nextCatalyst": "EVERLAST-A 52-week data (guided December 2026); Phase 3 start (guided first half of 2027, pending regulators); EVERLAST-B 52-week data (guided second half of 2027); the decisive event is the Phase 3 topline, which I estimate for about the end of 2028.",
+   "competition": "Approved for the same patients: Skyrizi (risankizumab, AbbVie, 2019; $17.6B in 2025 across all uses), Tremfya (guselkumab, J&J; $5.2B in 2025, up 70% in 2026), Ilumya (tildrakizumab, Sun), Stelara and its biosimilars, the IL-17 antibodies Cosentyx (Medicare negotiated price from 2028), Taltz, Bimzelx and Siliq, TNF drugs and biosimilars, Otezla, Sotyktu and, since 18 Mar 2026, J&J's oral IL-23 receptor peptide Icotyde. Coming: Takeda's oral TYK2 zasocitinib (priority review, decision 1Q 2027), Alumis's envudeucitinib (filing guided 4Q 2026), Hansoh's HS-20137 (anti-IL-23, Phase 2 in China) and the long-acting IL-23p19 antibody AbbVie planned to take into Phase 1 in 2026, which may be ABBV-547 (NCT07232004, primary completion May 2028; the registry does not state its target). Across trials, the leading antibody's US label (Skyrizi, revised October 2026) gives complete clearance (PASI 100) at Week 16 of 36% (109 of 304), 51% (149 of 294) and 47% in its three psoriasis trials, and PASI 90 of 75%, 75% and 73%, against ORKA-001's 61% to 64% PASI 100 and 83% to 86% PASI 90: 10 to 28 points higher on PASI 100. Bimzelx reached PASI 90 of 91% (PASI 100 not in the abstract); Icotyde PASI 100 27%. These trials ran years apart in different patients and cannot be set side by side with confidence.",
+   "categoryName": "Plaque psoriasis",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Skyrizi (risankizumab), Tremfya (guselkumab), Ilumya (tildrakizumab), Bimzelx (bimekizumab), Cosentyx (secukinumab), Taltz (ixekizumab), Icotyde (icotrokinra), Sotyktu (deucravacitinib), zasocitinib (Takeda, filed), envudeucitinib (Alumis), ABBV-547 (AbbVie, Phase 1).",
+   "risks": [
+    "The 52-week data show clearance fading on once-yearly or no further dosing, which takes away the dosing claim and much of the share",
+    "The FDA asks for a larger or longer Phase 3, an active comparator or more long-term safety than assumed, delaying the launch beyond 2031",
+    "A sole-source contract manufacturer and a newly licensed formulation delay supply or need bridging studies",
+    "Biosimilars of Skyrizi or Tremfya, a long-acting IL-23 antibody from AbbVie and oral IL-23 and TYK2 drugs push net prices and share below the estimate",
+    "Copies of the leaders and Medicare or most-favoured-nation pricing lower the net price across the class before the peak year"
+   ],
+   "sources": [
+    {
+     "name": "EVERLAST-A Week 16 results press release (8-K exhibit 99.1)",
+     "date": "2026.04.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026047743/ea028778201ex99-1.htm"
+    },
+    {
+     "name": "EVERLAST-A Week 28 results press release (Finviz copy of the company release; secondary host)",
+     "date": "2026.09.23",
+     "url": "https://finviz.com/news/394587/oruka-therapeutics-announces-positive-week-28-data-for-orka-001-from-the-ongoing-everlast-a-trial-showing-deepening-of-responses-without-additional-dosing"
+    },
+    {
+     "name": "EVERLAST-B Week 16 results press release (8-K exhibit 99.1)",
+     "date": "2026.10.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026112281/ea030959401ex99-1.htm"
+    },
+    {
+     "name": "Oruka 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026117518/ea0304345-10q_oruka.htm"
+    },
+    {
+     "name": "Oruka 10-K for 2025",
+     "date": "2026.03.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026026929/ea0273300-10k_oruka.htm"
+    },
+    {
+     "name": "Oruka Q3 2026 results release (BioSpace copy of the company release; secondary host)",
+     "date": "2026.11.09",
+     "url": "https://biospace.com/press-releases/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "8-K: first amendment to the Paragon IL-23 licence (IBD field and dosing restrictions)",
+     "date": "2026.06.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026063481/ea0292876-8k_oruka.htm"
+    },
+    {
+     "name": "Halozyme and Oruka release: Hypercon licence for ORKA-001",
+     "date": "2026.05.06",
+     "url": "https://www.prnewswire.com/news-releases/halozyme-and-oruka-announce-global-collaboration-and-license-agreement-to-develop-orka-001-with-hypercon-technology-302763746.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07090330 (EVERLAST-A)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07090330"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07290569 (EVERLAST-B)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07290569"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07449702 (ORKA-001 open-label extension)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07449702"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06698939 (ORKA-001 Phase 1)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06698939"
+    },
+    {
+     "name": "Gordon et al., risankizumab UltIMMa-1 and UltIMMa-2, Lancet (PubMed)",
+     "date": "2018.08.25",
+     "url": "https://doi.org/10.1016/S0140-6736(18)31713-6"
+    },
+    {
+     "name": "Gordon et al., bimekizumab BE READY, Lancet (PubMed)",
+     "date": "2021.02.06",
+     "url": "https://doi.org/10.1016/S0140-6736(21)00126-4"
+    },
+    {
+     "name": "Bissonnette et al., icotrokinra ICONIC-LEAD, NEJM (PubMed)",
+     "date": "2025.11.06",
+     "url": "https://doi.org/10.1056/NEJMoa2504187"
+    },
+    {
+     "name": "Armstrong et al., US psoriasis prevalence (NHANES 2011-2014), JAMA Dermatol (PubMed)",
+     "date": "2021.08.01",
+     "url": "https://doi.org/10.1001/jamadermatol.2021.2007"
+    },
+    {
+     "name": "Armstrong et al., US moderate-to-severe psoriasis treatment patterns (claims 2011-2012), Clin Drug Investig (PubMed)",
+     "date": "2017.05.01",
+     "url": "https://doi.org/10.1007/s40261-017-0508-1"
+    },
+    {
+     "name": "AbbVie 2025 10-K, Skyrizi sales by year (XBRL R101)",
+     "date": "2026.02.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/R101.htm"
+    },
+    {
+     "name": "Johnson & Johnson 2025 10-K, Tremfya and Stelara sales (XBRL R109)",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/R109.htm"
+    },
+    {
+     "name": "Johnson & Johnson Q3 2026 sales supplement",
+     "date": "2026.10.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm"
+    },
+    {
+     "name": "Bristol Myers Squibb 2025 10-K, Sotyktu sales (XBRL R58)",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/R58.htm"
+    },
+    {
+     "name": "Investing.com: UCB 2025 results, Bimzelx sales and indication mix (secondary)",
+     "date": "2026.02.26",
+     "url": "https://www.investing.com/news/earnings/ucb-sa-fy25-ebitda-jumps-on-bimzelx-surge-margin-hit-by-oneoffs-4526565"
+    },
+    {
+     "name": "Optum Notable New Drugs report, spring 2026 (Tremfya list price)",
+     "date": "2026.03.09",
+     "url": "https://business.optum.com/en/insights/notable-new-drugs-report-spring-2026.html"
+    },
+    {
+     "name": "KFF: key facts about Medicare drug price negotiation",
+     "date": "2026.03.11",
+     "url": "https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/"
+    },
+    {
+     "name": "Stocktwits: Guggenheim about $7B peak sales for ORKA-001; share move on EVERLAST-B (secondary)",
+     "date": "2026.10.26",
+     "url": "https://stocktwits.com/news-articles/markets/equity/oruka-psoriasis-treatment-could-generate-7-b-in-peak-sales-says-guggenheim-orka-stock-heads-for-best-day-in-over-4-months/cZU3E1hRByw"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07232004 (ABBV-547 Phase 1, target not stated)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07232004"
+    },
+    {
+     "name": "Skyrizi (risankizumab) label on DailyMed (Week 16 PASI 90 and PASI 100 by trial; revised 10/2026)",
+     "date": "2026.10.23",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7148c8eb-b39e-e20a-6494-a6df82392858"
+    },
+    {
+     "name": "AbbVie 10-K for 2020 (risankizumab US composition patent expected to expire in 2033)",
+     "date": "2021.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115221000008/abbv-20201231.htm"
+    },
+    {
+     "name": "BioSpace: Lilly drops mirikizumab in psoriasis despite Phase 3 results (secondary)",
+     "date": "2021.04.27",
+     "url": "https://www.biospace.com/article/-eli-lilly-s-first-quarter-surprise-scrapping-psoriasis-drug"
+    },
+    {
+     "name": "EMA: withdrawn application for Ozespa (briakinumab) in psoriasis",
+     "date": "2011.01.17",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ozespa"
+    }
+   ]
+  },
+  {
+   "id": "orka-002-plaque-psoriasis",
+   "drug": "ORKA-002",
+   "brand": "none yet",
+   "codes": "ORKA-002",
+   "indication": "Moderate-to-severe plaque psoriasis in adults (psoriatic arthritis not modelled: no trial)",
+   "modality": "antibody",
+   "target": "IL-17A and IL-17F",
+   "mechanism": "Monoclonal antibody against both IL-17A and IL-17F, the target pair of UCB's Bimzelx, engineered for a long half-life (75 to 80 days in healthy volunteers, which the company puts at more than three times bimekizumab's). Injected under the skin; maintenance every 12 weeks is the schedule tested in hidradenitis, and less frequent dosing is the aim.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1 in 24 healthy volunteers is complete (NCT06944379, August 2026). ORCA-SURGE (NCT07474792), a placebo-controlled dose-ranging Phase 2 in psoriasis, is fully enrolled at 171 patients (registry 160) with Week 16 data guided for the first quarter of 2027; an open-label maintenance study (NCT07933783) follows. No result in patients yet. No Phase 3 plan disclosed.",
+   "designations": "None found.",
+   "rights": "Exclusive worldwide licence from Paragon (February 2025), all fields: up to $22.0M of milestones ($7.0M paid, $15.0M left) and a low single-digit royalty; the WuXi cell-line royalty of under 1% applies if another maker is used. The Halozyme licence covers IL-23p19 and up to one more target, which has not been named; I assume it does not apply here.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "My estimate. The same build as ORKA-001 without the Halozyme royalty and milestones: US about 80% at 53 less 2.5 (Paragon) and 0.5 (WuXi) = 50; outside the US about 20% licensed at about 20% less 3 = 17. Blend 0.8 x 50 + 0.2 x 17 = 43.4, rounded down to 42, the figure MoonLake's IL-17A/F line carries in this tracker. It would be sold by the same dermatology field force as ORKA-001, so the extra sales could carry a higher margin; I have not counted that. Paragon's $15.0M of milestones are in the remaining cost.",
+   "peakSalesUSDm": 650,
+   "peakSalesBasis": "My estimate; no published figure (Wedbush's sum of the parts includes ORKA-002 but its figure was not found). Same US pool as ORKA-001: about 800,000 treated patient-years in the peak year. Oruka as a whole cannot hold an IL-23 share and a full IL-17 share in the same patients, so I give ORKA-002 about 2% of US treated patient-years on top of ORKA-001's 6% (8% for the company; for scale, Bimzelx's worldwide psoriasis sales of about $1.3B in 2025 were under 5% of the company's $28B psoriasis market), mostly patients who need an IL-17 drug (joint disease, IL-23 failures) and who would not otherwise take ORKA-001: about 16,000 patient-years x $33,000 = about $0.53B, plus about a quarter outside the US = about $0.65B. Psoriatic arthritis, which the pipeline page lists, has no trial and is not modelled; a quarter to a third of these patients also have it, which supports the IL-17 share. Benchmarks: Bimzelx reached PASI 90 of 91% with dosing every four weeks and sold about EUR 1.2B in psoriasis in 2025; Taltz $3.6B across uses. ORKA-002 would arrive about 2032 as at least the fifth IL-17 drug, behind Cosentyx copies and orals against IL-17 (Lilly, Protagonist).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Twelve years of US reference-product exclusivity from a first licence assumed at the end of 2031, about the end of 2043 (2044.0). The 10-K says ORKA-002 patent rights, if issued, would expire in 2045; none is confirmed issued and the tracker does not count them. Medicare selection would come about the end of 2042, the negotiated price about when exclusivity ends. Timeline (my estimates): ORCA-SURGE Week 16 data 1Q 2027 (guided); end-of-Phase 2 talks and a Phase 3 start about early 2028, after ORKA-001's Phase 3 has begun; Week 52 data about mid-2030; BLA about the end of 2030; approval about the end of 2031.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 24,
+   "posBaseRatePct": 15,
+   "posRationale": "Base 15 for an immunology drug in Phase 2 in this tracker. Up 9: the class and the exact target pair are proven in psoriasis by an approved drug (Bimzelx, PASI 90 91% at Week 16), and Phase 1 confirmed the long half-life, drug levels comparable to bimekizumab's and sustained IL-17 inhibition through 24 weeks. Down, within that: no result in any patient; the IL-17A/F class carries suicidal ideation and oral candidiasis warnings, and a long half-life prolongs exposure to both; the company's priority and cash go to ORKA-001 first. Result 24. The next decisive event is ORCA-SURGE at Week 16 (1Q 2027): a good result is PASI 100 at the top dose level with Bimzelx's trials (my threshold: about 55% or more) with candidiasis no worse, which I put at 60%; approval after a good result at 40% (24 / 60), the level of a drug with a positive controlled Phase 2 in a proven class, a few points below ORKA-001 because its Phase 3 would start later and with fewer patients behind it. Peers: MoonLake's sonelokimab (same target pair, Phase 3) is at 70 in psoriatic arthritis; Monte Rosa's Phase 2 lines without patient data are at 8 to 12.",
+   "keyTrial": "ORCA-SURGE (NCT07474792): randomized, double-blind, placebo-controlled dose-ranging Phase 2, 171 patients randomized 1:1:1:1 to 40, 160 or 320 mg or placebo (doses per the 10-K), 40 sites in the US and Canada; primary PASI 100 at Week 16; safety to Week 48; registry primary completion October 2027. Phase 1 (NCT06944379): 24 healthy volunteers, 160 to 640 mg.",
+   "efficacy": "No efficacy data in patients. Phase 1 in healthy volunteers: half-life about 75 to 80 days, peak levels comparable to bimekizumab's, sustained ex vivo IL-17 inhibition through 24 weeks (interim, data cut-off 6 Jan 2026).",
+   "safety": "Phase 1: described as well tolerated; adverse-event counts not found. Class (Bimzelx label): passive suicidal ideation 1.8% against 0.6% on placebo in psoriasis and one completed suicide in an extension; oral candidiasis 9% against 0%; new-onset bowel disease 0.12 to 0.39 per 100 patient-years; liver enzyme rises.",
+   "evidenceGaps": "No patient data. Phase 1 adverse events not published in the sources read. No Phase 3 plan, no psoriatic arthritis trial and no peak-sales estimate by anyone.",
+   "nextCatalyst": "ORCA-SURGE Week 16 data, guided for the first quarter of 2027.",
+   "competition": "Bimzelx (bimekizumab, UCB; IL-17A/F; every 4 to 8 weeks; EUR 2.23B in 2025, 53% in psoriasis), Cosentyx (Novartis; Medicare negotiated price from 2028), Taltz (Lilly), Siliq; sonelokimab (MoonLake, IL-17A/F nanobody, filed in hidradenitis); oral IL-17 drugs from Lilly (DC-853) and Protagonist (PN-881); and the IL-23 drugs including the company's own ORKA-001.",
+   "categoryName": "Plaque psoriasis",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Bimzelx (bimekizumab), Cosentyx (secukinumab), Taltz (ixekizumab), Siliq (brodalumab), sonelokimab (MoonLake), DC-853 (Lilly, oral), PN-881 (Protagonist, oral), ORKA-001 (the company's own IL-23 antibody).",
+   "risks": [
+    "ORCA-SURGE shows clearance below Bimzelx's, leaving no reason to use it over Bimzelx or the company's own ORKA-001",
+    "Candidiasis or mood effects last longer with a long half-life",
+    "The company puts its money into ORKA-001 and delays ORKA-002's Phase 3",
+    "Oral IL-17 drugs and Cosentyx copies take the IL-17 share"
+   ],
+   "sources": [
+    {
+     "name": "Oruka 10-K for 2025",
+     "date": "2026.03.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026026929/ea0273300-10k_oruka.htm"
+    },
+    {
+     "name": "Oruka 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026117518/ea0304345-10q_oruka.htm"
+    },
+    {
+     "name": "Oruka Q3 2026 results release (BioSpace copy of the company release; secondary host)",
+     "date": "2026.11.09",
+     "url": "https://biospace.com/press-releases/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "Oruka Q2 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.08.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026086933/ea030131201ex99-1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07474792 (ORCA-SURGE, ORKA-002 in psoriasis)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07474792"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07933783 (ORKA-002 open-label maintenance)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07933783"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06944379 (ORKA-002 Phase 1)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06944379"
+    },
+    {
+     "name": "Gordon et al., bimekizumab BE READY, Lancet (PubMed)",
+     "date": "2021.02.06",
+     "url": "https://doi.org/10.1016/S0140-6736(21)00126-4"
+    },
+    {
+     "name": "Bimzelx (bimekizumab) label on DailyMed",
+     "date": "2024.11.01",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=bimzelx"
+    },
+    {
+     "name": "Investing.com: UCB 2025 results, Bimzelx sales and indication mix (secondary)",
+     "date": "2026.02.26",
+     "url": "https://www.investing.com/news/earnings/ucb-sa-fy25-ebitda-jumps-on-bimzelx-surge-margin-hit-by-oneoffs-4526565"
+    },
+    {
+     "name": "Eli Lilly 2025 10-K, Taltz sales (XBRL R48)",
+     "date": "2026.02.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/R48.htm"
+    },
+    {
+     "name": "Oruka pipeline page (read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://orukatx.com/our-pipeline/"
+    }
+   ]
+  },
+  {
+   "id": "orka-002-hidradenitis-suppurativa",
+   "drug": "ORKA-002",
+   "brand": "none yet",
+   "codes": "ORKA-002",
+   "indication": "Moderate-to-severe hidradenitis suppurativa in adults",
+   "modality": "antibody",
+   "target": "IL-17A and IL-17F",
+   "mechanism": "The same long-acting IL-17A/F antibody. Blocking both IL-17A and IL-17F works in hidradenitis (Bimzelx is approved in it and sonelokimab is filed).",
+   "stage": "Phase 2",
+   "stageDetail": "ORCA-SPLASH (NCT07783542), a randomized, placebo-controlled Phase 2, started 21 Aug 2026 and is recruiting: 320 mg or placebo at Weeks 0, 4, 8 and 12, primary HiSCR75 at Week 16, then open-label 320 mg every 12 weeks. The company says about 160 patients and the registry 200. No readout date is guided; the registry's primary completion of October 2028 points to data about the end of 2028 (my estimate).",
+   "designations": "None found. Hidradenitis is not an orphan disease in the US (about 0.1% of the population).",
+   "rights": "As the psoriasis line: Paragon licence, low single-digit royalty; the Paragon milestones fall due once and are charged to the psoriasis line.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "The same 42% as the psoriasis line, where the build is given: the same molecule, the same dermatologists and the same royalties.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate; no published figure. US: about 0.10% of people have a diagnosed case (98 per 100,000 in a 48-million-patient record sample), about 340,000; I take half as moderate to severe (diagnosed cases skew severe; no source) and 35% of those on an advanced drug by the peak year, about 2039 (my estimate), about 60,000 patient-years. ORKA-002 would be at least the sixth advanced drug (adalimumab and its copies, Cosentyx, Bimzelx, sonelokimab if approved, povorcitinib approved in the EU in November 2026 and due in the US in 1Q 2027, lutikizumab to be filed in 2H 2027), with dosing every 12 weeks as its edge: about 12% share, about 7,200 patient-years, at about $45,000 net (hidradenitis doses are higher and more frequent than in psoriasis; no price found) = about $0.32B, plus about a quarter outside the US = about $0.4B. Checks: Bimzelx sold about EUR 0.62B in hidradenitis in 2025 (28% of its sales) in its second year in the use; this tracker's MoonLake record has $1.2B for sonelokimab, which launches about five years earlier with Phase 3 data, and its Monte Rosa record $300M for an oral drug in Phase 1. ORKA-002's primary endpoint, HiSCR75, is stricter than Bimzelx's HiSCR50.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Same molecule and the same clock as the psoriasis line: US reference-product exclusivity runs 12 years from the first licence, assumed at the end of 2031, so about the end of 2043 whatever the date of this use. Timeline (my estimates): ORCA-SPLASH data about the end of 2028 (registry primary completion October 2028; not guided); Phase 3 start about mid-2029; Week 52 data about mid-2031; supplemental filing about the end of 2031; approval about the end of 2032.",
+   "remainingDevCostUSDm": 115,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 17,
+   "posBaseRatePct": 15,
+   "posRationale": "Base 15. Up 5: the target pair is proven in this disease (Bimzelx approved; sonelokimab filed after VELA-1 and VELA-2, of which VELA-2 missed its composite primary endpoint by a 9-point gain, p=0.053, and passed only on the treatment-policy analysis, p=0.033: MoonLake release, 28 Sep 2025). Down, within that: the molecule is unproven in any patient; hidradenitis trials have high placebo responses (29% to 32% on HiSCR50 in BE HEARD; 17.5% to 25.6% on HiSCR75 in VELA) and ORCA-SPLASH uses the stricter HiSCR75; approval also needs the psoriasis licence first. Result 17, cut from 20 by the second check. The next decisive event is ORCA-SPLASH at Week 16 (estimated end of 2028): a good result is a placebo-adjusted HiSCR75 gain of 15 points or more, the record's own bar; in the rival's two Phase 3 trials one gained 17 points and the other 9 to 10 against a 25.6% placebo rate, so I put it at 45%, not the first draft's 55% (ORCA-SURGE in 1Q 2027 will first show whether the molecule works in patients); approval after that at about 38% (17 / 45). Peers: MoonLake's sonelokimab in hidradenitis is at 65 filed; Monte Rosa's Phase 1 hidradenitis line is at 4.",
+   "keyTrial": "ORCA-SPLASH (NCT07783542): randomized, double-blind, placebo-controlled Phase 2, 34 sites in the US and Canada, about 160 (company) or 200 (registry) adults with moderate-to-severe hidradenitis; ORKA-002 320 mg every 4 weeks for 12 weeks or placebo, then open-label every 12 weeks; primary HiSCR75 at Week 16; secondary HiSCR50 and skin pain; safety to Week 92.",
+   "efficacy": "No data in hidradenitis. Class: Bimzelx in BE HEARD I and II reached HiSCR50 of 48% to 54% against 29% to 32% on placebo at Week 16; sonelokimab in VELA-1 and VELA-2 reached HiSCR75 of 34.8% and 35.9% against 17.5% and 25.6%.",
+   "safety": "No patient data. Class: oral candidiasis 3.9% to 7.8% against 0% and suicidal ideation 1.9% against 0.7% in Bimzelx's hidradenitis trials (label).",
+   "evidenceGaps": "No readout date, a patient count that differs between the company and the registry, no Phase 3 plan, and no hidradenitis prevalence for Europe or Japan.",
+   "nextCatalyst": "ORCA-SPLASH Week 16 data, not guided; about the end of 2028 on the registry's primary completion date (my estimate).",
+   "competition": "Approved: adalimumab and biosimilars, Cosentyx, Bimzelx (since 2024 in the US). Filed or near: sonelokimab (MoonLake, BLA accepted, disclosed 30 Nov 2026), povorcitinib (Incyte, oral JAK1, EU approval 16 Nov 2026, US decision expected 1Q 2027), lutikizumab (AbbVie, filings in 2H 2027). Upadacitinib's status in hidradenitis was not found.",
+   "categoryName": "Hidradenitis suppurativa",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Bimzelx (bimekizumab), Cosentyx (secukinumab), Humira (adalimumab) and biosimilars, sonelokimab (MoonLake, filed), povorcitinib (Incyte), lutikizumab (AbbVie).",
+   "risks": [
+    "A high placebo response or a too-strict endpoint makes ORCA-SPLASH inconclusive",
+    "Six or more advanced drugs are on the market before it, several cheaper or oral",
+    "The psoriasis licence, which this use depends on, is delayed or refused"
+   ],
+   "sources": [
+    {
+     "name": "Oruka Q2 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.08.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026086933/ea030131201ex99-1.htm"
+    },
+    {
+     "name": "Oruka Q3 2026 results release (BioSpace copy of the company release; secondary host)",
+     "date": "2026.11.09",
+     "url": "https://biospace.com/press-releases/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07783542 (ORCA-SPLASH, ORKA-002 in hidradenitis suppurativa)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07783542"
+    },
+    {
+     "name": "Garg et al., US hidradenitis suppurativa prevalence, JAMA Dermatol (PubMed)",
+     "date": "2017.08.01",
+     "url": "https://doi.org/10.1001/jamadermatol.2017.0201"
+    },
+    {
+     "name": "Kimball et al., bimekizumab BE HEARD I and II in hidradenitis suppurativa, Lancet (PubMed)",
+     "date": "2024.06.08",
+     "url": "https://doi.org/10.1016/S0140-6736(24)00101-6"
+    },
+    {
+     "name": "HCPLive: sonelokimab VELA Phase 3 results in HS (secondary)",
+     "date": "2025.09.29",
+     "url": "https://www.hcplive.com/view/phase-3-vela-study-findings-suggest-sonelokimab-effective-hs"
+    },
+    {
+     "name": "BioPharm International: FDA accepts MoonLake's sonelokimab BLA in HS (search summary; secondary)",
+     "date": "2026.12.01",
+     "url": "https://www.biopharminternational.com/view/fda-accepts-moonlake-s-bla-for-its-tri-specific-nanobody-hidradenitis-suppurativa-treatment"
+    },
+    {
+     "name": "Managed Healthcare Executive: povorcitinib in HS (search summary; secondary)",
+     "date": "2026.12.02",
+     "url": "https://www.managedhealthcareexecutive.com/view/povorcitinib-hidradenitis-suppurativa-approval"
+    },
+    {
+     "name": "AbbVie Q3 2026 results release (Skyrizi sales; lutikizumab HS filing timing)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm"
+    },
+    {
+     "name": "Investing.com: UCB 2025 results, Bimzelx sales and indication mix (secondary)",
+     "date": "2026.02.26",
+     "url": "https://www.investing.com/news/earnings/ucb-sa-fy25-ebitda-jumps-on-bimzelx-surge-margin-hit-by-oneoffs-4526565"
+    },
+    {
+     "name": "Bimzelx (bimekizumab) label on DailyMed",
+     "date": "2024.11.01",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=bimzelx"
+    },
+    {
+     "name": "MoonLake release: Week 16 results of the VELA Phase 3 programme in hidradenitis suppurativa (BioSpace copy of the company release; secondary host)",
+     "date": "2025.09.28",
+     "url": "https://www.biospace.com/press-releases/moonlake-immunotherapeutics-reports-on-week-16-results-of-the-vela-phase-3-hidradenitis-suppurativa-program-with-the-nanobody-sonelokimab"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Oruka 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026117518/ea0304345-10q_oruka.htm"
+  },
+  {
+   "name": "Oruka 10-K for 2025",
+   "date": "2026.03.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026026929/ea0273300-10k_oruka.htm"
+  },
+  {
+   "name": "SEC company facts for Oruka (tagged figures from the 10-K and 10-Qs)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000907654.json"
+  },
+  {
+   "name": "SEC filing list for Oruka (checked 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0000907654.json"
+  },
+  {
+   "name": "Oruka 10-K for 2025, income tax note (R23)",
+   "date": "2026.03.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026026929/R23.htm"
+  },
+  {
+   "name": "EVERLAST-A Week 16 results press release (8-K exhibit 99.1)",
+   "date": "2026.04.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026047743/ea028778201ex99-1.htm"
+  },
+  {
+   "name": "EVERLAST-A Week 28 results press release (Finviz copy of the company release; secondary host)",
+   "date": "2026.09.23",
+   "url": "https://finviz.com/news/394587/oruka-therapeutics-announces-positive-week-28-data-for-orka-001-from-the-ongoing-everlast-a-trial-showing-deepening-of-responses-without-additional-dosing"
+  },
+  {
+   "name": "EVERLAST-B Week 16 results press release (8-K exhibit 99.1)",
+   "date": "2026.10.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026112281/ea030959401ex99-1.htm"
+  },
+  {
+   "name": "Oruka Q3 2026 results release (BioSpace copy of the company release; secondary host)",
+   "date": "2026.11.09",
+   "url": "https://biospace.com/press-releases/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "name": "Oruka Q2 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026086933/ea030131201ex99-1.htm"
+  },
+  {
+   "name": "Oruka Q1 2026 results release (Finviz copy of the company release; secondary host)",
+   "date": "2026.05.13",
+   "url": "https://finviz.com/news/354061/oruka-therapeutics-reports-first-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "name": "8-K: April 2026 offering closed; preliminary Q1 cash",
+   "date": "2026.04.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026050249/ea0288461-8k_oruka.htm"
+  },
+  {
+   "name": "April 2026 offering prospectus supplement (424B5)",
+   "date": "2026.04.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026049372/ea0288174-424b5_oruka.htm"
+  },
+  {
+   "name": "At-the-market programme prospectus supplement, $500M (424B5)",
+   "date": "2026.08.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026095041/ea0303545-424b5_oruka.htm"
+  },
+  {
+   "name": "8-K: first amendment to the Paragon IL-23 licence (IBD field and dosing restrictions)",
+   "date": "2026.06.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026063481/ea0292876-8k_oruka.htm"
+  },
+  {
+   "name": "8-K: chief commercial officer appointed",
+   "date": "2026.08.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026093021/ea0302923-8k_oruka.htm"
+  },
+  {
+   "name": "Halozyme and Oruka release: Hypercon licence for ORKA-001",
+   "date": "2026.05.06",
+   "url": "https://www.prnewswire.com/news-releases/halozyme-and-oruka-announce-global-collaboration-and-license-agreement-to-develop-orka-001-with-hypercon-technology-302763746.html"
+  },
+  {
+   "name": "Schedule 13D/A, Fairmount Funds (Series B conversion and block sale)",
+   "date": "2026.07.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000110465926080010/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Oruka pipeline page (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://orukatx.com/our-pipeline/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07090330 (EVERLAST-A)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07090330"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07290569 (EVERLAST-B)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07290569"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07449702 (ORKA-001 open-label extension)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07449702"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06698939 (ORKA-001 Phase 1)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06698939"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07474792 (ORCA-SURGE, ORKA-002 in psoriasis)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07474792"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07933783 (ORKA-002 open-label maintenance)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07933783"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07783542 (ORCA-SPLASH, ORKA-002 in hidradenitis suppurativa)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07783542"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06944379 (ORKA-002 Phase 1)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06944379"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07232004 (ABBV-547 Phase 1, target not stated)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07232004"
+  },
+  {
+   "name": "Gordon et al., risankizumab UltIMMa-1 and UltIMMa-2, Lancet (PubMed)",
+   "date": "2018.08.25",
+   "url": "https://doi.org/10.1016/S0140-6736(18)31713-6"
+  },
+  {
+   "name": "Gordon et al., bimekizumab BE READY, Lancet (PubMed)",
+   "date": "2021.02.06",
+   "url": "https://doi.org/10.1016/S0140-6736(21)00126-4"
+  },
+  {
+   "name": "Bissonnette et al., icotrokinra ICONIC-LEAD, NEJM (PubMed)",
+   "date": "2025.11.06",
+   "url": "https://doi.org/10.1056/NEJMoa2504187"
+  },
+  {
+   "name": "Kimball et al., bimekizumab BE HEARD I and II in hidradenitis suppurativa, Lancet (PubMed)",
+   "date": "2024.06.08",
+   "url": "https://doi.org/10.1016/S0140-6736(24)00101-6"
+  },
+  {
+   "name": "Armstrong et al., US psoriasis prevalence (NHANES 2011-2014), JAMA Dermatol (PubMed)",
+   "date": "2021.08.01",
+   "url": "https://doi.org/10.1001/jamadermatol.2021.2007"
+  },
+  {
+   "name": "Armstrong et al., US moderate-to-severe psoriasis treatment patterns (claims 2011-2012), Clin Drug Investig (PubMed)",
+   "date": "2017.05.01",
+   "url": "https://doi.org/10.1007/s40261-017-0508-1"
+  },
+  {
+   "name": "Parisi et al., global psoriasis prevalence, BMJ (PubMed)",
+   "date": "2020.05.28",
+   "url": "https://doi.org/10.1136/bmj.m1590"
+  },
+  {
+   "name": "Kubota et al., psoriasis prevalence in Japan, BMJ Open (PubMed)",
+   "date": "2015.01.14",
+   "url": "https://doi.org/10.1136/bmjopen-2014-006450"
+  },
+  {
+   "name": "Garg et al., US hidradenitis suppurativa prevalence, JAMA Dermatol (PubMed)",
+   "date": "2017.08.01",
+   "url": "https://doi.org/10.1001/jamadermatol.2017.0201"
+  },
+  {
+   "name": "AbbVie 2025 10-K, Skyrizi sales by year (XBRL R101)",
+   "date": "2026.02.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/R101.htm"
+  },
+  {
+   "name": "AbbVie Q3 2026 results release (Skyrizi sales; lutikizumab HS filing timing)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm"
+  },
+  {
+   "name": "Johnson & Johnson 2025 10-K, Tremfya and Stelara sales (XBRL R109)",
+   "date": "2026.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/R109.htm"
+  },
+  {
+   "name": "Johnson & Johnson Q3 2026 sales supplement",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm"
+  },
+  {
+   "name": "Bristol Myers Squibb 2025 10-K, Sotyktu sales (XBRL R58)",
+   "date": "2026.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/R58.htm"
+  },
+  {
+   "name": "Eli Lilly 2025 10-K, Taltz sales (XBRL R48)",
+   "date": "2026.02.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/R48.htm"
+  },
+  {
+   "name": "Investing.com: UCB 2025 results, Bimzelx sales and indication mix (secondary)",
+   "date": "2026.02.26",
+   "url": "https://www.investing.com/news/earnings/ucb-sa-fy25-ebitda-jumps-on-bimzelx-surge-margin-hit-by-oneoffs-4526565"
+  },
+  {
+   "name": "Optum Notable New Drugs report, spring 2026 (Tremfya list price)",
+   "date": "2026.03.09",
+   "url": "https://business.optum.com/en/insights/notable-new-drugs-report-spring-2026.html"
+  },
+  {
+   "name": "KFF: key facts about Medicare drug price negotiation",
+   "date": "2026.03.11",
+   "url": "https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/"
+  },
+  {
+   "name": "BioPharma Dive: FDA approves Icotyde (icotrokinra) for plaque psoriasis (secondary)",
+   "date": "2026.03.18",
+   "url": "https://www.biopharmadive.com/news/jnj-psoriasis-pill-il-23-icotyde-fda-approval/815076/"
+  },
+  {
+   "name": "HCPLive: priority review for zasocitinib in psoriasis (search summary; secondary)",
+   "date": "2026.09.14",
+   "url": "https://www.hcplive.com/view/fda-priority-review-granted-zasocitinib-moderate-severe-psoriasis"
+  },
+  {
+   "name": "BioPharm International: FDA accepts MoonLake's sonelokimab BLA in HS (search summary; secondary)",
+   "date": "2026.12.01",
+   "url": "https://www.biopharminternational.com/view/fda-accepts-moonlake-s-bla-for-its-tri-specific-nanobody-hidradenitis-suppurativa-treatment"
+  },
+  {
+   "name": "HCPLive: sonelokimab VELA Phase 3 results in HS (secondary)",
+   "date": "2025.09.29",
+   "url": "https://www.hcplive.com/view/phase-3-vela-study-findings-suggest-sonelokimab-effective-hs"
+  },
+  {
+   "name": "Managed Healthcare Executive: povorcitinib in HS (search summary; secondary)",
+   "date": "2026.12.02",
+   "url": "https://www.managedhealthcareexecutive.com/view/povorcitinib-hidradenitis-suppurativa-approval"
+  },
+  {
+   "name": "AbbVie release: AbbVie to acquire Apogee Therapeutics",
+   "date": "2026.06.22",
+   "url": "https://news.abbvie.com/2026-06-22-AbbVie-to-Acquire-Apogee-Therapeutics,-Deepening-Immunology-Portfolio"
+  },
+  {
+   "name": "Apogee registration statement exhibit 10.7: licence agreement with Paragon Therapeutics (4 Nov 2022)",
+   "date": "2023.07.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1974640/000110465923073769/tm2313083d7_ex10-7.htm"
+  },
+  {
+   "name": "MedCity News: Gilead pays $1.275B up front for PepStar's oral IL-23 receptor peptide (secondary)",
+   "date": "2026.10.23",
+   "url": "https://medcitynews.com/2026/10/gilead-sciences-oral-peptide-il-23-inhibitor-pepstar-immunology-inflammation-ibd-gild/"
+  },
+  {
+   "name": "Stocktwits: Guggenheim about $7B peak sales for ORKA-001; share move on EVERLAST-B (secondary)",
+   "date": "2026.10.26",
+   "url": "https://stocktwits.com/news-articles/markets/equity/oruka-psoriasis-treatment-could-generate-7-b-in-peak-sales-says-guggenheim-orka-stock-heads-for-best-day-in-over-4-months/cZU3E1hRByw"
+  },
+  {
+   "name": "RTTNews: shares rise on EVERLAST-A Week 16 results (secondary)",
+   "date": "2026.04.27",
+   "url": "https://www.rttnews.com/3643060/oruka-therapeutics-stock-surges-22-on-strong-psoriasis-trial-results.aspx"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data)",
+   "date": "2026.12.02",
+   "url": "https://stockanalysis.com/stocks/orka/forecast/"
+  },
+  {
+   "name": "Skyrizi (risankizumab) label on DailyMed (Week 16 PASI 90 and PASI 100 by trial; revised 10/2026)",
+   "date": "2026.10.23",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7148c8eb-b39e-e20a-6494-a6df82392858"
+  },
+  {
+   "name": "Bimzelx (bimekizumab) label on DailyMed",
+   "date": "2024.11.01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=bimzelx"
+  },
+  {
+   "name": "AbbVie 10-K for 2020 (risankizumab US composition patent expected to expire in 2033)",
+   "date": "2021.02.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115221000008/abbv-20201231.htm"
+  },
+  {
+   "name": "MoonLake release: Week 16 results of the VELA Phase 3 programme in hidradenitis suppurativa (BioSpace copy of the company release; secondary host)",
+   "date": "2025.09.28",
+   "url": "https://www.biospace.com/press-releases/moonlake-immunotherapeutics-reports-on-week-16-results-of-the-vela-phase-3-hidradenitis-suppurativa-program-with-the-nanobody-sonelokimab"
+  },
+  {
+   "name": "BioSpace: Lilly drops mirikizumab in psoriasis despite Phase 3 results (secondary)",
+   "date": "2021.04.27",
+   "url": "https://www.biospace.com/article/-eli-lilly-s-first-quarter-surprise-scrapping-psoriasis-drug"
+  },
+  {
+   "name": "EMA: withdrawn application for Ozespa (briakinumab) in psoriasis",
+   "date": "2011.01.17",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ozespa"
+  },
+  {
+   "name": "Oruka 10-Q for the quarter ended 30 Sep 2026, filing summary (list of notes; no subsequent-events note)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026117518/FilingSummary.xml"
+  }
+ ],
+ "researchNotes": "Researched on request on 9 Dec 2026 from three fact files (finances; drugs, trials and regulatory; market and competitors) compiled that day from SEC filings, company releases, ClinicalTrials.gov, DailyMed, AbbVie, J&J, BMS and Lilly reports and PubMed. Three company releases were read in copies on Finviz and BioSpace (marked secondary host); trade-press items are marked secondary. Checked again on 9 Dec 2026: the EVERLAST-A 52-week data were not out (one web search). Skyrizi's PASI 100 in UltIMMa-1 and UltIMMa-2 could not be read in the papers (the PubMed abstract gives only PASI 90, 75.3% and 74.8%); the record uses the per-trial Week 16 figures in Skyrizi's US label (revised October 2026), read on DailyMed by the second check. That Apogee's antibodies came from Paragon was confirmed in Apogee's filed licence agreement with Paragon of 4 Nov 2022. Model check (engine run on the final inputs, valuation date 2026.9, discount rate 12%, tax 21%): ORKA-001 in psoriasis $503M (93% of the drug value), ORKA-002 in psoriasis $33M (6%), ORKA-002 in hidradenitis $3M (under 1%); drugs $538M; plus cash $1,207M = equity $1,745M; $19.75 per diluted share (-81% against $106.01). After costs $13.46 (-87%; present value of the spending $617M; the $190M raise counted at the model value of $19.75, the lower of that and the price, 9.6M new shares), or $12.77 (-88%) with no raise; stress test $13.66 (-87%; every line is in Phase 2, so the stress test counts cash only); stress test after costs $3.75 (-96%; it also takes off $412M of development the model sets against the Phase 2 lines), $2.01 with no raise. At the 9 Dec 2026 price of $97.225 the gaps are -80% and -86%. The build flags a model value more than 75% below the price for checking; the inputs were checked and left as the evidence sets them. What the price assumes: the market pays $7.42B above cash on basic-equivalent shares ($8.16B on the diluted count) for the drugs. The model value equals $106.01 at ORKA-001 peak sales of about $21.8B (value after costs: about $23.4B); at $97.225, about $19.8B and $21.4B. With approval certain the price needs about $9.8B, and at 82% (a positive Phase 3) about $12.0B. The mean analyst target of $156.17 needs about $33.3B at 45%. Each $500M of ORKA-001 peak sales is worth $2.18 a share. Sensitivities (each one input changed, value per share; after costs in brackets): approval 55% for ORKA-001 $21.48 ($15.13), 35% $18.23 ($11.99); launch a year later (exclusivity moving with it) $18.98; margin 46% $21.59, 42% (no Hypercon royalty) $20.67, 30% $17.92; Phase 3 certain to succeed (approval 82%) $26.67 ($20.21), Phase 3 failing $12.92 ($6.94); approval certain $30.19; peak at half ($1.0B) $15.39; the first draft's $2.5B $21.93 ($15.57); peak at Guggenheim's $7B $41.54, and $78.62 with approval certain as well; ORKA-001 development cost $500M in place of $360M $18.58 ($12.32); ORKA-002 psoriasis at zero $19.38, hidradenitis at zero $19.72; Paragon royalty at half the assumed 2.5% $20.10, at twice $19.06; exclusivity two years shorter on every line $18.72; spending without stock compensation, after costs $14.54. Choices that follow the tracker's conventions: 12% discount rate; tax losses not valued; ungranted patents not counted, so exclusivity is 12 years from licence; royalties owed off the margin and Paragon and Halozyme development milestones in the remaining cost; stock compensation counted as a cost; cash is the 30 Sep 2026 figure (about $30M more had been spent by the price date, not deducted, as in the other records). How the same patients and risks are not counted twice: ORKA-001 and ORKA-002 in psoriasis share one US pool of about 800,000 treated patient-years, with about 6% to ORKA-001 and a further 2% to ORKA-002 for patients who need an IL-17 drug; psoriatic arthritis and bowel disease are not counted at all. Order of entry and the rivals are counted in the share, not in the odds; the risk that the Phase 3 fails is in the odds, not in the peak. The hidradenitis line carries no Paragon milestone, which falls due once on the psoriasis line. Where this record differs from other tracker records: the Alumis record's roughly $12B worldwide market for advanced systemic psoriasis drugs is unsourced and sits well below the company's $28B for 2024 (10-K) and Skyrizi and Tremfya's $22.7B of 2025 sales across uses; this record uses the 10-K figure as the check. The MoonLake record says VELA-2 missed its composite primary endpoint (p=0.053), while the market file's secondary source says both VELA trials met it; MoonLake's own release of 28 Sep 2025 settles it for the MoonLake record (a 9-point gain, p=0.053; p=0.033 only on the treatment-policy analysis). The MoonLake record puts Bimzelx's hidradenitis sales at 33% of H1 2026 sales and this record at 28% of 2025 sales: different periods, both consistent. The MoonLake record's $1.2B for sonelokimab in hidradenitis and the Monte Rosa record's $300M for an oral Phase 1 drug bracket this record's $400M for a later IL-17A/F antibody. Lines not modelled, with their cost in the spending: ORKA-004 (long-acting TL1A antibody; first trial guided for 4Q 2026, none registered by 9 Dec 2026; combination Phase 2 studies in 2027; no patient data, so no basis for peak sales); ORKA-003 (target undisclosed, preclinical); ORKA-021 (sequential ORKA-002 then ORKA-001, in the 10-K only); ORKA-001 in bowel disease (no trial, barred until June 2028 in combination and June 2030 alone; a change of control would bring the monotherapy date to June 2028). Not found, and it matters: the EVERLAST-A 52-week data; any FDA agreement on Phase 3, and its design, size and comparator; the BLA year; whether any patent has issued; whether Phase 3 and the launch use the Hypercon formulation (which sets the Halozyme royalty); the exact Paragon royalty rate; any list or net price from a primary source for Skyrizi, Icotyde or Bimzelx and any psoriasis gross-to-net figure; a recent count of US patients on biologics; any patent settlement for Skyrizi or Tremfya (their exclusivity and patent dates are now in the peak-sales basis); Bimzelx's PASI 100 in its pivotal paper; the target of ABBV-547; spending guidance in dollars; shares issued after 31 Oct 2026 and any at-the-market sales after 30 Sep 2026. Unresolved: patient counts differ between the company and the registry for every trial (EVERLAST-A 84 against 80, EVERLAST-B 187 against 160, ORCA-SURGE 171 against 160, ORCA-SPLASH about 160 against 200); EVERLAST-A's Week 28 re-randomization was 2:1 in the 10-K and is not described in the Week 28 release; the broker peak-sales figures other than Guggenheim's were seen only in search summaries. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: ORKA-001 peak sales cut from $2.5B to $2.0B (a share of about 6% of US treated patient-years in place of 7.5%, because copies of Skyrizi and Tremfya probably arrive between about 2032 and 2035, inside its ramp, and the commercial reviewer's own estimate before reading the record was about $1.9B); ORKA-002's hidradenitis odds cut from 55 / 20 to 45 / 17 (the record's bar of a 15-point HiSCR75 gain was met by only one of the rival's two Phase 3 trials); spending raised from $120M to $140M a year (a pre-launch selling build of about $200M, not $120M, and faster-rising G&A); and the raise rebuilt in cash from none to $190M (the first draft counted about $99M of uncontracted launch profit as an inflow; removed, and $150M of stock compensation left out of the cash schedule). Corrected: the comparison with Skyrizi's complete clearance used about 40% from a network meta-analysis, and a broker's 15 to 20 points from a secondary summary; the label gives 36%, 51% and 47% in its three trials, so ORKA-001's 61% to 64% is 10 to 28 points higher across trials (fixed in the bull case, competition and the pipeline block, the broker figure dropped); no serious related adverse event was claimed in 271 patients, but 271 is everyone randomized, placebo included, and 203 were given the drug in the placebo-controlled periods; the record said the files give no date for copies of the leaders, and the dates are now given; the account of the rival's hidradenitis trials now rests on MoonLake's release of 28 Sep 2025, not the market file's secondary source; the share-count note now says how much the count could be overstated; and the milestones are stated to be charged once. Long-term assets regraded from Solid to Unproven (two clear weaknesses where Solid allows one, and every other record with a lead drug in Phase 2 or earlier is Unproven); both reviewers kept Early signal and the read, Not cheap on closer look. The first draft's values were $21.99 a share, $16.01 after costs, stress test $13.66 and $2.97 after costs; the final ones are $19.75 (-81%), $13.46 after costs with the raise ($12.77 with none), $13.66 and $3.75 ($2.01 with no raise). The peak-sales cut is the largest change (from $21.99 to $19.81 alone); the commercial reviewer rated it medium-low confidence, with a range of $0.9B to $3.5B ($14.96 to $26.29), and the first draft's $2.5B gives $21.93. Not taken: the odds reviewer's 70 / 55 for ORKA-001 ($21.48 a share, $15.13 after costs), because it raises the value on low-to-medium confidence and a precedent count from memory that was not checked in full, and two exceptions were found (mirikizumab, briakinumab); the commercial reviewer's raise of $500M or more ($14.33 after costs), because his cash sketch holds a launch build the model leaves to the margin, and a larger raise lifts the value after costs here, so it is not the cautious entry; the odds reviewer's spending of $120M to $135M ($13.68 after costs at $135M), the less cautious figure. Kept by both reviewers: margins, launch years, exclusivity, development costs (plausible and on the low side; $500M for ORKA-001 gives $18.58), ORKA-002's peaks and psoriasis odds, the share count and cash. New since the draft: nothing filed after the 10-Q of 9 Nov 2026 except insider and holder forms (the SEC filing list, read by the odds reviewer on 9 Dec 2026), and no release of the 52-week EVERLAST-A results was found in three searches (the company's news page could not be opened), so none found. Checked again when the changes were applied: that the 52-week results were not out (one search); that the 10-Q has no subsequent-events note (its filing summary lists every note) and its cover count of 67,822,359 shares at 31 Oct 2026; the Paragon royalty, milestone and term wording in the 10-Q's licence note; AbbVie's 10-K for 2020, which expects the risankizumab US composition patent to expire in 2033; the Week 16 PASI 100 and PASI 90 figures by trial in Skyrizi's label on DailyMed; and MoonLake's release of 28 Sep 2025 (a BioSpace copy). The two exceptions to the reviewer's precedent count were looked up: the EMA record of the briakinumab withdrawal (January 2011; its reason and any US filing were not confirmed) and a trade-press report of Lilly's 2021 decision on mirikizumab (secondary). Not re-checked: the licence agreements as filed (only the 10-Q's note was read; SEC EDGAR refused automated access, so filings were read through a fetch tool); Skyrizi's approval date behind the April 2031 exclusivity date; Tremfya's patent dates, which come from a secondary patent database; the commercial reviewer's conversion of Bimzelx's sales into a share of US patients, which is not sourced; list and net prices, which come from secondary sources.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $106.01 the market value is $8.63B on 81.40M basic-equivalent shares ($9.36B on the diluted count), so the market pays $7.42B above $1.21B of cash for two drugs in Phase 2. The model puts them at $538M (ORKA-001 $503M, ORKA-002 in psoriasis $33M and in hidradenitis $3M), which with cash gives $19.75 per diluted share, -81% against the price. Why the price is where it is: the shares rose on each trial result (about 11% on 27 Apr 2026 on EVERLAST-A and 13% on 26 Oct 2026 on EVERLAST-B) and 18% on 22 Jun 2026, the day AbbVie agreed to buy Apogee Therapeutics, another company built on antibodies licensed from Paragon, for about $10.9B; no Oruka news came that day, so the link to the purchase is an inference from the dates. Gilead paid $1.275B up front in October 2026 for a Phase 1 oral IL-23 receptor peptide with no data. The model counts no takeover premium. The difference between the price and the model is what the market pays above a stand-alone, risk-weighted view of the drugs; that is a statement of the gap, not a forecast of a bid.",
+  "marketFears": [
+   "Responses fade without dosing, so the once- or twice-yearly claim fails in the 52-week data",
+   "A fourth IL-23 antibody arriving about 2031 finds the class crowded, priced down by copies and challenged by oral drugs",
+   "The FDA asks for a larger, longer or head-to-head Phase 3 than planned",
+   "Supply from a single contract manufacturer and a newly licensed formulation",
+   "ORKA-002 falls short of Bimzelx in its first patient data in 1Q 2027"
+  ],
+  "closesGap": [
+   {
+    "event": "EVERLAST-A 52-week data (guided December 2026)",
+    "date": "2026-12-20"
+   },
+   {
+    "event": "ORCA-SURGE Week 16 data for ORKA-002 (guided 1Q 2027)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "ORKA-001 Phase 3 start with a design agreed with the FDA (guided 1H 2027)",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "EVERLAST-B 52-week data, once-yearly maintenance against placebo (guided 2H 2027)",
+    "date": "2027-10-15"
+   },
+   {
+    "event": "ORKA-001 Phase 3 topline (my estimate, about the end of 2028)",
+    "date": "2028-11-30"
+   }
+  ],
+  "trapRisks": [
+   "The 52-week data show complete clearance fading on once-yearly or no further dosing: the dosing claim, and much of the share, goes; at half the modelled peak the value is $15.39 a share.",
+   "Phase 3 fails or is delayed: with ORKA-001 at zero the value is $12.92 a share, close to cash.",
+   "A first launch against AbbVie and J&J costs more than the margin allows: about $500M of selling cost in 2031 and 2032 against about $210M of room in the model's margin on the first draft's sales (less on the final, lower sales), about $1.7 a share more off the value after costs ($290M discounted at 12% to 2032, over the diluted count and the raise's new shares; my estimate) and about $260M more to raise.",
+   "The share price falls toward the model if no buyer appears, as the market value rests on terms no stand-alone forecast in this record supports.",
+   "Copies of Skyrizi and Tremfya, an AbbVie long-acting IL-23 antibody and oral drugs cut the net price below $33,000 a patient-year."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $1,206.6M at 30 Sep 2026 with no debt, after $658.3M net from 9.66M shares at $72.50 in April 2026 and $161.4M net from at-the-market sales in the nine months (1.5M shares at a weighted $83.35 in Q3). Operating cash use was $44.3M in Q3 2026 and rising; Q3 operating expenses were $62.1M (R&D $53.7M, G&A $8.4M), including $9.1M of stock compensation. The company guides cash through an anticipated BLA filing for ORKA-001, without a year. On the record's inputs the cash does not quite reach two years after launch: the modelled development ($675M, not risk-weighted) and the spending outside it ($116M a year in cash, $725M to the start of 2033) come to $1,400M, about $193M more than the cash, so a $190M raise is assumed (no sales profit is counted as an inflow, as no partner payment is contracted; interest income is left out, as in the other records). Its new shares are counted at the model value of $19.75, the lower of that and the price, about 9.6M shares. The commercial reviewer's yearly cash sketch, with a launch build of about $750M in 2031 and 2032, points to $500M or more ($14.33 after costs); a launch that costs more than the model's margin allows would need about $260M more. $500M of at-the-market capacity was unused at 30 Sep 2026.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $1.75B, or $19.75 per diluted share (88.34M shares), against the $106.01 price, a gap of -81%; after $140M a year of overhead, research outside the modelled drugs and pre-launch selling cost to the start of 2033, with the $190M raise that needs, it is $13.46 (-87%; $12.77 with no raise), and the stress test gives $13.66 (-87%). The evidence is better than most Phase 2 evidence (two placebo-controlled trials on the registration endpoint, a proven target), and the model credits that with 45% odds of approval, but even with approval certain and Guggenheim's $7B of peak sales the value is $78.62. The price needs about $21.8B of peak sales at 45% odds or about $9.8B with approval certain, against $2.0B modelled and Skyrizi's $17.6B across all its uses. At the 9 Dec 2026 close of $97.225 the gaps are -80% and -86%. The price reads as a takeover value, which the tracker does not count."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ORKA-001, long-acting IL-23p19 antibody, moderate-to-severe plaque psoriasis",
+  "reason": "ORKA-001 has controlled proof in two placebo-controlled Phase 2 trials on the registration endpoint, a target proven by three approved antibodies, complete clearance across trials above the class leader's label figures, a possible once- or twice-yearly schedule, worldwide rights and US exclusivity to about the end of 2042, and a second long-acting antibody behind it. Those strengths belong in the case, not the grade: the tracker's Solid allows one clear weakness, and this asset has at least two, strong Phase 2 data still awaiting a Phase 3 that has neither started nor been agreed, and a crowded class in which it would be the fourth antibody of its kind, against copies of the leaders from about 2032, plus a single manufacturer and royalties to three licensors. Every other tracker record whose lead drug is in Phase 2 or earlier is Unproven. It would move toward Solid with a positive Phase 3 that holds complete clearance on once- or twice-yearly dosing.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "The 52-week data or Phase 3 do not hold complete clearance on dosing once or twice a year",
+   "Copies of Skyrizi and Tremfya, probably between about 2032 and 2035, AbbVie's own long-acting IL-23 antibody and oral IL-23 and TYK2 drugs within its life",
+   "A sole-source manufacturer, royalties to Paragon, Halozyme and possibly WuXi, and a first launch against the largest companies in dermatology"
+  ],
+  "checked": true,
+  "_checkNote": "Changed from Solid to Unproven by the second check, on the tracker's usage: Solid allows one clear weakness and this asset has at least two (no Phase 3 result; the fourth antibody of a crowded class) plus a single manufacturer, and every other record with a lead drug in Phase 2 or earlier is Unproven. The strength of the Phase 2 data is kept in the reason. The twelve-year exclusivity date was confirmed; the 2045 patents have not issued and are not counted."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 140,
+  "annualBasis": "Raised from $120M to $140M by the second check. General and administrative cost: $8.4M in Q3 2026, $33.8M a year including $17.6M of stock compensation (10-Q), rising with the commercial team built since the chief commercial officer joined in August 2026, and faster than the first draft's average; I take about $52M a year to the start of 2033. Research outside the three modelled lines: ORKA-004's first trial and its combination Phase 2 studies from 2027 (about $35M a year), ORKA-003, the second Hypercon target and new Paragon options (about $10M), and research staff and their stock compensation not charged to the lines (about $10M) = about $55M (my estimates; the company gives no split by programme). Selling, access and medical cost before launch beyond today's G&A: about $200M over 2029 and 2030 (the commercial reviewer's figure, in place of the first draft's $120M; no budget given), spread over the 6.1 years to the start of 2033 = about $33M a year. Total $52M + $55M + $33M = $140M a year. Without stock compensation (about $24M a year of it: $17.6M in G&A and about $6M of research) the figure is $116M and the value after costs $14.54 a share. Cross-check: the lines' remaining development ($360M to the start of 2031, $200M to 2032, $115M to 2033) is about $146M a year spread evenly; with $140M that is about $286M a year against $249M a year of operating expense at the Q3 2026 rate ($212M in cash, without stock compensation), the gap being the Phase 3 programme the company says will raise costs significantly. The odds reviewer's range was $120M to $135M ($13.68 after costs at $135M). Both reviewers call the development costs plausible and on the low side: the leaders' approvals each rested on about 2,000 to 2,500 patients in several Phase 3 trials, some against an active comparator, and $115M is lean for two hidradenitis Phase 3 trials; with ORKA-001's at $500M the value is $18.58 ($12.32 after costs). Not charged: selling cost after launch, which the tracker leaves to the margin; a first launch could exceed that room by about $290M in 2031 and 2032, about $1.7 a share (my estimate).",
+  "untilYear": 2033,
+  "untilBasis": "ORKA-001 is modelled to launch at the start of 2031; the tracker charges corporate cost for two years after a first launch, so to the start of 2033. Modelled ORKA-001 sales are about $39M in 2031, $313M in 2032 and $752M in 2033 before risk weighting. The company's guidance of cash through an anticipated BLA filing fits a filing about the end of 2029.",
+  "raiseUSDm": 190,
+  "raiseBasis": "From 30 Sep 2026 to the start of 2033 is 6.25 years. Cash need on these inputs: the spending in cash, $116M a year x 6.25 = $725M (the $140M a year less about $24M a year of stock compensation, $150M in all, which uses no cash); development of the three lines, not risk-weighted, $360M + $200M + $115M = $675M; capital spending negligible ($0.2M in nine months). Need $1,400M against $1,206.6M of cash: a shortfall of about $193M, entered as $190M. Inflows: none counted. The first draft credited about $99M of profit from the first two years of sales; that is not contracted and sits in a drug line, so the second check removed it, as the tracker's schedules count only contracted inflows. Interest income ($12.2M in Q3 2026, falling as cash is spent) is not counted, by convention. The tracker counts the new shares at the model value of $19.75 a share, because that is below the $106.01 price: about 9.6M new shares, 11% of today's diluted count. With no raise at all the value after costs is $12.77 a share in place of $13.46. A larger raise would not be the cautious assumption here: at a model value above the value after costs, each extra dollar raised lifts the per-share figure. The commercial reviewer would enter $500M or more ($14.33 after costs), from a yearly cash sketch of about $2.1B to the end of 2032 against cash and interest of about $1.36B, starting from today's cash operating cost of about $212M a year before any Phase 3; not taken, because his sketch holds a launch build ($450M in 2031 and $300M in 2032) that the model leaves to the margin once sales begin, and research spending above the lines' costs that neither reviewer turned into a development cost. A launch that costs more than the model's margin allows would leave a further shortfall of about $260M, to be raised, borrowed or found from a partner outside the US; the $500M at-the-market programme is in place.",
+  "_checkNote": "The second check raised the yearly figure from $120M to $140M, mainly for a pre-launch selling build of about $200M in place of $120M, and rebuilt the raise as a cash schedule: it removed about $99M of uncontracted launch profit the first draft counted as an inflow and the stock compensation in the yearly figure, which gives a shortfall of about $193M and a $190M raise in place of none. The new shares are counted at the model value. The commercial reviewer's $500M raise and the odds reviewer's $120M to $135M a year are given as sensitivities."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "orka-001-plaque-psoriasis",
+  "drug": "ORKA-001",
+  "indication": "Moderate-to-severe plaque psoriasis in adults",
+  "evidence": "Two randomized, double-blind, placebo-controlled Phase 2 trials met their primary endpoint, PASI 100 at Week 16, the registration endpoint: 63.5% (40/63) against 1 of 21 on placebo in EVERLAST-A, and 61% against 0% at the same 600 mg dose in EVERLAST-B (187 patients, p<0.0001), with a dose response; PASI 100 rose to 71% at Week 28 without further dosing. The evidence itself meets the tracker's test for a strong signal; the grade is Early signal because that grade also requires a pivotal trial running with an agreed design, and the Phase 3 has neither started nor been agreed.",
+  "vsStandard": "No head-to-head trial. Across trials, the leading antibody's US label (Skyrizi, revised October 2026) gives complete clearance (PASI 100) at Week 16 of 36% (109 of 304), 51% (149 of 294) and 47% in its three psoriasis trials, and PASI 90 of 75%, 75% and 73%, against ORKA-001's 61% to 64% and 83% to 86%: 10 to 28 points higher on PASI 100, in trials that enrolled different patients at different times. Bimzelx reached PASI 90 of 91%; oral Icotyde PASI 100 27%. The ORKA-001 arms hold 46 to 63 patients, so the gap cannot be stated with confidence. Its other claim, dosing once or twice a year, rests on drug levels for a year after one dose and has no response data beyond Week 28.",
+  "mechanism": "Validated: IL-23p19 blockade is approved in psoriasis in Skyrizi, Tremfya and Ilumya. The new element is the long half-life (about 100 days), which allows fewer doses and may lift clearance through higher exposure.",
+  "path": "Phase 3 at 600 mg is planned for the first half of 2027 pending talks with regulators; design not disclosed. On my estimates the topline comes about the end of 2028, the BLA about the end of 2029 and a launch at the start of 2031. No designation.",
+  "risk": "Clearance fading on once-yearly or twice-yearly dosing; long-term safety at higher exposure with a long half-life; supply from a single manufacturer; a Phase 3 larger or longer than planned.",
+  "provesIt": {
+   "event": "EVERLAST-A 52-week data (December 2026), then the Phase 3 start with an agreed design (1H 2027) and EVERLAST-B's once-yearly maintenance data (2H 2027)",
+   "date": "2026-12-20"
+  },
+  "_checkNote": "Kept at Early signal by both reviewers: the evidence is strong, but no Phase 3 has started or been agreed with the FDA. The comparison with the leading antibody now uses the per-trial figures in its US label (36% to 51% PASI 100 at Week 16) in place of a network meta-analysis's 40%, so the cross-trial gap is 10 to 28 points, not 20 or more."
+ }
+}

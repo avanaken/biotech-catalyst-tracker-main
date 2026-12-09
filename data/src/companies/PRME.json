@@ -1,0 +1,734 @@
+{
+ "ticker": "PRME",
+ "name": "Prime Medicine, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Cambridge, Massachusetts",
+ "website": "https://primemedicine.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found in the EDGAR filing list or news read on 9 Dec 2026. The largest holders are ARCH Venture Partners (8.3% after the November 2026 offering, Schedule 13D/A), GV (9.17% in Feb 2026), Bristol Myers Squibb (6.10%, from its 2024 share purchase) and ARK (5.54%). The 6 Jul 2026 arbitration award settled the dispute with Beam Therapeutics in Prime's favour. The Form 10-Q for the quarter to 30 Sep 2026 states substantial doubt about the company's ability to continue as a going concern; the follow-on offering that closed in November 2026 came after the balance-sheet date and was not counted in that assessment. The chief executive has led the company since May 2025 and a new chief financial officer joined in April 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Prime Medicine develops prime editing, a gene-editing method that rewrites a stretch of DNA without cutting both strands: it plans a US filing in the first half of 2027 for PM359 in a rare immune disease on the results of two patients, dosed the first person with an in vivo prime editor (PM577a, Wilson disease) in October 2026, and expects first human data for PM577a and PM647a (alpha-1 antitrypsin deficiency) in 2027.",
+ "whyOnList": "On the tracker's New mechanisms list for PM359, PM577a and PM647a (prime editing has no approved medicine), and researched on 9 Dec 2026 to replace the first-pass row. At $4.04 the market cap is $900.9M on 222.99M shares, about $705M above pro forma cash of $195.9M, for a two-patient filing in a disease with about 50 eligible US patients, one Wilson patient dosed with no data and an editing platform. The model values the two drug lines below zero (PM359 -$24M, PM577a -$25M) and the possible priority review voucher, which needs clinical data from children that the two adult patients may not supply, at $15M, so the equity value is below cash: $0.71 per diluted share (-83% against the price) and $0.92 under the stress test. The value after overhead and the raises the plan needs, with the new shares counted at the model value, is about $0.30 a share. What the market pays for is the platform and the larger in vivo programmes the model cannot yet value; 2027 brings the first human data on both liver programmes and the PM359 filing.",
+ "therapeuticAreas": [
+  "Genetic medicine",
+  "Rare disease",
+  "Hepatology",
+  "Immunology"
+ ],
+ "market": {
+  "price": 4.04,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 900.9,
+  "sharesBasicM": 222.99,
+  "sharesDilutedM": 229.5,
+  "sharesNote": "Basic: 181,921,405 shares at 31 Oct 2026 (cover of the Form 10-Q for the quarter to 30 Sep 2026) plus 41,071,428 shares sold in the November 2026 follow-on at $3.50 (35,714,286 base and 5,357,142 option shares, fully exercised; the underwriting 8-K of 10 Nov 2026 says the offering was expected to close on or about 12 Nov 2026, and the 10-Q filed 12 Nov 2026 reports the shares as issued and sold in November) = 222,992,833, about 222.99M; $4.04 x 222.99M = $900.9M. At-the-market sales after 31 Oct 2026 were not found. One class of common stock; not depositary shares. Diluted adds, by the treasury-stock method at $4.04: 21,387,395 time-based options at a weighted average exercise price of $3.55 = +2.59M net (the 10-Q gives no breakdown by exercise price, and options above $4.04 were repriced to $4.04 on 1 Aug 2025, so many sit exactly at the price and the aggregate method is an approximation); the 829,564 vested performance options at $5.24 are out of the money (0); the 1,100,000 unvested performance options at about $2.42 (my arithmetic from the 10-Q averages) = +0.44M, counted because their conditions are not disclosed; and 3,472,546 unvested performance-based restricted shares counted in full for the same reason. Diluted = 222.99 + 2.59 + 0.44 + 3.47 = 229.50M. No warrants, pre-funded warrants, convertibles or restricted stock units are outstanding (10-Q). At the mean analyst target of $7.39 the count would be about 238.56M (options +11.11M, vested performance options +0.24M, unvested performance options +0.74M, restricted shares +3.47M).",
+  "cashUSDm": 195.9,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported at 30 Sep 2026 (10-Q): cash and cash equivalents $54.9M plus short-term investments $6.3M = $61.2M (the Q3 release gives $61,157k); this already includes $2.8M net from 626,616 at-the-market shares sold in Q3. Pro forma, my arithmetic: plus about $134.7M net from the November 2026 follow-on ($143.7M gross less about $9.1M of costs, 10-Q subsequent-events note; closed on or about 12 Nov 2026), whose shares are in the count = $195.9M. Left out: restricted cash of $13.7M, which secures letters of credit under the leases and is not free to spend. The company's own pro forma figure, about $209.5M, is $13.7M higher because it includes that restricted cash, which backs letters of credit under the leases ($74.8M + $134.7M). No filing gives the cash used between 30 Sep and the offering, so none is taken off; at the Q3 rate of operating cash use ($36.7M a quarter) about $25M would have been spent by the 25 Nov 2026 price date, which the model does not deduct, as in the other records.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, convertibles, royalty financings or equipment loans (10-Q). Not counted as debt: the Cystic Fibrosis Foundation research funding liability of $18.0M ($12.0M under the 2024 agreement and the $6.0M Royalty Funding of 2025). The 10-K and 10-Q carry it as a liability because it becomes repayable on a change of control, and unused funds must be returned; otherwise the Foundation is paid by royalties on cystic fibrosis products and a share, capped at 2.5 times its net funding, of proceeds from a sale, licence or change of control. It has no maturity and no interest, the cystic fibrosis programme is preclinical and not valued here, and the tracker values the company as it stands, not in a sale, so I leave it out; counted as debt it would take $0.08 a share off the model value ($0.63 instead of $0.71). Also left out by the tracker's definition: operating lease liabilities of $110.4M (undiscounted payments $168.2M, the Cambridge lease to 2034; the rent is in the yearly spending) and deferred revenue of $59.8M from Bristol Myers Squibb, which is work owed, not money. Owed to others but not on the balance sheet: Broad Institute milestones of up to $20.0M in development and $54.0M on sales per licensed product and a mid-single-digit royalty (in each line's cost and margin), a low-single-digit royalty to Beam on products using Beam-licensed technology (in the margin), and the $5.0M a year pledge to Broad and Harvard (in the yearly spending).",
+  "quarterlyOpexUSDm": 44.1,
+  "runwayGuidance": "Q3 2026 release and 10-Q (12 Nov 2026): cash, equivalents and investments at 30 Sep 2026, with the $134.7M net from the November offering, are expected to fund operating expenses and capital spending through 2027; every statement earlier in 2026 had said into 2027. The same 10-Q states that substantial doubt exists about the company's ability to continue as a going concern for 12 months from the date of the statements, because the offering, which closed after the balance-sheet date, could not be counted as probable. No numeric guidance for expenses or cash use. Operating cash use was $120.4M in the nine months to 30 Sep 2026 ($42.7M, $41.0M and $36.7M by quarter) and $162.6M in 2025.",
+  "ltmRevenueUSDm": 8.3,
+  "consensusPriceTargetUSD": 7.39,
+  "analystRatingSummary": "12 analysts (S&P Global data on stockanalysis.com, updated 16 Nov 2026; secondary source): consensus Strong Buy, mean target $7.39, median $8.00, range $4.25 to $11. Latest named targets: H.C. Wainwright $8 (16 Nov 2026), BMO Capital $9 and Oppenheimer $11 (13 Nov 2026), LifeSci Capital $6 (5 Oct 2026). TipRanks shows 6 analysts and an average of $8.60. Revenue consensus $12.1M for 2026 and $14.5M for 2027; no published peak-sales figure for any Prime drug was found."
+ },
+ "otherAssetsUSDm": 15,
+ "otherAssetsNote": "One item, risk-weighted: the rare pediatric disease priority review voucher that an approval of PM359 could bring. PM359 holds Rare Pediatric Disease designation (Q3 2026 release, RMAT release), and under the 2026 extension of the programme no voucher may be awarded after 30 Sep 2029 (21 USC 360ff(b)(5); 10-K), so approval must come by that date. The statute also gives a voucher only to an application that relies on clinical data from studies in a paediatric population (21 USC 360ff(a)(4)(D)). Both patients treated with PM359 were adults, aged 18 and 57 (NEJM); the trial was to treat ages 12 to 17 and then 6 to 11 after the adults, but enrolment has stopped and the registry gives its primary completion as January 2030. The statute speaks of diseases of people from birth to 18 years but does not define a paediatric population, so whether data from an 18-year-old count is uncertain; the two reviewers put the chance that a filing on the present data qualifies at 40% and 50%, and I take the more cautious 40%. As in the Rocket record, whose voucher was sold for $180M gross in June 2026 and is now in its cash, I value a voucher at $180M (Ultragenyx sold two for $210M and $203M in 2026) x the 25% approval odds of the PM359 line x 40% that the application qualifies x a discount of 0.83 for a sale about mid-2028 (1.6 years at 12%) = about $15M (the first draft, without the paediatric condition and at 30% odds, had $45M). If approval slips past September 2029 there is no voucher; at a $210M sale price the item would be about $17M ($0.72 a share against $0.71). The company itself makes no voucher claim for PM359 (November 2026 presentation). PM577 also holds Rare Pediatric Disease designation, but it cannot be approved before the programme ends, so no voucher is counted for it. Not valued: milestones and royalties from Bristol Myers Squibb (more than $3.5B in headline milestones, including up to $185M preclinical, none received, the nearer amounts and triggers not disclosed and all constrained in the accounts), Beam's option and milestone payments (none designated), PM647a, PM577b, the cystic fibrosis programme and the platform. Tax: federal operating losses of $429.2M (no expiry), state losses of $421.9M and research credits of $19.7M federal and $13.0M state at 31 Dec 2025, under a full valuation allowance and with no Section 382 study done (10-K); the tracker taxes every drug's profit at 21% and does not value tax losses, so this is unvalued.",
+ "thesis": {
+  "bull": [
+   "Prime editing worked in people: in the two PM359 patients (NEJM, December 2025) 69% and 83% of neutrophils regained their oxidative burst by day 30, three to four times the 20% level linked to protection, with engraftment in two to three weeks and no serious adverse event attributed to the editing.",
+   "PM359 holds RMAT, Fast Track, Orphan Drug and Rare Pediatric Disease designations and a filing is planned for the first half of 2027; approval before 30 Sep 2029 could bring a priority review voucher (vouchers sold for $180M to $210M in 2026), but only if the application relies on clinical data from children, and the two patients treated were 18 and 57, so whether it would qualify is uncertain.",
+   "PM577a is the first in vivo prime editor dosed in a person (October 2026). It corrects the commonest Wilson disease mutation in the liver, edited more than 80% of liver cells in humanised mice, and could free patients from lifelong chelators or zinc; the nearest rival one-time therapy (Ultragenyx's UX701) was ended in November 2026.",
+   "The arbitration award of 6 Jul 2026 confirmed that PM647a for alpha-1 antitrypsin deficiency is within Prime's rights; its IND was cleared in September 2026 and first data are guided for 2027.",
+   "Bristol Myers Squibb paid $110M (half up front, half for shares) for prime-edited T-cell therapies with more than $3.5B of milestones, and the FDA's draft guidance on individualised editing (28 Oct 2026) could let one application cover several versions of an editor, which suits Prime's swap-the-guide approach."
+  ],
+  "bear": [
+   "PM359 rests on two adult patients followed for four and six months, the trial stopped enrolling after them, the FDA has not said that two patients suffice, and the company spent a year trying to partner the programme before taking it back. Only about 50 US patients would be eligible, and each is treated once.",
+   "PM577a has no human data. The bar for a one-time Wilson therapy is that most patients stop standard treatment, which UX701 failed; two liver-directed editing medicines delivered by lipid nanoparticle had serious liver safety events (Intellia's nex-z, Verve's VERVE-101).",
+   "In alpha-1 antitrypsin deficiency Beam's base editor is already dosing a pivotal cohort with an accelerated path agreed in outline, and Wave's RNA editor has repeat-dose data; PM647a has dosed nobody.",
+   "Cash of about $196M lasts through 2027 at a run-rate of about $150M to $175M a year, the 10-Q states substantial doubt about the company as a going concern, and the shares have been sold at $3.30 (August 2025) and $3.50 (November 2026); on this model the plan needs about $1.3B more before a Wilson launch.",
+   "The company owns no issued patent; its core rights are licensed from the Broad Institute (expiring from 2040), third parties have filed prior art against some of them, and it may need licences to other editing patents."
+  ],
+  "keyDebate": "Is prime editing a platform whose first in vivo data in 2027 will open large liver diseases, as the $705M the market pays above cash implies, or a set of early programmes, one tiny filing and an uncertain voucher, worth less than the cash, as a drug-by-drug model says? On this model PM577a alone would need peak sales of about $13.0B to support the price; the case for the shares rests on programmes the model cannot yet value."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026 (guided as a 2026 goal; not announced by 9 Dec 2026)",
+   "certainty": "guided",
+   "event": "In vivo proof-of-concept data in cystic fibrosis (preclinical, funded in part by the Cystic Fibrosis Foundation; no line in the model) and further strategic partnerships, both named as 2026 goals in the November 2026 presentation",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Restored CFTR function in a large-animal model after lipid nanoparticle delivery to the airway, and a partnership with money paid up front.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026072713/nov_2026xcorpxpres.htm"
+  },
+  {
+   "date": "2027-03-04",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Early March 2027 (estimated from the 3 Mar 2026 date of the last annual results)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and the 10-K: year-end cash, runway, the going-concern assessment and an update on the PM359 filing",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Runway still through 2027 or longer, the going-concern doubt lifted now that the offering is in the accounts, and a stated FDA view on the PM359 filing package.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073372/q320268-kex991xpressrelease.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided: trial initiation in 2027; the registry's estimated start of October 2026 has passed)",
+   "certainty": "guided",
+   "event": "First patient dosed with PM647a in the Phase 1/2 trial in alpha-1 antitrypsin deficiency (NCT07887347, 54 planned; not yet recruiting on 9 Dec 2026; PM647a has no line in the model)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First dosing in the first half of 2027, with US sites listed on the registry.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07887347"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (guided)",
+   "certainty": "guided",
+   "event": "BLA submission for PM359 in p47phox chronic granulomatous disease, after what the company calls final FDA alignment, on the two-patient Phase 1/2 data",
+   "assetId": "pm359-p47-cgd",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Submitted by mid-2027 with a stated FDA agreement on accelerated approval on the oxidative-burst biomarker, without a requirement to treat more patients first; a partner named for sales would also help.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073372/q320268-kex991xpressrelease.htm"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "About 60 days after submission (estimated)",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the PM359 BLA: acceptance, priority review (available under RMAT) and goal date",
+   "assetId": "pm359-p47-cgd",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Accepted with priority review and a goal date about eight months after submission.",
+   "sourceUrl": "https://www.biospace.com/press-releases/prime-medicine-receives-u-s-fda-regenerative-medicine-advanced-therapy-rmat-designation-for-pm359-for-the-treatment-of-chronic-granulomatous-disease-cgd"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; quarter not given, Q3 is my estimate)",
+   "certainty": "guided",
+   "event": "Initial clinical data for PM577a in H1069Q Wilson disease: safety and early copper and editing measures from the first dose cohorts (NCT07748403)",
+   "assetId": "pm577a-wilson-h1069q",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "No dose-limiting toxicity or serious liver-enzyme rise, editing shown on liver biopsy, rising ceruloplasmin and falling non-ceruloplasmin-bound copper, and a first patient able to come off chelators or zinc.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073372/q320268-kex991xpressrelease.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (my estimate; guidance through 2027)",
+   "certainty": "estimated",
+   "event": "Equity raise: cash is guided through 2027 and the plan modelled here needs about $1.3B more by 2035",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Money raised after positive in vivo data at a price above $3.50, or a partnership that pays up front for PM647a or another liver programme.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073392/prme-20260930.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided)",
+   "certainty": "guided",
+   "event": "Initial clinical data for PM647a in alpha-1 antitrypsin deficiency (lung-only adults first; no line in the model)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Total AAT above 11 uM with most of it the normal M form after one dose, at least level with Beam's BEAM-302 (13.5 to 16.1 uM at 60 mg), and no serious liver-enzyme rise.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073372/q320268-kex991xpressrelease.htm"
+  },
+  {
+   "date": "2028-02-29",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Early 2028 (estimated: a 1H 2027 submission plus an eight-month priority review)",
+   "certainty": "estimated",
+   "event": "FDA decision on PM359 (the odds shown are for approval if the BLA is submitted as planned; approval of any kind is modelled at 25%: 45% for the submission x 55%), with a rare pediatric disease priority review voucher on approval only if the application meets the statute's condition of clinical data from children",
+   "assetId": "pm359-p47-cgd",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Accelerated approval for p47phox CGD patients from age 6 or 12 with the NCF1 delGT mutation, a voucher issued (uncertain, because both patients treated were adults), and a confirmatory study that can run after approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026013569/prme-20251231.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "pm359-p47-cgd",
+   "drug": "PM359",
+   "brand": "none yet",
+   "codes": "PM359",
+   "indication": "Chronic granulomatous disease caused by the NCF1 delGT mutation (p47phox CGD), patients aged 6 and over",
+   "modality": "ex vivo gene editing (prime-edited autologous stem cells, cell therapy)",
+   "target": "NCF1 (p47phox)",
+   "mechanism": "The patient's own blood stem cells are collected, the two-letter deletion in NCF1 that disables the neutrophil enzyme NADPH oxidase is corrected by prime editing in the laboratory, and the cells are returned in one infusion after busulfan conditioning. Corrected neutrophils regain the oxidative burst they need to kill bacteria and fungi.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2 (NCT06559176, open label, single arm, 12 planned): two adult men treated, results published in NEJM (e-published 7 Dec 2025) and at ASH 2025; the latest company summary (10 Nov 2026) shows the effect maintained to six months. The NEJM paper says the study was stopped after the two patients at the sponsor's discretion, for reasons unrelated to safety or efficacy; the company's web page says it is not enrolling; the registry still shows enrolling by invitation with primary completion in January 2030. I take it that no more patients are being treated. The company plans a BLA in the first half of 2027 after final FDA alignment and has said it believes the data may be sufficient for accelerated approval; no agreement with the FDA is disclosed. Staged here as Phase 2 (a Phase 1/2 trial from which registration is sought), not Filed.",
+   "designations": "RMAT (June 2026), Fast Track, Orphan Drug and Rare Pediatric Disease (grant dates not found).",
+   "rights": "Wholly owned (November 2026 presentation). In May 2025 the company deprioritised CGD, stopped X-linked CGD and said it would seek a partner for PM359; none was announced, and from August 2026 the company has described PM359 as its own, with a BLA planned and a commercial launch named among its forward-looking statements. Owed: Broad Institute clinical and regulatory milestones of up to $20.0M per licensed product and up to $54.0M on sales, and a mid-single-digit royalty; a low-single-digit royalty to Beam on products that use Beam-licensed technology (whether PM359 does is not stated).",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "Sold by Prime in the US through a few qualified treatment centres; no plan outside the US is stated, so all sales are US. Start from the 40% the tracker uses for Rocket's Kresladi (the cell and gene therapy range of 35 to 50, lowered for the fixed manufacturing and commercial cost of about 10 patients a year); take 4 points off for half Kresladi's volume (about 5 patients a year) and 6 points for the Broad royalty (mid-single-digit, about 5%) and a possible Beam royalty (about 1%) = 30%. If Prime still partners it, the company would keep a royalty of perhaps 10% to 15% less the Broad share of sublicence income (low double digits): about 13%; at 15% the model value is $0.70 against $0.71, because the line is so small. The Broad development milestones are in the remaining cost, not the margin.",
+   "peakSalesUSDm": 15,
+   "peakSalesBasis": "My estimate; no published figure found. A wave, not a plateau. Patients: the company counts about 50 eligible US patients (BioPharma Dive, 4 Mar 2026). Independently, CGD occurs in about 1 in 200,000 US births, p47phox CGD is about 25% of cases and about 80% of p47phox patients carry the delGT mutation (Zerbe and Holland 2024; NEJM): with about 3.6M US births that is about 3.6 new delGT patients a year, many of whom will have a donor transplant as children. I assume about 60% of the 50 prevalent patients (about 30) and about 40% of new patients (about 1.5 a year) are treated, and nothing outside the US, where no plan or designation exists. Price: about $3.0M net per patient, my assumption; the price of comparable one-time stem-cell therapies has not been disclosed in the fact files (the Rocket record assumes $3.5M for Kresladi, itself an assumption); I take less because most eligible patients are adults with a working, if imperfect, standard of care (prophylaxis, with transplant as the cure). Turning this into the engine: about 5 patients a year at $3.0M = $15M at peak, reached two years after a launch at 2028.75; sales hold at that level while the prevalent pool is worked down (to 2034) and then fade along the engine's gene-therapy curve to about 6M by 2039, standing for the trickle of new patients. The engine's sales add up to about $140M, about 46 patients, against about 30 prevalent plus about 16 new patients over 2029 to 2039. Comparable launches: Kresladi (Rocket, severe LAD-I, accelerated approval 26 Mar 2026) had no product revenue by the third quarter of 2026, six months after approval, and the tracker models it at $40M at peak; William Blair's estimate of about $294M for Kresladi is far above anything a 50-patient pool could support. Casgevy, with a far larger market, sold $99M in Q3 2026, almost three years after approval, and only 39 of about 165 patients who had cells collected had been infused by September 2025, which shows how slowly busulfan-conditioned stem-cell therapies start. Second check: the price of the nearest comparison, Kresladi, is still not public, so $3.0M is an assumption; and the line loses money even if approval were certain (about -$28M): it is kept alive by the voucher.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.75,
+   "yearsToPeak": 2,
+   "loeYear": 2034,
+   "loeBasis": "Exclusivity is not what ends the sales here. As a biologic PM359 would have 12 years of US reference-product exclusivity from an approval assumed for 2028, to about 2040, which is also the earliest expiry of the in-licensed Broad patents (the company owns no issued patent and no product-level patent was found); US orphan exclusivity of seven years would run to about 2035. I set the engine's loss-of-exclusivity year to 2034, when on my patient arithmetic the prevalent pool has been treated, so that its decline curve stands for the much smaller flow of new patients; it is a device for the wave, not a patent date. Medicare could set a price only from the thirteenth year after licensure (about 2041), and an orphan-only drug may be excluded altogether, so negotiation does not bind. With the year two years earlier (2032) the value is $0.70 a share against $0.71.",
+   "remainingDevCostUSDm": 45,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% (the tracker's rule). Up, about 25 points: a large, consistent effect on a biomarker the field accepts, 69% and 83% of neutrophils with oxidative burst at day 30 against the 20% threshold linked to protection, held to six and four months, in a peer-reviewed paper; prompt engraftment and no serious adverse event attributed to the editing; and ex vivo stem-cell gene therapies for inherited immune and blood diseases have a strong approval record, the FDA having given Kresladi accelerated approval on a protein-expression biomarker in March 2026. Up, 5 points: RMAT, Fast Track, Orphan and Rare Pediatric Disease designations, and an FDA openly looking for faster routes in very small populations. Down, 10 points: two patients, four and six months of follow-up, and no FDA agreement disclosed that this suffices; the company still speaks of final FDA alignment. Down, 5 points: the trial stopped after two patients and is not enrolling, so if the FDA wants more patients before approval the trial must reopen, and the registry and the company disagree about its status. Down, 5 points: the company offered the programme for partnering from May 2025 and found no partner, so its commitment to sell a drug for about 50 patients is untested. Down, 5 points: the first prime-edited product, with a new manufacturing process for the FDA to review. Down, 5 points (second check): no child has been treated although the label sought starts at age six, and the NEJM paper says that treating anyone else depends on the sponsor finding another route. Result 25%. Peers: Rocket's RP-A501 in Danon disease (Phase 3, 40%) and Lexeo's LX2006 (Phase 3, 45%) sit higher with more patients treated; Beam's risto-cel (80%) has a completed pivotal trial; Rocket's RP-A601 (Phase 1, 8%) has no efficacy data. Next step 45%: that the BLA is submitted in 2027 without a requirement to treat more patients first, cut from 55% because the main doubt, whether the FDA will take a filing on two adults, falls on this step; approval given a submission about 55%; 45% x 55% = 24.75%, about 25% overall.",
+   "keyTrial": "NCT06559176: Phase 1/2, open label, single arm, multicentre (UCLA, NIH Clinical Center, Sarah Cannon, CHU Sainte-Justine, UCL), 12 planned, adults first then ages 12 to 17 and 6 to 11; busulfan conditioning and one infusion of prime-edited CD34+ cells; primary endpoints adverse events to month 12 and the share with sustained NADPH oxidase activity at months 6 and 12. Two patients treated.",
+   "efficacy": "Patient 1 (18 years; 9.1 million cells/kg, about 68% of colony-forming cells corrected): neutrophils engrafted day 16, platelets day 19; 69% oxidative-burst-positive neutrophils at day 30, maintained to six months; antimicrobial prophylaxis stopped at day 181. Patient 2 (57 years; 4.3 million cells/kg, about 91% corrected): neutrophils day 14, platelets by day 12 with no transfusion; 83% positive at day 30, maintained to four months; colitis eased and faecal calprotectin fell. The company's November 2026 summary: about three to four times the therapeutic threshold, held to six months, the longest follow-up reported.",
+   "safety": "No serious adverse events and no events attributed to PM359; toxicities were those of busulfan (low blood counts, mouth sores, metabolic changes). Patient 1 had two episodes of grade 2 high blood pressure and grade 1 dizziness on the day of infusion, which resolved. In the laboratory, fewer than 2% of cells carried unintended small changes at the target, no off-target editing was found at 550 sites tested, and prime editing did not cause the large deletions between NCF1 and its look-alike genes that Cas9 cutting caused.",
+   "evidenceGaps": "Two patients, both adults; no child treated, though the indication would include children. Follow-up of four and six months; no data after six months. No FDA statement on whether two patients suffice, on the endpoint or on a confirmatory study. Registry status (enrolling by invitation, 12 planned) conflicts with the NEJM paper and the company's web page. Grant dates of the designations, any plan outside the US, the price and the selling plan are not disclosed.",
+   "nextCatalyst": "BLA submission guided for the first half of 2027; an FDA decision about early 2028 if accepted with priority review.",
+   "competition": "Standard care is lifelong antibacterial and antifungal prophylaxis and, for those with a donor, a stem-cell transplant from another person, the only cure (survival above 90% in children transplanted under 14, with the risk of graft-versus-host disease). Interferon gamma-1b (Actimmune) is labelled for infections in CGD. Gene therapies for p47phox CGD are in early trials: NIAID's lentiviral pCCLCHIM-p47 (10 patients, primary completion March 2027), Great Ormond Street's pCHIM-p47 (5 patients, to 2029) and Somagenetix's SGX-001 (5 patients, to 2028). None has a pivotal plan, so PM359 is ahead by at least the filing.",
+   "categoryName": "Chronic granulomatous disease",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Allogeneic stem-cell transplant, antimicrobial prophylaxis, interferon gamma-1b (Actimmune), pCCLCHIM-p47 (NIAID, Phase 1/2), pCHIM-p47 (Great Ormond Street, Phase 1/2), SGX-001 (Somagenetix, Phase 1/2).",
+   "risks": [
+    "The FDA asks for more patients or longer follow-up before approval, which would push approval past 30 Sep 2029 and lose the voucher",
+    "Manufacturing review of a first prime-edited cell product delays approval",
+    "Few eligible adults choose busulfan conditioning over prophylaxis they already tolerate",
+    "The company again seeks to partner or shelve the programme to save cash"
+   ],
+   "sources": [
+    {
+     "name": "Gori et al., prime editing for p47phox chronic granulomatous disease, N Engl J Med",
+     "date": "2025.12.07",
+     "url": "https://doi.org/10.1056/NEJMoa2509807"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06559176 (PM359 Phase 1/2; read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06559176"
+    },
+    {
+     "name": "Prime Medicine Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073372/q320268-kex991xpressrelease.htm"
+    },
+    {
+     "name": "Prime Medicine corporate presentation, November 2026 (8-K exhibit)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026072713/nov_2026xcorpxpres.htm"
+    },
+    {
+     "name": "Prime Medicine FY2025 results release (accelerated approval statement)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026013565/fy20258-kex991xpressrelease.htm"
+    },
+    {
+     "name": "Prime Medicine RMAT designation release for PM359 (BioSpace copy; secondary source)",
+     "date": "2026.06.22",
+     "url": "https://www.biospace.com/press-releases/prime-medicine-receives-u-s-fda-regenerative-medicine-advanced-therapy-rmat-designation-for-pm359-for-the-treatment-of-chronic-granulomatous-disease-cgd"
+    },
+    {
+     "name": "Prime Medicine 8-K: restructuring, chief executive change and PM359 partnering (Ex 99.2)",
+     "date": "2025.05.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1894562/000119312525122156/d863812dex992.htm"
+    },
+    {
+     "name": "BioPharma Dive: Prime's PM359 filing plan, about 50 eligible US patients",
+     "date": "2026.03.04",
+     "url": "https://www.biopharmadive.com/news/prime-fda-gene-editing-rare-chronic-granulomatous-disease/813772/"
+    },
+    {
+     "name": "Zerbe and Holland, chronic granulomatous disease review, Immunological Reviews",
+     "date": "2024.03.01",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10950525"
+    },
+    {
+     "name": "BioPharma Dive: FDA approves Rocket's Kresladi",
+     "date": "2026.03.27",
+     "url": "https://www.biopharmadive.com/news/rocket-fda-kresladi-approve-leukocyte-adhesion-deficiency/815935/"
+    },
+    {
+     "name": "Vertex Q3 2026 results (Casgevy sales; finviz copy, secondary source)",
+     "date": "2026.11.03",
+     "url": "https://finviz.com/news/413471/vertex-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Prime Medicine 10-K for 2025 (licences, exclusivity, voucher programme)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026013569/prme-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "pm577a-wilson-h1069q",
+   "drug": "PM577a",
+   "brand": "none yet",
+   "codes": "PM577a (programme PM577)",
+   "indication": "Wilson disease in adults and adolescents carrying at least one ATP7B p.H1069Q allele",
+   "modality": "in vivo gene editing (prime editor mRNA and guide RNA in a liver-targeted lipid nanoparticle)",
+   "target": "ATP7B (p.H1069Q)",
+   "mechanism": "One intravenous infusion delivers a prime editor and its guide to liver cells, where it corrects the H1069Q mutation in ATP7B, the copper transporter that is faulty in Wilson disease. Corrected cells can load copper onto ceruloplasmin and excrete excess copper into bile, so the aim is to end lifelong chelator or zinc treatment.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1/2 (NCT07748403, open label, ascending single doses, 42 planned, ages 12 and over, patients stable on standard care for six months; New Zealand CTA June 2026, FDA IND July 2026). First patient dosed in October 2026, the first in vivo prime editing in a person; dose levels and cohort sizes not disclosed. Initial data guided for 2027; registry primary completion November 2028. No results. Staged as Phase 1: no human data.",
+   "designations": "Rare Pediatric Disease (October 2026). No orphan or fast-track designation found.",
+   "rights": "Wholly owned. Owed: Broad Institute milestones of up to $20.0M in development and $54.0M on sales and a mid-single-digit royalty; a low-single-digit royalty to Beam on products that use Beam-licensed technology (whether PM577a does is not stated). The lipid nanoparticle and guide designs are covered by the company's own pending applications.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Assumed sold by Prime in the US (about 55% of my peak) and in Europe (about 45%), directly or through a partner. US: 55%, the margin the tracker uses for a rare-disease launch with a small specialist sales force, lowered from the 65% guide for a one-time product with lipid nanoparticle manufacturing and treatment-centre support. Europe: about 35%, for lower prices or a partner's share. Blend 0.55 x 55 + 0.45 x 35 = 46%, less about 7 points for the Broad royalty (mid-single-digit, about 5%) and a possible Beam royalty (low-single-digit, about 2%) = 39%, kept at 40% (the first draft's 61:39 split gave 47% less 7 = 40%). Beam's record uses 42% for BEAM-302, an in vivo editor sold the same way (50% less about 8 points of royalties); mine is lower because Europe is a larger share of a Wilson market.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "My estimate; no published figure found. Patients: the company counts more than 20,000 people with Wilson disease in the US and Europe (March 2026 presentation) and a prevalence of about 1 in 30,000 worldwide; a genetic-database study put it at about 1 in 20,000 after removing low-penetrance variants (Wallace and Dooley 2020). Diagnosed: a US claims study (Komodo database, 2017 to 2019) found 21.2 diagnosed patients per million (Fang and others, BMJ Open 2024), about 7,100 people (my arithmetic, on about 335M people); for Europe I keep about 11,400, the first draft's population share of the company's 20,000 (the first draft took 8,600 for the US the same way): about 18,500 diagnosed. With H1069Q: the company says it is 30% to 50% of Wilson alleles in the US and Europe, which means 51% to 75% of patients carry at least one copy; a French paediatric registry found only 14% of alleles (about 26% of patients). I take 45%, inside that range: about 8,300 patients (US about 3,200, Europe about 5,100). Eligible (aged 12 or more, stable, no decompensated cirrhosis, no earlier reaction to lipid nanoparticles): about 70%, about 5,800 (US about 2,240, Europe about 3,590). Uptake: most patients are stable on cheap oral drugs, and in US claims only 360 of 2,115 patients with Wilson disease had ever filled a prescription for it, so I assume about 3.5% of the eligible pool is treated each year at peak, about 204 patients (US about 78, Europe about 126). Price: US about $1.8M net, my assumption: US pharmacy costs for adherent patients average about $157,000 a year ($189,000 for trientine, $253,000 for penicillamine, about $1,600 for zinc; Hedera et al. 2026), so ten years of chelator treatment costs more than that; I take less than the $2M the Beam record assumes for BEAM-302 because zinc is a cheap alternative. Europe about $0.9M. US 7,100 x 45% x 70% x 3.5% = 78.3 patients x $1.8M = $140.9M, plus Europe 11,400 x 45% x 70% x 3.5% = 125.7 patients x $0.9M = $113.1M, = $254.0M, rounded to $250M (the first draft had about $300M on 8,600 US patients). Low case about $100M (H1069Q nearer the French registry's share and 1% to 2% uptake a year, with the UX701 bar) and high case about $550M: the commercial reviewer's range. Nothing is added for Asia, where H1069Q is uncommon and R778L, the target of the preclinical PM577b, is the main variant. At about 204 patients a year the 5,800 eligible patients last far beyond the exclusivity period, so a plateau fits. Rivals by date: Monopar's ALXN1840, an oral chelator, is being filed (rolling NDA started July 2026); Ultragenyx ended its AAV gene therapy UX701 in November 2026; Chinese AAV and mRNA programmes are in early trials. Comparable sales: none; no one-time Wilson therapy is approved, and sales of Wilson drugs were not found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "Twelve years of US reference-product exclusivity from an approval assumed for about 2033 (it would be licensed as a biologic), to about 2045. That is later than the in-licensed Broad patents, the earliest of which expire in 2040; the company's own applications on guide RNAs, editors and lipid nanoparticles would run to 2042 to 2047 if granted, but none is issued and no product-level patent was found, so exclusivity, not the patents, sets the date. Medicare could set a price only from the thirteenth year after licensure (about 2046), after this date. Timeline, my estimate: Phase 1/2 to primary completion November 2028 (registry), a single-arm pivotal cohort with copper and stopping-treatment endpoints from about 2029 with a year of follow-up, a filing about 2032 and approval about 2033. Nothing is agreed with any regulator beyond the IND. With exclusivity two years shorter (2043) the model value is $0.70 a share against $0.71.",
+   "remainingDevCostUSDm": 175,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate from Phase 1 is about 10% (the tracker's rule), for a drug with no human data. Up, 3 points: a single-gene liver disease with measurable copper biomarkers, correction of the cause rather than a work-around, more than 80% of liver cells edited and liver copper normalised in humanised mice, and Rare Pediatric Disease designation. Down, 2 points: no human data at all, and the first in vivo use of prime editing, whose editing efficiency in the human liver is unknown. Down, 2 points: the bar is high; Ultragenyx ended UX701, an AAV gene therapy for Wilson disease, in November 2026 because most patients could not stop standard treatment, and that is the result a one-time therapy will be judged on. Down, 1 point: two liver-directed editing medicines delivered by lipid nanoparticle have had serious liver safety events (Intellia's nex-z: a grade 4 transaminase rise and hospitalisation that put its Phase 3 trials on hold in November 2025; Verve's VERVE-101: liver-enzyme rise and low platelets that paused it in April 2024), and Beam's BEAM-302 saw transient liver-enzyme rises. Result 8%. Peers: CRISPR's CTX310 (Phase 1, 12%) and Beam's BEAM-301 (Phase 2, 12%) both have human data; Rocket's RP-A601 (Phase 1, 8%) has none, as here. Next catalyst 45%: that the initial data in 2027 show editing and copper changes with no serious liver safety signal; approval after such data about 18%: 45% x 18% = 8.1%, about 8% overall.",
+   "keyTrial": "NCT07748403: Phase 1/2, open label, ascending single intravenous doses (cohorts 1 to 3, a fourth if needed), adults then adolescents, then expansion at the chosen dose; 42 planned; primary endpoint adverse events to week 48; secondary endpoints include dose-limiting toxicity (14-day window), meeting criteria to stop chelators or zinc, non-ceruloplasmin-bound copper, ceruloplasmin, copper-64 PET, liver copper and on-target editing by liver biopsy at weeks 24 and 48; 15 years of follow-up. Sites at Yale, Northwestern, Michigan, Texas, Seattle Children's and Auckland. A companion prescreening study (NCT07226622, 30 enrolled) finishes in December 2027.",
+   "efficacy": "No human data. Preclinical (company): more than 80% of liver cells edited in humanised mice with liver copper normal by eight weeks; about half of liver cells edited in monkeys (company figure reported by a secondary source); no off-target editing detected in patient-derived cells.",
+   "safety": "No human data. The trial excludes patients with earlier reactions to lipid nanoparticles or PEG. The company reports no double-strand breaks, unintended nearby edits or rearrangements in preclinical work. Class risk: liver-enzyme rises after lipid nanoparticle editing medicines from other companies (see the probability rationale), and one death: a patient given Intellia's nex-z had grade 4 rises in liver enzymes and bilirubin, was hospitalised and later died, which the company put down to complicating illnesses (BioSpace, 7 Nov 2025).",
+   "evidenceGaps": "No human data; dose levels and cohort sizes not disclosed. No regulator view on a pivotal design or on whether stopping standard treatment, or copper biomarkers, would support approval. Diagnosed Wilson patients outside the US (the US figure comes from one claims study of 2017 to 2019) and the share tested for their mutation were not found from a named source, and the share of patients with H1069Q differs between the company (30% to 50% of alleles) and a French registry (14%). No orphan designation found.",
+   "nextCatalyst": "Initial clinical data guided for 2027.",
+   "competition": "Standard care is lifelong copper chelators (penicillamine, trientine including Orphalan's once-daily Cuvrior) or zinc, with liver transplant the only cure. Monopar's ALXN1840 (oral bis-choline tetrathiomolybdate) met its Phase 3 endpoint on copper mobilisation and is under a rolling NDA started in July 2026, with Fast Track, Orphan and Rare Pediatric Disease designations. Ultragenyx ended UX701 (AAV) in November 2026; Vivet's VTX-801 (AAV) is inactive; GeneCradle's GC310 and other Chinese AAV and mRNA programmes are in early trials and do not depend on the mutation. No other in vivo editing programme for Wilson disease was found on the registry.",
+   "categoryName": "Wilson disease",
+   "categoryArea": "Hepatology and metabolic disease",
+   "categoryComparators": "Penicillamine, trientine (including Cuvrior), zinc acetate, ALXN1840 (Monopar, NDA), UX701 (Ultragenyx, ended), VTX-801 (Vivet), GC310 (GeneCradle), DSL101 (DSciLab).",
+   "risks": [
+    "Editing in the human liver is too low for patients to stop standard treatment, the bar UX701 failed",
+    "A liver safety event of the kind seen with other lipid nanoparticle editing medicines",
+    "Stable patients and their doctors prefer cheap oral drugs to an irreversible one-time edit",
+    "Fewer patients carry H1069Q than the company's figures suggest",
+    "The money to run a pivotal trial must be raised first"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07748403 (PM577a Phase 1/2; read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07748403"
+    },
+    {
+     "name": "Prime Medicine release: first patient dosed with PM577a (finviz copy; secondary source)",
+     "date": "2026.10.05",
+     "url": "https://finviz.com/news/398593/prime-medicine-announces-first-patient-dosed-in-global-phase-12-clinical-trial-of-pm577a-for-h1069q-mutated-wilson-disease"
+    },
+    {
+     "name": "Prime Medicine release: FDA clears the PM577a IND (BioSpace copy; secondary source)",
+     "date": "2026.07.23",
+     "url": "https://www.biospace.com/press-releases/prime-medicine-announces-u-s-fda-clearance-of-investigational-new-drug-application-for-pm577a-in-h1069q-mutated-wilson-disease"
+    },
+    {
+     "name": "Prime Medicine Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073372/q320268-kex991xpressrelease.htm"
+    },
+    {
+     "name": "Prime Medicine corporate presentation, March 2026 (patient figures, preclinical data)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026013565/fy20258-kex992xdeck.htm"
+    },
+    {
+     "name": "Prime Medicine corporate presentation, November 2026 (trial design)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026072713/nov_2026xcorpxpres.htm"
+    },
+    {
+     "name": "Wallace and Dooley, Wilson disease prevalence from genetic data, Hum Genet",
+     "date": "2020.08.01",
+     "url": "https://doi.org/10.1007/s00439-020-02161-3"
+    },
+    {
+     "name": "Couchonnal et al., French paediatric Wilson disease registry, Eur J Med Genet",
+     "date": "2021.10.01",
+     "url": "https://doi.org/10.1016/j.ejmg.2021.104305"
+    },
+    {
+     "name": "Hedera et al., US claims study of Wilson disease treatment and costs, Adv Ther",
+     "date": "2026.02.20",
+     "url": "https://doi.org/10.1007/s12325-026-03501-x"
+    },
+    {
+     "name": "Ultragenyx Q3 2026 results: UX701 ended; voucher sales (finviz copy; secondary source)",
+     "date": "2026.11.03",
+     "url": "https://finviz.com/news/414661/ultragenyx-reports-third-quarter-2026-financial-results-announces-substantial-expense-reductions-and-reaffirms-profitability-in-2027"
+    },
+    {
+     "name": "HCPLive: Monopar starts rolling NDA for ALXN1840",
+     "date": "2026.07.22",
+     "url": "https://www.hcplive.com/view/monopar-files-rolling-nda-alxn1840-wilson-disease"
+    },
+    {
+     "name": "AABB News: FDA clinical hold on Intellia's nex-z trials after a patient's hospitalisation",
+     "date": "2025.11.03",
+     "url": "https://www.aabb.org/news-resources/news/article/2025/11/03/fda-places-clinical-hold-on-intellia-s-gene-therapy-trials-following-patient-hospitalization"
+    },
+    {
+     "name": "BioPharma Dive: Verve pauses VERVE-101 after liver-enzyme rise",
+     "date": "2024.04.02",
+     "url": "https://www.biopharmadive.com/news/verve-pcsk-liver-enzyme-pause-trial/711936/"
+    },
+    {
+     "name": "Fang and others, Wilson disease in the USA: diagnosed prevalence from Komodo claims, BMJ Open",
+     "date": "2024.12.22",
+     "url": "https://doi.org/10.1136/bmjopen-2024-089032"
+    },
+    {
+     "name": "BioSpace: patient dies after receiving Intellia's nex-z",
+     "date": "2025.11.07",
+     "url": "https://www.biospace.com/drug-development/patient-dies-after-receiving-intellias-crispr-gene-therapy-candidate"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Prime Medicine 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073392/prme-20260930.htm"
+  },
+  {
+   "name": "Prime Medicine Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073372/q320268-kex991xpressrelease.htm"
+  },
+  {
+   "name": "Prime Medicine 10-K for 2025",
+   "date": "2026.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026013569/prme-20251231.htm"
+  },
+  {
+   "name": "Final prospectus supplement for the November 2026 follow-on (424B5)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073125/primemedicinefinal424b5nov.htm"
+  },
+  {
+   "name": "8-K: underwriting agreement for the November 2026 follow-on (closing expected on or about 12 Nov 2026)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073131/prme-20261110.htm"
+  },
+  {
+   "name": "8-K: preliminary cash and corporate presentation",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026072713/prme-20261110.htm"
+  },
+  {
+   "name": "Prime Medicine corporate presentation, November 2026 (8-K exhibit)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026072713/nov_2026xcorpxpres.htm"
+  },
+  {
+   "name": "Prime Medicine corporate presentation, March 2026 (8-K exhibit)",
+   "date": "2026.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026013565/fy20258-kex992xdeck.htm"
+  },
+  {
+   "name": "Prime Medicine FY2025 results release (8-K exhibit)",
+   "date": "2026.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026013565/fy20258-kex991xpressrelease.htm"
+  },
+  {
+   "name": "Prime Medicine Q1 2026 results release (8-K exhibit)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026031719/q120268-kex991xpressrelease.htm"
+  },
+  {
+   "name": "Prime Medicine Q2 2026 results release (8-K exhibit)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026053878/q220268-kex991xpressrelease.htm"
+  },
+  {
+   "name": "EDGAR company facts (XBRL figures from the 10-K and the 2026 10-Qs)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001894562.json"
+  },
+  {
+   "name": "8-K: restructuring, chief executive change and CGD deprioritised",
+   "date": "2025.05.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000119312525122156/d863812d8k.htm"
+  },
+  {
+   "name": "8-K: Final Award in the Beam Therapeutics arbitration",
+   "date": "2026.07.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026047590/prme-20260706.htm"
+  },
+  {
+   "name": "Schedule 13D/A, ARCH Venture Partners (holding after the offering)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894562/000119312526460600/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Gori et al., prime editing for p47phox chronic granulomatous disease, N Engl J Med",
+   "date": "2025.12.07",
+   "url": "https://doi.org/10.1056/NEJMoa2509807"
+  },
+  {
+   "name": "Prime Medicine RMAT designation release for PM359 (BioSpace copy; secondary source)",
+   "date": "2026.06.22",
+   "url": "https://www.biospace.com/press-releases/prime-medicine-receives-u-s-fda-regenerative-medicine-advanced-therapy-rmat-designation-for-pm359-for-the-treatment-of-chronic-granulomatous-disease-cgd"
+  },
+  {
+   "name": "Prime Medicine release: first patient dosed with PM577a (finviz copy; secondary source)",
+   "date": "2026.10.05",
+   "url": "https://finviz.com/news/398593/prime-medicine-announces-first-patient-dosed-in-global-phase-12-clinical-trial-of-pm577a-for-h1069q-mutated-wilson-disease"
+  },
+  {
+   "name": "Prime Medicine release: FDA clears the PM577a IND (BioSpace copy; secondary source)",
+   "date": "2026.07.23",
+   "url": "https://www.biospace.com/press-releases/prime-medicine-announces-u-s-fda-clearance-of-investigational-new-drug-application-for-pm577a-in-h1069q-mutated-wilson-disease"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06559176 (PM359; read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06559176"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07748403 (PM577a; read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07748403"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07887347 (PM647a; read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07887347"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07226622 (Wilson disease prescreening study; read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07226622"
+  },
+  {
+   "name": "Prime Medicine web pipeline page (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://primemedicine.com/pipeline/"
+  },
+  {
+   "name": "BioPharma Dive: Prime's PM359 filing plan, about 50 eligible US patients",
+   "date": "2026.03.04",
+   "url": "https://www.biopharmadive.com/news/prime-fda-gene-editing-rare-chronic-granulomatous-disease/813772/"
+  },
+  {
+   "name": "Zerbe and Holland, chronic granulomatous disease review, Immunological Reviews",
+   "date": "2024.03.01",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10950525"
+  },
+  {
+   "name": "BioPharma Dive: FDA approves Rocket's Kresladi",
+   "date": "2026.03.27",
+   "url": "https://www.biopharmadive.com/news/rocket-fda-kresladi-approve-leukocyte-adhesion-deficiency/815935/"
+  },
+  {
+   "name": "Ultragenyx Q3 2026 results: UX701 ended; voucher sales (finviz copy; secondary source)",
+   "date": "2026.11.03",
+   "url": "https://finviz.com/news/414661/ultragenyx-reports-third-quarter-2026-financial-results-announces-substantial-expense-reductions-and-reaffirms-profitability-in-2027"
+  },
+  {
+   "name": "Vertex Q3 2026 results (Casgevy sales; finviz copy, secondary source)",
+   "date": "2026.11.03",
+   "url": "https://finviz.com/news/413471/vertex-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Wallace and Dooley, Wilson disease prevalence from genetic data, Hum Genet",
+   "date": "2020.08.01",
+   "url": "https://doi.org/10.1007/s00439-020-02161-3"
+  },
+  {
+   "name": "Couchonnal et al., French paediatric Wilson disease registry, Eur J Med Genet",
+   "date": "2021.10.01",
+   "url": "https://doi.org/10.1016/j.ejmg.2021.104305"
+  },
+  {
+   "name": "Hedera et al., US claims study of Wilson disease treatment and costs, Adv Ther",
+   "date": "2026.02.20",
+   "url": "https://doi.org/10.1007/s12325-026-03501-x"
+  },
+  {
+   "name": "HCPLive: Monopar starts rolling NDA for ALXN1840",
+   "date": "2026.07.22",
+   "url": "https://www.hcplive.com/view/monopar-files-rolling-nda-alxn1840-wilson-disease"
+  },
+  {
+   "name": "Monopar Therapeutics 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001645469/000143774926036384/mnpr20260930_10q.htm"
+  },
+  {
+   "name": "AABB News: FDA clinical hold on Intellia's nex-z trials after a patient's hospitalisation",
+   "date": "2025.11.03",
+   "url": "https://www.aabb.org/news-resources/news/article/2025/11/03/fda-places-clinical-hold-on-intellia-s-gene-therapy-trials-following-patient-hospitalization"
+  },
+  {
+   "name": "BioPharma Dive: Verve pauses VERVE-101 after liver-enzyme rise",
+   "date": "2024.04.02",
+   "url": "https://www.biopharmadive.com/news/verve-pcsk-liver-enzyme-pause-trial/711936/"
+  },
+  {
+   "name": "BioPharma Dive: BEAM-302 data in alpha-1 antitrypsin deficiency",
+   "date": "2026.03.25",
+   "url": "https://www.biopharmadive.com/news/beam-base-gene-editing-clinical-data-aatd/815714/"
+  },
+  {
+   "name": "Beam Therapeutics: updated BEAM-302 data and pivotal plan at ERS (finviz copy; secondary source)",
+   "date": "2026.09.08",
+   "url": "https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-to-support-advancement-to-pivotal-development"
+  },
+  {
+   "name": "Alpha-1 Foundation copy of Wave release: full control of WVE-006",
+   "date": "2026.02.02",
+   "url": "https://alpha1.org/wave-life-sciences-announces-plans-to-accelerate-regulatory-engagement-with-full-control-of-wve-006-for-alpha-1-antitrypsin-deficiency"
+  },
+  {
+   "name": "BioPharm International: WVE-006 RestorAATion-2 data",
+   "date": "2026.05.20",
+   "url": "https://www.biopharminternational.com/view/wve-006-rna-editing-therapy-achieves-mz-like-phenotype-in-alpha-1-antitrypsin-deficiency-phase-1b-2a-trial"
+  },
+  {
+   "name": "KFF: Medicare negotiation timing and the 2025 orphan-drug change",
+   "date": "2025.10.20",
+   "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+  },
+  {
+   "name": "Stocktwits: editing stocks rise on FDA draft guidance for individualised gene editing (secondary source)",
+   "date": "2026.10.28",
+   "url": "https://stocktwits.com/news-articles/markets/equity/prme-beam-edit-ntla-crsp-stocks-gain-as-fda-signals-faster-route-for-patient-specific-gene-edits/cZU9Y9vR9GV"
+  },
+  {
+   "name": "Asianet Newsable: shares rise after the arbitration award against Beam (secondary source)",
+   "date": "2026.07.08",
+   "url": "https://newsable.asianetnews.com/markets/prme-surges-15-after-winning-arbitration-against-beam-clears-path-to-human-trials-for-its-gene-editing-drug-articleshow-gtroyop"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary source)",
+   "date": "2026.11.16",
+   "url": "https://stockanalysis.com/stocks/prme/forecast/"
+  },
+  {
+   "name": "Analyst ratings (TipRanks; secondary source)",
+   "date": "2026.12.08",
+   "url": "https://www.tipranks.com/stocks/prme/forecast"
+  },
+  {
+   "name": "21 USC 360ff, rare pediatric disease priority review vouchers (Cornell LII)",
+   "date": "2026.12.09",
+   "url": "https://www.law.cornell.edu/uscode/text/21/360ff"
+  },
+  {
+   "name": "Fang and others, Wilson disease in the USA: diagnosed prevalence from Komodo claims, BMJ Open",
+   "date": "2024.12.22",
+   "url": "https://doi.org/10.1136/bmjopen-2024-089032"
+  },
+  {
+   "name": "BioSpace: patient dies after receiving Intellia's nex-z",
+   "date": "2025.11.07",
+   "url": "https://www.biospace.com/drug-development/patient-dies-after-receiving-intellias-crispr-gene-therapy-candidate"
+  }
+ ],
+ "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances and corporate position; drugs, trials, regulatory position and patents; market, rivals and deals) compiled that day from SEC filings (the 10-K for 2025, the three 2026 10-Qs through EDGAR's XBRL data, the November 2026 prospectus supplement and 8-Ks), company releases and presentations, ClinicalTrials.gov, PubMed, rivals' releases and trade press. Release copies on BioSpace and finviz, the analyst pages and the trade press are secondary sources and are marked so. I opened the 10-Q and the underwriting 8-K myself to fix the offering's closing (expected on or about 12 Nov 2026 in the 8-K; reported as completed in November in the 10-Q filed 12 Nov 2026). Model check (engine run on the final inputs after the second check, valuation date 2026.9, discount rate 12%, tax 21%): PM359 -$24.2M, PM577a -$24.7M; drugs -$48.8M; plus pro forma cash $195.9M and the risk-weighted voucher $15M = equity $162.1M; $0.71 per diluted share (229.50M shares; -83% against $4.04). Neither line is positive, so neither has a share of a positive total; the value is cash and the voucher, less the expected development cost of two drugs whose odds and sales do not pay for it. The value after costs, $0.30 (-92%; present value of spending $821.5M over 8.1 years; $1,280M raise, 1,812.5M new shares counted at the model value of $0.71), is below the model value: on the model's own figures cash plus the two lines plus the voucher ($162.1M) is about $660M less than the present value of the spending, and a raise counted at the model value cannot make that up. Stress test $0.92 (-77%), higher than the model value because it drops both lines, which are below Phase 3, and their negative values; stress test after costs $0.29 (-93%), which takes off the $67.0M of development the model sets against them. At the 8 Dec 2026 close of $4.20 the model value is $0.71 (-83%) and after costs $0.30 (-93%). The build flags a model value more than 75% below the price; the inputs were checked and that is the result. The market pays about $705M above cash, or about $690M for the drug programmes and the platform once the $15M voucher is set aside. Remaining development cost, my estimates. PM359 $45M: manufacturing validation, comparability and the BLA about $20M; about six more patients for confirmatory evidence at about $2M each (cell collection, manufacture, conditioning and follow-up) about $12M; Broad clinical and regulatory milestones of up to $20M per product, of which I assume about $15M remain (an early clinical milestone was probably paid when dosing began in 2024; not disclosed) = $47M, rounded to $45M. PM577a $175M: completing the 42-patient Phase 1/2 at about $1.0M a patient (biopsies, copper PET, 15 years of follow-up) $42M; a pivotal cohort of about 80 patients at about $0.9M $72M; commercial manufacturing of mRNA, guide and lipid nanoparticle, validation and the filing about $40M; Broad milestones up to $20M = $174M. A programme of this kind also needs long safety follow-up, which is in the per-patient figures. Negative lines. PM359 would be negative even if approval were certain: the present value of its profits is $12.7M against $40.5M of discounted development, about -$28M, because about 46 patients at $3M with a 30% margin cannot repay a filing and the Broad milestones. I looked again at the peak (a larger pool is not supported by the company's own count of about 50 eligible US patients or by the incidence arithmetic), the timing (earlier is not possible) and the cost (a smaller filing budget would still leave it negative), and it stands. The economic case for PM359 is the voucher: with approval certain and the voucher's chance of qualifying still 40%, the voucher is worth about $60M and the model value $0.89 a share; if it were also certain to qualify (about $149M) the value would be $1.28. PM577a would be positive if approval were certain (+$63M unrisked); it is negative only at 8% odds, because the engine charges early development at a weight of 0.32 against an 8% chance of the profits. Sensitivities, one input at a time (model value per share, then value after costs). PM577a: the peak at which the model value equals $4.04 is about $13.0B, and at which the value after costs equals it about $26.7B (at $4.20, the model value needs about $13.6B); the mean analyst target of $7.39 needs about $27.0B (on 238.56M shares). These are far beyond any plausible Wilson market: the price cannot be reached through this line. Peak $100M (the commercial reviewer's low case): $0.67 and $0.28; $550M (its high case): $0.78 and $0.34; the first draft's $300M: $0.72 and $0.31. Approval 18%: $0.67 and $0.29; 0%: $0.73 and $0.32 (better odds lower the value slightly, because the engine charges more of the development as the odds rise); certain: $1.09 and $0.50; the line removed: $0.81 and $0.36. Launch a year later: $0.71 and $0.30. Margin 48%: $0.72 and $0.31; 32%: $0.69 and $0.30. Exclusivity two years shorter: $0.70 and $0.30. PM359, with the voucher moved with the approval odds ($180M x approval x 40% x 0.83): 40%: $0.72 and $0.31; 20%: $0.70 and $0.30; certain: $0.89 and $0.39; failure (0%, no voucher): $0.68 and $0.29; launch a year later, with the voucher a year later: $0.70 and $0.30; margin 38%: $0.71 and $0.31; 22%: $0.70 and $0.30; partnered at a 15% royalty-like margin: $0.70 and $0.30; the line and voucher removed: $0.75 and $0.32; the PM359 peak at which the model value equals $4.04 is about $3.6B, against about 50 eligible US patients. No royalty is assumed for any line, so there is no royalty sensitivity. Other: the Cystic Fibrosis Foundation liability counted as $18M of debt: $0.63 and $0.27; the voucher at a $210M sale price ($17M): $0.72 and $0.31; a 50% chance of qualifying ($19M): $0.72 and $0.31; no voucher: $0.64 and $0.27; the first draft's $45M voucher: $0.84 and $0.37; spending without stock compensation ($136M): after costs $0.35; spending charged only to 2033: after costs $0.37; half the raise ($640M): after costs -$0.02, because each dollar raised at the model value of $0.71 lifts a per-share figure that is below zero before any raise. Counting once. PM359 and PM577a treat different patients, so no patient is in two lines. The voucher is weighted by the PM359 approval odds and is not in the line's sales. Each peak is sales if approved; the trial risk is only in the odds. Broad development milestones are in each line's cost and the royalties only in its margin. PM647a's cost is in the yearly spending only; the two modelled drugs' current costs (about $28M a year) are taken out of the spending. PM647a (alpha-1 antitrypsin deficiency, no line). An in vivo prime editor in a lipid nanoparticle that corrects the Pi*Z (E342K) mutation in SERPINA1 in the liver. IND cleared September 2026; Phase 1/2 NCT07887347 (54 planned, lung-only adults first, then a liver-disease group; primary completion December 2028) was not yet recruiting on 9 Dec 2026; first dosing and initial data are guided for 2027. In humanised mice it restored normal M-AAT into the healthy range. No one has been dosed, so it gets no line; its cost (a Phase 1/2 of about $25M a year, my estimate) is in the yearly spending, and its dated events are in the catalysts with no drug attached. Rivals: Beam's BEAM-302 (base editor, lipid nanoparticle) reached mean total AAT of 13.5 to 16.1 uM at 60 mg against the 11 uM protective level, has dosed a pivotal cohort of about 50 patients since July 2026 on an FDA-discussed accelerated path, and is about two years ahead; Wave's WVE-006 (RNA editing, repeat dosing) reached 11.9 to 13.6 uM; Sanofi's recombinant AAT-Fc met its Phase 2 endpoints; Takeda and Arrowhead's fazirsiran is in Phase 3 for the liver disease; Korro's KRRO-110 and Intellia's NTLA-3001 were stopped. The arbitration award of 6 Jul 2026 confirmed PM647 is within Prime's rights under its 2019 agreement with Beam. Market figures: the tracker's Beam record values BEAM-302 at $1.5B of peak sales (600 to 750 patients a year at about $2M) and its Wave record values WVE-006 at $1.0B on about 200,000 Pi*ZZ people in the US and Europe and an augmentation market of about $1.5B; the fact files agree on the patient counts (about 100,000 Pi*ZZ in the US by Prime's and Beam's counts, about 10% diagnosed; about 200,000 in the US and Europe by Wave's) and found no stand-alone sales of augmentation therapy, so the Wave record's $1.5B is neither confirmed nor contradicted. I price PM577a ($1.8M in the US) below the Beam record's $2M because Wilson disease has cheap oral alternatives. Other programmes, not valued: PM577b and other Wilson guides (R778L, the main East Asian variant; preclinical, an umbrella IND under evaluation); cystic fibrosis (preclinical, in vivo proof of concept named as a 2026 goal, funded in part by the Cystic Fibrosis Foundation, which takes royalties and up to 2.5 times its net funding on a sale or licence); prime-edited T-cell therapies licensed to Bristol Myers Squibb (preclinical; $55M up front and $55M of shares in 2024, milestones over $3.5B, none received, $59.8M of deferred revenue for work still owed); neurological and other programmes paused, to be relaunched from 2027. X-linked CGD was stopped in May 2025. Discrepancies, taking the cautious reading: the PM359 trial is stopped by the NEJM paper's account and the company's web page, but shown as enrolling by invitation on the registry and as ongoing in the June 2026 RMAT release; I take it as not enrolling. Patient 1's neutrophil engraftment was day 14 in the May 2025 8-K and day 16 in NEJM; I use NEJM. The share of Wilson alleles carrying H1069Q is 30% to 50% by the company and 14% in a French paediatric registry; I take a figure between. The PM577a registry start date (December 2026) lags the company's first dosing (October 2026). The PM647a registry title says adults and adolescents but its inclusion criteria start at 18. Analysts: 12 with a mean of $7.39 on stockanalysis.com against 6 with $8.60 on TipRanks; I use the wider poll. ltmRevenueUSDm is the nine months of 2026 ($6.2M, all from Bristol Myers Squibb) at an annual rate ($8.3M); the fourth quarter of 2025 is not in the fact files (2025 revenue was $4.6M). Share price: from $3.82 at the end of November 2025 to a 52-week low close of $2.70 on 19 May 2026 and a high close of $5.36 on 28 Oct 2026, when the FDA issued draft guidance on individualised gene editing and editing stocks rose (secondary source); other large moves were 8 Jul 2026 (+16%, the arbitration award) and 27 Oct 2026 (+20%, cause not found). The offering was priced at $3.50 on 10 Nov 2026; the shares closed at $4.04 on 25 Nov and $4.20 on 8 Dec 2026, with no company filing in between. The first-pass row had cash of $178M, 214.2M diluted shares, PM577a at $800M of peak sales with a 65% margin and launch in 2031, and PM647 at $1.5B; this record replaces it: PM577a is smaller and later on the evidence above, PM647a has no line because no one has been dosed, and PM359 and the voucher are added. Not found, and it matters: any FDA agreement on PM359's filing, endpoint or number of patients; PM359 data after six months; the PM359 price and selling plan, or a partner; PM577a and PM647a dose levels; diagnosed Wilson patients outside the US from a named source; product-level patents; Broad milestones already paid; the nearer Bristol Myers Squibb milestones; at-the-market sales after 31 Oct 2026 and cash used between 30 Sep and the offering; options by exercise price; numeric cost guidance; a published peak-sales figure for any Prime drug. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: the priority review voucher cut from $45M to $15M, because the statute gives a voucher only to an application that relies on clinical data from studies in a paediatric population and awards none after 30 Sep 2029, while both patients treated were adults (18 and 57) and the younger cohorts would come later in a trial that has stopped enrolling ($180M x 25% approval x 40% chance of qualifying x 0.83 = $15M); PM359 approval odds from 30% to 25%, because no child has been treated though the label sought starts at six, the paper says further treatment depends on the sponsor finding another route, and nothing is agreed with the FDA; PM359 next-event odds from 55% to 45%, because that doubt falls on whether the FDA takes a filing on two adults (45% x 55% approval after a submission = 25%); PM577a peak sales from $300M to $250M, because a claims study gives about 7,100 diagnosed US patients (21.2 per million) against the 8,600 the first draft took by population, and the draft's own steps then give $140.9M in the US and $113.1M in Europe, $254.0M. Corrected: the value after costs was presented as if the raise helped, when cash plus the lines plus the voucher is about $660M less than the present value of the spending; the sentence on a death after a lipid nanoparticle editing medicine came from a search summary nobody opened and now cites the report it rests on (a nex-z patient with grade 4 liver-enzyme and bilirubin rises who later died, the company citing complicating illnesses; BioSpace, 7 Nov 2025); the causes given for the rise from the May low to the October high (first dosing, the arbitration win and the FDA guidance) are cut to the one the market file ties to that date, the FDA's draft guidance of 28 Oct; the text now says which is meant where the $705M paid above cash and the $690M paid for the programmes after the voucher appear; and percentages follow one rounding rule (half away from zero on the unrounded figure). The going-concern statement in the 10-Q stays in the record. Both reviewers kept the read (Not cheap on closer look), the grades (long-term assets Unproven; pipeline promise Early signal, at the low end), two drug lines and no line for PM647a; PM359's peak, margin, launch, cost and wave end; PM577a's odds, launch, cost, margin and exclusivity; the spending of $155M a year to 2035 and the $1,280M raise, which the odds reviewer rebuilt exactly; and the cash, debt and share counts, confirmed against the 10-Q and the offering 8-K (the $13.7M gap to the company's $209.5M is restricted cash behind lease letters of credit; the Cystic Fibrosis Foundation's $18M stays out of debt, with its sensitivity). The first draft's values were $0.84 a share (-79%), $0.37 after costs (-91%), $1.05 under the stress test (-74%) and $0.36 under the stress test after costs (-91%; its inputs run on the engine as it stands); the final values are $0.71 (-83%), $0.30 (-92%), $0.92 (-77%) and $0.29 (-93%). Almost all of the fall is the voucher: with the first draft's $45M the final inputs give $0.84. PM577a stays positive if approval were certain (+$63M) and PM359 stays negative even then (about -$28M). Not taken: the commercial reviewer's 50% chance that a filing qualifies for a voucher (the lead took the more cautious 40%; 50% gives $19M and $0.72 a share); the commercial reviewer's spending of $150M a year and a $1,240M raise, within rounding of the rebuilt schedule ($0.31 after costs). New since the draft: none found in the sources opened for this check; no news search was made. Checked again when the changes were applied: the voucher statute on law.cornell.edu (21 USC 360ff(a)(4)(D) requires clinical data from studies in a paediatric population; 360ff(b)(5) bars awards after 30 Sep 2029; the text defines a rare pediatric disease by people from birth to 18 years but does not define a paediatric population; it also requires that the original application not seek an adult indication, a further hurdle the 40% does not price separately); the two patients' ages, 18 and 57, and the statement that the study stopped after them (NEJM, through PubMed Central); the registry entry NCT06559176 (adults first, then 12 to 17, then 6 to 11; enrolling by invitation, 12 planned, primary completion January 2030); the BMJ Open paper (crude period prevalence of 21.2 diagnosed patients per million in 2017 to 2019, from 1,481 patients in the Komodo claims data; the 7,100 is my arithmetic); and the nex-z death report (BioSpace, 7 Nov 2025). Not re-checked: the restricted cash and offering figures, confirmed by the odds reviewer and not reopened here; Europe's 11,400 diagnosed patients, still a population share of the company's 20,000; the $3.0M PM359 price, the 3.5% PM577a uptake and the $1.8M price, all assumptions. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $1.14 to $0.30 and the stress test after costs from $1.10 to $0.29. No input changed.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $4.04 the market cap is $900.9M on 222.99M basic shares, so the market pays about $705M above pro forma cash of $195.9M (no debt), or about $690M for the drug programmes and the platform once the model's $15M voucher is set aside, for a two-patient filing in a disease with about 50 eligible US patients, a Wilson programme with one patient dosed and no data, a second liver programme not yet dosed, and the platform. The model puts the two drug lines below zero (PM359 -$24M, PM577a -$25M) and the possible voucher, which needs clinical data from children that the two adult patients may not supply, at $15M, so the equity value is $162M: $0.71 per diluted share, -83% against the price, before the overhead the model does not charge. In the year to 25 Nov 2026 the lowest close was $2.70 (19 May 2026) and the highest $5.36 (28 Oct 2026), the day the FDA issued draft guidance on individualised gene editing; the company sold 41.1M shares at $3.50 in November. The 12 analysts' mean target of $7.39 would need PM577a to reach about $27.0B of peak sales on this model; the price itself needs about $13.0B. What the market values is the chance that prime editing works in the liver at scale and opens larger diseases, which the model gives no value until there are human data.",
+  "marketFears": [
+   "PM359 rests on two patients, the trial stopped, and the FDA has not said two suffice",
+   "The first in vivo prime editing data (2027) show too little editing, or a liver safety problem of the kind other lipid nanoparticle editors have had",
+   "In alpha-1 antitrypsin deficiency PM647a starts about two years behind Beam's BEAM-302",
+   "Cash lasts through 2027, the 10-Q states going-concern doubt, and further raises will dilute",
+   "No owned issued patents; the core rights are licensed from the Broad Institute and face prior-art challenges"
+  ],
+  "closesGap": [
+   {
+    "event": "Year-end results, cash and an update on the PM359 filing (estimated date)",
+    "date": "2027-03-04"
+   },
+   {
+    "event": "PM359 BLA submission (guided for the first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Initial PM577a data in Wilson disease (guided for 2027; Q3 is my estimate)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Initial PM647a data in alpha-1 antitrypsin deficiency (guided for 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "FDA decision on PM359 and a possible priority review voucher (estimated)",
+    "date": "2028-02-29"
+   }
+  ],
+  "trapRisks": [
+   "The FDA asks for more PM359 patients: the trial must reopen, approval moves past 30 Sep 2029 and the voucher is lost; a filing on the two adults may not qualify for a voucher in any case. Without the voucher and with PM359 failing the model value is $0.68 a share.",
+   "First PM577a data show low editing or a liver-enzyme signal; the PM577a line then falls to its development charge and the market's platform premium has no support.",
+   "A raise of the size the plan needs, about $1.3B by 2035 on this model (316.8M shares at $4.04, 142% of the basic count), or programme cuts that delay the liver trials.",
+   "PM647a arrives after BEAM-302 and WVE-006 with no clear advantage in protein levels.",
+   "Patent challenges to the licensed Broad prime editing families, or licences needed from third parties for editor parts or delivery."
+  ],
+  "financing": "Pro forma cash of $195.9M (reported $61.2M at 30 Sep 2026 plus $134.7M net from the November offering; restricted cash of $13.7M left out) and no debt; the Cystic Fibrosis Foundation's $18.0M is repayable only on a change of control. Operating cash use was $36.7M in Q3 2026 and $120.4M in nine months; Q3 operating expenses were $44.1M (R&D $34.1M, G&A $10.0M) including $4.8M of stock compensation. The company guides cash through 2027, and its 10-Q states substantial doubt about its ability to continue as a going concern, assessed before the offering. It sold 43.7M shares at $3.30 in August 2025 and 41.1M at $3.50 in November 2026, and has about $197M left on its at-the-market programme (my arithmetic; the filings do not state it). On the costs modelled here the company needs about $1,280M more by 2035, the year after which a Wilson launch could start to fund it (316.8M shares at $4.04, 142% of the basic count; the tracker counts the new shares at the model value of $0.71, 1,812.5M shares). A voucher sale after a PM359 approval (about $180M, if the application meets the paediatric-data condition), the second Cystic Fibrosis Foundation tranche ($12M, milestone-contingent) and Bristol Myers Squibb milestones would reduce that; none is contracted with a date.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $162M, or $0.71 per diluted share (229.50M shares), against the $4.04 price, a gap of -83%; the stress test gives $0.92 (-77%). After $155M a year of overhead and unmodelled research to 2035 and a $1,280M raise counted at the model value the figure is $0.30 (-92%), and $0.29 (-93%) under the stress test: on the model's own figures cash plus the drug lines plus the voucher is about $660M less than the present value of the spending, so the value after costs is well below the model value. The market pays about $705M above cash; the model finds about -$49M in the two drug lines and $15M in a voucher. Even with approval certain, PM577a would lift the value only to $1.09 a share and PM359 with its voucher to $0.89; PM359 loses money even then (about -$28M) and is kept alive by the voucher. The price rests on programmes with no human data (PM647a, PM577b, cystic fibrosis) and on the platform, which the tracker does not value; first in vivo data in 2027 could change that, but on the evidence today the shares are not cheap. Read: Not cheap on closer look."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Prime editing (licensed from the Broad Institute), first in PM359 (ex vivo, chronic granulomatous disease) and PM577a (in vivo, Wilson disease)",
+  "reason": "Prime editing has shown clean, durable correction in two patients' stem cells (PM359), but nothing yet in a controlled trial and nothing in a living patient's liver, where the value would lie. PM359 is a near-term filing for about 50 US patients, worth more for its possible voucher than for its sales; PM577a and PM647a have no human results and face a high bar in Wilson disease and rivals about two years ahead in alpha-1 antitrypsin deficiency. The company owns no issued patent; its rights are licensed from the Broad Institute, expire from 2040 and face prior-art filings, though biologic exclusivity would run 12 years from any approval. Graded Unproven: real technology, but no asset yet with controlled evidence or a market large enough to anchor a ten-year holding.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "In vivo editing efficiency or liver safety falls short in the 2027 data",
+   "Base editing (Beam) and RNA editing (Wave) reach the same liver diseases first",
+   "Repeated dilution to fund a platform that spends about $150M a year, and challenges to the licensed patents"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both reviewers: clean correction in two patients' stem cells, no controlled data and no human liver data. The check cut the voucher from $45M to $15M, because the statute needs clinical data from children and both patients were adults, which leaves PM359 even less of an anchor; exclusivity through 2040, the earliest expiry of the licensed Broad patents, is unchanged."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 155,
+  "annualBasis": "The company gives no cost guidance, so this is built from the Q3 2026 10-Q at the Q3 rate (x4). General and administrative: $10.0M a quarter = $40.1M a year (including $8.9M a year of stock compensation; the first half was higher because of the Beam arbitration, now ended). Research that belongs to no modelled drug, the large item for a platform company: R&D was $34.1M in Q3 = $136.5M a year (staff $42.6M, facilities $39.6M, research costs $31.6M, clinical $8.5M, professional $8.2M, licence and IP fees $6.0M, which hold the $5.0M a year pledge to Broad and Harvard; stock compensation $10.3M). The company does not allocate costs to programmes; I put about $28M a year on the two modelled drugs today (PM577a about $20M: most of the clinical line, its manufacturing and staff; PM359 about $8M: filing preparation and follow-up), leaving $108.5M for PM647a (whose Phase 1/2 starts in 2027), cystic fibrosis, the work owed to Bristol Myers Squibb (paid for by the $55M received in 2024, which is in the cash), platform research and the rent on the two leased sites ($22.3M a year of lease payments, inside the facilities lines). Selling cost before launch: about $8M for PM359 in 2027 and 2028 and about $40M for PM577a in 2031 and 2032 (my estimates; no budget given), $48M spread over the 8.1 years to 2035 = about $6M a year. Total $40.1M + $108.5M + $6M = $154.6M, rounded to $155M. Stock compensation, $19.2M a year, is counted as expensed; without it the figure is $136M and the value after costs $0.35 instead of $0.30. Set against what the company spends: Q3 operating expenses of $44.1M are $176.6M a year (including $7.0M of depreciation that is not cash); the model's charge in 2027 is about $208M ($155M here, $24.3M for PM359's filing, milestones and extra patients, $28.7M for PM577a). The $31M gap is the model charging the two drugs more than they cost today, for the filing, the Broad milestones and larger PM577a trials; nothing is counted twice, because today's $28M on those drugs is taken out of this figure. The development of the two modelled drugs ($45M and $175M) is charged by the model and is not in this figure. Three cautions from the second check: about $7M a year of this figure is depreciation, which is not cash; the company publishes no table of costs by programme, so the $28M a year moved onto the two drug lines is this record's estimate, not a company figure; and PM647a is carried at today's level of spending, which is too low if it advances into larger trials.",
+  "untilYear": 2035,
+  "untilBasis": "PM359 is modelled to launch at 2028.75 but peaks at $15M a year and cannot fund the company. The drug that could is PM577a, modelled to launch in 2033; the tracker charges corporate cost to two years after that launch, so to 2035.0 (8.1 years from the valuation date). The company guides cash only through 2027.",
+  "raiseUSDm": 1280,
+  "raiseBasis": "Cash followed year by year from $195.9M at the valuation date (2026.9). Outflow: $155M a year of the costs above, PM359's $45M spread to its 2028.75 launch ($24.3M a year) and PM577a's $175M spread to 2033 ($28.7M a year). Last weeks of 2026: $20.8M; 2027: $208.0M, so cash runs out late in 2027 (-$32.9M at year end), consistent with the company's guidance of through 2027; 2028: $201.9M (cumulative -$234.8M); 2029 to 2032: $183.7M a year (-$969.6M by the end of 2032); 2033 and 2034: $155M a year (-$1,279.6M at 2035.0). Total need $1,475.5M against $195.9M of cash = $1,279.6M, rounded to $1,280M (316.8M shares at $4.04, 142% of the basic count). The tracker counts the new shares at the model value of $0.71 a share, because that is below the share price: 1,812.5M new shares, 790% more than today's diluted count. No contracted partner payment can be dated: Bristol Myers Squibb's milestones are undisclosed and constrained, and the second Cystic Fibrosis Foundation tranche ($12M) depends on a milestone. Not counted, and each would cut the raise: a voucher sale of about $180M if PM359 is approved, about $30M of profit from both drugs before 2035 if both are approved, and interest income. The value after costs is $0.30, and half the raise ($640M) would give -$0.02. On the model's own figures cash plus the drug lines plus the voucher ($162.1M) is about $660M less than the present value of the spending ($821.5M), so the value after costs is well below the model value. The raise is set from the cash need, not from its effect.",
+  "_checkNote": "The odds reviewer rebuilt the cash schedule behind the raise exactly, and both reviewers kept $155M a year to 2035 and the $1,280M raise (the commercial reviewer's $150M and $1,240M are within rounding and give $0.31 after costs). The check added three cautions: about $7M a year of the figure is depreciation, not cash; the company publishes no cost table by programme, so the $28M moved onto the two drug lines is this record's estimate; and PM647a is carried at today's level, which is too low if it advances. With the raise counted at the model value, the value after costs is about $0.30."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "pm359-p47-cgd",
+  "drug": "PM359",
+  "indication": "p47phox chronic granulomatous disease (NCF1 delGT), patients aged 6 and over",
+  "evidence": "Two adult patients in an open-label Phase 1/2 (NEJM, December 2025): 69% and 83% of neutrophils regained oxidative burst by day 30, against a 20% threshold linked to protection, maintained to six and four months; engraftment in two to three weeks; no serious adverse events, toxicities those of busulfan.",
+  "vsStandard": "No controlled comparison. The cure today is a donor stem-cell transplant (survival above 90% in children under 14, with graft-versus-host risk and a donor needed); the rest live on prophylaxis. PM359 avoids a donor and graft-versus-host disease but still needs busulfan conditioning. Lentiviral gene therapies for the same patients are in early academic trials.",
+  "mechanism": "Correcting the NCF1 mutation in the patient's own stem cells restores the neutrophil enzyme; the biomarker response confirms the mechanism in two patients. Prime editing has no approved product, and this is its only human efficacy data.",
+  "path": "A BLA is planned for the first half of 2027 after final FDA alignment; the company believes the data may support accelerated approval. RMAT, Fast Track, Orphan and Rare Pediatric Disease designations; no agreement on endpoint, patient numbers or a confirmatory study is disclosed, and the trial is not enrolling.",
+  "risk": "Two adult patients with at most six months of follow-up and no child treated, though the label sought starts at age six; the FDA may ask for more patients, which would delay approval beyond the voucher deadline of 30 Sep 2029. Even on time, a voucher goes only to an application that relies on clinical data from a paediatric population: the younger cohorts were to come later in a trial that has stopped enrolling, and whether data from an 18-year-old count is uncertain. The company's commitment to sell the drug itself is untested.",
+  "provesIt": {
+   "event": "BLA submission with a stated FDA agreement on accelerated approval (guided for the first half of 2027), then an FDA decision about early 2028",
+   "date": "2027-06-30"
+  },
+  "_checkNote": "Kept at Early signal, at the low end, by both reviewers: a large biomarker effect in two adults, no controlled data and nothing agreed with the FDA. The check cut PM359's approval odds from 30% to 25% and its next-event odds from 55% to 45% (45% x 55% = 25%), because no child has been treated, the study has stopped and the paper says further treatment depends on the sponsor finding another route. It also made the risk state that a voucher needs clinical data from children, which the two adult patients may not provide."
+ }
+}

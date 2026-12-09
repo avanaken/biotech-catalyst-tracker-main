@@ -1,0 +1,791 @@
+{
+ "ticker": "MPLT",
+ "name": "MapLight Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Redwood City, California",
+ "website": "https://maplightrx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found in the EDGAR filing list to 24 Nov 2026 or the company's releases to 16 Nov 2026. One investor, Catalyst4, Inc., holds 49.9% (27,536,011 shares counting 2,229,322 warrant shares; Schedule 13D/A for 14 Aug 2026) and can take its holding to 49.99% through pre-funded warrants; it put $83.4M into the August 2026 private placement at $11.38 and also controls Stellaromics, in which MapLight holds about 2.9%. Forbion holds 8.4% and Nan Fung 5.5%; Novo Holdings sold 1,600,000 shares on 30 Jul 2026 and fell to 4.9%. The IPO prospectus said the company may qualify as a controlled company but would not use the exemptions. The chief financial officer was separated on 18 Jun 2026 after a review of a human resources violation; the chief administrative and accounting officer has been interim chief financial officer since then and still was when signing the 10-Q of 16 Nov 2026. Two directors did not stand again at the June 2026 annual meeting. No partner holds rights in any MapLight drug.",
+ "profile": "clinical_stage",
+ "oneLiner": "MapLight develops ML-007C-MA, a twice-daily pill that combines a new M1/M4 muscarinic agonist with a gut-acting blocker of its side effects, the same approach as Bristol Myers Squibb's Cobenfy: in schizophrenia one dose beat placebo by 4.5 PANSS points in Phase 2 on 27 Jul 2026 and a Phase 3 is planned, and in Alzheimer's disease psychosis a 300-patient Phase 2 reads out in the second half of 2027.",
+ "whyOnList": "Added to the value screen on 9 Dec 2026 because it is priced below its cash: 60.19M basic-equivalent shares at $7.18 are worth $432M, against $453M of cash and investments after the placement costs that were accrued and unpaid at 30 Sep 2026, and no debt, so the market pays about -$21M for the drugs. The model does not agree that the cash is a floor. On the exclusivity that is granted (US compound patents to 2031-2032 and five years of new-chemical-entity exclusivity from an approval about 2030) and a schizophrenia peak of $180M built from what Cobenfy actually sells, each drug costs more to develop than its risk-weighted sales are worth: the schizophrenia line is -$136M and the Alzheimer's psychosis line -$36M, so the model value is $4.37 per diluted share (-39% against the price), and after $105M a year of overhead and pre-launch cost to 2032.25 and a $240M raise it is $0.84 (-88%). The shares sit near the cash because the market treats the drugs as worth about nothing; this record says the cash will mostly be spent before anything is sold. The next 18 months turn on the FDA's end-of-Phase 2 advice, the start of ZEPHYR-2, BMS's Phase 3 results for Cobenfy in Alzheimer's psychosis, Neurocrine's Phase 3 results for direclidine and MapLight's own VISTA result.",
+ "therapeuticAreas": [
+  "Psychiatry",
+  "Neurology"
+ ],
+ "market": {
+  "price": 7.18,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 432.2,
+  "sharesBasicM": 60.19,
+  "sharesDilutedM": 64.35,
+  "sharesNote": "Basic-equivalent: 56,207,896 shares at 11 Nov 2026 on the cover of the Q3 10-Q (53,480,385 voting and 2,727,511 non-voting; the non-voting shares convert 1:1 at the holder's option, subject to a 4.99% to 19.99% ownership cap) plus 3,983,168 pre-funded warrants from the August 2026 placement (exercise price $0.0001, no expiry; the 10-Q counts them in basic weighted shares) = 60,191,064, or 60.19M; $7.18 x 60.19M = $432.2M. No shares issued after 11 Nov 2026 have been reported: the $100M at-the-market programme opened on 16 Nov 2026 with no sales reported. If any of the 537,999 shares added between 30 Sep and 11 Nov 2026 came from warrant exercises, this count double-counts them (the cause of the rise is not disclosed). Diluted adds 3,936,911 restricted stock units in full (30 Sep 2026; no performance units disclosed) and options by the treasury-stock method. Options: 4,807,393 at a weighted average of $14.95, of which 877,850 are exercisable at $5.38. The 10-Q gives no table by price, but its aggregate intrinsic value of $4,223K at the 30 Sep 2026 close of $10.19 equals the exercisable tranche alone (877,850 x ($10.19 - $5.38) = $4.22M), so the other 3,929,543 options (average about $17.09, my arithmetic: ($71.87M - $4.72M) / 3.93M) were all above $10.19 and are out of the money at $7.18. Exercisable: 877,850 x (1 - 5.38/7.18) = 220,074. Diluted = 60,191,064 + 3,936,911 + 220,074 = 64,348,049, or 64.35M. At the mean analyst target of $26.15: the exercisable tranche adds 697,270 and the rest about 1,361,500 (pooled at $17.09), so the count is about 66.19M. Not counted: up to 35,476 further shares owed to NeuroSolis, the seller of ML-007, on development and regulatory milestones (0.06% of the count); 2,229,491 shares available for grant and the 5% yearly evergreen; the $400M shelf and the $100M at-the-market programme filed in November 2026.",
+  "cashUSDm": 453.3,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, convertible debt, royalty financing or deferred revenue on the 30 Sep 2026 balance sheet; total liabilities were $31.4M (payables $3.0M, accrued expenses $26.8M, leases $1.7M). Leases are left out of debt by the tracker's definition; the South San Francisco lease, signed June 2026 and expected to start in May 2027, adds $13.4M of payments over its term, not on the balance sheet and not counted. The two payments that fell due after the balance-sheet date are taken off the cash rather than carried as debt (see cashNote). Not counted: a registration-rights penalty on the placement capped at about $7.5M, which the company judges not probable; Vanderbilt milestones of up to $52.0M and Michael J. Fox Foundation repayments of up to $51.4M, both tied to products the filings do not name (see otherAssetsNote).",
+  "cashNote": "Reported: cash and equivalents $55.6M, short-term investments $228.5M and long-term investments (corporate debt) $179.3M = $463.4M at 30 Sep 2026 (Q3 10-Q). Pro forma, my adjustments: less $9.65M of private-placement costs accrued and unpaid at 30 Sep 2026 (10-Q cash-flow supplement; the placement's shares are in the count, so its full cost comes off) and less the $0.4M Vanderbilt amendment payment made in October 2026 (10-Q Note 11) = $453.3M. Restricted cash of $1.1M (what it secures is not stated) is left out. About $36M a quarter of operating cash has been used since (Q3 2026 rate); like the other records, the model does not deduct cash spent between the balance-sheet date and the price date.",
+  "quarterlyOpexUSDm": 55.3,
+  "runwayGuidance": "Q3 2026 release and 10-Q (16 Nov 2026): cash, equivalents and investments of $463.4M are expected to fund operations through 2028 and through key clinical readouts. Before the August 2026 placement the company said through 2027 (26 Mar and 14 May 2026). No dollar guidance for spending. Q3 2026 operating expense was $55.3M (R&D $44.2M, G&A $11.1M, including $10.3M of stock compensation); operating cash use was $51.2M, $44.9M and $35.7M in the first three quarters of 2026 ($131.7M in nine months) and $138.1M in 2025. Since August 2026 the company has paused further investment in preclinical and discovery programmes beyond near-term milestones to concentrate on ML-007C-MA.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 26.15,
+  "analystRatingSummary": "15 analysts (S&P Global data on stockanalysis.com, updated 16 Nov 2026; secondary source): 11 Strong Buy, 1 Buy, 3 Hold; mean target $26.15, median $25, range $13 to $43. Named actions since the ZEPHYR result: Craig-Hallum Buy, $40 to $25 (28 Jul 2026); H.C. Wainwright Buy, $45 to $26, and Morgan Stanley $34 to $21 (28 Jul, MarketBeat headline only); Jefferies Buy, $25 (30 Jul); UBS downgrade to Hold, $52 to $13 (10 Aug); BMO Buy, $46 to $20 (14 Aug); LifeSci Capital Buy, $37 (14 Aug); Morgan Stanley Hold, $21 (17 Aug); Guggenheim initiation at Hold (5 Oct); Needham Buy, $43 (16 Nov 2026). No named peak-sales estimate verified: a search snippet attributes $1.5B of 2035 schizophrenia sales and $2.4B in Alzheimer's psychosis to Needham, undated and probably from before July 2026. Consensus revenue by year is behind a paywall."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. No partner, no contracted milestones or royalties receivable, no priority review voucher. The 2.9% equity-method stake in Stellaromics (a private company controlled by MapLight's largest holder, received for the STARmap licence) has no market value disclosed and is not counted. Tax: federal net operating losses of $96.6M (non-expiring, usable against 80% of taxable income), state losses of $13.1M and federal research credits of $13.3M at 31 Dec 2025 (10-K), with a full valuation allowance; Section 382 may limit them after the ownership changes of 2025-2026. The tracker taxes every drug's profit at 21% and does not value tax losses, so they are unvalued upside. Obligations not charged, because no filing ties them to a modelled drug: Vanderbilt University (licence of November 2024 on compounds the filings do not name, probably a preclinical programme given an IND-enabling milestone): milestones of up to $52.0M, a low single-digit royalty and a 2% to 50% share of sublicence income; the Michael J. Fox Foundation: repayment of up to twice the $25.7M of Parkinson's disease grants received, contingent on sales of products not named; Stanford and other universities: milestones and royalties, amounts not disclosed. If the Vanderbilt terms did attach to the lead drug (2.5 points off its margin and $52M weighted at 25%), the model value would be $4.15 and $0.70 after costs; if the Fox Foundation repayment did ($51.4M weighted at 25%), $4.17 and $0.72. ML-004, ML-009, ML-055 and ML-021 carry no line and no value (see researchNotes); their remaining cost is in the spending.",
+ "thesis": {
+  "bull": [
+   "The mechanism is proven: Cobenfy, the same idea of a central M1/M4 agonist paired with a peripheral blocker, was approved in September 2024 after three positive pivotal trials, and ML-007C-MA's twice-daily dose beat placebo on the primary endpoint of a 307-patient controlled trial (4.5 PANSS points, p=0.015; 6.0 points among completers, p=0.002), with support on the positive-symptom score (p=0.0003), CGI-S (p=0.002) and readiness for discharge.",
+   "Practical points the company stresses: no fasting requirement (Cobenfy must be taken an hour before or two hours after food), a single titration step, 99% of patients reaching the target dose, no urinary retention signal and no serious adverse events on the drug; a cognition signal in patients with baseline impairment (0.44 points, p=0.041, in 68 patients).",
+   "A second use with no approved drug: Alzheimer's disease psychosis, where VISTA (about 300 patients, Fast Track since December 2025) reads out in the second half of 2027.",
+   "Priced below its cash: $432M of market value against $453M of cash and investments, no debt, cash guided through 2028, wholly owned worldwide, and a 49.9% holder that put in $83.4M in August 2026."
+  ],
+  "bear": [
+   "The effect is about half of Cobenfy's: 4.5 PANSS points over placebo (effect size 0.37) against 9.6 and 8.4 in Cobenfy's label trials, the once-daily dose missed (2.8 points, p=0.110), and it is still dosed twice a day. Separate trials, sites and placebo responses make the comparison rough, but no reading of it favours MapLight on efficacy.",
+   "Tolerability is not visibly better: 7.1% on the twice-daily dose stopped for side effects against 1.0% on placebo (27 Jul 2026 slide) (Cobenfy's label: 6% against 4%), 19.9% stopped for any reason, nausea 29% against 6% and vomiting 13% against 3%; in Phase 1 the once-daily dose was not well tolerated in healthy elderly volunteers.",
+   "The market for the class is smaller than forecast: Cobenfy sold $43M in Q3 2025, $51M in Q4 2025 and $63M in Q2 2026 against early forecasts of $1B a year from 2026, and its maker blames ingrained prescribing of the older drugs and side effects. Neurocrine's once-daily direclidine reads out two Phase 3 trials from late 2027 to early 2028, about a year ahead of ZEPHYR-2 (2028).",
+   "Exclusivity is short on what is granted: the US compound patents expire in 2031-2032 and the use patent in 2031, so a launch about 2030 is protected mainly by five years of new-chemical-entity exclusivity; the later combination patents are pending.",
+   "Nothing is agreed with the FDA: the end-of-Phase 2 meeting has not been reported, ZEPHYR-2 is not on the registry, and the company's own view that ZEPHYR can count as a pivotal trial is, in its words, pending confirmation with the FDA.",
+   "Cash lasts through 2028, before the earliest filing; on this record about $240M more is needed by 2032. The autism drug missed its primary endpoint, preclinical work is paused, the chief financial officer role is interim, and one holder has 49.9%."
+  ],
+  "keyDebate": "Is ML-007C-MA a usable third or fourth muscarinic drug that wins share on convenience and tolerability despite half Cobenfy's effect (the analysts' mean target of $26.15 needs about $15B of peak sales on this model, so their case must rest on longer exclusivity and much larger sales than the record supports), or a smaller drug whose development, on five years of protected sales, costs more than it can earn? The model takes the second reading: at $180M of peak sales the program is worth less than its cost, and the price equals the model value only at about $2.1B."
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (my estimate; the company gives no date)",
+   "certainty": "estimated",
+   "event": "Outcome of the end-of-Phase 2 meeting with the FDA on ML-007C-MA in schizophrenia: whether ZEPHYR plus one Phase 3 (ZEPHYR-2) can support an NDA, the Phase 3 design and the safety database; ZEPHYR-2 registered and started (not the line's decisive event, so no drug is attached; the odds are for this event alone)",
+   "assetId": "",
+   "type": "Regulatory",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "The FDA agrees that ZEPHYR counts as one adequate and well-controlled trial, so one Phase 3 of the twice-daily dose against placebo is enough, and ZEPHYR-2 starts by mid-2027 with about 300 patients; a request for two more trials, or a larger long-term safety database, would push the launch past 2030.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462097/mplt-20260930.htm"
+  },
+  {
+   "date": "2027-03-26",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late March 2027 (estimated from the 26 Mar 2026 10-K)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and the 10-K: cash at year end, 2027 plans, any at-the-market sales, the ZEPHYR-2 timeline and the status of ML-004 and the paused programmes",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Cash of about $400M or more at 31 Dec 2026, the runway still through 2028, a dated ZEPHYR-2 start and lower research spending from the pause on preclinical work.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526125072/mplt-20251231.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "From early 2027, spread across the year (BMS guidance as reported; secondary)",
+   "certainty": "guided",
+   "event": "Competitor read-through: Bristol Myers Squibb's Phase 3 results for Cobenfy in Alzheimer's disease psychosis (ADEPT program; BMS says approval needs two of three trials positive) (not the line's decisive event, so no drug is attached; the odds are for this event alone)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Cobenfy separates from placebo in older patients without new safety problems, which supports the mechanism in this disease, but by a margin modest enough to leave room for a better-tolerated rival; a clear failure would cut the odds of VISTA, a large win would put Cobenfy two years ahead in the same patients.",
+   "sourceUrl": "https://www.biospace.com/business/bms-big-beat-clouded-by-cobenfy-heart-disease-data-delays"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (no date given; after an FDA meeting not yet held)",
+   "certainty": "estimated",
+   "event": "ML-004 (zolmitriptan, irritability in autism): end-of-Phase 2 meeting with the FDA, then a decision on partnering or other funding; the open-label extension's registry primary completion is November 2027",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "A partner takes ML-004 and its costs with an upfront payment, or the company stops spending on it; no line is modelled.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462097/mplt-20260930.htm"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (guided in the 10-Q and the release body; registry primary completion December 2027)",
+   "certainty": "guided",
+   "event": "VISTA Phase 2 topline: ML-007C-MA 210/3 mg twice daily against placebo in about 300 patients with hallucinations and delusions of Alzheimer's disease psychosis, NPI-C H+D at week 7",
+   "assetId": "ml-007c-ma-alzheimers-psychosis",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "A statistically significant improvement on NPI-C hallucinations and delusions at week 7, an effect size of 0.3 or more, discontinuation for side effects within a few points of placebo, and no excess of falls, sedation, cognitive worsening or deaths in elderly patients.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06887192"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to Q1 2028 (registry primary completion October and November 2027; Neurocrine guides first Phase 3 topline in 2027)",
+   "certainty": "estimated",
+   "event": "Competitor read-through: Neurocrine's two Phase 3 trials of direclidine (NBI-1117568, once daily, no titration; 284 patients each) in acute schizophrenia (not the line's decisive event, so no drug is attached; the odds are for this event alone)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For MapLight, direclidine's effect over placebo is no larger than about 5 PANSS points or its tolerability is no better, so a once-daily rival does not set the bar above ML-007C-MA before ZEPHYR-2 reads out.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06963034"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "Late 2027 to 2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise or at-the-market sales (cash is guided through 2028; this record assumes about $240M of new equity by 2032), or a partner for ML-004 or for sales outside the US",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Money raised after a positive VISTA result or a clear FDA path, at a price above today's, or non-dilutive money from a partner outside the US.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462385/d491937d8k.htm"
+  },
+  {
+   "date": "2028-09-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (guided; Q3 2028 is my estimate from a mid-2027 start)",
+   "certainty": "guided",
+   "event": "ZEPHYR-2 (Study 311) Phase 3 topline: 210/3 mg twice daily against placebo in adults with an acute exacerbation of schizophrenia, PANSS total at week 5 (falls after the 31 May 2028 horizon of this list; kept because it is the lead line's decisive event)",
+   "assetId": "ml-007c-ma-schizophrenia",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "PANSS total improves significantly more than on placebo, by 5 points or more, with discontinuation for side effects under 7%, which with ZEPHYR would let the company file an NDA in early 2029 if the FDA has agreed to a two-trial package.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462061/mplt-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ml-007c-ma-schizophrenia",
+   "drug": "ML-007C-MA (betovumeline plus fesoterodine)",
+   "brand": "none yet",
+   "codes": "ML-007C-MA; ML-007 (betovumeline)",
+   "indication": "Schizophrenia in adults (acute exacerbation of psychosis; maintenance)",
+   "modality": "small molecule (oral fixed-dose combination)",
+   "target": "Muscarinic M1 and M4 receptors",
+   "mechanism": "ML-007 (betovumeline) is a small-molecule agonist of the M1 and M4 muscarinic acetylcholine receptors in the brain, which damps dopamine release in the circuits linked to psychosis without blocking dopamine receptors as the older antipsychotics do. It is combined in one extended-release pill with fesoterodine, an approved overactive-bladder drug that blocks muscarinic receptors outside the brain, to limit the gut and other cholinergic side effects. It is the same design as Cobenfy (xanomeline with trospium).",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 complete. ZEPHYR (NCT07038876; 307 inpatients, 25 US sites, five weeks) met its primary endpoint at 210/3 mg twice daily on 27 Jul 2026; the 330/6 mg once-daily dose missed. Next: an end-of-Phase 2 meeting with the FDA (planned; no date or outcome reported by 9 Dec 2026), then ZEPHYR-2 (Study 311), a Phase 3 of the twice-daily dose against placebo at US sites, which with ZEPHYR is meant to support an NDA (the company says ZEPHYR's result supports pivotal status, pending confirmation with the FDA) and may also test an alternate once-daily regimen for a supplement (13 Aug 2026 deck); start-up and site identification are under way but it is not on the registry. ZEPHYR-3 (Study 312), listed as a planned pivotal trial in the 27 Jul deck, moved to future consideration, subject to the FDA's feedback (13 Aug deck). A 52-week open-label safety study (NCT07459647, 500 patients, 45 US sites, recruiting, primary completion February 2030) is running. Entered as Phase 2 because the Phase 3 has not started; the tracker does not treat a trial start as a decisive event. ZEPHYR-2 topline is guided for 2028 (13 Aug release and the 16 Nov release body; the 16 Nov sub-headline says the second half of 2027, which I read as the two readout dates transposed, since the 10-Q of the same day puts VISTA in the second half of 2027).",
+   "designations": "None for schizophrenia. Fast Track applies only to Alzheimer's disease psychosis.",
+   "rights": "Wholly owned worldwide; no partner, option or licence. ML-007 came from NeuroSolis, Inc. (asset purchase, June 2020): $150,000 paid, 26,607 shares issued on the Phase 2 start in June 2025 and up to 35,476 more shares on later milestones; no royalty to NeuroSolis is disclosed. Some of the patents expiring in 2031-2032 were developed with US government funding, so the government holds march-in and licence rights. Manufacturing is entirely contracted out.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "MapLight would sell it in the US itself (no partner exists); sales outside the US are not counted (see peakSalesBasis), so the margin is the US margin. My arithmetic at the first draft's $220M peak: cost of goods about 5% (an oral small molecule and a generic-era companion); selling, market access and medical affairs for a schizophrenia field force about $100M a year, 45% (the tracker's Vanda record charges about $91M a year of selling to Fanapt and Bysanti on about $150M of sales, and Intra-Cellular spent 74% of Caplyta's $680M on selling and administration in 2024, as the Helus record notes); allocated general cost about 10% and lifecycle work about 5%: about 65% in all, leaving 35%. At the $180M now modelled the same field force is a larger share of sales, which points to the low end of the 30% to 35% the commercial reviewer gives; both reviewers kept 35% (27% gives $4.31 a share, $0.80 after costs). That is below the 40% to 45% the tracker uses for psychiatry drugs with peaks of $600M to $2B (Helus 40%, Definium 45%, Acadia's remlifanserin 45%) because a field force costs much the same at a fifth of the sales, and above Vanda's 13% because Fanapt also carries a declining franchise and television advertising. No royalty is deducted: none tied to ML-007 is disclosed. The model applies the full margin only from the fourth year on the market.",
+   "peakSalesUSDm": 180,
+   "peakSalesBasis": "My estimate, US only, built from what the class sells; cut from $220M to $180M by the second check. Patients: the one national figure in the fact files is 688,437 Medicaid beneficiaries with schizophrenia in 45 states in 2018, of whom 49% had no antipsychotic claim (HMP Global summary, secondary); with Medicaid the primary insurer for 48.2% of patients in one integrated-system study (PMC11441306, via a search summary), that is about 1.43M patients in care (688,437 / 0.482), and at the same 51% treatment rate about 730,000 on an antipsychotic; I take about 800,000 treated patient-years to allow for the five missing states and growth. That sits inside the NIMH range of 0.25% to 0.64% of the population. The FDA's 'about 1%' and the company's 'more than 3 million' are about twice as high; at the same treatment rate they would give about 1.5M treated and a peak of about $340M (value $4.60 a share, $0.99 after costs). Class share at maturity: Cobenfy sold $63M in Q2 2026, about $250M a year, and about $57M in Q3 2026 (secondary summaries only), about $230M a year, so its sales are flattening at roughly 16,000 to 17,000 patient-years at the net price below, about 2% of treated patients two years after launch. I assume muscarinic drugs reach 10% of treated patients by the mid-2030s (about 80,000 patient-years, about $1.2B of US class sales, roughly five times Cobenfy's current rate), with direclidine once daily, Cobenfy's follow-on combinations and generic dopamine blockers in place. MapLight's share of the class: 15%, as the third or fourth entrant with half Cobenfy's effect, twice-daily dosing like Cobenfy, no fasting requirement, and no visible tolerability gain (about 12,000 patient-years). Patient-years already allow for time on drug: about 74% of patients stop an antipsychotic within 18 months (company 10-K). Net price: Cobenfy lists at $1,850 a month, $22,500 a year; its net price was not found. I take about $15,000, about a third below list. That is the commercial reviewer's own blend, with no source for the net price itself: Medicaid (48% of patients in the one study found) at about 35% off, Medicare (39%) at about 20% and commercial insurance at about 30%, plus fees. The first draft took $12,500, nearer the mid-to-high 40% discount of the tracker's Axsome record for Auvelity, and Medicaid most-favoured-nation terms in the federal deals of 2025-2026 could push the price lower. A cost newsletter's estimate of about $17,000 net for Cobenfy, seen only in a search summary with no stated basis, is not used. 800,000 x 10% x 15% x $15,000 = $180M. The first draft's build (12% class share, 18% for MapLight, $12,500: about $216M, entered as $220M) is kept as the higher case: $4.43 a share, $0.88 after costs; the commercial reviewer's range runs from about $45M ($4.17) to about $400M ($4.69). Outside the US: not counted. There is no partner, no regulatory advice outside the US and no sales of Cobenfy outside the US in the fact files; a licence would add a royalty on smaller, lower-priced sales, which I leave as upside. Against Cobenfy's path: $180M is below what Cobenfy sells today, which is the point; a peak above Cobenfy's would need a reason the evidence does not give. Published figures: none verified. Early forecasts for Cobenfy were $1B a year from 2026 (Cantor) and more than $3B by 2030 (Leerink); the first-pass row had $2,000M for ML-007C-MA on that basis. At half my figure ($90M) the model value is $4.24; at $1.5B (the unverified Needham snippet) $6.29; at $2.0B $7.02.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.25,
+   "yearsToPeak": 6,
+   "loeYear": 2035.25,
+   "loeBasis": "Five years of US new-chemical-entity exclusivity from an approval assumed at about the start of the second quarter of 2030: ML-007 has never been approved, and a fixed combination containing a new active moiety gets the five years (my inference; the 10-K describes the exclusivity but names no expected end date). Granted patents end earlier: three US compound patents on ML-007 expire in 2031 to 2032 and the one use patent (schizophrenia and Alzheimer's psychosis) in 2031, before any extension (10-K, 31 Dec 2025). The tracker does not assume patent term extensions or ungranted patents (as in the Nurix, Relay, Tango and IDEAYA records), so 2035.25 rests on the regulatory exclusivity. 2035.25 is the floor: the tracker enters approval plus five years for this protection in every record. The commercial reviewer would put the realistic end later on what is granted: with no listed patent a generic cannot be filed until the fifth year and then waits for review, so about 2036 ($4.45 a share, $0.89 after costs); about 2037 with a five-year extension of one compound patent ($4.56, $0.96); about 2037.75 if any patent is listed and challenged, which starts a 30-month stay ($4.64, $1.01); and 2042 if the pending combination applications (ML-007 with a peripheral blocker, expected expiry 2042, 2046 for those from provisionals) are granted and hold ($4.97, $1.23). A later date raises the value, so none is entered. Exclusivity two years shorter (2033.25, for both lines): $4.18 ($0.72 after costs). Medicare price-setting: a pill approved in 2030 could be selected in its seventh year and have a negotiated price from its ninth, 2039, after the modelled loss of exclusivity, so it does not touch the modelled life; in the 2042 case it would cut the last three years, which that case does not allow for. Timeline: end-of-Phase 2 meeting about H1 2027 (my estimate), ZEPHYR-2 start about mid-2027 (not registered), topline in 2028 (guided; Q3 2028 my estimate), NDA about Q1 2029 once a year of safety exposure is in hand from the open-label study that started in March 2026, and a standard 12-month review for a new molecule, approval about Q1 2030. None of this is agreed with the FDA.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 12,
+   "posRationale": "Base: the tracker's general rule puts Phase 2 at about 25% to approval, and its psychiatry records start lower: 10% to 13% (Acadia 10% and 13%, Rapport 12%, Definium 13%, Helus 13%); 12% is entered. The rule after a positive Phase 2 is to move about halfway toward the Phase 3 base (45% to 55% in the psychiatry records, so about 31%), and after a mixed or partly positive one to add 5 to 10 points (17% to 22%). ZEPHYR sits between: positive on the primary endpoint at the dose taken forward, negative at the other. For: the mechanism is proven by an approved drug of the same design, whose three pivotal trials all succeeded; the effect held among completers (6.0 points, effect size 0.50) and on CGI-S and the positive-symptom score; 99% reached the target dose. Against: an effect size of 0.37 in a field where placebo response has sunk larger effects (AbbVie's emraclidine missed two Phase 2 trials of about 390 patients each and is back in Phase 2 until 2028); ZEPHYR-2 must repeat a small effect, and the observed effect is likely to shrink on repetition; the FDA has not agreed that one more trial is enough; the long-term safety database is still being built; and the 2024 clinical hold on an animal finding that is not described. I build it in two steps. ZEPHYR-2 positive: 50%. If the true effect is about 0.3, a trial of about 150 patients per arm has roughly 75% power (my arithmetic: 0.3 x sqrt(75) = 2.6 standard errors against 1.96), but the true effect could be well below the observed 0.37 (its 95% range is about 0.09 to 0.65) and the one-dose result leaves no dose-response support. Approval if ZEPHYR-2 is positive: 60%, raised from the first draft's 50% by the second check. The 50% was below every comparable step in the tracker's psychiatry records (Helus 55% of 80%, about 69%; Definium 68% of 85%, 80%; Axsome 35% of 45% and 38% of 50%, about 76% to 78%; Rapport 45% of 50%, 90%). Cobenfy itself was approved on a package that counted a Phase 2 trial, and a Phase 2 plus one Phase 3 at the same dose, with a 500-patient safety study, is a recognised route, so a request for ZEPHYR-3 or a larger database would mainly be a delay. 60% stays below those records because one of ZEPHYR's two doses missed and nothing is agreed with the FDA. 0.50 x 0.60 = 30%: inside the 25% to 32% the tracker's rule gives after a Phase 2 that is positive at the dose taken forward, level with Acadia's remlifanserin in Alzheimer's psychosis (30%, Phase 3 trials already enrolling after a weak Phase 2) and above Rapport's bipolar line (22%, a borderline Phase 2 and two Phase 3 trials still to run). Because the line is worth less than nothing on these inputs, the higher odds lower the model value: at the first draft's 25% it would be $4.54 rather than $4.37. The order of entry (Cobenfy since 2024, direclidine about a year ahead of ZEPHYR-2) is in the peak's share, not here. The next decisive event is the ZEPHYR-2 topline, entered at 50%, which is not below the approval figure; the end-of-Phase 2 meeting is listed as a catalyst at 60% but is not counted as decisive.",
+   "keyTrial": "ZEPHYR (Study 211, NCT07038876): randomized, double-blind, placebo-controlled Phase 2 in adults 18-64 hospitalized with an acute exacerbation of schizophrenia, antipsychotics washed out, 1:1:1 to placebo, 210/3 mg twice daily or 330/6 mg once daily after a single titration step, taken near a meal; primary endpoint the change in PANSS total at week 5; started 27 Jun 2025, primary completion 4 Jun 2026, topline 27 Jul 2026; no results posted on the registry. Planned: ZEPHYR-2 (Study 311), similar design, twice-daily dose against placebo, US sites, size not disclosed. Running: Study 212 (NCT07459647), 52-week open-label safety, 500 patients.",
+   "efficacy": "mITT, change in PANSS total at week 5: placebo -7.2 (n=103), 210/3 mg twice daily -11.7 (n=93), 330/6 mg once daily -10.0 (n=98). Twice daily against placebo -4.5 points, p=0.015, effect size 0.37; once daily -2.8, p=0.110, effect size 0.23 (missed). Completers (prespecified), twice daily -6.0, p=0.002, effect size 0.50. Twice daily, secondary: PANSS positive Marder factor -1.6 (p=0.012); PANSS positive subscale -2.3 (p=0.0003, effect size 0.56); CGI-S -0.39 (p=0.002, effect size 0.48); 2.4 times as likely to reach a 30% PANSS response (p=0.021); cognition in the 68 patients with baseline impairment +0.44 on the Cogstate composite (p=0.041), not correlated with the PANSS change. Once daily separated on CGI-S (p=0.036), the Marder positive factor (p=0.045) and readiness for discharge (p=0.027). Against Cobenfy's label (separate trials, so a rough comparison only): 9.6 and 8.4 points over placebo at week 5 from similar baselines (about 97 to 98), with placebo falls of 11.6 and 12.2 points against 7.2 in ZEPHYR; analysts cited an effect size of 0.54 for Cobenfy against 0.37. What it shows: a real effect at one dose, smaller than the approved drug of the same class. What it does not show: an effect as large as Cobenfy's, a working once-daily dose, or a tolerability advantage.",
+   "safety": "Safety set: placebo 104, twice daily 99, once daily 102. Any adverse event 48.1% on placebo against 74.7% on twice daily; moderate 11.5% against 25.3%; one severe event on drug (pneumonia, unrelated); no serious adverse events on either dose. Across both active doses 19.9% stopped for any reason (release). On the twice-daily dose 7.1% stopped for adverse events against 1.0% on placebo and 2.0% for gut events against none (27 Jul 2026 deck, slide 18; the release does not give the 7.1%), and 4.0% had a dose reduction. Twice daily against placebo (mild plus moderate, my sums): nausea 29% against 6%, vomiting 13% against 3%, dyspepsia 9% against 1%, constipation 9% against 3%, abdominal pain 9% against 3%. Small heart-rate rises, as on the fesoterodine label; no urinary retention signal; blood pressure, metabolic, liver and movement measures unremarkable. Cobenfy's label for comparison: nausea 19%, dyspepsia 18%, constipation 17%, vomiting 15%, hypertension 11%; 6% stopped for adverse reactions against 4%. Phase 1 (four studies, 270 healthy volunteers): 330/6 mg once daily was not well tolerated in healthy elderly volunteers; 165/3 and 210/3 mg twice daily were. Clinical hold on the IND from May to July 2024 'due to nonclinical findings' in a single-agent animal study of ML-007, lifted after the FDA reviewed further data; the finding is not described.",
+   "evidenceGaps": "Not disclosed: all-cause discontinuation by arm, the once-daily arm's adverse-event table and completers, salivary hypersecretion and heart-rate figures; no peer-reviewed publication or registry results. The nature of the 2024 animal finding. ZEPHYR-2's size, start date and registry number; the outcome of the end-of-Phase 2 meeting; any agreement on the number of trials or the safety database; a planned NDA date. No head-to-head data against Cobenfy or any antipsychotic. No regulatory contact outside the US.",
+   "nextCatalyst": "End-of-Phase 2 meeting outcome and ZEPHYR-2 start (not dated; about H1 2027 my estimate); ZEPHYR-2 topline in 2028 (guided).",
+   "competition": "Cobenfy (xanomeline and trospium, Bristol Myers Squibb; approved 26 Sep 2024; twice daily on an empty stomach, titrated): 9.6 and 8.4 PANSS points over placebo in its label trials; sales of $43M (Q3 2025), $51M (Q4 2025) and $63M (Q2 2026), with $155M for 2025 and $57M for Q3 2026 seen only in secondary summaries; BMS is running a maintenance trial (472 patients, to 2029), a paediatric study and newer combinations (KarX-EC). Direclidine (NBI-1117568, Neurocrine; selective M4 agonist, once daily, no titration): two Phase 3 trials of 284 patients with primary completion in October and November 2027, a relapse-prevention trial and a 600-patient safety study; in Phase 2 only the 20 mg dose separated. Emraclidine (AbbVie; M4 positive modulator): missed two Phase 2 trials in November 2024, back in a 268-patient Phase 2 to February 2028. Neumora's M4 modulator: status not found. More than a dozen dopamine-blocking antipsychotics are approved, most generic; Caplyta (J&J) is the branded example. MapLight would be the third or fourth muscarinic drug, with its Phase 3 result about a year after direclidine's, and with a smaller effect than Cobenfy's.",
+   "categoryName": "Schizophrenia",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Cobenfy (xanomeline-trospium, BMS), direclidine (NBI-1117568, Neurocrine, Phase 3), emraclidine (AbbVie, Phase 2), Caplyta (lumateperone, J&J), generic dopamine-blocking antipsychotics (risperidone, aripiprazole, olanzapine and others).",
+   "risks": [
+    "ZEPHYR-2 fails to repeat a 4.5-point effect, as placebo response sank emraclidine's two Phase 2 trials",
+    "The FDA does not accept ZEPHYR as a pivotal trial and asks for ZEPHYR-3 or a larger safety database, pushing the launch past 2030",
+    "Direclidine reads out first with a once-daily, untitrated profile and better tolerability, leaving little room for a twice-daily third entrant",
+    "Exclusivity ends about 2035 unless a patent term extension or the pending combination patents are granted",
+    "The undisclosed animal finding behind the 2024 hold resurfaces in the long-term safety data",
+    "Medicaid most-favoured-nation pricing and heavy rebating push the net price well below Cobenfy's list"
+   ],
+   "sources": [
+    {
+     "name": "MapLight ZEPHYR topline press release (8-K Ex. 99.2)",
+     "date": "2026.07.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526316820/d139086dex992.htm"
+    },
+    {
+     "name": "MapLight ZEPHYR topline presentation (8-K Ex. 99.1)",
+     "date": "2026.07.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526316820/d139086dex991.htm"
+    },
+    {
+     "name": "MapLight 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462097/mplt-20260930.htm"
+    },
+    {
+     "name": "MapLight Q3 2026 results press release (8-K Ex. 99.1)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462061/mplt-ex99_1.htm"
+    },
+    {
+     "name": "MapLight Q2 2026 results release (8-K Ex. 99.1)",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526349490/d48818dex991.htm"
+    },
+    {
+     "name": "MapLight corporate presentation (8-K Ex. 99.3)",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526349490/d48818dex993.htm"
+    },
+    {
+     "name": "MapLight 10-K for 2025 (patents, Phase 1, NeuroSolis, exclusivity)",
+     "date": "2026.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526125072/mplt-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07038876 (ZEPHYR)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07038876"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07459647 (52-week open-label safety study in schizophrenia)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07459647"
+    },
+    {
+     "name": "Cobenfy (xanomeline and trospium) US prescribing information, DailyMed (revised 1/2026)",
+     "date": "2026.01.01",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f0e73bf-6025-44f6-ab64-0983322de0df"
+    },
+    {
+     "name": "Fesoterodine (Toviaz) US prescribing information, DailyMed",
+     "date": "2024.02.01",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5be745f0-8ae7-4c3c-9962-37d6263326f1"
+    },
+    {
+     "name": "BioSpace: Cobenfy misses Q3 2025 estimates; prescribing habits (secondary source)",
+     "date": "2025.10.30",
+     "url": "https://www.biospace.com/business/bms-battles-deeply-ingrained-prescribing-habits-in-schizophrenia-as-cobenfy-misses-q3-estimates"
+    },
+    {
+     "name": "BioSpace: MapLight's pill in Cobenfy's shadow; analyst comments and Cobenfy Q4 2025 sales (secondary source)",
+     "date": "2026.07.27",
+     "url": "https://www.biospace.com/drug-development/maplights-schizophrenia-pill-remains-in-cobenfys-shadow-after-mixed-phase-2-readout"
+    },
+    {
+     "name": "Bristol Myers Squibb Q2 2026 call transcript, Motley Fool (Cobenfy Q2 2026 sales; secondary source)",
+     "date": "2026.07.30",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/08/03/bristol-myers-squibb-bmy-q2-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "BioPharma Dive: Cobenfy approval, list price and early forecasts (secondary source)",
+     "date": "2024.09.26",
+     "url": "https://www.biopharmadive.com/news/karxt-fda-approval-schizophrenia-cobenfy-bristol-myers-karuna/727959/"
+    },
+    {
+     "name": "BioPharma Dive: MapLight chief executive on the ZEPHYR data (secondary source)",
+     "date": "2026.07.29",
+     "url": "https://www.biopharmadive.com/news/maplight-ceo-kroeger-schizophrenia-drug-trial-data-investors/826530/"
+    },
+    {
+     "name": "Psychiatric Times: direclidine Phase 2 results",
+     "date": "2025.05.29",
+     "url": "https://www.psychiatrictimes.com/view/positive-phase-2-results-on-nbi-1117568-for-schizophrenia-presented-at-2025-ascp-annual-meeting"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06963034 (direclidine Phase 3)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06963034"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07105098 (direclidine Phase 3, global)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07105098"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07145918 (emraclidine Phase 2)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07145918"
+    },
+    {
+     "name": "NIMH schizophrenia statistics (US and international prevalence)",
+     "date": "2026.12.09",
+     "url": "https://www.nimh.nih.gov/health/statistics/schizophrenia"
+    },
+    {
+     "name": "FDA release: approval of Cobenfy (about 1% of Americans have schizophrenia)",
+     "date": "2024.09.26",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-drug-new-mechanism-action-treatment-schizophrenia"
+    },
+    {
+     "name": "HMP Global: half of Medicaid beneficiaries with schizophrenia have no antipsychotic claim (search summary; secondary)",
+     "date": "2026.12.09",
+     "url": "https://www.hmpgloballearningnetwork.com/site/frmc/news/half-medicaid-beneficiaries-schizophrenia-do-not-use-antipsychotics"
+    },
+    {
+     "name": "Payer mix of schizophrenia patients in an integrated delivery network, PMC11441306 (search summary)",
+     "date": "2026.12.09",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441306"
+    },
+    {
+     "name": "Epstein Becker Green: Medicare negotiation timing for small molecules",
+     "date": "2025.05.02",
+     "url": "https://www.ebglaw.com/health-law-advisor/medicare-drug-price-negotiation-program-the-inflation-reduction-act-pill-penalty-and-other-ira-reforms-on-the-horizon-for-2026"
+    },
+    {
+     "name": "Cost-curve newsletter: Cobenfy net price estimate (search summary only; not used)",
+     "date": "2026.12.09",
+     "url": "https://costcurve.beehiiv.com/p/celebrating-a-new-schizophrenia-drug-and-hoping-the-value-it-delivers-is-recognized"
+    }
+   ]
+  },
+  {
+   "id": "ml-007c-ma-alzheimers-psychosis",
+   "drug": "ML-007C-MA (betovumeline plus fesoterodine)",
+   "brand": "none yet",
+   "codes": "ML-007C-MA",
+   "indication": "Hallucinations and delusions associated with Alzheimer's disease psychosis",
+   "modality": "small molecule (oral fixed-dose combination)",
+   "target": "Muscarinic M1 and M4 receptors",
+   "mechanism": "The same pill as in schizophrenia: an M1/M4 agonist acting in the brain, with fesoterodine blocking muscarinic receptors outside it. Muscarinic activity is also thought to help cognition, which matters in dementia, but no approved drug treats this condition.",
+   "stage": "Phase 2",
+   "stageDetail": "VISTA (Study 221, NCT06887192): randomized, double-blind, placebo-controlled Phase 2 in about 300 patients aged 55 to 90, 69 sites in the US, Europe, Latin America, Canada and South Korea, recruiting since 15 Aug 2025; the company calls it potentially registrational, with no FDA agreement disclosed. Topline guided for the second half of 2027 (10-Q and the 16 Nov 2026 release body; the release's sub-headline says 2028, which I read as transposed with ZEPHYR-2); registry primary completion December 2027. An open-label safety study (NCT07459660, 210 patients) runs to March 2029.",
+   "designations": "Fast Track for hallucinations and delusions associated with Alzheimer's disease psychosis (December 2025).",
+   "rights": "Wholly owned worldwide; the NeuroSolis terms are those of the schizophrenia line and are counted there.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "The same 35% as the schizophrenia line, where the build-up is given: US sales only, by MapLight's own field force, no royalty disclosed. Selling to geriatric psychiatrists, neurologists and long-term care overlaps only partly with the schizophrenia field force, so I do not assume a higher margin for the second use. The tracker's Acadia record uses 45% for remlifanserin in the same condition, on a peak of $1.0B and an existing sales force.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, US only. I use the tracker's Acadia record for the patient count: about 825,000 US patients treated for Alzheimer's psychosis (Acadia's 10-K: 800,000 to 850,000, about two-thirds on off-label antipsychotics). MapLight's own figures (about 7 million Americans with Alzheimer's disease, about 40% with psychosis, about 2.8M) count everyone with symptoms, not those treated, so I do not use them. Share: 3% of treated patients, about 24,750 patient-years, half the 6% Acadia's record gives remlifanserin, because ML-007C-MA would arrive about 2032, after Cobenfy (three Phase 3 trials reading out from early 2027, one to two years ahead) and probably after remlifanserin (Phase 3 primary completion January 2028), with no efficacy data yet in this disease. Net price: the same pill must carry one price, and the first draft used the schizophrenia line's $12,500 rather than the $20,000 Acadia's record assumes for remlifanserin: 24,750 x $12,500 = about $310M, entered as $300M. The second check raised the schizophrenia net price to about $15,000, at which the same count gives about $370M; both reviewers kept $300M, the cautious side, and Medicare, the main payer here, rebates less than Medicaid, which would argue for more. These elderly dementia patients are not in the schizophrenia count, so no patient is counted twice. No published estimate verified (the Needham figure of $2.4B is an unverified, probably pre-July 2026 snippet).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.0,
+   "yearsToPeak": 6,
+   "loeYear": 2035.25,
+   "loeBasis": "Same molecule and same clock as the schizophrenia line: five years of new-chemical-entity exclusivity from the first approval, assumed about the start of the second quarter of 2030, so about 2035.25; the issued use patent covering Alzheimer's psychosis expires in 2031. A new use approved later would earn three years of exclusivity for that use only (to about 2035), which ends no later. Timeline: VISTA topline about late 2027; the FDA has required two adequate trials in dementia-related psychosis before (my reading of the tracker's Acadia record), so a second trial about 2028 to 2030, a filing about the start of 2031 and approval about the start of 2032 (moved from mid-2031 by the second check: a confirmatory trial in about 400 elderly patients started in 2028 is unlikely to read out by early 2030). With the combination patents granted (2042) the line is worth about $13M more.",
+   "remainingDevCostUSDm": 110,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 12,
+   "posRationale": "Base: 12%, as for the schizophrenia line, from the tracker's psychiatry and neurology Phase 2 records (Acadia's remlifanserin in Lewy body dementia psychosis 12%, Rapport 12%, Definium 13%). Up: the mechanism works in schizophrenia, in ZEPHYR and in Cobenfy's label; Fast Track; a 300-patient trial is large for this stage. Down: no efficacy data at all in this disease; the once-daily dose was not well tolerated in healthy elderly volunteers (VISTA uses the twice-daily dose, which was); trials in dementia psychosis have a history of high placebo response and of regulatory refusal (the tracker's Acadia record recounts the FDA's rejection of pimavanserin's broad dementia-related psychosis filing and the litigation that followed, and its remlifanserin Phase 2 missed with an effect size of 0.26); the FDA has asked for two trials; and Cobenfy will have read out three Phase 3 trials first, which cuts both ways. Next decisive event, VISTA positive: 35%. Approval if VISTA is positive: about 29%, because a second trial in frail elderly patients, a safety database in that population and the review are still ahead. 0.35 x 0.29 = 10%. That is below Acadia's 30% for remlifanserin in the same condition (two Phase 3 trials already enrolling) and level with its 12% for Lewy body psychosis (Phase 2 under way). Order of entry is in the peak's share, not here.",
+   "keyTrial": "VISTA (Study 221, NCT06887192): 1:1 to ML-007C-MA 210/3 mg twice daily after one week at 105/1.5 mg, or placebo; primary endpoint the change in NPI-C hallucinations and delusions at week 7; secondaries CGI-S and NPI-C agitation and aggression; MMSE 6 to 26; about 300 patients; primary completion December 2027 (registry).",
+   "efficacy": "No data in Alzheimer's disease psychosis. Phase 1 Study 013 dosed healthy elderly volunteers: 165/3 mg and 210/3 mg twice daily were well tolerated after titration; 330/6 mg once daily was not.",
+   "safety": "Elderly-specific safety is unknown beyond the Phase 1 cohort. Expected from the class and from ZEPHYR: nausea, vomiting, dyspepsia, constipation, salivation, small heart-rate rises; fesoterodine's label warns of central anticholinergic effects and urinary retention, both of particular concern in older patients with dementia. Dopamine-blocking antipsychotics carry a boxed warning for death in elderly patients with dementia-related psychosis; whether any warning would attach to a muscarinic drug is not known.",
+   "evidenceGaps": "Everything in this disease: efficacy, dose, safety in patients with dementia, effect on cognition and falls. No FDA statement that VISTA could be pivotal; no plan for a second trial; no regulatory contact outside the US although the trial runs in 15 countries.",
+   "nextCatalyst": "VISTA topline in the second half of 2027 (guided); Cobenfy's Phase 3 results in the same condition from early 2027.",
+   "competition": "No drug is approved. Off-label generic antipsychotics (quetiapine, risperidone, aripiprazole, olanzapine) carry a mortality boxed warning. Cobenfy (BMS) has three Phase 3 trials (ADEPT-1, -2, -4) reading out from early 2027 and a Phase 3 of KarXT with KarX-EC (325 patients, to February 2028); BMS says approval needs two of three positive. Acadia's remlifanserin has two Phase 3 trials enrolling after a Phase 2 that missed narrowly (primary completion January 2028). Neurocrine's NBI-'569 is in Phase 1 for this use. BMO suggested ML-007C-MA might suit older patients for fewer anticholinergic side effects (secondary); ZEPHYR does not yet show that.",
+   "categoryName": "Alzheimer's disease psychosis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Cobenfy KarXT (Bristol Myers Squibb, Phase 3), remlifanserin (Acadia, Phase 3), NBI-'569 (Neurocrine, Phase 1), quetiapine, risperidone, aripiprazole and olanzapine (generic, off-label).",
+   "risks": [
+    "VISTA misses on placebo response, as remlifanserin's Phase 2 did",
+    "Gut and anticholinergic side effects, falls or confusion are worse in frail elderly patients",
+    "Cobenfy is approved first in this use, or fails and sours the regulator on the class",
+    "The FDA asks for two further trials, pushing a launch toward the end of exclusivity"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06887192 (VISTA)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06887192"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07459660 (open-label safety study in Alzheimer's psychosis)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07459660"
+    },
+    {
+     "name": "MapLight 10-K for 2025 (VISTA design, Phase 1 in elderly volunteers, patient figures)",
+     "date": "2026.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526125072/mplt-20251231.htm"
+    },
+    {
+     "name": "MapLight 10-Q for the quarter ended 30 Sep 2026 (Fast Track, VISTA timing)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462097/mplt-20260930.htm"
+    },
+    {
+     "name": "MapLight Q3 2026 results press release (8-K Ex. 99.1)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462061/mplt-ex99_1.htm"
+    },
+    {
+     "name": "BioSpace: Cobenfy Alzheimer's psychosis Phase 3 timing (secondary source)",
+     "date": "2026.07.30",
+     "url": "https://www.biospace.com/business/bms-big-beat-clouded-by-cobenfy-heart-disease-data-delays"
+    },
+    {
+     "name": "Nasdaq: Fast Track for ML-007C-MA in Alzheimer's psychosis (secondary source)",
+     "date": "2026.01.05",
+     "url": "https://www.nasdaq.com/articles/maplight-therapeutics-alzheimers-psychosis-drug-granted-fda-fast-track-status"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "MapLight 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462097/mplt-20260930.htm"
+  },
+  {
+   "name": "MapLight Q3 2026 results press release (8-K Ex. 99.1)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462061/mplt-ex99_1.htm"
+  },
+  {
+   "name": "MapLight 8-K: $100M at-the-market sales agreement",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462385/d491937d8k.htm"
+  },
+  {
+   "name": "MapLight Form S-3 shelf registration ($400M)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462295/d452593ds3.htm"
+  },
+  {
+   "name": "MapLight 424B3 resale prospectus for the placement shares",
+   "date": "2026.11.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526476003/d186167d424b3.htm"
+  },
+  {
+   "name": "MapLight 8-K: $150M private placement and Q2 2026 results",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526349490/d48818d8k.htm"
+  },
+  {
+   "name": "MapLight Q2 2026 results release (8-K Ex. 99.1)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526349490/d48818dex991.htm"
+  },
+  {
+   "name": "MapLight corporate presentation (8-K Ex. 99.3)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526349490/d48818dex993.htm"
+  },
+  {
+   "name": "MapLight ZEPHYR topline press release (8-K Ex. 99.2)",
+   "date": "2026.07.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526316820/d139086dex992.htm"
+  },
+  {
+   "name": "MapLight ZEPHYR topline presentation (8-K Ex. 99.1)",
+   "date": "2026.07.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526316820/d139086dex991.htm"
+  },
+  {
+   "name": "MapLight IRIS (ML-004) topline press release (8-K Ex. 99.2)",
+   "date": "2026.06.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526276691/d31456dex992.htm"
+  },
+  {
+   "name": "MapLight 8-K: chief financial officer separation",
+   "date": "2026.06.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526276065/d227825d8k.htm"
+  },
+  {
+   "name": "MapLight Q1 2026 results release (8-K Ex. 99.1)",
+   "date": "2026.05.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526224067/mplt-ex99_1.htm"
+  },
+  {
+   "name": "MapLight FY2025 results release (8-K Ex. 99.1)",
+   "date": "2026.03.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526125062/mplt-ex99_1.htm"
+  },
+  {
+   "name": "MapLight 10-K for 2025",
+   "date": "2026.03.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526125072/mplt-20251231.htm"
+  },
+  {
+   "name": "MapLight IPO prospectus (424B3; use of proceeds, lock-up, holders)",
+   "date": "2025.10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312525251611/d90027d424b3.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for MapLight (quarterly figures)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001770069.json"
+  },
+  {
+   "name": "SEC EDGAR filing list for MapLight (checked 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1770069"
+  },
+  {
+   "name": "Schedule 13D/A: Catalyst4, Inc. (49.9%)",
+   "date": "2026.08.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000110465926098444/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Schedule 13G/A: Forbion Growth Opportunities Fund III (8.4%)",
+   "date": "2026.09.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462143/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "Schedule 13G: Nan Fung Group Holdings (5.5%)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000101297526000807/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "Schedule 13D/A: Novo Holdings (sale of 1.6M shares, 4.9%)",
+   "date": "2026.07.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000138832526000034/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07038876 (ZEPHYR)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07038876"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06887192 (VISTA)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06887192"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07459647 (52-week open-label safety study in schizophrenia)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07459647"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07459660 (open-label safety study in Alzheimer's psychosis)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07459660"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05081245 (IRIS, ML-004 in autism)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT05081245"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05889273 (ML-004 open-label extension)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT05889273"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06963034 (direclidine Phase 3)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06963034"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07105098 (direclidine Phase 3, global)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07105098"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07145918 (emraclidine Phase 2)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07145918"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07686263 (Cobenfy maintenance trial)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07686263"
+  },
+  {
+   "name": "Cobenfy (xanomeline and trospium) US prescribing information, DailyMed (revised 1/2026)",
+   "date": "2026.01.01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f0e73bf-6025-44f6-ab64-0983322de0df"
+  },
+  {
+   "name": "Fesoterodine (Toviaz) US prescribing information, DailyMed",
+   "date": "2024.02.01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5be745f0-8ae7-4c3c-9962-37d6263326f1"
+  },
+  {
+   "name": "FDA release: approval of Cobenfy",
+   "date": "2024.09.26",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-drug-new-mechanism-action-treatment-schizophrenia"
+  },
+  {
+   "name": "NIMH schizophrenia statistics",
+   "date": "2026.12.09",
+   "url": "https://www.nimh.nih.gov/health/statistics/schizophrenia"
+  },
+  {
+   "name": "BioSpace: Cobenfy misses Q3 2025 estimates; prescribing habits (secondary source)",
+   "date": "2025.10.30",
+   "url": "https://www.biospace.com/business/bms-battles-deeply-ingrained-prescribing-habits-in-schizophrenia-as-cobenfy-misses-q3-estimates"
+  },
+  {
+   "name": "BioSpace: MapLight's pill in Cobenfy's shadow (secondary source)",
+   "date": "2026.07.27",
+   "url": "https://www.biospace.com/drug-development/maplights-schizophrenia-pill-remains-in-cobenfys-shadow-after-mixed-phase-2-readout"
+  },
+  {
+   "name": "BioSpace: Cobenfy Alzheimer's psychosis and bipolar timing (secondary source)",
+   "date": "2026.07.30",
+   "url": "https://www.biospace.com/business/bms-big-beat-clouded-by-cobenfy-heart-disease-data-delays"
+  },
+  {
+   "name": "Bristol Myers Squibb Q2 2026 call transcript, Motley Fool (secondary source)",
+   "date": "2026.07.30",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/08/03/bristol-myers-squibb-bmy-q2-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "BioPharma Dive: Cobenfy approval, list price and early forecasts (secondary source)",
+   "date": "2024.09.26",
+   "url": "https://www.biopharmadive.com/news/karxt-fda-approval-schizophrenia-cobenfy-bristol-myers-karuna/727959/"
+  },
+  {
+   "name": "BioPharma Dive: MapLight chief executive on the ZEPHYR data (secondary source)",
+   "date": "2026.07.29",
+   "url": "https://www.biopharmadive.com/news/maplight-ceo-kroeger-schizophrenia-drug-trial-data-investors/826530/"
+  },
+  {
+   "name": "Psychiatric Times: direclidine Phase 2 results",
+   "date": "2025.05.29",
+   "url": "https://www.psychiatrictimes.com/view/positive-phase-2-results-on-nbi-1117568-for-schizophrenia-presented-at-2025-ascp-annual-meeting"
+  },
+  {
+   "name": "Neurocrine Q3 2026 call transcript, Webull copy (direclidine timing; secondary source)",
+   "date": "2026.11.02",
+   "url": "https://www.webull.com/news/15858006868255744"
+  },
+  {
+   "name": "HMP Global: Medicaid beneficiaries with schizophrenia and antipsychotic use (search summary; secondary)",
+   "date": "2026.12.09",
+   "url": "https://www.hmpgloballearningnetwork.com/site/frmc/news/half-medicaid-beneficiaries-schizophrenia-do-not-use-antipsychotics"
+  },
+  {
+   "name": "Payer mix of schizophrenia patients, PMC11441306 (search summary)",
+   "date": "2026.12.09",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441306"
+  },
+  {
+   "name": "Epstein Becker Green: Medicare negotiation timing for small molecules",
+   "date": "2025.05.02",
+   "url": "https://www.ebglaw.com/health-law-advisor/medicare-drug-price-negotiation-program-the-inflation-reduction-act-pill-penalty-and-other-ira-reforms-on-the-horizon-for-2026"
+  },
+  {
+   "name": "White House fact sheet: most-favoured-nation pricing deals with manufacturers",
+   "date": "2026.08.31",
+   "url": "https://whitehouse.gov/briefings-statements/2026/08/fact-sheet-president-donald-j-trump-announces-deal-with-nine-additional-pharmaceutical-manufacturers-to-lower-drug-prices-for-americans"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary)",
+   "date": "2026.11.16",
+   "url": "https://stockanalysis.com/stocks/mplt/forecast/"
+  },
+  {
+   "name": "Analyst rating history (stockanalysis.com; secondary)",
+   "date": "2026.12.09",
+   "url": "https://stockanalysis.com/stocks/mplt/ratings/"
+  },
+  {
+   "name": "Nasdaq: Fast Track for ML-007C-MA in Alzheimer's psychosis (secondary source)",
+   "date": "2026.01.05",
+   "url": "https://www.nasdaq.com/articles/maplight-therapeutics-alzheimers-psychosis-drug-granted-fda-fast-track-status"
+  },
+  {
+   "name": "Cost-curve newsletter: Cobenfy net price estimate (search summary only; not used in the model)",
+   "date": "2026.12.09",
+   "url": "https://costcurve.beehiiv.com/p/celebrating-a-new-schizophrenia-drug-and-hoping-the-value-it-delivers-is-recognized"
+  },
+  {
+   "name": "MapLight Q3 2026 10-Q, cash-flow statement (XBRL R7): $9,653K of deferred financing costs in payables and accrued expenses (read by the second check)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462097/R7.htm"
+  },
+  {
+   "name": "MapLight Q3 2026 10-Q, leases note (XBRL R15): South San Francisco lease signed June 2026, expected to start May 2027 (read by the second check)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462097/R15.htm"
+  },
+  {
+   "name": "MapLight Q3 2026 10-Q, commitments note (XBRL R20): Vanderbilt $0.4M accrued at 30 Sep 2026 and paid in October (read by the second check)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462097/R20.htm"
+  }
+ ],
+ "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances; trials, regulation and patents; market and competitors) compiled that day from SEC filings, company releases, ClinicalTrials.gov, FDA labels and trade press, plus three web searches (Cobenfy's net price, the end-of-Phase 2 meeting, a count of treated patients), none of which found a usable primary figure. Secondary sources are marked in the source lists. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): schizophrenia -$136M, Alzheimer's psychosis -$36M; drugs -$172M (both lines negative, so neither has a positive share of the total); plus $453M of cash = equity $281M; $4.37 per diluted share (64.35M), -39% against $7.18. After costs (present value of the spending $421M; $240M raised at the model value of $4.37, 54.9M new shares) $0.84 (-88%). Stress test $7.04 (-2%): it drops both Phase 2 lines with their development cost, which lifts the figure above the model value; stress test after costs, which also charges the $193M of dropped development, $0.67 (-91%). At the 9 Dec 2026 close of $6.18: -29% and -86%. The lead drug loses money even if it is approved: unrisked, its after-tax profits are worth $56M today and its remaining development $207M, because the model has US sales only, about five protected years after a 2030 launch, and a development cost that includes a third trial (ZEPHYR-3, about $45M) the company lists only for future consideration. It still loses money with exclusivity to 2037 (unrisked -$123M) and at the first draft's $220M peak (-$138M); the commercial reviewer calls the finding soft, since it rests on those inputs. I looked again at each input. Peak: with approval certain the line breaks even at about $660M of peak sales, over three times my figure and well above what Cobenfy sells today; at the 30% odds it breaks even at about $1.6B. Timing: a launch a year later changes the value by $0.03. Cost: at $150M instead of $250M it would still be negative if approved (unrisked -$68M). With the pending combination patents granted (2042) the lines improve to -$111M and -$23M (unrisked -$67M and +$86M). The Alzheimer's line is also negative unrisked (-$46M: $37M of profits against $82M of development) and would be positive if approval were certain only with a peak of about $670M or longer exclusivity. Because the lead drug is negative even when approved, success lowers the model value and failure raises it: a positive ZEPHYR-2 gives $3.80 and a failure $4.94 (the engine still charges the development spent up to the readout); 10 points more on approval (40%) gives $4.04 and 10 less (20%) $4.70. The engine gives no credit for stopping a programme after a failure, so this pair reflects the inputs, not the odds; it does not mean the shares are worth more if the trial fails. Sensitivities (model value, after costs): margin 27% $4.31 / $0.80, 43% $4.43 / $0.88; launch one year later $4.40 / $0.86; exclusivity two years shorter $4.18 / $0.72; exclusivity to 2036 $4.45 / $0.89, to 2037 $4.56 / $0.96, to 2037.75 $4.64 / $1.01, to 2042 with the combination patents $4.97 / $1.23; lead peak at half ($90M) $4.24 / $0.76; at the first draft's $220M $4.43 / $0.88; at $340M (the FDA's 1% prevalence) $4.60 / $0.99; at $1.5B $6.29 / $2.18; schizophrenia development without ZEPHYR-3 ($205M) $4.80 / $1.12; Alzheimer's line at zero $4.93 / $1.20; stock compensation left out of the spending ($75M a year) $4.37 / $1.85. The price equals the model value at a schizophrenia peak of about $2.1B and the value after costs at about $6.6B; at $6.18 the figures are about $1.4B and $5.9B; the mean analyst target of $26.15 needs about $15B. Two figures outside the engine, from the reviewers' arithmetic: cash handed back today, the $463.4M less $31.4M of liabilities, the $13.4M South San Francisco lease and about $20M to wind down, would be about $399M, about $6.20 a diluted share, close to the price, though the 49.9% holder cannot force that alone; running to the 2028 ZEPHYR-2 result and stopping on a failure (overhead without stock compensation, schizophrenia development to the topline and the Alzheimer's work, less interest, about $330M) would leave about $125M, about $1.9 a diluted share at the end of 2028 and about $1.5 in today's money. Choices that follow the tracker's conventions: stage entered as Phase 2 until ZEPHYR-2 starts; no patent term extension and no ungranted patent in the loss-of-exclusivity year; tax losses not valued; stock compensation counted as a cost; no value for a platform; ex-US sales not counted. Not given lines, with reasons: ML-004 (zolmitriptan in an extended-release form, irritability in autism) missed its primary endpoint in IRIS on 22 Jun 2026; the positive finding is a prespecified subgroup of 20 adolescents with high irritability (ABC-I difference -9.58, nominal p=0.013), the 26-patient group across ages was not significant, there is no US patent issued, no FDA meeting held and no trial, payer or date to model, and the company will seek a partner or other funding; its remaining cost (the open-label extension to November 2027 and the FDA meeting, about $3M a year) is in the spending. ML-009 (GPR52 positive modulator, IND-enabling studies to complete in 2027), ML-055 (next-generation M1/M4 agonist, candidate nomination planned for 2026, not confirmed) and ML-021 (M4 antagonist for Parkinson's motor deficits, candidate in 2027) have never been given to a person and investment in them is paused beyond near-term milestones; their residual cost (about $7M a year) is in the spending and no event of theirs is dated firmly enough for the catalyst list. Conflicts and how I read them: the 16 Nov 2026 release's sub-headlines give ZEPHYR-2 topline in the second half of 2027 and VISTA in 2028, its body and the 10-Q of the same day the reverse; I use the body and the 10-Q (VISTA second half of 2027, ZEPHYR-2 2028), which also match the 13 Aug release. Cobenfy's $155M for 2025 and $57M for Q3 2026 rest on secondary summaries; the quarterly figures used for the peak ($43M, $51M, $63M) are from named articles and a call transcript. The first-pass row's cash of $284M is superseded by the 10-Q ($463.4M; the August 2026 placement added $140.1M net) and its $2,000M schizophrenia peak, which rests on early Cobenfy forecasts, is not used. ZEPHYR's site count is 25 in the release and 24 on the registry; IRIS randomized 161 in the release and 168 on the registry. Risk history: the ML-007C-MA IND was on clinical hold from May to July 2024 over an animal finding the filings do not describe; ML-004 had a partial hold on adolescent enrolment from January 2022 to October 2024. Not found, and it matters: the end-of-Phase 2 meeting date and outcome; ZEPHYR-2's size, start and registry number; Cobenfy's net price; a named-source count of treated US schizophrenia patients; Cobenfy's Q1 2026 sales; any verified named peak-sales estimate; the programme the Vanderbilt licence covers and the products the Fox Foundation repayment attaches to; shares issued after 11 Nov 2026; headcount after 2025. Holders and people: one holder with 49.9% (and warrants to 49.99%) can block or carry most votes and has funded the company at $11.38; it could also fund a raise without the market; the chief financial officer role has been interim since June 2026. Later closes, for the record: $7.595 (27 Nov), $7.48 (30 Nov), $7.22 (1 Dec), $7.28 (2 Dec), $7.14 (3 Dec), $6.74 (4 Dec), $6.36 (7 Dec), $5.89 (8 Dec), $6.18 (9 Dec 2026), with no company filing or release in between. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, finances, timing and facts. Changes: the raise cut from $440M to $240M, because the first draft's cash schedule paid out about $165M of stock compensation in the spending and about $35M in the lines' staff cost as if it were cash, and with new shares counted at the model value an overstated raise lifts the value after costs rather than being cautious; the schizophrenia approval odds raised from 25% to 30% (50% for a positive ZEPHYR-2 times 60% from there, in place of 50%, which was below every comparable step in the tracker's psychiatry records), which lowers the model value because the line is worth less than nothing on these inputs; the schizophrenia peak cut from $220M to $180M (10% of treated patients on the class in place of 12% and 15% of that for MapLight in place of 18%, because Cobenfy's sales are flattening at about a fifth of the first draft's class share and 18% is high for a third or fourth entrant, at about $15,000 net in place of $12,500); and the Alzheimer's psychosis launch moved from mid-2031 to the start of 2032, because a confirmatory trial in about 400 elderly patients started in 2028 is unlikely to read out by early 2030. Corrected: direclidine reads out about a year ahead of ZEPHYR-2, not 1.5 to 2 years (that figure was inferred from trial start dates); the alternate once-daily regimen belongs to ZEPHYR-2, and ZEPHYR-3 is for future consideration; the 7.1% stopping for side effects against 1.0% is the twice-daily arm on the 27 Jul 2026 slide, not both doses, and the July release does not give it; 'pending confirmation with the FDA' refers to ZEPHYR's pivotal status, not to a plan of ZEPHYR plus one Phase 3; the placement costs and the Vanderbilt payment were accrued and unpaid at 30 Sep 2026, not paid since; the $890M said to go out included about $200M of stock compensation, which is not cash; and the read was 'Value trap risk' where the tracker uses 'Not cheap on closer look' for a model value well below the price before any cost. Both reviewers kept the grades (Unproven; Early signal) and agreed that the model value is below the price; the commercial reviewer rated the peak change low to medium confidence and called the finding that the lead drug loses money even if approved soft, though it still holds at 2037 and at either peak. The first draft's values were $4.59 a share, $1.96 after costs, $7.04 in the stress test and $1.82 after costs; the final ones are $4.37, $0.84, $7.04 and $0.67. Most of the fall after costs is the smaller raise (on the first draft's other inputs $240M gives $0.98); the odds and timing changes alone give $4.43 and $1.86, and the commercial change alone $4.54 and $1.93. Not taken: a loss of exclusivity at the start of 2036 (commercial reviewer, medium confidence: with no listed patent a generic cannot be filed until the fifth year and then waits for review), because the tracker enters approval plus five years in every record and a later date raises the value; it would give $4.45 and $0.89, and the other dates are in loeBasis. Schizophrenia development of $220M in place of $250M, weighting ZEPHYR-3 at about a third (odds reviewer, low to medium confidence), because a change that raises the value needs an opened source for the figure itself; it would give $4.66 and $1.02, and without ZEPHYR-3 at all ($205M) $4.80 and $1.12. A raise of $270M, which leaves in the stock compensation inside the lines' staff cost, because the raise is a cash shortfall and the smaller figure is the cautious one on this counting; it would give $1.03 after costs. New since the draft: nothing found; the reviewers' look at the filing list and the trial registry on 9 Dec 2026 found no new filing beyond a Form 4 of 23 Nov and no Phase 3 registered. Checked again when the changes were applied: in the Q3 10-Q, the $9,653K of deferred financing costs in payables and accrued expenses (cash-flow supplement), the $0.4M Vanderbilt payment accrued at 30 Sep and paid in October 2026 (commitments note), the South San Francisco lease (signed June 2026, expected to start May 2027, seven years, not on the balance sheet) and the cover count of 56,207,896 shares at 11 Nov 2026; the 27 Jul 2026 release (4.5 points, p=0.015; it does not give the 7.1%); the 27 Jul deck (slide 18: 7.1% on the twice-daily dose against 1.0%); and the 13 Aug deck (slide 20: ZEPHYR-2 may test an alternate once-daily regimen, ZEPHYR-3 for future consideration subject to the FDA's feedback; ZEPHYR's pivotal status pending confirmation with the FDA). Not re-checked: the $13.4M of payments on the South San Francisco lease, which is in a part of the 10-Q I could not open (the notes give no total); Cobenfy's Q3 2026 sales and the treated-patient count, which rest on secondary summaries; the $15,000 net price, the commercial reviewer's own blend with no source; the patent term extension and combination patent dates; the comparable odds in the tracker's other records, taken from the odds reviewer's list; and the end-of-Phase 2 outcome, which has not been reported.",
+ "valueCase": {
+  "whyCheap": "It looks cheap only against its cash. At $7.18 the 60.19M basic-equivalent shares are worth $432M against $453M of cash and investments and no debt, so the market pays about -$21M for the drugs. The shares fell 73% on 27 Jul 2026, to $9.905, when ZEPHYR showed a 4.5-point effect at the twice-daily dose (about half Cobenfy's) and a miss at the once-daily dose, then slid from about $13 to below $7 by late November after a placement at $11.38, a $400M shelf and a $100M at-the-market programme. The model does not see the cash as a floor: the two lines are worth -$136M (schizophrenia) and -$36M (Alzheimer's psychosis) because each costs more to develop than its risk-weighted sales are worth on about five years of protected sales, so the model value is $4.37 per diluted share (-39%), and $0.84 (-88%) after the $105M a year of overhead and pre-launch cost to 2032.25 and the $240M raise that path needs. The 15 analysts' mean target of $26.15 needs about $15B of schizophrenia peak sales on this model.",
+  "marketFears": [
+   "An effect about half Cobenfy's, a failed once-daily dose and no visible tolerability gain",
+   "A class that sells far less than forecast: Cobenfy at about $60M a quarter two years after launch",
+   "A once-daily rival (direclidine) reading out Phase 3 about a year earlier",
+   "No FDA agreement yet on whether one more trial is enough",
+   "Cash through 2028 against a filing in 2029 at the earliest, with a shelf and an at-the-market programme already filed",
+   "Short exclusivity on granted patents, and one holder with 49.9%"
+  ],
+  "closesGap": [
+   {
+    "event": "End-of-Phase 2 meeting outcome and ZEPHYR-2 start (my estimate; not dated by the company)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Year-end results and 10-K: cash, runway and spending after the pause on preclinical work (estimated)",
+    "date": "2027-03-26"
+   },
+   {
+    "event": "Cobenfy Phase 3 results in Alzheimer's psychosis (from early 2027, as reported)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "VISTA topline in Alzheimer's psychosis (guided for the second half of 2027)",
+    "date": "2027-11-30"
+   },
+   {
+    "event": "Direclidine Phase 3 results (estimated from registry dates)",
+    "date": "2028-01-31"
+   },
+   {
+    "event": "ZEPHYR-2 topline (guided for 2028; my estimate Q3 2028)",
+    "date": "2028-09-30"
+   }
+  ],
+  "trapRisks": [
+   "The cash is spent before anything is sold: on this record about $690M of cash goes out between 30 Sep 2026 and 2032.25 against $453M in hand (stock compensation left out), the cash runs out about the third quarter of 2029, and the shortfall of about $240M is raised at no more than the model value.",
+   "ZEPHYR-2 repeats a small effect and the drug launches as a twice-daily third or fourth entrant with about five years of exclusivity: at the modelled $180M peak the program does not earn back its cost.",
+   "The FDA asks for ZEPHYR-3 or a larger safety database, adding a year and about $45M or more.",
+   "VISTA fails, or works but behind Cobenfy and remlifanserin in the same patients.",
+   "A raise at today's price or below (the at-the-market programme alone is $100M, about 14M shares at $7.18), with the 49.9% holder able to set its terms.",
+   "Cobenfy's slow uptake persists, shrinking the class every entrant must share."
+  ],
+  "financing": "Cash, equivalents and investments were $463.4M at 30 Sep 2026 ($453.3M after $9.65M of placement costs and a $0.4M licence payment, both accrued and unpaid at that date; the licence payment was made in October), with no debt. Operating cash use was $131.7M in nine months (about $36M in Q3); Q3 operating expense was $55.3M, including $10.3M of stock compensation. The company guides cash through 2028 and through key readouts; ZEPHYR-2 reads out in 2028, so the filing, the launch and two years of selling fall after it. It raised $150M gross at $11.38 in August 2026 ($83.4M of it from its 49.9% holder) and filed a $400M shelf and a $100M at-the-market programme (Leerink, commission up to 3%) on 16 Nov 2026, with no sales reported. On this record it needs about $240M more by 2032.25 (see spending); at the model value of $4.37 that is about 54.9M new shares, about 91% of the 60.19M outstanding. A partner outside the US, for ML-004, or for the whole drug would reduce it; none is in view.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The market pays about -$21M for the drugs, so the price looks like cash with a free option. On the model the option has a cost: the drugs are worth -$172M because their development costs more than their risk-weighted sales on about five years of protected sales, so the equity value is $281M, $4.37 per diluted share (64.35M shares) against $7.18, a gap of -39% before any overhead is charged. After $105M a year of overhead, unmodelled research and pre-launch selling cost to 2032.25 and a $240M raise counted at the model value (54.9M new shares) it is $0.84 (-88%); the stress test, which drops the Phase 2 lines with their cost, gives $7.04 (-2%), and $0.67 (-91%) after costs. At the 9 Dec 2026 close of $6.18 the gaps are -29% and -86%. The price equals the model value at about $2.1B of schizophrenia peak sales and the value after costs at about $6.6B, against $180M modelled and Cobenfy's current $230M to $250M a year. Not cheap on closer look: the model value is well below the price before any cost is charged, because on this plan the cash is spent on trials and overhead before a drug can be sold, and the value left to today's holders depends on a much larger market or longer exclusivity than the evidence gives. The reviewers' rough figures frame it: the cash handed back today, after liabilities, the new lease and a wind-down, would be about $6.20 a share, close to the price, though the 49.9% holder cannot force that alone; running to the 2028 result and stopping on a failure would leave about $1.5 a share in today's money. The read would change if the FDA agreed a one-trial path and the combination patents were granted, or if the company cut spending to the lead trial alone; even with the 2042 patents the value after costs is $1.23."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ML-007C-MA (betovumeline plus fesoterodine), M1/M4 muscarinic agonist, schizophrenia",
+  "reason": "ML-007C-MA has a controlled Phase 2 that met its primary endpoint at one dose, in a mechanism proven by an approved drug, but no pivotal result, an effect about half the approved drug's, a failed once-daily dose and no agreed path with the FDA. The second use, Alzheimer's psychosis, has no efficacy data. The value rests on assets without pivotal proof, so Unproven. Short-lived was considered: the granted compound patents expire in 2031-2032 and a launch about 2030 would be protected mainly by five years of new-chemical-entity exclusivity, to about 2035, unless a patent term extension or the pending combination patents are granted; it also arrives as a third or fourth entrant in its class. Wholly owned worldwide, but with nothing else in the clinic: the autism drug missed and the preclinical programmes are paused.",
+  "exclusivityThrough": "2035",
+  "threats": [
+   "ZEPHYR-2 fails to repeat a small effect, or the FDA asks for a third trial",
+   "Cobenfy and once-daily direclidine set the standard in the class before a 2030 launch",
+   "Exclusivity ends about 2035 on what is granted, and a raise of about $240M, more than half the market value, is needed before launch"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by the second check: one dose met the primary endpoint in Phase 2, with no pivotal result, an effect about half the approved drug's and no agreed path with the FDA. Exclusivity stays at approval plus five years, the tracker's convention and the floor; the commercial reviewer would put it at 2036 to 2037.75 on what is granted, which does not change the grade."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 105,
+  "annualBasis": "Built on a Q3 2026 basis (10-Q). General and administrative cost: $11.1M in Q3, about $44.5M a year, including $4.3M a quarter ($17.4M a year) of stock compensation. Research that belongs to no modelled drug, about $48M a year (my estimate; the company splits R&D by type only and does not allocate staff to programmes): R&D staff cost was $18.3M in Q3, about $73M a year; the two drug lines carry about $33M a year of it (see below), leaving about $35M for staff and facilities not charged to a line (no headcount cut has been disclosed; 133 employees at 31 Dec 2025); the preclinical line was $4.5M in Q3, about $18M a year, and is paused beyond near-term milestones, so I keep about $7M; ML-004's extension and FDA meeting about $3M; other R&D about $3M. Selling cost before launch: a commercial build of about $10M in 2028, $50M in 2029 and $10M in early 2030 before the modelled launch at 2030.25, about $70M (my estimate; no budget given), spread over the 5.35 years to 2032.25 = about $13M a year. Total $44.5M + $48M + $13M = about $105M a year. Stock compensation is counted as expensed (about $30M a year of this figure: the G&A charge and about 13 of the $23.6M a year in R&D); without it the figure is about $75M and the value after costs $1.85 rather than $0.84. It is a cost here but not cash, so the raise leaves it out (see raiseBasis). Not in this figure: the development the model charges to the two lines, the schizophrenia line's $250M over the 3.35 years to its launch (about $75M a year: ZEPHYR-2 about 300 inpatients at about $150k each = $45M, a possible ZEPHYR-3 $45M, the 500-patient safety study at about $40k each = $20M, clinical pharmacology and special populations $15M, manufacturing scale-up, validation and pre-approval stock $40M, filing and regulatory $10M, and about $25M a year of R&D staff, $85M) and the Alzheimer's line's $110M over 4.6 years (about $24M a year: the rest of VISTA $25M, the 210-patient safety study $10M, a second trial of about 400 patients at about $100k each $40M, staff about $35M). The two together, about $105M + $99M = $204M a year, compare with about $221M a year of expense at the Q3 2026 rate (R&D $177M, G&A $44.5M) and about $245M at the nine-month rate; the difference is ZEPHYR finishing in mid-2026, the pause on preclinical work and lower manufacturing spend, so the model charges about what the company spends today. The schizophrenia line's $250M keeps ZEPHYR-3 in full although the company lists it only for future consideration: without it ($205M) the model value would be $4.80 and $1.12 after costs; with it weighted at about a third ($220M, the odds reviewer's figure) $4.66 and $1.02.",
+  "untilYear": 2032.25,
+  "untilBasis": "The schizophrenia line is modelled to launch at 2030.25 (ZEPHYR-2 topline in 2028, a filing about Q1 2029 and a standard review), and the tracker charges corporate cost for two years after a first launch: 2032.25. MapLight has no drug on the market, so the clinical-stage rule applies. Modelled sales by then are small (about $20M in 2031 and $57M in 2032 before probability weighting), so on these inputs the company would not cover its costs at 2032.25.",
+  "raiseUSDm": 240,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to 2032.25 (5.5 years), my estimates, in cash: start with $453.3M (the reported $463.4M less $9.65M of placement costs and $0.4M owed to Vanderbilt, both accrued and unpaid at 30 Sep 2026). Out: the spending above, $105M x 5.5 = about $578M; schizophrenia development in full, $250M, because the company pays it while the trials run; Alzheimer's development about $71M (the rest of VISTA, the safety study and staff, about $50M, in full; the second trial and the staff after VISTA, about $60M, only if VISTA is positive, at 35%); no committed capital spending was found (capital spending was $58K in nine months). In: launch profit before 2032.25 at the stepped margin, about $10M, and no contracted inflows. That is about $889M out net. Stock compensation is not cash and comes out of it: about $165M in the spending ($30M a year for 5.5 years) and about $35M inside the two lines' staff cost (stock compensation was $5.9M of the $18.3M of R&D staff cost in Q3 2026, 32%, applied to the roughly $107M of line staff cost the schedule pays). Cash out is then about $689M against $453.3M, a shortfall of about $236M, entered as $240M (rounded to $10M); the first draft's $440M paid the stock compensation out as cash. Year by year: end-2026 about $414M; end-2027 about $259M; end-2028 about $107M; the cash runs out about the third quarter of 2029, after the company's guidance of cash through 2028; the shortfall is about $44M at end-2029, $145M at end-2030, $221M at end-2031 and $235M at 2032.25. Interest income (about $12M a year at the Q3 rate, falling as the cash is spent) is left out. The engine counts new shares at the share price or at the model value per share when that is lower; the model value ($4.37) is below the $7.18 price, so the $240M is counted at $4.37, about 54.9M new shares, 91% of the 60.19M basic-equivalent count. Counted that way, a larger raise lifts the value after costs rather than lowering it ($270M, with the lines' stock compensation left in, gives $1.03; the first draft's $440M gives $1.82), so the smallest raise the cash schedule supports is the cautious figure. If ZEPHYR-2 fails in 2028 the company would stop most of this spending, which the success-path schedule does not show (researchNotes gives the reviewers' figure for that path).",
+  "_checkNote": "Both reviewers confirmed the $105M a year, counted with stock compensation as a cost, and the end at 2032.25, and found no double count with the lines' development cost. The odds reviewer found that the first draft's $440M raise paid out about $165M of stock compensation in this block, and about $35M more sits in the lines' staff cost, as if it were cash, and called the result cautious when, with new shares counted at the model value, an overstated raise lifts the value after costs. The raise was rebuilt in cash at $240M (about $689M out against $453.3M), the largest single change in the record: on the first draft's other inputs it takes the value after costs from $1.96 to $0.98."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "ml-007c-ma-schizophrenia",
+  "drug": "ML-007C-MA (betovumeline plus fesoterodine)",
+  "indication": "Schizophrenia in adults (acute exacerbation of psychosis)",
+  "evidence": "ZEPHYR, a randomized, double-blind, placebo-controlled Phase 2 in 307 inpatients, met its primary endpoint at 210/3 mg twice daily: PANSS total at week 5 fell 4.5 points more than on placebo (p=0.015, effect size 0.37; 6.0 points and 0.50 among completers). The once-daily dose missed (2.8 points, p=0.110). On the twice-daily dose 7.1% stopped for side effects against 1.0% on placebo (27 Jul 2026 deck, slide 18).",
+  "vsStandard": "No head-to-head trial. Cobenfy, the approved drug of the same design, beat placebo by 9.6 and 8.4 points in its label trials with 6% stopping for side effects against 4%; ML-007C-MA's effect is about half, its dosing is also twice daily, and its side-effect rates (nausea 29%, vomiting 13%) are not lower. Its practical advantages are no fasting requirement and one titration step. Separate trials and placebo responses make this comparison rough.",
+  "mechanism": "Validated by an approved drug: Cobenfy's M1/M4 agonist with a peripheral blocker works in schizophrenia in three pivotal trials. ML-007 is a different agonist of the same receptors; other muscarinic approaches have stumbled (emraclidine, an M4 modulator, missed two Phase 2 trials).",
+  "path": "Not agreed. The company plans an end-of-Phase 2 meeting, then ZEPHYR-2, which with ZEPHYR is meant to support an NDA; the company says ZEPHYR's result supports pivotal status, pending confirmation with the FDA (13 Aug 2026 deck); ZEPHYR-3 is for future consideration. ZEPHYR-2 is not on the registry; topline is guided for 2028. Early signal rather than Strong signal because the Phase 2 was mixed across doses and no pivotal trial is running with an agreed design.",
+  "risk": "ZEPHYR-2 must repeat a small effect in a field where placebo response sinks trials, the FDA may ask for a third trial, and a once-daily rival reads out first.",
+  "provesIt": {
+   "event": "ZEPHYR-2 Phase 3 topline (guided for 2028), after the end-of-Phase 2 meeting sets the path",
+   "date": "2028-09-30"
+  },
+  "_checkNote": "Kept at Early signal by the second check: ZEPHYR is positive at one of two doses, no pivotal trial is running and nothing is agreed with the FDA. The 7.1% stopping for side effects was confirmed as the twice-daily arm on the 27 Jul 2026 slide, and the path now says that the company's 'pending confirmation' refers to ZEPHYR's pivotal status, not to an agreed two-trial plan."
+ }
+}

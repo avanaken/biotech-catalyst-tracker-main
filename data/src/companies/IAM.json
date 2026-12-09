@@ -1,0 +1,691 @@
+{
+ "ticker": "IAM",
+ "name": "Iambic Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Diego, California",
+ "website": "https://www.iambic.ai",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. The EDGAR index read on 9 Dec 2026 shows no Schedule 13D and no 8-K after the results 8-K of 16 Nov 2026; the only Schedule 13G is Qatar Investment Authority's (5.8%, filed 9 Nov 2026). No other company holds rights in IAM1363, IAM217 or IAM-C1. Listed on Nasdaq on 15 Oct 2026; an emerging growth and smaller reporting company. Directors and officers held about 21% after the offering, the two co-founders (the chief executive and the chief technology officer) about 2.9% and 4.1% (prospectus).",
+ "profile": "clinical_stage",
+ "oneLiner": "Iambic designs small-molecule drugs with its own AI models and automated labs; its lead, IAM1363, an oral HER2 inhibitor that reaches the brain, is in a Phase 1/2 trial with a registrational trial in HER2-positive breast cancer planned for 2027, two earlier cancer drugs are about to enter the clinic, and AbbVie, Takeda, Lundbeck, Bayer and Revolution Medicines pay it for research.",
+ "whyOnList": "Researched on 9 Dec 2026 for the value screen, replacing the quick first-pass row; Iambic listed on 15 Oct 2026 and is also on the AI biotechs tab. At $15.51 the market cap is $759M, about $304M above pro forma cash of $455M (counting the October offering and the AbbVie payment), for one drug with single-arm Phase 1/2 data, two drugs not yet given to a person and a set of research partnerships. The model values IAM1363 at -$88M and the Takeda research milestones at $2M, which with the cash gives $7.10 per diluted share (-54%), or $2.10 after the platform and overhead the model does not charge and the equity a 2032 launch needs. The price equals the model value only at about $4.5B of peak sales for IAM1363, against $250M modelled and about $0.46B a year for the approved brain-active HER2 pill. The next 18 months turn on the FDA's view of the registrational design, confirmed responses and their duration, and the start of the registrational trial in 2027.",
+ "therapeuticAreas": [
+  "Oncology"
+ ],
+ "market": {
+  "price": 15.51,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 759.0,
+  "sharesBasicM": 48.934,
+  "sharesDilutedM": 51.95,
+  "sharesNote": "Basic: 48,933,878 shares at 16 Nov 2026 (10-Q cover), which already holds the October 2026 offering and the conversions. Build-up: 4,639,882 common shares at 30 Sep 2026 + 28,524,929 from the preferred stock converted on 16 Oct 2026 + 4,949,237 from the 8% convertible notes converted at $13.60 (85% of the offering price) + 10,781,250 sold in the offering (9,375,000 on 16 Oct and 1,406,250 option shares on 20 Oct) = 48,895,298; the cover figure is 38,580 higher. Most of that is explained: the 10-Q lists 36,580 unvested early-exercised shares, which are not treated as issued for accounting purposes and so are left out of the 4,639,882 but are very likely in the cover count; the remaining about 2,000 are probably option exercises after 30 Sep (an inference of the second check; the filing does not say). $15.51 x 48.934M = $759.0M. Diluted, by the treasury-stock method at $15.51: 3,405,695 options at 30 Sep 2026 at a weighted average exercise price of $7.42 add 3,405,695 - ($25.27M / 15.51) = 1,776,407 net shares (every grant the 10-Q shows was priced at $12.47 or less, so the single average does not net options above the price against those below it); the warrant over 14,147 shares at $3.00 adds 11,411; the 596,801 stock units granted at the offering are added in full; the 2,918,492 options granted at the offering at $16.00 are out of the money at $15.51 and add nothing. 48,933,878 + 1,776,407 + 11,411 + 596,801 = 51,318,497; plus the 634,788 performance stock units granted to executives in March 2026 = 51,953,285, about 51.95M (second check; the first draft left the units out and had 51.32M). The units vest on a liquidity event, which the offering met, and on a business milestone the prospectus does not describe, not met at 30 Sep 2026; when in doubt they are counted, and without them the model value would be $7.19 a share instead of $7.10. Not counted: the 36,580 unvested early-exercised shares, already in the cover count; the 490,000-share purchase plan, with no purchases reported. At the mean analyst target of $27.25 the count is about 53.86M with the performance units (53.23M without; the older options then add 2,478,346 and the offering options 1,204,882); at the 8 Dec 2026 close of $17.27 it is about 52.33M with them (51.70M without), the count the figures at that price use.",
+  "cashUSDm": 455.0,
+  "cashDate": "2026-09-30",
+  "cashNote": "Pro forma, not reported as one figure in a balance sheet. Reported: cash and cash equivalents of $252.0M at 30 Sep 2026 (10-Q; $215.1M of it in money market funds; no marketable securities). Added, as events after the balance-sheet date that the 10-Q reports: net proceeds of the October offering of about $156.0M (10,781,250 shares at $16.00 = $172.5M gross, less about $12.1M of underwriting discount and about $4.4M of other costs) and $47.0M of upfront fees from AbbVie received in October 2026 (a receivable at 30 Sep). $252.0M + $156.0M + $47.0M = $455.0M, which is the company's own approximately $455M (Q3 release); its arithmetic checks. The convertible notes bring no cash after 30 Sep: their $66.5M arrived in August and September and is in the $252.0M, and they turned into shares. Left out: $0.6M of restricted cash (it secures the new lease's letter of credit); about $8.8M of receivables from partners other than AbbVie (counted in the cash schedule behind the raise instead); interest income; and the cash spent between 30 Sep and the 25 Nov price date, not deducted, as in the other records. About $4.0M of offering costs had been paid before 30 Sep (deferred offering costs in prepaid expenses), so the full $156.0M net may understate pro forma cash by up to $4M; I keep the company's figure.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings remain. The $66.5M of 8% subordinated convertible notes issued from 14 Aug to 11 Sep 2026 (carried at $76.9M fair value at 30 Sep 2026) converted in full, with accrued interest, into 4,949,237 shares when the offering closed; they are the most likely source of the $82M of debt a secondary page showed (not confirmed). No bank loan: the warrant comes from an old Western Alliance Bank facility. Left out by the tracker's definition: operating lease liabilities of $4.9M, a $0.1M equipment finance lease, and the new headquarters lease (about $40.9M of undiscounted commitments, not yet on the balance sheet), which is charged in the spending block. Deferred revenue of $96.1M at 30 Sep 2026 ($44.8M current, $51.3M non-current) is not a debt: it is partner cash already received for research still to be done, and the cost of that work is in the spending.",
+  "quarterlyOpexUSDm": 41.5,
+  "runwayGuidance": "Prospectus (14 Oct 2026) and 10-Q (19 Nov 2026): existing cash with the offering proceeds funds operating expenses and capital spending into or through the fourth quarter of 2028; the going-concern note says at least twelve months. No dollar guidance for 2026 or 2027 spending: the Q3 release says R&D costs will rise as trials expand, and the 10-Q expects significant and increasing expenses. Q3 2026 operating expenses were $41.5M (R&D $34.1M, G&A $7.4M). Operating cash use was $43.6M in nine months, far below the $107.7M of expenses, because partners paid in advance (about $100M billed in nine months; deferred revenue up $75.7M). No shelf registration or at-the-market programme yet.",
+  "ltmRevenueUSDm": 24.9,
+  "consensusPriceTargetUSD": 27.25,
+  "analystRatingSummary": "Four analysts, all book-runners of the offering, initiated after the quiet period (stockanalysis.com, S&P Global data updated 30 Nov 2026): consensus Strong Buy (3 Strong Buy, 1 Buy); J.P. Morgan $22 and Citi $22 (both initiated 9 Nov by secondary reports; reiterated 30 Nov and 18 Nov), BofA $30 (initiated 9 Nov; the $30 comes from a news aggregator and a search snippet, not the forecast page) and Jefferies $35 (initiated 10 Nov); mean $27.25, median $26. Jefferies' initiation is reported to carry risk-adjusted peak sales of about $870M for IAM1363, $260M for IAM-C1 and $180M for IAM217 (secondary report of the note, not the note). Consensus revenue $57.3M for 2026 and $89.0M for 2027, most of it recognition of partner cash already received."
+ },
+ "otherAssetsUSDm": 2,
+ "otherAssetsNote": "$2M: the risk-weighted present value, at 12% and before tax, of the only partner payments whose amount a contract states, the Takeda research milestones (second check; the first draft had $13M). The tracker counts only contracted payments that can be dated and weighted, and gives no value to the platform as such. Takeda (February 2026; three targets): one success-based research milestone paid $1.0M in Q3 2026; I count about four more of that size across the three targets in 2027 and 2028 at 50% = $2.0M expected, $1.8M today, about $2M. Contractual but of undisclosed size, and so not counted: an option exercise fee if Lundbeck (September 2024; one neurological target) takes a licence within 90 days of the end of the 36-month research term, about September to December 2027; a fee if Bayer (June 2026; one target) adds a second target within 12 months, by about June 2027; and AbbVie's (September 2026; two targets) payments for option extensions, data packages and option exercise. The first draft sized them as the writer assumed (Lundbeck $10M at 30%, $2.7M today; Bayer $5M at 50%, $2.3M; AbbVie $15M a target at 30% about 2029, $6.7M), which with Takeda's $1.8M gave $13M; on that figure the model value would be $7.31 a share instead of $7.10 ($2.22 after costs instead of $2.10). Not counted either: the headline milestone totals (AbbVie up to $670M across two targets, Takeda about $1.7B, Lundbeck up to $212.5M after exercise) and royalties of mid-single digits to low teens, because no partner has named a development candidate; Revolution Medicines (amounts not disclosed; the remaining $15.6M is mostly cash already received); Jazz, NVIDIA and Lambda (no economics disclosed). Such headlines are rarely paid in full: Recursion reports $134M received from Sanofi about four years after a deal headlined at up to $5.2B, though the market file could not establish that the $134M falls under that same deal, so the ratio (about 2.6%) is uncertain. The upfronts already received ($47M from AbbVie, $27M from Takeda, $10M from Lundbeck and undisclosed sums from Bayer and Revolution Medicines) are in cash. Tax: federal operating losses of $157.0M (no expiry, usable against 80% of taxable income), state losses of $149.9M and $9.4M of federal and state credits at 31 Dec 2025 would shelter early profits; the tracker taxes all profit at 21% and does not value them. Not valued: the unnamed wholly owned discovery programmes (the company counts eight wholly owned and partnered discovery programmes and expects up to 25 supported programmes in 2027) and equity stakes in partners (none on the balance sheet).",
+ "thesis": {
+  "bull": [
+   "HER2 is a proven target with approved pills, and IAM1363 is built to fix their limits: it binds the inactive form of HER2, is selective over normal EGFR (about 500-fold in enzyme tests and more than 1,000-fold in animals, per the prospectus) and reaches the brain. In 22 patients with measurable brain lesions, 21 of them after T-DXd and 19 after tucatinib, 9 had a best intracranial partial response (4 confirmed, 1 pending) and 12 stable disease, in a setting with no approved treatment.",
+   "Tolerability so far is good for the class: at 960 mg (68 patients) grade 3 related events were 5.9%, there were no grade 4 or 5 related events, and 5.9% needed a dose change for side effects; diarrhoea was mostly grade 1. Tucatinib carries a boxed warning for liver injury.",
+   "Responses across several HER2-altered cancers (breast, lung, gastroesophageal, biliary, kidney, ovarian, unknown primary), two lasting more than 12 months, and more than half of the 960 mg patients still on treatment at the 31 Aug 2026 cutoff.",
+   "Wholly owned with nothing licensed in, a composition-of-matter patent to 2043 before extension, $455M of pro forma cash, no debt, and a runway into or through the fourth quarter of 2028.",
+   "The platform brings in money: $47M of upfronts from AbbVie in October 2026, $27M from Takeda and $10M from Lundbeck, about $100M billed to partners in nine months of 2026, and two more wholly owned drugs at the clinic door (IAM217 cleared by the FDA, IAM-C1 to be filed), neither valued in the model."
+  ],
+  "bear": [
+   "The confirmed response rates are modest: 23% systemic (12 of 53) and 18% intracranial (4 of 22), against best-response figures of 36% and 41% in the headlines; no median duration of response or PFS; one single-arm study in a mixed, heavily treated group that is not designed to show significance.",
+   "Roche's brain-penetrant HER2 pill (perzebertinib) has been in a 650-patient Phase 2/3 against tucatinib, with trastuzumab and capecitabine, in pretreated HER2-positive breast cancer since May 2026, the comparison Iambic plans to start in 2027; in its Chinese Phase 1c with the same partners a secondary report gives 73% confirmed systemic and 64.9% intracranial responses in 40 evaluable patients.",
+   "In HER2-mutant lung cancer, zongertinib and sevabertinib are approved after earlier treatment, with responses of 71% to 75% in patients who had had no HER2 drug and 38% to 44% after an ADC, and zongertinib also in untreated patients (76%; a first-line approval of sevabertinib, 75%, is seen only in search excerpts and is unconfirmed); IAM1363 has reported no lung response rate.",
+   "Nothing has been agreed with the FDA on the registrational design, endpoint, size or comparator; the trial's start in 2027 is subject to the FDA; no designation.",
+   "The existing brain-active HER2 pill sets the scale: tucatinib sold $463M worldwide in 2025, its sixth calendar year on the market (launched April 2020), and tucatinib's basic US patent expires in 2031 (2034 if a pending extension is granted; Pfizer's Form 10-K for 2025); neratinib has sold about $200M a year since 2018.",
+   "Costs ran at about $166M a year in Q3 2026 and are rising, mostly for the platform and partner work; cash lasts into or through 2028, years before any launch; the lock-up on about 38M shares ends about 12 Apr 2027; IAM1363 depends on a single contract manufacturer."
+  ],
+  "keyDebate": "Can IAM1363 beat tucatinib in a randomised trial and win part of the second- and third-line HER2-positive breast cancer pill market from a Roche drug that is more than a year ahead, against a tucatinib regimen that may be generic by then, or is it a drug for the narrow group with brain metastases after T-DXd and tucatinib? The model takes about $250M of peak sales at 12% odds of approval; the price needs about $4.5B on those odds, far more than any HER2 pill has sold."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Dec 2026 (start date Iambic entered on ClinicalTrials.gov; no release yet)",
+   "certainty": "guided",
+   "event": "First patient dosed in the IAM217 Phase 1/2 trial (NCT07972458; 206 planned; not yet recruiting on 9 Dec 2026; IAM217 has no line in the model)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Dosing announced by January 2027, with more US sites opened than the two listed.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07972458"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026 (guided; not announced by 9 Dec 2026)",
+   "certainty": "guided",
+   "event": "IND submission for IAM-C1, the dual CDK2 and CDK4 inhibitor (GLP toxicology complete)",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Submitted by year end and cleared within 30 days, keeping the early-2027 trial start.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526462184/iam-ex99_1.htm"
+  },
+  {
+   "date": "2027-01-11",
+   "windowEnd": "2027-01-14",
+   "dateLabel": "11-14 Jan 2027 (J.P. Morgan Healthcare Conference)",
+   "certainty": "guided",
+   "event": "J.P. Morgan Healthcare Conference: the company plans to take part (the release does not say it will present); possible word on 2027 plans for IAM1363 and the partnerships",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "A date or quarter for the FDA meeting and the registrational trial, and which design it will be.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526462184/iam-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-25",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late Mar 2027 (estimated; the first 10-K is due within 90 days of year end)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and the first Form 10-K: cash at year end, 2027 plans and any cost guidance",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Year-end cash near $420M, the runway still into or through Q4 2028, and dollar guidance for 2027 spending.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526468537/iam-20260930.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Early 2027 (guided)",
+   "certainty": "guided",
+   "event": "IAM-C1 IND cleared and the Phase 1/2 (IAM-C1-01) started, a joint event (IAM-C1 has no line in the model): monotherapy escalation, then fulvestrant combination in HR-positive breast cancer after a CDK4/6 inhibitor, then CCNE1-amplified tumours",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "First patient dosed by mid-2027 with the trial registered.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526468537/iam-20260930.htm"
+  },
+  {
+   "date": "2027-04-12",
+   "windowEnd": "2027-04-12",
+   "dateLabel": "About 12 Apr 2027 (180 days after the 14 Oct 2026 prospectus; my arithmetic)",
+   "certainty": "estimated",
+   "event": "Lock-up ends on shares held before the offering: about 38M shares, about 78% of the 48.9M outstanding and about 3.5 times the 10.8M sold in the offering, become free to sell (the representatives may release shares earlier; registration rights cover up to 32.3M shares)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A fact about supply, not about the drugs: the number of shares that can be sold rises about four- to fivefold on this date.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526422865/iambic_inception_424b4.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (my inference; the company says only that the trial start is subject to the FDA)",
+   "certainty": "estimated",
+   "event": "FDA meeting on the IAM1363 registrational design in HER2-positive breast cancer: comparator, endpoint, size, and whether a single-arm trial in brain metastases after T-DXd and tucatinib could support accelerated approval",
+   "assetId": "iam1363-her2-altered-cancers",
+   "type": "Regulatory meeting",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "A randomised design against tucatinib, trastuzumab and capecitabine with PFS as the endpoint and an interim response analysis that could support accelerated approval, disclosed with the size and timing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526422865/iambic_inception_424b4.htm"
+  },
+  {
+   "date": "2027-06-01",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "Mid to late 2027 (estimated; the company promises data at future medical meetings without dates)",
+   "certainty": "estimated",
+   "event": "Updated IAM1363 data at a medical meeting: confirmed responses, duration and PFS from the Part 3 basket cohorts and the first Part 4 breast cancer combination cohorts (with trastuzumab or zanidatamab and capecitabine)",
+   "assetId": "iam1363-her2-altered-cancers",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Confirmed systemic responses of 40% or more in the TKI-naive breast cancer combination cohorts, at least level with tucatinib's 40.6% in HER2CLIMB, a median duration of response of 6 months or more, and confirmed intracranial responses well above 18%.",
+   "sourceUrl": "https://ir.iambic.ai/news-releases/news-release-details/iambic-presents-updated-iam1363-clinical-data-esmo-2026-showing"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By about Jun 2027 (12 months from the June 2026 agreement; my arithmetic)",
+   "certainty": "estimated",
+   "event": "Bayer's right to add a second target for an additional fee lapses if not used",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Bayer adds the second target and pays the fee.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526422865/iambic_inception_424b4.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided, subject to the FDA; the quarter is my estimate)",
+   "certainty": "guided",
+   "event": "IAM1363 registrational trial in HER2-positive breast cancer starts",
+   "assetId": "iam1363-her2-altered-cancers",
+   "type": "Trial start",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "First patient in during 2027 in a randomised trial against the tucatinib regimen, registered with about 600 patients and a primary completion no later than 2030.",
+   "sourceUrl": "https://ir.iambic.ai/news-releases/news-release-details/iambic-provides-business-updates-and-third-quarter-2026"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Sep to Dec 2027 (end of the 36-month research term plus 90 days; my arithmetic)",
+   "certainty": "estimated",
+   "event": "End of the Lundbeck research term on one neurological target and Lundbeck's option decision on an exclusive worldwide licence",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 30,
+   "winLooksLike": "Lundbeck exercises the option and pays the exercise fee.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526422865/iambic_inception_424b4.htm"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (my estimate; nothing announced)",
+   "certainty": "estimated",
+   "event": "Equity raise (cash is guided into or through Q4 2028; I assume about $670M of new equity in all before 2034, of which a first raise would come here; a short-form shelf is available only after 12 months of reporting, about October 2027)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Money raised after the registrational trial has started and the FDA design is known, or a partnership on IAM1363 outside the US that pays a large sum up front.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526468537/iam-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "iam1363-her2-altered-cancers",
+   "drug": "IAM1363",
+   "brand": "none yet",
+   "codes": "IAM1363",
+   "indication": "HER2-positive metastatic breast cancer, including brain metastases (the registrational path), and other HER2-altered solid tumours (HER2-mutant and HER2-amplified lung cancer, gastroesophageal and others)",
+   "modality": "small molecule",
+   "target": "HER2 (ERBB2)",
+   "mechanism": "Oral, covalent (irreversible) HER2 tyrosine kinase inhibitor that binds the inactive (Type II, DFG-out) form of the enzyme; designed to block amplified and mutant HER2 while sparing normal EGFR, whose blockade causes the rash and diarrhoea of older HER2 pills, and to reach the brain. Once daily at 960 mg.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2 (NCT06253871), called Phase 1/1b in the prospectus and Phase 1/2 in the 10-Q and the registry. Part 1 dose escalation (120 to 1,560 mg once daily) finished 7 May 2025; Part 2 compared 960 and 1,200 mg and chose 960 mg on 6 Apr 2026. Part 3 basket cohorts (about 104 patients) and Part 4 combination cohorts (about 113: with trastuzumab and capecitabine after T-DXd; with zanidatamab, supplied by Jazz, and capecitabine; with T-DXd in second-line gastroesophageal cancer; with chemotherapy and pembrolizumab in first-line HER2-amplified lung cancer) are enrolling in the US, Europe and Korea; 463 planned, 122 dosed by 31 Aug 2026, registry primary completion October 2028. The company plans a registrational trial in HER2-positive breast cancer to start in 2027, subject to the FDA. Its stated designs are a randomised trial against tucatinib, trastuzumab and capecitabine in the second or third line before any HER2 pill, and, as its fastest route, monotherapy in patients with active brain metastases after T-DXd and tucatinib for an accelerated approval. The offering earmarks about $75M for the drug: the end of the Phase 1/2, the start of one or more Phase 2 trials for accelerated approval and the start of a Phase 3. I model the randomised route: the trial starts about the end of 2027, enrols about 600 patients in about 30 months, reads out PFS about early 2031, is filed by mid-2031 and approved after an eight-month priority review about the start of 2032 (my estimate at each step; nothing has been agreed with the FDA). That is optimistic: it needs a start late in 2027 and a priority review, and Roche's comparable trial, BREnnA (NCT07413939, 650 patients), runs three years from its start on 21 May 2026 to primary completion on 24 May 2029. With the launch a year later (2033), and the cost block and the raise moved with it, the model value would be $7.15 a share and $2.30 after costs. Remaining cost $300M (raised from $260M by the second check; see the research notes).",
+   "designations": "None: the prospectus and 10-Q name no orphan, fast track or breakthrough designation; they appear only as general risk factors.",
+   "rights": "Wholly owned worldwide, from the company's own platform; no in-licence and no royalty, milestone or profit share owed to anyone (prospectus and 10-Q). Jazz supplies zanidatamab for one combination cohort under a clinical supply agreement, with no rights to IAM1363 disclosed. Drug substance comes from a single contract manufacturer with no qualified second source; WuXi AppTec provides some research services and is described as at risk of BIOSECURE designation.",
+   "econType": "owned",
+   "netMarginPct": 44,
+   "econNote": "Modelled as sold by Iambic in the US and through a partner elsewhere, which is what the company's words point to: it calls IAM1363 wholly owned, plans the registrational work itself, has earmarked about $75M of the offering for it and states no plan to partner it. Margin: US sales, about 76% of the total on tucatinib's 2025 split ($352M of $463M), at about 52% (the tracker's 55% to 65% for an owned oral cancer drug, less a few points because a specialist breast-oncology sales force and medical team is a large fixed cost on about $190M of US sales, and Iambic, with 174 employees, has never sold a drug); sales outside the US, about 24%, at about 20% through a partner (royalty plus supply margin): 0.76 x 52 + 0.24 x 20 = 44.3, so 44. Nothing is owed to a licensor. The alternative is a licence: Roche paid up to $70M upfront and near-term and up to $610M in milestones, with tiered royalties, for Zion's Phase 1 brain-penetrant HER2 pill in May 2023. Modelled as a licence instead (a 12% royalty, the partner paying all development after the Phase 1/2, so $40M left to Iambic, and $300M of milestones), the value is $8.87 a share, or $9.84 with a $50M upfront, against $7.10; on these sales and odds a licence is worth more to shareholders than selling the drug alone, because the model charges the company more development cost than the profit it can expect. The second check kept 44%: the commercial reviewer would put an owned launch at 35% to 40% and thought a licence the likelier outcome, but the company calls the drug wholly owned and plans the registrational work itself; at 40% the model value is $7.06 a share, and the licence stays a sensitivity.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "My estimate of worldwide end-market sales in the peak year (about 2038), before probability weighting; cut from $300M to $250M by the second check. The finance file found no published forecast; the market file found one, Jefferies' risk-adjusted $870M, read at second hand. Built from the parts, US first, at a net price of about $17,000 a month (zongertinib's wholesale price is about $21,700 for a 60-tablet bottle, which I take to be about a month; the source does not say; I allow about 20% for rebates and discounts). (1) Second- and third-line HER2-positive metastatic breast cancer, the registrational trial's setting, where IAM1363 would replace tucatinib in the tucatinib, trastuzumab and capecitabine regimen. Tucatinib, the existing brain-active HER2 pill, sold $352M in the US in 2025 and $296M in the first nine months of 2026, most of it in this slot (its label, revised in October 2026, now also covers first-line maintenance). I take the slot at about $400M a year in the US by the mid-2030s at today's prices, though tucatinib's basic US patent expires in 2031 (2034 if a pending extension is granted; Pfizer's Form 10-K for 2025), so a cheap generic tucatinib regimen is likely around IAM1363's launch and could hold the slot's value down. IAM1363 would be third into it, behind tucatinib and Roche's perzebertinib, which runs the same comparison more than a year ahead (650 patients, primary completion May 2029; 73% confirmed responses in 40 evaluable patients in its Chinese Phase 1c, by a secondary report) and would probably reach the market first: 20% to 25% of the slot if IAM1363 beats tucatinib, about $90M (the first draft had 30%, $120M). (2) Active brain metastases after T-DXd and tucatinib, the company's faster route, where no drug is approved: about 1,500 US patients a year (my arithmetic: 321,910 US invasive breast cancers projected for 2026 x 13.3% HER2-positive (SEER) = about 42,800; about 20% present with or later develop distant disease (my assumption) = about 8,600 a year; about 55% reach a third line = about 4,700; 40% to 50% develop brain metastases (company) = about 2,100; about 70% have had both drugs = about 1,500). At 40% use, about 5 months on treatment (4 of 22 confirmed intracranial responses and 12 with stable disease; no duration reported) and $17,000 a month: about $51M. (3) HER2-mutant lung cancer: 229,410 US lung cancers projected for 2026 x about 85% non-small cell x about 3% with a HER2 mutation x about 55% treated for advanced disease = about 3,200 a year. Zongertinib and sevabertinib, approved in 2025 after earlier treatment (responses of 71% to 75% in patients who had had no HER2 drug, 38% to 44% after an ADC), and zongertinib in 2026 in untreated patients (76%; a first-line approval of sevabertinib is seen only in search excerpts), leave IAM1363 mostly the patients after those pills, where it has reported no response rate (one patient past 12 months): about 8% of patients for 6 months, about $26M (the first draft had 10%, $33M). (4) Gastroesophageal and other HER2-altered tumours (biliary, kidney, ovarian, unknown primary), with no registrational plan beyond a second-line combination with T-DXd: about $20M (first draft $25M). US total about $187M (90 + 51 + 26 + 20). Outside the US: tucatinib made 24% of its sales there in 2025 ($111M of $463M), so I add about $59M (187 x 24/76), sold by a partner at lower prices; the EU-27 diagnoses about 379,000 breast cancers a year (ECIS, 2022) and Japan about 98,800 (projected 2025). Total about $246M, entered as $250M. Checks: that is about half of tucatinib's 2025 sales, in its sixth calendar year on the market as the first brain-active HER2 pill with a positive randomised trial, and above neratinib's flat $189M to $212M a year. The commercial reviewer, building its own figure before reading this one, reached about $265M (range $120M to $550M, which gives $6.84 to $7.69 a share). Range: about $120M (an accelerated approval in the brain-metastases group only, with the Roche drug taking the slot) to about $1.0B (a clear win over tucatinib, then first-line maintenance or lung combinations). Jefferies' $870M is risk-adjusted: at the 35% to 50% success rates analysts usually use it implies an unweighted peak of about $1.7B to $2.5B (the commercial reviewer's arithmetic), about four to five times tucatinib's 2025 sales. That would need IAM1363 to replace tucatinib in the second line and add first-line maintenance, lung and gastric cancer; the evidence, a single-arm study in heavily treated patients with 23% confirmed responses, supports none of that yet. At $1.7B the model value would be $9.95 a share and at $2.5B $11.53.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "One issued US patent covers IAM1363 specifically and generically, expiring in 2043 before any extension (prospectus; confirmed as of 10 Nov 2026 in the 10-Q); the HER2 family also has 1 issued foreign patent and more than 40 pending applications. An extension of up to five years is capped at 14 years after approval; with approval about the start of 2032 the cap gives 2046, and half the testing period plus the review (an IND about early 2024 to a filing about mid-2031) would allow about four of the five years, so about 2046 (my inference). Medicare negotiation bites earlier: under current law a small molecule is eligible seven years after approval and the negotiated price applies from the ninth year, about 2041 for a 2032 approval, before the patent ends (the EPIC Act, which would make it 11 years, is pending, not law). I take loss of exclusivity as 2045, a year before 2046, for the Medicare price on the part of US sales Medicare pays for from about 2041; HER2-positive breast cancer is not an orphan use, so the orphan exclusion would not apply. The engine treats it as a small molecule: sales fall to 40% of their level in the first year after loss of exclusivity and to 2% by the sixth. The second check notes that the tracker's other records use the patent date without a cut for Medicare price-setting; at 2043 the model value would be $7.05 a share ($2.07 after costs), and the 2045 used here, the patent with an extension capped at 2046 less about a year for the negotiated price from about 2041, is kept.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate 15% for a cancer drug in Phase 2, the right stage for a Phase 1/2 study whose dose is chosen (960 mg, April 2026), as in the tracker's ORIC record for enozertinib; Parts 3 and 4 are expansion and combination cohorts and the next trial is meant to be registrational. Up, about 5 points: HER2 is a proven target with approved pills (tucatinib, neratinib, lapatinib, zongertinib, sevabertinib); the drug shows activity in the brain after T-DXd and tucatinib; and its safety so far is clean (no grade 4 or 5 related events, 5.9% grade 3, 5.9% dose changes). Crediting human activity in a marker-defined group follows the ORIC record. Down, about 8 points: confirmed responses of 23% (12 of 53) in a mixed group, and 18% (4 of 22) in the brain, against the best-response figures headlined; no duration of response or PFS; nothing agreed with the FDA; a randomised win needed over an active three-drug regimen (tucatinib, trastuzumab and capecitabine gave 40.6% confirmed responses and 7.8 months of PFS in HER2CLIMB); and a large company's rival, Roche's perzebertinib, more than a year ahead in the same comparison. Result 12% (second check; the first draft had 16%, with about 7 up and 6 down). Comparables in the tracker all have stronger data or FDA alignment: ORIC's enozertinib 25% (84% confirmed responses in 26 patients and an FDA-aligned design), Cullinan's CLN-049 18%, Verastem's VS-7375 20% to 30%, and Celcuity's Phase 2 line 12%. Next catalyst 40% (first draft 50%): the next decisive event is a joint one, the FDA's view of the registrational design together with the next data from the breast cancer combination cohorts (Part 4 cohorts A and B), both expected in 2027, whose parts the catalyst list puts at 55% and 50%; a good outcome is a design the FDA accepts with the comparison the company plans, and combination responses and durations that make a win over the tucatinib regimen plausible. The engine charges 51% of the development cost at 12% odds and more as they rise (69% at 26%), so better odds lower the value slightly: at 16% the model value is $7.04 and at 26% $6.89, and the stress test after costs falls from $1.93 to $1.84 and $1.61.",
+   "keyTrial": "IAM1363-01 (NCT06253871): open-label Phase 1/2 in advanced cancers with HER2 alterations, 53 sites in the US, France, Ireland, Italy, the Netherlands, South Korea, Spain and the UK; 463 planned; primary outcomes include safety, confirmed response by RECIST 1.1 and confirmed intracranial response by RANO-BM. Part 3 cohorts at 960 mg: A, HER2-mutant kinase domain, no prior HER2 pill (25); B, HER2-positive or amplified, no prior HER2 pill (25); C, prior HER2 pill (27); D, other HER2 mutations (27). Part 4 combinations: A, with trastuzumab and capecitabine in HER2-positive breast cancer after T-DXd and before any HER2 pill (39); B, with zanidatamab and capecitabine (25); C, with T-DXd in second-line gastroesophageal cancer (25); D, with platinum chemotherapy and pembrolizumab in first-line HER2-amplified lung cancer (24).",
+   "efficacy": "ESMO 2026 (poster 23 Oct 2026; data cutoff 31 Aug 2026; 122 dosed, 103 at 960 mg or more; median three prior metastatic regimens, 61% after T-DXd, 36% after tucatinib, 44% with brain metastases). Systemic, 53 patients with targetable HER2 alterations at 960 mg or more: best response partial in 36% (19 of 53, confirmed and unconfirmed), confirmed 23% (12 of 53) with 4 awaiting confirmation; stable disease 38%, progression 26%. Intracranial (RANO-BM), 22 patients with measurable brain lesions (19 with HER2-positive breast cancer; 21 after T-DXd, 19 after tucatinib): best partial response 41% (9 of 22), confirmed 18% (4 of 22) with 1 pending; stable disease 55%, progression 5%. Durability: 3 patients on treatment more than a year and 12 more for 6 months or more; responses beyond 12 months in one HER2-mutant lung cancer patient after T-DXd and one HER2-mutant kidney cancer patient; three breast cancer patients after T-DXd and tucatinib with confirmed intracranial responses still on treatment. No median duration of response or PFS, and no response rate by tumour type. ESMO 2025 had shown a best response of 28% in 18 patients. Pharmacology: exposure proportional to dose above 480 mg; tumour levels about 30 times plasma at 1,560 mg.",
+   "safety": "At 960 mg once daily (68 patients): any related event 82%; diarrhoea 53% (grade 3 in 1 patient), nausea 49% (grade 3 in 1), vomiting 37%, fatigue 18%; grade 3 related events in 4 patients (5.9%): nausea, diarrhoea, acute kidney injury with raised creatinine, and pneumonitis that resolved after the drug was stopped; no grade 4 or 5 related events; dose changes for related events 5.9%. At 960 mg or more (103 patients): diarrhoea 59%, nausea 53%, vomiting 49% of any cause, no grade 4 events. Rash is not among the common events (the EGFR-driven side effect of older HER2 pills). The 1,560 mg dose was not taken forward, partly because of high exposure. Counts of dose-limiting toxicities, serious adverse events and discontinuations are not disclosed. For comparison, tucatinib's label carries a boxed warning for liver injury and reports diarrhoea in 81% (12.5% grade 3 or more) in HER2CLIMB; zongertinib's label reports liver toxicity in 27% and pneumonitis in 2.1%.",
+   "evidenceGaps": "Not disclosed: median duration of response, PFS, response rate by tumour type (in particular in breast and lung cancer), counts of serious adverse events, dose-limiting toxicities and discontinuations, and any data from the Part 4 combination cohorts. The ESMO 2026 poster itself and the November 2026 corporate presentation were not read (the presentation is a PDF that refused the fetch tool). Nothing on what has been discussed or agreed with the FDA, and nothing on regulators outside the US. Selectivity figures differ: more than 5,000-fold over EGFR in the October 2025 release, about 500-fold in enzyme tests and more than 1,000-fold in animals in the prospectus, which I use.",
+   "nextCatalyst": "An FDA meeting on the registrational design (my inference, first half of 2027), updated data from the expansion and combination cohorts at a 2027 medical meeting (not dated by the company), and the start of the registrational trial in HER2-positive breast cancer in 2027, subject to the FDA.",
+   "competition": "HER2-positive breast cancer: T-DXd (Enhertu) dominates the second line and is moving earlier; in DESTINY-Breast12, in pretreated patients with brain metastases, 12-month PFS was 61.6%. Tucatinib (Tukysa, Pfizer) is the approved brain-active pill: with trastuzumab and capecitabine it gave PFS of 7.8 against 5.6 months and 40.6% confirmed responses in HER2CLIMB (PFS 7.6 against 5.4 months in patients with brain metastases), its label, revised in October 2026, also covers first-line maintenance (HER2CLIMB-05, PFS 24.9 against 16.3 months), and it sold $463M in 2025 and $402M in nine months of 2026; its basic US patent expires in 2031 (2034 if a pending extension is granted). Roche's perzebertinib (RO7771950, from Zion; brain-penetrant) is in the 650-patient Phase 2/3 BREnnA against tucatinib, both with trastuzumab and capecitabine, since May 2026 (primary completion May 2029). Zongertinib is in a 910-patient Phase 1b/2 in breast and gastric cancer. Neratinib and lapatinib are older pills. HER2-mutant lung cancer: zongertinib (Boehringer Ingelheim) and sevabertinib (Bayer) are approved after earlier treatment and zongertinib also in first line (71% to 75% responses in patients who had had no HER2 drug, 75% to 76% in untreated patients, the sevabertinib first-line figure unconfirmed; 38% to 44% after an ADC; zongertinib 47% intracranial responses in active brain metastases), each with a Phase 3 in first line. Earlier pills: NVL-330 (Nuvalent, Phase 1, lung) and CGT4255 (Cogent, Phase 1, claimed fully brain-penetrant in mice); Enliven stopped ELVN-002.",
+   "categoryName": "HER2-positive metastatic breast cancer (oral HER2 inhibitors)",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Tukysa (tucatinib), perzebertinib (RO7771950, Roche, Phase 2/3), Enhertu (trastuzumab deruxtecan), Nerlynx (neratinib), Tykerb (lapatinib), Hernexeos (zongertinib), Hyrnuo (sevabertinib), NVL-330 (Nuvalent, Phase 1), CGT4255 (Cogent, Phase 1).",
+   "risks": [
+    "The FDA does not accept the single-arm brain-metastases route and asks for the randomised trial first, or a design larger or slower than modelled",
+    "Confirmed responses and durations in the combination cohorts are too low to make a win over the tucatinib regimen likely",
+    "Roche's perzebertinib wins BREnnA about 2029 and takes the second-line pill slot before IAM1363 can launch",
+    "Late safety findings typical of the class (liver, kidney, lung) as exposure grows",
+    "A single contract manufacturer and a first launch by a company that has never sold a drug",
+    "T-DXd and other ADCs move further forward and shrink the later-line HER2 market"
+   ],
+   "sources": [
+    {
+     "name": "Iambic final prospectus (424B4): business, trial data, use of proceeds, patents",
+     "date": "2026.10.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526422865/iambic_inception_424b4.htm"
+    },
+    {
+     "name": "Iambic 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526468537/iam-20260930.htm"
+    },
+    {
+     "name": "Iambic release: updated IAM1363 data at ESMO 2026",
+     "date": "2026.10.26",
+     "url": "https://ir.iambic.ai/news-releases/news-release-details/iambic-presents-updated-iam1363-clinical-data-esmo-2026-showing"
+    },
+    {
+     "name": "Iambic release: first IAM1363 data at ESMO 2025",
+     "date": "2025.10.20",
+     "url": "https://ir.iambic.ai/news-releases/news-release-details/iambic-shares-clinical-data-ph11b-study-iam1363-highly-selective"
+    },
+    {
+     "name": "Iambic Q3 2026 business update (company site)",
+     "date": "2026.11.16",
+     "url": "https://ir.iambic.ai/news-releases/news-release-details/iambic-provides-business-updates-and-third-quarter-2026"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06253871 (IAM1363-01)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06253871"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07413939 (BREnnA: RO7771950 against tucatinib)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07413939"
+    },
+    {
+     "name": "Tukysa (tucatinib) US label, DailyMed",
+     "date": "2026.10.14",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f27eb1b9-b7fc-424e-988f-84dd7bb195a3"
+    },
+    {
+     "name": "Hernexeos (zongertinib) US label, DailyMed",
+     "date": "2026.08.13",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d3fabf12-354e-4e5c-b5de-20fdb579b783"
+    },
+    {
+     "name": "FDA: accelerated approval of zongertinib in HER2-mutant lung cancer",
+     "date": "2025.08.08",
+     "url": "http://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zongertinib-non-squamous-nsclc-her2-tkd-activating-mutations"
+    },
+    {
+     "name": "ASCO Post: accelerated approval of sevabertinib (November 2025)",
+     "date": "2025.11.01",
+     "url": "https://ascopost.com/articles/2025/11-november/fda-grants-accelerated-approval-to-sevabertinib-for-nonsquamous-nsclc/"
+    },
+    {
+     "name": "Pharmacy Times: zongertinib in active brain metastases (secondary source)",
+     "date": "2026.08.11",
+     "url": "https://www.pharmacytimes.com/view/zongertinib-s-cns-signal-expands-the-conversation-in-her2-mutant-lung-cancer"
+    },
+    {
+     "name": "MedCity News: zongertinib launch price (secondary source)",
+     "date": "2025.08.11",
+     "url": "https://medcitynews.com/2025/08/lung-cancer-her2-mutation-boehringer-ingelheim-hernexeos-zongertinib-nsclc/"
+    },
+    {
+     "name": "CancerNetwork: ZN-1041 Phase 1c data in HER2-positive breast cancer brain metastases (secondary source)",
+     "date": "2025.01.07",
+     "url": "https://www.cancernetwork.com/view/novel-her2-tki-shows-preliminary-activity-in-breast-cancer-brain-metastases"
+    },
+    {
+     "name": "DESTINY-Breast12 results (pretreated HER2-positive breast cancer with brain metastases), Nat Med",
+     "date": "2024.09.13",
+     "url": "https://doi.org/10.1038/s41591-024-03261-7"
+    },
+    {
+     "name": "Pfizer Q4 2025 results (8-K exhibit): Tukysa sales",
+     "date": "2026.02.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000005/pfe-12312025xex99.htm"
+    },
+    {
+     "name": "Pfizer Q3 2026 results (8-K exhibit): Tukysa sales",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm"
+    },
+    {
+     "name": "Puma Biotechnology FY2025 results: Nerlynx sales",
+     "date": "2026.02.26",
+     "url": "https://businesswire.com/news/home/20260226661258/en/"
+    },
+    {
+     "name": "Fierce Biotech: Roche licenses ZN-A-1041 from Zion (May 2023)",
+     "date": "2023.05.01",
+     "url": "https://www.fiercebiotech.com/biotech/roche-her2-franchise-under-pressure-pays-70m-breast-cancer-brain-metastases-prospect"
+    },
+    {
+     "name": "SEER Cancer Stat Facts: female breast cancer subtypes (undated page, data 2019-2023; read 9 Dec 2026)",
+     "date": "2026.12.09",
+     "url": "https://seer.cancer.gov/statfacts/html/breast-subtypes.html"
+    },
+    {
+     "name": "Managed Healthcare Executive: ACS 2026 lung cancer projection (secondary source)",
+     "date": "2026.01.26",
+     "url": "https://www.managedhealthcareexecutive.com/view/lung-cancer-remains-the-leading-cause-of-cancer-deaths-in-the-u-s-"
+    },
+    {
+     "name": "Epstein Becker Green: Medicare negotiation timing for small molecules (early 2026; exact date not shown)",
+     "date": "2026.01.01",
+     "url": "https://www.ebglaw.com/health-law-advisor/medicare-drug-price-negotiation-program-the-inflation-reduction-act-pill-penalty-and-other-ira-reforms-on-the-horizon-for-2026"
+    },
+    {
+     "name": "The Outpost: analyst initiations, Jefferies peak-sales figures (secondary source)",
+     "date": "2026.11.10",
+     "url": "https://theoutpost.ai/news-story/iambic-therapeutics-surges-17-after-hours-as-wall-street-backs-ai-powered-drug-discovery-platform-33283/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Iambic 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526468537/iam-20260930.htm"
+  },
+  {
+   "name": "Iambic final prospectus (424B4)",
+   "date": "2026.10.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526422865/iambic_inception_424b4.htm"
+  },
+  {
+   "name": "Iambic Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526462184/iam-ex99_1.htm"
+  },
+  {
+   "name": "Iambic 8-K: Q3 2026 results",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526462184/iam-20261116.htm"
+  },
+  {
+   "name": "Iambic 8-K: restated charter and bylaws",
+   "date": "2026.10.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526424242/iam-20261016.htm"
+  },
+  {
+   "name": "Schedule 13G: Qatar Investment Authority",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997038/000144144926000012/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "SEC EDGAR filing index for Iambic (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0001997038.json"
+  },
+  {
+   "name": "Iambic Q3 2026 business update (company site)",
+   "date": "2026.11.16",
+   "url": "https://ir.iambic.ai/news-releases/news-release-details/iambic-provides-business-updates-and-third-quarter-2026"
+  },
+  {
+   "name": "Iambic release: updated IAM1363 data at ESMO 2026",
+   "date": "2026.10.26",
+   "url": "https://ir.iambic.ai/news-releases/news-release-details/iambic-presents-updated-iam1363-clinical-data-esmo-2026-showing"
+  },
+  {
+   "name": "Iambic release: first IAM1363 data at ESMO 2025",
+   "date": "2025.10.20",
+   "url": "https://ir.iambic.ai/news-releases/news-release-details/iambic-shares-clinical-data-ph11b-study-iam1363-highly-selective"
+  },
+  {
+   "name": "Iambic release: IND submitted for IAM217",
+   "date": "2026.10.05",
+   "url": "https://ir.iambic.ai/news-releases/news-release-details/iambic-submits-ind-potentially-brain-penetrant-kif18a-inhibitor"
+  },
+  {
+   "name": "Iambic release: IAM-C1 and IAM217 preclinical data at the EORTC-NCI-AACR symposium",
+   "date": "2026.11.18",
+   "url": "https://ir.iambic.ai/news-releases/news-release-details/iambic-presents-preclinical-data-cdk24-inhibitor-iam-c1-and"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06253871 (IAM1363-01)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06253871"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07972458 (IAM217-01)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07972458"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07413939 (BREnnA: RO7771950 against tucatinib)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07413939"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary source)",
+   "date": "2026.11.30",
+   "url": "https://stockanalysis.com/stocks/iam/forecast/"
+  },
+  {
+   "name": "The Outpost: analyst initiations, BofA target, Jefferies peak-sales figures (secondary source)",
+   "date": "2026.11.10",
+   "url": "https://theoutpost.ai/news-story/iambic-therapeutics-surges-17-after-hours-as-wall-street-backs-ai-powered-drug-discovery-platform-33283/"
+  },
+  {
+   "name": "Renaissance Capital: offering priced at the midpoint (secondary source)",
+   "date": "2026.10.15",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122239/small-molecule-biotech-iambic-therapeutics-priced-ipo-at-16-the-midpoint"
+  },
+  {
+   "name": "Tukysa (tucatinib) US label, DailyMed",
+   "date": "2026.10.14",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f27eb1b9-b7fc-424e-988f-84dd7bb195a3"
+  },
+  {
+   "name": "Hernexeos (zongertinib) US label, DailyMed",
+   "date": "2026.08.13",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d3fabf12-354e-4e5c-b5de-20fdb579b783"
+  },
+  {
+   "name": "FDA: accelerated approval of zongertinib in HER2-mutant lung cancer",
+   "date": "2025.08.08",
+   "url": "http://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zongertinib-non-squamous-nsclc-her2-tkd-activating-mutations"
+  },
+  {
+   "name": "ASCO Post: accelerated approval of sevabertinib (November 2025)",
+   "date": "2025.11.01",
+   "url": "https://ascopost.com/articles/2025/11-november/fda-grants-accelerated-approval-to-sevabertinib-for-nonsquamous-nsclc/"
+  },
+  {
+   "name": "Pharmacy Times: zongertinib in active brain metastases (secondary source)",
+   "date": "2026.08.11",
+   "url": "https://www.pharmacytimes.com/view/zongertinib-s-cns-signal-expands-the-conversation-in-her2-mutant-lung-cancer"
+  },
+  {
+   "name": "MedCity News: zongertinib launch price (secondary source)",
+   "date": "2025.08.11",
+   "url": "https://medcitynews.com/2025/08/lung-cancer-her2-mutation-boehringer-ingelheim-hernexeos-zongertinib-nsclc/"
+  },
+  {
+   "name": "CancerNetwork: ZN-1041 Phase 1c data in HER2-positive breast cancer brain metastases (secondary source)",
+   "date": "2025.01.07",
+   "url": "https://www.cancernetwork.com/view/novel-her2-tki-shows-preliminary-activity-in-breast-cancer-brain-metastases"
+  },
+  {
+   "name": "DESTINY-Breast12 results (pretreated HER2-positive breast cancer with brain metastases), Nat Med",
+   "date": "2024.09.13",
+   "url": "https://doi.org/10.1038/s41591-024-03261-7"
+  },
+  {
+   "name": "Pfizer Q4 2025 results (8-K exhibit): Tukysa sales",
+   "date": "2026.02.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000005/pfe-12312025xex99.htm"
+  },
+  {
+   "name": "Pfizer Q3 2026 results (8-K exhibit): Tukysa sales",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm"
+  },
+  {
+   "name": "Seagen FY2022 results: Tukysa sales",
+   "date": "2023.02.15",
+   "url": "https://www.businesswire.com/news/home/20230215005723/en"
+  },
+  {
+   "name": "Puma Biotechnology FY2025 results: Nerlynx sales",
+   "date": "2026.02.26",
+   "url": "https://businesswire.com/news/home/20260226661258/en/"
+  },
+  {
+   "name": "Fierce Biotech: Roche licenses ZN-A-1041 from Zion (May 2023)",
+   "date": "2023.05.01",
+   "url": "https://www.fiercebiotech.com/biotech/roche-her2-franchise-under-pressure-pays-70m-breast-cancer-brain-metastases-prospect"
+  },
+  {
+   "name": "SEER Cancer Stat Facts: female breast cancer subtypes (undated page, data 2019-2023; read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://seer.cancer.gov/statfacts/html/breast-subtypes.html"
+  },
+  {
+   "name": "Managed Healthcare Executive: ACS 2026 lung cancer projection (secondary source)",
+   "date": "2026.01.26",
+   "url": "https://www.managedhealthcareexecutive.com/view/lung-cancer-remains-the-leading-cause-of-cancer-deaths-in-the-u-s-"
+  },
+  {
+   "name": "ECIS breast cancer factsheet, EU-27, 2022 (October 2023)",
+   "date": "2023.10.01",
+   "url": "https://ecis.jrc.ec.europa.eu/pdf/factsheets/Breast_cancer_2022-Oct_2023.pdf"
+  },
+  {
+   "name": "National Cancer Center Japan: projected cancer incidence 2025",
+   "date": "2025.12.24",
+   "url": "https://ganjoho.jp/reg_stat/statistics/stat/short_pred_en.html"
+  },
+  {
+   "name": "Epstein Becker Green: Medicare negotiation timing for small molecules (early 2026; exact date not shown)",
+   "date": "2026.01.01",
+   "url": "https://www.ebglaw.com/health-law-advisor/medicare-drug-price-negotiation-program-the-inflation-reduction-act-pill-penalty-and-other-ira-reforms-on-the-horizon-for-2026"
+  },
+  {
+   "name": "Recursion FY2025 results: payments received from partners",
+   "date": "2026.02.25",
+   "url": "https://ir.recursion.com/news-releases/news-release-details/recursion-reports-fourth-quarter-and-full-year-2025-financial"
+  },
+  {
+   "name": "Fortune: Sanofi and Exscientia deal headline (secondary source)",
+   "date": "2022.01.07",
+   "url": "https://fortune.com/2022/01/07/sanofi-excientia-ai-drug-development-deal/"
+  },
+  {
+   "name": "Isomorphic Labs: Lilly and Novartis collaborations",
+   "date": "2024.01.07",
+   "url": "https://isomorphiclabs.com/articles/isomorphic-labs-kicks-off-2024-with-two-pharmaceutical-collaborations"
+  },
+  {
+   "name": "Volastra release: KIF18A programme update (BioSpace copy)",
+   "date": "2026.01.07",
+   "url": "https://www.biospace.com/press-releases/volastra-therapeutics-expands-clinical-development-program-following-encouraging-kif18a-inhibitor-data-and-appoints-new-chief-medical-officer-to-lead-clinical-strategy"
+  },
+  {
+   "name": "Clinical Trials Arena: atirmociclib Phase 2 result (secondary source)",
+   "date": "2026.03.18",
+   "url": "https://www.clinicaltrialsarena.com/news/pfizers-oral-cdk4-inhibitor-shows-promise-in-second-line-breast-cancer/"
+  },
+  {
+   "name": "Iambic market value at the 8 Dec 2026 close (stockanalysis.com; secondary source)",
+   "date": "2026.12.08",
+   "url": "https://stockanalysis.com/stocks/iam/"
+  },
+  {
+   "name": "Pfizer Form 10-K for 2025: patent table (Tukysa basic product patent US 2031, 2034 shown for a pending extension; read by the second check)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm"
+  },
+  {
+   "name": "FDA: accelerated approval of zongertinib in untreated HER2-mutant lung cancer (26 Feb 2026; seen as a search excerpt)",
+   "date": "2026.02.26",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-zongertinib-unresectable-or-metastatic-non-squamous-non-small-cell"
+  }
+ ],
+ "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances and corporate position; drugs, trials, regulatory path and patents; market, rivals and deals) compiled that day from SEC filings (the prospectus of 14 Oct 2026, the first 10-Q, the 8-Ks), company releases, ClinicalTrials.gov, FDA labels on DailyMed, Pfizer's and Puma's reports, SEER and other registries, PubMed and trade press. There is no Form 10-K yet: the audited figures are those in the prospectus. Analyst figures and several competitor facts come from secondary pages and are marked so in the source lists; the November 2026 corporate presentation and the ESMO 2026 poster were not read. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): IAM1363 -$88.1M (value of profits if approved $213.0M x 12% = $25.6M, less 51% of a discounted development cost of $224.7M = $113.7M); plus pro forma cash $455.0M and the Takeda research milestones $2M = equity $368.9M; $7.10 per diluted share (51.95M shares; -54% against $15.51). The line is below zero, so it has no positive share of the total: the model value is cash and the nearer partner payments, less the expected development cost of a drug whose odds and sales do not pay for its trials. After costs (present value of spending $732M over 7.1 years; $670M raise, 94.4M new shares counted at the model value of $7.10) $2.10 (-86%); stress test $8.80 (-43%), higher than the model value because it drops IAM1363, which has not reached Phase 3, and with it its negative value; stress test after costs $1.93 (-88%), which takes off the $114M of development the model sets against it. At the 8 Dec 2026 close of $17.27, on 52.33M diluted shares (the count at that price with the performance units), the model value is $7.05 and the gaps are -59% and -88% (after costs $2.08). Sensitivities, one input changed at a time (model value per share, then value after costs). IAM1363 peak sales at which the model value equals $15.51: about $4.5B; at which the value after costs equals it: about $11.7B; at $17.27, about $5.5B and $12.6B. The mean analyst target of $27.25 needs about $11.0B (on 53.86M shares, the count at that price). The IAM1363 line is zero at about $1.1B. Peak $150M: $6.90 and $1.99; $500M (twice mine): $7.59 and $2.37; $1.0B: $8.58 and $2.95. Approval odds 16% instead of 12%: $7.04 and $2.07; 26%: $6.89 and $1.98; 6%: $7.19 and $2.15; certain approval: $8.57 and $2.95. Better odds lower the value slightly, because the engine charges more of the development cost as they rise (51% at 12%, 69% at 26%), and they lower the stress test after costs too ($1.84 at 16% and $1.61 at 26%, against $1.93). Launch a year later (2033): $7.15 and $2.12; with the cost block also to the start of 2035 and the raise moved by the same rule to $800M, $7.15 and $2.30 (higher, because the larger raise is counted at the model value of $7.15, far above the value after costs before any raise). Margin 52%: $7.19 and $2.15; 36%: $7.01 and $2.05. Loss of exclusivity at the patent date, 2043: $7.05 and $2.07. Route: I model the randomised trial against the tucatinib regimen (launch 2032.0); the faster route, an accelerated approval in brain metastases after T-DXd and tucatinib with a launch about mid-2030 and the same peak, gives $7.04 and $2.07. Licensed out for a 12% royalty with the partner paying development after the Phase 1/2 ($40M left to Iambic) and $300M of milestones: $8.87 and $3.13; with a $50M upfront as well, $9.84 and $3.74. Partner payments sized as the first draft assumed ($13M): $7.31 and $2.22. Without the performance units in the share count: $7.19 and $2.13. $50M a year of new partner payments from 2027 to 2030 (present value $159M before tax, which the operating losses would shelter): $10.16; after costs $3.95 with the raise unchanged and $2.71 with the raise cut by $200M to match. Spending a quarter lower ($112.5M a year): after costs $1.97 with the raise cut to $390M by the same rule, $3.35 with it held at $670M. Without stock compensation ($135.5M a year): after costs $2.58. IAM1363 remaining cost, $300M (my estimate on the randomised route, raised from $260M by the second check; low confidence, taken as the more cautious figure): a registrational trial of about 600 patients at about $175,000 each, $105M; tucatinib for the control arm, about 300 patients for about 6 months at about $17,000 a month, about $30M; the rest of the Phase 1/2 (463 planned, 122 dosed by 31 Aug 2026) at the 10-Q's pace for the drug of about $40M a year ($27.3M in nine months of 2026, $9.9M in Q3) to its primary completion in October 2028, about $80M (the first draft had about 340 more patients at about $120,000, $40M); a single-arm Phase 2 in brain metastases for accelerated approval, about 100 patients, $20M; manufacturing scale-up and validation, a second supplier, clinical pharmacology and the filing, about $30M; lung and gastroesophageal studies that the lung and other parts of the peak need, about $35M. 105 + 30 + 80 + 20 + 30 + 35 = $300M. Cross-check: the drug's line already runs at about $40M a year before any Phase 3, and five more years at that pace with a 600-patient trial on top points above the first draft's $260M. The offering's $75M pays for about the first two years of this, to the start of a Phase 3. The engine charges 51% of the cost at 12% odds; at $260M the model value would be $7.39 ($2.26 after costs). Why one line for IAM1363: the lung cancer route has no dated trial, no response rate and no stated probability distinct from the breast cancer route, so it is built into the peak instead (about $26M of the US $187M). Choices that follow the tracker's conventions: clinical-stage discount rate of 12%; a 15% oncology base rate for Phase 2; the platform given no value; tax losses not valued; stock compensation counted as a cost; cash at the company's pro forma figure, with the cash spent since 30 Sep not deducted; partner upfronts in cash, not in other assets. Left out as lines: the unnamed wholly owned discovery programmes (no target, stage or timeline disclosed), the partnered programmes (no candidate named; counted only through the $2M of Takeda research milestones), and, since the second check, IAM217 and IAM-C1. Neither has been given to a person, and most tracker records leave such molecules out: the GENB record leaves out even its Phase 1 cancer programmes, and the MNKD and IMRX records carry Preclinical lines only for new uses of drugs already in trials (DYN, which carries a 15% line for four new candidates, is the exception). IAM217, an oral KIF18A inhibitor designed to reach the brain, has FDA clearance and a registered Phase 1/2 (NCT07972458, 206 planned, not yet recruiting on 9 Dec 2026); it would be the sixth KIF18A drug into the clinic (seventh counting GenSci122, terminated in October 2026), after the five the prospectus names as in trials: Volastra's VLS-1488 and sovilnesib, Accent's ATX-295, Menarini's MEN2501 and Genhouse Bio's GH2616. No KIF18A drug has finished a controlled trial. IAM-C1, a dual CDK2 and CDK4 inhibitor for HR-positive breast cancer after a CDK4/6 inhibitor and for CCNE1-amplified tumours, has finished GLP toxicology, and its IND was guided for the fourth quarter of 2026 (not announced by 9 Dec 2026); Pfizer's atirmociclib and tegtociclib, BeOne's CDK4 inhibitor and Incyte's CDK2 inhibitor are ahead of it. The first draft valued them at 3% odds of approval, peaks of $175M and $200M and development costs of $150M and $160M, -$18M and -$19M; with those lines restored, and the spending back at $140M a year with the raise by the same rule, the model value would be $6.38 and $1.99 after costs. Their early trials are paid for in the spending block, and their dated events stay in the catalysts. Where the sources disagree: HER2 over EGFR selectivity (more than 5,000-fold in the October 2025 release; about 500-fold in enzyme tests and more than 1,000-fold in animals in the prospectus, which I use); the new headquarters (about 96,000 sq ft and $40.9M of commitments in the 10-Q, about 121,000 sq ft in the Q3 release; I use the 10-Q); the trial's name (Phase 1/1b in the prospectus and the ESMO releases, Phase 1/2 in the 10-Q and the registry); preferred shares reserved for conversion at 30 Sep (29,530,003 in a 10-Q table against 28,524,929 actually converted; I use the latter); a secondary page's $82M of debt, which matches no figure in the filings and is most likely the converted notes. The BofA $30 target is from a news aggregator and a search snippet, not the forecast page. The intracranial response rate in DESTINY-Breast12 was seen only in search excerpts and is not used. Zongertinib's price is for a 60-tablet bottle; that it is a month's supply is my reading. Not found, and it matters: the upfront payments from Bayer and Revolution Medicines and the size of any option fee; any cost guidance for 2026 or 2027; anything agreed with the FDA about the registrational trial (design, endpoint, size, comparator, whether one trial is enough) and any planned filing date; how long the IAM1363 responses last (no median duration or PFS) and response rates by tumour type; counts of serious adverse events, dose-limiting toxicities and discontinuations; US patient counts by line of treatment for HER2-positive breast cancer and HER2-mutant lung cancer (built here from incidence with my own assumptions); net prices of tucatinib and the lung cancer pills; whether the IAM-C1 IND has been filed; the performance condition of the executives' stock units; whether ARK and Duquesne bought the $60M of shares they indicated interest in. Share-price moves since listing, none tied to a trial result: up 26% on 16 Oct (first full session; no news found), down 31% on 19 Oct (no news found), down 13% on each of 5 and 6 Nov (no news found), up 32% on 9 Nov (BofA, and by secondary reports Citi and J.P. Morgan, initiated after the quiet period; Jefferies followed on 10 Nov), up 20% on 17 Nov (the day after the Q3 release; the link is an inference), up 14% on 23 Nov (no event identified), up 13% on 30 Nov (J.P. Morgan reiterated). The ESMO 2026 poster was shown on 23 Oct and released on 26 Oct. The high and low the page shows as the 52-week range ($25.00 and $9.60, intraday) are those of the six weeks from listing to 25 Nov 2026. Later closes: $15.37 (27 Nov), $17.39 (30 Nov), $20.22 (3 Dec), $18.68 (4 Dec), $19.16 (7 Dec), $17.27 (8 Dec). Replaces the first-pass row for IAM in the value screen, whose inputs were not used. The engine's sensitivity of the value to IAM1363's peak is about $0.20 a share ($0.11 after costs) for each $100M at 12% odds. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: the IAM217 and IAM-C1 lines removed, because neither drug has been given to a person; spending raised from $140M to $150M a year, because the roughly $10M a year the first draft took out for those two drugs goes back in with their lines gone, and the raise recomputed by the same rule from $650M to $670M; peak sales of IAM1363 cut from $300M to $250M (20% to 25% of the later-line pill slot in place of 30%, as the third entrant behind tucatinib and Roche's perzebertinib with tucatinib's basic US patent expiring in 2031, and smaller lung and other-tumour parts); approval odds cut from 16% to 12% (15% base, about 5 up and about 8 down, against tracker comparables that all have stronger data or FDA alignment) and the next-catalyst odds from 50% to 40%, the event stated as the joint one; remaining development cost raised from $260M to $300M, because the drug's line already runs at about $40M a year before any Phase 3; diluted shares raised from 51.32M to 51.95M to count the 634,788 performance units, which vest on the offering and an undisclosed milestone; and other assets cut from $13M to $2M, the Takeda research milestones, because every other amount was the writer's assumption. Corrected: the lung pills' 71% and 75% are in previously treated patients who had had no HER2 drug, not in untreated ones (75% to 76%), and a first-line approval of sevabertinib is unconfirmed; the first draft put the tracker's preclinical programmes at 5% to 8% when its Preclinical lines run from 8% to 15% (the statement went with the removed lines); most of the 38,580 extra shares on the cover are the 36,580 early-exercised shares the accounting count leaves out, so the double-count caveat is dropped; the stock compensation charge is justified as the likely pace of future grants, not as the cost of awards already in the share count; the raise is compared with the value after costs before any raise (-$6.98), not with the model value; the Recursion ratio is stated as uncertain; the Takeda milestones are about $1.7B; IAM217 would be the sixth KIF18A drug into the clinic, not at least the fifth; the 612 patients of HER2CLIMB, which no fact file gives, are removed; perzebertinib's 73% and 64.9% are labelled as a secondary report on 40 evaluable patients; the January conference is participation, not an announced presentation; the date given for the trial's Phase 1/2 name is dropped; 2025 was tucatinib's sixth calendar year on the market, not five years after launch; the analyst initiations follow the market file; higher odds are said to lower the stress test after costs; and the figures at $17.27 use 52.33M diluted shares. Both reviewers kept the read (Not cheap on closer look) and both grades (Unproven and Early signal), and confirmed the cover share count (48,933,878 at 16 Nov 2026), the conversion of the notes into 4,949,237 shares at $13.60 and of the preferred into 28,524,929, 10,781,250 shares sold for $172.5M gross and about $156.0M net, AbbVie's $47.0M received in October, pro forma cash of about $455M and no borrowings; confirmed responses in 12 of 53 patients and in the brain in 4 of 22 (19 of 53 and 9 of 22 at best response); the cash schedule and the raise rule; the 44% margin against CELC 46%, OLMA 50% to 55% and NRIX 55%; and tucatinib's boxed warning of October 2026. The first draft's model value was $7.07 a share (-54%) and $2.30 after costs (-85%), with a stress test of $9.12 (-41%) and $1.97 (-87%) after costs; the final figures are $7.10 (-54%), $2.10 (-86%), $8.80 (-43%) and $1.93 (-88%). Removing the two lines alone would have given $7.80 and $2.73; the commercial changes alone (peak and other assets) $6.72 and $2.11; the odds, cost and share-count changes alone $6.69 and $2.11. Not taken: a lower margin for an owned launch (the commercial reviewer's 35% to 40%) or a licence as the base case, because the company calls the drug wholly owned and plans the registrational work itself (44% kept; 40% gives $7.06, the licence $8.87); loss of exclusivity at the patent date, 2043, because the year off for Medicare price-setting is kept ($7.05); and a launch a year later, given as a sensitivity ($7.15, or $2.30 after costs with the cost block and the raise moved). New since the draft: none found; the registry entries for BREnnA and IAM217 were unchanged when read on 9 Dec 2026, and the second check added Pfizer's Form 10-K for 2025 as the source of tucatinib's patent dates. Checked again when the changes were applied: tucatinib's patent dates in the patent table of Pfizer's Form 10-K for 2025 (US basic product patent 2031, with 2034 shown for a pending extension; read through a page-text tool, so the columns of the row are not fully certain); the 10-Q cover count (48,933,878 at 16 Nov 2026), its note that early-exercised shares are not treated as issued until they vest (36,580 at 30 Sep 2026) and its IAM1363 cost line ($9.9M in Q3, $27.3M in nine months); the prospectus pages with the confirmed responses (12 of 53; 4 of 22 in the brain) and its wording on the performance units (vesting on a liquidity event, met by the offering, and on a business milestone not yet met); NCT07413939 (650 planned, start 21 May 2026, primary completion 24 May 2029, recruiting); and NCT07972458 (206 planned, not yet recruiting). Not re-checked: the comparable odds in the tracker's ORIC, CGEM, VSTM and CELC records were read from those records, not re-derived; the roughly 2,000 shares left of the cover-count gap are an inference; zongertinib's first-line figure, sevabertinib's first-line approval and the Jefferies figures come from search excerpts or secondary pages; the Medicare timing for small molecules comes from a law firm's note. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $3.23 to $2.10 and the stress test after costs from $2.96 to $1.93. No input changed.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares have traded only since 15 Oct 2026 (offered at $16.00) and have swung between $9.60 and $25.00 in the six weeks to 25 Nov 2026 with no trial result in that time; the 52-week high and low shown on the page are those of the weeks since listing, not of a year. Some moves line up with events (up 32% on 9 Nov, the day BofA, and by secondary reports Citi and J.P. Morgan, initiated after the quiet period, with Jefferies on 10 Nov; up 20% on 17 Nov, the day after the third-quarter release), others with none found (up 26% on 16 Oct, down 31% on 19 Oct, down 13% on each of 5 and 6 Nov). At $15.51 the market cap is $759M ($806M on the diluted count), and pro forma cash after the offering and the AbbVie payment is $455M with no debt, so the market pays about $304M ($351M diluted) for IAM1363, IAM217, IAM-C1 and the partnerships. The model values only IAM1363, at -$88M: at 12% odds of approval its expected profits are smaller than the share of development cost the engine charges. IAM217 and IAM-C1, which no person has yet received, are left out. With the Takeda research milestones at $2M and the cash that gives $369M, or $7.10 per diluted share, -54% against the price. Under the stress test, which drops IAM1363 because it has not reached Phase 3, it is $8.80; after the platform and overhead the model does not charge and the raise a 2032 launch needs, $2.10 (-86%). The price equals the model value at about $4.5B of peak sales for IAM1363, nearly ten times what tucatinib sold in 2025; the four analysts' mean target of $27.25 needs about $11B. At the 8 Dec 2026 close of $17.27 the market pays about $390M above cash and the gap is -59%.",
+  "marketFears": [
+   "Confirmed responses (23% systemic, 18% intracranial) well below the 36% and 41% best responses in the headlines, with no duration or PFS",
+   "Roche's brain-penetrant HER2 pill is more than a year ahead in the same comparison against tucatinib",
+   "Nothing agreed with the FDA; the registrational trial's start in 2027 depends on it",
+   "Approved lung cancer HER2 pills with responses of 71% to 76% in patients who have had no HER2 drug",
+   "A platform-heavy cost base with cash only into or through 2028, and a lock-up on about 38M shares ending about 12 Apr 2027",
+   "A price set by enthusiasm for AI drug design on partnerships whose headline values are rarely paid"
+  ],
+  "closesGap": [
+   {
+    "event": "Q4 2026 and 2026 results with the first 10-K (estimated)",
+    "date": "2027-03-25"
+   },
+   {
+    "event": "Lock-up ends on about 38M pre-offering shares (my arithmetic)",
+    "date": "2027-04-12"
+   },
+   {
+    "event": "FDA meeting on the registrational design (my inference)",
+    "date": "2027-04-30"
+   },
+   {
+    "event": "Updated IAM1363 data with confirmed responses and durations at a medical meeting (estimated)",
+    "date": "2027-06-01"
+   },
+   {
+    "event": "Registrational trial starts in HER2-positive breast cancer (guided for 2027, subject to the FDA)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Equity raise (my estimate)",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "The risk here is the reverse of a trap: the price is above the model value and may stay there on enthusiasm for AI drug design while the evidence remains single-arm data.",
+   "The FDA wants the randomised trial before any accelerated approval, or a larger trial: a launch a year later moves the model value by about five cents a share, because the drug's line is already below zero, but adds about a year of spending and a larger raise (about $800M).",
+   "A raise of about $670M before a launch (43.2M shares at $15.51, 88% of the basic count); at lower prices the dilution is larger. The tracker counts it at the model value of $7.10 a share, 94.4M new shares.",
+   "Roche's BREnnA reads out about mid-2029 and takes the second-line pill slot first; at $150M of peak sales the model value is $6.90 and $1.99 after costs.",
+   "Partners can terminate for convenience, and the AbbVie AI-Discovery upfront can be clawed back in limited circumstances.",
+   "The lock-up end about 12 Apr 2027 frees about 38M shares, about 3.5 times the 10.8M sold in the offering."
+  ],
+  "financing": "Pro forma cash was about $455M after the October 2026 offering ($156.0M net at $16.00) and $47.0M from AbbVie, with no debt; the convertible notes turned into shares. Q3 2026 operating expenses were $41.5M (R&D $34.1M, G&A $7.4M), including $1.1M of stock compensation; operating cash use was $43.6M in nine months, held down by about $100M billed to partners in advance. The company guides cash into or through the fourth quarter of 2028 and has no shelf or at-the-market programme yet. On the costs assumed here (the platform and overhead at $150M a year, IAM1363's development at the model's weight), the money runs out about August 2029 and the shortfall to the start of 2034 is about $670M, or about $810M with development at full cost. I assume $670M of new equity (43.2M shares at $15.51, 88% of the basic count; the tracker counts it at the model value of $7.10, 94.4M shares). A partnership on IAM1363 or new platform deals could supply part of it.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $369M, or $7.10 per diluted share (51.95M shares), against $15.51, a gap of -54%; after $150M a year of platform, overhead and pre-launch cost to the start of 2034 and a $670M raise it is $2.10 (-86%), and the stress test gives $8.80 (-43%) and $1.93 (-88%) after costs. The market pays about $304M above cash for a drug the model values below zero: IAM1363 breaks even in the model only at about $1.1B of peak sales, and the price needs about $4.5B on 12% odds. Even certain approval at $250M of peak sales gives $8.57. Licensing IAM1363 out ($8.87, or $9.84 with a $50M upfront) or $50M a year of new partner payments from 2027 to 2030 ($10.16) does not close the gap. The second check cut the peak, the odds and the partner payments, raised the development cost, the spending and the share count, and removed the two drugs not yet given to a person; the model value barely moved ($7.07 to $7.10) because the removed lines were below zero, and the value after costs fell from $2.30 to $2.10. The read is the cautious one: the price rests on the platform and on a drug whose confirmed data are modest; it would change with confirmed responses and durations that make a win over the tucatinib regimen likely, or with partner payments far larger than any received so far."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "IAM1363, oral brain-penetrant HER2 inhibitor, HER2-positive breast cancer and other HER2-altered cancers",
+  "reason": "The value rests on one drug without controlled proof: a single-arm Phase 1/2 with confirmed responses of 23% systemic and 18% intracranial, no duration or PFS, and a registrational trial not yet agreed with the FDA, against an approved brain-active pill and a Roche pill more than a year ahead. If it works the asset would be wholly owned and fairly long-lived (composition-of-matter patent to 2043, about 2046 with an extension, modelled to 2045 for Medicare), which is why the grade is Unproven and not Short-lived. IAM217 and IAM-C1 have not been given to a person and are not valued. The platform is not counted as a long-term asset: it has earned upfronts and two small research milestones, no partner has named a development candidate, and no drug from it has finished a controlled trial.",
+  "exclusivityThrough": "2045",
+  "threats": [
+   "The FDA declines the faster route or asks for a larger randomised trial, pushing a launch past 2032",
+   "Roche's perzebertinib and the approved lung cancer pills take the settings IAM1363 is aiming at before it can launch",
+   "About $670M of new equity, or more, is needed before a launch, while the platform costs about $100M a year to run"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both reviewers: the value rests on one drug with single-arm data and confirmed responses of 23%, and nothing is agreed with the FDA. The second check left the exclusivity date at 2045 (the patent is 2043, with an extension capped at 2046, less about a year for Medicare price-setting) and added that tucatinib, the drug IAM1363 must beat, loses its basic US patent in 2031. IAM217 and IAM-C1 are no longer valued."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 150,
+  "annualBasis": "The company gives no cost guidance, so this is built from the 10-Q's table of costs by kind (note 11) at the Q3 2026 rate (x4), the latest and highest quarter: Q3 costs were $41.5M against an average of $33.1M a quarter in the first half. General and administrative: G&A staff $2.9M and general and corporate costs $6.2M in Q3 = $36.4M a year (the corporate line holds facilities and other costs that the income statement partly books under R&D; the two tables agree in total, $107.7M for nine months). Research that belongs to no modelled drug, the larger item for a platform company: R&D staff $42.5M a year, of whom I put about a quarter ($10.6M) on drug development work (the company does not split staff by programme), leaving $31.9M; discovery-related and other costs $37.3M a year, all of it kept, because IAM217 and IAM-C1, whose early trials it pays for (the offering earmarks about $15M each through Phase 1 escalation, about $10M a year together), have no line in the model (second check; the first draft took that $10M out and charged the two drugs as lines); compute $10.2M a year. That $79.4M is the platform, research done for partners, the two early drugs and the unnamed programmes; the 10-Q's IAM1363 line ($9.9M in Q3) is left to the model. Together $115.8M a year at the Q3 rate. Added: the new headquarters lease (about 96,000 sq ft and $40.9M of undiscounted commitments, not yet on the balance sheet; the expansion space is expected from about April 2027 after 10 months free of base rent) at about $4M a year above today's rent; capital spending of about $5M a year (it was $5.0M in nine months of 2026; the offering earmarks about $20M for the platform, including lab automation); growth towards the up to 25 supported programmes the company expects in 2027, about $10M a year (my estimate; Q3 costs were 25% above the first-half average and the 10-Q expects significant and increasing expenses); stock compensation at the likely pace of new grants for a public company of this size, about $10M a year on top of the $4.5M a year already in the Q3 figures (the grants made at the offering, 2,918,492 options at $16.00 and 596,801 units, about $42M at grant on my estimate of about $11 an option, give the scale over four years; those awards are themselves in the diluted share count, so this charge stands for the grants that will follow them); and selling cost before launch, about $50M in 2030 and 2031 (my estimate; no budget given), about $7M a year spread over the 7.1 years to 2034. Total 115.8 + 4 + 5 + 10 + 10 + 7 = about $152M; I use $150M (the first draft, with the two early drugs as lines, had $140M). Stock compensation, about $14.5M a year, is counted as expensed; without it the figure is $135.5M and the value after costs $2.58 instead of $2.10. Not in this figure: the development of IAM1363 ($300M), which the model charges, and selling cost after launch, which the tracker leaves to the margin. Partner income: partners have paid ahead (operating cash use was $43.6M in nine months against $107.7M of expenses), and that cash is in the $455M; the deferred revenue of $96.1M pays for work still to be done, whose cost is in this figure. The only future partner cash that is contracted and can be dated is about $13.6M ($8.8M of receivables other than AbbVie's and about $4.8M of remaining transaction price not yet billed: $100.9M less $96.1M), counted in the raise. A quarter lower, $112.5M a year, with the raise cut to $390M by the same rule, gives $1.97 after costs (the smaller raise, counted at the model value of $7.10, far above the value after costs before any raise, more than offsets the lower cost; with the raise held at $670M it is $3.35). Check against the company's runway: this cash cost ($135.5M a year without stock compensation) plus IAM1363's development at full cost spread evenly to launch (about $57M a year) uses the $455M, with the contracted partner receipts, by about March 2029, a quarter or so after the company's into or through the fourth quarter of 2028.",
+  "untilYear": 2034,
+  "untilBasis": "IAM1363 is modelled to launch about the start of 2032, and the tracker charges corporate cost for two years after a first launch, so the cost runs to the start of 2034, 7.1 years from the valuation date. Modelled sales of IAM1363, if approved, are about $5M in 2032, $39M in 2033 and $94M in 2034, so the drug would not carry this cost by then; the rule's date is kept and the cost after it is not charged. The company's runway, into or through the fourth quarter of 2028, ends about three years before that launch. The launch date is optimistic (see the drug's stage detail): a launch a year later would move the block to the start of 2035 and, by the same rule, the raise to $800M, and the value after costs would then be $2.30, higher than the base because the larger raise is counted at the model value of $7.15, far above the value after costs before any raise.",
+  "raiseUSDm": 670,
+  "raiseBasis": "Followed year by year from 30 Sep 2026 to the start of 2034 (my arithmetic; the rule is the first draft's, rerun on the second check's inputs). Start: pro forma cash of $455.0M, with no committed funding beyond contracted partner cash (no shelf, at-the-market programme or debt facility; the company cannot use a short-form shelf until it has filed reports for 12 months, about October 2027). Out each year: the spending above in cash, $135.5M a year (stock compensation left out), and IAM1363's development as the model charges it, spread evenly to launch at the model's weight (51% of $300M = $152M to 2032), about $29M a year to 2031. In: about $8.8M of partner receivables in the fourth quarter of 2026 and about $4.8M of contracted, unbilled partner payments in 2027 and 2028. Cash at each year end: $423M (2026), $261M (2027), $99M (2028), -$66M (2029), -$230M (2030), -$395M (2031), -$530M (2032), -$666M (start of 2034). The money runs out about August 2029 on the model's charge, and about March 2029 with development at full cost. The shortfall is about $666M; I take $670M, which would be 43.2M shares at $15.51, 88% of the basic count (83% of the diluted). The tracker counts the new shares at the model value of $7.10 a share, because that is below the share price: 94.4M new shares, 182% more than today's diluted count. The first draft, with the two early drugs as lines and $140M a year, had $650M. Charged at full cost instead of the model's weight, development would add about $148M and the shortfall would be about $810M. Not counted: interest on the cash ($5.4M in nine months of 2026) and the small, probability-weighted launch profit in 2032 and 2033. The comparison that matters is with the value after costs before any raise, -$6.98 a share: the tracker counts the new shares at the model value of $7.10, far above that, so the raise lifts the per-share figure, to $2.10 with $670M and to $2.69 with the $810M full-cost shortfall. A smaller raise is therefore not the cautious choice here, which is why the lower-spending and partner-payment sensitivities are given both ways.",
+  "_checkNote": "Both reviewers reproduced the cash schedule and the raise rule. The second check moved the roughly $10M a year for IAM217 and IAM-C1 back into the block when their lines were removed ($150M a year in place of $140M), reran the rule on the new inputs ($670M in place of $650M; $810M with development at full cost), and recast the stock compensation as the pace of future grants. The raise is now compared with the value after costs before any raise (-$6.98), which shows why a larger raise lifts the figure."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "iam1363-her2-altered-cancers",
+  "drug": "IAM1363",
+  "indication": "HER2-positive metastatic breast cancer, including brain metastases, and other HER2-altered solid tumours",
+  "evidence": "One open-label, single-arm Phase 1/2 in a mixed group of heavily treated HER2-altered cancers (median three prior regimens). At 960 mg or more, 12 of 53 patients had a confirmed systemic response (23%; 19 of 53, 36%, counting unconfirmed) and 4 of 22 with measurable brain lesions a confirmed intracranial response (18%; 9 of 22, 41%, counting unconfirmed), most after both T-DXd and tucatinib; no median duration or PFS. Activity in people, in a marker-defined group, but no control and modest confirmed rates, so Early signal rather than Strong signal.",
+  "vsStandard": "No comparison against a standard. In earlier lines tucatinib with trastuzumab and capecitabine gave 40.6% confirmed responses and 7.8 months of PFS (HER2CLIMB), Roche's perzebertinib with the same partners 73% confirmed systemic and 64.9% intracranial responses in 40 evaluable patients in a Chinese Phase 1c (a secondary report), and in HER2-mutant lung cancer zongertinib and sevabertinib 71% to 75% in patients who had had no HER2 drug, 75% to 76% in untreated patients (the sevabertinib figure unconfirmed) and 38% to 44% after an ADC. IAM1363's patients were later in their disease and mostly given it alone, so the figures are not like for like; its own breast cancer combination data, which will be compared with HER2CLIMB, are not yet out.",
+  "mechanism": "Validated: HER2 kinase inhibitors are approved in breast and lung cancer. What is unproven is whether IAM1363's design (inactive-form binding, sparing EGFR, brain penetration) gives more than tucatinib in patients.",
+  "path": "Not agreed. The company plans a registrational trial in HER2-positive breast cancer from 2027, subject to the FDA, preferably randomised against tucatinib, trastuzumab and capecitabine, with a faster single-arm route in brain metastases after T-DXd and tucatinib for an accelerated approval. I model the randomised route and a launch about the start of 2032, which is optimistic: it needs a start late in 2027 and a priority review, and Roche's comparable 650-patient trial runs three years from start to primary completion.",
+  "risk": "The confirmed responses may not hold up in the combination cohorts; the FDA may want the randomised trial first; a Roche pill is more than a year ahead in the same comparison; and the company has cash only into or through 2028.",
+  "provesIt": {
+   "event": "Updated data with confirmed responses and durations from the breast cancer combination cohorts, and the FDA-agreed registrational design, both expected in 2027",
+   "date": "2027-06-01"
+  },
+  "_checkNote": "Kept at Early signal by both reviewers: activity in people in a marker-defined group, but single-arm, confirmed responses of 23% (12 of 53) and 18% in the brain (4 of 22), no duration or PFS. The second check confirmed those counts in the prospectus and corrected the rivals' figures quoted against them (the lung pills' 71% to 75% are before any HER2 drug, not untreated; perzebertinib's figures are a secondary report on 40 patients)."
+ }
+}

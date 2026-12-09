@@ -1,0 +1,69 @@
+{
+ "ticker": "EVAX",
+ "name": "Evaxion A/S",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 13.3,
+ "debtUSDm": 4.1,
+ "sharesBasicM": 9.02,
+ "quarterlyBurnUSDm": 3.0,
+ "revenueTTMUSDm": 0,
+ "analystTargetUSD": 12.25,
+ "assets": [
+  {
+   "name": "EVX-01 (personalised peptide neoantigen vaccine, with pembrolizumab)",
+   "indication": "First-line unresectable or metastatic melanoma",
+   "stage": "Phase 2",
+   "modality": "biologic",
+   "economics": "Wholly owned today, but the company says it will expand EVX-01 only through partnerships and has no registrational trial of its own planned; modelled as a future out-licence at a royalty-type share",
+   "aiOrigin": true,
+   "netMarginPct": 12,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate: a personalised vaccine added to a checkpoint inhibitor in first-line advanced melanoma; well below estimates for the field leader (Moderna and Merck's intismeran, already in Phase 3) because EVX-01 would launch later and without a partner today",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "posApprovalPct": 12,
+   "posReason": "Base 20 (Phase 2); +0 for 12 of 16 responders sustained at three years and 89% vaccine target precision, as the trial is single-arm with pembrolizumab; -8 because no partner or randomised trial exists and the company cannot fund one",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "",
+ "thesis": "A Copenhagen vaccine developer whose AI-Immunology models pick vaccine targets; its lead, the personalised melanoma vaccine EVX-01, has finished a 16-patient single-arm Phase 2 with pembrolizumab and is offered for partnering. Since November 2026 the company funds only cancer work (EVX-04 for AML, Phase 1 application due by end-2026); infectious-disease programmes, including EVX-B3 licensed to MSD, go ahead only with partner money.",
+ "whyCheap": "About $13M of cash, a small loss each quarter met by at-the-market share sales, no partner for EVX-01 and no randomised data, so the market gives the platform little value.",
+ "keyRisk": "No partner takes EVX-01 into a randomised trial, leaving the company to fund early programmes with repeated small dilutive share sales.",
+ "nextCatalyst": "EVX-04 target validation poster at ASH (12 to 15 Dec 2026) and the EVX-04 Phase 1 application planned before end-2026",
+ "nextCatalystDate": "2026-12-31",
+ "unverified": "EIB debt: the 424B3 says EUR 3.5M of the EUR 7M tranche remains after the July 2025 settlement; I converted at about 1.17 USD per EUR without opening a rate source and did not see accrued interest; the balance sheet in the Q3 release shows only total liabilities ($10.5M). Quarterly operating outflow estimated from the Q3 operating loss ($3.7M) and the cash change with about $2.2M of gross ATM sales; the cash-flow statement was not published in the release. ATM sales after 30 Sep 2026 not known. MSD milestones on EVX-B3 not modelled. Revenue for Q4 2025 not checked, so revenueTTMUSDm 0 covers only the nine months of 2026 for certain. Three-year EVX-01 figures from company releases, not the poster.",
+ "sources": [
+  {
+   "name": "Evaxion Q3 2026 strategy and business update (6-K exhibit 99.1, 19 Nov 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828253/000117184326007577/exh_991.htm"
+  },
+  {
+   "name": "Evaxion resale prospectus 424B3 of 13 Nov 2026 (451,074,156 ordinary shares at 30 Sep 2026; 50 ordinary shares per ADS; EIB debt settlement; warrants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828253/000117184326007427/f424b3_111326.htm"
+  },
+  {
+   "name": "Evaxion Form 20-F for 2025 (going-concern assessment, Nasdaq history)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828253/000117184326001346/evax20251231_20f.htm"
+  },
+  {
+   "name": "stockanalysis.com forecast (mean target $12.25, 4 analysts)",
+   "url": "https://stockanalysis.com/stocks/evax/forecast/"
+  }
+ ],
+ "price": 2.26,
+ "priceDate": "2026-12-08",
+ "addedOn": "2026-12-09",
+ "marketCapUSDm": 20.4,
+ "country": "Denmark",
+ "_since25Nov": "",
+ "_notes": "Share count is in ADS units: 451,074,156 ordinary shares at 30 Sep 2026 divided by the ratio of 50 ordinary shares per ADS = 9.02M ADS-equivalents (only about 9.02M ADSs actually issued; the rest held as ordinary shares). Market cap $20.4M against a quoted market value of $20.8M. Not counted: EIB warrants for 38.45M ordinary shares (0.77M ADS) at DKK 0.25 per share, which are in the money; investor warrants for 135.1M ordinary shares at $10.35 per ADS and incentive warrants for 12.8M shares at $33.37 per ADS, both far out of the money. No new financing, reverse split or ratio change found after 30 Sep 2026; the Nov 2026 F-1/A and 424B3 only register EIB's resale and raise no money. Going concern: the 2025 20-F says management sees no material uncertainty; the Q3 release says runway reaches toward the end of 2027 after $2.2M of ATM sales. Nasdaq: an equity-rule deficiency in 2024 was cured in Feb 2025; no new notice found in the 2026 6-Ks I listed; total equity was $8.1M at 30 Sep 2026, above the $2.5M minimum. Lead drug: EVX-01 is still the company's, but it will now be advanced only through partners (Nov 2026 strategy update), so the model treats it as a future licence. Revenue: none in the nine months to 30 Sep 2026; the $7.5M from MSD for EVX-B3 was in Q3 2025, so it falls outside the trailing twelve months. Confidence low because debt and burn are derived, not read from a statement."
+}

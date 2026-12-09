@@ -1,0 +1,1187 @@
+{
+ "ticker": "ZYME",
+ "name": "Zymeworks Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Middletown, Delaware",
+ "website": "https://www.zymeworks.com",
+ "status": "independent",
+ "statusNote": "No acquisition, tender offer, strategic review or activist campaign found (finance file; one web search by the researcher). Zymeworks is itself an acquirer: it bought Theravance Biopharma on 23 Sep 2026 for $17.00 a share in cash plus a contingent value right ($560.4M net of Theravance's cash), and dissenting Theravance holders have started an appraisal in the Cayman Islands. EcoR1 Capital holds 32.59% with two affiliated directors; Rubric 9.93%, Perceptive 5.64%, BVF 5.59% (proxy, 26 Oct 2026). A change of control accelerates the Royalty Pharma loan and is an event of default on the OMERS notes (except for one listed acquirer worth $25B or more). The chief executive is also chair; the finance, medical, R&D, business and legal chiefs all changed between January and May 2026. The board is voting on declassification on 15 Dec 2026.",
+ "profile": "commercial_stage",
+ "oneLiner": "Zymeworks lives on royalties from Ziihera (zanidatamab), a HER2 bispecific antibody it invented that Jazz and BeOne sell, approved in the US for first-line HER2-positive stomach and oesophageal cancer on 25 Aug 2026 after a Phase 3 survival gain, and on a 35% share of US profit on YUPELRI, bought with Theravance Biopharma in September 2026; it keeps a small early pipeline (ZW191, ZW251) that it means to partner.",
+ "whyOnList": "Researched on 9 Dec 2026 for the value screen, which had only a quick first-pass row for it, and because ZW251 (a GPC3 antibody-drug conjugate) is on the New mechanisms tab's registry scan. At $28.49 the market value is $1.97B on basic shares; with $597M of royalty-backed borrowing and $65M of unpaid Theravance obligations against $274.9M of cash (after the $250M milestone and the buybacks completed in November), the market pays about $2.1B for the drugs after the contracted payments. The model values them at $1,022M and the shares at $13.89 (-51%), or $3.99 after costs, so the price needs Ziihera to reach about $3.4B of first-line GEA sales against about $1.0B modelled. The next 18 months turn on the GEA launch numbers, the ex-US approvals, the first rival readouts in 2027 and 2028, a ZW191 partner, the breast cancer Phase 3 and the first pasritamig Phase 3.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Respiratory"
+ ],
+ "market": {
+  "price": 28.49,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1972.6,
+  "sharesBasicM": 69.24,
+  "sharesDilutedM": 75.51,
+  "sharesNote": "Basic: about 68.7M common shares at 11 Nov 2026 (Form 8-K of 16 Nov 2026, filed when the $125M 2026 buyback programme was complete) plus 538,890 exchangeable shares of Zymeworks ExchangeCo (exchangeable one for one and counted as common in basic earnings per share) = about 69.24M; $28.49 x 69.24M = $1,973M. The cover of the Q3 10-Q gave 69,030,691 common shares at 6 Nov 2026 (69.57M with the exchangeable shares); the first draft used that count with cash from before the buybacks that produced it, which the second check corrected (see cashUSDm and valueCase.financing). No shares have been issued for cash since (no offering, the at-the-market programme unused). A new programme of up to $200M was authorised on 16 Nov 2026, to start before the end of 2026, with about $140M expected through 2028; no purchase under it is reported, and none is assumed. Diluted (my estimate, treasury-stock method at $28.49, with options at their weighted average exercise price because no table by price range is disclosed): 7,842,784 US-dollar options at $15.98 give 3,443,778 net shares; 402,241 Canadian-plan options at $19.71 (currency of that figure not confirmed; treated as US dollars) give 123,962; 2,388,490 restricted units and 317,000 performance units at target are added in full = 75,842,811 on the 6 Nov basic count, and about 75.51M on the 11 Nov count used here (about 75.83M with performance units at 200%). Options and units are at 30 Sep, the basic count at 11 Nov. The company's own diluted weighted count for Q3 was 76,252,275. At the mean analyst target of $43.29 the diluted count would be about 77.11M (options give 4.95M and 0.22M net shares). No warrants, pre-funded warrants or convertibles are outstanding. US common stock, not depositary shares.",
+  "cashUSDm": 274.9,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 503.1,
+  "debtNote": "Treatment chosen: each partner stream (Ziihera royalties, YUPELRI profit share) is valued in full in the drug lines, and the two non-recourse borrowings against them are entered as debt at the value of what each lender takes from the stream that secures it, less the tax saved on the interest (the engine taxes the streams at 21%, so the lender is paid out of pre-tax income and the interest is deductible). Neither lender can claim on the rest of the company, so neither charge can exceed the pledged stream. Method (second check, the commercial reviewer's script): each year the lender receives its share of the model's pre-tax stream up to what the loan terms allow; the payments are discounted at the record's rate and 21% of the interest is taken off. (1) Royalty Pharma: $250.0M borrowed on 2 Mar 2026 by a subsidiary, secured only on 30% of the Ziihera royalties; fixed rate, effective 9.7%; matures 31 Dec 2042; carrying value $258.2M at 30 Sep 2026; about $412.5M repayable if repaid by the end of 2033, about $481.3M by maturity; fully non-recourse (Q3 10-Q). On the model's Ziihera sales the 30% share pays about $439M by 2042 and the loan is not repaid in full, a loss the lender bears; the present value of what it receives is $216.8M (the whole pledged share), less $41.0M of tax saved on the interest = $175.8M. The charge falls with the Ziihera peak because the lender is paid only from the royalty: it was $210.6M on the first draft's $1.2B peak (the first draft entered $200.1M, the after-tax value of the pledged share), and it would be $196.8M at a 13% royalty. (2) OMERS notes: $350.0M of 8.25% senior secured notes due 31 Dec 2036, issued at 99% on 23 Sep 2026 by two subsidiaries, secured on the YUPELRI assets and serviced from 75% of the YUPELRI profit-share cash flows; effective rate 9.4%; carrying value $338.9M; non-recourse (Q3 10-Q). About 55/60 of the YUPELRI stream is the US profit share (see the YUPELRI line). With YUPELRI now protected to April 2039, the lender's claim has to run as long as the drug's: 75% of the US share to the end of 2036, when the notes mature unpaid on the modelled sales, and the whole US share from then until the balance is repaid or the stream ends; it receives about $560M and is still owed about $119M at the 2039 generic entry. Present value $300.0M less $38.0M of tax saved = $262.0M. The first draft capped this charge at $130.7M on an August 2031 generic date; its sensitivity for a 2039 date ($15.42 a share) kept the cap below the lender's claim, and on its other inputs the consistent figure was $14.96. (3) Theravance purchase obligations unpaid at 30 Sep 2026 (confirmed in the 10-Q by the second check): $26.3M of deferred consideration for dissenting shareholders in the Cayman appraisal (measured at $17.00 a share; the court may award more, plus interest) and $39.0M of equity-award settlements, $65.3M in all; whether they were paid in the fourth quarter is not known, and either way they reduce the cash available. Total $175.8M + $262.0M + $65.3M = $503.1M. At carrying values the borrowings would be $597.1M and the total $662.4M, which gives $11.78 a share. Because the debt is entered at the value of what the lenders take, their interest is not charged again in the spending figure. Both borrowings accelerate on a change of control (OMERS allows one listed acquirer worth $25B or more). Not debt: operating leases ($53.1M), deferred revenue ($16.7M), the $91.6M of acquired unrecognised tax benefits (under review; part may lapse), a deferred tax liability ($26.8M), and the ampreloxetine contingent value right, valued at nil because the drug failed.",
+  "quarterlyOpexUSDm": 78.8,
+  "runwayGuidance": "The company withdrew runway guidance on 6 Aug 2026 after agreeing to buy Theravance; the 10-Q of 9 Nov 2026 says cash including the $250M milestone collected in October funds operations and capital spending for at least twelve months and that it no longer focuses on runway, while the Q3 release still says cash plus anticipated ex-US GEA milestones fund planned operations beyond 2028. 2026 guidance (9 Nov 2026): revenue $337M to $351M and adjusted EBITDA $176M to $190M, both including the $250M milestone and the Roche upfront. No equity issuance is planned. Q3 2026 R&D was $36.1M and SG&A $42.7M (including $23.1M of stock compensation, $9.0M of Theravance severance and $3.9M of transaction costs); operating cash use was $101.7M in nine months.",
+  "ltmRevenueUSDm": 266.0,
+  "consensusPriceTargetUSD": 43.29,
+  "analystRatingSummary": "14 analysts (S&P Global data on stockanalysis.com, updated 19 Nov 2026): 12 Strong Buy and 2 Buy; mean target $43.29, median $41.50, range $35 to $60. Recent: B. Riley $44 (19 Nov), J.P. Morgan $35 (13 Nov, from $33), Citizens JMP $39 (13 Nov, from $32), Citi $44 (11 Nov, from $39), H.C. Wainwright $56 (10 Nov, from $55). Revenue consensus $338.0M for 2026 and $358.07M for 2027; no consensus for Ziihera sales was found."
+ },
+ "otherAssetsUSDm": 255,
+ "otherAssetsNote": "$255M in all, each piece weighted, dated and, where it is a partner payment, taxed at the model's 21% as the engine taxes milestones. (1) TRELEGY milestone: $100M from Royalty Pharma due in Q1 2027 if 2026 TRELEGY sales pass the agreed level, carried at a fair value of $96.7M at the acquisition (Q3 10-Q); the company expects it. I take $95M (about 97% after a quarter's discounting; no tax, since it is an acquired receivable at fair value). (2) Roche ZW209 (Zymeworks runs the Phase 1a at Roche's expense, under the licence as filed, so the record charges no cost for it): the $55M upfront is due after antitrust clearance, expected in Q4 2026 and not yet reported: $55M x 95% x 0.79 = $41.3M; the $40M due at the start of Phase 1b, which I date about mid-2028 because Phase 1a starts in December 2026: $40M x 50% x 0.86 (1.5 years at 10.5%) x 0.79 = $13.6M; together about $55M. The further $718M of milestones and the royalties (high single digits to the mid-teens) are not counted: ZW209 has not been given to a person, and DLL3 rivals are approved (tarlatamab) or in Phase 3 (obrixtamig, Zai Lab's ZL-1310; see the ZLAB and IDYA records). (3) Ziihera approvals in first-line GEA outside the US: China $15M at 85% (filing accepted April 2026), Europe $100M at 70% and Japan $75M at 60% (no filing date given) = $127.75M, discounted about 1.2 years (0.887) and taxed (0.79) = $89.5M. They are counted only here, not in the GEA line. (4) Third-indication milestones: $50M from Jazz on an FDA approval and $25M on an EU approval of a third use (the breast cancer trial reads out at the end of 2027 or early 2028), at 35% my estimate, discounted about 2.8 years (0.75) and taxed = about $16M; BeOne's $14M for a third indication is left out. Not counted: the older platform deals with BMS (up to $156.5M on the live programme), GSK (up to $1.07B), Daiichi Sankyo (up to $230.3M) and Merck (up to $921.8M), whose programme stages are not disclosed; pasritamig's milestones and royalty (counted in its own line since the second check); BeOne's other remaining milestones; the YUPELRI US sales milestones; the ampreloxetine contingent value right (nil). Tax: Canadian non-capital losses of about $737.0M (expiring 2035 to 2045), an SR&ED pool of about $121.0M, investment tax credits of about $28.0M and US research credits of about $1.1M at 31 Dec 2025 (10-K), and $2.5B of Irish tax attributes brought by Theravance (Q2 release); the tracker taxes every drug's profit at 21% and does not value tax losses, so these are unvalued upside, as in the RIGL and ZVRA records.",
+ "thesis": {
+  "bull": [
+   "Ziihera is the first drug in a decade to add survival to trastuzumab-based first-line treatment of HER2-positive stomach and oesophageal cancer in a controlled Phase 3: 27 against 19.6 months with tislelizumab and chemotherapy, 22.9 against 19.6 with chemotherapy alone, and about 40% alive at three years; NCCN lists both regimens as preferred.",
+   "The nearest rivals in first line compare against trastuzumab and read out in mid-2027 and mid-2028, so Ziihera has one to two years to become the standard before any of them.",
+   "Jazz and BeOne pay for development and sales; Zymeworks has no selling cost on its two largest streams and $190M of approval milestones outside the US still to come.",
+   "Cash after the $250M milestone and the buybacks completed in November was about $275M, and the borrowings are without recourse to the rest of the company: neither lender can claim more than the stream that secures it.",
+   "Jazz speaks of $3B to $5B of peak potential for the whole medicine, with a Phase 3 in breast cancer reading out at the end of 2027 or early 2028; at about $3.4B of first-line GEA sales the model reaches today's price. J&J's pasritamig, built on Zymeworks' platform, is in two Phase 3 trials and carries a mid-single-digit royalty."
+  ],
+  "bear": [
+   "Ziihera has sold slowly so far: $24.8M in 2025 and $49.3M in nine months of 2026, nearly all in bile-duct cancer; the GEA launch has had only weeks.",
+   "More patients stopped a drug for side effects on Ziihera regimens (45% and 37% against 31%), the label carries a boxed warning for diarrhoea, and the chemotherapy-only regimen is limited to IHC 3+ disease.",
+   "Thirty per cent of the Ziihera royalties go to Royalty Pharma until about $412M to $481M is repaid, and 75% of the US YUPELRI profit services $350M of notes; on the modelled YUPELRI sales the notes are not repaid by their 2036 maturity, so the lender keeps most of that stream until generics arrive in 2039.",
+   "The business loses money without one-off payments: the 2026 guidance of $176M to $190M of adjusted EBITDA includes the $250M milestone and the $55M Roche upfront, so it is about -$120M without them, and the company says it will not be profitable on a regular basis in the short term.",
+   "The wholly owned pipeline is early and the company will not fund it alone: ZW191 needs a partner and is behind three FRalpha drugs, one of them with a positive Phase 3 (reported by a secondary source); ZW251 has no data."
+  ],
+  "keyDebate": "Does Ziihera become a large medicine? The model builds about $1.0B of first-line GEA sales from about 3,500 treatable US patients a year, 55% share, about 0.8 years on drug and about $420,000 a year net, plus about 45% more outside the US, and values the shares at $13.89. The price of $28.49 needs about $3.4B in that use, or breast cancer and other uses on top of it; Jazz's $3B to $5B claim for the whole medicine is in that range, but nothing in the sales so far shows it."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-13",
+   "windowEnd": "2026-12-13",
+   "dateLabel": "13 Dec 2026 (ASH)",
+   "certainty": "fixed",
+   "event": "Preclinical poster on ZW1953, a five-target T-cell engager for acute myeloid leukaemia (no clinical data)",
+   "assetId": "",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "A clean preclinical package that supports a partner or an IND from 2028; it has no value in the model.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000067/ex991q32026_earningsxrelea.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-15",
+   "dateLabel": "15 Dec 2026 (annual meeting)",
+   "certainty": "fixed",
+   "event": "Annual meeting: vote on declassifying the board (needs two-thirds) and on a new employee share purchase plan",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Declassification passes, which makes the board easier to change; EcoR1 holds 32.59% and has two affiliated directors.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1937653/000119312526431936/d168077ddef14a.htm"
+  },
+  {
+   "date": "2026-12-20",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026 (guided)",
+   "certainty": "guided",
+   "event": "Antitrust (HSR) clearance of the ZW209 licence to Roche, which makes the $55M upfront payable",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 95,
+   "winLooksLike": "Clearance and the $55M received before the end of 2026 or early 2027 (counted in other assets at 95%).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000055/zyme-20261022.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Dec 2026 to Jan 2027 (registry estimate)",
+   "certainty": "estimated",
+   "event": "ZW191 Phase 1 primary completion (NCT06555744), then dose selection for a registrational trial",
+   "assetId": "zw191-platinum-resistant-ovarian",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Durable responses at 6.4 mg/kg with median duration still not reached and low ILD and eye toxicity, disclosed with numerators.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06555744"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Dec 2026 (registry start date; Roche-funded)",
+   "certainty": "guided",
+   "event": "First patient dosed in the ZW209 Phase 1 (NCT07957820), run by Zymeworks at Roche's cost; the $40M milestone comes later, at the start of Phase 1b",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Dosing starts on time; Roche keeps the programme after clearance.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07957820"
+  },
+  {
+   "date": "2027-02-11",
+   "windowEnd": "2027-02-11",
+   "dateLabel": "11 Feb 2027 (R&D Day, New York)",
+   "certainty": "fixed",
+   "event": "R&D Day: the pipeline after the Theravance purchase, ZW191's path and partner plans, ZW251's timing, and the multispecific programmes",
+   "assetId": "zw191-platinum-resistant-ovarian",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "A named ZW191 partner or a dated plan to sign one, and a 2027 cost outlook below the 2026 run-rate.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000067/ex991q32026_earningsxrelea.htm"
+  },
+  {
+   "date": "2027-02-24",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated from Jazz's 24 Feb 2026 date)",
+   "certainty": "estimated",
+   "event": "Jazz's fourth-quarter 2026 results: Ziihera sales in the first full quarter of the GEA launch",
+   "assetId": "ziihera-1l-her2-gea",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Ziihera sales of about $45M or more in the quarter (the model has a rate of about $80M a year at the end of 2026 on the two lines and about $171M for 2027).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+  },
+  {
+   "date": "2027-03-03",
+   "windowEnd": "2027-03-13",
+   "dateLabel": "Early Mar 2027 (estimated from the 2 Mar 2026 date)",
+   "certainty": "estimated",
+   "event": "Zymeworks fourth-quarter and 2026 results: first full-quarter cost base after Theravance, YUPELRI income, buybacks, any 2027 outlook",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Operating costs before stock compensation at or below about $40M a quarter (the record has $150M a year in cash plus ZW191) and a 2027 outlook; YUPELRI income near $15M a quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000067/ex991q32026_earningsxrelea.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "$100M TRELEGY milestone from Royalty Pharma, due if 2026 TRELEGY sales passed the agreed level (carried at $96.7M; counted at $95M in other assets)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 95,
+   "winLooksLike": "Paid in full in the first quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000046/ex991q22026_earningsxrelea.htm"
+  },
+  {
+   "date": "2027-06-01",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid to late 2027 (registry primary completion 1 Jun 2027)",
+   "certainty": "estimated",
+   "event": "Henlius HLX22 Phase 3 in first-line HER2-positive gastric cancer (HLX22 plus trastuzumab and chemotherapy against trastuzumab and chemotherapy; NCT06532006)",
+   "assetId": "ziihera-1l-her2-gea",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "A modest or failed result for HLX22; the win for Ziihera is that no rival with a trastuzumab-based regimen shows survival close to 27 months.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06532006"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate; no filing dates given)",
+   "certainty": "estimated",
+   "event": "Approvals of Ziihera in first-line GEA in China (filing accepted April 2026), the EU and Japan, worth up to $15M, $100M and $75M",
+   "assetId": "ziihera-1l-her2-gea",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "China approval in 2027 and EU and Japanese filings confirmed; the record weights the three at 85%, 70% and 60%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000033/ex991q12026_earningsxrelea.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (Jazz guidance)",
+   "certainty": "guided",
+   "event": "EmpowHER-BC-303 (zanidatamab in HER2-positive breast cancer after trastuzumab deruxtecan) completes enrolment",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Enrolment complete on time, keeping a readout at the end of 2027 or early 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000046/ex991q22026_earningsxrelea.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "ZW191 licence to a partner who commits to a registrational trial",
+   "assetId": "zw191-platinum-resistant-ovarian",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "An upfront of $50M or more, development paid by the partner and a royalty in the low to mid teens.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000067/ex991q32026_earningsxrelea.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Sep 2027 (registry primary completion); data not guided",
+   "certainty": "estimated",
+   "event": "ZW251 (GPC3 ADC) Phase 1 primary completion (NCT07164313), the first chance of clinical data",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "Confirmed responses in liver cancer after immunotherapy at a tolerable dose; it has no line in the model.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07164313"
+  },
+  {
+   "date": "2027-11-19",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "Nov 2027 (registry); the company had said about December 2027",
+   "certainty": "estimated",
+   "event": "Pasritamig (J&J) Phase 3 KLK2-PASenger with docetaxel in metastatic castration-resistant prostate cancer: primary completion (radiographic PFS)",
+   "assetId": "pasritamig-mcrpc",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A positive trial and a J&J filing plan. The record puts this readout at 50% and approval at 35%; the $18.0M of development milestones, part of the $186.5M of sales milestones and a 5% royalty are in the pasritamig line, which adds $0.82 a share.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07225946"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "End 2027 or early 2028 (Jazz guidance)",
+   "certainty": "guided",
+   "event": "EmpowHER-BC-303 topline: zanidatamab with chemotherapy against trastuzumab with chemotherapy in HER2-positive metastatic breast cancer after trastuzumab deruxtecan",
+   "assetId": "",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "A significant progression-free survival gain, which would bring third-indication milestones ($50M and $25M from Jazz) and a breast cancer use not in the model.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06435429"
+  },
+  {
+   "date": "2028-12-01",
+   "windowEnd": "2029-06-30",
+   "dateLabel": "Dec 2028 (registry primary completion 1 Dec 2028)",
+   "certainty": "estimated",
+   "event": "HERIZON-BTC-302 (NCT06282575), the confirmatory Phase 3 of Ziihera with chemotherapy, with or without a PD-(L)1 antibody, in first-line HER2-positive biliary tract cancer: primary completion (progression-free survival in IHC 3+)",
+   "assetId": "ziihera-2l-her2-btc",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "A significant progression-free survival gain in IHC 3+ patients, which keeps the US accelerated approval in previously treated disease and opens first-line use (not in the model). A failure could end the US approval of the bile-duct line, which carries $0.63 a share.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06282575"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ziihera-1l-her2-gea",
+   "drug": "zanidatamab",
+   "brand": "Ziihera",
+   "codes": "ZW25, JZP598, zanidatamab-hrii",
+   "indication": "First-line unresectable locally advanced or metastatic HER2-positive gastric, gastroesophageal junction and oesophageal adenocarcinoma (GEA), with chemotherapy alone (HER2 IHC 3+) or with chemotherapy and tislelizumab (IHC 3+ or IHC 2+/ISH+)",
+   "modality": "bispecific antibody",
+   "target": "HER2 (two non-overlapping epitopes, ECD2 and ECD4)",
+   "mechanism": "A biparatopic antibody built on Zymeworks' Azymetric platform that binds two different parts of HER2 at once. That clusters and pulls HER2 off the cell surface more completely than trastuzumab, blocks its signalling and recruits immune effector cells. Given by infusion every two or three weeks.",
+   "stage": "Approved",
+   "stageDetail": "FDA approval on 25 Aug 2026 of two first-line regimens (priority review, real-time oncology review, Project Orbis with Canada and the UK): with fluoropyrimidine and platinum chemotherapy plus tislelizumab for HER2-positive disease (IHC 3+ or IHC 2+/ISH+), and with chemotherapy alone for IHC 3+ disease. Jazz launched at once; NCCN lists both regimens as preferred first-line options (category 2A, category 1 submission made). China accepted the GEA supplement in April 2026; no European or Japanese filing date has been given by Zymeworks or Jazz. Final overall survival was presented at ESMO on 23 Oct 2026.",
+   "designations": "Fast Track (first-line HER2-overexpressing GEA with chemotherapy), Breakthrough Therapy (zanidatamab with chemotherapy, with or without tislelizumab, in this use, per the Q1 2026 release) and Orphan Drug (GEA) (10-K; FDA notice).",
+   "rights": "Invented by Zymeworks. Jazz holds the rights everywhere except BeOne's territory (Asia outside Japan, Australia and New Zealand) and pays for development and sales. Zymeworks receives tiered royalties on Jazz's net sales of 10% to the high teens up to $2.0B a year and 20% above that (10-K; 8-K of 25 Aug 2026), and on BeOne's sales mid-single digits to the mid-teens up to $1.0B and 19.5% above. On 2 Mar 2026 it sold 30% of all Ziihera royalties to a subsidiary that borrowed $250.0M from Royalty Pharma against them, without recourse to the rest of the company; Zymeworks keeps 70% of the royalties and all milestones until the loan is repaid (about $412.5M if repaid by the end of 2033, about $481.3M by 2042). The $250M milestone for this approval was collected on 20 Oct 2026 and is in cash. Owed by Zymeworks: payments to ProBioGen at sales thresholds (amounts not disclosed; the first-sale payment was reimbursed by Jazz). Jazz may end the licence at its discretion on notice.",
+   "econType": "royalty",
+   "netMarginPct": 12,
+   "econNote": "My assumption of the blended royalty on all Ziihera sales, which sets the rate for both Ziihera lines because the tiers apply to total annual sales, not to each use. The Jazz tiers run from 10% to the high teens on annual net sales up to $2.0B and 20% above (the thresholds inside that band are not disclosed); BeOne pays mid-single digits to the mid-teens in its smaller, lower-priced territory. Jazz paid exactly 10.0% of its Ziihera sales in 2025 and in the third quarter of 2026, the bottom tier (commercial reviewer, from Jazz's filings). At the modelled peak of about $1.15B for the two lines together I assume the blend rises to about 12% (Jazz's tiers stepping up through the band, BeOne's lower rate on about a tenth of sales); at a flat 10% the value is $13.19 a share against $13.89. The 30% of royalties pledged to Royalty Pharma is not taken off the rate: the record values the stream in full and enters the loan as debt at the value of what the lender takes (see debtNote). ProBioGen's sales-threshold payments are undisclosed and small against the stream; not deducted. There is no selling cost, so no margin ramp. Rates are disclosed only as ranges, so I give the effect of half and twice the assumption: at 6% the value is $11.78 a share and at 24% it is $20.61 (24% is above the 20% contractual top; at 20% it is $18.15). Eight points less (4%) gives $11.08 and eight points more (20%) gives $18.15. The lender's charge moves with the rate in each case.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate of worldwide end-market sales (Jazz and BeOne) in first-line GEA in the peak year, rebuilt by the second check from the commercial reviewer's figures (the first draft had $1.2B). United States: the American Cancer Society expects 31,510 stomach and 22,530 oesophageal cancers in 2026. About 95% of stomach and two-thirds of oesophageal cancers are adenocarcinoma (assumptions; the ACS pages give no split), about 44,900 cases, of which about half reach first-line treatment for advanced disease, about 22,500. HER2 positivity was 21% in a six-country chart survey of 995 first-line patients (BMC Cancer 2023; a weak source, as untested patients are not separated), about 4,700, and about 75% of those are tested and given HER2 therapy (Jazz cited rates as low as about 65%), about 3,500 patients a year, which matches Jazz's own 3,000 to 4,000 eligible US patients a year (Q3 2026 call, secondary copy), used as a check. Share: about 55% at peak (NCCN preferred regimens and the only first-line survival gain over trastuzumab in a controlled trial; held well below the 65% to 75% of patients who get HER2 therapy because more patients stopped treatment for side effects, and because HLX22 added to trastuzumab reports a Phase 3 about mid-2027 and trastuzumab deruxtecan with chemotherapy about mid-2028), about 1,900 patients. Time on drug: mean treatment in HERIZON-GEA-01 was 64.1 weeks with tislelizumab and 52.6 weeks with chemotherapy alone (Healio, ESMO 2026); about 0.8 years in practice. Price: no list price was found (NICE says the UK price is confidential); the Medicare payment limit for J9276 was $25.734 per 2 mg in Q4 2026 (aggregator copies of the CMS file), the average sales price plus 6%, so about $12.14 per mg and about $453,000 for a year at about 2,150 mg every three weeks; I take about $420,000 a year net. US: 3,500 x 55% x 0.8 x $420,000 = about $650M. Outside the US (Europe and Japan through Jazz, China through BeOne at lower prices; no GEA filing date outside the US and China is known): about 45% more, about $290M. Total about $0.95B (range about $0.6B with 40% share, 0.65 years and 30% outside the US, to about $1.4B with 65%, 0.95 years and 60%); entered as $1.0B. Against the evidence: Ziihera sold $24.8M in 2025 and $13.3M, $15.4M and $20.6M in the first three quarters of 2026, nearly all in bile-duct cancer; the GEA launch is about five weeks old in those figures. Jazz speaks of $3B to $5B of peak 'potential' for the whole medicine (secondary copy of the call), which would need breast cancer and other uses not modelled here; the company's chief executive is reported in a secondary article to see $500M to $900M of yearly royalties at peak, which at about 13% to 16% means about $3.5B to $6B of sales (not verified in a primary source). No broker's peak-sales figure for this use was found. The model value equals the $28.49 price at about $3.44B of peak sales in this line, and the value after costs at about $5.0B; at half my figure ($500M) the value is $12.11 a share, and at the first draft's $1.2B it is $14.70.",
+   "currentAnnualSalesUSDm": 20,
+   "launchYear": 2026.65,
+   "yearsToPeak": 5,
+   "loeYear": 2036.9,
+   "loeBasis": "US reference-product exclusivity of twelve years from the first licensure of zanidatamab (accelerated approval in bile-duct cancer, November 2024) runs to about November 2036 (2036.9); a later use gets no new period. The composition-of-matter patent (US 10,000,576) expires in 2034 before extension; a term extension was applied for in January 2025 and is under review. The tracker's convention is to count an extension only once granted, so the record takes the exclusivity date, 2036.9, which is later than the unextended patent. If the extension is granted it could run to about 2038.9 at most (fourteen years from approval), worth about $14.45 a share against $13.89; with exclusivity two years shorter (2034.9, the patent without extension) the value is $13.32. Method-of-use patents run to 2042 but rarely stop a biosimilar. Outside the US, European data and market protection from the 2025 conditional approval would run to about 2035 to 2036 and a supplementary certificate on the 2034 patent to about 2039 (my reading; not stated in the filings). Medicare: a biologic can be priced by Medicare from the thirteenth year after approval, about 2037.9, after exclusivity ends; and under the 2025 orphan exclusion the clock would start only at the first approval outside orphan uses (both approved uses carry orphan designation), so Medicare pricing does not fall before the loss of exclusivity.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 40,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US on 25 Aug 2026; 100% for the approved use (the next-event figure and the approval figure are both 100). The two Phase 3 regimens met their endpoints and the final survival analysis supports both. Milestones on this line: Jazz's remaining commercial milestones (up to $862.5M) are tied to annual sales thresholds that are not disclosed and that the 10-K describes as far above today's sales; I assume the lowest thresholds pay about $80M in all at the modelled peak of about $1.15B for the medicine, and weight that at 50% = $40M. The engine books half at launch and half at peak, which brings part of that forward; the effect is under $0.2 a share. The $190M of regulatory milestones for approvals outside the US (Europe $100M, Japan $75M, China $15M) are not here: they are weighted and dated in other assets, so they are counted once.",
+   "keyTrial": "HERIZON-GEA-01 (NCT05152147, n=914): randomised 1:1:1, open label, first-line HER2-positive GEA; trastuzumab plus CAPOX or FP against zanidatamab plus the same chemotherapy against zanidatamab plus tislelizumab plus chemotherapy; dual primary endpoints progression-free survival by blinded central review and overall survival; primary completion 15 Jul 2026, study completion 30 Sep 2027 (registry). Published in NEJM in 2026.",
+   "efficacy": "Final analysis (ESMO, 23 Oct 2026): overall survival 27 against 19.6 months with tislelizumab (HR 0.65, 95% CI 0.52 to 0.80) and 22.9 against 19.6 months with chemotherapy alone (reported as a 24% lower risk of death; no hazard ratio or interval was given for this arm, and the 0.76 in the first draft was derived, not reported); alive at three years 39.8%, 31.5% and 22.9%. Progression-free survival 12.4 and 12.7 against 8.1 to 8.3 months (HR 0.61 to 0.65). Confirmed responses 70.7% and 69.6% against 65.7%, median duration 20.7 and 14.3 against 8.3 months (interim). By HER2 status the survival gain held in IHC 3+ (HR 0.71) and was not significant in IHC 2+/ISH+ (about 50 patients an arm), which is why the chemotherapy-only regimen is labelled for IHC 3+ only. Across trials, KEYNOTE-811 (pembrolizumab plus trastuzumab and chemotherapy) gave 20.0 against 16.8 months.",
+   "safety": "Boxed warning for diarrhoea (severe and fatal cases; prophylaxis required in the first cycle) and embryo-fetal toxicity; warnings for left-ventricular dysfunction and infusion reactions. Grade 3 or worse diarrhoea 24.8% and 20.0% against 12.9% on trastuzumab; serious treatment-related events 42.2% and 28.5% against 20.5%; any study drug stopped for treatment-related events 44.9% and 35.1% against 29.1%; grade 5 treatment-related events 2.4%, 0.3% and 1.3%. Ejection fraction fell below 50% in 9% with tislelizumab and 5% with chemotherapy alone.",
+   "evidenceGaps": "No list or net price; no count of first-line HER2-positive GEA patients by region from a named primary source, and no split of HER2-positive disease into IHC 3+ and IHC 2+/ISH+; no European or Japanese filing date; GEA sales are not reported separately from bile-duct sales; the royalty thresholds inside the 10%-to-20% band and Jazz's sales-milestone thresholds are not disclosed; the HER2-status survival subgroups come from a secondary report; the hazard ratio for the chemotherapy-only arm is not reported.",
+   "nextCatalyst": "Jazz's fourth-quarter 2026 sales (about late February 2027), the first full quarter of the GEA launch; ex-US approvals (no dates given); HLX22's Phase 3 primary completion on 1 Jun 2027 (registry).",
+   "competition": "Before August 2026 the standard was trastuzumab with chemotherapy, with pembrolizumab where PD-L1 is expressed. Rivals in the same setting: Henlius's HLX22, an antibody added to trastuzumab and chemotherapy, in a global Phase 3 (NCT06532006, 550 patients, primary completion 1 Jun 2027); AstraZeneca and Daiichi Sankyo's trastuzumab deruxtecan with chemotherapy (DESTINY-Gastric05, NCT06731478, 726 patients, 1 Jun 2028), already the second-line standard; and China-focused Phase 3s from Hengrui (2030), RemeGen (2029), JMT-Bio (2032) and SUNHO (2028). Both global rivals compare against trastuzumab, not against Ziihera, so a win would put them beside it rather than ahead. Ziihera is about one to two years ahead of each (my inference from the registry dates).",
+   "categoryName": "First-line HER2-positive gastroesophageal adenocarcinoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Trastuzumab plus chemotherapy with or without pembrolizumab (KEYNOTE-811), HLX22 (Henlius, Phase 3), trastuzumab deruxtecan with chemotherapy (DESTINY-Gastric05, Phase 3), SHR-A1811 (Hengrui, Phase 3, China), disitamab vedotin (RemeGen, Phase 3, China), KN026 (JMT-Bio, Phase 2/3).",
+   "risks": [
+    "Uptake is slower than the patient count allows: more patients stopped treatment for side effects, the boxed warning for diarrhoea needs prophylaxis, and the bile-duct launch sold $24.8M in its first full year",
+    "HLX22 (mid-2027) or trastuzumab deruxtecan with chemotherapy (mid-2028) reports a larger benefit and takes share",
+    "No filing date outside the US and China: the $175M of European and Japanese milestones and the sales there may come late or not at all",
+    "Royalty tiers are undisclosed and Jazz pays the bottom tier (10.0%) today: at a flat 10% the value is $13.19 a share",
+    "Jazz controls price, launch and spending and may end the licence on notice"
+   ],
+   "sources": [
+    {
+     "name": "FDA: approval of zanidatamab-hrii with tislelizumab-jsgr in HER2-positive gastric and GEJ cancer",
+     "date": "2026.08.25",
+     "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-zanidatamab-hrii-and-tislelizumab-jsgr-her2-positive-gastric-gastroesophageal-junction"
+    },
+    {
+     "name": "8-K: FDA approval of Ziihera in first-line HER2-positive GEA and $250M milestone",
+     "date": "2026.08.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000051/zyme-20260825.htm"
+    },
+    {
+     "name": "Zymeworks Q3 2026 results press release (8-K exhibit)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000067/ex991q32026_earningsxrelea.htm"
+    },
+    {
+     "name": "Zymeworks 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000068/zyme-20260930.htm"
+    },
+    {
+     "name": "Zymeworks 10-K for 2025",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000015/zyme-20251231.htm"
+    },
+    {
+     "name": "Jazz Pharmaceuticals Q3 2026 results release (Ziihera net sales)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Jazz Pharmaceuticals Q2 2026 results release (Ziihera net sales)",
+     "date": "2026.08.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000044/a2q26financialpr.htm"
+    },
+    {
+     "name": "Jazz Pharmaceuticals Q4 2025 results release (Ziihera 2025 net sales)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+    },
+    {
+     "name": "Jazz Q3 2026 earnings call transcript (Webull copy; secondary source)",
+     "date": "2026.11.03",
+     "url": "https://www.webull.com/news/15857967546801152"
+    },
+    {
+     "name": "OncLive: HERIZON-GEA-01 interim results (NEJM 2026; secondary report)",
+     "date": "2026.05.27",
+     "url": "https://www.onclive.com/view/zanidatamab-plus-chemo-tislelizumab-improves-survival-in-her2-gastroesophageal-adenocarcinoma"
+    },
+    {
+     "name": "Healio: HERIZON-GEA-01 final overall survival at ESMO 2026 (secondary report)",
+     "date": "2026.11.04",
+     "url": "https://www.healio.com/news/hematology-oncology/20261103/zanidatamab-regimens-confer-unprecedented-survival-for-gastroesophageal-adenocarcinoma"
+    },
+    {
+     "name": "ASCO Post: FDA approves zanidatamab regimens in HER2-positive GEA",
+     "date": "2026.08.25",
+     "url": "https://www.ascopost.com/articles/2026/08-august/fda-approves-zanidatamab-combination-regimens-for-her2-gastric-gej-or-esophageal-cancer/"
+    },
+    {
+     "name": "ASCO Post: HERIZON-GEA-01 at ASCO GI, with KEYNOTE-811 survival for comparison",
+     "date": "2026.02.02",
+     "url": "https://ascopost.com/articles/2026/02-february/novel-her2-targeted-bispecific-benefits-outcomes-in-gastroesophageal-cancer/"
+    },
+    {
+     "name": "American Cancer Society: stomach cancer key statistics 2026",
+     "date": "2026.02.27",
+     "url": "https://www.cancer.org/cancer/types/stomach-cancer/about/key-statistics.html"
+    },
+    {
+     "name": "American Cancer Society: esophageal cancer key statistics 2026",
+     "date": "2026.01.13",
+     "url": "https://www.cancer.org/cancer/types/esophagus-cancer/about/key-statistics.html"
+    },
+    {
+     "name": "Real-world HER2 testing and treatment in first-line gastric and GEJ cancer, six countries, BMC Cancer 2023",
+     "date": "2023.02.24",
+     "url": "https://doi.org/10.1186/s12885-023-10553-7"
+    },
+    {
+     "name": "Medicare Part B payment limit for J9276 (zanidatamab-hrii, 2 mg), Q4 2026 (aggregator copy of the CMS ASP file; secondary source)",
+     "date": "2026.10.01",
+     "url": "https://payerprice.com/medicare-fee-schedule-lookup?codes=J9276"
+    },
+    {
+     "name": "HCPCS J9276: injection, zanidatamab-hrii, 2 mg (payment limits by quarter; secondary source)",
+     "date": "2026.10.01",
+     "url": "https://hcpcs.codes/j-codes/J9276/"
+    },
+    {
+     "name": "NICE TA1153: zanidatamab, list price confidential",
+     "date": "2026.01.01",
+     "url": "https://www.nice.org.uk/guidance/TA1153/chapter/2-information-about-zanidatamab"
+    },
+    {
+     "name": "Ziihera (zanidatamab-hrii) US prescribing information, DailyMed (revised Aug 2026)",
+     "date": "2026.08.24",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ZIIHERA"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05152147 (HERIZON-GEA-01)",
+     "date": "2026.11.19",
+     "url": "https://clinicaltrials.gov/study/NCT05152147"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06532006 (HLX22 Phase 3, first-line HER2-positive gastric)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06532006"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06731478 (DESTINY-Gastric05)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06731478"
+    },
+    {
+     "name": "8-K: Royalty Pharma sale of 30% of Ziihera royalties and $250M non-recourse loan",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000119312526084082/d118476d8k.htm"
+    },
+    {
+     "name": "Health Affairs Forefront: Medicare negotiation timing and the orphan exclusion (via search summary)",
+     "date": "2025.08.27",
+     "url": "https://www.healthaffairs.org/doi/full/10.1377/forefront.20250827.726892"
+    }
+   ]
+  },
+  {
+   "id": "ziihera-2l-her2-btc",
+   "drug": "zanidatamab",
+   "brand": "Ziihera",
+   "codes": "ZW25, JZP598, zanidatamab-hrii",
+   "indication": "Previously treated unresectable or metastatic HER2-positive (IHC 3+) biliary tract cancer",
+   "modality": "bispecific antibody",
+   "target": "HER2 (two non-overlapping epitopes)",
+   "mechanism": "The same antibody as the GEA line, given alone.",
+   "stage": "Approved",
+   "stageDetail": "FDA accelerated approval in November 2024 (launched December 2024); conditional approvals in China (May 2025, BeOne), the EU (July 2025), Canada (January 2026) and the UK (February 2026). Continued US approval depends on the confirmatory first-line Phase 3 HERIZON-BTC-302 (NCT06282575, 286 patients, primary completion 1 Dec 2028 on the registry), run by Jazz.",
+   "designations": "Breakthrough Therapy, Fast Track and Orphan Drug in biliary tract cancer (10-K).",
+   "rights": "As for the GEA line: Jazz and BeOne sell it; Zymeworks receives the same tiered royalties on total Ziihera sales, 30% of them pledged to the Royalty Pharma loan. $53.0M of bile-duct milestones have been received.",
+   "econType": "royalty",
+   "netMarginPct": 12,
+   "econNote": "The same blended 12% as the GEA line, because the tiers apply to total Ziihera sales (see the GEA line for the build and the half and twice cases). No selling cost.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate, built on sales rather than patients, because the fact files give no bile-duct patient counts, rival detail or price evidence beyond the Medicare payment limit. Ziihera sold $1.1M in Q4 2024, $24.8M in 2025 and $13.3M and $15.4M in Q1 and Q2 2026, nearly all in this use (Jazz rounds 2025 to $25M in bile-duct cancer): about $60M a year at the Q2 rate, which I take as today's figure (Q3's $20.6M includes the first weeks of the GEA launch). At about $12.14 per mg (Medicare limit less 6%) and about 20 mg/kg every two weeks (about 1,400 mg for a 70 kg patient), about $37,000 a month, the Q2 rate is about 135 patient-years a year in the US. I assume growth to about $150M worldwide by about 2030 from wider testing, Europe, China and Canada, without any first-line use, which needs HERIZON-BTC-302 to succeed in late 2028 (not modelled: a line for it would need patient numbers the files do not give). A failed confirmatory trial would end the US accelerated approval; the line is valued as approved, as the tracker does for every approved use.",
+   "currentAnnualSalesUSDm": 60,
+   "launchYear": 2024.9,
+   "yearsToPeak": 6,
+   "loeYear": 2036.9,
+   "loeBasis": "The same molecule and clock as the GEA line: twelve years of US exclusivity from the November 2024 licensure, about 2036.9. With exclusivity two years shorter the record value falls to $13.32 a share (both Ziihera lines together).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved under an accelerated approval, which is conditional: continued US approval depends on the confirmatory Phase 3 HERIZON-BTC-302 (NCT06282575; run by Jazz, 286 patients, recruiting, progression-free survival in IHC 3+ patients, primary completion 1 Dec 2028 on the registry, checked on 9 Dec 2026). The tracker keeps an approved use at 100% for approval, and its build requires the next-event figure to be at least the approval figure, so both stay at 100; the confirmatory risk is carried on the catalyst entry for that readout at 70% (the odds reviewer's figure; the tracker's other conditional approvals carry 60% to 65% at the next event). The line is small: without it the company is worth $13.26 a share against $13.89 (about 8% of the drug value). Third-indication milestones ($50M from Jazz on an FDA approval and $25M on an EU approval of a third use) are counted once, weighted, in other assets.",
+   "keyTrial": "HERIZON-BTC-01 (NCT04466891, n=87): single-arm Phase 2b of zanidatamab alone in previously treated HER2-amplified biliary tract cancer; the basis of the accelerated approval. Confirmatory: HERIZON-BTC-302 (NCT06282575, 286 patients, zanidatamab with cisplatin and gemcitabine with or without a PD-(L)1 antibody against standard care in first line; primary endpoint progression-free survival in IHC 3+; primary completion 1 Dec 2028).",
+   "efficacy": "The response and duration figures behind the 2024 approval are not in the fact files (the label was not read for them); the evidence used here is the sales record above.",
+   "safety": "Label: diarrhoea grade 3 or worse in about 10% with zanidatamab alone; ejection fraction below 50% in 4.3%; infusion reactions in 31% (grade 3 in 0.4%); embryo-fetal toxicity in the boxed warning.",
+   "evidenceGaps": "No bile-duct patient counts by region, no rival detail and no bile-duct sales outside the US (BeOne does not report them in the files). The Phase 2b response figures were not read. The registry's confirmatory readout (1 Dec 2028) is after the research window; it is entered as a catalyst at 70%.",
+   "nextCatalyst": "Confirmatory HERIZON-BTC-302 primary completion, 1 Dec 2028 (registry).",
+   "competition": "Not researched in the fact files: rivals in HER2-positive biliary tract cancer (for example trastuzumab deruxtecan, used off label or under tumour-agnostic labels) were not examined, which is part of why the peak is set from sales.",
+   "categoryName": "HER2-positive biliary tract cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Chemotherapy in second line; trastuzumab deruxtecan (HER2-positive solid tumours); not researched in detail.",
+   "risks": [
+    "HERIZON-BTC-302 fails in late 2028 and the US accelerated approval is withdrawn",
+    "Sales stay near $60M a year, as the first 18 months suggest"
+   ],
+   "sources": [
+    {
+     "name": "Jazz Pharmaceuticals Q4 2025 results release (Ziihera 2025 net sales)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+    },
+    {
+     "name": "Jazz Pharmaceuticals Q2 2026 results release (Ziihera net sales)",
+     "date": "2026.08.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000044/a2q26financialpr.htm"
+    },
+    {
+     "name": "Jazz Pharmaceuticals Q3 2026 results release (Ziihera net sales)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Zymeworks 10-K for 2025",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000015/zyme-20251231.htm"
+    },
+    {
+     "name": "Zymeworks Q4 and full-year 2025 results press release (8-K exhibit)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000013/ex991q42025_earningsxrelea.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06282575 (first-line HER2-positive BTC, confirmatory Phase 3)",
+     "date": "2026.11.19",
+     "url": "https://clinicaltrials.gov/study/NCT06282575"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04466891 (HERIZON-BTC-01)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT04466891"
+    },
+    {
+     "name": "Ziihera (zanidatamab-hrii) US prescribing information, DailyMed (revised Aug 2026)",
+     "date": "2026.08.24",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ZIIHERA"
+    },
+    {
+     "name": "Medicare Part B payment limit for J9276 (zanidatamab-hrii, 2 mg), Q4 2026 (aggregator copy of the CMS ASP file; secondary source)",
+     "date": "2026.10.01",
+     "url": "https://payerprice.com/medicare-fee-schedule-lookup?codes=J9276"
+    }
+   ]
+  },
+  {
+   "id": "yupelri-copd",
+   "drug": "revefenacin",
+   "brand": "YUPELRI",
+   "codes": "TD-4208",
+   "indication": "Maintenance treatment of chronic obstructive pulmonary disease (nebulised, once daily)",
+   "modality": "small molecule (inhaled solution)",
+   "target": "Muscarinic receptors (long-acting antagonist)",
+   "mechanism": "A long-acting muscarinic antagonist inhaled through a standard jet nebuliser once a day; it relaxes airway smooth muscle by blocking acetylcholine.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the US in November 2018 and sold by Viatris; China approval in 2025 (a $7.5M milestone, June 2025). Acquired by Zymeworks with Theravance Biopharma on 23 Sep 2026. Viatris reported US net sales of $71.5M in Q3 2026 (+0.2% on a year earlier) and $266.6M in 2025.",
+   "designations": "None relevant.",
+   "rights": "Viatris sells it; the US profit and loss is shared 65% Viatris, 35% Zymeworks (Theravance), booked by Viatris as principal. Outside the US Viatris pays tiered royalties from the low double digits to the mid-teens, and 14% to 20% in the China region. Remaining milestones $172.5M: $125.0M on US annual sales of $500M and $750M, $10.0M on an EU approval and $37.5M on cumulative China sales. 75% of the US profit-share cash goes to service $350.0M of 8.25% notes due 2036 held by an OMERS affiliate, issued by subsidiaries and secured on the YUPELRI assets without recourse to the rest of the company.",
+   "econType": "profit_share",
+   "netMarginPct": 20,
+   "econNote": "Zymeworks said on 6 Aug 2026 that the US profit share and ex-US royalties come to about $60M a year at the current run-rate; on about $286M of annual US sales (Q3 2026 x 4) that is about 21% of end-market sales. I take 20%, a point lower for the cost of supporting the partnership (Theravance's own costs for YUPELRI are not split out; its remaining overhead, about $15M a year, is in the spending figure). Of the $60M I take about $55M to be the US profit share (my assumption; the split is not given), which is the part the OMERS notes are serviced from. Margin eight points lower (12%) gives $14.02 a share and eight points higher (28%) $15.01: the effect is small because the OMERS charge moves with the stream.",
+   "peakSalesUSDm": 286,
+   "peakSalesBasis": "Not a launch peak: US sales are flat at about $286M a year (Q3 2026 $71.5M x 4, +0.2% on a year earlier; $266.6M in 2025), and I hold them there to the loss of exclusivity. The $125M of US sales milestones need $500M and $750M a year and are given no value.",
+   "currentAnnualSalesUSDm": 286,
+   "launchYear": 2018.8,
+   "yearsToPeak": 1,
+   "loeYear": 2039.31,
+   "loeBasis": "Orange Book patents run to 23 Oct 2039. All eight generic makers that challenged them have settled: seven (Accord, Cipla, Eugia, Lupin, Orbicular, Qilu, Teva) for US entry on 23 Apr 2039 (Theravance 10-K, 23 Mar 2026), and the last, Mankind Pharma with Lifestar, on 27 Mar 2026 with a licence to sell from 23 Apr 2039, subject to customary exceptions; all pending Hatch-Waxman litigation on YUPELRI is resolved (Theravance Form 8-K of 30 Mar 2026, read by the second check). The first draft used 25 Aug 2031, Mankind's earliest launch date had it won; that case no longer exists. I take 23 Apr 2039 (2039.31). With entry in August 2031 the value would be $13.82 a share against $13.89, because the OMERS lender, paid from the same stream, takes most of the longer life (see debtNote). As a small molecule it erodes fast after generic entry. Medicare: a small molecule can be selected seven years after approval and priced from the ninth year, so YUPELRI (approved 2018) is eligible; the commercial reviewer found it is not on the list CMS published on 27 Jan 2026 for prices from 2028, and a later selection could cut US sales before 2039 (not modelled).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 12,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved; 100% (next-event and approval figures both 100). Milestones weighted by my own chance: China cumulative sales $37.5M at 30% (thresholds not disclosed) and EU approval $10.0M at 10% (no filing known) = about $12M; the US sales milestones need sales about twice today's and get nothing.",
+   "keyTrial": "Approved in 2018 on two replicate 12-week Phase 3 trials and a 52-week safety trial (Theravance filings); not re-examined here.",
+   "efficacy": "Not re-examined: an established product with seven years of sales.",
+   "safety": "Not re-examined; no new safety issue is reported in the fact files.",
+   "evidenceGaps": "The split of the $60M between the US profit share and ex-US royalties; Theravance's own YUPELRI costs; whether Medicare selects YUPELRI in a later round.",
+   "nextCatalyst": "Viatris's quarterly sales; no patent litigation remains (the last challenger settled on 27 Mar 2026).",
+   "competition": "Other long-acting bronchodilators, most of them handheld inhalers; YUPELRI is the only once-daily nebulised long-acting muscarinic antagonist (Theravance filings). Not researched further.",
+   "categoryName": "COPD maintenance (nebulised)",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Handheld long-acting muscarinic antagonists and combinations; other nebulised bronchodilators. Not researched in detail.",
+   "risks": [
+    "A generic before April 2039 under one of the settlements' customary exceptions",
+    "Medicare selects YUPELRI for a negotiated price",
+    "Viatris ends the collaboration, an event of default on the OMERS notes; on the modelled sales the notes are not repaid by their 2036 maturity"
+   ],
+   "sources": [
+    {
+     "name": "Theravance Biopharma 10-K for 2025 (YUPELRI patents, Paragraph IV settlements, Viatris terms)",
+     "date": "2026.03.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583107/000110465926033077/tbph-20251231x10k.htm"
+    },
+    {
+     "name": "Zymeworks Q3 2026 10-Q, collaboration revenue by partner and YUPELRI terms",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000068/R17.htm"
+    },
+    {
+     "name": "Zymeworks Q2 2026 results press release (8-K exhibit)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000046/ex991q22026_earningsxrelea.htm"
+    },
+    {
+     "name": "Zymeworks Q3 2026 results press release (8-K exhibit)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000067/ex991q32026_earningsxrelea.htm"
+    },
+    {
+     "name": "8-K: Theravance Biopharma acquisition closed; OMERS $350M senior secured notes",
+     "date": "2026.09.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000119312526399383/d270232d8k.htm"
+    },
+    {
+     "name": "Zymeworks 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000068/zyme-20260930.htm"
+    },
+    {
+     "name": "Theravance Biopharma Form 8-K: YUPELRI patent settlement with Mankind Pharma and Lifestar, licence from 23 Apr 2039 (read by the second check)",
+     "date": "2026.03.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583107/000110465926036870/tm2610626d1_8k.htm"
+    }
+   ]
+  },
+  {
+   "id": "pasritamig-mcrpc",
+   "drug": "pasritamig",
+   "brand": "none yet",
+   "codes": "JNJ-78278343",
+   "indication": "Metastatic castration-resistant prostate cancer: late line alone or with JNJ-87189401 (KLK2-comPAS), and with docetaxel (KLK2-PASenger)",
+   "modality": "bispecific T-cell engager",
+   "target": "KLK2 (human kallikrein 2) x CD3",
+   "mechanism": "A bispecific T-cell engager built with Zymeworks' Azymetric platform that binds KLK2 (human kallikrein 2), made almost only by prostate cells, and CD3 on T cells, so that T cells kill prostate cancer cells.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3, run by J&J: KLK2-comPAS (NCT07164443, 1,203 patients, pasritamig with or without the PSMA x CD28 antibody JNJ-87189401 against placebo in late-line mCRPC, overall survival, primary completion 18 Aug 2028 on the registry) and KLK2-PASenger (NCT07225946, 800 patients, with docetaxel against docetaxel, radiographic progression-free survival, primary completion 19 Nov 2027). Both started in 2025 on single-arm Phase 1 data; Phase 1b data with JNJ-87189401 were shown at SITC on 7 Nov 2026.",
+   "designations": "None found (J&J filings were not searched).",
+   "rights": "Licensed to J&J (Janssen) under the 2017 platform agreement; J&J is solely responsible for research, development, manufacturing and sales (10-K for 2025, read by the second check). Zymeworks has received $50.0M upfront and $33.0M of development milestones, including $25.0M when pasritamig entered Phase 3, and can earn up to $18.0M more in development milestones and $186.5M in commercial milestones, plus tiered royalties in the mid-single digits on sales. J&J deprioritised the second bispecific under the same agreement. No part of this royalty is pledged to a lender.",
+   "econType": "royalty",
+   "netMarginPct": 5,
+   "econNote": "Royalty of 5%, the middle of 'mid-single digits' (tiers and thresholds not disclosed). No cost to Zymeworks: J&J pays for development and sales. Any platform royalties Zymeworks owes others on it are not disclosed and not deducted.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "An estimate with no published basis: the market file did not research prostate cancer, and no broker or company figure was found. I take $1.0B of worldwide sales at peak, on the cautious side of the commercial reviewer's figure; the tracker's only comparable is the VIR record's $1.5B for a different T-cell engager in the same patients. At half ($500M) the company is worth $13.53 a share and at double ($2.0B) $14.62, against $13.89.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041.5,
+   "loeBasis": "Launch about mid-2029 if the first Phase 3 succeeds (primary completion November 2027, then about 18 months to approval), and twelve years of US biologic exclusivity give 2041.5. The fact files give no product patent date (J&J holds the product patents), so no earlier patent date applies; Zymeworks' own platform families run to 2031-2036 (Azymetric Fc and Fab), and the royalty term, which is not disclosed, may be tied to them. With the stream ending in mid-2036 the value is $13.68.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 43,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60% for a cancer drug in Phase 3. Next event: the first Phase 3 readout (KLK2-PASenger, late 2027) at 50%, as on the catalyst entry. Approval 35%, below the commercial reviewer's 40%: the drug went into Phase 3 on single-arm Phase 1 data and no drug of its kind is approved in prostate cancer, so 50% at the readout times 70% from a positive result to approval. Milestones on the GEA line's convention: the $18.0M of development milestones, plus the lowest sales thresholds, assumed to pay about $50M at a $1.0B peak, weighted 50% = $18M + $25M = $43M; the engine weights them by the approval odds. The line adds $0.82 a share ($13.89 against $13.07 without it); at the reviewer's 40% and $60M of milestones it would add $0.98.",
+   "keyTrial": "KLK2-PASenger (NCT07225946): Phase 3, randomised, open label, 800 patients, pasritamig plus docetaxel against docetaxel in mCRPC; primary endpoint radiographic progression-free survival by blinded central review; primary completion 19 Nov 2027 on the registry (the company had said about December 2027).",
+   "efficacy": "Phase 1b with JNJ-87189401 (SITC, 7 Nov 2026, as summarised in the Zymeworks Q3 release): at the recommended regimen PSA fell by 50% or more in 73% and by 90% or more in 47%, and became undetectable in 27%. No randomised data.",
+   "safety": "At the recommended regimen with JNJ-87189401: no grade 3 or worse treatment-related events, no grade 2 or worse cytokine release syndrome and no discontinuations (company summary). Fuller safety data were not found.",
+   "evidenceGaps": "No market research for prostate cancer: no patient count, price or rival detail; no product patent dates; the royalty tiers, thresholds and term; J&J's filing plans and any designations.",
+   "nextCatalyst": "KLK2-PASenger primary completion 19 Nov 2027; KLK2-comPAS 18 Aug 2028 (registry).",
+   "competition": "Not researched in the fact files. Late-line mCRPC is treated with taxanes, PSMA radioligand therapy and PARP inhibitors, and other T-cell engagers are in trials (see the VIR record).",
+   "categoryName": "Metastatic castration-resistant prostate cancer: T-cell engagers",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Docetaxel and cabazitaxel; lutetium-177 PSMA-617; PARP inhibitors; other T-cell engagers in trials (VIR-5500, Vir Biotechnology).",
+   "risks": [
+    "KLK2-PASenger fails in late 2027",
+    "J&J deprioritises it, as it did the second bispecific under the same agreement",
+    "The royalty ends with Zymeworks' platform patents before the biologic exclusivity does"
+   ],
+   "sources": [
+    {
+     "name": "Zymeworks 10-K for 2025 (J&J agreement terms)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000015/zyme-20251231.htm"
+    },
+    {
+     "name": "Zymeworks Q3 2026 results press release (8-K exhibit)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000067/ex991q32026_earningsxrelea.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07225946 (KLK2-PASenger)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07225946"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07164443 (KLK2-comPAS)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07164443"
+    }
+   ]
+  },
+  {
+   "id": "zw191-platinum-resistant-ovarian",
+   "drug": "ZW191",
+   "brand": "none yet",
+   "codes": "ZW191",
+   "indication": "Platinum-resistant ovarian cancer (high-grade serous), regardless of folate receptor alpha level; endometrial cancer and NSCLC also in the Phase 1",
+   "modality": "antibody-drug conjugate",
+   "target": "Folate receptor alpha (FRalpha)",
+   "mechanism": "An antibody against folate receptor alpha carrying about eight molecules of Zymeworks' own topoisomerase 1 inhibitor (ZD06519). The antibody is chosen to be taken into cells even where the receptor is scarce, so the payload kills tumours with low as well as high receptor levels.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 NCT06555744 (about 145 patients; active, not recruiting; primary completion December 2026 on the registry). Part 2 randomised 80 heavily pretreated platinum-resistant patients between 6.4 and 9.6 mg/kg every three weeks (ESMO, 24 Oct 2026). FDA Fast Track in platinum-resistant ovarian cancer (March 2026). The company will take it further only through a partner and has engaged an adviser to find one; no registrational plan or FDA agreement has been disclosed.",
+   "designations": "Fast Track (advanced or metastatic platinum-resistant ovarian cancer), announced March 2026.",
+   "rights": "Wholly owned today. The record values it as a partnered drug, because the company says it will develop it further only with a partner: a partner would pay the Phase 3 and launch and pay Zymeworks an upfront, milestones and a royalty. Composition-of-matter applications would expire in 2043 if granted. Owed: possibly low single-digit royalties and a share of licence income to CDRD Ventures if ZW191 uses the Kairos technology (not stated; the 10-K names ZymeLink-based products).",
+   "econType": "royalty",
+   "netMarginPct": 11,
+   "econNote": "My assumption of a future licence: a royalty of about 12% on worldwide sales, between Roche's terms for the Phase 1 ZW209 (high single digits to the mid-teens) and the low teens a drug with randomised dose data could command, less about one point for a possible CDRD Ventures royalty = 11%. A partner would also pay an upfront; comparable 2026 licences of early ADCs paid $45M (DualityBio and Genentech) to $150M (Bayer and Hansoh) and Roche paid $400M plus $110M for two preclinical ADCs from Hansoh. I do not count an upfront, because no deal exists. At half the rate (5.5%) the value is $13.74 a share and at twice (22%) $14.19.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate of a partner's worldwide sales in the peak year if approved; no published figure found. Elahere, the only approved FRalpha drug and only for FRalpha-high patients, sold $633M in the first nine months of 2026 ($224M in Q3, +31%), about $850M a year. Genmab's rinatabart sesutecan beat chemotherapy in a Phase 3 in platinum-resistant disease regardless of FRalpha in October 2026 (progression-free survival HR 0.29, overall survival HR 0.43; reported by OncLive, a secondary source) and is likely to be filed in 2027; Lilly's sofetabart mipitecan and AstraZeneca's AZD5335 have Phase 3s reading out about November 2028. ZW191 would reach the market about 2031, behind all of them. I assume the FRalpha drug class reaches about $3B a year in ovarian cancer in the 2030s (my assumption, about three times Elahere's run-rate as the class widens to low-FRalpha patients and earlier lines) and ZW191 takes about 15% of it with endometrial use adding a little, about $500M. Patient counts for platinum-resistant ovarian cancer and FRalpha prevalence were not found, so this rests on the sales of the class, not on a patient build.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Composition-of-matter and manufacturing applications would expire in 2043 if granted, and twelve years of US exclusivity from a 2031 approval would also run to about 2043; I take 2043. A provisional method-of-use filing could reach 2046. Medicare could set a price from the thirteenth year, about 2044, after that. With exclusivity two years shorter the effect is under $0.1 a share.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 150,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 5,
+   "posRationale": "Base rate: the tracker's starting rate for a Phase 1 cancer drug is 5% (NRIX, ORIC and VIR records; rnpv-daily-prompt.md gives about 10% for Phase 1 across areas). The written rule for a positive early result moves the figure about halfway toward the Phase 3 base rate, by at most 25 points. Up: confirmed responses in 64.5% at 6.4 mg/kg and 55.3% at 9.6 mg/kg in 80 randomised, heavily pretreated high-grade serous patients (median four prior lines), disease control 100% and 92.1%, six-month progression-free survival 61% at both doses; responses in FRalpha-low patients (55.0%) as well as FRalpha-high (69.2%); fewer grade 3 or worse events at the lower dose (22% against 44%) and no treatment-related deaths; the target is validated by Elahere's approval and Rina-S's Phase 3 win (secondary report); Fast Track. Down: the response figures are confirmed but have no numerators, follow-up is seven months, there is no control arm, ILD and eye toxicity rates are not given, no partner has been found and the company will not run a Phase 3 alone, and it would be the fourth or fifth FRalpha drug to market. I put approval at 15%: above the OLMA (7%) and ORIC exclusion-20 (6%) Phase 1 lines, which have less randomised data, and below the IDEAYA IDE849 line (25%), which has 101 patients and an FDA-reviewed design. Next decisive event: a licence with a partner who commits to a registrational trial, which I put at 45% by the end of 2027. Sum: 45% x about 33% (approval once partnered) = 15%. With approval certain the value is $16.14 a share; if the partner search fails the line is worth about -$3M and the value $13.54. At 25% the value is $14.12 and at 5% $13.66; a launch a year later (2032) gives $13.84.",
+   "keyTrial": "NCT06555744: Phase 1, open label, single arm in Part 1 (dose escalation in ovarian, endometrial and lung cancer) and randomised between two doses in Part 2 (80 platinum-resistant ovarian patients, 6.4 against 9.6 mg/kg every three weeks); primary endpoints dose-limiting toxicity, safety and confirmed response by RECIST 1.1; patients with earlier topoisomerase 1 ADCs excluded.",
+   "efficacy": "Part 2 (cut-off 10 Sep 2026, median follow-up 7 months): confirmed responses 64.5% (6.4 mg/kg) and 55.3% (9.6 mg/kg) in response-evaluable high-grade serous patients; median duration not reached; median progression-free survival 7.9 and 9.8 months (immature at the lower dose); by FRalpha level (both doses) 69.2% high, 50.0% intermediate, 55.0% low or negative. Part 1 (June 2026): 58.8% across doses in platinum-resistant patients, 65.2% at 6.4 to 9.6 mg/kg. Cross-trial only: Rina-S 45.9% in 109 patients in its Phase 1/2 Part C.",
+   "safety": "Part 2: grade 3 or worse treatment-related events 22% (6.4) and 44% (9.6); dose reductions 5% and 33%; discontinuations 14% and 19%; no deaths from adverse events. Part 1: grade 3 or worse events 55% (neutropenia 24%, anaemia 20%, thrombocytopenia 12%), discontinuation 20%. Rates of interstitial lung disease and eye toxicity, the known risks of the payload class and the target, are not disclosed.",
+   "evidenceGaps": "No numerators for response rates; unconfirmed responses not reported; ILD and ocular rates not given; no FDA view on a registrational design; no partner; patient counts for the use not found.",
+   "nextCatalyst": "Registry primary completion December 2026; dose selection and a partnering decision (no date given); R&D Day on 11 Feb 2027.",
+   "competition": "Elahere (mirvetuximab soravtansine, AbbVie; approved for FRalpha-high platinum-resistant disease; ocular boxed warning) sold $633M in nine months of 2026. Rinatabart sesutecan (Genmab) had a positive Phase 3 in October 2026 regardless of FRalpha level (OncLive, a secondary source; no company release was opened) and has further Phase 3s in endometrial and platinum-sensitive disease. Sofetabart mipitecan (Lilly, FRAmework-01, 1,630 patients, November 2028) and AZD5335 (AstraZeneca, TREVI-OC-01, 1,100 patients, November 2028) follow; AbbVie's IMGN151 and Eisai's farletuzumab ecteribulin are earlier.",
+   "categoryName": "Platinum-resistant ovarian cancer: FRalpha antibody-drug conjugates",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Elahere (mirvetuximab soravtansine), rinatabart sesutecan (Genmab, positive Phase 3), sofetabart mipitecan (Lilly, Phase 3), AZD5335 (AstraZeneca, Phase 3), IMGN151 (AbbVie, Phase 1b/2), farletuzumab ecteribulin (Eisai, Phase 1/2).",
+   "risks": [
+    "No partner is found on terms that fund a Phase 3, and the drug stops",
+    "Rina-S reaches the market about four years earlier with randomised survival data across FRalpha levels",
+    "Interstitial lung disease or eye toxicity, undisclosed so far, limits the dose or the label",
+    "Responses in a 7-month follow-up do not last"
+   ],
+   "sources": [
+    {
+     "name": "Zymeworks release: ZW191 Phase 1 data at ESMO 2026 (syndicated copy; secondary host)",
+     "date": "2026.10.24",
+     "url": "https://www.placera.se/pressmeddelanden/zymeworks-zymeworks-presents-new-phase-1-data-for-folate-receptor-alpha-targeting-antibody-drug-conjugate-zw191-at-esmo-congress-2026-20261024"
+    },
+    {
+     "name": "Zymeworks release: ZW191 Phase 1 data at ESMO Gynaecological Cancers 2026 (BioSpace copy)",
+     "date": "2026.06.15",
+     "url": "https://www.biospace.com/press-releases/zymeworks-presents-new-phase-1-data-for-folate-receptor-alpha-targeting-adc-zw191-at-esmo-gynaecological-cancers-congress-2026"
+    },
+    {
+     "name": "Zymeworks Q1 2026 results press release (8-K exhibit)",
+     "date": "2026.05.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000033/ex991q12026_earningsxrelea.htm"
+    },
+    {
+     "name": "Zymeworks Q2 2026 results press release (8-K exhibit)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000046/ex991q22026_earningsxrelea.htm"
+    },
+    {
+     "name": "Zymeworks Q3 2026 results press release (8-K exhibit)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000067/ex991q32026_earningsxrelea.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06555744 (ZW191 Phase 1)",
+     "date": "2026.05.07",
+     "url": "https://clinicaltrials.gov/study/NCT06555744"
+    },
+    {
+     "name": "Zymeworks 10-K for 2025",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000015/zyme-20251231.htm"
+    },
+    {
+     "name": "AbbVie Q3 2026 results (Elahere sales; BioSpace copy)",
+     "date": "2026.10.30",
+     "url": "https://biospace.com/press-releases/abbvie-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "OncLive: rinatabart sesutecan RAINFOL-02 Phase 3 in platinum-resistant ovarian cancer (secondary report)",
+     "date": "2026.10.26",
+     "url": "https://www.onclive.com/view/rinatabart-sesutecan-improves-survival-in-platinum-resistant-ovarian-cancer"
+    },
+    {
+     "name": "Targeted Oncology: rinatabart sesutecan RAINFOL-01 Part C (secondary report)",
+     "date": "2026.10.05",
+     "url": "https://www.targetedonc.com/view/rinatabart-sesutecan-shows-durable-responses-in-platinum-resistant-ovarian-cancer"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07213804 (FRAmework-01, sofetabart mipitecan)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07213804"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07218809 (TREVI-OC-01, AZD5335)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07218809"
+    },
+    {
+     "name": "Elahere (mirvetuximab soravtansine) US prescribing information, DailyMed",
+     "date": "2026.11.01",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ELAHERE"
+    },
+    {
+     "name": "PharmExec: Hansoh and Roche ADC licence terms",
+     "date": "2026.10.19",
+     "url": "https://www.pharmexec.com/view/hansoh-pharma-15-billion-collaboration-license-agreement-roche"
+    },
+    {
+     "name": "8-K: exclusive worldwide licence of ZW209 to Roche",
+     "date": "2026.10.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000055/zyme-20261022.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zymeworks 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000068/zyme-20260930.htm"
+  },
+  {
+   "name": "Zymeworks Q3 2026 results press release (8-K exhibit)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000067/ex991q32026_earningsxrelea.htm"
+  },
+  {
+   "name": "Zymeworks Q2 2026 results press release (8-K exhibit)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000046/ex991q22026_earningsxrelea.htm"
+  },
+  {
+   "name": "Zymeworks Q1 2026 results press release (8-K exhibit)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000033/ex991q12026_earningsxrelea.htm"
+  },
+  {
+   "name": "Zymeworks Q4 and full-year 2025 results press release (8-K exhibit)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000013/ex991q42025_earningsxrelea.htm"
+  },
+  {
+   "name": "Zymeworks 10-K for 2025",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000015/zyme-20251231.htm"
+  },
+  {
+   "name": "Zymeworks strategic priorities and 2026 outlook (8-K exhibit)",
+   "date": "2026.01.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000119312526010480/d97670dex991.htm"
+  },
+  {
+   "name": "Zymeworks Q3 2026 10-Q, stockholders' equity note (options, RSUs, PSUs, buybacks)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000068/R16.htm"
+  },
+  {
+   "name": "Zymeworks Q3 2026 10-Q, collaboration revenue by partner and YUPELRI terms",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000068/R17.htm"
+  },
+  {
+   "name": "Zymeworks 10-K for 2025, income tax note (loss carry-forwards and credits)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000015/R21.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for Zymeworks (quarterly figures)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001937653.json"
+  },
+  {
+   "name": "8-K: Royalty Pharma sale of 30% of Ziihera royalties and $250M non-recourse loan",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000119312526084082/d118476d8k.htm"
+  },
+  {
+   "name": "8-K: Theravance Biopharma merger agreement",
+   "date": "2026.06.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000119312526286829/d156494d8k.htm"
+  },
+  {
+   "name": "8-K: Theravance Biopharma acquisition closed; OMERS $350M senior secured notes",
+   "date": "2026.09.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000119312526399383/d270232d8k.htm"
+  },
+  {
+   "name": "8-K: FDA approval of Ziihera in first-line HER2-positive GEA and $250M milestone",
+   "date": "2026.08.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000051/zyme-20260825.htm"
+  },
+  {
+   "name": "8-K: exclusive worldwide licence of ZW209 to Roche",
+   "date": "2026.10.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000055/zyme-20261022.htm"
+  },
+  {
+   "name": "8-K: second 2026 share repurchase programme of up to $200M",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000070/a261116sharerepurchaseprog.htm"
+  },
+  {
+   "name": "Zymeworks definitive proxy statement (DEF 14A)",
+   "date": "2026.10.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000119312526431936/d168077ddef14a.htm"
+  },
+  {
+   "name": "Theravance Biopharma 10-K for 2025 (YUPELRI patents, Paragraph IV settlements, Viatris terms)",
+   "date": "2026.03.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583107/000110465926033077/tbph-20251231x10k.htm"
+  },
+  {
+   "name": "Jazz Pharmaceuticals Q3 2026 results release (Ziihera net sales)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+  },
+  {
+   "name": "Jazz Pharmaceuticals Q2 2026 results release (Ziihera net sales)",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000044/a2q26financialpr.htm"
+  },
+  {
+   "name": "Jazz Pharmaceuticals Q4 2025 results release (Ziihera 2025 net sales)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+  },
+  {
+   "name": "Jazz Q3 2026 earnings call transcript (Webull copy; secondary source)",
+   "date": "2026.11.03",
+   "url": "https://www.webull.com/news/15857967546801152"
+  },
+  {
+   "name": "FDA: approval of zanidatamab-hrii with tislelizumab-jsgr in HER2-positive gastric and GEJ cancer",
+   "date": "2026.08.25",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-zanidatamab-hrii-and-tislelizumab-jsgr-her2-positive-gastric-gastroesophageal-junction"
+  },
+  {
+   "name": "OncLive: HERIZON-GEA-01 interim results (NEJM 2026; secondary report)",
+   "date": "2026.05.27",
+   "url": "https://www.onclive.com/view/zanidatamab-plus-chemo-tislelizumab-improves-survival-in-her2-gastroesophageal-adenocarcinoma"
+  },
+  {
+   "name": "Healio: HERIZON-GEA-01 final overall survival at ESMO 2026 (secondary report)",
+   "date": "2026.11.04",
+   "url": "https://www.healio.com/news/hematology-oncology/20261103/zanidatamab-regimens-confer-unprecedented-survival-for-gastroesophageal-adenocarcinoma"
+  },
+  {
+   "name": "ASCO Post: FDA approves zanidatamab regimens in HER2-positive GEA",
+   "date": "2026.08.25",
+   "url": "https://www.ascopost.com/articles/2026/08-august/fda-approves-zanidatamab-combination-regimens-for-her2-gastric-gej-or-esophageal-cancer/"
+  },
+  {
+   "name": "ASCO Post: HERIZON-GEA-01 at ASCO GI, with KEYNOTE-811 survival for comparison",
+   "date": "2026.02.02",
+   "url": "https://ascopost.com/articles/2026/02-february/novel-her2-targeted-bispecific-benefits-outcomes-in-gastroesophageal-cancer/"
+  },
+  {
+   "name": "American Cancer Society: stomach cancer key statistics 2026",
+   "date": "2026.02.27",
+   "url": "https://www.cancer.org/cancer/types/stomach-cancer/about/key-statistics.html"
+  },
+  {
+   "name": "American Cancer Society: esophageal cancer key statistics 2026",
+   "date": "2026.01.13",
+   "url": "https://www.cancer.org/cancer/types/esophagus-cancer/about/key-statistics.html"
+  },
+  {
+   "name": "Real-world HER2 testing and treatment in first-line gastric and GEJ cancer, six countries, BMC Cancer 2023",
+   "date": "2023.02.24",
+   "url": "https://doi.org/10.1186/s12885-023-10553-7"
+  },
+  {
+   "name": "Medicare Part B payment limit for J9276 (zanidatamab-hrii, 2 mg), Q4 2026 (aggregator copy of the CMS ASP file; secondary source)",
+   "date": "2026.10.01",
+   "url": "https://payerprice.com/medicare-fee-schedule-lookup?codes=J9276"
+  },
+  {
+   "name": "HCPCS J9276: injection, zanidatamab-hrii, 2 mg (payment limits by quarter; secondary source)",
+   "date": "2026.10.01",
+   "url": "https://hcpcs.codes/j-codes/J9276/"
+  },
+  {
+   "name": "NICE TA1153: zanidatamab, list price confidential",
+   "date": "2026.01.01",
+   "url": "https://www.nice.org.uk/guidance/TA1153/chapter/2-information-about-zanidatamab"
+  },
+  {
+   "name": "Ziihera (zanidatamab-hrii) US prescribing information, DailyMed (revised Aug 2026)",
+   "date": "2026.08.24",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ZIIHERA"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05152147 (HERIZON-GEA-01)",
+   "date": "2026.11.19",
+   "url": "https://clinicaltrials.gov/study/NCT05152147"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06532006 (HLX22 Phase 3, first-line HER2-positive gastric)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06532006"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06731478 (DESTINY-Gastric05)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06731478"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06282575 (first-line HER2-positive BTC, confirmatory Phase 3)",
+   "date": "2026.11.19",
+   "url": "https://clinicaltrials.gov/study/NCT06282575"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06435429 (EmpowHER-BC-303)",
+   "date": "2026.02.10",
+   "url": "https://clinicaltrials.gov/study/NCT06435429"
+  },
+  {
+   "name": "Zymeworks release: ZW191 Phase 1 data at ESMO 2026 (syndicated copy; secondary host)",
+   "date": "2026.10.24",
+   "url": "https://www.placera.se/pressmeddelanden/zymeworks-zymeworks-presents-new-phase-1-data-for-folate-receptor-alpha-targeting-antibody-drug-conjugate-zw191-at-esmo-congress-2026-20261024"
+  },
+  {
+   "name": "Zymeworks release: ZW191 Phase 1 data at ESMO Gynaecological Cancers 2026 (BioSpace copy)",
+   "date": "2026.06.15",
+   "url": "https://www.biospace.com/press-releases/zymeworks-presents-new-phase-1-data-for-folate-receptor-alpha-targeting-adc-zw191-at-esmo-gynaecological-cancers-congress-2026"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06555744 (ZW191 Phase 1)",
+   "date": "2026.05.07",
+   "url": "https://clinicaltrials.gov/study/NCT06555744"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07164313 (ZW251 Phase 1)",
+   "date": "2026.10.05",
+   "url": "https://clinicaltrials.gov/study/NCT07164313"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07957820 (ZW209 Phase 1)",
+   "date": "2026.11.24",
+   "url": "https://clinicaltrials.gov/study/NCT07957820"
+  },
+  {
+   "name": "AbbVie Q3 2026 results (Elahere sales; BioSpace copy)",
+   "date": "2026.10.30",
+   "url": "https://biospace.com/press-releases/abbvie-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "OncLive: rinatabart sesutecan RAINFOL-02 Phase 3 in platinum-resistant ovarian cancer (secondary report)",
+   "date": "2026.10.26",
+   "url": "https://www.onclive.com/view/rinatabart-sesutecan-improves-survival-in-platinum-resistant-ovarian-cancer"
+  },
+  {
+   "name": "Targeted Oncology: rinatabart sesutecan RAINFOL-01 Part C (secondary report)",
+   "date": "2026.10.05",
+   "url": "https://www.targetedonc.com/view/rinatabart-sesutecan-shows-durable-responses-in-platinum-resistant-ovarian-cancer"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07213804 (FRAmework-01, sofetabart mipitecan)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07213804"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07218809 (TREVI-OC-01, AZD5335)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07218809"
+  },
+  {
+   "name": "PharmExec: Hansoh and Roche ADC licence terms",
+   "date": "2026.10.19",
+   "url": "https://www.pharmexec.com/view/hansoh-pharma-15-billion-collaboration-license-agreement-roche"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07164443 (KLK2-comPAS, pasritamig Phase 3)",
+   "date": "2026.11.03",
+   "url": "https://clinicaltrials.gov/study/NCT07164443"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07225946 (KLK2-PASenger, pasritamig Phase 3)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07225946"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary source)",
+   "date": "2026.11.19",
+   "url": "https://stockanalysis.com/stocks/zyme/forecast/"
+  },
+  {
+   "name": "Health Affairs Forefront: Medicare negotiation timing and the orphan exclusion (via search summary)",
+   "date": "2025.08.27",
+   "url": "https://www.healthaffairs.org/doi/full/10.1377/forefront.20250827.726892"
+  },
+  {
+   "name": "Theravance Biopharma Form 8-K: YUPELRI patent settlement with Mankind Pharma and Lifestar, licence from 23 Apr 2039 (read by the second check)",
+   "date": "2026.03.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583107/000110465926036870/tm2610626d1_8k.htm"
+  }
+ ],
+ "researchNotes": "Written on 9 Dec 2026 from three fact files compiled that day (finances; pipeline, trials and patents; market and competition) from SEC filings, Jazz's filings, Theravance's 10-K, ClinicalTrials.gov, FDA and DailyMed, and secondary reports marked as such; six web searches in this pass added only the Medicare payment limit for Ziihera. Model check (engine run on these inputs after the second check, valuation date 2026.9, commercial-stage rate 10.5%, tax 21%): first-line GEA $510M (50% of the drug value), bile-duct cancer $86M (8%), YUPELRI $340M (33%), pasritamig $62M (6%), ZW191 $24M (2%); drugs $1,022M, plus cash $274.9M, less debt $503.1M, plus other assets $255M = equity $1,049M, $13.89 per diluted share (75.51M), -51.2% against $28.49. After costs $3.99 (-86.0%); stress test $10.07 (-64.7%); stress test after costs $0.06 (-99.8%). At the 8 Dec 2026 close of $27.72 the model value is unchanged (no raise is assumed) and the gap is -49.9%. Each lender's charge is recomputed in every sensitivity below, because each is paid from the stream it holds. Profile: commercial_stage (10.5%). Zymeworks lives on approved medicines that partners sell (Ziihera, YUPELRI), as Innoviva does, but unlike Innoviva (profitable_commercial, 9%) it loses money without one-off payments and says it will not be profitable on a regular basis in the short term; at 9% the value would be $14.61. Sensitivities on the lead line (first-line GEA): peak sales at which the model equals $28.49, about $3.44B (about $3.32B at $27.72), and the value after costs, about $5.0B; the mean target of $43.29 needs about $5.77B; at half my peak ($500M) $12.11; at peaks of $2.85B and $4.85B (Jazz's $3B and $5B for the whole medicine, less the bile-duct line) $24.78 and $37.43. Royalty at 6% $11.78 and 24% $20.61 (20%, the contractual top: $18.15); at a flat 10%, the bottom tier Jazz pays today, $13.19; eight points less $11.08. One year slower to peak $13.64. Exclusivity two years shorter $13.32; with a granted patent extension to 2038.9 $14.45. The lead is approved, so the tests of approval odds, success and failure apply to the two unapproved lines: ZW191 at 25% $14.12, 5% $13.66, approval certain $16.14, failure $13.54, launch a year later $13.84; pasritamig at half and double its peak $13.53 and $14.62. Each smaller line at zero: bile-duct $13.26, YUPELRI $12.86 (its OMERS charge falls away with it), pasritamig $13.07, ZW191 $13.58. YUPELRI with generic entry in August 2031 (the first draft's date) $13.82. Debt at carrying values $11.78. Other assets at zero $10.51. Spending without stock compensation ($150M a year) gives $6.07 after costs; at $200M a year $3.47. Not counted twice: the $250M US GEA milestone is in cash only; the ex-US GEA milestones are in other assets only; the Roche upfront is in other assets only; Jazz's sales milestones ($40M weighted) are on the GEA line only; pasritamig's milestones are on its line only; a patient is counted once, because the GEA and bile-duct lines are different cancers and no line holds breast cancer; the risk that a rival beats Ziihera is in the GEA peak share, and the GEA line carries no probability below 100%. Lines left out, with what they would add: ZW251 (GPC3 ADC, on the tracker's New mechanisms list; Phase 1 since October 2025, 140 patients planned in liver cancer, squamous lung cancer and germ cell tumours, registry primary completion September 2027, no data, no GPC3 drug approved or in Phase 3 anywhere, and no liver-cancer patient counts or GPC3 prevalence in the fact files): under the rules a Phase 1 drug with no results gets a line only with a real basis for peak sales and timing, and there is none, so it has no line; its cost ($9.2M of third-party spend in nine months) is in the spending figure and its readout is a catalyst. An illustrative partnered line at the tracker's 5% starting rate for a Phase 1 cancer drug ($500M peak, 10% royalty, launch 2033, $40M of own cost to the end of Phase 1) is worth about nil (-$0.4M), $13.89 a share. Pasritamig (J&J's KLK2 x CD3 bispecific built on Zymeworks' platform; two Phase 3s in prostate cancer, primary completion 19 Nov 2027 and 18 Aug 2028 on the registry): the first draft left it without a line because the market file has no basis for its sales; the second check added one (see below and the line). ZW209 (DLL3 trispecific, licensed to Roche): not yet given to a person, so no line; its contracted payments are in other assets. ZW220, ZW327, ZW418, ZW427, ZW439, ZW1528, ZW1953 and the PD-1 x VEGF x IL-7 molecule are preclinical and go forward only with partners or outside money; ZW171 was stopped in 2025; ampreloxetine failed its Phase 3 on 3 Mar 2026 and is being wound down; ZW1572 is mentioned in no source. Ziihera in breast cancer (EmpowHER-BC-303, 550 patients, topline end 2027 or early 2028), colorectal cancer (Breakthrough designation) and first-line bile-duct cancer: the fact files give no patient numbers, rival detail or prices for these uses, so they have no line and are the main upside the model leaves out; Jazz's $3B to $5B claim presumably rests on them. Where the files disagree: the pasritamig Phase 3 date (company December 2027, registry August 2028 for the 1,203-patient trial; the registry is used); ZW191 Part 2 size (60 in May, 80 randomised in October); the Q3 buyback cost ($14.0M in the release, $12.0M in the 10-Q equity statement); the currency of the $19.71 Canadian-plan option price. Not found, and it matters: Ziihera's US list or net price (the Medicare payment limit is the stand-in); first-line HER2-positive GEA patient counts by region from a primary source; European and Japanese GEA filing dates; the royalty thresholds and sales-milestone thresholds; the share count at the price date (the 11 Nov figure is used) and fourth-quarter spending; the split of the YUPELRI $60M between the US profit share and ex-US royalties; whether Medicare selects YUPELRI in a later round; whether the Roche licence has cleared antitrust review; ZW191's ILD and eye toxicity; the stages of the BMS, GSK, Daiichi Sankyo and Merck programmes. A quick first-pass row for ZYME exists in the value screen; its inputs were not used. The 52-week range to 25 Nov 2026 was $21.52 to $31.97; later closes ranged from $27.72 (8 Dec) to $30.00 (30 Nov). Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, finances and arithmetic, and the session lead decided which changes to take. Changes: cash cut from $350.5M to $274.9M and the share counts from 69.57M and 75.84M to 69.24M and 75.51M, because the draft took the share count after the buybacks that finished the 2026 programme in November and the cash from before them ($75.6M, the $125M programme less the $49.4M used by 30 Sep); YUPELRI's loss of exclusivity moved from August 2031 to 23 Apr 2039 (2039.31), because the last challenger settled on 27 Mar 2026 with a licence from that date; the OMERS charge rebuilt from $130.7M to $262.0M on the same longer life, the lender taking 75% of the US profit share to the end of 2036 and the rest of it after that; the Royalty Pharma charge rebuilt from $200.1M to $175.8M as the payments before tax less the tax saved on the interest, at the lower peak (debt $396.1M to $503.1M in all); first-line GEA peak sales cut from $1.2B to $1.0B (the commercial reviewer's build: 55% share in place of 60%, about $420,000 a year net and about 45% added outside the US in place of 55%; range $0.6B to $1.4B); the yearly spending raised from $160M to $190M, because both reviewers found the draft relied on cost cuts the company has not quantified (the lead took $185M, the middle of the reviewers' range; my build from the Q3 10-Q and the Q4 guidance gives about $195M, above the range, so its top was used); a pasritamig line added (royalty 5%, peak $1.0B, launch mid-2029, approval 35%, next event 50%, milestones $43M), because the 10-K confirms a mid-single-digit royalty and $18.0M of development and $186.5M of sales milestones on a drug in two Phase 3 trials; the raise rebuilt in cash and kept at 0 (lowest balance about $4M at the end of 2031). Corrected: the cash and share count were from different dates; the draft said Mankind was still litigating and could launch a generic from August 2031, but all YUPELRI patent litigation is resolved; its $15.42 sensitivity for a 2039 generic date kept the OMERS cap below the lender's claim; the Royalty Pharma charge was the after-tax value of the pledged share, not what the lender is paid; the 0.76 hazard ratio for the chemotherapy-only arm was derived, not reported, and is removed; Rina-S's Phase 3 win rests on a secondary report and is marked so; the draft put Jazz's royalty at about 11%, but Jazz paid exactly 10.0% of its sales in 2025 and the third quarter of 2026; the bile-duct approval is conditional on HERIZON-BTC-302 and the confirmatory risk now sits on a catalyst at 70%; Roche pays for the ZW209 Phase 1a that Zymeworks runs, as the draft said, and nothing is charged for it. The odds reviewer downgraded long-term assets from Solid to Short-lived, as the tracker grades a royalty on a partner's drug (MNKD, HCM, INVA), and the lead took it; both kept the pipeline grade (Early signal) and the read (Not cheap on closer look). The first draft's model value was $14.84 a share (-47.9%), $6.54 after costs, $11.58 in the stress test and $3.18 in the stress test after costs; the final values are $13.89 (-51.2%), $3.99, $10.07 and $0.06. With everything the commercial reviewer proposed the record gave $14.40, $5.28 and $10.34. Not taken: a 13% royalty on Ziihera (low confidence and it raises the value; $14.24), approval of 40% and $60M of milestones on pasritamig (the drug went into Phase 3 on single-arm data and no drug of its kind is approved in this cancer; $14.05); a next-event figure of 70% on the bile-duct line (the build requires it to be at least the approval figure; no change in value); spending of $175M or $185M ($4.77 and $4.25 after costs; the build lands above them); the $140M of planned buybacks as an input (a sensitivity: $12.88, and $3.70 after costs with the $140M raise they would need); the undated ex-US GEA milestones in the cash schedule. New since the draft: EDGAR to 9 Dec 2026 shows no Form 8-K after 16 Nov, only Forms 3, 4 and 144, and no report that the Roche licence has cleared antitrust review (odds reviewer); YUPELRI is not on the list CMS published on 27 Jan 2026 (commercial reviewer). Checked again when the changes were applied: the Form 8-K of 16 Nov 2026 (about 68.7M shares at 11 Nov 2026, first 2026 programme completed); Theravance's Form 8-K of 30 Mar 2026 (Mankind settlement of 27 Mar 2026, licence from 23 Apr 2039, all pending Hatch-Waxman litigation resolved); the Q3 10-Q financing notes (both loans' rates, maturities, repayment amounts, the 75% assignment, non-recourse, carrying values, and the $26.3M and $39.0M Theravance obligations); the 10-K's J&J terms; the registry entry for NCT06282575; and Roche's licence, which has Zymeworks run the Phase 1a at Roche's expense. Not re-checked: the $75.6M spent after 30 Sep, which the 8-K does not state (it is the programme less the 10-Q's $49.4M and matches the fall in the share count); Jazz's 10.0% royalty rate; the fourth-quarter cost implied by the guidance; the Rina-S result; the CMS list; the TRELEGY threshold; and the remedies on the OMERS notes after an unpaid maturity, which the reviewer's method assumes.",
+ "valueCase": {
+  "whyCheap": "At $28.49 the market value is $1,973M on basic shares ($2,151M diluted). Against $274.9M of cash (after the $250M milestone and the buybacks completed in November) stand $597M of borrowings at carrying value and $65M of unpaid Theravance purchase obligations, so the market pays about $2,360M for everything the company owns, or about $2,105M for the drugs after the $255M of contracted payments counted separately (on the debt the record uses, $1,946M). It is not cheap on the model. The model puts the drugs at $1,022M (first-line GEA $510M, bile-duct $86M, YUPELRI $340M, pasritamig $62M, ZW191 $24M) and the shares at $13.89 per diluted share, -51% against the price. The price needs about $3.4B of peak Ziihera sales in first-line GEA, against about $1.0B modelled; the mean analyst target of $43.29 needs about $5.8B. The shares are up from the 52-week low of $21.52 after the approval in August, the Theravance purchase and the survival data in October.",
+  "marketFears": [
+   "Ziihera's slow start: about $25M in its first full year in bile-duct cancer",
+   "More side effects and discontinuations than trastuzumab, and a boxed warning for diarrhoea",
+   "HLX22 and trastuzumab deruxtecan reporting in first line in 2027 and 2028",
+   "$600M of royalty-backed borrowing, 30% of Ziihera royalties pledged and 75% of the US YUPELRI profit servicing notes",
+   "A Medicare price for YUPELRI, and $350M of notes against it that are not repaid by 2036 on the modelled sales",
+   "Losses without one-off payments and a pipeline that goes forward only with partners"
+  ],
+  "closesGap": [
+   {
+    "event": "R&D Day: ZW191 partner and pipeline plans (fixed date)",
+    "date": "2027-02-11"
+   },
+   {
+    "event": "Jazz's Q4 2026 Ziihera sales, the first full quarter of the GEA launch (estimated date)",
+    "date": "2027-02-24"
+   },
+   {
+    "event": "TRELEGY $100M milestone (guided Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "HLX22 Phase 3 in first-line HER2-positive gastric cancer (registry primary completion)",
+    "date": "2027-06-01"
+   },
+   {
+    "event": "Ziihera GEA approvals in China, the EU and Japan (my estimate)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "ZW191 licence (my estimate)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "EmpowHER-BC-303 topline in breast cancer (Jazz guidance)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Ziihera stays a $0.5B to $1B medicine: at $500M of first-line GEA sales the model value is $12.11 a share and $2.21 after costs.",
+   "Royalties stay in the bottom tier (10.0% today) because sales never reach the upper bands: at a flat 10% the value is $13.19, and at 6% $11.78.",
+   "The cost base does not fall from the third-quarter level: at $200M a year rather than $190M the value after costs is $3.47.",
+   "Buybacks of about $140M through 2028 at prices above the model value move value from remaining to departing holders: at $28.49 they take the value to $12.88, and the cash schedule then needs about $140M of new money ($3.70 after costs).",
+   "A takeover would accelerate both borrowings (OMERS with a make-whole premium of up to 5%), so a bidder pays the lenders first.",
+   "YUPELRI faces a Medicare price or an earlier generic under one of the settlements' exceptions, and the OMERS lender keeps most of its stream to 2039."
+  ],
+  "financing": "Cash was $100.5M at 30 Sep 2026; with the $250M milestone collected on 20 Oct 2026, less the $75.6M of buybacks that completed the 2026 programme by about 11 Nov (Form 8-K, 16 Nov 2026), it is $274.9M pro forma; no other fourth-quarter figure is known. No equity has been sold since 2023 apart from a $5.0M placement to a director in 2025, the at-the-market programme is unused and the company says it has no plan to issue equity. In 2026 it borrowed $600M without recourse ($250M from Royalty Pharma, $350M from OMERS), spent $532M net on Theravance and about $216M on buybacks ($140M in nine months and $75.6M after); a new $200M buyback was authorised on 16 Nov 2026, with about $140M expected through 2028. Expected inflows: the $55M Roche upfront (after clearance), the $100M TRELEGY milestone in Q1 2027, and up to $190M of ex-US GEA milestones without dates. On the record's costs ($150M a year in cash, $190M with stock compensation) and the modelled royalties kept after the lenders, cash falls to about $8M at the end of 2030 and $4M at the end of 2031 before buybacks (see the spending block): no raise is assumed, with almost no margin, and the planned buybacks would need about $140M of new money.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $1,049M, $13.89 per diluted share against $28.49, a gap of -51%; after $190M a year of costs to the end of 2031 it is $3.99 (-86%), and the stress test gives $10.07 (-65%) and $0.06 with costs (-100%). Every reading is below the price. The price equals the model value at about $3.4B of first-line GEA sales and the value after costs at about $5.0B, against about $1.0B built from patients, share, time on drug and the Medicare price; Jazz's $3B to $5B claim for the whole medicine would need breast cancer and other uses that the files give no basis to value, and the brokers' $43.29 needs about $5.8B in this use alone. The borrowings and the cost base mean that a larger Ziihera reaches shareholders only after the lenders and about $190M a year of running costs. The shares are cheap on this model only if Ziihera becomes a multi-billion-dollar medicine across several cancers, or if the company is bought on terms that also repay the lenders."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Ziihera (zanidatamab) royalties, first-line HER2-positive GEA",
+  "reason": "Ziihera has controlled proof: a 914-patient Phase 3 with a survival gain over the trastuzumab standard in both regimens (HR 0.65 with tislelizumab; a 24% lower risk of death with chemotherapy alone), US approval, NCCN preferred status and US exclusivity to about November 2036. But what Zymeworks owns is a tiered royalty of about 10% to 20% (10.0% today) on a drug its partners own, price and sell, and 30% of it is pledged until the Royalty Pharma loan is repaid; Jazz controls the launch and can end the licence on notice; rivals report in 2027 and 2028. The tracker grades a royalty on a partner's drug Short-lived (MNKD, HCM, INVA), because the asset mostly belongs to the partner. The rest does not change that: YUPELRI is a 35% US profit share protected to April 2039, most of which services the OMERS notes; pasritamig is a mid-single-digit royalty on a J&J drug in Phase 3; and the wholly owned pipeline is early and needs partners. Graded Short-lived; it would be Solid only if Zymeworks held a larger part of the economics of a long-lived drug.",
+  "exclusivityThrough": "2036",
+  "threats": [
+   "HLX22 or trastuzumab deruxtecan with chemotherapy shows a larger first-line benefit in 2027 or 2028",
+   "Ziihera sells far below its patient count, as in bile-duct cancer, keeping royalties in the bottom tier",
+   "Jazz ends or deprioritises the licence; biosimilars from about 2037"
+  ],
+  "checked": true,
+  "_checkNote": "Downgraded from Solid to Short-lived by the second check, on the odds reviewer's advice: the main earner is a 10% to 20% royalty on a drug the partners own and sell, and the tracker grades such assets Short-lived (MNKD, HCM, INVA). YUPELRI's protection now runs to April 2039 after the last challenger settled, but the OMERS lender takes most of that longer stream. The HR 0.76 in the reason was derived, not reported, and is replaced."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 190,
+  "annualBasis": "What the drug lines do not charge, at the cost base after the Theravance purchase (rebuilt by the second check; the first draft had $160M). Without one-off payments the business loses money: 2026 guidance of $337M to $351M of revenue and $176M to $190M of adjusted EBITDA includes the $250M US milestone and the $55M Roche upfront, so without them revenue is about $39M and adjusted EBITDA about -$122M (midpoints: $344M - $305M; $183M - $305M), implying about $161M of adjusted operating cost in 2026 with only one quarter of Theravance. Build from the Q3 10-Q: R&D $36.1M less stock compensation $5.9M = $30.2M, less about $3.3M of the one-off zanidatamab materials charge (third-party zanidatamab cost $4.7M in the quarter against $2.8M in the whole first half) and ZW191's $3.0M (its line charges it) = about $23.9M a quarter, about $96M a year, which includes ZW251 ($4.1M), the preclinical programmes ($5.5M) and unallocated research salaries and costs; SG&A $42.7M less stock compensation $17.2M, Theravance severance $9.0M and transaction costs $3.9M = $12.6M, with seven days of Theravance, about $50M a year; plus Theravance's remaining overhead for a full year after the $13M to $15M of savings the company expects, about $15M (my estimate; not disclosed): about $160M a year in cash. Check: the fourth-quarter guidance (revenue about $80.5M and adjusted EBITDA about $39M at the midpoints) implies about $41.5M a quarter of adjusted operating cost with a full quarter of Theravance, about $166M a year, or about $154M without ZW191's third-party cost. Stock compensation, about $40M a year: $41.4M in nine months includes $10.6M for Theravance awards settled in the acquisition, a one-off left out, which leaves $30.8M, about $41M a year. Total about $194M to $200M. The two reviewers proposed $175M (from the fourth-quarter guidance) and $180M to $190M (from the second-quarter operating loss with the royalty credit and the acquired overhead added back), and the lead took $185M; this build lands above that range, so its top, $190M ($150M in cash), is used. The first draft's $160M ($120M in cash) assumed falls in R&D and overhead that the company has not quantified: it withdrew its $300M 2026-to-2028 cost framework in the third quarter. Interest is not added: the two borrowings are entered as debt at the value of what each lender takes (debtNote), which already includes their interest, and both are serviced from the pledged streams. At $175M a year the value after costs is $4.77, at $185M $4.25, without stock compensation ($150M) $6.07, and at $200M $3.47. Present value of $190M a year to the end of 2031: $747.9M.",
+  "untilYear": 2031.9,
+  "untilBasis": "The lead medicine is already sold, so the launch-plus-two-years rule does not fit; I follow the rule the tracker uses for companies with drugs on the market. The model already credits the royalties and the YUPELRI profit, so the gap between what it credits and what the company earns stays at about the cost base as sales grow (royalties have no cost of sales to offset), and it is charged for the five years the rule allows, to 2031.9. On the modelled sales the royalties alone (about $134M at 12% of about $1.11B in 2031) approach the cash cost base about then.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Cash schedule, in cash, on the model's sales (rebuilt by the second check): stock compensation, about $40M of the $190M a year, is left out because it uses no cash, and interest income is not counted. Start: $274.9M pro forma (30 Sep cash, plus the $250M milestone collected on 20 Oct, less the $75.6M of buybacks to 11 Nov). Q4 2026: less the $65.3M of Theravance obligations and $38.7M of running cost and ZW191 development; plus the $55M Roche upfront, $6.2M of royalties and profit share kept after the two lenders, and the $32M of milestones the GEA and YUPELRI lines count at the valuation date = about $264M. 2027: +$100M TRELEGY; Ziihera royalties $20.5M less $6.2M to Royalty Pharma; YUPELRI $57.2M less $39.3M to OMERS; -$150M of costs and -$4.9M for ZW191 = about $241M. 2028: royalties $47.3M less $14.2M; YUPELRI $17.9M net; -$154.9M = about $138M. 2029: royalties $81.0M less $24.3M; $17.9M; $7.5M of pasritamig milestones weighted at 35%; -$154.9M = about $65M. 2030: royalties $112.8M less $33.8M; $17.9M; $1.3M of weighted pasritamig royalties; -$154.9M = about $8M. To 2031.9: royalties $120.3M less $36.1M; YUPELRI $16.1M net; $4.2M of weighted royalties on the two unapproved lines; $31.3M of milestones the lines count (the second half of the GEA $40M at peak and ZW191's weighted launch payment); -$135.0M; -$5.1M of tax = about $4M. Tax at 21% applies only in a year with a positive result after the lenders' interest; there is none before 2031. The lowest point is about $4M at the end of 2031, so no raise is assumed, with almost no margin: at the lead's $185M a year the low would be about $29M, and without the milestones the lines count at the engine's dates it would fall below zero. Not counted: up to $190M of ex-US GEA milestones (contracted, with no dates; counted in other assets), Roche's $40M Phase 1b milestone and third-indication payments. The expected $140M of buybacks through 2028 would take the low point to about -$136M, a raise of about $140M; they are a sensitivity, not an input ($12.88 a share, and $3.70 after costs with that raise). If a raise were needed the tracker would count the new shares at the model value per share, which is below the share price.",
+  "_checkNote": "The second check raised the yearly figure from $160M to $190M: both reviewers found the draft's figure rested on cost cuts the company has not quantified, and a build from the Q3 10-Q and the fourth-quarter guidance gives about $195M, above the lead's 175-to-190 range, so its top was used. The cash schedule was rebuilt from the corrected $274.9M without stock compensation or interest income: it reaches about $4M at the end of 2031, so the raise stays at 0 with almost no margin. The planned $140M of buybacks would need about $140M of new money and are given as a sensitivity."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "zw191-platinum-resistant-ovarian",
+  "drug": "ZW191",
+  "indication": "Platinum-resistant ovarian cancer",
+  "evidence": "Phase 1 only: confirmed responses in 64.5% at 6.4 mg/kg and 55.3% at 9.6 mg/kg in 80 heavily pretreated patients randomised between two doses, six-month progression-free survival 61%, responses in FRalpha-low as well as FRalpha-high tumours, and fewer severe events at the lower dose. No control arm, seven months of follow-up and no numerators.",
+  "vsStandard": "No comparison with a standard treatment. Across trials the response rate is above Rina-S's 45.9% in its Phase 1/2 and Elahere's in FRalpha-high patients, but Rina-S has since beaten chemotherapy in a Phase 3 regardless of FRalpha level (reported by OncLive, a secondary source), which ZW191 has not attempted.",
+  "mechanism": "Validated target (Elahere approved; Rina-S positive Phase 3, from a secondary report) and a validated payload class (topoisomerase 1 inhibitor ADCs); ZW191's own payload and its uptake in low-FRalpha cells are the differences, not a new mechanism.",
+  "path": "None set: the company will go forward only with a partner and has engaged an adviser; no FDA view on a registrational design. Fast Track in platinum-resistant ovarian cancer. A partner's Phase 3 would start about 2028 and an approval about 2031 (my estimate).",
+  "risk": "No partner, or a partner who ranks it behind its own FRalpha drug; ILD or eye toxicity not yet disclosed; four or five FRalpha drugs ahead of it.",
+  "provesIt": {
+   "event": "A licence with a partner committing to a registrational trial (my estimate 2027), after the R&D Day on 11 Feb 2027",
+   "date": "2027-09-30"
+  },
+  "_checkNote": "Kept at Early signal by the second check: Phase 1 only, randomised between two doses with no control arm, seven months of follow-up and no numerators. The odds of 45% to a partner and 15% to approval were found in line with the tracker's other Phase 1 cancer lines; Rina-S's Phase 3 win, which puts ZW191 behind it, comes from a secondary report and is now marked so."
+ }
+}

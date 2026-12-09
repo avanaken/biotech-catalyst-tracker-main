@@ -1,0 +1,863 @@
+{
+ "ticker": "CRMD",
+ "name": "CorMedix Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Parsippany, New Jersey",
+ "website": "https://cormedix.com",
+ "status": "independent",
+ "statusNote": "CorMedix signed on 8 Nov 2026 an agreement to buy substantially all of Heron Therapeutics' assets (ZYNRELEF, APONVIE, CINVANTI, SUSTOL and Heron's rights under a licence with Long Grove) for $145.0M in cash, 14,583,333 CorMedix shares and up to $55M of earn-outs, with a 5% royalty on some Heron sales above $25M in 2027 to 2029. It needs a Heron stockholder vote and antitrust clearance, has no financing condition and is expected to close in the first quarter of 2027; either side may walk away about six months after signing. A $75M first draw on a new $150M Pharmakon loan pays part of the cash. No 8-K reports a closing as of 9 Dec 2026, and Heron had filed no preliminary proxy statement for the vote by then (EDGAR filing list, 9 Dec 2026), so a closing in the first quarter is tight. CorMedix itself is not the subject of any bid, tender offer or activist filing found in its EDGAR file; it holds 19.95% of Talphera with a right to negotiate for the rest. The record is built on the company as it stands; the deal is valued separately on a copy and reported in the notes and the value case.",
+ "profile": "commercial_stage",
+ "oneLiner": "CorMedix sells DefenCath, a catheter lock that cut bloodstream infections by 71% in dialysis patients, and a group of hospital antibiotics and an antifungal bought with Melinta in 2025; DefenCath's sales fell about 80% once a temporary Medicare payment ended on 30 Jun 2026, and the company has agreed to buy Heron's anti-nausea and post-operative pain products.",
+ "whyOnList": "Researched in full on request on 9 Dec 2026; it had only a quick first-pass row, which called it a profitable company priced near its net cash. That reading rested on trailing figures: DefenCath earned $88.5M in the first quarter of 2026 under a Medicare add-on that paid its full price ($97.5M with a $9.0M one-off), and $12.2M in the third quarter without a one-off credit, after the add-on was replaced by a payment spread over every Medicare dialysis treatment. At $5.69 the market value is $453M; against free cash of $270M (after $85M set aside for rebates owed) less $272M of notes and contingent payments to Melinta's former owners, the market pays about $455M for the products. The model puts them at $236M, $2.75 a share (-52% against the price), and -$0.98 after the company's overhead; with the Heron purchase closed it is $3.12 and -$0.80. The next six months bring the first quarter at the new add-on of $8.32, its first quarterly reset, the REZZAYO prophylaxis decision and the Heron closing.",
+ "therapeuticAreas": [
+  "Infectious disease",
+  "Nephrology"
+ ],
+ "market": {
+  "price": 5.69,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 452.6,
+  "sharesBasicM": 79.538,
+  "sharesDilutedM": 84.96,
+  "sharesNote": "Basic: 79,537,626 common shares at 9 Nov 2026 (cover of the Q3 10-Q); no shares issued since were found. $5.69 x 79.538M = $452.6M. Diluted adds 503,980 common for the convertible preferred (Series E 89,623 x 5.5787 = 499,980, and Series C-3 2,000 x 2 = 4,000), 4,110,810 restricted and performance units in full (30 Sep 2026), and options by the treasury method: 4,521,821 at the end of 2025 at a weighted $4.46, less 781,000 exercised in 2026 = 3,740,821, of which 2,932,173 are bought back with the $16.7M of proceeds at $5.69, a net 808,648. Diluted = 79,537,626 + 503,980 + 808,648 + 4,110,810 = 84,961,064 (84.96M). The Q3 10-Q's own table lists only 2,035,000 options, which would give 84.59M; I take the higher count. The $150M of 4% notes due 2030 convert at about $13.47 (74.2515 shares per $1,000, 11.14M shares) and are counted as debt at principal; the company may settle conversions in cash. At the mean analyst target of $13.8 the options net 2,531,541 shares, so the diluted count is 86.68M, and 97.82M if the notes were also converted in shares (they would then leave the debt). Not counted: up to 3,000,000 shares registered for resale in case the REZZAYO approval payment to Melinta's former owners is made in stock (that payment is inside the debt figure), and the 14,583,333 shares for Heron, which are counted only in the version with the deal closed. No warrants or employee purchase plan were found.",
+  "cashUSDm": 270.15,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported: cash and equivalents of $355.15M at 30 Sep 2026, with no short-term investments (Q3 10-Q); a further $0.99M of restricted cash is left out. Pro forma: less about $85M that the 10-Q's subsequent-events note says will be held as restricted cash from the fourth quarter of 2026, matching a first letter of credit that backs volume rebates whose payment one customer has agreed to defer. Those rebates are already a liability ($97.3M of accrued volume incentive rebates inside $173.6M of accrued expenses, Note 7), earned on DefenCath sales at the old price. The tracker counts working capital in neither direction, and receivables of $76.7M are high against $48.6M of product sales in the quarter, so the rebates are not owed with nothing to set against them; I leave this one payable out of cash because it is about twice a quarter's sales and the cash behind it is to be restricted (the same effect as adding it to debt). Counted the other way, as free cash, it adds $1.00 a share to the model value ($3.75; $0.02 after costs); with the contingent payments to Melinta's former owners also charged in the lines instead of debt, $4.72 ($0.99 after costs). $355.15M - $85M = $270.15M. No financing after 30 Sep 2026; the $1.65M derivative-suit fee paid in October was covered by insurance. About two months of trading at roughly break-even cash flow passed before the price date and are not deducted, as in the other records.",
+  "debtUSDm": 272.43,
+  "debtNote": "Debt: $150.0M principal of 4.00% convertible senior notes due 1 Aug 2030 (carrying $145.4M), unsecured, about $6M a year of interest that the model does not charge. Debt-like: $122.43M fair value of the contingent payments to Melinta's former owners at 30 Sep 2026 ($23.33M current, $99.10M non-current): $20M if the REZZAYO prophylaxis label covers Candida, $2.5M each for Aspergillus and Pneumocystis, if approved by 30 Jun 2029, plus tiered royalties on REZZAYO US sales and low-single-digit royalties on MINOCIN US sales into the late 2030s. I enter the carried amount as debt and charge none of those items in the lines. This is the largest judgment in the record. The 10-Q does not split the $122.4M between the approval payment and the royalties; it values the REZZAYO royalties at an 11.0% discount rate on the company's own sales forecasts, which are several times this model's $45M peak, so the carried amount is more than the model's own sales would pay. Charging the payments in the lines would be the consistent treatment: with the approval payment weighted at 87%, about 10 points of royalty off REZZAYO's margin and 2 points off the Melinta group's, the claims would be about $80M smaller and the model value $3.72 a share (-$0.01 after costs). It is not used because the royalty tiers are not disclosed, so that figure cannot be supported at a source. Not in either: the $30M to $40M owed to Napp (Mundipharma) on the same approval, charged in the REZZAYO line. No bank debt is drawn; the Pharmakon facility (up to $150M) is undrawn until the Heron closing. Leases ($2.0M) and deferred revenue (none) are left out by the tracker's definition.",
+  "quarterlyOpexUSDm": 36.6,
+  "runwayGuidance": "Each 2026 filing says cash is sufficient to fund operations for at least twelve months (Q3 10-Q, 12 Nov 2026). 2026 guidance (12 Nov 2026): revenue $325M to $345M, adjusted EBITDA $130M to $140M and cash operating cost $140M to $145M, all including the first half at the old payment. The 2027 DefenCath guidance of $100M to $140M was suspended on 12 Nov 2026; new guidance is due in early 2027. Operating cash flow was +$218.3M in the nine months to 30 Sep 2026 (+$89.7M in Q3, mostly collections of first-half receivables). A $75M buyback authorised to the end of 2027 has $57.5M left; none was bought in Q3.",
+  "ltmRevenueUSDm": 412.5,
+  "consensusPriceTargetUSD": 13.8,
+  "analystRatingSummary": "5 analysts, consensus Buy (stockanalysis.com, updated 13 Nov 2026; secondary): mean target $13.8, median $13, range $12 to $17. Latest named targets: Oppenheimer $13 (cut from $15, 13 Nov 2026), H.C. Wainwright $13 (13 Nov), Needham $14 (raised from $12, 10 Nov), RBC $14 (cut from $15, 10 Nov), Leerink $16 (20 Oct). The five listed targets average $14.0, so the page's summary may include older targets. 2026 revenue consensus $336.8M; estimates for 2027 and later are behind a paywall."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Not valued: the 19.95% stake in Talphera (9,090,909 shares bought for $5.0M in September 2025; its fair value at 30 Sep 2026 was not found) and the right to negotiate for the rest of it; ex-US licence income on Melinta products (contract revenue, about $10.6M a year at the Q3 rate) and BARDA grant income (about $13.0M a year), which are set against the costs in the spending block rather than valued as assets; the remaining BARDA options (up to $97.1M more, to 2034), which pay for paediatric work as it is done. Tax: federal losses of $557.8M and state losses of $636.6M at 31 Dec 2025 ($91.5M of the federal losses expire from 2026 to 2037; Melinta's pre-merger losses are limited by a 2025 ownership change) and a $3.4M tax credit; the company was a cash taxpayer in 2026 on the first-half profits. The tracker taxes every drug's profit at 21% and does not value tax losses, as in the RIGL and ZVRA records, so this is unvalued upside.",
+ "thesis": {
+  "bull": [
+   "DefenCath is the only approved catheter lock with an antimicrobial in the US; in a randomized trial of 806 patients it cut catheter bloodstream infections by 71% against heparin (2.3% against 8.0%), and the company knows of no competing lock in development.",
+   "The Medicare add-on for DefenCath rises from $2.37 to $8.32 a treatment in the first quarter of 2027 and runs to 30 Jun 2029; customers kept using the drug through the second half of 2026 at the lower price, and the company expects every 2027 quarter above $2.37 and the year's average at least twice that.",
+   "The Melinta products bring about $125M a year of hospital sales on an existing sales force, with MINOCIN's patents upheld against one generic through 2031 and REZZAYO protected to 2035 to 2038.",
+   "REZZAYO met its Phase 3 goal against the standard azole and co-trimoxazole regimen as once-weekly prophylaxis after stem-cell transplant, with fewer side effects leading to dose changes (31% against 48%), and is under priority review with a decision in the first quarter of 2027.",
+   "The Heron purchase would add about $150M of trailing sales for $145M of cash and shares worth about $83M at $5.69, with $45M to $60M of cost savings targeted, and no new equity beyond the shares paid to Heron."
+  ],
+  "bear": [
+   "The add-on is the product's real payer and it now works against it: it is spread over every Medicare dialysis treatment, reset each quarter from the drug's latest price, and pays back only 65% of what Medicare spending on the drug was, so a lower price today lowers the payment about three quarters later. A large dialysis chain (DaVita, on its own call) expects it to fall sharply in the second quarter of 2027 and stay down, and it ends altogether on 30 Jun 2029.",
+   "DefenCath fell from $88.5M in the first quarter of 2026 to $12.2M in the third, both without one-off credits; three customers were 79% of 2025 revenue, a pilot with a further large chain brought no repeat orders, and the 2027 guidance was withdrawn.",
+   "On the new level of sales the company roughly breaks even before amortisation (third-quarter operating loss $6.6M after $10.3M of amortisation), and against $270M of free cash it owes $150M of notes in 2030 and $122M of contingent payments to Melinta's former owners.",
+   "The Melinta products lose protection over 2027 to 2032 (VABOMERE's regulatory exclusivity ends in August 2027, MINOCIN's patents in 2031 to 2032 with a second generic challenger still in court, oritavancin already faces a generic rival class drug, TOPROL-XL has had generics since 2007).",
+   "The Heron products face a rival aprepitant emulsion approved in June 2026 after Heron lost at trial, settled generic entry from 1 Jun 2032, and a product (SUSTOL) Heron stopped distributing on 30 Sep 2026; CINVANTI's sales were down 16% in nine months.",
+   "Unit sales by product, DefenCath's net price and the volume of use are not disclosed, so the DefenCath line rests on a derivation from the payment formula."
+  ],
+  "keyDebate": "Does DefenCath keep meaningful sales once its Medicare payment tracks its own falling price and then ends in mid-2029, or does it follow the pattern of a drug whose sales depended on a temporary add-on? The model takes a short lift in 2027 and about $10M a year from 2031; the market value needs about $140M a year from 2031, and the mean analyst target about $499M."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026 (management hope, not guidance)",
+   "certainty": "estimated",
+   "event": "Separate payment for DefenCath from the largest Medicare Advantage plans (the company said on 12 Nov 2026 the framework was largely final and it was cautiously optimistic of a deal before the end of 2026)",
+   "assetId": "defencath-hemodialysis-crbsi",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Signed agreements with named large Medicare Advantage plans that pay for DefenCath outside the dialysis bundle, with a stated number of covered patients.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026120016/ea031221101ex99-1.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-01-01",
+   "dateLabel": "1 Jan 2027 (fixed by the CY2027 rule)",
+   "certainty": "fixed",
+   "event": "DefenCath post-TDAPA add-on rises from $2.37 to $8.32 per Medicare dialysis treatment for the first quarter of 2027, and becomes a quarterly recalculation",
+   "assetId": "defencath-hemodialysis-crbsi",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "Dialysis customers raise their net price paid towards the higher add-on without cutting use; the first quarter's DefenCath sales well above the third quarter's $12.2M.",
+   "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-10-30/html/2026-22194.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided; exact date not disclosed)",
+   "certainty": "guided",
+   "event": "FDA decision on REZZAYO for prophylaxis of invasive fungal disease in adults undergoing allogeneic stem-cell transplant (priority review); approval triggers $30M to $40M owed to Napp and $20M to $25M to Melinta's former owners",
+   "assetId": "rezzayo-prophylaxis-allo-hct",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 87,
+   "winLooksLike": "Approval with Candida, Aspergillus and Pneumocystis in the label, dosing to 90 days, and no new restriction on the number of weekly doses.",
+   "sourceUrl": "https://cormedix.com/cormedix-announces-fda-acceptance-for-priority-review-of-supplemental-nda-for-rezzayo-rezafungin-for-prophylaxis-of-invasive-fungal-diseases/"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-05-08",
+   "dateLabel": "Q1 2027 (guided); either side may terminate about 8 May 2027",
+   "certainty": "guided",
+   "event": "Closing of the Heron asset purchase: $145.0M cash, 14,583,333 shares and a $75M Pharmakon loan draw; needs a Heron stockholder vote (meeting date not set; no preliminary proxy filed by 9 Dec 2026) and antitrust clearance",
+   "assetId": "",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Closing in the first quarter with the cash adjustment near zero and an update on the Azurity appeal and on the cost savings.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026117213/ea0311423-8k_cormedix.htm"
+  },
+  {
+   "date": "2027-03-05",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Early March 2027 (my estimate from the 5 Mar 2026 date of last year's results)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and call: new 2027 DefenCath guidance (promised for early 2027) and the decision on the home parenteral nutrition trial (promised before this call)",
+   "assetId": "defencath-hemodialysis-crbsi",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "2027 DefenCath guidance near or above the withdrawn $100M to $140M, a stated volume of use, and a parenteral nutrition path agreed with the FDA that does not need years more enrolment.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026120016/ea031221101ex99-1.htm"
+  },
+  {
+   "date": "2027-03-20",
+   "windowEnd": "2027-04-01",
+   "dateLabel": "Late March 2027 (my estimate); effective 1 Apr 2027",
+   "certainty": "estimated",
+   "event": "CMS sets the DefenCath add-on for the second quarter of 2027, the first recalculation on the price after the add-on fell (the company expects a fall from $8.32 but above $2.37; a large dialysis chain, DaVita, expects a sharp fall that stays)",
+   "assetId": "defencath-hemodialysis-crbsi",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "An add-on above $2.37 for the second quarter, which would show the payment can hold up on post-July 2026 prices.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026114665/ea031044501ex99-1.htm"
+  },
+  {
+   "date": "2027-05-12",
+   "windowEnd": "2027-05-20",
+   "dateLabel": "Mid-May 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "First-quarter 2027 results: the first quarter of DefenCath sales at the $8.32 add-on",
+   "assetId": "defencath-hemodialysis-crbsi",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "DefenCath sales of $35M or more in the quarter with use held, and repeat orders from the large chain that ran a pilot.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000063/crmd_q32026earningspr.htm"
+  },
+  {
+   "date": "2027-06-20",
+   "windowEnd": "2027-07-01",
+   "dateLabel": "Late June 2027 (my estimate); effective 1 Jul 2027",
+   "certainty": "estimated",
+   "event": "CMS sets the DefenCath add-on for the third quarter of 2027, recalculated on the first-quarter 2027 price (the company expects a rise in the third and/or fourth quarter)",
+   "assetId": "defencath-hemodialysis-crbsi",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "An add-on near or above $5, which with use held would keep yearly DefenCath sales above $60M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026114665/ea031044501ex99-1.htm"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "August 2027 (fixed: end of regulatory exclusivity)",
+   "certainty": "fixed",
+   "event": "VABOMERE's regulatory exclusivity (new chemical entity plus GAIN) ends; the vaborbactam compound patent runs to 2031",
+   "assetId": "melinta-hospital-anti-infectives",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "No generic filing or challenge to the 2031 compound patent disclosed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026023889/ea0278169-10k_cormedix.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (guided)",
+   "certainty": "guided",
+   "event": "US promotion of REZZAYO for transplant prophylaxis begins, if approved",
+   "assetId": "rezzayo-prophylaxis-allo-hct",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Formulary listing at the largest US transplant centres and first prophylaxis sales reported separately.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000063/crmd_q32026earningspr.htm"
+  },
+  {
+   "date": "2027-09-20",
+   "windowEnd": "2027-10-01",
+   "dateLabel": "Late September 2027 (my estimate); effective 1 Oct 2027",
+   "certainty": "estimated",
+   "event": "CMS sets the DefenCath add-on for the fourth quarter of 2027",
+   "assetId": "defencath-hemodialysis-crbsi",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "A 2027 average add-on of at least $4.74, twice the $2.37 of late 2026, as the company expects.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026114665/ea031044501ex99-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated; argued 3 Nov 2026)",
+   "certainty": "estimated",
+   "event": "Federal Circuit decision in Heron v. Fresenius Kabi on CINVANTI's 2035 patents (a ruling for Heron keeps the Fresenius generic out to 18 Sep 2035); the separate appeal against Azurity is briefed",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "The 2035 patents upheld, and in the Azurity appeal a ruling that sends infringement back for trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/818033/000119312526452759/hrtx-20260930.htm"
+  },
+  {
+   "date": "2028-01-01",
+   "windowEnd": "2028-01-01",
+   "dateLabel": "1 Jan 2028 (fixed by rule; annual reassessment)",
+   "certainty": "fixed",
+   "event": "Annual reassessment of the DefenCath add-on under the ESRD rule for 2028; the add-on period ends on 30 Jun 2029",
+   "assetId": "defencath-hemodialysis-crbsi",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "An add-on that holds above $2.37 into 2028, with use maintained.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026023889/ea0278169-10k_cormedix.htm"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Early 2028 (registry primary completion, January 2028; company: completion in 2028)",
+   "certainty": "estimated",
+   "event": "Primary completion of the Phase 3 trial of DefenCath in home parenteral nutrition (200 planned; enrolment behind plan; may be replaced by another route to approval)",
+   "assetId": "",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Enrolment complete and a readout on the original 12-month infection endpoint, or an FDA-agreed alternative.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06822426"
+  }
+ ],
+ "assets": [
+  {
+   "id": "defencath-hemodialysis-crbsi",
+   "drug": "taurolidine and heparin catheter lock solution",
+   "brand": "DefenCath",
+   "codes": "Neutrolin (former name)",
+   "indication": "Reducing catheter-related bloodstream infections in adults with kidney failure on chronic haemodialysis through a central venous catheter",
+   "modality": "small molecule",
+   "target": "Bacterial and fungal cell walls (taurolidine); clotting (heparin)",
+   "mechanism": "A solution left in the catheter between dialysis sessions. Taurolidine, derived from the amino acid taurine, releases groups that bind to and damage the walls of bacteria and fungi, so microbes cannot colonise the catheter; heparin keeps it from clotting. No antibiotic resistance has been described for it. No approved US product of this kind existed before it.",
+   "stage": "Approved",
+   "stageDetail": "Approved 15 Nov 2023 (limited-population pathway); launched in hospitals in April 2024 and in outpatient dialysis in July 2024 under a Medicare add-on (TDAPA) that paid its average sales price on top of the dialysis bundle from 1 Jul 2024 to 30 Jun 2026. Since 1 Jul 2026 a post-TDAPA add-on spread over every Medicare dialysis treatment replaces it: $2.37 in the second half of 2026, $8.32 in the first quarter of 2027, recalculated each quarter and reassessed each January, ending 30 Jun 2029. Hospital new-technology payment ended 14 Nov 2026. A Phase 4 paediatric study required by the FDA (NCT06714864) is recruiting.",
+   "designations": "Qualified infectious disease product (January 2015), which gives five extra years of exclusivity (GAIN), to 15 Nov 2033.",
+   "rights": "Wholly owned; the ND Partners licence was fully paid in May 2025 and becomes royalty-free on expiry. Made by contract manufacturers (Rovi; Siegfried Hameln qualified as a second site), with one approved source for each active ingredient.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Sold by CorMedix in the US only, no royalties owed. My estimate of cost per use: cost of sales was 4% of DefenCath sales in the first half of 2025 at the add-on's full price, and the net price has since fallen to about a sixth (sales down 82% from the second quarter to the third with use largely held), so cost of goods is about 25% of sales at the third-quarter price and about 50% at the long-run price modelled. Account management and distribution for a few dialysis chains: about $10M a year (my estimate; the company reports one selling line for both businesses). That gives about 55% in 2027 and about 20% from 2031 on about $10M of sales; 40% weights the two by where the present value lies. The INVA record uses 42% to 50% for wholly owned hospital anti-infectives at scale; this product's price is now set by the payment rule, not by the company.",
+   "peakSalesUSDm": 10,
+   "peakSalesBasis": "Not a peak: the long-run yearly sales after the add-on ends (2031 on), with the engine gliding in a straight line from today's $48.8M (the third quarter's $17.2M less the $5.0M one-off credit, x4) to it over 2027 to 2030. Derived from the payment formula, not from the withdrawn guidance. (1) The formula: the add-on equals Medicare spending on the drug (the latest full year of use at the most recent quarter's average sales price) divided by all Medicare dialysis treatments, times 0.65 and small adjusters, and is paid on every treatment whether or not the drug is used (CY2027 rule). The rule counts 29.34M paid treatments in the 15 months to June 2026, about 23.5M a year, but its own estimate of about $290M for all such add-on payments in 2027 implies about 31M a year, so the derived figures are ranges: 23.5M to 31M treatments a year, and Medicare spending on the drug at the TDAPA-era price of about $300M to $385M a year ($8.32 x treatments / 0.65), against $343.6M of DefenCath sales in the year to June 2026, more than 90% of it Medicare fee-for-service. (2) The net price: at $2.37 the add-on pool was $13.9M to $18.4M a quarter and DefenCath sold $12.2M without the one-off, so customers as a whole paid about 0.65 to 0.8 of the Medicare pool; use was largely held and the price took the cut (12 Nov 2026 call). The fourth quarter implied by the $325M to $345M guidance is $41M to $61M of total revenue against about $37M from the rest of the business, so DefenCath about $4M to $24M, midpoint about $14M, in line with management's 'a notch up'. (3) The path, if customers keep paying about that share of the pool and the price feeds the add-on about three quarters later (the rule's first-quarter 2027 figure used the price file of the fourth quarter of 2026, which reflects sales in the second quarter of 2026 at the old price): first quarter 2027 at $8.32 gives about $43M; the second and third quarters, on prices of the second half of 2026, about $1.2 to $1.5 (the company expects above $2.37; DaVita expects a sharp fall), about $8M each; the fourth, on the first-quarter 2027 price, about $4.3, about $23M. That is about $77M to $78M in 2027, about $19M to $21M in 2028 and a few million in the first half of 2029, because each reset pays back about half of the one before (0.65 times the share of the pool customers pay). The path does not depend on the treatment count: it is calibrated on sales per dollar of add-on. Only if customers paid more than 1.5 times the pool would the payment hold, and the pool already gives part of the money to facilities that do not use the drug. (4) After 30 Jun 2029 no separate payment is found in the files: dialysis providers would pay from their own bundle for a benefit (fewer hospital stays) that falls mostly on Medicare and Medicare Advantage plans. My base case is about $10M a year from 2031 (high-risk patients, Medicare Advantage contracts, hospitals and children). The engine's straight-line path (about $41M, $34M, $27M and $19M in 2027 to 2030) adds to about the same as mine ($78M, $21M, about $8M and $10M), later in time. Low case $3M a year from 2031, with 2027 near $45M: DaVita's view holds and the drug follows KORSUVA, the other dialysis drug that lost its add-on; Cara's collaborative revenue from it fell from $10.6M in the first nine months of 2023 to $2.1M in the same months of 2024 after its TDAPA ended on 31 Mar 2024 (Cara 10-Q). The low case rests on that partner revenue only: the seller's own US sales of KORSUVA were not found (the larger fall reported in the market file was seen only in a search summary and is not used). Against the low case: on 2 Nov 2026 (Form 8-K) the company said the payment stays above $2.37 in every quarter of 2027 and averages more than twice that. My base case is close to the view of the customer that is cutting its use, not the middle of the range. The commercial checker's own paths (low $60M, $10M and $3M in 2027 to 2029, then nothing; base $90M, $30M, $15M, then $10M a year; high $130M, $70M, $40M, then $25M) have present values of about $31M, $57M and $96M against $46M for the engine's line by his sum, $2.58, $2.88 and $3.34 a share. High case $45M a year from 2031, with 2027 near $100M: the company's view of a 2027 average add-on of at least $4.74 holds, customers keep paying close to the pool through mid-2029, and Medicare Advantage plans pay separately. What would move me: the second-quarter 2027 add-on (late March 2027), the first quarter's DefenCath sales (May 2027), a Medicare Advantage agreement, reorders from the chain that ran the pilot, or any CMS change to the 0.65 factor or to what happens after June 2029. No sales outside the US are added: there is no filing outside the US. Not valued: the use in patients fed through a central line at home, in Phase 3 with no line; it may be paid outside the dialysis bundle, but no sourced patient or price figure was found; its research cost is in the spending block. Published figures: no DefenCath estimate by an analyst was found; the withdrawn company estimate was $100M to $140M for 2027.",
+   "currentAnnualSalesUSDm": 48.8,
+   "launchYear": 2024.25,
+   "yearsToPeak": 7,
+   "loeYear": 2042.29,
+   "loeBasis": "The tracker's convention takes the later of regulatory exclusivity and the listed patents. Regulatory exclusivity: new chemical entity to 15 Nov 2028 plus GAIN to 15 Nov 2033, perhaps six months more for the paediatric study. Patent: US 11,738,120 on the lock solution expires 15 Apr 2042 (2042.29), with a second patent the company says supports protection through 2042; no generic filing or challenge has been disclosed. The date matters little here because the modelled sales after 2031 are small. Medicare could select a small molecule for negotiation from about 2030 and set a price from about 2032, before the patent ends, but DefenCath is paid inside the dialysis bundle with little separate Part B or D spending, so selection looks remote (KFF; my inference). With exclusivity two years shorter for every line the model value is $2.02 a share.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in November 2023 for this use; 100%. The paediatric study is a post-marketing requirement, and the home parenteral nutrition use has no line (see the research notes).",
+   "keyTrial": "LOCK-IT-100 (NCT02651428): randomized, double-blind, 806 adults on haemodialysis through a catheter randomised (label; the paper reports 795 analysed at 70 US sites), DefenCath against heparin lock; primary endpoint time to catheter-related bloodstream infection; stopped early for efficacy.",
+   "efficacy": "Infections 9 of 397 (2.3%) against 32 of 398 (8.0%); 0.13 against 0.46 per 1,000 catheter-days; risk reduction 71% (95% CI 38% to 86%), p=0.0006 (label). No difference in catheter removal or loss of patency. A company-sponsored retrospective real-world study (December 2025) reported 70% fewer yearly hospital stays for these infections.",
+   "safety": "Deaths 18 of 397 against 21 of 398 (5% in both arms). Heparin-induced thrombocytopenia 0.3% and hypersensitivity 0.5%, from the heparin. Adverse reactions in 2% or more: catheter malfunction, bleeding, nausea, vomiting, dizziness, chest pain, low platelets.",
+   "evidenceGaps": "Not disclosed: units sold, net price per vial, share of catheter patients treated, sales by customer, and the average sales price reported to CMS. No CMS statement on what replaces the add-on after 30 Jun 2029 was found in the files. The KORSUVA sales history after its add-on ended was not confirmed at a primary source (only Cara's collaborative revenue).",
+   "nextCatalyst": "The second-quarter 2027 add-on (set about late March 2027), 2027 guidance at the fourth-quarter call (early March 2027), and first-quarter 2027 sales (May 2027).",
+   "competition": "No other approved or late-stage antimicrobial catheter lock in the US (10-K). The standard is a heparin lock, with antimicrobial catheter caps and compounded antibiotic locks in some clinics. Taurolidine-citrate locks are in routine use outside the US. The real constraint is the payment: the add-on is paid on every treatment, so facilities that do not use the drug receive it too, and it pays back 65% of spending.",
+   "categoryName": "Catheter-related bloodstream infection prevention in haemodialysis",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Heparin lock (standard), antimicrobial catheter caps, compounded antibiotic locks, taurolidine-citrate locks (outside the US).",
+   "risks": [
+    "The quarterly add-on spirals down on the post-July 2026 price, as a large dialysis chain (DaVita) expects, and ends in June 2029",
+    "One of three customers that made up 79% of 2025 revenue stops or cuts use",
+    "No separate payment after June 2029 and no Medicare Advantage agreement",
+    "A single approved source for each active ingredient"
+   ],
+   "sources": [
+    {
+     "name": "CorMedix 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000067/crmd-20260930.htm"
+    },
+    {
+     "name": "CorMedix Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000063/crmd_q32026earningspr.htm"
+    },
+    {
+     "name": "CorMedix Q3 2026 call transcript (8-K exhibit filed 16 Nov 2026)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026120016/ea031221101ex99-1.htm"
+    },
+    {
+     "name": "CorMedix business update on the CY2027 dialysis payment rule (8-K exhibit)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026114665/ea031044501ex99-1.htm"
+    },
+    {
+     "name": "CMS CY2027 ESRD PPS final rule, Federal Register (CMS-1846-F)",
+     "date": "2026.10.30",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-30/html/2026-22194.htm"
+    },
+    {
+     "name": "CMS fact sheet: CY2027 ESRD PPS final rule",
+     "date": "2026.10.28",
+     "url": "https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-end-stage-renal-disease-esrd-prospective-payment-system-final-rule-cms-1846-f"
+    },
+    {
+     "name": "CorMedix 10-K for 2025",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026023889/ea0278169-10k_cormedix.htm"
+    },
+    {
+     "name": "DaVita Q3 2026 call transcript (Earnings Whispers; secondary source)",
+     "date": "2026.10.29",
+     "url": "https://www.earningswhispers.com/transcript/DVA/Q32026"
+    },
+    {
+     "name": "CorMedix Q1 2026 call transcript (Motley Fool; secondary source)",
+     "date": "2026.05.14",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/05/14/cormedix-crmd-q1-2026-earnings-transcript/"
+    },
+    {
+     "name": "DefenCath US prescribing information (DailyMed)",
+     "date": "2026.11.13",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13b3a61e-5a4b-4afb-8fa1-d76ebdb344d6"
+    },
+    {
+     "name": "Agarwal et al., LOCK-IT-100 trial of taurolidine/heparin lock, CJASN",
+     "date": "2023.11.01",
+     "url": "https://doi.org/10.2215/CJN.0000000000000278"
+    },
+    {
+     "name": "CorMedix preliminary 2025 results and 2026 guidance (8-K exhibit)",
+     "date": "2026.01.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026002350/ea027214901ex99-1_cormedix.htm"
+    },
+    {
+     "name": "Cara Therapeutics 10-Q for the quarter ended 30 Sep 2024 (KORSUVA collaborative revenue)",
+     "date": "2024.11.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1346830/000155837024015713/cara-20240930x10q.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06714864 (DefenCath paediatric haemodialysis)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06714864"
+    },
+    {
+     "name": "KFF: key facts about Medicare drug price negotiation",
+     "date": "2026.03.11",
+     "url": "https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/"
+    }
+   ]
+  },
+  {
+   "id": "melinta-hospital-anti-infectives",
+   "drug": "REZZAYO (treatment), MINOCIN IV, VABOMERE, ORBACTIV, KIMYRSA, BAXDELA, TOPROL-XL",
+   "brand": "Melinta portfolio",
+   "codes": "rezafungin, minocycline, meropenem-vaborbactam, oritavancin, delafloxacin, metoprolol succinate",
+   "indication": "Hospital infections (candidemia, carbapenem-resistant and other serious bacterial infections, skin infections) and, for TOPROL-XL, hypertension",
+   "modality": "small molecule",
+   "target": "Various (fungal glucan synthase, bacterial ribosome, cell wall and DNA gyrase; beta-1 receptor)",
+   "mechanism": "A group of marketed hospital anti-infectives and one heart drug, bought with Melinta Therapeutics (closed 29 Aug 2025) and sold by one hospital sales force; product-level sales are not disclosed.",
+   "stage": "Approved",
+   "stageDetail": "All marketed: VABOMERE (2017), ORBACTIV (2014) and KIMYRSA (2021), BAXDELA, MINOCIN IV (2015), REZZAYO for candidemia (March 2023) and TOPROL-XL (generics since 2007). Paediatric studies of VABOMERE and BAXDELA are paid for in part by BARDA (up to $144.6M to 2034).",
+   "designations": "REZZAYO: new chemical entity plus GAIN to 2033 and orphan exclusivity to 2035 for the treatment use. VABOMERE: new chemical entity plus GAIN to August 2027.",
+   "rights": "US rights. Owed: royalties to AstraZeneca on TOPROL-XL, to Wakunaga and Ligand (CyDex) on BAXDELA, net-sales royalties to Napp (Mundipharma) on REZZAYO (low double digits to mid-teens per the original licence), and to Melinta's former owners tiered REZZAYO and low-single-digit MINOCIN royalties (counted in debt, not here). Outside the US, Melinta's partners pay royalties and milestones (contract revenue, set against costs in the spending block). VABOMERE active ingredient purchase commitment $13.7M through 2027.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "My estimate from the Q3 2026 10-Q: total cost of sales $14.2M; with DefenCath's share about $4.4M (about 25% of its $17.2M, see that line), the Melinta products' cost of sales is about $9.8M, 31% of their $31.4M. Selling cost: about $8M of the $11.7M quarterly selling line, 25% (my split; the company reports one line). 100 - 31 - 25 = 44, less about 4 points of royalties to AstraZeneca, Wakunaga, CyDex and Napp = 40. The royalty allowance is uncertain both ways. It may be too low: AstraZeneca's release of 4 Oct 2016 on selling the US rights to TOPROL-XL gave a mid-teens royalty, and the product with its authorised generic sold $89M in 2015, so it may be a large part of the group; whether that royalty still applies is not confirmed. It may be too high: if royalties sit inside cost of sales, the 4 points are counted twice, and the 10-Q does not say which. At 36% the model value is $2.56 a share, at 44% $2.94. Amortisation of acquired rights ($41.2M a year) is left out as non-cash. INVA's hospital anti-infectives carry 42% to 50% with no comparable royalties; Melinta's 2025 cost-of-sales line also held inventory written up at the acquisition, which I have not tried to strip out.",
+   "peakSalesUSDm": 125,
+   "peakSalesBasis": "Not a launch: about today's run rate, held. Product sales of the group were $32.8M, $24.4M, $28.2M and $31.4M in the four quarters to 30 Sep 2026, $116.8M in all; the third quarter x4 is $125.8M, the best quarter of 2026. Melinta's revenue was about $120M in 2024 (company, 7 Aug 2025). Management said on 12 Nov 2026 that VABOMERE and MINOCIN grow in low single digits, TOPROL-XL and BAXDELA are flat, and ORBACTIV and KIMYRSA fell after a generic of the rival dalbavancin launched. I take $125M from 2027 to the loss of exclusivity, cut from the first draft's $130M by the second check: the draft added growth to the best quarter, and the products' own description gives no net growth. Range: $110M ($2.53 a share) to $130M ($2.83). US only; ex-US licence income is not in this figure. REZZAYO's treatment sales are inside this group; the prophylaxis use is a separate line and counts only new transplant patients.",
+   "currentAnnualSalesUSDm": 125.8,
+   "launchYear": 2017,
+   "yearsToPeak": 6,
+   "loeYear": 2031.5,
+   "loeBasis": "A blended date for a group whose product shares are not disclosed: MINOCIN's treatment patents expire between May 2031 and October 2032 and were upheld against Nexus, with Gland's challenge to all four listed patents still in court; VABOMERE's regulatory exclusivity ends in August 2027 but its compound patent runs to 2031; ORBACTIV and KIMYRSA have method patents to 2029 and 2030 (a purity patent to 2035); BAXDELA's patents run between 2026 and 2034; REZZAYO is protected to 2035 to 2038; TOPROL-XL has had generics since 2007. I use mid-2031, between the VABOMERE compound patent and MINOCIN's earliest treatment patent. The engine's small-molecule erosion (60% gone in the first year) is harsh for a group whose parts lose protection at different times, and kind to the parts already exposed. The blend is harsh on TOPROL-XL, which has had copies since 2007 and has no cliff, and kind to ORBACTIV and KIMYRSA. The group's protection a year later gives $3.01 a share, two years shorter $2.15; two years shorter for every line, $2.02.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed products; 100%.",
+   "keyTrial": "Not applicable: marketed products. BARDA-funded paediatric studies: VABOMERE Phase 2 in complicated urinary infection (NCT06672978, 66 patients, primary completion January 2027) and a BAXDELA Phase 1 started 3 Nov 2026.",
+   "efficacy": "Not applicable.",
+   "safety": "BAXDELA carries the fluoroquinolone boxed warning (tendon rupture, neuropathy, central nervous system effects, myasthenia gravis).",
+   "evidenceGaps": "Sales by product are not disclosed in any filing, release or call read, so the group's protection date and erosion are blended guesses. Melinta's ex-US licensees and their remaining milestones were not found. The trial date in the Gland case is not known.",
+   "nextCatalyst": "VABOMERE's regulatory exclusivity ends in August 2027; the Gland case on MINOCIN has no date.",
+   "competition": "Generic carbapenems, vancomycin, daptomycin and linezolid dominate hospital use; dalbavancin's generic has cut oritavancin sales; generic metoprolol succinate competes with TOPROL-XL. The INVA record's hospital anti-infectives (Xacduro, Giapreza, Zevtera, Xerava) compete for the same hospital formularies.",
+   "categoryName": "Hospital anti-infectives",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Generic meropenem, vancomycin, daptomycin, linezolid; dalbavancin (generic); Xacduro, Zevtera and Xerava (Innoviva); caspofungin and micafungin (generic echinocandins).",
+   "risks": [
+    "A generic challenge to VABOMERE once its regulatory exclusivity ends in August 2027",
+    "Gland wins its challenge to MINOCIN's four listed patents",
+    "Further loss of oritavancin share to generic dalbavancin"
+   ],
+   "sources": [
+    {
+     "name": "CorMedix 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000067/crmd-20260930.htm"
+    },
+    {
+     "name": "CorMedix Q3 2026 call transcript (8-K exhibit filed 16 Nov 2026)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026120016/ea031221101ex99-1.htm"
+    },
+    {
+     "name": "CorMedix 10-K for 2025",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026023889/ea0278169-10k_cormedix.htm"
+    },
+    {
+     "name": "CorMedix release: Federal Circuit affirms MINOCIN patent judgment (8-K exhibit)",
+     "date": "2026.06.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026066061/ea029389501ex99-1.htm"
+    },
+    {
+     "name": "CorMedix Melinta acquisition presentation release (8-K exhibit)",
+     "date": "2025.08.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390025072814/ea025204301ex99-2_cormedix.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06672978 (VABOMERE paediatric cUTI)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06672978"
+    },
+    {
+     "name": "Cidara and Melinta release: US licence of rezafungin (royalty range)",
+     "date": "2022.07.27",
+     "url": "https://www.businesswire.com/news/home/20220727005505/en"
+    }
+   ]
+  },
+  {
+   "id": "rezzayo-prophylaxis-allo-hct",
+   "drug": "rezafungin",
+   "brand": "REZZAYO",
+   "codes": "CD101",
+   "indication": "Prophylaxis of invasive fungal disease caused by Candida, Aspergillus and Pneumocystis in adults undergoing allogeneic blood and marrow transplant",
+   "modality": "small molecule",
+   "target": "Fungal 1,3-beta-D-glucan synthase",
+   "mechanism": "An echinocandin, the class that blocks the enzyme fungi use to build their cell wall, made stable enough to be given once a week by infusion. As prophylaxis it would replace a daily azole (fluconazole or posaconazole) and daily co-trimoxazole for Pneumocystis with one weekly drug that does not inhibit the liver enzymes that clear transplant drugs.",
+   "stage": "Filed",
+   "stageDetail": "Supplemental NDA submitted by Mundipharma (the NDA holder) and accepted with priority review on 19 Oct 2026; FDA action due in the first quarter of 2027 (day not disclosed). US promotion would start in the second half of 2027. Mundipharma has also submitted to the EMA; CorMedix holds only US rights. Mundipharma must transfer the US NDA to CorMedix 30 days after approval or by 30 Jun 2028.",
+   "designations": "None found for the prophylaxis use; the treatment use carries GAIN and orphan exclusivity.",
+   "rights": "Exclusive US licence (Melinta from Cidara, July 2022; Cidara sold the drug to Mundipharma in April 2024). Owed to Napp (Mundipharma): $30M to $40M on approval of this use, sales milestones (up to $370M in the original licence, levels not disclosed) and net-sales royalties in the low double digits to mid-teens. Owed to Melinta's former owners: $20M if the label covers Candida and $2.5M each for Aspergillus and Pneumocystis, plus tiered royalties on US sales; these are in the debt figure, not in this line.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Sold by CorMedix in the US. My estimate: supply cost about 15% of sales (not disclosed), Napp royalty about 13% (midpoint of the licence's low double digits to mid-teens; the exact tiers were not found), selling cost about 27% at peak on the existing hospital sales force with a transplant-centre team = 100 - 15 - 13 - 27 = 45. The royalties to Melinta's former owners are in debt and not taken off here. With the Napp royalty at half (6.5%) the model value is $2.85 a share and at twice (26%) $2.55.",
+   "peakSalesUSDm": 45,
+   "peakSalesBasis": "My estimate, US only. Patients: about 10,200 allogeneic transplants in the US in 2023 (6,093 unrelated and 4,129 related donors, CIBMTR data reported by HRSA, read in a search summary), growing to about 11,000 by the early 2030s. Course: ReSPECT gave a 400 mg loading dose and 13 weekly 200 mg doses (15 vials); allowing for early stops I take about 12 vials. Price: launched at $1,950 a vial (July 2023); I take about $1,700 net, about $20,400 a course. The standard regimen (fluconazole or posaconazole by mouth plus co-trimoxazole) is generic and cheap, and the trial showed equal, not better, fungal-free survival (60.7% against 59.0%), so the drug's case is fewer drug interactions and fewer side effects that force a change (31% against 48%), weighed against a weekly infusion. Share: about 20% of transplants, mostly patients who cannot take an azole with their other drugs or tolerate co-trimoxazole. 11,000 x 20% x $20,400 = about $45M. Range: $20M (10%, a label limited to Candida) to $100M (40%). The company said in August 2025 that peak sales could exceed $200M and puts the US prophylaxis market above $2B: $200M would need about 90% of allogeneic transplants at this price, so it must count other groups (autologous transplant, leukaemia induction, solid-organ transplant) that the trial did not test. At $200M the model value is $5.14 a share. A Phase 3 in liver transplant run by investigators (385 patients) reads out in December 2028 and is not counted.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.5,
+   "yearsToPeak": 5,
+   "loeYear": 2038,
+   "loeBasis": "Composition-of-matter and treatment patents to 2038 (10-K; numbers not given), the later of those and the orphan exclusivity to 2035 (treatment use), by the tracker's convention; no challenge disclosed. Whether the prophylaxis approval brings new exclusivity is not stated. Medicare could set a price from about 2032 (nine years after the 2023 approval), before 2038, but the drug is given in hospitals and clinics with small Part B spending, so selection looks remote. Two years shorter for every line: $2.02 a share.",
+   "remainingDevCostUSDm": 35,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 87,
+   "posApprovalPct": 87,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate once filed about 90% (rnpv-daily-prompt.md). Up: a randomized, double-blind Phase 3 of 602 patients met the FDA's primary endpoint (non-inferior fungal-free survival at day 90, 60.7% against 59.0%, difference 1.6%, 95% CI -6.2 to 9.3, p=0.0002 for non-inferiority); invasive fungal disease 3.5% against 4.5% and death 4.5% against 5.5%; fewer side effects forcing a dose change or withdrawal (31.0% against 47.7%) and fewer stopping the study (9.3% against 14.7%); priority review; the molecule is already approved. Down: one trial; the non-inferiority margin is not disclosed; both rezafungin trials excluded patients with severe tremor, ataxia or neuropathy, which suggests a neurological concern; the EMA's superiority endpoint was not met; the outcome of the pre-filing meeting is not disclosed and management will not discuss the label's scope. 87%, between UroGen's UGN-103 (85%) and the supplemental filings for Tyvaso in lung fibrosis (93%, UTHR) and gedatolisib (92%, CELC), each also on a positive Phase 3, because of the single trial and the undisclosed margin. The first draft also deducted for the current label's safety data covering only four weekly doses; the second check removed that point, because the trial behind this filing gave fourteen weekly doses to 402 patients with fewer stopping the drug than on the standard regimen. Without it the figure would be about 89% ($2.77 a share against $2.75); it is kept at 87% because the change would raise the value at low confidence. The next decisive event is the FDA decision itself, so the next-catalyst odds equal the approval odds. Approval with Candida alone would cut the peak more than the odds. Remaining cost: the $30M to $40M owed to Napp on approval, at the midpoint and weighted by 87% ($30M), plus about $5M of filing and pre-launch work = $35M (the trial was Mundipharma's).",
+   "keyTrial": "ReSPECT (NCT04368559): Phase 3, randomized 2:1, double-blind, double-dummy, 602 adults undergoing allogeneic transplant; rezafungin 400 mg then 200 mg weekly for 13 weeks against a standard regimen of posaconazole or fluconazole plus co-trimoxazole; primary endpoints non-inferior (FDA) and superior (EMA) fungal-free survival at day 90. Completed 29 Jan 2026; no results posted on the registry; no journal paper found.",
+   "efficacy": "Fungal-free survival at day 90 60.7% against 59.0%; difference 1.6% (95% CI -6.2 to 9.3), p=0.0002 for non-inferiority. Failures: proven or probable fungal disease 3.5% against 4.5%; death 4.5% against 5.5%; more than ten days of other antifungals 27.4% against 32.5%. Fungal disease by organism: Candida 1.2% against 1.0%, Aspergillus 2.0% against 3.0%, Pneumocystis 0.2% against 0%.",
+   "safety": "Treatment-emergent adverse events 99.7% against 100%; serious 66.0% against 67.5%; leading to stopping the study 9.3% against 14.7%; leading to dose change, interruption or withdrawal 31.0% against 47.7%; no new safety signals (Mundipharma). Label warnings: hypersensitivity, infusion reactions, photosensitivity, liver abnormalities.",
+   "evidenceGaps": "The non-inferiority margin, patient counts behind the percentages and the pre-filing meeting outcome are not disclosed; no publication. Product-level sales of REZZAYO for treatment are not disclosed. Comparator prices and the share of transplant patients who cannot take azoles were not researched.",
+   "nextCatalyst": "FDA decision in the first quarter of 2027; promotion from the second half of 2027.",
+   "competition": "The standard is generic oral azoles (fluconazole, posaconazole, voriconazole) plus co-trimoxazole; intravenous micafungin (generic) is used where pills cannot be taken. No other once-weekly antifungal is approved for prophylaxis.",
+   "categoryName": "Antifungal prophylaxis in blood and marrow transplant",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Posaconazole, fluconazole, voriconazole (generic), micafungin (generic), co-trimoxazole (generic).",
+   "risks": [
+    "Approval with Candida alone, or a limit on the number of weekly doses",
+    "Transplant centres keep cheap generic pills and use the drug only where azoles cannot be given",
+    "Sales milestones and royalties to Napp, and royalties to Melinta's former owners, take a larger share than assumed"
+   ],
+   "sources": [
+    {
+     "name": "CorMedix release: REZZAYO prophylaxis sNDA accepted with Priority Review",
+     "date": "2026.10.19",
+     "url": "https://cormedix.com/cormedix-announces-fda-acceptance-for-priority-review-of-supplemental-nda-for-rezzayo-rezafungin-for-prophylaxis-of-invasive-fungal-diseases/"
+    },
+    {
+     "name": "CorMedix release: ReSPECT Phase 3 topline (8-K exhibit)",
+     "date": "2026.04.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026047748/ea028764001ex99-1.htm"
+    },
+    {
+     "name": "Mundipharma release: full ReSPECT results at IDWeek 2026 (Business Wire copy; secondary host)",
+     "date": "2026.10.23",
+     "url": "https://www.uniindia.com/business-wire-india/mundipharma-announces-further-phase-iii-respect-results-presented-as-a-late-breaking-oral-presentati/222586"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04368559 (ReSPECT)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT04368559"
+    },
+    {
+     "name": "REZZAYO US prescribing information (DailyMed)",
+     "date": "2026.08.03",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90073508-6dca-4d27-aa5a-ed837737c35b"
+    },
+    {
+     "name": "CorMedix 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000067/crmd-20260930.htm"
+    },
+    {
+     "name": "CorMedix 10-K for 2025",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026023889/ea0278169-10k_cormedix.htm"
+    },
+    {
+     "name": "CorMedix Melinta acquisition presentation release (8-K exhibit)",
+     "date": "2025.08.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390025072814/ea025204301ex99-2_cormedix.htm"
+    },
+    {
+     "name": "HRSA donation and transplantation statistics (CIBMTR data; read in a search summary)",
+     "date": "2026.12.09",
+     "url": "https://bloodstemcell.hrsa.gov/data/donation-and-transplantation-statistics"
+    },
+    {
+     "name": "Managed Healthcare Executive: REZZAYO launch price",
+     "date": "2023.07.31",
+     "url": "https://www.managedhealthcareexecutive.com/view/melinta-launches-rezzayo-for-almost-2-000-a-vial"
+    },
+    {
+     "name": "Cidara and Melinta release: US licence of rezafungin (royalty range)",
+     "date": "2022.07.27",
+     "url": "https://www.businesswire.com/news/home/20220727005505/en"
+    },
+    {
+     "name": "CorMedix Q3 2026 call transcript (8-K exhibit filed 16 Nov 2026)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026120016/ea031221101ex99-1.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "CorMedix 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000067/crmd-20260930.htm"
+  },
+  {
+   "name": "CorMedix 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000056/crmd-20260630.htm"
+  },
+  {
+   "name": "CorMedix 10-Q for the quarter ended 31 Mar 2026",
+   "date": "2026.05.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000021/crmd-20260331.htm"
+  },
+  {
+   "name": "CorMedix 10-K for 2025",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026023889/ea0278169-10k_cormedix.htm"
+  },
+  {
+   "name": "CorMedix Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000063/crmd_q32026earningspr.htm"
+  },
+  {
+   "name": "CorMedix Q3 2026 call transcript (8-K exhibit filed 16 Nov 2026)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026120016/ea031221101ex99-1.htm"
+  },
+  {
+   "name": "CorMedix business update on the CY2027 dialysis payment rule (8-K exhibit)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026114665/ea031044501ex99-1.htm"
+  },
+  {
+   "name": "CorMedix 8-K: Heron asset purchase agreement and Pharmakon loan facility",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026117213/ea0311423-8k_cormedix.htm"
+  },
+  {
+   "name": "CorMedix and Heron joint release on the asset purchase (8-K exhibit)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026117213/ea031142301ex99-1.htm"
+  },
+  {
+   "name": "CorMedix preliminary 2025 results and 2026 guidance (8-K exhibit)",
+   "date": "2026.01.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026002350/ea027214901ex99-1_cormedix.htm"
+  },
+  {
+   "name": "CorMedix Q1 2026 results release (8-K exhibit)",
+   "date": "2026.05.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000020/crmd_q12026earningspr.htm"
+  },
+  {
+   "name": "CorMedix Q2 2026 results release (8-K exhibit)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000054/crmd_q22026earningspr.htm"
+  },
+  {
+   "name": "CorMedix 8-K reaffirming 2027 DefenCath estimate (later suspended)",
+   "date": "2026.03.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026024777/ea0280394-8k_cormedix.htm"
+  },
+  {
+   "name": "CorMedix release: ReSPECT Phase 3 topline (8-K exhibit)",
+   "date": "2026.04.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026047748/ea028764001ex99-1.htm"
+  },
+  {
+   "name": "CorMedix release: REZZAYO prophylaxis sNDA accepted with Priority Review",
+   "date": "2026.10.19",
+   "url": "https://cormedix.com/cormedix-announces-fda-acceptance-for-priority-review-of-supplemental-nda-for-rezzayo-rezafungin-for-prophylaxis-of-invasive-fungal-diseases/"
+  },
+  {
+   "name": "Mundipharma release: full ReSPECT results at IDWeek 2026 (Business Wire copy; secondary host)",
+   "date": "2026.10.23",
+   "url": "https://www.uniindia.com/business-wire-india/mundipharma-announces-further-phase-iii-respect-results-presented-as-a-late-breaking-oral-presentati/222586"
+  },
+  {
+   "name": "CorMedix release: Federal Circuit affirms MINOCIN patent judgment (8-K exhibit)",
+   "date": "2026.06.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026066061/ea029389501ex99-1.htm"
+  },
+  {
+   "name": "CorMedix Melinta acquisition presentation release (8-K exhibit)",
+   "date": "2025.08.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390025072814/ea025204301ex99-2_cormedix.htm"
+  },
+  {
+   "name": "CMS CY2027 ESRD PPS final rule, Federal Register (CMS-1846-F)",
+   "date": "2026.10.30",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-30/html/2026-22194.htm"
+  },
+  {
+   "name": "CMS fact sheet: CY2027 ESRD PPS final rule",
+   "date": "2026.10.28",
+   "url": "https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-end-stage-renal-disease-esrd-prospective-payment-system-final-rule-cms-1846-f"
+  },
+  {
+   "name": "DaVita Q3 2026 call transcript (Earnings Whispers; secondary source)",
+   "date": "2026.10.29",
+   "url": "https://www.earningswhispers.com/transcript/DVA/Q32026"
+  },
+  {
+   "name": "CorMedix Q1 2026 call transcript (Motley Fool; secondary source)",
+   "date": "2026.05.14",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/05/14/cormedix-crmd-q1-2026-earnings-transcript/"
+  },
+  {
+   "name": "Stocktwits: CRMD falls after DaVita comments (secondary source)",
+   "date": "2026.10.30",
+   "url": "https://stocktwits.com/news-articles/markets/equity/crmd-stock-hits-fresh-52-week-low-on-da-vita-s-warning-of-sharp-2027-defen-cath-reimbursement-drop/cZULPb7R9cE"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com; secondary source)",
+   "date": "2026.11.13",
+   "url": "https://stockanalysis.com/stocks/crmd/forecast/"
+  },
+  {
+   "name": "CRMD share statistics (stockanalysis.com; secondary source)",
+   "date": "2026.12.09",
+   "url": "https://stockanalysis.com/stocks/crmd/statistics/"
+  },
+  {
+   "name": "DefenCath US prescribing information (DailyMed)",
+   "date": "2026.11.13",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13b3a61e-5a4b-4afb-8fa1-d76ebdb344d6"
+  },
+  {
+   "name": "REZZAYO US prescribing information (DailyMed)",
+   "date": "2026.08.03",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90073508-6dca-4d27-aa5a-ed837737c35b"
+  },
+  {
+   "name": "Agarwal et al., LOCK-IT-100 trial of taurolidine/heparin lock, CJASN",
+   "date": "2023.11.01",
+   "url": "https://doi.org/10.2215/CJN.0000000000000278"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04368559 (ReSPECT)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT04368559"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06822426 (DefenCath in home parenteral nutrition)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06822426"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06714864 (DefenCath paediatric haemodialysis)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06714864"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06672978 (VABOMERE paediatric cUTI)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06672978"
+  },
+  {
+   "name": "Heron Therapeutics 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/818033/000119312526452759/hrtx-20260930.htm"
+  },
+  {
+   "name": "Heron Therapeutics 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/818033/000119312526073515/hrtx-20251231.htm"
+  },
+  {
+   "name": "Azurity release: FDA approval of aprepitant injectable emulsion (secondary host)",
+   "date": "2026.06.25",
+   "url": "https://investor.wedbush.com/wedbush/article/gnwcq-2026-6-25-azurity-pharmaceuticals-announces-fda-approval-of-aprepitant-injectable-emulsion-expanding-access-to-critical-supportive-oncology-care"
+  },
+  {
+   "name": "HRSA donation and transplantation statistics (CIBMTR data; read in a search summary)",
+   "date": "2026.12.09",
+   "url": "https://bloodstemcell.hrsa.gov/data/donation-and-transplantation-statistics"
+  },
+  {
+   "name": "Managed Healthcare Executive: REZZAYO launch price",
+   "date": "2023.07.31",
+   "url": "https://www.managedhealthcareexecutive.com/view/melinta-launches-rezzayo-for-almost-2-000-a-vial"
+  },
+  {
+   "name": "Cidara and Melinta release: US licence of rezafungin (royalty range)",
+   "date": "2022.07.27",
+   "url": "https://www.businesswire.com/news/home/20220727005505/en"
+  },
+  {
+   "name": "Cara Therapeutics 10-Q for the quarter ended 30 Sep 2024 (KORSUVA collaborative revenue)",
+   "date": "2024.11.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1346830/000155837024015713/cara-20240930x10q.htm"
+  },
+  {
+   "name": "KFF: key facts about Medicare drug price negotiation",
+   "date": "2026.03.11",
+   "url": "https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/"
+  },
+  {
+   "name": "CorMedix pipeline page",
+   "date": "2026.07.01",
+   "url": "https://cormedix.com/pipeline-opportunities/"
+  },
+  {
+   "name": "CorMedix 10-Q for the quarter ended 30 Sep 2026: subsequent events (XBRL page R20, letter of credit and restricted cash)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000067/R20.htm"
+  },
+  {
+   "name": "AstraZeneca release: sale of US rights to TOPROL-XL (royalty terms)",
+   "date": "2016.10.04",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2016/astrazeneca-enters-agreement-with-aralez-for-beta-blocker-medicine-in-the-us-04102016.html"
+  },
+  {
+   "name": "EDGAR filing list, Heron Therapeutics (no preliminary proxy by 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000818033&type=&dateb=&owner=include&count=40"
+  }
+ ],
+ "researchNotes": "Researched on request on 9 Dec 2026 from three fact files (finances; drugs, trials and patents; market and payment) compiled that day from SEC filings, company releases, the CMS CY2027 dialysis payment rule, FDA labels, ClinicalTrials.gov and Heron's filings; call transcripts other than those filed by the company are secondary and marked so. I opened, to settle model inputs: Heron's Q3 2026 10-Q income statement (sales $35.3M, cost of sales $9.0M, selling $12.5M, G&A $12.3M, R&D $3.1M in the quarter), Cara's Q3 2024 10-Q (KORSUVA collaborative revenue), and search summaries for US transplant numbers, REZZAYO's launch price and the Napp royalty range. Model check (engine run on these inputs, valuation date 2026.9, commercial-stage rate 10.5%, tax 21%): DefenCath $48M, Melinta portfolio $163M, REZZAYO prophylaxis $25M; drugs $236M; cash $270M less debt $272M = equity $234M; $2.75 per diluted share (-51.6% against $5.69; -50.1% at the 9 Dec close of $5.52). After costs -$0.98 (spending worth $317M); stress test $1.78; stress test after costs -$1.95. Profile: commercial stage, not profitable commercial, because at the present level of sales the company does not make a profit: the third quarter's operating loss was $6.6M, $3.7M of profit before $10.3M of amortisation, and $3.1M of adjusted EBITDA including a $5.0M one-off credit. With the Heron purchase closed (on a copy: 14,583,333 more shares, which include those Heron passes to Rubric in exchange for $35M of Heron's 2031 notes, so no further shares; $145M of cash paid; $75M Pharmakon loan as cash and debt; CINVANTI and APONVIE as one line, current $98.0M (Q3 $24.5M x4; the product split is from a copy of Heron's release on a secondary site), falling to $65M by 2030 after Azurity's rival emulsion, loss of exclusivity 1 Jun 2032 under the Mylan settlement, margin 50% (Heron's cost of sales was 25% of sales; about 15% selling after the planned savings; 1 point for the 5% royalty to Heron above $25M in 2027 to 2029); ZYNRELEF current $42.4M rising to $75M by 2030, loss of exclusivity April 2035 on its patents, margin 30% (higher cost of goods and an orthopaedic sales push), the earn-out weighted at about $9M as a cost; SUSTOL, whose distribution Heron stopped on 30 Sep 2026, and the Long Grove products unknown, so no value; $20M a year more of overhead, my estimate of what remains of Heron's $49M of yearly G&A and $12M of R&D after the $45M to $60M of savings): aprepitant $137M, ZYNRELEF $85M, $3.12 a share (-45.1%), -$0.80 after costs, stress test $1.72 and -$2.21 after costs. With the aprepitant line falling to $40M it is $2.80; holding at $90M, $3.44. The read is judged on the lower, the company as it stands. Sensitivities (as it stands): DefenCath's long-run sales at which the model value equals $5.69: about $140M a year; at which the value after costs does: about $305M; the mean target of $13.8 needs about $499M. DefenCath at $3M (low case) $2.59; at $5M (half) $2.64; at $45M (high case) $3.55 and -$0.19 after costs; with 2027 at $100M as well $3.91 and $0.17; the withdrawn 2027 guidance held flat at $120M for good, $5.75 and $2.01 after costs; the commercial checker's low, base and high paths $2.58, $2.88 and $3.34. DefenCath margin 32% or 48%: $2.64 or $2.87; every line's margin 8 points lower or higher: $2.13 or $3.37. Melinta group at $130M or $110M: $2.83 or $2.53; its margin 36% or 44%: $2.56 or $2.94; its protection a year later or two years shorter: $3.01 or $2.15. REZZAYO approval odds 77%, 89% or 97%: $2.67, $2.77 or $2.83; approval certain $2.80, refused $2.40; launch a year later $2.66; peak at half $2.41; at the company's $200M $5.14; Napp royalty at half or twice $2.85 or $2.55. Each line at zero: DefenCath $2.18, Melinta $0.84, REZZAYO $2.46. Exclusivity two years shorter for every line: $2.02. The $85M of rebate cash counted as free: $3.75 ($0.02 after costs). Melinta's contingent payments charged in the lines instead of debt: $3.72 (-$0.01 after costs); both together $4.72 ($0.99 after costs; with Heron $4.80 and $0.87). Spending at $83M: -$0.85 after costs; without stock compensation: -$0.42 after costs. Choices that follow the tracker's conventions: tax losses not valued; debt at principal with interest not charged; the later of patents and regulatory exclusivity as the end of protection; stock compensation counted as a cost; overhead charged for five years at most. No line, and why: DefenCath in home parenteral nutrition (Phase 3 NCT06822426, 200 planned, recruiting since May 2025, primary completion January 2028, enrolment 'meaningfully behind', the company weighing other routes with a decision due before the fourth-quarter call; company market estimate $500M to $750M): no enrolled count, no FDA agreement, no patient numbers or payment route in the files, so no basis for timing or sales; its cost is in the spending block and its dated event is kept without an asset. The paediatric haemodialysis study is a requirement of the existing approval. The BARDA-funded paediatric studies of VABOMERE and BAXDELA extend marketed labels. HTX-034 (Heron, paused), SUSTOL (Heron, distribution stopped 30 Sep 2026) and the products under Heron's Long Grove licence (not named) get no value. The oncology lock and neuroblastoma uses on an older pipeline page appear in no current filing. Disagreements: the first-pass row had DefenCath at $220M a year now and $350M at peak, debt of $147.5M and no rebate or contingent claims; this record replaces it. CorMedix paid $453.7M for Melinta in 2025, including $143.0M for the REZZAYO prophylaxis use at a 17% rate; this record values the prophylaxis use at $25M and the Melinta products at $163M, because it does not take the company's $200M-plus peak. No other tracker record uses a different figure for DefenCath's payment, dialysis treatments, transplant numbers or the Heron products' sales: ARDX's record reads the same CY2027 rule (phosphate binders move into the base rate), and the acute pain category lists ZYNRELEF only as left out. Not found, and it matters: DefenCath's units, net price and average sales price; what replaces the add-on after June 2029; the KORSUVA sales history at a primary source; Melinta sales by product; the REZZAYO non-inferiority margin and Napp royalty tiers; the Heron vote date; Heron's cost base after the savings. Unresolved between the files: the analyst page's mean target ($13.8) and the average of its five listed targets ($14.0); options outstanding (3.74M on year-end figures less exercises, 2.04M in the Q3 table).\n\nSecond check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: the Melinta group's sales held at $125M from 2027 in place of $130M, because the draft added growth to the best quarter of 2026 ($31.4M) while the last four quarters total $116.8M and management describes two products growing slowly, two flat and two falling; the probability of the Heron closing cut from 85% to 75%, because Heron had filed no preliminary proxy statement by 9 Dec 2026 (a catalyst probability; it does not enter the value). No other input changed. Corrected: the add-on follows a sale by about three quarters, not two (the first-quarter 2027 figure used the price file of the fourth quarter of 2026, which reflects sales in the second quarter); the yearly totals of the DefenCath path survive (about $77M and $19M against $78M and $21M). The count of Medicare treatments (23.5M a year from the 15-month figure) conflicts with the rule's own estimate of about $290M of add-on payments in 2027, which implies about 31M, so the derived figures are now ranges (23.5M to 31M treatments, customers paying 0.65 to 0.8 of the pool, Medicare spending on the drug of $300M to $385M). The draft called DaVita the largest dialysis chain; neither that nor its role in the pilot is in the research files, so the text now says a large chain. The first quarter's $97.5M included a $9.0M one-off and was set against a third quarter without one; like for like it is $88.5M. The share falls of 8 Jan and 12 Nov are the research files' inferences and the fall of 30 Oct rests on a secondary source, with CMS's final rule published the same days; the text now says the shares fell after each event. The cash note said the deferred rebates were owed with no receivable against them; they are already a liability (Note 7) and receivables are high, so the $85M is left out of cash as an unusual payable, not as a debt with nothing to set against it. REZZAYO's odds no longer cite the four-dose label as a deduction, because the trial behind the filing gave fourteen weekly doses to 402 patients. SUSTOL was not withdrawn: Heron stopped distributing it on 30 Sep 2026. LOCK-IT-100 randomised 806 patients (label); the paper's 70 sites go with 795 analysed. The company's statement of 2 Nov 2026 (every 2027 quarter above $2.37) is now given as the evidence against the low case, and the base case is said to sit near the view of the customer cutting its use. The Melinta margin note now gives the royalty allowance as uncertain both ways (a mid-teens TOPROL-XL royalty from AstraZeneca's 2016 sale, if it still applies, against a possible double count in cost of sales). The use of DefenCath in home parenteral nutrition is now said to be unvalued, and the low case to rest on KORSUVA's partner revenue only. Both reviewers kept the grades and the read: not cheap on closer look, because the model value is below the price before and after costs, in both cases, and stays below it with the contingent payments charged in the lines and the restricted cash counted as free; Short-lived, because the Melinta group, about 70% of the drug value, loses protection before 2032 and DefenCath is shrinking; Proven in a controlled trial for REZZAYO in prophylaxis, with the EMA's missed superiority endpoint as the caveat. The first draft's values were $2.83 a share (-50.3%), -$0.91 after costs, stress test $1.84 and -$1.89 after costs; with Heron $3.19, -$0.74, $1.77 and -$2.16. The final values are $2.75 (-51.6%), -$0.98, $1.78 and -$1.95; with Heron $3.12 (-45.1%), -$0.80, $1.72 and -$2.21. No raise is assumed in either case, so the rule of 9 Dec 2026 on the price of new shares has no effect. Not taken: the commercial checker's $10M of other assets for DefenCath sales in the add-on years above the engine's glide ($57M against $46M on his own base path), because it raises the value at below medium confidence and the timing point it rests on was from memory (it would give about $2.87 a share); his view that the Melinta group stays at $130M ($2.83); his low-confidence later blended protection date ($3.01); the odds checker's 89% for REZZAYO, low confidence and $0.02 a share ($2.77); charging the contingent payments in the lines ($3.72), because the royalty tiers are not disclosed and it raises the value; the odds checker's spending of $83M, low confidence and it raises the value after costs (-$0.85). New since the draft: nothing; EDGAR shows only insider forms for CorMedix since 16 Nov 2026 and no preliminary proxy for Heron. Checked again when the changes were applied: the 10-Q's subsequent-events note (one customer's volume rebates deferred, a first letter of credit of about $85M in the fourth quarter of 2026 with the same amount held as restricted cash), Note 7 ($97.3M of accrued volume incentive rebates in $173.6M of accrued expenses) and the contingent consideration ($122.43M, $23.33M current and $99.10M non-current, the REZZAYO sales rate 11.0%), all on EDGAR; the CY2027 rule (expenditure over treatments times 0.65, $8.3220 for the first quarter, about $290M of add-on payments in 2027, and the fourth-quarter 2026 price file reflecting second-quarter sales) at the Federal Register; the company's Form 8-K exhibit of 2 Nov 2026; and the EDGAR filing lists of both companies on 9 Dec 2026. All held. Not re-checked: sales by product inside the Melinta group; DefenCath's average sales price and units; how the $122.4M splits between the approval payment and each royalty; the royalty tiers owed to Melinta's former owners and to Napp, and Napp's sales milestones; Medicare Advantage terms; whether the rival aprepitant emulsion has launched; KORSUVA's own US sales; options outstanding at 30 Sep 2026; anything the FDA has said on the REZZAYO filing (nothing public).",
+ "valueCase": {
+  "whyCheap": "It looked cheap on trailing figures: $412.5M of revenue and $163M of 2025 profit against a $453M market value. Those came from a Medicare add-on that paid DefenCath's full price until 30 Jun 2026; DefenCath sold $88.5M in the first quarter of 2026 like for like ($97.5M with a $9.0M one-off) and $12.2M in the third without a one-off credit. The shares fell 33% on 8 Jan 2026, after the 2026 guidance (the cause is the research files' inference); 25% on 30 Oct, after DaVita said the new add-on would drop sharply in the second quarter of 2027 and stay down (cause reported by a secondary source; CMS's final payment rule was published the same days); and 9% on 12 Nov, after 2027 guidance was withdrawn (cause inferred). At $5.69 the market value is $452.6M; free cash of $270M (after $85M held for deferred rebates) against $272M of notes and contingent payments leaves net debt of about $2M, so the market pays about $455M for the products. The model puts them at $236M (Melinta portfolio $163M, DefenCath $48M, REZZAYO prophylaxis $25M), $2.75 a diluted share, -52% against the price, before overhead. The five analysts' mean target of $13.8 would need DefenCath to sell about $499M a year after the add-on ends.",
+  "marketFears": [
+   "The quarterly add-on falls on DefenCath's lower price and pays back only 65% of spending, then ends in June 2029",
+   "Customer concentration: three customers were 79% of 2025 revenue, and the large chain's pilot brought no repeat orders",
+   "2027 DefenCath guidance withdrawn; the company roughly breaks even before amortisation at the new level of sales",
+   "$150M of notes due 2030, $122M of contingent payments to Melinta's former owners and $85M of rebates set aside",
+   "Melinta products losing protection from 2027 to 2032",
+   "A second acquisition (Heron) of products facing a rival and generic entry, paid partly with new shares and a loan"
+  ],
+  "closesGap": [
+   {
+    "event": "Medicare Advantage agreements for DefenCath (management hope by end of 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "Fourth-quarter call: 2027 DefenCath guidance and the parenteral nutrition decision (estimated date)",
+    "date": "2027-03-05"
+   },
+   {
+    "event": "Second-quarter 2027 add-on set by CMS (estimated date)",
+    "date": "2027-03-20"
+   },
+   {
+    "event": "FDA decision on REZZAYO prophylaxis (guided for the first quarter of 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Heron closing (guided for the first quarter of 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "First-quarter 2027 results, the first at the $8.32 add-on (estimated date)",
+    "date": "2027-05-12"
+   }
+  ],
+  "trapRisks": [
+   "The add-on follows the falling price down, as DaVita expects: at $3M a year of long-run DefenCath sales the model value is $2.59 a share.",
+   "The company keeps its overhead (about $86M a year not charged by the drug lines) while DefenCath shrinks: the value after costs is -$0.98 a share, and -$0.42 without stock compensation.",
+   "A generic VABOMERE or a Gland win on MINOCIN brings the Melinta group's erosion forward: two years less protection on the group gives $2.15, on every line $2.02.",
+   "REZZAYO is approved for Candida alone or stays a niche drug: at half the modelled peak the line is worth less than its approval payments ($2.41 a share).",
+   "The Heron products lose share to Azurity's aprepitant emulsion faster than modelled: at $40M a year by 2030 the Heron version falls from $3.12 to $2.80.",
+   "Cash is thin against the 2030 notes once approval payments and royalties are paid; a buyback (the $75M programme has $57.5M left) would make it thinner."
+  ],
+  "financing": "Free cash was $270M at 30 Sep 2026 after the $85M set aside for deferred rebates ($355.2M reported). The company owes $150M of notes in August 2030 (about $6M a year of interest), $20M to $25M to Melinta's former owners and $30M to $40M to Napp if REZZAYO is approved, and royalties to Melinta's former owners. At the new level of sales it about breaks even in cash before those payments. No equity raise is needed as the company stands on these inputs, but only about $20M would be left after the notes in 2030. With Heron: $145M of cash out and $75M of loan in, the Heron products adding about $40M a year after the extra overhead and before about $7M of interest (Term SOFR, floor 3.5%, plus 5.75%), the earn-out of up to $55M in 2029, and loan repayments from about the third anniversary; on my inputs it can pay for Heron and the 2030 notes without new equity, with little to spare, or by drawing the second $75M tranche of the Pharmakon facility. An ATM ($11.6M left) and a shelf ($15.0M left) are small.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The read is decided after costs on the lower of the two versions, the company as it stands: -$0.98 a share against $5.69 (-$0.80 with Heron), with the model value at $2.75 (-52%; $3.12 with Heron) and the stress test at $1.78 (-$1.95 after costs). A value after costs below zero means that the lines credit less profit than the company spends outside them at today's cost base (about $65M to $69M a year before tax against about $83M to $86M), and that the figure carries three cautious choices: the contingent payments at their carried amount, the restricted cash left out and no cost cuts assumed. It is not a forecast that the shares are worth nothing; no raise is assumed, so the rule on the price of new shares does not apply and the figure with no raise is the same. The model value stays below the price with the contingent payments charged in the lines and the restricted cash counted as free ($4.72; $4.80 with Heron). The market pays about $455M for the products; the model puts them at $236M. The trailing profit that made it look cheap came from a payment that ended on 30 Jun 2026, and the payment that replaced it is spread over every Medicare treatment, recalculated from the drug's own falling price at 65%, and ends in June 2029. The price equals the model value only if DefenCath keeps about $140M a year of sales after the add-on, and the value after costs only at about $305M; the withdrawn 2027 guidance held for good ($120M) gives $5.75 and $2.01 after costs; REZZAYO at the company's $200M gives $5.14. My figures differ from the analysts' $13.8 mean target mainly on DefenCath after June 2029 (they would need about $499M a year), on counting the $122M of contingent payments and the $85M of rebate cash as claims on cash, and on charging the company's overhead. The figures are not cheap unless the add-on holds up, which the second-quarter 2027 reset will show first."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "DefenCath (taurolidine and heparin catheter lock), haemodialysis catheter infections",
+  "reason": "DefenCath has controlled proof (71% fewer infections in a randomized trial) and patent protection to 2042, but its sales depend on a Medicare add-on that is recalculated from its own falling price and ends on 30 Jun 2029, after which dialysis providers would pay for it from their own bundle while most of the benefit falls on Medicare; three customers made up 79% of 2025 revenue. The Melinta group, the larger part of the value, loses protection from August 2027 to 2032, and REZZAYO's prophylaxis use, if approved, is a small, US-only line. Graded Short-lived: the value lies in products whose economics or exclusivity end within about five years. Unproven would fit DefenCath's commercial case alone; the protection dates of the rest argue for the lower grade.",
+  "exclusivityThrough": "2031",
+  "threats": [
+   "The quarterly add-on falls with DefenCath's price and ends in June 2029",
+   "Generic entry for VABOMERE after August 2027 and for MINOCIN from 2031, or earlier if Gland wins",
+   "Customer concentration in DefenCath and no Medicare Advantage payment"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Short-lived by both reviewers: the Melinta group, about 70% of the drug value, loses protection before 2032, and DefenCath's sales depend on an add-on that resets from its own falling price and ends in June 2029. The check cut the group's sales to $125M, about today's run rate, and noted that its blended protection date is harsh on TOPROL-XL and kind to ORBACTIV and KIMYRSA ($3.01 a share a year later, $2.15 two years earlier)."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 86,
+  "annualBasis": "Where each cost sits: the lines' margins hold cost of goods, royalties and selling cost; this figure holds the rest. Q3 2026 at an annual rate: G&A $17.9M, plus $1.7M of insurance recoveries credited in the quarter that will not recur = $19.6M ($78.4M a year, including about $11.5M of stock compensation and $0.3M of merger costs); R&D $7.0M ($28.1M a year: the parenteral nutrition Phase 3, the paediatric haemodialysis study, Melinta's paediatric studies and other DefenCath work, none of it a modelled drug's development); less BARDA grant income $3.3M ($13.0M a year), which pays for part of that work, and ex-US licence income on Melinta products $2.6M ($10.6M a year), which no line credits. $78.4M + $28.1M - $13.0M - $10.6M = $82.9M a year with the cost base flat. Reconciliation: at the Q3 rate the model credits the lines $69.8M of pre-tax profit (DefenCath 40% of $48.8M, Melinta 40% of $125.8M) against the company's own product sales less cost of sales and selling cost at the Q3 rate without the $5.0M credit: ($48.6M - $5.0M) x4 = $174.6M, less $56.8M and $46.7M = $71.1M, so the two agree. For 2027 the model credits $67M (schedule), and with this figure the company would show an operating loss of about $16M before amortisation, against guidance for 2026 of $130M to $140M of adjusted EBITDA that holds the first half at the old payment. Following the README's rule for companies with marketed drugs, the gap does not close inside five years (the modelled profit is level at $65M to $69M a year through 2030), so it is charged to the end of the Melinta group's modelled exclusivity: with the cost base flat its present value is $306M, with costs growing 3% a year $326M; the level amount with the midpoint present value is about $86M a year. Without stock compensation (about $12.9M a year in G&A and R&D) it is about $73M (-$0.42 a share after costs instead of -$0.98). The odds checker's $83M (with the $30M REZZAYO approval payment taken out of the rule's first-year gap) gives -$0.85. Not included: interest on the notes (about $6M a year; the notes are in debt at principal), the royalty payments to Melinta's former owners (in debt) and any cost savings beyond those already in the Q3 run-rate (none announced apart from the Heron synergies). The parenteral nutrition trial could end or be replaced, which would cut R&D; the model keeps the rate.",
+  "untilYear": 2031.5,
+  "untilBasis": "No drug launch drives this company, so the launch-plus-two-years rule does not fit; the README's rule for companies with marketed drugs charges the gap until it closes, or to the end of exclusivity of the largest marketed product, for five years at most. The gap stays open; the largest product, the Melinta group, is modelled to lose exclusivity in mid-2031, so 2031.5 (4.6 years from the valuation date).",
+  "raiseUSDm": 0,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to mid-2031 (stock compensation left out, as it uses no cash): free cash $270M. Operating cash before interest about nil at the new level of sales, about $3M a year short on average (model-credited profit $65M to $69M, plus $23.6M of grant and licence income, less G&A and R&D without stock compensation of about $93.7M), about $12M to August 2030; interest on the notes about $6M a year, $24M to August 2030; REZZAYO approval payments about $55M in 2027 ($30M to $40M to Napp, $20M to $25M to Melinta's former owners, together weighted at 87% about $50M); royalties to Melinta's former owners about $3M a year rising, about $15M in all; the notes, $150M in August 2030. $270M - $50M - $24M - $15M - $12M - $150M = about $20M, before the REZZAYO line's own contribution (about $5M to $15M a year from 2029 in the model) and before any buyback. No contracted inflows beyond BARDA. So no equity raise on these inputs; the shortfall would appear only with the DefenCath low case and a buyback, and could be met by refinancing the notes or the undrawn Pharmakon facility. No new shares are counted, so the issue-price rule does not apply. With Heron closed the same schedule starts at $200M ($270M - $145M + $75M) and gains about $33M a year from the Heron products after overhead and loan interest, about $140M to mid-2031, less the weighted earn-out of about $9M: about $230M before the notes, about $80M after them, and about $25M after the loan's equal quarterly repayments from about its third anniversary (early 2030), again without new equity on my inputs.",
+  "_checkNote": "The commercial reviewer reconciled the $86M a year with the third quarter's cost lines and found no restructuring in the 10-Q; the grant and licence income netted against it recurs. Both reviewers confirmed that the value after costs below zero is not a cost counted twice: the lines credit about $65M to $69M a year before tax against about $83M to $86M of cost outside them. The odds reviewer's $83M is given as a sensitivity (-$0.85 after costs), and the cash schedule now carries the small operating shortfall that the lower Melinta sales bring (about $20M left after the 2030 notes)."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "rezzayo-prophylaxis-allo-hct",
+  "drug": "rezafungin (REZZAYO)",
+  "indication": "Prophylaxis of invasive fungal disease in adults undergoing allogeneic blood and marrow transplant",
+  "evidence": "ReSPECT, a randomized, double-blind Phase 3 trial in 602 transplant patients, met the FDA's primary endpoint: fungal-free survival at day 90 was 60.7% against 59.0% on the standard regimen (difference 1.6%, 95% CI -6.2 to 9.3, p=0.0002 for non-inferiority).",
+  "vsStandard": "Equal, not better, on the primary endpoint against generic posaconazole or fluconazole plus co-trimoxazole, with numerically fewer fungal infections (3.5% against 4.5%) and deaths (4.5% against 5.5%), and fewer side effects leading to dose changes or withdrawal (31.0% against 47.7%). The EMA's superiority endpoint was not met. One weekly infusion replaces two daily drugs and avoids the azoles' interactions with transplant drugs.",
+  "mechanism": "Validated: echinocandins are an approved class and rezafungin itself is approved for candidemia; the new element is weekly dosing over 90 days of prophylaxis.",
+  "path": "Supplemental NDA under priority review, FDA action due in the first quarter of 2027; US promotion from the second half of 2027; the US NDA passes from Mundipharma to CorMedix after approval.",
+  "risk": "One trial with an undisclosed margin and a missed superiority endpoint for the EMA (the current label covers four weekly doses, but the trial behind the filing gave fourteen to 402 patients); the label could cover Candida alone; commercially it competes with cheap generic pills.",
+  "provesIt": {
+   "event": "FDA decision on the supplemental NDA (first quarter of 2027)",
+   "date": "2027-03-31"
+  },
+  "_checkNote": "Kept at Proven in a controlled trial: ReSPECT met the FDA's non-inferiority endpoint and the filing rests on it; the EMA's missed superiority endpoint is the caveat. The check removed the four-dose label point from the risks, because the trial gave fourteen weekly doses to 402 patients; the approval odds stay at 87%."
+ }
+}

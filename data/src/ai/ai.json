@@ -1,0 +1,1473 @@
+{
+ "asOf": "2026-12-09",
+ "criteria": [
+  {
+   "key": "a",
+   "name": "Pipeline from the platform",
+   "short": "From platform",
+   "what": "How much of what the company has in human trials came out of its own AI or computational platform.",
+   "levels": [
+    "5: at least three drugs in human trials, and every one of them was designed or discovered on the platform.",
+    "4: every drug in human trials is from the platform but there are fewer than three; or a clear majority of a larger pipeline, the lead included.",
+    "3: about half; or the lead is from the platform and the rest are not; or a majority that does not include the lead.",
+    "2: a minority that does not include the lead; or the platform chose only the disease, the target or the patients for drugs whose molecule came from elsewhere.",
+    "1: nothing in human trials is attributed to the AI, but a named preclinical programme is.",
+    "0: nothing is attributed to it."
+   ]
+  },
+  {
+   "key": "b",
+   "name": "What the AI does",
+   "short": "AI's role",
+   "what": "How deep the AI's part is in making the drug.",
+   "levels": [
+    "5: generative or from-scratch design is the main route: models propose the molecule itself, the models are described, and the designs are tested in the company's own laboratory.",
+    "4: machine-learning models drive the finding and improving of molecules across programmes and are central to the work, short of from-scratch design; or from-scratch design is shown for some programmes only.",
+    "3: computation is central but is mainly physics-based simulation, with machine learning in support; or the AI's main job is picking targets, not making molecules.",
+    "2: AI does one step (choosing patients or markers, choosing what a personalised vaccine encodes, reading images), or is one tool among several in a platform led by laboratory work.",
+    "1: general statements only.",
+    "0: nothing."
+   ]
+  },
+  {
+   "key": "c",
+   "name": "Own technology and scale",
+   "short": "Own tech",
+   "what": "Whether the models, the data and the computing are the company's own, and how large they are.",
+   "levels": [
+    "Four things are looked for: its own named models with published or benchmarked results; its own data made at scale for training; its own or dedicated large computing; a large computational staff or budget.",
+    "5: three or four of these are documented with figures.",
+    "4: two are documented with figures and a third in part.",
+    "3: its own models are documented but the scale is modest or not given; or the technology was bought and has been developed since.",
+    "2: mostly licensed or partnered tools, with a small team of its own.",
+    "1: third-party tools only.",
+    "0: nothing documented."
+   ]
+  },
+  {
+   "key": "d",
+   "name": "Proof",
+   "short": "Proof",
+   "what": "Results in people for drugs that came from the AI, and cash that partners have paid for what the platform produces.",
+   "levels": [
+    "5: both of these: a drug from the platform has positive controlled efficacy results (a randomised Phase 2 or a Phase 3) or an approval, and partners have paid more than about $100M in cash for the platform's output.",
+    "4: one of those two; or a drug from the platform is in Phase 3 on positive Phase 2 efficacy results.",
+    "3: a drug from the platform has shown activity in people in an early or uncontrolled study; or partner cash received of about $25M to $100M.",
+    "2: a drug from the platform has Phase 1 safety or exposure data only; or small partner payments.",
+    "1: nothing in people yet; or the platform's drugs in people have so far failed or been shelved, with nothing else.",
+    "0: nothing."
+   ]
+  }
+ ],
+ "notes": [
+  "Scored on 9 Dec 2026 from evidence gathered on 8 and 9 Dec 2026: SEC filings first, then company releases and trial registries. Two scorers scored all twenty companies independently from the same evidence. They agreed on 66 of the 80 scores and were one point apart on the other 14; where they differed the lower score is shown, and the company's row says where.",
+  "The first three scores measure use and the fourth measures proof. A company can use AI heavily and have little to show for it in people yet, or the reverse.",
+  "Physics-based simulation counts as computation, not as machine learning. A company whose platform is mainly simulation scores no higher than 3 on what the AI does.",
+  "\"From the platform\" is the company's own attribution: it says the drug was designed or found there. It does not mean a model designed the molecule alone.",
+  "Not established for almost every company: the computational headcount, the computing capacity, what is spent on AI, and most of the partner payments actually received.",
+  "Six of the twenty had no model before this list was made (Schrödinger, BioNTech, iBio, Evaxion, Gain Therapeutics and Lantern Pharma). Each has a quick model written on 9 Dec 2026 and priced at the 8 Dec 2026 close. Four of them are very small companies and BioNTech is far larger than anything else on the tracker, with only its four largest lines valued: read those figures as rough."
+ ],
+ "companies": [
+  {
+   "ticker": "RXRX",
+   "name": "Recursion Pharmaceuticals",
+   "group": "Built on AI",
+   "kind": "",
+   "oneLine": "Recursion has the largest in-house AI stack in this group and designed five of its six clinical drugs on it, but its best human data are for a licensed molecule and its own designs have shown only early, uncontrolled activity.",
+   "leadDrug": {
+    "name": "REC-4881",
+    "what": "oral MEK1/2 inhibitor (Takeda's former TAK-733) for familial adenomatous polyposis",
+    "stage": "Phase 1b/2 (TUPELO); registrational trial planned 2H 2027"
+   },
+   "drugsInHumans": 6,
+   "aiOriginDrugsInHumans": 5,
+   "scores": {
+    "a": {
+     "score": 3,
+     "why": "Five of six drugs in trials are credited to its own or Exscientia's design platforms, but the lead, REC-4881, is a licensed Takeda molecule whose disease the platform chose, so this is a majority without the lead."
+    },
+    "b": {
+     "score": 4,
+     "why": "Generative design with active learning, a fine-tuned Boltz-2 and property models (MolE, MolGPS, RADME-01) design molecules made in its automated chemistry, plus phenomic maps that pick targets; generative design is shown for some programmes (REC-617), with others physics-led or licensed."
+    },
+    "c": {
+     "score": 5,
+     "why": "All four documented with figures: named models (Phenom-2, TxFM, with a Nature Biotechnology paper and a $12M TxFM licence to Tempus), over 50 petabytes and 2 million experiments a week, its own 504-GPU H100 supercomputer, and about 43% of roughly 600 staff computational."
+    },
+    "d": {
+     "score": 4,
+     "why": "Roche/Genentech has paid $216M and Sanofi $144M for platform output; AI-designed drugs show only early activity (REC-1245, 3 partial responses in 12), and the strong polyp data are for the licensed lead."
+    }
+   },
+   "scoreNote": "",
+   "evidence": {
+    "a": "Six drugs are in registered trials (four funded by the company; REC-617 and REC-3565 held for partnering since October 2026). The company credits five to its own or Exscientia's design platforms (REC-1245, REC-4539, REC-7735, REC-617, REC-3565). The lead, REC-4881, is a licensed Takeda molecule; the platform chose its new disease, not its chemistry.",
+    "b": "The Recursion OS images cells after genetic or chemical perturbation (the company says over 2 million experiments a week) and builds maps from which targets are inferred. Generative design with active learning, a fine-tuned Boltz-2 and property models (MolE, MolGPS, RADME-01) design molecules; the company says advanced candidates needed about 330 synthesised compounds. Real-world-data tools pick patients and sites.",
+    "c": "Named in-house models (Phenom-2, TxFM, MolE, MolGPS, RADME-01) and more than 50 petabytes of data, by its account. Own supercomputer BioHive-2 (504 NVIDIA H100 GPUs), plus Google Cloud and NVIDIA collaborations. About 600 staff, about 43% computational and technical; platform and infrastructure R&D $34.5M in nine months of 2026.",
+    "d": "REC-4881: polyp burden fell in 13 of 15 evaluable patients (median 47% at week 13), open label. REC-1245: 3 partial responses in 12 efficacy-evaluable patients; REC-617: 1 confirmed partial response in 29. Roche/Genentech has paid $216M and Sanofi $144M to date; Sanofi optioned its first candidate in October 2026; Tempus licensed TxFM for $12M."
+   },
+   "against": "The older phenomics pipeline (REC-994, REC-2282, REC-3964) was dropped in May 2025, and two Exscientia-origin clinical drugs were put up for partnering in October 2026. About 20% of staff were cut in June 2025. All efficacy data are small and uncontrolled, and the lead molecule is not its own design.",
+   "gaps": "News after 2 Nov 2026; current headcount and size of 2026 cuts; Bayer payments; origin of REC-7735 (Recursion or Exscientia chemistry); why the REC-4881 cancer trial was terminated.",
+   "sources": [
+    {
+     "name": "Recursion Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm",
+     "date": "2026-02-25"
+    },
+    {
+     "name": "Recursion Form 10-Q, quarter to 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000145/rxrx-20260930.htm",
+     "date": "2026-11-02"
+    },
+    {
+     "name": "Recursion Q3 2026 results release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000144/exhibit991-q0326.htm",
+     "date": "2026-11-02"
+    },
+    {
+     "name": "REC-4881 TUPELO data release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000144/exhibit993-cgapr.htm",
+     "date": "2026-11-02"
+    },
+    {
+     "name": "Recursion business update release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000128/exhibit992-businessupdate.htm",
+     "date": "2026-10-15"
+    },
+    {
+     "name": "Recursion 8-K: Tempus amendment and TxFM licence",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000112/rxrx-20260915.htm",
+     "date": "2026-09-21"
+    },
+    {
+     "name": "stockanalysis.com RXRX quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/rxrx/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "GENB",
+   "name": "Generate Biomedicines",
+   "group": "Built on AI",
+   "kind": "",
+   "oneLine": "Generate's generative protein models produced every drug it has put into people, including a Phase 3 asthma antibody, but none has yet shown efficacy in patients.",
+   "leadDrug": {
+    "name": "GB-0895",
+    "what": "long-acting anti-TSLP antibody, dosed every 26 weeks, severe asthma",
+    "stage": "Phase 3 (SOLAIRIA-1 and -2, about 786 patients each)"
+   },
+   "drugsInHumans": 3,
+   "aiOriginDrugsInHumans": 3,
+   "scores": {
+    "a": {
+     "score": 5,
+     "why": "Three drugs in active trials (GB-0895, GB-4362, GB-5267) and five dosed in all, every one credited to the Generate Platform; none licensed in."
+    },
+    "b": {
+     "score": 5,
+     "why": "Generative models (diffusion, graph networks) propose protein sequences in a closed loop with its own lab; for the lead, two design cycles gave about 20-fold tighter binding than tezepelumab. Each drug is optimised from a starting binder, not made from scratch."
+    },
+    "c": {
+     "score": 4,
+     "why": "Own published model (Chroma, Nature 2023) and a large own lab with figures (four cryo-EM microscopes, over 500 maps in 2025, up to about 200,000 proteins in two days); R&D $224.7M with 254 R&D staff but no computational split; computing rented from AWS."
+    },
+    "d": {
+     "score": 4,
+     "why": "Partners have paid about $140M in fees (Amgen $60M, Novartis $50M, Zealand $30M) plus $40M of equity; no efficacy result in patients, only Phase 1 half-life and biomarker data."
+    }
+   },
+   "scoreNote": "",
+   "evidence": {
+    "a": "Three drugs are in active trials (GB-0895, GB-4362, GB-5267) and five have been dosed in people (adding GB-7624, Phase 1 done, and GB-0669, paused). The company says all were engineered on its Generate Platform. Each is described as optimised from a starting point (for example tighter binding than a reference antibody), none as designed from scratch.",
+    "b": "Generative models (diffusion models such as Chroma, graph networks), property predictors and ranking models propose and choose protein sequences in a closed loop with the company's lab. For GB-0895 the platform raised binding about 20-fold over tezepelumab in two cycles; the long half-life comes from the established YTE Fc change. The AI is not used to pick targets or patients.",
+    "c": "Own models (Chroma published in Nature in 2023; current models unnamed and unpublished). Own large lab: four cryo-EM microscopes, more than 500 maps in 2025, up to about 200,000 proteins expressed in two days, by its account. Computing rented from Amazon Web Services; 312 staff (254 in R&D), no computational split; R&D $224.7M in 2025.",
+    "d": "No efficacy result in patients yet: GB-0895 Phase 1 showed a half-life of about 98 days and lower asthma biomarkers for six months; in COPD the FeNO fall matched placebo. Paying partners: Amgen ($60M in fees and one milestone plus $25M equity), Novartis ($50M upfront plus $15M equity), Zealand ($30M upfront, October 2026); nothing partnered is in the clinic."
+   },
+   "against": "The first efficacy readouts (registry dates December 2028 and January 2029) fall after the cash runway (into 1H 2028). The lead targets a validated pathway and its dosing interval rests partly on conventional technology. Partner revenue fell to $4.2M in Q3 2026; a going-concern warning existed before the IPO.",
+   "gaps": "Any patient efficacy data; Phase 3 enrolment status; the reference antibody GB-0895 was optimised from; GB-7624's next step; computational headcount and GPU capacity; Anthropic collaboration terms.",
+   "sources": [
+    {
+     "name": "Generate IPO prospectus (424B4)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526083190/generate_bio_424b4.htm",
+     "date": "2026-02-26"
+    },
+    {
+     "name": "Generate Form 10-Q, quarter to 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526456890/ck0002100782-20260930.htm",
+     "date": "2026-11-12"
+    },
+    {
+     "name": "Generate Q3 2026 results release",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526456921/ck0002100782-ex99_1.htm",
+     "date": "2026-11-12"
+    },
+    {
+     "name": "Generate 8-K with ERS 2026 GB-0895 posters",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526365556/",
+     "date": "2026-08-26"
+    },
+    {
+     "name": "Generate and Zealand collaboration release (news mirror)",
+     "url": "https://www.stocktitan.net/news/GENB/generate-biomedicines-and-zealand-pharma-enter-collaboration-and-iygm0ugi3n9v.html",
+     "date": "2026-10-13"
+    },
+    {
+     "name": "stockanalysis.com GENB quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/genb/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "ABSI",
+   "name": "Absci",
+   "group": "Built on AI",
+   "kind": "",
+   "oneLine": "Absci has its own generative antibody models and lab, but its one active clinical drug is an improved antibody against a known target with only safety data so far, and little partner money.",
+   "leadDrug": {
+    "name": "ABS-201",
+    "what": "half-life-extended anti-prolactin-receptor antibody, androgenetic alopecia (then endometriosis)",
+    "stage": "Phase 1/2a (HEADLINE)"
+   },
+   "drugsInHumans": 1,
+   "aiOriginDrugsInHumans": 1,
+   "scores": {
+    "a": {
+     "score": 4,
+     "why": "Its one drug in an active trial, ABS-201, is called AI-designed in company releases (the 10-K does not say how it was made); ABS-101, also called AI-designed, was dosed and shelved."
+    },
+    "b": {
+     "score": 4,
+     "why": "Origin-1 diffusion and sequence models design antibodies from scratch, by its account validated on four targets, but that is shown only in preclinical work; for ABS-201 the AI improved an antibody against a known target."
+    },
+    "c": {
+     "score": 3,
+     "why": "Own models with 2026 workshop papers and a mAbs paper, own 77,974 sq ft lab; computing on unnamed clouds plus an AMD collaboration; 140 staff and R&D $81.4M, so modest scale."
+    },
+    "d": {
+     "score": 2,
+     "why": "ABS-201 Phase 1 shows safety and a half-life of at least 65 days only; partner revenue was $2.8M in 2025 and $0.8M in nine months of 2026."
+    }
+   },
+   "scoreNote": "The two scorers were one point apart on own technology and scale (3 and 4); the lower score is shown.",
+   "evidence": {
+    "a": "One drug is in an active trial (ABS-201); a second, ABS-101 (anti-TL1A), was dosed in a Phase 1 and shelved for partnering in November 2025. The company calls both AI-designed in releases; the 10-K does not say which method produced ABS-201. None is licensed in.",
+    "b": "A lab-in-a-loop platform: Origin-1 (AbsciDiff diffusion model, AbsciGen, AbsciBind) designs antibodies to new epitopes from scratch, by its account validated on four targets; models also optimise affinity, developability and half-life; reverse immunology finds targets. For ABS-201 the AI engineered a better antibody against a target others had validated.",
+    "c": "Own models, with 2026 workshop papers and a mAbs paper; data from its own 77,974 sq ft lab; computing on unnamed cloud providers plus an AMD collaboration ($20.0M equity, January 2025). 140 staff at end-2025, '100+' by November 2026; R&D $81.4M in 2025.",
+    "d": "ABS-201 interim Phase 1: 32 healthy volunteers, no serious adverse events, half-life at least 65 days; no efficacy data (13-week hair data guided for December 2026, not filed by 8 Dec). Partner revenue only $2.8M in 2025 and $0.8M in nine months of 2026; AstraZeneca (up to $247M) and Almirall (about $650M) headline values, nothing partnered in the clinic. Lilly bought $40M of stock with no program rights."
+   },
+   "against": "ABS-101 set aside after Phase 1; partner revenue shrinking and the promised large-pharma deal not signed. Value now rests on one antibody against a known target. Showcase de novo programs (ABS-301, ABS-501) dropped from 2026 materials.",
+   "gaps": "ABS-201 13-week hair data (due December 2026); ABS-101 participant numbers and half-life; amounts actually received from AstraZeneca, Almirall and Merck; computational headcount; cloud providers.",
+   "sources": [
+    {
+     "name": "Absci Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000068/absi-20251231.htm",
+     "date": "2026-03-24"
+    },
+    {
+     "name": "Absci Form 10-Q, quarter to 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000152/absi-20260930.htm",
+     "date": "2026-11-12"
+    },
+    {
+     "name": "Absci Q3 2026 results release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm",
+     "date": "2026-11-12"
+    },
+    {
+     "name": "Absci corporate presentation, November 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/corporatepresentationnov.htm",
+     "date": "2026-11-12"
+    },
+    {
+     "name": "ABS-201 HEADLINE interim Phase 1 release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000118/exhibit991-26x06x23pr.htm",
+     "date": "2026-06-24"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07317544",
+     "url": "https://clinicaltrials.gov/study/NCT07317544",
+     "date": "2026-12-08"
+    },
+    {
+     "name": "stockanalysis.com ABSI quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/absi/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "RLAY",
+   "name": "Relay Therapeutics",
+   "group": "Built on AI",
+   "kind": "computational design",
+   "oneLine": "Relay's simulation-led design produced an FDA-approved drug and a Phase 3 breast-cancer drug, but it does not call this AI and has cut its discovery engine sharply.",
+   "leadDrug": {
+    "name": "zovegalisib (RLY-2608)",
+    "what": "allosteric, mutant-selective PI3Kalpha inhibitor, HR+/HER2- breast cancer and vascular anomalies",
+    "stage": "Phase 3 (ReDiscover-2, 540 patients)"
+   },
+   "drugsInHumans": 2,
+   "aiOriginDrugsInHumans": 1,
+   "scores": {
+    "a": {
+     "score": 4,
+     "why": "Both company-run clinical drugs (zovegalisib, RLY-8161) and the approved, out-licensed lirafugratinib were found in-house; the company credits Dynamo by name for zovegalisib, the lead, and lirafugratinib, but not for RLY-8161."
+    },
+    "b": {
+     "score": 3,
+     "why": "Dynamo is cryo-EM structures, long molecular-dynamics simulations, pocket finding and virtual screening ranking compounds for chemists; the 10-K never says AI and uses machine learning once."
+    },
+    "c": {
+     "score": 2,
+     "why": "Simulation came from D. E. Shaw Research ($9.9M a year, term ended August 2025) and machine learning from the ZebiAI purchase; no named models or compute; external platform spending fell from $76.4M (2024) to $12.1M in nine months of 2026; 192 staff."
+    },
+    "d": {
+     "score": 5,
+     "why": "Platform drug lirafugratinib was FDA-approved on a 46% response rate in 116 patients, and Genentech paid $121.8M for platform drug migoprotafib (later returned)."
+    }
+   },
+   "scoreNote": "",
+   "evidence": {
+    "a": "Two drugs are in company-run trials (zovegalisib, RLY-8161) and one is approved and out-licensed (lirafugratinib, FDA 23 Sep 2026, Elevar). All were found in-house; the company credits the Dynamo platform by name for zovegalisib and lirafugratinib but names no method for RLY-8161.",
+    "b": "Dynamo is 'Motion-Based Drug Design': cryo-EM structures, long molecular-dynamics simulations, pocket finding, virtual screening and computational ranking of compounds for chemists. Item 1 of the 10-K never says 'AI' and uses 'machine learning' once; the website adds machine-learning models and a DNA-encoded library platform.",
+    "c": "Long simulations came from D. E. Shaw Research ($9.9M a year), whose research term ended 16 Aug 2025; machine learning came with the ZebiAI purchase (2021), whose earn-outs are carried at zero. No named models or compute. 192 staff at end-2025 (from 261); external platform and preclinical spending fell from $76.4M (2024) to $12.1M in nine months of 2026.",
+    "d": "Lirafugratinib: FDA approval on a 46% response rate in 116 cholangiocarcinoma patients (single arm). Zovegalisib with fulvestrant: median progression-free survival 11.1 months, 43% response (15 of 35), single arm; Breakthrough designation. Genentech paid $121.8M for migoprotafib, then returned it; Elevar has paid $18.7M; no one pays for the platform."
+   },
+   "against": "The research engine was cut by about 80% of run-rate spend and roughly 70 people in 2025; D. E. Shaw work ended; ZebiAI did not pay out; a partner returned a platform drug. The lead's evidence is single-arm until ReDiscover-2 (enrolment complete mid-2027).",
+   "gaps": "Computational headcount, named models and compute; lirafugratinib royalty rates and any approval milestone to Relay; ASH 2026 ReInspire data (14 Dec 2026). The AI-origin count of 1 follows the company's own attribution; RLY-8161 is also an in-house discovery.",
+   "sources": [
+    {
+     "name": "Relay Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526076739/rlay-20251231.htm",
+     "date": "2026-02-26"
+    },
+    {
+     "name": "Relay Form 10-Q, quarter to 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447294/rlay-20260930.htm",
+     "date": "2026-11-04"
+    },
+    {
+     "name": "Relay Q3 2026 results release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447250/rlay-ex99_1.htm",
+     "date": "2026-11-04"
+    },
+    {
+     "name": "Relay 10-K note: commitments (D. E. Shaw Research)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526076739/R21.htm",
+     "date": "2026-02-26"
+    },
+    {
+     "name": "FDA approval of lirafugratinib",
+     "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-lirafugratinib-previously-treated-unresectable-locally-advanced-or-metastatic",
+     "date": "2026-09-23"
+    },
+    {
+     "name": "Relay 8-K: ReDiscover 400 mg fed data",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526107312/rlay-20260316.htm",
+     "date": "2026-03-16"
+    },
+    {
+     "name": "stockanalysis.com RLAY quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/rlay/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "SDGR",
+   "name": "Schrödinger",
+   "group": "Built on AI",
+   "kind": "physics-based, mainly software",
+   "oneLine": "Schrödinger's physics-led software designed its own two Phase 1 cancer drugs and helped create a psoriasis drug now under FDA review, but it is mainly a software seller stepping back from running trials.",
+   "leadDrug": {
+    "name": "SGR-1505",
+    "what": "MALT1 inhibitor, relapsed or refractory B-cell cancers",
+    "stage": "Phase 1"
+   },
+   "drugsInHumans": 2,
+   "aiOriginDrugsInHumans": 2,
+   "scores": {
+    "a": {
+     "score": 4,
+     "why": "Both own drugs in human trials (SGR-1505, SGR-3515) were designed on its platform; none licensed in; a third platform drug (SGR-2921) was stopped after two deaths."
+    },
+    "b": {
+     "score": 3,
+     "why": "The 10-K ranks physics first: FEP+ binding prediction, Glide docking and AutoDesigner enumeration, with machine learning (DeepAutoQSAR, Active Learning FEP+) for scale."
+    },
+    "c": {
+     "score": 4,
+     "why": "All core software is its own and sold commercially, with peer-reviewed FEP+ benchmarks (about 3,000 molecules, 90 projects); 850 staff, 363 with a PhD, R&D $173.1M; own hosting in New Jersey but no GPU counts; no lab data at scale."
+    },
+    "d": {
+     "score": 5,
+     "why": "Platform-derived zasocitinib (co-invented with Nimbus, now Takeda's) met both Phase 3 endpoints and is under FDA review; Novartis paid $150.0M upfront and equity payouts include $147.2M from Nimbus."
+    }
+   },
+   "scoreNote": "",
+   "evidence": {
+    "a": "Two own drugs are in Phase 1 (SGR-1505, SGR-3515), both designed on its platform; a third (SGR-2921) was stopped in August 2025 after two deaths. Nothing licensed in. Platform-derived drugs owned by others include Takeda's zasocitinib (FDA decision Q1 2027).",
+    "b": "A physics-based platform (FEP+ binding prediction, Glide docking, AutoDesigner enumeration of billions of variants) with machine learning (DeepAutoQSAR, Active Learning FEP+) for scale; the 10-K ranks physics above machine learning. Newer AI products: RetroSynth and the Bunsen agent (2026).",
+    "c": "All core software in-house and sold commercially; peer-reviewed benchmarks for FEP+. Own hosting in New Jersey plus unnamed cloud; NVIDIA and Google Cloud named for Bunsen. 850 staff, 363 with a PhD; R&D $173.1M in 2025.",
+    "d": "SGR-1505: response rate 25% (13 of 52), all seven Waldenström patients responded; SGR-3515: stable disease only. Software revenue $199.5M in 2025 (all top-20 pharma are customers); Novartis paid $150.0M upfront (milestone ceiling cut to $1.424B in 2026); equity payouts from Nimbus ($147.2M), Morphic ($47.6M) and Ajax (about $57.2M)."
+   },
+   "against": "Retreat from independent clinical development (November 2025) and no further trials planned after the current Phase 1s; staff cuts of about 60 in May 2025; software revenue down in nine months of 2026 and net dollar retention down to 100%. AI is a press-release label more than a filing claim.",
+   "gaps": "GPU counts and cloud providers for the core platform; headcount split; upfronts from Lilly, Otsuka, Sanofi, Simcere; updated SGR-1505 data at ASH (12 to 15 Dec 2026).",
+   "sources": [
+    {
+     "name": "Schrödinger Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/sdgr-20251231.htm",
+     "date": "2026-02-25"
+    },
+    {
+     "name": "Schrödinger Form 10-Q, quarter to 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000076/sdgr-20260930.htm",
+     "date": "2026-11-04"
+    },
+    {
+     "name": "Schrödinger Q3 2026 results release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000075/sdgr-20260930x8kxexx991.htm",
+     "date": "2026-11-04"
+    },
+    {
+     "name": "Schrödinger 10-K note: revenue recognition",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/R11.htm",
+     "date": "2026-02-25"
+    },
+    {
+     "name": "Takeda release: zasocitinib priority review",
+     "url": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/",
+     "date": "2026-09-14"
+    },
+    {
+     "name": "Schrödinger 8-K: Lilly completes Ajax acquisition",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000059/sdgr-20260629.htm",
+     "date": "2026-06-29"
+    },
+    {
+     "name": "stockanalysis.com SDGR quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/sdgr/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "IAM",
+   "name": "Iambic Therapeutics",
+   "group": "Built on AI",
+   "kind": "",
+   "oneLine": "Iambic's own structure and property models produced its HER2 drug, which has shown responses in an early single-arm trial, and it has started to draw pharma partner money.",
+   "leadDrug": {
+    "name": "IAM1363",
+    "what": "oral brain-penetrant pan-mutant HER2 inhibitor, HER2-altered solid tumours",
+    "stage": "Phase 1/2; registrational study in HER2+ breast cancer planned 2027"
+   },
+   "drugsInHumans": 1,
+   "aiOriginDrugsInHumans": 1,
+   "scores": {
+    "a": {
+     "score": 4,
+     "why": "Its one drug dosing in people, IAM1363, is credited to the platform, as are IAM217 (cleared to start) and IAM-C1 (preclinical); none licensed in."
+    },
+    "b": {
+     "score": 4,
+     "why": "NeuralPLexer (flow-matching generative structure prediction) and Enchant (property prediction) steer chemistry, with automated labs making and testing hundreds of compounds per programme weekly; no from-scratch generation is claimed for the clinical drug."
+    },
+    "c": {
+     "score": 4,
+     "why": "Own named models with figures (Enchant v3: 41 billion parameters, 4.5 trillion tokens, over 6,000 properties) and automated lab throughput; NVIDIA and Lambda as compute partners without GPU counts; 171 staff and $91.3M R&D in nine months without a computational split."
+    },
+    "d": {
+     "score": 3,
+     "why": "IAM1363 gave 36% partial responses (19 of 53) and 41% intracranial responses in a single-arm Phase 1/2; partner cash is about $47M from AbbVie plus $24.1M of collaboration revenue in nine months."
+    }
+   },
+   "scoreNote": "",
+   "evidence": {
+    "a": "One drug is dosing (IAM1363); IAM217 (KIF18A) has an FDA safe-to-proceed letter and a trial registered to start December 2026; IAM-C1 (CDK2/4) IND is due Q4 2026. The company credits all three to its platform; none licensed in.",
+    "b": "NeuralPLexer, a flow-matching generative model, predicts protein-ligand structures (it 'provided all structural enablement' for IAM217, the company says); Enchant predicts preclinical and clinical properties. Automated chemistry and biology make and test hundreds of compounds per program weekly and feed results back to the models.",
+    "c": "Own named models; Enchant v3 (September 2026) is described as a 41-billion-parameter model pretrained on 4.5 trillion tokens over 6,000+ properties. NVIDIA and Lambda named as partners; AWS hosts partner data; no GPU count. 171 employees (September 2026); R&D $77.5M in 2025, $91.3M in nine months of 2026.",
+    "d": "IAM1363 at ESMO 2026 (960 mg, pretreated HER2 cancers): partial responses 36% (19 of 53), intracranial 41% (9 of 22); grade 3 related events 5.9% of 68. Paying partners: AbbVie (about $47M upfront received October 2026), Bayer (undisclosed upfront), Takeda ($1.0M milestone in Q3 2026); collaboration revenue $24.1M in nine months of 2026."
+   },
+   "against": "Only single-arm Phase 1/2 data in a target with approved drugs. The company calls its approach novel and unproven and says no internal or partnered program has produced an approved drug. Most partner terms are undisclosed; nine-month 2026 net loss $88.6M.",
+   "gaps": "Prospectus business section not reached (collaboration terms, data volumes); upfronts from Bayer, Takeda, Lundbeck, Revolution Medicines and Jazz; computational headcount; IAM1363 responses by tumour type.",
+   "sources": [
+    {
+     "name": "Iambic IPO prospectus (424B4)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526422865/iambic_inception_424b4.htm",
+     "date": "2026-10-14"
+    },
+    {
+     "name": "Iambic Form 10-Q, quarter to 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526468537/iam-20260930.htm",
+     "date": "2026-11-19"
+    },
+    {
+     "name": "Iambic Q3 2026 business update and results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526462184/iam-ex99_1.htm",
+     "date": "2026-11-16"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06253871 (IAM1363) and NCT07972458 (IAM217)",
+     "url": "https://clinicaltrials.gov/study/NCT06253871",
+     "date": "2026-12-09"
+    },
+    {
+     "name": "stockanalysis.com IAM quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/iam/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "CGEN",
+   "name": "Compugen",
+   "group": "Built on AI",
+   "kind": "AI picks the targets",
+   "oneLine": "Compugen's computational platform found the targets behind four clinical antibodies, including a partner's Phase 3 drug, but it does not design the molecules and its own drug's results are modest so far.",
+   "leadDrug": {
+    "name": "COM701",
+    "what": "anti-PVRIG antibody, maintenance in platinum-sensitive ovarian cancer",
+    "stage": "randomised Phase 2 (MAIA-ovarian, 62 patients); results by end Q1 2027"
+   },
+   "drugsInHumans": 4,
+   "aiOriginDrugsInHumans": 4,
+   "scores": {
+    "a": {
+     "score": 2,
+     "why": "All four antibodies in people aim at targets (PVRIG, TIGIT, IL-18BP) the company says its computational platform found, but the antibodies themselves were made conventionally."
+    },
+    "b": {
+     "score": 3,
+     "why": "Unigen analyses genomic, single-cell, proteomic, spatial and image data to predict new drug targets; target selection only, no molecule design."
+    },
+    "c": {
+     "score": 2,
+     "why": "Platform built in-house over many years (TIGIT predicted in 2009, by its account) but no models, data volumes, compute or staff are documented; R&D $19.1M in nine months."
+    },
+    "d": {
+     "score": 4,
+     "why": "Partners paid about $100M for computationally found targets (Gilead $60M upfront plus $30M at IND, AstraZeneca $10M), and AstraZeneca's rilvegostomig is in 12 Phase 3 trials; own COM701 shows only 17% to 20% responses in small cohorts."
+    }
+   },
+   "scoreNote": "The two scorers were one point apart on own technology and scale (2 and 3); the lower score is shown.",
+   "evidence": {
+    "a": "Four antibodies are in people: COM701 and COM902 (own), rilvegostomig (AstraZeneca, 12 Phase 3 trials) and GS-0321 (Gilead, Phase 1). The company says the targets of all four (PVRIG, TIGIT, IL-18BP) were found computationally; the antibodies themselves were made conventionally.",
+    "b": "Unigen, described as an AI/ML computational discovery platform, analyses genomic, single-cell, proteomic and spatial data and tissue images to predict new drug targets; UnigenX (October 2026) extends it to tumour antigens for T-cell engagers. Target selection only, no molecule design.",
+    "c": "Platform built in-house over many years (TIGIT predicted in 2009, by its account). No compute, data volumes, model names or headcount in the portions read. R&D $19.1M in nine months of 2026.",
+    "d": "COM701 combinations: 4 of 20 and 4 of 24 responses in small cohorts; COM902 alone, stable disease at best. Gilead paid $60M upfront and $30M on IND (2024), up to $758M more; AstraZeneca $10M upfront plus milestones, up to $195M more and royalties."
+   },
+   "against": "Own-drug data are modest and single-arm until MAIA-ovarian reads out. Only two of four partnerships remain in effect. The computational target calls are old; the newer platform output has no clinical candidate.",
+   "gaps": "Employees and computational headcount; compute; rilvegostomig clinical figures (AstraZeneca's ARTEMIDE-01 overall survival); only three sources opened.",
+   "sources": [
+    {
+     "name": "Compugen Form 20-F for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326000663/zk2634416.htm",
+     "date": "2026-03-02"
+    },
+    {
+     "name": "Compugen Q3 2026 results (6-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326005086/exhibit_99-1.htm",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "stockanalysis.com CGEN quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/cgen/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "GPCR",
+   "name": "Structure Therapeutics",
+   "group": "Built on AI",
+   "kind": "computational design",
+   "oneLine": "Structure designed its oral GLP-1 pill with structure-based computation, much of it Schrödinger's, and that drug has positive randomised Phase 2b results, but it does not describe any AI of its own.",
+   "leadDrug": {
+    "name": "aleniglipron (GSBR-1290)",
+    "what": "oral small-molecule GLP-1 receptor agonist, obesity",
+    "stage": "Phase 3 (ACCOMPLISH-1 and -2, up to 4,700 participants); topline H2 2028"
+   },
+   "drugsInHumans": 2,
+   "aiOriginDrugsInHumans": 2,
+   "scores": {
+    "a": {
+     "score": 4,
+     "why": "Both drugs dosing (aleniglipron, ACCG-2671) came from its structure-based computational work, the second from the amylin programme run with Schrödinger; none licensed in."
+    },
+    "b": {
+     "score": 2,
+     "why": "Physics-based binding prediction and Schrödinger tools rank designs for chemists inside a structural-biology platform; no in-house AI model is described and the company does not call its platform AI."
+    },
+    "c": {
+     "score": 2,
+     "why": "Structural biology is in-house but computational chemistry is largely Schrödinger's under 2020 and 2023 agreements; no own model, compute, data volume or computational staff given."
+    },
+    "d": {
+     "score": 4,
+     "why": "Aleniglipron's randomised Phase 2b gave 11.3% placebo-adjusted weight loss at 120 mg and it is now in Phase 3; no partner pays for the platform."
+    }
+   },
+   "scoreNote": "The two scorers were one point apart on what the ai does (2 and 3); the lower score is shown.",
+   "evidence": {
+    "a": "Two drugs are dosing: aleniglipron, designed on its structure-based platform, and ACCG-2671 (oral amylin agonist), from the amylin program run with Schrödinger; ACCG-3535 enters Phase 1 in Q4 2026. Two older drugs (ANPA-0073, LTSE-2578) finished Phase 1 and are parked. None licensed in.",
+    "b": "Cryo-EM and other structures of GPCRs, physics-based prediction of binding affinity to optimise molecules in silico before synthesis, and Schrödinger's tools (physics plus machine learning) for screening; DNA-encoded libraries via Basecamp Bio. Computation ranks designs for chemists; no in-house AI model is described.",
+    "c": "Structural biology and chemistry in-house; computational chemistry largely from Schrödinger under 2020 and 2023 agreements. No named in-house model, compute, data volumes or computational headcount in the portion read. Q3 2026 R&D $134.6M, mostly clinical.",
+    "d": "Aleniglipron Phase 2b ACCESS (230 enrolled, 36 weeks): placebo-adjusted weight loss 11.3% at 120 mg; extension up to 16.2% at 72 weeks with under 5% discontinuing for adverse events. No partner pays for the platform; no collaboration revenue."
+   },
+   "against": "The company does not call its own platform AI and relies on a third party for computation. The targets (GLP-1, amylin) are well known; the claim is about making them oral. Shares fell from a 52-week high of $94.90 to $18.51 for reasons not established today.",
+   "gaps": "Cause of the share-price fall; whether the stockanalysis share count is in ADS terms; Schrödinger agreement terms; any in-house machine-learning tools.",
+   "sources": [
+    {
+     "name": "Structure Therapeutics Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926020562/gpcr-20251231x10k.htm",
+     "date": "2026-02-26"
+    },
+    {
+     "name": "Structure Q3 2026 results (8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926124494/tm2629207d1_ex99-1.htm",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "stockanalysis.com GPCR quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/gpcr/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "IBIO",
+   "name": "iBio",
+   "group": "Built on AI",
+   "kind": "",
+   "oneLine": "iBio is a very small antibody developer whose AI tools optimised a licensed-in obesity antibody now in Phase 1, with safety data only and no paying partner.",
+   "leadDrug": {
+    "name": "IBIO-600",
+    "what": "long-acting anti-myostatin antibody, obesity and muscle preservation",
+    "stage": "Phase 1 (single ascending dose)"
+   },
+   "drugsInHumans": 1,
+   "aiOriginDrugsInHumans": 1,
+   "scores": {
+    "a": {
+     "score": 3,
+     "why": "Its one drug in people, IBIO-600, was identified by partner AstralBio using iBio's technology and then licensed in; held below 4 because the molecule came in from outside."
+    },
+    "b": {
+     "score": 2,
+     "why": "StableHu (generative sequence optimisation) and AI epitope steering refine antibodies found by mammalian-display screening; one step within a lab-led process."
+    },
+    "c": {
+     "score": 2,
+     "why": "Own named tools, with StableHu said to be trained on over 1 billion antibody sequences, but 23 staff, unnamed cloud computing, no benchmarks, and R&D of $19.6M a year."
+    },
+    "d": {
+     "score": 2,
+     "why": "IBIO-600 Phase 1 reports only no safety findings stopping escalation in 31 participants; no partner pays, and iBio pays AstralBio $750,000 per licensed programme."
+    }
+   },
+   "scoreNote": "The two scorers were one point apart on what the ai does (2 and 3) and on own technology and scale (2 and 3); the lower score is shown.",
+   "evidence": {
+    "a": "One drug in people (IBIO-600); IBIO-610 (Activin E) is registered to start in December 2026. Both were identified by partner AstralBio using iBio's technology, by the company's account, and then licensed in. Other programs are preclinical.",
+    "b": "Four named parts: an AI-enabled epitope-steering engine, StableHu (generative AI for antibody sequence optimisation), mammalian display (lab screening) and EngageTx (CD3 antibody panel). For IBIO-600 the AI optimised antibodies found by screening rather than designing from scratch (my reading of the filing).",
+    "c": "StableHu trained on over 1 billion human antibody sequences, by its account; unnamed cloud computing; 23 employees; R&D $19.6M in the year to 30 Jun 2026.",
+    "d": "IBIO-600 Phase 1: 31 participants in four cohorts with no safety findings stopping dose escalation; the long half-life is from monkeys. No platform partner pays; payments run from iBio to AstralBio ($750,000 per licensed program)."
+   },
+   "against": "Both drugs nearest the clinic were licensed in from AstralBio. Tiny scale, no benchmarks, no efficacy data. Market value below cash and securities (about $76.7M); share price under $1.",
+   "gaps": "What AstralBio is and whether it is related to iBio; computational staff and compute provider; any Nasdaq minimum-price notice; the unnamed services partner.",
+   "sources": [
+    {
+     "name": "iBio Form 10-K for the year to 30 Jun 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1420720/000142072026000020/ibio-20260731x10k.htm",
+     "date": "2026-08-28"
+    },
+    {
+     "name": "iBio Form 10-Q, quarter to 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1420720/000142072026000036/ibio-20260930x10q.htm",
+     "date": "2026-11-10"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07487376 (IBIO-600)",
+     "url": "https://clinicaltrials.gov/study/NCT07487376",
+     "date": "2026-12-08"
+    },
+    {
+     "name": "stockanalysis.com IBIO quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/ibio/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "EVAX",
+   "name": "Evaxion A/S",
+   "group": "Built on AI",
+   "kind": "",
+   "oneLine": "Evaxion's models choose the targets of its personalised melanoma vaccine, which showed responses in a small uncontrolled trial, but the company is tiny and has no partner for it.",
+   "leadDrug": {
+    "name": "EVX-01",
+    "what": "personalised neoantigen peptide vaccine with pembrolizumab, advanced melanoma",
+    "stage": "Phase 2 completed (three-year follow-up)"
+   },
+   "drugsInHumans": 1,
+   "aiOriginDrugsInHumans": 1,
+   "scores": {
+    "a": {
+     "score": 4,
+     "why": "Its one drug through human trials, EVX-01, has each patient's neoantigen content chosen by the AI-Immunology models; nothing licensed in."
+    },
+    "b": {
+     "score": 2,
+     "why": "The AI predicts which neoantigens provoke an immune response and so chooses what the personalised vaccine encodes (89% target precision reported); no drug-molecule design."
+    },
+    "c": {
+     "score": 2,
+     "why": "Own models but unnamed in the filings read, with no compute, data volume or benchmark; 45 full-time staff and R&D $6.9M in nine months."
+    },
+    "d": {
+     "score": 3,
+     "why": "EVX-01 with pembrolizumab: 12 of 16 responded in a single-arm Phase 2, with T-cell responses to the chosen targets; MSD paid only $7.5M for a different vaccine."
+    }
+   },
+   "scoreNote": "The two scorers were one point apart on own technology and scale (2 and 3); the lower score is shown.",
+   "evidence": {
+    "a": "One drug through human trials (EVX-01), whose neoantigen targets are chosen by its AI platform; EVX-04 (AML vaccine) trial application planned before end-2026. Other vaccines (EVX-03, EVX-B2, EVX-B3 licensed to MSD, EVX-B4) are preclinical.",
+    "b": "AI-Immunology is a set of prediction models built from shared modules that predict which tumour neoantigens or pathogen antigens trigger immune responses, and the company designs vaccines from them; it reports 89% 'vaccine target precision' for EVX-01. Target selection and vaccine design, not drug-molecule design.",
+    "c": "Own models; no compute, data volume or benchmark in the portions read. 45 full-time equivalents at end-2025; R&D $6.9M in nine months of 2026.",
+    "d": "EVX-01 Phase 2 (16 patients, with pembrolizumab): 12 of 16 responded (75%), 4 complete, at two years; responses held through three years (company figures via secondary source). MSD paid $7.5M to license EVX-B3 in 2025; no revenue in nine months of 2026."
+   },
+   "against": "No randomised data and no partner for EVX-01; no late-stage trial started. R&D narrowed to immuno-oncology in November 2026. Cash $13.3M, accumulated deficit $126.2M.",
+   "gaps": "Primary source for the three-year EVX-01 figures (ESMO poster not opened); MSD milestones after the $7.5M; model names, compute; ADS ratio.",
+   "sources": [
+    {
+     "name": "Evaxion Form 20-F for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828253/000117184326001346/evax20251231_20f.htm",
+     "date": "2026-03-05"
+    },
+    {
+     "name": "Evaxion Q3 2026 business update (6-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828253/000117184326007577/exh_991.htm",
+     "date": "2026-11-19"
+    },
+    {
+     "name": "Pharmacally report on three-year EVX-01 data (secondary)",
+     "url": "https://pharmacally.com/evaxion-three-year-phase-2-evx-01-esmo-2026-advanced-melanoma/",
+     "date": "2026-10"
+    },
+    {
+     "name": "stockanalysis.com EVAX quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/evax/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "GANX",
+   "name": "Gain Therapeutics",
+   "group": "Built on AI",
+   "kind": "computational design",
+   "oneLine": "Gain's licensed computational screening platform found its one Parkinson's drug, which has small open-label biomarker data, and the company is short of cash.",
+   "leadDrug": {
+    "name": "rexaceract (GT-02287)",
+    "what": "oral small molecule that stabilises the enzyme GCase, Parkinson's disease",
+    "stage": "Phase 1b complete; Phase 2 start Q1 2027"
+   },
+   "drugsInHumans": 1,
+   "aiOriginDrugsInHumans": 1,
+   "scores": {
+    "a": {
+     "score": 4,
+     "why": "Its one drug in people, rexaceract, and all pipeline programmes are credited to the Magellan computational platform."
+    },
+    "b": {
+     "score": 3,
+     "why": "Magellan finds allosteric sites on AI-predicted structures and runs AI-driven virtual screening with simulation methods; site finding and ranking, not generative design."
+    },
+    "c": {
+     "score": 1,
+     "why": "Magellan was licensed in from Minoryx in 2017; no models, data, compute or staff of its own documented; R&D $6.3M in nine months."
+    },
+    "d": {
+     "score": 2,
+     "why": "Open-label Phase 1b in 13 patients with stable motor scores and a 53% GCase rise in one Phase 1a cohort; no paying partner, only small grants."
+    }
+   },
+   "scoreNote": "The two scorers were one point apart on own technology and scale (1 and 2); the lower score is shown.",
+   "evidence": {
+    "a": "One drug in people (rexaceract); the 10-K says Magellan identified the binding sites and molecules for all pipeline programs. Other programs are in research.",
+    "b": "Magellan finds allosteric binding sites on disease proteins, using AI-predicted structures such as AlphaFold as inputs, and runs AI-driven virtual screening of libraries of potentially trillions of compounds; a licensed patent covers a mixed explicit-solvent simulation method. Site finding and ranking, not generative design.",
+    "c": "Platform licensed in from Minoryx (2017), whose director chairs Gain's board. No compute partner, data volumes, benchmarks or headcount disclosed; R&D $6.3M in nine months of 2026.",
+    "d": "Phase 1a (72 healthy volunteers): no serious adverse events; GCase activity up 53% in the one cohort analysed. Phase 1b: 13 patients over 12 months with stable motor scores and CSF glucosylsphingosine reduced or unchanged in all 11 evaluable; open label. No paying partner; small grants only."
+   },
+   "against": "Platform not built in-house; open-label biomarker data only; cash $11.7M and funding needed beyond Q2 2027; share price below $1.",
+   "gaps": "Employees; Minoryx licence terms; any Nasdaq bid-price notice.",
+   "sources": [
+    {
+     "name": "Gain Therapeutics Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926035188/ganx-20251231x10k.htm",
+     "date": "2026-03-26"
+    },
+    {
+     "name": "Gain Therapeutics Form 10-Q, quarter to 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926125167/ganx-20260930x10q.htm",
+     "date": "2026-11-10"
+    },
+    {
+     "name": "Gain Therapeutics 8-K on Phase 1b data",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926129142/tm2630095d1_8k.htm",
+     "date": "2026-11-17"
+    },
+    {
+     "name": "stockanalysis.com GANX quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/ganx/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "LTRN",
+   "name": "Lantern Pharma",
+   "group": "Built on AI",
+   "kind": "AI picks patients and uses",
+   "oneLine": "Lantern uses machine learning to choose patients and indications for licensed cancer drugs, with tiny early data and going-concern doubt.",
+   "leadDrug": {
+    "name": "LP-300 (Tavocept)",
+    "what": "chemotherapy add-on for never-smokers with advanced NSCLC",
+    "stage": "Phase 2 (HARMONIC)"
+   },
+   "drugsInHumans": 3,
+   "aiOriginDrugsInHumans": 0,
+   "scores": {
+    "a": {
+     "score": 2,
+     "why": "All three clinical drugs were licensed or bought; RADR is credited only with choosing their indications, biomarkers and combinations."
+    },
+    "b": {
+     "score": 2,
+     "why": "Machine learning over a claimed 200 billion oncology data points selects patients, biomarkers and combinations; no molecule design."
+    },
+    "c": {
+     "score": 2,
+     "why": "Own cloud-based platform with company-reported accuracy figures and no independent benchmark; R&D $5.1M in nine months; staff not found."
+    },
+    "d": {
+     "score": 1,
+     "why": "No AI-origin drug; the only human signal is a 7-patient lead-in for a licensed drug (43% response); no paying partner."
+    }
+   },
+   "scoreNote": "The two scorers were one point apart on own technology and scale (2 and 3) and on proof (1 and 2); the lower score is shown.",
+   "evidence": {
+    "a": "Three drugs in people (LP-300, LP-184/STAR-001, LP-284); all came from licences or purchases (BioNumerik, AF Chemicals). The filings name no clinical drug as discovered by RADR; the company credits RADR with choosing indications, biomarkers and combinations.",
+    "b": "RADR holds 'more than 200 billion' oncology data points and 200+ machine-learning algorithms that narrow gene features to fewer than 50 biomarkers, plus modules for combinations and blood-brain-barrier prediction (94% accuracy claimed). Patient and indication selection, not molecule design. A generative-AI research tool (withZeta.ai) launched in January 2026.",
+    "c": "Own platform, cloud-based (Code Ocean, AWS); company-reported accuracy figures, no independent benchmark. R&D $5.1M in nine months of 2026; staff not found.",
+    "d": "LP-300 lead-in (7 patients): 43% response, 86% clinical benefit; LP-284: one complete metabolic response; LP-184 Phase 1a results not reported. No paying platform partner; no platform revenue."
+   },
+   "against": "All clinical molecules licensed or acquired; cash $7.6M with going-concern doubt; Nasdaq deficiency notice (deadline 24 Mar 2027); a $2.0M settlement with a former consultant (November 2026).",
+   "gaps": "LP-184 Phase 1a results; employees; the outcome of the 7 Dec 2026 shareholder vote (8-K Item 5.07 not opened).",
+   "sources": [
+    {
+     "name": "Lantern Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226013612/form10-k.htm",
+     "date": "2026-03-30"
+    },
+    {
+     "name": "Lantern Form 10-Q, quarter to 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226052848/form10-q.htm",
+     "date": "2026-11-17"
+    },
+    {
+     "name": "Lantern 8-K: Nasdaq notice",
+     "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226045344/form8-k.htm",
+     "date": "2026-10-01"
+    },
+    {
+     "name": "Lantern 8-K: settlement agreement",
+     "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226054494/form8-k.htm",
+     "date": "2026-11-27"
+    },
+    {
+     "name": "stockanalysis.com LTRN quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/ltrn/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "NRIX",
+   "name": "Nurix Therapeutics",
+   "group": "Material use",
+   "kind": "",
+   "oneLine": "Nurix's library-screening engine with machine learning produced every drug it has in people, including a BTK degrader that Roche paid $700M for, though AI's exact share of the work is not shown.",
+   "leadDrug": {
+    "name": "bexobrutideg (NX-5948)",
+    "what": "oral BTK degrader, relapsed or refractory CLL/SLL",
+    "stage": "Phase 3 (DAYBreak CLL-306 vs pirtobrutinib) and pivotal Phase 2"
+   },
+   "drugsInHumans": 4,
+   "aiOriginDrugsInHumans": 4,
+   "scores": {
+    "a": {
+     "score": 4,
+     "why": "All four drugs in people, including the Phase 3 lead bexobrutideg, are credited to its DEL-AI discovery engine; held below 5 because that engine is led by DNA-encoded-library screening and AI's share is not shown."
+    },
+    "b": {
+     "score": 3,
+     "why": "The company says machine learning trained on hundreds of billions of binding signatures and data from tens of thousands of degraders runs through every discovery step, but no model is named and the engine is built on laboratory library screening."
+    },
+    "c": {
+     "score": 3,
+     "why": "Own data at large documented scale (over 5 billion library compounds, over 100 E3 ligases screened); no named models, compute or computational headcount."
+    },
+    "d": {
+     "score": 4,
+     "why": "Roche paid $700M upfront for the platform's BTK degrader and partners paid $482.0M before that; human data are single-arm (83.0% response), not yet controlled."
+    }
+   },
+   "scoreNote": "The two scorers were one point apart on pipeline from the platform (4 and 5) and on what the ai does (3 and 4); the lower score is shown.",
+   "evidence": {
+    "a": "Four drugs in people (bexobrutideg, NX-1607, GS-6791 with Gilead, NX-3911 with Sanofi, reverting to Nurix); zelebrudomide was discontinued in 2026. The company credits its DEL-AI engine for its whole pipeline; none licensed in.",
+    "b": "DNA-encoded libraries of over 5 billion compounds, degrader design, automated chemistry and direct-to-biology screening, with machine learning 'to enable all aspects of discovery' (company's words), trained on hundreds of billions of binding signatures and PK/PD data from tens of thousands of degraders.",
+    "c": "Own library and screening data at the scale above; over 100 E3 ligases screened. No named models, compute partner or computational headcount in the portion read.",
+    "d": "Bexobrutideg: response rate 83.0% and median PFS 22.1 months in pretreated CLL; adverse-event discontinuations 5.6% of 142. Roche paid $700M upfront (license revenue $653.2M in the quarter to 31 Aug 2026); Sanofi about $139M to date; $482.0M from partners to November 2025."
+   },
+   "against": "Not an AI company by its own description; AI appears in one line of the results release. Zelebrudomide dropped; Sanofi handed back STAT6 in December 2026. BTK degradation competes with approved inhibitors.",
+   "gaps": "Roche milestones and cost-sharing; named models, compute, computational headcount.",
+   "sources": [
+    {
+     "name": "Nurix Form 10-K for the year to 30 Nov 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000016/nrix-20251130.htm",
+     "date": "2026-01-28"
+    },
+    {
+     "name": "Nurix fiscal Q3 2026 results (8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000048/nrix-20261013xexx991.htm",
+     "date": "2026-10-13"
+    },
+    {
+     "name": "Nurix 8-K: Sanofi STAT6 termination",
+     "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000058/nrix-20261202.htm",
+     "date": "2026-12-08"
+    },
+    {
+     "name": "stockanalysis.com NRIX quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/nrix/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "GLUE",
+   "name": "Monte Rosa Therapeutics",
+   "group": "Material use",
+   "kind": "",
+   "oneLine": "Monte Rosa's degrader engine, with AI as one part, produced all three of its clinical drugs and has drawn over $300M of upfronts, though the human data so far are biomarkers.",
+   "leadDrug": {
+    "name": "MRT-6160 (Novartis); own lead MRT-8102",
+    "what": "VAV1 degrader for immune diseases (Novartis); NEK7 degrader for inflammation (own)",
+    "stage": "Phase 2 (Novartis); MRT-8102 Phase 1 done, Phase 2 gout start Q4 2026"
+   },
+   "drugsInHumans": 3,
+   "aiOriginDrugsInHumans": 3,
+   "scores": {
+    "a": {
+     "score": 4,
+     "why": "All three drugs in people (MRT-6160, MRT-8102, MRT-2359) are credited to the QuEEN engine; held below 5 because AI is one part of a mostly experimental engine and its contribution is not quantified."
+    },
+    "b": {
+     "score": 2,
+     "why": "AI models, including the named fAIceit, find ligases and degrons and guide in-silico screening, but AI is one component of a loop led by screening, proteomics and structural biology."
+    },
+    "c": {
+     "score": 3,
+     "why": "Own named model (fAIceit, unpublished) and own data (a library of over 75,000 molecules, proteomics, cryo-EM); no compute or computational headcount."
+    },
+    "d": {
+     "score": 4,
+     "why": "Roche $50M and Novartis $150M plus $120.0M upfront, with $87.5M of Phase 2 milestones in 2026; human data are biomarker effects (over 90% VAV1 degradation, CRP down 85%), no controlled efficacy."
+    }
+   },
+   "scoreNote": "The two scorers were one point apart on what the ai does (2 and 3); the lower score is shown.",
+   "evidence": {
+    "a": "Three drugs in people (MRT-6160, MRT-8102, MRT-2359), all from its QuEEN discovery engine by the company's account; none licensed in. CDK2 and cyclin E1 INDs slipped to 2027.",
+    "b": "QuEEN joins AI/ML engines (one named model, fAIceit, geometric deep learning on protein surfaces) to high-throughput screening, structural biology and proteomics; AI finds reprogrammable ligases and degrons and guides in-silico screening. AI is one component of a mostly experimental loop.",
+    "c": "Own models and own data (screening, proteomics, cryo-EM); a library of over 75,000 molecules across more than 1,000 scaffolds. No compute partner or computational headcount in the portion read.",
+    "d": "MRT-6160: VAV1 degradation above 90% in over 70 healthy volunteers. MRT-8102: CRP down 85% at four weeks; NEK7 degradation about 80% to 90% in 108 subjects. MRT-2359: PSA responses in all 5 AR-mutant patients. Roche $50M and Novartis $150M plus $120.0M upfronts; Phase 2 milestones of $50.0M and $37.5M in 2026."
+   },
+   "against": "The company does not quantify AI's contribution; efficacy data are small or biomarker-only; INDs slipped; shares down from $25.77 to $9.38.",
+   "gaps": "Computational headcount and compute; publications on fAIceit; cash actually received from the 2026 milestones; cause of share-price fall.",
+   "sources": [
+    {
+     "name": "Monte Rosa Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526109360/glue-20251231.htm",
+     "date": "2026-03-17"
+    },
+    {
+     "name": "Monte Rosa Q3 2026 results (8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526448527/glue-ex99_1.htm",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Monte Rosa 8-K: at-the-market agreements",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526478493/d69962d8k.htm",
+     "date": "2026-11-25"
+    },
+    {
+     "name": "stockanalysis.com GLUE quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/glue/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "ABCL",
+   "name": "AbCellera Biologics",
+   "group": "Material use",
+   "kind": "",
+   "oneLine": "AbCellera finds antibodies mainly by laboratory screening and uses AI only as a supporting tool, crediting none of its drugs or deals to it.",
+   "leadDrug": {
+    "name": "ABCL635",
+    "what": "anti-NK3R antibody, menopausal hot flashes",
+    "stage": "Phase 2 positive (August 2026); late-stage start expected 2027"
+   },
+   "drugsInHumans": 2,
+   "aiOriginDrugsInHumans": 0,
+   "scores": {
+    "a": {
+     "score": 0,
+     "why": "Both drugs in people (ABCL635, ABCL575) come from its laboratory antibody platform and neither, nor any preclinical programme, is attributed to AI."
+    },
+    "b": {
+     "score": 1,
+     "why": "The 10-K says AI tools are used in nearly all programmes but are never sufficient alone; no specific AI task (design, targets, patients) is described."
+    },
+    "c": {
+     "score": 2,
+     "why": "Computational engine Celium built on open-source software; about 13% of 562 staff are engineers and data scientists; no named model, benchmark, data volume or compute."
+    },
+    "d": {
+     "score": 1,
+     "why": "No AI-attributed drug or AI-attributed payment; ABCL635's positive randomised Phase 2 and the Jazz and Vertex upfronts are not presented as AI results."
+    }
+   },
+   "scoreNote": "The two scorers were one point apart on what the ai does (1 and 2); the lower score is shown.",
+   "evidence": {
+    "a": "Two own antibodies in people (ABCL635; ABCL575, which will not go past Phase 1). Both come from its own platform; the company attributes neither to AI design.",
+    "b": "Antibodies are found in natural immune responses of immunised animals and screened at single-cell level; the 10-K says AI and machine learning are used in nearly all programs but are never sufficient on their own. No generative design, target selection or patient selection is claimed.",
+    "c": "Computational engine Celium built on open-source software; about 13% of 562 staff are engineers and data scientists; no named model, benchmark, data volume or computing partner.",
+    "d": "ABCL635 Phase 2 (92 women): 5.3 fewer hot flashes a day than placebo at week 4. Jazz ($56M upfront) and Vertex ($28M upfront) paid for T-cell engager discovery in 2026; earlier Lilly COVID-19 royalties of $968.7M (2020 to 2022); none of this is presented as payment for AI."
+   },
+   "against": "The company tells no AI story in its filings; no molecule is credited to AI; the 10-Q and 2026 releases omit AI entirely. Partner programs believed to be progressing fell from 44 to 34 in nine months.",
+   "gaps": "Any named AI model, data volume or computing resource; platform cost separate from pipeline; why partner-led programs fell from 44 to 34.",
+   "sources": [
+    {
+     "name": "AbCellera Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000012/abcl-20251231.htm",
+     "date": "2026-02-24"
+    },
+    {
+     "name": "AbCellera Form 10-Q, quarter to 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000059/abcl-20260930.htm",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "ABCL635 Phase 2 top-line release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000053/a2026-08x10abcl635phase2.htm",
+     "date": "2026-08-10"
+    },
+    {
+     "name": "AbCellera Q3 2026 results release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000058/q32026earningspressrelease.htm",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Jazz collaboration release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1703057/000170305726000035/pressreleaseabcellera202.htm",
+     "date": "2026-06-17"
+    },
+    {
+     "name": "stockanalysis.com ABCL quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/abcl/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "VIR",
+   "name": "Vir Biotechnology",
+   "group": "Material use",
+   "kind": "",
+   "oneLine": "Vir uses an in-house AI engine to optimise antibodies in preclinical work and one partner deal cites it, but none of its clinical drugs came from it.",
+   "leadDrug": {
+    "name": "tobevibart + elebsiran",
+    "what": "antibody plus siRNA, chronic hepatitis delta",
+    "stage": "Phase 3 (ECLIPSE 1 primary endpoint met, November 2026)"
+   },
+   "drugsInHumans": 5,
+   "aiOriginDrugsInHumans": 0,
+   "scores": {
+    "a": {
+     "score": 1,
+     "why": "None of its five clinical molecules is attributed to dAIsY; the 10-K credits dAIsY only for preclinical T-cell engager parts."
+    },
+    "b": {
+     "score": 2,
+     "why": "dAIsY optimises screened antibodies for potency, half-life and developability and tunes T-cell engager parts; one step, not molecule generation."
+    },
+    "c": {
+     "score": 1,
+     "why": "dAIsY is called proprietary but no models, data, compute, staff or spending are disclosed, and the web page says it mixes open-source and proprietary tools."
+    },
+    "d": {
+     "score": 3,
+     "why": "Gilead paid $65.0M upfront plus $25.0M equity for T-cell engager discovery whose release cites dAIsY; no dAIsY drug has been dosed in people."
+    }
+   },
+   "scoreNote": "",
+   "evidence": {
+    "a": "Five molecules in people across four programs; four are licensed in (elebsiran from Alnylam; three T-cell engagers from Sanofi) and one (tobevibart) came from conventional B-cell antibody screening. None is attributed to dAIsY.",
+    "b": "The 10-K says dAIsY uses AI and machine learning for antibody optimisation (potency, half-life, developability) and for T-cell engager parts; it optimises screened antibodies rather than generating new ones. The clinical masking technology (PRO-XTEN) is licensed from Sanofi.",
+    "c": "dAIsY is described as proprietary; no models, data, compute, staff count or spending disclosed. 367 employees, 282 in R&D.",
+    "d": "ECLIPSE 1: 44% vs 0% on the combined endpoint at week 48 (not AI evidence). Gilead paid $65.0M upfront plus $25.0M equity in October 2026 for T-cell engager discovery that the release says uses dAIsY, the one paid deal tied to the AI engine. Astellas ($240.0M plus $75.0M equity) paid for a Sanofi-origin molecule."
+   },
+   "against": "No drug in trials from the AI engine; the one molecule once called AI-engineered (VIR-7229) belongs to a program phased out in 2024; the Q3 2026 release and 10-Q do not mention dAIsY.",
+   "gaps": "Any description of dAIsY's models, data, compute or cost; market value excludes the November 2026 offering (about $1.97B on the enlarged count, my inference).",
+   "sources": [
+    {
+     "name": "Vir Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026010749/vir-20251231.htm",
+     "date": "2026-02-23"
+    },
+    {
+     "name": "Vir Form 10-Q, quarter to 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026070273/vir-20260930.htm",
+     "date": "2026-11-04"
+    },
+    {
+     "name": "Vir Gilead collaboration release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026065826/a2026-10x14_8xkxplatinumxp.htm",
+     "date": "2026-10-14"
+    },
+    {
+     "name": "Vir 8-K: ECLIPSE 1 topline",
+     "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026071908/vir-20261108.htm",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Vir web page on dAIsY (marketing)",
+     "url": "https://www.vir.bio/about/stories/accelerating-the-next-generation-of-therapies-with-the-dAIsy-tm-AI-platform/",
+     "date": "2026-12-08"
+    },
+    {
+     "name": "stockanalysis.com VIR quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/vir/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "BNTX",
+   "name": "BioNTech SE",
+   "group": "Material use",
+   "kind": "",
+   "oneLine": "BioNTech bought a large AI company and uses AI to pick each patient's vaccine targets in one clinical programme, but it has since written down AI assets and its late-stage drugs did not come from AI.",
+   "leadDrug": {
+    "name": "pumitamig (BNT327)",
+    "what": "PD-L1 x VEGF-A bispecific antibody with Bristol Myers Squibb (acquired, not AI-designed)",
+    "stage": "seven pivotal trials"
+   },
+   "drugsInHumans": null,
+   "aiOriginDrugsInHumans": 1,
+   "scores": {
+    "a": {
+     "score": 2,
+     "why": "One clinical drug is tied to AI (autogene cevumeran, neoantigens chosen per patient); the lead and other late-stage drugs came from acquisitions and partners, so a minority without the lead."
+    },
+    "b": {
+     "score": 2,
+     "why": "In the clinic the AI only chooses what each personalised vaccine encodes; protein, antibody and TCR design tools exist but no late-stage drug is their product."
+    },
+    "c": {
+     "score": 4,
+     "why": "Bought InstaDeep (total EUR 517.5M, about 290 staff) and has a Kyber H100 cluster of about 500 PetaFLOPS and named models published in Nature journals; lowered from 5 because a EUR 96.0M AI asset was written off and most uses are moving to off-the-shelf AI."
+    },
+    "d": {
+     "score": 2,
+     "why": "Phase 1 pancreatic data (8 of 16 immune responders with longer recurrence-free survival) show early activity, but the colorectal Phase 2 is being stopped early, bladder was discontinued and lung withdrawn; lowered for those setbacks."
+    }
+   },
+   "scoreNote": "",
+   "evidence": {
+    "a": "One clinical drug is tied to AI by the company: autogene cevumeran (with Genentech), an individualised mRNA vaccine whose neoantigens AI selects for each patient. Late-stage drugs (pumitamig, gotistobart, DualityBio ADCs) came from acquisitions and partners. The total count of drugs in trials could not be read.",
+    "b": "By the company's AI Day deck: neoantigen selection, DeepChain protein design, AbBFN2 antibody humanisation, TCR affinity design, Nucleotide Transformer genomics models, InstaNovo proteomics. Apart from neoantigen selection these are research tools; no late-stage drug is presented as their product.",
+    "c": "InstaDeep bought for total consideration of EUR 517.5M (about 290 staff at closing); Kyber in-house cluster of about 500 PetaFLOPS of NVIDIA H100s; models published in Nature journals, by its account. AI spending not disclosed.",
+    "d": "Autogene cevumeran Phase 1 in pancreatic cancer: 8 of 16 responders with recurrence-free survival not reached at three years. No positive randomised Phase 2: colorectal trial terminated early, bladder discontinued, lung withdrawn. Genentech takes over R&D costs from 1 Jan 2027 under a royalty model."
+   },
+   "against": "EUR 96.0M AI technology asset fully impaired in Q3 2026 and InstaDeep folded into the core business, with off-the-shelf AI for most uses. The AI-selected drug is being handed financially to the partner.",
+   "gaps": "2025 Form 20-F too large to open: total drugs in human trials and the annual report's own AI wording not established; current AI headcount; InstaDeep outside revenue; reason for the colorectal trial's early termination.",
+   "sources": [
+    {
+     "name": "BioNTech Q3 2026 quarterly report (6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000081/bntxq32026ex991quarterlyre.htm",
+     "date": "2026-11-03"
+    },
+    {
+     "name": "BioNTech Q3 2026 results release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000080/a99120261103_bntxq32026pre.htm",
+     "date": "2026-11-03"
+    },
+    {
+     "name": "BioNTech and InstaDeep AI Day presentation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698525000061/exhibit991biontechaiday-.htm",
+     "date": "2025-10-01"
+    },
+    {
+     "name": "BioNTech 20-F 2023 business combinations note",
+     "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698524000027/R59.htm",
+     "date": "2024-03-20"
+    },
+    {
+     "name": "AACR release on Phase 1 pancreatic vaccine trial",
+     "url": "https://www.aacr.org/about-the-aacr/newsroom/news-releases/immune-response-to-investigational-rna-vaccine-for-pancreatic-cancer-continues-to-correlate-with-clinical-benefit/",
+     "date": "2024-04-07"
+    },
+    {
+     "name": "stockanalysis.com BNTX quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/bntx/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "EIKN",
+   "name": "Eikon Therapeutics",
+   "group": "Material use",
+   "kind": "",
+   "oneLine": "Eikon uses machine learning to read its microscopy data and has one platform drug in early trials, while its lead and most of its pipeline were licensed in.",
+   "leadDrug": {
+    "name": "EIK1001",
+    "what": "TLR7/8 dual agonist (licensed in), melanoma and NSCLC with pembrolizumab",
+    "stage": "Phase 2/3"
+   },
+   "drugsInHumans": 4,
+   "aiOriginDrugsInHumans": 1,
+   "scores": {
+    "a": {
+     "score": 2,
+     "why": "One of four drugs in people (EIK1005) came from its platform; the lead EIK1001 and two others were licensed in."
+    },
+    "b": {
+     "score": 2,
+     "why": "AI and machine learning read single-molecule-tracking microscopy images to study targets and compound effects; no molecule design claimed."
+    },
+    "c": {
+     "score": 3,
+     "why": "Platform built in-house with up to 1 petabyte of data a day, by its account; 384 staff (321 in R&D) but no models, compute or computational split given."
+    },
+    "d": {
+     "score": 2,
+     "why": "EIK1005: 6 of 8 with stable disease and one partial response in the first combination patient; no one pays for the platform."
+    }
+   },
+   "scoreNote": "",
+   "evidence": {
+    "a": "Four drugs in people: EIK1001, EIK1003 and EIK1004 licensed in (Seven and Eight Biotherapeutics; Impact Therapeutics) and EIK1005 (WRN helicase) from its platform; EIK1006 IND submitted 14 Oct 2026. The 10-K says only EIK1005 and EIK1006 have used the platform.",
+    "b": "Super-resolution single-molecule tracking microscopy with automation, analysed by proprietary AI and machine-learning algorithms to understand disease mechanisms, plus data-driven predictive chemistry. AI reads images for target and compound biology; no claim that it designs molecules.",
+    "c": "Platform built in-house; up to one petabyte of data a day, by its account. 384 employees (321 in R&D); no computational split or compute partner named.",
+    "d": "EIK1005: 6 of 8 evaluable with stable disease, first combination patient a partial response. The strong data (EIK1001 NSCLC response 63.1% in 65) belong to a licensed-in drug. No one pays for the platform."
+   },
+   "against": "Three of four clinical drugs licensed in; platform called unproven in the filing; a material weakness and restatement disclosed; market value well below cash and securities ($461.7M).",
+   "gaps": "Licence terms for EIK1001, EIK1003, EIK1004; context of insitro, EvolutionaryScale and Nimbus in its filings; compute and computational headcount.",
+   "sources": [
+    {
+     "name": "Eikon Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526130395/eikn_form_10-k_2025.htm",
+     "date": "2026-03-30"
+    },
+    {
+     "name": "Eikon IPO prospectus (424B4)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526039375/d99350d424b4.htm",
+     "date": "2026-02-04"
+    },
+    {
+     "name": "Eikon Q3 2026 results (8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526456794/eikn-ex99_1.htm",
+     "date": "2026-11-12"
+    },
+    {
+     "name": "stockanalysis.com EIKN quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/eikn/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "PBLS",
+   "name": "Parabilis Medicines",
+   "group": "Material use",
+   "kind": "",
+   "oneLine": "Parabilis says its own AI and physics models now guide all peptide discovery, but its one clinical drug, which has strong early results, is not credited to AI in the filings.",
+   "leadDrug": {
+    "name": "zolucatetide",
+    "what": "Helicon peptide against the Wnt/beta-catenin pathway, desmoid tumours",
+    "stage": "Phase 1/2; Phase 3 PEDESTAL start H1 2027"
+   },
+   "drugsInHumans": 1,
+   "aiOriginDrugsInHumans": null,
+   "scores": {
+    "a": {
+     "score": 1,
+     "why": "Zolucatetide comes from the Helicon platform but the filings read do not say AI designed it; the company says AI models now steer all discovery, including its named preclinical degraders."
+    },
+    "b": {
+     "score": 3,
+     "why": "Its own AI and physics models predict binding and dozens of properties, trained on millions of data points from its own peptide screens, in a learning loop; held at 3 because the results release omits AI and de novo design is not stated."
+    },
+    "c": {
+     "score": 3,
+     "why": "Own (unnamed) models and own high-throughput peptide synthesis and screening data of millions of points; compute and staff not found."
+    },
+    "d": {
+     "score": 3,
+     "why": "Regeneron committed $50.0M upfront (plus $75.0M of stock) for antibody-Helicon conjugates; the strong desmoid data (72.2% response) are for a drug not attributed to AI."
+    }
+   },
+   "scoreNote": "The two scorers were one point apart on pipeline from the platform (1 and 2); the lower score is shown.",
+   "evidence": {
+    "a": "One drug in people (zolucatetide), wholly owned and from the Helicon platform; the prospectus portion read does not say AI designed it. Degrader programs (ERG, ARON, beta-catenin) are preclinical.",
+    "b": "Custom AI and physics-based models predict binding and dozens of drug-like properties of Helicons, trained on millions of data points from hundreds of thousands of peptides made and screened in-house, in a learning loop. Prediction and ranking; de novo generation not stated.",
+    "c": "Own models (unnamed) and own high-throughput peptide synthesis and screening; founded in 2015 on licensed Harvard chemistry that the company says it no longer depends on. Compute and headcount not found.",
+    "d": "Zolucatetide (ESMO 2026): 72.2% response (13 of 18) at 32 weeks in desmoid tumours, disease control 100% of 46, no discontinuations for related adverse events in 76. Regeneron: $50.0M upfront due June 2026 plus $75.0M of stock for antibody-Helicon conjugates."
+   },
+   "against": "The Q3 2026 release does not mention AI; the AI language sits in the prospectus. The clinical drug probably predates the AI-everywhere description (my inference). Data single-arm so far.",
+   "gaps": "Whether zolucatetide was designed with the AI models (AI-origin count left null); computational headcount and compute; confirmation the Regeneron upfront was paid.",
+   "sources": [
+    {
+     "name": "Parabilis IPO prospectus (424B4)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526265983/pbls_424b4.htm",
+     "date": "2026-06-09"
+    },
+    {
+     "name": "Parabilis Q3 2026 results (8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526456892/ck0001657677-ex99_1.htm",
+     "date": "2026-11-12"
+    },
+    {
+     "name": "Parabilis Form 10-Q, quarter to 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526458388/ck0001657677-20260930.htm",
+     "date": "2026-11-12"
+    },
+    {
+     "name": "stockanalysis.com PBLS quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/pbls/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "ticker": "ANRO",
+   "name": "Alto Neuroscience",
+   "group": "Material use",
+   "kind": "AI picks the patients",
+   "oneLine": "Alto uses machine-learning biomarkers to pick patients for licensed psychiatry drugs, and that approach has not yet produced a positive primary result.",
+   "leadDrug": {
+    "name": "ALTO-207",
+    "what": "treatment for treatment-resistant depression (acquired from Chase Therapeutics)",
+    "stage": "Phase 2b; Phase 3 start by early 2027"
+   },
+   "drugsInHumans": 5,
+   "aiOriginDrugsInHumans": 0,
+   "scores": {
+    "a": {
+     "score": 2,
+     "why": "All five drugs through Phase 2 were acquired or licensed; the platform chooses only the patients for them."
+    },
+    "b": {
+     "score": 2,
+     "why": "Machine learning on EEG, cognitive, wearable and genetic data from over 2,000 participants finds biomarkers to enrol likely responders; patient selection only."
+    },
+    "c": {
+     "score": 2,
+     "why": "Own platform and dataset (over 2,000 participants, 70+ sites) but no models, compute or computational staff documented."
+    },
+    "d": {
+     "score": 1,
+     "why": "Biomarker-guided trials missed primary endpoints (ALTO-101 in 2026, ALTO-203 in 2025, ALTO-100 in MDD in 2024); nobody pays for the platform."
+    }
+   },
+   "scoreNote": "",
+   "evidence": {
+    "a": "Five drugs through Phase 2 (ALTO-207, -300, -100, -101, -203), all acquired or licensed (Chase, Servier-origin agomelatine, Palisade, Sanofi, Teva); none from AI.",
+    "b": "The Precision Psychiatry Platform applies machine learning to EEG, cognitive tests, wearables and genetics from over 2,000 participants at 70+ sites to find biomarkers that predict which patients respond; trials enrol biomarker-positive patients. Patient selection only.",
+    "c": "Own platform and data; no named models, compute or computational headcount in the portion read.",
+    "d": "ALTO-101 missed its primary endpoints (April 2026); ALTO-203 showed no separation on emotion measures (2025); ALTO-100 missed in MDD (2024). Nobody pays for the platform; Alto pays licensors."
+   },
+   "against": "No AI-origin molecule and no positive primary endpoint yet for the biomarker approach in the filings read; securities class action pending.",
+   "gaps": "Employees; reason for the 2026 share-price rise (ALTO-207 acceleration announced July 2026; 8-K not opened). Weakest fit in the group: included because every program runs on the ML biomarker platform.",
+   "sources": [
+    {
+     "name": "Alto Neuroscience Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000002/alto-20251231.htm",
+     "date": "2026-03-16"
+    },
+    {
+     "name": "Alto Neuroscience Form 10-Q, quarter to 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000031/alto-20260930.htm",
+     "date": "2026-11-10"
+    },
+    {
+     "name": "stockanalysis.com ANRO quote (secondary)",
+     "url": "https://stockanalysis.com/stocks/anro/",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  {
+   "name": "Moderna",
+   "why": "A large company (about $104B on 8 Dec 2026), so outside the scope. Its filing says a machine-learning algorithm designs each patient's intismeran autogene, and that drug reported a positive Phase 3 in 2026."
+  },
+  {
+   "name": "Eli Lilly, Sanofi, AstraZeneca, Novartis and the other large pharmaceutical companies",
+   "why": "Outside the scope, although they sign most of the large AI deals; several appear in the rows above as the partners that pay."
+  },
+  {
+   "name": "Insilico Medicine and XtalPi",
+   "why": "Listed in Hong Kong; no US listing was found."
+  },
+  {
+   "name": "Isomorphic Labs",
+   "why": "Private. Its first trials are expected around 2027."
+  },
+  {
+   "name": "Chai Discovery, Xaira, insitro, Genesis Therapeutics, Nabla Bio, Valo Health",
+   "why": "Private, with no US listing filed."
+  },
+  {
+   "name": "Exscientia",
+   "why": "Bought by Recursion in November 2024; its drugs are counted there."
+  },
+  {
+   "name": "BioXcel Therapeutics",
+   "why": "Filed for Chapter 11 in August 2026, sold its assets and left Nasdaq."
+  },
+  {
+   "name": "Tempus AI and Evotec",
+   "why": "Sell data, software or services and have no drug pipeline of their own."
+  },
+  {
+   "name": "Exelixis, Revolution Medicines, Kymera, Septerna, Maze, Metagenomi, BridgeBio Oncology",
+   "why": "Screened out: none has a drug of its own that its filings attribute to AI design."
+  },
+  {
+   "name": "OmniAb, Adaptive Biotechnologies, Certara, Simulations Plus, MindWalk, BenevolentAI",
+   "why": "Not researched. The first five are probably sellers of technology or services, not drug developers; BenevolentAI's status was not checked."
+  },
+  {
+   "name": "BioAge Labs and MeiraGTx",
+   "why": "Candidates the research did not reach."
+  }
+ ]
+}

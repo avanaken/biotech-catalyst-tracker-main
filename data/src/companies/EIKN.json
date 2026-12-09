@@ -1,0 +1,784 @@
+{
+ "ticker": "EIKN",
+ "name": "Eikon Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Millbrae, California",
+ "website": "https://www.eikontx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. Eikon's EDGAR file to 9 Dec 2026 holds one Schedule 13D (The Column Group, filed for general investment purposes) and Schedules 13G; no financing filing or 8-K has been made since the results of 12 Nov 2026. Largest holders: The Column Group funds 11.6% (including 573,569 of the 739,559 warrants), FMR 10.2%, Lux entities about 10.5% at listing, Foresite about 7.6% at listing, Innovation Endeavors 6.2%, BlackRock 5.5%. A new chief scientific officer was named on 3 Sep 2026; two directors resigned effective 31 Jul 2026, not because of a disagreement.",
+ "profile": "clinical_stage",
+ "oneLiner": "Eikon develops EIK1001, a TLR7/8 agonist given into a vein with pembrolizumab, in two Phase 2/3 trials in first-line melanoma and lung cancer, and earlier cancer drugs (two PARP1-selective inhibitors, a WRN inhibitor and an androgen-receptor antagonist) from its own research and a licence.",
+ "whyOnList": "Researched on 9 Dec 2026 for the New mechanisms tab (EIK1005, a Werner helicase inhibitor) as one of the companies on its registry scan with only a quick model. At $5.41 the market value is $293.2M (54.19M shares) against $461.7M of cash and no debt, so the market pays about $169M less than the cash for everything else. That is not a bargain on this record: the company used $224.0M of operating cash in nine months and guides its cash only into the first quarter of 2028. The model values the shares at $5.18 (-4.2% against the price), the cash less the drugs, because both EIK1001 lines come out negative (melanoma -$106M, lung cancer -$75M); after the spending the model leaves out and the $1,480M raise it implies, the value is $1.63 a share (-70%), and the stress test after costs gives $1.51. The shares first traded on 5 Feb 2026 after an offering at $18.00; the high and low since then are $17.40 and $4.72. The 8 Dec 2026 close was $4.85.",
+ "therapeuticAreas": [
+  "Oncology"
+ ],
+ "market": {
+  "price": 5.41,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 293.2,
+  "sharesBasicM": 54.186,
+  "sharesDilutedM": 54.186,
+  "sharesNote": "Basic: 54,186,095 shares at 2 Nov 2026 (cover of the 10-Q filed 12 Nov 2026); one class of common stock, not depositary shares; no shares issued since were found (EDGAR list to 9 Dec 2026). $5.41 x 54.186M = $293.2M. Diluted, by the treasury-stock method at $5.41: 739,559 warrants at $43.59 add nothing; 7,955,797 options at 30 Sep 2026 add nothing on the last disclosed average exercise price, $9.70 at 31 Dec 2025 (5,513,142 options then; the 2025 repricing set older options at $9.85, the offering was at $18.00, and the one 2026 grant disclosed in an 8-K was at $8.96). No filing gives the options by price range or a 2026 average (the 2026 10-Qs have no roll-forward), so the count rests on the year-end average: any tranche struck below $5.41 would add a few shares. No stock units, performance units, pre-funded warrants or convertibles exist (10-Q). Diluted = 54.186M. At the mean analyst target of $24: options add about 4.74M (7.956M x (1 - 9.70 / 24)) and warrants nothing, about 58.92M. Not counted: 1.79M shares available for grant and 539,582 for the purchase plan. A 1-for-7.4578 reverse split took effect on 27 Jan 2026; the high and low in the price data, $17.40 and $4.72, are since the first trade on 5 Feb 2026, not a full year.",
+  "cashUSDm": 461.7,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported: cash and equivalents $98.5M and marketable securities $363.2M at 30 Sep 2026 = $461.7M (10-Q balance sheet; the release gives the same total). No pro forma adjustment: no financing, licence payment or other large item after the balance-sheet date was found to 9 Dec 2026. Left out: restricted cash of $8.3M ($0.4M pledged for credit cards and $7.9M securing lease letters of credit, including a $6.7M deposit on the Millbrae lease), which is not free to spend. Included but committed: $15.0M received from Catalyst4 for Parkinson's research is in the cash and held as a non-current liability; it pays for research the company has agreed to do, so it is not free cash, and its cost is in the yearly spending. About $10M more is due from Catalyst4 by mid-2029 and is counted in the cash schedule behind the raise. Cash spent between 30 Sep and the 25 Nov price date (about $45M at the third-quarter rate) is not deducted, as in the other records.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes or convertible debt; interest paid in nine months of 2026 was $11K. The first pass's $249.6M of debt is the operating lease liability, which the tracker does not count as debt. The commitment is large: leases with a present value of $249.5M and $530.6M of undiscounted payments to 2040 ($10.0M for the rest of 2026, then $39.3M, $38.3M, $36.8M and $35.9M in 2027 to 2030 and $370.3M after), most of it the Millbrae headquarters (about 285,000 sq ft, lease to January 2040); the liability includes $49.7M of tenant-improvement allowances drawn (of up to $57.0M) that are repaid with interest over the lease. Against a market value of $293M, the present value of the leases is 85%. The rent is carried in the yearly spending to mid-2033; about $280M of the payments fall after that (the checkers' arithmetic, recomputed: the $370.3M due after 2030 spread at a 3% yearly rise to January 2040), about $92M in today's money at 12%, beyond the spending horizon and not charged. Counted as debt, that remainder would take the model value to $3.49 a share and the value after costs to $0.96; the whole lease liability of $249.5M as debt would give $0.58 and $0.12, though that counts the rent to mid-2033 twice. Owed but not on the balance sheet: the EIK1001 licensor milestones (in the development costs of the two EIK1001 lines), up to $181.0M of development and regulatory and $775.0M of sales milestones and royalties of high single digits to low teens to Impact Therapeutics on EIK1003 and EIK1004 (a share in the yearly spending), and up to $50.0M to Catalyst4 on a regulatory milestone in Parkinson's disease plus a share of any deal proceeds up to $50.0M (not counted; no programme is near that).",
+  "quarterlyOpexUSDm": 90.6,
+  "runwayGuidance": "Q3 2026 release and 10-Q (12 Nov 2026): cash, equivalents and marketable securities fund operating expenses and capital spending for at least the next 12 months and into the first quarter of 2028; every earlier 2026 statement said into the second half of 2027. No dollar guidance for spending. Operating cash use was $224.0M in the nine months to 30 Sep 2026 ($89.8M, $65.0M and $69.2M by quarter), including $31.5M paid on operating leases, and $188.5M in 2025. Third-quarter expenses were $90.6M (research $71.8M: research and engineering $29.3M, clinical $42.6M; G&A $18.7M), with $3.7M of stock compensation and about $5.0M of depreciation. The 10-K expects G&A to rise. No shelf registration or at-the-market programme exists; the company has been listed for under 12 months.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 24,
+  "analystRatingSummary": "7 analysts (S&P Global data on stockanalysis.com, updated 19 Nov 2026): 4 Strong Buy, 2 Buy, 1 Strong Sell; mean target $24, median $27.50, range $4 to $32. Named targets: Wedbush Sell $4 (13 Nov 2026), H.C. Wainwright Buy $23 (12 Nov), BofA Buy $32 (16 Nov), Morgan Stanley $30 (cut from $32, 19 Nov); J.P. Morgan, Mizuho and Cantor initiated positive in March 2026. On this model the lowest target is below the cash per share ($8.52) and needs the cash to be spent with little return, close to the value after costs here ($1.63); the highest needs both EIK1001 uses approved with exclusivity well beyond 2037 and larger sales than modelled: with both certain and protection to 2041 the model gives $13.67. A consensus sales figure seen in a search summary could not be verified and is not used."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. The tracker gives no value to a technology platform as such (the single-molecule tracking platform), and no partner payment is contracted that is not already funding costs in the spending: the $10M still due from Catalyst4 pays for Parkinson's research and is counted in the cash schedule behind the raise; Merck's supply agreements carry no payments. No line, for want of a population, route and registrational timeline, and their costs are in the yearly spending: EIK1003 (oral PARP1-selective; response rate 14.3% alone, 5 of 7 responses confirmed, 31.3% in PARP-inhibitor-naive patients, 26.4% with paclitaxel, 20.8% with abiraterone; the FDA has agreed only a dose-optimisation plan; AstraZeneca's saruparib is already in Phase 3; owed to Impact up to $181M of development and regulatory milestones, $775M of sales milestones and royalties of high single digits to low teens, and Impact keeps Greater China), EIK1004 (brain-penetrant PARP1-selective; 12.1%, 3 of 7 responses confirmed), EIK1005 (WRN helicase inhibitor, wholly owned, the drug on the tracker's New mechanisms list: stable disease in 6 of 8 MSI-high patients on monotherapy and no responses, one unconfirmed partial response with pembrolizumab; Roche and Bayer's RO7589831 is a phase ahead with a 10.6% confirmed response rate in 66 patients; Eikon's filings also name IDEAYA's IDE275 as a rival, but IDEAYA said on 5 May 2026 that it plans to stop developing it after GSK's collaboration ended and is evaluating options for it, as the tracker's IDEAYA record says, so it is not counted as a live rival), EIK1006 (androgen-receptor antagonist; IND submitted 14 Oct 2026) and the preclinical ARv7, oncology and neuroscience programmes. A test line for EIK1003 on the commercial reviewer's figures (Phase 1, $500M peak, 5% odds of approval, 30% margin, launch in mid-2032, exclusivity to 2042, $250M of development) is worth about -$36M and would take the model value to $4.53 a share, which is why it has no line; its costs stay in the yearly spending. Tax: federal losses of $423.6M (indefinite), state losses of $253.3M and tax credits of $23.3M federal and $12.0M state at 31 Dec 2025, subject to possible ownership-change limits; the tracker taxes profits at 21% and does not value tax losses, so they are not counted.",
+ "thesis": {
+  "bull": [
+   "The market value of $293M is $169M below cash of $461.7M with no borrowings, so the price assigns a negative value to two registrational trials of a first-in-class drug and four earlier cancer programmes.",
+   "In the single-arm lung cancer Phase 2, adding EIK1001 to pembrolizumab and chemotherapy gave response rates of 72.4% in squamous and 55.6% in non-squamous tumours, 7 to 10 points above pembrolizumab with chemotherapy in its own trials, with median response durations of about a year and only low-grade cytokine release.",
+   "Both Phase 2/3 trials are randomised and placebo-controlled with survival endpoints and Merck supplying pembrolizumab; the melanoma trial's randomised Part 1 chose a dose and the independent committee kept it going in August 2026, and a futility analysis in the first half of 2027 decides whether it expands to Phase 3 (the company guides a decision, not efficacy figures).",
+   "Four further drugs are in or entering trials, two of them in classes (PARP1-selective, WRN) that larger companies are developing, and any one could be licensed for cash."
+  ],
+  "bear": [
+   "The cash is committed: operating cash use was $224.0M in nine months and the company guides cash only into the first quarter of 2028, years before either trial can report a Phase 3 result. On this model the company needs about $1.48B more by mid-2033, about 286M new shares at the model value of $5.18, more than five times today's count.",
+   "No melanoma efficacy result exists, and the record of add-ons to anti-PD-1 therapy in first-line melanoma is poor: fianlimab narrowly missed in 2026, relatlimab won on progression-free survival but not significantly on survival, and epacadostat, bempegaldesleukin, T-VEC and lenvatinib failed in Phase 3. The TLR9 agonist tilsotolimod, the nearest relative by mechanism, failed its Phase 3 with ipilimumab in melanoma that had grown on anti-PD-1 therapy, a later setting than EIK1001's untreated patients.",
+   "The lung cancer responses are single-arm, not stated to be confirmed and within the confidence intervals of the comparator's own trials; the shares fell 24% on the day they were shown. A new standard (ivonescimab) may overtake the trial's comparator.",
+   "The molecule is resiquimod, whose structure is public, so there is no patent on the compound: US protection rests on five years of new-active-ingredient exclusivity and two issued crystal-form patents that expire in 2037, about six years after a launch in mid-2031.",
+   "Lease commitments of $530.6M to 2040 (present value $249.5M) are a fixed cost the size of the market value, and licensors are owed up to $599M on EIK1001 and up to $956M on the PARP1 drugs."
+  ],
+  "keyDebate": "Is the cash a cushion or already spent? At $5.41 the market pays about $169M less than the cash, and the model, with both EIK1001 lines negative because US protection may end in 2037, about six years after a mid-2031 launch, puts the shares at $5.18, about the price. But the company spends about $280M a year and guides cash into early 2028; after the spending the model leaves out and the raise it implies, the value is $1.63 a share. The question is what the cash buys: a decision in 2027 to expand the melanoma trial or stop it and a lung cancer dose choice, years before any Phase 3 result."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Dec 2026 (registry estimate)",
+   "certainty": "estimated",
+   "event": "Primary completion of the investigator-run Institut Bergonie Phase 2 of BDB001 (EIK1001) with atezolizumab and radiotherapy in six tumour types (NCT03915678); no results have been reported and none are guided",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Responses in the PD-(L)1-refractory lung or bladder cohorts reported at a meeting in 2027.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT03915678"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027 (my estimate; not announced)",
+   "certainty": "estimated",
+   "event": "EIK1006 Phase 1/2 start in advanced prostate cancer (IND submitted 14 Oct 2026; one secondary listing shows a clearance release on 17 Nov 2026, the filings read do not)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patient dosed in early 2027, keeping the initial data in the second half of 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526456794/eikn-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-30",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late Mar 2027 (estimated from the 2025 results date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results: cash at year end, the runway and any cost cuts",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Runway held into 2028 with spending focused on EIK1001, or a financing or partnership announced with it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526130449/d244624dex991.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "TeLuRide-006 futility analysis by the independent committee, deciding whether the melanoma trial expands to Phase 3 (no efficacy figures may be released)",
+   "assetId": "eik1001-1l-melanoma",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "The committee recommends expansion to the full Phase 3 of about 740 patients. The company guides only a decision to expand or stop and may release no progression-free survival figures, so a go would show that the trial cleared a futility bar, not how large any benefit is.",
+   "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "More results from EIK1005 (WRN inhibitor) with pembrolizumab in MSI-high or mismatch-repair-deficient tumours (no line in the model)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Confirmed responses in several patients on the combination, beyond the single unconfirmed one so far.",
+   "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "TeLuRide-008 dose-selection interim in first-line lung cancer",
+   "assetId": "eik1001-1l-nsclc",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "One dose chosen and the trial continued as planned, with no new safety finding.",
+   "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "EIK1003 (PARP1-selective) Part 2 dose optimisation complete (20 mg against 60 mg in PARP-inhibitor-naive breast cancer) and first data from Cohort 1D with paclitaxel and platinum in ovarian cancer (no line in the model)",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A dose chosen with confirmed responses near the 31% seen in PARP-inhibitor-naive patients, and a registrational plan named.",
+   "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "EIK1004 (brain-penetrant PARP1-selective) with docetaxel: first results; EIK1005 complete monotherapy results; EIK1006 first safety and efficacy data (no lines in the model)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "Confirmed responses with low blood toxicity for EIK1004, and PSA responses for EIK1006 in patients with resistance mutations.",
+   "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Second half of 2027 to early 2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise, partnership or licence of a programme: the company guides cash only into the first quarter of 2028, and no shelf or at-the-market programme exists yet",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Money raised after a positive melanoma interim at a price above today's, or an upfront payment from a partner for EIK1001 outside the US or for the PARP1 drugs.",
+   "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "First quarter of 2028 (company runway statement)",
+   "certainty": "guided",
+   "event": "End of the guided cash runway",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "Financing completed well before this date.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526456794/eikn-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "eik1001-1l-melanoma",
+   "drug": "EIK1001",
+   "brand": "none yet",
+   "codes": "EIK1001, BDB001 (resiquimod)",
+   "indication": "First-line unresectable or metastatic melanoma, with pembrolizumab",
+   "modality": "small molecule",
+   "target": "TLR7 and TLR8",
+   "mechanism": "A synthetic agonist of the toll-like receptors TLR7 and TLR8, given into a vein, that switches on innate immune cells (dendritic cells, monocytes) and the interferon response, meant to make tumours more visible to the T cells that an anti-PD-1 antibody releases. The molecule is resiquimod, whose structure is in the public domain. Dosed by body surface area after early weight-based doses caused severe cytokine release.",
+   "stage": "Phase 2",
+   "stageDetail": "TeLuRide-006 (NCT06697301) is a randomised, placebo-controlled Phase 2/3 of about 740 patients (EIK1001 with pembrolizumab against placebo with pembrolizumab), started 22 May 2025. Part 1 (about 120 patients) compared two doses; the independent committee chose 0.60 mg/m2 in August 2026 and recommended the trial continue. About 180 more patients are being randomised; a prespecified futility analysis in the first half of 2027 decides whether it expands by about 440 patients to Phase 3. If not, the roughly 300 randomised patients may be analysed as a Phase 2. Dual primary endpoints: progression-free survival by blinded central review and overall survival. The registry estimates primary completion in December 2035. No efficacy result in melanoma has been reported.",
+   "designations": "None found: the prospectus, the 10-K and the 2026 10-Qs name no fast track, breakthrough or orphan designation for any Eikon drug.",
+   "rights": "Worldwide exclusive licence (29 Mar 2023) from Seven and Eight Biotherapeutics (all fields) and Superb Wisdom (oncology), which were paid $46.0M in cash and SAFEs. Owed: up to $219.6M of development and regulatory milestones to Seven and Eight for a compound that is not a conjugate, as EIK1001 is not; up to $29.4M of regulatory and $350.0M of sales milestones to Superb Wisdom; none accrued at 30 Sep 2026. No royalty is described in the filings. A payment dispute with Seven and Eight was settled in May 2026 on undisclosed terms. Merck supplies pembrolizumab for the trial under a supply agreement with no economics or rights; the agreement ends if the Phase 3 portion is not started.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Owned worldwide (the licence from Seven and Eight and Superb Wisdom is worldwide and exclusive), so econType owned. US sales (about three quarters of the total across the two lines: 70% in melanoma, 77% in lung cancer) at about 52%, a cancer launch by a company that has never sold a drug and must build an oncology sales force, plus sales elsewhere (about a quarter) at about 30% through a partner or at lower prices (no plan stated) = 0.74 x 52 + 0.26 x 30 = about 46%; less about 3 points for Superb Wisdom's $350M of sales milestones: cumulative modelled sales of the two lines before probability are about $3.5B (2032 to 2042), so the full amount would be 10% of sales, but such milestones usually fall due at annual sales thresholds that a combined peak under $1B would mostly not reach, and I assume about a quarter is paid = about 43%, rounded down to 42% for a first launch. The filings describe no royalty to the licensors (the 10-K and 10-Q were searched for one); a royalty may exist that they do not state, and none is taken off. Comparable tracker margins for cancer drugs: Celcuity 46, Relay 42, Olema 50 to 55, Nurix 55 for an owned drug, ORIC 51 to 55. Mine sits at the low end because of the first launch and the sales milestones. The engine ramps the margin over the first three years on the market.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate; no published figure was found (the consensus revenue figure of $669M for 2032 in the first pass could not be verified and is not used). Patients: SEER projects 112,000 US melanoma diagnoses in 2026 with 5% distant at diagnosis (about 5,600); with relapses after earlier-stage disease I take about 9,000 US patients a year who start first-line drug therapy for advanced disease (my estimate; the market file found no count of treated patients). The tracker's Immunocore record carries the company figure of about 10,000 drug-treated HLA-A*02:01-positive first-line patients a year in the US and Europe; at an HLA-A*02:01 frequency of about 45% (my assumption, not in the fact files) that is about 22,000 in all, or about 13,000 in Europe beside my 9,000 in the US. No marker is needed: the trial selects none. Share treated with a regimen built on an anti-PD-1 antibody, which EIK1001 is added to, rather than BRAF-targeted drugs first: about 85% (my estimate). Share EIK1001 could win if TeLuRide-006 is positive: about 20% in the US and 12% in Europe, behind Opdualag (approved 2022) and nivolumab with ipilimumab, and with a weekly infusion for 27 weeks that the rivals do not need. Time on drug: about 1.1 years (dosing runs up to 77 weeks; comparator progression-free survival was 6.4 months in the 2026 fianlimab trial and 10.1 months on Opdualag in RELATIVITY-047). Net price: about $170,000 a year in the US and $65,000 in Europe (my assumptions; the market file found no list or net prices for the rivals). US: 9,000 x 85% x 20% = 1,530 patients x 1.1 years x $170,000 = $286M. Europe: 13,000 x 85% x 12% = 1,326 x 1.1 x $65,000 = $95M. Japan and other markets, where melanoma is rarer: about $25M. Total about $406M; I use $400M, worldwide end-market sales in the peak year if approved. Against the hard evidence: Opdualag, the one add-on that works in this setting, sold $252M, $627M, $928M and $1,185M in its first four years (2025: $1,045M US, $140M international), so my peak is about a third of Opdualag's fourth year, for a later entrant with a heavier dosing schedule and no data in melanoma yet. Sales outside the US are about 30% of the total, which rests on Opdualag's own split being much lower (12% in 2025) only because it is new outside the US; I allow more for Europe's larger patient count at lower prices. Under the model's inputs the line reaches this peak only in its last year before copies: with a launch in mid-2031, five years to peak and exclusivity ending at the start of 2037, the engine has sales of $42M, $141M, $259M and $358M in 2032 to 2035, $400M in 2036 and $160M in 2037.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 5,
+   "loeYear": 2037.0,
+   "loeBasis": "The cautious year a copy could be sold, by my reading; the filings give none. Second check: the start of 2037 (2037.0), from the start of 2036. The molecule is resiquimod, whose structure the prospectus says is in the public domain, so no patent on the compound itself is possible. US: resiquimod has never been approved, so EIK1001 should be a new chemical entity with five years of exclusivity from approval, which from a first approval in mid-2031 would end in mid-2036. Granted patents (10-K): one issued US patent on compositions of EIK1001 with other substances (expiry as early as 2035) and two issued US patents on crystal forms (as early as 2037), with a third crystal-form application pending. A generic may file in the fourth year with a challenge to the listed patents; if Eikon sues on the issued crystal-form patents, approval of the copy is stayed for 30 months, to about the end of 2038, but the stay ends when the patents do, so the cautious date is their expiry, the start of 2037. The same clock binds the lung cancer use, which gets at most three years of exclusivity for the new use. Melanoma and lung cancer share one molecule, so the patents, the licensors' milestones and the date of first approval are common to both lines. Longer protection is possible but not assumed: about 2039, the end of a full stay from a mid-2031 approval, needs a listed patent that lasts that long (a term extension, or the method-of-treatment applications issuing), and gives a model value of $5.55 a share; 2041 needs the pending method-of-treatment applications to issue and hold, which a narrow label could not avoid because every use is a combination, and gives $5.84. Shorter: if the crystal-form patents were designed around and only the five years held (2036.5) the model value would be $5.08; at 2035, $4.78. Europe: as a new active substance it would have eight years of data exclusivity and ten of market protection (eleven with a significant new use), to about 2041 from a 2031 approval, so sales outside the US (about a quarter of the total) are protected about four years longer than the model assumes. Pending applications would run to 2041 (methods of treatment) and 2045 (the dosing regimen) if granted, with extensions possible. Medicare can set a price for a small molecule from the ninth year after approval, about 2040, after the cautious end of exclusivity, so it does not bite in the model. Timing (second check: mid-2031, from the start of 2031): futility interim in the first half of 2027 (guided); about 440 more patients enrolled to about 2029 at about 20 a month on 127 sites (my estimate); a progression-free survival analysis about 2030 (comparator median about 6.4 months); a filing about late 2030 and a standard review of about 12 months, so approval and launch about mid-2031 (2031.5). The registry's primary completion of December 2035 is probably the survival analysis; if the FDA wanted mature survival before approval, the launch would move years later. No FDA agreement on the design, endpoints or the use of one trial, and no designation, was found; the prospectus says only that the trial is designed to form the basis for registration.",
+   "remainingDevCostUSDm": 330,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 11,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% under the tracker's rules. The trial is a Phase 2/3 that has not reached its Phase 3 part, so the stage is Phase 2 and the odds are set against the record of drugs added to an anti-PD-1 antibody in first-line melanoma. That record: relatlimab (Opdualag) succeeded on progression-free survival (10.1 against 4.6 months, hazard ratio 0.75) but its overall survival gain was not statistically significant at four years; Regeneron's fianlimab with cemiplimab narrowly missed against pembrolizumab in 2026 (hazard ratio 0.845, p=0.0627) in 1,546 patients; and epacadostat (ECHO-301), bempegaldesleukin (PIVOT IO-001), T-VEC (MASTERKEY-265) and lenvatinib (LEAP-003) all failed in Phase 3 added to pembrolizumab or nivolumab (from the odds reviewer's knowledge, not the fact files). The TLR9 agonist tilsotolimod, the nearest relative by mechanism, failed its Phase 3 (response rate 8.8% against 8.6%, after 22.4% in Phase 2), but it was injected into the tumour with ipilimumab in patients whose melanoma had grown on an anti-PD-1 antibody, a later and harder setting than EIK1001's untreated patients on pembrolizumab; it is a warning about the class, not a test of this design. The company's own medical head has noted that no combination has yet shown a significant survival gain over checkpoint monotherapy here, and TeLuRide-006 has survival as a co-primary endpoint. Down: no efficacy result in melanoma has been reported; the only data with pembrolizumab are a Phase 1 across tumours in pretreated patients (7 of 50 responded, 14%) (-4); the record above, one success on progression-free survival in about six late attempts (-8; the first draft took -5 on a record it read as one in three); survival as a co-primary endpoint in a setting where no combination has won on it (-2). Not adjusted: the independent committee kept the trial going in August 2026 at dose selection, which tells little about efficacy, and Merck supplies pembrolizumab. Result 25 - 4 - 8 - 2 = 11% (second check; the first draft had 14%). Next event: the futility analysis in the first half of 2027 that decides whether the trial expands to Phase 3; I put passing it at 65% (second check; the first draft had 55%), because futility bars are usually set low, so passing is more likely than the draft allowed and says less about success. The sum: 0.65 (passes the interim) x 0.20 (the expanded trial is positive) x 0.85 (approval after a positive trial) = 0.11. Because this line is worth less than its cost at these odds, lower odds raise the model value: the engine charges a Phase 2 drug's development cost at a weight that falls with the odds (here 0.49 of its present value), so a lower chance takes off more cost than profit. Peers: Relay's zovegalisib in first-line breast cancer (RLAY, Phase 2, 18%), Celcuity's gedatolisib in prostate cancer (CELC, Phase 2, 12%) and Inhibrx's two Phase 2 lines (INBX, 8% and 10%), all with uncontrolled or no randomised data; mine sits at the Inhibrx end, below Relay, which has response data in the disease. Positive data only on responses would not be enough: the tracker rests on confirmed responses and controlled data, and none exist here yet.",
+   "keyTrial": "TeLuRide-006 (NCT06697301, KEYNOTE-G04): global, randomised, quadruple-masked Phase 2/3, about 740 adults with untreated advanced melanoma, stratified by prior adjuvant anti-PD-1 therapy, LDH and BRAF status; EIK1001 0.60 mg/m2 weekly for 27 weeks then every three weeks up to 77 weeks, with pembrolizumab 200 mg every three weeks, against placebo with pembrolizumab; primary endpoints progression-free survival (central review) and overall survival; 127 sites (Danish sites shown as suspended, no reason given). Development cost: The company's remaining cost of this use to approval, with what it owes the licensors, counted once and only here. Trial: TeLuRide-006 needs about 740 patients; about 120 were in Part 1 and about 180 more are being randomised, so I take about 540 still to enrol at about $200,000 each fully loaded (a global trial with weekly infusions for 27 weeks; Merck supplies pembrolizumab free) = about $108M, plus about $20M to finish treating those already enrolled and about $50M for survival follow-up to the registry's 2035 date, drug supply and the filing = about $180M (my estimate; the 10-Q gives no cost by programme, and the prospectus earmarked about $100M of the offering for all of EIK1001's trials into the second half of 2027). Owed: up to $219.6M of development and regulatory milestones to Seven and Eight and $29.4M of regulatory milestones to Superb Wisdom; the split between development and regulatory events is not disclosed, so I assume half of the first ($110M) falls due on development events such as the Phase 3 part, entered in full because the engine's weight on a Phase 2 cost (0.53 on the first draft's odds) was close to its 55% chance of passing the interim, and the regulatory $139M ($110M + $29.4M) is paid only on approval, so the first draft entered its expected value grossed up for the engine's weight ($139M x 14% / 0.53 = $37M). Total about $330M, kept by the second check. The milestones are tied to the compound, not to a use, and fall due on the first use of EIK1001 to reach each event, which either line can do; charged only here at this line's odds they were understated, so since the second check about $85M more sits in the lung cancer line's cost, where the check is shown. Superb Wisdom's $350M of sales milestones are in the margin. The engine charges this cost weighted by the odds while the drug is before Phase 3 (here 0.49 of the present value) and would charge it in full from Phase 3. If approval were certain the regulatory milestones would count in full ($139M, not $37M), so the line would be more negative, not less.",
+   "efficacy": "No melanoma efficacy data. Licensor Phase 1 with pembrolizumab across tumour types (median three prior regimens): 7 of 50 evaluable patients responded (14%: 3 complete, 4 partial), disease control 48%, only one response below 0.60 mg/m2; EIK1001 alone 2 of 35 (6%, both confirmed). Melanoma-specific figures were not given. The August 2026 interim released no efficacy figures.",
+   "safety": "Pooled Phase 1 (128 patients): Grade 3 cytokine release syndrome in 2 of the first 9 patients dosed by weight, then 1 in about 110 dosed by body surface area, never Grade 4; serious related events: cytokine release 2%, and single cases of nausea, pancreatitis, stomatitis, fatigue, infusion reaction, diabetic ketoacidosis, hemiparesis and bronchospasm. Common with pembrolizumab: fatigue 31%, fever 29%, chills 29%, infusion reaction 16%, hypothyroidism 12%, cytokine release 10%. More events at 0.75 than at 0.60 mg/m2. Oral resiquimod in hepatitis C caused interferon-like fever, chills and lymphopenia at the higher dose. No clinical hold has been disclosed.",
+   "evidenceGaps": "No melanoma efficacy data; no FDA agreement on the design, the endpoints or one trial being enough; no filing date; no designation; the split of the licensor milestones and whether any royalty is owed; the terms of the May 2026 settlement with Seven and Eight; why the Danish sites are suspended.",
+   "nextCatalyst": "Futility analysis deciding expansion to Phase 3, first half of 2027 (guided).",
+   "competition": "Approved first-line regimens: pembrolizumab or nivolumab alone; nivolumab with ipilimumab; Opdualag (nivolumab with relatlimab; progression-free survival 10.1 against 4.6 months; sales $1,185M in 2025). Fianlimab with cemiplimab (Regeneron) narrowly missed against pembrolizumab in 2026 and is in a second Phase 3 against Opdualag. The TLR9 agonist tilsotolimod, injected into the tumour with ipilimumab, failed in melanoma that had grown on anti-PD-1 therapy. The company names Inimmune's INI-4001 (Phase 1) as a TLR7/8 rival; Ascendis stopped its systemic TLR7/8 agonist for business reasons. No systemic TLR7/8 agonist has been approved.",
+   "categoryName": "First-line advanced melanoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Opdualag (nivolumab and relatlimab), nivolumab with ipilimumab, pembrolizumab, fianlimab with cemiplimab (Regeneron, Phase 3), tilsotolimod (failed), INI-4001 (Inimmune, Phase 1).",
+   "risks": [
+    "The futility analysis in the first half of 2027 stops the expansion, leaving a Phase 2 analysis of about 300 patients",
+    "A gain in progression-free survival without a survival gain, as with relatlimab, or no gain at all, as with fianlimab",
+    "US protection may end with the crystal-form patents in 2037, about six years after approval, because the molecule cannot be patented as such",
+    "The trial cost and the licensor milestones outweigh what about six years of US protection can earn",
+    "Cash runs out in the first quarter of 2028, before the Phase 3 part could read out"
+   ],
+   "sources": [
+    {
+     "name": "Eikon 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm"
+    },
+    {
+     "name": "Eikon 10-K for 2025",
+     "date": "2026.03.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526130395/eikn_form_10-k_2025.htm"
+    },
+    {
+     "name": "Eikon IPO prospectus (424B4)",
+     "date": "2026.02.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526039375/d99350d424b4.htm"
+    },
+    {
+     "name": "Eikon Q2 2026 results press release (8-K exhibit; TeLuRide-006 dose selection, TeLuRide-008 first patient)",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526349154/eikn-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06697301 (TeLuRide-006, first-line melanoma)",
+     "date": "2026.10.06",
+     "url": "https://clinicaltrials.gov/study/NCT06697301"
+    },
+    {
+     "name": "TargetedOnc: EIK1001 dose selected for registrational Phase 2/3 melanoma trial (secondary source)",
+     "date": "2026.08.11",
+     "url": "https://www.targetedonc.com/view/eik1001-dose-selected-for-registrational-phase-2-3-melanoma-trial"
+    },
+    {
+     "name": "TargetedOnc: fianlimab plus cemiplimab misses PFS goal in first-line melanoma (secondary source)",
+     "date": "2026.05.19",
+     "url": "https://www.targetedonc.com/view/fianlimab-plus-cemiplimab-falls-short-of-pfs-goal-in-first-line-melanoma"
+    },
+    {
+     "name": "Tawbi et al., relatlimab and nivolumab in untreated advanced melanoma (RELATIVITY-047), N Engl J Med",
+     "date": "2022.01.06",
+     "url": "https://doi.org/10.1056/NEJMoa2109970"
+    },
+    {
+     "name": "Lipson et al., RELATIVITY-047 four-year update, Eur J Cancer",
+     "date": "2025.06.01",
+     "url": "https://doi.org/10.1016/j.ejca.2025.115547"
+    },
+    {
+     "name": "TargetedOnc: tilsotolimod with ipilimumab does not improve outcomes in refractory melanoma (ILLUMINATE-301; secondary source)",
+     "date": "2025.03.25",
+     "url": "https://www.targetedonc.com/view/tilsotolimod-combo-does-not-improve-outcomes-in-refractory-melanoma"
+    },
+    {
+     "name": "Bristol Myers Squibb Q4 2025 results release (Opdualag sales 2024 and 2025)",
+     "date": "2026.02.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm"
+    },
+    {
+     "name": "Bristol Myers Squibb Q4 2023 results release (Opdualag sales 2022 and 2023)",
+     "date": "2024.02.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427224000020/q42023ex991-filing.htm"
+    },
+    {
+     "name": "SEER cancer stat facts: melanoma of the skin (2026 projections)",
+     "date": "2026.12.09",
+     "url": "https://seer.cancer.gov/statfacts/html/melan.html"
+    },
+    {
+     "name": "Covington, Regulatory exclusivities (US new chemical entity exclusivity, paragraph IV timing and the 7.5-year stay)",
+     "date": "2024.05.01",
+     "url": "https://law.berkeley.edu/wp-content/uploads/2024/05/Regulatory-Exclusivities-Covington.pdf"
+    },
+    {
+     "name": "EMA presentation: data exclusivity, market protection and paediatric rewards (8 + 2 + 1 years)",
+     "date": "2026.12.09",
+     "url": "https://www.ema.europa.eu/en/documents/presentation/presentation-data-exclusivity-market-protection-orphan-and-paediatric-rewards-s-ribeiro_en.pdf"
+    },
+    {
+     "name": "Epstein Becker Green: Medicare negotiation timing for small molecules and biologics",
+     "date": "2025.05.02",
+     "url": "https://www.ebglaw.com/health-law-advisor/medicare-drug-price-negotiation-program-the-inflation-reduction-act-pill-penalty-and-other-ira-reforms-on-the-horizon-for-2026"
+    },
+    {
+     "name": "Pockros et al., oral resiquimod in chronic hepatitis C, J Hepatol",
+     "date": "2007.08.01",
+     "url": "https://doi.org/10.1016/j.jhep.2007.02.025"
+    }
+   ]
+  },
+  {
+   "id": "eik1001-1l-nsclc",
+   "drug": "EIK1001",
+   "brand": "none yet",
+   "codes": "EIK1001, BDB001 (resiquimod)",
+   "indication": "First-line metastatic non-small cell lung cancer, with pembrolizumab and platinum chemotherapy",
+   "modality": "small molecule",
+   "target": "TLR7 and TLR8",
+   "mechanism": "The same TLR7/8 agonist, added to pembrolizumab and chemotherapy chosen by tumour type, weekly for eight cycles and then every three weeks.",
+   "stage": "Phase 2",
+   "stageDetail": "TeLuRide-008 (NCT07365319) is a randomised, placebo-controlled Phase 2/3 of about 750 patients (two EIK1001 doses or placebo, each with pembrolizumab and platinum chemotherapy); the registry gives a start of 15 Jun 2026 and the company announced the first patient dosed on 27 Jul 2026. A dose-selection interim is guided for the second half of 2027; Phase 2 patients continue into the Phase 3 analyses. Primary endpoints progression-free survival, overall survival and response; registry primary completion December 2035. Supporting data come from the single-arm TeLuRide-005 (72 patients treated, enrolment complete in the first quarter of 2026).",
+   "designations": "None found.",
+   "rights": "The same worldwide licence as the melanoma line; Merck supplies pembrolizumab under a separate agreement of 5 Dec 2025 with no economics. The licensors' milestones are owed per compound and are split between the two lines' development costs (see the key trial).",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "The same 42% as the melanoma line, where the build-up is given; the same sales force would sell both uses. Superb Wisdom's sales milestones are counted once across the two lines in that margin.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "My estimate; no published figure found. Patients from the tracker's Summit record, which I keep so the two records do not disagree: about 125,000 US patients and about 170,000 in Europe, Japan and other markets treated first line for metastatic NSCLC each year (SMMT's own build, marked there as unverified). SEER projects 229,410 US lung cancer cases in 2026, 51% distant at diagnosis, and the company's 10-K says about 85% are NSCLC, which is consistent with that count. Eligible for EIK1001: patients without a targetable driver who receive pembrolizumab with chemotherapy, the trial's backbone, about 55% in the US (about 69,000) and 50% elsewhere (about 85,000) (my estimates; the market file found no driver-negative share or histology split). Share EIK1001 could win if TeLuRide-008 is positive: about 6% in the US and 4% elsewhere, because the backbone itself may lose ground: ivonescimab with chemotherapy beat pembrolizumab with chemotherapy on progression-free survival in squamous disease on 30 Nov 2026 (HARMONi-3, hazard ratio 0.70), and a trial against the old standard says nothing about adding EIK1001 to a new one. Time on drug: about 0.9 years (weekly for 8 cycles, then every three weeks, up to two years; the single-arm median response durations were 11.2 and 12.9 months). Net price: about $150,000 a year in the US and $55,000 elsewhere (my assumptions; Summit's record uses $160,000 and $72,000 for a full regimen). US: 69,000 x 6% = 4,140 patients x 0.9 x $150,000 = $559M. Elsewhere: 85,000 x 4% = 3,400 x 0.9 x $55,000 = $168M. Total about $727M; I use $700M. Sales outside the US are about 23% of the total, on the larger patient count and lower prices. No patient is counted twice with the melanoma line: different tumours. The two lines share one molecule, so their outcomes are linked (a safety problem in one would hurt the other); the engine treats them as independent, which slightly flatters the spread of outcomes but not the expected value. With launch in mid-2032 and exclusivity to the start of 2037, the engine has sales of $73M, $246M, $454M and $627M in 2033 to 2036 and $280M in 2037; the line never reaches its peak.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2037.0,
+   "loeBasis": "Set by the molecule's first approval, assumed for melanoma in mid-2031, and by the crystal-form patents: copies from the start of 2037 (2037.0; second check, from 2036.0), the same date as the melanoma line, where the patents and the reasoning are given. A second use gets at most three years of exclusivity for that use (to about mid-2035), inside that date. If melanoma failed and this use were approved first, in mid-2032, its own five years would run to mid-2037, about the same date. Timing (second check: mid-2032, from the start of 2032): dose-selection interim in the second half of 2027 (guided); enrolment of the remaining patients to about 2030; a progression-free survival analysis about 2031; a filing about mid-2031 and approval about mid-2032 (my estimates). The FDA has allowed the trial to proceed; no agreement on endpoints or sizing was found. The registry gives primary completion in December 2035. Model value per share with exclusivity to 2039 for both lines: $5.55; to 2041: $5.84; to 2035: $4.78.",
+   "remainingDevCostUSDm": 275,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% under the tracker's rules; the trial has not reached its Phase 3 part. In the single-arm TeLuRide-005 the response rate was 72.4% in squamous (n=29; 95% CI 52.8 to 87.3 at the ASCO cut) and 55.6% in non-squamous tumours (n=36; 95% CI 38.1 to 72.1), against 62.2% and 48.3% for pembrolizumab with chemotherapy without the drug in KEYNOTE-407 and KEYNOTE-189 (five-year analyses, central review). Both confidence intervals contain the comparator's rate and the trial is open label with 65 patients, so this is no signal either way (0; the first draft gave +2). Down: the responses are not stated to be confirmed (the tracker rests on confirmed responses, -2); no progression-free survival has been reported (-3); the trial dosed its first patient in July 2026, the dose is not chosen and a Phase 3 result is about four years away (-3); severe treatment-related side effects in 48.6% of patients, with Grade 3 or worse neutropenia in 30.6%, add to chemotherapy's own (-2); and drugs added to an anti-PD-1 antibody with chemotherapy in first-line lung cancer have mostly failed in late trials, among them vibostolimab, canakinumab, tiragolumab, epacadostat and lenvatinib (from the odds reviewer's knowledge, not the fact files) (-5). No deduction for ivonescimab: the chance that it displaces the trial's comparator is already in the 6% share of the peak-sales estimate, which the first draft also took 4 points off here, counting it twice, and an approval against the standard at the trial's start is not much threatened by it. Result 25 - 2 - 3 - 3 - 2 - 5 = 10% (second check; the first draft had 13%). Next event: the dose-selection interim in the second half of 2027, which I count a success if a dose is chosen and the trial continues; such an interim is close to administrative, so 85% (second check; the first draft had 75%). The sum: 0.85 x 0.14 (the Phase 3 part is positive) x 0.85 (approval) = 0.10. As for the melanoma line, lower odds raise the model value, because the line is worth less than its cost and the engine weights a Phase 2 drug's development cost by the odds (here 0.48). Peers as for the melanoma line (RLAY 18%, CELC 12%, INBX 8% and 10%); this line has more human data than the melanoma line but a moving standard of care. The 24% fall in the shares on 26 Oct 2026, the day of the release, is not evidence and is not used.",
+   "keyTrial": "TeLuRide-008 (NCT07365319): randomised, quadruple-masked Phase 2/3, about 750 adults with untreated stage 4 NSCLC; EIK1001 at one of two doses or placebo, with pembrolizumab 200 mg and platinum doublet chemotherapy (paclitaxel or nab-paclitaxel with carboplatin, or pemetrexed with cisplatin or carboplatin); primary endpoints progression-free survival, overall survival and response; 52 sites. TeLuRide-005 (NCT06246110): open-label single-arm Phase 2, 72 patients treated (39 non-squamous, 33 squamous). Development cost: about $275M (second check, from $190M). The trial: TeLuRide-008 needs about 750 patients and dosed its first in July 2026, so about 720 are still to enrol at about $200,000 each = about $144M, plus about $45M for survival follow-up (the registry runs to 2035 and 2040), drug supply and a filing = about $190M (my estimate). Added: about $85M of the licensors' milestones (the commercial reviewer's figure). The 10-K ties Seven and Eight's $219.6M of development and regulatory milestones to the kind of compound (one that is not a conjugate, as EIK1001 is), not to a use, and Superb Wisdom's $29.4M falls on regulatory events; the split and the triggers are not disclosed. Paid on the first use to reach each event, they are more likely to fall due than the melanoma line's odds alone allow: with both lines, the chance that one reaches the Phase 3 part is about 95% (1 - 0.35 x 0.15) and that one is approved about 20% (1 - 0.89 x 0.90). Check that nothing is charged above its own chance, at the engine's weights (0.49 for melanoma, 0.48 here): the about $110M of development milestones is charged $54M in the melanoma line and at most $41M here ($85M x 0.48), $95M against an expected $104M ($110M x 95%); the $139M of regulatory milestones is charged $18M in the melanoma line ($37M x 0.49) against an expected $28M ($139M x 20%). Neither is charged above its chance, so $190M + $85M = $275M is entered; in all the milestones are charged about $113M against an expected about $132M. Merck supplies pembrolizumab; chemotherapy is the standard backbone. The engine weights the cost by the odds while the drug is before Phase 3 (0.48 of the present value here).",
+   "efficacy": "TeLuRide-005, efficacy cut 1 Oct 2026 (ESMO, 26 Oct 2026), 65 evaluable patients, median follow-up 17.2 months: response rate 63.1%, disease control 89.2%; squamous (n=29) 72.4%, median response duration 12.9 months; non-squamous (n=36) 55.6%, median response duration 11.2 months; responses across PD-L1 groups. Whether the responses are confirmed is not stated, and no progression-free or overall survival has been reported. The same response rates were shown at ASCO from the May 2026 cut. For comparison, pembrolizumab with chemotherapy without the drug gave 62.2% (against 38.8% for chemotherapy) in squamous disease in KEYNOTE-407 and 48.3% (against 19.9%) in non-squamous disease in KEYNOTE-189, both by central review at five years; the company's own slide cites 55% and 43%. EIK1001's rates are 7 to 10 points higher on these comparators, within the confidence intervals of 29 and 36 patients.",
+   "safety": "TeLuRide-005 (n=72): treatment-related Grade 3 or worse events 48.6% (neutropenia 30.6%, anaemia 9.7%, thrombocytopenia 9.7%, fatigue 6.9%, colitis 4.2%, febrile neutropenia 2.8%); stopped for related events 6.9%; cytokine release all Grade 1 or 2 (7 patients); no treatment-related deaths. At the ASCO cut serious events were 50.0% and nine deaths on treatment (12.5%) were judged unrelated. In KEYNOTE-189 and KEYNOTE-407, Grade 3 or worse events of any cause were 67% to 70% with pembrolizumab and chemotherapy, a different measure.",
+   "evidenceGaps": "No progression-free or overall survival; no confirmed response rate; no control arm; no patient characteristics or PD-L1 mix; no FDA agreement on the design; how the trial would adapt if ivonescimab became the standard.",
+   "nextCatalyst": "Dose-selection interim in the second half of 2027 (guided); TeLuRide-005 follow-up updates (not dated).",
+   "competition": "Pembrolizumab with chemotherapy is the standard and the trial's control. Ivonescimab (Summit; PD-1 and VEGF) with chemotherapy beat it on progression-free survival in squamous disease on 30 Nov 2026 (HARMONi-3, hazard ratio 0.70; survival a favourable trend; non-squamous cohort to come) and the tracker's Summit record models it at $8B of peak sales. Other first-line add-ons (antibody-drug conjugates, other bispecifics) were not covered by the fact files.",
+   "categoryName": "First-line metastatic NSCLC",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Pembrolizumab with chemotherapy (KEYNOTE-189, KEYNOTE-407), ivonescimab with chemotherapy (Summit, Phase 3 positive in squamous disease).",
+   "risks": [
+    "The response rates, 7 to 10 points above the comparator's own trials, do not turn into longer progression-free survival",
+    "A new standard of care makes the comparator outdated before the trial reads out",
+    "Neutropenia on top of chemotherapy limits use",
+    "A melanoma failure would cast doubt on the mechanism and on funding for this trial"
+   ],
+   "sources": [
+    {
+     "name": "Eikon 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm"
+    },
+    {
+     "name": "Eikon release: updated TeLuRide-005 data at ESMO 2026 (8-K exhibit)",
+     "date": "2026.10.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526430860/eikn-ex99_1.htm"
+    },
+    {
+     "name": "Eikon company presentation, August 2026 (8-K exhibit; ASCO TeLuRide-005 data, milestones)",
+     "date": "2026.08.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526349936/eikn-ex99_1.htm"
+    },
+    {
+     "name": "Eikon release: ASCO 2026 data (8-K exhibit 99.2)",
+     "date": "2026.05.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526249725/eikn-ex99_2.htm"
+    },
+    {
+     "name": "Eikon IPO prospectus (424B4)",
+     "date": "2026.02.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526039375/d99350d424b4.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07365319 (TeLuRide-008, first-line NSCLC)",
+     "date": "2026.11.16",
+     "url": "https://clinicaltrials.gov/study/NCT07365319"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06246110 (TeLuRide-005, single-arm NSCLC Phase 2)",
+     "date": "2026.05.28",
+     "url": "https://clinicaltrials.gov/study/NCT06246110"
+    },
+    {
+     "name": "Garassino et al., KEYNOTE-189 five-year outcomes, J Clin Oncol 2023 (ORR by central review)",
+     "date": "2023.02.21",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10082311"
+    },
+    {
+     "name": "Novello et al., KEYNOTE-407 five-year outcomes, J Clin Oncol 2023 (ORR by central review)",
+     "date": "2023.02.03",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10082300"
+    },
+    {
+     "name": "Gandhi et al., pembrolizumab plus chemotherapy in non-squamous NSCLC (KEYNOTE-189), N Engl J Med",
+     "date": "2018.05.31",
+     "url": "https://doi.org/10.1056/NEJMoa1801005"
+    },
+    {
+     "name": "Paz-Ares et al., pembrolizumab plus chemotherapy in squamous NSCLC (KEYNOTE-407), N Engl J Med",
+     "date": "2018.11.22",
+     "url": "https://doi.org/10.1056/NEJMoa1810865"
+    },
+    {
+     "name": "OncLive: ivonescimab plus chemotherapy meets PFS endpoint in first-line squamous NSCLC (HARMONi-3; secondary source)",
+     "date": "2026.11.30",
+     "url": "https://www.onclive.com/view/ivonescimab-plus-chemo-meets-pfs-end-point-in-first-line-squamous-nsclc"
+    },
+    {
+     "name": "SEER cancer stat facts: lung and bronchus (2026 projections)",
+     "date": "2026.12.09",
+     "url": "https://seer.cancer.gov/statfacts/html/lungb.html"
+    },
+    {
+     "name": "Covington, Regulatory exclusivities (US new chemical entity exclusivity, paragraph IV timing and the 7.5-year stay)",
+     "date": "2024.05.01",
+     "url": "https://law.berkeley.edu/wp-content/uploads/2024/05/Regulatory-Exclusivities-Covington.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Eikon 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm"
+  },
+  {
+   "name": "Eikon Q3 2026 results press release (8-K exhibit)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526456794/eikn-ex99_1.htm"
+  },
+  {
+   "name": "Eikon Q2 2026 results press release (8-K exhibit; TeLuRide-006 dose selection, TeLuRide-008 first patient)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526349154/eikn-ex99_1.htm"
+  },
+  {
+   "name": "Eikon Q1 2026 results press release (8-K exhibit; three priority programmes, Impact milestone)",
+   "date": "2026.05.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526216744/eikn-ex99_1.htm"
+  },
+  {
+   "name": "Eikon 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526349185/eikn-20260630.htm"
+  },
+  {
+   "name": "Eikon 10-K for 2025",
+   "date": "2026.03.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526130395/eikn_form_10-k_2025.htm"
+  },
+  {
+   "name": "Eikon FY2025 results press release (8-K exhibit)",
+   "date": "2026.03.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526130449/d244624dex991.htm"
+  },
+  {
+   "name": "Eikon IPO prospectus (424B4)",
+   "date": "2026.02.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526039375/d99350d424b4.htm"
+  },
+  {
+   "name": "Eikon release: EIK1003, EIK1004 and EIK1005 data at ESMO 2026 (8-K exhibit)",
+   "date": "2026.10.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526429549/eikn-ex99_1.htm"
+  },
+  {
+   "name": "Eikon release: updated TeLuRide-005 data at ESMO 2026 (8-K exhibit)",
+   "date": "2026.10.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526430860/eikn-ex99_1.htm"
+  },
+  {
+   "name": "Eikon company presentation, August 2026 (8-K exhibit; ASCO TeLuRide-005 data, milestones)",
+   "date": "2026.08.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526349936/eikn-ex99_1.htm"
+  },
+  {
+   "name": "Eikon release: ASCO 2026 data (8-K exhibit 99.2)",
+   "date": "2026.05.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526249725/eikn-ex99_2.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06697301 (TeLuRide-006, first-line melanoma)",
+   "date": "2026.10.06",
+   "url": "https://clinicaltrials.gov/study/NCT06697301"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07365319 (TeLuRide-008, first-line NSCLC)",
+   "date": "2026.11.16",
+   "url": "https://clinicaltrials.gov/study/NCT07365319"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06246110 (TeLuRide-005, single-arm NSCLC Phase 2)",
+   "date": "2026.05.28",
+   "url": "https://clinicaltrials.gov/study/NCT06246110"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06253130 (EIK1003 Phase 1/2)",
+   "date": "2026.06.15",
+   "url": "https://clinicaltrials.gov/study/NCT06253130"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06907043 (EIK1004 Phase 1/2)",
+   "date": "2025.08.19",
+   "url": "https://clinicaltrials.gov/study/NCT06907043"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07262619 (EIK1005 Phase 1/2)",
+   "date": "2026.10.30",
+   "url": "https://clinicaltrials.gov/study/NCT07262619"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03915678 (Institut Bergonie trial of BDB001 with atezolizumab and radiotherapy)",
+   "date": "2026.07.24",
+   "url": "https://clinicaltrials.gov/study/NCT03915678"
+  },
+  {
+   "name": "Eikon pipeline page (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://www.eikontx.com/pipeline/"
+  },
+  {
+   "name": "SEC EDGAR filing list for Eikon (checked 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001861123"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data)",
+   "date": "2026.11.19",
+   "url": "https://stockanalysis.com/stocks/eikn/forecast/"
+  },
+  {
+   "name": "Analyst rating actions (stockanalysis.com)",
+   "date": "2026.11.19",
+   "url": "https://stockanalysis.com/stocks/eikn/ratings/"
+  },
+  {
+   "name": "Finviz quote page and news list with day moves (secondary source)",
+   "date": "2026.12.09",
+   "url": "https://finviz.com/quote.ashx?t=EIKN"
+  },
+  {
+   "name": "Garassino et al., KEYNOTE-189 five-year outcomes, J Clin Oncol 2023 (ORR by central review)",
+   "date": "2023.02.21",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10082311"
+  },
+  {
+   "name": "Novello et al., KEYNOTE-407 five-year outcomes, J Clin Oncol 2023 (ORR by central review)",
+   "date": "2023.02.03",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10082300"
+  },
+  {
+   "name": "Gandhi et al., pembrolizumab plus chemotherapy in non-squamous NSCLC (KEYNOTE-189), N Engl J Med",
+   "date": "2018.05.31",
+   "url": "https://doi.org/10.1056/NEJMoa1801005"
+  },
+  {
+   "name": "Paz-Ares et al., pembrolizumab plus chemotherapy in squamous NSCLC (KEYNOTE-407), N Engl J Med",
+   "date": "2018.11.22",
+   "url": "https://doi.org/10.1056/NEJMoa1810865"
+  },
+  {
+   "name": "OncLive: ivonescimab plus chemotherapy meets PFS endpoint in first-line squamous NSCLC (HARMONi-3; secondary source)",
+   "date": "2026.11.30",
+   "url": "https://www.onclive.com/view/ivonescimab-plus-chemo-meets-pfs-end-point-in-first-line-squamous-nsclc"
+  },
+  {
+   "name": "TargetedOnc: fianlimab plus cemiplimab misses PFS goal in first-line melanoma (secondary source)",
+   "date": "2026.05.19",
+   "url": "https://www.targetedonc.com/view/fianlimab-plus-cemiplimab-falls-short-of-pfs-goal-in-first-line-melanoma"
+  },
+  {
+   "name": "Tawbi et al., relatlimab and nivolumab in untreated advanced melanoma (RELATIVITY-047), N Engl J Med",
+   "date": "2022.01.06",
+   "url": "https://doi.org/10.1056/NEJMoa2109970"
+  },
+  {
+   "name": "Lipson et al., RELATIVITY-047 four-year update, Eur J Cancer",
+   "date": "2025.06.01",
+   "url": "https://doi.org/10.1016/j.ejca.2025.115547"
+  },
+  {
+   "name": "TargetedOnc: tilsotolimod with ipilimumab does not improve outcomes in refractory melanoma (ILLUMINATE-301; secondary source)",
+   "date": "2025.03.25",
+   "url": "https://www.targetedonc.com/view/tilsotolimod-combo-does-not-improve-outcomes-in-refractory-melanoma"
+  },
+  {
+   "name": "TargetedOnc: EIK1001 dose selected for registrational Phase 2/3 melanoma trial (secondary source)",
+   "date": "2026.08.11",
+   "url": "https://www.targetedonc.com/view/eik1001-dose-selected-for-registrational-phase-2-3-melanoma-trial"
+  },
+  {
+   "name": "Bristol Myers Squibb Q4 2025 results release (Opdualag sales 2024 and 2025)",
+   "date": "2026.02.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm"
+  },
+  {
+   "name": "Bristol Myers Squibb Q4 2023 results release (Opdualag sales 2022 and 2023)",
+   "date": "2024.02.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427224000020/q42023ex991-filing.htm"
+  },
+  {
+   "name": "SEER cancer stat facts: melanoma of the skin (2026 projections)",
+   "date": "2026.12.09",
+   "url": "https://seer.cancer.gov/statfacts/html/melan.html"
+  },
+  {
+   "name": "SEER cancer stat facts: lung and bronchus (2026 projections)",
+   "date": "2026.12.09",
+   "url": "https://seer.cancer.gov/statfacts/html/lungb.html"
+  },
+  {
+   "name": "Covington, Regulatory exclusivities (US new chemical entity exclusivity, paragraph IV timing and the 7.5-year stay)",
+   "date": "2024.05.01",
+   "url": "https://law.berkeley.edu/wp-content/uploads/2024/05/Regulatory-Exclusivities-Covington.pdf"
+  },
+  {
+   "name": "EMA presentation: data exclusivity, market protection and paediatric rewards (8 + 2 + 1 years)",
+   "date": "2026.12.09",
+   "url": "https://www.ema.europa.eu/en/documents/presentation/presentation-data-exclusivity-market-protection-orphan-and-paediatric-rewards-s-ribeiro_en.pdf"
+  },
+  {
+   "name": "Epstein Becker Green: Medicare negotiation timing for small molecules and biologics",
+   "date": "2025.05.02",
+   "url": "https://www.ebglaw.com/health-law-advisor/medicare-drug-price-negotiation-program-the-inflation-reduction-act-pill-penalty-and-other-ira-reforms-on-the-horizon-for-2026"
+  },
+  {
+   "name": "Pockros et al., oral resiquimod in chronic hepatitis C, J Hepatol",
+   "date": "2007.08.01",
+   "url": "https://doi.org/10.1016/j.jhep.2007.02.025"
+  },
+  {
+   "name": "Yap et al., RO7589831 (WRN inhibitor) Phase 1, Nat Med",
+   "date": "2026.09.29",
+   "url": "https://doi.org/10.1038/s41591-026-04657-3"
+  },
+  {
+   "name": "MD Anderson release: first clinical-stage covalent WRN helicase inhibitor results",
+   "date": "2026.09.29",
+   "url": "https://www.mdanderson.org/newsroom/research-newsroom/2026/09/first-clinical-stage-covalent-werner-helicase-inhibitor-shows--p.html"
+  },
+  {
+   "name": "Ayoub et al., PARP1-selective inhibitors review, Front Oncol",
+   "date": "2026.07.24",
+   "url": "https://doi.org/10.3389/fonc.2026.1894818"
+  },
+  {
+   "name": "AstraZeneca FY 2025 results (Lynparza sales)",
+   "date": "2026.02.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426001073/a3234s.htm"
+  },
+  {
+   "name": "Schedule 13G/A, FMR LLC (10.2%)",
+   "date": "2026.10.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/315066/000031506626002331/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "Schedule 13D, The Column Group funds (11.6%, warrants)",
+   "date": "2026.02.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526049209/xslSCHEDULE_13D_X01/primary_doc.xml"
+  },
+  {
+   "name": "8-K: director appointment (option at $8.96)",
+   "date": "2026.06.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526265861/eikn-20260605.htm"
+  },
+  {
+   "name": "8-K: two director resignations",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526330710/eikn-20260731.htm"
+  },
+  {
+   "name": "IDEAYA first-quarter 2026 results and business update (plans to stop developing IDE275 and IDE705; options under evaluation)",
+   "date": "2026.05.05",
+   "url": "https://ir.ideayabio.com/2026-05-05-IDEAYA-Biosciences-Reports-First-Quarter-2026-Financial-Results-and-Provides-Business-Update"
+  },
+  {
+   "name": "SEC XBRL company facts for Eikon (third-quarter 2026 10-Q figures: shares, cash, lease, stock compensation, interest, operating cash flow; read by the second check)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001861123.json"
+  }
+ ],
+ "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances; trials, regulatory and patents; market and competitors) compiled that day from SEC filings, company releases, ClinicalTrials.gov, PubMed and secondary sources, which are marked so in the source list. I opened the five-year KEYNOTE-189 and KEYNOTE-407 reports for the comparator response rates and searched for the US new-chemical-entity and European data-protection rules (three web searches). Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): EIK1001 in melanoma -$106M and in lung cancer -$75M; drugs -$181M; plus cash $462M = equity $281M; $5.18 per diluted share (-4.2% against $5.41). After costs $1.63 (-69.9%), with the present value of the spending $1,208M over 6.6 years and a $1,480M raise; because the model value is below the price, the tracker counts the new shares at the model value of $5.18, 285.5M shares. With no raise at all the value after costs would be -$17.12 a share. Stress test $8.52 (+57.5%, cash alone, because both lines are before Phase 3); stress test after costs $1.51 (-72.1%), which also takes off $221M of development the stress test drops. At the 8 Dec 2026 close of $4.85 the model value is +6.9% against the price and the value after costs $1.54 (the new shares then counted at $4.85). Both lines are negative. With approval certain the melanoma line is still negative (-$77M: unrisked present value of profit $177M against $254M of development and milestones; $5.71 a share), and more so with the regulatory milestones counted in full ($4.26), because copies from 2037 leave sales of $42M, $141M, $259M, $358M and $400M in 2032 to 2036 while the trial and the licensor milestones are paid first; with protection to 2039 and approval certain it is about break-even (-$8M), and to 2041 +$48M. The lung cancer line would be about break-even if approval were certain (+$12M; $6.78 a share). Because both lines are worth less than their cost, lower odds raise the value: the model is not a reason to expect the shares to rise on good news, only a measure of how little about six years of US protection is worth against these costs. Sensitivities (model value per share, against $5.18): melanoma peak at half ($200M) $5.00; no published peak to compare with; the model value equals the $5.41 price at a melanoma peak of about $650M, and the value after costs equals it only at about $25B, which shows the after-cost value barely moves with the drugs; the mean target of $24 (at 58.92M shares) needs about $24B in melanoma on these odds and dates, so the brokers must be assuming far higher odds, longer exclusivity or both. Melanoma approval 21% instead of 11%: $4.90; 1%: $5.47. TeLuRide-006 certain to succeed: $5.71; failing (approval 0%, the engine still charging the committed part of the cost): $5.50. Launch a year later for both lines with exclusivity moving with it: $5.33; with exclusivity held at 2037: $5.14 ($1.27 after costs if the spending also runs a year longer). Margin 50%: $5.33; 34%: $5.04. Lung cancer line at zero: $6.57; melanoma line at zero: $7.14. Exclusivity at 2035: $4.78; at 2036.5 (five years from approval, the crystal-form patents designed around): $5.08; at 2039: $5.55; at 2041: $5.84. No royalty was assumed, so no royalty sensitivity applies; the margin sensitivities cover one of up to 8 points. Choices that follow the tracker's conventions: both lines at Phase 2, the stage the trials are in; the operating lease left out of debt with its rent in the spending; tax losses not valued; licensor milestones in the development costs, split between the two lines as the lung cancer line shows; no value for the platform or for drugs without a line; cash at 30 Sep 2026 not reduced to the price date. Where the fact files disagree or are thin: the EIK1005 first dosing (February 2026 in the Q1 release, January in the 10-Q and the Q2 release; I take January); EIK1006 IND clearance (the market file saw a clearance release listed on Finviz for 17 Nov 2026, the pipeline file found none in the filings; I treat it as not confirmed); the $93.0M of licence payments recorded to 30 Sep 2026 against $91.0M or $96.0M from the parts (unreconciled); whether TeLuRide-005 responses are confirmed (not stated anywhere); the company's slide cites 43% and 55% for the comparator arms against 48.3% and 62.2% in the five-year papers I opened (different cuts). Not found, and it matters: any FDA agreement on the registrational designs or a filing date; the cost of each trial; the split of the Seven and Eight milestones and whether any royalty is owed; the terms of the May 2026 settlement and the 31 Aug 2026 Impact amendment; the options by exercise price; first-line treated patient counts and net prices for melanoma and lung cancer; any verified published sales estimate. Market figures beside other tracker records: the first-line lung cancer patient counts (about 125,000 US and 170,000 elsewhere) are taken from the Summit record so the two agree; Summit's record was written before HARMONi-3 reported on 30 Nov 2026 and may not yet reflect that result. The melanoma count is derived from the Immunocore record's company figure of about 10,000 HLA-A*02:01-positive drug-treated first-line patients in the US and Europe, with an HLA frequency that is my assumption. The market file lists IDEAYA's IDE275 as a WRN rival named by Eikon; IDEAYA's first-quarter 2026 release (5 May 2026) says it plans to stop developing it and is evaluating options, as the tracker's IDEAYA record has it, so it is not treated as a live rival here. Not modelled, described here: EIK1003 and EIK1004 (PARP1-selective, licensed from Impact Therapeutics, which keeps Greater China), EIK1005 (WRN inhibitor, the New mechanisms drug: monotherapy stable disease in 6 of 8 patients and no responses at 50 to 200 mg weekly, no dose-limiting toxicity, half-life about 9.4 days; one unconfirmed partial response with pembrolizumab), EIK1006 (androgen-receptor antagonist; IND 14 Oct 2026), the ARv7 programme and five undisclosed preclinical programmes, four in neuroscience. A VCP programme on an older version of the pipeline page has gone without explanation. Their dated events are in the catalysts with no drug attached and their costs are in the yearly spending. Share moves for the text only: -12% on 23 Oct 2026 (PARP1 and WRN data) and -24% on 26 Oct 2026 (lung cancer data), each on the day of the release; -14% on 7 Dec 2026 with no company news found. Closes after the price date: $5.47 (27 Nov), $5.52 (30 Nov), $5.63 (1 Dec), $6.06 (2 Dec), $6.22 (3 Dec), $5.83 (4 Dec), $5.04 (7 Dec), $4.85 (8 Dec). Second check, 9 Dec 2026: two independent reviewers went through the draft, one on the commercial case and one on odds, timing, costs and facts. Changes: approval odds cut from 14% to 11% for melanoma and from 13% to 10% for lung cancer, with the chance at the next event raised from 55% to 65% and from 75% to 85% (both interims are a decision to go on or stop, more likely to pass than the draft allowed and worth less when passed; in lung cancer the deduction is now for the record of add-ons to anti-PD-1 therapy with chemotherapy, not for ivonescimab, which the 6% share already allows for); launches moved from 2031.0 to 2031.5 and from 2032.0 to 2032.5 (enrolling the remaining patients, a progression-free survival analysis, a filing and a review do not fit the draft's dates); loss of exclusivity moved from 2036.0 to 2037.0 for both lines (the two US crystal-form patents are issued and expire as early as 2037, so a copy filed in year four meets a stay that ends with them); the lung cancer line's development cost raised from $190M to $275M (the licensors' milestones are owed per compound on the first use to reach each event, and charged only to melanoma at its odds they were understated); the spending's end moved from 2033.0 to 2033.5 (two years after the later melanoma launch); the yearly spending kept at $260M but now counted with stock compensation, as the tracker's convention requires (the commercial reviewer's cash figure of $230M to $240M plus $15M of stock compensation gives $245M to $255M, and the lead's rule was not to go below $260M); and the raise rebuilt on a cash basis from $1,430M to $1,480M. Corrected: tilsotolimod was described as a failed add-on to anti-PD-1 therapy in first-line melanoma, when it was given with ipilimumab to patients whose melanoma had grown on anti-PD-1 therapy; the melanoma interim was expected to show progression-free survival figures, when the company guides only a decision to expand or stop; the futility analysis was called the first controlled read, when Part 1 of the trial was already randomised; a sensitivity given as $2.73 was $2.72 on the draft's inputs (it is now restated); the Wedbush target history came from a search summary and is removed; and IDE275 is confirmed as being discontinued by IDEAYA. Both reviewers kept the grades (Unproven; Early signal). The odds reviewer would have kept the read, Value trap risk; it is now Not cheap on closer look, because the model value is about the price and the value after costs far below it, while the tracker's three Value trap risk records all have a value above the price even after costs. The first draft's values, on the engine as it stands, were $5.43 a share (+0.4%), $1.82 after costs (-66.4%), $8.52 in the stress test and $1.68 after costs (-69.0%); the final values are $5.18 (-4.2%), $1.63 (-69.9%), $8.52 (+57.5%) and $1.51 (-72.1%). The odds change alone would have raised the model value to $5.54, because both lines are worth less than their cost and the engine weights development cost by the odds; the higher lung cancer cost ($5.73 without it) and the later launches more than offset that. Not taken: the commercial reviewer's loss of exclusivity in 2039, because the method patents of 2041 are only pending and a stay ends when the crystal-form patents do (2039 gives $5.55 a share, 2041 $5.84); his yearly spending of $240M, because the convention counts stock compensation and the rebuild fell below the lead's floor ($245M without stock compensation gives $1.63 after costs with the raise rebuilt to $1,380M); a line for EIK1003, which tested at about -$36M ($4.53 a share) and is left in the spending; and the draft's sentences on a larger raise lifting the value, deleted because the new shares are now counted at the model value. Added, as the checkers' arithmetic recomputed on the final inputs: the lease after mid-2033 as debt ($3.49, $0.96 after costs); the company stopping after a failed melanoma interim (about $0 to $1.6 a share: about $247M of cash left by mid-2027, about $40M to wind down, and leases of about $245M in today's money paid in full or half recovered by subletting); the EIK1003 test line; and the melanoma line at certain approval (-$77M, about break-even with protection to 2039). New since the draft: nothing; no filing was made on EDGAR after 12 Nov 2026 (the odds reviewer read the submissions list on 9 Dec 2026). Checked again when the changes were applied: the patent paragraph of the 10-K (two issued US crystal-form patents and one pending application, expiring as early as 2037; the combination patent as early as 2035; the method-of-treatment application pending, 2041); the licence terms in the 10-K (Seven and Eight up to $219.6M on development and regulatory milestones for a compound that is not a conjugate, Superb Wisdom $29.4M regulatory and $350.0M commercial, no royalty described; neither says whether a milestone is owed again for a second use); the third-quarter 10-Q through its XBRL data on EDGAR (54,186,095 shares at 2 Nov 2026; cash and equivalents $98.5M and marketable securities $363.2M; operating lease liability $249.5M and payments of $530.6M; stock compensation $3.7M and net interest income $4.5M in the quarter; operating cash use $224.0M in nine months); the registry entries of TeLuRide-006 (randomised Phase 2/3, 740 patients, 127 sites, primary completion December 2035) and TeLuRide-008 (randomised Phase 2/3, 750 patients, 52 sites, primary completion December 2035); and IDEAYA's release of 5 May 2026 on IDE275. Not re-checked: the failed add-on trials named from the odds reviewer's knowledge; the lease schedule after 2030, which the 10-Q gives only as one sum; the trigger of each licensor milestone, which no filing gives; and the cash figure of $230M to $240M beyond the 10-Q totals it starts from.",
+ "valueCase": {
+  "whyCheap": "It is priced below its cash, and the cash is spoken for. At $5.41 the market value is $293.2M (54.19M shares) against $461.7M of cash, equivalents and marketable securities and no debt, so the market pays about -$169M for the drugs, the platform and the leases. The shares listed at $18.00 in February 2026 and fell to $5.41 after the PARP1 and WRN data (-12%, 23 Oct 2026) and the lung cancer update (-24%, 26 Oct 2026). The model puts the two EIK1001 lines at -$181M (melanoma -$106M, lung cancer -$75M), which with the cash gives $5.18 per diluted share, -4.2% against the price; but after the spending the drug lines do not carry, $260M a year to mid-2033, and the $1,480M raise that implies, the value is $1.63 (-70%), and the stress test after costs is $1.51 (-72%). The first figure is almost all cash; the second is what a holder keeps after the cash is spent and the shares are sold.",
+  "marketFears": [
+   "Cash lasts only into the first quarter of 2028, so a raise of hundreds of millions of dollars at or below today's price comes before any Phase 3 result",
+   "The lung cancer responses are single-arm, not stated as confirmed and within the comparator's range",
+   "No melanoma data, in a setting where add-ons to anti-PD-1 therapy have mostly failed",
+   "No patent on the molecule itself, so US protection may end in 2037, about six years after launch",
+   "Lease commitments of $530.6M to 2040 and large licensor milestones",
+   "The earlier drugs (PARP1, WRN) are behind larger rivals and showed modest activity"
+  ],
+  "closesGap": [
+   {
+    "event": "2026 results, cash and runway (estimated date)",
+    "date": "2027-03-30"
+   },
+   {
+    "event": "TeLuRide-006 futility analysis deciding the melanoma Phase 3 expansion (guided for the first half of 2027)",
+    "date": "2027-04-30"
+   },
+   {
+    "event": "TeLuRide-008 dose-selection interim (guided for the second half of 2027)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "EIK1003 dose optimisation and Cohort 1D, EIK1004 with docetaxel, EIK1005 and EIK1006 data (guided for the second half of 2027)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Financing or partnership before the runway ends in the first quarter of 2028 (estimated)",
+    "date": "2027-09-30"
+   }
+  ],
+  "trapRisks": [
+   "The cash is spent before any Phase 3 result: on this model's spending the company needs about $1.48B by mid-2033, about 286M new shares at the model value of $5.18 (about 274M at today's $5.41), leaving today's holders about 16% of the company.",
+   "The melanoma futility analysis stops the expansion, leaving lung cancer as the only registrational trial with years to run.",
+   "Even approved, EIK1001 may face US copies in 2037, about six years after a mid-2031 launch: the melanoma line is negative even if approval were certain (-$77M), and about break-even only with protection to 2039.",
+   "The lease ($530.6M to 2040) and the site cannot be cut as fast as research can.",
+   "A financing at a deep discount or with warrants, or a licence of EIK1001 on weak terms."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $461.7M at 30 Sep 2026 with no borrowings; $8.3M of restricted cash is left out. Operating cash use was $224.0M in nine months ($69.2M in the third quarter), and the company guides cash into the first quarter of 2028. The offering of February 2026 raised $348.1M net at $18.00; no shelf, at-the-market programme or debt facility exists. On this model's inputs the company needs about $1.48B more to mid-2033 (the schedule is in the raise basis); the tracker counts the new shares at the model value of $5.18, below the price, which makes about 286M, 5.3 times today's count (about 274M at $5.41). A holder's share of the company would fall to about 16%. Cutting the research outside EIK1001, licensing the PARP1 drugs or a partner for EIK1001 could reduce the raise; none is announced.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $281M, or $5.18 per diluted share (54.19M shares), against the $5.41 price, a gap of -4.2%: the cash is $8.52 a share and both EIK1001 lines are worth less than they cost on this record (-$181M together), mainly because US protection may end in 2037, about six years after a mid-2031 launch, while the trials and the licensors' milestones are paid first. The cash is already committed: after $260M a year of spending outside the two trials to mid-2033 and the $1,480M raise it implies, with the new shares counted at the model value, the value is $1.63 a share (-70%), and the stress test after costs gives $1.51 (-72%); the stress test alone ($8.52) is just the cash. So the model value is about the price and the value after costs far below it: below cash is not cheap here, because the discount to cash is about what the model says the cash will buy. At the 8 Dec 2026 close of $4.85 the gaps are +6.9% and -68%. Longer protection would not change the read: to 2041 the model value is $5.84 and the value after costs $1.79. The futility analysis in the first half of 2027 decides whether the melanoma trial goes on to Phase 3, though the company guides only a decision, not figures, and a raise is likely around it."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "EIK1001 (resiquimod), intravenous TLR7/8 agonist, first-line melanoma and lung cancer with pembrolizumab",
+  "reason": "The value rests on a drug without controlled proof: no randomised result in either disease, no melanoma efficacy data at all, and single-arm lung cancer responses within the comparator's range. Exclusivity is weak for a first-in-class drug: the molecule cannot be patented, so US protection rests on five years of exclusivity from approval and two issued crystal-form patents to 2037, about six years after a mid-2031 launch, with a combination patent to 2035 and pending applications to 2041 and 2045; Europe would give about ten years. The earlier drugs are behind larger rivals. Graded Unproven rather than Short-lived because exclusivity, though thin, runs past 2032 and the asset belongs to the company.",
+  "exclusivityThrough": "2036 (US: the issued crystal-form patents expire as early as 2037, about six years from an approval in mid-2031; about 2041 in Europe)",
+  "threats": [
+   "Copies in the US about six years after approval, when the crystal-form patents expire, because there is no patent on the compound",
+   "A new first-line lung cancer standard (ivonescimab) and approved melanoma combinations (Opdualag) leave little room for an add-on",
+   "Funding: cash into the first quarter of 2028 and a raise several times today's market value"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both reviewers: there is no controlled result in either disease and no patent on the molecule. The second check confirmed in the 10-K that the two US crystal-form patents are issued and expire as early as 2037, and moved the cautious end of US protection from the start of 2036 to the start of 2037; the method-of-treatment patents (2041) are only pending, so the later dates are given as sensitivities."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 260,
+  "annualBasis": "The company gives no cost guidance, so this is built from the 10-Q's third-quarter figures at an annual rate. It counts stock compensation as a cost, as expensed, the tracker's convention (second check; the first draft built $260M in cash and left it out). Rebuilt in the second check from the commercial reviewer's cash figure: operating cash use of $69.2M in the third quarter plus $4.5M of interest income that offsets it (10-Q), about $295M a year of cash operating cost; less about $77M a year of EIK1001 clinical cost, which the drug lines carry (about 45% of the $42.6M quarterly clinical cost, the share of the offering's clinical earmarks that went to EIK1001, $100M of $220M); plus about $5M a year for Impact milestones as EIK1003 advances (it paid $5.0M in the first quarter of 2026; up to $181M remain) and about $7M a year of selling cost before launch (about $40M spread over the years to mid-2033): about $230M, which the reviewer put at $240M. Add the stock compensation the 10-Q reports, $3.7M in the quarter, about $15M a year ($8.2M in general and administrative cost and $6.8M in research at the third quarter's rate): about $245M to $255M. The lead's rule for this check was to keep $260M if the rebuild fell between $250M and $270M and not to go below $260M, so $260M is kept, now including stock compensation; about $245M of it is cash. The first draft's line-by-line build from expenses gave $263M in cash ($66.7M general and administrative, $90.2M research and engineering after depreciation, about $94M of clinical cost on EIK1003, EIK1004 and EIK1005, and the $5M and $7M above), so with stock compensation it would be about $278M; the two builds differ mainly in working capital and in how much clinical cost goes to EIK1001. Rent is inside these lines (the lease expense; cash paid on leases was $31.5M in nine months) and capital spending is now small ($0.9M in nine months). Check against today's spending: this $260M plus EIK1001's development as the lines carry it ($330M to mid-2031 and $275M to mid-2032, about $117M a year at full cost and about $57M at the engine's weights) is about $317M to $377M a year, against about $295M of cash operating cost today; the gap is the growth of the two trials and the licensor milestones the lines carry, which today's spending does not include. Sensitivities, with the raise rebuilt by the same schedule: without stock compensation ($245M, raise $1,380M) the value after costs is $1.63; a quarter lower ($195M, raise $1,040M), as if the company cut the early programmes, $1.63; $275M (raise $1,580M), $1.62. The value after costs barely moves because the new shares are counted at the model value, so a smaller spend saves about as much as the smaller raise would have added. With the spending at $195M and the raise held at $1,480M it would be $2.52, which counts more money raised than the schedule needs.",
+  "untilYear": 2033.5,
+  "untilBasis": "EIK1001 in melanoma is modelled to launch in mid-2031 (2031.5; second check, from the start of 2031), and the tracker charges corporate cost for two years after a first launch, so the cost runs to mid-2033 (2033.5), 6.6 years from the valuation date. Modelled sales of the two lines, if approved, are about $42M in 2032 and $214M in 2033, so they would not carry this cost by then, and copies are assumed from 2037. The company's runway ends in the first quarter of 2028, more than three years before that launch. The lease runs to 2040, beyond this date; about $280M of its payments fall after mid-2033 and are not charged (about $92M in today's money; counted as debt it would take the model value to $3.49 and the value after costs to $0.96).",
+  "raiseUSDm": 1480,
+  "raiseBasis": "Followed year by year from 30 Sep 2026 to mid-2033, on a cash basis (my arithmetic, rebuilt in the second check). Start: $461.7M of cash, with no committed funding beyond about $10M still due from Catalyst4 (taken as $5M in each of 2027 and 2028) and no shelf, at-the-market programme or debt facility. Out each year: the spending above less its stock compensation, which uses no cash: $245M a year ($15M a year, about $101M over the 6.75 years, left out); the development of the two lines as the model charges it, spread evenly to launch at the engine's weights (melanoma 49% of $330M = $163M to mid-2031, about $34M a year; lung cancer 48% of $275M = $132M to mid-2032, about $23M a year). Cash at each year end: $386M (2026), $89M (2027), -$208M (2028), -$510M (2029), -$813M (2030), -$1,098M (2031), -$1,354M (2032), -$1,477M (mid-2033). The money runs out about April 2028, a little after the company's own into the first quarter of 2028. The shortfall is about $1,477M; I take $1,480M (the first draft had $1,430M, on the earlier dates, the lower lung cancer cost and a cash figure of $260M a year). Not counted: interest on the cash (about $18M a year today and falling), by convention; the small weighted launch profit in 2032 and 2033; and the lease payments after mid-2033. With development at full cost the shortfall would be about $310M larger. The tracker counts the new shares at the share price or, when that is lower, at the model value per share; here the model value, $5.18, is below the $5.41 price, so the $1,480M makes 285.5M new shares, 5.3 times today's count, which would leave today's holders about 16% of the company. With no raise at all the value after costs would be -$17.12 a share.",
+  "_checkNote": "The second check rebuilt the yearly figure from the commercial reviewer's cash figure plus the stock compensation the 10-Q reports ($245M to $255M) and kept $260M, now counted with stock compensation as the convention requires. The block now runs to mid-2033, two years after the later melanoma launch, and the raise was rebuilt on a cash basis ($245M a year without stock compensation, the higher lung cancer cost and the later launches) at $1,480M, counted at the model value of $5.18. The draft's sentences on a larger raise lifting the value were deleted."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "eik1001-1l-melanoma",
+  "drug": "EIK1001",
+  "indication": "First-line unresectable or metastatic melanoma, with pembrolizumab",
+  "evidence": "No melanoma efficacy data. The case rests on a licensor Phase 1 across tumours (7 of 50 pretreated patients responded with pembrolizumab, 14%) and on the single-arm TeLuRide-005 in lung cancer (response rates 72.4% squamous and 55.6% non-squamous in 65 patients, not stated as confirmed, no progression-free survival). The melanoma trial's committee chose a dose in August 2026 and released no efficacy figures.",
+  "vsStandard": "No comparison is possible in melanoma. The bar is high: pembrolizumab alone gave 6.4 months of progression-free survival in the 2026 fianlimab trial and Opdualag 10.1 months in RELATIVITY-047. In lung cancer EIK1001's single-arm rates are 7 to 10 points above pembrolizumab with chemotherapy in its own trials (62.2% and 48.3%), inside the confidence intervals.",
+  "mechanism": "Not validated in any disease for a systemic TLR7/8 agonist; the TLR9 agonist tilsotolimod failed its Phase 3 in melanoma, injected into the tumour with ipilimumab after anti-PD-1 therapy had failed, a later setting, and of the immune add-ons to anti-PD-1 therapy in first-line melanoma only relatlimab has succeeded.",
+  "path": "TeLuRide-006 is designed to support registration if it expands to Phase 3 after the futility analysis in the first half of 2027; dual primary endpoints progression-free and overall survival. No FDA agreement on the design or a filing date was found; a filing about late 2030 and a launch in mid-2031 are my estimates.",
+  "risk": "Failure at the futility analysis or a progression-free survival gain without a survival gain; and about six years of US protection, to the expiry of the crystal-form patents in 2037.",
+  "provesIt": {
+   "event": "TeLuRide-006 futility analysis deciding expansion to Phase 3 (first half of 2027)",
+   "date": "2027-04-30"
+  },
+  "_checkNote": "Kept at Early signal by both reviewers: there are no melanoma efficacy data, only a licensor Phase 1 across tumours and single-arm lung cancer responses within the comparator's range. The second check corrected the precedent (tilsotolimod failed with ipilimumab after anti-PD-1 therapy, a later setting) and noted that the 2027 interim may release no figures, so it can confirm a decision to go on but not show a benefit."
+ }
+}
