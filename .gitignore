@@ -2,3 +2,4 @@ public/
 .vercel
 .claude/
 .DS_Store
+data/src/targets-cache.json
